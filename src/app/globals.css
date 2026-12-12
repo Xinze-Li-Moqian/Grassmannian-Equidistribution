@@ -1,0 +1,14 @@
+@import "tailwindcss/base.css";
+@import "tailwindcss/components.css";
+@import "tailwindcss/utilities.css";
+
+@import "../site/styles/theme.css";
+@import "../site/styles/landing.css";
+@import "../site/styles/navigation.css";
+@import "../site/styles/publications.css";
+@import "../site/styles/reader.css";
+
+@import "../site/styles/notebook.css";
+
+@import "../site/styles/research.css";
+@import "../site/styles/astrolabe.css";

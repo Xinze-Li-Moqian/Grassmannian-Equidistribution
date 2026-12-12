@@ -1,0 +1,423 @@
+.landing {
+  font-family: var(--font-ui);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+@keyframes landing-hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.landing-hero {
+  animation: landing-hero-in 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Static, independent full-screen modules; the root owns its scrolling. */
+.landing-home-page {
+  background: color-mix(in srgb, var(--surface-base) 88%, var(--brand-deep-blue));
+}
+
+.landing-home-page > .site-nav {
+  border-bottom: 0;
+}
+
+.landing-home {
+  overflow-x: clip;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scroll-behavior: smooth;
+  scroll-snap-type: y proximity;
+}
+
+.landing-home:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: -2px;
+}
+
+.landing-home-screen {
+  position: relative;
+  min-height: calc(100dvh - 3.5rem);
+  scroll-snap-align: start;
+  scroll-margin-top: 0;
+}
+
+.landing-home-hero {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 3rem clamp(1.5rem, 7vw, 7rem);
+  overflow: hidden;
+}
+
+/* a shade over Astrolabe's picture (astrolabe.css) and under the words: the first screen darkens toward its edges, clear where the picture is */
+.landing-home-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(ellipse at 72% 52%, transparent 42%, rgb(0 0 0 / 62%) 100%);
+  pointer-events: none;
+}
+
+.landing-hero {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 38rem);
+}
+
+.landing-hero h1 {
+  font-family: var(--font-display);
+  max-width: 13ch;
+  font-size: clamp(3rem, 5.2vw, 5.2rem);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-wrap: balance;
+  color: var(--text-heading);
+}
+
+.landing-home-lead {
+  margin-top: 1.75rem;
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+  line-height: 1.55;
+  letter-spacing: 0.015em;
+  text-wrap: balance;
+  color: var(--text-primary);
+}
+
+.landing-home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+  margin-top: 2rem;
+}
+
+.landing-platform-link {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  color: var(--text-primary);
+  transition: background-color 180ms ease;
+}
+
+.landing-platform-link:hover {
+  background-color: var(--surface-hover);
+}
+
+.landing-platform-link:focus-visible {
+  outline: 2px solid var(--focus-ring);
+}
+
+.landing-github-mark {
+  width: 1.875rem;
+  height: 1.875rem;
+  background: currentColor;
+  mask: url('/images/platforms/github.svg') center / contain no-repeat;
+}
+
+.landing-hero-copy {
+  position: relative;
+}
+
+.landing-text-symbols {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.landing-action {
+  --action-notch: 0.55rem;
+  --action-cut: var(--action-notch);
+  --action-border: var(--border-strong);
+  --action-fill: color-mix(in srgb, var(--accent-primary) 6%, var(--surface-base));
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  min-height: 3rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 0.8rem 1.25rem;
+  border: 0;
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: transform 180ms ease, color 180ms ease;
+}
+
+.landing-action::before,
+.landing-action::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  clip-path: polygon(
+    0 0, calc(100% - var(--action-cut)) 0,
+    100% var(--action-cut), 100% 100%,
+    var(--action-cut) 100%, 0 calc(100% - var(--action-cut))
+  );
+  transition: background-color 180ms ease;
+}
+
+.landing-action::before {
+  z-index: -2;
+  inset: 0;
+  background: var(--action-border);
+}
+
+.landing-action::after {
+  --action-cut: calc(var(--action-notch) - 0.5px);
+  z-index: -1;
+  inset: 1px;
+  background: var(--action-fill);
+}
+
+.landing-action:hover {
+  --action-border: var(--accent-primary);
+  --action-fill: var(--surface-hover);
+  transform: translateY(-2px);
+}
+
+.landing-action:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 4px;
+}
+
+.landing-action-icon {
+  flex-shrink: 0;
+  transition: transform 180ms ease;
+}
+
+.landing-action:hover .landing-action-icon {
+  transform: translateX(2px);
+}
+
+.landing-action:hover .landing-action-icon--external {
+  transform: translate(1.5px, -1.5px);
+}
+
+.landing-action--primary {
+  --action-border: var(--accent-primary);
+  --action-fill: var(--accent-primary);
+  color: var(--surface-base);
+  font-weight: 600;
+}
+
+.landing-action--primary:hover {
+  --action-border: var(--accent-strong);
+  --action-fill: var(--accent-strong);
+}
+
+/* The homepage's way in has a soft light behind it, a few times, like the dashboard's button on the stage (astrolabe.css): a gradient with no
+   edge, of which only the opacity moves */
+.landing-glow {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+}
+
+.landing-glow::before {
+  content: '';
+  position: absolute;
+  inset: -1.5rem -3rem;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--accent-primary) 45%, transparent), color-mix(in srgb, var(--accent-primary) 16%, transparent) 55%, transparent);
+  opacity: 0;
+  animation: landing-glow 3.6s ease-in-out 1.5s 5 both;
+}
+
+@keyframes landing-glow {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .landing-glow::before {
+    animation: none;
+  }
+}
+
+.explore-page .site-page-header-title {
+  margin-top: 0.8rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.8vw, 3.15rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--text-heading);
+}
+
+.landing-home .community-work-list {
+  width: 100%;
+}
+
+@media (max-width: 40rem) {
+  .landing-home {
+    scroll-snap-type: none;
+  }
+
+  .landing-hero .landing-home-actions {
+    column-gap: 0.65rem;
+  }
+
+  .landing-home-hero {
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    padding-block: clamp(2.25rem, 7vh, 4rem);
+  }
+
+  .landing-hero h1 {
+    font-size: clamp(2.6rem, 11.5vw, 4rem);
+    letter-spacing: 0.035em;
+  }
+}
+
+.landing-story-index {
+  font-family: var(--font-code);
+  font-size: 0.6875rem;
+  letter-spacing: 0.18em;
+  color: var(--brand-steel-blue);
+  text-transform: uppercase;
+}
+
+.community-work-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  margin-top: 1.5rem;
+}
+
+.community-work-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 14rem;
+  align-items: start;
+  gap: 0.75rem 2rem;
+}
+
+.community-work-copy {
+  min-width: 0;
+  padding-block: 0.5rem;
+}
+
+.community-work-copy :is(h2, h3) {
+  margin-top: 0.35rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--text-heading);
+}
+
+#research {
+  scroll-margin-top: 1.5rem;
+}
+
+.community-work-meta {
+  margin-top: 0.5rem;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--text-tertiary);
+}
+
+.community-work-description {
+  max-width: 48rem;
+  margin-top: 0.4rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.community-work-action {
+  display: grid;
+  grid-template-columns: 1rem minmax(0, 1fr) 1rem;
+  gap: 0.35rem;
+  width: 100%;
+  height: 3rem;
+  justify-self: stretch;
+  margin-top: 0.75rem;
+  white-space: nowrap;
+}
+
+.community-work-action > span {
+  grid-column: 2;
+  text-align: center;
+}
+
+.community-work-action > svg {
+  grid-column: 3;
+  justify-self: center;
+}
+
+.explore-group {
+  margin-top: 4rem;
+}
+
+.explore-group-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.3;
+  color: var(--text-heading);
+}
+
+.explore-page .community-work-list {
+  margin-top: 2rem;
+  gap: 2rem;
+}
+
+@media (max-width: 40rem) {
+  .community-work-item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.25rem;
+  }
+
+  .community-work-action {
+    width: min(100%, 14rem);
+    justify-self: start;
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .landing-home {
+    scroll-behavior: auto;
+  }
+
+  .landing-hero {
+    animation: none;
+  }
+
+  .landing-platform-link,
+  .landing-action,
+  .landing-action::before,
+  .landing-action::after,
+  .landing-action-icon {
+    transition: none;
+  }
+
+  .landing-action:hover,
+  .landing-action:hover .landing-action-icon {
+    transform: none;
+  }
+}
