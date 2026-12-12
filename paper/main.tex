@@ -1,0 +1,60 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,hmargin=1.13in,vmargin=1in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{microtype}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={Grassmannian Equidistribution of Closed Geodesics
+  for Generic Metrics on Surfaces}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{locallemma}{Local lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+\DeclareMathOperator{\Met}{Met}
+\DeclareMathOperator{\Area}{Area}
+\DeclareMathOperator{\Prob}{Prob}
+\DeclareMathOperator{\Int}{Int}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\WF}{WF}
+\DeclareMathOperator{\inj}{inj}
+
+\title[Grassmannian equidistribution on surfaces]
+  {Grassmannian Equidistribution of Closed Geodesics
+   for~Generic Metrics on Surfaces}
+
+\begin{document}
+
+\begin{abstract}
+For a Baire-generic smooth Riemannian metric on any closed connected
+surface, possibly nonorientable, there is a sequence of closed
+geodesics whose unoriented tangent lines equidistribute with respect
+to Liouville measure when weighted by arclength. For generic metrics
+with conjugate points, normalized area has a unique lift to a
+probability measure invariant under both the geodesic flow and
+reversal. We prove this rigidity using the regularity of invariant
+distributions near a hyperbolic orbit with a transverse homoclinic.
+For generic metrics in the interior of the set without conjugate
+points, we approximate Liouville measure by individual symmetrized
+periodic orbit probabilities. The proof combines an intersection
+inequality for geodesic currents with conformal variations of length.
+\end{abstract}
+
+\maketitle
+
+\input{sections/01-introduction}
+\input{sections/02-preliminaries}
+\input{sections/03-conjugate-points}
+\input{sections/04-currents}
+\input{sections/05-selection}
+\input{sections/06-conclusion}
+\input{references}
+
+\end{document}

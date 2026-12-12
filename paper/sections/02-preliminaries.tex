@@ -1,0 +1,265 @@
+\section{Preliminaries}\label{sec:preliminaries}
+
+\subsection{Measures and conjugate points}\label{sec:measures}
+Fix a reference metric $g_*$ and identify its unit bundle
+$Y=S_{g_*}M$ with $S_gM$ by radial rescaling $v\mapsto v/|v|_g$.
+Projection and reversal are then fixed. The geodesic vector field
+$X_g$ depends continuously on $g$ in the smooth topology and $m_g$
+depends weakly continuously on $g$. Fix a metric $d_w$ inducing weak
+convergence on $\Prob(Y)$.
+
+Write $\mathcal P_g$ for the probabilities satisfying
+\eqref{eq:conditions}. These form a compact set containing $m_g$,
+and the assignment $g\mapsto\mathcal P_g$ has closed graph.
+Indeed, projection and reversal pass to weak limits. For invariance,
+if $g_j\to g$ smoothly and finite measures $\mu_j$ of bounded mass
+converge weakly to $\mu$, uniform convergence of $X_{g_j}\phi$ gives
+\begin{equation}\label{eq:invariance-limit}
+ \int_Y X_{g_j}\phi\,d\mu_j=0\quad\Longrightarrow\quad
+ \int_Y X_g\phi\,d\mu=0
+ \qquad (\phi\in C^\infty(Y)).
+\end{equation}
+Indeed, the derivative of $\int_Y\phi\circ\varphi_t^g\,d\mu$ is
+$\int_Y X_g(\phi\circ\varphi_t^g)\,d\mu$, so vanishing for every
+test is equivalent to flow invariance.
+
+If $M$ is nonorientable, give its connected orientation double cover
+the pullback metric $\widehat g$. Denote the induced covering of unit
+bundles by $\Pi$. For $\mu\in\mathcal P_g$ the lift defined by
+\[
+ \int\phi\,d\widehat\mu
+   =\int\frac12\sum_{\Pi\widehat v=v} \phi(\widehat v)\,d\mu(v)
+\]
+belongs to $\mathcal P_{\widehat g}$. Flow and reversal map each
+fiber of $\Pi$ bijectively to the corresponding fiber. The base
+projection is $dA_{\widehat g}/(2A_g)$ since both sheets have equal
+weight. Moreover $\Pi_*\widehat\mu=\mu$ and
+$\Pi_*m_{\widehat g}=m_g$ by \eqref{eq:liouville}. In particular
+uniqueness upstairs implies uniqueness downstairs.
+
+For $z\in S_gM$ let $\gamma_z(t)=\pi(\varphi_t^g z)$. Along any
+complete unit-speed geodesic $\gamma$ choose a parallel unit normal
+over the parameter line $\mathbb R$. This is possible even along a
+one-sided closed geodesic. The normal index form on compactly
+supported variations is
+\begin{equation}\label{eq:index}
+ I_\gamma(b,b)=\int_{\mathbb R}
+ \bigl((b')^2-K_g(\gamma(t))b^2\bigr)\,dt,
+ \qquad b\in C_c^\infty(\mathbb R),
+\end{equation}
+where $K_g$ is the Gaussian curvature. By the index theorem,
+$\gamma$ has conjugate points if and only if $I_\gamma(b,b)<0$
+for some $b$. In one direction, extend a segment with conjugate
+endpoints past its final endpoint and approximate a negative
+Dirichlet variation in $H^1_0$ by compactly supported smooth ones.
+In the other, take a segment containing the support in its interior.
+For fixed $b$ the strict inequality persists under small changes
+of the initial vector and $C^2$ changes of the metric, by continuous
+dependence on a compact time interval and uniform convergence of
+curvature. Thus the directions with conjugate points form an open
+invariant set, and $\mathcal C$ is open.
+
+A positive solution of the normal Jacobi equation $j''+Kj=0$,
+with $K=K_g\circ\gamma$, gives
+\begin{equation}\label{eq:positive-jacobi}
+ \int_{\mathbb R}\bigl((b')^2-Kb^2\bigr)\,dt
+ =\int_{\mathbb R}j^2
+    \left(\frac{d}{dt}\frac{b}{j}\right)^2dt .
+\end{equation}
+This follows by writing $b=j(b/j)$ and integrating by parts.
+Consequently a geodesic with conjugate points admits no positive
+global normal Jacobi solution.
+
+\subsection{Fourier decomposition}\label{sec:fourier}
+Suppose that $M$ is oriented. Write $X=X_g$ and let $V$ generate
+positive rotation in the unit tangent fibers. With $H=[V,X]$, the
+fields $X,H,V$ form a frame and $[X,H]=K_g V$, $[H,V]=X$
+\cite[Section~2.1]{BLP}. The Jacobi equation can also be read from
+this frame. For a covector $\xi$ at $z$, put
+\[
+ \xi_t=\bigl((D_z\varphi_t^g)^{-1}\bigr)^*\xi,\qquad
+ j(t)=\xi_t(V_{\varphi_t^g z}).
+\]
+Differentiating the pairing with a field $W$ gives the pairing with
+$[X,W]$. Hence $j'=-\xi_t(H)$ and
+$j''=-K_g(\gamma_z(t))j$. If $\xi\ne0$ annihilates $X$, then $j$
+cannot vanish together with $j'$, since $\xi_t$ would annihilate
+the entire frame.
+
+Write $\Omega_k=\ker(V-ik)$ for the space of $k$th fiber modes
+on $S_gM$, equivalently the sections of the corresponding complex
+line bundle over $M$. For $\eta_\pm=(X\mp iH)/2$ and the Fourier
+components $u_k$ of a distribution $u$, one has
+\begin{equation}\label{eq:fourier}
+ X=\eta_++\eta_-,\quad
+ \eta_\pm:\Omega_k\longrightarrow\Omega_{k\pm1},\quad
+ Xu=0\ \Longleftrightarrow\
+ \eta_+u_{k-1}+\eta_-u_{k+1}=0\quad(k\in\mathbb Z).
+\end{equation}
+Indeed, $[V,\eta_\pm]=\pm i\eta_\pm$ gives the mapping property,
+and the mode equations follow by testing against single modes.
+We use the regularity theorem of Bohr, Lefeuvre and Paternain
+\cite[Corollary~4.2]{BLP}. If $Xu=0$ and $u_0,u_1$ are smooth, then
+the singular support of $u$ is invariant and consists of geodesics
+without conjugate points.
+
+For $\mu\in\mathcal P_g$ disintegrate over normalized area.
+Use a local oriented orthonormal frame to write
+\begin{equation}\label{eq:disintegration}
+ d\mu=\frac{dA_g(x)}{A_g}\,d\mu_x(\theta),
+ \qquad a_k(x)=\int e^{-ik\theta}\,d\mu_x(\theta).
+\end{equation}
+The conditional measures are probabilities almost everywhere.
+Regard $\mu$ as a scalar distribution relative to the invariant
+density $m_g$. Thus $X\mu=0$ and its $k$th mode is locally
+$\mu_k=a_k(x)e^{ik\theta}$. A change of frame changes the coefficient
+by the phase compensating the change of angle. We have
+$|a_k|\le1$, $\mu_0=1$, and $\mu_k=0$ for odd $k$ by reversal.
+The positive modes of $\mu-m_g$ define the distribution
+\begin{equation}\label{eq:positive-modes}
+ u=\sum_{k\ge1}a_k(x)e^{ik\theta}
+   =\sum_{j\ge1}a_{2j}(x)e^{2ij\theta},
+\end{equation}
+since the Fourier coefficients of a smooth test decay rapidly.
+For modes $k\ge2$ the equations for $Xu$ are those for $X\mu$.
+At the two endpoints they read
+\[
+ (Xu)_1=\eta_-\mu_2=-\eta_+\mu_0=-\eta_+1=0,
+ \qquad (Xu)_0=\eta_-\mu_1=0 .
+\]
+All negative modes vanish as well. Thus $Xu=0$, and
+\begin{equation}\label{eq:herglotz}
+ F=1+2u
+\end{equation}
+is invariant. This positive-frequency construction also appears in
+Han \cite[Section~2.3]{Han}. The Herglotz integral for $F$ will turn
+a gap in the support of $\mu$ into a sign condition on the angular
+derivative of $\operatorname{Im} F$.
+
+\subsection{Dynamical and analytic inputs}\label{sec:inputs}
+On any closed surface, possibly nonorientable, there is a residual
+subset of $\Met^\infty(M)$ with the following properties. Each
+periodic orbit is hyperbolic or irrationally elliptic, and in the
+elliptic case the first Birkhoff coefficient is nonzero. For any
+hyperbolic periodic orbits $\Gamma,\Delta$, including $\Gamma=\Delta$,
+the weak manifolds $W^s(\Gamma)$ and $W^u(\Delta)$ meet transversely
+wherever they intersect.
+
+Indeed, apply Contreras \cite[Theorem~C(i), p.~764]{Contreras}
+with $k=\infty$. By the convention on p.~763, heteroclinic
+intersections include homoclinic ones. The set $\mathcal G_0$
+defined on pp.~769--770 imposes transversality and a condition on
+the return jet of each closed geodesic and all its multiples.
+The latter is a condition on the $3$-jet, read by truncation as
+on p.~768. In particular the multipliers are simple for every
+iterate. The linearized return is symplectic of dimension two, so
+its multipliers are reciprocal. A root of unity would give a
+repeated eigenvalue $1$ for some power. In the elliptic
+case the nonsingular twist matrix of \cite[(4)]{Contreras} is a
+nonzero scalar.
+
+The exclusion of roots of unity and the intersection condition give
+the Kupka--Smale property of Contreras and Oliveira
+\cite[p.~2]{CO}. For a smooth Kupka--Smale metric on a closed
+oriented surface, their Theorem~A gives a homoclinic point off each
+hyperbolic periodic orbit. The transversality of this intersection
+follows from the case $\Gamma=\Delta$ above.
+
+The proof of \cite[Theorem~C, p.~770]{Contreras} considers orbits
+near a prescribed nonhyperbolic point. We give the local argument
+needed here on a surface. The location matters because we must
+preserve a strict index inequality.
+
+\begin{locallemma}[Hyperbolic cycles near an elliptic point]
+Let $\Phi$ be a smooth area-preserving local diffeomorphism of a
+surface with an irrational elliptic fixed point and nonzero first
+Birkhoff coefficient there. Suppose that whenever $\Phi^q(w)=w$
+with $q\ge1$ and the cycle stays in the chart, $D_w\Phi^q$ has no
+eigenvalue $1$. Then every neighborhood of the fixed point contains
+an entire hyperbolic cycle of $\Phi$ distinct from the fixed point.
+\end{locallemma}
+
+\begin{proof}
+In area coordinates centered at the fixed point the cubic Birkhoff
+normal form \cite[(3)--(4)]{Contreras} reads
+\[
+ \Phi(z)=e^{i(\alpha+b|z|^2/2)}z+E(z),\qquad
+ b\ne0,\qquad E(z)=O(|z|^4),\quad DE(z)=O(|z|^3).
+\]
+For a large positive integer $q$ write $z=\sqrt{2s/q}\,e^{i\theta}$.
+On a fixed compact interval of positive $s$, choose the angular lift
+close to $\theta+\alpha$. The map in these coordinates satisfies
+\[
+ \Phi_q(\theta,s)=(\theta+\alpha+bs/q,s)+O_{C^1}(q^{-3/2}).
+\]
+Indeed, in $w=\sqrt q\,z$ the remainder $\sqrt q\,E(w/\sqrt q)$
+and its first derivatives are of this order. The polar coordinate
+change now takes place on a fixed annulus away from zero.
+
+Start with $s\in J=[\pi/|b|,5\pi/|b|]$ and take the estimate on a
+slightly larger compact interval in $(0,\infty)$. Up to a first
+exit and for at most $q$ steps, the total change of $s$ is bounded
+by $Cq^{-1/2}$, precluding exit for large $q$. On the starting strip,
+\[
+ (\Theta,S)=\Phi_q^q(\theta,s)
+     =(\theta+q\alpha+bs,s)+O_{C^1}(q^{-1/2}).
+\]
+In fact the affine part has constant derivative
+$A=\left(\begin{smallmatrix}1&b/q\\0&1\end{smallmatrix}\right)$.
+Products of up to $q$ step derivatives and the corresponding powers
+of $A$ have norm at most $(1+C/q)^q$. Summing the step errors
+transported by powers of $A$ gives the bound on values. Telescoping
+the derivative product against $A^q$ gives the same bound on
+derivatives.
+
+Choose $p\in\mathbb Z$ with
+$2\pi\le\operatorname{sgn}(b)(2\pi p-q\alpha)\le4\pi$.
+Then $\Theta-\theta-2\pi p$ has opposite signs at the endpoints of
+$J$, and $\Theta_s=b+o(1)$. Its zero set in the strip is a smooth
+$2\pi$-periodic graph $s=h(\theta)$. The radial displacement
+$\delta(\theta)=S(\theta,h(\theta))-h(\theta)$ satisfies
+\[
+ \int_0^{2\pi}\delta(\theta)\,d\theta=0 .
+\]
+To see this, write $z=x+iy$. The form
+$\lambda_q=s\,d\theta=q(x\,dy-y\,dx)/2$ extends over zero with
+differential $q\,dx\wedge dy$. On a small disk mapped into the
+chart by $\Phi$, the difference $\Phi^*\lambda_q-\lambda_q$ is closed by
+area preservation and hence exact. All $q$ steps stay in this disk
+for large $q$. Summing the pullbacks gives exactness for the
+iterate on the annulus. On the graph the angle advances by $2\pi p$,
+so the pullback difference there is $\delta(\theta)\,d\theta$.
+
+At a zero of $\delta$ the iterate fixes the point modulo $2\pi$.
+Differentiating along the graph gives
+$\Theta_\theta-1=-\Theta_s h'$ and
+$\delta'=S_\theta+(S_s-1)h'$. Since the iterate preserves $ds\wedge d\theta$,
+\[
+ 2-\operatorname{tr}(D \Phi_q^q)=\det(D \Phi_q^q-I)
+     =-\Theta_s\,\delta'(\theta).
+\]
+Nondegeneracy excludes $\delta\equiv0$ and makes every zero simple.
+The mean-zero identity therefore gives crossings of both signs.
+Since $\Theta_s$ has constant sign, at one crossing the determinant
+is negative and the trace exceeds two. The least-period return is
+hyperbolic as well, since a power of its derivative is hyperbolic.
+The entire cycle lies at distance $O(q^{-1/2})$ from the origin.
+\end{proof}
+
+For the analytic part of the argument we use the analytic wavefront
+set $\WF_A$ in the sense of H\"ormander
+\cite[Sections~8.4--8.6]{Hormander}. We recall the following facts
+from Strohmaier and Witten \cite[Section~2.3 and Appendix~C]{SW}.
+The analytic wavefront set transforms covariantly under analytic
+diffeomorphisms. For a distribution solving a homogeneous linear
+differential equation with analytic coefficients it lies in the
+characteristic set of the operator. Its absence over an open set
+implies analyticity there. We use the bounded-sequence criterion
+of \cite[Proposition~B.2]{SW} and the following consequence of
+H\"ormander's support theorem \cite[Theorem~8.5.6$'$]{Hormander},
+as stated in \cite[Proposition~D.2]{SW}. If $Z$ is a connected
+real-analytic manifold and $w\in\mathcal D'(Z)$ satisfies
+\begin{equation}\label{eq:unique-continuation}
+ \WF_A(w)\cap\bigl(-\WF_A(w)\bigr)=\varnothing ,
+\end{equation}
+then vanishing on a nonempty open set implies $w=0$ on $Z$.

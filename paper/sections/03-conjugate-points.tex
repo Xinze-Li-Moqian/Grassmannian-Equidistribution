@@ -1,0 +1,360 @@
+\section{Metrics with conjugate points}\label{sec:conjugate}
+
+For a measure satisfying \eqref{eq:conditions}, a gap in the angular
+support around a direction with conjugate points would produce a
+positive Jacobi solution along the entire geodesic. This gives the
+link between base equidistribution and the location of a closed orbit.
+
+\begin{lemma}\label{lem:support}
+Let $g$ be a smooth metric on a closed connected surface and let
+$\mu\in\mathcal P_g$. Every direction whose complete geodesic has
+conjugate points belongs to $\supp\mu$.
+\end{lemma}
+
+\begin{proof}
+Assume first that $M$ is oriented and form $F$ as in
+\eqref{eq:herglotz}. Suppose that $z\notin\supp\mu$ and that
+$\gamma_z$ has conjugate points. The complement of the support is
+open and invariant. Since $F_0=1$ and $F_1=0$, the regularity
+theorem in Section~\ref{sec:fourier} makes $F$ smooth near every
+point of the orbit of $z$.
+
+Around any such point take a product chart $U\times J$ in this
+smooth locus disjoint from the support. For almost every $x\in U$
+we have $\mu_x(J)=0$. By \eqref{eq:disintegration}, for $0<r<1$
+the angular Abel means of $F$ are
+\[
+ 1+2\sum_{k\ge1}r^ka_k(x)e^{ik\theta}
+   =\int\frac{1+r e^{i(\theta-\phi)}}
+              {1-r e^{i(\theta-\phi)}}\,d\mu_x(\phi).
+\]
+The left side tends to $F$ in distributions by rapid decay of
+the test coefficients. On every $J'\Subset J$ the denominator on
+the right stays uniformly away from zero for $\phi\notin J$ as
+$r\uparrow1$. The kernel and its angular derivatives thus converge
+uniformly there. Bounded convergence therefore identifies the limit
+in distributions with the boundary value of the integral on
+$U\times J'$. Both representatives are smooth in the angle for
+almost every $x$. Thus for almost every $x$ the identity and its
+angular derivative hold for every $\theta\in J'$, giving
+\begin{equation}\label{eq:gap}
+ \begin{aligned}
+ F(x,\theta)&=i\int\cot\!\left(\frac{\theta-\phi}{2}\right)
+                                  d\mu_x(\phi),\\
+ V\operatorname{Im} F(x,\theta)
+   &=-\frac12\int\csc^2\!\left(\frac{\theta-\phi}{2}\right)
+                                  d\mu_x(\phi)\le-\frac12 .
+ \end{aligned}
+\end{equation}
+The inequality uses that $\mu_x$ has mass one. By smoothness it
+holds everywhere along the orbit.
+
+Put $h=\operatorname{Im} F$. Since $Xh=0$ in a neighborhood of
+the orbit, $dh$ annihilates $X$ and is transported by the cotangent
+flow there. The calculation in Section~\ref{sec:fourier} shows that
+\[
+ j(t)=-dh_{\varphi_t^g z}(V)
+\]
+solves $j''+K_g(\gamma_z(t))j=0$. By \eqref{eq:gap} it is at least
+$1/2$ for every $t\in\mathbb R$. This contradicts
+\eqref{eq:positive-jacobi} and the negative variation in
+\eqref{eq:index}.
+
+On a nonorientable surface, use the lift of $\mu$ from
+Section~\ref{sec:measures}. Conjugate points lift by local isometry
+and the image of the lifted support lies in $\supp\mu$.
+\end{proof}
+
+\begin{corollary}\label{cor:negative}
+If $g\in\mathcal C$ admits a base-equidistributed sequence of closed
+geodesics, then one member of the sequence has conjugate points
+along its complete geodesic.
+\end{corollary}
+
+\begin{proof}
+Otherwise the length-weighted averages of the probabilities
+\eqref{eq:orbital} are supported on the closed set of directions
+without conjugate points. A weak subsequential limit has the same
+support restriction. It is invariant under the flow and reversal
+and projects to normalized area, contradicting Lemma~\ref{lem:support}
+since $g\in\mathcal C$.
+\end{proof}
+
+\subsection{Analytic rigidity}\label{sec:analytic}
+For analytic metrics we need an analytic version of the one-sided
+wavefront bound in \cite[Corollary~4.3]{BLP}. The boundedness of the
+fiber coefficients allows us to prove it directly.
+
+\begin{lemma}\label{lem:analytic}
+Let $g$ be a real-analytic metric on a closed oriented surface.
+Suppose that $Xu=0$ and that in every local oriented analytic
+angular chart
+\[
+ u(x,\theta)=\sum_{k\ge1}a_k(x)e^{ik\theta},
+ \qquad \sup_{k\ge1}\|a_k\|_{L^\infty(K)}<\infty
+\]
+for each compact subset $K$ of the base chart. Then
+\begin{equation}\label{eq:wavefront}
+ \WF_A(u)\subset
+ \{(z,\xi):\xi(X_z)=0,\ \xi(V_z)>0\}.
+\end{equation}
+Moreover, $u$ is analytic near every direction with a negative
+compactly supported index variation.
+\end{lemma}
+
+\begin{proof}
+We first exclude $\xi(V)<0$. In analytic base and angle coordinates
+take a fixed smooth compactly supported base cutoff $\chi$ equal
+to one near the given base point. Choose angular cutoffs $\psi_N$
+supported in a common compact subinterval, equal to one on a common
+neighborhood of the given angle, with uniformly bounded derivatives
+through order two and
+\[
+ \|\psi_N^{(N+2)}\|_\infty\le C(CN)^N .
+\]
+Indeed, convolve a fixed smooth cutoff with $N$ copies of a unit-mass
+mollifier rescaled to support radius $\varepsilon/N$, for small fixed
+$\varepsilon$. Apply two derivatives to the cutoff and one to each
+mollifier, whose differentiated $L^1$ norm is $O(N)$.
+
+The distributions $u_N=\chi\psi_Nu$ form a bounded set in
+$\mathcal E'$ since two integrations by parts in the angle bound
+their action on a test by a fixed $C^2$ seminorm times
+$C\sum_{k\ge1}k^{-2}$. Use the Fourier phase
+$e^{-i(x\cdot\xi_x+\theta\xi_\theta)}$. The base factor satisfies
+$|\widehat{\chi a_k}|\le\|\chi a_k\|_{L^1}$ uniformly in $k$.
+For the angular factor, integration by parts $N+2$ times for
+$|\tau|\ge1$ and the trivial
+bound otherwise give
+$|\widehat\psi_N(\tau)|\le C(CN)^N(1+|\tau|)^{-N-2}$, increasing
+$C$ if necessary. Thus in a cone $\xi_\theta\le-c|\xi|$, $c>0$,
+\begin{equation}\label{eq:cutoff}
+ \begin{aligned}
+ |\widehat u_N(\xi_x,\xi_\theta)|
+   &\le C(CN)^N\sum_{k\ge1}(1+|\xi_\theta-k|)^{-N-2}\\
+   &\le C'(C'N)^N(1+|\xi|)^{-N}.
+ \end{aligned}
+\end{equation}
+Here $|\xi_\theta-k|\ge c|\xi|+k$. The criterion in
+\cite[Proposition~B.2]{SW} requires a bounded sequence agreeing with
+$u$ near the point and satisfying this conic estimate. A fixed
+smooth base cutoff is admissible because all the decay in this cone
+comes from the angular factor.
+
+Analytic elliptic regularity for $X$ gives
+$\WF_A(u)\subset\{\xi(X)=0\}$. Since each $\varphi_t^g$ is an
+analytic diffeomorphism and $(\varphi_t^g)^*u=u$, covariance makes
+$\WF_A(u)$ invariant under cotangent transport. For
+$(z,\xi)\in\WF_A(u)$ take $\xi_t$ and $j(t)=\xi_t(V)$ as in
+Section~\ref{sec:fourier}. Then $j$ is a nonnegative Jacobi solution
+and cannot vanish together with its derivative. A zero would be a
+minimum, so $j>0$. This proves \eqref{eq:wavefront}.
+
+Over a direction with a negative variation, such a solution is
+impossible by \eqref{eq:positive-jacobi}. Hence there is no analytic
+wavefront covector there. By closedness and conicity, the same
+holds over a neighborhood, and $u$ is analytic on that neighborhood.
+\end{proof}
+
+\begin{proposition}\label{prop:analytic}
+Let $g$ be a real-analytic metric on a closed connected oriented
+surface. Suppose its geodesic flow has a hyperbolic periodic orbit
+$\Gamma$ admitting a negative compactly supported index variation
+and a transverse homoclinic. Then $\mathcal P_g=\{m_g\}$.
+\end{proposition}
+
+\begin{proof}
+For $\mu\in\mathcal P_g$ form $u$ as in \eqref{eq:positive-modes}.
+Lemma~\ref{lem:analytic} makes $u$ analytic near $\Gamma$. It is
+analytic on the flow saturation of this neighborhood, since flow
+maps are analytic and preserve $u$ as a distribution. Invariance
+is therefore a pointwise identity there. Write $c$ for the value
+on $\Gamma$. Both $W^s(\Gamma)$ and $W^u(\Gamma)$ lie in the
+saturation, and $u=c$ on them by convergence to $\Gamma$ in forward
+and backward time, respectively.
+
+Take an analytic transverse section $\Sigma$ through $p\in\Gamma$.
+Its local return is analytic by the implicit function theorem.
+By the analytic stable manifold theorem
+\cite[Theorem~3.1]{AbbondandoloMajer}, choose analytic coordinates
+on $\Sigma$ with $p=(0,0)$ and the local stable curve given by
+$y=0$. If the germ of $u|_\Sigma-c$ at $p$ is nonzero, its
+convergent power series gives
+\[
+ u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0 .
+\]
+Successive returns of the forward tail of the transverse homoclinic
+give distinct points $(x_n,0)\to(0,0)$, $x_n\ne0$, at which global
+unstable arcs cross the local stable curve transversely. Along each
+arc $u=c$. Dividing by $y^m$ off the stable curve and taking the
+limit at the crossing gives $B(x_n,0)=0$. This contradicts the
+one-variable analytic identity theorem. The argument allows negative
+multipliers and complex-valued $u$.
+
+Thus $u=c$ in an open flow box. By \eqref{eq:wavefront}, $u-c$
+satisfies \eqref{eq:unique-continuation} on the connected analytic
+manifold $S_gM$, so $u\equiv c$. Its zeroth mode vanishes, hence
+$c=0$. The negative modes of $\mu-m_g$ are conjugates of the positive
+ones, and its zeroth mode is zero. Therefore $\mu=m_g$.
+\end{proof}
+
+\subsection{Density and the category argument}\label{sec:density}
+
+\begin{proposition}\label{prop:density}
+The set $\{g\in\mathcal C:\mathcal P_g=\{m_g\}\}$ is dense in
+$\mathcal C$.
+\end{proposition}
+
+\begin{proof}
+Let $\mathcal U$ be a nonempty relatively open subset of $\mathcal C$.
+By Section~\ref{sec:measures} it is open in $\Met^\infty(M)$,
+a Baire space since it is an open subset of the Fr\'echet space of
+smooth symmetric two-tensors. Choose $g_0\in\mathcal U$ in both the
+residual set of Section~\ref{sec:inputs} and that of
+\cite[Theorem~1.1]{LiStaffa}. The latter supplies a base-equidistributed
+sequence, also for continuous tests by uniform approximation.
+
+By Corollary~\ref{cor:negative} and \eqref{eq:index}, there are a
+periodic unit vector $z$, a compact interval $[a,b]$ and
+$f\in C_c^\infty((a,b))$ such that
+\[
+ \int_a^b\bigl(|f'(t)|^2-K_{g_0}(\gamma_z(t))f(t)^2\bigr)\,dt<0 .
+\]
+Keep $[a,b]$ and $f$ fixed. The inequality holds throughout a
+neighborhood of $(g_0,z)$ in the $C^2$ metric and initial vector
+topologies by Section~\ref{sec:measures}. The interval may span
+several periods, and a parallel unit normal along it suffices even
+for a one-sided geodesic.
+
+If $z$ is hyperbolic, mark it on its orbit. Otherwise take a small
+transverse disk through $z$ and the local return near the prime
+period. The return preserves the area given by the restriction of
+$d\lambda$ for the geodesic contact form $\lambda$
+\cite[pp.~766--767]{Contreras}. Indeed, the variable return time
+contributes only a flow-direction term, annihilated by $d\lambda$.
+At any cycle the derivative of a closing iterate represents the
+linearized flow modulo the flow direction at the sum of the return
+times. This sum is a positive multiple of the prime period of the
+resulting closed orbit. Thus Section~\ref{sec:inputs} gives
+nondegeneracy for every closing iterate, and a hyperbolic cycle gives
+a hyperbolic flow orbit. By the local lemma in that section choose
+a hyperbolic periodic point on the disk close enough to $z$ for the
+same index inequality to hold. Mark this point on its orbit.
+In either case let $\Gamma$ be the marked hyperbolic orbit.
+
+If $M$ is nonorientable, pass to its connected orientation double
+cover with the pullback of $g_0$. We check the Kupka--Smale property
+for this particular metric. Over a prime orbit of period $T$ the
+time-$T$ map permutes the two points above a mark. Thus there are
+two lifts of prime period $T$ or one of prime period $2T$, and every
+periodic orbit upstairs arises this way. The lifted return germs
+are conjugate to the downstairs return or its square. No multiplier
+upstairs is a root of unity, and hyperbolicity is preserved in both
+directions. A hyperbolic return and its square have the same local
+stable and unstable germs. Transport by the flow therefore identifies
+the corresponding tangent planes under the covering on the global
+manifolds. Transversality follows from Section~\ref{sec:inputs} even
+for distinct lifts projecting to the same orbit. Choose a lift of
+$\Gamma$ through a lift of its mark. Its index test is unchanged
+by local isometry.
+
+On the resulting oriented surface, which is $M$ itself if orientable,
+the metric is smooth and Kupka--Smale. Contreras and Oliveira
+\cite[Theorem~A]{CO} give a homoclinic point off the chosen orbit.
+The intersection is transverse by the equal-orbit case of the
+Kupka--Smale condition.
+
+Only the marked hyperbolic orbit, its strict index inequality and
+this transverse intersection are needed from now on. All three persist
+under sufficiently small $C^2$ perturbations downstairs. Pullback to
+the fixed cover is continuous. By the geodesic equation the vector
+fields vary in $C^1$, and so do the return maps on fixed transverse
+sections by the implicit function theorem. On a section at the
+mark the hyperbolic fixed point continues, retaining the strict
+inequality.
+
+For continuity of the stable arcs in the $C^1$ topology, we use
+the sequence construction of \cite[Sections~2--3]{AbbondandoloMajer}.
+Recenter each return $\Phi$ at the continued fixed point. Write
+$c_0$ for the space of null sequences $x=(x_j)_{j\ge0}$ in the
+section coordinates, with the supremum norm.
+
+On a neighborhood of zero in $c_0$ consider the map
+\[
+ x\longmapsto\bigl(\operatorname{pr}^s x_0,\,
+                   (x_{j+1}-\Phi(x_j))_{j\ge0}\bigr)
+\]
+where $\operatorname{pr}^s$ projects onto the original
+stable space $E^s$ along the unstable space. The map into
+$E^s\times c_0$ is $C^1$ jointly in $x$ and the $C^1$ map $\Phi$
+fixing zero, by uniform continuity of $D\Phi$ on a closed disk.
+At the original return and the zero sequence the derivative in $x$
+is invertible. One solves the stable recurrence forward from the
+prescribed stable component and the unstable recurrence backward
+from infinity, with geometrically summable bounds in both directions.
+Setting the sequence component of the image to zero, the implicit
+function theorem gives the local stable arc of initial points, varying
+continuously in $C^1$. Apply the same argument to inverse returns
+for the unstable arc.
+
+In a section through the homoclinic point disjoint from the orbit,
+the two crossing arcs are obtained by following
+pieces of these local manifolds for finite forward and backward times
+and projecting along the flow. Their transverse crossing persists
+away from the continued orbit.
+
+Since $M$ is compact, a basic smooth neighborhood imposes only
+finitely many derivative bounds. Choose a finite $r\ge2$ and a $C^r$
+ball about $g_0$ small enough for the preceding persistence and with
+all its smooth metrics in $\mathcal U$. By Whitney
+\cite[Section~8, Theorem~1]{Whitney} choose a compatible analytic
+structure and analytic embedding $\iota:M\hookrightarrow\mathbb R^N$.
+Identify $T_xM$ with its image and let $P_x$ be orthogonal projection
+onto it. Since $v=\sum_j d\iota_j(v)P_xe_j$ for a tangent vector $v$,
+\[
+ g_0=\sum_{j,k}a_{jk}\,d\iota_j\otimes d\iota_k,\qquad
+ a_{jk}(x)=g_0(P_xe_j,P_xe_k).
+\]
+Approximate the coefficients for $j\le k$ in $C^r$ by analytic
+functions \cite[Section~8, Theorem~2(a),(d)]{Whitney} and extend by
+symmetry. For a sufficiently close approximation the resulting tensor
+$g$ is positive definite and lies in the ball. Its pullback, when
+needed, is analytic in the lifted atlas.
+
+Proposition~\ref{prop:analytic} gives uniqueness on the oriented
+surface. In the double cover case, the probability lift of every
+$\mu\in\mathcal P_g$ from Section~\ref{sec:measures} must therefore
+equal $m_{\widehat g}$. Pushing down gives $\mu=m_g$. Thus
+$g\in\mathcal U$ and $\mathcal P_g=\{m_g\}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:rigidity}]
+For each $n\ge1$ the set
+\[
+ B_n=\{g\in\Met^\infty(M):d_w(\mu,m_g)\ge1/n
+                   \text{ for some }\mu\in\mathcal P_g\}
+\]
+is closed by compactness of $\Prob(Y)$, the closed graph property
+in Section~\ref{sec:measures} and weak continuity of $m_g$.
+Consequently
+\[
+ \{g:\mathcal P_g=\{m_g\}\}
+   =\bigcap_{n\ge1}\bigl(\Met^\infty(M)\setminus B_n\bigr)
+\]
+is a $G_\delta$, dense in $\mathcal C$ by
+Proposition~\ref{prop:density}.
+
+At any such metric, let $\{\gamma_j\}$ be base-equidistributed.
+Form the length-weighted averages
+\begin{equation}\label{eq:averages}
+ \frac{\sum_{j=1}^N\ell_g(\gamma_j)\,\eta_{\gamma_j}}
+      {\sum_{j=1}^N\ell_g(\gamma_j)} .
+\end{equation}
+Each average is invariant under the geodesic flow and reversal.
+Its projection to $M$ converges to normalized area by base
+equidistribution. Thus every weak subsequential limit satisfies
+\eqref{eq:conditions} and equals $m_g$. Compactness gives convergence
+of the whole sequence. Under $(x,v)\mapsto(x,[v])$ the two
+directions in \eqref{eq:orbital} have the same image. Pushing
+\eqref{eq:averages} forward therefore proves \eqref{eq:grassmannian}.
+\end{proof}

@@ -1,0 +1,140 @@
+\section{Proof of the main theorem}\label{sec:conclusion}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:individual}]
+Hopf's theorem \cite[p.~47]{Hopf} states that a closed surface
+without conjugate points has nonpositive total curvature, with
+equality only if its Gaussian curvature vanishes identically.
+The nonorientable case also follows on the orientation cover.
+By Gauss--Bonnet, $\mathcal N$ is empty if $\chi(M)>0$ and consists
+of the flat metrics if $\chi(M)=0$. Flat metrics have empty smooth
+interior. Indeed, for a smooth nonconstant $f$ and flat $g$, the
+curvature of $e^{2\varepsilon f}g$ is
+$-\varepsilon e^{-2\varepsilon f}\Delta_g f$, which is nonzero
+somewhere for every $\varepsilon\ne0$. Thus $\mathcal O$ is empty
+if $\chi(M)\ge0$. Section~\ref{sec:selection} proves the theorem in
+all remaining cases.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+On $\mathcal C$, intersect the residual set of
+Theorem~\ref{thm:rigidity} with the residual set of Li and Staffa
+\cite[Theorem~1.1]{LiStaffa}. For every metric in the intersection
+the resulting base-equidistributed sequence satisfies
+\eqref{eq:grassmannian}.
+
+On $\mathcal O$, Theorem~\ref{thm:individual} gives a residual set
+of metrics with individual convergence \eqref{eq:individual}.
+Fix one of these metrics. The sum of the lengths tends to infinity
+since a nonconstant closed geodesic of a fixed compact metric has
+a positive length lower bound given by the injectivity radius.
+For each continuous test, split the average \eqref{eq:averages}
+into a fixed finite initial part and a tail on which the normalized
+orbit errors are uniformly small. The initial part has vanishing
+relative weight, so the averages converge to $m_g$. Projection to
+$G_1(M)$ gives \eqref{eq:grassmannian}.
+
+Finally, $\mathcal C\cup\mathcal O=
+\Met^\infty(M)\setminus\partial\mathcal N$ is open and dense.
+A relatively meagre subset of either open set is meagre in the
+ambient space. The two exceptional sets together with the nowhere
+dense boundary $\partial\mathcal N$ are therefore meagre. Take
+$\mathcal R$ to be a dense $G_\delta$ in their complement.
+Since $\Lambda_g$ has full support, a nonnegative continuous test
+supported in any given nonempty open set and positive somewhere
+there has positive limiting average. Thus the tangent-line lifts
+are dense in $G_1(M)$.
+\end{proof}
+
+\medskip
+\noindent\textit{Individual approximation without focal points.}
+We justify the assertion in Section~\ref{sec:previous} for a fixed
+metric without focal points on a closed surface with $\chi(M)<0$.
+Assume first that $M$ is oriented, so its genus is greater than one.
+Gelfert and Ruggiero \cite[Theorem~A and Theorem~5.1(i),(iv),(vii)]{GR}
+construct a time-preserving quotient of the geodesic flow which is
+expansive and topologically mixing and has local product structure
+on a compact metric space.
+
+The fibers of the quotient are singletons or compact intervals.
+Indeed, by \cite[Theorem~3.2, Lemmas~3.4--3.5 and Definition~4.1]{GR}
+a nontrivial fiber is the projection of a transverse interval of
+parallel vectors cut out by a horosphere in a maximal flat strip.
+This projection is injective. A deck transformation identifying two
+of the vectors would preserve the strip and its longitudinal
+direction. Since the vectors are on the same transverse interval,
+its longitudinal shift would be zero. Its action on that interval
+would then have a fixed point, impossible for a nonidentity deck
+transformation. If a point of the quotient has period $T>0$, the
+time-$T$ map preserves its fiber and has a fixed point there by the
+interval fixed point theorem. In particular the quotient flow has
+no stationary points, since one would give arbitrarily short
+positive periods upstairs.
+
+The set of quotient points whose fibers have positive diameter is
+Borel, since those with diameter at least $1/n$ form a closed set
+for each $n$. By \cite[Lemma~3.7 and Corollary~3.8]{GR} its preimage
+lies in countably many periodic flat strips. The parallel vectors
+of each strip form a two-dimensional set of $m_g$-measure zero.
+
+By \cite[Section~6.1, Corollary~6.4]{GR} the quotient has periodic
+specification. We explain why this gives approximation of the image
+of $m_g$ by single periodic probabilities. Fix finitely many
+continuous tests, a shadowing tolerance $\delta$ and a corresponding
+transition time $T>\delta$. By invariance the desired integrals
+are the mean of the vectors of time averages over intervals of
+length $L$, with initial point distributed according to the image
+of $m_g$. Approximate this mean by an equally weighted average of
+$k\ge3$ such vectors, using compactness and rational approximation
+of finite convex weights, with repetitions allowed.
+
+Apply specification with $k$ blocks of length $L+T$ starting at zero.
+The shadowing intervals have length $L$, successive gaps are
+$T\pm\delta$, and the period differs from $k(L+T)$ by at most
+$k\delta$. The final endpoint can therefore differ from the period
+by at most $T+2k\delta$. For each test, the error in replacing the
+finite average by the periodic average is bounded by its modulus of
+continuity at $\delta$ plus $O((T+\delta)/L)$ times its uniform
+norm, independently of $k$. Taking $\delta$ small and then $L$ large
+gives the claimed weak approximation.
+
+Lift the periodic probabilities by the periodic points just obtained.
+Time preservation ensures that their projections are the prescribed
+probabilities. Every weak limit of the lifts projects to the image of
+$m_g$ and hence equals $m_g$ by disintegration, since almost every
+fiber for this image measure is a singleton. On a nonorientable
+surface apply the argument to the orientation cover and project its
+periodic orbits. In either case symmetrization preserves the limit.
+
+\begin{corollary}\label{cor:sphere}
+For every smooth metric on $S^2$ or $\mathbb{RP}^2$, every
+base-equidistributed sequence of closed geodesics is
+Grassmannian-equidistributed.
+\end{corollary}
+
+\begin{proof}
+For $M=S^2$ and $\mu\in\mathcal P_g$ put $u=\mu-m_g$, as a
+distribution relative to $m_g$. Then $Xu=0$ and $u_0=u_1=0$.
+As in \cite[Lemmas~2.2 and~5.2]{BLP}, the operator $\eta_-$ on
+$\Omega_k$ is injective for $k\ge1$ since the sphere has no
+nonzero holomorphic $k$-differentials. Elliptic regularity gives
+the same injectivity on distributions. Starting at $k=1$ in
+\eqref{eq:fourier} and proceeding by induction gives $u_k=0$
+for all $k>0$. The negative modes vanish by conjugation.
+This part of the proof of \cite[Lemma~5.2]{BLP} uses no curvature
+assumption. Thus $\mathcal P_g=\{m_g\}$ for every metric on $S^2$,
+and the same holds on $\mathbb{RP}^2$ by the lift in
+Section~\ref{sec:measures}. The weak-limit argument following
+\eqref{eq:averages} proves the corollary.
+\end{proof}
+
+\begin{remark}\label{rem:torus}
+On a flat torus, take normalized area times the probability giving
+mass $1/2$ to each of two fixed opposite directions in a parallel
+frame. This measure satisfies \eqref{eq:conditions} and differs from
+$m_g$. Thus uniform base projection alone need not determine a
+reversal-symmetric invariant probability. In negative Euler
+characteristic, Proposition~\ref{prop:angular} uses both the base
+projection and the endpoint current. This distinction is why the
+selection argument for Theorem~\ref{thm:individual} seeks a
+particular sequence.
+\end{remark}

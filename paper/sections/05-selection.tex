@@ -1,0 +1,225 @@
+\section{The interior of the set without conjugate points}\label{sec:selection}
+
+Continue to assume $\chi(M)<0$. A free homotopy class determines
+a current independently of the metric. To control the base projection
+of its orbital measure we differentiate the length of the class.
+Inside $\mathcal O$ this is possible for every nontrivial class,
+including powers.
+
+\begin{lemma}\label{lem:minimizing}
+For a metric without conjugate points, every closed geodesic minimizes
+length in its free homotopy class.
+\end{lemma}
+
+\begin{proof}
+Lift a period-$T$ geodesic to an axis of a deck transformation
+$\delta$, and let $x$ lie on the axis. A competitor of length $B$
+in the class lifts, after a choice of lift and orientation, from
+some $y$ to $\delta y$. Concatenate $n$ translates of that path.
+Global minimization on the cover gives
+\[
+ nT=d_g(x,\delta^n x)\le 2d_g(x,y)+nB .
+\]
+Divide by $n$ and let $n\to\infty$. The argument includes iterates
+and orientation-reversing deck transformations.
+\end{proof}
+
+\begin{lemma}\label{lem:nondegenerate}
+For every $g\in\mathcal O$, each nontrivial free homotopy class has
+a unique closed geodesic up to reparametrization. Every closed
+geodesic and every iterate is nondegenerate modulo reparametrization.
+\end{lemma}
+
+\begin{proof}
+Existence follows by length minimization. A minimizing sequence
+parametrized at constant speed has a uniformly convergent subsequence
+by compactness. Sufficiently close loops are freely homotopic via
+short joining segments. The limit thus remains in the class, minimizes
+length by lower semicontinuity, and after arclength parametrization
+is a geodesic by local shortening.
+
+Two geodesic representatives have the same length by
+Lemma~\ref{lem:minimizing}. If their traces differ, relabel them
+so that a point of the first trace lies off the second. Take a
+smooth $f\ge0$ positive there and supported away from the second
+trace. For small $\varepsilon>0$ the metric $e^{-2\varepsilon f}g$
+still lies in $\mathcal O$. The second curve remains a geodesic
+of unchanged length, while the first is now a shorter competitor,
+contradicting Lemma~\ref{lem:minimizing} for the perturbed metric.
+
+A primitive closed geodesic has only finitely many self-intersections,
+all transverse. Equal tangent vectors at two distinct parameters
+modulo the period would give a shorter period. Opposite vectors
+would force the two parametrizations running toward each other
+to agree, giving zero velocity at the midpoint. Thus self-pairs
+are isolated by transversality, and they stay away from the diagonal
+by local embeddedness and compactness. On identical traces one can
+therefore match tangent vectors at a regular point after a shift
+and possibly reversal. Uniqueness of the geodesic equation gives
+the same primitive orbit and equality of lengths fixes the traversal
+multiplicity.
+
+For nondegeneracy, take a Fermi coordinate box $(s,r)$ meeting the
+primitive trace in a single embedded arc. Choose a smooth function
+supported in the box with
+$f(s,r)=-r^2\chi(s)/2$ near the trace, where $\chi\ge0$ is nonzero
+and compactly supported inside the arc. Along the entire curve
+$f=df=0$, and $\Delta_g f=-\chi$ on the arc, using
+$\Delta_g=\operatorname{div}_g\nabla$. Thus for
+$g_\varepsilon=e^{2\varepsilon f}g$ the arclength and connection
+on the curve are unchanged. The curvature formula
+\[
+ K_{g_\varepsilon}
+   =e^{-2\varepsilon f}\bigl(K_g-\varepsilon\Delta_g f\bigr)
+\]
+increases the curvature there by $\varepsilon\chi$, extended by
+zero elsewhere on the trace.
+
+If some iterate were degenerate, it would carry a nonzero periodic
+normal Jacobi field $J$. Indeed the normal initial data of such fields
+are the fixed vectors of the linearized return, and the only periodic
+tangential Jacobi fields generate reparametrization. The periodic
+index form on $J$ is zero by integration by parts. The boundary
+terms cancel also on a one-sided geodesic, where the scalar
+coefficient in a parallel normal frame and its derivative are both
+antiperiodic. For the new metric the same periodic field satisfies
+\begin{equation}\label{eq:periodic-index}
+ I_{g_\varepsilon}(J,J)=-\varepsilon\int\chi\,|J|^2\,ds<0 ,
+\end{equation}
+with the integral over all traversals. A nonzero Jacobi field
+cannot vanish on an interval. For sufficiently small positive
+$\varepsilon$ we still have $g_\varepsilon\in\mathcal O$, and the
+curve is still a geodesic. Its length minimality in the class
+precludes negative second variation along a periodic normal field.
+This proves the assertion for every iterate.
+\end{proof}
+
+For a closed-curve current $c$ denote its geodesic representative at
+$h\in\mathcal O$ by $\gamma_c(h)$, including multiplicity. Since the
+linearized return has no eigenvalue one, the implicit function theorem
+on a transverse section continues the marked geodesic, using the return
+near the prescribed period even for a power. The orbit and period
+depend continuously on the metric and smoothly in smooth
+finite-dimensional families. The class is locally constant, so
+uniqueness identifies the local branches up to parametrization.
+In the family
+\begin{equation}\label{eq:conformal-family}
+ g_t=e^{2\sum_{i=1}^m t_i f_i}g
+\end{equation}
+with smooth real $f_i$ and $g_t\in\mathcal O$, the first variation is
+\begin{equation}\label{eq:length-variation}
+ \partial_{t_i}\ell_{g_t}(c)=\int_{\gamma_c(g_t)} f_i\,ds_{g_t}.
+\end{equation}
+The curve variation vanishes by stationarity, while the metric
+variation $2f_i g_t$ contributes $f_i$ per unit of arclength.
+The argument applies separately to each $c$ and requires no common
+continuation neighborhood for infinitely many curves.
+
+\begin{proposition}\label{prop:selection}
+Each $g\in\mathcal O$ admits metrics $h_j\in\mathcal O$ and
+closed $h_j$-geodesics $\gamma_j$ with
+\[
+ h_j\longrightarrow g\ \text{smoothly},\qquad
+ \eta_{\gamma_j}\rightharpoonup m_g .
+\]
+\end{proposition}
+
+\begin{proof}
+By the density theorem of Section~\ref{sec:currents}, choose
+individual closed-curve currents $c_n$ with
+\begin{equation}\label{eq:approx-current}
+ w_nc_n\longrightarrow C_g,\qquad w_n>0 .
+\end{equation}
+Keep these classes and weights fixed as the metric varies. The
+weighted length functions $F_n(h)=w_n\ell_h(c_n)$ satisfy
+\begin{equation}\label{eq:length-limit}
+ F_n(h)\longrightarrow\ell_h(C_g)
+\end{equation}
+for every $h\in\mathcal N$ by \eqref{eq:length-current} and
+continuity of intersection. We select metrics at which the first
+derivatives in \eqref{eq:length-variation} control finitely many
+base integrals simultaneously.
+
+Fix smooth real functions $f_1,\ldots,f_m$ with $f_1=1$. Choose a
+closed ball $B_r$ of positive radius centered at zero in $\mathbb R^m$
+so small that \eqref{eq:conformal-family} lies in $\mathcal O$ on an
+open neighborhood of $B_r$. Convergence in \eqref{eq:length-limit}
+is uniform on this ball. Indeed, compare the lengths of the same
+curve in two metrics and minimize in the class in both directions
+using Lemma~\ref{lem:minimizing}. This gives
+\begin{equation}\label{eq:log-comparison}
+ |\log F_n(g_t)-\log F_n(g_a)|
+   \le\left\|\sum_{i=1}^m(t_i-a_i)f_i\right\|_\infty .
+\end{equation}
+Since $F_n(g)\to A_g>0$, we have uniform boundedness and
+equicontinuity, so pointwise convergence on the compact ball is
+uniform.
+
+The length bound \eqref{eq:conformal-bound} suggests subtracting
+its right side and enforcing a strict maximum at the origin in the
+limit. Put
+\begin{equation}\label{eq:penalty}
+ Q_n(t)=F_n(g_t)-\int_M e^{\sum_i t_i f_i}\,dA_g-|t|^2 .
+\end{equation}
+The uniform limit satisfies
+\[
+ Q(t)=\ell_{g_t}(C_g)-\int_M e^{\sum_i t_i f_i}\,dA_g-|t|^2
+      \le-|t|^2,\qquad Q(0)=0.
+\]
+Thus any maximizers $t_n$ of $Q_n$ on $B_r$ tend to zero, since
+every limit point maximizes $Q$. They are interior for large $n$.
+Differentiating \eqref{eq:penalty} there and using
+\eqref{eq:length-variation} gives, for $1\le i\le m$,
+\begin{equation}\label{eq:moments}
+ w_n\int_{\gamma_{c_n}(g_{t_n})} f_i\,ds_{g_{t_n}}
+ =\int_M f_i e^{\sum_j(t_n)_j f_j}\,dA_g+2(t_n)_i
+ \longrightarrow\int_M f_i\,dA_g .
+\end{equation}
+
+Choose a countable uniformly dense family of smooth real tests
+in $C(M)$ starting with $1$. For the first $m$ tests shrink the
+ball so that every metric in it differs from $g$ by less than
+$1/m$ in the first $m$ seminorms defining the smooth topology.
+Choose strictly increasing indices $n(m)$ for which the first $m$
+errors in \eqref{eq:moments} are less than $1/m$. Denote the
+selected metrics by $h_m$, their geodesics by $\gamma_m$ and the
+weighted measures by $\nu_m=w_{n(m)}\nu_{\gamma_m}$.
+Then $h_m\to g$ smoothly. The constant test gives
+$\nu_m(Y)\to A_g$, so uniform density gives convergence on all
+base tests. Together with \eqref{eq:approx-current} we have
+\begin{equation}\label{eq:diagonal}
+ \pi_*\nu_m\rightharpoonup dA_g,\qquad
+ \mathcal C_{h_m}(\nu_m)=w_{n(m)}c_{n(m)}\longrightarrow C_g .
+\end{equation}
+
+The bounded masses give weak subsequential compactness on $Y$.
+Any limit $\nu$ is invariant for $g$ by \eqref{eq:invariance-limit},
+is reversal symmetric and projects to $dA_g$.
+Lemma~\ref{lem:current-continuity} and \eqref{eq:diagonal} give
+$\mathcal C_g(\nu)=C_g$. Proposition~\ref{prop:angular} now forces
+$\nu=L_g$. Thus the whole sequence converges to $L_g$.
+Dividing by total mass cancels the weights and yields
+$\eta_{\gamma_m}\rightharpoonup L_g/A_g=m_g$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:individual} when $\chi(M)<0$]
+For $k\ge1$ put
+\[
+ E_k=\{h\in\mathcal O:\text{some closed }h\text{-geodesic }\gamma
+                  \text{ satisfies }d_w(\eta_\gamma,m_h)<1/k\}.
+\]
+Each $E_k$ is open in $\mathcal O$. By Lemma~\ref{lem:nondegenerate}
+the witnessing orbit continues, and both its normalized orbital
+measure and $m_h$ vary continuously. Each $E_k$ is dense by
+Proposition~\ref{prop:selection}, since $m_{h_j}\rightharpoonup m_g$
+along the approximating metrics there. Hence $\bigcap_k E_k$ is
+residual in $\mathcal O$.
+
+At a fixed metric $g$ in this intersection choose one witnessing
+orbit for each $k$. Their probabilities converge to $m_g$.
+A fixed geometric image determines one symmetrized probability,
+independent of orientation and iteration, and this probability is
+singular with respect to $m_g$. Thus no image occurs infinitely often.
+Pass to a subsequence with distinct images and to primitive
+representatives to obtain \eqref{eq:individual}.
+\end{proof}

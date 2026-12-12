@@ -1,0 +1,198 @@
+\section{Introduction}\label{sec:intro}
+
+A closed geodesic on a surface assigns a length to each disk it
+meets. How is that length distributed among tangent lines in the disk?
+For a generic smooth Riemannian metric on a closed surface, Li and
+Staffa \cite[Theorem~1.1]{LiStaffa} and Liu and Liu
+\cite[Theorem~1.4]{LiuLiu} proved that a sequence of closed geodesics
+can distribute its cumulative length according to area. We prove
+that one can choose the sequence so that, in addition, the tangent
+lines are uniformly distributed in angle over every disk.
+
+Let $M$ be a closed connected smooth surface. Write $\Met^\infty(M)$
+for the space of smooth Riemannian metrics with the $C^\infty$ topology
+and $G_1(M)$ for the bundle of pairs $(x,P)$ with $x\in M$ and $P$ an
+unoriented line in $T_xM$. For $g\in\Met^\infty(M)$, let $dA_g$ be
+area measure and $A_g=\Area_g(M)$. Denote by $m_g$ the Liouville
+probability on the unit tangent bundle $S_gM$ and by $\Lambda_g$ its
+image under $(x,v)\mapsto(x,[v])$, where $[v]$ is the line spanned
+by $v$. If $v_\theta$ is the unit vector of angle $\theta$ in a local
+orthonormal frame, then
+\begin{equation}\label{eq:liouville}
+ dm_g=\frac{dA_g}{A_g}\,\frac{d\theta}{2\pi},
+ \qquad
+ \int_{G_1(M)} H\,d\Lambda_g
+ =\frac{1}{A_g}\int_M\frac{1}{\pi}\int_0^\pi
+     H(x,[v_\theta])\,d\theta\,dA_g(x).
+\end{equation}
+Both formulas are independent of the frame, including its orientation.
+
+\begin{theorem}\label{thm:main}
+Let $M$ be a closed connected smooth surface, possibly nonorientable.
+There exists a residual subset $\mathcal R\subset\Met^\infty(M)$
+such that for every $g\in\mathcal R$ there is a sequence of nonconstant
+closed $g$-geodesics $\{\gamma_j\}_{j\ge1}$ satisfying
+\begin{equation}\label{eq:grassmannian}
+ \lim_{N\to\infty}
+ \frac{\displaystyle\sum_{j=1}^N\int_0^{\ell_g(\gamma_j)}
+   H\bigl(\gamma_j(s),[\dot\gamma_j(s)]\bigr)\,ds}
+      {\displaystyle\sum_{j=1}^N\ell_g(\gamma_j)}
+ =\int_{G_1(M)}H\,d\Lambda_g
+ \qquad \text{for every } H\in C(G_1(M)).
+\end{equation}
+Here each geodesic is parametrized by $g$-arclength. In particular,
+the tangent-line lifts of closed geodesics are dense in $G_1(M)$.
+\end{theorem}
+
+All the geodesics in \eqref{eq:grassmannian} belong to one metric.
+Repetitions and self-intersections are allowed, and each traversal
+contributes its full length. For instance, in a smoothly bounded disk
+$D$ with a local orthonormal frame, the fraction of total length
+spent in $D$ with line angle in an interval $I$ modulo $\pi$ tends
+to $\Area_g(D)|I|/(\pi A_g)$. This follows by approximation since
+the boundary of the test set is $\Lambda_g$-null.
+
+We call a sequence \emph{base-equidistributed} if
+\eqref{eq:grassmannian} holds for tests depending only on $x$.
+The right side then equals the normalized area integral.
+By uniform approximation it suffices to test smooth functions on
+$M$, since the averages have mass one.
+
+\subsection{Relation with previous results}\label{sec:previous}
+Marques, Neves and Song \cite[Introduction, final paragraph]{MNS}
+asked whether their equidistribution theorem for embedded minimal
+hypersurfaces in ambient dimensions three through seven extends to
+the Grassmannian bundle. Theorem~\ref{thm:main} answers the
+two-dimensional analogue for immersed closed geodesics. In dimensions
+three through six, De Rosa and Halavati \cite[Theorem~1.3]{DeRosaHalavati}
+obtain Grassmannian equidistribution at a fixed metric for embedded
+hypersurfaces stationary for a sequence of elliptic anisotropies
+converging smoothly to the area integrand.
+
+For a fixed cooriented contact structure on a closed three-manifold,
+Irie \cite[Theorem~1.1 and Corollary~1.4]{Irie} proved equidistribution
+in phase space for generic contact forms. In the paragraph following
+their Theorem~1.2, Liu and Liu \cite[pp.~3--4]{LiuLiu} observe that
+for generic symmetric Finsler metrics $F$ the convergence of
+$1$-currents in their equation (1.1) extends to all smooth tests
+on the unit cotangent bundle $S_F^*M$ satisfying $f(x,p)=f(x,-p)$.
+Their Riemannian closed-geodesic theorem uses tests on the base.
+Genericity among contact forms or among symmetric Finsler metrics
+need not restrict to genericity among Riemannian metrics.
+
+Contreras, Knieper, Mazzucchelli and Schulz
+\cite[pp.~1699--1700]{CKMS} pointed out that for generic Riemannian
+metrics both equidistribution in the unit tangent bundle and density
+of periodic directions were open. Theorem~\ref{thm:main} gives the
+former by counting both orientations with equal weight. Indeed, for
+$\phi\in C(S_gM)$ one takes
+$H(x,[v])=\bigl(\phi(x,v)+\phi(x,-v)\bigr)/2$ in
+\eqref{eq:grassmannian}. In particular, periodic directions are
+dense in $S_gM$.
+
+One way to recover angular information from base equidistribution is
+to show that projection to $M$ determines the limiting measure.
+Flaminio \cite{Flaminio} proved this injectivity for even invariant
+distributions on the positively curved two-sphere, as recalled by
+Bohr, Lefeuvre and Paternain \cite[Section~1.2]{BLP}. Their proof
+of \cite[Lemma~5.2]{BLP} gives injectivity on the two-sphere without
+a curvature restriction. See Corollary~\ref{cor:sphere} for the
+consequence on $S^2$ and $\mathbb{RP}^2$.
+
+Katok, Knieper and Weiss \cite[Conjecture~3]{KKW} asked whether
+Liouville measure is the only invariant probability projecting to
+normalized volume on a compact negatively curved manifold.
+Han \cite[Theorem~1.1]{Han} proved this in dimension two, more
+generally on connected complete oriented surfaces of finite area
+with ergodic Liouville measure. No symmetry under velocity reversal
+is needed in his theorem. Together with the ergodicity theorem of
+Rodriguez Hertz, Rodriguez Hertz and Wu \cite[Theorem~1.1]{RHW}, this
+gives uniqueness on closed surfaces of nonpositive curvature and
+negative Euler characteristic, by passage to the orientation cover
+when necessary. In these cases every base-equidistributed sequence
+satisfies \eqref{eq:grassmannian}. Theorem~\ref{thm:rigidity} below
+uses reversal symmetry, automatic for the measures associated with
+tangent lines. It makes the first angular Fourier mode vanish, a
+property we use in the transport equation. We make no ergodicity
+assumption.
+
+For each fixed metric without focal points on a closed surface of
+negative Euler characteristic, individual periodic orbit probabilities
+approximate $m_g$, even before symmetrization. This includes all
+nonpositively curved metrics on such a surface. We give the deduction
+from Gelfert and Ruggiero \cite{GR} in Section~\ref{sec:conclusion}.
+
+\subsection{Two open sets of metrics}\label{sec:strategy}
+Why should an area constraint control the angles? On a geodesic with
+conjugate points the transport equation forces extra regularity of the
+distributions that describe the angular law. When conjugate points
+are absent, we use a second constraint, the distribution of ideal
+endpoints on the universal cover. Put
+\begin{equation}\label{eq:regions}
+ \begin{gathered}
+ \mathcal N=\{g\in\Met^\infty(M):g\text{ has no conjugate points}\},\\
+ \mathcal C=\Met^\infty(M)\setminus\mathcal N,\qquad
+ \mathcal O=\Int_{C^\infty}\mathcal N .
+ \end{gathered}
+\end{equation}
+The set $\mathcal N$ is closed, so $\mathcal C\cup\mathcal O$ is open
+and dense. Write $\varphi_t^g$ for the geodesic flow on $S_gM$,
+$R(x,v)=(x,-v)$ for reversal and $\pi:S_gM\to M$ for projection.
+
+\begin{theorem}\label{thm:rigidity}
+There is a residual subset of $\mathcal C$ such that for every metric
+$g$ in this subset, $m_g$ is the unique probability measure $\mu$
+on $S_gM$ satisfying
+\begin{equation}\label{eq:conditions}
+ (\varphi_t^g)_*\mu=\mu\quad(t\in\mathbb R),\qquad
+ R_*\mu=\mu,\qquad \pi_*\mu=A_g^{-1}\,dA_g.
+\end{equation}
+Consequently, for such a metric every base-equidistributed sequence
+of closed geodesics satisfies~\eqref{eq:grassmannian}.
+\end{theorem}
+
+For a closed geodesic $\gamma$ of length $\ell$, its symmetrized
+orbital measure and the corresponding probability are given by
+\begin{equation}\label{eq:orbital}
+ \nu_\gamma(\phi)=\frac12\int_0^\ell
+ \bigl(\phi(\gamma(s),\dot\gamma(s))+
+       \phi(\gamma(s),-\dot\gamma(s))\bigr)\,ds,
+ \qquad \eta_\gamma=\ell^{-1}\nu_\gamma.
+\end{equation}
+
+\begin{theorem}\label{thm:individual}
+There is a residual subset of $\mathcal O$ such that for every metric
+$g$ in this subset there exists a sequence of geometrically distinct
+closed geodesics $\gamma_j$ with
+\begin{equation}\label{eq:individual}
+ \eta_{\gamma_j}\rightharpoonup m_g .
+\end{equation}
+\end{theorem}
+
+Theorem~\ref{thm:rigidity} applies to \emph{every} sequence with the
+prescribed base distribution. Theorem~\ref{thm:individual} selects a
+sequence for which convergence holds \emph{one geodesic at a time}.
+Together with base equidistribution on $\mathcal C$ and length
+averaging on $\mathcal O$, these statements give
+Theorem~\ref{thm:main}.
+
+On $\mathcal C$, we first prove that the support of every measure
+satisfying \eqref{eq:conditions} contains every direction with
+conjugate points. Base equidistribution then gives a closed orbit
+with a negative index variation on a compact interval. At a generic
+smooth metric, a local argument near an elliptic point allows us
+to choose a hyperbolic orbit retaining this variation. We obtain a
+transverse homoclinic for that orbit, passing to the orientation
+cover if necessary. Both the variation and the crossing persist
+under analytic approximation. At the approximating metrics, analytic
+regularity near the orbit and unique continuation give uniqueness.
+A closed graph argument yields Theorem~\ref{thm:rigidity}.
+
+On $\mathcal O$ we approximate the Liouville current by weighted
+individual closed curves. A conformal variation selects nearby
+metrics at which the associated orbital measures have the desired
+base projection in the limit. A sharp angular intersection inequality
+then determines the entire limit. Nondegeneracy of the closed
+geodesics in $\mathcal O$ permits a Baire argument at a fixed metric.
+Throughout, the interior in \eqref{eq:regions} is taken in the smooth
+topology.
