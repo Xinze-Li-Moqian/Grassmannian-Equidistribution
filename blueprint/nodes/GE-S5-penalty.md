@@ -19,7 +19,7 @@ ml: []
 
 Subtract ∫exp(Σ tᵢfᵢ)dA_g and ‖t‖² from Fₙ(g_t). The limiting function is at most −‖t‖² and equals zero at zero. Any maximizers converge to zero and eventually lie in the interior.
 
-On the fixed closed ball maximizers exist, every choice t_n tends to zero and all such choices are eventually interior.|Reference argument (paper/sections/05-selection.tex:158–170).@@@@~~~tex@@The length bound \eqref{eq:conformal-bound} suggests subtracting@@its right side and enforcing a strict maximum at the origin in the@@limit. Put@@\begin{equation}\label{eq:penalty}@@ Q_n(t)=F_n(g_t)-\int_M e^{\sum_i t_i f_i}\,dA_g-|t|^2 .@@\end{equation}@@The uniform limit satisfies@@\[@@ Q(t)=\ell_{g_t}(C_g)-\int_M e^{\sum_i t_i f_i}\,dA_g-|t|^2@@      \le-|t
+On the fixed closed ball maximizers exist, every choice t_n tends to zero and all such choices are eventually interior.
 
 ## Conventions
 
@@ -31,7 +31,19 @@ See [GE-D5-conformal](GE-D5-conformal.md), [GE-D4-length](GE-D4-length.md), [GE-
 
 ## Proof
 
-Outline. ^2,\qquad Q(0)=0.
+Outline. Reference argument (paper/sections/05-selection.tex:158–170).
+
+~~~tex
+The length bound \eqref{eq:conformal-bound} suggests subtracting
+its right side and enforcing a strict maximum at the origin in the
+limit. Put
+\begin{equation}\label{eq:penalty}
+ Q_n(t)=F_n(g_t)-\int_M e^{\sum_i t_i f_i}\,dA_g-|t|^2 .
+\end{equation}
+The uniform limit satisfies
+\[
+ Q(t)=\ell_{g_t}(C_g)-\int_M e^{\sum_i t_i f_i}\,dA_g-|t|^2
+      \le-|t|^2,\qquad Q(0)=0.
 \]
 Thus any maximizers $t_n$ of $Q_n$ on $B_r$ tend to zero, since
 every limit point maximizes $Q$. They are interior for large $n$.

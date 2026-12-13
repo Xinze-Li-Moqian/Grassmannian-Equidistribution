@@ -22,8 +22,6 @@ surface. Suppose its geodesic flow has a hyperbolic periodic orbit
 $\Gamma$ admitting a negative compactly supported index variation
 and a transverse homoclinic. Then $\mathcal P_g=\{\mathfrak{m}_{g}\}$.
 
-|Reference argument (paper/sections/03-conjugate-points.tex:167–198).@@@@~~~tex@@For $\mu\in\mathcal P_g$ form $u$ as in \eqref{eq:positive-modes}.@@Lemma~\ref{lem:analytic} makes $u$ analytic near $\Gamma$. It is@@analytic on the flow saturation of this neighborhood, since flow@@maps are analytic and preserve $u$ as a distribution. Invariance@@is therefore a pointwise identity there. Write $c$ for the value@@on $\Gamma$. Both $W^s(\Gamma)$ and $W^u(\Gamma)$ lie in the@@saturation, and $u=c$ on them by convergence to $\Gamma$ in forward@@and backward time, respectively.@@@@Take an analytic transverse section $\Sigma$ through $p\in\Gamma$.@@Its local return is analytic by the implicit function theorem.@@By the analytic stable manifold theorem@@\cite[Theorem~3.1]{AbbondandoloMajer}, choose analytic coordinates@@on $\Sigma$ with $p=(0,0)$ and the local stable curve given by@@$y=0$. If the germ of $u|_\Sigma-c$ at $p$ is nonzero, its@@convergent power series gives@@\[@@ u
-
 ## Conventions
 
 Use analytic oriented angular charts on the closed real-analytic surface, V=∂θ and X the geodesic generator. For the wavefront bound u is invariant with expansion ∑_{k≥1}a_k(x)e^{ikθ} and coefficients uniformly bounded in L∞ on each compact base patch. WF_A excludes zero covectors.
@@ -34,7 +32,27 @@ See [GE-D2-index](GE-D2-index.md), [GE-D2-KS](GE-D2-KS.md), [GE-D1-admissible](G
 
 ## Proof
 
-Outline. _\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0 .
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:167–198).
+
+~~~tex
+For $\mu\in\mathcal P_g$ form $u$ as in \eqref{eq:positive-modes}.
+Lemma~\ref{lem:analytic} makes $u$ analytic near $\Gamma$. It is
+analytic on the flow saturation of this neighborhood, since flow
+maps are analytic and preserve $u$ as a distribution. Invariance
+is therefore a pointwise identity there. Write $c$ for the value
+on $\Gamma$. Both $W^s(\Gamma)$ and $W^u(\Gamma)$ lie in the
+saturation, and $u=c$ on them by convergence to $\Gamma$ in forward
+and backward time, respectively.
+
+Take an analytic transverse section $\Sigma$ through $p\in\Gamma$.
+Its local return is analytic by the implicit function theorem.
+By the analytic stable manifold theorem
+\cite[Theorem~3.1]{AbbondandoloMajer}, choose analytic coordinates
+on $\Sigma$ with $p=(0,0)$ and the local stable curve given by
+$y=0$. If the germ of $u|_\Sigma-c$ at $p$ is nonzero, its
+convergent power series gives
+\[
+ u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0 .
 \]
 Successive returns of the forward tail of the transverse homoclinic
 give distinct points $(x_n,0)\to(0,0)$, $x_n\ne0$, at which global

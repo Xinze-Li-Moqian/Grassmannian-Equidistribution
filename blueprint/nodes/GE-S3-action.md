@@ -31,9 +31,13 @@ See [GE-D2-jet](GE-D2-jet.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/02-preliminaries.tex:219–231).
+Outline. Reference argument (paper/sections/02-preliminaries.tex:215–231).
 
 ~~~tex
+Choose $p\in\mathbb Z$ with
+$2\pi\le\operatorname{sgn}(b)(2\pi p-q\alpha)\le4\pi$.
+Then $\Theta-\theta-2\pi p$ has opposite signs at the endpoints of
+$J$, and $\Theta_s=b+o(1)$. Its zero set in the strip is a smooth
 $2\pi$-periodic graph $s=h(\theta)$. The radial displacement
 $\delta(\theta)=S(\theta,h(\theta))-h(\theta)$ satisfies
 \[

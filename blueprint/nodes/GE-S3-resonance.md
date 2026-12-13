@@ -31,7 +31,7 @@ See [GE-D2-jet](GE-D2-jet.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/02-preliminaries.tex:215–220).
+Outline. Reference argument (paper/sections/02-preliminaries.tex:215–231).
 
 ~~~tex
 Choose $p\in\mathbb Z$ with
@@ -40,6 +40,17 @@ Then $\Theta-\theta-2\pi p$ has opposite signs at the endpoints of
 $J$, and $\Theta_s=b+o(1)$. Its zero set in the strip is a smooth
 $2\pi$-periodic graph $s=h(\theta)$. The radial displacement
 $\delta(\theta)=S(\theta,h(\theta))-h(\theta)$ satisfies
+\[
+ \int_0^{2\pi}\delta(\theta)\,d\theta=0 .
+\]
+To see this, write $z=x+iy$. The form
+$\lambda_q=s\,d\theta=q(x\,dy-y\,dx)/2$ extends over zero with
+differential $q\,dx\wedge dy$. On a small disk mapped into the
+chart by $\Phi$, the difference $\Phi^*\lambda_q-\lambda_q$ is closed by
+area preservation and hence exact. All $q$ steps stay in this disk
+for large $q$. Summing the pullbacks gives exactness for the
+iterate on the annulus. On the graph the angle advances by $2\pi p$,
+so the pullback difference there is $\delta(\theta)\,d\theta$.
 ~~~
 
 Use [GE-S3-iterate](GE-S3-iterate.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:215-220.

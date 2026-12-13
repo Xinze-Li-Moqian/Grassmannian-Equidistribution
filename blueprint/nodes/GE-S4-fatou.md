@@ -19,7 +19,7 @@ ml: []
 
 Apply Fatou to the crossing indicator and invariance to both time variables. Bound P_s by s² times the lower limit of the spatial kernel integral against ν⊗ν.
 
-Thus P_s≤s² liminf_{ε↓0}∬ K_ε(x,y)|sin∠(v,P_{y→x}w)|dν(x,v)dν(y,w), where P_s is the ordered crossing mass.|Reference argument (paper/sections/04-currents.tex:316–323).@@@@~~~tex@@Applying Fatou's lemma along any sequence $\varepsilon\downarrow0$@@and using flow invariance for the independent shifts $t$ and $a$@@gives@@\begin{equation}\label{eq:fatou}@@ P_s\le s^2\liminf_{\varepsilon\downarrow0}@@ \iint K_\varepsilon(x,y)@@   |\sin\angle(v,P_{y\to x}w)
+Thus P_s≤s² liminf_{ε↓0}∬ K_ε(x,y)|sin∠(v,P_{y→x}w)|dν(x,v)dν(y,w), where P_s is the ordered crossing mass.
 
 ## Conventions
 
@@ -31,7 +31,16 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D4-push](GE-D4-push.md).
 
 ## Proof
 
-Outline. \,d\nu(x,v)\,d\nu(y,w).
+Outline. Reference argument (paper/sections/04-currents.tex:316–323).
+
+~~~tex
+Applying Fatou's lemma along any sequence $\varepsilon\downarrow0$
+and using flow invariance for the independent shifts $t$ and $a$
+gives
+\begin{equation}\label{eq:fatou}
+ P_s\le s^2\liminf_{\varepsilon\downarrow0}
+ \iint K_\varepsilon(x,y)
+   |\sin\angle(v,P_{y\to x}w)|\,d\nu(x,v)\,d\nu(y,w).
 \end{equation}
 ~~~
 

@@ -24,8 +24,6 @@ with $q\ge1$ and the cycle stays in the chart, $D_w\Phi^q$ has no
 eigenvalue $1$. Then every neighborhood of the fixed point contains
 an entire hyperbolic cycle of $\Phi$ distinct from the fixed point.
 
-|Reference argument (paper/sections/02-preliminaries.tex:183–246).@@@@~~~tex@@In area coordinates centered at the fixed point the cubic Birkhoff@@normal form \cite[(3)--(4)]{Contreras} reads@@\[@@ \Phi(z)=e^{i(\alpha+b|z|^2/2)}z+E(z),\qquad@@ b\ne0,\qquad E(z)=O(|z|^4),\quad DE(z)=O(|z|^3).@@\]@@For a large positive integer $q$ write $z=\sqrt{2s/q}\,e^{i\theta}$.@@On a fixed compact interval of positive $s$, choose the angular lift@@close to $\theta+\alpha$. The map in these coordinates satisfies@@\[@@ \Phi_q(\theta,s)=(\theta+\alpha+bs/q,s)+O_{C^1}(q^{-3/2}).@@\]@@Indeed, in $w=\sqrt q\,z$ the remainder $\sqrt q\,E(w/\sqrt q)$@@and its first derivatives are of this order. The polar coordinate@@change now takes place on a fixed annulus away from zero.@@@@Start with $s\in J=[\pi/|b|,5\pi/|b
-
 ## Conventions
 
 Use an irrational elliptic fixed point at zero with nonzero real twist b, rotation α, and area coordinate z=√(2s/q)e^{iθ}. Write J=[π/|b|,5π/|b|]. All O-bounds on compact annuli are uniform in θ and large integers q.
@@ -36,7 +34,26 @@ See [GE-D2-jet](GE-D2-jet.md), [GE-D2-return](GE-D2-return.md).
 
 ## Proof
 
-Outline. ]$ and take the estimate on a
+Outline. Reference argument (paper/sections/02-preliminaries.tex:183–246).
+
+~~~tex
+In area coordinates centered at the fixed point the cubic Birkhoff
+normal form \cite[(3)--(4)]{Contreras} reads
+\[
+ \Phi(z)=e^{i(\alpha+b|z|^2/2)}z+E(z),\qquad
+ b\ne0,\qquad E(z)=O(|z|^4),\quad DE(z)=O(|z|^3).
+\]
+For a large positive integer $q$ write $z=\sqrt{2s/q}\,e^{i\theta}$.
+On a fixed compact interval of positive $s$, choose the angular lift
+close to $\theta+\alpha$. The map in these coordinates satisfies
+\[
+ \Phi_q(\theta,s)=(\theta+\alpha+bs/q,s)+O_{C^1}(q^{-3/2}).
+\]
+Indeed, in $w=\sqrt q\,z$ the remainder $\sqrt q\,E(w/\sqrt q)$
+and its first derivatives are of this order. The polar coordinate
+change now takes place on a fixed annulus away from zero.
+
+Start with $s\in J=[\pi/|b|,5\pi/|b|]$ and take the estimate on a
 slightly larger compact interval in $(0,\infty)$. Up to a first
 exit and for at most $q$ steps, the total change of $s$ is bounded
 by $Cq^{-1/2}$, precluding exit for large $q$. On the starting strip,

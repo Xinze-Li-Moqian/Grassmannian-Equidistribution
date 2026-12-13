@@ -31,7 +31,7 @@ See [GE-D2-mode](GE-D2-mode.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:115–124).
+Outline. Reference argument (paper/sections/06-conclusion.tex:115–127).
 
 ~~~tex
 For $M=S^2$ and $\mu\in\mathcal P_g$ put $u=\mu-m_g$, as a
@@ -44,6 +44,9 @@ the same injectivity on distributions. Starting at $k=1$ in
 for all $k>0$. The negative modes vanish by conjugation.
 This part of the proof of \cite[Lemma~5.2]{BLP} uses no curvature
 assumption. Thus $\mathcal P_g=\{m_g\}$ for every metric on $S^2$,
+and the same holds on $\mathbb{RP}^2$ by the lift in
+Section~\ref{sec:measures}. The weak-limit argument following
+\eqref{eq:averages} proves the corollary.
 ~~~
 
 The source argument is located at paper/sections/06-conclusion.tex:115-123.

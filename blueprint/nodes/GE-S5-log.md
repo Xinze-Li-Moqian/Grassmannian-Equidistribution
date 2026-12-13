@@ -19,7 +19,7 @@ ml: []
 
 For positive weighted single-class lengths in a closed conformal ball in O, abs(log Fₙ(g_t)−log Fₙ(g_a))≤‖Σ(tᵢ−aᵢ)fᵢ‖∞ by testing each minimizer at the other metric.
 
-The bound holds for all n and t,a in the ball, with constant one independent of class and weight.|Reference argument (paper/sections/05-selection.tex:143–156).@@@@~~~tex@@Fix smooth real functions $f_1,\ldots,f_m$ with $f_1=1$. Choose a@@closed ball $B_r$ of positive radius centered at zero in $\mathbb R^m$@@so small that \eqref{eq:conformal-family} lies in $\mathcal O$ on an@@open neighborhood of $B_r$. Convergence in \eqref{eq:length-limit}@@is uniform on this ball. Indeed, compare the lengths of the same@@curve in two metrics and minimize in the class in both directions@@using Lemma~\ref{lem:minimizing}. This gives@@\begin{equation}\label{eq:log-comparison}@@ |\log F_n(g_t)-\log F_n(g_a)|@@   \le\left\|\sum_{i=1}^m(t_i-a_i)f_i\right\
+The bound holds for all n and t,a in the ball, with constant one independent of class and weight.
 
 ## Conventions
 
@@ -31,7 +31,19 @@ See [GE-D5-conformal](GE-D5-conformal.md), [GE-D4-length](GE-D4-length.md).
 
 ## Proof
 
-Outline. _\infty .
+Outline. Reference argument (paper/sections/05-selection.tex:143–156).
+
+~~~tex
+Fix smooth real functions $f_1,\ldots,f_m$ with $f_1=1$. Choose a
+closed ball $B_r$ of positive radius centered at zero in $\mathbb R^m$
+so small that \eqref{eq:conformal-family} lies in $\mathcal O$ on an
+open neighborhood of $B_r$. Convergence in \eqref{eq:length-limit}
+is uniform on this ball. Indeed, compare the lengths of the same
+curve in two metrics and minimize in the class in both directions
+using Lemma~\ref{lem:minimizing}. This gives
+\begin{equation}\label{eq:log-comparison}
+ |\log F_n(g_t)-\log F_n(g_a)|
+   \le\left\|\sum_{i=1}^m(t_i-a_i)f_i\right\|_\infty .
 \end{equation}
 Since $F_n(g)\to A_g>0$, we have uniform boundedness and
 equicontinuity, so pointwise convergence on the compact ball is

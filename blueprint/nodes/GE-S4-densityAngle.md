@@ -19,7 +19,7 @@ ml: []
 
 For crossings of a short arclength arc the transverse Liouville density is sin θ dθ ds/π on (0,π), from normal speed and the two orientations. Count multiplicities on longer arcs.
 
-Here 0<θ<π is the unoriented angle and ds denotes arclength for the metric defining the transverse measure. Count every transverse crossing separately.|Reference argument (paper/sections/04-currents.tex:135–144).@@@@~~~tex@@For unoriented lines crossing a short arc parametrized by@@$g$-arclength $s$, the transverse density in the crossing angle is@@\begin{equation}\label{eq:crofton-density}@@ \frac{1}{\pi}\sin\theta\,d\theta\,ds,\qquad 0<\theta<\pi .@@\end{equation}@@Indeed, contraction with the flow gives the normal speed@@$|\sin\theta
+Here 0<θ<π is the unoriented angle and ds denotes arclength for the metric defining the transverse measure. Count every transverse crossing separately.
 
 ## Conventions
 
@@ -31,10 +31,35 @@ See [GE-D4-L](GE-D4-L.md), [GE-D4-mass](GE-D4-mass.md).
 
 ## Proof
 
-Outline. $ and summing the two orientations doubles $1/(2\pi)$.
+Outline. Reference argument (paper/sections/04-currents.tex:135–160).
+
+~~~tex
+For unoriented lines crossing a short arc parametrized by
+$g$-arclength $s$, the transverse density in the crossing angle is
+\begin{equation}\label{eq:crofton-density}
+ \frac{1}{\pi}\sin\theta\,d\theta\,ds,\qquad 0<\theta<\pi .
+\end{equation}
+Indeed, contraction with the flow gives the normal speed
+$|\sin\theta|$ and summing the two orientations doubles $1/(2\pi)$.
 The formula counts crossings with multiplicity for a general smooth
 arc. Write $\ell_g(c)$ for the minimum length in the class $c$,
 realized by a closed geodesic. Integration in angle gives
+\begin{equation}\label{eq:crofton}
+ i(c,C_g)=\frac{2}{\pi}\ell_g(c),\qquad
+ i(C_g,C_g)=\frac{2}{\pi}A_g .
+\end{equation}
+For the first identity, integrate along a minimizing representative.
+For the second, integrate along lines of the first factor against
+their transverse measure, modulo deck transformations. Arclength
+times this measure has total mass $L_g(S_gM)=A_g$ downstairs.
+Thus $C_g$ is $2/\pi$ times the customary Liouville current with
+intersection equal to marked length. Compare
+\cite[Proposition~4.1, Definition~4.2 and Proposition~4.4]{Constantine}.
+For any current $\alpha$ put
+\begin{equation}\label{eq:length-current}
+ \ell_g(\alpha)=\frac{\pi}{2}i(\alpha,C_g).
+\end{equation}
+This extends marked length and gives $\ell_g(C_g)=A_g$.
 ~~~
 
 Use [GE-S4-lift](GE-S4-lift.md), [GE-S2-liouville](GE-S2-liouville.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:135-143.

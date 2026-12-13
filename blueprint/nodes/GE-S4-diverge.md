@@ -31,7 +31,7 @@ See [GE-D1-region](GE-D1-region.md), [GE-D4-current](GE-D4-current.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:91–99).
+Outline. Reference argument (paper/sections/04-currents.tex:91–102).
 
 ~~~tex
 Two distinct lifted $g$-lines meet at most once, by uniqueness of
@@ -43,6 +43,9 @@ times by minimization and the triangle inequality. But by Green's
 divergence theorem \cite{Green1954}, in the uniform form of
 \cite[Proposition~A.1]{MR}, distinct rays from a point diverge.
 Here we may pass to the orientation cover. Each line extends to a simple
+arc in the closed disk. A crossing changes the side of the other
+arc, and there can be no second crossing. The lines therefore cross
+exactly when their endpoints alternate.
 ~~~
 
 Follow audit/CLOSING_LEMMA.md III.G lines 198–199. In polar coordinates compare the radial Jacobi coefficient $j$ to the positive solution vanishing at time $-1$. The Wronskian makes $j^{-2}$ integrable on $[1,\infty)$. Bounded curvature and positivity at both neighboring times give $|j'|\le Cj$ there. A bounded subsequence would give disjoint intervals contradicting integrability. Along either angular arc between distinct rays, Fatou applied to $\inf_{r\ge R}j(r,\theta)$ now rules out connecting paths of bounded length far from the pole. GE-S4-track and GE-S4-min would give bounded equal-time distance for a shared endpoint.

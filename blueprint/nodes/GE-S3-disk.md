@@ -31,7 +31,7 @@ See [GE-D2-jet](GE-D2-jet.md), [GE-D2-return](GE-D2-return.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:229–240).
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:229–243).
 
 ~~~tex
 If $z$ is hyperbolic, mark it on its orbit. Otherwise take a small
@@ -46,6 +46,9 @@ times. This sum is a positive multiple of the prime period of the
 resulting closed orbit. Thus Section~\ref{sec:inputs} gives
 nondegeneracy for every closing iterate, and a hyperbolic cycle gives
 a hyperbolic flow orbit. By the local lemma in that section choose
+a hyperbolic periodic point on the disk close enough to $z$ for the
+same index inequality to hold. Mark this point on its orbit.
+In either case let $\Gamma$ be the marked hyperbolic orbit.
 ~~~
 
 Use [GE-L2.12](GE-L2.12.md) for this implication. The detailed argument is located at overleaf/sections/02-preliminaries.tex:299-305.

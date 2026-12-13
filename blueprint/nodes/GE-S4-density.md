@@ -31,7 +31,7 @@ See [GE-D4-curve](GE-D4-curve.md), [GE-D2-cover](GE-D2-cover.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:31–52).
+Outline. Reference argument (paper/sections/04-currents.tex:31–57).
 
 ~~~tex
 For clarity, these two facts pass to a nonorientable $M$ as follows.
@@ -56,6 +56,11 @@ For a one-sided primitive curve they form a single orbit, and a
 closed lift traverses the primitive curve downstairs an even number
 of times. The two terms then agree and supply the factor of two.
 Thus $(w_n/2)c_n\to\alpha$. Also
+\begin{equation}\label{eq:double-intersection}
+ i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta)
+\end{equation}
+by taking two translates of a fundamental domain. This gives the
+assertions about the pairing downstairs.
 ~~~
 
 Use [GE-S4-Bonahon](GE-S4-Bonahon.md), [GE-S4-axes](GE-S4-axes.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:31-52.

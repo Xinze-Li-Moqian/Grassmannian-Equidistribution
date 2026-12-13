@@ -31,15 +31,21 @@ See [GE-D5-conformal](GE-D5-conformal.md), [GE-D1-metric](GE-D1-metric.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:9–14).
+Outline. Reference argument (paper/sections/06-conclusion.tex:4–15).
 
 ~~~tex
+Hopf's theorem \cite[p.~47]{Hopf} states that a closed surface
+without conjugate points has nonpositive total curvature, with
+equality only if its Gaussian curvature vanishes identically.
+The nonorientable case also follows on the orientation cover.
+By Gauss--Bonnet, $\mathcal N$ is empty if $\chi(M)>0$ and consists
 of the flat metrics if $\chi(M)=0$. Flat metrics have empty smooth
 interior. Indeed, for a smooth nonconstant $f$ and flat $g$, the
 curvature of $e^{2\varepsilon f}g$ is
 $-\varepsilon e^{-2\varepsilon f}\Delta_g f$, which is nonzero
 somewhere for every $\varepsilon\ne0$. Thus $\mathcal O$ is empty
 if $\chi(M)\ge0$. Section~\ref{sec:selection} proves the theorem in
+all remaining cases.
 ~~~
 
 The source argument is located at paper/sections/06-conclusion.tex:8-13.

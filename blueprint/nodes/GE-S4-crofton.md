@@ -31,9 +31,12 @@ See [GE-D4-length](GE-D4-length.md), [GE-D4-curve](GE-D4-curve.md), [GE-D4-L](GE
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:143–160).
+Outline. Reference argument (paper/sections/04-currents.tex:140–160).
 
 ~~~tex
+Indeed, contraction with the flow gives the normal speed
+$|\sin\theta|$ and summing the two orientations doubles $1/(2\pi)$.
+The formula counts crossings with multiplicity for a general smooth
 arc. Write $\ell_g(c)$ for the minimum length in the class $c$,
 realized by a closed geodesic. Integration in angle gives
 \begin{equation}\label{eq:crofton}

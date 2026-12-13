@@ -19,7 +19,7 @@ ml: []
 
 Localize with a fixed base cutoff and angular cutoffs ψ_N supported in a common compact interval, equal to one on a common neighborhood, uniformly bounded through order two and with derivative N+2 bounded by C(CN)^N, independent of N≥1.
 
-For every angle in a chart there are ψ_N supported in one compact subinterval, equal to one near the angle on a common neighborhood, uniformly bounded in C² with ‖ψ_N^(N+2)‖∞≤C(CN)ᴺ for all N≥1.|Reference argument (paper/sections/03-conjugate-points.tex:106–118).@@@@~~~tex@@We first exclude $\xi(V)<0$. In analytic base and angle coordinates@@take a fixed smooth compactly supported base cutoff $\chi$ equal@@to one near the given base point. Choose angular cutoffs $\psi_N$@@supported in a common compact subinterval, equal to one on a common@@neighborhood of the given angle, with uniformly bounded derivatives@@through order two and@@\[@@ \|\psi_N^{(N+2)}\
+For every angle in a chart there are ψ_N supported in one compact subinterval, equal to one near the angle on a common neighborhood, uniformly bounded in C² with ‖ψ_N^(N+2)‖∞≤C(CN)ᴺ for all N≥1.
 
 ## Conventions
 
@@ -31,7 +31,17 @@ See [GE-D2-wave](GE-D2-wave.md).
 
 ## Proof
 
-Outline. _\infty\le C(CN)^N .
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:106–118).
+
+~~~tex
+We first exclude $\xi(V)<0$. In analytic base and angle coordinates
+take a fixed smooth compactly supported base cutoff $\chi$ equal
+to one near the given base point. Choose angular cutoffs $\psi_N$
+supported in a common compact subinterval, equal to one on a common
+neighborhood of the given angle, with uniformly bounded derivatives
+through order two and
+\[
+ \|\psi_N^{(N+2)}\|_\infty\le C(CN)^N .
 \]
 Indeed, convolve a fixed smooth cutoff with $N$ copies of a unit-mass
 mollifier rescaled to support radius $\varepsilon/N$, for small fixed

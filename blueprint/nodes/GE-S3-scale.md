@@ -19,7 +19,7 @@ ml: []
 
 For nonzero twist b the map on a fixed positive s-annulus in z=√(2s/q) exp(iθ) is (θ+α+bs/q,s) up to a C¹ error O(q^(-3/2)), uniformly on the annulus.
 
-For each fixed compact interval of positive s the lifted map is (θ+α+bs/q,s)+O_{C¹}(q^(−3/2)).|Reference argument (paper/sections/02-preliminaries.tex:183–197).@@@@~~~tex@@In area coordinates centered at the fixed point the cubic Birkhoff@@normal form \cite[(3)--(4)]{Contreras} reads@@\[@@ \Phi(z)=e^{i(\alpha+b|z|^2/2)}z+E(z),\qquad@@ b\ne0,\qquad E(z)=O(|z|^4),\quad DE(z)=O(|z
+For each fixed compact interval of positive s the lifted map is (θ+α+bs/q,s)+O_{C¹}(q^(−3/2)).
 
 ## Conventions
 
@@ -31,7 +31,14 @@ See [GE-D2-jet](GE-D2-jet.md).
 
 ## Proof
 
-Outline. ^3).
+Outline. Reference argument (paper/sections/02-preliminaries.tex:183–197).
+
+~~~tex
+In area coordinates centered at the fixed point the cubic Birkhoff
+normal form \cite[(3)--(4)]{Contreras} reads
+\[
+ \Phi(z)=e^{i(\alpha+b|z|^2/2)}z+E(z),\qquad
+ b\ne0,\qquad E(z)=O(|z|^4),\quad DE(z)=O(|z|^3).
 \]
 For a large positive integer $q$ write $z=\sqrt{2s/q}\,e^{i\theta}$.
 On a fixed compact interval of positive $s$, choose the angular lift

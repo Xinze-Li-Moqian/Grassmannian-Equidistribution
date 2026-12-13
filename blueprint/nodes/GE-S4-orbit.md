@@ -31,9 +31,15 @@ See [GE-D4-push](GE-D4-push.md), [GE-D4-curve](GE-D4-curve.md), [GE-D1-sym](GE-D
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:125–128).
+Outline. Reference argument (paper/sections/04-currents.tex:119–128).
 
 ~~~tex
+No inverse to the endpoint map is needed. For the pairing pull
+a fundamental domain on linked endpoint pairs back to pairs of
+actual lines. This is again a fundamental domain, by equivariance
+and freeness of the action on linked pairs. For a common metric
+every such pair crosses exactly once, even when several lines have
+the same endpoints. Thus the actual crossing point may equally
 well be used to choose the domain. For the orbital measure of a
 closed geodesic $\gamma$, each orientation contributes half the
 traversal multiplicity on every lift, giving

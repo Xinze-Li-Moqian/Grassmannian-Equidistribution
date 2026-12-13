@@ -31,7 +31,7 @@ See [GE-D2-mode](GE-D2-mode.md), [GE-D1-admissible](GE-D1-admissible.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:22–32).
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:22–50).
 
 ~~~tex
 Around any such point take a product chart $U\times J$ in this
@@ -45,6 +45,24 @@ the angular Abel means of $F$ are
 \]
 The left side tends to $F$ in distributions by rapid decay of
 the test coefficients. On every $J'\Subset J$ the denominator on
+the right stays uniformly away from zero for $\phi\notin J$ as
+$r\uparrow1$. The kernel and its angular derivatives thus converge
+uniformly there. Bounded convergence therefore identifies the limit
+in distributions with the boundary value of the integral on
+$U\times J'$. Both representatives are smooth in the angle for
+almost every $x$. Thus for almost every $x$ the identity and its
+angular derivative hold for every $\theta\in J'$, giving
+\begin{equation}\label{eq:gap}
+ \begin{aligned}
+ F(x,\theta)&=i\int\cot\!\left(\frac{\theta-\phi}{2}\right)
+                                  d\mu_x(\phi),\\
+ V\operatorname{Im} F(x,\theta)
+   &=-\frac12\int\csc^2\!\left(\frac{\theta-\phi}{2}\right)
+                                  d\mu_x(\phi)\le-\frac12 .
+ \end{aligned}
+\end{equation}
+The inequality uses that $\mu_x$ has mass one. By smoothness it
+holds everywhere along the orbit.
 ~~~
 
 Use [GE-S2-disint](GE-S2-disint.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:22-32.

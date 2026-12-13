@@ -31,9 +31,15 @@ See [GE-D2-mode](GE-D2-mode.md), [GE-D1-liouville](GE-D1-liouville.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/02-preliminaries.tex:118–134).
+Outline. Reference argument (paper/sections/02-preliminaries.tex:112–137).
 
 ~~~tex
+The conditional measures are probabilities almost everywhere.
+Regard $\mu$ as a scalar distribution relative to the invariant
+density $m_g$. Thus $X\mu=0$ and its $k$th mode is locally
+$\mu_k=a_k(x)e^{ik\theta}$. A change of frame changes the coefficient
+by the phase compensating the change of angle. We have
+$|a_k|\le1$, $\mu_0=1$, and $\mu_k=0$ for odd $k$ by reversal.
 The positive modes of $\mu-m_g$ define the distribution
 \begin{equation}\label{eq:positive-modes}
  u=\sum_{k\ge1}a_k(x)e^{ik\theta}
@@ -51,6 +57,9 @@ All negative modes vanish as well. Thus $Xu=0$, and
  F=1+2u
 \end{equation}
 is invariant. This positive-frequency construction also appears in
+Han \cite[Section~2.3]{Han}. The Herglotz integral for $F$ will turn
+a gap in the support of $\mu$ into a sign condition on the angular
+derivative of $\operatorname{Im} F$.
 ~~~
 
 Follow Overleaf §2 lines 210–219. Reality gives $u_{-1}=0$ and $2u=F+\bar F$. By GE-S2-Fourier the constant mode of $F$ differentiates to zero and $F_1=0$, so $XF$ has only strictly positive modes. Its conjugate has only strictly negative modes. Their sum is zero by invariance, hence both vanish by uniqueness of the expansion.

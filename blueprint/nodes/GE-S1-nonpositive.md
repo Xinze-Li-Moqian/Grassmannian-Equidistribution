@@ -31,7 +31,7 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D4-chi](GE-D4-chi.md), [GE-D1-p
 
 ## Proof
 
-Outline. Reference argument (paper/sections/01-introduction.tex:102–113).
+Outline. Reference argument (paper/sections/01-introduction.tex:102–117).
 
 ~~~tex
 Katok, Knieper and Weiss \cite[Conjecture~3]{KKW} asked whether
@@ -46,6 +46,10 @@ gives uniqueness on closed surfaces of nonpositive curvature and
 negative Euler characteristic, by passage to the orientation cover
 when necessary. In these cases every base-equidistributed sequence
 satisfies \eqref{eq:grassmannian}. Theorem~\ref{thm:rigidity} below
+uses reversal symmetry, automatic for the measures associated with
+tangent lines. It makes the first angular Fourier mode vanish, a
+property we use in the transport equation. We make no ergodicity
+assumption.
 ~~~
 
 Use [GE-L2.2](GE-L2.2.md), [GE-S3-project](GE-S3-project.md) for this implication. The detailed argument is located at paper/sections/01-introduction.tex:102-113.

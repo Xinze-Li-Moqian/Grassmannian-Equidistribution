@@ -31,7 +31,7 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D2-wave](GE-D2-wave.md), [GE-D2
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:167–171).
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:167–174).
 
 ~~~tex
 For $\mu\in\mathcal P_g$ form $u$ as in \eqref{eq:positive-modes}.
@@ -39,6 +39,9 @@ Lemma~\ref{lem:analytic} makes $u$ analytic near $\Gamma$. It is
 analytic on the flow saturation of this neighborhood, since flow
 maps are analytic and preserve $u$ as a distribution. Invariance
 is therefore a pointwise identity there. Write $c$ for the value
+on $\Gamma$. Both $W^s(\Gamma)$ and $W^u(\Gamma)$ lie in the
+saturation, and $u=c$ on them by convergence to $\Gamma$ in forward
+and backward time, respectively.
 ~~~
 
 Use [GE-L2.6](GE-L2.6.md), [GE-L3.3](GE-L3.3.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:106-134.

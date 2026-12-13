@@ -19,7 +19,7 @@ ml: []
 
 For reversal-invariant probability conditionals the even Fourier squared moduli give the deficit from 2/π. Equality forces Haar by vanishing odd modes and Fourier uniqueness. Integrate over unnormalized area and conclude equality of measures in the maximal case.
 
-For every such family J≤2A_g/π, with equality iff ν_x is angularly uniform almost everywhere, equivalently ν=L_g.|Reference argument (paper/sections/04-currents.tex:359–370).@@@@~~~tex@@Finally, at almost every $x$, \eqref{eq:sine} gives@@\begin{equation}\label{eq:angular-fourier}@@ \iint|\sin(\theta-\phi)|\,d\nu_x(\theta)\,d\nu_x(\phi)@@   =\frac{2}{\pi}@@     -\frac{4}{\pi}\sum_{n\ge1}@@         \frac{|\widehat\nu_x(2n)
+For every such family J≤2A_g/π, with equality iff ν_x is angularly uniform almost everywhere, equivalently ν=L_g.
 
 ## Conventions
 
@@ -31,7 +31,15 @@ See [GE-D1-angle](GE-D1-angle.md), [GE-D1-area](GE-D1-area.md), [GE-D4-mass](GE-
 
 ## Proof
 
-Outline. ^2}{4n^2-1}.
+Outline. Reference argument (paper/sections/04-currents.tex:359–370).
+
+~~~tex
+Finally, at almost every $x$, \eqref{eq:sine} gives
+\begin{equation}\label{eq:angular-fourier}
+ \iint|\sin(\theta-\phi)|\,d\nu_x(\theta)\,d\nu_x(\phi)
+   =\frac{2}{\pi}
+     -\frac{4}{\pi}\sum_{n\ge1}
+         \frac{|\widehat\nu_x(2n)|^2}{4n^2-1}.
 \end{equation}
 This proves the second inequality. If $\mathcal C_g(\nu)=C_g$,
 \eqref{eq:crofton} forces equality throughout. Hence all nonconstant

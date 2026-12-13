@@ -19,7 +19,7 @@ ml: []
 
 Count all transverse crossing triples modulo deck maps. Forgetting the point costs at least one crossing per linked pair almost everywhere. Tonelli gives density 2‖v‖_h/π per g-arclength.
 
-For every g,h∈N this gives i(C_g,C_h)≤(2/π)∫_{S_gM}‖v‖_h dL_g(v).|Reference argument (paper/sections/04-currents.tex:219–238).@@@@~~~tex@@Consider an actual lifted $g$-line and an actual lifted $h$-line.@@Linked endpoints force a meeting, although there can now be several.@@For a fixed $g$-line the tangent $h$-lines have transverse Liouville@@measure zero. In the two-dimensional space of $h$-lines these are@@the image of the smooth one-parameter family of tangent initial@@data, using countably many flow boxes. Thus almost every linked pair@@contributes at least one transverse crossing.@@@@Count all transverse crossings modulo deck transformations, retaining@@the crossing point as part of the data. Forgetting that point on@@linked pairs counts each pair at least once. Equivalently, one may@@first fix a fundamental domain on linked pairs and sum over all@@their crossings, then use the crossing point to choose a fundamental@@domain and include also crossings of unlinked pairs. Tonelli's@@theorem and \eqref{eq:crofton-density} for $h$ along a $g$-line@@give a density $2|v|_h/\pi$ per unit of $g$-arclength. Integrating@@against the transverse $g$-Liouville measure therefore gives@@\[@@ i(C_g,C_h)\le\frac{2}{\pi}\int_{S_gM}|v
+For every g,h∈N this gives i(C_g,C_h)≤(2/π)∫_{S_gM}‖v‖_h dL_g(v).
 
 ## Conventions
 
@@ -31,7 +31,28 @@ See [GE-D4-L](GE-D4-L.md), [GE-D4-intersection](GE-D4-intersection.md).
 
 ## Proof
 
-Outline. _h\,dL_g(v).
+Outline. Reference argument (paper/sections/04-currents.tex:219–238).
+
+~~~tex
+Consider an actual lifted $g$-line and an actual lifted $h$-line.
+Linked endpoints force a meeting, although there can now be several.
+For a fixed $g$-line the tangent $h$-lines have transverse Liouville
+measure zero. In the two-dimensional space of $h$-lines these are
+the image of the smooth one-parameter family of tangent initial
+data, using countably many flow boxes. Thus almost every linked pair
+contributes at least one transverse crossing.
+
+Count all transverse crossings modulo deck transformations, retaining
+the crossing point as part of the data. Forgetting that point on
+linked pairs counts each pair at least once. Equivalently, one may
+first fix a fundamental domain on linked pairs and sum over all
+their crossings, then use the crossing point to choose a fundamental
+domain and include also crossings of unlinked pairs. Tonelli's
+theorem and \eqref{eq:crofton-density} for $h$ along a $g$-line
+give a density $2|v|_h/\pi$ per unit of $g$-arclength. Integrating
+against the transverse $g$-Liouville measure therefore gives
+\[
+ i(C_g,C_h)\le\frac{2}{\pi}\int_{S_gM}|v|_h\,dL_g(v).
 \]
 ~~~
 

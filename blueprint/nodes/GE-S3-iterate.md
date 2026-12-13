@@ -19,7 +19,7 @@ ml: []
 
 From s∈[π/abs(b),5π/abs(b)] all prefixes up to q stay in a larger compact annulus. The q-step map differs in C¹ from (θ+qα+bs,s) by O(q^(-1/2)) for large q.
 
-On ℝ×J, Φ_q^q=(θ+qα+bs,s)+O_{C¹}(q^(−1/2)), with every prefix in a fixed slightly larger annulus for sufficiently large q.|Reference argument (paper/sections/02-preliminaries.tex:199–213).@@@@~~~tex@@Start with $s\in J=[\pi/|b|,5\pi/|b
+On ℝ×J, Φ_q^q=(θ+qα+bs,s)+O_{C¹}(q^(−1/2)), with every prefix in a fixed slightly larger annulus for sufficiently large q.
 
 ## Conventions
 
@@ -31,7 +31,10 @@ See [GE-D2-jet](GE-D2-jet.md).
 
 ## Proof
 
-Outline. ]$ and take the estimate on a
+Outline. Reference argument (paper/sections/02-preliminaries.tex:199–213).
+
+~~~tex
+Start with $s\in J=[\pi/|b|,5\pi/|b|]$ and take the estimate on a
 slightly larger compact interval in $(0,\infty)$. Up to a first
 exit and for at most $q$ steps, the total change of $s$ is bounded
 by $Cq^{-1/2}$, precluding exit for large $q$. On the starting strip,

@@ -19,7 +19,7 @@ ml: []
 
 An analytic function vanishing on y=0 and on arcs crossing that axis transversely at distinct points tending to zero has zero germ. Divide by the least power of y and apply one-variable uniqueness to the remaining restriction.
 
-For a complex-valued real-analytic germ at zero in ℝ², vanishing along y=0 and along arcs transverse at distinct (x_n,0)→0 implies the germ is zero.|Reference argument (paper/sections/03-conjugate-points.tex:181–192).@@@@~~~tex@@$y=0$. If the germ of $u|_\Sigma-c$ at $p$ is nonzero, its@@convergent power series gives@@\[@@ u
+For a complex-valued real-analytic germ at zero in ℝ², vanishing along y=0 and along arcs transverse at distinct (x_n,0)→0 implies the germ is zero.
 
 ## Conventions
 
@@ -29,7 +29,18 @@ Work in a real-analytic section with possibly complex values.
 
 ## Proof
 
-Outline. _\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0 .
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:176–192).
+
+~~~tex
+Take an analytic transverse section $\Sigma$ through $p\in\Gamma$.
+Its local return is analytic by the implicit function theorem.
+By the analytic stable manifold theorem
+\cite[Theorem~3.1]{AbbondandoloMajer}, choose analytic coordinates
+on $\Sigma$ with $p=(0,0)$ and the local stable curve given by
+$y=0$. If the germ of $u|_\Sigma-c$ at $p$ is nonzero, its
+convergent power series gives
+\[
+ u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0 .
 \]
 Successive returns of the forward tail of the transverse homoclinic
 give distinct points $(x_n,0)\to(0,0)$, $x_n\ne0$, at which global

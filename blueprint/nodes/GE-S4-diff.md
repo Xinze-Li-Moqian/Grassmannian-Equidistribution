@@ -19,7 +19,7 @@ ml: []
 
 Apply Lebesgue differentiation to each bounded measurable angular moment in the base variable. Dominated convergence and absolute summability identify the limit with the area integral of the fibre double integral, without densities in angle.
 
-For ε↓0 the integral of K_ε(x,y)|sin∠(v,P_{y→x}w)| against ν⊗ν tends to J, including singular conditional laws.|Reference argument (paper/sections/04-currents.tex:325–355).@@@@~~~tex@@We compute the limit also for singular conditional measures.@@By the area expansion in normal coordinates, uniformly in $x$,@@\[@@ \int_M K_\varepsilon(x,y)\,dA_g(y)@@   =\frac{\Area_g(B_g(x,\varepsilon))}{\pi\varepsilon^2}@@   =1+O(\varepsilon^2).@@\]@@Take a partition of unity in $x$ subordinate to finitely many@@orthonormal frame charts, with each support compactly inside its@@chart. Take $\varepsilon$ less than a Lebesgue number of this cover@@and less than the distance from each support to the complement of@@its chart. Thus the joining segment stays in the chosen chart.@@Parallel transport changes the angular difference in this frame@@by $O(\varepsilon)$. The resulting error in \eqref{eq:fatou} tends@@to zero since $\pi_*\nu=dA_g$ and the displayed masses are uniformly@@bounded.@@@@Use the absolutely convergent Fourier expansion@@\begin{equation}\label{eq:sine}@@ |\sin t
+For ε↓0 the integral of K_ε(x,y)|sin∠(v,P_{y→x}w)| against ν⊗ν tends to J, including singular conditional laws.
 
 ## Conventions
 
@@ -31,7 +31,29 @@ See [GE-D1-angle](GE-D1-angle.md), [GE-D1-area](GE-D1-area.md).
 
 ## Proof
 
-Outline. =\frac{2}{\pi}
+Outline. Reference argument (paper/sections/04-currents.tex:325–355).
+
+~~~tex
+We compute the limit also for singular conditional measures.
+By the area expansion in normal coordinates, uniformly in $x$,
+\[
+ \int_M K_\varepsilon(x,y)\,dA_g(y)
+   =\frac{\Area_g(B_g(x,\varepsilon))}{\pi\varepsilon^2}
+   =1+O(\varepsilon^2).
+\]
+Take a partition of unity in $x$ subordinate to finitely many
+orthonormal frame charts, with each support compactly inside its
+chart. Take $\varepsilon$ less than a Lebesgue number of this cover
+and less than the distance from each support to the complement of
+its chart. Thus the joining segment stays in the chosen chart.
+Parallel transport changes the angular difference in this frame
+by $O(\varepsilon)$. The resulting error in \eqref{eq:fatou} tends
+to zero since $\pi_*\nu=dA_g$ and the displayed masses are uniformly
+bounded.
+
+Use the absolutely convergent Fourier expansion
+\begin{equation}\label{eq:sine}
+ |\sin t|=\frac{2}{\pi}
     -\frac{4}{\pi}\sum_{n\ge1}\frac{\cos(2nt)}{4n^2-1}.
 \end{equation}
 With $\widehat\nu_x(k)=\int e^{-ik\theta}\,d\nu_x(\theta)$ in a

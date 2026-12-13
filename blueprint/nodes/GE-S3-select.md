@@ -19,7 +19,7 @@ ml: []
 
 In every nonempty relatively open set in C select a smooth metric with generic jets and transversality and a prime orbit with a negative compact test. Keep that test even when its support spans several periods.
 
-The selected metric, periodic mark and single test can be chosen together in each such open set, with strict negativity stable in a C² neighborhood.|Reference argument (paper/sections/03-conjugate-points.tex:209–227).@@@@~~~tex@@Let $\mathcal U$ be a nonempty relatively open subset of $\mathcal C$.@@By Section~\ref{sec:measures} it is open in $\Met^\infty(M)$,@@a Baire space since it is an open subset of the Fr\'echet space of@@smooth symmetric two-tensors. Choose $g_0\in\mathcal U$ in both the@@residual set of Section~\ref{sec:inputs} and that of@@\cite[Theorem~1.1]{LiStaffa}. The latter supplies a base-equidistributed@@sequence, also for continuous tests by uniform approximation.@@@@By Corollary~\ref{cor:negative} and \eqref{eq:index}, there are a@@periodic unit vector $z$, a compact interval $[a,b]$ and@@$f\in C_c^\infty((a,b))$ such that@@\[@@ \int_a^b\bigl(|f'(t)
+The selected metric, periodic mark and single test can be chosen together in each such open set, with strict negativity stable in a C² neighborhood.
 
 ## Conventions
 
@@ -31,7 +31,22 @@ See [GE-D1-region](GE-D1-region.md), [GE-D2-index](GE-D2-index.md), [GE-D2-KS](G
 
 ## Proof
 
-Outline. ^2-K_{g_0}(\gamma_z(t))f(t)^2\bigr)\,dt<0 .
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:209–227).
+
+~~~tex
+Let $\mathcal U$ be a nonempty relatively open subset of $\mathcal C$.
+By Section~\ref{sec:measures} it is open in $\Met^\infty(M)$,
+a Baire space since it is an open subset of the Fr\'echet space of
+smooth symmetric two-tensors. Choose $g_0\in\mathcal U$ in both the
+residual set of Section~\ref{sec:inputs} and that of
+\cite[Theorem~1.1]{LiStaffa}. The latter supplies a base-equidistributed
+sequence, also for continuous tests by uniform approximation.
+
+By Corollary~\ref{cor:negative} and \eqref{eq:index}, there are a
+periodic unit vector $z$, a compact interval $[a,b]$ and
+$f\in C_c^\infty((a,b))$ such that
+\[
+ \int_a^b\bigl(|f'(t)|^2-K_{g_0}(\gamma_z(t))f(t)^2\bigr)\,dt<0 .
 \]
 Keep $[a,b]$ and $f$ fixed. The inequality holds throughout a
 neighborhood of $(g_0,z)$ in the $C^2$ metric and initial vector

@@ -19,7 +19,7 @@ ml: []
 
 Conditional probabilities have zeroth coefficient one, all coefficients bounded by one and all odd ones zero. The associated distribution is real and invariant.
 
-For every μ∈P_g, Xμ=0 distributionally, μ_k=a_k e^{ikθ} with |a_k|≤1 almost everywhere for all k, μ₀=1 and μ_k=0 for odd k.|Reference argument (paper/sections/02-preliminaries.tex:106–117).@@@@~~~tex@@For $\mu\in\mathcal P_g$ disintegrate over normalized area.@@Use a local oriented orthonormal frame to write@@\begin{equation}\label{eq:disintegration}@@ d\mu=\frac{dA_g(x)}{A_g}\,d\mu_x(\theta),@@ \qquad a_k(x)=\int e^{-ik\theta}\,d\mu_x(\theta).@@\end{equation}@@The conditional measures are probabilities almost everywhere.@@Regard $\mu$ as a scalar distribution relative to the invariant@@density $m_g$. Thus $X\mu=0$ and its $k$th mode is locally@@$\mu_k=a_k(x)e^{ik\theta}$. A change of frame changes the coefficient@@by the phase compensating the change of angle. We have@@$|a_k
+For every μ∈P_g, Xμ=0 distributionally, μ_k=a_k e^{ikθ} with |a_k|≤1 almost everywhere for all k, μ₀=1 and μ_k=0 for odd k.
 
 ## Conventions
 
@@ -31,7 +31,21 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D2-mode](GE-D2-mode.md).
 
 ## Proof
 
-Outline. \le1$, $\mu_0=1$, and $\mu_k=0$ for odd $k$ by reversal.
+Outline. Reference argument (paper/sections/02-preliminaries.tex:106–117).
+
+~~~tex
+For $\mu\in\mathcal P_g$ disintegrate over normalized area.
+Use a local oriented orthonormal frame to write
+\begin{equation}\label{eq:disintegration}
+ d\mu=\frac{dA_g(x)}{A_g}\,d\mu_x(\theta),
+ \qquad a_k(x)=\int e^{-ik\theta}\,d\mu_x(\theta).
+\end{equation}
+The conditional measures are probabilities almost everywhere.
+Regard $\mu$ as a scalar distribution relative to the invariant
+density $m_g$. Thus $X\mu=0$ and its $k$th mode is locally
+$\mu_k=a_k(x)e^{ik\theta}$. A change of frame changes the coefficient
+by the phase compensating the change of angle. We have
+$|a_k|\le1$, $\mu_0=1$, and $\mu_k=0$ for odd $k$ by reversal.
 ~~~
 
 Apply GE-S2-disint and GE-X-blpSmoothProjection to the angular coefficients. Reversal kills odd modes. Apply the forward implication of GE-S2-generator to express flow invariance as the distributional equation.

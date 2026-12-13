@@ -31,9 +31,13 @@ See [GE-D4-intersection](GE-D4-intersection.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:13–22).
+Outline. Reference argument (paper/sections/04-currents.tex:9–22).
 
 ~~~tex
+Fix an auxiliary hyperbolic metric, so the ideal boundary of the
+universal cover $\widetilde M$ is a circle. A geodesic current is
+a $\pi_1(M)$-invariant Radon measure on the space of unordered
+pairs of distinct points of this circle. Convergence is tested on
 continuous compactly supported functions. Call two pairs
 \emph{linked} if their four endpoints alternate. The intersection
 $i(\alpha,\beta)$ is the mass for $\alpha\otimes\beta$ of

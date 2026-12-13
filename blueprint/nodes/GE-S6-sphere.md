@@ -31,7 +31,7 @@ See [GE-D1-liouville](GE-D1-liouville.md), [GE-D1-admissible](GE-D1-admissible.m
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:115–126).
+Outline. Reference argument (paper/sections/06-conclusion.tex:115–127).
 
 ~~~tex
 For $M=S^2$ and $\mu\in\mathcal P_g$ put $u=\mu-m_g$, as a
@@ -46,6 +46,7 @@ This part of the proof of \cite[Lemma~5.2]{BLP} uses no curvature
 assumption. Thus $\mathcal P_g=\{m_g\}$ for every metric on $S^2$,
 and the same holds on $\mathbb{RP}^2$ by the lift in
 Section~\ref{sec:measures}. The weak-limit argument following
+\eqref{eq:averages} proves the corollary.
 ~~~
 
 Use [GE-S6-inject](GE-S6-inject.md), [GE-S2-Fourier](GE-S2-Fourier.md), [GE-S2-low](GE-S2-low.md), [GE-S2-liouville](GE-S2-liouville.md), [GE-L2.2](GE-L2.2.md) for this implication. The detailed argument is located at paper/sections/01-introduction.tex:97-100.

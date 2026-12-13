@@ -31,7 +31,7 @@ See [GE-D2-cover](GE-D2-cover.md), [GE-D1-orbit](GE-D1-orbit.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:245–251).
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:245–259).
 
 ~~~tex
 If $M$ is nonorientable, pass to its connected orientation double
@@ -41,6 +41,14 @@ time-$T$ map permutes the two points above a mark. Thus there are
 two lifts of prime period $T$ or one of prime period $2T$, and every
 periodic orbit upstairs arises this way. The lifted return germs
 are conjugate to the downstairs return or its square. No multiplier
+upstairs is a root of unity, and hyperbolicity is preserved in both
+directions. A hyperbolic return and its square have the same local
+stable and unstable germs. Transport by the flow therefore identifies
+the corresponding tangent planes under the covering on the global
+manifolds. Transversality follows from Section~\ref{sec:inputs} even
+for distinct lifts projecting to the same orbit. Choose a lift of
+$\Gamma$ through a lift of its mark. Its index test is unchanged
+by local isometry.
 ~~~
 
 The source argument is located at paper/sections/03-conjugate-points.tex:245-251.

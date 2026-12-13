@@ -31,7 +31,7 @@ See [GE-D4-push](GE-D4-push.md), [GE-D4-intersection](GE-D4-intersection.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:119–124).
+Outline. Reference argument (paper/sections/04-currents.tex:119–128).
 
 ~~~tex
 No inverse to the endpoint map is needed. For the pairing pull
@@ -40,6 +40,10 @@ actual lines. This is again a fundamental domain, by equivariance
 and freeness of the action on linked pairs. For a common metric
 every such pair crosses exactly once, even when several lines have
 the same endpoints. Thus the actual crossing point may equally
+well be used to choose the domain. For the orbital measure of a
+closed geodesic $\gamma$, each orientation contributes half the
+traversal multiplicity on every lift, giving
+$\mathcal C_g(\nu_\gamma)=c$, the current of its class.
 ~~~
 
 Use [GE-S4-domain](GE-S4-domain.md), [GE-S4-linked](GE-S4-linked.md), [GE-S4-radon](GE-S4-radon.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:119-125.

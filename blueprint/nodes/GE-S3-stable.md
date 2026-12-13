@@ -19,7 +19,7 @@ ml: []
 
 At the hyperbolic orbit pass to a regular analytic section with saddle return and straighten its analytic stable curve.
 
-At each mark of a hyperbolic periodic orbit there is an analytic transverse chart with return fixed point (0,0) and local stable curve y=0.|Reference argument (paper/sections/03-conjugate-points.tex:176–181).@@@@~~~tex@@Take an analytic transverse section $\Sigma$ through $p\in\Gamma$.@@Its local return is analytic by the implicit function theorem.@@By the analytic stable manifold theorem@@\cite[Theorem~3.1]{AbbondandoloMajer}, choose analytic coordinates@@on $\Sigma$ with $p=(0,0)$ and the local stable curve given by@@$y=0$. If the germ of $u
+At each mark of a hyperbolic periodic orbit there is an analytic transverse chart with return fixed point (0,0) and local stable curve y=0.
 
 ## Conventions
 
@@ -31,7 +31,26 @@ See [GE-D2-return](GE-D2-return.md), [GE-D2-KS](GE-D2-KS.md).
 
 ## Proof
 
-Outline. _\Sigma-c$ at $p$ is nonzero, its
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:176–192).
+
+~~~tex
+Take an analytic transverse section $\Sigma$ through $p\in\Gamma$.
+Its local return is analytic by the implicit function theorem.
+By the analytic stable manifold theorem
+\cite[Theorem~3.1]{AbbondandoloMajer}, choose analytic coordinates
+on $\Sigma$ with $p=(0,0)$ and the local stable curve given by
+$y=0$. If the germ of $u|_\Sigma-c$ at $p$ is nonzero, its
+convergent power series gives
+\[
+ u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0 .
+\]
+Successive returns of the forward tail of the transverse homoclinic
+give distinct points $(x_n,0)\to(0,0)$, $x_n\ne0$, at which global
+unstable arcs cross the local stable curve transversely. Along each
+arc $u=c$. Dividing by $y^m$ off the stable curve and taking the
+limit at the crossing gives $B(x_n,0)=0$. This contradicts the
+one-variable analytic identity theorem. The argument allows negative
+multipliers and complex-valued $u$.
 ~~~
 
 Use [GE-X-abbondandoloMajer](GE-X-abbondandoloMajer.md), [GE-X-symplecticReturn](GE-X-symplecticReturn.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:176-181.

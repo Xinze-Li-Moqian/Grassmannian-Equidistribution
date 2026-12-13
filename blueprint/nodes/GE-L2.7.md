@@ -44,7 +44,7 @@ See [GE-D2-mode](GE-D2-mode.md), [GE-D1-admissible](GE-D1-admissible.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:22–39).
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:22–50).
 
 ~~~tex
 Around any such point take a product chart $U\times J$ in this
@@ -65,6 +65,17 @@ in distributions with the boundary value of the integral on
 $U\times J'$. Both representatives are smooth in the angle for
 almost every $x$. Thus for almost every $x$ the identity and its
 angular derivative hold for every $\theta\in J'$, giving
+\begin{equation}\label{eq:gap}
+ \begin{aligned}
+ F(x,\theta)&=i\int\cot\!\left(\frac{\theta-\phi}{2}\right)
+                                  d\mu_x(\phi),\\
+ V\operatorname{Im} F(x,\theta)
+   &=-\frac12\int\csc^2\!\left(\frac{\theta-\phi}{2}\right)
+                                  d\mu_x(\phi)\le-\frac12 .
+ \end{aligned}
+\end{equation}
+The inequality uses that $\mu_x$ has mass one. By smoothness it
+holds everywhere along the orbit.
 ~~~
 
 Use [GE-S2-abel](GE-S2-abel.md), [GE-S2-gap](GE-S2-gap.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:22-39.

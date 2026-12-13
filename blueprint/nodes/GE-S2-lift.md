@@ -31,9 +31,14 @@ See [GE-D2-cover](GE-D2-cover.md), [GE-D2-KS](GE-D2-KS.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:250–257).
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:245–259).
 
 ~~~tex
+If $M$ is nonorientable, pass to its connected orientation double
+cover with the pullback of $g_0$. We check the Kupka--Smale property
+for this particular metric. Over a prime orbit of period $T$ the
+time-$T$ map permutes the two points above a mark. Thus there are
+two lifts of prime period $T$ or one of prime period $2T$, and every
 periodic orbit upstairs arises this way. The lifted return germs
 are conjugate to the downstairs return or its square. No multiplier
 upstairs is a root of unity, and hyperbolicity is preserved in both
@@ -42,6 +47,8 @@ stable and unstable germs. Transport by the flow therefore identifies
 the corresponding tangent planes under the covering on the global
 manifolds. Transversality follows from Section~\ref{sec:inputs} even
 for distinct lifts projecting to the same orbit. Choose a lift of
+$\Gamma$ through a lift of its mark. Its index test is unchanged
+by local isometry.
 ~~~
 
 Use [GE-S2-period](GE-S2-period.md), [GE-X-symplecticReturn](GE-X-symplecticReturn.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:251-259.

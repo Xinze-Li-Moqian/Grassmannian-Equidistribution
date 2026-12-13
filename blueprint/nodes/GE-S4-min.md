@@ -31,7 +31,7 @@ See [GE-D1-region](GE-D1-region.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:60–66).
+Outline. Reference argument (paper/sections/04-currents.tex:60–71).
 
 ~~~tex
 Let $g$ have no conjugate points. On the simply connected cover any
@@ -41,6 +41,11 @@ its pullback metric on the tangent plane is complete by the Gauss
 lemma, since radial distance controls escape to infinity. The map is
 therefore a covering and hence a diffeomorphism. Uniform metric
 comparison on $M$ makes the lifted $g$-geodesics uniform
+quasigeodesics in the hyperbolic plane. They have distinct ideal
+endpoints and stay at uniformly bounded Hausdorff distance from
+the hyperbolic lines with those endpoints. See
+\cite[Corollary~2.5 and Proposition~2.6]{Constantine} in the
+nonsingular case.
 ~~~
 
 The source argument is located at paper/sections/04-currents.tex:60-65.

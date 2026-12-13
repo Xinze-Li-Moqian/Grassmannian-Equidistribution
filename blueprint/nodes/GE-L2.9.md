@@ -51,7 +51,7 @@ See [GE-D2-wave](GE-D2-wave.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/02-preliminaries.tex:249–258).
+Outline. Reference argument (paper/sections/02-preliminaries.tex:249–265).
 
 ~~~tex
 For the analytic part of the argument we use the analytic wavefront
@@ -64,6 +64,13 @@ differential equation with analytic coefficients it lies in the
 characteristic set of the operator. Its absence over an open set
 implies analyticity there. We use the bounded-sequence criterion
 of \cite[Proposition~B.2]{SW} and the following consequence of
+H\"ormander's support theorem \cite[Theorem~8.5.6$'$]{Hormander},
+as stated in \cite[Proposition~D.2]{SW}. If $Z$ is a connected
+real-analytic manifold and $w\in\mathcal D'(Z)$ satisfies
+\begin{equation}\label{eq:unique-continuation}
+ \WF_A(w)\cap\bigl(-\WF_A(w)\bigr)=\varnothing ,
+\end{equation}
+then vanishing on a nonempty open set implies $w=0$ on $Z$.
 ~~~
 
 Use GE-X-swCriterion to identify the source convention with the chart sequence criterion, GE-S2-WF-local for regularity, GE-S2-WF-map for coordinate changes, and GE-X-swOperator with zero right hand side for general analytic operators.
