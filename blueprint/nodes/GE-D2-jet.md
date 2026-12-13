@@ -1,7 +1,7 @@
 ---
 id: GE-D2-jet
 kind: definition
-status: scaffold
+status: statement-specified
 source: "§2 thm:generic-dynamics (overleaf/sections/02-preliminaries.tex:318) · overleaf/sections/02-preliminaries.tex:318-329 · paper/sections/02-preliminaries.tex:148-159 · paper/sections/02-preliminaries.tex:183-188"
 package: dynamics
 statement_inputs: [GE-D2-return]
@@ -19,7 +19,11 @@ ml: []
 
 Require simple spectra for all iterates, and in the elliptic case a nonzero cubic Birkhoff twist coefficient in a symplectic disk chart with the order-four nonresonance.
 
+For each elliptic germ the normal form is Φ(z)=exp(i(α+b|z|²/2))z+E(z), b real nonzero, E=O(|z|⁴), DE=O(|z|³), exp(ikα)≠1 for 1≤k≤4.
+
 ## Conventions
+
+All return conditions refer to the prime orbit and every positive iterate. Use local symplectic coordinates on a transverse disk.
 
 For surface statements take M closed, connected and smooth of real dimension two. All positive multiples count. Transversality includes the same hyperbolic orbit twice.
 
