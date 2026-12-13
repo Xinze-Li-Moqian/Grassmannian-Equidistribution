@@ -1,0 +1,88 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,hmargin=1.13in,vmargin=1in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{microtype}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={Grassmannian Equidistribution of Closed Geodesics
+  for Generic Metrics on Surfaces}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{locallemma}{Local lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+\DeclareMathOperator{\Met}{Met}
+\DeclareMathOperator{\Area}{Area}
+\DeclareMathOperator{\Prob}{Prob}
+\DeclareMathOperator{\Int}{Int}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\WF}{WF}
+\DeclareMathOperator{\inj}{inj}
+
+\title[Equidistribution in the unit tangent bundle]{Equidistribution of closed geodesics in the unit tangent bundle for generic metrics on surfaces}
+\author{Xinze Li and Yangyang Li}
+
+\begin{document}
+
+\begin{abstract}
+We prove that for a Baire-generic smooth Riemannian metric on any closed surface, there exists a sequence of closed geodesics whose \emph{symmetrized} tangent lifts equidistribute in the unit tangent bundle with respect to Liouville measure, when averaged with weights given by their lengths.
+
+%For generic metrics with conjugate points, normalized area has a unique lift to a
+%probability measure invariant under both the geodesic flow and
+%reversal. We prove this rigidity using the regularity of invariant
+%distributions near a hyperbolic orbit with a transverse homoclinic.
+%For generic metrics in the interior of the set without conjugate
+%points, we approximate Liouville measure by individual symmetrized
+%periodic orbit probabilities. The proof combines an intersection
+%inequality for geodesic currents with conformal variations of length.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Let $M$ be a closed smooth surface (possibly nonorientable). We write $\Met^\infty(M)$ for the space of smooth Riemannian metrics on $M$ with the $C^\infty$ topology.
+
+For a metric $g \in \Met^\infty(M)$, we denote by by $SM$ the unit tangent bundle of $(M,g)$. We use $S_gM$ when the dependency on the metric $g$ needs to be emphasized. Let $\mathrm{d} A_g$ be the area form on $(M,g)$, by $A_g$ the total area of $(M,g)$,
+The \emph{Liouville measure} $\mu_g$ on $SM$ is the geodesic-flow-invariant smooth measure characterized, in local orthonormal coordinates $(x,\theta)$ on $SM$, by`'
+\[
+ \mathrm{d}\mu_g = \mathrm{d} A_g \wedge \mathrm{d} \theta\,.
+\]
+In particular,
+\[
+  \mu_g(SM) = 2\pi A_g(M)\,.
+\]
+
+For a closed unit-speed $g$-geodesic $\gamma$, we denote by $\ell_g(\gamma)$ its length, and define its \emph{symmetrized} tangent lift $\nu_\gamma$ on $SM$ by
+\[
+  \nu_\gamma(f) = \frac{1}{2}\int_0^{\ell_g(\gamma)} \left(f(\gamma(t), \dot{\gamma}(t)) + f(\gamma(t), \dot{\gamma}(-t))\right) \, dt
+\]
+for any continuous function $f \in C(SM)$.
+
+The main result of this paper is the following theorem.
+
+\begin{theorem}[Equidistribution in the unit tangent bundle]\label{thm:main}
+  Let $M$ be a closed smooth surface. There exists a residual set of metrics $\mathcal{R} \subset \Met^\infty(M)$ such that for every $g \in \mathcal{R}$, there exists a sequence of closed geodesics $\{\gamma_j\}_{j=1}^\infty$ satisfying
+  \begin{equation}\label{eqn:equidistribution}
+    \lim_{N \to \infty} \frac{\sum^N_{j = 1} \nu_{\gamma_j}}{\sum^N_{j = 1} \ell(\gamma_j)} = \frac{1}{\mu_g(SM)} \int_{SM} f \,d\mu_g, \quad \text{for all } f \in C(SM).
+  \end{equation}
+\end{theorem}
+
+\begin{corollary}[$C^\infty$-closing lemma on surfaces]\label{cor:closing-lemma}
+\end{corollary}
+
+
+\subsection{History and related results}
+
+\section{Preliminaries}
+
+
+
+\end{document}
