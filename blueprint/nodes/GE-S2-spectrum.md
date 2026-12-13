@@ -1,7 +1,7 @@
 ---
 id: GE-S2-spectrum
 kind: step
-status: scaffold
+status: statement-specified
 source: "§2 lem:kupka-smale (overleaf/sections/02-preliminaries.tex:331) · overleaf/sections/02-preliminaries.tex:331-335 · paper/sections/02-preliminaries.tex:153-159"
 package: dynamics
 statement_inputs: [GE-D2-return]
@@ -19,7 +19,11 @@ ml: []
 
 A root of unity gives a power with a repeated multiplier 1 since the two multipliers have product one. The remaining real or nonreal reciprocal pair gives hyperbolicity or irrational ellipticity.
 
+For a real symplectic plane map with simple spectrum for every positive power, no power has eigenvalue one. The original map is hyperbolic or irrationally elliptic.
+
 ## Conventions
+
+A transverse return is taken near the prescribed period, including every positive multiple. Kupka–Smale requires no root-of-unity multipliers and transverse weak stable and unstable intersections even for the same hyperbolic orbit.
 
 For surface statements take M closed, connected and smooth of real dimension two. All positive multiples count. Transversality includes the same hyperbolic orbit twice.
 
@@ -27,7 +31,19 @@ See [GE-D2-return](GE-D2-return.md).
 
 ## Proof
 
-Outline. Use [GE-X-symplecticReturn](GE-X-symplecticReturn.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:153-159.
+Outline. Reference argument (paper/sections/02-preliminaries.tex:153–159).
+
+~~~tex
+The latter is a condition on the $3$-jet, read by truncation as
+on p.~768. In particular the multipliers are simple for every
+iterate. The linearized return is symplectic of dimension two, so
+its multipliers are reciprocal. A root of unity would give a
+repeated eigenvalue $1$ for some power. In the elliptic
+case the nonsingular twist matrix of \cite[(4)]{Contreras} is a
+nonzero scalar.
+~~~
+
+Use [GE-X-symplecticReturn](GE-X-symplecticReturn.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:153-159.
 
 ## Lean correspondence
 

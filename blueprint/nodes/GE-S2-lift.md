@@ -1,7 +1,7 @@
 ---
 id: GE-S2-lift
 kind: step
-status: scaffold
+status: statement-specified
 source: "§2 lem:lifted-kupka-smale (overleaf/sections/02-preliminaries.tex:338) · overleaf/sections/02-preliminaries.tex:338-346 · paper/sections/03-conjugate-points.tex:251-259"
 package: dynamics
 statement_inputs: [GE-D2-cover, GE-D2-KS]
@@ -19,7 +19,11 @@ ml: []
 
 Nonresonance and hyperbolicity pass through the return covering and powers. Project immersed branches locally and apply downstairs transversality even for two lifts of one orbit.
 
+Under the orientation double covering, hyperbolicity is equivalent upstairs and downstairs, and all weak stable and unstable intersections upstairs are transverse whenever they are downstairs.
+
 ## Conventions
+
+A transverse return is taken near the prescribed period, including every positive multiple. Kupka–Smale requires no root-of-unity multipliers and transverse weak stable and unstable intersections even for the same hyperbolic orbit.
 
 For surface statements take M closed, connected and smooth of real dimension two. All positive multiples count. Transversality includes the same hyperbolic orbit twice.
 
@@ -27,7 +31,20 @@ See [GE-D2-cover](GE-D2-cover.md), [GE-D2-KS](GE-D2-KS.md).
 
 ## Proof
 
-Outline. Use [GE-S2-period](GE-S2-period.md), [GE-X-symplecticReturn](GE-X-symplecticReturn.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:251-259.
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:250–257).
+
+~~~tex
+periodic orbit upstairs arises this way. The lifted return germs
+are conjugate to the downstairs return or its square. No multiplier
+upstairs is a root of unity, and hyperbolicity is preserved in both
+directions. A hyperbolic return and its square have the same local
+stable and unstable germs. Transport by the flow therefore identifies
+the corresponding tangent planes under the covering on the global
+manifolds. Transversality follows from Section~\ref{sec:inputs} even
+for distinct lifts projecting to the same orbit. Choose a lift of
+~~~
+
+Use [GE-S2-period](GE-S2-period.md), [GE-X-symplecticReturn](GE-X-symplecticReturn.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:251-259.
 
 ## Lean correspondence
 

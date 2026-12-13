@@ -1,7 +1,7 @@
 ---
 id: GE-S2-period
 kind: step
-status: scaffold
+status: statement-specified
 source: "§2 lem:lifted-kupka-smale (overleaf/sections/02-preliminaries.tex:338) · overleaf/sections/02-preliminaries.tex:338-346 · paper/sections/03-conjugate-points.tex:245-251"
 package: dynamics
 statement_inputs: [GE-D2-cover, GE-D1-orbit]
@@ -19,7 +19,11 @@ ml: []
 
 A prime T downstairs gives two T-orbits or one 2T-orbit by the action on the two lifts. Every lifted orbit projects and returns conjugate locally to the first or second power.
 
+Every upstairs periodic orbit is of this form and its prime return germ is locally conjugate to the corresponding first or second downstairs return.
+
 ## Conventions
+
+A transverse return is taken near the prescribed period, including every positive multiple. Kupka–Smale requires no root-of-unity multipliers and transverse weak stable and unstable intersections even for the same hyperbolic orbit.
 
 For surface statements take M closed, connected and smooth of real dimension two. All positive multiples count. Transversality includes the same hyperbolic orbit twice.
 
@@ -27,7 +31,19 @@ See [GE-D2-cover](GE-D2-cover.md), [GE-D1-orbit](GE-D1-orbit.md).
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/03-conjugate-points.tex:245-251. Expansion is pending.
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:245–251).
+
+~~~tex
+If $M$ is nonorientable, pass to its connected orientation double
+cover with the pullback of $g_0$. We check the Kupka--Smale property
+for this particular metric. Over a prime orbit of period $T$ the
+time-$T$ map permutes the two points above a mark. Thus there are
+two lifts of prime period $T$ or one of prime period $2T$, and every
+periodic orbit upstairs arises this way. The lifted return germs
+are conjugate to the downstairs return or its square. No multiplier
+~~~
+
+The source argument is located at paper/sections/03-conjugate-points.tex:245-251.
 
 ## Lean correspondence
 

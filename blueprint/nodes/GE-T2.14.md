@@ -1,7 +1,7 @@
 ---
 id: GE-T2.14
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "§2 thm:homoclinic (overleaf/sections/02-preliminaries.tex:350) · overleaf/sections/02-preliminaries.tex:349-354 · paper/sections/02-preliminaries.tex:161-166"
 package: dynamics
 statement_inputs: [GE-D2-KS, GE-D1-orbit]
@@ -23,13 +23,26 @@ outside $\Gamma$.
 
 ## Conventions
 
+A transverse return is taken near the prescribed period, including every positive multiple. Kupka–Smale requires no root-of-unity multipliers and transverse weak stable and unstable intersections even for the same hyperbolic orbit.
+
 For surface statements take M closed, connected and smooth of real dimension two. All positive multiples count. Transversality includes the same hyperbolic orbit twice.
 
 See [GE-D2-KS](GE-D2-KS.md), [GE-D1-orbit](GE-D1-orbit.md).
 
 ## Proof
 
-Outline. Use [GE-X-contrerasOliveira](GE-X-contrerasOliveira.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:161-166.
+Outline. Reference argument (paper/sections/02-preliminaries.tex:161–166).
+
+~~~tex
+The exclusion of roots of unity and the intersection condition give
+the Kupka--Smale property of Contreras and Oliveira
+\cite[p.~2]{CO}. For a smooth Kupka--Smale metric on a closed
+oriented surface, their Theorem~A gives a homoclinic point off each
+hyperbolic periodic orbit. The transversality of this intersection
+follows from the case $\Gamma=\Delta$ above.
+~~~
+
+Use [GE-X-contrerasOliveira](GE-X-contrerasOliveira.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:161-166.
 
 ## Lean correspondence
 

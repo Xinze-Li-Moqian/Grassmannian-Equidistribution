@@ -1,7 +1,7 @@
 ---
 id: GE-S2-cross
 kind: step
-status: scaffold
+status: statement-specified
 source: "§2 thm:homoclinic (overleaf/sections/02-preliminaries.tex:350) · overleaf/sections/02-preliminaries.tex:356-358 · paper/sections/02-preliminaries.tex:161-166 · paper/sections/03-conjugate-points.tex:261-265"
 package: dynamics
 statement_inputs: [GE-D2-KS]
@@ -19,7 +19,11 @@ ml: []
 
 The off-orbit point belongs to both weak branches. Taking the same orbit twice in the Kupka–Smale condition gives a transverse intersection.
 
+For a smooth Kupka–Smale metric on a closed oriented surface each hyperbolic periodic orbit has a transverse homoclinic point off the orbit.
+
 ## Conventions
+
+A transverse return is taken near the prescribed period, including every positive multiple. Kupka–Smale requires no root-of-unity multipliers and transverse weak stable and unstable intersections even for the same hyperbolic orbit.
 
 For surface statements take M closed, connected and smooth of real dimension two. All positive multiples count. Transversality includes the same hyperbolic orbit twice.
 
@@ -27,7 +31,17 @@ See [GE-D2-KS](GE-D2-KS.md).
 
 ## Proof
 
-Outline. Use [GE-T2.14](GE-T2.14.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:261-265.
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:261–265).
+
+~~~tex
+On the resulting oriented surface, which is $M$ itself if orientable,
+the metric is smooth and Kupka--Smale. Contreras and Oliveira
+\cite[Theorem~A]{CO} give a homoclinic point off the chosen orbit.
+The intersection is transverse by the equal-orbit case of the
+Kupka--Smale condition.
+~~~
+
+Use [GE-T2.14](GE-T2.14.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:261-265.
 
 ## Lean correspondence
 
