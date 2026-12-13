@@ -31,7 +31,9 @@ See [GE-D1-sym](GE-D1-sym.md), [GE-D1-projected](GE-D1-projected.md), [GE-D1-adm
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:74–81).
+Outline. For n≥0 use ∑_{j=0}^n T_j η_j divided by ∑_{j=0}^n T_j. This is a probability on the compact metrizable unit bundle, so there exists a weakly convergent subsequence. In any such limit test each fixed time and reversal against continuous functions, then test base pullbacks using base equidistribution. No countable restriction on time is needed (paper/sections/03-conjugate-points.tex:74–80).
+
+Reference argument (paper/sections/03-conjugate-points.tex:74–81).
 
 ~~~tex
 Otherwise the length-weighted averages of the probabilities

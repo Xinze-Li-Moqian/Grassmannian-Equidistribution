@@ -31,7 +31,9 @@ See [GE-D1-orbit](GE-D1-orbit.md), [GE-D2-index](GE-D2-index.md).
 
 ## Proof
 
-Outline. An open set meeting the limit support has positive limit mass. Portmanteau gives positive mass along the subsequence eventually. Some time integral in a finite sum is positive, and reversal preserves the conjugate locus.
+Outline. An open set meeting the limiting support has positive limiting mass, hence positive mass for some finite average by the open-set inequality. Positive periods give a contributing summand. Reversal stability brings a hit on the reverse traversal to the original orbit, and invariance brings it to the mark (paper/sections/03-conjugate-points.tex:74–80,217–227).
+
+An open set meeting the limit support has positive limit mass. Portmanteau gives positive mass along the subsequence eventually. Some time integral in a finite sum is positive, and reversal preserves the conjugate locus.
 
 Reference argument (paper/sections/03-conjugate-points.tex:74–81).
 
