@@ -92,3 +92,4 @@ def MorseIndex : Prop :=
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_3014a426f9a7 | scope: statement | verdict: pass | campaign/reviews/GE-X-morseIndex-statement.md
