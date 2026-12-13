@@ -37,23 +37,7 @@ Outline. Use [GE-S5-residual](GE-S5-residual.md), [GE-S5-distinct](GE-S5-distinc
 
 ## Lean correspondence
 
-Reduction. The remaining manuscript premises are open.
-
-Proposed interface with the common surface context in [the packet](../DRAFT.md).
-
-```lean
-theorem theorem14
-  {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-  [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
-  {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-  [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] :
-    ∀ᶠ g : interior (Set.ofPred (fun g : SmoothMetric B M ↦ g.noConjugatePoints)) in residual (interior (Set.ofPred (fun g : SmoothMetric B M ↦ g.noConjugatePoints))),
-      ∃ γ : ℕ → g.val.flow.PeriodicTrajectory,
-        Function.Injective (fun j : ℕ ↦ g.val.base '' g.val.flow.orbit (γ j).point) ∧
-        Tendsto (fun j : ℕ ↦ symmetrizedOrbit g.val.reverse (γ j)) atTop
-          (𝓝 g.val.liouville)
-```
+Draft `GrassmannianYangyang.theorem14` in `GrassmannianYangyang.Frozen.Paper.Theorem14`. Source conclusion on the relative interior domain for every Euler characteristic. The selection and persistence premises belong in the proof. Geometric distinctness is injectivity of base images.
 
 - Adapt `GrassmannianEquidistribution.theorem14_of_selection` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Proof.lean:31` at `836d63c`.
 

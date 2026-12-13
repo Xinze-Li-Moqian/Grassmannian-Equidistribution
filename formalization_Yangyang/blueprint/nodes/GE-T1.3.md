@@ -35,28 +35,11 @@ Outline. Intersect the singleton locus with C and apply the unique-cluster argum
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
-
-Proposed interface with the common surface context in [the packet](../DRAFT.md).
-
-```lean
-theorem theorem13
-  {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-  [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
-  {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-  [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] :
-    ∀ᶠ g : ↥(Set.ofPred (fun g : SmoothMetric B M ↦ g.noConjugatePoints))ᶜ in residual (↥(Set.ofPred (fun g : SmoothMetric B M ↦ g.noConjugatePoints))ᶜ), g.val.admissible = {g.val.liouville} ∧
-      ∀ γ : ℕ → g.val.flow.PeriodicTrajectory,
-        ProjectedEquidistributed γ g.val.base g.val.areaProbability →
-        ProjectedEquidistributed γ g.val.line g.val.grassmannianProbability
-```
+Draft `GrassmannianYangyang.theorem13` in `GrassmannianYangyang.Frozen.Paper.Theorem13`. Source conclusion. Density is a proof obligation. Both cumulative tests use the same sequence and the same total length.
 
 - Import `GrassmannianEquidistribution.theorem13_of_density` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Surfaces.lean:60` at `836d63c`.
 - Import `GrassmannianEquidistribution.theorem13` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Rigidity.lean:34` at `836d63c`.
 - Adapt `ExternalInputs.theorem13` from `formalization/ExternalInputs/DensityApplications.lean:64` at `836d63c`.
-
-Registered scope of the proposed route includes `ExternalInputs.abbondandoloMajer`, `ExternalInputs.blpExpansion`, `ExternalInputs.blpSingularSupport`, `ExternalInputs.blpSmoothProjection`, `ExternalInputs.blpSzego`, `ExternalInputs.contreras`, `ExternalInputs.contrerasOliveira`, `ExternalInputs.liStaffa`, `ExternalInputs.liouville`, `ExternalInputs.morseIndex`, `ExternalInputs.strohmaierWitten`, `ExternalInputs.symplecticReturn`, `ExternalInputs.whitneyApproximation`, `ExternalInputs.whitneyEmbedding`.
 
 ## Open issues
 

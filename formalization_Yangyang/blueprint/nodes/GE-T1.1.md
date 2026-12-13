@@ -45,22 +45,7 @@ Outline. Use the same good metric and sequence for all tests. Glue the two resid
 
 ## Lean correspondence
 
-Reduction. The remaining manuscript premises are open.
-
-Proposed interface with the common surface context in [the packet](../DRAFT.md).
-
-```lean
-theorem theorem11
-  {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-  [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
-  {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-  [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] :
-    ∀ᶠ g : SmoothMetric B M in residual (SmoothMetric B M),
-      ∃ γ : ℕ → g.flow.PeriodicTrajectory,
-        ProjectedEquidistributed γ g.line g.grassmannianProbability ∧
-        Dense (⋃ j : ℕ, g.line '' g.flow.orbit (γ j).point)
-```
+Draft `GrassmannianYangyang.theorem11` in `GrassmannianYangyang.Frozen.Paper.Theorem11`. Source statement adapted from the conclusion alone. The trajectory form retains the full arclength period, with the curve conversion supplied by `arclength_conclusion`. Project strengthening of the density clause specifies the same witnessing sequence.
 
 - Adapt `GrassmannianEquidistribution.surface_main_reduction` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Surfaces.lean:33` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.arclength_conclusion` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Surfaces.lean:51` at `836d63c`.

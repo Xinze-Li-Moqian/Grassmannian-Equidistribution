@@ -39,21 +39,7 @@ Outline. Use [GE-T1.1](GE-T1.1.md), [GE-S1-directions](GE-S1-directions.md), [GE
 
 ## Lean correspondence
 
-Reduction. The remaining manuscript premises are open.
-
-Proposed interface with the common surface context in [the packet](../DRAFT.md).
-
-```lean
-theorem corollary12
-  {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-  [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
-  {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-  [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] (g : SmoothMetric B M) (z : g.Sphere) :
-    ∃ (k : ℕ → SmoothMetric B M) (T : ℕ → ℝ), Tendsto k atTop (𝓝 g) ∧
-      ∀ j : ℕ, 0 < T j ∧ (k j).inner z.val.proj z.val.snd z.val.snd = 1 ∧
-        ∃ u : (k j).Sphere, u.val = z.val ∧ (k j).flow (T j) u = u
-```
+Draft `GrassmannianYangyang.corollary12` in `GrassmannianYangyang.Frozen.Paper.Corollary12`. Source conclusion. Theorem 1.1 belongs in the proof. Equality in the fixed tangent bundle prescribes the original point and velocity for every metric.
 
 - Adapt `GrassmannianEquidistribution.corollary12_of_main` from `formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Proof.lean:65` at `836d63c`.
 - Adapt `ExternalInputs.closing_of_individual` from `formalization/ExternalInputs/DensityApplications.lean:103` at `836d63c`.
