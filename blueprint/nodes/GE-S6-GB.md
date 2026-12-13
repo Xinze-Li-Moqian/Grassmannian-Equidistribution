@@ -47,3 +47,4 @@ New external obligation in the campaign. This extends the registry used by the o
 - [note] The cited orientation-free formula requires no double-cover reduction. The scalar-curvature and finite CW conventions are project identifications.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_e3df3afe28c6 | scope: statement | verdict: pass | campaign/reviews/conclusion-gauss-bonnet-statement.md
