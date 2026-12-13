@@ -65,3 +65,10 @@ Adopted: the routes for GE-S5-move and GE-T1.4 (doubts filled; frozen statements
 gain GE-S5-axis and GE-S2-cont. GE-S5-referenceLaw is not split out now (the selection lead may propose it).
 GE-S5-smoothReturn (geodesics, consumer GE-S5-prime) is accepted in principle as the internal smooth-return helper; the
 node is created when geodesics is staffed, replacing the GE-X-primeReturnPerturbation smooth claim.
+
+## Revisions of the five returned externals, 28099d274..6e6aa0d14
+Adopted. GE-X-primeReturnPerturbation is now the C² Corollary 4.2 only, the smooth step is internal (GE-S5-smoothReturn,
+to be created with geodesics; then replace GE-S5-prime's edge). GE-T2.11 marks the 3-jet reading with p. 768.
+GE-X-blpSzego keeps all-mode smoothness and moves the low-mode regularity out of the stub. GE-X-symplecticReturn keeps
+only the cited linear statement; nonlinear preservation is project application. GE-S6-GB is orientation-free with the
+Burrin Def. 11/14 and Thm 6 vs Thm 7 evidence and K_g = scalarCurvature/2.
