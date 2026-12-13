@@ -1,7 +1,7 @@
 ---
 id: GE-S1-directions
 kind: step
-status: scaffold
+status: statement-specified
 source: "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · paper/sections/01-introduction.tex:83-91 · audit/CLOSING_LEMMA.md:39-47"
 package: closing
 statement_inputs: [GE-D1-line, GE-D1-flow, GE-D1-reverse]
@@ -19,7 +19,11 @@ ml: []
 
 Dense periodic lines imply dense periodic vectors, since the line projection is open and the reverse of a periodic vector is periodic.
 
+At any fixed g, if the union of tangent line lifts of periodic orbits is dense in G₁(M), the periodic vectors are dense in S_gM.
+
 ## Conventions
+
+These are auxiliary steps for the Overleaf closing corollary. Convergence of metrics and diffeomorphisms is smooth, and marked vectors converge in TM. A marked period is any positive return time.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,9 @@ See [GE-D1-line](GE-D1-line.md), [GE-D1-flow](GE-D1-flow.md), [GE-D1-reverse](GE
 
 ## Proof
 
-Outline. The source argument is located at audit/CLOSING_LEMMA.md:39-47. Expansion is pending.
+Outline. Map an arbitrary open set to the line quotient. Its inverse image is the union of the set and its reversal, and reversing a periodic vector preserves periodicity.
+
+The source argument is located at audit/CLOSING_LEMMA.md:39-47.
 
 ## Lean correspondence
 

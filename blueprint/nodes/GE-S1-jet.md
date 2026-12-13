@@ -1,7 +1,7 @@
 ---
 id: GE-S1-jet
 kind: step
-status: scaffold
+status: statement-specified
 source: "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · audit/CLOSING_LEMMA.md:55-75"
 package: closing
 statement_inputs: [GE-D1-metric]
@@ -19,7 +19,11 @@ ml: []
 
 Given nonzero (x,v) and nearby tangent vectors converging to it, realize the tail by tangent maps at (x,v) of diffeomorphisms tending smoothly to the identity, supported in a single chart.
 
+For any z_j→z=(x,v), v≠0, one obtains DΦ_j(z)=z_j for all sufficiently large j and Φ_j=id outside a common compact subset of the chart.
+
 ## Conventions
+
+These are auxiliary steps for the Overleaf closing corollary. Convergence of metrics and diffeomorphisms is smooth, and marked vectors converge in TM. A marked period is any positive return time.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,9 @@ See [GE-D1-metric](GE-D1-metric.md).
 
 ## Proof
 
-Outline. The source argument is located at audit/CLOSING_LEMMA.md:55-75. Expansion is pending.
+Outline. Write the vectors as (0,b),(a_j,b_j). Choose λ(b)=1 and a smooth compact cutoff ρ equal to one near zero. Add ρ(y)(a_j+λ(y)(b_j−b)) to y. All derivative errors tend to zero. A first derivative error below one gives a global inverse by contraction, and the maps extend by identity.
+
+The source argument is located at audit/CLOSING_LEMMA.md:55-75.
 
 ## Lean correspondence
 
