@@ -37,23 +37,7 @@ Outline. Keep a single family of weighted classes across all metric comparisons.
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
-
-Proposed interface with the common surface context in [the packet](../DRAFT.md).
-
-```lean
-theorem proposition53
-  {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-  [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
-  {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-  [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] (hχ : surfaceEuler B M < 0) (r : SmoothMetric B M) :
-    ∀ g : interior (Set.ofPred (fun g : SmoothMetric B M ↦ g.noConjugatePoints)),
-      ∃ (h : ℕ → interior (Set.ofPred (fun g : SmoothMetric B M ↦ g.noConjugatePoints))) (a : ∀ n : ℕ, (h n).val.flow.PeriodicTrajectory),
-        Tendsto h atTop (𝓝 g) ∧
-        Tendsto (fun n : ℕ ↦ r.referenceOrbit (h n).val (a n)) atTop
-          (𝓝 (g.val.liouville.map (g.val.radial r)))
-```
+Draft `GrassmannianYangyang.proposition53` in `GrassmannianYangyang.Frozen.Paper.Proposition53`. Source specialization of the selection premise to negative Euler characteristic. Radial transport to any fixed reference realizes the varying-bundle convergence. All approximating metrics lie in the interior.
 
 - Adapt the premise of `GrassmannianEquidistribution.theorem14_of_selection` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Proof.lean:31` at `836d63c`.
 

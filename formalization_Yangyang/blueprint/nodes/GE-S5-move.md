@@ -32,21 +32,7 @@ Outline. Continue the given period by GE-S5-continue. Integrate each test over t
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
-
-Proposed interface with the common surface context in [the packet](../DRAFT.md).
-
-```lean
-theorem orbitPersistence
-  {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-  [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
-  {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-  [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] (r : SmoothMetric B M) :
-    ∀ g : interior (Set.ofPred (fun g : SmoothMetric B M ↦ g.noConjugatePoints)), ∀ a : g.val.flow.PeriodicTrajectory,
-      ∀ U : Set (ProbabilityMeasure r.Sphere), U ∈ 𝓝 (r.referenceOrbit g.val a) →
-        ∀ᶠ h in 𝓝 g, ∃ b : h.val.flow.PeriodicTrajectory, r.referenceOrbit h.val b ∈ U
-```
+Draft `GrassmannianYangyang.orbitPersistence` in `GrassmannianYangyang.Frozen.Paper.OrbitPersistence`. Generalization of §5 to all Euler characteristics as in the persistence premise. The nonnegative case is vacuous by GE-S6-empty. Neighborhoods of metrics are relative to the interior.
 
 - Adapt the premise of `GrassmannianEquidistribution.theorem14_of_selection` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Proof.lean:31` at `836d63c`.
 

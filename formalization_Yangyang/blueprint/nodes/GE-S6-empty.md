@@ -32,19 +32,8 @@ Outline. Use [GE-S6-Hopf](GE-S6-Hopf.md), [GE-S6-GB](GE-S6-GB.md), [GE-S6-flat](
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Draft `GrassmannianYangyang.emptyInteriorOfNonnegativeEuler` in `GrassmannianYangyang.Frozen.Paper.EmptyInteriorOfNonnegativeEuler`. New source gate combining the positive and zero Euler cases. Only the interior is asserted empty in the combined conclusion.
 
-Proposed interface with the common surface context in [the packet](../DRAFT.md).
-
-```lean
-theorem emptyInteriorOfNonnegativeEuler
-  {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-  [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
-  {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-  [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] (hχ : 0 ≤ surfaceEuler B M) :
-    interior (Set.ofPred (fun g : SmoothMetric B M ↦ g.noConjugatePoints)) = ∅
-```
 
 ## Open issues
 

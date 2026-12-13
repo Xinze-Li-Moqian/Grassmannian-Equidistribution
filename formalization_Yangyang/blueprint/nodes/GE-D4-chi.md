@@ -30,22 +30,22 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Proposed definition using pinned Tau Ceti declarations.
+Draft `GrassmannianYangyang.surfaceEuler` in `GrassmannianYangyang.Frozen.Geometry.SurfaceEuler`. New definition using the compact manifold theorem. No finite CW hypothesis is passed to the gates.
 
 Use TauCeti.FiniteCWType.of_isManifold in TauCeti/Geometry/Manifold/Morse/CWModel.lean:576 and TauCeti.eulerChar in TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/FiniteCWType.lean at c7c4564a2d2b.
 
-Proposed interface with the common surface context in [the packet](../DRAFT.md).
-
-```lean
-variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-  [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
-  {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-  [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
-variable (B M) in
-noncomputable def surfaceEuler : ℤ :=
-  letI : TauCeti.FiniteCWType M := TauCeti.FiniteCWType.of_isManifold (I := 𝓘(ℝ, B)) M
-  TauCeti.eulerChar M
+```lean consumer-uses
+noncomputable section
+open Module
+open scoped ContDiff Manifold
+open GrassmannianYangyang
+universe u v
+example (B : Type u) [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B]
+    (M : Type v) [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] : ℤ :=
+  surfaceEuler B M
+end
 ```
 
 ## Open issues
