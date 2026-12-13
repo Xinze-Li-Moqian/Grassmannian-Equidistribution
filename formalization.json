@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "set_by": "owner",
+  "set_at": "2026-12-13",
+  "allowed_agents": [
+    "claude",
+    "codex",
+    "antigravity",
+    "opencode"
+  ],
+  "roles": {
+    "coordinator": {
+      "agent": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "high",
+      "note": "The Math Verification bot (owner's Orca Home chat) is the coordinator and canonical writer."
+    },
+    "math_orchestrator": {
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "high"
+    },
+    "coordinator_assistant": null,
+    "coordinator_review_assistant": null,
+    "lead": {
+      "agent": "codex",
+      "model": "gpt-6.2-sol",
+      "effort": "high"
+    },
+    "worker_hard": {
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "medium"
+    },
+    "worker_routine": {
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "low"
+    },
+    "reviewer": {
+      "rule": "different_agent_from_all_contributors",
+      "by_author_agent": {
+        "codex": {
+          "agent": "claude",
+          "model": "claude-opus-5-5",
+          "effort": "high"
+        },
+        "claude": {
+          "agent": "codex",
+          "model": "gpt-6.3-astra",
+          "effort": "high"
+        },
+        "antigravity": {
+          "agent": "claude",
+          "model": "claude-opus-5-5",
+          "effort": "high"
+        }
+      },
+      "constitutional": [
+        {
+          "agent": "claude",
+          "model": "claude-opus-5-5",
+          "effort": "high"
+        },
+        {
+          "agent": "antigravity",
+          "model": "gemini-4-hydrogen-high"
+        }
+      ],
+      "rule_note": "Reviewer is always a different agent from every contributor. Constitutional statements (Theorem 1.1, 1.3, 1.4, Prop 5.3 and their defining notions) get two independent statement reviews."
+    },
+    "intake": {
+      "agent": "opencode",
+      "model": "opencode-go/deepseek-v4-pro"
+    },
+    "qmd_author": null,
+    "qmd_polish": null,
+    "qmd_reviewer": null,
+    "verifier": {
+      "agent": "opencode",
+      "model": "opencode-go/deepseek-v4.1-flash"
+    }
+  },
+  "fallback": {
+    "default_mode": "switch",
+    "by_agent": {
+      "codex": {
+        "mode": "switch",
+        "trigger": "usage above stop_percent, or unavailable",
+        "use": {
+          "agent": "claude",
+          "model": "claude-opus-5-5",
+          "effort": "high"
+        }
+      },
+      "claude": {
+        "mode": "switch",
+        "trigger": "usage above stop_percent, or unavailable",
+        "use": {
+          "agent": "antigravity",
+          "model": "gemini-4-hydrogen-high"
+        }
+      },
+      "antigravity": {
+        "mode": "switch",
+        "trigger": "usage above stop_percent, or unavailable",
+        "use": {
+          "agent": "claude",
+          "model": "claude-opus-5-5",
+          "effort": "high"
+        }
+      },
+      "opencode": {
+        "mode": "switch",
+        "trigger": "unavailable or rate limited",
+        "use": {
+          "agent": "codex",
+          "model": "gpt-6.3-astra",
+          "effort": "low"
+        }
+      }
+    }
+  },
+  "budgets": {
+    "max_leads": 2,
+    "intake_when_leads_at_least": 4,
+    "revision_cap": 3,
+    "no_progress_turns": 300,
+    "expansion_review_min_difficulty": "hard",
+    "min_workers_per_lead": 2,
+    "review_batch_window_minutes": 10
+  },
+  "usage": {
+    "source": "orca",
+    "command": "orca account list --json",
+    "providers": {
+      "claude": "rateLimits.claude",
+      "codex": "rateLimits.codex",
+      "antigravity": "rateLimits.antigravity",
+      "opencode": "rateLimits.opencodeGo"
+    },
+    "stop_percent": 95,
+    "check_at": "before every launch and at task boundaries; no polling",
+    "startup_test": "docs/setup/usage-test.json",
+    "windows_by_agent": {
+      "claude": [
+        "session",
+        "weekly"
+      ]
+    }
+  },
+  "verification": {
+    "placement": "remote",
+    "setup": "pending",
+    "when": "milestones: a batch of accepted packages, or before reporting coverage; never per edit",
+    "milestone_quiet_minutes": 30,
+    "milestone_max_wait_minutes": 120,
+    "milestone_batch_size": 20,
+    "roots": [
+      "GrassmannianEquidistribution"
+    ],
+    "remote": {
+      "ssh_target": "yli68@daccssfe.crc.nd.edu",
+      "control_socket": "~/.ssh/crc-control.sock",
+      "base_dir": "/groups/yli68/AI4Math/crc-jobs/ge-campaign",
+      "dispatch": "keys",
+      "toolchain_setup": [
+        "export PATH=\"$HOME/.elan/bin:$PATH\"",
+        "export CURL_CA_BUNDLE=/etc/pki/tls/certs/ca-bundle.crt GIT_SSL_CAINFO=/etc/pki/tls/certs/ca-bundle.crt"
+      ],
+      "cache_command": "lake exe cache get",
+      "packages_dir": "/groups/yli68/AI4Math/Mathlib/<mathlib rev> + /groups/yli68/AI4Math/Tau_Ceti/<TauCeti rev> (per-package symlinks)",
+      "tmux_target": "herdr tab GE-build on the qrsh node (to be wired at remote setup)",
+      "allocation_process": "qrsh",
+      "project_artifact_cache": "fresh"
+    }
+  }
+}
