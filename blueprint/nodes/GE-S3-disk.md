@@ -31,7 +31,9 @@ See [GE-D2-jet](GE-D2-jet.md), [GE-D2-return](GE-D2-return.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:229–243).
+Outline. Use the GE-D2-return hit near the prime time. At every nearby point, differentiating the hit adds X dτ, killed by dλ. Flow invariance of dλ therefore preserves its nondegenerate disk restriction everywhere in the germ. For a q-cycle sum its q positive hit times. Modulo X its derivative is the time-sum derivative, hence conjugate to a positive power of the prime transverse return. Apply nondegeneracy at that multiple. Hyperbolicity descends since any unit-modulus eigenvalue remains so under powers (paper/sections/03-conjugate-points.tex:229–242).
+
+Reference argument (paper/sections/03-conjugate-points.tex:229–243).
 
 ~~~tex
 If $z$ is hyperbolic, mark it on its orbit. Otherwise take a small

@@ -31,7 +31,9 @@ See [GE-D2-KS](GE-D2-KS.md), [GE-D2-index](GE-D2-index.md), [GE-D2-cover](GE-D2-
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:267–304).
+Outline. Continue that one mark on a fixed section through the tested phase. Keep [a,b] and f unchanged and continue the crossing on a second section disjoint from the orbit. Pull back nearby downstairs metrics on the same cover. The C² neighborhood supplied by persistence restricts to a smooth-open neighborhood. For analytic approximation intersect with the required finite derivative bounds downstairs before pulling back, with the analytic structure lifted through covering charts (paper/sections/03-conjugate-points.tex:267–325).
+
+Reference argument (paper/sections/03-conjugate-points.tex:267–304).
 
 ~~~tex
 Only the marked hyperbolic orbit, its strict index inequality and

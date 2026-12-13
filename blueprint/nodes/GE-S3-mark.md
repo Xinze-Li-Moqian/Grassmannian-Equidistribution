@@ -23,6 +23,8 @@ The designated oriented surface has a hyperbolic periodic mark with the same neg
 
 ## Conventions
 
+Use a single witness (z,T,[a,b],f,w) with w off the marked orbit in its transverse homoclinic intersection. Keep the phase of the tested point and the entire test, even across several periods. Choose the identity cover for oriented M and a fixed connected orientation cover otherwise. Lift the mark and take its actual closing period, doubling the prime period if the sheets interchange. Use genericity downstairs and transfer Kupka–Smale to that pullback (paper/sections/03-conjugate-points.tex:217–265).
+
 Write C for the open set of metrics with some conjugate points. The designated oriented surface is M when oriented and the connected orientation cover otherwise, always with the induced metric. A negative test means one fixed compactly supported smooth normal variation with strictly negative index.
 
 For surface statements take M closed, connected and smooth of real dimension two. Select generic data on the original smooth surface. On the connected orientation cover use only the prescribed pullback.
