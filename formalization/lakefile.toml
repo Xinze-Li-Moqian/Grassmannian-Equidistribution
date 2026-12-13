@@ -19,3 +19,6 @@ name = "GrassmannianEquidistribution"
 
 [[lean_lib]]
 name = "Checks"
+
+[[lean_lib]]
+name = "ExternalInputs"

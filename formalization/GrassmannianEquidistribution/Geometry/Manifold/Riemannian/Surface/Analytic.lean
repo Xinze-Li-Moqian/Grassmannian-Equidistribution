@@ -2,7 +2,6 @@ module
 
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Coordinates
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Oriented
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
 
 /-!
 # Analytic angular fields on a Riemannian surface

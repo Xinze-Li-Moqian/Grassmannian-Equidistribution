@@ -175,8 +175,9 @@ differentiates test densities, including the absolute Jacobian of the inverse.
 
 The last implication uses a compatible family of angular charts along an
 orbit. Flow invariance, the inverse variational equation and analytic time
-maps are proved locally. The remaining geometric task is to construct this
-family from the unit tangent bundle, metric and distribution on a surface.
+maps are proved locally. In the last part of the index,
+`Surface.exists_geometricAtlas` constructs the family and `lemma33`
+gives the two intrinsic conclusions on the unit tangent bundle.
 -/
 
 #check strict_vertical_of_transport
@@ -224,3 +225,92 @@ on the tangent Grassmann bundle. The paper needs the current intersection
 pairing, the angular identification and the selection of closed geodesics.
 These steps remain outside the checks above.
 -/
+
+/-! ## Oriented Riemannian surfaces -/
+
+section
+open GrassmannianEquidistribution.Surface
+#check exists_oriented_frame
+#check normal_eq_quarterTurn
+#check covariant_frame
+#check bracket
+#check GrassmannianEquidistribution.Surface.curvature
+#check sectionalCurvature_eq_gaussian
+#check surfaceFrameAt
+#check exists_analytic_surface_frame
+#check along_direction
+#check horizontal_iff
+#check normalField_iff
+#check geodesicField_iff
+end
+
+/-! ## Geometry and motion of the unit tangent bundle -/
+
+section
+open GrassmannianEquidistribution GrassmannianEquidistribution.Surface
+
+#check UnitTangent.complete_spray
+#check UnitTangent.smooth_sprayFlow
+#check UnitTangent.velocity_lift
+#check UnitTangent.geodesic
+#check direction_add_congr
+#check AngularFrame.exists_centered
+#check AngularFrame.analytic_change
+#check AngularFrame.isManifold
+#check AngularFrame.geodesicVector_chart
+#check AngularFrame.verticalVector_chart
+#check AngularFrame.horizontalNormal_chart
+#check AngularFrame.hasDerivAt_orbit
+#check AngularFrame.smooth_flow
+#check AngularFrame.change_H
+#check AngularFrame.change_X
+#check AngularFrame.change_V
+#check Microlocal.SmoothMotion.exists_localMotion
+#check AngularFrame.frame_overlap
+#check AngularFrame.orbit_motions
+end
+
+/-! ## Scalar distributions on manifolds and angular Fourier series -/
+
+section
+open GrassmannianEquidistribution.Surface
+
+#check UnitTangent.compactSpace
+#check ScalarDistribution.coordinateDensity
+#check ScalarDistribution.integral_coordinateDensity
+#check ScalarDistribution.existsUnique_test
+#check ScalarDistribution.decompose_density
+#check ScalarDistribution.eq_of_read_eq
+#check ScalarDistribution.read_change
+#check ScalarDistribution.agreeNear_read
+#check ScalarDistribution.existsUnique_inChart
+#check ScalarDistribution.restrict_inChart
+#check ScalarDistribution.IsDensityDerivative
+#check ScalarDistribution.SolvesTransport
+#check ScalarDistribution.existsUnique_densityDerivative
+#check ScalarDistribution.SolvesTransport.in_chart
+#check chartFrequency_pair
+#check chartFrequency_change
+#check ScalarDistribution.mem_iff_inChart
+#check ScalarDistribution.representative_iff_empty_fiber
+#check LocallyBoundedModes
+#check LocallyBoundedModes.hasSum_iff_partialSums
+#check LocallyBoundedModes.expansion
+#check AngularFrame.det_change
+#check AngularFrame.mode_change
+#check AngularFrame.rephase_bounds
+#check AngularFrame.change_expansion
+#check PositiveAngularSpectrum
+#check expansion_at
+#check geodesic_density_derivative
+#check geodesic_transport
+end
+
+/-! ## Geometric Lemma 3.3 · lem:analytic -/
+
+#check Surface.angularDataAt
+#check Surface.angularDataAt_frame
+#check Surface.exists_geometricAtlas
+#check Surface.analytic_in_angular_chart
+#check @GrassmannianEquidistribution.lemma33
+#print axioms GrassmannianEquidistribution.lemma33

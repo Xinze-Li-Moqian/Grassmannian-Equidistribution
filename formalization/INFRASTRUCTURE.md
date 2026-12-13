@@ -1,12 +1,59 @@
 # Mathematical infrastructure
 
-This is a map of the results available at the Phase 1 checkpoint. For full Lean
+This index covers the working library. [VERIFICATION.md](VERIFICATION.md) preserves the historical Phase 1 results. For full Lean
 types run `lake lean Infrastructure.lean`. The [module map](INVENTORY.md#module-map)
 links every file. [declarations.tsv](declarations.tsv) records references found in
 the compiled declarations. A name in [Infrastructure.lean](Infrastructure.lean)
 alone indicates an interface to inspect, with no claim that the paper uses it yet.
 
-## What the strongest result proves
+## Geometric Lemma 3.3
+
+[`lemma33`](GrassmannianEquidistribution/Paper/ConjugatePoints/Analytic.lean#L38)
+applies to a compact Hausdorff real analytic surface without boundary,
+equipped with an orientation indexed by `Fin 2` and a real analytic
+Riemannian metric. No connectedness, curvature sign or origin in an
+invariant measure is required. On the unit bundle take a complex scalar
+distribution $u$. Assume $Xu=0$ and, in every local oriented analytic
+angular chart, the distributional expansion in strictly positive integer
+frequencies, with coefficients bounded uniformly in the frequency on
+each compact subset of the base up to null sets. Then
+
+* $\mathrm{WF}_A(u)\subseteq\{(z,\xi):\xi(X_z)=0,\ \xi(V_z)>0\}$.
+* If $b\in C_c^\infty(\mathbb R)$ and
+  $\int_{\mathbb R}((b')^2-K_g(\pi\varphi_t z)b^2)\,dt<0$, then $u$
+  is represented by an analytic function on a neighbourhood of $z$.
+
+The [regression call](Checks.lean#L513) expands the input pairings and
+conclusion on an arbitrary metric with model $\mathbb R^2$. The
+[verification record](PHASE2.md) includes the complete type and the
+distinction between the two models for the tangent and cotangent variables.
+
+### From the surface to the chart theorem
+
+[GeometricAtlas](GrassmannianEquidistribution/Paper/ConjugatePoints/GeometricAtlas.lean)
+supplies all the data used below.
+
+1. `angularDataAt` uses a preferred oriented chart. The uniform bound is
+   used separately for each test support. `hasSum_iff_partialSums`
+   derives unconditional summability on that test from the twice-integrated
+   primitive and identifies its sum by the given limit of ordinary partial
+   sums. The coordinate distribution is the reading of the original $u$.
+2. `angularDataAt_frame` uses the inverse chart identity to evaluate
+   Gaussian curvature at the actual base point. `exists_geometricAtlas`
+   combines joint smoothness with equality of germs for two readings
+   of the **same** functional. This construction precedes use of $Xu=0$.
+3. `analytic_in_angular_chart` supplies the weak equation in every receiving
+   chart and continuity of $t\mapsto K_g(\pi\varphi_t z)$. It applies
+   `MotionAtlas.analytic_waveFront` and identifies the time-zero point.
+   It allows the stronger $C_c^1$ test class.
+4. `lemma33` uses the volume-preserving canonical identification of
+   $B\times\mathbb R$ with the Hilbert product `WithLp 2 (B × ℝ)`.
+   No manifold transition is assumed to preserve volume. The pairing
+   identity for covectors gives the two intrinsic evaluations.
+   `ScalarDistribution.representative_of_chart` returns a representative
+   tested on all global densities supported in the neighbourhood.
+
+## Coordinate theorem used in the proof
 
 [`MotionAtlas.analytic_waveFront`](GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticAtlas.lean#L95)
 is the coordinate version of `lem:analytic` (Lemma 3.3). The initial chart
@@ -51,6 +98,100 @@ tests. `OrbitCharts.smooth_of_negative_index` requires smooth transport in every
 chart and a negative test. Neither establishes the general singular support
 theorem for invariant distributions with only their first two modes smooth.
 
+## Oriented surface geometry
+
+The modules in [Surface](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface)
+work with the tangent bundle metric. An orientation indexed by `Fin 2` fixes
+the dimension. These are conclusions in the library.
+
+* `exists_oriented_frame` applies local Gram–Schmidt and fixes the sign on
+  an open neighbourhood. `normal_eq_quarterTurn` identifies the angular
+  derivative with the positive intrinsic rotation.
+* `covariant_frame`, `bracket` and `curvature` use the Levi-Civita connection.
+  For the connection form $p,q$ the sign is $a(q)-b(p)+p^2+q^2=-K$.
+  `sectionalCurvature_eq_gaussian` identifies $K$ with half the scalar
+  curvature on every tangent basis.
+* `surfaceFrameAt` pulls the equations into a base chart.
+  `exists_analytic_surface_frame` gives an oriented analytic local frame
+  simultaneously for all angles. `horizontal_iff` and `normalField_iff`
+  identify horizontal velocities, and `geodesicField_iff` characterizes
+  the angular ODE on an open time set by unit-speed geodesics with
+  the specified velocity. The hypotheses on a parametrized chart curve
+  do not by themselves construct the curve.
+
+### Global unit geodesic flow
+
+[UnitTangent](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent.lean)
+uses the sphere subspace of the true tangent bundle. Compactness gives
+completeness of the spray via Tau Ceti's `isGeodesicallyCompleteAt_of_compactSpace`
+and `maximalIntegralCurveInterval_geodesicSpray`. The ambient flow is
+`TauCeti.globalFlow`. Its restriction to speed one is a Mathlib `Flow`.
+`velocity_lift` identifies its two components for every real time.
+
+* [AngularChart](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/AngularChart.lean)
+  uses all positive real analytic frames and open semicircle branches.
+  `AngularFrame.isManifold` proves compatibility on the original subspace
+  topology. A preferred frame and branch are chosen at each centre.
+* [Canonical](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Canonical.lean)
+  defines the fields by the velocities of the geodesic flow and of
+  positive rotation. Their chart formulas and the intrinsic bracket
+  are proved for every chart containing the vector. The general
+  [velocity and bracket lemmas](GrassmannianEquidistribution/Geometry/Manifold/VectorField/Chart.lean)
+  use the manifold derivative. The [coordinate naturality lemma](GrassmannianEquidistribution/Analysis/Calculus/VectorField.lean)
+  uses `TauCeti.mfderiv_mlieBracket_of_eventually_related`.
+* [TimeMap](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/TimeMap.lean)
+  proves joint smoothness in the chosen atlas, including inverse time
+  maps on their natural domains. [LocalFamily](GrassmannianEquidistribution/Dynamics/Flow/LocalFamily.lean)
+  gives a common product neighbourhood, and the open tube for inverse
+  maps. [Orbit](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Orbit.lean)
+  chooses segments simultaneously for all real times. Analyticity of the
+  **changes of chart** follows from the frame formulas. Analyticity of
+  individual time maps at the marked point is a later consequence of
+  the local analytic ODE argument.
+
+## Scalar distributions and intrinsic covectors
+
+1. [Scalar](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/Scalar.lean)
+   uses the continuous real-linear dual of the compactly supported smooth
+   real test densities with values in $\mathbb C$. The underlying real line
+   bundle is trivial. The chart map rescales the reference basis Haar
+   measure by `Measure.addHaarScalarFactor` to obtain Euclidean volume.
+   The integral identity, support, local bijection on tests and finite
+   decomposition of global tests give faithful chart readings.
+   [Atlas](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/Atlas.lean)
+   glues a unique distribution on the whole target of a smooth chart.
+   [LocalPullback](GrassmannianEquidistribution/Analysis/Distribution/LocalPullback.lean)
+   proves locality of the change-of-variables identity on test densities,
+   including its absolute Jacobian. This gives `agreeNear_read`.
+2. [LieDerivative](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/LieDerivative.lean)
+   characterizes $\sigma=\mathcal L_X\rho$ by
+   $\int f\sigma=-\int (Xf)\rho$ for smooth $f$. The density exists and
+   is unique for smooth chart fields. [TransportTest](GrassmannianEquidistribution/Analysis/Distribution/TransportTest.lean)
+   computes its local expression $\sum_i\partial_{v_i}(a_i\phi)$.
+   [Distribution](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Distribution.lean)
+   applies this to the actual geodesic generator. Compactness of the unit
+   bundle follows from the [sphere bundle lemma](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Compact.lean).
+3. [Cotangent coordinates](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Cotangent/Coordinates.lean)
+   represent $\xi\circ D(c^{-1})$ by the real inner product. Evaluation
+   on a vector is unchanged, and the frequency transforms by the inverse
+   transpose. [Analytic](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/WaveFrontSet/Analytic.lean)
+   proves the intrinsic wave front test equivalent to the coordinate one
+   in **every** maximal analytic chart containing the point.
+   [Representative](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/WaveFrontSet/Representative.lean)
+   identifies an empty fiber with existence of a complex-valued function
+   analytic near the point and giving the same pairing on all test densities
+   supported there. A cutoff supplies a continuous extension outside that neighbourhood.
+4. [LocalExpansion](GrassmannianEquidistribution/Analysis/Fourier/Angular/LocalExpansion.lean)
+   applies Fubini on the projection of each test support.
+   [Jacobian](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Jacobian.lean)
+   identifies the full determinant with that of the base transition.
+   In [FourierPhase](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/FourierPhase.lean)
+   if the first axis of $c$ has angle $\alpha$ in $d$, then
+   $a_n^c=(a_n^d\circ\beta)e^{in\alpha}$ for the base change $\beta$
+   and $n=k+1$. The pullback on densities accounts for the Jacobian.
+   The phase has modulus one. Differentiability of the inverse transports
+   null sets, so the essential bound stays uniform in $n$ on every compact set.
+
 ## Reusable analysis
 
 ### Frequencies, test functions and series
@@ -69,8 +210,8 @@ theorem for invariant distributions with only their first two modes smooth.
   implement two vertical derivatives of a summable primitive.
   [`hasSum_angularSeries` and `angularSeries_expansion`](GrassmannianEquidistribution/Analysis/Fourier/Angular/Series.lean)
   construct this pairing for a volume-preserving linear identification and a
-  **global** uniform essential bound. Deriving a series from a probability,
-  proving its chart compatibility and obtaining transport are separate tasks.
+  **global** uniform essential bound. The local conversion above only needs
+  compact bounds. Deriving a series and transport from a probability is separate.
 - [`HasPositiveAngularExpansion.negative_frequency`](GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Angular.lean)
   supplies the cutoff estimates for the smooth and analytic arguments. The
   one-chart conclusion is $\xi(V)\geq 0$. Strict positivity uses the orbit argument.
@@ -116,7 +257,7 @@ records the differences that affect interpretation of the Lean files.
 | `lem:positive-modes`, `lem:herglotz`, `thm:singular-support` | `eq:positive-modes`, `eq:herglotz` and the cited smooth singular support input | The series and the smooth orbit arguments do not yet give the complete passage from an admissible probability. The positive expansion excludes negative modes and allows a bounded, nonsmooth first mode. The cited smooth theorem allows negative modes and assumes smoothness of modes zero and one. |
 | `lem:analytic-wavefront` and `eq:analytic-cutoff` state a general test. | [§3](../paper/sections/03-conjugate-points.tex) uses `eq:cutoff` for the specific angular estimate. | The chart definition, covariance, projection and first-order transport calculation are available. The general analytic differential-operator statement of §2 exceeds the scope of the transport calculation. |
 | [§3](../overleaf/sections/03-conjugate-points.tex), `lem:support` | The reference proof includes `eq:gap` and a boundary limit. The working proof stops after obtaining smoothness near the orbit. | The smooth result above is conditional on chart and transport data. Support inclusion, the boundary limit and `cor:negative` have no full formal proof here. |
-| `lem:analytic`, `eq:wavefront` use $(x,v)$. | The reference uses $z$ with the same hypotheses and sign. | See the two coordinate conclusions above. Both editions quantify over closed oriented analytic surfaces. The Lean result starts with the chart data. |
+| `lem:analytic`, `eq:wavefront` use $(x,v)$. | The reference uses $z$ with the same hypotheses and sign. | Both intrinsic conclusions are proved by [`lemma33`](GrassmannianEquidistribution/Paper/ConjugatePoints/Analytic.lean#L38) on the actual unit bundle. |
 
 ## Upstream interfaces and outstanding work
 
@@ -124,14 +265,10 @@ These tools are available at the pinned revisions. The controls in
 [Infrastructure.lean](Infrastructure.lean) also cover periodic orbits, hyperbolic
 splittings, the local inclination lemma, probability kernels and varifold compactness.
 
-1. **First priority for a future mathematical phase.** Construct the inputs to
-   `MotionAtlas.analytic_waveFront` at an arbitrary unit vector on a closed
-   oriented real analytic surface. This includes deriving the structure equations
-   and curvature sign from the metric, identifying the geodesic field and
-   the common local flow domains, and transferring the distribution, its
-   expansion and the transport equation between angular charts. Tau Ceti has
-   [smooth dependence of maximal geodesics][flow] and [completeness][compact].
-   The atlas and the identification with the intrinsic statement remain open.
+1. **Geometric input to Lemma 3.3.** Complete. The [upstream geodesic
+   flow][flow] and [compact completeness][compact] interfaces are used
+   with the actual tangent bundle. The library derives all the coordinate
+   assumptions in the proof map above.
 2. **Measure and index inputs.** Construct the normalized disintegration and
    reversal identities, account for the low Fourier modes, and justify the
    support-gap and Abel limit arguments. The [circle moment theorem][moments]

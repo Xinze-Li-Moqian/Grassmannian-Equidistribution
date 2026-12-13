@@ -1,9 +1,6 @@
 module
 
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Connection
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Pullback
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-import Mathlib.Tactic.Module
 
 /-!
 # Unit directions in a moving frame

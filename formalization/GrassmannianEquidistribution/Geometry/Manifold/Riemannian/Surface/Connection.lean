@@ -1,10 +1,8 @@
 module
 
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric.RankTwo
-import TauCeti.Geometry.Manifold.MFDeriv.NormedSpace
 import TauCeti.Geometry.Manifold.DifferentialForm.VectorField
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Polarization
-public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Regularity
 
 /-!
 # The two structure equations in a moving orthonormal frame

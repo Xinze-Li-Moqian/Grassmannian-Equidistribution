@@ -11,6 +11,11 @@ import re
 import subprocess
 from zipfile import ZipFile
 
+if __package__:
+    from . import external
+else:
+    import external
+
 ROOT = "GrassmannianEquidistribution"
 PACKAGE = Path(__file__).resolve().parents[1]
 ARCHIVE = PACKAGE / "checkpoints/lean-before-phase1-2026-12-13.zip"
@@ -22,6 +27,7 @@ DECL = re.compile(r"^(?:@\[[^\n]*?\]\s+)?(private |protected )?"
                   r"(?:noncomputable )?(theorem|lemma|structure|def|abbrev)\s+([^ \n(\[{]+)", re.M)
 IMPORT = re.compile(r"^(public )?import (\S+)", re.M)
 CATEGORIES = {
+    "Analysis.Calculus": "Differential calculus",
     "Analysis.Normed": "Normed spaces",
     "Analysis.Analytic": "Real analytic estimates",
     "Analysis.Distribution.WaveFrontSet.Smooth": "Smooth wave front sets",
@@ -31,9 +37,27 @@ CATEGORIES = {
     "Analysis.Fourier": "Fourier analysis",
     "Analysis.ODE": "Analytic ODEs",
     "Dynamics.Flow": "Local flows",
+    "Dynamics.StableManifold": "Stable manifolds and continuation",
+    "Dynamics.Iteration": "Iteration and local return maps",
+    "Geometry.Manifold.VectorBundle.Section.Distribution": "Distributions on manifolds",
+    "Geometry.Manifold.VectorBundle.Section.WaveFrontSet": "Analytic wave front sets on manifolds",
+    "Geometry.Manifold.VectorBundle.Cotangent": "Cotangent geometry",
+    "Geometry.Manifold.Diffeomorph": "Diffeomorphisms",
+    "Geometry.Manifold.VectorField": "Manifold vector fields",
     "Geometry.Manifold.Riemannian": "Riemannian geometry",
+    "Geometry.Manifold": "Manifolds",
+    "LinearAlgebra.Planar": "Planar linear algebra",
     "Examples": "Independent examples",
-    "Paper.ConjugatePoints": "Paper, angular charts",
+    "Topology": "Topology",
+    "MeasureTheory.Measure": "Weak limits and probability",
+    "Paper.External": "Paper, literature statements and applications",
+    "Paper.Section01": "Paper, main results",
+    "Paper.Section02": "Paper, preliminaries",
+    "Paper.Section03": "Paper, conjugate points",
+    "Paper.Section04": "Paper, intersections",
+    "Paper.Section05": "Paper, selection",
+    "Paper.Section06": "Paper, conclusion",
+    "Paper.ConjugatePoints": "Paper, conjugate points",
     "Paper.Examples": "Paper, flat regression",
     "Paper": "Paper, definitions",
 }
@@ -80,7 +104,14 @@ def sources():
             if p.suffix == ".lean" and p not in files:
                 drivers.add(p.relative_to(PACKAGE).as_posix())
     expected = {"Checks.lean", "Infrastructure.lean", "scripts/Audit.lean", "scripts/CompareAPI.lean"}
+    expected |= external.FILES | external.DRIVERS
+    external.check_sources()
     require(drivers == expected, f"Review standalone drivers: {drivers ^ expected}")
+    for m, text in texts.items():
+        require(not re.search(r"\b(?:sorry|sorryAx|admit|native_decide|unsafe)\b|^axiom\s", text, re.M),
+                f"forbidden token in strict source {m}")
+        require(not any(i == "ExternalInputs" or i.startswith("ExternalInputs.")
+                        for _, i in IMPORT.findall(text)), f"external import in strict module {m}")
     edges = {m: [(i, bool(p)) for p, i in IMPORT.findall(t)] for m, t in texts.items()}
 
     def closure(m, exported=True):

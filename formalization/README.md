@@ -4,14 +4,24 @@ Open this directory as a standalone Lake project. The [working manuscript](../ov
 sets the labels. The [reference edition](../paper/main.tex) contains the longer proofs.
 The two editions differ in several places listed in the [mathematical index](INFRASTRUCTURE.md#manuscript-crosswalk).
 
-**Phase 1 checkpoint, 2026-12-13 UTC.** The strongest result for the paper is
+**Phase 2 · Lemma 3.3.** [`GrassmannianEquidistribution.lemma33`](GrassmannianEquidistribution/Paper/ConjugatePoints/Analytic.lean#L38)
+is the geometric theorem on the unit tangent bundle of any closed oriented
+real analytic Riemannian surface. Its distributional assumptions are weak
+transport and the positive Fourier expansion with a uniform essential bound
+on each compact base subset. It proves the intrinsic wave front bound and
+analyticity near every direction admitting a negative compactly supported
+index variation. See the [full statement](PHASE2.md#complete-type), [checks](PHASE2.md#verification) and
+[proof map](INFRASTRUCTURE.md).
+
+**Phase 1 checkpoint, 2026-12-13 UTC.** The strongest result at that checkpoint was
 [`MotionAtlas.analytic_waveFront`](GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticAtlas.lean).
 It proves both conclusions of Lemma 3.3 given compatible angular charts along a
 complete orbit, the surface frame equations, analytic overlaps and the analytic
 transport equation. The chart data include a positive angular expansion.
-Constructing these inputs from a closed real analytic Riemannian surface and
-the distribution in the paper remains open. Proposition 3.4 and the main
-theorems have no completed Lean proof in this package.
+[GeometricAtlas](GrassmannianEquidistribution/Paper/ConjugatePoints/GeometricAtlas.lean)
+now constructs these inputs from the metric and the distribution. The
+application to admissible probabilities, Proposition 3.4 and the main
+theorems remain outside the proof.
 
 ## Build and check
 
@@ -40,6 +50,8 @@ import GrassmannianEquidistribution
 open GrassmannianEquidistribution GrassmannianEquidistribution.Microlocal
 
 #check IsAdmissible
+#check @lemma33
+#print axioms lemma33
 #check MotionAtlas.analytic_waveFront
 #check FlatModel.boundarySeries_origin
 ```
@@ -58,12 +70,12 @@ lake build GrassmannianEquidistribution.Paper.ConjugatePoints.SmoothOrbit
 | --- | --- |
 | [Analysis](GrassmannianEquidistribution/Analysis/) | Normed spaces, analytic estimates, distributions, smooth and analytic wave front sets, Fourier series and ODEs |
 | [Dynamics](GrassmannianEquidistribution/Dynamics/Flow/) | Local motions, pullback invariance, variational equations and analytic dependence |
-| [Geometry](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/) | Surface frames, Jacobi transport, conjugate points and scalar index forms |
+| [Geometry](GrassmannianEquidistribution/Geometry/Manifold/) | Surface frames and flow, Jacobi transport and index forms, covectors, test densities and intrinsic wave front sets |
 | [Examples](GrassmannianEquidistribution/Examples/) | A smooth nonanalytic function and a flat motion independent of the paper |
-| [Paper](GrassmannianEquidistribution/Paper/) | Admissibility and cumulative convergence, angular orbit data, the coordinate arguments and the flat application |
+| [Paper](GrassmannianEquidistribution/Paper/) | Admissibility and cumulative convergence, angular orbit data, Lemma 3.3 on surfaces and the flat application |
 
-The first four branches contain 66 modules and never import `Paper`, even
-indirectly. The 11 modules under `Paper` specialize this material. Topics
+The first four branches contain 105 modules and never import `Paper`, even
+indirectly. The 13 modules under `Paper` specialize this material. Topics
 represented only by upstream results have entries in [Infrastructure.lean](Infrastructure.lean)
 until there are local declarations to place in a subject directory.
 
@@ -78,7 +90,12 @@ until there are local declarations to place in a subject directory.
   `python3 scripts/inventory.py --write` after a future source change.
 - [Checks.lean](Checks.lean) tests the public API. [Infrastructure.lean](Infrastructure.lean)
   prints local and upstream types. The latter is a separate inspection target.
-- [Verification record](VERIFICATION.md) describes the independent build,
+- The [Phase 2 checkpoint](checkpoints/phase2d.zip) contains the source,
+  earlier checkpoints and [verification logs](PHASE2.md#verification).
+  After the ordinary build and inventory run
+  `python3 -B scripts/verify_geometric.py` to repeat both. This command
+  uses a temporary source copy and the pinned dependency builds.
+- [Phase 1 verification](VERIFICATION.md) describes the earlier build,
   type comparison, axiom audit and kernel replay. The
   [pre-migration archive](checkpoints/lean-before-phase1-2026-12-13.zip)
   contains the previous source, type inventory and verification logs.

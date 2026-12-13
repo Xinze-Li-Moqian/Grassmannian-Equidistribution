@@ -24,6 +24,9 @@ variable {B : Type*} [NormedAddCommGroup B] [NormedSpace ℝ B] [FiniteDimension
   [RiemannianBundle (fun x : M ↦ TangentSpace I x)]
   (o : TauCeti.Manifold.Orientation I M (Fin 2))
 
+section
+variable [IsManifold I 1 M]
+
 /-- Positive rotation by π/2 for the prescribed metric and orientation. -/
 def quarterTurn (x : M) : TangentSpace I x ≃ₗᵢ[ℝ] TangentSpace I x :=
   letI := o.fact_finrank_tangentSpace x
@@ -31,11 +34,10 @@ def quarterTurn (x : M) : TangentSpace I x ≃ₗᵢ[ℝ] TangentSpace I x :=
 
 theorem quarterTurn_quarterTurn (x : M) (v : TangentSpace I x) :
     quarterTurn o x (quarterTurn o x v) = -v := by
-  letI := o.fact_finrank_tangentSpace x
+  let := o.fact_finrank_tangentSpace x
   exact (o.orientationAt x).rightAngleRotation_rightAngleRotation v
 
-section
-variable [IsManifold I 1 M] {s : Fin 2 → Π x : M, TangentSpace I x} {x : M}
+variable {s : Fin 2 → Π x : M, TangentSpace I x} {x : M}
 
 /-- This fixes the sign of the angle in every positive frame. -/
 theorem normal_eq_quarterTurn (ho : Orthonormal ℝ (fun i ↦ s i x))
@@ -44,7 +46,9 @@ theorem normal_eq_quarterTurn (ho : Orthonormal ℝ (fun i ↦ s i x))
   have h : s 1 x = quarterTurn o x (s 0 x) := by
     refine (o.eq_rightAngleRotation_iff_riemannianVolumeForm_eq_one
       (ho.norm_eq_one 0) (ho.norm_eq_one 1)).mpr ?_
-    rwa [FinVec.etaExpand_eq (fun i ↦ s i x)]
+    convert hp using 2
+    funext i
+    fin_cases i <;> rfl
   have h' : quarterTurn o x (s 1 x) = -s 0 x := by
     rw [h, quarterTurn_quarterTurn]
   rw [normal, direction, map_add, map_smul, map_smul, h', ← h,

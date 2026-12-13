@@ -2,7 +2,6 @@ module
 
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Connection
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Frame
-import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 import TauCeti.Geometry.Manifold.VectorField.LieBracket
 
 /-!
