@@ -39,9 +39,9 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Frozen statement candidate `GrassmannianYangyang.GenericJets` in `GrassmannianYangyang.Frozen.Paper.GenericJets`. Transparent `abbrev` reusing `GrassmannianEquidistribution.SmoothMetric.GenericJets` and publicly re-exporting `SymplecticDiskReturn`, `TwistJet`, and `SimpleReturns`.
+Frozen statement candidate `GrassmannianYangyang.GenericJets` in `GrassmannianYangyang.Frozen.Paper.GenericJets` (revision 2, resolving Codex statement review `ctx_fcb2a0432fd8`). Refines `GrassmannianEquidistribution.SmoothMetric.GenericJets` by explicitly requiring on the elliptic disk witness: (1) `C^∞` smoothness of `e.slice` on a neighborhood of `0`, and (2) exact symplectic pullback of the canonical contact area form `dλ` (`|∂_x sB - ∂_y sA| = 1`, invariant under overall sign flip), while preserving direct extraction of `g.SimpleReturns`, `g.SymplecticDiskReturn`, and `g.TwistJet`.
 
-Definition available in the existing library.
+Definition available in the existing library (strengthened in `GrassmannianYangyang.GenericJets` to require smooth slice and contact-area pullback).
 
 - Import `GrassmannianEquidistribution.SmoothMetric.GenericJets` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Twist.lean:55` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.TwistJet` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Twist.lean:47` at `836d63c`.
@@ -57,17 +57,23 @@ variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
   {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
   [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
 
-example (g : SmoothMetric B M) (h : GenericJets g) (γ : MarkedOrbit g) :
+example (g : SmoothMetric B M) (h : GenericJets g) (γ : g.flow.PeriodicTrajectory) :
     ∃ a b : ℂ, HasMultiplier g γ.point γ.period a ∧
       HasMultiplier g γ.point γ.period b ∧ a ≠ b :=
   h.1 γ
 
-example (g : SmoothMetric B M) (h : GenericJets g) (γ : MarkedOrbit g)
+example (g : SmoothMetric B M) (h : GenericJets g) : g.GenericJets :=
+  ⟨h.1, fun γ he ↦
+    let ⟨h4, e, F, δ, a, β, hsymp, _, _, hβ, hflat⟩ := h.2 γ he
+    ⟨h4, e, F, δ, a, β, hsymp, hβ, hflat⟩⟩
+
+example (g : SmoothMetric B M) (h : GenericJets g) (γ : g.flow.PeriodicTrajectory)
     (he : ∀ z : ℂ, HasMultiplier g γ.point γ.period z → z.im ≠ 0 ∧ ‖z‖ = 1) :
     (∀ z : ℂ, HasMultiplier g γ.point γ.period z →
       ∀ k : ℕ, 1 ≤ k → k ≤ 4 → z ^ k ≠ 1) ∧
     g.TwistJet γ :=
-  h.2 γ he
+  let ⟨h4, e, F, δ, a, β, hsymp, _, _, hβ, hflat⟩ := h.2 γ he
+  ⟨h4, e, F, δ, a, β, hsymp, hβ, hflat⟩
 end
 ```
 

@@ -42,9 +42,9 @@ Outline. Keep this theorem as a separate open literature obligation. Check the c
 
 ## Lean correspondence
 
-Frozen external stub candidate `GrassmannianYangyang.externalSymplecticReturn` in `GrassmannianYangyang.Frozen.Paper.ExternalSymplecticReturn` (authorized by coordinator in `msg_5c5b8d6eb096`), matching `GrassmannianYangyang.Frozen.Paper.ExternalLiouville` and `GrassmannianEquidistribution.External.SymplecticReturn`.
+Frozen external stub candidate `GrassmannianYangyang.externalSymplecticReturn` in `GrassmannianYangyang.Frozen.Paper.ExternalSymplecticReturn` (revision 2, coordinator Option B `msg_9f24e35baa8a` after statement review `ctx_1da7bf969964`). States solely the cited Contreras §2 pp. 766–767 construction: a smooth local transverse hypersurface `σ : ker λ_θ → S_gM` with `T_θ Σ = ker λ_θ = θ⊥ ⊕ θ⊥` under the Levi-Civita horizontal-vertical splitting, a local return diffeomorphism `(P, δ)` near `γ.period`, preservation of the canonical symplectic form `ω = dλ` on `ker λ_θ` by `D_0 P`, and the normal Jacobi-field identity `D_0 P(J(0), D_t J(0)) = (J(a), D_t J(a))`. Drops the bundled `FlowCoordinates` and ambient tangent-bundle projection extension (which remain internal project work).
 
-Registered external obligation. The strict predicate is a definition. Its external witness is unproved.
+Registered external obligation. The strict predicate in `../formalization` (below, retained for reference) bundled `FlowCoordinates`; `GrassmannianYangyang.externalSymplecticReturn` implements the stricter Option B boundary without `FlowCoordinates`.
 
 Registered signature, with proof omitted.
 
