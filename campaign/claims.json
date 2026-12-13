@@ -1,6 +1,6 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-13T22:20:50+00:00",
+ "updated": "2026-12-13T22:21:10+00:00",
  "claims": [
   {
    "node": "GE-D2-cover",
@@ -177,6 +177,17 @@
    "since": "2026-12-13T22:13:40+00:00",
    "by": "orca_session_id:3af1d6d0-eec2-4a7e-9364-0dde4ed05a9d",
    "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S2-persist",
+   "claimant": "jacobi-persistence-proof",
+   "role": "worker_routine",
+   "package": "jacobi",
+   "dispatch": "ctx_760771927062",
+   "session": "",
+   "since": "2026-12-13T22:21:10+00:00",
+   "by": "structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e",
+   "note": "claimed at launch"
   },
   {
    "node": "GE-S2-segment",
