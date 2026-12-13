@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/06-conclusion.tex:3-7 · audit/CLOSING_LEMMA.md:234-238"
 package: conclusion
 statement_inputs: [GE-D1-region, GE-D1-area, GE-D1-metric]
-proof_inputs: [GE-S2-segment, GE-S2-liouville]
+proof_inputs: [GE-S6-hopfIndex, GE-S2-liouville, GE-D1-liouville, GE-D1-sphere, GE-D1-base, GE-D1-admissible, GE-D1-normal]
 owner: unassigned
 interface_version: 1
 difficulty: research
