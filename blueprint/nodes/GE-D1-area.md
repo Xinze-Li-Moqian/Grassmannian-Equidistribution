@@ -15,6 +15,7 @@ constitutional: false
 lean_target: GrassmannianYangyang.area
 lean_module: GrassmannianYangyang.Frozen.Geometry.Area
 lean_fingerprint: n1:000000007acc4aa7:000000006a21289c
+layer: paper
 ---
 
 # GE-D1-area: Riemannian area
