@@ -6,7 +6,8 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 
 | rank | event / msg | package | kind | nodes | age (UTC) | notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | L1158 | measures | ready_for_review | GE-S2-disint, GE-D2-cover | 2026-12-13T22:37:33+00:00 | Remaining open part of L1158 (`GE-L2.1` sketched at `dac2a7928`); both proved at `504771b4cb0f`, still `statement-frozen`; `measures` has active workers (`measures-statement-v1-batch2`, `measures-proof-cont-weak`). |
+| 1 | msg_433917622c23 | jacobi | ready_for_review | GE-S2-frame, GE-S2-square, GE-S2-segment, GE-S2-persist, GE-S2-closed | 2026-12-13T22:48:02+00:00 | Acceptance PASS x5 (`ctx_92122155f376`, `campaign/reviews/jacobi-five-proofs-acceptance.md`); `jacobi` has no other running workers; forwarded to coordinator (`msg_bdae2ada4c83`) and review assistant (`msg_a6989dc44464`). |
+| 2 | L1158 | measures | ready_for_review | GE-S2-disint, GE-D2-cover | 2026-12-13T22:37:33+00:00 | Remaining open part of L1158 (`GE-L2.1` sketched at `dac2a7928`); both proved at `504771b4cb0f`, still `statement-frozen`; `measures` has active workers (`measures-statement-v1-batch2`, `measures-proof-cont-weak`). |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -44,6 +45,10 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Content:** Five-node batch (`GE-S2-frame`, `GE-S2-square`, `GE-S2-persist`, `GE-S2-segment`, `GE-S2-closed`) admitted for acceptance review (`task_486d41c3520d` / `ctx_92122155f376`, `run_ddd112c20fc9`, candidate `307aca5e53b72690c4779364d31c1519d015bc28`, manifest `campaign/reviews/jacobi-integration.json` at `a73938a6e907a32da99ab65832984eefc4098774`).
   - **Checks:** Routine status receipt (acceptance review in progress).
   - **Action:** Logged for digest (no coordinator decision required yet).
+- **2026-12-13 `msg_433917622c23`** — From reviewer `ctx_92122155f376` (`structworker_ecd02e3e-fdb6-4215-9bbf-b17061d655f3`, `claude / claude-opus-5-5 / medium`), Subject: `Independent copy: jacobi five-proof acceptance review (PASS x5)`.
+  - **Content:** `GE-S2-frame`, `GE-S2-square`, `GE-S2-persist` (unconditional) and `GE-S2-segment`, `GE-S2-closed` (conditional on `GE-X-morseIndex`) all PASS at `307aca5e53b72690c4779364d31c1519d015bc28`; manifest `campaign/reviews/jacobi-integration.json` (`a73938a6e907`, `config-pins` checker defect independently verified); report `campaign/reviews/jacobi-five-proofs-acceptance.md` (uncommitted sha256 `c80f6fdfe7e531b6eadcb79a5dbaa7b7d5d84e26e8ba5bbe1e99a9073667119b`).
+  - **Checks:** `check-receipt` on `campaign/reviews/jacobi-five-proofs-acceptance.md`: `22 hash claims, 1 mismatches, 1 unchecked` (line 38 false-positive mismatch from commit hash `307aca5e53b7` on same line as matching `dcdb6a7a...`; line 123 short path `Frozen/Paper/MorseIndex.lean 15d9a948` matched on line 35); `shasum -a 256` verified.
+  - **Action:** Queued #1 (`ready_for_review`, `jacobi` has no other running workers) and forwarded to coordinator (`msg_bdae2ada4c83`) and review assistant (`msg_a6989dc44464`) (no reply to reviewer).
 
 ## Pending / Open Issues
 (None yet.)
