@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.hopfCurvature
 lean_module: GrassmannianYangyang.Frozen.Paper.HopfCurvature
 lean_fingerprint: n1:000000002caa052e
+provider_target: GrassmannianYangyang.Provider.hopfCurvature
+provider_module: GrassmannianYangyang.Provider.Paper.HopfCurvature
+layer: paper
 ---
 
 # GE-S6-Hopf: Hopf inequality and equality case
@@ -50,7 +53,7 @@ Justification: Assume the integral in Step 2 is zero. For any $s\in\mathbb R$ us
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The provider `GrassmannianYangyang.Provider.hopfCurvature` applies the frozen averaged-index inequality to $1+sK$, extracts the sign and equality from the resulting real quadratic, and uses the Liouville marginal to recover the unnormalized area integral. Full support of area then gives pointwise vanishing. The averaged-index child remains an open proof obligation.
 
 ## Open issues
 
