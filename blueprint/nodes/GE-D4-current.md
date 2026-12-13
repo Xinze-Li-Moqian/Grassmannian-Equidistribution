@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.geodesicCurrents
+lean_module: GrassmannianYangyang.Frozen.Paper.GeodesicCurrent
 ---
 
 # GE-D4-current: Current and vague topology
@@ -37,7 +39,22 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Candidate `GrassmannianYangyang.geodesicCurrents` takes the induced deck action on the common boundary-pair space. Its carrier realizes the unordered pair `{a,b}` as the coefficients `(a+b,a*b)` of its monic quadratic. This symmetric map identifies the compact full quotient with its image in `ℂ × ℂ` and restricts off the diagonal. The first projection selects the invariant regular measures. The second projection supplies the induced topology of all compactly supported continuous test integrals.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Filter
+open GrassmannianYangyang
+local notation "BoundaryPairs" =>
+  {q : ℂ × ℂ // ∃ a b : ℂ, ‖a‖ = 1 ∧ ‖b‖ = 1 ∧ a ≠ b ∧ (a + b, a * b) = q}
+universe u
+variable {Γ : Type u} [Group Γ] (action : Γ →* (BoundaryPairs ≃ₜ BoundaryPairs))
+example (α : Measure BoundaryPairs) : Prop := α ∈ (geodesicCurrents action).1
+example (α : ℕ → Measure BoundaryPairs) (β : Measure BoundaryPairs) : Prop :=
+  letI := (geodesicCurrents action).2
+  Tendsto α atTop (nhds β)
+end
+```
 
 ## Open issues
 

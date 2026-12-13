@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: [Bundle.ContMDiffRiemannianMetric.exists_hyperbolicMetric_metric_eq_rescale]
+lean_target: GrassmannianYangyang.auxiliaryHyperbolicModel
+lean_module: GrassmannianYangyang.Frozen.Paper.AuxiliaryHyperbolicModel
 ---
 
 # GE-S4-hyp: Auxiliary hyperbolic model
@@ -41,7 +43,7 @@ Apply GE-S6-GB to a smooth metric. Negative Euler characteristic gives negative 
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Candidate `GrassmannianYangyang.auxiliaryHyperbolicModel` uses the pinned based universal cover and its canonical `FundamentalGroup` deck action. Scalar curvature −2 is Gaussian curvature −1 in dimension two. A single disk homeomorphism identifies the pulled-back metric distance with Poincaré distance and conjugates the deck action. The action on the closed disk restricts to the specified action on the boundary circle. The theorem includes deck freeness, proper discontinuity and cocompactness.
 
 Upstream candidate Bundle.ContMDiffRiemannianMetric.exists_hyperbolicMetric_metric_eq_rescale in Tau Ceti Geometry/Manifold/Riemannian/Hyperbolic/ClosedSurface.lean at c7c4564a2d2b.
 
