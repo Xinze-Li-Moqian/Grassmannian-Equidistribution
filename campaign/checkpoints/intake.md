@@ -1,0 +1,21 @@
+# Intake Checkpoint
+
+- **Role:** `intake` (Antigravity / Gemini 4 Hydrogen Medium / `default`)
+- **Task / Dispatch:** `task_078a80061b12` / `ctx_6b3063b291d6` (Orca session `orca_session_id:c5871932-433d-42e5-a058-a1148f18dc84`)
+- **Coordinator:** `run:run_cef001381d97` (review assistant `ctx_7c0f5f592da1`)
+- **Main checkout HEAD:** `3b76ac402a056ac1ae563ff2cd2387a40d850376`
+- **Last updated:** 2026-12-13
+
+## What is done
+- Initialized `campaign/intake-ledger.md` and `campaign/checkpoints/intake.md`.
+- Checked Orca orchestration inbox (`orca orchestration check --full --unread`): no messages yet.
+
+## Next step
+- Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
+- On each review report: save text if needed, run `campaign_ops.py check-receipt FILE --repo <sender checkout>`, record in `campaign/intake-ledger.md`, and forward decision items (`blocker`, `interface_change`, `unblocking_export`, `ready_for_review`, `final_result`) immediately via `orca orchestration send --to run:run_cef001381d97 --type status` (or `--type handoff` for blockers or owner-related items).
+- Check whether leads record their own workers' completions; if a lead accepts a worker report without recording completion, notify that lead.
+- Batch non-decision items into a digest for coordinator task boundaries.
+
+## Evidence paths
+- `campaign/intake-ledger.md`
+- `campaign/checkpoints/intake.md`
