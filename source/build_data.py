@@ -1,757 +1,632 @@
 #!/usr/bin/env python3
-"""Assemble the network of 'Grassmannian equidistribution of closed geodesics for generic metrics on surfaces' into data.json.
+"""The network of the paper in ../paper, read from its LaTeX: paper/main.tex, the section files it inputs and the
+bibliography it inputs. Writes data.json beside this file; make_vault.py writes the network from it.
 
-Five sources, each with its own provenance, kept apart all the way to the reader:
-  draft/*.md      the draft's own words, transcribed verbatim from paper/draft.pdf
-  extraction.py   what the extraction of 2026-12-11 made of the draft: nodes, titles, dependencies, written-out proofs
-  audit.py        the audit of 2026-12-11; statuses, ledger texts, repair items and source checks are read verbatim from audit/*.md
-  repair.py       the repairs made after the audit: versions beside the draft's text, the nodes they add, the sources they read
-  REAUDIT.md      the re-audit of the repairs (read verbatim from audit/REAUDIT.md, when it exists): the only source of the
-                  repairs' verdicts and of any change of a ledger status
-Checks: ids unique, every reference resolves, no circular dependency, every ledger id carried, every node placed once,
-links never change the text they are put on. Also writes audit/MAPPING.md (mapping.py).
+    python3 source/build_data.py
+
+What becomes a card
+  - every theorem, proposition, lemma, corollary and remark, and the local lemma, with its proof wherever the paper puts it;
+  - every passage of running text the paper refers back to: one holding a numbered display ("(2.2)"), or one stating a
+    result that a later proof cites by its section ("the residual set of Section 2.3"). PASSAGES fixes where each begins
+    and ends, by its first and last words, and gives it a title taken from its own wording;
+  - the two results set off under italic headings, "Continuity of the endpoints" and "Individual approximation without
+    focal points";
+  - a display inside a statement that another statement uses as a condition ((1.2) and (1.4)): a card of its own, so that
+    using the condition is not read as using the theorem it is displayed in;
+  - the list of references, as the last section: one card citing every work. The compiler publishes a work only when a
+    card cites it, and the introduction cites works that no statement does.
+The rest is the narrative: the paper's text in its order, with each card in its place. Every sentence of the paper is
+written once, in the narrative or in a card. A theorem proved later in the paper is shown again where its proof stands.
+
+Links and edges
+  \\ref and \\eqref link to the card holding their target. A section reference links to the card holding the result it
+  points to (SECTION_LINKS), or stays text where that is the card it stands in. A link in a statement is an edge `depends`
+  (`references` when it reaches a definition or a display card); a link in a proof is an edge `uses`. A citation links to
+  its work in the bibliography and is recorded on the card with its locator.
 """
-import json, os, re, sys
+import json, os, re, sys, unicodedata
+from datetime import date
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)
-sys.path.insert(0, HERE)
-import extraction as X  # noqa: E402
-import audit as A       # noqa: E402
-import repair as RP     # noqa: E402
-
-TITLE = 'Grassmannian equidistribution of closed geodesics for generic metrics on surfaces'
+PAPER = os.path.join(os.path.dirname(HERE), 'paper')
+OUT = os.path.join(HERE, 'data.json')
 
 
 def read(rel):
-    with open(os.path.join(ROOT, rel), encoding='utf-8') as f:
+    with open(os.path.join(PAPER, rel), encoding='utf-8') as f:
         return f.read()
 
 
-# ================================================================ the draft
-ENV = {'theorem': 'thm', 'lemma': 'lem', 'proposition': 'prop', 'corollary': 'cor', 'remark': 'rem'}
+def fail(msg):
+    sys.exit(f'build_data: {msg}')
 
 
-def pages(ps):
-    ps = sorted(set(ps))
-    return f'p. {ps[0]}' if len(ps) == 1 else f'pp. {ps[0]}–{ps[-1]}'
+# ---------------------------------------------------------------- what the running text contributes
+def P(id, kind, title, file, start, end, proof_from=None, proof=None):
+    """A passage of running text, from the words `start` to the words `end` in `file`. Its proof begins at the words
+    `proof_from`, or stands elsewhere: `proof` = (file, start, end). `title` is None where the paper sets one in italics."""
+    return dict(id=id, kind=kind, title=title, file=file, start=start, end=end, proof_from=proof_from, proof=proof)
 
 
-def split_body(lines, page):
-    """Paragraphs of a fenced block, and the pages it touches."""
-    paras, cur, touched = [], [], [page]
-    for ln in lines:
-        if ln.startswith('@page '):
-            if cur: paras.append('\n'.join(cur)); cur = []
-            page = int(ln.split()[1]); touched.append(page)
-        elif not ln.strip():
-            if cur: paras.append('\n'.join(cur)); cur = []
-        else:
-            cur.append(ln)
-    if cur: paras.append('\n'.join(cur))
-    return paras, touched
+PASSAGES = [
+    P('liouville', 'definition', 'Liouville probability and its image on G₁(M) (1.1)', '01-introduction',
+      r'Let $M$ be a closed connected smooth surface. Write', r'Both formulas are independent of the frame, including its orientation.'),
+    P('no-focal', 'claim', None, '01-introduction',
+      r'For each fixed metric without focal points on a closed surface of', r'This includes all nonpositively curved metrics on such a surface.',
+      proof=('06-conclusion', r'\medskip \noindent\textit{Individual approximation without focal points.}',
+             r'In either case symmetrization preserves the limit.')),
+    P('regions', 'definition', 'The sets 𝒩, 𝒞 and 𝒪 (1.3)', '01-introduction',
+      r'Put \begin{equation}\label{eq:regions}', r'for reversal and $\pi:S_gM\to M$ for projection.'),
+    P('orbital', 'definition', 'Symmetrized orbital measures (1.5)', '01-introduction',
+      r'For a closed geodesic $\gamma$ of length $\ell$, its symmetrized', r'\end{equation}'),
+    P('pg', 'claim', 'Compactness and closed graph of 𝒫g (2.1)', '02-preliminaries',
+      r'Write $\mathcal P_g$ for the probabilities satisfying', r'test is equivalent to flow invariance.',
+      proof_from=r'Indeed, projection and reversal pass to weak limits.'),
+    P('lift', 'claim', 'Lift to the orientation double cover', '02-preliminaries',
+      r'If $M$ is nonorientable, give its connected orientation double cover', r'uniqueness upstairs implies uniqueness downstairs.'),
+    P('index-form', 'claim', 'The normal index form (2.2), conjugate points and openness of 𝒞', '02-preliminaries',
+      r'For $z\in S_gM$ let $\gamma_z(t)=\pi(\varphi_t^g z)$.', r'invariant set, and $\mathcal C$ is open.'),
+    P('positive-jacobi', 'claim', 'Positive Jacobi solutions (2.3)', '02-preliminaries',
+      r'A positive solution of the normal Jacobi equation', r'admits no positive global normal Jacobi solution.',
+      proof_from=r'This follows by writing $b=j(b/j)$'),
+    P('frame', 'claim', 'The frame X, H, V and the Jacobi equation', '02-preliminaries',
+      r'Suppose that $M$ is oriented. Write $X=X_g$', r'since $\xi_t$ would annihilate the entire frame.'),
+    P('fourier-modes', 'claim', 'Fourier modes (2.4)', '02-preliminaries',
+      r'Write $\Omega_k=\ker(V-ik)$', r'the mode equations follow by testing against single modes.',
+      proof_from=r'Indeed, $[V,\eta_\pm]=\pm i\eta_\pm$'),
+    P('regularity', 'claim', 'Regularity theorem of Bohr, Lefeuvre and Paternain', '02-preliminaries',
+      r'We use the regularity theorem of Bohr, Lefeuvre and Paternain', r'consists of geodesics without conjugate points.'),
+    P('positive-frequency', 'definition', 'The positive-frequency construction (2.5)–(2.7)', '02-preliminaries',
+      r'For $\mu\in\mathcal P_g$ disintegrate over normalized area.', r'derivative of $\operatorname{Im} F$.'),
+    P('residual-set', 'claim', 'The residual set of Section 2.3', '02-preliminaries',
+      r'On any closed surface, possibly nonorientable, there is a residual', r'nonzero scalar.',
+      proof_from=r'Indeed, apply Contreras'),
+    P('analytic-wavefront', 'claim', 'Analytic wavefront sets (2.8)', '02-preliminaries',
+      r'For the analytic part of the argument we use the analytic wavefront', r'then vanishing on a nonempty open set implies $w=0$ on $Z$.'),
+    P('bonahon', 'claim', 'Density theorem for currents (4.1)', '04-currents',
+      r'A nontrivial free homotopy class, taken up to inversion, defines a', r'This gives the assertions about the pairing downstairs.',
+      proof_from=r'For clarity, these two facts pass to a nonorientable'),
+    P('endpoints', 'claim', None, '04-currents',
+      r'\medskip \noindent\textit{Continuity of the endpoints.}', r'The backward rays give $v_h^-$.',
+      proof_from=r'To prove this, take'),
+    P('liouville-current', 'definition', 'The Liouville current (4.2)–(4.5)', '04-currents',
+      r'Define the unnormalized Liouville measure and its current by', r'This extends marked length and gives $\ell_g(C_g)=A_g$.'),
+    P('length-variation', 'claim', 'First variation of length (5.2)–(5.3)', '05-selection',
+      r'For a closed-curve current $c$ denote its geodesic representative at', r'continuation neighborhood for infinitely many curves.',
+      proof_from=r'The curve variation vanishes by stationarity'),
+]
+
+# Every section reference, by the words around it: the card holding the result it points to, or None where that is the
+# card the reference stands in.
+SECTION_LINKS = [
+    ('01-introduction', r'from Gelfert and Ruggiero \cite{GR} in Section~\ref{sec:conclusion}', 'no-focal'),
+    ('03-conjugate-points', r'the regularity theorem in Section~\ref{sec:fourier}', 'regularity'),
+    ('03-conjugate-points', r'The calculation in Section~\ref{sec:fourier}', 'frame'),
+    ('03-conjugate-points', r'use the lift of $\mu$ from Section~\ref{sec:measures}', 'lift'),
+    ('03-conjugate-points', r'as in Section~\ref{sec:fourier}', 'frame'),
+    ('03-conjugate-points', r'By Section~\ref{sec:measures} it is open', 'index-form'),
+    ('03-conjugate-points', r'residual set of Section~\ref{sec:inputs}', 'residual-set'),
+    ('03-conjugate-points', r'topologies by Section~\ref{sec:measures}', 'index-form'),
+    ('03-conjugate-points', r'Thus Section~\ref{sec:inputs} gives nondegeneracy', 'residual-set'),
+    ('03-conjugate-points', r'Transversality follows from Section~\ref{sec:inputs}', 'residual-set'),
+    ('03-conjugate-points', r'from Section~\ref{sec:measures} must therefore', 'lift'),
+    ('03-conjugate-points', r'the closed graph property in Section~\ref{sec:measures}', 'pg'),
+    ('05-selection', r'By the density theorem of Section~\ref{sec:currents}', 'bonahon'),
+    ('06-conclusion', r'Section~\ref{sec:selection} proves the theorem in all remaining cases', None),
+    ('06-conclusion', r'We justify the assertion in Section~\ref{sec:previous}', None),
+    ('06-conclusion', r'by the lift in Section~\ref{sec:measures}', 'lift'),
+]
+# A statement named in words rather than by \ref: (file, words around it, the words linked, card).
+PHRASE_LINKS = [
+    ('03-conjugate-points', r'By the local lemma in that section', 'local lemma', 'local-lemma'),
+]
+TAGS = ['closed-geodesics', 'equidistribution', 'geodesic-flows', 'surfaces']
 
 
-def parse_draft_file(name, text):
-    lines = text.rstrip('\n').split('\n')
-    assert lines[0].startswith('# '), name
-    head = lines[0][2:].strip()
-    m = re.match(r'(\d+)\. (.+)$', head)
-    number, title = (m.group(1), m.group(2)) if m else ('', head)
-    blocks, para, page, i = [], [], None, 1
-
-    def flush():
-        if para:
-            blocks.append(dict(t='text', md='\n'.join(para), page=page))
-            para.clear()
-
-    while i < len(lines):
-        ln = lines[i]
-        if ln.startswith('@page '):
-            flush(); page = int(ln.split()[1]); blocks.append(dict(t='page', n=page))
-        elif ln.startswith('## '):
-            flush()
-            hm = re.match(r'## (\d+\.\d+)\. (.+)$', ln)
-            assert hm, (name, ln)
-            blocks.append(dict(t='heading', number=hm.group(1), text=hm.group(2), page=page))
-        elif ln.startswith(':::'):
-            flush()
-            fm = re.match(r':::\s*(theorem|lemma|proposition|corollary|remark|proof)\s+(\d+\.\d+)(?:\s*\|\s*(.+?))?\s*$', ln)
-            assert fm, (name, ln)
-            j = i + 1
-            while lines[j].strip() != ':::': j += 1
-            paras, touched = split_body(lines[i + 1:j], page)
-            page = touched[-1]
-            blocks.append(dict(t=fm.group(1), number=fm.group(2), heading=fm.group(3), paras=paras, pages=touched))
-            i = j
-        elif ln.startswith('> '):
-            flush()
-            q = []
-            while i < len(lines) and lines[i].startswith('> '):
-                q.append(lines[i][2:]); i += 1
-            blocks.append(dict(t='quote', md='\n'.join(q), page=page))
+# ---------------------------------------------------------------- reading TeX
+def group(text, i):
+    """The group opening at text[i] ('{' or '['), as (content, index past its end). Braces nest; a backslash escapes."""
+    close = {'{': '}', '[': ']'}[text[i]]
+    depth, j = 0, i + 1
+    while j < len(text):
+        c = text[j]
+        if c == '\\':
+            j += 2
             continue
-        elif not ln.strip():
-            flush()
-        else:
-            para.append(ln)
+        if c == '{':
+            depth += 1
+        elif c == '}':
+            if depth == 0 and close == '}':
+                return text[i + 1:j], j + 1
+            depth -= 1
+        elif c == close and depth == 0:
+            return text[i + 1:j], j + 1
+        j += 1
+    fail(f'unbalanced group at {text[i:i + 40]!r}')
+
+
+def command(text, name):
+    """(optional argument or None, argument) of the first \\name in text."""
+    m = re.search(r'\\' + name + r'(?![A-Za-z])', text)
+    if not m:
+        fail(f'no \\{name}')
+    i, opt = m.end(), None
+    if text[i] == '[':
+        opt, i = group(text, i)
+    while text[i].isspace():
         i += 1
-    flush()
-    return number, title, blocks
-
-
-DRAFT_DIR = os.path.join(HERE, 'draft')
-DRAFT = []   # (section id, number, title, blocks)
-for f in sorted(os.listdir(DRAFT_DIR)):
-    if f.endswith('.md'):
-        DRAFT.append((re.sub(r'^\d+-', '', f[:-3]),) + parse_draft_file(f, read(f'source/draft/{f}')))
-assert [d[0] for d in DRAFT] == ['front', 'introduction', 'preliminaries', 'metrics-with-conjugate-points', 'geodesic-currents',
-                                 'interior', 'proof-of-the-main-theorem', 'references'], [d[0] for d in DRAFT]
-
-ENV_BY_NUMBER = {}   # '3.1' -> 'lem-3-1'
-for _, _, _, blocks in DRAFT:
-    for b in blocks:
-        if b['t'] in ENV:
-            ENV_BY_NUMBER[b['number']] = f"{ENV[b['t']]}-{b['number'].replace('.', '-')}"
-assert set(ENV_BY_NUMBER.values()) == set(X.ENVS), set(ENV_BY_NUMBER.values()) ^ set(X.ENVS)
-SUBSECTIONS = {}     # '2.2' -> section id
-for sid, number, _, blocks in DRAFT:
-    if number: SUBSECTIONS[number] = sid
-    for b in blocks:
-        if b['t'] == 'heading': SUBSECTIONS[b['number']] = sid
-
-# ================================================================ the audit's own files
-LEDGER_MD, DEPS_MD, PLAN_MD = read('audit/CLAIM_LEDGER.md'), read('audit/DEPENDENCIES.md'), read('audit/REPAIR_PLAN.md')
-CODE = re.compile(r'`(VERIFIED|GAP|ERROR|NOT CHECKED)`')
-
-
-def parse_ledger(text):
-    led, cur = {}, None
-    for line in text.split('\n'):
-        m = re.match(r'^### (\S+)(?: — (.*))?$', line)
-        if m:
-            cur = m.group(1) if re.match(r'^[TLPCR]\d[\w.\-]*$', m.group(1)) else None
-            if cur: led[cur] = dict(claim=(m.group(2) or '').strip(), lines=[])
-            continue
-        if line.startswith('## '): cur = None
-        if cur: led[cur]['lines'].append(line)
-        t = re.match(r'^\| (I-[a-h]) \| (.*?) \| (.*?) \| (.*?) \|$', line)
-        if t: led[t.group(1)] = dict(claim=t.group(2), status=t.group(3), evidence=t.group(4), lines=[])
-    out = {}
-    for lid, e in led.items():
-        status = e.get('status')
-        if status is None:
-            status = next(l.split('**Status.**', 1)[1].strip() for l in e['lines'] if l.startswith('- **Status.**'))
-        code = CODE.search(status).group(1)
-        open_ = []
-        if code != 'VERIFIED':
-            for l in e['lines']:
-                m = re.match(r'^- \*\*(Unresolved obligations|Open point)\.\*\* (.*)$', l)
-                if m: open_.append(m.group(2).strip())
-            if not open_:
-                rest = CODE.sub('', status, count=1).strip(' .—')
-                open_.append(e.get('evidence') if 'evidence' in e else rest.strip('()'))
-        inh = re.search(r'inherited from ([TLPC][\w.\-]+)', status)
-        gap = re.search(r'gap (G\d)', status)
-        cases, in_cases = [], False
-        for l in e['lines']:
-            if l.startswith('- **Sub-cases with no open item.**'): in_cases = True; continue
-            if in_cases and l.startswith('  - '): cases.append(l[4:].strip()); continue
-            if in_cases and l.startswith('- '): in_cases = False
-        out[lid] = dict(code=code, status=status, claim=e['claim'], open=open_, cases=cases,
-                        inherited=dict(entry=inh.group(1).rstrip(','), finding=gap.group(1) if gap else None) if inh else None)
-    return out
-
-
-def parse_deps(text):
-    status, cur, uncited = {}, None, []
-    for line in text.split('\n'):
-        m = re.match(r'^## \[(\d+)\]', line)
-        if m: cur = int(m.group(1)); continue
-        if line.startswith('## '): cur = None
-        m = re.match(r'^- \*\*Status:\*\* (.*)$', line)
-        if m and cur and cur not in status: status[cur] = m.group(1).strip()
-    table = text.split('## Summary table', 1)[1].split('\n\n', 2)[1].strip()
-    rows = text.split('## Uncited results on which proofs rely', 1)[1].strip().split('\n')
-    for r in rows[2:]:
-        cells = [c.strip() for c in re.split(r'(?<!\\)\|', r.strip()[1:-1])]
-        if len(cells) == 3: uncited.append(cells)
-    return status, table, uncited
-
-
-def parse_plan(text):
-    items, parts, pri = {}, {}, None
-    chunks = re.split(r'\n(?=## |### )', text)
-    for ch in chunks:
-        m = re.match(r'## Priority (\d)', ch)
-        if m:
-            pri = int(m.group(1))
-            parts[f'Priority {pri}'] = re.sub(r'^## [^\n]*\n', '', ch).strip().rstrip('-').strip()
-            continue
-        m = re.match(r'## (What would change the verdict)', ch)
-        if m:
-            parts[m.group(1)] = re.sub(r'^## [^\n]*\n', '', ch).strip()
-            continue
-        m = re.match(r'### (R\d)\. (.+?)\s+—\s+(LOCAL|WEAKENS|INVALIDATES)\s*\n(.*)', ch, re.S)
-        if m:
-            items[m.group(1)] = dict(title=m.group(2).strip(), tag=m.group(3), priority=pri,
-                                     body=re.sub(r'\n-{3,}\s*$', '', m.group(4).strip()).strip())
-    return items, parts
-
-
-LEDGER = parse_ledger(LEDGER_MD)
-DEPS, DEPS_TABLE, UNCITED_ROWS = parse_deps(DEPS_MD)
-PLAN, PLAN_PARTS = parse_plan(PLAN_MD)
-assert list(LEDGER) == list(A.LEDGER), set(LEDGER) ^ set(A.LEDGER)
-assert sorted(PLAN) == sorted(A.REPAIRS) == [f'R{i}' for i in range(1, 10)]
-
-# ================================================================ nodes
-NODES = {}
-
-
-def put(n):
-    assert n['id'] not in NODES, n['id']
-    n.setdefault('parts', [])
-    n.setdefault('about', [])
-    n.setdefault('uses', [])
-    n.setdefault('read_at', [])
-    NODES[n['id']] = n
-    return n
-
-
-WORD = {'theorem': 'Theorem', 'lemma': 'Lemma', 'proposition': 'Proposition', 'corollary': 'Corollary', 'remark': 'Remark'}
-SECTIONS = []          # the reader's sections, in reading order
-HOME = {}              # node id -> section id
-
-
-def place(nid, sid):
-    assert nid not in HOME, f'{nid} placed twice'
-    HOME[nid] = sid
-
-
-# ---------------------------------------------------------------- the draft's sections, numbered statements and bibliography
-for sid, number, title, blocks in DRAFT:
-    out = []
-    last_env = None
-    for b in blocks:
-        t = b['t']
-        if t in ENV:
-            nid = ENV_BY_NUMBER[b['number']]
-            E = X.ENVS[nid]
-            put(dict(id=nid, kind=t, label=f"{WORD[t]} {b['number']}", title=E['title'], source='draft',
-                     statement='\n\n'.join(b['paras']), where=pages(b['pages']), about=E['about'], uses=E['uses']))
-            place(nid, sid)
-            out.append(dict(t='node', id=nid))
-            last_env = nid
-        elif t == 'proof':
-            nid = ENV_BY_NUMBER[b['number']]
-            NODES[nid]['parts'].append(dict(kind='proof', source='draft', title=b['heading'] or 'Proof',
-                                            body='\n\n'.join(b['paras']), where=pages(b['pages'])))
-            if last_env != nid:   # a proof the draft gives away from its statement stays where the draft has it
-                out.append(dict(t='proof', of=nid))
-            last_env = None
-        elif t == 'text' and sid == 'references':
-            m = re.match(r'\[(\d+)\] (.*)$', b['md'], re.S)
-            n = int(m.group(1))
-            W = X.WORKS[n]
-            put(dict(id=f'w{n}', kind='work', label=f"[{n}] {W['label']}", title=W['title'], source='draft',
-                     statement=m.group(2), where=f"References, p. {b['page']}", url=W['url']))
-            place(f'w{n}', sid)
-            out.append(dict(t='node', id=f'w{n}'))
-            last_env = None
-        else:
-            if t == 'heading':
-                out.append(dict(t='heading', text=f"{b['number']}. {b['text']}", anchor='sec-' + b['number'].replace('.', '-')))
-            elif t in ('text', 'quote'):
-                out.append(dict(t=t, md=b['md'], source='draft'))
-            else:
-                out.append(b)
-            if t != 'page': last_env = None
-    SECTIONS.append(dict(id=sid, part='draft', number=number, title='Abstract' if sid == 'front' else title, blocks=out))
-assert set(X.WORKS) == {int(n['id'][1:]) for n in NODES.values() if n['kind'] == 'work'}
-
-# Theorem 1.1 is proved in the running text of §6, not in a proof environment
-NODES['thm-1-1']['parts'].append(dict(kind='proof', source='draft', title='Proof',
-                                      at=dict(section='proof-of-the-main-theorem', text='the running text of §6, pp. 12–13')))
-for nid, E in X.ENVS.items():
-    if E['expansion']:
-        NODES[nid]['parts'].append(dict(kind='expansion', source='extraction', title='Proof as written out at extraction', body=E['expansion']))
-
-# ---------------------------------------------------------------- the extraction's nodes
-for n in X.NODES:
-    put(dict(id=n['id'], kind=n['kind'], label=n['label'], title=n['title'], source='extraction', statement=n['statement'],
-             where=n['where'], about=n['about'], uses=n['uses'], work=n['work'], part=n['part'], said=n['said']))
-    if n['expansion']:
-        NODES[n['id']]['parts'].append(dict(kind='expansion', source='extraction', title='Argument as written out at extraction',
-                                            body=n['expansion']))
-
-# ---------------------------------------------------------------- corrections of the extraction's words, against the audit
-for c in A.CORRECTIONS:
-    n = NODES[c['node']]
-    if c['field'] == 'expansion':
-        part = next(p for p in n['parts'] if p['kind'] == 'expansion')
-        holder, key = part, 'body'
-    else:
-        holder, key = n, c['field']
-    assert holder[key].count(c['old']) == 1, (c['node'], c['field'], c['old'][:60])
-    holder[key] = holder[key].replace(c['old'], c['new'])
-    n.setdefault('corrections', []).append(dict(field=c['field'], old=c['old'], new=c['new'], why=c['why']))
-
-# ---------------------------------------------------------------- the audit's nodes
-for n in A.NODES:
-    d = {k: v for k, v in n.items() if k not in ('said',)}
-    d['source'] = 'audit'
-    put(d)
-for rid, R in PLAN.items():
-    put(dict(id=rid, kind='repair', label=rid, title=R['title'], source='audit', statement=R['body'], where='REPAIR_PLAN.md',
-             about=A.REPAIRS[rid], priority=R['priority'], tag=R['tag']))
-for r in A.REFS:
-    NODES[r['node']]['read_at'].append(dict(id=r['work'], at=r['at']))
-for b in A.BLOCKS:
-    NODES[b['node']]['parts'].append(dict(kind='supplement', source='audit', title=b['title'], body=b['body'], finding=b['finding']))
-for n in NODES.values():
-    for s in n.get('scripts', []):
-        assert os.path.exists(os.path.join(ROOT, 'audit', 'scripts', s)), s
-        n['parts'].append(dict(kind='run', source='audit', title=f'Script output: {s}', body=A.SCRIPT_RUNS[s], script=s))
-    if n['kind'] == 'example' and not n.get('scripts'):
-        n['parts'].append(dict(kind='run', source='audit', title='Numerical check',
-                               body='No script of `audit/scripts/` checks this example; the audit checked it by hand.'))
-assert {s for n in NODES.values() for s in n.get('scripts', [])} == set(A.SCRIPT_RUNS)
-
-# ---------------------------------------------------------------- the repairs (repair.py): versions beside the draft's text, never in its place
-for r in RP.NODES:
-    put(dict(id=r['id'], kind=r['kind'], label=r['label'], title=r['title'], source='repair', statement=r['statement'], where=r['where'],
-             uses=r['uses'], work=r['work'], url=r['url'], **({'said': 'repair'} if r['kind'] == 'work' else {})))
-    if r['proof']:
-        NODES[r['id']]['parts'].append(dict(kind='repair', source='repair', repair='R1', note=r['note'], body=r['proof'],
-                                            title='Proof' if r['kind'] == 'step' else 'Where it is stated, and how it applies'))
-for v in RP.VERSIONS:
-    NODES[v['node']]['parts'].append(dict(kind='repair', source='repair', repair=v['repair'], title=v['title'], body=v['body'], note=v['note']))
-for x in RP.READ:
-    body = f"**Copy opened.** {x['copy']}.\n\n**Read.** {x['pages']}\n\n**What it supplies to the repair.** {x['supplies']}"
-    if x['unread']: body += f"\n\n**Not read.** {x['unread']}"
-    NODES[x['node']]['parts'].append(dict(kind='repair', source='repair', repair='R1', title='Read for repair R1', body=body))
-REPAIRED = {v['repair'] for v in RP.VERSIONS}
-assert REPAIRED == set(PLAN), set(PLAN) - REPAIRED
-
-# ---------------------------------------------------------------- the re-audit (audit/REAUDIT.md), the only source of the repairs' verdicts
-STATUSES = ('VERIFIED', 'GAP', 'ERROR', 'NOT CHECKED')
-WORST = ('ERROR', 'GAP', 'NOT CHECKED', 'VERIFIED')
-REAUDIT_PATH = os.path.join(ROOT, 'audit', 'REAUDIT.md')
-REAUDIT = None   # {'items': {item: dict(node, repair, verdict, why)}, 'repairs': {R: verdict}, 'changes': [...], 'summary': md}
-
-
-def table_after(text, heading):
-    """The rows of the first Markdown table after `heading`, as lists of cells."""
-    i = text.index(heading)
-    rows = []
-    for ln in text[i:].split('\n')[1:]:
-        if ln.startswith('|'):
-            cells = [c.strip() for c in re.split(r'(?<!\\)\|', ln.strip())[1:-1]]
-            if not set(''.join(cells)) <= set('-: '): rows.append(cells)
-        elif rows:
-            break
-    return rows[1:]
-
-
-def verdict_of(cell):
-    m = re.search(r'\*\*`?(VERIFIED|GAP|ERROR|NOT CHECKED)`?\*\*', cell)
-    assert m, cell
-    return m.group(1)
-
-
-if os.path.exists(REAUDIT_PATH):
-    T = read('audit/REAUDIT.md')
-    items, repairs, changes = {}, {}, []
-    for row in table_after(T, '### 1.1 '):
-        item, node, _, _, verdict = row[:5]
-        nid = node.strip('`')
-        assert nid in NODES, nid
-        k = re.match(r'(\d)\.', item)
-        items[item] = dict(node=nid, repair=f'R{k.group(1)}' if k else 'R1', verdict=verdict_of(verdict), row=row)
-    for row in table_after(T, '### 1.2 '):
-        rid, stated = row[0], verdict_of(row[-1])
-        computed = next(w for w in WORST if any(x['verdict'] == w for x in items.values() if x['repair'] == rid))
-        assert stated == computed, (rid, stated, computed)
-        repairs[rid] = stated
-    assert sorted(repairs) == sorted(PLAN), repairs
-    for row in table_after(T, '### 1.3 '):
-        lid, node, before, after, why = row[:5]
-        assert lid in LEDGER, lid
-        changes.append(dict(entry=lid, node=node.strip('`'), before=verdict_of(before), after=verdict_of(after), why=why))
-    summary = T.split('### 1.4 ', 1)[1].split('\n', 1)[1].split('\n## ', 1)[0].strip()
-    REAUDIT = dict(items=items, repairs=repairs, changes=changes, summary=summary)
-    for v in RP.VERSIONS + [dict(node=r['id']) for r in RP.NODES if r['proof']]:
-        assert any(x['node'] == v['node'] for x in items.values()), ('no re-audit verdict for', v['node'])
-
-
-def repair_state(rid):
-    if REAUDIT is None: return 'awaiting re-audit', None
-    return f"re-audit: {REAUDIT['repairs'][rid]}", REAUDIT['repairs'][rid]
-
-
-def item_verdict(nid, rid):
-    if REAUDIT is None: return None
-    vs = [x['verdict'] for x in REAUDIT['items'].values() if x['node'] == nid and x['repair'] == rid]
-    return next(w for w in WORST if w in vs) if vs else None
-
-
-for n in NODES.values():
-    for p in n['parts']:
-        if p['kind'] == 'repair' and p['title'] != 'Read for repair R1':
-            v = item_verdict(n['id'], p['repair'])
-            p['state'] = f're-audit: {v}' if v else 'awaiting re-audit'
-
-# ================================================================ the audit field of every node
-carried, named = {}, {}
-for lid, e in A.LEDGER.items():
-    L = LEDGER[lid]
-    for nid, role, share in e['carriers']:
-        assert nid in NODES, (lid, nid)
-        carried.setdefault(nid, []).append(dict(id=lid, role=role, share=share, code=L['code'], status=L['status'], claim=L['claim'],
-                                                note=e['note']))
-    for nid, what in e['inputs']:
-        assert nid in NODES, (lid, nid)
-        named.setdefault(nid, []).append(dict(id=lid, what=what))
-assert set(A.PRIMARY) == {nid for nid, es in carried.items() if len({x['code'] for x in es}) > 1}
-CARRIERS = {lid: [c[0] for c in e['carriers']] for lid, e in A.LEDGER.items()}
-
-uncited = {}
-for nid, first in A.UNCITED.items():
-    row = next(r for r in UNCITED_ROWS if r[0].startswith(first))
-    uncited[nid] = dict(result=row[0], where=row[1], comment=row[2])
-
-concerns = {}   # node -> findings and repairs that name it
-for n in NODES.values():
-    if n['kind'] in ('finding', 'repair'):
-        for t in n['about']:
-            concerns.setdefault(t, []).append(n['id'])
-
-for nid, n in NODES.items():
-    if n.get('case'):   # a sub-case that the ledger lists under an entry, with its own status
-        lid, k = n['case']
-        text = LEDGER[lid]['cases'][k]
-        carried[nid] = [dict(id=lid, role='case', share='sub-case', code=CODE.search(text).group(1), status=text, claim=LEDGER[lid]['claim'], note='')]
-    es = carried.get(nid, [])
-    decisive = None
-    if es:
-        codes = {x['code'] for x in es}
-        decisive = A.PRIMARY[nid] if len(codes) > 1 else next(x['id'] for x in es if x['code'] in codes)
-    status = (es[0]['code'] if n.get('case') else LEDGER[decisive]['code']) if decisive else None
-    inh = LEDGER[decisive]['inherited'] if decisive and not n.get('case') else None
-    findings = [f for f in concerns.get(nid, []) if f in NODES and NODES[f]['kind'] == 'finding']
-    if inh and inh['finding'] and inh['finding'] not in findings: findings.append(inh['finding'])
-    repairs = [r for r in concerns.get(nid, []) if NODES[r]['kind'] == 'repair']
-    for f in findings:
-        r = NODES[f].get('repair')
-        if r and r not in repairs: repairs.append(r)
-    work = n.get('work') or (nid if n['kind'] == 'work' and re.fullmatch(r'w\d+', nid) else None)
-    n['audit'] = dict(
-        status=status,
-        entries=es,
-        named=named.get(nid, []),
-        open=[dict(entry=x['id'], text=t) for x in es if x['code'] != 'VERIFIED' and x['role'] != 'case' for t in LEDGER[x['id']]['open']],
-        inherited=dict(entry=inh['entry'], finding=inh['finding'], carriers=CARRIERS[inh['entry']]) if inh else None,
-        findings=findings,
-        repairs=repairs,
-        sources=dict(ref=int(work[1:]), text=DEPS[int(work[1:])]) if work and re.fullmatch(r'w\d+', work) else None,
-        uncited=uncited.get(nid),
-    )
-    if n['kind'] == 'finding':
-        r = n.get('repair')
-        state, verdict = ('open', None) if not r else repair_state(r)
-        if r: state = 'repaired, awaiting re-audit' if verdict is None else f'repaired; {state}'
-        n['audit']['finding'] = dict(cls=n['cls'], state=state, verdict=verdict)
-    if n['kind'] == 'repair':
-        state, verdict = repair_state(nid)
-        n['audit']['repair'] = dict(priority=n['priority'], tag=n['tag'], state=f'carried out; {state}', verdict=verdict)
-    if n['source'] == 'repair' and n['kind'] != 'work':
-        v = item_verdict(nid, 'R1')
-        n['audit']['reaudit'] = dict(entry=None, before=None, after=v, text='A statement added by repair R1; it has no ledger entry.' if v is None else
-                                     next(x['row'][3] for x in REAUDIT['items'].values() if x['node'] == nid))
-if REAUDIT:
-    for ch in REAUDIT['changes']:
-        for nid in CARRIERS[ch['entry']]:
-            n = NODES[nid]
-            decisive = n['audit']['entries'] and (A.PRIMARY.get(nid) or n['audit']['entries'][0]['id'])
-            if decisive != ch['entry']: continue
-            assert n['audit']['status'] == ch['before'], (nid, n['audit']['status'], ch['before'])
-            n['audit']['status'] = ch['after']
-            n['audit']['reaudit'] = dict(entry=ch['entry'], before=ch['before'], after=ch['after'], text=ch['why'])
-
-# ================================================================ the network's own sections
-PART_ORDER = ['§1 Introduction', '§2 Preliminaries', '§3 Metrics with conjugate points', '§4 Geodesic currents',
-              '§5 Interior of the no-conjugate set', '§6 Proof of the main theorem']
-read = [dict(t='text', source='reader', md='The definitions, displayed formulas and steps that the extraction of 2026-12-11 read out of the running text of the draft, grouped by the section they come from. Their words are the extraction’s, not the draft’s: the draft’s own text is in the sections above, and each node says where it was read. Where the extraction’s words were wrong, they have been corrected against the audit, and the node lists each correction.')]
-for part in PART_ORDER:
-    ids = [n['id'] for n in NODES.values() if n.get('part') == part and n['kind'] in ('definition', 'step')]
-    read.append(dict(t='heading', text=part, anchor='read-' + part.split()[0].strip('§')))
-    for i in ids:
-        place(i, 'read'); read.append(dict(t='node', id=i))
-quoted = [dict(t='text', source='reader', md='What the draft takes from other papers, in the extraction’s words: each statement is what the draft says its source says, under the locator the draft gives. `DEPENDENCIES.md` checked the sources; its verdict is on each statement and on the work in the References. Then the standard facts the draft uses without a reference.')]
-for w in sorted((n for n in NODES.values() if n['kind'] == 'work' and re.fullmatch(r'w\d+', n['id'])), key=lambda n: int(n['id'][1:])):
-    ids = [n['id'] for n in NODES.values() if n['kind'] == 'cited' and n.get('work') == w['id'] and n['source'] != 'repair']
-    if not ids: continue
-    quoted.append(dict(t='heading', text=w['label'], anchor='quoted-' + w['id']))
-    for i in ids:
-        place(i, 'quoted'); quoted.append(dict(t='node', id=i))
-quoted.append(dict(t='heading', text='Standard facts used without a reference', anchor='quoted-standard'))
-for n in NODES.values():
-    if n['kind'] == 'standard':
-        place(n['id'], 'quoted'); quoted.append(dict(t='node', id=n['id']))
-SECTIONS.append(dict(id='read', part='network', number='', title='Statements read from the draft', blocks=read))
-SECTIONS.append(dict(id='quoted', part='network', number='', title='Results used from elsewhere', blocks=quoted))
-
-
-def lay_out(sections, source, part):
-    for s in sections:
-        blocks = []
-        for item in s['items']:
-            kind = item[0]
-            if kind == 'heading':
-                blocks.append(dict(t='heading', text=item[1], anchor=re.sub(r'[^a-z0-9]+', '-', item[1].lower()).strip('-')[:48]))
-            elif kind == 'text':
-                blocks.append(dict(t='text', md=item[1], source=source))
-            elif kind == 'cards':
-                for i in item[1]:
-                    place(i, s['id']); blocks.append(dict(t='node', id=i))
-            elif kind == 'plan':
-                blocks.append(dict(t='text', md=PLAN_PARTS[item[1]], source='audit'))
-            elif kind == 'sources-table':
-                blocks.append(dict(t='text', md=DEPS_TABLE, source='audit'))
-            else:
-                raise ValueError(kind)
-        SECTIONS.append(dict(id=s['id'], part=part, number='', title=s['title'], blocks=blocks))
-
-
-lay_out(A.SECTIONS, 'audit', 'audit')
-
-
-# ---------------------------------------------------------------- the repairs, and the re-audit
-def anchor(text):
-    return re.sub(r'[^a-z0-9]+', '-', text.lower()).strip('-')[:48]
-
-
-def heading(text):
-    return dict(t='heading', text=text, anchor=anchor(text))
-
-
-def wiki(nid):
-    """A link to a node under its label; a label that holds brackets ("[6] Contreras–Oliveira") is named by the reference number."""
-    label = NODES[nid]['label']
-    m = re.match(r'\[(\d+)\] (.*)$', label)
-    return f"[[{nid}|{m.group(2)}]] [{m.group(1)}]" if m and '[' not in m.group(2) else f"[[{nid}|{label}]]"
-
-
-def where_versions(rid):
-    out = []
-    for v in RP.VERSIONS:
-        if v['repair'] == rid and v['node'] not in out: out.append(v['node'])
-    return ', '.join(wiki(nid) for nid in out)
-
-
-R1_NODES = [r['id'] for r in RP.NODES if r['kind'] != 'work']
-R1_WORKS = [r['id'] for r in RP.NODES if r['kind'] == 'work']
-rep = [dict(t='text', source='repair', md=(
-    'The repairs made after the audit, on 2026-12-12. Each is a version beside the text it concerns, never in its place: on the node, after the '
-    'draft\'s proof and the audit\'s blocks, in a block marked *Repair*, which quotes the draft\'s words it would replace and gives the revised '
-    'words. The draft itself is unchanged. Every repair block shows the verdict of the re-audit on it, or that the re-audit is pending; only '
-    '`audit/REAUDIT.md` sets these verdicts. The items of the repair plan that it leaves to the author (Priority 4) were not carried out; they are '
-    'listed with the [[R1|repair plan]].'))]
-rep.append(heading('R1 — Proposition 3.5 in the smooth category'))
-rep.append(dict(t='text', source='repair', md=(
-    f"The repaired proof of [[prop-3-5|Proposition 3.5]] stays among smooth metrics until the last step: it chooses $g_0$ in the intersection of "
-    f"two residual subsets of $\\mathrm{{Met}}^\\infty(M)$, finds a hyperbolic closed geodesic with a negative compact index variation and a "
-    f"transverse homoclinic for $g_0$ itself, and only then approximates $g_0$ by an analytic metric. It rests on the three statements below and "
-    f"does not use [1]. The revised sentences of §2.3 are on {where_versions('R1')}.")))
-for i in R1_NODES:
-    place(i, 'repair'); rep.append(dict(t='node', id=i))
-rep.append(heading('Sources opened for R1'))
-rows = ['| Source | Copy opened | Supplies |', '|---|---|---|']
-for x in RP.READ:
-    rows.append(f"| {wiki(x['node'])} | {x['copy']} | {x['supplies']} |")
-rep.append(dict(t='text', source='repair', md='Every external statement the repaired proof uses, where it was read; the block *Read for repair R1* on each '
-                'source says what else was read and what was not.\n\n' + '\n'.join(r.replace('\n', ' ') for r in rows)))
-for i in R1_WORKS:
-    place(i, 'repair'); rep.append(dict(t='node', id=i))
-rep.append(heading('R2–R9'))
-rep.append(dict(t='text', source='repair', md='\n'.join(
-    f"- [[{rid}|{rid}]] ({PLAN[rid]['title']}): {where_versions(rid)}." for rid in sorted(PLAN) if rid != 'R1')))
-SECTIONS.append(dict(id='repair', part='repair', number='', title='Repairs after the audit', blocks=rep))
-
-if REAUDIT:
-    body = T.split('\n---\n', 1)[1]
-    blocks = [dict(t='text', source='reaudit', md=T.split('\n---\n', 1)[0].split('\n', 1)[1].strip())]
-    for chunk in re.split(r'\n(?=## )', body.strip()):
-        head, _, rest = chunk.partition('\n')
-        if head.startswith('## '): blocks.append(heading(head[3:].strip()))
-        rest = rest.strip().strip('-').strip()
-        if rest: blocks.append(dict(t='text', source='reaudit', md=rest))
-    SECTIONS.append(dict(id='reaudit', part='reaudit', number='', title='Re-audit of the repairs', blocks=blocks))
-    audit_sec = next(x for x in SECTIONS if x['id'] == 'audit')
-    audit_sec['blocks'][1:1] = [heading('Re-audit of the repairs (2026-12-12)'),
-                                dict(t='text', source='reaudit', md=REAUDIT['summary'] + '\n\nThe full report is [[sec:reaudit|Re-audit of the repairs]].')]
-
-# ================================================================ links: "Lemma 3.1", "(2.3)", "[2, Corollary 4.2]", "G1", "C2.3d" …
-def math_ranges(text):
-    out, i = [], 0
-    while i < len(text):
-        if text[i] == '$' and (i == 0 or text[i - 1] != '\\'):
-            close = '$$' if text[i:i + 2] == '$$' else '$'
-            j = i + len(close)
-            while j < len(text) and not (text.startswith(close, j) and text[j - 1] != '\\'): j += 1
-            if j >= len(text): break
-            out.append((i, j + len(close))); i = j + len(close)
-        else:
-            i += 1
-    return out
-
-
-KIND_OF = {'thm': 'theorem', 'lem': 'lemma', 'prop': 'proposition', 'cor': 'corollary', 'rem': 'remark'}
-NUM_WORD = re.compile(r'\b(Theorems?|Thm\.?|Lemmas?|Propositions?|Prop\.|Corollar(?:y|ies)|Cor\.|Remarks?)\s+'
-                      r'(\d+\.\d+)((?:\s*(?:,|and|–)\s*\d+\.\d+)*)')
-WORD_KIND = [('Thm', 'theorem'), ('Theorem', 'theorem'), ('Lemma', 'lemma'), ('Prop', 'proposition'), ('Corollar', 'corollary'),
-             ('Cor', 'corollary'), ('Remark', 'remark')]
-LEDGER_ID = re.compile(r'(?<![\w.\-])(' + '|'.join(re.escape(k) for k in sorted(A.LEDGER, key=len, reverse=True)) + r')(?![\w\-]|\.\d)')
-FINDING_ID = re.compile(r'(?<![\w.\-])(G1|E1|M1[01]|M[1-9]|R[1-9])(?![\w.\-]|\.\d)')
-CITE = re.compile(r'\[(\d{1,2})(?:,\s*([^\[\]]+?))?\]')
-EQ = re.compile(r'\((\d\.\d{1,2})\)')
-SECREF = re.compile(r'\b(?:Section|§)\s?(\d)(?:\.(\d))?\b')
-UNLINKED = []
-WIKILINK = re.compile(r'\[\[([A-Za-z][^|\[\]]*)\|([^\]]*)\]\]')
-
-
-def unlink(md):
-    return WIKILINK.sub(r'\2', md)
-
-
-def link(md, self_id, source):
-    """Put [[id|text]] around the references in `md`, outside math; the text itself is not changed."""
-    taken = list(math_ranges(md))
-    taken += [m.span() for m in WIKILINK.finditer(md)]
+    return opt, group(text, i)[0]
+
+
+def words(phrase):
+    """A pattern for `phrase` in which every run of white space matches any run of white space."""
+    return r'\s+'.join(map(re.escape, phrase.split()))
+
+
+def find(text, phrase, where, after=None):
+    """The first match of `phrase` after `after`; without `after`, the only match in the text."""
+    hits = [m for m in re.finditer(words(phrase), text) if after is None or m.start() >= after]
+    if not hits:
+        fail(f'{where}: words not found: {phrase!r}')
+    if after is None and len(hits) > 1:
+        fail(f'{where}: words found {len(hits)} times: {phrase!r}')
+    return hits[0]
+
+
+def kebab(s):
+    return re.sub(r'(?<=[a-z])(?=[A-Z])', '-', s).replace(' ', '-').lower()
+
+
+MAIN = read('main.tex')
+OPERATORS = dict(re.findall(r'\\DeclareMathOperator\{\\(\w+)\}\{([^}]*)\}', MAIN))
+ENVS = {}
+for star, env, shared, name, within in re.findall(r'\\newtheorem(\*?)\{(\w+)\}(?:\[(\w+)\])?\{([^}]*)\}(?:\[(\w+)\])?', MAIN):
+    if not star and not (shared == 'theorem' or (env == 'theorem' and within == 'section')):
+        fail(f'environment {env} is not numbered with the theorems, by section')
+    ENVS[env] = dict(name=name, numbered=not star)
+if not re.search(r'\\numberwithin\{equation\}\{section\}', MAIN):
+    fail('equations are expected to be numbered by section')
+TITLE_TEX = re.sub(r'\\\\\s*', ' ', command(MAIN, 'title')[1]).strip()
+ABSTRACT_TEX = re.search(r'\\begin\{abstract\}(.*?)\\end\{abstract\}', MAIN, re.S).group(1)
+INPUTS = re.findall(r'^\\input\{([^}]+)\}', MAIN, re.M)
+SECTION_FILES = [f for f in INPUTS if f.startswith('sections/')]
+BIB_FILES = [f for f in INPUTS if not f.startswith('sections/')]
+if len(BIB_FILES) != 1:
+    fail(f'expected one bibliography among the inputs, found {BIB_FILES}')
+SOURCES = ['main.tex'] + [f + '.tex' for f in INPUTS]
+
+# ---------------------------------------------------------------- the bibliography
+_bib = read(BIB_FILES[0] + '.tex').split(r'\begin{thebibliography}', 1)[1].split(r'\end{thebibliography}', 1)[0]
+_parts = re.split(r'\\bibitem\{([^}]+)\}', _bib)
+WORKS = [dict(key=k, number=n, id='ref-' + kebab(k), tex=t.strip()) for n, (k, t) in enumerate(zip(_parts[1::2], _parts[2::2]), start=1)]
+WORK = {w['key']: w for w in WORKS}
+
+# ---------------------------------------------------------------- pass 1: the structure and its numbers
+HEADING = re.compile(r'\\(sub)?section\{')
+BEGIN = re.compile(r'\\begin\{(' + '|'.join(map(re.escape, list(ENVS) + ['proof', 'equation'])) + r')\}')
+SPEC = {p['id']: p for p in PASSAGES}
+SECTIONS, LABELS, NODES = [], {}, {}
+
+
+def scan(file, text):
+    """The spans of one section file, in order: headings, statements, proofs, displays and passages."""
     spans = []
+    for m in HEADING.finditer(text):
+        title, i = group(text, m.end() - 1)
+        lm = re.match(r'\s*\\label\{([^}]+)\}', text[i:])
+        spans.append(dict(what='subsection' if m.group(1) else 'section', title=title,
+                          label=lm.group(1) if lm else None, a=m.start(), b=i + (lm.end() if lm else 0)))
+    for m in BEGIN.finditer(text):
+        env = m.group(1)
+        close = '\\end{%s}' % env
+        end = text.index(close, m.end())
+        i, opt = m.end(), None
+        if text[i] == '[':
+            opt, i = group(text, i)
+        lm = re.match(r'\s*\\label\{([^}]+)\}', text[i:end])
+        spans.append(dict(what=env if env in ('proof', 'equation') else 'env', env=env, opt=opt,
+                          label=lm.group(1) if lm else None, body=text[i + (lm.end() if lm else 0):end],
+                          a=m.start(), b=end + len(close)))
+    for p in PASSAGES:
+        for part, (f, start, end) in (('statement', (p['file'], p['start'], p['end'])), ('proof', p['proof'] or (None,) * 3)):
+            if f == file:
+                a = find(text, start, file)
+                b = find(text, end, file, after=a.start())
+                spans.append(dict(what='passage', id=p['id'], part=part, a=a.start(), b=b.end()))
+    return sorted(spans, key=lambda s: s['a'])
 
-    def free(a, b):
-        return all(b <= x or a >= y for x, y in taken)
 
-    def add(a, b, target):
-        if target == self_id or not free(a, b): return False
-        taken.append((a, b)); spans.append((a, b, target)); return True
+def strip_head(raw):
+    """A passage without its italic heading, and the heading."""
+    m = re.match(r'\\medskip\s*\\noindent\s*\\textit\{', raw)
+    if not m:
+        return raw, None
+    italic, i = group(raw, m.end() - 1)
+    return raw[i:], italic.strip().rstrip('.')
 
-    for m in CITE.finditer(md):
-        n, loc = int(m.group(1)), m.group(2)
-        if not free(*m.span()): continue
-        inner_a, inner_b = m.start() + 1, m.end() - 1
-        if loc is None or re.fullmatch(r'\d{1,2}(?:,\s*\d{1,2})*', loc):
-            for k in re.finditer(r'\d{1,2}', md[inner_a:inner_b]):
-                if f'w{int(k.group())}' in NODES: add(inner_a + k.start(), inner_a + k.end(), f'w{int(k.group())}')
-            taken.append(m.span())
+
+for f in SECTION_FILES:
+    file, text = os.path.basename(f), read(f + '.tex')
+    spans = scan(file, text)
+    outer = [s for s in spans if s['what'] != 'equation']
+    for x, y in zip(outer, outer[1:]):
+        if y['a'] < x['b']:
+            fail(f'{file}: {x["what"]} {x.get("label") or x.get("id")} overlaps {y["what"]} {y.get("label") or y.get("id")}')
+    if outer[0]['what'] != 'section':
+        fail(f'{file} does not begin with \\section')
+    sec = len(SECTIONS) + 1
+    LABELS[outer[0]['label']] = dict(kind='section', number=str(sec), node=None)
+    S = dict(file=file, number=sec, title=outer[0]['title'], text=text, start=outer[0]['b'], spans=outer[1:])
+    SECTIONS.append(S)
+    thm = sub = 0
+    previous = None                       # the statement just before, while nothing else intervenes
+    for s in S['spans']:
+        s['where'] = f'{sec}.{sub}' if sub else str(sec)
+        if s['what'] == 'subsection':
+            sub += 1
+            s['where'] = s['number'] = f'{sec}.{sub}'
+            LABELS[s['label']] = dict(kind='section', number=s['number'], node=None)
+        elif s['what'] == 'env':
+            env = ENVS[s['env']]
+            number = None
+            if env['numbered']:
+                thm += 1
+                number = f'{sec}.{thm}'
+            nid = s['label'].replace(':', '-') if s['label'] else kebab(env['name'])
+            if nid in NODES:
+                fail(f'two cards named {nid}')
+            title = f'{env["name"]} {number}' if number else env['name']
+            if s['opt']:
+                title += f' — {s["opt"]}'
+            NODES[nid] = dict(id=nid, kind='lemma' if s['env'] == 'locallemma' else s['env'], number=number, title=title,
+                              heading=title, where=s['where'], proved=[], statement_tex=(file, s['body']), proof_tex=[])
+            if s['label']:
+                LABELS[s['label']] = dict(kind='env', number=number, node=nid)
+            s['node'] = nid
+        elif s['what'] == 'proof':
+            m = re.search(r'\\ref\{([^}]+)\}', s['opt'] or '')
+            s['node'] = m.group(1).replace(':', '-') if m else (previous or {}).get('node')
+            if s['node'] is None:
+                fail(f'{file}: a proof that follows no statement')
+            s['again'] = previous is None or previous.get('node') != s['node']
+        elif s['what'] == 'passage':
+            s['raw'], italic = strip_head(text[s['a']:s['b']])
+            p = SPEC[s['id']]
+            if italic and not p['title']:
+                p['title'], p['italic'] = italic, True
+            if s['part'] == 'statement':
+                statement, proof = s['raw'], ''
+                if p['proof_from']:
+                    k = find(s['raw'], p['proof_from'], s['id']).start()
+                    statement, proof = s['raw'][:k], s['raw'][k:]
+                em = re.match(r'\s*\\emph\{', statement)
+                if em:
+                    inner, i = group(statement, em.end() - 1)
+                    if not statement[i:].strip():
+                        statement = inner
+                NODES[p['id']] = dict(id=p['id'], kind=p['kind'], number=None, title=p['title'], where=s['where'], proved=[],
+                                      statement_tex=(file, statement), proof_tex=[(None, file, proof)] if proof.strip() else [],
+                                      passage=True)
+            s['node'] = p['id']
+        previous = s if s['what'] == 'env' else None
+    eqn = 0
+    for s in spans:                       # displays: their numbers, and the card each stands in
+        if s['what'] != 'equation':
             continue
-        key = f'{n}, ' + re.sub(r'\s+', ' ', loc.strip())
-        target = X.CITATIONS.get(key)
-        if target is None:
-            target = f'w{n}'
-            if source == 'draft': UNLINKED.append(key)
-        if target in NODES and target != self_id: add(inner_a, inner_b, target)
-        taken.append(m.span())
-    if source != 'draft':
-        for m in LEDGER_ID.finditer(md):
-            add(*m.span(), CARRIERS[m.group(1)][0])
-        for m in FINDING_ID.finditer(md):
-            if m.group(1) in NODES: add(*m.span(), m.group(1))
-    for m in NUM_WORD.finditer(md):
-        word = m.group(1)
-        kind = next(k for w, k in WORD_KIND if word.startswith(w))
-        if md[max(0, m.start() - 6):m.start()] == 'their ' or re.match(r'\s+of\s+(?:v\d|\[|[A-Z])', md[m.end():m.end() + 8]): continue
-        nums = [(m.start(2), m.end(2))] + [(m.start(3) + k.start(), m.start(3) + k.end()) for k in re.finditer(r'\d+\.\d+', m.group(3))]
-        for idx, (a, b) in enumerate(nums):
-            nid = ENV_BY_NUMBER.get(md[a:b])
-            if nid and KIND_OF[nid.split('-')[0]] == kind:
-                add(m.start() if idx == 0 else a, b, nid)
-    for m in EQ.finditer(md):
-        nid = X.EQUATIONS.get(m.group(1))
-        if nid: add(*m.span(), nid)
-    for m in SECREF.finditer(md):
-        key = m.group(1) + (f'.{m.group(2)}' if m.group(2) else '')
-        if key in SUBSECTIONS: add(*m.span(), 'sec:' + key)
-    for pat, nid in X.PHRASES:   # the first free mention only
-        m = next((x for x in re.finditer(pat, md) if free(*x.span())), None)
-        if m: add(*m.span(), nid)
-    out = md
-    for a, b, target in sorted(spans, reverse=True):
-        out = out[:a] + f'[[{target}|{out[a:b]}]]' + out[b:]
-    assert unlink(out) == unlink(md), 'a link changed the text'
-    return out
+        eqn += 1
+        number = f'{sec}.{eqn}'
+        host = next((o for o in outer if o['a'] < s['a'] and s['b'] <= o['b']), None)
+        if not s['label']:
+            fail(f'{file}: display ({number}) has no label')
+        if host is None or host['what'] not in ('env', 'proof', 'passage'):
+            fail(f'{file}: display ({number}) stands in running text that no card holds: add a passage')
+        LABELS[s['label']] = dict(kind='equation', number=number, node=host['node'], body=s['body'],
+                                  in_statement_of=host['node'] if host['what'] == 'env' else None)
+
+for p in PASSAGES:
+    if p['id'] not in NODES:
+        fail(f'passage {p["id"]}: {p["file"]} is not among the inputs of main.tex')
+    NODES[p['id']]['title'] = p['title']
+    NODES[p['id']]['heading'] = f'{p["kind"].capitalize()} — {p["title"]}'
+
+for S in SECTIONS:                        # proofs standing apart from their statements, and passages proved elsewhere
+    for s in S['spans']:
+        if s['what'] == 'proof':
+            if s['node'] not in NODES:
+                fail(f'{S["file"]}: a proof of an unknown statement {s["node"]}')
+            NODES[s['node']]['proof_tex'].append((s['opt'], S['file'], s['body']))
+            if s['again']:
+                NODES[s['node']]['proved'].append(s['where'])
+        elif s['what'] == 'passage' and s['part'] == 'proof':
+            NODES[s['node']]['proof_tex'].append((None, S['file'], s['raw']))
+            NODES[s['node']]['proved'].append(s['where'])
+
+# a display inside a statement that another statement uses as a condition gets a card of its own
+for label, L in list(LABELS.items()):
+    if L['kind'] != 'equation' or not L['in_statement_of']:
+        continue
+    host = L['in_statement_of']
+    pattern = re.compile(r'\\eqref\{%s\}' % re.escape(label))
+    if any(pattern.search(n['statement_tex'][1]) for n in NODES.values() if n['id'] != host and n['statement_tex']):
+        nid = 'eq-' + label.split(':', 1)[1]
+        title = f'Display ({L["number"]}) in {NODES[host]["title"]}'
+        NODES[nid] = dict(id=nid, kind='definition', number=None, title=title, heading=f'Definition — {title}',
+                          where=NODES[host]['where'], proved=[], statement_tex=None, proof_tex=[], display=label, host=host)
+        L['node'] = nid
+
+# ---------------------------------------------------------------- pass 2: TeX to Markdown, with links
+ACCENT = {"'": '\u0301', '"': '\u0308', '`': '\u0300', '^': '\u0302', '~': '\u0303'}
+LINKS = {}                                # (card, part) -> {target: how}
+CITES = {}                                # card -> [(work id, locator)]
+USED = set()
+STASH = []
 
 
+def protect(md):
+    """Finished Markdown that the text conversion must leave alone."""
+    STASH.append(md)
+    return f'\ue000{len(STASH) - 1}\ue001'
+
+
+def unprotect(s):
+    while '\ue000' in s:
+        s = re.sub('\ue000(\\d+)\ue001', lambda m: STASH[int(m.group(1))], s)
+    return s
+
+
+def math(m):
+    return re.sub(r'\\(' + '|'.join(OPERATORS) + r')(?![A-Za-z])', lambda x: r'\operatorname{%s}' % OPERATORS[x.group(1)], m)
+
+
+def text_part(s):
+    s = re.sub(r'\\([\'"`^~])\{?([A-Za-z])\}?', lambda m: m.group(2) + ACCENT[m.group(1)], s)
+    s = re.sub(r'\\(medskip|smallskip|bigskip|noindent|par)(?![A-Za-z])', '', s)
+    s = s.replace('---', '—').replace('--', '–').replace('``', '“').replace("''", '”').replace("'", '’').replace('~', '\u00a0')
+    return re.sub(r'\\([%&#_$])', r'\1', s)
+
+
+def link(target, label, here, part, how='link'):
+    if target is None or target == here:
+        return label
+    if here is not None:
+        LINKS.setdefault((here, part), {}).setdefault(target, how)
+    return protect(f'[[{target}|{label}]]')
+
+
+def apply_rules(tex, file, here, part):
+    for i, (f, ctx, target) in enumerate(SECTION_LINKS):
+        m = re.search(words(ctx), tex) if f == file else None
+        if m:
+            if ('section', i) in USED:
+                fail(f'{file}: words of a section link found twice: {ctx!r}')
+            USED.add(('section', i))
+            inner = m.group(0)
+            r = re.search(r'Section~\\ref\{([^}]+)\}', inner)
+            shown = link(target, f'Section\u00a0{LABELS[r.group(1)]["number"]}', here, part)
+            tex = tex[:m.start()] + inner[:r.start()] + shown + inner[r.end():] + tex[m.end():]
+    for i, (f, ctx, phrase, target) in enumerate(PHRASE_LINKS):
+        m = re.search(words(ctx), tex) if f == file else None
+        if m:
+            if ('phrase', i) in USED:
+                fail(f'{file}: words of a phrase link found twice: {ctx!r}')
+            USED.add(('phrase', i))
+            tex = tex[:m.start()] + m.group(0).replace(phrase, link(target, phrase, here, part), 1) + tex[m.end():]
+    return tex
+
+
+def cite(m, here):
+    opt, key = m.group(1), m.group(2)
+    if key not in WORK:
+        fail(f'citation of an unknown work {key}')
+    w = WORK[key]
+    at = unprotect(text_part(re.sub(r"\$'\$", '′', opt[1:-1]))) if opt else ''
+    if here is not None and (w['id'], at) not in CITES.setdefault(here, []):
+        CITES[here].append((w['id'], at))
+    # a '[' right before a wikilink would be read as part of it: a word joiner keeps them apart
+    return protect('[\u2060' + f'[[{w["id"]}|{w["number"]}]]' + (f', {at}' if at else '') + ']')
+
+
+def ref(m, here, part):
+    word, kind, label = m.group(1), m.group(2), m.group(3)
+    if label not in LABELS:
+        fail(f'reference to an unknown label {label}')
+    L = LABELS[label]
+    if L['kind'] == 'section':
+        fail(f'a section reference that SECTION_LINKS does not cover: {m.group(0)!r}')
+    shown = f'({L["number"]})' if kind == 'eqref' else L['number']
+    if word:
+        shown = f'{word}\u00a0{shown}'
+    return link(L['node'], shown, here, part, 'display' if NODES.get(L['node'], {}).get('display') else 'link')
+
+
+def inline_commands(tex, here, part):
+    """\\cite, \\ref, \\eqref, emphasis, \\href and the bibliography's macros, outside math."""
+    tex = re.sub(r'\\cite(\[(?:[^\[\]$]|\$[^$]*\$)*\])?\{([^}]+)\}', lambda m: cite(m, here), tex)
+    tex = re.sub(r'(?:(Theorem|Lemma|Proposition|Corollary|Remark|Section)~)?\\(ref|eqref)\{([^}]+)\}', lambda m: ref(m, here, part), tex)
+    tex = re.sub(r'\\doi\{([^}]+)\}', lambda m: protect(f'[doi:{m.group(1)}](https://doi.org/{m.group(1)})'), tex)
+    tex = re.sub(r'\\arxiv\{([^}]+)\}', lambda m: protect(f'[arXiv:{m.group(1)}](https://arxiv.org/abs/{m.group(1)})'), tex)
+    out, i = [], 0
+    for m in re.finditer(r'\\(emph|textit|textbf|href|nolinkurl)\{', tex):
+        if m.start() < i:
+            continue
+        out.append(tex[i:m.start()])
+        arg, j = group(tex, m.end() - 1)
+        if m.group(1) == 'href':
+            shown, j = group(tex, j)
+            out.append(protect('[') + inline_commands(shown, here, part) + protect(f']({arg})'))
+        elif m.group(1) == 'nolinkurl':
+            out.append(arg)
+        else:
+            mark = protect('**' if m.group(1) == 'textbf' else '*')
+            out.append(mark + inline_commands(arg, here, part) + mark)
+        i = j
+    out.append(tex[i:])
+    return ''.join(out)
+
+
+def md(tex, here=None, part=None, file=None):
+    """Markdown with $-math for one stretch of the paper's TeX; links from `here` are recorded as its edges."""
+    if file:
+        tex = apply_rules(tex, file, here, part)
+    tex = inline_commands(tex, here, part)
+    out, i = [], 0
+    for m in re.finditer(r'\\begin\{equation\}|\\\[|\$', tex):
+        if m.start() < i:
+            continue
+        out.append(text_part(tex[i:m.start()]))
+        if m.group(0) == '$':
+            j = tex.index('$', m.end())
+            out.append('$' + re.sub(r'\s+', ' ', math(tex[m.end():j])).strip() + '$')
+            i = j + 1
+            continue
+        close = r'\]' if m.group(0) == r'\[' else r'\end{equation}'
+        j = tex.index(close, m.end())
+        body, tag = tex[m.end():j], ''
+        lm = re.search(r'\\label\{([^}]+)\}', body)
+        if lm:
+            tag = r' \tag{%s}' % LABELS[lm.group(1)]['number']
+            body = body[:lm.start()] + body[lm.end():]
+        lines = [ln.strip() for ln in math(body).strip().split('\n') if ln.strip()]
+        out.append('\n\n$$\n' + '\n'.join(lines) + tag + '\n$$\n\n')
+        i = j + len(close)
+    out.append(text_part(tex[i:]))
+    paras = []
+    for para in re.split(r'\n\s*\n', ''.join(out)):
+        # ASCII white space only: the no-break spaces written for "~" stay
+        para = para.strip() if para.lstrip().startswith('$$') else re.sub(r'[ \t\r\n\f\v]+', ' ', para).strip(' \t\r\n\f\v')
+        if para:
+            paras.append(para)
+    s = unicodedata.normalize('NFC', unprotect('\n\n'.join(paras)))
+    prose = re.sub(r'\$\$.*?\$\$|\$[^$]*\$', '', s, flags=re.S)
+    stray = re.findall(r'\\[A-Za-z]+|[{}]', prose)
+    if stray:
+        fail(f'TeX left in the text: {sorted(set(stray))} in {s[:160]!r}')
+    return s
+
+
+for node in NODES.values():
+    if node.get('display'):
+        L = LABELS[node['display']]
+        node['statement'] = md(r'\begin{equation}\label{%s}%s\end{equation}' % (node['display'], L['body']), node['id'], 'statement')
+        node['proof'] = ''
+        continue
+    file, tex = node['statement_tex']
+    node['statement'] = md(tex, node['id'], 'statement', file)
+    parts = []
+    for opt, file, tex in node['proof_tex']:
+        body = md(tex, node['id'], 'proof', file)
+        parts.append(f'*{md(opt, node["id"], "proof")}.* {body}' if opt else body)
+    node['proof'] = '\n\n'.join(parts)
+
+
+# ---------------------------------------------------------------- the narrative
+def narrative(S):
+    blocks, text, pos = [], S['text'], S['start']
+    for s in S['spans'] + [dict(what='end', a=len(text), b=len(text))]:
+        for para in re.split(r'\n\s*\n', text[pos:s['a']]):
+            if para.strip():
+                blocks.append(dict(type='text', text=md(para, None, None, S['file'])))
+        if s['what'] == 'subsection':
+            blocks.append(dict(type='heading', text=f'{s["number"]} {md(s["title"])}'))
+        elif s['what'] == 'env' or (s['what'] == 'passage' and s['part'] == 'statement'):
+            blocks.append(dict(type='card', id=s['node']))
+        elif s['what'] == 'passage' or (s['what'] == 'proof' and s['again']):
+            blocks.append(dict(type='card', id=s['node'], again=True))
+        pos = s['b']
+    return blocks
+
+
+for S in SECTIONS:
+    S['blocks'] = narrative(S)
+unused = [r[1] for i, r in enumerate(SECTION_LINKS) if ('section', i) not in USED]
+unused += [r[1] for i, r in enumerate(PHRASE_LINKS) if ('phrase', i) not in USED]
+if unused:
+    fail(f'link rules whose words were not found: {unused}')
+
+# ---------------------------------------------------------------- edges
+for nid, node in NODES.items():
+    deps = {}
+    for part in ('statement', 'proof'):
+        for target, how in LINKS.get((nid, part), {}).items():
+            kind = 'uses' if part == 'proof' else 'references' if how == 'display' or NODES[target]['kind'] == 'definition' else 'depends'
+            deps.setdefault(target, kind)
+    node['edges'] = [dict(to=t, kind=k) for t, k in deps.items()]
+    node['cites'] = [dict(work=w, at=at.replace('\u00a0', ' ')) for w, at in CITES.get(nid, [])]
+    where = f'Section {node["where"]}'
+    proved = ' and '.join(f'Section {p}' for p in node['proved'])
+    if node.get('display'):
+        node['note'] = f'Displayed in the statement of [[{node["host"]}|{NODES[node["host"]]["title"]}]], {where}.'
+    elif node.get('passage'):
+        if SPEC[nid].get('italic') and proved:
+            node['note'] = f'Stated in the running text of {where}; proved in {proved} under the italic heading that titles this card. Not numbered in the paper.'
+        elif SPEC[nid].get('italic'):
+            node['note'] = f'Set off under an italic heading in {where}. Not numbered in the paper.'
+        else:
+            node['note'] = f'Running text of {where}. Not numbered in the paper.'
+    else:
+        node['note'] = f'Stated in {where}; proved in {proved}.' if proved else ''
+
+
+def cycles():
+    found, state = [], {}
+
+    def visit(n, path):
+        state[n] = 1
+        for e in NODES[n]['edges']:
+            if state.get(e['to']) == 1:
+                found.append(path[path.index(e['to']):] + [e['to']])
+            elif e['to'] not in state:
+                visit(e['to'], path + [e['to']])
+        state[n] = 2
+    for n in NODES:
+        if n not in state:
+            visit(n, [n])
+    return found
+
+
+# ---------------------------------------------------------------- write
+def plain(tex):
+    """Text for a title: the site shows titles without rendering their mathematics."""
+    sub = lambda x: x.group(1).replace(r'\infty', '∞').replace('^', '').replace('{', '').replace('}', '')
+    return re.sub(r'\s+', ' ', re.sub(r'\$([^$]*)\$', sub, tex)).strip()
+
+
+for w in WORKS:
+    authors = w['tex'].split(r'\emph{', 1)[0].strip().rstrip(',')
+    surnames = [re.sub(r'^(?:[A-Z]\.~?)+\s*', '', a.strip()) for a in re.split(r',\s*(?:and\s+)?|\s+and\s+', authors) if a.strip()]
+    w['authors'] = unicodedata.normalize('NFC', text_part('–'.join(surnames))).replace('\u00a0', ' ')
+    w['title'] = plain(md(group(w['tex'], w['tex'].index(r'\emph{') + len(r'\emph'))[0]))
+    w['citation'] = md(w['tex'])
+
+# The paper's list of references, as its last section. It is a card because the compiler publishes a work only when a card
+# cites it, and the introduction cites several works that no statement does.
+NODES['references'] = dict(id='references', kind='citation', number=None, title='References', heading='Citation — References',
+                           where=None, statement='\n\n'.join(f'[⁠[[{w["id"]}|{w["number"]}]]] {w["citation"]}' for w in WORKS),
+                           proof='', note='', edges=[], cites=[dict(work=w['id'], at='') for w in WORKS])
+SECTIONS.append(dict(file='references', number=None, title='References', blocks=[dict(type='card', id='references')]))
+
+newest = max(os.path.getmtime(os.path.join(PAPER, f)) for f in SOURCES)
+data = dict(
+    title=plain(TITLE_TEX),
+    abstract=md(ABSTRACT_TEX),
+    date=date.fromtimestamp(newest).isoformat(),
+    tags=TAGS,
+    sources=['paper/' + f for f in SOURCES],
+    sections=[dict(file=S['file'], number=S['number'], title=md(S['title']) if S['number'] else S['title'], blocks=S['blocks'])
+              for S in SECTIONS],
+    nodes=[dict(id=n['id'], kind=n['kind'], number=n['number'], title=n['title'], heading=n['heading'], where=n['where'],
+                statement=n['statement'], proof=n['proof'], note=n['note'], edges=n['edges'], cites=n['cites']) for n in NODES.values()],
+    works=[dict(id=w['id'], key=w['key'], number=w['number'], authors=w['authors'], title=w['title'], citation=w['citation']) for w in WORKS],
+)
+with open(OUT, 'w', encoding='utf-8') as f:
+    json.dump(data, f, ensure_ascii=False, indent=1)
+    f.write('\n')
+
+count = {}
 for n in NODES.values():
-    n['statement'] = link(n['statement'], n['id'], n['source'])
-    for p in n['parts']:
-        if 'body' in p: p['body'] = link(p['body'], n['id'], p['source'])
-        if p.get('note'): p['note'] = link(p['note'], n['id'], p['source'])
-for s in SECTIONS:
-    for b in s['blocks']:
-        if b['t'] in ('text', 'quote'): b['md'] = link(b['md'], None, b['source'])
-
-# nodes read from a display of the draft are named under the paragraph that holds it
-for s in SECTIONS:
-    if s['part'] != 'draft': continue
-    out = []
-    for b in s['blocks']:
-        out.append(b)
-        if b['t'] == 'text':
-            ids = []
-            for tag in re.findall(r'\\tag\{(\d\.\d+)\}', b['md']):
-                nid = X.EQUATIONS.get(tag)
-                if nid and nid not in ids and HOME.get(nid) in ('read', 'quoted'): ids.append(nid)
-            if ids: out.append(dict(t='readas', ids=ids))
-    s['blocks'] = out
-
-# ================================================================ checks and output
-ids = set(NODES)
-edges = [(n['id'], t, k) for n in NODES.values() for k in ('about', 'uses') for t in n[k]]
-edges += [(n['id'], n['work'], 'work') for n in NODES.values() if n.get('work')]
-edges += [(n['id'], r['id'], 'read_at') for n in NODES.values() for r in n['read_at']]
-bad = [e for e in edges if e[1] not in ids]
-assert not bad, bad
-deps = {i: set() for i in ids}
-for a, b, _ in edges: deps[a].add(b)
-state = {}
-
-
-def visit(x, trail):
-    if state.get(x) == 2: return
-    assert state.get(x) != 1, 'circle: ' + ' -> '.join(trail + [x])
-    state[x] = 1
-    for d in sorted(deps[x]): visit(d, trail + [x])
-    state[x] = 2
-
-
-for x in sorted(ids): visit(x, [])
-assert set(HOME) == ids, ('not placed', sorted(ids - set(HOME)))
-targets = set()
-for n in NODES.values():
-    for text in [n['statement']] + [p.get('body', '') for p in n['parts']] + [p.get('note', '') for p in n['parts']]:
-        targets |= {m.group(1) for m in WIKILINK.finditer(text)}
-for s in SECTIONS:
-    for b in s['blocks']:
-        if b['t'] in ('text', 'quote'): targets |= {m.group(1) for m in WIKILINK.finditer(b['md'])}
-bad = [t for t in targets if not (t in ids or (t.startswith('sec:') and (t[4:] in SUBSECTIONS or t[4:] in {x['id'] for x in SECTIONS})))]
-assert not bad, bad
-for n in NODES.values(): n['section'] = HOME[n['id']]
-
-paper = dict(title=TITLE, source='paper/draft.pdf (draft, 14 pages)', extracted='2026-12-11', audited='2026-12-11',
-             subsections=SUBSECTIONS, sections=SECTIONS, nodes=list(NODES.values()))
-with open(os.path.join(HERE, 'data.json'), 'w', encoding='utf-8') as f:
-    json.dump(paper, f, ensure_ascii=False, indent=1)
-
-import mapping  # noqa: E402
-mapping.write(paper, LEDGER, A, os.path.join(ROOT, 'audit', 'MAPPING.md'))
-
-kinds, statuses = {}, {}
-for n in NODES.values():
-    kinds[n['kind']] = kinds.get(n['kind'], 0) + 1
-    statuses[n['audit']['status'] or '—'] = statuses.get(n['audit']['status'] or '—', 0) + 1
-print(f'{len(NODES)} nodes {kinds}; {len(edges)} edges; {len(SECTIONS)} sections; statuses {statuses}')
-if UNLINKED: print('citations of the draft that name no quoted statement (linked to the work):', sorted(set(UNLINKED)))
-print(f'{len(A.CORRECTIONS)} corrections of the extraction applied')
+    count[n['kind']] = count.get(n['kind'], 0) + 1
+print(f'{data["title"]}: {len(SECTIONS) - 1} sections and the references, {len(NODES)} cards ({", ".join(f"{v} {k}" for k, v in sorted(count.items()))}), '
+      f'{sum(len(n["edges"]) for n in NODES.values())} edges, {sum(len(n["cites"]) for n in NODES.values())} citations '
+      f'of {len(WORKS)} works -> {OUT}')
+for c in cycles():
+    print('  cycle: ' + ' → '.join(c))
