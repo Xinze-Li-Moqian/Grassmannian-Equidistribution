@@ -85,3 +85,4 @@ end
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_fcb2a0432fd8 | scope: statement | verdict: pass | campaign/reviews/dynamics-ks-jet-statement-v1.md
