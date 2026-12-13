@@ -1,6 +1,6 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-13T22:39:39+00:00",
+ "updated": "2026-12-13T22:40:56+00:00",
  "claims": [
   {
    "node": "GE-D2-cover",
@@ -91,6 +91,17 @@
    "note": "Expand and assemble the two now-frozen Section 2 index lemmas from their proved children."
   },
   {
+   "node": "GE-S2-cont",
+   "claimant": "measures-proof-cont-weak",
+   "role": "worker_routine",
+   "package": "measures",
+   "dispatch": "ctx_fa3892222b58",
+   "session": "",
+   "since": "2026-12-13T22:40:51+00:00",
+   "by": "structworker_572a258a-0c04-41a9-92e1-64a8d07256e0",
+   "note": "claimed at launch"
+  },
+  {
    "node": "GE-S2-disint",
    "claimant": "lead-measures",
    "role": "lead",
@@ -124,6 +135,17 @@
    "note": "claimed at launch"
   },
   {
+   "node": "GE-S2-weak",
+   "claimant": "measures-proof-cont-weak",
+   "role": "worker_routine",
+   "package": "measures",
+   "dispatch": "ctx_fa3892222b58",
+   "session": "",
+   "since": "2026-12-13T22:40:51+00:00",
+   "by": "structworker_572a258a-0c04-41a9-92e1-64a8d07256e0",
+   "note": "claimed at launch"
+  },
+  {
    "node": "GE-S5-prime",
    "claimant": "math_orchestrator",
    "role": "math_orchestrator",
@@ -136,17 +158,6 @@
   },
   {
    "node": "GE-S6-C",
-   "claimant": "Conclusion lead",
-   "role": "lead",
-   "package": "conclusion",
-   "dispatch": "ctx_58bf1285d338",
-   "session": "",
-   "since": "2026-12-13T22:39:39+00:00",
-   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Frozen-statement proof expansions and eligible provider work"
-  },
-  {
-   "node": "GE-S6-Hopf",
    "claimant": "Conclusion lead",
    "role": "lead",
    "package": "conclusion",
