@@ -31,7 +31,9 @@ See [GE-D4-push](GE-D4-push.md), [GE-D4-intersection](GE-D4-intersection.md), [G
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:347–357).
+Outline. Fix the disintegration of Proposition 4.3 throughout. In each chart restrict this same kernel to the fibres on its full-area set and take its frame coordinates. This allows atoms. For the ordered starting pair law use ν⊗ν with no division by two. Apply the lower bound s²i≤P_s from the short-segment argument, then Fatou and differentiation with these conditionals. The stronger equality in GE-S4-short is unnecessary here (paper/sections/04-currents.tex:249–259,274–286,316–357).
+
+Reference argument (paper/sections/04-currents.tex:347–357).
 
 ~~~tex
 With $\widehat\nu_x(k)=\int e^{-ik\theta}\,d\nu_x(\theta)$ in a
