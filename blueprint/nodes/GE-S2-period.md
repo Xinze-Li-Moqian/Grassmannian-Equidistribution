@@ -1,7 +1,7 @@
 ---
 id: GE-S2-period
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:lifted-kupka-smale (overleaf/sections/02-preliminaries.tex:338) · overleaf/sections/02-preliminaries.tex:338-346 · paper/sections/03-conjugate-points.tex:245-251"
 package: dynamics
 statement_inputs: [GE-D2-cover, GE-D1-orbit, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.primePeriodsUpstairs
 lean_module: GrassmannianYangyang.Frozen.Paper.PrimePeriodsUpstairs
+lean_fingerprint: n1:000000001ab20046
 ---
 
 # GE-S2-period: Prime periods upstairs
