@@ -30,23 +30,21 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
-
-Existing definition and its local context, proposed for reuse.
-
-```lean
-open Bundle Set TauCeti Module
-open scoped ContDiff Manifold TauCeti.MetricCInfty
-namespace GrassmannianEquidistribution
-universe u v
-variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-  {M : Type v} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
-local notation "I" => 𝓘(ℝ, B)
-variable (B M) in
-abbrev SmoothMetric : Type (max u v) := ContMDiffRiemannianMetric I ∞ B (fun x : M ↦ TangentSpace I x)
-```
+Draft `GrassmannianYangyang.SmoothMetric` in `GrassmannianYangyang.Frozen.Geometry.SmoothMetric`. Reused by a transparent abbreviation. Smooth metrics with the scoped all-orders chart topology.
 
 - Import `GrassmannianEquidistribution.SmoothMetric` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean:30` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Filter TopologicalSpace Module
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open GrassmannianYangyang
+universe u v
+example (B : Type u) [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    (M : Type v) [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] : TopologicalSpace (SmoothMetric B M) := inferInstance
+end
+```
 
 ## Open issues
 

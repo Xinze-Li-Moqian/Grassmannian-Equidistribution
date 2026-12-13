@@ -32,26 +32,24 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
-
-Existing definition and its local context, proposed for reuse.
-
-```lean
-open Bundle Set TauCeti Module
-open scoped ContDiff Manifold TauCeti.MetricCInfty
-namespace GrassmannianEquidistribution
-variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-  {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
-local notation "I" => 𝓘(ℝ, B)
-namespace SmoothMetric
-variable (g : SmoothMetric B M)
-def reverse : C(g.Sphere, g.Sphere) :=
-  letI : RiemannianBundle (fun x : M ↦ TangentSpace I x) := ⟨g.toRiemannianMetric⟩
-  UnitTangent.reversal I M
-```
+Draft `GrassmannianYangyang.reversal` in `GrassmannianYangyang.Frozen.Geometry.Reversal`. Reused by a transparent abbreviation. Negation in the tangent fibre.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.reverse` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean:45` at `836d63c`.
 - Import `GrassmannianEquidistribution.UnitTangent.reversal` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Reversal.lean:31` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Filter TopologicalSpace Module
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open GrassmannianYangyang
+universe u v
+example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M]
+    (g : SmoothMetric B M) : C(UnitSphere g, UnitSphere g) :=
+  reversal g
+end
+```
 
 ## Open issues
 

@@ -32,23 +32,24 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Upstream trajectory type specialized to the metric flow.
+Draft `GrassmannianYangyang.MarkedOrbit` in `GrassmannianYangyang.Frozen.Geometry.MarkedOrbit`. Reused by a transparent abbreviation. A nonstationary return with its entire positive period.
 
 Import Flow.PeriodicTrajectory from TauCeti/Dynamics/Flow/ClosedOrbit.lean:320–327 at c7c4564a2d2b. Its fields are point, period, positivity, return and nonstationarity.
-
-Proposed interface with the common surface context in [the packet](../DRAFT.md).
-
-```lean
-variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-  [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
-  {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-  [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
-abbrev MarkedOrbit (g : SmoothMetric B M) : Type (max u v) :=
-  g.flow.PeriodicTrajectory
-```
-
 - Import `GrassmannianEquidistribution.SmoothMetric.trajectory_isClosedGeodesic` from `formalization/GrassmannianEquidistribution/Paper/Section02/ClosedGeodesics/Proof.lean:38` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Filter TopologicalSpace Module
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open GrassmannianYangyang
+universe u v
+example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+    (g : SmoothMetric B M) (a : MarkedOrbit g) : ℝ := a.period
+end
+```
 
 ## Open issues
 

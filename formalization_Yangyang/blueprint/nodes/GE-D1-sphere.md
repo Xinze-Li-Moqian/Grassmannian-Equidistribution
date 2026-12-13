@@ -32,29 +32,25 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
-
-Existing definition and its local context, proposed for reuse.
-
-```lean
-open Bundle Set TauCeti Module
-open scoped ContDiff Manifold TauCeti.MetricCInfty
-namespace GrassmannianEquidistribution
-universe u v
-variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-  {M : Type v} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
-local notation "I" => 𝓘(ℝ, B)
-namespace SmoothMetric
-variable (g : SmoothMetric B M)
-abbrev Sphere : Type (max u v) :=
-  letI : RiemannianBundle (fun x : M ↦ TangentSpace I x) := ⟨g.toRiemannianMetric⟩
-  UnitTangent I M
-```
+Draft `GrassmannianYangyang.UnitSphere` in `GrassmannianYangyang.Frozen.Geometry.UnitSphere`. Reused by a transparent abbreviation. The actual unit tangent bundle of g.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.Sphere` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean:37` at `836d63c`.
 - Import `GrassmannianEquidistribution.UnitTangent` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent.lean:28` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.sphereMeasurable` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Borel.lean:32` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.sphereBorel` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Borel.lean:36` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Filter TopologicalSpace Module
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open GrassmannianYangyang
+universe u v
+example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M]
+    (g : SmoothMetric B M) : TopologicalSpace (UnitSphere g) := inferInstance
+end
+```
 
 ## Open issues
 

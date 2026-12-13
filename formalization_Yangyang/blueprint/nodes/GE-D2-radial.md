@@ -32,29 +32,24 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
-
-Existing definition and its local context, proposed for reuse.
-
-```lean
-open Bundle Set TauCeti TauCeti.Manifold Filter
-open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
-namespace GrassmannianEquidistribution.SmoothMetric
-variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
-  {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
-local notation "IB" => 𝓘(ℝ, B)
-open ContMDiffRiemannianMetric
-variable (g h : SmoothMetric B M)
-def radial : g.Sphere ≃ₜ h.Sphere where
-  toFun := g.radialMap h
-  invFun := h.radialMap g
-  left_inv := g.radialMap_inverse h
-  right_inv := h.radialMap_inverse g
-  continuous_toFun := g.continuous_radialMap h
-  continuous_invFun := h.continuous_radialMap g
-```
+Draft `GrassmannianYangyang.radial` in `GrassmannianYangyang.Frozen.Geometry.Radial`. Reused by a transparent abbreviation. Positive radial identification from g to the reference metric.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.radial` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Radial.lean:94` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Filter TopologicalSpace Module
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open GrassmannianYangyang
+universe u v
+example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M]
+    (g : SmoothMetric B M) (r : SmoothMetric B M) : UnitSphere g ≃ₜ UnitSphere r :=
+  radial g r
+end
+```
 
 ## Open issues
 

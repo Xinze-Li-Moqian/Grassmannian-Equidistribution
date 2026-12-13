@@ -32,28 +32,25 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
-
-Existing definition and its local context, proposed for reuse.
-
-```lean
-open MeasureTheory TopologicalSpace
-open Bundle Set TauCeti Module
-open scoped ContDiff Manifold TauCeti.MetricCInfty
-namespace GrassmannianEquidistribution
-variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-  {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
-local notation "I" => 𝓘(ℝ, B)
-namespace SmoothMetric
-variable (g : SmoothMetric B M)
-variable [FiniteDimensional ℝ B]
-variable [CompactSpace M]
-variable [MeasurableSpace M] [BorelSpace M]
-variable [Nonempty M]
-def areaProbability : ProbabilityMeasure M := g.area.normalize
-```
+Draft `GrassmannianYangyang.areaProbability` in `GrassmannianYangyang.Frozen.Geometry.AreaProbability`. Reused by a transparent abbreviation. Riemannian area divided by total area.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.areaProbability` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Borel.lean:86` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Filter TopologicalSpace Module
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open GrassmannianYangyang
+universe u v
+example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M]
+    [MeasurableSpace M] [BorelSpace M] [Nonempty M]
+    (g : SmoothMetric B M) : ProbabilityMeasure M :=
+  areaProbability g
+end
+```
 
 ## Open issues
 
