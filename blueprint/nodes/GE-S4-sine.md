@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.sineSeries
+lean_module: GrassmannianYangyang.Frozen.Paper.SineSeries
 ---
 
 # GE-S4-sine: Absolutely summable sine series

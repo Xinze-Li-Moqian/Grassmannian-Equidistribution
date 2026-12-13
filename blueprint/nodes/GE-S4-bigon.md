@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:266-272"
 package: angular
-statement_inputs: [GE-D1-region, GE-D1-flow]
+statement_inputs: [GE-D1-region, GE-D1-flow, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D4-chi]
 proof_inputs: [GE-S4-min]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.uniqueCrossing
+lean_module: GrassmannianYangyang.Frozen.Paper.UniqueCrossing
 ---
 
 # GE-S4-bigon: Uniqueness of a short crossing

@@ -1,0 +1,60 @@
+module
+
+public import GrassmannianYangyang.Frozen.Geometry.AngularLaw
+public import GrassmannianYangyang.Frozen.Geometry.Area
+public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
+public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
+public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
+public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
+
+@[expose] public noncomputable section
+
+open MeasureTheory Filter TopologicalSpace Module Set
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open scoped GrassmannianEquidistribution.SmoothMetric
+
+namespace GrassmannianYangyang
+
+variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
+  [Fact (finrank ℝ B = 2)] {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
+  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
+
+open Real Classical
+open scoped ENNReal
+variable (g : SmoothMetric B M)
+local notation "S" => UnitSphere g
+local notation "p" => baseProjection g
+local notation "Φ" => geodesicFlow g
+local notation "A₀" => (area g : Measure M)
+
+/-- Uniform ball normalization and error for first-order angular replacements. -/
+theorem angularFrameError (χ : surfaceEuler B M < 0) (hg : NoConjugatePoints g)
+    (T : M → S → S) (F : S → S → ℝ) (hf : Measurable (Function.uncurry F)) :
+    let dot (z w : S) : ℝ :=
+      if h : z.val.proj = w.val.proj then
+        g.inner _ z.val.snd (h.symm ▸ w.val.snd) else 0
+    let sine (z w : S) := √(1 - dot z w ^ 2)
+    let d (x y : M) := sInf {t : ℝ | 0 ≤ t ∧ ∃ z : S, p z = x ∧ p (Φ t z) = y}
+    let Transport (T : M → S → S) :=
+      Measurable (Function.uncurry T) ∧ ∃ r : ℝ, r > (0 : ℝ) ∧ ∀ w : S, ∀ x : M, d (p w) x < r →
+        (p w = x → T x w = w) ∧ (p w ≠ x →
+          ∃ (z : S) (v : ℝ → S), p z = p w ∧ p (Φ (d (p w) x) z) = x ∧
+            v 0 = w ∧ v (d (p w) x) = T x w ∧ Continuous v ∧
+            ∀ t : ℝ, p (v t) = p (Φ t z) ∧ dot (v t) (Φ t z) = dot w z)
+
+    let ball (ε : ℝ) (x y : M) := if d x y < ε then 1/(π*ε^2) else 0
+    let kernel (T : M → S → S) (ε : ℝ) (z w : S) :=
+      ball ε (p z) (p w) * sine z (T (p z) w)
+    let total (ν : Measure S) (T : M → S → S) (ε : ℝ) :=
+      ∫ z, ∫ w, kernel T ε z w ∂ν ∂ν
+    Transport T →
+    (∃ C r : ℝ, 0 < r ∧ ∀ z w : S, d (p z) (p w) < r →
+      |F z w - sine z (T (p z) w)| ≤ C*d (p z) (p w)) →
+    (∃ C : ℝ, ∀ᶠ ε in 𝓝[>] (0 : ℝ), ∀ x : M, |(∫ y, ball ε x y ∂A₀) - 1| ≤ C*ε^2) ∧
+    ∀ δ : ℝ, 0 < δ → ∀ᶠ ε in 𝓝[>] (0 : ℝ), ∀ ρ : Measure S, IsFiniteMeasure ρ →
+      ρ.map p = A₀ → |total ρ T ε - (∫ z, ∫ w, ball ε (p z) (p w)*F z w ∂ρ ∂ρ)| < δ := by sorry
+
+end GrassmannianYangyang
