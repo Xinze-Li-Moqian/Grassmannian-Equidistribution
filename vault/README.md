@@ -1,9 +1,7 @@
-# Grassmannian equidistribution of closed geodesics for generic metrics on surfaces
+# A C∞-Closing Lemma and Equidistribution for Geodesic Flows on Surfaces
 
-For a Baire-generic smooth metric on any closed surface, orientable or not, some sequence of closed geodesics equidistributes in the bundle of unoriented tangent lines with respect to Liouville measure: their directions, and not only their footprints on the surface.
+The paper as a network in the format of CloK’s networks: its text in order in the numbered sections, each statement as a card
+under `GEHypergraph/atoms/`, each dependency between statements as a file under `GEHypergraph/edges/`, and the bibliography under
+`bibliography/references/`. 38 statements, 49 edges, 24 works, 8 sections.
 
-A network in the format of CloK’s networks: the argument in prose in the numbered sections, every statement it turns on as a card under
-`GEHypergraph/atoms/`, every dependency as a file under `GEHypergraph/edges/`, and the cited papers under `bibliography/references/`.
-100 statements, 207 edges, 16 works cited, 7 sections. Read from a draft; nothing here is checked against the cited works.
-
-Regenerate: `python3 source/make_vault.py` (the content is `source/data.json`, written by `source/build_data.py`).
+Generated from `paper/main.tex`, `paper/sections/01-introduction.tex`, `paper/sections/02-preliminaries.tex`, `paper/sections/03-conjugate-points.tex`, `paper/sections/04-currents.tex`, `paper/sections/05-selection.tex`, `paper/sections/06-conclusion.tex`, `paper/references.tex`: `python3 source/build_data.py && npm --prefix reader run network`.

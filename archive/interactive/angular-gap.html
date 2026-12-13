@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>空白圆弧与 cot 积分 · Lemma 3.1</title>
+<style>
+:root{--ink:#152f3d;--sub:#506577;--line:#d8e1e1;--g:#00796a;--o:#ce4d20;--b:#3859bb;--p:#f6f8f7;--math:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--p);color:var(--ink);font:16px/1.55 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1130px;margin:auto;padding:26px 24px 40px}
+header,.row,.actions,.key,.group{display:flex;align-items:center;gap:12px}
+header,.row{justify-content:space-between}
+header{margin-bottom:18px}
+small{font:600 13px/1.5 var(--math);letter-spacing:2px;color:var(--g)}
+h1{font-size:clamp(23px,3.2vw,33px);margin:3px 0 5px;line-height:1.3;letter-spacing:-.6px}
+p,h2{margin:0}p{color:var(--sub);font-size:15px}h2{font-size:17px;font-weight:620}
+button{font:inherit;font-size:14px;color:var(--ink);border-radius:8px;background:#fff;border:1px solid #cad7d8;padding:9px 14px;cursor:pointer;white-space:nowrap;transition:background .15s}
+button:hover{background:#f0f6f5;border-color:#819799}button.primary{background:var(--ink);color:white;border-color:var(--ink)}button.primary:hover{background:#295266}
+:focus-visible{outline:3px solid #729ae8;outline-offset:3px}
+.board{background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 30px #23445106;overflow:hidden}
+.actions{background:#fcfdfc;padding:15px 24px;flex-wrap:wrap;border-bottom:1px solid var(--line);gap:8px}
+.actions span{font-size:14px;color:var(--sub);margin-right:5px}
+.panels{display:grid;grid-template-columns:41% 59%}
+section{min-width:0;padding:20px 24px 18px}
+section+section{border-left:1px solid var(--line);display:flex;flex-direction:column}
+.formula,.math,i{font-family:var(--math);font-weight:400}
+.formula{font-size:21px;white-space:nowrap}
+i{font-size:1.25em}
+.key{font-size:13px;color:var(--sub);gap:18px;justify-content:center;flex-wrap:wrap}
+.key span{display:flex;align-items:center;gap:6px}
+.key span:before{content:"";width:19px;border-top:5px solid var(--g);border-radius:1px}
+.key span+span:before{border-top:2px dashed #8798a4}
+svg{width:100%;display:block;touch-action:none;user-select:none;-webkit-user-select:none;overflow:visible}
+#circle{max-width:370px;margin:4px auto 1px;cursor:crosshair}
+#plot{cursor:ew-resize;margin-top:8px}
+#circle .dr{cursor:grab}#circle:active{cursor:grabbing}
+.controls{margin:16px auto 0;display:grid;gap:6px}
+label{font-size:14px;display:grid;grid-template-columns:90px minmax(60px,1fr) 52px;gap:8px;align-items:center;color:var(--o)}
+label+label{color:var(--b)}
+output{text-align:right;font-weight:600}
+input{width:100%;height:28px;margin:0;accent-color:currentColor;color:inherit;cursor:pointer}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;margin-top:auto;padding-top:12px}
+.stats>div{padding-left:18px;border-left:1px solid var(--line)}
+.stats>div:first-child{padding-left:0;border:none}
+.stats p{font-size:13px}
+.stats b{display:block;font:500 26px/1.35 var(--math);font-variant-numeric:tabular-nums;margin-top:3px}
+.stats b.word{font:600 18px/1.95 system-ui}
+.blue{color:var(--b)}.orange{color:var(--o)}.green{color:var(--g)}
+#hint{font-size:14px;line-height:1.6;color:var(--sub);margin-top:6px;min-height:46px}
+#result{padding:19px 25px;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:32px;background:#f0f8f5;border-top:1px solid #daebe5}
+#result.warn{background:#fff4ec;border-color:#f7ddcb}
+#result.warn .green{color:var(--o)}
+#result h2{font-size:16px;margin-bottom:3px}
+#result p{font-size:14px}
+#result .formula{font-size:23px;min-width:195px}
+details{margin:14px 4px 0;font-size:14px;color:var(--sub)}
+summary{cursor:pointer;width:fit-content}
+details p{font-size:14px;margin-top:9px;max-width:850px}
+details .formula{white-space:normal;display:block;margin:7px 0;color:var(--ink)}
+sub{font-size:65%}
+@media(max-width:890px){.panels{grid-template-columns:43% 57%}section{padding:16px}#result{gap:14px;padding:16px}.stats>div{padding-left:9px}.formula{font-size:18px}.stats p{font-size:12px}.actions{padding:12px}.key{gap:8px}.key span{font-size:12px}}
+@media(max-width:740px){main{padding:16px 11px 25px}.panels{display:block}header{position:relative;margin:0 4px 13px;display:block}header p{font-size:14px}header button{position:absolute;top:0;right:0;font-size:12px;padding:4px 9px}h1{margin:9px 0 6px}section+section{border-left:0;border-top:1px solid var(--line)}.actions span{display:none}.actions{gap:5px;justify-content:center;padding:10px 3px}.actions button{font-size:13px;padding:8px 9px}#circle{max-width:310px}.controls{margin-top:10px}#result{grid-template-columns:1fr;gap:6px}.stats b{font-size:22px}.stats b.word{font-size:16px}#hint{min-height:0}.key{gap:16px}h2{font-size:16px}#plot{margin-top:6px}.row{gap:2px}.formula{font-size:17px}}
+@media(max-width:375px){.actions button{font-size:12px;padding:7px 6px}section{padding:12px}.stats p{font-size:11px}}
+</style></head>
+<body><main>
+<header><div><small>LEMMA 3.1　/　方向圆</small>
+<h1>为什么 cot 的奇点不影响积分？</h1>
+<p>固定曲面上的一点 <i>x</i>。拖动橙点 θ 或蓝点 φ，对比此处的函数值和整个积分。</p></div>
+<button id="reset">↺　重置</button></header>
+<div class="board">
+<div class="actions"><span>试一试</span>
+<button id="near" class="primary">让 φ 靠近 θ</button>
+<button id="edge">φ 移到绿弧</button>
+<button id="inside">让 θ 进入绿弧</button></div>
+<div class="panels">
+<section>
+<div class="row"><h2>单位方向圆</h2><span class="formula">S<sub>x</sub>¹</span></div>
+<svg id="circle" viewBox="0 0 380 318" role="img" aria-label="方向圆，橙色是观察方向，蓝色是积分变量。可拖动两个点或使用下方滑块。"></svg>
+<div class="key"><span>每段均匀分配 ½ 概率</span><span>空白圆弧</span></div>
+<div class="controls">
+<label><span>观察方向 <i>θ</i></span><input aria-label="观察方向 θ" type="range" id="theta" min="0" max="180" value="100"><output id="to"></output></label>
+<label><span>积分变量 <i>φ</i></span><input aria-label="积分变量 φ" type="range" id="phi" min="-90" max="270" value="32"><output id="po"></output></label>
+</div>
+</section>
+<section>
+<div class="row"><h2>把圆周展开</h2><span class="formula">cot ( (θ − φ) / 2 )</span></div>
+<svg id="plot" viewBox="0 0 560 280" role="img" aria-label="余切函数随积分变量变化，绿色高亮部分参与积分。拖动图像改变 φ。"></svg>
+<p id="hint"></p>
+<div class="stats">
+<div><p>此处的 cot 值</p><b id="val" class="blue"></b></div>
+<div><p>θ 到绿弧的距离</p><b id="dist" class="orange"></b></div>
+<div><p>绿弧上最大 |cot|</p><b id="bound" class="green"></b></div>
+</div>
+</section>
+</div>
+<div id="result"><div class="formula green">h(x, θ) = <span id="h"></span></div><div aria-live="polite"><h2 id="why"></h2><p id="explain"></p></div></div>
+</div>
+<details><summary>这里的积分是怎么算的？</summary>
+<p>用两条对径绿弧模拟一个具有反向对称性的条件分布。每条绿弧长 120°，弧内的概率密度恒定。φ 沿着圆周走一圈，θ 是固定的观察方向。</p>
+<div class="formula">h(x, θ) = ∫<sub>S¹</sub> cot ( (θ − φ) / 2 ) dμ<sub>x</sub>(φ)</div>
+<p>设 a = π/3。以弧度计算，绿弧是 [−a, a] 和 [π − a, π + a]，密度为 1/(4a)。在空白弧内，两个对径方向的核相加得到 2 cot(θ − φ)，所以</p>
+<div class="formula">h(x, θ) = (1 / 2a) log | sin(θ + a) / sin(θ − a) |.</div>
+<p>θ 只需在上半圆移动，因为这个分布对径对称。下半圆重复相同的结果。移动 φ 只是在查看被积函数的某个值，不会改变整个积分。</p>
+<p>一般情形并不要求 μ<sub>x</sub> 有密度。只要 θ 在一个零质量的开弧内，它到支撑集的角距离就有正下界 δ。因而在支撑集上，|cot((θ − φ)/2)| ≤ cot(δ/2)。结合总概率为 1，积分绝对收敛。</p>
+</details></main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), C=$('circle'), P=$('plot'), T=$('theta'), F=$('phi');
+const rad=Math.PI/180, ink='#152f3d', gray='#688090', green='#00796a', orange='#ce4d20', blue='#3859bb';
+const clamp=(x,l,h)=>Math.max(l,Math.min(h,x)), cot=x=>1/Math.tan(x*rad);
+const ok=x=>Math.abs(x)<=60||(x>=120&&x<=240);
+const num=x=>(Math.abs(x)<.0005?'0.000':x.toFixed(3)).replace('-','−');
+const line=(x,y,u,v,col,w=1,more='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+col+'" stroke-width="'+w+'" '+more+'/>';
+const point=(x,y,r,c,stroke='white',s=2,cn='')=>'<circle class="'+cn+'" cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="'+stroke+'" stroke-width="'+s+'"/>';
+const txt=(x,y,t,col=gray,size=14,more='')=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" fill="'+col+'" font-size="'+size+'" '+more+'>'+t+'</text>';
+const it='font-family="Georgia,serif" font-style="italic"';
+const polar=(a,r)=>[190+r*Math.cos(a*rad),159-r*Math.sin(a*rad)];
+function arc(a,b,r,c,w,dash=''){
+ return '<path d="M '+polar(a,r).join(' ')+' A '+r+' '+r+' 0 0 0 '+polar(b,r).join(' ')+'" fill="none" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+dash+'"/>';
+}
+let dial='';
+for(const a of [-60,120])dial+=arc(a,a+120,119,green,12);
+for(const a of [60,240])dial+=arc(a,a+60,119,'#aab9c2',2.5,'5 5');
+for(let a=0;a<360;a+=5)dial+=line(...polar(a,a%30===0?101:106),...polar(a,110),'#a2b2bb',a%30===0?1.6:1);
+for(const a of [0,60,120,180,240,300]){
+ if(a%180!==0)dial+=point(...polar(a,119),4,green,'white',1.4);
+ const [x,y]=polar(a,147);dial+=txt(x,y+5,(a===300?'−60':a)+'°',gray,14);
+}
+dial+=txt(190,309,'空白弧',gray,13);
+function drawDial(t,p){
+ let s=dial;
+ for(const [a,c] of [[t,orange],[p,blue]])s+=line(190,159,...polar(a,118),c,2.5,a===p&&!ok(p)?'stroke-dasharray="5 4"':'');
+ const close=Math.abs(t-p)<26;
+ const shift=close?(t>=p?11:-11):0;
+ for(const [a,c,name,offset] of [[t,orange,'θ',shift],[p,blue,'φ',-shift]]){
+   const [x,y]=polar(a+offset,81);
+   s+=point(x,y,13,'white','white',0)+txt(x,y+6,name,c,23,it);
+   s+=point(...polar(a,119),a===t&&name==='θ'&&p===t?13:9,c,'white',2.4,'dr');
+ }
+ s+=point(190,159,4.5,ink);
+ C.innerHTML=s;
+}
+const X=a=>40+(a+90)*1.4,Y=k=>132-17*k;
+let grid='<defs><clipPath id="win"><rect x="40" y="23" width="504" height="218"/></clipPath></defs>';
+for(const a of [-60,120]){
+ grid+='<rect x="'+X(a)+'" y="23" width="168" height="218" fill="#e4f4ef"/>';
+ grid+=txt(X(a+60),42,'概率 ½',green,14);
+}
+for(const v of [-6,-3,0,3,6]){
+ grid+=line(40,Y(v),544,Y(v),v===0?'#8096a5':'#ccd9db',1)+txt(20,Y(v)+5,String(v).replace('-','−'),gray,14);
+}
+for(const a of [-60,0,60,120,180,240]){
+ grid+=line(X(a),241,X(a),246,'#90a6af')+txt(X(a),264,String(a).replace('-','−')+'°',gray,14);
+}
+grid+=txt(538,265,'φ',ink,19,it);
+function drawPlot(t,p,k){
+ let s=grid+'<g clip-path="url(#win)">';
+ for(const [a,b,c] of [[-90,-60,'#95a4ae'],[-60,60,green],[60,120,'#95a4ae'],[120,240,green],[240,270,'#95a4ae']]){
+ let d='',prev=false;
+ for(let j=a*4;j<=b*4;j++){
+   const u=j/4,y=cot((t-u)/2);
+   if(Math.abs(y)>7){prev=false;continue}
+   d+=(prev?'L':'M')+X(u).toFixed(2)+' '+Y(y).toFixed(2);prev=true;
+ }
+ s+='<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+(c===green?3.4:2)+'"/>';
+ }
+ s+=line(X(t),23,X(t),242,orange,1.9,'stroke-dasharray="6 5"');
+ if(t!==p){
+   s+=line(X(p),23,X(p),242,blue,1.2,'stroke-dasharray="3 4"');
+   if(Math.abs(k)<5.96)s+=point(X(p),Y(k),6.5,blue);
+   else {const z=k>0?26:238; s+='<path d="M '+X(p)+' '+z+' l -6 '+(k>0?11:-11)+' h12 Z" fill="'+blue+'"/>'}
+ }
+ s+='</g>'+txt(X(t),17,'θ',orange,21,it);
+ P.innerHTML=s;
+}
+function report(id,str,word=false){$(id).textContent=str;$(id).classList.toggle('word',word)}
+function render(){
+ const t=+T.value,p=+F.value,near=t<=90?60:120;
+ const d=Math.max(0,Math.min(t-60,120-t)), k=cot((t-p)/2);
+ $('to').textContent=t+'°';$('po').textContent=String(p).replace('-','−')+'°';
+ drawDial(t,p);drawPlot(t,p,k);
+ report('val',t===p?'无定义':num(k),t===p);
+ report('dist',d+'°');report('bound',d?num(cot(d/2)):'无界',!d);
+ $('hint').textContent=(t===p?'φ 与 θ 重合，cot(0) 没有定义。':ok(p)?'蓝点在绿弧上。绿色曲线对应参与积分的方向。':'蓝点在空白弧内。灰色曲线上的值即使很大，这段弧也没有概率质量。')+(t!==p&&Math.abs(k)>=5.96?' 蓝色三角表示超出图中刻度。':'');
+ $('result').classList.toggle('warn',!d);
+ if(d){
+   const a=Math.PI/3;
+   $('h').textContent=num(Math.log(Math.abs(Math.sin(t*rad+a)/Math.sin(t*rad-a)))/(2*a));
+   $('why').textContent='积分有限。奇点周围有一整段空白弧。';
+   $('explain').textContent='最近的绿色方向 '+near+'°，离 θ 还有 '+d+'°。所以在所有有概率质量的方向上，|cot| 的最大值约为 '+num(cot(d/2))+'。';
+ }else{
+   $('h').textContent='不收敛';
+   $('why').textContent=t===60||t===120?'θ 到了绿弧端点。':'θ 进入了有概率质量的区域。';
+   $('explain').textContent='在这个均匀分布的例子里，绿弧上的方向可以无限接近 θ，余切核的绝对值不可积。这里讨论普通积分。';
+ }
+}
+let frame;
+function stop(){cancelAnimationFrame(frame)}
+function move(t,p){
+ stop();const a=+T.value,b=+F.value,now=performance.now();
+ const duration=matchMedia('(prefers-reduced-motion: reduce)').matches?0:760;
+ function step(at){
+ const u=duration?clamp((at-now)/duration,0,1):1,q=1-(1-u)**2;
+ T.value=Math.round(a+(t-a)*q);F.value=Math.round(b+(p-b)*q);render();
+ if(u<1)frame=requestAnimationFrame(step);
+ }frame=requestAnimationFrame(step);
+}
+$('reset').onclick=()=>{stop();T.value=100;F.value=32;render()};
+$('near').onclick=()=>{const t=+T.value;move(t,t+(+F.value<t?-1:1))};
+$('edge').onclick=()=>{const t=+T.value;move(t,t<=60||t>=120?t:t<=90?60:120)};
+$('inside').onclick=()=>move(40,39);
+for(const el of [T,F])el.oninput=()=>{stop();render()};
+function track(svg,isDial){
+ let target=null;
+ function apply(e){
+ const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());
+ if(!isDial){F.value=Math.round(clamp((p.x-40)/1.4-90,-90,270));render();return}
+ if(Math.hypot(p.x-190,p.y-159)<19)return;
+ let a=Math.atan2(159-p.y,p.x-190)/rad;
+ if(a< -90)a+=360;
+ if(!target){
+ const distance=b=>Math.abs((a-b+540)%360-180);
+ target=distance(+T.value)<distance(+F.value)&&distance(+T.value)<22?T:F;
+ }
+ if(target===T)a=clamp(a,0,180);
+ target.value=Math.round(a);render();
+ }
+ svg.onpointerdown=e=>{stop();svg.setPointerCapture(e.pointerId);target=null;apply(e)};
+ svg.onpointermove=e=>{if(svg.hasPointerCapture(e.pointerId))apply(e)};
+ svg.onlostpointercapture=()=>{target=null};
+}
+track(C,true);track(P,false);render();
+</script></body></html>

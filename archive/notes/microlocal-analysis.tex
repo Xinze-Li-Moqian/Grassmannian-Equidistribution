@@ -1,0 +1,86 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,microtype}
+\usepackage[letterpaper,hmargin=1in,vmargin=.84in]{geometry}
+\usepackage[hidelinks,pdftitle={Microlocal Analysis: Localization and the Wavefront Set}]{hyperref}
+\DeclareMathOperator{\WF}{WF}
+\DeclareMathOperator{\singsupp}{sing\,supp}
+\newcommand{\R}{\mathbb R}
+\pagestyle{empty}
+\title{Localization and the Wavefront Set}
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\noindent
+A singularity has a location $p$ and may have preferred frequency directions $\xi$.
+The wavefront set records both. In $\R^2$ we write
+$x\cdot\xi=x_1\xi_1+x_2\xi_2$.
+
+\section{Localizing a distribution}
+A distribution $u\in\mathcal D'(\R^2)$ is a continuous linear functional on
+the space $C_c^\infty(\R^2)$ of smooth, compactly supported test functions.
+Choose a cutoff $\chi\in C_c^\infty(\R^2)$ equal to $1$ near $p$.
+Define
+\[
+  (\chi u)(f)=u(\chi f),\qquad
+  \widehat{\chi u}(\xi)=u\bigl(\chi(x)e^{-ix\cdot\xi}\bigr).
+\]
+The cutoff makes the oscillating function a valid test function.
+For example, $(\chi\delta_p)(f)=\chi(p)f(p)$, so $\chi\delta_p=\delta_p$.
+
+\section{Testing one direction}
+Write $\xi=r\omega$ with $r>0$ and $|\omega|=1$. Increasing $r$ makes the wave
+oscillate faster. Varying $\omega$ changes its direction.
+An open cone $\Gamma$ contains every positive multiple of each of its vectors.
+
+\medskip
+\noindent\textbf{Definition.}
+For $\xi_0\ne0$, we have $(p,\xi_0)\notin\WF(u)$ if some cutoff $\chi$ as above
+and some open cone $\Gamma\ni\xi_0$ satisfy
+\[
+  \forall N\in\mathbb N\quad\exists C_N>0\quad
+  |\widehat{\chi u}(\xi)|\le C_N(1+|\xi|)^{-N}
+  \qquad(\xi\in\Gamma).
+\]
+This is rapid decay throughout a cone. Forgetting the frequency direction gives
+the set of points where $u$ cannot be represented locally by a smooth function.
+\[
+  \singsupp u=\{p:\ (p,\xi)\in\WF(u)\ \text{for some }\xi\ne0\}.
+\]
+
+\section{Example: a measure on a line}
+Let $u$ be length measure on the horizontal axis. For $p=(s,0)$ and any
+cutoff $\chi=1$ near $p$, set $a(t)=\chi(t,0)$. Then
+\[
+  u(f)=\int_{\R} f(t,0)\,dt,\qquad
+  \widehat{\chi u}(\xi_1,\xi_2)
+  =\int_{\R}a(t)e^{-it\xi_1}\,dt=\widehat a(\xi_1).
+\]
+On the line, $(t,0)\cdot(\xi_1,\xi_2)=t\xi_1$. Only the horizontal component of the
+frequency produces oscillation along the line.
+
+\medskip
+\noindent\emph{Nonvertical directions.}
+If $\xi_1\ne0$, a small cone about $\xi$ satisfies $|\xi_1|\ge c|\xi|$
+for some $c>0$. Integrating by parts $N$ times gives
+\[
+ \widehat a(\xi_1)=\frac{1}{(i\xi_1)^N}\int_{\R}a^{(N)}(t)e^{-it\xi_1}\,dt,
+ \qquad |\widehat a(\xi_1)|\le\frac{\|a^{(N)}\|_{L^1}}{(c|\xi|)^N}.
+\]
+Thus we have rapid decay in this cone.
+
+\medskip
+\noindent\emph{Vertical directions.}
+Since $a=1$ near $s$, Fourier inversion gives
+some $\eta$ with $\widehat a(\eta)\ne0$. As $R\to\infty$, the frequencies
+$(\eta,\pm R)$ enter any cone about the corresponding vertical ray, yet
+\[
+  \widehat{\chi u}(\eta,\pm R)=\widehat a(\eta)\ne0.
+\]
+Both vertical directions therefore belong to the wavefront set.
+Off the axis choose $\chi u=0$.
+\[
+ \boxed{\displaystyle \WF(u)=
+ \bigl\{((s,0),(0,\tau)):s\in\R,\ \tau\ne0\bigr\}.}
+\]
+\end{document}

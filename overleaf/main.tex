@@ -1,0 +1,50 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,hmargin=1.13in,vmargin=1in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks,bookmarksnumbered]{hyperref}
+
+\definecolor{ReferenceBlue}{HTML}{0060FF}
+\hypersetup{
+  allcolors=black,
+  citecolor=ReferenceBlue,
+  linkcolor=ReferenceBlue,
+  pdftitle={A C\unichar{8734}-Closing Lemma and Equidistribution
+    for Geodesic Flows on Surfaces}
+}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem*{locallemma}{Local lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+\input{macros}
+
+\title[Closing and equidistribution for geodesic flows]
+  {A $C^\infty$-Closing Lemma and Equidistribution\\
+   for Geodesic Flows on Surfaces}
+
+\begin{document}
+
+\maketitle
+
+\input{sections/01-introduction}
+\input{sections/02-preliminaries}
+\input{sections/03-conjugate-points}
+\input{sections/04-currents}
+\input{sections/05-selection}
+\input{sections/06-conclusion}
+\input{references}
+
+\end{document}
