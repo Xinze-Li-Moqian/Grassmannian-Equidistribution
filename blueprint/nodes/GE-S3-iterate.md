@@ -23,6 +23,8 @@ On ℝ×J, Φ_q^q=(θ+qα+bs,s)+O_{C¹}(q^(−1/2)), with every prefix in a fixe
 
 ## Conventions
 
+Constants depend on the fixed enlarged annulus and the smooth germ, independently of q and of the prefix length j≤q.
+
 Use an irrational elliptic fixed point at zero with nonzero real twist b, rotation α, and area coordinate z=√(2s/q)e^{iθ}. Write J=[π/|b|,5π/|b|]. All O-bounds on compact annuli are uniform in θ and large integers q.
 
 Work on a symplectic transverse disk in cubic normal coordinates. Require every prefix to stay in the chart and nondegeneracy at the closing iterate.
@@ -31,7 +33,9 @@ See [GE-D2-jet](GE-D2-jet.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/02-preliminaries.tex:199–213).
+Outline. Choose the one-step constant C on the enlargement. The first exiting step would have radial displacement from the start at most jCq^(−3/2), smaller than the margin. Every derivative product of length ≤q is bounded by exp(|b|+C). The value error obeys eⱼ₊₁=Aeⱼ+rⱼ with A the constant shear and ‖rⱼ‖≤Cq^(−3/2). For derivative error replace rⱼ by Dr at the current point times the prefix derivative. Summing gives O(jq^(−3/2)) for both errors.
+
+Reference argument (paper/sections/02-preliminaries.tex:199–213).
 
 ~~~tex
 Start with $s\in J=[\pi/|b|,5\pi/|b|]$ and take the estimate on a
@@ -62,6 +66,6 @@ Partial. The cited declarations cover ingredients only.
 
 ## Open issues
 
-- [doubt] The library proves sufficient uniform convergence via tangent steps, without requiring this particular rate.
+Use the quantitative argument here when claiming the source rate. Qualitative convergence suffices for the cycle application.
 
 ## Review log

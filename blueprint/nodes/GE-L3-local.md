@@ -26,6 +26,8 @@ an entire hyperbolic cycle of $\Phi$ distinct from the fixed point.
 
 ## Conventions
 
+Use exactly the elliptic normal-form clause of GE-D2-jet, in a smooth area chart with Φ(z)=exp(i(α+b|z|²/2))z+E(z), b≠0, and vanishing Taylor coefficients of E through order three. Irrationality implies the required order-four nonresonance.
+
 Use an irrational elliptic fixed point at zero with nonzero real twist b, rotation α, and area coordinate z=√(2s/q)e^{iθ}. Write J=[π/|b|,5π/|b|]. All O-bounds on compact annuli are uniform in θ and large integers q.
 
 Work on a symplectic transverse disk in cubic normal coordinates. Require every prefix to stay in the chart and nondegeneracy at the closing iterate.
@@ -34,7 +36,9 @@ See [GE-D2-jet](GE-D2-jet.md), [GE-D2-return](GE-D2-return.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/02-preliminaries.tex:183–246).
+Outline. The chart and remainder are supplied by that clause. For each large q choose p as in the source. If A′=δ, minimize sgn(b)A on the circle. At the minimum δ=0 and sgn(b)δ′≥0. Nondegeneracy makes the inequality strict by the determinant identity, so Θₛδ′>0. The cycle shrinks by GE-S3-trace.
+
+Reference argument (paper/sections/02-preliminaries.tex:183–246).
 
 ~~~tex
 In area coordinates centered at the fixed point the cubic Birkhoff
@@ -114,6 +118,6 @@ Strict library implementation for the indicated claim or its stated specializati
 
 ## Open issues
 
-- [doubt] The local lemma moves from reference §2 to Overleaf §3. The normal-form proof uses a limiting phase and a signed primitive minimum. Confirm the chosen definition of first Birkhoff coefficient supplies these coordinates.
+The generic jet supplier must deliver this chart convention. No independent normal-form theorem is assumed inside the local argument.
 
 ## Review log

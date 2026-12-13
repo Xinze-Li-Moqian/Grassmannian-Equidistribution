@@ -23,6 +23,8 @@ For each fixed compact interval of positive s the lifted map is (θ+α+bs/q,s)+O
 
 ## Conventions
 
+Use the smooth source germ. The C¹ norm includes both real derivatives in (θ,s), with the lift fixed by proximity to θ+α.
+
 Use an irrational elliptic fixed point at zero with nonzero real twist b, rotation α, and area coordinate z=√(2s/q)e^{iθ}. Write J=[π/|b|,5π/|b|]. All O-bounds on compact annuli are uniform in θ and large integers q.
 
 Work on a symplectic transverse disk in cubic normal coordinates. Require every prefix to stay in the chart and nondegeneracy at the closing iterate.
@@ -31,7 +33,9 @@ See [GE-D2-jet](GE-D2-jet.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/02-preliminaries.tex:183–197).
+Outline. Bound the fourth derivative on a closed disk and apply Taylor to E and DE. On a fixed w-annulus, √q E(w/√q) and its derivative DE(w/√q) are bounded by Cq^(−3/2). Divide by the nonvanishing model output before taking the local argument near 1. The argument and squared-radius maps have bounded first and second derivatives there on compact sets, giving the same C¹ order.
+
+Reference argument (paper/sections/02-preliminaries.tex:183–197).
 
 ~~~tex
 In area coordinates centered at the fixed point the cubic Birkhoff
@@ -62,6 +66,6 @@ Partial. The cited declarations cover ingredients only.
 
 ## Open issues
 
-- [doubt] The library uses a flat third jet and rescaled tangent error. The explicit fourth-order rate belongs to the smooth paper formulation.
+The quantitative estimate requires this smooth Taylor step beyond qualitative jet flatness.
 
 ## Review log
