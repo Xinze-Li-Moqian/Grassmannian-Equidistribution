@@ -4,6 +4,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Admissible
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.ClosedGraph
 
 @[expose] public noncomputable section
 
@@ -29,6 +30,6 @@ theorem admissibleClosedGraph
       p.2.map (radial r p.1) ∈ admissible p.1} ∧
     (∀ (g : SmoothMetric B M),
       IsCompact {μ : ProbabilityMeasure (UnitSphere r) | μ.map (radial r g) ∈ admissible g}) ∧
-    (∀ (g : SmoothMetric B M), IsCompact (admissible g)) := by sorry
+    (∀ (g : SmoothMetric B M), IsCompact (admissible g)) := Provider.admissibleClosedGraph r
 
 end GrassmannianYangyang

@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.admissibleClosedGraph
 lean_module: GrassmannianYangyang.Frozen.Paper.ClosedGraph
+provider_target: GrassmannianYangyang.Provider.admissibleClosedGraph
+provider_module: GrassmannianYangyang.Provider.Paper.ClosedGraph
+layer: paper
 lean_fingerprint: n1:0000000041af59d8
 ---
 
@@ -34,9 +37,31 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D2-radial](GE-D2-radial.md).
 
 ## Proof
 
-Outline. Use the weak-limit result for both symmetries and the marginal, then continuity of normalized area. The spaces are metrizable and each closed fibre lies in compact Prob(Y).
+Outline: Transport admissibility to the fixed reference sphere, where each defining equality is closed. Apply compactness of admissible probabilities on each of the two compact bundles. See `overleaf/sections/02-preliminaries.tex:29-33` and `paper/sections/02-preliminaries.tex:11-24`.
 
-Use [GE-S2-weak](GE-S2-weak.md), [GE-S2-cont](GE-S2-cont.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:11-24.
+### Step 1: Radial pushforward characterizes reference admissibility
+
+For each metric g and probability μ on Y, the pushforward of μ by R_g belongs to P_g exactly when μ belongs to `r.referenceAdmissible g`.
+
+Justification: Apply `admissible_to_reference` to the admissible pushforward. Mapping back recovers μ by `radial_probability_inverse`. Conversely, `reference_to_admissible` transports all three conditions to the native sphere.
+
+### Step 2: The graph is closed
+
+The equivalence of Step 1 identifies the graph pointwise with the graph of reference admissibility.
+
+Justification: Apply `reference_closed_graph`. For each fixed time the transported flow depends continuously on metric and point, so pushforward varies continuously in the weak topology on the compact reference bundle. Reversal and projection are fixed continuous maps. These are the continuity arguments of [GE-S2-weak](GE-S2-weak.md), and normalized area varies continuously as in [GE-S2-cont](GE-S2-cont.md). Each equality therefore defines a closed set in the product by Hausdorffness of the measure spaces. Intersecting over all times and the other two equalities gives closedness directly.
+
+### Step 3: The reference fibres are compact
+
+For fixed g the admissible probabilities on Y form a compact set.
+
+Justification: Step 1 identifies this set with `r.referenceAdmissible g`. Apply `compact_referenceAdmissible`, which uses closedness of the constraints in the compact space of probabilities on Y.
+
+### Step 4: The intrinsic fibres are compact
+
+For fixed g the set P_g is compact on the native sphere.
+
+Justification: Apply `compact_admissible` to g. The same closed constraints now use the native flow, reversal and projection on the compact unit sphere bundle of g.
 
 ## Lean correspondence
 
