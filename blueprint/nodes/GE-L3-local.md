@@ -36,7 +36,7 @@ See [GE-D2-jet](GE-D2-jet.md), [GE-D2-return](GE-D2-return.md).
 
 ## Proof
 
-Outline. The chart and remainder are supplied by that clause. For each large q choose p as in the source. If A′=δ, minimize sgn(b)A on the circle. At the minimum δ=0 and sgn(b)δ′≥0. Nondegeneracy makes the inequality strict by the determinant identity, so Θₛδ′>0. The cycle shrinks by GE-S3-trace.
+Outline. The chart and remainder are supplied by that clause. For each large q choose p as in the source. The mean-zero identity ∫₀²π δ(θ)dθ=0 from GE-S3-action, used through GE-S3-trace, makes A(θ)=∫₀^θ δ(t)dt periodic. Minimize sgn(b)A on the circle. At the minimum δ=0 and sgn(b)δ′≥0. Nondegeneracy makes the inequality strict by the determinant identity, so Θₛδ′>0. The cycle shrinks by GE-S3-trace.
 
 Reference argument (paper/sections/02-preliminaries.tex:183–246).
 
