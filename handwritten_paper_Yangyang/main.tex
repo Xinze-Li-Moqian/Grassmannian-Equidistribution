@@ -66,7 +66,7 @@ For a closed unit-speed $g$-geodesic $\gamma$, we denote by $\ell_g(\gamma)$ its
 \]
 for any continuous function $f \in C(SM)$.
 
-The main result of this paper is the following theorem.
+The first main result of this paper is the following equidistribution theorem for closed geodesics in the unit tangent bundle.
 
 \begin{theorem}[Equidistribution in the unit tangent bundle]\label{thm:main}
   Let $M$ be a closed smooth surface. There exists a residual set of metrics $\mathcal{R} \subset \Met^\infty(M)$ such that for every $g \in \mathcal{R}$, there exists a sequence of closed geodesics $\{\gamma_j\}_{j=1}^\infty$ satisfying
@@ -75,9 +75,14 @@ The main result of this paper is the following theorem.
   \end{equation}
 \end{theorem}
 
-\begin{corollary}[$C^\infty$-closing lemma on surfaces]\label{cor:closing-lemma}
-\end{corollary}
+Let $\varphi^t_g: SM \to SM$ be the geodesic flow of $(M,g)$. The $C^\infty$-closing lemma on surfaces is a consequence of Theorem \ref{thm:main}.
 
+\begin{theorem}[$C^\infty$-closing lemma on surfaces]\label{cor:closing-lemma}
+  Let $(M, g)$ be a closed smooth Riemannian surface. For every $(x, v) \in SM$, there exists a sequence of metrics $\{g_j\}_{j=1}^\infty \subset \Met^\infty(M)$ converging to $g$ in the $C^\infty$ topology, and positive times $\{T_j\}_{j=1}^\infty \subset \mathbb{R}$, such that 
+  \begin{equation}
+    (g_j)_x(v, v) = 1, \quad \text{and} \quad \varphi^{g_j}_{T_j}(x, v) = (x, v),
+  \end{equation}
+\end{theorem}
 
 \subsection{History and related results}
 
