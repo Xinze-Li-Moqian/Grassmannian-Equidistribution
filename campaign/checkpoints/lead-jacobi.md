@@ -19,8 +19,8 @@ independent copies to intake. The relay manages the live map and watcher.
 | GE-X-morseIndex | Frozen registered literature stub and still open. The strict segment theorem, with conjugate time in the open segment, is the only stub on the index path. |
 | GE-L2.3 | Accepted conditional exactly on GE-X-morseIndex. |
 | GE-L2.4 | Accepted conditional exactly on GE-X-morseIndex. |
-| GE-L2.5 | Formalized without external conditions. Scoped transport integration has only the known config-pins checker defect. The authorized acceptance review is active. |
-| GE-S2-covector | Formalized without external conditions. Included in the same transport integration and acceptance scope as GE-L2.5. |
+| GE-L2.5 | Formalized without external conditions and passed independent acceptance review. Await canonical publication and acceptance. |
+| GE-S2-covector | Formalized without external conditions and passed independent acceptance review. Await canonical publication and acceptance. |
 
 The raw scoped integration manifest `campaign/reviews/jacobi-integration.json`
 has its original FAIL on `config-pins` only. The checker expects the strict
@@ -96,15 +96,23 @@ names from source. It flags four items that are a config field, directory,
 notation scope, and warning label, and its fallback hits a tangent-cone
 import collision. The lead recorded a skill issue and reported it to intake.
 
-The active transport acceptance reviewer is Antigravity Gemini 4 Neon medium,
+The transport acceptance reviewer was Antigravity Gemini 4 Neon medium,
 terminal `structworker_88658d0b-bb71-4225-9a64-f8c40b166a27`, Task
-`task_eba1f0cb2ccd`, Dispatch `ctx_30c2d660181e`. Its review covers
-GE-S2-covector and GE-L2.5. Its unedited original will be
-`campaign/reviews/jacobi-transport-acceptance.md`, independently copied to
-intake. The reviewer will independently verify the path dependency.
+`task_eba1f0cb2ccd`, Dispatch `ctx_30c2d660181e`. Its unedited original
+`campaign/reviews/jacobi-transport-acceptance.md` gives unconditional PASS
+for both nodes and independently verifies the path dependency. The review
+was addressed to intake. The lead recorded completion and requested
+canonical publication and acceptance in `msg_499e4d5491b8`. One prose
+formula in the report reverses the transition's composition order. The
+proved overlap lemma uses the inverse chart at time s followed by the
+chart at time t, as verified in the covector provider.
 
 No owner question is open. Candidate checks and source summaries are in
 `campaign/worker-reports/jacobi-index-transport-stage.md`. Use the claims
 ledger before starting a node and commit ledger changes by pathspec.
 There are no uncommitted lead-owned Lean or node edits in this checkpoint.
 Compiler logs are ignored under `formalization_Yangyang/.lake/logs/jacobi/`.
+Once both transport nodes are canonically accepted, verify all ten package
+nodes and release any remaining settled reviewer before reporting package
+completion. GE-X-morseIndex remains an external literature obligation for
+GE-S2-segment, GE-S2-closed, GE-L2.3 and GE-L2.4.
