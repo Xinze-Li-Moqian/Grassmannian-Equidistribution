@@ -56,6 +56,8 @@ Mechanics: never `git commit --amend` (shared checkout; see git log around 37942
 others edit by staging a constructed blob (git hash-object -w; git update-index --cacheinfo) and `git commit` without
 pathspec. `record` refuses a coordinator decision whose summary mentions "owner": cite the answer id instead.
 
+14. Automatic mechanical freezes by intake are coming (msg_d1d4b4da8e22); until the relay says live, keep freezing.
+
 ## Live sessions (paper Run unless stated)
 | Role | Dispatch (latest) | Own Run | State |
 | --- | --- | --- | --- |
@@ -75,7 +77,8 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 3. Freezes on statement-review PASS: GE-S6-hopfIndex; dynamics GE-S2-period, GE-D2-return and the two external stubs.
 4. Fifth lead (owner msg_4796ecbd79d3, recorded 2fef35c9b): at each task boundary check `uptime` and
    `memory_pressure | tail -1`; when the 15-min load stays < 8 and memory free > 40%, raise max_leads to 5 and launch the
-   next ready unstaffed package (--keep-open, rotation, intake), preferring one the orchestrator has drafted; tell the relay.
+   next package by the owner order currents, selection, angular (msg_d1d4b4da8e22; overrides readiness order; the jacobi
+   slot passes the same way) with --keep-open, rotation, intake; tell the relay.
    At 18:17 EST: load 15-min 10.09, memory free 54%, so not yet.
 5. Later: GE-S5-smoothReturn and the seven special literature children when those packages are staffed.
 
