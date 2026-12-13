@@ -23,6 +23,8 @@ For every such metric, P_g={m_g} and every base-equidistributed sequence is Gras
 
 ## Conventions
 
+For both proposed inputs use Liouville probability and ergodicity of the ℝ-action. For every measurable B with m_g(φ_t⁻¹B △ B)=0 for each real t, require m_g(B)∈{0,1}. This is equivalent to testing exactly invariant Borel sets. Indeed the set where the forward time averages of 1_B converge to one is exactly invariant by the bounded endpoint error and agrees almost everywhere with B by Fubini on each integer time interval. Choose a Borel representative first for completed sets. No individual time map needs to be ergodic (paper/sections/01-introduction.tex:102–113, RHW Thm. 1.1 p. 1 and Han Thm. 1.1 p. 3).
+
 Checked Han arXiv 2611.18817v1 pp. 1–3, SHA-256 `13aad5a6e960d2a257b4fd16cd417a5dd9b8b09797d38823d02a462ecba4a3a3`, and RHW arXiv 2610.27697v2 p. 1, SHA-256 `3db6ce8c1aff0d1104b7b7420b2674c72f4b18dc8204fc92177cbf64d733f856`.
 
 Use m_g for Liouville probability. Orbit probabilities divide the time integral by the marked period. Symmetrization averages the original and reversed laws. A quotient flow preserves time when qφ_t=ψ_t q for every real t.

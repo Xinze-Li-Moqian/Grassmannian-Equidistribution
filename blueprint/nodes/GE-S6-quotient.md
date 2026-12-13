@@ -23,6 +23,8 @@ For each such metric there exists a continuous surjection q from the unit bundle
 
 ## Conventions
 
+Use GR Definition 1.1 p. 2. There is ε>0 such that for every x,y and every continuous surjection ρ:ℝ→ℝ fixing zero, if d(ψ_t x,ψ_{ρ(t)}y)≤ε for all real t, then y=ψ_s x for some |s|<ε. This time comparison occurs only in expansivity. The quotient map itself intertwines identical times. Use the specified GR quotient for periodic specification directly by GR Corollary 6.4, with the shifts of §6.1 p. 27, as in paper/sections/06-conclusion.tex:49–56,79–97. No transfer to an arbitrary expansive system is needed.
+
 GR arXiv 1703.07455v2, SHA-256 `7feb207ffca369c74fee0f6dd0c61d91fdd916d04d6a635ba1279dbf54db62a4`. Use the specific relation of Def. 4.1 p. 10, namely membership in the same strong stable leaf with bi-asymptotic geodesics for lifts on the same lifted stable leaf.
 
 Use m_g for Liouville probability. Orbit probabilities divide the time integral by the marked period. Symmetrization averages the original and reversed laws. A quotient flow preserves time when qφ_t=ψ_t q for every real t.
