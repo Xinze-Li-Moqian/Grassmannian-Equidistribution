@@ -57,3 +57,4 @@ Frozen candidate `GrassmannianYangyang.lemma21WeakLimitsClosedGraph` in `Grassma
 - [note] The membership clause needs PSU invariance, even though compactness and closed graph are strict.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_96513bc5d4e0 | scope: statement | verdict: pass | campaign/reviews/measures-statement-v1-batch1.md

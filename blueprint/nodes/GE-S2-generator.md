@@ -54,3 +54,4 @@ Frozen candidate `GrassmannianYangyang.generatorInvariance` in `GrassmannianYang
 The finite-time invariance argument in GE-S2-weak, used for the closed graph in GE-S2-graph and GE-L2.1, does not require this equivalence.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_96513bc5d4e0 | scope: statement | verdict: pass | campaign/reviews/measures-statement-v1-batch1.md
