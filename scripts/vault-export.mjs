@@ -49,21 +49,25 @@ function readCard(file) {
 function readSection(file) {
   const { meta, body } = readFront(file)
   const blocks = []
+  let from = null   // the source of a fenced text that is not the section's own
   for (const chunk of body.replace(/^\n?# .*\n/, '').trim().split(/\n\n/)) {
     let m
-    if ((m = /^%% page (\d+) %%$/.exec(chunk))) blocks.push({ t: 'page', n: Number(m[1]) })
+    if ((m = /^%% from (\w+) %%$/.exec(chunk))) from = m[1]
+    else if (chunk === '%% end %%') from = null
+    else if ((m = /^%% page (\d+) %%$/.exec(chunk))) blocks.push({ t: 'page', n: Number(m[1]) })
     else if ((m = /^%% readas (.+) %%$/.exec(chunk))) blocks.push({ t: 'readas', ids: m[1].split(' ') })
     else if ((m = /^!\[\[([^\]#]+)#Proof\]\]$/.exec(chunk))) blocks.push({ t: 'proof', of: m[1] })
     else if ((m = /^!\[\[([^\]#]+)\]\]$/.exec(chunk))) blocks.push({ t: 'node', id: m[1] })
     else if ((m = /^## (.*) \^([\w-]+)$/.exec(chunk))) blocks.push({ t: 'heading', text: m[1], anchor: m[2] })
-    else if (chunk.split('\n').every((l) => l.startsWith('> '))) blocks.push({ t: 'quote', md: chunk.replace(/^> /gm, '') })
-    else blocks.push({ t: 'text', md: chunk })
+    else if (chunk.split('\n').every((l) => l.startsWith('> '))) blocks.push({ t: 'quote', md: chunk.replace(/^> /gm, ''), from })
+    else blocks.push({ t: 'text', md: chunk, from })
   }
+  if (from) throw new Error(`${file}: a "%% from ${from} %%" fence is not closed`)
   // a text block of the source may hold several paragraphs; they were split above and are joined again
   const joined = []
   for (const b of blocks) {
     const prev = joined[joined.length - 1]
-    if (b.t === 'text' && prev?.t === 'text' && meta.part !== 'draft') prev.md += '\n\n' + b.md
+    if (b.t === 'text' && prev?.t === 'text' && prev.from === b.from && meta.part !== 'draft') prev.md += '\n\n' + b.md
     else joined.push(b)
   }
   return { ...meta, blocks: joined }
@@ -147,6 +151,7 @@ function renderAudit(c, render) {
     open: a.open.map((x) => ({ ...x, text: r(x.text, x.entry) })),
     sources: a.sources ? { ...a.sources, text: r(a.sources.text, 'sources') } : null,
     uncited: a.uncited ? { ...a.uncited, comment: r(a.uncited.comment, 'uncited'), result: r(a.uncited.result, 'uncited') } : null,
+    ...(a.reaudit ? { reaudit: { ...a.reaudit, text: r(a.reaudit.text, 're-audit') } } : {}),
   }
 }
 
@@ -170,6 +175,7 @@ function main() {
   const place = (target) => {
     if (target.startsWith('sec:')) {
       const key = target.slice(4)
+      if (sections.some((s) => s.id === key)) return `/read/${key}`
       const sid = first.subsections[key]
       if (!sid) throw new Error(`unknown section reference ${target}`)
       return key.includes('.') ? `/read/${sid}#sec-${key.replace('.', '-')}` : `/read/${sid}`
@@ -207,6 +213,9 @@ function main() {
         ...(p.where ? { where: p.where } : {}),
         ...(p.finding ? { finding: p.finding } : {}),
         ...(p.script ? { script: p.script } : {}),
+        ...(p.repair ? { repair: p.repair } : {}),
+        ...(p.state ? { state: p.state } : {}),
+        ...(p.note ? { note: render(p.note, `${c.id} (part ${i}: note)`) } : {}),
       })),
       corrections: (c.corrections || []).map((k) => ({ field: k.field, why: render(k.why, `${c.id} (correction)`, { inline: true }) })),
       about: c.about, uses: c.uses, work: c.work || null, readAt: c.read_at,
@@ -222,7 +231,8 @@ function main() {
       id: s.id, part: s.part, number: s.number, title: s.title,
       blocks: s.blocks.map((b, i) => {
         if (b.t === 'text' || b.t === 'quote') {
-          return { t: b.t, html: render(b.md, `section ${s.id}, block ${i}`), source: s.part === 'draft' ? 'draft' : s.part === 'network' ? 'reader' : s.part }
+          const own = s.part === 'draft' ? 'draft' : s.part === 'network' ? 'reader' : s.part
+          return { t: b.t, html: render(b.md, `section ${s.id}, block ${i}`), source: b.from || own }
         }
         return b
       }),

@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """Assemble the network of 'Grassmannian equidistribution of closed geodesics for generic metrics on surfaces' into data.json.
 
-Three sources, each with its own provenance, kept apart all the way to the reader:
-  draft/*.md     the draft's own words, transcribed verbatim from paper/draft.pdf
-  extraction.py  what the extraction of 2026-12-11 made of the draft: nodes, titles, dependencies, written-out proofs
-  audit.py       the audit of 2026-12-11; statuses, ledger texts, repair items and source checks are read verbatim from audit/*.md
+Five sources, each with its own provenance, kept apart all the way to the reader:
+  draft/*.md      the draft's own words, transcribed verbatim from paper/draft.pdf
+  extraction.py   what the extraction of 2026-12-11 made of the draft: nodes, titles, dependencies, written-out proofs
+  audit.py        the audit of 2026-12-11; statuses, ledger texts, repair items and source checks are read verbatim from audit/*.md
+  repair.py       the repairs made after the audit: versions beside the draft's text, the nodes they add, the sources they read
+  REAUDIT.md      the re-audit of the repairs (read verbatim from audit/REAUDIT.md, when it exists): the only source of the
+                  repairs' verdicts and of any change of a ledger status
 Checks: ids unique, every reference resolves, no circular dependency, every ledger id carried, every node placed once,
 links never change the text they are put on. Also writes audit/MAPPING.md (mapping.py).
 """
@@ -15,6 +18,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import extraction as X  # noqa: E402
 import audit as A       # noqa: E402
+import repair as RP     # noqa: E402
 
 TITLE = 'Grassmannian equidistribution of closed geodesics for generic metrics on surfaces'
 
@@ -314,6 +318,90 @@ for n in NODES.values():
                                body='No script of `audit/scripts/` checks this example; the audit checked it by hand.'))
 assert {s for n in NODES.values() for s in n.get('scripts', [])} == set(A.SCRIPT_RUNS)
 
+# ---------------------------------------------------------------- the repairs (repair.py): versions beside the draft's text, never in its place
+for r in RP.NODES:
+    put(dict(id=r['id'], kind=r['kind'], label=r['label'], title=r['title'], source='repair', statement=r['statement'], where=r['where'],
+             uses=r['uses'], work=r['work'], url=r['url'], **({'said': 'repair'} if r['kind'] == 'work' else {})))
+    if r['proof']:
+        NODES[r['id']]['parts'].append(dict(kind='repair', source='repair', repair='R1', note=r['note'], body=r['proof'],
+                                            title='Proof' if r['kind'] == 'step' else 'Where it is stated, and how it applies'))
+for v in RP.VERSIONS:
+    NODES[v['node']]['parts'].append(dict(kind='repair', source='repair', repair=v['repair'], title=v['title'], body=v['body'], note=v['note']))
+for x in RP.READ:
+    body = f"**Copy opened.** {x['copy']}.\n\n**Read.** {x['pages']}\n\n**What it supplies to the repair.** {x['supplies']}"
+    if x['unread']: body += f"\n\n**Not read.** {x['unread']}"
+    NODES[x['node']]['parts'].append(dict(kind='repair', source='repair', repair='R1', title='Read for repair R1', body=body))
+REPAIRED = {v['repair'] for v in RP.VERSIONS}
+assert REPAIRED == set(PLAN), set(PLAN) - REPAIRED
+
+# ---------------------------------------------------------------- the re-audit (audit/REAUDIT.md), the only source of the repairs' verdicts
+STATUSES = ('VERIFIED', 'GAP', 'ERROR', 'NOT CHECKED')
+WORST = ('ERROR', 'GAP', 'NOT CHECKED', 'VERIFIED')
+REAUDIT_PATH = os.path.join(ROOT, 'audit', 'REAUDIT.md')
+REAUDIT = None   # {'items': {item: dict(node, repair, verdict, why)}, 'repairs': {R: verdict}, 'changes': [...], 'summary': md}
+
+
+def table_after(text, heading):
+    """The rows of the first Markdown table after `heading`, as lists of cells."""
+    i = text.index(heading)
+    rows = []
+    for ln in text[i:].split('\n')[1:]:
+        if ln.startswith('|'):
+            cells = [c.strip() for c in re.split(r'(?<!\\)\|', ln.strip())[1:-1]]
+            if not set(''.join(cells)) <= set('-: '): rows.append(cells)
+        elif rows:
+            break
+    return rows[1:]
+
+
+def verdict_of(cell):
+    m = re.search(r'\*\*`?(VERIFIED|GAP|ERROR|NOT CHECKED)`?\*\*', cell)
+    assert m, cell
+    return m.group(1)
+
+
+if os.path.exists(REAUDIT_PATH):
+    T = read('audit/REAUDIT.md')
+    items, repairs, changes = {}, {}, []
+    for row in table_after(T, '### 1.1 '):
+        item, node, _, _, verdict = row[:5]
+        nid = node.strip('`')
+        assert nid in NODES, nid
+        k = re.match(r'(\d)\.', item)
+        items[item] = dict(node=nid, repair=f'R{k.group(1)}' if k else 'R1', verdict=verdict_of(verdict), row=row)
+    for row in table_after(T, '### 1.2 '):
+        rid, stated = row[0], verdict_of(row[-1])
+        computed = next(w for w in WORST if any(x['verdict'] == w for x in items.values() if x['repair'] == rid))
+        assert stated == computed, (rid, stated, computed)
+        repairs[rid] = stated
+    assert sorted(repairs) == sorted(PLAN), repairs
+    for row in table_after(T, '### 1.3 '):
+        lid, node, before, after, why = row[:5]
+        assert lid in LEDGER, lid
+        changes.append(dict(entry=lid, node=node.strip('`'), before=verdict_of(before), after=verdict_of(after), why=why))
+    summary = T.split('### 1.4 ', 1)[1].split('\n', 1)[1].split('\n## ', 1)[0].strip()
+    REAUDIT = dict(items=items, repairs=repairs, changes=changes, summary=summary)
+    for v in RP.VERSIONS + [dict(node=r['id']) for r in RP.NODES if r['proof']]:
+        assert any(x['node'] == v['node'] for x in items.values()), ('no re-audit verdict for', v['node'])
+
+
+def repair_state(rid):
+    if REAUDIT is None: return 'awaiting re-audit', None
+    return f"re-audit: {REAUDIT['repairs'][rid]}", REAUDIT['repairs'][rid]
+
+
+def item_verdict(nid, rid):
+    if REAUDIT is None: return None
+    vs = [x['verdict'] for x in REAUDIT['items'].values() if x['node'] == nid and x['repair'] == rid]
+    return next(w for w in WORST if w in vs) if vs else None
+
+
+for n in NODES.values():
+    for p in n['parts']:
+        if p['kind'] == 'repair' and p['title'] != 'Read for repair R1':
+            v = item_verdict(n['id'], p['repair'])
+            p['state'] = f're-audit: {v}' if v else 'awaiting re-audit'
+
 # ================================================================ the audit field of every node
 carried, named = {}, {}
 for lid, e in A.LEDGER.items():
@@ -366,13 +454,30 @@ for nid, n in NODES.items():
         inherited=dict(entry=inh['entry'], finding=inh['finding'], carriers=CARRIERS[inh['entry']]) if inh else None,
         findings=findings,
         repairs=repairs,
-        sources=dict(ref=int(work[1:]), text=DEPS[int(work[1:])]) if work else None,
+        sources=dict(ref=int(work[1:]), text=DEPS[int(work[1:])]) if work and re.fullmatch(r'w\d+', work) else None,
         uncited=uncited.get(nid),
     )
     if n['kind'] == 'finding':
-        n['audit']['finding'] = dict(cls=n['cls'], state='open')
+        r = n.get('repair')
+        state, verdict = ('open', None) if not r else repair_state(r)
+        if r: state = 'repaired, awaiting re-audit' if verdict is None else f'repaired; {state}'
+        n['audit']['finding'] = dict(cls=n['cls'], state=state, verdict=verdict)
     if n['kind'] == 'repair':
-        n['audit']['repair'] = dict(priority=n['priority'], tag=n['tag'], state='not carried out')
+        state, verdict = repair_state(nid)
+        n['audit']['repair'] = dict(priority=n['priority'], tag=n['tag'], state=f'carried out; {state}', verdict=verdict)
+    if n['source'] == 'repair' and n['kind'] != 'work':
+        v = item_verdict(nid, 'R1')
+        n['audit']['reaudit'] = dict(entry=None, before=None, after=v, text='A statement added by repair R1; it has no ledger entry.' if v is None else
+                                     next(x['row'][3] for x in REAUDIT['items'].values() if x['node'] == nid))
+if REAUDIT:
+    for ch in REAUDIT['changes']:
+        for nid in CARRIERS[ch['entry']]:
+            n = NODES[nid]
+            decisive = n['audit']['entries'] and (A.PRIMARY.get(nid) or n['audit']['entries'][0]['id'])
+            if decisive != ch['entry']: continue
+            assert n['audit']['status'] == ch['before'], (nid, n['audit']['status'], ch['before'])
+            n['audit']['status'] = ch['after']
+            n['audit']['reaudit'] = dict(entry=ch['entry'], before=ch['before'], after=ch['after'], text=ch['why'])
 
 # ================================================================ the network's own sections
 PART_ORDER = ['§1 Introduction', '§2 Preliminaries', '§3 Metrics with conjugate points', '§4 Geodesic currents',
@@ -385,7 +490,7 @@ for part in PART_ORDER:
         place(i, 'read'); read.append(dict(t='node', id=i))
 quoted = [dict(t='text', source='reader', md='What the draft takes from other papers, in the extraction’s words: each statement is what the draft says its source says, under the locator the draft gives. `DEPENDENCIES.md` checked the sources; its verdict is on each statement and on the work in the References. Then the standard facts the draft uses without a reference.')]
 for w in sorted((n for n in NODES.values() if n['kind'] == 'work' and re.fullmatch(r'w\d+', n['id'])), key=lambda n: int(n['id'][1:])):
-    ids = [n['id'] for n in NODES.values() if n['kind'] == 'cited' and n.get('work') == w['id']]
+    ids = [n['id'] for n in NODES.values() if n['kind'] == 'cited' and n.get('work') == w['id'] and n['source'] != 'repair']
     if not ids: continue
     quoted.append(dict(t='heading', text=w['label'], anchor='quoted-' + w['id']))
     for i in ids:
@@ -420,6 +525,72 @@ def lay_out(sections, source, part):
 
 
 lay_out(A.SECTIONS, 'audit', 'audit')
+
+
+# ---------------------------------------------------------------- the repairs, and the re-audit
+def anchor(text):
+    return re.sub(r'[^a-z0-9]+', '-', text.lower()).strip('-')[:48]
+
+
+def heading(text):
+    return dict(t='heading', text=text, anchor=anchor(text))
+
+
+def wiki(nid):
+    """A link to a node under its label; a label that holds brackets ("[6] Contreras–Oliveira") is named by the reference number."""
+    label = NODES[nid]['label']
+    m = re.match(r'\[(\d+)\] (.*)$', label)
+    return f"[[{nid}|{m.group(2)}]] [{m.group(1)}]" if m and '[' not in m.group(2) else f"[[{nid}|{label}]]"
+
+
+def where_versions(rid):
+    out = []
+    for v in RP.VERSIONS:
+        if v['repair'] == rid and v['node'] not in out: out.append(v['node'])
+    return ', '.join(wiki(nid) for nid in out)
+
+
+R1_NODES = [r['id'] for r in RP.NODES if r['kind'] != 'work']
+R1_WORKS = [r['id'] for r in RP.NODES if r['kind'] == 'work']
+rep = [dict(t='text', source='repair', md=(
+    'The repairs made after the audit, on 2026-12-12. Each is a version beside the text it concerns, never in its place: on the node, after the '
+    'draft\'s proof and the audit\'s blocks, in a block marked *Repair*, which quotes the draft\'s words it would replace and gives the revised '
+    'words. The draft itself is unchanged. Every repair block shows the verdict of the re-audit on it, or that the re-audit is pending; only '
+    '`audit/REAUDIT.md` sets these verdicts. The items of the repair plan that it leaves to the author (Priority 4) were not carried out; they are '
+    'listed with the [[R1|repair plan]].'))]
+rep.append(heading('R1 — Proposition 3.5 in the smooth category'))
+rep.append(dict(t='text', source='repair', md=(
+    f"The repaired proof of [[prop-3-5|Proposition 3.5]] stays among smooth metrics until the last step: it chooses $g_0$ in the intersection of "
+    f"two residual subsets of $\\mathrm{{Met}}^\\infty(M)$, finds a hyperbolic closed geodesic with a negative compact index variation and a "
+    f"transverse homoclinic for $g_0$ itself, and only then approximates $g_0$ by an analytic metric. It rests on the three statements below and "
+    f"does not use [1]. The revised sentences of §2.3 are on {where_versions('R1')}.")))
+for i in R1_NODES:
+    place(i, 'repair'); rep.append(dict(t='node', id=i))
+rep.append(heading('Sources opened for R1'))
+rows = ['| Source | Copy opened | Supplies |', '|---|---|---|']
+for x in RP.READ:
+    rows.append(f"| {wiki(x['node'])} | {x['copy']} | {x['supplies']} |")
+rep.append(dict(t='text', source='repair', md='Every external statement the repaired proof uses, where it was read; the block *Read for repair R1* on each '
+                'source says what else was read and what was not.\n\n' + '\n'.join(r.replace('\n', ' ') for r in rows)))
+for i in R1_WORKS:
+    place(i, 'repair'); rep.append(dict(t='node', id=i))
+rep.append(heading('R2–R9'))
+rep.append(dict(t='text', source='repair', md='\n'.join(
+    f"- [[{rid}|{rid}]] ({PLAN[rid]['title']}): {where_versions(rid)}." for rid in sorted(PLAN) if rid != 'R1')))
+SECTIONS.append(dict(id='repair', part='repair', number='', title='Repairs after the audit', blocks=rep))
+
+if REAUDIT:
+    body = T.split('\n---\n', 1)[1]
+    blocks = [dict(t='text', source='reaudit', md=T.split('\n---\n', 1)[0].split('\n', 1)[1].strip())]
+    for chunk in re.split(r'\n(?=## )', body.strip()):
+        head, _, rest = chunk.partition('\n')
+        if head.startswith('## '): blocks.append(heading(head[3:].strip()))
+        rest = rest.strip().strip('-').strip()
+        if rest: blocks.append(dict(t='text', source='reaudit', md=rest))
+    SECTIONS.append(dict(id='reaudit', part='reaudit', number='', title='Re-audit of the repairs', blocks=blocks))
+    audit_sec = next(x for x in SECTIONS if x['id'] == 'audit')
+    audit_sec['blocks'][1:1] = [heading('Re-audit of the repairs (2026-12-12)'),
+                                dict(t='text', source='reaudit', md=REAUDIT['summary'] + '\n\nThe full report is [[sec:reaudit|Re-audit of the repairs]].')]
 
 # ================================================================ links: "Lemma 3.1", "(2.3)", "[2, Corollary 4.2]", "G1", "C2.3d" …
 def math_ranges(text):
@@ -517,6 +688,7 @@ for n in NODES.values():
     n['statement'] = link(n['statement'], n['id'], n['source'])
     for p in n['parts']:
         if 'body' in p: p['body'] = link(p['body'], n['id'], p['source'])
+        if p.get('note'): p['note'] = link(p['note'], n['id'], p['source'])
 for s in SECTIONS:
     for b in s['blocks']:
         if b['t'] in ('text', 'quote'): b['md'] = link(b['md'], None, b['source'])
@@ -559,12 +731,12 @@ for x in sorted(ids): visit(x, [])
 assert set(HOME) == ids, ('not placed', sorted(ids - set(HOME)))
 targets = set()
 for n in NODES.values():
-    for text in [n['statement']] + [p.get('body', '') for p in n['parts']]:
+    for text in [n['statement']] + [p.get('body', '') for p in n['parts']] + [p.get('note', '') for p in n['parts']]:
         targets |= {m.group(1) for m in WIKILINK.finditer(text)}
 for s in SECTIONS:
     for b in s['blocks']:
         if b['t'] in ('text', 'quote'): targets |= {m.group(1) for m in WIKILINK.finditer(b['md'])}
-bad = [t for t in targets if not (t in ids or (t.startswith('sec:') and t[4:] in SUBSECTIONS))]
+bad = [t for t in targets if not (t in ids or (t.startswith('sec:') and (t[4:] in SUBSECTIONS or t[4:] in {x['id'] for x in SECTIONS})))]
 assert not bad, bad
 for n in NODES.values(): n['section'] = HOME[n['id']]
 

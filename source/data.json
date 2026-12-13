@@ -1440,6 +1440,15 @@
     },
     {
      "t": "heading",
+     "text": "Cited by the audit on the open problem",
+     "anchor": "cited-by-the-audit-on-the-open-problem"
+    },
+    {
+     "t": "node",
+     "id": "ref-contreras-mazzucchelli-c2"
+    },
+    {
+     "t": "heading",
      "text": "Works the audit recommends citing",
      "anchor": "works-the-audit-recommends-citing"
     },
@@ -1458,6 +1467,69 @@
     {
      "t": "node",
      "id": "ref-kkw-1991"
+    }
+   ]
+  },
+  {
+   "id": "repair",
+   "part": "repair",
+   "number": "",
+   "title": "Repairs after the audit",
+   "blocks": [
+    {
+     "t": "text",
+     "source": "repair",
+     "md": "The repairs made after the audit, on 2026-12-12. Each is a version beside the text it concerns, never in its place: on the node, after the draft's proof and the audit's blocks, in a block marked *Repair*, which quotes the draft's words it would replace and gives the revised words. The draft itself is unchanged. Every repair block shows the verdict of the re-audit on it, or that the re-audit is pending; only `audit/REAUDIT.md` sets these verdicts. The items of the repair plan that it leaves to the author (Priority 4) were not carried out; they are listed with the [[R1|repair plan]]."
+    },
+    {
+     "t": "heading",
+     "text": "R1 — Proposition 3.5 in the smooth category",
+     "anchor": "r1-proposition-3-5-in-the-smooth-category"
+    },
+    {
+     "t": "text",
+     "source": "repair",
+     "md": "The repaired proof of [[prop-3-5|Proposition 3.5]] stays among smooth metrics until the last step: it chooses $g_0$ in the intersection of two residual subsets of $\\mathrm{Met}^\\infty(M)$, finds a hyperbolic closed geodesic with a negative compact index variation and a transverse homoclinic for $g_0$ itself, and only then approximates $g_0$ by an analytic metric. It rests on the three statements below and does not use [[[w1|1]]]. The revised sentences of §2.3 are on [[prop-3-5|Proposition 3.5]], [[w1-bumpy|Bumpy metric theorem]], [[w6-thmA|Kupka–Smale and twist generic]], [[w6-accum|Hyperbolic orbits near elliptic ones]], [[w6-homoclinic|Homoclinics exist]]."
+    },
+    {
+     "t": "node",
+     "id": "r1-generic"
+    },
+    {
+     "t": "node",
+     "id": "r1-elliptic"
+    },
+    {
+     "t": "node",
+     "id": "r1-homoclinic"
+    },
+    {
+     "t": "heading",
+     "text": "Sources opened for R1",
+     "anchor": "sources-opened-for-r1"
+    },
+    {
+     "t": "text",
+     "source": "repair",
+     "md": "Every external statement the repaired proof uses, where it was read; the block *Read for repair [[R1|R1]]* on each source says what else was read and what was not.\n\n| Source | Copy opened | Supplies |\n|---|---|---|\n| [[ref-contreras-2010|Contreras 2010]] | the journal PDF from the Annals site (51 pages), text extracted and the decisive pages read as page images | The $C^\\infty$ genericity of \"Kupka–Smale with nonzero twist\" (Theorem C(i) with $k=\\infty$), and the statement used in the elliptic branch (proof of Theorem C, p. 770: arbitrarily near a nonhyperbolic periodic point of a metric in $\\mathcal G_0$ there is a hyperbolic periodic orbit with a transversal homoclinic point). |\n| [[ref-contreras-paternain|Contreras–Paternain]] | the preprint PDF on the second author’s web page (39 pages; its page numbers, not the journal’s) | For every finite $r$, $C^r$-openness and $C^r$-density of the conditions on orbits of period $\\le N$ and on compact pieces of invariant manifolds: the finite-regularity input of the standard argument in the repair lemma. |\n| [[ref-le-calvez-1991|Le Calvez 1991]] | the Numdam PDF (134 pages) | The twist-map theory behind the elliptic branch: minimizing Birkhoff orbits of a Kupka–Smale twist map are hyperbolic and have homoclinic intersections. |\n| [[w6|Contreras–Oliveira]] [[[w6|6]]] | arXiv:2205.14848v2 (PDF, 51 pages; also its HTML version) | Theorem A, applied to a smooth metric only; the minimizing Birkhoff orbits of the elliptic branch. |\n| [[ref-contreras-mazzucchelli|Contreras–Mazzucchelli 2022]] | arXiv:2110.07491v2 (PDF, 25 pages) | A second published assertion of the $C^\\infty$ genericity of the Kupka–Smale property (without the twist condition), used only as corroboration. |"
+    },
+    {
+     "t": "node",
+     "id": "ref-contreras-2010"
+    },
+    {
+     "t": "node",
+     "id": "ref-le-calvez-1991"
+    },
+    {
+     "t": "heading",
+     "text": "R2–R9",
+     "anchor": "r2-r9"
+    },
+    {
+     "t": "text",
+     "source": "repair",
+     "md": "- [[R2|R2]] ([[lem-3-3|Lemma 3.3]] / [[prop-3-4|Proposition 3.4]]: cite the analytic microlocal facts at their source): [[lem-3-3|Lemma 3.3]], [[prop-3-4|Proposition 3.4]].\n- [[R3|R3]] ([[lem-3-1|Lemma 3.1]]: make the Herglotz step explicit): [[def-u|$u$ and $F=1+2u$ (2.6)–(2.7)]], [[def-modes|Modes $a_k$ of $\\mu$ (2.5)]], [[lem-3-1|Lemma 3.1]].\n- [[R4|R4]] ([[sec:4.1|Section 4.1]] and [[lem-4-1|Lemma 4.1]]: two missing sentences): [[step-lines|Lines of a metric without conjugate points]], [[lem-4-1|Lemma 4.1]].\n- [[R5|R5]] ([[prop-4-3|Proposition 4.3]]: bookkeeping remarks): [[prop-4-3|Proposition 4.3]].\n- [[R6|R6]] (Correct or remove the Liu–Liu attribution (error [[E1|E1]])): [[w12-finsler|Even functions (Finsler)]].\n- [[R7|R7]] (Add missing comparisons): [[w8-thm11|Theorem 1.1]] [[[w8|8]]].\n- [[R8|R8]] (Soften or prove the no-focal-points claim in §1.1): [[step-no-focal|§1.1: metrics without focal points]].\n- [[R9|R9]] (Bibliographic details): [[w6|Contreras–Oliveira]] [[[w6|6]]], [[w11|Li–Staffa]] [[[w11|11]]], [[w13|Mamani–Ruggiero]] [[[w13|13]]], [[w15|Strohmaier–Witten]] [[[w15|15]]], [[w3|Bonahon]] [[[w3|3]]]."
     }
    ]
   }
@@ -1743,6 +1815,15 @@
      "title": "The identification of $F$ on a gap of the support",
      "body": "Let $U\\times J$ be a product chart disjoint from the support; then $\\mu_x(J)=0$ for a.e. $x$. The Abel means\n$$F_r(x,\\theta)=\\int\\frac{1+re^{i(\\theta-\\phi)}}{1-re^{i(\\theta-\\phi)}}\\,d\\mu_x(\\phi)$$\nconverge to $F$ in $\\mathcal D'$ and, on $U\\times J'$ with $J'\\Subset J$, boundedly and pointwise to $i\\int\\cot\\frac{\\theta-\\phi}2\\,d\\mu_x(\\phi)$; so $F$ equals that function there. This holds for an arbitrary probability measure $\\mu_x$, singular ones included. Hence\n$$V\\operatorname{Im}F=-\\tfrac12\\int\\csc^2\\frac{\\theta-\\phi}2\\,d\\mu_x(\\phi)\\le-\\tfrac12$$\nalmost everywhere, because $\\csc^2\\ge1$ and $\\mu_x$ is a probability measure; and everywhere, because $F$ is smooth there.",
      "finding": "M2"
+    },
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R3",
+     "title": "Revised passage (R3)",
+     "body": "**Replace** “On each smaller angular interval, the boundary value of the [[std-herglotz|Herglotz kernel]] gives”\n**by** “The Abel means $F_r(x,\\theta)=\\int\\frac{1+re^{i(\\theta-\\phi)}}{1-re^{i(\\theta-\\phi)}}\\,d\\mu_x(\\phi)$ converge to $F$ in $\\mathcal D'$ as $r\\uparrow1$. On $U\\times J'$, for $J'\\Subset J$, they converge boundedly and pointwise, for almost every $x$, to $i\\int\\cot\\frac{\\theta-\\phi}2\\,d\\mu_x(\\phi)$; by dominated convergence $F$ equals this function there. Thus on each smaller angular interval”",
+     "note": "",
+     "state": "awaiting re-audit"
     }
    ],
    "read_at": [],
@@ -1869,6 +1950,15 @@
      "title": "Invariance of $\\mathrm{WF}_A(u)$ and the fixed cutoff",
      "body": "*Flow-invariance.* The maps $\\varphi_t$ are analytic diffeomorphisms and $\\varphi_t^*u=u$; the covariance of $\\mathrm{WF}_A$ gives the invariance at once. No analytic theorem on propagation of singularities is needed; the manuscript's wording at this point is too brief.\n\n*The fixed, non-analytic base cutoff $\\chi$.* The criterion asks only for a sequence that is bounded in $\\mathcal E'$ and equal to $u$ near the point; the decay inside the cone comes entirely from the $\\theta$ direction. Hence $\\chi$ need not be analytic.",
      "finding": "M3"
+    },
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R2",
+     "title": "Revised passages (R2)",
+     "body": "**Replace** “The analytic-wavefront criterion proves the claimed half-cone inclusion. The fixed base cutoff creates no problem, since only its $L^1$ bound against the bounded coefficients is used.”\n**by** “The analytic-wavefront criterion [[[w15|15, Proposition B.2]]] (Hörmander, ALPDO I, Definition 8.4.3) proves the claimed half-cone inclusion. The criterion asks only for a sequence bounded in $\\mathcal E'$ and equal to $u$ near the point; the decay in the cone $\\xi_\\theta\\le-c|\\xi|$ comes from the angular cutoffs alone. Hence the fixed base cutoff $\\chi$ need not be analytic: only its $L^1$ bound against the bounded coefficients is used.”\n\n**Replace** “Analytic elliptic regularity for $X$ gives $\\mathrm{WF}_A(u)\\subset\\{\\xi(X)=0\\}$. Since $Xu=0$, this wavefront set is invariant under cotangent transport.”\n**by** “Analytic microlocal elliptic regularity for $X$ ([[[w15|15, Appendix C]]]; Hörmander, ALPDO I, Theorem 8.6.1) gives $\\mathrm{WF}_A(u)\\subset\\{\\xi(X)=0\\}$. Each $\\varphi^g_t$ is an analytic diffeomorphism and $(\\varphi^g_t)^*u=u$; since the analytic wavefront set is covariant under analytic diffeomorphisms [[[w15|15, Appendix C]]], $\\mathrm{WF}_A(u)$ is invariant under cotangent transport. No theorem on the propagation of singularities is needed.”\n\n**Replace** “The projection of the analytic wavefront set is the analytic singular support, so $u$ is analytic near $z$.”\n**by** “Where $\\mathrm{WF}_A(u)$ has no covector over a neighbourhood of $z$, $u$ is analytic there ([[[w15|15, Section 2.3]]]; Hörmander, ALPDO I, Theorem 8.4.5); only this direction is used. So $u$ is analytic near $z$. The smooth counterpart of (3.2) is [[[w2|2, Corollary 4.3]]].”\n\n**Add**, where the angular cutoffs are chosen: “Such cutoffs exist by Hörmander, ALPDO I, Theorem 1.4.2.”",
+     "note": "Appendix C of [[[w15|15]]] does not number its rules. The numbers in Hörmander's book are given as the audit gives them; the audit reached them through [[[w15|15]]], not through the book, which neither the audit nor this repair opened.",
+     "state": "awaiting re-audit"
     }
    ],
    "read_at": [],
@@ -1950,6 +2040,15 @@
      "title": "The analytic stable curve; invariance as a pointwise identity",
      "body": "The Poincaré map of an analytic flow is analytic, and the [[std-stable|local stable curve]] of an analytic hyperbolic fixed point is analytic (standard; not cited in the manuscript). $u$ is analytic on a neighbourhood of $\\Gamma$ and on its flow saturation, so $u(q)=u(\\varphi_tq)$ is a pointwise identity between analytic functions; from it, $u=c:=u(p)$ on $W^s_{\\mathrm{loc}}$ and at every point of $W^u(\\Gamma)$ that falls in the analytic region. The argument is unchanged for negative multipliers (the inverse-hyperbolic case) and for complex-valued $u$.",
      "finding": "M4"
+    },
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R2",
+     "title": "Revised passages (R2)",
+     "body": "**Replace** “Analyticity propagates along flow images, since $u$ is flow invariant and each flow map is analytic.”\n**by** “Since $u$ is flow invariant and each flow map is analytic, $u$ is analytic on the flow saturation of a neighbourhood of $\\Gamma$; there the invariance $u(q)=u(\\varphi^g_tq)$ is a pointwise identity between analytic functions.”\n\n**Replace** “Its [[std-stable|local stable curve]] is analytic;”\n**by** “Its local stable curve is analytic, by the analytic stable manifold theorem for hyperbolic fixed points of real-analytic maps;”\n\n**Replace** “Invariance and convergence to $\\Gamma$ imply $u=c$ on the local stable curve and on every global unstable arc meeting this analytic neighborhood.”\n**by** “Invariance and convergence to $\\Gamma$ imply $u=c$ on the local stable curve and at every point of a global unstable arc that lies in this analytic neighborhood.”\n\n**Add** after the identity-theorem argument: “The argument is unchanged for negative multipliers, where the points $q_n$ may alternate between the two sides of the stable curve, and for complex-valued $u$.”\n\n**Add**, as an alternative to the last step, which then needs neither [[w15-d2|(2.8)]] nor [[[w15|15, Proposition D.2]]]: “Suppose $u=c$ on a product chart $U\\times J$. For almost every $x\\in U$ the fibre Herglotz function $F_x(w)=1+2\\sum_{k\\ge1}a_k(x)w^k$ has the constant boundary value $1+2c$ on the arc $J$, hence is constant, $F_x\\equiv1+2c$. Since $F_x(0)=1$, $c=0$ and $a_k(x)=0$ for all $k$. So $u=0$ over $U$, hence on the flow saturation of $\\pi^{-1}(U)$, which by Hopf–Rinow meets every fibre in a nonempty open set; the same argument then gives $a_k=0$ almost everywhere on $M$.”",
+     "note": "Analyticity is still needed earlier, in the accumulation-of-zeros argument at the homoclinic. The alternative last step is blind review A's (AUDIT.md §8.3, item 4), checked by the audit.",
+     "state": "awaiting re-audit"
     }
    ],
    "read_at": [],
@@ -2035,6 +2134,15 @@
      "title": "Transversality; the lift to the orientation cover",
      "body": "Theorem A of [[[w6|6]]] gives homoclinic orbits in every branch. That the homoclinic is transverse is Kupka–Smale condition (ii), applied with $\\gamma=\\eta$, and should be attributed to it.\n\n[[[w6|6]]] itself reduces to the orientable case by a double cover, so the lifting argument of the manuscript is redundant; it is correct: the lift of a Kupka–Smale metric is Kupka–Smale (the multipliers of lifted orbits are those downstairs or their squares, and roots of unity are excluded by (i)), and hyperbolicity and the index inequality lift.",
      "finding": "M11"
+    },
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R1",
+     "title": "Proof, repaired (R1)",
+     "body": "Let $\\mathcal U\\subset\\mathcal C$ be a nonempty open set. Since $\\mathcal C$ is open in $\\mathrm{Met}^\\infty(M)$ (§2.1), so is $\\mathcal U$.\n\n*Choice of $g_0$.* By the [[r1-generic|repair lemma]] the set $\\mathcal G$ of smooth Kupka–Smale metrics with nonzero twist at every elliptic closed orbit is residual in $\\mathrm{Met}^\\infty(M)$; so is the Li–Staffa set of [[[w11-thm11|11, Theorem 1.1]]]. Their intersection is residual, hence dense, and it meets $\\mathcal U$. Choose $g_0\\in\\mathcal U\\cap\\mathcal G$ in the Li–Staffa set. The metric $g_0$ is smooth, and nothing below leaves the smooth category before the analytic approximation of the last step.\n\n*A closed geodesic with a negative compact index variation.* Since $g_0\\in\\mathcal U\\subset\\mathcal C$ admits a base-equidistributed sequence of closed geodesics [[[w11-thm11|11, Theorem 1.1]]], [[cor-3-2|Corollary 3.2]] gives a closed geodesic $\\gamma$ of $g_0$ with conjugate points along its complete geodesic, so that $I_\\gamma(b,b)<0$ in [[def-index|(2.2)]] for some $b\\in C^\\infty_c(\\mathbb R)$. By §2.1 this strict inequality persists, with the same $b$ on the same compact time interval, for the geodesics whose initial vectors lie in a neighbourhood $V$ of $\\dot\\gamma(0)$, and under $C^2$-small changes of the metric.\n\nIf $M$ is nonorientable, pass at once to the [[step-double-cover|orientation double cover]] $\\pi:\\widehat M\\to M$, and replace $g_0$, $\\gamma$, $b$ and $V$ by their lifts; the next two steps then take place on $\\widehat M$. The lift $\\hat g_0$ is smooth and belongs to $\\mathcal G$ on $\\widehat M$: a closed orbit of $\\hat g_0$ projects to a closed orbit of $g_0$, and its return map is conjugate by $d\\pi$ to the return map of the projected orbit or of its double, so its multipliers are those of a closed orbit of $g_0$, and its twist coefficient, if it is elliptic, is that of a closed orbit of $g_0$ or twice it; and $\\pi$ maps stable and unstable manifolds of lifted orbits locally diffeomorphically onto those of the projected orbits, so transversality is preserved. The lifted variation is a negative compact index variation along the lift of $\\gamma$.\n\n*A hyperbolic closed orbit $\\Gamma$ with a negative compact index variation.* By item 1 of $\\mathcal G$, $\\gamma$ is hyperbolic or elliptic. If it is hyperbolic, let $\\Gamma=\\gamma$. If it is elliptic, its multipliers are not roots of unity and its twist coefficient is nonzero, and arbitrarily near $\\dot\\gamma(0)$ there are hyperbolic closed orbits with transverse homoclinic orbits: the [[r1-elliptic|elliptic-branch statement]] ([[ref-contreras-2010|Contreras 2010]], proof of Theorem C, p. 770, from the theory of Kupka–Smale twist maps, [[ref-le-calvez-1991|Le Calvez 1991]], pp. 33–34). They can be taken among the minimizing Birkhoff orbits of the Poincaré map, which accumulate on the fixed point [[[w6|6, Introduction, p. 4 of arXiv v2]]]. Let $\\Gamma$ be one of them that meets $V$. In both cases $\\Gamma$ has a negative compact index variation.\n\n*A transverse homoclinic.* $\\Gamma$ is a hyperbolic closed geodesic of the smooth Kupka–Smale metric $g_0$ (or $\\hat g_0$) on a closed surface. By [[[w6-homoclinic|6, Theorem A]]] it has homoclinic orbits, and by item 2 of $\\mathcal G$, which is Kupka–Smale condition (ii) with $\\gamma=\\eta$, they are transverse ([[r1-homoclinic|Theorem A for smooth metrics]]). In the elliptic case the twist-map statement has already given a transverse homoclinic; either source suffices there. Theorem A is applied to a smooth metric only.\n\n*Analytic approximation.* Since $\\mathcal U$ is open, there are a finite $r\\ge2$ and $\\delta>0$ such that every smooth metric $g$ with $\\|g-g_0\\|_{C^r}<\\delta$ lies in $\\mathcal U$. Shrinking $\\delta$, every such $g$ (or its lift) has a hyperbolic continuation of $\\Gamma$, a continuation of the chosen transverse homoclinic orbit, and the strict index inequality: these persist under $C^1$-small changes of the geodesic vector field and $C^0$-small changes of the curvature, both controlled by $\\|g-g_0\\|_{C^2}$. Now proceed as the draft does, with $g_0$ in place of $g_1$. Choose the compatible real-analytic structure and embedding $\\iota:M\\hookrightarrow\\mathbb R^N$ supplied by [[[w16-thm1|16, Section 8, Theorem 1]]]; the smooth functions $a_{jk}(x)=g_0(P_xe_j,P_xe_k)$ satisfy $g_0=\\sum_{j,k}a_{jk}\\,d\\iota_j\\otimes d\\iota_k$; approximate them in $C^r$ by symmetric analytic coefficients, using [[[w16-thm2|16, Section 8, Theorem 2(a), (d)]]]. The resulting analytic tensor $g_2$ is a metric with $\\|g_2-g_0\\|_{C^r}<\\delta$, so $g_2\\in\\mathcal U$, and $g_2$, or in the nonorientable case its lift (the approximation is made downstairs and pulled back), has a hyperbolic closed orbit with a negative compact index variation and a transverse homoclinic. [[prop-3-4|Proposition 3.4]] gives rigidity for $g_2$ or its orientation lift; in the latter case every measure in $\\mathcal P_{g_2}$ has the equal-sheet probability lift used in [[lem-3-1|Lemma 3.1]], so rigidity descends. Thus $g_2\\in\\mathcal U$ has $\\mathcal P_{g_2}=\\{m_{g_2}\\}$.",
+     "note": "This proof does not use [[[w1|1]]]: the nondegeneracy of all closed geodesics is part of $g_0\\in\\mathcal G$. It does not use a $C^r$ metric with $r<\\infty$ anywhere before the analytic approximation, and it uses no statement of the form \"residual in $C^r$, hence there is a smooth such metric\".",
+     "state": "awaiting re-audit"
     }
    ],
    "read_at": [],
@@ -2123,6 +2231,15 @@
      "title": "Joint continuity of the endpoint map",
      "body": "The endpoints $(v_h^-,v_h^+)$ depend continuously on $(h,v)$ jointly, by uniform quasi-geodesicity: uniform quasi-geodesic constants and the [[std-morse-lemma|Morse lemma]]. The whole continuity statement of the lemma rests on this.",
      "finding": "M6"
+    },
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R4",
+     "title": "Added lemma (R4)",
+     "body": "**Add** before the proof of Lemma 4.1:\n\n“*Lemma.* For metrics $h$ near $g$ without conjugate points and $v\\in S_h\\widetilde M$, the endpoints $(v_h^-,v_h^+)$ depend jointly continuously on $(h,v)$.\n\n*Proof.* By the uniform comparison of the metrics and global minimization, the lifted geodesics are uniform quasi-geodesics for the fixed hyperbolic metric. The [[std-morse-lemma|Morse lemma]] gives uniform tracking, and hence continuity of the ideal endpoints under local uniform convergence of geodesics and metrics.”\n\nThe proof of Lemma 4.1 then uses this lemma where it says “continuous dependence of ideal endpoints”.",
+     "note": "",
+     "state": "awaiting re-audit"
     }
    ],
    "read_at": [],
@@ -2246,6 +2363,15 @@
      "title": "Three bookkeeping points",
      "body": "*The convention for $i$.* $i$ counts ordered pairs of crossing unoriented lines, modulo deck transformations; a self-crossing therefore counts twice. This is Bonahon's convention: $i(c,c)=2\\times{}$the number of self-crossings.\n\n*Uniqueness of the lifted crossing in [[step-4-10|(4.10)]].* For $s<\\operatorname{inj}/3$, two segments of length $s$ that cross twice bound a loop of length $<2\\operatorname{inj}$, hence contractible; lifting gives two geodesics between two points of $\\widetilde M$, which is impossible. So the lifted crossing is unique.\n\n*The approximate identity.* $\\int K_\\varepsilon(x,y)\\,dA(y)\\to1$ uniformly; it is not exactly $1$. Frames are chosen on a finite cover with Lebesgue number $>\\varepsilon$. The $O(\\varepsilon)$ error is controlled because $\\iint K_\\varepsilon\\,d\\nu\\,d\\nu=\\iint K_\\varepsilon\\,dA\\,dA$ is bounded.",
      "finding": "M7"
+    },
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R5",
+     "title": "Added remarks (R5)",
+     "body": "**Add** at the start of the proof: “Here $i$ counts ordered pairs of crossing unoriented lines modulo deck transformations; this is Bonahon's convention, under which $i(c,c)$ is twice the number of self-crossings of a closed curve $c$.”\n\n**Add** after [[step-4-10|(4.10)]]: “The lifted crossing is unique: two segments of length $s<\\mathrm{inj}_g(M)/3$ that crossed twice would bound a loop of length less than $2\\,\\mathrm{inj}_g(M)$, hence a contractible one, and would lift to two geodesics between two points of $\\widetilde M$.”\n\n**Add** where the limit is identified: “Note that $\\int K_\\varepsilon(x,y)\\,dA(y)\\to1$ uniformly in $x$; it is not exactly $1$. The local frames are taken on a finite cover with Lebesgue number larger than $\\varepsilon$. The error $O(\\varepsilon)$ from parallel transport is controlled because $\\iint K_\\varepsilon\\,d\\nu\\,d\\nu=\\iint K_\\varepsilon\\,dA\\,dA$ is bounded.”",
+     "note": "",
+     "state": "awaiting re-audit"
     }
    ],
    "read_at": [],
@@ -2652,7 +2778,17 @@
    "statement": "F. Bonahon, *The geometry of Teichmüller space via geodesic currents*, Invent. Math. **92** (1988), 139–162. doi:10.1007/BF01393996.",
    "where": "References, p. 13",
    "url": "https://doi.org/10.1007/BF01393996",
-   "parts": [],
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R9",
+     "title": "Revised citation of §4 (R9)",
+     "body": "**Replace** “We use Bonahon’s density theorem and intersection pairing [[[w3-currents|3, Propositions 2–3]]]:”\n**by** “We use Bonahon’s density theorem and intersection pairing [[[w3-currents|3, Propositions 2–3]]] (in Bonahon's 1986 paper, density is Proposition 4.4 and continuity of the intersection form is Proposition 4.5):”\n**and add** to the references: F. Bonahon, *Bouts des variétés hyperboliques de dimension 3*, Ann. of Math. (2) **124** (1986), no. 1, 71ff. doi:10.2307/1971388.",
+     "note": "The numbers 4.4 and 4.5 are those the audit read in an English translation; that Propositions 2–3 of [3] are these statements remains for the author to confirm (Priority 4), so the draft's numbers are kept. The data of the 1986 paper are those of its Crossref record, which gives the first page only. Optionally (repair plan): Bonahon's continuity proof already passes to the oriented double cover, so the separate nonorientable reduction of §4 may be shortened to a remark.",
+     "state": "awaiting re-audit"
+    }
+   ],
    "about": [],
    "uses": [],
    "read_at": [],
@@ -2741,7 +2877,24 @@
    "statement": "G. Contreras and F. Oliveira, *Birkhoff program for geodesic flows of surfaces and applications: homoclinics*, J. Dynam. Differential Equations **37** (2025), 2111–2155. doi:10.1007/s10884-024-10349-8. Preprint: *Homoclinic orbits for geodesic flows of surfaces*, arXiv:2205.14848v2.",
    "where": "References, p. 13",
    "url": "https://arxiv.org/abs/2205.14848",
-   "parts": [],
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R9",
+     "title": "Revised entry (R9)",
+     "body": "[6] G. Contreras and F. Oliveira, *Birkhoff program for geodesic flows of surfaces and applications: homoclinics*, J. Dynam. Differential Equations **37** (2025), no. 3, 2111–2155. doi:10.1007/s10884-024-10349-8. Preprint: arXiv:2205.14848v2, listed on arXiv as *Homoclinics for geodesic flows of surfaces*; the PDF of v2 is itself titled *Homoclinic orbits for geodesic flows of surfaces*.",
+     "note": "Checked: the volume, issue and pages in the Crossref record of the DOI agree with the draft. The repair plan says the draft quotes the title of v1; in fact the draft quotes the title printed on the PDF of v2, and the arXiv listing gives the other title. The published article itself was not opened.",
+     "state": "awaiting re-audit"
+    },
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R1",
+     "title": "Read for repair R1",
+     "body": "**Copy opened.** arXiv:2205.14848v2 (PDF, 51 pages; also its HTML version).\n\n**Read.** p. 2: the definition of homoclinic and heteroclinic points, the definition of Kupka–Smale ((i) multipliers of every periodic orbit not roots of unity; (ii) heteroclinic intersections of hyperbolic orbits transversal), the genericity sentence for $C^r$, $r\\ge2$, citing Contreras–Paternain Theorem 2.5, and **Theorem A** (for a Kupka–Smale Riemannian metric on a closed surface, every hyperbolic closed geodesic has homoclinic orbits in all components of $W^s\\setminus\\gamma$ and $W^u\\setminus\\gamma$); p. 4: the Birkhoff normal form at an elliptic orbit, twist residual for $C^r$, $r\\ge5$, and Kupka–Smale twist maps having hyperbolic minimizing orbits with homoclinics for rational rotation numbers in an interval, accumulating on the fixed point (citing Le Calvez 1990, Zehnder 1973, Genecand 1993); p. 6: the reduction of Theorem A to orientable surfaces by a double cover; the reference list.\n\n**What it supplies to the repair.** Theorem A, applied to a smooth metric only; the minimizing Birkhoff orbits of the elliptic branch.\n\n**Not read.** The published version (not opened: the publisher’s page asks for a login); the three twist-map references the introduction cites."
+    }
+   ],
    "about": [],
    "uses": [],
    "read_at": [],
@@ -2888,7 +3041,17 @@
    "statement": "X. Li and B. Staffa, *On the equidistribution of closed geodesics and geodesic nets*, Trans. Amer. Math. Soc. **376** (2023), 8825–8855. arXiv:2205.13694v3.",
    "where": "References, p. 13",
    "url": "https://arxiv.org/abs/2205.13694",
-   "parts": [],
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R9",
+     "title": "Revised entry (R9)",
+     "body": "[11] X. Li and B. Staffa, *On the equidistribution of closed geodesics and geodesic nets*, Trans. Amer. Math. Soc. **376** (2023), no. 12, 8825–8855. doi:10.1090/tran/9028. arXiv:2205.13694v3.",
+     "note": "Checked: the DOI (Crossref; published online 2023-09-29, with no volume or pages in the record); the DOI resolves to the address of volume 376, no. 12 (2023) on the AMS site, whose page refused automated access. The page range 8825–8855 is the draft's and could not be confirmed.",
+     "state": "awaiting re-audit"
+    }
+   ],
    "about": [],
    "uses": [],
    "read_at": [],
@@ -2948,7 +3111,17 @@
    "statement": "E. Mamani and R. Ruggiero, *Density of expansivity for geodesic flows of compact higher genus surfaces without conjugate points*, Bull. Braz. Math. Soc. (N.S.) **56** (2025), article 39. doi:10.1007/s00574-025-00463-6. arXiv:2409.15768.",
    "where": "References, p. 14",
    "url": "https://arxiv.org/abs/2409.15768",
-   "parts": [],
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R9",
+     "title": "Added reference (R9)",
+     "body": "**Add** to the references, and cite it next to [13] in §4.1: L. W. Green, *Surfaces without conjugate points*, Trans. Amer. Math. Soc. **76** (1954), no. 3, 529–546. doi:10.1090/S0002-9947-1954-0063097-3.",
+     "note": "The draft already says that [13, Proposition A.1] is in the published version only. The data of Green's paper are those of its Crossref record.",
+     "state": "awaiting re-audit"
+    }
+   ],
    "about": [],
    "uses": [],
    "read_at": [],
@@ -3008,7 +3181,17 @@
    "statement": "A. Strohmaier and E. Witten, *Analytic states in quantum field theory on curved spacetimes*, Ann. Henri Poincaré **25** (2024), 4543–4590. doi:10.1007/s00023-024-01419-0.",
    "where": "References, p. 14",
    "url": "https://doi.org/10.1007/s00023-024-01419-0",
-   "parts": [],
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R9",
+     "title": "Revised citation of §2.3 (R9)",
+     "body": "**Replace** “the characterization of analytic singular support stated in [[[w15-wf|15, Section 2.3 and Appendix C]]]”\n**by** “the characterization of analytic singular support stated in [15, Section 2.3 and Appendix C (whose statements are not numbered)]”.",
+     "note": "",
+     "state": "awaiting re-audit"
+    }
+   ],
    "about": [],
    "uses": [],
    "read_at": [],
@@ -3072,7 +3255,17 @@
    "work": "w1",
    "part": "Quoted from other papers",
    "said": "cited",
-   "parts": [],
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R1",
+     "title": "Revised sentence of §2.3 (R1)",
+     "body": "**Delete** the sentence on the bumpy metric theorem and [[[w1|1]]]. The repaired proof of [[prop-3-5|Proposition 3.5]] does not use it: the nondegeneracy of every closed geodesic, iterates included, is part of Kupka–Smale condition (i), which the metrics of the [[r1-generic|repair lemma]] satisfy.",
+     "note": "",
+     "state": "awaiting re-audit"
+    }
+   ],
    "read_at": [],
    "audit": {
     "status": "NOT CHECKED",
@@ -3442,7 +3635,17 @@
    "work": "w6",
    "part": "Quoted from other papers",
    "said": "cited",
-   "parts": [],
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R1",
+     "title": "Revised sentence of §2.3 (R1)",
+     "body": "**Replace** “We also use the following finite-regularity statements from [6, Theorem A and the discussion on p. 4 of arXiv version 2]. For every finite $r\\ge5$, a residual set of $C^r$ surface metrics is Kupka–Smale and has nonzero Birkhoff twist coefficient at every elliptic periodic orbit.”\n**by** “Smooth metrics that are Kupka–Smale and have nonzero Birkhoff twist coefficient at every elliptic closed orbit form a residual subset of $\\mathrm{Met}^\\infty(M)$ ([[ref-contreras-2010|Contreras 2010]], Theorem C(i) with $k=\\infty$; see the [[r1-generic|repair lemma]] for the passage from finite regularity).”",
+     "note": "",
+     "state": "awaiting re-audit"
+    }
+   ],
    "read_at": [
     {
      "id": "ref-contreras-paternain",
@@ -3504,7 +3707,17 @@
    "work": "w6",
    "part": "Quoted from other papers",
    "said": "cited",
-   "parts": [],
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R1",
+     "title": "Revised sentence of §2.3 (R1)",
+     "body": "**Replace** “For such Kupka–Smale metrics, hyperbolic periodic orbits accumulate on every elliptic twist orbit.”\n**by** “For such a metric, arbitrarily near every elliptic closed orbit there are hyperbolic closed orbits with transverse homoclinic orbits ([[ref-contreras-2010|Contreras 2010]], proof of Theorem C, p. 770, from the theory of Kupka–Smale twist maps, [[ref-le-calvez-1991|Le Calvez 1991]], pp. 33–34); they can be taken among the minimizing Birkhoff orbits of the Poincaré map [[[w6|6, Introduction, p. 4 of arXiv version 2]]].”",
+     "note": "",
+     "state": "awaiting re-audit"
+    }
+   ],
    "read_at": [],
    "audit": {
     "status": "VERIFIED",
@@ -3551,7 +3764,17 @@
    "work": "w6",
    "part": "Quoted from other papers",
    "said": "cited",
-   "parts": [],
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R1",
+     "title": "Revised sentence of §2.3 (R1)",
+     "body": "**Replace** “Every hyperbolic closed geodesic of a Kupka–Smale surface metric has a transverse homoclinic.”\n**by** “Every hyperbolic closed geodesic of a smooth Kupka–Smale metric on a closed surface has homoclinic orbits [6, Theorem A]; they are transverse when, as here, Kupka–Smale condition (ii) is imposed also for $\\gamma=\\eta$.”",
+     "note": "",
+     "state": "awaiting re-audit"
+    }
+   ],
    "read_at": [],
    "corrections": [
     {
@@ -3658,7 +3881,17 @@
    "work": "w8",
    "part": "Quoted from other papers",
    "said": "cited",
-   "parts": [],
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R7",
+     "title": "Added comparisons in §1.1 (R7)",
+     "body": "**Add** to §1.1, after the paragraph on Han's theorem:\n\n“Han's theorem does not assume reversal symmetry; [[thm-1-2|Theorem 1.2]] does, and must: without it, uniqueness fails on a nonempty open subset of $\\mathcal C$. If $A$ is a KAM invariant set around the oriented orbit of an elliptic closed geodesic with nonzero twist, disjoint from its reversal $RA$, then $(1+\\mathbf 1_A-\\mathbf 1_{RA})\\,m_g$ is an invariant probability measure with normalized area projection other than $m_g$. Neither result implies the other. The construction of §2.2 is the one of [[[w8-sec23|8, Section 2.3]]]. Together with Han's theorem, the ergodicity of the geodesic flow of closed surfaces with $\\chi<0$ and nonpositive curvature proved by Rodriguez Hertz, Rodriguez Hertz and Wu (arXiv:2610.27697) gives uniqueness for those surfaces. The question behind Han's theorem is a conjecture of Katok, Knieper and Weiss. The rigidity of even invariant distributions on $S^2$ used in [[cor-6-1|Corollary 6.1]] goes back to Flaminio (1992) in positive curvature. In higher dimensions, De Rosa and Halavati (arXiv:2610.18599) prove Grassmannian equidistribution in dimensions $3\\le d\\le6$ for hypersurfaces stationary for anisotropic integrands, for every fixed Riemannian metric, by perturbing the integrand rather than the metric.”",
+     "note": "",
+     "state": "awaiting re-audit"
+    }
+   ],
    "read_at": [
     {
      "id": "ref-kkw-1991",
@@ -3936,7 +4169,17 @@
    "work": "w12",
    "part": "Quoted from other papers",
    "said": "cited",
-   "parts": [],
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R6",
+     "title": "Revised passage of §1.1 (R6)",
+     "body": "**Delete** “Liu and Liu [12, the paragraph following Theorem 1.2] explicitly observe that their reversible Finsler result extends to all even functions on the unit cotangent bundle.”\n**and replace** “Neither statement supplies genericity within the subspace of Riemannian metrics.”\n**by** “This statement does not supply genericity within the subspace of Riemannian metrics.”",
+     "note": "The cited version of [[[w12|12]]] states all its theorems for test functions on the surface; no passage on even functions on the unit cotangent bundle was found in it.",
+     "state": "awaiting re-audit"
+    }
+   ],
    "read_at": [],
    "corrections": [
     {
@@ -5427,6 +5670,15 @@
      "title": "The $a_k$ depend on the frame",
      "body": "The $a_k$ depend on the local frame by a phase $e^{ik\\alpha(x)}$: they are the local-frame expressions of sections of $\\Omega_k$. The manuscript leaves this implicit.",
      "finding": "M2"
+    },
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R3",
+     "title": "Added sentence (R3)",
+     "body": "**Add** after (2.5): “The $a_k$ are the expressions, in a local frame, of sections of $\\Omega_k$: a change of frame multiplies $a_k$ by a phase $e^{ik\\alpha(x)}$.”",
+     "note": "",
+     "state": "awaiting re-audit"
     }
    ],
    "read_at": [],
@@ -5488,6 +5740,15 @@
      "title": "The endpoint equations",
      "body": "Write $u=\\sum_{k\\ge1}\\mu_k$. Then\n$$(Xu)_k=\\begin{cases}(X\\mu)_k=0,&k\\ge2,\\\\[2pt] \\eta_-\\mu_2=-\\eta_+\\mu_0=-\\eta_+1=0,&k=1\\quad(\\text{uses }\\mu_0\\equiv1),\\\\[2pt] \\eta_-\\mu_1=0,&k=0\\quad(\\text{uses }\\mu_1=0,\\ \\text{i.e. }R\\text{-invariance}),\\\\[2pt] 0,&k<0.\\end{cases}$$\nSo $Xu=0$ and $F=1+2u$ is invariant. Both hypotheses are used: that the zeroth mode is constant and that the odd modes vanish. The manuscript writes out only the endpoint equation for $k=1$; the one for $k=0$ is covered by \"odd modes vanish\".\n\nThe positive-frequency projection is a well-defined distribution: the fibrewise Szegő projection is continuous on $C^\\infty(SM)$, hence defined on $\\mathcal D'(SM)$ by duality.",
      "finding": "M1"
+    },
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R3",
+     "title": "Revised passage (R3)",
+     "body": "**Replace** “the only endpoint equation is $\\eta_-\\mu_2=-\\eta_+1=0$, and all other nonpositive modes of $Xu$ vanish.”\n**by** “there are two endpoint equations. At mode $1$, $(Xu)_1=\\eta_-\\mu_2=-\\eta_+\\mu_0=-\\eta_+1=0$, which uses that the zeroth mode is constant. At mode $0$, $(Xu)_0=\\eta_-\\mu_1=0$, which uses that the first mode vanishes, that is, reversal symmetry. All negative modes of $Xu$ vanish.”",
+     "note": "",
+     "state": "awaiting re-audit"
     }
    ],
    "read_at": [],
@@ -5989,6 +6250,15 @@
      "title": "\"Cross if and only if endpoints alternate\"",
      "body": "Between two points of the universal cover there is a unique geodesic; hence lifted geodesics are globally minimizing, embedded, and meet at most once. Bi-Lipschitz comparison with the hyperbolic metric and the [[std-morse-lemma|Morse lemma]] give uniform quasi-geodesics, with endpoints. Linked endpoints force an intersection (Jordan). Conversely, a crossing with a shared endpoint would give two rays from one point with the same endpoint, contradicting the divergence of rays (Green; [[[w13-a1|13, Prop. A.1]]]); and a crossing with unlinked distinct endpoints would force a second intersection. Neither nonpositive curvature nor the absence of focal points is used.",
      "finding": "M5"
+    },
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R4",
+     "title": "Revised passage (R4)",
+     "body": "**Replace** “In particular, distinct lifted $g$-geodesics meet at most once, and they cross precisely when their endpoints alternate.”\n**by** “Since the geodesic between two points of $\\widetilde M$ is unique, distinct lifted $g$-geodesics meet at most once. Lines whose endpoints alternate cross, by the Jordan curve theorem in the disc. Conversely, two lines that cross and share an endpoint would give two rays from the crossing point with the same endpoint, contrary to the divergence of rays ([[[w13-a1|13, Proposition A.1 in the published version]]]; Green (1954)); and two lines that cross with distinct endpoints that do not alternate would have to cross a second time. So distinct lifted geodesics cross precisely when their endpoints alternate.”",
+     "note": "",
+     "state": "awaiting re-audit"
     }
    ],
    "read_at": [
@@ -6858,7 +7128,17 @@
    ],
    "part": "§1 Introduction",
    "source": "audit",
-   "parts": [],
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R8",
+     "title": "Revised passage of §1.1 (R8)",
+     "body": "**Replace** “For any fixed higher-genus metric without focal points, individual periodic measures can already approximate Liouville measure:”\n**by** “For a fixed higher-genus metric without focal points, one expects that individual periodic measures approximate Liouville measure:”\n\n**and replace** “Periodic approximation downstairs therefore lifts to Liouville approximation upstairs. In particular, the negative-curvature and nonpositive-curvature cases are included among these existing consequences.”\n**by** “Periodic approximation downstairs should then lift to Liouville approximation upstairs; we do not prove this and do not use it. For negative curvature the conclusion is classical.”",
+     "note": "What a proof would need: density of periodic measures for flows with specification, the behaviour of the semi-conjugacy on measures, and the nullity of the strips.",
+     "state": "awaiting re-audit"
+    }
+   ],
    "read_at": [],
    "audit": {
     "status": "NOT CHECKED",
@@ -7011,7 +7291,8 @@
     "uncited": null,
     "finding": {
      "cls": "gap",
-     "state": "open"
+     "state": "repaired, awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit"
@@ -7046,7 +7327,8 @@
     "uncited": null,
     "finding": {
      "cls": "error",
-     "state": "open"
+     "state": "repaired, awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit"
@@ -7081,7 +7363,8 @@
     "uncited": null,
     "finding": {
      "cls": "omission",
-     "state": "open"
+     "state": "repaired, awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit"
@@ -7118,7 +7401,8 @@
     "uncited": null,
     "finding": {
      "cls": "omission",
-     "state": "open"
+     "state": "repaired, awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit"
@@ -7154,7 +7438,8 @@
     "uncited": null,
     "finding": {
      "cls": "omission",
-     "state": "open"
+     "state": "repaired, awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit"
@@ -7190,7 +7475,8 @@
     "uncited": null,
     "finding": {
      "cls": "omission",
-     "state": "open"
+     "state": "repaired, awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit"
@@ -7225,7 +7511,8 @@
     "uncited": null,
     "finding": {
      "cls": "omission",
-     "state": "open"
+     "state": "repaired, awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit"
@@ -7260,7 +7547,8 @@
     "uncited": null,
     "finding": {
      "cls": "omission",
-     "state": "open"
+     "state": "repaired, awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit"
@@ -7298,7 +7586,8 @@
     "uncited": null,
     "finding": {
      "cls": "omission",
-     "state": "open"
+     "state": "repaired, awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit"
@@ -7334,7 +7623,8 @@
     "uncited": null,
     "finding": {
      "cls": "omission",
-     "state": "open"
+     "state": "repaired, awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit"
@@ -7366,7 +7656,8 @@
     "uncited": null,
     "finding": {
      "cls": "omission",
-     "state": "open"
+     "state": "open",
+     "verdict": null
     }
    },
    "section": "audit"
@@ -7401,7 +7692,8 @@
     "uncited": null,
     "finding": {
      "cls": "omission",
-     "state": "open"
+     "state": "open",
+     "verdict": null
     }
    },
    "section": "audit"
@@ -7438,7 +7730,8 @@
     "uncited": null,
     "finding": {
      "cls": "omission",
-     "state": "open"
+     "state": "repaired, awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit"
@@ -8098,7 +8391,15 @@
    "uses": [],
    "url": null,
    "source": "audit",
-   "parts": [],
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R1",
+     "title": "Read for repair R1",
+     "body": "**Copy opened.** the preprint PDF on the second author’s web page (39 pages; its page numbers, not the journal’s).\n\n**Read.** §2, pp. 8–12: $\\mathcal G^r$, the $C^r$ metrics with the $C^r$ topology, $r\\ge2$; Theorem 2.1 ([[w1-bumpy|bumpy]] metrics, $2\\le r\\le\\infty$); Corollary 2.2; Theorem 2.3 (Klingenberg–Takens); Theorem 2.4; **Theorem 2.5** and its proof, in which the sets $H^r(N)$ and $K^r(N)$ of metrics satisfying the conditions on closed geodesics of period $\\le N$ and on pieces $W^s_N,W^u_N$ of invariant manifolds are shown to be open and dense in $\\mathcal G^r$; Lemma 2.6. §3, pp. 13–14: Birkhoff normal form 3.1; Proposition 3.2 (Le Calvez); Proposition 3.3 and its proof. The introduction, pp. 1–7.\n\n**What it supplies to the repair.** For every finite $r$, $C^r$-openness and $C^r$-density of the conditions on orbits of period $\\le N$ and on compact pieces of invariant manifolds: the finite-regularity input of the standard argument in the repair lemma.\n\n**Not read.** Appendix A (the proof of Lemma 2.6), §4 onward. The journal version (J. Differential Geom. 61 (2002), 1–49) was not compared page by page."
+    }
+   ],
    "read_at": [],
    "audit": {
     "status": null,
@@ -8116,10 +8417,44 @@
   {
    "id": "ref-contreras-mazzucchelli",
    "kind": "work",
-   "label": "Contreras–Mazzucchelli",
-   "title": "Existence of Birkhoff sections for Kupka–Smale Reeb flows…",
+   "label": "Contreras–Mazzucchelli 2022",
+   "title": "Existence of Birkhoff sections for Kupka–Smale Reeb flows of closed contact 3-manifolds",
    "where": "",
-   "statement": "Contreras–Mazzucchelli, *Existence of Birkhoff sections for Kupka–Smale Reeb flows…*, arXiv:2109.10704. According to the audit it asserts the $C^\\infty$-genericity of the Kupka–Smale property for geodesic flows of surfaces, and its introduction describes density of closed orbits for $C^2$-generic metrics as open.",
+   "statement": "G. Contreras and M. Mazzucchelli, *Existence of Birkhoff sections for Kupka–Smale Reeb flows of closed contact 3-manifolds*, arXiv:2110.07491; Geom. Funct. Anal. **32** (2022), no. 5, 951–979 (journal data from the arXiv record). The repair plan names it as asserting the $C^\\infty$-genericity of the Kupka–Smale property for geodesic flows of surfaces.",
+   "about": [],
+   "uses": [],
+   "url": "https://arxiv.org/abs/2110.07491",
+   "source": "audit",
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R1",
+     "title": "Read for repair R1",
+     "body": "**Copy opened.** arXiv:2110.07491v2 (PDF, 25 pages).\n\n**Read.** p. 3: Kupka–Smale is generic for $C^r$ contact forms, $r\\in\\mathbb N\\cup\\{\\infty\\}$ (attributed to Peixoto and Robinson), and for geodesic flows of $C^r$ generic Riemannian metrics (attributed to Contreras–Paternain); Corollary 1.3, stated for $r\\in\\mathbb N\\cup\\{\\infty\\}$ on the space of smooth metrics with the $C^r$ topology; p. 14: the definition of Kupka–Smale for geodesic flows.\n\n**What it supplies to the repair.** A second published assertion of the $C^\\infty$ genericity of the Kupka–Smale property (without the twist condition), used only as corroboration.\n\n**Not read.** Sections 2–5 apart from the definition on p. 14."
+    }
+   ],
+   "read_at": [],
+   "audit": {
+    "status": null,
+    "entries": [],
+    "named": [],
+    "open": [],
+    "inherited": null,
+    "findings": [],
+    "repairs": [],
+    "sources": null,
+    "uncited": null
+   },
+   "section": "audit-sources"
+  },
+  {
+   "id": "ref-contreras-mazzucchelli-c2",
+   "kind": "work",
+   "label": "Contreras–Mazzucchelli 2024",
+   "title": "Proof of the C²-stability conjecture for geodesic flows of closed surfaces",
+   "where": "",
+   "statement": "G. Contreras and M. Mazzucchelli, *Proof of the $C^2$-stability conjecture for geodesic flows of closed surfaces*, arXiv:2109.10704; Duke Math. J. **173** (2024), no. 2, 347–390 (journal data from the arXiv record). `NOVELTY.md` cites its introduction: density of closed orbits for $C^2$-generic metrics is open, and Irie's density of closed geodesics in the surface is far from it.",
    "about": [],
    "uses": [],
    "url": "https://arxiv.org/abs/2109.10704",
@@ -8304,7 +8639,8 @@
     "repair": {
      "priority": 1,
      "tag": "LOCAL",
-     "state": "not carried out"
+     "state": "carried out; awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit-repairs"
@@ -8346,7 +8682,8 @@
     "repair": {
      "priority": 2,
      "tag": "LOCAL",
-     "state": "not carried out"
+     "state": "carried out; awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit-repairs"
@@ -8385,7 +8722,8 @@
     "repair": {
      "priority": 2,
      "tag": "LOCAL",
-     "state": "not carried out"
+     "state": "carried out; awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit-repairs"
@@ -8423,7 +8761,8 @@
     "repair": {
      "priority": 2,
      "tag": "LOCAL",
-     "state": "not carried out"
+     "state": "carried out; awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit-repairs"
@@ -8461,7 +8800,8 @@
     "repair": {
      "priority": 2,
      "tag": "LOCAL",
-     "state": "not carried out"
+     "state": "carried out; awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit-repairs"
@@ -8496,7 +8836,8 @@
     "repair": {
      "priority": 3,
      "tag": "LOCAL",
-     "state": "not carried out"
+     "state": "carried out; awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit-repairs"
@@ -8530,7 +8871,8 @@
     "repair": {
      "priority": 3,
      "tag": "LOCAL",
-     "state": "not carried out"
+     "state": "carried out; awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit-repairs"
@@ -8566,7 +8908,8 @@
     "repair": {
      "priority": 3,
      "tag": "LOCAL",
-     "state": "not carried out"
+     "state": "carried out; awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit-repairs"
@@ -8606,10 +8949,222 @@
     "repair": {
      "priority": 3,
      "tag": "LOCAL",
-     "state": "not carried out"
+     "state": "carried out; awaiting re-audit",
+     "verdict": null
     }
    },
    "section": "audit-repairs"
+  },
+  {
+   "id": "ref-contreras-2010",
+   "kind": "work",
+   "label": "Contreras 2010",
+   "title": "Geodesic flows with positive topological entropy, twist maps and hyperbolicity",
+   "source": "repair",
+   "statement": "G. Contreras, *Geodesic flows with positive topological entropy, twist maps and hyperbolicity*, Ann. of Math. (2) **172** (2010), no. 2, 761–808.",
+   "where": "",
+   "uses": [],
+   "work": null,
+   "url": "https://annals.math.princeton.edu/2010/172-2/p01",
+   "said": "repair",
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R1",
+     "title": "Read for repair R1",
+     "body": "**Copy opened.** the journal PDF from the Annals site (51 pages), text extracted and the decisive pages read as page images.\n\n**Read.** pp. 763–770: definitions of hyperbolic, elliptic, heteroclinic and homoclinic orbits (p. 763; an orbit from $\\eta$ to $\\gamma$ is called homoclinic when $\\eta=\\gamma$); $\\mathcal R^k(M)$, the $C^k$ metrics with the $C^k$ topology (pp. 764, 767); **Theorem C** (p. 764): for all $4\\le k\\le\\infty$ a set $\\mathcal G_0$ contains a residual subset of $\\mathcal R^k(M)$, and a metric of $\\mathcal G_0$ with a nonhyperbolic closed orbit has a nontrivial hyperbolic basic set; Theorem 2.1 (p. 767), the Kupka–Smale theorem of Contreras–Paternain restated; the truncation remark (p. 768); 4-elementary orbits and the Birkhoff normal form (p. 768); the set $Q\\subset J^3_s(n)$ (pp. 769–770); Theorem C restated with the definition of $\\mathcal G_0$, and its proof (p. 770), with footnote 2.\n\n**What it supplies to the repair.** The $C^\\infty$ genericity of \"Kupka–Smale with nonzero twist\" (Theorem C(i) with $k=\\infty$), and the statement used in the elliptic branch (proof of Theorem C, p. 770: arbitrarily near a nonhyperbolic periodic point of a metric in $\\mathcal G_0$ there is a hyperbolic periodic orbit with a transversal homoclinic point).\n\n**Not read.** Sections 4–10, apart from the first lines of [[sec:4|Section 4]]."
+    }
+   ],
+   "about": [],
+   "read_at": [],
+   "audit": {
+    "status": null,
+    "entries": [],
+    "named": [],
+    "open": [],
+    "inherited": null,
+    "findings": [],
+    "repairs": [],
+    "sources": null,
+    "uncited": null
+   },
+   "section": "repair"
+  },
+  {
+   "id": "ref-le-calvez-1991",
+   "kind": "work",
+   "label": "Le Calvez 1991",
+   "title": "Propriétés dynamiques des difféomorphismes de l’anneau et du tore",
+   "source": "repair",
+   "statement": "P. Le Calvez, *Propriétés dynamiques des difféomorphismes de l’anneau et du tore*, Astérisque **204** (1991), 133 pp.",
+   "where": "",
+   "uses": [],
+   "work": null,
+   "url": "https://www.numdam.org/item/AST_1991__204__1_0/",
+   "said": "repair",
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R1",
+     "title": "Read for repair R1",
+     "body": "**Copy opened.** the Numdam PDF (134 pages).\n\n**Read.** \"Présentation des résultats\", pp. 31–35: the dynamics near an elliptic fixed point of a $C^\\infty$ generic area-preserving diffeomorphism, whose normal form deviates the vertical and whose invariant graphs include the KAM curves, which have the fixed point as a point of density (p. 31); property (G): no periodic point of least period $q$ has $1$ as an eigenvalue of $DF^q$, and stable and unstable manifolds of hyperbolic periodic points meet transversally (p. 33); for an area-preserving exact map of $\\mathbb T\\times\\mathbb R$ deviating the vertical, each rational rotation number has a well-ordered set made of a periodic orbit at the minimum of the action and one at a minimax, and under (G) the minimizing one is hyperbolic without reflection (p. 33); **Remarques, p. 34**: under the same hypotheses, for every rational $p/q$ there is a well-ordered orbit with homoclinic intersections; the theorem of p. 35 on regions of instability.\n\n**What it supplies to the repair.** The twist-map theory behind the elliptic branch: minimizing Birkhoff orbits of a Kupka–Smale twist map are hyperbolic and have homoclinic intersections.\n\n**Not read.** Everything outside pp. 1–35 (the detailed chapters were not read)."
+    }
+   ],
+   "about": [],
+   "read_at": [],
+   "audit": {
+    "status": null,
+    "entries": [],
+    "named": [],
+    "open": [],
+    "inherited": null,
+    "findings": [],
+    "repairs": [],
+    "sources": null,
+    "uncited": null
+   },
+   "section": "repair"
+  },
+  {
+   "id": "r1-generic",
+   "kind": "step",
+   "label": "Repair lemma",
+   "title": "Smooth Kupka–Smale metrics with nonzero twist are residual",
+   "source": "repair",
+   "statement": "Let $\\mathcal G$ be the set of smooth metrics $g$ on the closed surface $M$ such that\n\n1. every closed orbit of $\\varphi^g_t$, iterates included, is hyperbolic, or elliptic with multipliers that are not roots of unity and with nonzero Birkhoff twist coefficient;\n2. every heteroclinic point of hyperbolic closed orbits is transversal, homoclinic points (the case $\\gamma=\\eta$) included.\n\nThen $\\mathcal G$ is residual in $\\mathrm{Met}^\\infty(M)$ with the $C^\\infty$ topology. Every $g\\in\\mathcal G$ is Kupka–Smale in the sense of [[[w6|6]]]: condition (i) there is part of item 1, condition (ii) is item 2.",
+   "where": "Repair R1",
+   "uses": [
+    "ref-contreras-2010",
+    "ref-contreras-paternain",
+    "std-baire"
+   ],
+   "work": null,
+   "url": null,
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R1",
+     "note": "",
+     "body": "**From the source.** Contreras [[ref-contreras-2010|(Ann. of Math. 2010)]], Theorem C(i), p. 764, states: for all $4\\le k\\le\\infty$, $\\mathcal G_0$ contains a residual set in $\\mathcal R^k(M)$, where $\\mathcal R^k(M)$ is the set of $C^k$ metrics with the $C^k$ topology (p. 764). The statement includes $k=\\infty$ explicitly. By p. 770, $\\mathcal G_0$ is the set of $C^4$ metrics such that the jet of the Poincaré map of every closed geodesic and of its multiples belongs to the set $Q\\subset J^3_s(n)$ of pp. 769–770, and all heteroclinic points of hyperbolic closed geodesics are transversal; by p. 763 a heteroclinic orbit from $\\eta$ to $\\gamma$ is homoclinic when $\\eta=\\gamma$, so homoclinic points are included. For a surface $n=1$, and $Q$ consists of the 3-jets whose linear part has two different eigenvalues, whose eigenvalue $\\rho$ of modulus one, if any, satisfies $\\rho^\\nu\\ne1$ for $1\\le|\\nu|\\le4$ (the 4-elementary condition (3), p. 768), and whose Birkhoff normal form (4) has twist coefficient $\\beta\\ne0$. The first condition excludes the multipliers $\\pm1$; applied to every multiple of a closed geodesic, the second excludes all roots of unity; the third is the nonzero twist. Hence $\\mathcal G_0\\cap\\mathcal R^\\infty(M)=\\mathcal G$, and $\\mathcal G$ is residual.\n\n**The standard argument, written out.** The proof on p. 770 obtains Theorem C(i) from Theorem 2.1, a statement for finite regularity, and does not treat $k=\\infty$ separately. The passage to $k=\\infty$ is the following; it never infers the existence of a smooth metric from residuality in $C^r$.\n\nFor a finite $s\\ge4$ and $N\\in\\mathbb N$ let $\\mathcal K^s_N$ be the set of $C^s$ metrics such that\n\n- (a) the 3-jet of the Poincaré map of every closed geodesic of period $\\le N$, iterates included, lies in $Q$;\n- (b) for any hyperbolic closed orbits $\\gamma,\\eta$ of period $\\le N$, $\\gamma=\\eta$ allowed, the pieces $W^s_N(\\gamma)$ and $W^u_N(\\eta)$, made of the points at distance $<N$ from the orbit along the manifold, are transversal.\n\n*Finite regularity* ([[ref-contreras-paternain|Contreras–Paternain]], proof of Theorem 2.5, pp. 10–12 of the preprint). For every finite $r\\ge2$, every open, dense and invariant $Q'\\subset J^{r-1}_s(n-1)$ and every $N$, the set $H^r(N)$ of $C^r$ metrics all of whose closed geodesics of period $\\le N$ have $(r-1)$-jet in $Q'$ is open in $\\mathcal G^r$ (after intersecting $Q'$ with the jets without eigenvalue $1$, which changes nothing here) and dense in $\\mathcal G^r$ (by their Theorem 2.4); its subset $K^r(N)$ defined by the transversality of $W^s_N(\\gamma)$ and $W^u_N(\\eta)$ for hyperbolic orbits of period $\\le N$ is open in $\\mathcal G^r$; and their proof then shows that $K^r(N)$ is dense in $\\mathcal G^r$. For a surface, $Q$ is open, dense and invariant in $J^3_s(1)$; p. 770 says \"residual and invariant\", so here is the reason. Conditions (i) and (ii) leave out the jets whose linear part has a double eigenvalue $\\pm1$ or an eigenvalue $\\rho$ of modulus one with $\\rho^\\nu=1$ for some $1\\le|\\nu|\\le4$: a closed set with empty interior. On the open set where (i) and (ii) hold and the linear part is elliptic, the twist coefficient $\\beta$ of (4) depends continuously on the 3-jet, so (iii) is open; and it is dense, since composing a jet in normal form with the time-one map of $\\varepsilon(x^2+y^2)^2$ changes $\\beta$ by a nonzero multiple of $\\varepsilon$ and leaves the linear part unchanged. For hyperbolic linear parts (iii) is void. Eigenvalues and $\\beta$ are invariant under symplectic conjugation. Take $r=s$ and for $Q'$ the preimage of $Q$ under truncation $J^{s-1}_s(1)\\to J^3_s(1)$, the device Contreras uses on p. 768: it is open, dense and invariant because $Q$ is and truncation is continuous, open, surjective and compatible with conjugation. Its jets have no eigenvalue $1$. Then $K^s(N)=\\mathcal K^s_N$, so\n\n$(\\ast)$ for every finite $s\\ge4$ and every $N$, $\\mathcal K^s_N$ is $C^s$-open and $C^s$-dense in the space of $C^s$ metrics.\n\n*Passage to $C^\\infty$.* Let $\\mathcal K_N=\\mathcal K^s_N\\cap\\mathrm{Met}^\\infty(M)$. Conditions (a) and (b) concern only the geodesic flow, so $\\mathcal K_N$ does not depend on $s$.\n\n- $\\mathcal K_N$ is open in $\\mathrm{Met}^\\infty(M)$: it is the preimage of the $C^4$-open set $\\mathcal K^4_N$ under the continuous inclusion of $\\mathrm{Met}^\\infty(M)$ into the $C^4$ metrics.\n- $\\mathcal K_N$ is dense in $\\mathrm{Met}^\\infty(M)$. A neighbourhood of $g\\in\\mathrm{Met}^\\infty(M)$ contains the smooth metrics $g'$ with $\\|g'-g\\|_{C^j}<\\varepsilon$, for some finite $j$ and some $\\varepsilon>0$. Take $s\\ge\\max(j,4)$. By $(\\ast)$ there is a $C^s$ metric $g_1\\in\\mathcal K^s_N$ with $\\|g_1-g\\|_{C^s}<\\varepsilon/2$, and there is $\\delta\\in(0,\\varepsilon/2)$ such that every $C^s$ metric within $C^s$-distance $\\delta$ of $g_1$ lies in $\\mathcal K^s_N$. Smooth metrics are $C^s$-dense among $C^s$ metrics (mollify in charts); take a smooth $g'$ with $\\|g'-g_1\\|_{C^s}<\\delta$. Then $g'\\in\\mathcal K_N$ and $\\|g'-g\\|_{C^j}\\le\\|g'-g\\|_{C^s}<\\varepsilon$.\n\n$\\mathrm{Met}^\\infty(M)$ is an open subset of the Fréchet space of smooth symmetric 2-tensors, hence a [[std-baire|Baire]] space, so $\\bigcap_N\\mathcal K_N$ is residual in it. Every closed orbit has period $\\le N$ for some $N$, and every heteroclinic point lies in $W^s_N(\\gamma)\\cap W^u_N(\\eta)$ for some $N$; hence $\\bigcap_N\\mathcal K_N=\\mathcal G$, by the description of $Q$ above.\n\nThe smooth metric $g'$ is produced inside a $C^s$-open set: this, and not residuality in $C^s$, is what puts smooth metrics into each $\\mathcal K_N$. The sources rest in turn on the [[w1-bumpy|bumpy]] metric theorem (Contreras–Paternain, Theorem 2.1, for $2\\le r\\le\\infty$) and on Klingenberg–Takens (their Theorem 2.3); that is internal to them.",
+     "title": "Proof",
+     "state": "awaiting re-audit"
+    }
+   ],
+   "about": [],
+   "read_at": [],
+   "audit": {
+    "status": null,
+    "entries": [],
+    "named": [],
+    "open": [],
+    "inherited": null,
+    "findings": [],
+    "repairs": [],
+    "sources": null,
+    "uncited": null,
+    "reaudit": {
+     "entry": null,
+     "before": null,
+     "after": null,
+     "text": "A statement added by repair R1; it has no ledger entry."
+    }
+   },
+   "section": "repair"
+  },
+  {
+   "id": "r1-elliptic",
+   "kind": "cited",
+   "label": "Elliptic branch",
+   "title": "Near an elliptic orbit: hyperbolic orbits with transverse homoclinics",
+   "source": "repair",
+   "statement": "Let $g$ be a metric in $\\mathcal G_0$ (for a surface, every smooth metric of the set $\\mathcal G$ of the [[r1-generic|repair lemma]] is one), and let $\\theta\\in S_gM$ be a nonhyperbolic periodic point. Arbitrarily near $\\theta$ there is a hyperbolic periodic orbit with a transversal homoclinic point.",
+   "where": "Contreras 2010, proof of Theorem C, p. 770",
+   "uses": [
+    "ref-le-calvez-1991",
+    "w6"
+   ],
+   "work": "ref-contreras-2010",
+   "url": null,
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R1",
+     "note": "The passage from the local Poincaré map at the elliptic orbit to Le Calvez's setting of $\\mathbb T\\times\\mathbb R$ is made in Contreras 2010 (and in Contreras–Paternain, §3), not in Le Calvez. The three twist-map references cited in [[[w6|6]]] (Le Calvez 1990, Zehnder 1973, Genecand 1993) were not opened.",
+     "body": "**Where it is stated.** In the proof of Theorem C ([[ref-contreras-2010|Contreras 2010]], p. 770): for $g\\in\\mathcal G_0$ with a nonhyperbolic periodic point $\\theta$, the author proves that arbitrarily near $\\theta$ there is a hyperbolic periodic orbit with a transversal homoclinic point. For a surface the nonhyperbolic periodic points of $g\\in\\mathcal G_0$ are 1-elliptic and the centre manifold is the whole section; the argument is then that the Poincaré map is a Kupka–Smale twist map, which has hyperbolic orbits with homoclinic points by [[ref-le-calvez-1991|Le Calvez, Remarques, p. 34]], and that a homoclinic point is transversal by the Kupka–Smale condition defining $\\mathcal G_0$. Footnote 2 adds that for such twist maps all hyperbolic periodic orbits have homoclinic points (citing Mather and Franks–Le Calvez).\n\n**The twist-map theory.** [[ref-le-calvez-1991|Le Calvez 1991]], p. 33: for an area-preserving exact diffeomorphism of $\\mathbb T\\times\\mathbb R$ deviating the vertical, every rational rotation number has a well-ordered (Birkhoff) periodic orbit at the minimum of the action, and under the generic property (G) — periodic points nondegenerate, stable and unstable manifolds of hyperbolic periodic points transversal — this minimizing orbit is hyperbolic without reflection. P. 34, Remarques: for every rational $p/q$ there is such a well-ordered orbit with homoclinic intersections. For the Poincaré map at an elliptic closed geodesic, [[[w6|6, Introduction, p. 4 of arXiv v2]]] states the consequence used here: by the nonzero twist the map is locally a twist map, Kupka–Smale twist maps have hyperbolic minimizing orbits with homoclinics for every rational rotation number in a one-sided interval at the rotation number of the fixed point, and these orbits accumulate on the fixed point.",
+     "title": "Where it is stated, and how it applies",
+     "state": "awaiting re-audit"
+    }
+   ],
+   "about": [],
+   "read_at": [],
+   "audit": {
+    "status": null,
+    "entries": [],
+    "named": [],
+    "open": [],
+    "inherited": null,
+    "findings": [],
+    "repairs": [],
+    "sources": null,
+    "uncited": null,
+    "reaudit": {
+     "entry": null,
+     "before": null,
+     "after": null,
+     "text": "A statement added by repair R1; it has no ledger entry."
+    }
+   },
+   "section": "repair"
+  },
+  {
+   "id": "r1-homoclinic",
+   "kind": "cited",
+   "label": "Theorem A, smooth",
+   "title": "Hyperbolic closed geodesics of smooth Kupka–Smale metrics have transverse homoclinics",
+   "source": "repair",
+   "statement": "Let $g$ be a smooth Kupka–Smale metric on a closed surface. Every hyperbolic closed geodesic of $g$ has homoclinic orbits [[[w6-homoclinic|6, Theorem A]]]. If, as for the metrics of the [[r1-generic|repair lemma]], every homoclinic intersection of a hyperbolic orbit with itself is transversal, these homoclinic orbits are transverse.",
+   "where": "[6], arXiv v2, p. 2 (definitions, Theorem A) and p. 6 (nonorientable surfaces)",
+   "uses": [],
+   "work": "w6",
+   "url": null,
+   "parts": [
+    {
+     "kind": "repair",
+     "source": "repair",
+     "repair": "R1",
+     "note": "",
+     "body": "Theorem A of [[[w6|6]]] is stated for a Kupka–Smale Riemannian metric on a closed surface, without a regularity class; the metric here is smooth, which is the setting of its proof. Its conclusion is the existence of homoclinic orbits in every component of $W^s(\\dot\\gamma)\\setminus\\dot\\gamma$ and $W^u(\\dot\\gamma)\\setminus\\dot\\gamma$; transversality is not part of it. Transversality comes from condition (ii) taken with $\\gamma=\\eta$: the definition in [[[w6|6]]] speaks of heteroclinic intersections of hyperbolic orbits $\\gamma,\\eta$, and the metrics of the repair lemma satisfy the condition for $\\gamma=\\eta$ by construction, so the question whether [[[w6|6]]] includes that case does not arise. On p. 6, [[[w6|6]]] reduces nonorientable surfaces to orientable ones by a double cover.",
+     "title": "Where it is stated, and how it applies",
+     "state": "awaiting re-audit"
+    }
+   ],
+   "about": [],
+   "read_at": [],
+   "audit": {
+    "status": null,
+    "entries": [],
+    "named": [],
+    "open": [],
+    "inherited": null,
+    "findings": [],
+    "repairs": [],
+    "sources": {
+     "ref": 6,
+     "text": "CHECKED at statement level with caveats 1–2."
+    },
+    "uncited": null,
+    "reaudit": {
+     "entry": null,
+     "before": null,
+     "after": null,
+     "text": "A statement added by repair R1; it has no ledger entry."
+    }
+   },
+   "section": "repair"
   }
  ]
 }

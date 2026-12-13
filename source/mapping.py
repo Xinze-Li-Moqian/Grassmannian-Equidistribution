@@ -155,7 +155,8 @@ def write(paper, LEDGER, A, path):
     w('**Relation.** Counted over the nodes with role `claim`, `proof` or `step`: *one-to-one*, *one-to-many*, *no node*. '
       'A node that carries more than one ledger id is *shared* (many-to-one).')
     w('')
-    w('**Status of a node** (the audit badge). The status of the ledger entry the node carries as `claim`, `proof` or `step`, copied verbatim; `input` transfers none. '
+    w('**Status of a node** (the audit badge). The status of the ledger entry the node carries as `claim`, `proof` or `step`, copied verbatim, '
+      'unless `audit/REAUDIT.md` changes it (section F lists every such change); `input` transfers none. '
       'Two nodes carry entries with different statuses (`thm-1-1`: T1.1 and C6b; `thm-1-2`: T1.2 and T1.2-proof); there the entry about the statement decides. '
       'A node that carries no entry has no ledger status (badge *no ledger entry*); section D says why for each. '
       'For works and quoted statements, the check of `DEPENDENCIES.md` is shown separately in its own words (CHECKED, NOT CHECKED, NOT FOUND) and is never turned into a ledger status. '
@@ -226,10 +227,13 @@ def write(paper, LEDGER, A, path):
             w(f'| {c(n["id"])} | {cell(n.get("where") or "")} | {cell(car)} | {nam} | {"`" + st + "`" if st else "—"} |')
         w('')
 
-    none = [n for n in nodes if not status_of[n['id']]]
+    none = [n for n in nodes if not status_of[n['id']] and n['source'] != 'repair']
+    by_repair = [n for n in nodes if n['source'] == 'repair']
+    assert all(not status_of[n['id']] for n in by_repair)
     w('## D. Nodes with no ledger entry')
     w('')
-    w(f'{len(none)} nodes carry no ledger entry. None of them states a claim the ledger lists.')
+    w(f'{len(none) + len(by_repair)} nodes carry no ledger entry: {len(none)} of the draft, the extraction and the audit, and {len(by_repair)} added by the repairs. '
+      'None of them states a claim the ledger lists.')
     w('')
     grp = [n for n in none if n['kind'] == 'work' and re.fullmatch(r'w\d+', n['id'])]
     w(f'**Entries of the draft\'s bibliography ({len(grp)}).** The ledger has no entry for a reference as such; `DEPENDENCIES.md` checks each, and its status line is quoted.')
@@ -266,6 +270,11 @@ def write(paper, LEDGER, A, path):
     w('')
     rest = [n for n in none if n not in grp and n['kind'] not in ('definition', 'standard', 'step', 'cited') and not (n['kind'] == 'work')]
     assert not rest, [n['id'] for n in rest]
+    w(f'**Added by the repairs ({len(by_repair)}).** Statements and sources that the repair of G1 (R1) adds, from `source/repair.py`; '
+      'no ledger entry is about them, and their verdict is the re-audit\'s (section F).')
+    w('')
+    w(', '.join(c(n['id']) for n in by_repair) + '.')
+    w('')
 
     n_edges = sum(len(out(n)) for n in nodes)
     w('## E. Dependency edges: the ledger against data.json')
@@ -328,12 +337,26 @@ def write(paper, LEDGER, A, path):
     w('G1 concerns only the branch of the proof of Proposition 3.5 in which the continued orbit is hyperbolic. It reaches `thm-1-2` and `thm-1-1` by inheritance of status; '
       'it does not reach `thm-1-3`, `cor-6-1` or `t11-sphere`. M9 and M10 are covered by no item of the repair plan.')
     w('')
-    w('| Repair | Priority | Concerns |')
-    w('|---|---|---|')
+    w('| Repair | Priority | Concerns | Versions beside the text (source/repair.py) | State |')
+    w('|---|---|---|---|---|')
     for n in nodes:
         if n['kind'] == 'repair':
-            w(f'| {c(n["id"])} | {n["priority"]} | {", ".join(c(x) for x in n["about"])} |')
+            on = [m['id'] for m in nodes if any(p['kind'] == 'repair' and p.get('repair') == n['id'] and p['title'] != 'Read for repair R1' for p in m['parts'])]
+            w(f'| {c(n["id"])} | {n["priority"]} | {", ".join(c(x) for x in n["about"])} | {", ".join(c(x) for x in on)} | {n["audit"]["repair"]["state"]} |')
     w('')
+    changed = [n for n in nodes if n['audit'].get('reaudit') and n['audit']['reaudit']['entry']]
+    if changed:
+        w('**Ledger statuses after the re-audit.** Only `audit/REAUDIT.md` changes a status; the ledger\'s own text is kept on each node.')
+        w('')
+        w('| Node | Entry | AUDIT.md | REAUDIT.md |')
+        w('|---|---|---|---|')
+        for n in changed:
+            r = n['audit']['reaudit']
+            w(f'| {c(n["id"])} | {r["entry"]} | `{r["before"]}` | `{r["after"]}` |')
+        w('')
+    else:
+        w('**Ledger statuses after the re-audit.** The re-audit has not been written; every status is the ledger\'s.')
+        w('')
 
     w('## G. Statistics')
     w('')

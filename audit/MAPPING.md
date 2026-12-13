@@ -2,7 +2,7 @@
 
 Every claim id of `audit/CLAIM_LEDGER.md` (audit of 2026-12-11) against the nodes of `source/data.json`, and every node against the ledger. `source/build_data.py` writes this file each time it assembles the data, from the correspondence in `source/audit.py`; statuses and ledger texts are read from the ledger itself, and every edge path quoted in section E is checked to exist. Do not edit it by hand.
 
-The network has 163 nodes. Its numbered statements are in the draft's own words, transcribed from `paper/draft.pdf` (`source/draft/`); the other statements of the draft are in the words of the extraction of 2026-12-11 (`source/extraction.py`), corrected against the audit where they were wrong; the findings, repairs, examples and sources are the audit's (`source/audit.py`).
+The network has 169 nodes. Its numbered statements are in the draft's own words, transcribed from `paper/draft.pdf` (`source/draft/`); the other statements of the draft are in the words of the extraction of 2026-12-11 (`source/extraction.py`), corrected against the audit where they were wrong; the findings, repairs, examples and sources are the audit's (`source/audit.py`).
 
 ## Conventions
 
@@ -10,7 +10,7 @@ The network has 163 nodes. Its numbered statements are in the draft's own words,
 
 **Relation.** Counted over the nodes with role `claim`, `proof` or `step`: *one-to-one*, *one-to-many*, *no node*. A node that carries more than one ledger id is *shared* (many-to-one).
 
-**Status of a node** (the audit badge). The status of the ledger entry the node carries as `claim`, `proof` or `step`, copied verbatim; `input` transfers none. Two nodes carry entries with different statuses (`thm-1-1`: T1.1 and C6b; `thm-1-2`: T1.2 and T1.2-proof); there the entry about the statement decides. A node that carries no entry has no ledger status (badge *no ledger entry*); section D says why for each. For works and quoted statements, the check of `DEPENDENCIES.md` is shown separately in its own words (CHECKED, NOT CHECKED, NOT FOUND) and is never turned into a ledger status. Findings, repairs and examples are the audit's own material and have no ledger status.
+**Status of a node** (the audit badge). The status of the ledger entry the node carries as `claim`, `proof` or `step`, copied verbatim, unless `audit/REAUDIT.md` changes it (section F lists every such change); `input` transfers none. Two nodes carry entries with different statuses (`thm-1-1`: T1.1 and C6b; `thm-1-2`: T1.2 and T1.2-proof); there the entry about the statement decides. A node that carries no entry has no ledger status (badge *no ledger entry*); section D says why for each. For works and quoted statements, the check of `DEPENDENCIES.md` is shown separately in its own words (CHECKED, NOT CHECKED, NOT FOUND) and is never turned into a ledger status. Findings, repairs and examples are the audit's own material and have no ledger status.
 
 ## A. Ledger → nodes
 
@@ -103,7 +103,7 @@ The second-pass table of the ledger adds no claim; its content is with the entri
 
 ## C. Nodes → ledger
 
-All 163 nodes, by kind, in reading order. "Carries": the entries the node carries, with role. "Named in": the entries that name it as input.
+All 169 nodes, by kind, in reading order. "Carries": the entries the node carries, with role. "Named in": the entries that name it as input.
 
 ### theorem (3)
 
@@ -168,7 +168,7 @@ All 163 nodes, by kind, in reading order. "Carries": the entries the node carrie
 | `def-lg` | p. 8, (4.2), (4.5) | C4.1c (claim: (4.2), (4.5), $C_g=\tfrac2\pi\times$ customary) | — | `VERIFIED` |
 | `def-ek` | p. 12 | — | T1.3-proof | — |
 
-### step (27)
+### step (28)
 
 | Node | Where | Carries | Named in | Status |
 |---|---|---|---|---|
@@ -199,8 +199,9 @@ All 163 nodes, by kind, in reading order. "Carries": the entries the node carrie
 | `step-no-focal` | p. 2, §1.1 | I-g (claim) | — | `NOT CHECKED` |
 | `t11-sphere` |  | T1.1 (case: sub-case) | — | `VERIFIED` |
 | `t11-interior` |  | T1.1 (case: sub-case) | — | `VERIFIED` |
+| `r1-generic` | Repair R1 | — | — | — |
 
-### cited (27)
+### cited (29)
 
 | Node | Where | Carries | Named in | Status |
 |---|---|---|---|---|
@@ -231,6 +232,8 @@ All 163 nodes, by kind, in reading order. "Carries": the entries the node carrie
 | `w15-d2` | [15, Proposition D.2] | C2.3f (claim) | — | `VERIFIED` |
 | `w16-thm1` | [16, Section 8, Theorem 1] | — | P3.5 | — |
 | `w16-thm2` | [16, Section 8, Theorem 2(a),(d)] | — | P3.5 | — |
+| `r1-elliptic` | Contreras 2010, proof of Theorem C, p. 770 | — | — | — |
+| `r1-homoclinic` | [6], arXiv v2, p. 2 (definitions, Theorem A) and p. 6 (nonorientable surfaces) | — | — | — |
 
 ### standard (15)
 
@@ -252,7 +255,7 @@ All 163 nodes, by kind, in reading order. "Carries": the entries the node carrie
 | `std-conformal` | used without a reference | — | C6a | — |
 | `std-variation` | used without a reference | — | C5a | — |
 
-### work (26)
+### work (29)
 
 | Node | Where | Carries | Named in | Status |
 |---|---|---|---|---|
@@ -277,11 +280,14 @@ All 163 nodes, by kind, in reading order. "Carries": the entries the node carrie
 | `ref-hormander` |  | — | — | — |
 | `ref-contreras-paternain` |  | — | — | — |
 | `ref-contreras-mazzucchelli` |  | — | — | — |
+| `ref-contreras-mazzucchelli-c2` |  | — | — | — |
 | `ref-howard` |  | — | — | — |
 | `ref-de-rosa-halavati` |  | — | — | — |
 | `ref-rhrhw` |  | — | — | — |
 | `ref-flaminio-1992` |  | — | — | — |
 | `ref-kkw-1991` |  | — | — | — |
+| `ref-contreras-2010` |  | — | — | — |
+| `ref-le-calvez-1991` |  | — | — | — |
 
 ### finding (13)
 
@@ -335,7 +341,7 @@ All 163 nodes, by kind, in reading order. "Carries": the entries the node carrie
 
 ## D. Nodes with no ledger entry
 
-95 nodes carry no ledger entry. None of them states a claim the ledger lists.
+101 nodes carry no ledger entry: 96 of the draft, the extraction and the audit, and 5 added by the repairs. None of them states a claim the ledger lists.
 
 **Entries of the draft's bibliography (16).** The ledger has no entry for a reference as such; `DEPENDENCIES.md` checks each, and its status line is quoted.
 
@@ -403,13 +409,17 @@ All 163 nodes, by kind, in reading order. "Carries": the entries the node carrie
 - `std-conformal` (Conformal curvature): C6a.
 - `std-variation` (First and second variation): C5a. DEPENDENCIES.md: "Used correctly."
 
-**Added by the audit (45).** Findings, repairs, examples, and the sources the audit read or recommends: the audit's own material, which no ledger entry is about.
+**Added by the audit (46).** Findings, repairs, examples, and the sources the audit read or recommends: the audit's own material, which no ledger entry is about.
 
-`G1`, `E1`, `M1`, `M2`, `M3`, `M4`, `M5`, `M6`, `M7`, `M8`, `M9`, `M10`, `M11`, `ex-round-sphere`, `ex-sphere-of-revolution`, `ex-flat-torus`, `ex-torus-of-revolution`, `ex-torus-closed-form`, `ex-liouville-tori`, `ex-drop-flip`, `ex-drop-base-density`, `ex-hyperbolic`, `ex-atomic-fibres`, `ex-degenerate`, `ex-prop-3-4-hypotheses`, `ex-constants`, `ref-bonahon-1986`, `ref-green-1954`, `ref-hormander`, `ref-contreras-paternain`, `ref-contreras-mazzucchelli`, `ref-howard`, `ref-de-rosa-halavati`, `ref-rhrhw`, `ref-flaminio-1992`, `ref-kkw-1991`, `R1`, `R2`, `R3`, `R4`, `R5`, `R6`, `R7`, `R8`, `R9`.
+`G1`, `E1`, `M1`, `M2`, `M3`, `M4`, `M5`, `M6`, `M7`, `M8`, `M9`, `M10`, `M11`, `ex-round-sphere`, `ex-sphere-of-revolution`, `ex-flat-torus`, `ex-torus-of-revolution`, `ex-torus-closed-form`, `ex-liouville-tori`, `ex-drop-flip`, `ex-drop-base-density`, `ex-hyperbolic`, `ex-atomic-fibres`, `ex-degenerate`, `ex-prop-3-4-hypotheses`, `ex-constants`, `ref-bonahon-1986`, `ref-green-1954`, `ref-hormander`, `ref-contreras-paternain`, `ref-contreras-mazzucchelli`, `ref-contreras-mazzucchelli-c2`, `ref-howard`, `ref-de-rosa-halavati`, `ref-rhrhw`, `ref-flaminio-1992`, `ref-kkw-1991`, `R1`, `R2`, `R3`, `R4`, `R5`, `R6`, `R7`, `R8`, `R9`.
+
+**Added by the repairs (5).** Statements and sources that the repair of G1 (R1) adds, from `source/repair.py`; no ledger entry is about them, and their verdict is the re-audit's (section F).
+
+`ref-contreras-2010`, `ref-le-calvez-1991`, `r1-generic`, `r1-elliptic`, `r1-homoclinic`.
 
 ## E. Dependency edges: the ledger against data.json
 
-`data.json` has 353 edges: `about` (the statement names the target), `uses` (the proof uses it), `work` (a quoted statement and its reference), `read_at` (where the audit read a statement in place of the cited source). A node's findings, repairs and examples point to it through their `about`.
+`data.json` has 360 edges: `about` (the statement names the target), `uses` (the proof uses it), `work` (a quoted statement and its reference), `read_at` (where the audit read a statement in place of the cited source). A node's findings, repairs and examples point to it through their `about`.
 
 ### E.1 The "Dep." lines of the ledger
 
@@ -512,17 +522,19 @@ The route of Theorem 1.1 on $S^2$ and $\mathbb{RP}^2$ through Corollary 6.1 and 
 
 G1 concerns only the branch of the proof of Proposition 3.5 in which the continued orbit is hyperbolic. It reaches `thm-1-2` and `thm-1-1` by inheritance of status; it does not reach `thm-1-3`, `cor-6-1` or `t11-sphere`. M9 and M10 are covered by no item of the repair plan.
 
-| Repair | Priority | Concerns |
-|---|---|---|
-| `R1` | 1 | `G1`, `M11`, `prop-3-5`, `w6-thmA`, `w6-accum`, `w6-homoclinic`, `w1-bumpy` |
-| `R2` | 2 | `M3`, `M4`, `lem-3-3`, `step-3-3`, `prop-3-4`, `w15-wf`, `w15-b2`, `w15-d2`, `std-stable` |
-| `R3` | 2 | `M1`, `M2`, `lem-3-1`, `step-3-1`, `def-modes`, `def-u` |
-| `R4` | 2 | `M5`, `M6`, `step-lines`, `lem-4-1`, `w13-a1` |
-| `R5` | 2 | `M7`, `prop-4-3`, `step-4-10`, `step-4-11`, `def-current` |
-| `R6` | 3 | `E1`, `w12-finsler` |
-| `R7` | 3 | `w8-thm11` |
-| `R8` | 3 | `M8`, `step-no-focal`, `w7-spec` |
-| `R9` | 3 | `w6`, `w11`, `w13`, `w15`, `w3`, `w3-currents`, `step-4-1` |
+| Repair | Priority | Concerns | Versions beside the text (source/repair.py) | State |
+|---|---|---|---|---|
+| `R1` | 1 | `G1`, `M11`, `prop-3-5`, `w6-thmA`, `w6-accum`, `w6-homoclinic`, `w1-bumpy` | `prop-3-5`, `w1-bumpy`, `w6-thmA`, `w6-accum`, `w6-homoclinic`, `r1-generic`, `r1-elliptic`, `r1-homoclinic` | carried out; awaiting re-audit |
+| `R2` | 2 | `M3`, `M4`, `lem-3-3`, `step-3-3`, `prop-3-4`, `w15-wf`, `w15-b2`, `w15-d2`, `std-stable` | `lem-3-3`, `prop-3-4` | carried out; awaiting re-audit |
+| `R3` | 2 | `M1`, `M2`, `lem-3-1`, `step-3-1`, `def-modes`, `def-u` | `lem-3-1`, `def-modes`, `def-u` | carried out; awaiting re-audit |
+| `R4` | 2 | `M5`, `M6`, `step-lines`, `lem-4-1`, `w13-a1` | `lem-4-1`, `step-lines` | carried out; awaiting re-audit |
+| `R5` | 2 | `M7`, `prop-4-3`, `step-4-10`, `step-4-11`, `def-current` | `prop-4-3` | carried out; awaiting re-audit |
+| `R6` | 3 | `E1`, `w12-finsler` | `w12-finsler` | carried out; awaiting re-audit |
+| `R7` | 3 | `w8-thm11` | `w8-thm11` | carried out; awaiting re-audit |
+| `R8` | 3 | `M8`, `step-no-focal`, `w7-spec` | `step-no-focal` | carried out; awaiting re-audit |
+| `R9` | 3 | `w6`, `w11`, `w13`, `w15`, `w3`, `w3-currents`, `step-4-1` | `w3`, `w6`, `w11`, `w13`, `w15` | carried out; awaiting re-audit |
+
+**Ledger statuses after the re-audit.** The re-audit has not been written; every status is the ledger's.
 
 ## G. Statistics
 
@@ -530,7 +542,7 @@ G1 concerns only the branch of the proof of Proposition 3.5 in which the continu
 
 **Ledger ids by relation:** one-to-one 32, one-to-many 16, no node 0. Shared nodes: `thm-1-1` (T1.1, C6b), `thm-1-2` (T1.2, T1.2-proof), `thm-1-3` (T1.3, T1.3-proof), `cor-6-1` (I-f, C6.1), `step-conj-open` (C2.1a, C2.1c), `step-double-cover` (L3.1, C6.1), `step-weak-limit` (C3.2, T1.2-proof), `def-c-nu` (C4.1b, C4.1c).
 
-**Nodes by status** (163 nodes):
+**Nodes by status** (169 nodes):
 
 | Kind | `VERIFIED` | `GAP` | `ERROR` | `NOT CHECKED` | no ledger entry | total |
 |---|---|---|---|---|---|---|
@@ -540,14 +552,14 @@ G1 concerns only the branch of the proof of Proposition 3.5 in which the continu
 | corollary | 2 | 0 | 0 | 0 | 0 | 2 |
 | remark | 1 | 0 | 0 | 0 | 0 | 1 |
 | definition | 7 | 0 | 0 | 0 | 10 | 17 |
-| step | 25 | 0 | 0 | 2 | 0 | 27 |
-| cited | 13 | 1 | 1 | 2 | 10 | 27 |
+| step | 25 | 0 | 0 | 2 | 1 | 28 |
+| cited | 13 | 1 | 1 | 2 | 12 | 29 |
 | standard | 1 | 0 | 0 | 0 | 14 | 15 |
-| work | 0 | 0 | 0 | 0 | 26 | 26 |
+| work | 0 | 0 | 0 | 0 | 29 | 29 |
 | finding | 0 | 0 | 0 | 0 | 13 | 13 |
 | repair | 0 | 0 | 0 | 0 | 9 | 9 |
 | example | 0 | 0 | 0 | 0 | 13 | 13 |
-| **all** | **59** | **4** | **1** | **4** | **95** | **163** |
+| **all** | **59** | **4** | **1** | **4** | **101** | **169** |
 
 - `GAP`: `thm-1-1`, `thm-1-2`, `prop-3-5`, `w6-homoclinic`.
 - `ERROR`: `w12-finsler`.
@@ -557,4 +569,4 @@ G1 concerns only the branch of the proof of Proposition 3.5 in which the continu
 
 - Ledger ids with no node: 0.
 - Ledger content without an id and without a node: 0 (the two sub-cases of T1.1 and the eleven tests of Phase III are nodes, section B).
-- Nodes with no ledger entry: 95, each explained in section D.
+- Nodes with no ledger entry: 96, each explained in section D.

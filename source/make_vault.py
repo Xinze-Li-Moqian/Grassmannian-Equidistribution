@@ -6,7 +6,8 @@ Links are wikilinks [[id|text]] and cards are named by id, so the vault reads in
 
 A card is a JSON front matter (everything but the texts: kind, label, provenance, edges, the audit field), the statement,
 and its parts, each opened by a line `%% part {…} %%` that carries the part's kind and provenance. A section is a JSON front
-matter and its blocks, one per paragraph; `%% page n %%`, `%% readas id … %%` and `![[id#Proof]]` mark what is not prose.
+matter and its blocks, one per paragraph; `%% page n %%`, `%% readas id … %%` and `![[id#Proof]]` mark what is not prose, and
+`%% from <source> %%` … `%% end %%` fence a text whose source is not the section's own (the re-audit's summary in the Audit part).
 """
 import json, os, shutil, sys
 
@@ -40,10 +41,15 @@ def card(n):
     return '\n'.join(out)
 
 
-def block(b):
+OWN = {'draft': 'draft', 'network': 'reader', 'audit': 'audit', 'repair': 'repair', 'reaudit': 'reaudit'}   # a part's own source
+
+
+def block(b, part):
     t = b['t']
     if t == 'page': return f"%% page {b['n']} %%"
     if t == 'heading': return f"## {b['text']} ^{b['anchor']}"
+    if t in ('text', 'quote') and b.get('source', OWN[part]) != OWN[part]:
+        return f"%% from {b['source']} %%\n\n" + block({**b, 'source': OWN[part]}, part) + '\n\n%% end %%'
     if t == 'text': return b['md']
     if t == 'quote': return '\n'.join('> ' + ln for ln in b['md'].split('\n'))
     if t == 'node': return f"![[{b['id']}]]"
@@ -62,7 +68,7 @@ for i, s in enumerate(P['sections']):
         meta.update(topic=TOPIC, title_of_work=P['title'], source=P['source'], extracted=P['extracted'], audited=P['audited'],
                     subsections=P['subsections'])
     head = s['title'] if not s['number'] else f"{s['number']}. {s['title']}"
-    write(f"{i:02d}-{s['id']}.md", front(meta) + f'\n# {head}\n\n' + '\n\n'.join(block(b) for b in s['blocks']) + '\n')
+    write(f"{i:02d}-{s['id']}.md", front(meta) + f'\n# {head}\n\n' + '\n\n'.join(block(b, s['part']) for b in s['blocks']) + '\n')
 write('README.md', '\n'.join([
     f"# {P['title']}", '',
     'The network of the draft and of its audit, as Markdown: the reader\'s sections at the root, in reading order, and one card per node',
