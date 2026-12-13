@@ -22,7 +22,7 @@ external: true
 
 > “The Szegő projector $S:L^2(SM)\to L^2(SM)$ is the $L^2$-orthogonal projector onto holomorphic functions, namely $S(\sum_k u_k)=\sum_{k\ge0}u_k$. We have the commutation formula: $[S,X]f=\eta_+ f_{-1}-\eta_- f_0$.”
 
-Let (M,g) be a smooth closed oriented Riemannian surface, SM its unit tangent bundle, V the positive rotation generator and Ωₖ(x)=ker(V−ik) on smooth complex functions on SₓM (BLP pp. 7–8). Identify sections with their fibre evaluations on SM. For S the orthogonal projection onto the closed sum of degrees k≥0, every smooth f satisfies (SX−XS)f=η₊f₋₁−η₋f₀. In the distributional setting of Theorem 4.1, p. 16, if φ∈C∞(M), u∈D′(SM) every mode of u is smooth and $(X+\pi^*\phi)u$ is smooth, [equation (4.1)](https://arxiv.org/pdf/2301.07391v3#page=16) gives $(X+\pi^*\phi)Su=S((X+\pi^*\phi)u)+\eta_-u_0-\eta_+u_{-1}$.
+Let (M,g) be a smooth closed oriented Riemannian surface, SM its unit tangent bundle, V the positive rotation generator and Ωₖ(x)=ker(V−ik) on smooth complex functions on SₓM (BLP pp. 7–8). Identify sections with their fibre evaluations on SM. For S the orthogonal projection onto the closed sum of degrees k≥0, every smooth f satisfies (SX−XS)f=η₊f₋₁−η₋f₀. In the distributional setting of Theorem 4.1, p. 16, if φ∈C∞(M), u∈D′(SM), every mode of u is smooth, and $(X+\pi^*\phi)u$ is smooth, [equation (4.1)](https://arxiv.org/pdf/2301.07391v3#page=16) gives $(X+\pi^*\phi)Su=S((X+\pi^*\phi)u)+\eta_-u_0-\eta_+u_{-1}$.
 
 ## Conventions
 

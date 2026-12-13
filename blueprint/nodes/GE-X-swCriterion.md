@@ -20,7 +20,7 @@ external: true
 
 > “A vector $(x_0,\xi_0)\in\mathbb R^d\times\mathbb R^d\setminus\{0\}$ is not in the analytic wavefront set if and only if the following holds: there exists an open neighborhood $O$ of $x_0$, an open conic neighborhood $\Gamma$ of $\xi_0$, and a bounded sequence $u_n$ of distributions with compact support that equals to $u$ in $O$ such that for some $C>0$ we have $|\xi|^n\|\widehat u_n(\xi)\|\le C(C(n+1))^n$, for all $\xi\in\Gamma$.”
 
-[Strohmaier–Witten, arXiv 2302.02709v2, Appendix B pp. 32–33, Proposition B.2](https://arxiv.org/pdf/2302.02709v2#page=33). For any Hilbert space H, u∈D′(ℝᵈ;H), x₀∈ℝᵈ and nonzero ξ₀, (x₀,ξ₀)∉WFₐ(u) iff there exist an open O containing x₀, an open positive cone Γ containing ξ₀, a bounded sequence uₙ∈E′(ℝᵈ;H) and C>0 such that for every integer n≥1, uₙ|O=u|O and |ξ|ⁿ‖ûₙ(ξ)‖≤C(C(n+1))ⁿ for all ξ∈Γ.
+[Strohmaier–Witten, arXiv 2302.02709v2, Appendix B pp. 32–33, Proposition B.2](https://arxiv.org/pdf/2302.02709v2#page=33). For any Hilbert space H, u∈D′(ℝᵈ;H), x₀∈ℝᵈ and nonzero ξ₀, (x₀,ξ₀)∉WFₐ(u) iff there exist an open O containing x₀, an open cone Γ in the punctured frequency space containing ξ₀ and invariant under all positive dilations, a bounded sequence uₙ∈E′(ℝᵈ;H) and C>0 such that for every integer n≥1, uₙ|O=u|O and |ξ|ⁿ‖ûₙ(ξ)‖≤C(C(n+1))ⁿ for all ξ∈Γ.
 
 ## Conventions
 
