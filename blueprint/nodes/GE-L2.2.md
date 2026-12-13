@@ -72,3 +72,4 @@ Frozen candidate `GrassmannianYangyang.orientationDoubleCover` in `GrassmannianY
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_91f5356f21ee | scope: statement | verdict: pass | campaign/reviews/measures-statement-v1-batch2.md
