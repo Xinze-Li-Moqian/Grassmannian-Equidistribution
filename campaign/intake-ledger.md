@@ -7,9 +7,10 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 | rank | event / msg | package | kind | nodes | age (UTC) | notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | msg_13b8ee0b58c0 (1) | dynamics | ready_for_review | GE-D2-return | 2026-12-13T23:34:12+00:00 | `layer: paper` set at `d0100cad0b4a` (sha256 `9402e38d...` verified); request definition gate promotion (`formalized`, `accepted`); forwarded to coordinator. |
-| 2 | msg_b3acf71c0716 / msg_499e4d5491b8 | jacobi | ready_for_review | GE-S2-covector, GE-L2.5 | 2026-12-13T23:45:46+00:00 | Acceptance PASS x2 unconditional (`ctx_30c2d660181e`, candidate `46e6458c6a93`, `campaign/reviews/jacobi-transport-acceptance.md`); `check-receipt` `16/0/2` (`lean-toolchain` & manifest verified by hand); `check-names` `15/15`; forwarded to coordinator & review assistant. |
-| 3 | msg_716dba0874f7 | selection | ready_for_review | GE-S5-distinct, GE-S5-residual | 2026-12-13T23:47:19+00:00 | Independent statement PASS x2 (`ctx_53f28653138d`, candidate `f826ce2801be`, `campaign/reviews/selection-statement-v1.md`); `check-receipt` `4/4 ok`; forwarded to coordinator & review assistant. |
-| 4 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
+| 2 | msg_b43cef22cf38 / msg_a5ba9d2cda3f | dynamics | ready_for_review | GE-D2-jet, GE-S2-lift, GE-L2.13, GE-T2.14 | 2026-12-13T23:51:36+00:00 | Independent statement PASS x4 (`ctx_07e88afaa711`, `campaign/reviews/dynamics-wave3-statement-v1.md` at `0347dca5f66c`, sha256 `07d4465f...` verified); `check-receipt` `8/8 ok`; forwarded to coordinator & review assistant. |
+| 3 | msg_e64c71554087 | conclusion | ready_for_review | GE-S6-hopfIndex, GE-S6-Hopf | 2026-12-13T23:51:53+00:00 | Compiled provider (`9514f2108e7a`, `campaign/worker-reports/conclusion-hopf-index-proof.md` `check-receipt` `3/3 ok`); request `GE-D1-jacobi` proof edge + link child & parent to `formalized`; forwarded to coordinator. |
+| 4 | msg_a1a3f0e72b69 | literature/dynamics | ready_for_review | GE-X-symplecticReturn | 2026-12-13T23:51:55+00:00 | Independent statement PASS r3 (`ctx_3541524a39d7`, `campaign/reviews/dynamics-symplectic-return-statement-v3.md` at `2bb6b711fef3`, sha256 `97c93a4a...` verified); `check-receipt` `2/2 ok`; forwarded to coordinator & review assistant. |
+| 5 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -183,8 +184,14 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Action:** Sent FAIL to `dynamics` lead and coordinator (`run:run_cef001381d97`) (no reply to reviewer; not queued for freeze).
 - **2026-12-13 `msg_e40a6da542ec`** — From `angular` lead (`structworker_238679f6-0522-4dcd-ac33-d07da4ecb19f`): `angular statement candidates ready` (`GE-S4-bigon`, `GE-S4-diff`, `GE-S4-frame`, `GE-S4-jac`, `GE-S4-sine` at `05059b978f315489373b14cf104cbb07380d39fe`; all 10 blob hashes verified). Logged for digest (routine status; awaiting independent statement review).
 - **2026-12-13 `msg_fc61a30ec77b`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Literature Lean drafts` (`30e8422aa` covers 16 literature nodes, compiled with `lake env lean`, 0 gaps). Logged for digest.
+- **2026-12-13 `msg_b43cef22cf38`** — From reviewer `ctx_07e88afaa711` (`structworker_08c54c0f-31e7-4fff-a901-6d7481fa55e1`, `codex / gpt-6.3-astra / medium`), Subject: `Independent dynamics wave 3 statement report`.
+  - **Content:** `GE-D2-jet` (rev 2), `GE-S2-lift`, `GE-L2.13`, `GE-T2.14` all PASS; report `campaign/reviews/dynamics-wave3-statement-v1.md` at `0347dca5f66c35fd430c6c23362fb174f407b1a7` (sha256 `07d4465f748012ea76cadb023ca61bab4a2a7b0bd6ec72b8dfeff516101f21b8`).
+  - **Checks:** `check-receipt`: `8 hash claims, 0 mismatches, 0 unchecked`; `git show 0347dca5...` sha256 verified.
+  - **Action:** Queued #2 (`ready_for_review`, shifting `msg_13b8ee0b58c0 (2)` to #3) and forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`structworker_5640a494-775f-445b-bcfb-55ad773131c7`); resolved prior `GE-D2-jet` FAIL (no reply to reviewer).
+- **2026-12-13 `msg_e64c71554087`** — From `conclusion` lead (`ctx_58bf1285d338`): `GE-S6-hopfIndex provider ready for proof edge and link` (`9514f2108e7a`, `campaign/worker-reports/conclusion-hopf-index-proof.md` `check-receipt` `3/3 ok`). Queued #3 and forwarded to coordinator (`run:run_cef001381d97`).
+- **2026-12-13 `msg_a1a3f0e72b69`** — From reviewer `ctx_3541524a39d7` (`structworker_1ce6bf6c-ca6b-4a5a-8459-c085824aef8b`, `codex / gpt-6.3-astra / medium`), Subject: `GE-X-symplecticReturn r3 statement PASS` (`campaign/reviews/dynamics-symplectic-return-statement-v3.md` at `2bb6b711fef3`, sha256 verified `97c93a4a...`; `check-receipt` `2/2 ok`). Queued #4, forwarded to coordinator & review assistant, and resolved prior `GE-X-symplecticReturn` v2 FAIL (no reply to reviewer).
+- **2026-12-13 `msg_a5ba9d2cda3f`** — From `dynamics` lead (`ctx_dad8d2deef0d`): `dynamics freeze request (PASS x4): GE-D2-jet r2, GE-S2-lift, GE-L2.13, GE-T2.14` (deduplicated into queue #2 with `msg_b43cef22cf38`).
 
 ## Pending / Open Issues
-- `GE-X-symplecticReturn` v2 statement FAIL (`msg_9713f83ecee7`, `campaign/reviews/dynamics-symplectic-return-statement-v2.md`, superseding v1 `msg_2d6224730220`): awaiting `dynamics` lead remediation (neighborhood regularity or narrowed specialization) and v3 re-review.
-- `GE-D2-jet` statement FAIL (`msg_9b4c7250d439`, `campaign/reviews/dynamics-ks-jet-statement-v1.md`): awaiting `dynamics` lead disk regularity/induced area remediation and re-review.
+(None.)
 - `measures` lead (`ctx_842d321192f9`) release/reassignment awaiting owner answer to `q1213-183840`.
