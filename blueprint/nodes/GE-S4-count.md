@@ -23,6 +23,8 @@ For every g,h∈N this gives i(C_g,C_h)≤(2/π)∫_{S_gM}‖v‖_h dL_g(v).
 
 ## Conventions
 
+Use counting measure on the transverse intersection points of each ordered pair of actual lifted lines. Permit countably many and infinite total multiplicity.
+
 Let Γ be the deck group and E=((∂∞M̃)² ∖ diagonal)/swap for the fixed auxiliary hyperbolic metric. Current convergence is vague on E. In the endpoint construction the metric belongs to N, the locus without conjugate points.
 
 For surface statements take M closed, connected and smooth of real dimension two. Assume χ(M)<0. Use one boundary circle, unordered endpoint pairs and ordered pairs of lines. L_g has mass A_g.
@@ -31,7 +33,9 @@ See [GE-D4-L](GE-D4-L.md), [GE-D4-intersection](GE-D4-intersection.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:219–238).
+Outline. In countably many pairs of parametrized flow boxes, the equation γ(t)=η(u) has invertible derivative in (t,u) at a transverse solution. The incidence space thus admits a countable cover by open sets projecting homeomorphically onto open subsets of the line-pair space. Subtract earlier sets to obtain disjoint Borel sheets with Borel images. Summing their indicators gives a measurable count and defines the invariant triple measure by integration. On linked triples partition by the unique deck element taking the endpoint-domain representative to the crossing-point domain. Countable additivity and invariance give equal masses, also for infinite counts. GE-S4-tangent gives the lower bound on linked pairs. Include unlinked triples and apply the transverse density on each sheet by Tonelli.
+
+Reference argument (paper/sections/04-currents.tex:219–238).
 
 ~~~tex
 Consider an actual lifted $g$-line and an actual lifted $h$-line.
@@ -64,6 +68,6 @@ Open. No complete provider identified for this scope.
 
 ## Open issues
 
-- [doubt] Mixed lines may meet more than once. Formalize measurability and the multiplicity count before changing domains.
+None at statement level. The proof obligations above remain.
 
 ## Review log

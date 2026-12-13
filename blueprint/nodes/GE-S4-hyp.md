@@ -23,6 +23,8 @@ The deck action is free, properly discontinuous and cocompact by hyperbolic isom
 
 ## Conventions
 
+Use one chosen curvature −1 metric h and the circle compactification of its lifted disk for every comparison. Equivariance means that the same isometry identifying the cover with the disk conjugates every deck transformation, including reflections of orientation, to its disk action.
+
 Let Γ be the deck group and E=((∂∞M̃)² ∖ diagonal)/swap for the fixed auxiliary hyperbolic metric. Current convergence is vague on E. In the endpoint construction the metric belongs to N, the locus without conjugate points.
 
 For surface statements take M closed, connected and smooth of real dimension two. Assume χ(M)<0. Use one boundary circle, unordered endpoint pairs and ordered pairs of lines. L_g has mass A_g.
@@ -31,7 +33,9 @@ See [GE-D4-chi](GE-D4-chi.md), [GE-D1-metric](GE-D1-metric.md).
 
 ## Proof
 
-Outline. Use uniformization in negative Euler characteristic, then the complete simply connected constant-curvature model. Boundary points are asymptotic classes of hyperbolic rays.
+Outline. Proposed project helper GE-S4-disk. For any complete simply connected surface of curvature −1 an orthonormal frame at a point determines a pointed isometry from the hyperbolic plane. In exponential coordinates Gauss lemma and the normal Jacobi solution sinh r give the polar metric dr²+sinh²r dθ². The radial map from the plane is a local isometry also at zero by the frame derivative. Completeness of the domain makes it a covering by lifting radial segments in normal balls, hence an isometry by simple connectivity. Disk isometries extend to the circle by the Möbius formula and conjugation. Deck freeness and proper discontinuity come from the universal cover, cocompactness from compactness of M.
+
+Use uniformization in negative Euler characteristic, then the complete simply connected constant-curvature model. Boundary points are asymptotic classes of hyperbolic rays.
 
 Apply GE-S6-GB to a smooth metric. Negative Euler characteristic gives negative total scalar curvature. Convert through WithMetric.integral_comp_ofWithMetric and apply Bundle.ContMDiffRiemannianMetric.exists_hyperbolicMetric_metric_eq_rescale at dimension two. Lift the complete hyperbolic metric and use geodesic polar coordinates with angular coefficient sinh r to identify the simply connected cover. Deck isometries then act on the ideal circle.
 
@@ -43,6 +47,6 @@ Upstream candidate Bundle.ContMDiffRiemannianMetric.exists_hyperbolicMetric_metr
 
 ## Open issues
 
-- [doubt] The paper takes the model for granted. Tau Ceti has existence from negative total scalar curvature. The universal-cover and boundary identifications still need to be supplied.
+The proposed disk helper and the conversion to the Tau Ceti metric interface remain internal proof work. No boundary identification for a variable metric is assumed.
 
 ## Review log

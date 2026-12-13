@@ -23,6 +23,8 @@ There exist λ≥1 and D<∞ common to the sequence and limit so that hyperbolic
 
 ## Conventions
 
+Parametrize each lifted geodesic by its own unit speed. Take D=92λ²δ for a common Gromov-product hyperbolicity constant δ of the fixed plane. Compare a ray with the hyperbolic ray based at the same point.
+
 Let Γ be the deck group and E=((∂∞M̃)² ∖ diagonal)/swap for the fixed auxiliary hyperbolic metric. Current convergence is vague on E. In the endpoint construction the metric belongs to N, the locus without conjugate points.
 
 For surface statements take M closed, connected and smooth of real dimension two. Assume χ(M)<0. Use one boundary circle, unordered endpoint pairs and ordered pairs of lines. L_g has mass A_g.
@@ -31,7 +33,9 @@ See [GE-D1-region](GE-D1-region.md), [GE-D4-current](GE-D4-current.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:78–89).
+Outline. Apply the segment bound on [0,n] and [−n,n]. Center the chords in the second case within D of γ(0), so both ends recede at least n/λ−D. Extract locally convergent unit-speed chords by compactness of the possible central vectors. For a point in a bounded ball both possible matching parameters stay bounded by the lower distance estimates. Subsequence limits therefore preserve both bounds. The two half-ray limits cannot have the same endpoint since matching points far along a common ray would have distance at most 2D while their parameter separation tends to infinity. The full limiting line has those two ends by bounded distance and convergence in the disk compactification.
+
+Reference argument (paper/sections/04-currents.tex:78–89).
 
 ~~~tex
 To prove this, take $h_j\to h$ smoothly and $v_j\to v$. The comparison
@@ -56,6 +60,6 @@ Open. No complete provider identified for this scope.
 
 ## Open issues
 
-- [doubt] Gouëzel–Shchur Thm. 1.1 is cited for segments. Derive rays by exhaustion. Constantine Cor. 2.5 and Prop. 2.6 are comparison references, not an unrestricted no-conjugate-points interface. GE-X-morseTracking covers only compact segments.
+Only the compact-segment Morse theorem is external here. Exhaustion and endpoint uniqueness are internal.
 
 ## Review log
