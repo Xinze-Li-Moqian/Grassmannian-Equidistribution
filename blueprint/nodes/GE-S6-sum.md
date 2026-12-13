@@ -1,7 +1,7 @@
 ---
 id: GE-S6-sum
 kind: step
-status: scaffold
+status: statement-specified
 source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:25-29"
 package: conclusion
 statement_inputs: [GE-D1-flow, GE-D1-orbit]
@@ -19,7 +19,11 @@ ml: []
 
 For every sequence of marked unit-speed orbits of a fixed compact metric the total period diverges. Use a positive uniform lower bound from absence of stationary points.
 
+In particular ∑_{j=1}^n T_j≥n b_g→∞, with b_g independent of the sequence.
+
 ## Conventions
+
+In the metric-space application N is the closed locus without conjugate points, C its complement and O its interior. Residual means having meagre complement relative to the indicated space.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,15 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D1-orbit](GE-D1-orbit.md).
 
 ## Proof
 
-Outline. Use [GE-S6-lower](GE-S6-lower.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:25-29.
+Outline. Reference argument (paper/sections/06-conclusion.tex:27–29).
+
+~~~tex
+Fix one of these metrics. The sum of the lengths tends to infinity
+since a nonconstant closed geodesic of a fixed compact metric has
+a positive length lower bound given by the injectivity radius.
+~~~
+
+Use [GE-S6-lower](GE-S6-lower.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:25-29.
 
 ## Lean correspondence
 

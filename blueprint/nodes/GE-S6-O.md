@@ -1,7 +1,7 @@
 ---
 id: GE-S6-O
 kind: step
-status: scaffold
+status: statement-specified
 source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:25-34"
 package: conclusion
 statement_inputs: [GE-D1-region, GE-D1-projected, GE-D1-law, GE-D1-sym, GE-D1-metric]
@@ -19,7 +19,11 @@ ml: []
 
 For each individual sequence on the residual subset of O, apply the weighted limit to every projected continuous test and use invariance of the line map under reversal.
 
+Consequently for residually many g in O there exists a Grassmannian-equidistributed sequence of closed g-geodesics.
+
 ## Conventions
+
+In the metric-space application N is the closed locus without conjugate points, C its complement and O its interior. Residual means having meagre complement relative to the indicated space.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,22 @@ See [GE-D1-region](GE-D1-region.md), [GE-D1-projected](GE-D1-projected.md), [GE-
 
 ## Proof
 
-Outline. Use [GE-T1.4](GE-T1.4.md), [GE-S6-sum](GE-S6-sum.md), [GE-S6-average](GE-S6-average.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:25-34.
+Outline. Reference argument (paper/sections/06-conclusion.tex:25–34).
+
+~~~tex
+On $\mathcal O$, Theorem~\ref{thm:individual} gives a residual set
+of metrics with individual convergence \eqref{eq:individual}.
+Fix one of these metrics. The sum of the lengths tends to infinity
+since a nonconstant closed geodesic of a fixed compact metric has
+a positive length lower bound given by the injectivity radius.
+For each continuous test, split the average \eqref{eq:averages}
+into a fixed finite initial part and a tail on which the normalized
+orbit errors are uniformly small. The initial part has vanishing
+relative weight, so the averages converge to $m_g$. Projection to
+$G_1(M)$ gives \eqref{eq:grassmannian}.
+~~~
+
+Use [GE-T1.4](GE-T1.4.md), [GE-S6-sum](GE-S6-sum.md), [GE-S6-average](GE-S6-average.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:25-34.
 
 ## Lean correspondence
 

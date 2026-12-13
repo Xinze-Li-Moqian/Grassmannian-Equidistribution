@@ -1,7 +1,7 @@
 ---
 id: GE-S6-C
 kind: step
-status: scaffold
+status: statement-specified
 source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:19-23"
 package: conclusion
 statement_inputs: [GE-D1-region, GE-D1-projected, GE-D1-law, GE-D1-orbit, GE-D1-metric]
@@ -19,7 +19,11 @@ ml: []
 
 Restrict generic base equidistribution to the open complement of N and intersect with the relative rigidity set. Every resulting metric admits a cumulative line-equidistributed sequence.
 
+For residually many g in C there exists a Grassmannian-equidistributed sequence of closed g-geodesics.
+
 ## Conventions
+
+In the metric-space application N is the closed locus without conjugate points, C its complement and O its interior. Residual means having meagre complement relative to the indicated space.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,17 @@ See [GE-D1-region](GE-D1-region.md), [GE-D1-projected](GE-D1-projected.md), [GE-
 
 ## Proof
 
-Outline. Use [GE-T1.3](GE-T1.3.md), [GE-S1-generic](GE-S1-generic.md), [GE-S2-closed](GE-S2-closed.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:19-23.
+Outline. Reference argument (paper/sections/06-conclusion.tex:19–23).
+
+~~~tex
+On $\mathcal C$, intersect the residual set of
+Theorem~\ref{thm:rigidity} with the residual set of Li and Staffa
+\cite[Theorem~1.1]{LiStaffa}. For every metric in the intersection
+the resulting base-equidistributed sequence satisfies
+\eqref{eq:grassmannian}.
+~~~
+
+Use [GE-T1.3](GE-T1.3.md), [GE-S1-generic](GE-S1-generic.md), [GE-S2-closed](GE-S2-closed.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:19-23.
 
 ## Lean correspondence
 
