@@ -10,7 +10,10 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - `conclusion`: `ctx_58bf1285d338`
 
 ## Received Reports
-(None yet.)
+- **2026-12-13 `msg_f90c54b136f2`** — From `conclusion` lead (`ctx_58bf1285d338` / `structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d`), Subject: `Conclusion statement batch and custody receipt`.
+  - **Content:** 8 v1 statement candidates (`941c8aa8205106fe10d12cd4b5041862db6586e2`) & local checks in `campaign/checkpoints/lead-conclusion.md`; independent statement review active (`run_e20c634ce13c`, `task_310ddf547e1e` / `ctx_602d5f6d18ac`); prep workers (`ctx_a761265e06d1`, `ctx_acd153d0d9d9`) accepted & retained at Hopf/conformal gates; proof-worker count 0; `GE-S6-empty` expansion (`833a6de14e18747d1b338aba6940457c6daaf688`) passed proof-layout check.
+  - **Checks:** `check-receipt` on `campaign/checkpoints/lead-conclusion.md`: 0 hash claims, 0 mismatches, 0 unchecked. Verified `campaign/events.jsonl` lines 980–981 record `completion` for both prep workers.
+  - **Action:** Logged for digest (routine status; review still active, no coordinator decision required yet).
 
 ## Pending / Open Issues
 (None yet.)

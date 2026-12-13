@@ -8,7 +8,7 @@
 
 ## What is done
 - Initialized `campaign/intake-ledger.md` and `campaign/checkpoints/intake.md`.
-- Checked Orca orchestration inbox (`orca orchestration check --full --unread`): no messages yet.
+- Processed `msg_f90c54b136f2` from `conclusion` lead (`Conclusion statement batch and custody receipt`): verified prep worker completions recorded in `campaign/events.jsonl` (lines 980–981), ran `check-receipt` on `campaign/checkpoints/lead-conclusion.md` (0 hash claims, 0 mismatches, 0 unchecked), and logged for digest.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
