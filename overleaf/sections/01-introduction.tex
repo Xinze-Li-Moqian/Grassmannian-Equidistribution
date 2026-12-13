@@ -63,14 +63,28 @@ if \eqref{eq:grassmannian} holds for all tests depending only on $x$,
 and \emph{Grassmannian-equidistributed} if it holds for every
 $H\in C(G_1(M))$.
 
-We use the following subsets of the space of metrics.
+\begin{definition}[Metrics with and without conjugate points]
+\label{def:regions}
+A metric $g\in\Met^\infty(M)$ \emph{has conjugate points} if some
+complete unit-speed $g$-geodesic admits a nonzero Jacobi field
+vanishing at two distinct times. Otherwise, $g$ \emph{has no conjugate
+points}. We define
 \begin{equation}\label{eq:regions}
- \begin{gathered}
- \mathcal N=\{g\in\Met^\infty(M):g\text{ has no conjugate points}\},\\
- \mathcal C=\Met^\infty(M)\setminus\mathcal N,\qquad
- \mathcal O=\Int_{C^\infty}\mathcal N .
- \end{gathered}
+ \begin{aligned}
+ \mathcal C&=\{g\in\Met^\infty(M):g\text{ has conjugate points}\},\\
+ \mathcal N&=\{g\in\Met^\infty(M):g\text{ has no conjugate points}\},\\
+ \mathcal O&=\Int_{C^\infty}\mathcal N,
+ \end{aligned}
 \end{equation}
+where $\Int_{C^\infty}$ denotes the interior with respect to the
+$C^\infty$ topology.
+\end{definition}
+
+Thus $g\in\mathcal O$ if and only if every metric in some
+$C^\infty$-neighborhood of $g$ has no conjugate points. The set
+$\mathcal C$ is open by Lemma~\ref{lem:index-criterion}. Consequently,
+$\mathcal C\cup\mathcal O$ is open and dense in $\Met^\infty(M)$, and
+the proof of Theorem~\ref{thm:main} treats these two regions separately.
 
 Write $R(x,v)=(x,-v)$ for reversal on $S_gM$ and $\pi(x,v)=x$
 for the projection onto $M$.
