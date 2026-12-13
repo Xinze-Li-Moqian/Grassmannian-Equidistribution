@@ -1,11 +1,11 @@
 ---
 id: GE-S2-liouville
 kind: step
-status: statement-frozen
+status: formalized
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:29-33 · paper/sections/02-preliminaries.tex:11-13"
 package: measures
 statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]
-proof_inputs: [GE-X-liouville, GE-L2.2]
+proof_inputs: [GE-X-liouville, GE-L2.2, GE-D1-area, GE-D1-base, GE-D1-normal, GE-D2-cover]
 owner: unassigned
 interface_version: 1
 difficulty: standard

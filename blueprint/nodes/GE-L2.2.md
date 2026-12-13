@@ -1,11 +1,11 @@
 ---
 id: GE-L2.2
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "§2 lem:orientation-lift (overleaf/sections/02-preliminaries.tex:36) · overleaf/sections/02-preliminaries.tex:36-59 · paper/sections/02-preliminaries.tex:26-38"
 package: measures
 statement_inputs: [GE-D2-cover, GE-D1-admissible, GE-D1-normal, GE-D1-liouville, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-area]
-proof_inputs: [GE-S2-sheet]
+proof_inputs: [GE-S2-sheet, GE-D1-flow, GE-D1-reverse]
 owner: unassigned
 interface_version: 1
 difficulty: standard
