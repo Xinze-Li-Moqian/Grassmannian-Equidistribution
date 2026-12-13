@@ -3,7 +3,10 @@
 Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 
 ## Queue (coordinator, in order)
-(Empty.)
+
+| rank | event / msg | package | kind | nodes | age (UTC) | notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | msg_63d2f3655120 | dynamics | ready_for_review | GE-S2-period | 2026-12-13T23:17:36+00:00 | Independent statement PASS (`ctx_417ab2f3ab49`, commit `2fbec085cb5f`, `campaign/reviews/dynamics-period-statement-v1.md`); `check-receipt` `4/4 ok`; forwarded to coordinator & review assistant. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -78,6 +81,10 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Action:** Queued #1 for `config-pins` disposition and notified coordinator (`run:run_cef001381d97`). Acceptance reviews Batch A (`ctx_640927fc2069`) & Batch B (`ctx_f634db6d161c`) active.
 - **2026-12-13 `msg_cb2ecfa8b99b`** — From `conclusion` lead (`ctx_58bf1285d338`): `Hopf averaged-index statement review is active` (`GE-S6-hopfIndex` at `8e147bae1346b59262ea713080e803ae77378601`; reviewer `ctx_c7b20d610662` / `task_096ebae5c2cd`, Antigravity Gemini 4 Neon Medium active in `run_e20c634ce13c`). Logged for digest.
 - **2026-12-13 `msg_337ad17845d9`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): `measures-integration.json` `config-pins` disposition recorded at `14d7a82a0`. Removed `msg_44b9670f01d9` from queue (queue now empty).
+- **2026-12-13 `msg_63d2f3655120`** — From reviewer `ctx_417ab2f3ab49` (`structworker_4bfd0b74-8a94-4cd7-bd8c-a70a990de321`, `codex / gpt-6.3-astra / medium`), Subject: `Independent GE-S2-period statement PASS`.
+  - **Content:** `GE-S2-period` PASS at `2fbec085cb5fbb1fea32e5963dba183896cbfb83`; report `campaign/reviews/dynamics-period-statement-v1.md` (sha256 `3d8ee7044ef77453a066253796e75f1bcc357bccc42a051934e3c3eff7be09e0`).
+  - **Checks:** `check-receipt` on `campaign/reviews/dynamics-period-statement-v1.md`: `4 hash claims, 0 mismatches, 0 unchecked`; `shasum -a 256` verified.
+  - **Action:** Queued #1 (`ready_for_review`) and forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`structworker_5640a494-775f-445b-bcfb-55ad773131c7`) (no reply to reviewer).
 
 ## Pending / Open Issues
 (None yet.)
