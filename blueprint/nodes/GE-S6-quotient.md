@@ -17,7 +17,7 @@ ml: []
 
 ## Statement
 
-For a fixed oriented no-focal-points surface with χ<0 use a compact time-preserving expansive mixing quotient with local product structure. Its fibres arise from transverse intervals of parallel vectors in maximal flat strips, or are singletons.
+For a fixed oriented no-focal-points surface with χ<0 use a compact time-preserving expansive mixing quotient. Nearby points have a common local center-stable and center-unstable intersection, unique up to the flow orbit (GR Theorem 5.1(iv) p. 20 and paper/sections/06-conclusion.tex:53–56). Its fibres arise from transverse intervals of parallel vectors in maximal flat strips, or are singletons.
 
 For each such metric there exists a continuous surjection q from the unit bundle to this compact metric flow, intertwining all times.
 
@@ -61,6 +61,8 @@ The source argument is located at paper/sections/06-conclusion.tex:48-61.
 Open. No complete provider identified for this scope.
 
 ## Open issues
+
+The project deliberately reads the local product condition of GR p. 19 up to the flow orbit. Literal uniqueness of the small time shift fails for x=y. Uniform continuity on the compact flow makes the displacement by any sufficiently small shift uniformly small at all times, so y itself belongs to both local center sets. Statement review must check this interpretation against GR pp. 19–20, especially Theorem 5.1(iv).
 
 Confirm the one-ε formulation with continuous surjective time change against GR Definition 1.1 p. 2 during statement review.
 
