@@ -8,7 +8,8 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | msg_13b8ee0b58c0 (1) | dynamics | ready_for_review | GE-D2-return | 2026-12-13T23:34:12+00:00 | `layer: paper` set at `d0100cad0b4a` (sha256 `9402e38d...` verified); request definition gate promotion (`formalized`, `accepted`); forwarded to coordinator. |
 | 2 | msg_b3acf71c0716 / msg_499e4d5491b8 | jacobi | ready_for_review | GE-S2-covector, GE-L2.5 | 2026-12-13T23:45:46+00:00 | Acceptance PASS x2 unconditional (`ctx_30c2d660181e`, candidate `46e6458c6a93`, `campaign/reviews/jacobi-transport-acceptance.md`); `check-receipt` `16/0/2` (`lean-toolchain` & manifest verified by hand); `check-names` `15/15`; forwarded to coordinator & review assistant. |
-| 3 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
+| 3 | msg_716dba0874f7 | selection | ready_for_review | GE-S5-distinct, GE-S5-residual | 2026-12-13T23:47:19+00:00 | Independent statement PASS x2 (`ctx_53f28653138d`, candidate `f826ce2801be`, `campaign/reviews/selection-statement-v1.md`); `check-receipt` `4/4 ok`; forwarded to coordinator & review assistant. |
+| 4 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -172,6 +173,10 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Checks:** `check-receipt`: `16 hash claims, 0 mismatches, 2 unchecked` (`lean-toolchain` at `46e6458c6a93` verified `dd887f34...` and manifest at `5a7ded1f7fe6` verified `61533470...`); `shasum -a 256` verified.
   - **Action:** Queued #2 (`ready_for_review`, shifting `msg_13b8ee0b58c0 (2)` to #3) and forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`structworker_5640a494-775f-445b-bcfb-55ad773131c7`) (no reply to reviewer).
 - **2026-12-13 `msg_499e4d5491b8`** — From `jacobi` lead (`ctx_ecf3b2e00f26`): `Publish the two passing Jacobi transport verdicts` (`check-names` 15/15 ok; deduplicated into queue #2 with `msg_b3acf71c0716`).
+- **2026-12-13 `msg_716dba0874f7`** — From reviewer `ctx_53f28653138d` (`structworker_19d02cf7-cffa-4c0f-89ce-f34dd57d39a8`, `antigravity / gemini-4-neon-medium`), Subject: `Independent statement review report: selection-statement-v1 (GE-S5-distinct PASS, GE-S5-residual PASS)`.
+  - **Content:** `GE-S5-distinct`, `GE-S5-residual` both PASS at `f826ce2801be191335a278c6ced442c8a26a2231`; report `campaign/reviews/selection-statement-v1.md` (sha256 `89c1133bd0b0721be71cb734494b256bcfb0eb54c6feff9b45a8d650b2ebb796`).
+  - **Checks:** `check-receipt`: `4 hash claims, 0 mismatches, 0 unchecked`; `shasum -a 256` verified.
+  - **Action:** Queued #3 (`ready_for_review`, shifting `msg_13b8ee0b58c0 (2)` to #4) and forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`structworker_5640a494-775f-445b-bcfb-55ad773131c7`) (no reply to reviewer).
 
 ## Pending / Open Issues
 - `GE-X-symplecticReturn` statement FAIL (`msg_2d6224730220`, `campaign/reviews/dynamics-symplectic-return-statement-v1.md`): coordinator decided Option B (`msg_df6c123ed42b`), awaiting `dynamics` lead remediation and re-review.
