@@ -1,0 +1,1347 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools,mathrsfs}
+\usepackage{microtype}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Met}{\operatorname{Met}^{\infty}}
+\newcommand{\Area}{\operatorname{Area}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\WF}{\operatorname{WF}_{\!A}}
+\newcommand{\Cur}{\mathscr C}
+\newcommand{\Nset}{\mathcal N}
+\newcommand{\Cset}{\mathcal C}
+\newcommand{\Oset}{\mathcal O}
+\newcommand{\dd}{\,d}
+\DeclareMathOperator{\Int}{Int}
+\DeclareMathOperator{\Prob}{Prob}
+\title[$C^\infty$-closing lemma and equidistribution]{A $C^\infty$-Closing Lemma and Equidistribution of Closed Geodesics on Surfaces}
+\author{}
+\date{}
+\hypersetup{pdftitle={A C-infinity Closing Lemma and Equidistribution of Closed Geodesics on Surfaces}}
+
+\begin{document}
+\begin{abstract}
+We prove a $C^\infty$-closing lemma for geodesic flows on closed surfaces, with perturbations taken within the space of smooth Riemannian metrics: for every smooth Riemannian metric $g$ and every unit vector $(x,v)\in S_gM$, there are smooth metrics $g_j\to g$ in $C^\infty$ for which the same vector $(x,v)$ is periodic. Thus the smooth closing problem has an affirmative answer within the class of Riemannian geodesic flows on closed surfaces. The closing lemma follows from our generic phase-space equidistribution theorem: for a Baire-generic smooth Riemannian metric on any closed connected surface, possibly nonorientable, there is a sequence of closed geodesics whose symmetrized arclength measures, summed and normalized by total length, converge to Liouville measure on the unit tangent bundle. For generic metrics with conjugate points, normalized area has a unique invariant reversal-symmetric lift; for generic metrics in the interior of the no-conjugate-points locus, Liouville measure is approximated by individual symmetrized periodic-orbit probabilities.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+The closing problem asks whether a prescribed phase point can be made periodic by an arbitrarily small perturbation of the dynamics. For Riemannian geodesic flows, Rifford \cite{Rifford} proved a metric closing lemma under $C^1$ perturbations. As emphasized by Irie \cite[Section~3.3]{IrieICM}, as of 2026 even the corresponding $C^2$ metric closing lemma was not known. As a consequence of our equidistribution theorem, we prove a $C^\infty$-closing lemma for geodesic flows on every closed surface, using only perturbations of the Riemannian metric. This gives an affirmative answer, within this Riemannian geodesic-flow class, to the smooth closing problem related to Problem~10 in Smale's list \cite{SmaleProblems}; Smale's problem itself concerns arbitrary diffeomorphisms and is substantially more general.
+
+For a generic smooth Riemannian metric on a closed surface, Li and Staffa \cite[Theorem 1.1]{LS} and Liu and Liu \cite[Theorem 1.4]{LL} proved that a sequence of closed geodesics can distribute its cumulative length according to area. We prove that the sequence can also distribute its tangent directions uniformly in angle, with the two orientations of each geodesic counted with equal weight. This phase-space equidistribution yields density of periodic vectors, and a small change of coordinates then turns that generic density statement into a closing lemma at an arbitrary metric and an arbitrary prescribed unit vector.
+
+Let $M$ be a closed connected smooth surface. Write $\Met(M)$ for the space of smooth Riemannian metrics with the $C^\infty$ topology. For a fixed metric $g$, write
+\[
+ SM=\{(x,v)\in TM:g_x(v,v)=1\},\qquad
+ \pi:SM\longrightarrow M,\qquad R(x,v)=(x,-v).
+\]
+We use $S_gM$ when the dependence on the metric must be specified. Let $dA_g$ be area measure and $A_g=\Area_g(M)$. The Liouville probability $m_g$ on $SM$ is given in a local orthonormal frame by
+\begin{equation}\label{eq:liouville}
+ dm_g=\frac{dA_g}{A_g}\frac{d\theta}{2\pi}.
+\end{equation}
+This formula is independent of the frame, including its orientation.
+
+For a closed unit-speed $g$-geodesic $\gamma$ of length $\ell$, define its symmetrized arclength measure and probability by
+\begin{equation}\label{eq:orbital}
+ \nu_\gamma(f)=\frac12\int_0^\ell
+ \bigl(f(\gamma(s),\dot\gamma(s))+f(\gamma(s),-\dot\gamma(s))\bigr)\dd s,
+ \qquad \eta_\gamma=\ell^{-1}\nu_\gamma.
+\end{equation}
+Both measures are invariant under the geodesic flow and reversal, and are independent of the orientation chosen for $\gamma$.
+
+\begin{theorem}\label{thm:main}
+Let $M$ be a closed connected smooth surface, possibly nonorientable. There exists a residual subset $\mathcal R\subset\Met(M)$ such that for every $g\in\mathcal R$ there is a sequence of nonconstant closed $g$-geodesics $\{\gamma_j\}_{j\ge1}$ satisfying
+\begin{equation}\label{eq:main}
+ \lim_{N\to\infty}
+ \frac{\displaystyle\sum_{j=1}^N\nu_{\gamma_j}(f)}
+ {\displaystyle\sum_{j=1}^N\ell_g(\gamma_j)}
+ =\int_{SM}f\dd m_g
+ \qquad\text{for every }f\in C(SM).
+\end{equation}
+In particular, periodic vectors are dense in $SM$.
+\end{theorem}
+
+\begin{corollary}[$C^\infty$-closing lemma for geodesic flows on surfaces]\label{cor:closing}
+Let $M$ be a closed connected smooth surface, possibly nonorientable. For every $g\in\Met(M)$ and every $(x,v)\in S_gM$, there exist smooth Riemannian metrics $g_j$ on $M$ and times $T_j>0$ such that
+\[
+ g_j\xrightarrow{C^\infty}g,\qquad
+ (g_j)_x(v,v)=1,\qquad
+ \varphi_{T_j}^{g_j}(x,v)=(x,v).
+\]
+\end{corollary}
+
+\begin{proof}
+Choose metrics $\widehat g_j\in\mathcal R$ converging to $g$ in $C^\infty$. Under radial identification, the vectors
+\[
+ \widehat z_j=\left(x,\frac{v}{|v|_{\widehat g_j}}\right)\in S_{\widehat g_j}M
+\]
+converge in $TM$ to $(x,v)$. By Theorem~\ref{thm:main}, periodic vectors are dense in $S_{\widehat g_j}M$. Hence we may choose periodic vectors $z_j=(x_j,v_j)\in S_{\widehat g_j}M$, with periods $T_j>0$, such that $z_j\to(x,v)$ in $TM$.
+
+Choose diffeomorphisms $\Psi_j:M\to M$ with
+\[
+ \Psi_j\xrightarrow{C^\infty}\operatorname{id}_M,\qquad
+ \Psi_j(x)=x_j,\qquad d\Psi_j|_x(v)=v_j.
+\]
+For completeness, such maps can be produced in a fixed coordinate ball about $x$: choose linear maps $A_j\to I$ with $A_jv=v_j$ in the coordinate trivialization, prescribe the affine first jet $y\mapsto x_j+A_j(y-x)$ near $x$, and interpolate it to the identity with a fixed cutoff. For $j$ large the resulting map is a diffeomorphism, and the construction converges to the identity in every $C^r$ norm.
+
+Set
+\[
+ g_j=\Psi_j^*\widehat g_j.
+\]
+Then $g_j\to g$ in $C^\infty$ and
+\[
+ (g_j)_x(v,v)=(\widehat g_j)_{x_j}(v_j,v_j)=1.
+\]
+The map $\Psi_j:(M,g_j)\to(M,\widehat g_j)$ is an isometry. Naturality of the geodesic flow therefore gives
+\[
+ d\Psi_j\circ\varphi_t^{g_j}
+ =\varphi_t^{\widehat g_j}\circ d\Psi_j.
+\]
+Since $d\Psi_j(x,v)=z_j$ and $z_j$ has period $T_j$, we obtain
+$\varphi_{T_j}^{g_j}(x,v)=(x,v)$.
+\end{proof}
+
+Since the geodesic flow preserves a smooth full-support finite measure, every point of $SM$ is nonwandering. Thus Corollary~\ref{cor:closing} is a genuine $C^\infty$-closing lemma within the Riemannian metric class, not merely a density statement for the projections of periodic orbits. Rifford's theorem gives the corresponding result for $C^1$ metric perturbations \cite{Rifford}; Irie explicitly noted that the $C^2$ version was not known \cite[Section~3.3]{IrieICM}.
+
+All the geodesics in \eqref{eq:main} belong to one metric. Repetitions and self-intersections are allowed, and each traversal contributes its full length. For a smoothly bounded disk $D$ with a local orthonormal frame and an angular interval $I$ modulo $2\pi$, the fraction of total symmetrized arclength spent in $D$ with direction in $I$ tends to $\Area_g(D)|I|/(2\pi A_g)$. This follows by approximation, since the boundary of the test set is $m_g$-null.
+
+The quotient $SM/\{v\sim -v\}$ is the bundle of unoriented tangent lines. Pushforward to this quotient identifies reversal-invariant probabilities on $SM$ with probabilities on the tangent-line bundle and preserves weak convergence: a continuous test on $SM$ has the same integral against an even measure as its even part $(f+f\circ R)/2$. Thus \eqref{eq:main} is precisely Grassmannian equidistribution of the unoriented closed geodesics. We use $SM$ throughout the proof.
+
+We call a sequence \emph{base-equidistributed} if \eqref{eq:main} holds for tests depending only on $x$. The right side then equals the normalized area integral. Uniform approximation shows that it suffices to test smooth functions on $M$.
+
+\subsection{Relation with previous results}
+
+Marques, Neves, and Song \cite[Introduction, final paragraph]{MNS} asked whether their equidistribution theorem for embedded minimal hypersurfaces in ambient dimensions three through seven extends to the Grassmannian bundle. Theorem~\ref{thm:main} answers the natural two-dimensional analogue for immersed closed geodesics. In dimensions three through six, De Rosa and Halavati \cite[Theorem 1.3]{DH} obtain Grassmannian equidistribution at a fixed metric for embedded hypersurfaces stationary for a sequence of elliptic anisotropies converging smoothly to the area integrand. Their equidistribution theorem does not include dimension two.
+
+For a fixed cooriented contact structure on a closed three-manifold, Irie \cite[Theorem 1.1 and Corollary 1.4]{Irie} proved equidistribution in phase space for generic contact forms. In the paragraph following their Theorem 1.2, Liu and Liu \cite[pp.~3--4]{LL} observe that, for generic symmetric Finsler metrics $F$, convergence of the currents in their equation (1.1) extends to all smooth tests on the unit cotangent bundle satisfying $f(x,p)=f(x,-p)$. Their Riemannian closed-geodesic theorem uses tests on the base. Genericity among contact forms or symmetric Finsler metrics need not restrict to genericity among Riemannian metrics. Contreras, Knieper, Mazzucchelli, and Schulz \cite[pp.~1699--1700]{CKMS} described both equidistribution in the unit tangent bundle and density of periodic directions for generic Riemannian metrics as open. Theorem~\ref{thm:main} gives the equidistribution statement with both orientations counted with equal weight.
+
+One way to recover angular information from base equidistribution is to show that projection to $M$ determines the limiting invariant measure. Flaminio's injectivity result on the positively curved two-sphere is recalled in \cite[Section 1.2]{BLP}. The proof of \cite[Lemma 5.2]{BLP} gives the required injectivity on the two-sphere without a curvature restriction. Corollary~\ref{cor:sphere} records the consequence on $S^2$ and $\mathbb{RP}^2$.
+
+Katok, Knieper, and Weiss \cite[Conjecture 3]{KKW} asked whether Liouville measure is the only invariant probability projecting to normalized volume on a compact negatively curved manifold. Han \cite[Theorem 1.1]{Han} proves this in dimension two, more generally on connected complete oriented surfaces of finite area with ergodic Liouville measure. His theorem requires no reversal symmetry. Together with the ergodicity theorem of Rodriguez Hertz, Rodriguez Hertz, and Wu \cite[Theorem 1.1]{RRW}, this gives uniqueness on closed surfaces of nonpositive curvature and negative Euler characteristic, using the orientation cover when necessary. Every base-equidistributed sequence then satisfies \eqref{eq:main}. Theorem~\ref{thm:rigidity} below uses reversal symmetry, which makes the first angular Fourier mode vanish, and makes no ergodicity assumption.
+
+For every fixed metric without focal points on a closed surface of negative Euler characteristic, individual oriented periodic orbit probabilities already approximate $m_g$. This includes all nonpositively curved metrics on such a surface. We give the deduction from Gelfert and Ruggiero \cite{GR} in Section~\ref{sec:completion}, including the lifting of periodic points from their quotient flow.
+
+There is also an extensive literature on the distribution of curves of a fixed topological type. Mirzakhani \cite[Theorems 1.1--1.3]{Mir08} proved counting and orbit-distribution theorems for simple multicurves; the orbit measures converge to a multiple of Thurston measure on measured laminations. Her later paper \cite[Section 1.6(3)]{Mir16} explicitly states a corresponding distribution result in the unit tangent bundle and observes that its simple-curve case follows from \cite{Mir08}. Erlandsson and Souto \cite[Theorems 1.1--1.2]{ESphase} prove that, on every closed orientable negatively curved surface, the total-length-normalized sum over closed geodesics of any fixed primitive topological type and length at most $L$ converges to a probability independent of the type. This probability is singular with respect to Liouville measure. Thus full phase-space averaging for a fixed type is already known, with a different limiting measure.
+
+These counting results are not confined to negative curvature. Erlandsson, Parlier, and Souto \cite[Corollary 1.3]{EPS} obtain fixed-type counting asymptotics for minimum free-homotopy-class lengths for every Riemannian metric on a closed orientable surface of genus at least two. Rafi and Souto \cite[Theorem 1.2]{RS} prove orbit-distribution results for filling currents. Effective refinements are given by Eskin, Mirzakhani, and Mohammadi \cite[Theorem 1.1]{EMM} for rational simple multicurves and by Arana-Herrera \cite[Theorem 1.1]{AH} for filling closed curves. For nonorientable hyperbolic surfaces, Gendulphe \cite[Theorems 14.1 and 15.1]{Gendulphe} shows that normalization by the full measured-lamination dimension gives a zero counting-measure limit; Erlandsson, Gendulphe, Pasquinelli, and Souto \cite[Theorems 1.1--1.4]{EGPS} describe the relevant orbit closures, with their stated exceptional surfaces excluded. These results do not identify their fixed-metric phase-space averages with Liouville measure.
+
+Theorem~\ref{thm:main} takes genericity in the entire space of smooth Riemannian metrics, on every closed surface, and uses Liouville measure as its target. The fixed-type distribution theorems and special-case consequences described above do not supply this full statement.
+
+\subsection{Two open sets of metrics}
+
+On a geodesic with conjugate points, the transport equation forces extra regularity of the distributions that describe the angular law. When conjugate points are absent, we use a second constraint, the distribution of ideal endpoints on the universal cover. Put
+\begin{equation}\label{eq:regions}
+ \begin{split}
+ \Nset&=\{g\in\Met(M):g\text{ has no conjugate points}\},\\
+ \Cset&=\Met(M)\setminus\Nset,\qquad
+ \Oset=\Int_{C^\infty}\Nset.
+ \end{split}
+\end{equation}
+The set $\Nset$ is closed, so $\Cset\cup\Oset$ is open and dense. Write $\varphi_t^g$ for the geodesic flow on $SM$. Reversal satisfies $R\circ\varphi_t^g=\varphi_{-t}^g\circ R$.
+
+\begin{theorem}\label{thm:rigidity}
+There is a residual subset of $\Cset$ such that for every metric $g$ in this subset, $m_g$ is the unique probability measure $\mu$ on $SM$ satisfying
+\begin{equation}\label{eq:admissible}
+ (\varphi_t^g)_*\mu=\mu\quad(t\in\mathbb R),\qquad
+ R_*\mu=\mu,\qquad \pi_*\mu=A_g^{-1}dA_g.
+\end{equation}
+Consequently, for such a metric every base-equidistributed sequence of closed geodesics satisfies \eqref{eq:main}.
+\end{theorem}
+
+\begin{theorem}\label{thm:noconj}
+There is a residual subset of $\Oset$ such that for every metric $g$ in this subset there exists a sequence of geometrically distinct closed geodesics $\gamma_j$ with
+\begin{equation}\label{eq:individual}
+ \eta_{\gamma_j}\rightharpoonup m_g.
+\end{equation}
+\end{theorem}
+
+Theorem~\ref{thm:rigidity} applies to every sequence with the prescribed base distribution. Theorem~\ref{thm:noconj} selects a sequence for which convergence holds one geometric geodesic at a time, with the symmetrization in \eqref{eq:orbital}. Together with base equidistribution on $\Cset$ and length averaging on $\Oset$, these statements give Theorem~\ref{thm:main}.
+
+On $\Cset$, we first prove that the support of every measure satisfying \eqref{eq:admissible} contains every direction with conjugate points. Base equidistribution then gives a closed orbit with a negative index variation on a compact interval. At a generic smooth metric, a local argument near an elliptic point gives a hyperbolic orbit retaining this variation. We obtain a transverse homoclinic for that orbit, passing to the orientation cover if necessary. The variation and the crossing persist under analytic approximation. At the approximating metrics, analytic regularity near the orbit and unique continuation give uniqueness. A closed graph argument yields Theorem~\ref{thm:rigidity}.
+
+On $\Oset$, we approximate the Liouville current by weighted individual closed curves. A conformal variation selects nearby metrics at which the associated orbital measures have the desired base projection in the limit. A sharp angular intersection inequality then determines the entire limit. Nondegeneracy of the closed geodesics in $\Oset$ permits a Baire argument at a fixed metric. Throughout, the interior in \eqref{eq:regions} is taken in the smooth topology.
+
+The averaging in Theorem~\ref{thm:main} cannot be removed throughout the full metric space. Proposition~\ref{prop:openobstruction} gives a nonempty smooth open set on every closed surface where individual symmetrized probabilities cannot approach $m_g$. Under Liouville ergodicity, individual convergence can be extracted from cumulative convergence by Proposition~\ref{prop:ergodicextraction}. Section~7 also distinguishes existence of such a sequence from convergence for every sequence of long primitive geodesics.
+
+
+\section{Preliminaries}
+
+\subsection{Measures and conjugate points}
+
+Fix a reference metric $g_*$ and identify $Y=S_{g_*}M$ with $S_gM$ by radial rescaling $v\mapsto v/|v|_g$. Projection and reversal are then fixed. The geodesic vector field $X_g$ depends continuously on $g$ in the smooth topology, and $m_g$ depends weakly continuously on $g$. Fix a metric $d_w$ inducing weak convergence on $\Prob(Y)$.
+
+Write $\mathcal P_g$ for the probabilities satisfying \eqref{eq:admissible}. These form a compact set containing $m_g$, and the assignment $g\mapsto\mathcal P_g$ has closed graph. Indeed, projection and reversal pass to weak limits. For invariance, if $g_j\to g$ smoothly and finite measures $\mu_j$ of bounded mass, invariant under the corresponding flows, converge weakly to $\mu$, uniform convergence of $X_{g_j}\phi$ gives
+\begin{equation}\label{eq:closedgraph}
+ \int_Y X_{g_j}\phi\dd\mu_j=0
+ \quad\Longrightarrow\quad
+ \int_Y X_g\phi\dd\mu=0
+ \qquad(\phi\in C^\infty(Y)).
+\end{equation}
+The derivative of $\int_Y\phi\circ\varphi_t^g\dd\mu$ is
+$\int_Y X_g(\phi\circ\varphi_t^g)\dd\mu$, so vanishing against every smooth test is equivalent to flow invariance.
+
+If $M$ is nonorientable, give its connected orientation double cover $\widehat M$ the pullback metric $\widehat g$. Denote the induced covering of unit bundles by $\Pi:S\widehat M\to SM$. For $\mu\in\mathcal P_g$ the lift defined by
+\[
+ \int_{S\widehat M}\phi\dd\widehat\mu
+ =\int_{SM}\frac12\sum_{\Pi\widehat v=v}\phi(\widehat v)\dd\mu(v)
+\]
+belongs to $\mathcal P_{\widehat g}$. Flow and reversal map each fiber of $\Pi$ bijectively to the corresponding fiber. The base projection is $dA_{\widehat g}/(2A_g)$ since both sheets have equal weight. Moreover,
+$\Pi_*\widehat\mu=\mu$ and $\Pi_*m_{\widehat g}=m_g$.
+In particular, uniqueness upstairs implies uniqueness downstairs.
+
+For $z\in SM$ let $\gamma_z(t)=\pi(\varphi_t^gz)$. Along any complete unit-speed geodesic $\gamma$, choose a parallel unit normal over the parameter line $\mathbb R$. This is possible even along a one-sided closed geodesic. The normal index form on compactly supported variations is
+\begin{equation}\label{eq:index}
+ I_\gamma(b,b)=\int_{\mathbb R}
+ \bigl((b')^2-K_g(\gamma(t))b^2\bigr)\dd t,
+ \qquad b\in C_c^\infty(\mathbb R),
+\end{equation}
+where $K_g$ is the Gaussian curvature. By the index theorem, $\gamma$ has conjugate points if and only if $I_\gamma(b,b)<0$ for some $b$. In one direction, extend a segment with conjugate endpoints past its final endpoint and approximate a negative Dirichlet variation in $H_0^1$ by compactly supported smooth ones. In the other, take a segment containing the support in its interior. For fixed $b$, the strict inequality persists under small changes of the initial vector and $C^2$ changes of the metric, by continuous dependence on a compact time interval and uniform convergence of curvature. Thus the directions with conjugate points form an open invariant set, and $\Cset$ is open.
+
+A positive solution of the normal Jacobi equation $j''+Kj=0$, with $K=K_g\circ\gamma$, gives
+\begin{equation}\label{eq:picone}
+ \int_{\mathbb R}\bigl((b')^2-Kb^2\bigr)\dd t
+ =\int_{\mathbb R}j^2
+ \left(\frac{d}{dt}\frac b j\right)^2\dd t.
+\end{equation}
+This follows by writing $b=j(b/j)$ and integrating by parts. Consequently a geodesic with conjugate points admits no positive global normal Jacobi solution.
+
+\subsection{Fourier decomposition}
+
+Suppose that $M$ is oriented. Write $X=X_g$ and let $V$ generate positive rotation in the unit tangent fibers. With $H=[V,X]$, the fields $X,H,V$ form a frame and
+$[X,H]=K_gV$, $[H,V]=X$ \cite[Section 2.1]{BLP}. The Jacobi equation can also be read from this frame. For a covector $\xi$ at $z$, put
+\[
+ \xi_t=\bigl((D_z\varphi_t^g)^{-1}\bigr)^*\xi,
+ \qquad
+ j(t)=\xi_t(V_{\varphi_t^gz}).
+\]
+Differentiating the pairing with a field $W$ gives the pairing with $[X,W]$. Hence $j'=-\xi_t(H)$ and
+$j''=-K_g(\gamma_z(t))j$. If $\xi\ne0$ annihilates $X$, then $j$ cannot vanish together with $j'$, since $\xi_t$ would annihilate the entire frame.
+
+Write $\Omega_k=\ker(V-ik)$ for the space of $k$th fiber modes on $SM$, equivalently the sections of the corresponding complex line bundle over $M$. For $\eta_\pm=(X\mp iH)/2$ and the Fourier components $u_k$ of a distribution $u$, one has
+\begin{equation}\label{eq:fourier}
+ X=\eta_++\eta_-,
+ \qquad
+ \eta_\pm:\Omega_k\longrightarrow\Omega_{k\pm1},
+ \qquad
+ Xu=0\ \Longleftrightarrow\
+ \eta_+u_{k-1}+\eta_-u_{k+1}=0
+ \quad(k\in\mathbb Z).
+\end{equation}
+Indeed, $[V,\eta_\pm]=\pm i\eta_\pm$ gives the mapping property, and the mode equations follow by testing against single modes. We use the regularity theorem of Bohr, Lefeuvre and Paternain \cite[Corollary 4.2]{BLP}: if $Xu=0$ and $u_0,u_1$ are smooth, then the singular support of $u$ is invariant and consists of geodesics without conjugate points.
+
+For $\mu\in\mathcal P_g$, disintegrate over normalized area. Use a local oriented orthonormal frame to write
+\begin{equation}\label{eq:disintegrate}
+ d\mu=\frac{dA_g(x)}{A_g}\,d\mu_x(\theta),
+ \qquad
+ a_k(x)=\int e^{-ik\theta}\dd\mu_x(\theta).
+\end{equation}
+The conditional measures are probabilities almost everywhere. Regard $\mu$ as a scalar distribution relative to the invariant density $m_g$. Thus $X\mu=0$ and its $k$th mode is locally $\mu_k=a_k(x)e^{ik\theta}$. A change of frame changes the coefficient by the phase compensating the change of angle. We have $|a_k|\le1$, $\mu_0=1$, and $\mu_k=0$ for odd $k$ by reversal. The positive modes of $\mu-m_g$ define the distribution
+\begin{equation}\label{eq:positive}
+ u=\sum_{k\ge1}a_k(x)e^{ik\theta}
+   =\sum_{j\ge1}a_{2j}(x)e^{2ij\theta},
+\end{equation}
+since the Fourier coefficients of a smooth test decay rapidly. For modes $k\ge2$, the equations for $Xu$ are those for $X\mu$. At the two endpoints they read
+\[
+ (Xu)_1=\eta_-\mu_2=-\eta_+\mu_0=-\eta_+1=0,
+ \qquad
+ (Xu)_0=\eta_-\mu_1=0.
+\]
+All negative modes vanish as well. Thus $Xu=0$, and
+\begin{equation}\label{eq:herglotz}
+ F=1+2u
+\end{equation}
+is invariant. This positive-frequency construction also appears in \cite[Section 2.3]{Han}. The Herglotz integral for $F$ will turn a gap in the support of $\mu$ into a sign condition on the angular derivative of $\operatorname{Im}F$.
+
+\subsection{Dynamical and analytic inputs}\label{subsec:dynamics}
+
+There is a residual subset $\mathcal G\subset\Met(M)$ with the following
+properties, also when $M$ is nonorientable. Every periodic orbit is hyperbolic
+or irrationally elliptic, and every elliptic periodic orbit has nonzero first
+Birkhoff coefficient. For any hyperbolic periodic orbits $\Gamma,\Delta$,
+including $\Gamma=\Delta$, the weak manifolds $W^s(\Gamma)$ and
+$W^u(\Delta)$ meet transversely wherever they intersect.
+
+Indeed, apply \cite[Theorem C(i), p.~764]{Contreras} with $k=\infty$.
+The set $\mathcal G_0$ defined on pp.~769--770 imposes its return-jet
+condition on every closed geodesic and every iterate, together with
+transversality of heteroclinic intersections. The convention on p.~763
+includes homoclinic intersections. The jet condition is a condition on the
+$3$-jet, extended to higher jets by truncation as on p.~768. In dimension
+two, the return multipliers are reciprocal. Simplicity of the multipliers
+for every iterate excludes roots of unity, and the nonsingular Birkhoff
+twist matrix is a nonzero scalar.
+
+These properties imply the Kupka--Smale condition of
+\cite[p.~2]{CO}. On a closed oriented surface,
+\cite[Theorem A]{CO} therefore gives a homoclinic point off each
+hyperbolic periodic orbit. Its transversality follows from the equal-orbit
+case above. Here and below, the locators for \cite{CO} refer to
+arXiv:2205.14848v2.
+
+The proof of \cite[Theorem C, p.~770]{Contreras} produces hyperbolic
+periodic orbits near a prescribed nonhyperbolic periodic point. We record
+the local surface argument, since the location of the orbit will be used
+to retain a strict index inequality.
+
+\begin{lemma}[Hyperbolic cycles near an elliptic point]
+\label{lem:elliptichyperbolic}
+Let $\Phi$ be a smooth area-preserving local diffeomorphism of a surface
+with an irrational elliptic fixed point and nonzero first Birkhoff
+coefficient. Suppose that every closing iterate of every periodic cycle
+contained in the coordinate neighborhood is nondegenerate: if
+$\Phi^q(w)=w$ and the cycle stays in that neighborhood, then
+$1\notin\operatorname{spec}(D_w\Phi^q)$.
+Every neighborhood of the fixed point contains an entire hyperbolic cycle
+of $\Phi$ distinct from the fixed point.
+\end{lemma}
+
+\begin{proof}
+In area coordinates centered at the fixed point, the cubic Birkhoff normal
+form \cite[Section 3, equations (3)--(4)]{Contreras} is
+\[
+ \Phi(z)=e^{i(\alpha+b|z|^2/2)}z+E(z),\qquad
+ b\ne0,\qquad E(z)=O(|z|^4),\qquad DE(z)=O(|z|^3).
+\]
+For a large positive integer $q$, use the coordinates
+\[
+ D_q(\theta,s)=\sqrt{2s/q}\,e^{i\theta},\qquad s>0,
+\]
+and write $F_q=D_q^{-1}\circ\Phi\circ D_q$ for the rescaled map.
+Choose its angular lift close to $\theta+\alpha$. On every fixed compact
+interval of positive $s$,
+\[
+ F_q(\theta,s)=(\theta+\alpha+bs/q,s)+O_{C^1}(q^{-3/2}).
+\]
+To see the remainder estimate, first write $w=\sqrt q\,z$. The rescaled
+remainder $\sqrt q\,E(w/\sqrt q)$ is $O_{C^1}(q^{-3/2})$ on a fixed
+annulus, where the subsequent polar coordinate change has uniformly
+bounded derivatives.
+
+Start with
+\[
+ J=[\pi/|b|,5\pi/|b|]
+\]
+and take the estimate on a slightly larger compact interval in $(0,\infty)$.
+Up to a first exit, the total change of $s$ in at most $q$ steps is
+$O(q^{-1/2})$, so no exit occurs for large $q$. On the starting strip, the
+$q$-fold iterate satisfies
+\[
+ (\Theta,S)=F_q^{\,q}(\theta,s)
+       =(\theta+q\alpha+bs,s)+O_{C^1}(q^{-1/2}).
+\]
+Indeed, the affine part of one step has constant derivative
+\[
+ A_q=\begin{pmatrix}1&b/q\\0&1\end{pmatrix}.
+\]
+Products of at most $q$ step derivatives, and the corresponding powers of
+$A_q$, are uniformly bounded. Summing the transported one-step errors
+gives the estimate on values; telescoping the derivative products against
+$A_q^q$ gives the estimate on derivatives.
+
+Choose $p\in\mathbb Z$ so that
+\[
+ 2\pi\le\operatorname{sgn}(b)(2\pi p-q\alpha)\le4\pi.
+\]
+The function $\Theta-\theta-2\pi p$ has opposite signs at the two endpoints
+of $J$, and $\Theta_s=b+o(1)$. Its zero set is therefore a smooth
+$2\pi$-periodic graph $s=h(\theta)$. Put
+\[
+ \delta(\theta)=S(\theta,h(\theta))-h(\theta).
+\]
+Then
+\[
+ \int_0^{2\pi}\delta(\theta)\dd\theta=0.
+\]
+For this identity, write $z=x+iy$ and note that
+\[
+ \lambda_q=\tfrac q2(x\dd y-y\dd x),\qquad
+ D_q^*\lambda_q=s\dd\theta.
+\]
+The form $\Phi^*\lambda_q-\lambda_q$ is closed, hence exact on a sufficiently
+small disk about the fixed point. All $q$ iterates under consideration
+remain in this disk for large $q$. Summing pullbacks shows that
+$(F_q^{\,q})^*(s\dd\theta)-s\dd\theta$ is exact on the annulus.
+Its restriction to the graph is $\delta(\theta)\dd\theta$, since the
+angle there advances by $2\pi p$.
+
+At a zero of $\delta$, the iterate fixes the point modulo $2\pi$.
+Differentiating along the graph gives
+\[
+ \Theta_\theta-1=-\Theta_s h',\qquad
+ \delta'=S_\theta+(S_s-1)h'.
+\]
+Since the iterate preserves $\dd s\wedge\dd\theta$,
+\[
+ 2-\operatorname{tr}(DF_q^{\,q})
+   =\det(DF_q^{\,q}-I)=-\Theta_s\delta'.
+\]
+Nondegeneracy excludes $\delta\equiv0$ and makes every zero of $\delta$
+simple. The zero-mean identity gives crossings of both signs. At one of
+them $\Theta_s\delta'>0$, so the trace is greater than two and the
+closing iterate is hyperbolic. The least-period return is hyperbolic as
+well, since a power of its derivative is hyperbolic. All points of the
+cycle are at distance $O(q^{-1/2})$ from the origin.
+\end{proof}
+
+For the analytic part of the argument we use the analytic wavefront set $\WF$ in the sense of H\"ormander \cite[Sections 8.4--8.6]{Hormander}. We recall the following facts from \cite[Section 2.3 and Appendix C]{SW}. The analytic wavefront set transforms covariantly under analytic diffeomorphisms. For a distribution solving a homogeneous linear differential equation with analytic coefficients, it lies in the characteristic set of the operator. Its absence over an open set implies analyticity there. We use the bounded-sequence criterion of \cite[Proposition B.2]{SW} and the following consequence of H\"ormander's support theorem \cite[Theorem $8.5.6'$]{Hormander}, as stated in \cite[Proposition D.2]{SW}. If $Z$ is a connected real-analytic manifold and $w\in\mathcal D'(Z)$ satisfies
+\begin{equation}\label{eq:uniquecondition}
+ \WF(w)\cap\bigl(-\WF(w)\bigr)=\varnothing,
+\end{equation}
+then vanishing on a nonempty open set implies $w=0$ on $Z$.
+
+\section{Metrics with conjugate points}
+
+For a measure satisfying \eqref{eq:admissible}, a gap in the angular support around a direction with conjugate points would produce a positive Jacobi solution along the entire geodesic. This gives the link between base equidistribution and the location of a closed orbit.
+
+\begin{lemma}\label{lem:support}
+Let $g$ be a smooth metric on a closed connected surface and let $\mu\in\mathcal P_g$. Every direction whose complete geodesic has conjugate points belongs to $\supp\mu$.
+\end{lemma}
+
+\begin{proof}
+Assume first that $M$ is oriented and form $F$ as in \eqref{eq:herglotz}. Suppose that $z\notin\supp\mu$ and that $\gamma_z$ has conjugate points. The complement of the support is open and invariant. Since $F_0=1$ and $F_1=0$, the regularity theorem in Section~2.2 makes $F$ smooth near every point of the orbit of $z$.
+
+Around any such point take a product chart $U\times J$ in this smooth locus disjoint from the support. For almost every $x\in U$ we have $\mu_x(J)=0$. By \eqref{eq:disintegrate}, for $0<r<1$ the angular Abel means of $F$ are
+\[
+ 1+2\sum_{k\ge1}r^ka_k(x)e^{ik\theta}
+ =\int\frac{1+re^{i(\theta-\phi)}}{1-re^{i(\theta-\phi)}}\dd\mu_x(\phi).
+\]
+The left side tends to $F$ in distributions by rapid decay of the test coefficients. On every $J'\Subset J$, the denominator on the right stays uniformly away from zero for $\phi\notin J$ as $r\uparrow1$. The kernel and its angular derivatives thus converge uniformly there. Bounded convergence identifies the limit in distributions with the boundary value of the integral on $U\times J'$. Both representatives are smooth in the angle for almost every $x$. Thus for almost every $x$ the identity and its angular derivative hold for every $\theta\in J'$, giving
+\begin{equation}\label{eq:cot}
+ \begin{split}
+ F(x,\theta)
+ &=i\int\cot\left(\frac{\theta-\phi}{2}\right)\dd\mu_x(\phi),\\
+ V\operatorname{Im}F(x,\theta)
+ &=-\frac12\int\csc^2\left(\frac{\theta-\phi}{2}\right)\dd\mu_x(\phi)
+ \le-\frac12.
+ \end{split}
+\end{equation}
+The inequality uses that $\mu_x$ has mass one. By smoothness it holds everywhere along the orbit.
+
+Put $h=\operatorname{Im}F$. Since $Xh=0$ in a neighborhood of the orbit, $dh$ annihilates $X$ and is transported by the cotangent flow there. The calculation in Section~2.2 shows that
+\[
+ j(t)=-dh_{\varphi_t^gz}(V)
+\]
+solves $j''+K_g(\gamma_z(t))j=0$. By \eqref{eq:cot} it is at least $1/2$ for every $t\in\mathbb R$. This contradicts \eqref{eq:picone} and the negative variation in \eqref{eq:index}.
+
+On a nonorientable surface, use the lift of $\mu$ from Section~2.1. Conjugate points lift by local isometry, and the image of the lifted support lies in $\supp\mu$.
+\end{proof}
+
+\begin{corollary}\label{cor:periodicconj}
+If $g\in\Cset$ admits a base-equidistributed sequence of closed geodesics, then one member of the sequence has conjugate points along its complete geodesic.
+\end{corollary}
+
+\begin{proof}
+Otherwise the length-weighted averages of their symmetrized orbital probabilities are supported on the closed set of directions without conjugate points. A weak subsequential limit has the same support restriction. It is invariant under the flow and reversal and projects to normalized area, contradicting Lemma~\ref{lem:support} since $g\in\Cset$.
+\end{proof}
+
+\subsection{Analytic rigidity}
+
+For analytic metrics we need an analytic version of the one-sided wavefront bound in \cite[Corollary 4.3]{BLP}. The boundedness of the fiber coefficients allows us to prove it directly.
+
+\begin{lemma}\label{lem:analytic}
+Let $g$ be a real-analytic metric on a closed oriented surface. Suppose that $Xu=0$ and that in every local oriented analytic angular chart
+\[
+ u(x,\theta)=\sum_{k\ge1}a_k(x)e^{ik\theta},
+ \qquad
+ \sup_{k\ge1}\|a_k\|_{L^\infty(K)}<\infty
+\]
+for each compact subset $K$ of the base chart. Then
+\begin{equation}\label{eq:strictcone}
+ \WF(u)\subset
+ \{(z,\xi):\xi(X_z)=0,\ \xi(V_z)>0\}.
+\end{equation}
+Moreover, $u$ is analytic near every direction with a negative compactly supported index variation.
+\end{lemma}
+
+\begin{proof}
+We first exclude $\xi(V)<0$. In analytic base and angle coordinates take a fixed smooth compactly supported base cutoff $\chi$ equal to one near the given base point. Choose angular cutoffs $\psi_N$ supported in a common compact subinterval, equal to one on a common neighborhood of the given angle, with uniformly bounded derivatives through order two and
+\[
+ \|\psi_N^{(N+2)}\|_\infty\le C(CN)^N.
+\]
+Indeed, convolve a fixed smooth cutoff with $N$ copies of a unit-mass mollifier rescaled to support radius $\varepsilon/N$, for small fixed $\varepsilon$. Apply two derivatives to the cutoff and one to each mollifier, whose differentiated $L^1$ norm is $O(N)$.
+
+The distributions $u_N=\chi\psi_Nu$ form a bounded set in $\mathcal E'$: two integrations by parts in the angle bound their action on a test by a fixed $C^2$ seminorm times $C\sum_{k\ge1}k^{-2}$. Use the Fourier phase $e^{-i(x\cdot\xi_x+\theta\xi_\theta)}$. The base factor satisfies
+$|\widehat{\chi a_k}|\le\|\chi a_k\|_{L^1}$ uniformly in $k$.
+For the angular factor, integration by parts $N+2$ times for $|\tau|\ge1$ and the trivial bound otherwise give
+$|\widehat\psi_N(\tau)|\le C(CN)^N(1+|\tau|)^{-N-2}$, increasing $C$ if necessary. Thus in a cone $\xi_\theta\le-c|\xi|$, $c>0$,
+\begin{equation}\label{eq:analyticestimate}
+ \begin{split}
+ |\widehat u_N(\xi_x,\xi_\theta)|
+ &\le C(CN)^N
+   \sum_{k\ge1}(1+|\xi_\theta-k|)^{-N-2}\\
+ &\le C'(C'N)^N(1+|\xi|)^{-N}.
+ \end{split}
+\end{equation}
+Here $|\xi_\theta-k|\ge c|\xi|+k$. The criterion in \cite[Proposition B.2]{SW} requires a bounded sequence agreeing with $u$ near the point and satisfying this conic estimate. A fixed smooth base cutoff is admissible because all the decay in this cone comes from the angular factor.
+
+Analytic elliptic regularity for $X$ gives $\WF(u)\subset\{\xi(X)=0\}$. Since each $\varphi_t^g$ is an analytic diffeomorphism and $(\varphi_t^g)^*u=u$, covariance makes $\WF(u)$ invariant under cotangent transport. For $(z,\xi)\in\WF(u)$ take $\xi_t$ and $j(t)=\xi_t(V)$ as in Section~2.2. Then $j$ is a nonnegative Jacobi solution and cannot vanish together with its derivative. A zero would be a minimum, so $j>0$. This proves \eqref{eq:strictcone}.
+
+Over a direction with a negative variation, such a solution is impossible by \eqref{eq:picone}. Hence there is no analytic wavefront covector there. By closedness and conicity, the same holds over a neighborhood, and $u$ is analytic on that neighborhood.
+\end{proof}
+
+\begin{proposition}\label{prop:analyticrigidity}
+Let $g$ be a real-analytic metric on a closed connected oriented surface. Suppose its geodesic flow has a hyperbolic periodic orbit $\Gamma$ admitting a negative compactly supported index variation and a transverse homoclinic. Then $\mathcal P_g=\{m_g\}$.
+\end{proposition}
+
+\begin{proof}
+For $\mu\in\mathcal P_g$ form $u$ as in \eqref{eq:positive}. Lemma~\ref{lem:analytic} makes $u$ analytic near $\Gamma$. It is analytic on the flow saturation of this neighborhood, since flow maps are analytic and preserve $u$ as a distribution. Invariance is therefore a pointwise identity there. Write $c$ for its value on $\Gamma$. Both $W^s(\Gamma)$ and $W^u(\Gamma)$ lie in the saturation, and $u=c$ on them by convergence to $\Gamma$ in forward and backward time, respectively.
+
+Take an analytic transverse section $\Sigma$ through $p\in\Gamma$. Its local return is analytic by the implicit function theorem. By the analytic stable manifold theorem \cite[Theorem 3.1]{AM}, choose analytic coordinates on $\Sigma$ with $p=(0,0)$ and the local stable curve given by $y=0$. If the germ of $u|_\Sigma-c$ at $p$ is nonzero, its convergent power series gives
+\[
+ u|_\Sigma(x,y)-c=y^mB(x,y),
+ \qquad m\ge1,\qquad B(x,0)\not\equiv0.
+\]
+Successive returns of the forward tail of the transverse homoclinic give distinct points $(x_n,0)\to(0,0)$, $x_n\ne0$, at which global unstable arcs cross the local stable curve transversely. Along each arc $u=c$. Dividing by $y^m$ off the stable curve and taking the limit at the crossing gives $B(x_n,0)=0$. This contradicts the one-variable analytic identity theorem. The argument allows negative multipliers and complex-valued $u$.
+
+Thus $u=c$ in an open flow box. By \eqref{eq:strictcone}, $u-c$ satisfies \eqref{eq:uniquecondition} on the connected analytic manifold $SM$, so $u\equiv c$. Its zeroth mode vanishes, hence $c=0$. The negative modes of $\mu-m_g$ are conjugates of the positive ones, and its zeroth mode is zero. Therefore $\mu=m_g$.
+\end{proof}
+
+\subsection{Density and the category argument}
+
+\begin{proposition}\label{prop:dense}
+The set $\{g\in\Cset:\mathcal P_g=\{m_g\}\}$ is dense in $\Cset$.
+\end{proposition}
+
+\begin{proof}
+Let $\mathcal U$ be a nonempty relatively open subset of $\Cset$.
+Since $\Cset$ is open, $\mathcal U$ is open in $\Met(M)$, a Baire space.
+Choose $g_0\in\mathcal U$ in the residual set
+$\mathcal G$ of Section~\ref{subsec:dynamics} and in the residual set of
+\cite[Theorem 1.1]{LS}. The latter supplies a base-equidistributed
+sequence, with convergence also for continuous tests by uniform
+approximation. Corollary~\ref{cor:periodicconj} gives a periodic unit
+vector $z\in S_{g_0}M$, a compact interval $[a,b]$, and
+$f\in C_c^\infty((a,b))$ such that
+\[
+ \int_a^b\bigl(|f'(t)|^2-K_{g_0}(\gamma_z(t))f(t)^2\bigr)\dd t<0.
+\]
+Keep $[a,b]$ and $f$ fixed. This inequality is open in the $C^2$ metric
+and initial-vector topologies. The interval may span several periods;
+a parallel unit normal along it suffices even when the closed geodesic
+is one-sided.
+
+If $z$ is hyperbolic, mark it on its orbit. Otherwise take a small
+transverse disk through $z$ and the local return map near the prime
+period. This map preserves the area form obtained by restricting
+$d\lambda$, where $\lambda$ is the geodesic contact form
+\cite[pp.~766--767]{Contreras}. The variable return time adds only a
+flow-direction term, which $d\lambda$ annihilates. At a periodic cycle,
+the derivative of a closing iterate is the linearized flow modulo the
+flow direction at the sum of its return times. This sum is a positive
+multiple of the prime period of the resulting closed orbit. Hence all
+closing iterates are nondegenerate by the choice of $g_0$, and
+Lemma~\ref{lem:elliptichyperbolic} applies. Choose a hyperbolic periodic
+point on the disk sufficiently close to $z$ that the same index
+inequality holds, and mark it on its orbit. In either case, denote the
+marked hyperbolic orbit by $\Gamma$.
+
+If $M$ is nonorientable, pass to its connected orientation double cover
+$p:\widehat M\to M$ with the pullback metric $\widehat g_0$.
+This particular lifted metric is Kupka--Smale. Indeed, a prime downstairs
+orbit of period $T$ lifts either to two prime orbits of period $T$, or to
+one prime orbit of period $2T$, and every periodic orbit upstairs is
+obtained this way. The lifted return germs are conjugate to the
+downstairs return or its square. Thus no multiplier upstairs is a root
+of unity, and hyperbolicity is preserved in both directions. The stable
+and unstable germs of a hyperbolic return agree with those of its square.
+Flow transport and the covering map therefore identify the tangent
+planes of their global weak manifolds. Transversality follows from the
+downstairs condition, including for distinct lifts that project to the
+same orbit. Choose a lift $\widehat\Gamma$ through a lift of the mark;
+its index test is unchanged by local isometry.
+
+On the resulting oriented surface, which is $M$ itself when $M$ is
+orientable, \cite[Theorem A]{CO} gives a homoclinic point off the
+chosen hyperbolic orbit. The intersection is transverse by the
+Kupka--Smale condition.
+
+Only the marked hyperbolic orbit, its strict index inequality, and this
+one transverse intersection are needed from now on. All three persist
+under sufficiently small $C^2$ perturbations downstairs. To spell out
+the persistence used here, identify the unit tangent bundles by radial
+rescaling. The geodesic vector fields and the return maps on fixed
+transverse sections then vary continuously in $C^1$. A hyperbolic fixed
+point continues by the implicit function theorem, and the strict index
+inequality persists by its openness. Pullback to the fixed orientation
+cover is continuous as well.
+
+The needed $C^1$ continuity of the local stable and unstable arcs follows
+from the sequence-space construction in \cite[Sections 2--3]{AM}.
+Here is the parameter argument. Recenter a local return $F$ at its
+continued fixed point and let $c_0$ be the Banach space of null sequences
+$\mathbf x=(x_j)_{j\ge0}$ in the section coordinates. On a small
+neighborhood of zero, the map
+\[
+ (\mathbf x,F)\longmapsto
+ \left(\operatorname{pr}^{s}x_0,
+             (x_{j+1}-F(x_j))_{j\ge0}\right)
+\]
+to $E^s\times c_0$ is $C^1$ jointly in $\mathbf x$ and in $F$, with
+$F$ varying in the $C^1$ space of maps fixing zero. At the original
+return and the zero sequence, its derivative in $\mathbf x$ is an
+isomorphism: solve the stable recurrence forward from its prescribed
+initial component and the unstable recurrence backward from infinity,
+using geometric summability. The implicit function theorem gives the
+local stable arc with continuous dependence in $C^1$. Apply the same
+argument to inverse returns for the unstable arc. The two crossing
+arcs at the chosen homoclinic point are finite-time images of pieces of
+these local arcs, followed by projection along the flow to a transverse
+section. Their transverse intersection consequently persists away from
+the continued periodic orbit.
+
+Choose a finite $r\ge2$ and a $C^r$ ball about $g_0$ sufficiently small
+for this persistence and such that every smooth metric in the ball
+belongs to $\mathcal U$. This is possible because a basic smooth
+neighborhood on a compact manifold imposes only finitely many derivative
+bounds. By \cite[Section 8, Theorem 1]{Whitney}, choose a compatible
+analytic structure and analytic embedding
+$\iota:M\hookrightarrow\mathbb R^N$. Identify $T_xM$ with its image
+and let $P_x:\mathbb R^N\to T_xM$ be Euclidean orthogonal projection.
+Then
+\[
+ g_0=\sum_{j,k}a_{jk}\,d\iota_j\otimes d\iota_k,\qquad
+ a_{jk}(x)=g_0(P_xe_j,P_xe_k).
+\]
+Approximate the finitely many coefficients with $j\le k$ in $C^r$ by
+analytic functions, using
+\cite[Section 8, Theorem 2(a),(d)]{Whitney}, and extend the coefficient
+array by symmetry. For a sufficiently close approximation, the resulting
+tensor $g$ is positive definite and lies in the chosen ball. In the
+nonorientable case, its pullback is analytic in the lifted atlas.
+
+Proposition~\ref{prop:analyticrigidity} gives uniqueness on the oriented
+surface. In the double-cover case, the canonical equal-sheet lift of
+each $\mu\in\mathcal P_g$ is a reversal-invariant invariant probability
+with normalized area projection, and therefore equals $m_{\widehat g}$.
+Pushing down gives $\mu=m_g$. Thus $g\in\mathcal U$ and
+$\mathcal P_g=\{m_g\}$.
+\end{proof}
+
+
+\begin{proof}[Proof of Theorem~\ref{thm:rigidity}]
+For each $n\ge1$, the set
+\[
+ B_n=\{g\in\Met(M):d_w(\mu,m_g)\ge1/n
+       \text{ for some }\mu\in\mathcal P_g\}
+\]
+is closed by compactness of $\Prob(Y)$, the closed graph property in Section~2.1, and weak continuity of $m_g$. Consequently
+\[
+ \{g:\mathcal P_g=\{m_g\}\}
+ =\bigcap_{n\ge1}\bigl(\Met(M)\setminus B_n\bigr)
+\]
+is a $G_\delta$, dense in $\Cset$ by Proposition~\ref{prop:dense}.
+
+At any such metric, let $\{\gamma_j\}$ be base-equidistributed. Form the length-weighted averages
+\begin{equation}\label{eq:cumulative}
+ \mu_N=
+ \frac{\displaystyle\sum_{j=1}^N\ell_g(\gamma_j)\eta_{\gamma_j}}
+      {\displaystyle\sum_{j=1}^N\ell_g(\gamma_j)}.
+\end{equation}
+Each average is invariant under the geodesic flow and reversal. Its projection to $M$ converges to normalized area by base equidistribution. Every weak subsequential limit therefore satisfies \eqref{eq:admissible} and equals $m_g$. Compactness gives convergence of the whole sequence, which is \eqref{eq:main}.
+\end{proof}
+
+\section{Geodesic currents without conjugate points}
+
+Throughout this section $\chi(M)<0$. We compare measures for different metrics by recording the two ideal endpoints of a lifted geodesic. Different lines can have the same endpoints. Our aim is to show that, for Liouville measure, these endpoint data together with the base projection determine the measure.
+
+Fix an auxiliary hyperbolic metric, so the ideal boundary of $\widetilde M$ is a circle. A geodesic current is a $\pi_1(M)$-invariant Radon measure on the space of unordered pairs of distinct boundary points. Convergence is tested on continuous compactly supported functions. Call two pairs linked if their four endpoints alternate. The intersection $i(\alpha,\beta)$ is the mass for $\alpha\otimes\beta$ of ordered pairs of linked unoriented lines modulo the diagonal deck action. Equivalently, restrict the product to a Borel fundamental domain on linked pairs. In the hyperbolic plane each such pair has a unique crossing, so one may use a fundamental domain for its crossing point. This is the convention in \cite[Proposition 3 and its following definition]{Bonahon}. In particular, a transverse self-crossing contributes twice to $i(c,c)$.
+
+A nontrivial free homotopy class, taken up to inversion, defines a current $c$ by counting the distinct lifts of its primitive hyperbolic geodesic with the traversal multiplicity of the class. By \cite[Propositions 2--3]{Bonahon}, positive multiples of individual closed-curve currents are dense in the space of currents, and $i$ is continuous, symmetric and bilinear.
+
+For clarity, these facts pass to a nonorientable $M$ as follows. Let $\widehat M\to M$ be its orientation cover, with deck involution $\tau$. Regard a downstairs current $\alpha$ as an upstairs current $J\alpha$ on the same boundary-pair space for the index-two subgroup. If $w_n\widehat c_n\to J\alpha$ is a single-curve approximation upstairs, then
+\[
+ \frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)\longrightarrow J\alpha.
+\]
+The action on currents is independent of the choice of lift of $\tau$ to $\widetilde M$. For the projected parametrized curve $c_n$,
+$Jc_n=\widehat c_n+\tau_*\widehat c_n$. Indeed, the stabilizer of a hyperbolic axis acts faithfully on it by translations, since a nonidentity deck transformation cannot fix a point. This subgroup of translations is discrete by proper discontinuity and hence cyclic. For a two-sided primitive curve the stabilizer lies in the index-two subgroup, so the axes split into two orbits of that subgroup. For a one-sided primitive curve they form a single orbit, and a closed lift traverses the primitive curve downstairs an even number of times. The two terms then agree and supply the factor of two. Thus $(w_n/2)c_n\to\alpha$. Moreover,
+\begin{equation}\label{eq:coverintersection}
+ i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta)
+\end{equation}
+by taking two translates of a fundamental domain. This gives the assertions about the pairing downstairs.
+
+\subsection{The current associated with an invariant measure}
+
+Let $g$ have no conjugate points. On the simply connected cover, any two points are joined by a unique geodesic segment, which minimizes length. Indeed, every exponential map is a local diffeomorphism. Its pullback metric on the tangent plane is complete by the Gauss lemma, since radial distance controls escape to infinity. The exponential map is therefore a covering and hence a diffeomorphism. Uniform metric comparison on $M$ makes the lifted $g$-geodesics uniform quasigeodesics for the auxiliary hyperbolic metric. They have distinct ideal endpoints and stay at uniformly bounded Hausdorff distance from the hyperbolic lines with those endpoints. See \cite[Corollary 2.5 and Proposition 2.6]{Constantine}.
+
+\paragraph{Continuity of the endpoints.}
+The ordered endpoints $(v_h^-,v_h^+)$ of the lifted $h$-geodesic through $v$ depend jointly continuously on $h$ and $v$ for $h\in\Nset$, using radial identification. To prove this, take $h_j\to h$ smoothly and $v_j\to v$. The comparison constants are uniform. The Morse lemma \cite[Theorem 1.1]{Morse}, applied to segments and then by exhaustion to rays, gives a common tracking bound for the forward rays and the hyperbolic rays from their initial points to $v_{j,h_j}^+$. Along a subsequence on which these endpoints converge, the hyperbolic rays converge locally to the ray toward the limiting endpoint. The original rays converge on compact time intervals by the geodesic equation. The tracking bound passes to the limit: points within bounded distance of a bounded segment have bounded parameters on either ray, by uniform metric comparison and minimization. The limiting endpoint is therefore $v_h^+$. The backward rays give $v_h^-$.
+
+Two distinct lifted $g$-lines meet at most once, by uniqueness of segments, and a meeting is transverse by uniqueness of initial data. Intersecting lines have no common ideal endpoint. Otherwise the two rays from their intersection to that endpoint would be at bounded Hausdorff distance by tracking, hence at bounded distance at equal times by minimization and the triangle inequality. This contradicts the divergence of distinct rays from a point \cite[Proposition A.1 in the published version]{MR}; for a nonorientable surface, pass to the orientation cover. Each line extends to a simple arc in the closed disk. A crossing changes the side of the other arc, and there can be no second crossing. The lines therefore cross exactly when their endpoints alternate.
+
+Let $\nu$ be a finite measure on $SM$ invariant under the geodesic flow and reversal. Lift it locally to $S\widetilde M$, with the same mass on each lift of an evenly covered set. In flow boxes the lifted measure is the product of a transverse measure and arclength $\dd t$, by translation invariance. These transverse measures agree under transport and define a measure on actual oriented lines. Indeed, the lifted flow acts freely and properly, since a segment with both ends in a compact set has bounded time by minimization. Forget orientation, adding the two transverse measures, and push forward by the endpoint map. Denote the resulting current by $\Cur_g(\nu)$. Tracking implies that lines with endpoints in a compact set of pairs all meet a fixed compact ball. Their transverse mass is finite by integrating over a slightly larger ball in which each spends a uniformly positive time, as made explicit in \eqref{eq:currentformula}.
+
+No inverse to the endpoint map is needed. For the pairing, pull a fundamental domain on linked endpoint pairs back to pairs of actual lines. This is again a fundamental domain, by equivariance and freeness of the deck action on linked pairs. For a common metric every such pair crosses exactly once, even when several actual lines have the same endpoints. Thus the actual crossing point may equally well be used to choose the domain. For the orbital measure of a closed geodesic $\gamma$, each orientation contributes half the traversal multiplicity on every lift, giving $\Cur_g(\nu_\gamma)=c$, the current of its class.
+
+Define the unnormalized Liouville measure and its current by
+\begin{equation}\label{eq:unnormalized}
+ dL_g=dA_g\frac{\dd\theta}{2\pi}=A_g\,\dd m_g,
+ \qquad C_g=\Cur_g(L_g).
+\end{equation}
+For unoriented lines crossing a short arc parametrized by $g$-arclength $s$, the transverse density in the crossing angle is
+\begin{equation}\label{eq:croftondensity}
+ \frac1\pi\sin\theta\dd\theta\dd s,\qquad 0<\theta<\pi.
+\end{equation}
+Contraction with the flow gives the normal speed $|\sin\theta|$, and summing the two orientations doubles $1/(2\pi)$. The formula counts crossings with multiplicity for a general smooth arc. Write $\ell_g(c)$ for the minimum length in the class $c$, realized by a closed geodesic. Integration in angle gives
+\begin{equation}\label{eq:crofton}
+ i(c,C_g)=\frac2\pi\ell_g(c),\qquad
+ i(C_g,C_g)=\frac2\pi A_g.
+\end{equation}
+For the first identity, integrate along a minimizing representative. For the second, integrate along lines of the first factor against their transverse measure, modulo deck transformations. Arclength times this measure has total mass $L_g(SM)=A_g$ downstairs. Thus $C_g$ is $2/\pi$ times the customary Liouville current with intersection equal to marked length. Compare \cite[Proposition 4.1, Definition 4.2, and Proposition 4.4]{Constantine}. For any current $\alpha$ put
+\begin{equation}\label{eq:currentlength}
+ \ell_g(\alpha)=\frac\pi2i(\alpha,C_g).
+\end{equation}
+This extends marked length and gives $\ell_g(C_g)=A_g$.
+
+\begin{lemma}\label{lem:currentcontinuity}
+Suppose $g_j\to g$ smoothly in $\Nset$ and finite measures $\nu_j$ on $S_{g_j}M$, invariant under the corresponding flows and reversal, converge weakly to $\nu$ after radial identification. Then
+\[
+ \Cur_{g_j}(\nu_j)\longrightarrow\Cur_g(\nu).
+\]
+In particular, $C_{g_j}\to C_g$.
+\end{lemma}
+
+\begin{proof}
+The limit is invariant by \eqref{eq:closedgraph}, and reversal symmetry passes to the limit. Let $\psi$ be continuous with compact support on endpoint pairs. Hyperbolic lines with endpoint pairs in a compact neighborhood of $\supp\psi$ meet a fixed compact ball. Uniform tracking puts all corresponding lines for $g$ and the $g_j$ through a common larger ball. Take $\chi\in C_c^\infty(\widetilde M)$ nonnegative and equal to one on a still larger ball. For $(h,\rho)$ equal to $(g_j,\nu_j)$ or $(g,\nu)$, put
+\[
+ T_h(v)=\int_{\mathbb R}\chi(\gamma_v^h(t))\dd t.
+\]
+This is uniformly bounded below by a positive constant on the relevant lines. For starting points in $\supp\chi$, all visits to $\supp\chi$ occur in a common bounded time interval by minimization. Hence $T_h(v)$ varies continuously there with $h$ and $v$. If $\widetilde\rho$ denotes the local lift of $\rho$, disintegration gives
+\begin{equation}\label{eq:currentformula}
+ \int\psi\dd\Cur_h(\rho)
+ =\int_{S_h\widetilde M}
+ \frac{\chi(\pi v)\psi(v_h^-,v_h^+)}{T_h(v)}
+ \dd\widetilde\rho(v).
+\end{equation}
+The factor $\chi/T_h$ integrates to one along each relevant line. Define the integrand to be zero where $T_h=0$. The denominator is uniformly positive whenever the endpoint pair lies in the chosen neighborhood of $\supp\psi$. Outside this neighborhood the factor $\psi$ vanishes, so this extension is continuous. Joint continuity and the common compact base support give uniform convergence of the integrands under radial identification. The lifted measures converge on compactly supported tests by a partition of unity in finitely many covering charts. This proves the assertion, including its application to $L_{g_j}\to L_g$.
+\end{proof}
+
+\begin{lemma}\label{lem:mixedcrofton}
+If $g$ and $h$ have no conjugate points, then
+\begin{equation}\label{eq:mixedcrofton}
+ \ell_h(C_g)\le\int_{S_gM}|v|_h\dd L_g(v).
+\end{equation}
+In particular, whenever $g$ and $e^{2f}g$ have no conjugate points,
+\begin{equation}\label{eq:conformalbound}
+ \ell_{e^{2f}g}(C_g)\le\int_Me^f\dd A_g.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Consider an actual lifted $g$-line and an actual lifted $h$-line. Linked endpoints force a meeting, although there can now be several. For a fixed $g$-line, the tangent $h$-lines have transverse Liouville measure zero. In the two-dimensional space of $h$-lines these are the image of the smooth one-parameter family of tangent initial data, using countably many flow boxes. Thus almost every linked pair contributes at least one transverse crossing.
+
+Count all transverse crossings modulo deck transformations, retaining the crossing point as part of the data. Forgetting that point on linked pairs counts each pair at least once. Equivalently, first fix a fundamental domain on linked pairs and sum over all their crossings; then use the crossing point to choose a fundamental domain and include also crossings of unlinked pairs. Tonelli's theorem and \eqref{eq:croftondensity} for $h$ along a $g$-line give a density $2|v|_h/\pi$ per unit of $g$-arclength. Integrating against the transverse $g$-Liouville measure therefore gives
+\[
+ i(C_g,C_h)\le\frac2\pi\int_{S_gM}|v|_h\dd L_g(v).
+\]
+Now use \eqref{eq:currentlength} and, for $h=e^{2f}g$, the equality $|v|_h=e^f$ on $S_gM$.
+\end{proof}
+
+\subsection{A sharp angular inequality}
+
+We next bound self-intersection in terms of the angular distributions over individual base points. The argument uses short segments and requires no regularity of the conditional measures in the angle or the base point.
+
+\begin{proposition}\label{prop:angular}
+Let $g$ have no conjugate points. Suppose $\nu$ is a finite measure on $SM$ invariant under the flow and reversal, with $\pi_*\nu=dA_g$. Write $d\nu=dA_g(x)\,d\nu_x(\theta)$, where $\nu_x$ is a probability. Then
+\begin{equation}\label{eq:angularineq}
+ \begin{split}
+ i(\Cur_g(\nu),\Cur_g(\nu))
+ &\le\int_M\iint|\sin(\theta-\phi)|\dd\nu_x(\theta)\dd\nu_x(\phi)\dd A_g(x)\\
+ &\le\frac2\pi A_g.
+ \end{split}
+\end{equation}
+If $\Cur_g(\nu)=C_g$, then $\nu=L_g$.
+\end{proposition}
+
+\begin{proof}
+Fix $0<s<\operatorname{inj}_g(M)/3$. Two forward geodesic segments of length $s$ have at most one transverse crossing. Two crossings would give a bigon of perimeter at most $2s$, contained in a normal ball and hence lifting to a bigon in $\widetilde M$, contrary to uniqueness of segments. Each segment is also embedded. A crossing therefore specifies a unique pair of intersecting lifts of the two segments up to a common deck transformation, by lifting both at the crossing.
+
+Let $P_s$ be the $\nu\otimes\nu$ mass of ordered pairs of vectors whose forward length-$s$ segments cross transversely in their interiors. Disintegrate the lifted measures along lines. For each ordered pair of crossing unoriented lines modulo the deck group, and either orientation of each, the starting times placing the crossing in the two segments range over intervals of length $s$. Reversal symmetry gives weight $1/4$ to each of the four orientation choices. Endpoint times have zero mass by arclength disintegration. Since every pair of representatives of linked endpoints crosses once and the lifted crossing is unique, we obtain
+\begin{equation}\label{eq:segmentcount}
+ P_s=s^2i(\Cur_g(\nu),\Cur_g(\nu)).
+\end{equation}
+
+For small $\varepsilon>0$ put
+\[
+ K_\varepsilon(x,y)=
+ \frac{\mathbf 1_{\{d_g(x,y)<\varepsilon\}}}{\pi\varepsilon^2}.
+\]
+Let $P_{y\to x}$ denote parallel transport along the short joining geodesic. For $v,w\in SM$ put
+\[
+ I_\varepsilon(v,w)=\int_0^s\int_0^s
+ K_\varepsilon(\gamma_v(t),\gamma_w(a))
+ \left|\sin\angle\bigl(\dot\gamma_v(t),
+ P_{\gamma_w(a)\to\gamma_v(t)}\dot\gamma_w(a)\bigr)\right|
+ \dd t\dd a,
+\]
+with integrand zero outside the support of the kernel. At an interior transverse crossing, the displacement map
+\[
+ (t,a)\longmapsto\exp_{\gamma_v(t)}^{-1}(\gamma_w(a))
+\]
+in a local orthonormal frame has derivative with columns $-\dot\gamma_v(t)$ and $\dot\gamma_w(a)$. Its absolute Jacobian there equals the nonzero absolute sine of the crossing angle. Changing variables near the crossing gives a contribution tending to one, since the ratio of the sine factor to the absolute Jacobian tends to one at the origin. Hence
+\[
+ \mathbf 1_{\{\text{interior transverse crossing}\}}
+ \le\liminf_{\varepsilon\downarrow0}I_\varepsilon(v,w).
+\]
+Fatou's lemma along any sequence $\varepsilon\downarrow0$, and flow invariance for the independent shifts $t$ and $a$, give
+\begin{equation}\label{eq:fatou}
+ P_s\le s^2\liminf_{\varepsilon\downarrow0}
+ \iint K_\varepsilon(x,y)
+ |\sin\angle(v,P_{y\to x}w)|\dd\nu(x,v)\dd\nu(y,w).
+\end{equation}
+
+We compute this limit also for singular conditional measures. The area expansion in normal coordinates gives, uniformly in $x$,
+\[
+ \int_M K_\varepsilon(x,y)\dd A_g(y)
+ =\frac{\operatorname{Area}_g(B_g(x,\varepsilon))}{\pi\varepsilon^2}
+ =1+O(\varepsilon^2).
+\]
+Take a partition of unity in $x$ subordinate to finitely many orthonormal frame charts, with each support compactly inside its chart. For sufficiently small $\varepsilon$, every joining segment in a term of this partition stays in that chart. Parallel transport changes the angular difference in the frame by $O(\varepsilon)$. This error in \eqref{eq:fatou} tends to zero because $\pi_*\nu=dA_g$ and the displayed masses are uniformly bounded.
+
+Use the absolutely convergent Fourier expansion
+\begin{equation}\label{eq:sinseries}
+ |\sin t|=\frac2\pi-\frac4\pi
+ \sum_{n\ge1}\frac{\cos(2nt)}{4n^2-1}.
+\end{equation}
+Write $\widehat\nu_x(k)=\int e^{-ik\theta}\dd\nu_x(\theta)$ in a frame. Each cosine term integrates in the two angles to
+$\operatorname{Re}(\widehat\nu_x(2n)\overline{\widehat\nu_y(2n)})$.
+The $K_\varepsilon$ averages in $y$ of each bounded measurable coefficient converge to its value at $x$ almost everywhere, by Lebesgue differentiation and the mass estimate above. Dominated convergence in $x$ and absolute summability justify passage through the series. Thus the limit in \eqref{eq:fatou} is the first integral in \eqref{eq:angularineq}. Together with \eqref{eq:segmentcount}, this gives the first inequality.
+
+Finally, at almost every $x$, \eqref{eq:sinseries} gives
+\begin{equation}\label{eq:sharpfourier}
+ \iint|\sin(\theta-\phi)|\dd\nu_x(\theta)\dd\nu_x(\phi)
+ =\frac2\pi-\frac4\pi
+ \sum_{n\ge1}\frac{|\widehat\nu_x(2n)|^2}{4n^2-1}.
+\end{equation}
+This proves the second inequality. If $\Cur_g(\nu)=C_g$, \eqref{eq:crofton} forces equality throughout. Hence all nonconstant even coefficients vanish almost everywhere. Reversal symmetry kills the odd modes, so almost every $\nu_x$ is uniform by Fourier uniqueness. Thus $\nu=L_g$.
+\end{proof}
+
+\section{The interior of the set without conjugate points}
+
+Continue to assume $\chi(M)<0$, and use the notation $\Oset$ from \eqref{eq:regions}. A free homotopy class determines a current independently of the metric. To control the base projection of its orbital measure, we differentiate the length of the class. Inside $\Oset$ this is possible for every nontrivial class, including powers.
+
+\begin{lemma}\label{lem:classmin}
+For a metric without conjugate points, every closed geodesic minimizes length in its free homotopy class.
+\end{lemma}
+
+\begin{proof}
+Lift a period-$T$ geodesic to an axis of a deck transformation $\delta$, and let $x$ lie on the axis. A competitor of length $B$ in the class lifts, after a choice of lift and orientation, from some $y$ to $\delta y$. Concatenate $n$ translates of that path. Global minimization on the cover gives
+\[
+ nT=d_g(x,\delta^n x)\le2d_g(x,y)+nB.
+\]
+Divide by $n$ and let $n\to\infty$. The argument includes iterates and orientation-reversing deck transformations.
+\end{proof}
+
+\begin{lemma}\label{lem:nondegenerate}
+For every $g\in\Oset$, each nontrivial free homotopy class has a unique closed geodesic, up to reparametrization. Every closed geodesic and every iterate is nondegenerate modulo reparametrization.
+\end{lemma}
+
+\begin{proof}
+Existence follows by length minimization. A minimizing sequence parametrized at constant speed has a uniformly convergent subsequence by compactness. Sufficiently close loops are freely homotopic via short joining segments. The limit remains in the nontrivial class, minimizes length by lower semicontinuity and, after arclength parametrization, is a geodesic by local shortening.
+
+Two geodesic representatives have the same length by Lemma~\ref{lem:classmin}. If their traces differ, relabel them so that a point of the first trace lies off the second. Take a smooth $f\ge0$ positive there and supported away from the second trace. For small $\varepsilon>0$ the metric $e^{-2\varepsilon f}g$ still lies in $\Oset$. The second curve remains a geodesic of unchanged length, while the first is now a shorter competitor. This contradicts Lemma~\ref{lem:classmin} for the perturbed metric.
+
+A primitive closed geodesic has only finitely many self-intersections, all transverse. Equal tangent vectors at two distinct parameters modulo the period would give a shorter period. Opposite vectors would force the two parametrizations running toward each other to agree, giving zero velocity at their midpoint. Thus self-pairs are isolated by transversality, and they stay away from the diagonal by local embeddedness and compactness. On identical traces one can therefore match tangent vectors at a regular point after a shift and possibly reversal. Uniqueness of the geodesic equation gives the same primitive orbit, and equality of lengths fixes the traversal multiplicity.
+
+For nondegeneracy, take a Fermi coordinate box $(s,r)$ meeting the primitive trace in a single embedded arc. Choose a smooth function supported in the box with $f(s,r)=-r^2\chi(s)/2$ near the trace, where $\chi\ge0$ is nonzero and compactly supported inside the arc. Along the entire curve $f=df=0$, and $\Delta_gf=-\chi$ on the arc, using $\Delta_g=\operatorname{div}_g\nabla$. Thus for $g_\varepsilon=e^{2\varepsilon f}g$ the arclength and connection on the curve are unchanged. The curvature formula
+\[
+ K_{g_\varepsilon}=e^{-2\varepsilon f}(K_g-\varepsilon\Delta_gf)
+\]
+increases the curvature there by $\varepsilon\chi$, extended by zero elsewhere on the trace.
+
+If some iterate were degenerate, it would carry a nonzero periodic normal Jacobi field $J$. The normal initial data of such fields are the fixed vectors of the linearized return, and the only periodic tangential Jacobi fields generate reparametrization. The periodic index form on $J$ is zero by integration by parts. The boundary terms cancel also on a one-sided geodesic, where the scalar coefficient in a parallel normal frame and its derivative are both antiperiodic. For the new metric the same periodic field satisfies
+\begin{equation}\label{eq:perturbedindex}
+ I_{g_\varepsilon}(J,J)
+ =-\varepsilon\int\chi|J|^2\dd s<0,
+\end{equation}
+with the integral over all traversals. A nonzero Jacobi field cannot vanish on an interval. For sufficiently small positive $\varepsilon$ we still have $g_\varepsilon\in\Oset$, and the curve is still a geodesic. Its length minimality in the class precludes negative second variation along a periodic normal field. This proves the assertion for every iterate.
+\end{proof}
+
+For a closed-curve current $c$, denote its geodesic representative at $h\in\Oset$ by $\gamma_c(h)$, including multiplicity. Since the linearized return has no eigenvalue one, the implicit function theorem on a transverse section continues the marked geodesic, using the return near the prescribed period even for a power. The orbit and period depend continuously on the metric and smoothly in smooth finite-dimensional families. The class is locally constant, so uniqueness identifies the local branches up to parametrization. In the family
+\begin{equation}\label{eq:family}
+ g_t=e^{2\sum_{i=1}^m t_if_i}g
+\end{equation}
+with smooth real $f_i$ and $g_t\in\Oset$, the first variation is
+\begin{equation}\label{eq:firstvariation}
+ \partial_{t_i}\ell_{g_t}(c)
+ =\int_{\gamma_c(g_t)}f_i\dd s_{g_t}.
+\end{equation}
+The curve variation vanishes by stationarity, while the metric variation $2f_i g_t$ contributes $f_i$ per unit of arclength. The argument applies separately to each $c$ and requires no common continuation neighborhood for infinitely many curves.
+
+\begin{proposition}\label{prop:selection}
+Each $g\in\Oset$ admits metrics $h_j\in\Oset$ and closed $h_j$-geodesics $\gamma_j$ with
+\[
+ h_j\longrightarrow g\text{ smoothly},\qquad
+ \eta_{\gamma_j}\rightharpoonup m_g.
+\]
+\end{proposition}
+
+\begin{proof}
+By single-curve density, choose individual closed-curve currents $c_n$ with
+\begin{equation}\label{eq:rational}
+ \alpha_n=w_nc_n\longrightarrow C_g,\qquad w_n>0.
+\end{equation}
+Keep these classes and weights fixed as the metric varies. The weighted length functions $F_n(h)=w_n\ell_h(c_n)$ satisfy
+\begin{equation}\label{eq:lengthlimit}
+ F_n(h)\longrightarrow\ell_h(C_g)
+\end{equation}
+for every $h\in\Nset$, by \eqref{eq:currentlength} and continuity of intersection. We select metrics at which the first derivatives in \eqref{eq:firstvariation} control finitely many base integrals simultaneously.
+
+Fix smooth real functions $f_1,\ldots,f_m$ with $f_1=1$. Choose a closed ball $B_r$ of positive radius centered at zero in $\mathbb R^m$ so small that \eqref{eq:family} lies in $\Oset$ on an open neighborhood of $B_r$. Convergence in \eqref{eq:lengthlimit} is uniform on this ball. Indeed, compare the lengths of the same curve in two metrics and minimize in its class in both directions using Lemma~\ref{lem:classmin}. This gives
+\begin{equation}\label{eq:equi}
+ |\log F_n(g_t)-\log F_n(g_a)|
+ \le\left\|\sum_{i=1}^m(t_i-a_i)f_i\right\|_\infty.
+\end{equation}
+Since $F_n(g)\to A_g>0$, we have uniform boundedness and equicontinuity, so pointwise convergence on the compact ball is uniform.
+
+The length bound \eqref{eq:conformalbound} suggests subtracting its right-hand side and enforcing a strict maximum at the origin in the limit. Put
+\begin{equation}\label{eq:selection}
+ Q_n(t)=F_n(g_t)-\int_Me^{\sum_i t_if_i}\dd A_g-|t|^2.
+\end{equation}
+The uniform limit satisfies
+\[
+ Q(t)=\ell_{g_t}(C_g)-\int_Me^{\sum_i t_if_i}\dd A_g-|t|^2
+ \le-|t|^2,\qquad Q(0)=0.
+\]
+Thus any maximizers $t_n$ of $Q_n$ on $B_r$ tend to zero, since every limit point maximizes $Q$. They are interior for large $n$. Differentiating \eqref{eq:selection} there and using \eqref{eq:firstvariation} gives, for $1\le i\le m$,
+\begin{equation}\label{eq:moments}
+ w_n\int_{\gamma_{c_n}(g_{t_n})}f_i\dd s_{g_{t_n}}
+ =\int_Mf_i e^{\sum_j(t_n)_jf_j}\dd A_g+2(t_n)_i
+ \longrightarrow\int_Mf_i\dd A_g.
+\end{equation}
+
+Choose a countable uniformly dense family of smooth real tests in $C(M)$ starting with $1$. For the first $m$ tests, shrink the ball so that every metric in it differs from $g$ by less than $1/m$ in the first $m$ seminorms defining the smooth topology. Choose strictly increasing indices $n(m)$ for which the first $m$ errors in \eqref{eq:moments} are less than $1/m$. Denote the selected metrics by $h_m$, their geodesics by $\gamma_m$, and the weighted measures by $\nu_m=w_{n(m)}\nu_{\gamma_m}$. Then $h_m\to g$ smoothly. The constant test gives $\nu_m(Y)\to A_g$, so uniform density gives convergence on all base tests. Together with \eqref{eq:rational}, this yields
+\begin{equation}\label{eq:twolimits}
+ \pi_*\nu_m\rightharpoonup dA_g,\qquad
+ \Cur_{h_m}(\nu_m)=\alpha_{n(m)}\longrightarrow C_g.
+\end{equation}
+The bounded masses give weak subsequential compactness on $Y$. Any limit $\nu$ is invariant for $g$ by \eqref{eq:closedgraph}, is reversal symmetric and projects to $dA_g$. Lemma~\ref{lem:currentcontinuity} and \eqref{eq:twolimits} give $\Cur_g(\nu)=C_g$. Proposition~\ref{prop:angular} now forces $\nu=L_g$. Thus the whole sequence converges to $L_g$. Dividing by total mass cancels the weights and yields $\eta_{\gamma_m}\rightharpoonup L_g/A_g=m_g$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:noconj} when $\chi(M)<0$]
+For $k\ge1$ put
+\[
+ E_k=\{h\in\Oset:\text{some closed }h\text{-geodesic }\gamma
+       \text{ satisfies }d_w(\eta_\gamma,m_h)<1/k\}.
+\]
+Each $E_k$ is open in $\Oset$. By Lemma~\ref{lem:nondegenerate}, a witnessing orbit continues, and both its normalized orbital measure and $m_h$ vary continuously. Each $E_k$ is dense by Proposition~\ref{prop:selection}, since $m_{h_j}\rightharpoonup m_g$ along the approximating metrics there. Hence $\bigcap_kE_k$ is residual in $\Oset$.
+
+At a fixed metric $g$ in this intersection choose one witnessing orbit for each $k$. Their probabilities converge to $m_g$. A fixed geometric image determines one symmetrized probability, independent of orientation and iteration, and this probability is singular with respect to $m_g$. Thus no image occurs infinitely often. Pass to a subsequence with distinct images and to primitive representatives to obtain \eqref{eq:individual}.
+\end{proof}
+
+\section{Proof of the main theorem}\label{sec:completion}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:noconj}]
+Hopf's theorem \cite[p.~47]{Hopf} states that a closed surface without conjugate points has nonpositive total curvature, with equality only if its Gaussian curvature vanishes identically. The nonorientable case follows on the orientation cover. By Gauss--Bonnet, $\Nset$ is empty if $\chi(M)>0$ and consists of the flat metrics if $\chi(M)=0$. Flat metrics have empty smooth interior. Indeed, for a smooth nonconstant $f$ and flat $g$, the curvature of $e^{2\varepsilon f}g$ is $-\varepsilon e^{-2\varepsilon f}\Delta_gf$, which is nonzero somewhere for every $\varepsilon\ne0$. Thus $\Oset$ is empty if $\chi(M)\ge0$. Section~5 proves the theorem in all remaining cases.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+On $\Cset$, intersect the residual set of Theorem~\ref{thm:rigidity} with the residual set of \cite[Theorem 1.1]{LS}. For every metric in this intersection, the resulting base-equidistributed sequence satisfies \eqref{eq:main}.
+
+On $\Oset$, Theorem~\ref{thm:noconj} gives a residual set of metrics with individual convergence \eqref{eq:individual}. Fix one of these metrics. The sum of the lengths tends to infinity, since a nonconstant closed geodesic of a fixed compact metric has a positive length lower bound given by the injectivity radius. For each continuous test, split the average \eqref{eq:cumulative} into a fixed finite initial part and a tail on which the normalized orbit errors are uniformly small. The initial part has vanishing relative weight, so the averages converge to $m_g$, giving \eqref{eq:main}.
+
+Finally, $\Cset\cup\Oset=\Met(M)\setminus\partial\Nset$ is open and dense. A relatively meagre subset of either open set is meagre in the ambient space. The two exceptional sets together with the nowhere dense boundary $\partial\Nset$ are therefore meagre. Take $\mathcal R$ to be a dense $G_\delta$ in their complement. Since $m_g$ has full support, a nonnegative continuous test supported in any given nonempty open subset of $SM$ and positive somewhere there has positive limiting average. At least one of the two oriented lifts of some closed geodesic therefore meets this open set. Thus periodic vectors are dense in $SM$.
+\end{proof}
+
+\paragraph{Individual approximation without focal points.}
+We justify the assertion in Section~1 for a fixed metric without focal points on a closed surface with $\chi(M)<0$. In this paragraph the periodic measures before symmetrization are the probabilities obtained by following one orientation of a closed orbit. Assume first that $M$ is oriented. By \cite[Theorem A and Theorem 5.1(i), (iv), (vii)]{GR}, there is a time-preserving factor map
+\[
+ q:SM\longrightarrow X,\qquad q\circ\varphi_t^g=\psi_t\circ q,
+\]
+where $X$ is a compact metric space and $\psi_t$ is expansive, topologically mixing and has local product structure. The locators for \cite{GR} refer to the stated arXiv version.
+
+The fibers of $q$ are singletons or compact intervals. By \cite[Theorem 3.2, Lemmas 3.4--3.5, and Definition 4.1]{GR}, a nontrivial fiber is the projection of a transverse interval of parallel vectors cut out by a horosphere in a maximal flat strip. This projection is injective. A deck transformation identifying two such vectors would preserve the strip and its longitudinal direction. Since the vectors lie on the same transverse interval, its longitudinal shift would be zero. Its action on that interval would then have a fixed point, impossible for a nonidentity deck transformation. If $x\in X$ has period $T>0$, then $\varphi_T^g$ maps $q^{-1}(x)$ onto itself and has a fixed point there by the interval fixed point theorem. Thus every quotient periodic point has a periodic lift. In particular, the quotient flow has no stationary points, since one would give arbitrarily short positive periods upstairs.
+
+Let $B\subset X$ be the set of points whose fibers have positive diameter, using any compatible metric on $SM$. This set is Borel: the points with fiber diameter at least $1/n$ form a closed set, by compactness. By \cite[Lemma 3.7 and Corollary 3.8]{GR}, $q^{-1}(B)$ lies in the parallel vectors of countably many periodic flat strips. Each such set has dimension two and hence has $m_g$-measure zero. Consequently $\overline m=q_*m_g$ gives full measure to singleton fibers.
+
+The quotient has periodic specification by \cite[Section 6.1 and Corollary 6.4]{GR}. We give the measure consequence needed here. Fix finitely many continuous tests $F_1,\ldots,F_r$ on $X$, a shadowing tolerance $\delta>0$, and a corresponding transition time $T>\delta$. For an invariant probability $\mu$ on $X$, invariance gives
+\[
+ \int_XF_i\dd\mu
+ =\int_X\left(\frac1L\int_0^L F_i(\psi_t x)\dd t\right)\dd\mu(x).
+\]
+The vector on the left can be approximated by an equally weighted average of $k\ge3$ vectors on the right, evaluated at points $x_0,\ldots,x_{k-1}$. Indeed, first approximate the integral by a finite convex combination and then approximate its weights by rational numbers, allowing repetitions of the points.
+
+Apply periodic specification to these $k$ points with block endpoints $t_j=j(L+T)$. In its notation, the shifts satisfy $r_0=0$ and $|r_{j+1}-r_j|<\delta$. The shadowing intervals
+\[
+ [j(L+T)+r_j,\ j(L+T)+r_j+L],
+ \qquad 0\le j<k,
+\]
+have length $L$ and successive gaps in $(T-\delta,T+\delta)$. They are shadowed within $\delta$ by one orbit of period $\tau$ with
+$|\tau-k(L+T)|\le k\delta$.
+If $E$ is the final endpoint, then $|E-\tau|\le T+2k\delta$. For each test, compare its integral first over these intervals, then over $[0,E]$, and finally over $[0,\tau]$. The omitted gaps have total length at most $(k-1)(T+\delta)$, and the last comparison costs at most $(T+2k\delta)\|F_i\|_\infty$. After normalization, the error is bounded by the modulus of continuity of $F_i$ at $\delta$ plus
+$O((T+\delta)/L)\|F_i\|_\infty$, with an absolute constant independent of $k$, for $L$ sufficiently large. Taking $\delta$ small and then $L$ large proves that single periodic probabilities approximate $\mu$.
+
+Apply this to $\mu=\overline m$ and a countable dense family of tests, obtaining periodic probabilities $\overline\zeta_j\rightharpoonup\overline m$. Lift their periodic points as above, and let $\zeta_j$ be the corresponding unsymmetrized orbital probabilities on $SM$. Time preservation gives $q_*\zeta_j=\overline\zeta_j$. Any weak limit $\zeta$ projects to $\overline m$ and therefore equals $m_g$ by disintegration, since $\overline m$ is concentrated on singleton fibers. Compactness gives $\zeta_j\rightharpoonup m_g$. On a nonorientable surface, apply the argument to the orientation cover and project its periodic orbits. Symmetrization preserves the limit in either case.
+
+\begin{corollary}\label{cor:sphere}
+For every smooth metric on $S^2$ or $\mathbb{RP}^2$, every base-equidistributed sequence of closed geodesics satisfies \eqref{eq:main} on $SM$.
+\end{corollary}
+
+\begin{proof}
+For $M=S^2$ and $\mu\in\mathcal P_g$, put $u=\mu-m_g$, as a distribution relative to $m_g$. Then $Xu=0$ and $u_0=u_1=0$. As in \cite[Lemmas 2.2 and 5.2]{BLP}, the operator $\eta_-$ on $\Omega_k$ is injective for $k\ge1$, since the sphere has no nonzero holomorphic $k$-differentials. Elliptic regularity gives the same injectivity on distributions. The Fourier mode equation for $Xu=0$, starting at mode $1$, then gives $u_k=0$ for all $k>0$ by induction. The negative modes vanish by conjugation. This part of the proof of \cite[Lemma 5.2]{BLP} uses no curvature assumption. Thus $\mathcal P_g=\{m_g\}$ for every metric on $S^2$, and the same holds on $\mathbb{RP}^2$ by lifting to $S^2$. The weak-limit argument following \eqref{eq:cumulative} proves the corollary.
+\end{proof}
+
+\begin{remark}
+On a flat torus, take normalized area times the probability giving mass $1/2$ to each of two fixed opposite directions in a parallel frame. This is an invariant reversal-symmetric probability with uniform base projection, and it differs from $m_g$. Thus uniform base projection alone need not determine the measure. In negative Euler characteristic, Proposition~\ref{prop:angular} uses both the base projection and the endpoint current. The two conclusions in Theorems~\ref{thm:rigidity} and \ref{thm:noconj} are accordingly kept separate.
+\end{remark}
+
+\section{Individual closed geodesics}
+
+The probabilities $\eta_\gamma$ in \eqref{eq:orbital} are invariant under both the flow and reversal. They represent individual geometric closed geodesics with their two orientations counted equally. For comparison, the probability of one chosen oriented periodic orbit is
+\[
+ \mu_\gamma^+(f)=\frac1{\ell_g(\gamma)}
+ \int_0^{\ell_g(\gamma)}f(\gamma(s),\dot\gamma(s))\dd s,
+ \qquad
+ \eta_\gamma=\tfrac12\bigl(\mu_\gamma^++R_*\mu_\gamma^+\bigr).
+\]
+Convergence of $\eta_\gamma$ concerns the symmetrized probability. Any assertion about $\mu_\gamma^+$ will be stated separately.
+
+\begin{lemma}\label{lem:invariantbarrier}
+Suppose that $A\subset SM$ is an open set invariant under the geodesic flow and reversal. If both $A$ and $SM\setminus\overline A$ are nonempty, then $m_g$ is not in the weak closure of the probabilities $\eta_\gamma$ of individual closed geodesics.
+\end{lemma}
+
+\begin{proof}
+Choose nonzero smooth even functions $f_+,f_-\ge0$ compactly supported in $A$ and $SM\setminus\overline A$, respectively. Such functions are obtained by adding a nonnegative bump function to its composition with reversal. Since $m_g$ has full support,
+\[
+ m_g(f_+)>0,\qquad m_g(f_-)>0.
+\]
+Every orbit lies entirely in $A$ or entirely outside $A$. Its reversed orbit makes the same choice. Consequently,
+\[
+ \eta_\gamma(f_+)\eta_\gamma(f_-)=0
+\]
+for every closed geodesic $\gamma$. The left-hand side is continuous in the weak topology of probabilities, whereas $m_g(f_+)m_g(f_-)>0$. This proves the assertion. The argument requires no assumption on the measure of $\partial A$.
+\end{proof}
+
+\begin{proposition}\label{prop:openobstruction}
+On every closed connected smooth surface $M$, there exists a nonempty $C^\infty$-open set $\mathcal V\subset\Cset$ such that, for every $g\in\mathcal V$, no sequence of individual closed-geodesic probabilities converges to $m_g$. In particular, individual convergence to Liouville measure cannot hold on a residual subset of $\Met(M)$.
+\end{proposition}
+
+\begin{proof}
+We use the classical invariant-curve theorem of Moser \cite[Theorem 1 and the following discussion, pp.~52--53 of the translation]{Moser}. In the form needed here, a sufficiently small perturbation of an integrable monotone twist map, satisfying the intersection property, retains an invariant curve with a prescribed Diophantine rotation number. Smallness is required in only finitely many derivatives. The invariant-torus obstruction for surface geodesic flows is also recalled in \cite[Section 4]{KS}.
+
+Embed an annulus with coordinates $(r,\theta)\in(-\delta,\delta)\times\mathbb R/2\pi\mathbb Z$ inside a coordinate disk of $M$, where $0<\delta<1$. Prescribe the metric
+\begin{equation}\label{eq:ellipticmetric}
+ g_0=dr^2+(1-r^2)^2d\theta^2
+\end{equation}
+on a smaller annulus and extend it smoothly to $M$. The circle $r=0$ is a closed geodesic of length $2\pi$ and curvature $2$. Its transverse multipliers are $e^{\pm2\pi i\sqrt2}$.
+
+Write $p=p_r$. On the unit energy surface, near the positively oriented central orbit, the angular momentum is
+$p_\theta=(1-r^2)\sqrt{1-p^2}$. Taking $\theta$ as time gives the one-degree-of-freedom Hamiltonian
+\begin{equation}\label{eq:reducedhamiltonian}
+ \begin{split}
+ K(r,p)&=-p_\theta=-(1-r^2)\sqrt{1-p^2}\\
+ &=-1+\frac{p^2+2r^2}{2}
+   +\frac{p^4}{8}-\frac{r^2p^2}{2}
+   +O\bigl((|r|+|p|)^6\bigr).
+ \end{split}
+\end{equation}
+Let $I$ be the oscillator action for the quadratic part, with frequency $\omega=\sqrt2$. There are no cubic terms. In the coordinates
+\[
+ r=\sqrt{2I/\omega}\sin\phi,\qquad
+ p=\sqrt{2I\omega}\cos\phi,
+\]
+the angular averages satisfy
+$\langle p^4\rangle=3I^2$ and
+$\langle r^2p^2\rangle=I^2/2$. The quartic normal-form coefficient is therefore $1/8$. Since the reduced system is autonomous with one degree of freedom, its exact action coordinates give
+\begin{equation}\label{eq:twistcoefficient}
+ K=\kappa(I)=-1+\sqrt2\,I+\frac18 I^2+O(I^3).
+\end{equation}
+The return map after $\theta$ increases by $2\pi$ is
+\[
+ (I,\phi)\longmapsto(I,\phi+2\pi\kappa'(I)).
+\]
+It is a monotone twist map on every sufficiently small compact action annulus.
+
+Fix one such annulus and a Diophantine rotation number in the interior of its rotation interval. For all metrics sufficiently close to $g_0$ in a sufficiently high finite $C^r$ norm, the local return map is defined and is close to this twist map. These return maps are exact symplectic: solving the perturbed unit-energy equation for $p_\theta$ again gives a $\theta$-periodic Hamiltonian in $(r,p_r)$. They therefore satisfy the intersection property. Moser's theorem supplies an invariant curve for every metric in this neighborhood. Its suspension bounds a small flow-invariant open solid torus $U_g$.
+
+The positive and negative central orbits have disjoint neighborhoods. Choose the preceding construction small enough that $\overline U_g$ and $R(\overline U_g)$ are disjoint and leave a nonempty open complement. Then
+\[
+ E_g=U_g\cup R(U_g)
+\]
+satisfies Lemma~\ref{lem:invariantbarrier}, which excludes individual convergence. A finite-$C^r$ neighborhood intersected with the smooth metrics is $C^\infty$-open. The central orbit of $g_0$ has conjugate points, so this neighborhood may also be chosen inside $\Cset$. The construction lies in a disk and applies equally to nonorientable surfaces. Finally, a residual subset of the Baire space $\Met(M)$ meets every nonempty open set, proving the last assertion.
+\end{proof}
+
+\begin{proposition}\label{prop:ergodicextraction}
+Suppose that a sequence of closed $g$-geodesics satisfies \eqref{eq:main} and that $m_g$ is ergodic for the geodesic flow. Then a subsequence of individual probabilities $\eta_{\gamma_{j_k}}$ converges weakly to $m_g$. The subsequence can be chosen with geometrically distinct images.
+\end{proposition}
+
+\begin{proof}
+Write $\ell_j=\ell_g(\gamma_j)$, $L_N=\sum_{j\le N}\ell_j$, and
+$\mu_N=L_N^{-1}\sum_{j\le N}\ell_j\eta_{\gamma_j}$. Equation~\eqref{eq:main} gives $\mu_N\rightharpoonup m_g$.
+
+For a real continuous function $h$ with $m_g(h)=0$, let
+\[
+ \mathcal A_T h=\frac1T\int_0^T h\circ\varphi_t^g\dd t.
+\]
+Invariance and Cauchy--Schwarz give
+\[
+ \frac1{L_N}\sum_{j\le N}\ell_j|\eta_{\gamma_j}(h)|^2
+ \le \int|\mathcal A_T h|^2\dd\mu_N.
+\]
+First take the upper limit as $N\to\infty$, and then let $T\to\infty$. The mean ergodic theorem implies that the right-hand side tends to zero. Applying this to finitely many centered test functions and using Chebyshev's inequality shows that, for every weak neighborhood $W$ of $m_g$,
+\[
+ \frac1{L_N}\sum_{\substack{j\le N\\ \eta_{\gamma_j}\in W}}\ell_j
+ \longrightarrow1.
+\]
+Since $L_N\to\infty$, each finite set of indices has asymptotically zero weight. A diagonal choice therefore gives increasing indices $j_k$ with $\eta_{\gamma_{j_k}}\rightharpoonup m_g$. No finite collection of geometric closed geodesics supports $m_g$, so a further subsequence has geometrically distinct images.
+\end{proof}
+
+\begin{remark}
+If $m_g$ is ergodic and $\eta_{\gamma_j}\rightharpoonup m_g$, then any choices of orientations satisfy $\mu_{\gamma_j}^+\rightharpoonup m_g$. Indeed, every subsequential limit $\mu$ is invariant and satisfies $m_g=(\mu+R_*\mu)/2$. Ergodicity makes $m_g$ an extreme point of the invariant probabilities, so $\mu=m_g$.
+
+The generic uniqueness in Theorem~\ref{thm:rigidity} is uniqueness among measures with a prescribed base projection. It does not imply ergodicity: different invariant components can have different base projections whose average is normalized area. Proposition~\ref{prop:openobstruction} gives a direct reason why this uniqueness alone cannot replace cumulative convergence by individual convergence.
+\end{remark}
+
+\subsection{Universal convergence of long primitive geodesics}
+
+The existence of an individually equidistributed sequence does not imply convergence for every sequence whose lengths tend to infinity. If iterates are allowed, the latter assertion always fails: for any closed geodesic $\gamma$, its $k$-fold iterate has length $k\ell_g(\gamma)$ and the same probability $\eta_\gamma$. We therefore restrict attention to primitive closed geodesics in this subsection.
+
+For a closed orientable negatively curved surface, failure of this universal convergence already follows from \cite[Theorems 1.1--1.2]{ESphase}. Indeed, if every sequence of long primitive geodesics had probabilities converging to $m_g$, the same would hold for the length-weighted cutoff averages in any fixed primitive topological type. There are only finitely many curves below each fixed length bound, whereas the total cutoff length tends to infinity, so their contribution to these averages vanishes. This contradicts the singular limiting probability in \cite{ESphase}. The next argument treats every metric when $\chi(M)\le0$, without using negative curvature or a counting asymptotic.
+
+\begin{lemma}\label{lem:crossingboxes}
+Let $(M,g)$ be a closed Riemannian surface and let $q\ge1$ be an integer. The measure $m_g$ is not in the weak closure of the convex combinations of at most $q$ probabilities of embedded closed geodesics.
+\end{lemma}
+
+\begin{proof}
+Choose unit vectors $v_1,\ldots,v_{q+1}\in S_xM$ at one point $x$ such that $v_i\ne\pm v_j$ for $i\ne j$. The corresponding sufficiently short geodesic arcs intersect pairwise transversely at $x$. Transverse intersections persist under small changes of initial conditions. Thus there are reversal-invariant open neighborhoods $V_i\subset SM$ of the pairs $\{v_i,-v_i\}$ such that, whenever $z_i\in V_i$ and $z_j\in V_j$ with $i\ne j$, the corresponding short geodesic arcs intersect transversely. The two oriented lifts of an embedded closed geodesic can therefore meet at most one $V_i$.
+
+Choose nonzero nonnegative smooth even functions $f_i$ compactly supported in $V_i$.
+Each embedded-geodesic probability is positive on at most one $f_i$. Hence every convex combination $\nu$ of at most $q$ such probabilities satisfies
+\[
+ \prod_{i=1}^{q+1}\nu(f_i)=0.
+\]
+The product is weakly continuous, whereas $\prod_{i=1}^{q+1}m_g(f_i)>0$. This proves the assertion.
+\end{proof}
+
+\begin{proposition}\label{prop:universalnonpositive}
+Let $M$ be a closed connected surface with $\chi(M)\le0$. For every smooth Riemannian metric $g$, there exists a sequence of geometrically distinct primitive closed geodesics $\gamma_j$ with $\ell_g(\gamma_j)\to\infty$ whose probabilities remain outside a fixed weak neighborhood of $m_g$.
+\end{proposition}
+
+\begin{proof}
+Suppose first that $M$ is orientable. Choose oriented simple curves $a,b$ with algebraic intersection one. The curves obtained from $b$ by successive Dehn twists about $a$ are simple and have homology classes $[b]+n[a]$, after choosing the sign of the twist. By \cite[Lemma 2.1]{CKMS}, applied with $U=M$, each of these isotopy classes contains an embedded closed geodesic $\gamma_n$. The lemma states convergence in $C^2$ to an embedded geodesic; such a limit remains in the same isotopy class. Choose a smooth closed one-form $\alpha$ satisfying
+\[
+ \int_a\alpha=1,\qquad \int_b\alpha=0.
+\]
+Then
+\[
+ n=\left|\int_{\gamma_n}\alpha\right|
+ \le \|\alpha\|_{L^\infty(g)}\ell_g(\gamma_n),
+\]
+so the lengths tend to infinity. The geodesics are primitive and geometrically distinct. Lemma~\ref{lem:crossingboxes} with $q=1$ gives a fixed weak neighborhood of $m_g$ avoided by all their probabilities.
+
+If $M$ is nonorientable, let $p:\widehat M\to M$ be its orientation double cover, with deck transformation $\tau$ and lifted metric $\widehat g$. Since $\chi(M)\le0$, the orientable surface $\widehat M$ has positive genus. Choose embedded closed $\widehat g$-geodesics $\widehat\gamma_n$ with lengths tending to infinity by the preceding argument. Let $\gamma_n$ be the primitive geodesic underlying $p\circ\widehat\gamma_n$. A primitive geodesic upstairs traverses its primitive projection either once or twice, so
+\[
+ \ell_g(\gamma_n)\ge\tfrac12\ell_{\widehat g}(\widehat\gamma_n)\longrightarrow\infty.
+\]
+A subsequence has geometrically distinct images.
+
+The canonical equal-sheet lift of $\eta_{\gamma_n}$ is
+\[
+ \widehat\eta_n=\tfrac12\bigl(\eta_{\widehat\gamma_n}
+                  +\tau_*\eta_{\widehat\gamma_n}\bigr).
+\]
+This lifting operation is weakly continuous: on a continuous test function it averages the values over the two lifts of each unit vector. It sends $m_g$ to $m_{\widehat g}$. By Lemma~\ref{lem:crossingboxes} with $q=2$, all the $\widehat\eta_n$ avoid a fixed weak neighborhood of $m_{\widehat g}$. Its inverse image under the lifting operation is the required neighborhood of $m_g$.
+\end{proof}
+
+\begin{proposition}\label{prop:universalhomoclinic}
+On every closed connected smooth surface $M$, there is a $C^\infty$-open dense set $\mathcal H\subset\Met(M)$ such that, for every $g\in\mathcal H$, there are a closed geodesic $\gamma_0$ and geometrically distinct primitive closed geodesics $\gamma_n$ satisfying
+\[
+ \ell_g(\gamma_n)\longrightarrow\infty,
+ \qquad \eta_{\gamma_n}\rightharpoonup\eta_{\gamma_0}\ne m_g.
+\]
+\end{proposition}
+
+\begin{proof}
+Let $\mathcal H$ be the set of smooth metrics admitting a hyperbolic closed geodesic with a transverse homoclinic. Hyperbolicity and transverse homoclinic intersections persist under small perturbations, so $\mathcal H$ is open.
+
+For density, let $\mathcal U\subset\Met(M)$ be a nonempty smooth open
+set. Choose $g\in\mathcal U$ in the residual set $\mathcal G$ of
+Section~\ref{subsec:dynamics} and in the residual set of
+\cite[Theorem 1.1]{LS}. In particular, $g$ has a closed geodesic.
+If a chosen periodic orbit is elliptic,
+Lemma~\ref{lem:elliptichyperbolic}, applied to its local return map,
+gives a hyperbolic periodic orbit. Thus $g$ has a hyperbolic orbit
+$\Gamma$. When $M$ is orientable, \cite[Theorem A]{CO} supplies a
+transverse homoclinic to $\Gamma$.
+When $M$ is nonorientable, lift to the orientation double cover.
+The pullback metric is Kupka--Smale by the return-map and transversality
+argument in the proof of Proposition~\ref{prop:dense}. Apply
+\cite[Theorem A]{CO} to a lift $\widehat\Gamma$ and project the resulting
+transverse homoclinic downstairs. Its projection lies off $\Gamma$:
+otherwise the lifted point would lie on a periodic lift of $\Gamma$,
+and a periodic orbit distinct from $\widehat\Gamma$ cannot converge to
+$\widehat\Gamma$. A point on $\widehat\Gamma$ itself is excluded by
+the choice of the homoclinic. Covering maps preserve transversality, so
+the projected intersection is a genuine transverse homoclinic.
+Consequently $g\in\mathcal H\cap\mathcal U$, proving density directly
+in the smooth topology.
+
+Fix $g\in\mathcal H$ and such an orbit $\gamma_0$. The homoclinic horseshoe theorem \cite[Part I, Theorem (5.5), and Part II, Section 5]{Smale} gives a return-map iterate conjugate to a full shift, with the periodic point corresponding to $\gamma_0$ represented by the constant word $0$. The periodic words
+\[
+ (0^n1)^\infty
+\]
+have least symbolic periods $n+1$, and their shift-invariant probabilities converge to the point mass at the constant word. The return times in the associated compact suspension are positive and continuous. If $\rho_n$ are the corresponding probabilities on the section and $T$ is the return-time function, their oriented flow probabilities satisfy
+\[
+ \mu_n(f)=
+ \frac{\displaystyle\int\!\left(\int_0^{T(z)}f(\varphi_t^g z)\dd t\right)\dd\rho_n(z)}
+      {\displaystyle\int T\dd\rho_n}
+ \longrightarrow\mu_{\gamma_0}^+(f).
+\]
+Taking primitive representatives does not change these probabilities. Their least flow periods tend to infinity: for an iterate $P^k$ of the first return map, a point of least $P^k$-period $n+1$ has least $P$-period at least $n+1$, and return times have a positive lower bound on the compact construction. After passing to a subsequence, the geometric images are distinct. Averaging each oriented probability with its reversal proves the assertion.
+\end{proof}
+
+\begin{corollary}\label{cor:individualbaseupgrade}
+Suppose that $g$ satisfies the uniqueness conclusion $\mathcal P_g=\{m_g\}$ of Theorem~\ref{thm:rigidity}. Then every sequence of individual closed-geodesic probabilities satisfying
+\[
+ \pi_*\eta_{\gamma_j}\rightharpoonup A_g^{-1}dA_g
+\]
+satisfies $\eta_{\gamma_j}\rightharpoonup m_g$.
+\end{corollary}
+
+\begin{proof}
+Every weak subsequential limit is invariant under the flow and reversal and has normalized area projection. Thus it belongs to $\mathcal P_g$ and equals $m_g$. Compactness of the space of probabilities gives convergence of the full sequence.
+\end{proof}
+
+\begin{remark}
+Propositions~\ref{prop:universalnonpositive} and \ref{prop:universalhomoclinic} concern convergence for every sequence of long primitive geodesics. They do not contradict the existence statement in Theorem~\ref{thm:noconj} or the extraction statement in Proposition~\ref{prop:ergodicextraction}. They also do not classify all exceptional metrics on $S^2$ or $\mathbb{RP}^2$. For the round metrics, primitive lengths are bounded, so a statement quantified over primitive sequences of lengths tending to infinity is vacuous. Corollary~\ref{cor:individualbaseupgrade} gives a universal implication under convergence of the base projections; it does not assert the existence of an individually base-equidistributed sequence at every metric satisfying its hypothesis.
+\end{remark}
+
+\begin{thebibliography}{99}
+
+\bibitem{AM}
+A. Abbondandolo and P. Majer, \emph{On the global stable manifold}, Studia Math. \textbf{177} (2006), no.~2, 113--131.
+\href{https://doi.org/10.4064/sm177-2-2}{doi:10.4064/sm177-2-2}.
+\href{https://arxiv.org/abs/math/0506292v2}{arXiv:math/0506292v2}.
+
+\bibitem{AH}
+F. Arana-Herrera, \emph{Effective mapping class group dynamics III: Counting filling closed curves on surfaces}, \href{https://arxiv.org/abs/2106.11386v1}{arXiv:2106.11386v1} (2021).
+
+\bibitem{BLP}
+J. Bohr, T. Lefeuvre, and G. P. Paternain, \emph{Invariant distributions and the transport twistor space of closed surfaces}, J. Lond. Math. Soc. (2) \textbf{109} (2024), no.~5, e12894.
+\href{https://doi.org/10.1112/jlms.12894}{doi:10.1112/jlms.12894}.
+\href{https://arxiv.org/abs/2301.07391v3}{arXiv:2301.07391v3}.
+
+\bibitem{Bonahon}
+F. Bonahon, \emph{The geometry of Teichm\"uller space via geodesic currents}, Invent. Math. \textbf{92} (1988), 139--162. \href{https://doi.org/10.1007/BF01393996}{doi:10.1007/BF01393996}.
+
+\bibitem{Constantine}
+D. Constantine, \emph{Marked length spectrum rigidity in nonpositive curvature with singularities}, Indiana Univ. Math. J. \textbf{67} (2018), no. 6, 2337--2361. \href{https://doi.org/10.1512/iumj.2018.67.7545}{doi:10.1512/iumj.2018.67.7545}. Internal locators refer to the \href{https://dconstantine.faculty.wesleyan.edu/files/2019/08/MLSnonpos.pdf}{author's manuscript}, dated 25 April 2017.
+
+\bibitem{Contreras}
+G. Contreras, \emph{Geodesic flows with positive topological entropy, twist maps and hyperbolicity}, Ann. of Math. (2) \textbf{172} (2010), no.~2, 761--808.
+\href{https://doi.org/10.4007/annals.2010.172.761}{doi:10.4007/annals.2010.172.761}.
+
+\bibitem{CKMS}
+G. Contreras, G. Knieper, M. Mazzucchelli, and B. H. Schulz, \emph{Surfaces of section for geodesic flows of closed surfaces}, Ergodic Theory Dynam. Systems \textbf{45} (2025), 1698--1733. \href{https://doi.org/10.1017/etds.2024.86}{doi:10.1017/etds.2024.86}.
+
+\bibitem{CO}
+G. Contreras and F. Oliveira, \emph{Birkhoff program for geodesic flows of surfaces and applications: homoclinics}, J. Dynam. Differential Equations \textbf{37} (2025), 2111--2155. \href{https://doi.org/10.1007/s10884-024-10349-8}{doi:10.1007/s10884-024-10349-8}. Preprint: \emph{Homoclinic orbits for geodesic flows of surfaces}, \href{https://arxiv.org/abs/2205.14848v2}{arXiv:2205.14848v2}.
+
+\bibitem{DH}
+A. De Rosa and A. Halavati, \emph{The anisotropic Weyl law and Grassmannian equidistribution}, \href{https://arxiv.org/abs/2610.18599v2}{arXiv:2610.18599v2} (2026).
+
+\bibitem{EGPS}
+V. Erlandsson, M. Gendulphe, I. Pasquinelli, and J. Souto, \emph{Mapping class group orbit closures for non-orientable surfaces}, Geom. Funct. Anal. \textbf{33} (2023), 637--693. \href{https://doi.org/10.1007/s00039-023-00638-7}{doi:10.1007/s00039-023-00638-7}.
+
+\bibitem{EPS}
+V. Erlandsson, H. Parlier, and J. Souto, \emph{Counting curves, and the stable length of currents}, J. Eur. Math. Soc. \textbf{22} (2020), 1675--1702. \href{https://doi.org/10.4171/JEMS/953}{doi:10.4171/JEMS/953}. Internal locators refer to \href{https://arxiv.org/abs/1612.05980v1}{arXiv:1612.05980v1}.
+
+\bibitem{ESphase}
+V. Erlandsson and J. Souto, \emph{Distribution in the unit tangent bundle of the geodesics of given type}, Ergodic Theory Dynam. Systems \textbf{43} (2023), 887--903. \href{https://doi.org/10.1017/etds.2021.166}{doi:10.1017/etds.2021.166}. \href{https://arxiv.org/abs/2105.01320v1}{arXiv:2105.01320v1}.
+
+\bibitem{EMM}
+A. Eskin, M. Mirzakhani, and A. Mohammadi, \emph{Effective counting of simple closed geodesics on hyperbolic surfaces}, J. Eur. Math. Soc. \textbf{24} (2022), 3059--3108. \href{https://doi.org/10.4171/JEMS/1144}{doi:10.4171/JEMS/1144}.
+
+\bibitem{GR}
+K. Gelfert and R. O. Ruggiero, \emph{Geodesic flows modelled by expansive flows}, Proc. Edinb. Math. Soc. (2) \textbf{62} (2019), no. 1, 61--95. \href{https://doi.org/10.1017/S0013091518000160}{doi:10.1017/S0013091518000160}. Internal locators refer to \href{https://arxiv.org/abs/1703.07455v2}{arXiv:1703.07455v2}.
+
+\bibitem{Gendulphe}
+M. Gendulphe, \emph{What's wrong with the growth of simple closed geodesics on nonorientable hyperbolic surfaces}, \href{https://arxiv.org/abs/1706.08798v1}{arXiv:1706.08798v1} (2017).
+
+\bibitem{Morse}
+S. Gou\"ezel and V. Shchur, \emph{A corrected quantitative version of the Morse lemma}, J. Funct. Anal. \textbf{277} (2019), 1258--1268.
+\href{https://doi.org/10.1016/j.jfa.2019.02.021}{doi:10.1016/j.jfa.2019.02.021}.
+\href{https://arxiv.org/abs/1810.04579}{arXiv:1810.04579}.
+
+\bibitem{Han}
+X. Han, \emph{Invariant measures with uniform projection on surfaces and billiards}, preprint, 13 November 2026.
+\href{https://arxiv.org/abs/2611.18817v1}{arXiv:2611.18817v1}.
+
+\bibitem{Hopf}
+E. Hopf, \emph{Closed surfaces without conjugate points}, Proc. Natl. Acad. Sci. USA \textbf{34} (1948), 47--51. \href{https://doi.org/10.1073/pnas.34.2.47}{doi:10.1073/pnas.34.2.47}.
+
+\bibitem{Hormander}
+L. H\"ormander, \emph{The Analysis of Linear Partial Differential Operators I. Distribution Theory and Fourier Analysis}, reprint of the second edition, Classics in Mathematics, Springer, Berlin, 2003.
+\href{https://doi.org/10.1007/978-3-642-61497-2}{doi:10.1007/978-3-642-61497-2}.
+
+\bibitem{Irie}
+K. Irie, \emph{Equidistributed periodic orbits of $C^\infty$-generic three-dimensional Reeb flows}, J. Symplectic Geom. \textbf{19} (2021), no. 3, 531--566. \href{https://doi.org/10.4310/JSG.2021.v19.n3.a2}{doi:10.4310/JSG.2021.v19.n3.a2}. \href{https://arxiv.org/abs/1812.01869v2}{arXiv:1812.01869v2}.
+
+\bibitem{IrieICM}
+K. Irie, \emph{Strong closing lemmas in Hamiltonian dynamics}, in \emph{Proceedings of the International Congress of Mathematicians 2026}, Vol.~4, 179--198, SIAM, 2026. \href{https://doi.org/10.1137/25M1805400}{doi:10.1137/25M1805400}.
+
+\bibitem{KKW}
+A. Katok, G. Knieper, and H. Weiss, \emph{Formulas for the derivative and critical points of topological entropy for Anosov and geodesic flows}, Comm. Math. Phys. \textbf{138} (1991), no.~1, 19--31.
+\href{https://doi.org/10.1007/BF02099667}{doi:10.1007/BF02099667}.
+
+\bibitem{KS}
+G. Knieper and B. H. Schulz, \emph{Geodesic Anosov flows, hyperbolic closed geodesics and stable ergodicity}, \href{https://arxiv.org/abs/2202.05084v1}{arXiv:2202.05084v1} (2022).
+
+\bibitem{LS}
+X. Li and B. Staffa, \emph{On the equidistribution of closed geodesics and geodesic nets}, Trans. Amer. Math. Soc. \textbf{376} (2023), 8825--8855. \href{https://arxiv.org/abs/2205.13694v3}{arXiv:2205.13694v3}.
+
+\bibitem{LL}
+H. Liu and L. Liu, \emph{Equidistributed closed geodesics on closed Finsler and Riemannian surfaces}, preprint, version 3 (2025). \href{https://arxiv.org/abs/2206.15152v3}{arXiv:2206.15152v3}.
+
+\bibitem{MR}
+E. Mamani and R. Ruggiero, \emph{Density of expansivity for geodesic flows of compact higher genus surfaces without conjugate points}, Bull. Braz. Math. Soc. (N.S.) \textbf{56} (2025), article 39. \href{https://doi.org/10.1007/s00574-025-00463-6}{doi:10.1007/s00574-025-00463-6}. \href{https://arxiv.org/abs/2409.15768}{arXiv:2409.15768}.
+
+\bibitem{MNS}
+F. C. Marques, A. Neves, and A. Song, \emph{Equidistribution of minimal hypersurfaces for generic metrics}, Invent. Math. \textbf{216} (2019), 421--443. \href{https://doi.org/10.1007/s00222-018-00850-5}{doi:10.1007/s00222-018-00850-5}. The Grassmannian question appears in the final paragraph of the Introduction to \href{https://arxiv.org/abs/1712.06238v2}{arXiv:1712.06238v2}.
+
+\bibitem{Mir08}
+M. Mirzakhani, \emph{Growth of the number of simple closed geodesics on hyperbolic surfaces}, Ann. of Math. (2) \textbf{168} (2008), 97--125. \href{https://doi.org/10.4007/annals.2008.168.97}{doi:10.4007/annals.2008.168.97}.
+
+\bibitem{Mir16}
+M. Mirzakhani, \emph{Counting mapping class group orbits on hyperbolic surfaces}, \href{https://arxiv.org/abs/1601.03342v1}{arXiv:1601.03342v1} (2016).
+
+\bibitem{Moser}
+J. Moser, \emph{On invariant curves of area-preserving mapping of an annulus}, Matematika \textbf{6} (1962), no. 5, 51--68 (Russian translation). \href{https://www.mathnet.ru/eng/mat236}{Original text and translation record}.
+
+\bibitem{RS}
+K. Rafi and J. Souto, \emph{Geodesic currents and counting problems}, Geom. Funct. Anal. \textbf{29} (2019), 871--889. \href{https://doi.org/10.1007/s00039-019-00502-7}{doi:10.1007/s00039-019-00502-7}.
+
+\bibitem{Rifford}
+L. Rifford, \emph{Closing geodesics in $C^1$ topology}, J. Differential Geom. \textbf{91} (2012), no.~3, 361--381. \href{https://doi.org/10.4310/jdg/1349292669}{doi:10.4310/jdg/1349292669}.
+
+\bibitem{RRW}
+F. Rodriguez Hertz, J. Rodriguez Hertz, and W. Wu, \emph{Ergodicity of the geodesic flow on nonpositively curved surfaces}, preprint, 24 November 2026.
+\href{https://arxiv.org/abs/2610.27697v2}{arXiv:2610.27697v2}.
+
+\bibitem{Smale}
+S. Smale, \emph{Differentiable dynamical systems}, Bull. Amer. Math. Soc. \textbf{73} (1967), 747--817. \href{https://people.ucsc.edu/~rmont/classes/chao/2013/Orig_Papers/Smale_Diff_dyn.pdf}{Original paper}.
+
+\bibitem{SmaleProblems}
+S. Smale, \emph{Mathematical problems for the next century}, Math. Intelligencer \textbf{20} (1998), no.~2, 7--15. \href{https://doi.org/10.1007/BF03025291}{doi:10.1007/BF03025291}.
+
+\bibitem{SW}
+A. Strohmaier and E. Witten, \emph{Analytic states in quantum field theory on curved spacetimes}, Ann. Henri Poincar\'e \textbf{25} (2024), 4543--4590. \href{https://doi.org/10.1007/s00023-024-01419-0}{doi:10.1007/s00023-024-01419-0}.
+\href{https://arxiv.org/abs/2302.02709v2}{arXiv:2302.02709v2}.
+
+\bibitem{Whitney}
+H. Whitney, \emph{Differentiable manifolds}, Ann. of Math. (2) \textbf{37} (1936), no. 3, 645--680. \href{https://doi.org/10.2307/1968482}{doi:10.2307/1968482}.
+
+\end{thebibliography}
+\end{document}
