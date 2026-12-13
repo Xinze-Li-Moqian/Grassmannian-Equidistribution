@@ -23,6 +23,8 @@ For every t with g_t∈O, every i and every nontrivial closed class c the deriva
 
 ## Conventions
 
+At each parameter t₀ continue c locally and parametrize γₜ on [0,1] with constant speed equal to its marked length.
+
 In the selection argument fix g∈O=int N and χ(M)<0. Write F_n(h)=w_nℓ_h(c_n) for weights w_n>0 and single classes independent of h. Use g_t=exp(2Σtᵢfᵢ)g with real smooth tests. The measure ν_γ is symmetrized time, η_γ its normalization.
 
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
@@ -31,7 +33,9 @@ See [GE-D5-class](GE-D5-class.md), [GE-D5-conformal](GE-D5-conformal.md), [GE-D4
 
 ## Proof
 
-Outline. Reference argument (paper/sections/05-selection.tex:97–116).
+Outline. Differentiate the length of this smooth family. With V=∂ᵢγ and U the unit tangent, the curve term is ∫₀¹⟨∇ᵤV,U⟩du where u is the loop parameter. Integration by parts gives zero since U is parallel and both fields match at the endpoints. The remaining term is ½∫(∂ᵢgₜ)(U,U)ds. Substitute 2fᵢgₜ. This calculation is local for each c, including powers.
+
+Reference argument (paper/sections/05-selection.tex:97–116).
 
 ~~~tex
 For a closed-curve current $c$ denote its geodesic representative at
@@ -66,6 +70,6 @@ Partial. The cited declarations cover ingredients only.
 
 ## Open issues
 
-- [doubt] The fixed-curve formula is insufficient on its own. No common continuation neighborhood over infinitely many classes is asserted.
+None at statement level. The proof obligations above remain.
 
 ## Review log

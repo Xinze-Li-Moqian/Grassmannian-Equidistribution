@@ -23,6 +23,8 @@ For each fixed nontrivial class and marked period the orbit and period depend co
 
 ## Conventions
 
+Work under the standing χ(M)<0 hypothesis. Fix one nontrivial class, h₀∈O and a marked representative of period T. Choose one direction and section locally. No assertion about a global phase is required.
+
 In the selection argument fix g∈O=int N and χ(M)<0. Write F_n(h)=w_nℓ_h(c_n) for weights w_n>0 and single classes independent of h. Use g_t=exp(2Σtᵢfᵢ)g with real smooth tests. The measure ν_γ is symmetrized time, η_γ its normalization.
 
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
@@ -31,7 +33,9 @@ See [GE-D5-class](GE-D5-class.md), [GE-D2-return](GE-D2-return.md), [GE-D1-regio
 
 ## Proof
 
-Outline. Reference argument (paper/sections/05-selection.tex:97–104).
+Outline. Radially identify bundles. Solve the section hit equation near T by transversality, then the fixed point equation on the section by GE-L5.2 applied to that iterate. The flow and its first spatial derivatives depend continuously on the metric on bounded times by the spray and variational equations. Thus the parameter-continuous implicit function theorem applies, and smooth finite-dimensional dependence follows by the smooth version. Rescale the period to [0,1]. Uniformly close loops are homotopic by short geodesic interpolation in a fixed auxiliary metric. Uniqueness identifies the branch.
+
+Reference argument (paper/sections/05-selection.tex:97–104).
 
 ~~~tex
 For a closed-curve current $c$ denote its geodesic representative at
@@ -55,6 +59,6 @@ Partial. The cited declarations cover ingredients only.
 
 ## Open issues
 
-- [doubt] Proposed for all surfaces using the library generalization of Lemma 5.2. The earlier one-parameter saddle work does not establish this full smooth marked-class assertion. Specialize to §5 without choosing a global phase.
+No extension beyond the §5 hypothesis is needed for selection.
 
 ## Review log
