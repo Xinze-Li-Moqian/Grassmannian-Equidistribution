@@ -31,7 +31,7 @@ See [GE-D2-mode](GE-D2-mode.md), [GE-D1-admissible](GE-D1-admissible.md).
 
 ## Proof
 
-Outline. Use F=1+2p with p the strict positive projection. On compact subintervals of J the kernel and its θ derivative converge uniformly off J. Equality as distributions gives equality almost everywhere for each representative. Fubini and angular continuity give both identities for all angles on one full-measure base set, by a countable exhaustion. Thus −V Im F=½∫csc²((θ−φ)/2)dμ_x(φ)≥½. Smoothness and full support of base area extend the bound to every point of the gap (paper/sections/03-conjugate-points.tex:22–59).
+Outline. Use F=1+2p with p the strict positive projection. On compact subintervals of J the kernel and its θ derivative converge uniformly off J. Equality as distributions gives equality almost everywhere for each representative. Fubini and angular continuity give both identities for all angles on one full-measure base set, by a countable exhaustion (paper/sections/03-conjugate-points.tex:22–48).
 
 Reference argument (paper/sections/03-conjugate-points.tex:22–48).
 

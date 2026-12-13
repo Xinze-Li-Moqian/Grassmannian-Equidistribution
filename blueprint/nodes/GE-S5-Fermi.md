@@ -9,7 +9,7 @@ proof_inputs: [GE-S5-self]
 owner: unassigned
 interface_version: 1
 difficulty: hard
-variant: source
+variant: project
 ml: []
 ---
 
@@ -19,7 +19,7 @@ ml: []
 
 On an isolated arc choose f=−r²χ(s)/2 near the trace, extended by cutoffs. The metric exp(2εf)g preserves speed and connection along the curve and increases curvature by εχ there.
 
-Here χ≥0 is smooth, nonzero and compactly supported inside the arc, Δ=div grad, and χ is zero on the rest of the trace. The formula holds for every sufficiently small ε>0.
+Here χ≥0 is smooth, nonzero and compactly supported inside the arc, Δ=div grad, and χ is zero on the rest of the trace. The formula holds for every real ε. More generally, for any finite collection of such bumps and real coefficients εⱼ, exp(2Σεⱼfⱼ)g has the same first jet as g on the trace and curvature K_g+Σεⱼχⱼ there.
 
 ## Conventions
 

@@ -23,9 +23,7 @@ For a loop c choose a lift c̃ and let c̃(1)=δc̃(0). Its unoriented free clas
 
 ## Conventions
 
-Use the same universal covering and deck action as in the current model. For a mark (z,T) take c(s)=πφ_{sT}(z) on [0,1]. Changing the initial lift by a replaces δ by aδa⁻¹. Reversing gives δ⁻¹. Hence for two representatives in the same unoriented class first reverse one if necessary and then translate its lift so both have the identical monodromy. Repeating n times gives δⁿ and multiplies the curve current and length by n (paper/sections/04-currents.tex:24–26,125–128 and paper/sections/05-selection.tex:9–26,97–104).
-
-Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
+Use a fixed universal covering and its deck action. For a mark (z,T) take c(s)=πφ_{sT}(z) on [0,1]. Changing the initial lift by a replaces δ by aδa⁻¹. Reversing gives δ⁻¹. Hence for two representatives in the same unoriented class first reverse one if necessary and then translate its lift so both have the identical monodromy. Repeating n times gives δⁿ and multiplies length by n (paper/sections/05-selection.tex:9–26,97–104).
 
 Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 

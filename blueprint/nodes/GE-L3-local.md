@@ -36,7 +36,7 @@ See [GE-D2-jet](GE-D2-jet.md), [GE-D2-return](GE-D2-return.md).
 
 ## Proof
 
-Outline. Shrink the area chart about zero so the map is defined there and takes values in the coordinate patch. Evaluating Φ* (dx∧dy)=dx∧dy on the coordinate basis gives det DΦ=1 throughout this disk. For the metric jet in turns a+β|z|² the planar phase is α+(b/2)|z|² with α=2πa and b=4πβ. Subtract the smooth exponential model and apply Taylor bounds on a smaller closed disk to the remainder and its first derivative. Require Φʲ(w) inside the disk for 0≤j<q and test DΦᑫ at the given q even for repeated cycles (paper/sections/02-preliminaries.tex:173–197 and Contreras (3)–(4), p. 768).
+Outline. Shrink the area chart about zero so the map is defined there and takes values in the coordinate patch. Evaluating Φ* (dx∧dy)=dx∧dy on the coordinate basis gives det DΦ=1 throughout this disk. For Contreras’s cubic normal form in turns a+β|z|² (via GE-D2-jet) the planar phase is α+(b/2)|z|² with α=2πa and b=4πβ. Subtract the smooth exponential model and apply Taylor bounds on a smaller closed disk to the remainder and its first derivative. Require Φʲ(w) inside the disk for 0≤j<q and test DΦᑫ at the given q even for repeated cycles (paper/sections/02-preliminaries.tex:173–197 and Contreras (3)–(4), p. 768).
 
 The chart and remainder are supplied by that clause. For each large q choose p as in the source. The mean-zero identity ∫₀²π δ(θ)dθ=0 from GE-S3-action, used through GE-S3-trace, makes A(θ)=∫₀^θ δ(t)dt periodic. Minimize sgn(b)A on the circle. At the minimum δ=0 and sgn(b)δ′≥0. Nondegeneracy makes the inequality strict by the determinant identity, so Θₛδ′>0. The cycle shrinks by GE-S3-trace.
 

@@ -23,7 +23,7 @@ Thus α is a positive Γ-invariant Radon measure on E, tested against every ψ�
 
 ## Conventions
 
-Parameterize the definition by one auxiliary model, supplied separately by GE-S4-hyp. Fix the universal covering, deck group Γ and boundary circle B once for the whole metric family. Use E=((B×B)∖Δ)/(swap) with the quotient topology and diagonal Γ-action. The swap acts freely here. This locally compact second-countable space carries positive Borel Radon measures finite on compact sets, with no total mass bound. Use vague convergence on E, without quotienting E by Γ. Pass to ordered linked pairs modulo Γ only for intersection (paper/sections/04-currents.tex:9–22,31–43).
+Parameterize the definition by any auxiliary hyperbolic model (existence in GE-S4-hyp). Fix the universal covering, deck group Γ and boundary circle B once for the whole metric family. Use E=((B×B)∖Δ)/(swap) with the quotient topology and diagonal Γ-action. The swap acts freely here. This locally compact second-countable space carries positive Borel Radon measures finite on compact sets, with no total mass bound. Use vague convergence on E, without quotienting E by Γ. Pass to ordered linked pairs modulo Γ only for intersection (paper/sections/04-currents.tex:9–22,31–43).
 
 Let Γ be the deck group and E=((∂∞M̃)² ∖ diagonal)/swap for the fixed auxiliary hyperbolic metric. Current convergence is vague on E. In the endpoint construction the metric belongs to N, the locus without conjugate points.
 

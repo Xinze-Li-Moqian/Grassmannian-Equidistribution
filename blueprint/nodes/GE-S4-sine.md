@@ -23,7 +23,7 @@ The series converges absolutely and uniformly on ℝ.
 
 ## Conventions
 
-For the normalized angular Haar measure the coefficients at ±2n, n≥1, are each −2/(π(4n²−1)). Pair them by absolute convergence to obtain the cosine coefficient −4/(π(4n²−1)). For the same fibre the two conditional factors give |ν̂_x(2n)|². A change of orthonormal frame introduces a phase and possibly conjugation, preserving this square. Take a common full-area set for the countably many modes in finitely many charts (paper/sections/04-currents.tex:332–370).
+For the normalized angular Haar measure the coefficients at ±2n, n≥1, are each −2/(π(4n²−1)). Pair them by absolute convergence to obtain the cosine coefficient −4/(π(4n²−1)) (paper/sections/04-currents.tex:342–346).
 
 For the crossing estimates let g∈N with χ(M)<0, ν finite, flow and reversal invariant with π∗ν=dA_g, and ν_x its conditional probabilities. Put J=∫_M∬|sin(θ−φ)|dν_x(θ)dν_x(φ)dA_g(x). Use 0<s<inj_g(M)/3 and K_ε=1_{d(x,y)<ε}/(πε²).
 

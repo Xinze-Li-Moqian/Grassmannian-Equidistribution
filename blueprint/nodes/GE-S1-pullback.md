@@ -5,7 +5,7 @@ status: statement-specified
 source: "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · audit/CLOSING_LEMMA.md:77-86"
 package: closing
 statement_inputs: [GE-D1-flow, GE-D1-sphere]
-proof_inputs: [GE-S1-jet]
+proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: standard
@@ -31,11 +31,11 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D1-sphere](GE-D1-sphere.md).
 
 ## Proof
 
-Outline. Discard the finite initial segment excluded by the jet construction and reindex all three sequences together. Here DΦ_j is the total tangent map, so equality to z_j includes the base point. First use pullback to obtain unit length at z. Then apply the exact isometry identity at each individual T_j and cancel the injective tangent map. There is no limit passage in the flow time (audit/CLOSING_LEMMA.md:56–86).
+Outline. Here DΦ_j is the total tangent map, so equality to z_j includes the base point. First use pullback to obtain unit length at z. Then apply the exact isometry identity at each individual T_j and cancel the injective tangent map. There is no limit passage in the flow time (audit/CLOSING_LEMMA.md:77–86).
 
 The pullback uses at most k+1 derivatives of Φ_j for each order k. The isometry carries the marked velocity exactly to z_j and intertwines the flows for all times.
 
-Use [GE-S1-jet](GE-S1-jet.md) for this implication. The detailed argument is located at audit/CLOSING_LEMMA.md:77-86.
+The detailed argument is located at audit/CLOSING_LEMMA.md:77-86.
 
 ## Lean correspondence
 

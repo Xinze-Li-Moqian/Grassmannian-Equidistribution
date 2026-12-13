@@ -23,6 +23,8 @@ For a class represented by δ=δ₀ᵐ with primitive δ₀ and m≥1, put mass 
 
 ## Conventions
 
+Repeating a traversal n times multiplies the curve current by n (paper/sections/04-currents.tex:24–26,125–128).
+
 Let Γ be the deck group and E=((∂∞M̃)² ∖ diagonal)/swap for the fixed auxiliary hyperbolic metric. Current convergence is vague on E. In the endpoint construction the metric belongs to N, the locus without conjugate points.
 
 For surface statements take M closed, connected and smooth of real dimension two. Assume χ(M)<0. Use one boundary circle, unordered endpoint pairs and ordered pairs of lines. L_g has mass A_g.

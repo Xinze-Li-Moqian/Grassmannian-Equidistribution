@@ -2,7 +2,7 @@
 id: GE-S3-hit
 kind: step
 status: statement-specified
-source: "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · paper/sections/03-conjugate-points.tex:74-81"
+source: "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · paper/sections/03-conjugate-points.tex:74-80"
 package: support
 statement_inputs: [GE-D1-orbit, GE-D2-index, GE-D1-sym, GE-D1-jacobi]
 proof_inputs: [GE-L2.3]
@@ -31,11 +31,9 @@ See [GE-D1-orbit](GE-D1-orbit.md), [GE-D2-index](GE-D2-index.md).
 
 ## Proof
 
-Outline. An open set meeting the limiting support has positive limiting mass, hence positive mass for some finite average by the open-set inequality. Positive periods give a contributing summand. Reversal stability brings a hit on the reverse traversal to the original orbit, and invariance brings it to the mark (paper/sections/03-conjugate-points.tex:74–80,217–227).
+Outline. An open set meeting the limiting support has positive limiting mass, hence positive mass for some finite average by the open-set inequality. Positive periods give a contributing summand. Reversal stability brings a hit on the reverse traversal to the original orbit, and invariance brings it to the mark (paper/sections/03-conjugate-points.tex:74–80).
 
-An open set meeting the limit support has positive limit mass. Portmanteau gives positive mass along the subsequence eventually. Some time integral in a finite sum is positive, and reversal preserves the conjugate locus.
-
-Reference argument (paper/sections/03-conjugate-points.tex:74–81).
+Reference argument (paper/sections/03-conjugate-points.tex:74–80).
 
 ~~~tex
 Otherwise the length-weighted averages of the probabilities
@@ -46,7 +44,7 @@ and projects to normalized area, contradicting Lemma~\ref{lem:support}
 since $g\in\mathcal C$.
 ~~~
 
-Use [GE-L2.3](GE-L2.3.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:74-81.
+Use [GE-L2.3](GE-L2.3.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:74-80.
 
 ## Lean correspondence
 
