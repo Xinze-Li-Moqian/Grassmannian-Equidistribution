@@ -1,6 +1,6 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-13T22:37:08+00:00",
+ "updated": "2026-12-13T22:37:50+00:00",
  "claims": [
   {
    "node": "GE-D2-cover",
@@ -58,6 +58,39 @@
    "note": "Batch-2 statements (GE-S2-sheet, GE-L2.2), GE-D2-cover layer/acceptance, GE-L2.1 expansion/sketch, and GE-S2-disint/GE-S2-generator proofs"
   },
   {
+   "node": "GE-L2.2",
+   "claimant": "measures-statement-v1-batch2",
+   "role": "reviewer",
+   "package": "measures",
+   "dispatch": "ctx_91f5356f21ee",
+   "session": "",
+   "since": "2026-12-13T22:37:32+00:00",
+   "by": "structworker_572a258a-0c04-41a9-92e1-64a8d07256e0",
+   "note": "claimed at launch"
+  },
+  {
+   "node": "GE-L2.3",
+   "claimant": "Jacobi lead",
+   "role": "lead",
+   "package": "jacobi",
+   "dispatch": "ctx_ecf3b2e00f26",
+   "session": "orca_session_id:60993c55-af5c-4b3d-b258-9c3bb44b95cb",
+   "since": "2026-12-13T22:37:50+00:00",
+   "by": "structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e",
+   "note": "Expand and assemble the two now-frozen Section 2 index lemmas from their proved children."
+  },
+  {
+   "node": "GE-L2.4",
+   "claimant": "Jacobi lead",
+   "role": "lead",
+   "package": "jacobi",
+   "dispatch": "ctx_ecf3b2e00f26",
+   "session": "orca_session_id:60993c55-af5c-4b3d-b258-9c3bb44b95cb",
+   "since": "2026-12-13T22:37:50+00:00",
+   "by": "structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e",
+   "note": "Expand and assemble the two now-frozen Section 2 index lemmas from their proved children."
+  },
+  {
    "node": "GE-S2-disint",
    "claimant": "lead-measures",
    "role": "lead",
@@ -78,6 +111,17 @@
    "since": "2026-12-13T22:32:40+00:00",
    "by": "structworker_572a258a-0c04-41a9-92e1-64a8d07256e0",
    "note": "Batch-2 statements (GE-S2-sheet, GE-L2.2), GE-D2-cover layer/acceptance, GE-L2.1 expansion/sketch, and GE-S2-disint/GE-S2-generator proofs"
+  },
+  {
+   "node": "GE-S2-sheet",
+   "claimant": "measures-statement-v1-batch2",
+   "role": "reviewer",
+   "package": "measures",
+   "dispatch": "ctx_91f5356f21ee",
+   "session": "",
+   "since": "2026-12-13T22:37:32+00:00",
+   "by": "structworker_572a258a-0c04-41a9-92e1-64a8d07256e0",
+   "note": "claimed at launch"
   },
   {
    "node": "GE-S5-prime",
