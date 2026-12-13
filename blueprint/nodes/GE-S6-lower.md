@@ -1,7 +1,7 @@
 ---
 id: GE-S6-lower
 kind: step
-status: formalized
+status: accepted
 source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:27-29"
 package: conclusion
 statement_inputs: [GE-D1-flow, GE-D1-orbit, GE-D1-metric, GE-D1-sphere]
