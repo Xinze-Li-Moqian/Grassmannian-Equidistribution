@@ -1,7 +1,7 @@
 ---
 id: GE-L2.3
 kind: lemma
-status: scaffold
+status: statement-specified
 source: "§2 lem:index-criterion (overleaf/sections/02-preliminaries.tex:90) · overleaf/sections/02-preliminaries.tex:90-97 · paper/sections/02-preliminaries.tex:40-60"
 package: jacobi
 statement_inputs: [GE-D2-index, GE-D1-jacobi, GE-D1-region, GE-D2-radial]
@@ -26,13 +26,17 @@ form an open invariant set, and $\mathcal C$ is open.
 
 ## Conventions
 
+Here γ_z(t)=π(φ_t^g z), g is smooth and K=K_g ∘ γ. Tests are real and the normal need not descend to the closed orbit.
+
 For surface statements take M closed, connected and smooth of real dimension two. Use the full parameter line, a parallel normal and Gaussian curvature equal to half scalar curvature.
 
 See [GE-D2-index](GE-D2-index.md), [GE-D1-jacobi](GE-D1-jacobi.md), [GE-D1-region](GE-D1-region.md), [GE-D2-radial](GE-D2-radial.md).
 
 ## Proof
 
-Outline. Use [GE-S2-segment](GE-S2-segment.md), [GE-S2-persist](GE-S2-persist.md), [GE-S2-closed](GE-S2-closed.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:40-60.
+Outline. Apply the segment equivalence and fixed-test persistence at each witnessing direction. Take the union of these open sets, invariant by translation of tests. A single witness persists along radial identification for all nearby metrics, giving openness of the complement of N.
+
+Use [GE-S2-segment](GE-S2-segment.md), [GE-S2-persist](GE-S2-persist.md), [GE-S2-closed](GE-S2-closed.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:40-60.
 
 ## Lean correspondence
 

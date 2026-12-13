@@ -1,7 +1,7 @@
 ---
 id: GE-S2-frame
 kind: step
-status: scaffold
+status: statement-specified
 source: "§2 lem:jacobi-transport (overleaf/sections/02-preliminaries.tex:120) · overleaf/sections/02-preliminaries.tex:112-118 · paper/sections/02-preliminaries.tex:74-77"
 package: jacobi
 statement_inputs: [GE-D1-flow, GE-D1-angle]
@@ -17,9 +17,11 @@ ml: []
 
 ## Statement
 
-In an oriented angular chart X,H=[V,X],V form a frame with [X,H]=KV and [H,V]=X.
+On the oriented unit tangent bundle, X,H,V form a global frame, H=[V,X], [X,H]=(K_g ∘ π)V and [H,V]=X.
 
 ## Conventions
+
+Assume M oriented. On S_gM write X for the geodesic generator, V=∂θ for positive rotation in an oriented orthonormal frame, H=[V,X] and [A,B]f=A(Bf)−B(Af). Time ranges over ℝ.
 
 For surface statements take M closed, connected and smooth of real dimension two. Use the full parameter line, a parallel normal and Gaussian curvature equal to half scalar curvature.
 
@@ -27,7 +29,9 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D1-angle](GE-D1-angle.md).
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/02-preliminaries.tex:74-77. Expansion is pending.
+Outline. In a positive orthonormal frame write X as the horizontal lift of (cos θ,sin θ). Differentiating vertically gives the perpendicular horizontal lift H, then −X. The horizontal part of [X,H] vanishes by zero torsion and its vertical coefficient is the curvature by the connection structure equation (BLP §2.1).
+
+The source argument is located at paper/sections/02-preliminaries.tex:74-77. Expansion is pending.
 
 ## Lean correspondence
 

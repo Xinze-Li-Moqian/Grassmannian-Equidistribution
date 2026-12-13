@@ -1,7 +1,7 @@
 ---
 id: GE-L2.4
 kind: lemma
-status: scaffold
+status: statement-specified
 source: "§2 lem:positive-jacobi (overleaf/sections/02-preliminaries.tex:100) · overleaf/sections/02-preliminaries.tex:100-109 · paper/sections/02-preliminaries.tex:62-71"
 package: jacobi
 statement_inputs: [GE-D2-index, GE-D1-jacobi]
@@ -28,13 +28,17 @@ In particular, a geodesic with conjugate points admits no such solution.
 
 ## Conventions
 
+Here γ_z(t)=π(φ_t^g z), g is smooth and K=K_g ∘ γ. Tests are real and the normal need not descend to the closed orbit.
+
 For surface statements take M closed, connected and smooth of real dimension two. Use the full parameter line, a parallel normal and Gaussian curvature equal to half scalar curvature.
 
 See [GE-D2-index](GE-D2-index.md), [GE-D1-jacobi](GE-D1-jacobi.md).
 
 ## Proof
 
-Outline. Use [GE-S2-square](GE-S2-square.md), [GE-S2-segment](GE-S2-segment.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:62-71.
+Outline. Apply the square identity to every compact test. Its right side is nonnegative, contradicting the negative test supplied by the segment criterion if conjugate points occur.
+
+Use [GE-S2-square](GE-S2-square.md), [GE-S2-segment](GE-S2-segment.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:62-71.
 
 ## Lean correspondence
 

@@ -1,7 +1,7 @@
 ---
 id: GE-D2-index
 kind: definition
-status: scaffold
+status: statement-specified
 source: "§2 eq:index (overleaf/sections/02-preliminaries.tex:82) · overleaf/sections/02-preliminaries.tex:70-88 · paper/sections/02-preliminaries.tex:40-55"
 package: jacobi
 statement_inputs: [GE-D1-flow, GE-D1-base, GE-D1-jacobi]
@@ -17,9 +17,11 @@ ml: []
 
 ## Statement
 
-Use Gaussian curvature equal to half scalar curvature and integrate the difference of squared derivative and curvature times squared function over ℝ. Negative means strictly negative on some smooth compactly supported real b. The normal is parallel over the parameter line.
+For every complete unit geodesic γ and real b ∈ C_c^∞(ℝ), define Iγ(b,b) = ∫ℝ ((b′(t))² − K_g(γ(t))b(t)²) dt. A negative variation means ∃ b in this space with Iγ(b,b) < 0.
 
 ## Conventions
+
+Here γ_z(t)=π(φ_t^g z), g is smooth and K=K_g ∘ γ. Tests are real and the normal need not descend to the closed orbit.
 
 For surface statements take M closed, connected and smooth of real dimension two. Use the full parameter line, a parallel normal and Gaussian curvature equal to half scalar curvature.
 
