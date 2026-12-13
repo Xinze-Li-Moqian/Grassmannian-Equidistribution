@@ -1,7 +1,7 @@
 ---
 id: GE-S2-closed
 kind: step
-status: formalized
+status: accepted
 source: "§2 lem:index-criterion (overleaf/sections/02-preliminaries.tex:90) · overleaf/sections/02-preliminaries.tex:90-97 · paper/sections/01-introduction.tex:138-140 · paper/sections/02-preliminaries.tex:56-60"
 package: jacobi
 statement_inputs: [GE-D1-region, GE-D1-metric]
