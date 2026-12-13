@@ -97,3 +97,20 @@ GE-S5-Fermi uses the signed finite control statement in ee31678 and needs statem
 | GE-S3-hit | `hit` | [Support.lean](Support.lean) |
 | GE-S3-regular | `regular` | [Support.lean](Support.lean) |
 | GE-S3-sign | `derivativeSign` | [Support.lean](Support.lean) |
+
+## Angular
+
+| Node | Declaration | File |
+| --- | --- | --- |
+| GE-P4.3 | `rigidity` | [Angular.lean](Angular.lean) |
+| GE-S4-bigon | `uniqueCrossing` | [Angular.lean](Angular.lean) |
+| GE-S4-diff | `differentiation` | [Angular.lean](Angular.lean) |
+| GE-S4-fatou | `fatou` | [Angular.lean](Angular.lean) |
+| GE-S4-first | `lowerBound` | [Angular.lean](Angular.lean) |
+| GE-S4-frame | `frameError` | [Angular.lean](Angular.lean) |
+| GE-S4-jac | `jacobian` | [Angular.lean](Angular.lean) |
+| GE-S4-max | `maximum` | [Angular.lean](Angular.lean) |
+| GE-S4-short | `shortIdentity` | [Angular.lean](Angular.lean) |
+| GE-S4-sine | `sineSeries` | [Angular.lean](Angular.lean) |
+
+GE-S4-frame gives the uniform integrated comparison for any measurable replacement with a uniform O(distance) error. Deriving that estimate in each smooth frame is still needed (paper/sections/04-currents.tex:332–340). Parallel transport on short surface geodesics is encoded by a continuous unit field with constant longitudinal component. GE-S4-bigon records uniqueness of the time pair. The common-deck lift identification in the proof is separate.
