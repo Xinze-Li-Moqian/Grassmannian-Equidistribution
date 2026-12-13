@@ -1,7 +1,7 @@
 ---
 id: GE-D1-metric
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§1 sec:intro (overleaf/sections/01-introduction.tex:1) · overleaf/sections/01-introduction.tex:3-7 · paper/sections/01-introduction.tex:12-15"
 package: geometry
 statement_inputs: []
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.SmoothMetric
 lean_module: GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+lean_fingerprint: n1:000000001000e036:00000000174edb8f
 ---
 
 # GE-D1-metric: Smooth metrics and smooth topology

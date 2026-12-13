@@ -1,7 +1,7 @@
 ---
 id: GE-T1.4
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "§1 thm:individual (overleaf/sections/01-introduction.tex:113) · overleaf/sections/01-introduction.tex:113-120 · paper/sections/01-introduction.tex:163-170 · paper/sections/05-selection.tex:205-225 · paper/sections/06-conclusion.tex:3-16"
 package: main
 statement_inputs: [GE-D1-region, GE-D1-flow, GE-D1-base, GE-D1-orbit, GE-D1-reverse, GE-D1-sym, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.theorem14
 lean_module: GrassmannianYangyang.Frozen.Paper.Theorem14
+lean_fingerprint: n1:0000000035db2f95
 ---
 
 # GE-T1.4: Theorem 1.4 · Individual orbits on O

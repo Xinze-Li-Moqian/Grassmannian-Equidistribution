@@ -1,7 +1,7 @@
 ---
 id: GE-S2-closed
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:index-criterion (overleaf/sections/02-preliminaries.tex:90) · overleaf/sections/02-preliminaries.tex:90-97 · paper/sections/01-introduction.tex:138-140 · paper/sections/02-preliminaries.tex:56-60"
 package: jacobi
 statement_inputs: [GE-D1-region, GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.closedNoConjugate
 lean_module: GrassmannianYangyang.Frozen.Paper.ClosedNoConjugate
+lean_fingerprint: n1:00000000d16fca03
 ---
 
 # GE-S2-closed: Closedness of N

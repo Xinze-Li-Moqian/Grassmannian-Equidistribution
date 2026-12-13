@@ -1,7 +1,7 @@
 ---
 id: GE-S6-empty
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · overleaf/sections/06-conclusion.tex:3-3 · paper/sections/06-conclusion.tex:3-16"
 package: conclusion
 statement_inputs: [GE-D4-chi, GE-D1-region, GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.emptyInteriorOfNonnegativeEuler
 lean_module: GrassmannianYangyang.Frozen.Paper.EmptyInteriorOfNonnegativeEuler
+lean_fingerprint: n1:00000000cbb814b0
 ---
 
 # GE-S6-empty: No interior in nonnegative Euler characteristic

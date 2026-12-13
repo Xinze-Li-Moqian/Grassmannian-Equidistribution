@@ -1,7 +1,7 @@
 ---
 id: GE-P5.3
 kind: proposition
-status: statement-specified
+status: statement-frozen
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · overleaf/sections/05-selection.tex:21-28 · paper/sections/05-selection.tex:3-7 · paper/sections/05-selection.tex:118-203"
 package: selection
 statement_inputs: [GE-D4-chi, GE-D1-region, GE-D1-metric, GE-D1-orbit, GE-D2-ref, GE-D2-radial, GE-D1-liouville, GE-D1-flow, GE-D1-sphere]
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.proposition53
 lean_module: GrassmannianYangyang.Frozen.Paper.Proposition53
+lean_fingerprint: n1:00000000fa227152
 ---
 
 # GE-P5.3: Proposition 5.3 · Nearby metric selection

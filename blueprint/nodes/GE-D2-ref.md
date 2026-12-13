@@ -1,7 +1,7 @@
 ---
 id: GE-D2-ref
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§2 sec:measures (overleaf/sections/02-preliminaries.tex:3) · overleaf/sections/02-preliminaries.tex:18-21 · overleaf/sections/05-selection.tex:21-28 · paper/sections/05-selection.tex:118-125"
 package: geometry
 statement_inputs: [GE-D2-radial, GE-D1-sym, GE-D1-orbit, GE-D1-metric, GE-D1-sphere]
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.referenceOrbit
 lean_module: GrassmannianYangyang.Frozen.Geometry.ReferenceOrbit
+lean_fingerprint: n1:00000000b35a782d:0000000051cf00fd
 ---
 
 # GE-D2-ref: Orbital law on a fixed unit bundle

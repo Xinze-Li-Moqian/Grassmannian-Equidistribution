@@ -1,7 +1,7 @@
 ---
 id: GE-D4-chi
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:3-4 · overleaf/sections/05-selection.tex:3-4 · paper/sections/06-conclusion.tex:3-15 · paper/sections/04-currents.tex:3-7"
 package: geometry
 statement_inputs: []
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.surfaceEuler
 lean_module: GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
+lean_fingerprint: n1:00000000a918a342:00000000d6143a5d
 ---
 
 # GE-D4-chi: Euler characteristic of the surface

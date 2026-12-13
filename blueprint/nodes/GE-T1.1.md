@@ -1,7 +1,7 @@
 ---
 id: GE-T1.1
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:28-43 · paper/sections/01-introduction.tex:30-45 · paper/sections/06-conclusion.tex:18-46"
 package: main
 statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-line, GE-D1-law, GE-D1-lines, GE-D1-liouville, GE-D1-sphere]
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.theorem11
 lean_module: GrassmannianYangyang.Frozen.Paper.Theorem11
+lean_fingerprint: n1:000000003c2782d0
 ---
 
 # GE-T1.1: Theorem 1.1 · Grassmannian equidistribution

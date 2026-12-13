@@ -1,7 +1,7 @@
 ---
 id: GE-S5-move
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · overleaf/sections/05-selection.tex:31 · paper/sections/05-selection.tex:97-104 · paper/sections/05-selection.tex:211-214"
 package: selection
 statement_inputs: [GE-D2-ref, GE-D1-orbit, GE-D1-region, GE-D1-metric, GE-D1-flow, GE-D1-sphere]
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.orbitPersistence
 lean_module: GrassmannianYangyang.Frozen.Paper.OrbitPersistence
+lean_fingerprint: n1:000000007575dedd
 ---
 
 # GE-S5-move: Persistence in weak orbital neighborhoods

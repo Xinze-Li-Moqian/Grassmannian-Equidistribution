@@ -1,7 +1,7 @@
 ---
 id: GE-D1-line
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:12-15 · paper/sections/01-introduction.tex:17-20"
 package: geometry
 statement_inputs: [GE-D1-sphere, GE-D1-lines, GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.lineProjection
 lean_module: GrassmannianYangyang.Frozen.Geometry.LineProjection
+lean_fingerprint: n1:00000000df14b13c:000000009d693721
 ---
 
 # GE-D1-line: Tangent-line map

@@ -1,7 +1,7 @@
 ---
 id: GE-D1-sphere
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§1 sec:intro (overleaf/sections/01-introduction.tex:1) · overleaf/sections/01-introduction.tex:9-12 · paper/sections/01-introduction.tex:15-18"
 package: geometry
 statement_inputs: [GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.UnitSphere
 lean_module: GrassmannianYangyang.Frozen.Geometry.UnitSphere
+lean_fingerprint: n1:0000000014f60fca:00000000b0c6afd2
 ---
 
 # GE-D1-sphere: Unit tangent bundle

@@ -1,7 +1,7 @@
 ---
 id: GE-C1.2
 kind: corollary
-status: statement-specified
+status: statement-frozen
 source: "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · overleaf/sections/01-introduction.tex:48-58 · audit/CLOSING_LEMMA.md:39-87"
 package: closing
 statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-sphere]
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.corollary12
 lean_module: GrassmannianYangyang.Frozen.Paper.Corollary12
+lean_fingerprint: n1:00000000495c6e5f
 ---
 
 # GE-C1.2: Corollary 1.2 · Smooth closing at the exact vector

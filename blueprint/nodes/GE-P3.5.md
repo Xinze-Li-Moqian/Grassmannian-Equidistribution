@@ -1,7 +1,7 @@
 ---
 id: GE-P3.5
 kind: proposition
-status: statement-specified
+status: statement-frozen
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · overleaf/sections/03-conjugate-points.tex:112-115 · paper/sections/03-conjugate-points.tex:203-206 · paper/sections/03-conjugate-points.tex:208-329"
 package: density
 statement_inputs: [GE-D1-region, GE-D1-admissible, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.proposition35
 lean_module: GrassmannianYangyang.Frozen.Paper.Proposition35
+lean_fingerprint: n1:00000000be9e3482
 ---
 
 # GE-P3.5: Proposition 3.5 · Density of rigidity

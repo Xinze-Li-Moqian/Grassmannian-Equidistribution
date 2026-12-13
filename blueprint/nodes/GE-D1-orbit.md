@@ -1,7 +1,7 @@
 ---
 id: GE-D1-orbit
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:25-43 · overleaf/sections/02-preliminaries.tex:64-69 · paper/sections/01-introduction.tex:47-49"
 package: geometry
 statement_inputs: [GE-D1-flow, GE-D1-metric, GE-D1-sphere]
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.MarkedOrbit
 lean_module: GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
+lean_fingerprint: n1:00000000e12297ac:000000008f2acb68
 ---
 
 # GE-D1-orbit: Marked periodic trajectory

@@ -92,3 +92,84 @@
 {"at": "2026-12-13T21:03:20+00:00", "kind": "final_result", "summary": "Constitutional statement review B (v2): PASS 27/27 constitutional nodes (report sha256 9ec04934694e4c4801e4a1985df53ae4b3a6a06b0ec50cd129e4d827567d01c6)", "package": "main", "session": "structworker_d9e7aebe-3810-48dc-b561-2c18dae23730", "dispatch": "ctx_9b788ceac6d7", "evidence": "campaign/reviews/constitutional-statement-B.md"}
 {"at": "2026-12-13T21:11:50+00:00", "kind": "final_result", "summary": "Constitutional statement review A (v2): all 27 constitutional nodes PASS at HEAD 68e8e0521d2f; report sha256 ae828d99cdf6a239f121a070e66ffe509e9501a4f87cd026cd7590d2c77e0a88", "role": "reviewer", "package": "main", "session": "structworker_33827b6b-76ee-421b-a9ee-41068570d72c", "task": "task_df5c75d96186", "dispatch": "ctx_848429e196ad", "evidence": "campaign/reviews/constitutional-statement-A.md"}
 {"at": "2026-12-13T21:13:22+00:00", "kind": "final_result", "summary": "Constitutional statement review B (v2): PASS 27/27 constitutional nodes (OK check-names 50/50, report sha256 066e5032b5e864e5bc58c024245bb1be61a9f7a533f7e3ee927d8a4099309656)", "package": "main", "session": "structworker_d9e7aebe-3810-48dc-b561-2c18dae23730", "dispatch": "ctx_9b788ceac6d7", "evidence": "campaign/reviews/constitutional-statement-B.md"}
+{"at": "2026-12-13T21:14:23+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 18.8, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:14:30+00:00", "kind": "status", "summary": "GE-D1-metric: statement-specified -> statement-frozen", "node": "GE-D1-metric", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:14:30+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 7.1, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:14:40+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 9.7, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:14:47+00:00", "kind": "status", "summary": "GE-D1-lines: statement-specified -> statement-frozen", "node": "GE-D1-lines", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:14:47+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 7.3, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:14:58+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 10.0, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:15:05+00:00", "kind": "status", "summary": "GE-D1-normal: statement-specified -> statement-frozen", "node": "GE-D1-normal", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:15:05+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 7.1, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:15:15+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 9.8, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:15:22+00:00", "kind": "status", "summary": "GE-D1-sphere: statement-specified -> statement-frozen", "node": "GE-D1-sphere", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:15:22+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 7.1, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:15:32+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 9.9, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:15:39+00:00", "kind": "status", "summary": "GE-D1-base: statement-specified -> statement-frozen", "node": "GE-D1-base", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:15:39+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 6.6, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:15:49+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 9.9, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:15:55+00:00", "kind": "status", "summary": "GE-D1-flow: statement-specified -> statement-frozen", "node": "GE-D1-flow", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:15:55+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 6.4, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:16:05+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 10.2, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:16:12+00:00", "kind": "status", "summary": "GE-D1-line: statement-specified -> statement-frozen", "node": "GE-D1-line", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:16:12+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 6.5, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:16:23+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 10.6, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:16:29+00:00", "kind": "status", "summary": "GE-D1-liouville: statement-specified -> statement-frozen", "node": "GE-D1-liouville", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:16:29+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 6.4, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:16:39+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 10.2, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:16:46+00:00", "kind": "status", "summary": "GE-D1-law: statement-specified -> statement-frozen", "node": "GE-D1-law", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:16:46+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 6.5, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:16:56+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 10.0, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:17:03+00:00", "kind": "status", "summary": "GE-D1-orbit: statement-specified -> statement-frozen", "node": "GE-D1-orbit", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:17:03+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 6.6, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:17:13+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 10.5, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:17:20+00:00", "kind": "status", "summary": "GE-D1-projected: statement-specified -> statement-frozen", "node": "GE-D1-projected", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:17:20+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 6.6, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:17:31+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 10.8, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:17:38+00:00", "kind": "status", "summary": "GE-D1-region: statement-specified -> statement-frozen", "node": "GE-D1-region", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:17:38+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 7.1, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:17:48+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 9.9, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:17:55+00:00", "kind": "status", "summary": "GE-D1-reverse: statement-specified -> statement-frozen", "node": "GE-D1-reverse", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:17:55+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 6.4, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:18:06+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 10.6, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:18:13+00:00", "kind": "status", "summary": "GE-D1-admissible: statement-specified -> statement-frozen", "node": "GE-D1-admissible", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:18:13+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 7.3, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:18:23+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 9.9, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:18:29+00:00", "kind": "status", "summary": "GE-D1-sym: statement-specified -> statement-frozen", "node": "GE-D1-sym", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:18:30+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 6.4, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:18:40+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 10.0, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:18:47+00:00", "kind": "status", "summary": "GE-D2-radial: statement-specified -> statement-frozen", "node": "GE-D2-radial", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:18:47+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 7.0, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:18:57+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 10.2, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:19:04+00:00", "kind": "status", "summary": "GE-D2-ref: statement-specified -> statement-frozen", "node": "GE-D2-ref", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:19:04+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 7.1, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:19:18+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 13.6, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:19:26+00:00", "kind": "status", "summary": "GE-D4-chi: statement-specified -> statement-frozen", "node": "GE-D4-chi", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:19:26+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 8.1, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:19:35+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 8.4, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:19:43+00:00", "kind": "status", "summary": "GE-P5.3: statement-specified -> statement-frozen", "node": "GE-P5.3", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:19:43+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 8.4, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:19:50+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 6.7, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:19:57+00:00", "kind": "status", "summary": "GE-S2-closed: statement-specified -> statement-frozen", "node": "GE-S2-closed", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:19:57+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 6.6, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:20:04+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 6.9, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:20:11+00:00", "kind": "status", "summary": "GE-P3.5: statement-specified -> statement-frozen", "node": "GE-P3.5", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:20:11+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 6.8, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:20:21+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 9.9, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:20:29+00:00", "kind": "status", "summary": "GE-S6-empty: statement-specified -> statement-frozen", "node": "GE-S6-empty", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:20:29+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 8.2, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:20:36+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 6.6, "commit": "cb92b1094401", "warnings": 1}
+{"at": "2026-12-13T21:20:42+00:00", "kind": "status", "summary": "GE-S5-move: statement-specified -> statement-frozen", "node": "GE-S5-move", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:20:42+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 6.5, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:20:49+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 7.1, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:20:57+00:00", "kind": "status", "summary": "GE-T1.3: statement-specified -> statement-frozen", "node": "GE-T1.3", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:20:57+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 7.3, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:21:03+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 6.5, "commit": "cb92b1094401", "warnings": 1}
+{"at": "2026-12-13T21:21:10+00:00", "kind": "status", "summary": "GE-T1.4: statement-specified -> statement-frozen", "node": "GE-T1.4", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:21:10+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 6.6, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:21:17+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 6.6, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:21:24+00:00", "kind": "status", "summary": "GE-T1.1: statement-specified -> statement-frozen", "node": "GE-T1.1", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:21:24+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 7.3, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:21:31+00:00", "kind": "check", "summary": "record-lean: ok", "mode": "record-lean", "seconds": 7.0, "commit": "cb92b1094401"}
+{"at": "2026-12-13T21:21:38+00:00", "kind": "status", "summary": "GE-C1.2: statement-specified -> statement-frozen", "node": "GE-C1.2", "branch": "formalize-thm11", "from": "statement-specified", "to": "statement-frozen"}
+{"at": "2026-12-13T21:21:38+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 6.5, "commit": "cb92b1094401"}

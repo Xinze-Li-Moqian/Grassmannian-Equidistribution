@@ -1,7 +1,7 @@
 ---
 id: GE-D1-region
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§1 eq:regions (overleaf/sections/01-introduction.tex:67) · overleaf/sections/01-introduction.tex:66-73 · overleaf/sections/02-preliminaries.tex:64-73 · paper/sections/01-introduction.tex:131-140"
 package: geometry
 statement_inputs: [GE-D1-flow, GE-D1-base, GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.NoConjugatePoints
 lean_module: GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
+lean_fingerprint: n1:0000000046e56692:000000008132fef0
 ---
 
 # GE-D1-region: No conjugate points and metric regions

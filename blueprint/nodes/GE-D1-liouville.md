@@ -1,7 +1,7 @@
 ---
 id: GE-D1-liouville
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:9-23 · paper/sections/01-introduction.tex:15-28"
 package: geometry
 statement_inputs: [GE-D1-normal, GE-D1-sphere, GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.liouville
 lean_module: GrassmannianYangyang.Frozen.Geometry.Liouville
+lean_fingerprint: n1:0000000013f36306:0000000002d0df2a
 ---
 
 # GE-D1-liouville: Liouville probability

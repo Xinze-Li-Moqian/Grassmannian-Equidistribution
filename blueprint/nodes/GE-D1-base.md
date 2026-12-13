@@ -1,7 +1,7 @@
 ---
 id: GE-D1-base
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§1 sec:intro (overleaf/sections/01-introduction.tex:1) · overleaf/sections/01-introduction.tex:75-76 · paper/sections/01-introduction.tex:139-140"
 package: geometry
 statement_inputs: [GE-D1-sphere, GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.baseProjection
 lean_module: GrassmannianYangyang.Frozen.Geometry.BaseProjection
+lean_fingerprint: n1:00000000a7ca59f0:00000000b8bca3b8
 ---
 
 # GE-D1-base: Footpoint projection
