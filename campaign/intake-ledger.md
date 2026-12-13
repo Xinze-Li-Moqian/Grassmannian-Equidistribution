@@ -148,6 +148,11 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_6cd05671c68e`, `msg_112473ee74d3`, `msg_cf4b7bdfc916`, `msg_465cbe8f7a2a`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): accepted all 6 `measures` limit nodes, accepted `GE-S2-sheet`, `GE-L2.2`, `GE-S2-liouville` (`f4e40b11f`), accepted `GE-D2-index`, `GE-L2.3`, `GE-L2.4` (`f4e40b11f`, report `2cb6f92a3`), and promoted `GE-S6-Hopf` to `sketched`. Removed 4 completed rows from queue (4 open items remain).
 - **2026-12-13 `msg_d8897756d8b3`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): published `GE-S6-hopfIndex` expansion review (`statement-frozen`, proof worker unblocked). Removed `msg_0ff48a4ccaa1 / msg_45b4de02ca45` from queue (3 open items remain).
 - **2026-12-13 `msg_d5fb123d3b47`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Closing Lean drafts` (`452863c69` covers 4 closing nodes, compiled with `lake env lean`, no gaps). Logged for digest.
+- **2026-12-13 `msg_2d6224730220`** — From reviewer `ctx_1da7bf969964` (`structworker_21e9e77c-4b9e-4102-9861-cd4a56aff0f2`, `codex / gpt-6.3-astra / medium`), Subject: `GE-X-symplecticReturn statement FAIL`.
+  - **Content:** Statement FAIL at `32e81f654d67587057ae6c2b4d608e6544d2ab6c` (`campaign/reviews/dynamics-symplectic-return-statement-v1.md`, sha256 `db9e6c59ec6d64171d08c23c038d6405803c9f9f99dbaf4aaf17b300420f5656`): external predicate supplies regular flow box and ambient extension reserved for project work.
+  - **Checks:** `check-receipt`: `3 hash claims, 0 mismatches, 0 unchecked`; `git show 32e81f65...` sha256 verified.
+  - **Action:** Sent FAIL to `dynamics` lead and coordinator (`run:run_cef001381d97`) (no reply to reviewer; not queued for freeze).
+- **2026-12-13 `msg_f991a0c3e7d4`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Quotient statement clarification` (`a6f3ef0aa` follow-up to `ee31678`; `GE-S6-quotient` needs review against GR pp. 19–20). Logged for digest.
 
 ## Pending / Open Issues
-(None yet.)
+- `GE-X-symplecticReturn` statement FAIL (`msg_2d6224730220`, `campaign/reviews/dynamics-symplectic-return-statement-v1.md`): awaiting `dynamics` lead remediation and re-review.
