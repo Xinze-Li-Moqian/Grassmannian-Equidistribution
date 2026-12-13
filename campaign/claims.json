@@ -1,0 +1,281 @@
+{
+ "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
+ "updated": "2026-12-13T22:20:23+00:00",
+ "claims": [
+  {
+   "node": "GE-D2-cover",
+   "claimant": "measures-statement-v1-batch1 (review)",
+   "role": "reviewer",
+   "package": "measures",
+   "dispatch": "ctx_96513bc5d4e0",
+   "session": "",
+   "since": "2026-12-13T22:13:40+00:00",
+   "by": "orca_session_id:3af1d6d0-eec2-4a7e-9364-0dde4ed05a9d",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-D2-mode",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "main",
+   "dispatch": "ctx_b536b02f1f08",
+   "session": "",
+   "since": "2026-12-13T22:20:23+00:00",
+   "by": "orca_session_id:780e853f-3455-4584-9749-1917388ad04a",
+   "note": "cross-package interface drafts from the readiness packets (coordinator assignment)"
+  },
+  {
+   "node": "GE-D2-return",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "main",
+   "dispatch": "ctx_b536b02f1f08",
+   "session": "",
+   "since": "2026-12-13T22:20:23+00:00",
+   "by": "orca_session_id:780e853f-3455-4584-9749-1917388ad04a",
+   "note": "cross-package interface drafts from the readiness packets (coordinator assignment)"
+  },
+  {
+   "node": "GE-D2-wave",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "main",
+   "dispatch": "ctx_b536b02f1f08",
+   "session": "",
+   "since": "2026-12-13T22:20:23+00:00",
+   "by": "orca_session_id:780e853f-3455-4584-9749-1917388ad04a",
+   "note": "cross-package interface drafts from the readiness packets (coordinator assignment)"
+  },
+  {
+   "node": "GE-L2.1",
+   "claimant": "measures-statement-v1-batch1 (review)",
+   "role": "reviewer",
+   "package": "measures",
+   "dispatch": "ctx_96513bc5d4e0",
+   "session": "",
+   "since": "2026-12-13T22:13:40+00:00",
+   "by": "orca_session_id:3af1d6d0-eec2-4a7e-9364-0dde4ed05a9d",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-L2.3",
+   "claimant": "jacobi-remaining-theorem-statements",
+   "role": "reviewer",
+   "package": "jacobi",
+   "dispatch": "ctx_8de5ed8c76db",
+   "session": "",
+   "since": "2026-12-13T22:12:17+00:00",
+   "by": "structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-L2.4",
+   "claimant": "jacobi-remaining-theorem-statements",
+   "role": "reviewer",
+   "package": "jacobi",
+   "dispatch": "ctx_8de5ed8c76db",
+   "session": "",
+   "since": "2026-12-13T22:12:17+00:00",
+   "by": "structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-L2.5",
+   "claimant": "jacobi-remaining-theorem-statements",
+   "role": "reviewer",
+   "package": "jacobi",
+   "dispatch": "ctx_8de5ed8c76db",
+   "session": "",
+   "since": "2026-12-13T22:12:17+00:00",
+   "by": "structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S2-cont",
+   "claimant": "measures-statement-v1-batch1 (review)",
+   "role": "reviewer",
+   "package": "measures",
+   "dispatch": "ctx_96513bc5d4e0",
+   "session": "",
+   "since": "2026-12-13T22:13:40+00:00",
+   "by": "orca_session_id:3af1d6d0-eec2-4a7e-9364-0dde4ed05a9d",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S2-covector",
+   "claimant": "jacobi-remaining-theorem-statements",
+   "role": "reviewer",
+   "package": "jacobi",
+   "dispatch": "ctx_8de5ed8c76db",
+   "session": "",
+   "since": "2026-12-13T22:12:17+00:00",
+   "by": "structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S2-disint",
+   "claimant": "measures-statement-v1-batch1 (review)",
+   "role": "reviewer",
+   "package": "measures",
+   "dispatch": "ctx_96513bc5d4e0",
+   "session": "",
+   "since": "2026-12-13T22:13:40+00:00",
+   "by": "orca_session_id:3af1d6d0-eec2-4a7e-9364-0dde4ed05a9d",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S2-generator",
+   "claimant": "measures-statement-v1-batch1 (review)",
+   "role": "reviewer",
+   "package": "measures",
+   "dispatch": "ctx_96513bc5d4e0",
+   "session": "",
+   "since": "2026-12-13T22:13:40+00:00",
+   "by": "orca_session_id:3af1d6d0-eec2-4a7e-9364-0dde4ed05a9d",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S2-graph",
+   "claimant": "measures-statement-v1-batch1 (review)",
+   "role": "reviewer",
+   "package": "measures",
+   "dispatch": "ctx_96513bc5d4e0",
+   "session": "",
+   "since": "2026-12-13T22:13:40+00:00",
+   "by": "orca_session_id:3af1d6d0-eec2-4a7e-9364-0dde4ed05a9d",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S2-liouville",
+   "claimant": "measures-statement-v1-batch1 (review)",
+   "role": "reviewer",
+   "package": "measures",
+   "dispatch": "ctx_96513bc5d4e0",
+   "session": "",
+   "since": "2026-12-13T22:13:40+00:00",
+   "by": "orca_session_id:3af1d6d0-eec2-4a7e-9364-0dde4ed05a9d",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S2-weak",
+   "claimant": "measures-statement-v1-batch1 (review)",
+   "role": "reviewer",
+   "package": "measures",
+   "dispatch": "ctx_96513bc5d4e0",
+   "session": "",
+   "since": "2026-12-13T22:13:40+00:00",
+   "by": "orca_session_id:3af1d6d0-eec2-4a7e-9364-0dde4ed05a9d",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S5-prime",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "main",
+   "dispatch": "ctx_b536b02f1f08",
+   "session": "",
+   "since": "2026-12-13T22:20:23+00:00",
+   "by": "orca_session_id:780e853f-3455-4584-9749-1917388ad04a",
+   "note": "cross-package interface drafts from the readiness packets (coordinator assignment)"
+  },
+  {
+   "node": "GE-S6-C",
+   "claimant": "Conclusion Statement Review",
+   "role": "reviewer",
+   "package": "conclusion",
+   "dispatch": "ctx_602d5f6d18ac",
+   "session": "",
+   "since": "2026-12-13T22:15:01+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S6-GB",
+   "claimant": "Conclusion Gauss-Bonnet Literature Review",
+   "role": "reviewer",
+   "package": "conclusion",
+   "dispatch": "ctx_e3df3afe28c6",
+   "session": "",
+   "since": "2026-12-13T22:19:06+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "claimed at launch"
+  },
+  {
+   "node": "GE-S6-Hopf",
+   "claimant": "Conclusion Statement Review",
+   "role": "reviewer",
+   "package": "conclusion",
+   "dispatch": "ctx_602d5f6d18ac",
+   "session": "",
+   "since": "2026-12-13T22:15:01+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S6-O",
+   "claimant": "Conclusion Statement Review",
+   "role": "reviewer",
+   "package": "conclusion",
+   "dispatch": "ctx_602d5f6d18ac",
+   "session": "",
+   "since": "2026-12-13T22:15:01+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S6-dense",
+   "claimant": "Conclusion Statement Review",
+   "role": "reviewer",
+   "package": "conclusion",
+   "dispatch": "ctx_602d5f6d18ac",
+   "session": "",
+   "since": "2026-12-13T22:15:01+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S6-flat",
+   "claimant": "Conclusion Statement Review",
+   "role": "reviewer",
+   "package": "conclusion",
+   "dispatch": "ctx_602d5f6d18ac",
+   "session": "",
+   "since": "2026-12-13T22:15:01+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S6-glue",
+   "claimant": "Conclusion Statement Review",
+   "role": "reviewer",
+   "package": "conclusion",
+   "dispatch": "ctx_602d5f6d18ac",
+   "session": "",
+   "since": "2026-12-13T22:15:01+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S6-lower",
+   "claimant": "Conclusion Statement Review",
+   "role": "reviewer",
+   "package": "conclusion",
+   "dispatch": "ctx_602d5f6d18ac",
+   "session": "",
+   "since": "2026-12-13T22:15:01+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "migrated from the first ledger"
+  },
+  {
+   "node": "GE-S6-sum",
+   "claimant": "Conclusion Statement Review",
+   "role": "reviewer",
+   "package": "conclusion",
+   "dispatch": "ctx_602d5f6d18ac",
+   "session": "",
+   "since": "2026-12-13T22:15:01+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "migrated from the first ledger"
+  }
+ ]
+}
