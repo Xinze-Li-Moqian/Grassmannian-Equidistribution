@@ -62,15 +62,17 @@ pathspec. `record` refuses a coordinator decision whose summary mentions "owner"
 | Role | Dispatch (latest) | Own Run | State |
 | --- | --- | --- | --- |
 | Lead jacobi (codex sol high) | ctx_ecf3b2e00f26 | run_ddd112c20fc9 | 5 accepted (frame, square, persist; segment, closed cond. GE-X-morseIndex); GE-L2.3, GE-L2.4 formalized cond.; GE-D2-index formalized; GE-L2.5 sketched; covector proof worker ctx_2bbd1a3d160b; index acceptance review running (config-pins disposition recorded 8d08f5d3a). |
-| Lead measures (agy neon high) | ctx_842d321192f9 | run_31f10e353a83 | GE-D2-cover accepted; other 9 formalized (GE-S2-liouville, GE-L2.1 cond. GE-X-liouville); integration + batched Codex acceptance review next. |
+| Lead currents (codex sol high, keep-open) | ctx_ba9c3ab674ba | own Run (to create) | launched c1fc842b3 in the freed measures slot (q1213-183840); starts from Drafts/Currents.lean. Measures lead released, all 10 accepted (GE-S2-liouville, GE-L2.1 cond. GE-X-liouville). |
 | Lead conclusion (codex sol high) | ctx_58bf1285d338 | run_e20c634ce13c | glue, lower, sum, dense formalized (linked 805499a47); O, empty sketched; Hopf frozen with passed expansion; new child GE-S6-hopfIndex (statement-specified, 1603fbd08) needs Lean decl + Antigravity statement review; integration rerun after f50407512. |
 | Lead dynamics (agy neon high, NO keep-open) | ctx_dad8d2deef0d | run_8534826cb7b3 | launched 088f0e53e; GE-D2-return released to it (064fb594e); ten statement edge sets done (18ac385fe); prepares GE-X-symplecticReturn / GE-X-contrerasOliveira stubs for coordinator freeze on Codex PASS. |
 | Intake (agy hydrogen medium) | ctx_6b3063b291d6 | - | standing; idle-escalations are expected. |
+| Coordinator assistant (freeze candidates, codex astra medium, keep-open) | ctx_8faa6c2760cb | - | owner msg_61ffe3d4a39d: builds freeze candidates from Drafts for lead-less packages (not currents); selection batch f826ce280 under review ctx_53f28653138d (neon); max two review batches at once; I freeze on PASS. |
 | Coordinator review assistant (codex astra medium) | ctx_638567d05962 | - | standing; packets a1a88d117 (jacobi five) and 47d82e37b (measures batch 2). |
 | math_orchestrator (codex astra medium) | ctx_ff696098b8fe (follow-up of ctx_b536b02f1f08) | - | Lean statement drafts, fourier first. Still holds GE-D2-mode, GE-D2-wave, GE-S5-prime claims from the 021e731b6..4d9d084b7 revisions. |
 Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9d9, ctx_7ba8cbfaea66 (coordinator assistant).
 
 ## Pending
+0. Since the last rewrite: jacobi index and transport, measures (all 10), conclusion four, GE-S2-covector/L2.5 accepted or formalized; GE-S2-period formalized; GE-D2-return, GE-D2-KS, GE-S6-hopfIndex frozen; GE-S6-Hopf sketched; GE-X-symplecticReturn FAIL -> Option B (split flow box); GE-D2-jet FAIL (with dynamics lead). Orchestrator revisions all decided (fixes landed ee31678f8).
 1. Orchestrator revisions 086c18e61..4d9d084b7 (12 commits, 29 nodes): read-only subagent checks running; decide, append to
    campaign/reviews/orchestrator-drafts-adoption.md (021e731b6 already adopted), release GE-D2-mode/wave and GE-S5-prime claims.
 2. Acceptance reports as they arrive: jacobi index (GE-D2-index, GE-L2.3, GE-L2.4), measures (9 nodes), conclusion (four).
