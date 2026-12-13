@@ -91,3 +91,4 @@ topology, which applies `continuous_normalIndex_C2`. Step 3 uses
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_757a333626db | scope: statement | verdict: pass | campaign/reviews/jacobi-index-children-statements.md
+- 2026-12-13 | reviewer: ctx_92122155f376 | scope: acceptance | verdict: pass | campaign/reviews/jacobi-five-proofs-acceptance.md

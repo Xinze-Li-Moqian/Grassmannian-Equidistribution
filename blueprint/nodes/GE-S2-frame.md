@@ -113,3 +113,4 @@ Strict library implementation for the indicated claim or its stated specializati
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_d29a13c8a1ef | scope: statement | verdict: pass | campaign/reviews/GE-S2-frame-statement.md
+- 2026-12-13 | reviewer: ctx_92122155f376 | scope: acceptance | verdict: pass | campaign/reviews/jacobi-five-proofs-acceptance.md
