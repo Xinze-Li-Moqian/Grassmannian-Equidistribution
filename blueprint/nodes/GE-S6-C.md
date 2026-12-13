@@ -34,17 +34,15 @@ See [GE-D1-region](GE-D1-region.md), [GE-D1-projected](GE-D1-projected.md), [GE-
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:19–23).
+Outline. On the complement of the no-conjugate-points locus, intersect the restrictions of the base-equidistribution and rigidity events. Use the witness supplied by the base event, as in paper/sections/06-conclusion.tex:19–23.
 
-~~~tex
-On $\mathcal C$, intersect the residual set of
-Theorem~\ref{thm:rigidity} with the residual set of Li and Staffa
-\cite[Theorem~1.1]{LiStaffa}. For every metric in the intersection
-the resulting base-equidistributed sequence satisfies
-\eqref{eq:grassmannian}.
-~~~
+### Step 1: Base equidistribution holds residually on the complement
 
-Use [GE-T1.3](GE-T1.3.md), [GE-S1-generic](GE-S1-generic.md), [GE-S2-closed](GE-S2-closed.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:19-23.
+Justification: Set $\mathcal N=\{g:\operatorname{NoConjugatePoints}(g)\}$ and $\mathcal C=\mathcal N^\complement$ in the all-orders smooth metric topology. By [GE-S2-closed](GE-S2-closed.md), $\mathcal N$ is closed, so $\mathcal C$ is open. The inclusion of the subtype $\mathcal C$ into the metric space is continuous and open. Pulling back an ambient residual event along this inclusion gives a residual event in the subtype. Apply this to [GE-S1-generic](GE-S1-generic.md), whose ambient residual event says that there is a single marked sequence equidistributed under base projection to normalized metric area on $M$.
+
+### Step 2: The same marked sequence has the cumulative line limit
+
+Justification: Intersect the residual event of Step 1 with the relative residual event of [GE-T1.3](GE-T1.3.md) on the very same subtype $\mathcal C$. For a metric in the intersection, take its sequence of marked positive periods from Step 1 and apply the universal implication in GE-T1.3. It gives cumulative projected equidistribution for the tangent-line projection, with target the pushforward of Liouville probability. The witnesses and marked periods remain fixed while the test ranges over all continuous real functions on the line bundle. The empty complement is covered by the same residual-filter argument.
 
 ## Lean correspondence
 

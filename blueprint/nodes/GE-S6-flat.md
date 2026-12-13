@@ -34,24 +34,19 @@ See [GE-D5-conformal](GE-D5-conformal.md), [GE-D1-metric](GE-D1-metric.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:4–15).
+Outline. Choose a smooth nonconstant scalar test on a closed connected surface with a flat metric and apply the conformal curvature formula along its ray. This follows paper/sections/06-conclusion.tex:8–13.
 
-~~~tex
-Hopf's theorem \cite[p.~47]{Hopf} states that a closed surface
-without conjugate points has nonpositive total curvature, with
-equality only if its Gaussian curvature vanishes identically.
-The nonorientable case also follows on the orientation cover.
-By Gauss--Bonnet, $\mathcal N$ is empty if $\chi(M)>0$ and consists
-of the flat metrics if $\chi(M)=0$. Flat metrics have empty smooth
-interior. Indeed, for a smooth nonconstant $f$ and flat $g$, the
-curvature of $e^{2\varepsilon f}g$ is
-$-\varepsilon e^{-2\varepsilon f}\Delta_g f$, which is nonzero
-somewhere for every $\varepsilon\ne0$. Thus $\mathcal O$ is empty
-if $\chi(M)\ge0$. Section~\ref{sec:selection} proves the theorem in
-all remaining cases.
-~~~
+### Step 1: Some smooth test has nonzero Laplacian somewhere
 
-The source argument is located at paper/sections/06-conclusion.tex:8-13.
+Justification: A chart of a nonempty real two-dimensional manifold has at least two points since its image is open in the two-dimensional model. Choose distinct points and use smooth separation of their closed singleton sets to obtain a real smooth $f$ with values zero and one there. On the fixed compact connected manifold without boundary, a smooth function whose Laplace–Beltrami operator vanishes everywhere is constant. Apply this to the fixed metric $g$ with the divergence-of-gradient Laplacian. Since $f$ is nonconstant, choose $x$ with $\Delta_g f(x)\ne0$.
+
+### Step 2: Every nonzero small conformal parameter gives a nonflat metric
+
+Justification: Apply [GE-D5-conformal](GE-D5-conformal.md) to the single test $f$, with length exponent $t f$ and metric exponent $2t f$. The resulting metric is $g_t=e^{2tf}g$. In real dimension two its Gaussian curvature is $e^{-2tf}(K_g-\Delta_g(tf))$ for the stated Laplacian convention. Since $g$ is flat and $\Delta_g(tf)=t\Delta_g f$, at the point $x$ of Step 1 the curvature equals $-te^{-2tf(x)}\Delta_g f(x)$. All factors are nonzero for $t\ne0$.
+
+### Step 3: An arbitrary smooth neighborhood contains such a parameter value
+
+Justification: The conformal ray is continuous in the all-orders metric topology and takes value $g$ at $t=0$. Thus the preimage of any neighborhood of $g$ is a neighborhood of $0$ in $\mathbb R$ and contains a nonzero parameter. Use the corresponding $g_t$ from Step 2. It is in the given neighborhood and has nonzero scalar curvature divided by two at $x$.
 
 ## Lean correspondence
 
