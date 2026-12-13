@@ -72,3 +72,13 @@ to be created with geodesics; then replace GE-S5-prime's edge). GE-T2.11 marks t
 GE-X-blpSzego keeps all-mode smoothness and moves the low-mode regularity out of the stub. GE-X-symplecticReturn keeps
 only the cited linear statement; nonlinear preservation is project application. GE-S6-GB is orientation-free with the
 Burrin Def. 11/14 and Thm 6 vs Thm 7 evidence and K_g = scalarCurvature/2.
+
+# Fourth batch 021e731b6..4d9d084b7 (2026-12-13, successor coordinator, in progress)
+
+## 021e731b6 adopted (GE-D2-return, GE-D2-KS, GE-D2-jet)
+Read in full by the coordinator. GE-D2-return: the marked return germ (P,τ) on a regular transverse disk, multipliers as
+eigenvalues of the complexified DP(0), and the nondegenerate / hyperbolic / elliptic / irrational-elliptic clauses match
+overleaf/sections/02-preliminaries.tex:299-305; the iterate convention matches 338-345 (lifts with Φ or Φ²). GE-D2-KS:
+the set-approach convention for Wˢ/Wᵘ and Γ=Δ in transversality match 307-316. GE-D2-jet: the Contreras p. 768 turn
+normalisation (α=2πa, b=4πβ) is not checked against the PDF; it stays for the statement review. The orchestrator's claim
+on GE-D2-return is released for the dynamics lead. The remaining revisions of this range are not yet reviewed.

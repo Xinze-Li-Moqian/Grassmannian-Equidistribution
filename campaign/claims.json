@@ -1,42 +1,9 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-13T23:08:51+00:00",
+ "updated": "2026-12-13T23:11:19+00:00",
  "claims": [
   {
-   "node": "GE-D2-KS",
-   "claimant": "dynamics-return-ks-jet-prepare",
-   "role": "worker_hard",
-   "package": "dynamics",
-   "dispatch": "ctx_e3b7872dbbc4",
-   "session": "",
-   "since": "2026-12-13T23:04:19+00:00",
-   "by": "structworker_eea04b1e-25d3-4343-8090-bfdd26ae3ea9",
-   "note": "claimed at launch"
-  },
-  {
-   "node": "GE-D2-jet",
-   "claimant": "dynamics-return-ks-jet-prepare",
-   "role": "worker_hard",
-   "package": "dynamics",
-   "dispatch": "ctx_e3b7872dbbc4",
-   "session": "",
-   "since": "2026-12-13T23:04:19+00:00",
-   "by": "structworker_eea04b1e-25d3-4343-8090-bfdd26ae3ea9",
-   "note": "claimed at launch"
-  },
-  {
    "node": "GE-D2-mode",
-   "claimant": "math_orchestrator",
-   "role": "math_orchestrator",
-   "package": "main",
-   "dispatch": "ctx_b536b02f1f08",
-   "session": "",
-   "since": "2026-12-13T22:20:23+00:00",
-   "by": "orca_session_id:780e853f-3455-4584-9749-1917388ad04a",
-   "note": "cross-package interface drafts from the readiness packets (coordinator assignment)"
-  },
-  {
-   "node": "GE-D2-return",
    "claimant": "math_orchestrator",
    "role": "math_orchestrator",
    "package": "main",
@@ -58,17 +25,6 @@
    "note": "cross-package interface drafts from the readiness packets (coordinator assignment)"
   },
   {
-   "node": "GE-L2.12",
-   "claimant": "dynamics-return-ks-jet-prepare",
-   "role": "worker_hard",
-   "package": "dynamics",
-   "dispatch": "ctx_e3b7872dbbc4",
-   "session": "",
-   "since": "2026-12-13T23:04:19+00:00",
-   "by": "structworker_eea04b1e-25d3-4343-8090-bfdd26ae3ea9",
-   "note": "claimed at launch"
-  },
-  {
    "node": "GE-L2.5",
    "claimant": "Jacobi lead",
    "role": "lead",
@@ -78,6 +34,105 @@
    "since": "2026-12-13T22:42:29+00:00",
    "by": "structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e",
    "note": "Expand the smooth cotangent transport and signed first-integral arguments for the frozen transport statements."
+  },
+  {
+   "node": "GE-L2.6",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "fourier",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:09:09+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-L2.7",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "fourier",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:09:09+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-L2.9",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "fourier",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:09:09+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S2-Fourier",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "fourier",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:09:09+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S2-Szego",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "fourier",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:09:09+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S2-WF-X",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "fourier",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:09:09+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S2-WF-local",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "fourier",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:09:09+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S2-WF-map",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "fourier",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:09:09+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S2-abel",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "fourier",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:09:09+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
   },
   {
    "node": "GE-S2-covector",
@@ -91,6 +146,28 @@
    "note": "claimed at launch"
   },
   {
+   "node": "GE-S2-gap",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "fourier",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:09:09+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S2-low",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "fourier",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:09:09+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
    "node": "GE-S2-period",
    "claimant": "Lead dynamics",
    "role": "lead",
@@ -100,17 +177,6 @@
    "since": "2026-12-13T23:07:01+00:00",
    "by": "structworker_eea04b1e-25d3-4343-8090-bfdd26ae3ea9",
    "note": "Prepare frozen statement candidate for GE-S2-period"
-  },
-  {
-   "node": "GE-S2-spectrum",
-   "claimant": "dynamics-return-ks-jet-prepare",
-   "role": "worker_hard",
-   "package": "dynamics",
-   "dispatch": "ctx_e3b7872dbbc4",
-   "session": "",
-   "since": "2026-12-13T23:04:19+00:00",
-   "by": "structworker_eea04b1e-25d3-4343-8090-bfdd26ae3ea9",
-   "note": "claimed at launch"
   },
   {
    "node": "GE-S5-prime",
