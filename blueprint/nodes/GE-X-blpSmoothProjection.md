@@ -22,11 +22,11 @@ external: true
 
 > “More precisely, any $u\in C^\infty(SM)$ can be expanded as: $u=\sum_{k\in\mathbb Z}u_k$ with $u_k\in C^\infty(M,\Omega_k)$, $\Omega_k(x):=\ker(V-ik)|_{C^\infty(S_xM)}$.”
 
-Let (M,g) be a smooth closed oriented Riemannian surface, SM its unit tangent bundle, V the positive rotation generator and Ωₖ(x)=ker(V−ik) on smooth complex functions on SₓM (BLP pp. 7–8). Identify sections with their fibre evaluations on SM. For every u∈C∞(SM;ℂ), u=∑_{k∈ℤ}uₖ with uₖ∈C∞(M,Ωₖ). This is the orthogonal decomposition for the Liouville L² product. For every integer k the orthogonal projection is πₖ*πₖ₍₋₎, where the first map denotes section evaluation and the second its adjoint.
+Let (M,g) be a smooth closed oriented Riemannian surface, SM its unit tangent bundle, V the positive rotation generator and Ωₖ(x)=ker(V−ik) on smooth complex functions on SₓM (BLP pp. 7–8). Identify sections with their fibre evaluations on SM. For every u∈C∞(SM;ℂ), u=∑_{k∈ℤ}uₖ with uₖ∈C∞(M,Ωₖ). This is the orthogonal decomposition for the Liouville L² product. For every integer k the orthogonal projection onto degree $k$ is $\pi_k^*\circ\pi_{k*}$, where $\pi_k^*$ denotes section evaluation and $\pi_{k*}$ its adjoint.
 
 ## Conventions
 
-Here the source writes the composite as πₖ^*πₖ*. On a fibre the degree k summand transforms by exp(ikθ) under rotation by θ. Use the normalized angular integral dθ/(2π) for orthogonal projection.
+On a fibre the degree k summand transforms by exp(ikθ) under rotation by θ. Use the normalized angular integral dθ/(2π) for orthogonal projection.
 
 **Project application outside the stub.** Identify uₖ(z) with the integral of u(Rθz)exp(−ikθ) over normalized angle by orthogonality. If convergence in the full smooth test topology is required, bound differentiated tails by repeated integration by parts in the rotation parameter on compact charts.
 
