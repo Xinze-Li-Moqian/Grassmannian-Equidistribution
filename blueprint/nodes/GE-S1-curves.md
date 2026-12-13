@@ -1,7 +1,7 @@
 ---
 id: GE-S1-curves
 kind: step
-status: scaffold
+status: statement-specified
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:25-43 · overleaf/sections/02-preliminaries.tex:64-69 · paper/sections/01-introduction.tex:47-49"
 package: main
 statement_inputs: [GE-D1-curve, GE-D1-orbit, GE-D1-flow, GE-D1-base]
@@ -19,7 +19,11 @@ ml: []
 
 Each marked orbit gives a closed unit-speed geodesic with matching period and velocity lift. Conversely each such curve determines a marked orbit with that period.
 
+If φ_T z=z, t↦πφ_t z descends to ℝ/Tℤ, has length T, and its arclength integral of each continuous base test equals the time integral over [0,T].
+
 ## Conventions
+
+Let T_j>0 be marked unit-speed periods. Cumulative laws divide the sum of time integrals through j=N by ∑_{j≤N}T_j. The line space identifies v and −v. The line law Λ_g is the image of Liouville probability.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,9 @@ See [GE-D1-curve](GE-D1-curve.md), [GE-D1-orbit](GE-D1-orbit.md), [GE-D1-flow](G
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/01-introduction.tex:47-49. Expansion is pending.
+Outline. Use the defining geodesic flow equation and the flow law to obtain periodicity of position and velocity. Unit speed identifies the volume element with dt.
+
+The source argument is located at paper/sections/01-introduction.tex:47-49.
 
 ## Lean correspondence
 

@@ -1,7 +1,7 @@
 ---
 id: GE-S1-frame
 kind: step
-status: scaffold
+status: statement-specified
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:15-23 · paper/sections/01-introduction.tex:19-28"
 package: main
 statement_inputs: [GE-D1-line, GE-D1-law, GE-D1-angle, GE-D1-normal]
@@ -19,7 +19,11 @@ ml: []
 
 Frame changes preserve the uniform directional law. Integrating a line test over a full turn equals its average over a half turn by π-periodicity.
 
+In any orthonormal frame the fibre measure is dθ/π modulo π, integrated over dA_g/A_g. Every nonempty open subset has positive mass.
+
 ## Conventions
+
+Let T_j>0 be marked unit-speed periods. Cumulative laws divide the sum of time integrals through j=N by ∑_{j≤N}T_j. The line space identifies v and −v. The line law Λ_g is the image of Liouville probability.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,9 @@ See [GE-D1-line](GE-D1-line.md), [GE-D1-law](GE-D1-law.md), [GE-D1-angle](GE-D1-
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/01-introduction.tex:19-28. Expansion is pending.
+Outline. Frame transitions act by angle translations or reflected translations. A nonempty open set contains a product of an open base patch and an angular interval of positive length.
+
+The source argument is located at paper/sections/01-introduction.tex:19-28.
 
 ## Lean correspondence
 

@@ -1,7 +1,7 @@
 ---
 id: GE-S1-generic
 kind: step
-status: scaffold
+status: statement-specified
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/01-introduction.tex:5-8 · paper/sections/03-conjugate-points.tex:209-215 · paper/sections/06-conclusion.tex:19-23"
 package: main
 statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-base, GE-D1-normal]
@@ -19,7 +19,11 @@ ml: []
 
 On a residual set of smooth metrics on M a single sequence is base-equidistributed.
 
+For each metric in this residual set the same sequence works simultaneously for every continuous real base test with limit ∫f dA_g/A_g.
+
 ## Conventions
+
+Let T_j>0 be marked unit-speed periods. Cumulative laws divide the sum of time integrals through j=N by ∑_{j≤N}T_j. The line space identifies v and −v. The line law Λ_g is the image of Liouville probability.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,9 @@ See [GE-D1-metric](GE-D1-metric.md), [GE-D1-flow](GE-D1-flow.md), [GE-D1-orbit](
 
 ## Proof
 
-Outline. Use [GE-X-liStaffa](GE-X-liStaffa.md), [GE-S1-smooth](GE-S1-smooth.md), [GE-S1-curves](GE-S1-curves.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:19-23.
+Outline. Apply Li–Staffa on the closed surface, retain the full length in unit-speed parametrization, then extend the test class by uniform density.
+
+Use [GE-X-liStaffa](GE-X-liStaffa.md), [GE-S1-smooth](GE-S1-smooth.md), [GE-S1-curves](GE-S1-curves.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:19-23.
 
 ## Lean correspondence
 
