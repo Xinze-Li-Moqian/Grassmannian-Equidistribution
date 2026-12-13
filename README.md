@@ -1,20 +1,80 @@
 # A C∞-Closing Lemma and Equidistribution for Geodesic Flows on Surfaces
 
-The paper in `paper/` as a network (its statements, their proofs, the passages it refers back to, its references and the
-dependencies between them), read with CloK's network reader. The reader in `reader/` is a copy of the files CloK-Website uses for
-`/network/<name>` (taken on 2026-12-11 from CloK-Website at commit 9e78166, with `@clok/astrolabe` from its `vendor/`); nothing here
-reads from CloK-Lab.
+[Read the paper](paper/main.pdf) · [Working draft](overleaf/main.pdf) · [Lean formalization](formalization/README.md) · [Revision notes](paper/REVISION_NOTES.md)
 
-    npm --prefix reader install      # once
-    npm --prefix reader run dev      # http://localhost:3011/
+The paper studies where closed geodesics go and which directions they follow.
+For a generic smooth metric on a closed connected surface, it gives a sequence
+of closed geodesics whose unoriented tangent lines, weighted by arclength,
+equidistribute with respect to Liouville measure. The surface may be nonorientable.
 
-| Folder | What |
-|---|---|
-| `paper/` | The paper: `main.tex`, the sections it inputs, `references.tex`, and `main.pdf` |
-| [overleaf/](overleaf/main.tex) | Independent working draft for Overleaf. |
-| [handwritten_paper_Yangyang/](handwritten_paper_Yangyang/) | Yangyang Li’s [draft](handwritten_paper_Yangyang/main.tex) and a separate AI-generated manuscript. Keep both files under their original names so future updates land here. The reader uses only `paper/`. |
-| `source/` | `build_data.py` (reads the paper's LaTeX and writes `data.json`), `data.json` (the content), `make_vault.py` (writes `vault/` from it) |
-| `vault/` | The network in CloK's vault format: numbered sections, `GEHypergraph/atoms` (one card per statement), `GEHypergraph/edges`, `bibliography/references` |
-| `reader/` | The reader, laid out as in CloK-Website: the `/network/[slug]` page, the API routes it calls and what they import (`src/`, `public/`, `vendor/`), `scripts/vault-export.mjs` (CloK-Website's compiler), and `.compiled/`, what the reader reads, compiled from `vault/` |
+## Manuscripts
 
-After changing the paper: `python3 source/build_data.py && npm --prefix reader run network`.
+| Edition | Files | How to use it |
+| --- | --- | --- |
+| Reference edition | [PDF](paper/main.pdf) · [LaTeX](paper/main.tex) | Read the full proofs here. The interactive reader follows this edition. |
+| Overleaf working draft | [PDF](overleaf/main.pdf) · [LaTeX](overleaf/main.tex) | Use this draft for editing and for the manuscript labels in the Lean project. |
+| Yangyang Li’s draft | [main.tex](handwritten_paper_Yangyang/main.tex) · [Original folder](handwritten_paper_Yangyang/) | The folder preserves Yangyang’s draft and a separate AI-generated manuscript under their original filenames. |
+
+The editions evolve independently. The [manuscript crosswalk](formalization/INFRASTRUCTURE.md#manuscript-crosswalk)
+identifies differences between the working draft and the reference edition.
+
+## Lean formalization
+
+The [Lean library](formalization/GrassmannianEquidistribution/) formalizes parts of
+the argument. At the [Phase 1 checkpoint](formalization/VERIFICATION.md),
+[`MotionAtlas.analytic_waveFront`](formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticAtlas.lean)
+proves both conclusions of Lemma 3.3 under explicit geometric and analytic
+hypotheses. Deriving those inputs from the surface and distribution in the
+paper remains open at that checkpoint. The main theorems do not yet have
+complete Lean proofs.
+
+Use the [mathematical index](formalization/INFRASTRUCTURE.md) to look up a
+manuscript result and its hypotheses, or the [library inventory](formalization/INVENTORY.md)
+to find a Lean module. With [elan](https://github.com/leanprover/elan) installed,
+run these commands from the repository root.
+
+```sh
+cd formalization
+lake exe cache get
+lake build
+lake test
+```
+
+The [Lean project guide](formalization/README.md) covers pinned dependencies,
+individual imports and additional checks.
+
+## Interactive reader
+
+The CloK reader links statements to proofs, cited passages and bibliography
+entries. From the repository root, install the dependencies and start the reader.
+
+```sh
+npm --prefix reader install
+npm --prefix reader run dev
+```
+
+Open [the reader](http://localhost:3011/). This copy of the CloK-Website
+network reader comes from commit `9e78166` (2026-12-11). It includes the
+[compiled network](reader/.compiled/) and the [Astrolabe package](reader/vendor/).
+
+After editing the reference edition in `paper/`, rebuild the network from the repository root.
+
+```sh
+python3 source/build_data.py
+npm --prefix reader run network
+```
+
+The [extractor](source/build_data.py) reads the LaTeX into [data.json](source/data.json).
+The second command generates the [vault](vault/) and compiles it for the [reader](reader/).
+Edits to the Overleaf and Yangyang drafts do not affect this network.
+
+## Review history and supporting material
+
+The [original audit](audit/AUDIT.md) and [claim ledger](audit/CLAIM_LEDGER.md)
+refer to the [14-page draft](paper/draft.pdf). Consult the
+[revision notes](paper/REVISION_NOTES.md) for subsequent changes, including
+the proof of Proposition 3.5. The [dependency review](audit/DEPENDENCIES.md)
+records checks of external results.
+
+The archive contains [background notes](archive/notes/),
+[interactive illustrations](archive/interactive/) and [previous exports](archive/exports/).
