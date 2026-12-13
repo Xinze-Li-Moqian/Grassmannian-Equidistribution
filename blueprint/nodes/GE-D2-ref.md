@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.referenceOrbit
 lean_module: GrassmannianYangyang.Frozen.Geometry.ReferenceOrbit
 lean_fingerprint: n1:00000000b35a782d:0000000051cf00fd
+layer: paper
 ---
 
 # GE-D2-ref: Orbital law on a fixed unit bundle
@@ -35,7 +36,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.referenceOrbit` in `GrassmannianYangyang.Frozen.Geometry.ReferenceOrbit`. Reused by a transparent abbreviation. Symmetrized probability transported to a fixed reference sphere.
+Frozen `GrassmannianYangyang.referenceOrbit` in `GrassmannianYangyang.Frozen.Geometry.ReferenceOrbit`. Reused by a transparent abbreviation. Symmetrized probability transported to a fixed reference sphere.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.referenceOrbit` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/ReferenceOrbit.lean:24` at `836d63c`.
 
@@ -50,8 +51,8 @@ example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-    (r g : SmoothMetric B M) (a : MarkedOrbit g) : ProbabilityMeasure (UnitSphere r) :=
-  referenceOrbit r g a
+    (r g : SmoothMetric B M) (a : MarkedOrbit g) (H : C(UnitSphere r, ℝ)) : ℝ :=
+  ∫ z, H z ∂(referenceOrbit r g a : Measure (UnitSphere r))
 end
 ```
 

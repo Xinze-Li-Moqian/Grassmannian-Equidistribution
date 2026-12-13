@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.geodesicFlow
 lean_module: GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 lean_fingerprint: n1:0000000074594bc4:000000009eb26a48
+layer: paper
 ---
 
 # GE-D1-flow: Geodesic flow
@@ -35,7 +36,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.geodesicFlow` in `GrassmannianYangyang.Frozen.Geometry.GeodesicFlow`. Reused by a transparent abbreviation. The complete unit-speed geodesic flow.
+Frozen `GrassmannianYangyang.geodesicFlow` in `GrassmannianYangyang.Frozen.Geometry.GeodesicFlow`. Reused by a transparent abbreviation. The complete unit-speed geodesic flow.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.flow` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean:104` at `836d63c`.
 - Import `GrassmannianEquidistribution.UnitTangent.flow` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent.lean:75` at `836d63c`.
@@ -51,8 +52,8 @@ example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-    (g : SmoothMetric B M) : Flow ℝ (UnitSphere g) :=
-  geodesicFlow g
+    (g : SmoothMetric B M) (t : ℝ) : Continuous (geodesicFlow g t) :=
+  (geodesicFlow g).continuous_toFun t
 end
 ```
 

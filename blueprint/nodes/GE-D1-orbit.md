@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.MarkedOrbit
 lean_module: GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 lean_fingerprint: n1:00000000e12297ac:000000008f2acb68
+layer: paper
 ---
 
 # GE-D1-orbit: Marked periodic trajectory
@@ -35,7 +36,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.MarkedOrbit` in `GrassmannianYangyang.Frozen.Geometry.MarkedOrbit`. Reused by a transparent abbreviation. A nonstationary return with its entire positive period.
+Frozen `GrassmannianYangyang.MarkedOrbit` in `GrassmannianYangyang.Frozen.Geometry.MarkedOrbit`. Reused by a transparent abbreviation. A nonstationary return with its entire positive period.
 
 Import Flow.PeriodicTrajectory from TauCeti/Dynamics/Flow/ClosedOrbit.lean:320–327 at c7c4564a2d2b. Its fields are point, period, positivity, return and nonstationarity.
 - Import `GrassmannianEquidistribution.SmoothMetric.trajectory_isClosedGeodesic` from `formalization/GrassmannianEquidistribution/Paper/Section02/ClosedGeodesics/Proof.lean:38` at `836d63c`.
@@ -50,7 +51,9 @@ example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-    (g : SmoothMetric B M) (a : MarkedOrbit g) : ℝ := a.period
+    (g : SmoothMetric B M) (a : MarkedOrbit g) :
+    0 < a.period ∧ geodesicFlow g a.period a.point = a.point :=
+  ⟨a.period_pos, a.apply_period⟩
 end
 ```
 

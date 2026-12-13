@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.areaProbability
 lean_module: GrassmannianYangyang.Frozen.Geometry.AreaProbability
 lean_fingerprint: n1:0000000058e8e36e:0000000009c19fed
+layer: paper
 ---
 
 # GE-D1-normal: Normalized area
@@ -35,7 +36,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.areaProbability` in `GrassmannianYangyang.Frozen.Geometry.AreaProbability`. Reused by a transparent abbreviation. Riemannian area divided by total area.
+Frozen `GrassmannianYangyang.areaProbability` in `GrassmannianYangyang.Frozen.Geometry.AreaProbability`. Reused by a transparent abbreviation. Riemannian area divided by total area.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.areaProbability` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Borel.lean:86` at `836d63c`.
 
@@ -50,8 +51,8 @@ example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M]
     [MeasurableSpace M] [BorelSpace M] [Nonempty M]
-    (g : SmoothMetric B M) : ProbabilityMeasure M :=
-  areaProbability g
+    (g : SmoothMetric B M) (f : M → ℝ) : ℝ :=
+  ∫ x, f x ∂(areaProbability g : Measure M)
 end
 ```
 

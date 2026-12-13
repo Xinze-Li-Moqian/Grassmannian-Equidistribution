@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.symmetrizedOrbit
 lean_module: GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit
 lean_fingerprint: n1:00000000a95d3449:0000000013073ac3
+layer: paper
 ---
 
 # GE-D1-sym: Symmetrized orbital probability
@@ -35,7 +36,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.symmetrizedOrbit` in `GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit`. Reused by a transparent abbreviation. Equal mixture of a full-period probability and its reversal.
+Frozen `GrassmannianYangyang.symmetrizedOrbit` in `GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit`. Reused by a transparent abbreviation. Equal mixture of a full-period probability and its reversal.
 
 - Import `GrassmannianEquidistribution.symmetrizedOrbit` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Orbital.lean:30` at `836d63c`.
 - Import `GrassmannianEquidistribution.midpointProbability` from `formalization/GrassmannianEquidistribution/MeasureTheory/Measure/WeightedProbability.lean:66` at `836d63c`.
@@ -47,9 +48,8 @@ open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
 open GrassmannianYangyang
 universe u v
 example {Y : Type u} [TopologicalSpace Y] [MeasurableSpace Y] [BorelSpace Y]
-    {φ : Flow ℝ Y} (R : C(Y, Y)) (γ : φ.PeriodicTrajectory) :
-    ProbabilityMeasure Y :=
-  symmetrizedOrbit R γ
+    {φ : Flow ℝ Y} (R : C(Y, Y)) (γ : φ.PeriodicTrajectory) (H : C(Y, ℝ)) : ℝ :=
+  γ.period * (∫ y, H y ∂(symmetrizedOrbit R γ : Measure Y))
 end
 ```
 

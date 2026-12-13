@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.baseProjection
 lean_module: GrassmannianYangyang.Frozen.Geometry.BaseProjection
 lean_fingerprint: n1:00000000a7ca59f0:00000000b8bca3b8
+layer: paper
 ---
 
 # GE-D1-base: Footpoint projection
@@ -35,7 +36,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.baseProjection` in `GrassmannianYangyang.Frozen.Geometry.BaseProjection`. Reused by a transparent abbreviation. The footpoint of a unit tangent vector.
+Frozen `GrassmannianYangyang.baseProjection` in `GrassmannianYangyang.Frozen.Geometry.BaseProjection`. Reused by a transparent abbreviation. The footpoint of a unit tangent vector.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.base` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean:41` at `836d63c`.
 - Import `GrassmannianEquidistribution.UnitTangent.footpoint` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Reversal.lean:26` at `836d63c`.
@@ -49,8 +50,7 @@ universe u v
 example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M]
-    (g : SmoothMetric B M) : C(UnitSphere g, M) :=
-  baseProjection g
+    (g : SmoothMetric B M) (z : UnitSphere g) : baseProjection g z = z.val.proj := rfl
 end
 ```
 

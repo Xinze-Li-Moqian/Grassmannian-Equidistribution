@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.lineProbability
 lean_module: GrassmannianYangyang.Frozen.Geometry.LineProbability
 lean_fingerprint: n1:00000000ca6c5850:00000000aa2a69c9
+layer: paper
 ---
 
 # GE-D1-law: Grassmannian probability
@@ -37,7 +38,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 Project representation. The metric fixes a projective frame model for the bundle of unoriented lines. The identification with the metric-independent bundle sends each line to itself in its tangent space. Projective changes of frame give continuous inverse maps in local trivializations. Transport the tests and pushforward law by this identification.
 
-Draft `GrassmannianYangyang.lineProbability` in `GrassmannianYangyang.Frozen.Geometry.LineProbability`. Reused by a transparent abbreviation. Pushforward of Liouville probability to unoriented lines.
+Frozen `GrassmannianYangyang.lineProbability` in `GrassmannianYangyang.Frozen.Geometry.LineProbability`. Reused by a transparent abbreviation. Pushforward of Liouville probability to unoriented lines.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.grassmannianProbability` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean:42` at `836d63c`.
 
@@ -53,8 +54,8 @@ example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
     [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [Nonempty M]
-    (g : SmoothMetric B M) : ProbabilityMeasure (TangentLines g) :=
-  lineProbability g
+    (g : SmoothMetric B M) (H : C(TangentLines g, ℝ)) : ℝ :=
+  ∫ P, H P ∂(lineProbability g : Measure (TangentLines g))
 end
 ```
 

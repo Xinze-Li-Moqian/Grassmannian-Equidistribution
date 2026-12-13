@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.lineProjection
 lean_module: GrassmannianYangyang.Frozen.Geometry.LineProjection
 lean_fingerprint: n1:00000000df14b13c:000000009d693721
+layer: paper
 ---
 
 # GE-D1-line: Tangent-line map
@@ -35,7 +36,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.lineProjection` in `GrassmannianYangyang.Frozen.Geometry.LineProjection`. Reused by a transparent abbreviation. Forget the orientation of a unit vector.
+Frozen `GrassmannianYangyang.lineProjection` in `GrassmannianYangyang.Frozen.Geometry.LineProjection`. Reused by a transparent abbreviation. Forget the orientation of a unit vector.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.line` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean:70` at `836d63c`.
 - Import `GrassmannianEquidistribution.UnitTangent.line` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Lines.lean:36` at `836d63c`.
@@ -50,8 +51,9 @@ example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M]
-    (g : SmoothMetric B M) : C(UnitSphere g, TangentLines g) :=
-  lineProjection g
+    (g : SmoothMetric B M) (z w : UnitSphere g) :
+    lineProjection g z = lineProjection g w ↔ w = z ∨ w = g.reverse z :=
+  g.line_eq_iff z w
 end
 ```
 

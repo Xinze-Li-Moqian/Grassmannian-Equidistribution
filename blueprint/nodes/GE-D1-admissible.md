@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.admissible
 lean_module: GrassmannianYangyang.Frozen.Geometry.Admissible
 lean_fingerprint: n1:00000000e7affd7a:0000000073c0c23f
+layer: paper
 ---
 
 # GE-D1-admissible: Definition 1.1 · Admissible probabilities
@@ -35,7 +36,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.admissible` in `GrassmannianYangyang.Frozen.Geometry.Admissible`. Reused by a transparent abbreviation. Flow and reversal invariant probabilities with normalized area marginal.
+Frozen `GrassmannianYangyang.admissible` in `GrassmannianYangyang.Frozen.Geometry.Admissible`. Reused by a transparent abbreviation. Flow and reversal invariant probabilities with normalized area marginal.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.admissible` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean:44` at `836d63c`.
 - Import `GrassmannianEquidistribution.IsAdmissible` from `formalization/GrassmannianEquidistribution/Paper/Admissible.lean:24` at `836d63c`.
@@ -53,8 +54,11 @@ example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
     [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [Nonempty M]
-    (g : SmoothMetric B M) : Set (ProbabilityMeasure (UnitSphere g)) :=
-  admissible g
+    (g : SmoothMetric B M) (μ : ProbabilityMeasure (UnitSphere g))
+    (hμ : μ ∈ admissible g) (t : ℝ) :
+    μ.map (geodesicFlow g t) = μ ∧ μ.map (reversal g) = μ ∧
+      μ.map (baseProjection g) = areaProbability g :=
+  ⟨hμ.flowInvariant t, hμ.reversalInvariant, hμ.areaProjection⟩
 end
 ```
 

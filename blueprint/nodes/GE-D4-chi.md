@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.surfaceEuler
 lean_module: GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 lean_fingerprint: n1:00000000a918a342:00000000d6143a5d
+layer: paper
 ---
 
 # GE-D4-chi: Euler characteristic of the surface
@@ -33,7 +34,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.surfaceEuler` in `GrassmannianYangyang.Frozen.Geometry.SurfaceEuler`. New definition using the compact manifold theorem. No finite CW hypothesis is passed to the gates.
+Frozen `GrassmannianYangyang.surfaceEuler` in `GrassmannianYangyang.Frozen.Geometry.SurfaceEuler`. The compact manifold theorem supplies finite CW type.
 
 Use TauCeti.FiniteCWType.of_isManifold in TauCeti/Geometry/Manifold/Morse/CWModel.lean:576 and TauCeti.eulerChar in TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/FiniteCWType.lean at c7c4564a2d2b.
 
@@ -46,8 +47,8 @@ universe u v
 example (B : Type u) [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B]
     (M : Type v) [TopologicalSpace M] [ChartedSpace B M]
-    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] : ℤ :=
-  surfaceEuler B M
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] : Prop :=
+  0 ≤ surfaceEuler B M
 end
 ```
 

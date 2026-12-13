@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.SmoothMetric
 lean_module: GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 lean_fingerprint: n1:000000001000e036:00000000174edb8f
+layer: paper
 ---
 
 # GE-D1-metric: Smooth metrics and smooth topology
@@ -33,7 +34,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.SmoothMetric` in `GrassmannianYangyang.Frozen.Geometry.SmoothMetric`. Reused by a transparent abbreviation. Smooth metrics with the scoped all-orders chart topology.
+Frozen `GrassmannianYangyang.SmoothMetric` in `GrassmannianYangyang.Frozen.Geometry.SmoothMetric`. Reused by a transparent abbreviation. Smooth metrics with the scoped all-orders chart topology.
 
 - Import `GrassmannianEquidistribution.SmoothMetric` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean:30` at `836d63c`.
 
@@ -45,7 +46,8 @@ open GrassmannianYangyang
 universe u v
 example (B : Type u) [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     (M : Type v) [TopologicalSpace M] [ChartedSpace B M]
-    [IsManifold 𝓘(ℝ, B) ∞ M] : TopologicalSpace (SmoothMetric B M) := inferInstance
+    [IsManifold 𝓘(ℝ, B) ∞ M] (s : Set (SmoothMetric B M)) : Set (SmoothMetric B M) :=
+  interior s
 end
 ```
 

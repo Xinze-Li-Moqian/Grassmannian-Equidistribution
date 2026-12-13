@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.liouville
 lean_module: GrassmannianYangyang.Frozen.Geometry.Liouville
 lean_fingerprint: n1:0000000013f36306:0000000002d0df2a
+layer: paper
 ---
 
 # GE-D1-liouville: Liouville probability
@@ -35,7 +36,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.liouville` in `GrassmannianYangyang.Frozen.Geometry.Liouville`. Reused by a transparent abbreviation. Normalized area mixed with uniform angular probability.
+Frozen `GrassmannianYangyang.liouville` in `GrassmannianYangyang.Frozen.Geometry.Liouville`. Reused by a transparent abbreviation. Normalized area mixed with uniform angular probability.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.liouville` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean:40` at `836d63c`.
 - Import `GrassmannianEquidistribution.mixture` from `formalization/GrassmannianEquidistribution/MeasureTheory/Measure/Mixture.lean:30` at `836d63c`.
@@ -52,8 +53,8 @@ example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
     [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [Nonempty M]
-    (g : SmoothMetric B M) : ProbabilityMeasure (UnitSphere g) :=
-  liouville g
+    (g : SmoothMetric B M) (H : C(UnitSphere g, ℝ)) : ℝ :=
+  ∫ z, H z ∂(liouville g : Measure (UnitSphere g))
 end
 ```
 

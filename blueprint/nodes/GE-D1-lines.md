@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.TangentLines
 lean_module: GrassmannianYangyang.Frozen.Geometry.TangentLines
 lean_fingerprint: n1:0000000024192452:0000000026261f4f
+layer: paper
 ---
 
 # GE-D1-lines: Unoriented line bundle
@@ -37,7 +38,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 Project representation. The metric fixes a projective frame model for the bundle of unoriented lines. The identification with the metric-independent bundle sends each line to itself in its tangent space. Projective changes of frame give continuous inverse maps in local trivializations. Transport the tests and pushforward law by this identification.
 
-Draft `GrassmannianYangyang.TangentLines` in `GrassmannianYangyang.Frozen.Geometry.TangentLines`. Reused by a transparent abbreviation. The bundle of unoriented tangent lines.
+Frozen `GrassmannianYangyang.TangentLines` in `GrassmannianYangyang.Frozen.Geometry.TangentLines`. Reused by a transparent abbreviation. The bundle of unoriented tangent lines.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.Grassmannian` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean:64` at `836d63c`.
 - Import `GrassmannianEquidistribution.UnitTangent.Lines` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Lines.lean:27` at `836d63c`.
@@ -55,6 +56,10 @@ example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M]
     (g : SmoothMetric B M) : TopologicalSpace (TangentLines g) := inferInstance
+example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] (g : SmoothMetric B M) (H : C(TangentLines g, ℝ)) :
+    Continuous (H.comp g.line) := (H.comp g.line).continuous
 end
 ```
 

@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.ProjectedEquidistributed
 lean_module: GrassmannianYangyang.Frozen.Geometry.ProjectedEquidistributed
 lean_fingerprint: n1:00000000237a9a16:00000000b7126051
+layer: paper
 ---
 
 # GE-D1-projected: Cumulative projected equidistribution
@@ -35,20 +36,24 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.ProjectedEquidistributed` in `GrassmannianYangyang.Frozen.Geometry.ProjectedEquidistributed`. Reused by a transparent abbreviation. Cumulative projected integrals divided by the sum of all marked periods.
+Frozen `GrassmannianYangyang.ProjectedEquidistributed` in `GrassmannianYangyang.Frozen.Geometry.ProjectedEquidistributed`. Reused by a transparent abbreviation. Cumulative projected integrals divided by the sum of all marked periods.
 
 - Import `GrassmannianEquidistribution.ProjectedEquidistributed` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Projected.lean:23` at `836d63c`.
 
 ```lean consumer-uses
 noncomputable section
 open MeasureTheory Filter TopologicalSpace Module
-open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology BigOperators
 open GrassmannianYangyang
 universe u v
 example {Y : Type u} {Z : Type v} [TopologicalSpace Y] [TopologicalSpace Z]
     [MeasurableSpace Z] [BorelSpace Z] {φ : Flow ℝ Y} (γ : ℕ → φ.PeriodicTrajectory)
-    (q : C(Y, Z)) (target : ProbabilityMeasure Z) : Prop :=
-  ProjectedEquidistributed γ q target
+    (q : C(Y, Z)) (target : ProbabilityMeasure Z) (h : ProjectedEquidistributed γ q target)
+    (H : C(Z, ℝ)) : Tendsto (fun n ↦
+      (∑ j ∈ Finset.range (n + 1), ∫ t in (0 : ℝ)..(γ j).period, H (q (φ t (γ j).point))) /
+        (∑ j ∈ Finset.range (n + 1), (γ j).period)) atTop
+      (𝓝 (∫ z, H z ∂(target : Measure Z))) :=
+  h H
 end
 ```
 

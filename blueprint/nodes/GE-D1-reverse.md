@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.reversal
 lean_module: GrassmannianYangyang.Frozen.Geometry.Reversal
 lean_fingerprint: n1:00000000504ba6f7:00000000a3f60086
+layer: paper
 ---
 
 # GE-D1-reverse: Velocity reversal
@@ -35,7 +36,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.reversal` in `GrassmannianYangyang.Frozen.Geometry.Reversal`. Reused by a transparent abbreviation. Negation in the tangent fibre.
+Frozen `GrassmannianYangyang.reversal` in `GrassmannianYangyang.Frozen.Geometry.Reversal`. Reused by a transparent abbreviation. Negation in the tangent fibre.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.reverse` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean:45` at `836d63c`.
 - Import `GrassmannianEquidistribution.UnitTangent.reversal` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Reversal.lean:31` at `836d63c`.
@@ -49,8 +50,7 @@ universe u v
 example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M]
-    (g : SmoothMetric B M) : C(UnitSphere g, UnitSphere g) :=
-  reversal g
+    (g : SmoothMetric B M) : Function.Involutive (reversal g) := g.reverse_involutive
 end
 ```
 

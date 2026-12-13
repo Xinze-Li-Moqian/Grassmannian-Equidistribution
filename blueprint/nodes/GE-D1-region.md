@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.NoConjugatePoints
 lean_module: GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 lean_fingerprint: n1:0000000046e56692:000000008132fef0
+layer: paper
 ---
 
 # GE-D1-region: No conjugate points and metric regions
@@ -35,7 +36,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.NoConjugatePoints` in `GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints`. Reused by a transparent abbreviation. Absence of conjugate times on every complete geodesic.
+Frozen `GrassmannianYangyang.NoConjugatePoints` in `GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints`. Reused by a transparent abbreviation. Absence of conjugate times on every complete geodesic.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.noConjugatePoints` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean:118` at `836d63c`.
 
@@ -50,7 +51,11 @@ example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
     (g : SmoothMetric B M) : Prop :=
-  NoConjugatePoints g
+  g ∈ interior {h : SmoothMetric B M | NoConjugatePoints h}
+example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+    (g : SmoothMetric B M) : Prop := ¬NoConjugatePoints g
 end
 ```
 

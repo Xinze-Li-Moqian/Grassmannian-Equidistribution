@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.radial
 lean_module: GrassmannianYangyang.Frozen.Geometry.Radial
 lean_fingerprint: n1:000000006ca1db71:00000000beeadc95
+layer: paper
 ---
 
 # GE-D2-radial: Reference identification
@@ -35,7 +36,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.radial` in `GrassmannianYangyang.Frozen.Geometry.Radial`. Reused by a transparent abbreviation. Positive radial identification from g to the reference metric.
+Frozen `GrassmannianYangyang.radial` in `GrassmannianYangyang.Frozen.Geometry.Radial`. Reused by a transparent abbreviation. Positive radial identification from g to the reference metric.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.radial` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Radial.lean:94` at `836d63c`.
 
@@ -49,8 +50,8 @@ example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M]
-    (g : SmoothMetric B M) (r : SmoothMetric B M) : UnitSphere g ≃ₜ UnitSphere r :=
-  radial g r
+    (g r : SmoothMetric B M) (z : UnitSphere g) :
+    (radial g r).symm (radial g r z) = z := (radial g r).symm_apply_apply z
 end
 ```
 

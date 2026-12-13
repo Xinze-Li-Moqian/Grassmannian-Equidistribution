@@ -15,6 +15,7 @@ constitutional: true
 lean_target: GrassmannianYangyang.UnitSphere
 lean_module: GrassmannianYangyang.Frozen.Geometry.UnitSphere
 lean_fingerprint: n1:0000000014f60fca:00000000b0c6afd2
+layer: paper
 ---
 
 # GE-D1-sphere: Unit tangent bundle
@@ -35,7 +36,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.UnitSphere` in `GrassmannianYangyang.Frozen.Geometry.UnitSphere`. Reused by a transparent abbreviation. The actual unit tangent bundle of g.
+Frozen `GrassmannianYangyang.UnitSphere` in `GrassmannianYangyang.Frozen.Geometry.UnitSphere`. Reused by a transparent abbreviation. The actual unit tangent bundle of g.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.Sphere` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean:37` at `836d63c`.
 - Import `GrassmannianEquidistribution.UnitTangent` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent.lean:28` at `836d63c`.
@@ -51,7 +52,7 @@ universe u v
 example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M]
-    (g : SmoothMetric B M) : TopologicalSpace (UnitSphere g) := inferInstance
+    (g : SmoothMetric B M) (z : UnitSphere g) : TangentBundle 𝓘(ℝ, B) M := z.val
 end
 ```
 
