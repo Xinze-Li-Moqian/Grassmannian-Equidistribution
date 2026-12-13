@@ -1,7 +1,7 @@
 ---
 id: GE-D2-cover
 kind: definition
-status: statement-frozen
+status: accepted
 source: "§2 lem:orientation-lift (overleaf/sections/02-preliminaries.tex:36) · overleaf/sections/02-preliminaries.tex:36-59 · paper/sections/02-preliminaries.tex:26-38"
 package: measures
 statement_inputs: [GE-D1-metric, GE-D1-sphere]
