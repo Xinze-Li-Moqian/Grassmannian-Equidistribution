@@ -4,13 +4,15 @@ kind: lemma
 status: statement-specified
 source: "§2 lem:positive-jacobi (overleaf/sections/02-preliminaries.tex:100) · overleaf/sections/02-preliminaries.tex:100-109 · paper/sections/02-preliminaries.tex:62-71"
 package: jacobi
-statement_inputs: [GE-D2-index, GE-D1-jacobi]
+statement_inputs: [GE-D2-index, GE-D1-jacobi, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base]
 proof_inputs: [GE-S2-square, GE-S2-segment]
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.positiveJacobiSolutions
+lean_module: GrassmannianYangyang.Frozen.Paper.PositiveJacobiSolutions
 ---
 
 # GE-L2.4: Lemma 2.4 · Positive Jacobi solutions

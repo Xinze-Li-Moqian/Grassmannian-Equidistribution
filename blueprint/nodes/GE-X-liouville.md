@@ -12,6 +12,8 @@ difficulty: standard
 variant: project
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalLiouville
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalLiouville
 ---
 
 # GE-X-liouville: PSU §3.6 pp. 85–87 before Lemma 3.6.4

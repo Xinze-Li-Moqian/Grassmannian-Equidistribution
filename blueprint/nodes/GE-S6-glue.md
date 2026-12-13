@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: routine
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.residualOfComplAndInterior
+lean_module: GrassmannianYangyang.Frozen.Paper.ResidualOfComplAndInterior
 ---
 
 # GE-S6-glue: Glue two relative residual sets

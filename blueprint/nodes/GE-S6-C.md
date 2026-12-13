@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:19-23"
 package: conclusion
-statement_inputs: [GE-D1-region, GE-D1-projected, GE-D1-law, GE-D1-orbit, GE-D1-metric]
+statement_inputs: [GE-D1-region, GE-D1-projected, GE-D1-law, GE-D1-orbit, GE-D1-metric, GE-D1-line]
 proof_inputs: [GE-T1.3, GE-S1-generic, GE-S2-closed]
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.residualLineEquidistributedOnComplement
+lean_module: GrassmannianYangyang.Frozen.Paper.ResidualLineEquidistributedOnComplement
 ---
 
 # GE-S6-C: Residual line equidistribution on C

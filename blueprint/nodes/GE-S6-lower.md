@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:27-29"
 package: conclusion
-statement_inputs: [GE-D1-flow, GE-D1-orbit]
+statement_inputs: [GE-D1-flow, GE-D1-orbit, GE-D1-metric]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.existsUniformPeriodLowerBound
+lean_module: GrassmannianYangyang.Frozen.Paper.UniformPeriodLowerBound
 ---
 
 # GE-S6-lower: Positive lower bound on periods

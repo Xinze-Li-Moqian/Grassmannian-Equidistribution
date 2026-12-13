@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:25-29"
 package: conclusion
-statement_inputs: [GE-D1-flow, GE-D1-orbit]
+statement_inputs: [GE-D1-flow, GE-D1-orbit, GE-D1-metric]
 proof_inputs: [GE-S6-lower]
 owner: unassigned
 interface_version: 1
 difficulty: routine
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.tendstoMarkedPeriodSum
+lean_module: GrassmannianYangyang.Frozen.Paper.MarkedPeriodSum
 ---
 
 # GE-S6-sum: Period sums diverge
