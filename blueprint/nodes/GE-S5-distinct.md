@@ -1,7 +1,7 @@
 ---
 id: GE-S5-distinct
 kind: step
-status: scaffold
+status: statement-specified
 source: "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/05-selection.tex:218-224"
 package: selection
 statement_inputs: [GE-D1-sym, GE-D1-liouville, GE-D1-base, GE-D1-flow]
@@ -19,7 +19,11 @@ ml: []
 
 From any sequence converging individually to Liouville, extract one with injective base traces. A trace misses an open set of positive area, so Portmanteau precludes infinitely many repeats.
 
+Every sequence of individual orbit probabilities converging to m_g has a subsequence with pairwise distinct geometric images.
+
 ## Conventions
+
+In the selection argument fix g∈O=int N and χ(M)<0. Write F_n(h)=w_nℓ_h(c_n) for weights w_n>0 and single classes independent of h. Use g_t=exp(2Σtᵢfᵢ)g with real smooth tests. The measure ν_γ is symmetrized time, η_γ its normalization.
 
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
 
@@ -27,7 +31,9 @@ See [GE-D1-sym](GE-D1-sym.md), [GE-D1-liouville](GE-D1-liouville.md), [GE-D1-bas
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/05-selection.tex:218-224. Expansion is pending.
+Outline. Each previously selected image is compact and has zero area, hence its lift has Liouville mass zero. By the closed-set weak convergence bound a finite union of such lifts eventually has mass less than one. Choose the next index beyond that cutoff.
+
+The source argument is located at paper/sections/05-selection.tex:218-224.
 
 ## Lean correspondence
 
