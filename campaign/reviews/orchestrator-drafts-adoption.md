@@ -73,7 +73,7 @@ GE-X-blpSzego keeps all-mode smoothness and moves the low-mode regularity out of
 only the cited linear statement; nonlinear preservation is project application. GE-S6-GB is orientation-free with the
 Burrin Def. 11/14 and Thm 6 vs Thm 7 evidence and K_g = scalarCurvature/2.
 
-# Fourth batch 021e731b6..4d9d084b7 (2026-12-13, successor coordinator, in progress)
+# Fourth batch 021e731b6..4d9d084b7 (2026-12-13, successor coordinator)
 
 ## 021e731b6 adopted (GE-D2-return, GE-D2-KS, GE-D2-jet)
 Read in full by the coordinator. GE-D2-return: the marked return germ (P,τ) on a regular transverse disk, multipliers as
@@ -81,4 +81,48 @@ eigenvalues of the complexified DP(0), and the nondegenerate / hyperbolic / elli
 overleaf/sections/02-preliminaries.tex:299-305; the iterate convention matches 338-345 (lifts with Φ or Φ²). GE-D2-KS:
 the set-approach convention for Wˢ/Wᵘ and Γ=Δ in transversality match 307-316. GE-D2-jet: the Contreras p. 768 turn
 normalisation (α=2πa, b=4πβ) is not checked against the PDF; it stays for the statement review. The orchestrator's claim
-on GE-D2-return is released for the dynamics lead. The remaining revisions of this range are not yet reviewed.
+on GE-D2-return is released for the dynamics lead.
+
+## 086c18e61..4d9d084b7 (12 commits, 29 nodes): decided
+Read-only source checks by three built-in subagents (disjoint commit sets); spot checks by the coordinator (GE-D2-mode
+inputs, GE-S3-gap lines 46-52). Every decision is the coordinator's. External PDFs not opened: those citations stay
+unchecked until the statement reviews. No node is returned.
+
+### Adopted as they stand (12)
+GE-S3-realize, GE-S3-cluster, GE-S3-mark, GE-D4-push, GE-S4-first, GE-D5-conformal, GE-S5-prime, GE-S5-diagonal,
+GE-S1-disk, and (after the earlier return, now satisfied in the file by 0f81a15a5) the orientable case of GE-S1-nonpositive
+(its citation fix is below). GE-S5-prime's adopted helper mathematics (variation formula, Vandermonde independence) was
+checked; Contreras-Paternain Lemma 4.3 stays unchecked (external).
+
+### Adopted, with a fix requested (17), sent to the orchestrator
+1. GE-D2-mode: add GE-D1-admissible to statement_inputs (no cycle).
+2. GE-D2-wave: label the SW B.2 criterion-as-definition a project adaptation (sentence, or variant: project); agreement
+   with Hormander's WF_A is GE-X-swCriterion. Cite paper/sections/02-preliminaries.tex:80 for the inverse transpose.
+3. GE-S3-transverse: replace the last two sentences (u-levels belong to GE-S3-saturate/GE-S3-factor) by "In every
+   neighborhood of each hit the arc contains points with y≠0. Thus distinct x_n≠0 accumulate at 0, with no uniform arc
+   size or multiplier sign required."
+4. GE-S3-gap: end the outline at "...by a countable exhaustion." (the pointwise bound is GE-S3-sign); cite 03:22-48.
+5. GE-S3-hit: delete the leftover old outline paragraph; cite only 03:74-80.
+6. GE-L3-local: "the metric jet in turns" -> "Contreras's cubic normal form in turns a+β|z|² (via GE-D2-jet)".
+7. GE-S3-disk: "a positive power of the prime transverse return of the closed orbit through the cycle point".
+8. GE-S3-open: delete the analytic-approximation sentence (GE-S3-approx); cite 03:267-304.
+9. GE-D4-current: list GE-S4-hyp in statement_inputs (no cycle) or reword to "any auxiliary hyperbolic model (existence:
+   GE-S4-hyp)".
+10. GE-S4-sine: keep only the two Haar-coefficient sentences; move the ν̂_x / frame / full-area sentences to GE-S4-max or
+    GE-S4-diff; cite 04:342-346.
+11. GE-D5-class: move "multiplies the curve current by n" to GE-D4-curve (listing it here would be a cycle); replace "as in
+    the current model" by "a fixed universal covering"; remove the duplicated "Write N for..." paragraph.
+12. GE-S5-Fermi: the Statement says ε>0 but GE-S5-smoothReturn needs signed ε and sums of bumps. Widen to "every real ε,
+    and for Σεⱼfⱼ with bumps χⱼ, K+Σεⱼχⱼ on the trace" and set variant: project (a statement change: needs its review).
+13. GE-S5-self: dropping χ(M)<0 widens the source (05:3); set variant: generalized or add the sentence.
+14. GE-S5-limit: cite 02:4-24; write g_* (or "r = g_* of 02:4").
+15. GE-S1-nonpositive: cite "(project clarification of 'ergodic' in paper/sections/01-introduction.tex:107; RHW/Han
+    unchecked (external))".
+16. GE-S6-quotient: delete the last two sentences (GR quotient specification) and move them to GE-S6-spec, aligning its Open
+    issues; cite 06:79-98. The one-ε expansivity with continuous surjection ρ is not Bowen-Walters: the statement review
+    must confirm it word for word against GR Def 1.1.
+17. GE-S1-approx: cite audit/CLOSING_LEMMA.md:49-54 and use radius 1/j (as the kept sentence and the source say).
+    GE-S1-pullback: delete the "discard and reindex" sentence (belongs to GE-C1.2) and drop GE-S1-jet from proof_inputs.
+    GE-S1-generic: cite 01:47-59; drop or label the 0..k-1 reindexing.
+
+Claims: GE-S5-prime released; GE-D2-mode and GE-D2-wave stay with the orchestrator until fixes 1-2 land.

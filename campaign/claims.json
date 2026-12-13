@@ -1,6 +1,6 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-13T23:18:37+00:00",
+ "updated": "2026-12-13T23:18:38+00:00",
  "claims": [
   {
    "node": "GE-D2-mode",
@@ -397,17 +397,6 @@
    "since": "2026-12-13T23:14:06+00:00",
    "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
    "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
-  },
-  {
-   "node": "GE-S5-prime",
-   "claimant": "math_orchestrator",
-   "role": "math_orchestrator",
-   "package": "main",
-   "dispatch": "ctx_b536b02f1f08",
-   "session": "",
-   "since": "2026-12-13T22:20:23+00:00",
-   "by": "orca_session_id:780e853f-3455-4584-9749-1917388ad04a",
-   "note": "cross-package interface drafts from the readiness packets (coordinator assignment)"
   },
   {
    "node": "GE-S6-C",
