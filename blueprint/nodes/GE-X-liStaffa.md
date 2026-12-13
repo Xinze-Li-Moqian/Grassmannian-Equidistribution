@@ -22,13 +22,15 @@ external: true
 
 > “Let $M$ be a closed $2$-manifold. For a Baire-generic set of $C^\infty$ Riemannian metrics $g$ on $M$, there exists a set of closed geodesics that is equidistributed in $M$. Specifically, for every $g$ in the generic set, there exists a sequence $\{\gamma_i:S^1\to M\}$ of closed geodesics in $(M,g)$, such that for every $C^\infty$ function $f:M\to\mathbb R$ we have $\lim_{k\to\infty}\frac{\sum_{i=1}^k\int_{\gamma_i} f\,dL_g}{\sum_{i=1}^k L_g(\gamma_i)}=\frac{\int_M f\,d\mathrm{Vol}_g}{\mathrm{Vol}(M,g)}$.”
 
+For every closed smooth 2-manifold M there is a Baire-generic subset of smooth Riemannian metrics such that for each g in this subset there is a sequence (γᵢ:S¹→M)ᵢ≥₁ of closed g-geodesics for which, simultaneously for all f∈C∞(M;ℝ), the ratio (∑_{i=1}^k ∫_{γᵢ}f dL_g)/(∑_{i=1}^k L_g(γᵢ)) tends as k→∞ to (∫_M f dVol_g)/Vol_g(M).
+
 ## Conventions
 
-**Normalization.** No orientability restriction appears. Baire-generic means residual in the smooth topology. Use the periodic unit-speed lift of each parametrization and its entire positive length. Count the first n+1 terms from zero. The normalized area integral is the average. Extension to continuous tests is a separate argument.
+Use the C∞ topology on metrics. Baire-generic means containing a countable intersection of open dense sets. A closed geodesic is a nonconstant periodic geodesic, with length and integrals taken along its parametrization. The denominator sums lengths. No orientation, curvature or prime-orbit restriction is stated.
+
+**Project application outside the stub.** Choose unit-speed parametrizations retaining full lengths as marked periods. Extend the test class by uniform approximation on compact M since the normalized measures all have mass one. The assertion concerns cumulative base integrals only.
 
 Checked PDF SHA-256 `1392b9e97f480fc1a4c4f31b7a71e55744f62536042e60f4d9a89748802a980b`.
-
-The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D1-metric](GE-D1-metric.md), [GE-D1-curve](GE-D1-curve.md), [GE-D1-area](GE-D1-area.md).
 
@@ -71,6 +73,6 @@ def LiStaffa : Prop :=
 
 ## Open issues
 
-
+None concerning the cited statement. The project application remains to be verified separately.
 
 ## Review log

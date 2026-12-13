@@ -22,19 +22,15 @@ external: true
 
 > “Let $G_0$ be the set of $C^4$ riemannian metrics on $M$ such that • The $k$-jet of the Poincaré map of every closed geodesic of $g$ (and its multiples) belongs to $Q$. • All heteroclinic points of hyperbolic closed geodesics of $g$ are transversal. Then (i) $G_0$ contains a residual set in $R^k(M)$ for all $k\ge4$.”
 
-On any closed surface, possibly nonorientable, a $C^\infty$-residual
-set of metrics has transverse intersections of stable and unstable manifolds of hyperbolic closed orbits, including off-orbit homoclinics. Every
-closed geodesic and all its iterates have simple multipliers. At
-elliptic returns each multiplier $\lambda$ satisfies $\lambda^j\ne1$
-for $1\le j\le4$ and the first Birkhoff coefficient is nonzero.
+Let M be a closed smooth manifold of dimension n+1≥2. For every regularity k∈{4,5,…,∞}, in the Cᵏ topology on Rᵏ(M) there is a residual subset such that for every metric in it, every closed geodesic and every positive multiple has Poincaré 3-jet in Q, and every intersection of the weak stable and unstable manifolds of hyperbolic closed orbits is transverse.
 
 ## Conventions
 
-**Normalization.** Use k = ∞ as stated on p. 764, including iterates, and the orbit-intersection convention of pp. 763, 766–767. In dimension two the elliptic twist matrix has one entry. The conjugate pair satisfies the single-angle nonresonance condition. No entropy assertion is used.
+Theorem C(i), pp. 764 and 770. On pp. 768–770, Q consists of symplectic 3-jets fixing zero with simple eigenvalues. For the q conjugate pairs of unit multipliers choose ρⱼ=exp(2πiaⱼ), one per pair. Require ∏ρⱼ^νⱼ≠1 for each ν∈ℤ^q with 1≤∑|νⱼ|≤4. In the symplectic center coordinates of (4), Zⱼ=exp(2πi(aⱼ+∑βⱼₗ|zₗ|²))zⱼ modulo a remainder with zero 3-jet. Require det β≠0, vacuously for q=0. By pp. 763 and 767 the two orbits may coincide. At each intersection the two immersed tangent spaces span the ambient tangent space. Weak manifolds are unions over orbit phases of points converging synchronously in forward or backward time.
+
+**Project application outside the stub.** Take n=1 and k=∞. In the displayed phase convention α=2πa and b=4πβ converts the one-entry twist to α+b|z|²/2. Adjust the chart orientation consistently. Distinct eigenvalues for all powers exclude roots of unity. No entropy assertion is used.
 
 Checked PDF SHA-256 `6bfa8dfc42bebb98f9590907f4ec6f5e5a078b1b08cf18bf0ce8bd8a47731be0`.
-
-The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-jet](GE-D2-jet.md), [GE-D2-KS](GE-D2-KS.md), [GE-D1-metric](GE-D1-metric.md).
 
@@ -72,6 +68,6 @@ def External.Contreras : Prop :=
 
 ## Open issues
 
-
+Page 770 prints k-jet although Q is defined in the space of 3-jets and C⁴ metrics need only give C³ returns. Read membership via truncation to order three, consistent with the proof on p. 770 and the smooth case on p. 764. Confirm this reading in statement review.
 
 ## Review log

@@ -22,13 +22,15 @@ external: true
 
 > “Let $U$ be an open neighborhood of $0$ in the Banach space $E$, $f:U\to f(U)\subset E$ be a $C^k$ diffeomorphism, $1\le k\le\omega$, having $0$ as a hyperbolic fixed point, inducing the splitting $E=E^s\oplus E^u$. If $r>0$ is small enough, then $W^s_{\mathrm{loc},r}(0)$ is the graph of a $C^k$ map $w:E^s(r)\to E^u(r)$ such that $w(0)=0$ and $Dw(0)=0$.”
 
+Let E be a Banach space, U an open neighborhood of 0, f:U→f(U)⊂E a Cᵏ diffeomorphism onto an open set, k a positive integer, ∞ or ω, f(0)=0 and T=Df(0) hyperbolic. In an adapted norm there is r₀>0 such that for each 0<r≤r₀ the closed ball E(r) lies in U and there exists a Cᵏ map w:Eˢ(r)→Eᵘ(r) with w(0)=0 and Dw(0)=0. Its graph equals the set of p whose forward iterates are all defined, lie in E(r) for every j≥0 and converge to 0.
+
 ## Conventions
 
-**Normalization.** Use k = ω on the real plane with adapted maximum norm, closed balls and axes in stable, unstable order. For unstable graphs apply the theorem to the inverse.
+Hyperbolicity excludes unit-circle spectrum. Eˢ,Eᵘ are the spectral subspaces inside and outside the unit circle. Use an equivalent maximum norm on their sum with both T|Eˢ and T⁻¹|Eᵘ bounded by a common λ<1. The radii use closed balls, as in (2) and the definition preceding (4), p. 9. C^ω means analytic. The graph is {x+w(x)}.
+
+**Project application outside the stub.** Use the real plane with stable and unstable axes, k=ω, and restrict to a smaller open disk to avoid boundary regularity conventions. Apply the same result to the inverse for unstable graphs. This theorem addresses one map at a time.
 
 Checked PDF SHA-256 `853b0e19262d50c888e94a83be44d819791766060b0f4b4a5581bda522e0290e`.
-
-The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 ## Proof
 
@@ -60,6 +62,6 @@ def External.AbbondandoloMajer : Prop :=
 
 ## Open issues
 
-
+None concerning the cited statement. The project application remains to be verified separately.
 
 ## Review log
