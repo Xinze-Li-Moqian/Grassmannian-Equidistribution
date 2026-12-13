@@ -36,3 +36,32 @@ GE-S3-iterate, GE-S3-scale, GE-L2.7, GE-L2.9, GE-S2-Fourier, GE-S2-gap, GE-S6-nu
   704bdfd77 nodes rest on paper/sections only. Locators should cite paper/ for these.
 - GE-X-blpExpansion uses BLP's sesquilinear pairing while GE-S2-Fourier uses a bilinear one; state the translation.
 - GE-S2-WF-local's "no wavefront ⇒ analytic" has no source citation in the paper text.
+
+# Second and third batches (2026-12-13, coordinator)
+
+## External statements 0867198a1..61f6459bb
+Checked by a read-only subagent against the paper's citing sentences and consumers (the cited PDFs are not in the repo,
+so "checked PDF SHA" lines are unverified). Adopted (14): GE-X-contrerasOliveira, GE-X-blpSmoothProjection,
+GE-X-blpExpansion, GE-T2.8, GE-T2.10, GE-X-swCriterion, GE-X-swOperator, GE-X-greenLine, GE-X-liStaffa,
+GE-X-abbondandoloMajer, GE-X-morseTracking, GE-X-whitneyEmbedding, GE-X-whitneyApproximation, GE-S4-Bonahon; and the
+consumer edits to GE-S4-pair, GE-S4-density, GE-S2-generator.
+Returned (5):
+- GE-X-primeReturnPerturbation: the registered predicate claims the smooth-neighbourhood statement while the cited
+  Corollary 4.2 is C²; the bridge sits inside the external obligation. Keep the external node to the C² corollary; the
+  smooth step becomes internal (the proposed GE-S5-smoothReturn, below). Tie β to γ; do not quote (32) from inside a
+  proof as a cited fact; make the author name consistent with GE-S5-prime.
+- GE-T2.11: mark the 3-jet reading inline in the Statement (the quote says k-jet); align the truncation locator with
+  p. 768 as the paper says (02:150-151), or record the difference.
+- GE-X-blpSzego: the predicate assumes only modes 0, ±1 smooth, stronger than (4.1); fix the predicate or move the gap
+  out of the external statement; fix the locator (02:118-134 does not cite BLP's Szegő projector). Low priority: no
+  consumer.
+- GE-X-symplecticReturn: the cited text gives only that the linearized return is symplectic; move "P preserves this
+  restriction" for the nonlinear map to project application (paper 03:233-234) or quote support.
+- GE-S6-GB: Burrin Thm 6 may cover only oriented surfaces; record that, or state the oriented case and keep the descent
+  to nonorientable surfaces as an internal step. Use K_g = scalarCurvature/2 consistently with GE-S6-Hopf.
+
+## Doubt resolutions ce6edc6a2..53d0936c8
+Adopted: the routes for GE-S5-move and GE-T1.4 (doubts filled; frozen statements unchanged). GE-S5-move proof_inputs
+gain GE-S5-axis and GE-S2-cont. GE-S5-referenceLaw is not split out now (the selection lead may propose it).
+GE-S5-smoothReturn (geodesics, consumer GE-S5-prime) is accepted in principle as the internal smooth-return helper; the
+node is created when geodesics is staffed, replacing the GE-X-primeReturnPerturbation smooth claim.

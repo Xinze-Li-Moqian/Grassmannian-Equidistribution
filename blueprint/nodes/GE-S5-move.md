@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · overleaf/sections/05-selection.tex:31 · paper/sections/05-selection.tex:97-104 · paper/sections/05-selection.tex:211-214"
 package: selection
 statement_inputs: [GE-D2-ref, GE-D1-orbit, GE-D1-region, GE-D1-metric, GE-D1-flow, GE-D1-sphere]
-proof_inputs: [GE-S5-continue, GE-S6-empty]
+proof_inputs: [GE-S5-continue, GE-S6-empty, GE-S5-axis, GE-S2-cont]
 owner: unassigned
 interface_version: 1
 difficulty: hard
