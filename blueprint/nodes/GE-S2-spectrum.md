@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.simpleReturns_spectrum
+lean_module: GrassmannianYangyang.Frozen.Paper.SimpleSpectrum
 ---
 
 # GE-S2-spectrum: Simple iterates rule out roots of unity
@@ -46,6 +48,8 @@ nonzero scalar.
 Use [GE-X-symplecticReturn](GE-X-symplecticReturn.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:153-159.
 
 ## Lean correspondence
+
+Frozen statement candidate `GrassmannianYangyang.simpleReturns_spectrum` in `GrassmannianYangyang.Frozen.Paper.SimpleSpectrum` (surface dimension hypothesis `[Fact (Module.finrank ℝ B = 2)]` per GE-D2-return advisory A1, quantifying over `MarkedOrbit g` per advisory A2).
 
 Relative to registered literature inputs.
 

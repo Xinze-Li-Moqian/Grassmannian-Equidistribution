@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.KupkaSmale
+lean_module: GrassmannianYangyang.Frozen.Paper.KupkaSmale
 ---
 
 # GE-D2-KS: Weak branches and Kupka–Smale condition
@@ -39,13 +41,46 @@ Definition only. Check the stated convention and its consumer operations before 
 
 ## Lean correspondence
 
+Frozen statement candidate `GrassmannianYangyang.KupkaSmale` in `GrassmannianYangyang.Frozen.Paper.KupkaSmale`. Transparent `abbrev` reusing `GrassmannianEquidistribution.SmoothMetric.KupkaSmale` and publicly re-exporting `SimpleReturns`, `Nonresonant`, `TransverseIntersections`, `transverse`, and `HasTransverseHomoclinic`.
+
 Definition available in the existing library.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.KupkaSmale` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/KupkaSmale.lean:48` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.TransverseIntersections` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/KupkaSmale.lean:42` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.HasTransverseHomoclinic` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Homoclinic.lean:33` at `836d63c`.
 
+```lean consumer-uses
+noncomputable section
+open GrassmannianYangyang
+open scoped ContDiff Manifold
+universe u v
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B]
+  {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+
+example (g : SmoothMetric B M) (h : KupkaSmale g) (γ : MarkedOrbit g) (z : ℂ)
+    (hz : HasMultiplier g γ.point γ.period z) (n : ℕ) (hn : 0 < n) : z ^ n ≠ 1 :=
+  h.1 γ z hz n hn
+
+example (g : SmoothMetric B M) (h : KupkaSmale g) : g.TransverseIntersections :=
+  h.2
+
+example (g : SmoothMetric B M) (h : KupkaSmale g) (γ : MarkedOrbit g)
+    (hh : g.HyperbolicReturn γ.point γ.period) (q : UnitSphere g)
+    (hs : GrassmannianEquidistribution.Approaches (geodesicFlow g) γ.point q Filter.atTop)
+    (hu : GrassmannianEquidistribution.Approaches (geodesicFlow g) γ.point q Filter.atBot) :
+    g.transverse γ.point γ.point q :=
+  h.2 γ γ hh hh q hs hu
+
+example (g : SmoothMetric B M) (p : UnitSphere g) : Prop :=
+  g.HasTransverseHomoclinic p
+end
+```
+
 ## Open issues
+
+- [note] Carries GE-D2-return advisories A1/A2: all orbit clauses quantify over genuine `MarkedOrbit g` periods (A2); consumers concluding non-vacuity on surfaces carry `[Fact (Module.finrank ℝ B = 2)]` and `External.SymplecticReturn` (A1).
 
 
 

@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalSymplecticReturn
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalSymplecticReturn
 ---
 
 # GE-X-symplecticReturn: Contreras §2 pp. 766–767
@@ -39,6 +41,8 @@ See [GE-D2-return](GE-D2-return.md).
 Outline. Keep this theorem as a separate open literature obligation. Check the cited scope and its precise application independently.
 
 ## Lean correspondence
+
+Frozen external stub candidate `GrassmannianYangyang.externalSymplecticReturn` in `GrassmannianYangyang.Frozen.Paper.ExternalSymplecticReturn` (authorized by coordinator in `msg_5c5b8d6eb096`), matching `GrassmannianYangyang.Frozen.Paper.ExternalLiouville` and `GrassmannianEquidistribution.External.SymplecticReturn`.
 
 Registered external obligation. The strict predicate is a definition. Its external witness is unproved.
 

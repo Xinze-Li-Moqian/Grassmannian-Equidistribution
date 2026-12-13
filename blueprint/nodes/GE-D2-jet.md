@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.GenericJets
+lean_module: GrassmannianYangyang.Frozen.Paper.GenericJets
 ---
 
 # GE-D2-jet: Elliptic twist and simple spectra
@@ -37,13 +39,41 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
+Frozen statement candidate `GrassmannianYangyang.GenericJets` in `GrassmannianYangyang.Frozen.Paper.GenericJets`. Transparent `abbrev` reusing `GrassmannianEquidistribution.SmoothMetric.GenericJets` and publicly re-exporting `SymplecticDiskReturn`, `TwistJet`, and `SimpleReturns`.
+
 Definition available in the existing library.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.GenericJets` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Twist.lean:55` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.TwistJet` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Twist.lean:47` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.SymplecticDiskReturn` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Twist.lean:37` at `836d63c`.
 
+```lean consumer-uses
+noncomputable section
+open GrassmannianYangyang
+open scoped ContDiff Manifold
+universe u v
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B]
+  {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+
+example (g : SmoothMetric B M) (h : GenericJets g) (γ : MarkedOrbit g) :
+    ∃ a b : ℂ, HasMultiplier g γ.point γ.period a ∧
+      HasMultiplier g γ.point γ.period b ∧ a ≠ b :=
+  h.1 γ
+
+example (g : SmoothMetric B M) (h : GenericJets g) (γ : MarkedOrbit g)
+    (he : ∀ z : ℂ, HasMultiplier g γ.point γ.period z → z.im ≠ 0 ∧ ‖z‖ = 1) :
+    (∀ z : ℂ, HasMultiplier g γ.point γ.period z →
+      ∀ k : ℕ, 1 ≤ k → k ≤ 4 → z ^ k ≠ 1) ∧
+    g.TwistJet γ :=
+  h.2 γ he
+end
+```
+
 ## Open issues
+
+- [note] Carries GE-D2-return advisories A1/A2: quantifies over genuine `MarkedOrbit g` periods (A2), and `SimpleReturns` supplies explicit distinct `HasMultiplier` witnesses (excluding vacuity, A1). Contreras p. 768 normalization (`α = 2πa`, `b = 4πβ`, turns vs radians) to be checked by the independent statement reviewer.
 
 
 
