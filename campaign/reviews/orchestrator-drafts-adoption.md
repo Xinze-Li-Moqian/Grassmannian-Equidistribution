@@ -83,18 +83,18 @@ the set-approach convention for Wˢ/Wᵘ and Γ=Δ in transversality match 307-3
 normalisation (α=2πa, b=4πβ) is not checked against the PDF; it stays for the statement review. The orchestrator's claim
 on GE-D2-return is released for the dynamics lead.
 
-## 086c18e61..4d9d084b7 (12 commits, 29 nodes): decided
+## 086c18e61..4d9d084b7 (12 commits, 28 nodes): decided
 Read-only source checks by three built-in subagents (disjoint commit sets); spot checks by the coordinator (GE-D2-mode
 inputs, GE-S3-gap lines 46-52). Every decision is the coordinator's. External PDFs not opened: those citations stay
 unchecked until the statement reviews. No node is returned.
 
-### Adopted as they stand (12)
+### Adopted as they stand (9)
 GE-S3-realize, GE-S3-cluster, GE-S3-mark, GE-D4-push, GE-S4-first, GE-D5-conformal, GE-S5-prime, GE-S5-diagonal,
-GE-S1-disk, and (after the earlier return, now satisfied in the file by 0f81a15a5) the orientable case of GE-S1-nonpositive
-(its citation fix is below). GE-S5-prime's adopted helper mathematics (variation formula, Vandermonde independence) was
+GE-S1-disk. GE-S1-nonpositive now meets the earlier return (orientable case added in 0f81a15a5) but needs
+the citation fix below. GE-S5-prime's adopted helper mathematics (variation formula, Vandermonde independence) was
 checked; Contreras-Paternain Lemma 4.3 stays unchecked (external).
 
-### Adopted, with a fix requested (17), sent to the orchestrator
+### Adopted, with a fix requested (19 nodes in 17 items), sent to the orchestrator
 1. GE-D2-mode: add GE-D1-admissible to statement_inputs (no cycle).
 2. GE-D2-wave: label the SW B.2 criterion-as-definition a project adaptation (sentence, or variant: project); agreement
    with Hormander's WF_A is GE-X-swCriterion. Cite paper/sections/02-preliminaries.tex:80 for the inverse transpose.
