@@ -77,3 +77,5 @@ end
 
 
 ## Review log
+
+- 2026-12-13 | reviewer: ctx_822f0ef4ad4f | scope: statement | verdict: pass | campaign/reviews/geometry-radial-map-statement-v1.md
