@@ -66,6 +66,8 @@
 - Processed `msg_6cd05671c68e`, `msg_112473ee74d3`, `msg_cf4b7bdfc916`, `msg_465cbe8f7a2a` (coordinator accepted `measures` 9 nodes, `jacobi` 3 index nodes, and sketched `GE-S6-Hopf`): removed 4 completed rows from queue (4 open items remain).
 - Processed `msg_d8897756d8b3` (coordinator published `GE-S6-hopfIndex` expansion review) and `msg_d5fb123d3b47` (`Closing Lean drafts` at `452863c69`): removed `GE-S6-hopfIndex` from queue (3 open items remain) and logged drafts for digest.
 - Processed `msg_2d6224730220` (`GE-X-symplecticReturn statement FAIL`, `ctx_1da7bf969964`): `check-receipt` `3/3 ok`, sha256 verified, sent FAIL to `dynamics` lead and coordinator; logged `msg_f991a0c3e7d4` (`Quotient statement clarification`) for digest.
+- Processed `msg_e3ce9d39eb2c` (`GE-X-symplecticReturn` Option A/B interface proposal): queued #4 (Tier 3 `interface_change`) and forwarded to coordinator (`run:run_cef001381d97`).
+- Processed `msg_753539f783af` (`measures` `final_result`, 10/10 accepted): verified `lead-measures.md` sha256 at `278a3eef7e76`, queued #5, and forwarded to coordinator (`run:run_cef001381d97`).
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.

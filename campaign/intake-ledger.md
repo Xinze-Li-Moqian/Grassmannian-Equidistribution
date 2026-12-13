@@ -9,6 +9,8 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 | 1 | msg_3c0a9ce586da / msg_3e4256e9397e | conclusion | ready_for_review | GE-S6-glue, GE-S6-lower, GE-S6-sum, GE-S6-dense | 2026-12-13T23:33:40+00:00 | Acceptance PASS x4 unconditional (`ctx_ddebb33b4bd6`, candidate `8d08f5d3a98a`, `campaign/reviews/conclusion-four-proofs-acceptance.md`); `check-receipt` `16/16 ok`; forwarded to coordinator & review assistant. |
 | 2 | msg_13b8ee0b58c0 (1) | dynamics | ready_for_review | GE-D2-return | 2026-12-13T23:34:12+00:00 | `layer: paper` set at `d0100cad0b4a` (sha256 `9402e38d...` verified); request definition gate promotion (`formalized`, `accepted`); forwarded to coordinator. |
 | 3 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
+| 4 | msg_e3ce9d39eb2c | dynamics | interface_change | GE-X-symplecticReturn | 2026-12-13T23:37:25+00:00 | Reconcile `GE-X-symplecticReturn.md` Conventions after `ctx_1da7bf969964` FAIL (Option A: cite Lee Thm. 9.22 & Lem. 2.26 + Contreras vs Option B: split stub/rewrite); forwarded to coordinator. |
+| 5 | msg_753539f783af | measures | final_result | (all 10 measures nodes) | 2026-12-13T23:37:37+00:00 | 10/10 accepted; `campaign/checkpoints/lead-measures.md` at `278a3eef7e76` (sha256 `2483fc49...` verified); 11 workers/reviewers released; lead awaits release/reassignment; forwarded to coordinator. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -153,6 +155,8 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Checks:** `check-receipt`: `3 hash claims, 0 mismatches, 0 unchecked`; `git show 32e81f65...` sha256 verified.
   - **Action:** Sent FAIL to `dynamics` lead and coordinator (`run:run_cef001381d97`) (no reply to reviewer; not queued for freeze).
 - **2026-12-13 `msg_f991a0c3e7d4`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Quotient statement clarification` (`a6f3ef0aa` follow-up to `ee31678`; `GE-S6-quotient` needs review against GR pp. 19–20). Logged for digest.
+- **2026-12-13 `msg_e3ce9d39eb2c`** — From `dynamics` lead (`ctx_dad8d2deef0d`): `dynamics/literature interface proposal: reconcile GE-X-symplecticReturn Conventions after statement FAIL (ctx_1da7bf969964)` (Option A: document Contreras + Lee Thm. 9.22 & Lem. 2.26 in `GE-X-symplecticReturn.md`; Option B: split stub/rewrite). Queued #4 (Tier 3 `interface_change`) and forwarded to coordinator (`run:run_cef001381d97`).
+- **2026-12-13 `msg_753539f783af`** — From `measures` lead (`ctx_842d321192f9`): `[measures] final_result: package closed (10/10 accepted; close-out checkpoint 278a3eef7e76)` (`campaign/checkpoints/lead-measures.md` sha256 verified `2483fc49...`). Queued #5 and forwarded to coordinator (`run:run_cef001381d97`) for release/reassignment decision.
 
 ## Pending / Open Issues
 - `GE-X-symplecticReturn` statement FAIL (`msg_2d6224730220`, `campaign/reviews/dynamics-symplectic-return-statement-v1.md`): awaiting `dynamics` lead remediation and re-review.
