@@ -1,5 +1,5 @@
 {
-  "source": "../paper/main.pdf",
+  "source": "paper/main.pdf",
   "source_sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4",
   "source_files_sha256": {
     "overleaf/sections/01-introduction.tex": "f8f4ddac19432f9ef811b702c6cc794cfd9fb9a124d9aaa5e57ae05325410e40",
@@ -28,7 +28,7 @@
   "review": {
     "reviewer": "claude-opus-5-5 ctx_9328bd6bea25 (source re-check of ctx_3a175dae2004)",
     "verdict": "pass",
-    "report": "formalization_Yangyang/campaign/reviews/source-recheck-thm11-blueprint-ctx_9328bd6bea25.md"
+    "report": "campaign/reviews/source-recheck-thm11-blueprint-ctx_9328bd6bea25.md"
   },
   "items": [
     {

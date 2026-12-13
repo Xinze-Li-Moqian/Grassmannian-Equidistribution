@@ -163,6 +163,9 @@
       "allocation_process": "qrsh",
       "project_artifact_cache": "fresh"
     },
-    "notes": "Campaign project is formalization_Yangyang (separate from ../formalization, whose strict library allows no sorry). Run skill commands from this directory."
+    "notes": "Campaign Lake project is formalization_Yangyang (separate from formalization/, whose strict library allows no sorry). formalization.json, blueprint/ and campaign/ live at the repository root; run campaign_ops and integration_check from the root, check_blueprint from formalization_Yangyang with --root ../blueprint, and pass --lake-dir formalization_Yangyang to quality_report and remote_verify.",
+    "integration": {
+      "lake_dir": "formalization_Yangyang"
+    }
   }
 }
