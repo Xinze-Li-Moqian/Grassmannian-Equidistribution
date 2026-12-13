@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: generalized
 ml: []
+lean_target: GrassmannianYangyang.universalCoverMinimization
+lean_module: GrassmannianYangyang.Frozen.Paper.UniversalCoverMinimization
 ---
 
 # GE-S4-min: Global minimization on the universal cover
@@ -52,7 +54,9 @@ The source argument is located at paper/sections/04-currents.tex:60-65.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Candidate `GrassmannianYangyang.universalCoverMinimization` uses a simply connected Riemannian covering with the lifted metric specified by the local-isometry condition. Surjectivity and injectivity of the lifted exponential give exactly one radial geodesic segment between each pair of points, and the distance–norm identity makes that segment minimizing. The last clause gives the distance equality for every complete unit-speed geodesic.
+
+Strict library implementations of the exponential and distance components:
 
 - Import `GrassmannianEquidistribution.isCoveringMap_exp_of_no_conjugate` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/Nonconjugate.lean:62` at `836d63c`.
 - Import `GrassmannianEquidistribution.bijective_exp_on_cover` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/MinimizeLift.lean:32` at `836d63c`.

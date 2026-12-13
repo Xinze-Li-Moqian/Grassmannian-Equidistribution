@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.unnormalizedLiouville
+lean_module: GrassmannianYangyang.Frozen.Paper.UnnormalizedLiouville
 ---
 
 # GE-D4-mass: Unnormalized Liouville measure
@@ -35,9 +37,28 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
+Candidate `GrassmannianYangyang.unnormalizedLiouville` scales the frozen Liouville probability's `toFiniteMeasure` by the frozen area's `mass`. Its coercion to a measure is the area-scaled Liouville measure in paper/sections/04-currents.tex:130–134.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.unnormalizedLiouville` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Unnormalized.lean:29` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Module
+open scoped ContDiff Manifold GrassmannianEquidistribution.SmoothMetric
+open GrassmannianYangyang
+universe u v
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [Nonempty M]
+    (g : SmoothMetric B M)
+example : NNReal := (unnormalizedLiouville g).mass
+example : Measure (UnitSphere g) := (unnormalizedLiouville g : Measure (UnitSphere g))
+example (f : UnitSphere g → ℝ) : ℝ :=
+  ∫ z, f z ∂(unnormalizedLiouville g : Measure (UnitSphere g))
+end
+```
 
 ## Open issues
 
