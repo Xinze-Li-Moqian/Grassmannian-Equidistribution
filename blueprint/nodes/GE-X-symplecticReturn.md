@@ -1,7 +1,7 @@
 ---
 id: GE-X-symplecticReturn
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "Contreras §2 pp. 766–767 · overleaf/sections/02-preliminaries.tex:299-305 · paper/sections/02-preliminaries.tex:155-157 · paper/sections/03-conjugate-points.tex:231-237"
 package: literature
 statement_inputs: [GE-D2-return]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalSymplecticReturn
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalSymplecticReturn
+lean_fingerprint: n1:000000003044540c
 ---
 
 # GE-X-symplecticReturn: Contreras §2 pp. 766–767

@@ -1,7 +1,7 @@
 ---
 id: GE-T2.14
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "§2 thm:homoclinic (overleaf/sections/02-preliminaries.tex:350) · overleaf/sections/02-preliminaries.tex:349-354 · paper/sections/02-preliminaries.tex:161-166"
 package: dynamics
 statement_inputs: [GE-D2-KS, GE-D1-orbit, GE-D1-metric, GE-D1-sphere, GE-D1-flow]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.homoclinicPoint
 lean_module: GrassmannianYangyang.Frozen.Paper.HomoclinicPoint
+lean_fingerprint: n1:000000007f6cac65
 ---
 
 # GE-T2.14: Theorem 2.14 · Homoclinic point
