@@ -11,6 +11,8 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 | 3 | msg_4310ae12aca0 / msg_d92694b885e5 | measures | ready_for_review | GE-S2-cont, GE-S2-weak, GE-S2-graph, GE-S2-disint, GE-S2-generator, GE-L2.1 | 2026-12-13T23:26:44+00:00 | Acceptance PASS x6 (`ctx_f634db6d161c`, candidate `7b5a39ecc1f1`, committed `82e4d1061aa9`, `campaign/reviews/measures-acceptance-v1-limits.md`); `check-receipt` `23/0/14` (13 short paths verified by hand via `git show`); forwarded to coordinator & review assistant. |
 | 4 | msg_c9477f96af93 | conclusion | ready_for_review | GE-S6-Hopf | 2026-12-13T23:31:42+00:00 | Compiled provider & passing sketch audit at `5004085ed30b` (`formalization_Yangyang/.lake/logs/conclusion-hopf-sketch-receipt.txt`, `check-receipt` `2/2 ok`); request `sketched` promotion; forwarded to coordinator. |
 | 5 | msg_3c0a9ce586da / msg_3e4256e9397e | conclusion | ready_for_review | GE-S6-glue, GE-S6-lower, GE-S6-sum, GE-S6-dense | 2026-12-13T23:33:40+00:00 | Acceptance PASS x4 unconditional (`ctx_ddebb33b4bd6`, candidate `8d08f5d3a98a`, `campaign/reviews/conclusion-four-proofs-acceptance.md`); `check-receipt` `16/16 ok`; forwarded to coordinator & review assistant. |
+| 6 | msg_13b8ee0b58c0 (1) | dynamics | ready_for_review | GE-D2-return | 2026-12-13T23:34:12+00:00 | `layer: paper` set at `d0100cad0b4a` (sha256 `9402e38d...` verified); request definition gate promotion (`formalized`, `accepted`); forwarded to coordinator. |
+| 7 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -139,6 +141,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Checks:** `check-receipt` on `campaign/reviews/conclusion-four-proofs-acceptance.md`: `16 hash claims, 0 mismatches, 0 unchecked`; `shasum -a 256` verified.
   - **Action:** Queued #5 (`ready_for_review`) and forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`structworker_5640a494-775f-445b-bcfb-55ad773131c7`) (no reply to reviewer).
 - **2026-12-13 `msg_3e4256e9397e`** — From `conclusion` lead (`ctx_58bf1285d338`): `Canonical acceptance request: four conclusion proofs` (deduplicated into queue #5 with `msg_3c0a9ce586da`).
+- **2026-12-13 `msg_13b8ee0b58c0`** — From `dynamics` lead (`ctx_dad8d2deef0d`): `GE-D2-return` `layer: paper` set at `d0100cad0b4afeda03c671f3a8a3f8608d37c590` (sha256 verified `9402e38d...`) for definition gate promotion; also requests `+[GE-D1-flow, GE-D1-sphere]` on `GE-S2-spectrum, GE-L2.12, GE-S2-cross`. Queued #6 and #7 and forwarded to coordinator (`run:run_cef001381d97`).
 
 ## Pending / Open Issues
 (None yet.)

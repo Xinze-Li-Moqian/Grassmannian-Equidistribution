@@ -58,6 +58,7 @@
 - Processed `msg_66eaabedc939` (`Density Lean drafts` at `71bb56a14`): logged for digest.
 - Processed `msg_3c0a9ce586da` (`conclusion` 4-proof acceptance review PASS x4, `ctx_ddebb33b4bd6`): `check-receipt` `16/16 ok`, `shasum -a 256` verified, queued #5 and forwarded to coordinator and review assistant.
 - Processed `msg_3e4256e9397e` (`conclusion` lead canonical acceptance request for 4 proofs): deduplicated into queue #5.
+- Processed `msg_13b8ee0b58c0` (`dynamics` `GE-D2-return` `layer: paper` at `d0100cad0b4a` + `statement_inputs` edges on 3 nodes): sha256 verified, queued #6 & #7, forwarded to coordinator.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
