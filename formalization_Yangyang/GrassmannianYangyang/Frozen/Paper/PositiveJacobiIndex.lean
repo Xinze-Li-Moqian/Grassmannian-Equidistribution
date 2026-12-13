@@ -1,6 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.NormalIndex
+public import GrassmannianYangyang.Provider.Paper.PositiveJacobiIndex
 
 @[expose] public noncomputable section
 
@@ -22,6 +23,7 @@ theorem normalIndex_eq_of_positive_jacobi
     (jacobi : ∀ (t : ℝ), deriv (deriv j) t =
       -(g.scalarCurvature (baseProjection g (geodesicFlow g t z)) / 2) * j t)
     (b : ℝ → ℝ) (smoothTest : ContDiff ℝ ∞ b) (support : HasCompactSupport b) :
-    normalIndex g z b = ∫ t : ℝ, j t ^ 2 * (deriv (fun s ↦ b s / j s) t) ^ 2 := by sorry
+    normalIndex g z b = ∫ t : ℝ, j t ^ 2 * (deriv (fun s ↦ b s / j s) t) ^ 2 :=
+  Provider.normalIndex_eq_of_positive_jacobi g z j smooth positive jacobi b smoothTest support
 
 end GrassmannianYangyang

@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.normalIndex_eq_of_positive_jacobi
 lean_module: GrassmannianYangyang.Frozen.Paper.PositiveJacobiIndex
 lean_fingerprint: n1:0000000099b361b2
+provider_target: GrassmannianYangyang.Provider.normalIndex_eq_of_positive_jacobi
+provider_module: GrassmannianYangyang.Provider.Paper.PositiveJacobiIndex
+layer: paper
 ---
 
 # GE-S2-square: Positive solution identity
@@ -32,14 +35,35 @@ See [GE-D2-index](GE-D2-index.md).
 
 ## Proof
 
-Outline. Set u=b/j, compactly supported since j>0. Subtract j²(u′)² from the integrand. The remainder (j′²−Kj²)u²+2jj′uu′ equals (jj′u²)′ by the ODE, with zero boundary contribution.
+Outline. Divide the compact test by the positive Jacobi solution. The
+difference of the two integrands is the derivative of a compactly supported
+function, so its integral vanishes.
 
-The source argument is located at paper/sections/02-preliminaries.tex:62-69. Expansion is pending.
+### Step 1: Expand the normal index integrand
+
+Justification: Write $K=K_g\circ\gamma_z$ and $u=b/j$. Strict positivity
+makes $u$ C², and $u$ vanishes on the open complement of the support of $b$.
+The product rule for $b=ju$ gives
+$$
+(b')^2-Kb^2=j^2(u')^2+2jj'uu'+((j')^2-Kj^2)u^2.
+$$
+The last two terms equal $(jj'u^2)'$ because $j''=-Kj$.
+
+### Step 2: Integrate the total derivative
+
+Justification: The C¹ function $jj'u^2$ and its derivative are supported in
+the compact support of $b$. On a closed interval containing that support in
+its interior, the fundamental theorem gives zero integral for the derivative
+because the two endpoint values vanish. Outside the interval the derivative
+and both index integrands vanish. This gives the real-line equality.
+The pinned `index_eq_of_positive_jacobi` specializes to this integrand with
+the frozen test lowered from smooth to C¹.
 
 ## Lean correspondence
 
 Strict library implementation for the indicated claim or its stated specialization.
 
+- `GrassmannianYangyang.Provider.normalIndex_eq_of_positive_jacobi` applies the scalar identity to half the scalar curvature along the given orbit and lowers the smoothness of the compact test to C¹.
 - Import `GrassmannianEquidistribution.Microlocal.index_eq_of_positive_jacobi` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/IndexForm/Scalar.lean:42` at `836d63c`.
 
 ## Open issues

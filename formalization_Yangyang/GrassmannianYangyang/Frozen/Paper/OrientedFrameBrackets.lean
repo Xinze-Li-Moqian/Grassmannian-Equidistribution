@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation
+public import GrassmannianYangyang.Provider.Paper.OrientedFrameBrackets
 
 @[expose] public noncomputable section
 
@@ -43,6 +44,6 @@ theorem orientedFrameBrackets
         w ∈ transition.source →
         fderiv ℝ transition w (c.X e w) = d.X e (transition w) ∧
         fderiv ℝ transition w (c.H e w) = d.H e (transition w) ∧
-        fderiv ℝ transition w (V w) = V (transition w)) := by sorry
+        fderiv ℝ transition w (V w) = V (transition w)) := Provider.orientedFrameBrackets g
 
 end GrassmannianYangyang
