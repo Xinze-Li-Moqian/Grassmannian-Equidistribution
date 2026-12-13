@@ -70,3 +70,4 @@ Relative to registered literature inputs.
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_07e88afaa711 | scope: statement | verdict: pass | campaign/reviews/dynamics-wave3-statement-v1.md

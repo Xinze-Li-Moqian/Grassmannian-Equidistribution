@@ -85,3 +85,4 @@ end
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_fcb2a0432fd8 | scope: statement | verdict: fail | campaign/reviews/dynamics-ks-jet-statement-v1.md
+- 2026-12-13 | reviewer: ctx_07e88afaa711 | scope: statement | verdict: pass | campaign/reviews/dynamics-wave3-statement-v1.md

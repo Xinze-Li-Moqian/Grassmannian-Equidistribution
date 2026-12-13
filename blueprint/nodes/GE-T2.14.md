@@ -59,3 +59,4 @@ Relative to registered literature inputs.
 - [note] The registered strong-phase assertion implies the stated weak homoclinic existence. Transversality follows separately from the diagonal condition.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_07e88afaa711 | scope: statement | verdict: pass | campaign/reviews/dynamics-wave3-statement-v1.md
