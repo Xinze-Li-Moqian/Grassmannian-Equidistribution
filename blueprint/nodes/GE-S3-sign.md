@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · paper/sections/03-conjugate-points.tex:40-50"
 package: support
-statement_inputs: [GE-D2-mode]
+statement_inputs: [GE-D2-mode, GE-D1-admissible, GE-D2-index]
 proof_inputs: [GE-S3-regular, GE-S3-gap]
 owner: unassigned
 interface_version: 1

@@ -18,7 +18,7 @@ external: true
 
 ## Statement
 
-[Proposition 4.4](https://www.math.mcgill.ca/pprzytyc/ends.pdf#page=5). “The homotheties of the geodesic currents defined by closed geodesics on S are dense in C(S).” [Proposition 4.5](https://www.math.mcgill.ca/pprzytyc/ends.pdf#page=7) extends geometric intersection of closed geodesics to a continuous symmetric bilinear $i:\mathcal C(S)\times\mathcal C(S)\to\mathbb R_+$. Use the weak topology, nonnegative scaling, unoriented lifts with traversal multiplicity and ordered crossings, so each self-crossing counts twice.
+[Proposition 4.4](https://www.math.mcgill.ca/pprzytyc/ends.pdf#page=5). “The homotheties of the geodesic currents defined by closed geodesics on S are dense in C(S).” [Proposition 4.5](https://www.math.mcgill.ca/pprzytyc/ends.pdf#page=7) states “The function ‘intersection number’ defined on the set of closed geodesics on S extends to a continuous symmetric bilinear mapping $i:\mathcal C(S)\times\mathcal C(S)\to\mathbb R_+$.” Use the weak topology, nonnegative scaling, unoriented lifts with traversal multiplicity and ordered crossings, so each self-crossing counts twice.
 
 For a closed orientable hyperbolic surface, positive multiples of single closed curves are dense in currents. Intersection is continuous, symmetric and bilinear.
 

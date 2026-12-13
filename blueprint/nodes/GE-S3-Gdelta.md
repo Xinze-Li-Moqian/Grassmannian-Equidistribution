@@ -4,8 +4,8 @@ kind: step
 status: statement-specified
 source: "§3 thm:rigidity (overleaf/sections/01-introduction.tex:97) · paper/sections/03-conjugate-points.tex:331-345"
 package: density
-statement_inputs: [GE-D1-admissible, GE-D1-liouville]
-proof_inputs: [GE-S2-graph, GE-S2-cont]
+statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D2-radial]
+proof_inputs: [GE-S2-graph, GE-S2-cont, GE-S2-liouville]
 owner: unassigned
 interface_version: 1
 difficulty: hard

@@ -18,7 +18,7 @@ external: true
 
 ## Statement
 
-[Theorem 1.1](https://arxiv.org/pdf/1810.04579#page=1). “Consider a $(\lambda,C)$-quasi-geodesic $Q$ in a $\delta$-hyperbolic space $X$, and $G$ a geodesic segment between its endpoints.” Then $\mathrm{HD}(Q,G)\le92\lambda^2(C+\delta)$.
+[Theorem 1.1](https://arxiv.org/pdf/1810.04579#page=1). “Consider a $(\lambda,C)$-quasi-geodesic $Q$ in a $\delta$-hyperbolic space $X$, and $G$ a geodesic segment between its endpoints. Then the Hausdorff distance $\mathrm{HD}(Q,G)$ between $Q$ and $G$ satisfies $\mathrm{HD}(Q,G)\le92\lambda^2(C+\delta)$.”
 Here $Q=f([a,b])$, $\lambda\ge1$, $C\ge0$ and $\lambda^{-1}|x-y|-C\le d(f(x),f(y))\le\lambda|x-y|+C$. Use the Gromov product inequality $(x,z)_w\ge\min((x,y)_w,(y,z)_w)-\delta$ and two-sided Hausdorff distance.
 
 ## Conventions

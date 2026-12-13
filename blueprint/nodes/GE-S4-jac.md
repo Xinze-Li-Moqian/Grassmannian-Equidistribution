@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:288-315"
 package: angular
-statement_inputs: [GE-D1-flow]
+statement_inputs: [GE-D1-flow, GE-D1-base]
 proof_inputs: []
 owner: unassigned
 interface_version: 1

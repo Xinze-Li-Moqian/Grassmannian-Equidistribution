@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:347-357"
 package: angular
-statement_inputs: [GE-D1-angle, GE-D1-area]
+statement_inputs: [GE-D1-angle, GE-D1-area, GE-D1-flow]
 proof_inputs: [GE-S4-frame, GE-S4-sine, GE-S2-disint]
 owner: unassigned
 interface_version: 1
@@ -31,7 +31,9 @@ See [GE-D1-angle](GE-D1-angle.md), [GE-D1-area](GE-D1-area.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:325–355).
+Outline. Apply the probability disintegration to ν/A_g. Its conditional laws are unchanged when the base measure is rescaled to dA_g. After localization, use Lebesgue differentiation coefficient by coefficient with a summable majorant.
+
+Reference argument (paper/sections/04-currents.tex:325–355).
 
 ~~~tex
 We compute the limit also for singular conditional measures.

@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "§3 lem:analytic (overleaf/sections/03-conjugate-points.tex:74) · paper/sections/03-conjugate-points.tex:153-156"
 package: analytic
-statement_inputs: [GE-D2-wave, GE-D2-index]
+statement_inputs: [GE-D2-wave, GE-D2-index, GE-D2-mode]
 proof_inputs: [GE-S3-positive, GE-S2-square, GE-S2-WF-local]
 owner: unassigned
 interface_version: 1

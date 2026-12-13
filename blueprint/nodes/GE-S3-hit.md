@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · paper/sections/03-conjugate-points.tex:74-81"
 package: support
-statement_inputs: [GE-D1-orbit, GE-D2-index]
+statement_inputs: [GE-D1-orbit, GE-D2-index, GE-D1-sym, GE-D1-jacobi]
 proof_inputs: [GE-L2.3]
 owner: unassigned
 interface_version: 1
@@ -31,7 +31,9 @@ See [GE-D1-orbit](GE-D1-orbit.md), [GE-D2-index](GE-D2-index.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:74–81).
+Outline. An open set meeting the limit support has positive limit mass. Portmanteau gives positive mass along the subsequence eventually. Some time integral in a finite sum is positive, and reversal preserves the conjugate locus.
+
+Reference argument (paper/sections/03-conjugate-points.tex:74–81).
 
 ~~~tex
 Otherwise the length-weighted averages of the probabilities

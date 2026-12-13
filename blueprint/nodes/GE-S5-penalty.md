@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:158-170"
 package: selection
-statement_inputs: [GE-D5-conformal, GE-D4-length, GE-D1-area]
+statement_inputs: [GE-D5-conformal, GE-D4-length, GE-D1-area, GE-D4-curve]
 proof_inputs: [GE-S5-uniform, GE-L4.2, GE-S4-crofton]
 owner: unassigned
 interface_version: 1
