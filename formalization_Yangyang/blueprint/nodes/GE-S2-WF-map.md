@@ -10,7 +10,7 @@ owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
-ml: []
+ml: [GrassmannianEquidistribution.Microlocal.mem_chartAnalyticWaveFrontSet_iff_of_pullback]
 ---
 
 # GE-S2-WF-map: Analytic pullback covariance
@@ -27,7 +27,7 @@ See [GE-D2-wave](GE-D2-wave.md).
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/02-preliminaries.tex:249-256. Expansion is pending.
+Outline. Apply the strict chart equivalence to the local pullback identity and its inverse. The forward transform uses the adjoint of the inverse derivative. This proves the local diffeomorphism case of SW App. C p. 34.
 
 ## Lean correspondence
 

@@ -10,7 +10,7 @@ owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
-ml: []
+ml: [GrassmannianEquidistribution.Microlocal.isAnalyticDirection_iff_hasAnalyticCutoffs, GrassmannianEquidistribution.Microlocal.hasAnalyticRepresentative_of_no_waveFront]
 ---
 
 # GE-S2-WF-local: Local cutoff criterion and analytic regularity
@@ -27,7 +27,7 @@ See [GE-D2-wave](GE-D2-wave.md).
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/02-preliminaries.tex:249-258. Expansion is pending.
+Outline. Use the bounded-sequence definition of analytic directions in each chart. Pass to cutoff representatives and apply the analytic representative theorem to the empty fibre. SW §2.3 p. 9 and Proposition B.2 p. 33 are the source conventions. GE-X-swCriterion records the independent comparison used in the full Lemma 2.9.
 
 ## Lean correspondence
 

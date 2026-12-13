@@ -18,9 +18,19 @@ external: true
 
 ## Statement
 
+[Li–Staffa, 2205.13694v3, Theorem 1.1, pp. 1–2](https://arxiv.org/pdf/2205.13694v3#page=1)
+
+“Let $M$ be a closed 2-manifold. For a Baire-generic set of $C^\infty$ Riemannian metrics” there exists for each such metric one sequence of closed geodesics $\gamma_i:S^1\to M$ satisfying for every smooth real $f$
+$$\lim_{k\to\infty}\frac{\sum_{i=1}^k\int_{\gamma_i} f\,dL_g}{\sum_{i=1}^k L_g(\gamma_i)}
+=\frac{\int_M f\,d\mathrm{Vol}_g}{\mathrm{Vol}(M,g)}.$$
+
 Generic base equidistribution with smooth tests.
 
 ## Conventions
+
+**Normalization.** No orientability restriction appears. Baire-generic means residual in the smooth topology. Use the periodic unit-speed lift of each parametrization and its entire positive length. Count the first n+1 terms from zero. The normalized area integral is the average. Extension to continuous tests is a separate argument.
+
+Checked PDF SHA-256 `1392b9e97f480fc1a4c4f31b7a71e55744f62536042e60f4d9a89748802a980b`.
 
 Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
 

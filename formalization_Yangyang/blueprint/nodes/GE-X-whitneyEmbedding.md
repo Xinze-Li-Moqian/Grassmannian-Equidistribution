@@ -18,9 +18,17 @@ external: true
 
 ## Statement
 
+[Whitney, Annals 37 (1936), §8, Theorem 1, p. 654](https://people.math.osu.edu/davis.12/courses/6701/whitney36.pdf#page=11)
+
+“Any $C^r$-$m$-manifold ($r\ge1$ finite or infinite) is $C^r$-homeomorphic with an analytic manifold in Euclidean space $E_{2m+1}$.”
+
 Regular analytic model and embedding for a smooth compact surface.
 
 ## Conventions
+
+**Normalization.** Set r = ∞ and m = 2. Use the smooth diffeomorphism to the analytic model and the regular inclusion into real five-space. The model may be transported across universes.
+
+Checked PDF SHA-256 `6f8eae8b909c1f4499c4c1295d70bd103ed413b3ea3ff21fff3aac7ec83ef94d`.
 
 Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
 

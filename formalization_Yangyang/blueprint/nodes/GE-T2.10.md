@@ -18,6 +18,10 @@ external: true
 
 ## Statement
 
+[Strohmaier–Witten, 2302.02709v2, Proposition D.2, p. 36](https://arxiv.org/pdf/2302.02709v2#page=36)
+
+“Unique continuation holds across any hypersurface” for $u\in\mathcal D'(M)$ with $\mathrm{WF}_A(u)\cap(-\mathrm{WF}_A(u))=\varnothing$. In particular on connected $M$, vanishing on any nonempty open subset forces $u=0$.
+
 Let $Z$ be a connected real-analytic manifold and
 $u\in\mathcal D'(Z)$. If
 $$
@@ -26,6 +30,10 @@ $$
 and $u$ vanishes on a nonempty open subset of $Z$, then $u=0$ on $Z$.
 
 ## Conventions
+
+**Normalization.** Use only the connected real-analytic manifold consequence. Negation acts on covectors, keeping their basepoints fixed. No smooth wavefront substitute is used.
+
+Checked PDF SHA-256 `b04fe2d6e7f7b01f89daca0b2f125878fb6493dd25fb1e7919c09eafec1947cb`.
 
 Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
 

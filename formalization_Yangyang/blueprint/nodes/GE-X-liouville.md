@@ -9,7 +9,7 @@ proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: standard
-variant: source
+variant: project
 ml: []
 external: true
 ---
@@ -18,9 +18,19 @@ external: true
 
 ## Statement
 
+[Paternain–Salo–Uhlmann, 2022 author edition, §3.6, pp. 85–87 before Lemma 3.6.4](https://users.jyu.fi/~salomi/lecturenotes/GIP2D_driver.pdf#page=102)
+
+For $d\Sigma^{2n-1}=dV^n\wedge dS_x$, “the geodesic flow preserves $d\Sigma^{2n-1}$.” Equivalently $\mathcal L_Xd\Sigma^{2n-1}=0$.
+
 Invariance of the unnormalized Liouville density in the oriented case.
 
 ## Conventions
+
+**Normalization.** Use the oriented closed case and real continuous tests. Integrate with Riemannian area and fibre arclength. Dividing by the total mass 2π times area gives the probability used later.
+
+Checked PDF SHA-256 `58a266e9668ef2268ff14044c30f1975a029a76c8ca3e7479ef59ebebffd80e6`.
+
+Project substitute. The manuscript uses this standard fact without citing PSU. The author PDF supplies the independent reference.
 
 Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
 

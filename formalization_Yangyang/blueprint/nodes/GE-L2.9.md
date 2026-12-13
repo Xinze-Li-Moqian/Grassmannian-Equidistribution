@@ -5,7 +5,7 @@ status: scaffold
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:260-284 · paper/sections/02-preliminaries.tex:249-258"
 package: fourier
 statement_inputs: [GE-D2-wave]
-proof_inputs: [GE-S2-WF-local, GE-S2-WF-map, GE-S2-WF-X]
+proof_inputs: [GE-S2-WF-local, GE-S2-WF-map, GE-X-swCriterion, GE-X-swOperator]
 owner: unassigned
 interface_version: 1
 difficulty: standard
@@ -49,7 +49,7 @@ See [GE-D2-wave](GE-D2-wave.md).
 
 ## Proof
 
-Outline. Use [GE-S2-WF-local](GE-S2-WF-local.md), [GE-S2-WF-map](GE-S2-WF-map.md), [GE-S2-WF-X](GE-S2-WF-X.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:249-258.
+Outline. Use GE-X-swCriterion to identify the source convention with the chart sequence criterion, GE-S2-WF-local for regularity, GE-S2-WF-map for coordinate changes, and GE-X-swOperator with zero right hand side for general analytic operators.
 
 ## Lean correspondence
 
@@ -61,6 +61,6 @@ Partial. The cited declarations cover ingredients only.
 
 ## Open issues
 
-- [doubt] General homogeneous analytic differential operators exceed the vector-field case used in Lemma 3.3. SW B.2 and §2.3/App. C are distinct from the registered D.2.
+- [doubt] Verify the general analytic operator and wavefront convention against GE-X-swOperator and GE-X-swCriterion. The strict vector-field proof suffices for transport alone.
 
 ## Review log

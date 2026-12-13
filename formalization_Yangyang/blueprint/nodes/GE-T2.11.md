@@ -18,13 +18,21 @@ external: true
 
 ## Statement
 
+[Contreras, Annals 172 (2010), Theorem C(i), pp. 764, 769–770](https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n2-p01-p.pdf#page=11)
+
+For the $C^4$ metrics $\mathcal G_0$ whose return jets lie in $Q$ at every closed geodesic and multiple and whose hyperbolic heteroclinic intersections are transverse, “$\mathcal G_0$ contains a residual set in $\mathcal R^k(M)$ for all $k\ge4$.” The three conditions on $Q$ are simple spectrum, the order-four elementary condition on unit eigenvalues, and nonsingularity of the twist matrix.
+
 On any closed surface, possibly nonorientable, a $C^\infty$-residual
-set of metrics satisfies the above transversality condition. Every
+set of metrics has transverse intersections of stable and unstable manifolds of hyperbolic closed orbits, including off-orbit homoclinics. Every
 closed geodesic and all its iterates have simple multipliers. At
 elliptic returns each multiplier $\lambda$ satisfies $\lambda^j\ne1$
 for $1\le j\le4$ and the first Birkhoff coefficient is nonzero.
 
 ## Conventions
+
+**Normalization.** Use k = ∞ as stated on p. 764, including iterates, and the orbit-intersection convention of pp. 763, 766–767. In dimension two the elliptic twist matrix has one entry. The conjugate pair satisfies the single-angle nonresonance condition. No entropy assertion is used.
+
+Checked PDF SHA-256 `6bfa8dfc42bebb98f9590907f4ec6f5e5a078b1b08cf18bf0ce8bd8a47731be0`.
 
 Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
 

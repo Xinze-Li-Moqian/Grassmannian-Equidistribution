@@ -10,7 +10,7 @@ owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
-ml: []
+ml: [Bundle.ContMDiffRiemannianMetric.exists_hyperbolicMetric_metric_eq_rescale]
 ---
 
 # GE-S4-hyp: Auxiliary hyperbolic model
@@ -27,7 +27,7 @@ See [GE-D4-chi](GE-D4-chi.md), [GE-D1-metric](GE-D1-metric.md).
 
 ## Proof
 
-Outline. Use [GE-S6-GB](GE-S6-GB.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:9-13.
+Outline. Apply GE-S6-GB to a smooth metric. Negative Euler characteristic gives negative total scalar curvature. Convert through WithMetric.integral_comp_ofWithMetric and apply Bundle.ContMDiffRiemannianMetric.exists_hyperbolicMetric_metric_eq_rescale at dimension two. Lift the complete hyperbolic metric and use geodesic polar coordinates with angular coefficient sinh r to identify the simply connected cover. Deck isometries then act on the ideal circle.
 
 ## Lean correspondence
 

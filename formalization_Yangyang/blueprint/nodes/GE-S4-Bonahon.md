@@ -1,25 +1,30 @@
 ---
 id: GE-S4-Bonahon
-kind: step
+kind: theorem
 status: scaffold
-source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:24-29"
+source: "paper/references.tex Bonahon · Irmer–Przytycki–Tapie translation, Props. 4.4–4.5 pp. 5, 7 · paper/sections/04-currents.tex:24-29"
 package: currents
 statement_inputs: [GE-D4-curve, GE-D4-intersection]
-proof_inputs: [GE-S4-domain]
+proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: research
 variant: source
 ml: []
+external: true
 ---
 
 # GE-S4-Bonahon: Bonahon density and intersection on oriented surfaces
 
 ## Statement
 
+[Proposition 4.4](https://www.math.mcgill.ca/pprzytyc/ends.pdf#page=5). “The homotheties of the geodesic currents defined by closed geodesics on S are dense in C(S).” [Proposition 4.5](https://www.math.mcgill.ca/pprzytyc/ends.pdf#page=7) extends geometric intersection of closed geodesics to a continuous symmetric bilinear $i:\mathcal C(S)\times\mathcal C(S)\to\mathbb R_+$. Use the weak topology, nonnegative scaling, unoriented lifts with traversal multiplicity and ordered crossings, so each self-crossing counts twice.
+
 For a closed orientable hyperbolic surface, positive multiples of single closed curves are dense in currents. Intersection is continuous, symmetric and bilinear.
 
 ## Conventions
+
+Checked PDF SHA-256 `254f7cee5368c264cba56741662f3f1c38ee33c91d87fc9403888f6dd9454219`.
 
 For surface statements take M closed, connected and smooth of real dimension two. Assume χ(M)<0. Use one boundary circle, unordered endpoint pairs and ordered pairs of lines. L_g has mass A_g.
 
@@ -27,11 +32,11 @@ See [GE-D4-curve](GE-D4-curve.md), [GE-D4-intersection](GE-D4-intersection.md).
 
 ## Proof
 
-Outline. The reference appeals to the oriented density and continuity theorems. Supply a proof or an exact approved external interface. The domain conventions alone do not suffice.
+Outline. External input on the oriented model. GE-S4-pair applies GE-S4-domain for the quotient convention and the covering argument stays downstream.
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+New external obligation in the campaign. This extends the registry used by the older reductions.
 
 ## Open issues
 

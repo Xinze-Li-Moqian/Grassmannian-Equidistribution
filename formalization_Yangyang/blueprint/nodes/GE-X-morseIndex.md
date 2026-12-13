@@ -9,7 +9,7 @@ proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: standard
-variant: source
+variant: project
 ml: []
 external: true
 ---
@@ -18,9 +18,19 @@ external: true
 
 ## Statement
 
+[Paternain–Salo–Uhlmann, 2022 author edition, Definition 3.7.14 p. 97 and Theorem 3.7.18 pp. 99–100](https://users.jyu.fi/~salomi/lecturenotes/GIP2D_driver.pdf#page=115)
+
+For a geodesic segment on $[a,b]$ the conjugate times $a<t_j\le b$ to $a$ are finite in number. Writing $m_j$ for the dimension of Jacobi fields vanishing at $a,t_j$, the index is $\sum_{t_j<b}m_j$ and the nonpositive index is $\sum_{t_j\le b}m_j$.
+
 Sign of the two-component Dirichlet segment index with conjugate times strictly before the endpoint.
 
 ## Conventions
+
+**Normalization.** Use the sign of the first index only. A parallel orthonormal frame converts the Dirichlet H¹ vector fields into two components on a unit-speed segment. A conjugate endpoint alone contributes no negative direction.
+
+Checked PDF SHA-256 `58a266e9668ef2268ff14044c30f1975a029a76c8ca3e7479ef59ebebffd80e6`.
+
+Project substitute. The manuscript uses this standard fact without citing PSU. The author PDF supplies the independent reference.
 
 Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
 

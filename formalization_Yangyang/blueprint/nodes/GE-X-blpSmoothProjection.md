@@ -18,9 +18,17 @@ external: true
 
 ## Statement
 
+[BLP, 2301.07391v3, §2.1.2, (2.4)–(2.5), p. 8](https://arxiv.org/pdf/2301.07391v3#page=8)
+
+On a closed oriented surface, $f\in C^\infty(SM)$ decomposes orthogonally as $\sum_{k\in\mathbb Z}f_k$, $f_k\in C^\infty(M,\Omega_k)$, where $\Omega_k(x)=\ker(V-ik)$ on the smooth functions of the fibre. The projector is $\pi_k^*\pi_{k*}$.
+
 The dual mode of each smooth test is smooth.
 
 ## Conventions
+
+**Normalization.** Use the embedded smooth mode as a function on SM. In bilinear distribution pairing the dual test has opposite mode, obtained by replacing k with −k. Use probability Haar measure on each fibre.
+
+Checked PDF SHA-256 `897afa2d1b5176f5194d1662d98d43592178cf92311795536bd84e382e2cb774`.
 
 Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
 

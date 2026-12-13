@@ -18,6 +18,10 @@ external: true
 
 ## Statement
 
+[BLP, 2301.07391v3, Corollary 4.2, p. 17](https://arxiv.org/pdf/2301.07391v3#page=17)
+
+For an invariant distribution on $SM$ with $u_0+u_1\in C^\infty(M,\Omega_0\oplus\Omega_1)$, “the singular support of $u$ is a closed invariant set in $SM$ free of conjugate points.”
+
 Let $(M,g)$ be a closed oriented Riemannian surface. If
 $u\in\mathcal D'(S_gM)$ satisfies $Xu=0$ and its modes $u_0,u_1$
 are smooth, then $\mathrm{sing\,supp} u$ is a closed invariant set and
@@ -25,6 +29,10 @@ $\gamma_{x,v}$ has no conjugate points for every
 $(x,v)\in\mathrm{sing\,supp} u$.
 
 ## Conventions
+
+**Normalization.** Use the smooth singular support, the full geodesic through each of its points and the two components of the smooth direct sum separately. The base is closed and oriented.
+
+Checked PDF SHA-256 `897afa2d1b5176f5194d1662d98d43592178cf92311795536bd84e382e2cb774`.
 
 Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
 

@@ -10,7 +10,7 @@ owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
-ml: []
+ml: [GrassmannianEquidistribution.Microlocal.SolvesAnalyticTransport.characteristic]
 ---
 
 # GE-S2-WF-X: Transport characteristic set
@@ -27,7 +27,7 @@ See [GE-D2-wave](GE-D2-wave.md), [GE-D1-flow](GE-D1-flow.md).
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/03-conjugate-points.tex:144-147. Expansion is pending.
+Outline. Localize the X equation with analytic coefficients in each chart. Apply the strict characteristic theorem to annihilate the field. This proves the first-order homogeneous case of SW App. C p. 35 directly.
 
 ## Lean correspondence
 

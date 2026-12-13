@@ -18,9 +18,17 @@ external: true
 
 ## Statement
 
+[BLP, 2301.07391v3, §2.1.2 after (2.5), p. 8](https://arxiv.org/pdf/2301.07391v3#page=8)
+
+For $u\in\mathcal D'(SM)$, $u=\sum_{k\in\mathbb Z}u_k$ distributionally, $u_k\in\mathcal D'(M,\Omega_k)\subset\mathcal D'(SM)$. The authors write $\langle u_k,\phi\rangle=\langle u,\phi_k\rangle$ for smooth tests.
+
 The symmetric Fourier expansion of a distribution converges on each smooth test.
 
 ## Conventions
+
+**Normalization.** The project uses complex-linear testing with negative phase for coefficients. Convert the dual pairing to opposite test mode and take symmetric partial sums on each test. No pointwise convergence is implied.
+
+Checked PDF SHA-256 `897afa2d1b5176f5194d1662d98d43592178cf92311795536bd84e382e2cb774`.
 
 Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
 

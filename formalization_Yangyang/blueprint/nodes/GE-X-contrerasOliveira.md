@@ -18,9 +18,17 @@ external: true
 
 ## Statement
 
+[Contreras–Oliveira, 2205.14848v2, Theorem A and definitions, p. 2](https://arxiv.org/pdf/2205.14848v2#page=2)
+
+For a Kupka–Smale metric on a closed surface every hyperbolic closed geodesic has homoclinics in every component of each of $W^s(\dot\gamma)\setminus\dot\gamma$ and $W^u(\dot\gamma)\setminus\dot\gamma$, and $\overline{W^s(\dot\gamma)}=\overline{W^u(\dot\gamma)}$. The authors define $W^{s,u}(z)=\{w:\lim_{t\to\pm\infty}d(\varphi_t w,\varphi_t z)=0\}$ and $W^{s,u}(A)=\bigcup_{a\in A}W^{s,u}(a)$.
+
 Off-orbit homoclinic existence via asymptotic phases on an oriented smooth Kupka–Smale surface.
 
 ## Conventions
+
+**Normalization.** Choose an off-orbit homoclinic q. Membership in the two unions gives two points $\varphi_{s_+}z,\varphi_{s_-}z$ on the marked orbit. The displayed limits are exactly the two asymptotic phases, which may differ. This follows from the authors’ definitions without a separate phase theorem. Restrict to smooth oriented surfaces and drop the closure and component conclusions. Transversality comes from Kupka–Smale.
+
+Checked PDF SHA-256 `afb8242a98a8e03c2c03d6c3c64dc655fd410af33479cbd26fed02c207049dff`.
 
 Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
 

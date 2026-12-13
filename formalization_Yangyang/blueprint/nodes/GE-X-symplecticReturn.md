@@ -18,9 +18,17 @@ external: true
 
 ## Statement
 
+[Contreras, Annals 172 (2010), §2, pp. 766–767](https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n2-p01-p.pdf#page=8)
+
+The geodesic flow preserves $\omega=d\lambda$. On the chosen transverse section with $T_\theta\Sigma=N(\theta)$ the derivative of the Poincaré map is symplectic on $N(\theta)$.
+
 Symplectic linearization at a marked return, including iterates. This does not supply the full nonlinear jet.
 
 ## Conventions
+
+**Normalization.** Use a smooth local flow box, the time correction with value the marked period, and the induced nonzero alternating form on the transverse plane. Its preservation gives determinant one. Compositions handle iterates, with no generic-jet hypothesis.
+
+Checked PDF SHA-256 `6bfa8dfc42bebb98f9590907f4ec6f5e5a078b1b08cf18bf0ce8bd8a47731be0`.
 
 Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
 

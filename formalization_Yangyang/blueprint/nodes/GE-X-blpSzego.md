@@ -9,7 +9,7 @@ proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: standard
-variant: source
+variant: project
 ml: []
 external: true
 ---
@@ -18,9 +18,19 @@ external: true
 
 ## Statement
 
+[BLP, 2301.07391v3, Definition 2.3 and (2.8), p. 9, also (4.1), p. 16](https://arxiv.org/pdf/2301.07391v3#page=9)
+
+The projector $S$ retains modes $k\ge0$. The commutator identity is $[S,X]f=\eta_+ f_{-1}-\eta_- f_0$. [Equation (4.1)](https://arxiv.org/pdf/2301.07391v3#page=16) gives $(X+\pi^*\phi)Su=S(X+\pi^*\phi)u+\eta_-u_0-\eta_+u_{-1}$.
+
 Szegő identity for an invariant distribution with smooth modes 0, −1 and 1.
 
 ## Conventions
+
+**Normalization.** Set the potential to zero and Xu = 0, assume smooth low modes and write X acting by negative transpose. The source proof of the project application uses Fourier support instead.
+
+Checked PDF SHA-256 `897afa2d1b5176f5194d1662d98d43592178cf92311795536bd84e382e2cb774`.
+
+Optional project substitute for the elementary mode argument. GE-S2-Szego uses GE-S2-Fourier instead.
 
 Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
 
