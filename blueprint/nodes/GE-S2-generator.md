@@ -23,6 +23,8 @@ For any finite ν on Y, (∀ smooth φ, ∫X_gφ dν=0) iff (φ_t^g)∗ν=ν for
 
 ## Conventions
 
+For the limit clause fix Y and take finite positive νₙ ⇀ ν with ∫Xₙφ dνₙ=0 and Xₙφ → Xφ uniformly for each smooth φ. Then ν is invariant under the complete smooth flow of X.
+
 Identify Y=S_{g_*}M with S_gM by R_g(x,v)=(x,v/|v|_g). Write π for projection, ι for reversal, A_g for total area, m_g for Liouville probability and P_g for invariant, reversal-symmetric probabilities projecting to dA_g/A_g.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
@@ -31,7 +33,9 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D2-radial](GE-D2-radial.md).
 
 ## Proof
 
-Outline. Differentiate ∫φ∘φ_t^g dν on compact time intervals. The derivative integrates X_g applied to a smooth test, hence vanishes. Smooth density gives equality on continuous tests. Conversely differentiate at zero.
+Outline. The masses converge by testing 1. Bound the generator replacement error by νₙ(Y)‖Xₙφ−Xφ‖∞, then test weak convergence on Xφ. For the reverse implication from stationarity use X(φ∘Φₜ)=(Xφ)∘Φₜ by the group law. Compactness bounds all difference quotients locally uniformly in time.
+
+Differentiate ∫φ∘φ_t^g dν on compact time intervals. The derivative integrates X_g applied to a smooth test, hence vanishes. Smooth density gives equality on continuous tests. Conversely differentiate at zero.
 
 The source argument is located at overleaf/sections/02-preliminaries.tex:141-144.
 
@@ -44,6 +48,6 @@ Partial. The cited declarations cover ingredients only.
 
 ## Open issues
 
-- [doubt] The strict closed-graph route instead passes finite time maps to the limit. The full converse in this formulation remains separate.
+The separate finite-time proof of GE-S2-closed does not require this equivalence.
 
 ## Review log
