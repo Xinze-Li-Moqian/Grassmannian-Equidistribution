@@ -9,7 +9,7 @@ proof_inputs: [GE-L5.2]
 owner: unassigned
 interface_version: 1
 difficulty: hard
-variant: generalized
+variant: source
 ml: []
 ---
 
