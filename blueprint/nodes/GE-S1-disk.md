@@ -31,7 +31,9 @@ See [GE-D1-metric](GE-D1-metric.md), [GE-D1-flow](GE-D1-flow.md), [GE-D1-orbit](
 
 ## Proof
 
-Outline. Apply the continuity-set criterion. The boundary is contained in fibres over the disk boundary and the two angular endpoint graphs. Area and angular probability respectively annihilate these sets.
+Outline. In the interior of D the frame identifies the line bundle with a product, so only angles in ∂I can be boundary points there. Over the exterior of the closure there are none. Smooth boundary arcs have zero area by local straightening and absolute continuity of the area density. Thus π⁻¹(∂D) is Λ_g-null. On each interior fibre ∂I is finite and has zero dθ/π mass, so disintegration kills the remaining frontier even if the frame does not extend to the boundary. The continuity-set theorem now applies to the full-length cumulative line laws (paper/sections/01-introduction.tex:47–53).
+
+Apply the continuity-set criterion. The boundary is contained in fibres over the disk boundary and the two angular endpoint graphs. Area and angular probability respectively annihilate these sets.
 
 Use [GE-S1-frame](GE-S1-frame.md) for this implication. The detailed argument is located at paper/sections/01-introduction.tex:47-53.
 

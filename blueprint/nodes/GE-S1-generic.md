@@ -23,6 +23,8 @@ For each metric in this residual set the same sequence works simultaneously for 
 
 ## Conventions
 
+Choose the sequence once after choosing the metric, before any test. Arclength parametrization keeps each full traversal, including powers and repetitions. Reindex the first k≥1 terms as 0 through k−1. Uniform approximation costs at most twice the supremum error independently of k because both normalized laws have mass one (Li–Staffa Thm. 1.1 pp. 1–2, paper/sections/01-introduction.tex:47–58 and paper/sections/06-conclusion.tex:18–23).
+
 Let T_j>0 be marked unit-speed periods. Cumulative laws divide the sum of time integrals through j=N by ∑_{j≤N}T_j. The line space identifies v and −v. The line law Λ_g is the image of Liouville probability.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
