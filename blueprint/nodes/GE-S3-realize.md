@@ -1,7 +1,7 @@
 ---
 id: GE-S3-realize
 kind: step
-status: scaffold
+status: statement-specified
 source: "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:167-170 · paper/sections/02-preliminaries.tex:106-134"
 package: analytic
 statement_inputs: [GE-D1-admissible, GE-D2-wave, GE-D2-mode]
@@ -19,7 +19,11 @@ ml: []
 
 Take the strictly positive part of μ−m_g. In analytic angular charts its mode densities are uniformly bounded, and weak transport gives the analytic wavefront bound and regularity near the marked orbit.
 
+For μ∈P_g the positive part u has coefficients bounded by one, Xu=0 and u is analytic on a neighborhood of any periodic orbit admitting a negative test.
+
 ## Conventions
+
+Use analytic oriented angular charts on the closed real-analytic surface, V=∂θ and X the geodesic generator. For the wavefront bound u is invariant with expansion ∑_{k≥1}a_k(x)e^{ikθ} and coefficients uniformly bounded in L∞ on each compact base patch. WF_A excludes zero covectors.
 
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.
 
@@ -27,7 +31,17 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D2-wave](GE-D2-wave.md), [GE-D2
 
 ## Proof
 
-Outline. Use [GE-L2.6](GE-L2.6.md), [GE-L3.3](GE-L3.3.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:106-134.
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:167–171).
+
+~~~tex
+For $\mu\in\mathcal P_g$ form $u$ as in \eqref{eq:positive-modes}.
+Lemma~\ref{lem:analytic} makes $u$ analytic near $\Gamma$. It is
+analytic on the flow saturation of this neighborhood, since flow
+maps are analytic and preserve $u$ as a distribution. Invariance
+is therefore a pointwise identity there. Write $c$ for the value
+~~~
+
+Use [GE-L2.6](GE-L2.6.md), [GE-L3.3](GE-L3.3.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:106-134.
 
 ## Lean correspondence
 

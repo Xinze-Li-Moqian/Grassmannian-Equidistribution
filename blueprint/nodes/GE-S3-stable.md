@@ -1,7 +1,7 @@
 ---
 id: GE-S3-stable
 kind: step
-status: scaffold
+status: statement-specified
 source: "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:176-181"
 package: analytic
 statement_inputs: [GE-D2-return, GE-D2-KS]
@@ -19,7 +19,11 @@ ml: []
 
 At the hyperbolic orbit pass to a regular analytic section with saddle return and straighten its analytic stable curve.
 
+At each mark of a hyperbolic periodic orbit there is an analytic transverse chart with return fixed point (0,0) and local stable curve y=0.|Reference argument (paper/sections/03-conjugate-points.tex:176–181).@@@@~~~tex@@Take an analytic transverse section $\Sigma$ through $p\in\Gamma$.@@Its local return is analytic by the implicit function theorem.@@By the analytic stable manifold theorem@@\cite[Theorem~3.1]{AbbondandoloMajer}, choose analytic coordinates@@on $\Sigma$ with $p=(0,0)$ and the local stable curve given by@@$y=0$. If the germ of $u
+
 ## Conventions
+
+Use analytic oriented angular charts on the closed real-analytic surface, V=∂θ and X the geodesic generator. For the wavefront bound u is invariant with expansion ∑_{k≥1}a_k(x)e^{ikθ} and coefficients uniformly bounded in L∞ on each compact base patch. WF_A excludes zero covectors.
 
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.
 
@@ -27,7 +31,10 @@ See [GE-D2-return](GE-D2-return.md), [GE-D2-KS](GE-D2-KS.md).
 
 ## Proof
 
-Outline. Use [GE-X-abbondandoloMajer](GE-X-abbondandoloMajer.md), [GE-X-symplecticReturn](GE-X-symplecticReturn.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:176-181.
+Outline. _\Sigma-c$ at $p$ is nonzero, its
+~~~
+
+Use [GE-X-abbondandoloMajer](GE-X-abbondandoloMajer.md), [GE-X-symplecticReturn](GE-X-symplecticReturn.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:176-181.
 
 ## Lean correspondence
 

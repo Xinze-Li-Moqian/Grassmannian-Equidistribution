@@ -1,7 +1,7 @@
 ---
 id: GE-S3-positive
 kind: step
-status: scaffold
+status: statement-specified
 source: "§3 lem:analytic (overleaf/sections/03-conjugate-points.tex:74) · paper/sections/03-conjugate-points.tex:144-151"
 package: analytic
 statement_inputs: [GE-D2-wave, GE-D1-flow]
@@ -19,7 +19,11 @@ ml: []
 
 Analytic transport invariance gives ξ(X)=0 and j(t)=ξₜ(V)≥0 for all t. A zero forces j′=0 there, impossible for a nonzero characteristic covector.
 
+For every (z,ξ)∈WF_A(u) one has ξ(X_z)=0 and ξ_t(V)>0 for every real t under inverse-transpose flow transport.
+
 ## Conventions
+
+Use analytic oriented angular charts on the closed real-analytic surface, V=∂θ and X the geodesic generator. For the wavefront bound u is invariant with expansion ∑_{k≥1}a_k(x)e^{ikθ} and coefficients uniformly bounded in L∞ on each compact base patch. WF_A excludes zero covectors.
 
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.
 
@@ -27,7 +31,20 @@ See [GE-D2-wave](GE-D2-wave.md), [GE-D1-flow](GE-D1-flow.md).
 
 ## Proof
 
-Outline. Use the pullback clause of GE-L2.9 for the analytic flow maps, the direct vector-field characteristic proof GE-S2-WF-X, then GE-S3-cone and the GE-L2.5 Jacobi transport formula. This uses no general PDE beyond transport.
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:144–151).
+
+~~~tex
+Analytic elliptic regularity for $X$ gives
+$\WF_A(u)\subset\{\xi(X)=0\}$. Since each $\varphi_t^g$ is an
+analytic diffeomorphism and $(\varphi_t^g)^*u=u$, covariance makes
+$\WF_A(u)$ invariant under cotangent transport. For
+$(z,\xi)\in\WF_A(u)$ take $\xi_t$ and $j(t)=\xi_t(V)$ as in
+Section~\ref{sec:fourier}. Then $j$ is a nonnegative Jacobi solution
+and cannot vanish together with its derivative. A zero would be a
+minimum, so $j>0$. This proves \eqref{eq:wavefront}.
+~~~
+
+Use the pullback clause of GE-L2.9 for the analytic flow maps, the direct vector-field characteristic proof GE-S2-WF-X, then GE-S3-cone and the GE-L2.5 Jacobi transport formula. This uses no general PDE beyond transport.
 
 ## Lean correspondence
 
