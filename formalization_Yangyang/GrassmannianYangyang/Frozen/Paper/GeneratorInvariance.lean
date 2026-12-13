@@ -6,6 +6,7 @@ public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.GeneratorInvariance
 
 @[expose] public noncomputable section
 
@@ -49,6 +50,7 @@ theorem generatorInvariance
           (fun z : UnitSphere r ↦
             deriv (fun t : ℝ ↦
               F ((radial g r).conjFlow (geodesicFlow g) t z).val) 0) atTop) →
-      ∀ (t : ℝ), ν₀.map ((radial g r).conjFlow (geodesicFlow g) t) = ν₀) := by sorry
+      ∀ (t : ℝ), ν₀.map ((radial g r).conjFlow (geodesicFlow g) t) = ν₀) :=
+  Provider.generatorInvariance r g
 
 end GrassmannianYangyang

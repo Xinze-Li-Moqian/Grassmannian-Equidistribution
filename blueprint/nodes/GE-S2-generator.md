@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.generatorInvariance
 lean_module: GrassmannianYangyang.Frozen.Paper.GeneratorInvariance
+provider_target: GrassmannianYangyang.Provider.generatorInvariance
+provider_module: GrassmannianYangyang.Provider.Paper.GeneratorInvariance
+layer: paper
 lean_fingerprint: n1:0000000084125604
 ---
 
@@ -36,11 +39,29 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D2-radial](GE-D2-radial.md).
 
 ## Proof
 
-Outline. The masses converge by testing 1. Bound the generator replacement error by νₙ(Y)‖Xₙφ−Xφ‖∞, then test weak convergence on Xφ. For the reverse implication from stationarity use X(φ∘Φₜ)=(Xφ)∘Φₜ by the group law. Compactness bounds all difference quotients locally uniformly in time.
+Outline. Work without any orientability assumption using restrictions of globally smooth real functions $F \in C^\infty(TM, \mathbb R)$ to the unit tangent bundles $S_g M$ and $S_r M$. Establish smooth ambient flow transport and continuous orbit derivatives for both the native flow and the radially conjugated flow via a globally smooth radial extension, deduce the forward implication from differentiation under the integral, prove the converse via parametric differentiation and Stone–Weierstrass density, and pass uniform generator limits to weak limits of finite measures.
 
-Differentiate ∫φ∘φ_t^g dν on compact time intervals. The derivative integrates X_g applied to a smooth test, hence vanishes. Smooth density gives equality on continuous tests. Conversely differentiate at zero.
+### Step 1: Construct a globally smooth ambient radial extension
 
-The source argument is located at overleaf/sections/02-preliminaries.tex:141-144.
+Justification: For any two smooth metrics $a, b$ on $M$, define $L_{a,b} : TM \to TM$ by scaling $(x, v)$ by $\bigl(b_x(v,v) + (a_x(v,v) - 1)^2\bigr)^{-1/2}$. The radicand equals $1$ on the zero section and is strictly positive everywhere by positive definiteness of $b$. Smoothness of the metric inner-product diagonal (`ContMDiffWithinAt.clm_bundle_apply₂`), of the square root on $(0, \infty)$, and of total-space scalar multiplication (`ContMDiff.smul_totalSpace`) make $L_{a,b}$ smooth on all of $TM$, while on $S_a M$ the defect $(a_x(v,v)-1)^2$ vanishes so $L_{a,b}$ agrees pointwise with `radial a b`.
+
+### Step 2: Establish ambient smooth flow transport and continuous orbit derivatives
+
+Justification: Because `metricSprayFlow g` is jointly smooth on $\mathbb R \times TM$ (`UnitTangent.smooth_sprayFlow`) and restricts on $S_g M$ to `geodesicFlow g` (`UnitTangent.flow_val`), composing any smooth $F : TM \to \mathbb R$ with $(u, s) \mapsto \mathrm{metricSprayFlow}_g(s, u)$ (or with $(u, s) \mapsto L_{g,r}(\mathrm{metricSprayFlow}_g(s, L_{r,g}(u)))$ for the radially conjugated flow on $S_r M$) yields a jointly smooth function $H : TM \times \mathbb R \to \mathbb R$. Its time-$t$ slice is a globally smooth ambient test representing $F \circ \varphi_t$, and in local tangent-bundle charts `ContDiffAt.fderiv_right` shows that $z \mapsto \left.\frac{d}{ds}\right|_{s=0} F(\varphi_s(z))$ is continuous and gives the exact `HasDerivAt` at $0$ along every orbit.
+
+### Step 3: Prove the forward implication of the infinitesimal invariance equivalence
+
+Justification: If $\nu \in \mathrm{FiniteMeasure}(S_g M)$ satisfies $(\varphi_t^g)_*\nu = \nu$ for all $t \in \mathbb R$, then for every smooth $F : TM \to \mathbb R$, Step 2 supplies continuous $F|_{S_g M}$, continuous orbit derivative $D$, and pointwise `HasDerivAt` at $0$. Applying `GrassmannianEquidistribution.integral_generator_eq_zero` on compact $S_g M$ gives $\int_{S_g M} D\,d\nu = 0$.
+
+### Step 4: Prove density of ambient smooth tests and the converse implication
+
+Justification: Restrictions of $C^\infty(TM, \mathbb R)$ form a subalgebra of $C(S_h M, \mathbb R)$ that separates points via smooth bump functions on $TM$ (`SmoothBumpFunction.nhds_basis_tsupport`). By Stone–Weierstrass (`ContinuousMap.exists_mem_subalgebra_near_continuousMap_of_separatesPoints`) and `FiniteMeasure.ext_of_forall_integral_eq`, two finite Borel measures on compact $S_h M$ agreeing on all ambient smooth tests are equal. For any flow $\varphi$ with Step 2's properties and $\int D_F\,d\nu = 0$ for all smooth $F$, the group law `Flow.map_add` and `hasDerivAt_integral_of_dominated_loc_of_deriv_le` show $\frac{d}{dt}\int F(\varphi_t z)\,d\nu(z) = \int D_{F_t}\,d\nu = 0$ for every $t$, so `is_const_of_deriv_eq_zero` gives $\int F\,d(\varphi_t)_*\nu = \int F\,d\nu$ for all smooth $F$, hence $(\varphi_t)_*\nu = \nu$.
+
+### Step 5: Pass the uniform generator limit to weak limits on the reference bundle
+
+Justification: Fix a smooth test $F : TM \to \mathbb R$ and let $D \in C(S_r M, \mathbb R)$ be its continuous orbit derivative for the conjugated flow $\Phi = R_{g \to r} \circ \varphi^g \circ R_{r \to g}$. Weak convergence $\nu_n \rightharpoonup \nu_0$ implies $\int D\,d\nu_n \to \int D\,d\nu_0$ (`FiniteMeasure.continuous_integral_continuousMap`) and $\nu_n(S_r M) \to \nu_0(S_r M)$, so eventually $\nu_n(S_r M) \le \nu_0(S_r M) + 1$. Using integrability and vanishing of $\int X_n(F|_{S_r M})\,d\nu_n$ together with uniform convergence $X_n(F|_{S_r M}) \to D$, `integral_sub` and `norm_integral_le_of_norm_le_const` show $\int D\,d\nu_n \to 0$. Uniqueness of limits forces $\int D\,d\nu_0 = 0$ for every smooth $F$, and Step 4 applied to $\Phi$ concludes $(\Phi_t)_*\nu_0 = \nu_0$ for all $t \in \mathbb R$.
+
+The source arguments are located at paper/sections/02-preliminaries.tex:14-24 and overleaf/sections/02-preliminaries.tex:141-144.
 
 ## Lean correspondence
 
