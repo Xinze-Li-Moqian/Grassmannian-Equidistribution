@@ -205,3 +205,23 @@ GE-S1-disk is stated for a measurable framed domain with area-null frontier. App
 | GE-S1-directions | `denseDirections` | [Closing.lean](Closing.lean) |
 | GE-S1-jet | `jet` | [Closing.lean](Closing.lean) |
 | GE-S1-pullback | `pullback` | [Closing.lean](Closing.lean) |
+
+## Special
+
+| Node | Declaration | File |
+| --- | --- | --- |
+| GE-C6.1 | `sphereImplication` | [Special.lean](Special.lean) |
+| GE-R6.2 | `torusCounterexample` | [Special.lean](Special.lean) |
+| GE-S1-nonpositive | `nonpositive` | [Special.lean](Special.lean) |
+| GE-S5-primitive | `primitive` | [Special.lean](Special.lean) |
+| GE-S6-convex | `blocks` | [Special.lean](Special.lean) |
+| GE-S6-inject | `lowering` | [Special.lean](Special.lean) |
+| GE-S6-lift | `lift` | [Special.lean](Special.lean) |
+| GE-S6-nofocal | `noFocalApproximation` | [Special.lean](Special.lean) |
+| GE-S6-null | `nullFibres` | [Special.lean](Special.lean) |
+| GE-S6-parallel | `parallelLaw` | [Special.lean](Special.lean) |
+| GE-S6-quotient | `quotient` | [Special.lean](Special.lean) |
+| GE-S6-spec | `specification` | [Special.lean](Special.lean) |
+| GE-S6-sphere | `sphereUniqueness` | [Special.lean](Special.lean) |
+
+GE-S6-quotient uses uniqueness up to orbit as approved for review (GR pp. 19–20, paper/sections/06-conclusion.tex:53–56). GE-S6-spec states the finite-test conclusion using the explicit normalized period integral.
