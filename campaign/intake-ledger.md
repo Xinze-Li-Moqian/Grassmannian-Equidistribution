@@ -3,7 +3,10 @@
 Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 
 ## Queue (coordinator, in order)
-(Empty.)
+
+| rank | event / msg | package | kind | nodes | age (UTC) | notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | msg_44b9670f01d9 | measures | config-pins disposition | GE-S2-sheet, GE-L2.2, GE-S2-liouville, GE-S2-cont, GE-S2-weak, GE-S2-graph, GE-S2-disint, GE-S2-generator, GE-L2.1 | 2026-12-13T23:16:27+00:00 | `campaign/reviews/measures-integration.json` at `a3ed421f5371` (sha256 `24d884e2...` verified) passes all 14 checks except known `config-pins` defect; acceptance reviews Batch A (`ctx_640927fc2069`) & Batch B (`ctx_f634db6d161c`) active. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -73,6 +76,9 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_516a55baded6`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): 10 `dynamics` `statement_inputs` edge sets committed and `dynamics` lead notified; removed `msg_c7e71c8ce8eb/L1408` from queue (queue now empty).
 - **2026-12-13 `msg_8fb021e40eaa`** — From `conclusion` lead (`ctx_58bf1285d338`): `Conclusion four-proof acceptance review is active` (`ctx_ddebb33b4bd6` / `task_ac92113734c0`, candidate `8d08f5d3a98af0d15b944c3fb6074746ab5cc953`, manifest `campaign/reviews/conclusion-four-integration.json` at `eaf4f2b8cab9ba436bb15f79485bcd294de48f5c`). Logged for digest.
 - **2026-12-13 `msg_822151c11f93`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Fourier Lean drafts` (`7b5a39ecc` covers 11 `fourier` nodes, compiled with `lake env lean`, no statement gaps). Logged for digest.
+- **2026-12-13 `msg_44b9670f01d9`** — From `measures` lead (`ctx_842d321192f9` / `structworker_572a258a-0c04-41a9-92e1-64a8d07256e0`): `[measures] integration manifest recorded and 9-node acceptance reviews launched (Batch A Codex + Batch B Claude)`.
+  - **Checks:** `git show a3ed421f5371ec2f7c77ad5cb7cd65a5fd495723:campaign/reviews/measures-integration.json | shasum -a 256` matched `24d884e29a689844a37de3eda8e69c43a8273abcaa50f2a29cc3b3e2eff812c4`.
+  - **Action:** Queued #1 for `config-pins` disposition and notified coordinator (`run:run_cef001381d97`). Acceptance reviews Batch A (`ctx_640927fc2069`) & Batch B (`ctx_f634db6d161c`) active.
 
 ## Pending / Open Issues
 (None yet.)

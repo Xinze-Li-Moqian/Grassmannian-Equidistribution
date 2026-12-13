@@ -25,6 +25,7 @@
 - Processed `msg_8d0747070656` (`Jacobi index acceptance review active`, `ctx_e2f8c2e83136`): logged for digest and removed resolved `msg_120b7bf7ebd8/L1406` (`L1409`) and `L1226` (`L1414`) from queue (`1` item remains: `msg_c7e71c8ce8eb/L1408`).
 - Processed `msg_516a55baded6` (coordinator committed 10 `dynamics` `statement_inputs` edge sets): removed `msg_c7e71c8ce8eb/L1408` from queue (queue is now empty).
 - Processed `msg_8fb021e40eaa` (`Conclusion four-proof acceptance review is active`, `ctx_ddebb33b4bd6`) and `msg_822151c11f93` (`Fourier Lean drafts` at `7b5a39ecc`): logged both for digest.
+- Processed `msg_44b9670f01d9` (`measures` integration manifest `a3ed421f5371`, sha256 `24d884e2...` verified; Batch A `ctx_640927fc2069` & Batch B `ctx_f634db6d161c` acceptance reviews launched): queued #1 for `config-pins` disposition and notified coordinator.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
