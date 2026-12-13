@@ -44,6 +44,7 @@
 - Processed `msg_1c35210fb5f5` (`GE-S2-period` proved unconditionally at `77a39ad4`): `check-receipt` `3/3 ok`, queued #5 and forwarded to coordinator.
 - Processed `msg_37e7b1fe7996` (`Support Lean drafts` at `9a8e17157`): logged for digest.
 - Processed `msg_e9bf68328121` (`measures` cover acceptance review PASS x3, `ctx_640927fc2069`): `check-receipt` `34/34 ok`, `shasum -a 256` verified, queued #6 and forwarded to coordinator and review assistant.
+- Processed `msg_091336fb6249` (`measures` lead Batch A `ready_for_review` at `d095bf3f9cc9`): deduplicated into queue #6.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
