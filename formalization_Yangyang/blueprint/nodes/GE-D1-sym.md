@@ -32,22 +32,23 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
-
-Existing definition and its local context, proposed for reuse.
-
-```lean
-open MeasureTheory Set
-namespace GrassmannianEquidistribution
-variable {Y Z : Type*} [TopologicalSpace Y] [MeasurableSpace Y] [BorelSpace Y]
-  [TopologicalSpace Z] [MeasurableSpace Z] [BorelSpace Z]
-  {φ : Flow ℝ Y} (R : C(Y, Y)) (γ : φ.PeriodicTrajectory)
-def symmetrizedOrbit : ProbabilityMeasure Y :=
-  midpointProbability (orbitProbability γ) ((orbitProbability γ).map R)
-```
+Draft `GrassmannianYangyang.symmetrizedOrbit` in `GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit`. Reused by a transparent abbreviation. Equal mixture of a full-period probability and its reversal.
 
 - Import `GrassmannianEquidistribution.symmetrizedOrbit` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Orbital.lean:30` at `836d63c`.
 - Import `GrassmannianEquidistribution.midpointProbability` from `formalization/GrassmannianEquidistribution/MeasureTheory/Measure/WeightedProbability.lean:66` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Filter TopologicalSpace Module
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open GrassmannianYangyang
+universe u v
+example {Y : Type u} [TopologicalSpace Y] [MeasurableSpace Y] [BorelSpace Y]
+    {φ : Flow ℝ Y} (R : C(Y, Y)) (γ : φ.PeriodicTrajectory) :
+    ProbabilityMeasure Y :=
+  symmetrizedOrbit R γ
+end
+```
 
 ## Open issues
 

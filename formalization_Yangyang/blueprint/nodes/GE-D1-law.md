@@ -32,25 +32,26 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
-
-Existing definition and its local context, proposed for reuse.
-
-```lean
-open MeasureTheory Filter TopologicalSpace
-open Bundle Set TauCeti Module
-open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
-namespace GrassmannianEquidistribution
-variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
-  [Fact (finrank ℝ B = 2)] {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
-  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
-  [MeasurableSpace M] [BorelSpace M] [Nonempty M]
-namespace SmoothMetric
-variable (g : SmoothMetric B M)
-def grassmannianProbability : ProbabilityMeasure g.Grassmannian := g.liouville.map g.line
-```
+Draft `GrassmannianYangyang.lineProbability` in `GrassmannianYangyang.Frozen.Geometry.LineProbability`. Reused by a transparent abbreviation. Pushforward of Liouville probability to unoriented lines.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.grassmannianProbability` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean:42` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Filter TopologicalSpace Module
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open scoped GrassmannianEquidistribution.SmoothMetric
+open GrassmannianYangyang
+universe u v
+example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [Nonempty M]
+    (g : SmoothMetric B M) : ProbabilityMeasure (TangentLines g) :=
+  lineProbability g
+end
+```
 
 ## Open issues
 

@@ -32,24 +32,22 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
-
-Existing definition and its local context, proposed for reuse.
-
-```lean
-open Filter MeasureTheory Finset
-open scoped Topology
-namespace GrassmannianEquidistribution
-variable {Y Z : Type*} [TopologicalSpace Y] [TopologicalSpace Z]
-  [MeasurableSpace Z] [BorelSpace Z] {φ : Flow ℝ Y}
-def ProjectedEquidistributed (γ : ℕ → φ.PeriodicTrajectory) (q : C(Y, Z))
-    (target : ProbabilityMeasure Z) : Prop :=
-  ∀ H : C(Z, ℝ), Tendsto (fun n ↦
-    (∑ j ∈ range (n + 1), ∫ t in (0 : ℝ)..(γ j).period, H (q (φ t (γ j).point))) /
-      (∑ j ∈ range (n + 1), (γ j).period)) atTop (𝓝 (∫ z, H z ∂(target : Measure Z)))
-```
+Draft `GrassmannianYangyang.ProjectedEquidistributed` in `GrassmannianYangyang.Frozen.Geometry.ProjectedEquidistributed`. Reused by a transparent abbreviation. Cumulative projected integrals divided by the sum of all marked periods.
 
 - Import `GrassmannianEquidistribution.ProjectedEquidistributed` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Projected.lean:23` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Filter TopologicalSpace Module
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open GrassmannianYangyang
+universe u v
+example {Y : Type u} {Z : Type v} [TopologicalSpace Y] [TopologicalSpace Z]
+    [MeasurableSpace Z] [BorelSpace Z] {φ : Flow ℝ Y} (γ : ℕ → φ.PeriodicTrajectory)
+    (q : C(Y, Z)) (target : ProbabilityMeasure Z) : Prop :=
+  ProjectedEquidistributed γ q target
+end
+```
 
 ## Open issues
 

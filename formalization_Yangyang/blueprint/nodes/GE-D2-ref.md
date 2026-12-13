@@ -32,25 +32,25 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
-
-Existing definition and its local context, proposed for reuse.
-
-```lean
-open MeasureTheory Filter TopologicalSpace
-open Bundle Set TauCeti Module
-open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
-namespace GrassmannianEquidistribution
-variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
-  {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
-  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-namespace SmoothMetric
-def referenceOrbit (r g : SmoothMetric B M) (γ : g.flow.PeriodicTrajectory) :
-    ProbabilityMeasure r.Sphere :=
-  (symmetrizedOrbit g.reverse γ).map (g.radial r)
-```
+Draft `GrassmannianYangyang.referenceOrbit` in `GrassmannianYangyang.Frozen.Geometry.ReferenceOrbit`. Reused by a transparent abbreviation. Symmetrized probability transported to a fixed reference sphere.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.referenceOrbit` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/ReferenceOrbit.lean:24` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Filter TopologicalSpace Module
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open scoped GrassmannianEquidistribution.SmoothMetric
+open GrassmannianYangyang
+universe u v
+example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+    (r g : SmoothMetric B M) (a : MarkedOrbit g) : ProbabilityMeasure (UnitSphere r) :=
+  referenceOrbit r g a
+end
+```
 
 ## Open issues
 

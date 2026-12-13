@@ -32,26 +32,27 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
-
-Existing definition and its local context, proposed for reuse.
-
-```lean
-open MeasureTheory Filter TopologicalSpace
-open Bundle Set TauCeti Module
-open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
-namespace GrassmannianEquidistribution
-variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
-  [Fact (finrank ℝ B = 2)] {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
-  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
-  [MeasurableSpace M] [BorelSpace M] [Nonempty M]
-namespace SmoothMetric
-variable (g : SmoothMetric B M)
-def liouville : ProbabilityMeasure g.Sphere := mixture g.areaProbability g.angular
-```
+Draft `GrassmannianYangyang.liouville` in `GrassmannianYangyang.Frozen.Geometry.Liouville`. Reused by a transparent abbreviation. Normalized area mixed with uniform angular probability.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.liouville` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean:40` at `836d63c`.
 - Import `GrassmannianEquidistribution.mixture` from `formalization/GrassmannianEquidistribution/MeasureTheory/Measure/Mixture.lean:30` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Filter TopologicalSpace Module
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open scoped GrassmannianEquidistribution.SmoothMetric
+open GrassmannianYangyang
+universe u v
+example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [Nonempty M]
+    (g : SmoothMetric B M) : ProbabilityMeasure (UnitSphere g) :=
+  liouville g
+end
+```
 
 ## Open issues
 

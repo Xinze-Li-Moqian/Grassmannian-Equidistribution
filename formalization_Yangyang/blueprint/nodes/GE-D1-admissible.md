@@ -32,28 +32,28 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
-
-Existing definition and its local context, proposed for reuse.
-
-```lean
-open MeasureTheory Filter TopologicalSpace
-open Bundle Set TauCeti Module
-open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
-namespace GrassmannianEquidistribution
-variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
-  [Fact (finrank ℝ B = 2)] {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
-  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
-  [MeasurableSpace M] [BorelSpace M] [Nonempty M]
-namespace SmoothMetric
-variable (g : SmoothMetric B M)
-def admissible : Set (ProbabilityMeasure g.Sphere) :=
-  admissibleProbabilities g.flow g.reverse g.base g.areaProbability
-```
+Draft `GrassmannianYangyang.admissible` in `GrassmannianYangyang.Frozen.Geometry.Admissible`. Reused by a transparent abbreviation. Flow and reversal invariant probabilities with normalized area marginal.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.admissible` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean:44` at `836d63c`.
 - Import `GrassmannianEquidistribution.IsAdmissible` from `formalization/GrassmannianEquidistribution/Paper/Admissible.lean:24` at `836d63c`.
 - Import `GrassmannianEquidistribution.admissibleProbabilities` from `formalization/GrassmannianEquidistribution/Paper/Admissible.lean:35` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Filter TopologicalSpace Module
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open scoped GrassmannianEquidistribution.SmoothMetric
+open GrassmannianYangyang
+universe u v
+example {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [Nonempty M]
+    (g : SmoothMetric B M) : Set (ProbabilityMeasure (UnitSphere g)) :=
+  admissible g
+end
+```
 
 ## Open issues
 
