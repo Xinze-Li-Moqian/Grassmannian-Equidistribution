@@ -1,6 +1,6 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-13T23:11:19+00:00",
+ "updated": "2026-12-13T23:13:06+00:00",
  "claims": [
   {
    "node": "GE-D2-mode",
@@ -12,6 +12,17 @@
    "since": "2026-12-13T22:20:23+00:00",
    "by": "orca_session_id:780e853f-3455-4584-9749-1917388ad04a",
    "note": "cross-package interface drafts from the readiness packets (coordinator assignment)"
+  },
+  {
+   "node": "GE-D2-return",
+   "claimant": "Lead dynamics",
+   "role": "lead",
+   "package": "dynamics",
+   "dispatch": "ctx_dad8d2deef0d",
+   "session": "",
+   "since": "2026-12-13T23:12:09+00:00",
+   "by": "structworker_eea04b1e-25d3-4343-8090-bfdd26ae3ea9",
+   "note": "Prepare frozen statement candidate for GE-D2-return after coordinator adopted 021e731b6"
   },
   {
    "node": "GE-D2-wave",
@@ -243,6 +254,17 @@
    "since": "2026-12-13T22:39:39+00:00",
    "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
    "note": "Frozen-statement proof expansions and eligible provider work"
+  },
+  {
+   "node": "GE-S6-hopfIndex",
+   "claimant": "Conclusion lead",
+   "role": "lead",
+   "package": "conclusion",
+   "dispatch": "ctx_58bf1285d338",
+   "session": "",
+   "since": "2026-12-13T23:13:06+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "Prepare the new averaged-index frozen statement for independent review"
   }
  ]
 }
