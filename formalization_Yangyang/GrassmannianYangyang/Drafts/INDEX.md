@@ -114,3 +114,14 @@ GE-S5-Fermi uses the signed finite control statement in ee31678 and needs statem
 | GE-S4-sine | `sineSeries` | [Angular.lean](Angular.lean) |
 
 GE-S4-frame gives the uniform integrated comparison for any measurable replacement with a uniform O(distance) error. Deriving that estimate in each smooth frame is still needed (paper/sections/04-currents.tex:332–340). Parallel transport on short surface geodesics is encoded by a continuous unit field with constant longitudinal component. GE-S4-bigon records uniqueness of the time pair. The common-deck lift identification in the proof is separate.
+
+## Cycles
+
+| Node | Declaration | File |
+| --- | --- | --- |
+| GE-L3-local | `cycles` | [Cycles.lean](Cycles.lean) |
+| GE-S3-action | `zeroMean` | [Cycles.lean](Cycles.lean) |
+| GE-S3-iterate | `iteration` | [Cycles.lean](Cycles.lean) |
+| GE-S3-resonance | `resonance` | [Cycles.lean](Cycles.lean) |
+| GE-S3-scale | `scaling` | [Cycles.lean](Cycles.lean) |
+| GE-S3-trace | `positiveTrace` | [Cycles.lean](Cycles.lean) |
