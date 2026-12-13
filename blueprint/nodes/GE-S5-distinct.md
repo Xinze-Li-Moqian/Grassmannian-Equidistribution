@@ -50,3 +50,4 @@ Strict library implementation for the indicated claim or its stated specializati
 - [note] Taking primitive representatives is optional for the stated conclusion. The paper also mentions singularity, stronger than the open-complement argument.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_53f28653138d | scope: statement | verdict: pass | campaign/reviews/selection-statement-v1.md
