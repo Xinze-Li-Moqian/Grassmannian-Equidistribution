@@ -17,28 +17,21 @@ ml: []
 
 ## Statement
 
-Project scope. Compare against piecewise C¹ loops whose lifts have the same monodromy after choosing orientation and initial lift. No Euler bound is needed. GE-S5-log, GE-S5-shrink and GE-S4-crofton use smooth competitors. The periodic-index argument is an alternative use outside the selected proof of nondegeneracy.
-
-For a metric without conjugate points, every closed geodesic minimizes
-length in its free homotopy class.
+Project specialization of Lemma 5.1. Let g have no conjugate points. For every deck transformation δ, every unit-speed closed g-geodesic γ with marked period T>0 representing δ and every piecewise C¹ loop c on [0,1] with monodromy δ, T≤length_g(c). No Euler characteristic bound is required.
 
 ## Conventions
 
-Here minimization compares the full marked length with every piecewise C¹ closed competitor in the same unoriented free homotopy class. The identical inequality extends to continuous rectifiable competitors with metric length.
+After choosing orientations and initial lifts, both lifted traversals must end at δ applied to their respective initial points. The marked traversal includes multiplicity.
 
 Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
-For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
+For surface statements take M closed, connected and smooth of real dimension two. The comparison uses the chosen representatives of unoriented classes.
 
 See [GE-D5-class](GE-D5-class.md), [GE-D1-region](GE-D1-region.md), [GE-D1-metric](GE-D1-metric.md).
 
 ## Proof
 
-Outline. Lift the free homotopy on a parameter rectangle after reversing the competitor if necessary. Uniqueness of lifting on the two vertical sides gives one common deck transformation. Even for a rectifiable competitor the lifted path has the same length by subdivision into evenly covered isometric neighborhoods. Its endpoints therefore have distance at most B, which is all the displacement argument uses.
-
-Choose lifts with common deck displacement, iterate the lifted competitor and divide the axis estimate by the iteration number. The endpoint cost vanishes in the limit.
-
-Use [GE-S5-displacement](GE-S5-displacement.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:9-25.
+Outline. Lift γ and c with the given common displacement δ. Let x and y be their respective starting points and B the length of c. Local isometry preserves the length of the lifted competitor. Concatenating n translates and joining the two starting and ending points gives nT≤2d(x,y)+nB by [GE-S5-displacement](GE-S5-displacement.md). Divide by n and let n tend to infinity. See paper/sections/05-selection.tex:9–25.
 
 ## Lean correspondence
 
@@ -49,6 +42,6 @@ Strict library implementation for the indicated claim or its stated specializati
 
 ## Open issues
 
-The strict import covers the piecewise C¹ comparison with aligned lifts. Supply the alignment and metric-length extension separately for full rectifiable coverage.
+To apply this comparison starting only from a free homotopy, align the monodromies by lifting that homotopy after choosing orientations. Rectifiable competitors beyond the piecewise C¹ class are outside this node.
 
 ## Review log
