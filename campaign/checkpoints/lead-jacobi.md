@@ -13,14 +13,14 @@ independent copies to intake. The relay manages the live map and watcher.
 
 | Node | State and next action |
 | --- | --- |
-| GE-D2-index | The normal index definition is implemented, independently reviewed, and formalized. The complete definition and downstream consumer checks pass. Scoped integration includes it with GE-L2.3 and GE-L2.4. |
+| GE-D2-index | The complete definition is formalized and passed independent acceptance review unconditionally. Await canonical acceptance. |
 | GE-S2-frame, GE-S2-square, GE-S2-persist | Accepted unconditionally. |
 | GE-S2-segment, GE-S2-closed | Accepted conditional exactly on GE-X-morseIndex. |
 | GE-X-morseIndex | Frozen registered literature stub and still open. The strict segment theorem, with conjugate time in the open segment, is the only stub on the index path. |
-| GE-L2.3 | Linked and formalized conditional exactly on GE-X-morseIndex. The coordinator registered the reversal edge. The focused blueprint proof and quality linters pass. Included in scoped integration for the second acceptance batch. |
-| GE-L2.4 | Linked and formalized conditional exactly on GE-X-morseIndex. Receipt `campaign/worker-reports/jacobi-positive-solutions-proof.md`. Include in the second acceptance batch. |
-| GE-L2.5 | Canonically sketched. The provider proves the signed first-integral clause against GE-S2-covector. After GE-S2-covector is proved and linked, recompile the provider, link GE-L2.5, and check both. |
-| GE-S2-covector | Statement frozen and expansion checked. Proof assigned to the retained covector worker. It needs the actual inverse angular flow equation, the overlap pairing laws and propagation of characteristic nonvanishing. |
+| GE-L2.3 | Formalized and passed independent acceptance review conditional exactly on GE-X-morseIndex. Await canonical acceptance. |
+| GE-L2.4 | Formalized and passed independent acceptance review conditional exactly on GE-X-morseIndex. Await canonical acceptance. |
+| GE-L2.5 | Provider and frozen theorem linked following completion of the covector child. Canonical focused Lean verification reports proved with no external condition. Await formalized promotion before scoped integration. |
+| GE-S2-covector | Provider and frozen theorem linked and verified proved without external conditions. Await formalized promotion before the parent's promotion and the scoped integration. |
 
 The raw scoped integration manifest `campaign/reviews/jacobi-integration.json`
 has its original FAIL on `config-pins` only. The checker expects the strict
@@ -69,19 +69,21 @@ coordinator published the unedited report and verdicts in
 `campaign/reviews/jacobi-five-proofs-acceptance.md` and accepted all five.
 All prior preparation and proof workers were recorded complete and released.
 
-The active hard proof worker is Codex gpt-6.3-astra medium, terminal
+The hard proof worker was Codex gpt-6.3-astra medium, terminal
 `structworker_d70062aa-a4b0-4dba-af5b-e004fd800f90`, Task
 `task_6af4fdf9001e`, Dispatch `ctx_2bbd1a3d160b`. It owns only
-GE-S2-covector and its provider, frozen link, and proof report. It was
-admitted in the shared checkout under GE-L2.5, and its proof is pending.
-There is one separate eligible proof assignment in the package.
+GE-S2-covector and its provider, frozen link, and proof report. The lead
+accepted its report, integrated the work, and released the worker. The
+ordered promotion request went to intake in `msg_5740cf821224`.
 
-The active index acceptance reviewer is Antigravity Gemini 4 Neon medium,
+The index acceptance reviewer was Antigravity Gemini 4 Neon medium,
 terminal `structworker_8eef8dde-1646-4bc9-b431-7efb7dd80e5d`, Task
 `task_ec8968b4e949`, Dispatch `ctx_e2f8c2e83136`. It reviews the complete
-definition GE-D2-index and both formalized index lemmas. Its unedited
-report will be `campaign/reviews/jacobi-index-acceptance.md` and the
-independent copy goes to intake. Its verdict is pending.
+definition GE-D2-index and both formalized index lemmas. The unedited
+original `campaign/reviews/jacobi-index-acceptance.md` has three PASS
+verdicts and independently verifies the recorded checker-defect
+disposition. Its independent copy goes to intake. The lead recorded
+completion and the coordinator owns publication and acceptance.
 
 No owner question is open. Candidate checks and source summaries are in
 `campaign/worker-reports/jacobi-index-transport-stage.md`. Use the claims
