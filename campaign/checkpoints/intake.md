@@ -75,6 +75,8 @@
 - Processed `msg_9b4c7250d439` (`GE-D2-KS` PASS, `GE-D2-jet` FAIL, `ctx_fcb2a0432fd8`): `check-receipt` `4/4 ok`, sha256 verified, queued `GE-D2-KS` #3 (shifting `msg_13b8ee0b58c0 (2)` to #4), forwarded to coordinator & review assistant, and sent `GE-D2-jet` FAIL to `dynamics` lead.
 - Processed `msg_c354d91317df` (`dynamics` `GE-D2-KS` freeze receipt at `4aa80e47ee85`): `check-receipt` `3/3 ok`, deduplicated into queue #3.
 - Processed `msg_12d7d39bb4b6` (`selection statement candidates ready` for `GE-S5-distinct, GE-S5-residual` at `f826ce2801be`): `check-receipt` `4/4 ok`, logged for digest.
+- Processed `msg_81227f17acad` (coordinator froze `GE-D2-KS` at `544743ba7`): removed `msg_9b4c7250d439/msg_c354d91317df` from queue (3 open items remain).
+- Processed `msg_228b6654b8a3` (coordinator accepted `GE-S6-glue, GE-S6-lower, GE-S6-sum, GE-S6-dense` at `835727479`): removed `msg_3c0a9ce586da/msg_3e4256e9397e` from queue (2 open items remain: `GE-D2-return` promotion, `dynamics` 3 `statement_inputs` edges).
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.

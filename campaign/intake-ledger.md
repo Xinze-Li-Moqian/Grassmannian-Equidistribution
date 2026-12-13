@@ -6,10 +6,8 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 
 | rank | event / msg | package | kind | nodes | age (UTC) | notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | msg_3c0a9ce586da / msg_3e4256e9397e | conclusion | ready_for_review | GE-S6-glue, GE-S6-lower, GE-S6-sum, GE-S6-dense | 2026-12-13T23:33:40+00:00 | Acceptance PASS x4 unconditional (`ctx_ddebb33b4bd6`, candidate `8d08f5d3a98a`, `campaign/reviews/conclusion-four-proofs-acceptance.md`); `check-receipt` `16/16 ok`; forwarded to coordinator & review assistant. |
-| 2 | msg_13b8ee0b58c0 (1) | dynamics | ready_for_review | GE-D2-return | 2026-12-13T23:34:12+00:00 | `layer: paper` set at `d0100cad0b4a` (sha256 `9402e38d...` verified); request definition gate promotion (`formalized`, `accepted`); forwarded to coordinator. |
-| 3 | msg_9b4c7250d439 / msg_c354d91317df | dynamics | ready_for_review | GE-D2-KS | 2026-12-13T23:40:15+00:00 | Independent statement PASS (`ctx_fcb2a0432fd8`, `campaign/reviews/dynamics-ks-jet-statement-v1.md` at `4aa80e47ee85`); `check-receipt` `4/4 ok` (report) & `3/3 ok` (lead); forwarded to coordinator & review assistant (`GE-D2-jet` in same report was FAIL). |
-| 4 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
+| 1 | msg_13b8ee0b58c0 (1) | dynamics | ready_for_review | GE-D2-return | 2026-12-13T23:34:12+00:00 | `layer: paper` set at `d0100cad0b4a` (sha256 `9402e38d...` verified); request definition gate promotion (`formalized`, `accepted`); forwarded to coordinator. |
+| 2 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -166,6 +164,8 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Action:** Queued `GE-D2-KS` at #3 (shifting `msg_13b8ee0b58c0 (2)` to #4), forwarded `GE-D2-KS` PASS + `GE-D2-jet` FAIL to coordinator (`run:run_cef001381d97`) and `GE-D2-KS` PASS to review assistant (`structworker_5640a494-775f-445b-bcfb-55ad773131c7`), and sent `GE-D2-jet` FAIL to `dynamics` lead (no reply to reviewer).
 - **2026-12-13 `msg_c354d91317df`** — From `dynamics` lead (`ctx_dad8d2deef0d`): `GE-D2-KS` freeze receipt at `4aa80e47ee85aa43df4b5605f05849d42d68e99e` (`check-receipt` `3/3 ok`; `ctx_fcb2a0432fd8` completed & released; deduplicated into queue #3). Working on `GE-D2-jet` rev 2 and `GE-X-symplecticReturn` rev 2 (Option B).
 - **2026-12-13 `msg_12d7d39bb4b6`** — From `selection` lead (`structworker_238679f6-0522-4dcd-ac33-d07da4ecb19f`): `selection statement candidates ready` (`GE-S5-distinct`, `GE-S5-residual` at `f826ce2801be191335a278c6ced442c8a26a2231`; `check-receipt`: `4 hash claims, 0 mismatches, 0 unchecked`). Logged for digest (routine status; awaiting independent statement review).
+- **2026-12-13 `msg_81227f17acad`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): `GE-D2-KS` frozen at `544743ba7`. Removed `msg_9b4c7250d439 / msg_c354d91317df` from queue (3 open items remain).
+- **2026-12-13 `msg_228b6654b8a3`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): accepted `GE-S6-glue`, `GE-S6-lower`, `GE-S6-sum`, `GE-S6-dense` at `835727479`. Removed `msg_3c0a9ce586da / msg_3e4256e9397e` from queue (2 open items remain).
 
 ## Pending / Open Issues
 - `GE-X-symplecticReturn` statement FAIL (`msg_2d6224730220`, `campaign/reviews/dynamics-symplectic-return-statement-v1.md`): coordinator decided Option B (`msg_df6c123ed42b`), awaiting `dynamics` lead remediation and re-review.
