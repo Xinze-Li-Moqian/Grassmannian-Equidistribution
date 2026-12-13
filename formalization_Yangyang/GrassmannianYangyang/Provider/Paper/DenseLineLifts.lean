@@ -27,7 +27,7 @@ theorem denseLineLifts
     {g : SmoothMetric B M} {γ : ℕ → MarkedOrbit g}
     (h : ProjectedEquidistributed γ (lineProjection g) (lineProbability g)) :
     Dense (⋃ j : ℕ, lineProjection g '' (geodesicFlow g).orbit (γ j).point) := by
-  letI : Measure.IsOpenPosMeasure (lineProbability g : Measure (TangentLines g)) :=
+  have : Measure.IsOpenPosMeasure (lineProbability g : Measure (TangentLines g)) :=
     g.grassmannian_open_pos
   exact GrassmannianEquidistribution.ProjectedEquidistributed.dense h
 

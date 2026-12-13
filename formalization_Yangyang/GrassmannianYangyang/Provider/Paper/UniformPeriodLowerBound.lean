@@ -20,7 +20,7 @@ theorem existsUniformPeriodLowerBound
     [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
     (g : SmoothMetric B M) :
     ∃ b : ℝ, 0 < b ∧ ∀ γ : MarkedOrbit g, b ≤ γ.period := by
-  letI : CompactSpace (UnitSphere g) := g.sphere_compact
+  have : CompactSpace (UnitSphere g) := g.sphere_compact
   obtain ⟨b, hb, hbound⟩ := (geodesicFlow g).exists_pos_period_le_closedOrbit g.exists_flow_ne
   refine ⟨b, hb, fun γ ↦ ?_⟩
   simpa only [Flow.ClosedOrbit.period_mk] using hbound (Flow.ClosedOrbit.mk γ)
