@@ -1,4 +1,51 @@
-# Jacobi lead handover
+# Jacobi lead checkpoint
+
+## Current state after the closedness proof
+
+Lead Task `task_4932eea95e05`, Dispatch `ctx_ecf3b2e00f26`. Continue in the
+main checkout on `formalize-thm11`. The Jacobi Run remains `run_ddd112c20fc9`;
+the current chat coordinator owns paper Run `run_cef001381d97`. Send routine
+receipts to intake `ctx_6b3063b291d6` and actionable freezes, registrations,
+acceptances and blockers directly to the paper Run. Independent reviewers
+still send their own copies to the paper Run.
+
+- GE-D2-index is statement-frozen. GE-X-morseIndex is frozen as a registered
+  external stub and remains an open literature obligation.
+- GE-S2-frame, GE-S2-square, GE-S2-segment, GE-S2-persist and GE-S2-closed
+  have linked Lean proofs. The five-node check in
+  `formalization_Yangyang/.lake/logs/jacobi/five-linked-proofs-final.log`
+  reports each proved, with only the segment and closedness conditional on
+  GE-X-morseIndex. Details, exact commits and evidence are in
+  `campaign/worker-reports/jacobi-frame-square-proofs.md`. The coordinator
+  has the request for canonical formalized promotions. After they land,
+  run scoped integration on the five nodes with already compiled artifacts,
+  then launch their batched independent acceptance review if the manifest
+  passes.
+- GE-L2.3, GE-L2.4, GE-S2-covector and GE-L2.5 all passed independent
+  statement review `ctx_8de5ed8c76db` at the registered candidate. The
+  original review report is `campaign/reviews/jacobi-remaining-theorem-statements.md`.
+  Canonical publication and freeze were requested. After these freezes,
+  expand their proofs, sketch GE-L2.3 from segment/persistence/closedness and
+  GE-L2.4 from square/segment, then handle the smooth chart variational
+  equation for GE-S2-covector and the actual transported negative differential
+  for GE-L2.5. See the source preparation reports for exact APIs and the
+  local first-integral argument.
+- The two proof workers for segment and persistence delivered, passed the
+  lead checks, were recorded as accepted under `completion`, and were
+  released. The latest Dispatches were `ctx_cc324d3dffaa` and
+  `ctx_760771927062`. Prior preparation workers were also released under the
+  owner's current release rule. No new proof worker is needed until a
+  suitable next sketch is ready. Check `campaign/claims.json` before any node
+  work, make the applicable claim, and commit changes to that ledger by
+  pathspec. Proof and review launches claim their targets automatically.
+- The scoped strict builds for the statements, frame proof and index-child
+  proofs already completed under owner answer `q1213-163935`. Logs are
+  `strict-import-build.log`, `frame-strict-build.log`, and
+  `index-child-strict-build.log` under `formalization_Yangyang/.lake/logs/jacobi/`.
+  Any newly needed strict or shared package rebuild outside those scopes
+  requires a fresh canonical decision. No dependency source was edited.
+
+## Earlier handover record
 
 Outgoing lead Codex `gpt-6.2-sol` high, Task `task_4932eea95e05`, Dispatch
 `ctx_ecf3b2e00f26`. Main checkout on `formalize-thm11`. All listed node
