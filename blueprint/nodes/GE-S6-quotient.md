@@ -23,6 +23,8 @@ For each such metric there exists a continuous surjection q from the unit bundle
 
 ## Conventions
 
+GR arXiv 1703.07455v2, SHA-256 `7feb207ffca369c74fee0f6dd0c61d91fdd916d04d6a635ba1279dbf54db62a4`. Use the specific relation of Def. 4.1 p. 10, namely membership in the same strong stable leaf with bi-asymptotic geodesics for lifts on the same lifted stable leaf.
+
 Use m_g for Liouville probability. Orbit probabilities divide the time integral by the marked period. Symmetrization averages the original and reversed laws. A quotient flow preserves time when qφ_t=ψ_t q for every real t.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
@@ -31,7 +33,9 @@ See [GE-D4-chi](GE-D4-chi.md), [GE-D1-flow](GE-D1-flow.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:50–61).
+Outline. Use the quotient of this relation throughout. Theorem A pp. 3–4 and Thm. 5.1(i),(iv),(vii) pp. 19–20 give its dynamical properties. Thm. 3.2 and Lemmas 3.4–3.5 p. 9 identify the lifted fibre with the bounded closed transverse interval in a maximal flat strip, allowing zero width. Leave injectivity of projection to GE-S6-lift.
+
+Reference argument (paper/sections/06-conclusion.tex:50–61).
 
 ~~~tex
 We justify the assertion in Section~\ref{sec:previous} for a fixed
@@ -56,6 +60,6 @@ Open. No complete provider identified for this scope.
 
 ## Open issues
 
-- [doubt] GR arXiv 1703.07455v2, Thm. A, 5.1(i),(iv),(vii), 3.2, Lemmas 3.4–3.5 and Def. 4.1 are unregistered.
+Propose external GE-X-GR-model for compact metrizability and the continuous expansive mixing flow with local product structure induced by all real times on this quotient of a closed oriented smooth genus>1 surface without focal points. Propose GE-X-GR-strip for the flat strip and bounded convex horosphere section assertions on its cover. An abstract semiconjugacy alone does not identify the fibres.
 
 ## Review log

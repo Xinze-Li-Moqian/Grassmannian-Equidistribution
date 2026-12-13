@@ -23,6 +23,8 @@ For every smooth metric on S², integer k≥1 and distribution w of fibre degree
 
 ## Conventions
 
+BLP arXiv 2301.07391v3, SHA-256 `897afa2d1b5176f5194d1662d98d43592178cf92311795536bd84e382e2cb774`. Use the lowering operator on degree k viewed as a line-bundle operator on the base.
+
 Use m_g for Liouville probability. Orbit probabilities divide the time integral by the marked period. Symmetrization averages the original and reversed laws. A quotient flow preserves time when qφ_t=ψ_t q for every real t.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
@@ -31,7 +33,9 @@ See [GE-D2-mode](GE-D2-mode.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:115–127).
+Outline. In an oriented local orthonormal frame its principal part after removing the output phase is (e₁+i e₂)/2 acting by directional derivatives. Its symbol has modulus |ξ|/2 for real cotangent ξ. Elliptic regularity on the base makes any distributional kernel element smooth. The smooth kernel dimension is zero for k≥1.
+
+Reference argument (paper/sections/06-conclusion.tex:115–127).
 
 ~~~tex
 For $M=S^2$ and $\mu\in\mathcal P_g$ put $u=\mu-m_g$, as a
@@ -57,6 +61,6 @@ Open. No complete provider identified for this scope.
 
 ## Open issues
 
-- [doubt] BLP Lemmas 2.2 and 5.2 are cited for an argument without a curvature assumption. This is distinct from all four registered BLP inputs.
+Propose external GE-X-BLP-genusZero for Lemma 2.2(i) p. 9, dim ker(η₋ on smooth degree k)=max(1−2k,0) for every integer k on a closed oriented genus-zero surface. Supply the elliptic regularity bridge internally. Lemma 5.2 proof p. 24 (5.3) supplies the subsequent induction and explicitly dispenses with positive curvature. No second stub for that induction is needed.
 
 ## Review log

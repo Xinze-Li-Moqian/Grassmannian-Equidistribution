@@ -23,6 +23,8 @@ For every finite family of continuous real quotient tests and ε>0 there exists 
 
 ## Conventions
 
+GR arXiv 1703.07455v2, SHA-256 `7feb207ffca369c74fee0f6dd0c61d91fdd916d04d6a635ba1279dbf54db62a4`. Use the final prefix of §6.1 p. 27 with n=k−1, tⱼ=j(L+T), k≥3. Enlarge T to exceed δ by shortening the traced subintervals.
+
 Use m_g for Liouville probability. Orbit probabilities divide the time integral by the marked period. Symmetrization averages the original and reversed laws. A quotient flow preserves time when qφ_t=ψ_t q for every real t.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
@@ -31,7 +33,9 @@ See [GE-D1-liouville](GE-D1-liouville.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:79–98).
+Outline. Let E be the last shadow endpoint and τ the supplied period. Since r₀=0 and |rⱼ₊₁−rⱼ|<δ, the k intervals are disjoint with total internal gap ≤(k−1)(T+δ), and |E−τ|≤T+(2k−1)δ. Compare integrals first on [0,E], then on [0,τ], allowing E>τ by periodic extension. Dividing by kL and correcting the normalization costs at most (T+δ)‖f‖∞/L for the latter correction since |τ−kL|≤k(T+δ). The total error relative to the selected block mean is ≤ω_f(δ)+4(T+δ)‖f‖∞/L, independently of k.
+
+Reference argument (paper/sections/06-conclusion.tex:79–98).
 
 ~~~tex
 By \cite[Section~6.1, Corollary~6.4]{GR} the quotient has periodic
@@ -64,6 +68,6 @@ Open. No complete provider identified for this scope.
 
 ## Open issues
 
-- [doubt] GR §6.1 Cor. 6.4 is unregistered. Check the closing interval and period errors uniformly in the number of blocks.
+Propose external GE-X-GR-spec (Cor. 6.4 p. 28 and definition p. 27). For every continuous expansive mixing flow without stationary points on a compact metric space with local product structure, every δ>0 admits T>δ so for all L>0 and k≥3 prescribed points xⱼ there are y, τ>0 and shifts r₀=0 with successive differences below δ in absolute value, ψ_τ y=y, |τ−k(L+T)|≤kδ and d(ψ_{j(L+T)+rⱼ+t}y,ψ_t xⱼ)<δ for 0≤j<k and 0≤t≤L. GE-S6-lift supplies absence of stationary points.
 
 ## Review log

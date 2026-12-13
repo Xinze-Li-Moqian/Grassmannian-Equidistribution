@@ -23,6 +23,8 @@ For every such metric, P_g={m_g} and every base-equidistributed sequence is Gras
 
 ## Conventions
 
+Checked Han arXiv 2611.18817v1 pp. 1–3, SHA-256 `13aad5a6e960d2a257b4fd16cd417a5dd9b8b09797d38823d02a462ecba4a3a3`, and RHW arXiv 2610.27697v2 p. 1, SHA-256 `3db6ce8c1aff0d1104b7b7420b2674c72f4b18dc8204fc92177cbf64d733f856`.
+
 Use m_g for Liouville probability. Orbit probabilities divide the time integral by the marked period. Symmetrization averages the original and reversed laws. A quotient flow preserves time when qφ_t=ψ_t q for every real t.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
@@ -31,7 +33,9 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D4-chi](GE-D4-chi.md), [GE-D1-p
 
 ## Proof
 
-Outline. Reference argument (paper/sections/01-introduction.tex:102–117).
+Outline. On the connected orientation double cover the curvature bound persists and χ doubles. Smooth metrics on compact surfaces satisfy the C³ Lipschitz regularity requirement on third derivatives. Apply RHW upstairs, then Han to the equal-sheet lift in GE-L2.2, and push down. GE-S3-project gives the sequence conclusion.
+
+Reference argument (paper/sections/01-introduction.tex:102–117).
 
 ~~~tex
 Katok, Knieper and Weiss \cite[Conjecture~3]{KKW} asked whether
@@ -60,6 +64,6 @@ Open. No complete provider identified for this scope.
 
 ## Open issues
 
-- [doubt] The two introductory literature inputs Han and RHW are unregistered. This route addresses only the stated curvature case.
+Propose two external children. GE-X-RHW (Thm. 1.1 p. 1) gives Liouville ergodicity for every closed connected χ<0 surface with C³⁺ᴸⁱᵖ metric and K≤0. GE-X-Han (Thm. 1.1 p. 3, (1.1) p. 2) gives equality to Liouville probability for every invariant probability projecting to normalized area on a connected complete oriented finite-area surface with ergodic Liouville law. Neither input requires reversal symmetry.
 
 ## Review log
