@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: generalized
 ml: []
+lean_target: GrassmannianYangyang.normalIndexPersistence
+lean_module: GrassmannianYangyang.Frozen.Paper.NormalIndexPersistence
 ---
 
 # GE-S2-persist: Fixed-test persistence and transport

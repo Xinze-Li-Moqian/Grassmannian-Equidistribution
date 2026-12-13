@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.conjugateDirection_iff_negativeIndex
+lean_module: GrassmannianYangyang.Frozen.Paper.ConjugateDirectionIffNegativeIndex
 ---
 
 # GE-S2-segment: From segment index to a compact test

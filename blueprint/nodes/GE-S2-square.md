@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.normalIndex_eq_of_positive_jacobi
+lean_module: GrassmannianYangyang.Frozen.Paper.PositiveJacobiIndex
 ---
 
 # GE-S2-square: Positive solution identity
