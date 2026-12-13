@@ -1,7 +1,7 @@
 ---
 id: GE-D2-map
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§2 sec:measures (overleaf/sections/02-preliminaries.tex:3) · overleaf/sections/02-preliminaries.tex:18-21 · paper/sections/02-preliminaries.tex:4-9"
 package: geometry
 statement_inputs: [GE-D2-normalize, GE-D1-sphere, GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 constitutional: false
 lean_target: GrassmannianYangyang.radialMap
 lean_module: GrassmannianYangyang.Frozen.Geometry.RadialMap
+lean_fingerprint: n1:00000000d0e38982:00000000fd102709
 ---
 
 # GE-D2-map: Radial rescaling on spheres

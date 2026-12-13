@@ -1,7 +1,7 @@
 ---
 id: GE-S2-frame
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:jacobi-transport (overleaf/sections/02-preliminaries.tex:120) · overleaf/sections/02-preliminaries.tex:112-118 · paper/sections/02-preliminaries.tex:74-77"
 package: jacobi
 statement_inputs: [GE-D1-flow, GE-D1-metric, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.orientedFrameBrackets
 lean_module: GrassmannianYangyang.Frozen.Paper.OrientedFrameBrackets
+lean_fingerprint: n1:0000000011ed97d5
 ---
 
 # GE-S2-frame: Oriented frame brackets
