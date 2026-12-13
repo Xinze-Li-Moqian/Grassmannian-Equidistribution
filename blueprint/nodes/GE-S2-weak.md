@@ -1,11 +1,11 @@
 ---
 id: GE-S2-weak
 kind: step
-status: scaffold
+status: statement-specified
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:23-27 · paper/sections/02-preliminaries.tex:14-24"
 package: measures
 statement_inputs: [GE-D1-flow, GE-D1-reverse, GE-D1-base, GE-D2-radial]
-proof_inputs: []
+proof_inputs: [GE-S2-cont]
 owner: unassigned
 interface_version: 1
 difficulty: standard
@@ -19,7 +19,11 @@ ml: []
 
 For smooth gⱼ→g, a weak limit of finite measures preserves each of the two invariances when the approximants satisfy it. Footpoint projections converge weakly. Use uniform convergence on the reference bundle at each fixed time.
 
+Explicitly, if ν_j ⇀ ν on Y then π∗ν_j ⇀ π∗ν, and invariance passes separately for ι and the flows at every t∈ℝ.
+
 ## Conventions
+
+Identify Y=S_{g_*}M with S_gM by R_g(x,v)=(x,v/|v|_g). Write π for projection, ι for reversal, A_g for total area, m_g for Liouville probability and P_g for invariant, reversal-symmetric probabilities projecting to dA_g/A_g.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,9 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D1-reverse](GE-D1-reverse.md), [GE-D1-base]
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/02-preliminaries.tex:14-24. Expansion is pending.
+Outline. Masses are bounded by testing 1. For each fixed time, smooth convergence of generators on compact Y gives uniform convergence of flows, so composing a continuous test changes its integral by at most the uniform error times bounded mass. Apply weak convergence to the limiting test. Projection and reversal are fixed.
+
+The source argument is located at paper/sections/02-preliminaries.tex:14-24.
 
 ## Lean correspondence
 

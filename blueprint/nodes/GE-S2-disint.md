@@ -1,7 +1,7 @@
 ---
 id: GE-S2-disint
 kind: step
-status: scaffold
+status: statement-specified
 source: "§2 eq:disintegration (overleaf/sections/02-preliminaries.tex:9) · overleaf/sections/02-preliminaries.tex:5-16 · paper/sections/02-preliminaries.tex:106-117"
 package: measures
 statement_inputs: [GE-D1-admissible, GE-D1-angle, GE-D1-normal]
@@ -19,7 +19,11 @@ ml: []
 
 Every admissible probability has probability conditionals supported on the corresponding fibres and invariant under reversal almost everywhere for area.
 
+There is a measurable kernel x↦μ_x such that ∫F dμ=∫∫F(x,v)dμ_x(v)dA_g(x)/A_g for every bounded Borel F, with ι∗μ_x=μ_x for almost every x.
+
 ## Conventions
+
+Identify Y=S_{g_*}M with S_gM by R_g(x,v)=(x,v/|v|_g). Write π for projection, ι for reversal, A_g for total area, m_g for Liouville probability and P_g for invariant, reversal-symmetric probabilities projecting to dA_g/A_g.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,9 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D1-angle](GE-D1-angle.md), [GE-
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/02-preliminaries.tex:106-117. Expansion is pending.
+Outline. Disintegrate over π on compact metrizable spaces. Reversing the kernel gives another disintegration over the same marginal, so almost-everywhere uniqueness gives the symmetry.
+
+The source argument is located at paper/sections/02-preliminaries.tex:106-117.
 
 ## Lean correspondence
 

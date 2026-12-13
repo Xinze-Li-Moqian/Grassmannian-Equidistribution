@@ -1,7 +1,7 @@
 ---
 id: GE-S2-liouville
 kind: step
-status: scaffold
+status: statement-specified
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:29-33 · paper/sections/02-preliminaries.tex:11-13"
 package: measures
 statement_inputs: [GE-D1-admissible, GE-D1-liouville]
@@ -19,7 +19,11 @@ ml: []
 
 Liouville probability belongs to the admissible fibre at each metric. On a nonorientable base apply invariance on the connected cover and push down.
 
+For every smooth g, m_g∈P_g.
+
 ## Conventions
+
+Identify Y=S_{g_*}M with S_gM by R_g(x,v)=(x,v/|v|_g). Write π for projection, ι for reversal, A_g for total area, m_g for Liouville probability and P_g for invariant, reversal-symmetric probabilities projecting to dA_g/A_g.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,9 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D1-liouville](GE-D1-liouville.m
 
 ## Proof
 
-Outline. Use [GE-X-liouville](GE-X-liouville.md), [GE-L2.2](GE-L2.2.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:11-13.
+Outline. Uniform angle gives reversal symmetry and integrating the constant fibre test gives normalized area. Use the cited invariance on oriented M. Otherwise push invariant Liouville probability down the local isometry.
+
+Use [GE-X-liouville](GE-X-liouville.md), [GE-L2.2](GE-L2.2.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:11-13.
 
 ## Lean correspondence
 

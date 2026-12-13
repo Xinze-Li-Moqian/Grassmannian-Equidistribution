@@ -1,7 +1,7 @@
 ---
 id: GE-L2.1
 kind: lemma
-status: scaffold
+status: statement-specified
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:23-33 · paper/sections/02-preliminaries.tex:4-24"
 package: measures
 statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D2-radial, GE-D1-flow, GE-D1-base, GE-D1-reverse]
@@ -29,13 +29,17 @@ In particular, if $\nu_j\in\mathcal P_{g_j}$, then $\nu\in\mathcal P_g$.
 
 ## Conventions
 
+Identify Y=S_{g_*}M with S_gM by R_g(x,v)=(x,v/|v|_g). Write π for projection, ι for reversal, A_g for total area, m_g for Liouville probability and P_g for invariant, reversal-symmetric probabilities projecting to dA_g/A_g.
+
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
 See [GE-D1-admissible](GE-D1-admissible.md), [GE-D1-liouville](GE-D1-liouville.md), [GE-D2-radial](GE-D2-radial.md), [GE-D1-flow](GE-D1-flow.md), [GE-D1-base](GE-D1-base.md), [GE-D1-reverse](GE-D1-reverse.md).
 
 ## Proof
 
-Outline. Use [GE-S2-weak](GE-S2-weak.md), [GE-S2-cont](GE-S2-cont.md), [GE-S2-graph](GE-S2-graph.md), [GE-S2-liouville](GE-S2-liouville.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:4-24.
+Outline. Pass each symmetry and the marginal separately to the limit, then use compactness of Prob(Y) and Liouville membership for nonempty compact fibres.
+
+Use [GE-S2-weak](GE-S2-weak.md), [GE-S2-cont](GE-S2-cont.md), [GE-S2-graph](GE-S2-graph.md), [GE-S2-liouville](GE-S2-liouville.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:4-24.
 
 ## Lean correspondence
 

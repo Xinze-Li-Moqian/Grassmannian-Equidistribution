@@ -1,7 +1,7 @@
 ---
 id: GE-S2-generator
 kind: step
-status: scaffold
+status: statement-specified
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · paper/sections/02-preliminaries.tex:14-24 · overleaf/sections/02-preliminaries.tex:141-144"
 package: measures
 statement_inputs: [GE-D1-flow, GE-D2-radial]
@@ -19,7 +19,11 @@ ml: []
 
 For a finite measure on a compact unit bundle, vanishing on Xφ for every smooth φ is equivalent to flow invariance. Uniform convergence of the varying generators on each test passes this identity to weak limits.
 
+For any finite ν on Y, (∀ smooth φ, ∫X_gφ dν=0) iff (φ_t^g)∗ν=ν for every t∈ℝ.
+
 ## Conventions
+
+Identify Y=S_{g_*}M with S_gM by R_g(x,v)=(x,v/|v|_g). Write π for projection, ι for reversal, A_g for total area, m_g for Liouville probability and P_g for invariant, reversal-symmetric probabilities projecting to dA_g/A_g.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,9 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D2-radial](GE-D2-radial.md).
 
 ## Proof
 
-Outline. The source argument is located at overleaf/sections/02-preliminaries.tex:141-144. Expansion is pending.
+Outline. Differentiate ∫φ∘φ_t^g dν on compact time intervals. The derivative integrates X_g applied to a smooth test, hence vanishes. Smooth density gives equality on continuous tests. Conversely differentiate at zero.
+
+The source argument is located at overleaf/sections/02-preliminaries.tex:141-144.
 
 ## Lean correspondence
 

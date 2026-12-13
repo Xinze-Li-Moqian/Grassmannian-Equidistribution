@@ -1,7 +1,7 @@
 ---
 id: GE-L2.2
 kind: lemma
-status: scaffold
+status: statement-specified
 source: "§2 lem:orientation-lift (overleaf/sections/02-preliminaries.tex:36) · overleaf/sections/02-preliminaries.tex:36-59 · paper/sections/02-preliminaries.tex:26-38"
 package: measures
 statement_inputs: [GE-D2-cover, GE-D1-admissible, GE-D1-normal, GE-D1-liouville]
@@ -42,13 +42,17 @@ implies uniqueness downstairs.
 
 ## Conventions
 
+Identify Y=S_{g_*}M with S_gM by R_g(x,v)=(x,v/|v|_g). Write π for projection, ι for reversal, A_g for total area, m_g for Liouville probability and P_g for invariant, reversal-symmetric probabilities projecting to dA_g/A_g.
+
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
 See [GE-D2-cover](GE-D2-cover.md), [GE-D1-admissible](GE-D1-admissible.md), [GE-D1-normal](GE-D1-normal.md), [GE-D1-liouville](GE-D1-liouville.md).
 
 ## Proof
 
-Outline. Use [GE-S2-sheet](GE-S2-sheet.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:26-38.
+Outline. Apply sheet averaging to every admissible measure. If the upstairs fibre is a singleton, project the equality with upstairs Liouville probability.
+
+Use [GE-S2-sheet](GE-S2-sheet.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:26-38.
 
 ## Lean correspondence
 
