@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.hopfAveragedIndexNonnegative
 lean_module: GrassmannianYangyang.Frozen.Paper.HopfAveragedIndex
 lean_fingerprint: n1:00000000eaff9119
+provider_target: GrassmannianYangyang.Provider.hopfAveragedIndexNonnegative
+provider_module: GrassmannianYangyang.Provider.Paper.HopfAveragedIndex
+layer: paper
 ---
 
 # GE-S6-hopfIndex: Averaged index inequality for base tests
@@ -50,11 +53,16 @@ Justification: Choose a nonzero smooth compactly supported real ρ on ℝ with c
 
 ## Lean correspondence
 
-Planned frozen declaration `GrassmannianYangyang.hopfAveragedIndexNonnegative` in `GrassmannianYangyang.Frozen.Paper.HopfAveragedIndex` (layer paper), prepared by the conclusion lead.
+`GrassmannianYangyang.Provider.hopfAveragedIndexNonnegative` in `GrassmannianYangyang.Provider.Paper.HopfAveragedIndex` (layer `paper`) proves the frozen statement `GrassmannianYangyang.hopfAveragedIndexNonnegative` in `GrassmannianYangyang.Frozen.Paper.HopfAveragedIndex`, conditional on the registered external stubs [GE-X-liouville](GE-X-liouville.md) and [GE-X-morseIndex](GE-X-morseIndex.md) (via [GE-S2-liouville](GE-S2-liouville.md) and [GE-S2-segment](GE-S2-segment.md)).
+
+- Step 1: `normalIndex_nonneg_of_noConjugatePoints` applies `GrassmannianYangyang.conjugateDirection_iff_negativeIndex` against `NoConjugatePoints g`.
+- Step 2: `continuous_base_derivative`, `contDiff_orbit_base_test`, and `hasDerivAt_orbit_base_test` establish continuity of `D_f` on `UnitSphere g`, orbitwise `C^∞` regularity via `UnitTangent.smooth_sprayFlow`, and the chain rule `(f ∘ π ∘ φ_t z)' = D_f(φ_t z)` via `TauCeti.Manifold.hasDerivAt_comp_curve` and `SmoothMetric.flow_is_velocity`.
+- Step 3: `integral_time_average_flow` (product integrability, Fubini `integral_integral_swap`, and Liouville flow invariance from `GrassmannianYangyang.liouvilleMemAdmissible`), `integral_mul_deriv_eq_zero` (vanishing cross term), `orbit_cutoff_index_split`, and `hopfAveragedIndex_cutoff_bound` (rescaling `t = T u` via `Measure.integral_comp_div` for a `ContDiffBump (0 : ℝ)` cutoff) yield the `O(T⁻²)` upper bound, and `hopfAveragedIndexNonnegative` takes `T → +∞` via `ge_of_tendsto`.
 
 ## Open issues
 
-- [note] The averaged-index inequality was separated from the reviewed GE-S6-Hopf expansion. This statement is frozen after independent review, and its own independent expansion review passed.
+- [note] Provider `GrassmannianYangyang.Provider.hopfAveragedIndexNonnegative` is implemented and checked without `sorry`; linking `GrassmannianYangyang.Frozen.Paper.HopfAveragedIndex` to the provider is pending coordinator publication. Conditional on registered external stubs `GE-X-liouville` and `GE-X-morseIndex`.
+- [note] Targeted blueprint audit (`check_blueprint.py --lean GE-S6-hopfIndex`) exposed one missing frozen dependency edge `GE-S6-hopfIndex -> GE-D1-jacobi` (`GrassmannianYangyang.HasConjugatePoints`, appearing as the implicit LHS of `Iff.mpr` on `GrassmannianYangyang.conjugateDirection_iff_negativeIndex`); `proof_inputs` was left unchanged per worker boundary for coordinator/lead update.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_c7b20d610662 | scope: statement | verdict: pass | campaign/reviews/conclusion-hopf-index-statement.md
