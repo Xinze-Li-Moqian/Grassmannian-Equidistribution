@@ -1,15 +1,12 @@
-# Coordinator checkpoint: Theorem 1.1 campaign (handover 2, chat coordinator -> new chat coordinator, 2026-12-13 ~17:41 EST)
+# Coordinator checkpoint: Theorem 1.1 campaign (chat coordinator, phoenix account, 2026-12-13 ~18:40 EST)
 
-Written by the chat coordinator (Claude Opus 5.5 medium, orca_session_id:780e853f-…), which hands over because its Claude
-account (yli68) hit its 5-hour limit; Claude launches now use the new account (owner decision, msg_750d9b3ccae6).
-Earlier checkpoints are in git history (`git log -p campaign/checkpoints/coordinator.md`).
+Taken over from handover 2 (orca_session_id:7e1fa106-…, Claude Opus 5.5 medium). Earlier checkpoints are in git history.
 
 ## Take over
 1. `orca orchestration run-use --id run_cef001381d97 --json` (paper Run). Orca CLI calls need to run outside the client
    sandbox (EPERM on the socket).
-2. Read `campaign/STATUS.md` (facts + hand notes), this file, `formalization.json`, the top of `campaign/intake-ledger.md`
-   (the request queue).
-3. `orca orchestration check` in full. Then confirm takeover to the owner relay by replying to its handoff message.
+2. Read `campaign/STATUS.md`, this file, `formalization.json`, the queue at the top of `campaign/intake-ledger.md`.
+3. `orca orchestration check` in full; confirm takeover to the owner relay `run:run_ab2819a145ec` (--type status).
 
 ## Layout and mechanics (unchanged)
 - Repo `/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution`, branch `formalize-thm11`. Never push, never touch main.
@@ -44,34 +41,37 @@ Earlier checkpoints are in git history (`git log -p campaign/checkpoints/coordin
 6. Keep the math_orchestrator busy in parallel with reviews of its drafts.
 7. Do not stop or release any lead, worker, assistant or intake without an owner decision.
 
+## New owner rules this session (recorded in events.jsonl)
+8. The relay (interaction owner) manages the live map and the session watcher; nobody else starts/stops/restarts them.
+9. The relay owns CRC remote verification (verification.remote); the watcher milestone problem is off the coordinator list.
+10. Lead launches always use --keep-open. The dynamics lead was launched without it: if Orca closes it, relaunch at once
+    with --keep-open (--retry-of its Dispatch or same package and brief) without asking, and record it.
+11. Leads and reviewers report to intake (dispatch:ctx_6b3063b291d6); only blockers/urgent go directly to the coordinator,
+    with a copy to intake. Owner and relay messages still come to the coordinator.
+12. max_leads 4 (dynamics approved, q1213-180128). When the jacobi lead finishes, its slot may pass to the next ready package
+    (next by --ready packages: fourier, currents, geodesics).
+13. The math_orchestrator drafts Lean statements for all statement-specified nodes of unstaffed packages (Drafts/<Pkg>.lean,
+    Drafts/INDEX.md), one package per batch, contribute --nodes, releases claims after each batch.
+Mechanics: never `git commit --amend` (shared checkout; see git log around 379426097). Commit only your own hunk of a file
+others edit by staging a constructed blob (git hash-object -w; git update-index --cacheinfo) and `git commit` without
+pathspec. `record` refuses a coordinator decision whose summary mentions "owner": cite the answer id instead.
+
 ## Live sessions (paper Run unless stated)
 | Role | Dispatch (latest) | Own Run | State |
 | --- | --- | --- | --- |
-| Lead jacobi (codex sol high) | ctx_ecf3b2e00f26 | run_ddd112c20fc9 | 5 proofs formalized (899ae8343); integration config-pins disposed; acceptance review next. GE-L2.3/2.4 in progress. |
-| Lead measures (agy neon high) | ctx_842d321192f9 | run_31f10e353a83 | 8 frozen (5c9d5a35a); GE-L2.1 sketched (dac2a7928); proof workers next; batch-2 review (GE-S2-sheet, GE-L2.2) running. Asks to promote GE-D2-cover and GE-S2-disint (pass --lean as proved). |
-| Lead conclusion (codex sol high) | ctx_58bf1285d338 | run_e20c634ce13c | GE-S6-GB + 8 statements frozen (7e88a3086). Prose nits optional: GE-S6-dense first Statement sentence; drop GE-D2-cover link in GE-S6-Hopf Conventions. |
-| Intake (agy hydrogen medium) | ctx_6b3063b291d6 | - | standing; keeps the queue. Idle-escalations from Orca are expected. |
-| Coordinator assistant (codex astra medium) | ctx_7ba8cbfaea66 | - | 13 readiness packets done (campaign/assistant-packets/readiness-*.md); idle. |
-| Coordinator review assistant (codex astra medium) | ctx_638567d05962 | - | standing; measures batch-1 packet 3e03d1ec0 done. |
-| math_orchestrator (codex astra medium) | ctx_b536b02f1f08 | - | Finished: 31 node revisions 021e731b6..4d9d084b7 across 13 packages (global choices from the packets). NOT YET REVIEWED. Claimed nodes GE-D2-return, GE-D2-mode, GE-D2-wave, GE-S5-prime: release after review. |
-Follow-ups to a retained worker: one message to its latest Dispatch; it discovers its own Task/Dispatch.
-Geometry lead ctx_aa1c6a9af310 released and recorded ended (q1213-170556). max_leads 3; allocation approved: geometry
-(done), jacobi, measures, conclusion.
+| Lead jacobi (codex sol high) | ctx_ecf3b2e00f26 | run_ddd112c20fc9 | 5 accepted (frame, square, persist; segment, closed cond. GE-X-morseIndex); GE-L2.3, GE-L2.4 formalized cond.; GE-D2-index formalized; GE-L2.5 sketched; covector proof worker ctx_2bbd1a3d160b; index acceptance review running (config-pins disposition recorded 8d08f5d3a). |
+| Lead measures (agy neon high) | ctx_842d321192f9 | run_31f10e353a83 | GE-D2-cover accepted; other 9 formalized (GE-S2-liouville, GE-L2.1 cond. GE-X-liouville); integration + batched Codex acceptance review next. |
+| Lead conclusion (codex sol high) | ctx_58bf1285d338 | run_e20c634ce13c | glue, lower, sum, dense formalized (linked 805499a47); O, empty sketched; Hopf frozen with passed expansion; new child GE-S6-hopfIndex (statement-specified, 1603fbd08) needs Lean decl + Antigravity statement review; integration rerun after f50407512. |
+| Lead dynamics (agy neon high, NO keep-open) | ctx_dad8d2deef0d | run_8534826cb7b3 | launched 088f0e53e; GE-D2-return released to it (064fb594e); ten statement edge sets done (18ac385fe); prepares GE-X-symplecticReturn / GE-X-contrerasOliveira stubs for coordinator freeze on Codex PASS. |
+| Intake (agy hydrogen medium) | ctx_6b3063b291d6 | - | standing; idle-escalations are expected. |
+| Coordinator review assistant (codex astra medium) | ctx_638567d05962 | - | standing; packets a1a88d117 (jacobi five) and 47d82e37b (measures batch 2). |
+| math_orchestrator (codex astra medium) | ctx_ff696098b8fe (follow-up of ctx_b536b02f1f08) | - | Lean statement drafts, fourier first. Still holds GE-D2-mode, GE-D2-wave, GE-S5-prime claims from the 021e731b6..4d9d084b7 revisions. |
+Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9d9, ctx_7ba8cbfaea66 (coordinator assistant).
 
-## Pending for the successor (in queue order)
-1. GE-D2-cover and GE-S2-disint promotion (measures, msg_56474f6b0576).
-2. Jacobi acceptance review result, then acceptance of GE-S2-frame/square/segment/persist/closed (segment and closed
-   conditional on GE-X-morseIndex).
-3. Measures batch-2 statement review (GE-S2-sheet, GE-L2.2), then freeze.
-4. Review the orchestrator's 31 revisions (021e731b6..4d9d084b7; split read-only checks across subagents; record the
-   adoption in campaign/reviews/orchestrator-drafts-adoption.md); then give it its next job.
-5. Watcher blocker: `remote_verify.py milestone` fails because verification is not set up (event ~line 868). Either set up
-   `verification.setup`/remote (CRC; see `git show ffc583d4e:campaign/checkpoints/coordinator.md`) or ask the owner to
-   pause the watcher's milestone step.
-6. Later: create GE-S5-smoothReturn (geodesics, replaces GE-S5-prime's GE-X-primeReturnPerturbation edge) and the seven
-   special literature children (GE-X-RHW, GE-X-Han, GE-X-BLP-genusZero, GE-X-GR-*) when those packages are staffed.
+## Pending
+1. Orchestrator revisions 086c18e61..4d9d084b7 (12 commits, 29 nodes): read-only subagent checks running; decide, append to
+   campaign/reviews/orchestrator-drafts-adoption.md (021e731b6 already adopted), release GE-D2-mode/wave and GE-S5-prime claims.
+2. Acceptance reports as they arrive: jacobi index (GE-D2-index, GE-L2.3, GE-L2.4), measures (9 nodes), conclusion (four).
+3. Freezes on statement-review PASS: GE-S6-hopfIndex; dynamics GE-S2-period, GE-D2-return and the two external stubs.
+4. Later: GE-S5-smoothReturn and the seven special literature children when those packages are staffed.
 
-## Open skill issues recorded this campaign (selection)
-provider-chronology rename; config-pins path dependency (integration_check); relay mail needs `--type`; leads without a
-terminal handle cannot be closed by `close` (end recorded by hand); `contribute` refuses a follow-up Dispatch whose
-original launch has no session (register under the original Dispatch).
