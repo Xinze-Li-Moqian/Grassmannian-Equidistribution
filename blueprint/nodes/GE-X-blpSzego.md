@@ -2,7 +2,7 @@
 id: GE-X-blpSzego
 kind: theorem
 status: statement-specified
-source: "BLP Def. 2.3, (2.8), (4.1), arXiv 2301.07391v3 pp. 9, 16 · overleaf/sections/02-preliminaries.tex:167-176 · paper/sections/02-preliminaries.tex:118-134"
+source: "BLP Def. 2.3, (2.8), (4.1), arXiv 2301.07391v3 pp. 9, 16 · optional project input for the positive-mode argument"
 package: literature
 statement_inputs: [GE-D2-mode, GE-D1-liouville]
 proof_inputs: []
@@ -28,7 +28,7 @@ Let (M,g) be a smooth closed oriented Riemannian surface, SM its unit tangent bu
 
 Here X is the geodesic generator, H=[V,X], η±=(X∓iH)/2 and $\pi^*\phi$ denotes multiplication by the pullback from the base. The nonnegative-mode sum includes degree zero. In the proof of (4.1) all modes are smooth under condition (ii).
 
-**Project application outside the stub.** GE-S2-Szego uses GE-S2-Fourier directly. For the alternative commutator argument set φ=0 and Xu=0. Check the required mode regularity and pass from the sum including zero to the strictly positive sum by subtracting u₀. Transpose X with a minus sign for Liouville bilinear tests.
+**Project application outside the stub.** GE-S2-Szego uses GE-S2-Fourier directly. The proof at overleaf/sections/02-preliminaries.tex:210–219 uses Fourier support. For an alternative derivation when Xu=0 and only u₀,u₁,u₋₁ are known smooth, use GE-S2-Fourier at index k to write η₋uₖ₊₁=−η₊uₖ₋₁. Propagate smoothness upward by elliptic regularity of η₋ on each mode and downward by that of η₊, starting with the known modes (BLP p. 8 after (2.6), p. 16 proof of Theorem 4.1, (iii)⇒(ii)). Only then use (4.1) with φ=0. Subtract u₀ to pass to strictly positive modes and transpose X with a minus sign on bilinear tests.
 
 Checked PDF SHA-256 `897afa2d1b5176f5194d1662d98d43592178cf92311795536bd84e382e2cb774`.
 
@@ -40,46 +40,10 @@ Outline. Keep this theorem as a separate open literature obligation. Check the c
 
 ## Lean correspondence
 
-Registered external obligation. The strict predicate is a definition. Its external witness is unproved.
-
-Registered signature, with proof omitted.
-
-```lean
-open GrassmannianEquidistribution Bundle Module
-open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
-namespace ExternalInputs
-variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
-  {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
-  [CompactSpace M] [T2Space M] [SecondCountableTopology M] [ConnectedSpace M]
-  [MeasurableSpace M] [BorelSpace M] [Fact (finrank ℝ B = 2)]
-variable (B M) in
-theorem blpSzego : External.BLPSzego B M
-```
-
-Predicate body in its original local context.
-
-```lean
-def BLPSzego : Prop :=
-  ∀ (g : SmoothMetric B M) (o : TauCeti.Manifold.Orientation IB M (Fin 2)),
-    letI : RiemannianBundle (fun x : M ↦ TangentSpace IB x) := ⟨g.toRiemannianMetric⟩
-    ∀ (u : (g.Sphere → ℂ) → ℂ) (a b c : g.Sphere → ℂ),
-      IsDistribution o u → WeakFirstIntegral o u →
-      SmoothTest o a → SmoothTest o b → SmoothTest o c →
-      HasMode o u 0 (functionPairing g.liouville a) →
-      HasMode o u (-1) (functionPairing g.liouville b) →
-      HasMode o u 1 (functionPairing g.liouville c) →
-      ∃ S, IsSzego o u S ∧
-      ∀ f, SmoothTest o f → -S (flowDerivative f) =
-        functionPairing g.liouville
-          (fun z ↦ (flowDerivative a z + Complex.I * horizontalDerivative o a z) / 2 -
-                   (flowDerivative b z - Complex.I * horizontalDerivative o b z) / 2) f
-```
-
-- Adapt `ExternalInputs.blpSzego` from `formalization/ExternalInputs/BLP.lean:44` at `836d63c`.
-- Import `GrassmannianEquidistribution.External.BLPSzego` from `formalization/GrassmannianEquidistribution/Paper/External/BLP.lean:63` at `836d63c`.
+The target for the distributional assertion requires smoothness of every mode and of the transport expression, as in the proof of (4.1). The historical predicate `External.BLPSzego` in `formalization/GrassmannianEquidistribution/Paper/External/BLP.lean:63` at `836d63c` assumes smoothness only in degrees 0 and ±1. It is a separate project consequence requiring the regularity argument above.
 
 ## Open issues
 
-Equation (4.1) occurs in the proof under the smooth-mode hypothesis. For use beyond that setting, justify the distributional commutator by testing (2.8) by duality.
+- [note] No current consumer. The implication from the low-mode hypotheses to all-mode regularity lies outside this stub.
 
 ## Review log
