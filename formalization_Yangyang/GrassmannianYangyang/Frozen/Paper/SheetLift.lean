@@ -10,6 +10,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
+import GrassmannianYangyang.Provider.Paper.SheetLift
 
 @[expose] public noncomputable section
 
@@ -53,6 +54,7 @@ theorem orientationSheetLift
       c.2.2.2.1 (reversal c.2.2.1 z) = reversal g (c.2.2.2.1 z)) ∧
     (∀ (μ : ProbabilityMeasure (UnitSphere g)),
       μ ∈ admissible g → c.2.2.2.2.2 μ ∈ admissible c.2.2.1) ∧
-    ((liouville c.2.2.1).map c.2.2.2.1 = liouville g) := by sorry
+    ((liouville c.2.2.1).map c.2.2.2.1 = liouville g) :=
+  Provider.orientationSheetLift g
 
 end GrassmannianYangyang

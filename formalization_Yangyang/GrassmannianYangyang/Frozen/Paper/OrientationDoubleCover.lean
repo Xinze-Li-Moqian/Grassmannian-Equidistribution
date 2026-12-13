@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
+import GrassmannianYangyang.Provider.Paper.OrientationDoubleCover
 
 @[expose] public noncomputable section
 
@@ -42,6 +43,7 @@ theorem orientationDoubleCover
     (∀ (ν : ProbabilityMeasure (UnitSphere c.2.2.1)),
       ν ∈ admissible c.2.2.1 → ν.map c.2.2.2.1 ∈ admissible g) ∧
     ((liouville c.2.2.1).map c.2.2.2.1 = liouville g) ∧
-    (admissible c.2.2.1 = {liouville c.2.2.1} → admissible g = {liouville g}) := by sorry
+    (admissible c.2.2.1 = {liouville c.2.2.1} → admissible g = {liouville g}) :=
+  Provider.orientationDoubleCover g
 
 end GrassmannianYangyang

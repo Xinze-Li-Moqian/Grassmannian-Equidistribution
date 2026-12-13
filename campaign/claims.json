@@ -1,6 +1,6 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-13T22:48:23+00:00",
+ "updated": "2026-12-13T23:00:07+00:00",
  "claims": [
   {
    "node": "GE-D2-mode",
@@ -48,36 +48,14 @@
   },
   {
    "node": "GE-L2.2",
-   "claimant": "measures-statement-v1-batch2",
-   "role": "reviewer",
+   "claimant": "lead-measures",
+   "role": "lead",
    "package": "measures",
-   "dispatch": "ctx_91f5356f21ee",
+   "dispatch": "ctx_842d321192f9",
    "session": "",
-   "since": "2026-12-13T22:37:32+00:00",
+   "since": "2026-12-13T22:56:13+00:00",
    "by": "structworker_572a258a-0c04-41a9-92e1-64a8d07256e0",
-   "note": "claimed at launch"
-  },
-  {
-   "node": "GE-L2.3",
-   "claimant": "Jacobi lead",
-   "role": "lead",
-   "package": "jacobi",
-   "dispatch": "ctx_ecf3b2e00f26",
-   "session": "orca_session_id:60993c55-af5c-4b3d-b258-9c3bb44b95cb",
-   "since": "2026-12-13T22:37:50+00:00",
-   "by": "structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e",
-   "note": "Expand and assemble the two now-frozen Section 2 index lemmas from their proved children."
-  },
-  {
-   "node": "GE-L2.4",
-   "claimant": "Jacobi lead",
-   "role": "lead",
-   "package": "jacobi",
-   "dispatch": "ctx_ecf3b2e00f26",
-   "session": "orca_session_id:60993c55-af5c-4b3d-b258-9c3bb44b95cb",
-   "since": "2026-12-13T22:37:50+00:00",
-   "by": "structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e",
-   "note": "Expand and assemble the two now-frozen Section 2 index lemmas from their proved children."
+   "note": "Final 3 measures proofs (GE-S2-sheet, GE-L2.2, GE-S2-liouville), closing GE-L2.1"
   },
   {
    "node": "GE-L2.5",
@@ -102,26 +80,26 @@
    "note": "Expand the smooth cotangent transport and signed first-integral arguments for the frozen transport statements."
   },
   {
-   "node": "GE-S2-generator",
+   "node": "GE-S2-liouville",
    "claimant": "lead-measures",
    "role": "lead",
    "package": "measures",
    "dispatch": "ctx_842d321192f9",
    "session": "",
-   "since": "2026-12-13T22:32:40+00:00",
+   "since": "2026-12-13T22:56:13+00:00",
    "by": "structworker_572a258a-0c04-41a9-92e1-64a8d07256e0",
-   "note": "Batch-2 statements (GE-S2-sheet, GE-L2.2), GE-D2-cover layer/acceptance, GE-L2.1 expansion/sketch, and GE-S2-disint/GE-S2-generator proofs"
+   "note": "Final 3 measures proofs (GE-S2-sheet, GE-L2.2, GE-S2-liouville), closing GE-L2.1"
   },
   {
    "node": "GE-S2-sheet",
-   "claimant": "measures-statement-v1-batch2",
-   "role": "reviewer",
+   "claimant": "lead-measures",
+   "role": "lead",
    "package": "measures",
-   "dispatch": "ctx_91f5356f21ee",
+   "dispatch": "ctx_842d321192f9",
    "session": "",
-   "since": "2026-12-13T22:37:32+00:00",
+   "since": "2026-12-13T22:56:13+00:00",
    "by": "structworker_572a258a-0c04-41a9-92e1-64a8d07256e0",
-   "note": "claimed at launch"
+   "note": "Final 3 measures proofs (GE-S2-sheet, GE-L2.2, GE-S2-liouville), closing GE-L2.1"
   },
   {
    "node": "GE-S5-prime",
@@ -168,17 +146,6 @@
    "note": "Frozen-statement proof expansions and eligible provider work"
   },
   {
-   "node": "GE-S6-dense",
-   "claimant": "Conclusion lead",
-   "role": "lead",
-   "package": "conclusion",
-   "dispatch": "ctx_58bf1285d338",
-   "session": "",
-   "since": "2026-12-13T22:39:39+00:00",
-   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Frozen-statement proof expansions and eligible provider work"
-  },
-  {
    "node": "GE-S6-empty",
    "claimant": "Conclusion lead",
    "role": "lead",
@@ -191,39 +158,6 @@
   },
   {
    "node": "GE-S6-flat",
-   "claimant": "Conclusion lead",
-   "role": "lead",
-   "package": "conclusion",
-   "dispatch": "ctx_58bf1285d338",
-   "session": "",
-   "since": "2026-12-13T22:39:39+00:00",
-   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Frozen-statement proof expansions and eligible provider work"
-  },
-  {
-   "node": "GE-S6-glue",
-   "claimant": "Conclusion lead",
-   "role": "lead",
-   "package": "conclusion",
-   "dispatch": "ctx_58bf1285d338",
-   "session": "",
-   "since": "2026-12-13T22:39:39+00:00",
-   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Frozen-statement proof expansions and eligible provider work"
-  },
-  {
-   "node": "GE-S6-lower",
-   "claimant": "Conclusion lead",
-   "role": "lead",
-   "package": "conclusion",
-   "dispatch": "ctx_58bf1285d338",
-   "session": "",
-   "since": "2026-12-13T22:39:39+00:00",
-   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Frozen-statement proof expansions and eligible provider work"
-  },
-  {
-   "node": "GE-S6-sum",
    "claimant": "Conclusion lead",
    "role": "lead",
    "package": "conclusion",

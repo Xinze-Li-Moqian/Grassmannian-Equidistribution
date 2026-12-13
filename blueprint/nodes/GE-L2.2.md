@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.orientationDoubleCover
 lean_module: GrassmannianYangyang.Frozen.Paper.OrientationDoubleCover
+provider_target: GrassmannianYangyang.Provider.orientationDoubleCover
+provider_module: GrassmannianYangyang.Provider.Paper.OrientationDoubleCover
+layer: paper
 lean_fingerprint: n1:000000007d61133b
 ---
 
@@ -55,9 +58,21 @@ See [GE-D2-cover](GE-D2-cover.md), [GE-D1-admissible](GE-D1-admissible.md), [GE-
 
 ## Proof
 
-Outline. Apply sheet averaging to every admissible measure. If the upstairs fibre is a singleton, project the equality with upstairs Liouville probability.
+Outline. Assemble the orientation double cover lift, base-marginal identity, area doubling, and Liouville pushforward from [GE-S2-sheet](GE-S2-sheet.md), combine with the pushforward of admissible probabilities along the local isometry $\Pi$, and deduce that admissible uniqueness upstairs descends to admissible uniqueness downstairs.
 
-Use [GE-S2-sheet](GE-S2-sheet.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:26-38.
+### Step 1: Assemble lifting, base marginal, area doubling, and Liouville pushforward from GE-S2-sheet
+
+Justification: Apply [GE-S2-sheet](GE-S2-sheet.md) (`orientationSheetLift g`). For any $\mu \in \mathcal P_g$, its conjuncts directly provide $\widehat\mu \in \mathcal P_{\widehat g}$, $\widehat\pi_*\widehat\mu = dA_{\widehat g}/A_{\widehat g}$ (since $\mu \in \mathcal P_g$ satisfies $\pi_*\mu = dA_g/A_g$), and $\Pi_*\widehat\mu = \mu$, together with $A_{\widehat g} = 2 A_g$ and $\Pi_* m_{\widehat g} = m_g$.
+
+### Step 2: Establish pushforward of admissible probabilities along $\Pi$
+
+Justification: By `OrientationLift.map_admissible g` (using the flow, reversal, and base-area intertwining of the local Riemannian isometry $\Pi$), every $\nu \in \mathcal P_{\widehat g}$ pushes forward to $\Pi_*\nu \in \mathcal P_g$.
+
+### Step 3: Deduce descent of admissible uniqueness
+
+Justification: Assume $\mathcal P_{\widehat g} = \{m_{\widehat g}\}$. For any $\mu \in \mathcal P_g$, Step 1 yields $\widehat\mu \in \mathcal P_{\widehat g}$, hence $\widehat\mu = m_{\widehat g}$; pushing down by $\Pi$ gives $\mu = \Pi_*\widehat\mu = \Pi_* m_{\widehat g} = m_g$. Conversely, $m_{\widehat g} \in \mathcal P_{\widehat g}$ pushes down by Step 2 and Step 1 to $m_g = \Pi_* m_{\widehat g} \in \mathcal P_g$. Therefore $\mathcal P_g = \{m_g\}$.
+
+The detailed argument is located at paper/sections/02-preliminaries.tex:26-38.
 
 ## Lean correspondence
 

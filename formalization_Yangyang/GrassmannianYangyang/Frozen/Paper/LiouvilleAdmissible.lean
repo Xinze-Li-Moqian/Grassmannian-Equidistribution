@@ -4,6 +4,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Admissible
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.LiouvilleAdmissible
 
 @[expose] public noncomputable section
 
@@ -25,6 +26,7 @@ theorem liouvilleMemAdmissible
     [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M]
     [ConnectedSpace M]
     (g : SmoothMetric B M) :
-    liouville g ∈ admissible g := by sorry
+    liouville g ∈ admissible g :=
+  Provider.liouvilleMemAdmissible g
 
 end GrassmannianYangyang

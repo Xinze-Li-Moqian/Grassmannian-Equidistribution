@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.orientationSheetLift
 lean_module: GrassmannianYangyang.Frozen.Paper.SheetLift
+provider_target: GrassmannianYangyang.Provider.orientationSheetLift
+provider_module: GrassmannianYangyang.Provider.Paper.SheetLift
+layer: paper
 lean_fingerprint: n1:00000000afdba62f
 ---
 
@@ -34,7 +37,19 @@ See [GE-D2-cover](GE-D2-cover.md), [GE-D1-area](GE-D1-area.md), [GE-D1-flow](GE-
 
 ## Proof
 
-Outline. Sheet averages are continuous in evenly covered charts and preserve 1 and positivity. Pullbacks average to the original test. Flow and flip permute the preimages bijectively. Integrating a base test with weights ½ gives dA_ĝ/(2A_g), and local isometry preserves angular probability.
+Outline. Use the two-sheeted covering structure of the orientation double cover $p : \widehat M \to M$ and its induced unit-tangent covering $\Pi : S_{\widehat g}\widehat M \to S_g M$ with deck involution $\tau_S$, which is a local Riemannian isometry. Establish the sheet-averaging integral formula, pushforward recovery, area doubling, normalized base-area lift, flow and reversal intertwining, admissibility of the lift, and pushforward of Liouville probability from `GrassmannianEquidistribution.OrientationLift`.
+
+### Step 1: Establish the equal-weight integral formula and pushforward recovery
+
+Justification: For every probability $\mu$ on $S_g M$, continuous test $f \in C(S_{\widehat g}\widehat M, \mathbb R)$, and right inverse $s$ of $\Pi$, `OrientationLift.lift_integral` evaluates $\int f\,d\widehat\mu = \int \frac{1}{2}(f(s z) + f(\tau_S(s z)))\,d\mu(z)$ using the two-sheeted conditional midpoint kernel. Applying `(OrientationLift.sphereTwoSheeted g).map_lift μ` gives $\Pi_*\widehat\mu = \mu$.
+
+### Step 2: Establish the area factor of two and the lifted base marginal
+
+Justification: Because $p : (\widehat M, \widehat g) \to (M, g)$ is a two-sheeted local Riemannian isometry, `OrientationLift.area_mass` gives $A_{\widehat g} = 2 A_g$. Naturality of the two-sheeted lift along $\widehat\pi : S_{\widehat g}\widehat M \to \widehat M$ and $\pi : S_g M \to M$ (`TwoSheeted.lift_natural`) combined with `OrientationLift.area_lift` shows that whenever $\pi_*\mu = dA_g/A_g$, the lift satisfies $\widehat\pi_*\widehat\mu = dA_{\widehat g}/A_{\widehat g}$.
+
+### Step 3: Intertwine geodesic flow and reversal, and lift admissibility and Liouville
+
+Justification: Local Riemannian isometry yields $\Pi \circ \varphi_t^{\widehat g} = \varphi_t^g \circ \Pi$ (`OrientationLift.sphereProjection_flow`) and $\Pi \circ \iota_{\widehat g} = \iota_g \circ \Pi$ (`OrientationLift.sphereProjection_reverse`). By naturality of the equal-weight lift with respect to flow, reversal, and base projection, `OrientationLift.lift_admissible` shows $\mu \in \mathcal P_g \implies \widehat\mu \in \mathcal P_{\widehat g}$. Finally, `OrientationLift.map_liouville` combines `map_angular` and `map_areaProbability` to give $\Pi_* m_{\widehat g} = m_g$.
 
 The source argument is located at paper/sections/02-preliminaries.tex:26-36.
 

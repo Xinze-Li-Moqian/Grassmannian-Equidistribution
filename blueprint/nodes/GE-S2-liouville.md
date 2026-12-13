@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.liouvilleMemAdmissible
 lean_module: GrassmannianYangyang.Frozen.Paper.LiouvilleAdmissible
+provider_target: GrassmannianYangyang.Provider.liouvilleMemAdmissible
+provider_module: GrassmannianYangyang.Provider.Paper.LiouvilleAdmissible
+layer: paper
 lean_fingerprint: n1:0000000059e2c468
 ---
 
@@ -34,9 +37,21 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D1-liouville](GE-D1-liouville.m
 
 ## Proof
 
-Outline. Uniform angle gives reversal symmetry and integrating the constant fibre test gives normalized area. Use the cited invariance on oriented M. Otherwise push invariant Liouville probability down the local isometry.
+Outline. Split into orientable and nonorientable cases for the closed connected surface $M$. On an orientable surface apply the frozen external stub [GE-X-liouville](GE-X-liouville.md) directly; on a nonorientable surface apply [GE-X-liouville](GE-X-liouville.md) to the connected orientation double cover $(\widehat M, \widehat g)$ and push admissibility and Liouville probability downstairs via [GE-L2.2](GE-L2.2.md).
 
-Use [GE-X-liouville](GE-X-liouville.md), [GE-L2.2](GE-L2.2.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:11-13.
+### Step 1: Handle the orientable case directly from GE-X-liouville
+
+Justification: If $M$ is orientable (`TauCeti.Orientable 𝓘(ℝ, B) M`), `SmoothMetric.orientation_of_orientable` supplies an orientation $o$ on $M$. Combining $o$ with the frozen external stub [GE-X-liouville](GE-X-liouville.md) (`externalLiouville B M`) in `SmoothMetric.liouville_admissible_oriented` proves $m_g \in \mathcal P_g$ (reversal invariance and normalized area projection hold unconditionally from the angular definition of $m_g$, and flow invariance follows from unnormalized Liouville invariance).
+
+### Step 2: Lift to the connected orientation double cover in the nonorientable case
+
+Justification: If $M$ is nonorientable, since $M$ is connected, `OrientationLift.connected` proves that the orientation double cover $\widehat M = \mathrm{OrientationCover}(\mathcal I(\mathbb R, B), M)$ is connected (hence nonempty) and carries its canonical orientation `OrientationLift.canonical B M`. Instantiating the two-universe frozen external stub [GE-X-liouville](GE-X-liouville.md) at `(B, OrientationCover 𝓘(ℝ, B) M)` in `SmoothMetric.liouville_admissible_oriented` yields $m_{\widehat g} \in \mathcal P_{\widehat g}$.
+
+### Step 3: Push admissibility and Liouville probability downstairs via GE-L2.2
+
+Justification: Apply [GE-L2.2](GE-L2.2.md) (`orientationDoubleCover g`). Its Liouville pushforward conjunct identifies $m_g = \Pi_* m_{\widehat g}$, and its admissible pushforward conjunct sends $m_{\widehat g} \in \mathcal P_{\widehat g}$ to $\Pi_* m_{\widehat g} \in \mathcal P_g$, concluding $m_g \in \mathcal P_g$.
+
+The detailed argument is located at paper/sections/02-preliminaries.tex:11-13.
 
 ## Lean correspondence
 
