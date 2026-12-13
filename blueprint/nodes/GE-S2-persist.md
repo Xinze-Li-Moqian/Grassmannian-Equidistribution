@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.normalIndexPersistence
 lean_module: GrassmannianYangyang.Frozen.Paper.NormalIndexPersistence
 lean_fingerprint: n1:00000000c5eabb9e
+provider_target: GrassmannianYangyang.Provider.normalIndexPersistence
+provider_module: GrassmannianYangyang.Provider.Paper.NormalIndexPersistence
+layer: paper
 ---
 
 # GE-S2-persist: Fixed-test persistence and transport
@@ -72,7 +75,10 @@ each case.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+`GrassmannianYangyang.Provider.normalIndexPersistence` supplies the frozen theorem
+by definitional equality. Steps 1–2 use `normalIndex_persists` in the chart C²
+topology, which applies `continuous_normalIndex_C2`. Step 3 uses
+`negativeIndex_flow` and `negativeIndex_reverse` for the two equivalences.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.continuous_normalIndex_C2` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Persistence.lean:33` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.normalIndex_persists` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Persistence.lean:58` at `836d63c`.

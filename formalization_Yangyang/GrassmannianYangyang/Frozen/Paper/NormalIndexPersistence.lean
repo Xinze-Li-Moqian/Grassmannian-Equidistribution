@@ -3,6 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Paper.NormalIndex
+public import GrassmannianYangyang.Provider.Paper.NormalIndexPersistence
 
 @[expose] public noncomputable section
 
@@ -28,6 +29,7 @@ theorem normalIndexPersistence
       ∀ᶠ p : SmoothMetric B M × UnitSphere g in 𝓝 (g, z),
         normalIndex p.1 (radial g p.1 p.2) b < 0) ∧
     (∀ (z : UnitSphere g) (t : ℝ), negative (geodesicFlow g t z) ↔ negative z) ∧
-    (∀ (z : UnitSphere g), negative (reversal g z) ↔ negative z) := by sorry
+    (∀ (z : UnitSphere g), negative (reversal g z) ↔ negative z) :=
+  Provider.normalIndexPersistence g
 
 end GrassmannianYangyang
