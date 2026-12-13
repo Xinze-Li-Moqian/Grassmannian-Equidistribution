@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.orientationCover
+lean_module: GrassmannianYangyang.Frozen.Paper.OrientationCover
 ---
 
 # GE-D2-cover: Prescribed orientation cover
@@ -35,11 +37,66 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
+Frozen candidate `GrassmannianYangyang.orientationCover` in `GrassmannianYangyang.Frozen.Paper.OrientationCover`. Transparent `abbrev` bundling the orientation double cover base projection `p`, base deck involution `τ`, pullback metric `ĝ = p* g`, induced unit-sphere covering `Π`, sphere deck involution `τ_S`, and equal-weight probability lift `μ ↦ μ̂`.
 
-- Import `GrassmannianEquidistribution.OrientationLift.sphereProjection` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/OrientationLift.lean:103` at `836d63c`.
-- Import `GrassmannianEquidistribution.OrientationLift.metric` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/OrientationLift.lean:79` at `836d63c`.
+- Import `GrassmannianEquidistribution.OrientationLift.projection` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/OrientationLift.lean:27` at `836d63c`.
 - Import `GrassmannianEquidistribution.OrientationLift.deck` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/OrientationLift.lean:31` at `836d63c`.
+- Import `GrassmannianEquidistribution.OrientationLift.metric` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/OrientationLift.lean:79` at `836d63c`.
+- Import `GrassmannianEquidistribution.OrientationLift.sphereProjection` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/OrientationLift.lean:103` at `836d63c`.
+- Import `GrassmannianEquidistribution.OrientationLift.sphereDeck` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/OrientationLift.lean:108` at `836d63c`.
+- Import `GrassmannianEquidistribution.OrientationLift.sphereTwoSheeted` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Directions.lean:39` at `836d63c`.
+- Import `GrassmannianEquidistribution.TwoSheeted.lift` from `formalization/GrassmannianEquidistribution/MeasureTheory/Measure/TwoSheeted.lean:68` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory TopologicalSpace Module
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open scoped GrassmannianEquidistribution.SmoothMetric
+open scoped GrassmannianEquidistribution.OrientationLift
+open GrassmannianYangyang
+universe u v
+
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
+  {M : Type v} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
+
+example (g : SmoothMetric B M) :
+    C(TauCeti.Manifold.OrientationCover 𝓘(ℝ, B) M, M) :=
+  (orientationCover g).1
+
+example (g : SmoothMetric B M) :
+    C(TauCeti.Manifold.OrientationCover 𝓘(ℝ, B) M,
+      TauCeti.Manifold.OrientationCover 𝓘(ℝ, B) M) :=
+  (orientationCover g).2.1
+
+example (g : SmoothMetric B M) :
+    SmoothMetric B (TauCeti.Manifold.OrientationCover 𝓘(ℝ, B) M) :=
+  (orientationCover g).2.2.1
+
+example (g : SmoothMetric B M) :
+    C(UnitSphere (orientationCover g).2.2.1, UnitSphere g) :=
+  (orientationCover g).2.2.2.1
+
+example (g : SmoothMetric B M) :
+    C(UnitSphere (orientationCover g).2.2.1, UnitSphere (orientationCover g).2.2.1) :=
+  (orientationCover g).2.2.2.2.1
+
+example [CompactSpace M] [T2Space M] (g : SmoothMetric B M)
+    (μ : ProbabilityMeasure (UnitSphere g)) :
+    ProbabilityMeasure (UnitSphere (orientationCover g).2.2.1) :=
+  (orientationCover g).2.2.2.2.2 μ
+
+example [CompactSpace M] [T2Space M] (g : SmoothMetric B M)
+    (μ : ProbabilityMeasure (UnitSphere g))
+    (F : C(UnitSphere (orientationCover g).2.2.1, ℝ)) : ℝ :=
+  ∫ z, F z ∂((orientationCover g).2.2.2.2.2 μ : Measure (UnitSphere (orientationCover g).2.2.1))
+
+example [CompactSpace M] [T2Space M] (g : SmoothMetric B M)
+    (μ : ProbabilityMeasure (UnitSphere g)) :
+    ProbabilityMeasure (UnitSphere g) :=
+  ((orientationCover g).2.2.2.2.2 μ).map (orientationCover g).2.2.2.1
+
+end
+```
 
 ## Open issues
 
