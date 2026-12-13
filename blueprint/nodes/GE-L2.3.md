@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§2 lem:index-criterion (overleaf/sections/02-preliminaries.tex:90) · overleaf/sections/02-preliminaries.tex:90-97 · paper/sections/02-preliminaries.tex:40-60"
 package: jacobi
 statement_inputs: [GE-D2-index, GE-D1-jacobi, GE-D1-region, GE-D2-radial, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base]
-proof_inputs: [GE-S2-segment, GE-S2-persist, GE-S2-closed]
+proof_inputs: [GE-S2-segment, GE-S2-persist, GE-S2-closed, GE-D1-reverse]
 owner: unassigned
 interface_version: 1
 difficulty: standard

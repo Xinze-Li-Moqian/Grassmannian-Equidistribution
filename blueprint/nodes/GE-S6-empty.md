@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · overleaf/sections/06-conclusion.tex:3-3 · paper/sections/06-conclusion.tex:3-16"
 package: conclusion
 statement_inputs: [GE-D4-chi, GE-D1-region, GE-D1-metric]
-proof_inputs: [GE-S6-Hopf, GE-S6-GB, GE-S6-flat]
+proof_inputs: [GE-S6-Hopf, GE-S6-GB, GE-S6-flat, GE-D1-area]
 owner: unassigned
 interface_version: 1
 difficulty: standard
