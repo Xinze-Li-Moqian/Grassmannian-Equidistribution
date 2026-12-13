@@ -1,33 +1,33 @@
 <!-- BEGIN GENERATED FACTS: campaign_ops.py status writes this block; edits inside it are lost -->
 ## Facts from records
 
-As of event 926 (2026-12-13T22:06:11+00:00), main 28854459bb3a. Regenerate with `campaign_ops.py status`; durable detail is in the records named here.
+As of event 965 (2026-12-13T22:11:21+00:00), main 8769359623b6. Regenerate with `campaign_ops.py status`; durable detail is in the records named here.
 
 - Phase 1: recorded 2026-12-13T21:21 at 4d31009c15c0 (blueprint complete: 236 nodes, 536 inventory items (78 excluded) at 4d31009c15c0); still holds
-- Nodes: 236 (statement-specified 198, statement-frozen 12, accepted 26)
+- Nodes: 236 (statement-specified 195, statement-frozen 15, accepted 26)
 - Accepted or audited by kind: definition 25, step 1; source-facing non-definition nodes accepted or audited: 1 of 174 (external stubs excluded)
 - Open external obligations (cited results frozen as `by sorry` stubs; results using them are conditional): 21; frozen 1 (GE-X-morseIndex); not yet frozen 20 (GE-S4-Bonahon, GE-S6-GB, GE-T2.10, GE-T2.11, GE-T2.8, ...)
 - Main and constitutional results proved: GE-D1-admissible accepted; GE-D1-base accepted; GE-D1-flow accepted; GE-D1-law accepted; GE-D1-line accepted; GE-D1-lines accepted; GE-D1-liouville accepted; GE-D1-metric accepted; GE-D1-normal accepted; GE-D1-orbit accepted; GE-D1-projected accepted; GE-D1-region accepted; GE-D1-reverse accepted; GE-D1-sphere accepted; GE-D1-sym accepted; GE-D2-radial accepted; GE-D2-ref accepted; GE-D4-chi accepted
 - Open doubts: 2 line(s) on 2 node(s); on frozen or later nodes: GE-S5-move, GE-T1.4
-- Ready queues (check_blueprint.py --ready): statements 0; freeze 76 (GE-C3.2, GE-C6.1, GE-D2-cover, GE-D2-mode, GE-D2-return, ...); sketch 1 (GE-S2-frame); prove 0
-- Leads active (launched, no end recorded): 3 of max_leads 3; allocation: q1213-165026 (approved (cumulative) geometry, jacobi, measures): "1) Approve measures"
-- Digest: 926 event(s) since the last `digest --mark`, 44 decision item(s)
-- Watcher: running (pid 87140); OPEN PROBLEM (advance): periodic step failed: milestone exited 1; milestone problem: due for 25 node(s) (GE-D1-admissible, GE-D1-angle, GE-D1-a…; map: not running
+- Ready queues (check_blueprint.py --ready): statements 0; freeze 73 (GE-C3.2, GE-C6.1, GE-D2-cover, GE-D2-mode, GE-D2-return, ...); sketch 5 (GE-S2-closed, GE-S2-frame, GE-S2-persist, GE-S2-segment, GE-S2-square); prove 0
+- Leads active (launched, no end recorded): 3 of max_leads 3; allocation: q1213-170556 (approved (cumulative) geometry, jacobi, measures, conclusion): "2) Close the geometry lead; approve conclusion instead (7 nodes ready, e.g. GE-S6-C, GE-S6-O)"
+- Digest: 965 event(s) since the last `digest --mark`, 48 decision item(s)
+- Watcher: running (pid 87140); OPEN PROBLEM (advance): periodic step failed: milestone exited 1; milestone problem: due for 26 node(s) (GE-D1-admissible, GE-D1-angle, GE-D1-a…; map: not running
 
 ### Packages (check_blueprint.py --ready packages)
 
 - 1. measures: lead-ready yes, to specify 0, inputs frozen 92% of 12, unlocks 69, main; ready GE-D2-cover, GE-L2.1, GE-S2-cont (+5); whole-package ready no; deferred inputs GE-X-liouville
 - 2. dynamics: lead-ready yes, to specify 0, inputs frozen 40% of 5, unlocks 46, main; ready GE-D2-return; whole-package ready no; deferred inputs GE-D2-cover, GE-X-contrerasOliveira, GE-X-symplecticReturn
-- 3. conclusion: lead-ready yes, to specify 0, inputs frozen 72% of 18, unlocks 40, main; ready GE-S6-C, GE-S6-O, GE-S6-dense (+4); whole-package ready no; deferred inputs GE-D2-cover, GE-D5-conformal, GE-S1-generic (+2)
-- 4. jacobi: lead-ready yes, to specify 0, inputs frozen 100% of 10, unlocks 37, main; ready GE-L2.3, GE-L2.4, GE-L2.5 (+5); whole-package ready yes
+- 3. conclusion: lead-ready yes, to specify 0, inputs frozen 78% of 18, unlocks 40, main; ready GE-S6-C, GE-S6-O, GE-S6-dense (+3); whole-package ready no; deferred inputs GE-D2-cover, GE-D5-conformal, GE-S1-generic (+1)
+- 4. jacobi: lead-ready yes, to specify 0, inputs frozen 100% of 10, unlocks 37, main; ready GE-L2.3, GE-L2.4, GE-L2.5 (+6); whole-package ready yes
 - 5. fourier: lead-ready yes, to specify 0, inputs frozen 42% of 12, unlocks 35, main; ready GE-D2-mode, GE-D2-wave; whole-package ready no; deferred inputs GE-S2-disint, GE-S2-generator, GE-X-blpExpansion (+4)
 - 6. currents: lead-ready yes, to specify 0, inputs frozen 47% of 19, unlocks 31, main; ready GE-D4-current, GE-D4-mass, GE-S4-hyp (+1); whole-package ready no; deferred inputs GE-D2-cover, GE-D5-class, GE-D5-conformal (+7)
 - 7. geodesics: lead-ready yes, to specify 0, inputs frozen 58% of 12, unlocks 29, main; ready GE-D5-class, GE-D5-conformal, GE-S5-self; whole-package ready no; deferred inputs GE-D2-return, GE-S4-min, GE-X-greenLine (+2)
-- 8. support: lead-ready yes, to specify 0, inputs frozen 48% of 23, unlocks 12, main; ready GE-C3.2, GE-L3.1, GE-S3-cluster (+1); whole-package ready no; deferred inputs GE-D2-cover, GE-D2-mode, GE-L2.2 (+9)
+- 8. support: lead-ready yes, to specify 0, inputs frozen 52% of 23, unlocks 12, main; ready GE-C3.2, GE-L3.1, GE-S3-cluster (+1); whole-package ready no; deferred inputs GE-D2-cover, GE-D2-mode, GE-L2.2 (+8)
 - 9. angular: lead-ready yes, to specify 0, inputs frozen 36% of 14, unlocks 9, main; ready GE-S4-bigon, GE-S4-diff, GE-S4-frame (+2); whole-package ready no; deferred inputs GE-D4-L, GE-D4-intersection, GE-D4-mass (+6)
 - 10. cycles: lead-ready no, to specify 0, inputs frozen 0% of 2, unlocks 8, main; whole-package ready no; blocking GE-D2-jet, GE-D2-return
-- 11. density: lead-ready yes, to specify 0, inputs frozen 31% of 32, unlocks 8, main; ready GE-P3.5, GE-S3-Gdelta, GE-S3-baire (+2); whole-package ready no; deferred inputs GE-C3.2, GE-D2-KS, GE-D2-cover (+19)
-- 12. analytic: lead-ready yes, to specify 0, inputs frozen 26% of 19, unlocks 7, main; ready GE-S3-factor; whole-package ready no; deferred inputs GE-D2-KS, GE-D2-mode, GE-D2-return (+11)
+- 11. density: lead-ready yes, to specify 0, inputs frozen 34% of 32, unlocks 8, main; ready GE-P3.5, GE-S3-Gdelta, GE-S3-baire (+2); whole-package ready no; deferred inputs GE-C3.2, GE-D2-KS, GE-D2-cover (+18)
+- 12. analytic: lead-ready yes, to specify 0, inputs frozen 32% of 19, unlocks 7, main; ready GE-S3-factor; whole-package ready no; deferred inputs GE-D2-KS, GE-D2-mode, GE-D2-return (+10)
 - 13. main: lead-ready yes, to specify 0, inputs frozen 67% of 30, unlocks 7, main; ready GE-S1-curves, GE-S1-disk, GE-S1-even (+6); whole-package ready no; deferred inputs GE-S2-cont, GE-S3-Gdelta, GE-S3-project (+7)
 - 14. selection: lead-ready yes, to specify 0, inputs frozen 39% of 33, unlocks 5, main; ready GE-P5.3, GE-S5-distinct, GE-S5-move (+1); whole-package ready no; deferred inputs GE-D2-return, GE-D4-L, GE-D4-curve (+17)
 - 15. closing: lead-ready yes, to specify 0, inputs frozen 88% of 8, unlocks 0; ready GE-C1.2, GE-S1-approx, GE-S1-directions (+2); whole-package ready no; deferred inputs GE-S3-baire
@@ -45,6 +45,9 @@ As of event 926 (2026-12-13T22:06:11+00:00), main 28854459bb3a. Regenerate with 
 | GE-P5.3 | statement-frozen | selection | `GrassmannianYangyang.proposition53` | n1:00000000fa227152 | unassigned |
 | GE-S2-closed | statement-frozen | jacobi | `GrassmannianYangyang.closedNoConjugate` | n1:00000000d16fca03 | unassigned |
 | GE-S2-frame | statement-frozen | jacobi | `GrassmannianYangyang.orientedFrameBrackets` | n1:0000000011ed97d5 | unassigned |
+| GE-S2-persist | statement-frozen | jacobi | `GrassmannianYangyang.normalIndexPersistence` | n1:00000000c5eabb9e | unassigned |
+| GE-S2-segment | statement-frozen | jacobi | `GrassmannianYangyang.conjugateDirection_iff_negativeIndex` | n1:000000006b48771d | unassigned |
+| GE-S2-square | statement-frozen | jacobi | `GrassmannianYangyang.normalIndex_eq_of_positive_jacobi` | n1:0000000099b361b2 | unassigned |
 | GE-S5-move | statement-frozen | selection | `GrassmannianYangyang.orbitPersistence` | n1:000000007575dedd | unassigned |
 | GE-S6-empty | statement-frozen | conclusion | `GrassmannianYangyang.emptyInteriorOfNonnegativeEuler` | n1:00000000cbb814b0 | unassigned |
 | GE-T1.1 | statement-frozen | main | `GrassmannianYangyang.theorem11` | n1:000000003c2782d0 | unassigned |
@@ -62,24 +65,28 @@ From the event log; Orca's own list is `campaign_ops.py sessions`. 'finished': a
 
 - worker_routine · conclusion · Pilot GE-S6-average pinned API provenance · codex · ctx_75770efb1599 · since 12-13 20:40
 - worker_routine · conclusion · Pilot GE-S6-average source indexing · codex · ctx_ee04cd446eaf · since 12-13 20:40
-- lead · geometry · Lead geometry · - · ctx_aa1c6a9af310 · since 12-13 21:24 · last final_result 12-13 22:05 · finished
-- lead · jacobi · Lead jacobi · - · ctx_ecf3b2e00f26 · since 12-13 21:24 · last blocker 12-13 22:03
+- lead · jacobi · Lead jacobi · - · ctx_ecf3b2e00f26 · since 12-13 21:24 · last ready_for_review 12-13 22:07
 - lead · measures · Lead measures · antigravity · ctx_842d321192f9 · since 12-13 21:52 · last interface_change 12-13 22:02
 - coordinator · main · Coordinator (chat) · claude · orca_session_id:780e853f-3455-4584-9749-1917388ad04a · since 12-13 21:54
-- worker_hard · measures · measures-generator-proof-route · codex · ctx_a35806ec36fa · since 12-13 22:03
+- lead · conclusion · Lead conclusion · codex · ctx_58bf1285d338 · since 12-13 22:07
+- worker_hard · conclusion · Conclusion Worker Hopf · antigravity · ctx_a761265e06d1 · since 12-13 22:08
+- worker_routine · conclusion · Conclusion Worker Flatness · antigravity · ctx_acd153d0d9d9 · since 12-13 22:08
+- coordinator_assistant (1, usually finished without a recorded end; check with `campaign_ops.py sessions`): ctx_ba7eaeba187d
+- coordinator_review_assistant (1, usually finished without a recorded end; check with `campaign_ops.py sessions`): ctx_7c0f5f592da1
+- intake (1, usually finished without a recorded end; check with `campaign_ops.py sessions`): ctx_6b3063b291d6
 - math_orchestrator (3, usually finished without a recorded end; check with `campaign_ops.py sessions`): ctx_f2436e50323e, ctx_621695412063, ctx_e7ae844b6193
-- reviewer (3, usually finished without a recorded end; check with `campaign_ops.py sessions`): ctx_3014a426f9a7, ctx_d29a13c8a1ef, ctx_757a333626db
+- reviewer (3, usually finished without a recorded end; check with `campaign_ops.py sessions`): ctx_757a333626db, ctx_96513bc5d4e0, ctx_9fbe9b5a20d1
 
 ### Recent status transitions
 
-- 2026-12-13T21:57 GE-D1-jacobi: formalized -> accepted
-- 2026-12-13T21:58 GE-D1-orbitLaw: statement-frozen -> formalized
-- 2026-12-13T21:58 GE-D1-orbitLaw: formalized -> accepted
 - 2026-12-13T21:59 GE-D2-map: statement-specified -> statement-frozen
 - 2026-12-13T22:00 GE-S2-frame: statement-specified -> statement-frozen
 - 2026-12-13T22:01 GE-X-morseIndex: statement-specified -> statement-frozen
 - 2026-12-13T22:03 GE-D2-map: statement-frozen -> formalized
 - 2026-12-13T22:03 GE-D2-map: formalized -> accepted
+- 2026-12-13T22:08 GE-S2-segment: statement-specified -> statement-frozen
+- 2026-12-13T22:09 GE-S2-persist: statement-specified -> statement-frozen
+- 2026-12-13T22:09 GE-S2-square: statement-specified -> statement-frozen
 
 ### Full builds and axiom checks
 
@@ -87,10 +94,10 @@ None.
 
 ### Owner
 
-- Open question q1213-170556: -, 2026-12-13T22:05: The geometry lead (ctx_aa1c6a9af310) has finished: all 25 geometry definitions are accepted and it released all its workers. May I close it (release its sessio…
-- Owner decision 2026-12-13T21:58: Release the finished workers (four idle preparation workers: ctx_31f10fc93855, ctx_34f0b3dad516, ctx_301437f107f3, ctx_… ("把做完的worker释放掉。这个会自动释放吗？", Orca Home chat, relayed in msg_a4015be5d589)
+- No open owner question.
 - Owner decision 2026-12-13T22:01: Each lead records the completion of every worker it launched as soon as it accepts or rejects the report; the lead or t… ("lead需要负责给他们记完成", Orca Home chat, relayed in msg_78deb6ac61f8)
 - Owner decision 2026-12-13T22:05: Do not leave the math orchestrator idle while its drafts are reviewed; give it independent planning work in parallel ("审草案和orchestartor干活不能同步吗", Orca Home chat, relayed in msg_d41440838bfb)
+- Owner decision 2026-12-13T22:06: Start intake now at 3 leads (overriding intake_when_leads_at_least 4) and configure and launch coordinator_assistant an… ("Intake now and both assistants", Orca item for this campaign, 2026-12-13, relayed in msg_702db78d488b)
 
 ### Recorded issues
 
