@@ -33,6 +33,9 @@
 - Processed `msg_cc793864edc3` (`GE-S6-hopfIndex` statement review PASS, `ctx_c7b20d610662`): ran `check-receipt` (`12 hash claims, 0 mismatches, 0 unchecked`) and `shasum -a 256`; queued #2 and forwarded to coordinator and review assistant.
 - Processed `msg_8db8e3725fdc` (`conclusion` freeze request for `GE-S6-hopfIndex`): deduplicated into queue #2.
 - Processed `msg_d085c01bea19` (`GE-D2-return` statement review PASS, `ctx_31816740a1f6`): ran `check-receipt` (`4/1/0`, line 9 same-line two-file false positive; all real hashes verified) and `git show dd8e1169` sha256; queued #3 and forwarded to coordinator and review assistant.
+- Processed `msg_0fde38ef0bed` (`Fourth batch adoption fixes` at `ee31678f8`): logged for digest.
+- Processed `msg_cfba1efb4683` (`jacobi` index acceptance review PASS x3, `ctx_e2f8c2e83136`): ran `check-receipt` (`17 hash claims, 0 mismatches, 1 unchecked`) and `shasum -a 256`; queued #4 and forwarded to coordinator and review assistant.
+- Processed `msg_2822a4daaf46` (`Currents Lean drafts` at `28b63c366`): logged for digest.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.

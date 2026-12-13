@@ -9,6 +9,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 | 1 | msg_63d2f3655120 / msg_7505a4a0c335 | dynamics | ready_for_review | GE-S2-period | 2026-12-13T23:17:36+00:00 | Independent statement PASS (`ctx_417ab2f3ab49`, commit `2fbec085cb5f`, `campaign/reviews/dynamics-period-statement-v1.md`); `check-receipt` `4/4 ok` (report) & `3/3 ok` (lead); forwarded to coordinator & review assistant. |
 | 2 | msg_cc793864edc3 / msg_8db8e3725fdc | conclusion | ready_for_review | GE-S6-hopfIndex | 2026-12-13T23:18:42+00:00 | Independent statement PASS (`ctx_c7b20d610662`, commit `8e147bae1346`, `campaign/reviews/conclusion-hopf-index-statement.md`); `check-receipt` `12/12 ok`; forwarded to coordinator & review assistant. |
 | 3 | msg_d085c01bea19 | dynamics | ready_for_review | GE-D2-return | 2026-12-13T23:19:06+00:00 | Independent statement PASS (`ctx_31816740a1f6`, candidate `18ac385fed2b`, report at `dd8e1169a080`, `campaign/reviews/dynamics-return-statement-v1.md`); `check-receipt` `4/1/0` (line 9 same-line two-file false positive; all real hashes ok); forwarded to coordinator & review assistant. |
+| 4 | msg_cfba1efb4683 | jacobi | ready_for_review | GE-D2-index, GE-L2.3, GE-L2.4 | 2026-12-13T23:20:32+00:00 | Acceptance PASS x3 (`ctx_e2f8c2e83136`, candidate `3c76677c4450`, `campaign/reviews/jacobi-index-acceptance.md`); `check-receipt` `17/0/1` (manifest `ee8788a3a50f` verified `56247b07...`); forwarded to coordinator & review assistant. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -97,6 +98,12 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Content:** `GE-D2-return` PASS at `18ac385fed2b014f24dda1f508dfbdf21c16e30f`; report committed at `dd8e1169a08063d03c6a4b5bd8d6a9b92be7f6c5` (`campaign/reviews/dynamics-return-statement-v1.md` sha256 `cbe10501dfabed2505104fd2c732e6b3729ac245665f25a1b4c1518ee4abceb8`); advisories A1, A2.
   - **Checks:** `check-receipt` on `campaign/reviews/dynamics-return-statement-v1.md`: `4 hash claims, 1 mismatches, 0 unchecked` (line 9 false-positive from `overleaf/sections/02-preliminaries.tex` `b211f56488fa9d6d` and `paper/sections/02-preliminaries.tex` `d77e9a84b028787e` on one line); `git show dd8e1169...` sha256 verified for report and node.
   - **Action:** Queued #3 (`ready_for_review`) and forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`structworker_5640a494-775f-445b-bcfb-55ad773131c7`) (no reply to reviewer).
+- **2026-12-13 `msg_0fde38ef0bed`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Fourth batch adoption fixes` (`ee31678f8` applies 17 adoption items in 22 node files; checker passed 237 nodes; `GE-D2-mode`, `GE-D2-wave` claims released). Logged for digest.
+- **2026-12-13 `msg_cfba1efb4683`** — From reviewer `ctx_e2f8c2e83136` (`structworker_8eef8dde-1646-4bc9-b431-7efb7dd80e5d`, `antigravity / gemini-4-neon-medium`), Subject: `Independent acceptance report copy: jacobi index (GE-D2-index, GE-L2.3, GE-L2.4)`.
+  - **Content:** `GE-D2-index` (unconditional), `GE-L2.3`, `GE-L2.4` (both conditional on `GE-X-morseIndex` only) all PASS at `3c76677c445012addc806140b1ea8acb55ae1145`; report `campaign/reviews/jacobi-index-acceptance.md` (sha256 `0c616eb430478d401a816c3b885d8c64a009a532210b4d7a06bdc80730a635a7`); `config-pins` defect independently verified.
+  - **Checks:** `check-receipt` on `campaign/reviews/jacobi-index-acceptance.md`: `17 hash claims, 0 mismatches, 1 unchecked` (manifest at `ee8788a3a50f` already verified `56247b07...`); `shasum -a 256` verified.
+  - **Action:** Queued #4 (`ready_for_review`) and forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`structworker_5640a494-775f-445b-bcfb-55ad773131c7`) (no reply to reviewer).
+- **2026-12-13 `msg_2822a4daaf46`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Currents Lean drafts` (`28b63c366` covers 30 `currents` nodes, compiled with `lake env lean`, 0 gaps). Logged for digest.
 
 ## Pending / Open Issues
 (None yet.)
