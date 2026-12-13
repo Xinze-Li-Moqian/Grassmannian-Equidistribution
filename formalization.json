@@ -186,7 +186,7 @@
     }
   },
   "budgets": {
-    "max_leads": 3,
+    "max_leads": 4,
     "intake_when_leads_at_least": 4,
     "revision_cap": 3,
     "no_progress_turns": 300,
