@@ -20,19 +20,15 @@ external: true
 
 [Burrin, Theorem 6, p. 11](https://user.math.uzh.ch/burrin/download/spectral.pdf#page=11). “Let $M$ be a compact Riemannian surface. Then $\int_M K\,dA=2\pi\chi(M)$, where $\chi(M)$ is the Euler characteristic of $M$.”
 
-For every smooth metric on M the integral of scalar curvature divided by two is 2πχ(M). Use an orientation cover or an unoriented form as necessary.
-
-In the surface normalization this is ∫_M K_g dA_g=2πχ(M) for every smooth g, including nonorientable M by passage to the double cover.
+For every compact smooth Riemannian surface (M,g) without boundary, ∫_M K_g(x) dA_g(x)=2πχ(M), with the integer Euler characteristic mapped into ℝ.
 
 ## Conventions
 
-Use Gaussian curvature K=⟨R(e₁,e₂)e₂,e₁⟩ in an orthonormal frame with positive sphere curvature. Scalar curvature is the double trace in this convention. Ordinary χ is the alternating sum of rational Betti numbers, equal by Euler–Poincaré to the alternating cell count of any finite CW model in GE-D4-chi.
+Burrin §1.5, Theorem 6, p. 11, in the setting of closed surfaces. K_g is intrinsic Gaussian curvature with the hyperbolic plane of Example 16 having curvature −1. The measure is Riemannian area, without normalization. No curvature sign or constant-curvature hypothesis occurs in Theorem 6.
 
-In the metric-space application N is the closed locus without conjugate points, C its complement and O its interior. Residual means having meagre complement relative to the indicated space.
+**Project application outside the stub.** Identify K_g with half the scalar curvature by the double trace in an orthonormal frame and identify ordinary χ with the finite CW count by Euler–Poincaré. If using only the oriented case, divide the formula on the orientation double cover by two after proving both scaling laws.
 
 Checked PDF SHA-256 `df67fa9ff240385e832440847b021e16254867ea85cac49da106ef063555c49a`.
-
-For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
 See [GE-D4-chi](GE-D4-chi.md), [GE-D1-area](GE-D1-area.md), [GE-D1-metric](GE-D1-metric.md).
 
@@ -50,6 +46,6 @@ New external obligation in the campaign. This extends the registry used by the o
 
 ## Open issues
 
-The cited theorem supplies only the Gaussian curvature identity. Derive the two convention conversions internally and obtain the finite CW model independently of this theorem.
+The theorem is stated for compact Riemannian surfaces without specifying a CW model or scalar-curvature convention. Both identifications and existence of the finite CW model remain internal.
 
 ## Review log
