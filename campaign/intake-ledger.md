@@ -165,6 +165,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Checks:** `check-receipt`: `4 hash claims, 0 mismatches, 0 unchecked`; `git show 4aa80e47...` sha256 verified.
   - **Action:** Queued `GE-D2-KS` at #3 (shifting `msg_13b8ee0b58c0 (2)` to #4), forwarded `GE-D2-KS` PASS + `GE-D2-jet` FAIL to coordinator (`run:run_cef001381d97`) and `GE-D2-KS` PASS to review assistant (`structworker_5640a494-775f-445b-bcfb-55ad773131c7`), and sent `GE-D2-jet` FAIL to `dynamics` lead (no reply to reviewer).
 - **2026-12-13 `msg_c354d91317df`** — From `dynamics` lead (`ctx_dad8d2deef0d`): `GE-D2-KS` freeze receipt at `4aa80e47ee85aa43df4b5605f05849d42d68e99e` (`check-receipt` `3/3 ok`; `ctx_fcb2a0432fd8` completed & released; deduplicated into queue #3). Working on `GE-D2-jet` rev 2 and `GE-X-symplecticReturn` rev 2 (Option B).
+- **2026-12-13 `msg_12d7d39bb4b6`** — From `selection` lead (`structworker_238679f6-0522-4dcd-ac33-d07da4ecb19f`): `selection statement candidates ready` (`GE-S5-distinct`, `GE-S5-residual` at `f826ce2801be191335a278c6ced442c8a26a2231`; `check-receipt`: `4 hash claims, 0 mismatches, 0 unchecked`). Logged for digest (routine status; awaiting independent statement review).
 
 ## Pending / Open Issues
 - `GE-X-symplecticReturn` statement FAIL (`msg_2d6224730220`, `campaign/reviews/dynamics-symplectic-return-statement-v1.md`): coordinator decided Option B (`msg_df6c123ed42b`), awaiting `dynamics` lead remediation and re-review.
