@@ -31,7 +31,9 @@ See [GE-D2-KS](GE-D2-KS.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:176–192).
+Outline. Use the analytic section and stable graph at the marked period (paper/sections/03-conjugate-points.tex:176–192). After a forward time shift into the local stable branch take successive hits near that period. A repeated hit would make the homoclinic periodic, hence on the limiting orbit. Each projected unstable branch is transverse since both flow manifolds contain X. In every neighborhood of each hit it supplies off-graph points of the same complex level by transversality. Thus punctured graph points in the closure of that off-graph level accumulate at zero, with no uniform arc size or choice of multiplier sign required.
+
+Reference argument (paper/sections/03-conjugate-points.tex:176–192).
 
 ~~~tex
 Take an analytic transverse section $\Sigma$ through $p\in\Gamma$.

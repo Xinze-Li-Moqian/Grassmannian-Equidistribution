@@ -31,7 +31,9 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D2-wave](GE-D2-wave.md), [GE-D2
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:167–174).
+Outline. Use u=(F−1)/2 from paper/sections/02-preliminaries.tex:106–134. In analytic angular coordinates write dm_g=ρ(x) dx dθ with positive analytic ρ. Apply the m_g-relative functional to ψ/ρ for each compactly supported Euclidean test ψ extended by zero in the chart. This gives precisely the scalar series of paper/sections/03-conjugate-points.tex:105–125. Intersect the countably many full-measure sets for the coefficient bounds. Transport concerns the scalar u, so no coordinate divergence term is added to the pointwise first integral.
+
+Reference argument (paper/sections/03-conjugate-points.tex:167–174).
 
 ~~~tex
 For $\mu\in\mathcal P_g$ form $u$ as in \eqref{eq:positive-modes}.
