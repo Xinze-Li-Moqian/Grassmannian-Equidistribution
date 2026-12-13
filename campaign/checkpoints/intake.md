@@ -23,6 +23,7 @@
 - Processed `msg_9ef2a616472f` (coordinator answered `dynamics` on `msg_1eba545d6b80`), `msg_508941ac3761`/`msg_120b7bf7ebd8` (`jacobi` index acceptance `config-pins` blocker; verified `jacobi-index-integration.json` sha256 `56247b07...`), and `msg_c7e71c8ce8eb` (`dynamics` `statement_inputs` blocker; `check-receipt` found 1 MISMATCH — 63-hex sha256 on `dynamics-return-ks-jet-prepare.md`, notified `dynamics` lead and forwarded to coordinator). Updated queue (3 open items: `1. msg_120b7bf7ebd8/L1406`, `2. msg_c7e71c8ce8eb/L1408`, `3. L1226`).
 - Processed `msg_6fc6a71111a2` (corrected `dynamics` receipt at `829e7171f33d`): `check-receipt` passed `5 hash claims, 0 mismatches, 0 unchecked`; updated queue #2 note and logged for digest.
 - Processed `msg_8d0747070656` (`Jacobi index acceptance review active`, `ctx_e2f8c2e83136`): logged for digest and removed resolved `msg_120b7bf7ebd8/L1406` (`L1409`) and `L1226` (`L1414`) from queue (`1` item remains: `msg_c7e71c8ce8eb/L1408`).
+- Processed `msg_516a55baded6` (coordinator committed 10 `dynamics` `statement_inputs` edge sets): removed `msg_c7e71c8ce8eb/L1408` from queue (queue is now empty).
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
