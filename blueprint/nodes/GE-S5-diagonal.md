@@ -31,7 +31,9 @@ See [GE-D4-L](GE-D4-L.md), [GE-D4-push](GE-D4-push.md), [GE-D1-area](GE-D1-area.
 
 ## Proof
 
-Outline. Reference argument (paper/sections/05-selection.tex:179–193).
+Outline. Choose (w_n,c_n) once for g before fixing any test list. For each m work on its own compact ball in ℝᵐ. At a single interior maximizer for n beyond the simultaneous threshold all m moment equations hold. Take n(m)>n(m−1) above that threshold and use that very maximizer for h_m. The weighted symmetrized full-period law then has endpoint current w_{n(m)}c_{n(m)} on the original E with multiplicity unchanged (paper/sections/05-selection.tex:127–139,158–193).
+
+Reference argument (paper/sections/05-selection.tex:179–193).
 
 ~~~tex
 Choose a countable uniformly dense family of smooth real tests

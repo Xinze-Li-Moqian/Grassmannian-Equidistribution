@@ -23,6 +23,8 @@ Under the two simultaneous limits of the diagonal step, ν_m ⇀ L_g on the radi
 
 ## Conventions
 
+Fix one reference metric r throughout. Push ν_m to S_rM by (x,v)↦(x,v/|v|_r), with no time change or Jacobian factor in this pushforward. Read the limit L_g on S_rM by the same rule. For current continuity use the actual h_m-laws before transport and test invariance by conjugating the flows on S_rM. Only after identifying the finite limit divide by the masses tending to A_g>0 to obtain the symmetrized probabilities (paper/sections/02-preliminaries.tex:4–15 and paper/sections/05-selection.tex:185–202).
+
 In the selection argument fix g∈O=int N and χ(M)<0. Write F_n(h)=w_nℓ_h(c_n) for weights w_n>0 and single classes independent of h. Use g_t=exp(2Σtᵢfᵢ)g with real smooth tests. The measure ν_γ is symmetrized time, η_γ its normalization.
 
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
