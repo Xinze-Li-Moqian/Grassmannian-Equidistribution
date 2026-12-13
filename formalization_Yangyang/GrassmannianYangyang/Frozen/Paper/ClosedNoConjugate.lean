@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+public import GrassmannianYangyang.Provider.Paper.ClosedNoConjugate
 
 @[expose] public noncomputable section
 
@@ -20,6 +21,6 @@ theorem closedNoConjugate
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
     [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] :
-    IsClosed {g : SmoothMetric B M | NoConjugatePoints g} := by sorry
+    IsClosed {g : SmoothMetric B M | NoConjugatePoints g} := Provider.closedNoConjugate
 
 end GrassmannianYangyang

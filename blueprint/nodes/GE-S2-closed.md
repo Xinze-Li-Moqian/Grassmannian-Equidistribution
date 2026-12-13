@@ -73,7 +73,10 @@ the required closedness of $\mathcal N$.
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.closedNoConjugate` in `GrassmannianYangyang.Frozen.Paper.ClosedNoConjugate`. Source conclusion. The existing proof takes the Morse index result as a premise. It remains a proof obligation here.
+`GrassmannianYangyang.closedNoConjugate` in
+`GrassmannianYangyang.Frozen.Paper.ClosedNoConjugate` links the source
+conclusion to the provider. The proof reaches the registered Morse index
+stub through GE-S2-segment.
 
 - `GrassmannianYangyang.Provider.closedNoConjugate` applies the two directions of the frozen segment criterion and the fixed-test clause of the frozen persistence theorem. The proof explicitly pulls the chart C² product neighborhood back along the fixed-direction section of the smooth metric space.
 - Import `GrassmannianEquidistribution.SmoothMetric.isClosed_noConjugatePoints` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean:76` at `836d63c`.

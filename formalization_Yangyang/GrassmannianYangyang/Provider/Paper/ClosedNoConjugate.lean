@@ -28,8 +28,9 @@ theorem closedNoConjugate
   intro g hg
   change ¬ NoConjugatePoints g at hg
   obtain ⟨z, hz⟩ := not_forall.mp hg
-  obtain ⟨b, hb, hs, hn⟩ := (conjugateDirection_iff_negativeIndex g z).mp (not_not.mp hz)
-  have htest := (normalIndexPersistence g).1 z b hb hs hn
+  obtain ⟨b, hb, hs, hn⟩ :=
+    (_root_.GrassmannianYangyang.conjugateDirection_iff_negativeIndex g z).mp (not_not.mp hz)
+  have htest := (_root_.GrassmannianYangyang.normalIndexPersistence g).1 z b hb hs hn
   have hsection : @Continuous (SmoothMetric B M) (SmoothMetric B M × _)
       chartCInftyTopology (@instTopologicalSpaceProd _ _ chartC2Topology _)
       (fun h ↦ (h, z)) :=
@@ -40,6 +41,7 @@ theorem closedNoConjugate
   filter_upwards [htendsto.eventually htest] with h hh
   change ¬ NoConjugatePoints h
   intro hnone
-  exact hnone _ ((conjugateDirection_iff_negativeIndex h _).mpr ⟨b, hb, hs, hh⟩)
+  exact hnone _
+    ((_root_.GrassmannianYangyang.conjugateDirection_iff_negativeIndex h _).mpr ⟨b, hb, hs, hh⟩)
 
 end GrassmannianYangyang.Provider
