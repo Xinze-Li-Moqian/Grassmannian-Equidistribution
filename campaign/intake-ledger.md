@@ -18,6 +18,10 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Content:** `GE-S6-GB` external stub (`09e95bfd6e1daddf45cc550a478e9e9dcf26bf70`) compiled, passed consumer and lint checks, checked as external; independent literature review active (`run_e20c634ce13c`, `task_4c9a5baaeb40` / `ctx_e3df3afe28c6`); 8-statement review (`ctx_602d5f6d18ac`) also active; updated `campaign/checkpoints/lead-conclusion.md`.
   - **Checks:** `check-receipt` on `campaign/checkpoints/lead-conclusion.md`: 0 hash claims, 0 mismatches, 0 unchecked.
   - **Action:** Logged for digest (routine status; both reviews still active, no coordinator decision required yet).
+- **2026-12-13 `msg_89096a441ad8`** — From `jacobi` lead (`ctx_ecf3b2e00f26` / `structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e`), Subject: `Jacobi proof-worker receipts`.
+  - **Content:** `GE-S2-closed` canonically sketched at `f7b365a2c0d3e1d8de818cab313cddd6b33d3753`; two proof workers admitted in `run_ddd112c20fc9`: `GE-S2-segment` (`task_048c2ec09de1` / `ctx_cc324d3dffaa`, Codex gpt-6.3-astra medium) and `GE-S2-persist` (`task_ea4568981d3f` / `ctx_760771927062`, Codex gpt-6.3-astra low); both claimed disjoint targets at launch; `GE-S2-closed` conditional on `GE-X-morseIndex` after integration.
+  - **Checks:** Routine status receipt (no file hashes to verify).
+  - **Action:** Logged for digest (routine status; no coordinator decision required).
 
 ## Pending / Open Issues
 (None yet.)

@@ -10,6 +10,7 @@
 - Initialized `campaign/intake-ledger.md` and `campaign/checkpoints/intake.md`.
 - Processed `msg_f90c54b136f2` from `conclusion` lead (`Conclusion statement batch and custody receipt`): verified prep worker completions recorded in `campaign/events.jsonl` (lines 980–981), ran `check-receipt` on `campaign/checkpoints/lead-conclusion.md` (0 hash claims, 0 mismatches, 0 unchecked), and logged for digest.
 - Processed `msg_d85baefa7a33` from `conclusion` lead (`Gauss–Bonnet review and conclusion checkpoint`): ran `check-receipt` on `campaign/checkpoints/lead-conclusion.md` (0 hash claims, 0 mismatches, 0 unchecked), and logged for digest (reviews `ctx_602d5f6d18ac` and `ctx_e3df3afe28c6` still active).
+- Processed `msg_89096a441ad8` from `jacobi` lead (`Jacobi proof-worker receipts`): logged two admitted proof workers (`ctx_cc324d3dffaa` for `GE-S2-segment`, `ctx_760771927062` for `GE-S2-persist`) for digest.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
