@@ -2,7 +2,7 @@
 id: GE-S6-spec
 kind: step
 status: statement-specified
-source: "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · paper/sections/06-conclusion.tex:79-98"
+source: "paper/sections/06-conclusion.tex:79-98"
 package: special
 statement_inputs: [GE-D1-liouville]
 proof_inputs: [GE-S6-quotient, GE-S6-lift, GE-S2-liouville, GE-S6-convex]
@@ -23,7 +23,7 @@ For every finite family of continuous real quotient tests and ε>0 there exists 
 
 ## Conventions
 
-GR arXiv 1703.07455v2, SHA-256 `7feb207ffca369c74fee0f6dd0c61d91fdd916d04d6a635ba1279dbf54db62a4`. Use the final prefix of §6.1 p. 27 with n=k−1, tⱼ=j(L+T), k≥3. Enlarge T to exceed δ by shortening the traced subintervals.
+GR arXiv 1703.07455v2, SHA-256 `7feb207ffca369c74fee0f6dd0c61d91fdd916d04d6a635ba1279dbf54db62a4`. Use the final prefix of §6.1 p. 27 with n=k−1, tⱼ=j(L+T), k≥3. Project adaptation. Given the source transition time T₀>0, take T>max(T₀,δ). For spacing L+T the source traces through time L+T−T₀ in each block. Restrict to [0,L] without changing the shifts or period bound.
 
 Use m_g for Liouville probability. Orbit probabilities divide the time integral by the marked period. Symmetrization averages the original and reversed laws. A quotient flow preserves time when qφ_t=ψ_t q for every real t.
 
@@ -68,6 +68,6 @@ Open. No complete provider identified for this scope.
 
 ## Open issues
 
-Propose external GE-X-GR-spec (Cor. 6.4 p. 28 and definition p. 27). For every continuous expansive mixing flow without stationary points on a compact metric space with local product structure, every δ>0 admits T>δ so for all L>0 and k≥3 prescribed points xⱼ there are y, τ>0 and shifts r₀=0 with successive differences below δ in absolute value, ψ_τ y=y, |τ−k(L+T)|≤kδ and d(ψ_{j(L+T)+rⱼ+t}y,ψ_t xⱼ)<δ for 0≤j<k and 0≤t≤L. GE-S6-lift supplies absence of stationary points.
+Propose external GE-X-GR-spec for periodic orbit specification as in Cor. 6.4 p. 28 and the definition p. 27, with source transition time T₀>0. Derive the following equal-block project specialization internally. For every continuous expansive mixing flow without stationary points on a compact metric space with local product structure, every δ>0 admits T>δ so for all L>0 and k≥3 prescribed points xⱼ there are y, τ>0 and shifts r₀=0 with successive differences below δ in absolute value, ψ_τ y=y, |τ−k(L+T)|≤kδ and d(ψ_{j(L+T)+rⱼ+t}y,ψ_t xⱼ)<δ for 0≤j<k and 0≤t≤L. GE-S6-lift supplies absence of stationary points.
 
 ## Review log

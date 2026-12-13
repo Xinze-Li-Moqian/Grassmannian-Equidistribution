@@ -2,7 +2,7 @@
 id: GE-S1-nonpositive
 kind: step
 status: statement-specified
-source: "§1 sec:intro (overleaf/sections/01-introduction.tex:1) · paper/sections/01-introduction.tex:102-113"
+source: "paper/sections/01-introduction.tex:102-113"
 package: special
 statement_inputs: [GE-D1-admissible, GE-D4-chi, GE-D1-projected]
 proof_inputs: [GE-L2.2, GE-S3-project]
@@ -33,7 +33,7 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D4-chi](GE-D4-chi.md), [GE-D1-p
 
 ## Proof
 
-Outline. On the connected orientation double cover the curvature bound persists and χ doubles. Smooth metrics on compact surfaces satisfy the C³ Lipschitz regularity requirement on third derivatives. Apply RHW upstairs, then Han to the equal-sheet lift in GE-L2.2, and push down. GE-S3-project gives the sequence conclusion.
+Outline. Smoothness on a compact surface gives locally Lipschitz third derivatives. If M is orientable, choose an orientation and apply RHW on M to obtain Liouville ergodicity. Han then identifies every admissible probability with m_g. If M is nonorientable, its connected orientation double cover preserves K≤0 and doubles χ. Apply RHW and Han there to the equal-sheet lift from GE-L2.2 and push down. In both cases GE-S3-project gives the sequence conclusion.
 
 Reference argument (paper/sections/01-introduction.tex:102–117).
 

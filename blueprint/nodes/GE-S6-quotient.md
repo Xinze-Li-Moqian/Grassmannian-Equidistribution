@@ -2,7 +2,7 @@
 id: GE-S6-quotient
 kind: step
 status: statement-specified
-source: "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · paper/sections/06-conclusion.tex:48-61"
+source: "paper/sections/06-conclusion.tex:48-61"
 package: special
 statement_inputs: [GE-D4-chi, GE-D1-flow]
 proof_inputs: []

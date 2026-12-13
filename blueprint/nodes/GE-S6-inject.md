@@ -2,7 +2,7 @@
 id: GE-S6-inject
 kind: step
 status: statement-specified
-source: "§6 cor:sphere (overleaf/sections/06-conclusion.tex:9) · paper/sections/06-conclusion.tex:115-123"
+source: "paper/sections/06-conclusion.tex:115-123"
 package: special
 statement_inputs: [GE-D2-mode]
 proof_inputs: []
@@ -61,6 +61,6 @@ Open. No complete provider identified for this scope.
 
 ## Open issues
 
-Propose external GE-X-BLP-genusZero for Lemma 2.2(i) p. 9, dim ker(η₋ on smooth degree k)=max(1−2k,0) for every integer k on a closed oriented genus-zero surface. Supply the elliptic regularity bridge internally. Lemma 5.2 proof p. 24 (5.3) supplies the subsequent induction and explicitly dispenses with positive curvature. No second stub for that induction is needed.
+Propose external GE-X-BLP-genusZero for Lemma 2.2(i) p. 9, dim ker(η₋ on smooth degree k)=max(1−2k,0) for every integer k on a closed oriented genus-zero surface. Supply the elliptic regularity bridge internally. The authors of the present paper observe that the induction in the proof of BLP Lemma 5.2, p. 24, (5.3), uses no curvature assumption (paper/sections/06-conclusion.tex:115–123). No second stub for that induction is needed.
 
 ## Review log

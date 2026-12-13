@@ -2,7 +2,7 @@
 id: GE-S6-null
 kind: step
 status: statement-specified
-source: "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · paper/sections/06-conclusion.tex:73-77"
+source: "paper/sections/06-conclusion.tex:73-77"
 package: special
 statement_inputs: [GE-D1-liouville]
 proof_inputs: [GE-S6-quotient]
