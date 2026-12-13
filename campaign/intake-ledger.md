@@ -13,6 +13,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 | 5 | msg_e64c71554087 | conclusion | ready_for_review | GE-S6-hopfIndex, GE-S6-Hopf | 2026-12-13T23:51:53+00:00 | Compiled provider (`9514f2108e7a`, `campaign/worker-reports/conclusion-hopf-index-proof.md` `check-receipt` `3/3 ok`); request `GE-D1-jacobi` proof edge + link child & parent to `formalized`; forwarded to coordinator. |
 | 6 | msg_a1a3f0e72b69 / msg_9809549f504d | literature/dynamics | ready_for_review | GE-X-symplecticReturn | 2026-12-13T23:51:55+00:00 | Independent statement PASS r3 (`ctx_3541524a39d7`, `campaign/reviews/dynamics-symplectic-return-statement-v3.md` at `2bb6b711fef3`, sha256 `97c93a4a...` verified); `check-receipt` `2/2 ok` (report) & `3/3 ok` (lead); forwarded to coordinator & review assistant. |
 | 7 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
+| 8 | msg_c81094d525e9 | currents | interface_change | GE-D4-mass, GE-S4-min | 2026-12-13T23:53:52+00:00 | Request `statement_inputs` edges (`GE-D4-mass`: `[GE-D1-area, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]`; `GE-S4-min`: `[GE-D1-region, GE-D1-metric]`); forwarded to coordinator. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -195,6 +196,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_a5ba9d2cda3f`** — From `dynamics` lead (`ctx_dad8d2deef0d`): `dynamics freeze request (PASS x4): GE-D2-jet r2, GE-S2-lift, GE-L2.13, GE-T2.14` (deduplicated into queue #2 with `msg_b43cef22cf38`).
 - **2026-12-13 `msg_9809549f504d`** — From `dynamics` lead (`ctx_dad8d2deef0d`): `literature/dynamics freeze request: GE-X-symplecticReturn r3 PASS` (`check-receipt` `3/3 ok`; deduplicated into queue #6 with `msg_a1a3f0e72b69`; restored `jacobi` and `selection` rows in queue).
 - **2026-12-13 `msg_c0e39a19fd40`** — From `jacobi` lead (`ctx_ecf3b2e00f26`): `Jacobi transport review name check passed` (`formalization_Yangyang/.lake/logs/jacobi/transport-acceptance-check-names.log`: `28/28` resolved; updated queue #2 note). Logged for digest.
+- **2026-12-13 `msg_c81094d525e9`** — From `currents` lead (`structworker_8e364116-3267-42fe-ba52-dd3a8ff8ead8`): `Currents first batch needs explicit geometry edges` (rejected `decision_gate` on `ctx_6b3063b291d6`). Requests `statement_inputs` on `GE-D4-mass` and `GE-S4-min`. Queued #8 (Tier 3 `interface_change`) and forwarded to coordinator (`run:run_cef001381d97`).
 
 ## Pending / Open Issues
 (None.)
