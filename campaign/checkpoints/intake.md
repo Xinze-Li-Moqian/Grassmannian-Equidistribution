@@ -64,6 +64,7 @@
 - Processed `msg_f6e2c181a1d7` (`Analytic Lean drafts` at `51b2a6037`): logged for digest.
 - Processed `msg_5601548f9ba6` (`Main Lean drafts` at `66378a4e9`): logged for digest.
 - Processed `msg_6cd05671c68e`, `msg_112473ee74d3`, `msg_cf4b7bdfc916`, `msg_465cbe8f7a2a` (coordinator accepted `measures` 9 nodes, `jacobi` 3 index nodes, and sketched `GE-S6-Hopf`): removed 4 completed rows from queue (4 open items remain).
+- Processed `msg_d8897756d8b3` (coordinator published `GE-S6-hopfIndex` expansion review) and `msg_d5fb123d3b47` (`Closing Lean drafts` at `452863c69`): removed `GE-S6-hopfIndex` from queue (3 open items remain) and logged drafts for digest.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.

@@ -8,8 +8,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | msg_3c0a9ce586da / msg_3e4256e9397e | conclusion | ready_for_review | GE-S6-glue, GE-S6-lower, GE-S6-sum, GE-S6-dense | 2026-12-13T23:33:40+00:00 | Acceptance PASS x4 unconditional (`ctx_ddebb33b4bd6`, candidate `8d08f5d3a98a`, `campaign/reviews/conclusion-four-proofs-acceptance.md`); `check-receipt` `16/16 ok`; forwarded to coordinator & review assistant. |
 | 2 | msg_13b8ee0b58c0 (1) | dynamics | ready_for_review | GE-D2-return | 2026-12-13T23:34:12+00:00 | `layer: paper` set at `d0100cad0b4a` (sha256 `9402e38d...` verified); request definition gate promotion (`formalized`, `accepted`); forwarded to coordinator. |
-| 3 | msg_0ff48a4ccaa1 / msg_45b4de02ca45 | conclusion | ready_for_review | GE-S6-hopfIndex | 2026-12-13T23:35:08+00:00 | Independent expansion PASS (`ctx_356c1e6db83b`, candidate `1127aedb524b`, `campaign/reviews/conclusion-hopf-index-expansion.md`); `check-receipt` `20/20 ok`; forwarded to coordinator & review assistant. |
-| 4 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
+| 3 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -147,6 +146,8 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_f6e2c181a1d7`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Analytic Lean drafts` (`51b2a6037` covers 12 analytic nodes, compiled with `lake env lean`, 0 gaps). Logged for digest.
 - **2026-12-13 `msg_5601548f9ba6`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Main Lean drafts` (`66378a4e9` covers 6 main nodes, compiled with `lake env lean`, no gaps). Logged for digest.
 - **2026-12-13 `msg_6cd05671c68e`, `msg_112473ee74d3`, `msg_cf4b7bdfc916`, `msg_465cbe8f7a2a`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): accepted all 6 `measures` limit nodes, accepted `GE-S2-sheet`, `GE-L2.2`, `GE-S2-liouville` (`f4e40b11f`), accepted `GE-D2-index`, `GE-L2.3`, `GE-L2.4` (`f4e40b11f`, report `2cb6f92a3`), and promoted `GE-S6-Hopf` to `sketched`. Removed 4 completed rows from queue (4 open items remain).
+- **2026-12-13 `msg_d8897756d8b3`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): published `GE-S6-hopfIndex` expansion review (`statement-frozen`, proof worker unblocked). Removed `msg_0ff48a4ccaa1 / msg_45b4de02ca45` from queue (3 open items remain).
+- **2026-12-13 `msg_d5fb123d3b47`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Closing Lean drafts` (`452863c69` covers 4 closing nodes, compiled with `lake env lean`, no gaps). Logged for digest.
 
 ## Pending / Open Issues
 (None yet.)
