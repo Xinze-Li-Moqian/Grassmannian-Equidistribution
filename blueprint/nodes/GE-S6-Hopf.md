@@ -64,7 +64,7 @@ Open. No complete provider identified for this scope.
 
 ## Open issues
 
-- [note] The audit proof replaces the citation to Hopf p. 47.
+- [filled] The argument in audit/CLOSING_LEMMA.md III.H replaces the citation to Hopf p. 47 in paper/sections/06-conclusion.tex:4–7. Step 5 makes the audit's equality argument explicit by evaluating the averaged index on $1+sK$ and ruling out a positive mean square.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_602d5f6d18ac | scope: statement | verdict: pass | campaign/reviews/conclusion-eight-statements.md
