@@ -32,19 +32,7 @@ Outline. Use [GE-S2-segment](GE-S2-segment.md), [GE-S2-persist](GE-S2-persist.md
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
-
-Proposed interface with the common surface context in [the packet](../DRAFT.md).
-
-```lean
-theorem closedNoConjugate
-  {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-  [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
-  {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-  [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] :
-    IsClosed (Set.ofPred (fun g : SmoothMetric B M ↦ g.noConjugatePoints))
-```
+Draft `GrassmannianYangyang.closedNoConjugate` in `GrassmannianYangyang.Frozen.Paper.ClosedNoConjugate`. Source conclusion. The existing proof takes the Morse index result as a premise. It remains a proof obligation here.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.isClosed_noConjugatePoints` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean:76` at `836d63c`.
 - Adapt `ExternalInputs.closed_no_conjugate` from `formalization/ExternalInputs/Applications.lean:49` at `836d63c`.

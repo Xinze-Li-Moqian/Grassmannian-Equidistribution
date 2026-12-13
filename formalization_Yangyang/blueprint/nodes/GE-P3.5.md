@@ -33,24 +33,10 @@ Outline. Use [GE-S3-mark](GE-S3-mark.md), [GE-S3-open](GE-S3-open.md), [GE-S3-ap
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
-
-Proposed interface with the common surface context in [the packet](../DRAFT.md).
-
-```lean
-theorem proposition35
-  {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-  [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
-  {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-  [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] :
-    Dense {g : ↥(Set.ofPred (fun g : SmoothMetric B M ↦ g.noConjugatePoints))ᶜ | g.val.admissible = {g.val.liouville}}
-```
+Draft `GrassmannianYangyang.proposition35` in `GrassmannianYangyang.Frozen.Paper.Proposition35`. Source conclusion. The literature assumptions of the existing reduction must be discharged in its provider. Borel data on the model vector space can be installed locally.
 
 - Import `GrassmannianEquidistribution.proposition35` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Proof.lean:34` at `836d63c`.
 - Adapt `ExternalInputs.proposition35` from `formalization/ExternalInputs/DensityApplications.lean:38` at `836d63c`.
-
-Registered scope of the proposed route includes `ExternalInputs.abbondandoloMajer`, `ExternalInputs.blpExpansion`, `ExternalInputs.blpSingularSupport`, `ExternalInputs.blpSmoothProjection`, `ExternalInputs.blpSzego`, `ExternalInputs.contreras`, `ExternalInputs.contrerasOliveira`, `ExternalInputs.liStaffa`, `ExternalInputs.liouville`, `ExternalInputs.morseIndex`, `ExternalInputs.strohmaierWitten`, `ExternalInputs.symplecticReturn`, `ExternalInputs.whitneyApproximation`, `ExternalInputs.whitneyEmbedding`.
 
 ## Open issues
 
