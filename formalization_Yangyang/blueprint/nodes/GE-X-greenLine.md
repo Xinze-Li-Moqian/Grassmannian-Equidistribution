@@ -1,0 +1,65 @@
+---
+id: GE-X-greenLine
+kind: theorem
+status: scaffold
+source: "Contreras–Mazzucchelli App. A.1 pp. 15–16 before Thm. A.2 · paper/sections/05-selection.tex:62-95"
+package: literature
+statement_inputs: [GE-D2-return, GE-D1-region]
+proof_inputs: []
+owner: unassigned
+interface_version: 1
+difficulty: standard
+variant: project
+ml: []
+external: true
+---
+
+# GE-X-greenLine: Contreras–Mazzucchelli App. A.1 pp. 15–16 before Thm. A.2
+
+## Statement
+
+In the absence of conjugate points each marked orbit has a real transverse multiplier.
+
+## Conventions
+
+Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+
+See [GE-D2-return](GE-D2-return.md), [GE-D1-region](GE-D1-region.md).
+
+## Proof
+
+Outline. Keep this theorem as a separate open literature obligation. Check the cited scope and its precise application independently.
+
+## Lean correspondence
+
+Registered external obligation. The strict predicate is a definition. Its external witness is unproved.
+
+Registered signature, with proof omitted.
+
+```lean
+open GrassmannianEquidistribution
+open scoped ContDiff Manifold
+namespace ExternalInputs
+variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
+  {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
+  [CompactSpace M] [T2Space M] [ConnectedSpace M] [Fact (Module.finrank ℝ B = 2)]
+variable (B M) in
+theorem greenLine : External.GreenLine B M
+```
+
+Predicate body in its original local context.
+
+```lean
+def GreenLine : Prop :=
+  ∀ g : SmoothMetric B M, g.noConjugatePoints → ∀ γ : g.flow.PeriodicTrajectory,
+    ∃ a : ℝ, g.HasMultiplier γ.point γ.period a
+```
+
+- Adapt `ExternalInputs.greenLine` from `formalization/ExternalInputs/GeodesicReturn.lean:46` at `2341bde`.
+- Import `GrassmannianEquidistribution.External.GreenLine` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Return.lean:35` at `2341bde`.
+
+## Open issues
+
+
+
+## Review log

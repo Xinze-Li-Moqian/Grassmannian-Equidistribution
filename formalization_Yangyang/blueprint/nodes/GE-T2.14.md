@@ -1,0 +1,44 @@
+---
+id: GE-T2.14
+kind: theorem
+status: scaffold
+source: "§2 thm:homoclinic (overleaf/sections/02-preliminaries.tex:350) · overleaf/sections/02-preliminaries.tex:349-354 · paper/sections/02-preliminaries.tex:161-166"
+package: dynamics
+statement_inputs: [GE-D2-KS, GE-D1-orbit]
+proof_inputs: [GE-X-contrerasOliveira]
+owner: unassigned
+interface_version: 1
+difficulty: standard
+variant: source
+ml: []
+---
+
+# GE-T2.14: Theorem 2.14 · Homoclinic point
+
+## Statement
+
+For a smooth Kupka--Smale metric on a closed oriented surface,
+every hyperbolic periodic orbit $\Gamma$ has a homoclinic point
+outside $\Gamma$.
+
+## Conventions
+
+For surface statements take M closed, connected and smooth of real dimension two. All positive multiples count. Transversality includes the same hyperbolic orbit twice.
+
+See [GE-D2-KS](GE-D2-KS.md), [GE-D1-orbit](GE-D1-orbit.md).
+
+## Proof
+
+Outline. Use [GE-X-contrerasOliveira](GE-X-contrerasOliveira.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:161-166.
+
+## Lean correspondence
+
+Relative to registered literature inputs.
+
+- Import `GrassmannianEquidistribution.SmoothMetric.transverse_homoclinic` from `formalization/GrassmannianEquidistribution/Paper/Section02/Theorem_2_14/Proof.lean:24` at `836d63c`.
+
+## Open issues
+
+- [note] The registered strong-phase assertion implies the stated weak homoclinic existence. Transversality follows separately from the diagonal condition.
+
+## Review log

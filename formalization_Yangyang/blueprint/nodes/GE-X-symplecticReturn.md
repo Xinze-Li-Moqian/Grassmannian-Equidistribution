@@ -1,0 +1,70 @@
+---
+id: GE-X-symplecticReturn
+kind: theorem
+status: scaffold
+source: "Contreras §2 pp. 766–767 · overleaf/sections/02-preliminaries.tex:299-305 · paper/sections/02-preliminaries.tex:155-157 · paper/sections/03-conjugate-points.tex:231-237"
+package: literature
+statement_inputs: [GE-D2-return]
+proof_inputs: []
+owner: unassigned
+interface_version: 1
+difficulty: standard
+variant: source
+ml: []
+external: true
+---
+
+# GE-X-symplecticReturn: Contreras §2 pp. 766–767
+
+## Statement
+
+Symplectic linearization at a marked return, including iterates. This does not supply the full nonlinear jet.
+
+## Conventions
+
+Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+
+See [GE-D2-return](GE-D2-return.md).
+
+## Proof
+
+Outline. Keep this theorem as a separate open literature obligation. Check the cited scope and its precise application independently.
+
+## Lean correspondence
+
+Registered external obligation. The strict predicate is a definition. Its external witness is unproved.
+
+Registered signature, with proof omitted.
+
+```lean
+open GrassmannianEquidistribution
+open scoped ContDiff Manifold
+namespace ExternalInputs
+variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
+  {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
+  [CompactSpace M] [T2Space M] [Fact (Module.finrank ℝ B = 2)]
+variable (B M) in
+theorem symplecticReturn : External.SymplecticReturn B M
+```
+
+Predicate body in its original local context.
+
+```lean
+def External.SymplecticReturn : Prop :=
+  ∀ (g : SmoothMetric B M) (γ : g.flow.PeriodicTrajectory),
+    ∃ (e : FlowCoordinates g.flow γ.point P) (G : P → P) (δ : P → ℝ),
+      e.Regular (IB).tangent (fun w ↦ (w.val : TM)) ∧ G 0 = 0 ∧
+      DifferentiableAt ℝ G 0 ∧ δ 0 = γ.period ∧ DifferentiableAt ℝ δ 0 ∧
+      (∀ᶠ y in 𝓝 0, e.slice (G y) = g.flow (δ y) (e.slice y)) ∧
+      ∃ Ω : AlternatingMap ℝ P ℝ (Fin 2), Ω ≠ 0 ∧
+        ∀ v : Fin 2 → P, Ω (fderiv ℝ G 0 ∘ v) = Ω v
+```
+
+- Adapt `ExternalInputs.symplecticReturn` from `formalization/ExternalInputs/SymplecticReturn.lean:30` at `836d63c`.
+- Import `GrassmannianEquidistribution.External.SymplecticReturn` from `formalization/GrassmannianEquidistribution/Paper/External/SymplecticReturn.lean:34` at `836d63c`.
+
+## Open issues
+
+
+
+## Review log

@@ -1,0 +1,58 @@
+---
+id: GE-D1-projected
+kind: definition
+status: statement-specified
+source: "§1 eq:grassmannian (overleaf/sections/01-introduction.tex:33) · overleaf/sections/01-introduction.tex:28-43 · overleaf/sections/01-introduction.tex:61-64 · paper/sections/01-introduction.tex:30-45 · paper/sections/01-introduction.tex:55-59"
+package: geometry
+statement_inputs: [GE-D1-orbit]
+proof_inputs: []
+owner: unassigned
+interface_version: 1
+difficulty: standard
+variant: source
+ml: []
+constitutional: true
+---
+
+# GE-D1-projected: Cumulative projected equidistribution
+
+## Statement
+
+For a real flow φ, sequence γ of periodic trajectories, continuous projection q and Borel probability m, require for every continuous real H that the sum of integrals of H(q(φₜ(γⱼ.point))) from 0 to the marked period, divided by the sum of the same periods, tends to ∫H dm. Both sums use j=0,…,n. Specialize q to the footpoint or line map and m to normalized area or the line law.
+
+## Conventions
+
+For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
+
+See [GE-D1-orbit](GE-D1-orbit.md).
+
+## Proof
+
+Outline. Definition only. Check the stated convention and its consumer operations before freezing.
+
+## Lean correspondence
+
+Definition available in the existing library.
+
+Existing definition and its local context, proposed for reuse.
+
+```lean
+open Filter MeasureTheory Finset
+open scoped Topology
+namespace GrassmannianEquidistribution
+variable {Y Z : Type*} [TopologicalSpace Y] [TopologicalSpace Z]
+  [MeasurableSpace Z] [BorelSpace Z] {φ : Flow ℝ Y}
+def ProjectedEquidistributed (γ : ℕ → φ.PeriodicTrajectory) (q : C(Y, Z))
+    (target : ProbabilityMeasure Z) : Prop :=
+  ∀ H : C(Z, ℝ), Tendsto (fun n ↦
+    (∑ j ∈ range (n + 1), ∫ t in (0 : ℝ)..(γ j).period, H (q (φ t (γ j).point))) /
+      (∑ j ∈ range (n + 1), (γ j).period)) atTop (𝓝 (∫ z, H z ∂(target : Measure Z)))
+```
+
+- Import `GrassmannianEquidistribution.ProjectedEquidistributed` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Projected.lean:23` at `836d63c`.
+
+## Open issues
+
+
+
+## Review log

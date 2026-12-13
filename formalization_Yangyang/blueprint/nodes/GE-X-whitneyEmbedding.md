@@ -1,0 +1,72 @@
+---
+id: GE-X-whitneyEmbedding
+kind: theorem
+status: scaffold
+source: "Whitney §8 Thm. 1 p. 654 · paper/sections/03-conjugate-points.tex:306-313"
+package: literature
+statement_inputs: [GE-D1-metric]
+proof_inputs: []
+owner: unassigned
+interface_version: 1
+difficulty: standard
+variant: source
+ml: []
+external: true
+---
+
+# GE-X-whitneyEmbedding: Whitney §8 Thm. 1 p. 654
+
+## Statement
+
+Regular analytic model and embedding for a smooth compact surface.
+
+## Conventions
+
+Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+
+See [GE-D1-metric](GE-D1-metric.md).
+
+## Proof
+
+Outline. Keep this theorem as a separate open literature obligation. Check the cited scope and its precise application independently.
+
+## Lean correspondence
+
+Registered external obligation. The strict predicate is a definition. Its external witness is unproved.
+
+Registered signature, with proof omitted.
+
+```lean
+open Bundle Set TauCeti Module Function
+open scoped ContDiff Manifold Topology TauCeti.MetricCInfty TauCeti.ManifoldWeakWhitney
+open GrassmannianEquidistribution
+namespace ExternalInputs
+universe u v
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+local notation "IB" => 𝓘(ℝ,B)
+local notation "H₅" => EuclideanSpace ℝ (Fin 5)
+local notation "I₅" => 𝓘(ℝ,H₅)
+variable [CompactSpace M] [T2Space M] [SecondCountableTopology M]
+variable (B M) [IsManifold 𝓘(ℝ,B) ∞ M] in
+theorem whitneyEmbedding : External.WhitneyEmbedding B M
+```
+
+Predicate body in its original local context.
+
+```lean
+def External.WhitneyEmbedding [IsManifold 𝓘(ℝ,B) ∞ M] : Prop :=
+  finrank ℝ B = 2 →
+  ∃ (N : Type v) (_ : TopologicalSpace N) (_ : ChartedSpace B N)
+    (_ : IsManifold IB ω N) (_ : M ≃ₘ^∞⟮IB,IB⟯ N) (ι : N → H₅),
+    Topology.IsEmbedding ι ∧ ContMDiff IB I₅ ω ι ∧ ∀ x, Injective (mfderiv IB I₅ ι x)
+```
+
+- Adapt `ExternalInputs.whitneyEmbedding` from `formalization/ExternalInputs/Whitney.lean:42` at `836d63c`.
+- Import `GrassmannianEquidistribution.External.WhitneyEmbedding` from `formalization/GrassmannianEquidistribution/Paper/External/Whitney.lean:33` at `836d63c`.
+
+## Open issues
+
+
+
+## Review log

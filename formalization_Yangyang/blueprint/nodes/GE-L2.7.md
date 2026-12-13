@@ -1,0 +1,58 @@
+---
+id: GE-L2.7
+kind: lemma
+status: scaffold
+source: "§2 lem:herglotz (overleaf/sections/02-preliminaries.tex:222) · overleaf/sections/02-preliminaries.tex:222-237 · paper/sections/03-conjugate-points.tex:22-39"
+package: fourier
+statement_inputs: [GE-D2-mode, GE-D1-admissible]
+proof_inputs: [GE-S2-abel, GE-S2-gap]
+owner: unassigned
+interface_version: 1
+difficulty: standard
+variant: source
+ml: []
+---
+
+# GE-L2.7: Lemma 2.7 · Radial Herglotz formula
+
+## Statement
+
+Let $\mu\in\mathcal P_g$ and take $u=\mu$ in `eq:positive-modes`.
+In a local oriented orthonormal frame, for almost every $y$ and
+$0<r<1$ the Abel means of $F$ are
+$$
+ F_r(y,\theta)
+ =1+2\sum_{k\ge1}r^ka_k(y)e^{ik\theta}
+ =\int_{S_yM}\frac{1+r e^{i(\theta-\phi)}}{1-r e^{i(\theta-\phi)}}
+       \,d\mu_y(\phi).
+$$
+As $r\uparrow1$, $F_r\to F$ in $\mathcal D'(S_gM)$.
+If an open arc $J$ satisfies $\mu_y(J)=0$ for almost every $y$
+in a base chart, then on each compact subarc $J'\Subset J$ the
+kernel and each of its $\theta$-derivatives converge to their values
+at $r=1$ uniformly for $\theta\in J'$ and $\phi\notin J$.
+
+## Conventions
+
+For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.
+
+See [GE-D2-mode](GE-D2-mode.md), [GE-D1-admissible](GE-D1-admissible.md).
+
+## Proof
+
+Outline. Use [GE-S2-abel](GE-S2-abel.md), [GE-S2-gap](GE-S2-gap.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:22-39.
+
+## Lean correspondence
+
+Partial. The cited declarations cover ingredients only.
+
+- Adapt `GrassmannianEquidistribution.angular_abel_eq` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean:67` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.angular_abel_limit` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean:103` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Surface.angular_abel_limit` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Pairing.lean:68` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Surface.pairing_on_gap` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Pairing.lean:99` at `836d63c`.
+
+## Open issues
+
+- [doubt] Reference eq:herglotz labels F=1+2u at P2:131–133. The actual kernel is at P3:24–30. Check all angular derivatives.
+
+## Review log

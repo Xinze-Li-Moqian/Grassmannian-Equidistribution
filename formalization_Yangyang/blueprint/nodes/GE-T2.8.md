@@ -1,0 +1,77 @@
+---
+id: GE-T2.8
+kind: theorem
+status: scaffold
+source: "§2 Theorem 2.8 · BLP Cor. 4.2, arXiv 2301.07391v3 p. 17 · thm:singular-support (overleaf/sections/02-preliminaries.tex:246) · overleaf/sections/02-preliminaries.tex:245-252 · paper/sections/02-preliminaries.tex:101-104"
+package: literature
+statement_inputs: [GE-D2-mode, GE-D1-liouville, GE-D1-jacobi]
+proof_inputs: []
+owner: unassigned
+interface_version: 1
+difficulty: standard
+variant: source
+ml: []
+external: true
+---
+
+# GE-T2.8: Theorem 2.8 · BLP Cor. 4.2, arXiv 2301.07391v3 p. 17
+
+## Statement
+
+Let $(M,g)$ be a closed oriented Riemannian surface. If
+$u\in\mathcal D'(S_gM)$ satisfies $Xu=0$ and its modes $u_0,u_1$
+are smooth, then $\mathrm{sing\,supp} u$ is a closed invariant set and
+$\gamma_{x,v}$ has no conjugate points for every
+$(x,v)\in\mathrm{sing\,supp} u$.
+
+## Conventions
+
+Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+
+See [GE-D2-mode](GE-D2-mode.md), [GE-D1-liouville](GE-D1-liouville.md), [GE-D1-jacobi](GE-D1-jacobi.md).
+
+## Proof
+
+Outline. Keep this theorem as a separate open literature obligation. Check the cited scope and its precise application independently.
+
+## Lean correspondence
+
+Registered external obligation. The strict predicate is a definition. Its external witness is unproved.
+
+Registered signature, with proof omitted.
+
+```lean
+open GrassmannianEquidistribution Bundle Module
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+namespace ExternalInputs
+variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
+  {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
+  [CompactSpace M] [T2Space M] [SecondCountableTopology M] [ConnectedSpace M]
+  [MeasurableSpace M] [BorelSpace M] [Fact (finrank ℝ B = 2)]
+variable (B M) in
+theorem blpSingularSupport : External.BLPSingularSupport B M
+```
+
+Predicate body in its original local context.
+
+```lean
+def BLPSingularSupport : Prop :=
+  ∀ (g : SmoothMetric B M) (o : TauCeti.Manifold.Orientation IB M (Fin 2)),
+    letI : RiemannianBundle (fun x : M ↦ TangentSpace IB x) := ⟨g.toRiemannianMetric⟩
+    ∀ (u : (g.Sphere → ℂ) → ℂ) (a b : g.Sphere → ℂ),
+      IsDistribution o u → WeakFirstIntegral o u → SmoothTest o a → SmoothTest o b →
+      HasMode o u 0 (functionPairing g.liouville a) →
+      HasMode o u 1 (functionPairing g.liouville b) →
+      let S := singularSupport o g.liouville u
+      IsClosed S ∧ (∀ (t : ℝ) (z : g.Sphere), g.flow t z ∈ S ↔ z ∈ S) ∧
+        ∀ z ∈ S, ¬g.conjugateDirection z
+```
+
+- Adapt `ExternalInputs.blpSingularSupport` from `formalization/ExternalInputs/BLP.lean:47` at `836d63c`.
+- Import `GrassmannianEquidistribution.External.BLPSingularSupport` from `formalization/GrassmannianEquidistribution/Paper/External/BLP.lean:79` at `836d63c`.
+
+## Open issues
+
+
+
+## Review log

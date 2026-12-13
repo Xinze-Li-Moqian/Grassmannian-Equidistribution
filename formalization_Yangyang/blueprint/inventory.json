@@ -1,0 +1,3766 @@
+{
+  "source": "../paper/main.pdf",
+  "source_sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4",
+  "source_files_sha256": {
+    "overleaf/sections/01-introduction.tex": "f8f4ddac19432f9ef811b702c6cc794cfd9fb9a124d9aaa5e57ae05325410e40",
+    "overleaf/sections/02-preliminaries.tex": "b211f56488fa9d6d012d106f5a9554906ea901660348f83b074ba17c95531376",
+    "overleaf/sections/03-conjugate-points.tex": "f75aef7e406b953aa35994dd6c8540cd3234420f5243d73cbcee7475eb7536db",
+    "overleaf/sections/04-currents.tex": "c8241b349580556f01a586e8c637644201b9b8906ad9deb8af997efd96f7db05",
+    "overleaf/sections/05-selection.tex": "b7c29dc1864be86e2f055526f29d83da1439e05bb0c12405437654572f9f4741",
+    "overleaf/sections/06-conclusion.tex": "0ac49a40c1903012b8b9ece3d23090f05bea7141e56e96d48bc53302f01fd423",
+    "paper/sections/01-introduction.tex": "87eb77a157f91f699551073f192b9602c754c119429143c071cbfa5b23dcc35d",
+    "paper/sections/02-preliminaries.tex": "d77e9a84b028787e741f53f5afd01c0c3de952fb42e933c903b6a8d54a430b99",
+    "paper/sections/03-conjugate-points.tex": "01ec78c3af8d4fa5bb2033cefce3675497bd90d35bcf1d97c00ea1562fdfa1b8",
+    "paper/sections/04-currents.tex": "d3a11886fcd7a4ae88e11c39635cd136a5ba73014cba04ef12bbac779abbd7a8",
+    "paper/sections/05-selection.tex": "e05bed89f64b45185e59ed3467c90d040e2741ebc62e4066357115da4a935123",
+    "paper/sections/06-conclusion.tex": "97094e7404431a9765048982b83f1c6249507754c09c51d2ac4ff167239d2b75",
+    "audit/CLOSING_LEMMA.md": "22987bfe93dd212328b52fa019f3668b70ae9af97af9f407e1b706564add4734",
+    "overleaf/main.pdf": "3d9a9197e7af46b5546fc8ce52dacb5fb528d9d554a4bd09676fd3e02c78ad81",
+    "paper/main.pdf": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4",
+    "overleaf/main.tex": "99ffea1d80ee7f1b898b105e842214455be574aafa61283700092b994adc6a96",
+    "overleaf/macros.tex": "9298517d127ed8cba27d6d90c9fd11a8bb475f11ed72799adc6b0c039f644001",
+    "overleaf/references.tex": "7e1f2f9fc804479f2027b0c6354ea4d9c9f76df8babdc649d57074fce504023f",
+    "paper/main.tex": "c2541ca2de133cb68905e7aa8a09fbf7861384242ca2d47786b4598dc192e6de",
+    "paper/references.tex": "e60e886615cfc76923194e579d0de16a3b5cc89f815b3c68a1d8a0094c96e204"
+  },
+  "path_convention": "source relative to formalization_Yangyang. Other locators and source_files_sha256 keys are repository-relative. O and P stand for Overleaf and the reference edition respectively.",
+  "review": {
+    "verdict": "pending"
+  },
+  "items": [
+    {
+      "id": "I-D1-metric",
+      "label": "Smooth metrics and smooth topology",
+      "locator": "§1 sec:intro (overleaf/sections/01-introduction.tex:1) · overleaf/sections/01-introduction.tex:3-7 · paper/sections/01-introduction.tex:12-15",
+      "kind": "definition",
+      "node": "GE-D1-metric"
+    },
+    {
+      "id": "I-D1-sphere",
+      "label": "Unit tangent bundle",
+      "locator": "§1 sec:intro (overleaf/sections/01-introduction.tex:1) · overleaf/sections/01-introduction.tex:9-12 · paper/sections/01-introduction.tex:15-18",
+      "kind": "definition",
+      "node": "GE-D1-sphere"
+    },
+    {
+      "id": "I-D1-base",
+      "label": "Footpoint projection",
+      "locator": "§1 sec:intro (overleaf/sections/01-introduction.tex:1) · overleaf/sections/01-introduction.tex:75-76 · paper/sections/01-introduction.tex:139-140",
+      "kind": "definition",
+      "node": "GE-D1-base"
+    },
+    {
+      "id": "I-D1-reverse",
+      "label": "Velocity reversal",
+      "locator": "§1 sec:intro (overleaf/sections/01-introduction.tex:1) · overleaf/sections/01-introduction.tex:75-76 · paper/sections/01-introduction.tex:139-140",
+      "kind": "definition",
+      "node": "GE-D1-reverse"
+    },
+    {
+      "id": "I-D1-flow",
+      "label": "Geodesic flow",
+      "locator": "§1 sec:jacobi (overleaf/sections/02-preliminaries.tex:62) · overleaf/sections/01-introduction.tex:45-46 · overleaf/sections/02-preliminaries.tex:64-73 · paper/sections/01-introduction.tex:139-140",
+      "kind": "definition",
+      "node": "GE-D1-flow"
+    },
+    {
+      "id": "I-D1-lines",
+      "label": "Unoriented line bundle",
+      "locator": "§1 sec:intro (overleaf/sections/01-introduction.tex:1) · overleaf/sections/01-introduction.tex:3-7 · paper/sections/01-introduction.tex:12-15",
+      "kind": "definition",
+      "node": "GE-D1-lines"
+    },
+    {
+      "id": "I-D1-line",
+      "label": "Tangent-line map",
+      "locator": "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:12-15 · paper/sections/01-introduction.tex:17-20",
+      "kind": "definition",
+      "node": "GE-D1-line"
+    },
+    {
+      "id": "I-D1-area",
+      "label": "Riemannian area",
+      "locator": "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:9-10 · paper/sections/01-introduction.tex:15-17",
+      "kind": "definition",
+      "node": "GE-D1-area"
+    },
+    {
+      "id": "I-D1-normal",
+      "label": "Normalized area",
+      "locator": "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:17-23 · paper/sections/01-introduction.tex:21-27",
+      "kind": "definition",
+      "node": "GE-D1-normal"
+    },
+    {
+      "id": "I-D1-angle",
+      "label": "Uniform conditional direction",
+      "locator": "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:15-23 · paper/sections/01-introduction.tex:19-28",
+      "kind": "definition",
+      "node": "GE-D1-angle"
+    },
+    {
+      "id": "I-D1-liouville",
+      "label": "Liouville probability",
+      "locator": "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:9-23 · paper/sections/01-introduction.tex:15-28",
+      "kind": "definition",
+      "node": "GE-D1-liouville"
+    },
+    {
+      "id": "I-D1-law",
+      "label": "Grassmannian probability",
+      "locator": "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:12-23 · paper/sections/01-introduction.tex:17-28",
+      "kind": "definition",
+      "node": "GE-D1-law"
+    },
+    {
+      "id": "I-D1-curve",
+      "label": "Closed unit-speed geodesic",
+      "locator": "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:25-43 · paper/sections/01-introduction.tex:43-49",
+      "kind": "definition",
+      "node": "GE-D1-curve"
+    },
+    {
+      "id": "I-D1-orbit",
+      "label": "Marked periodic trajectory",
+      "locator": "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:25-43 · overleaf/sections/02-preliminaries.tex:64-69 · paper/sections/01-introduction.tex:47-49",
+      "kind": "definition",
+      "node": "GE-D1-orbit"
+    },
+    {
+      "id": "I-D1-projected",
+      "label": "Cumulative projected equidistribution",
+      "locator": "§1 eq:grassmannian (overleaf/sections/01-introduction.tex:33) · overleaf/sections/01-introduction.tex:28-43 · overleaf/sections/01-introduction.tex:61-64 · paper/sections/01-introduction.tex:30-45 · paper/sections/01-introduction.tex:55-59",
+      "kind": "definition",
+      "node": "GE-D1-projected"
+    },
+    {
+      "id": "I-D1-jacobi",
+      "label": "Conjugacy along a complete geodesic",
+      "locator": "§1 sec:jacobi (overleaf/sections/02-preliminaries.tex:62) · overleaf/sections/02-preliminaries.tex:64-80 · paper/sections/02-preliminaries.tex:40-55",
+      "kind": "definition",
+      "node": "GE-D1-jacobi"
+    },
+    {
+      "id": "I-D1-region",
+      "label": "No conjugate points and metric regions",
+      "locator": "§1 eq:regions (overleaf/sections/01-introduction.tex:67) · overleaf/sections/01-introduction.tex:66-73 · overleaf/sections/02-preliminaries.tex:64-73 · paper/sections/01-introduction.tex:131-140",
+      "kind": "definition",
+      "node": "GE-D1-region"
+    },
+    {
+      "id": "I-D1-admissible",
+      "label": "Definition 1.1 · Admissible probabilities",
+      "locator": "§1 def:admissible (overleaf/sections/01-introduction.tex:79) · overleaf/sections/01-introduction.tex:79-95 · paper/sections/01-introduction.tex:142-152",
+      "kind": "definition",
+      "node": "GE-D1-admissible"
+    },
+    {
+      "id": "I-D1-orbitLaw",
+      "label": "Oriented orbital probability",
+      "locator": "§1 eq:orbital (overleaf/sections/01-introduction.tex:106) · overleaf/sections/01-introduction.tex:104-111 · paper/sections/01-introduction.tex:154-161",
+      "kind": "definition",
+      "node": "GE-D1-orbitLaw"
+    },
+    {
+      "id": "I-D1-sym",
+      "label": "Symmetrized orbital probability",
+      "locator": "§1 eq:orbital (overleaf/sections/01-introduction.tex:106) · overleaf/sections/01-introduction.tex:104-111 · paper/sections/01-introduction.tex:154-161",
+      "kind": "definition",
+      "node": "GE-D1-sym"
+    },
+    {
+      "id": "I-D2-normalize",
+      "label": "Radial vector normalization",
+      "locator": "§2 sec:measures (overleaf/sections/02-preliminaries.tex:3) · overleaf/sections/02-preliminaries.tex:18-21 · paper/sections/02-preliminaries.tex:4-9",
+      "kind": "definition",
+      "node": "GE-D2-normalize"
+    },
+    {
+      "id": "I-D2-map",
+      "label": "Radial rescaling on spheres",
+      "locator": "§2 sec:measures (overleaf/sections/02-preliminaries.tex:3) · overleaf/sections/02-preliminaries.tex:18-21 · paper/sections/02-preliminaries.tex:4-9",
+      "kind": "definition",
+      "node": "GE-D2-map"
+    },
+    {
+      "id": "I-D2-radial",
+      "label": "Reference identification",
+      "locator": "§2 sec:measures (overleaf/sections/02-preliminaries.tex:3) · overleaf/sections/02-preliminaries.tex:18-21 · paper/sections/02-preliminaries.tex:4-9",
+      "kind": "definition",
+      "node": "GE-D2-radial"
+    },
+    {
+      "id": "I-D2-ref",
+      "label": "Orbital law on a fixed unit bundle",
+      "locator": "§2 sec:measures (overleaf/sections/02-preliminaries.tex:3) · overleaf/sections/02-preliminaries.tex:18-21 · overleaf/sections/05-selection.tex:21-28 · paper/sections/05-selection.tex:118-125",
+      "kind": "definition",
+      "node": "GE-D2-ref"
+    },
+    {
+      "id": "I-D4-chi",
+      "label": "Euler characteristic of the surface",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:3-4 · overleaf/sections/05-selection.tex:3-4 · paper/sections/06-conclusion.tex:3-15 · paper/sections/04-currents.tex:3-7",
+      "kind": "definition",
+      "node": "GE-D4-chi"
+    },
+    {
+      "id": "I-T1.1",
+      "label": "Theorem 1.1 · Grassmannian equidistribution",
+      "locator": "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:28-43 · paper/sections/01-introduction.tex:30-45 · paper/sections/06-conclusion.tex:18-46",
+      "kind": "theorem",
+      "node": "GE-T1.1",
+      "main": true
+    },
+    {
+      "id": "I-C1.2",
+      "label": "Corollary 1.2 · Smooth closing at the exact vector",
+      "locator": "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · overleaf/sections/01-introduction.tex:48-58 · audit/CLOSING_LEMMA.md:39-87",
+      "kind": "corollary",
+      "node": "GE-C1.2"
+    },
+    {
+      "id": "I-T1.3",
+      "label": "Theorem 1.3 · Generic rigidity on C",
+      "locator": "§1 thm:rigidity (overleaf/sections/01-introduction.tex:97) · overleaf/sections/01-introduction.tex:97-102 · paper/sections/01-introduction.tex:142-152 · paper/sections/03-conjugate-points.tex:331-360",
+      "kind": "theorem",
+      "node": "GE-T1.3",
+      "main": true
+    },
+    {
+      "id": "I-T1.4",
+      "label": "Theorem 1.4 · Individual orbits on O",
+      "locator": "§1 thm:individual (overleaf/sections/01-introduction.tex:113) · overleaf/sections/01-introduction.tex:113-120 · paper/sections/01-introduction.tex:163-170 · paper/sections/05-selection.tex:205-225 · paper/sections/06-conclusion.tex:3-16",
+      "kind": "theorem",
+      "node": "GE-T1.4",
+      "main": true
+    },
+    {
+      "id": "I-S1-curves",
+      "label": "Marked orbit and curve correspondence",
+      "locator": "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:25-43 · overleaf/sections/02-preliminaries.tex:64-69 · paper/sections/01-introduction.tex:47-49",
+      "kind": "step",
+      "node": "GE-S1-curves"
+    },
+    {
+      "id": "I-S1-frame",
+      "label": "Frame independence and the half-circle formula",
+      "locator": "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:15-23 · paper/sections/01-introduction.tex:19-28",
+      "kind": "step",
+      "node": "GE-S1-frame"
+    },
+    {
+      "id": "I-S1-disk",
+      "label": "Disk and angle continuity sets",
+      "locator": "§1 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/01-introduction.tex:47-53",
+      "kind": "step",
+      "node": "GE-S1-disk"
+    },
+    {
+      "id": "I-S1-smooth",
+      "label": "Smooth tests suffice on the base",
+      "locator": "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:61-64 · paper/sections/01-introduction.tex:55-59",
+      "kind": "step",
+      "node": "GE-S1-smooth"
+    },
+    {
+      "id": "I-S1-generic",
+      "label": "Generic base sequence for continuous tests",
+      "locator": "§1 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/01-introduction.tex:5-8 · paper/sections/03-conjugate-points.tex:209-215 · paper/sections/06-conclusion.tex:19-23",
+      "kind": "step",
+      "node": "GE-S1-generic"
+    },
+    {
+      "id": "I-S1-even",
+      "label": "Equidistribution of both orientations",
+      "locator": "§1 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/01-introduction.tex:83-91",
+      "kind": "step",
+      "node": "GE-S1-even"
+    },
+    {
+      "id": "I-S1-directions",
+      "label": "Density of periodic vectors",
+      "locator": "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · paper/sections/01-introduction.tex:83-91 · audit/CLOSING_LEMMA.md:39-47",
+      "kind": "step",
+      "node": "GE-S1-directions"
+    },
+    {
+      "id": "I-S1-approx",
+      "label": "Approximation by periodic marks",
+      "locator": "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · audit/CLOSING_LEMMA.md:48-54",
+      "kind": "step",
+      "node": "GE-S1-approx"
+    },
+    {
+      "id": "I-S1-jet",
+      "label": "Realize nearby marked tangent data",
+      "locator": "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · audit/CLOSING_LEMMA.md:55-75",
+      "kind": "step",
+      "node": "GE-S1-jet"
+    },
+    {
+      "id": "I-S1-pullback",
+      "label": "Pullback preserves the marked return",
+      "locator": "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · audit/CLOSING_LEMMA.md:77-86",
+      "kind": "step",
+      "node": "GE-S1-pullback"
+    },
+    {
+      "id": "I-D2-cover",
+      "label": "Prescribed orientation cover",
+      "locator": "§2 lem:orientation-lift (overleaf/sections/02-preliminaries.tex:36) · overleaf/sections/02-preliminaries.tex:36-59 · paper/sections/02-preliminaries.tex:26-38",
+      "kind": "definition",
+      "node": "GE-D2-cover"
+    },
+    {
+      "id": "I-S2-disint",
+      "label": "Disintegration with antipodal conditionals",
+      "locator": "§2 eq:disintegration (overleaf/sections/02-preliminaries.tex:9) · overleaf/sections/02-preliminaries.tex:5-16 · paper/sections/02-preliminaries.tex:106-117",
+      "kind": "step",
+      "node": "GE-S2-disint"
+    },
+    {
+      "id": "I-S2-weak",
+      "label": "Projection and invariance under weak limits",
+      "locator": "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:23-27 · paper/sections/02-preliminaries.tex:14-24",
+      "kind": "step",
+      "node": "GE-S2-weak"
+    },
+    {
+      "id": "I-S2-generator",
+      "label": "Infinitesimal invariance criterion",
+      "locator": "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · paper/sections/02-preliminaries.tex:14-24 · overleaf/sections/02-preliminaries.tex:141-144",
+      "kind": "step",
+      "node": "GE-S2-generator"
+    },
+    {
+      "id": "I-S2-cont",
+      "label": "Weak continuity of area and Liouville laws",
+      "locator": "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:29-33 · paper/sections/02-preliminaries.tex:4-9",
+      "kind": "step",
+      "node": "GE-S2-cont"
+    },
+    {
+      "id": "I-S2-graph",
+      "label": "Closed graph and compact fibres",
+      "locator": "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:29-33 · paper/sections/02-preliminaries.tex:11-24",
+      "kind": "step",
+      "node": "GE-S2-graph"
+    },
+    {
+      "id": "I-S2-sheet",
+      "label": "Equal-weight lift and area factor",
+      "locator": "§2 lem:orientation-lift (overleaf/sections/02-preliminaries.tex:36) · overleaf/sections/02-preliminaries.tex:36-55 · paper/sections/02-preliminaries.tex:26-36",
+      "kind": "step",
+      "node": "GE-S2-sheet"
+    },
+    {
+      "id": "I-S2-liouville",
+      "label": "Liouville membership without orientability",
+      "locator": "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:29-33 · paper/sections/02-preliminaries.tex:11-13",
+      "kind": "step",
+      "node": "GE-S2-liouville"
+    },
+    {
+      "id": "I-L2.1",
+      "label": "Lemma 2.1 · Weak limits and closed graph",
+      "locator": "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:23-33 · paper/sections/02-preliminaries.tex:4-24",
+      "kind": "lemma",
+      "node": "GE-L2.1"
+    },
+    {
+      "id": "I-L2.2",
+      "label": "Lemma 2.2 · Orientation double cover",
+      "locator": "§2 lem:orientation-lift (overleaf/sections/02-preliminaries.tex:36) · overleaf/sections/02-preliminaries.tex:36-59 · paper/sections/02-preliminaries.tex:26-38",
+      "kind": "lemma",
+      "node": "GE-L2.2"
+    },
+    {
+      "id": "I-D2-index",
+      "label": "Compact index variation",
+      "locator": "§2 eq:index (overleaf/sections/02-preliminaries.tex:82) · overleaf/sections/02-preliminaries.tex:70-88 · paper/sections/02-preliminaries.tex:40-55",
+      "kind": "definition",
+      "node": "GE-D2-index"
+    },
+    {
+      "id": "I-S2-segment",
+      "label": "From segment index to a compact test",
+      "locator": "§2 lem:index-criterion (overleaf/sections/02-preliminaries.tex:90) · overleaf/sections/02-preliminaries.tex:90-97 · paper/sections/02-preliminaries.tex:50-55",
+      "kind": "step",
+      "node": "GE-S2-segment"
+    },
+    {
+      "id": "I-S2-persist",
+      "label": "Fixed-test persistence and transport",
+      "locator": "§2 lem:index-criterion (overleaf/sections/02-preliminaries.tex:90) · overleaf/sections/02-preliminaries.tex:90-97 · paper/sections/02-preliminaries.tex:56-60",
+      "kind": "step",
+      "node": "GE-S2-persist"
+    },
+    {
+      "id": "I-S2-closed",
+      "label": "Closedness of N",
+      "locator": "§2 lem:index-criterion (overleaf/sections/02-preliminaries.tex:90) · overleaf/sections/02-preliminaries.tex:90-97 · paper/sections/01-introduction.tex:138-140 · paper/sections/02-preliminaries.tex:56-60",
+      "kind": "step",
+      "node": "GE-S2-closed"
+    },
+    {
+      "id": "I-S2-square",
+      "label": "Positive solution identity",
+      "locator": "§2 lem:positive-jacobi (overleaf/sections/02-preliminaries.tex:100) · overleaf/sections/02-preliminaries.tex:100-107 · paper/sections/02-preliminaries.tex:62-69",
+      "kind": "step",
+      "node": "GE-S2-square"
+    },
+    {
+      "id": "I-S2-frame",
+      "label": "Oriented frame brackets",
+      "locator": "§2 lem:jacobi-transport (overleaf/sections/02-preliminaries.tex:120) · overleaf/sections/02-preliminaries.tex:112-118 · paper/sections/02-preliminaries.tex:74-77",
+      "kind": "step",
+      "node": "GE-S2-frame"
+    },
+    {
+      "id": "I-S2-covector",
+      "label": "Transported covectors",
+      "locator": "§2 lem:jacobi-transport (overleaf/sections/02-preliminaries.tex:120) · overleaf/sections/02-preliminaries.tex:120-129 · paper/sections/02-preliminaries.tex:78-87",
+      "kind": "step",
+      "node": "GE-S2-covector"
+    },
+    {
+      "id": "I-L2.3",
+      "label": "Lemma 2.3 · Index criterion",
+      "locator": "§2 lem:index-criterion (overleaf/sections/02-preliminaries.tex:90) · overleaf/sections/02-preliminaries.tex:90-97 · paper/sections/02-preliminaries.tex:40-60",
+      "kind": "lemma",
+      "node": "GE-L2.3"
+    },
+    {
+      "id": "I-L2.4",
+      "label": "Lemma 2.4 · Positive Jacobi solutions",
+      "locator": "§2 lem:positive-jacobi (overleaf/sections/02-preliminaries.tex:100) · overleaf/sections/02-preliminaries.tex:100-109 · paper/sections/02-preliminaries.tex:62-71",
+      "kind": "lemma",
+      "node": "GE-L2.4"
+    },
+    {
+      "id": "I-L2.5",
+      "label": "Lemma 2.5 · Cotangent transport",
+      "locator": "§2 lem:jacobi-transport (overleaf/sections/02-preliminaries.tex:120) · overleaf/sections/02-preliminaries.tex:120-136 · paper/sections/02-preliminaries.tex:74-87 · paper/sections/03-conjugate-points.tex:52-58",
+      "kind": "lemma",
+      "node": "GE-L2.5"
+    },
+    {
+      "id": "I-D2-mode",
+      "label": "Vertical modes and scalar distributions",
+      "locator": "§2 eq:fourier (overleaf/sections/02-preliminaries.tex:158) · overleaf/sections/02-preliminaries.tex:141-158 · overleaf/sections/02-preliminaries.tex:242-243 · paper/sections/02-preliminaries.tex:89-104",
+      "kind": "definition",
+      "node": "GE-D2-mode"
+    },
+    {
+      "id": "I-D2-wave",
+      "label": "Analytic wavefront convention",
+      "locator": "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:254-259 · paper/sections/02-preliminaries.tex:249-258",
+      "kind": "definition",
+      "node": "GE-D2-wave"
+    },
+    {
+      "id": "I-S2-Fourier",
+      "label": "Raising and lowering transport",
+      "locator": "§2 eq:fourier (overleaf/sections/02-preliminaries.tex:158) · overleaf/sections/02-preliminaries.tex:146-165 · paper/sections/02-preliminaries.tex:89-100",
+      "kind": "step",
+      "node": "GE-S2-Fourier"
+    },
+    {
+      "id": "I-S2-low",
+      "label": "Low modes of admissible measures",
+      "locator": "§2 lem:positive-modes (overleaf/sections/02-preliminaries.tex:167) · overleaf/sections/02-preliminaries.tex:178-204 · paper/sections/02-preliminaries.tex:106-123 · paper/sections/01-introduction.tex:114-117",
+      "kind": "step",
+      "node": "GE-S2-low"
+    },
+    {
+      "id": "I-S2-Szego",
+      "label": "Reconstruction and invariant positive part",
+      "locator": "§2 lem:positive-modes (overleaf/sections/02-preliminaries.tex:167) · overleaf/sections/02-preliminaries.tex:205-220 · paper/sections/02-preliminaries.tex:118-134",
+      "kind": "step",
+      "node": "GE-S2-Szego"
+    },
+    {
+      "id": "I-S2-abel",
+      "label": "Abel integral and limit",
+      "locator": "§2 lem:herglotz (overleaf/sections/02-preliminaries.tex:222) · overleaf/sections/02-preliminaries.tex:222-233 · paper/sections/03-conjugate-points.tex:22-32",
+      "kind": "step",
+      "node": "GE-S2-abel"
+    },
+    {
+      "id": "I-S2-gap",
+      "label": "Kernel convergence away from the pole",
+      "locator": "§2 lem:herglotz (overleaf/sections/02-preliminaries.tex:222) · overleaf/sections/02-preliminaries.tex:233-237 · paper/sections/03-conjugate-points.tex:32-39",
+      "kind": "step",
+      "node": "GE-S2-gap"
+    },
+    {
+      "id": "I-S2-WF-local",
+      "label": "Local cutoff criterion and analytic regularity",
+      "locator": "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:260-277 · paper/sections/02-preliminaries.tex:249-258",
+      "kind": "step",
+      "node": "GE-S2-WF-local"
+    },
+    {
+      "id": "I-S2-WF-map",
+      "label": "Analytic pullback covariance",
+      "locator": "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:276-281 · paper/sections/02-preliminaries.tex:249-256",
+      "kind": "step",
+      "node": "GE-S2-WF-map"
+    },
+    {
+      "id": "I-S2-WF-X",
+      "label": "Transport characteristic set",
+      "locator": "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:281-284 · paper/sections/02-preliminaries.tex:253-257 · paper/sections/03-conjugate-points.tex:144-147",
+      "kind": "step",
+      "node": "GE-S2-WF-X"
+    },
+    {
+      "id": "I-L2.6",
+      "label": "Lemma 2.6 · Positive Fourier modes",
+      "locator": "§2 lem:positive-modes (overleaf/sections/02-preliminaries.tex:167) · overleaf/sections/02-preliminaries.tex:167-176 · overleaf/sections/02-preliminaries.tex:178-220 · paper/sections/02-preliminaries.tex:106-137",
+      "kind": "lemma",
+      "node": "GE-L2.6"
+    },
+    {
+      "id": "I-L2.7",
+      "label": "Lemma 2.7 · Radial Herglotz formula",
+      "locator": "§2 lem:herglotz (overleaf/sections/02-preliminaries.tex:222) · overleaf/sections/02-preliminaries.tex:222-237 · paper/sections/03-conjugate-points.tex:22-39",
+      "kind": "lemma",
+      "node": "GE-L2.7"
+    },
+    {
+      "id": "I-L2.9",
+      "label": "Lemma 2.9 · Analytic wavefront set",
+      "locator": "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:260-284 · paper/sections/02-preliminaries.tex:249-258",
+      "kind": "lemma",
+      "node": "GE-L2.9"
+    },
+    {
+      "id": "I-D2-return",
+      "label": "Return multipliers and nondegeneracy",
+      "locator": "§2 sec:dynamics (overleaf/sections/02-preliminaries.tex:297) · overleaf/sections/02-preliminaries.tex:299-305 · paper/sections/02-preliminaries.tex:151-159",
+      "kind": "definition",
+      "node": "GE-D2-return"
+    },
+    {
+      "id": "I-D2-KS",
+      "label": "Weak branches and Kupka–Smale condition",
+      "locator": "§2 sec:dynamics (overleaf/sections/02-preliminaries.tex:297) · overleaf/sections/02-preliminaries.tex:307-316 · paper/sections/02-preliminaries.tex:140-166",
+      "kind": "definition",
+      "node": "GE-D2-KS"
+    },
+    {
+      "id": "I-D2-jet",
+      "label": "Elliptic twist and simple spectra",
+      "locator": "§2 thm:generic-dynamics (overleaf/sections/02-preliminaries.tex:318) · overleaf/sections/02-preliminaries.tex:318-329 · paper/sections/02-preliminaries.tex:148-159 · paper/sections/02-preliminaries.tex:183-188",
+      "kind": "definition",
+      "node": "GE-D2-jet"
+    },
+    {
+      "id": "I-S2-spectrum",
+      "label": "Simple iterates rule out roots of unity",
+      "locator": "§2 lem:kupka-smale (overleaf/sections/02-preliminaries.tex:331) · overleaf/sections/02-preliminaries.tex:331-335 · paper/sections/02-preliminaries.tex:153-159",
+      "kind": "step",
+      "node": "GE-S2-spectrum"
+    },
+    {
+      "id": "I-S2-period",
+      "label": "Prime periods upstairs",
+      "locator": "§2 lem:lifted-kupka-smale (overleaf/sections/02-preliminaries.tex:338) · overleaf/sections/02-preliminaries.tex:338-346 · paper/sections/03-conjugate-points.tex:245-251",
+      "kind": "step",
+      "node": "GE-S2-period"
+    },
+    {
+      "id": "I-S2-lift",
+      "label": "Lifted spectra and transversality",
+      "locator": "§2 lem:lifted-kupka-smale (overleaf/sections/02-preliminaries.tex:338) · overleaf/sections/02-preliminaries.tex:338-346 · paper/sections/03-conjugate-points.tex:251-259",
+      "kind": "step",
+      "node": "GE-S2-lift"
+    },
+    {
+      "id": "I-S2-cross",
+      "label": "Homoclinic transversality",
+      "locator": "§2 thm:homoclinic (overleaf/sections/02-preliminaries.tex:350) · overleaf/sections/02-preliminaries.tex:356-358 · paper/sections/02-preliminaries.tex:161-166 · paper/sections/03-conjugate-points.tex:261-265",
+      "kind": "step",
+      "node": "GE-S2-cross"
+    },
+    {
+      "id": "I-L2.12",
+      "label": "Lemma 2.12 · Generic metrics are Kupka–Smale",
+      "locator": "§2 lem:kupka-smale (overleaf/sections/02-preliminaries.tex:331) · overleaf/sections/02-preliminaries.tex:331-335 · paper/sections/02-preliminaries.tex:148-166",
+      "kind": "lemma",
+      "node": "GE-L2.12"
+    },
+    {
+      "id": "I-L2.13",
+      "label": "Lemma 2.13 · Lifting periodic orbits",
+      "locator": "§2 lem:lifted-kupka-smale (overleaf/sections/02-preliminaries.tex:338) · overleaf/sections/02-preliminaries.tex:338-346 · paper/sections/03-conjugate-points.tex:245-259",
+      "kind": "lemma",
+      "node": "GE-L2.13"
+    },
+    {
+      "id": "I-T2.14",
+      "label": "Theorem 2.14 · Homoclinic point",
+      "locator": "§2 thm:homoclinic (overleaf/sections/02-preliminaries.tex:350) · overleaf/sections/02-preliminaries.tex:349-354 · paper/sections/02-preliminaries.tex:161-166",
+      "kind": "theorem",
+      "node": "GE-T2.14"
+    },
+    {
+      "id": "I-S3-regular",
+      "label": "Smooth locus along a missing orbit",
+      "locator": "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · overleaf/sections/03-conjugate-points.tex:10-62 · paper/sections/03-conjugate-points.tex:14-20",
+      "kind": "step",
+      "node": "GE-S3-regular"
+    },
+    {
+      "id": "I-S3-gap",
+      "label": "Boundary value on a support gap",
+      "locator": "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · overleaf/sections/03-conjugate-points.tex:24-44 · paper/sections/03-conjugate-points.tex:22-48",
+      "kind": "step",
+      "node": "GE-S3-gap"
+    },
+    {
+      "id": "I-S3-sign",
+      "label": "Pointwise vertical sign",
+      "locator": "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · paper/sections/03-conjugate-points.tex:40-50",
+      "kind": "step",
+      "node": "GE-S3-sign"
+    },
+    {
+      "id": "I-S3-J",
+      "label": "Positive global Jacobi contradiction",
+      "locator": "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · paper/sections/03-conjugate-points.tex:52-61",
+      "kind": "step",
+      "node": "GE-S3-J"
+    },
+    {
+      "id": "I-S3-cover",
+      "label": "Support descent",
+      "locator": "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · paper/sections/03-conjugate-points.tex:63-66",
+      "kind": "step",
+      "node": "GE-S3-cover"
+    },
+    {
+      "id": "I-S3-cluster",
+      "label": "Admissible cluster of cumulative laws",
+      "locator": "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · paper/sections/03-conjugate-points.tex:74-81 · paper/sections/03-conjugate-points.tex:347-356",
+      "kind": "step",
+      "node": "GE-S3-cluster"
+    },
+    {
+      "id": "I-S3-hit",
+      "label": "A closed orbit meets the conjugate set",
+      "locator": "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · paper/sections/03-conjugate-points.tex:74-81",
+      "kind": "step",
+      "node": "GE-S3-hit"
+    },
+    {
+      "id": "I-L3.1",
+      "label": "Lemma 3.1 · Support on conjugate directions",
+      "locator": "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · overleaf/sections/03-conjugate-points.tex:3-9 · paper/sections/03-conjugate-points.tex:3-12 · paper/sections/03-conjugate-points.tex:14-66",
+      "kind": "lemma",
+      "node": "GE-L3.1"
+    },
+    {
+      "id": "I-C3.2",
+      "label": "Corollary 3.2 · A conjugate closed orbit",
+      "locator": "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · overleaf/sections/03-conjugate-points.tex:67-71 · paper/sections/03-conjugate-points.tex:68-72 · paper/sections/03-conjugate-points.tex:74-81",
+      "kind": "corollary",
+      "node": "GE-C3.2"
+    },
+    {
+      "id": "I-S3-cut",
+      "label": "Angular cutoffs",
+      "locator": "§3 lem:analytic (overleaf/sections/03-conjugate-points.tex:74) · paper/sections/03-conjugate-points.tex:105-118",
+      "kind": "step",
+      "node": "GE-S3-cut"
+    },
+    {
+      "id": "I-S3-cone",
+      "label": "Negative cone exclusion",
+      "locator": "§3 lem:analytic (overleaf/sections/03-conjugate-points.tex:74) · paper/sections/03-conjugate-points.tex:120-142",
+      "kind": "step",
+      "node": "GE-S3-cone"
+    },
+    {
+      "id": "I-S3-positive",
+      "label": "Strict positivity after transport",
+      "locator": "§3 lem:analytic (overleaf/sections/03-conjugate-points.tex:74) · paper/sections/03-conjugate-points.tex:144-151",
+      "kind": "step",
+      "node": "GE-S3-positive"
+    },
+    {
+      "id": "I-S3-clear",
+      "label": "Analyticity over negative directions",
+      "locator": "§3 lem:analytic (overleaf/sections/03-conjugate-points.tex:74) · paper/sections/03-conjugate-points.tex:153-156",
+      "kind": "step",
+      "node": "GE-S3-clear"
+    },
+    {
+      "id": "I-S3-realize",
+      "label": "Realize the positive spectrum on the analytic bundle",
+      "locator": "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:167-170 · paper/sections/02-preliminaries.tex:106-134",
+      "kind": "step",
+      "node": "GE-S3-realize"
+    },
+    {
+      "id": "I-S3-saturate",
+      "label": "Constancy on weak manifolds",
+      "locator": "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:168-174",
+      "kind": "step",
+      "node": "GE-S3-saturate"
+    },
+    {
+      "id": "I-S3-stable",
+      "label": "Analytic stable germ",
+      "locator": "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:176-181",
+      "kind": "step",
+      "node": "GE-S3-stable"
+    },
+    {
+      "id": "I-S3-transverse",
+      "label": "Accumulating transverse returns",
+      "locator": "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:186-192",
+      "kind": "step",
+      "node": "GE-S3-transverse"
+    },
+    {
+      "id": "I-S3-factor",
+      "label": "Analytic germ vanishes at accumulating crossings",
+      "locator": "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:181-193",
+      "kind": "step",
+      "node": "GE-S3-factor"
+    },
+    {
+      "id": "I-S3-continue",
+      "label": "Global continuation and recovery of the measure",
+      "locator": "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:194-198",
+      "kind": "step",
+      "node": "GE-S3-continue"
+    },
+    {
+      "id": "I-L3.3",
+      "label": "Lemma 3.3 · One-sided analytic wavefront",
+      "locator": "§3 lem:analytic (overleaf/sections/03-conjugate-points.tex:74) · overleaf/sections/03-conjugate-points.tex:74-90 · paper/sections/03-conjugate-points.tex:84-103 · paper/sections/03-conjugate-points.tex:105-157",
+      "kind": "lemma",
+      "node": "GE-L3.3"
+    },
+    {
+      "id": "I-P3.4",
+      "label": "Proposition 3.4 · Analytic rigidity",
+      "locator": "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · overleaf/sections/03-conjugate-points.tex:93-98 · paper/sections/03-conjugate-points.tex:159-164 · paper/sections/03-conjugate-points.tex:166-199",
+      "kind": "proposition",
+      "node": "GE-P3.4"
+    },
+    {
+      "id": "I-S3-scale",
+      "label": "Cubic normal form and rescaling",
+      "locator": "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · paper/sections/02-preliminaries.tex:183-197",
+      "kind": "step",
+      "node": "GE-S3-scale"
+    },
+    {
+      "id": "I-S3-iterate",
+      "label": "Uniform control of all prefixes",
+      "locator": "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · paper/sections/02-preliminaries.tex:199-213",
+      "kind": "step",
+      "node": "GE-S3-iterate"
+    },
+    {
+      "id": "I-S3-resonance",
+      "label": "Periodic angular closing graph",
+      "locator": "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · paper/sections/02-preliminaries.tex:215-220",
+      "kind": "step",
+      "node": "GE-S3-resonance"
+    },
+    {
+      "id": "I-S3-action",
+      "label": "Radial displacement has a periodic primitive",
+      "locator": "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · paper/sections/02-preliminaries.tex:219-231",
+      "kind": "step",
+      "node": "GE-S3-action"
+    },
+    {
+      "id": "I-S3-trace",
+      "label": "Sign of a nondegenerate crossing",
+      "locator": "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · paper/sections/02-preliminaries.tex:233-246",
+      "kind": "step",
+      "node": "GE-S3-trace"
+    },
+    {
+      "id": "I-L3-local",
+      "label": "Local lemma · Hyperbolic cycles near an elliptic point",
+      "locator": "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · overleaf/sections/03-conjugate-points.tex:101-109 · paper/sections/02-preliminaries.tex:168-171 · paper/sections/02-preliminaries.tex:173-247",
+      "kind": "lemma",
+      "node": "GE-L3-local"
+    },
+    {
+      "id": "I-S3-baire",
+      "label": "Baire space of smooth metrics",
+      "locator": "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:209-214 · paper/sections/06-conclusion.tex:36-41",
+      "kind": "step",
+      "node": "GE-S3-baire"
+    },
+    {
+      "id": "I-S3-select",
+      "label": "Smooth generic selection with a fixed test",
+      "locator": "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:208-227",
+      "kind": "step",
+      "node": "GE-S3-select"
+    },
+    {
+      "id": "I-S3-disk",
+      "label": "Disk cycles are marked flow returns",
+      "locator": "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:229-240 · overleaf/sections/02-preliminaries.tex:299-305",
+      "kind": "step",
+      "node": "GE-S3-disk"
+    },
+    {
+      "id": "I-S3-hyper",
+      "label": "Hyperbolic mark retaining the same variation",
+      "locator": "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:229-243",
+      "kind": "step",
+      "node": "GE-S3-hyper"
+    },
+    {
+      "id": "I-S3-mark",
+      "label": "Off-orbit crossing on the prescribed surface",
+      "locator": "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:245-265",
+      "kind": "step",
+      "node": "GE-S3-mark"
+    },
+    {
+      "id": "I-S3-family",
+      "label": "Continuation in a fixed section",
+      "locator": "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:267-274",
+      "kind": "step",
+      "node": "GE-S3-family"
+    },
+    {
+      "id": "I-S3-sequences",
+      "label": "Stable and unstable graphs with parameters",
+      "locator": "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:276-298",
+      "kind": "step",
+      "node": "GE-S3-sequences"
+    },
+    {
+      "id": "I-S3-cross",
+      "label": "Persistence on the chosen branches",
+      "locator": "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:300-304",
+      "kind": "step",
+      "node": "GE-S3-cross"
+    },
+    {
+      "id": "I-S3-open",
+      "label": "Open marked property downstairs",
+      "locator": "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:267-304",
+      "kind": "step",
+      "node": "GE-S3-open"
+    },
+    {
+      "id": "I-S3-model",
+      "label": "Compatible analytic model",
+      "locator": "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:306-313",
+      "kind": "step",
+      "node": "GE-S3-model"
+    },
+    {
+      "id": "I-S3-approx",
+      "label": "Approximate in the chosen finite orders",
+      "locator": "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:306-322",
+      "kind": "step",
+      "node": "GE-S3-approx"
+    },
+    {
+      "id": "I-S3-descend",
+      "label": "Analytic rigidity descends",
+      "locator": "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:324-329",
+      "kind": "step",
+      "node": "GE-S3-descend"
+    },
+    {
+      "id": "I-S3-Gdelta",
+      "label": "Singleton admissible locus is Gδ",
+      "locator": "§3 thm:rigidity (overleaf/sections/01-introduction.tex:97) · paper/sections/03-conjugate-points.tex:331-345",
+      "kind": "step",
+      "node": "GE-S3-Gdelta"
+    },
+    {
+      "id": "I-S3-project",
+      "label": "Unique cluster gives all line tests",
+      "locator": "§3 thm:rigidity (overleaf/sections/01-introduction.tex:97) · paper/sections/03-conjugate-points.tex:347-360",
+      "kind": "step",
+      "node": "GE-S3-project"
+    },
+    {
+      "id": "I-P3.5",
+      "label": "Proposition 3.5 · Density of rigidity",
+      "locator": "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · overleaf/sections/03-conjugate-points.tex:112-115 · paper/sections/03-conjugate-points.tex:203-206 · paper/sections/03-conjugate-points.tex:208-329",
+      "kind": "proposition",
+      "node": "GE-P3.5"
+    },
+    {
+      "id": "I-D4-current",
+      "label": "Current and vague topology",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:3-8 · paper/sections/04-currents.tex:9-13",
+      "kind": "definition",
+      "node": "GE-D4-current"
+    },
+    {
+      "id": "I-D4-intersection",
+      "label": "Linked-pair intersection",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:10-14 · paper/sections/04-currents.tex:13-22",
+      "kind": "definition",
+      "node": "GE-D4-intersection"
+    },
+    {
+      "id": "I-D4-curve",
+      "label": "Closed-curve current",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:16-16 · paper/sections/04-currents.tex:24-29",
+      "kind": "definition",
+      "node": "GE-D4-curve"
+    },
+    {
+      "id": "I-D4-push",
+      "label": "Endpoint current of an invariant measure",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:20-27 · paper/sections/04-currents.tex:104-117",
+      "kind": "definition",
+      "node": "GE-D4-push"
+    },
+    {
+      "id": "I-D4-mass",
+      "label": "Unnormalized Liouville measure",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:31-35 · paper/sections/04-currents.tex:130-134",
+      "kind": "definition",
+      "node": "GE-D4-mass"
+    },
+    {
+      "id": "I-D4-L",
+      "label": "Liouville current",
+      "locator": "§4 eq:liouville-current (overleaf/sections/04-currents.tex:32) · overleaf/sections/04-currents.tex:31-35 · paper/sections/04-currents.tex:130-134",
+      "kind": "definition",
+      "node": "GE-D4-L"
+    },
+    {
+      "id": "I-D4-length",
+      "label": "Length of a current",
+      "locator": "§4 eq:length-current (overleaf/sections/04-currents.tex:40) · overleaf/sections/04-currents.tex:39-42 · paper/sections/04-currents.tex:156-160",
+      "kind": "definition",
+      "node": "GE-D4-length"
+    },
+    {
+      "id": "I-S4-hyp",
+      "label": "Auxiliary hyperbolic model",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:3-6 · paper/sections/04-currents.tex:9-13",
+      "kind": "step",
+      "node": "GE-S4-hyp"
+    },
+    {
+      "id": "I-S4-domain",
+      "label": "Fundamental domains on linked pairs",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:13-22",
+      "kind": "step",
+      "node": "GE-S4-domain"
+    },
+    {
+      "id": "I-S4-Bonahon",
+      "label": "Bonahon density and intersection on oriented surfaces",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:24-29",
+      "kind": "step",
+      "node": "GE-S4-Bonahon"
+    },
+    {
+      "id": "I-S4-axes",
+      "label": "Index-two axis counting",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:31-51",
+      "kind": "step",
+      "node": "GE-S4-axes"
+    },
+    {
+      "id": "I-S4-density",
+      "label": "Single-curve density downstairs",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:31-52",
+      "kind": "step",
+      "node": "GE-S4-density"
+    },
+    {
+      "id": "I-S4-pair",
+      "label": "Intersection descends",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:52-57",
+      "kind": "step",
+      "node": "GE-S4-pair"
+    },
+    {
+      "id": "I-S4-min",
+      "label": "Global minimization on the universal cover",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:60-65",
+      "kind": "step",
+      "node": "GE-S4-min"
+    },
+    {
+      "id": "I-S4-track",
+      "label": "Uniform tracking and ideal endpoints",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:65-71 · paper/sections/04-currents.tex:78-85",
+      "kind": "step",
+      "node": "GE-S4-track"
+    },
+    {
+      "id": "I-S4-end",
+      "label": "Joint endpoint continuity",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:74-89",
+      "kind": "step",
+      "node": "GE-S4-end"
+    },
+    {
+      "id": "I-S4-diverge",
+      "label": "Intersecting lifts have disjoint endpoints",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:91-99",
+      "kind": "step",
+      "node": "GE-S4-diverge"
+    },
+    {
+      "id": "I-S4-linked",
+      "label": "Linked endpoints characterize crossings",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:91-102",
+      "kind": "step",
+      "node": "GE-S4-linked"
+    },
+    {
+      "id": "I-S4-lift",
+      "label": "Local lift and transverse disintegration",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:104-113",
+      "kind": "step",
+      "node": "GE-S4-lift"
+    },
+    {
+      "id": "I-S4-radon",
+      "label": "Radon property of the endpoint push",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:110-117 · paper/sections/04-currents.tex:174-189",
+      "kind": "step",
+      "node": "GE-S4-radon"
+    },
+    {
+      "id": "I-S4-actual",
+      "label": "Pairing via actual crossing domains",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:119-125",
+      "kind": "step",
+      "node": "GE-S4-actual"
+    },
+    {
+      "id": "I-S4-orbit",
+      "label": "Orbital current identification",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:125-128",
+      "kind": "step",
+      "node": "GE-S4-orbit"
+    },
+    {
+      "id": "I-S4-densityAngle",
+      "label": "Crofton density",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:135-143",
+      "kind": "step",
+      "node": "GE-S4-densityAngle"
+    },
+    {
+      "id": "I-S4-crofton",
+      "label": "Marked length and self-intersection",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:143-160",
+      "kind": "step",
+      "node": "GE-S4-crofton"
+    },
+    {
+      "id": "I-S4-test",
+      "label": "Common cutoff representation",
+      "locator": "§4 lem:current-continuity (overleaf/sections/04-currents.tex:44) · paper/sections/04-currents.tex:174-201",
+      "kind": "step",
+      "node": "GE-S4-test"
+    },
+    {
+      "id": "I-S4-local",
+      "label": "Weak convergence after local lifting",
+      "locator": "§4 lem:current-continuity (overleaf/sections/04-currents.tex:44) · paper/sections/04-currents.tex:202-204",
+      "kind": "step",
+      "node": "GE-S4-local"
+    },
+    {
+      "id": "I-S4-tangent",
+      "label": "Mixed-metric tangencies are null",
+      "locator": "§4 lem:length-bound (overleaf/sections/04-currents.tex:55) · paper/sections/04-currents.tex:219-225",
+      "kind": "step",
+      "node": "GE-S4-tangent"
+    },
+    {
+      "id": "I-S4-count",
+      "label": "Mixed intersection bound",
+      "locator": "§4 lem:length-bound (overleaf/sections/04-currents.tex:55) · paper/sections/04-currents.tex:227-238",
+      "kind": "step",
+      "node": "GE-S4-count"
+    },
+    {
+      "id": "I-L4.1",
+      "label": "Lemma 4.1 · Continuity of the endpoint current",
+      "locator": "§4 lem:current-continuity (overleaf/sections/04-currents.tex:44) · overleaf/sections/04-currents.tex:44-52 · paper/sections/04-currents.tex:162-170 · paper/sections/04-currents.tex:172-205",
+      "kind": "lemma",
+      "node": "GE-L4.1"
+    },
+    {
+      "id": "I-L4.2",
+      "label": "Lemma 4.2 · Length comparison",
+      "locator": "§4 lem:length-bound (overleaf/sections/04-currents.tex:55) · overleaf/sections/04-currents.tex:55-64 · paper/sections/04-currents.tex:207-216 · paper/sections/04-currents.tex:218-241",
+      "kind": "lemma",
+      "node": "GE-L4.2"
+    },
+    {
+      "id": "I-S4-bigon",
+      "label": "Uniqueness of a short crossing",
+      "locator": "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:266-272",
+      "kind": "step",
+      "node": "GE-S4-bigon"
+    },
+    {
+      "id": "I-S4-short",
+      "label": "Short-crossing mass",
+      "locator": "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:274-286",
+      "kind": "step",
+      "node": "GE-S4-short"
+    },
+    {
+      "id": "I-S4-jac",
+      "label": "Crossing Jacobian estimate",
+      "locator": "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:288-315",
+      "kind": "step",
+      "node": "GE-S4-jac"
+    },
+    {
+      "id": "I-S4-fatou",
+      "label": "Fatou and independent time shifts",
+      "locator": "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:316-323",
+      "kind": "step",
+      "node": "GE-S4-fatou"
+    },
+    {
+      "id": "I-S4-frame",
+      "label": "Remove short parallel transport",
+      "locator": "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:325-340",
+      "kind": "step",
+      "node": "GE-S4-frame"
+    },
+    {
+      "id": "I-S4-sine",
+      "label": "Absolutely summable sine series",
+      "locator": "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:342-346",
+      "kind": "step",
+      "node": "GE-S4-sine"
+    },
+    {
+      "id": "I-S4-diff",
+      "label": "Limit for singular fibre laws",
+      "locator": "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:347-357",
+      "kind": "step",
+      "node": "GE-S4-diff"
+    },
+    {
+      "id": "I-S4-first",
+      "label": "Intersection bounded by angular energy",
+      "locator": "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:354-357",
+      "kind": "step",
+      "node": "GE-S4-first"
+    },
+    {
+      "id": "I-S4-max",
+      "label": "Sharp fibre inequality and equality",
+      "locator": "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:359-370",
+      "kind": "step",
+      "node": "GE-S4-max"
+    },
+    {
+      "id": "I-P4.3",
+      "label": "Proposition 4.3 · Angular bound and rigidity",
+      "locator": "§4 prop:angular (overleaf/sections/04-currents.tex:67) · overleaf/sections/04-currents.tex:67-81 · paper/sections/04-currents.tex:249-263 · paper/sections/04-currents.tex:265-371",
+      "kind": "proposition",
+      "node": "GE-P4.3"
+    },
+    {
+      "id": "I-D5-class",
+      "label": "Free classes and multiplicities",
+      "locator": "§5 prop:selection (overleaf/sections/05-selection.tex:21) · overleaf/sections/05-selection.tex:3-4 · paper/sections/04-currents.tex:24-26 · paper/sections/05-selection.tex:3-7",
+      "kind": "definition",
+      "node": "GE-D5-class"
+    },
+    {
+      "id": "I-D5-conformal",
+      "label": "Smooth conformal family",
+      "locator": "§5 sec:selection (overleaf/sections/05-selection.tex:1) · overleaf/sections/05-selection.tex:19-19 · paper/sections/05-selection.tex:105-109",
+      "kind": "definition",
+      "node": "GE-D5-conformal"
+    },
+    {
+      "id": "I-S5-axis",
+      "label": "Lift to a marked axis",
+      "locator": "§5 lem:minimizing (overleaf/sections/05-selection.tex:6) · paper/sections/05-selection.tex:14-19",
+      "kind": "step",
+      "node": "GE-S5-axis"
+    },
+    {
+      "id": "I-S5-displacement",
+      "label": "Asymptotic displacement lower bound",
+      "locator": "§5 lem:minimizing (overleaf/sections/05-selection.tex:6) · paper/sections/05-selection.tex:18-24",
+      "kind": "step",
+      "node": "GE-S5-displacement"
+    },
+    {
+      "id": "I-S5-exist",
+      "label": "Existence in a nontrivial class",
+      "locator": "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:33-39",
+      "kind": "step",
+      "node": "GE-S5-exist"
+    },
+    {
+      "id": "I-S5-shrink",
+      "label": "Coincidence of traces",
+      "locator": "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:41-48",
+      "kind": "step",
+      "node": "GE-S5-shrink"
+    },
+    {
+      "id": "I-S5-self",
+      "label": "Finitely many transverse self-crossings of a prime orbit",
+      "locator": "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:50-56",
+      "kind": "step",
+      "node": "GE-S5-self"
+    },
+    {
+      "id": "I-S5-match",
+      "label": "Trace determines the marked geodesic",
+      "locator": "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:56-60",
+      "kind": "step",
+      "node": "GE-S5-match"
+    },
+    {
+      "id": "I-S5-Fermi",
+      "label": "Curvature bump along one embedded arc",
+      "locator": "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:62-76",
+      "kind": "step",
+      "node": "GE-S5-Fermi"
+    },
+    {
+      "id": "I-S5-periodic",
+      "label": "Periodic normal-field contradiction",
+      "locator": "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:78-95",
+      "kind": "step",
+      "node": "GE-S5-periodic"
+    },
+    {
+      "id": "I-S5-prime",
+      "label": "Robust real spectrum implies prime hyperbolicity",
+      "locator": "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:62-95",
+      "kind": "step",
+      "node": "GE-S5-prime"
+    },
+    {
+      "id": "I-S5-iterate",
+      "label": "Nondegeneracy at every marked period",
+      "locator": "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:78-95",
+      "kind": "step",
+      "node": "GE-S5-iterate"
+    },
+    {
+      "id": "I-L5.1",
+      "label": "Lemma 5.1 · Marked minimization",
+      "locator": "§5 lem:minimizing (overleaf/sections/05-selection.tex:6) · overleaf/sections/05-selection.tex:6-9 · paper/sections/05-selection.tex:9-25",
+      "kind": "lemma",
+      "node": "GE-L5.1"
+    },
+    {
+      "id": "I-L5.2",
+      "label": "Lemma 5.2 · Unique classes and nondegenerate returns",
+      "locator": "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · overleaf/sections/05-selection.tex:12-16 · paper/sections/05-selection.tex:27-95",
+      "kind": "lemma",
+      "node": "GE-L5.2"
+    },
+    {
+      "id": "I-S5-continue",
+      "label": "Continuation at a prescribed period",
+      "locator": "§5 prop:selection (overleaf/sections/05-selection.tex:21) · overleaf/sections/05-selection.tex:19-19 · paper/sections/05-selection.tex:97-104",
+      "kind": "step",
+      "node": "GE-S5-continue"
+    },
+    {
+      "id": "I-S5-move",
+      "label": "Persistence in weak orbital neighborhoods",
+      "locator": "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:97-104 · paper/sections/05-selection.tex:211-214",
+      "kind": "step",
+      "node": "GE-S5-move"
+    },
+    {
+      "id": "I-S5-variation",
+      "label": "Conformal first variation of marked length",
+      "locator": "§5 prop:selection (overleaf/sections/05-selection.tex:21) · overleaf/sections/05-selection.tex:19-19 · paper/sections/05-selection.tex:105-116",
+      "kind": "step",
+      "node": "GE-S5-variation"
+    },
+    {
+      "id": "I-S5-current",
+      "label": "Fixed single-curve approximation and length limit",
+      "locator": "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:127-141",
+      "kind": "step",
+      "node": "GE-S5-current"
+    },
+    {
+      "id": "I-S5-log",
+      "label": "Log comparison in a fixed conformal family",
+      "locator": "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:143-154",
+      "kind": "step",
+      "node": "GE-S5-log"
+    },
+    {
+      "id": "I-S5-uniform",
+      "label": "Uniform convergence on compact parameter balls",
+      "locator": "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:143-156",
+      "kind": "step",
+      "node": "GE-S5-uniform"
+    },
+    {
+      "id": "I-S5-penalty",
+      "label": "Interior maximizing parameters tend to zero",
+      "locator": "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:158-170",
+      "kind": "step",
+      "node": "GE-S5-penalty"
+    },
+    {
+      "id": "I-S5-moments",
+      "label": "Simultaneous weighted moments",
+      "locator": "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:171-177",
+      "kind": "step",
+      "node": "GE-S5-moments"
+    },
+    {
+      "id": "I-S5-diagonal",
+      "label": "Diagonal selection of metrics and orbits",
+      "locator": "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:179-193",
+      "kind": "step",
+      "node": "GE-S5-diagonal"
+    },
+    {
+      "id": "I-S5-limit",
+      "label": "Every cluster equals unnormalized Liouville",
+      "locator": "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:195-200",
+      "kind": "step",
+      "node": "GE-S5-limit"
+    },
+    {
+      "id": "I-S5-normalize",
+      "label": "Remove the positive weights",
+      "locator": "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:200-202",
+      "kind": "step",
+      "node": "GE-S5-normalize"
+    },
+    {
+      "id": "I-S5-residual",
+      "label": "Open dense weak approximation sets for χ<0",
+      "locator": "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/05-selection.tex:205-219",
+      "kind": "step",
+      "node": "GE-S5-residual"
+    },
+    {
+      "id": "I-S5-distinct",
+      "label": "Extract distinct geometric images",
+      "locator": "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/05-selection.tex:218-224",
+      "kind": "step",
+      "node": "GE-S5-distinct"
+    },
+    {
+      "id": "I-P5.3",
+      "label": "Proposition 5.3 · Nearby metric selection",
+      "locator": "§5 prop:selection (overleaf/sections/05-selection.tex:21) · overleaf/sections/05-selection.tex:21-28 · paper/sections/05-selection.tex:3-7 · paper/sections/05-selection.tex:118-203",
+      "kind": "proposition",
+      "node": "GE-P5.3"
+    },
+    {
+      "id": "I-S6-Hopf",
+      "label": "Hopf inequality and equality case",
+      "locator": "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/06-conclusion.tex:3-7",
+      "kind": "step",
+      "node": "GE-S6-Hopf"
+    },
+    {
+      "id": "I-S6-GB",
+      "label": "Gauss–Bonnet with the surface convention",
+      "locator": "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/06-conclusion.tex:7-9",
+      "kind": "step",
+      "node": "GE-S6-GB"
+    },
+    {
+      "id": "I-S6-flat",
+      "label": "Flat metrics have empty smooth interior",
+      "locator": "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/06-conclusion.tex:8-13",
+      "kind": "step",
+      "node": "GE-S6-flat"
+    },
+    {
+      "id": "I-S6-empty",
+      "label": "No interior in nonnegative Euler characteristic",
+      "locator": "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · overleaf/sections/06-conclusion.tex:3-3 · paper/sections/06-conclusion.tex:3-16",
+      "kind": "step",
+      "node": "GE-S6-empty"
+    },
+    {
+      "id": "I-S6-C",
+      "label": "Residual line equidistribution on C",
+      "locator": "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:19-23",
+      "kind": "step",
+      "node": "GE-S6-C"
+    },
+    {
+      "id": "I-S6-sum",
+      "label": "Period sums diverge",
+      "locator": "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:25-29",
+      "kind": "step",
+      "node": "GE-S6-sum"
+    },
+    {
+      "id": "I-S6-average",
+      "label": "Positive weighted averages preserve limits",
+      "locator": "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:29-34",
+      "kind": "step",
+      "node": "GE-S6-average"
+    },
+    {
+      "id": "I-S6-O",
+      "label": "Residual line equidistribution on O",
+      "locator": "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:25-34",
+      "kind": "step",
+      "node": "GE-S6-O"
+    },
+    {
+      "id": "I-S6-glue",
+      "label": "Glue two relative residual sets",
+      "locator": "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:36-41 · paper/sections/01-introduction.tex:138-139",
+      "kind": "step",
+      "node": "GE-S6-glue"
+    },
+    {
+      "id": "I-S6-dense",
+      "label": "Full support forces density of the same lifts",
+      "locator": "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:42-45",
+      "kind": "step",
+      "node": "GE-S6-dense"
+    },
+    {
+      "id": "I-S6-quotient",
+      "label": "No-focal-points quotient",
+      "locator": "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · paper/sections/06-conclusion.tex:48-61",
+      "kind": "step",
+      "node": "GE-S6-quotient"
+    },
+    {
+      "id": "I-S6-lift",
+      "label": "Lift quotient periods",
+      "locator": "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · paper/sections/06-conclusion.tex:62-71",
+      "kind": "step",
+      "node": "GE-S6-lift"
+    },
+    {
+      "id": "I-S6-null",
+      "label": "Singleton fibres almost everywhere",
+      "locator": "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · paper/sections/06-conclusion.tex:73-77",
+      "kind": "step",
+      "node": "GE-S6-null"
+    },
+    {
+      "id": "I-S6-spec",
+      "label": "Periodic specification approximates the quotient law",
+      "locator": "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · paper/sections/06-conclusion.tex:79-98",
+      "kind": "step",
+      "node": "GE-S6-spec"
+    },
+    {
+      "id": "I-S6-nofocal",
+      "label": "Single-orbit approximation without focal points",
+      "locator": "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · overleaf/sections/06-conclusion.tex:7-7 · paper/sections/01-introduction.tex:119-123 · paper/sections/06-conclusion.tex:100-106",
+      "kind": "step",
+      "node": "GE-S6-nofocal"
+    },
+    {
+      "id": "I-S6-inject",
+      "label": "Injectivity of lowering on the sphere",
+      "locator": "§6 cor:sphere (overleaf/sections/06-conclusion.tex:9) · paper/sections/06-conclusion.tex:115-123",
+      "kind": "step",
+      "node": "GE-S6-inject"
+    },
+    {
+      "id": "I-S6-sphere",
+      "label": "Uniqueness on sphere and projective plane",
+      "locator": "§6 cor:sphere (overleaf/sections/06-conclusion.tex:9) · paper/sections/06-conclusion.tex:115-126 · paper/sections/01-introduction.tex:97-100",
+      "kind": "step",
+      "node": "GE-S6-sphere"
+    },
+    {
+      "id": "I-S6-parallel",
+      "label": "Parallel two-direction measure",
+      "locator": "§6 rem:torus (overleaf/sections/06-conclusion.tex:16) · paper/sections/06-conclusion.tex:130-134",
+      "kind": "step",
+      "node": "GE-S6-parallel"
+    },
+    {
+      "id": "I-C6.1",
+      "label": "Corollary 6.1 · Sphere and projective plane",
+      "locator": "§6 cor:sphere (overleaf/sections/06-conclusion.tex:9) · overleaf/sections/06-conclusion.tex:9-13 · paper/sections/06-conclusion.tex:108-128",
+      "kind": "corollary",
+      "node": "GE-C6.1"
+    },
+    {
+      "id": "I-R6.2",
+      "label": "Remark 6.2 · Flat torus",
+      "locator": "§6 rem:torus (overleaf/sections/06-conclusion.tex:16) · overleaf/sections/06-conclusion.tex:16-19 · paper/sections/06-conclusion.tex:130-140",
+      "kind": "remark",
+      "node": "GE-R6.2"
+    },
+    {
+      "id": "I-X-liStaffa",
+      "label": "Li–Staffa Thm. 1.1, arXiv 2205.13694v3 pp. 1–2",
+      "locator": "Li–Staffa Thm. 1.1, arXiv 2205.13694v3 pp. 1–2 · paper/sections/01-introduction.tex:5-8 · paper/sections/03-conjugate-points.tex:214-215 · paper/sections/06-conclusion.tex:19-23",
+      "kind": "theorem",
+      "node": "GE-X-liStaffa"
+    },
+    {
+      "id": "I-X-liouville",
+      "label": "PSU §3.6 pp. 85–87 before Lemma 3.6.4",
+      "locator": "PSU §3.6 pp. 85–87 before Lemma 3.6.4 · paper/sections/02-preliminaries.tex:11-13 · paper/sections/02-preliminaries.tex:113-115",
+      "kind": "theorem",
+      "node": "GE-X-liouville"
+    },
+    {
+      "id": "I-X-morseIndex",
+      "label": "PSU Def. 3.7.14 and Thm. 3.7.18 pp. 97–100",
+      "locator": "PSU Def. 3.7.14 and Thm. 3.7.18 pp. 97–100 · paper/sections/02-preliminaries.tex:50-55 · overleaf/sections/02-preliminaries.tex:90-97",
+      "kind": "theorem",
+      "node": "GE-X-morseIndex"
+    },
+    {
+      "id": "I-X-blpSmoothProjection",
+      "label": "BLP §2.1.2 (2.4), arXiv 2301.07391v3 p. 8",
+      "locator": "BLP §2.1.2 (2.4), arXiv 2301.07391v3 p. 8 · overleaf/sections/02-preliminaries.tex:146-157 · paper/sections/02-preliminaries.tex:89-100",
+      "kind": "theorem",
+      "node": "GE-X-blpSmoothProjection"
+    },
+    {
+      "id": "I-X-blpExpansion",
+      "label": "BLP §2.1.2 after (2.5), arXiv 2301.07391v3 p. 8",
+      "locator": "BLP §2.1.2 after (2.5), arXiv 2301.07391v3 p. 8 · overleaf/sections/02-preliminaries.tex:146-157 · paper/sections/02-preliminaries.tex:89-100",
+      "kind": "theorem",
+      "node": "GE-X-blpExpansion"
+    },
+    {
+      "id": "I-X-blpSzego",
+      "label": "BLP Def. 2.3, (2.8), (4.1), arXiv 2301.07391v3 pp. 9, 16",
+      "locator": "BLP Def. 2.3, (2.8), (4.1), arXiv 2301.07391v3 pp. 9, 16 · overleaf/sections/02-preliminaries.tex:167-176 · paper/sections/02-preliminaries.tex:118-134",
+      "kind": "theorem",
+      "node": "GE-X-blpSzego"
+    },
+    {
+      "id": "I-T2.8",
+      "label": "Theorem 2.8 · BLP Cor. 4.2, arXiv 2301.07391v3 p. 17",
+      "locator": "§2 Theorem 2.8 · BLP Cor. 4.2, arXiv 2301.07391v3 p. 17 · thm:singular-support (overleaf/sections/02-preliminaries.tex:246) · overleaf/sections/02-preliminaries.tex:245-252 · paper/sections/02-preliminaries.tex:101-104",
+      "kind": "theorem",
+      "node": "GE-T2.8"
+    },
+    {
+      "id": "I-T2.10",
+      "label": "Theorem 2.10 · Strohmaier–Witten Prop. D.2, v2 p. 36",
+      "locator": "§2 Theorem 2.10 · Strohmaier–Witten Prop. D.2, v2 p. 36 · thm:unique-continuation (overleaf/sections/02-preliminaries.tex:287) · overleaf/sections/02-preliminaries.tex:286-294 · paper/sections/02-preliminaries.tex:258-265",
+      "kind": "theorem",
+      "node": "GE-T2.10"
+    },
+    {
+      "id": "I-T2.11",
+      "label": "Theorem 2.11 · Contreras C(i) p. 764 and pp. 763, 766–770",
+      "locator": "§2 Theorem 2.11 · Contreras C(i) p. 764 and pp. 763, 766–770 · thm:generic-dynamics (overleaf/sections/02-preliminaries.tex:318) · overleaf/sections/02-preliminaries.tex:318-329 · paper/sections/02-preliminaries.tex:140-159",
+      "kind": "theorem",
+      "node": "GE-T2.11"
+    },
+    {
+      "id": "I-X-symplecticReturn",
+      "label": "Contreras §2 pp. 766–767",
+      "locator": "Contreras §2 pp. 766–767 · overleaf/sections/02-preliminaries.tex:299-305 · paper/sections/02-preliminaries.tex:155-157 · paper/sections/03-conjugate-points.tex:231-237",
+      "kind": "theorem",
+      "node": "GE-X-symplecticReturn"
+    },
+    {
+      "id": "I-X-contrerasOliveira",
+      "label": "Contreras–Oliveira Thm. A, arXiv 2205.14848v2 p. 2",
+      "locator": "Contreras–Oliveira Thm. A, arXiv 2205.14848v2 p. 2 · overleaf/sections/02-preliminaries.tex:349-354 · paper/sections/02-preliminaries.tex:161-166 · paper/sections/03-conjugate-points.tex:261-265",
+      "kind": "theorem",
+      "node": "GE-X-contrerasOliveira"
+    },
+    {
+      "id": "I-X-abbondandoloMajer",
+      "label": "Abbondandolo–Majer Thm. 3.1, arXiv math/0506292v2 pp. 9–10",
+      "locator": "Abbondandolo–Majer Thm. 3.1, arXiv math/0506292v2 pp. 9–10 · paper/sections/03-conjugate-points.tex:176-181",
+      "kind": "theorem",
+      "node": "GE-X-abbondandoloMajer"
+    },
+    {
+      "id": "I-X-whitneyEmbedding",
+      "label": "Whitney §8 Thm. 1 p. 654",
+      "locator": "Whitney §8 Thm. 1 p. 654 · paper/sections/03-conjugate-points.tex:306-313",
+      "kind": "theorem",
+      "node": "GE-X-whitneyEmbedding"
+    },
+    {
+      "id": "I-X-whitneyApproximation",
+      "label": "Whitney §8 Thm. 2(a),(d) p. 654",
+      "locator": "Whitney §8 Thm. 2(a),(d) p. 654 · paper/sections/03-conjugate-points.tex:318-322",
+      "kind": "theorem",
+      "node": "GE-X-whitneyApproximation"
+    },
+    {
+      "id": "I-X-greenLine",
+      "label": "Contreras–Mazzucchelli App. A.1 pp. 15–16 before Thm. A.2",
+      "locator": "Contreras–Mazzucchelli App. A.1 pp. 15–16 before Thm. A.2 · paper/sections/05-selection.tex:62-95",
+      "kind": "theorem",
+      "node": "GE-X-greenLine"
+    },
+    {
+      "id": "I-X-primeReturnPerturbation",
+      "label": "Contreras-Barandiarán–Paternain §4 Cor. 4.2, proof of Thm. 4.1 pp. 14–25 (24)–(26),(31)",
+      "locator": "Contreras-Barandiarán–Paternain §4 Cor. 4.2, proof of Thm. 4.1 pp. 14–25 (24)–(26),(31) · paper/sections/05-selection.tex:62-95",
+      "kind": "theorem",
+      "node": "GE-X-primeReturnPerturbation"
+    },
+    {
+      "id": "I-S1-nonpositive",
+      "label": "Base rigidity from ergodicity in nonpositive curvature",
+      "locator": "§1 sec:intro (overleaf/sections/01-introduction.tex:1) · paper/sections/01-introduction.tex:102-113",
+      "kind": "step",
+      "node": "GE-S1-nonpositive"
+    },
+    {
+      "id": "I-S5-primitive",
+      "label": "Symmetrization and primitive representatives",
+      "locator": "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/05-selection.tex:218-224",
+      "kind": "step",
+      "node": "GE-S5-primitive"
+    },
+    {
+      "id": "I-S6-convex",
+      "label": "Equally weighted orbit blocks",
+      "locator": "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · paper/sections/06-conclusion.tex:79-88",
+      "kind": "step",
+      "node": "GE-S6-convex"
+    },
+    {
+      "id": "I-S6-lower",
+      "label": "Positive lower bound on periods",
+      "locator": "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:27-29 · paper/sections/06-conclusion.tex:69-71",
+      "kind": "step",
+      "node": "GE-S6-lower"
+    },
+    {
+      "id": "I-O-sec-intro",
+      "label": "sec:intro",
+      "locator": "overleaf/sections/01-introduction.tex:1",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-O-eq-liouville",
+      "label": "eq:liouville",
+      "locator": "overleaf/sections/01-introduction.tex:17",
+      "kind": "display",
+      "node": "GE-D1-liouville"
+    },
+    {
+      "id": "I-O-thm-main",
+      "label": "thm:main",
+      "locator": "overleaf/sections/01-introduction.tex:28",
+      "kind": "label",
+      "node": "GE-T1.1"
+    },
+    {
+      "id": "I-O-eq-grassmannian",
+      "label": "eq:grassmannian",
+      "locator": "overleaf/sections/01-introduction.tex:33",
+      "kind": "display",
+      "node": "GE-T1.1"
+    },
+    {
+      "id": "I-O-cor-smooth-closing",
+      "label": "cor:smooth-closing",
+      "locator": "overleaf/sections/01-introduction.tex:49",
+      "kind": "label",
+      "node": "GE-C1.2"
+    },
+    {
+      "id": "I-O-eq-regions",
+      "label": "eq:regions",
+      "locator": "overleaf/sections/01-introduction.tex:67",
+      "kind": "display",
+      "node": "GE-D1-region"
+    },
+    {
+      "id": "I-O-def-admissible",
+      "label": "def:admissible",
+      "locator": "overleaf/sections/01-introduction.tex:79",
+      "kind": "label",
+      "node": "GE-D1-admissible"
+    },
+    {
+      "id": "I-O-eq-conditions",
+      "label": "eq:conditions",
+      "locator": "overleaf/sections/01-introduction.tex:83",
+      "kind": "display",
+      "node": "GE-D1-admissible"
+    },
+    {
+      "id": "I-O-eq-flow-invariance",
+      "label": "eq:flow-invariance",
+      "locator": "overleaf/sections/01-introduction.tex:86",
+      "kind": "display",
+      "node": "GE-D1-admissible"
+    },
+    {
+      "id": "I-O-eq-reversal-invariance",
+      "label": "eq:reversal-invariance",
+      "locator": "overleaf/sections/01-introduction.tex:89",
+      "kind": "display",
+      "node": "GE-D1-admissible"
+    },
+    {
+      "id": "I-O-eq-area-projection",
+      "label": "eq:area-projection",
+      "locator": "overleaf/sections/01-introduction.tex:91",
+      "kind": "display",
+      "node": "GE-D1-admissible"
+    },
+    {
+      "id": "I-O-thm-rigidity",
+      "label": "thm:rigidity",
+      "locator": "overleaf/sections/01-introduction.tex:97",
+      "kind": "label",
+      "node": "GE-T1.3"
+    },
+    {
+      "id": "I-O-eq-orbital",
+      "label": "eq:orbital",
+      "locator": "overleaf/sections/01-introduction.tex:106",
+      "kind": "display",
+      "node": "GE-D1-sym"
+    },
+    {
+      "id": "I-O-thm-individual",
+      "label": "thm:individual",
+      "locator": "overleaf/sections/01-introduction.tex:113",
+      "kind": "label",
+      "node": "GE-T1.4"
+    },
+    {
+      "id": "I-O-eq-individual",
+      "label": "eq:individual",
+      "locator": "overleaf/sections/01-introduction.tex:117",
+      "kind": "display",
+      "node": "GE-T1.4"
+    },
+    {
+      "id": "I-O-sec-preliminaries",
+      "label": "sec:preliminaries",
+      "locator": "overleaf/sections/02-preliminaries.tex:1",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-O-sec-measures",
+      "label": "sec:measures",
+      "locator": "overleaf/sections/02-preliminaries.tex:3",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-O-eq-disintegration",
+      "label": "eq:disintegration",
+      "locator": "overleaf/sections/02-preliminaries.tex:9",
+      "kind": "display",
+      "node": "GE-S2-disint"
+    },
+    {
+      "id": "I-O-lem-closed-graph",
+      "label": "lem:closed-graph",
+      "locator": "overleaf/sections/02-preliminaries.tex:23",
+      "kind": "label",
+      "node": "GE-L2.1"
+    },
+    {
+      "id": "I-O-lem-orientation-lift",
+      "label": "lem:orientation-lift",
+      "locator": "overleaf/sections/02-preliminaries.tex:36",
+      "kind": "label",
+      "node": "GE-L2.2"
+    },
+    {
+      "id": "I-O-sec-jacobi",
+      "label": "sec:jacobi",
+      "locator": "overleaf/sections/02-preliminaries.tex:62",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-O-eq-index",
+      "label": "eq:index",
+      "locator": "overleaf/sections/02-preliminaries.tex:82",
+      "kind": "display",
+      "node": "GE-D2-index"
+    },
+    {
+      "id": "I-O-lem-index-criterion",
+      "label": "lem:index-criterion",
+      "locator": "overleaf/sections/02-preliminaries.tex:90",
+      "kind": "label",
+      "node": "GE-L2.3"
+    },
+    {
+      "id": "I-O-lem-positive-jacobi",
+      "label": "lem:positive-jacobi",
+      "locator": "overleaf/sections/02-preliminaries.tex:100",
+      "kind": "label",
+      "node": "GE-L2.4"
+    },
+    {
+      "id": "I-O-eq-positive-jacobi",
+      "label": "eq:positive-jacobi",
+      "locator": "overleaf/sections/02-preliminaries.tex:103",
+      "kind": "display",
+      "node": "GE-S2-square"
+    },
+    {
+      "id": "I-O-lem-jacobi-transport",
+      "label": "lem:jacobi-transport",
+      "locator": "overleaf/sections/02-preliminaries.tex:120",
+      "kind": "label",
+      "node": "GE-L2.5"
+    },
+    {
+      "id": "I-O-sec-fourier",
+      "label": "sec:fourier",
+      "locator": "overleaf/sections/02-preliminaries.tex:139",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-O-eq-fourier",
+      "label": "eq:fourier",
+      "locator": "overleaf/sections/02-preliminaries.tex:158",
+      "kind": "display",
+      "node": "GE-S2-Fourier"
+    },
+    {
+      "id": "I-O-lem-positive-modes",
+      "label": "lem:positive-modes",
+      "locator": "overleaf/sections/02-preliminaries.tex:167",
+      "kind": "label",
+      "node": "GE-L2.6"
+    },
+    {
+      "id": "I-O-eq-positive-modes",
+      "label": "eq:positive-modes",
+      "locator": "overleaf/sections/02-preliminaries.tex:170",
+      "kind": "display",
+      "node": "GE-L2.6"
+    },
+    {
+      "id": "I-O-lem-herglotz",
+      "label": "lem:herglotz",
+      "locator": "overleaf/sections/02-preliminaries.tex:222",
+      "kind": "label",
+      "node": "GE-L2.7"
+    },
+    {
+      "id": "I-O-eq-herglotz",
+      "label": "eq:herglotz",
+      "locator": "overleaf/sections/02-preliminaries.tex:226",
+      "kind": "display",
+      "node": "GE-L2.7"
+    },
+    {
+      "id": "I-O-sec-regularity",
+      "label": "sec:regularity",
+      "locator": "overleaf/sections/02-preliminaries.tex:240",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-O-thm-singular-support",
+      "label": "thm:singular-support",
+      "locator": "overleaf/sections/02-preliminaries.tex:246",
+      "kind": "label",
+      "node": "GE-T2.8"
+    },
+    {
+      "id": "I-O-lem-analytic-wavefront",
+      "label": "lem:analytic-wavefront",
+      "locator": "overleaf/sections/02-preliminaries.tex:260",
+      "kind": "label",
+      "node": "GE-L2.9"
+    },
+    {
+      "id": "I-O-eq-analytic-cutoff",
+      "label": "eq:analytic-cutoff",
+      "locator": "overleaf/sections/02-preliminaries.tex:267",
+      "kind": "display",
+      "node": "GE-S2-WF-local"
+    },
+    {
+      "id": "I-O-thm-unique-continuation",
+      "label": "thm:unique-continuation",
+      "locator": "overleaf/sections/02-preliminaries.tex:287",
+      "kind": "label",
+      "node": "GE-T2.10"
+    },
+    {
+      "id": "I-O-eq-unique-continuation",
+      "label": "eq:unique-continuation",
+      "locator": "overleaf/sections/02-preliminaries.tex:290",
+      "kind": "display",
+      "node": "GE-T2.10"
+    },
+    {
+      "id": "I-O-sec-dynamics",
+      "label": "sec:dynamics",
+      "locator": "overleaf/sections/02-preliminaries.tex:297",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-O-thm-generic-dynamics",
+      "label": "thm:generic-dynamics",
+      "locator": "overleaf/sections/02-preliminaries.tex:318",
+      "kind": "label",
+      "node": "GE-T2.11"
+    },
+    {
+      "id": "I-O-lem-kupka-smale",
+      "label": "lem:kupka-smale",
+      "locator": "overleaf/sections/02-preliminaries.tex:331",
+      "kind": "label",
+      "node": "GE-L2.12"
+    },
+    {
+      "id": "I-O-lem-lifted-kupka-smale",
+      "label": "lem:lifted-kupka-smale",
+      "locator": "overleaf/sections/02-preliminaries.tex:338",
+      "kind": "label",
+      "node": "GE-L2.13"
+    },
+    {
+      "id": "I-O-thm-homoclinic",
+      "label": "thm:homoclinic",
+      "locator": "overleaf/sections/02-preliminaries.tex:350",
+      "kind": "label",
+      "node": "GE-T2.14"
+    },
+    {
+      "id": "I-O-sec-conjugate",
+      "label": "sec:conjugate",
+      "locator": "overleaf/sections/03-conjugate-points.tex:1",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-O-lem-support",
+      "label": "lem:support",
+      "locator": "overleaf/sections/03-conjugate-points.tex:3",
+      "kind": "label",
+      "node": "GE-L3.1"
+    },
+    {
+      "id": "I-O-cor-negative",
+      "label": "cor:negative",
+      "locator": "overleaf/sections/03-conjugate-points.tex:67",
+      "kind": "label",
+      "node": "GE-C3.2"
+    },
+    {
+      "id": "I-O-lem-analytic",
+      "label": "lem:analytic",
+      "locator": "overleaf/sections/03-conjugate-points.tex:74",
+      "kind": "label",
+      "node": "GE-L3.3"
+    },
+    {
+      "id": "I-O-eq-wavefront",
+      "label": "eq:wavefront",
+      "locator": "overleaf/sections/03-conjugate-points.tex:83",
+      "kind": "display",
+      "node": "GE-L3.3"
+    },
+    {
+      "id": "I-O-prop-analytic",
+      "label": "prop:analytic",
+      "locator": "overleaf/sections/03-conjugate-points.tex:93",
+      "kind": "label",
+      "node": "GE-P3.4"
+    },
+    {
+      "id": "I-O-lem-hyperbolic-cycles",
+      "label": "lem:hyperbolic-cycles",
+      "locator": "overleaf/sections/03-conjugate-points.tex:102",
+      "kind": "label",
+      "node": "GE-L3-local"
+    },
+    {
+      "id": "I-O-prop-density",
+      "label": "prop:density",
+      "locator": "overleaf/sections/03-conjugate-points.tex:112",
+      "kind": "label",
+      "node": "GE-P3.5"
+    },
+    {
+      "id": "I-O-sec-currents",
+      "label": "sec:currents",
+      "locator": "overleaf/sections/04-currents.tex:1",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-O-eq-liouville-current",
+      "label": "eq:liouville-current",
+      "locator": "overleaf/sections/04-currents.tex:32",
+      "kind": "display",
+      "node": "GE-D4-L"
+    },
+    {
+      "id": "I-O-eq-length-current",
+      "label": "eq:length-current",
+      "locator": "overleaf/sections/04-currents.tex:40",
+      "kind": "display",
+      "node": "GE-D4-length"
+    },
+    {
+      "id": "I-O-lem-current-continuity",
+      "label": "lem:current-continuity",
+      "locator": "overleaf/sections/04-currents.tex:44",
+      "kind": "label",
+      "node": "GE-L4.1"
+    },
+    {
+      "id": "I-O-lem-length-bound",
+      "label": "lem:length-bound",
+      "locator": "overleaf/sections/04-currents.tex:55",
+      "kind": "label",
+      "node": "GE-L4.2"
+    },
+    {
+      "id": "I-O-eq-length-bound",
+      "label": "eq:length-bound",
+      "locator": "overleaf/sections/04-currents.tex:57",
+      "kind": "display",
+      "node": "GE-L4.2"
+    },
+    {
+      "id": "I-O-eq-conformal-bound",
+      "label": "eq:conformal-bound",
+      "locator": "overleaf/sections/04-currents.tex:61",
+      "kind": "display",
+      "node": "GE-L4.2"
+    },
+    {
+      "id": "I-O-prop-angular",
+      "label": "prop:angular",
+      "locator": "overleaf/sections/04-currents.tex:67",
+      "kind": "label",
+      "node": "GE-P4.3"
+    },
+    {
+      "id": "I-O-eq-angular-bound",
+      "label": "eq:angular-bound",
+      "locator": "overleaf/sections/04-currents.tex:72",
+      "kind": "display",
+      "node": "GE-P4.3"
+    },
+    {
+      "id": "I-O-sec-selection",
+      "label": "sec:selection",
+      "locator": "overleaf/sections/05-selection.tex:1",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-O-lem-minimizing",
+      "label": "lem:minimizing",
+      "locator": "overleaf/sections/05-selection.tex:6",
+      "kind": "label",
+      "node": "GE-L5.1"
+    },
+    {
+      "id": "I-O-lem-nondegenerate",
+      "label": "lem:nondegenerate",
+      "locator": "overleaf/sections/05-selection.tex:12",
+      "kind": "label",
+      "node": "GE-L5.2"
+    },
+    {
+      "id": "I-O-prop-selection",
+      "label": "prop:selection",
+      "locator": "overleaf/sections/05-selection.tex:21",
+      "kind": "label",
+      "node": "GE-P5.3"
+    },
+    {
+      "id": "I-O-sec-conclusion",
+      "label": "sec:conclusion",
+      "locator": "overleaf/sections/06-conclusion.tex:1",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-O-cor-sphere",
+      "label": "cor:sphere",
+      "locator": "overleaf/sections/06-conclusion.tex:9",
+      "kind": "label",
+      "node": "GE-C6.1"
+    },
+    {
+      "id": "I-O-rem-torus",
+      "label": "rem:torus",
+      "locator": "overleaf/sections/06-conclusion.tex:16",
+      "kind": "label",
+      "node": "GE-R6.2"
+    },
+    {
+      "id": "I-P-sec-intro",
+      "label": "sec:intro",
+      "locator": "paper/sections/01-introduction.tex:1",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-P-eq-liouville",
+      "label": "eq:liouville",
+      "locator": "paper/sections/01-introduction.tex:21",
+      "kind": "display",
+      "node": "GE-D1-liouville"
+    },
+    {
+      "id": "I-P-thm-main",
+      "label": "thm:main",
+      "locator": "paper/sections/01-introduction.tex:30",
+      "kind": "label",
+      "node": "GE-T1.1"
+    },
+    {
+      "id": "I-P-eq-grassmannian",
+      "label": "eq:grassmannian",
+      "locator": "paper/sections/01-introduction.tex:35",
+      "kind": "display",
+      "node": "GE-T1.1"
+    },
+    {
+      "id": "I-P-sec-previous",
+      "label": "sec:previous",
+      "locator": "paper/sections/01-introduction.tex:61",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-P-sec-strategy",
+      "label": "sec:strategy",
+      "locator": "paper/sections/01-introduction.tex:125",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-P-eq-regions",
+      "label": "eq:regions",
+      "locator": "paper/sections/01-introduction.tex:131",
+      "kind": "display",
+      "node": "GE-D1-region"
+    },
+    {
+      "id": "I-P-thm-rigidity",
+      "label": "thm:rigidity",
+      "locator": "paper/sections/01-introduction.tex:142",
+      "kind": "label",
+      "node": "GE-T1.3"
+    },
+    {
+      "id": "I-P-eq-conditions",
+      "label": "eq:conditions",
+      "locator": "paper/sections/01-introduction.tex:146",
+      "kind": "display",
+      "node": "GE-D1-admissible"
+    },
+    {
+      "id": "I-P-eq-orbital",
+      "label": "eq:orbital",
+      "locator": "paper/sections/01-introduction.tex:156",
+      "kind": "display",
+      "node": "GE-D1-sym"
+    },
+    {
+      "id": "I-P-thm-individual",
+      "label": "thm:individual",
+      "locator": "paper/sections/01-introduction.tex:163",
+      "kind": "label",
+      "node": "GE-T1.4"
+    },
+    {
+      "id": "I-P-eq-individual",
+      "label": "eq:individual",
+      "locator": "paper/sections/01-introduction.tex:167",
+      "kind": "display",
+      "node": "GE-T1.4"
+    },
+    {
+      "id": "I-P-sec-preliminaries",
+      "label": "sec:preliminaries",
+      "locator": "paper/sections/02-preliminaries.tex:1",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-P-sec-measures",
+      "label": "sec:measures",
+      "locator": "paper/sections/02-preliminaries.tex:3",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-P-eq-invariance-limit",
+      "label": "eq:invariance-limit",
+      "locator": "paper/sections/02-preliminaries.tex:17",
+      "kind": "display",
+      "node": "GE-S2-generator"
+    },
+    {
+      "id": "I-P-eq-index",
+      "label": "eq:index",
+      "locator": "paper/sections/02-preliminaries.tex:45",
+      "kind": "display",
+      "node": "GE-D2-index"
+    },
+    {
+      "id": "I-P-eq-positive-jacobi",
+      "label": "eq:positive-jacobi",
+      "locator": "paper/sections/02-preliminaries.tex:64",
+      "kind": "display",
+      "node": "GE-S2-square"
+    },
+    {
+      "id": "I-P-sec-fourier",
+      "label": "sec:fourier",
+      "locator": "paper/sections/02-preliminaries.tex:73",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-P-eq-fourier",
+      "label": "eq:fourier",
+      "locator": "paper/sections/02-preliminaries.tex:93",
+      "kind": "display",
+      "node": "GE-S2-Fourier"
+    },
+    {
+      "id": "I-P-eq-disintegration",
+      "label": "eq:disintegration",
+      "locator": "paper/sections/02-preliminaries.tex:108",
+      "kind": "display",
+      "node": "GE-S2-disint"
+    },
+    {
+      "id": "I-P-eq-positive-modes",
+      "label": "eq:positive-modes",
+      "locator": "paper/sections/02-preliminaries.tex:119",
+      "kind": "display",
+      "node": "GE-S2-Szego"
+    },
+    {
+      "id": "I-P-eq-herglotz",
+      "label": "eq:herglotz",
+      "locator": "paper/sections/02-preliminaries.tex:131",
+      "kind": "display",
+      "node": "GE-S2-Szego"
+    },
+    {
+      "id": "I-P-sec-inputs",
+      "label": "sec:inputs",
+      "locator": "paper/sections/02-preliminaries.tex:139",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-P-eq-unique-continuation",
+      "label": "eq:unique-continuation",
+      "locator": "paper/sections/02-preliminaries.tex:262",
+      "kind": "display",
+      "node": "GE-T2.10"
+    },
+    {
+      "id": "I-P-sec-conjugate",
+      "label": "sec:conjugate",
+      "locator": "paper/sections/03-conjugate-points.tex:1",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-P-lem-support",
+      "label": "lem:support",
+      "locator": "paper/sections/03-conjugate-points.tex:8",
+      "kind": "label",
+      "node": "GE-L3.1"
+    },
+    {
+      "id": "I-P-eq-gap",
+      "label": "eq:gap",
+      "locator": "paper/sections/03-conjugate-points.tex:40",
+      "kind": "display",
+      "node": "GE-S3-sign"
+    },
+    {
+      "id": "I-P-cor-negative",
+      "label": "cor:negative",
+      "locator": "paper/sections/03-conjugate-points.tex:68",
+      "kind": "label",
+      "node": "GE-C3.2"
+    },
+    {
+      "id": "I-P-sec-analytic",
+      "label": "sec:analytic",
+      "locator": "paper/sections/03-conjugate-points.tex:83",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-P-lem-analytic",
+      "label": "lem:analytic",
+      "locator": "paper/sections/03-conjugate-points.tex:88",
+      "kind": "label",
+      "node": "GE-L3.3"
+    },
+    {
+      "id": "I-P-eq-wavefront",
+      "label": "eq:wavefront",
+      "locator": "paper/sections/03-conjugate-points.tex:97",
+      "kind": "display",
+      "node": "GE-L3.3"
+    },
+    {
+      "id": "I-P-eq-cutoff",
+      "label": "eq:cutoff",
+      "locator": "paper/sections/03-conjugate-points.tex:131",
+      "kind": "display",
+      "node": "GE-S3-cone"
+    },
+    {
+      "id": "I-P-prop-analytic",
+      "label": "prop:analytic",
+      "locator": "paper/sections/03-conjugate-points.tex:159",
+      "kind": "label",
+      "node": "GE-P3.4"
+    },
+    {
+      "id": "I-P-sec-density",
+      "label": "sec:density",
+      "locator": "paper/sections/03-conjugate-points.tex:201",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-P-prop-density",
+      "label": "prop:density",
+      "locator": "paper/sections/03-conjugate-points.tex:203",
+      "kind": "label",
+      "node": "GE-P3.5"
+    },
+    {
+      "id": "I-P-eq-averages",
+      "label": "eq:averages",
+      "locator": "paper/sections/03-conjugate-points.tex:349",
+      "kind": "display",
+      "node": "GE-S3-cluster"
+    },
+    {
+      "id": "I-P-sec-currents",
+      "label": "sec:currents",
+      "locator": "paper/sections/04-currents.tex:1",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-P-eq-double-intersection",
+      "label": "eq:double-intersection",
+      "locator": "paper/sections/04-currents.tex:53",
+      "kind": "display",
+      "node": "GE-S4-pair"
+    },
+    {
+      "id": "I-P-sec-current",
+      "label": "sec:current",
+      "locator": "paper/sections/04-currents.tex:59",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-P-eq-liouville-current",
+      "label": "eq:liouville-current",
+      "locator": "paper/sections/04-currents.tex:131",
+      "kind": "display",
+      "node": "GE-D4-L"
+    },
+    {
+      "id": "I-P-eq-crofton-density",
+      "label": "eq:crofton-density",
+      "locator": "paper/sections/04-currents.tex:137",
+      "kind": "display",
+      "node": "GE-S4-densityAngle"
+    },
+    {
+      "id": "I-P-eq-crofton",
+      "label": "eq:crofton",
+      "locator": "paper/sections/04-currents.tex:145",
+      "kind": "display",
+      "node": "GE-S4-crofton"
+    },
+    {
+      "id": "I-P-eq-length-current",
+      "label": "eq:length-current",
+      "locator": "paper/sections/04-currents.tex:157",
+      "kind": "display",
+      "node": "GE-D4-length"
+    },
+    {
+      "id": "I-P-lem-current-continuity",
+      "label": "lem:current-continuity",
+      "locator": "paper/sections/04-currents.tex:162",
+      "kind": "label",
+      "node": "GE-L4.1"
+    },
+    {
+      "id": "I-P-eq-current-test",
+      "label": "eq:current-test",
+      "locator": "paper/sections/04-currents.tex:190",
+      "kind": "display",
+      "node": "GE-S4-test"
+    },
+    {
+      "id": "I-P-lem-length-bound",
+      "label": "lem:length-bound",
+      "locator": "paper/sections/04-currents.tex:207",
+      "kind": "label",
+      "node": "GE-L4.2"
+    },
+    {
+      "id": "I-P-eq-length-bound",
+      "label": "eq:length-bound",
+      "locator": "paper/sections/04-currents.tex:209",
+      "kind": "display",
+      "node": "GE-L4.2"
+    },
+    {
+      "id": "I-P-eq-conformal-bound",
+      "label": "eq:conformal-bound",
+      "locator": "paper/sections/04-currents.tex:213",
+      "kind": "display",
+      "node": "GE-L4.2"
+    },
+    {
+      "id": "I-P-sec-angles",
+      "label": "sec:angles",
+      "locator": "paper/sections/04-currents.tex:243",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-P-prop-angular",
+      "label": "prop:angular",
+      "locator": "paper/sections/04-currents.tex:249",
+      "kind": "label",
+      "node": "GE-P4.3"
+    },
+    {
+      "id": "I-P-eq-angular-bound",
+      "label": "eq:angular-bound",
+      "locator": "paper/sections/04-currents.tex:254",
+      "kind": "display",
+      "node": "GE-P4.3"
+    },
+    {
+      "id": "I-P-eq-short-crossing",
+      "label": "eq:short-crossing",
+      "locator": "paper/sections/04-currents.tex:284",
+      "kind": "display",
+      "node": "GE-S4-short"
+    },
+    {
+      "id": "I-P-eq-fatou",
+      "label": "eq:fatou",
+      "locator": "paper/sections/04-currents.tex:319",
+      "kind": "display",
+      "node": "GE-S4-fatou"
+    },
+    {
+      "id": "I-P-eq-sine",
+      "label": "eq:sine",
+      "locator": "paper/sections/04-currents.tex:343",
+      "kind": "display",
+      "node": "GE-S4-sine"
+    },
+    {
+      "id": "I-P-eq-angular-fourier",
+      "label": "eq:angular-fourier",
+      "locator": "paper/sections/04-currents.tex:360",
+      "kind": "display",
+      "node": "GE-S4-max"
+    },
+    {
+      "id": "I-P-sec-selection",
+      "label": "sec:selection",
+      "locator": "paper/sections/05-selection.tex:1",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-P-lem-minimizing",
+      "label": "lem:minimizing",
+      "locator": "paper/sections/05-selection.tex:9",
+      "kind": "label",
+      "node": "GE-L5.1"
+    },
+    {
+      "id": "I-P-lem-nondegenerate",
+      "label": "lem:nondegenerate",
+      "locator": "paper/sections/05-selection.tex:27",
+      "kind": "label",
+      "node": "GE-L5.2"
+    },
+    {
+      "id": "I-P-eq-periodic-index",
+      "label": "eq:periodic-index",
+      "locator": "paper/sections/05-selection.tex:86",
+      "kind": "display",
+      "node": "GE-S5-periodic"
+    },
+    {
+      "id": "I-P-eq-conformal-family",
+      "label": "eq:conformal-family",
+      "locator": "paper/sections/05-selection.tex:106",
+      "kind": "display",
+      "node": "GE-D5-conformal"
+    },
+    {
+      "id": "I-P-eq-length-variation",
+      "label": "eq:length-variation",
+      "locator": "paper/sections/05-selection.tex:110",
+      "kind": "display",
+      "node": "GE-S5-variation"
+    },
+    {
+      "id": "I-P-prop-selection",
+      "label": "prop:selection",
+      "locator": "paper/sections/05-selection.tex:118",
+      "kind": "label",
+      "node": "GE-P5.3"
+    },
+    {
+      "id": "I-P-eq-approx-current",
+      "label": "eq:approx-current",
+      "locator": "paper/sections/05-selection.tex:130",
+      "kind": "display",
+      "node": "GE-S5-current"
+    },
+    {
+      "id": "I-P-eq-length-limit",
+      "label": "eq:length-limit",
+      "locator": "paper/sections/05-selection.tex:135",
+      "kind": "display",
+      "node": "GE-S5-current"
+    },
+    {
+      "id": "I-P-eq-log-comparison",
+      "label": "eq:log-comparison",
+      "locator": "paper/sections/05-selection.tex:150",
+      "kind": "display",
+      "node": "GE-S5-log"
+    },
+    {
+      "id": "I-P-eq-penalty",
+      "label": "eq:penalty",
+      "locator": "paper/sections/05-selection.tex:161",
+      "kind": "display",
+      "node": "GE-S5-penalty"
+    },
+    {
+      "id": "I-P-eq-moments",
+      "label": "eq:moments",
+      "locator": "paper/sections/05-selection.tex:173",
+      "kind": "display",
+      "node": "GE-S5-moments"
+    },
+    {
+      "id": "I-P-eq-diagonal",
+      "label": "eq:diagonal",
+      "locator": "paper/sections/05-selection.tex:190",
+      "kind": "display",
+      "node": "GE-S5-diagonal"
+    },
+    {
+      "id": "I-P-sec-conclusion",
+      "label": "sec:conclusion",
+      "locator": "paper/sections/06-conclusion.tex:1",
+      "kind": "heading",
+      "exclude": "Section heading only. The mathematical items in this section are indexed individually."
+    },
+    {
+      "id": "I-P-cor-sphere",
+      "label": "cor:sphere",
+      "locator": "paper/sections/06-conclusion.tex:108",
+      "kind": "label",
+      "node": "GE-C6.1"
+    },
+    {
+      "id": "I-P-rem-torus",
+      "label": "rem:torus",
+      "locator": "paper/sections/06-conclusion.tex:130",
+      "kind": "label",
+      "node": "GE-R6.2"
+    },
+    {
+      "id": "Unlabelled-O1-53",
+      "label": "g_j\\xrightarrow{C^\\infty}g,\\qquad",
+      "locator": "overleaf/sections/01-introduction.tex:53-57",
+      "kind": "display",
+      "node": "GE-C1.2"
+    },
+    {
+      "id": "Placeholder-O1-59",
+      "label": "WRITE HERE — Proof of Corollary 1.2 (cor:smooth-closing).",
+      "locator": "overleaf/sections/01-introduction.tex:59",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O2-34",
+      "label": "INSERT HERE — Compactness and the closed graph property.",
+      "locator": "overleaf/sections/02-preliminaries.tex:34",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Unlabelled-O2-42",
+      "label": "\\int_{S_{\\widehat g}\\widehat M}\\psi\\,d\\widehat\\mu",
+      "locator": "overleaf/sections/02-preliminaries.tex:42-47",
+      "kind": "display",
+      "node": "GE-S2-sheet"
+    },
+    {
+      "id": "Unlabelled-O2-50",
+      "label": "\\widehat\\pi_*\\widehat\\mu",
+      "locator": "overleaf/sections/02-preliminaries.tex:50-56",
+      "kind": "display",
+      "node": "GE-S2-sheet"
+    },
+    {
+      "id": "Placeholder-O2-60",
+      "label": "INSERT HERE — Measures on the orientation cover.",
+      "locator": "overleaf/sections/02-preliminaries.tex:60",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Unlabelled-O2-66",
+      "label": "\\gamma_{x,v}(t)=\\pi(\\geoflow{g}{t}(x,v)),\\qquad t\\in\\mathbb R,",
+      "locator": "overleaf/sections/02-preliminaries.tex:66-68",
+      "kind": "display",
+      "node": "GE-D1-flow"
+    },
+    {
+      "id": "Unlabelled-O2-78",
+      "label": "j''(t)+K_g(\\gamma(t))j(t)=0.",
+      "locator": "overleaf/sections/02-preliminaries.tex:78-80",
+      "kind": "display",
+      "node": "GE-D1-jacobi"
+    },
+    {
+      "id": "Placeholder-O2-98",
+      "label": "INSERT HERE — The index form and Jacobi fields.",
+      "locator": "overleaf/sections/02-preliminaries.tex:98",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O2-110",
+      "label": "WRITE HERE — Proof of the positive Jacobi identity (lem:positive-jacobi).",
+      "locator": "overleaf/sections/02-preliminaries.tex:110",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Cite-O2-115",
+      "label": "\\cite[(2.1)]{BLP}",
+      "locator": "overleaf/sections/02-preliminaries.tex:115",
+      "kind": "citation",
+      "node": "GE-S2-frame"
+    },
+    {
+      "id": "Unlabelled-O2-116",
+      "label": "[X,H]=(K_g\\circ\\pi)V,\\qquad [H,V]=X.",
+      "locator": "overleaf/sections/02-preliminaries.tex:116-118",
+      "kind": "display",
+      "node": "GE-S2-frame"
+    },
+    {
+      "id": "Unlabelled-O2-123",
+      "label": "\\xi_t=\\bigl((D_{(x,v)}\\geoflow{g}{t})^{-1}\\bigr)^*\\xi,",
+      "locator": "overleaf/sections/02-preliminaries.tex:123-126",
+      "kind": "display",
+      "node": "GE-S2-covector"
+    },
+    {
+      "id": "Unlabelled-O2-133",
+      "label": "j(t)=-(Vh)(\\geoflow{g}{t}(x,v)).",
+      "locator": "overleaf/sections/02-preliminaries.tex:133-135",
+      "kind": "display",
+      "node": "GE-L2.5"
+    },
+    {
+      "id": "Placeholder-O2-137",
+      "label": "WRITE HERE — Proof of the cotangent transport lemma (lem:jacobi-transport).",
+      "locator": "overleaf/sections/02-preliminaries.tex:137",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Unlabelled-O2-150",
+      "label": "a_k(y)=\\int_0^{2\\pi}u(y,\\theta)e^{-ik\\theta}\\,\\frac{d\\theta}{2\\pi}.",
+      "locator": "overleaf/sections/02-preliminaries.tex:150-152",
+      "kind": "display",
+      "node": "GE-D2-mode"
+    },
+    {
+      "id": "Cite-O2-154",
+      "label": "\\cite[Section~2.1.2]{BLP}",
+      "locator": "overleaf/sections/02-preliminaries.tex:154",
+      "kind": "citation",
+      "node": "GE-X-blpExpansion"
+    },
+    {
+      "id": "Placeholder-O2-165",
+      "label": "INSERT HERE — Fourier decomposition and transport.",
+      "locator": "overleaf/sections/02-preliminaries.tex:165",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Unlabelled-O2-184",
+      "label": "a_k(y):=\\int_{S_yM}e^{-ik\\theta}\\,d\\mu_y(\\theta),",
+      "locator": "overleaf/sections/02-preliminaries.tex:184-187",
+      "kind": "display",
+      "node": "GE-S2-low"
+    },
+    {
+      "id": "Unlabelled-O2-190",
+      "label": "a_0(y)=1,\\qquad |a_k(y)|\\leq 1.",
+      "locator": "overleaf/sections/02-preliminaries.tex:190-192",
+      "kind": "display",
+      "node": "GE-S2-low"
+    },
+    {
+      "id": "Unlabelled-O2-195",
+      "label": "a_k(y)=(-1)^k a_k(y),",
+      "locator": "overleaf/sections/02-preliminaries.tex:195-197",
+      "kind": "display",
+      "node": "GE-S2-low"
+    },
+    {
+      "id": "Unlabelled-O2-200",
+      "label": "F(y,\\theta)=1+2\\sum_{j=1}^{\\infty}",
+      "locator": "overleaf/sections/02-preliminaries.tex:200-203",
+      "kind": "display",
+      "node": "GE-S2-low"
+    },
+    {
+      "id": "Unlabelled-O2-212",
+      "label": "u=\\Re F=\\tfrac12(F+\\overline F),\\qquad",
+      "locator": "overleaf/sections/02-preliminaries.tex:212-215",
+      "kind": "display",
+      "node": "GE-S2-Szego"
+    },
+    {
+      "id": "Placeholder-O2-238",
+      "label": "WRITE HERE — Proof of the radial Herglotz formula and Abel limit (lem:herglotz).",
+      "locator": "overleaf/sections/02-preliminaries.tex:238",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Cite-O2-245",
+      "label": "\\cite[Corollary~4.2]{BLP}",
+      "locator": "overleaf/sections/02-preliminaries.tex:245",
+      "kind": "citation",
+      "node": "GE-T2.8"
+    },
+    {
+      "id": "Cite-O2-257",
+      "label": "\\cite[Sections~8.4--8.6]{Hormander}",
+      "locator": "overleaf/sections/02-preliminaries.tex:257",
+      "kind": "citation",
+      "node": "GE-D2-wave"
+    },
+    {
+      "id": "Cite-O2-272",
+      "label": "\\cite[Proposition~B.2]{SW}",
+      "locator": "overleaf/sections/02-preliminaries.tex:272",
+      "kind": "citation",
+      "node": "GE-S2-WF-local"
+    },
+    {
+      "id": "Unlabelled-O2-277",
+      "label": "\\WF_A(f^*u)=",
+      "locator": "overleaf/sections/02-preliminaries.tex:277-280",
+      "kind": "display",
+      "node": "GE-S2-WF-map"
+    },
+    {
+      "id": "Cite-O2-283",
+      "label": "\\cite[Section~2.3 and Appendix~C]{SW}",
+      "locator": "overleaf/sections/02-preliminaries.tex:283",
+      "kind": "citation",
+      "node": "GE-L2.9"
+    },
+    {
+      "id": "Cite-O2-286",
+      "label": "\\cite[Proposition~D.2]{SW}",
+      "locator": "overleaf/sections/02-preliminaries.tex:286",
+      "kind": "citation",
+      "node": "GE-T2.10"
+    },
+    {
+      "id": "Placeholder-O2-295",
+      "label": "INSERT HERE — Analytic regularity and unique continuation.",
+      "locator": "overleaf/sections/02-preliminaries.tex:295",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Cite-O2-313",
+      "label": "\\cite[p.~2]{CO}",
+      "locator": "overleaf/sections/02-preliminaries.tex:313",
+      "kind": "citation",
+      "node": "GE-D2-KS"
+    },
+    {
+      "id": "Cite-O2-326",
+      "label": "\\cite[Theorem~C(i), p.~764]{Contreras}",
+      "locator": "overleaf/sections/02-preliminaries.tex:326",
+      "kind": "citation",
+      "node": "GE-T2.11"
+    },
+    {
+      "id": "Placeholder-O2-336",
+      "label": "INSERT HERE — Generic metrics and homoclinic orbits.",
+      "locator": "overleaf/sections/02-preliminaries.tex:336",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O2-347",
+      "label": "WRITE HERE — Proof for the prescribed lifted metric (lem:lifted-kupka-smale).",
+      "locator": "overleaf/sections/02-preliminaries.tex:347",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Cite-O2-349",
+      "label": "\\cite[Theorem~A]{CO}",
+      "locator": "overleaf/sections/02-preliminaries.tex:349",
+      "kind": "citation",
+      "node": "GE-X-contrerasOliveira"
+    },
+    {
+      "id": "Unlabelled-O3-5",
+      "label": "\\{(x,v)\\in S_gM : \\gamma_{x,v}\\text{ has conjugate points}\\}",
+      "locator": "overleaf/sections/03-conjugate-points.tex:5-8",
+      "kind": "display",
+      "node": "GE-L3.1"
+    },
+    {
+      "id": "Unlabelled-O3-13",
+      "label": "(x,v)\\in S_gM\\setminus\\supp\\mu",
+      "locator": "overleaf/sections/03-conjugate-points.tex:13-15",
+      "kind": "display",
+      "node": "GE-S3-regular"
+    },
+    {
+      "id": "Unlabelled-O3-20",
+      "label": "\\geoflow{g}{t}(x,v)\\notin\\supp\\mu",
+      "locator": "overleaf/sections/03-conjugate-points.tex:20-23",
+      "kind": "display",
+      "node": "GE-S3-regular"
+    },
+    {
+      "id": "Unlabelled-O3-29",
+      "label": "\\geoflow{g}{t}(x,v)\\in U\\times(\\alpha,\\beta)",
+      "locator": "overleaf/sections/03-conjugate-points.tex:29-32",
+      "kind": "display",
+      "node": "GE-S3-gap"
+    },
+    {
+      "id": "Unlabelled-O3-35",
+      "label": "0=\\mu\\bigl(U\\times(\\alpha,\\beta)\\bigr)",
+      "locator": "overleaf/sections/03-conjugate-points.tex:35-39",
+      "kind": "display",
+      "node": "GE-S3-gap"
+    },
+    {
+      "id": "Unlabelled-O3-41",
+      "label": "\\mu_y((\\alpha,\\beta))=0",
+      "locator": "overleaf/sections/03-conjugate-points.tex:41-44",
+      "kind": "display",
+      "node": "GE-S3-gap"
+    },
+    {
+      "id": "Unlabelled-O3-49",
+      "label": "\\singsupp F",
+      "locator": "overleaf/sections/03-conjugate-points.tex:49-54",
+      "kind": "display",
+      "node": "GE-S3-regular"
+    },
+    {
+      "id": "Unlabelled-O3-60",
+      "label": "\\{\\geoflow{g}{t}(x,v):t\\in\\mathbb R\\}.",
+      "locator": "overleaf/sections/03-conjugate-points.tex:60-62",
+      "kind": "display",
+      "node": "GE-S3-regular"
+    },
+    {
+      "id": "Placeholder-O3-63",
+      "label": "WRITE HERE — Proof of Lemma 3.1 (lem:support).",
+      "locator": "overleaf/sections/03-conjugate-points.tex:63",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O3-72",
+      "label": "WRITE HERE — Proof of Corollary 3.2 (cor:negative).",
+      "locator": "overleaf/sections/03-conjugate-points.tex:72",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Unlabelled-O3-78",
+      "label": "u(x,\\theta)=\\sum_{k\\ge1}a_k(x)e^{ik\\theta},",
+      "locator": "overleaf/sections/03-conjugate-points.tex:78-81",
+      "kind": "display",
+      "node": "GE-L3.3"
+    },
+    {
+      "id": "Placeholder-O3-91",
+      "label": "WRITE HERE — Proof of Lemma 3.3 (lem:analytic).",
+      "locator": "overleaf/sections/03-conjugate-points.tex:91",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O3-99",
+      "label": "WRITE HERE — Proof of Proposition 3.4 (prop:analytic).",
+      "locator": "overleaf/sections/03-conjugate-points.tex:99",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O3-110",
+      "label": "WRITE HERE — Proof of the local lemma (Hyperbolic cycles near an elliptic point).",
+      "locator": "overleaf/sections/03-conjugate-points.tex:110",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O3-116",
+      "label": "WRITE HERE — Proof of Proposition 3.5 (prop:density).",
+      "locator": "overleaf/sections/03-conjugate-points.tex:116",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O3-118",
+      "label": "WRITE HERE — Proof of Theorem 1.3 (thm:rigidity).",
+      "locator": "overleaf/sections/03-conjugate-points.tex:118",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Cite-O4-11",
+      "label": "\\cite[Section~4.2]{Bonahon}",
+      "locator": "overleaf/sections/04-currents.tex:11",
+      "kind": "citation",
+      "node": "GE-D4-intersection"
+    },
+    {
+      "id": "Placeholder-O4-16",
+      "label": "INSERT HERE — Closed-curve currents, intersection and the orientation cover.",
+      "locator": "overleaf/sections/04-currents.tex:16",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O4-18",
+      "label": "INSERT HERE — Ideal endpoints and crossings.",
+      "locator": "overleaf/sections/04-currents.tex:18",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O4-29",
+      "label": "INSERT HERE — The transverse measure and the endpoint map.",
+      "locator": "overleaf/sections/04-currents.tex:29",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O4-37",
+      "label": "INSERT HERE — Intersection and length.",
+      "locator": "overleaf/sections/04-currents.tex:37",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Unlabelled-O4-48",
+      "label": "\\mathcal C_{g_j}(\\nu_j)\\longrightarrow\\mathcal C_g(\\nu).",
+      "locator": "overleaf/sections/04-currents.tex:48-50",
+      "kind": "display",
+      "node": "GE-L4.1"
+    },
+    {
+      "id": "Placeholder-O4-53",
+      "label": "WRITE HERE — Proof of Lemma 4.1 (lem:current-continuity).",
+      "locator": "overleaf/sections/04-currents.tex:53",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O4-65",
+      "label": "WRITE HERE — Proof of Lemma 4.2 (lem:length-bound).",
+      "locator": "overleaf/sections/04-currents.tex:65",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O4-82",
+      "label": "WRITE HERE — Proof of Proposition 4.3 (prop:angular).",
+      "locator": "overleaf/sections/04-currents.tex:82",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O5-10",
+      "label": "WRITE HERE — Proof of Lemma 5.1 (lem:minimizing).",
+      "locator": "overleaf/sections/05-selection.tex:10",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O5-17",
+      "label": "WRITE HERE — Proof of Lemma 5.2 (lem:nondegenerate).",
+      "locator": "overleaf/sections/05-selection.tex:17",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O5-19",
+      "label": "INSERT HERE — Continuation and first variation of length.",
+      "locator": "overleaf/sections/05-selection.tex:19",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Unlabelled-O5-24",
+      "label": "h_j\\longrightarrow g\\ \\text{smoothly},\\qquad",
+      "locator": "overleaf/sections/05-selection.tex:24-27",
+      "kind": "display",
+      "node": "GE-P5.3"
+    },
+    {
+      "id": "Placeholder-O5-29",
+      "label": "WRITE HERE — Proof of Proposition 5.3 (prop:selection).",
+      "locator": "overleaf/sections/05-selection.tex:29",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O5-31",
+      "label": "WRITE HERE — Proof of Theorem 1.4 (thm:individual) for $\\chi(M)<0$.",
+      "locator": "overleaf/sections/05-selection.tex:31",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O6-3",
+      "label": "WRITE HERE — Proof of Theorem 1.4 (thm:individual) for $\\chi(M)\\ge 0$.",
+      "locator": "overleaf/sections/06-conclusion.tex:3",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O6-5",
+      "label": "WRITE HERE — Proof of Theorem 1.1 (thm:main).",
+      "locator": "overleaf/sections/06-conclusion.tex:5",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O6-7",
+      "label": "INSERT HERE — Individual approximation without focal points.",
+      "locator": "overleaf/sections/06-conclusion.tex:7",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Placeholder-O6-14",
+      "label": "WRITE HERE — Proof of Corollary 6.1 (cor:sphere).",
+      "locator": "overleaf/sections/06-conclusion.tex:14",
+      "kind": "placeholder",
+      "exclude": "Editorial placeholder only. Use the reference proof or, for closing, the separately indexed audit argument."
+    },
+    {
+      "id": "Cite-P1-6",
+      "label": "\\cite[Theorem~1.1]{LiStaffa}",
+      "locator": "paper/sections/01-introduction.tex:6",
+      "kind": "citation",
+      "node": "GE-X-liStaffa"
+    },
+    {
+      "id": "Cite-P1-7",
+      "label": "\\cite[Theorem~1.4]{LiuLiu}",
+      "locator": "paper/sections/01-introduction.tex:7",
+      "kind": "citation",
+      "exclude": "Historical comparison or alternative reference. The proof uses the independently indexed Li–Staffa and sphere routes."
+    },
+    {
+      "id": "Cite-P1-62",
+      "label": "\\cite[Introduction, final paragraph]{MNS}",
+      "locator": "paper/sections/01-introduction.tex:62",
+      "kind": "citation",
+      "exclude": "Historical comparison or alternative reference. The proof uses the independently indexed Li–Staffa and sphere routes."
+    },
+    {
+      "id": "Cite-P1-67",
+      "label": "\\cite[Theorem~1.3]{DeRosaHalavati}",
+      "locator": "paper/sections/01-introduction.tex:67",
+      "kind": "citation",
+      "exclude": "Historical comparison or alternative reference. The proof uses the independently indexed Li–Staffa and sphere routes."
+    },
+    {
+      "id": "Cite-P1-73",
+      "label": "\\cite[Theorem~1.1 and Corollary~1.4]{Irie}",
+      "locator": "paper/sections/01-introduction.tex:73",
+      "kind": "citation",
+      "exclude": "Historical comparison or alternative reference. The proof uses the independently indexed Li–Staffa and sphere routes."
+    },
+    {
+      "id": "Cite-P1-75",
+      "label": "\\cite[pp.~3--4]{LiuLiu}",
+      "locator": "paper/sections/01-introduction.tex:75",
+      "kind": "citation",
+      "exclude": "Historical comparison or alternative reference. The proof uses the independently indexed Li–Staffa and sphere routes."
+    },
+    {
+      "id": "Cite-P1-84",
+      "label": "\\cite[pp.~1699--1700]{CKMS}",
+      "locator": "paper/sections/01-introduction.tex:84",
+      "kind": "citation",
+      "exclude": "Historical comparison or alternative reference. The proof uses the independently indexed Li–Staffa and sphere routes."
+    },
+    {
+      "id": "Cite-P1-95",
+      "label": "\\cite{Flaminio}",
+      "locator": "paper/sections/01-introduction.tex:95",
+      "kind": "citation",
+      "exclude": "Historical comparison or alternative reference. The proof uses the independently indexed Li–Staffa and sphere routes."
+    },
+    {
+      "id": "Cite-P1-97",
+      "label": "\\cite[Section~1.2]{BLP}",
+      "locator": "paper/sections/01-introduction.tex:97",
+      "kind": "citation",
+      "exclude": "Historical comparison or alternative reference. The proof uses the independently indexed Li–Staffa and sphere routes."
+    },
+    {
+      "id": "Cite-P1-98",
+      "label": "\\cite[Lemma~5.2]{BLP}",
+      "locator": "paper/sections/01-introduction.tex:98",
+      "kind": "citation",
+      "node": "GE-S6-inject"
+    },
+    {
+      "id": "Cite-P1-102",
+      "label": "\\cite[Conjecture~3]{KKW}",
+      "locator": "paper/sections/01-introduction.tex:102",
+      "kind": "citation",
+      "exclude": "Historical comparison or alternative reference. The proof uses the independently indexed Li–Staffa and sphere routes."
+    },
+    {
+      "id": "Cite-P1-105",
+      "label": "\\cite[Theorem~1.1]{Han}",
+      "locator": "paper/sections/01-introduction.tex:105",
+      "kind": "citation",
+      "node": "GE-S1-nonpositive"
+    },
+    {
+      "id": "Cite-P1-109",
+      "label": "\\cite[Theorem~1.1]{RHW}",
+      "locator": "paper/sections/01-introduction.tex:109",
+      "kind": "citation",
+      "node": "GE-S1-nonpositive"
+    },
+    {
+      "id": "Cite-P1-123",
+      "label": "\\cite{GR}",
+      "locator": "paper/sections/01-introduction.tex:123",
+      "kind": "citation",
+      "node": "GE-S6-nofocal"
+    },
+    {
+      "id": "Unlabelled-P2-29",
+      "label": "\\int\\phi\\,d\\widehat\\mu",
+      "locator": "paper/sections/02-preliminaries.tex:29-32",
+      "kind": "display",
+      "node": "GE-S2-sheet"
+    },
+    {
+      "id": "Cite-P2-77",
+      "label": "\\cite[Section~2.1]{BLP}",
+      "locator": "paper/sections/02-preliminaries.tex:77",
+      "kind": "citation",
+      "node": "GE-S2-frame"
+    },
+    {
+      "id": "Unlabelled-P2-79",
+      "label": "\\xi_t=\\bigl((D_z\\varphi_t^g)^{-1}\\bigr)^*\\xi,\\qquad",
+      "locator": "paper/sections/02-preliminaries.tex:79-82",
+      "kind": "display",
+      "node": "GE-S2-covector"
+    },
+    {
+      "id": "Cite-P2-102",
+      "label": "\\cite[Corollary~4.2]{BLP}",
+      "locator": "paper/sections/02-preliminaries.tex:102",
+      "kind": "citation",
+      "node": "GE-T2.8"
+    },
+    {
+      "id": "Unlabelled-P2-126",
+      "label": "(Xu)_1=\\eta_-\\mu_2=-\\eta_+\\mu_0=-\\eta_+1=0,",
+      "locator": "paper/sections/02-preliminaries.tex:126-129",
+      "kind": "display",
+      "node": "GE-S2-Szego"
+    },
+    {
+      "id": "Cite-P2-135",
+      "label": "\\cite[Section~2.3]{Han}",
+      "locator": "paper/sections/02-preliminaries.tex:135",
+      "kind": "citation",
+      "exclude": "Historical precedent or underlying result. The proof here uses the local argument and SW D.2 directly."
+    },
+    {
+      "id": "Cite-P2-148",
+      "label": "\\cite[Theorem~C(i), p.~764]{Contreras}",
+      "locator": "paper/sections/02-preliminaries.tex:148",
+      "kind": "citation",
+      "node": "GE-T2.11"
+    },
+    {
+      "id": "Cite-P2-158",
+      "label": "\\cite[(4)]{Contreras}",
+      "locator": "paper/sections/02-preliminaries.tex:158",
+      "kind": "citation",
+      "node": "GE-D2-jet"
+    },
+    {
+      "id": "Cite-P2-163",
+      "label": "\\cite[p.~2]{CO}",
+      "locator": "paper/sections/02-preliminaries.tex:163",
+      "kind": "citation",
+      "node": "GE-X-contrerasOliveira"
+    },
+    {
+      "id": "Cite-P2-168",
+      "label": "\\cite[Theorem~C, p.~770]{Contreras}",
+      "locator": "paper/sections/02-preliminaries.tex:168",
+      "kind": "citation",
+      "exclude": "Historical precedent or underlying result. The proof here uses the local argument and SW D.2 directly."
+    },
+    {
+      "id": "Cite-P2-184",
+      "label": "\\cite[(3)--(4)]{Contreras}",
+      "locator": "paper/sections/02-preliminaries.tex:184",
+      "kind": "citation",
+      "node": "GE-D2-jet"
+    },
+    {
+      "id": "Unlabelled-P2-185",
+      "label": "\\Phi(z)=e^{i(\\alpha+b|z|^2/2)}z+E(z),\\qquad",
+      "locator": "paper/sections/02-preliminaries.tex:185-188",
+      "kind": "display",
+      "node": "GE-D2-jet"
+    },
+    {
+      "id": "Unlabelled-P2-192",
+      "label": "\\Phi_q(\\theta,s)=(\\theta+\\alpha+bs/q,s)+O_{C^1}(q^{-3/2}).",
+      "locator": "paper/sections/02-preliminaries.tex:192-194",
+      "kind": "display",
+      "node": "GE-S3-scale"
+    },
+    {
+      "id": "Unlabelled-P2-203",
+      "label": "(\\Theta,S)=\\Phi_q^q(\\theta,s)",
+      "locator": "paper/sections/02-preliminaries.tex:203-206",
+      "kind": "display",
+      "node": "GE-S3-iterate"
+    },
+    {
+      "id": "Unlabelled-P2-221",
+      "label": "\\int_0^{2\\pi}\\delta(\\theta)\\,d\\theta=0 .",
+      "locator": "paper/sections/02-preliminaries.tex:221-223",
+      "kind": "display",
+      "node": "GE-S3-action"
+    },
+    {
+      "id": "Unlabelled-P2-237",
+      "label": "2-\\operatorname{tr}(D \\Phi_q^q)=\\det(D \\Phi_q^q-I)",
+      "locator": "paper/sections/02-preliminaries.tex:237-240",
+      "kind": "display",
+      "node": "GE-S3-trace"
+    },
+    {
+      "id": "Cite-P2-251",
+      "label": "\\cite[Sections~8.4--8.6]{Hormander}",
+      "locator": "paper/sections/02-preliminaries.tex:251",
+      "kind": "citation",
+      "node": "GE-D2-wave"
+    },
+    {
+      "id": "Cite-P2-252",
+      "label": "\\cite[Section~2.3 and Appendix~C]{SW}",
+      "locator": "paper/sections/02-preliminaries.tex:252",
+      "kind": "citation",
+      "node": "GE-L2.9"
+    },
+    {
+      "id": "Cite-P2-258",
+      "label": "\\cite[Proposition~B.2]{SW}",
+      "locator": "paper/sections/02-preliminaries.tex:258",
+      "kind": "citation",
+      "node": "GE-S2-WF-local"
+    },
+    {
+      "id": "Cite-P2-259",
+      "label": "\\cite[Theorem~8.5.6$'$]{Hormander}",
+      "locator": "paper/sections/02-preliminaries.tex:259",
+      "kind": "citation",
+      "exclude": "Historical precedent or underlying result. The proof here uses the local argument and SW D.2 directly."
+    },
+    {
+      "id": "Cite-P2-260",
+      "label": "\\cite[Proposition~D.2]{SW}",
+      "locator": "paper/sections/02-preliminaries.tex:260",
+      "kind": "citation",
+      "node": "GE-T2.10"
+    },
+    {
+      "id": "Unlabelled-P3-26",
+      "label": "1+2\\sum_{k\\ge1}r^ka_k(x)e^{ik\\theta}",
+      "locator": "paper/sections/03-conjugate-points.tex:26-30",
+      "kind": "display",
+      "node": "GE-S2-abel"
+    },
+    {
+      "id": "Unlabelled-P3-55",
+      "label": "j(t)=-dh_{\\varphi_t^g z}(V)",
+      "locator": "paper/sections/03-conjugate-points.tex:55-57",
+      "kind": "display",
+      "node": "GE-S3-J"
+    },
+    {
+      "id": "Cite-P3-85",
+      "label": "\\cite[Corollary~4.3]{BLP}",
+      "locator": "paper/sections/03-conjugate-points.tex:85",
+      "kind": "citation",
+      "exclude": "Smooth analogue motivating the independently derived analytic estimate."
+    },
+    {
+      "id": "Unlabelled-P3-92",
+      "label": "u(x,\\theta)=\\sum_{k\\ge1}a_k(x)e^{ik\\theta},",
+      "locator": "paper/sections/03-conjugate-points.tex:92-95",
+      "kind": "display",
+      "node": "GE-L3.3"
+    },
+    {
+      "id": "Unlabelled-P3-112",
+      "label": "\\|\\psi_N^{(N+2)}\\|_\\infty\\le C(CN)^N .",
+      "locator": "paper/sections/03-conjugate-points.tex:112-114",
+      "kind": "display",
+      "node": "GE-S3-cut"
+    },
+    {
+      "id": "Cite-P3-139",
+      "label": "\\cite[Proposition~B.2]{SW}",
+      "locator": "paper/sections/03-conjugate-points.tex:139",
+      "kind": "citation",
+      "node": "GE-S2-WF-local"
+    },
+    {
+      "id": "Cite-P3-179",
+      "label": "\\cite[Theorem~3.1]{AbbondandoloMajer}",
+      "locator": "paper/sections/03-conjugate-points.tex:179",
+      "kind": "citation",
+      "node": "GE-X-abbondandoloMajer"
+    },
+    {
+      "id": "Unlabelled-P3-183",
+      "label": "u|_\\Sigma(x,y)-c=y^m B(x,y),\\qquad m\\ge1,\\qquad B(x,0)\\not\\equiv0 .",
+      "locator": "paper/sections/03-conjugate-points.tex:183-185",
+      "kind": "display",
+      "node": "GE-S3-factor"
+    },
+    {
+      "id": "Cite-P3-214",
+      "label": "\\cite[Theorem~1.1]{LiStaffa}",
+      "locator": "paper/sections/03-conjugate-points.tex:214",
+      "kind": "citation",
+      "node": "GE-X-liStaffa"
+    },
+    {
+      "id": "Unlabelled-P3-220",
+      "label": "\\int_a^b\\bigl(|f'(t)|^2-K_{g_0}(\\gamma_z(t))f(t)^2\\bigr)\\,dt<0 .",
+      "locator": "paper/sections/03-conjugate-points.tex:220-222",
+      "kind": "display",
+      "node": "GE-S3-select"
+    },
+    {
+      "id": "Cite-P3-233",
+      "label": "\\cite[pp.~766--767]{Contreras}",
+      "locator": "paper/sections/03-conjugate-points.tex:233",
+      "kind": "citation",
+      "node": "GE-S3-disk"
+    },
+    {
+      "id": "Cite-P3-263",
+      "label": "\\cite[Theorem~A]{CO}",
+      "locator": "paper/sections/03-conjugate-points.tex:263",
+      "kind": "citation",
+      "node": "GE-X-contrerasOliveira"
+    },
+    {
+      "id": "Cite-P3-277",
+      "label": "\\cite[Sections~2--3]{AbbondandoloMajer}",
+      "locator": "paper/sections/03-conjugate-points.tex:277",
+      "kind": "citation",
+      "node": "GE-S3-sequences"
+    },
+    {
+      "id": "Unlabelled-P3-283",
+      "label": "x\\longmapsto\\bigl(\\operatorname{pr}^s x_0,\\,",
+      "locator": "paper/sections/03-conjugate-points.tex:283-286",
+      "kind": "display",
+      "node": "GE-S3-sequences"
+    },
+    {
+      "id": "Cite-P3-310",
+      "label": "\\cite[Section~8, Theorem~1]{Whitney}",
+      "locator": "paper/sections/03-conjugate-points.tex:310",
+      "kind": "citation",
+      "node": "GE-X-whitneyEmbedding"
+    },
+    {
+      "id": "Unlabelled-P3-314",
+      "label": "g_0=\\sum_{j,k}a_{jk}\\,d\\iota_j\\otimes d\\iota_k,\\qquad",
+      "locator": "paper/sections/03-conjugate-points.tex:314-317",
+      "kind": "display",
+      "node": "GE-S3-approx"
+    },
+    {
+      "id": "Cite-P3-319",
+      "label": "\\cite[Section~8, Theorem~2(a),(d)]{Whitney}",
+      "locator": "paper/sections/03-conjugate-points.tex:319",
+      "kind": "citation",
+      "node": "GE-X-whitneyApproximation"
+    },
+    {
+      "id": "Unlabelled-P3-333",
+      "label": "B_n=\\{g\\in\\Met^\\infty(M):d_w(\\mu,m_g)\\ge1/n",
+      "locator": "paper/sections/03-conjugate-points.tex:333-336",
+      "kind": "display",
+      "node": "GE-S3-Gdelta"
+    },
+    {
+      "id": "Unlabelled-P3-340",
+      "label": "\\{g:\\mathcal P_g=\\{m_g\\}\\}",
+      "locator": "paper/sections/03-conjugate-points.tex:340-343",
+      "kind": "display",
+      "node": "GE-S3-Gdelta"
+    },
+    {
+      "id": "Cite-P4-21",
+      "label": "\\cite[proof of Proposition~4.5]{Bonahon}",
+      "locator": "paper/sections/04-currents.tex:21",
+      "kind": "citation",
+      "node": "GE-D4-intersection"
+    },
+    {
+      "id": "Cite-P4-27",
+      "label": "\\cite[Propositions~4.4 and~4.5]{Bonahon}",
+      "locator": "paper/sections/04-currents.tex:27",
+      "kind": "citation",
+      "node": "GE-S4-Bonahon"
+    },
+    {
+      "id": "Unlabelled-P4-37",
+      "label": "\\frac{w_n}{2}\\bigl(\\widehat c_n+\\tau_*\\widehat c_n\\bigr)",
+      "locator": "paper/sections/04-currents.tex:37-40",
+      "kind": "display",
+      "node": "GE-S4-density"
+    },
+    {
+      "id": "Cite-P4-70",
+      "label": "\\cite[Corollary~2.5 and Proposition~2.6]{Constantine}",
+      "locator": "paper/sections/04-currents.tex:70",
+      "kind": "citation",
+      "exclude": "Comparison in a different geometric setting. The proof uses uniform tracking and the direct Crofton computation."
+    },
+    {
+      "id": "Cite-P4-79",
+      "label": "\\cite[Theorem~1.1]{Morse}",
+      "locator": "paper/sections/04-currents.tex:79",
+      "kind": "citation",
+      "node": "GE-S4-track"
+    },
+    {
+      "id": "Cite-P4-97",
+      "label": "\\cite{Green1954}",
+      "locator": "paper/sections/04-currents.tex:97",
+      "kind": "citation",
+      "node": "GE-S4-diverge"
+    },
+    {
+      "id": "Cite-P4-98",
+      "label": "\\cite[Proposition~A.1]{MR}",
+      "locator": "paper/sections/04-currents.tex:98",
+      "kind": "citation",
+      "node": "GE-S4-diverge"
+    },
+    {
+      "id": "Cite-P4-155",
+      "label": "\\cite[Proposition~4.1, Definition~4.2 and Proposition~4.4]{Constantine}",
+      "locator": "paper/sections/04-currents.tex:155",
+      "kind": "citation",
+      "exclude": "Comparison in a different geometric setting. The proof uses uniform tracking and the direct Crofton computation."
+    },
+    {
+      "id": "Unlabelled-P4-166",
+      "label": "\\mathcal C_{g_j}(\\nu_j)\\longrightarrow\\mathcal C_g(\\nu).",
+      "locator": "paper/sections/04-currents.tex:166-168",
+      "kind": "display",
+      "node": "GE-L4.1"
+    },
+    {
+      "id": "Unlabelled-P4-182",
+      "label": "T_h(v)=\\int_{\\mathbb R}\\chi(\\gamma_v^h(t))\\,dt .",
+      "locator": "paper/sections/04-currents.tex:182-184",
+      "kind": "display",
+      "node": "GE-S4-test"
+    },
+    {
+      "id": "Unlabelled-P4-236",
+      "label": "i(C_g,C_h)\\le\\frac{2}{\\pi}\\int_{S_gM}|v|_h\\,dL_g(v).",
+      "locator": "paper/sections/04-currents.tex:236-238",
+      "kind": "display",
+      "node": "GE-S4-count"
+    },
+    {
+      "id": "Unlabelled-P4-289",
+      "label": "K_\\varepsilon(x,y)",
+      "locator": "paper/sections/04-currents.tex:289-292",
+      "kind": "display",
+      "node": "GE-S4-jac"
+    },
+    {
+      "id": "Unlabelled-P4-295",
+      "label": "I_\\varepsilon(v,w)=\\int_{(0,s)^2}",
+      "locator": "paper/sections/04-currents.tex:295-300",
+      "kind": "display",
+      "node": "GE-S4-jac"
+    },
+    {
+      "id": "Unlabelled-P4-303",
+      "label": "(t,a)\\longmapsto\\exp_{\\gamma_v(t)}^{-1}\\bigl(\\gamma_w(a)\\bigr)",
+      "locator": "paper/sections/04-currents.tex:303-305",
+      "kind": "display",
+      "node": "GE-S4-jac"
+    },
+    {
+      "id": "Unlabelled-P4-312",
+      "label": "\\mathbf 1_{\\{\\text{interior transverse crossing}\\}}",
+      "locator": "paper/sections/04-currents.tex:312-315",
+      "kind": "display",
+      "node": "GE-S4-jac"
+    },
+    {
+      "id": "Unlabelled-P4-327",
+      "label": "\\int_M K_\\varepsilon(x,y)\\,dA_g(y)",
+      "locator": "paper/sections/04-currents.tex:327-331",
+      "kind": "display",
+      "node": "GE-S4-frame"
+    },
+    {
+      "id": "Unlabelled-P5-20",
+      "label": "nT=d_g(x,\\delta^n x)\\le 2d_g(x,y)+nB .",
+      "locator": "paper/sections/05-selection.tex:20-22",
+      "kind": "display",
+      "node": "GE-S5-displacement"
+    },
+    {
+      "id": "Unlabelled-P5-71",
+      "label": "K_{g_\\varepsilon}",
+      "locator": "paper/sections/05-selection.tex:71-74",
+      "kind": "display",
+      "node": "GE-S5-Fermi"
+    },
+    {
+      "id": "Unlabelled-P5-121",
+      "label": "h_j\\longrightarrow g\\ \\text{smoothly},\\qquad",
+      "locator": "paper/sections/05-selection.tex:121-124",
+      "kind": "display",
+      "node": "GE-P5.3"
+    },
+    {
+      "id": "Unlabelled-P5-165",
+      "label": "Q(t)=\\ell_{g_t}(C_g)-\\int_M e^{\\sum_i t_i f_i}\\,dA_g-|t|^2",
+      "locator": "paper/sections/05-selection.tex:165-168",
+      "kind": "display",
+      "node": "GE-S5-penalty"
+    },
+    {
+      "id": "Unlabelled-P5-207",
+      "label": "E_k=\\{h\\in\\mathcal O:\\text{some closed }h\\text{-geodesic }\\gamma",
+      "locator": "paper/sections/05-selection.tex:207-210",
+      "kind": "display",
+      "node": "GE-S5-residual"
+    },
+    {
+      "id": "Cite-P6-4",
+      "label": "\\cite[p.~47]{Hopf}",
+      "locator": "paper/sections/06-conclusion.tex:4",
+      "kind": "citation",
+      "node": "GE-S6-Hopf"
+    },
+    {
+      "id": "Cite-P6-21",
+      "label": "\\cite[Theorem~1.1]{LiStaffa}",
+      "locator": "paper/sections/06-conclusion.tex:21",
+      "kind": "citation",
+      "node": "GE-X-liStaffa"
+    },
+    {
+      "id": "Cite-P6-53",
+      "label": "\\cite[Theorem~A and Theorem~5.1(i),(iv),(vii)]{GR}",
+      "locator": "paper/sections/06-conclusion.tex:53",
+      "kind": "citation",
+      "node": "GE-S6-quotient"
+    },
+    {
+      "id": "Cite-P6-59",
+      "label": "\\cite[Theorem~3.2, Lemmas~3.4--3.5 and Definition~4.1]{GR}",
+      "locator": "paper/sections/06-conclusion.tex:59",
+      "kind": "citation",
+      "node": "GE-S6-quotient"
+    },
+    {
+      "id": "Cite-P6-75",
+      "label": "\\cite[Lemma~3.7 and Corollary~3.8]{GR}",
+      "locator": "paper/sections/06-conclusion.tex:75",
+      "kind": "citation",
+      "node": "GE-S6-null"
+    },
+    {
+      "id": "Cite-P6-79",
+      "label": "\\cite[Section~6.1, Corollary~6.4]{GR}",
+      "locator": "paper/sections/06-conclusion.tex:79",
+      "kind": "citation",
+      "node": "GE-S6-spec"
+    },
+    {
+      "id": "Cite-P6-117",
+      "label": "\\cite[Lemmas~2.2 and~5.2]{BLP}",
+      "locator": "paper/sections/06-conclusion.tex:117",
+      "kind": "citation",
+      "node": "GE-S6-inject"
+    },
+    {
+      "id": "Cite-P6-123",
+      "label": "\\cite[Lemma~5.2]{BLP}",
+      "locator": "paper/sections/06-conclusion.tex:123",
+      "kind": "citation",
+      "node": "GE-S6-inject"
+    },
+    {
+      "id": "Overview-P1-3-10",
+      "label": "Opening question and result overview",
+      "locator": "paper/sections/01-introduction.tex:3-10",
+      "kind": "remark",
+      "node": "GE-T1.1"
+    },
+    {
+      "id": "Overview-P1-62-81",
+      "label": "Other dimensions, contact and Finsler comparisons",
+      "locator": "paper/sections/01-introduction.tex:62-81",
+      "kind": "remark",
+      "exclude": "Context or repetition without a separate assertion used in the proof."
+    },
+    {
+      "id": "Overview-P1-93-97",
+      "label": "Historical attribution of positive-curvature injectivity",
+      "locator": "paper/sections/01-introduction.tex:93-97",
+      "kind": "remark",
+      "exclude": "Context or repetition without a separate assertion used in the proof."
+    },
+    {
+      "id": "Overview-P1-126-130",
+      "label": "Overview of geometric constraints",
+      "locator": "paper/sections/01-introduction.tex:126-130",
+      "kind": "remark",
+      "exclude": "Context or repetition without a separate assertion used in the proof."
+    },
+    {
+      "id": "Overview-P1-172-177",
+      "label": "Main deduction overview",
+      "locator": "paper/sections/01-introduction.tex:172-177",
+      "kind": "remark",
+      "node": "GE-T1.1"
+    },
+    {
+      "id": "Overview-P1-179-189",
+      "label": "Rigidity strategy",
+      "locator": "paper/sections/01-introduction.tex:179-189",
+      "kind": "remark",
+      "node": "GE-T1.3"
+    },
+    {
+      "id": "Overview-P1-191-198",
+      "label": "Selection strategy",
+      "locator": "paper/sections/01-introduction.tex:191-198",
+      "kind": "remark",
+      "node": "GE-T1.4"
+    },
+    {
+      "id": "Overview-P4-244-247",
+      "label": "Short-segment motivation",
+      "locator": "paper/sections/04-currents.tex:244-247",
+      "kind": "remark",
+      "node": "GE-P4.3"
+    },
+    {
+      "id": "I-S3-C2",
+      "label": "Persistence in the C² topology",
+      "locator": "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:267-304",
+      "kind": "step",
+      "node": "GE-S3-C2"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+---
+id: GE-L5.2
+kind: lemma
+status: scaffold
+source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · overleaf/sections/05-selection.tex:12-16 · paper/sections/05-selection.tex:27-95"
+package: geodesics
+statement_inputs: [GE-D5-class, GE-D1-region, GE-D2-return, GE-D1-metric]
+proof_inputs: [GE-S5-match, GE-S5-iterate]
+owner: unassigned
+interface_version: 1
+difficulty: hard
+variant: generalized
+ml: []
+---
+
+# GE-L5.2: Lemma 5.2 · Unique classes and nondegenerate returns
+
+## Statement
+
+For every $g\in\mathcal O$, each nontrivial free homotopy class has
+a unique closed geodesic up to reparametrization. Every closed
+geodesic and every iterate is nondegenerate modulo reparametrization.
+
+The proposed library interface also gives this when the standing assumption χ(M)<0 is dropped.
+
+## Conventions
+
+For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
+
+See [GE-D5-class](GE-D5-class.md), [GE-D1-region](GE-D1-region.md), [GE-D2-return](GE-D2-return.md), [GE-D1-metric](GE-D1-metric.md).
+
+## Proof
+
+Outline. Combine existence and trace matching with the hyperbolic prime and iterate argument. Apply the generalized assertion in §5 by keeping the same metric and class and dropping the unused Euler hypothesis.
+
+## Lean correspondence
+
+Relative to registered literature inputs.
+
+- Import `GrassmannianEquidistribution.lemma52` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Proof.lean:23` at `2341bde`.
+- Adapt `ExternalInputs.lemma52` from `formalization/ExternalInputs/GeodesicApplications.lean:24` at `2341bde`.
+
+Registered scope of the proposed route includes `ExternalInputs.greenLine`, `ExternalInputs.primeReturnPerturbation`, `ExternalInputs.symplecticReturn`.
+
+## Open issues
+
+- [note] At 2341bde the full conclusion holds relative to three registered results. The proof needs no χ bound. Source lines 62–95 give the separate Fermi route.
+
+## Review log

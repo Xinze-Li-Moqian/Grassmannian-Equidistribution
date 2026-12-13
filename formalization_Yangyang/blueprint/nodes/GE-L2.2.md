@@ -1,0 +1,66 @@
+---
+id: GE-L2.2
+kind: lemma
+status: scaffold
+source: "§2 lem:orientation-lift (overleaf/sections/02-preliminaries.tex:36) · overleaf/sections/02-preliminaries.tex:36-59 · paper/sections/02-preliminaries.tex:26-38"
+package: measures
+statement_inputs: [GE-D2-cover, GE-D1-admissible, GE-D1-normal, GE-D1-liouville]
+proof_inputs: [GE-S2-sheet]
+owner: unassigned
+interface_version: 1
+difficulty: standard
+variant: source
+ml: []
+---
+
+# GE-L2.2: Lemma 2.2 · Orientation double cover
+
+## Statement
+
+Suppose $M$ is nonorientable. Let $p:\widehat M\to M$ be its connected
+orientation double cover, $\widehat g=p^*g$ and
+$\Pi:S_{\widehat g}\widehat M\to S_gM$ the induced covering.
+For $\mu\in\mathcal P_g$ the equal-weight lift defined on continuous
+tests $\psi$ by
+$$
+ \int_{S_{\widehat g}\widehat M}\psi\,d\widehat\mu
+ =\int_{S_gM}\frac12
+   \sum_{\Pi(\widehat x,\widehat v)=(x,v)}
+       \psi(\widehat x,\widehat v)\,d\mu(x,v)
+$$
+belongs to $\mathcal P_{\widehat g}$. With $\widehat\pi$ the base
+projection upstairs,
+$$
+ \widehat\pi_*\widehat\mu
+ =\frac{dA_{\widehat g}}{2A_g}
+ =\frac{dA_{\widehat g}}{A_{\widehat g}},\qquad
+ \Pi_*\widehat\mu=\mu,\qquad
+ \Pi_*\mathfrak{m}_{\widehat g}=\mathfrak{m}_{g}.
+$$
+In particular, uniqueness of the admissible probability upstairs
+implies uniqueness downstairs.
+
+## Conventions
+
+For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
+
+See [GE-D2-cover](GE-D2-cover.md), [GE-D1-admissible](GE-D1-admissible.md), [GE-D1-normal](GE-D1-normal.md), [GE-D1-liouville](GE-D1-liouville.md).
+
+## Proof
+
+Outline. Use [GE-S2-sheet](GE-S2-sheet.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:26-38.
+
+## Lean correspondence
+
+Strict library implementation for the indicated claim or its stated specialization.
+
+- Import `GrassmannianEquidistribution.OrientationLift.lift_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean:52` at `836d63c`.
+- Import `GrassmannianEquidistribution.OrientationLift.map_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean:66` at `836d63c`.
+- Import `GrassmannianEquidistribution.OrientationLift.map_liouville` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean:86` at `836d63c`.
+- Import `GrassmannianEquidistribution.OrientationLift.uniqueness_descends` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean:95` at `836d63c`.
+
+## Open issues
+
+
+
+## Review log

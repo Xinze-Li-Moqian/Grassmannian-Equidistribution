@@ -1,0 +1,47 @@
+---
+id: GE-C3.2
+kind: corollary
+status: scaffold
+source: "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · overleaf/sections/03-conjugate-points.tex:67-71 · paper/sections/03-conjugate-points.tex:68-72 · paper/sections/03-conjugate-points.tex:74-81"
+package: support
+statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-base, GE-D1-normal, GE-D1-region]
+proof_inputs: [GE-L3.1, GE-S3-cluster, GE-S3-hit]
+owner: unassigned
+interface_version: 1
+difficulty: standard
+variant: source
+ml: []
+---
+
+# GE-C3.2: Corollary 3.2 · A conjugate closed orbit
+
+## Statement
+
+If $g\in\mathcal C$ admits a base-equidistributed sequence of closed
+geodesics, then one member of the sequence has conjugate points
+along its complete geodesic.
+
+## Conventions
+
+For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
+
+See [GE-D1-metric](GE-D1-metric.md), [GE-D1-flow](GE-D1-flow.md), [GE-D1-orbit](GE-D1-orbit.md), [GE-D1-projected](GE-D1-projected.md), [GE-D1-base](GE-D1-base.md), [GE-D1-normal](GE-D1-normal.md), [GE-D1-region](GE-D1-region.md).
+
+## Proof
+
+Outline. Use [GE-L3.1](GE-L3.1.md), [GE-S3-cluster](GE-S3-cluster.md), [GE-S3-hit](GE-S3-hit.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:74-81.
+
+## Lean correspondence
+
+Relative to registered literature inputs.
+
+- Import `GrassmannianEquidistribution.corollary32` from `formalization/GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Proof.lean:59` at `836d63c`.
+- Adapt `ExternalInputs.negative` from `formalization/ExternalInputs/SupportApplications.lean:45` at `836d63c`.
+
+Registered scope of the proposed route includes `ExternalInputs.blpExpansion`, `ExternalInputs.blpSingularSupport`, `ExternalInputs.blpSmoothProjection`, `ExternalInputs.blpSzego`, `ExternalInputs.liouville`, `ExternalInputs.morseIndex`.
+
+## Open issues
+
+
+
+## Review log

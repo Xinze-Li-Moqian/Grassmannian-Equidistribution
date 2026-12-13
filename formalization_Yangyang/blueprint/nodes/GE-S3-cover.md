@@ -1,0 +1,43 @@
+---
+id: GE-S3-cover
+kind: step
+status: scaffold
+source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · paper/sections/03-conjugate-points.tex:63-66"
+package: support
+statement_inputs: [GE-D2-cover, GE-D1-admissible, GE-D2-index, GE-D1-metric]
+proof_inputs: [GE-L2.2, GE-S2-segment]
+owner: unassigned
+interface_version: 1
+difficulty: hard
+variant: source
+ml: []
+---
+
+# GE-S3-cover: Support descent
+
+## Statement
+
+Local isometry lifts conjugacy, and the projected support of the lifted probability lies in the original support. Hence oriented support inclusion implies the unrestricted one.
+
+## Conventions
+
+For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
+
+See [GE-D2-cover](GE-D2-cover.md), [GE-D1-admissible](GE-D1-admissible.md), [GE-D2-index](GE-D2-index.md), [GE-D1-metric](GE-D1-metric.md).
+
+## Proof
+
+Outline. Use [GE-L2.2](GE-L2.2.md), [GE-S2-segment](GE-S2-segment.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:63-66.
+
+## Lean correspondence
+
+Partial. The cited declarations cover ingredients only.
+
+- Adapt `GrassmannianEquidistribution.OrientationLift.conjugateDirection` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Index.lean:43` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.OrientationLift.map_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean:66` at `836d63c`.
+
+## Open issues
+
+- [note] The geometric transfer and measure push are available. The support consequence is used inside the proof of Lemma 3.1.
+
+## Review log

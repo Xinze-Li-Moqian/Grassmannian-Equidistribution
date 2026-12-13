@@ -1,0 +1,40 @@
+---
+id: GE-S6-parallel
+kind: step
+status: scaffold
+source: "§6 rem:torus (overleaf/sections/06-conclusion.tex:16) · paper/sections/06-conclusion.tex:130-134"
+package: special
+statement_inputs: [GE-D1-normal, GE-D1-admissible, GE-D1-angle]
+proof_inputs: []
+owner: unassigned
+interface_version: 1
+difficulty: standard
+variant: source
+ml: []
+---
+
+# GE-S6-parallel: Parallel two-direction measure
+
+## Statement
+
+On any flat torus take normalized area times the equally weighted opposite parallel directions. Translation invariance and reversal give admissibility. Atomic fibres distinguish the result from Liouville.
+
+## Conventions
+
+For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
+
+See [GE-D1-normal](GE-D1-normal.md), [GE-D1-admissible](GE-D1-admissible.md), [GE-D1-angle](GE-D1-angle.md).
+
+## Proof
+
+Outline. The source argument is located at paper/sections/06-conclusion.tex:130-134. Expansion is pending.
+
+## Lean correspondence
+
+Open. No complete provider identified for this scope.
+
+## Open issues
+
+- [note] The flat-plane analytic regression is not the torus example.
+
+## Review log

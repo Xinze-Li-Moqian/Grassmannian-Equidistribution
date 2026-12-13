@@ -1,0 +1,50 @@
+---
+id: GE-L2.4
+kind: lemma
+status: scaffold
+source: "§2 lem:positive-jacobi (overleaf/sections/02-preliminaries.tex:100) · overleaf/sections/02-preliminaries.tex:100-109 · paper/sections/02-preliminaries.tex:62-71"
+package: jacobi
+statement_inputs: [GE-D2-index, GE-D1-jacobi]
+proof_inputs: [GE-S2-square, GE-S2-segment]
+owner: unassigned
+interface_version: 1
+difficulty: standard
+variant: source
+ml: []
+---
+
+# GE-L2.4: Lemma 2.4 · Positive Jacobi solutions
+
+## Statement
+
+If $j$ is a positive solution of the normal Jacobi equation along
+$\gamma$ on all of $\mathbb R$, then
+$$
+ I_\gamma(b,b)=\int_{\mathbb R}j^2
+ \left(\frac{d}{dt}\frac{b}{j}\right)^2dt
+ \qquad (b\in C_c^\infty(\mathbb R)).
+$$
+In particular, a geodesic with conjugate points admits no such solution.
+
+## Conventions
+
+For surface statements take M closed, connected and smooth of real dimension two. Use the full parameter line, a parallel normal and Gaussian curvature equal to half scalar curvature.
+
+See [GE-D2-index](GE-D2-index.md), [GE-D1-jacobi](GE-D1-jacobi.md).
+
+## Proof
+
+Outline. Use [GE-S2-square](GE-S2-square.md), [GE-S2-segment](GE-S2-segment.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:62-71.
+
+## Lean correspondence
+
+Relative to registered literature inputs.
+
+- Import `GrassmannianEquidistribution.Microlocal.index_eq_of_positive_jacobi` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/IndexForm/Scalar.lean:42` at `836d63c`.
+- Import `GrassmannianEquidistribution.SmoothMetric.no_positive_jacobi` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_4/Proof.lean:28` at `836d63c`.
+
+## Open issues
+
+
+
+## Review log
