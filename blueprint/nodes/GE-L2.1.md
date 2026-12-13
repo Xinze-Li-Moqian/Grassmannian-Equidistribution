@@ -1,11 +1,11 @@
 ---
 id: GE-L2.1
 kind: lemma
-status: statement-frozen
+status: sketched
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:23-33 · paper/sections/02-preliminaries.tex:4-24"
 package: measures
 statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D2-radial, GE-D1-flow, GE-D1-base, GE-D1-reverse, GE-D1-metric, GE-D1-sphere]
-proof_inputs: [GE-S2-weak, GE-S2-cont, GE-S2-graph, GE-S2-liouville]
+proof_inputs: [GE-S2-weak, GE-S2-cont, GE-S2-graph, GE-S2-liouville, GE-D1-area, GE-D1-normal]
 owner: unassigned
 interface_version: 1
 difficulty: standard
