@@ -63,3 +63,4 @@ Partial. The cited declarations cover ingredients only.
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_602d5f6d18ac | scope: statement | verdict: pass | campaign/reviews/conclusion-eight-statements.md
