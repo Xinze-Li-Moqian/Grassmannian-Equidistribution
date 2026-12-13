@@ -26,6 +26,8 @@
 - Processed `msg_516a55baded6` (coordinator committed 10 `dynamics` `statement_inputs` edge sets): removed `msg_c7e71c8ce8eb/L1408` from queue (queue is now empty).
 - Processed `msg_8fb021e40eaa` (`Conclusion four-proof acceptance review is active`, `ctx_ddebb33b4bd6`) and `msg_822151c11f93` (`Fourier Lean drafts` at `7b5a39ecc`): logged both for digest.
 - Processed `msg_44b9670f01d9` (`measures` integration manifest `a3ed421f5371`, sha256 `24d884e2...` verified; Batch A `ctx_640927fc2069` & Batch B `ctx_f634db6d161c` acceptance reviews launched): queued #1 for `config-pins` disposition and notified coordinator.
+- Processed `msg_cb2ecfa8b99b` (`Hopf averaged-index statement review is active`, `GE-S6-hopfIndex`, `ctx_c7b20d610662`): logged for digest.
+- Processed `msg_337ad17845d9` (coordinator recorded `measures-integration.json` `config-pins` disposition at `14d7a82a0`): removed `msg_44b9670f01d9` from queue (queue is now empty).
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.

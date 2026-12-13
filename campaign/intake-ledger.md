@@ -3,10 +3,7 @@
 Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 
 ## Queue (coordinator, in order)
-
-| rank | event / msg | package | kind | nodes | age (UTC) | notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | msg_44b9670f01d9 | measures | config-pins disposition | GE-S2-sheet, GE-L2.2, GE-S2-liouville, GE-S2-cont, GE-S2-weak, GE-S2-graph, GE-S2-disint, GE-S2-generator, GE-L2.1 | 2026-12-13T23:16:27+00:00 | `campaign/reviews/measures-integration.json` at `a3ed421f5371` (sha256 `24d884e2...` verified) passes all 14 checks except known `config-pins` defect; acceptance reviews Batch A (`ctx_640927fc2069`) & Batch B (`ctx_f634db6d161c`) active. |
+(Empty.)
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -79,6 +76,8 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_44b9670f01d9`** — From `measures` lead (`ctx_842d321192f9` / `structworker_572a258a-0c04-41a9-92e1-64a8d07256e0`): `[measures] integration manifest recorded and 9-node acceptance reviews launched (Batch A Codex + Batch B Claude)`.
   - **Checks:** `git show a3ed421f5371ec2f7c77ad5cb7cd65a5fd495723:campaign/reviews/measures-integration.json | shasum -a 256` matched `24d884e29a689844a37de3eda8e69c43a8273abcaa50f2a29cc3b3e2eff812c4`.
   - **Action:** Queued #1 for `config-pins` disposition and notified coordinator (`run:run_cef001381d97`). Acceptance reviews Batch A (`ctx_640927fc2069`) & Batch B (`ctx_f634db6d161c`) active.
+- **2026-12-13 `msg_cb2ecfa8b99b`** — From `conclusion` lead (`ctx_58bf1285d338`): `Hopf averaged-index statement review is active` (`GE-S6-hopfIndex` at `8e147bae1346b59262ea713080e803ae77378601`; reviewer `ctx_c7b20d610662` / `task_096ebae5c2cd`, Antigravity Gemini 4 Neon Medium active in `run_e20c634ce13c`). Logged for digest.
+- **2026-12-13 `msg_337ad17845d9`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): `measures-integration.json` `config-pins` disposition recorded at `14d7a82a0`. Removed `msg_44b9670f01d9` from queue (queue now empty).
 
 ## Pending / Open Issues
 (None yet.)
