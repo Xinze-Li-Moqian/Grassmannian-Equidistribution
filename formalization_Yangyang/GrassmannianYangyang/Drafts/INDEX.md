@@ -183,3 +183,16 @@ GE-S3-sequences is the planar saddle statement in diagonal coordinates, applied 
 | GE-S3-transverse | `crossings` | [Analytic.lean](Analytic.lean) |
 
 GE-S3-cone and GE-L3.3 use coordinates of the pushforward pairing, including the positive analytic base density. To compare with scalar coordinates, divide the test by that density as in GE-S3-realize. GE-S3-factor uses the off-axis closure condition supplied by the crossing arcs.
+
+## Main
+
+| Node | Declaration | File |
+| --- | --- | --- |
+| GE-S1-curves | `curves` | [Main.lean](Main.lean) |
+| GE-S1-disk | `diskLimit` | [Main.lean](Main.lean) |
+| GE-S1-even | `evenTests` | [Main.lean](Main.lean) |
+| GE-S1-frame | `halfTurn` | [Main.lean](Main.lean) |
+| GE-S1-generic | `genericBase` | [Main.lean](Main.lean) |
+| GE-S1-smooth | `extendTests` | [Main.lean](Main.lean) |
+
+GE-S1-disk is stated for a measurable framed domain with area-null frontier. Applying it to a smoothly bounded disk requires the boundary-null argument in its Proof (paper/sections/01-introduction.tex:47–53).
