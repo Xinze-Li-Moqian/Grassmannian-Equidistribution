@@ -1,31 +1,31 @@
-# Theorem 1.1 · blueprint draft for adoption
+# Theorem 1.1 · blueprint and adopted constitutional surface
 
-Prepared for the Math Verification coordinator by the mathematical orchestrator, Codex gpt-6.3-astra high, dispatch `ctx_f2436e50323e`. Candidate version 1 uses `formalize-thm11` at `3f0b690`. All paths in this packet are relative to the repository except local links. The campaign lives under `formalization_Yangyang/`. All statuses, packages, interfaces and edges are proposals. The follow-up draft by `ctx_621695412063` includes Lean interfaces and the source-review revisions. No declaration is frozen or independently accepted.
+Prepared for the Math Verification coordinator by the mathematical orchestrator, Codex gpt-6.3-astra high, dispatch `ctx_f2436e50323e`. Candidate version 1 uses `formalize-thm11` at `3f0b690`. All paths in this packet are relative to the repository except local links. The campaign lives under `formalization_Yangyang/`. The follow-up draft by `ctx_621695412063` includes Lean interfaces and the source-review revisions. No declaration is frozen or independently accepted.
 
-**Decision requested.** Adopt or amend the source interpretation and proposed constitutional surface before dual Lean statement review. The largest open part of Theorem 1.1 is the individual-orbit assertion. In particular, the available reduction assumes both persistence of individual orbits and selection at nearby metrics. A separate topological case split is needed because §5 assumes negative Euler characteristic.
+**Review scope.** The source re-check passed at `66dfba71d`. The coordinator adopted the 27 declarations below for dual Lean statement review. The largest open part of Theorem 1.1 is the individual-orbit assertion. In particular, the available reduction assumes both persistence of individual orbits and selection at nearby metrics. A separate topological case split is needed because §5 assumes negative Euler characteristic.
 
 ## Coverage and editions
 
-The [source inventory](inventory.json) has 536 rows, including 78 explicit exclusions. Multiple rows can point to the same result. Each of the 33 Overleaf result environments has one primary node, including Definition 1.1 with its own counter, Remark 6.2 and the unnumbered local lemma. The remaining entries describe definitions, substantive steps and literature dependencies. Display labels, individual citations, editorial placeholders and contextual material have separate inventory entries. The file records the edition hashes and leaves formal adoption pending.
+The [source inventory](inventory.json) has 536 rows, including 78 explicit exclusions. Multiple rows can point to the same result. Each of the 33 Overleaf result environments has one primary node, including Definition 1.1 with its own counter, Remark 6.2 and the unnumbered local lemma. The remaining entries describe definitions, substantive steps and literature dependencies. Display labels, individual citations, editorial placeholders and contextual material have separate inventory entries. The file records the edition hashes and the source review verdict.
 
 | Overleaf grouping | Nodes | Constitutional | Specified | External | On path to 1.1 |
 | --- | --- | --- | --- | --- | --- |
-| §1 | 35 | 24 | 24 | 0 | 26 |
-| §2 | 50 | 5 | 5 | 3 | 50 |
+| §1 | 35 | 19 | 24 | 0 | 25 |
+| §2 | 50 | 3 | 5 | 3 | 48 |
 | §3 | 43 | 1 | 1 | 0 | 43 |
 | §4 | 41 | 1 | 1 | 1 | 41 |
 | §5 | 29 | 2 | 2 | 0 | 25 |
 | §6 | 22 | 1 | 2 | 1 | 11 |
 | Additional literature | 16 | 0 | 0 | 16 | 15 |
-| Total | 236 | 34 | 35 | 21 | 211 |
+| Total | 236 | 27 | 35 | 21 | 208 |
 
 Overleaf gives the current labels and numbering. Use the reference edition for proofs and preserve strict local distinctions. The reference statements at paper/sections/01-introduction.tex:142–170 are now Theorems 1.3 and 1.4. Corollary 1.2 has only the supplementary audit argument. The local elliptic-cycle lemma moves from §2 to §3. The two editions give different meanings to u and different content to the Herglotz display label. The issue register below identifies the corresponding intervals. The inventory locates all 34 editorial placeholders in §§1–6.
 
 The audit `audit/G1_INDEPENDENT.md` was consulted and is superseded for these steps by the reference edition at §2 lines 140–247 and §3 lines 208–329. Its hash is pinned in the inventory.
 
-## Proposed constitutional surface
+## Constitutional surface
 
-The original 34 candidates remain flagged pending adoption. The narrowed proposal keeps all nine statements and 18 definitions. The table of 25 definitions below retains the original candidates and statement edges for review. The closing corollary is an additional public claim about exact vectors, outside the proof of 1.1. Distinct traces occur in 1.4 alone. No orientation is assumed for the main statements.
+The adopted surface contains nine statements and 18 definitions. Each node’s statement inputs match the direct campaign imports of its Lean module. The closing corollary is an additional public claim about exact vectors, outside the proof of 1.1. Distinct traces occur in 1.4 alone. No orientation is assumed for the main statements.
 
 | Statement | Role | Proposed package |
 | --- | --- | --- |
@@ -39,43 +39,43 @@ The original 34 candidates remain flagged pending adoption. The narrowed proposa
 | [GE-S6-empty](nodes/GE-S6-empty.md) | The remaining χ ≥ 0 case | `conclusion` |
 | [GE-C1.2](nodes/GE-C1.2.md) | Downstream closing corollary with the initial vector fixed | `closing` |
 
-### Draft declaration index
+### Declaration index in dependency order
 
 Names are in `GrassmannianYangyang`. Each file under `GrassmannianYangyang/Frozen/` contains a single declaration. The nine theorem bodies remain open. The abbreviations preserve the upstream definitions and scoped instances.
 
 | Node | Declaration | File and line | Provenance |
 | --- | --- | --- | --- |
 | [GE-D1-metric](nodes/GE-D1-metric.md) | `SmoothMetric` | [Geometry/SmoothMetric.lean:16](../GrassmannianYangyang/Frozen/Geometry/SmoothMetric.lean#L16) | Reused |
-| [GE-D1-sphere](nodes/GE-D1-sphere.md) | `UnitSphere` | [Geometry/UnitSphere.lean:17](../GrassmannianYangyang/Frozen/Geometry/UnitSphere.lean#L17) | Reused |
-| [GE-D1-flow](nodes/GE-D1-flow.md) | `geodesicFlow` | [Geometry/GeodesicFlow.lean:17](../GrassmannianYangyang/Frozen/Geometry/GeodesicFlow.lean#L17) | Reused |
-| [GE-D1-orbit](nodes/GE-D1-orbit.md) | `MarkedOrbit` | [Geometry/MarkedOrbit.lean:17](../GrassmannianYangyang/Frozen/Geometry/MarkedOrbit.lean#L17) | Reused |
 | [GE-D1-lines](nodes/GE-D1-lines.md) | `TangentLines` | [Geometry/TangentLines.lean:17](../GrassmannianYangyang/Frozen/Geometry/TangentLines.lean#L17) | Reused |
-| [GE-D1-line](nodes/GE-D1-line.md) | `lineProjection` | [Geometry/LineProjection.lean:18](../GrassmannianYangyang/Frozen/Geometry/LineProjection.lean#L18) | Reused |
-| [GE-D1-base](nodes/GE-D1-base.md) | `baseProjection` | [Geometry/BaseProjection.lean:17](../GrassmannianYangyang/Frozen/Geometry/BaseProjection.lean#L17) | Reused |
-| [GE-D1-reverse](nodes/GE-D1-reverse.md) | `reversal` | [Geometry/Reversal.lean:17](../GrassmannianYangyang/Frozen/Geometry/Reversal.lean#L17) | Reused |
-| [GE-D1-region](nodes/GE-D1-region.md) | `NoConjugatePoints` | [Geometry/NoConjugatePoints.lean:18](../GrassmannianYangyang/Frozen/Geometry/NoConjugatePoints.lean#L18) | Reused |
 | [GE-D1-normal](nodes/GE-D1-normal.md) | `areaProbability` | [Geometry/AreaProbability.lean:17](../GrassmannianYangyang/Frozen/Geometry/AreaProbability.lean#L17) | Reused |
+| [GE-D1-sphere](nodes/GE-D1-sphere.md) | `UnitSphere` | [Geometry/UnitSphere.lean:17](../GrassmannianYangyang/Frozen/Geometry/UnitSphere.lean#L17) | Reused |
+| [GE-D1-base](nodes/GE-D1-base.md) | `baseProjection` | [Geometry/BaseProjection.lean:17](../GrassmannianYangyang/Frozen/Geometry/BaseProjection.lean#L17) | Reused |
+| [GE-D1-flow](nodes/GE-D1-flow.md) | `geodesicFlow` | [Geometry/GeodesicFlow.lean:17](../GrassmannianYangyang/Frozen/Geometry/GeodesicFlow.lean#L17) | Reused |
+| [GE-D1-line](nodes/GE-D1-line.md) | `lineProjection` | [Geometry/LineProjection.lean:18](../GrassmannianYangyang/Frozen/Geometry/LineProjection.lean#L18) | Reused |
 | [GE-D1-liouville](nodes/GE-D1-liouville.md) | `liouville` | [Geometry/Liouville.lean:19](../GrassmannianYangyang/Frozen/Geometry/Liouville.lean#L19) | Reused |
 | [GE-D1-law](nodes/GE-D1-law.md) | `lineProbability` | [Geometry/LineProbability.lean:20](../GrassmannianYangyang/Frozen/Geometry/LineProbability.lean#L20) | Reused |
-| [GE-D1-admissible](nodes/GE-D1-admissible.md) | `admissible` | [Geometry/Admissible.lean:22](../GrassmannianYangyang/Frozen/Geometry/Admissible.lean#L22) | Reused |
+| [GE-D1-orbit](nodes/GE-D1-orbit.md) | `MarkedOrbit` | [Geometry/MarkedOrbit.lean:17](../GrassmannianYangyang/Frozen/Geometry/MarkedOrbit.lean#L17) | Reused |
 | [GE-D1-projected](nodes/GE-D1-projected.md) | `ProjectedEquidistributed` | [Geometry/ProjectedEquidistributed.lean:17](../GrassmannianYangyang/Frozen/Geometry/ProjectedEquidistributed.lean#L17) | Reused |
+| [GE-D1-region](nodes/GE-D1-region.md) | `NoConjugatePoints` | [Geometry/NoConjugatePoints.lean:18](../GrassmannianYangyang/Frozen/Geometry/NoConjugatePoints.lean#L18) | Reused |
+| [GE-D1-reverse](nodes/GE-D1-reverse.md) | `reversal` | [Geometry/Reversal.lean:17](../GrassmannianYangyang/Frozen/Geometry/Reversal.lean#L17) | Reused |
+| [GE-D1-admissible](nodes/GE-D1-admissible.md) | `admissible` | [Geometry/Admissible.lean:22](../GrassmannianYangyang/Frozen/Geometry/Admissible.lean#L22) | Reused |
 | [GE-D1-sym](nodes/GE-D1-sym.md) | `symmetrizedOrbit` | [Geometry/SymmetrizedOrbit.lean:18](../GrassmannianYangyang/Frozen/Geometry/SymmetrizedOrbit.lean#L18) | Reused |
 | [GE-D2-radial](nodes/GE-D2-radial.md) | `radial` | [Geometry/Radial.lean:17](../GrassmannianYangyang/Frozen/Geometry/Radial.lean#L17) | Reused |
 | [GE-D2-ref](nodes/GE-D2-ref.md) | `referenceOrbit` | [Geometry/ReferenceOrbit.lean:20](../GrassmannianYangyang/Frozen/Geometry/ReferenceOrbit.lean#L20) | Reused |
 | [GE-D4-chi](nodes/GE-D4-chi.md) | `surfaceEuler` | [Geometry/SurfaceEuler.lean:16](../GrassmannianYangyang/Frozen/Geometry/SurfaceEuler.lean#L16) | New |
-| [GE-T1.1](nodes/GE-T1.1.md) | `theorem11` | [Paper/Theorem11.lean:24](../GrassmannianYangyang/Frozen/Paper/Theorem11.lean#L24) | Adapted |
-| [GE-T1.3](nodes/GE-T1.3.md) | `theorem13` | [Paper/Theorem13.lean:27](../GrassmannianYangyang/Frozen/Paper/Theorem13.lean#L27) | Adapted |
-| [GE-T1.4](nodes/GE-T1.4.md) | `theorem14` | [Paper/Theorem14.lean:24](../GrassmannianYangyang/Frozen/Paper/Theorem14.lean#L24) | Adapted |
-| [GE-P3.5](nodes/GE-P3.5.md) | `proposition35` | [Paper/Proposition35.lean:20](../GrassmannianYangyang/Frozen/Paper/Proposition35.lean#L20) | Adapted |
 | [GE-P5.3](nodes/GE-P5.3.md) | `proposition53` | [Paper/Proposition53.lean:24](../GrassmannianYangyang/Frozen/Paper/Proposition53.lean#L24) | Adapted |
 | [GE-S2-closed](nodes/GE-S2-closed.md) | `closedNoConjugate` | [Paper/ClosedNoConjugate.lean:17](../GrassmannianYangyang/Frozen/Paper/ClosedNoConjugate.lean#L17) | Adapted |
-| [GE-S5-move](nodes/GE-S5-move.md) | `orbitPersistence` | [Paper/OrbitPersistence.lean:21](../GrassmannianYangyang/Frozen/Paper/OrbitPersistence.lean#L21) | Adapted |
+| [GE-P3.5](nodes/GE-P3.5.md) | `proposition35` | [Paper/Proposition35.lean:20](../GrassmannianYangyang/Frozen/Paper/Proposition35.lean#L20) | Adapted |
 | [GE-S6-empty](nodes/GE-S6-empty.md) | `emptyInteriorOfNonnegativeEuler` | [Paper/EmptyInteriorOfNonnegativeEuler.lean:17](../GrassmannianYangyang/Frozen/Paper/EmptyInteriorOfNonnegativeEuler.lean#L17) | New |
+| [GE-S5-move](nodes/GE-S5-move.md) | `orbitPersistence` | [Paper/OrbitPersistence.lean:21](../GrassmannianYangyang/Frozen/Paper/OrbitPersistence.lean#L21) | Adapted |
+| [GE-T1.3](nodes/GE-T1.3.md) | `theorem13` | [Paper/Theorem13.lean:27](../GrassmannianYangyang/Frozen/Paper/Theorem13.lean#L27) | Adapted |
+| [GE-T1.4](nodes/GE-T1.4.md) | `theorem14` | [Paper/Theorem14.lean:24](../GrassmannianYangyang/Frozen/Paper/Theorem14.lean#L24) | Adapted |
+| [GE-T1.1](nodes/GE-T1.1.md) | `theorem11` | [Paper/Theorem11.lean:24](../GrassmannianYangyang/Frozen/Paper/Theorem11.lean#L24) | Adapted |
 | [GE-C1.2](nodes/GE-C1.2.md) | `corollary12` | [Paper/Corollary12.lean:18](../GrassmannianYangyang/Frozen/Paper/Corollary12.lean#L18) | Adapted |
 
-### Definitions proposed for deferral
+### Deferred definitions
 
-These are upstream implementation details or proof bridges. Before freezing, the coordinator should align the candidate statement edges with the imported interfaces. An unchanged edge still requires its input to freeze first.
+These seven nodes remain available for upstream implementation details or proof bridges. No declaration on the constitutional surface imports them.
 
 | Candidate | Reason |
 | --- | --- |
@@ -87,33 +87,26 @@ These are upstream implementation details or proof bridges. Before freezing, the
 | GE-D2-normalize | Normalization on the entire tangent bundle is an implementation detail of radial transport. |
 | GE-D2-map | The radial homeomorphism already specifies the map on the unit sphere. |
 
-### Original candidate definitions
+### Constitutional definitions
 
 | Definition | Meaning | Direct statement inputs |
 | --- | --- | --- |
 | [GE-D1-admissible](nodes/GE-D1-admissible.md) | Definition 1.1 · Admissible probabilities | [GE-D1-flow](nodes/GE-D1-flow.md), [GE-D1-reverse](nodes/GE-D1-reverse.md), [GE-D1-base](nodes/GE-D1-base.md), [GE-D1-normal](nodes/GE-D1-normal.md), [GE-D1-sphere](nodes/GE-D1-sphere.md) |
-| [GE-D1-angle](nodes/GE-D1-angle.md) | Uniform conditional direction | [GE-D1-sphere](nodes/GE-D1-sphere.md) |
-| [GE-D1-area](nodes/GE-D1-area.md) | Riemannian area | [GE-D1-metric](nodes/GE-D1-metric.md) |
 | [GE-D1-base](nodes/GE-D1-base.md) | Footpoint projection | [GE-D1-sphere](nodes/GE-D1-sphere.md) |
-| [GE-D1-curve](nodes/GE-D1-curve.md) | Closed unit-speed geodesic | [GE-D1-metric](nodes/GE-D1-metric.md) |
 | [GE-D1-flow](nodes/GE-D1-flow.md) | Geodesic flow | [GE-D1-sphere](nodes/GE-D1-sphere.md) |
-| [GE-D1-jacobi](nodes/GE-D1-jacobi.md) | Conjugacy along a complete geodesic | [GE-D1-metric](nodes/GE-D1-metric.md) |
 | [GE-D1-law](nodes/GE-D1-law.md) | Grassmannian probability | [GE-D1-liouville](nodes/GE-D1-liouville.md), [GE-D1-line](nodes/GE-D1-line.md), [GE-D1-lines](nodes/GE-D1-lines.md) |
 | [GE-D1-line](nodes/GE-D1-line.md) | Tangent-line map | [GE-D1-sphere](nodes/GE-D1-sphere.md), [GE-D1-lines](nodes/GE-D1-lines.md) |
 | [GE-D1-lines](nodes/GE-D1-lines.md) | Unoriented line bundle | [GE-D1-metric](nodes/GE-D1-metric.md) |
-| [GE-D1-liouville](nodes/GE-D1-liouville.md) | Liouville probability | [GE-D1-angle](nodes/GE-D1-angle.md), [GE-D1-normal](nodes/GE-D1-normal.md), [GE-D1-sphere](nodes/GE-D1-sphere.md) |
+| [GE-D1-liouville](nodes/GE-D1-liouville.md) | Liouville probability | [GE-D1-normal](nodes/GE-D1-normal.md), [GE-D1-sphere](nodes/GE-D1-sphere.md) |
 | [GE-D1-metric](nodes/GE-D1-metric.md) | Smooth metrics and smooth topology | — |
-| [GE-D1-normal](nodes/GE-D1-normal.md) | Normalized area | [GE-D1-area](nodes/GE-D1-area.md) |
-| [GE-D1-orbit](nodes/GE-D1-orbit.md) | Marked periodic trajectory | [GE-D1-flow](nodes/GE-D1-flow.md), [GE-D1-sphere](nodes/GE-D1-sphere.md) |
-| [GE-D1-orbitLaw](nodes/GE-D1-orbitLaw.md) | Oriented orbital probability | [GE-D1-orbit](nodes/GE-D1-orbit.md) |
+| [GE-D1-normal](nodes/GE-D1-normal.md) | Normalized area | [GE-D1-metric](nodes/GE-D1-metric.md) |
+| [GE-D1-orbit](nodes/GE-D1-orbit.md) | Marked periodic trajectory | [GE-D1-flow](nodes/GE-D1-flow.md) |
 | [GE-D1-projected](nodes/GE-D1-projected.md) | Cumulative projected equidistribution | [GE-D1-orbit](nodes/GE-D1-orbit.md) |
-| [GE-D1-region](nodes/GE-D1-region.md) | No conjugate points and metric regions | [GE-D1-flow](nodes/GE-D1-flow.md), [GE-D1-base](nodes/GE-D1-base.md), [GE-D1-jacobi](nodes/GE-D1-jacobi.md) |
+| [GE-D1-region](nodes/GE-D1-region.md) | No conjugate points and metric regions | [GE-D1-flow](nodes/GE-D1-flow.md), [GE-D1-base](nodes/GE-D1-base.md) |
 | [GE-D1-reverse](nodes/GE-D1-reverse.md) | Velocity reversal | [GE-D1-sphere](nodes/GE-D1-sphere.md) |
 | [GE-D1-sphere](nodes/GE-D1-sphere.md) | Unit tangent bundle | [GE-D1-metric](nodes/GE-D1-metric.md) |
-| [GE-D1-sym](nodes/GE-D1-sym.md) | Symmetrized orbital probability | [GE-D1-orbitLaw](nodes/GE-D1-orbitLaw.md), [GE-D1-reverse](nodes/GE-D1-reverse.md), [GE-D1-orbit](nodes/GE-D1-orbit.md) |
-| [GE-D2-map](nodes/GE-D2-map.md) | Radial rescaling on spheres | [GE-D2-normalize](nodes/GE-D2-normalize.md), [GE-D1-sphere](nodes/GE-D1-sphere.md) |
-| [GE-D2-normalize](nodes/GE-D2-normalize.md) | Radial vector normalization | [GE-D1-metric](nodes/GE-D1-metric.md) |
-| [GE-D2-radial](nodes/GE-D2-radial.md) | Reference identification | [GE-D2-map](nodes/GE-D2-map.md), [GE-D1-sphere](nodes/GE-D1-sphere.md) |
+| [GE-D1-sym](nodes/GE-D1-sym.md) | Symmetrized orbital probability | [GE-D1-reverse](nodes/GE-D1-reverse.md), [GE-D1-orbit](nodes/GE-D1-orbit.md) |
+| [GE-D2-radial](nodes/GE-D2-radial.md) | Reference identification | [GE-D1-sphere](nodes/GE-D1-sphere.md) |
 | [GE-D2-ref](nodes/GE-D2-ref.md) | Orbital law on a fixed unit bundle | [GE-D2-radial](nodes/GE-D2-radial.md), [GE-D1-sym](nodes/GE-D1-sym.md), [GE-D1-orbit](nodes/GE-D1-orbit.md) |
 | [GE-D4-chi](nodes/GE-D4-chi.md) | Euler characteristic of the surface | — |
 
@@ -358,9 +351,9 @@ P and O with a section number stand for the matching reference and Overleaf sect
 
 ## Checks and file list
 
-The structural checker `check_blueprint.py --root blueprint --lean` exits successfully. Its warnings flag pending mathematical doubts. The prior source review covered the earlier draft. These edits and the Lean statements still require independent review.
+The structural checker `check_blueprint.py --root blueprint --lean` exits successfully. Its warnings flag pending mathematical doubts. The source re-check passed. Dual Lean statement review remains pending.
 
-The inventory SHA-256 is `9a316af73d8573ffa4bef13c2d75a0ef7ae41641254aae2cc0220a17ecc05f1b`. The manifest records this revision's node bytes. The package names are proposals for attribution and planning only.
+The inventory SHA-256 is `0b79fe54d96d1ada93e4f88bc9e41d4a88f3ca509f7d7545fe9374046750a021`. The manifest records this revision's node bytes. The package names are proposals for attribution and planning only.
 
 | File | Package | Code | SHA-256 |
 | --- | --- | --- | --- |
@@ -368,33 +361,33 @@ The inventory SHA-256 is `9a316af73d8573ffa4bef13c2d75a0ef7ae41641254aae2cc0220a
 | [nodes/GE-C3.2.md](nodes/GE-C3.2.md) | support | C | `ed932937e31adbe3b2bbedb8077590c2af6aaae7b85bf1b55fac835ae0053663` |
 | [nodes/GE-C6.1.md](nodes/GE-C6.1.md) | special | O | `afdd616b72bcadc98234156ba785e3f84eb008d220f7ae4a3203aeb2e5bc1d9a` |
 | [nodes/GE-D1-admissible.md](nodes/GE-D1-admissible.md) | geometry | D | `46096906fd7562d581920d1bb70ef6153d0ddcf58b9e09a851511315c34d0f88` |
-| [nodes/GE-D1-angle.md](nodes/GE-D1-angle.md) | geometry | D | `79546c1aa4ec2b891d073ace9b4504c55529fe51622760186731ecf3a4edd6fb` |
-| [nodes/GE-D1-area.md](nodes/GE-D1-area.md) | geometry | D | `3d79be9a01175a08c1fdcae504821b49cc3b96893c3df92eee6066aac1f30a1d` |
+| [nodes/GE-D1-angle.md](nodes/GE-D1-angle.md) | geometry | D | `09b25562d87f6aa245ff7dea851ee79d1b7bffbc71dedcd5e30e9f8d472253e5` |
+| [nodes/GE-D1-area.md](nodes/GE-D1-area.md) | geometry | D | `492dba53481d5919ab7e97f1a8faeefca2fd592b9a3060a02a02ad9d2ba13b62` |
 | [nodes/GE-D1-base.md](nodes/GE-D1-base.md) | geometry | D | `605988f011f0c30c6c6315a6803580da97466d9eecde02a244c0033b4957ad93` |
-| [nodes/GE-D1-curve.md](nodes/GE-D1-curve.md) | geometry | D | `f9d8177a9d8eb63b52e837b46b6c146064bb9106637f301c0a205303aa88d3e2` |
+| [nodes/GE-D1-curve.md](nodes/GE-D1-curve.md) | geometry | D | `2baef0640ce6d0810c19fdce3022303a1999844aa6c19fd8c1293c75dcc9e8d8` |
 | [nodes/GE-D1-flow.md](nodes/GE-D1-flow.md) | geometry | D | `c24386fb759ecb9f86439f87dd212152b55c1a33ef4b4d41bb63a3e4ecfc93eb` |
-| [nodes/GE-D1-jacobi.md](nodes/GE-D1-jacobi.md) | geometry | D | `83d8e6e1ec8e466811e789d8a812133d3d5e78f8b4636b4b602ee970b1f6c8c7` |
+| [nodes/GE-D1-jacobi.md](nodes/GE-D1-jacobi.md) | geometry | D | `7dcdcc1e1a2ba1b1b45f36d990aef91ddf6d54d39460e90f3f165501389038a5` |
 | [nodes/GE-D1-law.md](nodes/GE-D1-law.md) | geometry | D | `1abf436117c9e9e9e78f48b248fe446cf2fcafa7433a89fe1dad6dadf611b6c7` |
 | [nodes/GE-D1-line.md](nodes/GE-D1-line.md) | geometry | D | `df12459766d06879cb01aeb4f842a11779d9221b44728d0a1297cb42a05cad5c` |
 | [nodes/GE-D1-lines.md](nodes/GE-D1-lines.md) | geometry | D | `ad8b830ce22f02de9a05c13baed5e773aa29af231a9c2134ea0e386c70243570` |
-| [nodes/GE-D1-liouville.md](nodes/GE-D1-liouville.md) | geometry | D | `44d2cc00fce76dd082c625e1badf5ca08bfdd485a23aa6ada36d4ce4f16a9123` |
+| [nodes/GE-D1-liouville.md](nodes/GE-D1-liouville.md) | geometry | D | `30590f92dd371d6b0a0eb1180c2ff6eda57b8f70ffb99b1119cfc0f54ffedc49` |
 | [nodes/GE-D1-metric.md](nodes/GE-D1-metric.md) | geometry | D | `c6f13ea587c026d0f655a2a1caec8a3e4acedd62ea38ac61ea6c99b4dcaa6638` |
-| [nodes/GE-D1-normal.md](nodes/GE-D1-normal.md) | geometry | D | `b92cb6261add5afd36e2c7aca13d97355d50750e527cce22ee91a04d7ef26c9b` |
-| [nodes/GE-D1-orbit.md](nodes/GE-D1-orbit.md) | geometry | U | `e4e6fa4a8cb496d237ec710d2353949f4b31bf37076847310db84b6e8bac8837` |
-| [nodes/GE-D1-orbitLaw.md](nodes/GE-D1-orbitLaw.md) | geometry | D | `c18cfa6fa9b6d9d43a05338986ad7025905229bb682ded8caad00f0c39476aa8` |
+| [nodes/GE-D1-normal.md](nodes/GE-D1-normal.md) | geometry | D | `22abe318654cae30ba9eebd77601976d024236e0ccf01903edd8205219b91b02` |
+| [nodes/GE-D1-orbit.md](nodes/GE-D1-orbit.md) | geometry | U | `040858d66b34dccfae81d6058a47d73b2ce018dd355d39dfcbffd7b80062dd0a` |
+| [nodes/GE-D1-orbitLaw.md](nodes/GE-D1-orbitLaw.md) | geometry | D | `9af43d253e365ee0ebc485c21a71a3f5aac829f13ecfc2641f74d690b23a41f1` |
 | [nodes/GE-D1-projected.md](nodes/GE-D1-projected.md) | geometry | D | `ba7102b71499e04ebecf8e768ea6a678c2740f066a96cd08ef52a282397525bf` |
-| [nodes/GE-D1-region.md](nodes/GE-D1-region.md) | geometry | D | `c9d0f20fb6d63379a427e68870c410133a5579a25b863bb13c35d26ada1328f3` |
+| [nodes/GE-D1-region.md](nodes/GE-D1-region.md) | geometry | D | `ccdc3cc84fed84d41d7519bf4841ce149fa4f1931ee3fa2fdb2ff9c128a7b6dc` |
 | [nodes/GE-D1-reverse.md](nodes/GE-D1-reverse.md) | geometry | D | `343b5664528acd83a55ab1cdfda3f1e7afb314cf49218c9960c6dcf02c5a44eb` |
 | [nodes/GE-D1-sphere.md](nodes/GE-D1-sphere.md) | geometry | D | `a55184172fa0b2c30e3f31bedcf617b5b7e388b3f912a5697b9bab2c56b6616a` |
-| [nodes/GE-D1-sym.md](nodes/GE-D1-sym.md) | geometry | D | `b44137b0624c2f501e6e2bf3c3180176dd2b2585fe8925fb07ce74acc43e0e38` |
+| [nodes/GE-D1-sym.md](nodes/GE-D1-sym.md) | geometry | D | `43b4c0ae0343b17e40397563e4edfdb625d500211acf7c3b1fa697a28f8842c3` |
 | [nodes/GE-D2-KS.md](nodes/GE-D2-KS.md) | dynamics | D | `f6588fc2bd00688f48afc6999aa260057dc5ea12bef64aa61d0c17bf0536c0fc` |
 | [nodes/GE-D2-cover.md](nodes/GE-D2-cover.md) | measures | D | `f88eb432475e8b857c9d791cb71cacd7de29e113edf07da339f5b7cab0205c11` |
 | [nodes/GE-D2-index.md](nodes/GE-D2-index.md) | jacobi | D | `2ef2e7b4b350bbbe4f3df1f2c34e96c44c005bcf343bd1d683087635e563e772` |
 | [nodes/GE-D2-jet.md](nodes/GE-D2-jet.md) | dynamics | D | `395d546a4f5bcbd4b343861032ff828707e004c5157d8ac280dc4c34ba7d26c3` |
-| [nodes/GE-D2-map.md](nodes/GE-D2-map.md) | geometry | D | `149ce73fa0031a60a619bdf51aa97643f33a9b96a7a75007c89d6ca7295cc25a` |
+| [nodes/GE-D2-map.md](nodes/GE-D2-map.md) | geometry | D | `953005bd04fe72cf3c4f0378e2305f38b9b23388019f8168657822fce9f5946f` |
 | [nodes/GE-D2-mode.md](nodes/GE-D2-mode.md) | fourier | D | `af469c813e36e5c5d047c7cbeb6cb679e21a6404b6a1f3ee75a251f2a196a102` |
-| [nodes/GE-D2-normalize.md](nodes/GE-D2-normalize.md) | geometry | D | `be3725b17d5da4f10d775f7e730f1460ca670eab41a50a61df6c57712b5c961a` |
-| [nodes/GE-D2-radial.md](nodes/GE-D2-radial.md) | geometry | D | `0502a0dd1bb57f5c7d6b547d5ed3f7af23a6b6ec52fede78f56140673ee03bd0` |
+| [nodes/GE-D2-normalize.md](nodes/GE-D2-normalize.md) | geometry | D | `e735bf0639a8db37eeb4cafb776b1b85bff6f41c8543e03347c8d3bb75a1283c` |
+| [nodes/GE-D2-radial.md](nodes/GE-D2-radial.md) | geometry | D | `6239468a303c4a52a4c5e5200168d7a5261840e9db0b275d63fa918da9ca4e27` |
 | [nodes/GE-D2-ref.md](nodes/GE-D2-ref.md) | geometry | D | `a518bd610205b349a19c10fcea13968eb6fea4128bd8ce0ad4a4c2d338f8e915` |
 | [nodes/GE-D2-return.md](nodes/GE-D2-return.md) | dynamics | D | `9e55e614b996d0eefe63c7df3fc8473e83a8dc77d4253a33bbf9f63103518cdc` |
 | [nodes/GE-D2-wave.md](nodes/GE-D2-wave.md) | fourier | D | `e481213e0a2e460c9c87b9a0b4424435ac30c8aa061394aaf3b8e54af038834a` |
@@ -561,7 +554,7 @@ The inventory SHA-256 is `9a316af73d8573ffa4bef13c2d75a0ef7ae41641254aae2cc0220a
 | [nodes/GE-S6-GB.md](nodes/GE-S6-GB.md) | conclusion | X | `7544e91e4335e50a6f36a6d8f66c185cb1fa10b139f073336c0a7237517ce154` |
 | [nodes/GE-S6-Hopf.md](nodes/GE-S6-Hopf.md) | conclusion | O | `34154e3dc38998cc65d17f04d055ab6f2708b9dfb40f020f870c92ba0a2cfdac` |
 | [nodes/GE-S6-O.md](nodes/GE-S6-O.md) | conclusion | R | `46032b1180c809fe9447f961d6cd9183b7d1a3fd8399fa0b0d66beefdd092649` |
-| [nodes/GE-S6-average.md](nodes/GE-S6-average.md) | conclusion | V | `6901723c0d132270f59e133f0fa9a03758067e7701ce4669a40f62e64a1a1d00` |
+| [nodes/GE-S6-average.md](nodes/GE-S6-average.md) | conclusion | V | `ba82e2b19afad4650a804a34b2a15e69e48f1ed9b7bf2382e93f1ad8e2afc5e8` |
 | [nodes/GE-S6-convex.md](nodes/GE-S6-convex.md) | special | O | `aea5bd7980d6f699c3ba1c2387ed199de28456d06d1a424e72d739bdf487c1bf` |
 | [nodes/GE-S6-dense.md](nodes/GE-S6-dense.md) | conclusion | V | `e64c8f0657d7f1005004f5e6372fbdd10d2be5b5229359cb5c143ad3bcd855a9` |
 | [nodes/GE-S6-empty.md](nodes/GE-S6-empty.md) | conclusion | O | `9d0b8633e352161902735ef13a91fe337a7663aa38742a4c529b670b0a748cee` |
@@ -577,7 +570,7 @@ The inventory SHA-256 is `9a316af73d8573ffa4bef13c2d75a0ef7ae41641254aae2cc0220a
 | [nodes/GE-S6-spec.md](nodes/GE-S6-spec.md) | special | O | `704e8014765839a01123b0eb0fce965c34c254a06cbb2a3023d70d34456b22c4` |
 | [nodes/GE-S6-sphere.md](nodes/GE-S6-sphere.md) | special | O | `b918b309af58d856ed0134445f42b2536d89040b1656f19afbaba0e822ec0209` |
 | [nodes/GE-S6-sum.md](nodes/GE-S6-sum.md) | conclusion | V | `5972bf5f3f9dedc257b3533f06289c45ce5e53fabd51755ae440144fc4675792` |
-| [nodes/GE-T1.1.md](nodes/GE-T1.1.md) | main | R | `14404b1b3a8d4e8ae3c81b7a0e23f2a5ad50f3c7986b020cc40264d71ad7b331` |
+| [nodes/GE-T1.1.md](nodes/GE-T1.1.md) | main | R | `510abe6a76128e3c576c502fd17bf611be043a57fc6b481247cc6e77fd64248b` |
 | [nodes/GE-T1.3.md](nodes/GE-T1.3.md) | main | C | `bc90721909ae42682d1ea819c5f79f84da83b0cdcb6d8567cd7d62775c3c78a1` |
 | [nodes/GE-T1.4.md](nodes/GE-T1.4.md) | main | R | `aa16daf8b204cc609a633f25599a31652c37a5d68452fbd5fb01c214eb313a16` |
 | [nodes/GE-T2.10.md](nodes/GE-T2.10.md) | literature | X | `78a59e79cc4bbe06404c3201f1c40d7b3c9a16e12cd68ae83eddbbe38f129cdc` |

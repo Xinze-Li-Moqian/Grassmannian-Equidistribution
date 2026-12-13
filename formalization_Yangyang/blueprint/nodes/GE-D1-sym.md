@@ -4,7 +4,7 @@ kind: definition
 status: statement-specified
 source: "§1 eq:orbital (overleaf/sections/01-introduction.tex:106) · overleaf/sections/01-introduction.tex:104-111 · paper/sections/01-introduction.tex:154-161"
 package: geometry
-statement_inputs: [GE-D1-orbitLaw, GE-D1-reverse, GE-D1-orbit]
+statement_inputs: [GE-D1-reverse, GE-D1-orbit]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -24,7 +24,7 @@ Average the oriented probability and its image by velocity reversal with weights
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
-See [GE-D1-orbitLaw](GE-D1-orbitLaw.md), [GE-D1-reverse](GE-D1-reverse.md), [GE-D1-orbit](GE-D1-orbit.md).
+See [GE-D1-reverse](GE-D1-reverse.md), [GE-D1-orbit](GE-D1-orbit.md).
 
 ## Proof
 

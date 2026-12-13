@@ -4,7 +4,7 @@ kind: definition
 status: statement-specified
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:9-23 · paper/sections/01-introduction.tex:15-28"
 package: geometry
-statement_inputs: [GE-D1-angle, GE-D1-normal, GE-D1-sphere]
+statement_inputs: [GE-D1-normal, GE-D1-sphere]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -24,7 +24,7 @@ Take the mixture of the uniform conditional direction over normalized area. In l
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
-See [GE-D1-angle](GE-D1-angle.md), [GE-D1-normal](GE-D1-normal.md), [GE-D1-sphere](GE-D1-sphere.md).
+See [GE-D1-normal](GE-D1-normal.md), [GE-D1-sphere](GE-D1-sphere.md).
 
 ## Proof
 

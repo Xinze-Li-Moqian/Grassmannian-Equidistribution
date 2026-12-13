@@ -11,7 +11,7 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
-constitutional: true
+constitutional: false
 ---
 
 # GE-D1-area: Riemannian area

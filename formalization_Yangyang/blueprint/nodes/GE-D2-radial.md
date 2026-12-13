@@ -4,7 +4,7 @@ kind: definition
 status: statement-specified
 source: "§2 sec:measures (overleaf/sections/02-preliminaries.tex:3) · overleaf/sections/02-preliminaries.tex:18-21 · paper/sections/02-preliminaries.tex:4-9"
 package: geometry
-statement_inputs: [GE-D2-map, GE-D1-sphere]
+statement_inputs: [GE-D1-sphere]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -24,7 +24,7 @@ The radial homeomorphism from g to h has inverse obtained by exchanging the metr
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
-See [GE-D2-map](GE-D2-map.md), [GE-D1-sphere](GE-D1-sphere.md).
+See [GE-D1-sphere](GE-D1-sphere.md).
 
 ## Proof
 

@@ -4,7 +4,7 @@ kind: definition
 status: statement-specified
 source: "§1 eq:regions (overleaf/sections/01-introduction.tex:67) · overleaf/sections/01-introduction.tex:66-73 · overleaf/sections/02-preliminaries.tex:64-73 · paper/sections/01-introduction.tex:131-140"
 package: geometry
-statement_inputs: [GE-D1-flow, GE-D1-base, GE-D1-jacobi]
+statement_inputs: [GE-D1-flow, GE-D1-base]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -24,7 +24,7 @@ N consists of the metrics for which no complete unit-speed geodesic has conjugat
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
-See [GE-D1-flow](GE-D1-flow.md), [GE-D1-base](GE-D1-base.md), [GE-D1-jacobi](GE-D1-jacobi.md).
+See [GE-D1-flow](GE-D1-flow.md), [GE-D1-base](GE-D1-base.md).
 
 ## Proof
 

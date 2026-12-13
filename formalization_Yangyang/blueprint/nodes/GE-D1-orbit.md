@@ -4,7 +4,7 @@ kind: definition
 status: statement-specified
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:25-43 · overleaf/sections/02-preliminaries.tex:64-69 · paper/sections/01-introduction.tex:47-49"
 package: geometry
-statement_inputs: [GE-D1-flow, GE-D1-sphere]
+statement_inputs: [GE-D1-flow]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -24,7 +24,7 @@ A nonstationary initial unit vector with positive real return time, counting all
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
-See [GE-D1-flow](GE-D1-flow.md), [GE-D1-sphere](GE-D1-sphere.md).
+See [GE-D1-flow](GE-D1-flow.md).
 
 ## Proof
 

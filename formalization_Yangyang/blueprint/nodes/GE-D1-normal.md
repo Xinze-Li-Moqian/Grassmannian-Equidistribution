@@ -4,7 +4,7 @@ kind: definition
 status: statement-specified
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:17-23 · paper/sections/01-introduction.tex:21-27"
 package: geometry
-statement_inputs: [GE-D1-area]
+statement_inputs: [GE-D1-metric]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -24,7 +24,7 @@ Divide dA_g by its finite strictly positive mass A_g.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
-See [GE-D1-area](GE-D1-area.md).
+See [GE-D1-metric](GE-D1-metric.md).
 
 ## Proof
 
