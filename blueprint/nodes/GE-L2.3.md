@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.indexCriterion
 lean_module: GrassmannianYangyang.Frozen.Paper.IndexCriterion
 lean_fingerprint: n1:00000000c63872fa
+provider_target: GrassmannianYangyang.Provider.indexCriterion
+provider_module: GrassmannianYangyang.Provider.Paper.IndexCriterion
+layer: paper
 ---
 
 # GE-L2.3: Lemma 2.3 · Index criterion
@@ -37,14 +40,51 @@ See [GE-D2-index](GE-D2-index.md), [GE-D1-jacobi](GE-D1-jacobi.md), [GE-D1-regio
 
 ## Proof
 
-Outline. Apply the segment equivalence and fixed-test persistence at each witnessing direction. Take the union of these open sets, invariant by translation of tests. A single witness persists along radial identification for all nearby metrics, giving openness of the complement of N.
+Outline. The finite-segment result gives the complete-line criterion. The
+fixed-test persistence statement gives the joint chart C² assertion, and
+its restriction to one metric gives the open set of directions. Time-shift
+invariance then transfers across the criterion. The metric-locus assertion
+is the complement formulation of the closedness result.
 
-Use [GE-S2-segment](GE-S2-segment.md), [GE-S2-persist](GE-S2-persist.md), [GE-S2-closed](GE-S2-closed.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:40-60.
+### Step 1: Use the complete-line index criterion and joint persistence
+
+Justification: Fix a smooth metric $g$ and a unit direction $z$. By
+[GE-S2-segment](GE-S2-segment.md), the complete geodesic through $z$ has
+conjugate times if and only if some smooth real compactly supported $b$
+has negative index. For any such fixed $b$, the first clause of
+[GE-S2-persist](GE-S2-persist.md) gives the eventual negative inequality
+in the product of the chart C² metric topology and the reference unit
+sphere topology, with radial identification from $g$ to the varied metric.
+These are the first two claims of the lemma.
+
+### Step 2: Restrict persistence to a fixed metric
+
+Justification: Suppose $z$ has conjugate times and choose its negative
+test by Step 1. The continuous map $w\mapsto(g,w)$ from $S_gM$ to the chart
+C² metric space times $S_gM$ pulls the eventual inequality back to a
+neighborhood of $z$ at the fixed metric. The radial identification from
+$g$ to itself is the identity, so each nearby direction has a negative
+test. Step 1 then gives conjugate times for each of those directions. Since
+this holds at every witnessing direction, the set of such directions is open.
+
+### Step 3: Transfer time invariance and metric openness
+
+Justification: [GE-S2-persist](GE-S2-persist.md) makes existence of a
+negative test invariant under any time map. Apply the two directions of
+[GE-S2-segment](GE-S2-segment.md) before and after that map to obtain flow
+invariance of conjugacy. In the smooth metric topology,
+[GE-S2-closed](GE-S2-closed.md) states that metrics without conjugate points
+form a closed set. Its complement is precisely the desired open locus.
 
 ## Lean correspondence
 
 Relative to registered literature inputs.
 
+- `GrassmannianYangyang.Provider.indexCriterion` assembles the frozen segment
+  criterion, chart C² persistence and time invariance. For openness of the
+  directions it pulls the joint neighborhood back along the inclusion of the
+  fixed metric, using the radial self-identification. The closedness child
+  supplies the open complement in the smooth metric topology.
 - Import `GrassmannianEquidistribution.SmoothMetric.conjugateDirection_iff_negativeIndex` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean:34` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.isOpen_conjugateDirection` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean:59` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.conjugateDirection_flow` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean:64` at `836d63c`.
