@@ -22,13 +22,15 @@ external: true
 
 > “More generally, the expansion (2.4) holds for any distribution $u\in\mathcal D'(SM)$ by writing $u=\sum_k u_k$, where $u_k\in\mathcal D'(M,\Omega_k)\subset\mathcal D'(SM)$ is defined by setting: $\forall\phi\in C^\infty(SM),\ \langle u_k,\phi\rangle:=\langle u,\phi_k\rangle$.”
 
+Let (M,g) be a smooth closed oriented Riemannian surface, SM its unit tangent bundle, V the positive rotation generator and Ωₖ(x)=ker(V−ik) on smooth complex functions on SₓM (BLP pp. 7–8). Identify sections with their fibre evaluations on SM. For every complex distribution u∈D′(SM) and every k∈ℤ the degree k distribution uₖ is given by ⟨uₖ,φ⟩=⟨u,φₖ⟩ for every smooth test φ. It belongs to D′(M,Ωₖ) under the embedding of p. 8, and u=∑_{k∈ℤ}uₖ distributionally.
+
 ## Conventions
 
-**Normalization.** The project uses complex-linear testing with negative phase for coefficients. Convert the dual pairing to opposite test mode and take symmetric partial sums on each test. No pointwise convergence is implied.
+Read the displayed pairing sesquilinearly, linear in u and conjugate-linear in the test, as for the orthogonal projection. Convergence means convergence against each smooth test, using symmetric partial sums. No pointwise convergence is asserted.
+
+**Project application outside the stub.** For GE-S2-Fourier set B(u,φ)=⟨u,conj φ⟩. Since (conj φ)ₖ=conj(φ₋ₖ), B(uₖ,φ)=⟨u,(conj φ)ₖ⟩=B(u,φ₋ₖ). Thus the project’s complex-bilinear tests take the opposite degree without changing the sign of the mode of u.
 
 Checked PDF SHA-256 `897afa2d1b5176f5194d1662d98d43592178cf92311795536bd84e382e2cb774`.
-
-The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-mode](GE-D2-mode.md).
 
@@ -72,6 +74,6 @@ def BLPExpansion : Prop :=
 
 ## Open issues
 
-
+The p. 8 display gives the same test index but does not spell out scalar linearity in each slot. The pairing convention here is the one compatible with the stated orthogonal projection.
 
 ## Review log

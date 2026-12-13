@@ -22,13 +22,15 @@ external: true
 
 > “More precisely, any $u\in C^\infty(SM)$ can be expanded as: $u=\sum_{k\in\mathbb Z}u_k$ with $u_k\in C^\infty(M,\Omega_k)$, $\Omega_k(x):=\ker(V-ik)|_{C^\infty(S_xM)}$.”
 
+Let (M,g) be a smooth closed oriented Riemannian surface, SM its unit tangent bundle, V the positive rotation generator and Ωₖ(x)=ker(V−ik) on smooth complex functions on SₓM (BLP pp. 7–8). Identify sections with their fibre evaluations on SM. For every u∈C∞(SM;ℂ), u=∑_{k∈ℤ}uₖ with uₖ∈C∞(M,Ωₖ). This is the orthogonal decomposition for the Liouville L² product. For every integer k the orthogonal projection is πₖ*πₖ₍₋₎, where the first map denotes section evaluation and the second its adjoint.
+
 ## Conventions
 
-**Normalization.** Use the embedded smooth mode as a function on SM. In bilinear distribution pairing the dual test has opposite mode, obtained by replacing k with −k. Use probability Haar measure on each fibre.
+Here the source writes the composite as πₖ^*πₖ*. On a fibre the degree k summand transforms by exp(ikθ) under rotation by θ. Use the normalized angular integral dθ/(2π) for orthogonal projection.
+
+**Project application outside the stub.** Identify uₖ(z) with the integral of u(Rθz)exp(−ikθ) over normalized angle by orthogonality. If convergence in the full smooth test topology is required, bound differentiated tails by repeated integration by parts in the rotation parameter on compact charts.
 
 Checked PDF SHA-256 `897afa2d1b5176f5194d1662d98d43592178cf92311795536bd84e382e2cb774`.
-
-The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-mode](GE-D2-mode.md).
 
@@ -68,6 +70,6 @@ def BLPSmoothProjection : Prop :=
 
 ## Open issues
 
-
+Equation (2.4) does not specify a seminorm estimate or a rate of smooth convergence.
 
 ## Review log

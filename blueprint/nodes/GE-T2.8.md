@@ -22,19 +22,15 @@ external: true
 
 > “Let $u\in\mathcal D'(SM)$ be such that $Xu=0$ and $u_0+u_1\in C^\infty(M,\Omega_0\oplus\Omega_1)$. Then the singular support of $u$ is a closed invariant set in $SM$ free of conjugate points.”
 
-Let $(M,g)$ be a closed oriented Riemannian surface. If
-$u\in\mathcal D'(S_gM)$ satisfies $Xu=0$ and its modes $u_0,u_1$
-are smooth, then $\mathrm{sing\,supp} u$ is a closed invariant set and
-$\gamma_{x,v}$ has no conjugate points for every
-$(x,v)\in\mathrm{sing\,supp} u$.
+Let (M,g) be a smooth closed oriented Riemannian surface, SM its unit tangent bundle, V the positive rotation generator and Ωₖ(x)=ker(V−ik) on smooth complex functions on SₓM (BLP pp. 7–8). Identify sections with their fibre evaluations on SM. For every u∈D′(SM) with Xu=0 and (u₀,u₁) a smooth section of Ω₀⊕Ω₁, the smooth singular support F of u is closed, φₜ(F)=F for all real t, and for every v∈F the full geodesic t↦πφₜ(v) has no conjugate points.
 
 ## Conventions
 
-**Normalization.** Use the smooth singular support, the full geodesic through each of its points and the two components of the smooth direct sum separately. The base is closed and oriented.
+X generates the geodesic flow φ. The singular support is the complement of the union of open sets on which u is smooth. The last clause means there are no two distinct real times at which a nonzero Jacobi field along that geodesic vanishes. See also the end of the proof on p. 17.
+
+**Project application outside the stub.** Use the two smooth modes separately, convert the test pairing as for GE-X-blpExpansion and apply the conclusion to a point with a conjugate pair anywhere on its full orbit. No curvature hypothesis or analytic wavefront condition is required.
 
 Checked PDF SHA-256 `897afa2d1b5176f5194d1662d98d43592178cf92311795536bd84e382e2cb774`.
-
-The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-mode](GE-D2-mode.md), [GE-D1-liouville](GE-D1-liouville.md), [GE-D1-jacobi](GE-D1-jacobi.md).
 
@@ -80,6 +76,6 @@ def BLPSingularSupport : Prop :=
 
 ## Open issues
 
-
+None concerning the cited statement. The project application remains to be verified separately.
 
 ## Review log
