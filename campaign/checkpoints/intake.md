@@ -89,10 +89,11 @@
 - Processed `msg_c0e39a19fd40` (`Jacobi transport review name check passed`, `28/28`): updated queue #2 note and logged for digest.
 - Processed `msg_c81094d525e9` (`currents` `statement_inputs` edges for `GE-D4-mass`, `GE-S4-min`): queued #8 (Tier 3 `interface_change`) and forwarded to coordinator (`run:run_cef001381d97`).
 - Processed `msg_c4bc72d30088` (`Currents statements mechanically ready for review` at `65a4b302cdeb`): logged for digest.
+- Processed `msg_d6f2322d3dbf` (owner decision: run `freeze-due --apply` on statement-review PASS): dry-run `freeze-due` showed 0 due (7 nodes in queue #3/#4/#6 already `statement-frozen`); pruned queue to 5 open items.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
-- On each review report: save text if needed, run `campaign_ops.py check-receipt FILE --repo <sender checkout>`, record in `campaign/intake-ledger.md`, and forward decision items (`blocker`, `interface_change`, `unblocking_export`, `ready_for_review`, `final_result`) immediately via `orca orchestration send --to run:run_cef001381d97 --type status` (or `--type handoff` for blockers or owner-related items).
+- On each statement-review PASS (live owner decision `msg_d6f2322d3dbf`): run `python3 /Users/yli68/.orca/bots/math-verification/skills/research-lean-formalization/modules/coordination/campaign_ops.py freeze-due --apply` (add `--node ID` for a package-internal node whose lead asked for its freeze), then forward to coordinator only what it lists as `coordinator` or `failed` plus a 1-line count of what it froze.
 - Check whether leads record their own workers' completions; if a lead accepts a worker report without recording completion, notify that lead.
 - Batch non-decision items into a digest for coordinator task boundaries.
 
