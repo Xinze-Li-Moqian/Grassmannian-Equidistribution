@@ -164,3 +164,22 @@ GE-S4-frame gives the uniform integrated comparison for any measurable replaceme
 | GE-S3-sequences | `stableGraphs` | [Density.lean](Density.lean) |
 
 GE-S3-sequences is the planar saddle statement in diagonal coordinates, applied again to the inverse germ for the unstable arc. The source uses a saddle in paper/sections/03-conjugate-points.tex:276–298. Replace “For a hyperbolic fixed point of a local C¹ diffeomorphism” by “For a hyperbolic saddle fixed point of a planar local C¹ diffeomorphism” since sinks and sources lack two one-dimensional arcs. GE-S3-family uses joint smoothness of the disk and time germs, which implies C¹ convergence on smaller closed disks.
+
+## Analytic
+
+| Node | Declaration | File |
+| --- | --- | --- |
+| GE-L3.3 | `analyticBound` | [Analytic.lean](Analytic.lean) |
+| GE-P3.4 | `rigidity` | [Analytic.lean](Analytic.lean) |
+| GE-S3-clear | `clear` | [Analytic.lean](Analytic.lean) |
+| GE-S3-cone | `cone` | [Analytic.lean](Analytic.lean) |
+| GE-S3-continue | `continuation` | [Analytic.lean](Analytic.lean) |
+| GE-S3-cut | `angularCutoffs` | [Analytic.lean](Analytic.lean) |
+| GE-S3-factor | `zeroGerm` | [Analytic.lean](Analytic.lean) |
+| GE-S3-positive | `strictPositive` | [Analytic.lean](Analytic.lean) |
+| GE-S3-realize | `positivePart` | [Analytic.lean](Analytic.lean) |
+| GE-S3-saturate | `saturation` | [Analytic.lean](Analytic.lean) |
+| GE-S3-stable | `stableChart` | [Analytic.lean](Analytic.lean) |
+| GE-S3-transverse | `crossings` | [Analytic.lean](Analytic.lean) |
+
+GE-S3-cone and GE-L3.3 use coordinates of the pushforward pairing, including the positive analytic base density. To compare with scalar coordinates, divide the test by that density as in GE-S3-realize. GE-S3-factor uses the off-axis closure condition supplied by the crossing arcs.
