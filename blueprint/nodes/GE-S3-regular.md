@@ -1,7 +1,7 @@
 ---
 id: GE-S3-regular
 kind: step
-status: scaffold
+status: statement-specified
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · overleaf/sections/03-conjugate-points.tex:10-62 · paper/sections/03-conjugate-points.tex:14-20"
 package: support
 statement_inputs: [GE-D1-admissible, GE-D2-mode, GE-D2-index, GE-D1-metric]
@@ -19,7 +19,11 @@ ml: []
 
 For a conjugate direction outside the support the entire orbit avoids the support and the positive-mode reconstruction F is smooth near every point of that orbit.
 
+If M is oriented and z is such a direction, F is smooth and satisfies XF=0 on an open neighborhood of the full orbit disjoint from supp μ.
+
 ## Conventions
+
+Let μ∈P_g be an invariant, reversal-symmetric probability projecting to normalized area. In oriented charts F has constant coefficient 1 and positive coefficients twice those of μ, with no negative modes. Support is closed support in S_gM.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,18 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D2-mode](GE-D2-mode.md), [GE-D2
 
 ## Proof
 
-Outline. Use [GE-L2.6](GE-L2.6.md), [GE-T2.8](GE-T2.8.md), [GE-L2.3](GE-L2.3.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:14-20.
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:15–20).
+
+~~~tex
+Assume first that $M$ is oriented and form $F$ as in
+\eqref{eq:herglotz}. Suppose that $z\notin\supp\mu$ and that
+$\gamma_z$ has conjugate points. The complement of the support is
+open and invariant. Since $F_0=1$ and $F_1=0$, the regularity
+theorem in Section~\ref{sec:fourier} makes $F$ smooth near every
+point of the orbit of $z$.
+~~~
+
+Use [GE-L2.6](GE-L2.6.md), [GE-T2.8](GE-T2.8.md), [GE-L2.3](GE-L2.3.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:14-20.
 
 ## Lean correspondence
 

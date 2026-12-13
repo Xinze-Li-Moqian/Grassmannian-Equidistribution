@@ -1,7 +1,7 @@
 ---
 id: GE-S3-gap
 kind: step
-status: scaffold
+status: statement-specified
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · overleaf/sections/03-conjugate-points.tex:24-44 · paper/sections/03-conjugate-points.tex:22-48"
 package: support
 statement_inputs: [GE-D2-mode, GE-D1-admissible]
@@ -19,7 +19,11 @@ ml: []
 
 On a product gap the conditionals give the angular interval zero mass almost everywhere. Away from its ends the Abel integral identifies F with the integral of i cot((θ−φ)/2), with vertical derivative obtained under the integral.
 
+In any product gap U×J where F is smooth, for each J′ compactly contained in J, F(x,θ)=i∫cot((θ−φ)/2)dμ_x(φ) for almost every x∈U and all θ∈J′, also after one angular derivative.
+
 ## Conventions
+
+Let μ∈P_g be an invariant, reversal-symmetric probability projecting to normalized area. In oriented charts F has constant coefficient 1 and positive coefficients twice those of μ, with no negative modes. Support is closed support in S_gM.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,39 @@ See [GE-D2-mode](GE-D2-mode.md), [GE-D1-admissible](GE-D1-admissible.md).
 
 ## Proof
 
-Outline. Use GE-S2-disint to discard the null set of basepoints. GE-L2.7 gives the Abel integral and uniform convergence of the kernel and its first angular derivative on every compact subarc of the gap. Pass to the distributional limit and differentiate under the integral.
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:22–48).
+
+~~~tex
+Around any such point take a product chart $U\times J$ in this
+smooth locus disjoint from the support. For almost every $x\in U$
+we have $\mu_x(J)=0$. By \eqref{eq:disintegration}, for $0<r<1$
+the angular Abel means of $F$ are
+\[
+ 1+2\sum_{k\ge1}r^ka_k(x)e^{ik\theta}
+   =\int\frac{1+r e^{i(\theta-\phi)}}
+              {1-r e^{i(\theta-\phi)}}\,d\mu_x(\phi).
+\]
+The left side tends to $F$ in distributions by rapid decay of
+the test coefficients. On every $J'\Subset J$ the denominator on
+the right stays uniformly away from zero for $\phi\notin J$ as
+$r\uparrow1$. The kernel and its angular derivatives thus converge
+uniformly there. Bounded convergence therefore identifies the limit
+in distributions with the boundary value of the integral on
+$U\times J'$. Both representatives are smooth in the angle for
+almost every $x$. Thus for almost every $x$ the identity and its
+angular derivative hold for every $\theta\in J'$, giving
+\begin{equation}\label{eq:gap}
+ \begin{aligned}
+ F(x,\theta)&=i\int\cot\!\left(\frac{\theta-\phi}{2}\right)
+                                  d\mu_x(\phi),\\
+ V\operatorname{Im} F(x,\theta)
+   &=-\frac12\int\csc^2\!\left(\frac{\theta-\phi}{2}\right)
+                                  d\mu_x(\phi)\le-\frac12 .
+ \end{aligned}
+\end{equation}
+~~~
+
+Use GE-S2-disint to discard the null set of basepoints. GE-L2.7 gives the Abel integral and uniform convergence of the kernel and its first angular derivative on every compact subarc of the gap. Pass to the distributional limit and differentiate under the integral.
 
 ## Lean correspondence
 

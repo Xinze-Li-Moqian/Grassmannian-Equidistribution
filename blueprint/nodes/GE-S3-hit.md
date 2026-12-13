@@ -1,7 +1,7 @@
 ---
 id: GE-S3-hit
 kind: step
-status: scaffold
+status: statement-specified
 source: "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · paper/sections/03-conjugate-points.tex:74-81"
 package: support
 statement_inputs: [GE-D1-orbit, GE-D2-index]
@@ -19,7 +19,11 @@ ml: []
 
 If the support of a cluster of cumulative probabilities meets the open invariant reversal-stable conjugate set, some orbit in the sequence meets it.
 
+More precisely the sequence consists of marked orbits at a fixed metric, and the cluster is a weak subsequential limit of their cumulative symmetrized time laws.
+
 ## Conventions
+
+Let μ∈P_g be an invariant, reversal-symmetric probability projecting to normalized area. In oriented charts F has constant coefficient 1 and positive coefficients twice those of μ, with no negative modes. Support is closed support in S_gM.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,18 @@ See [GE-D1-orbit](GE-D1-orbit.md), [GE-D2-index](GE-D2-index.md).
 
 ## Proof
 
-Outline. Use [GE-L2.3](GE-L2.3.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:74-81.
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:74–81).
+
+~~~tex
+Otherwise the length-weighted averages of the probabilities
+\eqref{eq:orbital} are supported on the closed set of directions
+without conjugate points. A weak subsequential limit has the same
+support restriction. It is invariant under the flow and reversal
+and projects to normalized area, contradicting Lemma~\ref{lem:support}
+since $g\in\mathcal C$.
+~~~
+
+Use [GE-L2.3](GE-L2.3.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:74-81.
 
 ## Lean correspondence
 

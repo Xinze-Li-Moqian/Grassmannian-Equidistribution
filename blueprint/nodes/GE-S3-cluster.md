@@ -1,7 +1,7 @@
 ---
 id: GE-S3-cluster
 kind: step
-status: scaffold
+status: statement-specified
 source: "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · paper/sections/03-conjugate-points.tex:74-81 · paper/sections/03-conjugate-points.tex:347-356"
 package: support
 statement_inputs: [GE-D1-sym, GE-D1-projected, GE-D1-admissible, GE-D1-normal, GE-D1-metric]
@@ -19,7 +19,11 @@ ml: []
 
 For a base-equidistributed sequence the period-weighted averages of the symmetrized probabilities have an admissible cluster point and every cluster is admissible.
 
+For every base-equidistributed sequence and every weakly convergent subsequence of its symmetrized cumulative time laws, the limit belongs to P_g.
+
 ## Conventions
+
+Let μ∈P_g be an invariant, reversal-symmetric probability projecting to normalized area. In oriented charts F has constant coefficient 1 and positive coefficients twice those of μ, with no negative modes. Support is closed support in S_gM.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,18 @@ See [GE-D1-sym](GE-D1-sym.md), [GE-D1-projected](GE-D1-projected.md), [GE-D1-adm
 
 ## Proof
 
-Outline. Use [GE-S2-weak](GE-S2-weak.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:347-356.
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:74–81).
+
+~~~tex
+Otherwise the length-weighted averages of the probabilities
+\eqref{eq:orbital} are supported on the closed set of directions
+without conjugate points. A weak subsequential limit has the same
+support restriction. It is invariant under the flow and reversal
+and projects to normalized area, contradicting Lemma~\ref{lem:support}
+since $g\in\mathcal C$.
+~~~
+
+Use [GE-S2-weak](GE-S2-weak.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:347-356.
 
 ## Lean correspondence
 
