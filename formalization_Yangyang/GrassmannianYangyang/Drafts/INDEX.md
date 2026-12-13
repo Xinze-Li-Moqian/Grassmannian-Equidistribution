@@ -62,3 +62,24 @@ GE-S4-Bonahon is drafted in the disk presentation of an oriented finite-type sur
 | --- | --- | --- |
 | GE-D2-mode | `Scalar`, `mode`, `project`, `singular` | [Fourier.lean](Fourier.lean) |
 | GE-D2-wave | `WF` | [Fourier.lean](Fourier.lean) |
+
+## Geodesics
+
+| Node | Declaration | File |
+| --- | --- | --- |
+| GE-D5-class | `Represents` | [Geodesics.lean](Geodesics.lean) |
+| GE-D5-conformal | `family` | [Geodesics.lean](Geodesics.lean) |
+| GE-L5.1 | `minimizing` | [Geodesics.lean](Geodesics.lean) |
+| GE-L5.2 | `nondegenerate` | [Geodesics.lean](Geodesics.lean) |
+| GE-S5-Fermi | `fermi`, `isolatedControl` | [Geodesics.lean](Geodesics.lean) |
+| GE-S5-axis | `axis` | [Geodesics.lean](Geodesics.lean) |
+| GE-S5-displacement | `displacement` | [Geodesics.lean](Geodesics.lean) |
+| GE-S5-exist | `existence` | [Geodesics.lean](Geodesics.lean) |
+| GE-S5-iterate | `hyperbolic` | [Geodesics.lean](Geodesics.lean) |
+| GE-S5-match | `matchClass` | [Geodesics.lean](Geodesics.lean) |
+| GE-S5-periodic | `periodic` | [Geodesics.lean](Geodesics.lean) |
+| GE-S5-prime | `prime` | [Geodesics.lean](Geodesics.lean) |
+| GE-S5-self | `selfPairs` | [Geodesics.lean](Geodesics.lean) |
+| GE-S5-shrink | `sameTrace` | [Geodesics.lean](Geodesics.lean) |
+
+GE-S5-Fermi uses the signed finite control statement in ee31678 and needs statement review. GE-S5-periodic states the fixed-vector exclusion, with the alternative index contradiction left to proof. GE-S5-axis uses the infimum of projected lengths of compatible lifts for distance.
