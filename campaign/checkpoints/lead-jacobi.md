@@ -13,12 +13,12 @@ independent copies to intake. The relay manages the live map and watcher.
 
 | Node | State and next action |
 | --- | --- |
-| GE-D2-index | The complete definition is formalized and passed independent acceptance review unconditionally. Await canonical acceptance. |
+| GE-D2-index | Accepted unconditionally. |
 | GE-S2-frame, GE-S2-square, GE-S2-persist | Accepted unconditionally. |
 | GE-S2-segment, GE-S2-closed | Accepted conditional exactly on GE-X-morseIndex. |
 | GE-X-morseIndex | Frozen registered literature stub and still open. The strict segment theorem, with conjugate time in the open segment, is the only stub on the index path. |
-| GE-L2.3 | Formalized and passed independent acceptance review conditional exactly on GE-X-morseIndex. Await canonical acceptance. |
-| GE-L2.4 | Formalized and passed independent acceptance review conditional exactly on GE-X-morseIndex. Await canonical acceptance. |
+| GE-L2.3 | Accepted conditional exactly on GE-X-morseIndex. |
+| GE-L2.4 | Accepted conditional exactly on GE-X-morseIndex. |
 | GE-L2.5 | Formalized without external conditions. Scoped transport integration has only the known config-pins checker defect. The authorized acceptance review is active. |
 | GE-S2-covector | Formalized without external conditions. Included in the same transport integration and acceptance scope as GE-L2.5. |
 
@@ -85,13 +85,13 @@ ordered promotion request went to intake in `msg_5740cf821224`.
 
 The index acceptance reviewer was Antigravity Gemini 4 Neon medium,
 terminal `structworker_8eef8dde-1646-4bc9-b431-7efb7dd80e5d`, Task
-`task_ec8968b4e949`, Dispatch `ctx_e2f8c2e83136`. It reviews the complete
+`task_ec8968b4e949`, Dispatch `ctx_e2f8c2e83136`. It reviewed the complete
 definition GE-D2-index and both formalized index lemmas. The unedited
 original `campaign/reviews/jacobi-index-acceptance.md` has three PASS
 verdicts and independently verifies the recorded checker-defect
-disposition. Its independent copy goes to intake. The lead recorded
-completion and Orca released this reviewer. The coordinator owns publication
-and acceptance. The report's own name-check log resolves all 20 declaration
+disposition. The coordinator published the unedited original and accepted
+all three. The lead recorded completion and Orca released the reviewer.
+The report's own name-check log resolves all 20 declaration
 names from source. It flags four items that are a config field, directory,
 notation scope, and warning label, and its fallback hits a tangent-cone
 import collision. The lead recorded a skill issue and reported it to intake.
