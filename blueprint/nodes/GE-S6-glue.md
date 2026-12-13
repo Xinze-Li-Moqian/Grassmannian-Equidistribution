@@ -1,7 +1,7 @@
 ---
 id: GE-S6-glue
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:36-41 · paper/sections/01-introduction.tex:138-139"
 package: conclusion
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.residualOfComplAndInterior
 lean_module: GrassmannianYangyang.Frozen.Paper.ResidualOfComplAndInterior
+lean_fingerprint: n1:0000000064f119ea
 ---
 
 # GE-S6-glue: Glue two relative residual sets

@@ -1,7 +1,7 @@
 ---
 id: GE-S6-Hopf
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/06-conclusion.tex:3-7 · audit/CLOSING_LEMMA.md:234-238"
 package: conclusion
 statement_inputs: [GE-D1-region, GE-D1-area, GE-D1-metric]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.hopfCurvature
 lean_module: GrassmannianYangyang.Frozen.Paper.HopfCurvature
+lean_fingerprint: n1:000000002caa052e
 ---
 
 # GE-S6-Hopf: Hopf inequality and equality case
