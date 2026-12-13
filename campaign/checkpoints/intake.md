@@ -52,6 +52,7 @@
 - Processed `msg_d92694b885e5` (`measures` lead Batch B `ready_for_review` at `82e4d1061aa9`): deduplicated into queue #5.
 - Processed `msg_c82255debc66` (`Jacobi transport acceptance review active`, `ctx_30c2d660181e`): removed resolved `msg_d1470177cbcd` (`config-pins` blocker) from queue (4 open items remain) and logged for digest.
 - Processed `msg_11a0b8115a8b` (`Name-check evidence for Jacobi index acceptance`): updated queue #2 note and logged for digest.
+- Processed `msg_ec449a993bc6` (coordinator froze `GE-D2-return` `n1:00000000bc0b32ab:0000000036b867fa`): removed `msg_d085c01bea19/msg_1b58090a692d` from queue (3 open items remain).
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
