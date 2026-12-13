@@ -1,6 +1,6 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-13T23:13:06+00:00",
+ "updated": "2026-12-13T23:16:12+00:00",
  "claims": [
   {
    "node": "GE-D2-mode",
@@ -25,6 +25,17 @@
    "note": "Prepare frozen statement candidate for GE-D2-return after coordinator adopted 021e731b6"
   },
   {
+   "node": "GE-D2-return",
+   "claimant": "dynamics-return-statement-v1",
+   "role": "reviewer",
+   "package": "dynamics",
+   "dispatch": "ctx_31816740a1f6",
+   "session": "",
+   "since": "2026-12-13T23:16:12+00:00",
+   "by": "structworker_eea04b1e-25d3-4343-8090-bfdd26ae3ea9",
+   "note": "claimed at launch"
+  },
+  {
    "node": "GE-D2-wave",
    "claimant": "math_orchestrator",
    "role": "math_orchestrator",
@@ -34,6 +45,83 @@
    "since": "2026-12-13T22:20:23+00:00",
    "by": "orca_session_id:780e853f-3455-4584-9749-1917388ad04a",
    "note": "cross-package interface drafts from the readiness packets (coordinator assignment)"
+  },
+  {
+   "node": "GE-D4-L",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-D4-current",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-D4-curve",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-D4-intersection",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-D4-length",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-D4-mass",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-D4-push",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
   },
   {
    "node": "GE-L2.5",
@@ -47,101 +135,24 @@
    "note": "Expand the smooth cotangent transport and signed first-integral arguments for the frozen transport statements."
   },
   {
-   "node": "GE-L2.6",
+   "node": "GE-L4.1",
    "claimant": "math_orchestrator",
    "role": "math_orchestrator",
-   "package": "fourier",
+   "package": "currents",
    "dispatch": "ctx_ff696098b8fe",
    "session": "",
-   "since": "2026-12-13T23:09:09+00:00",
+   "since": "2026-12-13T23:14:06+00:00",
    "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
    "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
   },
   {
-   "node": "GE-L2.7",
+   "node": "GE-L4.2",
    "claimant": "math_orchestrator",
    "role": "math_orchestrator",
-   "package": "fourier",
+   "package": "currents",
    "dispatch": "ctx_ff696098b8fe",
    "session": "",
-   "since": "2026-12-13T23:09:09+00:00",
-   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
-   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
-  },
-  {
-   "node": "GE-L2.9",
-   "claimant": "math_orchestrator",
-   "role": "math_orchestrator",
-   "package": "fourier",
-   "dispatch": "ctx_ff696098b8fe",
-   "session": "",
-   "since": "2026-12-13T23:09:09+00:00",
-   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
-   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
-  },
-  {
-   "node": "GE-S2-Fourier",
-   "claimant": "math_orchestrator",
-   "role": "math_orchestrator",
-   "package": "fourier",
-   "dispatch": "ctx_ff696098b8fe",
-   "session": "",
-   "since": "2026-12-13T23:09:09+00:00",
-   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
-   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
-  },
-  {
-   "node": "GE-S2-Szego",
-   "claimant": "math_orchestrator",
-   "role": "math_orchestrator",
-   "package": "fourier",
-   "dispatch": "ctx_ff696098b8fe",
-   "session": "",
-   "since": "2026-12-13T23:09:09+00:00",
-   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
-   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
-  },
-  {
-   "node": "GE-S2-WF-X",
-   "claimant": "math_orchestrator",
-   "role": "math_orchestrator",
-   "package": "fourier",
-   "dispatch": "ctx_ff696098b8fe",
-   "session": "",
-   "since": "2026-12-13T23:09:09+00:00",
-   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
-   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
-  },
-  {
-   "node": "GE-S2-WF-local",
-   "claimant": "math_orchestrator",
-   "role": "math_orchestrator",
-   "package": "fourier",
-   "dispatch": "ctx_ff696098b8fe",
-   "session": "",
-   "since": "2026-12-13T23:09:09+00:00",
-   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
-   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
-  },
-  {
-   "node": "GE-S2-WF-map",
-   "claimant": "math_orchestrator",
-   "role": "math_orchestrator",
-   "package": "fourier",
-   "dispatch": "ctx_ff696098b8fe",
-   "session": "",
-   "since": "2026-12-13T23:09:09+00:00",
-   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
-   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
-  },
-  {
-   "node": "GE-S2-abel",
-   "claimant": "math_orchestrator",
-   "role": "math_orchestrator",
-   "package": "fourier",
-   "dispatch": "ctx_ff696098b8fe",
-   "session": "",
-   "since": "2026-12-13T23:09:09+00:00",
+   "since": "2026-12-13T23:14:06+00:00",
    "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
    "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
   },
@@ -157,28 +168,6 @@
    "note": "claimed at launch"
   },
   {
-   "node": "GE-S2-gap",
-   "claimant": "math_orchestrator",
-   "role": "math_orchestrator",
-   "package": "fourier",
-   "dispatch": "ctx_ff696098b8fe",
-   "session": "",
-   "since": "2026-12-13T23:09:09+00:00",
-   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
-   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
-  },
-  {
-   "node": "GE-S2-low",
-   "claimant": "math_orchestrator",
-   "role": "math_orchestrator",
-   "package": "fourier",
-   "dispatch": "ctx_ff696098b8fe",
-   "session": "",
-   "since": "2026-12-13T23:09:09+00:00",
-   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
-   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
-  },
-  {
    "node": "GE-S2-period",
    "claimant": "Lead dynamics",
    "role": "lead",
@@ -188,6 +177,248 @@
    "since": "2026-12-13T23:07:01+00:00",
    "by": "structworker_eea04b1e-25d3-4343-8090-bfdd26ae3ea9",
    "note": "Prepare frozen statement candidate for GE-S2-period"
+  },
+  {
+   "node": "GE-S2-period",
+   "claimant": "dynamics-period-statement-v1",
+   "role": "reviewer",
+   "package": "dynamics",
+   "dispatch": "ctx_417ab2f3ab49",
+   "session": "",
+   "since": "2026-12-13T23:15:34+00:00",
+   "by": "structworker_eea04b1e-25d3-4343-8090-bfdd26ae3ea9",
+   "note": "claimed at launch"
+  },
+  {
+   "node": "GE-S4-Bonahon",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-actual",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-axes",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-count",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-crofton",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-density",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-densityAngle",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-diverge",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-domain",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-end",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-hyp",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-lift",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-linked",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-local",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-min",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-orbit",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-pair",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-radon",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-tangent",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-test",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
+  },
+  {
+   "node": "GE-S4-track",
+   "claimant": "math_orchestrator",
+   "role": "math_orchestrator",
+   "package": "currents",
+   "dispatch": "ctx_ff696098b8fe",
+   "session": "",
+   "since": "2026-12-13T23:14:06+00:00",
+   "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
+   "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
   },
   {
    "node": "GE-S5-prime",
@@ -257,14 +488,14 @@
   },
   {
    "node": "GE-S6-hopfIndex",
-   "claimant": "Conclusion lead",
-   "role": "lead",
+   "claimant": "Conclusion Hopf Averaged-Index Statement Review",
+   "role": "reviewer",
    "package": "conclusion",
-   "dispatch": "ctx_58bf1285d338",
+   "dispatch": "ctx_c7b20d610662",
    "session": "",
-   "since": "2026-12-13T23:13:06+00:00",
+   "since": "2026-12-13T23:15:49+00:00",
    "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Prepare the new averaged-index frozen statement for independent review"
+   "note": "claimed at launch"
   }
  ]
 }
