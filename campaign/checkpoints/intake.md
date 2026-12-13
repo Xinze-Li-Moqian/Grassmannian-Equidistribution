@@ -59,6 +59,8 @@
 - Processed `msg_3c0a9ce586da` (`conclusion` 4-proof acceptance review PASS x4, `ctx_ddebb33b4bd6`): `check-receipt` `16/16 ok`, `shasum -a 256` verified, queued #5 and forwarded to coordinator and review assistant.
 - Processed `msg_3e4256e9397e` (`conclusion` lead canonical acceptance request for 4 proofs): deduplicated into queue #5.
 - Processed `msg_13b8ee0b58c0` (`dynamics` `GE-D2-return` `layer: paper` at `d0100cad0b4a` + `statement_inputs` edges on 3 nodes): sha256 verified, queued #6 & #7, forwarded to coordinator.
+- Processed `msg_0ff48a4ccaa1` (`GE-S6-hopfIndex` expansion review PASS, `ctx_356c1e6db83b`): `check-receipt` `20/20 ok`, `shasum -a 256` verified, queued #7 (shifting `msg_13b8ee0b58c0 (2)` to #8) and forwarded to coordinator and review assistant.
+- Processed `msg_45b4de02ca45` (`conclusion` lead `GE-S6-hopfIndex` expansion verdict publication request): deduplicated into queue #7.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
