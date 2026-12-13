@@ -3,6 +3,8 @@ module
 public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 public import Mathlib.Topology.Instances.Real.Lemmas
 
+import GrassmannianYangyang.Provider.Paper.WeightedLimit
+
 public section
 
 open Filter
@@ -18,6 +20,7 @@ theorem weightedLimit {ℓ a : ℕ → ℝ} {L : ℝ}
     (hdiv : Tendsto (fun n : ℕ ↦ ∑ j ∈ Finset.range n, ℓ j) atTop atTop)
     (ha : Tendsto a atTop (𝓝 L)) :
     Tendsto (fun n : ℕ ↦ (∑ j ∈ Finset.range (n + 1), ℓ j * a j) /
-      (∑ j ∈ Finset.range (n + 1), ℓ j)) atTop (𝓝 L) := by sorry
+      (∑ j ∈ Finset.range (n + 1), ℓ j)) atTop (𝓝 L) :=
+  Provider.weightedLimit hpos hdiv ha
 
 end GrassmannianYangyang
