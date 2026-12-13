@@ -18,6 +18,7 @@
 - Processed `msg_433917622c23` (`jacobi` 5-proof acceptance review PASS x5): ran `check-receipt` (`22 hash claims, 1 mismatches, 1 unchecked` — line 38 false-positive commit-hash match, line 123 short path, all real hashes verified) and `shasum -a 256`; queued #1 in `## Queue (coordinator, in order)` and forwarded to coordinator (`msg_bdae2ada4c83`) and review assistant (`msg_a6989dc44464`).
 - Processed `msg_e8d31eec260e` (`measures` batch-2 statement review PASS x2: `GE-S2-sheet`, `GE-L2.2`): ran `check-receipt` (`7 hash claims, 0 mismatches, 0 unchecked`) and `shasum -a 256`; queued #3 in `## Queue (coordinator, in order)` and forwarded to coordinator and review assistant (`dispatch:ctx_638567d05962`).
 - Processed `msg_96da055aab6d` (`Jacobi index and transport check receipts`): ran `check-receipt` on `campaign/worker-reports/jacobi-index-transport-stage.md` and `campaign/checkpoints/lead-jacobi.md` (`0 hash claims, 0 mismatches, 0 unchecked`); synced `## Queue (coordinator, in order)` against `events.jsonl` through `L1355` (6 open items: `L1348`, `L1332`, `L1342`, `L1343`, `L1344`, `L1226`).
+- Processed `msg_1eba545d6b80` (`dynamics` lead question on `GE-D2-return` release & external stub freeze plan): forwarded to coordinator (`run:run_cef001381d97`), trimmed `L1332` to `GE-L2.1` (after L1358/L1362), and queued `msg_1eba545d6b80` at #7 (Tier 4).
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
