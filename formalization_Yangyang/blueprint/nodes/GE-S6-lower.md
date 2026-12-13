@@ -2,14 +2,14 @@
 id: GE-S6-lower
 kind: step
 status: scaffold
-source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:27-29 · paper/sections/06-conclusion.tex:69-71"
+source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:27-29"
 package: conclusion
 statement_inputs: [GE-D1-flow, GE-D1-orbit]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: standard
-variant: source
+variant: project
 ml: []
 ---
 
@@ -27,7 +27,7 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D1-orbit](GE-D1-orbit.md).
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/06-conclusion.tex:69-71. Expansion is pending.
+Outline. The source uses injectivity radius at paper 6:27–29. Alternative project proof. If periods tend to zero, compactness gives convergent initial vectors along a subsequence. Approximate each real time by an integral multiple of the corresponding period. Joint continuity makes the limit stationary, contradicting unit speed.
 
 ## Lean correspondence
 

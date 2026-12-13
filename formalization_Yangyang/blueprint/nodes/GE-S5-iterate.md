@@ -2,7 +2,7 @@
 id: GE-S5-iterate
 kind: step
 status: scaffold
-source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:78-95"
+source: "Contreras–Mazzucchelli arXiv 2407.02995v2 App. A.1 p. 15 · Contreras–Paternain §4 Thm. 4.1 proof and Cor. 4.2 pp. 14–25 · Contreras §2 pp. 766–767 · replaces paper 5:62–95 (paper/sections/05-selection.tex:62-95)"
 package: geodesics
 statement_inputs: [GE-D2-return, GE-D1-region, GE-D1-metric]
 proof_inputs: [GE-S5-prime, GE-X-symplecticReturn]
@@ -17,7 +17,7 @@ ml: []
 
 ## Statement
 
-Write the given period as a positive multiple of its primitive period. Hyperbolicity passes to all powers and excludes multiplier one.
+For a metric in the smooth interior of the no-conjugate-points locus, write the given period as a positive multiple of its primitive period. Hyperbolicity passes to all powers and excludes multiplier one.
 
 ## Conventions
 
@@ -30,6 +30,8 @@ See [GE-D2-return](GE-D2-return.md), [GE-D1-region](GE-D1-region.md), [GE-D1-met
 Outline. Use the prime hyperbolicity result and the return power formula. The reference proves the nondegeneracy conclusion by a different periodic-index argument.
 
 ## Lean correspondence
+
+Owner-approved project route at `2341bde`. The Green line and fixed-orbit perturbation are non-paper inputs. This argument replaces paper 5:62–95. The alternative via GE-S5-Fermi, GE-S5-periodic and GE-L5.1 stays outside the chosen nondegeneracy proof.
 
 Relative to registered literature inputs.
 

@@ -2,10 +2,10 @@
 id: GE-S5-move
 kind: step
 status: statement-specified
-source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:97-104 · paper/sections/05-selection.tex:211-214"
+source: "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · overleaf/sections/05-selection.tex:31 · paper/sections/05-selection.tex:97-104 · paper/sections/05-selection.tex:211-214"
 package: selection
 statement_inputs: [GE-D2-ref, GE-D1-orbit, GE-D1-region, GE-D1-metric, GE-D1-flow]
-proof_inputs: [GE-S5-continue]
+proof_inputs: [GE-S5-continue, GE-S6-empty]
 owner: unassigned
 interface_version: 1
 difficulty: hard
@@ -28,7 +28,7 @@ See [GE-D2-ref](GE-D2-ref.md), [GE-D1-orbit](GE-D1-orbit.md), [GE-D1-region](GE-
 
 ## Proof
 
-Outline. Continue the given period by GE-S5-continue. Integrate each test over the rescaled fixed unit interval in a common radial sphere, and use continuity to stay in the prescribed weak neighborhood.
+Outline. If χ ≥ 0 the domain is empty by GE-S6-empty. For χ < 0 continue the marked period by GE-S5-continue. Integrate each test over a rescaled unit interval in the reference sphere. Continuity gives eventual membership in the prescribed weak neighborhood.
 
 ## Lean correspondence
 
@@ -38,6 +38,6 @@ Draft `GrassmannianYangyang.orbitPersistence` in `GrassmannianYangyang.Frozen.Pa
 
 ## Open issues
 
-- [doubt] This is hmove of theorem14_of_selection, generalized beyond the negative-χ standing convention of §5 using the stronger library scope of Lemma 5.2. Specialize to χ<0 for the manuscript. Marking and continuity of normalized integration remain open.
+- [doubt] This is hmove of theorem14_of_selection, generalized beyond the negative-χ standing convention of §5 by emptiness in GE-S6-empty. Marking and continuity of normalized integration remain open.
 
 ## Review log

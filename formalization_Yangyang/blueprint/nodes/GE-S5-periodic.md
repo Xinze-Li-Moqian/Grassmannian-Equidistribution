@@ -21,6 +21,8 @@ A degenerate iterate has a nonzero periodic normal Jacobi field. Cancellation al
 
 ## Conventions
 
+Alternative manuscript route for Lemma 5.2 only. The chosen proof uses the prime return argument.
+
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
 
 See [GE-D2-return](GE-D2-return.md), [GE-D1-region](GE-D1-region.md).

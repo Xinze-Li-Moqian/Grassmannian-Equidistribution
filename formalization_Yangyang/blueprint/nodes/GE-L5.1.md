@@ -9,13 +9,15 @@ proof_inputs: [GE-S5-displacement]
 owner: unassigned
 interface_version: 1
 difficulty: standard
-variant: source
+variant: project
 ml: []
 ---
 
 # GE-L5.1: Lemma 5.1 · Marked minimization
 
 ## Statement
+
+Project scope. Compare against piecewise C¹ loops whose lifts have the same monodromy after choosing orientation and initial lift. No Euler bound is needed. GE-S5-log, GE-S5-shrink and GE-S4-crofton use smooth competitors. The periodic-index argument is an alternative use outside the selected proof of nondegeneracy.
 
 For a metric without conjugate points, every closed geodesic minimizes
 length in its free homotopy class.

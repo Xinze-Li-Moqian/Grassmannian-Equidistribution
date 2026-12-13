@@ -5,7 +5,7 @@ status: scaffold
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:195-200"
 package: selection
 statement_inputs: [GE-D4-L, GE-D4-push, GE-D4-mass]
-proof_inputs: [GE-S5-diagonal, GE-S2-weak, GE-L4.1, GE-P4.3]
+proof_inputs: [GE-S5-diagonal, GE-L2.1, GE-L4.1, GE-P4.3]
 owner: unassigned
 interface_version: 1
 difficulty: hard
@@ -27,7 +27,7 @@ See [GE-D4-L](GE-D4-L.md), [GE-D4-push](GE-D4-push.md), [GE-D4-mass](GE-D4-mass.
 
 ## Proof
 
-Outline. Use [GE-S5-diagonal](GE-S5-diagonal.md), [GE-S2-weak](GE-S2-weak.md), [GE-L4.1](GE-L4.1.md), [GE-P4.3](GE-P4.3.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:195-200.
+Outline. Use GE-S5-diagonal and the finite-measure clause of GE-L2.1 to pass both invariances to the limit. Identify its current by GE-L4.1 and then the measure by GE-P4.3.
 
 ## Lean correspondence
 

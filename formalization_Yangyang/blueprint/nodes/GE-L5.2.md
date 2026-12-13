@@ -35,6 +35,8 @@ Outline. Combine existence and trace matching with the hyperbolic prime and iter
 
 ## Lean correspondence
 
+Owner-approved project route at `2341bde`. The Green line and fixed-orbit perturbation are non-paper inputs. This argument replaces paper 5:62–95. The alternative via GE-S5-Fermi, GE-S5-periodic and GE-L5.1 stays outside the chosen nondegeneracy proof.
+
 Relative to registered literature inputs.
 
 - Import `GrassmannianEquidistribution.lemma52` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Proof.lean:23` at `2341bde`.

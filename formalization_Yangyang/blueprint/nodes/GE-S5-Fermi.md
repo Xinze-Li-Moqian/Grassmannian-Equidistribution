@@ -21,6 +21,8 @@ On an isolated arc choose f=−r²χ(s)/2 near the trace, extended by cutoffs. T
 
 ## Conventions
 
+Alternative manuscript route for Lemma 5.2 only. The chosen proof uses the prime return argument.
+
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
 
 See [GE-D1-region](GE-D1-region.md), [GE-D5-conformal](GE-D5-conformal.md).
