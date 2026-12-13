@@ -19,6 +19,7 @@ const AUDIT = {
   finding: '#d68fd0',
   repair: '#a78bfa',
   added: '#5fbfb4',
+  pending: '#e0b45a',
 } as const
 
 function graphLabel(n: NodeData): string {
@@ -41,8 +42,14 @@ function auditMark(n: NodeData): Partial<GraphPresentationNode> {
     const tone = n.cls === 'gap' ? AUDIT.GAP : n.cls === 'error' ? AUDIT.ERROR : undefined
     return { color: AUDIT.finding, ...(tone ? { ringColor: tone, ringStyle: 'double', statusLabel: `finding (${n.cls})` } : { statusLabel: 'finding' }) }
   }
-  if (n.kind === 'repair') return { color: AUDIT.repair, outline: 'dashed', statusLabel: 'repair item' }
-  if (n.kind === 'example' || (n.kind === 'work' && n.source === 'audit')) return { color: AUDIT.added, outline: 'dashed', statusLabel: 'added by the audit' }
+  if (n.kind === 'repair') return { color: AUDIT.repair, outline: 'dashed', statusLabel: `repair item: ${n.audit.repair?.state ?? ''}` }
+  if (n.kind === 'example' || (n.kind === 'work' && n.source !== 'draft')) {
+    return { color: AUDIT.added, outline: 'dashed', statusLabel: n.source === 'repair' ? 'source read for a repair' : 'added by the audit' }
+  }
+  if (n.source === 'repair') {
+    const v = n.audit.reaudit?.after ?? null
+    return { color: v ? AUDIT[v] : AUDIT.pending, outline: 'dashed', statusLabel: `added by a repair: ${v ? `re-audit ${v}` : 'awaiting re-audit'}` }
+  }
   if (!s) return { color: AUDIT.none, statusLabel: 'no ledger entry' }
   const loud = s === 'GAP' || s === 'ERROR'
   return { color: AUDIT[s], statusLabel: s, ...(loud ? { ringColor: AUDIT[s], ringStyle: 'double' as const } : {}) }
@@ -59,6 +66,7 @@ const AUDIT_LEGEND: GraphColorLegend = {
     { color: AUDIT.none, label: 'no ledger entry' },
     { color: AUDIT.finding, label: 'finding of the audit' },
     { color: AUDIT.repair, label: 'repair item (dashed)' },
+    { color: AUDIT.pending, label: 'added by a repair, re-audit pending (dashed)' },
     { color: AUDIT.added, label: 'example or source (dashed)' },
   ],
 }

@@ -5,7 +5,8 @@ const PART_TITLE: Record<Section['part'], string> = {
   draft: 'The draft',
   network: 'The network',
   audit: 'The audit',
-  repair: 'The repair',
+  repair: 'The repairs',
+  reaudit: 'The re-audit',
 }
 
 function sectionLabel(s: Section): string {
@@ -32,7 +33,7 @@ export function Shell({ network, current, toc, children }: {
   toc?: React.ReactNode
   children: React.ReactNode
 }) {
-  const parts = (['draft', 'network', 'audit', 'repair'] as const)
+  const parts = (['draft', 'network', 'audit', 'repair', 'reaudit'] as const)
     .map((part) => ({ part, sections: network.sections.filter((s) => s.part === part) }))
     .filter((p) => p.sections.length)
   return (

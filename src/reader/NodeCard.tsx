@@ -1,8 +1,8 @@
 'use client'
 
 import { useState } from 'react'
-import { auditBadge, KIND_WORD, labelNamesKind, SOURCE_LABEL, SOURCE_TITLE } from '@/lib/audit'
-import type { NodeData, Source } from '@/lib/types'
+import { auditBadge, KIND_WORD, labelNamesKind, SOURCE_LABEL, SOURCE_TITLE, verdictTone } from '@/lib/audit'
+import type { NodeData, Part, Source, Status } from '@/lib/types'
 import { Html } from './Html'
 import { useReader } from './store'
 
@@ -46,9 +46,30 @@ export function AuditBadge({ node }: { node: NodeData }) {
   )
 }
 
+/** The repair item a repair block belongs to, with the re-audit's verdict on the block; it opens the item's card. */
+function RepairChip({ part }: { part: Part }) {
+  const entry = useReader((s) => (part.repair ? s.index[part.repair] : undefined))
+  if (!part.repair || !part.state) return null
+  const verdict = (part.state.startsWith('re-audit: ') ? part.state.slice(10) : null) as Status | null
+  const text = `${part.repair} · ${verdict ? `re-audit: ${verdict}` : 'awaiting re-audit'}`
+  const title = verdict ? `Repair item ${part.repair}; the re-audit (REAUDIT.md) judges this block ${verdict}` : `Repair item ${part.repair}; the re-audit of this block is pending`
+  const cls = `badge badge-${verdictTone(verdict)}`
+  if (!entry) return <span className={cls} title={title}>{text}</span>
+  return <a className={cls} title={title} href={placeOf(entry.id, entry.section)} data-node={entry.id}>{text}</a>
+}
+
 function AuditPanel({ node }: { node: NodeData }) {
   const a = node.audit
   const rows: React.ReactNode[] = []
+  if (a.reaudit) {
+    const r = a.reaudit
+    rows.push(
+      <li key="reaudit">
+        <span className="audit-key">Re-audit</span> (REAUDIT.md){r.entry ? <>, ledger {r.entry}: {r.before === r.after ? <>{r.after}, unchanged</> : <>{r.before} → {r.after}</>}</> : r.after ? <>: {r.after}</> : <>: pending</>}
+        {' — '}<Html inline className="prose-inline" html={r.text} />
+      </li>,
+    )
+  }
   for (const e of a.entries) {
     rows.push(
       <li key={`e-${e.id}`}>
@@ -159,9 +180,16 @@ export function NodeCard({ node, variant, onClose }: {
         <details key={i} className={`part part-${p.kind} source-rule-${p.source}`} open={variant === 'panel' && p.kind === 'proof'}>
           <summary>
             <Html inline className="part-title" html={p.title} />
+            <RepairChip part={p} />
             <SourceTag source={p.source} where={p.where} />
           </summary>
           {p.html !== undefined && <Html html={p.html} className="prose" />}
+          {p.note && (
+            <div className="part-note">
+              <span className="part-note-head">Checked for this repair</span>
+              <Html html={p.note} className="prose" />
+            </div>
+          )}
           {p.at && <p className="part-at">In the draft: <a href={p.at.href}>{p.at.text}</a>.</p>}
         </details>
       ))}

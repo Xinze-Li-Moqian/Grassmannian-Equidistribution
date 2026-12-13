@@ -1,8 +1,8 @@
 /** The compiled network, as scripts/vault-export.mjs writes it. Every text is already HTML. */
 
 export type Status = 'VERIFIED' | 'GAP' | 'ERROR' | 'NOT CHECKED'
-/** Who wrote a text: the draft, the extraction of 2026-12-11, the audit of 2026-12-11, a repair, or the reader's own captions. */
-export type Source = 'draft' | 'extraction' | 'audit' | 'repair' | 'reader'
+/** Who wrote a text: the draft, the extraction of 2026-12-11, the audit of 2026-12-11, a repair, the re-audit of the repairs, or the reader's own captions. */
+export type Source = 'draft' | 'extraction' | 'audit' | 'repair' | 'reaudit' | 'reader'
 export type Kind =
   | 'theorem' | 'lemma' | 'proposition' | 'corollary' | 'remark'
   | 'definition' | 'step' | 'cited' | 'standard' | 'work'
@@ -30,12 +30,15 @@ export interface Audit {
   /** What DEPENDENCIES.md found for the cited work, in its own words. */
   sources: { ref: number; text: string } | null
   uncited: { result: string; where: string; comment: string } | null
-  finding?: { cls: 'gap' | 'error' | 'omission'; state: string }
-  repair?: { priority: number; tag: string; state: string }
+  /** A finding's state: open, or repaired and then judged by the re-audit (verdict null while it is pending). */
+  finding?: { cls: 'gap' | 'error' | 'omission'; state: string; verdict: Status | null }
+  repair?: { priority: number; tag: string; state: string; verdict: Status | null }
+  /** What REAUDIT.md says of the node: a ledger status it changes or keeps (entry set), or the verdict on a statement a repair added. */
+  reaudit?: { entry: string | null; before: Status | null; after: Status | null; text: string }
 }
 
 export interface Part {
-  kind: 'proof' | 'expansion' | 'supplement' | 'run' | 'repair' | 'reaudit'
+  kind: 'proof' | 'expansion' | 'supplement' | 'run' | 'repair'
   source: Source
   title: string
   html?: string
@@ -43,6 +46,10 @@ export interface Part {
   where?: string
   finding?: string
   script?: string
+  /** For a repair block: the repair item, the re-audit's verdict on this block, and what was checked for it. */
+  repair?: string
+  state?: string
+  note?: string
 }
 
 export interface NodeData {
@@ -78,7 +85,7 @@ export type Block =
 
 export interface Section {
   id: string
-  part: 'draft' | 'network' | 'audit' | 'repair'
+  part: 'draft' | 'network' | 'audit' | 'repair' | 'reaudit'
   number: string
   title: string
   blocks: Block[]
