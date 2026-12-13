@@ -46,9 +46,53 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D2-index](GE-D2-index.md).
 
 ## Proof
 
-Outline. Apply the covector derivative formula and frame identities. For each fixed t, compactness of the intervening orbit segment gives a neighborhood of z flowing inside the domain up to t. There h ∘ φ_t=h by Xh=0. Differentiate at z and compose with the inverse derivative to obtain ξ_t=−dh at z_t.
+Outline. Apply the covector child to the arbitrary initial covector.
+For a local first integral, obtain equality of function germs along a
+finite negative-time map based at the endpoint. Differentiate that germ
+to identify the same transported negative differential used by the child.
 
-Use [GE-S2-covector](GE-S2-covector.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:52-58.
+### Step 1: Apply the cotangent transport child
+
+Justification: Fix the metric, initial unit direction, orientation, initial
+chart and covering family of smooth angular charts in the statement.
+[GE-S2-covector](GE-S2-covector.md) uses the derivative of the same actual
+negative-time map, with the same initial covector and chart data. Its
+vertical pairing gives the claimed first derivative, C² regularity,
+normal Jacobi equation and simultaneous nonvanishing under the stated
+characteristic hypothesis.
+
+### Step 2: Keep nearby trajectories inside the first integral's domain
+
+Justification: Fix any real $t$, put $q=\varphi_t(z)$ and let $I$ be the
+closed interval with endpoints $0$ and $-t$. The orbit of $q$ stays in the
+given open set $U$ on $I$, by the group law and the assumption on the
+entire orbit of $z$. The inverse image of $U$ under the jointly continuous
+flow is open and contains the compact set $I\times\{q\}$. The tube lemma
+gives a neighborhood $N$ of $q$ such that all $(s,w)$ with $s\in I$ and
+$w\in N$ still map into $U$. For each such $w$, differentiation in any
+smooth angular chart at the current orbit point gives
+$\frac{d}{ds}h(\varphi_s w)=(Xh)(\varphi_s w)=0$. The resulting real function
+is constant on $I$ by the zero derivative criterion. Thus
+$h(\varphi_{-t} w)=h(w)$ for all $w$ in that neighborhood. The interval
+argument applies to positive, zero and negative $t$.
+
+### Step 3: Differentiate the germ at the endpoint
+
+Justification: Let $a=d(t)$, $x=c(z)$, $y=a(q)$ and
+$G(v)=c(\varphi_{-t}(a^{-1}v))$. By continuity, for $v$ near $y$,
+$a^{-1}v\in N$ and $\varphi_{-t}(a^{-1}v)$ lies in the source of $c$.
+The germ from Step 2 gives
+$(h\circ c^{-1})\circ G=h\circ a^{-1}$ near $y$. The chart expression $G$
+is differentiable by the joint smoothness theorem with time fixed at
+$-t$, and $G(y)=x$. Differentiating gives
+$$
+  D(h\circ c^{-1})_x\,DG_y = D(h\circ a^{-1})_y.
+$$
+Choose the actual initial covector $-D(h\circ c^{-1})_x$. The left side
+with the minus sign is its transported value as a covector in the target
+chart, so evaluating at the positive angular vector $(0,1)$ yields
+$j(t)=-(Vh)(q)$. This is the same $j$ as in Step 1, and the construction
+does not require a global first integral or an invariant neighborhood.
 
 ## Lean correspondence
 
@@ -59,6 +103,7 @@ Strict library implementation for the indicated claim or its stated specializati
 
 ## Open issues
 
+- [filled] The finite-segment neighborhood and the negative-time germ justify the differential transport used in the local first-integral clause at Overleaf §2 lines 131–135 and paper §3 lines 52–58.
 
 
 ## Review log
