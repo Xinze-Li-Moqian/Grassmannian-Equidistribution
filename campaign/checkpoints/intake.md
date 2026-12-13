@@ -49,6 +49,8 @@
 - Processed `msg_4310ae12aca0` (`measures` Batch B acceptance review 6/6 PASS, `ctx_f634db6d161c`): `check-receipt` `23/0/14` + all 13 short-path hashes verified by hand via `git show 7b5a39ecc1f1`, `shasum -a 256` verified, queued #7 and forwarded to coordinator and review assistant.
 - Processed `msg_d1470177cbcd` (`Jacobi transport acceptance blocker`): verified `jacobi-transport-integration.json` at `5a7ded1f7fe6`, removed `msg_5740cf821224` (`GE-L2.5` now formalized), queued #1 (Tier 1 `blocker`); logged `msg_6a8813b1d66a` (`Angular Lean drafts` at `9e5f266eb`) for digest.
 - Processed `msg_31b799e63a90`, `msg_95a7e28cea62`, `msg_206f0cb30ea9` (coordinator froze `GE-S6-hopfIndex` and formalized `GE-S2-period`, `GE-S2-covector`, `GE-L2.5`) and `msg_03c4cd0a2a9e` (`Cycles Lean drafts` at `72d6ee39f`): removed `GE-S6-hopfIndex` and `GE-S2-period` from queue (5 open items remain).
+- Processed `msg_d92694b885e5` (`measures` lead Batch B `ready_for_review` at `82e4d1061aa9`): deduplicated into queue #5.
+- Processed `msg_c82255debc66` (`Jacobi transport acceptance review active`, `ctx_30c2d660181e`): removed resolved `msg_d1470177cbcd` (`config-pins` blocker) from queue (4 open items remain) and logged for digest.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
