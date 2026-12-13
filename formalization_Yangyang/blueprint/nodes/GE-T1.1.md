@@ -60,3 +60,6 @@ Draft `GrassmannianYangyang.theorem11` in `GrassmannianYangyang.Frozen.Paper.The
 - [note] The existing reduction still assumes individual convergence on O. Its witness gives the displayed arclength statement via the trajectory bridge.
 
 ## Review log
+
+- 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
+- 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md

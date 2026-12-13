@@ -1,0 +1,280 @@
+{
+ "schema": "campaign-integration-manifest/v2",
+ "package": "conclusion",
+ "nodes": [
+  "GE-S6-average"
+ ],
+ "not_covered": [
+  "GE-S6-C",
+  "GE-S6-GB",
+  "GE-S6-Hopf",
+  "GE-S6-O",
+  "GE-S6-dense",
+  "GE-S6-empty",
+  "GE-S6-flat",
+  "GE-S6-glue",
+  "GE-S6-lower",
+  "GE-S6-sum"
+ ],
+ "scope": "Operational readiness of the listed nodes at the commit and file hashes recorded here. Not a judgement of source fidelity, mathematical correctness or proof quality beyond the mechanical report, not an acceptance verdict, not coverage and not a global audit: those stay with the independent acceptance reviewer and the full build and axiom check (remote_verify.py).",
+ "conditional_on": {},
+ "at": "2026-12-13T21:00:38+00:00",
+ "commit": "68e8e0521d2f07622a1c8032c8394b60fa65aba5",
+ "checkout": "/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution",
+ "lake_dir": ".",
+ "verdict": "FAIL",
+ "failed": [
+  "lean",
+  "fingerprints",
+  "freeze-to-current",
+  "import-closure",
+  "file-hashes",
+  "source-provenance",
+  "quality",
+  "holes",
+  "config-pins"
+ ],
+ "generated_by": {
+  "script": "modules/verification/integration_check.py",
+  "skill_commit": null,
+  "min_status": "formalized",
+  "linters": true,
+  "build": true
+ },
+ "checks": [
+  {
+   "id": "integration-baseline",
+   "status": "SKIP",
+   "summary": "no separately pinned library",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "status",
+   "status": "PASS",
+   "summary": "1 node(s) at formalized or later",
+   "findings": [],
+   "notes": [
+    "package nodes not covered (below statement-frozen, superseded or not named): GE-S6-C, GE-S6-GB, GE-S6-Hopf, GE-S6-O, GE-S6-dense, GE-S6-empty, GE-S6-flat, GE-S6-glue, GE-S6-lower, GE-S6-sum"
+   ],
+   "details": {
+    "GE-S6-average": "formalized"
+   }
+  },
+  {
+   "id": "node-gates",
+   "status": "PASS",
+   "summary": "structure, graph, status and review gates pass (reviewer identities and independence)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/formalization_Yangyang/blueprint --lean GE-S6-average --json",
+    "exit": 1,
+    "log": ".lake/logs/integration-conclusion/20261213T210037Z/blueprint.err"
+   }
+  },
+  {
+   "id": "lean",
+   "status": "FAIL",
+   "summary": "frozen module shape, body, inputs and provider pass; lean state matches each status",
+   "findings": [
+    "GE-S6-average: module file(s) not found: ['GrassmannianYangyang.Frozen.Paper.WeightedLimit', 'GrassmannianYangyang.Provider.Paper.WeightedLimit']"
+   ],
+   "notes": [],
+   "details": {
+    "GE-S6-average": "unknown"
+   }
+  },
+  {
+   "id": "fingerprints",
+   "status": "FAIL",
+   "summary": "live fingerprints equal the recorded ones",
+   "findings": [
+    "GE-S6-average: no fingerprint computed"
+   ],
+   "notes": [],
+   "details": {
+    "GE-S6-average": {
+     "recorded": "n1:000000006726809a",
+     "live": null
+    }
+   }
+  },
+  {
+   "id": "consumer-uses",
+   "status": "SKIP",
+   "summary": "no definition and no declared consumer use among the checked nodes",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "importers",
+   "status": "SKIP",
+   "summary": "no package module changed since its node's freeze",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "changed_modules": {},
+    "importers": {},
+    "global_instance_attributes": {}
+   }
+  },
+  {
+   "id": "freeze-to-current",
+   "status": "FAIL",
+   "summary": "node identity unchanged since each freeze; frozen modules changed only in permitted ways",
+   "findings": [
+    "GE-S6-average: no commit holds its lean_fingerprint n1:000000006726809a; commit the freeze"
+   ],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "review-chronology",
+   "status": "PASS",
+   "summary": "statement reviews precede the freeze (or, for a node shared only after a package-internal freeze, review the unchanged frozen statement); reviewers precede their verdicts; nothing changed after acceptance",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "import-closure",
+   "status": "FAIL",
+   "summary": "frozen modules import only upstream, statement inputs' frozen modules and their provider; no cycle",
+   "findings": [
+    "GE-S6-average: frozen module GrassmannianYangyang/Frozen/Paper/WeightedLimit.lean not found"
+   ],
+   "notes": [
+    "not imported by the roots ['GrassmannianYangyang'] (the full build and axiom check still covers every node's modules and their imports): GrassmannianYangyang/Frozen/Paper/WeightedLimit.lean, GrassmannianYangyang/Provider/Paper/WeightedLimit.lean"
+   ],
+   "details": {
+    "reached_from_roots": {
+     "GrassmannianYangyang/Frozen/Paper/WeightedLimit.lean": false,
+     "GrassmannianYangyang/Provider/Paper/WeightedLimit.lean": false
+    }
+   }
+  },
+  {
+   "id": "provider-chronology",
+   "status": "PASS",
+   "summary": "providers and package-only helpers were first committed after their node's freeze",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "file-hashes",
+   "status": "FAIL",
+   "summary": "every module, node, root, pin and evidence file is committed and unchanged against HEAD",
+   "findings": [
+    "GrassmannianYangyang/Frozen/Paper/WeightedLimit.lean (modules) not found",
+    "GrassmannianYangyang/Provider/Paper/WeightedLimit.lean (modules) not found",
+    "blueprint/nodes/GE-S6-average.md (nodes) is not committed; the manifest binds to HEAD",
+    "campaign/reviews/pilot-GE-S6-average-statement-review.md (evidence) is not committed; the manifest binds to HEAD"
+   ],
+   "notes": [],
+   "details": {
+    "commit": "68e8e0521d2f07622a1c8032c8394b60fa65aba5",
+    "branch": "formalize-thm11",
+    "files": {
+     "modules": {
+      "GrassmannianYangyang/Frozen/Paper/WeightedLimit.lean": {
+       "missing": true
+      },
+      "GrassmannianYangyang/Provider/Paper/WeightedLimit.lean": {
+       "missing": true
+      }
+     },
+     "nodes": {
+      "blueprint/nodes/GE-S6-average.md": {
+       "sha256": "ff7ee7213f96d9c3c8f30159f74cf16df857072e0026c929211d55912f7d8d10",
+       "tracked": false,
+       "clean": false
+      }
+     },
+     "roots": {},
+     "pins": {},
+     "config": {},
+     "evidence": {
+      "campaign/reviews/pilot-GE-S6-average-statement-review.md": {
+       "sha256": "768bdecdce766dfcc7b9f4d5ca603806755ea98bd2b71e3eb7e2f694380f1d1c",
+       "tracked": false,
+       "clean": false
+      }
+     },
+     "mentioned": {
+      "formalization/GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean": {
+       "sha256": "1bff632d476f92f2d0df0b5d7bbc58b4d5f3830bb6b4b254928660d947852fbf",
+       "tracked": true,
+       "clean": true
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "source-provenance",
+   "status": "FAIL",
+   "summary": "",
+   "findings": [
+    "source ../paper/main.pdf not found"
+   ],
+   "notes": [],
+   "details": {
+    "inventory": "formalization_Yangyang/blueprint/inventory.json",
+    "source": "../paper/main.pdf",
+    "recorded_sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4"
+   }
+  },
+  {
+   "id": "quality",
+   "status": "FAIL",
+   "summary": "",
+   "findings": [
+    "quality_report.py exited 2 without a report: ality_report.py [-h] [--changed-since CHANGED_SINCE] [--json]\n                         [--linters] [--lake-dir LAKE_DIR]\n                         [--blueprint BLUEPRINT]\n                         [files ...]\nquality_report.py: error: set verification.roots, pass explicit FILEs, or use --changed-since"
+   ],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "joint-import",
+   "status": "SKIP",
+   "summary": "no built module to import",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "holes",
+   "status": "FAIL",
+   "summary": "no sorry, admit or axiom in the package's modules outside frozen stubs",
+   "findings": [
+    "remote_verify.py scan exited 1: no project module found for roots ['GrassmannianYangyang']"
+   ],
+   "notes": [],
+   "details": {
+    "exit": 1,
+    "hits": []
+   }
+  },
+  {
+   "id": "config-pins",
+   "status": "FAIL",
+   "summary": "configuration valid; lakefile, lake-manifest and installed packages agree on the pins, with no tracked changes in the installed packages",
+   "findings": [
+    "check_formalization_config.py gave no report (exit 2): MISSING /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/formalization.json: run the skill's setup step and ask the owner to choose models.",
+    "lake-manifest.json missing or not JSON"
+   ],
+   "notes": [],
+   "details": {
+    "lean_toolchain": null,
+    "packages": {},
+    "unverified_packages": [],
+    "config_exit": 2
+   }
+  }
+ ],
+ "logs": ".lake/logs/integration-conclusion/20261213T210037Z"
+}

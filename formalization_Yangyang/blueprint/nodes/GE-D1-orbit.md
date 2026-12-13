@@ -58,3 +58,6 @@ end
 - [note] Tau Ceti supplies the general trajectory structure. Its concrete unit-flow specialization retains the positive marked period and excludes stationary points.
 
 ## Review log
+
+- 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
+- 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md

@@ -43,3 +43,6 @@ Draft `GrassmannianYangyang.orbitPersistence` in `GrassmannianYangyang.Frozen.Pa
 - [doubt] This is hmove of theorem14_of_selection, generalized beyond the negative-χ standing convention of §5 by emptiness in GE-S6-empty. Marking and continuity of normalized integration remain open.
 
 ## Review log
+
+- 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
+- 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md

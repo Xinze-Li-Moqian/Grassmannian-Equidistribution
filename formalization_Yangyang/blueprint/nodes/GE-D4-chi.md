@@ -55,3 +55,6 @@ end
 - [note] Use the compact boundaryless manifold theorem to derive finite CW type. Do not add this instance to the source-facing hypotheses. The upstream definition is at TauCeti/AlgebraicTopology/Cellular/EulerCharacteristic/FiniteCWType.lean:172.
 
 ## Review log
+
+- 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
+- 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md

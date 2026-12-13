@@ -51,3 +51,6 @@ Draft `GrassmannianYangyang.corollary12` in `GrassmannianYangyang.Frozen.Paper.C
 - [note] No reference-edition proof. Overleaf line 59 is an editorial placeholder. The audit gives the correction and the library normalizes by constant rescaling before taking closure.
 
 ## Review log
+
+- 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
+- 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md

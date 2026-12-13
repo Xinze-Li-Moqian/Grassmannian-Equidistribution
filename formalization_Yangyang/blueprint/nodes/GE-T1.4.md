@@ -48,3 +48,6 @@ Draft `GrassmannianYangyang.theorem14` in `GrassmannianYangyang.Frozen.Paper.The
 - [doubt] Selection in §5 has χ<0. Discharge the remaining case by emptiness of O. The reduction needs a reference metric and orbit motion. Split off the empty metric space before choosing a reference.
 
 ## Review log
+
+- 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
+- 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md
