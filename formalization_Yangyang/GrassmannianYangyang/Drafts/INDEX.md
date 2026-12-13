@@ -83,3 +83,17 @@ GE-S4-Bonahon is drafted in the disk presentation of an oriented finite-type sur
 | GE-S5-shrink | `sameTrace` | [Geodesics.lean](Geodesics.lean) |
 
 GE-S5-Fermi uses the signed finite control statement in ee31678 and needs statement review. GE-S5-periodic states the fixed-vector exclusion, with the alternative index contradiction left to proof. GE-S5-axis uses the infimum of projected lengths of compatible lifts for distance.
+
+## Support
+
+| Node | Declaration | File |
+| --- | --- | --- |
+| GE-C3.2 | `conjugateMember` | [Support.lean](Support.lean) |
+| GE-L3.1 | `supportInclusion` | [Support.lean](Support.lean) |
+| GE-S3-J | `positiveJacobi` | [Support.lean](Support.lean) |
+| GE-S3-cluster | `clusters` | [Support.lean](Support.lean) |
+| GE-S3-cover | `liftSupport` | [Support.lean](Support.lean) |
+| GE-S3-gap | `gapIdentity` | [Support.lean](Support.lean) |
+| GE-S3-hit | `hit` | [Support.lean](Support.lean) |
+| GE-S3-regular | `regular` | [Support.lean](Support.lean) |
+| GE-S3-sign | `derivativeSign` | [Support.lean](Support.lean) |
