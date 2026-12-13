@@ -337,3 +337,215 @@
 {"at": "2026-12-13T21:29:29+00:00", "kind": "check", "summary": "commit: ok", "mode": "commit", "nodes": 2, "seconds": 0.2, "commit": "d783983aa1df"}
 {"at": "2026-12-13T21:29:38+00:00", "kind": "check", "summary": "structure: ok", "mode": "structure", "seconds": 0.1, "commit": "d783983aa1df"}
 {"at": "2026-12-13T21:29:38+00:00", "kind": "check", "summary": "structure: ok", "mode": "structure", "seconds": 0.1, "commit": "d783983aa1df", "warnings": 27}
+{"at": "2026-12-13T21:29:44+00:00", "kind": "interface_change", "summary": "Canonical statement-input edits needed before the geometry statement batch: append GE-D1-metric to GE-D1-angle; append GE-D1-flow, GE-D1-metric and GE-D1-sphere to GE-D1-orbitLaw; append GE-D1-metric to GE-D2-map. The Lean checker requires directly named frozen declarations in statement_inputs. GE-D1-region v1 already defines the same full-line predicate via upstream and needs no frozen edit; GE-C3.2 at statement-specified can name GE-D1-jacobi directly for its conjugate-direction conclusion.", "role": "lead", "package": "geometry", "task": "task_2e3949f3de5f", "dispatch": "ctx_aa1c6a9af310", "evidence": "blueprint/nodes/GE-D1-orbitLaw.md"}
+{"at": "2026-12-13T21:30:09+00:00", "kind": "status", "summary": "GE-C3.2: scaffold -> statement-specified", "node": "GE-C3.2", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:09+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "ffc583d4e44a"}
+{"at": "2026-12-13T21:30:09+00:00", "kind": "status", "summary": "GE-L3.1: scaffold -> statement-specified", "node": "GE-L3.1", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:09+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.2, "commit": "ffc583d4e44a"}
+{"at": "2026-12-13T21:30:09+00:00", "kind": "status", "summary": "GE-S3-J: scaffold -> statement-specified", "node": "GE-S3-J", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:09+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "ffc583d4e44a"}
+{"at": "2026-12-13T21:30:09+00:00", "kind": "status", "summary": "GE-S3-cluster: scaffold -> statement-specified", "node": "GE-S3-cluster", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:10+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "ffc583d4e44a"}
+{"at": "2026-12-13T21:30:10+00:00", "kind": "status", "summary": "GE-S3-cover: scaffold -> statement-specified", "node": "GE-S3-cover", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:10+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "ffc583d4e44a"}
+{"at": "2026-12-13T21:30:10+00:00", "kind": "status", "summary": "GE-S3-gap: scaffold -> statement-specified", "node": "GE-S3-gap", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:10+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.2, "commit": "ffc583d4e44a"}
+{"at": "2026-12-13T21:30:10+00:00", "kind": "status", "summary": "GE-S3-hit: scaffold -> statement-specified", "node": "GE-S3-hit", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:10+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.2, "commit": "ffc583d4e44a"}
+{"at": "2026-12-13T21:30:11+00:00", "kind": "status", "summary": "GE-S3-regular: scaffold -> statement-specified", "node": "GE-S3-regular", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:11+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "555c4c722f0b"}
+{"at": "2026-12-13T21:30:11+00:00", "kind": "status", "summary": "GE-S3-sign: scaffold -> statement-specified", "node": "GE-S3-sign", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:11+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.2, "commit": "555c4c722f0b"}
+{"at": "2026-12-13T21:30:11+00:00", "kind": "progress", "summary": "committed 9 node file(s) at 5ca3dfc61: Specify support statements and source arguments", "evidence": "5ca3dfc61"}
+{"at": "2026-12-13T21:30:11+00:00", "kind": "check", "summary": "commit: ok", "mode": "commit", "nodes": 9, "seconds": 0.2, "commit": "5ca3dfc6152e"}
+{"at": "2026-12-13T21:30:12+00:00", "kind": "status", "summary": "GE-C6.1: scaffold -> statement-specified", "node": "GE-C6.1", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:12+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "5ca3dfc6152e"}
+{"at": "2026-12-13T21:30:12+00:00", "kind": "status", "summary": "GE-R6.2: scaffold -> statement-specified", "node": "GE-R6.2", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:12+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "5ca3dfc6152e"}
+{"at": "2026-12-13T21:30:12+00:00", "kind": "status", "summary": "GE-S1-nonpositive: scaffold -> statement-specified", "node": "GE-S1-nonpositive", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:12+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "5ca3dfc6152e"}
+{"at": "2026-12-13T21:30:12+00:00", "kind": "status", "summary": "GE-S5-primitive: scaffold -> statement-specified", "node": "GE-S5-primitive", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:12+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.2, "commit": "5ca3dfc6152e"}
+{"at": "2026-12-13T21:30:13+00:00", "kind": "status", "summary": "GE-S6-convex: scaffold -> statement-specified", "node": "GE-S6-convex", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:13+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "5ca3dfc6152e"}
+{"at": "2026-12-13T21:30:13+00:00", "kind": "status", "summary": "GE-S6-inject: scaffold -> statement-specified", "node": "GE-S6-inject", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:13+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.2, "commit": "5ca3dfc6152e"}
+{"at": "2026-12-13T21:30:13+00:00", "kind": "status", "summary": "GE-S6-lift: scaffold -> statement-specified", "node": "GE-S6-lift", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:13+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.2, "commit": "5ca3dfc6152e"}
+{"at": "2026-12-13T21:30:13+00:00", "kind": "status", "summary": "GE-S6-nofocal: scaffold -> statement-specified", "node": "GE-S6-nofocal", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:13+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "5ca3dfc6152e"}
+{"at": "2026-12-13T21:30:14+00:00", "kind": "status", "summary": "GE-S6-null: scaffold -> statement-specified", "node": "GE-S6-null", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:14+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "5ca3dfc6152e"}
+{"at": "2026-12-13T21:30:14+00:00", "kind": "status", "summary": "GE-S6-parallel: scaffold -> statement-specified", "node": "GE-S6-parallel", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:14+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "5ca3dfc6152e"}
+{"at": "2026-12-13T21:30:14+00:00", "kind": "status", "summary": "GE-S6-quotient: scaffold -> statement-specified", "node": "GE-S6-quotient", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:14+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "5ca3dfc6152e"}
+{"at": "2026-12-13T21:30:14+00:00", "kind": "status", "summary": "GE-S6-spec: scaffold -> statement-specified", "node": "GE-S6-spec", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:14+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "5ca3dfc6152e"}
+{"at": "2026-12-13T21:30:14+00:00", "kind": "status", "summary": "GE-S6-sphere: scaffold -> statement-specified", "node": "GE-S6-sphere", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:14+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "5ca3dfc6152e"}
+{"at": "2026-12-13T21:30:15+00:00", "kind": "progress", "summary": "committed 13 node file(s) at b0d674463: Specify special statements and source arguments", "evidence": "b0d674463"}
+{"at": "2026-12-13T21:30:15+00:00", "kind": "check", "summary": "commit: ok", "mode": "commit", "nodes": 13, "seconds": 0.2, "commit": "b0d674463115"}
+{"at": "2026-12-13T21:30:15+00:00", "kind": "status", "summary": "GE-S6-C: scaffold -> statement-specified", "node": "GE-S6-C", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:15+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "b0d674463115"}
+{"at": "2026-12-13T21:30:15+00:00", "kind": "status", "summary": "GE-S6-GB: scaffold -> statement-specified", "node": "GE-S6-GB", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:15+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "b0d674463115"}
+{"at": "2026-12-13T21:30:15+00:00", "kind": "status", "summary": "GE-S6-Hopf: scaffold -> statement-specified", "node": "GE-S6-Hopf", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:15+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "b0d674463115"}
+{"at": "2026-12-13T21:30:16+00:00", "kind": "status", "summary": "GE-S6-O: scaffold -> statement-specified", "node": "GE-S6-O", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:16+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "b0d674463115"}
+{"at": "2026-12-13T21:30:16+00:00", "kind": "status", "summary": "GE-S6-dense: scaffold -> statement-specified", "node": "GE-S6-dense", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:16+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "b0d674463115"}
+{"at": "2026-12-13T21:30:16+00:00", "kind": "status", "summary": "GE-S6-flat: scaffold -> statement-specified", "node": "GE-S6-flat", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:16+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "b0d674463115"}
+{"at": "2026-12-13T21:30:17+00:00", "kind": "status", "summary": "GE-S6-glue: scaffold -> statement-specified", "node": "GE-S6-glue", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:17+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "b0d674463115"}
+{"at": "2026-12-13T21:30:17+00:00", "kind": "status", "summary": "GE-S6-lower: scaffold -> statement-specified", "node": "GE-S6-lower", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:17+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.2, "commit": "b0d674463115"}
+{"at": "2026-12-13T21:30:17+00:00", "kind": "status", "summary": "GE-S6-sum: scaffold -> statement-specified", "node": "GE-S6-sum", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:30:17+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "b0d674463115"}
+{"at": "2026-12-13T21:30:17+00:00", "kind": "progress", "summary": "committed 9 node file(s) at f2e26b4c2: Specify conclusion statements and source arguments", "evidence": "f2e26b4c2"}
+{"at": "2026-12-13T21:30:17+00:00", "kind": "check", "summary": "commit: ok", "mode": "commit", "nodes": 9, "seconds": 0.3, "commit": "f2e26b4c2695"}
+{"at": "2026-12-13T21:30:30+00:00", "kind": "check", "summary": "lean: ok", "mode": "lean", "nodes": 18, "seconds": 21.8, "commit": "f2e26b4c2695", "warnings": 27}
+{"at": "2026-12-13T21:30:38+00:00", "kind": "blocker", "summary": "Jacobi source nodes are specified. GE-D2-index is blocked by GE-D1-jacobi and GE-S2-frame by GE-D1-angle; both edges appear unused by their statements. Please adjudicate these edges for the first statement-review batch and arrange literature specification/freeze of GE-X-morseIndex for the segment sketch. GE-S2-closed expansion and the two retained worker reports are committed.", "role": "lead", "package": "jacobi", "session": "orca_session_id:60993c55-af5c-4b3d-b258-9c3bb44b95cb", "task": "task_4932eea95e05", "dispatch": "ctx_ecf3b2e00f26", "evidence": "campaign/worker-reports/jacobi-lead-frontier.md"}
+{"at": "2026-12-13T21:31:02+00:00", "kind": "status", "summary": "GE-S5-continue: scaffold -> statement-specified", "node": "GE-S5-continue", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:02+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "f2e26b4c2695"}
+{"at": "2026-12-13T21:31:02+00:00", "kind": "status", "summary": "GE-S5-current: scaffold -> statement-specified", "node": "GE-S5-current", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:02+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "f2e26b4c2695"}
+{"at": "2026-12-13T21:31:02+00:00", "kind": "status", "summary": "GE-S5-diagonal: scaffold -> statement-specified", "node": "GE-S5-diagonal", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:02+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "f2e26b4c2695"}
+{"at": "2026-12-13T21:31:02+00:00", "kind": "status", "summary": "GE-S5-distinct: scaffold -> statement-specified", "node": "GE-S5-distinct", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:02+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "f2e26b4c2695"}
+{"at": "2026-12-13T21:31:03+00:00", "kind": "status", "summary": "GE-S5-limit: scaffold -> statement-specified", "node": "GE-S5-limit", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:03+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "f2e26b4c2695"}
+{"at": "2026-12-13T21:31:03+00:00", "kind": "status", "summary": "GE-S5-log: scaffold -> statement-specified", "node": "GE-S5-log", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:03+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "f2e26b4c2695"}
+{"at": "2026-12-13T21:31:03+00:00", "kind": "status", "summary": "GE-S5-moments: scaffold -> statement-specified", "node": "GE-S5-moments", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:03+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "f2e26b4c2695"}
+{"at": "2026-12-13T21:31:03+00:00", "kind": "status", "summary": "GE-S5-normalize: scaffold -> statement-specified", "node": "GE-S5-normalize", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:03+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.2, "commit": "f2e26b4c2695"}
+{"at": "2026-12-13T21:31:04+00:00", "kind": "status", "summary": "GE-S5-penalty: scaffold -> statement-specified", "node": "GE-S5-penalty", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:04+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "f2e26b4c2695"}
+{"at": "2026-12-13T21:31:04+00:00", "kind": "status", "summary": "GE-S5-residual: scaffold -> statement-specified", "node": "GE-S5-residual", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:04+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "f2e26b4c2695"}
+{"at": "2026-12-13T21:31:04+00:00", "kind": "status", "summary": "GE-S5-uniform: scaffold -> statement-specified", "node": "GE-S5-uniform", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:04+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "f2e26b4c2695"}
+{"at": "2026-12-13T21:31:04+00:00", "kind": "status", "summary": "GE-S5-variation: scaffold -> statement-specified", "node": "GE-S5-variation", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:04+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "f2e26b4c2695"}
+{"at": "2026-12-13T21:31:04+00:00", "kind": "progress", "summary": "committed 12 node file(s) at 7bc98f2ac: Specify selection statements and source arguments", "evidence": "7bc98f2ac"}
+{"at": "2026-12-13T21:31:04+00:00", "kind": "check", "summary": "commit: ok", "mode": "commit", "nodes": 12, "seconds": 0.2, "commit": "7bc98f2ac4ed"}
+{"at": "2026-12-13T21:31:06+00:00", "kind": "status", "summary": "GE-D2-KS: scaffold -> statement-specified", "node": "GE-D2-KS", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:06+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "7bc98f2ac4ed"}
+{"at": "2026-12-13T21:31:06+00:00", "kind": "status", "summary": "GE-D2-jet: scaffold -> statement-specified", "node": "GE-D2-jet", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:06+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "7bc98f2ac4ed"}
+{"at": "2026-12-13T21:31:06+00:00", "kind": "progress", "summary": "committed 2 node file(s) at 68c9cefe62: Specify dynamics statements and source arguments", "evidence": "68c9cefe62"}
+{"at": "2026-12-13T21:31:06+00:00", "kind": "check", "summary": "commit: ok", "mode": "commit", "nodes": 2, "seconds": 0.2, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:07+00:00", "kind": "status", "summary": "GE-S3-C2: scaffold -> statement-specified", "node": "GE-S3-C2", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:07+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:07+00:00", "kind": "status", "summary": "GE-S3-Gdelta: scaffold -> statement-specified", "node": "GE-S3-Gdelta", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:07+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:07+00:00", "kind": "status", "summary": "GE-S3-approx: scaffold -> statement-specified", "node": "GE-S3-approx", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:07+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:07+00:00", "kind": "status", "summary": "GE-S3-baire: scaffold -> statement-specified", "node": "GE-S3-baire", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:07+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:07+00:00", "kind": "status", "summary": "GE-S3-cross: scaffold -> statement-specified", "node": "GE-S3-cross", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:07+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:08+00:00", "kind": "status", "summary": "GE-S3-descend: scaffold -> statement-specified", "node": "GE-S3-descend", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:08+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:08+00:00", "kind": "status", "summary": "GE-S3-disk: scaffold -> statement-specified", "node": "GE-S3-disk", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:08+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:08+00:00", "kind": "status", "summary": "GE-S3-family: scaffold -> statement-specified", "node": "GE-S3-family", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:08+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:08+00:00", "kind": "status", "summary": "GE-S3-hyper: scaffold -> statement-specified", "node": "GE-S3-hyper", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:08+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:08+00:00", "kind": "status", "summary": "GE-S3-mark: scaffold -> statement-specified", "node": "GE-S3-mark", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:08+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:09+00:00", "kind": "status", "summary": "GE-S3-model: scaffold -> statement-specified", "node": "GE-S3-model", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:09+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:09+00:00", "kind": "status", "summary": "GE-S3-open: scaffold -> statement-specified", "node": "GE-S3-open", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:09+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:09+00:00", "kind": "status", "summary": "GE-S3-project: scaffold -> statement-specified", "node": "GE-S3-project", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:09+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:09+00:00", "kind": "status", "summary": "GE-S3-select: scaffold -> statement-specified", "node": "GE-S3-select", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:09+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:09+00:00", "kind": "status", "summary": "GE-S3-sequences: scaffold -> statement-specified", "node": "GE-S3-sequences", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:31:09+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "68c9cefe62cd"}
+{"at": "2026-12-13T21:31:10+00:00", "kind": "progress", "summary": "committed 15 node file(s) at c3ead4370: Specify density statements and source arguments", "evidence": "c3ead4370"}
+{"at": "2026-12-13T21:31:10+00:00", "kind": "check", "summary": "commit: ok", "mode": "commit", "nodes": 15, "seconds": 0.2, "commit": "c3ead4370905"}
+{"at": "2026-12-13T21:31:31+00:00", "kind": "check", "summary": "lean: ok", "mode": "lean", "nodes": 1, "seconds": 8.7, "commit": "c3ead4370905", "warnings": 28}
+{"at": "2026-12-13T21:31:44+00:00", "kind": "check", "summary": "integration conclusion: FAIL (provider-chronology, config-pins)", "mode": "integration", "package": "conclusion", "nodes": 1, "seconds": 21.9, "commit": "c3ead4370905", "failures": {"provider-chronology": ["GE-S6-average"], "config-pins": ["-"]}, "evidence": "campaign/reviews/conclusion-integration.json"}
+{"at": "2026-12-13T21:32:00+00:00", "kind": "skill_issue", "summary": "integration_check provider-chronology: Context.freeze/Repo.first use git log without --follow, so after blueprint/ moved to the repo root (cb92b1094) the freeze of GE-S6-average is dated to the move commit. Real freeze 26d967132 (node file at formalization_Yangyang/blueprint/nodes/GE-S6-average.md) is an ancestor of the provider's first commit de5ed35fc, so the rule is met; the check cannot see it.", "role": "coordinator", "evidence": "campaign/reviews/conclusion-integration.json"}
+{"at": "2026-12-13T21:32:01+00:00", "kind": "skill_issue", "summary": "integration_check config-pins: every lake-manifest package is required under .lake/packages, but a Lake path dependency (GrassmannianEquidistribution, dir ../formalization, no rev) is never installed there, so the check fails for every project with a path dependency. It should verify a path dependency's directory and its committed state instead.", "role": "coordinator", "evidence": "campaign/reviews/conclusion-integration.json"}
+{"at": "2026-12-13T21:32:09+00:00", "kind": "status", "summary": "GE-S1-curves: scaffold -> statement-specified", "node": "GE-S1-curves", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:09+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "c3ead4370905"}
+{"at": "2026-12-13T21:32:09+00:00", "kind": "status", "summary": "GE-S1-disk: scaffold -> statement-specified", "node": "GE-S1-disk", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:09+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "c3ead4370905"}
+{"at": "2026-12-13T21:32:09+00:00", "kind": "status", "summary": "GE-S1-even: scaffold -> statement-specified", "node": "GE-S1-even", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:09+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "c3ead4370905"}
+{"at": "2026-12-13T21:32:09+00:00", "kind": "status", "summary": "GE-S1-frame: scaffold -> statement-specified", "node": "GE-S1-frame", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:09+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "c3ead4370905"}
+{"at": "2026-12-13T21:32:09+00:00", "kind": "status", "summary": "GE-S1-generic: scaffold -> statement-specified", "node": "GE-S1-generic", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:09+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "c3ead4370905"}
+{"at": "2026-12-13T21:32:10+00:00", "kind": "status", "summary": "GE-S1-smooth: scaffold -> statement-specified", "node": "GE-S1-smooth", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:10+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "c3ead4370905"}
+{"at": "2026-12-13T21:32:10+00:00", "kind": "progress", "summary": "committed 6 node file(s) at a1e7ccfd3: Specify main statements and source arguments", "evidence": "a1e7ccfd3"}
+{"at": "2026-12-13T21:32:10+00:00", "kind": "check", "summary": "commit: ok", "mode": "commit", "nodes": 6, "seconds": 0.3, "commit": "a1e7ccfd30f4"}
+{"at": "2026-12-13T21:32:11+00:00", "kind": "status", "summary": "GE-S1-approx: scaffold -> statement-specified", "node": "GE-S1-approx", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:11+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "a1e7ccfd30f4"}
+{"at": "2026-12-13T21:32:12+00:00", "kind": "status", "summary": "GE-S1-directions: scaffold -> statement-specified", "node": "GE-S1-directions", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:12+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.2, "commit": "a1e7ccfd30f4"}
+{"at": "2026-12-13T21:32:12+00:00", "kind": "status", "summary": "GE-S1-jet: scaffold -> statement-specified", "node": "GE-S1-jet", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:12+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "a1e7ccfd30f4"}
+{"at": "2026-12-13T21:32:12+00:00", "kind": "status", "summary": "GE-S1-pullback: scaffold -> statement-specified", "node": "GE-S1-pullback", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:12+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.2, "commit": "a1e7ccfd30f4"}
+{"at": "2026-12-13T21:32:13+00:00", "kind": "progress", "summary": "committed 4 node file(s) at 67821a86aa: Specify closing statements and source arguments", "evidence": "67821a86aa"}
+{"at": "2026-12-13T21:32:13+00:00", "kind": "check", "summary": "commit: ok", "mode": "commit", "nodes": 4, "seconds": 0.3, "commit": "67821a86aaed"}
+{"at": "2026-12-13T21:32:13+00:00", "kind": "status", "summary": "GE-L3.3: scaffold -> statement-specified", "node": "GE-L3.3", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:13+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "67821a86aaed"}
+{"at": "2026-12-13T21:32:14+00:00", "kind": "status", "summary": "GE-P3.4: scaffold -> statement-specified", "node": "GE-P3.4", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:14+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "67821a86aaed"}
+{"at": "2026-12-13T21:32:14+00:00", "kind": "status", "summary": "GE-S3-clear: scaffold -> statement-specified", "node": "GE-S3-clear", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:14+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "67821a86aaed"}
+{"at": "2026-12-13T21:32:14+00:00", "kind": "status", "summary": "GE-S3-cone: scaffold -> statement-specified", "node": "GE-S3-cone", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:14+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "67821a86aaed"}
+{"at": "2026-12-13T21:32:14+00:00", "kind": "status", "summary": "GE-S3-continue: scaffold -> statement-specified", "node": "GE-S3-continue", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:15+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.2, "commit": "67821a86aaed"}
+{"at": "2026-12-13T21:32:15+00:00", "kind": "status", "summary": "GE-S3-cut: scaffold -> statement-specified", "node": "GE-S3-cut", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:15+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "67821a86aaed"}
+{"at": "2026-12-13T21:32:15+00:00", "kind": "status", "summary": "GE-S3-factor: scaffold -> statement-specified", "node": "GE-S3-factor", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:15+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "67821a86aaed"}
+{"at": "2026-12-13T21:32:15+00:00", "kind": "status", "summary": "GE-S3-positive: scaffold -> statement-specified", "node": "GE-S3-positive", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:15+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.2, "commit": "67821a86aaed"}
+{"at": "2026-12-13T21:32:15+00:00", "kind": "status", "summary": "GE-S3-realize: scaffold -> statement-specified", "node": "GE-S3-realize", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:15+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "67821a86aaed"}
+{"at": "2026-12-13T21:32:16+00:00", "kind": "status", "summary": "GE-S3-saturate: scaffold -> statement-specified", "node": "GE-S3-saturate", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:16+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "67821a86aaed"}
+{"at": "2026-12-13T21:32:16+00:00", "kind": "status", "summary": "GE-S3-stable: scaffold -> statement-specified", "node": "GE-S3-stable", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:16+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "67821a86aaed"}
+{"at": "2026-12-13T21:32:16+00:00", "kind": "status", "summary": "GE-S3-transverse: scaffold -> statement-specified", "node": "GE-S3-transverse", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:16+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "67821a86aaed"}
+{"at": "2026-12-13T21:32:16+00:00", "kind": "progress", "summary": "committed 12 node file(s) at 69bd01b07: Specify analytic statements and source arguments", "evidence": "69bd01b07"}
+{"at": "2026-12-13T21:32:16+00:00", "kind": "check", "summary": "commit: ok", "mode": "commit", "nodes": 12, "seconds": 0.2, "commit": "69bd01b07fc3"}
+{"at": "2026-12-13T21:32:17+00:00", "kind": "status", "summary": "GE-P4.3: scaffold -> statement-specified", "node": "GE-P4.3", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:17+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "69bd01b07fc3"}
+{"at": "2026-12-13T21:32:17+00:00", "kind": "status", "summary": "GE-S4-bigon: scaffold -> statement-specified", "node": "GE-S4-bigon", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:17+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "69bd01b07fc3"}
+{"at": "2026-12-13T21:32:17+00:00", "kind": "status", "summary": "GE-S4-diff: scaffold -> statement-specified", "node": "GE-S4-diff", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:17+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "69bd01b07fc3"}
+{"at": "2026-12-13T21:32:18+00:00", "kind": "status", "summary": "GE-S4-fatou: scaffold -> statement-specified", "node": "GE-S4-fatou", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:18+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "69bd01b07fc3"}
+{"at": "2026-12-13T21:32:18+00:00", "kind": "status", "summary": "GE-S4-first: scaffold -> statement-specified", "node": "GE-S4-first", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:18+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "69bd01b07fc3"}
+{"at": "2026-12-13T21:32:18+00:00", "kind": "status", "summary": "GE-S4-frame: scaffold -> statement-specified", "node": "GE-S4-frame", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:18+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.2, "commit": "69bd01b07fc3"}
+{"at": "2026-12-13T21:32:18+00:00", "kind": "status", "summary": "GE-S4-jac: scaffold -> statement-specified", "node": "GE-S4-jac", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:18+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "69bd01b07fc3"}
+{"at": "2026-12-13T21:32:19+00:00", "kind": "status", "summary": "GE-S4-max: scaffold -> statement-specified", "node": "GE-S4-max", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:19+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "69bd01b07fc3"}
+{"at": "2026-12-13T21:32:19+00:00", "kind": "status", "summary": "GE-S4-short: scaffold -> statement-specified", "node": "GE-S4-short", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:19+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "69bd01b07fc3"}
+{"at": "2026-12-13T21:32:19+00:00", "kind": "status", "summary": "GE-S4-sine: scaffold -> statement-specified", "node": "GE-S4-sine", "branch": "formalize-thm11", "from": "scaffold", "to": "statement-specified"}
+{"at": "2026-12-13T21:32:19+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 0.1, "commit": "69bd01b07fc3"}
+{"at": "2026-12-13T21:32:19+00:00", "kind": "progress", "summary": "committed 10 node file(s) at 6df55ee9b: Specify angular statements and source arguments", "evidence": "6df55ee9b"}
+{"at": "2026-12-13T21:32:19+00:00", "kind": "check", "summary": "commit: ok", "mode": "commit", "nodes": 10, "seconds": 0.2, "commit": "6df55ee9b803"}
+{"at": "2026-12-13T21:32:30+00:00", "kind": "check", "summary": "consumer-uses: ok", "mode": "consumer-uses", "seconds": 81.4, "commit": "6df55ee9b803"}
