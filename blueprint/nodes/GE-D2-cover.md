@@ -1,7 +1,7 @@
 ---
 id: GE-D2-cover
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:orientation-lift (overleaf/sections/02-preliminaries.tex:36) · overleaf/sections/02-preliminaries.tex:36-59 · paper/sections/02-preliminaries.tex:26-38"
 package: measures
 statement_inputs: [GE-D1-metric, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.orientationCover
 lean_module: GrassmannianYangyang.Frozen.Paper.OrientationCover
+lean_fingerprint: n1:000000000a7ace4a:0000000044ffb96a
 ---
 
 # GE-D2-cover: Prescribed orientation cover

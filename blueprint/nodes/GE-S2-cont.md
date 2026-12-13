@@ -1,7 +1,7 @@
 ---
 id: GE-S2-cont
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:29-33 · paper/sections/02-preliminaries.tex:4-9"
 package: measures
 statement_inputs: [GE-D1-normal, GE-D1-area, GE-D1-liouville, GE-D2-radial, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.weakContinuityMeasures
 lean_module: GrassmannianYangyang.Frozen.Paper.WeakContinuity
+lean_fingerprint: n1:0000000033c38e6d
 ---
 
 # GE-S2-cont: Weak continuity of area and Liouville laws

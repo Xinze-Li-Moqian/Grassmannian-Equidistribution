@@ -1,7 +1,7 @@
 ---
 id: GE-S2-liouville
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:29-33 · paper/sections/02-preliminaries.tex:11-13"
 package: measures
 statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.liouvilleMemAdmissible
 lean_module: GrassmannianYangyang.Frozen.Paper.LiouvilleAdmissible
+lean_fingerprint: n1:0000000059e2c468
 ---
 
 # GE-S2-liouville: Liouville membership without orientability
