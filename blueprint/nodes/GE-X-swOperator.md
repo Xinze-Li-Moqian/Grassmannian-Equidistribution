@@ -20,16 +20,15 @@ external: true
 
 > “If $P$ is a partial differential operator on $M$ with analytic coefficients and $Pu=f$, then $\mathrm{WF}_a(u)\subseteq\mathrm{WF}_a(f)\cup\mathrm{char}(P)$, where $\mathrm{char}(P)\subset T^*M\setminus0$ is the characteristic set of $P$, i.e. the zero set of the principal symbol of $P$.”
 
-For analytic coefficients and $Pu=f$ the [Appendix C rule](https://arxiv.org/pdf/2302.02709v2#page=35) is
-$$\mathrm{WF}_A(u)\subseteq\mathrm{WF}_A(f)\cup\operatorname{char}(P),\qquad
-\operatorname{char}(P)=\{(x,\xi)\in T^*M\setminus0:\sigma_P(x,\xi)=0\}.$$
-Take $f=0$ for the general homogeneous clause. The strict GE-S2-WF-X proof already handles transport.
+[Strohmaier–Witten, arXiv 2302.02709v2, Appendix C pp. 34–35, unnumbered differential-operator rule](https://arxiv.org/pdf/2302.02709v2#page=35). On every real-analytic manifold M, for any finite-order linear scalar differential operator P with analytic coefficients and u,f∈D′(M) satisfying Pu=f, WFₐ(u)⊆WFₐ(f)∪{(x,ξ)∈T*M∖0 : σₘ(P)(x,ξ)=0}, where m is the order of P.
 
 ## Conventions
 
-Checked PDF SHA-256 `b04fe2d6e7f7b01f89daca0b2f125878fb6493dd25fb1e7919c09eafec1947cb`.
+Use the analytic wavefront and real nonzero cotangent directions. In coordinates for P=∑a_α(x)∂^α the principal symbol is the homogeneous degree m sum ∑_{|α|=m}a_α(x)(iξ)^α. A common nonzero factor does not affect its zero set.
 
-Use the stated source normalization. Any application to the surface is a separate step.
+**Project application outside the stub.** Use GE-X-swCriterion to match local conventions. For f=0 the zero sequence gives empty analytic wavefront. For a vector field the characteristic equation reduces to ξ(Xₓ)=0.
+
+Checked PDF SHA-256 `b04fe2d6e7f7b01f89daca0b2f125878fb6493dd25fb1e7919c09eafec1947cb`.
 
 ## Proof
 
@@ -40,5 +39,7 @@ Outline. This is a cited result with no proof in the campaign yet.
 New external obligation. No unconditional project declaration has been identified for the full statement.
 
 ## Open issues
+
+None concerning the cited statement. The project application remains to be verified separately.
 
 ## Review log

@@ -20,15 +20,15 @@ external: true
 
 > “A vector $(x_0,\xi_0)\in\mathbb R^d\times\mathbb R^d\setminus\{0\}$ is not in the analytic wavefront set if and only if the following holds: there exists an open neighborhood $O$ of $x_0$, an open conic neighborhood $\Gamma$ of $\xi_0$, and a bounded sequence $u_n$ of distributions with compact support that equals to $u$ in $O$ such that for some $C>0$ we have $|\xi|^n\|\widehat u_n(\xi)\|\le C(C(n+1))^n$, for all $\xi\in\Gamma$.”
 
-In a chart, $(x_0,\xi_0)$ with $\xi_0\ne0$ is outside the analytic wavefront exactly if some neighborhood $O$ of $x_0$, conic open neighborhood $\Gamma$ of $\xi_0$ and bounded sequence $u_n\in\mathcal E'$ with $u_n=u$ on $O$ satisfy
-$$|\xi|^n\|\widehat u_n(\xi)\|\le C(C(n+1))^n\quad(\xi\in\Gamma,\ n\ge1).$$
-One may choose $u_n=\chi_nu$ with $\chi_n=1$ on $O$ and $|\partial^{\alpha+\beta}\chi_n|\le C_\alpha(C_\alpha(n+1))^{|\beta|}$. See [SW, Prop. B.2](https://arxiv.org/pdf/2302.02709v2#page=33).
+[Strohmaier–Witten, arXiv 2302.02709v2, Appendix B pp. 32–33, Proposition B.2](https://arxiv.org/pdf/2302.02709v2#page=33). For any Hilbert space H, u∈D′(ℝᵈ;H), x₀∈ℝᵈ and nonzero ξ₀, (x₀,ξ₀)∉WFₐ(u) iff there exist an open O containing x₀, an open positive cone Γ containing ξ₀, a bounded sequence uₙ∈E′(ℝᵈ;H) and C>0 such that for every integer n≥1, uₙ|O=u|O and |ξ|ⁿ‖ûₙ(ξ)‖≤C(C(n+1))ⁿ for all ξ∈Γ.
 
 ## Conventions
 
-Checked PDF SHA-256 `b04fe2d6e7f7b01f89daca0b2f125878fb6493dd25fb1e7919c09eafec1947cb`.
+Use the analytic wavefront defined by the nonzero microsupport of the constant family (p. 32). Boundedness in E′ uses common compact support and uniform finite-order estimates. The Fourier transform on p. 4 has phase exp(−ix·ξ) and factor (2π)^(−d/2).
 
-Use the stated source normalization. Any application to the surface is a separate step.
+**Project application outside the stub.** Take H=ℂ and localize in an analytic chart. Absorb fixed Fourier constants into C. GE-D2-wave uses the criterion itself as a definition, so check equivalence before importing rules for the source wavefront.
+
+Checked PDF SHA-256 `b04fe2d6e7f7b01f89daca0b2f125878fb6493dd25fb1e7919c09eafec1947cb`.
 
 ## Proof
 
@@ -39,5 +39,7 @@ Outline. This is a cited result with no proof in the campaign yet.
 New external obligation. No unconditional project declaration has been identified for the full statement.
 
 ## Open issues
+
+The additional cutoff derivative display on p. 33 gives no explicit range for β. Do not import an all-orders bound for fixed n. Only the equivalence above is requested.
 
 ## Review log

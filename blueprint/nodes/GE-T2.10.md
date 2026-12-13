@@ -22,20 +22,15 @@ external: true
 
 > “Unique continuation holds across any hypersurface for the class of distributions $u\in\mathcal D'(M)$ satisfying $\mathrm{WF}_a(u)\cap-\mathrm{WF}_a(u)=\varnothing$. In particular, if $M$ is connected and such a $u\in\mathcal D'(M),\mathrm{WF}_a(u)\cap-\mathrm{WF}_a(u)=\varnothing$ vanishes on a non-empty open subset of $M$, then $u$ must vanish identically.”
 
-Let $Z$ be a connected real-analytic manifold and
-$u\in\mathcal D'(Z)$. If
-$$
- \mathrm{WF}_A(u)\cap\bigl(-\mathrm{WF}_A(u)\bigr)=\varnothing
-$$
-and $u$ vanishes on a nonempty open subset of $Z$, then $u=0$ on $Z$.
+Let M be a real-analytic manifold. For every codimension-one hypersurface S and x∈S there is a neighborhood U split by S into two connected sides U₋,U₊ such that every u∈D′(M) with WFₐ(u)∩(−WFₐ(u))=∅ and u|U₋=0 vanishes in a neighborhood of S∩U in U. In particular, if M is connected, for every u satisfying this wavefront condition, vanishing on any nonempty open subset implies u=0 on M.
 
 ## Conventions
 
-**Normalization.** Use only the connected real-analytic manifold consequence. Negation acts on covectors, keeping their basepoints fixed. No smooth wavefront substitute is used.
+Use the local definition at the start of Appendix D p. 36. Both choices of side are allowed. Negation sends (x,ξ) to (x,−ξ) in the punctured real cotangent bundle. Distributional vanishing on an open set means annihilating every smooth test supported compactly there.
+
+**Project application outside the stub.** Use only the connected-manifold consequence. Verify connectedness, analytic charts, the chart criterion and the exclusion of opposite covectors for the distribution at hand.
 
 Checked PDF SHA-256 `b04fe2d6e7f7b01f89daca0b2f125878fb6493dd25fb1e7919c09eafec1947cb`.
-
-The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-wave](GE-D2-wave.md).
 
@@ -77,6 +72,6 @@ def External.StrohmaierWitten : Prop :=
 
 ## Open issues
 
-
+None concerning the cited statement. The project application remains to be verified separately.
 
 ## Review log
