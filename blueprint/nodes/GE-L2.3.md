@@ -85,6 +85,9 @@ Relative to registered literature inputs.
   directions it pulls the joint neighborhood back along the inclusion of the
   fixed metric, using the radial self-identification. The closedness child
   supplies the open complement in the smooth metric topology.
+- The frozen `GrassmannianYangyang.indexCriterion` links to this provider.
+  The segment and closedness children carry the external Morse index
+  obligation GE-X-morseIndex.
 - Import `GrassmannianEquidistribution.SmoothMetric.conjugateDirection_iff_negativeIndex` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean:34` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.isOpen_conjugateDirection` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean:59` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.conjugateDirection_flow` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean:64` at `836d63c`.

@@ -4,6 +4,7 @@ public import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Paper.NormalIndex
+public import GrassmannianYangyang.Provider.Paper.IndexCriterion
 
 @[expose] public noncomputable section
 
@@ -35,6 +36,7 @@ theorem indexCriterion
     (∀ (g : SmoothMetric B M),
       IsOpen {z : UnitSphere g | conjugate g z} ∧
       ∀ (z : UnitSphere g) (t : ℝ), conjugate g (geodesicFlow g t z) ↔ conjugate g z) ∧
-    IsOpen {g : SmoothMetric B M | ¬NoConjugatePoints g} := by sorry
+    IsOpen {g : SmoothMetric B M | ¬NoConjugatePoints g} :=
+  Provider.indexCriterion
 
 end GrassmannianYangyang
