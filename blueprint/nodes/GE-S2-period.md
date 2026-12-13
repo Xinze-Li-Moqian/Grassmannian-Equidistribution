@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "§2 lem:lifted-kupka-smale (overleaf/sections/02-preliminaries.tex:338) · overleaf/sections/02-preliminaries.tex:338-346 · paper/sections/03-conjugate-points.tex:245-251"
 package: dynamics
-statement_inputs: [GE-D2-cover, GE-D1-orbit]
+statement_inputs: [GE-D2-cover, GE-D1-orbit, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
