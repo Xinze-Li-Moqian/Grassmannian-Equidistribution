@@ -125,3 +125,20 @@ GE-S4-frame gives the uniform integrated comparison for any measurable replaceme
 | GE-S3-resonance | `resonance` | [Cycles.lean](Cycles.lean) |
 | GE-S3-scale | `scaling` | [Cycles.lean](Cycles.lean) |
 | GE-S3-trace | `positiveTrace` | [Cycles.lean](Cycles.lean) |
+
+## Selection
+
+| Node | Declaration | File |
+| --- | --- | --- |
+| GE-S5-continue | `continuation` | [Selection.lean](Selection.lean) |
+| GE-S5-current | `currentSequence` | [Selection.lean](Selection.lean) |
+| GE-S5-diagonal | `diagonal` | [Selection.lean](Selection.lean) |
+| GE-S5-distinct | `distinct` | [Selection.lean](Selection.lean) |
+| GE-S5-limit | `limit` | [Selection.lean](Selection.lean) |
+| GE-S5-log | `logComparison` | [Selection.lean](Selection.lean) |
+| GE-S5-moments | `moments` | [Selection.lean](Selection.lean) |
+| GE-S5-normalize | `normalize` | [Selection.lean](Selection.lean) |
+| GE-S5-penalty | `maximizers` | [Selection.lean](Selection.lean) |
+| GE-S5-residual | `residualApproximation` | [Selection.lean](Selection.lean) |
+| GE-S5-uniform | `uniform` | [Selection.lean](Selection.lean) |
+| GE-S5-variation | `firstVariation` | [Selection.lean](Selection.lean) |
