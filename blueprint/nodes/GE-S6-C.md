@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:19-23"
 package: conclusion
-statement_inputs: [GE-D1-region, GE-D1-projected, GE-D1-law, GE-D1-orbit, GE-D1-metric, GE-D1-line]
+statement_inputs: [GE-D1-region, GE-D1-projected, GE-D1-law, GE-D1-orbit, GE-D1-metric, GE-D1-line, GE-D1-flow, GE-D1-lines, GE-D1-sphere]
 proof_inputs: [GE-T1.3, GE-S1-generic, GE-S2-closed]
 owner: unassigned
 interface_version: 1
