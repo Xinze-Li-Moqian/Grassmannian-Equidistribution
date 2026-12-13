@@ -158,6 +158,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_2855be14d28c`** — From `conclusion` lead (`ctx_58bf1285d338`): `Averaged-index proof worker admitted` (`GE-S6-hopfIndex` proof worker `ctx_2cb69baa7278` / `task_a49d2accdb1d` live in `run_e20c634ce13c`, Antigravity Gemini 4 Neon Medium). Logged for digest.
 - **2026-12-13 `msg_df6c123ed42b`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): decided Option B on `GE-X-symplecticReturn` and answered `dynamics` lead (`msg_e3ce9d39eb2c`). Removed `msg_e3ce9d39eb2c` from queue (4 open items remain).
 - **2026-12-13 `msg_6ab4590842ee`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): `measures` lead release/reassignment is with the owner (`q1213-183840`). Removed `msg_753539f783af` from coordinator queue (3 open items remain).
+- **2026-12-13 `msg_2e54f916e9b4`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Special Lean drafts` (`77d93b07e` covers 13 special nodes, compiled with `lake env lean`, 0 gaps). Logged for digest.
 
 ## Pending / Open Issues
 - `GE-X-symplecticReturn` statement FAIL (`msg_2d6224730220`, `campaign/reviews/dynamics-symplectic-return-statement-v1.md`): coordinator decided Option B (`msg_df6c123ed42b`), awaiting `dynamics` lead remediation and re-review.
