@@ -7,11 +7,11 @@ for the probabilities satisfying~\eqref{eq:conditions}.
 By the normalized area projection condition~\eqref{eq:area-projection},
 we may disintegrate $\mu\in\mathcal P_g$ as
 \begin{equation}\label{eq:disintegration}
- d\mu(y,w)=\frac{dA_g(y)}{A_g}\,d\mu_y(w),\qquad w\in S_yM,
+ \dd\mu(y,w)=\frac{\dd A_g(y)}{A_g}\,\dd\mu_y(w),\qquad w\in S_yM,
 \end{equation}
 where $\mu_y$ is a probability measure on the unit circle $S_yM$
-for $dA_g$-almost every $y$. A local orthonormal frame lets us
-write $d\mu_y(\theta)$ in angular coordinates. By reversal
+for $\dd A_g$-almost every $y$. A local orthonormal frame lets us
+write $\dd\mu_y(\theta)$ in angular coordinates. By reversal
 invariance~\eqref{eq:reversal-invariance}, $(w\mapsto-w)_*\mu_y=\mu_y$
 for almost every $y$.
 
@@ -40,17 +40,17 @@ $\Pi:S_{\widehat g}\widehat M\to S_gM$ the induced covering.
 For $\mu\in\mathcal P_g$ the equal-weight lift defined on continuous
 tests $\psi$ by
 \[
- \int_{S_{\widehat g}\widehat M}\psi\,d\widehat\mu
+ \int_{S_{\widehat g}\widehat M}\psi\,\dd\widehat\mu
  =\int_{S_gM}\frac12
    \sum_{\Pi(\widehat x,\widehat v)=(x,v)}
-       \psi(\widehat x,\widehat v)\,d\mu(x,v)
+       \psi(\widehat x,\widehat v)\,\dd\mu(x,v)
 \]
 belongs to $\mathcal P_{\widehat g}$. With $\widehat\pi$ the base
 projection upstairs,
 \[
  \widehat\pi_*\widehat\mu
- =\frac{dA_{\widehat g}}{2A_g}
- =\frac{dA_{\widehat g}}{A_{\widehat g}},\qquad
+ =\frac{\dd A_{\widehat g}}{2A_g}
+ =\frac{\dd A_{\widehat g}}{A_{\widehat g}},\qquad
  \Pi_*\widehat\mu=\mu,\qquad
  \Pi_*\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
 \]
@@ -81,7 +81,7 @@ the normal Jacobi equation in this frame is
 The normal index form is
 \begin{equation}\label{eq:index}
  I_\gamma(b,b)=\int_{\mathbb R}
- \bigl((b')^2-K_g(\gamma(t))b^2\bigr)\,dt,
+ \bigl((b')^2-K_g(\gamma(t))b^2\bigr)\,\dd t,
  \qquad b\in C_c^\infty(\mathbb R).
 \end{equation}
 A compactly supported index variation $b$ is negative if
@@ -102,7 +102,7 @@ If $j$ is a positive solution of the normal Jacobi equation along
 $\gamma$ on all of $\mathbb R$, then
 \begin{equation}\label{eq:positive-jacobi}
  I_\gamma(b,b)=\int_{\mathbb R}j^2
- \left(\frac{d}{dt}\frac{b}{j}\right)^2dt
+ \left(\frac{\dd}{\dd t}\frac{b}{j}\right)^2\dd t
  \qquad (b\in C_c^\infty(\mathbb R)).
 \end{equation}
 In particular, a geodesic with conjugate points admits no such solution.
@@ -129,7 +129,7 @@ Jacobi equation along $\gamma_{x,v}$. If $\xi\ne0$ and
 $\xi(X_{(x,v)})=0$, then $j$ and $j'$ never vanish simultaneously.
 
 If $h$ is smooth and $Xh=0$ on an open neighborhood of the orbit,
-the choice $\xi=-dh_{(x,v)}$ gives the solution
+the choice $\xi=-\dd h_{(x,v)}$ gives the solution
 \[
  j(t)=-(Vh)(\geoflow{g}{t}(x,v)).
 \]
@@ -148,7 +148,7 @@ $k$th mode of $u$ by $u_k\in\Omega_k$. In a local oriented
 orthonormal frame, $u_k(y,\theta)=a_k(y)e^{ik\theta}$, where for
 smooth $u$
 \[
- a_k(y)=\int_0^{2\pi}u(y,\theta)e^{-ik\theta}\,\frac{d\theta}{2\pi}.
+ a_k(y)=\int_0^{2\pi}u(y,\theta)e^{-ik\theta}\,\frac{\dd\theta}{2\pi}.
 \]
 The coefficient depends on the frame, but $u_k$ is global. We use
 the distributional Fourier expansion of \cite[Section~2.1.2]{BLP}.
@@ -182,7 +182,7 @@ for almost every $y$.
 In local angular coordinates, define the fiberwise
 Fourier coefficients of $\mu$ by
 \[
-    a_k(y):=\int_{S_yM}e^{-ik\theta}\,d\mu_y(\theta),
+    a_k(y):=\int_{S_yM}e^{-ik\theta}\,\dd\mu_y(\theta),
     \qquad k\in\mathbb Z.
 \]
 Thus $\mu_k(y,\theta)=a_k(y)e^{ik\theta}$ for almost every $y$.
@@ -227,7 +227,7 @@ $0<r<1$ the Abel means of $F$ are
  F_r(y,\theta)
  =1+2\sum_{k\ge1}r^ka_k(y)e^{ik\theta}
  =\int_{S_yM}\frac{1+r e^{i(\theta-\phi)}}{1-r e^{i(\theta-\phi)}}
-       \,d\mu_y(\phi).
+       \,\dd\mu_y(\phi).
 \end{equation}
 As $r\uparrow1$, $F_r\to F$ in $\mathcal D'(S_gM)$.
 If an open arc $J$ satisfies $\mu_y(J)=0$ for almost every $y$

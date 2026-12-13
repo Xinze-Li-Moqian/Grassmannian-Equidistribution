@@ -1,67 +1,47 @@
 \section{Introduction}\label{sec:intro}
 
-Throughout the paper, $M$ is a closed connected smooth surface, not
-necessarily orientable. Write $\Met^\infty(M)$ for the space of smooth
-Riemannian metrics on $M$ with the $C^\infty$ topology and $G_1(M)$ for
-the bundle of pairs $(x,P)$ with $x\in M$ and $P$ an unoriented line
-in $T_xM$.
+Let $M$ be a closed connected smooth surface (possibly nonorientable). We write $\Met^\infty(M)$ for the space of smooth Riemannian metrics on $M$ with the $C^\infty$ topology.
 
-For $g\in\Met^\infty(M)$, let $dA_g$ be area measure and
-$A_g=\Area_g(M)$. The unit tangent bundle $S_gM$ consists of pairs
-$(x,v)$ with $x\in M$, $v\in T_xM$ and $|v|_g=1$. Denote by
-$\LiouvilleProb{g}$ the Liouville probability on $S_gM$ and by
-$\GrassmannianProb{g}$ its image on $G_1(M)$ under
-$(x,v)\mapsto(x,[v])$, where $[v]$ is the line spanned by $v$.
-If $v_\theta$ is the unit vector of angle $\theta$ in a local
-orthonormal frame, then
+For a metric $g \in \Met^\infty(M)$, we denote by $SM$ the unit tangent bundle of $(M,g)$. We use $S_gM$ when the dependency on the metric $g$ needs to be emphasized. Let $\dd A_g$ be the area form on $(M,g)$, and $A_g$ the total area of $(M,g)$.
+The \emph{Liouville measure} $\Liouville{g}$ on $SM$ is the geodesic-flow-invariant smooth measure characterized, in local orthonormal coordinates $(x,\theta)$ on $SM$, by
 \begin{equation}\label{eq:liouville}
- d\LiouvilleProb{g}=\frac{dA_g}{A_g}\,\frac{d\theta}{2\pi},
- \qquad
- \int_{G_1(M)} H\,d\GrassmannianProb{g}
- =\frac{1}{A_g}\int_M\frac{1}{\pi}\int_0^\pi
-     H(x,[v_\theta])\,d\theta\,dA_g(x).
+ \dd\Liouville{g} = \dd A_g \wedge \dd\theta\,.
 \end{equation}
+In particular,
+\[
+  \Liouville{g}(SM) = 2\pi A_g\,.
+\]
+We write $\LiouvilleProb{g}=\Liouville{g}/\Liouville{g}(SM)$ for the Liouville probability.
 
-We write $\ell_g(\gamma)$ for the length of a closed geodesic,
-counting each traversal. Repetitions and self-intersections are allowed.
-
-\begin{theorem}\label{thm:main}
-Let $M$ be a closed connected smooth surface, possibly nonorientable.
-There exists a residual subset $\mathcal R\subset\Met^\infty(M)$
-such that for every $g\in\mathcal R$ there is a sequence of nonconstant
-closed $g$-geodesics $\{\gamma_j\}_{j\ge1}$ satisfying
-\begin{equation}\label{eq:grassmannian}
- \lim_{N\to\infty}
- \frac{\displaystyle\sum_{j=1}^N\int_0^{\ell_g(\gamma_j)}
-   H\bigl(\gamma_j(s),[\dot\gamma_j(s)]\bigr)\,ds}
-      {\displaystyle\sum_{j=1}^N\ell_g(\gamma_j)}
- =\int_{G_1(M)}H\,d\GrassmannianProb{g}
- \qquad \text{for every } H\in C(G_1(M)).
+For a closed unit-speed $g$-geodesic $\gamma$, we denote by $\ell_g(\gamma)$ its length, and define its \emph{symmetrized} tangent lift $\nu_\gamma$ on $SM$ by
+\begin{equation}\label{eq:orbital}
+  \nu_\gamma(f) = \frac{1}{2}\int_0^{\ell_g(\gamma)} \bigl(f(\gamma(t), \dot{\gamma}(t)) + f(\gamma(t), -\dot{\gamma}(t))\bigr) \, \dd t
 \end{equation}
-Here each geodesic is parametrized by $g$-arclength. In particular,
-the tangent-line lifts of closed geodesics are dense in $G_1(M)$.
+for any continuous function $f \in C(SM)$.
+
+The first main result of this paper is the following equidistribution theorem for closed geodesics in the unit tangent bundle.
+
+\begin{theorem}[Equidistribution in the unit tangent bundle]\label{thm:main}
+  Let $M$ be a closed smooth surface. There exists a residual set of metrics $\mathcal{R} \subset \Met^\infty(M)$ such that for every $g \in \mathcal{R}$, there exists a sequence of closed geodesics $\{\gamma_j\}_{j=1}^\infty$ satisfying
+  \begin{equation}\label{eqn:equidistribution}
+    \lim_{N \to \infty} \frac{\sum^N_{j = 1} \nu_{\gamma_j}(f)}{\sum^N_{j = 1} \ell_g(\gamma_j)} = \frac{1}{\Liouville{g}(SM)} \int_{SM} f \,\dd\Liouville{g}, \quad \text{for all } f \in C(SM).
+  \end{equation}
 \end{theorem}
 
-For the geodesic flow $\geoflow{g}{t}$ on $S_gM$, Theorem~\ref{thm:main}
-has the following consequence.
+Let $\geoflow{g}{t}: SM \to SM$ be the geodesic flow of $(M,g)$. The $C^\infty$-closing lemma on surfaces is a consequence of Theorem~\ref{thm:main}.
 
-\begin{corollary}[$C^\infty$-closing lemma for geodesic flows on surfaces]
-\label{cor:smooth-closing}
-Let $M$ be a closed connected smooth surface, possibly nonorientable.
-For every $g\in\Met^\infty(M)$ and every $(x,v)\in S_gM$, there exist
-smooth Riemannian metrics $g_j$ on $M$ and times $T_j>0$ such that
-\[
- g_j\xrightarrow{C^\infty}g,\qquad
- (g_j)_x(v,v)=1,\qquad
- \geoflow{g_j}{T_j}(x,v)=(x,v).
-\]
-\end{corollary}
-% WRITE HERE — Proof of Corollary 1.2 (cor:smooth-closing).
+\begin{theorem}[$C^\infty$-closing lemma on surfaces]\label{cor:closing-lemma}
+  Let $(M, g)$ be a closed smooth Riemannian surface. For every $(x, v) \in SM$, there exists a sequence of metrics $\{g_j\}_{j=1}^\infty \subset \Met^\infty(M)$ converging to $g$ in the $C^\infty$ topology, and positive times $\{T_j\}_{j=1}^\infty \subset \mathbb{R}$, such that
+  \begin{equation}
+    (g_j)_x(v, v) = 1 \quad \text{and} \quad \geoflow{g_j}{T_j}(x, v) = (x, v).
+  \end{equation}
+\end{theorem}
+% WRITE HERE — Proof of Theorem 1.2 (cor:closing-lemma).
 
 We call a sequence of closed $g$-geodesics \emph{base-equidistributed}
-if \eqref{eq:grassmannian} holds for all tests depending only on $x$,
-and \emph{Grassmannian-equidistributed} if it holds for every
-$H\in C(G_1(M))$.
+if \eqref{eqn:equidistribution} holds for all tests depending only on $x$,
+and \emph{equidistributed in $SM$} if it holds for every
+$f\in C(SM)$.
 
 \begin{definition}[Metrics with and without conjugate points]
 \label{def:regions}
@@ -89,7 +69,6 @@ the proof of Theorem~\ref{thm:main} treats these two regions separately.
 Write $R(x,v)=(x,-v)$ for reversal on $S_gM$ and $\pi(x,v)=x$
 for the projection onto $M$.
 
-\filbreak
 \begin{definition}[Admissible probabilities]\label{def:admissible}
 For $g\in\Met^\infty(M)$, let $\mathcal P_g$ denote the set of
 Borel probability measures $\mu$ on $S_gM$ satisfying the following
@@ -103,7 +82,7 @@ three conditions.
   \item\label{eq:reversal-invariance}
     \textbf{Reversal invariance}\quad $R_*\mu=\mu$.
   \item\label{eq:area-projection}
-    \textbf{Normalized area projection}\quad $\pi_*\mu=dA_g/A_g$.
+    \textbf{Normalized area projection}\quad $\pi_*\mu=\dd A_g/A_g$.
 \end{enumerate}
 \end{subequations}
 \end{definition}
@@ -112,17 +91,12 @@ three conditions.
 There is a residual subset of $\mathcal C$ such that for every metric
 $g$ in this subset, $\mathcal P_g=\{\LiouvilleProb{g}\}$.
 Consequently, for such a metric every base-equidistributed sequence
-of closed geodesics satisfies~\eqref{eq:grassmannian}.
+of closed geodesics satisfies~\eqref{eqn:equidistribution}.
 \end{theorem}
 
-For a closed geodesic $\gamma$ of length $\ell$, its symmetrized
-orbital measure and the corresponding probability are given by
-\begin{equation}\label{eq:orbital}
- \nu_\gamma(\phi)=\frac12\int_0^\ell
- \bigl(\phi(\gamma(s),\dot\gamma(s))+
-       \phi(\gamma(s),-\dot\gamma(s))\bigr)\,ds,
- \qquad \eta_\gamma=\ell^{-1}\nu_\gamma.
-\end{equation}
+For a closed geodesic $\gamma$, we write
+$\eta_\gamma=\ell_g(\gamma)^{-1}\nu_\gamma$ for the probability
+associated with its symmetrized tangent lift.
 
 \begin{theorem}\label{thm:individual}
 There is a residual subset of $\mathcal O$ such that for every metric
