@@ -28,7 +28,7 @@ Results attributed to prior literature are represented by individually registere
 
 ## Current limits
 
-This is an active formalization, not a completed formal proof of the paper. The latest work on Lemma 5.2 establishes existence and length comparisons and has begun the trace-uniqueness argument. The proof has not yet closed the implication from equality/inclusion of geodesic traces to equality of their parametrized orbits. Theorem 1.4 and the remaining Section 5 selection argument are not complete, so the full unconditional Theorem 1.1 and the closing corollary have not been assembled as completed Lean results.
+This is an active formalization, not a completed formal proof of the paper. Lemma 5.2 now has a strict proof of existence and uniqueness up to reparametrization, including the passage from trace inclusion to matching unit velocities up to sign. Nondegeneracy for every iterate is conditional on three registered literature inputs covering symplecticity, the invariant Green line and the local perturbation of a prime return. Theorem 1.4 and the remaining Section 5 selection argument are not complete, so the full unconditional Theorem 1.1 and the closing corollary have not been assembled as completed Lean results.
 
 An independent isolated kernel replay was completed for the saved Phase 3m checkpoint. A later isolated replay of Phase 3 results was stopped when work was paused and remains outstanding. The local build/audit workflow and previous checkpoint records are documented under `formalization/`.
 
