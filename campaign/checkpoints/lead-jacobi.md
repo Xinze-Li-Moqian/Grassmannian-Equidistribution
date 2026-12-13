@@ -12,13 +12,14 @@ independent copies to the paper Run.
 
 | Node | State and next action |
 | --- | --- |
-| GE-D2-index | The normal index definition is implemented, independently reviewed, and frozen. This is a definition with no proof provider required. |
-| GE-S2-frame, GE-S2-square, GE-S2-persist | Linked and formalized unconditionally. Acceptance review passed. Await canonical publication of the review and acceptance. |
-| GE-S2-segment, GE-S2-closed | Linked and formalized with exactly GE-X-morseIndex as an external obligation. Acceptance review passed with that condition. Await canonical publication of the review and acceptance. |
+| GE-D2-index | The normal index definition is implemented, independently reviewed, and frozen. The paper layer is recorded and the complete definition and downstream consumer checks pass. Canonical formalized promotion was requested before scoped integration with GE-L2.3 and GE-L2.4. |
+| GE-S2-frame, GE-S2-square, GE-S2-persist | Accepted unconditionally. |
+| GE-S2-segment, GE-S2-closed | Accepted conditional exactly on GE-X-morseIndex. |
 | GE-X-morseIndex | Frozen registered literature stub and still open. The strict segment theorem, with conjugate time in the open segment, is the only stub on the index path. |
-| GE-L2.3 | Statement frozen and proof expanded. Provider compiled and linted. The focused audit calls for GE-D1-reverse because projecting time invariance from the frozen GE-S2-persist conjunction exposes its reversal clause to the dependency audit. The node and provider are clean at commit `a90dc519dd82eef115c15cc8030082fab4645dc7` (verified by `campaign_ops.py receipt-hashes`). The successor coordinator has the proof edge on the handover list. After registration, rerun the focused check, link the frozen statement to the provider, verify and request canonical promotion. |
-| GE-L2.4 | The linked proof is compiled and linted, with focused blueprint status proved conditional exactly on GE-X-morseIndex. Candidate commit `12b3d398cc2f49aff1e232bab9d3b770bef926ef` (verified by `campaign_ops.py receipt-hashes`). Receipt `campaign/worker-reports/jacobi-positive-solutions-proof.md`. Await canonical formalized promotion, then scope the acceptance batch with GE-L2.3 when eligible. |
-| GE-S2-covector, GE-L2.5 | Statements frozen and natural-language expansions layout-checked and committed. GE-L2.5 next needs the finite signed-time tube and germ-differentiation proof, sketched against the frozen covector child. GE-S2-covector next needs the chart variational equation, overlap pairing laws, and characteristic nonvanishing. Once GE-L2.5 has a canonically checked sketch, dispatch the frozen covector child through the ordinary proof gate. |
+| GE-L2.3 | Linked and formalized conditional exactly on GE-X-morseIndex. The coordinator registered the reversal edge. The focused blueprint proof and quality linters pass. Await the GE-D2-index promotion to include it in scoped integration and the second acceptance batch. |
+| GE-L2.4 | Linked and formalized conditional exactly on GE-X-morseIndex. Receipt `campaign/worker-reports/jacobi-positive-solutions-proof.md`. Include in the second acceptance batch. |
+| GE-L2.5 | Statement frozen, expansion checked, and the provider proves the signed first-integral clause. Focused blueprint check reports sketched against GE-S2-covector. Canonical sketch promotion was requested. After GE-S2-covector is proved and linked, recompile the provider, link GE-L2.5, and check both. |
+| GE-S2-covector | Statement frozen and expansion checked. Dispatch the proof after the parent sketch is canonical. The proof needs the actual inverse angular flow equation, the overlap pairing laws and propagation of characteristic nonvanishing. |
 
 The raw scoped integration manifest `campaign/reviews/jacobi-integration.json`
 has its original FAIL on `config-pins` only. The checker expects the strict
@@ -30,14 +31,12 @@ confirmed that no other integration check failed, and recorded one PASS
 verdict for each of the five nodes. Segment and closedness remain
 conditional on the external Morse index theorem.
 
-## Build scope awaiting decision
+## Strict JointAction build complete
 
 The two cotangent proofs reuse the already written joint smoothness theorem
-in the strict Surface JointAction module. The preflight from
-`formalization/` lists only that module as out of date (exit 3). Its log is
-`formalization_Yangyang/.lake/logs/jacobi/joint-action-preflight.log`. The
-paper Run has the one-target scope request `msg_75b0cad23693`. If authorized,
-run from `formalization/` and stop if Lake schedules any prerequisite build.
+in the strict Surface JointAction module. The coordinator authorized the
+single target under q1213-163935 in `msg_17d7d93c41e0`. The command below
+ran from `formalization/`, exited 0 and compiled only JointAction.
 
 ```sh
 lake --no-cache build GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.JointAction > ../formalization_Yangyang/.lake/logs/jacobi/joint-action-build.log 2>&1
@@ -55,20 +54,16 @@ one-target request.
 
 The five-proof acceptance reviewer was Claude claude-opus-5-5 medium,
 terminal `structworker_ecd02e3e-fdb6-4215-9bbf-b17061d655f3`, Task
-`task_486d41c3520d`, Dispatch `ctx_92122155f376`. The reviewer settled and
-the lead recorded completion. Orca marked its terminal reclaimable and
-scheduled auto-release. It owns the unedited
-`campaign/reviews/jacobi-five-proofs-acceptance.md` and appended verdict
-lines on the five reviewed nodes. Those working-tree changes are for the
-coordinator to publish. The paper Run has acceptance request
-`msg_dd07e7eb16e2`. The review report name check passed with 22 names
-resolved and none unresolved. All prior preparation and proof workers
-were recorded complete and released.
+`task_486d41c3520d`, Dispatch `ctx_92122155f376`. The reviewer settled, the
+lead recorded completion, and Orca shows its terminal released. The
+coordinator published the unedited report and verdicts in
+`campaign/reviews/jacobi-five-proofs-acceptance.md` and accepted all five.
+All prior preparation and proof workers were recorded complete and released.
 
-The three current coordinator actions are the GE-L2.3 reversal edge,
-GE-L2.4 promotion, and the one-target build scope, in addition to the
-review publication and acceptance. No owner question is open. Use the
-claims ledger before starting a node and commit ledger changes by pathspec.
-New workers should be admitted only for useful bounded work in this child
-Run. There are no uncommitted lead-owned Lean or node edits in this
-checkpoint. Compiler logs are ignored under `formalization_Yangyang/.lake/logs/jacobi/`.
+The current coordinator actions are the GE-D2-index promotion and GE-L2.5
+sketch publication requested in `msg_76dbb2540f1b`. No owner question is
+open. Both candidate checks and source summaries are in
+`campaign/worker-reports/jacobi-index-transport-stage.md`. Use the claims
+ledger before starting a node and commit ledger changes by pathspec.
+There are no uncommitted lead-owned Lean or node edits in this checkpoint.
+Compiler logs are ignored under `formalization_Yangyang/.lake/logs/jacobi/`.
