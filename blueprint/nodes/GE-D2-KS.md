@@ -23,6 +23,8 @@ Explicitly no transverse multiplier is a root of unity. At each meeting the two 
 
 ## Conventions
 
+Use approach to the orbit as a set. For a periodic Γ, q∈Wˢ(Γ) means that φₜq is eventually in every neighborhood of Γ as t→+∞. Use −∞ for Wᵘ. Asymptotic phases in GE-X-contrerasOliveira imply this condition separately at each end. No common phase is required. For every ordered pair Γ,Δ of hyperbolic periodic orbits, allow Γ=Δ in the transversality clause. Only a homoclinic witness must be outside Γ. See overleaf/sections/02-preliminaries.tex:307–316 and paper/sections/03-conjugate-points.tex:245–265.
+
 All return conditions refer to the prime orbit and every positive iterate. Use local symplectic coordinates on a transverse disk.
 
 For surface statements take M closed, connected and smooth of real dimension two. All positive multiples count. Transversality includes the same hyperbolic orbit twice.
@@ -31,7 +33,9 @@ See [GE-D2-return](GE-D2-return.md), [GE-D1-flow](GE-D1-flow.md).
 
 ## Proof
 
-Outline. Definition only. Check the stated convention and its consumer operations before freezing.
+Outline. Compute tangents using local stable and unstable branches transported a finite time to the meeting, without treating the global immersed image as embedded. A differentiable scalar probe annihilating the stable plane and nonzero on some unstable velocity detects distinct planes. Since both contain X, this is equivalent to independent branch tangents on a transverse disk.
+
+Definition only. Check the stated convention and its consumer operations before freezing.
 
 ## Lean correspondence
 

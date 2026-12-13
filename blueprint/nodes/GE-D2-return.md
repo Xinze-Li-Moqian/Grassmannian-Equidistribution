@@ -17,11 +17,11 @@ ml: []
 
 ## Statement
 
-Use the derivative of a transverse return near the marked period. Nondegenerate excludes eigenvalue 1, hyperbolic excludes unit modulus and irrational elliptic excludes roots of unity on the nonreal unit pair.
-
-For every periodic z and T>0 with φ_T z=z, take the germ P(z′)=φ_{τ(z′)}z′ with τ(z)=T and τ near T returning z′ to the section. Multipliers are the complex eigenvalues of DP(z), independent of section by conjugacy.
+For every smooth metric g and marked orbit (z,T), T>0 and φᵍ_T(z)=z, use a regular transverse disk e:(ℝ²,0)→(S_gM,z) in a flow box. The return is the pair of germs (P,τ) at zero with P(0)=0, τ(0)=T and e(P(u))=φᵍ_{τ(u)}(e(u)). Take the hit near T. A complex number λ is a multiplier if it is an eigenvalue of the complexification of DP(0) in some such chart with differentiable return. Nondegeneracy excludes 1, hyperbolicity excludes every multiplier of modulus one, and ellipticity requires two nonreal unit multipliers. Irrational ellipticity also excludes λⁿ=1 for every integer n≥1.
 
 ## Conventions
+
+The regular disk has rank two and its tangent plus the flow direction spans T_z(S_gM). Work on a small open domain where τ is positive. A germ identity imposes no behavior outside it. For k successive hits require every prefix in the domain and use (Pᵏ,∑_{j=0}^{k−1}τ∘Pʲ). For a prime period T₀ the germ at nT₀ is this iterate of the first return. Retain the actual time both for powers in selection and for lifted returns. See overleaf/sections/02-preliminaries.tex:299–305,338–345, paper/sections/03-conjugate-points.tex:229–251 and paper/sections/05-selection.tex:97–104.
 
 Use the geodesic flow on S_gM. A local section is transverse to X at the marked point.
 
@@ -31,7 +31,9 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D1-orbit](GE-D1-orbit.md).
 
 ## Proof
 
-Outline. Definition only. Check the stated convention and its consumer operations before freezing.
+Outline. Existence of a chart follows locally by transversality and the implicit function theorem. At a return to the very same point the time derivative term is along X, so the derivative modulo ℝX is induced by Dφ_T. Different regular disks thus give conjugate derivatives. Prove this identification before transferring a multiplier or trace. Use a smooth symplectic disk for jets, an analytic disk for an analytic metric in GE-S3-stable, and a fixed radially identified section for continuation. These choices need not coincide.
+
+Definition only. Check the stated convention and its consumer operations before freezing.
 
 ## Lean correspondence
 

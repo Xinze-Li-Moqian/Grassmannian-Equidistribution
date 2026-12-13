@@ -23,6 +23,8 @@ For each elliptic germ the normal form is Φ(z)=exp(i(α+b|z|²/2))z+E(z), b rea
 
 ## Conventions
 
+For each elliptic marked return choose one smooth disk and its actual time germ as in GE-D2-return. Require preservation of the disk area form on a neighborhood, beyond the determinant at the origin. In a symplectic complex coordinate the remainder has zero real 3-jet. Contreras (3)–(4), p. 768, uses turns a+β|z|². Set α=2πa, b=4πβ in radians, consistently with paper/sections/02-preliminaries.tex:148–159,183–197. Changing the overall sign of the area form leaves preservation unchanged. Keep the signed b in the cycle argument. The cubic condition alone is on the jet. Smoothness supplies the displayed Taylor rates.
+
 All return conditions refer to the prime orbit and every positive iterate. Use local symplectic coordinates on a transverse disk.
 
 For surface statements take M closed, connected and smooth of real dimension two. All positive multiples count. Transversality includes the same hyperbolic orbit twice.
