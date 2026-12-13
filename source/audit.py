@@ -307,8 +307,11 @@ reference('ref-hormander', 'Hörmander', 'ALPDO I', r'''
 L. Hörmander, ALPDO I, chapter 8: Definition 8.4.3 (bounded-sequence definition of the analytic wavefront set), Theorem 1.4.2 (cutoffs), Theorem 8.6.1 (analytic microlocal ellipticity), Theorem 8.4.5 (empty $\mathrm{WF}_A$ ⇒ analytic), Theorem 8.5.6′ (normals of the support). The audit did not open the book; it reached these statements only through the account of them in [15].''')
 reference('ref-contreras-paternain', 'Contreras–Paternain', 'Theorem 2.5: Kupka–Smale and jets of Poincaré maps', r'''
 Contreras–Paternain, Theorem 2.5 (Kupka–Smale and jets of Poincaré maps, $C^r$): the reference to which the introduction of [6] attributes the genericity of the Kupka–Smale property among $C^r$ metrics, $r\ge2$. Not opened by the audit; needed in its $r=\infty$ form for repair R1.''')
-reference('ref-contreras-mazzucchelli', 'Contreras–Mazzucchelli', 'Existence of Birkhoff sections for Kupka–Smale Reeb flows…', r'''
-Contreras–Mazzucchelli, *Existence of Birkhoff sections for Kupka–Smale Reeb flows…*, arXiv:2109.10704. According to the audit it asserts the $C^\infty$-genericity of the Kupka–Smale property for geodesic flows of surfaces, and its introduction describes density of closed orbits for $C^2$-generic metrics as open.''',
+reference('ref-contreras-mazzucchelli', 'Contreras–Mazzucchelli 2022', 'Existence of Birkhoff sections for Kupka–Smale Reeb flows of closed contact 3-manifolds', r'''
+G. Contreras and M. Mazzucchelli, *Existence of Birkhoff sections for Kupka–Smale Reeb flows of closed contact 3-manifolds*, arXiv:2110.07491; Geom. Funct. Anal. **32** (2022), no. 5, 951–979 (journal data from the arXiv record). The repair plan names it as asserting the $C^\infty$-genericity of the Kupka–Smale property for geodesic flows of surfaces.''',
+          url='https://arxiv.org/abs/2110.07491')
+reference('ref-contreras-mazzucchelli-c2', 'Contreras–Mazzucchelli 2024', 'Proof of the C²-stability conjecture for geodesic flows of closed surfaces', r'''
+G. Contreras and M. Mazzucchelli, *Proof of the $C^2$-stability conjecture for geodesic flows of closed surfaces*, arXiv:2109.10704; Duke Math. J. **173** (2024), no. 2, 347–390 (journal data from the arXiv record). `NOVELTY.md` cites its introduction: density of closed orbits for $C^2$-generic metrics is open, and Irie's density of closed geodesics in the surface is far from it.''',
           url='https://arxiv.org/abs/2109.10704')
 reference('ref-howard', 'Howard', 'Riemannian manifolds without conjugate points: a lecture on a theorem of Hopf and Green', r'''
 R. Howard, *Riemannian manifolds without conjugate points: a lecture on a theorem of Hopf and Green* (lecture note). The exposition with proof in which the audit read Hopf's theorem: for a compact Riemannian $n$-manifold without conjugate points, $\int_M\mathrm{Scal}=-\frac{n}{\mathrm{Vol}(S^{n-1})}\int_{SM}\operatorname{tr}(U^2)\le0$, where $U$ is the limiting Riccati solution along each geodesic, and equality forces flatness; no orientability assumption; the case $n=2$ is attributed to Hopf.''')
@@ -555,6 +558,8 @@ What `DEPENDENCIES.md` found for each work the draft cites; the same verdict is 
     cards('ref-bonahon-1986', 'ref-howard', 'ref-hormander', 'ref-green-1954'),
     h('Sources named for repair R1'),
     cards('ref-contreras-paternain', 'ref-contreras-mazzucchelli'),
+    h('Cited by the audit on the open problem'),
+    cards('ref-contreras-mazzucchelli-c2'),
     h('Works the audit recommends citing'),
     cards('ref-de-rosa-halavati', 'ref-rhrhw', 'ref-flaminio-1992', 'ref-kkw-1991'),
 )
