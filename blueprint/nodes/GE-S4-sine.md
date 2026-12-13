@@ -1,7 +1,7 @@
 ---
 id: GE-S4-sine
 kind: step
-status: scaffold
+status: statement-specified
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:342-346"
 package: angular
 statement_inputs: []
@@ -19,13 +19,19 @@ ml: []
 
 For every real t, abs(sin t)=2/π−(4/π)Σ_{n≥1}cos(2nt)/(4n²−1), with absolute summability uniform in t.
 
+The series converges absolutely and uniformly on ℝ.
+
 ## Conventions
+
+For the crossing estimates let g∈N with χ(M)<0, ν finite, flow and reversal invariant with π∗ν=dA_g, and ν_x its conditional probabilities. Put J=∫_M∬|sin(θ−φ)|dν_x(θ)dν_x(φ)dA_g(x). Use 0<s<inj_g(M)/3 and K_ε=1_{d(x,y)<ε}/(πε²).
 
 Use real angles in radians and ordinary real absolute value.
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/04-currents.tex:342-346. Expansion is pending.
+Outline. Evenness and π-periodicity leave only cos(2nt). Integrate sin t times cos(2nt) on [0,π] by product-to-sum. The coefficients are summable, so continuous Fourier uniqueness identifies the uniform sum.
+
+The source argument is located at paper/sections/04-currents.tex:342-346.
 
 ## Lean correspondence
 

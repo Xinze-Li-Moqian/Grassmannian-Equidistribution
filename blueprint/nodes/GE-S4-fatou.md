@@ -1,7 +1,7 @@
 ---
 id: GE-S4-fatou
 kind: step
-status: scaffold
+status: statement-specified
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:316-323"
 package: angular
 statement_inputs: [GE-D1-flow, GE-D4-push]
@@ -19,7 +19,11 @@ ml: []
 
 Apply Fatou to the crossing indicator and invariance to both time variables. Bound P_s by s² times the lower limit of the spatial kernel integral against ν⊗ν.
 
+Thus P_s≤s² liminf_{ε↓0}∬ K_ε(x,y)|sin∠(v,P_{y→x}w)|dν(x,v)dν(y,w), where P_s is the ordered crossing mass.|Reference argument (paper/sections/04-currents.tex:316–323).@@@@~~~tex@@Applying Fatou's lemma along any sequence $\varepsilon\downarrow0$@@and using flow invariance for the independent shifts $t$ and $a$@@gives@@\begin{equation}\label{eq:fatou}@@ P_s\le s^2\liminf_{\varepsilon\downarrow0}@@ \iint K_\varepsilon(x,y)@@   |\sin\angle(v,P_{y\to x}w)
+
 ## Conventions
+
+For the crossing estimates let g∈N with χ(M)<0, ν finite, flow and reversal invariant with π∗ν=dA_g, and ν_x its conditional probabilities. Put J=∫_M∬|sin(θ−φ)|dν_x(θ)dν_x(φ)dA_g(x). Use 0<s<inj_g(M)/3 and K_ε=1_{d(x,y)<ε}/(πε²).
 
 For surface statements take M closed, connected and smooth of real dimension two. Assume χ(M)<0. Use one boundary circle, unordered endpoint pairs and ordered pairs of lines. L_g has mass A_g.
 
@@ -27,7 +31,11 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D4-push](GE-D4-push.md).
 
 ## Proof
 
-Outline. Use [GE-S4-jac](GE-S4-jac.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:316-323.
+Outline. \,d\nu(x,v)\,d\nu(y,w).
+\end{equation}
+~~~
+
+Use [GE-S4-jac](GE-S4-jac.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:316-323.
 
 ## Lean correspondence
 
