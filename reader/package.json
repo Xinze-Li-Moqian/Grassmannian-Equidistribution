@@ -2,12 +2,12 @@
   "name": "grassmannian-equidistribution",
   "version": "0.1.0",
   "private": true,
-  "description": "The network of \"Grassmannian equidistribution of closed geodesics for generic metrics on surfaces\", read with the CloK network reader (copied from CloK-Website).",
+  "description": "The network of \"A C∞-Closing Lemma and Equidistribution for Geodesic Flows on Surfaces\", read with the CloK network reader (copied from CloK-Website).",
   "scripts": {
     "dev": "next dev -p 3011",
     "build": "next build",
     "start": "next start -p 3011",
-    "network": "python3 source/make_vault.py && node scripts/vault-export.mjs --vault vault --out .compiled --depth 4"
+    "network": "python3 ../source/make_vault.py && node scripts/vault-export.mjs --vault ../vault --out .compiled --depth 4"
   },
   "dependencies": {
     "@clok/astrolabe": "file:vendor/clok-astrolabe-0.1.0.tgz",

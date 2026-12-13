@@ -1,0 +1,107 @@
+% Compile from the repository root with latexmk -pdf notation-sheet.tex.
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,hmargin=.72in,vmargin=.54in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{array,booktabs,microtype}
+\input{overleaf/macros}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\begin{document}
+\thispagestyle{empty}
+
+{\LARGE\bfseries Closed geodesics on surfaces}\hfill
+{\scshape Notation reference}\par
+\vspace{6pt}
+
+\renewcommand{\arraystretch}{1.00}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\small}lcl@{}}
+\toprule
+{\normalsize\scshape \LaTeX\ input} & {\scshape Output} & {\scshape Meaning} \\
+\midrule
+\multicolumn{3}{@{}l}{\bfseries Position, velocity and geodesic flow}\\
+\verb|(x,v)\in S_gM| & $(x,v)\in S_gM$
+  & Position $x\in M$ and velocity $v\in T_xM$ with $|v|_g=1$ \\
+\verb|(x,[v])\in G_1(M)| & $(x,[v])\in G_1(M)$
+  & The unoriented line spanned by $v$ at $x$ \\
+\verb|\gamma_{x,v}| & $\gamma_{x,v}$
+  & Geodesic with $\gamma_{x,v}(0)=x$ and $\dot\gamma_{x,v}(0)=v$ \\
+\verb|\geoflow{g}{t}(x,v)| & $\geoflow{g}{t}(x,v)$
+  & Position and velocity $(\gamma_{x,v}(t),\dot\gamma_{x,v}(t))$ at time $t$ \\
+\verb|\pi(x,v), R(x,v)| & $\pi(x,v), R(x,v)$
+  & Projection to $x$ and reversal to $(x,-v)$ \\
+\verb|X_{(x,v)}, V_{(x,v)}| & $X_{(x,v)}, V_{(x,v)}$
+  & Geodesic field and fiber rotation field on oriented $M$ \\
+\verb|H=[V,X], \eta_\pm| & $H=[V,X],\ \eta_\pm$
+  & Horizontal field and operators $\eta_\pm=(X\mp iH)/2$ \\
+\verb|I_\gamma(b,b)| & $I_\gamma(b,b)$ & Normal index form along $\gamma$ evaluated on $b$ \\
+\midrule
+\multicolumn{3}{@{}l}{\bfseries Liouville measures and metric arguments}\\
+\verb|\Liouville{g}| & $\Liouville{g}$
+  & Liouville measure of mass $A_g$ on $S_gM$ \\
+\verb|\LiouvilleProb{g}| & $\LiouvilleProb{g}$
+  & Liouville probability on $S_gM$ \\
+\verb|\GrassmannianProb{g}| & $\GrassmannianProb{g}$
+  & Image of $\LiouvilleProb{g}$ under $(x,v)\mapsto(x,[v])$ \\
+\verb|\LiouvilleProb{\widehat g}| & $\LiouvilleProb{\widehat g}$
+  & Liouville probability for the lifted metric \\
+\verb|\LiouvilleProb{h_j}| & $\LiouvilleProb{h_j}$
+  & Liouville probability for the $j$th metric $h_j$ \\
+\midrule
+\multicolumn{3}{@{}l}{\bfseries Admissible probabilities}\\
+\verb|\mathcal P_g| & $\mathcal P_g$ & Admissible probabilities on $S_gM$ (Definition 1.1) \\
+\verb|\eqref{eq:conditions}| & (1.4) & All three conditions for $\mu\in\mathcal P_g$ \\
+\verb|\eqref{eq:flow-invariance}| & (1.4a)
+  & \makebox[14em][l]{Geodesic flow invariance}$(\geoflow{g}{t})_*\mu=\mu\enspace(t\in\mathbb R)$ \\
+\verb|\eqref{eq:reversal-invariance}| & (1.4b)
+  & \makebox[14em][l]{Reversal invariance}$R_*\mu=\mu$ \\
+\verb|\eqref{eq:area-projection}| & (1.4c)
+  & \makebox[14em][l]{Normalized area projection}$\pi_*\mu=dA_g/A_g$ \\
+\verb|\eqref{eq:disintegration}| & (2.1)
+  & Conditional probability $\mu_y$ on $S_yM$ over $dA_g/A_g$ \\
+\verb|\mu_k\in\Omega_k| & $\mu_k\in\Omega_k$
+  & Global mode with local expression $a_k(y)e^{ik\theta}$ \\
+\verb|\ref{lem:positive-modes}| & 2.6
+  & $F=1+2\sum_{k\ge1}\mu_k$ for $\mu\in\mathcal P_g$ \\
+\midrule
+\multicolumn{3}{@{}l}{\bfseries Support and regularity}\\
+\verb|\supp\mu| & $\supp\mu$ & Support of the measure $\mu$ \\
+\verb|\singsupp F| & $\singsupp F$ & Singular support of the distribution $F$ \\
+\verb|((x,v),\xi)| & $((x,v),\xi)$ & Covector $\xi\in T^*_{(x,v)}(S_gM)$ at $(x,v)$ \\
+\verb|\WF_A(u)| & $\WF_A(u)$ & Analytic wavefront set of $u$ \\
+\midrule
+\multicolumn{3}{@{}l}{\bfseries Riemannian metrics}\\
+\verb|\Met^\infty(M)| & $\Met^\infty(M)$ & Smooth Riemannian metrics on $M$ \\
+\verb|\mathcal N, \mathcal C| & $\mathcal N, \mathcal C$
+  & Metrics without and with conjugate points \\
+\verb|\Int_{C^\infty}\mathcal N| & $\Int_{C^\infty}\mathcal N$
+  & $\mathcal O$, the interior of $\mathcal N$ in the $C^\infty$ topology \\
+\verb|\Area_g(M)| & $\Area_g(M)$ & Total area $A_g$ of $(M,g)$ \\
+\verb|\inj_g(M)| & $\inj_g(M)$ & Injectivity radius of $(M,g)$ \\
+\midrule
+\multicolumn{3}{@{}l}{\bfseries Probabilities and geodesic currents}\\
+\verb|\Prob(Y)| & $\Prob(Y)$ & Probability measures on $Y=S_{g_*}M$ \\
+\verb|\nu_\gamma, \eta_\gamma| & $\nu_\gamma, \eta_\gamma$
+  & Symmetrized orbital measure and its normalization \\
+\verb|\mathcal C_g(\nu)| & $\mathcal C_g(\nu)$ & Current associated to the measure $\nu$ in \S4 \\
+\verb|C_g| & $C_g$ & Liouville current for $g$ \\
+\verb|i(\alpha,\beta)| & $i(\alpha,\beta)$ & Intersection number of two currents \\
+\verb|\ell_g(\alpha)| & $\ell_g(\alpha)$ & Length of the current $\alpha$ for $g$ \\
+\bottomrule
+\end{tabular*}
+
+\vfill
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\small}lc@{}}
+\multicolumn{2}{@{}l}{\bfseries Normalization and the Liouville current in (4.1)}\\[2pt]
+\verb|d\Liouville{g}=dA_g\,\frac{d\theta}{2\pi}=A_g\,d\LiouvilleProb{g}|
+  & $\displaystyle d\Liouville{g}=dA_g\,\frac{d\theta}{2\pi}=A_g\,d\LiouvilleProb{g}$ \\[4pt]
+\verb|C_g=\mathcal C_g(\Liouville{g})|
+  & $C_g=\mathcal C_g(\Liouville{g})$ \\
+\addlinespace[3pt]
+\multicolumn{2}{@{}l}{\bfseries Under the hypotheses of Proposition 3.4}\\
+\verb|\mathcal P_g=\{\LiouvilleProb{g}\}| & $\mathcal P_g=\{\LiouvilleProb{g}\}$ \\
+\end{tabular*}
+
+\end{document}

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Writes the paper's network as a CloK network vault, in the format of CM-hypergraph (the min-max Ricci flow network):
 numbered sections at the root, one card per statement in GEHypergraph/atoms/<type>s/, one file per edge in GEHypergraph/edges/<kind>/,
-and the cited papers in bibliography/references/. CloK-Website's scripts/vault-export.mjs compiles it.
+and the cited papers in bibliography/references/. reader/scripts/vault-export.mjs (CloK-Website's) compiles it.
 
     python3 make_vault.py [<data.json>] [<out dir>]      (defaults: data.json next to this file, and ../vault)
 
@@ -18,7 +18,7 @@ BY = {n['id']: n for n in NODES}
 WORKS = {w['id']: w for w in P['works']}
 TOPIC = 'grassmannian-equidistribution'
 POOL = 'GEHypergraph'
-DEPTH = 4                     # the depth `npm run network` compiles with
+DEPTH = 4                     # the depth reader/package.json's `network` script compiles with
 VERB = {'uses': 'the proof consumes the target', 'references': 'a term of the statement', 'depends': 'the statement builds on the target'}
 WIKILINK = re.compile(r'!?\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|([^\]]*))?\]\]')
 
@@ -133,5 +133,5 @@ write('README.md', '\n'.join([
     'The paper as a network in the format of CloK’s networks: its text in order in the numbered sections, each statement as a card',
     f'under `{POOL}/atoms/`, each dependency between statements as a file under `{POOL}/edges/`, and the bibliography under',
     f'`bibliography/references/`. {len(NODES)} statements, {edges} edges, {len(WORKS)} works, {len(DOCS)} sections.', '',
-    f'Generated from {", ".join(f"`{s}`" for s in P["sources"])}: `python3 source/build_data.py && npm run network`.', '']))
+    f'Generated from {", ".join(f"`{s}`" for s in P["sources"])}: `python3 source/build_data.py && npm --prefix reader run network`.', '']))
 print(f'{len(NODES)} cards, {edges} edges, {len(WORKS)} references, {len(DOCS)} sections -> {OUT}')

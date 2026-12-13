@@ -1,0 +1,30 @@
+# Repair G1 in Proposition 3.5
+
+Act as a research mathematician working on geodesic flows. Find a rigorous local repair of Proposition 3.5 in *Grassmannian Equidistribution of Closed Geodesics for Generic Metrics on Surfaces*. Write a replacement proof that a dynamics referee can check. Preserve the statements and quantifiers of Theorems 1.1–1.3, including the nonorientable case. A precise remaining obstruction is a valid outcome.
+
+## Target
+
+Start from the statement in `paper/draft.pdf`, pp. 4–7, especially §2.3, Corollary 3.2 and Propositions 3.4–3.5. The proof must work in **every** nonempty relatively open set $\mathcal U$ of smooth metrics with conjugate points, in the $C^\infty$ topology. Produce a metric in $\mathcal U$ for which $P_g=\{m_g\}$. You may use the preceding internal results as stated, documenting exactly which ones you use. In the current strategy it suffices to produce an analytic metric there with one hyperbolic closed geodesic carrying both a negative compact index variation and a transverse homoclinic, on the orientation cover if necessary.
+
+Read the G1 entries of `audit/AUDIT.md`, `audit/CLAIM_LEDGER.md`, `audit/DEPENDENCIES.md` and R1 of `audit/REPAIR_PLAN.md`. Check their diagnosis against the draft. Treat proposed repairs as hypotheses. The draft applies Contreras–Oliveira, Theorem A, to a metric of finite regularity. Identify precisely where that regularity is needed. Do not assume that an unstated hypothesis holds or that a missing citation disproves the claim.
+
+## Research strategy
+
+Check [G. Contreras, Annals of Mathematics 172 (2010), 761–808](https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n2-p01-p.pdf) first. Compare Theorem C(i) on p. 764 with the definition of the generic set and the opening of its proof on p. 770, and the jet and transversality statements on pp. 767–770. Check the smooth endpoint, what the conditions on all iterates imply on a surface, and whether the hyperbolic orbit can be chosen near the specified elliptic point. A hyperbolic set elsewhere on the surface would not preserve the negative variation. State exactly what comes from the theorem statement and what comes from its proof.
+
+1. First try R1. Work with smooth Riemannian metrics through the homoclinic step. Check the primary sources for smooth Kupka–Smale genericity, nonresonance and nonvanishing elliptic twist. Start with Contreras–Paternain, Theorem 2.5, Contreras–Mazzucchelli, Klingenberg–Takens on return map jets, and Contreras–Oliveira (arXiv:2205.14848, published DOI 10.1007/s10884-024-10349-8). Check the exact metric space, dimension, regularity, orientability, and which orbits and iterates are covered. Distinguish a result for all contact forms or general Hamiltonians from a perturbation by Riemannian metrics.
+2. If a smooth statement is missing, prove the needed transfer or find a weaker sufficient local input. A residual set for a fixed finite $r$ need not meet the smooth metrics. For a Baire argument exhibit the actual countable conditions, their openness and density, and how to approximate inside an arbitrary smooth neighborhood. Control bounded periods, degeneracies of iterates and compact pieces of invariant manifolds when relevant. For a local route, explore whether one can obtain **one** suitable hyperbolic orbit by a finite-order perturbation, retain its open properties by smoothing, then choose a smooth Kupka–Smale metric nearby. Verify every transition. A direct finite-regularity proof is also admissible if all underlying regularity assumptions are checked.
+3. Follow the chosen orbit. Explain how a strict index inequality on a fixed compact time interval persists. Treat both the hyperbolic and elliptic alternatives. In the latter, supply a precise twist-map result and show that the periodic orbits actually meet the needed neighborhood. If using minimizing Birkhoff orbits, justify hyperbolicity and the origin of the homoclinic. Distinguish existence of a nontrivial homoclinic from its transversality, including the equal-orbit case of Kupka–Smale. Check whether the bumpy metric citation is still needed.
+4. Handle nonorientable surfaces explicitly. Check the hypotheses upstairs, including periods, possible deck-related lifts of the same orbit, and descent of uniqueness. Verify that the final analytic approximation stays in $\mathcal U$ and retains all three required orbit properties. Identify what can be discarded after obtaining the transverse intersection.
+
+Open the primary sources. Record version, URL or DOI, page and theorem or proof location, the exact scope used and your verification for each critical implication. Flag inaccessible or secondhand evidence. Test your best proof against its strongest objection, including a change of topology or a hidden assumption in the elliptic case. If one route fails, pursue an independent route before stopping. Keep new notation minimal.
+
+## Deliverable
+
+Write only `audit/G1_ATTEMPT.md` in this checkout. Other work on the manuscript and its reader may be in progress. Keep the draft, existing audit files, reader, data, git index and history untouched. Do not launch additional agents or contact authors. Record a short initial diagnosis and update this file as evidence accumulates.
+
+- Open with a dated verdict in Chinese, either **candidate repair pending independent review**, **partial**, or **open**, and the decisive reason. Include the draft revision you examined.
+- Give English, manuscript-ready replacement text for the relevant portion of §2.3 and the proof of Proposition 3.5. Put any necessary auxiliary lemma and proof before its use. Clearly label any conditional argument.
+- Include a source checklist and a short adversarial review. Identify the first unresolved implication, if any, the smallest additional lemma that would settle it, and the consequence for Theorems 1.2 and 1.1. Distinguish a proposed proof from an independently reviewed one.
+
+Return the file path, verdict and most important evidence or remaining obstacle. Keep this task confined to G1.

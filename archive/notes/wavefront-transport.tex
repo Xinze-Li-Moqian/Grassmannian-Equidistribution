@@ -1,0 +1,98 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,microtype}
+\usepackage[letterpaper,hmargin=1in,vmargin=.74in]{geometry}
+\usepackage[hidelinks,pdftitle={The Wavefront Set of a Solution to the Transport Equation}]{hyperref}
+\DeclareMathOperator{\WF}{WF}
+\DeclareMathOperator{\supp}{supp}
+\newcommand{\R}{\mathbb R}
+\newtheorem*{prop}{Proposition}
+\theoremstyle{remark}
+\newtheorem*{example}{Example}
+\pagestyle{empty}
+\title{The wavefront set for $\partial_x u=0$}
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{5pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\noindent
+For a cutoff $\chi\in C_c^\infty(\R^2)$ and frequency $\zeta=(\xi,\eta)$, write
+\[
+  \widehat{\chi u}(\zeta)=u\bigl(\chi(x,y)e^{-i(x\xi+y\eta)}\bigr).
+\]
+Recall that $(p,\zeta_0)\notin\WF(u)$ if some $\chi\equiv1$ near $p$ and some
+open cone $\Gamma$ containing $\zeta_0$ satisfy, for every integer $N\ge0$,
+\[
+  |\widehat{\chi u}(\zeta)|\le C_N(1+|\zeta|)^{-N}
+  \qquad (\zeta\in\Gamma).
+\]
+
+\begin{prop}
+If $u\in\mathcal D'(\R^2)$ satisfies $\partial_xu=0$, then
+\[
+  \WF(u)\subseteq\{(p,(0,\eta)):p\in\R^2,\ \eta\ne0\}.
+\]
+In other words, only vertical frequency directions can be singular.
+\end{prop}
+
+\begin{proof}
+Fix $p$ and $\zeta_0=(\xi_0,\eta_0)$ with $\xi_0\ne0$. Choose a cutoff $\chi\equiv1$ near $p$.
+
+\smallskip
+\noindent\textit{Step 1. Differentiate the cutoff.}
+By the product rule,
+\[
+  \partial_x(\chi u)=(\partial_x\chi)u+\chi\,\partial_xu
+                     =(\partial_x\chi)u.
+\]
+Taking Fourier transforms gives $i\xi\,\widehat{\chi u}=\widehat{(\partial_x\chi)u}$.
+Iterating gives
+\[
+  (i\xi)^k\widehat{\chi u}(\zeta)
+      =\widehat{(\partial_x^k\chi)u}(\zeta)
+      \qquad(k\ge0).
+\]
+
+\noindent\textit{Step 2. Bound the right-hand side.}
+On $K=\supp\chi$, the distribution $u$ has finite order. Thus for some
+integer $m\ge0$ and every test function $f$ supported in $K$,
+\[
+ |u(f)|\le C\sum_{|\alpha|\le m}\|\partial^\alpha f\|_\infty.
+\]
+For $f=(\partial_x^k\chi)e^{-i(x\xi+y\eta)}$, at most $m$ derivatives hit the exponential. Thus
+\[
+ \bigl|\widehat{(\partial_x^k\chi)u}(\zeta)\bigr|
+       \le C_k(1+|\zeta|)^m.
+\]
+The order $m$ is independent of $k$ because every $\partial_x^k\chi$ is supported in $K$.
+
+\smallskip
+\noindent\textit{Step 3. Obtain rapid decay in a cone.}
+The open cone
+\[
+  \Gamma=\{\zeta:|\xi|>c|\zeta|\},\qquad 0<c<|\xi_0|/|\zeta_0|,
+\]
+contains $\zeta_0$.
+For $|\zeta|\ge1$ in this cone,
+\[
+ |\xi|> c|\zeta|\ge \tfrac{c}{2}(1+|\zeta|).
+\]
+Given $N$, take $k=m+N$. Steps 1 and 2 now give
+\[
+ |\widehat{\chi u}(\zeta)|
+ \le \frac{C_k(1+|\zeta|)^m}{|\xi|^k}
+ \le C'_k(1+|\zeta|)^{m-k}
+ =C'_k(1+|\zeta|)^{-N}.
+\]
+Bounded frequencies are covered by Step 2 with $k=0$. Hence $(p,\zeta_0)\notin\WF(u)$.
+\end{proof}
+
+\begin{example}
+For length measure on the horizontal axis, $u(f)=\int_\R f(x,0)\,dx$.
+Then $\partial_xu=0$, yet $\widehat{\chi u}(0,\eta)=\int_\R\chi(x,0)\,dx$ is
+independent of $\eta$ and positive for any nonnegative cutoff equal to $1$ near the origin.
+\end{example}
+\end{document}

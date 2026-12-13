@@ -1,0 +1,79 @@
+<div id="orbital-measure">
+<style>
+#orbital-measure .omgrid{display:grid;grid-template-columns:46% 1fr;align-items:center;gap:var(--font-size-base)}
+#orbital-measure svg{width:100%;display:block;overflow:visible}
+#orbital-measure .dials{display:grid;gap:var(--font-size-base)}
+#orbital-measure .split{display:flex;justify-content:space-between;align-items:center;gap:4px;flex-wrap:wrap}
+#orbital-measure .timeline{height:28px}
+#orbital-measure .omgrid>div{min-width:0}
+#orbital-measure .track{width:100%;touch-action:none}
+#orbital-measure .viz-row{margin-top:calc(.5 * var(--font-size-base))}
+@media(max-width:570px){#orbital-measure .omgrid{grid-template-columns:1fr}#orbital-measure .track{max-width:280px;margin:auto}}
+</style>
+<h2>球面赤道上的轨道测度</h2>
+<div class="omgrid">
+<div>
+<svg class="track cursor-interaction" viewBox="0 0 320 304" role="img" aria-label="从北极俯视长为12的赤道。弧段代表位置条件，箭头代表单位切向量。可拖动圆周上的粒子。">
+<circle cx="160" cy="152" r="117" fill="var(--foreground)" fill-opacity=".035" stroke="var(--foreground)" stroke-opacity=".16" stroke-width="9"/>
+<g data-k="ticks"></g>
+<circle cx="160" cy="152" r="117" fill="none" stroke="var(--viz-series-1)" stroke-width="9" transform="rotate(-90 160 152)" data-k="arc"/>
+<g data-k="end" fill="var(--foreground)"><circle r="3.4"/></g>
+<g data-k="particle">
+<circle r="8" fill="var(--viz-series-2)" stroke="var(--background)" stroke-width="2.5"/>
+<path d="M10 0 H35" stroke="var(--viz-series-2)" stroke-width="3"/>
+<path d="M32 -5 L44 0 L32 5Z" fill="var(--viz-series-2)"/>
+</g>
+<foreignObject x="65" y="104" width="190" height="100"><div xmlns="http://www.w3.org/1999/xhtml" class="text-center tabular-nums" style="height:100%;display:flex;flex-direction:column;justify-content:center;gap:5px"><div>轨道测度 μ<sub>γ</sub>(A)</div><h1 data-k="prob"></h1><div class="text-small text-muted" data-k="hit"></div></div></foreignObject>
+</svg>
+<div class="text-center text-small text-muted">赤道长度 L = 12　·　箭头为单位切向量</div>
+</div>
+<div class="dials tabular-nums">
+<label class="form-label"><span class="split">选中弧长 <output data-k="len"></output></span><input type="range" min="0" max="12" step=".5" value="3" class="form-range" data-k="length"></label>
+<label class="form-label"><span class="split">恒定速率 c <output data-k="vel"></output></span><input type="range" min="1" max="3" step="1" value="1" class="form-range" data-k="speed"></label>
+<div><div class="split"><span>在 A 中的时间</span><span>一圈时间 T</span></div>
+<div class="split"><strong data-k="inside"></strong><strong data-k="period"></strong></div>
+<svg class="timeline" role="img" aria-label="一个周期内的时间轴，彩色部分对应轨道经过选中弧段的时刻">
+<rect x="0" y="10" height="8" width="100%" fill="var(--foreground)" opacity=".13"/>
+<rect x="0" y="10" height="8" data-k="part" fill="var(--viz-series-1)"/>
+<line y1="4" y2="24" stroke="var(--foreground)" stroke-width="2" data-k="mark"/>
+</svg>
+<label class="form-label">观察时刻 <output data-k="time"></output><input type="range" class="form-range" min="0" max="1200" value="150" data-k="scrub"></label>
+<div class="viz-row"><button class="btn btn-primary" type="button" data-k="play">播放一圈</button><button class="btn" type="button" data-k="random">随机观察一次</button></div>
+</div>
+<div class="text-small text-muted" aria-live="polite" data-k="result"></div>
+</div>
+</div>
+</div>
+<script>
+(()=>{
+const root=document.getElementById('orbital-measure'),el=k=>root.querySelector('[data-k="'+k+'"]'),tau=2*Math.PI;
+let f=1/8,run=false,frame,last,drag=false;
+for(let i=0;i<12;i++){
+ const l=document.createElementNS('http://www.w3.org/2000/svg','line');
+ for(const [k,v] of Object.entries({x1:160,x2:160,y1:17,y2:25,stroke:'var(--foreground)',opacity:i===0?1:.38,transform:'rotate('+i*30+' 160 152)'}))l.setAttribute(k,v);
+ el('ticks').append(l)
+}
+const fmt=n=>Number(n.toFixed(2))+' 秒';
+function draw(){
+ let s=+el('length').value,c=+el('speed').value,p=s/12,T=12/c;
+ let hit=(f%1)<p;
+ el('arc').setAttribute('stroke-dasharray',tau*117*p+' '+tau*117);
+ el('end').setAttribute('transform','rotate('+360*p+' 160 152) translate(160 35)');
+ el('particle').setAttribute('transform','rotate('+360*f+' 160 152) translate(160 35)');
+ el('part').setAttribute('width',100*p+'%');
+ for(let k of ['x1','x2'])el('mark').setAttribute(k,100*f+'%');
+ el('scrub').value=f*1200;
+ for(let [k,v] of Object.entries({len:s+' / 12',vel:c,inside:fmt(s/c),period:fmt(T),time:fmt(T*f),hit:hit?'当前在 A 内':'当前在 A 外',prob:Number((p*100).toFixed(2))+'%'}))el(k).textContent=v
+}
+function stop(){run=false;cancelAnimationFrame(frame);el('play').textContent='播放一圈'}
+function step(now){if(!run)return;f=Math.min(1,f+(now-last)*Number(el('speed').value)/12000);last=now;draw();if(f>=1)stop();else frame=requestAnimationFrame(step)}
+el('play').onclick=()=>{if(run){stop();return}f=0;last=performance.now();run=true;el('result').textContent='';el('play').textContent='停止';draw();frame=requestAnimationFrame(step)};
+el('random').onclick=()=>{stop();f=Math.random();draw();el('result').textContent='随机时刻 '+el('time').textContent+' · '+el('hit').textContent};
+for(let k of ['speed','length','scrub'])el(k).oninput=()=>{stop();el('result').textContent='';if(k==='scrub')f=el(k).value/1200;draw()};
+const svg=root.querySelector('.track');
+function move(e){let r=svg.getBoundingClientRect(),x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;if(Math.hypot(x,y)<r.width*.2)return;f=(Math.atan2(x,-y)/tau+1)%1;draw()}
+svg.onpointerdown=e=>{svg.setPointerCapture(e.pointerId);stop();el('result').textContent='';drag=true;move(e)};
+svg.onpointermove=e=>{if(drag)move(e)};svg.onpointerup=svg.onpointercancel=()=>drag=false;
+draw()
+})()
+</script>

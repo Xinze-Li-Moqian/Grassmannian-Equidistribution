@@ -1,0 +1,83 @@
+\section{Geodesic currents without conjugate points}\label{sec:currents}
+
+Throughout this section $\chi(M)<0$. Fix an auxiliary hyperbolic
+metric and identify the ideal boundary of the universal cover
+$\widetilde M$ with a circle. A geodesic current is a
+$\pi_1(M)$-invariant Radon measure on the space of unordered pairs
+of distinct points of this circle. Convergence is tested on continuous
+compactly supported functions.
+
+Two pairs are \emph{linked} if their four endpoints alternate.
+Following Bonahon \cite[Section~4.2]{Bonahon}, we define
+$i(\alpha,\beta)$ as the $\alpha\otimes\beta$ mass of a Borel
+fundamental domain for the diagonal deck action on \emph{ordered}
+pairs of linked unoriented lines.
+
+% INSERT HERE — Closed-curve currents, intersection and the orientation cover.
+
+% INSERT HERE — Ideal endpoints and crossings.
+
+Let $g\in\mathcal N$ and let $\nu$ be a finite measure on $S_gM$
+invariant under the flow and reversal. Its local lift to
+$S_g\widetilde M$ assigns to each lift of an evenly covered set
+the mass of that set. We use the transverse measure on oriented
+lifted $g$-geodesics whose product with arclength in flow boxes
+is this local lift. Denote its pushforward to unordered ideal
+endpoint pairs by $\mathcal C_g(\nu)$, adding the masses of both
+orientations.
+
+% INSERT HERE — The transverse measure and the endpoint map.
+
+Define the unnormalized Liouville measure and its current by
+\begin{equation}\label{eq:liouville-current}
+ d\Liouville{g}=dA_g\,\frac{d\theta}{2\pi}=A_g\,d\LiouvilleProb{g},
+ \qquad C_g=\mathcal C_g(\Liouville{g}).
+\end{equation}
+
+% INSERT HERE — Intersection and length.
+
+For any current $\alpha$ put
+\begin{equation}\label{eq:length-current}
+ \ell_g(\alpha)=\frac{\pi}{2}i(\alpha,C_g).
+\end{equation}
+
+\begin{lemma}\label{lem:current-continuity}
+Suppose $g_j\to g$ smoothly in $\mathcal N$ and the finite measures
+$\nu_j$ on $S_{g_j}M$, invariant under the corresponding flows and
+reversal, converge weakly to $\nu$ after radial identification. Then
+\[
+ \mathcal C_{g_j}(\nu_j)\longrightarrow\mathcal C_g(\nu).
+\]
+In particular $C_{g_j}\to C_g$.
+\end{lemma}
+% WRITE HERE — Proof of Lemma 4.1 (lem:current-continuity).
+
+\begin{lemma}\label{lem:length-bound}
+If $g$ and $h$ have no conjugate points, then
+\begin{equation}\label{eq:length-bound}
+ \ell_h(C_g)\le\int_{S_gM}|v|_h\,d\Liouville{g}(x,v).
+\end{equation}
+In particular, whenever $g$ and $e^{2f}g$ have no conjugate points,
+\begin{equation}\label{eq:conformal-bound}
+ \ell_{e^{2f}g}(C_g)\le\int_M e^f\,dA_g .
+\end{equation}
+\end{lemma}
+% WRITE HERE — Proof of Lemma 4.2 (lem:length-bound).
+
+\begin{proposition}\label{prop:angular}
+Let $g$ have no conjugate points. Suppose $\nu$ is a finite measure
+on $S_gM$ invariant under the flow and reversal, with
+$\pi_*\nu=dA_g$. Write $d\nu=dA_g(x)\,d\nu_x(\theta)$, where
+$\nu_x$ is a probability. Then
+\begin{equation}\label{eq:angular-bound}
+ \begin{aligned}
+ i(\mathcal C_g(\nu),\mathcal C_g(\nu))
+ &\le\int_M\iint|\sin(\theta-\phi)|\,
+      d\nu_x(\theta)\,d\nu_x(\phi)\,dA_g(x)\\
+ &\le\frac{2}{\pi}A_g .
+ \end{aligned}
+\end{equation}
+If $\mathcal C_g(\nu)=C_g$, then $\nu=\Liouville{g}$.
+\end{proposition}
+% WRITE HERE — Proof of Proposition 4.3 (prop:angular).
+

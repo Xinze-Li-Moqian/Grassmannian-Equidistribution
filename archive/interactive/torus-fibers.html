@@ -1,0 +1,101 @@
+<div id="torus-fibers">
+<style>
+#torus-fibers section{min-width:0}#torus-fibers .scene{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:var(--font-size-base)}
+#torus-fibers canvas{width:100%;display:block;touch-action:none}
+#torus-fibers .world{aspect-ratio:1.35}
+#torus-fibers .pair{aspect-ratio:2}
+#torus-fibers .heads{display:flex;text-align:center}
+#torus-fibers .heads>*{width:50%}
+#torus-fibers .viz-row{margin-block:calc(.5 * var(--font-size-base))}
+@media(max-width:740px){#torus-fibers .scene{grid-template-columns:1fr}#torus-fibers .world{max-width:420px;margin:auto}}
+</style>
+<h2>环面上的切向量与无向切线</h2>
+<div class="scene">
+<section>
+<div class="viz-row"><button class="btn" type="button" aria-pressed="true" id="tfV">单位切丛 SM</button><button class="btn" type="button" aria-pressed="false" id="tfL">取商后 G₁(M)</button></div>
+<canvas class="world cursor-interaction" role="img" aria-label="环面，点击曲面选点，拖动旋转视角。选中点的切平面上显示单位圆及向量或直线。"></canvas>
+<div class="viz-row"><label class="form-check"><input type="checkbox" class="form-check-input" id="tfAll">多点纤维采样</label><span class="text-small text-muted">点击选点 · 拖动旋转</span></div>
+<details><summary>基点坐标与视角</summary><div class="viz-controls">
+<label class="form-label">环向 u<input class="form-range" type="range" id="tfU" max="360" step=".1"></label>
+<label class="form-label">管向 w<input class="form-range" type="range" id="tfW" max="360" step=".1"></label>
+<label class="form-label">方位<input class="form-range" type="range" id="tfYaw" max="360"></label>
+<label class="form-label">仰角<input class="form-range" type="range" id="tfTilt" min="-90" max="90"></label>
+</div></details>
+</section>
+<section>
+<div class="heads"><h3>单位圆 SₓM</h3><h3>商圆 G₁(TₓM)</h3></div>
+<canvas class="pair cursor-interaction" role="img" aria-label="拖动任一圆。左侧两个对径点对应右侧一个点，右侧短线标记每个点代表的直线。"></canvas>
+<div class="heads tabular-nums"><span id="tfA"></span><span id="tfB"></span></div>
+<div class="viz-row"><button class="btn btn-primary" type="button" id="tfFlip">反向 R</button><button class="btn" type="button" id="tfTurn">转半圈</button><button class="btn" type="button" id="tfFull">转一圈</button></div>
+<label class="form-label">向量角 θ <output class="tabular-nums" id="tfAngle"></output><input class="form-range" id="tfSlider" type="range" min="0" max="360" step="1"></label>
+<div class="text-small text-muted" aria-live="polite" id="tfState"></div>
+</section></div>
+</div>
+<script>
+(()=>{
+const root=document.getElementById('torus-fibers'),get=id=>root.querySelector('#tf'+id),[world,pair]=root.querySelectorAll('canvas'),pi=Math.PI,tau=2*pi,D=pi/180,{sin,cos}=Math,mod=(n,k=tau)=>((n%k)+k)%k;
+let u=-1.1,w=.81,yaw=0,tilt=.60,t=32*D,lineMode=false,mesh=[],proj,frame=0,base=document.createElement('canvas'),W,H,ink,bg,blue,orange,green;
+function palette(){let probe=document.createElement('span');root.append(probe);function col(x){probe.style.color='var(--'+x+')';return getComputedStyle(probe).color}
+[ink,bg,blue,orange,green]=['foreground','background','viz-series-1','viz-series-2','viz-series-3'].map(col);probe.remove()}
+function size(c){let r=c.getBoundingClientRect(),k=Math.min(devicePixelRatio||1,2);c.width=Math.round(r.width*k);c.height=Math.round(r.height*k);let g=c.getContext('2d');g.scale(k,k);return g}
+function path(g,p,c,b=1,a=1,fill=false){g.beginPath();for(let x of p)g.lineTo(...x);g.globalAlpha=a;g.strokeStyle=g.fillStyle=c;g.lineWidth=b;if(fill)g.fill();else g.stroke();g.globalAlpha=1}
+function dot(g,p,r,c,a=1){g.beginPath();g.arc(p[0],p[1],r,0,tau);g.fillStyle=c;g.globalAlpha=a;g.fill();g.globalAlpha=1}
+function vec(g,a,b,c,l=2.6){let x=b[0]-a[0],y=b[1]-a[1],d=Math.hypot(x,y);if(d<1)return;let h=Math.min(d*.5,l*3.4),p=[b[0]-h*x/d,b[1]-h*y/d];path(g,[a,p],c,l);path(g,[b,[p[0]-y*h*.5/d,p[1]+x*h*.5/d],[p[0]+y*h*.5/d,p[1]-x*h*.5/d]],c,1,1,true)}
+function xyz(a,b){let r=2+.78*cos(b);return [r*cos(a),r*sin(a),.78*sin(b)]}
+function build(){
+palette();let r=world.getBoundingClientRect();W=r.width;H=r.height;if(!W||!H)return;
+let k=Math.min(W/6.65,H/(2*(2*Math.abs(sin(tilt))+1.30))),g=size(world);base.width=world.width;base.height=world.height;g=base.getContext('2d');g.scale(base.width/W,base.height/H);
+proj=([x,y,z])=>{let h=x*sin(yaw)+y*cos(yaw);return [W/2+k*(x*cos(yaw)-y*sin(yaw)),H/2+k*(h*sin(tilt)-z*cos(tilt)),-h*cos(tilt)+z*sin(tilt)]};
+let n=112,m=48,pts=Array.from({length:n+1},(_,i)=>Array.from({length:m+1},(_,j)=>proj(xyz(i*tau/n,j*tau/m))));
+mesh=[];
+for(let i=0;i<n;i++)for(let j=0;j<m;j++){
+let a=(i+.5)*tau/n+yaw,b=(j+.5)*tau/m,z=sin(b)*sin(tilt)-sin(a)*cos(b)*cos(tilt);
+if(z<-.02)continue;
+let p=[pts[i][j],pts[i+1][j],pts[i+1][j+1],pts[i][j+1]];
+mesh.push({p,i,j,z:(p[0][2]+p[2][2])/2,shade:.055+.19*(1-z)+.09*(1-sin(b))+.046*cos(a)*cos(b)})}
+mesh.sort((a,b)=>a.z-b.z);
+for(let {p,i,j,shade} of mesh){path(g,p,bg,1,1,true);path(g,p,ink,1,shade,true);path(g,[...p,p[0]],ink,.85,shade*.76);if(i%4===0)path(g,[p[0],p[3]],ink,.8,.19);if(j%4===0)path(g,[p[0],p[1]],ink,.8,.19)}
+draw()}
+function fiber(g,a,b,r,active){
+let x=xyz(a,b),o=proj(x),e=[-sin(a),cos(a),0],f=[-cos(a)*sin(b),-sin(a)*sin(b),cos(b)],at=(h,s=1)=>proj(x.map((v,i)=>v+r*s*(cos(h)*e[i]+sin(h)*f[i]))).slice(0,2);
+let ring=Array.from({length:65},(_,i)=>at(tau*i/64)),c=lineMode?green:blue;
+path(g,ring,bg,1,active?.86:.72,true);path(g,ring,c,active?1.9:1.1,.86);
+let p=at(t),q=at(t+pi),l=active?3.2:1.4;
+if(lineMode)path(g,[q,p],green,l);else{path(g,[o,q],orange,l*.72);vec(g,o,p,blue,l)}
+dot(g,q,active?4:2,lineMode?green:orange);dot(g,p,active?5:2,lineMode?green:blue);dot(g,o,active?5:2.3,bg);dot(g,o,active?3.5:1.6,ink);
+if(active){g.font='italic 17px Georgia';g.lineWidth=3;g.strokeStyle=bg;g.strokeText('x',o[0]+6,o[1]-6);g.fillStyle=ink;g.fillText('x',o[0]+6,o[1]-6)}
+}
+function draw(){if(!proj)return;let g=world.getContext('2d');g.clearRect(0,0,W,H);g.drawImage(base,0,0,W,H);
+if(get('All').checked)for(let i=0;i<12;i++)for(let j=0;j<5;j++){let a=tau*i/12,b=tau*j/5,o=proj(xyz(a,b)),h=proj(xyz(u,w));if(sin(b)*sin(tilt)-sin(a+yaw)*cos(b)*cos(tilt)>.32&&Math.hypot(o[0]-h[0],o[1]-h[1])>W*.135)fiber(g,a,b,.205,false)}
+fiber(g,u,w,.65,true);dials();
+for(let [id,v] of [['U',mod(u)/D],['W',mod(w)/D],['Yaw',mod(yaw)/D],['Tilt',tilt/D],['Slider',Math.abs(t-tau)<1e-8?360:mod(t)/D]])get(id).value=v
+}
+function dials(){let g=size(pair),s=pair.clientWidth/2,r=s*.35,y=s/2;
+for(let side=0;side<2;side++){
+let x=s*(side+.5),o=[x,y],at=(a,k=1)=>[x+r*k*cos(a),y-r*k*sin(a)],c=side?green:blue;
+dot(g,o,r,c,.046);path(g,Array.from({length:101},(_,i)=>at(tau*i/100)),ink,1.15,.44);
+for(let i=0;i<16;i++){let a=i*tau/16,p=at(a);if(side){dot(g,p,1.8,ink,.45);let h=at(a,1.225),dx=cos(a/2)*r*.09,dy=-sin(a/2)*r*.09;path(g,[[h[0]-dx,h[1]-dy],[h[0]+dx,h[1]+dy]],ink,1.6,.74)}else path(g,[at(a,.96),at(a,1.04)],ink,1,.5)}
+if(side){path(g,[o,at(2*t)],green,1,.35);path(g,[at(t,.57),at(t+pi,.57)],green,3);dot(g,at(2*t),9,bg);dot(g,at(2*t),6.5,green)}
+else{path(g,[o,at(t+pi)],orange,2);vec(g,o,at(t),blue,3);dot(g,at(t),5,blue);dot(g,at(t+pi),5,orange);g.font='italic 16px Georgia';g.textAlign='center';g.textBaseline='middle';g.fillStyle=ink;g.fillText('v',...at(t,1.22));g.fillText('−v',...at(t+pi,1.22))}
+dot(g,o,2.6,ink)}
+let a=Math.round(mod(t)/D)%360;get('A').textContent=a+'°  /  '+(a+180)%360+'°';get('B').textContent='线角 '+a%180+'°  ·  圆周位置 '+(2*a)%360+'°';get('Angle').textContent=(Math.abs(t-tau)<1e-8?360:a)+'°'
+}
+function pick(x,y){for(let k=mesh.length-1;k>=0;k--){let {p,i,j}=mesh[k];for(let [a,b,c,inv] of [[p[0],p[1],p[3],0],[p[2],p[3],p[1],1]]){
+let A=b[0]-a[0],B=c[0]-a[0],C=b[1]-a[1],E=c[1]-a[1],d=A*E-B*C;if(!d)continue;let l=((x-a[0])*E-(y-a[1])*B)/d,m=((y-a[1])*A-(x-a[0])*C)/d;
+if(l>=0&&m>=0&&l+m<=1){u=(i+(inv?1-l:l))*tau/112;w=(j+(inv?1-m:m))*tau/48;draw();return}}}}
+function drag(c,start,move,end){let state;function xy(e){let b=c.getBoundingClientRect();return [e.clientX-b.left,e.clientY-b.top]}
+c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);state=start(...xy(e))};c.onpointermove=e=>{if(state)move(state,...xy(e))};c.onpointerup=e=>{if(state)end(state,...xy(e));state=null};c.onpointercancel=()=>state=null}
+drag(world,(x,y)=>({x,y,yaw,tilt}), (z,x,y)=>{if(Math.hypot(x-z.x,y-z.y)>4||z.moved){z.moved=true;yaw=z.yaw+(x-z.x)*.011;tilt=Math.max(-pi/2,Math.min(pi/2,z.tilt+(y-z.y)*.011));build()}},(z,x,y)=>{if(!z.moved)pick(x,y)});
+function stop(){cancelAnimationFrame(frame);get('State').textContent=''}
+function change(z,x,y){let s=pair.clientWidth/2,dx=x-s*(z.right?1.5:.5),dy=s/2-y;if(Math.hypot(dx,dy)<6)return;let a=Math.atan2(dy,dx);t=z.right?mod(t+(mod(a-2*t+pi)-pi)/2):mod(a);draw()}
+drag(pair,(x,y)=>{stop();let z={right:x>pair.clientWidth/2};change(z,x,y);return z},change,()=>{});
+get('Slider').oninput=e=>{stop();t=e.target.value*D;draw()};
+get('Flip').onclick=()=>{stop();t=mod(t+pi);draw();get('State').textContent='向量反向，商圆上的点不动。'};
+function turn(n){stop();let start=t,now=performance.now(),ms=n*3100;function tick(time){let f=Math.min(1,(time-now)/ms);t=mod(start+pi*n*f);draw();if(f<1)frame=requestAnimationFrame(tick);else get('State').textContent=n===1?'向量转了半圈，商圆上的点走了一圈。':'向量转了一圈，商圆上的点走了两圈。'}frame=requestAnimationFrame(tick)}
+get('Turn').onclick=()=>turn(1);get('Full').onclick=()=>turn(2);
+for(let id of ['V','L'])get(id).onclick=()=>{lineMode=id==='L';get('V').setAttribute('aria-pressed',!lineMode);get('L').setAttribute('aria-pressed',lineMode);draw()};
+get('All').onchange=draw;
+for(let id of ['U','W','Yaw','Tilt'])get(id).oninput=e=>{let n=e.target.value*D;if(id==='U')u=n;if(id==='W')w=n;if(id==='Yaw')yaw=n;if(id==='Tilt')tilt=n;build()};
+new ResizeObserver(build).observe(root);new MutationObserver(build).observe(document.documentElement,{attributes:true,attributeFilter:['class','style','data-theme']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',build);build()
+})()
+</script>
