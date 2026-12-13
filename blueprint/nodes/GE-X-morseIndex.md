@@ -1,7 +1,7 @@
 ---
 id: GE-X-morseIndex
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "PSU Def. 3.7.14 and Thm. 3.7.18 pp. 97–100 · paper/sections/02-preliminaries.tex:50-55 · overleaf/sections/02-preliminaries.tex:90-97"
 package: literature
 statement_inputs: [GE-D1-metric, GE-D1-jacobi]
@@ -18,11 +18,11 @@ external: true
 
 ## Statement
 
-[Paternain–Salo–Uhlmann, 2022 author edition, Definition 3.7.14 p. 97 and Theorem 3.7.18 pp. 99–100](https://users.jyu.fi/~salomi/lecturenotes/GIP2D_driver.pdf#page=115)
-
-For a geodesic segment on $[a,b]$ the conjugate times $a<t_j\le b$ to $a$ are finite in number. Writing $m_j$ for the dimension of Jacobi fields vanishing at $a,t_j$, the index is $\sum_{t_j<b}m_j$ and the nonpositive index is $\sum_{t_j\le b}m_j$.
-
-Sign of the two-component Dirichlet segment index with conjugate times strictly before the endpoint.
+For every closed connected smooth real surface $M$, smooth Riemannian metric $g$, complete unit-speed geodesic $\gamma:\mathbb R\to M$, real $a<b$, smooth parallel orthonormal frame $(P_0,P_1)$ along $\gamma$ on $[a,b]$, and bounded continuous functions $C_{ij}:\mathbb R\to\mathbb R$ satisfying
+$$C_{ij}(s)=\langle R(P_i(s),\dot\gamma(s))\dot\gamma(s),P_j(s)\rangle_g\quad(a\le s\le b),$$
+there is a time $t\in(a,b)$ conjugate to $a$ along $\gamma|_{[a,t]}$ if and only if there is a two-component Dirichlet variation $V\in H^1_0((a,b);\mathbb R)^2$ with
+$$\sum_{i=0}^1\int_a^b |V_i'(s)|^2\,ds-
+\sum_{i,j=0}^1\int_a^b C_{ij}(s)V_i(s)V_j(s)\,ds<0.$$
 
 ## Conventions
 
@@ -32,13 +32,18 @@ Checked PDF SHA-256 `58a266e9668ef2268ff14044c30f1975a029a76c8ca3e7479ef59ebebff
 
 Project substitute. The manuscript uses this standard fact without citing PSU. The author PDF supplies the independent reference.
 
-Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+[Paternain–Salo–Uhlmann, 2022 author edition, Definition 3.7.14 p. 97 and Theorem 3.7.18 pp. 99–100](https://users.jyu.fi/~salomi/lecturenotes/GIP2D_driver.pdf#page=115)
+
+The derivatives are weak derivatives and both endpoint traces vanish. Conjugacy means a nonzero Jacobi field vanishing at the indicated two times. The frame may have any orientation and need not contain the velocity.
 
 See [GE-D1-metric](GE-D1-metric.md), [GE-D1-jacobi](GE-D1-jacobi.md).
 
 ## Proof
 
-Outline. Keep this theorem as a separate open literature obligation. Check the cited scope and its precise application independently.
+Outline. In the notation of PSU Theorem 3.7.18, “The indices $\mathrm{Ind}(\gamma)$ and $\mathrm{Ind}_0(\gamma)$ are finite, and they satisfy
+$$\mathrm{Ind}(\gamma)=\sum_{t_j\in(a,b)}\dim J(\gamma|_{[a,t_j]}),\qquad
+\mathrm{Ind}_0(\gamma)=\sum_{t_j\in(a,b]}\dim J(\gamma|_{[a,t_j]}).$$”
+Use the first equality. Each conjugate time contributes a positive dimension. Positive index is equivalent to a negative vector, since such a vector spans a negative line. In the parallel frame covariant differentiation differentiates the coefficients, and Definition 3.7.14 gives exactly the displayed quadratic form. The cited theorem remains an external obligation.
 
 ## Lean correspondence
 
