@@ -4,12 +4,12 @@ kind: step
 status: statement-specified
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:29-33 · paper/sections/02-preliminaries.tex:4-9"
 package: measures
-statement_inputs: [GE-D1-normal, GE-D1-area, GE-D1-liouville, GE-D2-radial, GE-D1-flow]
+statement_inputs: [GE-D1-normal, GE-D1-area, GE-D1-liouville, GE-D2-radial, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: standard
-variant: source
+variant: project
 ml: []
 ---
 
@@ -19,15 +19,17 @@ ml: []
 
 On the fixed reference unit bundle the Liouville law depends continuously on the smooth metric, as do area and normalized area on the base.
 
-For g_j→g smoothly the pulled-back generators X_{g_j} converge smoothly to X_g, A_{g_j}→A_g and the area probabilities and radial Liouville probabilities converge weakly.
+For g_j→g smoothly the geodesic spray and the radially pulled-back geodesic flows depend continuously on g (in the smooth metric topology), A_{g_j}→A_g, and the area probabilities and radial Liouville probabilities converge weakly.
 
 ## Conventions
+
+Source difference (project variant, coordinator 2026-12-13, measures proposal campaign/worker-reports/measures-statement-interface-proposal.md §2.1): paper/sections/02-preliminaries.tex:6-7 says X_g depends continuously on g in the smooth topology. No C^∞ topology on vector fields over S_{g_*}M is available, so this node states continuity of the spray and of the radially pulled-back flows instead. The statement review must confirm that every consumer (GE-S2-weak, GE-S2-graph, GE-L2.1, GE-L4.1, GE-S3-Gdelta, GE-S5-residual, GE-T1.4) needs only this form.
 
 Identify Y=S_{g_*}M with S_gM by R_g(x,v)=(x,v/|v|_g). Write π for projection, ι for reversal, A_g for total area, m_g for Liouville probability and P_g for invariant, reversal-symmetric probabilities projecting to dA_g/A_g.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
-See [GE-D1-normal](GE-D1-normal.md), [GE-D1-area](GE-D1-area.md), [GE-D1-liouville](GE-D1-liouville.md), [GE-D2-radial, GE-D1-flow](GE-D2-radial.md).
+See [GE-D1-normal](GE-D1-normal.md), [GE-D1-area](GE-D1-area.md), [GE-D1-liouville](GE-D1-liouville.md), [GE-D2-radial](GE-D2-radial.md), [GE-D1-flow](GE-D1-flow.md).
 
 ## Proof
 

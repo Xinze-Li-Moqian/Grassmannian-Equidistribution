@@ -4,7 +4,7 @@ kind: lemma
 status: statement-specified
 source: "§2 lem:orientation-lift (overleaf/sections/02-preliminaries.tex:36) · overleaf/sections/02-preliminaries.tex:36-59 · paper/sections/02-preliminaries.tex:26-38"
 package: measures
-statement_inputs: [GE-D2-cover, GE-D1-admissible, GE-D1-normal, GE-D1-liouville]
+statement_inputs: [GE-D2-cover, GE-D1-admissible, GE-D1-normal, GE-D1-liouville, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-area]
 proof_inputs: [GE-S2-sheet]
 owner: unassigned
 interface_version: 1
@@ -41,6 +41,8 @@ In particular, uniqueness of the admissible probability upstairs
 implies uniqueness downstairs.
 
 ## Conventions
+
+Project addition (needed by GE-S2-liouville): besides lifting μ ∈ P_g to μ̂ ∈ P_ĝ, pushforward along the local isometry Π sends every ν ∈ P_ĝ to Π_*ν ∈ P_g; this descends m_ĝ ∈ P_ĝ to m_g ∈ P_g. If the Lean statement includes it as a conjunct, the statement review checks it as this labelled addition.
 
 Identify Y=S_{g_*}M with S_gM by R_g(x,v)=(x,v/|v|_g). Write π for projection, ι for reversal, A_g for total area, m_g for Liouville probability and P_g for invariant, reversal-symmetric probabilities projecting to dA_g/A_g.
 

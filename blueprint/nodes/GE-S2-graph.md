@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:29-33 · paper/sections/02-preliminaries.tex:11-24"
 package: measures
-statement_inputs: [GE-D1-admissible, GE-D2-radial]
+statement_inputs: [GE-D1-admissible, GE-D2-radial, GE-D1-metric, GE-D1-sphere]
 proof_inputs: [GE-S2-weak, GE-S2-cont]
 owner: unassigned
 interface_version: 1

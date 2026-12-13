@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "§2 eq:disintegration (overleaf/sections/02-preliminaries.tex:9) · overleaf/sections/02-preliminaries.tex:5-16 · paper/sections/02-preliminaries.tex:106-117"
 package: measures
-statement_inputs: [GE-D1-admissible, GE-D1-angle, GE-D1-normal]
+statement_inputs: [GE-D1-admissible, GE-D1-angle, GE-D1-normal, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-reverse, GE-D1-area]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
