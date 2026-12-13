@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.HasMultiplier
+lean_module: GrassmannianYangyang.Frozen.Paper.HasMultiplier
 ---
 
 # GE-D2-return: Return multipliers and nondegeneracy
@@ -37,12 +39,59 @@ Definition only. Check the stated convention and its consumer operations before 
 
 ## Lean correspondence
 
+Frozen statement candidate `GrassmannianYangyang.HasMultiplier` in `GrassmannianYangyang.Frozen.Paper.HasMultiplier`. Transparent `abbrev` reusing `GrassmannianEquidistribution.SmoothMetric.HasMultiplier` and publicly re-exporting `ReturnChart`, `NondegenerateReturn`, `HyperbolicReturn`, `IrrationalElliptic`, `SaddleReturn`, and `hasMultiplier_iff`.
+
 Definition available in the existing library.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.NondegenerateReturn` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Multipliers.lean:45` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.HasMultiplier` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Multipliers.lean:38` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.ReturnChart` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Multipliers.lean:35` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.HyperbolicReturn` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Multipliers.lean:42` at `836d63c`.
+- Import `GrassmannianEquidistribution.SmoothMetric.IrrationalElliptic` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Multipliers.lean:47` at `836d63c`.
+- Import `GrassmannianEquidistribution.SmoothMetric.SaddleReturn` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Saddle.lean:30` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open GrassmannianYangyang
+open scoped ContDiff Manifold
+universe u v
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B]
+  {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+
+example (g : SmoothMetric B M) (γ : MarkedOrbit g)
+    (e : GrassmannianEquidistribution.FlowCoordinates (geodesicFlow g) γ.point (ℝ × ℝ)) :
+    Prop :=
+  g.ReturnChart γ.period e
+
+example (g : SmoothMetric B M) (γ : MarkedOrbit g) :
+    g.NondegenerateReturn γ.point γ.period ↔ ¬ HasMultiplier g γ.point γ.period 1 :=
+  Iff.rfl
+
+example (g : SmoothMetric B M) (γ : MarkedOrbit g) :
+    g.HyperbolicReturn γ.point γ.period ↔
+      ∀ z : ℂ, HasMultiplier g γ.point γ.period z → ‖z‖ ≠ 1 :=
+  Iff.rfl
+
+example (g : SmoothMetric B M) (γ : MarkedOrbit g) :
+    g.IrrationalElliptic γ.point γ.period ↔
+      ∀ z : ℂ, HasMultiplier g γ.point γ.period z →
+        z.im ≠ 0 ∧ ‖z‖ = 1 ∧ ∀ n : ℕ, 0 < n → z ^ n ≠ 1 :=
+  Iff.rfl
+
+example (g : SmoothMetric B M) (γ : MarkedOrbit g) : Prop :=
+  g.SaddleReturn γ.point γ.period
+
+example (g : SmoothMetric B M) (γ : MarkedOrbit g)
+    {d : GrassmannianEquidistribution.FlowCoordinates (geodesicFlow g) γ.point (ℝ × ℝ)}
+    (hd : g.ReturnChart γ.period d) (z : ℂ) :
+    HasMultiplier g γ.point γ.period z ↔
+      GrassmannianEquidistribution.Planar.Multiplier
+        (fderiv ℝ (d.poincare γ.period) 0).toLinearMap z :=
+  g.hasMultiplier_iff γ.apply_period hd
+end
+```
 
 ## Open issues
 

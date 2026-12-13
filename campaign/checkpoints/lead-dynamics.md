@@ -21,12 +21,15 @@
 
 ## Package Status (`dynamics`, 10 nodes)
 All 10 nodes are currently `statement-specified` (v1, difficulty `standard`).
-- **Statement candidate compiled & checked (1):** `GE-S2-period` (claimed by `ctx_dad8d2deef0d`):
-  - `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/PrimePeriodsUpstairs.lean` (`GrassmannianYangyang.primePeriodsUpstairs`): compiled exit 0 (2.2s), `quality_report.py --json --linters` 0 failing files, scratch `module` consumer check exit 0, `check_blueprint.py --review GE-S2-period` clean except missing direct `statement_inputs` edges `GE-D1-flow`, `GE-D1-metric`, `GE-D1-sphere` (all accepted).
-- **Awaiting coordinator review of `021e731b6` and claim release from `math_orchestrator` (`ctx_b536b02f1f08`) (1):** `GE-D2-return`.
-- **Blocked on `GE-D2-return` freeze + `statement_inputs` edge additions (8):**
-  - Wave 2 (after `GE-D2-return`): `GE-D2-KS`, `GE-D2-jet`, `GE-S2-spectrum` (plus external stub `GE-X-symplecticReturn`).
-  - Wave 3 (after `GE-D2-KS`, `GE-D2-jet`): `GE-L2.12`, `GE-S2-lift`, `GE-L2.13`, `GE-T2.14`, `GE-S2-cross` (plus external stub `GE-X-contrerasOliveira`).
+- **Wave 1 statement candidates compiled, linted (0 failing files), and module-consumer verified (2):**
+  - `GE-S2-period` (claimed by `ctx_dad8d2deef0d`, committed at `829e7171f`): `GrassmannianYangyang.primePeriodsUpstairs` in `Frozen/Paper/PrimePeriodsUpstairs.lean` — passes `--review` except awaiting coordinator `statement_inputs` `+[GE-D1-flow, GE-D1-metric, GE-D1-sphere]`.
+  - `GE-D2-return` (claimed by `ctx_dad8d2deef0d` after coordinator adopted `021e731b6` and released `math_orchestrator` claim at `064fb594e` / `msg_5c5b8d6eb096`): `GrassmannianYangyang.HasMultiplier` in `Frozen/Paper/HasMultiplier.lean` — compiled exit 0 (2.3s), `quality_report --json --linters` 0 failing files, `consumer-uses` passed, module consumer check exit 0; passes `--review` except awaiting coordinator `statement_inputs` `+[GE-D1-metric, GE-D1-sphere]`.
+- **Coordinator authorizations (`msg_5c5b8d6eb096`):**
+  - `021e731b6` adopted; instruct statement reviewer of `GE-D2-jet` to check Contreras p. 768 normalization (`α=2πa`, `b=4πβ`).
+  - Authorized to claim and prepare frozen external stub candidates (`external: true`, `theorem ... := by sorry`) for `GE-X-symplecticReturn` (once `GE-D2-return` freezes) and `GE-X-contrerasOliveira` (once `GE-D2-KS` freezes), then dispatch Codex statement review with intake as report address.
+- **Blocked on Wave 1 freeze (`GE-D2-return`) + `statement_inputs` edge additions (8):**
+  - Wave 2 (after `GE-D2-return` freezes): `GE-D2-KS`, `GE-D2-jet`, `GE-S2-spectrum`, plus external stub `GE-X-symplecticReturn`.
+  - Wave 3 (after `GE-D2-KS`, `GE-D2-jet` freeze): `GE-L2.12`, `GE-S2-lift`, `GE-L2.13`, `GE-T2.14`, `GE-S2-cross`, plus external stub `GE-X-contrerasOliveira`.
 
 ## Requested Coordinator Edge Additions (all accepted/upstream frozen geometry symbols required by `check_blueprint.py --review`)
 - `GE-S2-period`: `+[GE-D1-flow, GE-D1-metric, GE-D1-sphere]`
