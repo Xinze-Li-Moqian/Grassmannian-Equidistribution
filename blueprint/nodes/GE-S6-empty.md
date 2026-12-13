@@ -31,7 +31,19 @@ See [GE-D4-chi](GE-D4-chi.md), [GE-D1-region](GE-D1-region.md), [GE-D1-metric](G
 
 ## Proof
 
-Outline. Use [GE-S6-Hopf](GE-S6-Hopf.md), [GE-S6-GB](GE-S6-GB.md), [GE-S6-flat](GE-S6-flat.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:3-16.
+Outline. Combine the sign and equality case of Hopf's inequality with Gauss–Bonnet to put the no-conjugate-points locus inside the flat locus. Apply monotonicity of interior and the conformal perturbation result. The argument follows paper/sections/06-conclusion.tex:3–16.
+
+### Step 1: A metric without conjugate points forces zero Euler characteristic and zero total curvature
+
+Justification: Fix a smooth metric $g$ on the compact connected surface $M$ and assume $g\in\mathcal N$. For its Gaussian curvature $K_g=\tfrac12\operatorname{Scal}_g$ and metric area $dA_g$, [GE-S6-Hopf](GE-S6-Hopf.md) gives $I_g=\int_M K_g\,dA_g\le 0$. [GE-S6-GB](GE-S6-GB.md), in the normalization of Gaussian curvature and for either orientation type, gives $I_g=2\pi\chi(M)$. Push the nonnegative integer Euler characteristic to the reals. Since $2\pi>0$, a strictly positive Euler characteristic would give $I_g>0$, contradicting Hopf's inequality. Thus $\chi(M)=0$ and $I_g=0$ whenever such a $g$ exists.
+
+### Step 2: The no-conjugate-points locus is contained in the flat locus
+
+Justification: For every $g\in\mathcal N$, Step 1 gives equality in [GE-S6-Hopf](GE-S6-Hopf.md). Its equality clause yields $K_g(x)=0$ for every $x\in M$. Since $\operatorname{Scal}_g(x)=2K_g(x)$, $g$ is flat in the surface curvature convention of [GE-S6-flat](GE-S6-flat.md). This proves the inclusion for all $g$ and also covers the case when $\mathcal N$ is empty.
+
+### Step 3: The interior of the no-conjugate-points locus is empty
+
+Justification: If $g$ were in $\mathcal O=\operatorname{int}\mathcal N$, then $g$ would be flat by Step 2 and the open neighborhood $\mathcal O$ of $g$ would consist of flat metrics by the same step. Apply [GE-S6-flat](GE-S6-flat.md) to $g$ and that neighborhood to obtain a nonflat metric in $\mathcal O$, a contradiction. Hence $\mathcal O=\varnothing$.
 
 ## Lean correspondence
 
