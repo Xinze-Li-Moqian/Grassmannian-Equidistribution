@@ -7,12 +7,8 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 | rank | event / msg | package | kind | nodes | age (UTC) | notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | L1348 | conclusion | blocker | GE-S6-glue, GE-S6-lower, GE-S6-dense, GE-S6-sum | 2026-12-13T23:02:45+00:00 | Bounded integration FAIL on `file-hashes` (pending shared config changes) + `config-pins` (Lake path-dependency checker defect). |
-| 2 | L1332 | measures | ready_for_review | GE-L2.1 | 2026-12-13T23:00:13+00:00 | Remaining open part (`GE-S2-sheet` `formalized` at L1351, `GE-L2.2` `formalized` at L1358, `GE-S2-liouville` `formalized` at L1362); `GE-L2.1` awaits `formalized` promotion. |
-| 3 | L1342 | conclusion | ready_for_review | GE-S6-O, GE-S6-empty | 2026-12-13T23:01:40+00:00 | Blueprint sketch checks + lint pass; request `sketched` promotion. |
-| 4 | L1343 | jacobi | ready_for_review | GE-D2-index | 2026-12-13T23:01:52+00:00 | Focused proof & consumer-use checks pass; request `formalized` promotion and inclusion with `GE-L2.3, GE-L2.4` in next acceptance scope. |
-| 5 | L1344 | jacobi | ready_for_review | GE-L2.5 | 2026-12-13T23:01:52+00:00 | Provider proves local first-integral clause and sketches parent against `GE-S2-covector`; request `sketched` promotion. |
-| 6 | L1226 | conclusion | interface_change | GE-S6-hopfIndex | 2026-12-13T22:46:14+00:00 | Propose internal `GE-S6-hopfIndex` child for averaged index inequality of `GE-S6-Hopf`. |
-| 7 | msg_1eba545d6b80 | dynamics | question | GE-D2-return, GE-X-symplecticReturn, GE-X-contrerasOliveira | 2026-12-13T23:06:03+00:00 | Dynamics lead (`ctx_dad8d2deef0d`, 2 active prepare workers) asks: (1) `GE-D2-return` claim release timing after `021e731b6` review; (2) whether coordinator freezes external stubs or authorizes `dynamics` + Codex review. Forwarded to coordinator. |
+| 2 | L1226 | conclusion | interface_change | GE-S6-hopfIndex | 2026-12-13T22:46:14+00:00 | Propose internal `GE-S6-hopfIndex` child for averaged index inequality of `GE-S6-Hopf`. |
+| 3 | msg_1eba545d6b80 | dynamics | question | GE-D2-return, GE-X-symplecticReturn, GE-X-contrerasOliveira | 2026-12-13T23:06:03+00:00 | Dynamics lead (`ctx_dad8d2deef0d`, 2 active prepare workers) asks: (1) `GE-D2-return` claim release timing after `021e731b6` review; (2) whether coordinator freezes external stubs or authorizes `dynamics` + Codex review. Forwarded to coordinator. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -65,6 +61,9 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_1eba545d6b80`** — From `dynamics` lead (`ctx_dad8d2deef0d` / `structworker_eea04b1e-25d3-4343-8090-bfdd26ae3ea9`), Subject: `dynamics lead staffed (run_8534826cb7b3); request GE-D2-return release timing and external stub freeze plan`.
   - **Content:** `dynamics` (`run_8534826cb7b3`) provisioned 2 `antigravity` prepare workers (`ctx_e3b7872dbbc4`, `ctx_0aab5ab10b7c`); asks (1) `GE-D2-return` claim release timing after `021e731b6` review; (2) whether coordinator freezes `GE-X-symplecticReturn` and `GE-X-contrerasOliveira` or authorizes `dynamics` + Codex review.
   - **Action:** Forwarded to coordinator (`run:run_cef001381d97`) via `--type handoff` and queued #7 (Tier 4). Also trimmed `L1332` in queue to `GE-L2.1` (`GE-L2.2` formalized at L1358, `GE-S2-liouville` formalized at L1362).
+- **2026-12-13 `msg_bb209509a534`** — From `jacobi` lead (`ctx_ecf3b2e00f26` / `structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e`), Subject: `Jacobi covector proof worker admitted`.
+  - **Content:** `GE-S2-covector` proof worker admitted under sketched `GE-L2.5` (`task_6af4fdf9001e` / `ctx_2bbd1a3d160b`, retained terminal `structworker_d70062aa-a4b0-4dba-af5b-e004fd800f90` in `run_ddd112c20fc9`).
+  - **Action:** Logged for digest (routine status). Also removed completed queue items `L1332`, `L1342`, `L1343`, `L1344` after status promotions in `events.jsonl` `L1365`–`L1375`.
 
 ## Pending / Open Issues
 (None yet.)
