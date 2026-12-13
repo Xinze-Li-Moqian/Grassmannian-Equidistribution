@@ -40,6 +40,9 @@
 - Processed `msg_5740cf821224` (`Promote proved Jacobi cotangent transport`, `GE-S2-covector`, `GE-L2.5`): verified `ctx_2bbd1a3d160b` completion recorded (`L1469`), queued #4, and forwarded to coordinator; logged `msg_c0907386ceeb` (`Fourier Lean drafts` at `d0311f320`) for digest.
 - Processed `msg_3957c391218d` (`Hopf review name-check disposition`): logged for digest.
 - Processed `msg_df421aedbcec` (`Geodesics Lean drafts` at `8a979266c`): logged for digest; trimmed queue #4 to `GE-L2.5` (`GE-S2-covector` formalized at `L1481`).
+- Processed `msg_a6b0ea89c272` (`Publish three passing Jacobi index verdicts`): deduplicated into queue #3.
+- Processed `msg_1c35210fb5f5` (`GE-S2-period` proved unconditionally at `77a39ad4`): `check-receipt` `3/3 ok`, queued #5 and forwarded to coordinator.
+- Processed `msg_37e7b1fe7996` (`Support Lean drafts` at `9a8e17157`): logged for digest.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
