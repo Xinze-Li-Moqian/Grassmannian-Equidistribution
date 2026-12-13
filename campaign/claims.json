@@ -1,6 +1,6 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-13T23:08:42+00:00",
+ "updated": "2026-12-13T23:08:51+00:00",
  "claims": [
   {
    "node": "GE-D2-KS",
@@ -78,6 +78,17 @@
    "since": "2026-12-13T22:42:29+00:00",
    "by": "structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e",
    "note": "Expand the smooth cotangent transport and signed first-integral arguments for the frozen transport statements."
+  },
+  {
+   "node": "GE-S2-covector",
+   "claimant": "jacobi-covector-proof",
+   "role": "worker_hard",
+   "package": "jacobi",
+   "dispatch": "ctx_2bbd1a3d160b",
+   "session": "",
+   "since": "2026-12-13T23:08:51+00:00",
+   "by": "structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e",
+   "note": "claimed at launch"
   },
   {
    "node": "GE-S2-period",
