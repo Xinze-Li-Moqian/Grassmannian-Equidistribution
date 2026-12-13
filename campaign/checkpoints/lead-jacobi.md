@@ -19,7 +19,7 @@ independent copies to intake. The relay manages the live map and watcher.
 | GE-X-morseIndex | Frozen registered literature stub and still open. The strict segment theorem, with conjugate time in the open segment, is the only stub on the index path. |
 | GE-L2.3 | Formalized and passed independent acceptance review conditional exactly on GE-X-morseIndex. Await canonical acceptance. |
 | GE-L2.4 | Formalized and passed independent acceptance review conditional exactly on GE-X-morseIndex. Await canonical acceptance. |
-| GE-L2.5 | Formalized without external conditions. Scoped transport integration is complete except for the known config-pins checker defect. Await disposition and acceptance review. |
+| GE-L2.5 | Formalized without external conditions. Scoped transport integration has only the known config-pins checker defect. The authorized acceptance review is active. |
 | GE-S2-covector | Formalized without external conditions. Included in the same transport integration and acceptance scope as GE-L2.5. |
 
 The raw scoped integration manifest `campaign/reviews/jacobi-integration.json`
@@ -44,7 +44,8 @@ The two-node transport scope uses
 `campaign/reviews/jacobi-transport-integration.json`. Both proofs are
 unconditional and the integration passed every applicable check apart
 from the same path-dependency defect. The original verdict is preserved.
-Acceptance review awaits a disposition for this manifest.
+The coordinator authorized review under `msg_1f331733d177` with independent
+verification of the defect.
 
 ## Strict JointAction build complete
 
@@ -89,7 +90,18 @@ definition GE-D2-index and both formalized index lemmas. The unedited
 original `campaign/reviews/jacobi-index-acceptance.md` has three PASS
 verdicts and independently verifies the recorded checker-defect
 disposition. Its independent copy goes to intake. The lead recorded
-completion and the coordinator owns publication and acceptance.
+completion and Orca released this reviewer. The coordinator owns publication
+and acceptance. The report's own name-check log resolves all 20 declaration
+names from source. It flags four items that are a config field, directory,
+notation scope, and warning label, and its fallback hits a tangent-cone
+import collision. The lead recorded a skill issue and reported it to intake.
+
+The active transport acceptance reviewer is Antigravity Gemini 4 Neon medium,
+terminal `structworker_88658d0b-bb71-4225-9a64-f8c40b166a27`, Task
+`task_eba1f0cb2ccd`, Dispatch `ctx_30c2d660181e`. Its review covers
+GE-S2-covector and GE-L2.5. Its unedited original will be
+`campaign/reviews/jacobi-transport-acceptance.md`, independently copied to
+intake. The reviewer will independently verify the path dependency.
 
 No owner question is open. Candidate checks and source summaries are in
 `campaign/worker-reports/jacobi-index-transport-stage.md`. Use the claims
