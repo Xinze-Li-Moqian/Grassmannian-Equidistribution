@@ -223,7 +223,7 @@
   },
   "verification": {
     "placement": "remote",
-    "setup": "pending",
+    "setup": "done",
     "when": "milestones: a batch of accepted packages, or before reporting coverage; never per edit",
     "milestone_quiet_minutes": 30,
     "milestone_max_wait_minutes": 120,
