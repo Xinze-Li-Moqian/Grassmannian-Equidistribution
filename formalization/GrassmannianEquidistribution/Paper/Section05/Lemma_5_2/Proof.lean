@@ -17,9 +17,9 @@ variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDim
   [CompactSpace M] [T2Space M]
   [ConnectedSpace M]
 
-/-- Lemma 5.2. The class allows inversion, the periods retain multiplicity,
-and the return condition quantifies over all marked periods. The proof
-does not need an Euler characteristic bound. -/
+/-- Lemma 5.2 (paper/sections/05-selection.tex, lines 27–31). The class allows inversion.
+Periods retain multiplicity, and the return condition covers all marked
+periods. The proof does not need an Euler characteristic bound. -/
 theorem lemma52 (hs : External.SymplecticReturn B M) (hl : External.GreenLine B M)
     (hf : External.PrimeReturnPerturbation B M) {g : SmoothMetric B M}
     (hg : g ∈ interior (Set.ofPred (fun h : SmoothMetric B M ↦ h.noConjugatePoints))) :
