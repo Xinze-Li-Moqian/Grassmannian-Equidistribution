@@ -5,7 +5,7 @@ status: scaffold
 source: "§2 lem:positive-modes (overleaf/sections/02-preliminaries.tex:167) · overleaf/sections/02-preliminaries.tex:178-204 · paper/sections/02-preliminaries.tex:106-123 · paper/sections/01-introduction.tex:114-117"
 package: fourier
 statement_inputs: [GE-D1-admissible, GE-D2-mode]
-proof_inputs: [GE-S2-disint, GE-X-blpSmoothProjection]
+proof_inputs: [GE-S2-disint, GE-X-blpSmoothProjection, GE-S2-generator]
 owner: unassigned
 interface_version: 1
 difficulty: standard
@@ -27,7 +27,7 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D2-mode](GE-D2-mode.md).
 
 ## Proof
 
-Outline. Use [GE-S2-disint](GE-S2-disint.md), [GE-X-blpSmoothProjection](GE-X-blpSmoothProjection.md) for this implication. The detailed argument is located at paper/sections/01-introduction.tex:114-117.
+Outline. Apply GE-S2-disint and GE-X-blpSmoothProjection to the angular coefficients. Reversal kills odd modes. Apply the forward implication of GE-S2-generator to express flow invariance as the distributional equation.
 
 ## Lean correspondence
 

@@ -21,7 +21,8 @@
     "overleaf/macros.tex": "9298517d127ed8cba27d6d90c9fd11a8bb475f11ed72799adc6b0c039f644001",
     "overleaf/references.tex": "7e1f2f9fc804479f2027b0c6354ea4d9c9f76df8babdc649d57074fce504023f",
     "paper/main.tex": "c2541ca2de133cb68905e7aa8a09fbf7861384242ca2d47786b4598dc192e6de",
-    "paper/references.tex": "e60e886615cfc76923194e579d0de16a3b5cc89f815b3c68a1d8a0094c96e204"
+    "paper/references.tex": "e60e886615cfc76923194e579d0de16a3b5cc89f815b3c68a1d8a0094c96e204",
+    "audit/G1_INDEPENDENT.md": "1a05daaf0ac7e96f2614cd7d5a75698dceba2e464231cc62f3e5c0a17440811f"
   },
   "path_convention": "source relative to formalization_Yangyang. Other locators and source_files_sha256 keys are repository-relative. O and P stand for Overleaf and the reference edition respectively.",
   "review": {
@@ -965,8 +966,8 @@
     {
       "id": "I-S4-Bonahon",
       "label": "Bonahon density and intersection on oriented surfaces",
-      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:24-29",
-      "kind": "step",
+      "locator": "paper/references.tex Bonahon · Irmer–Przytycki–Tapie translation, Props. 4.4–4.5 pp. 5, 7 · paper/sections/04-currents.tex:24-29",
+      "kind": "theorem",
       "node": "GE-S4-Bonahon"
     },
     {
@@ -1014,7 +1015,7 @@
     {
       "id": "I-S4-diverge",
       "label": "Intersecting lifts have disjoint endpoints",
-      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:91-99",
+      "locator": "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:91-99 · audit/CLOSING_LEMMA.md:198-199",
       "kind": "step",
       "node": "GE-S4-diverge"
     },
@@ -1252,14 +1253,14 @@
     {
       "id": "I-S5-prime",
       "label": "Robust real spectrum implies prime hyperbolicity",
-      "locator": "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:62-95",
+      "locator": "Contreras–Mazzucchelli arXiv 2407.02995v2 App. A.1 p. 15 · Contreras–Paternain §4 Thm. 4.1 proof and Cor. 4.2 pp. 14–25 · Contreras §2 pp. 766–767 · replaces paper 5:62–95 (paper/sections/05-selection.tex:62-95)",
       "kind": "step",
       "node": "GE-S5-prime"
     },
     {
       "id": "I-S5-iterate",
       "label": "Nondegeneracy at every marked period",
-      "locator": "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:78-95",
+      "locator": "Contreras–Mazzucchelli arXiv 2407.02995v2 App. A.1 p. 15 · Contreras–Paternain §4 Thm. 4.1 proof and Cor. 4.2 pp. 14–25 · Contreras §2 pp. 766–767 · replaces paper 5:62–95 (paper/sections/05-selection.tex:62-95)",
       "kind": "step",
       "node": "GE-S5-iterate"
     },
@@ -1287,7 +1288,7 @@
     {
       "id": "I-S5-move",
       "label": "Persistence in weak orbital neighborhoods",
-      "locator": "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:97-104 · paper/sections/05-selection.tex:211-214",
+      "locator": "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · overleaf/sections/05-selection.tex:31 · paper/sections/05-selection.tex:97-104 · paper/sections/05-selection.tex:211-214",
       "kind": "step",
       "node": "GE-S5-move"
     },
@@ -1378,15 +1379,15 @@
     {
       "id": "I-S6-Hopf",
       "label": "Hopf inequality and equality case",
-      "locator": "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/06-conclusion.tex:3-7",
+      "locator": "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/06-conclusion.tex:3-7 · audit/CLOSING_LEMMA.md:234-238",
       "kind": "step",
       "node": "GE-S6-Hopf"
     },
     {
       "id": "I-S6-GB",
       "label": "Gauss–Bonnet with the surface convention",
-      "locator": "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/06-conclusion.tex:7-9",
-      "kind": "step",
+      "locator": "paper/sections/06-conclusion.tex:7-9 · substitute Claire Burrin, Spectral theory of hyperbolic surfaces, ETH Spring 2021, §1.5 Theorem 6 p. 11",
+      "kind": "theorem",
       "node": "GE-S6-GB"
     },
     {
@@ -1651,7 +1652,7 @@
     {
       "id": "I-S6-lower",
       "label": "Positive lower bound on periods",
-      "locator": "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:27-29 · paper/sections/06-conclusion.tex:69-71",
+      "locator": "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:27-29",
       "kind": "step",
       "node": "GE-S6-lower"
     },
@@ -3761,6 +3762,27 @@
       "locator": "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:267-304",
       "kind": "step",
       "node": "GE-S3-C2"
+    },
+    {
+      "id": "I-X-morseTracking",
+      "label": "Quantitative Morse lemma",
+      "locator": "paper/references.tex Morse · Gouëzel–Shchur arXiv 1810.04579 dated 28 September 2018 Thm. 1.1 pp. 1–2",
+      "kind": "theorem",
+      "node": "GE-X-morseTracking"
+    },
+    {
+      "id": "I-X-swCriterion",
+      "label": "Analytic wavefront criterion",
+      "locator": "paper/references.tex SW · arXiv 2302.02709v2 §2.3 p. 9 and Prop. B.2 p. 33",
+      "kind": "theorem",
+      "node": "GE-X-swCriterion"
+    },
+    {
+      "id": "I-X-swOperator",
+      "label": "Analytic differential operators",
+      "locator": "paper/references.tex SW · arXiv 2302.02709v2 App. C p. 35",
+      "kind": "theorem",
+      "node": "GE-X-swOperator"
     }
   ]
 }

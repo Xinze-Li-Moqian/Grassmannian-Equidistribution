@@ -21,7 +21,13 @@ constitutional: true
 There is a residual subset of $\mathcal C$ such that for every metric
 $g$ in this subset, $\mathcal P_g=\{\mathfrak{m}_{g}\}$.
 Consequently, for such a metric every base-equidistributed sequence
-of closed geodesics satisfies `eq:grassmannian`.
+of closed geodesics satisfies the Overleaf §1 lines 28–43 limit for every $H\in C(G_1(M))$,
+$$
+\lim_{N\to\infty}
+\frac{\sum_{j=1}^N\int_0^{\ell_g(\gamma_j)}H(\gamma_j(s),[\dot\gamma_j(s)])\,ds}
+{\sum_{j=1}^N\ell_g(\gamma_j)}
+=\int_{G_1(M)} H\,d\Lambda_g .
+$$
 
 ## Conventions
 

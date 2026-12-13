@@ -5,7 +5,7 @@ status: scaffold
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:267-304"
 package: density
 statement_inputs: [GE-D1-metric, GE-D2-KS, GE-D2-index, GE-D2-cover, GE-D2-return]
-proof_inputs: [GE-S3-sequences]
+proof_inputs: [GE-S3-cross, GE-S2-persist, GE-S3-sequences]
 owner: unassigned
 interface_version: 1
 difficulty: hard
@@ -27,7 +27,7 @@ See [GE-D1-metric](GE-D1-metric.md), [GE-D2-KS](GE-D2-KS.md), [GE-D2-index](GE-D
 
 ## Proof
 
-Outline. Use [GE-S3-sequences](GE-S3-sequences.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:267-304.
+Outline. Extend GE-S3-cross to a C² neighborhood via continuous C¹ dependence of local returns and the parameter argument of GE-S3-sequences. Track the strict test of GE-S2-persist using continuity of curvature in C². The smooth-family result alone leaves this extension open.
 
 ## Lean correspondence
 

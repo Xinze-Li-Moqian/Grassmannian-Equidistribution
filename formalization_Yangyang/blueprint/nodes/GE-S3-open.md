@@ -5,7 +5,7 @@ status: scaffold
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:267-304"
 package: density
 statement_inputs: [GE-D2-KS, GE-D2-index, GE-D2-cover]
-proof_inputs: [GE-S3-cross, GE-S2-persist]
+proof_inputs: [GE-S3-C2]
 owner: unassigned
 interface_version: 1
 difficulty: hard
@@ -27,7 +27,7 @@ See [GE-D2-KS](GE-D2-KS.md), [GE-D2-index](GE-D2-index.md), [GE-D2-cover](GE-D2-
 
 ## Proof
 
-Outline. Use [GE-S3-cross](GE-S3-cross.md), [GE-S2-persist](GE-S2-persist.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:267-304.
+Outline. Use GE-S3-C2 and continuity of the identity from the smooth topology to the C² topology, including pullback on the fixed cover. The existing smooth-family argument is an alternative if only smooth openness is needed.
 
 ## Lean correspondence
 

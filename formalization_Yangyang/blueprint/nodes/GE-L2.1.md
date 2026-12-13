@@ -19,8 +19,8 @@ ml: []
 
 Suppose $g_j\to g$ smoothly and finite measures $\nu_j$ on $S_{g_j}M$
 converge weakly to $\nu$. Then $\pi_*\nu_j\rightharpoonup\pi_*\nu$.
-Flow invariance `eq:flow-invariance` for the respective metrics
-and reversal invariance both pass to the limit.
+Flow invariance in Overleaf §1 means $(\varphi^{g_j}_t)_*\nu_j=\nu_j$ for all $t\in\mathbb R$ with limit identity $(\varphi^g_t)_*\nu=\nu$.
+This property and reversal invariance both pass to the limit.
 
 The probability $\mathfrak{m}_{g}$ depends weakly continuously on $g$.
 Each $\mathcal P_g$ is a compact subset of $\mathrm{Prob}(Y)$ containing

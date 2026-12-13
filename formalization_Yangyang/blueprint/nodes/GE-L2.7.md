@@ -17,7 +17,9 @@ ml: []
 
 ## Statement
 
-Let $\mu\in\mathcal P_g$ and take $u=\mu$ in `eq:positive-modes`.
+Let $\mu\in\mathcal P_g$ and use the Overleaf §2 convention $u=\mu$ and
+$$F=1+2\sum_{k\ge1}u_k.$$
+The reference edition calls the positive sum alone $u$ and writes $F=1+2u$.
 In a local oriented orthonormal frame, for almost every $y$ and
 $0<r<1$ the Abel means of $F$ are
 $$

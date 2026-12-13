@@ -32,6 +32,8 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
+Project representation. The metric fixes a projective frame model for the bundle of unoriented lines. The identification with the metric-independent bundle sends each line to itself in its tangent space. Projective changes of frame give continuous inverse maps in local trivializations. Transport the tests and pushforward law by this identification.
+
 Draft `GrassmannianYangyang.lineProbability` in `GrassmannianYangyang.Frozen.Geometry.LineProbability`. Reused by a transparent abbreviation. Pushforward of Liouville probability to unoriented lines.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.grassmannianProbability` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean:42` at `836d63c`.

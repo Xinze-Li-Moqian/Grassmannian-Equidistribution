@@ -31,6 +31,8 @@ Outline. Use [GE-S2-frame](GE-S2-frame.md), [GE-X-blpSmoothProjection](GE-X-blpS
 
 ## Lean correspondence
 
+The convention is the one used for the direct reconstruction step GE-S2-Szego, including degree zero.
+
 Partial. The cited declarations cover ingredients only.
 
 - Adapt `GrassmannianEquidistribution.Surface.dualMode_turn` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/Projection.lean:51` at `836d63c`.

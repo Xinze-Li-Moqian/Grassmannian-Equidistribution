@@ -5,7 +5,7 @@ status: scaffold
 source: "§3 lem:analytic (overleaf/sections/03-conjugate-points.tex:74) · paper/sections/03-conjugate-points.tex:144-151"
 package: analytic
 statement_inputs: [GE-D2-wave, GE-D1-flow]
-proof_inputs: [GE-S3-cone, GE-S2-WF-map, GE-S2-WF-X, GE-L2.5]
+proof_inputs: [GE-S3-cone, GE-L2.9, GE-S2-WF-X, GE-L2.5]
 owner: unassigned
 interface_version: 1
 difficulty: hard
@@ -27,7 +27,7 @@ See [GE-D2-wave](GE-D2-wave.md), [GE-D1-flow](GE-D1-flow.md).
 
 ## Proof
 
-Outline. Use [GE-S3-cone](GE-S3-cone.md), [GE-S2-WF-map](GE-S2-WF-map.md), [GE-S2-WF-X](GE-S2-WF-X.md), [GE-L2.5](GE-L2.5.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:144-151.
+Outline. Use the pullback clause of GE-L2.9 for the analytic flow maps, the direct vector-field characteristic proof GE-S2-WF-X, then GE-S3-cone and the GE-L2.5 Jacobi transport formula. This uses no general PDE beyond transport.
 
 ## Lean correspondence
 

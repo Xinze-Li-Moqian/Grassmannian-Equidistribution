@@ -45,6 +45,8 @@ Outline. Use the same good metric and sequence for all tests. Glue the two resid
 
 ## Lean correspondence
 
+Project representation. The metric fixes a projective frame model for the bundle of unoriented lines. The identification with the metric-independent bundle sends each line to itself in its tangent space. Projective changes of frame give continuous inverse maps in local trivializations. Transport the tests and pushforward law by this identification.
+
 Draft `GrassmannianYangyang.theorem11` in `GrassmannianYangyang.Frozen.Paper.Theorem11`. Source statement adapted from the conclusion alone. The trajectory form retains the full arclength period, with the curve conversion supplied by `arclength_conclusion`. Project strengthening of the density clause specifies the same witnessing sequence.
 
 - Adapt `GrassmannianEquidistribution.surface_main_reduction` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Surfaces.lean:33` at `836d63c`.
