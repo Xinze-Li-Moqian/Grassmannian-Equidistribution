@@ -9,7 +9,6 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 | 1 | msg_3c0a9ce586da / msg_3e4256e9397e | conclusion | ready_for_review | GE-S6-glue, GE-S6-lower, GE-S6-sum, GE-S6-dense | 2026-12-13T23:33:40+00:00 | Acceptance PASS x4 unconditional (`ctx_ddebb33b4bd6`, candidate `8d08f5d3a98a`, `campaign/reviews/conclusion-four-proofs-acceptance.md`); `check-receipt` `16/16 ok`; forwarded to coordinator & review assistant. |
 | 2 | msg_13b8ee0b58c0 (1) | dynamics | ready_for_review | GE-D2-return | 2026-12-13T23:34:12+00:00 | `layer: paper` set at `d0100cad0b4a` (sha256 `9402e38d...` verified); request definition gate promotion (`formalized`, `accepted`); forwarded to coordinator. |
 | 3 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
-| 4 | msg_753539f783af | measures | final_result | (all 10 measures nodes) | 2026-12-13T23:37:37+00:00 | 10/10 accepted; `campaign/checkpoints/lead-measures.md` at `278a3eef7e76` (sha256 `2483fc49...` verified); 11 workers/reviewers released; lead awaits release/reassignment; forwarded to coordinator. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -158,6 +157,8 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_753539f783af`** — From `measures` lead (`ctx_842d321192f9`): `[measures] final_result: package closed (10/10 accepted; close-out checkpoint 278a3eef7e76)` (`campaign/checkpoints/lead-measures.md` sha256 verified `2483fc49...`). Queued #5 and forwarded to coordinator (`run:run_cef001381d97`) for release/reassignment decision.
 - **2026-12-13 `msg_2855be14d28c`** — From `conclusion` lead (`ctx_58bf1285d338`): `Averaged-index proof worker admitted` (`GE-S6-hopfIndex` proof worker `ctx_2cb69baa7278` / `task_a49d2accdb1d` live in `run_e20c634ce13c`, Antigravity Gemini 4 Neon Medium). Logged for digest.
 - **2026-12-13 `msg_df6c123ed42b`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): decided Option B on `GE-X-symplecticReturn` and answered `dynamics` lead (`msg_e3ce9d39eb2c`). Removed `msg_e3ce9d39eb2c` from queue (4 open items remain).
+- **2026-12-13 `msg_6ab4590842ee`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): `measures` lead release/reassignment is with the owner (`q1213-183840`). Removed `msg_753539f783af` from coordinator queue (3 open items remain).
 
 ## Pending / Open Issues
-- `GE-X-symplecticReturn` statement FAIL (`msg_2d6224730220`, `campaign/reviews/dynamics-symplectic-return-statement-v1.md`): awaiting `dynamics` lead remediation and re-review.
+- `GE-X-symplecticReturn` statement FAIL (`msg_2d6224730220`, `campaign/reviews/dynamics-symplectic-return-statement-v1.md`): coordinator decided Option B (`msg_df6c123ed42b`), awaiting `dynamics` lead remediation and re-review.
+- `measures` lead (`ctx_842d321192f9`) release/reassignment awaiting owner answer to `q1213-183840`.
