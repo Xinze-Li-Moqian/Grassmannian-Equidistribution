@@ -92,6 +92,7 @@
     },
     "reviewer": {
       "rule": "different_agent_from_all_contributors",
+      "independence_scope": "node",
       "by_author_agent": {
         "codex": [
           {
@@ -234,13 +235,13 @@
       "ssh_target": "yli68@daccssfe.crc.nd.edu",
       "control_socket": "~/.ssh/crc-control.sock",
       "base_dir": "/groups/yli68/AI4Math/crc-jobs/ge-campaign",
-      "dispatch": "keys",
+      "dispatch": "queue",
       "toolchain_setup": [
         "export PATH=\"$HOME/.elan/bin:$PATH\"",
-        "export CURL_CA_BUNDLE=/etc/pki/tls/certs/ca-bundle.crt GIT_SSL_CAINFO=/etc/pki/tls/certs/ca-bundle.crt"
+        "export CURL_CA_BUNDLE=/etc/pki/tls/certs/ca-bundle.crt GIT_SSL_CAINFO=/etc/pki/tls/certs/ca-bundle.crt SSL_CERT_FILE=/etc/pki/tls/certs/ca-bundle.crt"
       ],
       "cache_command": "lake exe cache get",
-      "packages_dir": "/groups/yli68/AI4Math/Mathlib/<mathlib rev> + /groups/yli68/AI4Math/Tau_Ceti/<TauCeti rev> (per-package symlinks)",
+      "packages_dir": "/groups/yli68/AI4Math/lake-packages/ge-yangyang-v4.37.0-rc2-a7bad5ae42e3",
       "tmux_target": "herdr tab GE-build on the qrsh node (to be wired at remote setup)",
       "allocation_process": "qrsh",
       "project_artifact_cache": "fresh"
