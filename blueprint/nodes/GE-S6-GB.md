@@ -26,6 +26,8 @@ In the surface normalization this is ∫_M K_g dA_g=2πχ(M) for every smooth g,
 
 ## Conventions
 
+Use Gaussian curvature K=⟨R(e₁,e₂)e₂,e₁⟩ in an orthonormal frame with positive sphere curvature. Scalar curvature is the double trace in this convention. Ordinary χ is the alternating sum of rational Betti numbers, equal by Euler–Poincaré to the alternating cell count of any finite CW model in GE-D4-chi.
+
 In the metric-space application N is the closed locus without conjugate points, C its complement and O its interior. Residual means having meagre complement relative to the indicated space.
 
 Checked PDF SHA-256 `df67fa9ff240385e832440847b021e16254867ea85cac49da106ef063555c49a`.
@@ -36,7 +38,9 @@ See [GE-D4-chi](GE-D4-chi.md), [GE-D1-area](GE-D1-area.md), [GE-D1-metric](GE-D1
 
 ## Proof
 
-Outline. On the orientation cover both total curvature and Euler characteristic double, so the oriented identity descends after division by two.
+Outline. In the double trace the two diagonal terms vanish and the two off-diagonal terms equal K by curvature symmetries. For the cover calculation lift a finite cell decomposition, or pull the covering back along a finite CW homotopy equivalence and use homotopy invariance. Each cell lifts twice.
+
+On the orientation cover both total curvature and Euler characteristic double, so the oriented identity descends after division by two.
 
 Substitute external input. The source invokes Gauss–Bonnet without a bibliography entry. Use the closed case, K = Scal/2 and the Euler characteristic from the finite CW model. The pinned libraries contain local ingredients, with no global bridge identified.
 
@@ -46,6 +50,6 @@ New external obligation in the campaign. This extends the registry used by the o
 
 ## Open issues
 
-- [doubt] Review the identification of the ordinary Euler characteristic with the chosen integer CW model and K with half the scalar curvature. The source invokes the theorem without a bibliography entry.
+The cited theorem supplies only the Gaussian curvature identity. Derive the two convention conversions internally and obtain the finite CW model independently of this theorem.
 
 ## Review log
