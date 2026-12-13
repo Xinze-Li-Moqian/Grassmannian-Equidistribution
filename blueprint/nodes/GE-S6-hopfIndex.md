@@ -58,3 +58,4 @@ Planned frozen declaration `GrassmannianYangyang.hopfAveragedIndexNonnegative` i
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_c7b20d610662 | scope: statement | verdict: pass | campaign/reviews/conclusion-hopf-index-statement.md
+- 2026-12-13 | reviewer: ctx_356c1e6db83b | scope: expansion | verdict: pass | campaign/reviews/conclusion-hopf-index-expansion.md
