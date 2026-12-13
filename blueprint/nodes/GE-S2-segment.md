@@ -32,9 +32,46 @@ See [GE-D2-index](GE-D2-index.md), [GE-D1-jacobi](GE-D1-jacobi.md).
 
 ## Proof
 
-Outline. Extend past the later conjugate time. Apply the segment Morse index theorem to get a negative Dirichlet field. The tangential part contributes only a squared derivative, so the normal coefficient has negative form. Approximate it in H¹₀ by interior smooth tests. Bounded curvature on the segment makes the form continuous, so a sufficiently close test remains negative and extends smoothly by zero. Conversely enclose the support strictly inside a segment and apply the theorem to its negative normal field.
+Outline. On a finite segment the strict Morse index theorem detects a
+conjugate time in its interior through the sign of the two-component
+Dirichlet index. In a parallel frame the normal component is the only
+possible negative term. Smooth approximation and an interval containing
+the support of a given test relate this segment criterion to the full line.
 
-Use [GE-X-morseIndex](GE-X-morseIndex.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:50-55.
+### Step 1: Identify the strict segment criterion with scalar smooth tests
+
+Justification: On $[a,b]$ choose a parallel orthonormal frame with first
+vector equal to the velocity. The curve is complete and unit speed and the
+parallel unit normal can be defined over the real parameter line. Its
+curvature matrix is $\operatorname{diag}(0,K)$, with
+$K=K_g\circ\gamma_z$. The field index in [GE-X-morseIndex](GE-X-morseIndex.md)
+is the sum of the squared tangential derivative and the scalar normal
+Dirichlet index on $(a,b)$. Negativity implies negativity of the normal term,
+and a negative scalar field gives a negative full field by taking its
+tangential coefficient zero. The scalar quadratic form is continuous in
+$H^1_0(a,b)$ because curvature is bounded on the segment and the derivative
+and value maps are continuous into $L^2$. By density a strictly negative
+normal coefficient has a strictly negative smooth approximation compactly
+supported in $(a,b)$. Extending by zero preserves smoothness and the index
+value. Conversely a real smooth test supported strictly inside $(a,b)$
+defines the required Dirichlet field. This gives the exact pinned
+`interior_conjugate_iff_negative_test` specialization.
+
+### Step 2: Two conjugate times give a negative full-line test
+
+Justification: Order the two conjugate times as $a<t$ and restrict the
+nonzero Jacobi field to $[a,t]$. Uniqueness for the Jacobi initial-value
+problem ensures that the restriction remains nonzero somewhere. Choose
+$b>t$. In $[a,b]$ the time $t$ is now strictly interior, as required by the
+strict index theorem. Step 1 gives a smooth negative test on the full line.
+
+### Step 3: A negative full-line test gives two conjugate times
+
+Justification: Enclose the entire topological support of the test inside
+some open interval $(a,b)$. By Step 1, its strictly negative scalar index
+gives a conjugate time $t\in(a,b)$ to $a$. Extend the Jacobi field on $[a,t]$
+by the linear Jacobi equation along the complete geodesic. The extension is
+nonzero and vanishes at both distinct times, proving full-line conjugacy.
 
 ## Lean correspondence
 

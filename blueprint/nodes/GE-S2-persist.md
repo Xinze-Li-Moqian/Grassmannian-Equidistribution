@@ -32,9 +32,43 @@ See [GE-D2-index](GE-D2-index.md), [GE-D2-radial](GE-D2-radial.md).
 
 ## Proof
 
-Outline. On a compact interval containing supp b, C² convergence gives C¹ convergence of sprays and uniform curvature convergence. Continuous dependence gives uniform convergence along orbits, hence the integral changes by at most the supremum curvature error along them times ∫b². For γ(a+εt) take b(a+εt), ε = ±1, and substitute in the integral.
+Outline. With $b$ fixed, the curvature along the radially identified
+geodesic varies continuously in the chart C² topology. The resulting index
+integral is continuous on a common compact support. Time shifts and reversal
+correspond to changes of variables in the real-line integral.
 
-The source argument is located at paper/sections/02-preliminaries.tex:56-60. Expansion is pending.
+### Step 1: The fixed-test index is continuous near the reference pair
+
+Justification: Use the given $g$ as reference. At parameter $(h,w)$, where
+$w\in S_gM$, take the $h$-geodesic from $\operatorname{radial}_{g\to h}(w)$.
+Continuous dependence of the spray flow and continuity of radial
+normalization make the orbit basepoint continuous in $(h,w,t)$ for the
+chart C² topology. Scalar curvature is continuous in $(h,x)$ in this
+topology because it is calculated from the first two metric derivatives
+and the inverse of the positive definite metric. The integrand is therefore
+jointly continuous. Both $b$ and $b'$ vanish off the topological support of
+$b$. Integration of continuous functions with that common compact support
+yields the continuity stated by `continuous_normalIndex_C2` for the smooth
+compact test.
+
+### Step 2: The same test persists under nearby changes
+
+Justification: The map $\operatorname{radial}_{g\to g}$ is the identity, so
+the index at $(g,z)$ is the given negative number. The inverse image of the
+open negative half-line is a neighborhood of $(g,z)$ in the chart C² metric
+topology times $S_gM$. This is the required eventual inequality for the same
+test $b$.
+
+### Step 3: A time shift or reversal preserves existence of a test
+
+Justification: At $\varphi^g_s z$, use $t\mapsto b(t+s)$. Its index equals the
+original index by the flow law and translation invariance of Lebesgue
+measure. At the reversed direction, use $t\mapsto b(-t)$. Reversal gives the
+same curve with time replaced by $-t$. The sign on the derivative of the
+reflected test disappears when squared, and reflection preserves Lebesgue
+measure. The pullbacks preserve smoothness and compact support. Applying
+the inverse time shift or applying reversal twice proves the converse in
+each case.
 
 ## Lean correspondence
 
