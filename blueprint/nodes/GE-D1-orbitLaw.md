@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: false
+lean_target: GrassmannianYangyang.orbitProbability
+lean_module: GrassmannianYangyang.Frozen.Geometry.OrbitProbability
 ---
 
 # GE-D1-orbitLaw: Oriented orbital probability
@@ -32,7 +34,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
+The marked-orbit argument fixes the tangent flow and the full marked period. The existing `orbitProbability` pushes normalized Haar probability through `Flow.PeriodicTrajectory.circleMap`. The interval-integral identity below evaluates the full period on this oriented trajectory.
 
 Existing definition and its local context, proposed for reuse.
 
@@ -47,6 +49,22 @@ def orbitProbability : ProbabilityMeasure Y :=
 ```
 
 - Import `GrassmannianEquidistribution.orbitProbability` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Orbital.lean:26` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory
+open scoped ContDiff Manifold GrassmannianEquidistribution.SmoothMetric
+open GrassmannianYangyang
+universe u v
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+    {g : SmoothMetric B M} (γ : MarkedOrbit g) (F : C(UnitSphere g, ℝ))
+example : (∫ z, F z ∂(orbitProbability γ : Measure (UnitSphere g))) =
+    (∫ t in (0 : ℝ)..γ.period, F (geodesicFlow g t γ.point)) / γ.period :=
+  GrassmannianEquidistribution.integral_orbitProbability γ F
+end
+```
 
 ## Open issues
 

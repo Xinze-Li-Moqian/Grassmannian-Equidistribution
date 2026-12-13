@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: false
+lean_target: GrassmannianYangyang.area
+lean_module: GrassmannianYangyang.Frozen.Geometry.Area
 ---
 
 # GE-D1-area: Riemannian area
@@ -32,7 +34,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
+The exported finite measure is the unnormalized metric-density volume. Consumers use its total mass, restriction and coercion to a measure for integration. `TauCeti.riemannianVolume_restrict_source` gives its chart-local density, whose change of frame uses the absolute determinant.
 
 Existing definition and its local context, proposed for reuse.
 
@@ -56,6 +58,22 @@ def area : FiniteMeasure M :=
 ```
 
 - Import `GrassmannianEquidistribution.SmoothMetric.area` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Borel.lean:68` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory
+open scoped ContDiff Manifold
+open GrassmannianYangyang
+universe u v
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [MeasurableSpace M] [BorelSpace M]
+    (g : SmoothMetric B M)
+example : NNReal := (area g).mass
+example (s : Set M) : Measure M := (area g : Measure M).restrict s
+example (F : M → ℝ) : ℝ := ∫ x, F x ∂(area g : Measure M)
+end
+```
 
 ## Open issues
 

@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: false
+lean_target: GrassmannianYangyang.IsClosedGeodesic
+lean_module: GrassmannianYangyang.Frozen.Geometry.ClosedGeodesic
 ---
 
 # GE-D1-curve: Closed unit-speed geodesic
@@ -32,7 +34,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
+The definition uses the same conjunction as the existing library definition, using the real parameter line and `g.toRiemannianMetric` for both the geodesic equation and the velocity norm. It restates that formula with the Tau Ceti operations already available from the pinned metric module.
 
 Existing definition and its local context, proposed for reuse.
 
@@ -52,6 +54,22 @@ def IsClosedGeodesic (c : ℝ → M) (ℓ : ℝ) : Prop :=
 
 - Import `GrassmannianEquidistribution.SmoothMetric.IsClosedGeodesic` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/ClosedGeodesic.lean:25` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.IsClosedGeodesic.lift` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/ClosedGeodesic.lean:32` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open Bundle TauCeti.Manifold
+open scoped ContDiff Manifold
+open GrassmannianYangyang
+universe u v
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] (g : SmoothMetric B M) (c : ℝ → M) (ℓ : ℝ)
+example (hc : IsClosedGeodesic g c ℓ) : 0 < ℓ ∧ Function.Periodic c ℓ :=
+  ⟨hc.1, hc.2.1⟩
+example (hc : IsClosedGeodesic g c ℓ) (t : ℝ) : g.Sphere :=
+  ⟨⟨c t, curveVelocity 𝓘(ℝ, B) c t⟩, hc.2.2.2 t⟩
+end
+```
 
 ## Open issues
 

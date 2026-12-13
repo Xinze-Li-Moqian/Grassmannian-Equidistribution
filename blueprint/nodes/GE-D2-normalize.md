@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: false
+lean_target: GrassmannianYangyang.normalizeVector
+lean_module: GrassmannianYangyang.Frozen.Geometry.NormalizeVector
 ---
 
 # GE-D2-normalize: Radial vector normalization
@@ -32,7 +34,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
+On the nonzero domain the denominator is the positive square root of the destination metric square norm. The upstream total function also gives zero at zero because real inversion is total. The unit-sphere map only supplies vectors certified nonzero by the source metric.
 
 Existing definition and its local context, proposed for reuse.
 
@@ -50,6 +52,21 @@ def normalizeVector (z : TangentBundle IB M) : TangentBundle IB M :=
 ```
 
 - Import `GrassmannianEquidistribution.SmoothMetric.normalizeVector` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Radial.lean:49` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open scoped ContDiff Manifold
+open GrassmannianYangyang
+universe u v
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
+    (h : SmoothMetric B M) (z : TangentBundle 𝓘(ℝ, B) M)
+example : (normalizeVector h z).proj = z.proj := rfl
+example (hz : z.snd ≠ 0) :
+    h.inner z.proj (normalizeVector h z).snd (normalizeVector h z).snd = 1 :=
+  h.normalizeVector_unit z hz
+end
+```
 
 ## Open issues
 

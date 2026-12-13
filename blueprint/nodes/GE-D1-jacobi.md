@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: false
+lean_target: GrassmannianYangyang.HasConjugatePoints
+lean_module: GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 ---
 
 # GE-D1-jacobi: Conjugacy along a complete geodesic
@@ -32,7 +34,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
+The metric determines the bundle instance and hence the Levi-Civita connection. The full-line `HasConjugatePoints` library predicate quantifies over both real endpoints and uses `IsConjugateOn` on `Set.univ`. The Jacobi-field predicate includes the geodesic equation for the base curve. Unit speed is supplied by the ambient geodesic in the paper and is not part of the conjugacy test.
 
 Existing definition and its local context, proposed for reuse.
 
@@ -50,6 +52,25 @@ def HasConjugatePoints (γ : ℝ → M) : Prop :=
 ```
 
 - Import `GrassmannianEquidistribution.HasConjugatePoints` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Jacobi/ConjugatePoints.lean:27` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open Bundle
+open scoped ContDiff Manifold
+open GrassmannianYangyang
+universe u v
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [T2Space M] [IsManifold 𝓘(ℝ, B) ∞ M] (g : SmoothMetric B M) (γ : ℝ → M)
+example (h : HasConjugatePoints g γ) :
+    letI : RiemannianBundle (fun x : M ↦ TangentSpace 𝓘(ℝ, B) x) :=
+      ⟨g.toRiemannianMetric⟩
+    ∃ a b : ℝ, TauCeti.Manifold.IsConjugateOn 𝓘(ℝ, B) γ Set.univ a b :=
+  h
+example [CompactSpace M] (z : g.Sphere) : Prop :=
+  ¬ HasConjugatePoints g (fun t ↦ g.base (g.flow t z))
+end
+```
 
 ## Open issues
 

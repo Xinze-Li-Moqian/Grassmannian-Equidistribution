@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: false
+lean_target: GrassmannianYangyang.angularLaw
+lean_module: GrassmannianYangyang.Frozen.Geometry.AngularLaw
 ---
 
 # GE-D1-angle: Uniform conditional direction
@@ -32,7 +34,7 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
+The continuous angular probability on the frozen unit sphere uses `SmoothMetric.angular`. `UnitTangent.angularLaw_eq` and `UnitTangent.framedLaw_eq` identify its evaluation with the full-circle Haar law in every frame at the point. The proof of descent includes orientation-reversing isometries.
 
 Existing definition and its local context, proposed for reuse.
 
@@ -58,6 +60,23 @@ def angular : C(M, ProbabilityMeasure g.Sphere) := by
 - Import `GrassmannianEquidistribution.SmoothMetric.angular` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean:33` at `836d63c`.
 - Import `GrassmannianEquidistribution.UnitTangent.angularLaw` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AngularLaw.lean:79` at `836d63c`.
 - Import `GrassmannianEquidistribution.UnitTangent.framedLaw` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AngularLaw.lean:44` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Module
+open scoped ContDiff Manifold GrassmannianEquidistribution.SmoothMetric
+open GrassmannianYangyang
+universe u v
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [T2Space M] [SecondCountableTopology M]
+    (g : SmoothMetric B M)
+example : Continuous (angularLaw g) := (angularLaw g).continuous
+example (x : M) (F : C(UnitSphere g, ℝ)) : ℝ :=
+  ∫ z, F z ∂(angularLaw g x : Measure (UnitSphere g))
+end
+```
 
 ## Open issues
 
