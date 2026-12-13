@@ -5,8 +5,7 @@
   "allowed_agents": [
     "claude",
     "codex",
-    "antigravity",
-    "opencode"
+    "antigravity"
   ],
   "roles": {
     "coordinator": {
@@ -70,15 +69,15 @@
       "rule_note": "Reviewer is always a different agent from every contributor. Constitutional statements (Theorem 1.1, 1.3, 1.4, Prop 5.3 and their defining notions) get two independent statement reviews."
     },
     "intake": {
-      "agent": "opencode",
-      "model": "opencode-go/deepseek-v4-pro"
+      "agent": "antigravity",
+      "model": "gemini-4-hydrogen-medium"
     },
     "qmd_author": null,
     "qmd_polish": null,
     "qmd_reviewer": null,
     "verifier": {
-      "agent": "opencode",
-      "model": "opencode-go/deepseek-v4.1-flash"
+      "agent": "antigravity",
+      "model": "gemini-4-hydrogen-medium"
     }
   },
   "fallback": {
@@ -109,15 +108,6 @@
           "model": "claude-opus-5-5",
           "effort": "high"
         }
-      },
-      "opencode": {
-        "mode": "switch",
-        "trigger": "unavailable or rate limited",
-        "use": {
-          "agent": "codex",
-          "model": "gpt-6.3-astra",
-          "effort": "low"
-        }
       }
     }
   },
@@ -136,8 +126,7 @@
     "providers": {
       "claude": "rateLimits.claude",
       "codex": "rateLimits.codex",
-      "antigravity": "rateLimits.antigravity",
-      "opencode": "rateLimits.opencodeGo"
+      "antigravity": "rateLimits.antigravity"
     },
     "stop_percent": 95,
     "check_at": "before every launch and at task boundaries; no polling",
