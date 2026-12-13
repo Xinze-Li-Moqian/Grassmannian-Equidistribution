@@ -86,6 +86,7 @@
 - Processed `msg_b43cef22cf38` (`dynamics` wave 3 statement review PASS x4, `ctx_07e88afaa711`): `check-receipt` `8/8 ok`, sha256 verified, queued #2 (shifting `msg_13b8ee0b58c0 (2)` to #3), forwarded to coordinator & review assistant, and cleared prior `GE-D2-jet` FAIL.
 - Processed `msg_e64c71554087` (`GE-S6-hopfIndex` provider ready for `GE-D1-jacobi` edge & link), `msg_a1a3f0e72b69` (`GE-X-symplecticReturn r3 statement PASS`, `check-receipt` `2/2 ok`), and `msg_a5ba9d2cda3f` (`dynamics` wave 3 freeze request): queued & forwarded to coordinator & review assistant, cleared `GE-X-symplecticReturn` FAIL.
 - Processed `msg_9809549f504d` (`dynamics` `GE-X-symplecticReturn` r3 freeze request): `check-receipt` `3/3 ok`, deduplicated into queue #6, and restored `jacobi` (#2) and `selection` (#3) rows in queue (7 open items).
+- Processed `msg_c0e39a19fd40` (`Jacobi transport review name check passed`, `28/28`): updated queue #2 note and logged for digest.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
