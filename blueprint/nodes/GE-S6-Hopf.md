@@ -68,3 +68,4 @@ Open. No complete provider identified for this scope.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_602d5f6d18ac | scope: statement | verdict: pass | campaign/reviews/conclusion-eight-statements.md
+- 2026-12-13 | reviewer: ctx_27fdd043f0ee | scope: expansion | verdict: pass | campaign/reviews/conclusion-hopf-expansion.md
