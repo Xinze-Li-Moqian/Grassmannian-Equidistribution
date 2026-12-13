@@ -33,6 +33,8 @@ If $\mathcal C_g(\nu)=C_g$, then $\nu=\mathcal{L}_{g}$.
 
 ## Conventions
 
+Choose one Borel probability disintegration over unnormalized dA_g. Any two choices agree off a single null set by uniqueness on a countable generating algebra in finitely many bundle charts. Apply this also to reversal, which fixes the base.
+
 For the crossing estimates let g∈N with χ(M)<0, ν finite, flow and reversal invariant with π∗ν=dA_g, and ν_x its conditional probabilities. Put J=∫_M∬|sin(θ−φ)|dν_x(θ)dν_x(φ)dA_g(x). Use 0<s<inj_g(M)/3 and K_ε=1_{d(x,y)<ε}/(πε²).
 
 For surface statements take M closed, connected and smooth of real dimension two. Assume χ(M)<0. Use one boundary circle, unordered endpoint pairs and ordered pairs of lines. L_g has mass A_g.
@@ -41,7 +43,9 @@ See [GE-D4-intersection](GE-D4-intersection.md), [GE-D4-push](GE-D4-push.md), [G
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:266–370).
+Outline. For 0<s<inj/3 combine GE-S4-short, GE-S4-fatou and GE-S4-diff through GE-S4-first, giving s²i≤s²J. Only the lower bound s²i≤P_s is needed. Cancel s² and apply GE-S4-max to the same kernel. When the current equals C_g, GE-S4-crofton gives i=2A_g/π, forcing equality in GE-S4-max and hence ν=L_g.
+
+Reference argument (paper/sections/04-currents.tex:266–370).
 
 ~~~tex
 Fix $0<s<\inj_g(M)/3$. Two forward geodesic segments of length
@@ -162,6 +166,6 @@ Partial. The cited declarations cover ingredients only.
 
 ## Open issues
 
-- [doubt] The sharp second inequality and its equality case are available. The first inequality and Crofton input are open. Reconcile the same conditional kernel via almost-everywhere uniqueness.
+Proof still requires the crossing estimate and the self-pairing part of Crofton. Neither is a hypothesis of the proposition.
 
 ## Review log
