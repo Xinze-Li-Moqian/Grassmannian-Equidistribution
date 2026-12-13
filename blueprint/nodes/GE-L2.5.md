@@ -106,6 +106,8 @@ Strict library implementation for the indicated claim or its stated specializati
   proves the local first-integral clause using joint smooth angular
   coordinates, the compact interval tube and the derivative of the
   resulting negative-time germ.
+- The frozen `GrassmannianYangyang.jacobiCotangentTransport` links to this
+  provider and uses the proved covector transport theorem.
 - Import `GrassmannianEquidistribution.Surface.jacobi_of_first_integral` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_5/FirstIntegral.lean:66` at `836d63c`.
 - Import `GrassmannianEquidistribution.Microlocal.OrbitCharts.jacobi` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/Charts.lean:93` at `836d63c`.
 

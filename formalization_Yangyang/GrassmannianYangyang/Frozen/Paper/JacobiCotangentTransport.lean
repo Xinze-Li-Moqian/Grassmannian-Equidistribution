@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation
+import GrassmannianYangyang.Provider.Paper.JacobiCotangentTransport
 
 @[expose] public noncomputable section
 
@@ -46,6 +47,7 @@ theorem jacobiCotangentTransport
           ContDiffAt ℝ ∞ hLocal y ∧ fderiv ℝ hLocal y (a.X e y) = 0) →
         let ξ := -fderiv ℝ (h ∘ (c.chart e).symm) (c.chart e z)
         ∀ (t : ℝ), j ξ t =
-          -fderiv ℝ (h ∘ ((d t).chart e).symm) ((d t).chart e (orbit t)) (0, 1)) := by sorry
+          -fderiv ℝ (h ∘ ((d t).chart e).symm) ((d t).chart e (orbit t)) (0, 1)) :=
+  Provider.jacobiCotangentTransport g z
 
 end GrassmannianYangyang

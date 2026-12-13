@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.covectorTransport
 lean_module: GrassmannianYangyang.Frozen.Paper.CovectorTransport
 lean_fingerprint: n1:000000000676142e
+provider_target: GrassmannianYangyang.Provider.covectorTransport
+provider_module: GrassmannianYangyang.Provider.Paper.CovectorTransport
+layer: paper
 ---
 
 # GE-S2-covector: Transported covectors
@@ -94,6 +97,11 @@ zero on the entire frame from GE-S2-frame, a contradiction.
 
 Strict library implementation for the indicated claim or its stated specialization.
 
+- `GrassmannianYangyang.Provider.covectorTransport` proves the fixed-chart
+  differentiation formula using the forward and inverse variational
+  equations. It uses the frozen frame result to identify pairings on
+  overlaps and to prove the scalar equation and characteristic nonvanishing.
+  The frozen `GrassmannianYangyang.covectorTransport` links to this provider.
 - Import `GrassmannianEquidistribution.Microlocal.OrbitCharts.jacobi` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/Charts.lean:93` at `836d63c`.
 
 ## Open issues
