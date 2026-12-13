@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation
+public import GrassmannianYangyang.Provider.Paper.CovectorTransport
 
 @[expose] public noncomputable section
 
@@ -43,6 +44,6 @@ theorem covectorTransport
         ContDiff ℝ 2 j ∧
         (∀ (t : ℝ), deriv (deriv j) t = -gaussianCurvature 𝓘(ℝ, B) (orbit t).val.proj * j t) ∧
         (ξ ≠ 0 → ξ (c.X e (c.chart e z)) = 0 →
-          ∀ (t : ℝ), j t = 0 → deriv j t ≠ 0) := by sorry
+          ∀ (t : ℝ), j t = 0 → deriv j t ≠ 0) := Provider.covectorTransport g z
 
 end GrassmannianYangyang
