@@ -5,7 +5,7 @@ status: statement-specified
 source: "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/06-conclusion.tex:8-13"
 package: conclusion
 statement_inputs: [GE-D5-conformal, GE-D1-metric]
-proof_inputs: []
+proof_inputs: [GE-D5-conformal]
 owner: unassigned
 interface_version: 1
 difficulty: standard
