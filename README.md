@@ -1,27 +1,19 @@
-# Grassmannian equidistribution of closed geodesics for generic metrics on surfaces
+# A C∞-Closing Lemma and Equidistribution for Geodesic Flows on Surfaces
 
-A reader for a draft of fourteen pages (`paper/draft.pdf`), its dependency network and its audit (`audit/`). The draft is shown in its
-own words, section by section, with every numbered statement in place; every reference to a statement, a formula or a cited result
-opens that node's card on hover. Each statement carries the audit's status. Texts written by the draft, by the extraction of the
-network and by the audit are kept apart and labelled wherever they appear.
+The paper in `paper/` as a network (its statements, their proofs, the passages it refers back to, its references and the
+dependencies between them), read with CloK's network reader. The reader is a copy of the files CloK-Website uses for
+`/network/<name>` (taken on 2026-12-11 from CloK-Website at commit 9e78166, with `@clok/astrolabe` from its `vendor/`); nothing here
+reads from CloK-Lab.
 
-    npm install
-    python3 source/build_data.py && npm run network     # after any change under source/
-    npm run dev                                         # http://localhost:3011/
+    npm install        # once
+    npm run dev        # http://localhost:3011/
 
-`npm run build` checks types and builds; `NEXT_DIST_DIR=.next-check npm run build` does it beside a running dev server.
-
-## Where things are
-
-| Path | What |
+| Folder | What |
 |---|---|
-| `source/draft/` | The draft's text, transcribed verbatim from `paper/draft.pdf`: one file per section, with its statements, proofs and page breaks marked |
-| `source/extraction.py` | What the extraction of 2026-12-11 made of the draft: the nodes read from the running text, titles, dependencies, the proofs it wrote out, and how the draft refers to nodes (equation numbers, citations, phrases) |
-| `source/audit.py` | The audit's part: which ledger entry each node carries, the findings, the added nodes (sub-cases, examples, sources), the arguments the audit supplies, the corrections of the extraction made against the audit, the runs of `audit/scripts/`, and the Audit sections of the reader |
-| `source/build_data.py` | Puts the three together into `source/data.json`, reading statuses, ledger texts, repair items and source checks verbatim from `audit/*.md`; checks every reference; writes `audit/MAPPING.md` (with `source/mapping.py`) |
-| `source/make_vault.py` | Writes `vault/`: the same network as Markdown, one card per node (readable in Obsidian) |
-| `scripts/vault-export.mjs` | Compiles `vault/` into `.compiled/grassmannian-equidistribution/network.json`: renders all text and formulas once (a formula KaTeX cannot render stops the compilation) and computes what is derived, such as "Used in" |
-| `src/` | The reader (Next.js): `/read/<section>`, `/graph`, and two API routes for the cards and the graph |
-| `audit/` | The audit (read-only), and the files written for it: `MAPPING.md`, `PROGRESS.md` |
+| `paper/` | The paper: `main.tex`, the sections it inputs, `references.tex`, and `main.pdf` |
+| `vault/` | The network in CloK's vault format: numbered sections, `GEHypergraph/atoms` (one card per statement), `GEHypergraph/edges`, `bibliography/references` |
+| `source/` | `build_data.py` (reads the paper's LaTeX and writes `data.json`), `data.json` (the content), `make_vault.py` (writes `vault/` from it) |
+| `.compiled/` | What the reader reads, compiled from `vault/` by `scripts/vault-export.mjs` (CloK-Website's) |
+| `src/`, `public/`, `vendor/` | The reader: the `/network/[slug]` page, the four API routes it calls, and what they import |
 
-`vault/` and `.compiled/` are generated and not kept in git.
+After changing the paper: `python3 source/build_data.py && npm run network`.
