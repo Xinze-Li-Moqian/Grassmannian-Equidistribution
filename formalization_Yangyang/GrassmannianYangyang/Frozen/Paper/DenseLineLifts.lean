@@ -6,6 +6,7 @@ public import GrassmannianYangyang.Frozen.Geometry.LineProjection
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.ProjectedEquidistributed
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+import GrassmannianYangyang.Provider.Paper.DenseLineLifts
 
 public noncomputable section
 
@@ -26,6 +27,7 @@ theorem denseLineLifts
     [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
     {g : SmoothMetric B M} {γ : ℕ → MarkedOrbit g}
     (h : ProjectedEquidistributed γ (lineProjection g) (lineProbability g)) :
-    Dense (⋃ j : ℕ, lineProjection g '' (geodesicFlow g).orbit (γ j).point) := by sorry
+    Dense (⋃ j : ℕ, lineProjection g '' (geodesicFlow g).orbit (γ j).point) :=
+  Provider.denseLineLifts h
 
 end GrassmannianYangyang

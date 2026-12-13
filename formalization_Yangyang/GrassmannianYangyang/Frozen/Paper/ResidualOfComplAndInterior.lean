@@ -1,6 +1,7 @@
 module
 
 public import Mathlib.Topology.Baire.Lemmas
+import GrassmannianYangyang.Provider.Paper.ResidualOfComplAndInterior
 
 public section
 
@@ -15,6 +16,7 @@ theorem residualOfComplAndInterior
     (hs : IsClosed s)
     (hc : ∀ᶠ x : ↥sᶜ in residual (↥sᶜ), P x.val)
     (ho : ∀ᶠ x : interior s in residual (interior s), P x.val) :
-    ∀ᶠ x : X in residual X, P x := by sorry
+    ∀ᶠ x : X in residual X, P x :=
+  Provider.residualOfComplAndInterior hs hc ho
 
 end GrassmannianYangyang
