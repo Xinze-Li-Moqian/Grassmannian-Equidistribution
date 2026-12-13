@@ -23,6 +23,8 @@ Here t ranges over ℝᵏ, k≥1. In particular |v|_{g_t}=exp(Σᵢtᵢfᵢ(x))|
 
 ## Conventions
 
+Use one smooth function u_t=∑tᵢfᵢ, so ds_t=e^{u_t}ds_g and dA_t=e^{2u_t}dA_g. The selection comparison integrates the length factor against fixed dA_g. For g∈O and each finite list restrict t to an open neighborhood of a small closed ball mapped into O (paper/sections/05-selection.tex:105–114,143–166).
+
 Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.

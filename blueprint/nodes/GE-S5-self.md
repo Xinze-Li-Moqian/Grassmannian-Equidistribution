@@ -25,7 +25,7 @@ For every primitive closed unit geodesic the off-diagonal self-pairs modulo T₀
 
 Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
-For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
+For surface statements take M closed, connected and smooth of real dimension two. The local self-intersection assertion uses primeness alone for every χ(M), by paper/sections/05-selection.tex:50–56. Classes are unoriented, marked periods retain powers. O means smooth interior.
 
 See [GE-D1-orbit](GE-D1-orbit.md), [GE-D1-line](GE-D1-line.md).
 

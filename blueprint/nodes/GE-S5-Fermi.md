@@ -25,9 +25,9 @@ Here χ≥0 is smooth, nonzero and compactly supported inside the arc, Δ=div gr
 
 Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
-Alternative manuscript route for Lemma 5.2 only. The chosen proof uses the prime return argument.
+Use the isolated-arc calculation in paper/sections/05-selection.tex:62–76 also for the proposed smooth prime-return helper. The subsequent periodic index argument stays outside the project route.
 
-For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
+For surface statements take M closed, connected and smooth of real dimension two. This local calculation is independent of χ(M). Classes are unoriented, marked periods retain powers. O means smooth interior.
 
 See [GE-D1-region](GE-D1-region.md), [GE-D5-conformal](GE-D5-conformal.md).
 
@@ -43,6 +43,6 @@ Open. No complete provider identified for this scope.
 
 ## Open issues
 
-- [note] Alternative manuscript route only. Check the sign with Δ=div grad.
+- [note] For GE-S5-smoothReturn use the calculation directly for either sign of ε. At the trace f=df=0, so the exact formula reduces to K_new=K_g−εΔf=K_g+εχ for every real ε. Disjointly supported controls give the sum of the signed increments by linearity of Δ. No positivity hypothesis on the parameters is used.
 
 ## Review log
