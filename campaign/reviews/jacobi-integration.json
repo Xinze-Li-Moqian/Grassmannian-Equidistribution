@@ -1,0 +1,758 @@
+{
+ "schema": "campaign-integration-manifest/v2",
+ "package": "jacobi",
+ "nodes": [
+  "GE-S2-frame",
+  "GE-S2-square",
+  "GE-S2-segment",
+  "GE-S2-persist",
+  "GE-S2-closed"
+ ],
+ "not_covered": [
+  "GE-D2-index",
+  "GE-L2.3",
+  "GE-L2.4",
+  "GE-L2.5",
+  "GE-S2-covector"
+ ],
+ "scope": "Operational readiness of the listed nodes at the commit and file hashes recorded here. Not a judgement of source fidelity, mathematical correctness or proof quality beyond the mechanical report, not an acceptance verdict, not coverage and not a global audit: those stay with the independent acceptance reviewer and the full build and axiom check (remote_verify.py).",
+ "conditional_on": {
+  "GE-S2-segment": [
+   "GE-X-morseIndex"
+  ],
+  "GE-S2-closed": [
+   "GE-X-morseIndex"
+  ]
+ },
+ "at": "2026-12-13T22:36:59+00:00",
+ "commit": "307aca5e53b72690c4779364d31c1519d015bc28",
+ "checkout": "/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution",
+ "lake_dir": "formalization_Yangyang",
+ "verdict": "FAIL",
+ "failed": [
+  "config-pins"
+ ],
+ "generated_by": {
+  "script": "modules/verification/integration_check.py",
+  "skill_commit": null,
+  "min_status": "formalized",
+  "linters": true,
+  "build": false
+ },
+ "checks": [
+  {
+   "id": "integration-baseline",
+   "status": "SKIP",
+   "summary": "no separately pinned library",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "status",
+   "status": "PASS",
+   "summary": "5 node(s) at formalized or later",
+   "findings": [],
+   "notes": [
+    "GE-S2-segment formalized, conditional on external stub(s) GE-X-morseIndex (proved modulo cited results frozen as `by sorry`; not complete)",
+    "GE-S2-closed formalized, conditional on external stub(s) GE-X-morseIndex (proved modulo cited results frozen as `by sorry`; not complete)",
+    "package nodes not covered (below statement-frozen, superseded or not named): GE-D2-index, GE-L2.3, GE-L2.4, GE-L2.5, GE-S2-covector"
+   ],
+   "details": {
+    "GE-S2-frame": "formalized",
+    "GE-S2-square": "formalized",
+    "GE-S2-segment": "formalized",
+    "conditional_on": {
+     "GE-S2-segment": [
+      "GE-X-morseIndex"
+     ],
+     "GE-S2-closed": [
+      "GE-X-morseIndex"
+     ]
+    },
+    "GE-S2-persist": "formalized",
+    "GE-S2-closed": "formalized"
+   }
+  },
+  {
+   "id": "node-gates",
+   "status": "PASS",
+   "summary": "structure, graph, status and review gates pass (reviewer identities and independence)",
+   "findings": [],
+   "notes": [
+    "GE-S2-square: reviewer confirms intended Lean meaning of divByZero (see --review GE-S2-square)"
+   ],
+   "details": {
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-S2-frame GE-S2-square GE-S2-segment GE-S2-persist GE-S2-closed --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-jacobi/20261213T223549Z/blueprint.err"
+   }
+  },
+  {
+   "id": "lean",
+   "status": "PASS",
+   "summary": "frozen module shape, body, inputs and provider pass; lean state matches each status",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S2-frame": "proved",
+    "GE-S2-square": "proved",
+    "GE-S2-segment": "proved",
+    "GE-S2-persist": "proved",
+    "GE-S2-closed": "proved"
+   }
+  },
+  {
+   "id": "fingerprints",
+   "status": "PASS",
+   "summary": "live fingerprints equal the recorded ones",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S2-frame": {
+     "recorded": "n1:0000000011ed97d5",
+     "live": "n1:0000000011ed97d5"
+    },
+    "GE-S2-square": {
+     "recorded": "n1:0000000099b361b2",
+     "live": "n1:0000000099b361b2"
+    },
+    "GE-S2-segment": {
+     "recorded": "n1:000000006b48771d",
+     "live": "n1:000000006b48771d"
+    },
+    "GE-S2-persist": {
+     "recorded": "n1:00000000c5eabb9e",
+     "live": "n1:00000000c5eabb9e"
+    },
+    "GE-S2-closed": {
+     "recorded": "n1:00000000d16fca03",
+     "live": "n1:00000000d16fca03"
+    }
+   }
+  },
+  {
+   "id": "consumer-uses",
+   "status": "SKIP",
+   "summary": "no definition and no declared consumer use among the checked nodes",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "importers",
+   "status": "SKIP",
+   "summary": "no other frozen node imports the 10 changed package module(s)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "changed_modules": {
+     "GrassmannianYangyang.Frozen.Paper.ClosedNoConjugate": [
+      "GE-S2-closed"
+     ],
+     "GrassmannianYangyang.Frozen.Paper.ConjugateDirectionIffNegativeIndex": [
+      "GE-S2-segment"
+     ],
+     "GrassmannianYangyang.Frozen.Paper.NormalIndexPersistence": [
+      "GE-S2-persist"
+     ],
+     "GrassmannianYangyang.Frozen.Paper.OrientedFrameBrackets": [
+      "GE-S2-frame"
+     ],
+     "GrassmannianYangyang.Frozen.Paper.PositiveJacobiIndex": [
+      "GE-S2-square"
+     ],
+     "GrassmannianYangyang.Provider.Paper.ClosedNoConjugate": [
+      "GE-S2-closed"
+     ],
+     "GrassmannianYangyang.Provider.Paper.ConjugateDirectionIffNegativeIndex": [
+      "GE-S2-segment"
+     ],
+     "GrassmannianYangyang.Provider.Paper.NormalIndexPersistence": [
+      "GE-S2-persist"
+     ],
+     "GrassmannianYangyang.Provider.Paper.OrientedFrameBrackets": [
+      "GE-S2-frame"
+     ],
+     "GrassmannianYangyang.Provider.Paper.PositiveJacobiIndex": [
+      "GE-S2-square"
+     ]
+    },
+    "importers": {},
+    "global_instance_attributes": {}
+   }
+  },
+  {
+   "id": "freeze-to-current",
+   "status": "PASS",
+   "summary": "node identity unchanged since each freeze; frozen modules changed only in permitted ways",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S2-frame": {
+     "freeze_commit": "9e8bec0bdf77f761f2ebf28652a9449f8f735746",
+     "freeze_subject": "Freeze GE-D2-map and GE-S2-frame after their independent statement reviews",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    },
+    "GE-S2-square": {
+     "freeze_commit": "f1d0ce7cb3d81caa9415d1c320d2ba5541ca4caf",
+     "freeze_subject": "Freeze GE-S2-segment, GE-S2-persist and GE-S2-square after their independent statement review",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    },
+    "GE-S2-segment": {
+     "freeze_commit": "f1d0ce7cb3d81caa9415d1c320d2ba5541ca4caf",
+     "freeze_subject": "Freeze GE-S2-segment, GE-S2-persist and GE-S2-square after their independent statement review",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    },
+    "GE-S2-persist": {
+     "freeze_commit": "f1d0ce7cb3d81caa9415d1c320d2ba5541ca4caf",
+     "freeze_subject": "Freeze GE-S2-segment, GE-S2-persist and GE-S2-square after their independent statement review",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    },
+    "GE-S2-closed": {
+     "freeze_commit": "4d31009c15c0f180bff5944ff5d0aaf2a55ebf7f",
+     "freeze_subject": "Freeze the 27 constitutional statements (dual review PASS)",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    }
+   }
+  },
+  {
+   "id": "review-chronology",
+   "status": "PASS",
+   "summary": "statement reviews precede the freeze (or, for a node shared only after a package-internal freeze, review the unchanged frozen statement); reviewers precede their verdicts; nothing changed after acceptance",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S2-frame": {
+     "freeze_commit": "9e8bec0bdf77f761f2ebf28652a9449f8f735746",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_d29a13c8a1ef",
+       "scope": "statement",
+       "launched": "2026-12-13T21:53:36+00:00",
+       "verdict_commit": "b63691f807d7c2bc217904720187ae135ff95d5e"
+      }
+     ]
+    },
+    "GE-S2-square": {
+     "freeze_commit": "f1d0ce7cb3d81caa9415d1c320d2ba5541ca4caf",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_757a333626db",
+       "scope": "statement",
+       "launched": "2026-12-13T21:58:45+00:00",
+       "verdict_commit": "b4a75c5669e26a6ae680355bbb711b70a695a163"
+      }
+     ]
+    },
+    "GE-S2-segment": {
+     "freeze_commit": "f1d0ce7cb3d81caa9415d1c320d2ba5541ca4caf",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_757a333626db",
+       "scope": "statement",
+       "launched": "2026-12-13T21:58:45+00:00",
+       "verdict_commit": "b4a75c5669e26a6ae680355bbb711b70a695a163"
+      }
+     ]
+    },
+    "GE-S2-persist": {
+     "freeze_commit": "f1d0ce7cb3d81caa9415d1c320d2ba5541ca4caf",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_757a333626db",
+       "scope": "statement",
+       "launched": "2026-12-13T21:58:45+00:00",
+       "verdict_commit": "b4a75c5669e26a6ae680355bbb711b70a695a163"
+      }
+     ]
+    },
+    "GE-S2-closed": {
+     "freeze_commit": "4d31009c15c0f180bff5944ff5d0aaf2a55ebf7f",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_9b788ceac6d7",
+       "scope": "statement",
+       "launched": "2026-12-13T20:56:23+00:00",
+       "verdict_commit": "cb92b109440115cd910294dd337462ff9492e565"
+      },
+      {
+       "reviewer": "ctx_848429e196ad",
+       "scope": "statement",
+       "launched": "2026-12-13T20:56:14+00:00",
+       "verdict_commit": "cb92b109440115cd910294dd337462ff9492e565"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "import-closure",
+   "status": "PASS",
+   "summary": "frozen modules import only upstream, statement inputs' frozen modules and their provider; no cycle",
+   "findings": [],
+   "notes": [
+    "not imported by the roots ['GrassmannianYangyang'] (the full build and axiom check still covers every node's modules and their imports): formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/OrientedFrameBrackets.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrientedFrameBrackets.lean, formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/PositiveJacobiIndex.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PositiveJacobiIndex.lean, formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ConjugateDirectionIffNegativeIndex.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ConjugateDirectionIffNegativeIndex.lean, formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NormalIndexPersistence.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NormalIndexPersistence.lean, formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ClosedNoConjugate.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ClosedNoConjugate.lean"
+   ],
+   "details": {
+    "GE-S2-frame": {
+     "frozen_upstream_imports": [
+      "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation"
+     ],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Provider.Paper.OrientedFrameBrackets"
+     ],
+     "provider_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere"
+     ]
+    },
+    "GE-S2-square": {
+     "frozen_upstream_imports": [],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Paper.NormalIndex",
+      "GrassmannianYangyang.Provider.Paper.PositiveJacobiIndex"
+     ],
+     "provider_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.BaseProjection",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Paper.NormalIndex"
+     ]
+    },
+    "GE-S2-segment": {
+     "frozen_upstream_imports": [],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints",
+      "GrassmannianYangyang.Frozen.Paper.NormalIndex",
+      "GrassmannianYangyang.Provider.Paper.ConjugateDirectionIffNegativeIndex"
+     ],
+     "provider_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.BaseProjection",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Paper.MorseIndex",
+      "GrassmannianYangyang.Frozen.Paper.NormalIndex"
+     ]
+    },
+    "GE-S2-persist": {
+     "frozen_upstream_imports": [],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.Radial",
+      "GrassmannianYangyang.Frozen.Geometry.Reversal",
+      "GrassmannianYangyang.Frozen.Paper.NormalIndex",
+      "GrassmannianYangyang.Provider.Paper.NormalIndexPersistence"
+     ],
+     "provider_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.BaseProjection",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.Radial",
+      "GrassmannianYangyang.Frozen.Geometry.Reversal",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Paper.NormalIndex"
+     ]
+    },
+    "GE-S2-closed": {
+     "frozen_upstream_imports": [],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Provider.Paper.ClosedNoConjugate"
+     ],
+     "provider_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.BaseProjection",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints",
+      "GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints",
+      "GrassmannianYangyang.Frozen.Geometry.Radial",
+      "GrassmannianYangyang.Frozen.Geometry.Reversal",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Paper.ConjugateDirectionIffNegativeIndex",
+      "GrassmannianYangyang.Frozen.Paper.MorseIndex",
+      "GrassmannianYangyang.Frozen.Paper.NormalIndex",
+      "GrassmannianYangyang.Frozen.Paper.NormalIndexPersistence",
+      "GrassmannianYangyang.Provider.Paper.ConjugateDirectionIffNegativeIndex",
+      "GrassmannianYangyang.Provider.Paper.NormalIndexPersistence"
+     ]
+    },
+    "reached_from_roots": {
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/OrientedFrameBrackets.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrientedFrameBrackets.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/PositiveJacobiIndex.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PositiveJacobiIndex.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ConjugateDirectionIffNegativeIndex.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ConjugateDirectionIffNegativeIndex.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NormalIndexPersistence.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NormalIndexPersistence.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ClosedNoConjugate.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ClosedNoConjugate.lean": false
+    }
+   }
+  },
+  {
+   "id": "provider-chronology",
+   "status": "PASS",
+   "summary": "providers and package-only helpers were first committed after their node's freeze",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S2-frame": {
+     "freeze_commit": "9e8bec0bdf77f761f2ebf28652a9449f8f735746",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrientedFrameBrackets.lean",
+     "provider_added": "c73aaa4a5d61bf64adf06dc07412cb9d5822b314"
+    },
+    "GE-S2-square": {
+     "freeze_commit": "f1d0ce7cb3d81caa9415d1c320d2ba5541ca4caf",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PositiveJacobiIndex.lean",
+     "provider_added": "c73aaa4a5d61bf64adf06dc07412cb9d5822b314"
+    },
+    "GE-S2-segment": {
+     "freeze_commit": "f1d0ce7cb3d81caa9415d1c320d2ba5541ca4caf",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ConjugateDirectionIffNegativeIndex.lean",
+     "provider_added": "a9dd8ba656e2d8749c893494133d4370ea21af45"
+    },
+    "GE-S2-persist": {
+     "freeze_commit": "f1d0ce7cb3d81caa9415d1c320d2ba5541ca4caf",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NormalIndexPersistence.lean",
+     "provider_added": "51366e4d7861529e96ffc5b593f4f8a543c70750"
+    },
+    "GE-S2-closed": {
+     "freeze_commit": "4d31009c15c0f180bff5944ff5d0aaf2a55ebf7f",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ClosedNoConjugate.lean",
+     "provider_added": "464be613fefc922c228950d6eeb4999a6d67fb59"
+    }
+   }
+  },
+  {
+   "id": "file-hashes",
+   "status": "PASS",
+   "summary": "every module, node, root, pin and evidence file is committed and unchanged against HEAD",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "commit": "307aca5e53b72690c4779364d31c1519d015bc28",
+    "branch": "formalize-thm11",
+    "files": {
+     "modules": {
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/OrientedFrameBrackets.lean": {
+       "sha256": "135d735f7d50cdc471ecd98afa61ab5aaef0d07fcdf7e3d709a36b299a026bdb",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrientedFrameBrackets.lean": {
+       "sha256": "c5109c72cbbb53d43b795e6bf711de33154daabcbbf94605cf359da0b6a5487f",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/PositiveJacobiIndex.lean": {
+       "sha256": "6562f14cb50b420301f57a86f5bafb508f45701c3b9dac9705f28b530d29cff2",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PositiveJacobiIndex.lean": {
+       "sha256": "79d9ccd1b62291ed367e4f883a50752218c83bab431ec7539e3faa481e9dfccd",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ConjugateDirectionIffNegativeIndex.lean": {
+       "sha256": "7941fcce070a7c106d27f4decb3dfaa0cac3a9568fafc72c987b4e37f06fcc20",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ConjugateDirectionIffNegativeIndex.lean": {
+       "sha256": "af6b54f6dc9af30f54a3d8d12431581033ad27ea7c55937d5939c6a3177548a8",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NormalIndexPersistence.lean": {
+       "sha256": "8367e21f5a9fca780fe1ccf217950f29e34dc88bb408155172e7991310ce3986",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NormalIndexPersistence.lean": {
+       "sha256": "0e9ffdd357c69e3fb0951e945945c75267a41d4bb090f8f4d80a22ad7120eef7",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ClosedNoConjugate.lean": {
+       "sha256": "c2dc91d5a88388e544b2228eb329609303aac8bb7abff32bfc72e6be6359cad0",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ClosedNoConjugate.lean": {
+       "sha256": "56aac1a59c825ef9b2d0ae56b299dc4ad1d58ddd670f4dfd490ab218d2ea7fe8",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "nodes": {
+      "blueprint/nodes/GE-S2-frame.md": {
+       "sha256": "01dd67e4eb4db6bee30b620ad2404d7841b78ddb59714a82c9045bfc517790d6",
+       "tracked": true,
+       "clean": true
+      },
+      "blueprint/nodes/GE-S2-square.md": {
+       "sha256": "80ba7f2763c6ca125b8d90a499a4b3fd152b98a9b2ffab46c3f9250006c9e7f1",
+       "tracked": true,
+       "clean": true
+      },
+      "blueprint/nodes/GE-S2-segment.md": {
+       "sha256": "751fe64a951c9b0e6b750973c8395ca30f460bdea177e4d003dcaf0e2a8bfa58",
+       "tracked": true,
+       "clean": true
+      },
+      "blueprint/nodes/GE-S2-persist.md": {
+       "sha256": "a4d2870dcd326873c5b7ba38a232520ac81cb2cee2ddfadeb1aa778a32d4085e",
+       "tracked": true,
+       "clean": true
+      },
+      "blueprint/nodes/GE-S2-closed.md": {
+       "sha256": "17e34eb8d7d0b6238a8bda27d91d549b1e30c9c05a348154a08b403f275ae202",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "roots": {
+      "formalization_Yangyang/GrassmannianYangyang.lean": {
+       "sha256": "e628c700bdaf3b3ec895a24fec97d6431049b0223caf7b55d089102cdea1e1a2",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "pins": {
+      "formalization_Yangyang/lean-toolchain": {
+       "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lakefile.toml": {
+       "sha256": "68bb050bad6976d30e98c7eb8bccdefc092da07305b1065bf0cd2a775285fab3",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lake-manifest.json": {
+       "sha256": "fd7fe8725d04948ee7e249dbc5f3fa808188b1d62c4fcf2382e64f87de167a44",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "config": {
+      "formalization.json": {
+       "sha256": "56374c92f97909a8b1941664954fe76139ca0a9a8f9d213523f39c2db26f7153",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "evidence": {
+      "campaign/reviews/GE-S2-frame-statement.md": {
+       "sha256": "25d352bfd20d0faa6ac4f5de32428c6138d943cec8580b9505ffc87a39d425fa",
+       "tracked": true,
+       "clean": true
+      },
+      "campaign/reviews/jacobi-index-children-statements.md": {
+       "sha256": "c288913bd4d005a6bf1005436e78070adda117d335c030399dd1d621c0a1f840",
+       "tracked": true,
+       "clean": true
+      },
+      "campaign/reviews/constitutional-statement-B.md": {
+       "sha256": "066e5032b5e864e5bc58c024245bb1be61a9f7a533f7e3ee927d8a4099309656",
+       "tracked": true,
+       "clean": true
+      },
+      "campaign/reviews/constitutional-statement-A.md": {
+       "sha256": "ae828d99cdf6a239f121a070e66ffe509e9501a4f87cd026cd7590d2c77e0a88",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "mentioned": {
+      "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/ChartFields.lean": {
+       "sha256": "e4157b738e60d0462dc63f055dea470051f6015823deb60ab9fb7c3de9005793",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/SurfaceAtlas.lean": {
+       "sha256": "c5dd5522cd2a416384091c23c5881941f582fbd045328a47859047ff4b380084",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/IndexForm/Scalar.lean": {
+       "sha256": "81a0898a9a5952eda9194a9b06ada9fb8a016ba2e9f7391d54db75cdc695b7d4",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Persistence.lean": {
+       "sha256": "4bfbc8fb23362c2864c745df24ed40aa740e0f2e12fbd4aa3b06225d9f5ba112",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Invariance.lean": {
+       "sha256": "dd4f74d866c9b977d1d099dd68d071fc0cec573563b0383ee48ccf664e63836a",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean": {
+       "sha256": "1e53acd26187ceb8b4d45e427d96b347a64a90b76dafb98cb80c562d57273cd4",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization/ExternalInputs/Applications.lean": {
+       "sha256": "2982b8e3d196e0778c9ebff93f917a901274bbc7a07324474b80f7ef339447c7",
+       "tracked": true,
+       "clean": true
+      },
+      "paper/sections/02-preliminaries.tex": {
+       "sha256": "d77e9a84b028787e741f53f5afd01c0c3de952fb42e933c903b6a8d54a430b99",
+       "tracked": true,
+       "clean": true
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "source-provenance",
+   "status": "PASS",
+   "summary": "paper/main.pdf matches the inventory's source_sha256",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "inventory": "blueprint/inventory.json",
+    "source": "paper/main.pdf",
+    "recorded_sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4",
+    "sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4"
+   }
+  },
+  {
+   "id": "quality",
+   "status": "PASS",
+   "summary": "10 module(s) meet the code standard, linters included (frozen modules are reported, not failed)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "files": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/OrientedFrameBrackets.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrientedFrameBrackets.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/PositiveJacobiIndex.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PositiveJacobiIndex.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ConjugateDirectionIffNegativeIndex.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ConjugateDirectionIffNegativeIndex.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NormalIndexPersistence.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NormalIndexPersistence.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ClosedNoConjugate.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ClosedNoConjugate.lean"
+    ],
+    "linters": true,
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-jacobi/20261213T223549Z/quality.out"
+   }
+  },
+  {
+   "id": "joint-import",
+   "status": "PASS",
+   "summary": "10 module(s) import together without a name clash (0 declare unnamed instances)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "imported": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ClosedNoConjugate.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ConjugateDirectionIffNegativeIndex.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NormalIndexPersistence.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/OrientedFrameBrackets.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/PositiveJacobiIndex.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ClosedNoConjugate.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ConjugateDirectionIffNegativeIndex.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NormalIndexPersistence.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrientedFrameBrackets.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PositiveJacobiIndex.lean"
+    ],
+    "package": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ClosedNoConjugate.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ConjugateDirectionIffNegativeIndex.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NormalIndexPersistence.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/OrientedFrameBrackets.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/PositiveJacobiIndex.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ClosedNoConjugate.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ConjugateDirectionIffNegativeIndex.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NormalIndexPersistence.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrientedFrameBrackets.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PositiveJacobiIndex.lean"
+    ],
+    "with_unnamed_instances": [],
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-jacobi/20261213T223549Z/joint-import.out"
+   }
+  },
+  {
+   "id": "holes",
+   "status": "PASS",
+   "summary": "no sorry, admit or axiom in the package's modules outside frozen stubs",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "exit": 0,
+    "hits": []
+   }
+  },
+  {
+   "id": "config-pins",
+   "status": "FAIL",
+   "summary": "configuration valid; lakefile, lake-manifest and installed packages agree on the pins, with no tracked changes in the installed packages",
+   "findings": [
+    "GrassmannianEquidistribution is not installed under formalization_Yangyang/.lake/packages"
+   ],
+   "notes": [
+    "intake_when_leads_at_least exceeds max_leads: intake starts only on measured inbox load",
+    "remote verification not set up yet: dry-run and test before the first milestone",
+    "automatic milestone runs are off: they need verification.remote.allocation_process (e.g. qrsh), tmux_target and the template's submit_command unchanged, so the watcher can tell a live allocation from a pane whose allocation ended; submit by hand, or set them",
+    "11 configured model(s) not listable here (checked at launch)"
+   ],
+   "details": {
+    "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "packages": {
+     "GrassmannianEquidistribution": null,
+     "TauCeti": "c7c4564a2d2b8569c6b0b754ab2de02515355909",
+     "mathlib": "a7bad5ae42e320dcf36ebf887120108d5239c727",
+     "plausible": "10a034bc597af9a00d9a375e525ec4a2cc927a07",
+     "LeanSearchClient": "ea7f49dfb79d83c4be55752d361cac9a90586fb4",
+     "importGraph": "8ed31b1765ebc5b43f2076e6c166c578db04cc12",
+     "proofwidgets": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a",
+     "aesop": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+     "Qq": "7a1919c71246628c549c802b971212a21af77eb3",
+     "batteries": "9366b6c3c179c5467e413af7137bd07c5e3b573b",
+     "Cli": "ede83ee5d3be8ccd213d851768a67f53536c52b1"
+    },
+    "unverified_packages": [],
+    "config_exit": 0
+   }
+  }
+ ],
+ "logs": "formalization_Yangyang/.lake/logs/integration-jacobi/20261213T223549Z"
+}
