@@ -22,13 +22,15 @@ external: true
 
 > “The canonical symplectic form $\omega:=d\lambda$ is invariant under the geodesic flow and nondegenerate on $N(\theta)$. We choose the local hypersurface $\Sigma$ above such that $T_\theta\Sigma=N(\theta)$. The linearized Poincaré map $P_g(\theta):=d_\theta P_g(\Sigma,\theta)$ is an $\omega$-symplectic linear map on $N(\theta)$ and $P_g(J(0),\dot J(0))=(J(a),\dot J(a))$, where $J$ is a normal Jacobi field along the geodesic $\pi\circ\gamma$ and $\dot J$ denotes the covariant derivative along the geodesic.”
 
+Let g be a smooth Riemannian metric on a closed (n+1)-manifold M, θ∈SM and a>0 with φₐθ=θ. For a local transverse hypersurface Σ through θ choose the return branch near a. On neighborhoods of θ in Σ it has differentiable return time δ with δ(θ)=a and is a local diffeomorphism P(ϑ)=φ_{δ(ϑ)}ϑ. Choose TθΣ=ker λθ. Then ω=dλ restricts nondegenerately to Σ near θ, P preserves this restriction and DθP is symplectic on ker λθ. For every normal Jacobi field J along t↦πφₜθ, DθP(J(0),DₜJ(0))=(J(a),DₜJ(a)).
+
 ## Conventions
 
-**Normalization.** Use a smooth local flow box, the time correction with value the marked period, and the induced nonzero alternating form on the transverse plane. Its preservation gives determinant one. Compositions handle iterates, with no generic-jet hypothesis.
+Contreras §2, last two paragraphs of p. 766 and first paragraph of p. 767, before the jet definition. This is an unnumbered construction. The Levi-Civita horizontal and vertical splitting gives λθ(h,v)=g(θ,h) and ker λθ=θ⊥⊕θ⊥ inside TθSM. The flow preserves λ and dλ. No prime-period or genericity condition is imposed.
+
+**Project application outside the stub.** In dimension two choose local section coordinates centered at θ and build the regular flow box separately. Conjugate the derivative and pull back the nonzero alternating form to the coordinate plane. Its preservation yields determinant one. The time and map need only be defined as germs.
 
 Checked PDF SHA-256 `6bfa8dfc42bebb98f9590907f4ec6f5e5a078b1b08cf18bf0ce8bd8a47731be0`.
-
-The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-return](GE-D2-return.md).
 
@@ -71,6 +73,6 @@ def External.SymplecticReturn : Prop :=
 
 ## Open issues
 
-
+None concerning the cited statement. The project application remains to be verified separately.
 
 ## Review log

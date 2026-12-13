@@ -22,15 +22,15 @@ external: true
 
 > “For a Kupka-Smale riemannian metric on a closed surface every hyperbolic closed geodesic $\gamma$ has homoclinic orbits in all the components of $W^s(\dot\gamma)\setminus\dot\gamma$ and of $W^u(\dot\gamma)\setminus\dot\gamma$ and satisfy $\overline{W^s(\dot\gamma)}=\overline{W^u(\dot\gamma)}$.”
 
-For a Kupka–Smale metric on a closed surface every hyperbolic closed geodesic has homoclinics in every component of each of $W^s(\dot\gamma)\setminus\dot\gamma$ and $W^u(\dot\gamma)\setminus\dot\gamma$, and $\overline{W^s(\dot\gamma)}=\overline{W^u(\dot\gamma)}$. The authors define $W^{s,u}(z)=\{w:\lim_{t\to\pm\infty}d(\varphi_t w,\varphi_t z)=0\}$ and $W^{s,u}(A)=\bigcup_{a\in A}W^{s,u}(a)$.
+Let (M,ρ) be a closed Riemannian surface with Kupka–Smale geodesic flow φ on SM. For every hyperbolic periodic orbit Γ, every connected component of Wˢ(Γ)∖Γ and every connected component of Wᵘ(Γ)∖Γ contains an orbit through some q∈(Wˢ(Γ)∩Wᵘ(Γ))∖Γ. The closures of Wˢ(Γ) and Wᵘ(Γ) in SM coincide.
 
 ## Conventions
 
-**Normalization.** Choose an off-orbit homoclinic q. Membership in the two unions gives two points $\varphi_{s_+}z,\varphi_{s_-}z$ on the marked orbit. The displayed limits are exactly the two asymptotic phases, which may differ. This follows from the authors’ definitions without a separate phase theorem. Restrict to smooth oriented surfaces and drop the closure and component conclusions. Transversality comes from Kupka–Smale.
+Use the smooth Riemannian setting. Closed means compact without boundary. For z∈SM let Wˢ(z) consist of w with d(φₜw,φₜz)→0 as t→+∞ and Wᵘ(z) use t→−∞. Take the union over z∈Γ for each orbit manifold, with components in its immersed manifold topology. Hyperbolic means every transverse Floquet multiplier has modulus different from one. The two conditions on p. 2 are that no periodic multiplier is a root of unity and the stable and unstable manifolds of hyperbolic orbits intersect transversely at heteroclinic intersections.
+
+**Project application outside the stub.** GE-D2-KS supplies transversality also for the same orbit. For a marked point z write the two witnesses on Γ as φ_{s₊}z and φ_{s₋}z. This gives the two possibly different asymptotic phases. Obtain transversality of the chosen homoclinic from the project hypothesis.
 
 Checked PDF SHA-256 `afb8242a98a8e03c2c03d6c3c64dc655fd410af33479cbd26fed02c207049dff`.
-
-The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-KS](GE-D2-KS.md), [GE-D1-orbit](GE-D1-orbit.md).
 
@@ -74,6 +74,6 @@ def External.ContrerasOliveira : Prop :=
 
 ## Open issues
 
-
+Theorem A does not specify a minimal differentiability class. The Cʳ residuality statement preceding it is separate. Use smooth metrics here.
 
 ## Review log
