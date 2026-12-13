@@ -23,6 +23,8 @@ In particular the continued mark may be tested with the same compact interval an
 
 ## Conventions
 
+C² closeness is imposed on smooth metrics in finitely many relatively compact charts. Use radial identification on the fixed bundle, also after pullback.
+
 Write C for the open set of metrics with some conjugate points. The designated oriented surface is M when oriented and the connected orientation cover otherwise, always with the induced metric. A negative test means one fixed compactly supported smooth normal variation with strictly negative index.
 
 For surface statements take M closed, connected and smooth of real dimension two. Select generic data on the original smooth surface. On the connected orientation cover use only the prescribed pullback.
@@ -31,7 +33,9 @@ See [GE-D1-metric](GE-D1-metric.md), [GE-D2-KS](GE-D2-KS.md), [GE-D2-index](GE-D
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:267–304).
+Outline. In coordinates the spray uses the inverse metric and first derivatives of the metric. Radial transport adds only first derivatives, so the fields converge in C¹. On each fixed compact time window Grönwall first gives convergence of trajectories, then of their derivatives by the variational equation with uniformly convergent coefficients. Subdivide among finitely many charts. A section defining function has time derivative bounded away from zero near each selected hit. Implicit differentiation gives C¹ convergence of hit maps on smaller disks. Continue the saddle by invertibility of DReturn−I, then use GE-S3-sequences and GE-S3-cross. The continued marked initial vector converges, so GE-S2-persist applies with the original test.
+
+Reference argument (paper/sections/03-conjugate-points.tex:267–304).
 
 ~~~tex
 Only the marked hyperbolic orbit, its strict index inequality and
@@ -86,6 +90,6 @@ Partial. The cited declarations cover ingredients only.
 
 ## Open issues
 
-- [doubt] The reference asserts C² persistence. The smooth-family argument establishes smooth openness only. C¹ dependence of the return maps in a C² metric neighborhood and persistence of the index witness in that topology require separate verification.
+None at statement level. The proof obligations above remain.
 
 ## Review log
