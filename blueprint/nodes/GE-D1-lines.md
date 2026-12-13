@@ -1,7 +1,7 @@
 ---
 id: GE-D1-lines
 kind: definition
-status: statement-frozen
+status: accepted
 source: "§1 sec:intro (overleaf/sections/01-introduction.tex:1) · overleaf/sections/01-introduction.tex:3-7 · paper/sections/01-introduction.tex:12-15"
 package: geometry
 statement_inputs: [GE-D1-metric]

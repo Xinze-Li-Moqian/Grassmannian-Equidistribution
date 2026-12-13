@@ -1,7 +1,7 @@
 ---
 id: GE-D1-admissible
 kind: definition
-status: statement-frozen
+status: accepted
 source: "§1 def:admissible (overleaf/sections/01-introduction.tex:79) · overleaf/sections/01-introduction.tex:79-95 · paper/sections/01-introduction.tex:142-152"
 package: geometry
 statement_inputs: [GE-D1-flow, GE-D1-reverse, GE-D1-base, GE-D1-normal, GE-D1-sphere, GE-D1-metric]

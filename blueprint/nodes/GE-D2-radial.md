@@ -1,7 +1,7 @@
 ---
 id: GE-D2-radial
 kind: definition
-status: statement-frozen
+status: accepted
 source: "§2 sec:measures (overleaf/sections/02-preliminaries.tex:3) · overleaf/sections/02-preliminaries.tex:18-21 · paper/sections/02-preliminaries.tex:4-9"
 package: geometry
 statement_inputs: [GE-D1-sphere, GE-D1-metric]

@@ -1,7 +1,7 @@
 ---
 id: GE-D1-orbit
 kind: definition
-status: statement-frozen
+status: accepted
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:25-43 · overleaf/sections/02-preliminaries.tex:64-69 · paper/sections/01-introduction.tex:47-49"
 package: geometry
 statement_inputs: [GE-D1-flow, GE-D1-metric, GE-D1-sphere]

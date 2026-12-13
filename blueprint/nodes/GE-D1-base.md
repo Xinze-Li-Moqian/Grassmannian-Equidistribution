@@ -1,7 +1,7 @@
 ---
 id: GE-D1-base
 kind: definition
-status: statement-frozen
+status: accepted
 source: "§1 sec:intro (overleaf/sections/01-introduction.tex:1) · overleaf/sections/01-introduction.tex:75-76 · paper/sections/01-introduction.tex:139-140"
 package: geometry
 statement_inputs: [GE-D1-sphere, GE-D1-metric]

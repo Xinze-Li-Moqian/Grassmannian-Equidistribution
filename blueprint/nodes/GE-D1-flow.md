@@ -1,7 +1,7 @@
 ---
 id: GE-D1-flow
 kind: definition
-status: statement-frozen
+status: accepted
 source: "§1 sec:jacobi (overleaf/sections/02-preliminaries.tex:62) · overleaf/sections/01-introduction.tex:45-46 · overleaf/sections/02-preliminaries.tex:64-73 · paper/sections/01-introduction.tex:139-140"
 package: geometry
 statement_inputs: [GE-D1-sphere, GE-D1-metric]

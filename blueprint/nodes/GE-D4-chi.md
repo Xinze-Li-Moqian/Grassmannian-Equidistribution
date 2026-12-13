@@ -1,7 +1,7 @@
 ---
 id: GE-D4-chi
 kind: definition
-status: statement-frozen
+status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:3-4 · overleaf/sections/05-selection.tex:3-4 · paper/sections/06-conclusion.tex:3-15 · paper/sections/04-currents.tex:3-7"
 package: geometry
 statement_inputs: []

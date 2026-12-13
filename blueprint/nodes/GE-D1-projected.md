@@ -1,7 +1,7 @@
 ---
 id: GE-D1-projected
 kind: definition
-status: statement-frozen
+status: accepted
 source: "§1 eq:grassmannian (overleaf/sections/01-introduction.tex:33) · overleaf/sections/01-introduction.tex:28-43 · overleaf/sections/01-introduction.tex:61-64 · paper/sections/01-introduction.tex:30-45 · paper/sections/01-introduction.tex:55-59"
 package: geometry
 statement_inputs: [GE-D1-orbit]
