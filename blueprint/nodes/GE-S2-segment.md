@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.conjugateDirection_iff_negativeIndex
 lean_module: GrassmannianYangyang.Frozen.Paper.ConjugateDirectionIffNegativeIndex
 lean_fingerprint: n1:000000006b48771d
+provider_target: GrassmannianYangyang.Provider.conjugateDirection_iff_negativeIndex
+provider_module: GrassmannianYangyang.Provider.Paper.ConjugateDirectionIffNegativeIndex
+layer: paper
 ---
 
 # GE-S2-segment: From segment index to a compact test
@@ -75,11 +78,18 @@ nonzero and vanishes at both distinct times, proving full-line conjugacy.
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
+`GrassmannianYangyang.Provider.conjugateDirection_iff_negativeIndex` proves
+the frozen equivalence conditional on [GE-X-morseIndex](GE-X-morseIndex.md).
 
-- Import `GrassmannianEquidistribution.SmoothMetric.interior_conjugate_iff_negative_test` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Segment.lean:30` at `836d63c`.
-- Import `GrassmannianEquidistribution.negative_segment_index_iff` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Normal.lean:36` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.conjugateDirection_iff_negativeIndex` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean:34` at `836d63c`.
+- Step 1 applies `GrassmannianEquidistribution.SmoothMetric.interior_conjugate_iff_negative_test`
+  from `Paper/Section02/Lemma_2_3/Segment.lean` with `GrassmannianYangyang.morseIndex B M`.
+  The strict and frozen normal indices agree definitionally.
+- Steps 2 and 3 use `GrassmannianEquidistribution.hasConjugatePoints_iff_segment`
+  from `Geometry/Manifold/Riemannian/Jacobi/Segment.lean` for restriction and extension.
+  The provider adapts the complete-line argument of the strict library's
+  `SmoothMetric.conjugateDirection_iff_negativeIndex` in `Paper/Section02/Lemma_2_3/Proof.lean`.
+  It extends past the conjugate time to $t+1$ and encloses the compact support
+  in $(a-1,\max(a,b)+1)$ for lower and upper bounds $a,b$, including empty support.
 
 ## Open issues
 

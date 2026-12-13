@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 public import GrassmannianYangyang.Frozen.Paper.NormalIndex
+public import GrassmannianYangyang.Provider.Paper.ConjugateDirectionIffNegativeIndex
 
 @[expose] public noncomputable section
 
@@ -20,6 +21,7 @@ theorem conjugateDirection_iff_negativeIndex
     [CompactSpace M] [T2Space M] [SecondCountableTopology M] [ConnectedSpace M]
     (g : SmoothMetric B M) (z : UnitSphere g) :
     HasConjugatePoints g (fun t : ℝ ↦ baseProjection g (geodesicFlow g t z)) ↔
-      ∃ (b : ℝ → ℝ), ContDiff ℝ ∞ b ∧ HasCompactSupport b ∧ normalIndex g z b < 0 := by sorry
+      ∃ (b : ℝ → ℝ), ContDiff ℝ ∞ b ∧ HasCompactSupport b ∧ normalIndex g z b < 0 :=
+  Provider.conjugateDirection_iff_negativeIndex g z
 
 end GrassmannianYangyang
