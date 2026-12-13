@@ -1,7 +1,7 @@
 ---
 id: GE-D2-return
 kind: definition
-status: scaffold
+status: statement-specified
 source: "§2 sec:dynamics (overleaf/sections/02-preliminaries.tex:297) · overleaf/sections/02-preliminaries.tex:299-305 · paper/sections/02-preliminaries.tex:151-159"
 package: dynamics
 statement_inputs: [GE-D1-flow, GE-D1-orbit]
@@ -19,7 +19,11 @@ ml: []
 
 Use the derivative of a transverse return near the marked period. Nondegenerate excludes eigenvalue 1, hyperbolic excludes unit modulus and irrational elliptic excludes roots of unity on the nonreal unit pair.
 
+For every periodic z and T>0 with φ_T z=z, take the germ P(z′)=φ_{τ(z′)}z′ with τ(z)=T and τ near T returning z′ to the section. Multipliers are the complex eigenvalues of DP(z), independent of section by conjugacy.
+
 ## Conventions
+
+Use the geodesic flow on S_gM. A local section is transverse to X at the marked point.
 
 For surface statements take M closed, connected and smooth of real dimension two. All positive multiples count. Transversality includes the same hyperbolic orbit twice.
 
