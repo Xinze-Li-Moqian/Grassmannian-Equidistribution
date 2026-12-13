@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.residualOfComplAndInterior
 lean_module: GrassmannianYangyang.Frozen.Paper.ResidualOfComplAndInterior
 lean_fingerprint: n1:0000000064f119ea
+provider_target: GrassmannianYangyang.Provider.residualOfComplAndInterior
+provider_module: GrassmannianYangyang.Provider.Paper.ResidualOfComplAndInterior
+layer: paper
 ---
 
 # GE-S6-glue: Glue two relative residual sets
@@ -32,18 +35,15 @@ Use the residual filter in the ambient and both subtype topologies. No Baire hyp
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:36–41).
+Outline. Work with meagre complements of residual events. Extend the two exceptional sets to the ambient space and include the nowhere dense frontier, as in paper/sections/06-conclusion.tex:36–41.
 
-~~~tex
-Finally, $\mathcal C\cup\mathcal O=
-\Met^\infty(M)\setminus\partial\mathcal N$ is open and dense.
-A relatively meagre subset of either open set is meagre in the
-ambient space. The two exceptional sets together with the nowhere
-dense boundary $\partial\mathcal N$ are therefore meagre. Take
-$\mathcal R$ to be a dense $G_\delta$ in their complement.
-~~~
+### Step 1: The region outside the two open pieces is nowhere dense
 
-The source argument is located at paper/sections/01-introduction.tex:138-139.
+Justification: Let $N$ be closed in the topological space $X$. The complement of $N^\complement\cup\operatorname{int}N$ equals $N\setminus\operatorname{int}N=\partial N$, which is closed. If it contained a nonempty open set, that set would be included in $\operatorname{int}N$, contradicting its containment in $N\setminus\operatorname{int}N$. Thus its closure has empty interior.
+
+### Step 2: Outside a meagre set, the predicate holds
+
+Justification: On each of $N^\complement$ and $\operatorname{int}N$, the set of points where the predicate fails is meagre in the subtype. Its image in $X$ is meagre by the subtype meagreness theorem. Outside the union of these two images and $\partial N$, each point lies in one of the two subtypes and satisfies the predicate. A finite union of meagre sets is meagre. Therefore the predicate holds in the residual filter on $X$. The argument permits empty open pieces and needs no Baire hypothesis.
 
 ## Lean correspondence
 

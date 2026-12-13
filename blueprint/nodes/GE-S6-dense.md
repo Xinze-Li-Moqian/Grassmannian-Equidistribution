@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.denseLineLifts
 lean_module: GrassmannianYangyang.Frozen.Paper.DenseLineLifts
 lean_fingerprint: n1:00000000a5718e1e
+provider_target: GrassmannianYangyang.Provider.denseLineLifts
+provider_module: GrassmannianYangyang.Provider.Paper.DenseLineLifts
+layer: paper
 ---
 
 # GE-S6-dense: Full support forces density of the same lifts
@@ -34,16 +37,15 @@ See [GE-D1-law](GE-D1-law.md), [GE-D1-projected](GE-D1-projected.md), [GE-D1-lin
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:42–45).
+Outline. Use full support of the line law and one continuous nonnegative test to show that the given lifts meet each nonempty open set, as in paper/sections/06-conclusion.tex:42–45.
 
-~~~tex
-Since $\Lambda_g$ has full support, a nonnegative continuous test
-supported in any given nonempty open set and positive somewhere
-there has positive limiting average. Thus the tangent-line lifts
-are dense in $G_1(M)$.
-~~~
+### Step 1: A nonempty open set detects a positive limiting integral
 
-The source argument is located at paper/sections/06-conclusion.tex:42-45.
+Justification: Fix a nonempty open subset $U$ of the line space and choose $x\in U$. The line bundle of a compact smooth surface is compact Hausdorff, so the disjoint closed sets $U^\complement$ and $\{x\}$ admit a continuous real test $H$ valued in $[0,1]$, zero on $U^\complement$ and one at $x$. The line law has full support because Liouville probability has full support and line projection is continuous and surjective. In particular the nonempty open set $\{H>1/2\}$ has positive line mass. Hence the integral of $H$ against the line law is positive.
+
+### Step 2: The same sequence meets the given open set
+
+Justification: If none of the given projected orbits meets $U$, the integrand of the test $H$ vanishes for every time on each orbit. Every cumulative average for $H$ is therefore zero. Equidistribution gives the positive integral of Step 1 as its limit, contradicting uniqueness of the real limit. This holds for every nonempty open set, so the union of the projected trajectory images is dense.
 
 ## Lean correspondence
 

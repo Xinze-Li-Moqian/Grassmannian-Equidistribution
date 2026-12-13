@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.tendstoMarkedPeriodSum
 lean_module: GrassmannianYangyang.Frozen.Paper.MarkedPeriodSum
 lean_fingerprint: n1:00000000d68e722c
+provider_target: GrassmannianYangyang.Provider.tendstoMarkedPeriodSum
+provider_module: GrassmannianYangyang.Provider.Paper.MarkedPeriodSum
+layer: paper
 ---
 
 # GE-S6-sum: Period sums diverge
@@ -34,15 +37,15 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D1-orbit](GE-D1-orbit.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:27–29).
+Outline. Compare the partial sum of any fixed metric's marked periods with the linear function supplied by [GE-S6-lower](GE-S6-lower.md).
 
-~~~tex
-Fix one of these metrics. The sum of the lengths tends to infinity
-since a nonconstant closed geodesic of a fixed compact metric has
-a positive length lower bound given by the injectivity radius.
-~~~
+### Step 1: Every partial sum grows at least linearly with the index
 
-Use [GE-S6-lower](GE-S6-lower.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:25-29.
+Justification: Fix $g$ and a sequence $\gamma_j$ of marked orbits. Take $b_g>0$ from GE-S6-lower, so each real period $T_j$ satisfies $b_g\le T_j$. Summing the pointwise inequality over $\{0,\ldots,n-1\}$ gives $(n:\mathbb R)b_g\le \sum_{j<n}T_j$, with both sides zero at $n=0$. The bound is independent of the choice of sequence and uses all marked traversals.
+
+### Step 2: The total period tends to infinity
+
+Justification: The real coercion of $n$ tends to $+\infty$ along the natural numbers and multiplication by $b_g>0$ preserves that limit. By the pointwise comparison in Step 1, the partial sums tend to $+\infty$. The choice of $\operatorname{range}(n)$ matches the divergence premise of [GE-S6-average](GE-S6-average.md).
 
 ## Lean correspondence
 

@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.existsUniformPeriodLowerBound
 lean_module: GrassmannianYangyang.Frozen.Paper.UniformPeriodLowerBound
 lean_fingerprint: n1:000000007b476250
+provider_target: GrassmannianYangyang.Provider.existsUniformPeriodLowerBound
+provider_module: GrassmannianYangyang.Provider.Paper.UniformPeriodLowerBound
+layer: paper
 ---
 
 # GE-S6-lower: Positive lower bound on periods
@@ -34,15 +37,15 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D1-orbit](GE-D1-orbit.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:27–29).
+Outline. Use compactness of the unit bundle and the absence of stationary unit geodesics to get a uniform lower bound on all positive periods. This is the project route for the bound used at paper/sections/06-conclusion.tex:27–29.
 
-~~~tex
-Fix one of these metrics. The sum of the lengths tends to infinity
-since a nonconstant closed geodesic of a fixed compact metric has
-a positive length lower bound given by the injectivity radius.
-~~~
+### Step 1: The compact unit-speed flow has no stationary point
 
-The source uses injectivity radius at paper 6:27–29. Alternative project proof. If periods tend to zero, compactness gives convergent initial vectors along a subsequence. Approximate each real time by an integral multiple of the corresponding period. Joint continuity makes the limit stationary, contradicting unit speed.
+Justification: For a fixed compact smooth metric $g$, the unit tangent bundle is compact Hausdorff. Its flow is jointly continuous. For any initial unit vector $z$, the base geodesic has velocity $z$ at time zero. If the flow fixed $z$ for all times, its projected geodesic would be constant and have zero initial velocity, contrary to the unit norm. The strict library's unit-geodesic movement lemma supplies an actual time that moves each $z$.
+
+### Step 2: One positive bound applies to every marked return time
+
+Justification: Apply Tau Ceti's compact-flow period bound to the entire unit tangent bundle and the pointwise movement in Step 1. It gives one constant $b_g>0$ below the period of every closed orbit with its marked period. To see why such a bound is uniform, at each $z$ choose a time that moves $z$ and use joint continuity and Hausdorffness to get a product of a time interval and a neighborhood of $z$ on which all times move all points. If a nearby point had a positive period shorter than that interval's length, an integer multiple would fall in the interval and would fix that point. Compactness gives finitely many neighborhoods and a positive minimum of their period bounds. Represent each marked trajectory by its closed orbit using its full marked period, which is preserved by this passage. The bound therefore applies including iterates.
 
 ## Lean correspondence
 
