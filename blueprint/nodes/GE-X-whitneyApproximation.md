@@ -22,13 +22,15 @@ external: true
 
 > “Let $M$ and $N$ be analytic $m$- and $n$-manifolds in Euclidean spaces $E_\mu$ and $E_\nu$ respectively. Let $f$ be a $C^r$-map of $M$ into $N$ ($r\ge0$ finite). Let $\eta$ be a positive continuous function in $M$. Then there is a $C^r$-map $F$ of $M$ into $N$ with the following properties: (a) $F$ approximates $(f,M,r,\eta)$. […] (d) $F$ is analytic.”
 
+Let M⊂ℝ^μ and N⊂ℝ^ν be real-analytic embedded manifolds of dimensions m,n with admissible coordinate systems. For every finite integer r≥0, every Cʳ map f:M→N and every continuous η:M→(0,∞), there exists a real-analytic map F:M→N approximating (f,M,r,η) in the sense of §6.
+
 ## Conventions
 
-**Normalization.** Only clauses (a) and (d) are used. Take the target to be a finite-dimensional vector space in linear coordinates. Compactness turns positive tolerance through order r into approximation in the finite-order chart topology. Approximation of positive metric tensors requires a separate openness argument.
+Whitney §§5–6 pp. 651–652 and §8 Theorem 2(a),(d) p. 654. The coordinate parametrizations extend with the required regularity across their closed parameter balls and only finitely many chart images meet any compact set. For every domain chart θᵢ and every p=θᵢ(x) there is a target chart χⱼ containing both images such that for every multi-index α with |α|≤r the Euclidean norm of D^α(χⱼ⁻¹∘F∘θᵢ)(x)−D^α(χⱼ⁻¹∘f∘θᵢ)(x) is strictly below η(p). Include order zero.
+
+**Project application outside the stub.** For a compact analytic source and Euclidean target use coordinate charts on a neighborhood of the compact range with compatible linear coordinates. Pass from finitely many local derivative bounds to the prescribed smooth neighborhood by choosing a sufficiently large finite r and small tolerance. Derive any metric, positivity and pullback assertions separately.
 
 Checked PDF SHA-256 `6f8eae8b909c1f4499c4c1295d70bd103ed413b3ea3ff21fff3aac7ec83ef94d`.
-
-The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D1-metric](GE-D1-metric.md).
 
@@ -74,6 +76,6 @@ def External.WhitneyApproximation [IsManifold 𝓘(ℝ,B) ω M] : Prop :=
 
 ## Open issues
 
-
+None concerning the cited statement. The project application remains to be verified separately.
 
 ## Review log

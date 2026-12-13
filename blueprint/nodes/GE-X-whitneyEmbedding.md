@@ -22,13 +22,15 @@ external: true
 
 “Any $C^r$-$m$-manifold ($r\ge1$ finite or infinite) is $C^r$-homeomorphic with an analytic manifold in Euclidean space $E_{2m+1}$.”
 
+For every integer m≥0 and every r∈{1,2,…,∞}, each Cʳ manifold M of dimension m admits a real-analytic embedded m-manifold N⊂ℝ^(2m+1) and a bijection M→N of class Cʳ with inverse of class Cʳ.
+
 ## Conventions
 
-**Normalization.** Set r = ∞ and m = 2. Use the smooth diffeomorphism to the analytic model and the regular inclusion into real five-space. The model may be transported across universes.
+Whitney §§1–3 pp. 646–649 and §8 Theorem 1 p. 654. Use Hausdorff manifolds with countable coordinate covers by open balls, without boundary. The term Cʳ-homeomorphic means the two atlases agree up to Cʳ coordinate changes in both directions after identifying corresponding points. The image is a regular analytic submanifold. Analyticity is a property of N with its embedded charts.
+
+**Project application outside the stub.** Set m=2, r=∞. Transfer the analytic atlas to M via the smooth diffeomorphism, then use the inclusion into ℝ⁵. Compactness of the image follows separately when M is compact.
 
 Checked PDF SHA-256 `6f8eae8b909c1f4499c4c1295d70bd103ed413b3ea3ff21fff3aac7ec83ef94d`.
-
-The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D1-metric](GE-D1-metric.md).
 
@@ -73,6 +75,6 @@ def External.WhitneyEmbedding [IsManifold 𝓘(ℝ,B) ∞ M] : Prop :=
 
 ## Open issues
 
-
+None concerning the cited statement. The project application remains to be verified separately.
 
 ## Review log
