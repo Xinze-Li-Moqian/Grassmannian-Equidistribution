@@ -197,6 +197,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_9809549f504d`** — From `dynamics` lead (`ctx_dad8d2deef0d`): `literature/dynamics freeze request: GE-X-symplecticReturn r3 PASS` (`check-receipt` `3/3 ok`; deduplicated into queue #6 with `msg_a1a3f0e72b69`; restored `jacobi` and `selection` rows in queue).
 - **2026-12-13 `msg_c0e39a19fd40`** — From `jacobi` lead (`ctx_ecf3b2e00f26`): `Jacobi transport review name check passed` (`formalization_Yangyang/.lake/logs/jacobi/transport-acceptance-check-names.log`: `28/28` resolved; updated queue #2 note). Logged for digest.
 - **2026-12-13 `msg_c81094d525e9`** — From `currents` lead (`structworker_8e364116-3267-42fe-ba52-dd3a8ff8ead8`): `Currents first batch needs explicit geometry edges` (rejected `decision_gate` on `ctx_6b3063b291d6`). Requests `statement_inputs` on `GE-D4-mass` and `GE-S4-min`. Queued #8 (Tier 3 `interface_change`) and forwarded to coordinator (`run:run_cef001381d97`).
+- **2026-12-13 `msg_c4bc72d30088`** — From `currents` lead (`structworker_8e364116-3267-42fe-ba52-dd3a8ff8ead8`): `Currents statements mechanically ready for review` (`GE-D4-current`, `GE-S4-hyp` v1 at `65a4b302cdebe98c0c7909abddd56b3f66e9fb5b`; waiting on `GE-D4-mass`, `GE-S4-min` edges queued #8 before batched review). Logged for digest.
 
 ## Pending / Open Issues
 (None.)

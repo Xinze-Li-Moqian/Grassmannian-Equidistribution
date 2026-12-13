@@ -88,6 +88,7 @@
 - Processed `msg_9809549f504d` (`dynamics` `GE-X-symplecticReturn` r3 freeze request): `check-receipt` `3/3 ok`, deduplicated into queue #6, and restored `jacobi` (#2) and `selection` (#3) rows in queue (7 open items).
 - Processed `msg_c0e39a19fd40` (`Jacobi transport review name check passed`, `28/28`): updated queue #2 note and logged for digest.
 - Processed `msg_c81094d525e9` (`currents` `statement_inputs` edges for `GE-D4-mass`, `GE-S4-min`): queued #8 (Tier 3 `interface_change`) and forwarded to coordinator (`run:run_cef001381d97`).
+- Processed `msg_c4bc72d30088` (`Currents statements mechanically ready for review` at `65a4b302cdeb`): logged for digest.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
