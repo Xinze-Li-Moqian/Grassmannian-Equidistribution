@@ -1,7 +1,7 @@
 ---
 id: GE-S2-Fourier
 kind: step
-status: scaffold
+status: statement-specified
 source: "§2 eq:fourier (overleaf/sections/02-preliminaries.tex:158) · overleaf/sections/02-preliminaries.tex:146-165 · paper/sections/02-preliminaries.tex:89-100"
 package: fourier
 statement_inputs: [GE-D2-mode, GE-D1-flow]
@@ -19,7 +19,11 @@ ml: []
 
 With η±=(X∓iH)/2, η± maps degree k to k±1 and (Xu)ₖ=η₊uₖ₋₁+η₋uₖ₊₁ for every integer k. Test the bracket identity against single modes.
 
+For every scalar distribution u the transport equation is equivalent to η₊u_{k−1}+η₋u_{k+1}=0 for every integer k.
+
 ## Conventions
+
+Write X for the geodesic generator, H=[V,X], η±=(X∓iH)/2. In the measure construction a_k(x)=∫e^(−ikφ)dμ_x(φ) and F=1+2∑_{k≥1}μ_k. The reference edition denotes the positive sum alone by u. Analytic wavefront statements use the negative Fourier phase.
 
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.
 
@@ -27,7 +31,24 @@ See [GE-D2-mode](GE-D2-mode.md), [GE-D1-flow](GE-D1-flow.md).
 
 ## Proof
 
-Outline. Use [GE-S2-frame](GE-S2-frame.md), [GE-X-blpSmoothProjection](GE-X-blpSmoothProjection.md), [GE-X-blpExpansion](GE-X-blpExpansion.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:89-100.
+Outline. Reference argument (paper/sections/02-preliminaries.tex:89–100).
+
+~~~tex
+Write $\Omega_k=\ker(V-ik)$ for the space of $k$th fiber modes
+on $S_gM$, equivalently the sections of the corresponding complex
+line bundle over $M$. For $\eta_\pm=(X\mp iH)/2$ and the Fourier
+components $u_k$ of a distribution $u$, one has
+\begin{equation}\label{eq:fourier}
+ X=\eta_++\eta_-,\quad
+ \eta_\pm:\Omega_k\longrightarrow\Omega_{k\pm1},\quad
+ Xu=0\ \Longleftrightarrow\
+ \eta_+u_{k-1}+\eta_-u_{k+1}=0\quad(k\in\mathbb Z).
+\end{equation}
+Indeed, $[V,\eta_\pm]=\pm i\eta_\pm$ gives the mapping property,
+and the mode equations follow by testing against single modes.
+~~~
+
+Use [GE-S2-frame](GE-S2-frame.md), [GE-X-blpSmoothProjection](GE-X-blpSmoothProjection.md), [GE-X-blpExpansion](GE-X-blpExpansion.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:89-100.
 
 ## Lean correspondence
 

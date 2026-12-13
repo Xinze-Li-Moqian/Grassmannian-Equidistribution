@@ -1,7 +1,7 @@
 ---
 id: GE-L2.9
 kind: lemma
-status: scaffold
+status: statement-specified
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:260-284 · paper/sections/02-preliminaries.tex:249-258"
 package: fourier
 statement_inputs: [GE-D2-wave]
@@ -43,13 +43,30 @@ then $\mathrm{WF}_A(u)$ lies in the zero set of the principal symbol of $P$
 
 ## Conventions
 
+Write X for the geodesic generator, H=[V,X], η±=(X∓iH)/2. In the measure construction a_k(x)=∫e^(−ikφ)dμ_x(φ) and F=1+2∑_{k≥1}μ_k. The reference edition denotes the positive sum alone by u. Analytic wavefront statements use the negative Fourier phase.
+
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.
 
 See [GE-D2-wave](GE-D2-wave.md).
 
 ## Proof
 
-Outline. Use GE-X-swCriterion to identify the source convention with the chart sequence criterion, GE-S2-WF-local for regularity, GE-S2-WF-map for coordinate changes, and GE-X-swOperator with zero right hand side for general analytic operators.
+Outline. Reference argument (paper/sections/02-preliminaries.tex:249–258).
+
+~~~tex
+For the analytic part of the argument we use the analytic wavefront
+set $\WF_A$ in the sense of H\"ormander
+\cite[Sections~8.4--8.6]{Hormander}. We recall the following facts
+from Strohmaier and Witten \cite[Section~2.3 and Appendix~C]{SW}.
+The analytic wavefront set transforms covariantly under analytic
+diffeomorphisms. For a distribution solving a homogeneous linear
+differential equation with analytic coefficients it lies in the
+characteristic set of the operator. Its absence over an open set
+implies analyticity there. We use the bounded-sequence criterion
+of \cite[Proposition~B.2]{SW} and the following consequence of
+~~~
+
+Use GE-X-swCriterion to identify the source convention with the chart sequence criterion, GE-S2-WF-local for regularity, GE-S2-WF-map for coordinate changes, and GE-X-swOperator with zero right hand side for general analytic operators.
 
 ## Lean correspondence
 

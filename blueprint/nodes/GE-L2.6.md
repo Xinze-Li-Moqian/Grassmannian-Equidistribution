@@ -1,7 +1,7 @@
 ---
 id: GE-L2.6
 kind: lemma
-status: scaffold
+status: statement-specified
 source: "§2 lem:positive-modes (overleaf/sections/02-preliminaries.tex:167) · overleaf/sections/02-preliminaries.tex:167-176 · overleaf/sections/02-preliminaries.tex:178-220 · paper/sections/02-preliminaries.tex:106-137"
 package: fourier
 statement_inputs: [GE-D2-mode, GE-D1-admissible]
@@ -28,13 +28,17 @@ $\mu\in\mathcal P_g$.
 
 ## Conventions
 
+Write X for the geodesic generator, H=[V,X], η±=(X∓iH)/2. In the measure construction a_k(x)=∫e^(−ikφ)dμ_x(φ) and F=1+2∑_{k≥1}μ_k. The reference edition denotes the positive sum alone by u. Analytic wavefront statements use the negative Fourier phase.
+
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.
 
 See [GE-D2-mode](GE-D2-mode.md), [GE-D1-admissible](GE-D1-admissible.md).
 
 ## Proof
 
-Outline. Use [GE-S2-low](GE-S2-low.md), [GE-S2-Szego](GE-S2-Szego.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:106-137.
+Outline. Project onto strictly positive modes. The transport recurrence for modes ≥2 is inherited, and at 1 and 0 the missing terms vanish because η₊1=0 and u₁=0. Realness pairs opposite modes by conjugation, proving the real-part identity. For μ use disintegration and flip symmetry.
+
+Use [GE-S2-low](GE-S2-low.md), [GE-S2-Szego](GE-S2-Szego.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:106-137.
 
 ## Lean correspondence
 

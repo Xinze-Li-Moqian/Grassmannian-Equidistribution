@@ -1,7 +1,7 @@
 ---
 id: GE-L2.7
 kind: lemma
-status: scaffold
+status: statement-specified
 source: "§2 lem:herglotz (overleaf/sections/02-preliminaries.tex:222) · overleaf/sections/02-preliminaries.tex:222-237 · paper/sections/03-conjugate-points.tex:22-39"
 package: fourier
 statement_inputs: [GE-D2-mode, GE-D1-admissible]
@@ -36,13 +36,38 @@ at $r=1$ uniformly for $\theta\in J'$ and $\phi\notin J$.
 
 ## Conventions
 
+Write X for the geodesic generator, H=[V,X], η±=(X∓iH)/2. In the measure construction a_k(x)=∫e^(−ikφ)dμ_x(φ) and F=1+2∑_{k≥1}μ_k. The reference edition denotes the positive sum alone by u. Analytic wavefront statements use the negative Fourier phase.
+
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.
 
 See [GE-D2-mode](GE-D2-mode.md), [GE-D1-admissible](GE-D1-admissible.md).
 
 ## Proof
 
-Outline. Use [GE-S2-abel](GE-S2-abel.md), [GE-S2-gap](GE-S2-gap.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:22-39.
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:22–39).
+
+~~~tex
+Around any such point take a product chart $U\times J$ in this
+smooth locus disjoint from the support. For almost every $x\in U$
+we have $\mu_x(J)=0$. By \eqref{eq:disintegration}, for $0<r<1$
+the angular Abel means of $F$ are
+\[
+ 1+2\sum_{k\ge1}r^ka_k(x)e^{ik\theta}
+   =\int\frac{1+r e^{i(\theta-\phi)}}
+              {1-r e^{i(\theta-\phi)}}\,d\mu_x(\phi).
+\]
+The left side tends to $F$ in distributions by rapid decay of
+the test coefficients. On every $J'\Subset J$ the denominator on
+the right stays uniformly away from zero for $\phi\notin J$ as
+$r\uparrow1$. The kernel and its angular derivatives thus converge
+uniformly there. Bounded convergence therefore identifies the limit
+in distributions with the boundary value of the integral on
+$U\times J'$. Both representatives are smooth in the angle for
+almost every $x$. Thus for almost every $x$ the identity and its
+angular derivative hold for every $\theta\in J'$, giving
+~~~
+
+Use [GE-S2-abel](GE-S2-abel.md), [GE-S2-gap](GE-S2-gap.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:22-39.
 
 ## Lean correspondence
 

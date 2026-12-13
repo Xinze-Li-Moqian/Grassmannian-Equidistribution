@@ -1,7 +1,7 @@
 ---
 id: GE-S2-WF-map
 kind: step
-status: scaffold
+status: statement-specified
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:276-281 · paper/sections/02-preliminaries.tex:249-256"
 package: fourier
 statement_inputs: [GE-D2-wave]
@@ -19,7 +19,11 @@ ml: [GrassmannianEquidistribution.Microlocal.mem_chartAnalyticWaveFrontSet_iff_o
 
 A local analytic diffeomorphism carries analytic wavefront by the transpose differential at corresponding basepoints. Apply the inverse for equality.
 
+For every analytic local diffeomorphism f and distribution w on its target one has WF_A(f*w)={(x,(Df_x)ᵀξ) : (f(x),ξ)∈WF_A(w)}.
+
 ## Conventions
+
+Write X for the geodesic generator, H=[V,X], η±=(X∓iH)/2. In the measure construction a_k(x)=∫e^(−ikφ)dμ_x(φ) and F=1+2∑_{k≥1}μ_k. The reference edition denotes the positive sum alone by u. Analytic wavefront statements use the negative Fourier phase.
 
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.
 
@@ -27,7 +31,9 @@ See [GE-D2-wave](GE-D2-wave.md).
 
 ## Proof
 
-Outline. Apply the strict chart equivalence to the local pullback identity and its inverse. The forward transform uses the adjoint of the inverse derivative. This proves the local diffeomorphism case of SW App. C p. 34.
+Outline. Restrict to invertible analytic charts. Apply covariance in both directions and use that the transpose of the inverse is inverse to the transpose.
+
+Apply the strict chart equivalence to the local pullback identity and its inverse. The forward transform uses the adjoint of the inverse derivative. This proves the local diffeomorphism case of SW App. C p. 34.
 
 ## Lean correspondence
 
