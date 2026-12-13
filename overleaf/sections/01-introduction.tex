@@ -28,6 +28,28 @@ The first main result of this paper is the following equidistribution theorem fo
   \end{equation}
 \end{theorem}
 
+\begin{unnumberedremark}
+Theorem~\ref{thm:main} can be stated in the language of varifolds.
+Let $G_1(M)$ be the bundle of pairs $(x,P)$, where $x\in M$ and $P$ is
+an unoriented line in $T_xM$. A closed $g$-geodesic $\gamma$ induces the
+$1$-varifold $V_\gamma$ on $G_1(M)$ given by
+\[
+  V_\gamma(H)=\int_0^{\Len{g}(\gamma)}
+    H\bigl(\gamma(t),[\dot\gamma(t)]\bigr)\,\dd t,
+  \qquad H\in C(G_1(M)),
+\]
+where $[v]$ denotes the line spanned by $v$. Then
+$\nu_\gamma(f)=V_\gamma(H_f)$ with
+$H_f(x,[v])=\tfrac12\bigl(f(x,v)+f(x,-v)\bigr)$. Consequently,
+\eqref{eqn:equidistribution} is equivalent to the varifold convergence
+\[
+  \frac{\sum^N_{j=1}V_{\gamma_j}}{\sum^N_{j=1}\Len{g}(\gamma_j)}
+  \rightharpoonup \Lambda_g,
+\]
+where $\Lambda_g$ is the image of $\LiouvilleProb{g}$ under
+$(x,v)\mapsto(x,[v])$.
+\end{unnumberedremark}
+
 Let $\geoflow{g}{t}: SM \to SM$ be the geodesic flow of $(M,g)$. The $C^\infty$-closing lemma on surfaces is a consequence of Theorem~\ref{thm:main}.
 
 \begin{theorem}[$C^\infty$-closing lemma on surfaces]\label{cor:closing-lemma}
