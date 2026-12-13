@@ -4,7 +4,7 @@ kind: definition
 status: statement-specified
 source: "§2 eq:index (overleaf/sections/02-preliminaries.tex:82) · overleaf/sections/02-preliminaries.tex:70-88 · paper/sections/02-preliminaries.tex:40-55"
 package: jacobi
-statement_inputs: [GE-D1-flow, GE-D1-base, GE-D1-jacobi]
+statement_inputs: [GE-D1-flow, GE-D1-base]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -25,7 +25,7 @@ Here γ_z(t)=π(φ_t^g z), g is smooth and K=K_g ∘ γ. Tests are real and the 
 
 For surface statements take M closed, connected and smooth of real dimension two. Use the full parameter line, a parallel normal and Gaussian curvature equal to half scalar curvature.
 
-See [GE-D1-flow](GE-D1-flow.md), [GE-D1-base](GE-D1-base.md), [GE-D1-jacobi](GE-D1-jacobi.md).
+See [GE-D1-flow](GE-D1-flow.md), [GE-D1-base](GE-D1-base.md).
 
 ## Proof
 

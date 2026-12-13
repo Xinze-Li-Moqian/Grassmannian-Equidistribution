@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "§2 lem:jacobi-transport (overleaf/sections/02-preliminaries.tex:120) · overleaf/sections/02-preliminaries.tex:112-118 · paper/sections/02-preliminaries.tex:74-77"
 package: jacobi
-statement_inputs: [GE-D1-flow, GE-D1-angle]
+statement_inputs: [GE-D1-flow]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -25,7 +25,7 @@ Assume M oriented. On S_gM write X for the geodesic generator, V=∂θ for posit
 
 For surface statements take M closed, connected and smooth of real dimension two. Use the full parameter line, a parallel normal and Gaussian curvature equal to half scalar curvature.
 
-See [GE-D1-flow](GE-D1-flow.md), [GE-D1-angle](GE-D1-angle.md).
+See [GE-D1-flow](GE-D1-flow.md).
 
 ## Proof
 
