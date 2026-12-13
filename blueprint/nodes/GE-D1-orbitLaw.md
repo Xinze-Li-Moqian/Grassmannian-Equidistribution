@@ -1,7 +1,7 @@
 ---
 id: GE-D1-orbitLaw
 kind: definition
-status: statement-frozen
+status: accepted
 source: "§1 eq:orbital (overleaf/sections/01-introduction.tex:106) · overleaf/sections/01-introduction.tex:104-111 · paper/sections/01-introduction.tex:154-161"
 package: geometry
 statement_inputs: [GE-D1-orbit, GE-D1-flow, GE-D1-metric, GE-D1-sphere]

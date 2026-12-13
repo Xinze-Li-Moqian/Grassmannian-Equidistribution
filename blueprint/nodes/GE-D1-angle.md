@@ -1,7 +1,7 @@
 ---
 id: GE-D1-angle
 kind: definition
-status: statement-frozen
+status: accepted
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:15-23 · paper/sections/01-introduction.tex:19-28"
 package: geometry
 statement_inputs: [GE-D1-sphere, GE-D1-metric]

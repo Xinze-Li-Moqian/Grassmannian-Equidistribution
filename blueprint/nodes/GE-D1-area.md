@@ -1,7 +1,7 @@
 ---
 id: GE-D1-area
 kind: definition
-status: statement-frozen
+status: accepted
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:9-10 · paper/sections/01-introduction.tex:15-17"
 package: geometry
 statement_inputs: [GE-D1-metric]

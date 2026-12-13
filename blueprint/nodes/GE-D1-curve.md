@@ -1,7 +1,7 @@
 ---
 id: GE-D1-curve
 kind: definition
-status: statement-frozen
+status: accepted
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:25-43 · paper/sections/01-introduction.tex:43-49"
 package: geometry
 statement_inputs: [GE-D1-metric]
