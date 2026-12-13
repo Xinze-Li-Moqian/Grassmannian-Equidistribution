@@ -19,8 +19,8 @@ independent copies to intake. The relay manages the live map and watcher.
 | GE-X-morseIndex | Frozen registered literature stub and still open. The strict segment theorem, with conjugate time in the open segment, is the only stub on the index path. |
 | GE-L2.3 | Formalized and passed independent acceptance review conditional exactly on GE-X-morseIndex. Await canonical acceptance. |
 | GE-L2.4 | Formalized and passed independent acceptance review conditional exactly on GE-X-morseIndex. Await canonical acceptance. |
-| GE-L2.5 | Provider and frozen theorem linked following completion of the covector child. Canonical focused Lean verification reports proved with no external condition. Await formalized promotion before scoped integration. |
-| GE-S2-covector | Provider and frozen theorem linked and verified proved without external conditions. Await formalized promotion before the parent's promotion and the scoped integration. |
+| GE-L2.5 | Formalized without external conditions. Scoped transport integration is complete except for the known config-pins checker defect. Await disposition and acceptance review. |
+| GE-S2-covector | Formalized without external conditions. Included in the same transport integration and acceptance scope as GE-L2.5. |
 
 The raw scoped integration manifest `campaign/reviews/jacobi-integration.json`
 has its original FAIL on `config-pins` only. The checker expects the strict
@@ -39,6 +39,12 @@ committed configuration passed file hashes and every other applicable
 check except the same `config-pins` defect. The rerun's original verdict
 is preserved. The coordinator extended the recorded disposition to this
 scope in `msg_e7e7cd83c31f` and required independent path verification.
+
+The two-node transport scope uses
+`campaign/reviews/jacobi-transport-integration.json`. Both proofs are
+unconditional and the integration passed every applicable check apart
+from the same path-dependency defect. The original verdict is preserved.
+Acceptance review awaits a disposition for this manifest.
 
 ## Strict JointAction build complete
 
