@@ -142,3 +142,25 @@ GE-S4-frame gives the uniform integrated comparison for any measurable replaceme
 | GE-S5-residual | `residualApproximation` | [Selection.lean](Selection.lean) |
 | GE-S5-uniform | `uniform` | [Selection.lean](Selection.lean) |
 | GE-S5-variation | `firstVariation` | [Selection.lean](Selection.lean) |
+
+## Density
+
+| Node | Declaration | File |
+| --- | --- | --- |
+| GE-S3-C2 | `persistence` | [Density.lean](Density.lean) |
+| GE-S3-Gdelta | `uniqueness` | [Density.lean](Density.lean) |
+| GE-S3-approx | `approximation` | [Density.lean](Density.lean) |
+| GE-S3-baire | `smoothBaire` | [Density.lean](Density.lean) |
+| GE-S3-cross | `crossing` | [Density.lean](Density.lean) |
+| GE-S3-descend | `descend` | [Density.lean](Density.lean) |
+| GE-S3-disk | `diskCycle` | [Density.lean](Density.lean) |
+| GE-S3-family | `family` | [Density.lean](Density.lean) |
+| GE-S3-hyper | `nearby` | [Density.lean](Density.lean) |
+| GE-S3-mark | `mark` | [Density.lean](Density.lean) |
+| GE-S3-model | `analyticModel` | [Density.lean](Density.lean) |
+| GE-S3-open | `openMarked` | [Density.lean](Density.lean) |
+| GE-S3-project | `project` | [Density.lean](Density.lean) |
+| GE-S3-select | `select` | [Density.lean](Density.lean) |
+| GE-S3-sequences | `stableGraphs` | [Density.lean](Density.lean) |
+
+GE-S3-sequences is the planar saddle statement in diagonal coordinates, applied again to the inverse germ for the unstable arc. The source uses a saddle in paper/sections/03-conjugate-points.tex:276–298. Replace “For a hyperbolic fixed point of a local C¹ diffeomorphism” by “For a hyperbolic saddle fixed point of a planar local C¹ diffeomorphism” since sinks and sources lack two one-dimensional arcs. GE-S3-family uses joint smoothness of the disk and time germs, which implies C¹ convergence on smaller closed disks.
