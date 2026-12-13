@@ -1,7 +1,7 @@
 ---
 id: GE-D2-index
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§2 eq:index (overleaf/sections/02-preliminaries.tex:82) · overleaf/sections/02-preliminaries.tex:70-88 · paper/sections/02-preliminaries.tex:40-55"
 package: jacobi
 statement_inputs: [GE-D1-flow, GE-D1-base, GE-D1-metric, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.normalIndex
 lean_module: GrassmannianYangyang.Frozen.Paper.NormalIndex
+lean_fingerprint: n1:0000000042ea1da4:000000004f1d4f49
 ---
 
 # GE-D2-index: Compact index variation
@@ -73,3 +74,4 @@ end
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_44b5648dadaf | scope: statement | verdict: pass | campaign/reviews/GE-D2-index-statement.md
