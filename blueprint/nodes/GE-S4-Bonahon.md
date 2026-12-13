@@ -1,7 +1,7 @@
 ---
 id: GE-S4-Bonahon
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "paper/references.tex Bonahon · Irmer–Przytycki–Tapie translation, Props. 4.4–4.5 pp. 5, 7 · paper/sections/04-currents.tex:24-29"
 package: currents
 statement_inputs: [GE-D4-curve, GE-D4-intersection]
@@ -22,7 +22,11 @@ external: true
 
 For a closed orientable hyperbolic surface, positive multiples of single closed curves are dense in currents. Intersection is continuous, symmetric and bilinear.
 
+Here density means that for each α there exist w_n>0 and single nontrivial classes c_n with w_n c_n→α. Continuity is joint for the vague topology.
+
 ## Conventions
+
+Let Γ be the deck group and E=((∂∞M̃)² ∖ diagonal)/swap for the fixed auxiliary hyperbolic metric. Current convergence is vague on E. In the endpoint construction the metric belongs to N, the locus without conjugate points.
 
 Checked PDF SHA-256 `254f7cee5368c264cba56741662f3f1c38ee33c91d87fc9403888f6dd9454219`.
 

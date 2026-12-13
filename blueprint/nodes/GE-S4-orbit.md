@@ -1,7 +1,7 @@
 ---
 id: GE-S4-orbit
 kind: step
-status: scaffold
+status: statement-specified
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:125-128"
 package: currents
 statement_inputs: [GE-D4-push, GE-D4-curve, GE-D1-sym]
@@ -19,7 +19,11 @@ ml: []
 
 For a closed geodesic in N the current of its unnormalized symmetrized measure equals the class current. Each orientation contributes half the traversal multiplicity.
 
+Explicitly 𝒞_g(ν_γ)=c for the symmetrized time measure of total mass T, including all traversals of the marked orbit.
+
 ## Conventions
+
+Let Γ be the deck group and E=((∂∞M̃)² ∖ diagonal)/swap for the fixed auxiliary hyperbolic metric. Current convergence is vague on E. In the endpoint construction the metric belongs to N, the locus without conjugate points.
 
 For surface statements take M closed, connected and smooth of real dimension two. Assume χ(M)<0. Use one boundary circle, unordered endpoint pairs and ordered pairs of lines. L_g has mass A_g.
 
@@ -27,7 +31,16 @@ See [GE-D4-push](GE-D4-push.md), [GE-D4-curve](GE-D4-curve.md), [GE-D1-sym](GE-D
 
 ## Proof
 
-Outline. Use [GE-S4-radon](GE-S4-radon.md), [GE-S4-axes](GE-S4-axes.md), [GE-S4-hyp](GE-S4-hyp.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:125-128.
+Outline. Reference argument (paper/sections/04-currents.tex:125–128).
+
+~~~tex
+well be used to choose the domain. For the orbital measure of a
+closed geodesic $\gamma$, each orientation contributes half the
+traversal multiplicity on every lift, giving
+$\mathcal C_g(\nu_\gamma)=c$, the current of its class.
+~~~
+
+Use [GE-S4-radon](GE-S4-radon.md), [GE-S4-axes](GE-S4-axes.md), [GE-S4-hyp](GE-S4-hyp.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:125-128.
 
 ## Lean correspondence
 

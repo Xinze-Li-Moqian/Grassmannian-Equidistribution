@@ -1,7 +1,7 @@
 ---
 id: GE-S4-density
 kind: step
-status: scaffold
+status: statement-specified
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:31-52"
 package: currents
 statement_inputs: [GE-D4-curve, GE-D2-cover]
@@ -19,7 +19,11 @@ ml: []
 
 Approximate Jα by wₙĉₙ upstairs. Averaging its deck translate gives (wₙ/2)cₙ→α downstairs with positive weights and individual classes.
 
+For each current α on nonorientable M, the projected individual curves satisfy (w_n/2)c_n→α with w_n>0.
+
 ## Conventions
+
+Let Γ be the deck group and E=((∂∞M̃)² ∖ diagonal)/swap for the fixed auxiliary hyperbolic metric. Current convergence is vague on E. In the endpoint construction the metric belongs to N, the locus without conjugate points.
 
 For surface statements take M closed, connected and smooth of real dimension two. Assume χ(M)<0. Use one boundary circle, unordered endpoint pairs and ordered pairs of lines. L_g has mass A_g.
 
@@ -27,7 +31,34 @@ See [GE-D4-curve](GE-D4-curve.md), [GE-D2-cover](GE-D2-cover.md).
 
 ## Proof
 
-Outline. Use [GE-S4-Bonahon](GE-S4-Bonahon.md), [GE-S4-axes](GE-S4-axes.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:31-52.
+Outline. Reference argument (paper/sections/04-currents.tex:31–52).
+
+~~~tex
+For clarity, these two facts pass to a nonorientable $M$ as follows.
+Regard a downstairs current $\alpha$ as an upstairs current
+$J\alpha$ on the same boundary-pair space for the index-two subgroup
+of the orientation cover $\widehat M$. If $w_n\widehat c_n\to
+J\alpha$ is a single-curve approximation upstairs and $\tau$ is
+the deck involution, then
+\[
+ \frac{w_n}{2}\bigl(\widehat c_n+\tau_*\widehat c_n\bigr)
+   \longrightarrow J\alpha .
+\]
+Here the action on currents is independent of the choice of lift of
+$\tau$ to $\widetilde M$. For the projected parametrized curve $c_n$,
+$Jc_n=\widehat c_n+\tau_*\widehat c_n$. Indeed, the stabilizer of
+an axis acts faithfully on it by translations, since fixing a point
+is impossible for a nonidentity deck transformation. This subgroup
+of translations is discrete by proper discontinuity and hence cyclic.
+For a two-sided primitive curve the stabilizer lies in the index-two
+subgroup, so the axes split into two orbits of that subgroup.
+For a one-sided primitive curve they form a single orbit, and a
+closed lift traverses the primitive curve downstairs an even number
+of times. The two terms then agree and supply the factor of two.
+Thus $(w_n/2)c_n\to\alpha$. Also
+~~~
+
+Use [GE-S4-Bonahon](GE-S4-Bonahon.md), [GE-S4-axes](GE-S4-axes.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:31-52.
 
 ## Lean correspondence
 

@@ -1,7 +1,7 @@
 ---
 id: GE-S4-end
 kind: step
-status: scaffold
+status: statement-specified
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:74-89"
 package: currents
 statement_inputs: [GE-D4-current, GE-D2-radial, GE-D1-region]
@@ -19,7 +19,11 @@ ml: []
 
 For hⱼ→h smoothly in N and vⱼ→v radially, both ordered endpoints converge. Compactness gives subsequential endpoints and bounded parameters transfer the tracking estimate to the limit.
 
+This is joint continuity into the ordered distinct boundary pairs for all h∈N and lifted initial unit vectors v.
+
 ## Conventions
+
+Let Γ be the deck group and E=((∂∞M̃)² ∖ diagonal)/swap for the fixed auxiliary hyperbolic metric. Current convergence is vague on E. In the endpoint construction the metric belongs to N, the locus without conjugate points.
 
 For surface statements take M closed, connected and smooth of real dimension two. Assume χ(M)<0. Use one boundary circle, unordered endpoint pairs and ordered pairs of lines. L_g has mass A_g.
 
@@ -27,7 +31,27 @@ See [GE-D4-current](GE-D4-current.md), [GE-D2-radial](GE-D2-radial.md), [GE-D1-r
 
 ## Proof
 
-Outline. Use [GE-S4-track](GE-S4-track.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:74-89.
+Outline. Reference argument (paper/sections/04-currents.tex:75–89).
+
+~~~tex
+\emph{The ordered endpoints $(v_h^-,v_h^+)$ of the lifted
+$h$-geodesic through $v$ depend jointly continuously on $h$ and $v$
+for $h\in\mathcal N$, using radial identification.}
+To prove this, take $h_j\to h$ smoothly and $v_j\to v$. The comparison
+constants are uniform. The Morse lemma \cite[Theorem~1.1]{Morse},
+applied to segments and then by exhaustion to rays, gives a common
+tracking bound for the forward rays and the hyperbolic rays from
+the same initial points to $v_{j,h_j}^+$. Along a subsequence on
+which these endpoints converge, the hyperbolic rays converge locally
+to the ray toward the limiting endpoint. The original rays converge
+on compact time intervals by the geodesic equation. The tracking
+bound passes to the limit, since points within bounded distance of
+a bounded segment have bounded parameters on either ray by uniform
+metric comparison and minimization. Thus the limiting endpoint is
+$v_h^+$. The backward rays give $v_h^-$.
+~~~
+
+Use [GE-S4-track](GE-S4-track.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:74-89.
 
 ## Lean correspondence
 

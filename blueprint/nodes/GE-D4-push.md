@@ -1,7 +1,7 @@
 ---
 id: GE-D4-push
 kind: definition
-status: scaffold
+status: statement-specified
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:20-27 · paper/sections/04-currents.tex:104-117"
 package: currents
 statement_inputs: [GE-D4-current, GE-D1-region, GE-D1-flow, GE-D1-reverse]
@@ -19,7 +19,11 @@ ml: []
 
 For a finite flow- and reversal-invariant measure on a no-conjugate unit bundle, lift with the same mass on each sheet. Take the transverse measure whose flow-box product with arclength is that lift, add both orientations and push to endpoint pairs.
 
+For each such ν, 𝒞_g(ν) is the image on E of the transverse measure on oriented lifted lines by the unordered endpoint map. Local lifts retain full mass per sheet and the time factor is unit-speed dt.
+
 ## Conventions
+
+Let Γ be the deck group and E=((∂∞M̃)² ∖ diagonal)/swap for the fixed auxiliary hyperbolic metric. Current convergence is vague on E. In the endpoint construction the metric belongs to N, the locus without conjugate points.
 
 For surface statements take M closed, connected and smooth of real dimension two. Assume χ(M)<0. Use one boundary circle, unordered endpoint pairs and ordered pairs of lines. L_g has mass A_g.
 

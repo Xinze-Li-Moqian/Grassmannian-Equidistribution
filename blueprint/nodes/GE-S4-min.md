@@ -1,7 +1,7 @@
 ---
 id: GE-S4-min
 kind: step
-status: scaffold
+status: statement-specified
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:60-65"
 package: currents
 statement_inputs: [GE-D1-region]
@@ -19,7 +19,11 @@ ml: []
 
 When g has no conjugate points its exponential map is a covering, hence the lifted exponential is bijective on the simply connected cover. Each pair of points is joined by a unique minimizing geodesic segment.
 
+In particular every lifted unit-speed geodesic γ satisfies d(γ(s),γ(t))=|t−s| for all s,t∈ℝ.
+
 ## Conventions
+
+Let Γ be the deck group and E=((∂∞M̃)² ∖ diagonal)/swap for the fixed auxiliary hyperbolic metric. Current convergence is vague on E. In the endpoint construction the metric belongs to N, the locus without conjugate points.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,19 @@ See [GE-D1-region](GE-D1-region.md).
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/04-currents.tex:60-65. Expansion is pending.
+Outline. Reference argument (paper/sections/04-currents.tex:60–66).
+
+~~~tex
+Let $g$ have no conjugate points. On the simply connected cover any
+two points are joined by a unique geodesic segment, which minimizes
+length. Indeed, each exponential map is a local diffeomorphism, and
+its pullback metric on the tangent plane is complete by the Gauss
+lemma, since radial distance controls escape to infinity. The map is
+therefore a covering and hence a diffeomorphism. Uniform metric
+comparison on $M$ makes the lifted $g$-geodesics uniform
+~~~
+
+The source argument is located at paper/sections/04-currents.tex:60-65.
 
 ## Lean correspondence
 
