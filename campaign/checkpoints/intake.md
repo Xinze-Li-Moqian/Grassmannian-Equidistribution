@@ -80,6 +80,7 @@
 - Processed `msg_b3acf71c0716` (`jacobi` transport acceptance review PASS x2, `ctx_30c2d660181e`): `check-receipt` `16/0/2` (`lean-toolchain` & manifest verified by hand), `shasum -a 256` verified, queued #2 (shifting `msg_13b8ee0b58c0 (2)` to #3) and forwarded to coordinator and review assistant.
 - Processed `msg_499e4d5491b8` (`jacobi` lead `Publish the two passing Jacobi transport verdicts`, `check-names` 15/15): deduplicated into queue #2.
 - Processed `msg_716dba0874f7` (`selection` statement review PASS x2, `ctx_53f28653138d`): `check-receipt` `4/4 ok`, `shasum -a 256` verified, queued #3 (shifting `msg_13b8ee0b58c0 (2)` to #4) and forwarded to coordinator and review assistant.
+- Processed `msg_9713f83ecee7` (`GE-X-symplecticReturn v2 statement FAIL`, `ctx_3201aa5fe0af`): `check-receipt` `2/2 ok`, sha256 verified, sent FAIL to `dynamics` lead and coordinator.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.

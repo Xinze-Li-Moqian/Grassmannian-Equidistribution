@@ -177,8 +177,12 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Content:** `GE-S5-distinct`, `GE-S5-residual` both PASS at `f826ce2801be191335a278c6ced442c8a26a2231`; report `campaign/reviews/selection-statement-v1.md` (sha256 `89c1133bd0b0721be71cb734494b256bcfb0eb54c6feff9b45a8d650b2ebb796`).
   - **Checks:** `check-receipt`: `4 hash claims, 0 mismatches, 0 unchecked`; `shasum -a 256` verified.
   - **Action:** Queued #3 (`ready_for_review`, shifting `msg_13b8ee0b58c0 (2)` to #4) and forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`structworker_5640a494-775f-445b-bcfb-55ad773131c7`) (no reply to reviewer).
+- **2026-12-13 `msg_9713f83ecee7`** — From reviewer `ctx_3201aa5fe0af` (`structworker_ca6e0f0f-74a5-469e-b8ff-8ffab8dc02f4`, `codex / gpt-6.3-astra / medium`), Subject: `Independent review GE-X-symplecticReturn v2 statement FAIL`.
+  - **Content:** Statement FAIL at `1691f155a725e38af08ca0bf670a1929515fc658` (`campaign/reviews/dynamics-symplectic-return-statement-v2.md`, sha256 `06f583fad726915298fed063f6e1a79b42cea1c40eb9b334150d662f37e752f6`): promised neighborhood regularity is only pointwise.
+  - **Checks:** `check-receipt`: `2 hash claims, 0 mismatches, 0 unchecked`; `git show 1691f155...` sha256 verified.
+  - **Action:** Sent FAIL to `dynamics` lead and coordinator (`run:run_cef001381d97`) (no reply to reviewer; not queued for freeze).
 
 ## Pending / Open Issues
-- `GE-X-symplecticReturn` statement FAIL (`msg_2d6224730220`, `campaign/reviews/dynamics-symplectic-return-statement-v1.md`): coordinator decided Option B (`msg_df6c123ed42b`), awaiting `dynamics` lead remediation and re-review.
+- `GE-X-symplecticReturn` v2 statement FAIL (`msg_9713f83ecee7`, `campaign/reviews/dynamics-symplectic-return-statement-v2.md`, superseding v1 `msg_2d6224730220`): awaiting `dynamics` lead remediation (neighborhood regularity or narrowed specialization) and v3 re-review.
 - `GE-D2-jet` statement FAIL (`msg_9b4c7250d439`, `campaign/reviews/dynamics-ks-jet-statement-v1.md`): awaiting `dynamics` lead disk regularity/induced area remediation and re-review.
 - `measures` lead (`ctx_842d321192f9`) release/reassignment awaiting owner answer to `q1213-183840`.
