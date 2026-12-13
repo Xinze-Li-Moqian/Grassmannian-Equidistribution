@@ -33,6 +33,26 @@ local notation "S" => UnitSphere g
 local notation "D" => (S → ℂ) → ℂ
 local notation "R" => RiemannianBundle (fun x : M ↦ TangentSpace 𝓘(ℝ,B) x)
 
+/-- GE-D2-mode. Scalar distributions relative to the frozen Liouville probability. -/
+def Scalar (u : D) : Prop :=
+  letI : R := ⟨g.toRiemannianMetric⟩
+  IsDistribution o u
+
+/-- GE-D2-mode. Distributional projection on the opposite test character. -/
+def mode (u : D) (k : ℤ) : D :=
+  letI : R := ⟨g.toRiemannianMetric⟩
+  fun f ↦ u (dualMode o k f)
+
+/-- GE-D2-mode. Smooth projection on the negative exponential phase. -/
+def project (k : ℤ) (f : S → ℂ) : S → ℂ :=
+  letI : R := ⟨g.toRiemannianMetric⟩
+  dualMode o (-k) f
+
+/-- GE-D2-mode. Complement of the local smooth representation locus. -/
+def singular (u : D) : Set S :=
+  letI : R := ⟨g.toRiemannianMetric⟩
+  singularSupport o (liouville g) u
+
 def Low (u : D) : Prop :=
   letI : R := ⟨g.toRiemannianMetric⟩
   IsDistribution o u ∧ IsRealDistribution o u ∧ WeakFirstIntegral o u ∧
@@ -132,6 +152,7 @@ def Estimate (U : Set E) (u : Functional E) (p ξ : E) :=
     ∀ n : ℕ, 1 ≤ n → ∀ y ∈ Γ,
       ‖y‖^n * ‖v n (fun x ↦ χ x * Complex.exp (-Complex.I * (⟪x,y⟫ : ℂ)))‖ ≤
         C * (C * (n+1))^n
+/-- GE-D2-wave. Nonzero real directions failing the uniform local Fourier estimate. -/
 def WF (U : Set E) (u : Functional E) (p ξ : E) :=
   p ∈ U ∧ ξ ≠ 0 ∧ ¬ Estimate U u p ξ
 

@@ -55,3 +55,10 @@ Exploratory declarations only. Theorems use `sorry`. Each table lists short name
 | GE-S4-track | `uniformTracking` | [Currents.lean](Currents.lean) |
 
 GE-S4-Bonahon is drafted in the disk presentation of an oriented finite-type surface without cusps, with core-supported endpoint measures. The cited foliation formulation still needs a comparison with this presentation before external review (Bonahon translation pp. 1–3, 5, 7–8). GE-S4-end uses compact-open convergence of the lifted geodesics. Passing from radial initial data to that hypothesis uses finite-time continuous dependence (paper/sections/04-currents.tex:73–89). GE-S4-densityAngle tests all transverse crossings on a parametrized smooth arc. GE-D4-push uses the graph of the endpoint push with the first closest point to the disk center as time origin. Its measurable realization remains proof work.
+
+## Fourier definitions
+
+| Node | Declaration | File |
+| --- | --- | --- |
+| GE-D2-mode | `Scalar`, `mode`, `project`, `singular` | [Fourier.lean](Fourier.lean) |
+| GE-D2-wave | `WF` | [Fourier.lean](Fourier.lean) |
