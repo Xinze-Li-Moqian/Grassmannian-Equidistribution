@@ -37,8 +37,8 @@ The three-node index scope uses
 concurrent edits in the campaign configuration. The rerun against the
 committed configuration passed file hashes and every other applicable
 check except the same `config-pins` defect. The rerun's original verdict
-is preserved. Verify that the coordinator extends the recorded disposition
-to this scope before dispatching its acceptance reviewer.
+is preserved. The coordinator extended the recorded disposition to this
+scope in `msg_e7e7cd83c31f` and required independent path verification.
 
 ## Strict JointAction build complete
 
@@ -75,6 +75,13 @@ The active hard proof worker is Codex gpt-6.3-astra medium, terminal
 GE-S2-covector and its provider, frozen link, and proof report. It was
 admitted in the shared checkout under GE-L2.5, and its proof is pending.
 There is one separate eligible proof assignment in the package.
+
+The active index acceptance reviewer is Antigravity Gemini 4 Neon medium,
+terminal `structworker_8eef8dde-1646-4bc9-b431-7efb7dd80e5d`, Task
+`task_ec8968b4e949`, Dispatch `ctx_e2f8c2e83136`. It reviews the complete
+definition GE-D2-index and both formalized index lemmas. Its unedited
+report will be `campaign/reviews/jacobi-index-acceptance.md` and the
+independent copy goes to intake. Its verdict is pending.
 
 No owner question is open. Candidate checks and source summaries are in
 `campaign/worker-reports/jacobi-index-transport-stage.md`. Use the claims
