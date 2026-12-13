@@ -196,3 +196,12 @@ GE-S3-cone and GE-L3.3 use coordinates of the pushforward pairing, including the
 | GE-S1-smooth | `extendTests` | [Main.lean](Main.lean) |
 
 GE-S1-disk is stated for a measurable framed domain with area-null frontier. Applying it to a smoothly bounded disk requires the boundary-null argument in its Proof (paper/sections/01-introduction.tex:47–53).
+
+## Closing
+
+| Node | Declaration | File |
+| --- | --- | --- |
+| GE-S1-approx | `approximate` | [Closing.lean](Closing.lean) |
+| GE-S1-directions | `denseDirections` | [Closing.lean](Closing.lean) |
+| GE-S1-jet | `jet` | [Closing.lean](Closing.lean) |
+| GE-S1-pullback | `pullback` | [Closing.lean](Closing.lean) |
