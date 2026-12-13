@@ -30,6 +30,10 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Content:** `GE-L2.3`, `GE-L2.4`, `GE-S2-covector`, `GE-L2.5` all PASS at candidate `b327dfe4e3940885075ef888f0ab36e5729f9fc9`; report `campaign/reviews/jacobi-remaining-theorem-statements.md` (uncommitted sha256 `723a9bfc177545a433dde8078fba389fc6b58e3c9e19cdb4af5224ede39744a3`).
   - **Checks:** `check-receipt` on `campaign/reviews/jacobi-remaining-theorem-statements.md`: `11 hash claims, 0 mismatches, 0 unchecked`.
   - **Action:** Forwarded to coordinator (`run:run_cef001381d97`) for freeze decision (no reply to reviewer).
+- **2026-12-13 `msg_504dd3a6caa1`** — From reviewer `ctx_602d5f6d18ac` (`structworker_6be4d417-e912-4c1a-be70-74c364c1d8c3`, `claude / claude-opus-5-5 / medium`), Subject: `Conclusion statement review copy: 8/8 PASS`.
+  - **Content:** `GE-S6-C`, `GE-S6-O`, `GE-S6-dense`, `GE-S6-glue`, `GE-S6-lower`, `GE-S6-sum`, `GE-S6-Hopf`, `GE-S6-flat` all PASS at candidate `941c8aa8205106fe10d12cd4b5041862db6586e2`; report `campaign/reviews/conclusion-eight-statements.md` (uncommitted sha256 `ff4ad3db1eb9e869d35cf9b7290ccee2a48b623e1229cca9758b2207c1d0235a`); non-blocking prose nits on `GE-S6-dense` and `GE-S6-Hopf`.
+  - **Checks:** `check-receipt` on `campaign/reviews/conclusion-eight-statements.md`: `17 hash claims, 0 mismatches, 0 unchecked`; `shasum -a 256` verified.
+  - **Action:** Forwarded to coordinator (`run:run_cef001381d97`) via `--type handoff` for freeze decisions (no reply to reviewer).
 
 ## Pending / Open Issues
 (None yet.)
