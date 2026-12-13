@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.admissibleClosedGraph
+lean_module: GrassmannianYangyang.Frozen.Paper.ClosedGraph
 ---
 
 # GE-S2-graph: Closed graph and compact fibres
@@ -37,7 +39,7 @@ Use [GE-S2-weak](GE-S2-weak.md), [GE-S2-cont](GE-S2-cont.md) for this implicatio
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Frozen candidate `GrassmannianYangyang.admissibleClosedGraph` in `GrassmannianYangyang.Frozen.Paper.ClosedGraph`. Strict library implementation stating closedness of the reference admissible graph and compactness of both reference and intrinsic admissible fibres.
 
 - Import `GrassmannianEquidistribution.admissible_closed_graph` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Proof.lean:43` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.reference_closed_graph` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Reference.lean:87` at `836d63c`.

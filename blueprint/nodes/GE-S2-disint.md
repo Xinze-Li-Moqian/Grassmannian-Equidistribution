@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.disintegrationAdmissible
+lean_module: GrassmannianYangyang.Frozen.Paper.Disintegration
 ---
 
 # GE-S2-disint: Disintegration with antipodal conditionals
@@ -37,9 +39,10 @@ The source argument is located at paper/sections/02-preliminaries.tex:106-117.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Frozen candidate `GrassmannianYangyang.disintegrationAdmissible` in `GrassmannianYangyang.Frozen.Paper.Disintegration`. Strict library implementation exposing an existential Markov kernel over normalized area with integral disintegration, area-a.e. reversal invariance, and fibre/support concentration.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.disintegrate_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Disintegration/Proof.lean:46` at `836d63c`.
+- Import `GrassmannianEquidistribution.SmoothMetric.integral_disintegrate_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Disintegration/Proof.lean:52` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.conditional_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Disintegration/Proof.lean:61` at `836d63c`.
 
 ## Open issues

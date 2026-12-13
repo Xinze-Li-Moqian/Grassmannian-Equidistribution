@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.liouvilleMemAdmissible
+lean_module: GrassmannianYangyang.Frozen.Paper.LiouvilleAdmissible
 ---
 
 # GE-S2-liouville: Liouville membership without orientability
@@ -37,7 +39,7 @@ Use [GE-X-liouville](GE-X-liouville.md), [GE-L2.2](GE-L2.2.md) for this implicat
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
+Frozen candidate `GrassmannianYangyang.liouvilleMemAdmissible` in `GrassmannianYangyang.Frozen.Paper.LiouvilleAdmissible`. Relative to registered literature inputs (`GE-X-liouville`) and `GE-L2.2`.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.liouville_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Invariance.lean:37` at `836d63c`.
 - Adapt `ExternalInputs.liouville_mem` from `formalization/ExternalInputs/SupportApplications.lean:29` at `836d63c`.

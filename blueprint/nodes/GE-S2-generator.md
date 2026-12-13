@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.generatorInvariance
+lean_module: GrassmannianYangyang.Frozen.Paper.GeneratorInvariance
 ---
 
 # GE-S2-generator: Infinitesimal invariance criterion
@@ -41,8 +43,9 @@ The source argument is located at overleaf/sections/02-preliminaries.tex:141-144
 
 ## Lean correspondence
 
-Partial. The cited declarations cover ingredients only.
+Frozen candidate `GrassmannianYangyang.generatorInvariance` in `GrassmannianYangyang.Frozen.Paper.GeneratorInvariance`. States both the orientation-free infinitesimal invariance equivalence for finite Borel measures on `UnitSphere g` (testing on restrictions of `C^∞` functions on `TangentBundle`) and the commit `59d0375b9` uniform-limit clause on `UnitSphere r` (with integrability of `X_n φ` against `ν_n` to prevent `integral_undef` vacuity). Partial upstream ingredients only; converse and limit clause will be proved in `GrassmannianYangyang`.
 
+- Adapt `GrassmannianEquidistribution.integral_generator_eq_zero` from `formalization/GrassmannianEquidistribution/Dynamics/Flow/Generator.lean:25` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.Surface.integral_flowDerivative_zero` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Generator.lean:72` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.continuous_metricSpray` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/MetricDependence.lean:91` at `836d63c`.
 

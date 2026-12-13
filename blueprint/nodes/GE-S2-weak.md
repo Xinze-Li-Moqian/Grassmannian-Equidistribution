@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.weakLimitsInvariant
+lean_module: GrassmannianYangyang.Frozen.Paper.WeakLimits
 ---
 
 # GE-S2-weak: Projection and invariance under weak limits
@@ -37,7 +39,7 @@ The source argument is located at paper/sections/02-preliminaries.tex:14-24.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Frozen candidate `GrassmannianYangyang.weakLimitsInvariant` in `GrassmannianYangyang.Frozen.Paper.WeakLimits`. Strict library implementation, with footpoint projection unconditional and geodesic-flow invariance and reversal invariance separated as independent implications.
 
 - Import `GrassmannianEquidistribution.weak_limits_invariant` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Proof.lean:27` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.weak_limit_varying_metric` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Reference.lean:106` at `836d63c`.

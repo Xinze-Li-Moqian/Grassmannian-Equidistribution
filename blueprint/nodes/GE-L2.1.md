@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.lemma21WeakLimitsClosedGraph
+lean_module: GrassmannianYangyang.Frozen.Paper.Lemma21
 ---
 
 # GE-L2.1: Lemma 2.1 · Weak limits and closed graph
@@ -43,7 +45,7 @@ Use [GE-S2-weak](GE-S2-weak.md), [GE-S2-cont](GE-S2-cont.md), [GE-S2-graph](GE-S
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
+Frozen candidate `GrassmannianYangyang.lemma21WeakLimitsClosedGraph` in `GrassmannianYangyang.Frozen.Paper.Lemma21`. Relative to registered literature inputs (`GE-X-liouville`, via `GE-S2-liouville`). Combines weak limits of invariant finite measures, weak continuity of radial Liouville probability, compactness and Liouville membership of every reference admissible fibre, and closedness of the admissible graph.
 
 - Import `GrassmannianEquidistribution.weak_limits_invariant` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Proof.lean:27` at `836d63c`.
 - Import `GrassmannianEquidistribution.admissible_closed_graph` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Proof.lean:43` at `836d63c`.

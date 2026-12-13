@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.weakContinuityMeasures
+lean_module: GrassmannianYangyang.Frozen.Paper.WeakContinuity
 ---
 
 # GE-S2-cont: Weak continuity of area and Liouville laws
@@ -39,11 +41,13 @@ The source argument is located at paper/sections/02-preliminaries.tex:4-9.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Frozen candidate `GrassmannianYangyang.weakContinuityMeasures` in `GrassmannianYangyang.Frozen.Paper.WeakContinuity`. Strict library implementation for area, normalized area, radial Liouville continuity, joint radial-flow continuity, and geodesic spray continuity in the smooth metric topology.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.continuous_liouville_reference` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Liouville.lean:88` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.continuous_area` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Area.lean:47` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.continuous_areaProbability` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Area.lean:57` at `836d63c`.
+- Import `GrassmannianEquidistribution.SmoothMetric.continuous_radialFlow` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/RadialFlow.lean:53` at `836d63c`.
+- Import `GrassmannianEquidistribution.continuous_metricSpray` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/MetricDependence.lean:91` at `836d63c`.
 
 ## Open issues
 
