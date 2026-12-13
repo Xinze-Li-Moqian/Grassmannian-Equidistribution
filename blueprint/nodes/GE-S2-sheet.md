@@ -71,3 +71,4 @@ Frozen candidate `GrassmannianYangyang.orientationSheetLift` in `GrassmannianYan
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_91f5356f21ee | scope: statement | verdict: pass | campaign/reviews/measures-statement-v1-batch2.md
+- 2026-12-13 | reviewer: ctx_640927fc2069 | scope: acceptance | verdict: pass | campaign/reviews/measures-acceptance-v1-cover.md
