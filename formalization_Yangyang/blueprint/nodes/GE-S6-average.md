@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: routine
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.weightedLimit
+lean_module: GrassmannianYangyang.Frozen.Paper.WeightedLimit
 ---
 
 # GE-S6-average: Positive weighted averages preserve limits
@@ -31,7 +33,9 @@ Outline. Apply the positive-weight little-o summation argument to ℓⱼ(aⱼ−
 
 Strict library implementation for the indicated claim or its stated specialization.
 
-Proposed pilot interface with open Filter and open scoped Topology.
+Frozen candidate `GrassmannianYangyang.weightedLimit` in
+`GrassmannianYangyang.Frozen.Paper.WeightedLimit`, with `open Filter` and
+`open scoped Topology`.
 
 ```lean
 theorem weightedLimit {ℓ a : ℕ → ℝ} {L : ℝ}
