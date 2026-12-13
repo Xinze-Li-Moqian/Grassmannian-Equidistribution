@@ -14,6 +14,7 @@ ml: []
 lean_target: GrassmannianYangyang.normalIndex
 lean_module: GrassmannianYangyang.Frozen.Paper.NormalIndex
 lean_fingerprint: n1:0000000042ea1da4:000000004f1d4f49
+layer: paper
 ---
 
 # GE-D2-index: Compact index variation
