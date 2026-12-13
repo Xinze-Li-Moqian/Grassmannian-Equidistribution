@@ -18,9 +18,11 @@ external: true
 
 ## Statement
 
-[Contreras, Annals 172 (2010), Theorem C(i), pp. 764, 769–770](https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n2-p01-p.pdf#page=11)
+[Contreras, Annals 172 (2010), Theorem C(i), pp. 764, 768–770](https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n2-p01-p.pdf#page=11)
 
 > “Let $G_0$ be the set of $C^4$ riemannian metrics on $M$ such that • The $k$-jet of the Poincaré map of every closed geodesic of $g$ (and its multiples) belongs to $Q$. • All heteroclinic points of hyperbolic closed geodesics of $g$ are transversal. Then (i) $G_0$ contains a residual set in $R^k(M)$ for all $k\ge4$.”
+
+**Reading of the printed jet order.** The “k-jet” in Theorem C(i) on p. 770 means membership after truncation to the 3-jet. The projection by truncation is described on [p. 768](https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n2-p01-p.pdf#page=9), and Q is defined in the symplectic 3-jet space on pp. 769–770. This is the reading in paper/sections/02-preliminaries.tex:148–155.
 
 Let M be a closed smooth manifold of dimension n+1≥2. For every regularity k∈{4,5,…,∞}, in the Cᵏ topology on Rᵏ(M) there is a residual subset such that for every metric in it, every closed geodesic and every positive multiple has Poincaré 3-jet in Q, and every intersection of the weak stable and unstable manifolds of hyperbolic closed orbits is transverse.
 
@@ -68,6 +70,6 @@ def External.Contreras : Prop :=
 
 ## Open issues
 
-Page 770 prints k-jet although Q is defined in the space of 3-jets and C⁴ metrics need only give C³ returns. Read membership via truncation to order three, consistent with the proof on p. 770 and the smooth case on p. 764. Confirm this reading in statement review.
+- [note] For a C⁴ metric the return need only be C³. Use its 3-jet directly. For higher regularity the projection on p. 768 discards higher orders. The smooth topology case is explicit on p. 764.
 
 ## Review log
