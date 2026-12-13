@@ -1,4 +1,12 @@
-# Coordinator checkpoint: Theorem 1.1 campaign (handover to the chat coordinator, 2026-12-13 ~17:05 EST)
+# Coordinator checkpoint: Theorem 1.1 campaign
+
+## Update 2026-12-13 ~17:08 EST (chat coordinator)
+The chat coordinator now holds run_cef001381d97; the terminal coordinator has stopped. See the hand-written notes in
+campaign/STATUS.md for this session's freezes, the adopted orchestrator drafts, the open owner question q1213-170556
+(geometry lead close and free slot) and what is in flight. The text below is the earlier handover and is partly superseded
+(geometry is complete; the six definitions and GE-D2-index are done).
+
+# (earlier) Coordinator checkpoint: Theorem 1.1 campaign (handover to the chat coordinator, 2026-12-13 ~17:05 EST)
 
 Written by the terminal coordinator (Claude Opus 5.5 medium, terminal term_d88376a5-96ca-4418-b300-bb3786eeaae5), which
 coordinated from about 16:30 EST. Owner decision (recorded): the coordinator moves to an Orca chat ("coordinator要用chat";
