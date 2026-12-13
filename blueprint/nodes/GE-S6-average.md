@@ -1,7 +1,7 @@
 ---
 id: GE-S6-average
 kind: step
-status: formalized
+status: accepted
 source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:29-34"
 package: conclusion
 statement_inputs: []
@@ -85,3 +85,4 @@ The frozen declaration applies the provider to its three explicit hypotheses.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_e8516d19bcfd | scope: statement | verdict: pass | campaign/reviews/pilot-GE-S6-average-statement-review.md
+- 2026-12-13 | reviewer: ctx_e9d0dea4e57a | scope: acceptance | verdict: pass | campaign/reviews/GE-S6-average-acceptance.md

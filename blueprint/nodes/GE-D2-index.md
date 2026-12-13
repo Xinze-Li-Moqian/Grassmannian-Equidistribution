@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.normalIndex
+lean_module: GrassmannianYangyang.Frozen.Paper.NormalIndex
 ---
 
 # GE-D2-index: Compact index variation
