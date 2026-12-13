@@ -31,7 +31,9 @@ See [GE-D4-curve](GE-D4-curve.md), [GE-D2-cover](GE-D2-cover.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:31–57).
+Outline. Transverse boxes identify local transverse measures with restrictions of the invariant measure on the line space. Partitions of unity on compact supports therefore identify the weak transverse and vague topologies. Take a compact exhaustion of the locally compact second countable line space and countably many uniformly dense tests on each compact support, including cutoffs equal to one on successive compact sets. By Prop. 4.4 choose a positive multiple of one closed curve matching the first n tests within 1/n. The cutoffs give local mass bounds, so uniform approximation gives convergence on every compactly supported test.
+
+Reference argument (paper/sections/04-currents.tex:31–57).
 
 ~~~tex
 For clarity, these two facts pass to a nonorientable $M$ as follows.

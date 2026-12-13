@@ -31,7 +31,9 @@ See [GE-D4-intersection](GE-D4-intersection.md), [GE-D2-cover](GE-D2-cover.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:31–57).
+Outline. Sending linked hyperbolic lines to their unique crossing and ordered tangent lines gives a deck-equivariant homeomorphism, with inverse given by the complete geodesics through these directions. In lifted transverse boxes the product measure on endpoint pairs is the transverse product of Prop. 4.5, p. 8. Partition into countably many disjoint Borel pieces subordinate to these boxes and use GE-S4-domain to descend. Thus the two pairings agree, including both orders of a self-crossing.
+
+Reference argument (paper/sections/04-currents.tex:31–57).
 
 ~~~tex
 For clarity, these two facts pass to a nonorientable $M$ as follows.
