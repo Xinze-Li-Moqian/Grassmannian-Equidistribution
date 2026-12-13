@@ -17,7 +17,7 @@
     "math_orchestrator": {
       "agent": "codex",
       "model": "gpt-6.3-astra",
-      "effort": "high"
+      "effort": "medium"
     },
     "coordinator_assistant": null,
     "coordinator_review_assistant": null,
