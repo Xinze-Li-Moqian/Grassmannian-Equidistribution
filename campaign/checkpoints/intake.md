@@ -72,6 +72,7 @@
 - Processed `msg_df6c123ed42b` (coordinator decided Option B on `GE-X-symplecticReturn`): removed `msg_e3ce9d39eb2c` from queue (4 open items remain).
 - Processed `msg_6ab4590842ee` (coordinator relayed `measures` lead release/reassignment to owner `q1213-183840`): removed `msg_753539f783af` from coordinator queue (3 open items remain).
 - Processed `msg_2e54f916e9b4` (`Special Lean drafts` at `77d93b07e`): logged for digest.
+- Processed `msg_9b4c7250d439` (`GE-D2-KS` PASS, `GE-D2-jet` FAIL, `ctx_fcb2a0432fd8`): `check-receipt` `4/4 ok`, sha256 verified, queued `GE-D2-KS` #3 (shifting `msg_13b8ee0b58c0 (2)` to #4), forwarded to coordinator & review assistant, and sent `GE-D2-jet` FAIL to `dynamics` lead.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
