@@ -1,7 +1,7 @@
 ---
 id: GE-D5-conformal
 kind: definition
-status: scaffold
+status: statement-specified
 source: "§5 sec:selection (overleaf/sections/05-selection.tex:1) · overleaf/sections/05-selection.tex:19-19 · paper/sections/05-selection.tex:105-109"
 package: geodesics
 statement_inputs: [GE-D1-metric]
@@ -19,7 +19,11 @@ ml: []
 
 For finitely many smooth real tests fᵢ set g_t = exp(2Σ tᵢ fᵢ)g. The exponent for length is half the metric exponent.
 
+Here t ranges over ℝᵏ, k≥1. In particular |v|_{g_t}=exp(Σᵢtᵢfᵢ(x))|v|_g for v∈T_xM.
+
 ## Conventions
+
+Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
 

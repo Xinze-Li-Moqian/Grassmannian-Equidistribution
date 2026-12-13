@@ -1,7 +1,7 @@
 ---
 id: GE-S5-self
 kind: step
-status: scaffold
+status: statement-specified
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:50-56"
 package: geodesics
 statement_inputs: [GE-D1-orbit, GE-D1-line]
@@ -19,7 +19,11 @@ ml: []
 
 Coincident unit tangents give a shorter period and opposite tangents force zero midpoint velocity. Local embeddedness excludes the diagonal, so compactness and transverse isolation give finite self-pairs.
 
+For every primitive closed unit geodesic the off-diagonal self-pairs modulo T₀ form a finite set, each with distinct tangent lines.
+
 ## Conventions
+
+Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
 
@@ -27,7 +31,9 @@ See [GE-D1-orbit](GE-D1-orbit.md), [GE-D1-line](GE-D1-line.md).
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/05-selection.tex:50-56. Expansion is pending.
+Outline. A common velocity gives a smaller period by flow uniqueness. Opposite velocities force equal opposite velocities at the midpoint. Transverse intersections are isolated and compactness with local embedding excludes accumulation at the diagonal.
+
+The source argument is located at paper/sections/05-selection.tex:50-56.
 
 ## Lean correspondence
 

@@ -1,7 +1,7 @@
 ---
 id: GE-D5-class
 kind: definition
-status: scaffold
+status: statement-specified
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · overleaf/sections/05-selection.tex:3-4 · paper/sections/04-currents.tex:24-26 · paper/sections/05-selection.tex:3-7"
 package: geodesics
 statement_inputs: [GE-D1-orbit, GE-D1-base]
@@ -19,7 +19,13 @@ ml: []
 
 Represent a class by monodromy δ with arbitrary initial lift. Allow δ or its inverse when comparing. Parametrize one entire marked period over [0,1] without division by its multiplicity.
 
+For a loop c choose a lift c̃ and let c̃(1)=δc̃(0). Its unoriented free class is the conjugacy class of δ modulo inversion. Nontrivial means δ≠1.
+
 ## Conventions
+
+Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
+
+Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
 

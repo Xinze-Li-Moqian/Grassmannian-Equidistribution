@@ -1,7 +1,7 @@
 ---
 id: GE-S5-exist
 kind: step
-status: scaffold
+status: statement-specified
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:33-39"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-metric]
@@ -19,7 +19,11 @@ ml: []
 
 Every nontrivial class at a compact connected metric has a closed geodesic representative. A shortest deck displacement yields a minimizing segment with no corner at the seam.
 
+Equivalently, the infimum of lengths in each such class is attained by a nonconstant smooth closed geodesic.
+
 ## Conventions
+
+Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
 
@@ -27,7 +31,9 @@ See [GE-D5-class](GE-D5-class.md), [GE-D1-metric](GE-D1-metric.md).
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/05-selection.tex:33-39. Expansion is pending.
+Outline. Take a constant-speed minimizing sequence and extract a uniform limit by compactness. Short joining segments preserve the class, lower semicontinuity gives minimality, and local shortening across every point including the seam gives a geodesic after arclength parametrization.
+
+The source argument is located at paper/sections/05-selection.tex:33-39.
 
 ## Lean correspondence
 

@@ -1,7 +1,7 @@
 ---
 id: GE-S5-displacement
 kind: step
-status: scaffold
+status: statement-specified
 source: "§5 lem:minimizing (overleaf/sections/05-selection.tex:6) · paper/sections/05-selection.tex:18-24"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-region]
@@ -19,7 +19,11 @@ ml: []
 
 The axis gives nT≤2d(x,y)+nB for each n>0 by concatenating translates. Let n tend to infinity to obtain T≤B with no orientability or primitivity restriction.
 
+Here g∈N, x lies on the axis, y starts the lifted competitor of length B, and distance is for the lifted metric.
+
 ## Conventions
+
+Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
 
@@ -27,7 +31,9 @@ See [GE-D5-class](GE-D5-class.md), [GE-D1-region](GE-D1-region.md).
 
 ## Proof
 
-Outline. Use [GE-S5-axis](GE-S5-axis.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:18-24.
+Outline. Connect x to y, run n translates and return from δⁿy to δⁿx. The two connectors have equal length because δ is an isometry.
+
+Use [GE-S5-axis](GE-S5-axis.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:18-24.
 
 ## Lean correspondence
 

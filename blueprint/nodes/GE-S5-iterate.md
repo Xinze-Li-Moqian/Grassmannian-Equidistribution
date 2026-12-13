@@ -1,7 +1,7 @@
 ---
 id: GE-S5-iterate
 kind: step
-status: scaffold
+status: statement-specified
 source: "Contreras–Mazzucchelli arXiv 2407.02995v2 App. A.1 p. 15 · Contreras–Paternain §4 Thm. 4.1 proof and Cor. 4.2 pp. 14–25 · Contreras §2 pp. 766–767 · replaces paper 5:62–95 (paper/sections/05-selection.tex:62-95)"
 package: geodesics
 statement_inputs: [GE-D2-return, GE-D1-region, GE-D1-metric]
@@ -19,7 +19,11 @@ ml: []
 
 For a metric in the smooth interior of the no-conjugate-points locus, write the given period as a positive multiple of its primitive period. Hyperbolicity passes to all powers and excludes multiplier one.
 
+Thus for each z and marked T=nT₀, n≥1, the transverse derivative has no eigenvalue of modulus one.
+
 ## Conventions
+
+Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
 
@@ -27,7 +31,9 @@ See [GE-D2-return](GE-D2-return.md), [GE-D1-region](GE-D1-region.md), [GE-D1-met
 
 ## Proof
 
-Outline. Use the prime hyperbolicity result and the return power formula. The reference proves the nondegeneracy conclusion by a different periodic-index argument.
+Outline. The period subgroup is closed and discrete by a flow box. Compose the prime section germ n times. Its derivative is the nth power, with eigenvalues λⁿ of modulus different from one.
+
+Use the prime hyperbolicity result and the return power formula. The reference proves the nondegeneracy conclusion by a different periodic-index argument.
 
 ## Lean correspondence
 

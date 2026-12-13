@@ -1,7 +1,7 @@
 ---
 id: GE-S5-shrink
 kind: step
-status: scaffold
+status: statement-specified
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:41-48"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-region, GE-D5-conformal]
@@ -19,7 +19,11 @@ ml: []
 
 At a metric in O two representatives have equal periods and traces. A nonnegative bump away from the second trace would shorten the first in the same class while preserving the second.
 
+Both representatives are unit-speed and belong to the same nontrivial free class.
+
 ## Conventions
+
+Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
 
@@ -27,7 +31,9 @@ See [GE-D5-class](GE-D5-class.md), [GE-D1-region](GE-D1-region.md), [GE-D5-confo
 
 ## Proof
 
-Outline. Use [GE-L5.1](GE-L5.1.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:41-48.
+Outline. Apply minimality twice. If traces differ choose f≥0 supported off the second trace and positive on part of the first. For small ε>0, exp(−2εf)g stays in O and preserves the second geodesic while strictly shortening the competitor.
+
+Use [GE-L5.1](GE-L5.1.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:41-48.
 
 ## Lean correspondence
 

@@ -1,7 +1,7 @@
 ---
 id: GE-S5-Fermi
 kind: step
-status: scaffold
+status: statement-specified
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:62-76"
 package: geodesics
 statement_inputs: [GE-D1-region, GE-D5-conformal]
@@ -19,7 +19,11 @@ ml: []
 
 On an isolated arc choose f=−r²χ(s)/2 near the trace, extended by cutoffs. The metric exp(2εf)g preserves speed and connection along the curve and increases curvature by εχ there.
 
+Here χ≥0 is smooth, nonzero and compactly supported inside the arc, Δ=div grad, and χ is zero on the rest of the trace. The formula holds for every sufficiently small ε>0.
+
 ## Conventions
+
+Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
 Alternative manuscript route for Lemma 5.2 only. The chosen proof uses the prime return argument.
 
@@ -29,7 +33,9 @@ See [GE-D1-region](GE-D1-region.md), [GE-D5-conformal](GE-D5-conformal.md).
 
 ## Proof
 
-Outline. Use [GE-S5-self](GE-S5-self.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:62-76.
+Outline. Multiply by a normal cutoff equal to one near r=0. On the trace f=df=0 and Δf=−χ. Substitute into K_new=e^(−2εf)(K_g−εΔf) and the conformal connection formula.
+
+Use [GE-S5-self](GE-S5-self.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:62-76.
 
 ## Lean correspondence
 

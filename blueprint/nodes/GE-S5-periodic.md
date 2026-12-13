@@ -1,10 +1,10 @@
 ---
 id: GE-S5-periodic
 kind: step
-status: scaffold
+status: statement-specified
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:78-95"
 package: geodesics
-statement_inputs: [GE-D2-return, GE-D1-region]
+statement_inputs: [GE-D2-return, GE-D1-region, GE-D5-conformal, GE-D1-jacobi]
 proof_inputs: [GE-S5-Fermi, GE-L5.1]
 owner: unassigned
 interface_version: 1
@@ -19,7 +19,11 @@ ml: []
 
 A degenerate iterate has a nonzero periodic normal Jacobi field. Cancellation also holds for antiperiodic scalar coefficients on a one-sided loop. The bumped periodic index is −ε∫χ‖J‖²<0, contradicting minimality.
 
+In particular, no marked orbit at g∈O admits a fixed nonzero transverse vector. This is the alternative manuscript argument.
+
 ## Conventions
+
+Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
 Alternative manuscript route for Lemma 5.2 only. The chosen proof uses the prime return argument.
 
@@ -29,7 +33,9 @@ See [GE-D2-return](GE-D2-return.md), [GE-D1-region](GE-D1-region.md).
 
 ## Proof
 
-Outline. Use [GE-S5-Fermi](GE-S5-Fermi.md), [GE-L5.1](GE-L5.1.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:78-95.
+Outline. Fixed data give a periodic normal Jacobi field with zero index by integration by parts. Both scalar boundary signs change together. The connection stays fixed after the bump and the curvature gain integrates strictly positively by ODE uniqueness. For small ε the metric remains in O, contradicting nonnegative second variation of a minimizer.
+
+Use [GE-S5-Fermi](GE-S5-Fermi.md), [GE-L5.1](GE-L5.1.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:78-95.
 
 ## Lean correspondence
 

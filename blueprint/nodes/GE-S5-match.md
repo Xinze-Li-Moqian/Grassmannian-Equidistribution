@@ -1,10 +1,10 @@
 ---
 id: GE-S5-match
 kind: step
-status: scaffold
+status: statement-specified
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:56-60"
 package: geodesics
-statement_inputs: [GE-D5-class, GE-D1-reverse]
+statement_inputs: [GE-D5-class, GE-D1-reverse, GE-D1-region]
 proof_inputs: [GE-S5-shrink, GE-S5-exist]
 owner: unassigned
 interface_version: 1
@@ -19,15 +19,21 @@ ml: []
 
 If the traces agree, compare short meetings in exponential coordinates and match velocities up to sign. Flow uniqueness gives the same orbit up to shift and reversal. Equal length fixes multiplicity.
 
+For every g∈O each nontrivial class therefore has exactly one unit-speed representative up to time shift and reversal, including the prescribed multiplicity.
+
 ## Conventions
+
+Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
 
-See [GE-D5-class](GE-D5-class.md), [GE-D1-reverse](GE-D1-reverse.md).
+See [GE-D5-class](GE-D5-class.md), [GE-D1-reverse, GE-D1-region](GE-D1-reverse.md).
 
 ## Proof
 
-Outline. Use [GE-S5-shrink](GE-S5-shrink.md), [GE-S5-exist](GE-S5-exist.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:56-60.
+Outline. Take points approaching one point on a short embedded arc. Choose matching times on the second trace and extract a convergent subsequence modulo its period. Normalized secants in a chart limit to the same unoriented tangent on both curves.
+
+Use [GE-S5-shrink](GE-S5-shrink.md), [GE-S5-exist](GE-S5-exist.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:56-60.
 
 ## Lean correspondence
 

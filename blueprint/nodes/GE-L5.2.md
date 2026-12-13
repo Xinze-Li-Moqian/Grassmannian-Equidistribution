@@ -1,7 +1,7 @@
 ---
 id: GE-L5.2
 kind: lemma
-status: scaffold
+status: statement-specified
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · overleaf/sections/05-selection.tex:12-16 · paper/sections/05-selection.tex:27-95"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-region, GE-D2-return, GE-D1-metric]
@@ -25,13 +25,17 @@ The proposed library interface also gives this when the standing assumption χ(M
 
 ## Conventions
 
+Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
+
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
 
 See [GE-D5-class](GE-D5-class.md), [GE-D1-region](GE-D1-region.md), [GE-D2-return](GE-D2-return.md), [GE-D1-metric](GE-D1-metric.md).
 
 ## Proof
 
-Outline. Combine existence and trace matching with the hyperbolic prime and iterate argument. Apply the generalized assertion in §5 by keeping the same metric and class and dropping the unused Euler hypothesis.
+Outline. Minimize within the class. Equality of traces follows by conformal shortening and equality of periods by minimality. Match velocities up to sign, then use uniqueness of the geodesic equation. For nondegeneracy use the project replacement for lines 62–95. Every prime return is hyperbolic by real Green lines and the small return perturbation, so no positive power has eigenvalue one.
+
+Combine existence and trace matching with the hyperbolic prime and iterate argument. Apply the generalized assertion in §5 by keeping the same metric and class and dropping the unused Euler hypothesis.
 
 ## Lean correspondence
 
