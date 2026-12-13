@@ -1,6 +1,6 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-13T22:37:50+00:00",
+ "updated": "2026-12-13T22:39:39+00:00",
  "claims": [
   {
    "node": "GE-D2-cover",
@@ -133,6 +133,105 @@
    "since": "2026-12-13T22:20:23+00:00",
    "by": "orca_session_id:780e853f-3455-4584-9749-1917388ad04a",
    "note": "cross-package interface drafts from the readiness packets (coordinator assignment)"
+  },
+  {
+   "node": "GE-S6-C",
+   "claimant": "Conclusion lead",
+   "role": "lead",
+   "package": "conclusion",
+   "dispatch": "ctx_58bf1285d338",
+   "session": "",
+   "since": "2026-12-13T22:39:39+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "Frozen-statement proof expansions and eligible provider work"
+  },
+  {
+   "node": "GE-S6-Hopf",
+   "claimant": "Conclusion lead",
+   "role": "lead",
+   "package": "conclusion",
+   "dispatch": "ctx_58bf1285d338",
+   "session": "",
+   "since": "2026-12-13T22:39:39+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "Frozen-statement proof expansions and eligible provider work"
+  },
+  {
+   "node": "GE-S6-O",
+   "claimant": "Conclusion lead",
+   "role": "lead",
+   "package": "conclusion",
+   "dispatch": "ctx_58bf1285d338",
+   "session": "",
+   "since": "2026-12-13T22:39:39+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "Frozen-statement proof expansions and eligible provider work"
+  },
+  {
+   "node": "GE-S6-dense",
+   "claimant": "Conclusion lead",
+   "role": "lead",
+   "package": "conclusion",
+   "dispatch": "ctx_58bf1285d338",
+   "session": "",
+   "since": "2026-12-13T22:39:39+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "Frozen-statement proof expansions and eligible provider work"
+  },
+  {
+   "node": "GE-S6-empty",
+   "claimant": "Conclusion lead",
+   "role": "lead",
+   "package": "conclusion",
+   "dispatch": "ctx_58bf1285d338",
+   "session": "",
+   "since": "2026-12-13T22:39:39+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "Frozen-statement proof expansions and eligible provider work"
+  },
+  {
+   "node": "GE-S6-flat",
+   "claimant": "Conclusion lead",
+   "role": "lead",
+   "package": "conclusion",
+   "dispatch": "ctx_58bf1285d338",
+   "session": "",
+   "since": "2026-12-13T22:39:39+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "Frozen-statement proof expansions and eligible provider work"
+  },
+  {
+   "node": "GE-S6-glue",
+   "claimant": "Conclusion lead",
+   "role": "lead",
+   "package": "conclusion",
+   "dispatch": "ctx_58bf1285d338",
+   "session": "",
+   "since": "2026-12-13T22:39:39+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "Frozen-statement proof expansions and eligible provider work"
+  },
+  {
+   "node": "GE-S6-lower",
+   "claimant": "Conclusion lead",
+   "role": "lead",
+   "package": "conclusion",
+   "dispatch": "ctx_58bf1285d338",
+   "session": "",
+   "since": "2026-12-13T22:39:39+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "Frozen-statement proof expansions and eligible provider work"
+  },
+  {
+   "node": "GE-S6-sum",
+   "claimant": "Conclusion lead",
+   "role": "lead",
+   "package": "conclusion",
+   "dispatch": "ctx_58bf1285d338",
+   "session": "",
+   "since": "2026-12-13T22:39:39+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "Frozen-statement proof expansions and eligible provider work"
   }
  ]
 }
