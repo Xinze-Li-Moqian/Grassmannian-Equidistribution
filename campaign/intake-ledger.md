@@ -8,6 +8,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | msg_433917622c23 | jacobi | ready_for_review | GE-S2-frame, GE-S2-square, GE-S2-segment, GE-S2-persist, GE-S2-closed | 2026-12-13T22:48:02+00:00 | Acceptance PASS x5 (`ctx_92122155f376`, `campaign/reviews/jacobi-five-proofs-acceptance.md`); `jacobi` has no other running workers; forwarded to coordinator (`msg_bdae2ada4c83`) and review assistant (`msg_a6989dc44464`). |
 | 2 | L1158 | measures | ready_for_review | GE-S2-disint, GE-D2-cover | 2026-12-13T22:37:33+00:00 | Remaining open part of L1158 (`GE-L2.1` sketched at `dac2a7928`); both proved at `504771b4cb0f`, still `statement-frozen`; `measures` has active workers (`measures-statement-v1-batch2`, `measures-proof-cont-weak`). |
+| 3 | msg_e8d31eec260e | measures | ready_for_review | GE-S2-sheet, GE-L2.2 | 2026-12-13T22:50:21+00:00 | Statement review PASS x2 (`ctx_91f5356f21ee`, `campaign/reviews/measures-statement-v1-batch2.md`); `measures` has active worker (`measures-proof-cont-weak`); forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`dispatch:ctx_638567d05962`). |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -49,6 +50,10 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Content:** `GE-S2-frame`, `GE-S2-square`, `GE-S2-persist` (unconditional) and `GE-S2-segment`, `GE-S2-closed` (conditional on `GE-X-morseIndex`) all PASS at `307aca5e53b72690c4779364d31c1519d015bc28`; manifest `campaign/reviews/jacobi-integration.json` (`a73938a6e907`, `config-pins` checker defect independently verified); report `campaign/reviews/jacobi-five-proofs-acceptance.md` (uncommitted sha256 `c80f6fdfe7e531b6eadcb79a5dbaa7b7d5d84e26e8ba5bbe1e99a9073667119b`).
   - **Checks:** `check-receipt` on `campaign/reviews/jacobi-five-proofs-acceptance.md`: `22 hash claims, 1 mismatches, 1 unchecked` (line 38 false-positive mismatch from commit hash `307aca5e53b7` on same line as matching `dcdb6a7a...`; line 123 short path `Frozen/Paper/MorseIndex.lean 15d9a948` matched on line 35); `shasum -a 256` verified.
   - **Action:** Queued #1 (`ready_for_review`, `jacobi` has no other running workers) and forwarded to coordinator (`msg_bdae2ada4c83`) and review assistant (`msg_a6989dc44464`) (no reply to reviewer).
+- **2026-12-13 `msg_e8d31eec260e`** — From reviewer `ctx_91f5356f21ee` (`structworker_3a3a96c9-2690-4305-9342-64408a64aaf8`, `claude / claude-opus-5-5 / medium`), Subject: `measures-statement-v1-batch2 report copy: GE-S2-sheet PASS, GE-L2.2 PASS`.
+  - **Content:** `GE-S2-sheet` and `GE-L2.2` both PASS at `504771b4cb0f7b0666c66f3cd1cdea07378344ae`; report `campaign/reviews/measures-statement-v1-batch2.md` (uncommitted sha256 `84ddf767af9ffcdfd98ff221c3991b66f5fc9f15ceb09b49f1aa90eea528a6b0`); non-blocking note on omitted nonorientability/connectedness.
+  - **Checks:** `check-receipt` on `campaign/reviews/measures-statement-v1-batch2.md`: `7 hash claims, 0 mismatches, 0 unchecked`; `shasum -a 256` verified.
+  - **Action:** Queued #3 (`ready_for_review`) and forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`dispatch:ctx_638567d05962`) (no reply to reviewer).
 
 ## Pending / Open Issues
 (None yet.)

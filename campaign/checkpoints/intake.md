@@ -16,6 +16,7 @@
 - Processed `msg_85d03ac6b77d` (`[owner] Interim request queue`): seeded `## Queue (coordinator, in order)` at top of `campaign/intake-ledger.md` from `events.jsonl` since `21:50` UTC (1 open item: `L1158` `measures` `ready_for_review` `GE-S2-disint, GE-D2-cover`); verified review assistant latest dispatch `ctx_638567d05962`.
 - Processed `msg_24f7593bcfdc` (`Five Jacobi proofs in acceptance review`): logged for digest.
 - Processed `msg_433917622c23` (`jacobi` 5-proof acceptance review PASS x5): ran `check-receipt` (`22 hash claims, 1 mismatches, 1 unchecked` — line 38 false-positive commit-hash match, line 123 short path, all real hashes verified) and `shasum -a 256`; queued #1 in `## Queue (coordinator, in order)` and forwarded to coordinator (`msg_bdae2ada4c83`) and review assistant (`msg_a6989dc44464`).
+- Processed `msg_e8d31eec260e` (`measures` batch-2 statement review PASS x2: `GE-S2-sheet`, `GE-L2.2`): ran `check-receipt` (`7 hash claims, 0 mismatches, 0 unchecked`) and `shasum -a 256`; queued #3 in `## Queue (coordinator, in order)` and forwarded to coordinator and review assistant (`dispatch:ctx_638567d05962`).
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
