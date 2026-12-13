@@ -23,6 +23,8 @@ For every integer m≥0 convergence of the mth angular derivative of the kernel 
 
 ## Conventions
 
+Write z=r exp(i(θ−φ)), K=(1+z)/(1−z). For each m≥0 the asserted limit is (iz∂_z)^m K evaluated at z=exp(i(θ−φ)).
+
 Write X for the geodesic generator, H=[V,X], η±=(X∓iH)/2. In the measure construction a_k(x)=∫e^(−ikφ)dμ_x(φ) and F=1+2∑_{k≥1}μ_k. The reference edition denotes the positive sum alone by u. Analytic wavefront statements use the negative Fourier phase.
 
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.
@@ -31,7 +33,9 @@ See [GE-D2-mode](GE-D2-mode.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:22–50).
+Outline. On [0,1]×J′×(circle∖J), 1−z never vanishes. Induction gives a polynomial numerator over (1−z)^(m+1) for the mth derivative. Uniform continuity on this compact product gives uniform convergence at r=1 separately for every m. The empty product case is vacuous.
+
+Reference argument (paper/sections/03-conjugate-points.tex:22–50).
 
 ~~~tex
 Around any such point take a product chart $U\times J$ in this
@@ -76,6 +80,6 @@ Partial. The cited declarations cover ingredients only.
 
 ## Open issues
 
-- [doubt] Check the full all-derivatives assertion separately from the first derivative needed in §3.
+None at statement level. The proof obligations above remain.
 
 ## Review log

@@ -43,6 +43,8 @@ then $\mathrm{WF}_A(u)$ lies in the zero set of the principal symbol of $P$
 
 ## Conventions
 
+SW arXiv 2302.02709v2 p. 4 uses exp(−ix·ξ). A fixed Fourier normalization factor is absorbed into C. Use the bounded compactly supported sequence of Prop. B.2 p. 33 as in GE-D2-wave, with scalar absolute value.
+
 Write X for the geodesic generator, H=[V,X], η±=(X∓iH)/2. In the measure construction a_k(x)=∫e^(−ikφ)dμ_x(φ) and F=1+2∑_{k≥1}μ_k. The reference edition denotes the positive sum alone by u. Analytic wavefront statements use the negative Fourier phase.
 
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.
@@ -51,7 +53,9 @@ See [GE-D2-wave](GE-D2-wave.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/02-preliminaries.tex:249–265).
+Outline. Apply GE-X-swCriterion locally. For the final clause use GE-X-swOperator (Appendix C p. 35) with f=0. The zero sequence witnesses empty wavefront of zero. Thus only the principal-symbol zero set remains for every analytic-coefficient operator. Analytic regularity and coordinate covariance use GE-S2-WF-local and GE-S2-WF-map.
+
+Reference argument (paper/sections/02-preliminaries.tex:249–265).
 
 ~~~tex
 For the analytic part of the argument we use the analytic wavefront
@@ -85,6 +89,6 @@ Partial. The cited declarations cover ingredients only.
 
 ## Open issues
 
-- [doubt] Verify the general analytic operator and wavefront convention against GE-X-swOperator and GE-X-swCriterion. The strict vector-field proof suffices for transport alone.
+The general operator clause depends on the external operator rule. The transport specialization alone does not prove it.
 
 ## Review log

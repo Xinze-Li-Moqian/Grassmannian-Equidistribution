@@ -36,6 +36,8 @@ at $r=1$ uniformly for $\theta\in J'$ and $\phi\notin J$.
 
 ## Conventions
 
+Choose a single probability kernel version and discard one exceptional base set for its normalization, its countably many mode identities and the given gap. No base derivatives are claimed.
+
 Write X for the geodesic generator, H=[V,X], η±=(X∓iH)/2. In the measure construction a_k(x)=∫e^(−ikφ)dμ_x(φ) and F=1+2∑_{k≥1}μ_k. The reference edition denotes the positive sum alone by u. Analytic wavefront statements use the negative Fourier phase.
 
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.
@@ -44,7 +46,9 @@ See [GE-D2-mode](GE-D2-mode.md), [GE-D1-admissible](GE-D1-admissible.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:22–50).
+Outline. On this full-measure set geometric summation works for every r and θ. GE-S2-abel gives the distributional limit. For each fixed m use GE-S2-gap uniformly before integrating against the probability supported outside J. Its supremum bound also bounds the error after integration, independently of the basepoint.
+
+Reference argument (paper/sections/03-conjugate-points.tex:22–50).
 
 ~~~tex
 Around any such point take a product chart $U\times J$ in this
@@ -91,6 +95,6 @@ Partial. The cited declarations cover ingredients only.
 
 ## Open issues
 
-- [doubt] Reference eq:herglotz labels F=1+2u at P2:131–133. The actual kernel is at P3:24–30. Check all angular derivatives.
+The reference kernel formula is paper/sections/03-conjugate-points.tex:24–30. The earlier label refers only to the definition of F.
 
 ## Review log

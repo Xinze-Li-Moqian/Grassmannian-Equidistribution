@@ -23,6 +23,8 @@ For every scalar distribution u the transport equation is equivalent to η₊u_{
 
 ## Conventions
 
+With complex bilinear testing relative to Liouville probability, ⟨uₖ,φ⟩=⟨u,φ₋ₖ⟩. The formal transpose of each η± is −η± since X,V preserve Liouville and so does their bracket.
+
 Write X for the geodesic generator, H=[V,X], η±=(X∓iH)/2. In the measure construction a_k(x)=∫e^(−ikφ)dμ_x(φ) and F=1+2∑_{k≥1}μ_k. The reference edition denotes the positive sum alone by u. Analytic wavefront statements use the negative Fourier phase.
 
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.
@@ -31,7 +33,9 @@ See [GE-D2-mode](GE-D2-mode.md), [GE-D1-flow](GE-D1-flow.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/02-preliminaries.tex:89–100).
+Outline. GE-S2-frame gives [V,η±]=±iη±. On smooth tests this shifts each degree by ±1. Transpose against the opposite test degree to obtain (η±u)ₖ=η±(uₖ∓₁), using smooth Fourier convergence to project. Add the identities and use GE-X-blpExpansion for uniqueness of a distribution from all modes.
+
+Reference argument (paper/sections/02-preliminaries.tex:89–100).
 
 ~~~tex
 Write $\Omega_k=\ker(V-ik)$ for the space of $k$th fiber modes
@@ -61,6 +65,6 @@ Partial. The cited declarations cover ingredients only.
 
 ## Open issues
 
-- [doubt] The general mode recurrence needs its own interface. The positive-mode proof uses the registered Szegő specialization.
+The displayed projection identity is the general interface. The positive-mode Szegő argument remains a separate specialization.
 
 ## Review log
