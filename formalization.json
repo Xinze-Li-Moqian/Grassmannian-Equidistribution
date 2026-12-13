@@ -19,8 +19,34 @@
       "model": "gpt-6.3-astra",
       "effort": "medium"
     },
-    "coordinator_assistant": null,
-    "coordinator_review_assistant": null,
+    "coordinator_assistant": {
+      "pool": [
+        {
+          "agent": "codex",
+          "model": "gpt-6.3-astra",
+          "effort": "medium"
+        },
+        {
+          "agent": "antigravity",
+          "model": "gemini-4-neon-medium"
+        }
+      ],
+      "selection": "rotation"
+    },
+    "coordinator_review_assistant": {
+      "pool": [
+        {
+          "agent": "codex",
+          "model": "gpt-6.3-astra",
+          "effort": "medium"
+        },
+        {
+          "agent": "antigravity",
+          "model": "gemini-4-neon-medium"
+        }
+      ],
+      "selection": "rotation"
+    },
     "lead": {
       "pool": [
         {
