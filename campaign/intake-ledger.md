@@ -6,9 +6,9 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 
 | rank | event / msg | package | kind | nodes | age (UTC) | notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | L1348 | conclusion | blocker | GE-S6-glue, GE-S6-lower, GE-S6-dense, GE-S6-sum | 2026-12-13T23:02:45+00:00 | Bounded integration FAIL on `file-hashes` (pending shared config changes) + `config-pins` (Lake path-dependency checker defect). |
-| 2 | L1226 | conclusion | interface_change | GE-S6-hopfIndex | 2026-12-13T22:46:14+00:00 | Propose internal `GE-S6-hopfIndex` child for averaged index inequality of `GE-S6-Hopf`. |
-| 3 | msg_1eba545d6b80 | dynamics | question | GE-D2-return, GE-X-symplecticReturn, GE-X-contrerasOliveira | 2026-12-13T23:06:03+00:00 | Dynamics lead (`ctx_dad8d2deef0d`, 2 active prepare workers) asks: (1) `GE-D2-return` claim release timing after `021e731b6` review; (2) whether coordinator freezes external stubs or authorizes `dynamics` + Codex review. Forwarded to coordinator. |
+| 1 | msg_120b7bf7ebd8 / L1406 | jacobi | blocker | GE-D2-index, GE-L2.3, GE-L2.4 | 2026-12-13T23:11:36+00:00 | Acceptance review awaits `config-pins` checker-defect disposition (`campaign/reviews/jacobi-index-integration.json` at `ee8788a3a50f`, sha256 `56247b07...` verified); `jacobi` escalated via `msg_d0bcfb943dde`. |
+| 2 | msg_c7e71c8ce8eb / L1408 | dynamics | blocker | GE-S2-period (+ 9 dynamics nodes) | 2026-12-13T23:11:44+00:00 | Needs direct `statement_inputs` edges (`GE-S2-period` +`[GE-D1-flow, GE-D1-metric, GE-D1-sphere]` + 9 nodes); `check-receipt` found 63-hex typo on `dynamics-return-ks-jet-prepare.md` (notified lead & coordinator). |
+| 3 | L1226 | conclusion | interface_change | GE-S6-hopfIndex | 2026-12-13T22:46:14+00:00 | Propose internal `GE-S6-hopfIndex` child for averaged index inequality of `GE-S6-Hopf`. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -64,6 +64,15 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_bb209509a534`** — From `jacobi` lead (`ctx_ecf3b2e00f26` / `structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e`), Subject: `Jacobi covector proof worker admitted`.
   - **Content:** `GE-S2-covector` proof worker admitted under sketched `GE-L2.5` (`task_6af4fdf9001e` / `ctx_2bbd1a3d160b`, retained terminal `structworker_d70062aa-a4b0-4dba-af5b-e004fd800f90` in `run_ddd112c20fc9`).
   - **Action:** Logged for digest (routine status). Also removed completed queue items `L1332`, `L1342`, `L1343`, `L1344` after status promotions in `events.jsonl` `L1365`–`L1375`.
+- **2026-12-13 `msg_9ef2a616472f`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): answered `dynamics` lead directly on `msg_1eba545d6b80` (`GE-D2-return` released at `064fb594e`; `dynamics` prepares both external stubs). Removed `msg_1eba545d6b80` from queue (and removed `L1348` resolved at `L1388`).
+- **2026-12-13 `msg_508941ac3761` & `msg_120b7bf7ebd8`** — From `jacobi` lead (`ctx_ecf3b2e00f26` / `structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e`), Subject: `Intake copy: Jacobi index acceptance blocker`.
+  - **Content:** `GE-D2-index`, `GE-L2.3`, `GE-L2.4` integration passed all checks except `config-pins` path-dependency defect; manifest `campaign/reviews/jacobi-index-integration.json` at `ee8788a3a50febbe61e866bdf37ff93a8ec3e5a8`. (`msg_508941ac3761` was an escalation rejected by Orca for targeting intake's `ctx_6b3063b291d6`; `jacobi` re-sent to coordinator as `msg_d0bcfb943dde` and copied intake as `msg_120b7bf7ebd8`.)
+  - **Checks:** `git show ee8788a3a50febbe61e866bdf37ff93a8ec3e5a8:campaign/reviews/jacobi-index-integration.json | shasum -a 256` matched `56247b07c0fa08efa981f58210ba379e19719b8c12cbd605305832726930dc6c`.
+  - **Action:** Queued #1 (Tier 1 `blocker`).
+- **2026-12-13 `msg_c7e71c8ce8eb`** — From `dynamics` lead (`ctx_dad8d2deef0d` / `structworker_eea04b1e-25d3-4343-8090-bfdd26ae3ea9`), Subject: `dynamics blocker/request: statement_inputs edges for GE-S2-period (candidate compiled at 829e717) + full package batch, GE-D2-return release, external stubs`.
+  - **Content:** `GE-S2-period` compiled at `829e7171f33dada4fe7a84471309aad91fd95696`; blocked on `statement_inputs` edges for `GE-S2-period` + 9 dynamics nodes. (Part 2 already answered by `msg_9ef2a616472f`.)
+  - **Checks:** `check-receipt` at `829e7171f33dada4fe7a84471309aad91fd95696`: `5 hash claims, 1 mismatches, 0 unchecked` (4 files `ok`; `campaign/worker-reports/dynamics-return-ks-jet-prepare.md` had 63-hex malformed sha256).
+  - **Action:** Notified `dynamics` lead and forwarded blocker + `check-receipt` MISMATCH to coordinator (`run:run_cef001381d97`); queued #2 (Tier 1 `blocker`).
 
 ## Pending / Open Issues
 (None yet.)
