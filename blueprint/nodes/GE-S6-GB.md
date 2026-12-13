@@ -22,13 +22,13 @@ lean_module: GrassmannianYangyang.Frozen.Paper.GaussBonnet
 
 [Burrin, Theorem 6, p. 11](https://user.math.uzh.ch/burrin/download/spectral.pdf#page=11). “Let $M$ be a compact Riemannian surface. Then $\int_M K\,dA=2\pi\chi(M)$, where $\chi(M)$ is the Euler characteristic of $M$.”
 
-For every compact smooth Riemannian surface (M,g) without boundary, ∫_M K_g(x) dA_g(x)=2πχ(M), with the integer Euler characteristic mapped into ℝ.
+For every closed connected smooth Riemannian surface (M,g), possibly nonorientable, ∫_M K_g(x) dA_g(x)=2πχ(M), with K_g(x)=g.scalarCurvature(x)/2 and the integer Euler characteristic mapped into ℝ.
 
 ## Conventions
 
-Burrin §1.5, Theorem 6, p. 11, in the setting of closed surfaces. K_g is intrinsic Gaussian curvature with the hyperbolic plane of Example 16 having curvature −1. The measure is Riemannian area, without normalization. No curvature sign or constant-curvature hypothesis occurs in Theorem 6.
+Burrin’s Definition 11 (p. 9) uses second countable connected Hausdorff manifolds locally modeled on open subsets of Euclidean space. Definition 14 (p. 10) adds a smooth atlas and the discussion immediately following includes the Klein bottle. Neither definition requires orientability. Theorem 6 (§1.5, p. 11) assumes a compact Riemannian surface. Theorem 7 on the same page explicitly restricts its classification to orientable surfaces. Thus Theorem 6 applies directly to either orientation type.
 
-**Project application outside the stub.** Identify K_g with half the scalar curvature by the double trace in an orthonormal frame and identify ordinary χ with the finite CW count by Euler–Poincaré. If using only the oriented case, divide the formula on the orientation double cover by two after proving both scaling laws.
+**Project normalization.** Use unnormalized Riemannian area and the intrinsic Gaussian curvature convention of GE-S6-Hopf, K_g(x)=g.scalarCurvature(x)/2. This gives curvature −1 on the hyperbolic plane of Example 16 (p. 11). The Euler characteristic is that of GE-D4-chi.
 
 Checked PDF SHA-256 `df67fa9ff240385e832440847b021e16254867ea85cac49da106ef063555c49a`.
 
@@ -36,11 +36,7 @@ See [GE-D4-chi](GE-D4-chi.md), [GE-D1-area](GE-D1-area.md), [GE-D1-metric](GE-D1
 
 ## Proof
 
-Outline. In the double trace the two diagonal terms vanish and the two off-diagonal terms equal K by curvature symmetries. For the cover calculation lift a finite cell decomposition, or pull the covering back along a finite CW homotopy equivalence and use homotopy invariance. Each cell lifts twice.
-
-On the orientation cover both total curvature and Euler characteristic double, so the oriented identity descends after division by two.
-
-Substitute external input. The source invokes Gauss–Bonnet without a bibliography entry. Use the closed case, K = Scal/2 and the Euler characteristic from the finite CW model. The pinned libraries contain local ingredients, with no global bridge identified.
+Outline. Apply Burrin, Theorem 6, p. 11, directly. For the normalization, the two diagonal terms in the scalar curvature trace vanish and each off-diagonal term equals Gaussian curvature by the curvature symmetries in an orthonormal frame. Euler–Poincaré identifies ordinary Euler characteristic with the alternating cell count of the finite CW model.
 
 ## Lean correspondence
 
@@ -48,6 +44,6 @@ New external obligation in the campaign. This extends the registry used by the o
 
 ## Open issues
 
-The theorem is stated for compact Riemannian surfaces without specifying a CW model or scalar-curvature convention. Both identifications and existence of the finite CW model remain internal.
+- [note] The cited orientation-free formula requires no double-cover reduction. The scalar-curvature and finite CW conventions are project identifications.
 
 ## Review log
