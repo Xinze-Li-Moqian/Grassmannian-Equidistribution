@@ -31,7 +31,9 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D1-sphere](GE-D1-sphere.md), [GE-D2-radial]
 
 ## Proof
 
-Outline. Choose dense-periodic metrics in shrinking neighborhoods and take marks within 1/j of the radial image of z in an auxiliary distance on TM.
+Outline. Fix g and z=(x,v) first. Choose h_j from the dense locus in a decreasing countable smooth neighborhood basis of g. In TM the points r_j=(x,v/√(h_j(v,v))) tend to z by evaluation continuity and g(v,v)=1. The open ball of radius 1/(j+1) about r_j in a compatible TM metric cuts out a nonempty relatively open set in S_{h_j}M. Choose a periodic z_j there with any positive period T_j. The triangle inequality gives z_j→z in TM even though the fibres vary. No uniform period bound is required (audit/CLOSING_LEMMA.md:49–60).
+
+Choose dense-periodic metrics in shrinking neighborhoods and take marks within 1/j of the radial image of z in an auxiliary distance on TM.
 
 Use [GE-S3-baire](GE-S3-baire.md) for this implication. The detailed argument is located at audit/CLOSING_LEMMA.md:48-54.
 
