@@ -51,6 +51,7 @@
 - Processed `msg_31b799e63a90`, `msg_95a7e28cea62`, `msg_206f0cb30ea9` (coordinator froze `GE-S6-hopfIndex` and formalized `GE-S2-period`, `GE-S2-covector`, `GE-L2.5`) and `msg_03c4cd0a2a9e` (`Cycles Lean drafts` at `72d6ee39f`): removed `GE-S6-hopfIndex` and `GE-S2-period` from queue (5 open items remain).
 - Processed `msg_d92694b885e5` (`measures` lead Batch B `ready_for_review` at `82e4d1061aa9`): deduplicated into queue #5.
 - Processed `msg_c82255debc66` (`Jacobi transport acceptance review active`, `ctx_30c2d660181e`): removed resolved `msg_d1470177cbcd` (`config-pins` blocker) from queue (4 open items remain) and logged for digest.
+- Processed `msg_11a0b8115a8b` (`Name-check evidence for Jacobi index acceptance`): updated queue #2 note and logged for digest.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
