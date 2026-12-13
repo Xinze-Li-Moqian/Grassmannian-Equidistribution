@@ -1,7 +1,7 @@
 ---
 id: GE-S2-generator
 kind: step
-status: formalized
+status: accepted
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · paper/sections/02-preliminaries.tex:14-24 · overleaf/sections/02-preliminaries.tex:141-144"
 package: measures
 statement_inputs: [GE-D1-flow, GE-D2-radial, GE-D1-metric, GE-D1-sphere]

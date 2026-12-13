@@ -1,7 +1,7 @@
 ---
 id: GE-S6-Hopf
 kind: step
-status: statement-frozen
+status: sketched
 source: "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/06-conclusion.tex:3-7 · audit/CLOSING_LEMMA.md:234-238"
 package: conclusion
 statement_inputs: [GE-D1-region, GE-D1-area, GE-D1-metric]
