@@ -98,3 +98,4 @@ end
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_31816740a1f6 | scope: statement | verdict: pass | campaign/reviews/dynamics-return-statement-v1.md
