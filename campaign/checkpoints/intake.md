@@ -45,6 +45,10 @@
 - Processed `msg_37e7b1fe7996` (`Support Lean drafts` at `9a8e17157`): logged for digest.
 - Processed `msg_e9bf68328121` (`measures` cover acceptance review PASS x3, `ctx_640927fc2069`): `check-receipt` `34/34 ok`, `shasum -a 256` verified, queued #6 and forwarded to coordinator and review assistant.
 - Processed `msg_091336fb6249` (`measures` lead Batch A `ready_for_review` at `d095bf3f9cc9`): deduplicated into queue #6.
+- Processed `msg_1b58090a692d` (`dynamics` freeze request for `GE-D2-return`): deduplicated into queue #2.
+- Processed `msg_4310ae12aca0` (`measures` Batch B acceptance review 6/6 PASS, `ctx_f634db6d161c`): `check-receipt` `23/0/14` + all 13 short-path hashes verified by hand via `git show 7b5a39ecc1f1`, `shasum -a 256` verified, queued #7 and forwarded to coordinator and review assistant.
+- Processed `msg_d1470177cbcd` (`Jacobi transport acceptance blocker`): verified `jacobi-transport-integration.json` at `5a7ded1f7fe6`, removed `msg_5740cf821224` (`GE-L2.5` now formalized), queued #1 (Tier 1 `blocker`); logged `msg_6a8813b1d66a` (`Angular Lean drafts` at `9e5f266eb`) for digest.
+- Processed `msg_31b799e63a90`, `msg_95a7e28cea62`, `msg_206f0cb30ea9` (coordinator froze `GE-S6-hopfIndex` and formalized `GE-S2-period`, `GE-S2-covector`, `GE-L2.5`) and `msg_03c4cd0a2a9e` (`Cycles Lean drafts` at `72d6ee39f`): removed `GE-S6-hopfIndex` and `GE-S2-period` from queue (5 open items remain).
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
