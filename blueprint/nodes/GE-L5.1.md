@@ -24,6 +24,8 @@ length in its free homotopy class.
 
 ## Conventions
 
+Here minimization compares the full marked length with every piecewise C¹ closed competitor in the same unoriented free homotopy class. The identical inequality extends to continuous rectifiable competitors with metric length.
+
 Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
@@ -32,7 +34,9 @@ See [GE-D5-class](GE-D5-class.md), [GE-D1-region](GE-D1-region.md), [GE-D1-metri
 
 ## Proof
 
-Outline. Choose lifts with common deck displacement, iterate the lifted competitor and divide the axis estimate by the iteration number. The endpoint cost vanishes in the limit.
+Outline. Lift the free homotopy on a parameter rectangle after reversing the competitor if necessary. Uniqueness of lifting on the two vertical sides gives one common deck transformation. Even for a rectifiable competitor the lifted path has the same length by subdivision into evenly covered isometric neighborhoods. Its endpoints therefore have distance at most B, which is all the displacement argument uses.
+
+Choose lifts with common deck displacement, iterate the lifted competitor and divide the axis estimate by the iteration number. The endpoint cost vanishes in the limit.
 
 Use [GE-S5-displacement](GE-S5-displacement.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:9-25.
 
@@ -45,6 +49,6 @@ Strict library implementation for the indicated claim or its stated specializati
 
 ## Open issues
 
-- [doubt] Lean uses piecewise C¹ competitors with a common monodromy, with no χ bound. If all rectifiable loops are intended, add the approximation bridge.
+The strict import covers the piecewise C¹ comparison with aligned lifts. Supply the alignment and metric-length extension separately for full rectifiable coverage.
 
 ## Review log
