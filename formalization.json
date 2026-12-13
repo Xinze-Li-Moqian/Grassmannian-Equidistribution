@@ -11,8 +11,8 @@
     "coordinator": {
       "agent": "claude",
       "model": "claude-opus-5-5",
-      "effort": "high",
-      "note": "The Math Verification bot (owner's Orca Home chat) is the coordinator and canonical writer."
+      "effort": "medium",
+      "note": "A separate coordinator session in the project folder (owner, 2026-12-13). The Math Verification bot is the owner's Interaction session (owner relay) only."
     },
     "math_orchestrator": {
       "agent": "codex",
@@ -167,5 +167,9 @@
     "integration": {
       "lake_dir": "formalization_Yangyang"
     }
+  },
+  "owner_relay": {
+    "address": "run:run_ab2819a145ec",
+    "note": "Math Verification bot (owner's Orca Home chat), Interaction session"
   }
 }
