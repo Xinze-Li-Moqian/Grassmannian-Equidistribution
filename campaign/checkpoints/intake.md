@@ -77,6 +77,8 @@
 - Processed `msg_12d7d39bb4b6` (`selection statement candidates ready` for `GE-S5-distinct, GE-S5-residual` at `f826ce2801be`): `check-receipt` `4/4 ok`, logged for digest.
 - Processed `msg_81227f17acad` (coordinator froze `GE-D2-KS` at `544743ba7`): removed `msg_9b4c7250d439/msg_c354d91317df` from queue (3 open items remain).
 - Processed `msg_228b6654b8a3` (coordinator accepted `GE-S6-glue, GE-S6-lower, GE-S6-sum, GE-S6-dense` at `835727479`): removed `msg_3c0a9ce586da/msg_3e4256e9397e` from queue (2 open items remain: `GE-D2-return` promotion, `dynamics` 3 `statement_inputs` edges).
+- Processed `msg_b3acf71c0716` (`jacobi` transport acceptance review PASS x2, `ctx_30c2d660181e`): `check-receipt` `16/0/2` (`lean-toolchain` & manifest verified by hand), `shasum -a 256` verified, queued #2 (shifting `msg_13b8ee0b58c0 (2)` to #3) and forwarded to coordinator and review assistant.
+- Processed `msg_499e4d5491b8` (`jacobi` lead `Publish the two passing Jacobi transport verdicts`, `check-names` 15/15): deduplicated into queue #2.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
