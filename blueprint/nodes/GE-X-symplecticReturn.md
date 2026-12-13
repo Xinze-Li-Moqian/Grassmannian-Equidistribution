@@ -1,7 +1,7 @@
 ---
 id: GE-X-symplecticReturn
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "Contreras §2 pp. 766–767 · overleaf/sections/02-preliminaries.tex:299-305 · paper/sections/02-preliminaries.tex:155-157 · paper/sections/03-conjugate-points.tex:231-237"
 package: literature
 statement_inputs: [GE-D2-return]
@@ -20,9 +20,7 @@ external: true
 
 [Contreras, Annals 172 (2010), §2, pp. 766–767](https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n2-p01-p.pdf#page=8)
 
-The geodesic flow preserves $\omega=d\lambda$. On the chosen transverse section with $T_\theta\Sigma=N(\theta)$ the derivative of the Poincaré map is symplectic on $N(\theta)$.
-
-Symplectic linearization at a marked return, including iterates. This does not supply the full nonlinear jet.
+> “The canonical symplectic form $\omega:=d\lambda$ is invariant under the geodesic flow and nondegenerate on $N(\theta)$. We choose the local hypersurface $\Sigma$ above such that $T_\theta\Sigma=N(\theta)$. The linearized Poincaré map $P_g(\theta):=d_\theta P_g(\Sigma,\theta)$ is an $\omega$-symplectic linear map on $N(\theta)$ and $P_g(J(0),\dot J(0))=(J(a),\dot J(a))$, where $J$ is a normal Jacobi field along the geodesic $\pi\circ\gamma$ and $\dot J$ denotes the covariant derivative along the geodesic.”
 
 ## Conventions
 
@@ -30,7 +28,7 @@ Symplectic linearization at a marked return, including iterates. This does not s
 
 Checked PDF SHA-256 `6bfa8dfc42bebb98f9590907f4ec6f5e5a078b1b08cf18bf0ce8bd8a47731be0`.
 
-Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-return](GE-D2-return.md).
 

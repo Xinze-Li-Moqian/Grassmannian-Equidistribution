@@ -1,7 +1,7 @@
 ---
 id: GE-X-abbondandoloMajer
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "Abbondandolo–Majer Thm. 3.1, arXiv math/0506292v2 pp. 9–10 · paper/sections/03-conjugate-points.tex:176-181"
 package: literature
 statement_inputs: []
@@ -20,9 +20,7 @@ external: true
 
 [Abbondandolo–Majer, math/0506292v2, pp. 9–10, Theorem 3.1](https://arxiv.org/pdf/math/0506292v2#page=10)
 
-Let $0\in U\subset E$ be open in a Banach space and $f:U\to f(U)\subset E$ a $C^k$ diffeomorphism, $1\le k\le\omega$, fixing zero hyperbolically with splitting $E^s\oplus E^u$. For every sufficiently small $r>0$, the points remaining in $E(r)$ under all forward iterates and converging to zero form “the graph of a $C^k$ map $w:E^s(r)\to E^u(r)$ such that $w(0)=0$ and $Dw(0)=0$.”
-
-Analytic stable graph near a planar saddle in adapted axes, for sufficiently small radii.
+> “Let $U$ be an open neighborhood of $0$ in the Banach space $E$, $f:U\to f(U)\subset E$ be a $C^k$ diffeomorphism, $1\le k\le\omega$, having $0$ as a hyperbolic fixed point, inducing the splitting $E=E^s\oplus E^u$. If $r>0$ is small enough, then $W^s_{\mathrm{loc},r}(0)$ is the graph of a $C^k$ map $w:E^s(r)\to E^u(r)$ such that $w(0)=0$ and $Dw(0)=0$.”
 
 ## Conventions
 
@@ -30,7 +28,7 @@ Analytic stable graph near a planar saddle in adapted axes, for sufficiently sma
 
 Checked PDF SHA-256 `853b0e19262d50c888e94a83be44d819791766060b0f4b4a5581bda522e0290e`.
 
-Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 ## Proof
 

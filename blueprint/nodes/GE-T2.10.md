@@ -1,7 +1,7 @@
 ---
 id: GE-T2.10
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "§2 Theorem 2.10 · Strohmaier–Witten Prop. D.2, v2 p. 36 · thm:unique-continuation (overleaf/sections/02-preliminaries.tex:287) · overleaf/sections/02-preliminaries.tex:286-294 · paper/sections/02-preliminaries.tex:258-265"
 package: literature
 statement_inputs: [GE-D2-wave]
@@ -20,7 +20,7 @@ external: true
 
 [Strohmaier–Witten, 2302.02709v2, Proposition D.2, p. 36](https://arxiv.org/pdf/2302.02709v2#page=36)
 
-“Unique continuation holds across any hypersurface” for $u\in\mathcal D'(M)$ with $\mathrm{WF}_A(u)\cap(-\mathrm{WF}_A(u))=\varnothing$. In particular on connected $M$, vanishing on any nonempty open subset forces $u=0$.
+> “Unique continuation holds across any hypersurface for the class of distributions $u\in\mathcal D'(M)$ satisfying $\mathrm{WF}_a(u)\cap-\mathrm{WF}_a(u)=\varnothing$. In particular, if $M$ is connected and such a $u\in\mathcal D'(M),\mathrm{WF}_a(u)\cap-\mathrm{WF}_a(u)=\varnothing$ vanishes on a non-empty open subset of $M$, then $u$ must vanish identically.”
 
 Let $Z$ be a connected real-analytic manifold and
 $u\in\mathcal D'(Z)$. If
@@ -35,7 +35,7 @@ and $u$ vanishes on a nonempty open subset of $Z$, then $u=0$ on $Z$.
 
 Checked PDF SHA-256 `b04fe2d6e7f7b01f89daca0b2f125878fb6493dd25fb1e7919c09eafec1947cb`.
 
-Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-wave](GE-D2-wave.md).
 

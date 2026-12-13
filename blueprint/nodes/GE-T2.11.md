@@ -1,7 +1,7 @@
 ---
 id: GE-T2.11
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "§2 Theorem 2.11 · Contreras C(i) p. 764 and pp. 763, 766–770 · thm:generic-dynamics (overleaf/sections/02-preliminaries.tex:318) · overleaf/sections/02-preliminaries.tex:318-329 · paper/sections/02-preliminaries.tex:140-159"
 package: literature
 statement_inputs: [GE-D2-jet, GE-D2-KS, GE-D1-metric]
@@ -20,7 +20,7 @@ external: true
 
 [Contreras, Annals 172 (2010), Theorem C(i), pp. 764, 769–770](https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n2-p01-p.pdf#page=11)
 
-For the $C^4$ metrics $\mathcal G_0$ whose return jets lie in $Q$ at every closed geodesic and multiple and whose hyperbolic heteroclinic intersections are transverse, “$\mathcal G_0$ contains a residual set in $\mathcal R^k(M)$ for all $k\ge4$.” The three conditions on $Q$ are simple spectrum, the order-four elementary condition on unit eigenvalues, and nonsingularity of the twist matrix.
+> “Let $G_0$ be the set of $C^4$ riemannian metrics on $M$ such that • The $k$-jet of the Poincaré map of every closed geodesic of $g$ (and its multiples) belongs to $Q$. • All heteroclinic points of hyperbolic closed geodesics of $g$ are transversal. Then (i) $G_0$ contains a residual set in $R^k(M)$ for all $k\ge4$.”
 
 On any closed surface, possibly nonorientable, a $C^\infty$-residual
 set of metrics has transverse intersections of stable and unstable manifolds of hyperbolic closed orbits, including off-orbit homoclinics. Every
@@ -34,7 +34,7 @@ for $1\le j\le4$ and the first Birkhoff coefficient is nonzero.
 
 Checked PDF SHA-256 `6bfa8dfc42bebb98f9590907f4ec6f5e5a078b1b08cf18bf0ce8bd8a47731be0`.
 
-Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-jet](GE-D2-jet.md), [GE-D2-KS](GE-D2-KS.md), [GE-D1-metric](GE-D1-metric.md).
 

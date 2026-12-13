@@ -1,7 +1,7 @@
 ---
 id: GE-X-primeReturnPerturbation
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "Contreras-Barandiarán–Paternain §4 Cor. 4.2, proof of Thm. 4.1 pp. 14–25 (24)–(26),(31) · paper/sections/05-selection.tex:62-95"
 package: literature
 statement_inputs: [GE-D2-return, GE-D1-metric]
@@ -20,9 +20,9 @@ external: true
 
 [Contreras-Barandiarán–Paternain, author PDF, §4, Corollary 4.2 p. 16, proof of Theorem 4.1 pp. 16–25](https://www.dpmms.cam.ac.uk/~gpp24/gpe_jdg.pdf#page=16)
 
-For $g_0\in\mathcal G^r$, $r\ge4$, and any $\mathcal G^2$ neighborhood $U$ of $g_0$, there is $\delta(g_0,U)>0$ such that for every prime orbit $\gamma$ and tube $W$ around its projection the segment map on $U\cap\mathcal G^r(\gamma,g_0,W)$ covers the product of radius-$\delta$ balls around $S_k(g_0)$ in $\mathrm{Sp}(1)$.
+> “Let $g_0\in\mathcal G^r$, $r\ge4$. Given a neighborhood $U$ of $g_0$ in $\mathcal G^2$, there exists $\delta=\delta(g_0,U)>0$ such that if $\gamma$ is a prime closed orbit of $\phi_{g_0}$ and $W$ is a tubular neighborhood of $c=\pi\circ\gamma$, then the image of $U\cap\mathcal G^r(\gamma,g_0,W)\to\prod_{k=0}^{m-1}\mathrm{Sp}(1)$ under the map $(S_0,\ldots,S_{m-1})$ contains the product of balls of radius $\delta$ centered at $S_k(g_0)$ for $0\le k<m$.”
 
-Fixed-prime trace perturbation in every smooth neighborhood by sufficiently small left rotations. The fixed-orbit argument uses the local submersion in the proof. The uniform C² statement alone does not give this.
+Project variant. For each fixed smooth metric, prime unit orbit and smooth metric neighborhood there is a neighborhood of the identity in SO(2) such that every left rotation R there is realized at the level of trace by a smooth nearby metric preserving that orbit and period, with new trace tr(RA) for the original return matrix A. The uniform C² corollary quoted above does not itself imply this smooth statement.
 
 ## Conventions
 
@@ -30,7 +30,7 @@ Fixed-prime trace perturbation in every smooth neighborhood by sufficiently smal
 
 Checked PDF SHA-256 `448a040142fe44d0b9b42c9c7f3e24c91d21ad0866c24cb6f12bb55c5f5f732d`.
 
-Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-return](GE-D2-return.md), [GE-D1-metric](GE-D1-metric.md).
 

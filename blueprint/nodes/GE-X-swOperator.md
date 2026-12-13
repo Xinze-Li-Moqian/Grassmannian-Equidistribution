@@ -1,7 +1,7 @@
 ---
 id: GE-X-swOperator
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "paper/references.tex SW · arXiv 2302.02709v2 App. C p. 35"
 package: literature
 statement_inputs: [GE-D2-wave]
@@ -17,6 +17,8 @@ external: true
 # GE-X-swOperator: Analytic differential operators
 
 ## Statement
+
+> “If $P$ is a partial differential operator on $M$ with analytic coefficients and $Pu=f$, then $\mathrm{WF}_a(u)\subseteq\mathrm{WF}_a(f)\cup\mathrm{char}(P)$, where $\mathrm{char}(P)\subset T^*M\setminus0$ is the characteristic set of $P$, i.e. the zero set of the principal symbol of $P$.”
 
 For analytic coefficients and $Pu=f$ the [Appendix C rule](https://arxiv.org/pdf/2302.02709v2#page=35) is
 $$\mathrm{WF}_A(u)\subseteq\mathrm{WF}_A(f)\cup\operatorname{char}(P),\qquad

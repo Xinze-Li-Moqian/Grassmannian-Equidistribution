@@ -1,7 +1,7 @@
 ---
 id: GE-X-greenLine
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "Contreras–Mazzucchelli App. A.1 pp. 15–16 before Thm. A.2 · paper/sections/05-selection.tex:62-95"
 package: literature
 statement_inputs: [GE-D2-return, GE-D1-region]
@@ -20,9 +20,9 @@ external: true
 
 [Contreras–Mazzucchelli, 2407.02995v2, Appendix A.1, pp. 15–16 before Theorem A.2](https://arxiv.org/pdf/2407.02995v2#page=15)
 
-For a geodesic without conjugate points the transverse graphs $G_t=\operatorname{graph}(A_t)$ admit limits $G^\pm=\operatorname{graph}(A^\pm)$ as $t\to\pm\infty$. Their translates by the linearized flow are Green bundles, “well defined even if $\gamma$ is a closed geodesic.”
+> “Pushing forward $G^\pm$ with the linearized geodesic flow $d\phi_t$, we obtain the so-called Green bundles of $\gamma$, which are well defined even if $\gamma$ is a closed geodesic.”
 
-In the absence of conjugate points each marked orbit has a real transverse multiplier.
+Project consequence. For every smooth surface metric without conjugate points the transverse derivative at any marked closed unit geodesic has a real eigenvalue.
 
 ## Conventions
 
@@ -30,7 +30,7 @@ In the absence of conjugate points each marked orbit has a real transverse multi
 
 Checked PDF SHA-256 `41eeed01a457422b746ca19146f16bd5d0ffff7016054bb256df1adb46336093`.
 
-Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-return](GE-D2-return.md), [GE-D1-region](GE-D1-region.md).
 

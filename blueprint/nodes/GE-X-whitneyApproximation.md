@@ -1,7 +1,7 @@
 ---
 id: GE-X-whitneyApproximation
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "Whitney §8 Thm. 2(a),(d) p. 654 · paper/sections/03-conjugate-points.tex:318-322"
 package: literature
 statement_inputs: [GE-D1-metric]
@@ -20,9 +20,7 @@ external: true
 
 [Whitney, Annals 37 (1936), §8, Theorem 2(a),(d), p. 654](https://people.math.osu.edu/davis.12/courses/6701/whitney36.pdf#page=11)
 
-For analytic submanifolds $M,N$ of Euclidean spaces, a finite-order $C^r$ map $f:M\to N$, $r\ge0$, and a positive continuous tolerance on $M$, one can take an analytic approximating map $F:M\to N$ meeting that tolerance through order $r$.
-
-Approximate functions at each fixed finite order on a compact analytic model.
+> “Let $M$ and $N$ be analytic $m$- and $n$-manifolds in Euclidean spaces $E_\mu$ and $E_\nu$ respectively. Let $f$ be a $C^r$-map of $M$ into $N$ ($r\ge0$ finite). Let $\eta$ be a positive continuous function in $M$. Then there is a $C^r$-map $F$ of $M$ into $N$ with the following properties: (a) $F$ approximates $(f,M,r,\eta)$. […] (d) $F$ is analytic.”
 
 ## Conventions
 
@@ -30,7 +28,7 @@ Approximate functions at each fixed finite order on a compact analytic model.
 
 Checked PDF SHA-256 `6f8eae8b909c1f4499c4c1295d70bd103ed413b3ea3ff21fff3aac7ec83ef94d`.
 
-Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D1-metric](GE-D1-metric.md).
 

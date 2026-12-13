@@ -1,7 +1,7 @@
 ---
 id: GE-X-morseTracking
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "paper/references.tex Morse · Gouëzel–Shchur arXiv 1810.04579 dated 28 September 2018 Thm. 1.1 pp. 1–2"
 package: literature
 statement_inputs: []

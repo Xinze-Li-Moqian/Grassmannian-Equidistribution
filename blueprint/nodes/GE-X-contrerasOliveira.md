@@ -1,7 +1,7 @@
 ---
 id: GE-X-contrerasOliveira
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "Contreras–Oliveira Thm. A, arXiv 2205.14848v2 p. 2 · overleaf/sections/02-preliminaries.tex:349-354 · paper/sections/02-preliminaries.tex:161-166 · paper/sections/03-conjugate-points.tex:261-265"
 package: literature
 statement_inputs: [GE-D2-KS, GE-D1-orbit]
@@ -20,9 +20,9 @@ external: true
 
 [Contreras–Oliveira, 2205.14848v2, Theorem A and definitions, p. 2](https://arxiv.org/pdf/2205.14848v2#page=2)
 
-For a Kupka–Smale metric on a closed surface every hyperbolic closed geodesic has homoclinics in every component of each of $W^s(\dot\gamma)\setminus\dot\gamma$ and $W^u(\dot\gamma)\setminus\dot\gamma$, and $\overline{W^s(\dot\gamma)}=\overline{W^u(\dot\gamma)}$. The authors define $W^{s,u}(z)=\{w:\lim_{t\to\pm\infty}d(\varphi_t w,\varphi_t z)=0\}$ and $W^{s,u}(A)=\bigcup_{a\in A}W^{s,u}(a)$.
+> “For a Kupka-Smale riemannian metric on a closed surface every hyperbolic closed geodesic $\gamma$ has homoclinic orbits in all the components of $W^s(\dot\gamma)\setminus\dot\gamma$ and of $W^u(\dot\gamma)\setminus\dot\gamma$ and satisfy $\overline{W^s(\dot\gamma)}=\overline{W^u(\dot\gamma)}$.”
 
-Off-orbit homoclinic existence via asymptotic phases on an oriented smooth Kupka–Smale surface.
+For a Kupka–Smale metric on a closed surface every hyperbolic closed geodesic has homoclinics in every component of each of $W^s(\dot\gamma)\setminus\dot\gamma$ and $W^u(\dot\gamma)\setminus\dot\gamma$, and $\overline{W^s(\dot\gamma)}=\overline{W^u(\dot\gamma)}$. The authors define $W^{s,u}(z)=\{w:\lim_{t\to\pm\infty}d(\varphi_t w,\varphi_t z)=0\}$ and $W^{s,u}(A)=\bigcup_{a\in A}W^{s,u}(a)$.
 
 ## Conventions
 
@@ -30,7 +30,7 @@ Off-orbit homoclinic existence via asymptotic phases on an oriented smooth Kupka
 
 Checked PDF SHA-256 `afb8242a98a8e03c2c03d6c3c64dc655fd410af33479cbd26fed02c207049dff`.
 
-Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-KS](GE-D2-KS.md), [GE-D1-orbit](GE-D1-orbit.md).
 

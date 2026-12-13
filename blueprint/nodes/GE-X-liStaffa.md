@@ -1,7 +1,7 @@
 ---
 id: GE-X-liStaffa
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "Li–Staffa Thm. 1.1, arXiv 2205.13694v3 pp. 1–2 · paper/sections/01-introduction.tex:5-8 · paper/sections/03-conjugate-points.tex:214-215 · paper/sections/06-conclusion.tex:19-23"
 package: literature
 statement_inputs: [GE-D1-metric, GE-D1-curve, GE-D1-area]
@@ -20,11 +20,7 @@ external: true
 
 [Li–Staffa, 2205.13694v3, Theorem 1.1, pp. 1–2](https://arxiv.org/pdf/2205.13694v3#page=1)
 
-“Let $M$ be a closed 2-manifold. For a Baire-generic set of $C^\infty$ Riemannian metrics” there exists for each such metric one sequence of closed geodesics $\gamma_i:S^1\to M$ satisfying for every smooth real $f$
-$$\lim_{k\to\infty}\frac{\sum_{i=1}^k\int_{\gamma_i} f\,dL_g}{\sum_{i=1}^k L_g(\gamma_i)}
-=\frac{\int_M f\,d\mathrm{Vol}_g}{\mathrm{Vol}(M,g)}.$$
-
-Generic base equidistribution with smooth tests.
+> “Let $M$ be a closed $2$-manifold. For a Baire-generic set of $C^\infty$ Riemannian metrics $g$ on $M$, there exists a set of closed geodesics that is equidistributed in $M$. Specifically, for every $g$ in the generic set, there exists a sequence $\{\gamma_i:S^1\to M\}$ of closed geodesics in $(M,g)$, such that for every $C^\infty$ function $f:M\to\mathbb R$ we have $\lim_{k\to\infty}\frac{\sum_{i=1}^k\int_{\gamma_i} f\,dL_g}{\sum_{i=1}^k L_g(\gamma_i)}=\frac{\int_M f\,d\mathrm{Vol}_g}{\mathrm{Vol}(M,g)}$.”
 
 ## Conventions
 
@@ -32,7 +28,7 @@ Generic base equidistribution with smooth tests.
 
 Checked PDF SHA-256 `1392b9e97f480fc1a4c4f31b7a71e55744f62536042e60f4d9a89748802a980b`.
 
-Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D1-metric](GE-D1-metric.md), [GE-D1-curve](GE-D1-curve.md), [GE-D1-area](GE-D1-area.md).
 

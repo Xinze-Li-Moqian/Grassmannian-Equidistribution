@@ -1,7 +1,7 @@
 ---
 id: GE-X-liouville
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "PSU §3.6 pp. 85–87 before Lemma 3.6.4 · paper/sections/02-preliminaries.tex:11-13 · paper/sections/02-preliminaries.tex:113-115"
 package: literature
 statement_inputs: [GE-D1-flow, GE-D1-angle, GE-D1-area]
@@ -20,9 +20,9 @@ external: true
 
 [Paternain–Salo–Uhlmann, 2022 author edition, §3.6, pp. 85–87 before Lemma 3.6.4](https://users.jyu.fi/~salomi/lecturenotes/GIP2D_driver.pdf#page=102)
 
-For $d\Sigma^{2n-1}=dV^n\wedge dS_x$, “the geodesic flow preserves $d\Sigma^{2n-1}$.” Equivalently $\mathcal L_Xd\Sigma^{2n-1}=0$.
+> “Liouville’s theorem in classical mechanics asserts that the geodesic flow preserves $d\Sigma_{2n-1}$.”
 
-Invariance of the unnormalized Liouville density in the oriented case.
+Project specialization. On every closed oriented Riemannian surface the unnormalized measure dA_g dθ is invariant under every time map of the unit geodesic flow.
 
 ## Conventions
 
@@ -32,7 +32,7 @@ Checked PDF SHA-256 `58a266e9668ef2268ff14044c30f1975a029a76c8ca3e7479ef59ebebff
 
 Project substitute. The manuscript uses this standard fact without citing PSU. The author PDF supplies the independent reference.
 
-Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D1-flow](GE-D1-flow.md), [GE-D1-angle](GE-D1-angle.md), [GE-D1-area](GE-D1-area.md).
 

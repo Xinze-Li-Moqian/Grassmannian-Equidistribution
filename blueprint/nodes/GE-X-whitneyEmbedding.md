@@ -1,7 +1,7 @@
 ---
 id: GE-X-whitneyEmbedding
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "Whitney §8 Thm. 1 p. 654 · paper/sections/03-conjugate-points.tex:306-313"
 package: literature
 statement_inputs: [GE-D1-metric]
@@ -22,15 +22,13 @@ external: true
 
 “Any $C^r$-$m$-manifold ($r\ge1$ finite or infinite) is $C^r$-homeomorphic with an analytic manifold in Euclidean space $E_{2m+1}$.”
 
-Regular analytic model and embedding for a smooth compact surface.
-
 ## Conventions
 
 **Normalization.** Set r = ∞ and m = 2. Use the smooth diffeomorphism to the analytic model and the regular inclusion into real five-space. The model may be transported across universes.
 
 Checked PDF SHA-256 `6f8eae8b909c1f4499c4c1295d70bd103ed413b3ea3ff21fff3aac7ec83ef94d`.
 
-Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D1-metric](GE-D1-metric.md).
 

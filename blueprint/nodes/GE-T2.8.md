@@ -1,7 +1,7 @@
 ---
 id: GE-T2.8
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "§2 Theorem 2.8 · BLP Cor. 4.2, arXiv 2301.07391v3 p. 17 · thm:singular-support (overleaf/sections/02-preliminaries.tex:246) · overleaf/sections/02-preliminaries.tex:245-252 · paper/sections/02-preliminaries.tex:101-104"
 package: literature
 statement_inputs: [GE-D2-mode, GE-D1-liouville, GE-D1-jacobi]
@@ -20,7 +20,7 @@ external: true
 
 [BLP, 2301.07391v3, Corollary 4.2, p. 17](https://arxiv.org/pdf/2301.07391v3#page=17)
 
-For an invariant distribution on $SM$ with $u_0+u_1\in C^\infty(M,\Omega_0\oplus\Omega_1)$, “the singular support of $u$ is a closed invariant set in $SM$ free of conjugate points.”
+> “Let $u\in\mathcal D'(SM)$ be such that $Xu=0$ and $u_0+u_1\in C^\infty(M,\Omega_0\oplus\Omega_1)$. Then the singular support of $u$ is a closed invariant set in $SM$ free of conjugate points.”
 
 Let $(M,g)$ be a closed oriented Riemannian surface. If
 $u\in\mathcal D'(S_gM)$ satisfies $Xu=0$ and its modes $u_0,u_1$
@@ -34,7 +34,7 @@ $(x,v)\in\mathrm{sing\,supp} u$.
 
 Checked PDF SHA-256 `897afa2d1b5176f5194d1662d98d43592178cf92311795536bd84e382e2cb774`.
 
-Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-mode](GE-D2-mode.md), [GE-D1-liouville](GE-D1-liouville.md), [GE-D1-jacobi](GE-D1-jacobi.md).
 

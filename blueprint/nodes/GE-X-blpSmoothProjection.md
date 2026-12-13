@@ -1,7 +1,7 @@
 ---
 id: GE-X-blpSmoothProjection
 kind: theorem
-status: scaffold
+status: statement-specified
 source: "BLP §2.1.2 (2.4), arXiv 2301.07391v3 p. 8 · overleaf/sections/02-preliminaries.tex:146-157 · paper/sections/02-preliminaries.tex:89-100"
 package: literature
 statement_inputs: [GE-D2-mode]
@@ -20,9 +20,7 @@ external: true
 
 [BLP, 2301.07391v3, §2.1.2, (2.4)–(2.5), p. 8](https://arxiv.org/pdf/2301.07391v3#page=8)
 
-On a closed oriented surface, $f\in C^\infty(SM)$ decomposes orthogonally as $\sum_{k\in\mathbb Z}f_k$, $f_k\in C^\infty(M,\Omega_k)$, where $\Omega_k(x)=\ker(V-ik)$ on the smooth functions of the fibre. The projector is $\pi_k^*\pi_{k*}$.
-
-The dual mode of each smooth test is smooth.
+> “More precisely, any $u\in C^\infty(SM)$ can be expanded as: $u=\sum_{k\in\mathbb Z}u_k$ with $u_k\in C^\infty(M,\Omega_k)$, $\Omega_k(x):=\ker(V-ik)|_{C^\infty(S_xM)}$.”
 
 ## Conventions
 
@@ -30,7 +28,7 @@ The dual mode of each smooth test is smooth.
 
 Checked PDF SHA-256 `897afa2d1b5176f5194d1662d98d43592178cf92311795536bd84e382e2cb774`.
 
-Use exactly the registered binders and strict predicate below. The file header gives the cited edition and specialization.
+The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-mode](GE-D2-mode.md).
 
