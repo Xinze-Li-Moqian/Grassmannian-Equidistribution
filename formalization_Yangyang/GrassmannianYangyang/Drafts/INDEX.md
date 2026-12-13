@@ -18,3 +18,40 @@ Exploratory declarations only. Theorems use `sorry`. Each table lists short name
 | GE-S2-abel | `abel` | [Fourier.lean](Fourier.lean) |
 | GE-S2-gap | `gap` | [Fourier.lean](Fourier.lean) |
 | GE-S2-low | `lowModes` | [Fourier.lean](Fourier.lean) |
+
+## Currents
+
+| Node | Declaration | File |
+| --- | --- | --- |
+| GE-D4-L | `LiouvilleCurrent` | [Currents.lean](Currents.lean) |
+| GE-D4-current | `Current` | [Currents.lean](Currents.lean) |
+| GE-D4-curve | `curve` | [Currents.lean](Currents.lean) |
+| GE-D4-intersection | `intersection` | [Currents.lean](Currents.lean) |
+| GE-D4-length | `length` | [Currents.lean](Currents.lean) |
+| GE-D4-mass | `mass` | [Currents.lean](Currents.lean) |
+| GE-D4-push | `Push` | [Currents.lean](Currents.lean) |
+| GE-L4.1 | `currentContinuity` | [Currents.lean](Currents.lean) |
+| GE-L4.2 | `lengthBound` | [Currents.lean](Currents.lean) |
+| GE-S4-Bonahon | `bonahon` | [Currents.lean](Currents.lean) |
+| GE-S4-actual | `actualLines` | [Currents.lean](Currents.lean) |
+| GE-S4-axes | `projectedAxes` | [Currents.lean](Currents.lean) |
+| GE-S4-count | `mixedCount` | [Currents.lean](Currents.lean) |
+| GE-S4-crofton | `crofton` | [Currents.lean](Currents.lean) |
+| GE-S4-density | `curveDescent` | [Currents.lean](Currents.lean) |
+| GE-S4-densityAngle | `angleDensity` | [Currents.lean](Currents.lean) |
+| GE-S4-diverge | `disjointEnds` | [Currents.lean](Currents.lean) |
+| GE-S4-domain | `domainIndependence` | [Currents.lean](Currents.lean) |
+| GE-S4-end | `endpoints` | [Currents.lean](Currents.lean) |
+| GE-S4-hyp | `hyperbolicModel` | [Currents.lean](Currents.lean) |
+| GE-S4-lift | `transverseLaw` | [Currents.lean](Currents.lean) |
+| GE-S4-linked | `crossingCriterion` | [Currents.lean](Currents.lean) |
+| GE-S4-local | `localLifts` | [Currents.lean](Currents.lean) |
+| GE-S4-min | `minimizing` | [Currents.lean](Currents.lean) |
+| GE-S4-orbit | `orbitalCurrent` | [Currents.lean](Currents.lean) |
+| GE-S4-pair | `pairDescent` | [Currents.lean](Currents.lean) |
+| GE-S4-radon | `radonPush` | [Currents.lean](Currents.lean) |
+| GE-S4-tangent | `tangentNull` | [Currents.lean](Currents.lean) |
+| GE-S4-test | `compactFormula` | [Currents.lean](Currents.lean) |
+| GE-S4-track | `uniformTracking` | [Currents.lean](Currents.lean) |
+
+GE-S4-Bonahon is drafted in the disk presentation of an oriented finite-type surface without cusps, with core-supported endpoint measures. The cited foliation formulation still needs a comparison with this presentation before external review (Bonahon translation pp. 1–3, 5, 7–8). GE-S4-end uses compact-open convergence of the lifted geodesics. Passing from radial initial data to that hypothesis uses finite-time continuous dependence (paper/sections/04-currents.tex:73–89). GE-S4-densityAngle tests all transverse crossings on a parametrized smooth arc. GE-D4-push uses the graph of the endpoint push with the first closest point to the disk center as time origin. Its measurable realization remains proof work.
