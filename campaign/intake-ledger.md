@@ -9,7 +9,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 | 1 | msg_cc793864edc3 / msg_8db8e3725fdc | conclusion | ready_for_review | GE-S6-hopfIndex | 2026-12-13T23:18:42+00:00 | Independent statement PASS (`ctx_c7b20d610662`, commit `8e147bae1346`, `campaign/reviews/conclusion-hopf-index-statement.md`); `check-receipt` `12/12 ok`; forwarded to coordinator & review assistant. |
 | 2 | msg_d085c01bea19 | dynamics | ready_for_review | GE-D2-return | 2026-12-13T23:19:06+00:00 | Independent statement PASS (`ctx_31816740a1f6`, candidate `18ac385fed2b`, report at `dd8e1169a080`, `campaign/reviews/dynamics-return-statement-v1.md`); `check-receipt` `4/1/0` (line 9 same-line two-file false positive; all real hashes ok); forwarded to coordinator & review assistant. |
 | 3 | msg_cfba1efb4683 | jacobi | ready_for_review | GE-D2-index, GE-L2.3, GE-L2.4 | 2026-12-13T23:20:32+00:00 | Acceptance PASS x3 (`ctx_e2f8c2e83136`, candidate `3c76677c4450`, `campaign/reviews/jacobi-index-acceptance.md`); `check-receipt` `17/0/1` (manifest `ee8788a3a50f` verified `56247b07...`); forwarded to coordinator & review assistant. |
-| 4 | msg_5740cf821224 | jacobi | ready_for_review | GE-S2-covector, GE-L2.5 | 2026-12-13T23:21:17+00:00 | Proved with no external stubs (`3919afe17343` / `7858741e1d48`, `campaign/worker-reports/jacobi-covector-proof.md`); request `formalized` promotion (`GE-S2-covector` first, `GE-L2.5` second); forwarded to coordinator. |
+| 4 | msg_5740cf821224 | jacobi | ready_for_review | GE-L2.5 | 2026-12-13T23:21:17+00:00 | Proved with no external stubs (`3919afe17343` / `7858741e1d48`, `campaign/worker-reports/jacobi-covector-proof.md`); `GE-S2-covector` formalized at `L1481`; `GE-L2.5` awaits `formalized` promotion. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -108,6 +108,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_5740cf821224`** — From `jacobi` lead (`ctx_ecf3b2e00f26`): `Promote proved Jacobi cotangent transport` (`GE-S2-covector`, `GE-L2.5` proved at `3919afe17343` / `7858741e1d48`, `campaign/worker-reports/jacobi-covector-proof.md`). Verified worker `ctx_2bbd1a3d160b` completion recorded in `events.jsonl` (`L1469`) & released (`L1470`). Queued #4 and forwarded to coordinator (`run:run_cef001381d97`).
 - **2026-12-13 `msg_c0907386ceeb`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Fourier Lean drafts` (`d0311f320` covers 2 `fourier` nodes, compiled with `lake env lean`, no gaps). Logged for digest.
 - **2026-12-13 `msg_3957c391218d`** — From `conclusion` lead (`ctx_58bf1285d338`): `Hopf review name-check disposition` (`formalization_Yangyang/.lake/logs/conclusion-hopf-index-review-check-names.log`: 3 flagged tokens `z.val.proj`, `z.val.snd`, `divByZero` explained; no statement/review correction needed). Logged for digest.
+- **2026-12-13 `msg_df421aedbcec`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Geodesics Lean drafts` (`8a979266c` covers 14 `geodesics` nodes, compiled with `lake env lean`, 0 gaps). Trimmed queue #4 to `GE-L2.5` (`GE-S2-covector` formalized at `L1481`); logged for digest.
 
 ## Pending / Open Issues
 (None yet.)
