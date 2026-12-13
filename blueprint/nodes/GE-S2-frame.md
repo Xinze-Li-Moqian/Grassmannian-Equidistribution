@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.orientedFrameBrackets
+lean_module: GrassmannianYangyang.Frozen.Paper.OrientedFrameBrackets
 ---
 
 # GE-S2-frame: Oriented frame brackets

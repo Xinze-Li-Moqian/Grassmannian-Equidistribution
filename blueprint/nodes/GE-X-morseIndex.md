@@ -12,6 +12,8 @@ difficulty: standard
 variant: project
 ml: []
 external: true
+lean_target: GrassmannianYangyang.morseIndex
+lean_module: GrassmannianYangyang.Frozen.Paper.MorseIndex
 ---
 
 # GE-X-morseIndex: PSU Def. 3.7.14 and Thm. 3.7.18 pp. 97–100

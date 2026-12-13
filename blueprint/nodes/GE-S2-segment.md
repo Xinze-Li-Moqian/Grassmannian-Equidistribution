@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "§2 lem:index-criterion (overleaf/sections/02-preliminaries.tex:90) · overleaf/sections/02-preliminaries.tex:90-97 · paper/sections/02-preliminaries.tex:50-55"
 package: jacobi
-statement_inputs: [GE-D2-index, GE-D1-jacobi]
+statement_inputs: [GE-D2-index, GE-D1-jacobi, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base]
 proof_inputs: [GE-X-morseIndex]
 owner: unassigned
 interface_version: 1
