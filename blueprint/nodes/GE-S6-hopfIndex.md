@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.hopfAveragedIndexNonnegative
+lean_module: GrassmannianYangyang.Frozen.Paper.HopfAveragedIndex
 ---
 
 # GE-S6-hopfIndex: Averaged index inequality for base tests
