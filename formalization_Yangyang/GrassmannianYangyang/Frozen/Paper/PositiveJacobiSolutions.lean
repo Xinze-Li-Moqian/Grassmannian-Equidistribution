@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 public import GrassmannianYangyang.Frozen.Paper.NormalIndex
+public import GrassmannianYangyang.Provider.Paper.PositiveJacobiSolutions
 
 @[expose] public noncomputable section
 
@@ -25,6 +26,7 @@ theorem positiveJacobiSolutions
       -(g.scalarCurvature (baseProjection g (geodesicFlow g t z)) / 2) * j t) :
     (∀ (b : ℝ → ℝ), ContDiff ℝ ∞ b → HasCompactSupport b →
       normalIndex g z b = ∫ t : ℝ, j t ^ 2 * (deriv (fun s ↦ b s / j s) t) ^ 2) ∧
-    ¬HasConjugatePoints g (fun t : ℝ ↦ baseProjection g (geodesicFlow g t z)) := by sorry
+    ¬HasConjugatePoints g (fun t : ℝ ↦ baseProjection g (geodesicFlow g t z)) :=
+  Provider.positiveJacobiSolutions g z j smooth positive jacobi
 
 end GrassmannianYangyang

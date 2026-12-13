@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.positiveJacobiSolutions
 lean_module: GrassmannianYangyang.Frozen.Paper.PositiveJacobiSolutions
+provider_target: GrassmannianYangyang.Provider.positiveJacobiSolutions
+provider_module: GrassmannianYangyang.Provider.Paper.PositiveJacobiSolutions
+layer: paper
 lean_fingerprint: n1:00000000b433ea2f
 ---
 
@@ -39,14 +42,34 @@ See [GE-D2-index](GE-D2-index.md), [GE-D1-jacobi](GE-D1-jacobi.md).
 
 ## Proof
 
-Outline. Apply the square identity to every compact test. Its right side is nonnegative, contradicting the negative test supplied by the segment criterion if conjugate points occur.
+Outline. Use the positive-solution square identity for every test.
+Nonnegativity of the resulting index excludes any conjugate pair by the
+complete-line criterion.
 
-Use [GE-S2-square](GE-S2-square.md), [GE-S2-segment](GE-S2-segment.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:62-71.
+### Step 1: Apply the weighted square identity for the same geodesic
+
+Justification: Fix the given metric, unit direction and positive C² normal
+Jacobi solution $j$ on the entire real line, with curvature along that
+geodesic. For every smooth real compactly supported test $b$,
+[GE-S2-square](GE-S2-square.md) gives the displayed identity with that same
+$j$ and a pointwise nonzero denominator.
+
+### Step 2: A conjugate pair would give a negative test
+
+Justification: If the complete geodesic had conjugate times,
+[GE-S2-segment](GE-S2-segment.md) would supply a smooth real compactly
+supported $b$ of strictly negative index. Use Step 1 at that witness.
+At each time the integrand is a product of two real squares, so its
+integral is nonnegative. This contradicts the strict negativity of the
+index and excludes a conjugate pair.
 
 ## Lean correspondence
 
 Relative to registered literature inputs.
 
+- `GrassmannianYangyang.Provider.positiveJacobiSolutions` applies the frozen
+  positive-square identity to arbitrary compact smooth tests. The frozen
+  segment criterion supplies the negative witness in the contradiction.
 - Import `GrassmannianEquidistribution.Microlocal.index_eq_of_positive_jacobi` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/IndexForm/Scalar.lean:42` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.no_positive_jacobi` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_4/Proof.lean:28` at `836d63c`.
 
