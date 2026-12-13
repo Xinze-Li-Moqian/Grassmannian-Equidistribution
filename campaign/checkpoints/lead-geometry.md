@@ -2,7 +2,7 @@
 
 The owner approved the geometry and jacobi allocation in q1213-163933 and requested the Orca hierarchy handover via msg_f21e1c69a64a. The outgoing lead is Codex / gpt-6.2-sol / high, session orca_session_id:39a0332f-0a36-4083-8682-092105528f55, Task task_2e3949f3de5f, Dispatch ctx_aa1c6a9af310. The incoming lead takes over child Run **run_7fef509addb7** with `orca orchestration run-use --id run_7fef509addb7`. The paper coordinator receives results in **run_cef001381d97**, terminal term_d88376a5-96ca-4418-b300-bb3786eeaae5.
 
-Use the shared project checkout at `/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution` on `formalize-thm11`. Commit only owned paths by pathspec. Run `campaign_ops.py` from the root. Run `check_blueprint.py` from `formalization_Yangyang` with `--root ../blueprint`. Compile individual owned modules against the installed pins. Complete verification stays on CRC under the coordinator.
+Use the shared project checkout at `/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution` on `formalize-thm11`. Commit only owned paths by pathspec. Run `campaign_ops.py` from the root. Run `check_blueprint.py` from the formalization_Yangyang directory with `--root ../blueprint`. Compile individual owned modules against the installed pins. Complete verification stays on CRC under the coordinator.
 
 ## Run custody
 
