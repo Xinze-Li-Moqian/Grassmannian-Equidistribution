@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.jacobiCotangentTransport
 lean_module: GrassmannianYangyang.Frozen.Paper.JacobiCotangentTransport
 lean_fingerprint: n1:0000000019fd6da7
+provider_target: GrassmannianYangyang.Provider.jacobiCotangentTransport
+provider_module: GrassmannianYangyang.Provider.Paper.JacobiCotangentTransport
+layer: paper
 ---
 
 # GE-L2.5: Lemma 2.5 · Cotangent transport
@@ -98,6 +101,11 @@ does not require a global first integral or an invariant neighborhood.
 
 Strict library implementation for the indicated claim or its stated specialization.
 
+- `GrassmannianYangyang.Provider.jacobiCotangentTransport` uses the frozen
+  covector child for the scalar equation and nonvanishing. The provider
+  proves the local first-integral clause using joint smooth angular
+  coordinates, the compact interval tube and the derivative of the
+  resulting negative-time germ.
 - Import `GrassmannianEquidistribution.Surface.jacobi_of_first_integral` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_5/FirstIntegral.lean:66` at `836d63c`.
 - Import `GrassmannianEquidistribution.Microlocal.OrbitCharts.jacobi` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/Charts.lean:93` at `836d63c`.
 
