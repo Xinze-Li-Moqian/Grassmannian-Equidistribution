@@ -73,5 +73,9 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
    campaign/reviews/orchestrator-drafts-adoption.md (021e731b6 already adopted), release GE-D2-mode/wave and GE-S5-prime claims.
 2. Acceptance reports as they arrive: jacobi index (GE-D2-index, GE-L2.3, GE-L2.4), measures (9 nodes), conclusion (four).
 3. Freezes on statement-review PASS: GE-S6-hopfIndex; dynamics GE-S2-period, GE-D2-return and the two external stubs.
-4. Later: GE-S5-smoothReturn and the seven special literature children when those packages are staffed.
+4. Fifth lead (owner msg_4796ecbd79d3, recorded 2fef35c9b): at each task boundary check `uptime` and
+   `memory_pressure | tail -1`; when the 15-min load stays < 8 and memory free > 40%, raise max_leads to 5 and launch the
+   next ready unstaffed package (--keep-open, rotation, intake), preferring one the orchestrator has drafted; tell the relay.
+   At 18:17 EST: load 15-min 10.09, memory free 54%, so not yet.
+5. Later: GE-S5-smoothReturn and the seven special literature children when those packages are staffed.
 
