@@ -6,9 +6,12 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 
 | rank | event / msg | package | kind | nodes | age (UTC) | notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | msg_433917622c23 | jacobi | ready_for_review | GE-S2-frame, GE-S2-square, GE-S2-segment, GE-S2-persist, GE-S2-closed | 2026-12-13T22:48:02+00:00 | Acceptance PASS x5 (`ctx_92122155f376`, `campaign/reviews/jacobi-five-proofs-acceptance.md`); `jacobi` has no other running workers; forwarded to coordinator (`msg_bdae2ada4c83`) and review assistant (`msg_a6989dc44464`). |
-| 2 | L1158 | measures | ready_for_review | GE-S2-disint, GE-D2-cover | 2026-12-13T22:37:33+00:00 | Remaining open part of L1158 (`GE-L2.1` sketched at `dac2a7928`); both proved at `504771b4cb0f`, still `statement-frozen`; `measures` has active workers (`measures-statement-v1-batch2`, `measures-proof-cont-weak`). |
-| 3 | msg_e8d31eec260e | measures | ready_for_review | GE-S2-sheet, GE-L2.2 | 2026-12-13T22:50:21+00:00 | Statement review PASS x2 (`ctx_91f5356f21ee`, `campaign/reviews/measures-statement-v1-batch2.md`); `measures` has active worker (`measures-proof-cont-weak`); forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`dispatch:ctx_638567d05962`). |
+| 1 | L1348 | conclusion | blocker | GE-S6-glue, GE-S6-lower, GE-S6-dense, GE-S6-sum | 2026-12-13T23:02:45+00:00 | Bounded integration FAIL on `file-hashes` (pending shared config changes) + `config-pins` (Lake path-dependency checker defect). |
+| 2 | L1332 | measures | ready_for_review | GE-L2.2, GE-S2-liouville, GE-L2.1 | 2026-12-13T23:00:13+00:00 | Remaining open part (`GE-S2-sheet` `formalized` at L1351, `GE-L2.2` `sketched` at L1353); request `proof_inputs` edges on `GE-L2.2, GE-S2-liouville` and `formalized` promotion. |
+| 3 | L1342 | conclusion | ready_for_review | GE-S6-O, GE-S6-empty | 2026-12-13T23:01:40+00:00 | Blueprint sketch checks + lint pass; request `sketched` promotion. |
+| 4 | L1343 | jacobi | ready_for_review | GE-D2-index | 2026-12-13T23:01:52+00:00 | Focused proof & consumer-use checks pass; request `formalized` promotion and inclusion with `GE-L2.3, GE-L2.4` in next acceptance scope. |
+| 5 | L1344 | jacobi | ready_for_review | GE-L2.5 | 2026-12-13T23:01:52+00:00 | Provider proves local first-integral clause and sketches parent against `GE-S2-covector`; request `sketched` promotion. |
+| 6 | L1226 | conclusion | interface_change | GE-S6-hopfIndex | 2026-12-13T22:46:14+00:00 | Propose internal `GE-S6-hopfIndex` child for averaged index inequality of `GE-S6-Hopf`. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -54,6 +57,10 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Content:** `GE-S2-sheet` and `GE-L2.2` both PASS at `504771b4cb0f7b0666c66f3cd1cdea07378344ae`; report `campaign/reviews/measures-statement-v1-batch2.md` (uncommitted sha256 `84ddf767af9ffcdfd98ff221c3991b66f5fc9f15ceb09b49f1aa90eea528a6b0`); non-blocking note on omitted nonorientability/connectedness.
   - **Checks:** `check-receipt` on `campaign/reviews/measures-statement-v1-batch2.md`: `7 hash claims, 0 mismatches, 0 unchecked`; `shasum -a 256` verified.
   - **Action:** Queued #3 (`ready_for_review`) and forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`dispatch:ctx_638567d05962`) (no reply to reviewer).
+- **2026-12-13 `msg_96da055aab6d`** — From `jacobi` lead (`ctx_ecf3b2e00f26` / `structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e`), Subject: `Jacobi index and transport check receipts`.
+  - **Content:** `GE-L2.3` link, `GE-D2-index` definition checks, and `GE-L2.5` sketch documented in `campaign/worker-reports/jacobi-index-transport-stage.md` and `campaign/checkpoints/lead-jacobi.md` at `e98f2498a8c6c356b2ccc13a716c01edbabca2e5`; `check-names` passed (5/5); canonical promotion requests already sent to paper Run (`L1343`, `L1344`).
+  - **Checks:** `check-receipt` on `campaign/worker-reports/jacobi-index-transport-stage.md` and `campaign/checkpoints/lead-jacobi.md`: `0 hash claims, 0 mismatches, 0 unchecked`.
+  - **Action:** Synced queue from `events.jsonl` (removed completed `jacobi` 5-proof acceptance, `measures` `GE-S2-disint/GE-D2-cover`, `measures` batch-2 freeze; added open items `L1348`, `L1332`, `L1342`, `L1343`, `L1344`, `L1226`); logged `msg_96da055aab6d` for digest.
 
 ## Pending / Open Issues
 (None yet.)
