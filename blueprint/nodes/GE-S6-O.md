@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.residualLineEquidistributedOnInterior
 lean_module: GrassmannianYangyang.Frozen.Paper.ResidualLineEquidistributedOnInterior
 lean_fingerprint: n1:00000000c803fc51
+provider_target: GrassmannianYangyang.Provider.residualLineEquidistributedOnInterior
+provider_module: GrassmannianYangyang.Provider.Paper.ResidualLineEquidistributedOnInterior
+layer: paper
 ---
 
 # GE-S6-O: Residual line equidistribution on O
@@ -34,26 +37,19 @@ See [GE-D1-region](GE-D1-region.md), [GE-D1-projected](GE-D1-projected.md), [GE-
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:25–34).
+Outline. For a metric in the relative residual event of [GE-T1.4](GE-T1.4.md), take its individual sequence. Apply [GE-S6-average](GE-S6-average.md) to each continuous line test and identify the weighted averages with the cumulative projected integrals. This implements paper/sections/06-conclusion.tex:25–34.
 
-~~~tex
-On $\mathcal O$, Theorem~\ref{thm:individual} gives a residual set
-of metrics with individual convergence \eqref{eq:individual}.
-Fix one of these metrics. The sum of the lengths tends to infinity
-since a nonconstant closed geodesic of a fixed compact metric has
-a positive length lower bound given by the injectivity radius.
-For each continuous test, split the average \eqref{eq:averages}
-into a fixed finite initial part and a tail on which the normalized
-orbit errors are uniformly small. The initial part has vanishing
-relative weight, so the averages converge to $m_g$. Projection to
-$G_1(M)$ gives \eqref{eq:grassmannian}.
-~~~
+### Step 1: The individual sequence gives convergence of each line test
 
-Use [GE-T1.4](GE-T1.4.md), [GE-S6-sum](GE-S6-sum.md), [GE-S6-average](GE-S6-average.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:25-34.
+Justification: Fix $g$ in the residual event on $\mathcal O=\operatorname{int}\mathcal N$ supplied by GE-T1.4. Take its sequence $\gamma_j$ of marked periodic trajectories for the flow of this single $g$. Let $T_j$ be their positive periods, $\eta_j$ their symmetrized probabilities, $m_g$ Liouville probability, $q$ tangent-line projection, and $\Lambda_g=q_*m_g$. For every continuous real $H$ on the line space, $H\circ q$ is continuous on the compact unit tangent bundle of $g$. Therefore weak convergence $\eta_j\to m_g$ gives $a_j=\int H\circ q\,d\eta_j\to\int H\,d\Lambda_g$ by change of variables under the pushforward.
+
+### Step 2: Period-weighted convergence gives the cumulative law
+
+Justification: [GE-S6-sum](GE-S6-sum.md) for the same fixed metric and same marked sequence gives $\sum_{j<n}T_j\to+\infty$. Together with $T_j>0$ this meets all assumptions of GE-S6-average, so $\sum_{j\le n}T_j a_j/\sum_{j\le n}T_j\to\int H\,d\Lambda_g$. The tangent-line projection identifies a unit vector with its reversal. Thus the two halves of [GE-D1-sym](GE-D1-sym.md) integrate $H\circ q$ equally, and $T_ja_j$ is the time integral of $H$ along the projected trajectory over its full marked period. Both the numerator and denominator use the nonempty prefix through $n$. Hence the limit is the required cumulative line test. The witness sequence came from GE-T1.4 before choosing $H$, so it works simultaneously for all tests. Its distinct traces are available but impose no additional requirement on the cumulative conclusion.
 
 ## Lean correspondence
 
-Reduction. The remaining manuscript premises are open.
+The provider `GrassmannianYangyang.Provider.residualLineEquidistributedOnInterior` unpacks the frozen Theorem 1.4 witness, applies the frozen period-sum and weighted-average results, and uses the strict library's projection identity for the reversal-invariant line map. The deduction remains conditional on the proof of Theorem 1.4.
 
 - Adapt `GrassmannianEquidistribution.projectedEquidistributed_of_individual` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Proof.lean:23` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.lengthEquidistributed_of_tendsto` from `formalization/GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean:50` at `836d63c`.

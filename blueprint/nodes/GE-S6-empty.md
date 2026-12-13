@@ -15,6 +15,9 @@ constitutional: true
 lean_target: GrassmannianYangyang.emptyInteriorOfNonnegativeEuler
 lean_module: GrassmannianYangyang.Frozen.Paper.EmptyInteriorOfNonnegativeEuler
 lean_fingerprint: n1:00000000cbb814b0
+provider_target: GrassmannianYangyang.Provider.emptyInteriorOfNonnegativeEuler
+provider_module: GrassmannianYangyang.Provider.Paper.EmptyInteriorOfNonnegativeEuler
+layer: paper
 ---
 
 # GE-S6-empty: No interior in nonnegative Euler characteristic
@@ -47,7 +50,7 @@ Justification: If $g$ were in $\mathcal O=\operatorname{int}\mathcal N$, then $g
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.emptyInteriorOfNonnegativeEuler` in `GrassmannianYangyang.Frozen.Paper.EmptyInteriorOfNonnegativeEuler`. New source gate combining the positive and zero Euler cases. Only the interior is asserted empty in the combined conclusion.
+The provider `GrassmannianYangyang.Provider.emptyInteriorOfNonnegativeEuler` combines the Hopf sign and equality clause with Gauss–Bonnet to force zero curvature for every metric in the locus. It uses the flatness perturbation at a hypothetical point of the interior. The proof depends on the frozen external Gauss–Bonnet stub and the Hopf and flatness proofs.
 
 
 ## Open issues
