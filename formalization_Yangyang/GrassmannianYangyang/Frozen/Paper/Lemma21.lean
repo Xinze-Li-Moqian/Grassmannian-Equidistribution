@@ -9,6 +9,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.Lemma21
 
 @[expose] public noncomputable section
 
@@ -48,6 +49,7 @@ theorem lemma21WeakLimitsClosedGraph
       (liouville g).map (radial g r) ∈
         {μ : ProbabilityMeasure (UnitSphere r) | μ.map (radial r g) ∈ admissible g}) ∧
     IsClosed {p : SmoothMetric B M × ProbabilityMeasure (UnitSphere r) |
-      p.2.map (radial r p.1) ∈ admissible p.1} := by sorry
+      p.2.map (radial r p.1) ∈ admissible p.1} :=
+  Provider.lemma21WeakLimitsClosedGraph r
 
 end GrassmannianYangyang

@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.orientationSheetLift
+lean_module: GrassmannianYangyang.Frozen.Paper.SheetLift
 ---
 
 # GE-S2-sheet: Equal-weight lift and area factor
@@ -37,13 +39,15 @@ The source argument is located at paper/sections/02-preliminaries.tex:26-36.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Frozen candidate `GrassmannianYangyang.orientationSheetLift` in `GrassmannianYangyang.Frozen.Paper.SheetLift`. Strict library implementation using `GrassmannianYangyang.orientationCover`.
 
 - Import `GrassmannianEquidistribution.OrientationLift.lift_integral` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean:43` at `836d63c`.
 - Import `GrassmannianEquidistribution.OrientationLift.area_mass` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Area.lean:40` at `836d63c`.
 - Import `GrassmannianEquidistribution.OrientationLift.area_lift` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Area.lean:79` at `836d63c`.
 - Import `GrassmannianEquidistribution.OrientationLift.sphereProjection_flow` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Directions.lean:73` at `836d63c`.
 - Import `GrassmannianEquidistribution.OrientationLift.sphereProjection_reverse` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Directions.lean:60` at `836d63c`.
+- Import `GrassmannianEquidistribution.OrientationLift.lift_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean:52` at `836d63c`.
+- Import `GrassmannianEquidistribution.OrientationLift.map_liouville` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean:86` at `836d63c`.
 
 ## Open issues
 

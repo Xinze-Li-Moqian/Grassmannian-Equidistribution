@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.orientationDoubleCover
+lean_module: GrassmannianYangyang.Frozen.Paper.OrientationDoubleCover
 ---
 
 # GE-L2.2: Lemma 2.2 · Orientation double cover
@@ -58,7 +60,7 @@ Use [GE-S2-sheet](GE-S2-sheet.md) for this implication. The detailed argument is
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Frozen candidate `GrassmannianYangyang.orientationDoubleCover` in `GrassmannianYangyang.Frozen.Paper.OrientationDoubleCover`. Strict library implementation using `GrassmannianYangyang.orientationCover`, including the labelled project addition `map_admissible` needed by `GE-S2-liouville`.
 
 - Import `GrassmannianEquidistribution.OrientationLift.lift_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean:52` at `836d63c`.
 - Import `GrassmannianEquidistribution.OrientationLift.map_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean:66` at `836d63c`.

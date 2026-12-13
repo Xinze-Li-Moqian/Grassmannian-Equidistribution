@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.orientationCover
 lean_module: GrassmannianYangyang.Frozen.Paper.OrientationCover
+layer: paper
 lean_fingerprint: n1:000000000a7ace4a:0000000044ffb96a
 ---
 

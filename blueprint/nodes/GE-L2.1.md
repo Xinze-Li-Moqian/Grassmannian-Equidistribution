@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.lemma21WeakLimitsClosedGraph
 lean_module: GrassmannianYangyang.Frozen.Paper.Lemma21
+provider_target: GrassmannianYangyang.Provider.lemma21WeakLimitsClosedGraph
+provider_module: GrassmannianYangyang.Provider.Paper.Lemma21
+layer: paper
 lean_fingerprint: n1:00000000033cdda3
 ---
 
@@ -40,9 +43,25 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D1-liouville](GE-D1-liouville.m
 
 ## Proof
 
-Outline. Pass each symmetry and the marginal separately to the limit, then use compactness of Prob(Y) and Liouville membership for nonempty compact fibres.
+Outline. Fix a reference metric $r$ on the closed connected surface $M$ and assemble the four clauses of Lemma 2.1 directly from the four frozen proof inputs [GE-S2-weak](GE-S2-weak.md), [GE-S2-cont](GE-S2-cont.md), [GE-S2-graph](GE-S2-graph.md), and [GE-S2-liouville](GE-S2-liouville.md) (conditional on the frozen external stub [GE-X-liouville](GE-X-liouville.md) through [GE-S2-liouville](GE-S2-liouville.md)).
 
-Use [GE-S2-weak](GE-S2-weak.md), [GE-S2-cont](GE-S2-cont.md), [GE-S2-graph](GE-S2-graph.md), [GE-S2-liouville](GE-S2-liouville.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:4-24.
+### Step 1: Pass weak limits of projections and each invariance separately
+
+Justification: For any metric $g$, sequence $a_j \to g$ smoothly, and weakly convergent sequence of finite measures $\mu_j \rightharpoonup \nu$ on $S_r M$, apply [GE-S2-weak](GE-S2-weak.md) (`weakLimitsInvariant r g ha hμ`) directly. This yields weak convergence of the footpoint pushforwards $\pi_*\mu_j \rightharpoonup \pi_*\nu$ unconditionally, flow invariance of $\nu$ under the $g$-conjugated flow when each $\mu_j$ is $a_j$-flow invariant, and reversal invariance of $\nu$ when each $\mu_j$ is reversal invariant.
+
+### Step 2: Establish weak continuity of the radially transported Liouville probability
+
+Justification: Apply the third conjunct of [GE-S2-cont](GE-S2-cont.md) (`weakContinuityMeasures r`), which asserts continuity of $g \mapsto (\mathfrak m_g)_* R_{g \to r}$ in the weak probability topology on $S_r M$.
+
+### Step 3: Show every reference admissible fibre is compact and contains the transported Liouville probability
+
+Justification: For any smooth metric $g$, compactness of the reference admissible fibre $\{\mu \in \mathrm{Prob}(S_r M) \mid (R_{r \to g})_* \mu \in \mathcal P_g\}$ is the second conjunct of [GE-S2-graph](GE-S2-graph.md) (`admissibleClosedGraph r`). To see that $(R_{g \to r})_* \mathfrak m_g$ lies in this fibre, observe that pushing forward by $R_{r \to g}$ cancels $R_{g \to r}$ (`SmoothMetric.radial_probability_inverse g r`), reducing membership to $\mathfrak m_g \in \mathcal P_g$, which is [GE-S2-liouville](GE-S2-liouville.md) (`liouvilleMemAdmissible g`).
+
+### Step 4: Conclude closedness of the admissible graph
+
+Justification: The first conjunct of [GE-S2-graph](GE-S2-graph.md) (`admissibleClosedGraph r`) gives closedness of $\{(g, \mu) \in \mathrm{Met}^\infty(M) \times \mathrm{Prob}(S_r M) \mid (R_{r \to g})_* \mu \in \mathcal P_g\}$.
+
+The detailed source argument is located at paper/sections/02-preliminaries.tex:4-24.
 
 ## Lean correspondence
 

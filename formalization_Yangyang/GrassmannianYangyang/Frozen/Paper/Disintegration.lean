@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.Disintegration
 
 @[expose] public noncomputable section
 
@@ -38,6 +39,7 @@ theorem disintegrationAdmissible
           ∫ x : M, ∫ z : UnitSphere g, f z ∂(κ x) ∂(areaProbability g : Measure M)) ∧
       (∀ᵐ x ∂(area g : Measure M),
         (κ x).map (reversal g) = κ x ∧
-        ∀ᵐ z ∂(κ x), baseProjection g z = x ∧ z ∈ (μ : Measure (UnitSphere g)).support) := by sorry
+        ∀ᵐ z ∂(κ x), baseProjection g z = x ∧ z ∈ (μ : Measure (UnitSphere g)).support) :=
+  Provider.disintegrationAdmissible g hμ
 
 end GrassmannianYangyang

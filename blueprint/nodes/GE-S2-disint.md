@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.disintegrationAdmissible
 lean_module: GrassmannianYangyang.Frozen.Paper.Disintegration
+provider_target: GrassmannianYangyang.Provider.disintegrationAdmissible
+provider_module: GrassmannianYangyang.Provider.Paper.Disintegration
+layer: paper
 lean_fingerprint: n1:00000000b6bf7458
 ---
 
@@ -34,7 +37,19 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D1-angle](GE-D1-angle.md), [GE-
 
 ## Proof
 
-Outline. Disintegrate over π on compact metrizable spaces. Reversing the kernel gives another disintegration over the same marginal, so almost-everywhere uniqueness gives the symmetry.
+Outline. Disintegrate $\mu \in \mathcal P_g$ over the footpoint projection $\pi : S_g M \to M$ on the compact metrizable (hence standard Borel) unit tangent bundle using the regular conditional probability kernel `fiberKernel`, then use almost-everywhere uniqueness of disintegration and reversal invariance of $\mu$ to obtain antipodal invariance and fibre/support concentration for $dA_g$-almost every base point.
+
+### Step 1: Construct the Markov disintegration kernel over the base projection
+
+Justification: Because $M$ is compact, Hausdorff, and second countable, $S_g M$ is compact metrizable and hence a standard Borel space (`SmoothMetric.sphereStandardBorel`). Set $\kappa = \mathrm{fiberKernel}(\pi, \mu) : \mathrm{Kernel}(M, S_g M)$, which is a Markov kernel by `fiberKernel_markov`.
+
+### Step 2: Recover the measure and Bochner integrals by binding over normalized area
+
+Justification: Since $\mu \in \mathcal P_g$ satisfies $\pi_*\mu = dA_g / A_g$, `SmoothMetric.disintegrate_admissible` gives $(dA_g / A_g).\mathrm{bind}(\kappa) = \mu$, and `SmoothMetric.integral_disintegrate_admissible` specialized to $E = \mathbb R$ gives $\int_{S_g M} f\,d\mu = \int_M \int_{S_g M} f\,d\kappa(x)\,d(A_g/A_g)(x)$ for every $\mu$-integrable real function $f$.
+
+### Step 3: Deduce area-almost-everywhere reversal invariance and fibre/support concentration
+
+Justification: Normalized area $dA_g/A_g$ and unnormalized area $dA_g$ have the same null sets (`SmoothMetric.areaProbability_ae`). Applying `SmoothMetric.conditional_admissible` to $h_\mu : \mu \in \mathcal P_g$ yields for $dA_g$-almost every $x \in M$ that $\iota_*\kappa(x) = \kappa(x)$ (by pushing the disintegration along the fibrewise reversal $\iota$ and invoking a.e. uniqueness) and that $\kappa(x)$-almost every $z \in S_g M$ satisfies $\pi(z) = x$ and $z \in \mathrm{supp}\,\mu$.
 
 The source argument is located at paper/sections/02-preliminaries.tex:106-117.
 
