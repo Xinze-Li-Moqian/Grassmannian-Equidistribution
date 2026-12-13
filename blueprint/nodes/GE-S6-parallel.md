@@ -1,7 +1,7 @@
 ---
 id: GE-S6-parallel
 kind: step
-status: scaffold
+status: statement-specified
 source: "§6 rem:torus (overleaf/sections/06-conclusion.tex:16) · paper/sections/06-conclusion.tex:130-134"
 package: special
 statement_inputs: [GE-D1-normal, GE-D1-admissible, GE-D1-angle]
@@ -19,7 +19,11 @@ ml: []
 
 On any flat torus take normalized area times the equally weighted opposite parallel directions. Translation invariance and reversal give admissibility. Atomic fibres distinguish the result from Liouville.
 
+The law belongs to P_g and differs from m_g.
+
 ## Conventions
+
+Use m_g for Liouville probability. Orbit probabilities divide the time integral by the marked period. Symmetrization averages the original and reversed laws. A quotient flow preserves time when qφ_t=ψ_t q for every real t.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,9 @@ See [GE-D1-normal](GE-D1-normal.md), [GE-D1-admissible](GE-D1-admissible.md), [G
 
 ## Proof
 
-Outline. The source argument is located at paper/sections/06-conclusion.tex:130-134. Expansion is pending.
+Outline. Parallel translation preserves each direction and the flat area law. Reversal swaps the two atoms. Their union has full mass for the constructed law and zero angular measure for m_g.
+
+The source argument is located at paper/sections/06-conclusion.tex:130-134.
 
 ## Lean correspondence
 

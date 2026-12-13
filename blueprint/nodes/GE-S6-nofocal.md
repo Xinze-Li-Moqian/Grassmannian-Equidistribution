@@ -1,7 +1,7 @@
 ---
 id: GE-S6-nofocal
 kind: step
-status: scaffold
+status: statement-specified
 source: "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · overleaf/sections/06-conclusion.tex:7-7 · paper/sections/01-introduction.tex:119-123 · paper/sections/06-conclusion.tex:100-106"
 package: special
 statement_inputs: [GE-D1-orbitLaw, GE-D1-liouville, GE-D4-chi]
@@ -19,7 +19,11 @@ ml: []
 
 For a fixed no-focal-points metric with χ<0, lifted periodic probabilities tend to Liouville by singleton fibres almost everywhere. Project the orientation cover when needed. The assertion holds before and after symmetrization.
 
+Thus there exists a sequence of single periodic orbit probabilities converging weakly to m_g, also after symmetrization, for each fixed such metric, oriented or otherwise.
+
 ## Conventions
+
+Use m_g for Liouville probability. Orbit probabilities divide the time integral by the marked period. Symmetrization averages the original and reversed laws. A quotient flow preserves time when qφ_t=ψ_t q for every real t.
 
 For surface statements take M closed, connected and smooth of real dimension two. Allow nonorientability unless explicitly excluded. Use Borel measures, smooth metric topology and weak convergence on continuous tests for finite measures on compact bundles.
 
@@ -27,7 +31,19 @@ See [GE-D1-orbitLaw](GE-D1-orbitLaw.md), [GE-D1-liouville](GE-D1-liouville.md), 
 
 ## Proof
 
-Outline. Use [GE-S6-null](GE-S6-null.md), [GE-S6-spec](GE-S6-spec.md), [GE-S6-lift](GE-S6-lift.md), [GE-L2.2](GE-L2.2.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:100-106.
+Outline. Reference argument (paper/sections/06-conclusion.tex:100–106).
+
+~~~tex
+Lift the periodic probabilities by the periodic points just obtained.
+Time preservation ensures that their projections are the prescribed
+probabilities. Every weak limit of the lifts projects to the image of
+$m_g$ and hence equals $m_g$ by disintegration, since almost every
+fiber for this image measure is a singleton. On a nonorientable
+surface apply the argument to the orientation cover and project its
+periodic orbits. In either case symmetrization preserves the limit.
+~~~
+
+Use [GE-S6-null](GE-S6-null.md), [GE-S6-spec](GE-S6-spec.md), [GE-S6-lift](GE-S6-lift.md), [GE-L2.2](GE-L2.2.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:100-106.
 
 ## Lean correspondence
 
