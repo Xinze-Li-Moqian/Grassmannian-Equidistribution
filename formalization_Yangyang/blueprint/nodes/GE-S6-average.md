@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.weightedLimit
 lean_module: GrassmannianYangyang.Frozen.Paper.WeightedLimit
+lean_fingerprint: n1:000000006726809a
 ---
 
 # GE-S6-average: Positive weighted averages preserve limits
