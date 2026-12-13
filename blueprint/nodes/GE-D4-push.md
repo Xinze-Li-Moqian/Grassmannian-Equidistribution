@@ -23,6 +23,8 @@ For each such ν, 𝒞_g(ν) is the image on E of the transverse measure on orie
 
 ## Conventions
 
+Use actual oriented complete lines modulo time shift first. Characterize their transverse law by the flow-box product identity. Push it once through the unordered endpoint map to the fixed E of GE-D4-current. This already sums both orientations, including when several actual lines have the same endpoints. For a symmetrized arclength law on an n-fold traversal the two contributions n/2 yield n. Full local mass per sheet here differs from the probability lift on the orientation cover. Existence of the transverse law and local finiteness of the image are proof obligations (paper/sections/04-currents.tex:104–133).
+
 Let Γ be the deck group and E=((∂∞M̃)² ∖ diagonal)/swap for the fixed auxiliary hyperbolic metric. Current convergence is vague on E. In the endpoint construction the metric belongs to N, the locus without conjugate points.
 
 For surface statements take M closed, connected and smooth of real dimension two. Assume χ(M)<0. Use one boundary circle, unordered endpoint pairs and ordered pairs of lines. L_g has mass A_g.
