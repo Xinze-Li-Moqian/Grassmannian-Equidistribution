@@ -76,3 +76,4 @@ end
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_44b5648dadaf | scope: statement | verdict: pass | campaign/reviews/GE-D2-index-statement.md
+- 2026-12-13 | reviewer: ctx_e2f8c2e83136 | scope: acceptance | verdict: pass | campaign/reviews/jacobi-index-acceptance.md
