@@ -23,6 +23,8 @@ For each k∈ℤ project a smooth f by (2π)⁻¹∫₀²π f(R_θ z)e^(−ikθ)
 
 ## Conventions
 
+A scalar distribution is a continuous complex-linear functional on smooth complex tests with the C∞ topology. Equality is tested on all such functions. A smooth f acts by ∫fφ dm_g, conjugation by ⟨ū,φ⟩=overline(⟨u,φ̄⟩), and X and V act by negative transpose since they preserve m_g. Thus the dual test for k uses e^(+ikθ). When θ′=θ−α(x), the local coefficient becomes e^(ikα(x))a_k. Disintegrate admissible μ over dA_g/A_g, with angular reference dθ/(2π). Write p=∑_{k>0}μ_k for the strictly positive projection of μ−m_g. Then p+conj(p)=μ−1 and F=1+2p. Use p for analytic rigidity and F for the support gap. See paper/sections/02-preliminaries.tex:89–137 and overleaf/sections/02-preliminaries.tex:146–176,210–219.
+
 In the angular setting M is oriented and V generates positive rotation. In analytic charts take covectors in the punctured real cotangent bundle.
 
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.

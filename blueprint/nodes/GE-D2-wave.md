@@ -23,7 +23,7 @@ A pair (x,ξ), ξ≠0, is absent if there exist a neighborhood U of x, an open c
 
 ## Conventions
 
-In the angular setting M is oriented and V generates positive rotation. In analytic charts take covectors in the punctured real cotangent bundle.
+Work in an analytic chart on a real analytic manifold. Boundedness means common compact support K inside the chart and one finite order and constant bounding the sequence on tests by the corresponding supremum seminorm on a fixed compact neighborhood of K. Evaluate the negative exponential against u_N with a cutoff identically one near K. Define WF_A only on ξ≠0 by failure of the stated estimate. Under analytic chart pullback by f use (x,Df(x)ᵀη) for (f(x),η). Forward transport therefore uses the inverse transpose. See SW Proposition B.2, pp. 32–33, overleaf/sections/02-preliminaries.tex:260–284 and paper/sections/03-conjugate-points.tex:105–156.
 
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.
 
