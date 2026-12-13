@@ -22,19 +22,47 @@
     "coordinator_assistant": null,
     "coordinator_review_assistant": null,
     "lead": {
-      "agent": "codex",
-      "model": "gpt-6.2-sol",
-      "effort": "high"
+      "pool": [
+        {
+          "agent": "codex",
+          "model": "gpt-6.2-sol",
+          "effort": "high"
+        },
+        {
+          "agent": "antigravity",
+          "model": "gemini-4-neon-high"
+        }
+      ],
+      "selection": "rotation",
+      "note": "Owner 2026-12-13: leads and workers also use agy Neon, especially when Codex weekly usage is high."
     },
     "worker_hard": {
-      "agent": "codex",
-      "model": "gpt-6.3-astra",
-      "effort": "medium"
+      "pool": [
+        {
+          "agent": "codex",
+          "model": "gpt-6.3-astra",
+          "effort": "medium"
+        },
+        {
+          "agent": "antigravity",
+          "model": "gemini-4-neon-medium"
+        }
+      ],
+      "selection": "rotation"
     },
     "worker_routine": {
-      "agent": "codex",
-      "model": "gpt-6.3-astra",
-      "effort": "low"
+      "pool": [
+        {
+          "agent": "codex",
+          "model": "gpt-6.3-astra",
+          "effort": "low"
+        },
+        {
+          "agent": "antigravity",
+          "model": "gemini-4-neon-low"
+        }
+      ],
+      "selection": "rotation"
     },
     "reviewer": {
       "rule": "different_agent_from_all_contributors",
@@ -87,10 +115,10 @@
         "mode": "switch",
         "trigger": "usage above stop_percent, or unavailable",
         "use": {
-          "agent": "claude",
-          "model": "claude-opus-5-5",
-          "effort": "high"
-        }
+          "agent": "antigravity",
+          "model": "gemini-4-neon-medium"
+        },
+        "note": "Owner 2026-12-13: when Codex is at STOP, use agy Neon."
       },
       "claude": {
         "mode": "switch",
@@ -136,6 +164,14 @@
         "session",
         "weekly"
       ]
+    },
+    "report_thresholds": {
+      "codex": {
+        "weekly": [
+          70,
+          85
+        ]
+      }
     }
   },
   "verification": {
