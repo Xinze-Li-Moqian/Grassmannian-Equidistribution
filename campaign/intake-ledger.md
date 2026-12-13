@@ -11,6 +11,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 | 3 | msg_cfba1efb4683 / msg_a6b0ea89c272 | jacobi | ready_for_review | GE-D2-index, GE-L2.3, GE-L2.4 | 2026-12-13T23:20:32+00:00 | Acceptance PASS x3 (`ctx_e2f8c2e83136`, candidate `3c76677c4450`, `campaign/reviews/jacobi-index-acceptance.md`); `check-receipt` `17/0/1` (manifest `ee8788a3a50f` verified `56247b07...`); forwarded to coordinator & review assistant. |
 | 4 | msg_5740cf821224 | jacobi | ready_for_review | GE-L2.5 | 2026-12-13T23:21:17+00:00 | Proved with no external stubs (`3919afe17343` / `7858741e1d48`, `campaign/worker-reports/jacobi-covector-proof.md`); `GE-S2-covector` formalized at `L1481`; `GE-L2.5` awaits `formalized` promotion. |
 | 5 | msg_1c35210fb5f5 | dynamics | ready_for_review | GE-S2-period | 2026-12-13T23:24:37+00:00 | Proved unconditionally at `77a39ad41993` (`check-receipt` `3/3 ok`); request `statement-frozen -> sketched -> formalized`; forwarded to coordinator. |
+| 6 | msg_e9bf68328121 | measures | ready_for_review | GE-S2-sheet, GE-L2.2, GE-S2-liouville | 2026-12-13T23:25:19+00:00 | Acceptance PASS x3 (`ctx_640927fc2069`, candidate `7b5a39ecc1f1`, `campaign/reviews/measures-acceptance-v1-cover.md`); `check-receipt` `34/34 ok`; forwarded to coordinator & review assistant. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -113,6 +114,10 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_a6b0ea89c272`** — From `jacobi` lead (`ctx_ecf3b2e00f26`): `Publish three passing Jacobi index verdicts` (deduplicated into queue #3 with `msg_cfba1efb4683`).
 - **2026-12-13 `msg_1c35210fb5f5`** — From `dynamics` lead (`ctx_dad8d2deef0d`): `dynamics promotion request: GE-S2-period proved unconditionally (77a39ad4)`. `check-receipt` at `77a39ad41993a41333e4de9f544a80959b87ed5a`: `3 hash claims, 0 mismatches, 0 unchecked`. Queued #5 and forwarded to coordinator (`run:run_cef001381d97`).
 - **2026-12-13 `msg_37e7b1fe7996`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Support Lean drafts` (`9a8e17157` covers 9 support nodes, compiled with `lake env lean`, no gaps). Logged for digest.
+- **2026-12-13 `msg_e9bf68328121`** — From reviewer `ctx_640927fc2069` (`structworker_b3a62a51-3544-498c-a27c-a06c72229cf3`, `codex / gpt-6.3-astra / medium`), Subject: `Independent measures cover acceptance`.
+  - **Content:** `GE-S2-sheet` (unconditional), `GE-L2.2` (unconditional), `GE-S2-liouville` (conditional only on `GE-X-liouville`) all PASS at `7b5a39ecc1f164ee68dc25b1eaf528eab162bb43`; report `campaign/reviews/measures-acceptance-v1-cover.md` (sha256 `7083dc1446739e78c1aa0e9a35a9e7f46182e5ed8fe2402d6179d1bffd0cdc23`).
+  - **Checks:** `check-receipt` on `campaign/reviews/measures-acceptance-v1-cover.md`: `34 hash claims, 0 mismatches, 0 unchecked`; `shasum -a 256` verified.
+  - **Action:** Queued #6 (`ready_for_review`) and forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`structworker_5640a494-775f-445b-bcfb-55ad773131c7`) (no reply to reviewer).
 
 ## Pending / Open Issues
 (None yet.)
