@@ -24,6 +24,7 @@
 - Processed `msg_6fc6a71111a2` (corrected `dynamics` receipt at `829e7171f33d`): `check-receipt` passed `5 hash claims, 0 mismatches, 0 unchecked`; updated queue #2 note and logged for digest.
 - Processed `msg_8d0747070656` (`Jacobi index acceptance review active`, `ctx_e2f8c2e83136`): logged for digest and removed resolved `msg_120b7bf7ebd8/L1406` (`L1409`) and `L1226` (`L1414`) from queue (`1` item remains: `msg_c7e71c8ce8eb/L1408`).
 - Processed `msg_516a55baded6` (coordinator committed 10 `dynamics` `statement_inputs` edge sets): removed `msg_c7e71c8ce8eb/L1408` from queue (queue is now empty).
+- Processed `msg_8fb021e40eaa` (`Conclusion four-proof acceptance review is active`, `ctx_ddebb33b4bd6`) and `msg_822151c11f93` (`Fourier Lean drafts` at `7b5a39ecc`): logged both for digest.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
