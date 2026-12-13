@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§2 lem:index-criterion (overleaf/sections/02-preliminaries.tex:90) · overleaf/sections/02-preliminaries.tex:90-97 · paper/sections/01-introduction.tex:138-140 · paper/sections/02-preliminaries.tex:56-60"
 package: jacobi
 statement_inputs: [GE-D1-region, GE-D1-metric]
-proof_inputs: [GE-S2-segment, GE-S2-persist]
+proof_inputs: [GE-S2-segment, GE-S2-persist, GE-D1-base, GE-D1-flow, GE-D1-jacobi, GE-D1-reverse, GE-D1-sphere, GE-D2-index, GE-D2-radial]
 owner: unassigned
 interface_version: 1
 difficulty: standard
@@ -15,6 +15,9 @@ constitutional: true
 lean_target: GrassmannianYangyang.closedNoConjugate
 lean_module: GrassmannianYangyang.Frozen.Paper.ClosedNoConjugate
 lean_fingerprint: n1:00000000d16fca03
+provider_target: GrassmannianYangyang.Provider.closedNoConjugate
+provider_module: GrassmannianYangyang.Provider.Paper.ClosedNoConjugate
+layer: paper
 ---
 
 # GE-S2-closed: Closedness of N
@@ -72,6 +75,7 @@ the required closedness of $\mathcal N$.
 
 Draft `GrassmannianYangyang.closedNoConjugate` in `GrassmannianYangyang.Frozen.Paper.ClosedNoConjugate`. Source conclusion. The existing proof takes the Morse index result as a premise. It remains a proof obligation here.
 
+- `GrassmannianYangyang.Provider.closedNoConjugate` applies the two directions of the frozen segment criterion and the fixed-test clause of the frozen persistence theorem. The proof explicitly pulls the chart C² product neighborhood back along the fixed-direction section of the smooth metric space.
 - Import `GrassmannianEquidistribution.SmoothMetric.isClosed_noConjugatePoints` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean:76` at `836d63c`.
 - Adapt `ExternalInputs.closed_no_conjugate` from `formalization/ExternalInputs/Applications.lean:49` at `836d63c`.
 
@@ -80,8 +84,8 @@ Draft `GrassmannianYangyang.closedNoConjugate` in `GrassmannianYangyang.Frozen.P
 - [filled] `paper/sections/02-preliminaries.tex:56-60` passes from joint persistence
   to openness of the metric locus in one sentence. Step 2 supplies the radial
   section at a fixed witness and the continuous change of metric topology.
-- [note] The sketch awaits the frozen conclusions of GE-S2-segment and GE-S2-persist.
-  The planned closure is conditional on GE-X-morseIndex via GE-S2-segment.
+- [note] The sketch uses the frozen GE-S2-segment and GE-S2-persist statements.
+  The closure is conditional on GE-X-morseIndex via GE-S2-segment.
 
 ## Review log
 
