@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/05-selection.tex:218-224"
 package: selection
-statement_inputs: [GE-D1-sym, GE-D1-liouville, GE-D1-base, GE-D1-flow]
+statement_inputs: [GE-D1-sym, GE-D1-liouville, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-orbit, GE-D1-reverse, GE-D1-sphere, GE-D1-region, GE-D4-chi]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.distinctOrbitImages
+lean_module: GrassmannianYangyang.Frozen.Paper.DistinctOrbitImages
 ---
 
 # GE-S5-distinct: Extract distinct geometric images
