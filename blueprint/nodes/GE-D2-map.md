@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: false
+lean_target: GrassmannianYangyang.radialMap
+lean_module: GrassmannianYangyang.Frozen.Geometry.RadialMap
 ---
 
 # GE-D2-map: Radial rescaling on spheres
@@ -32,7 +34,12 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
+The underlying tangent vector is `GrassmannianYangyang.normalizeVector h z.val`.
+The source unit vector has a nonzero fibre component by `SmoothMetric.unit_ne_zero`.
+The existing `SmoothMetric.normalizeVector_unit` gives unit square norm in the
+destination metric, and `SmoothMetric.unit_iff` turns this into membership in the
+destination unit sphere. This is the existing radial map with the frozen normalizer
+made explicit.
 
 Existing definition and its local context, proposed for reuse.
 
@@ -50,6 +57,20 @@ def radialMap (z : g.Sphere) : h.Sphere :=
 ```
 
 - Import `GrassmannianEquidistribution.SmoothMetric.radialMap` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Radial.lean:74` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open scoped ContDiff Manifold
+open GrassmannianYangyang
+universe u v
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
+    (g h : SmoothMetric B M) (z : UnitSphere g)
+example : (radialMap g h z).val = normalizeVector h z.val := rfl
+example : (radialMap g h z).val.proj = z.val.proj := rfl
+example [FiniteDimensional ℝ B] : Continuous (radialMap g h) := g.continuous_radialMap h
+end
+```
 
 ## Open issues
 
