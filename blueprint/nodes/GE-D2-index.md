@@ -35,10 +35,38 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
+`GrassmannianYangyang.normalIndex` in `GrassmannianYangyang.Frozen.Paper.NormalIndex`
+uses the frozen flow and base projection to express the pinned diagonal
+index formula. Its sign predicates keep the same real test function.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.negativeIndex` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Index.lean:33` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.normalIndex` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Index.lean:30` at `836d63c`.
+
+```lean consumer-uses
+noncomputable section
+open GrassmannianYangyang MeasureTheory
+open scoped ContDiff Manifold
+universe u v
+
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+
+example (g : SmoothMetric B M) (z : UnitSphere g) : Prop :=
+  ∃ (b : ℝ → ℝ), ContDiff ℝ ∞ b ∧ HasCompactSupport b ∧ normalIndex g z b < 0
+
+example (g : SmoothMetric B M) (z : UnitSphere g) (b j : ℝ → ℝ) : Prop :=
+  normalIndex g z b = ∫ t : ℝ, j t ^ 2 * (deriv (fun s ↦ b s / j s) t) ^ 2
+
+example (g : SmoothMetric B M) (z : UnitSphere g) (t : ℝ) (b : ℝ → ℝ) : Prop :=
+  normalIndex g (geodesicFlow g t z) (fun s ↦ b (s + t)) = normalIndex g z b
+
+example (g h : SmoothMetric B M) (z : UnitSphere g) (identify : UnitSphere g → UnitSphere h)
+    (b : ℝ → ℝ) : Prop :=
+  normalIndex g z b < 0 → normalIndex h (identify z) b < 0
+
+end
+```
 
 ## Open issues
 
