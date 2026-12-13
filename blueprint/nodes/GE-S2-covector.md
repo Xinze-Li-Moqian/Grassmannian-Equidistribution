@@ -111,3 +111,4 @@ Strict library implementation for the indicated claim or its stated specializati
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_8de5ed8c76db | scope: statement | verdict: pass | campaign/reviews/jacobi-remaining-theorem-statements.md
+- 2026-12-13 | reviewer: ctx_30c2d660181e | scope: acceptance | verdict: pass | campaign/reviews/jacobi-transport-acceptance.md
