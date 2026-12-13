@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "§2 lem:jacobi-transport (overleaf/sections/02-preliminaries.tex:120) · overleaf/sections/02-preliminaries.tex:112-118 · paper/sections/02-preliminaries.tex:74-77"
 package: jacobi
-statement_inputs: [GE-D1-flow]
+statement_inputs: [GE-D1-flow, GE-D1-metric, GE-D1-sphere]
 proof_inputs: []
 owner: unassigned
 interface_version: 1

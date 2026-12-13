@@ -4,7 +4,7 @@ kind: definition
 status: statement-specified
 source: "§2 eq:index (overleaf/sections/02-preliminaries.tex:82) · overleaf/sections/02-preliminaries.tex:70-88 · paper/sections/02-preliminaries.tex:40-55"
 package: jacobi
-statement_inputs: [GE-D1-flow, GE-D1-base]
+statement_inputs: [GE-D1-flow, GE-D1-base, GE-D1-metric, GE-D1-sphere]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
