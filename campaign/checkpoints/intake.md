@@ -56,6 +56,8 @@
 - Processed `msg_c9477f96af93` (`Promote the Hopf parent to sketched`, `GE-S6-Hopf` at `5004085ed30b`): `check-receipt` `2/2 ok`, queued #4 and forwarded to coordinator.
 - Processed `msg_90c275617801` (`Selection Lean drafts` at `0f36a2449`): logged for digest.
 - Processed `msg_66eaabedc939` (`Density Lean drafts` at `71bb56a14`): logged for digest.
+- Processed `msg_3c0a9ce586da` (`conclusion` 4-proof acceptance review PASS x4, `ctx_ddebb33b4bd6`): `check-receipt` `16/16 ok`, `shasum -a 256` verified, queued #5 and forwarded to coordinator and review assistant.
+- Processed `msg_3e4256e9397e` (`conclusion` lead canonical acceptance request for 4 proofs): deduplicated into queue #5.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
