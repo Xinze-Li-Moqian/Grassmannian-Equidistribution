@@ -12,6 +12,8 @@ difficulty: standard
 variant: project
 ml: []
 external: true
+lean_target: GrassmannianYangyang.gaussBonnet
+lean_module: GrassmannianYangyang.Frozen.Paper.GaussBonnet
 ---
 
 # GE-S6-GB: Gauss–Bonnet with the surface convention
