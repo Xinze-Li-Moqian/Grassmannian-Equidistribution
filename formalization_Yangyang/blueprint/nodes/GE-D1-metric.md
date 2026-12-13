@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.SmoothMetric
+lean_module: GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 ---
 
 # GE-D1-metric: Smooth metrics and smooth topology

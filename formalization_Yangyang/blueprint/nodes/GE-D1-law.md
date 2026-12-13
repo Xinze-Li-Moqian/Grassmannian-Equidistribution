@@ -4,7 +4,7 @@ kind: definition
 status: statement-specified
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:12-23 · paper/sections/01-introduction.tex:17-28"
 package: geometry
-statement_inputs: [GE-D1-liouville, GE-D1-line, GE-D1-lines]
+statement_inputs: [GE-D1-liouville, GE-D1-line, GE-D1-lines, GE-D1-metric]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.lineProbability
+lean_module: GrassmannianYangyang.Frozen.Geometry.LineProbability
 ---
 
 # GE-D1-law: Grassmannian probability

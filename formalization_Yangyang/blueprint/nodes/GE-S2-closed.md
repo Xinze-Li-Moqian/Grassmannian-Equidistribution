@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.closedNoConjugate
+lean_module: GrassmannianYangyang.Frozen.Paper.ClosedNoConjugate
 ---
 
 # GE-S2-closed: Closedness of N

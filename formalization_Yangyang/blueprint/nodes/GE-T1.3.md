@@ -4,7 +4,7 @@ kind: theorem
 status: statement-specified
 source: "§1 thm:rigidity (overleaf/sections/01-introduction.tex:97) · overleaf/sections/01-introduction.tex:97-102 · paper/sections/01-introduction.tex:142-152 · paper/sections/03-conjugate-points.tex:331-360"
 package: main
-statement_inputs: [GE-D1-region, GE-D1-admissible, GE-D1-liouville, GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-line, GE-D1-law, GE-D1-base, GE-D1-normal]
+statement_inputs: [GE-D1-region, GE-D1-admissible, GE-D1-liouville, GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-line, GE-D1-law, GE-D1-base, GE-D1-normal, GE-D1-lines, GE-D1-sphere]
 proof_inputs: [GE-P3.5, GE-S3-Gdelta, GE-S3-project]
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: hard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.theorem13
+lean_module: GrassmannianYangyang.Frozen.Paper.Theorem13
 ---
 
 # GE-T1.3: Theorem 1.3 · Generic rigidity on C

@@ -4,7 +4,7 @@ kind: definition
 status: statement-specified
 source: "§1 sec:jacobi (overleaf/sections/02-preliminaries.tex:62) · overleaf/sections/01-introduction.tex:45-46 · overleaf/sections/02-preliminaries.tex:64-73 · paper/sections/01-introduction.tex:139-140"
 package: geometry
-statement_inputs: [GE-D1-sphere]
+statement_inputs: [GE-D1-sphere, GE-D1-metric]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.geodesicFlow
+lean_module: GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 ---
 
 # GE-D1-flow: Geodesic flow

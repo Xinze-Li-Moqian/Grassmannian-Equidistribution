@@ -4,7 +4,7 @@ kind: definition
 status: statement-specified
 source: "§2 sec:measures (overleaf/sections/02-preliminaries.tex:3) · overleaf/sections/02-preliminaries.tex:18-21 · paper/sections/02-preliminaries.tex:4-9"
 package: geometry
-statement_inputs: [GE-D1-sphere]
+statement_inputs: [GE-D1-sphere, GE-D1-metric]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.radial
+lean_module: GrassmannianYangyang.Frozen.Geometry.Radial
 ---
 
 # GE-D2-radial: Reference identification

@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.areaProbability
+lean_module: GrassmannianYangyang.Frozen.Geometry.AreaProbability
 ---
 
 # GE-D1-normal: Normalized area

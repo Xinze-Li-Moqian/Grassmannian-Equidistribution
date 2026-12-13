@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.TangentLines
+lean_module: GrassmannianYangyang.Frozen.Geometry.TangentLines
 ---
 
 # GE-D1-lines: Unoriented line bundle

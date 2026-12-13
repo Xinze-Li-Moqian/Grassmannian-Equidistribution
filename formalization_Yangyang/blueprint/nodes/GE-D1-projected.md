@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.ProjectedEquidistributed
+lean_module: GrassmannianYangyang.Frozen.Geometry.ProjectedEquidistributed
 ---
 
 # GE-D1-projected: Cumulative projected equidistribution

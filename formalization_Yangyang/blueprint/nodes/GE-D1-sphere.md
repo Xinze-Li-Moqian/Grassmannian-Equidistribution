@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.UnitSphere
+lean_module: GrassmannianYangyang.Frozen.Geometry.UnitSphere
 ---
 
 # GE-D1-sphere: Unit tangent bundle

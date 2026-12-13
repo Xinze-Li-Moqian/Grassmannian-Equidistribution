@@ -4,7 +4,7 @@ kind: definition
 status: statement-specified
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:12-15 · paper/sections/01-introduction.tex:17-20"
 package: geometry
-statement_inputs: [GE-D1-sphere, GE-D1-lines]
+statement_inputs: [GE-D1-sphere, GE-D1-lines, GE-D1-metric]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.lineProjection
+lean_module: GrassmannianYangyang.Frozen.Geometry.LineProjection
 ---
 
 # GE-D1-line: Tangent-line map

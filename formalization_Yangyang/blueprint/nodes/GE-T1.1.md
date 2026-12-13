@@ -4,7 +4,7 @@ kind: theorem
 status: statement-specified
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:28-43 · paper/sections/01-introduction.tex:30-45 · paper/sections/06-conclusion.tex:18-46"
 package: main
-statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-line, GE-D1-law, GE-D1-lines, GE-D1-liouville]
+statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-line, GE-D1-law, GE-D1-lines, GE-D1-liouville, GE-D1-sphere]
 proof_inputs: [GE-S6-C, GE-S6-O, GE-S6-glue, GE-S6-dense, GE-S1-curves, GE-S2-closed]
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: research
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.theorem11
+lean_module: GrassmannianYangyang.Frozen.Paper.Theorem11
 ---
 
 # GE-T1.1: Theorem 1.1 · Grassmannian equidistribution

@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.emptyInteriorOfNonnegativeEuler
+lean_module: GrassmannianYangyang.Frozen.Paper.EmptyInteriorOfNonnegativeEuler
 ---
 
 # GE-S6-empty: No interior in nonnegative Euler characteristic

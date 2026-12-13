@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.symmetrizedOrbit
+lean_module: GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit
 ---
 
 # GE-D1-sym: Symmetrized orbital probability

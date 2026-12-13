@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.surfaceEuler
+lean_module: GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 ---
 
 # GE-D4-chi: Euler characteristic of the surface

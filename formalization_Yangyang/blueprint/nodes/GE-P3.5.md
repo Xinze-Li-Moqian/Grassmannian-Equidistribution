@@ -4,7 +4,7 @@ kind: proposition
 status: statement-specified
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · overleaf/sections/03-conjugate-points.tex:112-115 · paper/sections/03-conjugate-points.tex:203-206 · paper/sections/03-conjugate-points.tex:208-329"
 package: density
-statement_inputs: [GE-D1-region, GE-D1-admissible, GE-D1-liouville, GE-D1-metric]
+statement_inputs: [GE-D1-region, GE-D1-admissible, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]
 proof_inputs: [GE-S3-mark, GE-S3-open, GE-S3-approx, GE-S3-descend, GE-S2-closed]
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: research
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.proposition35
+lean_module: GrassmannianYangyang.Frozen.Paper.Proposition35
 ---
 
 # GE-P3.5: Proposition 3.5 · Density of rigidity

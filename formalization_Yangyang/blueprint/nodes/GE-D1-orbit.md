@@ -4,7 +4,7 @@ kind: definition
 status: statement-specified
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:25-43 · overleaf/sections/02-preliminaries.tex:64-69 · paper/sections/01-introduction.tex:47-49"
 package: geometry
-statement_inputs: [GE-D1-flow]
+statement_inputs: [GE-D1-flow, GE-D1-metric, GE-D1-sphere]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.MarkedOrbit
+lean_module: GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 ---
 
 # GE-D1-orbit: Marked periodic trajectory

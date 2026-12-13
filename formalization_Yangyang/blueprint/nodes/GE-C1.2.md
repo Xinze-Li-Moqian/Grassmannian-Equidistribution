@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.corollary12
+lean_module: GrassmannianYangyang.Frozen.Paper.Corollary12
 ---
 
 # GE-C1.2: Corollary 1.2 · Smooth closing at the exact vector

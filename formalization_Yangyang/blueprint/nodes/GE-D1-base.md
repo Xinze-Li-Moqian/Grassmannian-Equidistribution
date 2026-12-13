@@ -4,7 +4,7 @@ kind: definition
 status: statement-specified
 source: "§1 sec:intro (overleaf/sections/01-introduction.tex:1) · overleaf/sections/01-introduction.tex:75-76 · paper/sections/01-introduction.tex:139-140"
 package: geometry
-statement_inputs: [GE-D1-sphere]
+statement_inputs: [GE-D1-sphere, GE-D1-metric]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 constitutional: true
+lean_target: GrassmannianYangyang.baseProjection
+lean_module: GrassmannianYangyang.Frozen.Geometry.BaseProjection
 ---
 
 # GE-D1-base: Footpoint projection
