@@ -2,6 +2,12 @@
 
 Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 
+## Queue (coordinator, in order)
+
+| rank | event / msg | package | kind | nodes | age (UTC) | notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | L1158 | measures | ready_for_review | GE-S2-disint, GE-D2-cover | 2026-12-13T22:37:33+00:00 | Remaining open part of L1158 (`GE-L2.1` sketched at `dac2a7928`); both proved at `504771b4cb0f`, still `statement-frozen`; `measures` has active workers (`measures-statement-v1-batch2`, `measures-proof-cont-weak`). |
+
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
 - **Leads:**
@@ -34,6 +40,10 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Content:** `GE-S6-C`, `GE-S6-O`, `GE-S6-dense`, `GE-S6-glue`, `GE-S6-lower`, `GE-S6-sum`, `GE-S6-Hopf`, `GE-S6-flat` all PASS at candidate `941c8aa8205106fe10d12cd4b5041862db6586e2`; report `campaign/reviews/conclusion-eight-statements.md` (uncommitted sha256 `ff4ad3db1eb9e869d35cf9b7290ccee2a48b623e1229cca9758b2207c1d0235a`); non-blocking prose nits on `GE-S6-dense` and `GE-S6-Hopf`.
   - **Checks:** `check-receipt` on `campaign/reviews/conclusion-eight-statements.md`: `17 hash claims, 0 mismatches, 0 unchecked`; `shasum -a 256` verified.
   - **Action:** Forwarded to coordinator (`run:run_cef001381d97`) via `--type handoff` for freeze decisions (no reply to reviewer).
+- **2026-12-13 `msg_24f7593bcfdc`** — From `jacobi` lead (`ctx_ecf3b2e00f26` / `structworker_eb9838b1-ceee-4b06-8e9d-729b8a882e2e`), Subject: `Five Jacobi proofs in acceptance review`.
+  - **Content:** Five-node batch (`GE-S2-frame`, `GE-S2-square`, `GE-S2-persist`, `GE-S2-segment`, `GE-S2-closed`) admitted for acceptance review (`task_486d41c3520d` / `ctx_92122155f376`, `run_ddd112c20fc9`, candidate `307aca5e53b72690c4779364d31c1519d015bc28`, manifest `campaign/reviews/jacobi-integration.json` at `a73938a6e907a32da99ab65832984eefc4098774`).
+  - **Checks:** Routine status receipt (acceptance review in progress).
+  - **Action:** Logged for digest (no coordinator decision required yet).
 
 ## Pending / Open Issues
 (None yet.)

@@ -2,7 +2,7 @@
 
 - **Role:** `intake` (Antigravity / Gemini 4 Hydrogen Medium / `default`)
 - **Task / Dispatch:** `task_078a80061b12` / `ctx_6b3063b291d6` (Orca session `orca_session_id:c5871932-433d-42e5-a058-a1148f18dc84`)
-- **Coordinator:** `run:run_cef001381d97` (review assistant `ctx_7c0f5f592da1`)
+- **Coordinator:** `run:run_cef001381d97` (review assistant latest dispatch `ctx_638567d05962`, terminal `structworker_5640a494-775f-445b-bcfb-55ad773131c7`)
 - **Main checkout HEAD:** `3b76ac402a056ac1ae563ff2cd2387a40d850376`
 - **Last updated:** 2026-12-13
 
@@ -13,6 +13,8 @@
 - Processed `msg_89096a441ad8` from `jacobi` lead (`Jacobi proof-worker receipts`): logged two admitted proof workers (`ctx_cc324d3dffaa` for `GE-S2-segment`, `ctx_760771927062` for `GE-S2-persist`) for digest.
 - Processed `msg_9961b376eb18` (`GE-S6-GB` statement review PASS) and `msg_84f41625ecc9` (`jacobi` 4 statement reviews PASS): ran `check-receipt` and `shasum -a 256` on both reports (0 mismatches), recorded in ledger, and forwarded both to coordinator (`run:run_cef001381d97`) for freeze decisions.
 - Processed `msg_504dd3a6caa1` (`conclusion` 8-statement review 8/8 PASS): ran `check-receipt` (`17 hash claims, 0 mismatches, 0 unchecked`) and `shasum -a 256` on `campaign/reviews/conclusion-eight-statements.md`, recorded in ledger, and forwarded to coordinator (`run:run_cef001381d97`) for freeze decisions.
+- Processed `msg_85d03ac6b77d` (`[owner] Interim request queue`): seeded `## Queue (coordinator, in order)` at top of `campaign/intake-ledger.md` from `events.jsonl` since `21:50` UTC (1 open item: `L1158` `measures` `ready_for_review` `GE-S2-disint, GE-D2-cover`); verified review assistant latest dispatch `ctx_638567d05962`.
+- Processed `msg_24f7593bcfdc` (`Five Jacobi proofs in acceptance review`): logged for digest.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
