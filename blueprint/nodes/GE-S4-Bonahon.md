@@ -20,11 +20,13 @@ external: true
 
 [Proposition 4.4](https://www.math.mcgill.ca/pprzytyc/ends.pdf#page=5). “The homotheties of the geodesic currents defined by closed geodesics on S are dense in C(S).” [Proposition 4.5](https://www.math.mcgill.ca/pprzytyc/ends.pdf#page=7) states “The function ‘intersection number’ defined on the set of closed geodesics on S extends to a continuous symmetric bilinear mapping $i:\mathcal C(S)\times\mathcal C(S)\to\mathbb R_+$.”
 
-On a closed oriented hyperbolic surface, positive multiples of individual closed-geodesic currents are dense in the space of geodesic currents. Bonahon’s intersection number extends the geometric intersection number of closed geodesics to a jointly continuous symmetric bilinear pairing on currents.
+In the setting of §4.1, let S be a finite-type surface without boundary with χ(S)<0 and a hyperbolic metric without cusps. In the cone C(S) of geodesic currents, every neighborhood of every α contains w[c] for some w>0 and a single closed unoriented geodesic c. The intersection pairing i:C(S)×C(S)→ℝ≥0 of Proposition 4.5 agrees on closed geodesics with geometric intersection number, is jointly continuous and symmetric, and is additive and homogeneous for nonnegative scalars in each argument.
 
 ## Conventions
 
-Use the weak topology on transverse invariant measures of the unoriented geodesic foliation. In the proof of Proposition 4.5, p. 8, the pairing is the mass of the transverse product measure on ordered pairs of distinct unoriented tangent lines at a common point.
+Irmer–Przytycki–Tapie translation pp. 1–3, 5, 7–8. Currents are positive holonomy-invariant transverse Radon measures for the geodesic foliation of P(S), supported on lines staying in the convex core. Use the weak topology tested by compactly supported continuous functions on transversals. A closed leaf carries transverse counting measure. The pairing is the mass of the transverse product off the diagonal of P(S)×_S P(S), with tangent lines in order.
+
+**Project application outside the stub.** Use the closed oriented case, for which the convex core is all of S. Pass to invariant endpoint measures and extract a sequence in GE-S4-density. Compare ordered tangent lines to linked pairs in GE-S4-pair. Traversal multiplicities enter by positive scaling. Descent along the orientation cover is internal.
 
 Checked PDF SHA-256 `254f7cee5368c264cba56741662f3f1c38ee33c91d87fc9403888f6dd9454219`.
 
@@ -38,6 +40,6 @@ New external obligation in the campaign. This extends the registry used by the o
 
 ## Open issues
 
-Registration of the reviewed external declaration for both propositions remains open. The identification with the linked-pair convention and the extraction of approximating sequences are separate project obligations for the consumers.
+Registration of the reviewed external declaration remains open. The paper uses only the closed oriented input before descent.
 
 ## Review log
