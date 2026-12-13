@@ -1,77 +1,76 @@
-# Coordinator checkpoint: Theorem 1.1 campaign (handover, 2026-12-13 ~16:35 EST)
+# Coordinator checkpoint: Theorem 1.1 campaign (handover to the chat coordinator, 2026-12-13 ~17:05 EST)
 
-Written by the Math Verification bot, which coordinated until now. From this handover it is the owner's
-**Interaction session (owner relay)** only. You are the coordinator (Claude Opus 5.5 medium, per
-`formalization.json` `roles.coordinator`), the canonical writer of `blueprint/` and the campaign
-records. Owner's words: "你的角色应该是interaction", "项目下面有自己的orchestrator", "用 opus 5.5 medium".
+Written by the terminal coordinator (Claude Opus 5.5 medium, terminal term_d88376a5-96ca-4418-b300-bb3786eeaae5), which
+coordinated from about 16:30 EST. Owner decision (recorded): the coordinator moves to an Orca chat ("coordinator要用chat";
+"Patch the skill to allow a chat coordinator, then hand over"). The Math Verification bot is the owner relay only.
 
-## Goal and layout
-- Goal: Theorem 1.1 (`thm:main`, GE-T1.1) proved in Lean, depending only on registered literature stubs, with a
-  complete build, test and axiom run passing on CRC.
-- Repository: `~/Documents/AI4Math/Grassmannian-Equidistribution`, local branch `formalize-thm11`.
-  - `origin` is the collaborator's public repository. **Never push, never touch `main`.** Publishing is the owner's call.
-- Layout:
-  - `formalization.json`, `blueprint/` and `campaign/` are at the repository root.
-  - The Lean project is `formalization_Yangyang/` (`verification.integration.lake_dir`). It depends by path on
-    `../formalization`, the upstream strict library, which you never edit; you may copy or adapt from it into
-    GrassmannianYangyang with attribution.
-  - Mathlib a7bad5ae42e3 and TauCeti c7c4564a2d2b come through symlinks into `~/Documents/AI4Math/{Mathlib,Tau_Ceti}/<rev>`.
-    Never run `lake update` or `lake exe cache get`, and never write into the shared store.
-- Run:
-  - `campaign_ops.py` and `integration_check.py` from the root;
-  - `check_blueprint.py` from `formalization_Yangyang` with `--root ../blueprint`;
-  - `quality_report.py` and `remote_verify.py` with `--lake-dir formalization_Yangyang`.
-- Skill: `/Users/yli68/.orca/bots/math-verification/skills/research-lean-formalization` (the owner's skill;
-  do not modify it, and record frictions as `skill_issue` events).
+## Take over
+1. `orca orchestration run-use --id run_cef001381d97 --json` (paper Run; leads and reviewers report here).
+2. Read `campaign/STATUS.md` (generated facts plus coordinator notes), this file, and `formalization.json`.
+3. Read all mail in full: `orca orchestration check` (never truncate it).
+Skill: `/Users/yli68/.orca/bots/math-verification/skills/research-lean-formalization`. Do not modify it; record frictions as
+`skill_issue`.
 
-## Owner rules (standing)
-- **Every agent runs in the project folder itself** (`--worktree 'id:d52e0e35-4b54-4035-838d-8add9d608d74::/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution'`),
-  never in a new-child worktree. The owner has said this three times.
-  - Leads launch their workers and reviewers with `--worktree current`.
-  - Everyone commits only owned paths, by pathspec, with no checkout, reset, stash, rebase or merge.
-- Models (all in `formalization.json`):
-  - math_orchestrator: Codex gpt-6.3-astra medium;
-  - lead: Codex gpt-6.2-sol high;
-  - workers: Astra medium and low;
-  - reviewers: Opus 5.5 medium for Codex authors;
-  - constitutional dual review: Opus 5.5 medium plus Antigravity gemini-4-neon-medium;
-  - intake and verifier: gemini-4-hydrogen-medium.
-- Workers compile only their own modules on the iMac. **Complete verification runs on CRC**, in a foreground herdr tab the owner can watch, never in the background:
-  - SSH through the owner's control socket: `ssh -S ~/.ssh/crc-control.sock yli68@daccssfe.crc.nd.edu`;
-  - job directories under `/groups/yli68/AI4Math/crc-jobs/`;
-  - herdr is reached through Orca terminal `term_15d0f50b-f972-4b77-9c26-89915653a5ad` (shell zsh: run `setopt nobanghist`; never pass an empty file argument);
-  - see `/groups/yli68/AI4Math/crc-jobs/20261213-ge-inventory-fix/run.sh` for a working job template, with the CA bundle exports;
-  - `verification.setup` is still `pending`: wire `remote_verify.py` before the first milestone.
-- Ask the owner only through `campaign_ops.py ask-owner` (the relay address is in `owner_relay`), and inform with `notify-owner`.
-  Owner decisions are recorded with `--quote` and `--source`.
+## Layout and standing owner rules
+- Repo `~/Documents/AI4Math/Grassmannian-Equidistribution`, branch `formalize-thm11`. Never push, never touch `main`.
+- `formalization.json`, `blueprint/` and `campaign/` are at the repo root. The Lean project is `formalization_Yangyang/`, which
+  depends by path on `../formalization` (the strict library: never edit it).
+- Run `campaign_ops.py` and `integration_check.py` from the root. Run `check_blueprint.py` from `formalization_Yangyang` with
+  `--root ../blueprint`.
+- **Everyone runs in the project folder**:
+  `--worktree 'id:d52e0e35-4b54-4035-838d-8add9d608d74::/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution'`;
+  leads use `--worktree current`. Commit only owned paths, by pathspec. Leads have uncommitted work in the shared checkout:
+  never `git add -A` or commit `blueprint/` wholesale, and stage only your own hunks (`git apply --cached` of a diff against
+  HEAD works).
+- iMac: 16 GB. Per-file compiles only, at most about three concurrent Lean processes, no full or parallel builds. Complete
+  verification runs on CRC (see the old checkpoint text in git history, `git show ffc583d4e:campaign/checkpoints/coordinator.md`,
+  for the herdr/CRC details). `verification.setup` is still `pending`.
+- The owner authorized (q1213-163935) a targeted iMac build writing missing TauCeti oleans into the shared store. It was done
+  by the jacobi lead and succeeded. Never run `lake update` or `cache get`.
+- Pools (owner, 721f6ad46): lead = Codex gpt-6.2-sol high / Neon high; worker_hard = Astra medium / Neon medium;
+  worker_routine = Astra low / Neon low. When the Codex weekly reading passes 85%, record
+  `campaign_ops.py usage-stop --agent codex --reason ...`, and clear it after the reset.
+- Reviewers: different agent from every contributor (Codex/Neon authors get Claude Opus medium).
 
-## Decisions recorded (campaign/events.jsonl, kind decision, by owner)
-- Start formalizing in parallel with the source review; orchestrator effort is medium.
-- Source-review finding 1: prove cited results where a proof is at hand, and stub the rest.
-- Finding 2: Lemma 5.2 keeps the already-formalized return-perturbation route, the easier one. greenLine and
-  primeReturnPerturbation are owner-approved non-paper inputs; the paper's Fermi and periodic route is a labelled alternative.
-- Reviews use Opus medium; the second constitutional reviewer is Neon medium.
-- Allocation q1213-162153: geometry + jacobi approved. Owner: "I changed my mind: Run them now without waiting for the pilot".
-  campaign_ops gates leads on pilot acceptance and has no override, so I started both leads directly through Orca,
-  with briefs from `campaign_ops.py brief`, and recorded `launched` lifecycle events. Their own worker launches stay gated
-  until the pilot is accepted.
+## Owner relay: known defect, use this workaround
+`ask-owner` and `notify-owner` log the item but cannot mail the relay bot: Orca refuses untyped mail to a bot (skill_issue).
+After `ask-owner` logs id `qMMDD-HHMMSS`, forward it yourself:
+`orca orchestration send --to run:run_ab2819a145ec --type question --subject "[owner question] <id>" --body "<question, options, context, and: record with campaign_ops.py answer --id <id> ...>" --json`
+(`--type status` for notes). The relay records answers with `campaign_ops.py answer`. If the relay only mails the answer text,
+record it yourself with `answer --id ID --option N [--approve PKG]`. Automatic "ended its turn without answering" notices are
+not answers. Orca CLI calls need to run outside the client sandbox (EPERM on the socket).
 
-## State
-- Phase 1 is recorded: blueprint-complete at 4d31009c1, 236 nodes, 536 inventory items, source review PASS
-  (`campaign/reviews/source-recheck-thm11-blueprint-ctx_9328bd6bea25.md`).
-- Constitutional surface: 27 nodes, statement-frozen at 4d31009c1. Both dual reviews passed 27/27
-  (`campaign/reviews/constitutional-statement-{A,B}.md`). 7 candidates are deferred (DRAFT.md).
-- **Pilot GE-S6-average**:
-  - formalized; the provider reuses `tendsto_weighted_averages`, with the three standard axioms;
-  - the integration gate (`campaign/reviews/conclusion-integration.json`) gives 14 PASS and 2 FAIL, both caused by the layout move:
-    (a) provider-chronology dates the freeze to the move commit cb92b1094, because git follows the node only by its new path; the real freeze was 26d967132, before the move;
-    (b) config-pins expects the path dependency GrassmannianEquidistribution under `formalization_Yangyang/.lake/packages`.
-  - **Next**: resolve or document these two, launch the acceptance review (Opus medium), and record `accepted`. That unlocks the leads' worker launches.
-- Live sessions in Run `run_cef001381d97` (take it over with `orca orchestration run-use --id run_cef001381d97`):
-  - Lead geometry, `ctx_aa1c6a9af310`;
-  - Lead jacobi, `ctx_ecf3b2e00f26`;
-  - math_orchestrator `ctx_dfde080c3e22`: specifying about 200 scaffold nodes, in the order jacobi, measures, geodesics, currents, support, special, then the rest. It sends a status line per package.
-- Live map: Orca terminal "Live blueprint map", `blueprint_map.py serve --root blueprint --port 8765` from the root.
-- Outside the campaign, tracked by the relay bot:
-  - a CRC run of the Lemma 5.2 branch;
-  - an upstream inventory fix (branch `fix-inventory-root`; its CRC run is in herdr tab GE-invfix).
+## State at handover
+- Phase 1 recorded (236 nodes, no scaffolds). The 27 constitutional nodes are frozen with dual review.
+- **Pilot GE-S6-average accepted** (2b134c901). Its integration FAILs (provider-chronology: rename not followed;
+  config-pins: path dependency) are checker defects, recorded as skill_issues and verified by the acceptance reviewer.
+- **Accepted geometry definitions:** the 18 constitutional ones (c5ba6a97c). Frozen at 2a5f57204: GE-D1-angle, GE-D1-area,
+  GE-D1-curve, GE-D1-jacobi, GE-D1-orbitLaw, GE-D2-normalize. Their promotion to accepted was running at handover; check
+  `git status blueprint/nodes/` and commit their status lines if they are not yet committed.
+- **GE-D2-index**: statement review PASS (ctx_44b5648dadaf, report campaign/reviews/GE-D2-index-statement.md). Its freeze
+  (record-lean plus set-status statement-frozen) was running at handover; verify and commit the node, the report and the
+  review line.
+- Allocation in force: geometry, jacobi (q1213-163933), measures (q1213-165026). `max_leads` 3 (owner, "派出第三个").
+- The orchestrator's 23 source/scope drafts (59d0375b9..704bdfd77, authorship recorded with `contribute`) still need the
+  coordinator's review before adoption. The orchestrator also proposed seven external children for special cases.
+
+## Live sessions
+| Role | Dispatch | Run it coordinates | Notes |
+| --- | --- | --- | --- |
+| Lead geometry (Codex sol high) | ctx_aa1c6a9af310 | run_7fef509addb7 | Checkpoint `campaign/checkpoints/lead-geometry.md`. GE-D2-map is under review (ctx_822f0ef4ad4f). Started by the old bot outside campaign_ops. |
+| Lead jacobi (Codex sol high) | ctx_ecf3b2e00f26 | run_ddd112c20fc9 | Checkpoint `campaign/checkpoints/lead-jacobi.md`. Next: frame and Morse stub reviews; GE-X-morseIndex was waiting on the GE-D1-jacobi freeze, now done. Started by the old bot. |
+| Lead measures (Antigravity Neon high) | ctx_842d321192f9 | its own, to be created | Launched by me through campaign_ops (task_4458ab425f65); worker team still to provision. |
+| math_orchestrator (Codex Astra medium) | ctx_e7ae844b6193 | n/a | Finished (worker_done) and kept open; give it the next planning job or release it. |
+
+**Owner decision q1213-164441: keep the two old leads as they are.** Do not stop or release them. They cannot be closed by
+campaign_ops (no terminal handle in their launch record; skill_issue). The three dead lead records (ctx_50e14ff970f8,
+ctx_1839da1e0359, ctx_e01df93a35db) were recorded ended by hand, with Orca evidence and owner authorization
+(msg_ca26a108d33e).
+
+## Open items
+- No open owner questions at handover (check `campaign_ops.py questions`).
+- Pending reviews: GE-D2-map statement (geometry, ctx_822f0ef4ad4f).
+- Skill issues recorded this session: provider-chronology rename, config-pins path dependency, relay `--type`, unclosable
+  bot-started leads.
+- Next steps: adopt or return the orchestrator drafts; freeze GE-D2-map on PASS; watch the measures lead's team provisioning;
+  set up `verification.setup` / `remote_verify.py` before the first milestone.
