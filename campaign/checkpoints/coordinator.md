@@ -1,6 +1,6 @@
 # Coordinator checkpoint: Theorem 1.1 campaign (chat coordinator, phoenix account, 2026-12-13 ~18:40 EST)
 
-Taken over from handover 2 (orca_session_id:7e1fa106-…, Claude Opus 5.5 medium). Earlier checkpoints are in git history.
+This coordinator: orca_session_id:7e1fa106-… (Claude Opus 5.5 medium), which took over from 780e853f-… (handover 2). Earlier checkpoints are in git history.
 
 ## Take over
 1. `orca orchestration run-use --id run_cef001381d97 --json` (paper Run). Orca CLI calls need to run outside the client
