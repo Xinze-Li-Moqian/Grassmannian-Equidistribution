@@ -22,15 +22,15 @@ external: true
 
 > “Pushing forward $G^\pm$ with the linearized geodesic flow $d\phi_t$, we obtain the so-called Green bundles of $\gamma$, which are well defined even if $\gamma$ is a closed geodesic.”
 
-Project consequence. For every smooth surface metric without conjugate points the transverse derivative at any marked closed unit geodesic has a real eigenvalue.
+Let (M,g) be a closed smooth Riemannian manifold of dimension at least two, γ:ℝ→M a unit-speed geodesic without conjugate points anywhere along it, v=γ̇(0), φ the geodesic flow and V=ker dπ on SM. For t≠0 put Gₜ(v)=D_{φₜv}φ_{−t}(V_{φₜv}). In Zᵥ=(dπᵥ)⁻¹(v⊥) each Gₜ is the graph of a symmetric endomorphism Aₜ of v⊥. Both limits A±=lim_{t→±∞}Aₜ exist and G±(v)=graph A± satisfy Dᵥφₛ(G±(v))=G±(φₛv) for all s∈ℝ, including along closed orbits.
 
 ## Conventions
 
-**Normalization.** Use speed one. The horizontal normal space has real dimension one on a surface. At any marked return the Green line is invariant, yielding a real eigenvalue without a choice of normal orientation. This uses the paragraph preceding A.2, independently of its hyperbolicity equivalence.
+Appendix A.1 p. 15, (A.1)–(A.2) and the paragraph following them. Use the Levi-Civita identification Zᵥ=v⊥⊕v⊥ with normal Jacobi data (J(0),DₜJ(0)) and Vᵥ={0}⊕v⊥. The forward limit uses the pullback of future vertical spaces. The statement is the Green-space construction preceding Theorem A.2, independently of its hyperbolicity criterion.
+
+**Project application outside the stub.** For a surface either graph is a one-dimensional real subspace. At a marked period invariance gives a real invariant line. Identify the contact-plane action with the transverse return derivative before deducing a real eigenvalue. The hypothesis on this one geodesic follows from absence of conjugate points on the whole surface.
 
 Checked PDF SHA-256 `41eeed01a457422b746ca19146f16bd5d0ffff7016054bb256df1adb46336093`.
-
-The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-return](GE-D2-return.md), [GE-D1-region](GE-D1-region.md).
 
@@ -70,6 +70,6 @@ def GreenLine : Prop :=
 
 ## Open issues
 
-
+The construction is unnumbered. The PDF describes equivariance by pushing the spaces along the flow. It can also be checked directly from Dᵥφₛ Gₜ(v)=G_{t−s}(φₛv) for t≠0,s and passage to the limit.
 
 ## Review log

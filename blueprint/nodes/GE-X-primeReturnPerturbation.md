@@ -22,15 +22,15 @@ external: true
 
 > “Let $g_0\in\mathcal G^r$, $r\ge4$. Given a neighborhood $U$ of $g_0$ in $\mathcal G^2$, there exists $\delta=\delta(g_0,U)>0$ such that if $\gamma$ is a prime closed orbit of $\phi_{g_0}$ and $W$ is a tubular neighborhood of $c=\pi\circ\gamma$, then the image of $U\cap\mathcal G^r(\gamma,g_0,W)\to\prod_{k=0}^{m-1}\mathrm{Sp}(1)$ under the map $(S_0,\ldots,S_{m-1})$ contains the product of balls of radius $\delta$ centered at $S_k(g_0)$ for $0\le k<m$.”
 
-Project variant. For each fixed smooth metric, prime unit orbit and smooth metric neighborhood there is a neighborhood of the identity in SO(2) such that every left rotation R there is realized at the level of trace by a smooth nearby metric preserving that orbit and period, with new trace tr(RA) for the original return matrix A. The uniform C² corollary quoted above does not itself imply this smooth statement.
+Let M be a closed surface, r≥4, g₀ a Cʳ metric with injectivity radius greater than 1 as normalized on p. 15, and U a C² neighborhood of g₀ among C² metrics. There exists δ>0 depending only on g₀,U such that for every prime unit-speed periodic orbit γ of period mτ with integer m>0 and 1/2≤τ≤1, every tubular neighborhood W of its projection and every tuple (B₀,…,B_{m−1}) in Sp(1)^m satisfying ‖Bⱼ−Sⱼ(g₀)‖<δ for all j, some Cʳ metric g∈U retains γ as a parametrized orbit, has supp(g−g₀)⊂W and satisfies Sⱼ(g)=Bⱼ for every j.
 
 ## Conventions
 
-**Normalization.** Project variant from the proof, not a stated smooth-topology theorem. Fix the orbit, a disjoint embedded subarc, its tube and cutoffs. Use (24)–(26) and the finite parameter family after (31). Joint smoothness gives continuity in each smooth seminorm and the full-rank derivative gives local openness. Multiply by the unchanged segment maps and allow the possible sign of the normal frame. Restrict to nearby left rotations $R(u,v)$, giving trace $u\tau+v(A_{12}-A_{21})$. No uniform radius is asserted. The family and topology argument must be checked independently before adoption.
+Corollary 4.2 p. 16, with the conventions on pp. 14–15. Sp(1)={B∈ℝ²ˣ² : BᵀJB=J}, J=[[0,1],[−1,0]]. Sⱼ is the time-τ transverse linear Poincaré map from γ(jτ) to γ((j+1)τ), expressed in normal Jacobi coordinates using the segment frames. Use the matrix operator norm. The fixed-segment derivative input in the proof of Theorem 4.1 is Lemma 4.3 pp. 20–21 and (24)–(26), (31)–(32) pp. 22–25. For the source Fermi family g_A=g₀+ϕε(x)β_A(t)x²dt² of (31), F(A)=S(g_A), A=[[b,c],[a,−b]], (32) bounds ‖D₀F(A)‖ below by ‖A‖/(2k₁³), with k₁ the fixed positive bound of (4), under the cutoff and tube choices of that construction.
+
+**Project application outside the stub.** For the smooth project result, fix one prime orbit, an embedded arc avoiding all other passages through its interior, its tube and smooth cutoffs. Verify the Fermi family is jointly smooth for smooth data and preserves the orbit and period. Use the derivative estimate for local openness, shrink the parameter ball into the prescribed smooth neighborhood, then compose with the fixed complementary maps including any normal-frame sign. For a full matrix P, left rotation by (u,v) yields trace u tr(P)+v(P₁₂−P₂₁).
 
 Checked PDF SHA-256 `448a040142fe44d0b9b42c9c7f3e24c91d21ad0866c24cb6f12bb55c5f5f732d`.
-
-The quotation uses the cited edition with mathematical typography normalized. The specialization in the registered predicate is the external obligation.
 
 See [GE-D2-return](GE-D2-return.md), [GE-D1-metric](GE-D1-metric.md).
 
@@ -73,6 +73,6 @@ def PrimeReturnPerturbation : Prop :=
 
 ## Open issues
 
-
+The PDF gives uniform C² control only. The registered smooth-neighborhood predicate needs its own fixed-orbit bridge, including arc rescaling, the extension of (31) at zeros of the cutoff denominator and continuity in every smooth seminorm. Corollary 4.2 alone cannot discharge it.
 
 ## Review log
