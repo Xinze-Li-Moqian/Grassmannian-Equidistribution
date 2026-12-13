@@ -104,7 +104,7 @@ Applying `h.normalizeVector` (or `normalizeVector h`) to `z.val` for `z : UnitSp
 
 ### 4. Base-Coordinate Projection Interfaces
 
-There are two compatible base-projection levels, both definitionally equal to `z.val.proj`:
+Both base projections definitionally return the footpoint of the source vector:
 
 1. **Raw tangent-bundle footpoint (`Bundle.TotalSpace.proj`)**:
    - `(h.normalizeVector z.val).proj = z.val.proj` (`rfl`)
