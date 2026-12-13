@@ -81,3 +81,4 @@ None concerning the cited statement. The project application remains to be verif
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_1da7bf969964 | scope: statement | verdict: fail | campaign/reviews/dynamics-symplectic-return-statement-v1.md
+- 2026-12-13 | reviewer: ctx_3201aa5fe0af | scope: statement | verdict: fail | campaign/reviews/dynamics-symplectic-return-statement-v2.md
