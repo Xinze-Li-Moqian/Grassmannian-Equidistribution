@@ -1,0 +1,12 @@
+name = "GrassmannianYangyang"
+defaultTargets = ["GrassmannianYangyang"]
+
+# Campaign formalization of Theorem 1.1 (research-lean-formalization skill).
+# Kept apart from ../formalization, whose strict library allows no `sorry`:
+# frozen campaign statements live here until proved, then may be ported back.
+[[require]]
+name = "GrassmannianEquidistribution"
+path = "../formalization"
+
+[[lean_lib]]
+name = "GrassmannianYangyang"
