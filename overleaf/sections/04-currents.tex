@@ -28,9 +28,9 @@ orientations.
 
 % INSERT HERE — The transverse measure and the endpoint map.
 
-Rescale the Liouville measure to total mass $A_g$ and define its current by
+Rescale the Liouville measure to total mass $\Ar{g}$ and define its current by
 \begin{equation}\label{eq:liouville-current}
- \frac{\Liouville{g}}{2\pi}=A_g\,\LiouvilleProb{g},
+ \frac{\Liouville{g}}{2\pi}=\Ar{g}\,\LiouvilleProb{g},
  \qquad C_g=\mathcal C_g\Bigl(\frac{\Liouville{g}}{2\pi}\Bigr).
 \end{equation}
 
@@ -38,7 +38,7 @@ Rescale the Liouville measure to total mass $A_g$ and define its current by
 
 For any current $\alpha$ put
 \begin{equation}\label{eq:length-current}
- \ell_g(\alpha)=\frac{\pi}{2}i(\alpha,C_g).
+ \Len{g}(\alpha)=\frac{\pi}{2}i(\alpha,C_g).
 \end{equation}
 
 \begin{lemma}\label{lem:current-continuity}
@@ -55,11 +55,11 @@ In particular $C_{g_j}\to C_g$.
 \begin{lemma}\label{lem:length-bound}
 If $g$ and $h$ have no conjugate points, then
 \begin{equation}\label{eq:length-bound}
- \ell_h(C_g)\le\frac{1}{2\pi}\int_{S_gM}|v|_h\,\dd\Liouville{g}(x,v).
+ \Len{h}(C_g)\le\frac{1}{2\pi}\int_{S_gM}|v|_h\,\dd\Liouville{g}(x,v).
 \end{equation}
 In particular, whenever $g$ and $e^{2f}g$ have no conjugate points,
 \begin{equation}\label{eq:conformal-bound}
- \ell_{e^{2f}g}(C_g)\le\int_M e^f\,\dd A_g .
+ \Len{e^{2f}g}(C_g)\le\int_M e^f\,\dd \Ar{g} .
 \end{equation}
 \end{lemma}
 % WRITE HERE — Proof of Lemma 4.2 (lem:length-bound).
@@ -67,14 +67,14 @@ In particular, whenever $g$ and $e^{2f}g$ have no conjugate points,
 \begin{proposition}\label{prop:angular}
 Let $g$ have no conjugate points. Suppose $\nu$ is a finite measure
 on $S_gM$ invariant under the flow and reversal, with
-$\pi_*\nu=\dd A_g$. Write $\dd\nu=\dd A_g(x)\,\dd\nu_x(\theta)$, where
+$\pi_*\nu=\dd \Ar{g}$. Write $\dd\nu=\dd \Ar{g}(x)\,\dd\nu_x(\theta)$, where
 $\nu_x$ is a probability. Then
 \begin{equation}\label{eq:angular-bound}
  \begin{aligned}
  i(\mathcal C_g(\nu),\mathcal C_g(\nu))
  &\le\int_M\iint|\sin(\theta-\phi)|\,
-      \dd\nu_x(\theta)\,\dd\nu_x(\phi)\,\dd A_g(x)\\
- &\le\frac{2}{\pi}A_g .
+      \dd\nu_x(\theta)\,\dd\nu_x(\phi)\,\dd \Ar{g}(x)\\
+ &\le\frac{2}{\pi}\Ar{g} .
  \end{aligned}
 \end{equation}
 If $\mathcal C_g(\nu)=C_g$, then $\nu=\Liouville{g}/(2\pi)$.

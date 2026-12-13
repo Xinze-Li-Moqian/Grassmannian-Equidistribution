@@ -2,20 +2,20 @@
 
 Let $M$ be a closed connected smooth surface (possibly nonorientable). We write $\Met^\infty(M)$ for the space of smooth Riemannian metrics on $M$ with the $C^\infty$ topology.
 
-For a metric $g \in \Met^\infty(M)$, we denote by $SM$ the unit tangent bundle of $(M,g)$. We use $S_gM$ when the dependency on the metric $g$ needs to be emphasized. Let $\dd A_g$ be the area form on $(M,g)$, and $A_g$ the total area of $(M,g)$.
+For a metric $g \in \Met^\infty(M)$, we denote by $SM$ the unit tangent bundle of $(M,g)$. We use $S_gM$ when the dependency on the metric $g$ needs to be emphasized. Let $\dd \Ar{g}$ be the area form on $(M,g)$, and $\Ar{g}$ the total area of $(M,g)$.
 The \emph{Liouville measure} $\Liouville{g}$ on $SM$ is the geodesic-flow-invariant smooth measure characterized, in local orthonormal coordinates $(x,\theta)$ on $SM$, by
 \begin{equation}\label{eq:liouville}
- \dd\Liouville{g} = \dd A_g \wedge \dd\theta\,.
+ \dd\Liouville{g} = \dd \Ar{g} \wedge \dd\theta\,.
 \end{equation}
 In particular,
 \[
-  \Liouville{g}(SM) = 2\pi A_g\,.
+  \Liouville{g}(SM) = 2\pi \Ar{g}\,.
 \]
 We write $\LiouvilleProb{g}=\Liouville{g}/\Liouville{g}(SM)$ for the Liouville probability.
 
-For a closed unit-speed $g$-geodesic $\gamma$, we denote by $\ell_g(\gamma)$ its length, and define its \emph{symmetrized} tangent lift $\nu_\gamma$ on $SM$ by
+For a closed unit-speed $g$-geodesic $\gamma$, we denote by $\Len{g}(\gamma)$ its length, and define its \emph{symmetrized} tangent lift $\nu_\gamma$ on $SM$ by
 \begin{equation}\label{eq:orbital}
-  \nu_\gamma(f) = \frac{1}{2}\int_0^{\ell_g(\gamma)} \bigl(f(\gamma(t), \dot{\gamma}(t)) + f(\gamma(t), -\dot{\gamma}(t))\bigr) \, \dd t
+  \nu_\gamma(f) = \frac{1}{2}\int_0^{\Len{g}(\gamma)} \bigl(f(\gamma(t), \dot{\gamma}(t)) + f(\gamma(t), -\dot{\gamma}(t))\bigr) \, \dd t
 \end{equation}
 for any continuous function $f \in C(SM)$.
 
@@ -24,7 +24,7 @@ The first main result of this paper is the following equidistribution theorem fo
 \begin{theorem}[Equidistribution in the unit tangent bundle]\label{thm:main}
   Let $M$ be a closed smooth surface. There exists a residual set of metrics $\mathcal{R} \subset \Met^\infty(M)$ such that for every $g \in \mathcal{R}$, there exists a sequence of closed geodesics $\{\gamma_j\}_{j=1}^\infty$ satisfying
   \begin{equation}\label{eqn:equidistribution}
-    \lim_{N \to \infty} \frac{\sum^N_{j = 1} \nu_{\gamma_j}(f)}{\sum^N_{j = 1} \ell_g(\gamma_j)} = \frac{1}{\Liouville{g}(SM)} \int_{SM} f \,\dd\Liouville{g}, \quad \text{for all } f \in C(SM).
+    \lim_{N \to \infty} \frac{\sum^N_{j = 1} \nu_{\gamma_j}(f)}{\sum^N_{j = 1} \Len{g}(\gamma_j)} = \frac{1}{\Liouville{g}(SM)} \int_{SM} f \,\dd\Liouville{g}, \quad \text{for all } f \in C(SM).
   \end{equation}
 \end{theorem}
 
@@ -82,7 +82,7 @@ three conditions.
   \item\label{eq:reversal-invariance}
     \textbf{Reversal invariance}\quad $R_*\mu=\mu$.
   \item\label{eq:area-projection}
-    \textbf{Normalized area projection}\quad $\pi_*\mu=\dd A_g/A_g$.
+    \textbf{Normalized area projection}\quad $\pi_*\mu=\dd \Ar{g}/\Ar{g}$.
 \end{enumerate}
 \end{subequations}
 \end{definition}
@@ -95,7 +95,7 @@ of closed geodesics satisfies~\eqref{eqn:equidistribution}.
 \end{theorem}
 
 For a closed geodesic $\gamma$, we write
-$\eta_\gamma=\ell_g(\gamma)^{-1}\nu_\gamma$ for the probability
+$\eta_\gamma=\Len{g}(\gamma)^{-1}\nu_\gamma$ for the probability
 associated with its symmetrized tangent lift.
 
 \begin{theorem}\label{thm:individual}
