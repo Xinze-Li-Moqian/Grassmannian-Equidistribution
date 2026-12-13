@@ -48,6 +48,6 @@ Partial. The cited declarations cover ingredients only.
 
 ## Open issues
 
-The separate finite-time proof of GE-S2-closed does not require this equivalence.
+The finite-time invariance argument in GE-S2-weak, used for the closed graph in GE-S2-graph and GE-L2.1, does not require this equivalence.
 
 ## Review log
