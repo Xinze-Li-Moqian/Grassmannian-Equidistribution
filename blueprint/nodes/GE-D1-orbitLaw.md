@@ -1,7 +1,7 @@
 ---
 id: GE-D1-orbitLaw
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§1 eq:orbital (overleaf/sections/01-introduction.tex:106) · overleaf/sections/01-introduction.tex:104-111 · paper/sections/01-introduction.tex:154-161"
 package: geometry
 statement_inputs: [GE-D1-orbit, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
@@ -14,6 +14,7 @@ ml: []
 constitutional: false
 lean_target: GrassmannianYangyang.orbitProbability
 lean_module: GrassmannianYangyang.Frozen.Geometry.OrbitProbability
+lean_fingerprint: n1:0000000085784cdb:0000000061f9a6f3
 ---
 
 # GE-D1-orbitLaw: Oriented orbital probability

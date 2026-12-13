@@ -1,7 +1,7 @@
 ---
 id: GE-D1-jacobi
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§1 sec:jacobi (overleaf/sections/02-preliminaries.tex:62) · overleaf/sections/02-preliminaries.tex:64-80 · paper/sections/02-preliminaries.tex:40-55"
 package: geometry
 statement_inputs: [GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 constitutional: false
 lean_target: GrassmannianYangyang.HasConjugatePoints
 lean_module: GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
+lean_fingerprint: n1:00000000e50658e8:00000000ee197974
 ---
 
 # GE-D1-jacobi: Conjugacy along a complete geodesic

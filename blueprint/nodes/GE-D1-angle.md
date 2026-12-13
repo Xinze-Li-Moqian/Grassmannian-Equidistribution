@@ -1,7 +1,7 @@
 ---
 id: GE-D1-angle
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:15-23 · paper/sections/01-introduction.tex:19-28"
 package: geometry
 statement_inputs: [GE-D1-sphere, GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 constitutional: false
 lean_target: GrassmannianYangyang.angularLaw
 lean_module: GrassmannianYangyang.Frozen.Geometry.AngularLaw
+lean_fingerprint: n1:00000000066c93e2:00000000c4986acb
 ---
 
 # GE-D1-angle: Uniform conditional direction

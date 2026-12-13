@@ -1,7 +1,7 @@
 ---
 id: GE-D1-curve
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:25-43 · paper/sections/01-introduction.tex:43-49"
 package: geometry
 statement_inputs: [GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 constitutional: false
 lean_target: GrassmannianYangyang.IsClosedGeodesic
 lean_module: GrassmannianYangyang.Frozen.Geometry.ClosedGeodesic
+lean_fingerprint: n1:00000000ddc699f2:000000007e2bb9c5
 ---
 
 # GE-D1-curve: Closed unit-speed geodesic

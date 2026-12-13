@@ -1,7 +1,7 @@
 ---
 id: GE-D1-area
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:9-10 · paper/sections/01-introduction.tex:15-17"
 package: geometry
 statement_inputs: [GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 constitutional: false
 lean_target: GrassmannianYangyang.area
 lean_module: GrassmannianYangyang.Frozen.Geometry.Area
+lean_fingerprint: n1:000000007acc4aa7:000000006a21289c
 ---
 
 # GE-D1-area: Riemannian area
