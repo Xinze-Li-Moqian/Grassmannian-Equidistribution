@@ -1,7 +1,7 @@
 ---
 id: GE-S3-open
 kind: step
-status: scaffold
+status: statement-specified
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:267-304"
 package: density
 statement_inputs: [GE-D2-KS, GE-D2-index, GE-D2-cover]
@@ -19,7 +19,11 @@ ml: []
 
 For smooth nearby metrics the existence of a hyperbolic mark with a negative test and transverse homoclinic on the chosen oriented surface persists, including continuous pullback from downstairs.
 
+The downstairs locus admitting the three marked properties on the designated surface is open in the smooth topology.
+
 ## Conventions
+
+Write C for the open set of metrics with some conjugate points. The designated oriented surface is M when oriented and the connected orientation cover otherwise, always with the induced metric. A negative test means one fixed compactly supported smooth normal variation with strictly negative index.
 
 For surface statements take M closed, connected and smooth of real dimension two. Select generic data on the original smooth surface. On the connected orientation cover use only the prescribed pullback.
 
@@ -27,7 +31,50 @@ See [GE-D2-KS](GE-D2-KS.md), [GE-D2-index](GE-D2-index.md), [GE-D2-cover](GE-D2-
 
 ## Proof
 
-Outline. Use GE-S3-C2 and continuity of the identity from the smooth topology to the C² topology, including pullback on the fixed cover. The existing smooth-family argument is an alternative if only smooth openness is needed.
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:267–304).
+
+~~~tex
+Only the marked hyperbolic orbit, its strict index inequality and
+this transverse intersection are needed from now on. All three persist
+under sufficiently small $C^2$ perturbations downstairs. Pullback to
+the fixed cover is continuous. By the geodesic equation the vector
+fields vary in $C^1$, and so do the return maps on fixed transverse
+sections by the implicit function theorem. On a section at the
+mark the hyperbolic fixed point continues, retaining the strict
+inequality.
+
+For continuity of the stable arcs in the $C^1$ topology, we use
+the sequence construction of \cite[Sections~2--3]{AbbondandoloMajer}.
+Recenter each return $\Phi$ at the continued fixed point. Write
+$c_0$ for the space of null sequences $x=(x_j)_{j\ge0}$ in the
+section coordinates, with the supremum norm.
+
+On a neighborhood of zero in $c_0$ consider the map
+\[
+ x\longmapsto\bigl(\operatorname{pr}^s x_0,\,
+                   (x_{j+1}-\Phi(x_j))_{j\ge0}\bigr)
+\]
+where $\operatorname{pr}^s$ projects onto the original
+stable space $E^s$ along the unstable space. The map into
+$E^s\times c_0$ is $C^1$ jointly in $x$ and the $C^1$ map $\Phi$
+fixing zero, by uniform continuity of $D\Phi$ on a closed disk.
+At the original return and the zero sequence the derivative in $x$
+is invertible. One solves the stable recurrence forward from the
+prescribed stable component and the unstable recurrence backward
+from infinity, with geometrically summable bounds in both directions.
+Setting the sequence component of the image to zero, the implicit
+function theorem gives the local stable arc of initial points, varying
+continuously in $C^1$. Apply the same argument to inverse returns
+for the unstable arc.
+
+In a section through the homoclinic point disjoint from the orbit,
+the two crossing arcs are obtained by following
+pieces of these local manifolds for finite forward and backward times
+and projecting along the flow. Their transverse crossing persists
+away from the continued orbit.
+~~~
+
+Use GE-S3-C2 and continuity of the identity from the smooth topology to the C² topology, including pullback on the fixed cover. The existing smooth-family argument is an alternative if only smooth openness is needed.
 
 ## Lean correspondence
 

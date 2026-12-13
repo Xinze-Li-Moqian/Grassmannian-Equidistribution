@@ -1,7 +1,7 @@
 ---
 id: GE-S3-cross
 kind: step
-status: scaffold
+status: statement-specified
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:300-304"
 package: density
 statement_inputs: [GE-D2-KS]
@@ -19,7 +19,11 @@ ml: []
 
 Finite time transport of the local arcs and an implicit transverse crossing give an intersection that remains off the continued orbit.
 
+For C¹-close local returns and transported arcs, the continued intersection remains transverse in a section disjoint from the periodic orbit.
+
 ## Conventions
+
+Write C for the open set of metrics with some conjugate points. The designated oriented surface is M when oriented and the connected orientation cover otherwise, always with the induced metric. A negative test means one fixed compactly supported smooth normal variation with strictly negative index.
 
 For surface statements take M closed, connected and smooth of real dimension two. Select generic data on the original smooth surface. On the connected orientation cover use only the prescribed pullback.
 
@@ -27,7 +31,17 @@ See [GE-D2-KS](GE-D2-KS.md).
 
 ## Proof
 
-Outline. Use [GE-S3-family](GE-S3-family.md), [GE-S3-sequences](GE-S3-sequences.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:300-304.
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:300–304).
+
+~~~tex
+In a section through the homoclinic point disjoint from the orbit,
+the two crossing arcs are obtained by following
+pieces of these local manifolds for finite forward and backward times
+and projecting along the flow. Their transverse crossing persists
+away from the continued orbit.
+~~~
+
+Use [GE-S3-family](GE-S3-family.md), [GE-S3-sequences](GE-S3-sequences.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:300-304.
 
 ## Lean correspondence
 

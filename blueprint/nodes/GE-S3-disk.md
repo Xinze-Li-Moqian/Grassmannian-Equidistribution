@@ -1,7 +1,7 @@
 ---
 id: GE-S3-disk
 kind: step
-status: scaffold
+status: statement-specified
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:229-240 · overleaf/sections/02-preliminaries.tex:299-305"
 package: density
 statement_inputs: [GE-D2-jet, GE-D2-return]
@@ -19,7 +19,11 @@ ml: []
 
 The area disk return in the jet data gives a positive total period for every local cycle, with derivative representing the transverse flow at that period. Every closing iterate is nondegenerate at the selected generic metric.
 
+For the prime disk return at a generic mark, each closing iterate is nondegenerate and a hyperbolic disk cycle gives a hyperbolic flow orbit.
+
 ## Conventions
+
+Write C for the open set of metrics with some conjugate points. The designated oriented surface is M when oriented and the connected orientation cover otherwise, always with the induced metric. A negative test means one fixed compactly supported smooth normal variation with strictly negative index.
 
 For surface statements take M closed, connected and smooth of real dimension two. Select generic data on the original smooth surface. On the connected orientation cover use only the prescribed pullback.
 
@@ -27,7 +31,24 @@ See [GE-D2-jet](GE-D2-jet.md), [GE-D2-return](GE-D2-return.md).
 
 ## Proof
 
-Outline. Use [GE-L2.12](GE-L2.12.md) for this implication. The detailed argument is located at overleaf/sections/02-preliminaries.tex:299-305.
+Outline. Reference argument (paper/sections/03-conjugate-points.tex:229–240).
+
+~~~tex
+If $z$ is hyperbolic, mark it on its orbit. Otherwise take a small
+transverse disk through $z$ and the local return near the prime
+period. The return preserves the area given by the restriction of
+$d\lambda$ for the geodesic contact form $\lambda$
+\cite[pp.~766--767]{Contreras}. Indeed, the variable return time
+contributes only a flow-direction term, annihilated by $d\lambda$.
+At any cycle the derivative of a closing iterate represents the
+linearized flow modulo the flow direction at the sum of the return
+times. This sum is a positive multiple of the prime period of the
+resulting closed orbit. Thus Section~\ref{sec:inputs} gives
+nondegeneracy for every closing iterate, and a hyperbolic cycle gives
+a hyperbolic flow orbit. By the local lemma in that section choose
+~~~
+
+Use [GE-L2.12](GE-L2.12.md) for this implication. The detailed argument is located at overleaf/sections/02-preliminaries.tex:299-305.
 
 ## Lean correspondence
 
