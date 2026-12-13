@@ -3,6 +3,7 @@ module
 public import GrassmannianEquidistribution.Paper.Definitions.Dynamics.Multipliers
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
+import GrassmannianYangyang.Provider.Paper.PrimePeriodsUpstairs
 
 @[expose] public noncomputable section
 
@@ -52,6 +53,7 @@ theorem primePeriodsUpstairs
         c.2.2.1.ReturnChart T D ∧
         D.poincare T =ᶠ[𝓝 (0 : ℝ × ℝ)] d.poincare T ∧
         (geodesicFlow g T (c.2.2.2.1 p) = c.2.2.2.1 p →
-          D.poincare (2 * T) =ᶠ[𝓝 (0 : ℝ × ℝ)] d.poincare T ∘ d.poincare T)) := by sorry
+          D.poincare (2 * T) =ᶠ[𝓝 (0 : ℝ × ℝ)] d.poincare T ∘ d.poincare T)) :=
+  Provider.primePeriodsUpstairs g
 
 end GrassmannianYangyang
