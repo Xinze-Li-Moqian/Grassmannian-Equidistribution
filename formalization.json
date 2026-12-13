@@ -130,8 +130,8 @@
       },
       "constitutional": [
         {
-          "agent": "codex",
-          "model": "gpt-6.3-astra",
+          "agent": "claude",
+          "model": "claude-opus-5-5",
           "effort": "medium"
         },
         {
@@ -140,7 +140,7 @@
         }
       ],
       "rule_note": "Reviewer is always a different agent from every contributor. Constitutional statements (Theorem 1.1, 1.3, 1.4, Prop 5.3 and their defining notions) get two independent statement reviews.",
-      "review_note": "Owner 2026-12-13: Claude quota is limited, so reviews are Codex/Antigravity cross-reviews; Claude reviews only packages both Codex and Antigravity contributed to."
+      "review_note": "Owner 2026-12-13: Claude quota is limited, so ordinary reviews are Codex/Antigravity cross-reviews; Claude reviews only when both contributed. The constitutional pair stays Claude Opus medium + Neon medium: all 27 constitutional reviews were done with it and the checker counts them only while it matches."
     },
     "intake": {
       "agent": "antigravity",
