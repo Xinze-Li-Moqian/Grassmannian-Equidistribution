@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.WeakContinuity
 
 @[expose] public noncomputable section
 
@@ -36,6 +37,7 @@ theorem weakContinuityMeasures
       radial p.1 r (geodesicFlow p.1 p.2.1 (radial r p.1 p.2.2))) ∧
     Continuous (fun p : SmoothMetric B M × TangentBundle 𝓘(ℝ, B) M ↦
       (⟨p.2, GrassmannianEquidistribution.metricSpray p.1 p.2⟩ :
-        TangentBundle (𝓘(ℝ, B)).tangent (TangentBundle 𝓘(ℝ, B) M))) := by sorry
+        TangentBundle (𝓘(ℝ, B)).tangent (TangentBundle 𝓘(ℝ, B) M))) :=
+  Provider.weakContinuityMeasures r
 
 end GrassmannianYangyang

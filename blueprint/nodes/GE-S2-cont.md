@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.weakContinuityMeasures
 lean_module: GrassmannianYangyang.Frozen.Paper.WeakContinuity
 lean_fingerprint: n1:0000000033c38e6d
+provider_target: GrassmannianYangyang.Provider.weakContinuityMeasures
+provider_module: GrassmannianYangyang.Provider.Paper.WeakContinuity
+layer: paper
 ---
 
 # GE-S2-cont: Weak continuity of area and Liouville laws
@@ -36,9 +39,37 @@ See [GE-D1-normal](GE-D1-normal.md), [GE-D1-area](GE-D1-area.md), [GE-D1-liouvil
 
 ## Proof
 
-Outline. In finite charts use smooth dependence of inverse metric, Christoffel symbols and radial maps. The area density converges uniformly. Integrate continuous tests in local orthonormal frames varying smoothly with the metric, then sum with a partition of unity and divide by the positive total area.
+Outline: Work in the smooth chart topology on the space of smooth Riemannian metrics and transport all direction laws to the fixed reference unit tangent bundle $Y = S_r M$ via the radial identification. Each of the five continuity assertions follows directly from the corresponding smooth-dependence result for area, normalized area, radial Liouville probability, the radially conjugated geodesic flow, and the ambient geodesic spray. The source argument is located at `overleaf/sections/02-preliminaries.tex:29-33` and `paper/sections/02-preliminaries.tex:4-9`.
 
-The source argument is located at paper/sections/02-preliminaries.tex:4-9.
+### Step 1: Area varies weakly continuously
+
+The Riemannian area measure $g \mapsto \mathrm{area}(g)$ is continuous from the smooth metric topology to finite Borel measures on $M$.
+
+Justification: Apply `GrassmannianEquidistribution.SmoothMetric.continuous_area` at regularity $k = \top$, which integrates the smoothly varying local area density against continuous test functions via a partition of unity.
+
+### Step 2: Normalized area varies weakly continuously
+
+The normalized area probability $g \mapsto \mathrm{areaProbability}(g)$ is continuous in the weak topology on probability measures on $M$.
+
+Justification: Apply `GrassmannianEquidistribution.SmoothMetric.continuous_areaProbability`, using positivity of total area on the nonempty compact manifold $M$.
+
+### Step 3: Transported Liouville probability varies weakly continuously
+
+The radially pushed-forward Liouville probability $g \mapsto (\mathrm{liouville}(g))_* (R_{g,r})$ on the fixed reference bundle $S_r M$ depends continuously on $g$.
+
+Justification: Apply `GrassmannianEquidistribution.SmoothMetric.continuous_liouville_reference`, which combines the radially mapped angular law in dimension two with normalized base area in a frame-independent way (allowing nonorientable $M$).
+
+### Step 4: Radially conjugated geodesic flow is jointly continuous
+
+The map $(g, t, z) \mapsto R_{g,r}(\varphi_g^t(R_{r,g}(z)))$ is jointly continuous on $\mathrm{SmoothMetric}(B, M) \times \mathbb{R} \times S_r M$.
+
+Justification: Apply `GrassmannianEquidistribution.SmoothMetric.continuous_radialFlow` at $k = \top$ (with $1 \le \top$) and rewrite using `GrassmannianEquidistribution.SmoothMetric.radialFlow_apply`.
+
+### Step 5: Ambient geodesic spray varies continuously
+
+The geodesic spray section $(g, v) \mapsto (v, \mathrm{metricSpray}(g, v))$ is jointly continuous on $\mathrm{SmoothMetric}(B, M) \times TM$.
+
+Justification: Apply `GrassmannianEquidistribution.continuous_metricSpray` at $k = \top$ (with $1 \le \top$).
 
 ## Lean correspondence
 

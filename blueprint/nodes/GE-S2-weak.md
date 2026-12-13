@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.weakLimitsInvariant
 lean_module: GrassmannianYangyang.Frozen.Paper.WeakLimits
 lean_fingerprint: n1:0000000042f8a0f9
+provider_target: GrassmannianYangyang.Provider.weakLimitsInvariant
+provider_module: GrassmannianYangyang.Provider.Paper.WeakLimits
+layer: paper
 ---
 
 # GE-S2-weak: Projection and invariance under weak limits
@@ -34,9 +37,31 @@ See [GE-D1-flow](GE-D1-flow.md), [GE-D1-reverse](GE-D1-reverse.md), [GE-D1-base]
 
 ## Proof
 
-Outline. Masses are bounded by testing 1. For each fixed time, smooth convergence of generators on compact Y gives uniform convergence of flows, so composing a continuous test changes its integral by at most the uniform error times bounded mass. Apply weak convergence to the limiting test. Projection and reversal are fixed.
+Outline: Let $a_j \to g$ smoothly and $\mu_j \rightharpoonup \nu$ as finite Borel measures on the compact reference unit tangent bundle $Y = S_r M$. Pushforward by the fixed continuous base projection preserves weak convergence unconditionally. For each fixed time $t \in \mathbb{R}$, joint continuity of the radially conjugated time-$t$ flow on compact $Y$ yields weak convergence of the pushed-forward measures, and uniqueness of limits in the Hausdorff space of finite Borel measures passes flow invariance and reversal invariance separately to $\nu$. The source argument is located at `overleaf/sections/02-preliminaries.tex:23-27` and `paper/sections/02-preliminaries.tex:14-24`.
 
-The source argument is located at paper/sections/02-preliminaries.tex:14-24.
+### Step 1: Footpoint projections converge weakly
+
+The projected finite measures $(\mu_j)_* \pi$ converge weakly to $\nu_* \pi$ on $M$.
+
+Justification: Apply `MeasureTheory.FiniteMeasure.tendsto_map_of_tendsto_of_continuous` to the weak convergence $\mu_j \rightharpoonup \nu$ and continuity of the fixed base projection `baseProjection r`.
+
+### Step 2: Fixed-time radially conjugated flows preserve weak convergence
+
+For each fixed $t \in \mathbb{R}$, the pushed-forward sequence $(\mu_j)_* (R_{a_j, r} \circ \varphi_{a_j}^t \circ R_{r, a_j})$ converges weakly to $\nu_* (R_{g, r} \circ \varphi_g^t \circ R_{r, g})$.
+
+Justification: By `GrassmannianEquidistribution.SmoothMetric.continuous_radial_time`, the map $(b, z) \mapsto r.\mathrm{radialFlow}\, b\, t\, z$ is continuous on $\mathrm{SmoothMetric}(B, M) \times S_r M$. Since $S_r M$ is compact, `GrassmannianEquidistribution.tendsto_finiteMeasure_map` applied to $a_j \to g$ and $\mu_j \rightharpoonup \nu$ yields weak convergence of the pushed-forward measures.
+
+### Step 3: Geodesic-flow invariance passes to the weak limit
+
+If every $\mu_j$ is invariant under the radially conjugated geodesic flow of $a_j$ for all $t \in \mathbb{R}$, then $\nu$ is invariant under the radially conjugated geodesic flow of $g$ for all $t \in \mathbb{R}$.
+
+Justification: Fix $t \in \mathbb{R}$. Substituting the invariance equality $(\mu_j)_* (r.\mathrm{radialFlow}\, (a_j)\, t) = \mu_j$ into Step 2 gives $\mu_j \rightharpoonup \nu_* (r.\mathrm{radialFlow}\, g\, t)$. Since `FiniteMeasure (UnitSphere r)` is Hausdorff, `tendsto_nhds_unique` with $\mu_j \rightharpoonup \nu$ yields $\nu_* (r.\mathrm{radialFlow}\, g\, t) = \nu$.
+
+### Step 4: Reversal invariance passes separately to the weak limit
+
+If every $\mu_j$ is invariant under the reversal map $\iota$ on $S_r M$, then $\nu$ is invariant under $\iota$.
+
+Justification: Apply `MeasureTheory.FiniteMeasure.tendsto_map_of_tendsto_of_continuous` to $\mu_j \rightharpoonup \nu$ and continuity of `reversal r`, substitute the invariance equalities $(\mu_j)_* \iota = \mu_j$, and conclude $\nu_* \iota = \nu$ by `tendsto_nhds_unique` with $\mu_j \rightharpoonup \nu$. This branch does not invoke Step 3.
 
 ## Lean correspondence
 

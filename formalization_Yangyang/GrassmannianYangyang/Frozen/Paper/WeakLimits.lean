@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.WeakLimits
 
 @[expose] public noncomputable section
 
@@ -37,6 +38,7 @@ theorem weakLimitsInvariant
         (μ j).map ((radial (a j) r).conjFlow (geodesicFlow (a j)) t) = μ j) →
       ∀ (t : ℝ), ν.map ((radial g r).conjFlow (geodesicFlow g) t) = ν) ∧
     ((∀ (j : ℕ), (μ j).map (reversal r) = μ j) →
-      ν.map (reversal r) = ν) := by sorry
+      ν.map (reversal r) = ν) :=
+  Provider.weakLimitsInvariant r g ha hμ
 
 end GrassmannianYangyang
