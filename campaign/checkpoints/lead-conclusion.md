@@ -19,7 +19,7 @@ The immutable v1 candidate is commit 941c8aa8205106fe10d12cd4b5041862db6586e2, c
 
 All eight single-module compiles, quality checks with linters, the public-import consumer, and the blueprint statement batch check exited 0. The `conclusion-artifact-*.log`, `conclusion-statements-quality.json`, `conclusion-hopf-flat-quality.json`, `conclusion-statement-consumer.log`, and `conclusion-statement-check-batch.log` files are under `formalization_Yangyang/.lake/logs/`. The check flagged Lean's totalized division for the Gaussian-curvature expressions. The denominator is the nonzero real number 2 in both. For the source formulation on C and O, the line projection is unchanged by reversal, so it tests each orbit law and its symmetrization identically.
 
-The initial eight-statement checkpoint and its quality JSON files passed the report name check. The summary was `OK check-names: 3 file(s), 8 distinct name(s), 8 found in sources, 0 by Lean probe, 0 unresolved`.
+The checkpoint and all three statement quality JSON files passed the report name check. The summary was `OK check-names: 4 file(s), 10 distinct name(s), 10 found in sources, 0 by Lean probe, 0 unresolved`.
 
 Statement review is active in Task task_310ddf547e1e, Dispatch ctx_602d5f6d18ac, terminal structworker_6be4d417-e912-4c1a-be70-74c364c1d8c3. Claude Opus 5.5, medium, will write `campaign/reviews/conclusion-eight-statements.md` and independently copy it to the paper Run. Await the review and coordinator's freezes. The first zero-child proof routes after freeze are glue, period lower bound, and density. The other providers follow their children. Hopf also requires a research-difficulty expansion review.
 
@@ -37,7 +37,7 @@ GE-S6-C also waits for GE-S1-generic to freeze for the sketch. GE-S6-O uses GE-T
 
 Two preparation Tasks completed and were recorded as accepted with campaign_ops.py record. The proof-worker count is zero. Both live retained sessions share this checkout. The Hopf and flatness reports cover the APIs and dependencies for the next stages.
 
-For the smooth nonconstant test in the flatness route, Mathlib's `exists_contMDiffMap_zero_one_of_isClosed` directly separates the two distinct closed singleton sets. The preparation report's proposed bump declaration name failed the report name check. The raw name-check log also records an import collision in its fallback probe. The Hopf report's committed blob hashes match a fresh receipt at its stated checkout HEAD, although its digest table is read by the strict receipt parser as following the dependency revision lines.
+For the smooth nonconstant test in the flatness route, Mathlib's `exists_contMDiffMap_zero_one_of_isClosed` directly separates the two distinct closed singleton sets. The preparation report's proposed bump declaration name failed the report name check. The Hopf report's name check flagged a directory label, a metadata label, and its proposed alternate module name. The actual module is HopfCurvature. Both raw name-check logs also record a Tau Ceti and Mathlib import collision in the fallback probe. The Hopf report's committed blob hashes match a fresh receipt at its stated checkout HEAD, although the strict receipt parser takes the preceding dependency revision as the commit for its digest table.
 
 | Work | Task / Dispatch | Terminal | Report and next obligation |
 | --- | --- | --- | --- |
