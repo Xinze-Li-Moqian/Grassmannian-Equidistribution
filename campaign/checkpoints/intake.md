@@ -29,6 +29,10 @@
 - Processed `msg_cb2ecfa8b99b` (`Hopf averaged-index statement review is active`, `GE-S6-hopfIndex`, `ctx_c7b20d610662`): logged for digest.
 - Processed `msg_337ad17845d9` (coordinator recorded `measures-integration.json` `config-pins` disposition at `14d7a82a0`): removed `msg_44b9670f01d9` from queue (queue is now empty).
 - Processed `msg_63d2f3655120` (`GE-S2-period` statement review PASS, `ctx_417ab2f3ab49`): ran `check-receipt` (`4 hash claims, 0 mismatches, 0 unchecked`) and `shasum -a 256`; queued #1 and forwarded to coordinator and review assistant.
+- Processed `msg_7505a4a0c335` (`dynamics` freeze request for `GE-S2-period`): `check-receipt` `3/3 ok`, deduplicated into queue #1.
+- Processed `msg_cc793864edc3` (`GE-S6-hopfIndex` statement review PASS, `ctx_c7b20d610662`): ran `check-receipt` (`12 hash claims, 0 mismatches, 0 unchecked`) and `shasum -a 256`; queued #2 and forwarded to coordinator and review assistant.
+- Processed `msg_8db8e3725fdc` (`conclusion` freeze request for `GE-S6-hopfIndex`): deduplicated into queue #2.
+- Processed `msg_d085c01bea19` (`GE-D2-return` statement review PASS, `ctx_31816740a1f6`): ran `check-receipt` (`4/1/0`, line 9 same-line two-file false positive; all real hashes verified) and `git show dd8e1169` sha256; queued #3 and forwarded to coordinator and review assistant.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.

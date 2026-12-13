@@ -6,7 +6,9 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 
 | rank | event / msg | package | kind | nodes | age (UTC) | notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | msg_63d2f3655120 | dynamics | ready_for_review | GE-S2-period | 2026-12-13T23:17:36+00:00 | Independent statement PASS (`ctx_417ab2f3ab49`, commit `2fbec085cb5f`, `campaign/reviews/dynamics-period-statement-v1.md`); `check-receipt` `4/4 ok`; forwarded to coordinator & review assistant. |
+| 1 | msg_63d2f3655120 / msg_7505a4a0c335 | dynamics | ready_for_review | GE-S2-period | 2026-12-13T23:17:36+00:00 | Independent statement PASS (`ctx_417ab2f3ab49`, commit `2fbec085cb5f`, `campaign/reviews/dynamics-period-statement-v1.md`); `check-receipt` `4/4 ok` (report) & `3/3 ok` (lead); forwarded to coordinator & review assistant. |
+| 2 | msg_cc793864edc3 / msg_8db8e3725fdc | conclusion | ready_for_review | GE-S6-hopfIndex | 2026-12-13T23:18:42+00:00 | Independent statement PASS (`ctx_c7b20d610662`, commit `8e147bae1346`, `campaign/reviews/conclusion-hopf-index-statement.md`); `check-receipt` `12/12 ok`; forwarded to coordinator & review assistant. |
+| 3 | msg_d085c01bea19 | dynamics | ready_for_review | GE-D2-return | 2026-12-13T23:19:06+00:00 | Independent statement PASS (`ctx_31816740a1f6`, candidate `18ac385fed2b`, report at `dd8e1169a080`, `campaign/reviews/dynamics-return-statement-v1.md`); `check-receipt` `4/1/0` (line 9 same-line two-file false positive; all real hashes ok); forwarded to coordinator & review assistant. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -85,6 +87,16 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Content:** `GE-S2-period` PASS at `2fbec085cb5fbb1fea32e5963dba183896cbfb83`; report `campaign/reviews/dynamics-period-statement-v1.md` (sha256 `3d8ee7044ef77453a066253796e75f1bcc357bccc42a051934e3c3eff7be09e0`).
   - **Checks:** `check-receipt` on `campaign/reviews/dynamics-period-statement-v1.md`: `4 hash claims, 0 mismatches, 0 unchecked`; `shasum -a 256` verified.
   - **Action:** Queued #1 (`ready_for_review`) and forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`structworker_5640a494-775f-445b-bcfb-55ad773131c7`) (no reply to reviewer).
+- **2026-12-13 `msg_7505a4a0c335`** — From `dynamics` lead (`ctx_dad8d2deef0d`): `dynamics freeze request: GE-S2-period` (deduplicated into queue #1 with `msg_63d2f3655120`). `check-receipt`: `3 hash claims, 0 mismatches, 0 unchecked`.
+- **2026-12-13 `msg_cc793864edc3`** — From reviewer `ctx_c7b20d610662` (`structworker_ef1f9155-4f23-4323-a917-e2462b9822c4`, `antigravity / gemini-4-neon-medium`), Subject: `Independent statement review copy: GE-S6-hopfIndex v1 PASS`.
+  - **Content:** `GE-S6-hopfIndex` PASS at `8e147bae1346b59262ea713080e803ae77378601`; report `campaign/reviews/conclusion-hopf-index-statement.md` (sha256 `1b206be6eb6aec558a6b4bbdb22c9510e028f07fe7be4e06c876fff8ebc5da06`).
+  - **Checks:** `check-receipt` on `campaign/reviews/conclusion-hopf-index-statement.md`: `12 hash claims, 0 mismatches, 0 unchecked`; `shasum -a 256` verified.
+  - **Action:** Queued #2 (`ready_for_review`) and forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`structworker_5640a494-775f-445b-bcfb-55ad773131c7`) (no reply to reviewer).
+- **2026-12-13 `msg_8db8e3725fdc`** — From `conclusion` lead (`ctx_58bf1285d338`): `Freeze request for GE-S6-hopfIndex v1` (deduplicated into queue #2 with `msg_cc793864edc3`).
+- **2026-12-13 `msg_d085c01bea19`** — From reviewer `ctx_31816740a1f6` (`structworker_074a9d44-d64a-42ca-994a-db9d2495f5ef`, `claude / claude-opus-5-5 / medium`), Subject: `Independent copy: GE-D2-return statement review PASS`.
+  - **Content:** `GE-D2-return` PASS at `18ac385fed2b014f24dda1f508dfbdf21c16e30f`; report committed at `dd8e1169a08063d03c6a4b5bd8d6a9b92be7f6c5` (`campaign/reviews/dynamics-return-statement-v1.md` sha256 `cbe10501dfabed2505104fd2c732e6b3729ac245665f25a1b4c1518ee4abceb8`); advisories A1, A2.
+  - **Checks:** `check-receipt` on `campaign/reviews/dynamics-return-statement-v1.md`: `4 hash claims, 1 mismatches, 0 unchecked` (line 9 false-positive from `overleaf/sections/02-preliminaries.tex` `b211f56488fa9d6d` and `paper/sections/02-preliminaries.tex` `d77e9a84b028787e` on one line); `git show dd8e1169...` sha256 verified for report and node.
+  - **Action:** Queued #3 (`ready_for_review`) and forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`structworker_5640a494-775f-445b-bcfb-55ad773131c7`) (no reply to reviewer).
 
 ## Pending / Open Issues
 (None yet.)
