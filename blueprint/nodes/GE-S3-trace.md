@@ -1,7 +1,7 @@
 ---
 id: GE-S3-trace
 kind: step
-status: scaffold
+status: statement-specified
 source: "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · paper/sections/02-preliminaries.tex:233-246"
 package: cycles
 statement_inputs: [GE-D2-return]
@@ -19,7 +19,11 @@ ml: []
 
 The determinant of the iterate minus identity is −Θₛδ′. At a crossing with negative determinant the trace exceeds two. Nondegeneracy and a signed extremum of the primitive supply this sign. Hyperbolicity descends to the least period.
 
+For every sufficiently large q there exists a closing point with trace greater than two for the qth derivative return, and all points of its cycle have radius O(q^(−1/2)).
+
 ## Conventions
+
+Use an irrational elliptic fixed point at zero with nonzero real twist b, rotation α, and area coordinate z=√(2s/q)e^{iθ}. Write J=[π/|b|,5π/|b|]. All O-bounds on compact annuli are uniform in θ and large integers q.
 
 Work on a symplectic transverse disk in cubic normal coordinates. Require every prefix to stay in the chart and nondegeneracy at the closing iterate.
 
@@ -27,7 +31,26 @@ See [GE-D2-return](GE-D2-return.md).
 
 ## Proof
 
-Outline. Use [GE-S3-action](GE-S3-action.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:233-246.
+Outline. Reference argument (paper/sections/02-preliminaries.tex:233–246).
+
+~~~tex
+At a zero of $\delta$ the iterate fixes the point modulo $2\pi$.
+Differentiating along the graph gives
+$\Theta_\theta-1=-\Theta_s h'$ and
+$\delta'=S_\theta+(S_s-1)h'$. Since the iterate preserves $ds\wedge d\theta$,
+\[
+ 2-\operatorname{tr}(D \Phi_q^q)=\det(D \Phi_q^q-I)
+     =-\Theta_s\,\delta'(\theta).
+\]
+Nondegeneracy excludes $\delta\equiv0$ and makes every zero simple.
+The mean-zero identity therefore gives crossings of both signs.
+Since $\Theta_s$ has constant sign, at one crossing the determinant
+is negative and the trace exceeds two. The least-period return is
+hyperbolic as well, since a power of its derivative is hyperbolic.
+The entire cycle lies at distance $O(q^{-1/2})$ from the origin.
+~~~
+
+Use [GE-S3-action](GE-S3-action.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:233-246.
 
 ## Lean correspondence
 
