@@ -54,7 +54,7 @@ Planned frozen declaration `GrassmannianYangyang.hopfAveragedIndexNonnegative` i
 
 ## Open issues
 
-- [note] Created at the conclusion lead's request (msg_f001220d706f) from the passed GE-S6-Hopf expansion review (campaign/reviews/conclusion-hopf-expansion.md); needs its own statement review before freezing.
+- [note] The averaged-index inequality was separated from the reviewed GE-S6-Hopf expansion. This statement is frozen after independent review, and its own independent expansion review passed.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_c7b20d610662 | scope: statement | verdict: pass | campaign/reviews/conclusion-hopf-index-statement.md
