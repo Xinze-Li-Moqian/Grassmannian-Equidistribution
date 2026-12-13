@@ -106,6 +106,9 @@ canonical publication and acceptance in `msg_499e4d5491b8`. One prose
 formula in the report reverses the transition's composition order. The
 proved overlap lemma uses the inverse chart at time s followed by the
 chart at time t, as verified in the covector provider.
+The unedited review passed the lead name check.
+`OK check-names: 1 file(s), 28 distinct name(s), 28 found in sources, 0 by Lean probe, 0 unresolved`.
+Intake received this result in `msg_c0e39a19fd40`.
 
 No owner question is open. Candidate checks and source summaries are in
 `campaign/worker-reports/jacobi-index-transport-stage.md`. Use the claims
