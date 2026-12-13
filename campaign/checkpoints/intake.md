@@ -62,6 +62,8 @@
 - Processed `msg_0ff48a4ccaa1` (`GE-S6-hopfIndex` expansion review PASS, `ctx_356c1e6db83b`): `check-receipt` `20/20 ok`, `shasum -a 256` verified, queued #7 (shifting `msg_13b8ee0b58c0 (2)` to #8) and forwarded to coordinator and review assistant.
 - Processed `msg_45b4de02ca45` (`conclusion` lead `GE-S6-hopfIndex` expansion verdict publication request): deduplicated into queue #7.
 - Processed `msg_f6e2c181a1d7` (`Analytic Lean drafts` at `51b2a6037`): logged for digest.
+- Processed `msg_5601548f9ba6` (`Main Lean drafts` at `66378a4e9`): logged for digest.
+- Processed `msg_6cd05671c68e`, `msg_112473ee74d3`, `msg_cf4b7bdfc916`, `msg_465cbe8f7a2a` (coordinator accepted `measures` 9 nodes, `jacobi` 3 index nodes, and sketched `GE-S6-Hopf`): removed 4 completed rows from queue (4 open items remain).
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
