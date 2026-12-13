@@ -181,6 +181,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - **Content:** Statement FAIL at `1691f155a725e38af08ca0bf670a1929515fc658` (`campaign/reviews/dynamics-symplectic-return-statement-v2.md`, sha256 `06f583fad726915298fed063f6e1a79b42cea1c40eb9b334150d662f37e752f6`): promised neighborhood regularity is only pointwise.
   - **Checks:** `check-receipt`: `2 hash claims, 0 mismatches, 0 unchecked`; `git show 1691f155...` sha256 verified.
   - **Action:** Sent FAIL to `dynamics` lead and coordinator (`run:run_cef001381d97`) (no reply to reviewer; not queued for freeze).
+- **2026-12-13 `msg_e40a6da542ec`** — From `angular` lead (`structworker_238679f6-0522-4dcd-ac33-d07da4ecb19f`): `angular statement candidates ready` (`GE-S4-bigon`, `GE-S4-diff`, `GE-S4-frame`, `GE-S4-jac`, `GE-S4-sine` at `05059b978f315489373b14cf104cbb07380d39fe`; all 10 blob hashes verified). Logged for digest (routine status; awaiting independent statement review).
 
 ## Pending / Open Issues
 - `GE-X-symplecticReturn` v2 statement FAIL (`msg_9713f83ecee7`, `campaign/reviews/dynamics-symplectic-return-statement-v2.md`, superseding v1 `msg_2d6224730220`): awaiting `dynamics` lead remediation (neighborhood regularity or narrowed specialization) and v3 re-review.
