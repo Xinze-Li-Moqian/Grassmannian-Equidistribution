@@ -1,7 +1,7 @@
 ---
 id: GE-L2.4
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:positive-jacobi (overleaf/sections/02-preliminaries.tex:100) · overleaf/sections/02-preliminaries.tex:100-109 · paper/sections/02-preliminaries.tex:62-71"
 package: jacobi
 statement_inputs: [GE-D2-index, GE-D1-jacobi, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.positiveJacobiSolutions
 lean_module: GrassmannianYangyang.Frozen.Paper.PositiveJacobiSolutions
+lean_fingerprint: n1:00000000b433ea2f
 ---
 
 # GE-L2.4: Lemma 2.4 · Positive Jacobi solutions

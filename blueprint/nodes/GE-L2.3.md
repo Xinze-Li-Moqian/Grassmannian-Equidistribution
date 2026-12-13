@@ -1,7 +1,7 @@
 ---
 id: GE-L2.3
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:index-criterion (overleaf/sections/02-preliminaries.tex:90) · overleaf/sections/02-preliminaries.tex:90-97 · paper/sections/02-preliminaries.tex:40-60"
 package: jacobi
 statement_inputs: [GE-D2-index, GE-D1-jacobi, GE-D1-region, GE-D2-radial, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.indexCriterion
 lean_module: GrassmannianYangyang.Frozen.Paper.IndexCriterion
+lean_fingerprint: n1:00000000c63872fa
 ---
 
 # GE-L2.3: Lemma 2.3 · Index criterion
