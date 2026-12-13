@@ -1,7 +1,7 @@
 ---
 id: GE-L2.4
 kind: lemma
-status: formalized
+status: accepted
 source: "§2 lem:positive-jacobi (overleaf/sections/02-preliminaries.tex:100) · overleaf/sections/02-preliminaries.tex:100-109 · paper/sections/02-preliminaries.tex:62-71"
 package: jacobi
 statement_inputs: [GE-D2-index, GE-D1-jacobi, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base]

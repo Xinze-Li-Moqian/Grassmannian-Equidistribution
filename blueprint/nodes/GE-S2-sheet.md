@@ -1,7 +1,7 @@
 ---
 id: GE-S2-sheet
 kind: step
-status: formalized
+status: accepted
 source: "§2 lem:orientation-lift (overleaf/sections/02-preliminaries.tex:36) · overleaf/sections/02-preliminaries.tex:36-55 · paper/sections/02-preliminaries.tex:26-36"
 package: measures
 statement_inputs: [GE-D2-cover, GE-D1-area, GE-D1-flow, GE-D1-reverse, GE-D1-admissible, GE-D1-liouville, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-normal]
