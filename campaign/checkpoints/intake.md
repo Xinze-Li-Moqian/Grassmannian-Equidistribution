@@ -11,6 +11,7 @@
 - Processed `msg_f90c54b136f2` from `conclusion` lead (`Conclusion statement batch and custody receipt`): verified prep worker completions recorded in `campaign/events.jsonl` (lines 980–981), ran `check-receipt` on `campaign/checkpoints/lead-conclusion.md` (0 hash claims, 0 mismatches, 0 unchecked), and logged for digest.
 - Processed `msg_d85baefa7a33` from `conclusion` lead (`Gauss–Bonnet review and conclusion checkpoint`): ran `check-receipt` on `campaign/checkpoints/lead-conclusion.md` (0 hash claims, 0 mismatches, 0 unchecked), and logged for digest (reviews `ctx_602d5f6d18ac` and `ctx_e3df3afe28c6` still active).
 - Processed `msg_89096a441ad8` from `jacobi` lead (`Jacobi proof-worker receipts`): logged two admitted proof workers (`ctx_cc324d3dffaa` for `GE-S2-segment`, `ctx_760771927062` for `GE-S2-persist`) for digest.
+- Processed `msg_9961b376eb18` (`GE-S6-GB` statement review PASS) and `msg_84f41625ecc9` (`jacobi` 4 statement reviews PASS): ran `check-receipt` and `shasum -a 256` on both reports (0 mismatches), recorded in ledger, and forwarded both to coordinator (`run:run_cef001381d97`) for freeze decisions.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
