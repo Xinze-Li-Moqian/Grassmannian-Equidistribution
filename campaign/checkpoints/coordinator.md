@@ -57,6 +57,8 @@ others edit by staging a constructed blob (git hash-object -w; git update-index 
 pathspec. `record` refuses a coordinator decision whose summary mentions "owner": cite the answer id instead.
 
 14. Automatic mechanical freezes by intake are coming (msg_d1d4b4da8e22); until the relay says live, keep freezing.
+15. Freeze each node of a batched statement review as soon as its own verdict is PASS; return only failed or disputed
+    nodes (owner msg_a76c360d9444). Reviewers publish per-node verdicts, incrementally for big batches.
 
 ## Live sessions (paper Run unless stated)
 | Role | Dispatch (latest) | Own Run | State |
