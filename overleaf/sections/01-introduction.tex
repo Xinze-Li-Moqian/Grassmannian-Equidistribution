@@ -13,42 +13,21 @@ In particular,
 \]
 We write $\LiouvilleProb{g}=\Liouville{g}/\Liouville{g}(SM)$ for the Liouville probability.
 
-For a closed unit-speed $g$-geodesic $\gamma$, we denote by $\Len{g}(\gamma)$ its length, and define its \emph{symmetrized} tangent lift $\nu_\gamma$ on $SM$ by
-\begin{equation}\label{eq:orbital}
-  \nu_\gamma(f) = \frac{1}{2}\int_0^{\Len{g}(\gamma)} \bigl(f(\gamma(t), \dot{\gamma}(t)) + f(\gamma(t), -\dot{\gamma}(t))\bigr) \, \dd t
+Let $G_1(M)$ be the bundle of pairs $(x,P)$, where $x\in M$ and $P$ is an unoriented line in $T_xM$. A \emph{$1$-varifold} $V$ on $M$ is a finite Radon measure on $G_1(M)$; we denote by $\|V\|$ its weight measure on $M$, so that $\|V\|(M)$ is the mass of $V$. A closed unit-speed $g$-geodesic $\gamma$ of period $T$ induces the $1$-varifold
+\begin{equation}\label{eq:varifold}
+  V_\gamma(H)=\int_0^{T} H\bigl(\gamma(t),[\dot\gamma(t)]\bigr)\,\dd t,
+  \qquad H\in C(G_1(M)),
 \end{equation}
-for any continuous function $f \in C(SM)$.
+where $[v]$ denotes the line spanned by $v$. Its mass $\|V_\gamma\|(M)=T$ is the length of $\gamma$. Let $\Lambda_g$ be the $1$-varifold given by the image of $\LiouvilleProb{g}$ under $(x,v)\mapsto(x,[v])$.
 
-The first main result of this paper is the following equidistribution theorem for closed geodesics in the unit tangent bundle.
+The first main result of this paper is the following equidistribution theorem for closed geodesics.
 
-\begin{theorem}[Equidistribution in the unit tangent bundle]\label{thm:main}
-  Let $M$ be a closed smooth surface. There exists a residual set of metrics $\mathcal{R} \subset \Met^\infty(M)$ such that for every $g \in \mathcal{R}$, there exists a sequence of closed geodesics $\{\gamma_j\}_{j=1}^\infty$ satisfying
+\begin{theorem}[Equidistribution of closed geodesics]\label{thm:main}
+  Let $M$ be a closed smooth surface. There exists a residual set of metrics $\mathcal{R} \subset \Met^\infty(M)$ such that for every $g \in \mathcal{R}$, there exists a sequence of closed geodesics $\{\gamma_j\}_{j=1}^\infty$ satisfying, in the sense of varifolds,
   \begin{equation}\label{eqn:equidistribution}
-    \lim_{N \to \infty} \frac{\sum^N_{j = 1} \nu_{\gamma_j}(f)}{\sum^N_{j = 1} \Len{g}(\gamma_j)} = \frac{1}{\Liouville{g}(SM)} \int_{SM} f \,\dd\Liouville{g}, \quad \text{for all } f \in C(SM).
+    \lim_{N \to \infty} \frac{\sum^N_{j = 1} V_{\gamma_j}}{\sum^N_{j = 1} \|V_{\gamma_j}\|(M)} = \Lambda_g.
   \end{equation}
 \end{theorem}
-
-\begin{unnumberedremark}
-Theorem~\ref{thm:main} can be stated in the language of varifolds.
-Let $G_1(M)$ be the bundle of pairs $(x,P)$, where $x\in M$ and $P$ is
-an unoriented line in $T_xM$. A closed $g$-geodesic $\gamma$ induces the
-$1$-varifold $V_\gamma$ on $G_1(M)$ given by
-\[
-  V_\gamma(H)=\int_0^{\Len{g}(\gamma)}
-    H\bigl(\gamma(t),[\dot\gamma(t)]\bigr)\,\dd t,
-  \qquad H\in C(G_1(M)),
-\]
-where $[v]$ denotes the line spanned by $v$. Then
-$\nu_\gamma(f)=V_\gamma(H_f)$ with
-$H_f(x,[v])=\tfrac12\bigl(f(x,v)+f(x,-v)\bigr)$. Consequently,
-\eqref{eqn:equidistribution} is equivalent to the varifold convergence
-\[
-  \frac{\sum^N_{j=1}V_{\gamma_j}}{\sum^N_{j=1}\Len{g}(\gamma_j)}
-  \rightharpoonup \Lambda_g,
-\]
-where $\Lambda_g$ is the image of $\LiouvilleProb{g}$ under
-$(x,v)\mapsto(x,[v])$.
-\end{unnumberedremark}
 
 Let $\geoflow{g}{t}: SM \to SM$ be the geodesic flow of $(M,g)$. The $C^\infty$-closing lemma on surfaces is a consequence of Theorem~\ref{thm:main}.
 
@@ -60,10 +39,20 @@ Let $\geoflow{g}{t}: SM \to SM$ be the geodesic flow of $(M,g)$. The $C^\infty$-
 \end{theorem}
 % WRITE HERE — Proof of Theorem 1.2 (cor:closing-lemma).
 
+In the proofs we work on $SM$, where the geodesic flow is defined. The \emph{symmetrized} tangent lift $\nu_\gamma$ of $\gamma$ is the reversal-invariant lift of $V_\gamma$:
+\begin{equation}\label{eq:orbital}
+  \nu_\gamma(f)=V_\gamma(H_f),\qquad
+  H_f(x,[v])=\tfrac12\bigl(f(x,v)+f(x,-v)\bigr),\qquad f\in C(SM).
+\end{equation}
+
 We call a sequence of closed $g$-geodesics \emph{base-equidistributed}
-if \eqref{eqn:equidistribution} holds for all tests depending only on $x$,
-and \emph{equidistributed in $SM$} if it holds for every
-$f\in C(SM)$.
+if
+\[
+  \frac{\sum^N_{j = 1} \|V_{\gamma_j}\|}{\sum^N_{j = 1} \|V_{\gamma_j}\|(M)}
+  \rightharpoonup \frac{\dd\Ar{g}}{\Ar{g}},
+\]
+and \emph{Grassmannian-equidistributed} if it
+satisfies~\eqref{eqn:equidistribution}.
 
 \begin{definition}[Metrics with and without conjugate points]
 \label{def:regions}
@@ -116,15 +105,11 @@ Consequently, for such a metric every base-equidistributed sequence
 of closed geodesics satisfies~\eqref{eqn:equidistribution}.
 \end{theorem}
 
-For a closed geodesic $\gamma$, we write
-$\eta_\gamma=\Len{g}(\gamma)^{-1}\nu_\gamma$ for the probability
-associated with its symmetrized tangent lift.
-
 \begin{theorem}\label{thm:individual}
 There is a residual subset of $\mathcal O$ such that for every metric
 $g$ in this subset there exists a sequence of geometrically distinct
 closed geodesics $\gamma_j$ with
 \begin{equation}\label{eq:individual}
- \eta_{\gamma_j}\rightharpoonup \LiouvilleProb{g} .
+ \frac{V_{\gamma_j}}{\|V_{\gamma_j}\|(M)}\rightharpoonup \Lambda_g .
 \end{equation}
 \end{theorem}
