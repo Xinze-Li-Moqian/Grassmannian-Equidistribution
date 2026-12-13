@@ -77,3 +77,4 @@ def Liouville : Prop :=
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_9fbe9b5a20d1 | scope: statement | verdict: pass | campaign/reviews/GE-X-liouville-statement.md
