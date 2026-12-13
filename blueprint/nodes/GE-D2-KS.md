@@ -14,6 +14,7 @@ ml: []
 lean_target: GrassmannianYangyang.KupkaSmale
 lean_module: GrassmannianYangyang.Frozen.Paper.KupkaSmale
 lean_fingerprint: n1:0000000046e56692:00000000a525503e
+layer: paper
 ---
 
 # GE-D2-KS: Weak branches and Kupka–Smale condition

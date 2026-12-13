@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.liftingPeriodicOrbits
+lean_module: GrassmannianYangyang.Frozen.Paper.LiftingPeriodicOrbits
 ---
 
 # GE-L2.13: Lemma 2.13 · Lifting periodic orbits
@@ -58,6 +60,8 @@ by local isometry.
 Use [GE-S2-period](GE-S2-period.md), [GE-S2-lift](GE-S2-lift.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:245-259.
 
 ## Lean correspondence
+
+Frozen statement candidate `GrassmannianYangyang.liftingPeriodicOrbits` in `GrassmannianYangyang.Frozen.Paper.LiftingPeriodicOrbits` (with `[Fact (finrank ℝ B = 2)]` per GE-D2-return advisory A1 and `MarkedOrbit` per advisory A2).
 
 Relative to registered literature inputs.
 

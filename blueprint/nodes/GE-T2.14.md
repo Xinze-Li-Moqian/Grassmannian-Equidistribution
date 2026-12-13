@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.homoclinicPoint
+lean_module: GrassmannianYangyang.Frozen.Paper.HomoclinicPoint
 ---
 
 # GE-T2.14: Theorem 2.14 · Homoclinic point
@@ -45,6 +47,8 @@ follows from the case $\Gamma=\Delta$ above.
 Use [GE-X-contrerasOliveira](GE-X-contrerasOliveira.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:161-166.
 
 ## Lean correspondence
+
+Frozen statement candidate `GrassmannianYangyang.homoclinicPoint` in `GrassmannianYangyang.Frozen.Paper.HomoclinicPoint` (with `[Fact (finrank ℝ B = 2)]` per GE-D2-return advisory A1 and `MarkedOrbit` per advisory A2).
 
 Relative to registered literature inputs.
 
