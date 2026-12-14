@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.annularIteration
+lean_module: GrassmannianYangyang.Frozen.Paper.AnnularIteration
 ---
 
 # GE-S3-iterate: Uniform control of all prefixes

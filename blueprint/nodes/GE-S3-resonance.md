@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.resonanceGraph
+lean_module: GrassmannianYangyang.Frozen.Paper.ResonanceGraph
 ---
 
 # GE-S3-resonance: Periodic angular closing graph

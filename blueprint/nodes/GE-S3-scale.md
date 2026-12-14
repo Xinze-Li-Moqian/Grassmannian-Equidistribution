@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.annularScaling
+lean_module: GrassmannianYangyang.Frozen.Paper.AnnularScaling
 ---
 
 # GE-S3-scale: Cubic normal form and rescaling

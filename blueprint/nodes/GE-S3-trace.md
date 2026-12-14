@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.positiveTrace
+lean_module: GrassmannianYangyang.Frozen.Paper.PositiveTrace
 ---
 
 # GE-S3-trace: Sign of a nondegenerate crossing
