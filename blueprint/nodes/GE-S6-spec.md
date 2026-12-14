@@ -1,7 +1,7 @@
 ---
 id: GE-S6-spec
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "paper/sections/06-conclusion.tex:79-98"
 package: special
 statement_inputs: [GE-D1-liouville, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D4-chi]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.quotientSpecification
 lean_module: GrassmannianYangyang.Frozen.Paper.QuotientSpecification
+lean_fingerprint: n1:00000000fd222cca
 ---
 
 # GE-S6-spec: Periodic specification approximates the quotient law
