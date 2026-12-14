@@ -85,3 +85,4 @@ measurability of Ψ[A × J] from continuity and injectivity on the box.
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_202d118175e3 | scope: statement | verdict: pass | campaign/reviews/currents-density-box-statement-v1.md
+- 2026-12-14 | reviewer: ctx_81cd5f3c71d4 | scope: statement | verdict: pass | campaign/reviews/currents-density-box-statement-v2.md
