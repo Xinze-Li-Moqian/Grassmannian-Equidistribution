@@ -7,7 +7,21 @@
 % of eight equal angular intervals. Each contributes length 2 sqrt(26)
 % or 3 sqrt(13). Only (3,2) and (2,3) have angles in I = [pi/8,3pi/8].
 \begingroup%
-\definecolor{ink}{RGB}{30,65,91}%
+\newcommand{\arrowchords}[3]{% primitive p,q and phase for three translates
+  % Signed offset from the disk centre along (-q,p)/sqrt(13).
+  \foreach \k in {0,...,14}{
+    \pgfmathsetmacro{\offset}{(-#2+(\k+#3)/3-(#1-#2)/2)/sqrt(13)}
+    \pgfmathtruncatemacro{\inside}{abs(\offset)<.254}
+    \ifnum\inside=1
+      \pgfmathsetmacro{\halfchord}{sqrt(.254*.254-\offset*\offset)}
+      \pgfmathsetmacro{\turn}{atan2(#2,#1)}
+      \begin{scope}[shift={(.5,.5)},rotate=\turn]
+        \draw[chosen] (-\halfchord,\offset) -- (\halfchord,\offset);
+        \draw[chosen,-latex] (-\halfchord,\offset) -- (.28*\halfchord,\offset);
+      \end{scope}
+    \fi
+  }
+}%
 \newcommand{\torusfamily}[5]{% p, q, number of translates, phase, style
   \pgfmathtruncatemacro{\lastpiece}{#3*(abs(#1)+#2)-1}
   \foreach \k in {0,...,\lastpiece}{
@@ -42,7 +56,8 @@
     \ifnum#1=0
       \torusfamily{1}{0}{19}{.5}{chosen}
     \else
-      \selectedlines{chosen}
+      \arrowchords{3}{2}{.34}
+      \arrowchords{2}{3}{.68}
     \fi
   \end{scope}
   \draw[outline] (0,0) rectangle (1,1);
@@ -53,32 +68,32 @@
   font=\small, outline/.style={black,line width=.6pt},
   spatial/.style={black!53,line width=.42pt},
   sample/.style={black!33,line width=.24pt},
-  chosen/.style={ink,line width=.91pt},
+  chosen/.style={black,line width=.92pt},
   angle axis/.style={black!75,line width=.42pt},
-  limit/.style={ink,line width=1.2pt},
+  limit/.style={black,line width=1.2pt},
   tick/.style={font=\footnotesize,inner sep=1.5pt,text height=6.4pt}]
   \foreach \side/\titletext in {0/{(a) Base equidistribution},
-                                1/{(b) Grassmannian equidistribution}}{
-    \begin{scope}[xshift=\side*230pt,x=125pt,y=125pt]
+                                1/{(b) Equidistribution in the unit tangent bundle}}{
+    \begin{scope}[xshift=\side*229pt,x=121pt,y=121pt]
       \cellpicture{\side}
-      \begin{scope}[shift={(1.397,.45)},x=31pt,y=31pt]
+      \begin{scope}[shift={(1.435,.56)},x=29pt,y=29pt]
         \draw[angle axis] (-1,0) -- (1,0);
-        \node[tick,below=2pt] at (1,0) {$0$};
-        \node[tick,below=2pt] at (-1,0) {$\pi$};
+        \node[tick,below left=1.5pt] at (.97,0) {$0$};
+        \node[tick,below right=1.5pt] at (-.97,0) {$\pi$};
         \ifnum\side=0
-          \draw[angle axis] (1,0) arc (0:180:1);
-          \draw[limit] (0,0) -- (1,0);
-          \fill[ink] (1,0) circle[radius=1.9pt];
-          \node at (0,-.70) {$\delta_0$};
+          \draw[angle axis] (0,0) circle[radius=1];
+          \fill (1,0) circle[radius=2.1pt] (-1,0) circle[radius=2.1pt];
+          \node at (0,-1.53) {$\tfrac12(\delta_0+\delta_\pi)$};
         \else
-          \draw[black!75,line width=1pt] (1,0) arc (0:180:1);
-          \draw[thin,black!60] (22.5:1) -- (0,0) -- (67.5:1);
-          \draw[limit,line width=2.3pt] (22.5:1) arc (22.5:67.5:1);
-          \node at (45:1.36) {$I$};
-          \node at (0,-.70) {$\dd\theta/\pi$};
+          \fill[black!12] (0,0) -- (22.5:1) arc (22.5:67.5:1) -- cycle;
+          \draw[black!65,line width=.85pt] (0,0) circle[radius=1];
+          \draw[thin,black!65] (22.5:1) -- (0,0) -- (67.5:1);
+          \draw[limit,line width=2.1pt] (22.5:1) arc (22.5:67.5:1);
+          \node at (45:1.37) {$I$};
+          \node at (0,-1.53) {$\dd\theta/(2\pi)$};
         \fi
       \end{scope}
-      \node[anchor=base] at (.825,-.15) {\titletext};
+      \node[anchor=base,font=\footnotesize] at (.852,-.15) {\titletext};
     \end{scope}
   }
 \end{tikzpicture}

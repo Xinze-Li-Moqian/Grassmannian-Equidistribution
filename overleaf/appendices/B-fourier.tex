@@ -4,12 +4,14 @@ For $\mu\in\mathcal P_g$, the projection condition in
 Definition~\ref{def:admissible}\ref{eq:area-projection} gives
 the disintegration
 \begin{equation}\label{eq:disintegration}
- \dd\mu(y,w)=\frac{\dd\Ar{g}(y)}{\Ar{g}}\,\dd\mu_y(w),
- \qquad w\in S_yM.
+ \dd\mu(x,\theta)=\frac{\dd\Ar{g}(x)}{\Ar{g}}\,\dd\mu_x(\theta),
+ \qquad \theta\in\mathbb R/(2\pi\mathbb Z).
 \end{equation}
-Here $\mu_y$ is a probability on the unit circle for almost every
-$y$. Since $R$ fixes the base and preserves $\mu$, uniqueness of
-disintegration gives $(w\mapsto-w)_*\mu_y=\mu_y$ almost everywhere
+Here we use a local orthonormal frame. For almost every $x$,
+$\mu_x$ is a probability on the unit circle, equal to
+$\dd\theta/(2\pi)$ in the Liouville case. Since $R$ fixes the base
+and preserves $\mu$, uniqueness of disintegration gives
+$(\theta\mapsto\theta+\pi)_*\mu_x=\mu_x$ almost everywhere
 \cite[Theorems~1 and~2(iii)]{ChangPollard}.
 
 Assume $M$ oriented and use the frame $X,H,V$ of
@@ -64,7 +66,7 @@ for almost every $y$.
 In local angular coordinates, define the fiberwise
 Fourier coefficients of $\mu$ by
 \[
-    a_k(y):=\int_{S_yM}e^{-ik\theta}\,\dd\mu_y(\theta),
+    a_k(y):=\int_{\pi^{-1}(y)}e^{-ik\theta}\,\dd\mu_y(\theta),
     \qquad k\in\mathbb Z.
 \]
 Thus $\mu_k(y,\theta)=a_k(y)e^{ik\theta}$ for almost every $y$.
@@ -107,7 +109,7 @@ $0<r<1$ the Abel means of $F$ are
 \begin{equation}\label{eq:herglotz}
  F_r(y,\theta)
  =1+2\sum_{k\ge1}r^ka_k(y)e^{ik\theta}
- =\int_{S_yM}\frac{1+r e^{i(\theta-\phi)}}{1-r e^{i(\theta-\phi)}}
+ =\int_{\pi^{-1}(y)}\frac{1+r e^{i(\theta-\phi)}}{1-r e^{i(\theta-\phi)}}
        \,\dd\mu_y(\phi).
 \end{equation}
 As $r\uparrow1$, $F_r\to F$ in $\mathcal D'(S_gM)$.

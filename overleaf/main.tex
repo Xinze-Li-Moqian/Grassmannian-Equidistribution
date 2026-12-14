@@ -2,7 +2,7 @@
 
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage[letterpaper,hmargin=1.13in,vmargin=1in,headheight=14pt]{geometry}
+\usepackage[letterpaper,hmargin=1.13in,vmargin=1in,headheight=14pt,footskip=28pt]{geometry}
 \usepackage{amsmath,amssymb,mathtools}
 \usepackage{enumitem}
 \usepackage{microtype}
@@ -15,8 +15,7 @@
   allcolors=black,
   citecolor=ReferenceBlue,
   linkcolor=ReferenceBlue,
-  pdftitle={Equidistribution of closed geodesics in the unit tangent
-    bundle for generic metrics on surfaces}
+  pdftitle={A C\unichar{8734}-closing lemma and equidistribution of closed geodesics on surfaces}
 }
 
 \newtheorem{theorem}{Theorem}[section]
@@ -32,17 +31,21 @@
 
 \input{macros}
 
-\title[Equidistribution in the unit tangent bundle]{Equidistribution of closed geodesics in the unit tangent bundle for generic metrics on surfaces}
+\title[Closing lemma and equidistribution of closed geodesics]{A $C^\infty$-closing lemma and equidistribution of closed geodesics on surfaces}
 \author{Xinze Li and Yangyang Li}
 
 \begin{document}
 
 \begin{abstract}
-For a Baire-generic smooth Riemannian metric on a closed surface,
-we prove that a sequence of closed geodesics equidistributes in
-position and direction. More precisely, the sum of their symmetric
-tangent lifts, divided by the total length, converges weakly to the
-Liouville probability on the unit tangent bundle.
+For a Baire-generic smooth metric on a closed connected surface,
+we construct a sequence of closed geodesics whose symmetrized
+tangent lifts equidistribute with respect to Liouville probability
+when weighted by length. For generic metrics with conjugate points,
+every base-equidistributed sequence has this property by a rigidity
+theorem for invariant measures. In the interior of the set of metrics
+without conjugate points, we use geodesic currents to obtain
+equidistribution of individual symmetrized orbits for generic metrics.
+We deduce a $C^\infty$-closing lemma for geodesic flows on surfaces.
 \end{abstract}
 
 \maketitle
@@ -55,6 +58,7 @@ Liouville probability on the unit tangent bundle.
 \input{sections/06-selection}
 \input{sections/07-consequences}
 
+\clearpage
 \appendix
 \input{appendices/A-geometry}
 \input{appendices/B-fourier}

@@ -1,65 +1,24 @@
 \section{Equidistribution and invariant measures}\label{sec:measures}\label{sec:preliminaries}
 
-To relate base equidistribution to the uniqueness question in
-Theorem~\ref{thm:rigidity}, we lift the distribution of tangent
-lines to a reversal-invariant measure on $S_gM$.
+For a fixed metric, each $\mu_N$ in \eqref{eq:averages} is a
+probability on the same compact space $S_gM$. In the rigidity and
+selection arguments the metric also varies. We first put the
+measures on a common space.
 
-\begin{definition}\label{def:symmetric-lift}
-For a $1$-varifold $V$ on $M$, we denote by $\symmlift{V}$
-its \emph{symmetric lift} to $S_gM$, namely the unique
-$R$-invariant Radon measure satisfying $q_*\symmlift{V}=V$.
-For $f\in C(S_gM)$ it is given by
-\[
- \int_{S_gM} f\,\dd\symmlift{V}
- =\int_{G_1(M)}\frac{f(x,v)+f(x,-v)}{2}\,\dd V(x,[v]),
-\]
-where $v$ is either unit representative of the line $[v]$.
-\end{definition}
-
-The integrand on the right is continuous on $G_1(M)$, so the
-formula defines an $R$-invariant measure. It projects to $V$ under $q$ and to $\|V\|$
-under $\pi$. Uniqueness follows since
-an $R$-invariant measure integrates $f$ and $(f+f\circ R)/2$ equally.
-Both the lift and $q_*$ preserve weak convergence. In particular
-$\symmlift{\Lambda}_g=\LiouvilleProb{g}$ by \eqref{eq:liouville-varifold}.
-
-For a closed unit-speed geodesic $\gamma$ of period $T$,
-\eqref{eq:varifold} gives the symmetric tangent lift
-\begin{equation}\label{eq:orbital}
- \int_{S_gM} f\,\dd\symmlift{V}_\gamma
- =\frac12\int_0^T
- \bigl(f(\gamma(t),\dot\gamma(t))+f(\gamma(t),-\dot\gamma(t))\bigr)
- \,\dd t .
-\end{equation}
-Each orientation contributes a flow-invariant measure of mass $T/2$.
-In particular,
-\[
- q_*\symmlift{V}_\gamma=V_\gamma,\qquad
- \pi_*\symmlift{V}_\gamma=\|V_\gamma\|,\qquad
- \symmlift{V}_\gamma(S_gM)=\|V_\gamma\|(M)=T.
-\]
-The limit in \eqref{eq:individual} is equivalent to convergence of the
-individual orbital probabilities
-\[
- \frac{\symmlift{V}_{\gamma_j}}{\|V_{\gamma_j}\|(M)}
- \rightharpoonup\LiouvilleProb{g},
-\]
-whereas \eqref{eqn:equidistribution} is equivalent to convergence
-of their length-weighted averages
-\begin{equation}\label{eq:averages}
- \frac{\sum_{j=1}^N\symmlift{V}_{\gamma_j}}
-      {\sum_{j=1}^N\|V_{\gamma_j}\|(M)}
- \rightharpoonup\LiouvilleProb{g}.
-\end{equation}
-
-To compare measures for different metrics, fix a reference metric
+Fix a reference metric
 $g_*$ and identify $S_{g_*}M$ with $S_gM$ by the radial diffeomorphism
 \[
  \rho_g:S_{g_*}M\longrightarrow S_gM,\qquad
  (x,v)\longmapsto\left(x,\frac{v}{|v|_g}\right).
 \]
 We regard measures on $S_gM$ as measures on $S_{g_*}M$ via
-$(\rho_g^{-1})_*$. Fix a metric $d_w$ inducing the weak topology
+$(\rho_g^{-1})_*$. Thus for $g_j\to g$, weak convergence of
+$\nu_j$ on $S_{g_j}M$ to $\nu$ on $S_gM$ means
+\[
+ (\rho_{g_j}^{-1})_*\nu_j\rightharpoonup(\rho_g^{-1})_*\nu
+ \quad\text{on }S_{g_*}M.
+\]
+Fix a metric $d_w$ inducing the weak topology
 on $\Prob(S_{g_*}M)$.
 
 \begin{lemma}[Weak limits and closed graph]\label{lem:closed-graph}
@@ -94,16 +53,21 @@ $\Prob(S_{g_*}M)$ and Liouville invariance (Appendix~\ref{sec:jacobi}).
 \end{proof}
 
 \begin{lemma}\label{lem:upgrade}
-For a base-equidistributed sequence every cluster point of the
-averages in \eqref{eq:averages} belongs to $\mathcal P_g$.
-If $\mathcal P_g=\{\LiouvilleProb{g}\}$, the sequence is
-Grassmannian-equidistributed.
+Let $(\gamma_j)$ be a base-equidistributed sequence of closed
+$g$-geodesics. Every cluster point of the averages in
+\eqref{eq:averages} belongs to $\mathcal P_g$.
+If $\mathcal P_g=\{\LiouvilleProb{g}\}$, the symmetrized tangent lifts
+of the sequence equidistribute in $S_gM$.
 \end{lemma}
 
 \begin{proof}
-    Let $\mu_N$ denote the averages in~\eqref{eq:averages}, and let
-    $\mu$ be any weak limit of a subsequence $\mu_{N_k}$.
-    Since each $\symmlift{V}_{\gamma_j}$ is invariant under both
+    By weak compactness of $\Prob(S_gM)$ the probabilities
+    \[
+        \mu_N=\frac{\sum_{j=1}^N\orbmeas{\gamma_j}}
+                    {\sum_{j=1}^N\ell_g(\gamma_j)}
+    \]
+    have a convergent subsequence. Let $\mu$ be any subsequential
+    limit. Since each $\orbmeas{\gamma_j}$ is invariant under both
     the geodesic flow and reversal, so is $\mu_N$.
     By Lemma~\ref{lem:closed-graph}, both invariance
     properties pass to the limit.
@@ -111,17 +75,15 @@ Grassmannian-equidistributed.
     By base equidistribution,
     \[
         \pi_*\mu_N
-        =\frac{\sum_{j=1}^N\|V_{\gamma_j}\|}
-              {\sum_{j=1}^N\|V_{\gamma_j}\|(M)}
+        =\frac{\sum_{j=1}^N\pi_*\orbmeas{\gamma_j}}
+              {\sum_{j=1}^N\ell_g(\gamma_j)}
         \rightharpoonup\frac{\dd\Ar{g}}{\Ar{g}}.
     \]
     By weak continuity of pushforward, $\pi_*\mu=\dd\Ar{g}/\Ar{g}$.
     Thus $\mu\in\mathcal P_g$.
 
-    If $\mathcal P_g=\{\LiouvilleProb{g}\}$, compactness of
-    $\Prob(S_gM)$ and uniqueness of the cluster point give
-    $\mu_N\rightharpoonup\LiouvilleProb{g}$. Pushing forward by $q$
-    yields~\eqref{eqn:equidistribution}.
+    If $\mathcal P_g=\{\LiouvilleProb{g}\}$, the cluster point is
+    unique. Weak compactness gives $\mu_N\rightharpoonup\LiouvilleProb{g}$.
 \end{proof}
 
 \subsection*{Reduction of Theorem~\ref{thm:main}}
@@ -131,6 +93,12 @@ the residual set of metrics supplied by Li and Staffa
 by uniform approximation since the normalized measures have mass one.
 On $\mathcal O$ we pass from individual convergence in
 Theorem~\ref{thm:individual} to the averages in \eqref{eq:averages}.
+Indeed, the lengths are bounded below by the positive injectivity
+radius of the fixed metric. Thus the total length tends to infinity
+and every fixed initial segment has vanishing weight. For each
+continuous test, all the remaining normalized integrals are as close
+to the Liouville integral as desired once the initial segment is
+long enough.
 
 % \begin{proof}[Proof of Theorem~\ref{thm:main}]
 % WRITE HERE — Proof of Theorem~\ref{thm:main} (thm:main).
@@ -138,13 +106,20 @@ Theorem~\ref{thm:individual} to the averages in \eqref{eq:averages}.
 % total length. Pass from relative category to the open dense union.
 % \end{proof}
 
-For Theorem~\ref{cor:closing-lemma}, the point is to close the
-prescribed vector itself. The change of coordinates correcting
-both the point and the vector has a precedent in Rifford
+\subsection*{From dense periodic vectors to Theorem~\ref{cor:closing-lemma}}
+Given $g$ and $z=(x,v)\in S_gM$, take $h_j\to g$ smoothly from
+the residual set in Theorem~\ref{thm:main}. By density of periodic
+vectors for each $h_j$ and radial identification, we can choose
+periodic $z_j\in S_{h_j}M$ tending to $z$ in $TM$.
+The remaining step is to choose diffeomorphisms $F_j$ tending smoothly
+to the identity with $TF_j(z)=z_j$. For $g_j=F_j^*h_j$, the isometry
+$F_j$ then carries the prescribed vector to the periodic unit vector
+and conjugates the two flows with the same time parameter.
+This correction of both point and vector has a precedent in Rifford
 \cite[p.~363, between Theorem~3 and Corollary~4]{Rifford}.
 
 % \begin{proof}[Proof of Theorem~\ref{cor:closing-lemma}]
 % WRITE HERE — Proof of Theorem~\ref{cor:closing-lemma} (cor:closing-lemma).
-% Use both sheets and positive periods, then prescribe the first jet.
+% Choose positive periods and prescribe the first jet at x.
 % Check smooth convergence of the pullbacks and the exact unit constraint.
 % \end{proof}

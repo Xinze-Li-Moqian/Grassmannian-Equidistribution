@@ -38,20 +38,29 @@ The curve term in the first variation vanishes because
 $\gamma_c(g_t)$ is a closed geodesic. Since
 $\partial_{t_i}g_t=2f_i g_t$, the metric term gives
 \begin{equation}\label{eq:length-variation}
- \partial_{t_i}\Len{g_t}(c)=\int_{\gamma_c(g_t)} f_i\,\dd s_{g_t}.
+ \partial_{t_i}\Len{g_t}(c)=\int_{\gamma_c(g_t)} f_i\,\dd s_{g_t}
+ =\int_M f_i\,\dd(\pi_*\orbmeas{\gamma_c(g_t)}).
 \end{equation}
 The comparison \eqref{eq:conformal-bound} and the variation
 formula \eqref{eq:length-variation} concern the base integrals.
-Lemma~\ref{lem:current-continuity} and Proposition~\ref{prop:angular}
-allow us to identify the full limit once its base projection and
-current are known.
+The current of a symmetrized orbital probability for $h$ is
+$\mathcal C_h(\orbmeas{\gamma})/\ell_h(\gamma)$. By
+Lemma~\ref{lem:current-continuity}, the two conditions to check
+for a limiting probability $\mu$ at $g$ are
+\[
+ \pi_*\mu=\frac{\dd\Ar{g}}{\Ar{g}},\qquad
+ \mathcal C_g(\mu)=\frac{C_g}{\Ar{g}}.
+\]
+Proposition~\ref{prop:angular} then applies to $\Ar{g}\mu$.
 
 \begin{proposition}\label{prop:selection}
 Each $g\in\mathcal O$ admits metrics $h_j\in\mathcal O$ and
 closed $h_j$-geodesics $\gamma_j$ with
 \[
  h_j\longrightarrow g\ \text{smoothly},\qquad
- \frac{V_{\gamma_j}}{\|V_{\gamma_j}\|(M)}\rightharpoonup \Lambda_g .
+ (\rho_{h_j}^{-1})_*
+ \left(\frac{\orbmeas{\gamma_j}}{\ell_{h_j}(\gamma_j)}\right)
+ \rightharpoonup(\rho_g^{-1})_*\LiouvilleProb{g}.
 \]
 \end{proposition}
 % \begin{proof}[Proof of Proposition~\ref{prop:selection}]
@@ -59,9 +68,13 @@ closed $h_j$-geodesics $\gamma_j$ with
 % \end{proof}
 
 For $\chi(M)<0$, it remains to obtain geometrically distinct
-orbits at a single metric. As we continue an orbit to nearby
-metrics $h$, we compare its normalized symmetric lift with
-$\LiouvilleProb{h}$ using $d_w$ on $\Prob(S_{g_*}M)$.
+orbits at a single metric, with pairwise distinct images in $M$. As we continue an orbit to nearby
+metrics $h$, we compare the two probabilities on $S_{g_*}M$ using
+\[
+ d_w\left((\rho_h^{-1})_*
+       \left(\frac{\orbmeas{\gamma_c(h)}}{\ell_h(\gamma_c(h))}\right),
+       (\rho_h^{-1})_*\LiouvilleProb{h}\right).
+\]
 For $\chi(M)\ge0$ the relevant obstruction is
 Hopf's theorem \cite[p.~47]{Hopf}. On a closed surface without
 conjugate points the total curvature is nonpositive and equality

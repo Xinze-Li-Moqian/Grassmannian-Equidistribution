@@ -1,7 +1,7 @@
 \section{Geodesic currents and angular rigidity}\label{sec:currents}
 
 For Theorem~\ref{thm:individual} we need to recognize a limit
-of orbital measures without assuming uniqueness in $\mathcal P_g$.
+of symmetrized orbital probabilities without assuming uniqueness in $\mathcal P_g$.
 Suppose $\chi(M)<0$. For a metric without conjugate points we
 record both ideal endpoints of each lifted geodesic. Distinct
 geodesics can have the same endpoints, so we shall also use the
@@ -26,11 +26,14 @@ is this local lift. Denote its pushforward to unordered ideal
 endpoint pairs by $\mathcal C_g(\nu)$, adding the masses of both
 orientations.
 \end{definition}
-By \eqref{eq:orbital}, $\mathcal C_g(\symmlift{V}_\gamma)$ is the closed-curve current
-of $\gamma$, with its traversal multiplicity. Each orientation
-contributes half this multiplicity to each lifted axis.
+If $\gamma$ traverses a primitive closed geodesic $m$ times, then
+\eqref{eq:orbital} assigns transverse mass $m/2$ to each orientation
+of each lifted axis. The two orientations have the same unordered
+pair of endpoints. Thus $\mathcal C_g(\orbmeas{\gamma})$ is precisely
+the closed-curve current of $\gamma$, with multiplicity $m$.
 
-For comparison with area we use the normalization
+Here we compare finite measures projecting to $\dd\Ar{g}$, so the
+Liouville measure enters with the normalization
 \begin{equation}\label{eq:liouville-current}
  \frac{\Liouville{g}}{2\pi}=\Ar{g}\,\LiouvilleProb{g},
  \qquad C_g=\mathcal C_g\Bigl(\frac{\Liouville{g}}{2\pi}\Bigr).
@@ -81,18 +84,20 @@ In particular, whenever $g$ and $e^{2f}g$ have no conjugate points,
 
 Self-intersection constrains the conditional probabilities,
 defined $\dd\Ar{g}$-almost everywhere and possibly singular.
-We measure both angles in the same orthonormal frame.
+We measure both angles modulo $2\pi$ in the same orthonormal frame.
+The crossing factor $|\sin(\theta-\phi)|$ is unchanged by reversing
+either vector.
 
 \begin{proposition}\label{prop:angular}
 Let $g$ have no conjugate points. Suppose $\nu$ is a finite measure
 on $S_gM$ invariant under the flow and reversal, with
-$\pi_*\nu=\dd \Ar{g}$. Write $\dd\nu=\dd \Ar{g}(x)\,\dd\nu_x(\theta)$, where
-$\nu_x$ is a probability. Then
+$\pi_*\nu=\dd\Ar{g}$. Let $\mu_x$ be the conditional probabilities
+of $\mu=\nu/\Ar{g}$, so that $\dd\nu=\dd\Ar{g}(x)\,\dd\mu_x(\theta)$. Then
 \begin{equation}\label{eq:angular-bound}
  \begin{aligned}
  i(\mathcal C_g(\nu),\mathcal C_g(\nu))
  &\le\int_M\iint|\sin(\theta-\phi)|\,
-      \dd\nu_x(\theta)\,\dd\nu_x(\phi)\,\dd \Ar{g}(x)\\
+      \dd\mu_x(\theta)\,\dd\mu_x(\phi)\,\dd \Ar{g}(x)\\
  &\le\frac{2}{\pi}\Ar{g} .
  \end{aligned}
 \end{equation}
