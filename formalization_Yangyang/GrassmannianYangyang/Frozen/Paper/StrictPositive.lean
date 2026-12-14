@@ -11,6 +11,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Area
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
 public import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart
+import GrassmannianYangyang.Provider.Paper.StrictPositive
 
 @[expose] public noncomputable section
 
@@ -61,6 +62,7 @@ theorem strictPositive (u : D) :
             geodesicFlow g t z ∈ d.source →
             0 < ⟪ξ,fderiv ℝ (fun y ↦ c.chart L (geodesicFlow g (-t) ((d.chart L).symm y)))
               (d.chart L (geodesicFlow g t z)) (L (0,1))⟫
-    Expansion u none → Pos u := by sorry
+    Expansion u none → Pos u :=
+  Provider.strictPositive g o ha u
 
 end GrassmannianYangyang
