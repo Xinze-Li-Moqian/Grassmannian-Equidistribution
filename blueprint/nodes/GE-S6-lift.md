@@ -57,3 +57,4 @@ Provider implementation: `GrassmannianYangyang.Provider.periodicFibreLift` in `G
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_3995c7dc4255 | scope: statement | verdict: pass | campaign/reviews/special-fibres-statement-v1.md
+- 2026-12-14 | reviewer: ctx_6deaaf14ad8e | scope: acceptance | verdict: pass | campaign/reviews/lead2-s6-lift-acceptance-v1.md
