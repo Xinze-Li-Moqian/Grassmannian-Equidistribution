@@ -1,7 +1,7 @@
 ---
 id: GE-S6-empty
 kind: step
-status: formalized
+status: accepted
 source: "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · overleaf/sections/06-conclusion.tex:3-3 · paper/sections/06-conclusion.tex:3-16"
 package: conclusion
 statement_inputs: [GE-D4-chi, GE-D1-region, GE-D1-metric]
@@ -61,3 +61,4 @@ The provider `GrassmannianYangyang.Provider.emptyInteriorOfNonnegativeEuler` com
 
 - 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
 - 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md
+- 2026-12-13 | reviewer: ctx_74c87fce152d | scope: acceptance | verdict: pass | campaign/reviews/conclusion-flat-empty-acceptance.md

@@ -1,7 +1,7 @@
 ---
 id: GE-S6-flat
 kind: step
-status: formalized
+status: accepted
 source: "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/06-conclusion.tex:8-13"
 package: conclusion
 statement_inputs: [GE-D1-metric]
@@ -61,3 +61,4 @@ The provider specializes the frozen conformal family to a single smooth test. It
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_602d5f6d18ac | scope: statement | verdict: pass | campaign/reviews/conclusion-eight-statements.md
+- 2026-12-13 | reviewer: ctx_74c87fce152d | scope: acceptance | verdict: pass | campaign/reviews/conclusion-flat-empty-acceptance.md
