@@ -1,7 +1,7 @@
 ---
 id: GE-S2-abel
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:herglotz (overleaf/sections/02-preliminaries.tex:222) · overleaf/sections/02-preliminaries.tex:222-233 · paper/sections/03-conjugate-points.tex:22-32"
 package: fourier
 statement_inputs: [GE-D2-mode, GE-D1-admissible, GE-D1-metric, GE-D1-sphere, GE-D1-liouville]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.abel
 lean_module: GrassmannianYangyang.Frozen.Paper.Abel
+lean_fingerprint: n1:00000000f0040484
 ---
 
 # GE-S2-abel: Abel integral and limit
