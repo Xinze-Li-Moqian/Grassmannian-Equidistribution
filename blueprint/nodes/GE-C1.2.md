@@ -69,3 +69,4 @@ The provider uses the dense union of projected periodic orbits from `Grassmannia
 
 - 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
 - 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md
+- 2026-12-14 | reviewer: ctx_4df7713e1219 | scope: acceptance | verdict: pass | campaign/reviews/lead1-corollary12-acceptance-v1.md
