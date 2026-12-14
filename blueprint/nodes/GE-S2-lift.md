@@ -1,7 +1,7 @@
 ---
 id: GE-S2-lift
 kind: step
-status: formalized
+status: accepted
 source: "§2 lem:lifted-kupka-smale (overleaf/sections/02-preliminaries.tex:338) · overleaf/sections/02-preliminaries.tex:338-346 · paper/sections/03-conjugate-points.tex:251-259"
 package: dynamics
 statement_inputs: [GE-D2-cover, GE-D2-KS, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-orbit, GE-D2-return]
