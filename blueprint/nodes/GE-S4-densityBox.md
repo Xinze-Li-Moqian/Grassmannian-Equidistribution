@@ -1,7 +1,7 @@
 ---
 id: GE-S4-densityBox
 kind: step
-status: statement-frozen
+status: formalized
 source: "paper/sections/04-currents.tex:135-143"
 package: currents
 statement_inputs: [GE-D4-mass, GE-D4-push, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
