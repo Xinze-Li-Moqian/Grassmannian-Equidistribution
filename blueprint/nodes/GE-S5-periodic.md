@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:78-95"
 package: geodesics
-statement_inputs: [GE-D2-return, GE-D1-region, GE-D5-conformal, GE-D1-jacobi]
+statement_inputs: [GE-D2-return, GE-D1-region, GE-D5-conformal, GE-D1-jacobi, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
 proof_inputs: [GE-S5-Fermi, GE-L5.1]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.periodicNondegenerate
+lean_module: GrassmannianYangyang.Frozen.Paper.PeriodicNondegenerate
 ---
 
 # GE-S5-periodic: Periodic normal-field contradiction
