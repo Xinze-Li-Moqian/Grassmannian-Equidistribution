@@ -34,9 +34,15 @@ See [GE-D1-line](GE-D1-line.md), [GE-D1-flow](GE-D1-flow.md), [GE-D1-reverse](GE
 
 ## Proof
 
-Outline. Map an arbitrary open set to the line quotient. Its inverse image is the union of the set and its reversal, and reversing a periodic vector preserves periodicity.
+Outline. Use the open-image and reversal arguments in GrassmannianEquidistribution.dense_periodic_of_dense_lines and GrassmannianEquidistribution.periodic_directions_of_grassmannian, starting at the given density of projected periodic vectors (audit/CLOSING_LEMMA.md:39–47).
 
-The source argument is located at audit/CLOSING_LEMMA.md:39-47.
+### Step 1: Show the line projection is open
+
+Justification: Write $q$ for the line projection and $R$ for reversal. Every line has a unit representative by normalization. At a fixed base point any two unit representatives differ by a scalar of absolute value one, hence $q(u)=q(v)$ exactly when $v=u$ or $v=Ru$. These are the surjectivity and fiber identities of the smooth metric line map. The continuous surjection $q$ is closed since the sphere bundle over the compact base is compact and the tangent line bundle is Hausdorff (locally the product with real projective space). It is therefore a quotient map. For open $U$, the saturation $q^{-1}(q(U))=U∪R^{-1}(U)$ is open by continuity of reversal, so $q(U)$ is open.
+
+### Step 2: Lift a periodic line into any nonempty open set
+
+Justification: For $U$ nonempty and open, density in the hypothesis supplies $u∈U$ and a periodic $y$ with $q(y)=q(u)$. Choose $T>0$ with $φ_T y=y$. Applying $φ_{-T}$ gives $φ_{-T}y=y$. Reversal of the unit-speed geodesic changes the sign of the velocity and of time, so the flow reversal identity gives $φ_T(Ry)=R(φ_{-T}y)=Ry$. Both possible values of $u$ thus have the same positive return time. Every such $U$ meets the periodic set, proving density.
 
 ## Lean correspondence
 
