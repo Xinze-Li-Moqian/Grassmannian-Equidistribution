@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.periodicFibreLift
 lean_module: GrassmannianYangyang.Frozen.Paper.PeriodicFibreLift
+provider_target: GrassmannianYangyang.Provider.periodicFibreLift
+provider_module: GrassmannianYangyang.Provider.Paper.PeriodicFibreLift
+layer: paper
 lean_fingerprint: n1:00000000c5d5f310
 ---
 
@@ -46,7 +49,7 @@ Justification: Apply [GE-S6-lower](GE-S6-lower.md) at $g$ to get a common positi
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Provider implementation: `GrassmannianYangyang.Provider.periodicFibreLift` in `GrassmannianYangyang.Provider.Paper.PeriodicFibreLift`, proving Step 1 via `intermediate_value_Icc'` on `[0, 1]` and Step 2 via `GrassmannianYangyang.existsUniformPeriodLowerBound` (`GE-S6-lower`) and `GrassmannianEquidistribution.SmoothMetric.exists_flow_ne`.
 
 ## Open issues
 
