@@ -1,7 +1,7 @@
 ---
 id: GE-X-GR-strip
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "Gelfert–Ruggiero, Theorem 3.2, Definition 3.3 and Lemmas 3.4–3.5, p. 9, arXiv:1703.07455v2"
 package: literature
 statement_inputs: [GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D4-chi]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalGRStrip
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalGRStrip
+lean_fingerprint: n1:0000000010112305
 ---
 
 # GE-X-GR-strip: Gelfert–Ruggiero, Theorem 3.2, Definition 3.3 and Lemmas 3.4–3.5, p. 9
