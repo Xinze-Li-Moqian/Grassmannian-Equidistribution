@@ -1,7 +1,7 @@
 ---
 id: GE-S3-regular
 kind: step
-status: formalized
+status: accepted
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · overleaf/sections/03-conjugate-points.tex:10-62 · paper/sections/03-conjugate-points.tex:14-20"
 package: support
 statement_inputs: [GE-D1-admissible, GE-D2-mode, GE-D2-index, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-base, GE-D1-flow, GE-D1-jacobi]
@@ -85,3 +85,4 @@ Adapt the low-mode argument in Steps 1–2 to the full reconstruction 1+2∑ inc
 - 2026-12-13 | reviewer: ctx_ea8b13a4ec25 | scope: statement | verdict: pass | campaign/reviews/support-gap-statement-v1.md
 - 2026-12-14 | reviewer: ctx_ee7586211337 | scope: expansion | verdict: fail | campaign/reviews/support-regular-expansion-v1.md
 - 2026-12-14 | reviewer: ctx_2f9c68e8ca01 | scope: expansion | verdict: pass | campaign/reviews/support-regular-expansion-v2.md
+- 2026-12-14 | reviewer: ctx_c107536a1317 | scope: acceptance | verdict: pass | campaign/reviews/support-regular-acceptance-v1.md
