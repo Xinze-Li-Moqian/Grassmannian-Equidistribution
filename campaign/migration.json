@@ -920,7 +920,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.SmoothMotion": {
-   "commit": null,
+   "commit": "d0ffc4025591abee3409a920709232e221dc7984",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.TimeSlice"
    ],
@@ -928,8 +928,8 @@
    "holder": "Statement lead",
    "id": "MIG-072",
    "lines": 141,
-   "since": "2026-12-14T16:46:40+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:49:56+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.StableReturns": {
    "commit": null,
@@ -1248,11 +1248,11 @@
     "GrassmannianEquidistribution.Dynamics.StableManifold.Sequence"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-077",
    "lines": 90,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:49:49+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.ParameterInverse": {
    "commit": "6113d6f844818b7c9ce02f97378683c6f5b60df7",
