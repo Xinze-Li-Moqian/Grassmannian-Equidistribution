@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.hyperbolicDiskModel
+lean_module: GrassmannianYangyang.Frozen.Paper.HyperbolicDiskModel
 ---
 
 # GE-S4-disk: Poincaré disk model of the complete simply connected hyperbolic surface
@@ -31,7 +33,7 @@ Outline. Exponential coordinates at a base point give a global diffeomorphism by
 
 ## Lean correspondence
 
-Not yet assigned; the currents lead proposes the frozen target and module with the candidate.
+Candidate `GrassmannianYangyang.hyperbolicDiskModel` assumes completeness for the Riemannian distance, simple connectivity and constant sectional curvature −1. It gives one disk homeomorphism and the two-point identity for the path-length extended distance on the surface.
 
 ## Open issues
 

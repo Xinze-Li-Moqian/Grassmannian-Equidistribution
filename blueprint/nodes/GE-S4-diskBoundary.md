@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.poincareDiskBoundary
+lean_module: GrassmannianYangyang.Frozen.Paper.PoincareDiskBoundary
 ---
 
 # GE-S4-diskBoundary: Boundary extension of Poincaré disk isometries
@@ -31,7 +33,7 @@ Outline. For an isometry F put a = F(0) and G = m_a ∘ F with m_a(z) = (z−a)/
 
 ## Lean correspondence
 
-Not yet assigned; the currents lead proposes the frozen target and module with the candidate.
+Candidate `GrassmannianYangyang.poincareDiskBoundary` includes the unique extension of each individual bijective Poincaré isometry and the unique compatible pair of closed-disk and circle group actions. Its open and closed disks and boundary circle are subspaces of `ℂ`, and the distance is given explicitly on the open disk.
 
 ## Open issues
 
