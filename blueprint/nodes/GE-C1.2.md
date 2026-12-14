@@ -38,7 +38,19 @@ See [GE-D1-metric](GE-D1-metric.md), [GE-D1-flow](GE-D1-flow.md), [GE-D1-sphere]
 
 ## Proof
 
-Outline. Use [GE-T1.1](GE-T1.1.md), [GE-S1-directions](GE-S1-directions.md), [GE-S1-approx](GE-S1-approx.md), [GE-S1-jet](GE-S1-jet.md), [GE-S1-pullback](GE-S1-pullback.md) for this implication. The detailed argument is located at audit/CLOSING_LEMMA.md:39-87.
+Outline. Fix $g$ and $z=(x,v)∈S_gM$ before choosing any metrics. Follow overleaf/sections/01-introduction.tex:48–58 and audit/CLOSING_LEMMA.md:39–87. Adapt the implication in GrassmannianEquidistribution.corollary12_of_main and the conclusion of ExternalInputs.closing_of_individual using the density clause of Theorem 1.1 directly. All subsequent marks are compared in the same tangent bundle.
+
+### Step 1: Obtain a dense set of metrics with dense periodic vectors
+
+Justification: By [GE-T1.1](GE-T1.1.md) the set $R$ of metrics $h$ admitting the stated sequence of marked orbits with both conclusions is residual. For $h∈R$ write $P_h$ for the vectors with a positive return. If $y=φ_t^h p$ with $p$ the point of the $j$th mark and $T$ its positive period, then $φ_T^h y=φ_t^h(φ_T^h p)=y$ by the additive flow law. Thus the dense union of projected orbits is contained in the image of $P_h$ under the line projection. Density passes to this superset, and [GE-S1-directions](GE-S1-directions.md) gives density of $P_h$. For any nonempty open metric set $U$, apply [GE-S3-baire](GE-S3-baire.md) to $U$ and the constant family $W_n=R$. The intersection witness belongs to $U$ and, at index zero, to $R$. Hence the metric locus required by the approximation lemma meets every such $U$.
+
+### Step 2: Realize a tail of the approximating marks exactly
+
+Justification: Apply [GE-S1-approx](GE-S1-approx.md) with Step 1 and $z$. Obtain $h_n→g$, marks $a_n∈S_{h_n}M$ with underlying tangent vectors tending to $z$, and positive return times $T_n$. Since $g_x(v,v)=1$, $v≠0$. Use [GE-S1-jet](GE-S1-jet.md) on the underlying total tangent vectors to obtain diffeomorphisms $F_n$ with the chartwise convergence and an index $N$ such that $TF_n(z)=a_n$ as total tangent vectors for every $n≥N$. Replace all four sequences simultaneously by their values at $N+j$. This index tends to infinity, so all limits, eventual chart inclusions and uniform derivative limits persist. Each new mark still belongs to the sphere of the corresponding new metric, and the tangent equality now holds for every index.
+
+### Step 3: Pull back and assemble the witnesses
+
+Justification: With these reindexed sequences define $k_j=F_j^*h_j$ using the smooth metric pullback by a diffeomorphism. Its bilinear form at $y$ evaluates $h_j$ at $F_j(y)$ on the two derivative images, exactly the pullback hypothesis of [GE-S1-pullback](GE-S1-pullback.md). Supply the chartwise limits, convergence of metrics and marks, exact tangent equality and positive returns from Step 2. The result gives $k_j→g$, the unit inner product at $(x,v)$ and a returning unit vector for $k_j$ with underlying vector exactly $z$ at each $j$. Pair these last two conclusions with $T_j>0$ from Step 2. This supplies both sequences and the required conjunction for every natural index, without a bound on return times.
 
 ## Lean correspondence
 
