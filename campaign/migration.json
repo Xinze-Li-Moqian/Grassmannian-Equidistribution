@@ -1362,7 +1362,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Transport": {
-   "commit": null,
+   "commit": "340df84ad9d24bc397a11f19cdc7eb25c9fb848a",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.StableManifold.BranchCoordinates",
     "GrassmannianEquidistribution.Dynamics.StableManifold.Shift"
@@ -1371,8 +1371,8 @@
    "holder": "Lead 6",
    "id": "MIG-177",
    "lines": 71,
-   "since": "2026-12-14T17:09:52+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:10:13+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Variation": {
    "commit": null,
@@ -1633,11 +1633,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Ambient"
    ],
    "depth": 6,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-178",
    "lines": 157,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:10:05+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularFrame": {
    "commit": "4ff3edc18963a0a6d1c27d985d22d23c6d443624",
