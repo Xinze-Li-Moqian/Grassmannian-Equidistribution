@@ -1,7 +1,7 @@
 ---
 id: GE-S1-pullback
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · audit/CLOSING_LEMMA.md:77-86"
 package: closing
 statement_inputs: [GE-D1-flow, GE-D1-sphere, GE-D1-metric]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.pullbackPeriodicMarks
 lean_module: GrassmannianYangyang.Frozen.Paper.PullbackPeriodicMarks
+lean_fingerprint: n1:00000000af2f8e8c
 ---
 
 # GE-S1-pullback: Pullback preserves the marked return
