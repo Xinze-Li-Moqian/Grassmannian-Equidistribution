@@ -1,7 +1,7 @@
 ---
 id: GE-S6-sphere
 kind: step
-status: formalized
+status: accepted
 source: "§6 cor:sphere (overleaf/sections/06-conclusion.tex:9) · paper/sections/06-conclusion.tex:115-126 · paper/sections/01-introduction.tex:97-100"
 package: special
 statement_inputs: [GE-D1-liouville, GE-D1-admissible, GE-D1-metric, GE-D1-sphere, GE-D4-chi]
@@ -73,3 +73,4 @@ Native provider `GrassmannianYangyang.Provider.sphereUniqueness` in `formalizati
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_9540dcaf6b52 | scope: statement | verdict: pass | campaign/reviews/special-rigidity-statement-v1.md
+- 2026-12-14 | reviewer: ctx_5ac81affac87 | scope: acceptance | verdict: pass | campaign/reviews/special-sphere-acceptance-v1.md
