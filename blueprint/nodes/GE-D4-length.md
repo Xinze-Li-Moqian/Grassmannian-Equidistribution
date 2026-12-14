@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.currentLength
 lean_module: GrassmannianYangyang.Frozen.Paper.CurrentLength
+layer: paper
 lean_fingerprint: n1:00000000c6065d04:0000000007e1cfed
 ---
 
