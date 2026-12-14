@@ -2079,24 +2079,24 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.VectorBundle.Section.AnalyticGenerators": {
-   "commit": null,
+   "commit": "d651ae0d2a597ee7758e0c947ca166f2ebaf395b",
    "deps": [],
    "depth": 0,
    "holder": "Statement lead",
    "id": "MIG-046",
    "lines": 91,
-   "since": "2026-12-14T16:41:54+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:42:22+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.VectorField.Parameters": {
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-047",
    "lines": 179,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:42:06+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.LinearAlgebra.Planar.Area": {
    "commit": null,
