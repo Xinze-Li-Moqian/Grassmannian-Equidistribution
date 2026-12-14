@@ -20,7 +20,15 @@ Let $G_1(M)$ be the bundle of pairs $(x,P)$, where $x\in M$ and $P$ is an unorie
 \end{equation}
 where $[v]$ denotes the line spanned by $v$. Its mass $\|V_\gamma\|(M)=T$ is the length of $\gamma$, counted with multiplicity.
 
-Thus $V_\gamma$ is in general not the varifold induced by the image $|\gamma|=\gamma(\mathbb R/T\mathbb Z)$ with multiplicity one: if $\gamma$ goes $k$ times around a prime closed geodesic, then $V_\gamma$ is $k$ times that varifold. Let $\Lambda_g$ be the $1$-varifold given by the image of $\LiouvilleProb{g}$ under $(x,v)\mapsto(x,[v])$.
+Thus $V_\gamma$ is in general not the varifold induced by the image $|\gamma|=\gamma(\mathbb R/T\mathbb Z)$ with multiplicity one: if $\gamma$ goes $k$ times around a prime closed geodesic, then $V_\gamma$ is $k$ times that varifold. 
+
+Let $\Lambda_g$ be the $1$-varifold defined, for every $H\in C(G_1(M))$, by
+\begin{equation}\label{eq:liouville-varifold}
+  \Lambda_g(H)=\int_{SM}H(x,[v])\,\dd\LiouvilleProb{g}(x,v)
+  =\frac{1}{\Ar{g}}\int_M\frac{1}{\pi}\int_0^{\pi}
+     H(x,[v_\theta])\,\dd\theta\,\dd\Ar{g}(x),
+\end{equation}
+where $v_\theta$ is the unit vector of angle $\theta$ in a local orthonormal frame at $x$. Its weight measure is $\|\Lambda_g\|=\dd\Ar{g}/\Ar{g}$, so that $\Lambda_g$ has mass $1$.
 
 The first main result of this paper is the following equidistribution theorem for closed geodesics.
 
