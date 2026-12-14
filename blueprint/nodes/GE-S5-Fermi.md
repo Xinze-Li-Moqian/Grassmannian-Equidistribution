@@ -1,11 +1,11 @@
 ---
 id: GE-S5-Fermi
 kind: step
-status: statement-frozen
+status: formalized
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:62-76"
 package: geodesics
 statement_inputs: [GE-D1-region, GE-D5-conformal, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
-proof_inputs: [GE-S5-self]
+proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: hard
@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.fermiControls
 lean_module: GrassmannianYangyang.Frozen.Paper.FermiControls
 lean_fingerprint: n1:000000004dd68760
+provider_target: GrassmannianYangyang.Provider.fermiControls
+provider_module: GrassmannianYangyang.Provider.Paper.FermiControls
+layer: paper
 ---
 
 # GE-S5-Fermi: Curvature bump along one embedded arc
@@ -64,9 +67,12 @@ Justification: In a g-normal orthonormal chart at a trace point the conformal co
 
 `GrassmannianYangyang.fermiControls` in `GrassmannianYangyang.Frozen.Paper.FermiControls`. The functions are chosen simultaneously before the signed coefficients. The arc is isolated among times in one half-open period. Periodic extension expresses the controls along the entire marked orbit. Equality of the metric components and their first derivatives fixes the speed and Levi-Civita connection along the trace. Gaussian curvature is half the scalar curvature.
 
+The provider constructs a smooth normal flow, applies the inverse function theorem around the compact support in one period, and uses an ambient cutoff to exclude the complementary trace. It computes the Laplacian by the product rule and the unit gradient of the signed normal coordinate. Summing the jets before applying TauCeti's surface conformal-curvature formula proves the identity for arbitrary real coefficients.
+
 ## Open issues
 
 - [note] For GE-S5-smoothReturn use the calculation directly for either sign of ε. At the trace f=df=0, so the exact formula reduces to K_new=K_g−εΔf=K_g+εχ for every real ε. Disjointly supported controls give the sum of the signed increments by linearity of Δ. No positivity hypothesis on the parameters is used.
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_4ffc05e95680 | scope: statement | verdict: pass | campaign/reviews/geodesics-smooth-return-statement-v1.md
+- 2026-12-14 | reviewer: ctx_171a634cbfbf | scope: expansion | verdict: pass | campaign/reviews/geodesics-fermi-expansion-v1.md

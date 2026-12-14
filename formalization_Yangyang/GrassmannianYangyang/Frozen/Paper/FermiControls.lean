@@ -7,6 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Paper.ConformalFamily
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
+import GrassmannianYangyang.Provider.Paper.FermiControls
 
 @[expose] public noncomputable section
 
@@ -54,6 +55,7 @@ theorem fermiControls (γ : MarkedOrbit g) {m : ℕ} [NeZero m]
         u x = 0 ∧ mfderiv IB 𝓘(ℝ) u x = 0 ∧
         G h (chartAt B x x) = G g (chartAt B x x) ∧
         fderiv ℝ (G h) (chartAt B x x) = fderiv ℝ (G g) (chartAt B x x) ∧
-        h.scalarCurvature x / 2 = g.scalarCurvature x / 2 + ∑ i, ε i * χ i t := by sorry
+        h.scalarCurvature x / 2 = g.scalarCurvature x / 2 + ∑ i, ε i * χ i t :=
+  Provider.fermiControls g γ I hi hi' χ hb
 
 end GrassmannianYangyang

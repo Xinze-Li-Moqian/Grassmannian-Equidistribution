@@ -1,7 +1,7 @@
 ---
 id: GE-S5-self
 kind: step
-status: formalized
+status: accepted
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:50-56"
 package: geodesics
 statement_inputs: [GE-D1-orbit, GE-D1-line, GE-D1-metric, GE-D1-flow, GE-D1-base, GE-D1-lines, GE-D1-sphere]
