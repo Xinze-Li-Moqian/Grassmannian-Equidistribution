@@ -1443,7 +1443,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.FamilyFlow": {
-   "commit": null,
+   "commit": "204af2d184c9a6309c340c70c05158ef7c2121fa",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.FamilySpray"
    ],
@@ -1451,8 +1451,8 @@
    "holder": "Statement lead",
    "id": "MIG-129",
    "lines": 41,
-   "since": "2026-12-14T16:58:14+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:58:35+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.FamilySpray": {
    "commit": "098738b52887f922ed216a3e7c6ab69634e86c00",
