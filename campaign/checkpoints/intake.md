@@ -105,6 +105,9 @@
 - Processed `msg_2ff9201e0754` (immersed branch topology & external coordinate translations at `856534e53`): logged for digest.
 - Processed `msg_d4f47dd0bed1` (`GE-S3-model, GE-S3-approx` incremental PASS): logged for digest.
 - Processed `msg_d7d8a4da4e68` (`GE-S5-axis, GE-S5-periodic, GE-S5-Fermi` spec at `806136943`): logged for digest.
+- Processed `msg_3335b8aaef9f` (`GE-S6-quotient, GE-S6-spec` at `8647ef943`): logged for digest.
+- Processed `msg_5c95397fcc68` (`Freeze packet for GE-D4-current and GE-S4-hyp v1`): ran `freeze-due --apply` (froze 0; uncommitted report/verdicts), queued #3 (`msg_339b11be2735/msg_5c95397fcc68`, shifting `msg_13b8ee0b58c0 (2)` to #4), and forwarded to coordinator and review assistant.
+- Processed `msg_374f782f0f11` (deferred conventions for 5 claimed nodes) and `msg_30e7e80fec24` (`Hopf` acceptance launch blocked by `audited_stale` checker bug): queued #1 (Tier 1 `blocker`).
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.

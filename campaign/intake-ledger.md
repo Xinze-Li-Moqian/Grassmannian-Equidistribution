@@ -6,9 +6,11 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 
 | rank | event / msg | package | kind | nodes | age (UTC) | notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | msg_13b8ee0b58c0 (1) | dynamics | ready_for_review | GE-D2-return | 2026-12-13T23:34:12+00:00 | `layer: paper` set at `d0100cad0b4a` (sha256 `9402e38d...` verified); request definition gate promotion (`formalized`, `accepted`); forwarded to coordinator. |
-| 2 | msg_b3acf71c0716 / msg_499e4d5491b8 | jacobi | ready_for_review | GE-S2-covector, GE-L2.5 | 2026-12-13T23:45:46+00:00 | Acceptance PASS x2 unconditional (`ctx_30c2d660181e`, candidate `46e6458c6a93`, `campaign/reviews/jacobi-transport-acceptance.md`); `check-receipt` `16/0/2` (`lean-toolchain` & manifest verified by hand); `check-names` `28/28` (`msg_c0e39a19fd40`); forwarded to coordinator & review assistant. |
-| 3 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
+| 1 | msg_30e7e80fec24 | conclusion | blocker | GE-S6-hopfIndex, GE-S6-Hopf | 2026-12-14T00:08:30+00:00 | Claude acceptance launch refused by 44 `audited_stale` findings after `1ec59a092` (nested-Lake audit path mismatch); coordinator received blocker directly. |
+| 2 | msg_13b8ee0b58c0 (1) | dynamics | ready_for_review | GE-D2-return | 2026-12-13T23:34:12+00:00 | `layer: paper` set at `d0100cad0b4a` (sha256 `9402e38d...` verified); request definition gate promotion (`formalized`, `accepted`); forwarded to coordinator. |
+| 3 | msg_b3acf71c0716 / msg_499e4d5491b8 | jacobi | ready_for_review | GE-S2-covector, GE-L2.5 | 2026-12-13T23:45:46+00:00 | Acceptance PASS x2 unconditional (`ctx_30c2d660181e`, candidate `46e6458c6a93`, `campaign/reviews/jacobi-transport-acceptance.md`); `check-receipt` `16/0/2` (`lean-toolchain` & manifest verified by hand); `check-names` `28/28` (`msg_c0e39a19fd40`); forwarded to coordinator & review assistant. |
+| 4 | msg_339b11be2735 / msg_5c95397fcc68 | currents | ready_for_review | GE-D4-current, GE-S4-hyp | 2026-12-14T00:08:13+00:00 | Independent statement PASS x2 (`ctx_da88faa6f78e`, candidate `65a4b302cdeb`, `campaign/reviews/currents-boundary-model-statement-v1.md`); `check-receipt` `6/0/2` + logs verified; `freeze-due --apply` froze 0 (uncommitted report/verdicts); forwarded to coordinator & review assistant. |
+| 5 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -219,6 +221,10 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_2ff9201e0754`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Specify immersed branch topology and external coordinate translations` (`856534e53` covers 10 nodes: `GE-T2.11`, `GE-T2.10`, and 8 `GE-X-*` nodes). Logged for digest.
 - **2026-12-13 `msg_d4f47dd0bed1`** — From reviewer `ctx_630f15fb4d26` (`structworker_ab675451-ef92-4b3d-bb81-5989023e3a8c`): `Incremental statement review: GE-S3-model PASS, GE-S3-approx PASS` at `42e3c8bed764f93aff22b6fb4f231fdf09e54ff1`. Logged for digest (incremental; full report to follow).
 - **2026-12-13 `msg_d7d8a4da4e68`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Specify lift distances and normal frame signs on marked traversals` (`806136943` covers `GE-S5-axis`, `GE-S5-periodic`, `GE-S5-Fermi`). Logged for digest.
+- **2026-12-13 `msg_3335b8aaef9f`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Fix strip phases and quotient time averages` (`8647ef943` covers `GE-S6-quotient`, `GE-S6-spec`). Logged for digest.
+- **2026-12-13 `msg_5c95397fcc68`** — From `currents` lead (`structworker_8e364116-3267-42fe-ba52-dd3a8ff8ead8`): `Freeze packet for GE-D4-current and GE-S4-hyp v1`. Ran `freeze-due --apply` (froze 0; report & verdict lines uncommitted). Queued #3 (`msg_339b11be2735 / msg_5c95397fcc68`, shifting `msg_13b8ee0b58c0 (2)` to #4) and forwarded to coordinator (`run:run_cef001381d97`) and review assistant (`structworker_5640a494-775f-445b-bcfb-55ad773131c7`).
+- **2026-12-13 `msg_374f782f0f11`** — From `math_orchestrator` (`structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6`): `Deferred conventions for five actively claimed nodes` (`GE-S3-family`, `GE-S3-factor`, `GE-S1-disk`, `GE-S4-bigon`, `GE-S4-frame`). Logged for digest.
+- **2026-12-13 `msg_30e7e80fec24`** — From `conclusion` lead (`ctx_58bf1285d338`): `Hopf acceptance launch blocked by audited_stale checker bug` (44 `audited_stale` findings after `1ec59a092`; coordinator received blocker directly). Queued #1 (Tier 1 `blocker`).
 
 ## Pending / Open Issues
 - `GE-S4-bigon` incremental statement FAIL (`msg_21d8ba773c2a`, `ctx_534e4deb1cf6`): coordinator assistant (`ctx_8faa6c2760cb`) revising `GE-S4-bigon` (`msg_c1b01709978f`).
