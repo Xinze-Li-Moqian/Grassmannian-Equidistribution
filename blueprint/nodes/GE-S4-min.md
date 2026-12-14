@@ -67,3 +67,4 @@ Strict library implementations of the exponential and distance components:
 
 
 ## Review log
+- 2026-12-14 | reviewer: ctx_eefd31081690 | scope: statement | verdict: pass | campaign/reviews/currents-mass-minimization-statement-v1.md
