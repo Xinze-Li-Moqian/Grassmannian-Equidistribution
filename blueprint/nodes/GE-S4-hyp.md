@@ -52,3 +52,5 @@ Upstream candidate Bundle.ContMDiffRiemannianMetric.exists_hyperbolicMetric_metr
 The proposed disk helper and the conversion to the Tau Ceti metric interface remain internal proof work. No boundary identification for a variable metric is assumed.
 
 ## Review log
+
+- 2026-12-13 | reviewer: ctx_da88faa6f78e | scope: statement | verdict: pass | campaign/reviews/currents-boundary-model-statement-v1.md
