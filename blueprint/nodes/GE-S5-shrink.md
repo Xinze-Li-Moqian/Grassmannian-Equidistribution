@@ -78,3 +78,4 @@ Original reference declarations adapted/rewritten (not wrapped):
 
 - 2026-12-13 | reviewer: ctx_a222261f9c01 | scope: statement | verdict: pass | campaign/reviews/geodesics-bridges-statement-v1.md
 - 2026-12-14 | reviewer: ctx_ef8b9a00f17e | scope: expansion | verdict: pass | campaign/reviews/geodesics-shrink-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_6db41a40c01f | scope: acceptance | verdict: pass | campaign/reviews/geodesics-shrink-acceptance-v1.md
