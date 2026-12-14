@@ -2422,7 +2422,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.FreeClass": {
-   "commit": null,
+   "commit": "d5b087c64c9047aa747b534aa916d54e9766b257",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.Geodesic",
     "GrassmannianEquidistribution.Topology.Covering.Loop"
@@ -2431,8 +2431,8 @@
    "holder": "Lead 6",
    "id": "MIG-182",
    "lines": 56,
-   "since": "2026-12-14T17:10:49+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:11:11+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.Geodesic": {
    "commit": "7c91aaefd201857b97606f2322cecf8bdde3b51b",
@@ -2453,11 +2453,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.Geodesic"
    ],
    "depth": 6,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-183",
    "lines": 52,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:10:50+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.OrientationLift": {
    "commit": null,
