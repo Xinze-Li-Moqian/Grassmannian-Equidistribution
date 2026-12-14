@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.linkedCrossingCriterion
+lean_module: GrassmannianYangyang.Frozen.Paper.LinkedCrossingCriterion
 ---
 
 # GE-S4-linked: Linked endpoints characterize crossings
@@ -52,7 +54,7 @@ Use [GE-S4-diverge](GE-S4-diverge.md), [GE-S4-min](GE-S4-min.md) for this implic
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate connects existence of a meeting of two distinct lifted lines to the frozen linked predicate. It states uniqueness for the two arclength parameters. At a meeting the compared vectors are at the same base point, and transversality is expressed by excluding equality with either orientation of the second unit vector.
 
 ## Open issues
 
