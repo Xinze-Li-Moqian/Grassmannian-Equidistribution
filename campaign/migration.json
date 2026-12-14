@@ -1742,7 +1742,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FourierPhase": {
-   "commit": null,
+   "commit": "c0cbf820aca1b8de9fe492f7cc1fc52b84b5d4bd",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Fourier.Angular.LocalExpansion",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Jacobian"
@@ -1751,8 +1751,8 @@
    "holder": "Lead 6",
    "id": "MIG-231",
    "lines": 153,
-   "since": "2026-12-14T17:19:46+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:20:11+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Frame": {
    "commit": "b403c2feb57eefab0961ae55c7d48a823e7a15e0",
