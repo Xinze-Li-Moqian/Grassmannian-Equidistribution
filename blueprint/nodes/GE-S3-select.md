@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.selectPrimeMark
 lean_module: GrassmannianYangyang.Frozen.Paper.SelectPrimeMark
+provider_target: GrassmannianYangyang.Provider.selectPrimeMark
+provider_module: GrassmannianYangyang.Provider.Paper.SelectPrimeMark
+layer: paper
 lean_fingerprint: n1:0000000030ecbc6e
 ---
 

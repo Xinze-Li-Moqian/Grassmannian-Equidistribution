@@ -53,7 +53,7 @@ Justification: By [GE-S2-liouville](GE-S2-liouville.md), $m_g\in\mathcal P_g$, s
 
 ## Lean correspondence
 
-Port the fixed reference-space argument of `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Surfaces.lean:35–45` and the closed projection in `formalization/GrassmannianEquidistribution/Topology/ClosedGraph.lean:23–47`. The provider constructs the explicit separation tests, as required in the frozen statement.
+Port the fixed reference-space argument of `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Surfaces.lean:35–45` and the closed projection in `formalization/GrassmannianEquidistribution/Topology/ClosedGraph.lean:23–47`. The provider constructs the explicit separation tests. It proves the two round trips for probabilities by applying `GrassmannianEquidistribution.probability_map_inverse` to the inverse radial homeomorphisms.
 
 ## Open issues
 - [filled] The original library uses open neighborhoods of the diagonal and separates a Liouville-membership test. Here the given continuous separator supplies the exact thresholds, and the registered membership result supplies the reverse inclusion globally.

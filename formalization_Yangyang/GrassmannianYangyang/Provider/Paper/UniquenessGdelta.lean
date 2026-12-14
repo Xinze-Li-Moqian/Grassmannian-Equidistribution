@@ -8,7 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 import GrassmannianYangyang.Frozen.Paper.ClosedGraph
 import GrassmannianYangyang.Frozen.Paper.LiouvilleAdmissible
 import GrassmannianYangyang.Frozen.Paper.WeakContinuity
-import GrassmannianEquidistribution.Paper.Section02.Lemma_2_1.Reference
+import GrassmannianEquidistribution.Paper.Definitions.Measures.Transport
 import Mathlib.MeasureTheory.Measure.Prokhorov
 import Mathlib.Topology.Maps.Proper.Basic
 
@@ -55,10 +55,12 @@ theorem uniquenessGdelta
     IsGδ {h : G | admissible h = {liouville h}}
   have hinv (h : G) (μ : ProbabilityMeasure (UnitSphere h)) :
       (μ.map (radial h r)).map (radial r h) = μ :=
-    GrassmannianEquidistribution.SmoothMetric.radial_probability_inverse r h μ
+    GrassmannianEquidistribution.probability_map_inverse
+      (radial h r).continuous (radial r h).continuous (h.radialMap_inverse r) μ
   have hrefInv (h : G) (ν : K) :
       (ν.map (radial r h)).map (radial h r) = ν :=
-    GrassmannianEquidistribution.SmoothMetric.radial_probability_inverse h r ν
+    GrassmannianEquidistribution.probability_map_inverse
+      (radial r h).continuous (radial h r).continuous (r.radialMap_inverse h) ν
   have hm : Continuous refLiouville :=
     (_root_.GrassmannianYangyang.weakContinuityMeasures r).2.2.1
   have hsep : Continuous (fun p : G × K ↦ d p.2 (refLiouville p.1)) :=
