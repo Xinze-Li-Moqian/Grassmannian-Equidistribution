@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.angularCutoffs
+lean_module: GrassmannianYangyang.Frozen.Paper.AngularCutoffs
 ---
 
 # GE-S3-cut: Angular cutoffs

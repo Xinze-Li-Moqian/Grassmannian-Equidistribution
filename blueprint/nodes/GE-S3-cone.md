@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§3 lem:analytic (overleaf/sections/03-conjugate-points.tex:74) · paper/sections/03-conjugate-points.tex:120-142"
 package: analytic
-statement_inputs: [GE-D2-wave, GE-D2-mode]
+statement_inputs: [GE-D2-wave, GE-D2-mode, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-flow, GE-D1-base, GE-D1-area]
 proof_inputs: [GE-S3-cut, GE-S2-WF-local]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.cone
+lean_module: GrassmannianYangyang.Frozen.Paper.Cone
 ---
 
 # GE-S3-cone: Negative cone exclusion
