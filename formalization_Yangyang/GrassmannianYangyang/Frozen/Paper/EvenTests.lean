@@ -12,6 +12,7 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.TangentLines
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability
+import GrassmannianYangyang.Provider.Paper.EvenTests
 
 @[expose] public noncomputable section
 
@@ -45,6 +46,7 @@ theorem evenTests
           (Finset.nonempty_range_iff.mpr (Nat.succ_ne_zero n)))
         (fun i ↦ symmetrizedOrbit (reversal g) (a i))) atTop (𝓝 (liouville g)) ∧
     ∀ f : C(S,ℝ), ∃ F : C(Y,ℝ), (∀ z : S, F (lineProjection g z) = (f z + f (reversal g z))/2) ∧
-      (∫ y, F y ∂Λ) = ∫ z, f z ∂(liouville g : Measure S) := by sorry
+      (∫ y, F y ∂Λ) = ∫ z, f z ∂(liouville g : Measure S) :=
+  Provider.evenTests g a h
 
 end GrassmannianYangyang
