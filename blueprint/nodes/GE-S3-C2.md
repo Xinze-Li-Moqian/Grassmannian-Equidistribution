@@ -36,64 +36,31 @@ See [GE-D1-metric](GE-D1-metric.md), [GE-D2-KS](GE-D2-KS.md), [GE-D2-index](GE-D
 
 ## Proof
 
-Outline. In coordinates the spray uses the inverse metric and first derivatives of the metric. Radial transport adds only first derivatives, so the fields converge in C¹. On each fixed compact time window Grönwall first gives convergence of trajectories, then of their derivatives by the variational equation with uniformly convergent coefficients. Subdivide among finitely many charts. A section defining function has time derivative bounded away from zero near each selected hit. Implicit differentiation gives C¹ convergence of hit maps on smaller disks. Continue the saddle by invertibility of DReturn−I, then use GE-S3-sequences and GE-S3-cross. The continued marked initial vector converges, so GE-S2-persist applies with the original test.
+Outline. Obtain continuation in the chart $C^2$ topology by applying a $C^1$ family continuation argument to any sufficiently fast convergent sequence. Use the same compact variation after the point and period have continued, and pull down the neighborhood on the prescribed orientation cover.
 
-Reference argument (paper/sections/03-conjugate-points.tex:267–304).
+### Step 1: Reduce failure of persistence to a fast sequence of smooth metrics
 
-~~~tex
-Only the marked hyperbolic orbit, its strict index inequality and
-this transverse intersection are needed from now on. All three persist
-under sufficiently small $C^2$ perturbations downstairs. Pullback to
-the fixed cover is continuous. By the geodesic equation the vector
-fields vary in $C^1$, and so do the return maps on fixed transverse
-sections by the implicit function theorem. On a section at the
-mark the hyperbolic fixed point continues, retaining the strict
-inequality.
+Justification: On a compact base the chart $C^2$ topology on smooth metrics has a countable neighborhood basis given by uniform coordinate estimates through order two on a finite compact chart cover whose interiors cover the base. The existence of such a cover follows by shrinking finitely many charts. In any other chart on a compact set, finitely many transition charts with derivatives bounded on smaller compact regions transfer these estimates by the chain rule, two derivatives of the coefficient field and derivatives of the fixed coordinate transitions. This proves agreement with the chart topology. If the required eventual marked conclusion fails at $g$ for a prescribed neighborhood $V$ of the marked point-period pair, choose smooth failing metrics $g_j$ with distance to $g$ in these estimates at most $2^{-3j}$. To prove the base-oriented case it therefore suffices to find the required witnesses along every such sequence.
 
-For continuity of the stable arcs in the $C^1$ topology, we use
-the sequence construction of \cite[Sections~2--3]{AbbondandoloMajer}.
-Recenter each return $\Phi$ at the continued fixed point. Write
-$c_0$ for the space of null sequences $x=(x_j)_{j\ge0}$ in the
-section coordinates, with the supremum norm.
+### Step 2: Realize the fast sequence in a jointly $C^1$ geodesic-spray family
 
-On a neighborhood of zero in $c_0$ consider the map
-\[
- x\longmapsto\bigl(\operatorname{pr}^s x_0,\,
-                   (x_{j+1}-\Phi(x_j))_{j\ge0}\bigr)
-\]
-where $\operatorname{pr}^s$ projects onto the original
-stable space $E^s$ along the unstable space. The map into
-$E^s\times c_0$ is $C^1$ jointly in $x$ and the $C^1$ map $\Phi$
-fixing zero, by uniform continuity of $D\Phi$ on a closed disk.
-At the original return and the zero sequence the derivative in $x$
-is invertible. One solves the stable recurrence forward from the
-prescribed stable component and the unstable recurrence backward
-from infinity, with geometrically summable bounds in both directions.
-Setting the sequence component of the image to zero, the implicit
-function theorem gives the local stable arc of initial points, varying
-continuously in $C^1$. Apply the same argument to inverse returns
-for the unstable arc.
+Justification: Set $s_j=2^{-j}$ and choose smooth parameter bumps supported in disjoint intervals centered at $s_j$ with width a fixed fraction of $s_j$, equal to one at $s_j$, and taking values in $[0,1]$. Their first derivative bounds are at most a constant times $s_j^{-1}$. Include $g$ outside the intervals and inside the $j$th interval use $g+\chi_j(s)(g_j-g)$. Convexity preserves positive definiteness and every member is smooth in the base. At the parameter accumulation point the coordinate derivatives in space through order two converge to those of $g$ by the $2^{-3j}$ bounds. The parameter derivative of each coordinate field through first spatial order tends to zero by the bump derivative bound. Difference quotients give those parameter derivatives also at zero, since the amplitudes are $o(s_j)$. The geodesic spray is built from the inverse metric and first spatial derivatives, so it is jointly $C^1$ in parameter and phase. A compact base makes every member's spray complete. Apply TauCeti's `contMDiffAt_flowOf_param` at order one to the vertical family of these spray fields. At each parameter, identify the field flow with the metric-spray flow by uniqueness of integral curves. Radial normalization is jointly $C^1$ near unit vectors by positivity of both squared norms. Combining these maps gives the ambient $C^1$ radial flow family on the reference sphere.
 
-In a section through the homoclinic point disjoint from the orbit,
-the two crossing arcs are obtained by following
-pieces of these local manifolds for finite forward and backward times
-and projecting along the flow. Their transverse crossing persists
-away from the continued orbit.
-~~~
+### Step 3: Continue the marked return, crossing and strict inequality
 
-Extend GE-S3-cross to a C² neighborhood via continuous C¹ dependence of local returns and the parameter argument of GE-S3-sequences. Track the strict test of GE-S2-persist using continuity of curvature in C². The smooth-family result alone leaves this extension open.
+Justification: Fix a transverse disk at the original marked point and use the $C^1$ inverse function theorem for the parameterized flow box. The resulting hit coordinates and time are jointly $C^1$ on a common smaller disk. The derivative of the original return has no eigenvalue one by hyperbolicity. Solve the fixed point equation by the $C^1$ implicit function theorem, then take the corrected positive return time, which tends to the original marked time. Hyperbolicity of the nearby derivatives follows from spectral openness. At the marked orbit the contact form's differential has kernel the flow direction and restricts nondegenerately to the transverse disk. The geodesic flow preserves it, and the derivative of the variable return time contributes only a vector in its kernel. Thus the plane return derivative preserves a nonzero area form and has determinant one. Hyperbolicity and determinant one give real distinct stable and unstable eigenlines with nonzero reciprocal eigenvalues. Recenter the section and use the original eigenbasis in all nearby returns. The recentered section and corrected periods satisfy the antecedents of [GE-S3-cross](GE-S3-cross.md). Apply that result to the originally chosen off-orbit point and its transverse branches to continue the crossing. The continued marked point and positive period lie in $V$ eventually. [GE-S2-persist](GE-S2-persist.md) preserves the strict index of the same $b$ under the convergent chart $C^2$ metrics and their nearby radially identified marked points. This produces the witnesses at all sufficiently large $j$, contradicting the selected failing sequence.
+
+### Step 4: Use the fixed pullback for the nonorientable alternative
+
+Justification: The connected orientation cover is fixed. Pullback of the metric is continuous for the chart $C^2$ topology because in lifted charts the projection is the local chart identity, so every compact chart derivative test upstairs is controlled by the corresponding downstairs tests on finitely many lifted chart neighborhoods. Apply Steps 1–3 on the oriented cover to its displayed hyperbolic mark, with its point-period neighborhood, and preimage the resulting chart $C^2$ neighborhood by the downstairs pullback map. This gives the eventual result in the downstairs topology and keeps the actual prescribed pullback at every metric.
 
 ## Lean correspondence
 
-Partial. The cited declarations cover ingredients only.
-
-- Adapt `GrassmannianEquidistribution.SmoothMetric.continued_homoclinic` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Openness.lean:32` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.SmoothMetric.isOpen_markedHomoclinic` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Openness.lean:84` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.SmoothMetric.isOpen_of_smooth_families` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothFamilies.lean:23` at `836d63c`.
+Adapt `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Openness.lean:32–82` through a $C^1$ radial flow family induced by a rapidly convergent chart C² sequence. The smooth-family result alone cannot yield the finer persistence contract here. The index and crossing conclusions are the frozen project ones.
 
 ## Open issues
 
-None at statement level. The proof obligations above remain.
+- [filled] Fast interpolation provides a jointly C¹ vertical spray family to the pinned parameter-flow theorem, and the original contact area gives the stable and unstable eigenlines in the recentered section.
 
 ## Review log
 

@@ -34,40 +34,27 @@ See [GE-D1-region](GE-D1-region.md), [GE-D2-index](GE-D2-index.md), [GE-D2-KS](G
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:209–227).
+Outline. Meet the two smooth residual conditions inside the open conjugate locus, then choose the conjugate periodic member and preserve its test at its prime phase.
 
-~~~tex
-Let $\mathcal U$ be a nonempty relatively open subset of $\mathcal C$.
-By Section~\ref{sec:measures} it is open in $\Met^\infty(M)$,
-a Baire space since it is an open subset of the Fr\'echet space of
-smooth symmetric two-tensors. Choose $g_0\in\mathcal U$ in both the
-residual set of Section~\ref{sec:inputs} and that of
-\cite[Theorem~1.1]{LiStaffa}. The latter supplies a base-equidistributed
-sequence, also for continuous tests by uniform approximation.
+### Step 1: Meet both residual conditions in the prescribed open set
 
-By Corollary~\ref{cor:negative} and \eqref{eq:index}, there are a
-periodic unit vector $z$, a compact interval $[a,b]$ and
-$f\in C_c^\infty((a,b))$ such that
-\[
- \int_a^b\bigl(|f'(t)|^2-K_{g_0}(\gamma_z(t))f(t)^2\bigr)\,dt<0 .
-\]
-Keep $[a,b]$ and $f$ fixed. The inequality holds throughout a
-neighborhood of $(g_0,z)$ in the $C^2$ metric and initial vector
-topologies by Section~\ref{sec:measures}. The interval may span
-several periods, and a parallel unit normal along it suffices even
-for a one-sided geodesic.
-~~~
+Justification: Intersect the ambient open set $U$ with the conjugate locus, open by [GE-S2-closed](GE-S2-closed.md). It is nonempty by the metric in the hypothesis. [GE-S1-generic](GE-S1-generic.md) gives the residual set of smooth metrics admitting a single marked sequence satisfying base-equidistribution. [GE-S3-selectJets](GE-S3-selectJets.md) states that the smooth metrics with both the project generic return jets and transverse intersections are residual, using the chart smooth topology. Apply [GE-S3-baire](GE-S3-baire.md) to the sequence of residual sets using these two sets at indices $0,1$ and the whole metric space at later indices. Choose a metric $h$ from the resulting intersection.
 
-Use [GE-S3-baire](GE-S3-baire.md), [GE-S1-generic](GE-S1-generic.md), [GE-C3.2](GE-C3.2.md), [GE-T2.11](GE-T2.11.md), [GE-L2.12](GE-L2.12.md), [GE-L2.3](GE-L2.3.md), [GE-S2-closed](GE-S2-closed.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:208-227.
+### Step 2: Take the conjugate periodic member and its prime representative
+
+Justification: At $h$, [GE-C3.2](GE-C3.2.md) applied to the chosen base-equidistributed sequence and the fact that $h$ is in the conjugate locus gives a periodic marked point whose full geodesic has conjugate times. Replace its marked period by the minimal positive period via the primitive periodic trajectory construction. This keeps its initial point, so the same parametrized geodesic still has conjugate points. Apply the first conjunct of [GE-L2.3](GE-L2.3.md) to obtain $b$ smooth with compact support and strict negative normal index at that same point. The function $b$ lives on the entire real line and its support is retained.
+
+### Step 3: Extract the product neighborhood with fixed test
+
+Justification: The persistence conjunct of [GE-L2.3](GE-L2.3.md), at $h$ with the test $b$, supplies strict negativity in the neighborhood filter of the pair consisting of $h$ in chart $C^2$ topology and the marked point on $S_hM$. Choose a product rectangle contained in this neighborhood. Its sphere factor is the required $V$ and its metric factor gives the eventual quantifier uniform over all $z$ in $V$. The index is evaluated at $R_{h,k}z$ on the sphere of the nearby metric $k$, exactly as in the frozen claim.
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
-
-- Import `GrassmannianEquidistribution.generic_negative_orbit` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Selection.lean:34` at `836d63c`.
-- Import `GrassmannianEquidistribution.select_negative_orbit` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Selection.lean:56` at `836d63c`.
+Port the residual selection, choice of trajectory and phase-preserving primitive construction from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Selection.lean:49–77`. The current target additionally exposes the fixed test's product neighborhood supplied by the frozen index criterion.
 
 ## Open issues
+
+- [note] The registered Contreras chart-to-flow translation has its own package-internal child, GE-S3-selectJets.
 
 
 
