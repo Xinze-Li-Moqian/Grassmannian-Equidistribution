@@ -34,22 +34,23 @@ See [GE-D1-flow](GE-D1-flow.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:79–88).
+Outline. Approximate the vector of integrals by rounding the masses of a finite partition. This gives equal weights for a common list of points, as required by paper/sections/06-conclusion.tex:79–88.
 
-~~~tex
-By \cite[Section~6.1, Corollary~6.4]{GR} the quotient has periodic
-specification. We explain why this gives approximation of the image
-of $m_g$ by single periodic probabilities. Fix finitely many
-continuous tests, a shadowing tolerance $\delta$ and a corresponding
-transition time $T>\delta$. By invariance the desired integrals
-are the mean of the vectors of time averages over intervals of
-length $L$, with initial point distributed according to the image
-of $m_g$. Approximate this mean by an equally weighted average of
-$k\ge3$ such vectors, using compactness and rational approximation
-of finite convex weights, with repetitions allowed.
-~~~
+### Step 1: Integrate the block averages
 
-The source argument is located at paper/sections/06-conclusion.tex:79-88.
+Justification: For $i∈\mathrm{Fin}(n)$ let $A_i(x)=L^{-1}∫_0^L f_i(ψ_t x)\,dt$. The integrands are jointly continuous on a compact product, hence bounded and uniformly continuous. Integration gives continuous $A_i$ with $|A_i|≤‖f_i‖_∞$. Fubini and the map identity at each time give
+$$
+ ∫ A_i\,dν=L^{-1}∫_0^L ∫ f_i\,d((ψ_t)_*ν)\,dt=∫ f_i\,dν.
+$$
+Here $L>0$ justifies cancellation and the interval integral uses the forward interval.
+
+### Step 2: Choose one finite partition for all coordinates
+
+Justification: Cover the space by open sets on each of which every $A_i$ oscillates by less than $ε/3$, using the finite intersection of the inverse images of radius $ε/6$ intervals about the values at the center. Take a finite subcover and subtract earlier opens to get disjoint Borel pieces. Discard empty pieces and choose a representative $x_j$ in each remaining piece $E_j$. There is at least one piece because $ν$ is a probability. Their real masses $p_j$ sum to one. Integrating the oscillation bound shows that $∑_j p_j A_i(x_j)$ differs from the desired integral by at most $ε/3$ simultaneously for all $i$.
+
+### Step 3: Replace masses by integer repetitions
+
+Justification: With $m$ pieces and $B=1+∑_i‖f_i‖_∞$, take $k≥3$ so large that $2mB/k<ε/3$. Start with counts $⌊kp_j⌋$ and add all remaining counts to the first piece. They are nonnegative, sum to $k$ and their proportions differ from $p_j$ in total absolute error at most $2m/k$, since each rounding loss is below $1/k$. List $x_j$ on consecutive blocks of those sizes in $\mathrm{Fin}(k)$. The new average differs from the convex combination by at most $2mB/k$. The triangle inequality gives the strict required error, including the vacuous empty test list.
 
 ## Lean correspondence
 
