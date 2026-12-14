@@ -1,7 +1,7 @@
 ---
 id: GE-X-BLP-genusZero
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "Bohr–Lefeuvre–Paternain, Lemma 2.2(i), p. 9, arXiv:2301.07391v3"
 package: literature
 statement_inputs: [GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D2-mode, GE-D4-chi]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalBLPGenusZero
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalBLPGenusZero
+lean_fingerprint: n1:00000000e20687f0
 ---
 
 # GE-X-BLP-genusZero: Bohr–Lefeuvre–Paternain, Lemma 2.2(i), p. 9
