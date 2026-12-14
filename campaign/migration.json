@@ -554,7 +554,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.DerivativeBounds": {
-   "commit": null,
+   "commit": "4eabc32145e030c9098046780ee254bc7e898734",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Analytic.Growth",
     "GrassmannianEquidistribution.Analysis.Analytic.TaylorCriterion"
@@ -563,8 +563,8 @@
    "holder": "Lead 6",
    "id": "MIG-067",
    "lines": 106,
-   "since": "2026-12-14T16:45:55+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:46:19+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Normed.Module.ProductCoordinates": {
    "commit": "f3ca4a45d22068a437b0b79804ad42176dea42ba",
@@ -604,11 +604,11 @@
     "GrassmannianEquidistribution.Analysis.ODE.PathSeries"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-069",
    "lines": 89,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:46:15+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.ODE.PicardPath": {
    "commit": null,
