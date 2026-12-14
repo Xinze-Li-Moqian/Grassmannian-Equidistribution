@@ -1768,7 +1768,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Horizontal": {
-   "commit": null,
+   "commit": "b0b7dd6b5430ccfcf50d300649da84846bffc08a",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Direction",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Frame"
@@ -1777,8 +1777,8 @@
    "holder": "Lead 6",
    "id": "MIG-113",
    "lines": 151,
-   "since": "2026-12-14T16:55:16+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:55:46+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Intrinsic": {
    "commit": "3e14387d645b44037e38c8fd3733f46d78f1512f",
@@ -2050,11 +2050,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Compact"
    ],
    "depth": 2,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-115",
    "lines": 75,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:55:46+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.TangentLocalInverse": {
    "commit": "f0fbdc77debe51e85f47ca72f86e09caa3001f8f",
