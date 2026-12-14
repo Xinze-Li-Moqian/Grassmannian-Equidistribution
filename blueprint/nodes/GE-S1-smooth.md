@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.extendTests
 lean_module: GrassmannianYangyang.Frozen.Paper.ExtendTests
+provider_target: GrassmannianYangyang.Provider.extendTests
+provider_module: GrassmannianYangyang.Provider.Paper.ExtendTests
+layer: paper
 lean_fingerprint: n1:000000003c432751
 ---
 
