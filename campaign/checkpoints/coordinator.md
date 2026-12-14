@@ -127,3 +127,37 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
   still paused (owner decides). Dynamics: owner chose to move the 7 Section02 covering facts now (msg_fbfdc6cdb1ac);
   dynamics close-out (all 10 accepted) waits until that move is committed and verified, then tell the relay.
   GE-S4-hyp sketched; GE-S3-selectJets created (ab5e5c192) and frozen; density sketches incl. GE-P3.5 (5b6a38128).
+
+## 22:55 EST state (supersedes conflicting lines above)
+- Owner relay is now `--to orca_session_id:3af1d6d0-eec2-4a7e-9364-0dde4ed05a9d --type handoff` (never the client question box).
+- Owner decisions since 21:32:
+  - msg_40e36cc75485 replaces msg_79fae0527d77 and msg_ce47acdba56c: importing the original Paper.Section* is allowed again
+    and Section-import removal work stops. Keep committed, verified rewrites; return half-done frozen rewrites to their last
+    audited version. The rewrite-not-link rule (msg_54c1f3f45341) stands. Lead briefs reverted at da88f18cd.
+  - msg_04393c89db27: Theorem 1.1 first. The 28 nodes outside the GE-T1.1 closure are parked; GE-S1-curves is frozen and
+    GE-T1.1 is sketched (98ebe88f0). Closure work runs in critical-path order; review slots and CRC milestones go to closure
+    nodes first; Section cleanup stays off. Scratch closure.py computes the closure (212 nodes) and the critical path.
+- Critical path next: GE-D5-class, GE-S6-GB, GE-X-morseTracking, GE-D2-mode, GE-S4-track (children
+  GE-S4-coverComparison and GE-S4-diskGeometry specified at aad71650c), GE-S5-axis.
+- Leads:
+  - currents ctx_ba9c3ab674ba, selection ctx_b40b550fd859, density ctx_f4d29d705b5e and angular ctx_45ed61a6f73b are running.
+  - Conclusion ctx_58bf1285d338 is paused for load (checkpoint 9da119caa); resume when the 15-minute load is below 8.
+  - Statement lead ctx_8faa6c2760cb sent worker_done and owns the main/GE-T1.1 statements; do not release it without an
+    owner decision.
+  - Dynamics ctx_dad8d2deef0d closed out and released.
+- Load at 22:49 was 10.91 / 13.49 / 14.18, so the review cap stays at 2. The proposal to make angular the third lead to pause
+  is unanswered by the owner.
+- Milestones:
+  - 20261214T0214Z-969a9bb8 published at e5ba0c7ff (37 audited).
+  - A new CRC milestone at 1ee9b1107 or later was requested 22:55 (relay msg_2196970de429, CRC dispatch ctx_3e689208fb31).
+    When the report arrives, verify the manifest sha256 and commit exactly its files.
+- In flight:
+  - Intake is freezing the nine currents-crossings-and-lifts nodes (report c15ae6dfb). GE-S4-radon unblocks the selection
+    lead's GE-S5-diagonal revision.
+  - Selection v3/v4: failed expansions for continue, limit, current and diagonal will go to one re-review.
+  - GE-S5-uniform proof_inputs += GE-S5-exist, GE-S4-crofton at b9ec4dd4f.
+- Waiting on others:
+  - GE-S6-O waits on GE-T1.4.
+  - Currents is revising after the GE-S4-crofton FAIL.
+  - Angular is revising GE-S4-max and GE-S4-first (62e5a4a1c); a re-review is due.
+  - The GE-S4-fatou proof is still to come.
