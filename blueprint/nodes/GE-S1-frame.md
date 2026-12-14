@@ -1,7 +1,7 @@
 ---
 id: GE-S1-frame
 kind: step
-status: formalized
+status: accepted
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:15-23 · paper/sections/01-introduction.tex:19-28"
 package: main
 statement_inputs: [GE-D1-line, GE-D1-law, GE-D1-angle, GE-D1-normal, GE-D1-sphere, GE-D1-lines, GE-D1-metric, GE-D1-base]
