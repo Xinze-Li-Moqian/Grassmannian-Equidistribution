@@ -36,34 +36,25 @@ See [GE-D4-L](GE-D4-L.md), [GE-D4-intersection](GE-D4-intersection.md).
 
 ## Proof
 
-Outline. In countably many pairs of parametrized flow boxes, the equation γ(t)=η(u) has invertible derivative in (t,u) at a transverse solution. The incidence space thus admits a countable cover by open sets projecting homeomorphically onto open subsets of the line-pair space. Subtract earlier sets to obtain disjoint Borel sheets with Borel images. Summing their indicators gives a measurable count and defines the invariant triple measure by integration. On linked triples partition by the unique deck element taking the endpoint-domain representative to the crossing-point domain. Countable additivity and invariance give equal masses, also for infinite counts. GE-S4-tangent gives the lower bound on linked pairs. Include unlinked triples and apply the transverse density on each sheet by Tonelli.
+Outline. Count transverse crossing triples with their two oriented lines and two time parameters. Compare two Borel fundamental domains on linked triples, then apply the target Crofton density to all triples. This expands paper/sections/04-currents.tex:219–238.
 
-Reference argument (paper/sections/04-currents.tex:219–238).
+### Step 1: Construct the measurable transverse crossing count
 
-~~~tex
-Consider an actual lifted $g$-line and an actual lifted $h$-line.
-Linked endpoints force a meeting, although there can now be several.
-For a fixed $g$-line the tangent $h$-lines have transverse Liouville
-measure zero. In the two-dimensional space of $h$-lines these are
-the image of the smooth one-parameter family of tangent initial
-data, using countably many flow boxes. Thus almost every linked pair
-contributes at least one transverse crossing.
+Justification: Extract the actual oriented transverse representatives of both Liouville currents from their endpoint graphs. On each centered line use its Borel initial phase vector as coordinates in the lifted sphere bundle, as in [GE-S4-lift](GE-S4-lift.md). The equation that the lifted $g$ flow at $s$ and the lifted $h$ flow at $t$ meet is smooth in the unrestricted initial phase vectors and times. In a local chart at a transverse crossing its derivative in $(s,t)$ has as columns the two nonparallel velocities with the second sign reversed. The implicit function theorem then writes each nearby solution as a graph over the initial phase pair, with unique parameters in a neighborhood. Choose countably many such graphs because the lifted phase bundles and parameter product are second countable. Restrict to centered initial vectors and remove earlier graphs. Each remaining Borel graph has Borel image under projection to the initial phase pair, by its continuous inverse parametrization before the Borel restriction. Thus the fiber count of transverse parameter pairs in any Borel triple set is the sum of measurable indicators, with infinite values allowed. Integrating this count against the two oriented transverse laws defines the triple measure. Each line is injectively parametrized, so a transverse crossing point corresponds to one pair of times for that ordered pair of lines.
 
-Count all transverse crossings modulo deck transformations, retaining
-the crossing point as part of the data. Forgetting that point on
-linked pairs counts each pair at least once. Equivalently, one may
-first fix a fundamental domain on linked pairs and sum over all
-their crossings, then use the crossing point to choose a fundamental
-domain and include also crossings of unlinked pairs. Tonelli's
-theorem and \eqref{eq:crofton-density} for $h$ along a $g$-line
-give a density $2|v|_h/\pi$ per unit of $g$-arclength. Integrating
-against the transverse $g$-Liouville measure therefore gives
-\[
- i(C_g,C_h)\le\frac{2}{\pi}\int_{S_gM}|v|_h\,dL_g(v).
-\]
-~~~
+### Step 2: Bound the current pairing by the linked triple mass
 
-Use [GE-S4-domain](GE-S4-domain.md), [GE-S4-tangent](GE-S4-tangent.md), [GE-S4-densityAngle](GE-S4-densityAngle.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:227-238.
+Justification: Restrict both line spaces to invariant Borel full-measure supports on which their endpoint maps agree with the genuine endpoints. Such supports are obtained by taking the intersection of the full-measure sets over the countable deck group, using the transverse invariance from GE-S4-lift. Pushing the two measures by the endpoint maps gives the current product on the chosen ordered endpoint domain $D$. The regular endpoint currents are sigma-finite on the endpoint space, so the product pushforward identity identifies $i(C_g,C_h)$ with the measure of its preimage. By [GE-S4-tangent](GE-S4-tangent.md), for each first line almost every target line with linked endpoints meets it transversely. Measurability from Step 1 and Tonelli then give a transverse count at least one on almost every pair in that preimage. This bounds the intersection by the linked triple mass based on $D$.
+
+### Step 3: Change to the crossing-point domain
+
+Justification: Choose a Borel covering section $W$ using a finite covering by open sheets on the compact base and their successive disjoint Borel base pieces, as in [GE-S4-domain](GE-S4-domain.md). On linked triples the preimage of $D$ is a transversal, since the action on ordered linked endpoint pairs is free. This freeness follows from equivariance of their unique auxiliary hyperbolic crossing, whose stabilizer is trivial on the cover. The condition that the actual crossing point belongs to $W$ defines a second transversal, using the actual crossing retained in the triple. Deck transformations act on the two centered lines and translate their time parameters by the corresponding centering shifts. This preserves the number of transverse crossings, and the transverse product is deck invariant, so the triple measure is invariant. Partition the first transversal by the unique deck map taking its triples to the second. Countable additivity gives equal extended masses. Dropping the linked condition at the crossing-point transversal can only increase the mass.
+
+### Step 4: Compute the full transverse count on the crossing-point domain
+
+Justification: Fix one oriented $g$-line and cover its arclength parameter by countably many intervals on which its oriented $h$-arclength is a smooth coordinate. The change of parameter has derivative $|c'(s)|_h>0$. On such intervals the oriented target short-arc law of [GE-S4-densityAngle](GE-S4-densityAngle.md) counts all transverse parameter pairs, including repeat visits, with density $|sin	heta|/(2pi)$ in angle and $h$-arclength. Restrict its arclength to the Borel preimage of $W$ and make the intervals disjoint on that set by partitioning. Integrating both oriented contributions gives $2/pi$ per $h$-arclength, hence $2|c'(s)|_h/pi$ per $g$-arclength. Tonelli integrates this nonnegative function over the first transverse law. By its frozen product formula this is the integral of the target speed against the local lift of $L_g$ restricted to phase points over $W$, times $2/pi$.
+
+The open-sheet pushforward identity for the lift can be tested on each Borel base piece in the section construction. Incidence identifies the piece condition on the sheet with the corresponding downstairs footpoint condition almost everywhere. The sum of the restricted pushforwards is $L_g$. Thus the full count is $2/pi$ times the downstairs integral of the target norm. This norm is nonnegative and continuous on the compact source unit sphere, so the integral against $L_g$ is finite. Convert this last value to the extended nonnegative range and combine with Steps 2–3 to obtain the frozen bound.
 
 ## Lean correspondence
 
