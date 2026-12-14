@@ -2259,7 +2259,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Multipliers": {
-   "commit": null,
+   "commit": "f217d8578b538c2b76dae9c593ba947242e5da28",
    "deps": [
     "GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers",
     "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Saddle"
@@ -2268,8 +2268,8 @@
    "holder": "Statement lead",
    "id": "MIG-181",
    "lines": 65,
-   "since": "2026-12-14T17:10:25+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:10:50+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Saddle": {
    "commit": "b4cdfac80910bf897b52ab0819ea29784f6a5894",
@@ -2428,11 +2428,11 @@
     "GrassmannianEquidistribution.Topology.Covering.Loop"
    ],
    "depth": 6,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-182",
    "lines": 56,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:10:49+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.Geodesic": {
    "commit": "7c91aaefd201857b97606f2322cecf8bdde3b51b",
