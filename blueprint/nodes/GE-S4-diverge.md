@@ -1,7 +1,7 @@
 ---
 id: GE-S4-diverge
 kind: step
-status: formalized
+status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:91-99 · audit/CLOSING_LEMMA.md:198-199"
 package: currents
 statement_inputs: [GE-D1-region, GE-D4-current, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
@@ -69,3 +69,4 @@ Candidate `GrassmannianYangyang.intersectingLinesDisjointEndpoints` fixes one au
 ## Review log
 - 2026-12-13 | reviewer: ctx_db0dc52b99e9 | scope: statement | verdict: pass | campaign/reviews/currents-lifted-endpoints-statement-v1.md
 - 2026-12-13 | reviewer: ctx_d1e76c50f872 | scope: expansion | verdict: pass | campaign/reviews/currents-lifted-endpoints-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_a0dcb7270d8f | scope: acceptance | verdict: pass | campaign/reviews/currents-diverge-acceptance-v1.md
