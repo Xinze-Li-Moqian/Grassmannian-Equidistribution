@@ -9,6 +9,7 @@ public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
+import GrassmannianYangyang.Provider.Paper.UniqueNondegenerate
 
 @[expose] public noncomputable section
 
@@ -37,6 +38,7 @@ theorem uniqueNondegenerate
           geodesicFlow g s β.point = γ.point ∨
           geodesicFlow g s β.point = reversal g γ.point) ∧
     ∀ γ : MarkedOrbit g, g.NondegenerateReturn γ.point γ.period ∧
-      ∀ n : ℕ+, g.NondegenerateReturn (γ.iterate n).point (γ.iterate n).period := by sorry
+      ∀ n : ℕ+, g.NondegenerateReturn (γ.iterate n).point (γ.iterate n).period :=
+  Provider.uniqueNondegenerate g hg
 
 end GrassmannianYangyang
