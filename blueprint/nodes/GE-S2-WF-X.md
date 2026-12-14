@@ -1,7 +1,7 @@
 ---
 id: GE-S2-WF-X
 kind: step
-status: formalized
+status: accepted
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:281-284 · paper/sections/02-preliminaries.tex:253-257 · paper/sections/03-conjugate-points.tex:144-147"
 package: fourier
 statement_inputs: [GE-D2-wave, GE-D1-flow]
@@ -67,3 +67,4 @@ The provider adapts the direct Fourier estimate from `formalization/Grassmannian
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_40dcd2d61c14 | scope: statement | verdict: pass | campaign/reviews/fourier-wavefront-statement-v1.md
+- 2026-12-14 | reviewer: ctx_eab99c189814 | scope: acceptance | verdict: pass | campaign/reviews/lead-3-characteristic-acceptance.md
