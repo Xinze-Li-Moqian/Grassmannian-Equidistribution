@@ -1,7 +1,7 @@
 ---
 id: GE-S6-sphere
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§6 cor:sphere (overleaf/sections/06-conclusion.tex:9) · paper/sections/06-conclusion.tex:115-126 · paper/sections/01-introduction.tex:97-100"
 package: special
 statement_inputs: [GE-D1-liouville, GE-D1-admissible, GE-D1-metric, GE-D1-sphere, GE-D4-chi]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.sphereUniqueness
 lean_module: GrassmannianYangyang.Frozen.Paper.SphereUniqueness
+lean_fingerprint: n1:000000007b759bb7
 ---
 
 # GE-S6-sphere: Uniqueness on sphere and projective plane
