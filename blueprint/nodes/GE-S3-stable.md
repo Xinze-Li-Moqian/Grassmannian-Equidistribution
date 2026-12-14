@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.stableChart
 lean_module: GrassmannianYangyang.Frozen.Paper.StableChart
 lean_fingerprint: n1:00000000b71fe44a
+provider_target: GrassmannianYangyang.Provider.stableChart
+provider_module: GrassmannianYangyang.Provider.Paper.StableChart
+layer: paper
 ---
 
 # GE-S3-stable: Analytic stable germ
@@ -59,6 +62,8 @@ Justification: Choose r>0 so the closed r-ball lies in the conjugacy neighborhoo
 ## Lean correspondence
 
 The symplectic input supplies a smooth transverse section. Transfer the linear return to a separate analytic flow box before diagonalizing. Straighten the stable graph and compare trapping radii for `trappedStable` in the new coordinates.
+
+The provider constructs the analytic box and ambient projection on the orientation cover and pushes them down through a local analytic inverse. Analyticity of the lifted time map suffices for the projected return at the marked period, including when the lifted point changes sheet. The existing symplectic-return bridge transfers its determinant to this regular chart. A continuous extension of the stable graph from the closed interval gives a global shear whose germ is analytic. Its exact conjugacy transports trapped iterates, and the derivative bound on the straightened axis yields trapping and convergence in the opposite direction.
 
 - Adapt `GrassmannianEquidistribution.SmoothMetric.hyperbolic_saddle` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Multipliers.lean:29` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.stableGraph_of_saddle` from `formalization/GrassmannianEquidistribution/Paper/External/AbbondandoloMajer.lean:61` at `836d63c`.
