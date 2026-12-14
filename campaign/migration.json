@@ -1067,17 +1067,17 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.BranchTails": {
-   "commit": null,
+   "commit": "67261d1eb0a9f1520c450e6f8700e10aeb72c4c8",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.StableTube",
     "GrassmannianEquidistribution.Dynamics.StableManifold.FinitePassage"
    ],
    "depth": 5,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-156",
    "lines": 50,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:02:50+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Change": {
    "commit": null,
