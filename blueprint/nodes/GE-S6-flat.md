@@ -1,7 +1,7 @@
 ---
 id: GE-S6-flat
 kind: step
-status: statement-frozen
+status: formalized
 source: "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/06-conclusion.tex:8-13"
 package: conclusion
 statement_inputs: [GE-D1-metric]

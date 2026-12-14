@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import GrassmannianYangyang.Provider.Paper.NonflatMetricInNeighborhood
 
 public noncomputable section
 
@@ -22,6 +23,7 @@ theorem existsNonflatMetricInNeighborhood
     [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
     (g : SmoothMetric B M) (hg : ∀ x : M, g.scalarCurvature x / 2 = 0)
     (U : Set (SmoothMetric B M)) (hU : U ∈ 𝓝 g) :
-    ∃ h : SmoothMetric B M, h ∈ U ∧ ∃ x : M, h.scalarCurvature x / 2 ≠ 0 := by sorry
+    ∃ h : SmoothMetric B M, h ∈ U ∧ ∃ x : M, h.scalarCurvature x / 2 ≠ 0 :=
+  Provider.existsNonflatMetricInNeighborhood g hg U hU
 
 end GrassmannianYangyang
