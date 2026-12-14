@@ -103,3 +103,9 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
   them AND the 15-min load < 8, run ONE single-process `lake build` of exactly TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.ClosedSurface,
   ...Riemannian.Covering.CartanHadamard, ...Riemannian.Geodesic.Gauss.Polar.JacobiEquation, ...VectorBundle.Riemannian.Existence
   in the shared local Tau Ceti folder; then tell the currents lead. CRC builds its own copy (no cross-machine copying).
+- Reuse map (owner msg_4472e61050e3, 34285611b): orchestrator ctx_dfc79ede02f1 builds campaign/reuse-map.md/.json after its
+  current batch. When the first batch lands: tell the relay, and tell every lead (currents ctx_ba9c3ab674ba, selection
+  ctx_b40b550fd859, dynamics ctx_dad8d2deef0d, conclusion ctx_58bf1285d338 when resumed) and the Statement lead
+  ctx_8faa6c2760cb to take nodes marked reusable first (provider = bridge to the original theorem).
+- Unblock selection first (owner msg_cbe991f8af0e): GE-D5-class review ctx_5a844ccc4a16 running; currents freezes GE-D4-curve,
+  GE-D4-length, GE-S4-crofton, GE-D4-L, GE-D4-push first.
