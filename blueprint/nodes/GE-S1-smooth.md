@@ -63,3 +63,4 @@ Strict library implementation for the indicated claim or its stated specializati
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_50421e8a8b40 | scope: statement | verdict: pass | campaign/reviews/main-pair-statement-v1.md
+- 2026-12-14 | reviewer: ctx_eb902451950c | scope: acceptance | verdict: pass | campaign/reviews/main-smooth-acceptance-v1.md
