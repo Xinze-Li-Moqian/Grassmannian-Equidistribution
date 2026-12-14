@@ -4,7 +4,7 @@ kind: theorem
 status: statement-specified
 source: "BLP Def. 2.3, (2.8), (4.1), arXiv 2301.07391v3 pp. 9, 16 · optional project input for the positive-mode argument"
 package: literature
-statement_inputs: [GE-D2-mode, GE-D1-liouville]
+statement_inputs: [GE-D2-mode, GE-D1-liouville, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: project
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalSzegoCommutator
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalSzegoCommutator
 ---
 
 # GE-X-blpSzego: BLP Def. 2.3, (2.8), (4.1), arXiv 2301.07391v3 pp. 9, 16
