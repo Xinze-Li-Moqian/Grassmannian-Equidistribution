@@ -34,31 +34,31 @@ See [GE-D2-KS](GE-D2-KS.md).
 
 ## Proof
 
-Outline. Use the analytic section and stable graph at the marked period (paper/sections/03-conjugate-points.tex:176–192). After a forward time shift into the local stable branch take successive hits near that period. A repeated hit would make the homoclinic periodic, hence on the limiting orbit. Each projected unstable branch is transverse since both flow manifolds contain X. In every neighborhood of each hit the arc contains points with y≠0. Thus distinct x_n≠0 accumulate at 0, with no uniform arc size or multiplier sign required.
+Outline. Expand paper/sections/03-conjugate-points.tex:176–192. Adapt `GrassmannianEquidistribution.FlowCoordinates.frequent_marks` in both time directions and extract the geometry behind `GrassmannianEquidistribution.constant_at_transverse`. The probe in TransverseBranches detects a velocity at a single parameter. Recover a smooth arc carrying that velocity before projecting to the supplied section.
 
-Reference argument (paper/sections/03-conjugate-points.tex:176–192).
+### Step 1: Work in the given chart
 
-~~~tex
-Take an analytic transverse section $\Sigma$ through $p\in\Gamma$.
-Its local return is analytic by the implicit function theorem.
-By the analytic stable manifold theorem
-\cite[Theorem~3.1]{AbbondandoloMajer}, choose analytic coordinates
-on $\Sigma$ with $p=(0,0)$ and the local stable curve given by
-$y=0$. If the germ of $u|_\Sigma-c$ at $p$ is nonzero, its
-convergent power series gives
-\[
- u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0 .
-\]
-Successive returns of the forward tail of the transverse homoclinic
-give distinct points $(x_n,0)\to(0,0)$, $x_n\ne0$, at which global
-unstable arcs cross the local stable curve transversely. Along each
-arc $u=c$. Dividing by $y^m$ off the stable curve and taking the
-limit at the crossing gives $B(x_n,0)=0$. This contradicts the
-one-variable analytic identity theorem. The argument allows negative
-multipliers and complex-valued $u$.
-~~~
+Justification: Let p=a.point, T=a.period, Γ its orbit, s=e.slice and P=e.poincare T. The local map (τ,y)↦φ_τ s(y) is analytic by the analytic slice and analytic geodesic ODE. Its derivative at zero is invertible. Indeed the differentiable ambient extension of e.project in ReturnChart is a left inverse on slice velocities and kills the flow direction, which is nonzero by unit speed. These three independent directions span the tangent space of the analytic unit bundle. Thus e is analytic locally by inversion, including its clock. The germ P fixes zero and represents return with time T minus the box clock, between T/2 and 2T after shrinking. Projecting the time −T flow gives its inverse germ by the flow law and invariance of projection under small time shifts.
 
-Use [GE-S3-stable](GE-S3-stable.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:186-192.
+### Step 2: Produce local stable and unstable graphs
+
+Justification: For the section σ and return Q from [GE-X-symplecticReturn](GE-X-symplecticReturn.md), H=e.project∘σ has invertible derivative at zero. The horizontal and covariant vertical images of Dσ form the normal data plane complementary to the flow line. As the hitting time tends to T and the clock of σ tends to zero, projection absorbs both small time corrections and HQ=PH locally. Thus DP(0) has determinant one by symplecticity of DQ(0). Hyperbolicity applied to the given ReturnChart excludes modulus one. The roots are distinct real reciprocals since a repeated or nonreal pair would have modulus one. In eigenbasis coordinates with the contracting factor first, apply [GE-X-abbondandoloMajer](GE-X-abbondandoloMajer.md) at analytic order to the local analytic diffeomorphism P and separately to P⁻¹ with factors exchanged. Both stable and inverse unstable operator norms are below one. In each case take a sufficiently small closed maximum-norm ball inside the coordinate domain. On its trapped graph the stable coordinate contracts locally by a fixed factor below one by the derivative at zero. Restrict to a smaller graph segment where this bound holds, so all subsequent iterates stay there and converge uniformly. In forward time choose the ball so small that its image in the given coordinates lies inside the radius r of he and its germ neighborhood. Thus the forward graph lies in y=0 by he. As a regular curve in that line it contains a neighborhood of zero in the line by the one-variable inverse theorem.
+
+### Step 3: Justify trapping at late visits
+
+Justification: Use either time direction with the associated section return. A sufficiently small closed section disk meets Γ only at p. Indeed Γ is an embedded circle, since the stabilizer is a discrete closed subgroup containing T by local injectivity in flow time, and the induced injective immersion of its compact quotient is embedded. Choose a closed ball B in the eigenbasis as in Step 2 so its return lies in this section disk. The compact image of B under return followed by s, excluding the open interior of s(B) in the section, misses Γ. Choose an open tube of Γ avoiding that compact set. A section visit inside B followed by a tail entirely in the tube stays inside B at every successive section return by induction. If the trajectory approaches Γ, those marks tend to zero, since the return times add to infinity and every compact portion of s(B) away from p misses Γ. Thus the graph criterion applies. Conversely the small graph segments in Step 2 give approach uniformly in the segment. Between consecutive returns use continuity on the bounded time interval [0,2T] and compactness to keep the flow from sufficiently small marks inside any prescribed tube. The uniform upper return-time bound turns uniform convergence of iterates into uniform tail entry.
+
+### Step 4: Recover an unstable arc at the homoclinic point
+
+Justification: Take the off-orbit q, scalar probe L and reverse BranchCurve d at q from ht. Its probe derivative is nonzero, whereas every forward BranchCurve at q has zero probe derivative. The reverse trajectory of q visits arbitrarily close to p at arbitrarily late reverse times. Indeed a subsequential limit along times tending to infinity lies in Γ by compactness and approach, and a fixed time shift takes that limit to p. Choose such a reverse visit after the common tube-entry time from StableGerm for the reverse branch, with a margin for the bounded clock correction. Continuity at zero places the shifted d parameters near zero in the same box with projected points interior to B. Their corrected section times still exceed the common entry time. Each approaches Γ in reverse, so Step 3 puts every projected point on the local inverse stable graph. Choose the central visit close enough to use its contracting segment. Hence d near zero lies in the smooth surface obtained by flowing this graph for a small clock interval and undoing the fixed reverse shift. Its two parameters, clock and graph coordinate, are differentiable at zero by the ambient differentiability of d and the local analytic coordinates. Replace both parameter functions by their affine first jets and compose back. This gives a smooth arc D through q with the same velocity and nonzero probe derivative, whose nearby points approach Γ at negative infinity.
+
+### Step 5: Project at forward visits and prove transversality
+
+Justification: Take arbitrarily late forward visits of q near p by the same compactness argument. Project to the section by removing the clock. Step 3 puts these marks on the small forward graph, hence at (x,0) with x→0. No x is zero since q is off Γ. For each fixed such visit time t the arc c(u)=e.project(φₜD(u)) is smooth near zero, centered at (x,0). Its section points still approach Γ backwards since each differs by a finite time shift. If the second velocity component vanished, replace the projected arc by (c₁(u),0), retaining its velocity. Restore the original varying clock and undo time t. This yields a smooth arc through q with the same velocity as D. It is a forward BranchCurve by the uniform forward graph estimate in Step 3, preserved under locally bounded time corrections. Its probe derivative must vanish, contradicting differentiability of L and the unchanged velocity. Thus c has the required nonzero second derivative component of its velocity, namely (deriv c 0).2≠0.
+
+### Step 6: Select the sequence
+
+Justification: Choose successive marks with 0<|xₙ|<1/(n+1) and, after the first, |xₙ|<|xₙ₋₁|/2. The available arbitrarily small nonzero marks ensure existence. This gives injectivity and convergence independently of multiplier signs. Extend each local arc arbitrarily outside its parameter neighborhood, preserving every required germ property.
 
 ## Lean correspondence
 
