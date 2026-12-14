@@ -1,7 +1,18 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-14T09:26:30+00:00",
+ "updated": "2026-12-14T09:43:57+00:00",
  "claims": [
+  {
+   "node": "GE-L4.2",
+   "claimant": "Lead 4",
+   "role": "lead",
+   "package": "currents",
+   "dispatch": "ctx_58bf1285d338",
+   "session": "",
+   "since": "2026-12-14T09:43:57+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "Top available GE-T1.1 node after GE-S3-regular conditional acceptance. Existing parent is sketched and GE-S4-count is accepted. Verify the existing provider, request its frozen linkage and shepherd acceptance."
+  },
   {
    "node": "GE-S3-cone",
    "claimant": "Lead 3",
@@ -12,17 +23,6 @@
    "since": "2026-12-14T08:28:31+00:00",
    "by": "structworker_d398698c-576a-44a7-ad4a-0b1c29931ef8",
    "note": "Coordinator assigned sole ownership in msg_bc400713968f. GE-S3-cone claim restored after a subsequent ledger write dropped the entry."
-  },
-  {
-   "node": "GE-S3-regular",
-   "claimant": "Lead 4",
-   "role": "lead",
-   "package": "support",
-   "dispatch": "ctx_58bf1285d338",
-   "session": "",
-   "since": "2026-12-14T09:26:30+00:00",
-   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Highest available after GE-S3-gap acceptance. GE-L4.2 waits on GE-S4-count and Lead 5 already holds GE-S3-iterate in campaign events. Expansion v2 PASS and proof inputs available. Sole node through acceptance."
   },
   {
    "node": "GE-S4-crofton",
