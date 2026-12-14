@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.crofton
+lean_module: GrassmannianYangyang.Frozen.Paper.Crofton
 ---
 
 # GE-S4-crofton: Marked length and self-intersection
@@ -61,7 +63,7 @@ Use [GE-S4-densityAngle](GE-S4-densityAngle.md), [GE-S4-actual](GE-S4-actual.md)
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Candidate `GrassmannianYangyang.crofton` uses the same auxiliary disk homeomorphism, covering map, deck action, and induced circle and endpoint-pair actions for both factors. Its first two conclusions give the Liouville self-intersection and length. Its marked-curve conclusions give the ordered pairing and the length for the full marked period. GE-S5-exist realizes each nontrivial class and GE-L5.1 identifies the represented period with the minimum in the class.
 
 ## Open issues
 
