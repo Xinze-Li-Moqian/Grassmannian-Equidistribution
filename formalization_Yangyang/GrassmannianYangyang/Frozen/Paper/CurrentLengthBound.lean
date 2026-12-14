@@ -9,6 +9,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.CurrentLengthBound
 
 public noncomputable section
 
@@ -70,6 +71,6 @@ theorem currentLengthBound
                 ∂(unnormalizedLiouville g : Measure (UnitSphere g)) ∧
             ∀ f : C^∞⟮𝓘(ℝ, B), M; 𝓘(ℝ), ℝ⟯, h = g.conformal f →
               currentLength h p hp action D C K hK ≤ ∫ x, Real.exp (f x) ∂(area g : Measure M) :=
-  by sorry
+  Provider.currentLengthBound g h k hg hh o
 
 end GrassmannianYangyang
