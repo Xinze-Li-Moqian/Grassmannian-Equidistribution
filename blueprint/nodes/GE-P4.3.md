@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.angularRigidity
 lean_module: GrassmannianYangyang.Frozen.Paper.AngularRigidity
 lean_fingerprint: n1:00000000e72ba411
+provider_target: GrassmannianYangyang.Provider.angularRigidity
+provider_module: GrassmannianYangyang.Provider.Paper.AngularRigidity
+layer: paper
 ---
 
 # GE-P4.3: Proposition 4.3 · Angular bound and rigidity
@@ -53,7 +56,7 @@ Outline. Fix the metric `g` with `NoConjugatePoints g`, `χ : surfaceEuler B M <
 Justification: Fix any Markov kernel `κ : Kernel M S` (`IsMarkovKernel κ`) satisfying `A₀.bind κ = (ν : Measure S)` and `∀ᵐ x ∂A₀, ∀ᵐ z ∂κ x, pBase z = x`, and put `J := ∫ x, ∫ z, ∫ w, sine z w ∂κ x ∂κ x ∂A₀`.
 - Applying `GrassmannianYangyang.angularLowerBound` (`GE-S4-first`, v2) directly to `(g, h, χ, hg, o, ν, hr, hi, hm, κ, hk, hd, hf, e, p, hp, ..., deck, boundary, action, ..., α, hα, D)` yields `(currentIntersection action).2 D α α ≤ ENNReal.ofReal J`.
 - Applying the second conjunct of `GrassmannianYangyang.angularMaximum` (`GE-S4-max`) to `(g, χ, hg, (ν : Measure S), κ, inferInstance, hr, hi, hm, hk, hd, hf)` yields `J ≤ 2 / Real.pi * A₀.real univ`.
-- By definition of `Measure.real` and `FiniteMeasure.mass` (`(area g : Measure M) univ = ((area g).mass : ℝ≥0∞)`), `A₀.real univ = ((area g).mass : ℝ)` (`ENNReal.toReal_coe`), so `J ≤ 2 / Real.pi * ((area g).mass : ℝ)`.
+- By definition of `Measure.real` and `FiniteMeasure.mass` (`(area g : Measure M) univ = ((area g).mass : ℝ≥0∞)`), `A₀.real univ = ((area g).mass : ℝ)` (`ENNReal.coe_toReal`), so `J ≤ 2 / Real.pi * ((area g).mass : ℝ)`.
 
 ### Step 2: Existence of a Markov fibre disintegration `κ` of `ν` over `A₀`
 
@@ -74,7 +77,7 @@ Since `0 ≤ Real.sqrt (1 - dot z w ^ 2)` everywhere, `0 ≤ J` (`integral_nonne
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.angularRigidity` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularRigidity.lean` (fingerprint `n1:00000000e72ba411`), formalizing Proposition 4.3 (`paper/sections/04-currents.tex:249-263`, `eq:angular-bound`). Planned provider: `GrassmannianYangyang.Provider.angularRigidity` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AngularRigidity.lean` (`layer: paper`), assembling `GE-S4-first` (`GrassmannianYangyang.angularLowerBound`), `GE-S4-max` (`GrassmannianYangyang.angularMaximum`), and `GE-S4-crofton` (`GrassmannianYangyang.crofton`) together with Mathlib's `Measure.condKernel` disintegration.
+Frozen target `GrassmannianYangyang.angularRigidity` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularRigidity.lean` (fingerprint `n1:00000000e72ba411`), formalizing Proposition 4.3 (`paper/sections/04-currents.tex:249-263`, `eq:angular-bound`). Provider `GrassmannianYangyang.Provider.angularRigidity` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AngularRigidity.lean` (`layer: paper`) implements Proposition 4.3 by assembling `GE-S4-first` (`GrassmannianYangyang.angularLowerBound`), `GE-S4-max` (`GrassmannianYangyang.angularMaximum`), and `GE-S4-crofton` (`GrassmannianYangyang.crofton`) together with Mathlib's `Measure.condKernel` disintegration.
 
 Original proof ingredients in `formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean` are reference source only (rewrite-not-link rule).
 
