@@ -7,6 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Paper.GenericJets
+import GrassmannianYangyang.Provider.Paper.NearbyHyperbolic
 
 @[expose] public noncomputable section
 
@@ -29,6 +30,7 @@ theorem nearbyHyperbolic
     (hj : GenericJets g) (a : MarkedOrbit g) (b : ℝ → ℝ)
     (hb : ContDiff ℝ ∞ b) (hc : HasCompactSupport b) (hn : normalIndex g a.point b < 0)
     (U : Set (UnitSphere g)) (hu : U ∈ 𝓝 a.point) :
-    ∃ c : MarkedOrbit g, c.point ∈ U ∧ g.HyperbolicReturn c.point c.period ∧ normalIndex g c.point b < 0 := by sorry
+    ∃ c : MarkedOrbit g, c.point ∈ U ∧ g.HyperbolicReturn c.point c.period ∧ normalIndex g c.point b < 0 :=
+  Provider.nearbyHyperbolic g hj a b hb hc hn U hu
 
 end GrassmannianYangyang
