@@ -1,7 +1,7 @@
 ---
 id: GE-L4.1
 kind: lemma
-status: formalized
+status: accepted
 source: "§4 lem:current-continuity (overleaf/sections/04-currents.tex:44) · overleaf/sections/04-currents.tex:44-52 · paper/sections/04-currents.tex:162-170 · paper/sections/04-currents.tex:172-205"
 package: currents
 statement_inputs: [GE-D4-push, GE-D4-L, GE-D2-radial, GE-D1-region, GE-D1-flow, GE-D1-metric, GE-D1-reverse, GE-D1-sphere, GE-D4-current]
@@ -71,3 +71,4 @@ The candidate uses finite measures on the varying unit spheres and weak converge
 ## Review log
 - 2026-12-13 | reviewer: ctx_214295c735f2 | scope: statement | verdict: pass | campaign/reviews/currents-continuity-length-orbit-statement-v1.md
 - 2026-12-13 | reviewer: ctx_2e8edb3cee52 | scope: expansion | verdict: pass | campaign/reviews/currents-tracking-and-comparison-expansion.md
+- 2026-12-14 | reviewer: ctx_886d67fa06c9 | scope: acceptance | verdict: pass | campaign/reviews/lead-3-endpoint-current-acceptance.md
