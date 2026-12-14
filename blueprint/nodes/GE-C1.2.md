@@ -15,6 +15,9 @@ constitutional: true
 lean_target: GrassmannianYangyang.corollary12
 lean_module: GrassmannianYangyang.Frozen.Paper.Corollary12
 lean_fingerprint: n1:00000000495c6e5f
+provider_target: GrassmannianYangyang.Provider.corollary12
+provider_module: GrassmannianYangyang.Provider.Paper.Corollary12
+layer: paper
 ---
 
 # GE-C1.2: Corollary 1.2 · Smooth closing at the exact vector
@@ -54,10 +57,9 @@ Justification: With these reindexed sequences define $k_j=F_j^*h_j$ using the sm
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.corollary12` in `GrassmannianYangyang.Frozen.Paper.Corollary12`. Source conclusion. Theorem 1.1 belongs in the proof. Equality in the fixed tangent bundle prescribes the original point and velocity for every metric.
+The provider uses the dense union of projected periodic orbits from `GrassmannianYangyang.theorem11`. Each point reached by flowing a marked vector returns after that mark's period. `GrassmannianYangyang.denseDirections` lifts density from projected lines to periodic vectors. Applying `GrassmannianYangyang.smoothBaire` to the constant sequence of residual metric loci shows that metrics with dense periodic vectors meet every nonempty open metric set.
 
-- Adapt `GrassmannianEquidistribution.corollary12_of_main` from `formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Proof.lean:65` at `836d63c`.
-- Adapt `ExternalInputs.closing_of_individual` from `formalization/ExternalInputs/DensityApplications.lean:103` at `836d63c`.
+`GrassmannianYangyang.approximatePeriodicMarks` produces convergent marks and metrics. `GrassmannianYangyang.realizeTangentJet` gives a family of diffeomorphisms and a tail on which each differential carries the prescribed vector to the corresponding mark. Composing all sequences with the same natural-number shift preserves their convergence and makes that identity hold at every index. `GrassmannianYangyang.pullbackPeriodicMarks` transports unit speed and the original positive return time to the pullback metric, with equality in the fixed tangent bundle specifying both the footpoint and velocity.
 
 ## Open issues
 
