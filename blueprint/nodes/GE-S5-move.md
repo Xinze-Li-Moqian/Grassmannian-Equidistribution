@@ -1,7 +1,7 @@
 ---
 id: GE-S5-move
 kind: step
-status: formalized
+status: accepted
 source: "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · overleaf/sections/05-selection.tex:31 · paper/sections/05-selection.tex:97-104 · paper/sections/05-selection.tex:211-214"
 package: selection
 statement_inputs: [GE-D2-ref, GE-D1-orbit, GE-D1-region, GE-D1-metric, GE-D1-flow, GE-D1-sphere]
@@ -74,3 +74,4 @@ Frozen declaration `GrassmannianYangyang.orbitPersistence` in `GrassmannianYangy
 - 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
 - 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md
 - 2026-12-13 | reviewer: ctx_390dd4e43afb | scope: expansion | verdict: pass | campaign/reviews/selection-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_7c8a7a6ed6c2 | scope: acceptance | verdict: pass | campaign/reviews/lead-3-orbit-persistence-acceptance.md
