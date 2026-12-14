@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.shortIdentity
 lean_module: GrassmannianYangyang.Frozen.Paper.ShortIdentity
 lean_fingerprint: n1:0000000054f6bfc9
+provider_target: GrassmannianYangyang.Provider.shortIdentity
+provider_module: GrassmannianYangyang.Provider.Paper.ShortIdentity
+layer: paper
 ---
 
 # GE-S4-short: Short-crossing mass
@@ -87,7 +90,7 @@ Justification: Combining Step 2 and Step 3 immediately gives
 
 ## Lean correspondence
 
-Frozen target v2 (`a105`) `GrassmannianYangyang.shortIdentity` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ShortIdentity.lean` (fingerprint `n1:0000000054f6bfc9`), using the canonical `currents` auxiliary hyperbolic disk covering `(h, o, e, p, hp, deck, boundary, action)` matching `GE-S4-actual`, `GE-S4-lift`, `GE-S4-linked`, and `GE-S4-crofton`, together with verbatim `dot`, `sine`, `Short`, `hits` from `UniqueCrossing.lean` (`GE-S4-bigon`). Planned provider: `GrassmannianYangyang.Provider.shortIdentity` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ShortIdentity.lean` (`layer: paper`), assembling `GE-S4-bigon`, `GE-S4-actual`, `GE-S4-lift`, and `GE-S4-linked`.
+Frozen target v2 (`a105`) `GrassmannianYangyang.shortIdentity` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ShortIdentity.lean` (fingerprint `n1:0000000054f6bfc9`), using the canonical `currents` auxiliary hyperbolic disk covering `(h, o, e, p, hp, deck, boundary, action)` matching `GE-S4-actual`, `GE-S4-lift`, `GE-S4-linked`, and `GE-S4-crofton`, together with verbatim `dot`, `sine`, `Short`, `hits` from `UniqueCrossing.lean` (`GE-S4-bigon`). Provider `GrassmannianYangyang.Provider.shortIdentity` is implemented in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ShortIdentity.lean` (`layer: paper`, commit `57b4b301a4a2ed541b41f9d4858fc09afe6c583a`, sha256 `9255b206b638b58b726a32b1faab723553737869fc652773c30d7f294263652a`), assembling `GE-S4-bigon`, `GE-S4-actual`, `GE-S4-lift`, and `GE-S4-linked` with zero `sorry`s in the provider (`sorryAx` solely from the three statement-frozen `currents` proof inputs).
 
 ## Open issues
 
