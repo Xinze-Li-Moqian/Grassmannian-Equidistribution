@@ -4,6 +4,7 @@ public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.SpecialFunctions.Arsinh
 public import Mathlib.Topology.ContinuousMap.Basic
 public import Mathlib.Topology.MetricSpace.ProperSpace
+import GrassmannianYangyang.Provider.Paper.DiskGeometry
 
 public noncomputable section
 
@@ -45,6 +46,6 @@ theorem diskGeometry :
         (∃! u : circle, ∀ t : ray, c t = line (a, u, t.val)) ∧
         ∀ b : circle, Tendsto (fun t : ray ↦ (c t).val) atTop (𝓝 b.val) →
           ∀ t : ray, (c t).val = back a ((Real.tanh (t.val / 2) : ℂ) * move a b.val)) :=
-  by sorry
+  Provider.diskGeometry
 
 end GrassmannianYangyang

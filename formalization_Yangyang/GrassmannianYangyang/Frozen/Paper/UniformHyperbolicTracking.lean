@@ -5,6 +5,7 @@ public import Mathlib.Analysis.SpecialFunctions.Arsinh
 public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.UniformHyperbolicTracking
 
 public noncomputable section
 
@@ -61,6 +62,7 @@ theorem uniformHyperbolicTracking
                   (∀ s t : ray, d (l s) (l t) = |t.val - s.val|) ∧
                   Tendsto (fun t ↦ (l t).val) atTop (𝓝 (if ε = 1 then b.val else a.val)) ∧
                   (∀ s : ray, ∃ t : ray, d (c (ε * s.val)) (l t) ≤ D) ∧
-                  (∀ t : ray, ∃ s : ray, d (l t) (c (ε * s.val)) ≤ D) := by sorry
+                  (∀ t : ray, ∃ s : ray, d (l t) (c (ε * s.val)) ≤ D) :=
+  Provider.uniformHyperbolicTracking x₀ h g gSeq hg hgSeq hSeq
 
 end GrassmannianYangyang

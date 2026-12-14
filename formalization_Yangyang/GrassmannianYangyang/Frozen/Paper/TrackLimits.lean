@@ -3,6 +3,7 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.SpecialFunctions.Arsinh
 public import Mathlib.Topology.ContinuousMap.Basic
+import GrassmannianYangyang.Provider.Paper.TrackLimits
 
 public noncomputable section
 
@@ -46,6 +47,6 @@ theorem trackLimits :
             Tendsto (fun t : ray ↦ (l t).val) atTop (𝓝 (if ε = 1 then b.val else a.val)) ∧
             (∀ s : ray, ∃ t : ray, d (c (ε * s.val)) (l t) ≤ D) ∧
             (∀ t : ray, ∃ s : ray, d (l t) (c (ε * s.val)) ≤ D) :=
-  by sorry
+  Provider.trackLimits
 
 end GrassmannianYangyang
