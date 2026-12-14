@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.conjugateMember
 lean_module: GrassmannianYangyang.Frozen.Paper.ConjugateMember
 lean_fingerprint: n1:00000000eb863235
+provider_target: GrassmannianYangyang.Provider.conjugateMember
+provider_module: GrassmannianYangyang.Provider.Paper.ConjugateMember
+layer: paper
 ---
 
 # GE-C3.2: Corollary 3.2 · A conjugate closed orbit
@@ -50,12 +53,13 @@ Justification: Apply [GE-S3-hit](GE-S3-hit.md) to γ, μ, the cluster witness an
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
+Native provider proof in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ConjugateMember.lean` (`GrassmannianYangyang.Provider.conjugateMember`), importing only the frozen geometry definitions and the three frozen proof inputs `GrassmannianYangyang.Frozen.Paper.SupportInclusion` (`GE-L3.1`), `GrassmannianYangyang.Frozen.Paper.AdmissibleClusters` (`GE-S3-cluster`), and `GrassmannianYangyang.Frozen.Paper.ConjugateHit` (`GE-S3-hit`), with no `Paper.Section03.*` or `ExternalInputs.*` imports.
 
-- Import `GrassmannianEquidistribution.corollary32` from `formalization/GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Proof.lean:59` at `836d63c`.
-- Adapt `ExternalInputs.negative` from `formalization/ExternalInputs/SupportApplications.lean:45` at `836d63c`.
+- Step 1 (conjugate direction and admissible cluster): extracts a direction `z : UnitSphere g` with `HasConjugatePoints g (fun t ↦ baseProjection g (geodesicFlow g t z))` from `¬ NoConjugatePoints g` by contradiction, and applies `GrassmannianYangyang.admissibleClusters` to the base-equidistribution hypothesis to obtain a cluster measure `μ ∈ admissible g`.
+- Step 2 (support membership): applies `GrassmannianYangyang.supportInclusion` to `μ ∈ admissible g` to place `z ∈ (μ : Measure (UnitSphere g)).support`.
+- Step 3 (hit in the original sequence): applies `GrassmannianYangyang.conjugateHit` to the cluster witness and the support witness to produce `n : ℕ` with `HasConjugatePoints g (fun t ↦ baseProjection g (geodesicFlow g t (γ n).point))`.
 
-Registered scope of the proposed route includes `ExternalInputs.blpExpansion`, `ExternalInputs.blpSingularSupport`, `ExternalInputs.blpSmoothProjection`, `ExternalInputs.blpSzego`, `ExternalInputs.liouville`, `ExternalInputs.morseIndex`.
+Conditional strictly on the registered upstream external stubs inherited through `GE-L3.1` and `GE-S3-hit`.
 
 ## Open issues
 
