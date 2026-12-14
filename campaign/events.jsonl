@@ -5796,3 +5796,4 @@
 {"at": "2026-12-14T08:29:37+00:00", "kind": "final_result", "summary": "GE-S5-periodicIndex acceptance PASS and receipt verified; ready for canonical publication", "role": "lead", "package": "geodesics", "task": "task_0ea9d6c105ee", "evidence": "campaign/reviews/geodesics-periodic-index-acceptance-v1.md", "about_dispatch": "ctx_2d9ff44d6395"}
 {"at": "2026-12-14T08:30:11+00:00", "kind": "status", "summary": "GE-S5-periodicIndex: formalized -> accepted", "node": "GE-S5-periodicIndex", "branch": "formalize-thm11", "from": "formalized", "to": "accepted"}
 {"at": "2026-12-14T08:30:11+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 22.1, "commit": "888ddebe64f6"}
+{"at": "2026-12-14T08:30:12+00:00", "kind": "check", "summary": "lean: ok", "mode": "lean", "nodes": 1, "seconds": 23.4, "commit": "b438327f316a", "warnings": 4}
