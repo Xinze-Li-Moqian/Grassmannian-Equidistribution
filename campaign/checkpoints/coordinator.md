@@ -325,3 +325,4 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - GE-C6.1 formalized aeb76e8af (a349). Needs acceptance (Lead 4); GE-S6-sphere acceptance (Lead 5).
 - GE-C6.1 accepted 42aacbe77 (a350); GE-S6-sphere accepted 1f06e3978 (a351). Lead 4 RELEASED (no eligible node). Active: Lead 1 (GE-T1.1, waiver pending), Lead 5 (told to take next / release if none).
 - Lead 5 RELEASED (no eligible node). Only Lead 1 active (GE-T1.1 waiver pending, then GE-C1.2). All non-stub nodes accepted except GE-T1.1, GE-C1.2.
+- 16:xx owner waiver (orca item 5 event e631): GE-T1.1 accepted 1546ece9a; GE-C1.2 accepted 28957c3c9. Both conditional on 17 cited stubs. Lead 1 told to release reviewer; release lead if nothing eligible.
