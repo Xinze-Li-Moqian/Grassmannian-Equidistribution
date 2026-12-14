@@ -1,7 +1,7 @@
 ---
 id: GE-S4-domain
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:13-22"
 package: currents
 statement_inputs: [GE-D4-intersection, GE-D1-metric, GE-D4-current]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.intersectionFundamentalDomain
 lean_module: GrassmannianYangyang.Frozen.Paper.IntersectionFundamentalDomain
+lean_fingerprint: n1:00000000936a4c3f
 ---
 
 # GE-S4-domain: Fundamental domains on linked pairs
