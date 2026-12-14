@@ -1,7 +1,7 @@
 ---
 id: GE-S3-family
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:267-274"
 package: density
 statement_inputs: [GE-D2-return, GE-D2-radial, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.smoothReturnFamily
 lean_module: GrassmannianYangyang.Frozen.Paper.SmoothReturnFamily
+lean_fingerprint: n1:000000004a49a8d9
 ---
 
 # GE-S3-family: Continuation in a fixed section
