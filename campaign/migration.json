@@ -1879,14 +1879,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Rotation": {
-   "commit": null,
+   "commit": "00c94f295e796b70c99de21e9b6e3b9a115cb0de",
    "deps": [],
    "depth": 0,
    "holder": "Lead 6",
    "id": "MIG-042",
    "lines": 94,
-   "since": "2026-12-14T16:41:21+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:41:38+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.TimeMap": {
    "commit": null,
@@ -1916,11 +1916,11 @@
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-043",
    "lines": 59,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:41:32+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent": {
    "commit": null,
