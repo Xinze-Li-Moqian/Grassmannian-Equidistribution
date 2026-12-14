@@ -23,6 +23,8 @@ For μ∈P_g the positive part u has coefficients bounded by one, Xu=0 and u is 
 
 ## Conventions
 
+Write dm_g=ρ(x) dx dθ with ρ=√det(gᵢⱼ)/(2π A_g). The bound one applies to the scalar coefficients aₖ(x)=∫exp(−ikθ) dμₓ(θ), k≥1, for conditional probabilities, simultaneously almost everywhere. In the pushforward chart pairing these become ρaₖ. Divide the Euclidean test by ρ to recover the scalar series before applying the bound one. The positive part is (F−1)/2 (paper/sections/02-preliminaries.tex:106–134 and paper/sections/03-conjugate-points.tex:167–170).
+
 Use analytic oriented angular charts on the closed real-analytic surface, V=∂θ and X the geodesic generator. For the wavefront bound u is invariant with expansion ∑_{k≥1}a_k(x)e^{ikθ} and coefficients uniformly bounded in L∞ on each compact base patch. WF_A excludes zero covectors.
 
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.

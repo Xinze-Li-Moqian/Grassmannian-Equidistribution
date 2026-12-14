@@ -23,6 +23,8 @@ For each c>0 and every integer N≥1 the localized transforms satisfy |û_N(ξ)|
 
 ## Conventions
 
+For an oriented angular chart e write dm_g=ρ(x) dx dθ with ρ=√det(gᵢⱼ)/(2π A_g). The chart pairing L(ψ)=u(ψ∘e), extended by zero off the chart, already contains ρ. Thus the localized Euclidean Fourier integral uses χρaₖ as base amplitude and frequency ξθ−k in the angle. The factor ρ is bounded on the fixed compact base support and costs no angular derivatives. Keep the phase exp(−i〈z,ξ〉) (paper/sections/03-conjugate-points.tex:105–142).
+
 Use analytic oriented angular charts on the closed real-analytic surface, V=∂θ and X the geodesic generator. For the wavefront bound u is invariant with expansion ∑_{k≥1}a_k(x)e^{ikθ} and coefficients uniformly bounded in L∞ on each compact base patch. WF_A excludes zero covectors.
 
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.

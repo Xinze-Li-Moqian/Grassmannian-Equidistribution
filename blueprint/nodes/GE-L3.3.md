@@ -35,6 +35,8 @@ $\gamma_{x,v}$ admits a negative compactly supported index variation.
 
 ## Conventions
 
+Use the pushforward of the test pairing in an analytic chart e, so L(ψ)=u(ψ∘e) on compactly supported tests extended by zero. With dm_g=ρ(x) dx dθ the Euclidean scalar distribution is ψ↦L(ψ/ρ). Multiplication by ρ and by 1/ρ are analytic order-zero operators, so both readings have the same analytic wavefront set. Transport covectors by the transpose of the inverse flow derivative. Test the angular sign against ∂θ in each oriented chart (paper/sections/03-conjugate-points.tex:88–102, 143–163).
+
 Use analytic oriented angular charts on the closed real-analytic surface, V=∂θ and X the geodesic generator. For the wavefront bound u is invariant with expansion ∑_{k≥1}a_k(x)e^{ikθ} and coefficients uniformly bounded in L∞ on each compact base patch. WF_A excludes zero covectors.
 
 For surface statements take M closed, connected and smooth of real dimension two. For angular calculations fix an orientation and use the negative Fourier phase. In analytic arguments use analytic charts. Scalar measures are expressed relative to Liouville probability.
