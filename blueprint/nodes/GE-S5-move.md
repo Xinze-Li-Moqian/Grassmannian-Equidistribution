@@ -15,6 +15,9 @@ constitutional: true
 lean_target: GrassmannianYangyang.orbitPersistence
 lean_module: GrassmannianYangyang.Frozen.Paper.OrbitPersistence
 lean_fingerprint: n1:000000007575dedd
+provider_target: GrassmannianYangyang.Provider.orbitPersistence
+provider_module: GrassmannianYangyang.Provider.Paper.OrbitPersistence
+layer: paper
 ---
 
 # GE-S5-move: Persistence in weak orbital neighborhoods
@@ -57,7 +60,7 @@ The Jacobian T(h) cancels the full positive period in the denominator. For ε>0 
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.orbitPersistence` in `GrassmannianYangyang.Frozen.Paper.OrbitPersistence`. Generalization of §5 to all Euler characteristics as in the persistence premise. The nonnegative case is vacuous by GE-S6-empty. Neighborhoods of metrics are relative to the interior.
+Frozen declaration `GrassmannianYangyang.orbitPersistence` in `GrassmannianYangyang.Frozen.Paper.OrbitPersistence`, proved against frozen `GE-S5-continue`, `GE-S5-axis`, and `GE-S2-cont` by `GrassmannianYangyang.Provider.orbitPersistence` in `GrassmannianYangyang.Provider.Paper.OrbitPersistence` (sketch stage; `Frozen/Paper/OrbitPersistence.lean` stays at `by sorry` until children are formalized). Generalization of §5 to all Euler characteristics as in the persistence premise. The nonnegative case is vacuous by GE-S6-empty. Neighborhoods of metrics are relative to the interior.
 
 - Adapt the premise of `GrassmannianEquidistribution.theorem14_of_selection` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Proof.lean:31` at `836d63c`.
 
