@@ -4,7 +4,7 @@ kind: theorem
 status: statement-specified
 source: "F. Rodriguez Hertz, J. Rodriguez Hertz and W. Wu, Theorem 1.1, p. 1, arXiv:2610.27697v2"
 package: literature
-statement_inputs: []
+statement_inputs: [GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D1-liouville, GE-D4-chi]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalRHW
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalRHW
 ---
 
 # GE-X-RHW: F. Rodriguez Hertz, J. Rodriguez Hertz and W. Wu, Theorem 1.1, p. 1
@@ -34,14 +36,17 @@ The quotation normalizes mathematical typography and line breaks. Checked PDF SH
 
 ## Proof
 
-Outline. External literature obligation. Verify the quoted scope before registration.
+External literature input. The owner checked the quoted statement in msg_fec860923d5f.
 
 ## Lean correspondence
 
-No registered signature yet.
+`GrassmannianYangyang.externalRHW`
+
+The project uses the smooth special case of the stated regularity. The sign of scalar curvature agrees with the sign of Gaussian curvature. Invariance means equality of preimages at every real time.
 
 ## Open issues
 
-Pending citation check before freeze.
+
 
 ## Review log
+- 2026-12-14 | reviewer: owner | scope: statement | verdict: pass | msg_fec860923d5f (owner citation check, b4fe7d272)
