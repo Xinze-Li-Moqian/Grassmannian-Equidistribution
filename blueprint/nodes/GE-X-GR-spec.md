@@ -1,7 +1,7 @@
 ---
 id: GE-X-GR-spec
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "Gelfert–Ruggiero, Theorem A pp. 3–4, Theorem 5.1(i), (iv), (vii) pp. 19–20, §6.1 pp. 26–27 and Corollary 6.4 p. 28, arXiv:1703.07455v2"
 package: literature
 statement_inputs: [GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D4-chi]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalGRSpec
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalGRSpec
+lean_fingerprint: n1:000000001261cb08
 ---
 
 # GE-X-GR-spec: Gelfert–Ruggiero, Theorem A pp. 3–4, Theorem 5.1(i), (iv), (vii) pp. 19–20, §6.1 pp. 26–27 and Corollary 6.4 p. 28
