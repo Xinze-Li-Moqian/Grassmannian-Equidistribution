@@ -1,6 +1,6 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-14T07:05:41+00:00",
+ "updated": "2026-12-14T07:22:08+00:00",
  "claims": [
   {
    "node": "GE-C6.1",
@@ -113,15 +113,15 @@
    "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
   },
   {
-   "node": "GE-S2-abel",
+   "node": "GE-S4-densityAngle",
    "claimant": "Lead 4",
    "role": "lead",
-   "package": "fourier",
+   "package": "currents",
    "dispatch": "ctx_58bf1285d338",
    "session": "",
-   "since": "2026-12-14T07:05:41+00:00",
+   "since": "2026-12-14T07:22:08+00:00",
    "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "GE-T1.1 critical path after blocked GE-S6-O"
+   "note": "Top GE-T1.1 critical-path node after GE-S2-abel acceptance. Expansion PASS; all three registered proof inputs proved."
   },
   {
    "node": "GE-S6-convex",
