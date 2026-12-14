@@ -1818,17 +1818,17 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Motion": {
-   "commit": null,
+   "commit": "ad78ece6a34d283ed92a6414cc32eca89e24b836",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.LocalFamily",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.TimeMap"
    ],
    "depth": 11,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-232",
    "lines": 78,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:20:11+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Oriented": {
    "commit": "65b2c7ec8ec26877ed64968dd46bab741b99839c",
