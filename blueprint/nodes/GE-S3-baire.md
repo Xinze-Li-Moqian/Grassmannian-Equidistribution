@@ -16,9 +16,6 @@ lean_module: GrassmannianYangyang.Frozen.Paper.SmoothBaire
 provider_target: GrassmannianYangyang.Provider.smoothBaire
 provider_module: GrassmannianYangyang.Provider.Paper.SmoothBaire
 layer: paper
-provider_target: GrassmannianYangyang.Provider.smoothBaire
-provider_module: GrassmannianYangyang.Provider.Paper.SmoothBaire
-layer: paper
 lean_fingerprint: n1:000000001be372bc
 ---
 
