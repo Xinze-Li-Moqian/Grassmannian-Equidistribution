@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.distinctOrbitImages
 lean_module: GrassmannianYangyang.Frozen.Paper.DistinctOrbitImages
 lean_fingerprint: n1:00000000078457ea
+provider_target: GrassmannianYangyang.Provider.distinctOrbitImages
+provider_module: GrassmannianYangyang.Provider.Paper.DistinctOrbitImages
+layer: paper
 ---
 
 # GE-S5-distinct: Extract distinct geometric images
@@ -72,7 +75,7 @@ Justification: For each $m \in \mathbb{N}$, the set $\{0, \dots, m\}$ is finite,
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Frozen declaration `GrassmannianYangyang.distinctOrbitImages` in `GrassmannianYangyang.Frozen.Paper.DistinctOrbitImages` linked to unconditional provider `GrassmannianYangyang.Provider.distinctOrbitImages` in `GrassmannianYangyang.Provider.Paper.DistinctOrbitImages` (`layer: paper`). Reuses `trace_ne_univ`, `base_orbit_zero`, and `injective_subsequence_of_escape` from `GrassmannianEquidistribution.Paper.Section01.Theorem_1_4.Distinct`.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.distinct_subsequence` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Distinct.lean:68` at `836d63c`.
 - Import `GrassmannianEquidistribution.SmoothMetric.trace_ne_univ` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Distinct.lean:38` at `836d63c`.

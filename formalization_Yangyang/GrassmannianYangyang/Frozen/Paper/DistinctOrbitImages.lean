@@ -10,6 +10,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
+import GrassmannianYangyang.Provider.Paper.DistinctOrbitImages
 
 @[expose] public noncomputable section
 
@@ -33,6 +34,7 @@ theorem distinctOrbitImages
     (a : ℕ → MarkedOrbit g)
     (h : Tendsto (fun n ↦ symmetrizedOrbit (reversal g) (a n)) atTop (𝓝 (liouville g))) :
     ∃ k : ℕ → ℕ, StrictMono k ∧ Function.Injective
-      (fun n ↦ baseProjection g '' (geodesicFlow g).orbit (a (k n)).point) := by sorry
+      (fun n ↦ baseProjection g '' (geodesicFlow g).orbit (a (k n)).point) :=
+  Provider.distinctOrbitImages g χ hg a h
 
 end GrassmannianYangyang
