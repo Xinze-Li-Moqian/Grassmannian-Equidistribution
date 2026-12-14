@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.uniqueNondegenerate
 lean_module: GrassmannianYangyang.Frozen.Paper.UniqueNondegenerate
 lean_fingerprint: n1:0000000042aea8c4
+provider_target: GrassmannianYangyang.Provider.uniqueNondegenerate
+provider_module: GrassmannianYangyang.Provider.Paper.UniqueNondegenerate
+layer: paper
 ---
 
 # GE-L5.2: Lemma 5.2 · Unique classes and nondegenerate returns
@@ -52,7 +55,7 @@ Justification: For each positive integer n the iterated orbit γ.iterate n is a 
 
 ## Lean correspondence
 
-The target `GrassmannianYangyang.uniqueNondegenerate` combines the two marked-orbit results directly. Use `GrassmannianEquidistribution.lemma52` at `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Proof.lean:23` only as a reference for the outer quantifiers. The proof of the nondegeneracy conjunct follows the periodic index argument in the paper.
+The provider `GrassmannianYangyang.Provider.uniqueNondegenerate` adapts the outer conjunction of the original Lemma 5.2. The class conjunct uses `GrassmannianYangyang.matchClass`. Both return conjuncts use `GrassmannianYangyang.periodicNondegenerate`, applied to the given marked orbit and to each positive iterate.
 
 ## Open issues
 
