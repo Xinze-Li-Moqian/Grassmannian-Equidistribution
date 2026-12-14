@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.positiveTrace
 lean_module: GrassmannianYangyang.Frozen.Paper.PositiveTrace
+provider_target: GrassmannianYangyang.Provider.positiveTrace
+provider_module: GrassmannianYangyang.Provider.Paper.PositiveTrace
+layer: paper
 lean_fingerprint: n1:000000004aa55092
 ---
 
@@ -63,6 +66,14 @@ Adapt `crossing_identity` and `action_minimum` from radii to the lifted angular 
 - Adapt `GrassmannianEquidistribution.Elliptic.crossing_identity` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Crossing.lean:47` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.Elliptic.action_minimum` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Action.lean:51` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.Elliptic.derivative_hyperbolic` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Crossing.lean:28` at `836d63c`.
+
+The provider uses all four frozen inputs. It proves smooth prefix conjugacy on a neighborhood
+of each graph point and recovers periodicity of the radial displacement from the norm of the
+projected orbit. It applies `GrassmannianEquidistribution.periodic_minimum` to the signed
+primitive. The polar derivative gives the similarity of the lifted and original returns, and
+`GrassmannianEquidistribution.Planar.displacement_det` turns the strictly negative crossing
+determinant into the trace inequality. The frozen conclusion is at the marked iterate, so it
+finishes with the uniform radius bound in Step 5.
 
 ## Open issues
 
