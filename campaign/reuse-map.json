@@ -1275,5 +1275,351 @@
     "external_inputs": [],
     "distance": "different",
     "gap": "The stable graph uses a jointly C¹ real parameter. Arbitrary C¹-convergent sequences of recentered saddle germs require an additional argument."
+  },
+  {
+    "node": "GE-D2-KS",
+    "package": "dynamics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.KupkaSmale",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/KupkaSmale.lean",
+        "line": 48,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.TransverseIntersections",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/KupkaSmale.lean",
+        "line": 42,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.HasTransverseHomoclinic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Homoclinic.lean",
+        "line": 33,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Approaches",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/Flow/Asymptotic.lean",
+        "line": 18,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same nonresonance and ordered weak-branch condition including the diagonal."
+  },
+  {
+    "node": "GE-D2-jet",
+    "package": "dynamics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.GenericJets",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Twist.lean",
+        "line": 55,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.TwistJet",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Twist.lean",
+        "line": 47,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.SymplecticDiskReturn",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Twist.lean",
+        "line": 37,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Translate the exponential phase and twist coefficient, then use smooth Taylor bounds for the flat third jet."
+  },
+  {
+    "node": "GE-D2-return",
+    "package": "dynamics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.HasMultiplier",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Multipliers.lean",
+        "line": 38,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.NondegenerateReturn",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Multipliers.lean",
+        "line": 45,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.ReturnChart",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Multipliers.lean",
+        "line": 35,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.HyperbolicReturn",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Multipliers.lean",
+        "line": 42,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.IrrationalElliptic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Multipliers.lean",
+        "line": 47,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.SaddleReturn",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Saddle.lean",
+        "line": 30,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.FlowCoordinates",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/Flow/TransverseSection.lean",
+        "line": 20,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Planar.Multiplier",
+        "file": "formalization/GrassmannianEquidistribution/LinearAlgebra/Planar/Multipliers.lean",
+        "line": 26,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Bundle the chart, period and multiplier predicates and express the germ at the marked time rather than a least return."
+  },
+  {
+    "node": "GE-L2.12",
+    "package": "dynamics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.lemma212",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_12/Proof.lean",
+        "line": 82,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.nondegenerate_of_simple",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_12/Proof.lean",
+        "line": 38,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.surface_returns",
+        "file": "formalization/ExternalInputs/DynamicsApplications.lean",
+        "line": 29,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Specialize the simple spectra and transversality assumptions to the generic set. The membership hypothesis supplies genericity."
+  },
+  {
+    "node": "GE-L2.13",
+    "package": "dynamics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.lemma213",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Proof.lean",
+        "line": 38,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.lifted_return",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Returns.lean",
+        "line": 35,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.prime_period",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Periods.lean",
+        "line": 83,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.lift_kupka_smale",
+        "file": "formalization/ExternalInputs/OrientationApplications.lean",
+        "line": 26,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Combine the lifted Kupka–Smale conclusion with the prime period alternatives and conjugate return germs."
+  },
+  {
+    "node": "GE-S2-cross",
+    "package": "dynamics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.transverse_homoclinic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Theorem_2_14/Proof.lean",
+        "line": 24,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.transverse_homoclinic",
+        "file": "formalization/ExternalInputs/DynamicsApplications.lean",
+        "line": 35,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.contrerasOliveira",
+        "node": "GE-X-contrerasOliveira"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Extract the two weak approaches and apply the diagonal transverse intersection clause to the off-orbit point."
+  },
+  {
+    "node": "GE-S2-lift",
+    "package": "dynamics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.transverse_lift",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Branches.lean",
+        "line": 33,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.hyperbolic_lift",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Proof.lean",
+        "line": 63,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.hyperbolic_iterate_iff",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Iteration.lean",
+        "line": 26,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Combine multiplier transport with the branch projection argument, including distinct lifts of the same orbit."
+  },
+  {
+    "node": "GE-S2-period",
+    "package": "dynamics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.projected_trajectory",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Local.lean",
+        "line": 56,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.period_deck",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Periods.lean",
+        "line": 50,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.prime_period",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Periods.lean",
+        "line": 83,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.lifted_return",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Returns.lean",
+        "line": 35,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Identify the two sheets in the prime-period alternatives and compose the two chart hits in the doubling case."
+  },
+  {
+    "node": "GE-S2-spectrum",
+    "package": "dynamics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.multiplier_power",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Dynamics/Iteration.lean",
+        "line": 27,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.nonresonant_of_simple",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_12/Proof.lean",
+        "line": 51,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.return_dichotomy",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_12/Proof.lean",
+        "line": 59,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Separate the planar spectral implication from the library version quantified over all marked flow orbits."
+  },
+  {
+    "node": "GE-T2.14",
+    "package": "dynamics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.transverse_homoclinic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Theorem_2_14/Proof.lean",
+        "line": 24,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.transverse_homoclinic",
+        "file": "formalization/ExternalInputs/DynamicsApplications.lean",
+        "line": 35,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.contrerasOliveira",
+        "node": "GE-X-contrerasOliveira"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Forget the stronger transversality conclusion after extracting the off-orbit intersection."
   }
 ]
