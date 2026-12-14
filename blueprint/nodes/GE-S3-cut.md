@@ -63,3 +63,4 @@ The provider uses the fixed plateau and repeated normalized convolution from `Gr
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_ad524123e1b0 | scope: statement | verdict: pass | campaign/reviews/analytic-wavefront-statement-v1.md
+- 2026-12-14 | reviewer: ctx_33a48de9187f | scope: acceptance | verdict: pass | campaign/reviews/lead-3-cut-acceptance.md
