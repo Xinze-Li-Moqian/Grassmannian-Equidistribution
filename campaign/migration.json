@@ -254,7 +254,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.NonstationaryPhase": {
-   "commit": null,
+   "commit": "e6253fac1c9accc207b7e0e7d765e8f9d37bc2ea",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Analytic.Growth",
     "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.DerivativeCutoff",
@@ -265,8 +265,8 @@
    "holder": "Lead 6",
    "id": "MIG-136",
    "lines": 85,
-   "since": "2026-12-14T16:59:27+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:59:45+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.PhaseDirection": {
    "commit": "82899176b79c1a40ce012de9dc8a258fbc9ceaa0",
@@ -388,11 +388,11 @@
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.BoundedFamily"
    ],
    "depth": 4,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-137",
    "lines": 107,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:59:30+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.CutoffTest": {
    "commit": "ea899fa57eda328c7cb17e0229893be011b383d1",
