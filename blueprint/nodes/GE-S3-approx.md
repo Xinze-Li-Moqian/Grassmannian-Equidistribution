@@ -1,7 +1,7 @@
 ---
 id: GE-S3-approx
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:306-322"
 package: density
 statement_inputs: [GE-D1-metric, GE-D2-cover, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.analyticApproximation
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticApproximation
+lean_fingerprint: n1:00000000920e3828
 ---
 
 # GE-S3-approx: Approximate in the chosen finite orders
