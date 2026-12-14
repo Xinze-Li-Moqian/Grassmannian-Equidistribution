@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:176-181"
 package: analytic
-statement_inputs: [GE-D2-return, GE-D2-KS]
+statement_inputs: [GE-D2-return, GE-D2-KS, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
 proof_inputs: [GE-X-abbondandoloMajer, GE-X-symplecticReturn]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.stableChart
+lean_module: GrassmannianYangyang.Frozen.Paper.StableChart
 ---
 
 # GE-S3-stable: Analytic stable germ

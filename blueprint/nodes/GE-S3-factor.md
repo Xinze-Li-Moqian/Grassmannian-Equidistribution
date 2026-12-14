@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.zeroGerm
+lean_module: GrassmannianYangyang.Frozen.Paper.ZeroGerm
 ---
 
 # GE-S3-factor: Analytic germ vanishes at accumulating crossings
