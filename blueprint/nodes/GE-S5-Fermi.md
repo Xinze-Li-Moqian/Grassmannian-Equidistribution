@@ -50,3 +50,4 @@ Use [GE-S5-self](GE-S5-self.md) for this implication. The detailed argument is l
 - [note] For GE-S5-smoothReturn use the calculation directly for either sign of ε. At the trace f=df=0, so the exact formula reduces to K_new=K_g−εΔf=K_g+εχ for every real ε. Disjointly supported controls give the sum of the signed increments by linearity of Δ. No positivity hypothesis on the parameters is used.
 
 ## Review log
+- 2026-12-14 | reviewer: ctx_4ffc05e95680 | scope: statement | verdict: pass | campaign/reviews/geodesics-smooth-return-statement-v1.md
