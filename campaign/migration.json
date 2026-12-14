@@ -2460,7 +2460,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.OrientationLift": {
-   "commit": null,
+   "commit": "93890071f66fd4ff85aa3331f0fa7560e1c3939d",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.LocalIsometry",
     "GrassmannianEquidistribution.MeasureTheory.Measure.TwoSheeted",
@@ -2470,8 +2470,8 @@
    "holder": "Lead 6",
    "id": "MIG-184",
    "lines": 112,
-   "since": "2026-12-14T17:11:11+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:11:30+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.Radial": {
    "commit": null,
@@ -2479,11 +2479,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.Geodesic"
    ],
    "depth": 6,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-185",
    "lines": 117,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:11:12+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric": {
    "commit": "a5f7486bbb53ea7116f4ab5b141acf22509475e5",
