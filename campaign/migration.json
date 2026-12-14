@@ -991,16 +991,16 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Iteration.AreaDerivative": {
-   "commit": null,
+   "commit": "d3c3c95fe8264c580da180d59f602c9c9e69fc0a",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Calculus.AreaPrimitive"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-075",
    "lines": 37,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:49:40+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Arc": {
    "commit": null,
