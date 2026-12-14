@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.displacement
 lean_module: GrassmannianYangyang.Frozen.Paper.Displacement
 lean_fingerprint: n1:000000004f50637d
+provider_target: GrassmannianYangyang.Provider.displacement
+provider_module: GrassmannianYangyang.Provider.Paper.Displacement
+layer: paper
 ---
 
 # GE-S5-displacement: Asymptotic displacement lower bound
@@ -57,6 +60,8 @@ Justification: If $L<T$, put $a=T-L>0$ and $D=2\operatorname{dist}(x,y)$. Apply 
 ## Lean correspondence
 
 Adapt the induction and the Archimedean contradiction in `GrassmannianEquidistribution.displacement_le_of_axis` (`formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Axis.lean:30–46`) from a group action to the iterates of a given isometric equivalence. The frozen declaration takes a real length bound $L$ and returns the finite inequalities as a separate conjunct. In the original `GrassmannianEquidistribution.period_le_displacement` (same file, lines 93–114), the geometric argument constructing the axis supplies the distance hypothesis. In this project the geometric consumer GE-L5.1 supplies that hypothesis.
+
+`GrassmannianYangyang.Provider.displacement` proves the finite estimate by repeating the one-step displacement bound and applying the triangle inequality. It derives the period bound using the same finite estimate at the Archimedean index.
 
 ## Open issues
 
