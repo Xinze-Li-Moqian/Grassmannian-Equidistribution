@@ -100,4 +100,3 @@ Partial. The cited declarations cover ingredients only.
 The reference kernel formula is paper/sections/03-conjugate-points.tex:24–30. The earlier label refers only to the definition of F.
 
 ## Review log
-- 2026-12-13 | reviewer: ctx_250e214686f5 | scope: statement | verdict: pass | campaign/reviews/fourier-rules-statement-v1.md

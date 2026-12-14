@@ -70,4 +70,3 @@ Partial. The cited declarations cover ingredients only.
 The displayed projection identity is the general interface. The positive-mode Szegő argument remains a separate specialization.
 
 ## Review log
-- 2026-12-13 | reviewer: ctx_250e214686f5 | scope: statement | verdict: pass | campaign/reviews/fourier-rules-statement-v1.md

@@ -4,7 +4,7 @@ kind: lemma
 status: statement-specified
 source: "§4 lem:current-continuity (overleaf/sections/04-currents.tex:44) · overleaf/sections/04-currents.tex:44-52 · paper/sections/04-currents.tex:162-170 · paper/sections/04-currents.tex:172-205"
 package: currents
-statement_inputs: [GE-D4-push, GE-D4-L, GE-D2-radial, GE-D1-region]
+statement_inputs: [GE-D4-push, GE-D4-L, GE-D2-radial, GE-D1-region, GE-D1-flow, GE-D1-metric, GE-D1-reverse, GE-D1-sphere, GE-D4-current]
 proof_inputs: [GE-S2-weak, GE-S2-cont, GE-S4-test, GE-S4-local]
 owner: unassigned
 interface_version: 1
