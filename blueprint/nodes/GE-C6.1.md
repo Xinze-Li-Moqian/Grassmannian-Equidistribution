@@ -62,3 +62,4 @@ Open. No complete provider identified for this scope.
 
 
 ## Review log
+- 2026-12-14 | reviewer: ctx_9540dcaf6b52 | scope: statement | verdict: pass | campaign/reviews/special-rigidity-statement-v1.md
