@@ -52,3 +52,4 @@ Partial. The cited declarations cover ingredients only.
 
 
 ## Review log
+- 2026-12-14 | reviewer: ctx_f507c956cec4 | scope: statement | verdict: pass | campaign/reviews/closing-helpers-statement-v1.md
