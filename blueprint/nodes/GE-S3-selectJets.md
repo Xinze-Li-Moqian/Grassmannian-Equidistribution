@@ -13,6 +13,9 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.selectGenericJets
 lean_module: GrassmannianYangyang.Frozen.Paper.SelectGenericJets
+provider_target: GrassmannianYangyang.Provider.selectGenericJets
+provider_module: GrassmannianYangyang.Provider.Paper.SelectGenericJets
+layer: paper
 lean_fingerprint: n1:000000005c656553
 ---
 
@@ -56,7 +59,12 @@ Justification: Steps 2–3 give the full GenericJets predicate and Step 4 gives 
 
 ## Lean correspondence
 
-The target specializes the registered contreras jet statement to the project surface data. Reuse the geodesic spray uniqueness, the regular-flow-box transition, the complexified multiplier relation, and the stable branch graph construction at the chosen phase. The smooth contact chart must realize the given third jet on the actual flow.
+Implemented by `GrassmannianYangyang.Provider.selectGenericJets` in `GrassmannianYangyang.Provider.Paper.SelectGenericJets` (`formalization_Yangyang/GrassmannianYangyang/Provider/Paper/SelectGenericJets.lean`), using four internal helper modules under `GrassmannianYangyang/Library/Dynamics/`:
+- `SelectJetsFlowBox`: geodesic spray / Christoffel chart equivalence, unit-sphere regular flow box construction, and section-return conjugacy with complexified multiplier spectrum (`Step 2`).
+- `SelectJetsContact`: canonical contact one-form and contact area in chart coordinates, geodesic-flow invariance, pullback determinant law, and `C^∞` local Darboux reparameterization (`Step 3`).
+- `SelectJetsRealization`: `FlatJetThree` finite-jet calculus and order-four generating-function polynomial realization of `C^3` area-preserving transitions by `C^∞` area-preserving local diffeomorphisms (`Step 3`).
+- `SelectJetsTransverse`: hyperbolic periodic orbit translation from `GE-T2.11` and `GE-X-symplecticReturn`, uniform-diagonal-to-`StableGerm` bridge, and stable/unstable branch-curve transversality (`Step 4`).
+- `Provider.Paper.SelectGenericJets`: chart `C^∞` metric-open topology equivalence (`Step 1`), elliptic `q = 1` nonresonance / Darboux-chain normal form assembly (`Step 3`), and final residual conjunction (`Step 5`).
 
 ## Open issues
 
