@@ -1,7 +1,7 @@
 ---
 id: GE-S5-displacement
 kind: step
-status: statement-frozen
+status: formalized
 source: "§5 lem:minimizing (overleaf/sections/05-selection.tex:6) · paper/sections/05-selection.tex:18-24"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-region]
