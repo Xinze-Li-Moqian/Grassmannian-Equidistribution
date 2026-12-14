@@ -1,7 +1,7 @@
 ---
 id: GE-S3-continue
 kind: step
-status: formalized
+status: accepted
 source: "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:194-198"
 package: analytic
 statement_inputs: [GE-D2-wave, GE-D2-mode, GE-D1-admissible, GE-D1-liouville, GE-D1-metric, GE-D1-sphere, GE-D1-flow]
@@ -74,3 +74,4 @@ Adapt continuation to the chart densities and extend the law linearly off smooth
 ## Review log
 - 2026-12-13 | reviewer: ctx_ad524123e1b0 | scope: statement | verdict: pass | campaign/reviews/analytic-wavefront-statement-v1.md
 - 2026-12-14 | reviewer: ctx_78697c83af7a | scope: expansion | verdict: pass | campaign/reviews/analytic-continue-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_5e455c5c1178 | scope: acceptance | verdict: pass | campaign/reviews/analytic-continue-acceptance-v1.md
