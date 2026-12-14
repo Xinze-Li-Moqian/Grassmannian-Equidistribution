@@ -35,44 +35,27 @@ See [GE-D2-index](GE-D2-index.md), [GE-D2-KS](GE-D2-KS.md), [GE-D1-admissible](G
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:167–198).
+Outline. Rewrite `GrassmannianEquidistribution.SmoothMetric.proposition34` and adapt `ExternalInputs.proposition34` using paper/sections/03-conjugate-points.tex:159–199. Keep a single positive part and a single straightened chart throughout.
 
-~~~tex
-For $\mu\in\mathcal P_g$ form $u$ as in \eqref{eq:positive-modes}.
-Lemma~\ref{lem:analytic} makes $u$ analytic near $\Gamma$. It is
-analytic on the flow saturation of this neighborhood, since flow
-maps are analytic and preserve $u$ as a distribution. Invariance
-is therefore a pointwise identity there. Write $c$ for the value
-on $\Gamma$. Both $W^s(\Gamma)$ and $W^u(\Gamma)$ lie in the
-saturation, and $u=c$ on them by convergence to $\Gamma$ in forward
-and backward time, respectively.
+### Step 1: Realize the positive part near the full marked orbit
 
-Take an analytic transverse section $\Sigma$ through $p\in\Gamma$.
-Its local return is analytic by the implicit function theorem.
-By the analytic stable manifold theorem
-\cite[Theorem~3.1]{AbbondandoloMajer}, choose analytic coordinates
-on $\Sigma$ with $p=(0,0)$ and the local stable curve given by
-$y=0$. If the germ of $u|_\Sigma-c$ at $p$ is nonzero, its
-convergent power series gives
-\[
- u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0 .
-\]
-Successive returns of the forward tail of the transverse homoclinic
-give distinct points $(x_n,0)\to(0,0)$, $x_n\ne0$, at which global
-unstable arcs cross the local stable curve transversely. Along each
-arc $u=c$. Dividing by $y^m$ off the stable curve and taking the
-limit at the crossing gives $B(x_n,0)=0$. This contradicts the
-one-variable analytic identity theorem. The argument allows negative
-multipliers and complex-valued $u$.
+Justification: Fix μ∈P_g. From [GE-S3-realize](GE-S3-realize.md) retain u, Part μ u, weak invariance from Expansion, the positive wavefront condition and local analytic representatives at negative tests. Put p=a.point. At φₜp use bₜ(s)=b(s+t). It is smooth and compactly supported, and changing integration variable by t gives normalIndex g (φₜp) bₜ = normalIndex g p b < 0. Take the union V of the resulting open neighborhoods. On overlaps the representatives agree, since a nonzero difference could be rotated to have positive real part on an open patch and paired with a nonzero nonnegative smooth bump against Liouville probability. Glue them to f there, zero elsewhere. A partition of unity over each compact test support gives RegularOn u V f.
 
-Thus $u=c$ in an open flow box. By \eqref{eq:wavefront}, $u-c$
-satisfies \eqref{eq:unique-continuation} on the connected analytic
-manifold $S_gM$, so $u\equiv c$. Its zeroth mode vanishes, hence
-$c=0$. The negative modes of $\mu-m_g$ are conjugates of the positive
-ones, and its zeroth mode is zero. Therefore $\mu=m_g$.
-~~~
+### Step 2: Evaluate on the two weak manifolds
 
-Use [GE-S3-saturate](GE-S3-saturate.md), [GE-S3-transverse](GE-S3-transverse.md), [GE-S3-factor](GE-S3-factor.md), [GE-S3-continue](GE-S3-continue.md), [GE-S2-liouville](GE-S2-liouville.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:166-199.
+Justification: Apply [GE-S3-saturate](GE-S3-saturate.md) to u, a, V, f and the distribution and transport assertions. On the open saturation W we get an analytic representative F. It takes the value c=f(p) at every point approaching the orbit in either time direction. In particular p∈W and F(p)=c. By [GE-S3-stable](GE-S3-stable.md) at the given hyperbolic marked period choose e with the full analytic slice and trapping conclusions. Use this exact e and those conclusions with [GE-S3-transverse](GE-S3-transverse.md) and the transverse homoclinic hypothesis to obtain injective nonzero xₙ→0 and the corresponding arcs dₙ.
+
+### Step 3: Verify both hypotheses of analytic division
+
+Justification: Put H(y)=F(e.slice y)−c. This is analytic near zero since the slice is analytic in the ambient tangent bundle and analytic angular coordinates restrict from local analytic coordinates there by normalization of nonzero vectors. At parameter zero each dₙ gives H(xₙ,0)=0 by backward approach. Thus x↦H(x,0) vanishes near zero by the one-variable identity theorem. For each n the second coordinate of dₙ has nonzero derivative at zero and value zero there, so for all sufficiently small nonzero parameters it is nonzero. Its nearby slice points approach the orbit backwards, hence H vanishes on those arc points. Continuity places (xₙ,0) in the closure of the off-axis zeros. Since xₙ→0 through punctured points this gives the frequent hypothesis of [GE-S3-factor](GE-S3-factor.md). Conclude H vanishes near zero.
+
+### Step 4: Pass from the slice to an open box
+
+Justification: Shrink the coordinate product around zero so that its image under the inverse flow box lies in W and the section values equal c. Its points are φₜ(e.slice y) for small times and transverse coordinates. To see pointwise invariance, on a compactly supported smooth test in W differentiate its flow pullback in the smooth topology and apply weak invariance. Derivatives of all orders converge uniformly on compact charts by joint smoothness, giving zero derivative of the pairing. Thus the pairing is constant in time. By [GE-S2-liouville](GE-S2-liouville.md) the reference probability is flow invariant, so F composed with any time map represents u on the same invariant W by change of variables. Uniqueness on overlaps as in Step 1 gives equality pointwise. Hence F=c on the open box, which contains p.
+
+### Step 5: Apply continuation in the given normalization
+
+Justification: Restrict the representation to this box and replace F there by the constant c. Supply [GE-S3-continue](GE-S3-continue.md) with Part μ u and the strict vertical inequality projected from the wavefront conclusion in Step 1. It yields μ=m_g. Thus P_g is contained in the singleton. Conversely [GE-S2-liouville](GE-S2-liouville.md) supplies m_g∈P_g, proving equality.
 
 ## Lean correspondence
 
