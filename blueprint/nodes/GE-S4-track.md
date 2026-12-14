@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: research
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.uniformHyperbolicTracking
+lean_module: GrassmannianYangyang.Frozen.Paper.UniformHyperbolicTracking
 ---
 
 # GE-S4-track: Uniform tracking and ideal endpoints
@@ -56,7 +58,7 @@ Compactness and smooth convergence give one bilipschitz bound relative to GE-S4-
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Candidate `GrassmannianYangyang.uniformHyperbolicTracking` uses a fixed auxiliary disk isometry with Poincaré distance. One common constant gives the quasigeodesic inequalities for the limit metric and the sequence. A common Gromov-product hyperbolicity constant gives the bound `92λ²δ`. The full line and each half-line are within that bound in both directions from their hyperbolic counterparts, with the rays based at the common initial point and the two ordered endpoint limits distinct.
 
 ## Open issues
 

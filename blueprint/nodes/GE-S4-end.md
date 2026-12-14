@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.jointEndpointContinuity
+lean_module: GrassmannianYangyang.Frozen.Paper.JointEndpointContinuity
 ---
 
 # GE-S4-end: Joint endpoint continuity
@@ -57,7 +59,7 @@ Use [GE-S4-track](GE-S4-track.md) for this implication. The detailed argument is
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Candidate `GrassmannianYangyang.jointEndpointContinuity` uses the subspace of metric, lifted footpoint and radially identified initial vector triples satisfying the incidence and no-conjugate-points conditions. It gives a single continuous map into ordered distinct circle pairs. The values are identified by the past and future limits of the lifted flow line through each initial condition.
 
 ## Open issues
 

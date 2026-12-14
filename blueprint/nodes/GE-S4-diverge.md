@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: research
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.intersectingLinesDisjointEndpoints
+lean_module: GrassmannianYangyang.Frozen.Paper.IntersectingLinesDisjointEndpoints
 ---
 
 # GE-S4-diverge: Intersecting lifts have disjoint endpoints
@@ -52,7 +54,7 @@ Follow audit/CLOSING_LEMMA.md III.G lines 198–199. In polar coordinates compar
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Candidate `GrassmannianYangyang.intersectingLinesDisjointEndpoints` fixes one auxiliary disk chart by the lifted Poincaré distance identity. Each path projects to the complete unit-speed flow for its own initial vector under the same metric. Distinctness is inequality of the two path ranges, so translations of parameter and orientation reversal represent the same actual line. Endpoints are the two ordered circle limits, and the conclusion compares the resulting unordered endpoint sets.
 
 ## Open issues
 
