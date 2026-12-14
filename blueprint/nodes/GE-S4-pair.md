@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.orientationCoverIntersection
 lean_module: GrassmannianYangyang.Frozen.Paper.OrientationCoverIntersection
+provider_target: GrassmannianYangyang.Provider.orientationCoverIntersection
+provider_module: GrassmannianYangyang.Provider.Paper.OrientationCoverIntersection
+layer: paper
 lean_fingerprint: n1:0000000023c1fe14
 ---
 
@@ -88,7 +91,13 @@ For $r:ℝ_{≥0}$, sums and scaling by its finite extended value preserve invar
 
 ## Lean correspondence
 
-The candidate uses the fundamental-group map of the frozen orientation-cover projection to restrict the common disk action. The restriction of a current keeps its measure on the same endpoint space. The formula holds for any Borel fundamental domains upstairs and downstairs. Joint continuity uses the frozen vague topology on the current subspace. The two additivity and scalar identities are evaluated on the underlying product measures, with their finiteness stated in the extended nonnegative range.
+- Frozen statement: `GrassmannianYangyang.orientationCoverIntersection` in `GrassmannianYangyang.Frozen.Paper.OrientationCoverIntersection`.
+- Native provider: `GrassmannianYangyang.Provider.orientationCoverIntersection` in `GrassmannianYangyang.Provider.Paper.OrientationCoverIntersection`, using supporting lemmas in `GrassmannianYangyang.Provider.Paper.OrientationCoverIntersection.Cover` and `GrassmannianYangyang.Provider.Paper.OrientationCoverIntersection.KleinDisk`.
+- Step 1 (closed oriented cover, countable deck group, Klein conjugacy, orientation preservation, properness, and limit-set core): `connectedSpace_cover`, `secondCountable_cover`, `fundamentalGroup_map_injective`, `countable_fundamentalGroup_cover`, `coverProj`, `halfSpaceDeck_preserves_orientation`, `toKleinEquiv`, `coshSq_toKlein`, `disk_isometry_holomorphic`, `klein_preserves_area_of_holomorphic`, `limitSet_eq_circle`, and `disk_subset_convexHull_circle`.
+- Step 2 (chord crossing, equivariance, and freeness on linked pairs): `linked_iff_chords_cross`, `meetsChord_unique`, `ideal_chord_transport`, `meetsChord_transport`, and `linked_equivariant_and_free`.
+- Step 3 (transversal invariance, line equivalence, Borel domain, and `externalBonahon` application): `transversal_measure_eq`, `lineEquiv`, `onLine_lineEquiv_iff`, `continuous_map_lineEquiv`, `bonahon_crossingSet_measurable`, `upstairs_bonahon_hypotheses`, `upstairs_transversal_eq_bonahon`, and `upstairs_pairing_properties`.
+- Step 4 (index-two doubling `D ⊔ T_b D` and downstairs finiteness via `intersectionFundamentalDomain`): `indexTwo_double_transversal`, `indexTwo_pairing_double`, and `GrassmannianYangyang.intersectionFundamentalDomain`.
+- Step 5 (descended symmetry, joint continuity, and bilinearity): `pairing_bilinearity` and the concluding assembly in `GrassmannianYangyang.Provider.orientationCoverIntersection`.
 
 ## Open issues
 
