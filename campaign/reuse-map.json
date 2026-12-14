@@ -2835,14 +2835,6 @@
     "original_status": "Relative",
     "external_inputs": [
       {
-        "declaration": "ExternalInputs.greenLine",
-        "node": "GE-X-greenLine"
-      },
-      {
-        "declaration": "ExternalInputs.primeReturnPerturbation",
-        "node": "GE-X-primeReturnPerturbation"
-      },
-      {
         "declaration": "ExternalInputs.symplecticReturn",
         "node": "GE-X-symplecticReturn"
       }
@@ -2939,41 +2931,6 @@
     "gap": "Combine existence with marked minimization under no conjugate points."
   },
   {
-    "node": "GE-S5-iterate",
-    "package": "geodesics",
-    "original_declarations": [
-      {
-        "name": "GrassmannianEquidistribution.SmoothMetric.hyperbolic_iterate_iff",
-        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Iteration.lean",
-        "line": 26,
-        "visibility": "public"
-      },
-      {
-        "name": "GrassmannianEquidistribution.SmoothMetric.nondegenerate_of_interior",
-        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Nondegenerate.lean",
-        "line": 67,
-        "visibility": "public"
-      }
-    ],
-    "original_status": "Relative",
-    "external_inputs": [
-      {
-        "declaration": "ExternalInputs.symplecticReturn",
-        "node": "GE-X-symplecticReturn"
-      },
-      {
-        "declaration": "ExternalInputs.greenLine",
-        "node": "GE-X-greenLine"
-      },
-      {
-        "declaration": "ExternalInputs.primeReturnPerturbation",
-        "node": "GE-X-primeReturnPerturbation"
-      }
-    ],
-    "distance": "bridge needed",
-    "gap": "Recover hyperbolicity before the weaker nondegeneracy conclusion. Prime perturbation needs the smooth bridge."
-  },
-  {
     "node": "GE-S5-match",
     "package": "geodesics",
     "original_declarations": [
@@ -3017,59 +2974,10 @@
       {
         "declaration": "ExternalInputs.symplecticReturn",
         "node": "GE-X-symplecticReturn"
-      },
-      {
-        "declaration": "ExternalInputs.greenLine",
-        "node": "GE-X-greenLine"
-      },
-      {
-        "declaration": "ExternalInputs.primeReturnPerturbation",
-        "node": "GE-X-primeReturnPerturbation"
       }
     ],
     "distance": "different",
     "gap": "The same fixed-vector exclusion follows via prime perturbation, without the periodic index proof."
-  },
-  {
-    "node": "GE-S5-prime",
-    "package": "geodesics",
-    "original_declarations": [
-      {
-        "name": "GrassmannianEquidistribution.SmoothMetric.real_return_root",
-        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Nondegenerate.lean",
-        "line": 28,
-        "visibility": "public"
-      },
-      {
-        "name": "GrassmannianEquidistribution.SmoothMetric.prime_hyperbolic",
-        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Nondegenerate.lean",
-        "line": 43,
-        "visibility": "public"
-      },
-      {
-        "name": "GrassmannianEquidistribution.Planar.trace_sq_ne_four_of_small_rotations",
-        "file": "formalization/GrassmannianEquidistribution/LinearAlgebra/Planar/Rotation.lean",
-        "line": 17,
-        "visibility": "public"
-      }
-    ],
-    "original_status": "Relative",
-    "external_inputs": [
-      {
-        "declaration": "ExternalInputs.symplecticReturn",
-        "node": "GE-X-symplecticReturn"
-      },
-      {
-        "declaration": "ExternalInputs.greenLine",
-        "node": "GE-X-greenLine"
-      },
-      {
-        "declaration": "ExternalInputs.primeReturnPerturbation",
-        "node": "GE-X-primeReturnPerturbation"
-      }
-    ],
-    "distance": "bridge needed",
-    "gap": "Derive the actual invariant line and smooth trace variations. Segment control in a C² neighborhood alone is insufficient."
   },
   {
     "node": "GE-S5-self",
@@ -5779,33 +5687,6 @@
     "gap": "The predicate supplies one homoclinic with two phases on an oriented surface. It omits every-component existence and equality of closures."
   },
   {
-    "node": "GE-X-greenLine",
-    "package": "literature",
-    "original_declarations": [
-      {
-        "name": "GrassmannianEquidistribution.External.GreenLine",
-        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Return.lean",
-        "line": 35,
-        "visibility": "public"
-      },
-      {
-        "name": "ExternalInputs.greenLine",
-        "file": "formalization/ExternalInputs/GeodesicReturn.lean",
-        "line": 46,
-        "visibility": "public"
-      }
-    ],
-    "original_status": "External",
-    "external_inputs": [
-      {
-        "declaration": "ExternalInputs.greenLine",
-        "node": "GE-X-greenLine"
-      }
-    ],
-    "distance": "different",
-    "gap": "The registered conclusion is a real return multiplier on a surface. The source constructs equivariant limiting graphs along one geodesic."
-  },
-  {
     "node": "GE-X-liStaffa",
     "package": "literature",
     "original_declarations": [
@@ -5900,33 +5781,6 @@
     "external_inputs": [],
     "distance": "different",
     "gap": "No registered metric-space Morse tracking theorem with the explicit Hausdorff constant."
-  },
-  {
-    "node": "GE-X-primeReturnPerturbation",
-    "package": "literature",
-    "original_declarations": [
-      {
-        "name": "GrassmannianEquidistribution.External.PrimeReturnPerturbation",
-        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Return.lean",
-        "line": 43,
-        "visibility": "public"
-      },
-      {
-        "name": "ExternalInputs.primeReturnPerturbation",
-        "file": "formalization/ExternalInputs/GeodesicReturn.lean",
-        "line": 50,
-        "visibility": "public"
-      }
-    ],
-    "original_status": "External",
-    "external_inputs": [
-      {
-        "declaration": "ExternalInputs.primeReturnPerturbation",
-        "node": "GE-X-primeReturnPerturbation"
-      }
-    ],
-    "distance": "different",
-    "gap": "The registered smooth-neighborhood trace variation is not the cited C² segment product. Use an internal smooth perturbation argument."
   },
   {
     "node": "GE-X-swCriterion",

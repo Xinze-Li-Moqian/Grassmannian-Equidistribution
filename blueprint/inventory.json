@@ -1253,20 +1253,6 @@
       "node": "GE-S5-periodic"
     },
     {
-      "id": "I-S5-prime",
-      "label": "Robust real spectrum implies prime hyperbolicity",
-      "locator": "Contreras–Mazzucchelli arXiv 2407.02995v2 App. A.1 p. 15 · Contreras–Paternain §4 Thm. 4.1 proof and Cor. 4.2 pp. 14–25 · Contreras §2 pp. 766–767 · replaces paper 5:62–95 (paper/sections/05-selection.tex:62-95)",
-      "kind": "step",
-      "node": "GE-S5-prime"
-    },
-    {
-      "id": "I-S5-iterate",
-      "label": "Nondegeneracy at every marked period",
-      "locator": "Contreras–Mazzucchelli arXiv 2407.02995v2 App. A.1 p. 15 · Contreras–Paternain §4 Thm. 4.1 proof and Cor. 4.2 pp. 14–25 · Contreras §2 pp. 766–767 · replaces paper 5:62–95 (paper/sections/05-selection.tex:62-95)",
-      "kind": "step",
-      "node": "GE-S5-iterate"
-    },
-    {
       "id": "I-L5.1",
       "label": "Lemma 5.1 · Marked minimization",
       "locator": "§5 lem:minimizing (overleaf/sections/05-selection.tex:6) · overleaf/sections/05-selection.tex:6-9 · paper/sections/05-selection.tex:9-25",
@@ -1615,20 +1601,6 @@
       "locator": "Whitney §8 Thm. 2(a),(d) p. 654 · paper/sections/03-conjugate-points.tex:318-322",
       "kind": "theorem",
       "node": "GE-X-whitneyApproximation"
-    },
-    {
-      "id": "I-X-greenLine",
-      "label": "Contreras–Mazzucchelli App. A.1 pp. 15–16 before Thm. A.2",
-      "locator": "Contreras–Mazzucchelli App. A.1 pp. 15–16 before Thm. A.2 · paper/sections/05-selection.tex:62-95",
-      "kind": "theorem",
-      "node": "GE-X-greenLine"
-    },
-    {
-      "id": "I-X-primeReturnPerturbation",
-      "label": "Contreras-Barandiarán–Paternain §4 Cor. 4.2, proof of Thm. 4.1 pp. 14–25 (24)–(26),(31)",
-      "locator": "Contreras-Barandiarán–Paternain §4 Cor. 4.2, proof of Thm. 4.1 pp. 14–25 (24)–(26),(31) · paper/sections/05-selection.tex:62-95",
-      "kind": "theorem",
-      "node": "GE-X-primeReturnPerturbation"
     },
     {
       "id": "I-S1-nonpositive",

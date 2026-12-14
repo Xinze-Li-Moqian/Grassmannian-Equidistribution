@@ -146,7 +146,6 @@ Theorem 1.1 reaches **20 of 21** external obligations. Fifteen are inherited fro
 | GE-X-morseTracking | New external | Gouëzel–Shchur, Theorem 1.1, segments only. GE-S4-track proves the ray and line applications. |
 | GE-X-swCriterion, GE-X-swOperator | New externals | SW B.2 and App. C identify the source criterion and cover general analytic differential operators in GE-L2.9. |
 | GE-S2-WF-local, GE-S2-WF-map, GE-S2-WF-X | Reuse chart proofs | Strict cutoff and regularity, local analytic diffeomorphism and transport theorems are listed in each node. |
-| GE-X-greenLine, GE-X-primeReturnPerturbation | Owner-approved non-paper inputs | The project proof replaces paper 5:62–95. The fixed-orbit smooth perturbation is a project specialization of the proof of Contreras–Paternain 4.1. GE-S5-Fermi and GE-S5-periodic with GE-L5.1 record the alternative. GE-L5.1 is used elsewhere for smooth competitors. |
 | GE-X-blpSzego | Optional substitute | GE-S2-Fourier now proves the needed invariance through separation of positive and negative modes. |
 | GE-X-liouville, GE-X-morseIndex | Substitute sources | PSU supplies standard facts invoked without a citation in the manuscript. |
 
@@ -162,11 +161,9 @@ The original sixteen registered witnesses are listed below. The five new inputs 
 | [GE-X-blpSmoothProjection](nodes/GE-X-blpSmoothProjection.md) | `ExternalInputs.blpSmoothProjection` | BLP §2.1.2 (2.4), arXiv 2301.07391v3 p. 8 |
 | [GE-X-blpSzego](nodes/GE-X-blpSzego.md) | `ExternalInputs.blpSzego` | BLP Def. 2.3, (2.8), (4.1), arXiv 2301.07391v3 pp. 9, 16 |
 | [GE-X-contrerasOliveira](nodes/GE-X-contrerasOliveira.md) | `ExternalInputs.contrerasOliveira` | Contreras–Oliveira Thm. A, arXiv 2205.14848v2 p. 2 |
-| [GE-X-greenLine](nodes/GE-X-greenLine.md) | `ExternalInputs.greenLine` | Contreras–Mazzucchelli App. A.1 pp. 15–16 before Thm. A.2 |
 | [GE-X-liStaffa](nodes/GE-X-liStaffa.md) | `ExternalInputs.liStaffa` | Li–Staffa Thm. 1.1, arXiv 2205.13694v3 pp. 1–2 |
 | [GE-X-liouville](nodes/GE-X-liouville.md) | `ExternalInputs.liouville` | PSU §3.6 pp. 85–87 before Lemma 3.6.4 |
 | [GE-X-morseIndex](nodes/GE-X-morseIndex.md) | `ExternalInputs.morseIndex` | PSU Def. 3.7.14 and Thm. 3.7.18 pp. 97–100 |
-| [GE-X-primeReturnPerturbation](nodes/GE-X-primeReturnPerturbation.md) | `ExternalInputs.primeReturnPerturbation` | Contreras-Barandiarán–Paternain §4 Cor. 4.2, proof of Thm. 4.1 pp. 14–25 (24)–(26),(31) |
 | [GE-X-symplecticReturn](nodes/GE-X-symplecticReturn.md) | `ExternalInputs.symplecticReturn` | Contreras §2 pp. 766–767 |
 | [GE-X-whitneyApproximation](nodes/GE-X-whitneyApproximation.md) | `ExternalInputs.whitneyApproximation` | Whitney §8 Thm. 2(a),(d) p. 654 |
 | [GE-X-whitneyEmbedding](nodes/GE-X-whitneyEmbedding.md) | `ExternalInputs.whitneyEmbedding` | Whitney §8 Thm. 1 p. 654 |
@@ -235,7 +232,6 @@ P and O with a section number stand for the matching reference and Overleaf sect
 | [GE-S5-match](nodes/GE-S5-match.md) | Note | paper/sections/05-selection.tex:56-60 | The proof by accumulating meetings bypasses the separate self-crossing lemma. |
 | [GE-S5-Fermi](nodes/GE-S5-Fermi.md) | Note | paper/sections/05-selection.tex:62-76 | Alternative manuscript route only. Check the sign with Δ=div grad. |
 | [GE-S5-periodic](nodes/GE-S5-periodic.md) | Note | paper/sections/05-selection.tex:78-95 | Alternative manuscript proof, not an additional dependency of the return-perturbation proof. |
-| [GE-S5-prime](nodes/GE-S5-prime.md) | Note | paper/sections/05-selection.tex:62-95 | Project proof of the nondegeneracy clause replaces the Fermi argument. It requires perturbations in every smooth neighborhood. |
 | [GE-L5.1](nodes/GE-L5.1.md) | Doubt | overleaf/sections/05-selection.tex:6-9 · paper/sections/05-selection.tex:9-25 | Lean uses piecewise C¹ competitors with a common monodromy, with no χ bound. If all rectifiable loops are intended, add the approximation bridge. |
 | [GE-L5.2](nodes/GE-L5.2.md) | Note | overleaf/sections/05-selection.tex:12-16 · paper/sections/05-selection.tex:27-95 | At 2341bde the full conclusion holds relative to three registered results. The proof needs no χ bound. Source lines 62–95 give the separate Fermi route. |
 | [GE-S5-continue](nodes/GE-S5-continue.md) | Doubt | overleaf/sections/05-selection.tex:19-19 · paper/sections/05-selection.tex:97-104 | Proposed for all surfaces using the library generalization of Lemma 5.2. The earlier one-parameter saddle work does not establish this full smooth marked-class assertion. Specialize to §5 without choosing a global phase. |
@@ -534,7 +530,6 @@ The inventory SHA-256 is `0b79fe54d96d1ada93e4f88bc9e41d4a88f3ca509f7d7545fe9374
 | [nodes/GE-S5-displacement.md](nodes/GE-S5-displacement.md) | geodesics | V | `dba1f92e51e9a5be36ee83b49be8ab465c8aca31d90ebc5857807969447f453a` |
 | [nodes/GE-S5-distinct.md](nodes/GE-S5-distinct.md) | selection | V | `5e457a741be5c6b7ee70d4f01d4d653ac9a1dadccfb18e0135e48b51a28ec788` |
 | [nodes/GE-S5-exist.md](nodes/GE-S5-exist.md) | geodesics | V | `06af4aabe8500eb041ee05eaf7cd18d1fcd893ad2d72a32e844297f270db3c93` |
-| [nodes/GE-S5-iterate.md](nodes/GE-S5-iterate.md) | geodesics | C | `0a657470d0e9759ed954dccef4466356be912e987bcc419dc132ce72fac3b134` |
 | [nodes/GE-S5-limit.md](nodes/GE-S5-limit.md) | selection | O | `03165e791d301e607009bb93f4ef77341f9e1665bb6bb18a911ea6c3f61897b0` |
 | [nodes/GE-S5-log.md](nodes/GE-S5-log.md) | selection | P | `1af1666f45634a8e82e9391ca8dfd5f682340160ed6ff24e06f4ddcf945e330d` |
 | [nodes/GE-S5-match.md](nodes/GE-S5-match.md) | geodesics | V | `3e1f65725a681b283c98eedaa3c42b1cc488944f2e26f20a851d79cda4d5ca28` |
@@ -543,7 +538,6 @@ The inventory SHA-256 is `0b79fe54d96d1ada93e4f88bc9e41d4a88f3ca509f7d7545fe9374
 | [nodes/GE-S5-normalize.md](nodes/GE-S5-normalize.md) | selection | O | `05f39babd1a43e40ca2de91e7fda59936f8c9055943fb2aee55242fda6410720` |
 | [nodes/GE-S5-penalty.md](nodes/GE-S5-penalty.md) | selection | O | `e9a7ae1bd7522d77f6f86f5de9d5f66fb435450cd6cfe1e13a629aa96ef026f1` |
 | [nodes/GE-S5-periodic.md](nodes/GE-S5-periodic.md) | geodesics | O | `947aa9b371a722095e68b1af3eb97b59ae0a3b0b1025b55a4f9c0baf44afb0a3` |
-| [nodes/GE-S5-prime.md](nodes/GE-S5-prime.md) | geodesics | C | `6fbced7b2bf02ff5b95cf21c9fd4fa87939c682acd8b8b331ae165c2c82d432d` |
 | [nodes/GE-S5-primitive.md](nodes/GE-S5-primitive.md) | special | P | `630fa3ddc804c8088b51b867baa6adf0c45d4ab0eecd93581f2d6f0a363e5a45` |
 | [nodes/GE-S5-residual.md](nodes/GE-S5-residual.md) | selection | R | `9e35f43327e5971e1b2641d5eefe04fb750ceff36ac01c4d2b786870a72b8b5d` |
 | [nodes/GE-S5-self.md](nodes/GE-S5-self.md) | geodesics | O | `4b3e1cf0287ddd92948afd79a06a5b22476682e92b92d28c76c5ec19ba15c8ef` |
@@ -582,12 +576,10 @@ The inventory SHA-256 is `0b79fe54d96d1ada93e4f88bc9e41d4a88f3ca509f7d7545fe9374
 | [nodes/GE-X-blpSmoothProjection.md](nodes/GE-X-blpSmoothProjection.md) | literature | X | `f0ded52f03e06312992b2e9888aeac83f24f7eb4d70c0ad6b5a3ca905f2032a7` |
 | [nodes/GE-X-blpSzego.md](nodes/GE-X-blpSzego.md) | literature | X | `360a914453194b1c0fd67d8a112a72d1b2de593979222b20dadca8abf4d945c4` |
 | [nodes/GE-X-contrerasOliveira.md](nodes/GE-X-contrerasOliveira.md) | literature | X | `cf4070f46d84ec84ff4a78c91c7550d2791a2a0f2fd5947d9f9c4b51f8c73e21` |
-| [nodes/GE-X-greenLine.md](nodes/GE-X-greenLine.md) | literature | X | `57c9e01b9419db5282da4942a84cac88fe6093bcf27b92f4b77829fc25100570` |
 | [nodes/GE-X-liStaffa.md](nodes/GE-X-liStaffa.md) | literature | X | `24877e2880d310f8025401581288470328dac2e153bf46d735743ab66f6fdb1e` |
 | [nodes/GE-X-liouville.md](nodes/GE-X-liouville.md) | literature | X | `466c932da306a8da06bb4feedbcecea0dd47668a7af6f343dea85a93d68b3c5f` |
 | [nodes/GE-X-morseIndex.md](nodes/GE-X-morseIndex.md) | literature | X | `ea4312fadccf4cf6e725ba19d29c68def09855b8c08472020bef85fe33327d21` |
 | [nodes/GE-X-morseTracking.md](nodes/GE-X-morseTracking.md) | literature | X | `ccb8ea5f6469d61d965fdf9f2ccac31e42a9faa3b704ff66ab15a37540b8ac08` |
-| [nodes/GE-X-primeReturnPerturbation.md](nodes/GE-X-primeReturnPerturbation.md) | literature | X | `9725c8ef81b724cc798951517ed5838546d5edb8e95d32e92904f0e7172be2e4` |
 | [nodes/GE-X-swCriterion.md](nodes/GE-X-swCriterion.md) | literature | X | `2bb559d2128c59984868f44a202ca4f625fdffced0e1bacded56f70f408a254f` |
 | [nodes/GE-X-swOperator.md](nodes/GE-X-swOperator.md) | literature | X | `fbff1316fa98bfece5b531b57cc3740280fd6fba67a8fa5d1ca1345b9fd1a115` |
 | [nodes/GE-X-symplecticReturn.md](nodes/GE-X-symplecticReturn.md) | literature | X | `7b5deba5fc4e27ea337558e8332c89043fea855daf05d15933bf7d0fa7d48f3b` |
