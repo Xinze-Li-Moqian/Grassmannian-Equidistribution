@@ -71,3 +71,4 @@ Open. No complete provider identified for this scope.
 Propose two external children. GE-X-RHW (Thm. 1.1 p. 1) gives Liouville ergodicity for every closed connected χ<0 surface with C³⁺ᴸⁱᵖ metric and K≤0. GE-X-Han (Thm. 1.1 p. 3, (1.1) p. 2) gives equality to Liouville probability for every invariant probability projecting to normalized area on a connected complete oriented finite-area surface with ergodic Liouville law. Neither input requires reversal symmetry.
 
 ## Review log
+- 2026-12-14 | reviewer: ctx_9540dcaf6b52 | scope: statement | verdict: pass | campaign/reviews/special-rigidity-statement-v1.md
