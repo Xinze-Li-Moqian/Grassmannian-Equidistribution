@@ -1,7 +1,7 @@
 ---
 id: GE-C6.1
 kind: corollary
-status: statement-specified
+status: statement-frozen
 source: "§6 cor:sphere (overleaf/sections/06-conclusion.tex:9) · overleaf/sections/06-conclusion.tex:9-13 · paper/sections/06-conclusion.tex:108-128"
 package: special
 statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-line, GE-D1-law, GE-D1-base, GE-D1-normal, GE-D4-chi, GE-D1-sphere, GE-D1-lines]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.sphereImplication
 lean_module: GrassmannianYangyang.Frozen.Paper.SphereImplication
+lean_fingerprint: n1:000000006452d803
 ---
 
 # GE-C6.1: Corollary 6.1 · Sphere and projective plane
