@@ -1,7 +1,7 @@
 ---
 id: GE-S3-cut
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 lem:analytic (overleaf/sections/03-conjugate-points.tex:74) · paper/sections/03-conjugate-points.tex:105-118"
 package: analytic
 statement_inputs: [GE-D2-wave]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.angularCutoffs
 lean_module: GrassmannianYangyang.Frozen.Paper.AngularCutoffs
+lean_fingerprint: n1:0000000072846e20
 ---
 
 # GE-S3-cut: Angular cutoffs
