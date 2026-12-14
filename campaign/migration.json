@@ -2167,14 +2167,14 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.MeasureTheory.Measure.Mixture": {
-   "commit": null,
+   "commit": "fe3c1eb8da197777fa0131201fe1d25ebfb5425a",
    "deps": [],
    "depth": 0,
    "holder": "Lead 6",
    "id": "MIG-050",
    "lines": 80,
-   "since": "2026-12-14T16:42:59+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:43:20+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.MeasureTheory.Measure.MixtureContinuity": {
    "commit": null,
@@ -2216,11 +2216,11 @@
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-052",
    "lines": 103,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:43:16+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Admissible": {
    "commit": null,
