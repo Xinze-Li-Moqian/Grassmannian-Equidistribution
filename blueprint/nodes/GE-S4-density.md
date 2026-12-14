@@ -1,7 +1,7 @@
 ---
 id: GE-S4-density
 kind: step
-status: formalized
+status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:31-52"
 package: currents
 statement_inputs: [GE-D4-curve, GE-D2-cover, GE-D1-metric, GE-D1-orbit, GE-D1-sphere, GE-D4-current]
@@ -87,3 +87,4 @@ The candidate gives positive weights and an approximating sequence of individual
 - 2026-12-13 | reviewer: ctx_cbc90a4da3ad | scope: statement | verdict: pass | campaign/reviews/currents-orientation-cover-statement-v1.md
 - 2026-12-14 | reviewer: ctx_2a5b18e63140 | scope: expansion | verdict: pass | campaign/reviews/currents-orientation-cover-expansion-v1.md
 - 2026-12-14 | reviewer: ctx_66ffc2230040 | scope: expansion | verdict: pass | campaign/reviews/currents-orientation-cover-expansion-v3.md
+- 2026-12-14 | reviewer: ctx_cd737e37062c | scope: acceptance | verdict: pass | campaign/reviews/currents-density-acceptance-v1.md
