@@ -49,10 +49,10 @@ Let $\geoflow{g}{t}: SM \to SM$ be the geodesic flow of $(M,g)$. The $C^\infty$-
 \end{theorem}
 % WRITE HERE — Proof of Theorem 1.2 (cor:closing-lemma).
 
-In the proofs we work on $SM$, where the geodesic flow is defined. The \emph{symmetrized} tangent lift $\nu_\gamma$ of $\gamma$ is the reversal-invariant lift of $V_\gamma$:
+In the proofs we work on $SM$, where the geodesic flow is defined. Write $R(x,v)=(x,-v)$ for reversal on $SM$ and $\pi(x,v)=x$ for the projection onto $M$. A measure $\mu$ on $SM$ is \emph{reversal-invariant} if $R_*\mu=\mu$. The \emph{symmetrized} tangent lift $\nu_\gamma$ of $\gamma$ is the reversal-invariant lift of $V_\gamma$, given for $f\in C(SM)$ by
 \begin{equation}\label{eq:orbital}
   \nu_\gamma(f)=V_\gamma(H_f),\qquad
-  H_f(x,[v])=\tfrac12\bigl(f(x,v)+f(x,-v)\bigr),\qquad f\in C(SM).
+  H_f(x,[v])=\tfrac12\bigl(f(x,v)+f(R(x,v))\bigr).
 \end{equation}
 
 We call a sequence of closed $g$-geodesics \emph{base-equidistributed}
@@ -86,9 +86,6 @@ $C^\infty$-neighborhood of $g$ has no conjugate points. The set
 $\mathcal C$ is open by Lemma~\ref{lem:index-criterion}. Consequently,
 $\mathcal C\cup\mathcal O$ is open and dense in $\Met^\infty(M)$, and
 the proof of Theorem~\ref{thm:main} treats these two regions separately.
-
-Write $R(x,v)=(x,-v)$ for reversal on $S_gM$ and $\pi(x,v)=x$
-for the projection onto $M$.
 
 \begin{definition}[Admissible probabilities]\label{def:admissible}
 For $g\in\Met^\infty(M)$, let $\mathcal P_g$ denote the set of
