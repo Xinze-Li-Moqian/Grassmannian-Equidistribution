@@ -136,3 +136,5 @@ Before launching any reviewer, apply the campaign-wide cap in msg_ec54f171574e. 
 If the load-based cap blocks an otherwise eligible review, send intake a ready_for_review message with the node, review scope, and the phrase “waiting for a review slot” (msg_bde460efb60a). Launch every reviewer with `campaign_ops.py launch --role reviewer` so that the campaign event ledger includes the launch.
 
 Under msg_34a7d4b5009c, the orchestrator prepares expansions in GE-T1.1 priority order ahead of the leads. Use an existing expansion as the starting point for the Lean sketch. For hard nodes, wait for the independent expansion PASS. Report any gap in the expansion to the coordinator.
+
+Lead 4 paused again under msg_ba6217f9ad21. The 15-minute load was 19.81 at the safe point. There was no active Lead 4 Lean build, worker, reviewer, or uncommitted GE-S6-O change. GE-S6-O remains the sole claim and still awaits GE-T1.4. Resume when the coordinator reports that the 15-minute load is below 8 and the waiting reviews have started.
