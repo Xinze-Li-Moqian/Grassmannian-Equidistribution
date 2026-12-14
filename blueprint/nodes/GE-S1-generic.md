@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.genericBase
 lean_module: GrassmannianYangyang.Frozen.Paper.GenericBase
 lean_fingerprint: n1:000000000df51019
+provider_target: GrassmannianYangyang.Provider.genericBase
+provider_module: GrassmannianYangyang.Provider.Paper.GenericBase
+layer: paper
 ---
 
 # GE-S1-generic: Generic base sequence for continuous tests
@@ -52,9 +55,9 @@ Justification: Apply [GE-S1-smooth](GE-S1-smooth.md) to h and a with the simulta
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
+The provider uses residual-filter monotonicity on the frozen Li–Staffa result and applies GE-S1-smooth to its marked sequence at each metric. GE-S1-curves explains the normalization already present in the cited input. The Lean proof needs no second conversion of the traversals or periods.
 
-- Import `GrassmannianEquidistribution.generic_base_of_liStaffa` from `formalization/GrassmannianEquidistribution/Paper/External/LiStaffa.lean:46` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.generic_base_of_liStaffa` from `formalization/GrassmannianEquidistribution/Paper/External/LiStaffa.lean:46` at `836d63c`.
 - Adapt `ExternalInputs.generic_base` from `formalization/ExternalInputs/Applications.lean:37` at `836d63c`.
 
 ## Open issues
