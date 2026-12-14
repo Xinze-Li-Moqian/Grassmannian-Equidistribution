@@ -13,6 +13,9 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.coverComparison
 lean_module: GrassmannianYangyang.Frozen.Paper.CoverComparison
+provider_target: GrassmannianYangyang.Provider.coverComparison
+provider_module: GrassmannianYangyang.Provider.Paper.CoverComparison
+layer: paper
 lean_fingerprint: n1:000000000d229b04
 ---
 
@@ -45,6 +48,8 @@ Justification: For each smooth enough path with the specified endpoints, apply S
 ## Lean correspondence
 
 The candidate quantifies over a compact set in the scoped chart smooth topology. It constructs the two pullback bundle structures on the same universal cover and compares their intrinsic extended path distances. The norm inequality uses each pulled-back inner product on the same tangent vector.
+
+The provider bounds metric evaluation on the compact product of the family with the reference unit sphere bundle. It transports the resulting norm bounds through the cover projection, integrates them along each differentiable path and takes the two infima in the same extended nonnegative range.
 
 ## Open issues
 
