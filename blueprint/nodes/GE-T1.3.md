@@ -14,6 +14,9 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.theorem13
 lean_module: GrassmannianYangyang.Frozen.Paper.Theorem13
+provider_target: GrassmannianYangyang.Provider.theorem13
+provider_module: GrassmannianYangyang.Provider.Paper.Theorem13
+layer: paper
 lean_fingerprint: n1:000000000fe2dab4
 ---
 
@@ -61,6 +64,7 @@ Draft `GrassmannianYangyang.theorem13` in `GrassmannianYangyang.Frozen.Paper.The
 - Import `GrassmannianEquidistribution.theorem13_of_density` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Surfaces.lean:60` at `836d63c`.
 - Import `GrassmannianEquidistribution.theorem13` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Rigidity.lean:34` at `836d63c`.
 - Adapt `ExternalInputs.theorem13` from `formalization/ExternalInputs/DensityApplications.lean:64` at `836d63c`.
+- Provider implementation: `GrassmannianYangyang.Provider.theorem13` in `GrassmannianYangyang.Provider.Paper.Theorem13`, assembling `GE-P3.5` (`GrassmannianYangyang.proposition35`), `GE-S3-Gdelta` (`GrassmannianYangyang.uniquenessGdelta`), and `GE-S3-project` (`GrassmannianYangyang.projectUnique`).
 
 ## Open issues
 
@@ -70,3 +74,4 @@ Draft `GrassmannianYangyang.theorem13` in `GrassmannianYangyang.Frozen.Paper.The
 
 - 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
 - 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md
+- 2026-12-14 | reviewer: ctx_c4fe6d5d43f9 | scope: expansion | verdict: pass | campaign/reviews/main-T1.3-expansion-v1.md
