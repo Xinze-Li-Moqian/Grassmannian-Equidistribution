@@ -1,7 +1,7 @@
 ---
 id: GE-L5.1
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "§5 lem:minimizing (overleaf/sections/05-selection.tex:6) · overleaf/sections/05-selection.tex:6-9 · paper/sections/05-selection.tex:9-25"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-region, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-base, GE-D1-sphere]

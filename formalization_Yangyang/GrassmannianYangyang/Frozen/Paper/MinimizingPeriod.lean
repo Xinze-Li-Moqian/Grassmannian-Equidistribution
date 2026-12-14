@@ -7,6 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.MinimizingPeriod
 
 @[expose] public noncomputable section
 
@@ -32,6 +33,7 @@ theorem minimizingPeriod
     (hg : NoConjugatePoints g) (γ : MarkedOrbit g) (hγ : g.represents δ γ)
     (c : ℝ → M) (hc : IsPiecewiseContMDiffOn 𝓘(ℝ, B) 1 c 0 1 ∧
       HasMonodromy (UniversalCover.proj (x₀ := o)) δ (fun t ↦ c t.val)) :
-    ENNReal.ofReal γ.period ≤ g.loopLength c := by sorry
+    ENNReal.ofReal γ.period ≤ g.loopLength c :=
+  Provider.minimizingPeriod g δ hg γ hγ c hc
 
 end GrassmannianYangyang
