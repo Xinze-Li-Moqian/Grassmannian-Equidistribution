@@ -1,6 +1,6 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-14T05:02:51+00:00",
+ "updated": "2026-12-14T05:09:34+00:00",
  "claims": [
   {
    "node": "GE-C6.1",
@@ -114,14 +114,14 @@
   },
   {
    "node": "GE-S6-GB",
-   "claimant": "Conclusion lead",
+   "claimant": "Lead 4",
    "role": "lead",
    "package": "conclusion",
    "dispatch": "ctx_58bf1285d338",
    "session": "",
-   "since": "2026-12-14T05:02:51+00:00",
+   "since": "2026-12-14T05:09:34+00:00",
    "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Sole conclusion node under the one-node rule. Gauss–Bonnet is first on the Theorem 1.1 critical path."
+   "note": "Lead 4 sole claim on the Theorem 1.1 critical path. The frozen external status awaits the coordinator’s reclassification decision."
   },
   {
    "node": "GE-S6-convex",
