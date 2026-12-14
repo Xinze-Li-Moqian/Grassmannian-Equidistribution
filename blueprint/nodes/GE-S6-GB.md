@@ -68,3 +68,4 @@ The frozen declaration is `GrassmannianYangyang.gaussBonnet`. The project proof 
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_e3df3afe28c6 | scope: statement | verdict: pass | campaign/reviews/conclusion-gauss-bonnet-statement.md
+- 2026-12-14 | reviewer: ctx_724f17fd030b | scope: acceptance | verdict: pass | campaign/reviews/conclusion-gauss-bonnet-acceptance-v1.md
