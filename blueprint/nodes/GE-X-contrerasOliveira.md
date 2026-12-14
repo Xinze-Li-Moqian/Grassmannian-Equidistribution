@@ -1,7 +1,7 @@
 ---
 id: GE-X-contrerasOliveira
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "Contreras–Oliveira Thm. A, arXiv 2205.14848v2 p. 2 · overleaf/sections/02-preliminaries.tex:349-354 · paper/sections/02-preliminaries.tex:161-166 · paper/sections/03-conjugate-points.tex:261-265"
 package: literature
 statement_inputs: [GE-D2-KS, GE-D1-orbit, GE-D1-metric, GE-D1-flow, GE-D1-sphere, GE-D2-return]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalHomoclinics
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalHomoclinics
+lean_fingerprint: n1:000000006212b9ae
 ---
 
 # GE-X-contrerasOliveira: Contreras–Oliveira Thm. A, arXiv 2205.14848v2 p. 2
