@@ -1502,7 +1502,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.Nonconjugate": {
-   "commit": null,
+   "commit": "8a1356aa71ae85a9c7da712709e2c8cbb4acaee2",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.ExponentialCover",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.ConjugatePoints",
@@ -1512,8 +1512,8 @@
    "holder": "Lead 6",
    "id": "MIG-081",
    "lines": 69,
-   "since": "2026-12-14T16:50:16+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:50:29+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.IndexForm.Dirichlet": {
    "commit": "6a1ebcc7b823af2022a0386de6f07d5629c07285",
@@ -1573,11 +1573,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.ConjugatePoints"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-082",
    "lines": 60,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:50:27+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Pullback.Parameter": {
    "commit": "3f8ea34aa341a59bbddceb8c033af8eda98f743d",
