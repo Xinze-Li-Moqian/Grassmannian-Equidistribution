@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.analyticRigidity
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticRigidity
+provider_target: GrassmannianYangyang.Provider.analyticRigidity
+provider_module: GrassmannianYangyang.Provider.Paper.AnalyticRigidity
+layer: paper
 lean_fingerprint: n1:00000000a2eb2ea0
 ---
 
@@ -59,12 +62,14 @@ Justification: Restrict the representation to this box and replace F there by th
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
+The provider realizes one positive part, translates the negative test along the marked orbit,
+and glues its analytic representatives using smooth bumps and a finite partition on each test
+support. Saturation, the straightened saddle chart, transverse arcs, and analytic division use
+the corresponding frozen inputs. The provider uses weak transport with the invariant Liouville
+measure to carry constancy from the slice to an open flow box, then applies frozen continuation.
 
-- Import `GrassmannianEquidistribution.SmoothMetric.proposition34` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Proof.lean:40` at `836d63c`.
-- Adapt `ExternalInputs.proposition34` from `formalization/ExternalInputs/AnalyticApplications.lean:117` at `836d63c`.
-
-Registered scope of the proposed route includes `ExternalInputs.abbondandoloMajer`, `ExternalInputs.blpExpansion`, `ExternalInputs.blpSmoothProjection`, `ExternalInputs.blpSzego`, `ExternalInputs.liouville`, `ExternalInputs.strohmaierWitten`, `ExternalInputs.symplecticReturn`.
+- Adapt the proof of `GrassmannianEquidistribution.SmoothMetric.proposition34` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Proof.lean:40` at `836d63c` using the registered step interfaces.
+- Adapt the external-input assembly in `ExternalInputs.proposition34` from `formalization/ExternalInputs/AnalyticApplications.lean:117` at `836d63c`.
 
 ## Open issues
 
