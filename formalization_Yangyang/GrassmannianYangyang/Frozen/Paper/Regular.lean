@@ -10,6 +10,7 @@ public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+import GrassmannianYangyang.Provider.Paper.Regular
 
 @[expose] public noncomputable section
 
@@ -46,6 +47,7 @@ theorem regular
               ∑ k ∈ Finset.range n, 2 * pairing μ.toMeasure (dualMode o ((k : ℤ)+1) f))
               atTop (𝓝 (u f))) ∧ RepresentsOn o (liouville g) u F W
     ∃ (W : Set S) (F : S → ℂ), IsOpen W ∧ (∀ t : ℝ, geodesicFlow g t z ∈ W) ∧ Disjoint W μ.toMeasure.support ∧
-      recOn F W ∧ ∀ w : S, w ∈ W → flowDerivative F w = 0 := by sorry
+      recOn F W ∧ ∀ w : S, w ∈ W → flowDerivative F w = 0 :=
+  Provider.regular g o μ h z hz hs
 
 end GrassmannianYangyang
