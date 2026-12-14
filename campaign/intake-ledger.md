@@ -296,6 +296,7 @@ The live request queue is maintained in `campaign/events.jsonl` / `campaign/queu
 - **2026-12-13 `msg_95e848a1442b`, `msg_fd2034fdad42`** — From statement lead (`ctx_8faa6c2760cb`) & coordinator: `GE-D1-area`/`GE-D1-base` additions for 5 analytic steps forwarded (`msg_a062666b0556`), queued (`a12`), and approved (`msg_bfc1e30704fe`).
 - **2026-12-13 `msg_ed32ab303315`, `msg_e9ed3c0df2de`, `msg_0eead2019303`, `msg_4f8fd77ec545`, `msg_6e8b81c9ff6e`, `msg_e3f6bc79ce9d`, `msg_5d4d97131fa7`, `msg_3f7d68d03ea3`, `msg_f5311921a280`** — From `math_orchestrator`: reuse maps (`analytic`, `angular`, `cycles`, `dynamics`, `main`, `closing`, `special`, `density`, `literature`). Logged for digest.
 - **2026-12-13 `task-1765`** — `advance-due --apply` deferred `advance` (HEAD/state changed during Lean checks) and flagged `GE-S4-disk, GE-S4-diskBoundary` (`interface_change` at `00:41:47Z`; `5` uncommitted/unpublished include `GE-D4-push/intersection` blank lines).
+- **2026-12-13 `msg_9648a1fdef07`** — From statement lead (`ctx_8faa6c2760cb`): `Shared cap delays the four geodesics review` (`df0cd0fa1`, holding until a slot opens under the cap of 2). Logged for digest.
 
 ## Pending / Open Issues
 - `GE-S4-bigon` & `GE-S4-frame` statement FAIL (`msg_cf9c22a6d6bb`, `ctx_534e4deb1cf6`): coordinator assistant (`ctx_8faa6c2760cb`) submitted revised candidates at `1064461022842e4eb9baf6deae0ec77954cb577f` (`msg_9306a60edd17`); awaiting statement review relaunch.
