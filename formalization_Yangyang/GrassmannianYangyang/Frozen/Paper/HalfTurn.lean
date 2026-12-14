@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.TangentLines
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
+import GrassmannianYangyang.Provider.Paper.HalfTurn
 
 @[expose] public noncomputable section
 
@@ -40,6 +41,7 @@ theorem halfTurn
           (I := IB) (M := M) ⟨x,e⟩ t))
         (∫ t in (0:ℝ)..2*π, h t)/(2*π) = (∫ t in (0:ℝ)..π, h t)/π ∧
         (∫ t in (0:ℝ)..π, h t)/π =
-          ∫ z, f (lineProjection g z) ∂(angularLaw g x : Measure S) := by sorry
+          ∫ z, f (lineProjection g z) ∂(angularLaw g x : Measure S) :=
+  Provider.halfTurn g
 
 end GrassmannianYangyang
