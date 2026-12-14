@@ -1,7 +1,7 @@
 ---
 id: GE-S5-self
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:50-56"
 package: geodesics
 statement_inputs: [GE-D1-orbit, GE-D1-line, GE-D1-metric, GE-D1-flow, GE-D1-base, GE-D1-lines, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.selfPairs
 lean_module: GrassmannianYangyang.Frozen.Paper.SelfPairs
+lean_fingerprint: n1:00000000ae600ad8
 ---
 
 # GE-S5-self: Finitely many transverse self-crossings of a prime orbit
