@@ -1,11 +1,11 @@
 ---
 id: GE-S3-J
 kind: step
-status: statement-frozen
+status: formalized
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · paper/sections/03-conjugate-points.tex:52-61"
 package: support
 statement_inputs: [GE-D2-index, GE-D1-admissible, GE-D2-mode, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-base, GE-D1-flow, GE-D1-jacobi]
-proof_inputs: [GE-S3-sign, GE-L2.5, GE-L2.4, GE-S3-regular, GE-S2-disint]
+proof_inputs: [GE-S3-sign, GE-L2.5, GE-L2.4, GE-S3-regular, GE-S2-disint, GE-D1-area, GE-D1-normal, GE-D1-reverse]
 owner: unassigned
 interface_version: 1
 difficulty: hard

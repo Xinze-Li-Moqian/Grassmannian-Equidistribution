@@ -10,6 +10,7 @@ public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+import GrassmannianYangyang.Provider.Paper.PositiveJacobi
 
 @[expose] public noncomputable section
 
@@ -51,6 +52,7 @@ theorem positiveJacobi
       recOn F W →
       let j : ℝ → ℝ := fun t ↦ -(verticalDerivative o F (geodesicFlow g t z)).im
       ContDiff ℝ ∞ j ∧ ∀ t : ℝ, 1/2 ≤ j t ∧ deriv (deriv j) t +
-      g.scalarCurvature (baseProjection g (geodesicFlow g t z))/2 * j t = 0 := by sorry
+      g.scalarCurvature (baseProjection g (geodesicFlow g t z))/2 * j t = 0 :=
+  Provider.positiveJacobi g o μ F h z hz hs W hw ht
 
 end GrassmannianYangyang
