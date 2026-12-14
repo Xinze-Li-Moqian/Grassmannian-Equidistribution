@@ -3,6 +3,7 @@ module
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MinimizeLift
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.Nonconjugate
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
+import GrassmannianYangyang.Provider.Paper.UniversalCoverMinimization
 
 public noncomputable section
 
@@ -36,6 +37,7 @@ theorem universalCoverMinimization
         dist x (riemannianExp 𝓘(ℝ, B) X x v) = ‖v‖) ∧
       ∀ γ : ℝ → X, IsGeodesicCurve 𝓘(ℝ, B) γ →
         (∀ t : ℝ, ‖curveVelocity 𝓘(ℝ, B) γ t‖ = 1) →
-        ∀ s t : ℝ, dist (γ s) (γ t) = |t - s| := by sorry
+        ∀ s t : ℝ, dist (γ s) (γ t) = |t - s| :=
+  GrassmannianYangyang.Provider.universalCoverMinimization g hg q hq
 
 end GrassmannianYangyang
