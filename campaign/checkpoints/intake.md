@@ -94,10 +94,14 @@
 - Processed `msg_63e1e6c33ef7` (`Currents Liouville and minimization review started`, `ctx_eefd31081690`): logged for digest.
 - Processed `msg_fab0ce2d73c4`, `msg_37c83b062174`, `msg_6f35fa3e175d` (coordinator froze 5 dynamics/literature nodes and formalized `GE-S6-hopfIndex` & `GE-S6-Hopf`): removed `msg_e64c71554087` from queue (3 open items remain).
 - Processed `msg_72bb1467bd43` (`density statement candidates ready` at `42e3c8bed764`, `check-receipt` `16/16 ok`) and `msg_b8c0c76bb936` (`GE-S4-sine` incremental PASS, report/log to follow): logged both for digest.
+- Processed `msg_21d8ba773c2a` (`GE-S4-bigon` incremental FAIL, `ctx_534e4deb1cf6`): sent FAIL to `angular` lead and coordinator.
+- Processed `msg_fc1b559b33da` (`conclusion` blocked on `GE-D5-conformal` & `GE-S1-generic` freeze): queued #1 and forwarded to coordinator; logged `msg_25b99f0ea2c0` (`GE-S3-sequences` saddle fix) for digest.
+- Processed `msg_6e1f508cc2f8` (owner decision: run `advance-due --only promote --apply` on proof reports / acceptance PASS), `msg_c9d348d409da` (`GE-S3-cone/L3.3/realize` draft), and `msg_820247422d56` (`GE-S4-jac` incremental PASS, report/log to follow).
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
 - On each statement-review PASS (live owner decision `msg_d6f2322d3dbf`): run `python3 /Users/yli68/.orca/bots/math-verification/skills/research-lean-formalization/modules/coordination/campaign_ops.py freeze-due --apply` (add `--node ID` for a package-internal node whose lead asked for its freeze), then forward to coordinator only what it lists as `coordinator` or `failed` plus a 1-line count of what it froze.
+- On every proof report from a lead and every acceptance-review PASS (live owner decision `msg_6e1f508cc2f8`): run `python3 /Users/yli68/.orca/bots/math-verification/skills/research-lean-formalization/modules/coordination/campaign_ops.py advance-due --only promote --apply`, send `notify:` lines to named leads, and forward to coordinator only what it lists as `coordinator` or `failed`.
 - Check whether leads record their own workers' completions; if a lead accepts a worker report without recording completion, notify that lead.
 - Batch non-decision items into a digest for coordinator task boundaries.
 
