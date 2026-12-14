@@ -1,6 +1,6 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-14T04:24:48+00:00",
+ "updated": "2026-12-14T04:28:32+00:00",
  "claims": [
   {
    "node": "GE-C6.1",
@@ -111,17 +111,6 @@
    "since": "2026-12-13T23:36:09+00:00",
    "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
    "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
-  },
-  {
-   "node": "GE-S6-GB",
-   "claimant": "Conclusion lead",
-   "role": "lead",
-   "package": "conclusion",
-   "dispatch": "ctx_58bf1285d338",
-   "session": "",
-   "since": "2026-12-14T04:24:48+00:00",
-   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Resume on the Gauss–Bonnet critical path and check the linked flatness and Euler-characteristic results."
   },
   {
    "node": "GE-S6-convex",
