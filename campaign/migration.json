@@ -395,17 +395,17 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.CutoffTest": {
-   "commit": null,
+   "commit": "ea899fa57eda328c7cb17e0229893be011b383d1",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.CutoffSequence",
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.FourierConvention"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-064",
    "lines": 29,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:45:32+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.FourierConvention": {
    "commit": "db09576acd9af9762991cc87eac9470c52644fa9",
