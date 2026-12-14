@@ -2223,14 +2223,14 @@
    "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Admissible": {
-   "commit": null,
+   "commit": "44263d27f63dcda14c16a267819df20a01787eab",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-053",
    "lines": 40,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:43:33+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Homoclinic": {
    "commit": null,
