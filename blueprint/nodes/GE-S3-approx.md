@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:306-322"
 package: density
 statement_inputs: [GE-D1-metric, GE-D2-cover, GE-D1-sphere]
-proof_inputs: [GE-S3-model, GE-X-whitneyApproximation]
+proof_inputs: [GE-X-whitneyApproximation]
 owner: unassigned
 interface_version: 1
 difficulty: hard
@@ -67,7 +67,7 @@ Relative to registered literature inputs.
 
 ## Open issues
 
-
+- [doubt] The registered Whitney approximation needs an analytic Euclidean embedding of the same analytic atlas being approximated. The frozen model theorem supplies a potentially different analytic manifold and a smooth diffeomorphism, which does not transport analyticity to the already fixed atlas. The proposed v2 takes the analytic embedding and injective tangent derivative as explicit data supplied by the model choice at Proposition 3.5.
 
 ## Review log
 
