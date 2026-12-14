@@ -2499,7 +2499,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.Topology": {
-   "commit": null,
+   "commit": "4e428b5efdb00f86ab089ebdcd40790bd14578cb",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
    ],
@@ -2507,20 +2507,20 @@
    "holder": "Lead 6",
    "id": "MIG-166",
    "lines": 48,
-   "since": "2026-12-14T17:08:02+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:08:30+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Measures.Borel": {
-   "commit": null,
+   "commit": "3a300ccd6a879b11c48c5845f9aad00257d42189",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
    ],
    "depth": 5,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-167",
    "lines": 100,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:08:30+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Measures.ChangeAtlas": {
    "commit": null,
