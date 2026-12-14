@@ -671,7 +671,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.CoveringTube": {
-   "commit": null,
+   "commit": "4ae346b11e17b238e33806c5a04a2105c078194d",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.Asymptotic"
    ],
@@ -679,8 +679,8 @@
    "holder": "Lead 6",
    "id": "MIG-071",
    "lines": 61,
-   "since": "2026-12-14T16:46:29+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:46:49+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.DifferentiableSection": {
    "commit": null,
@@ -925,11 +925,11 @@
     "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.TimeSlice"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-072",
    "lines": 141,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:46:40+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.StableReturns": {
    "commit": null,
