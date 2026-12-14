@@ -1755,17 +1755,17 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Frame": {
-   "commit": null,
+   "commit": "b403c2feb57eefab0961ae55c7d48a823e7a15e0",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Normed.Module.ProductCoordinates",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Rotation"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-084",
    "lines": 135,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:50:49+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Horizontal": {
    "commit": null,
