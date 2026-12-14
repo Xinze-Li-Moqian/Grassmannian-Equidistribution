@@ -71,3 +71,4 @@ Provider `GrassmannianYangyang.Provider.analyticLocal` in `formalization_Yangyan
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_40dcd2d61c14 | scope: statement | verdict: pass | campaign/reviews/fourier-wavefront-statement-v1.md
+- 2026-12-14 | reviewer: ctx_fe6e621ee994 | scope: acceptance | verdict: pass | campaign/reviews/fourier-wf-local-acceptance-v1.md
