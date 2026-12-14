@@ -1337,7 +1337,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.StableSequences": {
-   "commit": null,
+   "commit": "699ffaec24e17a518a80655fd9951e4a28711620",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.StableManifold.Continuation",
     "GrassmannianEquidistribution.Dynamics.StableManifold.Linearization"
@@ -1346,8 +1346,8 @@
    "holder": "Lead 6",
    "id": "MIG-128",
    "lines": 61,
-   "since": "2026-12-14T16:57:59+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:58:16+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Tangent": {
    "commit": null,
@@ -1448,11 +1448,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.FamilySpray"
    ],
    "depth": 3,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-129",
    "lines": 41,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:58:14+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.FamilySpray": {
    "commit": "098738b52887f922ed216a3e7c6ab69634e86c00",
