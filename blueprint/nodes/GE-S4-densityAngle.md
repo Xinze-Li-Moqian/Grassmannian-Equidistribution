@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.liouvilleCrossingDensity
+lean_module: GrassmannianYangyang.Frozen.Paper.LiouvilleCrossingDensity
 ---
 
 # GE-S4-densityAngle: Crofton density
@@ -70,7 +72,7 @@ Use [GE-S4-lift](GE-S4-lift.md), [GE-S2-liouville](GE-S2-liouville.md) for this 
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate counts transverse hits by parameter pairs. A unit tangent and an orthogonal unit normal along the arc label each hit by its oriented angle. Folding angles modulo π gives the unoriented law. On a complete first geodesic the second clause gives the extended mass on any Borel arclength restriction, using the same actual linked crossing predicate as GE-S4-actual.
 
 ## Open issues
 

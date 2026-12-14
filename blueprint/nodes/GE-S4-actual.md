@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.actualCrossingIntersection
+lean_module: GrassmannianYangyang.Frozen.Paper.ActualCrossingIntersection
 ---
 
 # GE-S4-actual: Pairing via actual crossing domains
@@ -52,7 +54,7 @@ Use [GE-S4-domain](GE-S4-domain.md), [GE-S4-linked](GE-S4-linked.md), [GE-S4-rad
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate uses the chosen oriented transverse laws and their measurable endpoint maps. The measurable crossing set restricts both paths to actual lifted geodesics whose endpoint maps give their genuine endpoints, requires the frozen linked predicate, and restricts the common point to a Borel section of the cover. The equality is in the frozen extended nonnegative intersection range.
 
 ## Open issues
 
