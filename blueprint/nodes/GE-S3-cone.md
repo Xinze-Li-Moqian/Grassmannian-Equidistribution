@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.cone
 lean_module: GrassmannianYangyang.Frozen.Paper.Cone
 lean_fingerprint: n1:000000001d746130
+provider_target: GrassmannianYangyang.Provider.cone
+provider_module: GrassmannianYangyang.Provider.Paper.Cone
+layer: paper
 ---
 
 # GE-S3-cone: Negative cone exclusion
@@ -60,10 +63,10 @@ Justification: For a given ξ with negative angular component choose δ strictly
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
-
-- Import `GrassmannianEquidistribution.Microlocal.analytic_estimate_of_positive_modes` from `formalization/GrassmannianEquidistribution/Analysis/Fourier/Angular/PositiveModes.lean:76` at `836d63c`.
-- Import `GrassmannianEquidistribution.Microlocal.HasPositiveAngularExpansion.nonneg_of_mem_chartAnalyticWaveFrontSet` from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/Angular.lean:23` at `836d63c`.
+- `GrassmannianYangyang.Provider.cone` in `GrassmannianYangyang.Provider.Paper.Cone` adapts the separated-mode estimates in the original `Analysis/Fourier/Angular/PositiveModes.lean` and `Analysis/Distribution/WaveFrontSet/Angular.lean`.
+- Steps 1–2 use the fixed chart pushforward density, the accepted angular cutoffs, and two directional integrations by parts to obtain a locally uniform order-two bound.
+- Steps 3–4 separate the phase, estimate the zeroth and highest cutoff derivatives, and sum on a closed negative cone.
+- Step 5 constructs the uniformly supported localized sequence and applies the accepted analytic-direction criterion.
 
 ## Open issues
 
