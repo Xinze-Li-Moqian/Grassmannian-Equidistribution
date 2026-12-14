@@ -52,10 +52,11 @@ unit sphere bundle. The box uses signed unit-speed flow time and no
 orientation of M. The endpoint current and folding of the two oriented
 contributions belong to [GE-S4-densityAngle](GE-S4-densityAngle.md).
 
-The normalization is the one in [GE-D4-mass](GE-D4-mass.md). The Liouville
-probability mixes dA_g/A_g with the uniform angular probability dθ/(2π).
-Multiplying by A_g leaves dA_g dθ/(2π). The crossing Jacobian contributes
-|sin θ| to one oriented strip.
+The normalization is the one in [GE-D4-mass](GE-D4-mass.md). Write dA_g for
+the Riemannian area measure given by [GE-D1-area](GE-D1-area.md), and A_g for
+its total mass. The Liouville probability mixes dA_g/A_g with the uniform
+angular probability dθ/(2π). Multiplying by A_g leaves dA_g dθ/(2π). The
+crossing Jacobian contributes |sin θ| to one oriented strip.
 
 ## Proof
 
@@ -70,6 +71,10 @@ first projection of `endpointCurrent`. The vectors T and N use the parent
 statement's tangent-map and orthogonality equalities in `UnitSphere g`.
 Injectivity is on the full box. The conclusion includes measurability of the
 image of each Borel rectangle in it.
+
+Lean extends σ by an arbitrary phase outside Q so the image can use an
+ordinary product of ambient sets. The formula for σ and every box in the
+conclusion use only points in Q.
 
 The open box is Polish as an open subset of Euclidean three-space. The
 target is Polish as a closed incidence subtype of the open disk times the
