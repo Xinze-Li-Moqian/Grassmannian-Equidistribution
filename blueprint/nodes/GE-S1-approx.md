@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.approximatePeriodicMarks
 lean_module: GrassmannianYangyang.Frozen.Paper.ApproximatePeriodicMarks
 lean_fingerprint: n1:000000001a79a971
+provider_target: GrassmannianYangyang.Provider.approximatePeriodicMarks
+provider_module: GrassmannianYangyang.Provider.Paper.ApproximatePeriodicMarks
+layer: paper
 ---
 
 # GE-S1-approx: Approximation by periodic marks
@@ -50,11 +53,9 @@ Justification: Choose a compatible distance on the Hausdorff second-countable ta
 
 ## Lean correspondence
 
-Partial. The cited declarations cover ingredients only.
+`GrassmannianYangyang.Provider.approximatePeriodicMarks` uses complete metrizability from `GrassmannianYangyang.smoothBaire` and the sequence characterization of closure to choose the nearby metrics. It adapts the original closing argument's normalization through the frozen radial map. The normalized vector now lies on each nearby metric's unit sphere, and continuity of normalization at the original vector gives convergence in the total tangent bundle.
 
-- Adapt `GrassmannianEquidistribution.SmoothMetric.exists_normalization` from `formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Rescaling.lean:31` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.SmoothMetric.dense_periodic_rescale` from `formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Rescaling.lean:51` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.closing_of_dense_periodic_metrics` from `formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Proof.lean:29` at `836d63c`.
+For the periodic marks the proof takes preimages of ambient metric balls of radius $1/(n+1)$ in the varying unit spheres. Density supplies a periodic point in each preimage and a positive return time. The triangle inequality bounds the ambient distance to the original mark by the radius plus the distance from the radially transported mark. The return identities hold at the selected metrics and times.
 
 ## Open issues
 
