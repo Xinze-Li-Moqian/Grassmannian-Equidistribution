@@ -60,6 +60,15 @@ pathspec. `record` refuses a coordinator decision whose summary mentions "owner"
 15. Freeze each node of a batched statement review as soon as its own verdict is PASS; return only failed or disputed
     nodes (owner msg_a76c360d9444). Reviewers publish per-node verdicts, incrementally for big batches.
 
+16. Automatic freezes live (msg_608e49ddfaeb) and automatic promotions/acceptances live (msg_f5e693281bfe): intake runs
+    freeze-due / advance-due. Coordinator keeps constitutional nodes, failed/disputed/stale reviews, doubts, interface changes.
+17. Up to 4 concurrent statement-review batches (msg_5649a4be29dc); if 15-min load > 12 at two consecutive checks drop to 2
+    and tell the relay.
+18. Lead pause rule (msg_4d26d5da9a5d): 15-min load > 12 at two consecutive checks -> pause one lead at a safe point (never
+    currents, never one closing out; dynamics before conclusion); resume below 8; record and tell the relay.
+19. Milestone audits: relay runs CRC via the CRC assistant (ctx_c57d8c9165bd); coordinator verifies the manifest sha256 and
+    commits exactly its files (first: 20261213T2340Z-9b63d6d6, d7742ca85, statuses re-applied 1ec59a092 after checker fix).
+
 ## Live sessions (paper Run unless stated)
 | Role | Dispatch (latest) | Own Run | State |
 | --- | --- | --- | --- |
@@ -73,16 +82,15 @@ pathspec. `record` refuses a coordinator decision whose summary mentions "owner"
 | math_orchestrator (codex astra medium) | ctx_ff696098b8fe (follow-up of ctx_b536b02f1f08) | - | Lean statement drafts, fourier first. Still holds GE-D2-mode, GE-D2-wave, GE-S5-prime claims from the 021e731b6..4d9d084b7 revisions. |
 Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9d9, ctx_7ba8cbfaea66 (coordinator assistant).
 
-## Pending
-0. Since the last rewrite: jacobi index and transport, measures (all 10), conclusion four, GE-S2-covector/L2.5 accepted or formalized; GE-S2-period formalized; GE-D2-return, GE-D2-KS, GE-S6-hopfIndex frozen; GE-S6-Hopf sketched; GE-X-symplecticReturn FAIL -> Option B (split flow box); GE-D2-jet FAIL (with dynamics lead). Orchestrator revisions all decided (fixes landed ee31678f8).
-1. Orchestrator revisions 086c18e61..4d9d084b7 (12 commits, 29 nodes): read-only subagent checks running; decide, append to
-   campaign/reviews/orchestrator-drafts-adoption.md (021e731b6 already adopted), release GE-D2-mode/wave and GE-S5-prime claims.
-2. Acceptance reports as they arrive: jacobi index (GE-D2-index, GE-L2.3, GE-L2.4), measures (9 nodes), conclusion (four).
-3. Freezes on statement-review PASS: GE-S6-hopfIndex; dynamics GE-S2-period, GE-D2-return and the two external stubs.
-4. Fifth lead (owner msg_4796ecbd79d3, recorded 2fef35c9b): at each task boundary check `uptime` and
-   `memory_pressure | tail -1`; when the 15-min load stays < 8 and memory free > 40%, raise max_leads to 5 and launch the
-   next package by the owner order currents, selection, angular (msg_d1d4b4da8e22; overrides readiness order; the jacobi
-   slot passes the same way) with --keep-open, rotation, intake; tell the relay.
-   At 18:17 EST: load 15-min 10.09, memory free 54%, so not yet.
-5. Later: GE-S5-smoothReturn and the seven special literature children when those packages are staffed.
-
+## Pending (rewritten 19:10 EST)
+- Reviews running: angular ctx_534e4deb1cf6 (5 nodes at 05059b978f31; GE-S4-bigon FAIL -> assistant revises, relaunch on
+  receipt); density ctx_630f15fb4d26 (7 nodes at 42e3c8bed; GE-S3-sequences held for the orchestrator's saddle narrowing,
+  next density batch); currents lead's own review ctx_eefd31081690.
+- Assistant (ctx_8faa6c2760cb) next candidate: GE-D5-conformal + GE-S1-generic (block conclusion GE-S6-flat, GE-S6-C);
+  then the remaining ~45 candidates in dependency order. Launch each review on receipt, up to 4 at once.
+- Orchestrator ctx_ff696098b8fe: GE-S3-sequences narrowing, then Drafts/INDEX.md coordinate conventions.
+- Jacobi lead closed out and released (63633b0c9). Leads now: currents, conclusion, dynamics (3 of 4 slots).
+  A freed slot can be filled without the load rule; next by owner order (selection and angular are covered by the assistant).
+- Fifth lead / pause: check `uptime` at each boundary. 19:03 load 7.98 / 9.87 / 11.36.
+- Done this stretch: froze GE-X-symplecticReturn + dynamics wave 3 (605243f2c); accepted GE-S2-covector, GE-L2.5
+  (e8cb4e586); GE-S6-hopfIndex, GE-S6-Hopf formalized cond. (a83926555); currents edges and hopfIndex jacobi edge (497b03cd3).
