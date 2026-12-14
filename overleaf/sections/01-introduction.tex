@@ -13,30 +13,49 @@ In particular,
 \]
 We write $\LiouvilleProb{g}=\Liouville{g}/\Liouville{g}(SM)$ for the Liouville probability.
 
-Let $G_1(M)$ be the bundle of pairs $(x,P)$, where $x\in M$ and $P$ is an unoriented line in $T_xM$. A \emph{$1$-varifold} $V$ on $M$ is a finite Radon measure on $G_1(M)$; we denote by $\|V\|$ its weight measure on $M$, so that $\|V\|(M)$ is the mass of $V$. A closed $g$-geodesic is a unit-speed geodesic $\gamma:\mathbb R/T\mathbb Z\to M$, where $T>0$ need not be the minimal period. The $1$-varifold $V_\gamma$ is the push-forward of $\dd t$ by $t\mapsto(\gamma(t),[\dot\gamma(t)])$, that is,
+\begin{definition}[Varifolds of closed geodesics]\label{def:varifold}
+Let $G_1(M)$ be the bundle of pairs $(x,P)$, where $x\in M$ and $P$ is an unoriented line in $T_xM$. A \emph{$1$-varifold} $V$ on $M$ is a finite Radon measure on $G_1(M)$; we denote by $\|V\|$ its weight measure on $M$, so that $\|V\|(M)$ is the mass of $V$.
+
+A closed $g$-geodesic is a unit-speed geodesic $\gamma:\mathbb R/T\mathbb Z\to M$, where $T>0$ need not be the minimal period. It induces the $1$-varifold $V_\gamma$, the push-forward of $\dd t$ by $t\mapsto(\gamma(t),[\dot\gamma(t)])$:
 \begin{equation}\label{eq:varifold}
   V_\gamma(H)=\int_{\mathbb R/T\mathbb Z} H\bigl(\gamma(t),[\dot\gamma(t)]\bigr)\,\dd t,
   \qquad H\in C(G_1(M)),
 \end{equation}
 where $[v]$ denotes the line spanned by $v$. Its mass $\|V_\gamma\|(M)=T$ is the length of $\gamma$, counted with multiplicity.
+\end{definition}
 
-Thus $V_\gamma$ is in general not the varifold induced by the image $|\gamma|=\gamma(\mathbb R/T\mathbb Z)$ with multiplicity one: if $\gamma$ goes $k$ times around a prime closed geodesic, then $V_\gamma$ is $k$ times that varifold. 
+Thus $V_\gamma$ is in general not the varifold induced by the image $|\gamma|=\gamma(\mathbb R/T\mathbb Z)$ with multiplicity one: if $\gamma$ goes $k$ times around a prime closed geodesic, then $V_\gamma$ is $k$ times that varifold.
 
-Let $\Lambda_g$ be the $1$-varifold defined, for every $H\in C(G_1(M))$, by
+\begin{definition}[Symmetrized tangent lift]\label{def:lift}
+Let $R(x,v)=(x,-v)$ be reversal on $SM$ and $\pi(x,v)=x$ the projection onto $M$. A measure $\mu$ on $SM$ is \emph{reversal-invariant} if $R_*\mu=\mu$. The \emph{symmetrized tangent lift} $\nu_\gamma$ of $\gamma$ is the reversal-invariant lift of $V_\gamma$ to $SM$, given for $f\in C(SM)$ by
+\begin{equation}\label{eq:orbital}
+  \nu_\gamma(f)=V_\gamma(H_f),\qquad
+  H_f(x,[v])=\tfrac12\bigl(f(x,v)+f(R(x,v))\bigr).
+\end{equation}
+\end{definition}
+
+\begin{definition}[Equidistribution]\label{def:equidistribution}
+The \emph{Liouville varifold} $\Lambda_g$ is defined, for every $H\in C(G_1(M))$, by
 \begin{equation}\label{eq:liouville-varifold}
   \Lambda_g(H)=\int_{SM}H(x,[v])\,\dd\LiouvilleProb{g}(x,v)
   =\frac{1}{\Ar{g}}\int_M\frac{1}{\pi}\int_0^{\pi}
      H(x,[v_\theta])\,\dd\theta\,\dd\Ar{g}(x),
 \end{equation}
-where $v_\theta$ is the unit vector of angle $\theta$ in a local orthonormal frame at $x$. Its weight measure is $\|\Lambda_g\|=\dd\Ar{g}/\Ar{g}$, so that $\Lambda_g$ has mass $1$.
+where $v_\theta$ is the unit vector of angle $\theta$ in a local orthonormal frame at $x$. A sequence of closed $g$-geodesics $\{\gamma_j\}_{j=1}^\infty$ is \emph{Grassmannian-equidistributed} if, in the sense of varifolds,
+\begin{equation}\label{eqn:equidistribution}
+  \lim_{N \to \infty} \frac{\sum^N_{j = 1} V_{\gamma_j}}{\sum^N_{j = 1} \|V_{\gamma_j}\|(M)} = \Lambda_g,
+\end{equation}
+and \emph{base-equidistributed} if the weight measures satisfy
+\[
+  \frac{\sum^N_{j = 1} \|V_{\gamma_j}\|}{\sum^N_{j = 1} \|V_{\gamma_j}\|(M)}
+  \rightharpoonup \|\Lambda_g\|=\frac{\dd\Ar{g}}{\Ar{g}}.
+\]
+\end{definition}
 
 The first main result of this paper is the following equidistribution theorem for closed geodesics.
 
 \begin{theorem}[Equidistribution of closed geodesics]\label{thm:main}
-  Let $M$ be a closed smooth surface. There exists a residual set of metrics $\mathcal{R} \subset \Met^\infty(M)$ such that for every $g \in \mathcal{R}$, there exists a sequence of closed geodesics $\{\gamma_j\}_{j=1}^\infty$ satisfying, in the sense of varifolds,
-  \begin{equation}\label{eqn:equidistribution}
-    \lim_{N \to \infty} \frac{\sum^N_{j = 1} V_{\gamma_j}}{\sum^N_{j = 1} \|V_{\gamma_j}\|(M)} = \Lambda_g.
-  \end{equation}
+  Let $M$ be a closed smooth surface. There exists a residual set of metrics $\mathcal{R} \subset \Met^\infty(M)$ such that for every $g \in \mathcal{R}$, there exists a Grassmannian-equidistributed sequence of closed geodesics.
 \end{theorem}
 
 Let $\geoflow{g}{t}: SM \to SM$ be the geodesic flow of $(M,g)$. The $C^\infty$-closing lemma on surfaces is a consequence of Theorem~\ref{thm:main}.
@@ -48,21 +67,6 @@ Let $\geoflow{g}{t}: SM \to SM$ be the geodesic flow of $(M,g)$. The $C^\infty$-
   \end{equation}
 \end{theorem}
 % WRITE HERE — Proof of Theorem 1.2 (cor:closing-lemma).
-
-In the proofs we work on $SM$, where the geodesic flow is defined. Write $R(x,v)=(x,-v)$ for reversal on $SM$ and $\pi(x,v)=x$ for the projection onto $M$. A measure $\mu$ on $SM$ is \emph{reversal-invariant} if $R_*\mu=\mu$. The \emph{symmetrized} tangent lift $\nu_\gamma$ of $\gamma$ is the reversal-invariant lift of $V_\gamma$, given for $f\in C(SM)$ by
-\begin{equation}\label{eq:orbital}
-  \nu_\gamma(f)=V_\gamma(H_f),\qquad
-  H_f(x,[v])=\tfrac12\bigl(f(x,v)+f(R(x,v))\bigr).
-\end{equation}
-
-We call a sequence of closed $g$-geodesics \emph{base-equidistributed}
-if
-\[
-  \frac{\sum^N_{j = 1} \|V_{\gamma_j}\|}{\sum^N_{j = 1} \|V_{\gamma_j}\|(M)}
-  \rightharpoonup \frac{\dd\Ar{g}}{\Ar{g}},
-\]
-and \emph{Grassmannian-equidistributed} if it
-satisfies~\eqref{eqn:equidistribution}.
 
 \begin{definition}[Metrics with and without conjugate points]
 \label{def:regions}
@@ -109,7 +113,7 @@ three conditions.
 There is a residual subset of $\mathcal C$ such that for every metric
 $g$ in this subset, $\mathcal P_g=\{\LiouvilleProb{g}\}$.
 Consequently, for such a metric every base-equidistributed sequence
-of closed geodesics satisfies~\eqref{eqn:equidistribution}.
+of closed geodesics is Grassmannian-equidistributed.
 \end{theorem}
 
 \begin{theorem}\label{thm:individual}
