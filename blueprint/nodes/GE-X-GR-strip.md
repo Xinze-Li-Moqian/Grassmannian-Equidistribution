@@ -57,6 +57,5 @@ No registered signature yet.
 
 ## Open issues
 
-Pending re-check of the parameter convention and the trivial-strip case.
 
 ## Review log

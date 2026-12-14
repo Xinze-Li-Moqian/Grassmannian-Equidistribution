@@ -18,7 +18,7 @@ external: true
 
 ## Statement
 
-For a C^infinity closed connected surface without focal points of genus >1, the quotient flow psi_t on X=T_1M/~ (p.10) has the periodic orbit specification property of p.27 (items 2-3; item 1 not used).
+For a $C^\infty$ closed connected surface without focal points of genus $>1$, the quotient flow $\psi_t$ on $X=T_1M/\sim$ (p. 10) has the periodic orbit specification property of p. 27 (items 2–3, omitting item 1).
 
 This specialization combines [Theorem A](https://arxiv.org/pdf/1703.07455v2#page=3), [Theorem 5.1(i), (iv), (vii)](https://arxiv.org/pdf/1703.07455v2#page=19) and Corollary 6.4 for the [Section 4 quotient](https://arxiv.org/pdf/1703.07455v2#page=10). In [§6.1, p. 26](https://arxiv.org/pdf/1703.07455v2#page=26), the authors write “we have in mind the quotient flow defined in Section 4”.
 

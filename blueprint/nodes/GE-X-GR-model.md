@@ -56,7 +56,7 @@ external: true
 
 ## Conventions
 
-Local product structure in Thm A and 5.1(iv) is not imported as the p.19 predicate. Uniqueness of tau is not asserted. Imported: (a) for nearby x,y the local sets W^cs_eps(psi_tau x) and W^cu_eps(y) meet for some |tau|<=eps; (b) that intersection lies in one psi-orbit, by Lemma 5.9 on the cover X-bar carried to X through Pi for eps below the covering scale.
+Local product structure in Theorems A and 5.1(iv) excludes the uniqueness of $\tau$ in the printed predicate on p. 19. We import two assertions. (a) For nearby $x,y$ the local sets $W^{cs}_\varepsilon(\psi_\tau x)$ and $W^{cu}_\varepsilon(y)$ meet for some $|\tau|\leq\varepsilon$. (b) That intersection lies in one $\psi$-orbit by Lemma 5.9 on the cover $\bar X$, carried to $X$ through $\bar\Pi$ for $\varepsilon$ below the covering scale.
 
 Use the quotient $X=T_1M/∼$ of p. 10, with $χ(θ)=[θ]$ and $ψ_t([θ])=[φ_t(θ)]$. The excerpts of Theorem 5.1 refer to this same flow.
 
