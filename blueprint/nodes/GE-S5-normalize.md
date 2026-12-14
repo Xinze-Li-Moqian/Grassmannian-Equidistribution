@@ -1,7 +1,7 @@
 ---
 id: GE-S5-normalize
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:200-202"
 package: selection
 statement_inputs: [GE-D1-sym, GE-D1-liouville, GE-D4-mass, GE-D2-ref, GE-D1-metric, GE-D1-orbit, GE-D1-sphere, GE-D2-radial, GE-D1-reverse, GE-D1-flow]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.normalizeWeightedOrbits
 lean_module: GrassmannianYangyang.Frozen.Paper.NormalizeWeightedOrbits
+lean_fingerprint: n1:000000006c90add4
 ---
 
 # GE-S5-normalize: Remove the positive weights
