@@ -11,14 +11,14 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Analytic.Growth": {
-   "commit": null,
+   "commit": "baee84baebe182d198b57c784d21c3b2d3ab4d14",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-002",
    "lines": 42,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:18:14+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Analytic.TaylorCriterion": {
    "commit": null,
