@@ -2783,7 +2783,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.Separation": {
-   "commit": null,
+   "commit": "5f53b34d8d8b5d20d785bd55157d6758875fc626",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Fourier.Bump",
     "GrassmannianEquidistribution.Paper.Definitions.Fourier.Transport"
@@ -2792,8 +2792,8 @@
    "holder": "Lead 6",
    "id": "MIG-239",
    "lines": 104,
-   "since": "2026-12-14T17:21:19+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:21:42+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.StrongTransport": {
    "commit": null,
@@ -2809,16 +2809,16 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.AngularIntegral": {
-   "commit": null,
+   "commit": "2ad312f546bab9b4f1d226d9f3a3a255937750b0",
    "deps": [
     "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.LocalModes"
    ],
    "depth": 13,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-240",
    "lines": 104,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:21:42+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.BranchDensity": {
    "commit": null,
