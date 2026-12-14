@@ -2605,14 +2605,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Equidistribution": {
-   "commit": null,
+   "commit": "6d831b09d8b166abd36ac7e54bbc3ab3cca58a8f",
    "deps": [],
    "depth": 0,
    "holder": "Lead 6",
    "id": "MIG-054",
    "lines": 30,
-   "since": "2026-12-14T16:43:33+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:43:54+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.External.Liouville": {
    "commit": null,
@@ -2929,11 +2929,11 @@
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-056",
    "lines": 36,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:43:51+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Topology.TwoSheeted": {
    "commit": null,
