@@ -1,7 +1,7 @@
 ---
 id: GE-S4-diskBoundary
 kind: step
-status: statement-specified
+status: statement-frozen
 source: none
 package: currents
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.poincareDiskBoundary
 lean_module: GrassmannianYangyang.Frozen.Paper.PoincareDiskBoundary
+lean_fingerprint: n1:00000000bcdf0710
 ---
 
 # GE-S4-diskBoundary: Boundary extension of Poincaré disk isometries

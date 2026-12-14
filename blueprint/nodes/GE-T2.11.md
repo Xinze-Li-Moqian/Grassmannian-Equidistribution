@@ -1,7 +1,7 @@
 ---
 id: GE-T2.11
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "§2 Theorem 2.11 · Contreras C(i) p. 764 and pp. 763, 766–770 · thm:generic-dynamics (overleaf/sections/02-preliminaries.tex:318) · overleaf/sections/02-preliminaries.tex:318-329 · paper/sections/02-preliminaries.tex:140-159"
 package: literature
 statement_inputs: [GE-D2-jet, GE-D2-KS, GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalGenericJets
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalGenericJets
+lean_fingerprint: n1:000000001e0d5ad7
 ---
 
 # GE-T2.11: Theorem 2.11 · Contreras C(i) p. 764 and pp. 763, 766–770

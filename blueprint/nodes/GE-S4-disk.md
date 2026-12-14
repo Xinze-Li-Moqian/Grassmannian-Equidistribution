@@ -1,7 +1,7 @@
 ---
 id: GE-S4-disk
 kind: step
-status: statement-specified
+status: statement-frozen
 source: none
 package: currents
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.hyperbolicDiskModel
 lean_module: GrassmannianYangyang.Frozen.Paper.HyperbolicDiskModel
+lean_fingerprint: n1:000000004e2f09dc
 ---
 
 # GE-S4-disk: Poincaré disk model of the complete simply connected hyperbolic surface

@@ -1,7 +1,7 @@
 ---
 id: GE-S3-cross
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:300-304"
 package: density
 statement_inputs: [GE-D2-KS]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.persistentCrossing
 lean_module: GrassmannianYangyang.Frozen.Paper.PersistentCrossing
+lean_fingerprint: n1:00000000e0af5256
 ---
 
 # GE-S3-cross: Persistence on the chosen branches
