@@ -28,15 +28,15 @@ theorem emptyInteriorOfNonnegativeEuler
     interior {g : SmoothMetric B M | NoConjugatePoints g} = ∅ := by
   have hcurv (g : SmoothMetric B M) (hg : NoConjugatePoints g) :
       ∀ x : M, g.scalarCurvature x / 2 = 0 := by
-    obtain ⟨hnonpos, hflat⟩ := hopfCurvature g hg
+    obtain ⟨hnonpos, hflat⟩ := GrassmannianYangyang.hopfCurvature g hg
     apply hflat (le_antisymm hnonpos ?_)
-    rw [gaussBonnet]
+    rw [GrassmannianYangyang.gaussBonnet]
     have hχReal : 0 ≤ (surfaceEuler B M : ℝ) := by exact_mod_cast hχ
     exact mul_nonneg (mul_nonneg (by norm_num) Real.pi_nonneg) hχReal
   apply eq_empty_iff_forall_notMem.mpr
   intro g hg
   have hgFlat := hcurv g (interior_subset hg)
-  obtain ⟨h, hh, x, hx⟩ := existsNonflatMetricInNeighborhood g hgFlat _
+  obtain ⟨h, hh, x, hx⟩ := GrassmannianYangyang.existsNonflatMetricInNeighborhood g hgFlat _
     (isOpen_interior.mem_nhds hg)
   exact hx (hcurv h (interior_subset hh) x)
 
