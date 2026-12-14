@@ -347,16 +347,16 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Symbol": {
-   "commit": null,
+   "commit": "61fac1295f805bdbd8c1acc10be6b1937ba8422d",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Analytic.DerivativeBounds"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-062",
    "lines": 118,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:45:07+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.TransportIdentity": {
    "commit": null,
