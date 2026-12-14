@@ -1,7 +1,7 @@
 ---
 id: GE-S5-continue
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · overleaf/sections/05-selection.tex:19-19 · paper/sections/05-selection.tex:97-104"
 package: selection
 statement_inputs: [GE-D5-class, GE-D2-return, GE-D1-region, GE-D1-metric, GE-D1-orbit, GE-D2-radial, GE-D1-sphere, GE-D1-flow]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.orbitContinuation
 lean_module: GrassmannianYangyang.Frozen.Paper.OrbitContinuation
+lean_fingerprint: n1:0000000083751f06
 ---
 
 # GE-S5-continue: Continuation at a prescribed period
