@@ -1,7 +1,7 @@
 ---
 id: GE-S6-parallel
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§6 rem:torus (overleaf/sections/06-conclusion.tex:16) · paper/sections/06-conclusion.tex:130-134"
 package: special
 statement_inputs: [GE-D1-normal, GE-D1-admissible, GE-D1-angle, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D1-reverse, GE-D1-liouville, GE-D4-chi]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.parallelLaw
 lean_module: GrassmannianYangyang.Frozen.Paper.ParallelLaw
+lean_fingerprint: n1:000000008a095e54
 ---
 
 # GE-S6-parallel: Parallel two-direction measure
