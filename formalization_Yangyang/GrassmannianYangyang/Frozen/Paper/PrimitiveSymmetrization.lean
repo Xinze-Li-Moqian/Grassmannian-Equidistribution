@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
+import GrassmannianYangyang.Provider.Paper.PrimitiveSymmetrization
 
 @[expose] public noncomputable section
 
@@ -35,6 +36,7 @@ theorem primitiveSymmetrization
     symmetrizedOrbit (reversal g) a = symmetrizedOrbit (reversal g) a.primitive ∧
     Measure.MutuallySingular (symmetrizedOrbit (reversal g) a : Measure S) m₀ ∧
     ∀ b : MarkedOrbit g, b.point ∈ (Φ).orbit a.point ∨ b.point ∈ (Φ).orbit (reversal g a.point) →
-      symmetrizedOrbit (reversal g) b = symmetrizedOrbit (reversal g) a := by sorry
+      symmetrizedOrbit (reversal g) b = symmetrizedOrbit (reversal g) a :=
+  Provider.primitiveSymmetrization g a
 
 end GrassmannianYangyang
