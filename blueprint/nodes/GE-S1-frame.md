@@ -65,3 +65,4 @@ The provider proves the normalized half-turn identities and open-set positivity 
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_7f92fae9ca38 | scope: statement | verdict: pass | campaign/reviews/main-lineapplications-statement-v1.md
+- 2026-12-14 | reviewer: ctx_a214ef3a1add | scope: acceptance | verdict: pass | campaign/reviews/main-frame-acceptance-v1.md
