@@ -2705,7 +2705,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section02.Lemma_2_5.FirstIntegral": {
-   "commit": null,
+   "commit": "63d82a0000d1231add29ec6c2743fb4fdf9954b6",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.FirstIntegral",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation",
@@ -2715,8 +2715,8 @@
    "holder": "Statement lead",
    "id": "MIG-219",
    "lines": 96,
-   "since": "2026-12-14T17:17:50+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:18:11+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section02.Lemma_2_6.Generator": {
    "commit": null,
@@ -2901,7 +2901,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_5.TransverseDisk": {
-   "commit": null,
+   "commit": "0a2058252ae29806d4ccf8c9c1f015f873dcc1dd",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.TransverseFrame",
     "GrassmannianEquidistribution.Dynamics.StableManifold.Existence",
@@ -2909,11 +2909,11 @@
     "GrassmannianEquidistribution.Paper.Section03.Proposition_3_5.RadialFamily"
    ],
    "depth": 9,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-220",
    "lines": 59,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:18:11+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Topology.Covering.Loop": {
    "commit": "c19cd33534f4e32d5cfa0088e1ed25bed13a79d0",
