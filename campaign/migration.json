@@ -1194,18 +1194,18 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Homoclinic": {
-   "commit": null,
+   "commit": "0c674880e1c4c0328916bf2a882bb00ae58b62cb",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.StableManifold.BranchExistence",
     "GrassmannianEquidistribution.Dynamics.StableManifold.Crossing",
     "GrassmannianEquidistribution.Dynamics.StableManifold.Reverse"
    ],
    "depth": 12,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-234",
    "lines": 95,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:20:29+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Linearization": {
    "commit": "4e8054ef3a2c3a89cd4ab635380147620d23afea",
@@ -2341,11 +2341,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Fourier.Functional"
    ],
    "depth": 11,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-233",
    "lines": 87,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:20:12+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Fourier.Tests": {
    "commit": "a9400760c645f89a90b8ccfc86a7881b0d65e0df",
