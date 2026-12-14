@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Paper.GenericJets
 public import GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers
+import GrassmannianYangyang.Provider.Paper.AnnularScaling
 
 @[expose] public noncomputable section
 
@@ -26,6 +27,7 @@ theorem annularScaling
       ∀ p : Plane, p.2 ∈ J → ‖G p - H p‖ + ‖fderiv ℝ G p - fderiv ℝ H p‖ ≤ r
     ∀ l r : ℝ, 0 < l → l ≤ r → ∃ C : ℝ, 0 < C ∧
       ∀ᶠ q : ℕ in atTop, ∃ G : Plane → Plane, lift q (Icc l r) G ∧
-        close G (fun p ↦ (p.1+a+b*p.2/q,p.2)) (Icc l r) (C/(q*√q)) := by sorry
+        close G (fun p ↦ (p.1+a+b*p.2/q,p.2)) (Icc l r) (C/(q*√q)) :=
+  Provider.annularScaling F a b D hd hz hb ha hj hs
 
 end GrassmannianYangyang
