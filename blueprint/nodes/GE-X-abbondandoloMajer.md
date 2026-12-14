@@ -1,7 +1,7 @@
 ---
 id: GE-X-abbondandoloMajer
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "Abbondandolo–Majer Thm. 3.1, arXiv math/0506292v2 pp. 9–10 · paper/sections/03-conjugate-points.tex:176-181"
 package: literature
 statement_inputs: []
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalStableGraph
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalStableGraph
+lean_fingerprint: n1:0000000065dbeee7
 ---
 
 # GE-X-abbondandoloMajer: Abbondandolo–Majer Thm. 3.1, arXiv math/0506292v2 pp. 9–10
