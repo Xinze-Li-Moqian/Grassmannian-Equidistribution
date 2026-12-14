@@ -11,6 +11,7 @@ public import GrassmannianYangyang.Frozen.Geometry.LineProjection
 public import GrassmannianYangyang.Frozen.Geometry.LineProbability
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.AreaProbability
+import GrassmannianYangyang.Provider.Paper.Theorem13
 
 @[expose] public noncomputable section
 
@@ -35,6 +36,7 @@ theorem theorem13
       admissible g.val = {liouville g.val} ∧
         ∀ γ : ℕ → MarkedOrbit g.val,
           ProjectedEquidistributed γ (baseProjection g.val) (areaProbability g.val) →
-          ProjectedEquidistributed γ (lineProjection g.val) (lineProbability g.val) := by sorry
+          ProjectedEquidistributed γ (lineProjection g.val) (lineProbability g.val) :=
+  Provider.theorem13
 
 end GrassmannianYangyang
