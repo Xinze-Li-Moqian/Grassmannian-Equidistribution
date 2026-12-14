@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: generalized
 ml: []
+lean_target: GrassmannianYangyang.periodicJacobi
+lean_module: GrassmannianYangyang.Frozen.Paper.PeriodicJacobi
 ---
 
 # GE-S5-periodicJacobi: Fixed marked return data give a periodic normal Jacobi field

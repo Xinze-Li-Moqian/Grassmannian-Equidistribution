@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: generalized
 ml: []
+lean_target: GrassmannianYangyang.bumpIndex
+lean_module: GrassmannianYangyang.Frozen.Paper.BumpIndex
 ---
 
 # GE-S5-bumpIndex: Strictly negative periodic index after increasing curvature

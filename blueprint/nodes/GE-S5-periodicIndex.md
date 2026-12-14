@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: generalized
 ml: []
+lean_target: GrassmannianYangyang.periodicIndex
+lean_module: GrassmannianYangyang.Frozen.Paper.PeriodicIndex
 ---
 
 # GE-S5-periodicIndex: Length second variation for a periodic normal field
