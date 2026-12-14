@@ -1806,16 +1806,16 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.JointAction": {
-   "commit": null,
+   "commit": "a1e04f56280d2480bac6bccf8d37a5639aeacaa0",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation"
    ],
    "depth": 9,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-216",
    "lines": 54,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:17:27+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Motion": {
    "commit": null,
