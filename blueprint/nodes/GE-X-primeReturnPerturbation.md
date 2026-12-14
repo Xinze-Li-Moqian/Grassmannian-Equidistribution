@@ -51,3 +51,4 @@ The external target is the C² product-of-balls assertion of Corollary 4.2. The 
 - [note] Replace the current edge from GE-S5-prime with GE-S5-smoothReturn when the internal helper is created. The C² result supplies no smooth-neighborhood estimate.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_1a861a7d3a9e | scope: statement | verdict: pass | campaign/reviews/literature-eight-statement-v1.md

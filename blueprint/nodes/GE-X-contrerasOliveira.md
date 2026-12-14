@@ -81,3 +81,4 @@ def External.ContrerasOliveira : Prop :=
 Theorem A does not specify a minimal differentiability class. The Cʳ residuality statement preceding it is separate. Use smooth metrics here.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_1a861a7d3a9e | scope: statement | verdict: pass | campaign/reviews/literature-eight-statement-v1.md

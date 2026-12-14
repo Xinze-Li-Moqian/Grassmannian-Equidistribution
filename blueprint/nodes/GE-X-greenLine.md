@@ -77,3 +77,4 @@ def GreenLine : Prop :=
 The construction is unnumbered. The PDF describes equivariance by pushing the spaces along the flow. It can also be checked directly from Dᵥφₛ Gₜ(v)=G_{t−s}(φₛv) for t≠0,s and passage to the limit.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_1a861a7d3a9e | scope: statement | verdict: pass | campaign/reviews/literature-eight-statement-v1.md

@@ -67,3 +67,4 @@ def External.AbbondandoloMajer : Prop :=
 None concerning the cited statement. The project application remains to be verified separately.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_1a861a7d3a9e | scope: statement | verdict: pass | campaign/reviews/literature-eight-statement-v1.md

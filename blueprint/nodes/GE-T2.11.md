@@ -77,3 +77,4 @@ def External.Contreras : Prop :=
 - [note] For a C⁴ metric the return need only be C³. Use its 3-jet directly. For higher regularity the projection on p. 768 discards higher orders. The smooth topology case is explicit on p. 764.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_1a861a7d3a9e | scope: statement | verdict: fail | campaign/reviews/literature-eight-statement-v1.md
