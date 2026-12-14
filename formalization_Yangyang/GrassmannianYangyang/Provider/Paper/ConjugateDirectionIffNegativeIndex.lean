@@ -4,7 +4,7 @@ public import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 public import GrassmannianYangyang.Frozen.Paper.NormalIndex
 
 import GrassmannianYangyang.Frozen.Paper.MorseIndex
-import GrassmannianEquidistribution.Paper.Section02.Lemma_2_3.Segment
+import GrassmannianYangyang.Library.Jacobi.Segment
 
 /-!
 Adapted from the complete-line argument of the strict library's

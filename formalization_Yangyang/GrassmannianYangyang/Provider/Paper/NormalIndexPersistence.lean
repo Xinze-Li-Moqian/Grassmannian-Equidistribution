@@ -3,8 +3,8 @@ module
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Paper.NormalIndex
-import GrassmannianEquidistribution.Paper.Section02.Lemma_2_3.Persistence
-import GrassmannianEquidistribution.Paper.Section02.Lemma_2_3.Invariance
+import GrassmannianYangyang.Library.Jacobi.Persistence
+import GrassmannianYangyang.Library.Jacobi.Invariance
 
 @[expose] public noncomputable section
 
