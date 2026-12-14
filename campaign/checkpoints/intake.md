@@ -119,6 +119,7 @@
 - Processed `msg_3e8ee0027fed` (`selection interface_change` for `GE-S5-normalize, GE-S5-continue, GE-P5.3`): `check-receipt` `2/2 ok` on worker reports at `f2aac94ad656`; queued #8 and forwarded to coordinator.
 - Processed `msg_ced623e07e46` (owner decision: run `advance-due --apply` on reviewer `final_result` & statement/acceptance PASS): `advance-due --apply` blocked by `campaign/advance-due.lock` (PID 14117 `freeze-due --apply`); dry run showed 5 density nodes due; replied to owner (`msg_24136b6d91d9`).
 - Processed `msg_88cfb3e3a4e3` (`currents-mass-minimization-statement-v1` PASS x2 for `GE-D4-mass, GE-S4-min` at `497b03cd36c8`): `check-receipt` `6/0/2` + both `.lake/logs/` verified, `shasum -a 256` verified (`b9fd7c39...`); queued #6 and forwarded to coordinator and review assistant.
+- Processed `msg_882a6bf18dff` (`selection-expansion-v1` PASS x3 for `GE-S5-distinct, GE-S5-residual, GE-S5-move` at `442c296bfb5a`): `check-receipt` `3/3 ok`, `shasum -a 256` verified (`544b9c6f...`), `advance-due --apply` hit `advance-due.lock`; queued #7 and forwarded to coordinator and review assistant.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
