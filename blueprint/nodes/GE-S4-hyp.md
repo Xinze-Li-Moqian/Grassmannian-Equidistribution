@@ -1,7 +1,7 @@
 ---
 id: GE-S4-hyp
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:3-6 · paper/sections/04-currents.tex:9-13"
 package: currents
 statement_inputs: [GE-D4-chi, GE-D1-metric]
@@ -13,6 +13,7 @@ variant: source
 ml: [Bundle.ContMDiffRiemannianMetric.exists_hyperbolicMetric_metric_eq_rescale]
 lean_target: GrassmannianYangyang.auxiliaryHyperbolicModel
 lean_module: GrassmannianYangyang.Frozen.Paper.AuxiliaryHyperbolicModel
+lean_fingerprint: n1:000000002fe19901
 ---
 
 # GE-S4-hyp: Auxiliary hyperbolic model
