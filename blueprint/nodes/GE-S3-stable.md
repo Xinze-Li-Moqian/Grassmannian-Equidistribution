@@ -69,3 +69,4 @@ The symplectic input supplies a smooth transverse section. Transfer the linear r
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_c76aff2037d2 | scope: statement | verdict: pass | campaign/reviews/analytic-bridges-statement-v1.md
+- 2026-12-14 | reviewer: ctx_f5b74c2fafc8 | scope: expansion | verdict: pass | campaign/reviews/analytic-stable-expansion-v1.md
