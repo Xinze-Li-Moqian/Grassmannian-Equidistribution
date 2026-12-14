@@ -1,7 +1,7 @@
 ---
 id: GE-D2-jet
 kind: definition
-status: statement-frozen
+status: formalized
 source: "§2 thm:generic-dynamics (overleaf/sections/02-preliminaries.tex:318) · overleaf/sections/02-preliminaries.tex:318-329 · paper/sections/02-preliminaries.tex:148-159 · paper/sections/02-preliminaries.tex:183-188"
 package: dynamics
 statement_inputs: [GE-D2-return, GE-D1-metric]

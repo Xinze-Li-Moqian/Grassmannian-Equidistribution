@@ -1,7 +1,7 @@
 ---
 id: GE-D2-KS
 kind: definition
-status: statement-frozen
+status: formalized
 source: "§2 sec:dynamics (overleaf/sections/02-preliminaries.tex:297) · overleaf/sections/02-preliminaries.tex:307-316 · paper/sections/02-preliminaries.tex:140-166"
 package: dynamics
 statement_inputs: [GE-D2-return, GE-D1-flow, GE-D1-metric]

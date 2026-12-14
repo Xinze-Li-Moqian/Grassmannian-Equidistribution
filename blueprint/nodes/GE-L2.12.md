@@ -1,7 +1,7 @@
 ---
 id: GE-L2.12
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "§2 lem:kupka-smale (overleaf/sections/02-preliminaries.tex:331) · overleaf/sections/02-preliminaries.tex:331-335 · paper/sections/02-preliminaries.tex:148-166"
 package: dynamics
 statement_inputs: [GE-D2-KS, GE-D2-jet, GE-D1-metric, GE-D1-orbit]

@@ -3,6 +3,7 @@ module
 public import Mathlib.Analysis.Complex.Basic
 public import Mathlib.Analysis.SpecialFunctions.Arsinh
 public import Mathlib.Topology.Homeomorph.Defs
+import GrassmannianYangyang.Provider.Paper.PoincareDiskBoundary
 
 public noncomputable section
 
@@ -31,6 +32,7 @@ theorem poincareDiskBoundary {Γ : Type u} [Group Γ] :
         (∀ a : Γ, extendsToClosedDisk (action a) (extension.1 a)) ∧
         ∀ (a : Γ) (z : circle),
           (extension.1 a ⟨z.val, Metric.sphere_subset_closedBall z.property⟩).val =
-            (extension.2 a z).val := by sorry
+            (extension.2 a z).val :=
+  Provider.poincareDiskBoundary
 
 end GrassmannianYangyang

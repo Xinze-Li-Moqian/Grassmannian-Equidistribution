@@ -1,7 +1,7 @@
 ---
 id: GE-S2-cross
 kind: step
-status: statement-frozen
+status: formalized
 source: "§2 thm:homoclinic (overleaf/sections/02-preliminaries.tex:350) · overleaf/sections/02-preliminaries.tex:356-358 · paper/sections/02-preliminaries.tex:161-166 · paper/sections/03-conjugate-points.tex:261-265"
 package: dynamics
 statement_inputs: [GE-D2-KS, GE-D1-metric, GE-D1-orbit]
