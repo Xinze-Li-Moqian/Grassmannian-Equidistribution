@@ -34,29 +34,42 @@ See [GE-D4-L](GE-D4-L.md), [GE-D4-push](GE-D4-push.md), [GE-D1-area](GE-D1-area.
 
 ## Proof
 
-Outline. Choose (w_n,c_n) once for g before fixing any test list. For each m work on its own compact ball in ℝᵐ. At a single interior maximizer for n beyond the simultaneous threshold all m moment equations hold. Take n(m)>n(m−1) above that threshold and use that very maximizer for h_m. The weighted symmetrized full-period law then has endpoint current w_{n(m)}c_{n(m)} on the original E with multiplicity unchanged (paper/sections/05-selection.tex:127–139,158–193).
+Outline. Fix a countable uniformly dense family $\{\phi_j\}_{j \in \mathbb{N}} \subset C^\infty(M, \mathbb{R})$ with $\phi_0 \equiv 1$ and a decreasing countable neighborhood basis $\{U_m\}_{m \in \mathbb{N}}$ of $g$ inside $\mathcal{O}$ for the $C^\infty$ metric topology. For each $m$, shrink a closed ball $K_m = \overline{B}_{R_m}(0) \subset \mathbb{R}^{m+1}$ so that the conformal family for $(\phi_0, \dots, \phi_m)$ maps $K_m$ into $U_m \subseteq \mathcal{O}$. Using [GE-S5-penalty](GE-S5-penalty.md), [GE-S5-exist](GE-S5-exist.md), and [GE-S5-moments](GE-S5-moments.md) on $K_m$, choose $N_m$ beyond which all $m + 1$ weighted moment errors are strictly less than $1/(m + 1)$ at a common penalty maximizer. Recursively pick strictly increasing indices $i(m) \ge N_m$ and set $h_m$, $a_m$, and $\nu_m$ from the $m$-th stage at index $i(m)$. Then $h_m \in U_m \to g$, $w_{i(m)} c_{i(m)} \to C_g$, [GE-S4-orbit](GE-S4-orbit.md) (scaled by $w_{i(m)} > 0$) identifies the endpoint current $\mathcal{C}_{h_m}(\nu_m) = w_{i(m)} c_{i(m)}$, and the constant test $\phi_0 \equiv 1$ gives uniform mass bounds upgrading convergence on the uniformly dense set $\{\phi_j\}$ to $(\nu_m)_*(\pi_{h_m}) \to \operatorname{area}(g)$ in $\mathrm{FiniteMeasure}(M)$. Source argument: `paper/sections/05-selection.tex:179-193`.
 
-Reference argument (paper/sections/05-selection.tex:179–193).
+### Step 1: Countable uniformly dense smooth tests starting with $1$ and a countable smooth-topology basis at $g$
 
-~~~tex
-Choose a countable uniformly dense family of smooth real tests
-in $C(M)$ starting with $1$. For the first $m$ tests shrink the
-ball so that every metric in it differs from $g$ by less than
-$1/m$ in the first $m$ seminorms defining the smooth topology.
-Choose strictly increasing indices $n(m)$ for which the first $m$
-errors in \eqref{eq:moments} are less than $1/m$. Denote the
-selected metrics by $h_m$, their geodesics by $\gamma_m$ and the
-weighted measures by $\nu_m=w_{n(m)}\nu_{\gamma_m}$.
-Then $h_m\to g$ smoothly. The constant test gives
-$\nu_m(Y)\to A_g$, so uniform density gives convergence on all
-base tests. Together with \eqref{eq:approx-current} we have
-\begin{equation}\label{eq:diagonal}
- \pi_*\nu_m\rightharpoonup dA_g,\qquad
- \mathcal C_{h_m}(\nu_m)=w_{n(m)}c_{n(m)}\longrightarrow C_g .
-\end{equation}
-~~~
+There exist a sequence $\phi : \mathbb{N} \to C^\infty(M, \mathbb{R})$ with $\phi_0 \equiv 1$ whose image is uniformly dense in $C(M, \mathbb{R})$, and a decreasing sequence of open neighborhoods $U_0 \supseteq U_1 \supseteq \cdots$ of $g$ in `SmoothMetric B M` with $U_0 \subseteq \mathcal{O} := \operatorname{interior}\{k \mid \mathrm{NoConjugatePoints}\, k\}$ forming a neighborhood basis of $g$.
 
-Use [GE-S5-moments](GE-S5-moments.md), [GE-S4-orbit](GE-S4-orbit.md), [GE-S5-current](GE-S5-current.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:179-193.
+Justification: Because $M$ is compact, T2, and second countable, $C(M, \mathbb{R})$ is separable (`TopologicalSpace.SeparableSpace C(M, ℝ)`). Fix a countable dense sequence $(u_k)_{k \in \mathbb{N}}$ in $C(M, \mathbb{R})$. By smooth approximation on compact manifolds (`Continuous.exists_contMDiff_approx`), for every $k, q \in \mathbb{N}$ there exists $v_{k,q} \in C^\infty(M, \mathbb{R})$ with $\sup_{x \in M} |v_{k,q}(x) - u_k(x)| < (q + 1)^{-1}$. Enumerating the countable family $\{v_{k,q}\}_{k,q \in \mathbb{N}}$ and prepending the constant function $\phi_0 \equiv 1$ yields $\phi : \mathbb{N} \to C^\infty(M, \mathbb{R})$ uniformly dense in $C(M, \mathbb{R})$. For the metric topology, because $M$ is compact, `TauCeti.MetricCInfty` (`chartCkTopology ⊤`) is induced by finitely many coordinate charts, each carrying a countable product over derivative orders $k \in \mathbb{N}$ of compact-open uniform-norm topologies on a countable compact exhaustion (`Bundle.ContMDiffRiemannianMetric.chartCkTopology_eq_induced_ofLE`), hence `FirstCountableTopology (SmoothMetric B M)` holds at $g$. Intersecting a countable antitone neighborhood basis at $g$ with the open set $\mathcal{O}$ (`isOpen_interior`) produces $U_0 \supseteq U_1 \supseteq \cdots$ with $g \in U_m \subseteq \mathcal{O}$.
+
+### Step 2: Per-stage conformal ball inside $U_m$ and simultaneous moment threshold $N_m$
+
+For every $m \in \mathbb{N}$, define $f^{(m)} : \operatorname{Fin}(m + 1) \to C^\infty(M, \mathbb{R})$ by $f^{(m)}_j := \phi_j$. There exist $R_m > 0$, a sequence of maximizers $t^{(m)} : \mathbb{N} \to K_m := \overline{B}_{R_m}(0) \subset \mathrm{EuclideanSpace}\,\mathbb{R}\,(\operatorname{Fin}(m + 1))$ with $\operatorname{conformalFamily}(g, f^{(m)}, t^{(m)}_n) \in U_m \subseteq \mathcal{O}$, marked orbits $a^{(m)}_n : \mathrm{MarkedOrbit}(\operatorname{conformalFamily}(g, f^{(m)}, t^{(m)}_n))$ with `Represents ... (δ n) (a^{(m)}_n)`, and an index $N_m \in \mathbb{N}$ such that for all $n \ge N_m$ and all $j : \operatorname{Fin}(m + 1)$,
+$$
+ \left|w_n \int_0^{(a^{(m)}_n).\mathrm{period}} \phi_j\bigl(\pi_{h^{(m)}_n}(\varphi^{h^{(m)}_n}_u((a^{(m)}_n).\mathrm{point}))\bigr)\,du - \int_M \phi_j\,dA_g\right| < \frac{1}{m + 1},
+$$
+where $h^{(m)}_n := \operatorname{conformalFamily}(g, f^{(m)}, t^{(m)}_n)$.
+
+Justification: Fix $m \in \mathbb{N}$. Since $t \mapsto \operatorname{conformalFamily}(g, f^{(m)}, t)$ is continuous into `SmoothMetric B M` and sends $0 \mapsto g \in U_m$ with $U_m$ open, there exists $R_m > 0$ such that $\operatorname{conformalFamily}(g, f^{(m)}, t) \in U_m \subseteq \mathcal{O}$ for every $t \in K_m := \overline{B}_{R_m}(0)$. For every $t \in K_m$, since $g_t := \operatorname{conformalFamily}(g, f^{(m)}, t) \in \mathcal{O}$ has no conjugate points, the unnormalized Liouville measure `unnormalizedLiouville g_t` admits an invariant Radon endpoint current $C_t \in (\mathrm{geodesicCurrents}\,\mathrm{action}).1$ with `liouvilleCurrent g_t p hp C_t.val` (via [GE-S4-radon](GE-S4-radon.md)), and by [GE-S4-crofton](GE-S4-crofton.md) / uniqueness of `currentLength` on closed-curve currents $c_n$, the weighted length function $F^{(m)}_n(t) := w_n \cdot \operatorname{currentLength}(g_t, \dots, c_n, C_t, hC_t)$ is well-defined independently of $C_t$. Note $f^{(m)}_0 = \phi_0 \equiv 1$ supplies `h1`. Applying the existence clause of [GE-S5-penalty](GE-S5-penalty.md) (`penaltyMaximizers`) on $K_m$ selects maximizers $t^{(m)}_n \in K_m$ of $Q^{(m)}_n$ for all $n$. For each $n$, since $\delta_n \neq 1$, [GE-S5-exist](GE-S5-exist.md) (`classMinimizer`) yields a marked orbit $a^{(m)}_n : \mathrm{MarkedOrbit}(h^{(m)}_n)$ with $h^{(m)}_n.\mathrm{represents}\, \delta_n\, a^{(m)}_n$, hence `Represents (h^{(m)}_n) (δ n) (a^{(m)}_n)`. Applying [GE-S5-moments](GE-S5-moments.md) (`simultaneousMoments`) gives convergence of the weighted integral $I^{(m)}_n(j)$ to $\int_M \phi_j\,dA_g$ for every $j : \operatorname{Fin}(m + 1)$. Taking the maximum threshold over the finite set $\operatorname{Fin}(m + 1)$ yields $N_m \in \mathbb{N}$ with all $m + 1$ errors strictly less than $1/(m + 1)$ for every $n \ge N_m$.
+
+### Step 3: Diagonal extraction of strictly increasing $i(m)$, metrics $h_m \to g$, and vague current limit
+
+Define $i : \mathbb{N} \to \mathbb{N}$ recursively by $i(0) := N_0$ and $i(m + 1) := \max(i(m) + 1, N_{m + 1})$, and set $h_m := h^{(m)}_{i(m)} \in U_m \subseteq \mathcal{O}$ and $a_m := a^{(m)}_{i(m)} : \mathrm{MarkedOrbit}(h_m)$. Then `StrictMono i`, $h_m \in \mathcal{O}$ for all $m$, `Tendsto h atTop (𝓝 g)`, and `Tendsto (fun m ↦ ENNReal.ofReal (w (i m)) • (c (i m)).val) atTop (𝓝 Cg.val)`.
+
+Justification: By induction, $i(m) < i(m + 1)$ for all $m$ (`strictMono_nat_of_lt_succ`) and $i(m) \ge N_m$ for all $m$. By Step 2, $h_m \in U_m \subseteq \mathcal{O}$. Because $\{U_m\}$ is an antitone neighborhood basis of $g$ (Step 1) and $h_k \in U_k \subseteq U_m$ for all $k \ge m$, `Tendsto h atTop (𝓝 g)` follows immediately. Since `StrictMono i` implies `Tendsto i atTop atTop` (`StrictMono.tendsto_atTop`), composing the hypothesis `Tendsto (fun n ↦ ENNReal.ofReal (w n) • (c n).val) atTop (𝓝 Cg.val)` with $i$ yields `Tendsto (fun m ↦ ENNReal.ofReal (w (i m)) • (c (i m)).val) atTop (𝓝 Cg.val)`.
+
+### Step 4: Endpoint-current identity via [GE-S4-orbit](GE-S4-orbit.md) and base weak convergence $(\nu_m)_*(\pi_{h_m}) \to \operatorname{area}(g)$
+
+For $\nu_m := \mathrm{Real.toNNReal}(w_{i(m)} \cdot (a_m).\mathrm{period}) \cdot (\mathrm{symmetrizedOrbit}\,(\mathrm{reversal}\, h_m)\, a_m).\mathrm{toFiniteMeasure}$, we have `(endpointCurrent (h m) p hp).2.2 (ν m) (ENNReal.ofReal (w (i m)) • (c (i m)).val)` for all $m$, and `Tendsto (fun m ↦ (ν m).map (baseProjection (h m))) atTop (𝓝 (area g))`.
+
+Justification:
+1. **Endpoint current:** Fix $m$. By Step 2, `Represents (h m) (δ (i m)) (a m)`, and by hypothesis `(closedCurveCurrent g o boundary).1 (δ (i m)) (c (i m)).val`, so `(closedCurveCurrent (h m) o boundary).2 (a m) (c (i m)).val` holds. Applying [GE-S4-orbit](GE-S4-orbit.md) (`GrassmannianYangyang.orbitalCurrent`) at $h_m \in \mathcal{O}$ (`interior_subset`) gives `(endpointCurrent (h m) p hp).2.2 (Real.toNNReal (a m).period • (symmetrizedOrbit (reversal (h m)) (a m)).toFiniteMeasure) (c (i m)).val`. Since $w_{i(m)} > 0$ and $(a_m).\mathrm{period} > 0$, we have $\mathrm{Real.toNNReal}(w_{i(m)} \cdot (a_m).\mathrm{period}) = \mathrm{Real.toNNReal}(w_{i(m)}) \cdot \mathrm{Real.toNNReal}((a_m).\mathrm{period})$. Unfolding `endpointCurrent`, scaling the finite measure $\nu$ and its witnessing transverse measure $\tau$ by the finite positive scalar $\mathrm{ENNReal.ofReal}(w_{i(m)})$ preserves `SigmaFinite`, `lifted`, flow/reversal invariance, and scales `τ.map ends` by $\mathrm{ENNReal.ofReal}(w_{i(m)})$, giving `(endpointCurrent (h m) p hp).2.2 (ν m) (ENNReal.ofReal (w (i m)) • (c (i m)).val)`.
+2. **Base weak convergence:** Since `baseProjection (h m) (reversal (h m) z) = baseProjection (h m) z`, `period_mul_integral_projection` gives for every continuous $F : C(M, \mathbb{R})$,
+$$
+ \int_M F\,d\bigl((\nu_m).\mathrm{map}\,(\mathrm{baseProjection}\, h_m)\bigr)
+  = w_{i(m)} \int_0^{(a_m).\mathrm{period}} F\bigl(\pi_{h_m}(\varphi^{h_m}_u((a_m).\mathrm{point}))\bigr)\,du.
+$$
+   For any fixed $j \in \mathbb{N}$ and all $m \ge j$, $j < m + 1$ and $i(m) \ge N_m$, so Step 2 gives $|\int_M \phi_j\,d((\nu_m)_*\pi_{h_m}) - \int_M \phi_j\,dA_g| < (m + 1)^{-1} \to 0$. At $j = 0$ ($\phi_0 \equiv 1$), this yields $((\nu_m)_*\pi_{h_m}).\mathrm{mass} = \int_M 1\,d((\nu_m)_*\pi_{h_m}) \to (\operatorname{area}\, g).\mathrm{mass}$, so the total masses are uniformly bounded by some $M_0 \ge 0$. Now fix any $F : \mathrm{BoundedContinuousFunction}\, M\, \mathbb{R}$ and $\varepsilon > 0$. By uniform density of $\{\phi_j\}$ (Step 1), pick $j$ with $\sup_{x \in M} |F(x) - \phi_j(x)| < \delta := \varepsilon / (3 (M_0 + (\operatorname{area}\, g).\mathrm{mass} + 1))$. Then for every $m$, $|\int (F - \phi_j)\,d((\nu_m)_*\pi_{h_m})| \le M_0 \delta < \varepsilon / 3$ and $|\int (F - \phi_j)\,dA_g| \le (\operatorname{area}\, g).\mathrm{mass} \cdot \delta < \varepsilon / 3$, while $|\int \phi_j\,d((\nu_m)_*\pi_{h_m}) - \int \phi_j\,dA_g| < \varepsilon / 3$ for all sufficiently large $m$. By the triangle inequality, $\int_M F\,d((\nu_m)_*\pi_{h_m}) \to \int_M F\,dA_g$. By `FiniteMeasure.tendsto_iff_forall_integral_tendsto`, `Tendsto (fun m ↦ (ν m).map (baseProjection (h m))) atTop (𝓝 (area g))`.
 
 ## Lean correspondence
 
