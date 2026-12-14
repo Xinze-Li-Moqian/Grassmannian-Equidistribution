@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.analyticWaveFront
+lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticWaveFront
 ---
 
 # GE-D2-wave: Analytic wavefront convention
@@ -36,6 +38,19 @@ Outline. Definition only. Check the stated convention and its consumer operation
 Definition available in the existing library.
 
 - Import `GrassmannianEquidistribution.Microlocal.IsAnalyticDirection` from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/Basic.lean:57` at `836d63c`.
+
+```lean consumer-uses
+open TopologicalSpace
+open scoped Distributions
+namespace GrassmannianYangyang
+
+variable {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  {Ω : Opens E}
+
+example (u : 𝓓'(Ω, ℂ)) (p ξ : E) : (p, ξ) ∈ analyticWaveFront u ↔
+    p ∈ Ω ∧ ξ ≠ 0 ∧ ¬ GrassmannianEquidistribution.Microlocal.IsAnalyticDirection u p ξ := Iff.rfl
+end GrassmannianYangyang
+```
 
 ## Open issues
 
