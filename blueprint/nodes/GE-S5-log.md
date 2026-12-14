@@ -34,26 +34,53 @@ See [GE-D5-conformal](GE-D5-conformal.md), [GE-D4-length](GE-D4-length.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/05-selection.tex:143–156).
+Outline. Write $g_a := \operatorname{conformalFamily}(g, f, a)$ and $g_t := \operatorname{conformalFamily}(g, f, t)$ inside $\mathcal{O}$, and let $u := \sum_{i=1}^m (t_i - a_i) f_i \in C^\infty(M, \mathbb{R})$ and $K := \sup_{x \in M} |u(x)|$. Using [GE-S5-exist](GE-S5-exist.md) and [GE-S4-crofton](GE-S4-crofton.md), obtain marked closed-geodesic minimizers $\gamma_a, \gamma_t$ in class $\delta$ whose positive periods equal `currentLength` at $g_a, g_t$. Express $g_t = g_a.\mathrm{conformal}(u)$ and $g_a = g_t.\mathrm{conformal}(-u)$, test each minimizer's unit-interval traversal in the other metric using [GE-L5.1](GE-L5.1.md) and the conformal length formula, and take logarithms after multiplying by $b > 0$ so the common factor $b$ cancels. Source argument: `paper/sections/05-selection.tex:143-154`.
 
-~~~tex
-Fix smooth real functions $f_1,\ldots,f_m$ with $f_1=1$. Choose a
-closed ball $B_r$ of positive radius centered at zero in $\mathbb R^m$
-so small that \eqref{eq:conformal-family} lies in $\mathcal O$ on an
-open neighborhood of $B_r$. Convergence in \eqref{eq:length-limit}
-is uniform on this ball. Indeed, compare the lengths of the same
-curve in two metrics and minimize in the class in both directions
-using Lemma~\ref{lem:minimizing}. This gives
-\begin{equation}\label{eq:log-comparison}
- |\log F_n(g_t)-\log F_n(g_a)|
-   \le\left\|\sum_{i=1}^m(t_i-a_i)f_i\right\|_\infty .
-\end{equation}
-Since $F_n(g)\to A_g>0$, we have uniform boundedness and
-equicontinuity, so pointwise convergence on the compact ball is
-uniform.
-~~~
+### Step 1: Identify both current lengths with marked periods of class representatives
 
-Use [GE-L5.1](GE-L5.1.md), [GE-S4-crofton](GE-S4-crofton.md), [GE-S5-exist](GE-S5-exist.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:143-154.
+There exist marked orbits $\gamma_a : \mathrm{MarkedOrbit}\, g_a$ with $g_a.\mathrm{represents}\, \delta\, \gamma_a$ and $\gamma_t : \mathrm{MarkedOrbit}\, g_t$ with $g_t.\mathrm{represents}\, \delta\, \gamma_t$ such that
+$$
+ \operatorname{currentLength}(g_a, \alpha, C_a) = \gamma_a.\mathrm{period} > 0, \qquad
+ \operatorname{currentLength}(g_t, \alpha, C_t) = \gamma_t.\mathrm{period} > 0.
+$$
+
+Justification: Because $\delta \neq 1$, [GE-S5-exist](GE-S5-exist.md) (`GrassmannianYangyang.classMinimizer`) provides marked orbits $\gamma_a : \mathrm{MarkedOrbit}\, g_a$ with $g_a.\mathrm{represents}\, \delta\, \gamma_a$ and $\gamma_t : \mathrm{MarkedOrbit}\, g_t$ with $g_t.\mathrm{represents}\, \delta\, \gamma_t$. By definition of `Represents` (`Or.inl`) and `closedCurveCurrent` (whose class predicate depends only on $\delta$ and `boundary`), the hypothesis `(closedCurveCurrent g o boundary).1 δ α.val` implies both `(closedCurveCurrent g_a o boundary).2 γ_a α.val` and `(closedCurveCurrent g_t o boundary).2 γ_t α.val`. Since $g_a, g_t \in \mathcal{O} \subseteq \{k \mid \mathrm{NoConjugatePoints}\, k\}$, applying [GE-S4-crofton](GE-S4-crofton.md) (`GrassmannianYangyang.crofton`) at $g_a$ with $C_a$ and at $g_t$ with $C_t$ yields `currentLength g_a ... α Ca hCa = γ_a.period` and `currentLength g_t ... α Ct hCt = γ_t.period`, both strictly positive by `MarkedOrbit.period_pos`.
+
+### Step 2: Conformal relation between $g_a$ and $g_t$ and length of a fixed traversal
+
+For $u := \sum_{i=1}^m (t_i - a_i) f_i \in C^\infty(M, \mathbb{R})$ and $K := \sup_{x \in M} |u(x)|$ (finite by compactness of $M$ and continuity of $u$, with $K \ge 0$), we have $g_t = g_a.\mathrm{conformal}(u)$ and $g_a = g_t.\mathrm{conformal}(-u)$. Moreover,
+$$
+ g_t.\mathrm{loopLength}(g_a.\mathrm{traversal}\, \gamma_a) \le \mathrm{ENNReal.ofReal}(\gamma_a.\mathrm{period} \cdot e^K),
+$$
+and symmetrically
+$$
+ g_a.\mathrm{loopLength}(g_t.\mathrm{traversal}\, \gamma_t) \le \mathrm{ENNReal.ofReal}(\gamma_t.\mathrm{period} \cdot e^K).
+$$
+
+Justification: From `conformalFamily` ($g_s = g.\mathrm{conformal}(\sum_i s_i f_i)$ with inner product scaling $e^{2 \sum_i s_i f_i(x)}$) and $e^{2 \sum t_i f_i} = e^{2 u} e^{2 \sum a_i f_i}$, extensionality of `SmoothMetric` gives $g_t = g_a.\mathrm{conformal}(u)$ and $g_a = g_t.\mathrm{conformal}(-u)$. Since $g_a.\mathrm{traversal}\, \gamma_a$ has constant $g_a$-speed $\gamma_a.\mathrm{period}$, the conformal traversal-length identity (adapting `SmoothMetric.conformal_traversal_length`) gives
+$$
+ (g_a.\mathrm{conformal}\, u).\mathrm{loopLength}(g_a.\mathrm{traversal}\, \gamma_a)
+  = \mathrm{ENNReal.ofReal}\!\left(\gamma_a.\mathrm{period} \int_0^1 e^{u(g_a.\mathrm{traversal}\, \gamma_a(s))}\,ds\right).
+$$
+Since $u(x) \le |u(x)| \le K$ for all $x \in M$ (using `le_ciSup` on compact $M$, which is nonempty because $\gamma_a.\mathrm{point}.\mathrm{val}.\mathrm{proj} \in M$), monotonicity of $\exp$ and integration over $[0, 1]$ yields $\int_0^1 e^{u(g_a.\mathrm{traversal}\, \gamma_a(s))}\,ds \le e^K$, hence the first inequality. Repeating with $(g_a, g_t, -u, \gamma_t)$ and noting $|-u(x)| = |u(x)| \le K$ yields the second inequality.
+
+### Step 3: Two-sided minimization via [GE-L5.1](GE-L5.1.md) and logarithmic comparison
+
+For every $b > 0$,
+$$
+ \bigl|\log(b \cdot \operatorname{currentLength}(g_t, \alpha, C_t)) - \log(b \cdot \operatorname{currentLength}(g_a, \alpha, C_a))\bigr| \le K.
+$$
+
+Justification: The smooth traversal $g_a.\mathrm{traversal}\, \gamma_a$ is piecewise $C^1$ on $[0, 1]$ (`IsPiecewiseContMDiffOn.of_contMDiffOn`) and has monodromy $\delta$ by $g_a.\mathrm{represents}\, \delta\, \gamma_a$. Applying [GE-L5.1](GE-L5.1.md) (`GrassmannianYangyang.minimizingPeriod`) to $g_t$, $\gamma_t$, and the competitor $g_a.\mathrm{traversal}\, \gamma_a$ gives
+$$
+ \mathrm{ENNReal.ofReal}(\gamma_t.\mathrm{period}) \le g_t.\mathrm{loopLength}(g_a.\mathrm{traversal}\, \gamma_a) \le \mathrm{ENNReal.ofReal}(\gamma_a.\mathrm{period} \cdot e^K),
+$$
+so $\gamma_t.\mathrm{period} \le \gamma_a.\mathrm{period} \cdot e^K$ because both sides are positive. Symmetrically, testing $g_t.\mathrm{traversal}\, \gamma_t$ in $g_a$ via [GE-L5.1](GE-L5.1.md) gives $\gamma_a.\mathrm{period} \le \gamma_t.\mathrm{period} \cdot e^K$. Multiplying both inequalities by $b > 0$, taking `Real.log` (valid since $b \cdot \gamma_a.\mathrm{period} > 0$ and $b \cdot \gamma_t.\mathrm{period} > 0$), and applying `Real.log_mul` and `Real.log_exp` gives
+$$
+ \log(b \cdot \gamma_t.\mathrm{period}) - \log(b \cdot \gamma_a.\mathrm{period}) \le K \qquad \text{and} \qquad
+ \log(b \cdot \gamma_a.\mathrm{period}) - \log(b \cdot \gamma_t.\mathrm{period}) \le K.
+$$
+Substituting the Step 1 period identities and combining with `abs_le` yields the exact inequality of `GrassmannianYangyang.conformalLogComparison`.
 
 ## Lean correspondence
 

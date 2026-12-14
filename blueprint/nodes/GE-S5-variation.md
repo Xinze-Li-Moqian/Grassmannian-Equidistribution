@@ -36,34 +36,61 @@ See [GE-D5-class](GE-D5-class.md), [GE-D5-conformal](GE-D5-conformal.md), [GE-D4
 
 ## Proof
 
-Outline. Differentiate the length of this smooth family. With V=∂ᵢγ and U the unit tangent, the curve term is ∫₀¹⟨∇ᵤV,U⟩du where u is the loop parameter. Integration by parts gives zero since U is parallel and both fields match at the endpoints. The remaining term is ½∫(∂ᵢgₜ)(U,U)ds. Substitute 2fᵢgₜ. This calculation is local for each c, including powers.
+Outline. Fix $t \in \mathbb{R}^m$ with $g_t := \operatorname{conformalFamily}(g, f, t) \in \mathcal{O}$ and coordinate $i \in \operatorname{Fin} m$, and set $g_s := \operatorname{conformalFamily}(g, f, \operatorname{update}(t, i, t_i + s)) = g_t.\mathrm{conformal}(s \cdot f_i)$. Continue $\gamma$ locally along the ray $s \mapsto g_s$ via [GE-S5-continue](GE-S5-continue.md) to obtain continuous marked orbits $\gamma_s$ representing $\delta$ with $\gamma_0 = \gamma$. Using [GE-S4-crofton](GE-S4-crofton.md) and [GE-S5-exist](GE-S5-exist.md), identify $L(s) = \gamma_s.\mathrm{period}$ and show $\gamma_s$ minimizes `loopLength` in its monodromy class for all small $s$. Sandwich $L(s) - L(0)$ from above by testing the fixed curve $\gamma_0$ in $g_s = g_t.\mathrm{conformal}(s \cdot f_i)$ and from below by testing the continued curve $\gamma_s$ in $g_t = g_s.\mathrm{conformal}(-s \cdot f_i)$ via the conformal traversal-length identity; dividing by $s$ and taking $s \to 0$ (using continuity of $\gamma_s$ and the envelope squeeze) yields $\mathrm{HasDerivAt}\, L\, (\int_0^{\gamma.\mathrm{period}} f_i(\pi(\varphi^{g_t}_u(\gamma.\mathrm{point})))\,du)\, 0$. Source argument: `paper/sections/05-selection.tex:105-116`.
 
-Reference argument (paper/sections/05-selection.tex:97–116).
+### Step 1: Local continuation along the conformal coordinate ray and period identification
 
-~~~tex
-For a closed-curve current $c$ denote its geodesic representative at
-$h\in\mathcal O$ by $\gamma_c(h)$, including multiplicity. Since the
-linearized return has no eigenvalue one, the implicit function theorem
-on a transverse section continues the marked geodesic, using the return
-near the prescribed period even for a power. The orbit and period
-depend continuously on the metric and smoothly in smooth
-finite-dimensional families. The class is locally constant, so
-uniqueness identifies the local branches up to parametrization.
-In the family
-\begin{equation}\label{eq:conformal-family}
- g_t=e^{2\sum_{i=1}^m t_i f_i}g
-\end{equation}
-with smooth real $f_i$ and $g_t\in\mathcal O$, the first variation is
-\begin{equation}\label{eq:length-variation}
- \partial_{t_i}\ell_{g_t}(c)=\int_{\gamma_c(g_t)} f_i\,ds_{g_t}.
-\end{equation}
-The curve variation vanishes by stationarity, while the metric
-variation $2f_i g_t$ contributes $f_i$ per unit of arclength.
-The argument applies separately to each $c$ and requires no common
-continuation neighborhood for infinitely many curves.
-~~~
+Write $g_t := \operatorname{conformalFamily}(g, f, t)$ and $g_s := \operatorname{conformalFamily}(g, f, \operatorname{update}(t, i, t_i + s))$. There exist $\eta > 0$ and a local family of marked orbits $\gamma_s : \mathrm{MarkedOrbit}\, g_s$ for $|s| < \eta$ such that $g_s \in \mathcal{O}$, `Represents g_s δ (γ_s)`, $\gamma_0 = \gamma$, $s \mapsto \gamma_s.\mathrm{period}$ and $s \mapsto \operatorname{radial}(g_s, g_t)(\gamma_s.\mathrm{point})$ are continuous near $0$, $g_s = g_t.\mathrm{conformal}(s \cdot f_i)$, $g_t = g_s.\mathrm{conformal}(-s \cdot f_i)$, and $L(s) = \gamma_s.\mathrm{period}$ for all $|s| < \eta$.
 
-Use [GE-S5-continue](GE-S5-continue.md), [GE-S4-crofton](GE-S4-crofton.md), [GE-S5-exist](GE-S5-exist.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:105-116.
+Justification: Apply [GE-S5-continue](GE-S5-continue.md) (`GrassmannianYangyang.orbitContinuation`) at $g_t \in \mathcal{O}$, $\delta \neq 1$, and $\gamma$ (`Represents g_t δ γ`) to obtain an open neighborhood $U \subseteq \mathcal{O}$ of $g_t$ and a continuous branch $b : \forall k : U,\, \mathrm{MarkedOrbit}\, k.\mathrm{val}$ with `Represents k.val δ (b k)`, $(e \triangleright b(k)) = \gamma$ at $k = g_t$, continuous period, and continuous radial transport to $S_{g_t} M$. Because the conformal ray $s \mapsto g_s = g_t.\mathrm{conformal}(s \cdot f_i)$ is continuous in the $C^\infty$ metric topology with $g_0 = g_t \in U$, there is $\eta > 0$ such that $g_s \in U$ and the hypotheses on $L(s)$ and Liouville-current existence $C_s$ hold for all $|s| < \eta$. Setting $\gamma_s := b(\langle g_s, \cdot \rangle)$ gives `Represents g_s δ γ_s`, hence `(closedCurveCurrent g_s o boundary).2 γ_s α.val` by definition of `closedCurveCurrent` and hypothesis `(closedCurveCurrent g o boundary).1 δ α.val`. Applying [GE-S4-crofton](GE-S4-crofton.md) (`GrassmannianYangyang.crofton`) at $g_s$ with a Liouville current $C_s$ yields $L(s) = \operatorname{currentLength}(g_s, \alpha, C_s) = \gamma_s.\mathrm{period}$ for all $|s| < \eta$ (and at $s = 0$, $L(0) = \gamma.\mathrm{period}$). The conformal identities $g_s = g_t.\mathrm{conformal}(s \cdot f_i)$ and $g_t = g_s.\mathrm{conformal}(-s \cdot f_i)$ follow directly from `conformalFamily` and `Function.update`.
+
+### Step 2: Minimality of $\gamma_s$ in its monodromy class and two-sided conformal envelope bounds
+
+For every $|s| < \eta$,
+$$
+ L(s) \le L(0) \int_0^1 e^{s \cdot f_i(g_t.\mathrm{traversal}\, \gamma(u))}\,du
+ \qquad \text{and} \qquad
+ L(0) \le L(s) \int_0^1 e^{-s \cdot f_i(g_s.\mathrm{traversal}\, \gamma_s(u))}\,du.
+$$
+
+Justification: For any metric $h \in \mathcal{O}$ admitting a Liouville current $C_h$ and any $\varepsilon \in \{\delta, \delta^{-1}\}$, note $\varepsilon \neq 1$, and `(closedCurveCurrent g o boundary).1 δ α.val` implies `(closedCurveCurrent g o boundary).1 ε α.val` because the class predicate is symmetric under $\delta \leftrightarrow \delta^{-1}$. Applying [GE-S5-exist](GE-S5-exist.md) (`GrassmannianYangyang.classMinimizer h ε`) yields a marked orbit $\beta$ with $h.\mathrm{represents}\, \varepsilon\, \beta$ minimizing `h.loopLength` over all piecewise $C^1$ loops with monodromy $\varepsilon$. Since `Represents h δ β` holds, [GE-S4-crofton](GE-S4-crofton.md) forces $\beta.\mathrm{period} = \operatorname{currentLength}(h, \alpha, C_h)$. Applying this at $h = g_s$ with the orientation $\varepsilon_0 \in \{\delta, \delta^{-1}\}$ of $\gamma$ (so $g_t.\mathrm{traversal}\, \gamma$ is piecewise $C^1$ with monodromy $\varepsilon_0$) and evaluating $g_s.\mathrm{loopLength}(g_t.\mathrm{traversal}\, \gamma)$ by the conformal traversal-length identity for $g_s = g_t.\mathrm{conformal}(s \cdot f_i)$ gives
+$$
+ \mathrm{ENNReal.ofReal}(L(s)) \le (g_t.\mathrm{conformal}(s \cdot f_i)).\mathrm{loopLength}(g_t.\mathrm{traversal}\, \gamma)
+  = \mathrm{ENNReal.ofReal}\!\left(L(0) \int_0^1 e^{s \cdot f_i(g_t.\mathrm{traversal}\, \gamma(u))}\,du\right),
+$$
+yielding the first real inequality. Symmetrically, applying the same minimality at $h = g_t$ with the orientation $\varepsilon_s \in \{\delta, \delta^{-1}\}$ of $\gamma_s$ and evaluating $g_t.\mathrm{loopLength}(g_s.\mathrm{traversal}\, \gamma_s)$ for $g_t = g_s.\mathrm{conformal}(-s \cdot f_i)$ yields the second real inequality.
+
+### Step 3: Uniform first-order expansion of both bounds as $s \to 0$ and squeeze for `HasDerivAt`
+
+Set $I := \int_0^1 f_i(g_t.\mathrm{traversal}\, \gamma(u))\,du$. As $s \to 0$,
+$$
+ \frac{L(0)}{s} \int_0^1 \bigl(e^{s \cdot f_i(g_t.\mathrm{traversal}\, \gamma(u))} - 1\bigr)\,du \longrightarrow L(0) \cdot I
+$$
+and
+$$
+ \frac{L(s)}{s} \int_0^1 \bigl(1 - e^{-s \cdot f_i(g_s.\mathrm{traversal}\, \gamma_s(u))}\bigr)\,du \longrightarrow L(0) \cdot I,
+$$
+and hence `HasDerivAt L (L 0 * I) 0`.
+
+Justification: Because $M$ is compact and $f_i$ is continuous, there is $C \ge 0$ with $|f_i(x)| \le C$ for all $x \in M$. By Taylor's bound for the exponential on $[-C, C]$ (for $|s| \le 1$), there is $C_1 \ge 0$ such that $|e^{s y} - 1 - s y| \le C_1 s^2$ and $|1 - e^{-s y} - s y| \le C_1 s^2$ whenever $|y| \le C$ and $|s| \le 1$.
+- For the upper bound, $|(e^{s f_i(\gamma(u))} - 1)/s - f_i(\gamma(u))| \le C_1 |s|$ uniformly in $u \in [0, 1]$, so integrating over $u \in [0, 1]$ and multiplying by $L(0)$ gives convergence to $L(0) \cdot I$ as $s \to 0$ ($s \neq 0$).
+- For the lower bound, $s \mapsto L(s) = \gamma_s.\mathrm{period} \to L(0)$ by Step 1, and $(s, u) \mapsto g_s.\mathrm{traversal}\, \gamma_s(u) = \mathrm{baseProjection}\, g_s\, (\varphi^{g_s}_{u \cdot \gamma_s.\mathrm{period}}(\gamma_s.\mathrm{point}))$ is jointly continuous in $(s, u)$ near $\{0\} \times [0, 1]$ by Step 1 and joint continuity of the radially transported geodesic flow (`Library.Measures.continuous_geodesic_from_reference`). By compactness of $[0, 1]$, $\int_0^1 f_i(g_s.\mathrm{traversal}\, \gamma_s(u))\,du \to I$ as $s \to 0$, and combining with $|(1 - e^{-s f_i(\gamma_s(u))})/s - f_i(\gamma_s(u))| \le C_1 |s|$ gives convergence of the lower quotient to $L(0) \cdot I$ as $s \to 0$ ($s \neq 0$).
+
+By Step 2, for $0 < s < \eta$ we have $\text{lower}(s) \le (L(s) - L(0))/s \le \text{upper}(s)$, while for $-\eta < s < 0$ dividing by $s < 0$ reverses both inequalities to $\text{upper}(s) \le (L(s) - L(0))/s \le \text{lower}(s)$. Applying the squeeze theorem (`tendsto_of_tendsto_of_tendsto_of_le_of_le'`) on $\mathcal{N}[>] 0$ and $\mathcal{N}[<] 0$ and combining via `nhdsWithin_Iio_sup_nhdsWithin_Ioi` yields `Tendsto (fun s ↦ (L s - L 0) / s) (𝓝[≠] 0) (𝓝 (L 0 * I))`, which is `HasDerivAt L (L 0 * I) 0` (`hasDerivAt_iff_tendsto_slope_zero`).
+
+### Step 4: Change of variables to the unnormalized full-period arclength integral
+
+We have
+$$
+ L(0) \cdot I = \int_0^{\gamma.\mathrm{period}} f_i\bigl(\mathrm{baseProjection}\, g_t\, (\varphi^{g_t}_u(\gamma.\mathrm{point}))\bigr)\,du.
+$$
+
+Justification: Since $L(0) = \gamma.\mathrm{period} > 0$ and $g_t.\mathrm{traversal}\, \gamma(u) = \mathrm{baseProjection}\, g_t\, (\varphi^{g_t}_{u \cdot \gamma.\mathrm{period}}(\gamma.\mathrm{point}))$, applying `intervalIntegral.integral_comp_mul_right` with $c = \gamma.\mathrm{period} \neq 0$ gives
+$$
+ \gamma.\mathrm{period} \int_0^1 f_i\bigl(\mathrm{baseProjection}\, g_t\, (\varphi^{g_t}_{u \cdot \gamma.\mathrm{period}}(\gamma.\mathrm{point}))\bigr)\,du
+  = \int_0^{\gamma.\mathrm{period}} f_i\bigl(\mathrm{baseProjection}\, g_t\, (\varphi^{g_t}_\tau(\gamma.\mathrm{point}))\bigr)\,d\tau,
+$$
+completing `GrassmannianYangyang.conformalLengthVariation`.
 
 ## Lean correspondence
 
