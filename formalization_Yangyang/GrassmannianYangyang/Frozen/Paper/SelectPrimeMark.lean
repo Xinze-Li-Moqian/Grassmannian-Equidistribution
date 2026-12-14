@@ -10,6 +10,7 @@ public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.Topology
+import GrassmannianYangyang.Provider.Paper.SelectPrimeMark
 
 @[expose] public noncomputable section
 
@@ -36,6 +37,7 @@ theorem selectPrimeMark
       ContDiff ℝ ∞ b ∧ HasCompactSupport b ∧ normalIndex h a.point b < 0 ∧
       ∃ V : Set (UnitSphere h), V ∈ 𝓝 a.point ∧
         ∀ᶠ k in @nhds G (chartCkTopology 2) h, ∀ z : UnitSphere h, z ∈ V →
-          normalIndex k (radial h k z) b < 0 := by sorry
+          normalIndex k (radial h k z) b < 0 :=
+  Provider.selectPrimeMark U hu hn
 
 end GrassmannianYangyang
