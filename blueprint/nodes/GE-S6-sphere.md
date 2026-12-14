@@ -58,7 +58,11 @@ If the original surface is nonorientable, its orientation cover is connected sin
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Native provider `GrassmannianYangyang.Provider.sphereUniqueness` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/SphereUniqueness.lean` (module `GrassmannianYangyang.Provider.Paper.SphereUniqueness`), matching the frozen target `GrassmannianYangyang.sphereUniqueness` in `GrassmannianYangyang.Frozen.Paper.SphereUniqueness` with identical universe parameters and definitionally equal type:
+
+- **Step 1 (oriented Euler-two reduction and difference distribution):** transports any closed connected oriented surface with `0 < surfaceEuler B M` into `Type 0` via a finite chart cover (`Small`), pulls back the orientation along a smooth diffeomorphism to apply `TauCeti.Manifold.Orientation.eulerChar_eq_two_sub_two_mul_genus`, and sets up the difference functional of `μ` and `liouville g` using `liouvilleMemAdmissible` (`GE-S2-liouville`) and `lowModes` (`GE-S2-low`).
+- **Step 2 (recursive vanishing of nonnegative modes):** verifies `SmoothTest` closure under the vertical, geodesic-flow, and horizontal derivatives, establishes `IsDistribution` and `HasMode` for each mode projection of the difference functional, and proves vanishing of all nonnegative modes by two-step induction combining `transportModes` (`GE-S2-Fourier`) and `loweringInjective` (`GE-S6-inject`).
+- **Step 3 (negative modes, Fejér approximation, smooth density, and nonorientable descent):** transfers mode vanishing to negative degrees by complex conjugation, recovers vanishing on all smooth tests via uniform Fejér kernel convergence on `AddCircle (2 * π)`, extends to continuous real tests via a smooth partition of unity from `exists_direction_bump` to deduce `μ = liouville g`, and handles nonorientable surfaces by doubling `surfaceEuler` on the connected orientation cover via `eulerChar_eq_mul_of_isCoveringMap` and descending through `orientationDoubleCover` (`GE-L2.2`).
 
 ## Open issues
 
