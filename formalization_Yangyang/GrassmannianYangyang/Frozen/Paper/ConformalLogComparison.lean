@@ -14,6 +14,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.ConformalLogComparison
 
 @[expose] public noncomputable section
 
@@ -82,6 +83,7 @@ theorem conformalLogComparison
               (b : ℝ), (0 : ℝ) < b →
               |Real.log (b * currentLength (conformalFamily g f t) p hp action D α Ct hCt) -
                 Real.log (b * currentLength (conformalFamily g f a) p hp action D α Ca hCa)| ≤
-                ⨆ x : M, |∑ i : Fin m, (t i - a i) * f i x| := by sorry
+                ⨆ x : M, |∑ i : Fin m, (t i - a i) * f i x| :=
+  Provider.conformalLogComparison g hAux o f a t ha ht
 
 end GrassmannianYangyang
