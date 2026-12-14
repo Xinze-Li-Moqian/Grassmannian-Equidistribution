@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§6 rem:torus (overleaf/sections/06-conclusion.tex:16) · overleaf/sections/06-conclusion.tex:16-19 · paper/sections/06-conclusion.tex:130-140"
 package: special
 statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D4-chi, GE-D1-metric, GE-D1-sphere]
-proof_inputs: [GE-S6-parallel]
+proof_inputs: [GE-S6-parallel, GE-D1-base, GE-D1-flow, GE-D1-normal, GE-D1-reverse]
 owner: unassigned
 interface_version: 1
 difficulty: standard
@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.torusCounterexample
 lean_module: GrassmannianYangyang.Frozen.Paper.TorusCounterexample
 lean_fingerprint: n1:000000003c248652
+provider_target: GrassmannianYangyang.Provider.torusCounterexample
+provider_module: GrassmannianYangyang.Provider.Paper.TorusCounterexample
+layer: paper
 ---
 
 # GE-R6.2: Remark 6.2 · Flat torus
@@ -45,7 +48,7 @@ Justification: The first two conjuncts for this same probability give admissibil
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The provider applies the frozen construction `GrassmannianYangyang.parallelLaw` to the given metric, orientability witness, zero Euler characteristic, and zero scalar curvature. It keeps the same probability from that construction together with its admissibility and inequality to Liouville. These predicates use the frozen project definitions corresponding to `GrassmannianEquidistribution.SmoothMetric.admissible` and `GrassmannianEquidistribution.SmoothMetric.liouville`.
 
 ## Open issues
 
