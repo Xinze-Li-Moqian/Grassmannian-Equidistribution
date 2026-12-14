@@ -49,10 +49,11 @@ Justification: [GE-S6-sum](GE-S6-sum.md) for the same fixed metric and same mark
 
 ## Lean correspondence
 
-The provider `GrassmannianYangyang.Provider.residualLineEquidistributedOnInterior` unpacks the frozen Theorem 1.4 witness, applies the frozen period-sum and weighted-average results, and uses the strict library's projection identity for the reversal-invariant line map. The deduction remains conditional on the proof of Theorem 1.4.
+The provider `GrassmannianYangyang.Provider.residualLineEquidistributedOnInterior` unpacks the frozen Theorem 1.4 witness and applies the frozen period-sum and weighted-average results. It proves the projected summand identity directly by pushing forward the two halves of the symmetrized orbital measure, identifying their line projections, and cancelling Haar normalization by the marked period. The deduction awaits the proof of Theorem 1.4.
 
 - Adapt `GrassmannianEquidistribution.projectedEquidistributed_of_individual` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Proof.lean:23` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.lengthEquidistributed_of_tendsto` from `formalization/GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean:50` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.period_mul_integral_projection` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Orbital.lean:73`.
 
 ## Open issues
 
