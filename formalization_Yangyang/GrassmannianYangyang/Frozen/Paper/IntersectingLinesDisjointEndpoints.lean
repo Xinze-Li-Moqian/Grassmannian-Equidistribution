@@ -5,6 +5,7 @@ public import Mathlib.Analysis.SpecialFunctions.Arsinh
 public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.IntersectingLinesDisjointEndpoints
 
 public noncomputable section
 
@@ -45,6 +46,7 @@ theorem intersectingLinesDisjointEndpoints
         isLift v c → isLift w d → range c ≠ range d →
         (∃ s t : ℝ, c s = d t) →
         ∀ a b a' b' : circle, hasEnds c a b → hasEnds d a' b' →
-          Disjoint ({a, b} : Set circle) {a', b'} := by sorry
+          Disjoint ({a, b} : Set circle) {a', b'} :=
+  Provider.intersectingLinesDisjointEndpoints x₀ g h hg
 
 end GrassmannianYangyang
