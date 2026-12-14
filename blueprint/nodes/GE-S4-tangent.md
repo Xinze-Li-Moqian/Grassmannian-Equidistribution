@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.mixedTangenciesNull
 lean_module: GrassmannianYangyang.Frozen.Paper.MixedTangenciesNull
 lean_fingerprint: n1:0000000065ad518b
+provider_target: GrassmannianYangyang.Provider.mixedTangenciesNull
+provider_module: GrassmannianYangyang.Provider.Paper.MixedTangenciesNull
+layer: paper
 ---
 
 # GE-S4-tangent: Mixed-metric tangencies are null
