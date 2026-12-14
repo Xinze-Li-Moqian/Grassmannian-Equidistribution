@@ -93,14 +93,14 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Calculus.VectorField": {
-   "commit": null,
+   "commit": "af925cfcefbd614e5151e42e1811a614d1c68252",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-009",
    "lines": 43,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:20:44+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.AnalyticTransport": {
    "commit": null,
