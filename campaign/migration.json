@@ -2592,17 +2592,17 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Measures.Transport": {
-   "commit": null,
+   "commit": "df1a89016835543fa94d370db7974d3c85e228f1",
    "deps": [
     "GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability",
     "GrassmannianEquidistribution.Paper.Admissible"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-094",
    "lines": 48,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:52:13+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Equidistribution": {
    "commit": "6d831b09d8b166abd36ac7e54bbc3ab3cca58a8f",
