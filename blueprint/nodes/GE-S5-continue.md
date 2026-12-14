@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.orbitContinuation
+lean_module: GrassmannianYangyang.Frozen.Paper.OrbitContinuation
 ---
 
 # GE-S5-continue: Continuation at a prescribed period
@@ -52,7 +54,7 @@ Apply the implicit function theorem to a fixed transverse section at the prescri
 
 ## Lean correspondence
 
-Partial. The cited declarations cover ingredients only.
+Statement candidate `GrassmannianYangyang.orbitContinuation` in `GrassmannianYangyang.Frozen.Paper.OrbitContinuation`. Exposes the open neighborhood `U ⊆ O`, local marked orbit branch `b : ∀ k : U, MarkedOrbit k.val`, preserved unoriented free class `Represents k.val δ (b k)`, initial match `(e ▸ b k) = a`, explicit exact hit equation `geodesicFlow k.val (b k).period (b k).point = (b k).point`, continuous period `k ↦ (b k).period`, continuous radially transported section point `k ↦ radial k.val g (b k).point` (satisfying `GE-S5-move` Step 2 note N-2), and `C^∞` dependence along finite-dimensional smooth metric families.
 
 - Adapt `GrassmannianEquidistribution.EmbeddedFlow.SectionFamily.periodic_continuation` from `formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Periodic.lean:53` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.SmoothMetric.isOpen_of_smooth_families` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothFamilies.lean:23` at `836d63c`.
