@@ -1,7 +1,7 @@
 ---
 id: GE-S4-sine
 kind: step
-status: formalized
+status: accepted
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:342-346"
 package: angular
 statement_inputs: []
@@ -69,3 +69,4 @@ Adapted from the Fourier-series route of `GrassmannianEquidistribution.hasSum_ab
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_534e4deb1cf6 | scope: statement | verdict: pass | campaign/reviews/angular-statement-v1.md
+- 2026-12-13 | reviewer: ctx_7328e0897388 | scope: acceptance | verdict: pass | campaign/reviews/angular-acceptance-v1.md

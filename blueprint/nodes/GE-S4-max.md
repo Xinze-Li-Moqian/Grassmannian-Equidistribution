@@ -1,7 +1,7 @@
 ---
 id: GE-S4-max
 kind: step
-status: formalized
+status: accepted
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:359-370"
 package: angular
 statement_inputs: [GE-D1-angle, GE-D1-area, GE-D4-mass, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse, GE-D1-region, GE-D4-chi]
@@ -90,3 +90,4 @@ Read-only original reference implementations:
 - 2026-12-13 | reviewer: ctx_c3792182e845 | scope: statement | verdict: pass | campaign/reviews/angular-statement-v3.md
 - 2026-12-13 | reviewer: ctx_0c63ab00f792 | scope: expansion | verdict: fail | campaign/reviews/angular-expansion-v2.md
 - 2026-12-13 | reviewer: ctx_43bdb77074ad | scope: expansion | verdict: pass | campaign/reviews/angular-expansion-v3.md
+- 2026-12-13 | reviewer: ctx_7328e0897388 | scope: acceptance | verdict: pass | campaign/reviews/angular-acceptance-v1.md

@@ -1,7 +1,7 @@
 ---
 id: GE-S4-jac
 kind: step
-status: formalized
+status: accepted
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:288-315"
 package: angular
 statement_inputs: [GE-D1-flow, GE-D1-base, GE-D1-metric, GE-D1-sphere, GE-D1-region, GE-D4-chi]
@@ -75,3 +75,4 @@ Frozen target `GrassmannianYangyang.crossingJacobian` in `formalization_Yangyang
 ## Review log
 - 2026-12-13 | reviewer: ctx_534e4deb1cf6 | scope: statement | verdict: pass | campaign/reviews/angular-statement-v1.md
 - 2026-12-13 | reviewer: ctx_703328e9863c | scope: expansion | verdict: pass | campaign/reviews/angular-expansion-v1.md
+- 2026-12-13 | reviewer: ctx_7328e0897388 | scope: acceptance | verdict: pass | campaign/reviews/angular-acceptance-v1.md
