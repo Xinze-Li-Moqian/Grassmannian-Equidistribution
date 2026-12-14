@@ -115,14 +115,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.CutoffSequence": {
-   "commit": null,
+   "commit": "796684e940c1997632e43540fa87eb3d3f3bc722",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-010",
    "lines": 32,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:21:06+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.DerivativeCutoff": {
    "commit": null,
