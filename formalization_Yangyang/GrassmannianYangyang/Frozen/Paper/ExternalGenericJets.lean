@@ -72,7 +72,7 @@ theorem externalGenericJets
         (∀ ν : Fin q → ℤ, (∑ i, (ν i).natAbs) ∈ Icc 1 4 → ∏ i, ρ i ^ (ν i) ≠ 1) ∧
         β.det ≠ 0 ∧ j 0 = 0 ∧ ContDiffAt ℝ 3 j 0 ∧ Function.Injective (fderiv ℝ j 0) ∧
         centerForm g (c 0) (vel (c 0) ∘ s ∘ j) ∧ ContDiffAt ℝ 3 G 0 ∧
-        (∀ᶠ z in 𝓝 0, F (j z) = j (G z)) ∧
+        GrassmannianEquidistribution.FlatJetThree (F ∘ j - j ∘ G) ∧
         GrassmannianEquidistribution.FlatJetThree (G - fun z i ↦
           Complex.exp ((2*Real.pi*(a i + ∑ l, β i l * ‖z l‖^2) : ℝ) * Complex.I) * z i)
     let hyper (g : Metrics r) (n : ℕ) (c : ℝ → M) :=
