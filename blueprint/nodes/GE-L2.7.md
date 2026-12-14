@@ -85,3 +85,4 @@ The reference kernel formula is paper/sections/03-conjugate-points.tex:24–30. 
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_250e214686f5 | scope: statement | verdict: pass | campaign/reviews/fourier-rules-statement-v1.md
+- 2026-12-14 | reviewer: ctx_4cb5ad65324d | scope: acceptance | verdict: pass | campaign/reviews/fourier-abel-means-acceptance-v1.md
