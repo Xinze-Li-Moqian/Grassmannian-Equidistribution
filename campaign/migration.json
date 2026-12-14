@@ -1375,7 +1375,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Variation": {
-   "commit": null,
+   "commit": "dc5e271f14c6b1c9ef36ddc383e9498b8aee1f3e",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.StableManifold.Reverse",
     "GrassmannianEquidistribution.LinearAlgebra.Planar.Hyperbolicity"
@@ -1384,8 +1384,8 @@
    "holder": "Lead 6",
    "id": "MIG-222",
    "lines": 63,
-   "since": "2026-12-14T17:18:15+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:18:27+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.AnalyticFlow": {
    "commit": "31a78d5aeaabf611b6a1023b9a3d3833b76d5212",
