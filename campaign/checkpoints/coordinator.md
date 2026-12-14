@@ -316,3 +316,4 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - 14:50: owner msg_348f50ee77ea: switched 24 Drafts imports to GrassmannianPorted (uncommitted); serial draft builds running (task b0maml1h6, logs $TMPDIR/draft-*.log). Then commit + reply msg_348f50ee77ea with failures.
 - Drafts imports switched 3151ba47a; 12/13 drafts build, Selection fails (Represents name clash, pre-existing); reported.
 - GE-T1.4 accepted 8bb7b30dd (a340; decision 95acd9a60). Lead 1 next: GE-S6-O, then T1.1, then promote GE-C1.2. Selection draft fixed ede6321ca; all 13 drafts build.
+- GE-S6-O accepted 67c6990e2 (a341; decision 6a6ebdf28). Lead 1 next: GE-T1.1, then promote GE-C1.2.
