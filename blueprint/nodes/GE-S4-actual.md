@@ -1,7 +1,7 @@
 ---
 id: GE-S4-actual
 kind: step
-status: formalized
+status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:119-125"
 package: currents
 statement_inputs: [GE-D4-push, GE-D4-intersection, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-reverse, GE-D1-sphere, GE-D4-current]
@@ -72,3 +72,4 @@ The candidate uses the chosen oriented transverse laws and their measurable endp
 ## Review log
 - 2026-12-13 | reviewer: ctx_1fb1504e6d65 | scope: statement | verdict: pass | campaign/reviews/currents-crossings-and-lifts-statement-v1.md
 - 2026-12-13 | reviewer: ctx_2e8edb3cee52 | scope: expansion | verdict: pass | campaign/reviews/currents-tracking-and-comparison-expansion.md
+- 2026-12-14 | reviewer: ctx_7d137dcfb9fb | scope: acceptance | verdict: pass | campaign/reviews/currents-actual-acceptance-v1.md
