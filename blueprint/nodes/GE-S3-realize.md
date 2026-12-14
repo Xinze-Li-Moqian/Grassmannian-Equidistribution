@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.positivePart
 lean_module: GrassmannianYangyang.Frozen.Paper.PositivePart
 lean_fingerprint: n1:000000009cf83d0a
+provider_target: GrassmannianYangyang.Provider.positivePart
+provider_module: GrassmannianYangyang.Provider.Paper.PositivePart
+layer: paper
 ---
 
 # GE-S3-realize: Realize the positive spectrum on the analytic bundle
@@ -64,6 +67,14 @@ Adapt the scalar chart distribution to the Liouville pairing. The frozen target 
 
 - Adapt `GrassmannianEquidistribution.Surface.positiveAngularSpectrum_of_weakLimit` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/PositiveSeries.lean:34` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.SmoothMetric.analytic_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Admissible.lean:48` at `836d63c`.
+
+The provider uses the frozen disintegration kernel to integrate relative angle
+characters on each fibre. Recovering the coefficient at the zero direction
+and applying the rotation character law gives the local positive series. The
+coefficient bound holds pointwise, since the kernel is Markov. Scaled subtraction
+of the Liouville functional removes the constant and the doubling in the
+frozen positive-mode series. The analytic-bound theorem then gives the
+transported wavefront constraint and local regularity.
 
 ## Open issues
 
