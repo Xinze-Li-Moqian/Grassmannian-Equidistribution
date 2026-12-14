@@ -945,7 +945,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.StableTube": {
-   "commit": null,
+   "commit": "41329272e1953f183021773e8b36efb00f4ea0f5",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.StableReturns"
    ],
@@ -953,8 +953,8 @@
    "holder": "Statement lead",
    "id": "MIG-144",
    "lines": 138,
-   "since": "2026-12-14T17:00:22+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:00:32+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.TransverseFrame": {
    "commit": "2589ba71fafa3b96515d45280d00a8bd46f44e92",
