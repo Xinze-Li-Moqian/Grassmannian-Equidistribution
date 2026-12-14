@@ -1,7 +1,7 @@
 ---
 id: GE-P5.3
 kind: proposition
-status: formalized
+status: accepted
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · overleaf/sections/05-selection.tex:21-28 · paper/sections/05-selection.tex:3-7 · paper/sections/05-selection.tex:118-203"
 package: selection
 statement_inputs: [GE-D4-chi, GE-D1-region, GE-D1-metric, GE-D1-orbit, GE-D2-ref, GE-D2-radial, GE-D1-liouville, GE-D1-flow, GE-D1-sphere]
@@ -97,3 +97,4 @@ Frozen target `GrassmannianYangyang.proposition53` in `GrassmannianYangyang.Froz
 - 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
 - 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md
 - 2026-12-13 | reviewer: ctx_ae3be21d5d2a | scope: expansion | verdict: pass | campaign/reviews/selection-expansion-v2.md
+- 2026-12-14 | reviewer: ctx_53231361def9 | scope: acceptance | verdict: pass | campaign/reviews/lead1-proposition53-acceptance-v1.md
