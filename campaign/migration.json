@@ -896,14 +896,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.Saddle": {
-   "commit": null,
+   "commit": "e1869c2c0c2eb0a4a3dabf6c700d9d74be6f5f2f",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-026",
    "lines": 51,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:38:58+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.SaddleSection": {
    "commit": null,
