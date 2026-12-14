@@ -2372,7 +2372,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric": {
-   "commit": null,
+   "commit": "744a83857ec160684a5b94ffeac252bed42c76e8",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.OrientationLift"
    ],
@@ -2380,8 +2380,8 @@
    "holder": "Statement lead",
    "id": "MIG-196",
    "lines": 56,
-   "since": "2026-12-14T17:13:08+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:13:40+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.ChangeAtlas": {
    "commit": "9015484987c92d52615114b03a4afacf01bf5e19",
@@ -2585,11 +2585,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Measures.Orbital"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-198",
    "lines": 29,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:13:40+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Measures.Transport": {
    "commit": "df1a89016835543fa94d370db7974d3c85e228f1",
