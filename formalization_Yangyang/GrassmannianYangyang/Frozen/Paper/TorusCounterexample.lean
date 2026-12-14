@@ -7,6 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 public import TauCeti.Geometry.Manifold.Orientation.Cover.Smooth
+import GrassmannianYangyang.Provider.Paper.TorusCounterexample
 
 @[expose] public noncomputable section
 
@@ -29,6 +30,7 @@ local notation "S" => UnitSphere g
 /-- GE-R6.2. Flat orientable closed surface. -/
 theorem torusCounterexample
     (ho : Orientable IB M) (h : surfaceEuler B M = 0) (hk : ∀ x : M, g.scalarCurvature x = 0) :
-    ∃ μ : ProbabilityMeasure S, μ ∈ admissible g ∧ μ ≠ liouville g := by sorry
+    ∃ μ : ProbabilityMeasure S, μ ∈ admissible g ∧ μ ≠ liouville g :=
+  Provider.torusCounterexample g ho h hk
 
 end GrassmannianYangyang
