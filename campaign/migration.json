@@ -1546,16 +1546,16 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.FirstIntegral": {
-   "commit": null,
+   "commit": "1b7e55678dd697694deda45d2cae067c68c3ac2e",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Frame"
    ],
    "depth": 2,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-111",
    "lines": 93,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:55:00+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.ParallelNormal": {
    "commit": "20038f3fc0b494e3439fcfc4f02f3eaf0435b18e",
