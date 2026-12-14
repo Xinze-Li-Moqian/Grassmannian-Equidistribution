@@ -522,7 +522,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.SeriesPrimitive": {
-   "commit": null,
+   "commit": "03d207825d262e7b95920290e5721a7492df4a4e",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Fourier.Angular.ModeCalculus"
    ],
@@ -530,8 +530,8 @@
    "holder": "Statement lead",
    "id": "MIG-098",
    "lines": 86,
-   "since": "2026-12-14T16:52:41+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:53:09+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.Transform": {
    "commit": "bb63a30fddb5baf56b102cfa94407cedab70f14a",
@@ -616,11 +616,11 @@
     "GrassmannianEquidistribution.Analysis.ODE.PicardInverse"
    ],
    "depth": 2,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-099",
    "lines": 74,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:52:56+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.AnalyticBox": {
    "commit": null,
