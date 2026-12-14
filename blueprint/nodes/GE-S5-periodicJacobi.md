@@ -1,7 +1,7 @@
 ---
 id: GE-S5-periodicJacobi
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "Periodic index argument · paper/sections/05-selection.tex:62–95"
 package: geodesics
 statement_inputs: [GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere, GE-D1-base, GE-D2-return, GE-D1-jacobi]
@@ -13,6 +13,7 @@ variant: generalized
 ml: []
 lean_target: GrassmannianYangyang.periodicJacobi
 lean_module: GrassmannianYangyang.Frozen.Paper.PeriodicJacobi
+lean_fingerprint: n1:00000000372e1e97
 ---
 
 # GE-S5-periodicJacobi: Fixed marked return data give a periodic normal Jacobi field
