@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.lemma212
 lean_module: GrassmannianYangyang.Frozen.Paper.Lemma212
 lean_fingerprint: n1:00000000c22a5d63
+provider_target: GrassmannianYangyang.Provider.lemma212
+provider_module: GrassmannianYangyang.Provider.Paper.Lemma212
+layer: paper
 ---
 
 # GE-L2.12: Lemma 2.12 · Generic metrics are Kupka–Smale
@@ -34,40 +37,23 @@ See [GE-D2-KS](GE-D2-KS.md), [GE-D2-jet](GE-D2-jet.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/02-preliminaries.tex:148–166).
+Outline. Extract simple return spectra for every marked periodic orbit from `GenericJets g`, apply [GE-S2-spectrum](GE-S2-spectrum.md) to obtain nonresonance, the hyperbolic vs. irrationally elliptic dichotomy, and nondegeneracy of every iterate, and pair nonresonance with `TransverseIntersections` to establish `KupkaSmale g`.
 
-~~~tex
-Indeed, apply Contreras \cite[Theorem~C(i), p.~764]{Contreras}
-with $k=\infty$. By the convention on p.~763, heteroclinic
-intersections include homoclinic ones. The set $\mathcal G_0$
-defined on pp.~769--770 imposes transversality and a condition on
-the return jet of each closed geodesic and all its multiples.
-The latter is a condition on the $3$-jet, read by truncation as
-on p.~768. In particular the multipliers are simple for every
-iterate. The linearized return is symplectic of dimension two, so
-its multipliers are reciprocal. A root of unity would give a
-repeated eigenvalue $1$ for some power. In the elliptic
-case the nonsingular twist matrix of \cite[(4)]{Contreras} is a
-nonzero scalar.
+### Step 1: Apply the spectral step to simple returns
 
-The exclusion of roots of unity and the intersection condition give
-the Kupka--Smale property of Contreras and Oliveira
-\cite[p.~2]{CO}. For a smooth Kupka--Smale metric on a closed
-oriented surface, their Theorem~A gives a homoclinic point off each
-hyperbolic periodic orbit. The transversality of this intersection
-follows from the case $\Gamma=\Delta$ above.
-~~~
+From the first component `hjet.1` of `GenericJets g`, every marked periodic orbit of $g$ (including all positive iterates) has two distinct Floquet multipliers; apply [GE-S2-spectrum](GE-S2-spectrum.md) (`GrassmannianYangyang.simpleReturns_spectrum`) to obtain `g.Nonresonant` together with `(g.HyperbolicReturn γ.point γ.period ∨ g.IrrationalElliptic γ.point γ.period) ∧ g.NondegenerateReturn γ.point γ.period` for every `γ : g.flow.PeriodicTrajectory`.
 
-Use [GE-S2-spectrum](GE-S2-spectrum.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:148-166.
+Justification: `GenericJets g` is defined as `g.SimpleReturns ∧ ...`, so `hjet.1` is definitionally the simplicity hypothesis of `GrassmannianYangyang.simpleReturns_spectrum`, whose two conclusions unfold directly to `g.Nonresonant` and the per-orbit dichotomy and nondegeneracy assertions.
+
+### Step 2: Assemble Kupka–Smale and the per-orbit classification
+
+Combine `g.Nonresonant` from Step 1 with the given hypothesis `ht : g.TransverseIntersections` to conclude `KupkaSmale g`, and keep the per-orbit dichotomy and nondegeneracy from Step 1.
+
+Justification: By [GE-D2-KS](GE-D2-KS.md), `KupkaSmale g` is definitionally `g.Nonresonant ∧ g.TransverseIntersections`.
 
 ## Lean correspondence
 
-Frozen statement candidate `GrassmannianYangyang.lemma212` in `GrassmannianYangyang.Frozen.Paper.Lemma212` (with `[Fact (finrank ℝ B = 2)]` per GE-D2-return advisory A1 and `g.flow.PeriodicTrajectory` defeq to `MarkedOrbit g` per advisory A2).
-
-Relative to registered literature inputs.
-
-- Import `GrassmannianEquidistribution.SmoothMetric.lemma212` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_12/Proof.lean:82` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.nondegenerate_of_simple` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_12/Proof.lean:38` at `836d63c`.
+Frozen statement `GrassmannianYangyang.lemma212` in `GrassmannianYangyang.Frozen.Paper.Lemma212` (with `[Fact (finrank ℝ B = 2)]` per GE-D2-return advisory A1 and `g.flow.PeriodicTrajectory` defeq to `MarkedOrbit g` per advisory A2), proved natively by `GrassmannianYangyang.Provider.lemma212` in `GrassmannianYangyang.Provider.Paper.Lemma212` directly from frozen `GE-S2-spectrum` (`GrassmannianYangyang.simpleReturns_spectrum`).
 
 ## Open issues
 

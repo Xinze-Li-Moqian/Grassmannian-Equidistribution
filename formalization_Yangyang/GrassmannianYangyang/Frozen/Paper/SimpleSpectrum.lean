@@ -3,6 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
+import GrassmannianYangyang.Provider.Paper.SimpleSpectrum
 
 @[expose] public noncomputable section
 
@@ -35,6 +36,7 @@ theorem simpleReturns_spectrum
       ((∀ (z : ℂ), HasMultiplier g γ.point γ.period z → ‖z‖ ≠ 1) ∨
         (∀ (z : ℂ), HasMultiplier g γ.point γ.period z →
           z.im ≠ 0 ∧ ‖z‖ = 1 ∧ ∀ (n : ℕ), 0 < n → z ^ n ≠ 1)) ∧
-      ¬ HasMultiplier g γ.point γ.period 1) := by sorry
+      ¬ HasMultiplier g γ.point γ.period 1) :=
+  Provider.simpleReturns_spectrum g hsim
 
 end GrassmannianYangyang

@@ -4,6 +4,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Paper.GenericJets
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
+import GrassmannianYangyang.Provider.Paper.Lemma212
 
 @[expose] public noncomputable section
 
@@ -29,6 +30,7 @@ theorem lemma212
     KupkaSmale g ∧
     ∀ (γ : g.flow.PeriodicTrajectory),
       (g.HyperbolicReturn γ.point γ.period ∨ g.IrrationalElliptic γ.point γ.period) ∧
-      g.NondegenerateReturn γ.point γ.period := by sorry
+      g.NondegenerateReturn γ.point γ.period :=
+  Provider.lemma212 g hjet ht
 
 end GrassmannianYangyang

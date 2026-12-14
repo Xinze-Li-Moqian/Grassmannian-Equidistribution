@@ -4,6 +4,7 @@ public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
+import GrassmannianYangyang.Provider.Paper.HomoclinicTransversality
 
 @[expose] public noncomputable section
 
@@ -27,6 +28,7 @@ theorem homoclinicTransversality
     (o : TauCeti.Manifold.Orientation 𝓘(ℝ, B) M (Fin 2))
     (g : SmoothMetric B M) (hk : KupkaSmale g)
     (γ : g.flow.PeriodicTrajectory) (hh : g.HyperbolicReturn γ.point γ.period) :
-    g.HasTransverseHomoclinic γ.point := by sorry
+    g.HasTransverseHomoclinic γ.point :=
+  Provider.homoclinicTransversality o g hk γ hh
 
 end GrassmannianYangyang

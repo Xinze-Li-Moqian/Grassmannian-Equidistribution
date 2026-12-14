@@ -6,6 +6,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
+import GrassmannianYangyang.Provider.Paper.HomoclinicPoint
 
 @[expose] public noncomputable section
 
@@ -32,6 +33,7 @@ theorem homoclinicPoint
     ∃ (q : UnitSphere g),
       q ∉ (geodesicFlow g).orbit γ.point ∧
       GrassmannianEquidistribution.Approaches (geodesicFlow g) γ.point q Filter.atTop ∧
-      GrassmannianEquidistribution.Approaches (geodesicFlow g) γ.point q Filter.atBot := by sorry
+      GrassmannianEquidistribution.Approaches (geodesicFlow g) γ.point q Filter.atBot :=
+  Provider.homoclinicPoint o g hk γ hh
 
 end GrassmannianYangyang

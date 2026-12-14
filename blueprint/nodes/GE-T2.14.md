@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.homoclinicPoint
 lean_module: GrassmannianYangyang.Frozen.Paper.HomoclinicPoint
 lean_fingerprint: n1:000000007f6cac65
+provider_target: GrassmannianYangyang.Provider.homoclinicPoint
+provider_module: GrassmannianYangyang.Provider.Paper.HomoclinicPoint
+layer: paper
 ---
 
 # GE-T2.14: Theorem 2.14 · Homoclinic point
@@ -34,26 +37,35 @@ See [GE-D2-KS](GE-D2-KS.md), [GE-D1-orbit](GE-D1-orbit.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/02-preliminaries.tex:161–166).
+Outline. Construct a smooth transverse flow box around the marked hyperbolic periodic orbit $\gamma$ on the closed oriented surface $(M,g)$ using an oriented angular frame, extract a nontrivial off-orbit point with exponentially decaying forward or backward Poincaré returns, convert that orbit into a point of the punctured weak stable or unstable set $W^{\mathrm{s}/\mathrm{u}}(\gamma)\setminus\Gamma$, invoke Contreras–Oliveira Theorem A ([GE-X-contrerasOliveira](GE-X-contrerasOliveira.md)) to obtain a strong homoclinic point $q \in (W^{\mathrm{s}}(\gamma) \cap W^{\mathrm{u}}(\gamma)) \setminus \Gamma$, and convert strong asymptotic phase convergence in both time directions into weak approach to the closed orbit $\Gamma$.
 
-~~~tex
-The exclusion of roots of unity and the intersection condition give
-the Kupka--Smale property of Contreras and Oliveira
-\cite[p.~2]{CO}. For a smooth Kupka--Smale metric on a closed
-oriented surface, their Theorem~A gives a homoclinic point off each
-hyperbolic periodic orbit. The transversality of this intersection
-follows from the case $\Gamma=\Delta$ above.
-~~~
+### Step 1: Smooth surface flow box and local return diffeomorphism
 
-Use [GE-X-contrerasOliveira](GE-X-contrerasOliveira.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:161-166.
+Construct a smooth flow box $e_0$ centered at $\gamma.\mathrm{point}$ for the geodesic flow $\Phi$ on the unit tangent bundle $S^1 M$ such that $e_0$ is a `ReturnChart` at period $T = \gamma.\mathrm{period}$, the forward and backward Poincaré maps $F = e_0.\mathrm{poincare}(T)$ and $F^{-1} = e_0.\mathrm{poincare}(-T)$ and return times $e_0.\mathrm{returnTime}(\pm T)$ are $C^\infty$ at $0 \in \mathbb{R}^2$, and $F \circ F^{-1} = \mathrm{id}$ on a neighborhood of $0$.
+
+Justification: On the closed oriented surface $(M,g)$ (`finrank ℝ B = 2`), an oriented smooth angular frame around $\gamma.\mathrm{point}$ provides a smooth chart whose coordinate vector field $\partial_1$ is the geodesic spray; the inverse function theorem produces the smooth flow box $e_0$ and smooth return maps (`SurfaceFlowBox.exists_oriented_surface_flowBox`), and the flow-slice identity gives the local inverse relation $F(F^{-1}(y)) = y$ near $0$ (`Provider.poincare_comp_neg`).
+
+### Step 2: Exponentially contracted orbit in a hyperbolic branch
+
+Using hyperbolicity of $\gamma$ (`g.HyperbolicReturn γ.point γ.period`), every complex multiplier $z$ of $DF(0)$ satisfies $|z| \neq 1$. Conclude that either $F$ or $F^{-1}$ admits a contraction rate $\theta \in [0,1)$ such that for every $\varepsilon > 0$ there is a nonzero $y \in \mathbb{R}^2$ with $\|F^{[n]}(y)\| \le \varepsilon \theta^n$ (respectively $\|(F^{-1})^{[n]}(y)\| \le \varepsilon \theta^n$) for all $n \in \mathbb{N}$.
+
+Justification: By the planar spectral trichotomy for the invertible $2\times 2$ linear map $DF(0)$, either both multipliers lie inside the unit disk (so some power of $DF(0)$ has operator norm $< 1$ and $F$ contracts a neighborhood of $0$ exponentially), or both lie outside the unit disk (so $F^{-1}$ contracts a neighborhood of $0$ exponentially), or $DF(0)$ is a real saddle with eigenvalues $|a| < 1 < |b|$ (so the local stable manifold graph theorem produces a nontrivial $C^1$ curve of points contracting exponentially under $F$); formalized in `HyperbolicBranch.exists_hyperbolic_contracted_point`.
+
+### Step 3: Nontrivial point in the punctured weak stable or unstable set
+
+Lift the exponentially contracted transverse orbit to a point $x \in S^1 M \setminus \Phi.\mathrm{orbit}(\gamma.\mathrm{point})$ satisfying the strong asymptotic phase condition either as $t \to +\infty$ (when $F$ contracts) or as $t \to -\infty$ (when $F^{-1}$ contracts, applied to the reversed flow $\Phi^{\mathrm{rev}}$ and time-reversed flow box `reverseFlowCoordinates e₀`).
+
+Justification: For a nonzero slice point $y$ sufficiently close to $0$ whose returns decay as $O(\theta^n)$, the return times satisfy $\tau(F^{[n]}(y)) - T = O(\theta^n)$ by differentiability of $\tau$ at $0$, so the cumulative phase error converges to a finite limit $s_{\lim}$; the tube lemma on compact intervals $[0, 2T]$ then gives strong asymptotic phase convergence with shift $-s_{\lim}$, while $y \neq 0$ near $0$ ensures $e_0.\mathrm{slice}(y) \notin \Phi.\mathrm{orbit}(\gamma.\mathrm{point})$ (`HyperbolicBranch.exists_weak_forward_of_exp_contracted`).
+
+### Step 4: Homoclinic point via Contreras–Oliveira and weak approach
+
+Apply [GE-X-contrerasOliveira](GE-X-contrerasOliveira.md) (`externalHomoclinics`, equipping $M$ locally with its Borel measurable space) to the punctured branch point $x \in W(l) \setminus \Phi.\mathrm{orbit}(\gamma.\mathrm{point})$ ($l \in \{\mathrm{atTop}, \mathrm{atBot}\}$) to obtain $q \in (W(\mathrm{atTop}) \cap W(\mathrm{atBot})) \setminus \Phi.\mathrm{orbit}(\gamma.\mathrm{point})$, and deduce `Approaches (geodesicFlow g) γ.point q atTop` and `Approaches (geodesicFlow g) γ.point q atBot`.
+
+Justification: For any open neighborhood $W \supseteq \Gamma$, compactness of the periodic orbit $\Gamma$ in the Hausdorff space $S^1 M$ implies $\Gamma$ is closed, so $U = (W \times S^1 M) \cup (S^1 M \times \Gamma^{\mathrm{c}})$ is an open neighborhood of the diagonal; since $\Phi(t+s,\gamma.\mathrm{point}) \in \Gamma$, membership $(\Phi(t,q), \Phi(t+s,\gamma.\mathrm{point})) \in U$ forces $\Phi(t,q) \in W$ (`Provider.approaches_of_weak_phase`).
 
 ## Lean correspondence
 
-Frozen statement candidate `GrassmannianYangyang.homoclinicPoint` in `GrassmannianYangyang.Frozen.Paper.HomoclinicPoint` (with `[Fact (finrank ℝ B = 2)]` per GE-D2-return advisory A1 and `MarkedOrbit` per advisory A2).
-
-Relative to registered literature inputs.
-
-- Import `GrassmannianEquidistribution.SmoothMetric.transverse_homoclinic` from `formalization/GrassmannianEquidistribution/Paper/Section02/Theorem_2_14/Proof.lean:24` at `836d63c`.
+Frozen statement `GrassmannianYangyang.homoclinicPoint` in `GrassmannianYangyang.Frozen.Paper.HomoclinicPoint` (with `[Fact (finrank ℝ B = 2)]` per GE-D2-return advisory A1 and `MarkedOrbit` per advisory A2), proved natively by `GrassmannianYangyang.Provider.homoclinicPoint` in `GrassmannianYangyang.Provider.Paper.HomoclinicPoint` using `GrassmannianYangyang.Library.Dynamics.SurfaceFlowBox` and `GrassmannianYangyang.Library.Dynamics.HyperbolicBranch`, conditional only on the frozen external stub `GE-X-contrerasOliveira` (`GrassmannianYangyang.externalHomoclinics`).
 
 ## Open issues
 

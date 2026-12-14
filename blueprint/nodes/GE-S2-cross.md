@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.homoclinicTransversality
 lean_module: GrassmannianYangyang.Frozen.Paper.HomoclinicTransversality
 lean_fingerprint: n1:00000000bbef2c6a
+provider_target: GrassmannianYangyang.Provider.homoclinicTransversality
+provider_module: GrassmannianYangyang.Provider.Paper.HomoclinicTransversality
+layer: paper
 ---
 
 # GE-S2-cross: Homoclinic transversality
@@ -34,25 +37,23 @@ See [GE-D2-KS](GE-D2-KS.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:261–265).
+Outline. Apply Theorem 2.14 ([GE-T2.14](GE-T2.14.md)) to produce an off-orbit homoclinic point $q$ for the hyperbolic periodic orbit $\gamma$, and invoke the equal-orbit ($\Gamma = \Delta$) case of the Kupka–Smale transversality condition (`hk.2`) to conclude that the weak stable and unstable branches meet transversely at $q$.
 
-~~~tex
-On the resulting oriented surface, which is $M$ itself if orientable,
-the metric is smooth and Kupka--Smale. Contreras and Oliveira
-\cite[Theorem~A]{CO} give a homoclinic point off the chosen orbit.
-The intersection is transverse by the equal-orbit case of the
-Kupka--Smale condition.
-~~~
+### Step 1: Homoclinic point off the periodic orbit
 
-Use [GE-T2.14](GE-T2.14.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:261-265.
+Apply [GE-T2.14](GE-T2.14.md) (`GrassmannianYangyang.homoclinicPoint o g hk γ hh`) to obtain a point $q \in S^1 M \setminus \Phi.\mathrm{orbit}(\gamma.\mathrm{point})$ satisfying `Approaches g.flow γ.point q atTop` and `Approaches g.flow γ.point q atBot`.
+
+Justification: All ambient and metric hypotheses of `GE-T2.14` match those of `GE-S2-cross` (`o`, `g`, `hk : KupkaSmale g`, `γ`, `hh : g.HyperbolicReturn γ.point γ.period`).
+
+### Step 2: Transversality from the diagonal Kupka–Smale clause
+
+Apply `hk.2 γ γ hh hh q hs hu` to obtain `g.transverse γ.point γ.point q`, and package `(q, hq, hs, hu, htrans)` as `g.HasTransverseHomoclinic γ.point`.
+
+Justification: By [GE-D2-KS](GE-D2-KS.md), `KupkaSmale g` includes `g.TransverseIntersections` for every ordered pair of hyperbolic periodic orbits, including the diagonal pair $(\gamma, \gamma)$, and `g.HasTransverseHomoclinic γ.point` is the conjunction of off-orbit membership, forward/backward approach, and `g.transverse γ.point γ.point q`.
 
 ## Lean correspondence
 
-Frozen statement candidate `GrassmannianYangyang.homoclinicTransversality` in `GrassmannianYangyang.Frozen.Paper.HomoclinicTransversality` (with `[Fact (finrank ℝ B = 2)]` per GE-D2-return advisory A1 and `g.flow.PeriodicTrajectory` defeq to `MarkedOrbit g` per advisory A2).
-
-Relative to registered literature inputs.
-
-- Import `GrassmannianEquidistribution.SmoothMetric.transverse_homoclinic` from `formalization/GrassmannianEquidistribution/Paper/Section02/Theorem_2_14/Proof.lean:24` at `836d63c`.
+Frozen statement `GrassmannianYangyang.homoclinicTransversality` in `GrassmannianYangyang.Frozen.Paper.HomoclinicTransversality` (with `[Fact (finrank ℝ B = 2)]` per GE-D2-return advisory A1 and `g.flow.PeriodicTrajectory` defeq to `MarkedOrbit g` per advisory A2), proved natively by `GrassmannianYangyang.Provider.homoclinicTransversality` in `GrassmannianYangyang.Provider.Paper.HomoclinicTransversality` directly from frozen `GE-T2.14` (`GrassmannianYangyang.homoclinicPoint`).
 
 ## Open issues
 
