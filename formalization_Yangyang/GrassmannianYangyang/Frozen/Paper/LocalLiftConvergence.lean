@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Paper.EndpointCurrent
+import GrassmannianYangyang.Provider.Paper.LocalLiftConvergence
 
 public noncomputable section
 
@@ -39,6 +40,6 @@ theorem localLiftConvergence
           (∀ j : ℕ, Continuous (fSeq j) ∧ tsupport (fSeq j) ⊆ K) →
           TendstoUniformlyOn fSeq f atTop K →
           Tendsto (fun j : ℕ ↦ ∫ z, fSeq j z ∂transport j) atTop (𝓝 (∫ z, f z ∂limitLift))) :=
-  by sorry
+  Provider.localLiftConvergence g gSeq
 
 end GrassmannianYangyang
