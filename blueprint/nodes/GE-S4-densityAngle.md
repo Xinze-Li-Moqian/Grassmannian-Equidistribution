@@ -38,38 +38,27 @@ See [GE-D4-L](GE-D4-L.md), [GE-D4-mass](GE-D4-mass.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:135–160).
+Outline. Compute the local transverse density from the Liouville volume in a crossing flow box. Count parameter pairs on general arcs by decomposing the crossing data into countably many injective pieces. For the same-metric complete line, integrate over angles on the Borel arclength restriction. This expands paper/sections/04-currents.tex:135–143.
 
-~~~tex
-For unoriented lines crossing a short arc parametrized by
-$g$-arclength $s$, the transverse density in the crossing angle is
-\begin{equation}\label{eq:crofton-density}
- \frac{1}{\pi}\sin\theta\,d\theta\,ds,\qquad 0<\theta<\pi .
-\end{equation}
-Indeed, contraction with the flow gives the normal speed
-$|\sin\theta|$ and summing the two orientations doubles $1/(2\pi)$.
-The formula counts crossings with multiplicity for a general smooth
-arc. Write $\ell_g(c)$ for the minimum length in the class $c$,
-realized by a closed geodesic. Integration in angle gives
-\begin{equation}\label{eq:crofton}
- i(c,C_g)=\frac{2}{\pi}\ell_g(c),\qquad
- i(C_g,C_g)=\frac{2}{\pi}A_g .
-\end{equation}
-For the first identity, integrate along a minimizing representative.
-For the second, integrate along lines of the first factor against
-their transverse measure, modulo deck transformations. Arclength
-times this measure has total mass $L_g(S_gM)=A_g$ downstairs.
-Thus $C_g$ is $2/\pi$ times the customary Liouville current with
-intersection equal to marked length. Compare
-\cite[Proposition~4.1, Definition~4.2 and Proposition~4.4]{Constantine}.
-For any current $\alpha$ put
-\begin{equation}\label{eq:length-current}
- \ell_g(\alpha)=\frac{\pi}{2}i(\alpha,C_g).
-\end{equation}
-This extends marked length and gives $\ell_g(C_g)=A_g$.
-~~~
+### Step 1: Describe the Liouville volume in a local crossing box
 
-Use [GE-S4-lift](GE-S4-lift.md), [GE-S2-liouville](GE-S2-liouville.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:135-143.
+Justification: The normalization of [GE-D4-mass](GE-D4-mass.md) gives $dA_g,d	heta/(2pi)$ on a local lifted oriented unit sphere chart. The area multiplier cancels the probability normalization and the local lift keeps the same sheet mass. At a transverse hit, let $s$ be the arc parameter and write the target direction as $cos	heta,T(s)+sin	heta,N(s)$, where $T$ is the given unit tangent and $N$ is the chosen normal. In dimension two a continuous choice of unit orthogonal normal agrees locally with one choice of smooth rotation of $T$, so it is smooth near the hit. The parametrization by $(s,	heta)$ is a transversal in phase space when $sin	heta
+e0$. Add the signed flow time $u$ from this transversal. At $u=0$ the determinant of the two base derivatives along $s$ and $u$ in an orthonormal frame is $sin	heta$. The derivative along $	heta$ has zero base projection and unit vertical angular derivative; the other vertical components do not affect the determinant. The absolute volume density of the pullback is therefore $|sin	heta|/(2pi)$ at time zero. Flow invariance of the Liouville measure, supplied by [GE-S2-liouville](GE-S2-liouville.md) and lifted on sheets as in [GE-S4-lift](GE-S4-lift.md), transports this density to each time in the box. The inverse function theorem and the change-of-variables formula give the local density $|sin	heta|,ds,d	heta,du/(2pi)$.
+
+### Step 2: Compare the flow-box volume with the oriented transverse law
+
+Justification: Shrink each crossing box so that any oriented orbit meets its transverse slice at most once. To see that this is possible, suppose contrary meetings occur for arbitrarily small slices about one phase point. Both meeting points converge to that phase point. Properness of the lifted flow bounds the time differences, so along a subsequence a limiting time fixes the phase point. Freeness makes that time zero. The local inverse-function flow box already excludes two different hits with small time difference, a contradiction. The parametrization of the injective crossing slice by centered paths is Borel. It uses the Borel recentering rule of GE-S4-lift; on actual paths the inverse crossing time on that slice is Borel as well, by the Borel inverse theorem for an injective map between standard Borel spaces. Here the slice lies in a real coordinate box and the continuous-path space is separable metrizable with its compact-open topology; it is Polish since the disk admits a complete compatible metric. Countably many compact intervals in the source and a compatible complete metric on the disk give a complete compact-open metric.
+
+On a Borel subset of an injective slice take a fixed short time interval inside the flow-box coordinates. The phase volume is its time length times the crossing density integrated over the subset, by Step 1. The transverse product description of the same phase measure uses time from the canonical center. That time differs from the local time by a Borel translation depending on the line, so the time length of every strip is unchanged. Dividing by the positive time length identifies the oriented transverse measure on the subset with the stated angle and arclength density.
+
+### Step 3: Count all parameter pairs and fold the two orientations
+
+Justification: The transverse crossing data $(s,	heta)$ lie in the second-countable open parameter domain with $	heta
+e0,pi,2pi$. Choose countably many open injective slices as in Step 2 and remove earlier slices to obtain disjoint Borel pieces. For each path the number of visits in a Borel subset of a piece is the indicator that its unique crossing datum there belongs to the subset. Each indicator is measurable by the slice parametrization. Each datum gives exactly one oriented actual path and one time on its centered parametrization. Conversely each transverse hit determines its unique angle in $(0,2pi)$, so summing the indicators counts precisely the frozen parameter pairs even if a path has several hits on the original arc. Monotone convergence and Step 2 give the first integral identity. Applying it to the inverse image of a Borel set under the fold modulo $pi$ gives the second identity. Each branch contributes $|sin	heta|/(2pi)$, and the fold sends both contributions to the density $sin	heta/pi$ on $(0,pi)$.
+
+### Step 4: Integrate the angular law on the Borel arclength restriction
+
+Justification: Fix a complete first lifted geodesic of the same metric and a Borel arclength set $S$. By [GE-S4-linked](GE-S4-linked.md), a meeting with a distinct actual line is transverse, is unique, and corresponds to linked endpoints. The distinctness excludes the first line itself, which contributes no transverse visits. The transverse law gives almost-everywhere correct endpoints, so restricting to the good lines in the frozen second clause does not change the measure. Cover the first line by short open arc intervals with smooth orthonormal frames, partition $S$ into Borel restrictions inside those intervals, and apply Steps 2–3. Unique crossing makes the corresponding sets of centered paths disjoint. Boundaries of arc subdivisions have zero mass by the density. Integrating $|sin	heta|/(2pi)$ on $(0,2pi)$ gives $2/pi$ and countable additivity gives the extended mass $operatorname{ofReal}(2/pi),operatorname{volume}(S)$.
 
 ## Lean correspondence
 

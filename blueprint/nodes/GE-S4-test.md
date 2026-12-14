@@ -34,41 +34,28 @@ See [GE-D4-push](GE-D4-push.md), [GE-D2-radial](GE-D2-radial.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:173–201).
+Outline. Choose one cutoff for the entire converging family. Normalize by its time integral on each line, apply the transverse product formula, and extend the continuous integrands to the ambient bundle with a common support. This expands paper/sections/04-currents.tex:174–201.
 
-~~~tex
-The limit is invariant by \eqref{eq:invariance-limit} and reversal
-symmetry passes to the limit. Let $\psi$ be continuous with compact
-support on endpoint pairs. Hyperbolic lines with endpoint pairs
-in a compact neighborhood of $\supp\psi$ meet a fixed compact ball.
-Uniform tracking puts all corresponding lines for $g$ and the $g_j$
-through a common larger ball. Take
-$\chi\in C_c^\infty(\widetilde M)$ nonnegative and equal to one on
-a still larger ball. For $(h,\rho)$ equal to $(g_j,\nu_j)$ or
-$(g,\nu)$, put
-\[
- T_h(v)=\int_{\mathbb R}\chi(\gamma_v^h(t))\,dt .
-\]
-This is uniformly bounded below by a positive constant on the
-relevant lines. For starting points in $\supp\chi$, all visits to
-$\supp\chi$ occur in a common bounded time interval by minimization.
-Hence $T_h(v)$ varies continuously there with $h$ and $v$. If
-$\widetilde\rho$ denotes the local lift of $\rho$, disintegration gives
-\begin{equation}\label{eq:current-test}
- \int\psi\,d\mathcal C_h(\rho)
- =\int_{S_h\widetilde M}
-   \frac{\chi(\pi v)\psi(v_h^-,v_h^+)}{T_h(v)}\,d\widetilde\rho(v).
-\end{equation}
-The factor $\chi/T_h$ integrates to one along each relevant line.
-Define the quotient in \eqref{eq:current-test} to be zero wherever
-$T_h=0$. At such a point either the base point lies outside
-$\supp\chi$ or the endpoint pair lies outside the chosen neighborhood
-of $\supp\psi$. Thus the numerator vanishes on a neighborhood there.
-Joint continuity and the common compact support give uniform convergence
-of the integrands under radial identification.
-~~~
+### Step 1: Fix a common smooth cutoff and visit bounds
 
-Use [GE-S4-track](GE-S4-track.md), [GE-S4-end](GE-S4-end.md), [GE-S4-radon](GE-S4-radon.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:174-201.
+Justification: Apply [GE-S4-track](GE-S4-track.md) once to the full sequence and its limit in the fixed auxiliary disk. It gives the same quasigeodesic factor $lambda$ and tracking bound $D$ for each line. The compact support of $psi$ has a positive minimum separation of its endpoint pairs if it is nonempty. The chord midpoint argument of [GE-S4-radon](GE-S4-radon.md) puts a point of every auxiliary line with those ends in a common compact hyperbolic ball. Use the tracking bound from each auxiliary line to its lifted line. At the resulting point of the lifted line the distance from zero is bounded by the radius of that ball plus $D$. For one time unit on each side, the lifted line remains within the same bound enlarged by $lambda$. Choose a Euclidean subdisk of radius $r<1$ that includes the resulting closed hyperbolic ball. Take a smooth nonnegative $chi$ equal to one on that subdisk and supported in a larger compact subdisk. A smooth bump in $|z|^2$ with a plateau at the smaller radius gives this cutoff. Thus $T=int_{mathbb R}chi(c(t)),dt$ is at least $2$ whenever $psi$ is nonzero on the endpoints. The zero test can use any such compact cutoff and positive lower bound.
+
+Every individual lifted path leaves each compact set at both ends by the lower quasigeodesic estimate. For starting points in a fixed compact subdisk containing the support of $chi$, the upper bound on the allowable times of a visit to that support is uniform. In fact, the auxiliary distance from start to a visit is bounded by the diameter of the subdisk, and the lower quasigeodesic inequality then bounds the absolute time by $lambda$ times that diameter. Each cutoff integral is finite. For starts in the chosen subdisk it agrees with the integral on one fixed bounded time interval.
+
+### Step 2: Form a jointly continuous integrand on the incidence space
+
+Justification: Use the compact parameter space consisting of a convergent sequence of isolated points and its limiting point, and map it continuously to the corresponding metrics. Keep the reference sphere fixed by radial identification. The set of incident pairs $(z,v)$, with $p(z)$ equal to the base point of $v$, is closed in the ambient disk times reference sphere. The lifted paths depend jointly continuously on time and on these initial data and parameters, by the covering homotopy lifting argument of [GE-S4-end](GE-S4-end.md). That theorem also supplies continuous unordered endpoints, using the continuous coefficients of the ordered pair.
+
+Define a continuous auxiliary denominator by integrating the cutoff on the fixed finite interval of Step 1 for every initial pair, including starts outside the cutoff subdisk. Continuity follows from continuity on that compact time interval. For starts in the subdisk it is the true time integral. Replace the auxiliary denominator by its maximum with $delta=1$. This is strictly positive and continuous, and on ${psi
+e0}$ inside the cutoff support it equals the true denominator. The numerator is zero when the start is outside the cutoff support or the test is zero. Thus the resulting continuous quotient is exactly the frozen quotient on the whole incidence space, including the convention at zero denominator.
+
+### Step 3: Extend to the ambient product with a common compact support
+
+Justification: The reference sphere is compact metrizable by its local bundle charts and the second-countable Hausdorff base. The product of the compact parameter space, the disk and that sphere is metrizable and hence normal. Extend the jointly continuous quotient from its closed incidence subspace by the real Tietze theorem, using `ContinuousMap.exists_extension`. Multiply the extension by a continuous disk cutoff equal to one on the compact support of $chi$ and supported in a slightly larger compact subdisk. On the incidence subspace this preserves the prescribed quotient. Its sections have support contained in that closed subdisk times the compact sphere, a common compact set $K$. Joint continuity on the product of the parameter space with $K$ gives uniform convergence of the sections at the limiting parameter. Outside $K$ every section vanishes. These sections give the ambient functions and the uniform convergence in the frozen statement.
+
+### Step 4: Evaluate the cutoff against every represented lift
+
+Justification: For each endpoint representative, use the transverse law and the product lift from its graph. By the local-lift uniqueness of [GE-S4-lift](GE-S4-lift.md), this equals any local lift of the same finite measure given to the frozen formula. On each actual oriented line its endpoint pair is fixed under time shifts, and the total cutoff integral is unchanged because Lebesgue measure is translation invariant. The time integral of the normalized cutoff is one on all lines where the endpoint test is nonzero. It follows by the product formula and Tonelli on the positive and negative parts that the phase integral equals the endpoint test integral. The absolute integrals are finite: the compact support of the integrand has finite lifted mass by the finite sheet cover, and the push is finite on the compact endpoint support by GE-S4-radon. This proves the formula for the arbitrary supplied lifts and representatives.
 
 ## Lean correspondence
 

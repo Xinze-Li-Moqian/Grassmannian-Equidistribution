@@ -34,9 +34,25 @@ See [GE-D4-push](GE-D4-push.md), [GE-D2-radial](GE-D2-radial.md).
 
 ## Proof
 
-Outline. Cover the compact support by finitely many sheets, split the test by a subordinate partition of unity and extend each descended piece by zero. Weak convergence applies separately to the finitely many summands.
+Outline. Transport each local lift into the same incidence bundle. Split a fixed compactly supported test into sheetwise tests downstairs. Uniform compact mass bounds then allow varying tests. This expands paper/sections/04-currents.tex:202–204.
 
-The source argument is located at paper/sections/04-currents.tex:202-204.
+### Step 1: Transport the sheet identities to the reference sphere
+
+Justification: The radial homeomorphism preserves the base point. Pushing a local lift forward on the sphere coordinate therefore preserves its almost-everywhere incidence identity. On an open injective sheet, restriction by the disk coordinate commutes with this pushforward. Under projection to the reference sphere, the frozen sheet identity becomes exactly the weakly converging downstairs pushforward restricted by the same footpoint condition. The limit lift already satisfies this reference-sheet identity. Thus all the measures to be tested use one common covering and one reference sphere.
+
+### Step 2: Descend fixed compactly supported tests on finitely many sheets
+
+Justification: Project a compact support into the disk. Cover that compact set by finitely many open injective sheets and choose continuous cutoff functions with compact supports inside the respective sheets, summing to one on the projected support. Such cutoffs are obtained by shrinking to relatively compact sheet neighborhoods and taking a partition of unity on that compact set. Multiplying the test by the pulled-back cutoff in the disk variable gives a finite sum of compactly supported continuous tests, each supported inside a single sheet.
+
+For each piece on a sheet $V$, define its test downstairs on the footpoint preimage of $p(V)$ by using the continuous inverse of $p|_V$ for the disk coordinate. Extend by zero to the rest of the reference sphere. The support in the disk is a compact subset of $V$, so its projected image is closed in the compact Hausdorff base and is contained in $p(V)$. Near each point outside $p(V)$ the extended test is zero. Hence the extension is continuous, and it is bounded on the compact reference sphere. Incidence and the sheet identity from Step 1 identify its integral downstairs with the integral of the original piece against the reference lift. Weak convergence downstairs applies to each piece and finite summation gives the first conclusion.
+
+### Step 3: Bound the lifted masses uniformly on each compact set
+
+Justification: Cover the disk projection of a fixed compact set $K$ by finitely many open injective sheets. Each lifted mass on a sheet is the corresponding finite downstairs mass over its image and is bounded by the entire downstairs mass. Weak convergence with the constant test one gives convergence of the downstairs total masses, so they and the limit mass have one finite bound. Multiplying by the number of sheets gives a single finite bound for the lifts on $K$. Choose its nonnegative real value for the bound in the frozen statement.
+
+### Step 4: Pass from fixed to uniformly varying tests
+
+Justification: Continuity and the common compact support give integrability for each test against the corresponding measure using Step 3. The absolute integral of the difference of the varying test and the fixed limit test is at most the uniform difference on $K$ times the common mass bound there. It tends to zero. The integral of the fixed limit test converges by Step 2, so adding the vanishing difference proves the final conclusion.
 
 ## Lean correspondence
 

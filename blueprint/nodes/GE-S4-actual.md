@@ -36,22 +36,27 @@ See [GE-D4-push](GE-D4-push.md), [GE-D4-intersection](GE-D4-intersection.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:119–128).
+Outline. Restrict to the Borel space of genuine paths with their correct ideal endpoints. Compare there the pullback of the endpoint transversal with the crossing-point transversal for the same free action. This expands paper/sections/04-currents.tex:119–125.
 
-~~~tex
-No inverse to the endpoint map is needed. For the pairing pull
-a fundamental domain on linked endpoint pairs back to pairs of
-actual lines. This is again a fundamental domain, by equivariance
-and freeness of the action on linked pairs. For a common metric
-every such pair crosses exactly once, even when several lines have
-the same endpoints. Thus the actual crossing point may equally
-well be used to choose the domain. For the orbital measure of a
-closed geodesic $\gamma$, each orientation contributes half the
-traversal multiplicity on every lift, giving
-$\mathcal C_g(\nu_\gamma)=c$, the current of its class.
-~~~
+### Step 1: Establish measurable support and endpoint correctness
 
-Use [GE-S4-domain](GE-S4-domain.md), [GE-S4-linked](GE-S4-linked.md), [GE-S4-radon](GE-S4-radon.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:119-125.
+Justification: For a fixed metric and initial unit vector, the base geodesic depends continuously on time and the initial vector. The set of pairs of a path and an initial unit vector whose projections agree at every time is closed, as an intersection of closed equality sets. The downstairs unit sphere is compact, so its projection onto the path space is closed by `isClosedMap_fst_of_compactSpace`. This is the set of actual lifted lines.
+
+The condition that a continuous path has a complex limit at positive infinity is Borel. For each positive integer $n$ require a rational threshold beyond which all pairs of rational evaluations are within $1/n$. By continuity and density this is equivalent to the Cauchy criterion at infinity, with complex completeness supplying the limit. The negative end is analogous. On these Borel subsets the limits are measurable, as limits of the integer evaluations. Thus the condition that both limits have the coefficients of a supplied measurable endpoint map is Borel. Intersect these predicates to obtain the good paths for each input. The frozen representation hypotheses give full transverse measure to the good paths. Both laws are sigma-finite by the transverse predicate, so their product gives full measure to the product of the good supports.
+
+### Step 2: Obtain a Borel crossing point on good linked pairs
+
+Justification: The linked predicate is Borel on the unordered coefficient pairs. Locally label each of the distinct endpoints in disjoint neighborhoods. The continuous determinant expression with its strict sign then defines an open set, invariant under renaming the roots. For pairs of good paths whose endpoints are linked, their ranges are distinct, since the same unit-speed line has the same unordered ideal ends. [GE-S4-linked](GE-S4-linked.md) gives one meeting and unique crossing parameters. The equality of the two path evaluations defines a closed incidence set in the product of path and parameter spaces. Restrict times to $[-n,n]^2$. Projection over this compact parameter interval is closed, so the hitting set of path pairs is closed. On its intersection with the linked good support, the unique parameter pair depends continuously on the paths in the relative topology: projecting the restricted equality graph intersected with a closed parameter subset is closed by compactness, and detects the inverse image of that subset. On this set evaluation at the crossing time is also continuous. Use the Borel partition according to the first $n$ for which a hit occurs. The crossing point is therefore Borel on all good linked pairs. Its restriction to $W$ gives exactly the measurable set in the frozen statement.
+
+### Step 3: Compare the two transversals of the free action on actual pairs
+
+Justification: The canonical centered representative of each oriented line is unique. Apply [GE-S4-lift](GE-S4-lift.md) to each input. The deck map on centered paths is Borel, given by application of the deck transformation and recentering. It preserves the oriented transverse measure and forms an action on the centered paths. Correct endpoints on transformed paths agree with the translated unordered endpoints, since the deck action extends continuously to the closed disk. Correctness for a supplied measurable representative may only hold almost everywhere. Intersect the centered good supports with their inverse images under every deck transformation. The deck group is countable, by its free action on a discrete covering fiber in a second-countable disk, and its action preserves the law. Hence the smaller supports are invariant and still have full measure, with both endpoint maps equivariant there.
+
+The endpoint map on ordered pairs pulls back the endpoint transversal $D$ to a Borel transversal on these actual linked pairs. Its image orbit meets $D$ at one point, and the action on linked endpoint pairs is free by the auxiliary crossing point argument of [GE-S4-domain](GE-S4-domain.md). Therefore exactly one deck element moves each pair into the pullback of $D$, regardless of the number of actual lines with a given endpoint pair. The actual crossing point is also equivariant. Its preimage of $W$ is a second Borel transversal, since $W$ meets each disk covering fiber exactly once and the deck action is free on the disk. Partition the first transversal by the countably many deck elements taking its points into the second. Transverse product invariance and countable additivity identify their masses, using the same comparison as in GE-S4-domain.
+
+### Step 4: Identify the endpoint mass with the restricted product
+
+Justification: The componentwise pushforward of the two sigma-finite transverse laws is the product of their pushed currents. This follows first on measurable rectangles and then by the product measure identity for measurable maps, since the current measures are locally finite and sigma-finite on the locally compact second-countable endpoint space. Therefore the mass of the pullback of $D$ is its product current mass in the frozen intersection definition. By Step 3 it equals the mass of the actual crossing transversal. Restoring the null complement of the invariant good support does not change either extended mass.
 
 ## Lean correspondence
 
