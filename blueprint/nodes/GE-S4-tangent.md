@@ -1,7 +1,7 @@
 ---
 id: GE-S4-tangent
 kind: step
-status: formalized
+status: accepted
 source: "§4 lem:length-bound (overleaf/sections/04-currents.tex:55) · paper/sections/04-currents.tex:219-225"
 package: currents
 statement_inputs: [GE-D4-L, GE-D4-intersection, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-reverse, GE-D1-sphere, GE-D2-radial, GE-D4-current, GE-D4-mass, GE-D4-push]
@@ -69,3 +69,4 @@ The mixed-metric meeting implication uses the lower tracking bound of [GE-S4-tra
 - 2026-12-13 | reviewer: ctx_6270689aa859 | scope: statement | verdict: pass | campaign/reviews/currents-tracking-inputs-and-tangencies-statement-v1.md
 - 2026-12-13 | reviewer: ctx_2e8edb3cee52 | scope: expansion | verdict: pass | campaign/reviews/currents-tracking-and-comparison-expansion.md
 - 2026-12-14 | reviewer: ctx_ec6cfdb445d6 | scope: expansion | verdict: pass | campaign/reviews/currents-tangent-expansion-v2.md
+- 2026-12-14 | reviewer: ctx_4d3224ed20cb | scope: acceptance | verdict: pass | campaign/reviews/currents-tangent-acceptance-v1.md
