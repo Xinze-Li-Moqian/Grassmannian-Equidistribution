@@ -1,11 +1,11 @@
 ---
 id: GE-S4-orbit
 kind: step
-status: statement-frozen
+status: formalized
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:125-128"
 package: currents
 statement_inputs: [GE-D4-push, GE-D4-curve, GE-D1-sym, GE-D1-flow, GE-D1-metric, GE-D1-orbit, GE-D1-region, GE-D1-reverse, GE-D1-sphere]
-proof_inputs: [GE-S4-radon, GE-S4-axes, GE-S4-hyp, GE-S4-track, GE-S4-diskGeometry, GE-S4-lift]
+proof_inputs: [GE-S4-radon, GE-S4-axes, GE-S4-track, GE-S4-diskGeometry, GE-S4-lift, GE-D1-base, GE-D5-class]
 owner: unassigned
 interface_version: 1
 difficulty: hard

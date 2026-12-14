@@ -8,6 +8,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.OrbitalCurrent
 
 public noncomputable section
 
@@ -56,6 +57,6 @@ theorem orbitalCurrent
           (closedCurveCurrent g o boundary).2 γ α →
           (endpointCurrent g p hp).2.2
             (Real.toNNReal γ.period • (symmetrizedOrbit (reversal g) γ).toFiniteMeasure) α :=
-  by sorry
+  Provider.orbitalCurrent g h hg o
 
 end GrassmannianYangyang
