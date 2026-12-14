@@ -7,6 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianEquidistribution.Paper.Definitions.Fourier.ModeDensity
 public import GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+import GrassmannianYangyang.Provider.Paper.Szego
 
 @[expose] public noncomputable section
 
@@ -45,6 +46,7 @@ theorem szego
         ∃ F : D, Series u F ∧
           (∀ f : S → ℂ, SmoothTest o f → (F f + conj (F (fun z ↦ conj (f z)))) / 2 = u f) ∧
           WeakFirstIntegral o F ∧ HasMode o F 0 (pairing (liouville g)) ∧ HasMode o F 1 (fun _ ↦ 0)
-      Low u → Positive u := by sorry
+      Low u → Positive u :=
+  Provider.szego g o u
 
 end GrassmannianYangyang

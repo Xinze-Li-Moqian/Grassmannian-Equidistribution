@@ -1,7 +1,7 @@
 ---
 id: GE-S2-Szego
 kind: step
-status: statement-frozen
+status: formalized
 source: "§2 lem:positive-modes (overleaf/sections/02-preliminaries.tex:167) · overleaf/sections/02-preliminaries.tex:205-220 · paper/sections/02-preliminaries.tex:118-134"
 package: fourier
 statement_inputs: [GE-D2-mode, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]
