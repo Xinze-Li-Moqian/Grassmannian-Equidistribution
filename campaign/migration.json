@@ -210,11 +210,11 @@
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Pullback"
    ],
    "depth": 6,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-169",
    "lines": 103,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:08:32+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.CommonCutoffs": {
    "commit": null,
@@ -2733,7 +2733,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Section02.Lemma_2_7.Abel": {
-   "commit": null,
+   "commit": "796c0a515c777df31ed624121485d7d6092a1ebb",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Fourier.Angular.Herglotz",
     "GrassmannianEquidistribution.Analysis.Fourier.Angular.LocalExpansion"
@@ -2742,8 +2742,8 @@
    "holder": "Lead 6",
    "id": "MIG-168",
    "lines": 121,
-   "since": "2026-12-14T17:08:31+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:08:53+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.AngularTests": {
    "commit": null,
