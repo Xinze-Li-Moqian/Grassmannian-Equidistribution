@@ -2116,5 +2116,263 @@
     "external_inputs": [],
     "distance": "different",
     "gap": "No original project declaration. Use TauCeti.FiniteCWType.of_isManifold and TauCeti.eulerChar directly."
+  },
+  {
+    "node": "GE-D2-index",
+    "package": "jacobi",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.negativeIndex",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Index.lean",
+        "line": 33,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.normalIndex",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Index.lean",
+        "line": 30,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same compactly supported scalar normal variation and negative index convention."
+  },
+  {
+    "node": "GE-L2.3",
+    "package": "jacobi",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.conjugateDirection_iff_negativeIndex",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean",
+        "line": 34,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.isOpen_conjugateDirection",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean",
+        "line": 59,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.conjugateDirection_flow",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean",
+        "line": 64,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.normalIndex_persists",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Persistence.lean",
+        "line": 58,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.index_criterion",
+        "file": "formalization/ExternalInputs/Applications.lean",
+        "line": 44,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.morseIndex",
+        "node": "GE-X-morseIndex"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Combine the segment criterion, flow transport and openness for the varying metric."
+  },
+  {
+    "node": "GE-L2.4",
+    "package": "jacobi",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.index_eq_of_positive_jacobi",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/IndexForm/Scalar.lean",
+        "line": 42,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.no_positive_jacobi",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_4/Proof.lean",
+        "line": 28,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.morseIndex",
+        "node": "GE-X-morseIndex"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "The square identity is strict. Excluding positive solutions on conjugate geodesics uses the index criterion."
+  },
+  {
+    "node": "GE-L2.5",
+    "package": "jacobi",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Surface.jacobi_of_first_integral",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_5/FirstIntegral.lean",
+        "line": 66,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.OrbitCharts.jacobi",
+        "file": "formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/Charts.lean",
+        "line": 93,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Join the chart covector formula with the first-integral specialization and match the minus sign."
+  },
+  {
+    "node": "GE-S2-closed",
+    "package": "jacobi",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.isClosed_noConjugatePoints",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean",
+        "line": 76,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.closed_no_conjugate",
+        "file": "formalization/ExternalInputs/Applications.lean",
+        "line": 49,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.morseIndex",
+        "node": "GE-X-morseIndex"
+      }
+    ],
+    "distance": "identical",
+    "gap": "The closed locus agrees after unfolding no conjugate points."
+  },
+  {
+    "node": "GE-S2-covector",
+    "package": "jacobi",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.OrbitCharts.jacobi",
+        "file": "formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/Charts.lean",
+        "line": 93,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Read the transported angular component in orbit charts, then use the frame for nonvanishing of the pair."
+  },
+  {
+    "node": "GE-S2-frame",
+    "package": "jacobi",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Surface.AngularFrame.frame_equations_of_le",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/ChartFields.lean",
+        "line": 62,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.AngularData.HasSurfaceFrame.brackets",
+        "file": "formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/SurfaceAtlas.lean",
+        "line": 53,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Assemble the pointwise bracket formulas over oriented chart coverage."
+  },
+  {
+    "node": "GE-S2-persist",
+    "package": "jacobi",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.continuous_normalIndex_C2",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Persistence.lean",
+        "line": 33,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.normalIndex_persists",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Persistence.lean",
+        "line": 58,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.negativeIndex_flow",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Invariance.lean",
+        "line": 41,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.negativeIndex_reverse",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Invariance.lean",
+        "line": 48,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Combine chart C² continuity with translation and reflection of compact test functions."
+  },
+  {
+    "node": "GE-S2-segment",
+    "package": "jacobi",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.interior_conjugate_iff_negative_test",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Segment.lean",
+        "line": 30,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.hasConjugatePoints_iff_segment",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Jacobi/Segment.lean",
+        "line": 50,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.morseIndex",
+        "node": "GE-X-morseIndex"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Enlarge the endpoint interval to make the conjugate time interior and extend compact tests to the line."
+  },
+  {
+    "node": "GE-S2-square",
+    "package": "jacobi",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.index_eq_of_positive_jacobi",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/IndexForm/Scalar.lean",
+        "line": 42,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same completed square against a positive Jacobi solution with compact support on the test."
   }
 ]
