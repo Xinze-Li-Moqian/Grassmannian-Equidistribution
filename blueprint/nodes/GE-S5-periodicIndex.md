@@ -1,7 +1,7 @@
 ---
 id: GE-S5-periodicIndex
 kind: step
-status: formalized
+status: accepted
 source: "Periodic index argument · paper/sections/05-selection.tex:62–95"
 package: geodesics
 statement_inputs: [GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere, GE-D1-base, GE-D1-region, GE-D5-class]
@@ -68,3 +68,4 @@ The provider uses TauCeti's moving-endpoint second variation of length and the n
 ## Review log
 - 2026-12-14 | reviewer: ctx_f5ace7c946d1 | scope: statement | verdict: pass | campaign/reviews/geodesics-periodic-statement-v1.md
 - 2026-12-14 | reviewer: ctx_6d7a44327257 | scope: expansion | verdict: pass | campaign/reviews/geodesics-periodic-children-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_2d9ff44d6395 | scope: acceptance | verdict: pass | campaign/reviews/geodesics-periodic-index-acceptance-v1.md
