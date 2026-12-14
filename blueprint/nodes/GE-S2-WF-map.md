@@ -1,7 +1,7 @@
 ---
 id: GE-S2-WF-map
 kind: step
-status: formalized
+status: accepted
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:276-281 · paper/sections/02-preliminaries.tex:249-256"
 package: fourier
 statement_inputs: [GE-D2-wave]
