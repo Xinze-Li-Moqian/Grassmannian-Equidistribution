@@ -1,7 +1,7 @@
 ---
 id: GE-S3-stable
 kind: step
-status: formalized
+status: accepted
 source: "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:176-181"
 package: analytic
 statement_inputs: [GE-D2-return, GE-D2-KS, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
@@ -75,3 +75,4 @@ The provider constructs the analytic box and ambient projection on the orientati
 ## Review log
 - 2026-12-13 | reviewer: ctx_c76aff2037d2 | scope: statement | verdict: pass | campaign/reviews/analytic-bridges-statement-v1.md
 - 2026-12-14 | reviewer: ctx_f5b74c2fafc8 | scope: expansion | verdict: pass | campaign/reviews/analytic-stable-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_6445b8b76532 | scope: acceptance | verdict: pass | campaign/reviews/analytic-stable-acceptance-v1.md
