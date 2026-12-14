@@ -2384,7 +2384,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.ChangeAtlas": {
-   "commit": null,
+   "commit": "9015484987c92d52615114b03a4afacf01bf5e19",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.LocalIsometry",
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
@@ -2393,8 +2393,8 @@
    "holder": "Statement lead",
    "id": "MIG-162",
    "lines": 63,
-   "since": "2026-12-14T17:03:57+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:04:30+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.ClosedGeodesic": {
    "commit": null,
