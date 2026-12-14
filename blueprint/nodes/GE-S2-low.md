@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.lowModes
 lean_module: GrassmannianYangyang.Frozen.Paper.LowModes
+provider_target: GrassmannianYangyang.Provider.lowModes
+provider_module: GrassmannianYangyang.Provider.Paper.LowModes
+layer: paper
 lean_fingerprint: n1:00000000d2ef76de
 ---
 
@@ -54,12 +57,19 @@ Justification: For k=0 the density equals one on almost every fibre. Reversal in
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
+Unconditional provider `GrassmannianYangyang.Provider.lowModes` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/LowModes.lean`, rewriting and adapting the proof directly for `GrassmannianYangyang.lowModes` without importing or wrapping `Paper.Section02.Lemma_2_6.Admissible`, `Paper.Section02.Lemma_2_6.Generator`, or `Paper.Section03.Proposition_3_4.ModePairing`, and without invoking `GE-X-blpSmoothProjection` (depends only on `[propext, Classical.choice, Quot.sound]`).
 
-- Import `GrassmannianEquidistribution.SmoothMetric.zero_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Admissible.lean:67` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.odd_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Admissible.lean:75` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.firstIntegral_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Admissible.lean:94` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.modeDensity_bound` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/ModeDensity.lean:39` at `836d63c`.
+- Step 1 (`IsDistribution`, `IsRealDistribution`, `WeakFirstIntegral`): `pairing_isDistribution`, `pairing_isReal`, `orbit_hasDerivAt_in_chart`, `flowDerivative_eq_in_chart`, `smoothAtDirection_orbit_hasDerivAt`, `continuous_flowDerivative_of_smooth`, and `weakFirstIntegral_of_admissible` (differentiating smooth angular-frame tests directly along unit geodesic orbits on `UnitSphere g` and applying `GrassmannianEquidistribution.integral_generator_eq_zero`).
+- Step 2 (canonical density bound & measurability): `modeDensity_norm_le_one`, `measurable_modeDensity_aux`, and `modeDensity_turn_aux`.
+- Step 3 (mode pairing): `integrable_dualMode` (proving integrability of `dualMode o k f` directly from joint continuity on compact `UnitSphere g × AddCircle (2 * π)`, without needing smoothness from `GE-X-blpSmoothProjection`) and `hasMode_modeDensity_of_admissible` (using the canonical fibre kernel disintegration `g.integral_disintegrate_admissible` and `g.conditional_admissible`).
+- Step 4 (zeroth and odd modes): `hasMode_zero_of_admissible` (via area-projection marginal and `Measure.integral_bind`), `hasMode_odd_of_admissible` (via reversal invariance, `integrable_dualMode`, and `dualMode_turn_pi`, unconditionally without `GE-X-blpSmoothProjection`), assembled with `odd_one` in `GrassmannianYangyang.Provider.lowModes`.
+
+Original reference declarations adapted/rewritten (not wrapped):
+- `GrassmannianEquidistribution.SmoothMetric.zero_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Admissible.lean:67` at `836d63c`.
+- `GrassmannianEquidistribution.SmoothMetric.odd_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Admissible.lean:75` at `836d63c`.
+- `GrassmannianEquidistribution.SmoothMetric.firstIntegral_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Admissible.lean:94` at `836d63c`.
+- `GrassmannianEquidistribution.SmoothMetric.modeDensity_bound` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/ModeDensity.lean:39` at `836d63c`.
+- `GrassmannianEquidistribution.SmoothMetric.pairing_modeDensity` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/ModePairing.lean:32` at `836d63c`.
 
 ## Open issues
 
