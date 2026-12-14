@@ -1053,18 +1053,18 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.BranchGraph": {
-   "commit": null,
+   "commit": "3dced3c5f0dd8ebac779a526e3b6f140ceaf4211",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.StableManifold.Bounds",
     "GrassmannianEquidistribution.Dynamics.StableManifold.BranchTails",
     "GrassmannianEquidistribution.Dynamics.StableManifold.Graph"
    ],
    "depth": 10,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-221",
    "lines": 95,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:18:27+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.BranchTails": {
    "commit": "67261d1eb0a9f1520c450e6f8700e10aeb72c4c8",
@@ -1381,11 +1381,11 @@
     "GrassmannianEquidistribution.LinearAlgebra.Planar.Hyperbolicity"
    ],
    "depth": 10,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-222",
    "lines": 63,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:18:15+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.AnalyticFlow": {
    "commit": "31a78d5aeaabf611b6a1023b9a3d3833b76d5212",
