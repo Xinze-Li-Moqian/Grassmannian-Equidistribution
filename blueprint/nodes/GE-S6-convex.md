@@ -59,3 +59,4 @@ Open. No complete provider identified for this scope.
 
 
 ## Review log
+- 2026-12-14 | reviewer: ctx_b81aa6c7ee1f | scope: statement | verdict: pass | campaign/reviews/special-leaves-statement-v1.md
