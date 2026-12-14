@@ -20,6 +20,7 @@ public import Mathlib.Probability.Kernel.Basic
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.AngularRigidity
 
 @[expose] public noncomputable section
 
@@ -96,6 +97,7 @@ theorem angularRigidity
               let J : ℝ := ∫ x, ∫ z, ∫ w, sine z w ∂κ x ∂κ x ∂A₀
               (currentIntersection action).2 D α α ≤ ENNReal.ofReal J ∧
                 J ≤ 2 / Real.pi * ((area g).mass : ℝ)) ∧
-            (liouvilleCurrent g p hp α.val → ν = unnormalizedLiouville g) := by sorry
+            (liouvilleCurrent g p hp α.val → ν = unnormalizedLiouville g) :=
+  Provider.angularRigidity g h χ hg o
 
 end GrassmannianYangyang
