@@ -39,9 +39,19 @@ See [GE-D2-mode](GE-D2-mode.md), [GE-D1-admissible](GE-D1-admissible.md).
 
 ## Proof
 
-Outline. Project onto strictly positive modes. The transport recurrence for modes ≥2 is inherited, and at 1 and 0 the missing terms vanish because η₊1=0 and u₁=0. Realness pairs opposite modes by conjugation, proving the real-part identity. For μ use disintegration and flip symmetry.
+Outline. Combine the distributional positive-frequency construction with the admissible-measure calculation (overleaf/sections/02-preliminaries.tex:167–220 and paper/sections/02-preliminaries.tex:106–137). Adapt the assembly in `SmoothMetric.positive_modes` and `SmoothMetric.positive_admissible`. The transport recurrence in the first child avoids assuming the stronger commutator used in `ExternalInputs.positive_modes`.
 
-Use [GE-S2-low](GE-S2-low.md), [GE-S2-Szego](GE-S2-Szego.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:106-137.
+### Step 1: Identify the common test convention
+
+Justification: Use the given metric to install the Riemannian structure on the tangent bundle for both child statements. The symbol 1 means the functional f↦∫f dm_g. Degree k of a functional is evaluation on the opposite test character. Thus the hypotheses on u are exactly the five conjuncts of Low, including reality on complex conjugate tests.
+
+### Step 2: Obtain the positive sum for any such distribution
+
+Justification: Apply [GE-S2-Szego](GE-S2-Szego.md) to u with these conjuncts. Its Series limit runs over k=0,…,n−1 with frequencies k+1, hence gives 1+2∑_{j≥1}uⱼ with no extra zeroth term. Retain the distribution witness F together with the test identity (F(f)+conj(F(conj f)))/2=u(f), weak invariance and both mode identities. This is precisely Positive u and gives the first universal implication.
+
+### Step 3: Supply the hypotheses for every admissible probability
+
+Justification: Fix μ∈P_g. [GE-S2-low](GE-S2-low.md) gives Low for integration against the underlying measure and a separate assertion for every integer mode. Project the Low conjunct to obtain the second universal clause. Applying the first implication to this functional yields the advertised admissible specialization without changing the measure normalization.
 
 ## Lean correspondence
 
