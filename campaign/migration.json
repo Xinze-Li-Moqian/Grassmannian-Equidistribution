@@ -599,7 +599,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.ODE.PicardInverse": {
-   "commit": null,
+   "commit": "2f8d4602e8a585638568768cc2e012da07938fb1",
    "deps": [
     "GrassmannianEquidistribution.Analysis.ODE.PathSeries"
    ],
@@ -607,8 +607,8 @@
    "holder": "Statement lead",
    "id": "MIG-069",
    "lines": 89,
-   "since": "2026-12-14T16:46:15+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:46:38+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.ODE.PicardPath": {
    "commit": null,
@@ -676,11 +676,11 @@
     "GrassmannianEquidistribution.Dynamics.Flow.Asymptotic"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-071",
    "lines": 61,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:46:29+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.DifferentiableSection": {
    "commit": null,
