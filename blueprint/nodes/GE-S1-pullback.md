@@ -1,7 +1,7 @@
 ---
 id: GE-S1-pullback
 kind: step
-status: statement-frozen
+status: formalized
 source: "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · audit/CLOSING_LEMMA.md:77-86"
 package: closing
 statement_inputs: [GE-D1-flow, GE-D1-sphere, GE-D1-metric]

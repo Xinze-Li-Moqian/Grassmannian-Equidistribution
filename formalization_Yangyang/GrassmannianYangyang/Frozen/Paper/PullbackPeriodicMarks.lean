@@ -3,6 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+import GrassmannianYangyang.Provider.Paper.PullbackPeriodicMarks
 
 @[expose] public noncomputable section
 
@@ -36,6 +37,7 @@ theorem pullbackPeriodicMarks
     (he : ∀ n : ℕ, tangentMap IB IB (F n) z.val = (a n).val)
     (T : ℕ → ℝ) (ht : ∀ n : ℕ, 0 < T n ∧ geodesicFlow (h n) (T n) (a n) = a n) :
     Tendsto k atTop (𝓝 g) ∧ ∀ n : ℕ, (k n).inner z.val.proj z.val.snd z.val.snd = 1 ∧
-      ∃ w : UnitSphere (k n), w.val = z.val ∧ geodesicFlow (k n) (T n) w = w := by sorry
+      ∃ w : UnitSphere (k n), w.val = z.val ∧ geodesicFlow (k n) (T n) w = w :=
+  Provider.pullbackPeriodicMarks g z h k hh F hf hp a hw he T ht
 
 end GrassmannianYangyang
