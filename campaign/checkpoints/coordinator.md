@@ -265,3 +265,4 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - Crofton acceptance: an antigravity review is running (ctx_f3ffd1ef903c; its review line is already in the node working tree, not yet committed). A codex review of the antigravity helper files is also required before acceptance.
 - Claude hold now covers: S3-descend, T1.3, S6-C, S5-current, P4.3. A decision request (msg_ff9372) went to the relay, together with the question of what the leads do next. Leads 2, 5 and 7 are standing by.
 - GE-S4-crofton accepted at da808229d (a289), with an antigravity review of the node and main provider and a codex review of the helpers. daaa9f67a only published the reports: the gate failed there because of my malformed review line. Correction sent. a218 closed (GE-S5-log was already done at 101c00bdd).
+- HOLD list +GE-S5-log (Lead 6): now 6 nodes.
