@@ -27,9 +27,9 @@ namespace GrassmannianYangyang
 universe u v
 
 /-- Section 5 (`prop:selection`, `paper/sections/05-selection.tex:143-156`),
-uniform convergence of the weighted single-curve lengths `F_n(g_t)` to `ℓ_{g_t}(C_g)`
-on a closed parameter ball `B_R ⊆ ℝ^m` contained in `O`, for any finite smooth test
-family including the constant function `1`. -/
+continuity and uniform convergence of the weighted single-curve lengths `F_n(g_t)` to
+`ℓ_{g_t}(C_g)` on any closed parameter ball `B_R ⊆ ℝ^m` contained in `O`, for any
+finite smooth test family including the constant function `1`. -/
 theorem uniformLengthConvergence
     {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
@@ -39,7 +39,12 @@ theorem uniformLengthConvergence
     (g hAux : SmoothMetric B M) (o : M)
     (hg : g ∈ interior {k : SmoothMetric B M | NoConjugatePoints k})
     {m : ℕ} [NeZero m] (f : Fin m → C^∞⟮𝓘(ℝ, B), M; 𝓘(ℝ), ℝ⟯)
-    (h1 : ∃ i : Fin m, ∀ x : M, f i x = 1) :
+    (h1 : ∃ i : Fin m, ∀ x : M, f i x = 1)
+    (R : ℝ) (hR : (0 : ℝ) < R)
+    (hBall : ∀ t : EuclideanSpace ℝ (Fin m),
+      t ∈ Metric.closedBall (0 : EuclideanSpace ℝ (Fin m)) R →
+        conformalFamily g f (fun i ↦ t i) ∈
+          interior {k : SmoothMetric B M | NoConjugatePoints k}) :
     letI := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
     letI := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
     letI : RiemannianBundle (fun x : UniversalCover o ↦ TangentSpace 𝓘(ℝ, B) x) :=
@@ -76,7 +81,8 @@ theorem uniformLengthConvergence
           ∀ q : E × E, q ∈ (currentIntersection action).1 → ∃! z : E × E, z ∈ S ∧
             ∃ δ : FundamentalGroup M o, z = (action δ q.1, action δ q.2)})
           (Cg : (geodesicCurrents action).1) (_hCg : liouvilleCurrent g p hp Cg.val)
-          (w : ℕ → ℝ) (δ : ℕ → FundamentalGroup M o) (c : ℕ → (geodesicCurrents action).1),
+          (w : ℕ → ℝ) (δ : ℕ → FundamentalGroup M o)
+          (c : ℕ → (geodesicCurrents action).1),
           (∀ n : ℕ, (0 : ℝ) < w n) →
           (∀ n : ℕ, δ n ≠ 1 ∧ (closedCurveCurrent g o boundary).1 (δ n) (c n).val) →
           Tendsto (fun n : ℕ ↦ ENNReal.ofReal (w n) • (c n).val) atTop (𝓝 Cg.val) →
@@ -84,25 +90,22 @@ theorem uniformLengthConvergence
             ∀ (Ch : (geodesicCurrents action).1) (hCh : liouvilleCurrent h p hp Ch.val),
               Tendsto (fun n : ℕ ↦ w n * currentLength h p hp action D (c n) Ch hCh) atTop
                 (𝓝 (currentLength h p hp action D Cg Ch hCh))) →
-          ∃ R : ℝ, (0 : ℝ) < R ∧
+          ∀ (F : ℕ → EuclideanSpace ℝ (Fin m) → ℝ) (L : EuclideanSpace ℝ (Fin m) → ℝ),
             (∀ t : EuclideanSpace ℝ (Fin m),
               t ∈ Metric.closedBall (0 : EuclideanSpace ℝ (Fin m)) R →
-                conformalFamily g f (fun i ↦ t i) ∈
-                  interior {k : SmoothMetric B M | NoConjugatePoints k}) ∧
-            ∀ (F : ℕ → EuclideanSpace ℝ (Fin m) → ℝ) (L : EuclideanSpace ℝ (Fin m) → ℝ),
-              (∀ t : EuclideanSpace ℝ (Fin m),
-                t ∈ Metric.closedBall (0 : EuclideanSpace ℝ (Fin m)) R →
-                ∃ Ct : (geodesicCurrents action).1,
-                  liouvilleCurrent (conformalFamily g f (fun i ↦ t i)) p hp Ct.val) →
-              (∀ t : EuclideanSpace ℝ (Fin m),
-                t ∈ Metric.closedBall (0 : EuclideanSpace ℝ (Fin m)) R →
-                ∀ (Ct : (geodesicCurrents action).1)
-                  (hCt : liouvilleCurrent (conformalFamily g f (fun i ↦ t i)) p hp Ct.val),
-                  L t = currentLength (conformalFamily g f (fun i ↦ t i)) p hp action D Cg Ct hCt ∧
-                  ∀ n : ℕ, F n t =
-                    w n * currentLength (conformalFamily g f (fun i ↦ t i)) p hp action D
-                      (c n) Ct hCt) →
-              TendstoUniformlyOn F L atTop
-                (Metric.closedBall (0 : EuclideanSpace ℝ (Fin m)) R) := by sorry
+              ∃ Ct : (geodesicCurrents action).1,
+                liouvilleCurrent (conformalFamily g f (fun i ↦ t i)) p hp Ct.val) →
+            (∀ t : EuclideanSpace ℝ (Fin m),
+              t ∈ Metric.closedBall (0 : EuclideanSpace ℝ (Fin m)) R →
+              ∀ (Ct : (geodesicCurrents action).1)
+                (hCt : liouvilleCurrent (conformalFamily g f (fun i ↦ t i)) p hp Ct.val),
+                L t = currentLength (conformalFamily g f (fun i ↦ t i)) p hp action D Cg Ct hCt ∧
+                ∀ n : ℕ, F n t =
+                  w n * currentLength (conformalFamily g f (fun i ↦ t i)) p hp action D
+                    (c n) Ct hCt) →
+            (∀ n : ℕ, ContinuousOn (F n)
+              (Metric.closedBall (0 : EuclideanSpace ℝ (Fin m)) R)) ∧
+            TendstoUniformlyOn F L atTop
+              (Metric.closedBall (0 : EuclideanSpace ℝ (Fin m)) R) := by sorry
 
 end GrassmannianYangyang
