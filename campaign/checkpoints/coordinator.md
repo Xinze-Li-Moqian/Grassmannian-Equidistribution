@@ -90,10 +90,11 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
   lead-less packages and launches its own reviews; brief section in coordinator-assistant-freeze-candidates.md (8bf889125).
   Queue it holds: 7ecf4bcda (conformal, generic: conclusion blocker), 106446102 (bigon, frame rev), 09a8148d1 (D2-mode),
   7774237f5 (density batch 2).
-- Load rule triggered 19:16 (12.15, 13.10): review cap 2, dynamics lead PAUSED (checkpoint 87b0ed1aa). At each boundary
-  check `uptime`: 15-min < 8 -> resume dynamics (send to dispatch:ctx_dad8d2deef0d), cap back to 4, tell the relay.
+- Load rule triggered 19:16 (12.15, 13.10): review cap 2. Owner correction msg_0813ac3ce685: pause order conclusion first, then dynamics;
+  never currents or selection. Dynamics resumed; conclusion pauses after its Hopf acceptance is integrated. At each
+  boundary check `uptime`: 15-min < 8 -> resume conclusion (dispatch:ctx_58bf1285d338), cap back to 4, tell the relay.
 - Leads: currents ctx_ba9c3ab674ba, conclusion ctx_58bf1285d338 (Hopf acceptance review, config-pins disposition 7401fadb4),
-  dynamics ctx_dad8d2deef0d (paused), selection ctx_b40b550fd859 (launched fdb928cf2, antigravity neon-high, allocation
+  dynamics ctx_dad8d2deef0d (resumed), conclusion pausing after Hopf acceptance, selection ctx_b40b550fd859 (launched fdb928cf2, antigravity neon-high, allocation
   q1213-190855). Jacobi closed out and released.
 - Milestone 20261213T2340Z-9b63d6d6 published; 44 audited statuses reapplied at 1d8cdd3b1 after the relay's checker fixes.
 - Frozen this stretch: GE-S4-diff/jac/sine (64547f1d3, by hand: batch receipt), density seven (freeze-due), GE-D4-current,
