@@ -97,3 +97,4 @@ Frozen target v2 (`a105`) `GrassmannianYangyang.shortIdentity` in `formalization
 ## Review log
 - 2026-12-13 | reviewer: ctx_c3792182e845 | scope: statement | verdict: pass | campaign/reviews/angular-statement-v3.md
 - 2026-12-13 | reviewer: ctx_014c138374af | scope: statement | verdict: pass | campaign/reviews/angular-statement-v4.md
+- 2026-12-13 | reviewer: ctx_2b1739e0002f | scope: expansion | verdict: fail | campaign/reviews/angular-expansion-v4.md

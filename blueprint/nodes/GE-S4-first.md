@@ -78,3 +78,4 @@ Frozen target v2 (`a105`) `GrassmannianYangyang.angularLowerBound` in `formaliza
 - 2026-12-13 | reviewer: ctx_0c63ab00f792 | scope: expansion | verdict: fail | campaign/reviews/angular-expansion-v2.md
 - 2026-12-13 | reviewer: ctx_43bdb77074ad | scope: expansion | verdict: fail | campaign/reviews/angular-expansion-v3.md
 - 2026-12-13 | reviewer: ctx_014c138374af | scope: statement | verdict: pass | campaign/reviews/angular-statement-v4.md
+- 2026-12-13 | reviewer: ctx_2b1739e0002f | scope: expansion | verdict: pass | campaign/reviews/angular-expansion-v4.md

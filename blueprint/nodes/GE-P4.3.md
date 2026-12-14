@@ -85,3 +85,4 @@ Original proof ingredients in `formalization/GrassmannianEquidistribution/Paper/
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_014c138374af | scope: statement | verdict: pass | campaign/reviews/angular-statement-v4.md
+- 2026-12-13 | reviewer: ctx_2b1739e0002f | scope: expansion | verdict: pass | campaign/reviews/angular-expansion-v4.md
