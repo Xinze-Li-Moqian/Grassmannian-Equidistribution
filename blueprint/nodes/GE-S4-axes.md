@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.orientationCoverAxisCounting
 lean_module: GrassmannianYangyang.Frozen.Paper.OrientationCoverAxisCounting
 lean_fingerprint: n1:0000000068718981
+provider_target: GrassmannianYangyang.Provider.orientationCoverAxisCounting
+provider_module: GrassmannianYangyang.Provider.Paper.OrientationCoverAxisCounting
+layer: paper
 ---
 
 # GE-S4-axes: Index-two axis counting
@@ -54,6 +57,8 @@ Justification: The fixed ends and the primitive downstairs generator with the po
 ## Lean correspondence
 
 The candidate uses the fundamental-group homomorphism of the frozen orientation-cover projection. Both curve laws are the frozen closed-curve graph for the same boundary, with the action restricted upstairs. The equality adds the second-sheet translate. The cyclic stabilizer, disjoint two-sided orbit split, and even one-sided multiplicity are explicit conclusions.
+
+Provider implementation (`GrassmannianYangyang.Provider.orientationCoverAxisCounting`) lives in `GrassmannianYangyang/Provider/Paper/OrientationCoverAxisCounting.lean` with disk-algebra, counting-measure, and index-two subgroup helpers in `GrassmannianYangyang/Provider/Paper/OrientationCoverAxisCounting/DiskAlgebra.lean`. Step 1 uses `IsCoveringMap.map_injective`, `GrassmannianYangyang.diskGeometry`, `deck_action_on_disk_props`, `stab_acts_by_translation`, and `exists_cyclic_primitive_stabilizer`; Steps 2 and 3 use `axisCounting_twoSided`, `axisCounting_oneSided`, `axisCounting_assemble`, `map_count_restrict_homeomorph`, and `count_restrict_union_disjoint`. The provider is unconditional and has no self-`Frozen` import.
 
 ## Open issues
 
