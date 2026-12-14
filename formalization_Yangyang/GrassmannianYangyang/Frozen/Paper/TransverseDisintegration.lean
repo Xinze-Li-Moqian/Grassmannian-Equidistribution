@@ -3,6 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Paper.EndpointCurrent
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.TransverseDisintegration
 
 public noncomputable section
 
@@ -48,6 +49,6 @@ theorem transverseDisintegration
               (∃ s : ℝ, ∀ t : ℝ, transport c t = deck δ (c (t + s))) ∧
               ∀ t : ℝ, ‖(transport c 0).val‖ ≤ ‖(transport c t).val‖ ∧
                 (‖(transport c 0).val‖ = ‖(transport c t).val‖ → 0 ≤ t) :=
-  by sorry
+  Provider.transverseDisintegration g hg o
 
 end GrassmannianYangyang
