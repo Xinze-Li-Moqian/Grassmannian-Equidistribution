@@ -14,6 +14,7 @@ ml: []
 lean_target: GrassmannianYangyang.conformalFamily
 lean_module: GrassmannianYangyang.Frozen.Paper.ConformalFamily
 lean_fingerprint: n1:00000000aaf29128:00000000aa0a3d79
+layer: paper
 ---
 
 # GE-D5-conformal: Smooth conformal family
