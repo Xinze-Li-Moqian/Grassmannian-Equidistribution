@@ -50,3 +50,4 @@ Strict library implementation for the indicated claim or its stated specializati
 - [note] The paper uses compactness of loops. The library realizes a shortest displacement instead.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_859bf9102eea | scope: statement | verdict: pass | campaign/reviews/geodesics-four-statement-v1.md
