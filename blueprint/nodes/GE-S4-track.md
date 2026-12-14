@@ -1,7 +1,7 @@
 ---
 id: GE-S4-track
 kind: step
-status: statement-frozen
+status: sketched
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:65-71 · paper/sections/04-currents.tex:78-85"
 package: currents
 statement_inputs: [GE-D1-region, GE-D4-current, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
