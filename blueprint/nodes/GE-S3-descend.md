@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.descendUniqueness
 lean_module: GrassmannianYangyang.Frozen.Paper.DescendUniqueness
+provider_target: GrassmannianYangyang.Provider.descendUniqueness
+provider_module: GrassmannianYangyang.Provider.Paper.DescendUniqueness
+layer: paper
 lean_fingerprint: n1:00000000d2882bf1
 ---
 

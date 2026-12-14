@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.projectUnique
 lean_module: GrassmannianYangyang.Frozen.Paper.ProjectUnique
+provider_target: GrassmannianYangyang.Provider.projectUnique
+provider_module: GrassmannianYangyang.Provider.Paper.ProjectUnique
+layer: paper
 lean_fingerprint: n1:00000000b4042405
 ---
 

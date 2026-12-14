@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.uniquenessGdelta
 lean_module: GrassmannianYangyang.Frozen.Paper.UniquenessGdelta
+provider_target: GrassmannianYangyang.Provider.uniquenessGdelta
+provider_module: GrassmannianYangyang.Provider.Paper.UniquenessGdelta
+layer: paper
 lean_fingerprint: n1:0000000008f93e0b
 ---
 

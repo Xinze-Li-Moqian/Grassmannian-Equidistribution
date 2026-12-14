@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.analyticModel
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticModel
+provider_target: GrassmannianYangyang.Provider.analyticModel
+provider_module: GrassmannianYangyang.Provider.Paper.AnalyticModel
+layer: paper
 lean_fingerprint: n1:00000000fd6d4a7e
 ---
 
