@@ -6,6 +6,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.ClassMinimizer
 
 @[expose] public noncomputable section
 
@@ -30,6 +31,7 @@ variable (g : SmoothMetric B M) {o : M} (δ : FundamentalGroup M o)
 theorem classMinimizer
     (hd : δ ≠ 1) : ∃ γ : MarkedOrbit g, g.represents δ γ ∧
       ∀ c : ℝ → M, IsPiecewiseContMDiffOn 𝓘(ℝ, B) 1 c 0 1 ∧
-      HasMonodromy (UniversalCover.proj (x₀ := o)) δ (fun t ↦ c t.val) → ENNReal.ofReal γ.period ≤ g.loopLength c := by sorry
+      HasMonodromy (UniversalCover.proj (x₀ := o)) δ (fun t ↦ c t.val) → ENNReal.ofReal γ.period ≤ g.loopLength c :=
+  Provider.classMinimizer g δ hd
 
 end GrassmannianYangyang

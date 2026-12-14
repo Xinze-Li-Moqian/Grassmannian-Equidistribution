@@ -1,7 +1,7 @@
 ---
 id: GE-S5-exist
 kind: step
-status: statement-frozen
+status: formalized
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:33-39"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-base, GE-D1-sphere]
