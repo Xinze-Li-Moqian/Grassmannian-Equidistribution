@@ -80,3 +80,4 @@ Adapt the fixed-point sequence and trapped-graph constructions in `formalization
 ## Review log
 
 - 2026-12-13 | reviewer: ctx_139ee486ebd4 | scope: statement | verdict: pass | campaign/reviews/density-statement-v2.md
+- 2026-12-13 | reviewer: ctx_fbd791b21a55 | scope: expansion | verdict: pass | campaign/reviews/density-expansion-density-and-approx.md
