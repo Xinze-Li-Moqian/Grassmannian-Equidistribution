@@ -12,6 +12,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.FixedCurveCurrentSequence
 
 @[expose] public noncomputable section
 
@@ -78,6 +79,7 @@ theorem fixedCurveCurrentSequence
             ∀ (h : SmoothMetric B M), NoConjugatePoints h →
               ∀ (Ch : (geodesicCurrents action).1) (hCh : liouvilleCurrent h p hp Ch.val),
                 Tendsto (fun n : ℕ ↦ w n * currentLength h p hp action D (c n) Ch hCh) atTop
-                  (𝓝 (currentLength h p hp action D Cg Ch hCh)) := by sorry
+                  (𝓝 (currentLength h p hp action D Cg Ch hCh)) :=
+  Provider.fixedCurveCurrentSequence g hAux o hg
 
 end GrassmannianYangyang
