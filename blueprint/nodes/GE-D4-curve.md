@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.closedCurveCurrent
+lean_module: GrassmannianYangyang.Frozen.Paper.ClosedCurveCurrent
 ---
 
 # GE-D4-curve: Closed-curve current
@@ -37,7 +39,25 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Candidate `GrassmannianYangyang.closedCurveCurrent` counts the range of the primitive fixed-endpoint pair under the common boundary action. A repeated translate appears only once in this range. The counting measure is scaled by the positive traversal multiplicity, and the class representative can be inverted. The first projection is the graph on deck representatives. The second uses GE-D5-class to apply that graph to a marked orbit.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory GrassmannianYangyang Module
+open scoped ContDiff Manifold
+universe u v
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
+    (g : SmoothMetric B M) (o : M)
+    (boundary : FundamentalGroup M o →*
+      ((Metric.sphere (0 : ℂ) 1) ≃ₜ (Metric.sphere (0 : ℂ) 1)))
+example (δ : FundamentalGroup M o) := (closedCurveCurrent g o boundary).1 δ
+example (γ : MarkedOrbit g) := (closedCurveCurrent g o boundary).2 γ
+end
+```
 
 ## Open issues
 
