@@ -1,7 +1,7 @@
 ---
 id: GE-S4-pair
 kind: step
-status: statement-frozen
+status: formalized
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:52-57"
 package: currents
 statement_inputs: [GE-D4-intersection, GE-D2-cover, GE-D1-metric, GE-D1-sphere, GE-D4-current]

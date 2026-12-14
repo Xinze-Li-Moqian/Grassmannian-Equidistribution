@@ -8,6 +8,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.OrientationCoverIntersection
 
 public noncomputable section
 
@@ -85,6 +86,6 @@ theorem orientationCoverIntersection
               (α₁.val.prod (β₁.val + β₂.val)) D.val = pairing α₁ β₁ + pairing α₁ β₂ ∧
               (((r : ℝ≥0∞) • α₁.val).prod β₁.val) D.val = (r : ℝ≥0∞) * pairing α₁ β₁ ∧
               (α₁.val.prod ((r : ℝ≥0∞) • β₁.val)) D.val = (r : ℝ≥0∞) * pairing α₁ β₁ :=
-  by sorry
+  Provider.orientationCoverIntersection h x
 
 end GrassmannianYangyang
