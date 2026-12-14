@@ -1092,16 +1092,16 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Continuation": {
-   "commit": null,
+   "commit": "7f62c903b465904bd6f5193cf69fa118ece0a96d",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.Saddle"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-076",
    "lines": 66,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:49:49+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Crossing": {
    "commit": null,
