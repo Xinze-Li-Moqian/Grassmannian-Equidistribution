@@ -17,3 +17,9 @@ other three need these fixes before freezing."
 
 Verdicts: GE-X-GR-countable PASS; GE-X-GR-model, GE-X-GR-strip, GE-X-GR-spec: revisions required (revised at
 bbeb21214, awaiting re-check).
+
+## msg_30dbb9666cb9 (re-check of bbeb21214)
+"GE-X-GR-model, GE-X-GR-strip and GE-X-GR-spec are cleared and can go on to the Lean statement review and freezing."
+Cosmetic fixes requested and applied at 3186b8ca7.
+
+Verdicts: GE-X-GR-model PASS; GE-X-GR-strip PASS; GE-X-GR-spec PASS.
