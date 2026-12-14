@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.positiveModes
 lean_module: GrassmannianYangyang.Frozen.Paper.PositiveModes
 lean_fingerprint: n1:000000003e9cf6e3
+provider_target: GrassmannianYangyang.Provider.positiveModes
+provider_module: GrassmannianYangyang.Provider.Paper.PositiveModes
+layer: paper
 ---
 
 # GE-L2.6: Lemma 2.6 · Positive Fourier modes
@@ -55,10 +58,9 @@ Justification: Fix μ∈P_g. [GE-S2-low](GE-S2-low.md) gives Low for integration
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
+The provider uses `GrassmannianYangyang.szego` for reconstruction of a distribution from its low-mode hypotheses and `GrassmannianYangyang.lowModes` to verify those hypotheses for admissible measures. The two clauses have the same test conventions and Liouville normalization.
 
-- Import `GrassmannianEquidistribution.SmoothMetric.positive_modes` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Proof.lean:38` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.positive_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Series.lean:34` at `836d63c`.
+- Adapt the assembly in `GrassmannianEquidistribution.SmoothMetric.positive_modes` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Proof.lean:38` and `GrassmannianEquidistribution.SmoothMetric.positive_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Series.lean:34` at `836d63c`.
 
 ## Open issues
 
