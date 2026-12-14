@@ -11,6 +11,7 @@ public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability
+import GrassmannianYangyang.Provider.Paper.ConjugateHit
 
 @[expose] public noncomputable section
 
@@ -41,6 +42,7 @@ theorem conjugateHit :
     let cluster := fun ν : ProbabilityMeasure S ↦
       ∃ k : ℕ → ℕ, StrictMono k ∧ Tendsto (fun n ↦ avg (k n)) atTop (𝓝 ν)
     cluster μ → (∃ z : S, z ∈ (μ : Measure S).support ∧ HasConjugatePoints g (fun t ↦ baseProjection g (geodesicFlow g t z))) →
-      ∃ n : ℕ, HasConjugatePoints g (fun t ↦ baseProjection g (geodesicFlow g t (γ n).point)) := by sorry
+      ∃ n : ℕ, HasConjugatePoints g (fun t ↦ baseProjection g (geodesicFlow g t (γ n).point)) :=
+  Provider.conjugateHit g μ γ
 
 end GrassmannianYangyang

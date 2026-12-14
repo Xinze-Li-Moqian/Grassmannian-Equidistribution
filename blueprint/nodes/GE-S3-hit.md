@@ -1,11 +1,11 @@
 ---
 id: GE-S3-hit
 kind: step
-status: statement-frozen
+status: formalized
 source: "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · paper/sections/03-conjugate-points.tex:74-80"
 package: support
 statement_inputs: [GE-D1-orbit, GE-D2-index, GE-D1-sym, GE-D1-jacobi, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse]
-proof_inputs: [GE-L2.3]
+proof_inputs: [GE-L2.3, GE-D1-region, GE-D2-radial]
 owner: unassigned
 interface_version: 1
 difficulty: hard
