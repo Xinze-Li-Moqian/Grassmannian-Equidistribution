@@ -1,7 +1,7 @@
 ---
 id: GE-S5-periodicJacobi
 kind: step
-status: statement-frozen
+status: formalized
 source: "Periodic index argument · paper/sections/05-selection.tex:62–95"
 package: geodesics
 statement_inputs: [GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere, GE-D1-base, GE-D2-return, GE-D1-jacobi]

@@ -9,6 +9,7 @@ public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
 public import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import GrassmannianYangyang.Provider.Paper.PeriodicJacobi
 
 @[expose] public noncomputable section
 
@@ -41,6 +42,7 @@ theorem periodicJacobi (γ : MarkedOrbit g) (h : g.HasMultiplier γ.point γ.per
       (∀ t : ℝ, y (t + γ.period) = σ * y t) ∧
       (y 0, deriv y 0) ≠ (0, 0) ∧
       (∀ t : ℝ, deriv y (t + γ.period) = σ * deriv y t) ∧
-      ∀ t : ℝ, deriv (deriv y) t + g.scalarCurvature (c t) / 2 * y t = 0 := by sorry
+      ∀ t : ℝ, deriv (deriv y) t + g.scalarCurvature (c t) / 2 * y t = 0 :=
+  Provider.periodicJacobi g γ h
 
 end GrassmannianYangyang
