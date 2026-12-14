@@ -1421,16 +1421,16 @@
    "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.Conformal": {
-   "commit": null,
+   "commit": "2a69dd4f26232d614425e6656b10c7c847788b33",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MetricDependence"
    ],
    "depth": 2,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-109",
    "lines": 107,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:54:48+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.ExponentialCover": {
    "commit": "9010b1ce717527468a5e6e9feb7f3cc5949d7691",
