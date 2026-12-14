@@ -1,7 +1,7 @@
 ---
 id: GE-S6-hopfIndex
 kind: step
-status: formalized
+status: accepted
 source: "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/06-conclusion.tex:3-7 · audit/CLOSING_LEMMA.md:234-238"
 package: conclusion
 statement_inputs: [GE-D1-metric, GE-D1-region, GE-D1-liouville, GE-D1-sphere, GE-D1-base]
