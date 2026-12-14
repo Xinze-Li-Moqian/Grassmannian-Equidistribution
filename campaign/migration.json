@@ -2859,17 +2859,17 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.Multipliers": {
-   "commit": null,
+   "commit": "5ee4804c7eb13a865dc297d429d31b7aceef41e4",
    "deps": [
     "GrassmannianEquidistribution.LinearAlgebra.Planar.Diagonalization",
     "GrassmannianEquidistribution.Paper.External.SymplecticReturn"
    ],
    "depth": 8,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-211",
    "lines": 39,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:16:29+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_5.RadialFamily": {
    "commit": null,
