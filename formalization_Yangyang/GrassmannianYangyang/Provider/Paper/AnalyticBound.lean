@@ -32,22 +32,24 @@ open scoped GrassmannianEquidistribution.SmoothMetric Distributions RealInnerPro
 
 namespace GrassmannianYangyang.Provider
 
+variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
+  [Fact (finrank ℝ B = 2)] {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
+  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
+  [IsManifold 𝓘(ℝ, B) ω M] (g : SmoothMetric B M)
+  (o : TauCeti.Manifold.Orientation 𝓘(ℝ, B) M (Fin 2)) (ha : g.IsAnalytic)
+
+local notation "S" => UnitSphere g
+local notation "E" => WithLp 2 (B × ℝ)
+local notation "L" => ContinuousLinearEquiv.symm (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ)
+local notation "R" => RiemannianBundle (fun x : M ↦ TangentSpace 𝓘(ℝ, B) x)
+local notation "RA" => IsContMDiffRiemannianBundle 𝓘(ℝ, B) ω B (fun x : M ↦ TangentSpace 𝓘(ℝ, B) x)
+local notation "D" => (S → ℂ) → ℂ
+
 /-- GE-L3.3. Strict positive cone and analytic locus. -/
-theorem analyticBound
-    {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
-    [Fact (finrank ℝ B = 2)] {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
-    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
-    [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
-    [IsManifold 𝓘(ℝ, B) ω M] (g : SmoothMetric B M)
-    (o : TauCeti.Manifold.Orientation 𝓘(ℝ, B) M (Fin 2)) (ha : g.IsAnalytic)
-    (u : (UnitSphere g → ℂ) → ℂ) :
-    let S := UnitSphere g
-    let E := WithLp 2 (B × ℝ)
-    let L := ContinuousLinearEquiv.symm (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ)
-    let D := (S → ℂ) → ℂ
-    letI : RiemannianBundle (fun x : M ↦ TangentSpace 𝓘(ℝ, B) x) := ⟨g.toRiemannianMetric⟩
-    letI : IsContMDiffRiemannianBundle 𝓘(ℝ, B) ω B (fun x : M ↦ TangentSpace 𝓘(ℝ, B) x) :=
-      ha.bundle
+theorem analyticBound (u : D) :
+    letI : R := ⟨g.toRiemannianMetric⟩
+    letI : RA := ha.bundle
     let Expansion := fun (u : D) (bound : Option ℝ) ↦
       (verticalModes g o u).1 ∧ WeakFirstIntegral o u ∧
       ∀ c : AngularFrame o ω, ∃ a : ℕ → M → ℂ, (∀ n : ℕ, Measurable (a n)) ∧
