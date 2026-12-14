@@ -1,7 +1,7 @@
 ---
 id: GE-S5-variation
 kind: step
-status: formalized
+status: accepted
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · overleaf/sections/05-selection.tex:19-19 · paper/sections/05-selection.tex:105-116"
 package: selection
 statement_inputs: [GE-D5-class, GE-D5-conformal, GE-D4-length, GE-D1-metric, GE-D1-region, GE-D4-curve, GE-D4-L, GE-D4-current, GE-D4-intersection, GE-D1-orbit, GE-D1-flow, GE-D1-sphere, GE-D1-base]
@@ -109,3 +109,4 @@ None at statement level. The proof obligations above remain.
 
 - 2026-12-13 | reviewer: ctx_9443b6a176cf | scope: statement | verdict: pass | campaign/reviews/selection-final8-statement-v1.md
 - 2026-12-13 | reviewer: ctx_808f85e254ba | scope: expansion | verdict: pass | campaign/reviews/selection-expansion-v3.md
+- 2026-12-14 | reviewer: ctx_fb39f42fff76 | scope: acceptance | verdict: pass | campaign/reviews/lead1-variation-acceptance-v1.md
