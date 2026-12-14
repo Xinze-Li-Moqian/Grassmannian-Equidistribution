@@ -88,3 +88,4 @@ Frozen declaration `GrassmannianYangyang.distinctOrbitImages` in `GrassmannianYa
 ## Review log
 - 2026-12-13 | reviewer: ctx_53f28653138d | scope: statement | verdict: pass | campaign/reviews/selection-statement-v1.md
 - 2026-12-13 | reviewer: ctx_390dd4e43afb | scope: expansion | verdict: pass | campaign/reviews/selection-expansion-v1.md
+- 2026-12-13 | reviewer: ctx_805befdbf969 | scope: acceptance | verdict: pass | campaign/reviews/selection-acceptance-v1.md
