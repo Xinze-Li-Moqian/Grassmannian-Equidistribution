@@ -6,6 +6,7 @@ public import Mathlib.Analysis.SpecialFunctions.Arsinh
 public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.LiouvilleCrossingDensity
 
 public noncomputable section
 
@@ -85,6 +86,6 @@ theorem liouvilleCrossingDensity
               (x, ends line) ∈ (currentIntersection action).1 ∧
               ∃ s ∈ S, ∃ t : ℝ, c s = line t} =
               ENNReal.ofReal (2 / Real.pi) * volume S) :=
-  by sorry
+  Provider.liouvilleCrossingDensity g h hg o
 
 end GrassmannianYangyang
