@@ -1,7 +1,7 @@
 ---
 id: GE-S3-realize
 kind: step
-status: formalized
+status: accepted
 source: "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:167-170 · paper/sections/02-preliminaries.tex:106-134"
 package: analytic
 statement_inputs: [GE-D1-admissible, GE-D2-wave, GE-D2-mode, GE-D2-index, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-base, GE-D1-flow, GE-D1-area]
@@ -83,3 +83,4 @@ transported wavefront constraint and local regularity.
 ## Review log
 - 2026-12-13 | reviewer: ctx_ad524123e1b0 | scope: statement | verdict: pass | campaign/reviews/analytic-wavefront-statement-v1.md
 - 2026-12-14 | reviewer: ctx_f74f3600ede0 | scope: expansion | verdict: pass | campaign/reviews/analytic-realize-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_2c16be61d49f | scope: acceptance | verdict: pass | campaign/reviews/lead-3-realize-acceptance.md
