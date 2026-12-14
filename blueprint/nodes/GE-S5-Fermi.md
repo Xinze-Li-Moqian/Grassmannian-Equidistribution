@@ -1,7 +1,7 @@
 ---
 id: GE-S5-Fermi
 kind: step
-status: formalized
+status: accepted
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:62-76"
 package: geodesics
 statement_inputs: [GE-D1-region, GE-D5-conformal, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
