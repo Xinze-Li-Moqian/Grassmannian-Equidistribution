@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.endpointCurrent
+lean_module: GrassmannianYangyang.Frozen.Paper.EndpointCurrent
 ---
 
 # GE-D4-push: Endpoint current of an invariant measure
@@ -39,7 +41,23 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Candidate `GrassmannianYangyang.endpointCurrent` supplies three predicates: the full local lift, the oriented transverse time-product law, and the graph of the push to the fixed endpoint-pair carrier. Borel measures on the continuous-path space support variable-time evaluation. The earliest point of minimum disk radius represents a line modulo time translation. The local lift is characterized by its support over the footpoint and its full mass on every open injective sheet. The endpoint graph requires the finite input to be flow- and flip-invariant and pushes the oriented law once to unordered pairs.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory GrassmannianYangyang
+open scoped ContDiff Manifold GrassmannianEquidistribution.SmoothMetric
+universe u v
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M]
+    (g : SmoothMetric B M) (p : C(Metric.ball (0 : ℂ) 1, M)) (hp : IsCoveringMap p)
+example (ν : FiniteMeasure (UnitSphere g)) := (endpointCurrent g p hp).1 ν
+example (ν : FiniteMeasure (UnitSphere g)) := (endpointCurrent g p hp).2.1 ν
+example (ν : FiniteMeasure (UnitSphere g)) := (endpointCurrent g p hp).2.2 ν
+end
+```
 
 ## Open issues
 
