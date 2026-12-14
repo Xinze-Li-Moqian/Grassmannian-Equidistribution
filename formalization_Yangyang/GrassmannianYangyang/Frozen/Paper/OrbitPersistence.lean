@@ -5,6 +5,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
+import GrassmannianYangyang.Provider.Paper.OrbitPersistence
 
 @[expose] public noncomputable section
 
@@ -29,6 +30,7 @@ theorem orbitPersistence
       ∀ a : MarkedOrbit g.val, ∀ U : Set (ProbabilityMeasure (UnitSphere r)),
         U ∈ 𝓝 (referenceOrbit r g.val a) →
           ∀ᶠ h : interior {k : SmoothMetric B M | NoConjugatePoints k} in 𝓝 g,
-            ∃ b : MarkedOrbit h.val, referenceOrbit r h.val b ∈ U := by sorry
+            ∃ b : MarkedOrbit h.val, referenceOrbit r h.val b ∈ U :=
+  Provider.orbitPersistence r
 
 end GrassmannianYangyang
