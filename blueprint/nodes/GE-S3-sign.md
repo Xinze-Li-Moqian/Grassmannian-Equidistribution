@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · paper/sections/03-conjugate-points.tex:40-50"
 package: support
-statement_inputs: [GE-D2-mode, GE-D1-admissible, GE-D2-index]
+statement_inputs: [GE-D2-mode, GE-D1-admissible, GE-D2-index, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-base, GE-D1-area, GE-D1-normal]
 proof_inputs: [GE-S3-regular, GE-S3-gap]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.derivativeSign
+lean_module: GrassmannianYangyang.Frozen.Paper.DerivativeSign
 ---
 
 # GE-S3-sign: Pointwise vertical sign

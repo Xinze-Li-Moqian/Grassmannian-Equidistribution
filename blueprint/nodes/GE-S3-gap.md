@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · overleaf/sections/03-conjugate-points.tex:24-44 · paper/sections/03-conjugate-points.tex:22-48"
 package: support
-statement_inputs: [GE-D2-mode, GE-D1-admissible]
+statement_inputs: [GE-D2-mode, GE-D1-admissible, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-base, GE-D1-area, GE-D1-normal]
 proof_inputs: [GE-S2-disint, GE-L2.7]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.gapIdentity
+lean_module: GrassmannianYangyang.Frozen.Paper.GapIdentity
 ---
 
 # GE-S3-gap: Boundary value on a support gap
