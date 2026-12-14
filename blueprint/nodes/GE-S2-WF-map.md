@@ -67,3 +67,4 @@ Strict library implementation for the indicated claim or its stated specializati
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_40dcd2d61c14 | scope: statement | verdict: pass | campaign/reviews/fourier-wavefront-statement-v1.md
+- 2026-12-14 | reviewer: ctx_5baa391d0d84 | scope: acceptance | verdict: pass | campaign/reviews/fourier-wf-map-acceptance-v1.md
