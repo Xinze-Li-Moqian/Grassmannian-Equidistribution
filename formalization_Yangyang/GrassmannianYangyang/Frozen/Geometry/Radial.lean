@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.Radial
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 
 @[expose] public noncomputable section

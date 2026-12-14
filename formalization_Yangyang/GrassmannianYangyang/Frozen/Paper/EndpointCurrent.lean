@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.Reversal

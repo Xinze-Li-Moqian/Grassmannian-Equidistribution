@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianEquidistribution.Paper.Definitions.Dynamics.Multipliers
+public import GrassmannianYangyang.Ported.Paper.Definitions.Dynamics.Multipliers
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
 import GrassmannianYangyang.Provider.Paper.PrimePeriodsUpstairs

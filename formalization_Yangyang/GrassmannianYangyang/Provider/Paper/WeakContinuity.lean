@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MetricDependence
+public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.MetricDependence
 public import GrassmannianYangyang.Frozen.Geometry.Area
 public import GrassmannianYangyang.Frozen.Geometry.AreaProbability
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow

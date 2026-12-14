@@ -1,9 +1,9 @@
 module
 
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
-public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation
-import GrassmannianEquidistribution.Analysis.Calculus.VectorField
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Vertical
+public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.FlowEquation
+import GrassmannianYangyang.Ported.Analysis.Calculus.VectorField
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.Vertical
 import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 
 @[expose] public noncomputable section

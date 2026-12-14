@@ -2,9 +2,9 @@ module
 
 -- Adapted from the local proof in formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/AngularFrame.lean.
 
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.Radial
-import GrassmannianEquidistribution.Paper.Definitions.Measures.Transport
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Liouville
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Radial
+import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Transport
 
 /-!
 # Angular integration after radial identification in `lem:closed-graph`

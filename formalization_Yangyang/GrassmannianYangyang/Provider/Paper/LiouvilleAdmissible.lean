@@ -4,7 +4,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Admissible
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
-import GrassmannianEquidistribution.Paper.External.Liouville
+import GrassmannianYangyang.Ported.Paper.External.Liouville
 import GrassmannianYangyang.Frozen.Paper.ExternalLiouville
 import GrassmannianYangyang.Frozen.Paper.OrientationDoubleCover
 

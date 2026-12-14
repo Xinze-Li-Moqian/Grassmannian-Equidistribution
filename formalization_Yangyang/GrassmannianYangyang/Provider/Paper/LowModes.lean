@@ -5,12 +5,12 @@ public import GrassmannianYangyang.Frozen.Paper.VerticalModes
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
-public import GrassmannianEquidistribution.Paper.Definitions.Fourier.ModeDensity
-public import GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
-import GrassmannianEquidistribution.Dynamics.Flow.Generator
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.FirstIntegral
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation
+public import GrassmannianYangyang.Ported.Paper.Definitions.Fourier.ModeDensity
+public import GrassmannianYangyang.Ported.Analysis.Fourier.Angular.Boundary
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
+import GrassmannianYangyang.Ported.Dynamics.Flow.Generator
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Jacobi.FirstIntegral
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.FlowEquation
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Probability.Kernel.MeasurableIntegral
 import TauCeti.MeasureTheory.Integral.Bind

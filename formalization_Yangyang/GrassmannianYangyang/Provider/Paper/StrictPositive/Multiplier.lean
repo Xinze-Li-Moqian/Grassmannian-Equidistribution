@@ -2,7 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Paper.AnalyticWaveFront
 public import GrassmannianYangyang.Frozen.Paper.AnalyticRules
-public import GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Pullback
+public import GrassmannianYangyang.Ported.Analysis.Distribution.WaveFrontSet.Analytic.Pullback
 import TauCeti.Analysis.Distribution.SmulLeft
 import TauCeti.Analysis.Distribution.TestFunction.SmulLeft
 import TauCeti.Analysis.Normed.Module.Cone

@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Orbital
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Orbital
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 

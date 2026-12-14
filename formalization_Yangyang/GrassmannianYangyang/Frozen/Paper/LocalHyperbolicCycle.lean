@@ -2,7 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Paper.GenericJets
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
-public import GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers
+public import GrassmannianYangyang.Ported.LinearAlgebra.Planar.Multipliers
 import GrassmannianYangyang.Provider.Paper.LocalHyperbolicCycle
 
 @[expose] public noncomputable section

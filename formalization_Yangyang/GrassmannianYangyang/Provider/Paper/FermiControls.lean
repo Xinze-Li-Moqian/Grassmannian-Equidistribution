@@ -6,8 +6,8 @@ public import GrassmannianYangyang.Frozen.Paper.ConformalFamily
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.ParallelNormal
-import GrassmannianEquidistribution.Paper.Definitions.Geometry.Geodesic
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Jacobi.ParallelNormal
+import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Geodesic
 import Mathlib.Algebra.Order.ToIntervalMod
 import TauCeti.Geometry.Manifold.ContMDiffMap.Extension
 import TauCeti.Geometry.Manifold.LocalDiffeomorph.Injective

@@ -4,8 +4,8 @@ module
 
 public import GrassmannianYangyang.Library.Measures.CoverArea
 public import GrassmannianYangyang.Library.Dynamics.OrientationCoverEquivariance
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularIsometry
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Liouville
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.UnitTangent.AngularIsometry
 
 /-! # Lemma 2.2 (`lem:orientation-lift`) and descent of rigidity -/
 

@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.LineProjection
 public import GrassmannianYangyang.Frozen.Geometry.TangentLines

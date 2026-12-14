@@ -2,8 +2,8 @@ module
 
 -- Adapted from the local proof in formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Normal.lean.
 
-public import GrassmannianEquidistribution.Paper.External.MorseIndex
-public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.ParallelNormal
+public import GrassmannianYangyang.Ported.Paper.External.MorseIndex
+public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Jacobi.ParallelNormal
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Polarization
 
 /-!

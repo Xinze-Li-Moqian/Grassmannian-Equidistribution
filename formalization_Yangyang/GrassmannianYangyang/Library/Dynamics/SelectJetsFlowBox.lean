@@ -2,11 +2,11 @@ module
 
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
-public import GrassmannianEquidistribution.Dynamics.Flow.FlowBoxDerivative
+public import GrassmannianYangyang.Ported.Dynamics.Flow.FlowBoxDerivative
 import GrassmannianYangyang.Library.Dynamics.OrientationCoverEquivariance
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MetricDependence
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.JointAction
-import GrassmannianEquidistribution.Dynamics.Flow.TransverseFrame
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.MetricDependence
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.JointAction
+import GrassmannianYangyang.Ported.Dynamics.Flow.TransverseFrame
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Christoffel.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff

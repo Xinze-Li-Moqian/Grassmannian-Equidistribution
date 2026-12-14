@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.SmoothMetric
 
 @[expose] public noncomputable section
 

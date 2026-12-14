@@ -1,7 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.GenericJets
-public import GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers
+public import GrassmannianYangyang.Ported.LinearAlgebra.Planar.Multipliers
 import GrassmannianYangyang.Provider.Paper.ZeroMeanDisplacement
 
 @[expose] public noncomputable section

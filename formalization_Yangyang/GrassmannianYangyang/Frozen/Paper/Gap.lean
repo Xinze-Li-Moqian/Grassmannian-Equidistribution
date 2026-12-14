@@ -1,9 +1,9 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.VerticalModes
-public import GrassmannianEquidistribution.Paper.Definitions.Fourier.ModeDensity
-public import GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+public import GrassmannianYangyang.Ported.Paper.Definitions.Fourier.ModeDensity
+public import GrassmannianYangyang.Ported.Analysis.Fourier.Angular.Boundary
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
 import GrassmannianYangyang.Provider.Paper.Gap
 
 @[expose] public noncomputable section

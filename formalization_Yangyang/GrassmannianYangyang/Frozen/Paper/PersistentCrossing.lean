@@ -1,7 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
-public import GrassmannianEquidistribution.Dynamics.StableManifold.Homoclinic
+public import GrassmannianYangyang.Ported.Dynamics.StableManifold.Homoclinic
 import GrassmannianYangyang.Provider.Paper.PersistentCrossing
 
 @[expose] public noncomputable section

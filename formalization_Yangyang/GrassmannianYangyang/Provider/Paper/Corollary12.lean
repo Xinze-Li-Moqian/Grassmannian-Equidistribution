@@ -9,7 +9,7 @@ import GrassmannianYangyang.Frozen.Paper.DenseDirections
 import GrassmannianYangyang.Frozen.Paper.ApproximatePeriodicMarks
 import GrassmannianYangyang.Frozen.Paper.RealizeTangentJet
 import GrassmannianYangyang.Frozen.Paper.PullbackPeriodicMarks
-import GrassmannianEquidistribution.Paper.Definitions.Geometry.Geodesic
+import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Geodesic
 import TauCeti.Geometry.Manifold.Diffeomorph.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Pullback.Basic
 

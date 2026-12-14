@@ -12,7 +12,7 @@ public import GrassmannianYangyang.Frozen.Geometry.AreaProbability
 public import GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.LineProjection
-public import GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability
+public import GrassmannianYangyang.Ported.MeasureTheory.Measure.WeightedProbability
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.TangentLines
 import GrassmannianYangyang.Provider.Paper.ProjectUnique

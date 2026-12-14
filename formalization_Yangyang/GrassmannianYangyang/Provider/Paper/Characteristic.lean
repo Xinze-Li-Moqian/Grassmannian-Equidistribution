@@ -2,11 +2,11 @@ module
 
 public import GrassmannianYangyang.Frozen.Paper.AnalyticWaveFront
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
-public import GrassmannianEquidistribution.Analysis.Distribution.AnalyticTransport
-import GrassmannianEquidistribution.Analysis.Distribution.TestFunction.DerivativeCutoff
-import GrassmannianEquidistribution.Analysis.Distribution.TestFunction.WeightedCutoff
-import GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Symbol
-import GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.TransportIdentity
+public import GrassmannianYangyang.Ported.Analysis.Distribution.AnalyticTransport
+import GrassmannianYangyang.Ported.Analysis.Distribution.TestFunction.DerivativeCutoff
+import GrassmannianYangyang.Ported.Analysis.Distribution.TestFunction.WeightedCutoff
+import GrassmannianYangyang.Ported.Analysis.Distribution.WaveFrontSet.Analytic.Symbol
+import GrassmannianYangyang.Ported.Analysis.Distribution.WaveFrontSet.Analytic.TransportIdentity
 
 /-! # The characteristic set of weak analytic transport -/
 

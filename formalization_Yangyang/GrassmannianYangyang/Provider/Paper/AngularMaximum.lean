@@ -13,7 +13,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 public import Mathlib.Probability.Kernel.Basic
 import GrassmannianYangyang.Frozen.Paper.SineSeries
 import GrassmannianYangyang.Frozen.Paper.Disintegration
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AbsoluteSine
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.UnitTangent.AbsoluteSine
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Probability.Kernel.Disintegration.Unique
 import Mathlib.Probability.Kernel.MeasurableIntegral

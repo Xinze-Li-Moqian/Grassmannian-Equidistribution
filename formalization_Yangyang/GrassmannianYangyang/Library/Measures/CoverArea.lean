@@ -2,7 +2,7 @@ module
 
 -- Adapted from the local proof in formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Area.lean.
 
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.OrientationLift
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.OrientationLift
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Covering
 import Mathlib.Algebra.GroupWithZero.Units.Fintype
 

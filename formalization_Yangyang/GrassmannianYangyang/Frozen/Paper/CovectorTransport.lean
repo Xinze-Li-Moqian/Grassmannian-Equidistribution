@@ -1,7 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
-public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation
+public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.FlowEquation
 public import GrassmannianYangyang.Provider.Paper.CovectorTransport
 
 @[expose] public noncomputable section

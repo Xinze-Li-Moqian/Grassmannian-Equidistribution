@@ -4,7 +4,7 @@ public import GrassmannianYangyang.Frozen.Paper.EndpointCurrent
 public import GrassmannianYangyang.Frozen.Paper.UnnormalizedLiouville
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.UnitTangent
 import GrassmannianYangyang.Library.Angular.TangentFrames
 import GrassmannianYangyang.Library.Measures.LiouvilleChart
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv

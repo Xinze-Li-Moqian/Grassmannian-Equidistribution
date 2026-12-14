@@ -1,7 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.NormalIndex
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.IndexForm.Scalar
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.IndexForm.Scalar
 
 @[expose] public noncomputable section
 

@@ -6,7 +6,7 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.FreeClass
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.FreeClass
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 public import TauCeti.Geometry.Manifold.Orientation.Cover.Smooth
 

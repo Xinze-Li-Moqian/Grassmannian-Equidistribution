@@ -4,9 +4,9 @@ public import GrassmannianYangyang.Frozen.Paper.VerticalModes
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
-public import GrassmannianEquidistribution.Paper.Definitions.Fourier.ModeDensity
-public import GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+public import GrassmannianYangyang.Ported.Paper.Definitions.Fourier.ModeDensity
+public import GrassmannianYangyang.Ported.Analysis.Fourier.Angular.Boundary
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
 import GrassmannianYangyang.Provider.Paper.TransportModes
 
 @[expose] public noncomputable section

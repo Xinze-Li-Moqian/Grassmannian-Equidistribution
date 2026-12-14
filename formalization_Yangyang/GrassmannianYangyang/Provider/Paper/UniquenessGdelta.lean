@@ -8,7 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 import GrassmannianYangyang.Frozen.Paper.ClosedGraph
 import GrassmannianYangyang.Frozen.Paper.LiouvilleAdmissible
 import GrassmannianYangyang.Frozen.Paper.WeakContinuity
-import GrassmannianEquidistribution.Paper.Definitions.Measures.Transport
+import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Transport
 import Mathlib.MeasureTheory.Measure.Prokhorov
 import Mathlib.Topology.Maps.Proper.Basic
 

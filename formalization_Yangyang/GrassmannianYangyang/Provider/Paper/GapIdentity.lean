@@ -1,7 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.VerticalModes
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
 public import GrassmannianYangyang.Frozen.Geometry.Area
 import GrassmannianYangyang.Frozen.Paper.AbelMeans
 import GrassmannianYangyang.Frozen.Paper.Disintegration

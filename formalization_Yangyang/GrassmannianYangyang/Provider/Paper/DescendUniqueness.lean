@@ -7,8 +7,8 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
 public import GrassmannianYangyang.Frozen.Paper.NormalIndex
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
-public import GrassmannianEquidistribution.Paper.Definitions.Dynamics.Homoclinic
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.AnalyticMetric
+public import GrassmannianYangyang.Ported.Paper.Definitions.Dynamics.Homoclinic
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow

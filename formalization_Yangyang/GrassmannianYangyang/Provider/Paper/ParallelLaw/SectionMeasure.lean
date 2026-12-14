@@ -2,7 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Geometry.Admissible
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
-import GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability
+import GrassmannianYangyang.Ported.MeasureTheory.Measure.WeightedProbability
 
 @[expose] public noncomputable section
 

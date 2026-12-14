@@ -24,8 +24,8 @@ import GrassmannianYangyang.Frozen.Paper.OrbitalCurrent
 import GrassmannianYangyang.Frozen.Paper.Crofton
 import GrassmannianYangyang.Frozen.Paper.EndpointCurrentRadon
 import GrassmannianYangyang.Frozen.Paper.LiouvilleAdmissible
-import GrassmannianEquidistribution.Paper.Definitions.Geometry.Conformal
-import GrassmannianEquidistribution.Paper.Definitions.Geometry.Topology
+import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Conformal
+import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Topology
 import Mathlib.Geometry.Manifold.SmoothApprox
 import Mathlib.Topology.ContinuousMap.Compact
 import Mathlib.Topology.ContinuousMap.SecondCountableSpace

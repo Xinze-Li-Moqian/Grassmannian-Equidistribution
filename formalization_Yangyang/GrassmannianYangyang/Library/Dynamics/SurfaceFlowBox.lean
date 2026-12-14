@@ -1,10 +1,10 @@
 module
 
-public import GrassmannianEquidistribution.Paper.Definitions.Dynamics.Multipliers
-public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Oriented
-import GrassmannianEquidistribution.Dynamics.Flow.FlowBoxDerivative
-import GrassmannianEquidistribution.Dynamics.Flow.TransverseFrame
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.JointAction
+public import GrassmannianYangyang.Ported.Paper.Definitions.Dynamics.Multipliers
+public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.Oriented
+import GrassmannianYangyang.Ported.Dynamics.Flow.FlowBoxDerivative
+import GrassmannianYangyang.Ported.Dynamics.Flow.TransverseFrame
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.JointAction
 
 /-! # Smooth flow boxes on closed oriented surfaces
 

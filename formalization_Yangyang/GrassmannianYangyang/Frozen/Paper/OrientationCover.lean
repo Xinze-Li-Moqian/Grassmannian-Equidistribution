@@ -1,7 +1,7 @@
 module
 
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.OrientationLift
-public import GrassmannianEquidistribution.Paper.Section02.Lemma_2_2.Directions
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.OrientationLift
+public import GrassmannianYangyang.Ported.Paper.Section02.Lemma_2_2.Directions
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 

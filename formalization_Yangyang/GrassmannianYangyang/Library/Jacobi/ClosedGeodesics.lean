@@ -2,7 +2,7 @@ module
 
 -- Adapted from the local proof in formalization/GrassmannianEquidistribution/Paper/Section02/ClosedGeodesics/Proof.lean.
 
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.ClosedGeodesic
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.ClosedGeodesic
 public import TauCeti.Dynamics.Flow.ClosedOrbit
 
 /-!

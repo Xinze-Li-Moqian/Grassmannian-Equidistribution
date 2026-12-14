@@ -5,7 +5,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.FreeClass
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.FreeClass
 import GrassmannianYangyang.Provider.Paper.PeriodicFibreLift
 
 @[expose] public noncomputable section

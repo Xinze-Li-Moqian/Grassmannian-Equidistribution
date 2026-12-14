@@ -1,9 +1,9 @@
 module
 
 public import GrassmannianYangyang.Library.Dynamics.SelectJetsFlowBox
-public import GrassmannianEquidistribution.Analysis.Calculus.FlatJet
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MetricDependence
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.JointAction
+public import GrassmannianYangyang.Ported.Analysis.Calculus.FlatJet
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.MetricDependence
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.JointAction
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.Christoffel.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.Chart.Basic
 

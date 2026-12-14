@@ -1,8 +1,8 @@
 module
 
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MinimizeLift
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.Nonconjugate
-import GrassmannianEquidistribution.Paper.Definitions.Geometry.Radial
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.MinimizeLift
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.Nonconjugate
+import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Paper.EndpointCurrent
 import GrassmannianYangyang.Library.Measures.CoveringFlowDisintegration
 public import TauCeti.AlgebraicTopology.UniversalCover.Action

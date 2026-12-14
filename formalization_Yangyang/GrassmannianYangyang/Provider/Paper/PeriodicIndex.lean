@@ -3,7 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Paper.MinimizingPeriod
 public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
-import GrassmannianEquidistribution.Paper.Definitions.Geometry.Geodesic
+import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Geodesic
 import TauCeti.Geometry.Manifold.IsManifold.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Compact
 import TauCeti.Geometry.Manifold.Riemannian.SecondVariation.Length

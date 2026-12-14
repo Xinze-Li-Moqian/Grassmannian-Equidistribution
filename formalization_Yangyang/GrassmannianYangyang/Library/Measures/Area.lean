@@ -2,7 +2,7 @@ module
 
 -- Adapted from the local proof in formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Area.lean.
 
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.DensityFamily
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Relative.CompactSupport
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.WithMetric

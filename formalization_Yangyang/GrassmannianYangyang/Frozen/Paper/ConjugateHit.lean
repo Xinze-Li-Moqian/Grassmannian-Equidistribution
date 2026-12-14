@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Paper.NormalIndex
 public import GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit
@@ -10,7 +10,7 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
-public import GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability
+public import GrassmannianYangyang.Ported.MeasureTheory.Measure.WeightedProbability
 import GrassmannianYangyang.Provider.Paper.ConjugateHit
 
 @[expose] public noncomputable section

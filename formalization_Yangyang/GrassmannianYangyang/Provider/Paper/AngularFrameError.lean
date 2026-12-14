@@ -8,7 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Connection
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.Connection
 import TauCeti.Geometry.Manifold.Riemannian.Distance
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Basic
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Minimizing

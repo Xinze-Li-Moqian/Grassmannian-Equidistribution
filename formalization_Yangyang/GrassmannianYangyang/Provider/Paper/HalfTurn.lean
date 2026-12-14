@@ -2,7 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Geometry.AngularLaw
 public import GrassmannianYangyang.Frozen.Geometry.LineProbability
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularCoordinates
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.UnitTangent.AngularCoordinates
 
 /-!
 # Angular probability on unoriented tangent lines

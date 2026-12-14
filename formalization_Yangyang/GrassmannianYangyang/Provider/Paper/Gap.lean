@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary
+public import GrassmannianYangyang.Ported.Analysis.Fourier.Angular.Boundary
 import Mathlib.Analysis.Calculus.FDeriv.Analytic
 import Mathlib.Analysis.Complex.RealDeriv
 

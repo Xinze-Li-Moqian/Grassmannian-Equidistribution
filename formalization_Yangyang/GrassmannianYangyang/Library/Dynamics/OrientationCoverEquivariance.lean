@@ -1,8 +1,8 @@
 module
 
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.OrientationLift
-import GrassmannianEquidistribution.Geometry.Manifold.TangentLocalInverse
-import GrassmannianEquidistribution.Topology.TwoSheeted
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.OrientationLift
+import GrassmannianYangyang.Ported.Geometry.Manifold.TangentLocalInverse
+import GrassmannianYangyang.Ported.Topology.TwoSheeted
 
 /-!
 # Orientation-cover unit-sphere equivariance and local inverses

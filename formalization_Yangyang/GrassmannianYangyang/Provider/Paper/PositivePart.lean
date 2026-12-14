@@ -10,16 +10,16 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.Area
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
-public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.AnalyticMetric
+public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.AngularChart
 
 import GrassmannianYangyang.Frozen.Paper.PositiveModes
 import GrassmannianYangyang.Frozen.Paper.AnalyticBound
 import GrassmannianYangyang.Frozen.Paper.Disintegration
 import GrassmannianYangyang.Frozen.Paper.ExternalLiouville
-import GrassmannianEquidistribution.Paper.Section02.Lemma_2_6.Generator
-import GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.LocalModes
+import GrassmannianYangyang.Ported.Paper.Section02.Lemma_2_6.Generator
+import GrassmannianYangyang.Ported.Paper.Section03.Proposition_3_4.LocalModes
 import TauCeti.MeasureTheory.Integral.Bind
 
 /-!

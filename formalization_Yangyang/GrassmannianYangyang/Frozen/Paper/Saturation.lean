@@ -8,9 +8,9 @@ public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Paper.VerticalModes
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
-public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.AnalyticMetric
+public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.AngularChart
 import GrassmannianYangyang.Provider.Paper.Saturation
 
 @[expose] public noncomputable section

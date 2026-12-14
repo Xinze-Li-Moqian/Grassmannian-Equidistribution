@@ -1,11 +1,11 @@
 module
 
-public import GrassmannianEquidistribution.Dynamics.Flow.PeriodicSection
-public import GrassmannianEquidistribution.Dynamics.Flow.ReturnConjugacy
-public import GrassmannianEquidistribution.LinearAlgebra.Planar.Diagonalization
+public import GrassmannianYangyang.Ported.Dynamics.Flow.PeriodicSection
+public import GrassmannianYangyang.Ported.Dynamics.Flow.ReturnConjugacy
+public import GrassmannianYangyang.Ported.LinearAlgebra.Planar.Diagonalization
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Analysis.Calculus.FDeriv.Defs
-import GrassmannianEquidistribution.Dynamics.StableManifold.Graph
+import GrassmannianYangyang.Ported.Dynamics.StableManifold.Graph
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.LinearAlgebra.Charpoly.Basic
 import Mathlib.Topology.Compactness.Compact

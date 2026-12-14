@@ -2,11 +2,11 @@ module
 
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.AnalyticMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 import GrassmannianYangyang.Frozen.Paper.ExternalWhitneyApproximation
-import GrassmannianEquidistribution.Geometry.Manifold.FiniteOrder
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.AnalyticDensity
+import GrassmannianYangyang.Ported.Geometry.Manifold.FiniteOrder
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.AnalyticDensity
 import Mathlib.Topology.MetricSpace.ShrinkingLemma
 import Mathlib.LinearAlgebra.Multilinear.Basis
 import TauCeti.Geometry.Manifold.ContMDiffMap.Chart.Comp

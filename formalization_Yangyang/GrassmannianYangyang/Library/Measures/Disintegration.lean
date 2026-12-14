@@ -2,8 +2,8 @@ module
 
 -- Adapted from the local proof in formalization/GrassmannianEquidistribution/Paper/Section02/Disintegration/Proof.lean.
 
-public import GrassmannianEquidistribution.MeasureTheory.Measure.Disintegration
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville
+public import GrassmannianYangyang.Ported.MeasureTheory.Measure.Disintegration
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Liouville
 import TauCeti.MeasureTheory.Measure.Support
 
 /-!

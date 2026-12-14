@@ -2,11 +2,11 @@ module
 
 -- Adapted from the local proof in formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Reference.lean.
 
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Liouville
 public import GrassmannianYangyang.Library.Measures.RadialFlow
 public import GrassmannianYangyang.Library.Measures.Area
 public import GrassmannianYangyang.Library.Measures.WeakConvergence
-import GrassmannianEquidistribution.Paper.Definitions.Measures.Transport
+import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Transport
 import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 
 /-!

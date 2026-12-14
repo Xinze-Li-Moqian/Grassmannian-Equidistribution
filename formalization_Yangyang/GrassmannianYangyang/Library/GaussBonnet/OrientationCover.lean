@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.OrientationLift
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.OrientationLift
 public import GrassmannianYangyang.Frozen.Geometry.Area
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic

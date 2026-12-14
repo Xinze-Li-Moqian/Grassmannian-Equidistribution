@@ -1,9 +1,9 @@
 module
 
-public import GrassmannianEquidistribution.Paper.Definitions.Dynamics.Multipliers
+public import GrassmannianYangyang.Ported.Paper.Definitions.Dynamics.Multipliers
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
-import GrassmannianEquidistribution.Dynamics.Flow.LiftReturn
+import GrassmannianYangyang.Ported.Dynamics.Flow.LiftReturn
 import GrassmannianYangyang.Library.Dynamics.OrientationCoverEquivariance
 import Mathlib.Tactic.Linarith
 

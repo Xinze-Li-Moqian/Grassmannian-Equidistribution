@@ -10,7 +10,7 @@ import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 import GrassmannianYangyang.Frozen.Paper.ConjugateDirectionIffNegativeIndex
 import GrassmannianYangyang.Frozen.Paper.LiouvilleAdmissible
 import GrassmannianYangyang.Frozen.Paper.NormalIndex
-import GrassmannianEquidistribution.Paper.Section02.ClosedGeodesics.Proof
+import GrassmannianYangyang.Ported.Paper.Section02.ClosedGeodesics.Proof
 import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 import Mathlib.Analysis.Calculus.Deriv.Comp
 import Mathlib.Analysis.Calculus.Deriv.Mul

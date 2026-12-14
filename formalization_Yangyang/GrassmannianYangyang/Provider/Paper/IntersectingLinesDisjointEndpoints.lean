@@ -1,7 +1,7 @@
 module
 
-public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.Nonconjugate
-public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent
+public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.Nonconjugate
+public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.UnitTangent
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Paper.CoverComparison
 public import GrassmannianYangyang.Frozen.Paper.DiskGeometry

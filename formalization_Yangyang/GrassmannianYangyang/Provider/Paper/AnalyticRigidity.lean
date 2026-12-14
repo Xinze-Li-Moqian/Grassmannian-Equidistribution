@@ -7,7 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.AnalyticMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 import GrassmannianYangyang.Frozen.Paper.PositivePart
@@ -18,7 +18,7 @@ import GrassmannianYangyang.Frozen.Paper.ZeroGerm
 import GrassmannianYangyang.Frozen.Paper.Continuation
 import GrassmannianYangyang.Frozen.Paper.LiouvilleAdmissible
 import GrassmannianYangyang.Provider.Paper.Saturation.FlowTest
-import GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.Representative
+import GrassmannianYangyang.Ported.Paper.Section03.Lemma_3_1.Representative
 import Mathlib.Analysis.Analytic.IsolatedZeros
 import Mathlib.Analysis.Calculus.Deriv.Inverse
 import Mathlib.Analysis.Calculus.Deriv.Shift

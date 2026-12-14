@@ -6,7 +6,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
-import GrassmannianEquidistribution.Dynamics.Flow.LiftBranch
+import GrassmannianYangyang.Ported.Dynamics.Flow.LiftBranch
 import GrassmannianYangyang.Frozen.Paper.LiftedSpectraTransversality
 import GrassmannianYangyang.Frozen.Paper.PrimePeriodsUpstairs
 import GrassmannianYangyang.Library.Dynamics.OrientationCoverEquivariance

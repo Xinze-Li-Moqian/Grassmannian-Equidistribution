@@ -1,7 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
-public import GrassmannianEquidistribution.Paper.Definitions.Geometry.Conformal
+public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Conformal
 
 @[expose] public noncomputable section
 

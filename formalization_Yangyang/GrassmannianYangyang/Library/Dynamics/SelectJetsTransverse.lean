@@ -3,14 +3,14 @@ module
 public import GrassmannianYangyang.Library.Dynamics.SelectJetsFlowBox
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
 import GrassmannianYangyang.Library.Dynamics.SymplecticFlowBox
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MetricDependence
-import GrassmannianEquidistribution.Dynamics.StableManifold.BranchExistence
-import GrassmannianEquidistribution.Dynamics.StableManifold.Diagonalize
-import GrassmannianEquidistribution.Dynamics.StableManifold.Arc
-import GrassmannianEquidistribution.Dynamics.StableManifold.Transport
-import GrassmannianEquidistribution.Dynamics.Flow.AsymptoticPhase
-import GrassmannianEquidistribution.LinearAlgebra.Planar.Area
-import GrassmannianEquidistribution.LinearAlgebra.Planar.Diagonalization
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.MetricDependence
+import GrassmannianYangyang.Ported.Dynamics.StableManifold.BranchExistence
+import GrassmannianYangyang.Ported.Dynamics.StableManifold.Diagonalize
+import GrassmannianYangyang.Ported.Dynamics.StableManifold.Arc
+import GrassmannianYangyang.Ported.Dynamics.StableManifold.Transport
+import GrassmannianYangyang.Ported.Dynamics.Flow.AsymptoticPhase
+import GrassmannianYangyang.Ported.LinearAlgebra.Planar.Area
+import GrassmannianYangyang.Ported.LinearAlgebra.Planar.Diagonalization
 import Mathlib.Topology.Separation.Regular
 
 /-!

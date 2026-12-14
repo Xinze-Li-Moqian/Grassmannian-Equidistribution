@@ -9,7 +9,7 @@ public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 import GrassmannianYangyang.Frozen.Paper.MinimizingPeriod
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.Conformal
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.Conformal
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import TauCeti.Geometry.Manifold.Riemannian.ArcLength
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length

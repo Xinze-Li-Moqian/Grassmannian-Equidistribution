@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Projected
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Projected
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 
 @[expose] public noncomputable section

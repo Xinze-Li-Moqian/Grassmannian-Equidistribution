@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianEquidistribution.Paper.External.Liouville
+public import GrassmannianYangyang.Ported.Paper.External.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.AngularLaw
 public import GrassmannianYangyang.Frozen.Geometry.Area
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow

@@ -5,9 +5,9 @@ public import GrassmannianYangyang.Frozen.Geometry.Admissible
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
-public import GrassmannianEquidistribution.Paper.Definitions.Fourier.ModeDensity
-public import GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary
-public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+public import GrassmannianYangyang.Ported.Paper.Definitions.Fourier.ModeDensity
+public import GrassmannianYangyang.Ported.Analysis.Fourier.Angular.Boundary
+public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
 import GrassmannianYangyang.Provider.Paper.Abel
 
 @[expose] public noncomputable section

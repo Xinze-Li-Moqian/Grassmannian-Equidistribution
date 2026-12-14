@@ -9,7 +9,7 @@ import GrassmannianYangyang.Library.Dynamics.SelectJetsFlowBox
 import GrassmannianYangyang.Library.Dynamics.SelectJetsContact
 import GrassmannianYangyang.Library.Dynamics.SelectJetsRealization
 import GrassmannianYangyang.Library.Dynamics.SelectJetsTransverse
-import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MetricDependence
+import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.MetricDependence
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 
 /-!

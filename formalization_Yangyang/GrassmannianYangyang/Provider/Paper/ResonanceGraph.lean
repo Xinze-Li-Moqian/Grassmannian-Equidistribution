@@ -1,7 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.GenericJets
-public import GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers
+public import GrassmannianYangyang.Ported.LinearAlgebra.Planar.Multipliers
 import GrassmannianYangyang.Frozen.Paper.AnnularIteration
 import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
 import Mathlib.Analysis.Calculus.MeanValue

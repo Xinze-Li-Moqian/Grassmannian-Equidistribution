@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Polar
+public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.Polar
 public import GrassmannianYangyang.Frozen.Paper.EndpointCurrent
 public import GrassmannianYangyang.Frozen.Paper.UnnormalizedLiouville
 public import GrassmannianYangyang.Library.Angular.TangentFrames
@@ -11,7 +11,7 @@ public import Mathlib.MeasureTheory.Measure.Haar.OfBasis
 public import Mathlib.MeasureTheory.Measure.Lebesgue.Basic
 public import Mathlib.MeasureTheory.Measure.Prod
 public import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume
-import GrassmannianEquidistribution.Paper.Definitions.Measures.Transport
+import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Transport
 import TauCeti.Geometry.Manifold.VectorBundle.SectionAlongMap.Regularity
 
 /-!
