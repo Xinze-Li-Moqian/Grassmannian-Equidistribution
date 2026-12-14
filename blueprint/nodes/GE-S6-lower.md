@@ -17,7 +17,7 @@ lean_fingerprint: n1:000000007b476250
 provider_target: GrassmannianYangyang.Provider.existsUniformPeriodLowerBound
 provider_module: GrassmannianYangyang.Provider.Paper.UniformPeriodLowerBound
 layer: paper
-audited_by: 20261214T0214Z-969a9bb8
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-S6-lower: Positive lower bound on periods

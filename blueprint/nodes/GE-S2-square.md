@@ -17,7 +17,7 @@ lean_fingerprint: n1:0000000099b361b2
 provider_target: GrassmannianYangyang.Provider.normalIndex_eq_of_positive_jacobi
 provider_module: GrassmannianYangyang.Provider.Paper.PositiveJacobiIndex
 layer: paper
-audited_by: 20261214T0214Z-969a9bb8
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-S2-square: Positive solution identity

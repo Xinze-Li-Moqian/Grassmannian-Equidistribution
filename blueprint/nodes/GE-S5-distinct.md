@@ -1,7 +1,7 @@
 ---
 id: GE-S5-distinct
 kind: step
-status: accepted
+status: audited
 source: "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/05-selection.tex:218-224"
 package: selection
 statement_inputs: [GE-D1-sym, GE-D1-liouville, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-orbit, GE-D1-reverse, GE-D1-sphere, GE-D1-region, GE-D4-chi]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000078457ea
 provider_target: GrassmannianYangyang.Provider.distinctOrbitImages
 provider_module: GrassmannianYangyang.Provider.Paper.DistinctOrbitImages
 layer: paper
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-S5-distinct: Extract distinct geometric images

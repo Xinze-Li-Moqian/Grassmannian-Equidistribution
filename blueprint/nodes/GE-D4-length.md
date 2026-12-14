@@ -1,7 +1,7 @@
 ---
 id: GE-D4-length
 kind: definition
-status: accepted
+status: audited
 source: "§4 eq:length-current (overleaf/sections/04-currents.tex:40) · overleaf/sections/04-currents.tex:39-42 · paper/sections/04-currents.tex:156-160"
 package: currents
 statement_inputs: [GE-D4-L, GE-D4-intersection, GE-D1-metric, GE-D4-current]
@@ -15,6 +15,7 @@ lean_target: GrassmannianYangyang.currentLength
 lean_module: GrassmannianYangyang.Frozen.Paper.CurrentLength
 layer: paper
 lean_fingerprint: n1:00000000c6065d04:0000000007e1cfed
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-D4-length: Length of a current

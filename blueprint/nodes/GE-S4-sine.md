@@ -1,7 +1,7 @@
 ---
 id: GE-S4-sine
 kind: step
-status: accepted
+status: audited
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:342-346"
 package: angular
 statement_inputs: []
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000009ab4d5de
 provider_target: GrassmannianYangyang.Provider.sineSeries
 provider_module: GrassmannianYangyang.Provider.Paper.SineSeries
 layer: paper
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-S4-sine: Absolutely summable sine series

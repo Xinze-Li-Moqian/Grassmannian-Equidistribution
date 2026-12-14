@@ -1,7 +1,7 @@
 ---
 id: GE-L2.2
 kind: lemma
-status: accepted
+status: audited
 source: "§2 lem:orientation-lift (overleaf/sections/02-preliminaries.tex:36) · overleaf/sections/02-preliminaries.tex:36-59 · paper/sections/02-preliminaries.tex:26-38"
 package: measures
 statement_inputs: [GE-D2-cover, GE-D1-admissible, GE-D1-normal, GE-D1-liouville, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-area]
@@ -17,7 +17,7 @@ provider_target: GrassmannianYangyang.Provider.orientationDoubleCover
 provider_module: GrassmannianYangyang.Provider.Paper.OrientationDoubleCover
 layer: paper
 lean_fingerprint: n1:000000007d61133b
-audited_by: 20261213T2340Z-9b63d6d6
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-L2.2: Lemma 2.2 · Orientation double cover

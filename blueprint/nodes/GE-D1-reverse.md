@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.reversal
 lean_module: GrassmannianYangyang.Frozen.Geometry.Reversal
 lean_fingerprint: n1:00000000504ba6f7:00000000a3f60086
 layer: paper
-audited_by: 20261214T0214Z-969a9bb8
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-D1-reverse: Velocity reversal

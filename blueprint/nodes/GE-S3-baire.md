@@ -1,7 +1,7 @@
 ---
 id: GE-S3-baire
 kind: step
-status: accepted
+status: audited
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:209-214 · paper/sections/06-conclusion.tex:36-41"
 package: density
 statement_inputs: [GE-D1-metric]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.smoothBaire
 provider_module: GrassmannianYangyang.Provider.Paper.SmoothBaire
 layer: paper
 lean_fingerprint: n1:000000001be372bc
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-S3-baire: Baire space of smooth metrics

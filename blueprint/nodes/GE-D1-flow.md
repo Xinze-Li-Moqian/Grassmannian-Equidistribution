@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.geodesicFlow
 lean_module: GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 lean_fingerprint: n1:0000000074594bc4:000000009eb26a48
 layer: paper
-audited_by: 20261214T0214Z-969a9bb8
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-D1-flow: Geodesic flow

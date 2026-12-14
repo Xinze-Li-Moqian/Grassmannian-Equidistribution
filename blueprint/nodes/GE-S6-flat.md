@@ -1,7 +1,7 @@
 ---
 id: GE-S6-flat
 kind: step
-status: accepted
+status: audited
 source: "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/06-conclusion.tex:8-13"
 package: conclusion
 statement_inputs: [GE-D1-metric]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000b9092cac
 provider_target: GrassmannianYangyang.Provider.existsNonflatMetricInNeighborhood
 provider_module: GrassmannianYangyang.Provider.Paper.NonflatMetricInNeighborhood
 layer: paper
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-S6-flat: Flat metrics have empty smooth interior

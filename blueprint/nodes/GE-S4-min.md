@@ -17,7 +17,7 @@ lean_fingerprint: n1:00000000fa6baae9
 provider_target: GrassmannianYangyang.Provider.universalCoverMinimization
 provider_module: GrassmannianYangyang.Provider.Paper.UniversalCoverMinimization
 layer: paper
-audited_by: 20261214T0214Z-969a9bb8
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-S4-min: Global minimization on the universal cover

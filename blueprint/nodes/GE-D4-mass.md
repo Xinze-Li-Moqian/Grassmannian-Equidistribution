@@ -1,7 +1,7 @@
 ---
 id: GE-D4-mass
 kind: definition
-status: accepted
+status: audited
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:31-35 · paper/sections/04-currents.tex:130-134"
 package: currents
 statement_inputs: [GE-D1-area, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]
@@ -15,6 +15,7 @@ lean_target: GrassmannianYangyang.unnormalizedLiouville
 lean_module: GrassmannianYangyang.Frozen.Paper.UnnormalizedLiouville
 lean_fingerprint: n1:0000000086b59cac:00000000cfc7b352
 layer: paper
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-D4-mass: Unnormalized Liouville measure

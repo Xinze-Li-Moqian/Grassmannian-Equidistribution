@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.referenceOrbit
 lean_module: GrassmannianYangyang.Frozen.Geometry.ReferenceOrbit
 lean_fingerprint: n1:00000000b35a782d:0000000051cf00fd
 layer: paper
-audited_by: 20261214T0214Z-969a9bb8
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-D2-ref: Orbital law on a fixed unit bundle

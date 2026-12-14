@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.symmetrizedOrbit
 lean_module: GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit
 lean_fingerprint: n1:00000000a95d3449:0000000013073ac3
 layer: paper
-audited_by: 20261214T0214Z-969a9bb8
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-D1-sym: Symmetrized orbital probability

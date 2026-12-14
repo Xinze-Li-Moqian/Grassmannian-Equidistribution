@@ -1,7 +1,7 @@
 ---
 id: GE-S4-diskBoundary
 kind: step
-status: accepted
+status: audited
 source: none
 package: currents
 statement_inputs: []
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000bcdf0710
 provider_target: GrassmannianYangyang.Provider.poincareDiskBoundary
 provider_module: GrassmannianYangyang.Provider.Paper.PoincareDiskBoundary
 layer: paper
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-S4-diskBoundary: Boundary extension of Poincaré disk isometries

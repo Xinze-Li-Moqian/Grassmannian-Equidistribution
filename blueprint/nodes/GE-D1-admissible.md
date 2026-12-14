@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.admissible
 lean_module: GrassmannianYangyang.Frozen.Geometry.Admissible
 lean_fingerprint: n1:00000000e7affd7a:0000000073c0c23f
 layer: paper
-audited_by: 20261214T0214Z-969a9bb8
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-D1-admissible: Definition 1.1 · Admissible probabilities

@@ -1,0 +1,360 @@
+{
+  "created_head": "93ec612be565da2ca15fe76da50fd4d5b315c0f8",
+  "files": {
+    "blueprint/nodes/GE-D1-admissible.md": {
+      "git_blob": "c955c474b44b452535d51895433f376149f1b434",
+      "sha256": "f3c8a4d7ab362d43e054d83f325c90a277cf2b5dec9d1a58d38aa67504f387d3"
+    },
+    "blueprint/nodes/GE-D1-angle.md": {
+      "git_blob": "5f3aef5b76d8ab3fb4786c52e77b4ab39b726ca8",
+      "sha256": "27be08cf7706d78e284f9f2803adfbec26559fb40b1a63d3e7d2ac8a45979fb7"
+    },
+    "blueprint/nodes/GE-D1-area.md": {
+      "git_blob": "10df421e4c9887c720e4bf4b853e774248ee7293",
+      "sha256": "833e8055377941ded47f4a1f198ad46e94d7b8b04f7c5ff10ee654274b07ea18"
+    },
+    "blueprint/nodes/GE-D1-base.md": {
+      "git_blob": "fb6a366b3a41daf045518e2fbea0763753218aa3",
+      "sha256": "a6ad5fececb962b10d8381a524ce2897b00e6bc83609e1dc5dd2249c4098f6a1"
+    },
+    "blueprint/nodes/GE-D1-curve.md": {
+      "git_blob": "e646cf1ad5cd90ff1f9b365857bc4eec6b825495",
+      "sha256": "30a9bc41835b6ec1c5bb0ff216721d07e759fbb7aaa75c0ab845c6e4182bf089"
+    },
+    "blueprint/nodes/GE-D1-flow.md": {
+      "git_blob": "679851b706819961802135184fa649e086d28abb",
+      "sha256": "de19b6199dc60ff9cb5234c9de524de77cb947fcc17ed59d66f385ba9b1db942"
+    },
+    "blueprint/nodes/GE-D1-jacobi.md": {
+      "git_blob": "cc39218ba7a9723ac5c264ec682b0a9ca83b12fa",
+      "sha256": "70edf01c0d853f4adf25a4e371cf1b99f03c0c36bde509a8cd0bd332b9101bd7"
+    },
+    "blueprint/nodes/GE-D1-law.md": {
+      "git_blob": "730f118db91d2390c06cf8a7e9b747ece8bd5702",
+      "sha256": "7c6b87a73af54ab07d52792d6195d008624a08f92aa0e123d5e9f29aafea135b"
+    },
+    "blueprint/nodes/GE-D1-line.md": {
+      "git_blob": "99a678c187278cd3e44b8176f31843e2b5e1f0d4",
+      "sha256": "41a1091cd68e71ba78bb960a1d8fe2a3199a2ca80d2413c710a2a20c938e5214"
+    },
+    "blueprint/nodes/GE-D1-lines.md": {
+      "git_blob": "e7fc8bc5a8c7b5a997e368f685f942b442fa0267",
+      "sha256": "5b0f3eec9f7fa87177edd7a2b7727bb483086400ad95cb6bc9bedef05f6ddc8e"
+    },
+    "blueprint/nodes/GE-D1-liouville.md": {
+      "git_blob": "6cafad2777fffc431ec566bf0f522ec125348699",
+      "sha256": "68852fe7e4958a08163c38a59493d37b7f565df4e5a06b5b0c1e7b6fdee7a85d"
+    },
+    "blueprint/nodes/GE-D1-metric.md": {
+      "git_blob": "48f37ff575acdb6d163f8a2727fcc53aa6c3ca5e",
+      "sha256": "24d0e25f8d5deed46ed51c93334d0b80e372611f56a7a19ea1ca5771603254ec"
+    },
+    "blueprint/nodes/GE-D1-normal.md": {
+      "git_blob": "659b7f8472a2dc5bc0a833a9bae82b2c5e149131",
+      "sha256": "cfaa0f500ce45405fb0409e25ebea2a0a19af277dce25cd13d08d1ceddcc05d9"
+    },
+    "blueprint/nodes/GE-D1-orbit.md": {
+      "git_blob": "78b9b6385989b8680da9d6f296116256e2fc867d",
+      "sha256": "887b679592a9866c7a0aab521d0baff125cb3f38578ad142726a564857c89199"
+    },
+    "blueprint/nodes/GE-D1-orbitLaw.md": {
+      "git_blob": "a910b2bd14d785e8c9034a6a9694550af7d2939b",
+      "sha256": "211bef2858ecee6504fe32cd7e850adabee2e52f33d303309db043c72d485972"
+    },
+    "blueprint/nodes/GE-D1-projected.md": {
+      "git_blob": "2fc25bb82ac8a8013b712b98cd56dbe1eaa8237a",
+      "sha256": "c5c153b3e46d5aaceea80034441a4166101bd9ce6dee0ca46c596d4d9d7253f3"
+    },
+    "blueprint/nodes/GE-D1-region.md": {
+      "git_blob": "22597f9dfa87d1c9c7ccc3023981e32a2f5653f4",
+      "sha256": "8225ad16e2f2ab160e2e0983ce228a38d30fe1fb2d2f8d928dc4e64c2f1d6874"
+    },
+    "blueprint/nodes/GE-D1-reverse.md": {
+      "git_blob": "0e6a02166d93a0e7c5b6e9f43c1ff52740156abc",
+      "sha256": "c0014a555050f56cb4ef528e0ddc2ae1f2e19a0c93feb2d86ac7638b25c48ab0"
+    },
+    "blueprint/nodes/GE-D1-sphere.md": {
+      "git_blob": "39c32e1302ab1913f972e1b9bb341ef95782dac1",
+      "sha256": "a17018a6074696308758fb54ecb04e509f6bcc2275290a917fdd44d83736632d"
+    },
+    "blueprint/nodes/GE-D1-sym.md": {
+      "git_blob": "6a55d8ebb01a0e0a7abfc1821048ea0fbd1d035a",
+      "sha256": "04357237cee192f0fc86351c5ddad0be796f5598aacaa08ce9d1e6cf732d89f3"
+    },
+    "blueprint/nodes/GE-D2-KS.md": {
+      "git_blob": "c0bd3467c1b49d1d1005667893018d30862287b3",
+      "sha256": "6677f02146785fce09852793cb064d36da01555dc489e97bbb63b2d17f546304"
+    },
+    "blueprint/nodes/GE-D2-cover.md": {
+      "git_blob": "74576b2c90598ff503affa76a402232881510fcb",
+      "sha256": "d005e5b47ccdbfe38d6a4ad62d9a534ccdf6ee057d8df369ad8763f37efc20de"
+    },
+    "blueprint/nodes/GE-D2-index.md": {
+      "git_blob": "21cd888a493464cea94ba4016df7c43a2f708624",
+      "sha256": "9f8bbcf4052ead7c9c3ad6befe21edfa36ff62e49d1063fcfe71dc0185449ba5"
+    },
+    "blueprint/nodes/GE-D2-jet.md": {
+      "git_blob": "8a95c76478e897450d94f9d2c3a06a995f608267",
+      "sha256": "0af0158b4cdb1bf5c70226a6360778505e652aec4b03de2475d8f66a088b4a16"
+    },
+    "blueprint/nodes/GE-D2-map.md": {
+      "git_blob": "dd9f3f0bae7a14b25da53e483d1421af8e7ad6d8",
+      "sha256": "6a70746baa47aefda59e708f8d38b2f1dd464ce73a4e90444869812ab42955f1"
+    },
+    "blueprint/nodes/GE-D2-normalize.md": {
+      "git_blob": "473667338ea504067e56e14bcf56f17e45151687",
+      "sha256": "d4eca9cc41a1befc08055eb26e8470e8d90700e1b168acf0d8e35367828c19b7"
+    },
+    "blueprint/nodes/GE-D2-radial.md": {
+      "git_blob": "415f5245a1a18826692b26c5fba452ede96c51ec",
+      "sha256": "a57bc92966e3800a3cfb118050aae4bdbe36d737fc5c2a7fd1eaaa3ffdef65ee"
+    },
+    "blueprint/nodes/GE-D2-ref.md": {
+      "git_blob": "624eebde6433b9928f07f8cfb5adc5c8bb259267",
+      "sha256": "308a8833520688a4ab10a75fa2888bf108cfcf5c0efee740fd98dd264d8945f8"
+    },
+    "blueprint/nodes/GE-D2-return.md": {
+      "git_blob": "21a80baeeb2357c57f5dd97c0fb9969a359ad8c6",
+      "sha256": "d92443ecec436ac057c817ffdca111fc2e1a626fa34684922b12cf1b5ef82d4d"
+    },
+    "blueprint/nodes/GE-D4-L.md": {
+      "git_blob": "7002a261ff5c11bbbb4b16c9ed045cb633fa5d69",
+      "sha256": "953b28d055a8bd4bccef8fb90554899427977ea5f6072c45b66e1d392bf72794"
+    },
+    "blueprint/nodes/GE-D4-chi.md": {
+      "git_blob": "fb8a81af9973b88f06bdda9df284ff2236ca9b3c",
+      "sha256": "9b05417d0e20b38de330111edbc479ad52672e36f0fb853b552436fc1c6e313c"
+    },
+    "blueprint/nodes/GE-D4-current.md": {
+      "git_blob": "f9bad9b9fa6077b92206d51a1e11b1355d4651da",
+      "sha256": "f2c71b5e0f853a2d5f204122c6e60665fc40ae3171dde708d36eac7a1809b13a"
+    },
+    "blueprint/nodes/GE-D4-curve.md": {
+      "git_blob": "c09e7714403931eeefd2c9a6bb3469434930b740",
+      "sha256": "9391f35cefd3681e8a4e9c3f5b7c0a4a80e633aff9d75cd2f734c7785b0df25c"
+    },
+    "blueprint/nodes/GE-D4-intersection.md": {
+      "git_blob": "5e7c7dfee32f0b0d4858fb9efb72b40f435f9ace",
+      "sha256": "d4a505c1a5d89a3849fe262329134d5321084b73a5753d82dca0062621ea918d"
+    },
+    "blueprint/nodes/GE-D4-length.md": {
+      "git_blob": "61071a4f077c7fffdd9903673d8322c769738513",
+      "sha256": "4a0c006c7a49a6a57dc634ce93173d2a1ab08d8b230db6aedc5cc3518a019406"
+    },
+    "blueprint/nodes/GE-D4-mass.md": {
+      "git_blob": "4aef67fb85bf03cec1410abbd1c6a677a5fa0c2c",
+      "sha256": "f28e76c19ea21993849bfd9f542fcd0a207735354c69d540b04535713d01f8f7"
+    },
+    "blueprint/nodes/GE-D4-push.md": {
+      "git_blob": "0cf46736313ac7647e49519fdc6273a0e24ddd7a",
+      "sha256": "55eea38863b379853e3fd444663514a9f6152cca0503b812ae68d9db6727647a"
+    },
+    "blueprint/nodes/GE-L2.2.md": {
+      "git_blob": "6fe07379d0ad4d07ec13842d6455db34cc8659ad",
+      "sha256": "b22375f02bf455b50456a0d3b5407eb239259e2b0e38975464afafaecf7ee22c"
+    },
+    "blueprint/nodes/GE-L2.5.md": {
+      "git_blob": "0ae4302cc5206df687e1d390d590cfc419497cde",
+      "sha256": "8027396db0e057c97217422cae17a44820d6e67982e0c0804fb1db6c64d6ebd6"
+    },
+    "blueprint/nodes/GE-S2-cont.md": {
+      "git_blob": "bb29604cce6ff913a5bdd171144c0610df6d294f",
+      "sha256": "b3b4c86bbbe549702830da053f725207f3bcd1376d6a40df6833d5001937144e"
+    },
+    "blueprint/nodes/GE-S2-covector.md": {
+      "git_blob": "92f98084a27d502d7052788f7e3025a4a0a309f7",
+      "sha256": "7e330babdfcd49a188d8c4f145205336cd0d356b859bf82ef934f2887c6cb89d"
+    },
+    "blueprint/nodes/GE-S2-disint.md": {
+      "git_blob": "4ca9e06d3f9909f4f7a90fd6e047910998d2b977",
+      "sha256": "4472940c47787db6c26c86c9b10f44d7d5d0669a078fa2a34ffe0d3de5e88494"
+    },
+    "blueprint/nodes/GE-S2-frame.md": {
+      "git_blob": "df4ce3ba2ec9e44a0cc3f29cbede20cb01b7e858",
+      "sha256": "21277f92b5cd7489f93d948f216bf554602cdb3df8e3ad074651ed08b5ac8a84"
+    },
+    "blueprint/nodes/GE-S2-generator.md": {
+      "git_blob": "e2218362d3727a1199b82a40ca2b55673f6b52f6",
+      "sha256": "fb471c0faa8ff1affecc882f049a8394bf2d421055eac441a667bd595d726ae2"
+    },
+    "blueprint/nodes/GE-S2-graph.md": {
+      "git_blob": "281991aacccac236a2276b5968a9d1f6b6707585",
+      "sha256": "f31ad6cf3495a6a4f6ba588618cf89704805017814038f77f0b1af743c4d87ce"
+    },
+    "blueprint/nodes/GE-S2-period.md": {
+      "git_blob": "db6ec9a01416e5d77c1f635d7f7e34c9a6f83161",
+      "sha256": "9d00923b7f724c54763cceea04691cd3d90f6f788dddddeb5392d484558573e5"
+    },
+    "blueprint/nodes/GE-S2-persist.md": {
+      "git_blob": "d1b83320dc74f74b33123082ad04808b6394ef9d",
+      "sha256": "44473d27ba44d62fb923889d78664b0547a6b38fc0ea0ec2654b5f4bbaae0346"
+    },
+    "blueprint/nodes/GE-S2-sheet.md": {
+      "git_blob": "bb0e992c3e71c2564ab776d22b354b48fb9b5407",
+      "sha256": "10a7895c0fcfbd337b78c8a5bb0dabe9425db428597ec28788a0100514d5da1b"
+    },
+    "blueprint/nodes/GE-S2-square.md": {
+      "git_blob": "9a5cd4deaa88d948b4ca070df730a8d502cea1ab",
+      "sha256": "41ed47fb0780bedcfa6f3dc3e49d5a12c28c58bb39bf2f5c93052338aa6311b9"
+    },
+    "blueprint/nodes/GE-S2-weak.md": {
+      "git_blob": "c11181eb44350c9192c063f67129f94a7ecfe18a",
+      "sha256": "903232854cff92670921923ca7cc5c64fa44217042ce670c0464d3c62a5fe30f"
+    },
+    "blueprint/nodes/GE-S3-baire.md": {
+      "git_blob": "bea5239fab483e7822a998b6230567df39ffdd42",
+      "sha256": "62b212c8bb9ad667bff06c0521d36effb51c459003729609aa344fdcfb9dc83f"
+    },
+    "blueprint/nodes/GE-S3-sequences.md": {
+      "git_blob": "d92883a93977b945dfb0339f727c5eacdb4d60cf",
+      "sha256": "b44858af1e631743402fd7f964d0edc1e9ee5bc78e115fbedca0342a54263a69"
+    },
+    "blueprint/nodes/GE-S4-bigon.md": {
+      "git_blob": "3646a442a63b9ff591967abbdf565a489867e578",
+      "sha256": "457ea2d57cd5ae7e44186ee6ab204e110dfc5702432e07c3e481c76e3bef68e9"
+    },
+    "blueprint/nodes/GE-S4-disk.md": {
+      "git_blob": "6a78bdb2984a02cde0453e93247a813b85327103",
+      "sha256": "51ed91a5e15f3f8019bc2776e06f0907e91462c1cfcf70228a63ab1164924e3a"
+    },
+    "blueprint/nodes/GE-S4-diskBoundary.md": {
+      "git_blob": "7633f03097c598b88036cea8c4ade13d5671d520",
+      "sha256": "9fc99d95dbfd13a5d55a1398a54ba56ac691767ea40dfa833903f3c0689741c3"
+    },
+    "blueprint/nodes/GE-S4-fatou.md": {
+      "git_blob": "b7eef8bb067fc637896df98cff5bad9c89fb0ac3",
+      "sha256": "523dd1f53d41a269724b3464a080f4a295bbe522e843c034808617527a63017e"
+    },
+    "blueprint/nodes/GE-S4-jac.md": {
+      "git_blob": "db469bd1cba08a0563872e437c5fa1a5eb954b8e",
+      "sha256": "60cb900f024ee209921c4077c7b22c581f59a776f2a09a9005540e96a33ba65b"
+    },
+    "blueprint/nodes/GE-S4-min.md": {
+      "git_blob": "eb3a460e1e448d38e6474da7247e041f0ed6e505",
+      "sha256": "7ba6b64c06407a74475dc369c609ccc077c927b24dbce1d89e6e981f4e9569de"
+    },
+    "blueprint/nodes/GE-S4-sine.md": {
+      "git_blob": "8cf3bb60d209a66938cdf453d720dd1b3b3506b2",
+      "sha256": "714882e0854557cd0e1d314ed5a968f2677c840eed1f9159ab3382b3ae8faa80"
+    },
+    "blueprint/nodes/GE-S5-distinct.md": {
+      "git_blob": "61e2829a36efc5de241ef6a45991e2a69dd4658f",
+      "sha256": "e2025ed5b55573d8166ce616c581cc14fb1ba4ac8e391f3082f85bd2ff0684c6"
+    },
+    "blueprint/nodes/GE-S6-average.md": {
+      "git_blob": "994dc8bf0f42481f03af875bc7481c0e473ea8d0",
+      "sha256": "acd57697c072cd64d64d82e8a440ad9ca27de1e12e8bed0c610898350e3ccfb1"
+    },
+    "blueprint/nodes/GE-S6-dense.md": {
+      "git_blob": "30964a886ded6b746e5c0528939b0d4bcbffb779",
+      "sha256": "b524d9755d0c1bce689727d6d85501c31e676a7dfe8347b3c63a0eb361f44660"
+    },
+    "blueprint/nodes/GE-S6-flat.md": {
+      "git_blob": "6fba5fe0d2d2a425e67a7c55a6ecc034c73af949",
+      "sha256": "95b463d2bc53a7b3ce05441faeb0eb739005ef98d68066ad8f9970317acf39e3"
+    },
+    "blueprint/nodes/GE-S6-glue.md": {
+      "git_blob": "a45b16572cae97906fa457b1663044799ab7f1d3",
+      "sha256": "0ec26872739c5c0ad83c3c8b7b1a1d0f91057939017bbc99fec090a1243cd972"
+    },
+    "blueprint/nodes/GE-S6-lower.md": {
+      "git_blob": "199905285999a6313d23b22b7ee573c81d85c99b",
+      "sha256": "3fe5f83a32bed8772340a3a13ecf7ed457869443b25fcfc3e4b085bd3cc3b2e5"
+    },
+    "blueprint/nodes/GE-S6-sum.md": {
+      "git_blob": "e7e7d09754c5c4151335103bd03159652f73cc5b",
+      "sha256": "25cfd1d6a8d961b5e82cc4e273864f0f0c912496cb6dfeed47c5e4472d7c49e1"
+    },
+    "campaign/verify/20261214T0359Z-721b81e0/FREEZE.json": {
+      "git_blob": "8b2e6885e3374a86de59e3e5383d3f27739c4851",
+      "sha256": "007e4199ec842d5f609ecd82178365208761f06bcb174fa2a61c0b0849f7ca17"
+    },
+    "campaign/verify/20261214T0359Z-721b81e0/RESULT.json": {
+      "git_blob": "1ab7d9d96b36afeec9d9b31216bd6aafee37dce8",
+      "sha256": "9cd9a68e8dd27ab53e63b76be038974f80acbf7bc668f4ac3a452dc642946189"
+    },
+    "campaign/verify/20261214T0359Z-721b81e0/SUBMITTED.json": {
+      "git_blob": "cb0f2b34d10d959fa9b8cb41c86fb1a0d4cf0b47",
+      "sha256": "ae6e87cece5ccd7762892f5350370fd38b556c1c876dd6eb2c1e03f1475d969a"
+    },
+    "campaign/verify/20261214T0359Z-721b81e0/dependency-preflight.log": {
+      "git_blob": "d1e64676f9717905282e0c5940043246f43ae930",
+      "sha256": "8e8e41f430e123b9d83335704500589dd4b4cb5e30449ad6bf98252e57183f5f"
+    },
+    "campaign/verify/20261214T0359Z-721b81e0/findings.jsonl": {
+      "git_blob": "c26dbc544323f8eaa8d8f4da0fecb923c0f17add",
+      "sha256": "f4aab8b06c7d9a4396b838679a437030e947ca018a07f71a3f9de13c6d0d27d0"
+    }
+  },
+  "id": "20261214T0359Z-721b81e0",
+  "promoted_nodes": [
+    "blueprint/nodes/GE-D1-admissible.md",
+    "blueprint/nodes/GE-D1-angle.md",
+    "blueprint/nodes/GE-D1-area.md",
+    "blueprint/nodes/GE-D1-base.md",
+    "blueprint/nodes/GE-D1-curve.md",
+    "blueprint/nodes/GE-D1-flow.md",
+    "blueprint/nodes/GE-D1-jacobi.md",
+    "blueprint/nodes/GE-D1-law.md",
+    "blueprint/nodes/GE-D1-line.md",
+    "blueprint/nodes/GE-D1-lines.md",
+    "blueprint/nodes/GE-D1-liouville.md",
+    "blueprint/nodes/GE-D1-metric.md",
+    "blueprint/nodes/GE-D1-normal.md",
+    "blueprint/nodes/GE-D1-orbit.md",
+    "blueprint/nodes/GE-D1-orbitLaw.md",
+    "blueprint/nodes/GE-D1-projected.md",
+    "blueprint/nodes/GE-D1-region.md",
+    "blueprint/nodes/GE-D1-reverse.md",
+    "blueprint/nodes/GE-D1-sphere.md",
+    "blueprint/nodes/GE-D1-sym.md",
+    "blueprint/nodes/GE-D2-KS.md",
+    "blueprint/nodes/GE-D2-cover.md",
+    "blueprint/nodes/GE-D2-index.md",
+    "blueprint/nodes/GE-D2-jet.md",
+    "blueprint/nodes/GE-D2-map.md",
+    "blueprint/nodes/GE-D2-normalize.md",
+    "blueprint/nodes/GE-D2-radial.md",
+    "blueprint/nodes/GE-D2-ref.md",
+    "blueprint/nodes/GE-D2-return.md",
+    "blueprint/nodes/GE-D4-L.md",
+    "blueprint/nodes/GE-D4-chi.md",
+    "blueprint/nodes/GE-D4-current.md",
+    "blueprint/nodes/GE-D4-curve.md",
+    "blueprint/nodes/GE-D4-intersection.md",
+    "blueprint/nodes/GE-D4-length.md",
+    "blueprint/nodes/GE-D4-mass.md",
+    "blueprint/nodes/GE-D4-push.md",
+    "blueprint/nodes/GE-L2.2.md",
+    "blueprint/nodes/GE-L2.5.md",
+    "blueprint/nodes/GE-S2-cont.md",
+    "blueprint/nodes/GE-S2-covector.md",
+    "blueprint/nodes/GE-S2-disint.md",
+    "blueprint/nodes/GE-S2-frame.md",
+    "blueprint/nodes/GE-S2-generator.md",
+    "blueprint/nodes/GE-S2-graph.md",
+    "blueprint/nodes/GE-S2-period.md",
+    "blueprint/nodes/GE-S2-persist.md",
+    "blueprint/nodes/GE-S2-sheet.md",
+    "blueprint/nodes/GE-S2-square.md",
+    "blueprint/nodes/GE-S2-weak.md",
+    "blueprint/nodes/GE-S3-baire.md",
+    "blueprint/nodes/GE-S3-sequences.md",
+    "blueprint/nodes/GE-S4-bigon.md",
+    "blueprint/nodes/GE-S4-disk.md",
+    "blueprint/nodes/GE-S4-diskBoundary.md",
+    "blueprint/nodes/GE-S4-fatou.md",
+    "blueprint/nodes/GE-S4-jac.md",
+    "blueprint/nodes/GE-S4-min.md",
+    "blueprint/nodes/GE-S4-sine.md",
+    "blueprint/nodes/GE-S5-distinct.md",
+    "blueprint/nodes/GE-S6-average.md",
+    "blueprint/nodes/GE-S6-dense.md",
+    "blueprint/nodes/GE-S6-flat.md",
+    "blueprint/nodes/GE-S6-glue.md",
+    "blueprint/nodes/GE-S6-lower.md",
+    "blueprint/nodes/GE-S6-sum.md"
+  ],
+  "publication_owner": "coordinator",
+  "schema": "campaign-audit-publication/v1"
+}

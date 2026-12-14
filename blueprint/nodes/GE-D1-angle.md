@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.angularLaw
 lean_module: GrassmannianYangyang.Frozen.Geometry.AngularLaw
 lean_fingerprint: n1:00000000066c93e2:00000000c4986acb
 layer: paper
-audited_by: 20261214T0214Z-969a9bb8
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-D1-angle: Uniform conditional direction

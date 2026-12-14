@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.surfaceEuler
 lean_module: GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 lean_fingerprint: n1:00000000a918a342:00000000d6143a5d
 layer: paper
-audited_by: 20261214T0214Z-969a9bb8
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-D4-chi: Euler characteristic of the surface

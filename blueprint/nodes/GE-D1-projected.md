@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.ProjectedEquidistributed
 lean_module: GrassmannianYangyang.Frozen.Geometry.ProjectedEquidistributed
 lean_fingerprint: n1:00000000237a9a16:00000000b7126051
 layer: paper
-audited_by: 20261214T0214Z-969a9bb8
+audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-D1-projected: Cumulative projected equidistribution
