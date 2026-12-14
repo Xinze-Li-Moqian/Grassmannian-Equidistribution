@@ -34,9 +34,19 @@ See [GE-D1-metric](GE-D1-metric.md), [GE-D1-flow](GE-D1-flow.md), [GE-D1-orbit](
 
 ## Proof
 
-Outline. Symmetrization replaces f by f⁺ on each orbit. The quotient property gives a continuous descended test, and flip invariance preserves the limiting integral.
+Outline. Work at the given metric with the given line limit. Recover integrals of arbitrary continuous functions against the symmetrized laws by descending their even parts (paper/sections/01-introduction.tex:83–91).
 
-Use [GE-T1.1](GE-T1.1.md) for this implication. The detailed argument is located at paper/sections/01-introduction.tex:83-91.
+### Step 1: Descend the even part continuously
+
+Justification: Write $q$ for the line projection and $R$ for reversal. For a continuous real test $f$, the continuous average $f^+=(f+f∘R)/2$ is reversal invariant because $R$ is an involution. By the fibre description of GrassmannianEquidistribution.UnitTangent.line_eq_iff and GrassmannianEquidistribution.SmoothMetric.line_eq_iff, two unit representatives of one line agree or are reverses. Thus $f^+$ is constant on each fibre. The map $q$ is onto by normalization and is a quotient map as a continuous surjection from the compact unit bundle to the Hausdorff line bundle. The induced function $F$ is continuous and satisfies $F∘q=f^+$ everywhere.
+
+### Step 2: Identify the limiting integral
+
+Justification: Since $Λ=q_*m_g$, integrating $F$ gives the integral of $f^+$ against $m_g$. On every unit circle the half turn preserves uniform angle, so integrating first on fibres and then over normalized area shows $R_*m_g=m_g$. The last integral is therefore exactly the integral of $f$. This proves the second conjunct without any restriction on $f$.
+
+### Step 3: Test the cumulative probabilities
+
+Justification: On the symmetrized law of one mark, integrating $f$ gives the unsymmetrized time average of $f^+$, hence the line average of $F$. This is the pushforward computation of GrassmannianEquidistribution.symmetrizedOrbit_map using $q∘R=q$. In the stated weighted probability each period cancels its own normalization, leaving the sum of the line integrals divided by the positive total period. The supplied projected convergence at $F$ gives the limit in Step 2. Since every continuous real test on this compact bundle is bounded, the weak convergence criterion gives the first conjunct.
 
 ## Lean correspondence
 
