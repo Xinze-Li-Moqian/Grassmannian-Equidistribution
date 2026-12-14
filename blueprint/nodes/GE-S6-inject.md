@@ -36,27 +36,39 @@ See [GE-D2-mode](GE-D2-mode.md).
 
 ## Proof
 
-Outline. In an oriented local orthonormal frame its principal part after removing the output phase is (e₁+i e₂)/2 acting by directional derivatives. Its symbol has modulus |ξ|/2 for real cotangent ξ. Elliptic regularity on the base makes any distributional kernel element smooth. The smooth kernel dimension is zero for k≥1.
+Outline. Prove smoothness by combining the vertical mode equation and the lowering equation into an elliptic system on the unit bundle. Then use the smooth kernel dimension in Bohr–Lefeuvre–Paternain, Lemma 2.2(i), as in paper/sections/06-conclusion.tex:115–123.
 
-Reference argument (paper/sections/06-conclusion.tex:115–127).
+### Step 1: Obtain two weak equations with the bilinear signs
 
-~~~tex
-For $M=S^2$ and $\mu\in\mathcal P_g$ put $u=\mu-m_g$, as a
-distribution relative to $m_g$. Then $Xu=0$ and $u_0=u_1=0$.
-As in \cite[Lemmas~2.2 and~5.2]{BLP}, the operator $\eta_-$ on
-$\Omega_k$ is injective for $k\ge1$ since the sphere has no
-nonzero holomorphic $k$-differentials. Elliptic regularity gives
-the same injectivity on distributions. Starting at $k=1$ in
-\eqref{eq:fourier} and proceeding by induction gives $u_k=0$
-for all $k>0$. The negative modes vanish by conjugation.
-This part of the proof of \cite[Lemma~5.2]{BLP} uses no curvature
-assumption. Thus $\mathcal P_g=\{m_g\}$ for every metric on $S^2$,
-and the same holds on $\mathbb{RP}^2$ by the lift in
-Section~\ref{sec:measures}. The weak-limit argument following
-\eqref{eq:averages} proves the corollary.
-~~~
+Justification: Write $V$ for rotation, $X$ for the geodesic generator and $H=[V,X]$. In an oriented orthonormal frame, $V$ is angular differentiation and $X$ projects to the unit vector of angle $θ$. Hence $H$ projects to its positive quarter turn by differentiation of the projected coefficients. Thus $V,X,H$ form a real smooth frame. Their actions on smooth tests coincide with the three derivatives in the target by the flow chain rule and the displayed bracket.
 
-The source argument is located at paper/sections/06-conclusion.tex:115-123.
+Write $P_k$ for GrassmannianEquidistribution.Surface.dualMode. Its test character is $e^{ikθ}$, so integrating by parts over a full turn gives $P_k(Vf)=-ikP_k f$ with zero endpoint term. All projections are smooth by differentiation under the compact integral. Applying HasMode first to $Vf$ and then to $f$ and using complex linearity gives
+$$
+ w(Pf)=w(Qf)=0,\qquad P=V+ik,\quad Q=(X+iH)/2.
+$$
+Here the second equation is the given hypothesis. No conjugation enters the pairing.
+
+### Step 2: Derive rapid decay for localized tests
+
+Justification: Work in a relatively compact angular chart with coordinates rescaled into $(-π,π)^3$. Extend compactly supported chart tests by zero. On any fixed compact support inside the chart there are $C,m$ bounding $|w(f)|$ by $C$ times the maximum of all coordinate derivatives through order $m$. Otherwise choose tests with value of modulus one and derivatives through order $n$ below $1/n$. This sequence is TestNull by the chain rule on compact overlaps, including the global sup bound, contradicting IsDistribution.
+
+For any smooth compactly supported cutoff $a$ and nonzero integer frequency $ξ$, put $λ=|ξ|$, $ω=ξ/λ$, $E=e^{iξ·x}$. Write $p=iω(V)$ and $q=i(ω(X)+iω(H))/2$ in these coordinates. On the compact support times the unit sphere $D=|p|²+|q|²$ has positive minimum by the frame property. Set $b=\bar p/D$ and $c=\bar q/D$. All their coordinate derivatives of each fixed order are uniformly bounded there. Product differentiation gives
+$$
+ P(Eba)+Q(Eca)=λEa+E R_ω a,\qquad R_ω a=P(ba)+Q(ca).
+$$
+The conjugates here only construct a right inverse to the symbol. Both test inputs have the same support bound. By Step 1, iterating yields $w(Ea)=(-1/λ)^N w(E R_ω^N a)$. The finite-order estimate bounds the last value by $C_N(1+λ)^m$ because the differentiated amplitudes have uniform bounds for each fixed $N$. Taking $N$ arbitrarily large proves rapid decay.
+
+### Step 3: Recover a smooth representative
+
+Justification: On the coordinate torus form the series with coefficient $(2π)^{-3}w(a e^{-iξ·x})$ at $ξ$. Step 2 gives absolute uniform convergence after every number of derivatives, hence a smooth density relative to coordinate Lebesgue measure. Its integral against each exponential agrees with $w$ applied to that exponential times $a$. Extend by linearity and approximation to smooth periodic tests, using products of Fejér kernels in the three coordinates. These means converge uniformly for every derivative by convolution with an approximate identity, so the finite-order bound applies after multiplication by $a$.
+
+Take $a=1$ on a smaller patch and divide the density by the strictly positive smooth coordinate density of Liouville probability. This gives a smooth function representing $w$ on tests supported in that patch. On overlaps the differences pair to zero against every supported smooth test, hence vanish by testing with a nonnegative bump times their complex conjugate. Glue and use a finite smooth partition of unity to obtain a global smooth $F$ with $w(f)=∫ Ff\,dm_g$ for all smooth tests.
+
+### Step 4: Identify the smooth kernel and conclude
+
+Justification: In a positive orthonormal frame $e_1,e_2$ write $\nabla e_1=αe_2$, $\nabla e_2=-αe_1$. The volume is proportional to $dA\,dθ$, and $X$ has base component $v=\cos θ\,e_1+\sin θ\,e_2$ and angular component $-α(v)$ by parallel transport. The base divergence at fixed angle is $α(Jv)$ for the quarter turn $J$, cancelling the angular derivative $-α(Jv)$. Thus both $X$ and $V$ have zero divergence, and so does their bracket by the commutator of Lie derivatives. Integration by parts in Step 1 therefore yields $VF=ikF$ and $(X+iH)F/2=0$ pointwise by the same test separation as in Step 3.
+
+Apply [GE-X-BLP-genusZero](GE-X-BLP-genusZero.md) with the supplied Euler equality, orientation and integer $k$. The second kernel characterization puts $F$ in $K_-$, whose basis has index type $\mathrm{Fin}((1-2k).toNat)$. This is empty for $k≥1$, so the basis spans only zero. Thus $F=0$ and its integral against each smooth test vanishes, precisely the requested conclusion.
 
 ## Lean correspondence
 
