@@ -1479,7 +1479,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MetricDependence": {
-   "commit": null,
+   "commit": "b1965a6e4a2075c978da44f0fbafb349e64ad307",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent",
     "GrassmannianEquidistribution.Geometry.Manifold.VectorField.Parameters"
@@ -1488,8 +1488,8 @@
    "holder": "Statement lead",
    "id": "MIG-080",
    "lines": 152,
-   "since": "2026-12-14T16:50:07+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:50:26+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MinimizeLift": {
    "commit": "d4ecbf02571b265b76a61aeaef5aece0e934532f",
@@ -1509,11 +1509,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-081",
    "lines": 69,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:50:16+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.IndexForm.Dirichlet": {
    "commit": "6a1ebcc7b823af2022a0386de6f07d5629c07285",
