@@ -10,7 +10,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
-import GrassmannianEquidistribution.Paper.Section02.Lemma_2_2.Proof
+import GrassmannianYangyang.Library.Measures.CoverTransport
 
 @[expose] public noncomputable section
 
@@ -56,14 +56,14 @@ theorem orientationSheetLift
       μ ∈ admissible g → c.2.2.2.2.2 μ ∈ admissible c.2.2.1) ∧
     ((liouville c.2.2.1).map c.2.2.2.1 = liouville g) := by
   refine ⟨fun μ f s hs ↦ GrassmannianEquidistribution.OrientationLift.lift_integral g μ f s hs,
-    fun μ ↦ (GrassmannianEquidistribution.OrientationLift.sphereTwoSheeted g).map_lift μ,
+    fun μ ↦ (GrassmannianYangyang.Library.Dynamics.sphereTwoSheeted g).map_lift μ,
     GrassmannianEquidistribution.OrientationLift.area_mass g,
     fun μ hbase ↦ ?_,
-    GrassmannianEquidistribution.OrientationLift.sphereProjection_flow g,
+    GrassmannianYangyang.Library.Dynamics.sphereProjection_flow g,
     GrassmannianEquidistribution.OrientationLift.sphereProjection_reverse g,
     fun _ hμ ↦ GrassmannianEquidistribution.OrientationLift.lift_admissible g hμ,
     GrassmannianEquidistribution.OrientationLift.map_liouville g⟩
-  rw [(GrassmannianEquidistribution.OrientationLift.sphereTwoSheeted g).lift_natural
+  rw [(GrassmannianYangyang.Library.Dynamics.sphereTwoSheeted g).lift_natural
     (GrassmannianEquidistribution.OrientationLift.twoSheeted B M) μ
     (baseProjection (orientationCover g).2.2.1) (baseProjection g)
     (baseProjection (orientationCover g).2.2.1).continuous (baseProjection g).continuous

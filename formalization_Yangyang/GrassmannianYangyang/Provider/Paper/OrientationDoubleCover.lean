@@ -8,7 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
-import GrassmannianEquidistribution.Paper.Section02.Lemma_2_2.Proof
+import GrassmannianYangyang.Library.Measures.CoverTransport
 import GrassmannianYangyang.Frozen.Paper.SheetLift
 
 @[expose] public noncomputable section
