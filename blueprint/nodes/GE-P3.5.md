@@ -55,7 +55,7 @@ Justification: Apply [GE-S3-descend](GE-S3-descend.md) at the analytic approxima
 
 ## Lean correspondence
 
-Port the assembly in the original `Proof.lean:34` with its explicit reductions in `Density.lean`, `Marked.lean`, `Approximation.lean` and `Transfer.lean` under `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/`. The density provider applies the frozen project results for the constituent steps. The original atlas transport proofs record how the period, area, and admissible fibres are related.
+Port the assembly in the original `Proof.lean:34` with its explicit reductions in `Density.lean`, `Marked.lean`, `Approximation.lean` and `Transfer.lean` under `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/`. The density provider applies the frozen project results for the constituent steps. It proves the conjugate-locus transport from the curvature pullback identity, the conjugacy of the geodesic flows, and the frozen compact-test criterion. The admissible and Liouville transport uses the geometry of change of atlas.
 
 ## Open issues
 

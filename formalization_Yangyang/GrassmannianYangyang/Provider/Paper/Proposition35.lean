@@ -13,8 +13,10 @@ import GrassmannianYangyang.Frozen.Paper.OrientedMark
 import GrassmannianYangyang.Frozen.Paper.OpenMarked
 import GrassmannianYangyang.Frozen.Paper.DescendUniqueness
 import GrassmannianYangyang.Frozen.Paper.ClosedNoConjugate
-import GrassmannianYangyang.Frozen.Paper.MorseIndex
-import GrassmannianEquidistribution.Paper.Section03.Proposition_3_5.Transfer
+import GrassmannianYangyang.Frozen.Paper.IndexCriterion
+import GrassmannianEquidistribution.Paper.Definitions.Geometry.Index
+import GrassmannianEquidistribution.Paper.Definitions.Measures.ChangeAtlas
+import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
 
 @[expose] public noncomputable section
 
@@ -107,6 +109,40 @@ private theorem densityOnModel [IsManifold IB ω M] (n : ℕ)
   change admissible w'.val = {liouville w'.val}
   rwa [he]
 
+private theorem atlasNormalIndex
+    {N : Type v} [TopologicalSpace N] [ChartedSpace B N] [IsManifold IB ∞ N]
+    [CompactSpace N] [T2Space N] (Φ : M ≃ₘ^∞⟮IB, IB⟯ N) (h : SmoothMetric B N)
+    (z : UnitSphere (Φ.pullbackMetricHomeomorph ⊤ h)) (b : ℝ → ℝ) :
+    GrassmannianEquidistribution.SmoothMetric.normalIndex (Φ.pullbackMetricHomeomorph ⊤ h) z b =
+      h.normalIndex (ChangeAtlas.directions Φ h z) b := by
+  have hs : ContMDiff IB IB (∞ + 1) Φ := Φ.contMDiff.of_le (by simp)
+  have hi (x : M) := Φ.isInvertible_mfderiv (x := x) (by simp)
+  have hsc (x : M) : (Φ.pullbackMetricHomeomorph ⊤ h).scalarCurvature x =
+      h.scalarCurvature (Φ x) := by
+    rw [Diffeomorph.pullbackMetricHomeomorph_apply ⊤ Φ h hs (fun y ↦ (hi y).injective)]
+    exact h.scalarCurvature_pullback_of_isInvertible hs hi x
+  unfold GrassmannianEquidistribution.SmoothMetric.normalIndex
+  apply integral_congr_ae
+  filter_upwards with t
+  rw [← ChangeAtlas.flow, hsc]
+  rfl
+
+private theorem noNegativeIndex (g : G) :
+    NoConjugatePoints g ↔ ∀ z : UnitSphere g, ¬ g.negativeIndex z := by
+  change g.noConjugatePoints ↔ _
+  rw [g.noConjugatePoints_iff]
+  have hindex := _root_.GrassmannianYangyang.indexCriterion (B := B) (M := M)
+  have htest (z : UnitSphere g) : g.conjugateDirection z ↔ g.negativeIndex z := hindex.1 g z
+  simp_rw [htest]
+
+private theorem atlasNoConjugate
+    {N : Type v} [TopologicalSpace N] [ChartedSpace B N] [IsManifold IB ∞ N]
+    [CompactSpace N] [T2Space N] [SecondCountableTopology N] [ConnectedSpace N]
+    [MeasurableSpace N] [BorelSpace N] (Φ : M ≃ₘ^∞⟮IB, IB⟯ N) (h : SmoothMetric B N) :
+    NoConjugatePoints (Φ.pullbackMetricHomeomorph ⊤ h) ↔ NoConjugatePoints h := by
+  rw [noNegativeIndex, noNegativeIndex, (ChangeAtlas.bijective Φ h).surjective.forall]
+  simp only [GrassmannianEquidistribution.SmoothMetric.negativeIndex, atlasNormalIndex]
+
 private theorem transportDensity
     {N : Type v} [TopologicalSpace N] [ChartedSpace B N] [IsManifold IB ∞ N]
     [CompactSpace N] [T2Space N] [SecondCountableTopology N] [ConnectedSpace N]
@@ -126,9 +162,7 @@ private theorem transportDensity
   have hpreimage : transport.symm k.val ∈ C := by
     intro h
     apply k.property
-    have hc := (ChangeAtlas.noConjugatePoints Φ (transport.symm k.val)
-      (_root_.GrassmannianYangyang.morseIndex B M)
-      (_root_.GrassmannianYangyang.morseIndex B N)).mpr h
+    have hc := (atlasNoConjugate Φ (transport.symm k.val)).mpr h
     change NoConjugatePoints (transport (transport.symm k.val)) at hc
     rwa [transport.apply_symm_apply] at hc
   have hw : W.Nonempty :=
