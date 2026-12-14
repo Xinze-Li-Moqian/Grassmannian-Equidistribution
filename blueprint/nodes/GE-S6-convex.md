@@ -1,7 +1,7 @@
 ---
 id: GE-S6-convex
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · paper/sections/06-conclusion.tex:79-88"
 package: special
 statement_inputs: [GE-D1-flow]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.orbitBlocks
 lean_module: GrassmannianYangyang.Frozen.Paper.OrbitBlocks
+lean_fingerprint: n1:00000000b4ca8332
 ---
 
 # GE-S6-convex: Equally weighted orbit blocks
