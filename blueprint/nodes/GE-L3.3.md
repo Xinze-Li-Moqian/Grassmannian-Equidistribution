@@ -1,7 +1,7 @@
 ---
 id: GE-L3.3
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "§3 lem:analytic (overleaf/sections/03-conjugate-points.tex:74) · overleaf/sections/03-conjugate-points.tex:74-90 · paper/sections/03-conjugate-points.tex:84-103 · paper/sections/03-conjugate-points.tex:105-157"
 package: analytic
 statement_inputs: [GE-D2-wave, GE-D2-mode, GE-D2-index, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-base, GE-D1-flow, GE-D1-area]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.analyticBound
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticBound
+lean_fingerprint: n1:00000000fad7723f
 ---
 
 # GE-L3.3: Lemma 3.3 · One-sided analytic wavefront
