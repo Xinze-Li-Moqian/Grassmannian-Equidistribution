@@ -2667,17 +2667,17 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section02.Disintegration.Proof": {
-   "commit": null,
+   "commit": "c71aedeaf62634a5b422ac7b24c3be91aff43632",
    "deps": [
     "GrassmannianEquidistribution.MeasureTheory.Measure.Disintegration",
     "GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-202",
    "lines": 92,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:14:54+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section02.Lemma_2_1.RadialFlow": {
    "commit": null,
@@ -2686,11 +2686,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.Radial"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-203",
    "lines": 81,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:14:35+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Section02.Lemma_2_2.Directions": {
    "commit": null,
