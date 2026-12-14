@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Paper.AnalyticWaveFront
 public import GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.SingularSupport
+import GrassmannianYangyang.Provider.Paper.AnalyticLocal
 
 @[expose] public noncomputable section
 
@@ -18,6 +19,7 @@ theorem analyticLocal [MeasurableSpace E] [BorelSpace E] :
     (∀ p ξ : E, p ∈ Ω → ξ ≠ 0 →
       ((p, ξ) ∉ analyticWaveFront u ↔ IsAnalyticDirection u p ξ)) ∧
     ∀ p : E, p ∈ Ω → (∀ ξ : E, (p, ξ) ∉ analyticWaveFront u) →
-      HasAnalyticRepresentative u p := by sorry
+      HasAnalyticRepresentative u p :=
+  Provider.analyticLocal u
 
 end GrassmannianYangyang
