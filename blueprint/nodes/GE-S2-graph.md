@@ -1,7 +1,7 @@
 ---
 id: GE-S2-graph
 kind: step
-status: accepted
+status: audited
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:29-33 · paper/sections/02-preliminaries.tex:11-24"
 package: measures
 statement_inputs: [GE-D1-admissible, GE-D2-radial, GE-D1-metric, GE-D1-sphere]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.admissibleClosedGraph
 provider_module: GrassmannianYangyang.Provider.Paper.ClosedGraph
 layer: paper
 lean_fingerprint: n1:0000000041af59d8
+audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-S2-graph: Closed graph and compact fibres
