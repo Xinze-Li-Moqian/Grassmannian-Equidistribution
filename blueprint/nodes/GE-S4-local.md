@@ -1,7 +1,7 @@
 ---
 id: GE-S4-local
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 lem:current-continuity (overleaf/sections/04-currents.tex:44) · paper/sections/04-currents.tex:202-204"
 package: currents
 statement_inputs: [GE-D4-push, GE-D2-radial, GE-D1-metric, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.localLiftConvergence
 lean_module: GrassmannianYangyang.Frozen.Paper.LocalLiftConvergence
+lean_fingerprint: n1:00000000262d7183
 ---
 
 # GE-S4-local: Weak convergence after local lifting
