@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianEquidistribution.Paper.Definitions.Fourier.ModeDensity
 public import GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+import GrassmannianYangyang.Provider.Paper.LowModes
 
 @[expose] public noncomputable section
 
@@ -41,6 +42,7 @@ theorem lowModes
     Low (pairing μ.toMeasure) ∧ ∀ k : ℤ,
       HasMode o (pairing μ.toMeasure) k (functionPairing (liouville g) (g.modeDensity o μ k)) ∧
       (∀ z : S, ‖g.modeDensity o μ k z‖ ≤ 1) ∧
-      (Odd k → HasMode o (pairing μ.toMeasure) k (fun _ ↦ 0)) := by sorry
+      (Odd k → HasMode o (pairing μ.toMeasure) k (fun _ ↦ 0)) :=
+  Provider.lowModes g o μ h
 
 end GrassmannianYangyang
