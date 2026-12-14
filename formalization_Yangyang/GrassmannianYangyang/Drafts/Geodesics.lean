@@ -1,5 +1,6 @@
-import GrassmannianEquidistribution.Paper.Section05.Lemma_5_2.Proof
-import GrassmannianEquidistribution.Paper.Section05.Lemma_5_1.Proof
+import GrassmannianYangyang.Frozen.Paper.Represents
+import GrassmannianYangyang.Frozen.Paper.HasMultiplier
+import GrassmannianYangyang.Frozen.Paper.ConformalFamily
 import GrassmannianYangyang.Frozen.Paper.NormalIndex
 import GrassmannianYangyang.Frozen.Geometry.Admissible
 import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
@@ -99,7 +100,11 @@ theorem hyperbolic
 /-- GE-S5-prime. Robust real return roots and prime hyperbolicity. -/
 theorem prime
     (hg : g ∈ O) :
-    (∀ᶠ h in 𝓝 g, ∀ β : MarkedOrbit h, ∃ τ a : ℝ, h.HasReturnTrace β τ ∧ a^2-τ*a+1=0) ∧
+    (∀ᶠ h in 𝓝 g, ∀ β : MarkedOrbit h, ∃ τ a : ℝ,
+      (∃ e : GrassmannianEquidistribution.FlowCoordinates h.flow β.point (ℝ × ℝ),
+        h.ReturnChart β.period e ∧
+        LinearMap.trace ℝ (ℝ × ℝ) (fderiv ℝ (e.poincare β.period) 0).toLinearMap = τ) ∧
+      a^2-τ*a+1=0) ∧
     ∀ γ : MarkedOrbit g, γ.period = (geodesicFlow g).minimalPeriod γ.point →
       g.HyperbolicReturn γ.point γ.period := by sorry
 
