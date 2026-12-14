@@ -2099,16 +2099,16 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.LinearAlgebra.Planar.Area": {
-   "commit": null,
+   "commit": "b5ca50fd09d3c51b4d1138f8bd79e171f3ae75e9",
    "deps": [
     "GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-087",
    "lines": 40,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:51:13+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.LinearAlgebra.Planar.Crossing": {
    "commit": null,
