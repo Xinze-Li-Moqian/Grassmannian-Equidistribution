@@ -56,31 +56,23 @@ See [GE-D2-wave](GE-D2-wave.md).
 
 ## Proof
 
-Outline. Apply GE-X-swCriterion locally. For the final clause use GE-X-swOperator (Appendix C p. 35) with f=0. The zero sequence witnesses empty wavefront of zero. Thus only the principal-symbol zero set remains for every analytic-coefficient operator. Analytic regularity and coordinate covariance use GE-S2-WF-local and GE-S2-WF-map.
+Outline. Assemble the local and coordinate rules before specializing the operator inclusion (overleaf/sections/02-preliminaries.tex:260–284, paper/sections/02-preliminaries.tex:249–258). Rewrite the cutoff and chart arguments of `Microlocal.isAnalyticDirection_iff_hasAnalyticCutoffs` and `Microlocal.mem_chartAnalyticWaveFrontSet_iff_of_pullback`. The vector field case `Microlocal.inner_eq_zero_of_analytic_vector_field` illustrates only the first-order specialization.
 
-Reference argument (paper/sections/02-preliminaries.tex:249–265).
+### Step 1: Read the local criterion in the chart
 
-~~~tex
-For the analytic part of the argument we use the analytic wavefront
-set $\WF_A$ in the sense of H\"ormander
-\cite[Sections~8.4--8.6]{Hormander}. We recall the following facts
-from Strohmaier and Witten \cite[Section~2.3 and Appendix~C]{SW}.
-The analytic wavefront set transforms covariantly under analytic
-diffeomorphisms. For a distribution solving a homogeneous linear
-differential equation with analytic coefficients it lies in the
-characteristic set of the operator. Its absence over an open set
-implies analyticity there. We use the bounded-sequence criterion
-of \cite[Proposition~B.2]{SW} and the following consequence of
-H\"ormander's support theorem \cite[Theorem~8.5.6$'$]{Hormander},
-as stated in \cite[Proposition~D.2]{SW}. If $Z$ is a connected
-real-analytic manifold and $w\in\mathcal D'(Z)$ satisfies
-\begin{equation}\label{eq:unique-continuation}
- \WF_A(w)\cap\bigl(-\WF_A(w)\bigr)=\varnothing ,
-\end{equation}
-then vanishing on a nonempty open set implies $w=0$ on $Z$.
-~~~
+Justification: At p∈Ω and ξ≠0 use the first part of [GE-S2-WF-local](GE-S2-WF-local.md). The complement is precisely the existence of the bounded family with common compact support, fixed neighborhood of agreement and one cone and constant for all N≥1. [GE-X-swCriterion](GE-X-swCriterion.md) (SW Proposition B.2, p. 33) identifies this convention with the localized Gaussian test of the source. The fixed positive Fourier normalization is absorbed by increasing C. The chart definition already uses the sequence side, so no global extension of u is required for the equivalence.
 
-Use GE-X-swCriterion to identify the source convention with the chart sequence criterion, GE-S2-WF-local for regularity, GE-S2-WF-map for coordinate changes, and GE-X-swOperator with zero right hand side for general analytic operators.
+### Step 2: Recover regularity on an open set
+
+Justification: At each point of the set the empty fiber hypothesis gives the second part of the local rule, since zero covectors are excluded by definition. Its analytic representatives agree on overlaps as distributions, hence pointwise by continuity. They therefore represent u on the entire open set.
+
+### Step 3: Transport covectors in the correct direction
+
+Justification: Apply [GE-S2-WF-map](GE-S2-WF-map.md) to the restriction equality on U with the supplied smooth coordinate map e and inverse, analytic at the two corresponding points. A covector ξ on the source corresponds to η=(D(e⁻¹) at e(p))ᵀξ on the target. Differentiating the inverse identities gives ξ=De(p)ᵀη. Thus the membership equivalence is the asserted pullback formula in either parametrization.
+
+### Step 4: Eliminate the wavefront of the right hand side
+
+Justification: In [GE-X-swOperator](GE-X-swOperator.md) (SW Appendix C, p. 35) take w=0 and the given order m, coefficients and direction lists. For each test use exactly the supplied ψ family. Its summed pairing is zero, hence equals the zero distribution pairing as required. At any wavefront point the alternative involving w is impossible. Indeed the zero sequence on any compact neighborhood inside Ω with the punctured cone and C=1 meets every bound and agrees with zero there. The remaining alternative is the sum over lists of length m of aᵢ(p) times the product of i⟨ξ,d⟩ over their directions, equal to zero. Shorter lists contribute zero, including when all lists are shorter than m.
 
 ## Lean correspondence
 
