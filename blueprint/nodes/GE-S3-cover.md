@@ -65,3 +65,4 @@ Partial. The cited declarations cover ingredients only.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_c12f887f4da6 | scope: statement | verdict: pass | campaign/reviews/support-first-statement-v1.md
+- 2026-12-14 | reviewer: ctx_981f2cd27352 | scope: expansion | verdict: pass | campaign/reviews/support-cover-expansion-v1.md
