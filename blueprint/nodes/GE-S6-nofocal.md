@@ -1,7 +1,7 @@
 ---
 id: GE-S6-nofocal
 kind: step
-status: formalized
+status: accepted
 source: "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · overleaf/sections/06-conclusion.tex:7-7 · paper/sections/01-introduction.tex:119-123 · paper/sections/06-conclusion.tex:100-106"
 package: special
 statement_inputs: [GE-D1-orbitLaw, GE-D1-liouville, GE-D4-chi, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D1-orbit, GE-D1-reverse, GE-D1-sym]
@@ -69,3 +69,4 @@ For a nonorientable surface the connected orientation cover doubles Euler charac
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_3995c7dc4255 | scope: statement | verdict: pass | campaign/reviews/special-fibres-statement-v1.md
+- 2026-12-14 | reviewer: ctx_35606bf60a65 | scope: acceptance | verdict: pass | campaign/reviews/special-nofocal-acceptance-v1.md
