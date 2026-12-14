@@ -4,7 +4,7 @@ kind: theorem
 status: statement-specified
 source: "Gelfert–Ruggiero, Theorem 3.2, Definition 3.3 and Lemmas 3.4–3.5, p. 9, arXiv:1703.07455v2"
 package: literature
-statement_inputs: []
+statement_inputs: [GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D4-chi]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalGRStrip
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalGRStrip
 ---
 
 # GE-X-GR-strip: Gelfert–Ruggiero, Theorem 3.2, Definition 3.3 and Lemmas 3.4–3.5, p. 9
@@ -49,13 +51,16 @@ The quotation normalizes mathematical typography and line breaks. Checked PDF SH
 
 ## Proof
 
-Outline. External literature obligation. Verify the quoted scope before registration.
+External literature input. The owner checked the revised citation in msg_30dbb9666cb9.
 
 ## Lean correspondence
 
-No registered signature yet.
+`GrassmannianYangyang.externalGRStrip`
+
+The full transverse family consists of the bi-asymptotic lifted lines whose origins lie on the forward horosphere. Its Euclidean strip parametrization has uniformly bounded width and allows width zero. The backward horosphere condition holds on this section. No projection or interval embedding downstairs is asserted.
 
 ## Open issues
 
 
 ## Review log
+- 2026-12-14 | reviewer: owner | scope: statement | verdict: pass | campaign/reviews/owner-citation-check-v1.md (msg_30dbb9666cb9, citation scope)

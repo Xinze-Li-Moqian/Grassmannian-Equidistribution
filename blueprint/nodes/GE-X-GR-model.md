@@ -4,7 +4,7 @@ kind: theorem
 status: statement-specified
 source: "Gelfert–Ruggiero, Theorem A pp. 3–4, Definition 4.1 and Proposition 4.2 p. 10, Theorem 4.3 p. 11, Theorem 5.1(i), (iv), (vii) pp. 19–20, Definition 1.1 p. 2, Remark 4.9 pp. 18–19, Lemma 5.9 p. 25, arXiv:1703.07455v2"
 package: literature
-statement_inputs: []
+statement_inputs: [GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D4-chi]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalGRModel
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalGRModel
 ---
 
 # GE-X-GR-model: Gelfert–Ruggiero, Theorem A pp. 3–4, Definition 4.1 and Proposition 4.2 p. 10, Theorem 4.3 p. 11, Theorem 5.1(i), (iv), (vii) pp. 19–20
@@ -68,14 +70,17 @@ The quotation normalizes mathematical typography and line breaks. Checked PDF SH
 
 ## Proof
 
-Outline. External literature obligation. Verify the quoted scope before registration.
+External literature input. The owner checked the revised citation in msg_30dbb9666cb9.
 
 ## Lean correspondence
 
-No registered signature yet.
+`GrassmannianYangyang.externalGRModel`
+
+The compact metric quotient is time preserving. For small tolerances the forward centre uses a shift of absolute value at most the tolerance. The intersection is nonempty and contained in one orbit. There is no uniqueness claim for the shift. The lifted stable condition uses the forward Busemann function along the entire second geodesic, with value $-u$ at time $u$. This expresses the negative unit gradient trajectory through level zero (GR §2.1, p. 6). Passing to a single level condition for bi-asymptotic lifts remains internal.
 
 ## Open issues
 
 Check the restricted local product assertion against Lemma 5.9 and Remark 4.9. For coincident points, arbitrarily small shifts keep the two trajectories uniformly close on a compact flow, so the literal uniqueness of the shift on p. 19 fails.
 
 ## Review log
+- 2026-12-14 | reviewer: owner | scope: statement | verdict: pass | campaign/reviews/owner-citation-check-v1.md (msg_30dbb9666cb9, citation scope)

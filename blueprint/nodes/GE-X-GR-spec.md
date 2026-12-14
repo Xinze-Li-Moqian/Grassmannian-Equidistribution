@@ -4,7 +4,7 @@ kind: theorem
 status: statement-specified
 source: "Gelfert–Ruggiero, Theorem A pp. 3–4, Theorem 5.1(i), (iv), (vii) pp. 19–20, §6.1 pp. 26–27 and Corollary 6.4 p. 28, arXiv:1703.07455v2"
 package: literature
-statement_inputs: []
+statement_inputs: [GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D4-chi]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalGRSpec
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalGRSpec
 ---
 
 # GE-X-GR-spec: Gelfert–Ruggiero, Theorem A pp. 3–4, Theorem 5.1(i), (iv), (vii) pp. 19–20, §6.1 pp. 26–27 and Corollary 6.4 p. 28
@@ -47,14 +49,17 @@ The quotation normalizes mathematical typography and line breaks. Checked PDF SH
 
 ## Proof
 
-Outline. External literature obligation. Verify the quoted scope before registration.
+External literature input. The owner checked the revised citation in msg_30dbb9666cb9.
 
 ## Lean correspondence
 
-No registered signature yet.
+`GrassmannianYangyang.externalGRSpec`
+
+The input is restricted to the Section 4 quotient. Only the prefixes through index $n$ of the points and through $n+1$ of the times and shifts are used. The shifts are common to every prefix. The tracing point and its period may depend on the prefix. Item 1 is omitted. The lifted stable condition uses the forward Busemann function along the entire second geodesic, with value $-u$ at time $u$. This expresses the negative unit gradient trajectory through level zero (GR §2.1, p. 6). Passing to a single level condition for bi-asymptotic lifts remains internal.
 
 ## Open issues
 
 This specialization rests on Gelfert–Ruggiero’s claim that their quotient has local product structure in the sense required by Thomas [44]. The printed definition on p. 19 is defective because a small shift need not be unique. The restricted orbit statement alone does not establish the hypothesis needed by Thomas.
 
 ## Review log
+- 2026-12-14 | reviewer: owner | scope: statement | verdict: pass | campaign/reviews/owner-citation-check-v1.md (msg_30dbb9666cb9, citation scope)
