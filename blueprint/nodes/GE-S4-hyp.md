@@ -13,6 +13,9 @@ variant: source
 ml: [Bundle.ContMDiffRiemannianMetric.exists_hyperbolicMetric_metric_eq_rescale]
 lean_target: GrassmannianYangyang.auxiliaryHyperbolicModel
 lean_module: GrassmannianYangyang.Frozen.Paper.AuxiliaryHyperbolicModel
+provider_target: GrassmannianYangyang.Provider.auxiliaryHyperbolicModel
+provider_module: GrassmannianYangyang.Provider.Paper.AuxiliaryHyperbolicModel
+layer: paper
 lean_fingerprint: n1:000000002fe19901
 ---
 
@@ -65,6 +68,8 @@ Justification: The canonical fundamental-group action on the based universal cov
 Candidate `GrassmannianYangyang.auxiliaryHyperbolicModel` uses the pinned based universal cover and its canonical `FundamentalGroup` deck action. Scalar curvature −2 is Gaussian curvature −1 in dimension two. A single disk homeomorphism identifies the pulled-back metric distance with Poincaré distance and conjugates the deck action. The action on the closed disk restricts to the specified action on the boundary circle. The theorem includes deck freeness, proper discontinuity and cocompactness.
 
 Upstream candidate Bundle.ContMDiffRiemannianMetric.exists_hyperbolicMetric_metric_eq_rescale in Tau Ceti Geometry/Manifold/Riemannian/Hyperbolic/ClosedSurface.lean at c7c4564a2d2b.
+
+The provider applies the frozen GE-S6-GB, GE-S4-disk and GE-S4-diskBoundary declarations. For compact-set finiteness it uses Hopf–Rinow on the lifted complete metric. Every deck transformation that moves a point of a compact set back into that set moves a fixed origin into a bounded ball. The origin orbit lies in one closed discrete covering fiber, so only finitely many such images occur, and freeness makes the orbit map injective. For cocompactness it projects interiors of compact neighborhoods upstairs and takes a finite subcover of the base; the union of those neighborhoods meets every fiber.
 
 ## Open issues
 
