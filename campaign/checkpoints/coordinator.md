@@ -161,3 +161,17 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
   - Currents is revising after the GE-S4-crofton FAIL.
   - Angular is revising GE-S4-max and GE-S4-first (62e5a4a1c); a re-review is due.
   - The GE-S4-fatou proof is still to come.
+
+## 23:42 EST update
+- Conclusion lead resumed at 23:24 (load 7.85), and the review cap is back to 4; both recorded. Pause again if the
+  15-minute load is above 12 at two consecutive checks.
+- Milestone 20261214T0359Z-721b81e0 (PASS) published at 7be87215a; 66 of 243 nodes audited; relay told.
+- a105 interface change approved (GE-S4-short and GE-S4-first v2); both nodes and GE-P4.3 re-frozen at ae8dca9f0.
+- Disputed GE-S4-test expansion resolved as PASS (ce307b233); recorded.
+- Accepted this stretch:
+  - angular seven: sine, bigon, jac, fatou, frame, diff, max (afdaba5a7)
+  - GE-S6-flat and GE-S6-empty (57c14110d)
+  - GE-S3-open and GE-S3-approx (0fb12e88c)
+  - GE-S5-distinct (a1754c117)
+- GE-S5-current failed selection-expansion-v5 again (K2, K3). K3 waits on GE-S4-Bonahon being frozen.
+- GE-S5-moments is sketched but not linked. Link and formalize it once GE-S5-variation and GE-S5-penalty are proved.
