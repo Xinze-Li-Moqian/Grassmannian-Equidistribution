@@ -1,7 +1,7 @@
 ---
 id: GE-S3-hyper
 kind: step
-status: formalized
+status: accepted
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:229-243"
 package: density
 statement_inputs: [GE-D2-index, GE-D2-return, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere, GE-D2-jet]
@@ -65,3 +65,4 @@ Port the elliptic and test-preserving constructions in `formalization/Grassmanni
 
 - 2026-12-13 | reviewer: ctx_139ee486ebd4 | scope: statement | verdict: pass | campaign/reviews/density-statement-v2.md
 - 2026-12-13 | reviewer: ctx_a8e9ef54f790 | scope: expansion | verdict: pass | campaign/reviews/density-expansion-dynamics-ports-v1.md
+- 2026-12-14 | reviewer: ctx_12f56872a20d | scope: acceptance | verdict: pass | campaign/reviews/density-hyper-acceptance-v1.md
