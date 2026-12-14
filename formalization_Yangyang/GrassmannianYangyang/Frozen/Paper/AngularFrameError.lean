@@ -30,9 +30,9 @@ local notation "p" => baseProjection g
 local notation "Φ" => geodesicFlow g
 local notation "A₀" => (area g : Measure M)
 
-/-- Uniform ball normalization and error for first-order angular replacements. -/
+/-- Uniform ball normalization and a finite smooth frame partition with vanishing angular error. -/
 theorem angularFrameError (χ : surfaceEuler B M < 0) (hg : NoConjugatePoints g)
-    (T : M → S → S) (F : S → S → ℝ) (hf : Measurable (Function.uncurry F)) :
+    (T : M → S → S) :
     let dot (z w : S) : ℝ :=
       if h : z.val.proj = w.val.proj then
         g.inner _ z.val.snd (h.symm ▸ w.val.snd) else 0
@@ -51,10 +51,23 @@ theorem angularFrameError (χ : surfaceEuler B M < 0) (hg : NoConjugatePoints g)
     let total (ν : Measure S) (T : M → S → S) (ε : ℝ) :=
       ∫ z, ∫ w, kernel T ε z w ∂ν ∂ν
     Transport T →
-    (∃ C r : ℝ, 0 < r ∧ ∀ z w : S, d (p z) (p w) < r →
-      |F z w - sine z (T (p z) w)| ≤ C*d (p z) (p w)) →
     (∃ C : ℝ, ∀ᶠ ε in 𝓝[>] (0 : ℝ), ∀ x : M, |(∫ y, ball ε x y ∂A₀) - 1| ≤ C*ε^2) ∧
-    ∀ δ : ℝ, 0 < δ → ∀ᶠ ε in 𝓝[>] (0 : ℝ), ∀ ρ : Measure S, IsFiniteMeasure ρ →
-      ρ.map p = A₀ → |total ρ T ε - (∫ z, ∫ w, ball ε (p z) (p w)*F z w ∂ρ ∂ρ)| < δ := by sorry
+    ∃ (n : ℕ) (U : Fin n → Set M) (φ : Fin n → M → ℝ) (e f : Fin n → M → S)
+      (C r : ℝ), 0 < C ∧ 0 < r ∧
+      (∀ x : M, ∑ i : Fin n, φ i x = 1) ∧
+      (∀ i : Fin n, IsOpen (U i) ∧ ContMDiff 𝓘(ℝ,B) 𝓘(ℝ) ∞ (φ i) ∧
+        (∀ x : M, 0 ≤ φ i x) ∧ IsCompact (tsupport (φ i)) ∧ tsupport (φ i) ⊆ U i ∧
+        ContMDiffOn 𝓘(ℝ,B) (𝓘(ℝ,B)).tangent ∞ (fun x ↦ (e i x).val) (U i) ∧
+        ContMDiffOn 𝓘(ℝ,B) (𝓘(ℝ,B)).tangent ∞ (fun x ↦ (f i x).val) (U i) ∧
+        (∀ x : M, x ∈ U i → p (e i x) = x ∧ p (f i x) = x ∧ dot (e i x) (f i x) = 0) ∧
+        ∀ x y : M, x ∈ tsupport (φ i) → d x y < r → y ∈ U i) ∧
+      let angular := fun (i : Fin n) (z w : S) ↦
+        |dot z (e i (p z)) * dot w (f i (p w)) - dot z (f i (p z)) * dot w (e i (p w))|
+      let F := fun z w : S ↦ ∑ i : Fin n, φ i (p z) * angular i z w
+      (∀ (i : Fin n) (z w : S), p z ∈ tsupport (φ i) → d (p z) (p w) < r →
+        |angular i z w - sine z (T (p z) w)| ≤ C * d (p z) (p w)) ∧
+      ∀ δ : ℝ, 0 < δ → ∀ᶠ ε in 𝓝[>] (0 : ℝ), ∀ ρ : Measure S, IsFiniteMeasure ρ →
+        ρ.map p = A₀ →
+          |total ρ T ε - (∫ z, ∫ w, ball ε (p z) (p w)*F z w ∂ρ ∂ρ)| < δ := by sorry
 
 end GrassmannianYangyang

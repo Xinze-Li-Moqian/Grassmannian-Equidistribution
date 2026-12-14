@@ -65,3 +65,4 @@ Open. No complete provider identified for this scope.
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_534e4deb1cf6 | scope: statement | verdict: fail | campaign/reviews/angular-statement-v1.md
