@@ -1271,11 +1271,11 @@
     "GrassmannianEquidistribution.Dynamics.StableManifold.Diagonalize"
    ],
    "depth": 8,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-207",
    "lines": 103,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:15:37+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.RegularSection": {
    "commit": "ec2c595fbbdf39a0152870470b8c04978cb79ac6",
@@ -2833,7 +2833,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.FiberAverage": {
-   "commit": null,
+   "commit": "c118f223a2e8c53a6600b3b52d48cb7f09c3ca0b",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville"
    ],
@@ -2841,8 +2841,8 @@
    "holder": "Lead 6",
    "id": "MIG-205",
    "lines": 76,
-   "since": "2026-12-14T17:15:09+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:15:37+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.LocalModes": {
    "commit": null,
