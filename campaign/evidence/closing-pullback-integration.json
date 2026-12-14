@@ -1,0 +1,359 @@
+{
+ "schema": "campaign-integration-manifest/v2",
+ "package": "closing",
+ "nodes": [
+  "GE-S1-pullback"
+ ],
+ "not_covered": [
+  "GE-C1.2",
+  "GE-S1-approx",
+  "GE-S1-directions",
+  "GE-S1-jet"
+ ],
+ "scope": "Operational readiness of the listed nodes at the commit and file hashes recorded here. Not a judgement of source fidelity, mathematical correctness or proof quality beyond the mechanical report, not an acceptance verdict, not coverage and not a global audit: those stay with the independent acceptance reviewer and the full build and axiom check (remote_verify.py).",
+ "conditional_on": {},
+ "at": "2026-12-14T15:30:12+00:00",
+ "commit": "9d6c2345d15ff1d02c70bcd78fe3bf37eeedb425",
+ "checkout": "/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution",
+ "lake_dir": "formalization_Yangyang",
+ "verdict": "PASS",
+ "failed": [],
+ "generated_by": {
+  "script": "modules/verification/integration_check.py",
+  "skill_commit": null,
+  "min_status": "formalized",
+  "linters": true,
+  "build": false
+ },
+ "checks": [
+  {
+   "id": "integration-baseline",
+   "status": "SKIP",
+   "summary": "no separately pinned library",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "status",
+   "status": "PASS",
+   "summary": "1 node(s) at formalized or later",
+   "findings": [],
+   "notes": [
+    "package nodes not covered (below statement-frozen, superseded or not named): GE-C1.2, GE-S1-approx, GE-S1-directions, GE-S1-jet"
+   ],
+   "details": {
+    "GE-S1-pullback": "formalized"
+   }
+  },
+  {
+   "id": "node-gates",
+   "status": "PASS",
+   "summary": "structure, graph, status and review gates pass (reviewer identities and independence)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-S1-pullback --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-closing/20261214T152852Z/blueprint.err"
+   }
+  },
+  {
+   "id": "lean",
+   "status": "PASS",
+   "summary": "frozen module shape, body, inputs and provider pass; lean state matches each status",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S1-pullback": "proved"
+   }
+  },
+  {
+   "id": "fingerprints",
+   "status": "PASS",
+   "summary": "live fingerprints equal the recorded ones",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S1-pullback": {
+     "recorded": "n1:00000000af2f8e8c",
+     "live": "n1:00000000af2f8e8c"
+    }
+   }
+  },
+  {
+   "id": "consumer-uses",
+   "status": "SKIP",
+   "summary": "no definition and no declared consumer use among the checked nodes",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "importers",
+   "status": "SKIP",
+   "summary": "no other frozen node imports the 2 changed package module(s)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "changed_modules": {
+     "GrassmannianYangyang.Frozen.Paper.PullbackPeriodicMarks": [
+      "GE-S1-pullback"
+     ],
+     "GrassmannianYangyang.Provider.Paper.PullbackPeriodicMarks": [
+      "GE-S1-pullback"
+     ]
+    },
+    "importers": {},
+    "global_instance_attributes": {}
+   }
+  },
+  {
+   "id": "freeze-to-current",
+   "status": "PASS",
+   "summary": "node identity unchanged since each freeze; frozen modules changed only in permitted ways",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S1-pullback": {
+     "freeze_commit": "61dc090583c9ca21e13bf8eb0be90f982a647581",
+     "freeze_subject": "Freeze GE-S1-pullback after its independent statement review (ctx_f507c956cec4, campaign/reviews/closing-helpers-statement-v1.md)",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    }
+   }
+  },
+  {
+   "id": "review-chronology",
+   "status": "PASS",
+   "summary": "statement reviews precede the freeze (or, for a node shared only after a package-internal freeze, review the unchanged frozen statement); reviewers precede their verdicts; nothing changed after acceptance",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S1-pullback": {
+     "freeze_commit": "61dc090583c9ca21e13bf8eb0be90f982a647581",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_f507c956cec4",
+       "scope": "statement",
+       "launched": "2026-12-14T14:51:39+00:00",
+       "verdict_commit": "41b167dd51a1a5ba671f682dac9da8672ba1a765"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "import-closure",
+   "status": "PASS",
+   "summary": "frozen modules import only upstream, statement inputs' frozen modules and their provider; no cycle",
+   "findings": [],
+   "notes": [
+    "not imported by the roots ['GrassmannianYangyang'] (the full build and axiom check still covers every node's modules and their imports): formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/PullbackPeriodicMarks.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PullbackPeriodicMarks.lean"
+   ],
+   "details": {
+    "GE-S1-pullback": {
+     "frozen_upstream_imports": [],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Provider.Paper.PullbackPeriodicMarks"
+     ],
+     "provider_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere"
+     ]
+    },
+    "reached_from_roots": {
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/PullbackPeriodicMarks.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PullbackPeriodicMarks.lean": false
+    }
+   }
+  },
+  {
+   "id": "provider-chronology",
+   "status": "PASS",
+   "summary": "providers and package-only helpers were first committed after their node's freeze",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S1-pullback": {
+     "freeze_commit": "61dc090583c9ca21e13bf8eb0be90f982a647581",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PullbackPeriodicMarks.lean",
+     "provider_added": "d1d2c1df1f10cdb33d2cdb64f5a0bad869b8f28b"
+    }
+   }
+  },
+  {
+   "id": "file-hashes",
+   "status": "PASS",
+   "summary": "every module, node, root, pin and evidence file is committed and unchanged against HEAD",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "commit": "88a7030a50ec7b4979e2210c4f5a121fc101e50b",
+    "branch": "formalize-thm11",
+    "files": {
+     "modules": {
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/PullbackPeriodicMarks.lean": {
+       "sha256": "2c5cbfb646c44669da1f610b924385a7072932d6a4abe3050cdd297eea562884",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PullbackPeriodicMarks.lean": {
+       "sha256": "010006373925f15197448c633ef77f5dca393d645480302d2a16e166bb6c9ecf",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "nodes": {
+      "blueprint/nodes/GE-S1-pullback.md": {
+       "sha256": "2b7f57508394a7638e5c202be47372155520725447758185f3cd31585d97725e",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "roots": {
+      "formalization_Yangyang/GrassmannianYangyang.lean": {
+       "sha256": "e628c700bdaf3b3ec895a24fec97d6431049b0223caf7b55d089102cdea1e1a2",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "pins": {
+      "formalization_Yangyang/lean-toolchain": {
+       "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lakefile.toml": {
+       "sha256": "68bb050bad6976d30e98c7eb8bccdefc092da07305b1065bf0cd2a775285fab3",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lake-manifest.json": {
+       "sha256": "fd7fe8725d04948ee7e249dbc5f3fa808188b1d62c4fcf2382e64f87de167a44",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "config": {
+      "formalization.json": {
+       "sha256": "d9cb7275879da0d1b2d2553c7facfb654bb8fa518f0fb77ff3541e2afd28e3f4",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "evidence": {
+      "campaign/reviews/closing-helpers-statement-v1.md": {
+       "sha256": "45a2c17f17bcc777b2103a5ab9fa73cc52242bd029759f48befce3d66de45f17",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "mentioned": {
+      "audit/CLOSING_LEMMA.md": {
+       "sha256": "22987bfe93dd212328b52fa019f3668b70ae9af97af9f407e1b706564add4734",
+       "tracked": true,
+       "clean": true
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "source-provenance",
+   "status": "PASS",
+   "summary": "paper/main.pdf matches the inventory's source_sha256",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "inventory": "blueprint/inventory.json",
+    "source": "paper/main.pdf",
+    "recorded_sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4",
+    "sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4"
+   }
+  },
+  {
+   "id": "quality",
+   "status": "PASS",
+   "summary": "2 module(s) meet the code standard, linters included (frozen modules are reported, not failed)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "files": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/PullbackPeriodicMarks.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PullbackPeriodicMarks.lean"
+    ],
+    "linters": true,
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-closing/20261214T152852Z/quality.out"
+   }
+  },
+  {
+   "id": "joint-import",
+   "status": "PASS",
+   "summary": "2 module(s) import together without a name clash (0 declare unnamed instances)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "imported": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/PullbackPeriodicMarks.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PullbackPeriodicMarks.lean"
+    ],
+    "package": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/PullbackPeriodicMarks.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PullbackPeriodicMarks.lean"
+    ],
+    "with_unnamed_instances": [],
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-closing/20261214T152852Z/joint-import.out"
+   }
+  },
+  {
+   "id": "holes",
+   "status": "PASS",
+   "summary": "no sorry, admit or axiom in the package's modules outside frozen stubs",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "exit": 0,
+    "hits": []
+   }
+  },
+  {
+   "id": "config-pins",
+   "status": "PASS",
+   "summary": "configuration valid; lakefile, lake-manifest and installed packages agree on the pins, with no tracked changes in the installed packages",
+   "findings": [],
+   "notes": [
+    "12 configured model(s) not listable here (checked at launch)",
+    "GrassmannianEquidistribution: local path dependency ../formalization (no pin; its sources are checked with the project)"
+   ],
+   "details": {
+    "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "packages": {
+     "GrassmannianEquidistribution": null,
+     "TauCeti": "c7c4564a2d2b8569c6b0b754ab2de02515355909",
+     "mathlib": "a7bad5ae42e320dcf36ebf887120108d5239c727",
+     "plausible": "10a034bc597af9a00d9a375e525ec4a2cc927a07",
+     "LeanSearchClient": "ea7f49dfb79d83c4be55752d361cac9a90586fb4",
+     "importGraph": "8ed31b1765ebc5b43f2076e6c166c578db04cc12",
+     "proofwidgets": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a",
+     "aesop": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+     "Qq": "7a1919c71246628c549c802b971212a21af77eb3",
+     "batteries": "9366b6c3c179c5467e413af7137bd07c5e3b573b",
+     "Cli": "ede83ee5d3be8ccd213d851768a67f53536c52b1"
+    },
+    "unverified_packages": [],
+    "config_exit": 0
+   }
+  }
+ ],
+ "logs": "formalization_Yangyang/.lake/logs/integration-closing/20261214T152852Z"
+}
