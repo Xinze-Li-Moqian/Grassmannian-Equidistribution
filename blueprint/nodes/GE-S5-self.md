@@ -34,9 +34,23 @@ See [GE-D1-orbit](GE-D1-orbit.md), [GE-D1-line](GE-D1-line.md).
 
 ## Proof
 
-Outline. A common velocity gives a smaller period by flow uniqueness. Opposite velocities force equal opposite velocities at the midpoint. Transverse intersections are isolated and compactness with local embedding excludes accumulation at the diagonal.
+Outline. Work on the parameter circle to include meetings across the period seam (paper/sections/05-selection.tex:50–56). Adapt the velocity comparison in `SmoothMetric.line_eq_of_meet` by rewriting it for the project line projection.
 
-The source argument is located at paper/sections/05-selection.tex:50-56.
+### Step 1: Equal tangent lines would identify the two unit velocities up to sign
+
+Justification: Let c be the base geodesic and v its velocity lift. Both descend to ℝ/Tℤ since the marked hit returns the velocity. Choose representatives 0≤s<t<T for a pair of distinct parameters at the same base point, interchanging them if needed. Equality of their line projections identifies the one-dimensional spans in that tangent space. Both vectors have norm one, so their real proportionality factor has absolute value one.
+
+### Step 2: Neither sign can occur
+
+Justification: If v(s)=v(t), flow by −s to obtain a return at t−s strictly between zero and the minimal period T. If the velocities are opposite, the geodesics r↦c(s+r) and r↦c(t−r) have identical initial data and hence agree everywhere. Differentiate at r=(t−s)/2. The velocity at (s+t)/2 equals its negative, contradicting unit speed. Thus the lines differ, and in dimension two these velocities are independent.
+
+### Step 3: Isolate every off-diagonal meeting
+
+Justification: Use disjoint parameter charts about the two times and a single surface chart q about the common image. The difference map (a,b)↦q(c(a))−q(c(b)) has derivative with columns the first coordinate velocity and the negative second coordinate velocity. Independence makes it invertible. The inverse function theorem isolates the zero, hence the ordered meeting in the parameter torus.
+
+### Step 4: Prove compactness before passing to half-open representatives
+
+Justification: At every parameter a coordinate component of the immersed curve has nonzero derivative. On a sufficiently short circle arc it is injective. The union of the squares of these arcs is open, contains the diagonal and has no off-diagonal meeting. Intersect its closed complement with the closed coincidence set, the inverse image of the surface diagonal. This gives exactly the off-diagonal meetings as a compact subset of the torus. The isolating neighborhoods admit a finite subcover, each containing one meeting. Taking the unique representatives in [0,T) in both coordinates gives the desired finite set of ordered pairs with the line inequality already proved.
 
 ## Lean correspondence
 
