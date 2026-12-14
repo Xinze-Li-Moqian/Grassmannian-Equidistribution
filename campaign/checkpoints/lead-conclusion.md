@@ -82,7 +82,7 @@ The published Hopf acceptance findings F1 and F2 are resolved in the affected pr
 
 ## Section import remediation and second CPU pause
 
-The owner assigned five conclusion providers for Section import removal in msg_c848ca07d7df. The corrected link gate in msg_a5e69f8b6f55 stops at another node's Frozen module. The full transitive import restriction still applies to the campaign.
+The owner assigned five conclusion providers for Section import removal in msg_c848ca07d7df. The link gate was narrowed in msg_a5e69f8b6f55 and then removed by msg_40e36cc75485. This section records what was completed before the rule was lifted.
 
 The following four providers and their published frozen modules rebuilt individually with exit 0. The four-provider quality report has zero failing files. Commit 1876ca6e3d71e66ab845ae185beebc630fdb67ec is verified by `campaign_ops.py receipt-hashes --commit 1876ca6e3d71e66ab845ae185beebc630fdb67ec`. No frozen statement was edited in that commit.
 
@@ -93,6 +93,8 @@ The following four providers and their published frozen modules rebuilt individu
 | ResidualOfComplAndInterior | 0 | 0 |
 | WeightedLimit | 0 | 0 |
 
-The earlier inline HopfAveragedIndex variant rebuilt with exit 0 and removed the direct original Section import. The current working draft uses the newly published shared `GrassmannianYangyang.Library.Jacobi.ClosedGeodesics` port. The draft and matching GE-S6-hopfIndex proof note are uncommitted. On resumption, verify the shared port and its frozen inputs in the current cache, then rebuild the Hopf provider and frozen module one file at a time. The full working-source scan found no Section import in the closures of the Hopf draft or GE-S6-empty. This scan includes upstream edits in the shared checkout. The coordinator has the GE-S6-empty link clearance in msg_fcbedc441dbe. Its build and subsequent link await the Statement lead's OrientationDoubleCover fix.
+The earlier inline HopfAveragedIndex variant rebuilt with exit 0. The later shared-port draft remained uncommitted. After msg_193a3b474f9b lifted the rule for this package, the lead restored both the provider and matching GE-S6-hopfIndex proof note to HEAD. The four verified rewrites remain committed. The coordinator is handling the GE-S6-empty link following the successful OrientationDoubleCover build.
 
 The coordinator paused the conclusion lead in msg_332e8348aaed. The four-provider post-build blueprint audit was stopped before it returned a verdict. No lead-owned Lean process remained after the stop. The remaining conclusion claims were released. The per-file compiler, quality, and grep evidence is under `formalization_Yangyang/.lake/logs/conclusion-section-removal/`. Wait for the coordinator to resume below the load threshold before starting any further compile, audit, or review.
+
+The priority decision in msg_04393c89db27 places GE-T1.1 first. Traversing statement and proof inputs found 212 nodes in its closure, including all five open conclusion nodes. No conclusion node is parked by that priority decision. The lead remains paused under the CPU rule and will resume on the coordinator's instruction.
