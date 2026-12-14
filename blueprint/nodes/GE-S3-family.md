@@ -1,7 +1,7 @@
 ---
 id: GE-S3-family
 kind: step
-status: formalized
+status: accepted
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:267-274"
 package: density
 statement_inputs: [GE-D2-return, GE-D2-radial, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
@@ -70,3 +70,4 @@ Port the radial normalization and angular chart construction from the original `
 
 - 2026-12-13 | reviewer: ctx_630f15fb4d26 | scope: statement | verdict: pass | campaign/reviews/density-statement-v1.md
 - 2026-12-13 | reviewer: ctx_df98eff1c1fb | scope: expansion | verdict: pass | campaign/reviews/density-expansion-ports-v1.md
+- 2026-12-13 | reviewer: ctx_5b05d362db7f | scope: acceptance | verdict: pass | campaign/reviews/density-acceptance-v1.md

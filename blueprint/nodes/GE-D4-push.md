@@ -1,7 +1,7 @@
 ---
 id: GE-D4-push
 kind: definition
-status: formalized
+status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:20-27 · paper/sections/04-currents.tex:104-117"
 package: currents
 statement_inputs: [GE-D4-current, GE-D1-region, GE-D1-flow, GE-D1-reverse, GE-D1-base, GE-D1-metric, GE-D1-sphere]
@@ -67,3 +67,4 @@ end
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_22f2fcac1d34 | scope: statement | verdict: pass | campaign/reviews/currents-push-intersection-statement-v1.md
+- 2026-12-14 | reviewer: ctx_508d9bdbe1d6 | scope: acceptance | verdict: pass | campaign/reviews/currents-definitions-boundary-acceptance-v1.md

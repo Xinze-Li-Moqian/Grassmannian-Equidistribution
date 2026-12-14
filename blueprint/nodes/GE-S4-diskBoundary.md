@@ -1,7 +1,7 @@
 ---
 id: GE-S4-diskBoundary
 kind: step
-status: formalized
+status: accepted
 source: none
 package: currents
 statement_inputs: []
@@ -68,3 +68,5 @@ Justification: For each group element take the unique extension from Step 3. The
 - [note] Created by the coordinator on the currents lead request msg_174faf662a81; sole consumer GE-S4-hyp.
 
 ## Review log
+
+- 2026-12-14 | reviewer: ctx_508d9bdbe1d6 | scope: acceptance | verdict: pass | campaign/reviews/currents-definitions-boundary-acceptance-v1.md

@@ -1,7 +1,7 @@
 ---
 id: GE-D4-mass
 kind: definition
-status: formalized
+status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:31-35 · paper/sections/04-currents.tex:130-134"
 package: currents
 statement_inputs: [GE-D1-area, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]
@@ -68,3 +68,4 @@ end
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_eefd31081690 | scope: statement | verdict: pass | campaign/reviews/currents-mass-minimization-statement-v1.md
+- 2026-12-14 | reviewer: ctx_508d9bdbe1d6 | scope: acceptance | verdict: pass | campaign/reviews/currents-definitions-boundary-acceptance-v1.md

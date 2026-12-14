@@ -1,7 +1,7 @@
 ---
 id: GE-S3-baire
 kind: step
-status: formalized
+status: accepted
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:209-214 · paper/sections/06-conclusion.tex:36-41"
 package: density
 statement_inputs: [GE-D1-metric]
@@ -58,3 +58,4 @@ Port the proof bodies from `formalization/GrassmannianEquidistribution/Paper/Def
 
 - 2026-12-13 | reviewer: ctx_630f15fb4d26 | scope: statement | verdict: pass | campaign/reviews/density-statement-v1.md
 - 2026-12-13 | reviewer: ctx_df98eff1c1fb | scope: expansion | verdict: pass | campaign/reviews/density-expansion-ports-v1.md
+- 2026-12-13 | reviewer: ctx_5b05d362db7f | scope: acceptance | verdict: pass | campaign/reviews/density-acceptance-v1.md

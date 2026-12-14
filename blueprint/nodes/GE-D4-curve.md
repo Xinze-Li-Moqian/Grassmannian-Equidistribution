@@ -1,7 +1,7 @@
 ---
 id: GE-D4-curve
 kind: definition
-status: formalized
+status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:16-16 · paper/sections/04-currents.tex:24-29"
 package: currents
 statement_inputs: [GE-D4-current, GE-D5-class, GE-D1-metric, GE-D1-orbit]
@@ -67,3 +67,4 @@ end
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_e5459aab2bb6 | scope: statement | verdict: pass | campaign/reviews/currents-closed-curve-statement-v1.md
+- 2026-12-14 | reviewer: ctx_508d9bdbe1d6 | scope: acceptance | verdict: pass | campaign/reviews/currents-definitions-boundary-acceptance-v1.md

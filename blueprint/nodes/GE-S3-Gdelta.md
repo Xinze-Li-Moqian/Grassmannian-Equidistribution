@@ -1,7 +1,7 @@
 ---
 id: GE-S3-Gdelta
 kind: step
-status: formalized
+status: accepted
 source: "§3 thm:rigidity (overleaf/sections/01-introduction.tex:97) · paper/sections/03-conjugate-points.tex:331-345"
 package: density
 statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D2-radial, GE-D1-metric, GE-D1-sphere]
@@ -62,3 +62,4 @@ Port the fixed reference-space argument of `formalization/GrassmannianEquidistri
 
 - 2026-12-13 | reviewer: ctx_630f15fb4d26 | scope: statement | verdict: pass | campaign/reviews/density-statement-v1.md
 - 2026-12-13 | reviewer: ctx_df98eff1c1fb | scope: expansion | verdict: pass | campaign/reviews/density-expansion-ports-v1.md
+- 2026-12-13 | reviewer: ctx_5b05d362db7f | scope: acceptance | verdict: pass | campaign/reviews/density-acceptance-v1.md

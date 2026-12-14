@@ -1,7 +1,7 @@
 ---
 id: GE-D4-L
 kind: definition
-status: formalized
+status: accepted
 source: "§4 eq:liouville-current (overleaf/sections/04-currents.tex:32) · overleaf/sections/04-currents.tex:31-35 · paper/sections/04-currents.tex:130-134"
 package: currents
 statement_inputs: [GE-D4-push, GE-D4-mass, GE-D1-metric, GE-D1-sphere]
@@ -64,3 +64,4 @@ end
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_7c61c04af67c | scope: statement | verdict: pass | campaign/reviews/currents-liouville-current-statement-v1.md
+- 2026-12-14 | reviewer: ctx_508d9bdbe1d6 | scope: acceptance | verdict: pass | campaign/reviews/currents-definitions-boundary-acceptance-v1.md

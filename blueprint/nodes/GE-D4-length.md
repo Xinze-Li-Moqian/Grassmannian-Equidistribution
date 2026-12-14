@@ -1,7 +1,7 @@
 ---
 id: GE-D4-length
 kind: definition
-status: formalized
+status: accepted
 source: "§4 eq:length-current (overleaf/sections/04-currents.tex:40) · overleaf/sections/04-currents.tex:39-42 · paper/sections/04-currents.tex:156-160"
 package: currents
 statement_inputs: [GE-D4-L, GE-D4-intersection, GE-D1-metric, GE-D4-current]
@@ -70,3 +70,4 @@ end
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_7168a0e2f220 | scope: statement | verdict: pass | campaign/reviews/currents-current-length-statement-v1.md
+- 2026-12-14 | reviewer: ctx_508d9bdbe1d6 | scope: acceptance | verdict: pass | campaign/reviews/currents-definitions-boundary-acceptance-v1.md

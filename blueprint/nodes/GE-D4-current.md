@@ -1,7 +1,7 @@
 ---
 id: GE-D4-current
 kind: definition
-status: formalized
+status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:3-8 · paper/sections/04-currents.tex:9-13"
 package: currents
 statement_inputs: [GE-D4-chi]
@@ -65,3 +65,4 @@ end
 ## Review log
 
 - 2026-12-13 | reviewer: ctx_da88faa6f78e | scope: statement | verdict: pass | campaign/reviews/currents-boundary-model-statement-v1.md
+- 2026-12-14 | reviewer: ctx_508d9bdbe1d6 | scope: acceptance | verdict: pass | campaign/reviews/currents-definitions-boundary-acceptance-v1.md
