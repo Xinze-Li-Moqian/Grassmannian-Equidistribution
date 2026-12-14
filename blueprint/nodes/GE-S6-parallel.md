@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.parallelLaw
 lean_module: GrassmannianYangyang.Frozen.Paper.ParallelLaw
 lean_fingerprint: n1:000000008a095e54
+provider_target: GrassmannianYangyang.Provider.parallelLaw
+provider_module: GrassmannianYangyang.Provider.Paper.ParallelLaw
+layer: paper
 ---
 
 # GE-S6-parallel: Parallel two-direction measure
@@ -52,11 +55,13 @@ Justification: The union of the two compact section images is Borel and has full
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The provider obtains the Euclidean cover through Cartan–Hadamard. At curvature zero the radial and normal differential formulas for the exponential preserve norms, and Gauss orthogonality and polarization give a Riemannian isometry. An oriented deck isometry of the resulting complex plane has a rotation as its linear part. A nonidentity rotation would give a fixed point, so each deck isometry is a translation.
+
+The differential of the covering sends the constant direction $1$ to a section. This direction is independent of the lift because the projected affine lines through two lifts of the same point agree at every time. The projected lines are geodesics, so their velocities give the flow identity. Translations descend as Riemannian isometries and preserve normalized area. The provider averages the area images of the section and its reversal and checks the three pushforward identities and the integral formula.
+
+The provider separates the probabilities using full support of Liouville. The two section images are compact, and their complement contains the image of the perpendicular unit vector at the covering origin. This open complement has positive Liouville mass and zero mass under the averaged section law.
 
 ## Open issues
-
-- [note] The flat-plane analytic regression is not the torus example.
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_b81aa6c7ee1f | scope: statement | verdict: pass | campaign/reviews/special-leaves-statement-v1.md
