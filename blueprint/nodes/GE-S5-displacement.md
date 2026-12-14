@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: generalized
 ml: []
+lean_target: GrassmannianYangyang.displacement
+lean_module: GrassmannianYangyang.Frozen.Paper.Displacement
 ---
 
 # GE-S5-displacement: Asymptotic displacement lower bound

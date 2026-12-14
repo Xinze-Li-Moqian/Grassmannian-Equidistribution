@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:56-60"
 package: geodesics
-statement_inputs: [GE-D5-class, GE-D1-reverse, GE-D1-region]
+statement_inputs: [GE-D5-class, GE-D1-reverse, GE-D1-region, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-base, GE-D1-sphere]
 proof_inputs: [GE-S5-shrink, GE-S5-exist]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.matchClass
+lean_module: GrassmannianYangyang.Frozen.Paper.MatchClass
 ---
 
 # GE-S5-match: Trace determines the marked geodesic

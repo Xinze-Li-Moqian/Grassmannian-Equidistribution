@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:41-48"
 package: geodesics
-statement_inputs: [GE-D5-class, GE-D1-region, GE-D5-conformal]
+statement_inputs: [GE-D5-class, GE-D1-region, GE-D5-conformal, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-base, GE-D1-sphere]
 proof_inputs: [GE-L5.1]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.sameTrace
+lean_module: GrassmannianYangyang.Frozen.Paper.SameTrace
 ---
 
 # GE-S5-shrink: Coincidence of traces
