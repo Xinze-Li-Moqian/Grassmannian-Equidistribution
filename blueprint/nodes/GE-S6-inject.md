@@ -1,7 +1,7 @@
 ---
 id: GE-S6-inject
 kind: step
-status: formalized
+status: accepted
 source: "paper/sections/06-conclusion.tex:115-123"
 package: special
 statement_inputs: [GE-D2-mode, GE-D1-metric, GE-D1-sphere, GE-D4-chi, GE-D1-flow]
@@ -88,3 +88,4 @@ Propose external GE-X-BLP-genusZero for Lemma 2.2(i) p. 9, dim ker(η₋ on smoo
 ## Review log
 - 2026-12-14 | reviewer: ctx_b81aa6c7ee1f | scope: statement | verdict: pass | campaign/reviews/special-leaves-statement-v1.md
 - 2026-12-14 | reviewer: ctx_6ebe638ff15a | scope: expansion | verdict: pass | campaign/reviews/special-research-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_5b5e8f3d632a | scope: acceptance | verdict: pass | campaign/reviews/special-inject-acceptance-v1.md
