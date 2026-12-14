@@ -1,6 +1,6 @@
 # Lead 4 linkage check for GE-S3-hyper
 
-Codex, gpt-6.2-sol, high. Shared checkout `formalize-thm11`. Lead Task task_fe941e125b86, Dispatch ctx_58bf1285d338, Run run_e20c634ce13c. Lead 3 wrote the existing provider.
+Codex, gpt-6.2-sol, high. Shared checkout `formalize-thm11`. Lead Task task_fe941e125b86, Dispatch ctx_58bf1285d338, Run run_e20c634ce13c. Antigravity worker ctx_79e954a6cc1b implemented the provider under Lead 3.
 
 `GrassmannianYangyang.Provider.nearbyHyperbolic` in `GrassmannianYangyang.Provider.Paper.NearbyHyperbolic` proves the frozen `GrassmannianYangyang.nearbyHyperbolic`. The proof shrinks the phase neighborhood using normal-index persistence, takes a prime mark and applies the simple-spectrum dichotomy. The elliptic branch converts the twist jet to the local-cycle normalization, applies the disk-cycle and local hyperbolic-cycle results, and uses the positive sum of return times to mark a hyperbolic geodesic that preserves the strict negative test. This adapts paper/sections/03-conjugate-points.tex, lines 229–243, and the original Section 3 hyperbolic approximation proof.
 
