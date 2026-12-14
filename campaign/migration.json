@@ -1255,14 +1255,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.ParameterInverse": {
-   "commit": null,
+   "commit": "6113d6f844818b7c9ce02f97378683c6f5b60df7",
    "deps": [],
    "depth": 0,
    "holder": "Lead 6",
    "id": "MIG-029",
    "lines": 45,
-   "since": "2026-12-14T16:39:12+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:39:37+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Periodic": {
    "commit": null,
@@ -1391,11 +1391,11 @@
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-031",
    "lines": 50,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:39:29+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.FiniteOrder": {
    "commit": null,
