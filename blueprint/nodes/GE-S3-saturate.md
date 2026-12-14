@@ -50,10 +50,10 @@ Use [GE-S3-realize](GE-S3-realize.md) for this implication. The detailed argumen
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
+Adapt scalar chart values to one analytic representative on the open saturation. Use the orbit-neighborhood argument for either `Approaches` filter independently of the homoclinic crossing argument.
 
-- Import `GrassmannianEquidistribution.Surface.analyticValue_flow` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/InvariantLocus.lean:39` at `836d63c`.
-- Import `GrassmannianEquidistribution.constant_at_homoclinic` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Homoclinic.lean:25` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Surface.analyticValue_flow` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/InvariantLocus.lean:39` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.constant_at_homoclinic` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Homoclinic.lean:25` at `836d63c`.
 
 ## Open issues
 
