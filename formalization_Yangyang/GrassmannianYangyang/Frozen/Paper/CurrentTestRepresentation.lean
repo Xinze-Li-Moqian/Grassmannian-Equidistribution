@@ -6,6 +6,7 @@ public import Mathlib.Analysis.SpecialFunctions.Arsinh
 public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.CurrentTestRepresentation
 
 public noncomputable section
 
@@ -69,6 +70,6 @@ theorem currentTestRepresentation
               (∫ x, ψ x ∂α) = ∫ z, f (z.1, radial k g z.2) ∂lift
           (∀ j : ℕ, Formula (gSeq j) (FSeq j)) ∧ Formula g F ∧
             TendstoUniformly FSeq F atTop :=
-  by sorry
+  Provider.currentTestRepresentation g h o gSeq hg hgSeq hconv
 
 end GrassmannianYangyang

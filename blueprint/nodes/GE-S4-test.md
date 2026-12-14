@@ -1,11 +1,11 @@
 ---
 id: GE-S4-test
 kind: step
-status: statement-frozen
+status: formalized
 source: "§4 lem:current-continuity (overleaf/sections/04-currents.tex:44) · paper/sections/04-currents.tex:174-201"
 package: currents
 statement_inputs: [GE-D4-push, GE-D2-radial, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-sphere]
-proof_inputs: [GE-S4-track, GE-S4-end, GE-S4-radon, GE-S4-lift]
+proof_inputs: [GE-S4-track, GE-S4-end, GE-S4-radon, GE-S4-lift, GE-D1-area, GE-D1-liouville, GE-D1-normal, GE-D1-reverse, GE-S2-cont]
 owner: unassigned
 interface_version: 1
 difficulty: hard
