@@ -1,28 +1,17 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-14T11:17:06+00:00",
+ "updated": "2026-12-14T11:29:12+00:00",
  "claims": [
   {
-   "node": "GE-L3-local",
+   "node": "GE-S3-hyper",
    "claimant": "Lead 4",
    "role": "lead",
-   "package": "cycles",
+   "package": "density",
    "dispatch": "ctx_58bf1285d338",
    "session": "",
-   "since": "2026-12-14T11:17:06+00:00",
+   "since": "2026-12-14T11:29:12+00:00",
    "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Top actionable unclaimed GE-T1.1 node after GE-S3-stable acceptance (#9). Lead 5 holds GE-S4-density in the campaign events; the other seven higher nodes await upstream proofs. Sole Lead 4 node."
-  },
-  {
-   "node": "GE-S3-select",
-   "claimant": "Lead 3",
-   "role": "lead",
-   "package": "density",
-   "dispatch": "",
-   "session": "",
-   "since": "2026-12-14T11:16:49+00:00",
-   "by": "structworker_d398698c-576a-44a7-ad4a-0b1c29931ef8",
-   "note": "Top available next-node --target GE-T1.1 after GE-S3-trace acceptance. GE-S4-density is held by Lead 5, and the next seven nodes wait on unproved inputs. GE-S3-select has all twelve proof inputs proved and its expansion PASS published. Sole Lead 3 node, source Task task_80c9e7134526 / Dispatch ctx_f4d29d705b5e."
+   "note": "Highest actionable unclaimed node after GE-L3-local acceptance (13th in GE-T1.1 queue, chain 5, all 7 proof inputs proved). GE-S4-density remains with Lead 5; intervening nodes await proofs. Sole Lead 4 claim."
   },
   {
    "node": "GE-S3-transverse",
