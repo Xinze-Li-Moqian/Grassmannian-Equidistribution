@@ -13,6 +13,8 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.analyticApproximation
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticApproximation
+provider_target: GrassmannianYangyang.Provider.analyticApproximation
+provider_module: GrassmannianYangyang.Provider.Paper.AnalyticApproximation
 lean_fingerprint: n1:00000000010bf4b6
 ---
 
