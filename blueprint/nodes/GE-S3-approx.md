@@ -1,7 +1,7 @@
 ---
 id: GE-S3-approx
 kind: step
-status: formalized
+status: accepted
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:306-322"
 package: density
 statement_inputs: [GE-D1-metric, GE-D2-cover, GE-D1-sphere]
@@ -66,3 +66,4 @@ Port the assembly of formalization/GrassmannianEquidistribution/Paper/External/W
 - 2026-12-13 | reviewer: ctx_630f15fb4d26 | scope: statement | verdict: pass | campaign/reviews/density-statement-v1.md
 - 2026-12-13 | reviewer: ctx_87d623925ef0 | scope: statement | verdict: pass | campaign/reviews/density-approx-statement-v2.md
 - 2026-12-13 | reviewer: ctx_fbd791b21a55 | scope: expansion | verdict: pass | campaign/reviews/density-expansion-density-and-approx.md
+- 2026-12-13 | reviewer: ctx_b76606fdbb5e | scope: acceptance | verdict: pass | campaign/reviews/density-acceptance-v3.md
