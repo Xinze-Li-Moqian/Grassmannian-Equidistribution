@@ -399,6 +399,7 @@ The live request queue is maintained in `campaign/events.jsonl` / `campaign/queu
 - **2026-12-13 `msg_c5815fcf2004`** — From statement lead (`ctx_8faa6c2760cb`): `Library.Dynamics.OrientationCoverEquivariance` already proves `sphereTwoSheeted` for `GE-D2-cover`. Forwarded to coordinator (`msg_9ba4b67da8d4`).
 - **2026-12-13 `msg_b1d8bbce020e`** — From statement lead (`ctx_8faa6c2760cb`): `literature` candidate `GE-X-blpSzego` ready at `ae19a433d3b7939a3e23cb35ec1c365b920bf9c3`. `check-receipt /tmp/receipt-szego`: `2 hash claims, 0 mismatches, 0 unchecked`. Logged for digest.
 - **2026-12-13 `msg_0e3759233aa9`** — Incremental statement PASS: `GE-L2.9` (`ctx_250e214686f5`, `c1c8370b8`). Logged for digest.
+- **2026-12-13 `msg_df432bb90f24`** — From currents lead (`ctx_ba9c3ab674ba`): priority `GE-L4.1` and `GE-L4.2` at `146ec0ab94d58a1980e44a6a0eeebb5b86c2fab4` request `statement_inputs` front-matter replacements (`currents-GE-L4.1-review.log`, `currents-GE-L4.2-review.log`). Forwarded to coordinator (`msg_f218983953db`) and queued as `a45`.
 
 ## Pending / Open Issues
 - `GE-S4-bigon` & `GE-S4-frame` statement FAIL (`msg_cf9c22a6d6bb`, `ctx_534e4deb1cf6`): coordinator assistant (`ctx_8faa6c2760cb`) submitted revised candidates at `1064461022842e4eb9baf6deae0ec77954cb577f` (`msg_9306a60edd17`); awaiting statement review relaunch.
