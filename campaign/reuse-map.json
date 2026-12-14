@@ -1440,18 +1440,6 @@
         "visibility": "public"
       },
       {
-        "name": "GrassmannianEquidistribution.OrientationLift.lifted_return",
-        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Returns.lean",
-        "line": 35,
-        "visibility": "public"
-      },
-      {
-        "name": "GrassmannianEquidistribution.OrientationLift.prime_period",
-        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Periods.lean",
-        "line": 83,
-        "visibility": "public"
-      },
-      {
         "name": "ExternalInputs.lift_kupka_smale",
         "file": "formalization/ExternalInputs/OrientationApplications.lean",
         "line": 26,
@@ -1500,21 +1488,9 @@
     "package": "dynamics",
     "original_declarations": [
       {
-        "name": "GrassmannianEquidistribution.OrientationLift.transverse_lift",
-        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Branches.lean",
-        "line": 33,
-        "visibility": "public"
-      },
-      {
-        "name": "GrassmannianEquidistribution.OrientationLift.hyperbolic_lift",
-        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Proof.lean",
-        "line": 63,
-        "visibility": "public"
-      },
-      {
-        "name": "GrassmannianEquidistribution.SmoothMetric.hyperbolic_iterate_iff",
-        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Iteration.lean",
-        "line": 26,
+        "name": "GrassmannianEquidistribution.OrientationLift.multiplier_iff",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Returns.lean",
+        "line": 51,
         "visibility": "public"
       }
     ],
@@ -4352,5 +4328,180 @@
     "external_inputs": [],
     "distance": "bridge needed",
     "gap": "Convert the determinant sign to trace greater than two and replace the subsequence argument by the uniform large-q band."
+  },
+  {
+    "node": "GE-P4.3",
+    "package": "angular",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.angularEnergy_bound",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean",
+        "line": 86,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.angularEnergy_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean",
+        "line": 47,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Sharp angular energy and its equality case are strict. The comparison of self-intersection with angular energy is missing."
+  },
+  {
+    "node": "GE-S4-bigon",
+    "package": "angular",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.dist_exp_of_injective",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/MinimizeLift.lean",
+        "line": 51,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Lifted minimization alone gives neither uniqueness of the two crossing times nor their common deck class."
+  },
+  {
+    "node": "GE-S4-diff",
+    "package": "angular",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.hasSum_sineAverage_self",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AngularFourier.lean",
+        "line": 80,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.measurable_pair_integral",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean",
+        "line": 29,
+        "visibility": "private"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The fibre expansion needs spatial differentiation of conditional moments and uniform tail control in the ball average."
+  },
+  {
+    "node": "GE-S4-fatou",
+    "package": "angular",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "No crossing functional with the two-time averaging, flow invariance and Fatou comparison."
+  },
+  {
+    "node": "GE-S4-first",
+    "package": "angular",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.angularEnergy",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean",
+        "line": 43,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The right-hand angular quantity exists. Relate it to crossing mass using the short-segment and kernel limits."
+  },
+  {
+    "node": "GE-S4-frame",
+    "package": "angular",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.UnitTangent.framedLaw_eq",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AngularLaw.lean",
+        "line": 53,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "A Haar law in varying frames does not control the parallel-transport error for arbitrary conditional kernels."
+  },
+  {
+    "node": "GE-S4-jac",
+    "package": "angular",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Need the displacement Jacobian, absolute sine and local change of variables at each transverse crossing."
+  },
+  {
+    "node": "GE-S4-max",
+    "package": "angular",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.hasSum_sineAverage_self",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AngularFourier.lean",
+        "line": 80,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.UnitTangent.meanSine_bound_and_rigidity",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/FiberBound.lean",
+        "line": 48,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.angularEnergy_bound",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean",
+        "line": 86,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.angularEnergy_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean",
+        "line": 47,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Convert the antipodally symmetric conditional law to the area-mass convention and combine bound and rigidity."
+  },
+  {
+    "node": "GE-S4-short",
+    "package": "angular",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The ordered initial-pair crossing mass still needs the two independent arclength factors on lifted lines."
+  },
+  {
+    "node": "GE-S4-sine",
+    "package": "angular",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.hasSum_absoluteSine",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Fourier/Angular/AbsoluteSine.lean",
+        "line": 111,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.summable_absoluteSineCoeff",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Fourier/Angular/AbsoluteSine.lean",
+        "line": 34,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Pair the even characters and use the coefficient majorant for uniform absolute convergence."
   }
 ]
