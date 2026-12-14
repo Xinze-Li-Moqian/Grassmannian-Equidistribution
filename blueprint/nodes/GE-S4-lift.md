@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.transverseDisintegration
+lean_module: GrassmannianYangyang.Frozen.Paper.TransverseDisintegration
 ---
 
 # GE-S4-lift: Local lift and transverse disintegration
@@ -50,7 +52,7 @@ Use [GE-S4-min](GE-S4-min.md) for this implication. The detailed argument is loc
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate expresses freeness and properness through the equality at time zero and the uniform visit-time bound for compact base sets. The two lift witnesses use the first and second projections of the frozen endpoint graph. The transverse uniqueness clause uses the same earliest closest point convention on all actual oriented lines. The deck clause uses translation followed by recentering before applying measure invariance.
 
 ## Open issues
 
