@@ -153,7 +153,9 @@ theorem crossing
     ∀ᶠ n in atTop, ∃ x ∈ Ioo (-r) r, ∃ y ∈ Ioo (-r) r, a n x = b n y ∧ a n x ∈ U ∧
       (fderiv ℝ (fun p : Plane ↦ a n p.1 - b n p.2) (x,y)).det ≠ 0 := by sorry
 
-/-- GE-S3-sequences. Stable arcs in diagonal coordinates, also applied to inverse germs. -/
+/-- GE-S3-sequences. Planar hyperbolic saddle in the original eigenbasis.
+Only the limiting derivative is diagonal. For unstable arcs use the inverse
+germs with the axes exchanged and restrict both graphs to the smaller radius. -/
 theorem stableGraphs
     (F : Plane → Plane) (Fseq : ℕ → Plane → Plane) (hF : F 0 = 0) (hG : ∀ n, Fseq n 0 = 0)
     (hd : DiagonalSaddle F) (U : Set Plane) (hu : U ∈ 𝓝 0) (hc : C1Limit U Fseq F) :

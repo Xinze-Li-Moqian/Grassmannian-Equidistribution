@@ -21,9 +21,11 @@ lean_module: GrassmannianYangyang.Frozen.Paper.StableGraphs
 
 In the space of null sequences solve the stable recurrence forward and unstable recurrence backward. Invert the derivative at the saddle and apply the implicit function theorem, also to the inverse return.
 
-For a hyperbolic fixed point of a local C¹ diffeomorphism the local stable and unstable arcs of nearby recentered germs vary continuously in C¹ on a common smaller domain.
+For a hyperbolic saddle fixed point of a planar local C^1 diffeomorphism, the local stable and unstable arcs of nearby recentered germs vary continuously in C¹ on a common smaller domain.
 
 ## Conventions
+
+Recenter each germ at its continued fixed point. In one fixed eigenbasis of the original derivative write DF(0) = diag(a,b) with 0 < |a| < 1 < |b|. Use the max norm. On a common disk require uniform convergence of the maps and first derivatives. Nearby derivatives need not be diagonal. In a smaller square take the graph over the original stable axis of points whose forward iterates stay in the larger closed square and tend to zero. Apply the same statement to inverse germs with the axes exchanged for the unstable graph. Shrink both domains to the smaller common radius (paper/sections/03-conjugate-points.tex:274–298).
 
 Write C for the open set of metrics with some conjugate points. The designated oriented surface is M when oriented and the connected orientation cover otherwise, always with the induced metric. A negative test means one fixed compactly supported smooth normal variation with strictly negative index.
 
