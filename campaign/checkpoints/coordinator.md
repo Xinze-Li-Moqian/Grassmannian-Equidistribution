@@ -328,3 +328,5 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - 16:xx owner waiver (orca item 5 event e631): GE-T1.1 accepted 1546ece9a; GE-C1.2 accepted 28957c3c9. Both conditional on 17 cited stubs. Lead 1 told to release reviewer; release lead if nothing eligible.
 - 16:30 (21:29Z): all leads released (Lead 1 last). Milestone milestone-20261214T2129Z-34db2c7c submitted at 34db2c7c2 for owner msg_48ae4fb95702; polling task bus2aynhh. Report run result, GE-T1.1 axioms, audited count.
 - Milestone 2129Z FAIL preflight: 93 stale TauCeti targets (list in campaign/verify/milestone-20261214T2129Z-34db2c7c/stale-upstream-targets.txt, b92215b8a). Asked owner to route CRC build; resubmit via remote_verify.py milestone (or freeze+submit) when told.
+- TauCeti store repaired (523 targets). Milestone milestone-20261214T2149Z-9883c9e6 submitted at 9883c9e63; polling task bw7j947hl.
+- 23:00Z: milestone 2149Z PASS, published 9817d25f8. theorem11/corollary12 axioms: propext, Classical.choice, Quot.sound, sorryAx (from 16 cited stubs only). 128 audited, 97 accepted (all conditional). Reported to owner.
