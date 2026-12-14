@@ -1041,7 +1041,7 @@
     "original_status": "Verified",
     "external_inputs": [],
     "distance": "bridge needed",
-    "gap": "Assemble radial section and corrected period, then restrict joint regularity to one smaller disk for C¹ convergence."
+    "gap": "Work in a diagonal saddle chart for periodic_continuation, transfer the corrected period to the original section and restrict the family to a common disk."
   },
   {
     "node": "GE-S3-hyper",
@@ -1210,7 +1210,7 @@
         "visibility": "public"
       }
     ],
-    "original_status": "Partial",
+    "original_status": "Relative",
     "external_inputs": [
       {
         "declaration": "ExternalInputs.liStaffa",
@@ -1246,7 +1246,7 @@
       }
     ],
     "distance": "bridge needed",
-    "gap": "Keep the prime representative and prove stability of this fixed test in chart C² rather than only smooth openness."
+    "gap": "Instantiate the residual property with Contreras, choose the negative test at the prime mark and apply normalIndex_persists in chart C². This preserves the test, not the homoclinic branch."
   },
   {
     "node": "GE-S3-sequences",
