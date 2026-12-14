@@ -309,3 +309,6 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - 14:12: owner msg_cb82559da664: Lead 3 and Statement lead RELEASED (closed). External nodes stay stubs; smooth-return stays excluded. Active leads: 1 (T1.1 chain, at GE-S5-limit), 2 (GE-S5-primitive acceptance), 4 (GE-C6.1), 5 (GE-S6-sphere, paused), 6 (GE-S6-nofocal), 7 (GE-S6-inject, paused). load15 12.6 at 14:09 (first >12).
 - 14:12: load15 12.62, 12.02 → Lead 6 paused (GE-S6-nofocal). Paused: 5, 7, 6.
 - STANDING (owner msg_0216ff92f2f3): any lead with nothing eligible to claim is released without asking. Lead 2 released 14:15.
+- 14:45: owner msg_744d23bd42cf: smooth-return route DELETED at 7d4159b7c (9 nodes, 5 frozen modules, inventory, DRAFT, reuse-map). CB OK 250 nodes; root builds. Reported (msg_d607ba9bc82d). Left: GE-S5-Fermi line 74 note (accepted, receipt hashes file), Drafts files (asked owner), history, STATUS.md (regenerate). Counts: 189 accepted, 28 audited, 4 formalized, 1 sketched, 27 frozen, 1 specified.
+- GE-S5-residual accepted 95a6203ce (a339, report 1cf6919b; decision 31257f6e1). Lead 1 next: GE-T1.4, then S6-O, T1.1, then promote GE-C1.2.
+- Clean build (task ba6us1o8f) at 455/748, 0 failures. Leads 5, 6, 7 still paused (load15 8.21 at 14:44; resume < 8).
