@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.analyticRules
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticRules
 lean_fingerprint: n1:0000000080bbf842
+provider_target: GrassmannianYangyang.Provider.analyticRules
+provider_module: GrassmannianYangyang.Provider.Paper.AnalyticRules
+layer: paper
 ---
 
 # GE-L2.9: Lemma 2.9 · Analytic wavefront set
@@ -76,11 +79,12 @@ Justification: In [GE-X-swOperator](GE-X-swOperator.md) (SW Appendix C, p. 35) t
 
 ## Lean correspondence
 
-Partial. The cited declarations cover ingredients only.
+Provider `GrassmannianYangyang.Provider.analyticRules` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AnalyticRules.lean` (`layer: paper`) implements `GE-L2.9` (`GrassmannianYangyang.analyticRules`) by assembling `GrassmannianYangyang.analyticLocal` (`GE-S2-WF-local`), `GrassmannianYangyang.analyticMap` (`GE-S2-WF-map`), and `GrassmannianYangyang.externalWaveOperator` (`GE-X-swOperator`) specialized to `w = 0`, discharging `(p, ξ) ∉ analyticWaveFront 0` directly via the constant zero sequence on a compact ball neighborhood inside `Ω` with the punctured cone and `C = 1`.
 
-- Adapt `GrassmannianEquidistribution.Microlocal.isAnalyticDirection_iff_hasAnalyticCutoffs` from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/ChangeOfVariables.lean:41` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.Microlocal.mem_chartAnalyticWaveFrontSet_iff_of_pullback` from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/ChangeOfVariables.lean:74` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.Microlocal.inner_eq_zero_of_analytic_vector_field` from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/VectorField.lean:159` at `836d63c`.
+Reference declarations in `formalization/` (read as source only):
+- `GrassmannianEquidistribution.Microlocal.isAnalyticDirection_iff_hasAnalyticCutoffs` from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/ChangeOfVariables.lean:41` at `836d63c`.
+- `GrassmannianEquidistribution.Microlocal.mem_chartAnalyticWaveFrontSet_iff_of_pullback` from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/ChangeOfVariables.lean:74` at `836d63c`.
+- `GrassmannianEquidistribution.Microlocal.inner_eq_zero_of_analytic_vector_field` from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/VectorField.lean:159` at `836d63c`.
 
 ## Open issues
 
