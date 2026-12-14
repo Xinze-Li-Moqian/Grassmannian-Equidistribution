@@ -4,6 +4,7 @@ public import GrassmannianYangyang.Frozen.Paper.VerticalModes
 public import GrassmannianEquidistribution.Paper.Definitions.Fourier.ModeDensity
 public import GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+import GrassmannianYangyang.Provider.Paper.Gap
 
 @[expose] public noncomputable section
 
@@ -31,6 +32,7 @@ local notation "Θ" => AddCircle (2 * π)
 theorem gap
     : ∀ J K : Set Θ, IsOpen J → IsCompact K → K ⊆ J → ∀ n : ℕ,
         TendstoUniformlyOn (fun r : ℝ ↦ fun p : Θ × Θ ↦ angularHerglotzDerivative n r (p.1 - p.2))
-          (fun p ↦ angularHerglotzDerivative n 1 (p.1 - p.2)) (𝓝[<] 1) (K ×ˢ Jᶜ) := by sorry
+          (fun p ↦ angularHerglotzDerivative n 1 (p.1 - p.2)) (𝓝[<] 1) (K ×ˢ Jᶜ) :=
+  Provider.gap
 
 end GrassmannianYangyang
