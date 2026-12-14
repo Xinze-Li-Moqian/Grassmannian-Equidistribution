@@ -4,13 +4,15 @@ kind: proposition
 status: statement-specified
 source: "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · overleaf/sections/03-conjugate-points.tex:93-98 · paper/sections/03-conjugate-points.tex:159-164 · paper/sections/03-conjugate-points.tex:166-199"
 package: analytic
-statement_inputs: [GE-D2-index, GE-D2-KS, GE-D1-admissible, GE-D1-liouville, GE-D1-metric]
+statement_inputs: [GE-D2-index, GE-D2-KS, GE-D1-admissible, GE-D1-liouville, GE-D1-metric, GE-D1-orbit, GE-D2-return, GE-D1-sphere, GE-D1-flow]
 proof_inputs: [GE-S3-saturate, GE-S3-transverse, GE-S3-factor, GE-S3-continue, GE-S2-liouville]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.analyticRigidity
+lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticRigidity
 ---
 
 # GE-P3.4: Proposition 3.4 · Analytic rigidity
