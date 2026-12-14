@@ -3,6 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.Corollary12
 
 @[expose] public noncomputable section
 
@@ -24,6 +25,7 @@ theorem corollary12
     (g : SmoothMetric B M) (z : UnitSphere g) :
     ∃ (k : ℕ → SmoothMetric B M) (T : ℕ → ℝ), Tendsto k atTop (𝓝 g) ∧
       ∀ j : ℕ, 0 < T j ∧ (k j).inner z.val.proj z.val.snd z.val.snd = 1 ∧
-        ∃ u : UnitSphere (k j), u.val = z.val ∧ geodesicFlow (k j) (T j) u = u := by sorry
+        ∃ u : UnitSphere (k j), u.val = z.val ∧ geodesicFlow (k j) (T j) u = u :=
+  Provider.corollary12 g z
 
 end GrassmannianYangyang
