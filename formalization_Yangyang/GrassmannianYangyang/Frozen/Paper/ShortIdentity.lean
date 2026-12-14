@@ -17,6 +17,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.ShortIdentity
 
 @[expose] public noncomputable section
 
@@ -97,6 +98,7 @@ theorem shortIdentity
             ∀ D : {U : Set (E × E) // MeasurableSet U ∧ U ⊆ (currentIntersection action).1 ∧
               ∀ q : E × E, q ∈ (currentIntersection action).1 → ∃! z : E × E, z ∈ U ∧
                 ∃ δ : FundamentalGroup M o, z = (action δ q.1, action δ q.2)},
-              crossing = ENNReal.ofReal (s ^ 2) * (currentIntersection action).2 D α α := by sorry
+              crossing = ENNReal.ofReal (s ^ 2) * (currentIntersection action).2 D α α :=
+  Provider.shortIdentity g h χ hg o ν hr hi hm s
 
 end GrassmannianYangyang
