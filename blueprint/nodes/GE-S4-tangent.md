@@ -34,19 +34,25 @@ See [GE-D4-L](GE-D4-L.md), [GE-D4-intersection](GE-D4-intersection.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:219–225).
+Outline. Use separation of the disk to obtain a meeting for linked ends. For a fixed first line, the data for a tangent target line vary in two smooth one-parameter families. Their projections to local transverse coordinates are null for the target Liouville transverse law. This expands paper/sections/04-currents.tex:219–225.
 
-~~~tex
-Consider an actual lifted $g$-line and an actual lifted $h$-line.
-Linked endpoints force a meeting, although there can now be several.
-For a fixed $g$-line the tangent $h$-lines have transverse Liouville
-measure zero. In the two-dimensional space of $h$-lines these are
-the image of the smooth one-parameter family of tangent initial
-data, using countably many flow boxes. Thus almost every linked pair
-contributes at least one transverse crossing.
-~~~
+### Step 1: Obtain a mixed-metric meeting from alternating ends
 
-Use [GE-S4-lift](GE-S4-lift.md), [GE-S4-track](GE-S4-track.md), [GE-S4-densityAngle](GE-S4-densityAngle.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:219-225.
+Justification: Each lifted line is injective by global minimization on the cover, and its limits are the supplied distinct circle ends by [GE-S4-track](GE-S4-track.md) in the constant metric family and uniqueness of limits. Compactifying the two ends of the parameter line therefore extends it to a simple arc in the closed disk. The supplied unordered coefficients determine the two roots, so the frozen determinant sign identifies the alternating order of the two pairs. Join the first arc to either of the two boundary subarcs between its ends. This is a Jordan curve. Of the two distinct target ends, precisely one lies on the chosen boundary subarc, away from its endpoints. Near that point the interior of the disk is on the bounded side of the Jordan curve. Near the other target end the disk is on the unbounded side, since a neighborhood of that endpoint disjoint from the Jordan curve meets the exterior of the closed disk. The target arc must therefore meet the Jordan curve in its interior. That meeting is on the first arc, because the interior of the target arc is in the open disk. No uniqueness of a mixed-metric meeting is required.
+
+### Step 2: Parametrize tangent directions in the target phase bundle
+
+Justification: Fix the first unit-speed lifted $g$-geodesic. At its parameter $s$ take the velocity, normalize it in the target metric $h$, and take both signs. These are smooth functions into the lifted $h$-unit sphere. Normalization is smooth because the source velocity never vanishes. A target line is tangent precisely when its phase orbit passes through one of those two families. Uniqueness of the lifted $h$ initial-value problem shows that a phase vector in either family determines one oriented target line. The two signs are the radial and reversed radial equalities of the frozen statement.
+
+### Step 3: Prove nullity in each target flow box
+
+Justification: Around a phase point on a target orbit choose a short local $h$-arclength arc through its footpoint transverse to the line. Restrict the angle and initial point to a small open patch with no tangency to that arc. Together with the signed flow time this gives smooth coordinates by the inverse function theorem. The projection along the flow onto its two transverse coordinates is smooth. Cover the lifted $h$ phase space by countably many such boxes. For any box, restrict each curve of Step 2 to the open preimage of the box and cover that preimage by countably many compact time intervals lying within it. In transverse coordinates the images are compact and two-dimensional Lebesgue-null. Indeed each smooth map is Lipschitz on an individual compact interval, and a subdivision into intervals of length at most $epsilon$ covers its image by disks with total area tending to zero as $epsilon	o0$.
+
+By the oriented short-arc density of [GE-S4-densityAngle](GE-S4-densityAngle.md), the integral of the number of visits in each such compact null set of transverse data is zero for the target law. The set of lines with such a hit therefore has measure zero. Each tangent target line has a hit in one box for one of the compact null images, because its tangent phase point projects to the chosen transversal along its line. Applying countable subadditivity over the boxes, signs and intervals gives zero outer measure for all target lines tangent somewhere. The same null conclusion holds for the measurable transverse representative of the frozen statement, including its specified initial vector.
+
+### Step 4: Use the nullity for linked target paths
+
+Justification: Almost every path of the representative is an actual lifted line with the specified initial direction and correct ends. On that full-measure set a linked pair meets by Step 1. Remove the null set of Step 3. Every such linked target line has a meeting at which neither of the two tangent equalities holds. This is the required almost-everywhere transverse crossing conclusion.
 
 ## Lean correspondence
 
