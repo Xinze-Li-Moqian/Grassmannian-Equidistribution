@@ -71,3 +71,4 @@ Frozen target `GrassmannianYangyang.crossingJacobian` in `formalization_Yangyang
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_534e4deb1cf6 | scope: statement | verdict: pass | campaign/reviews/angular-statement-v1.md
+- 2026-12-13 | reviewer: ctx_703328e9863c | scope: expansion | verdict: pass | campaign/reviews/angular-expansion-v1.md
