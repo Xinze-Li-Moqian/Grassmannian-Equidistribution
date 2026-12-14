@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.crossingFatou
 lean_module: GrassmannianYangyang.Frozen.Paper.CrossingFatou
 lean_fingerprint: n1:0000000045db94d3
+provider_target: GrassmannianYangyang.Provider.crossingFatou
+provider_module: GrassmannianYangyang.Provider.Paper.CrossingFatou
+layer: paper
 ---
 
 # GE-S4-fatou: Fatou and independent time shifts
@@ -60,7 +63,7 @@ Justification: Fix `δ > 0`. For all `z, w : S`, `0 ≤ kernel T δ z w ≤ 1 / 
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.crossingFatou` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/CrossingFatou.lean` (fingerprint `n1:0000000045db94d3`). Planned provider: `GrassmannianYangyang.Provider.crossingFatou` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/CrossingFatou.lean` (`layer: paper`), using `GrassmannianYangyang.crossingJacobian` (`GE-S4-jac`), `lintegral_liminf_le`, Tonelli (`lintegral_prod`, `lintegral_lintegral_swap`), and `lintegral_map`.
+Frozen target `GrassmannianYangyang.crossingFatou` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/CrossingFatou.lean` (fingerprint `n1:0000000045db94d3`). Provider `GrassmannianYangyang.Provider.crossingFatou` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/CrossingFatou.lean` (`layer: paper`, proved at commit `9631bf77f0dab1109dcaab45be99428105d47c0b`, sha256 `4cd57034f5b91f62470e0356b2331d7ea026d60a5f340a5ffce86cef5534d7b5`) proves the Fatou and independent time-shift bound using `GrassmannianYangyang.crossingJacobian` (`GE-S4-jac`, formalized at `47eef1d43`), normal coordinates and implicit function theorem for openness of transverse crossings, `lintegral_liminf_le`, Tonelli, and `lintegral_map`.
 
 ## Open issues
 
