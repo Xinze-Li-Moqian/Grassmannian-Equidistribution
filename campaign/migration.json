@@ -316,11 +316,11 @@
     "GrassmannianEquidistribution.Analysis.Fourier.DerivativeBounds"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-188",
    "lines": 127,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:11:50+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.SmoothInclusion": {
    "commit": "a52641f834b1126563eb5080fa967b6766093625",
@@ -335,16 +335,16 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Subtraction": {
-   "commit": null,
+   "commit": "0006f04f4434d286ca2fd9939b475c55dc656634",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.CommonCutoffs"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-189",
    "lines": 42,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:12:12+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Symbol": {
    "commit": "61fac1295f805bdbd8c1acc10be6b1937ba8422d",
