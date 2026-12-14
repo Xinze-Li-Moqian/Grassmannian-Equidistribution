@@ -317,3 +317,5 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - Drafts imports switched 3151ba47a; 12/13 drafts build, Selection fails (Represents name clash, pre-existing); reported.
 - GE-T1.4 accepted 8bb7b30dd (a340; decision 95acd9a60). Lead 1 next: GE-S6-O, then T1.1, then promote GE-C1.2. Selection draft fixed ede6321ca; all 13 drafts build.
 - GE-S6-O accepted 67c6990e2 (a341; decision 6a6ebdf28). Lead 1 next: GE-T1.1, then promote GE-C1.2.
+- GE-T1.1: integration fails only provider-chronology (top-down provider 00ba50ae4 before expansion PASS). Asked owner for expansion_chronology_waiver; Lead 1 launching acceptance review. Record waiver (owner msg id) + accept when both arrive.
+- 15:18: clean build 748/748 OK, reported to owner (msg_b0e84914d395), worktree removed. load15 7.83 → Leads 5, 6, 7 resumed. GE-T1.1 a342 held for owner waiver answer.
