@@ -34,20 +34,55 @@ See [GE-D1-sym](GE-D1-sym.md), [GE-D1-liouville](GE-D1-liouville.md), [GE-D4-mas
 
 ## Proof
 
-Outline. Reference argument (paper/sections/05-selection.tex:195–202).
+Outline. Rewrite both the radially transported weighted orbital measures $\nu_n$ and the radially transported unnormalized Liouville limit $L = (\mathrm{unnormalizedLiouville}\, g)_*(R_{g, r})$ as positive scalar multiples of probability measures on the fixed reference sphere $Y = S_r M$, using `FiniteMeasure.map_smul` and the definition of `referenceOrbit` and `unnormalizedLiouville`. Because `area g` is nonzero on the nonempty compact surface $M$, the limit $L$ has strictly positive mass $A_g > 0$, so `FiniteMeasure.tendsto_normalize_of_tendsto` gives weak convergence of the normalized probability measures $(\nu_n).\mathrm{normalize} \to L.\mathrm{normalize}$. Cancelling the strictly positive scalar factors $w_n (a_n).\mathrm{period}$ and $A_g$ on each side yields $\mathrm{referenceOrbit}\, r\, (h_n)\, (a_n) \to (\mathrm{liouville}\, g).\mathrm{map}(R_{g, r})$. The source argument is located at `paper/sections/05-selection.tex:200-202`.
 
-~~~tex
-The bounded masses give weak subsequential compactness on $Y$.
-Any limit $\nu$ is invariant for $g$ by \eqref{eq:invariance-limit},
-is reversal symmetric and projects to $dA_g$.
-Lemma~\ref{lem:current-continuity} and \eqref{eq:diagonal} give
-$\mathcal C_g(\nu)=C_g$. Proposition~\ref{prop:angular} now forces
-$\nu=L_g$. Thus the whole sequence converges to $L_g$.
-Dividing by total mass cancels the weights and yields
-$\eta_{\gamma_m}\rightharpoonup L_g/A_g=m_g$.
-~~~
+### Step 1: Rewrite each transported weighted measure as a positive multiple of `referenceOrbit`
 
-Use [GE-S5-limit](GE-S5-limit.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:200-202.
+For each $n \in \mathbb{N}$, set $c_n := \mathrm{Real.toNNReal}(w_n \cdot (a_n).\mathrm{period}) \in \mathbb{R}_{\ge 0}$ and
+$$
+ \nu_n := \bigl(c_n \cdot (\mathrm{symmetrizedOrbit}(\iota_{h_n}, a_n)).\mathrm{toFiniteMeasure}\bigr).\mathrm{map}(R_{h_n, r}) \in \mathrm{FiniteMeasure}(S_r M).
+$$
+Then $c_n \neq 0$ and $\nu_n = c_n \cdot (\mathrm{referenceOrbit}\, r\, (h_n)\, (a_n)).\mathrm{toFiniteMeasure}$.
+
+Justification: Fix $n \in \mathbb{N}$. Since $w_n > 0$ (`hw n`) and $(a_n).\mathrm{period} > 0$ (`(a n).period_pos`), their product $w_n \cdot (a_n).\mathrm{period}$ is strictly positive, so $c_n = \mathrm{Real.toNNReal}(w_n \cdot (a_n).\mathrm{period}) > 0$ and hence $c_n \neq 0$. Because `radial (h n) r : UnitSphere (h n) ≃ₜ UnitSphere r` is a homeomorphism, it is continuous and therefore measurable (`AEMeasurable`). By `FiniteMeasure.map_smul`, pushing $c_n \cdot \mu$ forward equals $c_n \cdot (\mu.\mathrm{map}(R_{h_n, r}))$. Moreover, for any probability measure $\mu$ and measurable map $f$, $(\mu.\mathrm{toFiniteMeasure}).\mathrm{map}\, f = (\mu.\mathrm{map}\, f).\mathrm{toFiniteMeasure}$ (since both have underlying measure $(\mu : \mathrm{Measure}\;\_).\mathrm{map}\, f$). By definition of [GE-D2-ref](GE-D2-ref.md), `referenceOrbit r (h n) (a n) = (symmetrizedOrbit (reversal (h n)) (a n)).map (radial (h n) r)`, giving $\nu_n = c_n \cdot (\mathrm{referenceOrbit}\, r\, (h_n)\, (a_n)).\mathrm{toFiniteMeasure}$.
+
+### Step 2: Rewrite the limit $L$ as a nonzero multiple of the radial Liouville probability
+
+Set $A_g := (\mathrm{area}\, g).\mathrm{mass} \in \mathbb{R}_{\ge 0}$ and $L := (\mathrm{unnormalizedLiouville}\, g).\mathrm{map}(R_{g, r}) \in \mathrm{FiniteMeasure}(S_r M)$. Then $A_g \neq 0$, $L = A_g \cdot ((\mathrm{liouville}\, g).\mathrm{map}(R_{g, r})).\mathrm{toFiniteMeasure}$, and $L \neq 0$.
+
+Justification: By [GE-D4-mass](GE-D4-mass.md), `unnormalizedLiouville g = (area g).mass • (liouville g).toFiniteMeasure`. Applying `FiniteMeasure.map_smul` and the `toFiniteMeasure` pushforward identity along the continuous homeomorphism `radial g r` yields $L = A_g \cdot ((\mathrm{liouville}\, g).\mathrm{map}(R_{g, r})).\mathrm{toFiniteMeasure}$. Because `[Nonempty M]`, full support of Riemannian area (`SmoothMetric.area_ne_zero`) gives `area g ≠ 0`, hence $A_g = (\mathrm{area}\, g).\mathrm{mass} \neq 0$ (`FiniteMeasure.mass_ne_zero_iff`). Since any probability measure has total mass $1$, $L.\mathrm{mass} = A_g \cdot 1 = A_g \neq 0$, so $L \neq 0$.
+
+### Step 3: Verify nonemptiness of $S_r M$ and scalar cancellation for `FiniteMeasure.normalize`
+
+The reference unit sphere `UnitSphere r` is nonempty, and for every $c \in \mathbb{R}_{\ge 0}$ with $c \neq 0$ and every $\mu \in \mathrm{ProbabilityMeasure}(S_r M)$,
+$$
+ (c \cdot \mu.\mathrm{toFiniteMeasure}).\mathrm{normalize} = \mu.
+$$
+
+Justification: Because `liouville r` is a probability measure on `UnitSphere r` (`[Nonempty M]`), `IsProbabilityMeasure.nonempty` (or `(liouville r).nonempty`) yields `Nonempty (UnitSphere r)`, providing the instance needed by `FiniteMeasure.normalize`. For any $c \neq 0$ and $\mu \in \mathrm{ProbabilityMeasure}(S_r M)$, the finite measure $\sigma := c \cdot \mu.\mathrm{toFiniteMeasure}$ has mass $\sigma.\mathrm{mass} = c \cdot 1 = c \neq 0$, so $\sigma \neq 0$. By `FiniteMeasure.toMeasure_normalize_eq_of_ne_zero`, the underlying measure of $\sigma.\mathrm{normalize}$ is
+$$
+ (\sigma.\mathrm{mass})^{-1} \cdot (\sigma : \mathrm{Measure}\;S_r M) = c^{-1} \cdot (c \cdot (\mu : \mathrm{Measure}\;S_r M)) = (\mu : \mathrm{Measure}\;S_r M),
+$$
+using $c \neq 0$ in `ℝ≥0` (and coercion to `ℝ≥0∞`). By `ProbabilityMeasure.toMeasure_injective`, $\sigma.\mathrm{normalize} = \mu$.
+
+### Step 4: Pass weak convergence through `FiniteMeasure.normalize`
+
+In $\mathrm{ProbabilityMeasure}(S_r M)$,
+$$
+ (\nu_n).\mathrm{normalize} \longrightarrow L.\mathrm{normalize} \qquad \text{as } n \to \infty.
+$$
+
+Justification: Hypothesis `hl` asserts `Tendsto ν atTop (𝓝 L)` in `FiniteMeasure (UnitSphere r)`, and Step 2 established $L \neq 0$. Applying `FiniteMeasure.tendsto_normalize_of_tendsto hl hL_ne_zero` (with `Nonempty (UnitSphere r)` from Step 3) directly gives weak convergence of the normalized probability measures $(\nu_n).\mathrm{normalize} \to L.\mathrm{normalize}$.
+
+### Step 5: Cancel the positive weights to conclude probability convergence
+
+We have
+$$
+ \mathrm{referenceOrbit}\, r\, (h_n)\, (a_n) \longrightarrow (\mathrm{liouville}\, g).\mathrm{map}(R_{g, r})
+$$
+in $\mathrm{ProbabilityMeasure}(S_r M)$ as $n \to \infty$.
+
+Justification: By Step 1 ($c_n \neq 0$) and Step 3, $(\nu_n).\mathrm{normalize} = \mathrm{referenceOrbit}\, r\, (h_n)\, (a_n)$ for every $n \in \mathbb{N}$. By Step 2 ($A_g \neq 0$) and Step 3, $L.\mathrm{normalize} = (\mathrm{liouville}\, g).\mathrm{map}(R_{g, r})$. Substituting both equalities into Step 4 yields the exact conclusion of `GrassmannianYangyang.normalizeWeightedOrbits`.
 
 ## Lean correspondence
 
