@@ -247,11 +247,11 @@
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.PhaseIntegral"
    ],
    "depth": 4,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-135",
    "lines": 54,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:59:08+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.NonstationaryPhase": {
    "commit": null,
@@ -2021,7 +2021,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Lines": {
-   "commit": null,
+   "commit": "1dc27a42f98887c1a7c8e7c12fca342fdb450789",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Reversal"
    ],
@@ -2029,8 +2029,8 @@
    "holder": "Lead 6",
    "id": "MIG-133",
    "lines": 80,
-   "since": "2026-12-14T16:58:57+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:59:27+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.LocalIsometry": {
    "commit": "210f592b32b145adab0ed1da30777e36c457b425",
