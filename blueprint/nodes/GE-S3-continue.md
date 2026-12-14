@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.continuation
 lean_module: GrassmannianYangyang.Frozen.Paper.Continuation
+provider_target: GrassmannianYangyang.Provider.continuation
+provider_module: GrassmannianYangyang.Provider.Paper.Continuation
+layer: paper
 lean_fingerprint: n1:000000009da7ccf1
 ---
 
@@ -70,3 +73,4 @@ Adapt continuation to the chart densities and extend the law linearly off smooth
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_ad524123e1b0 | scope: statement | verdict: pass | campaign/reviews/analytic-wavefront-statement-v1.md
+- 2026-12-14 | reviewer: ctx_78697c83af7a | scope: expansion | verdict: pass | campaign/reviews/analytic-continue-expansion-v1.md
