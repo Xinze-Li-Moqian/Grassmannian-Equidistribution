@@ -60,10 +60,10 @@ Use [GE-X-abbondandoloMajer](GE-X-abbondandoloMajer.md), [GE-X-symplecticReturn]
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
+The symplectic input supplies a smooth transverse section. Transfer the linear return to a separate analytic flow box before diagonalizing. Straighten the stable graph and compare trapping radii for `trappedStable` in the new coordinates.
 
-- Import `GrassmannianEquidistribution.SmoothMetric.hyperbolic_saddle` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Multipliers.lean:29` at `836d63c`.
-- Import `GrassmannianEquidistribution.stableGraph_of_saddle` from `formalization/GrassmannianEquidistribution/Paper/External/AbbondandoloMajer.lean:61` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.SmoothMetric.hyperbolic_saddle` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Multipliers.lean:29` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.stableGraph_of_saddle` from `formalization/GrassmannianEquidistribution/Paper/External/AbbondandoloMajer.lean:61` at `836d63c`.
 
 ## Open issues
 
