@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.analyticBound
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticBound
+provider_target: GrassmannianYangyang.Provider.analyticBound
+provider_module: GrassmannianYangyang.Provider.Paper.AnalyticBound
+layer: paper
 lean_fingerprint: n1:00000000fad7723f
 ---
 
@@ -65,6 +68,8 @@ Justification: Given z and a smooth compactly supported b with normalIndex g z b
 ## Lean correspondence
 
 The global scalar-distribution conclusion of `GrassmannianEquidistribution.lemma33` omits positivity after arbitrary cotangent transport. The frozen target `GrassmannianYangyang.analyticBound` pairs `strictPositive` and `clear` under the same `Expansion u none` premise.
+
+Provider implementation: `GrassmannianYangyang.Provider.analyticBound` in `GrassmannianYangyang.Provider.Paper.AnalyticBound` directly assembles the conjunction of `GrassmannianYangyang.strictPositive` (Step 2) and `GrassmannianYangyang.clear` (Step 3) under the shared `Expansion u none` hypothesis (Step 1).
 
 - Adapt `GrassmannianEquidistribution.lemma33` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/Analytic.lean:38` at `836d63c`.
 
