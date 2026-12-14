@@ -1,7 +1,7 @@
 ---
 id: GE-S5-Fermi
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:62-76"
 package: geodesics
 statement_inputs: [GE-D1-region, GE-D5-conformal, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.fermiControls
 lean_module: GrassmannianYangyang.Frozen.Paper.FermiControls
+lean_fingerprint: n1:000000004dd68760
 ---
 
 # GE-S5-Fermi: Curvature bump along one embedded arc
