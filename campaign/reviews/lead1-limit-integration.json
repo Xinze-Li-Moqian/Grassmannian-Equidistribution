@@ -1,0 +1,673 @@
+{
+ "schema": "campaign-integration-manifest/v2",
+ "package": "selection",
+ "nodes": [
+  "GE-S5-limit"
+ ],
+ "not_covered": [
+  "GE-P5.3",
+  "GE-S5-continue",
+  "GE-S5-current",
+  "GE-S5-diagonal",
+  "GE-S5-distinct",
+  "GE-S5-log",
+  "GE-S5-moments",
+  "GE-S5-move",
+  "GE-S5-normalize",
+  "GE-S5-penalty",
+  "GE-S5-residual",
+  "GE-S5-uniform",
+  "GE-S5-variation"
+ ],
+ "scope": "Operational readiness of the listed nodes at the commit and file hashes recorded here. Not a judgement of source fidelity, mathematical correctness or proof quality beyond the mechanical report, not an acceptance verdict, not coverage and not a global audit: those stay with the independent acceptance reviewer and the full build and axiom check (remote_verify.py).",
+ "conditional_on": {
+  "GE-S5-limit": [
+   "GE-X-liouville",
+   "GE-X-morseIndex",
+   "GE-X-morseTracking",
+   "GE-X-symplecticReturn"
+  ]
+ },
+ "at": "2026-12-14T19:14:43+00:00",
+ "commit": "b22bf34472bfeaba805836d9d48ae97a0ee62e1b",
+ "checkout": "/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution",
+ "lake_dir": "formalization_Yangyang",
+ "verdict": "PASS",
+ "failed": [],
+ "generated_by": {
+  "script": "modules/verification/integration_check.py",
+  "skill_commit": null,
+  "min_status": "formalized",
+  "linters": true,
+  "build": false
+ },
+ "checks": [
+  {
+   "id": "integration-baseline",
+   "status": "SKIP",
+   "summary": "no separately pinned library",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "status",
+   "status": "PASS",
+   "summary": "1 node(s) at formalized or later",
+   "findings": [],
+   "notes": [
+    "GE-S5-limit formalized, conditional on external stub(s) GE-X-liouville, GE-X-morseIndex, GE-X-morseTracking, GE-X-symplecticReturn (proved modulo cited results frozen as `by sorry`; not complete)",
+    "package nodes not covered (below statement-frozen, superseded or not named): GE-P5.3, GE-S5-continue, GE-S5-current, GE-S5-diagonal, GE-S5-distinct, GE-S5-log, GE-S5-moments, GE-S5-move, GE-S5-normalize, GE-S5-penalty, GE-S5-residual, GE-S5-uniform, GE-S5-variation"
+   ],
+   "details": {
+    "GE-S5-limit": "formalized",
+    "conditional_on": {
+     "GE-S5-limit": [
+      "GE-X-liouville",
+      "GE-X-morseIndex",
+      "GE-X-morseTracking",
+      "GE-X-symplecticReturn"
+     ]
+    }
+   }
+  },
+  {
+   "id": "node-gates",
+   "status": "PASS",
+   "summary": "structure, graph, status and review gates pass (reviewer identities and independence)",
+   "findings": [],
+   "notes": [
+    "GE-S5-limit: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S5-limit)"
+   ],
+   "details": {
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-S5-limit --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-selection/20261214T191032Z/blueprint.err"
+   }
+  },
+  {
+   "id": "lean",
+   "status": "PASS",
+   "summary": "frozen module shape, body, inputs and provider pass; lean state matches each status",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S5-limit": "proved"
+   }
+  },
+  {
+   "id": "fingerprints",
+   "status": "PASS",
+   "summary": "live fingerprints equal the recorded ones",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S5-limit": {
+     "recorded": "n1:00000000022134dd",
+     "live": "n1:00000000022134dd"
+    }
+   }
+  },
+  {
+   "id": "consumer-uses",
+   "status": "SKIP",
+   "summary": "no definition and no declared consumer use among the checked nodes",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "importers",
+   "status": "PASS",
+   "summary": "6 frozen node(s) outside the package that import a changed package module keep their recorded fingerprints",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "changed_modules": {
+     "GrassmannianYangyang.Frozen.Paper.DiagonalMeasureLimit": [
+      "GE-S5-limit"
+     ],
+     "GrassmannianYangyang.Provider.Paper.DiagonalMeasureLimit": [
+      "GE-S5-limit"
+     ]
+    },
+    "importers": {
+     "GE-C1.2": [
+      "GrassmannianYangyang.Frozen.Paper.DiagonalMeasureLimit",
+      "GrassmannianYangyang.Provider.Paper.DiagonalMeasureLimit"
+     ],
+     "GE-P5.3": [
+      "GrassmannianYangyang.Frozen.Paper.DiagonalMeasureLimit",
+      "GrassmannianYangyang.Provider.Paper.DiagonalMeasureLimit"
+     ],
+     "GE-S5-residual": [
+      "GrassmannianYangyang.Frozen.Paper.DiagonalMeasureLimit",
+      "GrassmannianYangyang.Provider.Paper.DiagonalMeasureLimit"
+     ],
+     "GE-S6-O": [
+      "GrassmannianYangyang.Frozen.Paper.DiagonalMeasureLimit",
+      "GrassmannianYangyang.Provider.Paper.DiagonalMeasureLimit"
+     ],
+     "GE-T1.1": [
+      "GrassmannianYangyang.Frozen.Paper.DiagonalMeasureLimit",
+      "GrassmannianYangyang.Provider.Paper.DiagonalMeasureLimit"
+     ],
+     "GE-T1.4": [
+      "GrassmannianYangyang.Frozen.Paper.DiagonalMeasureLimit",
+      "GrassmannianYangyang.Provider.Paper.DiagonalMeasureLimit"
+     ]
+    },
+    "global_instance_attributes": {},
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-C1.2 GE-P5.3 GE-S5-residual GE-S6-O GE-T1.1 GE-T1.4 --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-selection/20261214T191032Z/importers.err",
+    "fingerprints": {
+     "GE-C1.2": {
+      "recorded": "n1:00000000495c6e5f",
+      "live": "n1:00000000495c6e5f"
+     },
+     "GE-P5.3": {
+      "recorded": "n1:00000000fa227152",
+      "live": "n1:00000000fa227152"
+     },
+     "GE-S5-residual": {
+      "recorded": "n1:00000000f8b0a8de",
+      "live": "n1:00000000f8b0a8de"
+     },
+     "GE-S6-O": {
+      "recorded": "n1:00000000c803fc51",
+      "live": "n1:00000000c803fc51"
+     },
+     "GE-T1.1": {
+      "recorded": "n1:000000003c2782d0",
+      "live": "n1:000000003c2782d0"
+     },
+     "GE-T1.4": {
+      "recorded": "n1:0000000035db2f95",
+      "live": "n1:0000000035db2f95"
+     }
+    }
+   }
+  },
+  {
+   "id": "freeze-to-current",
+   "status": "PASS",
+   "summary": "node identity unchanged since each freeze; frozen modules changed only in permitted ways",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S5-limit": {
+     "freeze_commit": "ea3e3bf05f25cddd716e2bb0c9db0ed2c623ab33",
+     "freeze_subject": "Freeze GE-S5-limit after its independent statement review (ctx_9443b6a176cf, campaign/reviews/selection-final8-statement-v1.md)",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    }
+   }
+  },
+  {
+   "id": "review-chronology",
+   "status": "PASS",
+   "summary": "statement reviews precede the freeze (or, for a node shared only after a package-internal freeze, review the unchanged frozen statement); reviewers precede their verdicts; nothing changed after acceptance",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S5-limit": {
+     "freeze_commit": "ea3e3bf05f25cddd716e2bb0c9db0ed2c623ab33",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_9443b6a176cf",
+       "scope": "statement",
+       "launched": "2026-12-14T03:05:23+00:00",
+       "verdict_commit": "bab60696542389e07db7c805d6ce534d1e0d2e74"
+      },
+      {
+       "reviewer": "ctx_7bce2a557c92",
+       "scope": "expansion",
+       "launched": "2026-12-14T04:26:24+00:00",
+       "verdict_commit": "a504003b9dc356aabdfa3b0ab0f3a4c1660e738d"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "import-closure",
+   "status": "PASS",
+   "summary": "frozen modules import only upstream, statement inputs' frozen modules and their provider; no cycle",
+   "findings": [],
+   "notes": [
+    "not imported by the roots ['GrassmannianYangyang'] (the full build and axiom check still covers every node's modules and their imports): formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/DiagonalMeasureLimit.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/DiagonalMeasureLimit.lean"
+   ],
+   "details": {
+    "GE-S5-limit": {
+     "frozen_upstream_imports": [
+      "Mathlib.Analysis.SpecialFunctions.Arsinh",
+      "Mathlib.Geometry.Manifold.Riemannian.PathELength",
+      "TauCeti.AlgebraicTopology.UniversalCover.Action",
+      "TauCeti.Geometry.Manifold.Riemannian.Covering.Universal",
+      "TauCeti.Geometry.Manifold.Topology"
+     ],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.Area",
+      "GrassmannianYangyang.Frozen.Geometry.BaseProjection",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints",
+      "GrassmannianYangyang.Frozen.Geometry.Radial",
+      "GrassmannianYangyang.Frozen.Geometry.Reversal",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Paper.EndpointCurrent",
+      "GrassmannianYangyang.Frozen.Paper.GeodesicCurrent",
+      "GrassmannianYangyang.Frozen.Paper.LiouvilleCurrent",
+      "GrassmannianYangyang.Frozen.Paper.UnnormalizedLiouville",
+      "GrassmannianYangyang.Provider.Paper.DiagonalMeasureLimit"
+     ],
+     "provider_project_imports": [
+      "GrassmannianPorted.Analysis.Fourier.Angular.CircleMeasure",
+      "GrassmannianPorted.Analysis.Fourier.Angular.Moments",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.Geodesic.ExponentialCover",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.Geodesic.MetricDependence",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.Geodesic.MinimizeLift",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.Geodesic.Nonconjugate",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.IndexForm.Dirichlet",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.Jacobi.ConjugatePoints",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.Jacobi.ParallelNormal",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.Jacobi.Segment",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.Pullback.Parameter",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.Connection",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.Direction",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.Intrinsic",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.Oriented",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.Polar",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.AbsoluteSine",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.AngularCoordinates",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.AngularIsometry",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.AngularLaw",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.Circle",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.Compact",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.Lines",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.LocalIsometry",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.Reversal",
+      "GrassmannianPorted.Geometry.Manifold.TangentLocalInverse",
+      "GrassmannianPorted.Geometry.Manifold.VectorField.Parameters",
+      "GrassmannianPorted.MeasureTheory.Measure.Disintegration",
+      "GrassmannianPorted.MeasureTheory.Measure.Mixture",
+      "GrassmannianPorted.MeasureTheory.Measure.MixtureContinuity",
+      "GrassmannianPorted.MeasureTheory.Measure.Parametric",
+      "GrassmannianPorted.MeasureTheory.Measure.TwoSheeted",
+      "GrassmannianPorted.MeasureTheory.Measure.WeightedProbability",
+      "GrassmannianPorted.Paper.Admissible",
+      "GrassmannianPorted.Paper.Definitions.Geometry.ClosedGeodesic",
+      "GrassmannianPorted.Paper.Definitions.Geometry.Conformal",
+      "GrassmannianPorted.Paper.Definitions.Geometry.FreeClass",
+      "GrassmannianPorted.Paper.Definitions.Geometry.Geodesic",
+      "GrassmannianPorted.Paper.Definitions.Geometry.Index",
+      "GrassmannianPorted.Paper.Definitions.Geometry.OrientationLift",
+      "GrassmannianPorted.Paper.Definitions.Geometry.Radial",
+      "GrassmannianPorted.Paper.Definitions.Geometry.SmoothMetric",
+      "GrassmannianPorted.Paper.Definitions.Measures.Borel",
+      "GrassmannianPorted.Paper.Definitions.Measures.Liouville",
+      "GrassmannianPorted.Paper.Definitions.Measures.Orbital",
+      "GrassmannianPorted.Paper.Definitions.Measures.Transport",
+      "GrassmannianPorted.Paper.External.Liouville",
+      "GrassmannianPorted.Paper.External.MorseIndex",
+      "GrassmannianPorted.Paper.Section02.ClosedGeodesics.Proof",
+      "GrassmannianPorted.Paper.Section02.Lemma_2_2.Directions",
+      "GrassmannianPorted.Topology.Covering.Loop",
+      "GrassmannianPorted.Topology.TwoSheeted",
+      "GrassmannianYangyang.Frozen.Geometry.Admissible",
+      "GrassmannianYangyang.Frozen.Geometry.AngularLaw",
+      "GrassmannianYangyang.Frozen.Geometry.Area",
+      "GrassmannianYangyang.Frozen.Geometry.AreaProbability",
+      "GrassmannianYangyang.Frozen.Geometry.BaseProjection",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints",
+      "GrassmannianYangyang.Frozen.Geometry.Liouville",
+      "GrassmannianYangyang.Frozen.Geometry.MarkedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints",
+      "GrassmannianYangyang.Frozen.Geometry.Radial",
+      "GrassmannianYangyang.Frozen.Geometry.Reversal",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.SurfaceEuler",
+      "GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Paper.ActualCrossingIntersection",
+      "GrassmannianYangyang.Frozen.Paper.AngularDifferentiation",
+      "GrassmannianYangyang.Frozen.Paper.AngularFrameError",
+      "GrassmannianYangyang.Frozen.Paper.AngularLowerBound",
+      "GrassmannianYangyang.Frozen.Paper.AngularMaximum",
+      "GrassmannianYangyang.Frozen.Paper.AngularRigidity",
+      "GrassmannianYangyang.Frozen.Paper.ClosedCurveCurrent",
+      "GrassmannianYangyang.Frozen.Paper.ClosedGraph",
+      "GrassmannianYangyang.Frozen.Paper.ConformalFamily",
+      "GrassmannianYangyang.Frozen.Paper.ConjugateDirectionIffNegativeIndex",
+      "GrassmannianYangyang.Frozen.Paper.CoverComparison",
+      "GrassmannianYangyang.Frozen.Paper.Crofton",
+      "GrassmannianYangyang.Frozen.Paper.CrossingFatou",
+      "GrassmannianYangyang.Frozen.Paper.CrossingJacobian",
+      "GrassmannianYangyang.Frozen.Paper.CurrentIntersection",
+      "GrassmannianYangyang.Frozen.Paper.CurrentLength",
+      "GrassmannianYangyang.Frozen.Paper.CurrentTestRepresentation",
+      "GrassmannianYangyang.Frozen.Paper.Disintegration",
+      "GrassmannianYangyang.Frozen.Paper.DiskGeometry",
+      "GrassmannianYangyang.Frozen.Paper.EmptyInteriorOfNonnegativeEuler",
+      "GrassmannianYangyang.Frozen.Paper.EndpointCurrent",
+      "GrassmannianYangyang.Frozen.Paper.EndpointCurrentContinuity",
+      "GrassmannianYangyang.Frozen.Paper.EndpointCurrentRadon",
+      "GrassmannianYangyang.Frozen.Paper.ExternalLiouville",
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Frozen.Paper.GaussBonnet",
+      "GrassmannianYangyang.Frozen.Paper.GeodesicCurrent",
+      "GrassmannianYangyang.Frozen.Paper.HopfAveragedIndex",
+      "GrassmannianYangyang.Frozen.Paper.HopfCurvature",
+      "GrassmannianYangyang.Frozen.Paper.IntersectingLinesDisjointEndpoints",
+      "GrassmannianYangyang.Frozen.Paper.IntersectionFundamentalDomain",
+      "GrassmannianYangyang.Frozen.Paper.JointEndpointContinuity",
+      "GrassmannianYangyang.Frozen.Paper.Lemma21",
+      "GrassmannianYangyang.Frozen.Paper.LinkedCrossingCriterion",
+      "GrassmannianYangyang.Frozen.Paper.LiouvilleAdmissible",
+      "GrassmannianYangyang.Frozen.Paper.LiouvilleCrossingDensity",
+      "GrassmannianYangyang.Frozen.Paper.LiouvilleCrossingFlowBox",
+      "GrassmannianYangyang.Frozen.Paper.LiouvilleCurrent",
+      "GrassmannianYangyang.Frozen.Paper.LocalLiftConvergence",
+      "GrassmannianYangyang.Frozen.Paper.MorseIndex",
+      "GrassmannianYangyang.Frozen.Paper.NonflatMetricInNeighborhood",
+      "GrassmannianYangyang.Frozen.Paper.NormalIndex",
+      "GrassmannianYangyang.Frozen.Paper.OrbitalCurrent",
+      "GrassmannianYangyang.Frozen.Paper.OrientationCover",
+      "GrassmannianYangyang.Frozen.Paper.OrientationDoubleCover",
+      "GrassmannianYangyang.Frozen.Paper.PoincareDiskBoundary",
+      "GrassmannianYangyang.Frozen.Paper.Represents",
+      "GrassmannianYangyang.Frozen.Paper.SheetLift",
+      "GrassmannianYangyang.Frozen.Paper.ShortIdentity",
+      "GrassmannianYangyang.Frozen.Paper.SineSeries",
+      "GrassmannianYangyang.Frozen.Paper.TrackLimits",
+      "GrassmannianYangyang.Frozen.Paper.TransverseDisintegration",
+      "GrassmannianYangyang.Frozen.Paper.UniformHyperbolicTracking",
+      "GrassmannianYangyang.Frozen.Paper.UniqueCrossing",
+      "GrassmannianYangyang.Frozen.Paper.UniversalCoverMinimization",
+      "GrassmannianYangyang.Frozen.Paper.UnnormalizedLiouville",
+      "GrassmannianYangyang.Frozen.Paper.WeakContinuity",
+      "GrassmannianYangyang.Frozen.Paper.WeakLimits",
+      "GrassmannianYangyang.Library.Angular.BallDifferentiation",
+      "GrassmannianYangyang.Library.Angular.TangentFrames",
+      "GrassmannianYangyang.Library.Dynamics.OrientationCoverEquivariance",
+      "GrassmannianYangyang.Library.GaussBonnet.OrientationCover",
+      "GrassmannianYangyang.Library.GaussBonnet.OrientedIntegral",
+      "GrassmannianYangyang.Library.GaussBonnet.OrientedSurfaceCurvature",
+      "GrassmannianYangyang.Library.Jacobi.ClosedGeodesics",
+      "GrassmannianYangyang.Library.Jacobi.NormalFrame",
+      "GrassmannianYangyang.Library.Jacobi.Segment",
+      "GrassmannianYangyang.Library.Measures.AngularFrame",
+      "GrassmannianYangyang.Library.Measures.Area",
+      "GrassmannianYangyang.Library.Measures.CoverArea",
+      "GrassmannianYangyang.Library.Measures.CoverTransport",
+      "GrassmannianYangyang.Library.Measures.CoveringFlowDisintegration",
+      "GrassmannianYangyang.Library.Measures.Disintegration",
+      "GrassmannianYangyang.Library.Measures.LinkedDeckFreeness",
+      "GrassmannianYangyang.Library.Measures.Liouville",
+      "GrassmannianYangyang.Library.Measures.LiouvilleChart",
+      "GrassmannianYangyang.Library.Measures.Orthogonal",
+      "GrassmannianYangyang.Library.Measures.RadialFlow",
+      "GrassmannianYangyang.Library.Measures.Reference",
+      "GrassmannianYangyang.Library.Measures.TransverseCounting",
+      "GrassmannianYangyang.Library.Measures.WeakConvergence",
+      "GrassmannianYangyang.Provider.Paper.ActualCrossingIntersection",
+      "GrassmannianYangyang.Provider.Paper.AngularDifferentiation",
+      "GrassmannianYangyang.Provider.Paper.AngularFrameError",
+      "GrassmannianYangyang.Provider.Paper.AngularLowerBound",
+      "GrassmannianYangyang.Provider.Paper.AngularMaximum",
+      "GrassmannianYangyang.Provider.Paper.AngularRigidity",
+      "GrassmannianYangyang.Provider.Paper.ClosedGraph",
+      "GrassmannianYangyang.Provider.Paper.ConjugateDirectionIffNegativeIndex",
+      "GrassmannianYangyang.Provider.Paper.CoverComparison",
+      "GrassmannianYangyang.Provider.Paper.Crofton",
+      "GrassmannianYangyang.Provider.Paper.Crofton.CoverSection",
+      "GrassmannianYangyang.Provider.Paper.Crofton.CrossingMass",
+      "GrassmannianYangyang.Provider.Paper.CrossingFatou",
+      "GrassmannianYangyang.Provider.Paper.CrossingJacobian",
+      "GrassmannianYangyang.Provider.Paper.CurrentTestRepresentation",
+      "GrassmannianYangyang.Provider.Paper.Disintegration",
+      "GrassmannianYangyang.Provider.Paper.DiskGeometry",
+      "GrassmannianYangyang.Provider.Paper.EmptyInteriorOfNonnegativeEuler",
+      "GrassmannianYangyang.Provider.Paper.EndpointCurrentContinuity",
+      "GrassmannianYangyang.Provider.Paper.EndpointCurrentRadon",
+      "GrassmannianYangyang.Provider.Paper.GaussBonnet",
+      "GrassmannianYangyang.Provider.Paper.HopfAveragedIndex",
+      "GrassmannianYangyang.Provider.Paper.HopfCurvature",
+      "GrassmannianYangyang.Provider.Paper.IntersectingLinesDisjointEndpoints",
+      "GrassmannianYangyang.Provider.Paper.IntersectingLinesDisjointEndpoints.Analysis",
+      "GrassmannianYangyang.Provider.Paper.IntersectionFundamentalDomain",
+      "GrassmannianYangyang.Provider.Paper.JointEndpointContinuity",
+      "GrassmannianYangyang.Provider.Paper.Lemma21",
+      "GrassmannianYangyang.Provider.Paper.LinkedCrossingCriterion",
+      "GrassmannianYangyang.Provider.Paper.LiouvilleAdmissible",
+      "GrassmannianYangyang.Provider.Paper.LiouvilleCrossingDensity",
+      "GrassmannianYangyang.Provider.Paper.LiouvilleCrossingFlowBox",
+      "GrassmannianYangyang.Provider.Paper.LocalLiftConvergence",
+      "GrassmannianYangyang.Provider.Paper.NonflatMetricInNeighborhood",
+      "GrassmannianYangyang.Provider.Paper.OrbitalCurrent",
+      "GrassmannianYangyang.Provider.Paper.OrbitalCurrent.PeriodicLift",
+      "GrassmannianYangyang.Provider.Paper.OrbitalCurrent.Stabilizer",
+      "GrassmannianYangyang.Provider.Paper.OrbitalCurrent.TransverseMeasure",
+      "GrassmannianYangyang.Provider.Paper.OrientationCoverAxisCounting.DiskAlgebra",
+      "GrassmannianYangyang.Provider.Paper.OrientationDoubleCover",
+      "GrassmannianYangyang.Provider.Paper.PoincareDiskBoundary",
+      "GrassmannianYangyang.Provider.Paper.SheetLift",
+      "GrassmannianYangyang.Provider.Paper.ShortIdentity",
+      "GrassmannianYangyang.Provider.Paper.SineSeries",
+      "GrassmannianYangyang.Provider.Paper.TrackLimits",
+      "GrassmannianYangyang.Provider.Paper.TransverseDisintegration",
+      "GrassmannianYangyang.Provider.Paper.UniformHyperbolicTracking",
+      "GrassmannianYangyang.Provider.Paper.UniqueCrossing",
+      "GrassmannianYangyang.Provider.Paper.UniversalCoverMinimization",
+      "GrassmannianYangyang.Provider.Paper.WeakContinuity",
+      "GrassmannianYangyang.Provider.Paper.WeakLimits"
+     ]
+    },
+    "reached_from_roots": {
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/DiagonalMeasureLimit.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/DiagonalMeasureLimit.lean": false
+    }
+   }
+  },
+  {
+   "id": "provider-chronology",
+   "status": "PASS",
+   "summary": "providers and package-only helpers were first committed after their node's freeze",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S5-limit": {
+     "freeze_commit": "ea3e3bf05f25cddd716e2bb0c9db0ed2c623ab33",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/DiagonalMeasureLimit.lean",
+     "provider_added": "b2560a86e5af565934b211d648a34eae2071fd6f"
+    }
+   }
+  },
+  {
+   "id": "file-hashes",
+   "status": "PASS",
+   "summary": "every module, node, root, pin and evidence file is committed and unchanged against HEAD",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "commit": "b22bf34472bfeaba805836d9d48ae97a0ee62e1b",
+    "branch": "formalize-thm11",
+    "files": {
+     "modules": {
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/DiagonalMeasureLimit.lean": {
+       "sha256": "1dd2c6348309f5c9b60c7484ef2225938c14427b35e662862761a72fd6a3d4f8",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/DiagonalMeasureLimit.lean": {
+       "sha256": "2bc6f9dfae89f8eed028f6dc62fe5e667f51a7d6143e90add26efc618c327d05",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "nodes": {
+      "blueprint/nodes/GE-S5-limit.md": {
+       "sha256": "8d90926bb282bd7de7f7b43fe705bed576737491b04956f4602643cbb737c208",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "roots": {
+      "formalization_Yangyang/GrassmannianYangyang.lean": {
+       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "pins": {
+      "formalization_Yangyang/lean-toolchain": {
+       "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lakefile.toml": {
+       "sha256": "920999f396097621c7dc17c2bf123793ee20cd16f5be8b879da198b74c1be076",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lake-manifest.json": {
+       "sha256": "46d51ffe7cd25a57e5e8bd2329287202f7f3f5aec69a455ca5c41b7525ce1771",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "config": {
+      "formalization.json": {
+       "sha256": "89e1b51f1f9edd553a13282b3c72e9044c274ecc5b433003fb4404b14d5acd9f",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "evidence": {
+      "campaign/reviews/selection-final8-statement-v1.md": {
+       "sha256": "92b515453fbabb27d886f8a70325dd1d209848d3773b304b614103602317e830",
+       "tracked": true,
+       "clean": true
+      },
+      "campaign/reviews/selection-expansion-v3.md": {
+       "sha256": "da267dc375db481fc91f9ed627f4349ff512d7957c5fbe7d13cdf8b9e5653c29",
+       "tracked": true,
+       "clean": true
+      },
+      "campaign/reviews/selection-expansion-v5.md": {
+       "sha256": "353c84a123af2722b06a17c60f3e5e988b81328a666fb024f891877b5798c247",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "mentioned": {
+      "paper/sections/02-preliminaries.tex": {
+       "sha256": "d77e9a84b028787e741f53f5afd01c0c3de952fb42e933c903b6a8d54a430b99",
+       "tracked": true,
+       "clean": true
+      },
+      "paper/sections/05-selection.tex": {
+       "sha256": "e05bed89f64b45185e59ed3467c90d040e2741ebc62e4066357115da4a935123",
+       "tracked": true,
+       "clean": true
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "source-provenance",
+   "status": "PASS",
+   "summary": "paper/main.pdf matches the inventory's source_sha256",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "inventory": "blueprint/inventory.json",
+    "source": "paper/main.pdf",
+    "recorded_sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4",
+    "sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4"
+   }
+  },
+  {
+   "id": "quality",
+   "status": "PASS",
+   "summary": "2 module(s) meet the code standard, linters included (frozen modules are reported, not failed)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "files": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/DiagonalMeasureLimit.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/DiagonalMeasureLimit.lean"
+    ],
+    "linters": true,
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-selection/20261214T191032Z/quality.out"
+   }
+  },
+  {
+   "id": "joint-import",
+   "status": "PASS",
+   "summary": "2 module(s) import together without a name clash (0 declare unnamed instances)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "imported": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/DiagonalMeasureLimit.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/DiagonalMeasureLimit.lean"
+    ],
+    "package": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/DiagonalMeasureLimit.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/DiagonalMeasureLimit.lean"
+    ],
+    "with_unnamed_instances": [],
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-selection/20261214T191032Z/joint-import.out"
+   }
+  },
+  {
+   "id": "holes",
+   "status": "PASS",
+   "summary": "no sorry, admit or axiom in the package's modules outside frozen stubs",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "exit": 0,
+    "hits": []
+   }
+  },
+  {
+   "id": "config-pins",
+   "status": "PASS",
+   "summary": "configuration valid; lakefile, lake-manifest and installed packages agree on the pins, with no tracked changes in the installed packages",
+   "findings": [],
+   "notes": [
+    "12 configured model(s) not listable here (checked at launch)",
+    "pin files changed since the freeze ea3e3bf05f25: formalization_Yangyang/lake-manifest.json, formalization_Yangyang/lakefile.toml (the fingerprints above were computed at the current pins)"
+   ],
+   "details": {
+    "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "packages": {
+     "mathlib": "a7bad5ae42e320dcf36ebf887120108d5239c727",
+     "TauCeti": "c7c4564a2d2b8569c6b0b754ab2de02515355909",
+     "plausible": "10a034bc597af9a00d9a375e525ec4a2cc927a07",
+     "LeanSearchClient": "ea7f49dfb79d83c4be55752d361cac9a90586fb4",
+     "importGraph": "8ed31b1765ebc5b43f2076e6c166c578db04cc12",
+     "proofwidgets": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a",
+     "aesop": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+     "Qq": "7a1919c71246628c549c802b971212a21af77eb3",
+     "batteries": "9366b6c3c179c5467e413af7137bd07c5e3b573b",
+     "Cli": "ede83ee5d3be8ccd213d851768a67f53536c52b1"
+    },
+    "unverified_packages": [],
+    "config_exit": 0
+   }
+  }
+ ],
+ "logs": "formalization_Yangyang/.lake/logs/integration-selection/20261214T191032Z"
+}
