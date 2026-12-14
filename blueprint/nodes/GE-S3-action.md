@@ -34,29 +34,23 @@ See [GE-D2-jet](GE-D2-jet.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/02-preliminaries.tex:215–231).
+Outline. Follow paper/sections/02-preliminaries.tex:219–231. Rewrite `GrassmannianEquidistribution.Elliptic.disk_primitive`, `GrassmannianEquidistribution.Elliptic.action_iterate` and `GrassmannianEquidistribution.Elliptic.action_derivative` for the disk containing the prefixes, scaling the squared-radius difference by q/2.
 
-~~~tex
-Choose $p\in\mathbb Z$ with
-$2\pi\le\operatorname{sgn}(b)(2\pi p-q\alpha)\le4\pi$.
-Then $\Theta-\theta-2\pi p$ has opposite signs at the endpoints of
-$J$, and $\Theta_s=b+o(1)$. Its zero set in the strip is a smooth
-$2\pi$-periodic graph $s=h(\theta)$. The radial displacement
-$\delta(\theta)=S(\theta,h(\theta))-h(\theta)$ satisfies
-\[
- \int_0^{2\pi}\delta(\theta)\,d\theta=0 .
-\]
-To see this, write $z=x+iy$. The form
-$\lambda_q=s\,d\theta=q(x\,dy-y\,dx)/2$ extends over zero with
-differential $q\,dx\wedge dy$. On a small disk mapped into the
-chart by $\Phi$, the difference $\Phi^*\lambda_q-\lambda_q$ is closed by
-area preservation and hence exact. All $q$ steps stay in this disk
-for large $q$. Summing the pullbacks gives exactness for the
-iterate on the annulus. On the graph the angle advances by $2\pi p$,
-so the pullback difference there is $\delta(\theta)\,d\theta$.
-~~~
+### Step 1: Put every prefix in a single disk
 
-Use [GE-S3-resonance](GE-S3-resonance.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:219-231.
+Justification: Choose R>0 with B(0,R)⊆D. Apply [GE-S3-iterate](GE-S3-iterate.md) and restrict to q>0 large enough also that √(12π/(q|b|))<R. Fix any allowed lift G and any m,h satisfying the graph hypothesis. Put p(t)=(t,h(t)) and z(t)=chart q p(t). Since h(t)∈J, every G^[j]p(t) for 0≤j≤q lies in the larger strip. Its chart image has norm at most the displayed bound. By induction using the lift identity at each preceding point this image is F^[j]z(t). In particular every needed iterate is smooth at the starting point by composition, with no global extension of the lift identities required.
+
+### Step 2: Construct the primitive across zero
+
+Justification: On the plane put λ=x dy−y dx. The coefficient functions are smooth at zero and dλ=2 dx∧dy. On the disk β=F*λ−λ is smooth and closed because det DF=1. Explicitly A(x)=∫₀¹ β_{rx}(x) dr has differential β. In direction v the differentiated integrand is r Dβ_{rx}(v)(x)+β_{rx}(v), equal by closedness to the r derivative of rβ_{rx}(v). The segment lies in the disk and nearby segments stay in a compact subdisk, justifying differentiation. Integration gives βₓ(v). Thus this is a single-valued primitive even for loops surrounding zero.
+
+### Step 3: Telescope along the lifted loop
+
+Justification: Set H(t)=(q/2)∑_{j=0}^{q−1}A(F^[j]z(t)). The initial loop is smooth and 2π-periodic by the graph and the exponential, so H is smooth and periodic by Step 1. Differentiating each summand gives λ evaluated on the velocity of the next curve minus λ on the current velocity, by Step 2 and the chain rule. Only the final and initial terms survive. This calculation requires no assumption that F preserves the entire disk.
+
+### Step 4: Evaluate and integrate the derivative
+
+Justification: Write S(t)=(G^[q]p(t)).2. The graph gives final angle t+2πm. The initial and final curves therefore have the form r(t)exp(it) with respective radii √(2h(t)/q) and √(2S(t)/q), both smooth since the lift compositions are smooth and the strip is positive. On such a velocity λ equals r² because the radial derivative cancels. Hence H′(t)=(q/2)(2S(t)/q−2h(t)/q)=S(t)−h(t). The interval integral equals H(2π)−H(0)=0. This holds for every supplied graph at the uniform threshold of Step 1.
 
 ## Lean correspondence
 
