@@ -84,3 +84,4 @@ Strict library implementation for the indicated claim or its stated specializati
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_53f28653138d | scope: statement | verdict: pass | campaign/reviews/selection-statement-v1.md
+- 2026-12-13 | reviewer: ctx_390dd4e43afb | scope: expansion | verdict: pass | campaign/reviews/selection-expansion-v1.md
