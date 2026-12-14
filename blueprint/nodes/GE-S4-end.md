@@ -72,3 +72,4 @@ Candidate `GrassmannianYangyang.jointEndpointContinuity` uses the subspace of me
 ## Review log
 - 2026-12-13 | reviewer: ctx_db0dc52b99e9 | scope: statement | verdict: pass | campaign/reviews/currents-lifted-endpoints-statement-v1.md
 - 2026-12-13 | reviewer: ctx_d1e76c50f872 | scope: expansion | verdict: fail | campaign/reviews/currents-lifted-endpoints-expansion-v1.md
+- 2026-12-13 | reviewer: ctx_75df0eeb10e7 | scope: expansion | verdict: pass | campaign/reviews/currents-joint-endpoint-expansion-v2.md
