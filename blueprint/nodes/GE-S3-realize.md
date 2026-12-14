@@ -36,22 +36,27 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D2-wave](GE-D2-wave.md), [GE-D2
 
 ## Proof
 
-Outline. Use u=(F−1)/2 from paper/sections/02-preliminaries.tex:106–134. In analytic angular coordinates write dm_g=ρ(x) dx dθ with positive analytic ρ. Apply the m_g-relative functional to ψ/ρ for each compactly supported Euclidean test ψ extended by zero in the chart. This gives precisely the scalar series of paper/sections/03-conjugate-points.tex:105–125. Intersect the countably many full-measure sets for the coefficient bounds. Transport concerns the scalar u, so no coordinate divergence term is added to the pointwise first integral.
+Outline. Follow paper/sections/02-preliminaries.tex:106–134 and paper/sections/03-conjugate-points.tex:167–170. Adapt `GrassmannianEquidistribution.SmoothMetric.analytic_admissible` and `GrassmannianEquidistribution.Surface.positiveAngularSpectrum_of_weakLimit` to the undoubled positive series with Liouville-relative tests.
 
-Reference argument (paper/sections/03-conjugate-points.tex:167–174).
+### Step 1: Extract exactly the positive modes
 
-~~~tex
-For $\mu\in\mathcal P_g$ form $u$ as in \eqref{eq:positive-modes}.
-Lemma~\ref{lem:analytic} makes $u$ analytic near $\Gamma$. It is
-analytic on the flow saturation of this neighborhood, since flow
-maps are analytic and preserve $u$ as a distribution. Invariance
-is therefore a pointwise identity there. Write $c$ for the value
-on $\Gamma$. Both $W^s(\Gamma)$ and $W^u(\Gamma)$ lie in the
-saturation, and $u=c$ on them by convergence to $\Gamma$ in forward
-and backward time, respectively.
-~~~
+Justification: Write m for Liouville probability and P for its integration functional. Apply the admissible clause of [GE-L2.6](GE-L2.6.md) to μ, then its first clause to the resulting Low witness. Obtain F with Series and weak transport. Set u(f)=(F(f)−P(f))/2. Integration against m defines a distribution by linearity and the uniform order-zero test bound on the compact bundle. Hence u is a distribution by subtraction and scaling. For every smooth test, subtract P(f) from the convergent series and divide by two. Unfolding verticalModes leaves exactly the finite sums of μ applied to dualMode at k+1, k=0,…,n−1. This proves Part. The constant density has zero positive modes by circle averaging.
 
-Use [GE-L2.6](GE-L2.6.md), [GE-L3.3](GE-L3.3.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:106-134.
+### Step 2: Check weak transport of the difference
+
+Justification: Apply [GE-X-liouville](GE-X-liouville.md) to the oriented metric and divide its invariant measure by 2π times total area. For a smooth complex test apply invariance separately to the real and imaginary parts. The integral of f∘φₜ against m is constant in t. Differentiate at zero under the integral, justified by the uniform bound on the time derivative on [−1,1] times the compact bundle. Thus P(Xf)=0. Since F(Xf)=0 from Step 1, u(Xf)=0.
+
+### Step 3: Choose the bounded coefficients in each frame
+
+Justification: Use [GE-S2-disint](GE-S2-disint.md) for a Markov kernel Qₓ over normalized area concentrated on the correct fiber almost everywhere. In a given analytic angular frame over U, write w for the complex coordinate of a unit vector in that frame on the whole circle over U, extending w by zero outside π⁻¹U. It is Borel and |w|≤1. Define a k x by integrating the conjugate of w raised to k+1 against Qₓ. Kernel measurability gives a measurable function on M and the probability bound gives |a k x|≤1 simultaneously for all k. Use C=1 on every compact subset of U. This definition avoids any choice of angle across the chart cut.
+
+### Step 4: Identify the test pairings mode by mode
+
+Justification: Take a smooth test f with closed support in the chart source. Disintegrate the μ integral of dualMode for frequency l=k+1. On a fiber with starting angle φ the inner Haar average is the integral of exp(ilτ) f(x,φ+τ). Translation θ=φ+τ turns this into exp(−ilφ) times the Haar integral of exp(ilθ) f(x,θ). Outside U it vanishes. All integrands are bounded, so Fubini and integration over Qₓ give precisely the m integral of a k x times exp(ilθ) f. The support condition permits the chart angle in this formula. In Euclidean coordinates the density is ρa k x, so testing against ψ/ρ recovers the scalar coefficient a k x. Summing the equalities before passing to the limit in Part proves the required convergence, hence Expansion u (some 1).
+
+### Step 5: Retain both analytic conclusions
+
+Justification: Reuse the same coefficients and constants for Expansion u none, whose extra bound implication is vacuous. [GE-L3.3](GE-L3.3.md) gives Pos u including every time and target chart, and for each smooth compactly supported negative test the required open neighborhood and analytic representative relative to m. Return both conclusions with Part and the quantitative expansion. In particular a negative test at a marked direction translates along its orbit by bₜ(s)=b(s+t), preserving index by change of variable and the flow law. The local representatives agree on overlaps by testing their continuous difference against bumps and using the positive Liouville density. They therefore give an analytic representative around the orbit.
 
 ## Lean correspondence
 
