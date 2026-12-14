@@ -6,6 +6,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.TangentLines
+import GrassmannianYangyang.Provider.Paper.DenseDirections
 
 @[expose] public noncomputable section
 
@@ -27,6 +28,7 @@ local notation "Diff" => M ≃ₘ^∞⟮IB, IB⟯ M
 
 /-- GE-S1-directions. Reverse the other unit vector over a periodic line. -/
 theorem denseDirections
-    (h : Dense (lineProjection g '' {z : UnitSphere g | ∃ t : ℝ, 0 < t ∧ geodesicFlow g t z = z})) : Dense ({z : UnitSphere g | ∃ t : ℝ, 0 < t ∧ geodesicFlow g t z = z}) := by sorry
+    (h : Dense (lineProjection g '' {z : UnitSphere g | ∃ t : ℝ, 0 < t ∧ geodesicFlow g t z = z})) : Dense ({z : UnitSphere g | ∃ t : ℝ, 0 < t ∧ geodesicFlow g t z = z}) :=
+  Provider.denseDirections g h
 
 end GrassmannianYangyang
