@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
 public import GrassmannianEquidistribution.Dynamics.Flow.Saddle
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.Crossings
 
 @[expose] public noncomputable section
 
@@ -35,6 +36,7 @@ theorem crossings
       ∃ r : ℝ, 0 < r ∧ ∀ᶠ x in 𝓝 (0:Plane), x ∈ trappedStable (e.poincare a.period) r ↔ x.2 = 0) :
     ∃ x : ℕ → ℝ, Function.Injective x ∧ Tendsto x atTop (𝓝 0) ∧ ∀ n : ℕ, x n ≠ 0 ∧
       ∃ c : ℝ → Plane, ContDiffAt ℝ 1 c 0 ∧ c 0 = (x n,0) ∧ (deriv c 0).2 ≠ 0 ∧
-        ∀ᶠ t in 𝓝 (0:ℝ), Approaches (geodesicFlow g) a.point (e.slice (c t)) atBot := by sorry
+        ∀ᶠ t in 𝓝 (0:ℝ), Approaches (geodesicFlow g) a.point (e.slice (c t)) atBot :=
+  Provider.crossings g ha a hh ht e he
 
 end GrassmannianYangyang
