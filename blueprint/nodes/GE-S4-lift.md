@@ -1,7 +1,7 @@
 ---
 id: GE-S4-lift
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:104-113"
 package: currents
 statement_inputs: [GE-D4-push, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-reverse, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.transverseDisintegration
 lean_module: GrassmannianYangyang.Frozen.Paper.TransverseDisintegration
+lean_fingerprint: n1:000000005f1cbd01
 ---
 
 # GE-S4-lift: Local lift and transverse disintegration
