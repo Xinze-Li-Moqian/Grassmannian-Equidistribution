@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.hyperbolicDiskModel
 lean_module: GrassmannianYangyang.Frozen.Paper.HyperbolicDiskModel
 lean_fingerprint: n1:000000004e2f09dc
+provider_target: GrassmannianYangyang.Provider.hyperbolicDiskModel
+provider_module: GrassmannianYangyang.Provider.Paper.HyperbolicDiskModel
+layer: paper
 ---
 
 # GE-S4-disk: Poincaré disk model of the complete simply connected hyperbolic surface
@@ -61,6 +64,8 @@ Justification: Set $u=|m_z(w)|\in[0,1)$. Applying the displayed identity in Step
 ## Lean correspondence
 
 Candidate `GrassmannianYangyang.hyperbolicDiskModel` assumes completeness for the Riemannian distance, simple connectivity and constant sectional curvature −1. It gives one disk homeomorphism and the two-point identity for the path-length extended distance on the surface.
+
+The provider uses the Cartan–Hadamard exponential diffeomorphism and the `TauCeti.Manifold.norm_mfderiv_riemannianExp_of_inner_eq_zero_of_hasSectionalCurvatureAt` polar formula. It computes the radial map's differential at zero and on both orthogonal directions away from zero. The calculation in `GrassmannianYangyang.Internal.diskMobiusGeometry` then produces a Riemannian isometry of the surface by conjugation through these coordinates. The radial geodesic length and `Real.sinh_artanh` yield the stated formula.
 
 ## Open issues
 
