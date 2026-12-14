@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
+import GrassmannianYangyang.Provider.Paper.OrbitContinuation
 
 @[expose] public noncomputable section
 
@@ -50,6 +51,7 @@ theorem orbitContinuation
                 (B →L[ℝ] B →L[ℝ] ℝ) q.2 ((h q.1).val.inner q.2)) →
           ContDiff ℝ ∞ (fun t : Fin d → ℝ ↦ (b (h t)).period) ∧
           ContMDiff 𝓘(ℝ, Fin d → ℝ) (𝓘(ℝ, B)).tangent ∞
-            (fun t : Fin d → ℝ ↦ (b (h t)).point.val) := by sorry
+            (fun t : Fin d → ℝ ↦ (b (h t)).point.val) :=
+  Provider.orbitContinuation g hg δ hd a ha
 
 end GrassmannianYangyang

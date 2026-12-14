@@ -1,11 +1,11 @@
 ---
 id: GE-S5-continue
 kind: step
-status: statement-frozen
+status: sketched
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · overleaf/sections/05-selection.tex:19-19 · paper/sections/05-selection.tex:97-104"
 package: selection
 statement_inputs: [GE-D5-class, GE-D2-return, GE-D1-region, GE-D1-metric, GE-D1-orbit, GE-D2-radial, GE-D1-sphere, GE-D1-flow]
-proof_inputs: [GE-L5.2]
+proof_inputs: [GE-L5.2, GE-D1-reverse]
 owner: unassigned
 interface_version: 1
 difficulty: hard
