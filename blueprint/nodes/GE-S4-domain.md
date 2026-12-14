@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:13-22"
 package: currents
-statement_inputs: [GE-D4-intersection]
+statement_inputs: [GE-D4-intersection, GE-D1-metric, GE-D4-current]
 proof_inputs: [GE-S4-hyp]
 owner: unassigned
 interface_version: 1

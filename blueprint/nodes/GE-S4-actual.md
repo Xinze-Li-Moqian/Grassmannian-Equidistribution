@@ -21,6 +21,8 @@ Pull back a linked-pair domain to actual lines. Equivariance, freeness and the u
 
 For any two currents obtained from invariant measures for the same g, their pairing equals the transverse product mass of actual transverse crossings with point in a base fundamental domain.
 
+
+For any representing oriented transverse laws τ₁ and τ₂ and their measurable endpoint maps, let D be a Borel transversal of ordered linked endpoint pairs and W a Borel transversal of the disk covering. The set of pairs of actual lifted g-geodesics with linked endpoint pairs and their common point in W is Borel in the product of the two continuous-path spaces. The intersection mass computed on D is the product measure τ₁ × τ₂ of this set, as an extended nonnegative value.
 ## Conventions
 
 Let Γ be the deck group and E=((∂∞M̃)² ∖ diagonal)/swap for the fixed auxiliary hyperbolic metric. Current convergence is vague on E. In the endpoint construction the metric belongs to N, the locus without conjugate points.

@@ -4,8 +4,8 @@ kind: step
 status: statement-specified
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:135-143"
 package: currents
-statement_inputs: [GE-D4-L, GE-D4-mass]
-proof_inputs: [GE-S4-lift, GE-S2-liouville]
+statement_inputs: [GE-D4-L, GE-D4-mass, GE-D4-push, GE-D4-intersection]
+proof_inputs: [GE-S4-lift, GE-S2-liouville, GE-S4-linked]
 owner: unassigned
 interface_version: 1
 difficulty: hard
@@ -21,6 +21,8 @@ For crossings of a short arclength arc the transverse Liouville density is sin �
 
 Here 0<θ<π is the unoriented angle and ds denotes arclength for the metric defining the transverse measure. Count every transverse crossing separately.
 
+
+For every complete lifted g-geodesic c with its ideal endpoint pair and every Borel set S of its arclength parameters, the oriented Liouville transverse measure of actual lifted g-geodesics linked with c and meeting it at a parameter in S is ENNReal.ofReal(2/π) times the Lebesgue measure of S. The short-arc angle statement retains both original oriented contributions of density |sin θ|/(2π); forgetting orientation sums them.
 ## Conventions
 
 For each parameter pair (s,t) giving an interior transverse hit, choose the sign of the unit line tangent w so det(c′(s),w)>0 in the oriented disk. Take θ=arccos g(c′(s),w). Reversing the line leaves θ fixed. A change of disk orientation replaces θ by π−θ and preserves the density. Sum over parameter pairs before integration, retaining the two original oriented contributions of weight 1/(2π) each (paper/sections/04-currents.tex:135–142).
