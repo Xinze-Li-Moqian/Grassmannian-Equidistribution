@@ -40,7 +40,19 @@ See [GE-D1-region](GE-D1-region.md), [GE-D1-admissible](GE-D1-admissible.md), [G
 
 ## Proof
 
-Outline. Intersect the singleton locus with C and apply the unique-cluster argument to every base sequence.
+Outline. Use paper/sections/01-introduction.tex:142–152 and paper/sections/03-conjugate-points.tex:331–360. Rewrite the assembly in `GrassmannianEquidistribution.theorem13` and `GrassmannianEquidistribution.theorem13_of_density`, adapting the specialization `ExternalInputs.theorem13` to the registered children.
+
+### Step 1: Choose a weak metric only on a nonempty domain
+
+Justification: Write C for the subtype of metrics with conjugate points. If C is empty, every element satisfies the target by elimination and hence so does the residual filter. Otherwise take one r from C and use its underlying smooth metric as reference. Its unit bundle is compact metrizable since it is a compact circle bundle over the closed second-countable surface. Probabilities on it are metrizable for weak convergence. For example take a countable dense sequence of continuous real functions in the uniform unit ball and sum differences of their integrals in absolute value with weights 2^{−j−1}. This sum is continuous by uniform convergence, symmetric, nonnegative and subadditive. Vanishing forces agreement on the dense sequence, hence on every continuous test by uniform approximation and scaling, so the measures agree.
+
+### Step 2: Restrict uniqueness to C and prove residuality
+
+Justification: Apply [GE-S3-Gdelta](GE-S3-Gdelta.md) with r and this distance, using the preceding properties. Its last clause says the ambient singleton locus {g | P_g={m_g}} is Gδ. Pull back by the continuous subtype inclusion of C. The resulting set is exactly the relatively dense set from [GE-P3.5](GE-P3.5.md). Write it as a countable intersection of relatively open sets. Each contains the dense locus and so is dense in C. Their complements are nowhere dense in C, making the complement of the intersection meagre there. This gives eventual uniqueness in the relative residual filter.
+
+### Step 3: Quantify over sequences after fixing the metric
+
+Justification: Fix g in that intersection and retain the singleton equality as the first conjunct. For any sequence γ of marked orbits at g satisfying the base convergence, apply [GE-S3-project](GE-S3-project.md) with this equality and the supplied convergence. Its first conclusion gives convergence of the entire period-weighted symmetrized averages. Its second gives precisely convergence after line projection, since the line identifies opposite velocities. The numerator uses the original traversals through index n and the denominator their summed periods. Return the second conclusion for this γ. This implication holds for every γ at the chosen g and therefore on the single residual set of Step 2.
 
 ## Lean correspondence
 
