@@ -1,7 +1,7 @@
 ---
 id: GE-S3-resonance
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · paper/sections/02-preliminaries.tex:215-220"
 package: cycles
 statement_inputs: [GE-D2-jet]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.resonanceGraph
 lean_module: GrassmannianYangyang.Frozen.Paper.ResonanceGraph
+lean_fingerprint: n1:00000000e60fc31a
 ---
 
 # GE-S3-resonance: Periodic angular closing graph
