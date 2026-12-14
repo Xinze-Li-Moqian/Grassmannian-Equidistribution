@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.localHyperbolicCycle
 lean_module: GrassmannianYangyang.Frozen.Paper.LocalHyperbolicCycle
 lean_fingerprint: n1:00000000bd02de50
+provider_target: GrassmannianYangyang.Provider.localHyperbolicCycle
+provider_module: GrassmannianYangyang.Provider.Paper.LocalHyperbolicCycle
+layer: paper
 ---
 
 # GE-L3-local: Local lemma · Hyperbolic cycles near an elliptic point
@@ -57,12 +60,14 @@ Justification: The signed trace is greater than two, so its absolute value is gr
 
 The uniform radius estimate for every sufficiently large q and the strict signed trace bound replace the limiting phase argument and the multiplier conclusion. Pass to the absolute trace in the frozen target.
 
+The provider intersects the eventual GE-S3-trace witnesses with the eventual bound on the radius, using convergence of C/√q to zero. It keeps the closing predicate, including all prefixes in the chart, and fits those prefixes in the requested neighborhood. The absolute trace is the frozen endpoint of the trace argument.
+
 - Adapt `GrassmannianEquidistribution.Elliptic.hyperbolic_cycles` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Proof.lean:89` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.Elliptic.small_cycle` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Proof.lean:25` at `836d63c`.
 
 ## Open issues
 
-The generic jet supplier must deliver this chart convention. No independent normal-form theorem is assumed inside the local argument.
+- [note] The generic jet supplier must deliver this chart convention. The local argument takes the chart as an input.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_7b1d96c37203 | scope: statement | verdict: pass | campaign/reviews/cycles-bridges-statement-v1.md
