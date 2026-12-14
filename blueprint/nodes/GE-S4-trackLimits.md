@@ -66,3 +66,4 @@ None.
 ## Review log
 - 2026-12-13 | reviewer: ctx_57943116ca52 | scope: statement | verdict: pass | campaign/reviews/currents-disk-limits-and-boundary-statement-v1.md
 - 2026-12-13 | reviewer: ctx_7d1b8f68b3f4 | scope: expansion | verdict: pass | campaign/reviews/currents-disk-tracking-exhaustion-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_2a059f5e8d0d | scope: acceptance | verdict: pass | campaign/reviews/currents-tracking-limits-acceptance-v1.md
