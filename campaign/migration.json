@@ -229,7 +229,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.CutoffDistribution": {
-   "commit": null,
+   "commit": "e8d4ef0ca9daabe430aa7a19bd9bfa542a75a4a9",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.CutoffSequence",
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.FourierConvention"
@@ -238,8 +238,8 @@
    "holder": "Lead 6",
    "id": "MIG-061",
    "lines": 104,
-   "since": "2026-12-14T16:44:35+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:45:08+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.LatticeExpansion": {
    "commit": null,
@@ -365,11 +365,11 @@
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.FourierConvention"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-063",
    "lines": 85,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:45:08+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.WeightedLeibniz": {
    "commit": "d6f5f5f564a299e41a84e87e77131302efdfa272",
