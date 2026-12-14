@@ -17,7 +17,13 @@ import TauCeti.Geometry.Manifold.Orientation.Pullback
 import TauCeti.Geometry.Manifold.Riemannian.Covering.Deck
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Smooth
 
-/-! # Orientation cover lifting and Myers–Steenrod smoothness for `GE-S4-pair` -/
+/-!
+# Orientation cover lifting and Myers–Steenrod orientation preservation
+
+Shared library lemmas for orientation-cover topology, universal-cover projection lifting,
+Cayley transport to the upper half-space, and Myers–Steenrod orientation preservation of
+deck transformations.
+-/
 
 public noncomputable section
 
@@ -25,7 +31,7 @@ open Bundle Filter Function Manifold Module Set TauCeti TauCeti.Manifold
 open TauCeti.Manifold.Orientation
 open scoped ComplexConjugate ContDiff ENNReal Manifold NNReal Topology
 
-namespace GrassmannianYangyang.Provider.OrientationCoverIntersection
+namespace GrassmannianYangyang.Library.KleinCover
 
 universe u v
 
@@ -845,6 +851,98 @@ theorem halfSpaceDeck_preserves_orientation (h : SmoothMetric B M) (x : Cover)
   exact ⟨H.contMDiff.mdifferentiable (by simp),
     conjugate_preserves_halfSpaceOrient oU Φ Dg hDg_pres⟩
 
+omit [CompactSpace M] [SecondCountableTopology M] [ConnectedSpace M] in
+/-- For an oriented surface `M`, every deck transformation `g • ·` transported along
+`cayleyHomeo ∘ e` is a smooth diffeomorphism of `UpperHalfSpace ℝ` preserving `halfSpaceOrient`. -/
+theorem halfSpaceDeck_preserves_orientation_of_orientation (h : SmoothMetric B M) (o : M)
+    (oM : TauCeti.Manifold.Orientation 𝓘(ℝ, B) M (Fin 2))
+    (e : letI := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
+      letI := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
+      UniversalCover o ≃ₜ Disk)
+    (hdist : letI := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
+      letI := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
+      letI : RiemannianBundle (fun u : UniversalCover o ↦ TangentSpace 𝓘(ℝ, B) u) :=
+        ⟨(h.universalCover o).toRiemannianMetric⟩
+      ∀ u v : UniversalCover o,
+        Manifold.riemannianEDist 𝓘(ℝ, B) u v =
+          ENNReal.ofReal (2 * Real.arsinh (‖(e u).val - (e v).val‖ /
+            Real.sqrt ((1 - ‖(e u).val‖ ^ 2) * (1 - ‖(e v).val‖ ^ 2)))))
+    (g : FundamentalGroup M o) :
+    letI := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
+    letI := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
+    let F : UpperHalfSpace ℝ → UpperHalfSpace ℝ :=
+      fun p ↦ cayleyHomeo (e (g • e.symm (cayleyHomeo.symm p)))
+    MDifferentiable 𝓘(ℝ, HalfModel) 𝓘(ℝ, HalfModel) F ∧
+      ∀ p : UpperHalfSpace ℝ, IsOrientationPreservingAt halfSpaceOrient halfSpaceOrient F p := by
+  let _ := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
+  let _ := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
+  let _ : RiemannianBundle (fun u : UniversalCover o ↦ TangentSpace 𝓘(ℝ, B) u) :=
+    ⟨(h.universalCover o).toRiemannianMetric⟩
+  let _ : IsContMDiffRiemannianBundle 𝓘(ℝ, B) ∞ B
+      (fun u : UniversalCover o ↦ TangentSpace 𝓘(ℝ, B) u) :=
+    ⟨(h.universalCover o).inner, (h.universalCover o).contMDiff, fun _ _ _ ↦ rfl⟩
+  have _ : LocallyCompactSpace (UniversalCover o) :=
+    Manifold.locallyCompact_of_finiteDimensional 𝓘(ℝ, B)
+  have _ : IsContinuousRiemannianBundle B (fun u : UniversalCover o ↦ TangentSpace 𝓘(ℝ, B) u) :=
+    IsContMDiffRiemannianBundle.toIsContinuousRiemannianBundle (IB := 𝓘(ℝ, B)) (n := ∞)
+      (F := B) (V := fun u : UniversalCover o ↦ TangentSpace 𝓘(ℝ, B) u)
+  let _ : MetricSpace (UniversalCover o) :=
+    MetricSpace.ofRiemannianMetric 𝓘(ℝ, B) (UniversalCover o)
+  let iso : UniversalCover o ≃ᵢ UpperHalfSpace ℝ :=
+    { toEquiv := (e.trans cayleyHomeo).toEquiv
+      isometry_toFun := fun u v ↦ by
+        change edist (cayleyHomeo (e u)) (cayleyHomeo (e v)) = edist u v
+        rw [edist_dist, dist_cayleyHomeo, IsRiemannianManifold.out (I := 𝓘(ℝ, B)), hdist u v] }
+  let Φ : UniversalCover o ≃ₘ^∞⟮𝓘(ℝ, B), 𝓘(ℝ, HalfModel)⟯ UpperHalfSpace ℝ :=
+    (iso.toRiemannianIsometry 𝓘(ℝ, B) 𝓘(ℝ, HalfModel)).toDiffeomorph
+  have hdim : finrank ℝ B = 2 := Fact.out
+  have hp_sm : ContMDiff 𝓘(ℝ, B) 𝓘(ℝ, B) ∞ (UniversalCover.proj : UniversalCover o → M) :=
+    UniversalCover.contMDiff_proj o
+  have hp_inv : ∀ u : UniversalCover o,
+      (mfderiv 𝓘(ℝ, B) 𝓘(ℝ, B) (UniversalCover.proj : UniversalCover o → M) u).IsInvertible :=
+    fun u ↦ UniversalCover.isInvertible_mfderiv_proj (I := 𝓘(ℝ, B)) u
+  let oU : TauCeti.Manifold.Orientation 𝓘(ℝ, B) (UniversalCover o) (Fin 2) :=
+    oM.pullback (hp_sm.of_le (by simp)) hp_inv (by rw [Fintype.card_fin, hdim])
+  have hsmul_sm : ∀ a : FundamentalGroup M o,
+      ContMDiff 𝓘(ℝ, B) 𝓘(ℝ, B) ∞ (fun u : UniversalCover o ↦ a • u) := fun a ↦ by
+    rw [UniversalCover.contMDiff_iff]
+    refine ⟨continuous_const_smul a, ?_⟩
+    have hcomp : (UniversalCover.proj : UniversalCover o → M) ∘ (fun u ↦ a • u) =
+        UniversalCover.proj := funext fun u ↦ UniversalCover.proj_smul a u
+    rw [hcomp]
+    exact hp_sm
+  let Dg : UniversalCover o ≃ₘ^∞⟮𝓘(ℝ, B), 𝓘(ℝ, B)⟯ UniversalCover o :=
+    { toFun := fun u ↦ g • u
+      invFun := fun u ↦ g⁻¹ • u
+      left_inv := fun u ↦ by simp
+      right_inv := fun u ↦ by simp
+      contMDiff_toFun := hsmul_sm g
+      contMDiff_invFun := hsmul_sm g⁻¹ }
+  have hDg_pres : ∀ u : UniversalCover o, IsOrientationPreservingAt oU oU Dg u := by
+    have hpull : oU.pullback (Dg.contMDiff.of_le (by simp))
+        (fun u ↦ Dg.isInvertible_mfderiv (by simp)) (by rw [Fintype.card_fin, hdim]) = oU := by
+      dsimp only [oU]
+      rw [Orientation.pullback_comp]
+    intro u
+    simpa [hpull] using Orientation.isOrientationPreservingAt_pullback oU
+      (Dg.contMDiff.of_le (by simp)) (fun u ↦ Dg.isInvertible_mfderiv (by simp))
+      (by rw [Fintype.card_fin, hdim]) u
+  let H : UpperHalfSpace ℝ ≃ₘ^∞⟮𝓘(ℝ, HalfModel), 𝓘(ℝ, HalfModel)⟯ UpperHalfSpace ℝ :=
+    (Φ.symm.trans Dg).trans Φ
+  have hH_eq : (H : UpperHalfSpace ℝ → UpperHalfSpace ℝ) =
+      fun p ↦ cayleyHomeo (e (g • e.symm (cayleyHomeo.symm p))) := by
+    funext p
+    have hΦ_apply : ∀ u, Φ u = cayleyHomeo (e u) := fun u ↦
+      iso.toRiemannianIsometry_apply (I := 𝓘(ℝ, B)) (J := 𝓘(ℝ, HalfModel)) u
+    have hΦ_symm : Φ.symm p = e.symm (cayleyHomeo.symm p) := by
+      apply EquivLike.injective Φ
+      rw [Φ.apply_symm_apply, hΦ_apply, Homeomorph.apply_symm_apply, Homeomorph.apply_symm_apply]
+    change Φ (g • Φ.symm p) = _
+    rw [hΦ_apply, hΦ_symm]
+  rw [← hH_eq]
+  exact ⟨H.contMDiff.mdifferentiable (by simp),
+    conjugate_preserves_halfSpaceOrient oU Φ Dg hDg_pres⟩
+
 end CoverTopology
 
-end GrassmannianYangyang.Provider.OrientationCoverIntersection
+end GrassmannianYangyang.Library.KleinCover

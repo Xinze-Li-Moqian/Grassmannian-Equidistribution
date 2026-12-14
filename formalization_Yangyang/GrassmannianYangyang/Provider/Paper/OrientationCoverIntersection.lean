@@ -10,8 +10,8 @@ public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
 import GrassmannianYangyang.Frozen.Paper.ExternalBonahon
 import GrassmannianYangyang.Frozen.Paper.IntersectionFundamentalDomain
-import GrassmannianYangyang.Provider.Paper.OrientationCoverIntersection.Cover
-import GrassmannianYangyang.Provider.Paper.OrientationCoverIntersection.KleinDisk
+import GrassmannianYangyang.Library.Measures.KleinCover
+import GrassmannianYangyang.Library.Measures.KleinCoverDisk
 import Mathlib.MeasureTheory.Group.FundamentalDomain
 import TauCeti.AlgebraicTopology.UniversalCover.Countable
 import TauCeti.Geometry.Manifold.Riemannian.Covering.Deck
@@ -22,7 +22,7 @@ import TauCeti.Geometry.Manifold.Riemannian.Isometry.Distance
 public noncomputable section
 
 open Bundle Filter Function MeasureTheory Module Set TauCeti TauCeti.Manifold
-open GrassmannianYangyang.Provider.OrientationCoverIntersection
+open GrassmannianYangyang.Library.KleinCover
 open scoped CompactlySupported ComplexConjugate ContDiff ENNReal Manifold NNReal Pointwise Topology
 
 namespace GrassmannianYangyang.Provider

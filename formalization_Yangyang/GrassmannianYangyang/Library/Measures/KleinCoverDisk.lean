@@ -1,10 +1,15 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.CurrentIntersection
-public import GrassmannianYangyang.Provider.Paper.OrientationCoverIntersection.Cover
+public import GrassmannianYangyang.Library.Measures.KleinCover
 import Mathlib.Analysis.SpecialFunctions.Complex.Arg
 
-/-! # Hyperbolic Klein-disk geometry, Möbius classification, and ideal lines for `GE-S4-pair` -/
+/-!
+# Hyperbolic Klein-disk geometry, Möbius classification, and ideal lines
+
+Shared library lemmas for the Klein–Poincaré disk conjugacy, Möbius isometry classification,
+area preservation, Bonahon line coordinates, chord crossing, and limit-set density.
+-/
 
 public noncomputable section
 
@@ -12,7 +17,7 @@ open Bundle Filter Function Manifold Module Set TauCeti TauCeti.Manifold
 open TauCeti.Manifold.Orientation
 open scoped ComplexConjugate ContDiff ENNReal Manifold NNReal Topology
 
-namespace GrassmannianYangyang.Provider.OrientationCoverIntersection
+namespace GrassmannianYangyang.Library.KleinCover
 
 /-- The closed unit disk in `ℂ`. -/
 abbrev ClosedDisk : Type := Metric.closedBall (0 : ℂ) 1
@@ -1388,4 +1393,4 @@ theorem disk_subset_convexHull_circle (x : Disk) :
     exact (convex_convexHull ℝ _) (subset_convexHull ℝ _ hu)
       (subset_convexHull ℝ _ hmu) ht0 ht1 (by ring)
 
-end GrassmannianYangyang.Provider.OrientationCoverIntersection
+end GrassmannianYangyang.Library.KleinCover
