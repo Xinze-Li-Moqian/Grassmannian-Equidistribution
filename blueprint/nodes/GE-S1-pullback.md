@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · audit/CLOSING_LEMMA.md:77-86"
 package: closing
-statement_inputs: [GE-D1-flow, GE-D1-sphere]
+statement_inputs: [GE-D1-flow, GE-D1-sphere, GE-D1-metric]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.pullbackPeriodicMarks
+lean_module: GrassmannianYangyang.Frozen.Paper.PullbackPeriodicMarks
 ---
 
 # GE-S1-pullback: Pullback preserves the marked return

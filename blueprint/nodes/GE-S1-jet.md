@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.realizeTangentJet
+lean_module: GrassmannianYangyang.Frozen.Paper.RealizeTangentJet
 ---
 
 # GE-S1-jet: Realize nearby marked tangent data

@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · audit/CLOSING_LEMMA.md:48-54"
 package: closing
-statement_inputs: [GE-D1-flow, GE-D1-sphere, GE-D2-radial]
+statement_inputs: [GE-D1-flow, GE-D1-sphere, GE-D2-radial, GE-D1-metric]
 proof_inputs: [GE-S3-baire]
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.approximatePeriodicMarks
+lean_module: GrassmannianYangyang.Frozen.Paper.ApproximatePeriodicMarks
 ---
 
 # GE-S1-approx: Approximation by periodic marks
