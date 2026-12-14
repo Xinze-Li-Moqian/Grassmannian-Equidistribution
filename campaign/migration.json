@@ -372,14 +372,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.WeightedLeibniz": {
-   "commit": null,
+   "commit": "d6f5f5f564a299e41a84e87e77131302efdfa272",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-014",
    "lines": 150,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:22:45+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Witness": {
    "commit": null,
