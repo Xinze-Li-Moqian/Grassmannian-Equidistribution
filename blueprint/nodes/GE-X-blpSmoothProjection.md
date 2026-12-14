@@ -1,7 +1,7 @@
 ---
 id: GE-X-blpSmoothProjection
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "BLP §2.1.2 (2.4), arXiv 2301.07391v3 p. 8 · overleaf/sections/02-preliminaries.tex:146-157 · paper/sections/02-preliminaries.tex:89-100"
 package: literature
 statement_inputs: [GE-D2-mode, GE-D1-metric, GE-D1-sphere, GE-D1-liouville]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalSmoothProjection
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalSmoothProjection
+lean_fingerprint: n1:000000000d8d7899
 ---
 
 # GE-X-blpSmoothProjection: BLP §2.1.2 (2.4), arXiv 2301.07391v3 p. 8
