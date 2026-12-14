@@ -1243,7 +1243,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.OrbitEquation": {
-   "commit": null,
+   "commit": "65915018d460aa0de848620d86e7419c6bb473e0",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.StableManifold.Sequence"
    ],
@@ -1251,8 +1251,8 @@
    "holder": "Lead 6",
    "id": "MIG-077",
    "lines": 90,
-   "since": "2026-12-14T16:49:49+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:49:58+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.ParameterInverse": {
    "commit": "6113d6f844818b7c9ce02f97378683c6f5b60df7",
@@ -1330,11 +1330,11 @@
     "GrassmannianEquidistribution.Dynamics.Flow.Asymptotic"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-078",
    "lines": 37,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:49:56+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.StableSequences": {
    "commit": null,
