@@ -36,9 +36,19 @@ See [GE-D1-metric](GE-D1-metric.md), [GE-D1-flow](GE-D1-flow.md), [GE-D1-orbit](
 
 ## Proof
 
-Outline. Apply Li–Staffa on the closed surface, retain the full length in unit-speed parametrization, then extend the test class by uniform density.
+Outline. Rewrite `GrassmannianEquidistribution.generic_base_of_liStaffa` and adapt its specialization `ExternalInputs.generic_base` using Li–Staffa Theorem 1.1, paper/sections/01-introduction.tex:47–59 and paper/sections/06-conclusion.tex:18–23. Keep the existential choice inside the residual quantifier and outside the test quantifier.
 
-Use [GE-X-liStaffa](GE-X-liStaffa.md), [GE-S1-smooth](GE-S1-smooth.md), [GE-S1-curves](GE-S1-curves.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:19-23.
+### Step 1: Select one sequence for each metric in the residual set
+
+Justification: Connectedness supplies nonemptiness. Apply [GE-X-liStaffa](GE-X-liStaffa.md) on the closed smooth surface of real dimension two. By monotonicity of the residual filter it suffices to fix any metric h satisfying that conclusion. Choose its sequence a of marked orbits together with the convergence assertion for all smooth real tests.
+
+### Step 2: Identify the normalization
+
+Justification: [GE-S1-curves](GE-S1-curves.md) applied to a(j) identifies its projected flow trajectory with a closed unit-speed geodesic whose length is the marked period Tⱼ. The integral against arclength along that traversal equals the integral of the base pullback over [0,Tⱼ]. Thus the cited length averages through n+1 terms retain every repetition and the full period of each power. The frozen Li–Staffa input already expresses this identification in time coordinates with index set range(n+1) and normalized area as the limit, so retain a unchanged.
+
+### Step 3: Extend the tests at the fixed metric
+
+Justification: Apply [GE-S1-smooth](GE-S1-smooth.md) to h and a with the simultaneous smooth-test convergence. This gives ProjectedEquidistributed for all continuous real base tests on the same a. Return a as the witness for h. Since this implication holds at each metric of the original residual set, the target follows without any intersection indexed by tests.
 
 ## Lean correspondence
 
