@@ -1526,24 +1526,24 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.IndexForm.Scalar": {
-   "commit": null,
+   "commit": "8cc23d4ece02be94b8b7da9b415c7871335d6431",
    "deps": [],
    "depth": 0,
    "holder": "Statement lead",
    "id": "MIG-036",
    "lines": 90,
-   "since": "2026-12-14T16:40:25+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:40:32+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.ConjugatePoints": {
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-037",
    "lines": 30,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:40:27+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.FirstIntegral": {
    "commit": null,
