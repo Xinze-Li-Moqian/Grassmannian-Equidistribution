@@ -292,3 +292,4 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - HOLD: GE-S6-quotient until expansion review ctx_79358268f7cd passes. inject, nonpositive, null and spec are released.
 - Load pause: Leads 4 and 5 are paused until load15 < 8. Review cap 2 at load15 > 12 (saturated); acceptance reviews come first, and I launch
   no expansion reviews until the acceptance queue drains. Lead 7 holds GE-S1-pullback awaiting an acceptance slot (Claude).
+- 11:02 local: GE-S1-jet linked to formalized at 76e1f2f1e (a312, Lead 1; acceptance review next). Skill claim fix landed (msg_3dd485ac98de); all leads told to drop the claimant-keyed workaround. Load15 7.5 < 8: Leads 4 (GE-S6-GB) and 5 resumed.
