@@ -61,3 +61,4 @@ The candidate connects existence of a meeting of two distinct lifted lines to th
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_1fb1504e6d65 | scope: statement | verdict: pass | campaign/reviews/currents-crossings-and-lifts-statement-v1.md

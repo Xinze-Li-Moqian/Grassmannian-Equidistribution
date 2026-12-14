@@ -46,3 +46,4 @@ The candidate uses the local-lift projection of the endpoint graph, then transpo
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_1fb1504e6d65 | scope: statement | verdict: pass | campaign/reviews/currents-crossings-and-lifts-statement-v1.md
