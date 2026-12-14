@@ -10,9 +10,12 @@ owner: unassigned
 interface_version: 1
 difficulty: research
 variant: source
+layer: paper
 ml: []
 lean_target: GrassmannianYangyang.stripQuotient
 lean_module: GrassmannianYangyang.Frozen.Paper.StripQuotient
+provider_target: GrassmannianYangyang.Provider.stripQuotient
+provider_module: GrassmannianYangyang.Provider.Paper.StripQuotient
 lean_fingerprint: n1:000000005d93c507
 ---
 
@@ -82,7 +85,17 @@ The map $s↦v_s$ is continuous. The distance formula makes both evaluations $a(
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Frozen interface: `GrassmannianYangyang.stripQuotient` in `GrassmannianYangyang/Frozen/Paper/StripQuotient.lean`.
+
+Provider: `GrassmannianYangyang.Provider.stripQuotient` in `GrassmannianYangyang/Provider/Paper/StripQuotient.lean`, built from:
+- `GrassmannianYangyang/Provider/Paper/StripQuotient/CoverMetric.lean` (`scalar_normal_jacobi_ode`, `no_conjugate_points_of_no_focal`, `isNormalDomain_univ_universalCover`, `dist_riemannianExp_universalCover`, `dist_geodesic_universalCover`, `polarJacobian_pos_and_deriv_pos`, `diskHomeomorphUniversalCover`, `diskDist_eq_dist`, `lifts_iff_universalCover_geodesic`, `riemannianEDist_comparable`, `exists_pos_le_hyperbolic_displacement`);
+- `GrassmannianYangyang/Provider/Paper/StripQuotient/Busemann.lean` (`busemann`, `tendsto_busemann`, `busemann_lipschitz`, `busemann_self`, `busemann_comp_isometry`, `polarJacobian_mono`, `convexOn_dist_geodesic`, `radialContract`, `dist_radialContract_le`, `hasDerivAt_dist_along_curve`, `dist_le_dist_zero_of_stable`);
+- `GrassmannianYangyang/Provider/Paper/StripQuotient/BusemannGradient.lean` (`exists_forall_polarJacobian_ge`, `busemann_sub_eq_const_of_forward_bounded`, `busemann_eq_of_stable`);
+- `GrassmannianYangyang/Provider/Paper/StripQuotient/HyperbolicDeck.lean` (`diskDist`, `exists_compact_orbit_return_of_bounded_displacement`);
+- `GrassmannianYangyang/Library/Dynamics/StableLeafRelation.lean` (`tendsto_sqrt_sq_add_sub_sq_sub`, `unique_stable_lift`, `grRelated_iff_related`, shared with `GE-S6-spec`);
+- `GrassmannianYangyang/Provider/Paper/StripQuotient/LocalProduct.lean` (`unshifted_local_product`).
+
+Conditional solely on the external stubs `GE-X-GR-model` (`externalGRModel`) and `GE-X-GR-strip` (`externalGRStrip`) (plus the accepted `GE-S4-hyp` `auxiliaryHyperbolicModel`).
 
 ## Open issues
 
