@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.orbitBlocks
 lean_module: GrassmannianYangyang.Frozen.Paper.OrbitBlocks
 lean_fingerprint: n1:00000000b4ca8332
+provider_target: GrassmannianYangyang.Provider.orbitBlocks
+provider_module: GrassmannianYangyang.Provider.Paper.OrbitBlocks
+layer: paper
 ---
 
 # GE-S6-convex: Equally weighted orbit blocks
@@ -54,7 +57,7 @@ Justification: With $m$ pieces and $B=1+∑_i‖f_i‖_∞$, take $k≥3$ so lar
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+`GrassmannianYangyang.Provider.orbitBlocks` proves continuity of each block average and uses interval Fubini and invariance to identify its integral. The vector of block averages has its mean in the closed convex hull of its range. Finite convex combinations approximate that mean, then the provider rounds the weights up to integer counts, normalizes by their sum, and lists the repeated points using a finite sigma type. The total count is at least the rounding scale, so it can be chosen at least three. The rounding error tends to zero simultaneously in the norm of the finite product.
 
 ## Open issues
 
