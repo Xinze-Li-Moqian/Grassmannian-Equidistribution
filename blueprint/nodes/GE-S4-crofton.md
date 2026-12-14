@@ -70,3 +70,4 @@ Candidate `GrassmannianYangyang.crofton` uses the same auxiliary disk homeomorph
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_d7a69267d556 | scope: statement | verdict: pass | campaign/reviews/currents-crofton-statement-v1.md
