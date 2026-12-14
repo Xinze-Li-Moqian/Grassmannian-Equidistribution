@@ -1,7 +1,7 @@
 ---
 id: GE-X-Han
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "Xiaolong Han, Theorem 1.1 p. 3 and equation (1.1) p. 2, arXiv:2611.18817v1"
 package: literature
 statement_inputs: [GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D1-liouville, GE-D1-normal]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalHan
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalHan
+lean_fingerprint: n1:00000000c36354c1
 ---
 
 # GE-X-Han: Xiaolong Han, Theorem 1.1 p. 3 and equation (1.1) p. 2
