@@ -1729,17 +1729,17 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation": {
-   "commit": null,
+   "commit": "18276de13d395f87492925677406753cfdf8bda1",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.ChartFields",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Horizontal"
    ],
    "depth": 8,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-209",
    "lines": 99,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:16:10+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FourierPhase": {
    "commit": null,
