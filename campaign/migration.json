@@ -932,17 +932,17 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.StableReturns": {
-   "commit": null,
+   "commit": "e82793ac653789f2991cb19bd89c59592a1687a9",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.PeriodicSection",
     "GrassmannianEquidistribution.Dynamics.Flow.Saddle"
    ],
    "depth": 3,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-127",
    "lines": 112,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:58:13+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.StableTube": {
    "commit": null,
@@ -1343,11 +1343,11 @@
     "GrassmannianEquidistribution.Dynamics.StableManifold.Linearization"
    ],
    "depth": 3,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-128",
    "lines": 61,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:57:59+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Tangent": {
    "commit": null,
