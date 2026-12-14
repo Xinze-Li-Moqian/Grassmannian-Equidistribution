@@ -1,7 +1,7 @@
 ---
 id: GE-D4-L
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§4 eq:liouville-current (overleaf/sections/04-currents.tex:32) · overleaf/sections/04-currents.tex:31-35 · paper/sections/04-currents.tex:130-134"
 package: currents
 statement_inputs: [GE-D4-push, GE-D4-mass, GE-D1-metric, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.liouvilleCurrent
 lean_module: GrassmannianYangyang.Frozen.Paper.LiouvilleCurrent
+lean_fingerprint: n1:000000000f639e5c:00000000e826d4c7
 ---
 
 # GE-D4-L: Liouville current
