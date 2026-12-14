@@ -2796,7 +2796,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.StrongTransport": {
-   "commit": null,
+   "commit": "a6fa498492c07d6596cd254b89953aac5b9c352a",
    "deps": [
     "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.Differentiation",
     "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.Representative"
@@ -2805,8 +2805,8 @@
    "holder": "Lead 6",
    "id": "MIG-244",
    "lines": 100,
-   "since": "2026-12-14T17:22:07+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:22:35+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.AngularIntegral": {
    "commit": "2ad312f546bab9b4f1d226d9f3a3a255937750b0",
