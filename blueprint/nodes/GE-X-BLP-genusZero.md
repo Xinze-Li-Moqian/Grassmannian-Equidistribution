@@ -53,3 +53,4 @@ The two complex kernels are submodules of functions on the unit bundle. Membersh
 
 ## Review log
 - 2026-12-14 | reviewer: owner | scope: statement | verdict: pass | campaign/reviews/owner-citation-check-v1.md
+- 2026-12-14 | reviewer: ctx_a97267b33ce0 | scope: statement | verdict: pass | campaign/reviews/literature-cleared-statement-v1.md
