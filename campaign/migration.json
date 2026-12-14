@@ -1855,16 +1855,16 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Polar": {
-   "commit": null,
+   "commit": "002fef1b4ab26994c64dacd252cf2d8f6d22c49c",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Intrinsic"
    ],
    "depth": 3,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-131",
    "lines": 111,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:58:57+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.RelativeAngle": {
    "commit": null,
@@ -1978,11 +1978,11 @@
     "GrassmannianEquidistribution.MeasureTheory.Measure.Parametric"
    ],
    "depth": 3,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-132",
    "lines": 94,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:58:36+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Circle": {
    "commit": null,
