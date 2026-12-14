@@ -751,7 +751,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.LiftBranch": {
-   "commit": null,
+   "commit": "a744c9e18a2b5b51a96fdb561c9cdf5a7fd92a3b",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.CoveringTube"
    ],
@@ -759,8 +759,8 @@
    "holder": "Lead 6",
    "id": "MIG-101",
    "lines": 99,
-   "since": "2026-12-14T16:53:15+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:53:29+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.LiftRegular": {
    "commit": null,
@@ -817,11 +817,11 @@
     "GrassmannianEquidistribution.Dynamics.Flow.TransverseSection"
    ],
    "depth": 2,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-102",
    "lines": 58,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:53:24+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.LocalFamily": {
    "commit": null,
