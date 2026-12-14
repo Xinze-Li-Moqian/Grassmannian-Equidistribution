@@ -2,10 +2,20 @@
 
 Handoff msg_805085a63af8. I authored no part of these targets. Conclusions apply to the submitted candidate and report. Intake reported that advance-due refused publication due to stale checks on GE-D2-cover and GE-S6-average, GE-S6-dense, GE-S6-glue and GE-S6-sum. The coordinator controls publication.
 
-- GE-L2.7 — not ready: verdict missing from HEAD 3f5434b57, restoration staged
-- GE-L2.9 — not ready: verdict missing from HEAD 3f5434b57, restoration staged
-- GE-S2-Fourier — not ready: verdict missing from HEAD 3f5434b57, restoration staged
-- GE-S2-gap — not ready: verdict missing from HEAD 3f5434b57, restoration staged
+- GE-L2.7 — mechanically ready to freeze
+- GE-L2.9 — mechanically ready to freeze
+- GE-S2-Fourier — mechanically ready to freeze
+- GE-S2-gap — mechanically ready to freeze
+
+## Restoration verified
+
+Commit 2cd339919 restored all four verdicts. The report, nodes and frozen files match publication 8a2d61bc2 byte for byte. This supersedes the missing-verdict finding at 3f5434b57.
+
+~~~text
+$ git diff --exit-code 8a2d61bc2 2cd339919 -- blueprint/nodes/GE-L2.7.md blueprint/nodes/GE-L2.9.md blueprint/nodes/GE-S2-Fourier.md blueprint/nodes/GE-S2-gap.md formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AbelMeans.lean formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AnalyticRules.lean formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/Gap.lean formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/TransportModes.lean campaign/reviews/fourier-rules-statement-v1.md && git log --oneline 7e6aa0642..HEAD -- blueprint/nodes/GE-L2.7.md blueprint/nodes/GE-L2.9.md blueprint/nodes/GE-S2-Fourier.md blueprint/nodes/GE-S2-gap.md formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AbelMeans.lean formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AnalyticRules.lean formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/Gap.lean formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/TransportModes.lean && git diff -U0 2cd339919 -- blueprint/nodes/GE-L2.7.md blueprint/nodes/GE-L2.9.md blueprint/nodes/GE-S2-Fourier.md blueprint/nodes/GE-S2-gap.md formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AbelMeans.lean formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AnalyticRules.lean formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/Gap.lean formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/TransportModes.lean
+exit 0
+2cd339919 Restore the four fourier-rules-statement-v1 review-log lines dropped by 7e6aa0642 (index race with 8a2d61bc2)
+~~~
 
 ## 1. Receipt
 
