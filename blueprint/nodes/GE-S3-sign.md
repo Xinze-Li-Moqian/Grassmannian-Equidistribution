@@ -1,7 +1,7 @@
 ---
 id: GE-S3-sign
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · paper/sections/03-conjugate-points.tex:40-50"
 package: support
 statement_inputs: [GE-D2-mode, GE-D1-admissible, GE-D2-index, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-base, GE-D1-area, GE-D1-normal]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.derivativeSign
 lean_module: GrassmannianYangyang.Frozen.Paper.DerivativeSign
+lean_fingerprint: n1:00000000a520be06
 ---
 
 # GE-S3-sign: Pointwise vertical sign
