@@ -138,14 +138,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.Mollification": {
-   "commit": null,
+   "commit": "4a935da1f20806d8418b4ffb304e9910d1f8b0ec",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-011",
    "lines": 106,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:21:31+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.TimeSlice": {
    "commit": null,
