@@ -68,3 +68,4 @@ Justification: The bilinear hypothesis makes $F_n$ an isometry from $k_n$ to $h_
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_f507c956cec4 | scope: statement | verdict: pass | campaign/reviews/closing-helpers-statement-v1.md
+- 2026-12-14 | reviewer: ctx_9fb1b9bbd3fe | scope: acceptance | verdict: pass | campaign/reviews/closing-pullback-acceptance-v1.md
