@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.currentLength
+lean_module: GrassmannianYangyang.Frozen.Paper.CurrentLength
 ---
 
 # GE-D4-length: Length of a current
@@ -35,7 +37,30 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Candidate `GrassmannianYangyang.currentLength` pairs an arbitrary current with a realization of the frozen Liouville current graph on the same endpoint carrier and multiplies the real intersection value by π/2. The Borel transversal is the one used by the ordered intersection. GE-S4-domain supplies finiteness and independence of the transversal, and GE-S4-crofton supplies agreement with marked minimum length.
+
+```lean consumer-uses
+noncomputable section
+open GrassmannianYangyang Module
+open scoped ContDiff Manifold
+local notation "EndpointPairs" =>
+  {q : ℂ × ℂ // ∃ a b : ℂ, ‖a‖ = 1 ∧ ‖b‖ = 1 ∧ a ≠ b ∧ (a + b, a * b) = q}
+universe u v w
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
+    [CompactSpace M] [T2Space M] [SecondCountableTopology M]
+    [MeasurableSpace M] [BorelSpace M] [Nonempty M] {Γ : Type w} [Group Γ]
+    (g : SmoothMetric B M) (p : C(Metric.ball (0 : ℂ) 1, M)) (hp : IsCoveringMap p)
+    (action : Γ →* (EndpointPairs ≃ₜ EndpointPairs))
+    (D : {S : Set (EndpointPairs × EndpointPairs) //
+      MeasurableSet S ∧ S ⊆ (currentIntersection action).1 ∧
+        ∀ e : EndpointPairs × EndpointPairs, e ∈ (currentIntersection action).1 →
+          ∃! z : EndpointPairs × EndpointPairs, z ∈ S ∧ ∃ a : Γ, z = (action a e.1, action a e.2)})
+example (α C : (geodesicCurrents action).1) (hC : liouvilleCurrent g p hp C.val) : ℝ :=
+  currentLength g p hp action D α C hC
+end
+```
 
 ## Open issues
 
