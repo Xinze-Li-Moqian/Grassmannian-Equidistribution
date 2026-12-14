@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+import GrassmannianYangyang.Provider.Paper.Theorem14
 
 @[expose] public noncomputable section
 
@@ -33,6 +34,7 @@ theorem theorem14
         Function.Injective
           (fun j : ℕ ↦ baseProjection g.val '' (geodesicFlow g.val).orbit (γ j).point) ∧
         Tendsto (fun j : ℕ ↦ symmetrizedOrbit (reversal g.val) (γ j)) atTop
-          (𝓝 (liouville g.val)) := by sorry
+          (𝓝 (liouville g.val)) :=
+  Provider.theorem14
 
 end GrassmannianYangyang
