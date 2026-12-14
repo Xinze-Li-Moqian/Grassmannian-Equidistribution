@@ -71,7 +71,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Calculus.RegularCrossing": {
-   "commit": null,
+   "commit": "67486064138b084636c9c9b57e80773aa9adb8c4",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Calculus.PeriodicImplicit"
    ],
@@ -79,8 +79,8 @@
    "holder": "Lead 6",
    "id": "MIG-057",
    "lines": 46,
-   "since": "2026-12-14T16:43:54+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:44:10+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Calculus.SeparatedBumps": {
    "commit": "7ee2447c37b56f0c81c4f0b0728dfffd3a712e69",
@@ -108,11 +108,11 @@
     "GrassmannianEquidistribution.Analysis.Distribution.Transport"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-058",
    "lines": 41,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:44:09+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.CutoffSequence": {
    "commit": "796684e940c1997632e43540fa87eb3d3f3bc722",
