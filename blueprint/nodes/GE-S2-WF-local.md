@@ -1,7 +1,7 @@
 ---
 id: GE-S2-WF-local
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:260-277 · paper/sections/02-preliminaries.tex:249-258"
 package: fourier
 statement_inputs: [GE-D2-wave]
@@ -13,6 +13,7 @@ variant: source
 ml: [GrassmannianEquidistribution.Microlocal.isAnalyticDirection_iff_hasAnalyticCutoffs, GrassmannianEquidistribution.Microlocal.hasAnalyticRepresentative_of_no_waveFront]
 lean_target: GrassmannianYangyang.analyticLocal
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticLocal
+lean_fingerprint: n1:00000000afc50d26
 ---
 
 # GE-S2-WF-local: Local cutoff criterion and analytic regularity
