@@ -51,11 +51,11 @@ Use [GE-S2-weak](GE-S2-weak.md) for this implication. The detailed argument is l
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Specialize `cumulative_invariant` directly. The two cluster results use `MapClusterPt`. Adapt them to strictly increasing subsequences, using [GE-S2-weak](GE-S2-weak.md) for the finite-measure limit passage.
 
 - Import `GrassmannianEquidistribution.cumulative_invariant` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Cumulative.lean:32` at `836d63c`.
-- Import `GrassmannianEquidistribution.exists_admissible_cluster` from `formalization/GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Limits.lean:57` at `836d63c`.
-- Import `GrassmannianEquidistribution.admissible_of_mapClusterPt` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/WeakLimits.lean:37` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.exists_admissible_cluster` from `formalization/GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Limits.lean:57` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.admissible_of_mapClusterPt` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/WeakLimits.lean:37` at `836d63c`.
 
 ## Open issues
 
