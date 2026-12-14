@@ -230,6 +230,10 @@ theorem coshSq_toKlein (z w : Disk) :
 /-- The standard hyperbolic translation `z ↦ (z - a) / (1 - conj a * z)` of the Poincaré disk. -/
 def mobius (a z : ℂ) : ℂ := (z - a) / (1 - conj a * z)
 
+/-- Explicit formula for `mobius a z`. -/
+theorem mobius_apply (a z : ℂ) : mobius a z = (z - a) / (1 - conj a * z) := by
+  rfl
+
 /-- Algebraic identity for `1 - ‖mobius a z‖²`. -/
 theorem mobius_denom_sub_num (a z : ℂ) :
     Complex.normSq (1 - conj a * z) - Complex.normSq (z - a) = diskGap a * diskGap z := by
