@@ -1,7 +1,7 @@
 ---
 id: GE-S6-nofocal
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · overleaf/sections/06-conclusion.tex:7-7 · paper/sections/01-introduction.tex:119-123 · paper/sections/06-conclusion.tex:100-106"
 package: special
 statement_inputs: [GE-D1-orbitLaw, GE-D1-liouville, GE-D4-chi, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D1-orbit, GE-D1-reverse, GE-D1-sym]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.noFocalApproximation
 lean_module: GrassmannianYangyang.Frozen.Paper.NoFocalApproximation
+lean_fingerprint: n1:00000000fd1af32c
 ---
 
 # GE-S6-nofocal: Single-orbit approximation without focal points
