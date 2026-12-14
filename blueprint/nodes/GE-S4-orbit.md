@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.orbitalCurrent
+lean_module: GrassmannianYangyang.Frozen.Paper.OrbitalCurrent
 ---
 
 # GE-S4-orbit: Orbital current identification
@@ -50,7 +52,7 @@ Use [GE-S4-radon](GE-S4-radon.md), [GE-S4-axes](GE-S4-axes.md), [GE-S4-hyp](GE-S
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate uses the class current graph on a marked orbit in the same disk as the endpoint graph. It scales the equal mixture of the full-period orbital probability and its reversal by the marked period, giving the full time measure including repeated traversals.
 
 ## Open issues
 
