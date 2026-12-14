@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.uniformHyperbolicTracking
 lean_module: GrassmannianYangyang.Frozen.Paper.UniformHyperbolicTracking
+provider_target: GrassmannianYangyang.Provider.uniformHyperbolicTracking
+provider_module: GrassmannianYangyang.Provider.Paper.UniformHyperbolicTracking
+layer: paper
 lean_fingerprint: n1:0000000003eb1283
 ---
 
@@ -90,7 +93,7 @@ Candidate `GrassmannianYangyang.uniformHyperbolicTracking` uses a fixed auxiliar
 
 - [filled] Step 2 derives the hyperbolicity constant and geodesic parametrizations from the explicit disk distance. No ray or whole-line tracking is assumed in the compact-segment Morse input.
 - [filled] Steps 3–6 justify attained matches, compactness of both matching parameters, exact retention of the constant and ordered, distinct endpoints.
-- [note] Two reusable proof contracts may merit internal children before the sketch. Step 1 needs uniform comparison of the lifted distances, and Step 2 needs the explicit isometric disk geodesic family and Gromov-product bound. Both can be proved within this package.
+- [filled] The provider combines the frozen uniform comparison, explicit disk geometry and compactness exhaustion. It obtains exact compact Morse matches by attainment of the distance to a compact set in both matching directions.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_db0dc52b99e9 | scope: statement | verdict: pass | campaign/reviews/currents-lifted-endpoints-statement-v1.md
