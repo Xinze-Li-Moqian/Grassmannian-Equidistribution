@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.transverseDisintegration
 lean_module: GrassmannianYangyang.Frozen.Paper.TransverseDisintegration
+provider_target: GrassmannianYangyang.Provider.transverseDisintegration
+provider_module: GrassmannianYangyang.Provider.Paper.TransverseDisintegration
+layer: paper
 lean_fingerprint: n1:000000005f1cbd01
 ---
 
@@ -70,7 +73,11 @@ u$ on the inverse image of an arbitrary centered Borel set times $[0,1)$ and use
 
 ## Lean correspondence
 
-The candidate expresses freeness and properness through the equality at time zero and the uniform visit-time bound for compact base sets. The two lift witnesses use the first and second projections of the frozen endpoint graph. The transverse uniqueness clause uses the same earliest closest point convention on all actual oriented lines. The deck clause uses translation followed by recentering before applying measure invariance.
+The provider proves the frozen statement without a dimension or curvature-sign hypothesis. It uses the pinned exponential-covering and distance-to-norm results underlying GE-S4-min to get both freeness and a uniform bound on compact visits. The same surjective exponential, applied to two distinct points of the lifted disk, gives a nonzero tangent vector for the default unit vector used off the centered path range.
+
+The general covering and measure arguments are in `GrassmannianYangyang.Library.Measures.CoveringFlowDisintegration`. Step 1 is the countable disjoint-sheet construction and the open-sheet uniqueness and invariance identities. Steps 2–3 lift the flow by covering homotopy, form its continuous phase-to-path map by currying, and prove injectivity using the base velocity at time zero. The first-minimum proof uses upper semicontinuity of the infimum over all times and over a closed past half-line. Compact sublevels give attainment on both sets. The measurable section consists of the phases whose first minimizing time is zero.
+
+Step 4 applies additive Haar uniqueness to the time slices restricted to the compact exhaustion and then sums on its disjoint pieces. The map from a centered phase and a time to the evaluated lifted phase is a measurable embedding. This gives the exact product identity in the frozen endpoint-current predicate and recovers the unique transverse law by testing the unit time interval. Step 5 uses the invariance of the lifted phase law under each conjugated deck homeomorphism. In centered coordinates, it preserves the transverse marginal because the time sections of a rectangle are translates of the unit interval. Outside the centered path range the construction uses a fixed centered path via the measurable inverse extension. The oriented transverse construction uses flow invariance. The frozen statement also assumes reversal invariance.
 
 ## Open issues
 
