@@ -14,6 +14,9 @@ ml: [GrassmannianEquidistribution.Microlocal.SolvesAnalyticTransport.characteris
 lean_target: GrassmannianYangyang.characteristic
 lean_module: GrassmannianYangyang.Frozen.Paper.Characteristic
 lean_fingerprint: n1:00000000acfc4360
+provider_target: GrassmannianYangyang.Provider.characteristic
+provider_module: GrassmannianYangyang.Provider.Paper.Characteristic
+layer: paper
 ---
 
 # GE-S2-WF-X: Transport characteristic set
@@ -54,10 +57,9 @@ Justification: For r≥1 iterate L times. The order-m estimate on e T^L b_N cost
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+The provider adapts the direct Fourier estimate from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/VectorField.lean` at `836d63c`. It localizes the weak equation, constructs an inverse symbol on a cone, iterates the transport identity and uses the resulting cutoff sequence to exclude a noncharacteristic covector from the project's analytic wavefront set.
 
-- Import `GrassmannianEquidistribution.Microlocal.inner_eq_zero_of_analytic_vector_field` from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/VectorField.lean:159` at `836d63c`.
-- Import `GrassmannianEquidistribution.Microlocal.SolvesAnalyticTransport.characteristic` from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/VectorField.lean:181` at `836d63c`.
+- The original source declarations are `GrassmannianEquidistribution.Microlocal.inner_eq_zero_of_analytic_vector_field` and `GrassmannianEquidistribution.Microlocal.SolvesAnalyticTransport.characteristic`.
 
 ## Open issues
 
