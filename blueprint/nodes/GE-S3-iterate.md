@@ -1,7 +1,7 @@
 ---
 id: GE-S3-iterate
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · paper/sections/02-preliminaries.tex:199-213"
 package: cycles
 statement_inputs: [GE-D2-jet]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.annularIteration
 lean_module: GrassmannianYangyang.Frozen.Paper.AnnularIteration
+lean_fingerprint: n1:00000000aa07d090
 ---
 
 # GE-S3-iterate: Uniform control of all prefixes
