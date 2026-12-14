@@ -1,7 +1,7 @@
 ---
 id: GE-L2.5
 kind: lemma
-status: audited
+status: accepted
 source: "§2 lem:jacobi-transport (overleaf/sections/02-preliminaries.tex:120) · overleaf/sections/02-preliminaries.tex:120-136 · paper/sections/02-preliminaries.tex:74-87 · paper/sections/03-conjugate-points.tex:52-58"
 package: jacobi
 statement_inputs: [GE-D1-flow, GE-D2-index, GE-D1-angle, GE-D1-metric, GE-D1-sphere]
@@ -17,7 +17,6 @@ lean_fingerprint: n1:0000000019fd6da7
 provider_target: GrassmannianYangyang.Provider.jacobiCotangentTransport
 provider_module: GrassmannianYangyang.Provider.Paper.JacobiCotangentTransport
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-L2.5: Lemma 2.5 · Cotangent transport

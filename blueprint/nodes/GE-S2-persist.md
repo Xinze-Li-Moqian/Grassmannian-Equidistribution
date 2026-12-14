@@ -1,7 +1,7 @@
 ---
 id: GE-S2-persist
 kind: step
-status: audited
+status: accepted
 source: "§2 lem:index-criterion (overleaf/sections/02-preliminaries.tex:90) · overleaf/sections/02-preliminaries.tex:90-97 · paper/sections/02-preliminaries.tex:56-60"
 package: jacobi
 statement_inputs: [GE-D2-index, GE-D2-radial, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-reverse]
@@ -17,7 +17,6 @@ lean_fingerprint: n1:00000000c5eabb9e
 provider_target: GrassmannianYangyang.Provider.normalIndexPersistence
 provider_module: GrassmannianYangyang.Provider.Paper.NormalIndexPersistence
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-S2-persist: Fixed-test persistence and transport

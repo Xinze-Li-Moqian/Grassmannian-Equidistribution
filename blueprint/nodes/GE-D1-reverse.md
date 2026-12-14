@@ -1,7 +1,7 @@
 ---
 id: GE-D1-reverse
 kind: definition
-status: audited
+status: accepted
 source: "§1 sec:intro (overleaf/sections/01-introduction.tex:1) · overleaf/sections/01-introduction.tex:75-76 · paper/sections/01-introduction.tex:139-140"
 package: geometry
 statement_inputs: [GE-D1-sphere, GE-D1-metric]
@@ -16,7 +16,6 @@ lean_target: GrassmannianYangyang.reversal
 lean_module: GrassmannianYangyang.Frozen.Geometry.Reversal
 lean_fingerprint: n1:00000000504ba6f7:00000000a3f60086
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-D1-reverse: Velocity reversal
