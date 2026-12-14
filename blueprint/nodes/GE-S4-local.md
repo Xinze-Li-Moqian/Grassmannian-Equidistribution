@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.localLiftConvergence
 lean_module: GrassmannianYangyang.Frozen.Paper.LocalLiftConvergence
+provider_target: GrassmannianYangyang.Provider.localLiftConvergence
+provider_module: GrassmannianYangyang.Provider.Paper.LocalLiftConvergence
+layer: paper
 lean_fingerprint: n1:00000000262d7183
 ---
 
@@ -57,6 +60,8 @@ Justification: Continuity and the common compact support give integrability for 
 ## Lean correspondence
 
 The candidate uses the local-lift projection of the endpoint graph, then transports the lifted measures by the radial identification on the sphere coordinate. The three conclusions give convergence on fixed compactly supported tests, uniform bounds on each compact set, and convergence of uniformly varying tests on a common compact support.
+
+The provider uses incidence and the sheet pushforward identities to turn each compactly supported piece into a continuous test downstairs. The same finite sheet cover bounds the lift masses, and the estimate for the integral of the difference yields the varying-test conclusion.
 
 ## Open issues
 
