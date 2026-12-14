@@ -36,29 +36,27 @@ See [GE-D2-jet](GE-D2-jet.md).
 
 ## Proof
 
-Outline. Choose the one-step constant C on the enlargement. The first exiting step would have radial displacement from the start at most jCq^(−3/2), smaller than the margin. Every derivative product of length ≤q is bounded by exp(|b|+C). The value error obeys eⱼ₊₁=Aeⱼ+rⱼ with A the constant shear and ‖rⱼ‖≤Cq^(−3/2). For derivative error replace rⱼ by Dr at the current point times the prefix derivative. Summing gives O(jq^(−3/2)) for both errors.
+Outline. Control the iterates of any prescribed lift by first identifying it with the lift from [GE-S3-scale](GE-S3-scale.md) on the interior of the enlarged strip (paper/sections/02-preliminaries.tex:199–213). Adapt `Elliptic.twist_estimate` and `uniform_iteration` with explicit bounds on the affine shear and derivative errors.
 
-Reference argument (paper/sections/02-preliminaries.tex:199–213).
+### Step 1: Choose a common threshold independent of the lift
 
-~~~tex
-Start with $s\in J=[\pi/|b|,5\pi/|b|]$ and take the estimate on a
-slightly larger compact interval in $(0,\infty)$. Up to a first
-exit and for at most $q$ steps, the total change of $s$ is bounded
-by $Cq^{-1/2}$, precluding exit for large $q$. On the starting strip,
-\[
- (\Theta,S)=\Phi_q^q(\theta,s)
-     =(\theta+q\alpha+bs,s)+O_{C^1}(q^{-1/2}).
-\]
-In fact the affine part has constant derivative
-$A=\left(\begin{smallmatrix}1&b/q\\0&1\end{smallmatrix}\right)$.
-Products of up to $q$ step derivatives and the corresponding powers
-of $A$ have norm at most $(1+C/q)^q$. Summing the step errors
-transported by powers of $A$ gives the bound on values. Telescoping
-the derivative product against $A^q$ gives the same bound on
-derivatives.
-~~~
+Justification: Write J=[π/|b|,5π/|b|] and J⁺=[π/(2|b|),6π/|b|]. The distance from J to the complement of the interior of J⁺ is d=π/(2|b|)>0. Apply [GE-S3-scale](GE-S3-scale.md) on J⁺. For all sufficiently large q≥1 there is a lift G₀ with value and derivative errors at most η=C₀/(q√q) relative to H(θ,s)=(θ+a+bs/q,s). Increase the threshold so qη<d. Only now take an arbitrary lift G satisfying the frozen conditions.
 
-Use [GE-S3-scale](GE-S3-scale.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:199-213.
+### Step 2: Transfer the estimate to every allowed branch
+
+Justification: At each point of the strip both images have positive second coordinate and the same polar chart image. Its squared norm determines the second coordinate because q>0. Dividing out the common positive radius gives equality of angular exponentials. Both angles lie strictly between θ+a−π and θ+a+π, so their difference is a multiple of 2π of absolute value less than 2π and hence zero. Thus G=G₀ on the strip. At every interior point the germs coincide, giving the derivative estimate there without a boundary differentiability argument.
+
+### Step 3: Keep all prefixes inside the open enlargement
+
+Justification: Starting at p with second coordinate s∈J put pⱼ=G^[j](p). Inductively |(pⱼ)₂−s|≤jη for j≤q. This is zero initially. At each stage jη≤qη<d places pⱼ strictly inside the strip, where the next radial displacement is at most η because H preserves s. This proves the induction and guarantees that the chain rule applies at every prefix. Repeated application of the lift equality also identifies the chart images with the corresponding F iterates.
+
+### Step 4: Bound the matrix products uniformly
+
+Justification: Let A=DH=[[1,b/q],[0,1]]. In the product maximum norm ‖A‖≤1+|b|/q. For j≤q the powers Aʲ and the derivatives Bⱼ=D(G^[j])(p) have norms at most M=exp(|b|+C₀). Indeed B₀=Id and Bⱼ₊₁=DG(pⱼ)Bⱼ with factor norm ≤1+|b|/q+η. Use (1+x)^j≤exp(jx) and qη≤C₀.
+
+### Step 5: Sum the two recurrences
+
+Justification: Write R=G−H. The value errors eⱼ=pⱼ−H^[j](p) and derivative errors Dⱼ=Bⱼ−Aʲ vanish initially. Affineness gives eⱼ₊₁=Aeⱼ+R(pⱼ) and Dⱼ₊₁=ADⱼ+DR(pⱼ)Bⱼ. Expanding the sums bounds their norms by jMη and jM²η respectively. At j=q the model is (θ+qa+bs,s) with derivative A^q. The sum of errors is at most C₀(M+M²)/√q, with a positive constant independent of p, q and the chosen lift.
 
 ## Lean correspondence
 
