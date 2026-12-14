@@ -1,7 +1,7 @@
 ---
 id: GE-S1-nonpositive
 kind: step
-status: formalized
+status: accepted
 source: "paper/sections/01-introduction.tex:102-113"
 package: special
 statement_inputs: [GE-D1-admissible, GE-D4-chi, GE-D1-projected, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D1-orbit, GE-D1-line, GE-D1-lines, GE-D1-law, GE-D1-normal, GE-D1-liouville]
@@ -76,3 +76,4 @@ The provider applies the line-projection conclusion of `GrassmannianYangyang.pro
 ## Review log
 - 2026-12-14 | reviewer: ctx_9540dcaf6b52 | scope: statement | verdict: pass | campaign/reviews/special-rigidity-statement-v1.md
 - 2026-12-14 | reviewer: ctx_6ebe638ff15a | scope: expansion | verdict: pass | campaign/reviews/special-research-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_21857b571dcd | scope: acceptance | verdict: pass | campaign/reviews/special-nonpositive-acceptance-v1.md
