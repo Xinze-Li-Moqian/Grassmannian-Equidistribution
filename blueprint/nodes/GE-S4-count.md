@@ -75,3 +75,4 @@ None at statement level. The proof obligations above remain.
 ## Review log
 - 2026-12-13 | reviewer: ctx_1fb1504e6d65 | scope: statement | verdict: pass | campaign/reviews/currents-crossings-and-lifts-statement-v1.md
 - 2026-12-13 | reviewer: ctx_373ec3301142 | scope: expansion | verdict: pass | campaign/reviews/currents-cutoff-and-crossing-count-expansion.md
+- 2026-12-14 | reviewer: ctx_aab93ff7210e | scope: acceptance | verdict: pass | campaign/reviews/lead2-count-acceptance-v1.md
