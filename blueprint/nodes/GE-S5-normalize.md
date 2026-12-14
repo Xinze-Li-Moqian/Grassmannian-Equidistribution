@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.normalizeWeightedOrbits
+lean_module: GrassmannianYangyang.Frozen.Paper.NormalizeWeightedOrbits
 ---
 
 # GE-S5-normalize: Remove the positive weights
@@ -48,7 +50,7 @@ Use [GE-S5-limit](GE-S5-limit.md) for this implication. The detailed argument is
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Statement candidate `GrassmannianYangyang.normalizeWeightedOrbits` in `GrassmannianYangyang.Frozen.Paper.NormalizeWeightedOrbits`, aligning with frozen `GE-D4-mass` (`unnormalizedLiouville : FiniteMeasure (UnitSphere g)`), `GE-S2-weak`/`GE-L2.1` (`FiniteMeasure` weak convergence), and `GE-P5.3` (`referenceOrbit`). The weighted symmetrized orbital measure $w_n \nu_{a_n} = w_n (a_n).\mathrm{period} \cdot \eta_{a_n}$ is pushed forward by `radial (h n) r` in `FiniteMeasure (UnitSphere r)`.
 
 ## Open issues
 

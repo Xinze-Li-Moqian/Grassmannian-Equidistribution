@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.residualApproximation
 lean_module: GrassmannianYangyang.Frozen.Paper.ResidualApproximation
 lean_fingerprint: n1:00000000f8b0a8de
+provider_target: GrassmannianYangyang.Provider.residualApproximation
+provider_module: GrassmannianYangyang.Provider.Paper.ResidualApproximation
+layer: paper
 ---
 
 # GE-S5-residual: Open dense weak approximation sets for χ<0
@@ -82,7 +85,7 @@ where the lower bound comes from `hz`. Since $\frac{1}{n+1} \to 0$ as $n \to \in
 
 ## Lean correspondence
 
-Reduction. The remaining manuscript premises are open.
+Frozen declaration `GrassmannianYangyang.residualApproximation` in `GrassmannianYangyang.Frozen.Paper.ResidualApproximation` sketched by provider `GrassmannianYangyang.Provider.residualApproximation` in `GrassmannianYangyang.Provider.Paper.ResidualApproximation` (`layer: paper`), using only the frozen declarations of `GE-S2-cont` (`weakContinuityMeasures`), `GE-S5-move` (`orbitPersistence`), and `GE-P5.3` (`proposition53`). Frozen stub remains `by sorry` until `GE-P5.3` and `GE-S5-move` are formalized.
 
 - Adapt `GrassmannianEquidistribution.residual_individual_of_selection` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Residual.lean:40` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.theorem14_of_selection` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Proof.lean:31` at `836d63c`.
