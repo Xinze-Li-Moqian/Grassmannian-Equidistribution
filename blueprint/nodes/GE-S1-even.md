@@ -1,7 +1,7 @@
 ---
 id: GE-S1-even
 kind: step
-status: formalized
+status: accepted
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/01-introduction.tex:83-91"
 package: main
 statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-line, GE-D1-law, GE-D1-sym, GE-D1-liouville, GE-D1-sphere, GE-D1-lines, GE-D1-reverse]
