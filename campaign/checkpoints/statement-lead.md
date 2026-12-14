@@ -1,26 +1,38 @@
 # Statement lead checkpoint · 2026-12-13
 
-Paused by owner via msg_0aba7cbd58dd. Resume only on a new owner instruction. The session stays open. Task `task_318e86c786c2`, dispatch `ctx_8faa6c2760cb`, child Run `run_539726ab26c3`. Follow the delegation in `campaign/briefs/coordinator-assistant-freeze-candidates.md`. Intake handles publication and freezing. All claims released. Density handed over with all 16 statements frozen.
+Resumed by owner in msg_353bfae58a27. Task `task_318e86c786c2`, dispatch `ctx_8faa6c2760cb`, child Run `run_539726ab26c3`. Intake publishes results and freezes. Angular (including a16 and the GE-S4-max patch) and density now belong to their leads. The shared statement cap is two under msg_fabc8602473d.
 
-## Reviews
+## Completed after resumption
 
-At pause 15 settled reviewers had recorded final results and were released. The four support-gap nodes and three Fourier wavefront nodes passed and their report hashes were verified. The already launched cycles-bridges-statement-v1 reviewer `ctx_7b1d96c37203` at `81279de0f` covers GE-L3-local and GE-S3-action. Intake can integrate it when complete. Check for its final verdicts and release record on resume.
+- Both cycles reviews passed, as did all eight analytic statements and all four Fourier rules. The owner postponed the transitive ModeDensity change. Leave the seven affected Fourier modules alone.
+- a17 removed the Euler assumption. GE-S5-iterate passed v2, GE-S5-prime passed v3 at a5c2c3a23 with the trace inlined. GE-S5-self passed the local checks under a18. No active child tasks or claims at this checkpoint.
+- Section import removal under msg_2726b6a9ccb9 is complete for all twelve assigned files. Per-file evidence was sent to coordination and intake. The shared library ports are e1a018279 and cab4d4b95. The next CRC milestone handles the provider re-audits.
 
-The following committed batches passed local checks and have no review launch yet. Recheck package ownership, dependency status, current interfaces, independence and shared capacity before launching.
+## Queue
+
+The following committed candidates passed local checks and await capacity. Recheck ownership, status and inputs before launch. Keep per-node independence.
 
 | Review | Candidate | Nodes |
 | --- | --- | --- |
-| analytic-wavefront-statement-v1 | `9eb5c7b3bfacee9c704822819e3acb6a9ad161fc` | GE-S3-cut GE-S3-saturate GE-S3-clear GE-S3-positive GE-L3.3 GE-S3-continue GE-S3-cone GE-S3-realize |
-| cycles-estimates-statement-v1 | `0fd3d2b58819f4e6d3365840d9921275ad608fb0` | GE-S3-trace GE-S3-scale GE-S3-iterate GE-S3-resonance |
-| fourier-rules-statement-v1 | `c1c8370b8874ab1f02bfc048db9b26c1215e01c4` | GE-L2.9 GE-L2.7 GE-S2-Fourier GE-S2-gap |
 | main-pair-statement-v1 | `4ea654120` | GE-S1-curves GE-S1-smooth |
+| literature-commutator-statement-v1 | `ae19a433d3b7939a3e23cb35ec1c365b920bf9c3` | GE-X-blpSzego |
+| geodesics-self-statement-v1 | `9b09de795b1cdaac031e9017b31869d1b1a69c2d` | GE-S5-self |
 | main-directions-statement-v1 | `b819780773ead7df1d55457a357bc174479ca1bc` | GE-S1-even GE-S1-frame GE-S1-disk |
 | closing-marks-statement-v1 | `997c3295463230caffdde79d77a37f93a2f07619` | GE-S1-approx GE-S1-directions GE-S1-jet GE-S1-pullback |
 
-## Remaining work on resume
+The only remaining proposed interfaces are a41 (msg_658923b6af14), two geodesics steps and thirteen special nodes outside the Theorem 1.1 closure. Wait for the decision before touching them.
 
-- Check decisions a16, a17 and a18 before editing. Do not implement approvals during the pause.
-- a16 covers GE-S4-short, GE-S4-first and GE-S4-fatou. GE-S4-max passed all local checks and is parked for this batch. GE-P4.3 still depends on GE-D4-L in currents.
-- a17 covers GE-S5-prime and GE-S5-iterate. Their v1 review failed because the extra Euler assumption prevents use by GE-L5.2. Revise and re-review only after approval.
-- a18 covers GE-S5-self. Build and lint passed but the statement check requires a direct GE-D1-sphere input.
-- The two unfinished candidates were removed from the shared checkout. Local recovery files live in `.git/statement-ctx_8faa6c2760cb/`. Both node patches include the corresponding module and passed git apply --check. Reclaim each node before restoring, then rerun checks. That directory also holds the six unlaunched briefs, candidate lists and proposed metadata. No pending patch is a published candidate.
+## Build and import evidence
+
+- Provider.Paper.ClosedGraph 31b6e297e042901292f775a726a75a6019f7ffec build PASS, grep 0 in 33 files.
+- Provider.Paper.Disintegration 7bbceb82f50c31e8248cae0a8858c36ff7db2f7d build PASS, grep 0 in 25 files.
+- Provider.Paper.Lemma21 57cebae80abc9d7726e9ab404622f5f1b39ac6ee build PASS, grep 0 in 65 files.
+- Provider.Paper.LiouvilleAdmissible 57cebae80abc9d7726e9ab404622f5f1b39ac6ee build PASS, grep 0 in 43 files.
+- Provider.Paper.OrientationDoubleCover 72eea3a2adc86ee31675bd7dd7c2616fdbe74de9 build PASS, grep 0 in 37 files.
+- Provider.Paper.SheetLift 72eea3a2adc86ee31675bd7dd7c2616fdbe74de9 build PASS, grep 0 in 35 files.
+- Provider.Paper.WeakContinuity 9cff7096fb54999ff64a34b2cd7ff37e5508d2ee build PASS, grep 0 in 34 files.
+- Provider.Paper.WeakLimits 31b6e297e042901292f775a726a75a6019f7ffec build PASS, grep 0 in 20 files.
+- Provider.Paper.ConjugateDirectionIffNegativeIndex 832fb4b7286b52cef6414f1035da2b1a68f0a851 build PASS, grep 0 in 27 files.
+- Provider.Paper.NormalIndexPersistence 832fb4b7286b52cef6414f1035da2b1a68f0a851 build PASS, grep 0 in 25 files.
+- Drafts.Geodesics 767517f5cf09c6bd2af780736c5d5512e3917133 build PASS, grep 0 in 50 files.
+- Frozen.Paper.PrimeHyperbolic a5c2c3a23ddacd5f3d2a6957cba40215cf275a33 build PASS, grep 0 in 24 files.
