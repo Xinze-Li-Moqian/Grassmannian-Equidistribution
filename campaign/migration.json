@@ -217,7 +217,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.CommonCutoffs": {
-   "commit": null,
+   "commit": "966c46cb77f7e7a9265dcd91a4607c12c241b33d",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Pullback"
    ],
@@ -225,8 +225,8 @@
    "holder": "Lead 6",
    "id": "MIG-170",
    "lines": 76,
-   "since": "2026-12-14T17:08:54+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:09:15+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.CutoffDistribution": {
    "commit": "e8d4ef0ca9daabe430aa7a19bd9bfa542a75a4a9",
@@ -1008,11 +1008,11 @@
     "GrassmannianEquidistribution.Dynamics.StableManifold.BranchCoordinates"
    ],
    "depth": 6,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-172",
    "lines": 84,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:09:07+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Bounds": {
    "commit": null,
