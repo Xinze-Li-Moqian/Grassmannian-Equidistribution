@@ -1,7 +1,7 @@
 ---
 id: GE-S4-linked
 kind: step
-status: statement-frozen
+status: formalized
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:91-102"
 package: currents
 statement_inputs: [GE-D4-intersection, GE-D1-region, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-reverse, GE-D1-sphere, GE-D4-current]

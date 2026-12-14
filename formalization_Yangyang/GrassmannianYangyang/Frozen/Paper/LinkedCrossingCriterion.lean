@@ -8,6 +8,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.LinkedCrossingCriterion
 
 public noncomputable section
 
@@ -56,6 +57,6 @@ theorem linkedCrossingCriterion
             ∀ s t : ℝ, c s = d t →
               geodesicFlow g s v ≠ geodesicFlow g t w ∧
                 geodesicFlow g s v ≠ reversal g (geodesicFlow g t w) :=
-  by sorry
+  Provider.linkedCrossingCriterion o g h hg
 
 end GrassmannianYangyang
