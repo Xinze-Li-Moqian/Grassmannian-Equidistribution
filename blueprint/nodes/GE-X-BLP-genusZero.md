@@ -4,7 +4,7 @@ kind: theorem
 status: statement-specified
 source: "Bohr–Lefeuvre–Paternain, Lemma 2.2(i), p. 9, arXiv:2301.07391v3"
 package: literature
-statement_inputs: []
+statement_inputs: [GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D2-mode, GE-D4-chi]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalBLPGenusZero
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalBLPGenusZero
 ---
 
 # GE-X-BLP-genusZero: Bohr–Lefeuvre–Paternain, Lemma 2.2(i), p. 9
@@ -27,7 +29,7 @@ external: true
 
 ## Conventions
 
-Only part (i) is quoted. The positive part is $a_+=\max(a,0)$. The domain consists of smooth sections of the degree $k$ bundle.
+Only part (i) is quoted. The positive part is $a_+=\max(a,0)$. The domain consists of smooth sections of $\Omega_k = \ker(V-ik)$, isomorphic to $\kappa^{\otimes k}$ (fibre degree $k$).
 
 The quotation normalizes mathematical typography and line breaks. Checked PDF SHA-256 `897afa2d1b5176f5194d1662d98d43592178cf92311795536bd84e382e2cb774`.
 
@@ -37,14 +39,17 @@ The quotation normalizes mathematical typography and line breaks. Checked PDF SH
 
 ## Proof
 
-Outline. External literature obligation. Verify the quoted scope before registration.
+External literature input. The owner checked the quoted statement in msg_fec860923d5f.
 
 ## Lean correspondence
 
-No registered signature yet.
+`GrassmannianYangyang.externalBLPGenusZero`
+
+The two complex kernels are submodules of functions on the unit bundle. Membership imposes smoothness and the vertical eigenvalue $ik$. With horizontal derivative $[V,X]$, the raising sign is minus and the lowering sign is plus. A basis indexed by $\mathrm{Fin}(a.\mathrm{toNat})$ expresses finite dimension $a_+$ even when the kernel is zero.
 
 ## Open issues
 
-Pending citation check before freeze.
+
 
 ## Review log
+- 2026-12-14 | reviewer: owner | scope: statement | verdict: pass | msg_fec860923d5f (owner citation check, b4fe7d272)
