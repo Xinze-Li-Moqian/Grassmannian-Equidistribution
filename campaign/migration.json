@@ -623,7 +623,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.AnalyticBox": {
-   "commit": null,
+   "commit": "3330bb8d5152e30287182436a14245b497248ff0",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.FlowBoxDerivative",
     "GrassmannianEquidistribution.Dynamics.Flow.TransverseSection"
@@ -632,8 +632,8 @@
    "holder": "Statement lead",
    "id": "MIG-100",
    "lines": 73,
-   "since": "2026-12-14T16:53:09+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:53:23+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.AnalyticMotion": {
    "commit": null,
@@ -756,11 +756,11 @@
     "GrassmannianEquidistribution.Dynamics.Flow.CoveringTube"
    ],
    "depth": 2,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-101",
    "lines": 99,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:53:15+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.LiftRegular": {
    "commit": null,
