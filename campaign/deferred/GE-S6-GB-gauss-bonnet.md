@@ -26,3 +26,23 @@ the manifold. Closing the Euler-class cache dependencies is a substantial job.
 A fourth bridge found during preparation: universes. The two Euler-class
 endpoint theorems are stated in universe 0, but the frozen declaration is
 universe-polymorphic, so a universe transport (or lowering) is needed.
+
+## Implementation notes
+
+- Obtain smoothness of the tangent quarter-turn from
+  `contMDiff_rightAngleRotation` and `contMDiffOn_hom_of_localFrame`.
+  For parallelism, `IsMetricCompatible.inner_hom_eq_neg` supplies skew-adjointness
+  of the derivative and `hom_apply` supplies the differentiated square identity.
+- Use `sectionalCurvature_eq_of_orthonormal` and `lineCurvatureForm_apply_eq`
+  to identify the Hermitian curvature form with `−(Scal/2) · vol`.
+  The Riemannian volume integration bridge then gives the Bochner integral
+  in the frozen theorem.
+- Pull the metric back to the canonical orientation cover. Use
+  `scalarCurvature_pullback_of_isInvertible` for the integrand,
+  `IsQuotientCoveringMap.integral_comp_riemannianVolume` for its integral,
+  and `eulerChar_eq_mul_of_isCoveringMap` for the Euler characteristic.
+- For universe transport, first identify the two-dimensional model with the
+  standard real plane. Use the `ChartedSpace.small_of_lindelof` and
+  `Shrink.homeomorph` pattern from the pinned genus proof. Transport the
+  metric integral along the resulting diffeomorphism in addition to the
+  Euler characteristic.
