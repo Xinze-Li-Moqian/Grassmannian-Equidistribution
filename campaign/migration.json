@@ -2157,14 +2157,14 @@
    "state": "taken"
   },
   "GrassmannianEquidistribution.MeasureTheory.Measure.Disintegration": {
-   "commit": null,
+   "commit": "aa860243d50a198215b6f1b47670daf381579cde",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-049",
    "lines": 85,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:42:59+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.MeasureTheory.Measure.Mixture": {
    "commit": null,
