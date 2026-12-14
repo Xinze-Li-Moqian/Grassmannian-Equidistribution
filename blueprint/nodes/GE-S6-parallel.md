@@ -65,3 +65,4 @@ The provider separates the probabilities using full support of Liouville. The tw
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_b81aa6c7ee1f | scope: statement | verdict: pass | campaign/reviews/special-leaves-statement-v1.md
+- 2026-12-14 | reviewer: ctx_56738767d88d | scope: acceptance | verdict: pass | campaign/reviews/lead1-parallel-law-acceptance-v1.md
