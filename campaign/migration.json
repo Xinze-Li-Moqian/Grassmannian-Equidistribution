@@ -125,7 +125,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.DerivativeCutoff": {
-   "commit": null,
+   "commit": "df14564b4931ae778decd12eff84cb7824ba466e",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.CutoffSequence",
     "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.Mollification"
@@ -134,8 +134,8 @@
    "holder": "Lead 6",
    "id": "MIG-059",
    "lines": 158,
-   "since": "2026-12-14T16:44:11+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:44:35+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.Mollification": {
    "commit": "4a935da1f20806d8418b4ffb304e9910d1f8b0ec",
@@ -163,11 +163,11 @@
     "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.CutoffSequence"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-060",
    "lines": 54,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:44:34+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.Transport": {
    "commit": "7c2605f7d067898b14d7cc5b21748590aa5b827b",
