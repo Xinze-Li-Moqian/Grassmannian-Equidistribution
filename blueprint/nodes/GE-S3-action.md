@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.zeroMeanDisplacement
 lean_module: GrassmannianYangyang.Frozen.Paper.ZeroMeanDisplacement
 lean_fingerprint: n1:0000000058beb428
+provider_target: GrassmannianYangyang.Provider.zeroMeanDisplacement
+provider_module: GrassmannianYangyang.Provider.Paper.ZeroMeanDisplacement
+layer: paper
 ---
 
 # GE-S3-action: Radial displacement has a periodic primitive
@@ -54,11 +57,12 @@ Justification: Write S(t)=(G^[q]p(t)).2. The graph gives final angle t+2πm. The
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Native provider proof in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ZeroMeanDisplacement.lean` (`GrassmannianYangyang.Provider.zeroMeanDisplacement`), importing only `GrassmannianYangyang.Frozen.Paper.GenericJets`, `GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers`, `GrassmannianYangyang.Frozen.Paper.AnnularIteration` (`GE-S3-iterate`), and standard Mathlib calculus/integral modules (no `Paper.Section03.*`, `Analysis.Calculus.AreaPrimitive`, or `Dynamics.Iteration.Action` imports).
 
-- Import `GrassmannianEquidistribution.Elliptic.disk_primitive` from `formalization/GrassmannianEquidistribution/Analysis/Calculus/AreaPrimitive.lean:51` at `836d63c`.
-- Import `GrassmannianEquidistribution.Elliptic.action_iterate` from `formalization/GrassmannianEquidistribution/Dynamics/Iteration/Action.lean:28` at `836d63c`.
-- Import `GrassmannianEquidistribution.Elliptic.action_derivative` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Action.lean:40` at `836d63c`.
+- Step 1 (uniform disk containment and smoothness of prefixes): obtains a ball `Metric.ball (0 : ℂ) R ⊆ D`, combines `GrassmannianYangyang.annularIteration` with `12 * Real.pi / (q * |b|) < R ^ 2`, and proves inductively that every prefix `G^[j] (t, h t)` (`j ≤ q`) maps under the polar chart to `F^[j] (chart q (t, h t))` inside `Metric.ball (0 : ℂ) R` with `ContDiffAt ℝ ∞ (G^[j]) (t, h t)`.
+- Step 2 (area primitive across zero): proves that a real-linear map scales `Orientation.areaForm'` (for `Complex.orientation`) by `ContinuousLinearMap.det`, establishes symmetry of the Fréchet derivative of the pullback defect via `ContDiffAt.isSymmSndFDerivAt`, and constructs the single-valued disk primitive `A₀` via `Convex.exists_forall_hasFDerivAt_of_fderiv_symmetric`.
+- Step 3 (telescoping along the iterate): proves inductively that `y ↦ ∑ j ∈ Finset.range n, A₀ (F^[j] y)` is a primitive of the `n`-fold area defect at every point whose first `n` prefixes stay in `Metric.ball (0 : ℂ) R`.
+- Step 4 (derivative evaluation and integration): sets `H t = ((q : ℝ) / 2) * ∑ j ∈ Finset.range q, A₀ (F^[j] (chart q (t, h t)))`, evaluates `HasDerivAt H ((G^[q] (t, h t)).2 - h t) t` by cancelling the radial velocity term in `Orientation.areaForm'`, verifies `H (2 * Real.pi) = H 0` from `Function.Periodic h (2 * Real.pi)` and `Complex.exp_two_pi_mul_I`, and integrates via `intervalIntegral.integral_eq_sub_of_hasDerivAt`.
 
 ## Open issues
 
