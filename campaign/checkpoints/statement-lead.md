@@ -8,8 +8,8 @@ Owner decisions msg_40e36cc75485 and msg_04393c89db27 supersede the earlier impo
 
 ## Current work
 
-All lead-less closure candidates have been submitted for independent review. GE-S1-curves and GE-S1-smooth launched on 4ea654120 in main-pair-statement-v1, dispatch ctx_50421e8a8b40. All preceding reviewers settled. GE-S5-iterate passed v2 and GE-S5-prime passed v3 at a5c2c3a23.
+All 75 in-scope nodes of the Theorem 1.1 closure have passing statement reviews. At handoff 73 were frozen, and intake had the last two main verdicts. GE-S1-smooth passed main-pair-statement-v1. GE-S1-curves passed main-curves-statement-v2 at a40617dc2 after the two directions were stated separately. The report hash matches the reviewer result. GE-S5-iterate passed v2 and GE-S5-prime passed v3 at a5c2c3a23. No claims or outstanding reviewer tasks remain.
 
 ## Library compatibility
 
-The earlier committed ports remain. Commit 86faadb1e8 moves their 61 declarations into `GrassmannianYangyang.Library.Measures` and `GrassmannianYangyang.Library.Jacobi`. All 15 library modules and nine direct providers rebuilt. The 40 imports from the failing density probe run-94847-1797216849197 loaded successfully. A second Lean probe loaded all 24 changed modules together with the original Section modules and resolved each of the 61 new names.
+The earlier committed ports remain. Commit 86faadb1e8 moves their 61 declarations into `GrassmannianYangyang.Library.Measures` and `GrassmannianYangyang.Library.Jacobi`. All 15 library modules and nine direct providers rebuilt. The full previously failing density probe run-94847-1797216849197 succeeded in an isolated output directory. A second Lean probe loaded all 24 changed modules together with the original Section modules and resolved each of the 61 new names.
