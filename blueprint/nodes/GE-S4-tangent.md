@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.mixedTangenciesNull
+lean_module: GrassmannianYangyang.Frozen.Paper.MixedTangenciesNull
 ---
 
 # GE-S4-tangent: Mixed-metric tangencies are null
@@ -47,7 +49,7 @@ Use [GE-S4-lift](GE-S4-lift.md), [GE-S4-track](GE-S4-track.md), [GE-S4-densityAn
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate gives the mixed-metric meeting implication for linked endpoints. At a meeting it compares the source direction normalized in the target metric to both orientations of the target unit direction. The target oriented Liouville transverse law gives zero mass to the resulting tangency set, so almost every linked target line has a transverse crossing.
 
 ## Open issues
 
