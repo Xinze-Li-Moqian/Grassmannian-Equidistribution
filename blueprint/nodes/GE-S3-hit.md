@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · paper/sections/03-conjugate-points.tex:74-80"
 package: support
-statement_inputs: [GE-D1-orbit, GE-D2-index, GE-D1-sym, GE-D1-jacobi]
+statement_inputs: [GE-D1-orbit, GE-D2-index, GE-D1-sym, GE-D1-jacobi, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse]
 proof_inputs: [GE-L2.3]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.conjugateHit
+lean_module: GrassmannianYangyang.Frozen.Paper.ConjugateHit
 ---
 
 # GE-S3-hit: A closed orbit meets the conjugate set

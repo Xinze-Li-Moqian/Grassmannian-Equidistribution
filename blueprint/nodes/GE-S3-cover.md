@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · paper/sections/03-conjugate-points.tex:63-66"
 package: support
-statement_inputs: [GE-D2-cover, GE-D1-admissible, GE-D2-index, GE-D1-metric]
+statement_inputs: [GE-D2-cover, GE-D1-admissible, GE-D2-index, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-jacobi]
 proof_inputs: [GE-L2.2, GE-S2-segment]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.liftSupport
+lean_module: GrassmannianYangyang.Frozen.Paper.LiftSupport
 ---
 
 # GE-S3-cover: Support descent

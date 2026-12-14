@@ -4,13 +4,15 @@ kind: corollary
 status: statement-specified
 source: "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · overleaf/sections/03-conjugate-points.tex:67-71 · paper/sections/03-conjugate-points.tex:68-72 · paper/sections/03-conjugate-points.tex:74-81"
 package: support
-statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-base, GE-D1-normal, GE-D1-region]
+statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-base, GE-D1-normal, GE-D1-region, GE-D1-jacobi, GE-D1-sphere]
 proof_inputs: [GE-L3.1, GE-S3-cluster, GE-S3-hit]
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.conjugateMember
+lean_module: GrassmannianYangyang.Frozen.Paper.ConjugateMember
 ---
 
 # GE-C3.2: Corollary 3.2 · A conjugate closed orbit
