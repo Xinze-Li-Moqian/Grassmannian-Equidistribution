@@ -1,7 +1,7 @@
 ---
 id: GE-S4-Bonahon
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "paper/references.tex Bonahon · Irmer–Przytycki–Tapie translation, Props. 4.4–4.5 pp. 5, 7–8 · paper/sections/04-currents.tex:24-29"
 package: currents
 statement_inputs: [GE-D4-curve, GE-D4-intersection]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalBonahon
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalBonahon
+lean_fingerprint: n1:00000000dbb89592
 ---
 
 # GE-S4-Bonahon: Bonahon density and intersection on oriented surfaces
