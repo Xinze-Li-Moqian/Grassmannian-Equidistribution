@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.angularFrameError
 lean_module: GrassmannianYangyang.Frozen.Paper.AngularFrameError
 lean_fingerprint: n1:000000008fc4af1d
+provider_target: GrassmannianYangyang.Provider.angularFrameError
+provider_module: GrassmannianYangyang.Provider.Paper.AngularFrameError
+layer: paper
 ---
 
 # GE-S4-frame: Remove short parallel transport
@@ -62,7 +65,7 @@ By Step 2 and `C₀ * ε ^ 2 ≤ 1`, `∫ y, ball ε x y ∂A₀ ≤ 2` for all 
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.angularFrameError` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularFrameError.lean` (fingerprint `n1:000000008fc4af1d`). Planned provider: `GrassmannianYangyang.Provider.angularFrameError` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AngularFrameError.lean` (`layer: paper`), using pinned TauCeti Günther/Bishop–Ricci volume comparison, Gram–Schmidt frames, and smooth partitions of unity (`campaign/worker-reports/angular-prep-frame-diff.md`).
+Frozen target `GrassmannianYangyang.angularFrameError` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularFrameError.lean` (fingerprint `n1:000000008fc4af1d`). Provider `GrassmannianYangyang.Provider.angularFrameError` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AngularFrameError.lean` (`layer: paper`) proves the uniform `1 + O(ε²)` ball area expansion via TauCeti's Günther and Bishop–Ricci comparison theorems, constructs the finite smooth orthonormal frame cover and partition of unity, bounds the short parallel-transport angle error via the frame-rotation ODE and connectedness sign-constancy (addressing expansion review findings F1 and F2), and proves the uniform integrated error bound over all finite measures with `A₀` marginal.
 
 ## Open issues
 
