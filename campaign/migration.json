@@ -170,14 +170,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.Transport": {
-   "commit": null,
+   "commit": "7c2605f7d067898b14d7cc5b21748590aa5b827b",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-013",
    "lines": 68,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:22:25+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Basic": {
    "commit": null,
