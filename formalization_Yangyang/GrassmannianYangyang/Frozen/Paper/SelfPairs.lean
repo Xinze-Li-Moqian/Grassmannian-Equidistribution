@@ -7,6 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.TangentLines
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.SelfPairs
 
 @[expose] public noncomputable section
 
@@ -30,6 +31,7 @@ theorem selfPairs
     let pairs := {p : ℝ × ℝ | p.1 ∈ Ico 0 γ.period ∧ p.2 ∈ Ico 0 γ.period ∧
       p.1 ≠ p.2 ∧ baseProjection g (v p.1) = baseProjection g (v p.2)}
     pairs.Finite ∧ ∀ p : ℝ × ℝ, p ∈ pairs →
-      lineProjection g (v p.1) ≠ lineProjection g (v p.2) := by sorry
+      lineProjection g (v p.1) ≠ lineProjection g (v p.2) :=
+  Provider.selfPairs g γ hp
 
 end GrassmannianYangyang
