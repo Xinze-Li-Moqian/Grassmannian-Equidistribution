@@ -1,7 +1,7 @@
 ---
 id: GE-S2-Szego
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:positive-modes (overleaf/sections/02-preliminaries.tex:167) · overleaf/sections/02-preliminaries.tex:205-220 · paper/sections/02-preliminaries.tex:118-134"
 package: fourier
 statement_inputs: [GE-D2-mode, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.szego
 lean_module: GrassmannianYangyang.Frozen.Paper.Szego
+lean_fingerprint: n1:000000008b40c4e6
 ---
 
 # GE-S2-Szego: Reconstruction and invariant positive part
