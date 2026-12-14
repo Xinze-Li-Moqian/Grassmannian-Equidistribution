@@ -115,10 +115,7 @@ Frozen target `GrassmannianYangyang.fixedCurveCurrentSequence` in `GrassmannianY
 
 ## Open issues
 
-- [filled] Steps 1 and 3 split explicitly by `ConnectedSpace (TauCeti.Manifold.OrientationCover 𝓘(ℝ, B) M)`: the nonorientable case invokes frozen `GE-S4-density` (`orientationCoverCurveDensity`) and `GE-S4-pair` (`orientationCoverIntersection`), while the orientable case invokes `GE-S4-Bonahon` directly with the transverse-box / unique-crossing transfer from `GE-S4-Bonahon` Conventions.
-- [note] `GE-S4-Bonahon` is currently `statement-specified` (external stub in `currents`); the orientable branch of Steps 1 and 3 must be checked against its frozen Lean signature once registered.
-
-
+- [filled] Step 1 proves both density and intersection continuity. For a connected orientation cover it uses GE-S4-density and GE-S4-pair. For a disconnected cover it applies the frozen GE-S4-Bonahon (`GrassmannianYangyang.externalBonahon`) to the full deck group using the disk map Φ, the line map Ψ and the Borel fundamental set W. The v7 expansion review checked this application against the frozen signature.
 
 ## Review log
 
