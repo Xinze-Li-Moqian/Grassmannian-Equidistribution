@@ -94,3 +94,4 @@ Statement candidate `GrassmannianYangyang.normalizeWeightedOrbits` in `Grassmann
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_04c5ad818c23 | scope: statement | verdict: pass | campaign/reviews/selection-normalize-statement-v1.md
+- 2026-12-13 | reviewer: ctx_ae3be21d5d2a | scope: expansion | verdict: pass | campaign/reviews/selection-expansion-v2.md
