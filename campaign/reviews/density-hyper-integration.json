@@ -28,8 +28,8 @@
    "GE-X-symplecticReturn"
   ]
  },
- "at": "2026-12-14T11:34:21+00:00",
- "commit": "0854f48bac1c200b624102a7412cb07f7d2c49f0",
+ "at": "2026-12-14T11:35:37+00:00",
+ "commit": "5620cec692db290ed7871c120104106c39b00e01",
  "checkout": "/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution",
  "lake_dir": "formalization_Yangyang",
  "verdict": "PASS",
@@ -77,7 +77,7 @@
    "details": {
     "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-S3-hyper --json",
     "exit": 0,
-    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T113316Z/blueprint.err"
+    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T113449Z/blueprint.err"
    }
   },
   {
@@ -135,7 +135,7 @@
     "global_instance_attributes": {},
     "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-P3.5 --json",
     "exit": 0,
-    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T113316Z/importers.err",
+    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T113449Z/importers.err",
     "fingerprints": {
      "GE-P3.5": {
       "recorded": "n1:00000000be9e3482",
@@ -273,7 +273,7 @@
    "findings": [],
    "notes": [],
    "details": {
-    "commit": "5dce4a70db71ecbdb3d6adc7dfccf376aa125fdb",
+    "commit": "2a450785ec5850108938d181a6d6c2246da8e9cb",
     "branch": "formalize-thm11",
     "files": {
      "modules": {
@@ -338,7 +338,7 @@
        "clean": true
       },
       "campaign/reviews/density-hyper-sketch.md": {
-       "sha256": "ce3dafb295bb87361ca5c3d94434d405ad92e7d689904e6fc1e947cd91b31ae7",
+       "sha256": "b1ac530c417390509e71cfbe13699a92e1251538cb57a8eafa944f3cfb6a1e03",
        "tracked": true,
        "clean": true
       }
@@ -381,7 +381,7 @@
     ],
     "linters": true,
     "exit": 0,
-    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T113316Z/quality.out"
+    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T113449Z/quality.out"
    }
   },
   {
@@ -401,7 +401,7 @@
     ],
     "with_unnamed_instances": [],
     "exit": 0,
-    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T113316Z/joint-import.out"
+    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T113449Z/joint-import.out"
    }
   },
   {
@@ -444,5 +444,5 @@
    }
   }
  ],
- "logs": "formalization_Yangyang/.lake/logs/integration-density/20261214T113316Z"
+ "logs": "formalization_Yangyang/.lake/logs/integration-density/20261214T113449Z"
 }
