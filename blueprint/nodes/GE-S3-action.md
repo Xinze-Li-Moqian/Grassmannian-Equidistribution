@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.zeroMeanDisplacement
+lean_module: GrassmannianYangyang.Frozen.Paper.ZeroMeanDisplacement
 ---
 
 # GE-S3-action: Radial displacement has a periodic primitive

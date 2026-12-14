@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.localHyperbolicCycle
+lean_module: GrassmannianYangyang.Frozen.Paper.LocalHyperbolicCycle
 ---
 
 # GE-L3-local: Local lemma · Hyperbolic cycles near an elliptic point
