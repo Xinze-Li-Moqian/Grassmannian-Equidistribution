@@ -61,3 +61,4 @@ Apply `orbit_hits_open_of_cluster_support` directly after converting the subsequ
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_c12f887f4da6 | scope: statement | verdict: pass | campaign/reviews/support-first-statement-v1.md
+- 2026-12-14 | reviewer: ctx_df433d640929 | scope: expansion | verdict: pass | campaign/reviews/support-hit-expansion-v1.md
