@@ -8,6 +8,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.OrientationCoverAxisCounting
 
 public noncomputable section
 
@@ -80,6 +81,6 @@ theorem orientationCoverAxisCounting
                 let orbit := range fun η : FundamentalGroup Cover x ↦ action (j η) z
                 (root ∈ range j → Disjoint orbit (action b '' orbit)) ∧
                 (root ∉ range j → Even m ∧ up.map (action b) = up) :=
-  by sorry
+  GrassmannianYangyang.Provider.orientationCoverAxisCounting h x
 
 end GrassmannianYangyang
