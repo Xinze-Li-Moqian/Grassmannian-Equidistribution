@@ -1,7 +1,7 @@
 ---
 id: GE-X-GR-model
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "Gelfert–Ruggiero, Theorem A pp. 3–4, Definition 4.1 and Proposition 4.2 p. 10, Theorem 4.3 p. 11, Theorem 5.1(i), (iv), (vii) pp. 19–20, Definition 1.1 p. 2, Remark 4.9 pp. 18–19, Lemma 5.9 p. 25, arXiv:1703.07455v2"
 package: literature
 statement_inputs: [GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D4-chi]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalGRModel
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalGRModel
+lean_fingerprint: n1:00000000d7a3551c
 ---
 
 # GE-X-GR-model: Gelfert–Ruggiero, Theorem A pp. 3–4, Definition 4.1 and Proposition 4.2 p. 10, Theorem 4.3 p. 11, Theorem 5.1(i), (iv), (vii) pp. 19–20
