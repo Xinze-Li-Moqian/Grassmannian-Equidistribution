@@ -3114,5 +3114,402 @@
     "external_inputs": [],
     "distance": "bridge needed",
     "gap": "Apply the trace inclusion argument in both directions and allow inversion of the deck class."
+  },
+  {
+    "node": "GE-D2-mode",
+    "package": "fourier",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Surface.HasMode",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/Transport.lean",
+        "line": 42,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Surface.IsDistribution",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/Functional.lean",
+        "line": 52,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Surface.WeakFirstIntegral",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/Transport.lean",
+        "line": 64,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Surface.dualMode",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/Projection.lean",
+        "line": 41,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Surface.singularSupport",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/Transport.lean",
+        "line": 78,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean",
+        "line": 30,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Match the bilinear opposite test character, negative exponential projection and reference Liouville density."
+  },
+  {
+    "node": "GE-D2-wave",
+    "package": "fourier",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.IsAnalyticDirection",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/Basic.lean",
+        "line": 57,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Express the same compactly supported Fourier estimate on chart tests with a common finite-order bound."
+  },
+  {
+    "node": "GE-L2.6",
+    "package": "fourier",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.positive_modes",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Proof.lean",
+        "line": 38,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.positive_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Series.lean",
+        "line": 34,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.positive_modes",
+        "file": "formalization/ExternalInputs/FourierApplications.lean",
+        "line": 30,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Combine general reconstruction with admissible low modes. The old Szegő assumption requires a separate justification from the source."
+  },
+  {
+    "node": "GE-L2.7",
+    "package": "fourier",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.angular_abel_eq",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean",
+        "line": 67,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.angular_abel_limit",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean",
+        "line": 103,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Surface.angular_abel_limit",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Pairing.lean",
+        "line": 68,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Surface.pairing_on_gap",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Pairing.lean",
+        "line": 99,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Abel convergence and gap estimates are present, but uniform convergence of every angular derivative needs an extension."
+  },
+  {
+    "node": "GE-L2.9",
+    "package": "fourier",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.isAnalyticDirection_iff_hasAnalyticCutoffs",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/ChangeOfVariables.lean",
+        "line": 41,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.mem_chartAnalyticWaveFrontSet_iff_of_pullback",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/ChangeOfVariables.lean",
+        "line": 74,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.inner_eq_zero_of_analytic_vector_field",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/VectorField.lean",
+        "line": 159,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Strict analytic transport and chart rules do not give the full analytic differential-operator theorem. GE-X-swOperator is new."
+  },
+  {
+    "node": "GE-S2-Fourier",
+    "package": "fourier",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Surface.dualMode_turn",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/Projection.lean",
+        "line": 51,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Surface.flowDerivative",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/Transport.lean",
+        "line": 56,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Rotation and flow derivatives are available. Prove both ladder shifts and the converse by distributional Fourier reconstruction."
+  },
+  {
+    "node": "GE-S2-Szego",
+    "package": "fourier",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.positive_modes",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Proof.lean",
+        "line": 38,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Surface.negative_first_zero",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Szego.lean",
+        "line": 51,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Surface.IsSzego.reconstruct",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Szego.lean",
+        "line": 79,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.positive_modes",
+        "file": "formalization/ExternalInputs/FourierApplications.lean",
+        "line": 30,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "The old proof assumes a low-mode Szegő relation. The campaign instead uses the Fourier recurrence or first propagates smoothness."
+  },
+  {
+    "node": "GE-S2-WF-X",
+    "package": "fourier",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.inner_eq_zero_of_analytic_vector_field",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/VectorField.lean",
+        "line": 159,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.SolvesAnalyticTransport.characteristic",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/VectorField.lean",
+        "line": 181,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Express weak transport in chart coordinates and identify the vanishing real principal symbol."
+  },
+  {
+    "node": "GE-S2-WF-local",
+    "package": "fourier",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.isAnalyticDirection_iff_hasAnalyticCutoffs",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/ChangeOfVariables.lean",
+        "line": 41,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.hasAnalyticRepresentative_of_no_waveFront",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/SingularSupport.lean",
+        "line": 39,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Match the bounded cutoff family and the analytic representative criterion in the scalar test convention."
+  },
+  {
+    "node": "GE-S2-WF-map",
+    "package": "fourier",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.mem_chartAnalyticWaveFrontSet_iff_of_pullback",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/ChangeOfVariables.lean",
+        "line": 74,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Repackage the local chart pullback identity with the transpose acting on covectors."
+  },
+  {
+    "node": "GE-S2-abel",
+    "package": "fourier",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.angular_abel_eq",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean",
+        "line": 67,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.angular_abel_pairing",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean",
+        "line": 76,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.angular_abel_limit",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean",
+        "line": 103,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Surface.angular_abel_limit",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Pairing.lean",
+        "line": 68,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Combine conditional kernel integration and the weak Abel limit, restoring the constant mode."
+  },
+  {
+    "node": "GE-S2-gap",
+    "package": "fourier",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.uniform_herglotz_on_gap",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Fourier/Angular/Boundary.lean",
+        "line": 137,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.continuousAt_angularHerglotzDerivative",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Fourier/Angular/Boundary.lean",
+        "line": 107,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The kernel and its first derivative are controlled, with higher derivative orders still to prove."
+  },
+  {
+    "node": "GE-S2-low",
+    "package": "fourier",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.zero_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Admissible.lean",
+        "line": 67,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.odd_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Admissible.lean",
+        "line": 75,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.firstIntegral_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Admissible.lean",
+        "line": 94,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.modeDensity_bound",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/ModeDensity.lean",
+        "line": 39,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Combine the strict zeroth mode, first integral and density bound with the projection input for odd modes."
   }
 ]
