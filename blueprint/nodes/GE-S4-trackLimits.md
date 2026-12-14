@@ -1,7 +1,7 @@
 ---
 id: GE-S4-trackLimits
 kind: step
-status: statement-specified
+status: statement-frozen
 source: none
 package: currents
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.trackLimits
 lean_module: GrassmannianYangyang.Frozen.Paper.TrackLimits
+lean_fingerprint: n1:00000000a404ab6a
 ---
 
 # GE-S4-trackLimits: Ideal limits and full tracking of a quasi-geodesic in the Poincaré disk
