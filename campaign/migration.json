@@ -1233,14 +1233,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.LocalInverse": {
-   "commit": null,
+   "commit": "45c12e3acb7fd474868b6d15f504571bf27e5c77",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-028",
    "lines": 39,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:39:17+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.OrbitEquation": {
    "commit": null,
@@ -1258,11 +1258,11 @@
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-029",
    "lines": 45,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:39:12+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Periodic": {
    "commit": null,
