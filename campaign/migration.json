@@ -2726,11 +2726,11 @@
     "GrassmannianEquidistribution.Paper.Section02.Lemma_2_5.FirstIntegral"
    ],
    "depth": 13,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-238",
    "lines": 79,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:20:59+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Section02.Lemma_2_7.Abel": {
    "commit": "796c0a515c777df31ed624121485d7d6092a1ebb",
@@ -2845,7 +2845,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.LocalModes": {
-   "commit": null,
+   "commit": "58433dbadef1de8b2ada116b9da7e07561993feb",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.CircleAction",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FourierPhase",
@@ -2855,8 +2855,8 @@
    "holder": "Lead 6",
    "id": "MIG-237",
    "lines": 78,
-   "since": "2026-12-14T17:20:57+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:21:19+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.Multipliers": {
    "commit": "5ee4804c7eb13a865dc297d429d31b7aceef41e4",
