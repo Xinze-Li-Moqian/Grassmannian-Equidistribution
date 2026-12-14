@@ -35,6 +35,10 @@ external: true
 
 ## Conventions
 
+In Lemma 3.5(ii) read theta-bar in T_1 M-tilde (Def 3.1 p.9; p.11); I(theta-bar) is a subset of M-tilde.
+
+Page 9 introduces Lemma 3.5 for nontrivial strips. For a trivial strip, Definition 3.1 and Theorem 3.2 give the singleton fibre. There is only one geodesic, and the forward horosphere fixes its time origin.
+
 The first sentence is the standing assumption of §3. Proposition 2.6 on p. 9 gives a uniform Hausdorff-distance bound $Q(M)>0$. Definition 3.1 takes the maximal strip and allows a single geodesic.
 
 The quotation normalizes mathematical typography and line breaks. Checked PDF SHA-256 `7feb207ffca369c74fee0f6dd0c61d91fdd916d04d6a635ba1279dbf54db62a4`.
@@ -53,6 +57,6 @@ No registered signature yet.
 
 ## Open issues
 
-Lemma 3.5(ii) prints the base space for the variable. Check against Definition 3.1, where the strip parameter is a lifted unit vector, before typing this clause.
+Pending re-check of the parameter convention and the trivial-strip case.
 
 ## Review log

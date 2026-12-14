@@ -2,7 +2,7 @@
 id: GE-X-GR-model
 kind: theorem
 status: statement-specified
-source: "Gelfert–Ruggiero, Theorem A pp. 3–4, Definition 4.1 and Proposition 4.2 p. 10, Theorem 4.3 p. 11, Theorem 5.1(i), (iv), (vii) pp. 19–20, arXiv:1703.07455v2"
+source: "Gelfert–Ruggiero, Theorem A pp. 3–4, Definition 4.1 and Proposition 4.2 p. 10, Theorem 4.3 p. 11, Theorem 5.1(i), (iv), (vii) pp. 19–20, Definition 1.1 p. 2, Remark 4.9 pp. 18–19, Lemma 5.9 p. 25, arXiv:1703.07455v2"
 package: literature
 statement_inputs: []
 proof_inputs: []
@@ -18,7 +18,7 @@ external: true
 
 ## Statement
 
-[Gelfert–Ruggiero, Theorem A pp. 3–4, Definition 4.1 and Proposition 4.2 p. 10, Theorem 4.3 p. 11, Theorem 5.1(i), (iv), (vii) pp. 19–20, arXiv:1703.07455v2](https://arxiv.org/pdf/1703.07455v2#page=3)
+[Gelfert–Ruggiero, Theorem A pp. 3–4, Definition 4.1 and Proposition 4.2 p. 10, Theorem 4.3 p. 11, Theorem 5.1(i), (iv), (vii) pp. 19–20, Definition 1.1 p. 2, Remark 4.9 pp. 18–19, Lemma 5.9 p. 25, arXiv:1703.07455v2](https://arxiv.org/pdf/1703.07455v2#page=3)
 
 > Theorem A. Let $(M,g)$ be a $C^∞$ compact connected boundaryless surface without focal points and genus greater than one. Let $φ_t:T_1M → T_1M$ be its geodesic flow.
 > Then there exists a compact 3-manifold $X$ diffeomorphic to $T_1M$ and a continuous flow $ψ_t:X → X$ which is expansive and has a local product structure such that $φ_t$ is time-preserving semi-conjugate to $ψ_t$.
@@ -38,7 +38,25 @@ external: true
 > […]
 > (vii) The flow is topologically mixing.
 
+[Definition 1.1, p. 2](https://arxiv.org/pdf/1703.07455v2#page=2) (footnote marker omitted)
+
+> Definition 1.1. A continuous flow $ψ_t:X → X$ without singular points on a metric space $(X,d)$ is expansive if there exists $ε>0$ such that for every $x∈X$ and for every $y∈X$ for which there exists a continuous surjective function $ρ:ℝ → ℝ$ with $ρ(0)=0$ satisfying
+> $d(ψ_t(x),ψ_{ρ(t)}(y)) ≤ ε$
+> for every $t∈ℝ$ we have $ψ_{t(y)}(x)=y$ for some $|t(y)|<ε$. We call such $ε$ an expansivity constant.
+
+[Remark 4.9, pp. 18–19](https://arxiv.org/pdf/1703.07455v2#page=18) (excerpt)
+
+> By the definitions of $\bar X$ and $X$, it is straightforward to see that the map
+> $\bar Π: \bar X → X$, $\bar Π(\bar χ(\bar θ))=χ(\bar π(\bar θ))$
+> is a covering map, where $\bar π:T_1\widetilde M → T_1M$ is the natural projection and $χ:T_1M → X$ and $\bar χ:T_1\widetilde M → \bar X$ are the quotient maps inducing the quotient spaces. The pullback $\bar d$ of $d$ to $\bar X$ by $\bar Π$ provides a structure of a complete metric space $(\bar X,\bar d)$ locally isometric to $(X,d)$.
+
+[Lemma 5.9, p. 25](https://arxiv.org/pdf/1703.07455v2#page=25)
+
+> Lemma 5.9. Given $\bar θ=(p,v)∈T_1\widetilde M$, for every $\bar η=(q,w)∈T_1\widetilde M$ such that $(q,-w)≠(p,v)$ the set $\widetilde W^{cs}([\bar η]) ∩ \widetilde W^{cu}([\bar θ])$ consists of a single orbit of $\bar ψ_t$.
+
 ## Conventions
+
+Local product structure in Thm A and 5.1(iv) is not imported as the p.19 predicate. Uniqueness of tau is not asserted. Imported: (a) for nearby x,y the local sets W^cs_eps(psi_tau x) and W^cu_eps(y) meet for some |tau|<=eps; (b) that intersection lies in one psi-orbit, by Lemma 5.9 on the cover X-bar carried to X through Pi for eps below the covering scale.
 
 Use the quotient $X=T_1M/∼$ of p. 10, with $χ(θ)=[θ]$ and $ψ_t([θ])=[φ_t(θ)]$. The excerpts of Theorem 5.1 refer to this same flow.
 
@@ -58,6 +76,6 @@ No registered signature yet.
 
 ## Open issues
 
-Check the precise local product predicate before freeze. Page 19 requires a unique small shift, whereas Theorem 5.1(iv) speaks of a single orbit. For coincident points, arbitrarily small shifts keep the two trajectories uniformly close on a compact flow. Do not silently equate these predicates.
+Check the restricted local product assertion against Lemma 5.9 and Remark 4.9. For coincident points, arbitrarily small shifts keep the two trajectories uniformly close on a compact flow, so the literal uniqueness of the shift on p. 19 fails.
 
 ## Review log

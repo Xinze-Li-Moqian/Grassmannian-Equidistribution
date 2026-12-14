@@ -2,7 +2,7 @@
 id: GE-X-GR-spec
 kind: theorem
 status: statement-specified
-source: "Gelfert–Ruggiero, Corollary 6.4 p. 28 and §6.1 p. 27, arXiv:1703.07455v2"
+source: "Gelfert–Ruggiero, Theorem A pp. 3–4, Theorem 5.1(i), (iv), (vii) pp. 19–20, §6.1 pp. 26–27 and Corollary 6.4 p. 28, arXiv:1703.07455v2"
 package: literature
 statement_inputs: []
 proof_inputs: []
@@ -14,11 +14,15 @@ ml: []
 external: true
 ---
 
-# GE-X-GR-spec: Gelfert–Ruggiero, Corollary 6.4 p. 28 and §6.1 p. 27
+# GE-X-GR-spec: Gelfert–Ruggiero, Theorem A pp. 3–4, Theorem 5.1(i), (iv), (vii) pp. 19–20, §6.1 pp. 26–27 and Corollary 6.4 p. 28
 
 ## Statement
 
-[Gelfert–Ruggiero, Corollary 6.4 p. 28 and §6.1 p. 27, arXiv:1703.07455v2](https://arxiv.org/pdf/1703.07455v2#page=28)
+For a C^infinity closed connected surface without focal points of genus >1, the quotient flow psi_t on X=T_1M/~ (p.10) has the periodic orbit specification property of p.27 (items 2-3; item 1 not used).
+
+This specialization combines [Theorem A](https://arxiv.org/pdf/1703.07455v2#page=3), [Theorem 5.1(i), (iv), (vii)](https://arxiv.org/pdf/1703.07455v2#page=19) and Corollary 6.4 for the [Section 4 quotient](https://arxiv.org/pdf/1703.07455v2#page=10). In [§6.1, p. 26](https://arxiv.org/pdf/1703.07455v2#page=26), the authors write “we have in mind the quotient flow defined in Section 4”.
+
+[Gelfert–Ruggiero, Theorem A pp. 3–4, Theorem 5.1(i), (iv), (vii) pp. 19–20, §6.1 pp. 26–27 and Corollary 6.4 p. 28, arXiv:1703.07455v2](https://arxiv.org/pdf/1703.07455v2#page=28)
 
 > Corollary 6.4. If a continuous expansive topologically mixing flow without singular points on a compact metric space has local product structure then the flow has the periodic orbit specification property.
 >
@@ -33,7 +37,7 @@ external: true
 
 ## Conventions
 
-The second quotation is the definition on p. 27, with footnote marker 4 omitted. The transition time depends on the tolerance before the points and block times are chosen.
+The text following Corollary 6.4 quotes the definition on p. 27, with footnote marker 4 omitted. The proof on pp. 27–28 takes $k=1,…,n$, including $k=n$. Only item 1 refers to the nonexistent $x_{n+1}$ at that index. This typo does not affect items 2–3, and the recursive determination in item 1 is dropped. The transition time depends on the tolerance before the points and block times are chosen.
 
 The quotation normalizes mathematical typography and line breaks. Checked PDF SHA-256 `7feb207ffca369c74fee0f6dd0c61d91fdd916d04d6a635ba1279dbf54db62a4`.
 
@@ -51,6 +55,6 @@ No registered signature yet.
 
 ## Open issues
 
-Item 1 on p. 27 mentions $x_{n+1}$ at the final index although the list ends at $x_n$. Omit the unused recursive determination clause from the intended specialization. Check the local product hypothesis against the quotient convention.
+This specialization rests on Gelfert–Ruggiero’s claim that their quotient has local product structure in the sense required by Thomas [44]. The printed definition on p. 19 is defective because a small shift need not be unique. The restricted orbit statement alone does not establish the hypothesis needed by Thomas.
 
 ## Review log
