@@ -1,7 +1,7 @@
 ---
 id: GE-S4-densityAngle
 kind: step
-status: formalized
+status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:135-143"
 package: currents
 statement_inputs: [GE-D4-L, GE-D4-mass, GE-D4-push, GE-D4-intersection, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-sphere, GE-D4-current]
@@ -76,3 +76,4 @@ The provider `GrassmannianYangyang.Provider.liouvilleCrossingDensity` uses the f
 ## Review log
 - 2026-12-13 | reviewer: ctx_1fb1504e6d65 | scope: statement | verdict: pass | campaign/reviews/currents-crossings-and-lifts-statement-v1.md
 - 2026-12-13 | reviewer: ctx_2e8edb3cee52 | scope: expansion | verdict: pass | campaign/reviews/currents-tracking-and-comparison-expansion.md
+- 2026-12-14 | reviewer: ctx_8c99ad827e23 | scope: acceptance | verdict: pass | campaign/reviews/currents-density-angle-acceptance-v1.md
