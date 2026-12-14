@@ -1,9 +1,18 @@
 module
 
-public import GrassmannianYangyang.Frozen.Paper.ConformalLogComparison
-public import GrassmannianYangyang.Frozen.Paper.MinimizingPeriod
-public import GrassmannianYangyang.Frozen.Paper.Crofton
-public import GrassmannianYangyang.Frozen.Paper.ClassMinimizer
+public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
+public import GrassmannianYangyang.Frozen.Paper.ConformalFamily
+public import GrassmannianYangyang.Frozen.Paper.ClosedCurveCurrent
+public import GrassmannianYangyang.Frozen.Paper.CurrentLength
+public import Mathlib.Analysis.SpecialFunctions.Arsinh
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Geometry.Manifold.Riemannian.PathELength
+public import TauCeti.AlgebraicTopology.UniversalCover.Action
+public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
+public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Frozen.Paper.ClassMinimizer
+import GrassmannianYangyang.Frozen.Paper.Crofton
+import GrassmannianYangyang.Frozen.Paper.MinimizingPeriod
 import TauCeti.Geometry.Manifold.Riemannian.ArcLength
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
 import TauCeti.Geometry.Manifold.MFDeriv.Curve.Lift

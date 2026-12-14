@@ -87,9 +87,10 @@ Substituting the Step 1 period identities and combining with `abs_le` yields the
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.conformalLogComparison` in `GrassmannianYangyang.Frozen.Paper.ConformalLogComparison`; provider sketch `GrassmannianYangyang.Provider.conformalLogComparison` in `GrassmannianYangyang.Provider.Paper.ConformalLogComparison`, using the frozen auxiliary hyperbolic model signature matching `GE-S4-crofton`, `GE-D4-length`, `GE-D4-curve`, and `GE-D5-conformal`.
+The provider `GrassmannianYangyang.Provider.conformalLogComparison` uses the same auxiliary hyperbolic model as the frozen target. It applies `classMinimizer` at each metric and takes the marked-period equality from the fixed-coefficient clause of `crofton`. The traversal comparison then applies `minimizingPeriod` in each direction and takes logarithms with the same positive weight.
 
-- Adapt `GrassmannianEquidistribution.SmoothMetric.conformal_traversal_length` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Length.lean:73` at `836d63c`.
+- The traversal-length estimate adapts `GrassmannianEquidistribution.SmoothMetric.conformal_traversal_length` in `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Length.lean:73` to marked orbits, with the exponential uniformly bounded along the traversal.
+- The minimization step adapts `GrassmannianEquidistribution.SmoothMetric.period_le_of_represents` in `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Preserve.lean:62` to compare a marked period with a traversal measured in the other conformal metric.
 
 ## Open issues
 
