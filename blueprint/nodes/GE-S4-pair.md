@@ -1,7 +1,7 @@
 ---
 id: GE-S4-pair
 kind: step
-status: formalized
+status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:52-57"
 package: currents
 statement_inputs: [GE-D4-intersection, GE-D2-cover, GE-D1-metric, GE-D1-sphere, GE-D4-current]
@@ -108,3 +108,4 @@ For $r:ℝ_{≥0}$, sums and scaling by its finite extended value preserve invar
 - 2026-12-14 | reviewer: ctx_2a5b18e63140 | scope: expansion | verdict: fail | campaign/reviews/currents-orientation-cover-expansion-v1.md
 - 2026-12-14 | reviewer: ctx_44e13a679953 | scope: expansion | verdict: pass | campaign/reviews/currents-orientation-cover-expansion-v2.md
 - 2026-12-14 | reviewer: ctx_66ffc2230040 | scope: expansion | verdict: pass | campaign/reviews/currents-orientation-cover-expansion-v3.md
+- 2026-12-14 | reviewer: ctx_5c7976616d56 | scope: acceptance | verdict: pass | campaign/reviews/currents-pair-acceptance-v1.md
