@@ -75,3 +75,4 @@ Registered scope of the proposed route includes `ExternalInputs.blpExpansion`, `
 ## Review log
 - 2026-12-13 | reviewer: ctx_c12f887f4da6 | scope: statement | verdict: pass | campaign/reviews/support-first-statement-v1.md
 - 2026-12-14 | reviewer: ctx_cd4027f9ae34 | scope: expansion | verdict: pass | campaign/reviews/support-L31-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_86c0f29a278a | scope: acceptance | verdict: pass | campaign/reviews/lead2-l31-acceptance-v1.md
