@@ -24,6 +24,8 @@ external: true
 
 ## Conventions
 
+Work in each analytic chart with scalar readings relative to coordinate volume. Write each multi-index as a word of constant coordinate directions. Transpose a summand by multiplying the test by its coefficient and then applying the negatives of the directional derivatives. The top-order symbol uses one factor i〈ξ,v〉 per letter. Upon changing chart, cotangent components transform by inverse transpose. Derivatives landing on the coordinate change below top order do not affect the characteristic set (Appendix C, pp. 34–35).
+
 Use the analytic wavefront and real nonzero cotangent directions. In coordinates for P=∑a_α(x)∂^α the principal symbol is the homogeneous degree m sum ∑_{|α|=m}a_α(x)(iξ)^α. A common nonzero factor does not affect its zero set.
 
 **Project application outside the stub.** Use GE-X-swCriterion to match local conventions. For f=0 the zero sequence gives empty analytic wavefront. For a vector field the characteristic equation reduces to ξ(Xₓ)=0.

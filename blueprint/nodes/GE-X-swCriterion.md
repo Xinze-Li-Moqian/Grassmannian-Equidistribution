@@ -24,6 +24,8 @@ external: true
 
 ## Conventions
 
+For a test of the source wavefront independent of the Fourier sequence, use Proposition B.1 (p. 32). Localize by χ=1 near x₀ and pair against χ(y) exp(−|ξ||x−y|²/2−i〈y−x,ξ〉). Require a bound C exp(−δ|ξ|) uniformly in a product of an open base neighborhood and an open frequency cone. Such products form a neighborhood basis after positive dilation. This is the regular-direction side of the comparison with Proposition B.2 (p. 33).
+
 Use the analytic wavefront defined by the nonzero microsupport of the constant family (p. 32). Boundedness in E′ uses common compact support and uniform finite-order estimates. The Fourier transform on p. 4 has phase exp(−ix·ξ) and factor (2π)^(−d/2).
 
 **Project application outside the stub.** Take H=ℂ and localize in an analytic chart. Absorb fixed Fourier constants into C. GE-D2-wave uses the criterion itself as a definition, so check equivalence before importing rules for the source wavefront.

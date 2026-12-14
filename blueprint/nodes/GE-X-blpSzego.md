@@ -26,6 +26,8 @@ Let (M,g) be a smooth closed oriented Riemannian surface, SM its unit tangent bu
 
 ## Conventions
 
+In bilinear test coordinates relative to Liouville probability read (X+π*φ)u on f as −u(Xf)+u((φ∘π)f). There is no complex conjugation of φ. Use [S,X]=SX−XS, so commuting X to the left gives η₋u₀−η₊u₋₁. The distributional draft requires smoothness of every mode and of (X+π*φ)u as in the application of (4.1) on p. 16. The smooth identity is (2.8) on p. 9.
+
 Here X is the geodesic generator, H=[V,X], η±=(X∓iH)/2 and $\pi^*\phi$ denotes multiplication by the pullback from the base. The nonnegative-mode sum includes degree zero. In the proof of (4.1) all modes are smooth under condition (ii).
 
 **Project application outside the stub.** GE-S2-Szego uses GE-S2-Fourier directly. The proof at overleaf/sections/02-preliminaries.tex:210–219 uses Fourier support. For an alternative derivation when Xu=0 and only u₀,u₁,u₋₁ are known smooth, use GE-S2-Fourier at index k to write η₋uₖ₊₁=−η₊uₖ₋₁. Propagate smoothness upward by elliptic regularity of η₋ on each mode and downward by that of η₊, starting with the known modes (BLP p. 8 after (2.6), p. 16 proof of Theorem 4.1, (iii)⇒(ii)). Only then use (4.1) with φ=0. Subtract u₀ to pass to strictly positive modes and transpose X with a minus sign on bilinear tests.

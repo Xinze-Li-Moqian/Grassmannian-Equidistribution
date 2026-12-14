@@ -28,6 +28,8 @@ Let M be a closed smooth manifold of dimension n+1≥2. For every regularity k�
 
 ## Conventions
 
+In coordinates take finite intersections of uniform derivative bounds on compact chart subsets, through order k for finite k and through arbitrary finite orders for ∞. Represent a transverse section by a family of unit geodesics at time zero. Its time extension has injective derivative into the unit shell, hence is a local chart by equal dimensions. On the center section pull back dα for α=g(v,dx) to ∑dyⱼ∧dxⱼ, with zⱼ=xⱼ+iyⱼ (Contreras pp. 768–770). Compute weak tangent spaces using C¹ plots continuous in the uniform topology on the entire relevant half-orbit, as in GE-X-contrerasOliveira. Their sum must equal the kernel of the differential of g(v,v)−1, including for the same periodic orbit (pp. 763, 767).
+
 Theorem C(i), pp. 764 and 770. On pp. 768–770, Q consists of symplectic 3-jets fixing zero with simple eigenvalues. For the q conjugate pairs of unit multipliers choose ρⱼ=exp(2πiaⱼ), one per pair. Require ∏ρⱼ^νⱼ≠1 for each ν∈ℤ^q with 1≤∑|νⱼ|≤4. In the symplectic center coordinates of (4), Zⱼ=exp(2πi(aⱼ+∑βⱼₗ|zₗ|²))zⱼ modulo a remainder with zero 3-jet. Require det β≠0, vacuously for q=0. By pp. 763 and 767 the two orbits may coincide. At each intersection the two immersed tangent spaces span the ambient tangent space. Weak manifolds are unions over orbit phases of points converging synchronously in forward or backward time.
 
 **Project application outside the stub.** Take n=1 and k=∞. In the displayed phase convention α=2πa and b=4πβ converts the one-entry twist to α+b|z|²/2. Adjust the chart orientation consistently. Distinct eigenvalues for all powers exclude roots of unity. No entropy assertion is used.

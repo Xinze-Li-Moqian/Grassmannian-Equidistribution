@@ -26,6 +26,8 @@ Let (M,g) be a smooth closed oriented Riemannian surface, SM its unit tangent bu
 
 ## Conventions
 
+In the draft the conjugation is on the test only. The sum over ℤ against each fixed smooth test can be read unconditionally. Repeated integration by parts in rotation gives rapid decay of the projected tests in every fixed smooth seminorm on the compact bundle. Applying a finite-order distribution therefore gives an absolutely summable scalar series with the same symmetric sums (BLP §2.1.2, p. 8).
+
 Read the displayed pairing sesquilinearly, linear in u and conjugate-linear in the test, as for the orthogonal projection. Convergence means convergence against each smooth test, using symmetric partial sums. No pointwise convergence is asserted.
 
 **Project application outside the stub.** For GE-S2-Fourier set B(u,φ)=⟨u,conj φ⟩. Since (conj φ)ₖ=conj(φ₋ₖ), B(uₖ,φ)=⟨u,(conj φ)ₖ⟩=B(u,φ₋ₖ). Thus the project’s complex-bilinear tests take the opposite degree without changing the sign of the mode of u.

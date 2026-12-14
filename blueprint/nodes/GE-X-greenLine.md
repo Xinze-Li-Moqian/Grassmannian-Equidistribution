@@ -26,6 +26,8 @@ Let (M,g) be a closed smooth Riemannian manifold of dimension at least two, γ:�
 
 ## Conventions
 
+Choose a parallel orthonormal normal frame along the lifted time parameter ℝ. In this frame T(s,t) maps (J,J′) at s to the data at t for J″+R(J,γ̇)γ̇=0. The graph at s with endpoint time t is the kernel of the first projection of T(s,t). Take limits at fixed s as t→±∞. For a closed orbit compare the terminal frame with the initial frame by its orthogonal change of basis on both data components. Parallel frames need not be periodic (Appendix A.1, pp. 15–16).
+
 Appendix A.1 p. 15, (A.1)–(A.2) and the paragraph following them. Use the Levi-Civita identification Zᵥ=v⊥⊕v⊥ with normal Jacobi data (J(0),DₜJ(0)) and Vᵥ={0}⊕v⊥. The forward limit uses the pullback of future vertical spaces. The statement is the Green-space construction preceding Theorem A.2, independently of its hyperbolicity criterion.
 
 **Project application outside the stub.** For a surface either graph is a one-dimensional real subspace. At a marked period invariance gives a real invariant line. Identify the contact-plane action with the transverse return derivative before deducing a real eigenvalue. The hypothesis on this one geodesic follows from absence of conjugate points on the whole surface.

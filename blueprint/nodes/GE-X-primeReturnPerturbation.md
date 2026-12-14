@@ -26,6 +26,8 @@ Let M be a closed surface, r≥4, g₀ a Cʳ metric with injectivity radius grea
 
 ## Conventions
 
+Use one parallel unit normal along the parametrized interval and the coordinates (y,y′) of a normal Jacobi field. The segment matrix sends these data at jτ to those at (j+1)τ for y″+Ky=0. Changing the initial normal sign negates both bases and leaves the matrix unchanged. A return to the original frame may require a separate holonomy sign. In dimension two BᵀJB=(det B)J. Test C² closeness by finitely many uniform bounds on chart metric derivatives of orders 0,1,2 on compact chart subsets, restricted to Cʳ metrics (Corollary 4.2, pp. 14–16).
+
 Use the C² topology on the space of metrics, even for a smooth initial metric. The orbit is fixed as a parametrized velocity lift. For 0≤j<m, Sⱼ(g) is the transverse linear Poincaré map along γ from jτ to (j+1)τ in the normal Jacobi coordinates of pp. 14–15. Use the matrix operator norm and Sp(1)={B∈ℝ²ˣ² : BᵀJB=J}, J=[[0,1],[−1,0]].
 
 **Project application outside the stub.** GE-S5-prime needs prescribed nearby traces in every smooth neighborhood. The internal GE-S5-smoothReturn proposal uses three curvature variations on a fixed embedded arc to obtain that result independently.

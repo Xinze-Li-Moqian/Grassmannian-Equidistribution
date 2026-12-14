@@ -26,6 +26,8 @@ Let M be a real-analytic manifold. For every codimension-one hypersurface S and 
 
 ## Conventions
 
+For a distribution density use compactly supported function tests pulled back by the chart and extended by zero. The corresponding scalar reading uses coordinate volume. A change of analytic coordinates introduces a nowhere-zero analytic absolute Jacobian, which preserves wavefront directions by applying the order-zero rule to the multiplier and its reciprocal. The inverse-transpose cotangent map commutes with negation. In a local defining function ρ with dρ≠0 take the two sides ρ<0 and ρ>0, interchanging them by −ρ (Appendix D, p. 36).
+
 Use the local definition at the start of Appendix D p. 36. Both choices of side are allowed. Negation sends (x,ξ) to (x,−ξ) in the punctured real cotangent bundle. Distributional vanishing on an open set means annihilating every smooth test supported compactly there.
 
 **Project application outside the stub.** Use only the connected-manifold consequence. Verify connectedness, analytic charts, the chart criterion and the exclusion of opposite covectors for the distribution at hand.

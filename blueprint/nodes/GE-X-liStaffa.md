@@ -26,6 +26,8 @@ For every closed smooth 2-manifold M there is a Baire-generic subset of smooth R
 
 ## Conventions
 
+In unit-speed coordinates on ℝ/Tℤ use T=L_g(γ) and integrate over [0,T]. A change of starting phase leaves the integral unchanged. A multiple traversal contributes its multiplicity in both numerator and denominator. The first k summands correspond to indices 0,…,k−1 in zero-based notation (Theorem 1.1, pp. 1–2).
+
 Use the C∞ topology on metrics. Baire-generic means containing a countable intersection of open dense sets. A closed geodesic is a nonconstant periodic geodesic, with length and integrals taken along its parametrization. The denominator sums lengths. No orientation, curvature or prime-orbit restriction is stated.
 
 **Project application outside the stub.** Choose unit-speed parametrizations retaining full lengths as marked periods. Extend the test class by uniform approximation on compact M since the normalized measures all have mass one. The assertion concerns cumulative base integrals only.

@@ -26,6 +26,8 @@ Let (M,ρ) be a closed Riemannian surface with Kupka–Smale geodesic flow φ on
 
 ## Conventions
 
+To read immersed components in coordinates, use uniform convergence of the full forward trajectories on Wˢ and of the backward trajectories on Wᵘ, for any compatible distance on compact SM. At a given point advance by a fixed time into the interior of a local weak stable plaque. Sufficiently close forward trajectories then remain in the periodic orbit tube and belong to the local weak stable manifold there. Conversely local plaque convergence gives uniform tail convergence by stable contraction and continuous phase, and finite-time dependence handles the initial interval. Pull back by the fixed time and reverse time for Wᵘ. Thus immersed components may be read by paths in this topology after deleting Γ. Closures in Theorem A (p. 2) still use ambient SM.
+
 Use the smooth Riemannian setting. Closed means compact without boundary. For z∈SM let Wˢ(z) consist of w with d(φₜw,φₜz)→0 as t→+∞ and Wᵘ(z) use t→−∞. Take the union over z∈Γ for each orbit manifold, with components in its immersed manifold topology. Hyperbolic means every transverse Floquet multiplier has modulus different from one. The two conditions on p. 2 are that no periodic multiplier is a root of unity and the stable and unstable manifolds of hyperbolic orbits intersect transversely at heteroclinic intersections.
 
 **Project application outside the stub.** GE-D2-KS supplies transversality also for the same orbit. For a marked point z write the two witnesses on Γ as φ_{s₊}z and φ_{s₋}z. This gives the two possibly different asymptotic phases. Obtain transversality of the chosen homoclinic from the project hypothesis.
