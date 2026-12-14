@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.mixedIntersectionBound
+lean_module: GrassmannianYangyang.Frozen.Paper.MixedIntersectionBound
 ---
 
 # GE-S4-count: Mixed intersection bound
@@ -64,7 +66,7 @@ Use [GE-S4-domain](GE-S4-domain.md), [GE-S4-tangent](GE-S4-tangent.md), [GE-S4-d
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate compares the ordered intersection mass in the extended nonnegative range with the real speed integral embedded there. It uses the target norm of a source unit vector, the unnormalized source Liouville measure, and the factor $2/\pi$. Both endpoints and the diagonal action use the same auxiliary disk.
 
 ## Open issues
 
