@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "§4 lem:current-continuity (overleaf/sections/04-currents.tex:44) · paper/sections/04-currents.tex:202-204"
 package: currents
-statement_inputs: [GE-D4-push, GE-D2-radial]
+statement_inputs: [GE-D4-push, GE-D2-radial, GE-D1-metric, GE-D1-sphere]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
