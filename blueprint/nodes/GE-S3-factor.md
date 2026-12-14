@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.zeroGerm
 lean_module: GrassmannianYangyang.Frozen.Paper.ZeroGerm
+provider_target: GrassmannianYangyang.Provider.zeroGerm
+provider_module: GrassmannianYangyang.Provider.Paper.ZeroGerm
+layer: paper
 lean_fingerprint: n1:00000000acb4f919
 ---
 
@@ -50,6 +53,8 @@ Justification: For every crossing point inside the rectangle each neighborhood s
 
 Strict library implementation for the indicated claim or its stated specialization.
 
+Provider implementation: `GrassmannianYangyang.Provider.zeroGerm` in `GrassmannianYangyang.Provider.Paper.ZeroGerm` follows Steps 1–3 directly without importing `formalization/`: on a small analytic rectangle around `(0, 0)` where `f (x, 0) = 0`, if some vertical derivative `iteratedDeriv k (fun y ↦ f (x, y)) 0` fails to vanish identically along the axis we select the least such order `m = n + 1` via `Nat.find`, factor `f (x, y) = y^(n+1) • B (x, y)` via Taylor's integral remainder with `B` continuous at `(x, 0)` and `B (x, 0) = ((n + 1)! )⁻¹ • ∂_y^{n+1} f (x, 0)` (Step 2), divide out `y^(n+1)` on off-axis zeros and pass to closure to obtain `∂_y^{n+1} f (x, 0) = 0` frequently as `x → 0` (`x ≠ 0`), contradicting `AnalyticOnNhd.eqOn_zero_of_preconnected_of_frequently_eq_zero` (Step 3), and conclude `f = 0` on the rectangle via `natCast_le_analyticOrderAt_iff_iteratedDeriv_eq_zero`.
+
 - Import `GrassmannianEquidistribution.analytic_constant_at_crossings` from `formalization/GrassmannianEquidistribution/Analysis/Analytic/TransverseZeros.lean:112` at `836d63c`.
 - Import `GrassmannianEquidistribution.analytic_constant_at_graph` from `formalization/GrassmannianEquidistribution/Analysis/Analytic/GraphCrossings.lean:16` at `836d63c`.
 
@@ -59,3 +64,4 @@ Strict library implementation for the indicated claim or its stated specializati
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_c76aff2037d2 | scope: statement | verdict: pass | campaign/reviews/analytic-bridges-statement-v1.md
+- 2026-12-14 | reviewer: ctx_caea3dee4e50 | scope: expansion | verdict: pass | campaign/reviews/analytic-factor-expansion-v1.md
