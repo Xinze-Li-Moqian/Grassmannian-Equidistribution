@@ -2213,14 +2213,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability": {
-   "commit": null,
+   "commit": "454ffde2d4d3584b1bf665a654536a755c5ee075",
    "deps": [],
    "depth": 0,
    "holder": "Statement lead",
    "id": "MIG-052",
    "lines": 103,
-   "since": "2026-12-14T16:43:16+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:43:33+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Admissible": {
    "commit": "44263d27f63dcda14c16a267819df20a01787eab",
