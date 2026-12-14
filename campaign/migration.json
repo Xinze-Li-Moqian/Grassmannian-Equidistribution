@@ -1117,7 +1117,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Diagonalize": {
-   "commit": null,
+   "commit": "68e5a2be08f7d4308346299b81d495100c62af73",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.SaddleSection",
     "GrassmannianEquidistribution.Dynamics.StableManifold.Change",
@@ -1127,8 +1127,8 @@
    "holder": "Lead 6",
    "id": "MIG-190",
    "lines": 60,
-   "since": "2026-12-14T17:12:12+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:12:26+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.EmbeddedFlow": {
    "commit": "ef50b29750f328b2b34e7c9deffc18465718f059",
@@ -1226,11 +1226,11 @@
     "GrassmannianEquidistribution.Dynamics.StableManifold.Transport"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-191",
    "lines": 89,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:12:12+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.LocalInverse": {
    "commit": "45c12e3acb7fd474868b6d15f504571bf27e5c77",
