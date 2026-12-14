@@ -49,4 +49,4 @@ External literature input. The owner checked the quoted statements in msg_1e7fc1
 
 
 ## Review log
-- 2026-12-14 | reviewer: owner | scope: statement | verdict: pass | msg_1e7fc15f972a (owner citation check)
+- 2026-12-14 | reviewer: owner | scope: statement | verdict: pass | campaign/reviews/owner-citation-check-v1.md

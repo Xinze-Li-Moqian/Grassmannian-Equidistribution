@@ -49,4 +49,4 @@ The project uses the smooth special case of the stated regularity. The sign of s
 
 
 ## Review log
-- 2026-12-14 | reviewer: owner | scope: statement | verdict: pass | msg_fec860923d5f (owner citation check, b4fe7d272)
+- 2026-12-14 | reviewer: owner | scope: statement | verdict: pass | campaign/reviews/owner-citation-check-v1.md
