@@ -34,35 +34,22 @@ See [GE-D1-metric](GE-D1-metric.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:306–317).
+Outline. Take the smooth specialization of the registered Whitney embedding, retaining the analytic atlas, the smooth diffeomorphism, and the actual embedding with its injective differential.
 
-~~~tex
-Since $M$ is compact, a basic smooth neighborhood imposes only
-finitely many derivative bounds. Choose a finite $r\ge2$ and a $C^r$
-ball about $g_0$ small enough for the preceding persistence and with
-all its smooth metrics in $\mathcal U$. By Whitney
-\cite[Section~8, Theorem~1]{Whitney} choose a compatible analytic
-structure and analytic embedding $\iota:M\hookrightarrow\mathbb R^N$.
-Identify $T_xM$ with its image and let $P_x$ be orthogonal projection
-onto it. Since $v=\sum_j d\iota_j(v)P_xe_j$ for a tangent vector $v$,
-\[
- g_0=\sum_{j,k}a_{jk}\,d\iota_j\otimes d\iota_k,\qquad
- a_{jk}(x)=g_0(P_xe_j,P_xe_k).
-\]
-~~~
+### Step 1: Obtain an analytic model with explicit smooth comparison
 
-Use [GE-X-whitneyEmbedding](GE-X-whitneyEmbedding.md), [GE-X-whitneyApproximation](GE-X-whitneyApproximation.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:306-313.
+Justification: Apply [GE-X-whitneyEmbedding](GE-X-whitneyEmbedding.md) to the given Hausdorff second-countable smooth manifold, with differentiability index $\infty$. Its inequalities $1\leq\infty$ and $\infty\leq\infty$ hold. Retain its model $N$ in the same universe, topology and chart atlas on $N$ with the original model vector space, analytic manifold instance on $N$, and the smooth diffeomorphism from $M$ to $N$. This diffeomorphism is the meaning of compatibility in the frozen target.
+
+### Step 2: Keep the Euclidean embedding and its differential witnesses
+
+Justification: Use $n=2\dim B+1$ and keep the exact map into the finite-dimensional Euclidean space from Step 1. Its topological embedding, analytic regularity in the displayed atlas, and pointwise injective manifold derivative are the three remaining conjuncts of the frozen interface. The model scope ends with these data. The approximation and positivity estimate at paper lines 312–322 are used in the subsequent approximation proof.
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
-
-- Import `GrassmannianEquidistribution.exists_analytic_model` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/AnalyticModel.lean:26` at `836d63c`.
-- Import `GrassmannianEquidistribution.density_of_analytic_models` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Density.lean:30` at `836d63c`.
+Adapt the witness extraction in `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/AnalyticModel.lean:34`. The current target keeps the Euclidean witness and the full immersion and embedding data that the original construction consumed internally.
 
 ## Open issues
-
-
+- [filled] The frozen model ends at the named Whitney embedding witnesses. The registered approximation input is unused in this proof, and the model selection is needed by the Proposition 3.5 consumer.
 
 ## Review log
 

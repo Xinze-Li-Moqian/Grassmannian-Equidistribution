@@ -34,36 +34,26 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D1-liouville](GE-D1-liouville.m
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:347–359).
+Outline. Identify every subsequential limit of the length-weighted symmetrized laws, get convergence of the whole sequence and push the same averages to unoriented lines.
 
-~~~tex
-At any such metric, let $\{\gamma_j\}$ be base-equidistributed.
-Form the length-weighted averages
-\begin{equation}\label{eq:averages}
- \frac{\sum_{j=1}^N\ell_g(\gamma_j)\,\eta_{\gamma_j}}
-      {\sum_{j=1}^N\ell_g(\gamma_j)} .
-\end{equation}
-Each average is invariant under the geodesic flow and reversal.
-Its projection to $M$ converges to normalized area by base
-equidistribution. Thus every weak subsequential limit satisfies
-\eqref{eq:conditions} and equals $m_g$. Compactness gives convergence
-of the whole sequence. Under $(x,v)\mapsto(x,[v])$ the two
-directions in \eqref{eq:orbital} have the same image. Pushing
-\eqref{eq:averages} forward therefore proves \eqref{eq:grassmannian}.
-~~~
+### Step 1: Every subsequential limit of the actual cumulative laws equals Liouville
 
-Use [GE-S3-cluster](GE-S3-cluster.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:347-360.
+Justification: Use the given marked sequence unchanged. At index $n$ let $A_n$ be the finite probability average over `Finset.range (n+1)` of its symmetrized laws, using each marked period as weight. Each weight is positive and at least the zeroth mark is present, so the sum is positive. For any strictly increasing natural-number subsequence along which these exact averages converge, [GE-S3-cluster](GE-S3-cluster.md) applies to the given base-equidistribution hypothesis and puts the limit in the admissible fibre. The assumed singleton equality identifies the limit with $m_g$.
+
+### Step 2: The whole sequence tends weakly to that limit
+
+Justification: The weak probability space of the compact metrizable unit sphere bundle is compact and metrizable. Thus each filter cluster point of the sequence is the limit of a strictly increasing subsequence, by first countability. By Step 1 every cluster point is $m_g$, so compactness gives convergence of the full sequence. Equivalently, failure of convergence yields a subsequence avoiding an open neighborhood of $m_g$, then a convergent subsubsequence in the closed complement, contradicting Step 1.
+
+### Step 3: Pushforward gives the requested projected law for the same sequence
+
+Justification: Apply continuity of probability pushforward along the continuous line projection to the convergence in Step 2. The target pushforward is `lineProbability g` by definition. The pushforward of each finite weighted average is the finite weighted average of the individual pushforwards. A vector and its reversal determine the same line, so for each marked period the projected symmetrized orbital probability equals the projected orbital probability. The characterization of `ProjectedEquidistributed` by cumulative weak averages now gives the second conjunct. This uses the same full periods, denominator and sequence indices as in Step 1.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
-
-- Import `GrassmannianEquidistribution.projectedEquidistributed_of_unique_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Equidistribution.lean:27` at `836d63c`.
-- Import `GrassmannianEquidistribution.cumulative_tendsto_of_unique_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/WeakLimits.lean:61` at `836d63c`.
+Port the compactness argument from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/WeakLimits.lean:53–74` and the pushforward calculation from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Equidistribution.lean:34–39`. The provider uses the frozen cluster theorem for Step 1 and the existing `map_cumulative` and `projectedEquidistributed_iff` for Step 3.
 
 ## Open issues
-
-
+- [filled] The frozen child expresses subsequential limits, so first countability converts the compactness criterion's filter cluster points to the same limits.
 
 ## Review log
 

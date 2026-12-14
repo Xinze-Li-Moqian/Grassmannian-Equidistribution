@@ -34,23 +34,23 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D1-liouville](GE-D1-liouville.m
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:324–328).
+Outline. Unpack the marked data in the orientable or nonorientable alternative and apply the oriented analytic proposition to the corresponding metric. In the cover case descend using the exact probability lift of Lemma 2.2.
 
-~~~tex
-Proposition~\ref{prop:analytic} gives uniqueness on the oriented
-surface. In the double cover case, the probability lift of every
-$\mu\in\mathcal P_g$ from Section~\ref{sec:measures} must therefore
-equal $m_{\widehat g}$. Pushing down gives $\mu=m_g$. Thus
-$g\in\mathcal U$ and $\mathcal P_g=\{m_g\}$.
-~~~
+### Step 1: The oriented base alternative uses the mark directly
 
-Use [GE-P3.4](GE-P3.4.md), [GE-L2.2](GE-L2.2.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:324-329.
+Justification: Orientability yields an orientation indexed by `Fin 2` by taking a basis of the real two-dimensional model and expressing the orientation with that index set. The given analytic metric, marked orbit, common smooth compactly supported test and bundled hyperbolic-return, negative-index, and transverse-homoclinic witnesses are exactly the inputs of [GE-P3.4](GE-P3.4.md). Its output is the desired base equality.
+
+### Step 2: The nonorientable alternative gives analytic uniqueness on the prescribed cover
+
+Justification: The orientation double cover of the connected nonorientable base is connected and has its canonical orientation. Its atlas is lifted from the base analytic atlas, and the prescribed metric is the pullback by the analytic local diffeomorphism of the cover. Thus its analyticity follows from the base assumption by the analytic metric pullback identity. Use that cover's marked orbit and the same smooth compact test supplied by the hypothesis in [GE-P3.4](GE-P3.4.md), with the cover data and the cover's canonical orientation, obtaining $\mathcal P_{\widehat g}=\{m_{\widehat g}\}$.
+
+### Step 3: The probability lift yields exact downstairs equality
+
+Justification: The last conjunct of [GE-L2.2](GE-L2.2.md), at the original metric $g$, is the implication from the equality proved in Step 2 to the requested equality. Its cover metric is definitionally the prescribed pullback used in Step 2. The implication lifts every base competitor admissibly, identifies its lift with the unique cover Liouville measure, and pushes it down to $m_g$. The same lemma pushes admissible cover Liouville measure down into the base fibre, giving the reverse singleton inclusion.
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
-
-- Import `GrassmannianEquidistribution.rigidity_of_marked` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Analytic.lean:37` at `836d63c`.
+Port the two case branches of `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Analytic.lean:53–70`. The current frozen analytic proposition takes the explicit compact test and covers the oriented applications; its registered analytic inputs therefore remain behind that proposition. Use `SmoothMetric.IsAnalytic.lift` for the prescribed pullback.
 
 ## Open issues
 

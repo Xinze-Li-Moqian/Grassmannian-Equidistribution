@@ -34,30 +34,22 @@ See [GE-D1-metric](GE-D1-metric.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:209–215).
+Outline. Use the chart topology on smooth metrics to get complete metrizability, then apply the Baire property to the specified countable intersection.
 
-~~~tex
-Let $\mathcal U$ be a nonempty relatively open subset of $\mathcal C$.
-By Section~\ref{sec:measures} it is open in $\Met^\infty(M)$,
-a Baire space since it is an open subset of the Fr\'echet space of
-smooth symmetric two-tensors. Choose $g_0\in\mathcal U$ in both the
-residual set of Section~\ref{sec:inputs} and that of
-\cite[Theorem~1.1]{LiStaffa}. The latter supplies a base-equidistributed
-sequence, also for continuous tests by uniform approximation.
-~~~
+### Step 1: The smooth metric topology is completely metrizable
 
-The source argument is located at paper/sections/06-conclusion.tex:36-41.
+Justification: For each point use the tangent-induced trivialization of the bundle of symmetric bilinear forms, on its open base set. The trivialization at each point contains that point in its base set, so this indexed family covers the surface. TauCeti's `chartCInftyTopology_eq_frameTopology` identifies the metric topology with the frame topology for this cover. Apply `isCompletelyMetrizableSpace_frameTopology` at smooth order on the compact base. This picks a compatible complete metric on the positive cone. The paper's openness observation in the symmetric section space alone supplies Baire, and this argument also supplies the first conjunct of the frozen statement.
+
+### Step 2: The prescribed open set meets the simultaneous residual conditions
+
+Justification: Install complete metrizability from Step 1 to obtain `BaireSpace` by instance inference. The residual filter is closed under countable intersections, so the intersection of the given natural-number family belongs to it. Apply `dense_of_mem_residual`, then use that a dense set meets the given nonempty open set. Commuting the two factors of the intersection gives the exact order of the frozen conclusion.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
-
-- Import `GrassmannianEquidistribution.smoothMetric_completelyMetrizable` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Topology.lean:32` at `836d63c`.
-- Import `GrassmannianEquidistribution.smoothMetric_baire` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Topology.lean:44` at `836d63c`.
+Port the proof bodies from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Topology.lean:32–47` and add the countable residual intersection in the provider.
 
 ## Open issues
-
-
+- [filled] Complete metrizability of the positive metric cone and the countable residual intersection are made explicit.
 
 ## Review log
 

@@ -34,36 +34,26 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D1-liouville](GE-D1-liouville.m
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:332–345).
+Outline. Project the closed separation tests from the product with the probability space of the specified reference sphere, then identify which metrics avoid all tests.
 
-~~~tex
-For each $n\ge1$ the set
-\[
- B_n=\{g\in\Met^\infty(M):d_w(\mu,m_g)\ge1/n
-                   \text{ for some }\mu\in\mathcal P_g\}
-\]
-is closed by compactness of $\Prob(Y)$, the closed graph property
-in Section~\ref{sec:measures} and weak continuity of $m_g$.
-Consequently
-\[
- \{g:\mathcal P_g=\{m_g\}\}
-   =\bigcap_{n\ge1}\bigl(\Met^\infty(M)\setminus B_n\bigr)
-\]
-is a $G_\delta$, dense in $\mathcal C$ by
-Proposition~\ref{prop:density}.
-~~~
+### Step 1: Radial transport presents the same competitors on one sphere
 
-Use [GE-S2-graph](GE-S2-graph.md), [GE-S2-cont](GE-S2-cont.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:331-345.
+Justification: Fix the supplied reference metric $r$ and put $K=\operatorname{Prob}(S_rM)$ with its weak topology. Let $R_{g,r}$ normalize a $g$-unit vector with respect to $r$. The radial maps in opposite directions are continuous inverses, and pushforward by them is inverse on probabilities. Consequently each $g$-competitor corresponds bijectively to a $\nu\in K$ with $(R_{r,g})_*\nu\in\mathcal P_g$. The graph of this fixed-space condition is the first conjunct of [GE-S2-graph](GE-S2-graph.md) at $r$. Its reference Liouville point $L(g)=(R_{g,r})_*m_g$ is continuous by the third conjunct of [GE-S2-cont](GE-S2-cont.md). The reference sphere is compact Hausdorff and metrizable, so its weak probability space is compact.
+
+### Step 2: Each specified bad set is closed
+
+Justification: In the product of smooth metrics with $K$, intersect the graph from Step 1 with the inverse image of the closed ray $[1/(n+1),\infty)$ by $(g,\nu)\mapsto d(\nu,L(g))$. This map is continuous by the two coordinate maps and the assumed continuity of the uncurried $d$. Projection to the metric factor is a closed map because $K$ is compact. By the radial inverse in Step 1, its image is exactly the frozen bad set at index $n$ in both directions.
+
+### Step 3: The bad sets detect precisely failure of exact equality
+
+Justification: By [GE-S2-liouville](GE-S2-liouville.md), $m_g\in\mathcal P_g$, so failure of equality is equivalent to the existence of $\mu\in\mathcal P_g$ distinct from $m_g$. Radial transport preserves distinctness. Nonnegativity and zero detection for $d$ imply strictly positive separation for this pair. Choose $n$ with $1/(n+1)$ strictly below the separation by the Archimedean property. Conversely, membership in any bad set implies positive separation and hence a measure distinct from $m_g$. This proves the requested union equality by extensionality. Its complement is the countable intersection of the open complements of the closed sets in Step 2, giving the requested $G_\delta$.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
-
-- Import `GrassmannianEquidistribution.uniqueness_metrics_isGδ` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Surfaces.lean:35` at `836d63c`.
+Port the fixed reference-space argument of `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Surfaces.lean:35–45` and the closed projection in `formalization/GrassmannianEquidistribution/Topology/ClosedGraph.lean:23–47`. The provider constructs the explicit separation tests, as required in the frozen statement.
 
 ## Open issues
-
-
+- [filled] The original library uses open neighborhoods of the diagonal and separates a Liouville-membership test. Here the given continuous separator supplies the exact thresholds, and the registered membership result supplies the reverse inclusion globally.
 
 ## Review log
 
