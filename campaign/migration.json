@@ -1325,7 +1325,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Shift": {
-   "commit": null,
+   "commit": "725f39b9b77ae91ef9981a40a30553f40ea9d00d",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.Asymptotic"
    ],
@@ -1333,8 +1333,8 @@
    "holder": "Statement lead",
    "id": "MIG-078",
    "lines": 37,
-   "since": "2026-12-14T16:49:56+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:50:06+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.StableSequences": {
    "commit": null,
@@ -1472,11 +1472,11 @@
     "GrassmannianEquidistribution.Topology.Covering.Loop"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-079",
    "lines": 64,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:49:58+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MetricDependence": {
    "commit": null,
