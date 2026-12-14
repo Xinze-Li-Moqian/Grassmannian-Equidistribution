@@ -36,63 +36,23 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D1-jacobi](GE-D1-jacobi.md), [G
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:15–65).
+Outline. Rewrite `GrassmannianEquidistribution.SmoothMetric.lemma31` with the individual support steps, then adapt the pointwise-to-inclusion wrapper `ExternalInputs.support`. Use paper/sections/03-conjugate-points.tex:8–20,40–66. Prove the oriented implication first for an arbitrary closed connected surface so that it applies upstairs without recursion.
 
-~~~tex
-Assume first that $M$ is oriented and form $F$ as in
-\eqref{eq:herglotz}. Suppose that $z\notin\supp\mu$ and that
-$\gamma_z$ has conjugate points. The complement of the support is
-open and invariant. Since $F_0=1$ and $F_1=0$, the regularity
-theorem in Section~\ref{sec:fourier} makes $F$ smooth near every
-point of the orbit of $z$.
+### Step 1: Supply the smooth representative in the oriented case
 
-Around any such point take a product chart $U\times J$ in this
-smooth locus disjoint from the support. For almost every $x\in U$
-we have $\mu_x(J)=0$. By \eqref{eq:disintegration}, for $0<r<1$
-the angular Abel means of $F$ are
-\[
- 1+2\sum_{k\ge1}r^ka_k(x)e^{ik\theta}
-   =\int\frac{1+r e^{i(\theta-\phi)}}
-              {1-r e^{i(\theta-\phi)}}\,d\mu_x(\phi).
-\]
-The left side tends to $F$ in distributions by rapid decay of
-the test coefficients. On every $J'\Subset J$ the denominator on
-the right stays uniformly away from zero for $\phi\notin J$ as
-$r\uparrow1$. The kernel and its angular derivatives thus converge
-uniformly there. Bounded convergence therefore identifies the limit
-in distributions with the boundary value of the integral on
-$U\times J'$. Both representatives are smooth in the angle for
-almost every $x$. Thus for almost every $x$ the identity and its
-angular derivative hold for every $\theta\in J'$, giving
-\begin{equation}\label{eq:gap}
- \begin{aligned}
- F(x,\theta)&=i\int\cot\!\left(\frac{\theta-\phi}{2}\right)
-                                  d\mu_x(\phi),\\
- V\operatorname{Im} F(x,\theta)
-   &=-\frac12\int\csc^2\!\left(\frac{\theta-\phi}{2}\right)
-                                  d\mu_x(\phi)\le-\frac12 .
- \end{aligned}
-\end{equation}
-The inequality uses that $\mu_x$ has mass one. By smoothness it
-holds everywhere along the orbit.
+Justification: Fix an orientation, admissible μ and a direction z with conjugate points. Suppose z lies outside support. [GE-S3-regular](GE-S3-regular.md) applied to these hypotheses gives an open W containing φₜz for every t, disjoint from the support, and a function F representing the indicated series there. Retain the entire recOn witness, including convergence of the partial sums with constant term one and doubled positive modes. These are precisely the series and pairing in [GE-S3-J](GE-S3-J.md), so apply it to this F, W and the full orbit inclusion.
 
-Put $h=\operatorname{Im} F$. Since $Xh=0$ in a neighborhood of
-the orbit, $dh$ annihilates $X$ and is transported by the cotangent
-flow there. The calculation in Section~\ref{sec:fourier} shows that
-\[
- j(t)=-dh_{\varphi_t^g z}(V)
-\]
-solves $j''+K_g(\gamma_z(t))j=0$. By \eqref{eq:gap} it is at least
-$1/2$ for every $t\in\mathbb R$. This contradicts
-\eqref{eq:positive-jacobi} and the negative variation in
-\eqref{eq:index}.
+### Step 2: Contradict conjugacy
 
-On a nonorientable surface, use the lift of $\mu$ from
-Section~\ref{sec:measures}. Conjugate points lift by local isometry
-and the image of the lifted support lies in $\supp\mu$.
-~~~
+Justification: The resulting function j(t)=−Im(VF(φₜz)) is smooth on ℝ, is bounded below by 1/2 at every time and satisfies j″+(scalarCurvature/2)j=0 along the projected orbit. Restrict smoothness to order two, infer strict positivity and move the curvature term to the right. The second conclusion of [GE-L2.4](GE-L2.4.md) now excludes conjugate points for that same projected curve. This contradicts the starting hypothesis and proves oriented support inclusion. For orientable M choose any orientation and apply this implication.
 
-Use [GE-S3-J](GE-S3-J.md), [GE-S3-cover](GE-S3-cover.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:14-66.
+### Step 3: Pass to the connected orientation double cover otherwise
+
+Justification: For nonorientable M the orientation cover is connected. Indeed a proper nonempty clopen subset would have locally constant sheet count, necessarily one by connectedness downstairs, giving a continuous choice of orientation. The cover carries the canonical orientation and the pullback metric. It is compact by lifting a finite cover by relatively compact patches whose closures lie inside evenly covered sets. Sheet charts give the remaining manifold and countability hypotheses. For any z downstairs choose a point above its base and lift its unit vector by the inverse differential of the local isometry. This gives w with p(w)=z for the prescribed sphere projection p, and witnesses nonemptiness upstairs.
+
+### Step 4: Transfer the direction and the measure together
+
+Justification: Take the sheet-average lift μ̂ of μ. [GE-L2.2](GE-L2.2.md) gives μ̂ admissible for the pullback metric. [GE-S3-cover](GE-S3-cover.md) applied to nonorientability and the original admissibility gives both transfer of conjugate points to w and p(supp μ̂)⊆supp μ. Steps 1–2 with the canonical orientation upstairs put w in supp μ̂. Projecting gives z∈supp μ. The argument started with an arbitrary member of the conjugate-direction set, proving the required inclusion.
 
 ## Lean correspondence
 
