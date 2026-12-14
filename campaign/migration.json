@@ -2067,7 +2067,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.VectorBundle.Section.AnalyticApproximation": {
-   "commit": null,
+   "commit": "e8425d2bd3ac51c3254bf4a8232377fa59122c16",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.VectorBundle.Section.AnalyticGenerators"
    ],
@@ -2075,8 +2075,8 @@
    "holder": "Lead 6",
    "id": "MIG-086",
    "lines": 99,
-   "since": "2026-12-14T16:50:58+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:51:20+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.VectorBundle.Section.AnalyticGenerators": {
    "commit": "d651ae0d2a597ee7758e0c947ca166f2ebaf395b",
@@ -2116,11 +2116,11 @@
     "GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-088",
    "lines": 52,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:51:13+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.LinearAlgebra.Planar.Diagonalization": {
    "commit": null,
