@@ -34,22 +34,15 @@ See [GE-D1-orbit](GE-D1-orbit.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:62–71).
+Outline. The interval description is supplied for the given quotient. Use the time map on each fibre directly, as in paper/sections/06-conclusion.tex:62–71.
 
-~~~tex
-This projection is injective. A deck transformation identifying two
-of the vectors would preserve the strip and its longitudinal
-direction. Since the vectors are on the same transverse interval,
-its longitudinal shift would be zero. Its action on that interval
-would then have a fixed point, impossible for a nonidentity deck
-transformation. If a point of the quotient has period $T>0$, the
-time-$T$ map preserves its fiber and has a fixed point there by the
-interval fixed point theorem. In particular the quotient flow has
-no stationary points, since one would give arbitrarily short
-positive periods upstairs.
-~~~
+### Step 1: Restrict the return to a nonempty compact interval or singleton
 
-Use [GE-S6-lower](GE-S6-lower.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:62-71.
+Justification: Fix $y$ and $T>0$ with $ψ_T y=y$. Surjectivity provides a point in the fibre over $y$. For every point $z$ of that fibre the semiconjugacy gives $q(φ_T z)=ψ_T y=y$. Restricting the continuous time map to this subtype thus gives a continuous self-map. On a subsingleton its value equals its argument. Otherwise choose the supplied homeomorphism to $[0,1]$ and conjugate the self-map by it. The continuous real difference between this interval map and the identity is nonnegative at zero and nonpositive at one. The intermediate value theorem gives a zero, whose inverse image is fixed by $φ_T$. In either case, taking the underlying vector gives the requested two equalities at the original time.
+
+### Step 2: Rule out stationary quotient points
+
+Justification: Apply [GE-S6-lower](GE-S6-lower.md) at $g$ to get a common positive lower bound $b$ on marked periods. A stationary point would return at $b/2>0$. Step 1 then gives a unit vector fixed at that time. The vector cannot be stationary since its projected curve has unit initial velocity, as in GrassmannianEquidistribution.SmoothMetric.exists_flow_ne. Bundle the vector, this time, positivity, nonstationarity and the return equality into a marked orbit. Its lower bound $b≤b/2$ contradicts $b>0$. This uses a single return time, so the fixed lift need not be independent of time.
 
 ## Lean correspondence
 
