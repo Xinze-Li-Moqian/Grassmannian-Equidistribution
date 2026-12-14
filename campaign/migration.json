@@ -499,14 +499,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.PositiveModes": {
-   "commit": null,
+   "commit": "79c03dfc53ac8052490e58f306478e6aea9e0e97",
    "deps": [],
    "depth": 0,
    "holder": "Lead 6",
    "id": "MIG-018",
    "lines": 107,
-   "since": "2026-12-14T16:23:55+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:24:40+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.Series": {
    "commit": null,
@@ -537,11 +537,11 @@
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-019",
    "lines": 34,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:24:20+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.ConicSummation": {
    "commit": null,
