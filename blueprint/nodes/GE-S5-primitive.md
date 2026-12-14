@@ -49,3 +49,4 @@ Partial. The cited declarations cover ingredients only.
 - [note] Independent of the sufficient Portmanteau argument for distinct traces.
 
 ## Review log
+- 2026-12-14 | reviewer: ctx_b81aa6c7ee1f | scope: statement | verdict: pass | campaign/reviews/special-leaves-statement-v1.md
