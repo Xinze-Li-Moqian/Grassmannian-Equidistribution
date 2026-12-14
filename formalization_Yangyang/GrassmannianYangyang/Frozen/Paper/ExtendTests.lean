@@ -7,6 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.ProjectedEquidistributed
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.AreaProbability
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.ExtendTests
 
 @[expose] public noncomputable section
 
@@ -33,6 +34,7 @@ theorem extendTests
           f (baseProjection g (geodesicFlow g t (a j).point))) /
           (∑ j ∈ Finset.range (n+1), (a j).period)) atTop
         (𝓝 (∫ x, f x ∂(areaProbability g : Measure M)))) :
-    ProjectedEquidistributed a (baseProjection g) (areaProbability g) := by sorry
+    ProjectedEquidistributed a (baseProjection g) (areaProbability g) :=
+  Provider.extendTests g a h
 
 end GrassmannianYangyang
