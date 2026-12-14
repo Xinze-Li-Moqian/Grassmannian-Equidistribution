@@ -9,6 +9,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 public import GrassmannianPorted.Paper.Definitions.Geometry.FreeClass
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 public import TauCeti.Geometry.Manifold.Orientation.Cover.Smooth
+import GrassmannianYangyang.Provider.Paper.QuotientSpecification
 
 @[expose] public noncomputable section
 
@@ -54,6 +55,7 @@ theorem quotientSpecification
     (Function.Surjective q ∧ (∀ (t : ℝ) (z : S), q (Φ t z) = ψ t (q z)) ∧
       (∀ v w : S, q v = q w ↔ related v w)) →
     ∀ {n : ℕ} (f : Fin n → C(X,ℝ)) (ε : ℝ), 0 < ε → ∃ x : X, ∃ T > 0, ψ T x = x ∧
-      ∀ i : Fin n, |(∫ t in (0:ℝ)..T, f i (ψ t x))/T - ∫ z, f i (q z) ∂m₀| < ε := by sorry
+      ∀ i : Fin n, |(∫ t in (0:ℝ)..T, f i (ψ t x))/T - ∫ z, f i (q z) ∂m₀| < ε :=
+  Provider.quotientSpecification g p hp hs ψ hχ ho hf q
 
 end GrassmannianYangyang
