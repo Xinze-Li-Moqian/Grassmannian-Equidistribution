@@ -707,5 +707,573 @@
     "external_inputs": [],
     "distance": "different",
     "gap": "Global minimization alone gives no auxiliary hyperbolic tracking constant or ideal-end extension."
+  },
+  {
+    "node": "GE-P3.5",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.proposition35",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Proof.lean",
+        "line": 34,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.proposition35",
+        "file": "formalization/ExternalInputs/DensityApplications.lean",
+        "line": 38,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.abbondandoloMajer",
+        "node": "GE-X-abbondandoloMajer"
+      },
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSingularSupport",
+        "node": "GE-T2.8"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.contreras",
+        "node": "GE-T2.11"
+      },
+      {
+        "declaration": "ExternalInputs.contrerasOliveira",
+        "node": "GE-X-contrerasOliveira"
+      },
+      {
+        "declaration": "ExternalInputs.liStaffa",
+        "node": "GE-X-liStaffa"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      },
+      {
+        "declaration": "ExternalInputs.morseIndex",
+        "node": "GE-X-morseIndex"
+      },
+      {
+        "declaration": "ExternalInputs.strohmaierWitten",
+        "node": "GE-T2.10"
+      },
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      },
+      {
+        "declaration": "ExternalInputs.whitneyApproximation",
+        "node": "GE-X-whitneyApproximation"
+      },
+      {
+        "declaration": "ExternalInputs.whitneyEmbedding",
+        "node": "GE-X-whitneyEmbedding"
+      }
+    ],
+    "distance": "identical",
+    "gap": "Same relative density in the conjugate locus after unfolding the subtype. The fourteen inputs belong to the original route."
+  },
+  {
+    "node": "GE-S3-C2",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.continued_homoclinic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Openness.lean",
+        "line": 32,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.isOpen_markedHomoclinic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Openness.lean",
+        "line": 84,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.isOpen_of_smooth_families",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothFamilies.lean",
+        "line": 23,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      }
+    ],
+    "distance": "different",
+    "gap": "Smooth-family openness does not imply C² openness on smooth metrics or persistence of the same test in that topology."
+  },
+  {
+    "node": "GE-S3-Gdelta",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.uniqueness_metrics_isGδ",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Surfaces.lean",
+        "line": 35,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Extract the closed separation sets from the proof for the chosen compatible probability metric."
+  },
+  {
+    "node": "GE-S3-approx",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.analytic_metric_density",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/Whitney.lean",
+        "line": 54,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.analytic_metric_density",
+        "file": "formalization/ExternalInputs/WhitneyApplications.lean",
+        "line": 26,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.whitneyApproximation",
+        "node": "GE-X-whitneyApproximation"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Transfer finite chart-order approximation to the fixed model and check analyticity of its prescribed pullback."
+  },
+  {
+    "node": "GE-S3-baire",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.smoothMetric_completelyMetrizable",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Topology.lean",
+        "line": 32,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.smoothMetric_baire",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Topology.lean",
+        "line": 44,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Apply complete metrizability and the Baire property to the countable residual intersection."
+  },
+  {
+    "node": "GE-S3-cross",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.EmbeddedFlow.SectionFamily.Periodic.branch_graph",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/StableManifold/BranchGraph.lean",
+        "line": 34,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.EmbeddedFlow.BranchCoordinates.tangent_arc",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Tangent.lean",
+        "line": 36,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.EmbeddedFlow.BranchCoordinates.crossing",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Crossing.lean",
+        "line": 49,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.EmbeddedFlow.SectionFamily.Periodic.off_orbit",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Homoclinic.lean",
+        "line": 41,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.EmbeddedFlow.SectionFamily.persistence",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Persistence.lean",
+        "line": 32,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Restrict the branch coordinate construction to the chosen arcs and keep the crossing off the continued orbit."
+  },
+  {
+    "node": "GE-S3-descend",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.rigidity_of_marked",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Analytic.lean",
+        "line": 37,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.rigidity_of_marked",
+        "file": "formalization/ExternalInputs/AnalyticApplications.lean",
+        "line": 135,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.abbondandoloMajer",
+        "node": "GE-X-abbondandoloMajer"
+      },
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      },
+      {
+        "declaration": "ExternalInputs.strohmaierWitten",
+        "node": "GE-T2.10"
+      },
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Package the specified upstairs mark as the oriented or lifted alternative for analytic descent."
+  },
+  {
+    "node": "GE-S3-disk",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.SymplecticDiskReturn.flow_cycles",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Cycles.lean",
+        "line": 46,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.SymplecticDiskReturn.area",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Cycles.lean",
+        "line": 36,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.nondegenerate_of_simple",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_12/Proof.lean",
+        "line": 38,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Retain the sum of hitting times from the proof and apply simple spectrum to every closing iterate."
+  },
+  {
+    "node": "GE-S3-family",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.smooth_ambientMotion",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/RadialFamily.lean",
+        "line": 48,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.geodesic_section",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/TransverseDisk.lean",
+        "line": 38,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.EmbeddedFlow.SectionFamily.periodic_continuation",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Periodic.lean",
+        "line": 53,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.EmbeddedFlow.SectionFamily.Periodic.hyperbolic",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Variation.lean",
+        "line": 55,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Assemble radial section and corrected period, then restrict joint regularity to one smaller disk for C¹ convergence."
+  },
+  {
+    "node": "GE-S3-hyper",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.hyperbolic_with_test",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Hyperbolic.lean",
+        "line": 64,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.TwistJet.hyperbolic_near",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Hyperbolic.lean",
+        "line": 33,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Use the neighborhood version of the twist result inside the strict negative-test locus."
+  },
+  {
+    "node": "GE-S3-mark",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.homoclinic_or_lift",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Homoclinic.lean",
+        "line": 39,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.negativeIndex",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Index.lean",
+        "line": 37,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.marked_homoclinic",
+        "file": "formalization/ExternalInputs/OrientationApplications.lean",
+        "line": 39,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.contrerasOliveira",
+        "node": "GE-X-contrerasOliveira"
+      },
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Retain the particular lift and original compact test before existentially packaging the marked orbit."
+  },
+  {
+    "node": "GE-S3-model",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.exists_analytic_model",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/AnalyticModel.lean",
+        "line": 26,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.exists_analytic_model",
+        "file": "formalization/ExternalInputs/WhitneyApplications.lean",
+        "line": 37,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.whitneyApproximation",
+        "node": "GE-X-whitneyApproximation"
+      },
+      {
+        "declaration": "ExternalInputs.whitneyEmbedding",
+        "node": "GE-X-whitneyEmbedding"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Extract the analytic atlas and embedding from the transferred model. The original application uses both Whitney inputs."
+  },
+  {
+    "node": "GE-S3-open",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.isOpen_markedHomoclinic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Openness.lean",
+        "line": 84,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.isOpen_of_smooth_families",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothFamilies.lean",
+        "line": 23,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Pull back smooth openness along the specified cover and restrict to the conjugate locus."
+  },
+  {
+    "node": "GE-S3-project",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.projectedEquidistributed_of_unique_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Equidistribution.lean",
+        "line": 27,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.cumulative_tendsto_of_unique_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/WeakLimits.lean",
+        "line": 61,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Pair cumulative convergence with its pushforward to unoriented lines."
+  },
+  {
+    "node": "GE-S3-select",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.select_negative_orbit",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Selection.lean",
+        "line": 56,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.generic_negative_orbit",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Selection.lean",
+        "line": 34,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.normalIndex_persists",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Persistence.lean",
+        "line": 58,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.liStaffa",
+        "node": "GE-X-liStaffa"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      },
+      {
+        "declaration": "ExternalInputs.blpSingularSupport",
+        "node": "GE-T2.8"
+      },
+      {
+        "declaration": "ExternalInputs.morseIndex",
+        "node": "GE-X-morseIndex"
+      },
+      {
+        "declaration": "ExternalInputs.contreras",
+        "node": "GE-T2.11"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Keep the prime representative and prove stability of this fixed test in chart C² rather than only smooth openness."
+  },
+  {
+    "node": "GE-S3-sequences",
+    "package": "density",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Saddle.stable_sequences",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/StableManifold/StableSequences.lean",
+        "line": 25,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Saddle.stable_graph",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Graph.lean",
+        "line": 54,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.EmbeddedFlow.SectionFamily.Periodic.flipped_saddle",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Reverse.lean",
+        "line": 83,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The stable graph uses a jointly C¹ real parameter. Arbitrary C¹-convergent sequences of recentered saddle germs require an additional argument."
   }
 ]
