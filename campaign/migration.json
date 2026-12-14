@@ -294,7 +294,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Pullback": {
-   "commit": null,
+   "commit": "8cd1891654b4fa11eec2e5f10e648ca755770b1c",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.LatticeExpansion",
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.NonstationaryPhase",
@@ -305,8 +305,8 @@
    "holder": "Statement lead",
    "id": "MIG-152",
    "lines": 138,
-   "since": "2026-12-14T17:01:43+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:02:07+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.SingularSupport": {
    "commit": null,
@@ -732,11 +732,11 @@
     "GrassmannianEquidistribution.Dynamics.Flow.StableTube"
    ],
    "depth": 5,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-153",
    "lines": 69,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:02:07+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.IteratedReturn": {
    "commit": "4de160f46a3542b889a1057de19778f4c711925c",
