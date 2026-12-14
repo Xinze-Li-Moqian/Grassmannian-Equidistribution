@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.liouvilleCurrent
+lean_module: GrassmannianYangyang.Frozen.Paper.LiouvilleCurrent
 ---
 
 # GE-D4-L: Liouville current
@@ -35,7 +37,24 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Candidate `GrassmannianYangyang.liouvilleCurrent` specializes the graph of GE-D4-push to the finite measure of GE-D4-mass. The graph retains the source invariance and no-conjugate-points conditions. The same push forgets orientation after taking the oriented transverse law. The real marked-length pairing normalization is supplied by GE-S4-crofton.
+
+```lean consumer-uses
+noncomputable section
+open MeasureTheory Module GrassmannianYangyang
+open scoped ContDiff Manifold
+local notation "EndpointPairs" =>
+  {q : ℂ × ℂ // ∃ a b : ℂ, ‖a‖ = 1 ∧ ‖b‖ = 1 ∧ a ≠ b ∧ (a + b, a * b) = q}
+universe u v
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
+    [CompactSpace M] [T2Space M] [SecondCountableTopology M]
+    [MeasurableSpace M] [BorelSpace M] [Nonempty M]
+    (g : SmoothMetric B M) (p : C(Metric.ball (0 : ℂ) 1, M)) (hp : IsCoveringMap p)
+example (α : Measure EndpointPairs) : Prop := liouvilleCurrent g p hp α
+end
+```
 
 ## Open issues
 
