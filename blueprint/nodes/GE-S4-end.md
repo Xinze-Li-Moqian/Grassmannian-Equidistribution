@@ -1,7 +1,7 @@
 ---
 id: GE-S4-end
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:74-89"
 package: currents
 statement_inputs: [GE-D4-current, GE-D2-radial, GE-D1-region, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.jointEndpointContinuity
 lean_module: GrassmannianYangyang.Frozen.Paper.JointEndpointContinuity
+lean_fingerprint: n1:000000004da5250e
 ---
 
 # GE-S4-end: Joint endpoint continuity
