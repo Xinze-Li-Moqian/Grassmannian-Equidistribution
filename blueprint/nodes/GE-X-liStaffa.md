@@ -1,7 +1,7 @@
 ---
 id: GE-X-liStaffa
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "Li–Staffa Thm. 1.1, arXiv 2205.13694v3 pp. 1–2 · paper/sections/01-introduction.tex:5-8 · paper/sections/03-conjugate-points.tex:214-215 · paper/sections/06-conclusion.tex:19-23"
 package: literature
 statement_inputs: [GE-D1-metric, GE-D1-curve, GE-D1-area, GE-D1-orbit, GE-D1-flow, GE-D1-base, GE-D1-sphere, GE-D1-normal]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalLiStaffa
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalLiStaffa
+lean_fingerprint: n1:00000000141efb9a
 ---
 
 # GE-X-liStaffa: Li–Staffa Thm. 1.1, arXiv 2205.13694v3 pp. 1–2
