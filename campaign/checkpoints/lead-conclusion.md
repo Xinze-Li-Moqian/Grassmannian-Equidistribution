@@ -134,3 +134,5 @@ The standing rule in msg_bc1e5cef363d keeps this claim through acceptance. After
 Before launching any reviewer, apply the campaign-wide cap in msg_ec54f171574e. Use the third number from `sysctl -n vm.loadavg`. The cap is six below 10, four from 10 through 12, and two above 12. Prioritize acceptance reviews in GE-T1.1 critical-path order and choose an independent Codex or Antigravity reviewer across families, with Claude as the last resort.
 
 If the load-based cap blocks an otherwise eligible review, send intake a ready_for_review message with the node, review scope, and the phrase “waiting for a review slot” (msg_bde460efb60a). Launch every reviewer with `campaign_ops.py launch --role reviewer` so that the campaign event ledger includes the launch.
+
+Under msg_34a7d4b5009c, the orchestrator prepares expansions in GE-T1.1 priority order ahead of the leads. Use an existing expansion as the starting point for the Lean sketch. For hard nodes, wait for the independent expansion PASS. Report any gap in the expansion to the coordinator.
