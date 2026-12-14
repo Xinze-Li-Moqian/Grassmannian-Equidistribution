@@ -34,25 +34,15 @@ See [GE-D1-metric](GE-D1-metric.md), [GE-D1-flow](GE-D1-flow.md), [GE-D1-orbit](
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:115–127).
+Outline. Apply the uniqueness implication to the same sequence of marked orbits (paper/sections/06-conclusion.tex:108–128). The projection argument of GrassmannianEquidistribution.projectedEquidistributed_of_unique_admissible is supplied here by GE-S3-project.
 
-~~~tex
-For $M=S^2$ and $\mu\in\mathcal P_g$ put $u=\mu-m_g$, as a
-distribution relative to $m_g$. Then $Xu=0$ and $u_0=u_1=0$.
-As in \cite[Lemmas~2.2 and~5.2]{BLP}, the operator $\eta_-$ on
-$\Omega_k$ is injective for $k\ge1$ since the sphere has no
-nonzero holomorphic $k$-differentials. Elliptic regularity gives
-the same injectivity on distributions. Starting at $k=1$ in
-\eqref{eq:fourier} and proceeding by induction gives $u_k=0$
-for all $k>0$. The negative modes vanish by conjugation.
-This part of the proof of \cite[Lemma~5.2]{BLP} uses no curvature
-assumption. Thus $\mathcal P_g=\{m_g\}$ for every metric on $S^2$,
-and the same holds on $\mathbb{RP}^2$ by the lift in
-Section~\ref{sec:measures}. The weak-limit argument following
-\eqref{eq:averages} proves the corollary.
-~~~
+### Step 1: Obtain uniqueness at the supplied metric
 
-Use [GE-S6-sphere](GE-S6-sphere.md), [GE-S3-project](GE-S3-project.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:108-128.
+Justification: Apply [GE-S6-sphere](GE-S6-sphere.md) to $g$ and the positive Euler characteristic hypothesis. This gives equality of the admissible set with the singleton Liouville probability on the original surface, including the nonorientable case.
+
+### Step 2: Select the line-space conclusion
+
+Justification: Fix an arbitrary sequence $a$ and its base equidistribution proof. Supply the equality of Step 1, $a$ and that proof to [GE-S3-project](GE-S3-project.md). The second conjunct is exactly projected equidistribution along the line projection against line probability. It retains the original order and every marked period. Universal introduction on the sequence and implication give the assertion.
 
 ## Lean correspondence
 
