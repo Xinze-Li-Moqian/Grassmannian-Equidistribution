@@ -1,7 +1,7 @@
 ---
 id: GE-S6-lift
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · paper/sections/06-conclusion.tex:62-71"
 package: special
 statement_inputs: [GE-D1-orbit, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.periodicFibreLift
 lean_module: GrassmannianYangyang.Frozen.Paper.PeriodicFibreLift
+lean_fingerprint: n1:00000000c5d5f310
 ---
 
 # GE-S6-lift: Lift quotient periods
