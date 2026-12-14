@@ -38,3 +38,4 @@ The candidate fixes the explicit complex disk distance and the same signed-time 
 None.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_57943116ca52 | scope: statement | verdict: pass | campaign/reviews/currents-disk-limits-and-boundary-statement-v1.md
