@@ -2233,7 +2233,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Homoclinic": {
-   "commit": null,
+   "commit": "76495ff06524d1566affae8abf1d59b2afc5d94f",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.WeakTransversality",
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
@@ -2242,8 +2242,8 @@
    "holder": "Statement lead",
    "id": "MIG-160",
    "lines": 37,
-   "since": "2026-12-14T17:03:23+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:03:57+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Dynamics.KupkaSmale": {
    "commit": null,
@@ -2278,11 +2278,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
    ],
    "depth": 5,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-161",
    "lines": 44,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:03:41+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Twist": {
    "commit": null,
