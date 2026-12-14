@@ -11,6 +11,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
+import GrassmannianYangyang.Provider.Paper.AdmissibleClusters
 
 @[expose] public noncomputable section
 
@@ -40,6 +41,7 @@ theorem admissibleClusters
         (fun i ↦ symmetrizedOrbit (reversal g) (γ i)))
     let cluster := fun ν : ProbabilityMeasure S ↦
       ∃ k : ℕ → ℕ, StrictMono k ∧ Tendsto (fun n ↦ avg (k n)) atTop (𝓝 ν)
-    (∃ ν : ProbabilityMeasure S, cluster ν) ∧ ∀ ν : ProbabilityMeasure S, cluster ν → ν ∈ admissible g := by sorry
+    (∃ ν : ProbabilityMeasure S, cluster ν) ∧ ∀ ν : ProbabilityMeasure S, cluster ν → ν ∈ admissible g :=
+  Provider.admissibleClusters g γ he
 
 end GrassmannianYangyang
