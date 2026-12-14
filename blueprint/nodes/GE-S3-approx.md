@@ -1,28 +1,25 @@
 ---
 id: GE-S3-approx
 kind: step
-status: statement-frozen
+status: statement-specified
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:306-322"
 package: density
 statement_inputs: [GE-D1-metric, GE-D2-cover, GE-D1-sphere]
 proof_inputs: [GE-X-whitneyApproximation]
 owner: unassigned
-interface_version: 1
+interface_version: 2
 difficulty: hard
 variant: source
 ml: []
 lean_target: GrassmannianYangyang.analyticApproximation
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticApproximation
-lean_fingerprint: n1:00000000920e3828
 ---
 
 # GE-S3-approx: Approximate in the chosen finite orders
 
 ## Statement
 
-Inside any smooth neighborhood choose finite derivative controls, approximate symmetric coefficient functions analytically and preserve positivity. The pullback to the orientation cover is analytic in its lifted atlas.
-
-For each finite r≥2 and each Cʳ neighborhood of the starting smooth metric there is an analytic metric in it, with analytic pullback to the orientation cover.
+On a compact analytic model equipped with an analytic Euclidean embedding with injective tangent derivative, every chart Cʳ neighborhood of a smooth metric, for finite r≥2, contains an analytic metric whose prescribed orientation-cover pullback is analytic.
 
 ## Conventions
 
@@ -67,7 +64,7 @@ Relative to registered literature inputs.
 
 ## Open issues
 
-- [doubt] The registered Whitney approximation needs an analytic Euclidean embedding of the same analytic atlas being approximated. The frozen model theorem supplies a potentially different analytic manifold and a smooth diffeomorphism, which does not transport analyticity to the already fixed atlas. The proposed v2 takes the analytic embedding and injective tangent derivative as explicit data supplied by the model choice at Proposition 3.5.
+- [filled] Version 2 records the analytic immersion and embedding on the same atlas as the metric. Proposition 3.5 supplies this embedding from its compatible model choice.
 
 ## Review log
 
