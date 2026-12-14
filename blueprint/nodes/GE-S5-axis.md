@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.liftedAxis
 lean_module: GrassmannianYangyang.Frozen.Paper.LiftedAxis
 lean_fingerprint: n1:00000000edb580e9
+provider_target: GrassmannianYangyang.Provider.liftedAxis
+provider_module: GrassmannianYangyang.Provider.Paper.LiftedAxis
+layer: paper
 ---
 
 # GE-S5-axis: Lift to a marked axis
@@ -65,6 +68,8 @@ Justification: Choose $p(s)=c(rs)$ for $s\in\mathbb R$. It is continuous, $p(0)=
 ## Lean correspondence
 
 Steps 1–2 adapt the initial-tangent construction and lift uniqueness argument of `GrassmannianEquidistribution.axis_of_periodic` (`formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Axis.lean:51–89`) to the frozen marked flow and to an arbitrary continuous lift. Step 3 adapts the clamped witness from `GrassmannianEquidistribution.exists_displacement_le_length` (`formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/LengthLift.lean:47–62`) and exports the actual lift. Step 4 applies `GrassmannianYangyang.universalCoverMinimization` and uses the piecewise length comparison from the argument of `GrassmannianEquidistribution.lift_edist_le_length` in that same file. Step 5 supplies a witness for the exact endpoint-constrained infimum.
+
+`GrassmannianYangyang.Provider.liftedAxis` proves the frozen type using `GE-S4-min` and the declared statement inputs. The provider reuses the piecewise induction through `GrassmannianEquidistribution.lift_edist_le_length` and proves the upper bound by constructing a rescaled lift whose projection has the exact marked length.
 
 ## Open issues
 
