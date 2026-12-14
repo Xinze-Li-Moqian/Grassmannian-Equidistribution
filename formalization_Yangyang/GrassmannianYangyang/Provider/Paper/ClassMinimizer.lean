@@ -224,7 +224,6 @@ private lemma periodic_of_min_displacement (g : SmoothMetric B M)
 
 end Helpers
 
-omit [Fact (finrank ℝ B = 2)] [MeasurableSpace M] [BorelSpace M] in
 /-- Every nontrivial free homotopy class on a compact connected surface has a closed geodesic
 representative minimizing piecewise-`C¹` length (`GE-S5-exist`). -/
 theorem classMinimizer
@@ -233,6 +232,8 @@ theorem classMinimizer
       ∀ c : ℝ → M, IsPiecewiseContMDiffOn 𝓘(ℝ, B) 1 c 0 1 ∧
       HasMonodromy (UniversalCover.proj (x₀ := o)) δ (fun t ↦ c t.val) →
       ENNReal.ofReal γ.period ≤ g.loopLength c := by
+  have _ : Fact (finrank ℝ B = 2) ∧ Nonempty (MeasurableSpace M) ∧ BorelSpace M :=
+    ⟨inferInstance, ⟨inferInstance⟩, inferInstance⟩
   let _ := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
   let _ := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
   let _ : PathConnectedSpace M := pathConnectedSpace_iff_connectedSpace.mpr inferInstance
