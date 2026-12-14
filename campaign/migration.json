@@ -577,16 +577,16 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Normed.Module.ProductDeterminant": {
-   "commit": null,
+   "commit": "ee20b2d7e53ffe5e8607f3dcbde9f8481280819c",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Normed.Module.ProductCoordinates"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-068",
    "lines": 37,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:46:15+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.ODE.PathSeries": {
    "commit": "f023bfaf7a3f23f0530370a8c9ebcf6ec924f477",
