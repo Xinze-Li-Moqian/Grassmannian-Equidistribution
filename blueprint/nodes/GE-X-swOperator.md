@@ -1,7 +1,7 @@
 ---
 id: GE-X-swOperator
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "paper/references.tex SW · arXiv 2302.02709v2 App. C p. 35"
 package: literature
 statement_inputs: [GE-D2-wave]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalWaveOperator
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalWaveOperator
+lean_fingerprint: n1:0000000080453d90
 ---
 
 # GE-X-swOperator: Analytic differential operators
