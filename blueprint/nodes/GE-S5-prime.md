@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "Contreras–Mazzucchelli arXiv 2407.02995v2 App. A.1 p. 15 · Contreras–Paternain §4 Thm. 4.1 proof and Cor. 4.2 pp. 14–25 · Contreras §2 pp. 766–767 · replaces paper 5:62–95 (paper/sections/05-selection.tex:62-95)"
 package: geodesics
-statement_inputs: [GE-D2-return, GE-D1-region, GE-D1-metric]
+statement_inputs: [GE-D2-return, GE-D1-region, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D4-chi, GE-D1-sphere]
 proof_inputs: [GE-X-symplecticReturn, GE-X-greenLine, GE-X-primeReturnPerturbation]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.primeHyperbolic
+lean_module: GrassmannianYangyang.Frozen.Paper.PrimeHyperbolic
 ---
 
 # GE-S5-prime: Robust real spectrum implies prime hyperbolicity
