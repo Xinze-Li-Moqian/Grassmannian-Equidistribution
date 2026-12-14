@@ -1,7 +1,7 @@
 ---
 id: GE-L2.13
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "§2 lem:lifted-kupka-smale (overleaf/sections/02-preliminaries.tex:338) · overleaf/sections/02-preliminaries.tex:338-346 · paper/sections/03-conjugate-points.tex:245-259"
 package: dynamics
 statement_inputs: [GE-D2-cover, GE-D2-KS, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-orbit]
