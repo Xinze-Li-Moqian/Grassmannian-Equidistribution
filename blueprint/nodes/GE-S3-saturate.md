@@ -34,19 +34,23 @@ See [GE-D2-KS](GE-D2-KS.md), [GE-D2-wave](GE-D2-wave.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:168–174).
+Outline. Follow paper/sections/03-conjugate-points.tex:168–174. Adapt `GrassmannianEquidistribution.Surface.analyticValue_flow` using test transport for arbitrary weak first integrals and the orbit-neighborhood argument of `GrassmannianEquidistribution.constant_at_homoclinic` for either time direction.
 
-~~~tex
-Lemma~\ref{lem:analytic} makes $u$ analytic near $\Gamma$. It is
-analytic on the flow saturation of this neighborhood, since flow
-maps are analytic and preserve $u$ as a distribution. Invariance
-is therefore a pointwise identity there. Write $c$ for the value
-on $\Gamma$. Both $W^s(\Gamma)$ and $W^u(\Gamma)$ lie in the
-saturation, and $u=c$ on them by convergence to $\Gamma$ in forward
-and backward time, respectively.
-~~~
+### Step 1: Integrate the weak equation on tests
 
-Use [GE-S3-realize](GE-S3-realize.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:168-174.
+Justification: Write φ for the geodesic flow and m for Liouville probability. Each time map is analytic by local analytic dependence for the analytic geodesic ODE composed over a finite time segment. For a smooth test ψ put ψₜ=ψ∘φₜ. The difference quotient at t converges to Xψₜ in the smooth test topology. Indeed the flow law gives this time derivative, and integrating the time derivative along a small time interval gives uniform convergence after every chart derivative on compact subpatches by joint smoothness. Compactness gives the global order-zero convergence. For any sequence of nonzero increments tending to zero the errors satisfy TestNull. Distributional continuity and linearity now give derivative u(Xψₜ)=0 for t↦u(ψₜ). Hence u(ψₜ)=u(ψ) for every t.
+
+### Step 2: Transport the local representative
+
+Justification: On Vₜ=φₜ(V) use fₜ=f∘φ_{−t}, analytic there by the chart composition rule. If ψ has closed support in Vₜ its pullback ψₜ has closed support in V. Thus u(ψ)=u(ψₜ)=∫ f ψₜ dm. By [GE-S2-liouville](GE-S2-liouville.md), m is admissible, hence invariant under every φₜ. Changing variables gives ∫ fₜ ψ dm. All products here are smooth on the relevant open set and zero near each point outside it by the support condition.
+
+### Step 3: Glue and obtain pointwise invariance
+
+Justification: Two of these representatives agree on overlaps. Otherwise rotate their difference by a constant phase to make its real part positive on a smaller open patch and test against a nonnegative nonzero smooth bump there. The positive local density of m contradicts equality of the pairings. Define F by these common values on W=⋃ₜVₜ and zero outside. Every point of W has an analytic representative F locally. For any smooth test supported in W, compactness of its support gives a finite subcover by Vₜ. A subordinate smooth partition with the complement of the support splits the test into pieces supported in these sets, proving RepresentsOn and hence RegularOn. For y=φₜx with x∈V, F(φₛy)=f(x)=F(y) by using V_{s+t}. In particular F=f on V and equals c=f(a.point) on the whole marked orbit.
+
+### Step 4: Use convergence to the orbit as a set
+
+Justification: For either filter atTop or atBot the Approaches hypothesis gives eventual membership of φₜz in every open neighborhood of the orbit. Taking W and using its flow invariance gives z∈W. For ε>0 the set of y∈W with |F(y)−c|<ε is open and contains the orbit. Eventually φₜz lies there. The filter is nontrivial, so invariance gives |F(z)−c|<ε. Since ε is arbitrary F(z)=c, with no choice of limiting phase needed.
 
 ## Lean correspondence
 
