@@ -462,7 +462,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.LocalExpansion": {
-   "commit": null,
+   "commit": "295c5d7737a5a4a43d69f4b70d0ce3bc4fbb9bb6",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Fourier.Angular.Series"
    ],
@@ -470,8 +470,8 @@
    "holder": "Lead 6",
    "id": "MIG-138",
    "lines": 149,
-   "since": "2026-12-14T16:59:45+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:00:09+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.ModeCalculus": {
    "commit": "f5c403c1a3ea3f52d0c9164b84e9c6e19d228a2e",
@@ -792,11 +792,11 @@
     "GrassmannianEquidistribution.Dynamics.Flow.DifferentiableSection"
    ],
    "depth": 4,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-141",
    "lines": 58,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:00:05+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.LiftTransversality": {
    "commit": "6ea72e8f7e14844c473a6e0a461bf0e09dcf3c51",
