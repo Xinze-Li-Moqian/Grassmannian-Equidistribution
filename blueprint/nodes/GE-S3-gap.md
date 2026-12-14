@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.gapIdentity
 lean_module: GrassmannianYangyang.Frozen.Paper.GapIdentity
 lean_fingerprint: n1:0000000035cc083f
+provider_target: GrassmannianYangyang.Provider.gapIdentity
+provider_module: GrassmannianYangyang.Provider.Paper.GapIdentity
+layer: paper
 ---
 
 # GE-S3-gap: Boundary value on a support gap
@@ -63,6 +66,8 @@ Adapt the following arguments. Step 2 uses the binding and concentration calcula
 - Adapt `GrassmannianEquidistribution.SmoothMetric.disintegrate_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Disintegration/Proof.lean:46` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.SmoothMetric.conditional_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section02/Disintegration/Proof.lean:61` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.angularIntegral_distribution_eq` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/BoundaryValue.lean:104` at `836d63c`.
+- `GrassmannianYangyang.Provider.gapIdentity` identifies the restricted joint laws by their graph and second marginal. It applies [GE-S2-disint](GE-S2-disint.md) and uses uniqueness for the conditional kernel in the radial density. It excludes the full inverse image of the circle gap before taking the Abel limit.
+- The provider applies [GE-L2.7](GE-L2.7.md) for the radial test limit and uniform kernel convergence. Local uniqueness for smooth compactly supported tests works with Liouville probability. Haar disintegration and continuity establish the identity at every angle of the gap on a single full-measure base set. Differentiation on that open gap uses the uniform bound on the first angular derivative.
 
 ## Open issues
 
