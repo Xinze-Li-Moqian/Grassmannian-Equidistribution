@@ -1,7 +1,7 @@
 ---
 id: GE-L2.6
 kind: lemma
-status: formalized
+status: accepted
 source: "§2 lem:positive-modes (overleaf/sections/02-preliminaries.tex:167) · overleaf/sections/02-preliminaries.tex:167-176 · overleaf/sections/02-preliminaries.tex:178-220 · paper/sections/02-preliminaries.tex:106-137"
 package: fourier
 statement_inputs: [GE-D2-mode, GE-D1-admissible, GE-D1-metric, GE-D1-sphere, GE-D1-liouville]
@@ -68,3 +68,4 @@ The provider uses `GrassmannianYangyang.szego` for reconstruction of a distribut
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_5dd555bf6c72 | scope: statement | verdict: pass | campaign/reviews/fourier-positive-statement-v1.md
+- 2026-12-14 | reviewer: ctx_f291f8b2c2ea | scope: acceptance | verdict: pass | campaign/reviews/lead-3-positive-modes-acceptance.md
