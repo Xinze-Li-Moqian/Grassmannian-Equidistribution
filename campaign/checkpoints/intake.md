@@ -184,6 +184,7 @@
 - Logged `analytic-wavefront-statement-v1` launch (`msg_d00352553ed5`, `ctx_ad524123e1b0` at `9eb5c7b3b`).
 - Logged `cycles-estimates-statement-v1` launch (`msg_9781f3b9eb5b`, `ctx_82d0d730fc0b` at `0fd3d2b58`).
 - Forwarded `msg_86c5cfd3ae4d` (`GE-S3-approx` v2 provider at `0b50982ad`) to coordinator (`msg_fc7c9c22deee`), queued as `a39`; logged `msg_95aa7673bac8` (revised `GE-S5-prime`/`GE-S5-iterate` at `23f21ef85`, `4/4 ok`) and `fourier-rules-statement-v1` launch (`msg_799ee4eba940`, `ctx_250e214686f5` at `c1c8370b8`).
+- Forwarded `msg_5ae6e577aa2e` (`GE-S4-disk` sketch/link/formalize at `e2d587363`) to coordinator (`msg_0d013fbca732`), queued `a40`; forwarded `msg_bbf8f1674dc7` (15-node metadata outside Thm 1.1 closure) to coordinator (`msg_ed13a131ac95`), queued `a41`; logged `geodesics-returns-statement-v2` launch (`msg_3ae85615c6f4`, `ctx_43b2811bf0ac` at `23f21ef85`).
 - Forwarded `msg_2306c486c863` (owner-priority `GE-D4-mass` definition promotion at `50e555117`; `advance-due` hit `advance-due.lock` exit 3) to coordinator (`msg_c04e2ea196f9`) and review assistant (`msg_c4754d148710`), queued as `a20`.
 - Forwarded `msg_b88cfdfdef11` (`GE-S5-continue += GE-D1-flow` at `82c56502e` + `GE-S5-normalize`/`GE-S5-residual` promotion reminder; `advance-due` hit `advance-due.lock` exit 3) to coordinator (`msg_d4ecdfcbc905`), queued as `a21`.
 - Forwarded `msg_930b51d5f1ff` (`GE-S3-hyper` `proof_inputs += GE-S2-spectrum` + freeze priority) to coordinator (`msg_ce3396597faf`), queued as `a22`.
