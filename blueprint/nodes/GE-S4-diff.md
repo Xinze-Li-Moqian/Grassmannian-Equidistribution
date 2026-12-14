@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.angularDifferentiation
 lean_module: GrassmannianYangyang.Frozen.Paper.AngularDifferentiation
 lean_fingerprint: n1:000000005eb5fcc0
+provider_target: GrassmannianYangyang.Provider.angularDifferentiation
+provider_module: GrassmannianYangyang.Provider.Paper.AngularDifferentiation
+layer: paper
 ---
 
 # GE-S4-diff: Limit for singular fibre laws
@@ -62,7 +65,7 @@ Justification: By Step 1, `∫ y, ball ε x y ∂A₀ → 1` uniformly in `x`, s
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.angularDifferentiation` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularDifferentiation.lean` (fingerprint `n1:000000005eb5fcc0`). Planned provider: `GrassmannianYangyang.Provider.angularDifferentiation` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AngularDifferentiation.lean` (`layer: paper`), using `GrassmannianYangyang.angularFrameError` (`GE-S4-frame`), `GrassmannianYangyang.sineSeries` (`GE-S4-sine`), `Measure.integral_bind`, and `Vitali.vitaliFamily` (`campaign/worker-reports/angular-prep-frame-diff.md`).
+Frozen target `GrassmannianYangyang.angularDifferentiation` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularDifferentiation.lean` (fingerprint `n1:000000005eb5fcc0`). Provider `GrassmannianYangyang.Provider.angularDifferentiation` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AngularDifferentiation.lean` (`layer: paper`), supported by general ball-doubling, Vitali differentiation, and local-frame Fourier helpers in `formalization_Yangyang/GrassmannianYangyang/Library/Angular/BallDifferentiation.lean`, implements the full angular differentiation proof using `GrassmannianYangyang.angularFrameError` (`GE-S4-frame`, frozen), `GrassmannianYangyang.sineSeries` (`GE-S4-sine`, formalized), `Measure.lintegral_bind`, `Vitali.vitaliFamily`, dominated convergence, and Tannery's theorem (`tendsto_tsum_of_dominated_convergence`). Once `GE-S4-frame` is linked and formalized, `GE-S4-diff` promotes directly from `sketched` to `formalized`.
 
 ## Open issues
 
