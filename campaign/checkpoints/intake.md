@@ -90,6 +90,7 @@
 - Processed `msg_c81094d525e9` (`currents` `statement_inputs` edges for `GE-D4-mass`, `GE-S4-min`): queued #8 (Tier 3 `interface_change`) and forwarded to coordinator (`run:run_cef001381d97`).
 - Processed `msg_c4bc72d30088` (`Currents statements mechanically ready for review` at `65a4b302cdeb`): logged for digest.
 - Processed `msg_d6f2322d3dbf` (owner decision: run `freeze-due --apply` on statement-review PASS): dry-run `freeze-due` showed 0 due (7 nodes in queue #3/#4/#6 already `statement-frozen`); pruned queue to 5 open items.
+- Processed `msg_80704c508772` (`Currents boundary statement review started`, `ctx_da88faa6f78e`): removed resolved `msg_c81094d525e9` (`GE-D4-mass`, `GE-S4-min` edges) from queue (4 open items remain) and logged for digest.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.

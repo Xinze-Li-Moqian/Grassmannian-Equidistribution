@@ -10,7 +10,6 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 | 2 | msg_b3acf71c0716 / msg_499e4d5491b8 | jacobi | ready_for_review | GE-S2-covector, GE-L2.5 | 2026-12-13T23:45:46+00:00 | Acceptance PASS x2 unconditional (`ctx_30c2d660181e`, candidate `46e6458c6a93`, `campaign/reviews/jacobi-transport-acceptance.md`); `check-receipt` `16/0/2` (`lean-toolchain` & manifest verified by hand); `check-names` `28/28` (`msg_c0e39a19fd40`); forwarded to coordinator & review assistant. |
 | 3 | msg_e64c71554087 | conclusion | ready_for_review | GE-S6-hopfIndex, GE-S6-Hopf | 2026-12-13T23:51:53+00:00 | Compiled provider (`9514f2108e7a`, `campaign/worker-reports/conclusion-hopf-index-proof.md` `check-receipt` `3/3 ok`); request `GE-D1-jacobi` proof edge + link child & parent to `formalized`; forwarded to coordinator. |
 | 4 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
-| 5 | msg_c81094d525e9 | currents | interface_change | GE-D4-mass, GE-S4-min | 2026-12-13T23:53:52+00:00 | Request `statement_inputs` edges (`GE-D4-mass`: `[GE-D1-area, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]`; `GE-S4-min`: `[GE-D1-region, GE-D1-metric]`); forwarded to coordinator. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -196,6 +195,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_c81094d525e9`** — From `currents` lead (`structworker_8e364116-3267-42fe-ba52-dd3a8ff8ead8`): `Currents first batch needs explicit geometry edges` (rejected `decision_gate` on `ctx_6b3063b291d6`). Requests `statement_inputs` on `GE-D4-mass` and `GE-S4-min`. Queued #8 (Tier 3 `interface_change`) and forwarded to coordinator (`run:run_cef001381d97`).
 - **2026-12-13 `msg_c4bc72d30088`** — From `currents` lead (`structworker_8e364116-3267-42fe-ba52-dd3a8ff8ead8`): `Currents statements mechanically ready for review` (`GE-D4-current`, `GE-S4-hyp` v1 at `65a4b302cdebe98c0c7909abddd56b3f66e9fb5b`; waiting on `GE-D4-mass`, `GE-S4-min` edges queued #8 before batched review). Logged for digest.
 - **2026-12-13 `msg_d6f2322d3dbf`** — Owner decision (`orca_session_id:3af1d6d0-eec2-4a7e-9364-0dde4ed05a9d`): live now, run `campaign_ops.py freeze-due --apply` on each statement-review PASS and forward only coordinator/failed items + 1-line count of frozen nodes. Dry-run `freeze-due` showed 0 nodes due (`GE-S5-distinct`, `GE-S5-residual`, `GE-D2-jet`, `GE-S2-lift`, `GE-L2.13`, `GE-T2.14`, `GE-X-symplecticReturn` already `statement-frozen`); removed those 3 rows from queue (5 open items remain).
+- **2026-12-13 `msg_80704c508772`** — From `currents` lead (`structworker_8e364116-3267-42fe-ba52-dd3a8ff8ead8`): `Currents boundary statement review started` (`GE-D4-current`, `GE-S4-hyp` under `ctx_da88faa6f78e` / `task_e7b9602fe580`; `GE-D4-mass`, `GE-S4-min` edges published). Removed `msg_c81094d525e9` from queue (4 open items remain); logged for digest.
 
 ## Pending / Open Issues
 (None.)
