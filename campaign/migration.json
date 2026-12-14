@@ -1131,17 +1131,17 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.EmbeddedFlow": {
-   "commit": null,
+   "commit": "ef50b29750f328b2b34e7c9deffc18465718f059",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.DifferentiableSection",
     "GrassmannianEquidistribution.Dynamics.Flow.WeakTransversality"
    ],
    "depth": 4,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-145",
    "lines": 76,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:00:51+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Existence": {
    "commit": null,
@@ -1163,11 +1163,11 @@
     "GrassmannianEquidistribution.Dynamics.Flow.StableReturns"
    ],
    "depth": 4,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-146",
    "lines": 82,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:00:33+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Flatten": {
    "commit": null,
