@@ -34,25 +34,19 @@ See [GE-D2-wave](GE-D2-wave.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:106–118).
+Outline. Keep one fixed plateau and use N small convolutions to distribute the high derivatives (paper/sections/03-conjugate-points.tex:105–118). Adapt `Microlocal.exists_angular_cutoffs` with a separate value at index zero.
 
-~~~tex
-We first exclude $\xi(V)<0$. In analytic base and angle coordinates
-take a fixed smooth compactly supported base cutoff $\chi$ equal
-to one near the given base point. Choose angular cutoffs $\psi_N$
-supported in a common compact subinterval, equal to one on a common
-neighborhood of the given angle, with uniformly bounded derivatives
-through order two and
-\[
- \|\psi_N^{(N+2)}\|_\infty\le C(CN)^N .
-\]
-Indeed, convolve a fixed smooth cutoff with $N$ copies of a unit-mass
-mollifier rescaled to support radius $\varepsilon/N$, for small fixed
-$\varepsilon$. Apply two derivatives to the cutoff and one to each
-mollifier, whose differentiated $L^1$ norm is $O(N)$.
-~~~
+### Step 1: Choose the support and the plateau independently of N
 
-The source argument is located at paper/sections/03-conjugate-points.tex:105-118.
+Justification: Choose ε>0 so [a,b]=[x−4ε,x+4ε]⊆J. Take a smooth real cutoff χ supported in [x−3ε,x+3ε] and identically one on [x−2ε,x+2ε]. Fix a nonnegative smooth mollifier ρ of integral one supported in [−1,1]. Put ψ₀=χ. For N≥1 put δ=ε/N and convolve χ with N copies of ρδ(t)=δ⁻¹ρ(t/δ).
+
+### Step 2: Verify the common neighborhood and the low-order bounds
+
+Justification: The sum of all convolution shifts has absolute value at most Nδ=ε. Thus ψ_N is supported in [a,b], a closed interval, and equals one for |t−x|<ε because each factor has mass one. This includes N=0 by construction. All functions are smooth by differentiation under compactly supported integrals. For j≤2 place every derivative on χ. Convolution by a probability kernel contracts the uniform norm, giving the common bound max_{j≤2}‖χ⁽ʲ⁾‖∞.
+
+### Step 3: Place one further derivative on each mollifier
+
+Justification: Commutativity and the derivative identity for smooth compactly supported convolutions give ψ_N⁽ᴺ⁺²⁾ as χ″ convolved with N copies of ρδ′. The change of variables t=δs gives ‖ρδ′‖₁=N‖ρ′‖₁/ε. Iterating the uniform norm times L¹ norm estimate gives ‖χ″‖∞(N‖ρ′‖₁/ε)ᴺ. Choose C at least one, the low-order bound, and ‖ρ′‖₁/ε. This one positive constant works for every N≥1.
 
 ## Lean correspondence
 
