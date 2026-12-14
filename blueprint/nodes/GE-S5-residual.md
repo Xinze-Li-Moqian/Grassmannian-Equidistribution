@@ -1,7 +1,7 @@
 ---
 id: GE-S5-residual
 kind: step
-status: formalized
+status: accepted
 source: "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/05-selection.tex:205-219"
 package: selection
 statement_inputs: [GE-D1-region, GE-D2-ref, GE-D1-liouville, GE-D4-chi, GE-D1-metric, GE-D1-orbit, GE-D1-sphere, GE-D2-radial]
@@ -97,3 +97,4 @@ Frozen declaration `GrassmannianYangyang.residualApproximation` in `Grassmannian
 ## Review log
 - 2026-12-13 | reviewer: ctx_53f28653138d | scope: statement | verdict: pass | campaign/reviews/selection-statement-v1.md
 - 2026-12-13 | reviewer: ctx_390dd4e43afb | scope: expansion | verdict: pass | campaign/reviews/selection-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_4909695318c2 | scope: acceptance | verdict: pass | campaign/reviews/lead1-residual-acceptance-v1.md
