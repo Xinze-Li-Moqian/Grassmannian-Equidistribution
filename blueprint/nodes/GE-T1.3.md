@@ -75,3 +75,4 @@ Draft `GrassmannianYangyang.theorem13` in `GrassmannianYangyang.Frozen.Paper.The
 - 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
 - 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md
 - 2026-12-14 | reviewer: ctx_c4fe6d5d43f9 | scope: expansion | verdict: pass | campaign/reviews/main-T1.3-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_1748d69be424 | scope: acceptance | verdict: pass | campaign/reviews/lead2-t13-acceptance-v1.md
