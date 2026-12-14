@@ -63,3 +63,4 @@ Port the two case branches of `formalization/GrassmannianEquidistribution/Paper/
 
 - 2026-12-13 | reviewer: ctx_630f15fb4d26 | scope: statement | verdict: pass | campaign/reviews/density-statement-v1.md
 - 2026-12-13 | reviewer: ctx_df98eff1c1fb | scope: expansion | verdict: pass | campaign/reviews/density-expansion-ports-v1.md
+- 2026-12-14 | reviewer: ctx_d3fdfda536e7 | scope: acceptance | verdict: pass | campaign/reviews/lead2-descend-acceptance-v1.md
