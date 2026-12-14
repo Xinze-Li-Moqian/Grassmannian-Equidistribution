@@ -211,3 +211,12 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - GE-S4-densityBox now Lead 5 (Lead 6's claim lapsed when I closed its reviewer: closing a reviewer dispatch ends claims on its nodes). Lead 4 GE-S4-densityAngle, Lead 1 GE-S4-crofton, Lead 3 next-node.
 - Expansion PASS published: GE-S3-cone, -positive, -gap(v2), -regular(v2), -scale, -iterate, -clear. Orchestrator keeps writing ~10 ahead.
 - Contribution events for Statement lead follow-up ctx_71d7dd8c1d79 added by hand (GE-S5-periodic + 3 children).
+
+## 2026-12-14 ~03:57 EST update (supersedes conflicting lines above)
+
+- Accepted since last update: GE-S5-periodicIndex (b438327f3, uncond.), GE-S5-periodicJacobi (de9e3f892, cond. symplecticReturn), GE-S5-match (intake, 188dcde5b), GE-S3-cone (118c36621, uncond.), GE-S4-densityAngle (da05b2ca5, cond. liouville + morseTracking), GE-S4-densityBox (intake, ed4683346).
+- Formalized, acceptance pending: GE-S5-periodic (e6efd14cb, Lead 2; += GE-D1-base/line/lines; cond. symplecticReturn), GE-S4-tangent (ced780cdd, Lead 6; cond. morseTracking). Sketched: GE-L5.2 (bfc2bce16, Lead 3; link after GE-S5-periodic).
+- Decisions: GE-S3-cone claim collision (Lead 3 claimed 08:10Z, claim lapsed at publication, Lead 7 claimed 08:13Z, Lead 3 overwrote Lead 7's draft) → reassigned to Lead 3, whose provider compiled sorry-free. GE-S4-tangent route: proof_inputs -> [GE-S4-track] (d83b947d9), direct Liouville-null argument per paper 04-currents.tex:219-225; scoped expansion v2 PASS. Lean-correspondence adaptation notes authorized (text only) for GE-L3.3 (49878b8e7) and GE-S3-resonance (1106da307). GE-S4-densityAngle += GE-D1-admissible/area/liouville/reverse, GE-S4-min (0b7c8cd5b).
+- Expansion PASS this stretch: GE-L3.3, GE-S3-cover, GE-S3-resonance, GE-S4-tangent v2. Task text template now at /var/folders/z5/j_0z9d4s2tl_2lcq1f_p5fr40000gs/T/clear-task.txt ($TMPDIR changed).
+- link.py misses a `sorry` on its own line after `:= by`; replace by hand (as for LiouvilleCrossingFlowBox).
+- Claims: Lead 1 GE-S4-crofton, Lead 2 GE-S5-periodic, Lead 3 GE-L5.2, Lead 6 GE-S4-tangent, Lead 7 GE-S3-positive; Leads 4 and 5 picking via next-node.
