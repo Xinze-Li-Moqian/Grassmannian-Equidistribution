@@ -1680,7 +1680,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.CircleAction": {
-   "commit": null,
+   "commit": "7895d596d86818d5c6da93b52d764413852c4c65",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Vertical",
@@ -1690,8 +1690,8 @@
    "holder": "Lead 6",
    "id": "MIG-208",
    "lines": 152,
-   "since": "2026-12-14T17:15:38+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:16:14+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Connection": {
    "commit": "e01d8cb0670b25f5376db49906e2013af03d30c2",
@@ -2292,11 +2292,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Dynamics.KupkaSmale"
    ],
    "depth": 8,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-210",
    "lines": 62,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:16:10+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Fourier.Bump": {
    "commit": null,
