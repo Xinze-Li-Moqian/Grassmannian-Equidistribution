@@ -1,7 +1,7 @@
 ---
 id: GE-S4-crofton
 kind: step
-status: formalized
+status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:143-160"
 package: currents
 statement_inputs: [GE-D4-length, GE-D4-curve, GE-D4-L, GE-D1-area, GE-D1-flow, GE-D1-metric, GE-D1-orbit, GE-D1-region, GE-D1-sphere, GE-D4-current, GE-D4-intersection]
@@ -90,4 +90,4 @@ over a marked geodesic.
 - 2026-12-13 | reviewer: ctx_3413e124d64d | scope: expansion | verdict: fail | campaign/reviews/currents-crofton-expansion-v1.md
 - 2026-12-13 | reviewer: ctx_df5ab130845d | scope: expansion | verdict: pass | campaign/reviews/currents-measure-and-crofton-expansion.md
 - 2026-12-14 | reviewer: ctx_f3ffd1ef903c | scope: acceptance | verdict: pass | campaign/reviews/currents-crofton-acceptance-v1.md
-- 2026-12-14 | reviewer: ctx_9eeb7a71dafe | scope: acceptance (helpers CoverSection, CrossingMass) | verdict: pass | campaign/reviews/currents-crofton-helpers-acceptance-v1.md
+- 2026-12-14 | reviewer: ctx_9eeb7a71dafe | scope: acceptance | verdict: pass | campaign/reviews/currents-crofton-helpers-acceptance-v1.md
