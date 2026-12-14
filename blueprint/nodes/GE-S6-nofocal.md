@@ -34,19 +34,23 @@ See [GE-D1-orbitLaw](GE-D1-orbitLaw.md), [GE-D1-liouville](GE-D1-liouville.md), 
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:100–106).
+Outline. Approximate the projected Liouville law and recover the original law by uniqueness over singleton fibres (paper/sections/06-conclusion.tex:48–106). The individual convergence here precedes the averaging implication in GrassmannianEquidistribution.projectedEquidistributed_of_individual.
 
-~~~tex
-Lift the periodic probabilities by the periodic points just obtained.
-Time preservation ensures that their projections are the prescribed
-probabilities. Every weak limit of the lifts projects to the image of
-$m_g$ and hence equals $m_g$ by disintegration, since almost every
-fiber for this image measure is a singleton. On a nonorientable
-surface apply the argument to the orientation cover and project its
-periodic orbits. In either case symmetrization preserves the limit.
-~~~
+### Step 1: Fix one quotient in the oriented case
 
-Use [GE-S6-null](GE-S6-null.md), [GE-S6-spec](GE-S6-spec.md), [GE-S6-lift](GE-S6-lift.md), [GE-L2.2](GE-L2.2.md), [GE-S4-hyp](GE-S4-hyp.md), [GE-S6-quotient](GE-S6-quotient.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:100-106.
+Justification: First assume orientability. Choose a base point and apply [GE-S4-hyp](GE-S4-hyp.md) with the negative Euler characteristic. Compose the inverse disk homeomorphism with the universal projection and extend arbitrarily off the disk, obtaining the required surjective covering on the open disk. The auxiliary metric serves only to give that covering. Use the original $g$ and its scalar no-focal hypothesis in [GE-S6-quotient](GE-S6-quotient.md). Fix the resulting compact metric flow, surjection $q$, fibre relation and singleton-or-interval conclusion throughout. Equip the quotient with its Borel structure and put $ν=q_*m_g$.
+
+### Step 2: Lift a sequence of single periodic laws
+
+Justification: Choose a countable uniformly dense sequence of real continuous functions on the compact metric quotient. At stage $n$ apply [GE-S6-spec](GE-S6-spec.md) with the first $n+1$ functions and tolerance $1/(n+1)$ to the quotient from Step 1. Its one point and positive period $T_n$ give simultaneous approximation. By [GE-S6-lift](GE-S6-lift.md), using the interval conclusion, choose a vector in that fibre fixed at exactly $T_n$. Bundle it as a marked orbit, using the nonstationarity conclusion of GE-S6-lift since a stationary vector would project to a stationary point. Its normalized orbit law pushes to the selected periodic law by the time-preserving equality inside the integral. Convergence on the dense list implies weak convergence to $ν$, since replacing a continuous test by a uniform approximant costs at most twice the uniform error for two probabilities.
+
+### Step 3: Prove uniqueness of the limit before symmetrization
+
+Justification: Every subsequence of the lifted laws has a weakly convergent further subsequence by compact metrizability of probabilities on the compact metrizable unit bundle. Continuity of pushforward puts its limit over $ν$. By [GE-S6-null](GE-S6-null.md), $ν$ gives full mass to singleton fibres. For each continuous real test upstairs take its maximum and minimum on each nonempty compact fibre. The maximum has closed superlevel sets since they are continuous images of compact superlevel sets upstairs. Likewise the minimum has closed sublevel sets. These bounded Borel functions agree $ν$-almost everywhere. Their integrals squeeze the integral of the original test for every probability over $ν$, including $m_g$. Thus every subsequential limit equals $m_g$. A subsequence outside any given neighborhood would contradict this, proving convergence.
+
+### Step 4: Descend and symmetrize
+
+Justification: In the nonorientable case the orientation double cover is connected (two components would give a section), oriented and compact, with a countable basis from the two sheets over evenly covered basis opens. Lifting the cells of a finite surface decomposition doubles Euler characteristic. The pullback local isometry preserves geodesic time and scalar curvature, so the scalar equation upstairs is the one for the projected initial data, with the same no-focal inequality. Apply Steps 1–3 upstairs. Project each orbit with unchanged positive marked period, using flow intertwining by the local isometry. Its normalized law is the pushforward of the upstairs law, whose limit projects to $m_g$ by [GE-L2.2](GE-L2.2.md). In either orientation case reversal is continuous and preserves $m_g$ by the half turn of each uniform circle. Testing the same sequence against the average of a function and its reverse proves the second convergence.
 
 ## Lean correspondence
 
