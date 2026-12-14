@@ -1,7 +1,7 @@
 ---
 id: GE-X-GR-countable
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "Gelfert–Ruggiero, Lemma 3.7 and Corollary 3.8, p. 10, arXiv:1703.07455v2"
 package: literature
 statement_inputs: [GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D4-chi]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalGRCountable
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalGRCountable
+lean_fingerprint: n1:00000000fa3bdac0
 ---
 
 # GE-X-GR-countable: Gelfert–Ruggiero, Lemma 3.7 and Corollary 3.8, p. 10
