@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.periodicNondegenerate
 lean_module: GrassmannianYangyang.Frozen.Paper.PeriodicNondegenerate
+provider_target: GrassmannianYangyang.Provider.periodicNondegenerate
+provider_module: GrassmannianYangyang.Provider.Paper.PeriodicNondegenerate
+layer: paper
 lean_fingerprint: n1:000000001c4a38e5
 ---
 
@@ -57,6 +60,12 @@ Justification: Apply [GE-S5-periodicIndex](GE-S5-periodicIndex.md) to hε, β, �
 ## Lean correspondence
 
 The target `GrassmannianYangyang.periodicNondegenerate` uses the full marked period. Apply the result directly to an iterated marked orbit. The local control and the scalar normal argument use no global orientation or topological restriction.
+
+Provider implementation: `GrassmannianYangyang.Provider.periodicNondegenerate` in `GrassmannianYangyang.Provider.Paper.PeriodicNondegenerate` directly assembles the four proof steps from the five frozen inputs:
+- Step 1 calls `GrassmannianYangyang.periodicJacobi` at the full marked period `γ.period` to obtain `(σ, N, y)`.
+- Step 2 forms the primitive marked orbit `γ₀` at `(geodesicFlow g).minimalPeriod γ.point`, invokes `GrassmannianYangyang.selfPairs`, and constructs the smooth `γ₀.period`-periodic nonnegative bump `χ` via `ContDiffBump` and `toIcoMod` (`periodic_bump_properties`, `exists_periodic_bump_of_finite`).
+- Step 3 applies `GrassmannianYangyang.fermiControls` with `m = 1` and `χ`, chooses `ε > 0` in the `C^∞`-interior via `SmoothMetric.continuous_conformal_ray`, and uses `Bundle.ContMDiffRiemannianMetric.leviCivitaConnection_rescale_apply` and `CovariantDerivative.alongCurve_sub_alongCurve` (`conformal_alongCurve_eq`, `conformal_preserves_orbit_and_normal`) together with `Library.Jacobi.exists_trajectory_of_closed` to keep `c` a marked `h`-orbit `β` of period `γ.period` and `N` an `h`-parallel unit normal.
+- Step 4 contrasts `GrassmannianYangyang.periodicIndex` (`periodicIndex_of_eq`) with `GrassmannianYangyang.bumpIndex` on `(y, K, χ)`.
 
 ## Open issues
 
