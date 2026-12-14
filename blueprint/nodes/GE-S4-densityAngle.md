@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:135-143"
 package: currents
 statement_inputs: [GE-D4-L, GE-D4-mass, GE-D4-push, GE-D4-intersection, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-sphere, GE-D4-current]
-proof_inputs: [GE-S4-lift, GE-S2-liouville, GE-S4-linked, GE-S4-densityBox]
+proof_inputs: [GE-S4-lift, GE-S2-liouville, GE-S4-linked, GE-S4-densityBox, GE-D1-admissible, GE-D1-area, GE-D1-liouville, GE-D1-reverse, GE-S4-min]
 owner: unassigned
 interface_version: 1
 difficulty: hard
@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.liouvilleCrossingDensity
 lean_module: GrassmannianYangyang.Frozen.Paper.LiouvilleCrossingDensity
 lean_fingerprint: n1:00000000cd4d6c6b
+provider_target: GrassmannianYangyang.Provider.liouvilleCrossingDensity
+provider_module: GrassmannianYangyang.Provider.Paper.LiouvilleCrossingDensity
+layer: paper
 ---
 
 # GE-S4-densityAngle: Crofton density
@@ -62,7 +65,9 @@ Justification: Fix a complete first lifted geodesic of the same metric and a Bor
 
 ## Lean correspondence
 
-The candidate counts transverse hits by parameter pairs. A unit tangent and an orthogonal unit normal along the arc label each hit by its oriented angle. Folding angles modulo π gives the unoriented law. On a complete first geodesic the second clause gives the extended mass on any Borel arclength restriction, using the same actual linked crossing predicate as GE-S4-actual.
+The provider `GrassmannianYangyang.Provider.liouvilleCrossingDensity` uses the frozen flow-box law [GE-S4-densityBox](GE-S4-densityBox.md) on the incidence phase space. Freeness and the compact return-time bound of [GE-S4-lift](GE-S4-lift.md) give orbit-injective slices. The product disintegration already supplied in the statement identifies each strip’s phase volume with the integrated path visit time.
+
+`GrassmannianYangyang.Library.Measures.TransverseCounting` contains the general strip comparison, countable partition, and angle-folding arguments. The complete-line marginal uses [GE-S4-linked](GE-S4-linked.md) on distinct ranges. Unit-speed minimality gives the two possible parameter changes on a common range and therefore the same unordered endpoints and tangential velocities. Local normal frames and a countable Borel partition give the marginal on the full arclength restriction.
 
 ## Open issues
 
