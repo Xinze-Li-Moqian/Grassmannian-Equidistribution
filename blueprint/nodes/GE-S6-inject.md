@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.loweringInjective
 lean_module: GrassmannianYangyang.Frozen.Paper.LoweringInjective
 lean_fingerprint: n1:00000000849b5c21
+provider_target: GrassmannianYangyang.Provider.loweringInjective
+provider_module: GrassmannianYangyang.Provider.Paper.LoweringInjective
+layer: paper
 ---
 
 # GE-S6-inject: Injectivity of lowering on the sphere
@@ -72,7 +75,11 @@ Apply [GE-X-BLP-genusZero](GE-X-BLP-genusZero.md) with the supplied Euler equali
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Native provider `GrassmannianYangyang.Provider.loweringInjective` in `GrassmannianYangyang.Provider.Paper.LoweringInjective`, split into three internal helper submodules:
+
+- **Step 1 (weak vertical and lowering equations in oriented angular charts):** `GrassmannianYangyang.Provider.LoweringInjective.chartDistribution`, `GrassmannianYangyang.Provider.LoweringInjective.extendChartTest`, `GrassmannianYangyang.Provider.LoweringInjective.verticalDerivative_chart`, `GrassmannianYangyang.Provider.LoweringInjective.flowDerivative_chart`, `GrassmannianYangyang.Provider.LoweringInjective.horizontalDerivative_chart`, `GrassmannianYangyang.Provider.LoweringInjective.dualMode_verticalDerivative`, and `GrassmannianYangyang.Provider.LoweringInjective.weak_vertical_mode_eq` pull back the distribution to angular charts, compute the chart formulas for the frame fields, and establish the weak vertical mode equation via periodic integration by parts alongside the given lowering hypothesis.
+- **Steps 2–3 (elliptic regularity and smooth representative):** `GrassmannianYangyang.Provider.LoweringInjective.exists_local_smooth_density_in_chart` applies microlocal elliptic regularity from TauCeti to the elliptic first-order system in each chart to deduce empty wave front set and extract a local smooth coordinate density. `GrassmannianYangyang.Provider.LoweringInjective.chartDensity` and `GrassmannianYangyang.Provider.LoweringInjective.chartDensity_change` define the intrinsic positive coordinate volume density directly from the orthonormal frame without external Liouville stubs and establish its Jacobian change-of-variables law so the local densities glue across overlaps into a global smooth function.
+- **Step 4 (divergence-free IBP, smooth kernel, and conclusion):** `GrassmannianYangyang.Provider.LoweringInjective.ibp_V_chart`, `GrassmannianYangyang.Provider.LoweringInjective.ibp_X_chart`, and `GrassmannianYangyang.Provider.LoweringInjective.ibp_H_chart` prove zero-divergence integration by parts for the frame fields to pass the weak equations to pointwise smooth equations on the glued representative, `GrassmannianYangyang.externalBLPGenusZero` (`GE-X-BLP-genusZero`) forces the smooth kernel element of degree $k \ge 1$ to vanish, and a finite smooth partition of unity concludes $w(f) = 0$ for every smooth test.
 
 ## Open issues
 
