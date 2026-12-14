@@ -1,0 +1,281 @@
+✖ [13850/13924] Building TauCeti.Topology.Path.Map
+error: target is out-of-date and needs to be rebuilt
+✖ [13860/13924] Building TauCeti.Analysis.InnerProductSpace.Sphere.Stereographic
+error: target is out-of-date and needs to be rebuilt
+✖ [13862/13924] Building TauCeti.Analysis.SpecialFunctions.Hat
+error: target is out-of-date and needs to be rebuilt
+✖ [13866/13924] Building TauCeti.Analysis.LocallyConvex.Separation
+error: target is out-of-date and needs to be rebuilt
+✖ [13870/13924] Building TauCeti.Topology.Bornology.Basic
+error: target is out-of-date and needs to be rebuilt
+✖ [13876/13924] Building TauCeti.Topology.Path.Separation
+error: target is out-of-date and needs to be rebuilt
+✖ [13890/14028] Building TauCeti.AlgebraicTopology.UniversalCover.Map
+error: target is out-of-date and needs to be rebuilt
+✖ [13930/14028] Building TauCeti.MeasureTheory.Integral.CurveIntegral.Basic
+error: target is out-of-date and needs to be rebuilt
+✖ [13936/14028] Building TauCeti.Analysis.Calculus.ContDiff.Approximation
+error: target is out-of-date and needs to be rebuilt
+✖ [13938/14028] Building TauCeti.Analysis.Contour.Curve.Concat
+error: target is out-of-date and needs to be rebuilt
+✖ [13956/14028] Building TauCeti.Order.Interval.Set.UnorderedInterval
+error: target is out-of-date and needs to be rebuilt
+✖ [13970/14144] Building TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.OrientedSurface
+error: target is out-of-date and needs to be rebuilt
+✖ [13980/14144] Building TauCeti.Analysis.Contour.Curve.FTC
+error: target is out-of-date and needs to be rebuilt
+✖ [14148/14280] Building TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Proximity
+error: target is out-of-date and needs to be rebuilt
+✖ [14150/14280] Building TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Gluing
+error: target is out-of-date and needs to be rebuilt
+✖ [14174/14280] Building TauCeti.Analysis.Normed.Field.Inversion
+error: target is out-of-date and needs to be rebuilt
+✖ [14178/14280] Building TauCeti.Topology.Connected.LocallyPathConnected
+error: target is out-of-date and needs to be rebuilt
+✖ [14182/14280] Building TauCeti.AlgebraicTopology.Singular.PuncturedSphereCover
+error: target is out-of-date and needs to be rebuilt
+✖ [14186/14280] Building TauCeti.Topology.JordanCurve.Separation
+error: target is out-of-date and needs to be rebuilt
+✖ [14194/14280] Building TauCeti.Topology.JordanCurve.Subcontinuum
+error: target is out-of-date and needs to be rebuilt
+✖ [14200/14280] Building TauCeti.Analysis.Complex.PlaneSeparation.RiemannSphere
+error: target is out-of-date and needs to be rebuilt
+✖ [14202/14280] Building TauCeti.Topology.Compactification.OnePoint.FilledHull
+error: target is out-of-date and needs to be rebuilt
+✖ [14206/14280] Building TauCeti.Topology.Instances.AddCircle.LiftIco
+error: target is out-of-date and needs to be rebuilt
+✖ [14212/14280] Building TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ConjJ.Basic
+error: target is out-of-date and needs to be rebuilt
+✖ [14264/14438] Building TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.GLPos
+error: target is out-of-date and needs to be rebuilt
+✖ [14326/14438] Building TauCeti.GroupTheory.QuotientGroup.ThirdIso
+error: target is out-of-date and needs to be rebuilt
+✖ [14336/14438] Building TauCeti.Data.Finsupp.Multiset
+error: target is out-of-date and needs to be rebuilt
+✖ [14342/14438] Building TauCeti.RingTheory.MvPolynomial.Symmetric.Substitution
+error: target is out-of-date and needs to be rebuilt
+✖ [14358/14438] Building TauCeti.Analysis.Normed.Ring.Multiset
+error: target is out-of-date and needs to be rebuilt
+✖ [14362/14438] Building TauCeti.Topology.DiscreteSeparation
+error: target is out-of-date and needs to be rebuilt
+✖ [14458/14596] Building TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.MapGL
+error: target is out-of-date and needs to be rebuilt
+✖ [14460/14596] Building TauCeti.Analysis.Complex.UpperHalfPlane.Extended
+error: target is out-of-date and needs to be rebuilt
+✖ [14534/14750] Building TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.Basic
+error: target is out-of-date and needs to be rebuilt
+✖ [14580/14750] Building TauCeti.Analysis.Complex.UpperHalfPlane.Riemannian.Basic
+error: target is out-of-date and needs to be rebuilt
+✖ [14600/14750] Building TauCeti.Algebra.Module.LinearMap.UnitSMul
+error: target is out-of-date and needs to be rebuilt
+✖ [14604/14750] Building TauCeti.LinearAlgebra.Span.FiniteRange
+error: target is out-of-date and needs to be rebuilt
+✖ [14610/14750] Building TauCeti.RepresentationTheory.Intertwining
+error: target is out-of-date and needs to be rebuilt
+✖ [14618/14750] Building TauCeti.Algebra.MonoidAlgebra.RightInvariant
+error: target is out-of-date and needs to be rebuilt
+✖ [14620/14750] Building TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum
+error: target is out-of-date and needs to be rebuilt
+✖ [14624/14750] Building TauCeti.Algebra.MonoidAlgebra.MapDomain
+error: target is out-of-date and needs to be rebuilt
+✖ [14630/14750] Building TauCeti.Algebra.Group.Center
+error: target is out-of-date and needs to be rebuilt
+✖ [14634/14750] Building TauCeti.LinearAlgebra.End.Centralizer
+error: target is out-of-date and needs to be rebuilt
+✖ [14638/14750] Building TauCeti.RingTheory.KrullSchmidt.Indecomposable
+error: target is out-of-date and needs to be rebuilt
+✖ [14640/14750] Building TauCeti.Algebra.Module.Generator
+error: target is out-of-date and needs to be rebuilt
+✖ [14644/14750] Building TauCeti.Algebra.Module.Torsion.QuotientLinearMap
+error: target is out-of-date and needs to be rebuilt
+✖ [14654/14750] Building TauCeti.RingTheory.Semisimple.Schur
+error: target is out-of-date and needs to be rebuilt
+✖ [14666/14750] Building TauCeti.Algebra.GroupAction.OrbitRelQuotient.Normalizer
+error: target is out-of-date and needs to be rebuilt
+✖ [14672/14750] Building TauCeti.Algebra.Exact.Pi
+error: target is out-of-date and needs to be rebuilt
+✖ [14674/14750] Building TauCeti.RepresentationTheory.Rep.TensorShortExact
+error: target is out-of-date and needs to be rebuilt
+✖ [14678/14750] Building TauCeti.RepresentationTheory.Quotient
+error: target is out-of-date and needs to be rebuilt
+✖ [14684/14750] Building TauCeti.RingTheory.PicardGroup.Contraction
+error: target is out-of-date and needs to be rebuilt
+✖ [14696/14750] Building TauCeti.GroupTheory.GroupAction.FixingSubgroup
+error: target is out-of-date and needs to be rebuilt
+✖ [14702/14750] Building TauCeti.Topology.OpenPartialHomeomorph.MulAction
+error: target is out-of-date and needs to be rebuilt
+✖ [14704/14750] Building TauCeti.Algebra.BigOperators.Finset.Average
+error: target is out-of-date and needs to be rebuilt
+✖ [14708/14750] Building TauCeti.Topology.Algebra.ProperAction.Slice
+error: target is out-of-date and needs to be rebuilt
+✖ [14716/14750] Building TauCeti.RepresentationTheory.Continuous.Basic
+error: target is out-of-date and needs to be rebuilt
+✖ [15068/15118] Building TauCeti.Analysis.Distribution.TestFunction.FinalTopology
+error: target is out-of-date and needs to be rebuilt
+✖ [15694/15860] Building TauCeti.MeasureTheory.Measure.Haar.Differentiable
+error: target is out-of-date and needs to be rebuilt
+✖ [15772/16010] Building TauCeti.Dynamics.Flow.LieBracket
+error: target is out-of-date and needs to be rebuilt
+✖ [16174/16328] Building TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Polar.Circle
+error: target is out-of-date and needs to be rebuilt
+✖ [16254/16328] Building TauCeti.Geometry.Manifold.Riemannian.Geodesic.Ray
+error: target is out-of-date and needs to be rebuilt
+✖ [16296/16498] Building TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Basic
+error: target is out-of-date and needs to be rebuilt
+✖ [17686/17760] Building TauCeti.Analysis.Complex.Euclidean.Prod
+error: target is out-of-date and needs to be rebuilt
+✖ [17688/17760] Building TauCeti.Analysis.InnerProductSpace.ProdL2
+error: target is out-of-date and needs to be rebuilt
+✖ [17690/17760] Building TauCeti.Geometry.Manifold.MFDeriv.Opens
+error: target is out-of-date and needs to be rebuilt
+✖ [17696/17760] Building TauCeti.Analysis.Calculus.FDeriv.WithLp
+error: target is out-of-date and needs to be rebuilt
+✖ [17700/17760] Building TauCeti.Geometry.Diffeomorphism.Topology
+error: target is out-of-date and needs to be rebuilt
+✖ [17702/17760] Building TauCeti.Topology.Homeomorph.Congr
+error: target is out-of-date and needs to be rebuilt
+✖ [17712/17760] Building TauCeti.Topology.MetricSpace.Homogeneous
+error: target is out-of-date and needs to be rebuilt
+✖ [17718/17760] Building TauCeti.Analysis.InnerProductSpace.UnitVector
+error: target is out-of-date and needs to be rebuilt
+✖ [17758/17928] Building TauCeti.Analysis.Normed.Module.Ray
+error: target is out-of-date and needs to be rebuilt
+✖ [17762/17928] Building TauCeti.Topology.MetricSpace.Curve
+error: target is out-of-date and needs to be rebuilt
+✖ [17770/17928] Building TauCeti.Topology.MetricSpace.Isometry.Group
+error: target is out-of-date and needs to be rebuilt
+✖ [17772/17928] Building TauCeti.Analysis.Calculus.FDeriv.NormComparison
+error: target is out-of-date and needs to be rebuilt
+✖ [17774/17928] Building TauCeti.Analysis.Normed.Affine.Isometry.StrictConvex
+error: target is out-of-date and needs to be rebuilt
+✖ [17776/17928] Building TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.DistanceChart
+error: target is out-of-date and needs to be rebuilt
+✖ [17778/17928] Building TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Distortion
+error: target is out-of-date and needs to be rebuilt
+✖ [17780/17928] Building TauCeti.Topology.MetricSpace.Isometry.Restrict
+error: target is out-of-date and needs to be rebuilt
+✖ [17858/17928] Building TauCeti.Geometry.Manifold.Riemannian.IndexForm.Normal
+error: target is out-of-date and needs to be rebuilt
+✖ [17874/17928] Building TauCeti.MeasureTheory.Measure.BallRadius
+error: target is out-of-date and needs to be rebuilt
+✖ [17878/17928] Building TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Sturm
+error: target is out-of-date and needs to be rebuilt
+✖ [17882/17928] Building TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Comparison
+error: target is out-of-date and needs to be rebuilt
+✖ [17936/18102] Building TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Normal
+error: target is out-of-date and needs to be rebuilt
+✖ [17954/18102] Building TauCeti.Analysis.Normed.Operator.NormedSpace
+error: target is out-of-date and needs to be rebuilt
+✖ [17966/18102] Building TauCeti.Analysis.ODE.Jacobi.Basic
+error: target is out-of-date and needs to be rebuilt
+✖ [17968/18102] Building TauCeti.Analysis.Calculus.FDeriv.Adjugate
+error: target is out-of-date and needs to be rebuilt
+✖ [17974/18102] Building TauCeti.LinearAlgebra.Matrix.Trace.Square
+error: target is out-of-date and needs to be rebuilt
+✖ [18170/18298] Building TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Difference
+error: target is out-of-date and needs to be rebuilt
+✖ [18580/18680] Building TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci.Bounds
+error: target is out-of-date and needs to be rebuilt
+✖ [18606/18680] Building TauCeti.Geometry.Manifold.ContMDiffMap.Chart.FiniteAtlas
+error: target is out-of-date and needs to be rebuilt
+✖ [18608/18680] Building TauCeti.Geometry.Manifold.Immersion.Differential
+error: target is out-of-date and needs to be rebuilt
+✖ [18656/18856] Building TauCeti.Geometry.Manifold.VectorBundle.Section.WithSeminorms
+error: target is out-of-date and needs to be rebuilt
+✖ [18678/18856] Building TauCeti.Analysis.Calculus.ContDiff.OperatorFamily
+error: target is out-of-date and needs to be rebuilt
+Some required targets logged failures:
+- TauCeti.Topology.Path.Map
+- TauCeti.Analysis.InnerProductSpace.Sphere.Stereographic
+- TauCeti.Analysis.SpecialFunctions.Hat
+- TauCeti.Analysis.LocallyConvex.Separation
+- TauCeti.Topology.Bornology.Basic
+- TauCeti.Topology.Path.Separation
+- TauCeti.AlgebraicTopology.UniversalCover.Map
+- TauCeti.MeasureTheory.Integral.CurveIntegral.Basic
+- TauCeti.Analysis.Calculus.ContDiff.Approximation
+- TauCeti.Analysis.Contour.Curve.Concat
+- TauCeti.Order.Interval.Set.UnorderedInterval
+- TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.OrientedSurface
+- TauCeti.Analysis.Contour.Curve.FTC
+- TauCeti.Analysis.Contour.Winding.AbsolutelyContinuous.Proximity
+- TauCeti.MeasureTheory.Function.AbsolutelyContinuous.Gluing
+- TauCeti.Analysis.Normed.Field.Inversion
+- TauCeti.Topology.Connected.LocallyPathConnected
+- TauCeti.AlgebraicTopology.Singular.PuncturedSphereCover
+- TauCeti.Topology.JordanCurve.Separation
+- TauCeti.Topology.JordanCurve.Subcontinuum
+- TauCeti.Analysis.Complex.PlaneSeparation.RiemannSphere
+- TauCeti.Topology.Compactification.OnePoint.FilledHull
+- TauCeti.Topology.Instances.AddCircle.LiftIco
+- TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.ConjJ.Basic
+- TauCeti.LinearAlgebra.Matrix.GeneralLinearGroup.GLPos
+- TauCeti.GroupTheory.QuotientGroup.ThirdIso
+- TauCeti.Data.Finsupp.Multiset
+- TauCeti.RingTheory.MvPolynomial.Symmetric.Substitution
+- TauCeti.Analysis.Normed.Ring.Multiset
+- TauCeti.Topology.DiscreteSeparation
+- TauCeti.LinearAlgebra.Matrix.SpecialLinearGroup.MapGL
+- TauCeti.Analysis.Complex.UpperHalfPlane.Extended
+- TauCeti.LinearAlgebra.Matrix.ProjectiveSpecialLinearGroup.Basic
+- TauCeti.Analysis.Complex.UpperHalfPlane.Riemannian.Basic
+- TauCeti.Algebra.Module.LinearMap.UnitSMul
+- TauCeti.LinearAlgebra.Span.FiniteRange
+- TauCeti.RepresentationTheory.Intertwining
+- TauCeti.Algebra.MonoidAlgebra.RightInvariant
+- TauCeti.Algebra.MonoidAlgebra.SubgroupCharSum
+- TauCeti.Algebra.MonoidAlgebra.MapDomain
+- TauCeti.Algebra.Group.Center
+- TauCeti.LinearAlgebra.End.Centralizer
+- TauCeti.RingTheory.KrullSchmidt.Indecomposable
+- TauCeti.Algebra.Module.Generator
+- TauCeti.Algebra.Module.Torsion.QuotientLinearMap
+- TauCeti.RingTheory.Semisimple.Schur
+- TauCeti.Algebra.GroupAction.OrbitRelQuotient.Normalizer
+- TauCeti.Algebra.Exact.Pi
+- TauCeti.RepresentationTheory.Rep.TensorShortExact
+- TauCeti.RepresentationTheory.Quotient
+- TauCeti.RingTheory.PicardGroup.Contraction
+- TauCeti.GroupTheory.GroupAction.FixingSubgroup
+- TauCeti.Topology.OpenPartialHomeomorph.MulAction
+- TauCeti.Algebra.BigOperators.Finset.Average
+- TauCeti.Topology.Algebra.ProperAction.Slice
+- TauCeti.RepresentationTheory.Continuous.Basic
+- TauCeti.Analysis.Distribution.TestFunction.FinalTopology
+- TauCeti.MeasureTheory.Measure.Haar.Differentiable
+- TauCeti.Dynamics.Flow.LieBracket
+- TauCeti.Geometry.Manifold.Riemannian.Geodesic.Gauss.Polar.Circle
+- TauCeti.Geometry.Manifold.Riemannian.Geodesic.Ray
+- TauCeti.Geometry.Manifold.Riemannian.Geodesic.InjectivityRadius.Basic
+- TauCeti.Analysis.Complex.Euclidean.Prod
+- TauCeti.Analysis.InnerProductSpace.ProdL2
+- TauCeti.Geometry.Manifold.MFDeriv.Opens
+- TauCeti.Analysis.Calculus.FDeriv.WithLp
+- TauCeti.Geometry.Diffeomorphism.Topology
+- TauCeti.Topology.Homeomorph.Congr
+- TauCeti.Topology.MetricSpace.Homogeneous
+- TauCeti.Analysis.InnerProductSpace.UnitVector
+- TauCeti.Analysis.Normed.Module.Ray
+- TauCeti.Topology.MetricSpace.Curve
+- TauCeti.Topology.MetricSpace.Isometry.Group
+- TauCeti.Analysis.Calculus.FDeriv.NormComparison
+- TauCeti.Analysis.Normed.Affine.Isometry.StrictConvex
+- TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.DistanceChart
+- TauCeti.Geometry.Manifold.Riemannian.Geodesic.Normal.Distortion
+- TauCeti.Topology.MetricSpace.Isometry.Restrict
+- TauCeti.Geometry.Manifold.Riemannian.IndexForm.Normal
+- TauCeti.MeasureTheory.Measure.BallRadius
+- TauCeti.Analysis.SpecialFunctions.Trigonometric.Curvature.Sturm
+- TauCeti.Geometry.Manifold.Riemannian.Jacobi.Exponential.Comparison
+- TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Normal
+- TauCeti.Analysis.Normed.Operator.NormedSpace
+- TauCeti.Analysis.ODE.Jacobi.Basic
+- TauCeti.Analysis.Calculus.FDeriv.Adjugate
+- TauCeti.LinearAlgebra.Matrix.Trace.Square
+- TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Difference
+- TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Ricci.Bounds
+- TauCeti.Geometry.Manifold.ContMDiffMap.Chart.FiniteAtlas
+- TauCeti.Geometry.Manifold.Immersion.Differential
+- TauCeti.Geometry.Manifold.VectorBundle.Section.WithSeminorms
+- TauCeti.Analysis.Calculus.ContDiff.OperatorFamily
+refused: prepare the frozen upstream targets separately before retrying; no project build or audit started
