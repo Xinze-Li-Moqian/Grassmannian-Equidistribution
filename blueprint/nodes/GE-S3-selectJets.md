@@ -1,7 +1,7 @@
 ---
 id: GE-S3-selectJets
 kind: step
-status: formalized
+status: accepted
 source: none
 package: density
 statement_inputs: [GE-D1-metric, GE-D2-jet, GE-D2-KS]
@@ -73,3 +73,4 @@ Implemented by `GrassmannianYangyang.Provider.selectGenericJets` in `Grassmannia
 ## Review log
 
 - 2026-12-13 | reviewer: ctx_aad9ef20ea61 | scope: expansion | verdict: pass | campaign/reviews/density-expansion-selection-and-c2.md
+- 2026-12-14 | reviewer: ctx_a7e0b51890b9 | scope: acceptance | verdict: pass | campaign/reviews/density-select-jets-acceptance.md
