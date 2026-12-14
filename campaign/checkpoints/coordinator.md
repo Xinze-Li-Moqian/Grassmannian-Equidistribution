@@ -229,3 +229,9 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - Orchestrator worker structworker_fd510ad9 sends interface_change requests for text-only "adaptation" notes in Lean correspondence: authorize text-only, require claim + pathspec commit + hash; verify the diff.
 - Expansion PASS: GE-L3.3, cover, resonance, cluster, realize, L3.1, action, hit, stable, tangent v2.
 - Lesson: run set-status alone and stop at FAIL before committing a link (GE-L3.3 mistake, reverted 914d51f9f).
+
+## Update 2026-12-14 (after the 05:10 checkpoint)
+- GE-S1-smooth linked to formalized at 089347955 (a242).
+- Edges: GE-S3-saturate proof_inputs → [GE-S2-liouville] and GE-P3.4 += GE-S3-realize (0f015d90a, decision 163553b59). GE-S3-realize += GE-D1-normal, GE-D1-reverse (a92640e56, index-only commit; Lead 3's working-tree edits kept; a243).
+- GE-S3-saturate adaptation note verified at fbd4a0bfb. Expansion review analytic-saturate-expansion-v1 is running (ctx_ac0e78be013d, brief 2616c8b23). When it finishes: record the completion, close it and commit events.jsonl.
+- Acceptance reviews pending: GE-S3-J, GE-S1-curves, GE-S3-cluster, GE-S1-smooth. GE-S5-log will be linked once GE-S4-crofton is formalized (notify msg_e2828c56d7ed).
