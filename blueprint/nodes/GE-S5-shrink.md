@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.sameTrace
 lean_module: GrassmannianYangyang.Frozen.Paper.SameTrace
+provider_target: GrassmannianYangyang.Provider.sameTrace
+provider_module: GrassmannianYangyang.Provider.Paper.SameTrace
+layer: paper
 lean_fingerprint: n1:00000000d99eae59
 ---
 
@@ -54,12 +57,18 @@ Justification: The smooth path c is still a competitor, since its lift and monod
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Unconditional provider `GrassmannianYangyang.Provider.sameTrace` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/SameTrace.lean`, rewriting and adapting the trace-coincidence proof directly for the unoriented class `Represents g δ` (`g.represents δ γ ∨ g.represents δ⁻¹ γ`) and calling `GrassmannianYangyang.minimizingPeriod` (`GE-L5.1`) without importing or wrapping `Paper.Section05.Lemma_5_2.Trace`, `Paper.Section05.Lemma_5_2.Preserve`, `Paper.Section05.Lemma_5_2.Length`, or `Paper.Section05.Lemma_5_1.Proof` (depends only on `[propext, Classical.choice, Quot.sound]`).
 
-- Import `GrassmannianEquidistribution.SmoothMetric.trace_subset` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Trace.lean:59` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.traversal_lt_of_shrink` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Trace.lean:39` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.conformal_same_orbit` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Preserve.lean:29` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.same_period` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Preserve.lean:69` at `836d63c`.
+- Step 1 (oriented competitors & equality of periods): `traversal_contMDiff`, `loopLength_eq_integral`, `traversal_speed_sq`, `conformal_traversal_length_aux`, `conformal_rev_traversal_length_aux`, `hasMonodromy_rev`, `exists_aligned_competitor`, `period_le_of_represents_unoriented`, and `same_period_unoriented` (applying `GrassmannianYangyang.minimizingPeriod` in both directions, reversing `s ↦ 1 - s` when the two marks have opposite monodromy).
+- Step 2 (trace characterization & separation): `range_traversal_eq_orbit_image`, `mem_range_traversal_iff_Icc`, `isClosed_range_traversal`, and `exists_contMDiffMap_zero_one_nhds_of_isClosed` inside `trace_subset_unoriented`.
+- Step 3 (conformal preservation of the second orbit): `conformal_same_orbit_aux` (via `metricSprayFlow_eq` and `metricSpray_rescale`) and `g.continuous_conformal_ray` in `trace_subset_unoriented`.
+- Step 4 (strict shortening contradiction & two-sided inclusion): `conformal_integral_lt_one`, `trace_subset_unoriented` (applying `GrassmannianYangyang.minimizingPeriod` at `g.conformal (s • f)`), and `GrassmannianYangyang.Provider.sameTrace`.
+
+Original reference declarations adapted/rewritten (not wrapped):
+- `GrassmannianEquidistribution.SmoothMetric.trace_subset` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Trace.lean:59` at `836d63c`.
+- `GrassmannianEquidistribution.SmoothMetric.traversal_lt_of_shrink` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Trace.lean:39` at `836d63c`.
+- `GrassmannianEquidistribution.SmoothMetric.conformal_same_orbit` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Preserve.lean:29` at `836d63c`.
+- `GrassmannianEquidistribution.SmoothMetric.same_period` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Preserve.lean:69` at `836d63c`.
 
 ## Open issues
 
@@ -68,3 +77,4 @@ Strict library implementation for the indicated claim or its stated specializati
 ## Review log
 
 - 2026-12-13 | reviewer: ctx_a222261f9c01 | scope: statement | verdict: pass | campaign/reviews/geodesics-bridges-statement-v1.md
+- 2026-12-14 | reviewer: ctx_ef8b9a00f17e | scope: expansion | verdict: pass | campaign/reviews/geodesics-shrink-expansion-v1.md
