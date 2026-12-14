@@ -75,3 +75,4 @@ The candidate gives positive weights and an approximating sequence of individual
 ## Review log
 - 2026-12-13 | reviewer: ctx_cbc90a4da3ad | scope: statement | verdict: pass | campaign/reviews/currents-orientation-cover-statement-v1.md
 - 2026-12-14 | reviewer: ctx_2a5b18e63140 | scope: expansion | verdict: pass | campaign/reviews/currents-orientation-cover-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_66ffc2230040 | scope: expansion | verdict: pass | campaign/reviews/currents-orientation-cover-expansion-v3.md
