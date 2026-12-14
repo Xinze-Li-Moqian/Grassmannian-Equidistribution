@@ -62,3 +62,4 @@ The candidate asserts a Borel transversal exists for the frozen ordered linked-p
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_1fb1504e6d65 | scope: statement | verdict: pass | campaign/reviews/currents-crossings-and-lifts-statement-v1.md
+- 2026-12-13 | reviewer: ctx_df5ab130845d | scope: expansion | verdict: pass | campaign/reviews/currents-measure-and-crofton-expansion.md
