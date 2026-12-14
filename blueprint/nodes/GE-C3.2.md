@@ -1,11 +1,11 @@
 ---
 id: GE-C3.2
 kind: corollary
-status: statement-frozen
+status: formalized
 source: "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · overleaf/sections/03-conjugate-points.tex:67-71 · paper/sections/03-conjugate-points.tex:68-72 · paper/sections/03-conjugate-points.tex:74-81"
 package: support
 statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-base, GE-D1-normal, GE-D1-region, GE-D1-jacobi, GE-D1-sphere]
-proof_inputs: [GE-L3.1, GE-S3-cluster, GE-S3-hit]
+proof_inputs: [GE-L3.1, GE-S3-cluster, GE-S3-hit, GE-D1-admissible, GE-D1-reverse, GE-D1-sym]
 owner: unassigned
 interface_version: 1
 difficulty: standard

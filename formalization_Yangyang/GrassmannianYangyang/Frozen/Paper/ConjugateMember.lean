@@ -9,6 +9,7 @@ public import GrassmannianYangyang.Frozen.Geometry.AreaProbability
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.ConjugateMember
 
 @[expose] public noncomputable section
 
@@ -31,6 +32,7 @@ variable (γ : ℕ → MarkedOrbit g)
 theorem conjugateMember
     (hg : ¬ NoConjugatePoints g)
     (he : ProjectedEquidistributed γ (baseProjection g) (areaProbability g)) :
-    ∃ n : ℕ, HasConjugatePoints g (fun t ↦ baseProjection g (geodesicFlow g t (γ n).point)) := by sorry
+    ∃ n : ℕ, HasConjugatePoints g (fun t ↦ baseProjection g (geodesicFlow g t (γ n).point)) :=
+  Provider.conjugateMember g γ hg he
 
 end GrassmannianYangyang
