@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: research
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.angularRigidity
+lean_module: GrassmannianYangyang.Frozen.Paper.AngularRigidity
 ---
 
 # GE-P4.3: Proposition 4.3 · Angular bound and rigidity
@@ -159,10 +161,9 @@ Use [GE-S4-first](GE-S4-first.md), [GE-S4-max](GE-S4-max.md), [GE-S4-crofton](GE
 
 ## Lean correspondence
 
-Partial. The cited declarations cover ingredients only.
+Statement candidate `GrassmannianYangyang.angularRigidity` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularRigidity.lean` formalizes Proposition 4.3 (`paper/sections/04-currents.tex:249-263`, `eq:angular-bound`): for any auxiliary hyperbolic disk covering `(h, o, e, p, hp, deck, boundary, action)` and Borel linked-pair fundamental domain `D` (matching `GE-S4-crofton`, `GE-S4-actual`, and `GE-S5-limit`), any finite flow- and reversal-invariant measure `ν` on `UnitSphere g` with base marginal `area g` and endpoint current `α`, and any Markov disintegration `κ` of `ν` over `area g`, it asserts `(currentIntersection action).2 D α α ≤ ENNReal.ofReal J ∧ J ≤ 2 / Real.pi * ((area g).mass : ℝ)` together with rigidity `liouvilleCurrent g p hp α.val → ν = unnormalizedLiouville g`.
 
-- Adapt `GrassmannianEquidistribution.SmoothMetric.angularEnergy_bound` from `formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean:86` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.SmoothMetric.angularEnergy_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean:47` at `836d63c`.
+Original proof ingredients in `formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean` are reference source only (rewrite-not-link rule).
 
 ## Open issues
 
