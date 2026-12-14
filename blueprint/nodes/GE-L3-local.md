@@ -1,7 +1,7 @@
 ---
 id: GE-L3-local
 kind: lemma
-status: accepted
+status: audited
 source: "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · overleaf/sections/03-conjugate-points.tex:101-109 · paper/sections/02-preliminaries.tex:168-171 · paper/sections/02-preliminaries.tex:173-247"
 package: cycles
 statement_inputs: [GE-D2-jet, GE-D2-return]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000bd02de50
 provider_target: GrassmannianYangyang.Provider.localHyperbolicCycle
 provider_module: GrassmannianYangyang.Provider.Paper.LocalHyperbolicCycle
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-L3-local: Local lemma · Hyperbolic cycles near an elliptic point

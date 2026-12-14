@@ -1,7 +1,7 @@
 ---
 id: GE-L5.1
 kind: lemma
-status: accepted
+status: audited
 source: "§5 lem:minimizing (overleaf/sections/05-selection.tex:6) · overleaf/sections/05-selection.tex:6-9 · paper/sections/05-selection.tex:9-25"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-region, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-base, GE-D1-sphere]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000002768ee5a
 provider_target: GrassmannianYangyang.Provider.minimizingPeriod
 provider_module: GrassmannianYangyang.Provider.Paper.MinimizingPeriod
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-L5.1: Lemma 5.1 · Marked minimization

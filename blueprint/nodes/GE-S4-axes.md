@@ -1,7 +1,7 @@
 ---
 id: GE-S4-axes
 kind: step
-status: accepted
+status: audited
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:31-51"
 package: currents
 statement_inputs: [GE-D4-curve, GE-D2-cover, GE-D1-metric, GE-D1-orbit, GE-D1-sphere]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000068718981
 provider_target: GrassmannianYangyang.Provider.orientationCoverAxisCounting
 provider_module: GrassmannianYangyang.Provider.Paper.OrientationCoverAxisCounting
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S4-axes: Index-two axis counting

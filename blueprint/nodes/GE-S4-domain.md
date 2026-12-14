@@ -1,7 +1,7 @@
 ---
 id: GE-S4-domain
 kind: step
-status: accepted
+status: audited
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:13-22"
 package: currents
 statement_inputs: [GE-D4-intersection, GE-D1-metric, GE-D4-current]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.intersectionFundamentalDomain
 provider_module: GrassmannianYangyang.Provider.Paper.IntersectionFundamentalDomain
 layer: paper
 lean_fingerprint: n1:00000000936a4c3f
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S4-domain: Fundamental domains on linked pairs

@@ -1,7 +1,7 @@
 ---
 id: GE-S1-curves
 kind: step
-status: accepted
+status: audited
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:25-43 · overleaf/sections/02-preliminaries.tex:64-69 · paper/sections/01-introduction.tex:47-49"
 package: main
 statement_inputs: [GE-D1-curve, GE-D1-orbit, GE-D1-flow, GE-D1-base, GE-D1-metric, GE-D1-sphere]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000063961215
 provider_target: GrassmannianYangyang.Provider.closedGeodesicOrbits
 provider_module: GrassmannianYangyang.Provider.Paper.ClosedGeodesicOrbits
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S1-curves: Marked orbit and curve correspondence

@@ -17,7 +17,7 @@ lean_fingerprint: n1:000000009ab4d5de
 provider_target: GrassmannianYangyang.Provider.sineSeries
 provider_module: GrassmannianYangyang.Provider.Paper.SineSeries
 layer: paper
-audited_by: 20261214T0359Z-721b81e0
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S4-sine: Absolutely summable sine series

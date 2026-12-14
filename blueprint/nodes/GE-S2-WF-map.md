@@ -1,7 +1,7 @@
 ---
 id: GE-S2-WF-map
 kind: step
-status: accepted
+status: audited
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:276-281 · paper/sections/02-preliminaries.tex:249-256"
 package: fourier
 statement_inputs: [GE-D2-wave]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000ba872eac
 layer: paper
 provider_target: GrassmannianYangyang.Provider.analyticMap
 provider_module: GrassmannianYangyang.Provider.Paper.AnalyticMap
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S2-WF-map: Analytic pullback covariance

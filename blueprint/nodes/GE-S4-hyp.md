@@ -1,7 +1,7 @@
 ---
 id: GE-S4-hyp
 kind: step
-status: accepted
+status: audited
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:3-6 · paper/sections/04-currents.tex:9-13"
 package: currents
 statement_inputs: [GE-D4-chi, GE-D1-metric]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.auxiliaryHyperbolicModel
 provider_module: GrassmannianYangyang.Provider.Paper.AuxiliaryHyperbolicModel
 layer: paper
 lean_fingerprint: n1:000000002fe19901
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S4-hyp: Auxiliary hyperbolic model

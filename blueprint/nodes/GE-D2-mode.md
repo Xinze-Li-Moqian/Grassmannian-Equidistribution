@@ -1,7 +1,7 @@
 ---
 id: GE-D2-mode
 kind: definition
-status: accepted
+status: audited
 source: "§2 eq:fourier (overleaf/sections/02-preliminaries.tex:158) · overleaf/sections/02-preliminaries.tex:141-158 · overleaf/sections/02-preliminaries.tex:242-243 · paper/sections/02-preliminaries.tex:89-104"
 package: fourier
 statement_inputs: [GE-D1-liouville, GE-D1-flow, GE-D1-angle, GE-D1-admissible, GE-D1-metric, GE-D1-sphere]
@@ -15,6 +15,7 @@ lean_target: GrassmannianYangyang.verticalModes
 lean_module: GrassmannianYangyang.Frozen.Paper.VerticalModes
 lean_fingerprint: n1:00000000373db576:00000000a5750fb2
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-D2-mode: Vertical modes and scalar distributions

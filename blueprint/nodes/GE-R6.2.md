@@ -1,7 +1,7 @@
 ---
 id: GE-R6.2
 kind: remark
-status: accepted
+status: audited
 source: "§6 rem:torus (overleaf/sections/06-conclusion.tex:16) · overleaf/sections/06-conclusion.tex:16-19 · paper/sections/06-conclusion.tex:130-140"
 package: special
 statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D4-chi, GE-D1-metric, GE-D1-sphere]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000003c248652
 provider_target: GrassmannianYangyang.Provider.torusCounterexample
 provider_module: GrassmannianYangyang.Provider.Paper.TorusCounterexample
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-R6.2: Remark 6.2 · Flat torus

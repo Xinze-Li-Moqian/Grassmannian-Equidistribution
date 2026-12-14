@@ -1,7 +1,7 @@
 ---
 id: GE-S4-densityBox
 kind: step
-status: accepted
+status: audited
 source: "paper/sections/04-currents.tex:135-143"
 package: currents
 statement_inputs: [GE-D4-mass, GE-D4-push, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000002b27ae81
 provider_target: GrassmannianYangyang.Provider.liouvilleCrossingFlowBox
 provider_module: GrassmannianYangyang.Provider.Paper.LiouvilleCrossingFlowBox
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S4-densityBox: Liouville volume in a crossing flow box

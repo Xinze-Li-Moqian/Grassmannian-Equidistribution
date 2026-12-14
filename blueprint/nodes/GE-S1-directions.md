@@ -1,7 +1,7 @@
 ---
 id: GE-S1-directions
 kind: step
-status: accepted
+status: audited
 source: "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · paper/sections/01-introduction.tex:83-91 · audit/CLOSING_LEMMA.md:39-47"
 package: closing
 statement_inputs: [GE-D1-line, GE-D1-flow, GE-D1-reverse, GE-D1-metric, GE-D1-sphere, GE-D1-lines]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000002e62cc64
 provider_target: GrassmannianYangyang.Provider.denseDirections
 provider_module: GrassmannianYangyang.Provider.Paper.DenseDirections
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S1-directions: Density of periodic vectors

@@ -17,7 +17,7 @@ lean_fingerprint: n1:00000000d68e722c
 provider_target: GrassmannianYangyang.Provider.tendstoMarkedPeriodSum
 provider_module: GrassmannianYangyang.Provider.Paper.MarkedPeriodSum
 layer: paper
-audited_by: 20261214T0359Z-721b81e0
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S6-sum: Period sums diverge

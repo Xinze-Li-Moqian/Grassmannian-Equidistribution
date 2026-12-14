@@ -1,7 +1,7 @@
 ---
 id: GE-S3-cone
 kind: step
-status: accepted
+status: audited
 source: "§3 lem:analytic (overleaf/sections/03-conjugate-points.tex:74) · paper/sections/03-conjugate-points.tex:120-142"
 package: analytic
 statement_inputs: [GE-D2-wave, GE-D2-mode, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-flow, GE-D1-base, GE-D1-area]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000001d746130
 provider_target: GrassmannianYangyang.Provider.cone
 provider_module: GrassmannianYangyang.Provider.Paper.Cone
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S3-cone: Negative cone exclusion

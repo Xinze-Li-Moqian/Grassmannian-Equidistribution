@@ -1,0 +1,78 @@
+WARN constitutional launch ctx_84c95408af2d: the launch ran claude/claude-opus-5-5/high, not roles.reviewer.constitutional[0] claude/claude-opus-5-5/medium; it counts for no index
+WARN constitutional launch ctx_f584031e5540: the launch ran antigravity/gemini-4-hydrogen-high/None, not roles.reviewer.constitutional[1] antigravity/gemini-4-neon-medium/None; it counts for no index
+OK   GE-D1-metric: proved
+OK   GE-D1-sphere: proved
+OK   GE-D1-flow: proved
+OK   GE-D2-radial: proved
+OK   GE-D1-lines: proved
+OK   GE-D1-line: proved
+OK   GE-D1-reverse: proved
+OK   GE-D1-normal: proved
+OK   GE-D1-liouville: proved
+OK   GE-D1-law: proved
+OK   GE-D1-orbit: proved
+OK   GE-D1-projected: proved
+OK   GE-D1-base: proved
+OK   GE-D1-curve: proved
+OK   GE-D1-jacobi: proved
+OK   GE-D1-region: proved
+OK   GE-D2-index: proved
+OK   GE-S2-persist: proved
+OK   GE-X-morseIndex: external
+OK   GE-S2-segment: proved, conditional on external stub(s) GE-X-morseIndex (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-S2-closed: proved, conditional on external stub(s) GE-X-morseIndex (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-D1-area: proved
+OK   GE-D1-admissible: proved
+OK   GE-D2-cover: proved
+OK   GE-S2-sheet: proved
+WARN GE-S2-sheet: reviewer confirms intended Lean meaning of divByZero (see --review GE-S2-sheet)
+OK   GE-L2.2: proved
+OK   GE-D2-return: proved
+OK   GE-D1-angle: proved
+OK   GE-X-liouville: external
+OK   GE-S2-liouville: proved, conditional on external stub(s) GE-X-liouville (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-S2-frame: proved
+OK   GE-S2-disint: proved
+OK   GE-S2-generator: proved
+OK   GE-S2-square: proved
+WARN GE-S2-square: reviewer confirms intended Lean meaning of divByZero (see --review GE-S2-square)
+OK   GE-S2-covector: proved
+OK   GE-L2.5: proved
+OK   GE-S2-period: proved
+OK   GE-L2.4: proved, conditional on external stub(s) GE-X-morseIndex (proved modulo cited results frozen as `by sorry`; not complete)
+WARN GE-L2.4: reviewer confirms intended Lean meaning of divByZero (see --review GE-L2.4)
+OK   GE-L2.3: proved, conditional on external stub(s) GE-X-morseIndex (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-D1-sym: proved
+OK   GE-S2-cont: proved
+OK   GE-S2-weak: proved; unused proof_inputs ['GE-S2-cont']
+OK   GE-P3.5: frozen
+OK   GE-S2-graph: proved; unused proof_inputs ['GE-S2-cont', 'GE-S2-weak']
+OK   GE-T1.3: frozen
+OK   GE-S6-C: frozen
+OK   GE-S6-average: proved
+WARN GE-S6-average: reviewer confirms intended Lean meaning of divByZero (see --review GE-S6-average)
+OK   GE-S6-lower: proved
+OK   GE-S6-sum: proved
+OK   GE-D2-ref: proved
+OK   GE-D4-chi: proved
+OK   GE-L2.1: proved, conditional on external stub(s) GE-X-liouville (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-S6-GB: external
+WARN GE-S6-GB: reviewer confirms intended Lean meaning of divByZero (see --review GE-S6-GB)
+OK   GE-P5.3: frozen
+OK   GE-S6-hopfIndex: frozen
+WARN GE-S6-hopfIndex: reviewer confirms intended Lean meaning of divByZero (see --review GE-S6-hopfIndex)
+OK   GE-S6-Hopf: sketched; unused proof_inputs ['GE-D1-admissible']
+WARN GE-S6-Hopf: reviewer confirms intended Lean meaning of divByZero (see --review GE-S6-Hopf)
+OK   GE-S6-flat: frozen
+WARN GE-S6-flat: reviewer confirms intended Lean meaning of divByZero (see --review GE-S6-flat)
+OK   GE-S6-empty: sketched
+OK   GE-S5-move: frozen
+OK   GE-T1.4: frozen
+OK   GE-S6-O: sketched
+OK   GE-S6-dense: proved
+OK   GE-S6-glue: proved
+OK   GE-T1.1: frozen
+OK   GE-C1.2: frozen
+OK   GE-D1-orbitLaw: proved
+OK   GE-D2-normalize: proved
+OK   GE-D2-map: proved

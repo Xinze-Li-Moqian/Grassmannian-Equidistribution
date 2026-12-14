@@ -1,7 +1,7 @@
 ---
 id: GE-S5-self
 kind: step
-status: accepted
+status: audited
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:50-56"
 package: geodesics
 statement_inputs: [GE-D1-orbit, GE-D1-line, GE-D1-metric, GE-D1-flow, GE-D1-base, GE-D1-lines, GE-D1-sphere]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.selfPairs
 provider_module: GrassmannianYangyang.Provider.Paper.SelfPairs
 layer: paper
 lean_fingerprint: n1:00000000ae600ad8
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S5-self: Finitely many transverse self-crossings of a prime orbit

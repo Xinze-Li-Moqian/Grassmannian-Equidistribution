@@ -1,7 +1,7 @@
 ---
 id: GE-S2-square
 kind: step
-status: accepted
+status: audited
 source: "§2 lem:positive-jacobi (overleaf/sections/02-preliminaries.tex:100) · overleaf/sections/02-preliminaries.tex:100-107 · paper/sections/02-preliminaries.tex:62-69"
 package: jacobi
 statement_inputs: [GE-D2-index, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000099b361b2
 provider_target: GrassmannianYangyang.Provider.normalIndex_eq_of_positive_jacobi
 provider_module: GrassmannianYangyang.Provider.Paper.PositiveJacobiIndex
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S2-square: Positive solution identity

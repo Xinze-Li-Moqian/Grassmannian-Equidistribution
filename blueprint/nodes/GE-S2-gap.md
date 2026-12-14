@@ -1,7 +1,7 @@
 ---
 id: GE-S2-gap
 kind: step
-status: accepted
+status: audited
 source: "§2 lem:herglotz (overleaf/sections/02-preliminaries.tex:222) · overleaf/sections/02-preliminaries.tex:233-237 · paper/sections/03-conjugate-points.tex:32-39"
 package: fourier
 statement_inputs: [GE-D2-mode]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000eb57c747
 provider_target: GrassmannianYangyang.Provider.gap
 provider_module: GrassmannianYangyang.Provider.Paper.Gap
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S2-gap: Kernel convergence away from the pole

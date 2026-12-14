@@ -1,7 +1,7 @@
 ---
 id: GE-S1-smooth
 kind: step
-status: accepted
+status: audited
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:61-64 · paper/sections/01-introduction.tex:55-59"
 package: main
 statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-base, GE-D1-normal, GE-D1-sphere]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.extendTests
 provider_module: GrassmannianYangyang.Provider.Paper.ExtendTests
 layer: paper
 lean_fingerprint: n1:000000003c432751
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S1-smooth: Smooth tests suffice on the base

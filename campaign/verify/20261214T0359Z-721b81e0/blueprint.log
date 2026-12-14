@@ -1,0 +1,280 @@
+WARN constitutional launch ctx_84c95408af2d: the launch ran claude/claude-opus-5-5/high, not roles.reviewer.constitutional[0] claude/claude-opus-5-5/medium; it counts for no index
+WARN constitutional launch ctx_f584031e5540: the launch ran antigravity/gemini-4-hydrogen-high/None, not roles.reviewer.constitutional[1] antigravity/gemini-4-neon-medium/None; it counts for no index
+WARN GE-C1.2: statement checked only; waiting for frozen proof inputs: ['GE-S1-approx', 'GE-S1-directions', 'GE-S1-jet', 'GE-S1-pullback'] (not frozen; ['GrassmannianYangyang.Frozen.Paper.ApproximatePeriodicMarks', 'GrassmannianYangyang.Frozen.Paper.DenseDirections', 'GrassmannianYangyang.Frozen.Paper.RealizeTangentJet', 'GrassmannianYangyang.Frozen.Paper.PullbackPeriodicMarks'] not built for this check)
+WARN GE-S4-count: statement checked only; waiting for frozen proof inputs: ['GE-S4-tangent'] (not frozen; ['GrassmannianYangyang.Frozen.Paper.MixedTangenciesNull'] not built for this check)
+WARN GE-S4-orbit: statement checked only; waiting for frozen proof inputs: ['GE-S4-axes'] (not frozen; ['GrassmannianYangyang.Frozen.Paper.OrientationCoverAxisCounting'] not built for this check)
+WARN GE-S4-track: statement checked only; waiting for frozen proof inputs: ['GE-S4-coverComparison', 'GE-S4-diskGeometry'] (not frozen; ['GrassmannianYangyang.Frozen.Paper.CoverComparison', 'GrassmannianYangyang.Frozen.Paper.DiskGeometry'] not built for this check)
+WARN GE-S5-current: statement checked only; waiting for frozen proof inputs: ['GE-S4-density', 'GE-S4-pair'] (not frozen; ['GrassmannianYangyang.Frozen.Paper.OrientationCoverCurveDensity', 'GrassmannianYangyang.Frozen.Paper.OrientationCoverIntersection'] not built for this check)
+OK   GE-D1-metric: proved
+OK   GE-D1-sphere: proved
+OK   GE-D1-flow: proved
+OK   GE-D2-radial: proved
+OK   GE-S3-baire: proved
+OK   GE-D1-lines: proved
+OK   GE-D1-line: proved
+OK   GE-D1-reverse: proved
+OK   GE-D1-normal: proved
+OK   GE-D1-liouville: proved
+OK   GE-D1-law: proved
+OK   GE-D1-orbit: proved
+OK   GE-D1-projected: proved
+OK   GE-D1-base: proved
+OK   GE-D1-region: proved
+OK   GE-D1-curve: proved
+OK   GE-S1-curves: frozen
+OK   GE-D1-jacobi: proved
+OK   GE-D2-index: proved
+OK   GE-S2-persist: proved
+OK   GE-X-morseIndex: external
+OK   GE-S2-segment: proved, conditional on external stub(s) GE-X-morseIndex (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-S2-closed: proved, conditional on external stub(s) GE-X-morseIndex (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-D1-admissible: proved
+OK   GE-S1-smooth: frozen
+WARN GE-S1-smooth: reviewer confirms intended Lean meaning of divByZero (see --review GE-S1-smooth)
+OK   GE-D1-area: proved
+OK   GE-X-liStaffa: external
+WARN GE-X-liStaffa: reviewer confirms intended Lean meaning of divByZero (see --review GE-X-liStaffa)
+OK   GE-S1-generic: frozen
+OK   GE-D2-return: proved
+OK   GE-D2-KS: proved
+OK   GE-D2-cover: proved
+OK   GE-D2-jet: proved
+OK   GE-X-symplecticReturn: external
+OK   GE-S2-spectrum: proved, conditional on external stub(s) GE-X-symplecticReturn (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-L2.12: proved, conditional on external stub(s) GE-X-symplecticReturn (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-L2.3: proved, conditional on external stub(s) GE-X-morseIndex (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-X-whitneyApproximation: external
+OK   GE-S3-approx: proved, conditional on external stub(s) GE-X-whitneyApproximation (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-S2-sheet: proved
+WARN GE-S2-sheet: reviewer confirms intended Lean meaning of divByZero (see --review GE-S2-sheet)
+OK   GE-L2.2: proved
+OK   GE-D1-angle: proved
+OK   GE-X-liouville: external
+OK   GE-S2-liouville: proved, conditional on external stub(s) GE-X-liouville (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-D2-mode: proved
+OK   GE-D2-wave: proved
+OK   GE-S2-frame: proved
+OK   GE-X-blpExpansion: external
+OK   GE-X-blpSmoothProjection: external
+OK   GE-S2-Fourier: frozen
+WARN GE-S2-Fourier: reviewer confirms intended Lean meaning of divByZero (see --review GE-S2-Fourier)
+OK   GE-S2-Szego: frozen
+WARN GE-S2-Szego: reviewer confirms intended Lean meaning of divByZero (see --review GE-S2-Szego)
+OK   GE-S2-disint: proved
+OK   GE-S2-generator: proved
+OK   GE-S2-low: frozen
+OK   GE-L2.6: frozen
+WARN GE-L2.6: reviewer confirms intended Lean meaning of divByZero (see --review GE-L2.6)
+OK   GE-S2-WF-local: frozen
+OK   GE-S2-square: proved
+WARN GE-S2-square: reviewer confirms intended Lean meaning of divByZero (see --review GE-S2-square)
+OK   GE-S2-covector: proved
+OK   GE-L2.5: proved
+OK   GE-S2-WF-map: frozen
+OK   GE-X-swCriterion: external
+WARN GE-X-swCriterion: reviewer confirms intended Lean meaning of divByZero, Real.rpow (see --review GE-X-swCriterion)
+OK   GE-X-swOperator: external
+OK   GE-L2.9: frozen
+OK   GE-S2-WF-X: frozen
+OK   GE-S3-cut: frozen
+OK   GE-S3-cone: frozen
+WARN GE-S3-cone: reviewer confirms intended Lean meaning of divByZero (see --review GE-S3-cone)
+OK   GE-S3-positive: frozen
+OK   GE-S3-clear: frozen
+OK   GE-L3.3: frozen
+OK   GE-S3-realize: frozen
+OK   GE-T2.10: external
+OK   GE-S3-continue: frozen
+OK   GE-S3-factor: frozen
+OK   GE-S3-saturate: frozen
+OK   GE-X-abbondandoloMajer: external
+OK   GE-S3-stable: frozen
+OK   GE-S3-transverse: frozen
+OK   GE-P3.4: frozen
+OK   GE-S3-descend: sketched
+OK   GE-S3-scale: frozen
+WARN GE-S3-scale: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S3-scale)
+OK   GE-S3-iterate: frozen
+WARN GE-S3-iterate: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S3-iterate)
+OK   GE-S3-resonance: frozen
+WARN GE-S3-resonance: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S3-resonance)
+OK   GE-S3-action: frozen
+WARN GE-S3-action: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S3-action)
+OK   GE-S3-trace: frozen
+WARN GE-S3-trace: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S3-trace)
+OK   GE-L3-local: frozen
+WARN GE-L3-local: reviewer confirms intended Lean meaning of divByZero (see --review GE-L3-local)
+OK   GE-S3-disk: proved, conditional on external stub(s) GE-X-symplecticReturn (proved modulo cited results frozen as `by sorry`; not complete); unused proof_inputs ['GE-L2.12']
+OK   GE-L2.4: proved, conditional on external stub(s) GE-X-morseIndex (proved modulo cited results frozen as `by sorry`; not complete)
+WARN GE-L2.4: reviewer confirms intended Lean meaning of divByZero (see --review GE-L2.4)
+OK   GE-S2-abel: frozen
+OK   GE-S2-gap: frozen
+OK   GE-L2.7: frozen
+OK   GE-S3-gap: frozen
+WARN GE-S3-gap: reviewer confirms intended Lean meaning of invZero, divByZero (see --review GE-S3-gap)
+OK   GE-T2.8: external
+OK   GE-S3-regular: frozen
+OK   GE-S3-sign: frozen
+WARN GE-S3-sign: reviewer confirms intended Lean meaning of divByZero (see --review GE-S3-sign)
+OK   GE-S3-J: frozen
+WARN GE-S3-J: reviewer confirms intended Lean meaning of divByZero (see --review GE-S3-J)
+OK   GE-S3-cover: frozen
+OK   GE-L3.1: frozen
+OK   GE-D1-sym: proved
+OK   GE-S2-cont: proved
+OK   GE-S2-weak: proved; unused proof_inputs ['GE-S2-cont']
+OK   GE-S3-cluster: frozen
+OK   GE-S3-hit: frozen
+OK   GE-C3.2: frozen
+OK   GE-T2.11: external
+OK   GE-S3-selectJets: frozen
+OK   GE-S3-select: sketched; unused proof_inputs ['GE-L2.12', 'GE-T2.11']
+OK   GE-S3-hyper: sketched; unused proof_inputs ['GE-S3-select']
+OK   GE-S2-period: proved
+OK   GE-S2-lift: proved, conditional on external stub(s) GE-X-symplecticReturn (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-L2.13: proved, conditional on external stub(s) GE-X-symplecticReturn (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-X-contrerasOliveira: external
+OK   GE-T2.14: proved, conditional on external stub(s) GE-X-contrerasOliveira (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-S2-cross: proved, conditional on external stub(s) GE-X-contrerasOliveira (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-S3-mark: proved, conditional on external stub(s) GE-X-contrerasOliveira, GE-X-symplecticReturn (proved modulo cited results frozen as `by sorry`; not complete); unused proof_inputs ['GE-S2-persist']
+OK   GE-X-whitneyEmbedding: external
+OK   GE-S3-model: proved, conditional on external stub(s) GE-X-whitneyEmbedding (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-S3-family: proved, conditional on external stub(s) GE-X-symplecticReturn (proved modulo cited results frozen as `by sorry`; not complete); unused proof_inputs ['GE-X-symplecticReturn']
+OK   GE-S3-sequences: proved
+OK   GE-S3-cross: proved, conditional on external stub(s) GE-X-symplecticReturn (proved modulo cited results frozen as `by sorry`; not complete); unused proof_inputs ['GE-S3-family', 'GE-S3-sequences']
+OK   GE-S3-C2: proved, conditional on external stub(s) GE-X-symplecticReturn (proved modulo cited results frozen as `by sorry`; not complete); unused proof_inputs ['GE-S3-sequences']
+OK   GE-S3-open: proved, conditional on external stub(s) GE-X-symplecticReturn (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-P3.5: sketched; unused proof_inputs ['GE-X-morseIndex']
+OK   GE-S2-graph: proved; unused proof_inputs ['GE-S2-cont', 'GE-S2-weak']
+OK   GE-S3-Gdelta: proved, conditional on external stub(s) GE-X-liouville (proved modulo cited results frozen as `by sorry`; not complete)
+WARN GE-S3-Gdelta: reviewer confirms intended Lean meaning of divByZero (see --review GE-S3-Gdelta)
+OK   GE-S3-project: sketched
+OK   GE-T1.3: frozen
+OK   GE-S6-C: sketched
+OK   GE-S6-average: proved
+WARN GE-S6-average: reviewer confirms intended Lean meaning of divByZero (see --review GE-S6-average)
+OK   GE-S6-lower: proved
+OK   GE-S6-sum: proved
+OK   GE-D4-chi: proved
+OK   GE-S5-distinct: proved
+OK   GE-D2-ref: proved
+OK   GE-S4-disk: proved
+WARN GE-S4-disk: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-disk)
+OK   GE-S4-diskBoundary: proved
+WARN GE-S4-diskBoundary: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-diskBoundary)
+OK   GE-S6-GB: external
+WARN GE-S6-GB: reviewer confirms intended Lean meaning of divByZero (see --review GE-S6-GB)
+OK   GE-S4-hyp: proved, conditional on external stub(s) GE-S6-GB (proved modulo cited results frozen as `by sorry`; not complete)
+WARN GE-S4-hyp: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-hyp)
+OK   GE-D4-mass: proved
+OK   GE-D4-current: proved
+OK   GE-D4-push: proved
+OK   GE-D4-L: proved
+OK   GE-D5-class: proved
+OK   GE-D4-curve: proved
+OK   GE-D4-intersection: proved
+OK   GE-D4-length: proved
+OK   GE-S4-min: proved
+OK   GE-S5-axis: frozen
+WARN GE-S5-axis: reviewer confirms intended Lean meaning of invZero (see --review GE-S5-axis)
+OK   GE-S5-displacement: frozen
+OK   GE-L5.1: frozen
+OK   GE-S4-domain: frozen
+WARN GE-S4-domain: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-domain)
+OK   GE-S4-lift: frozen
+OK   GE-X-morseTracking: external
+WARN GE-X-morseTracking: reviewer confirms intended Lean meaning of divByZero (see --review GE-X-morseTracking)
+OK   GE-S4-track: frozen
+WARN GE-S4-track: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-track)
+OK   GE-S4-diverge: frozen
+WARN GE-S4-diverge: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-diverge)
+OK   GE-S4-linked: frozen
+WARN GE-S4-linked: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-linked)
+OK   GE-S4-end: frozen
+WARN GE-S4-end: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-end)
+OK   GE-S4-radon: frozen
+WARN GE-S4-radon: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-radon)
+OK   GE-S4-actual: frozen
+WARN GE-S4-actual: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-actual)
+OK   GE-S4-densityAngle: frozen
+WARN GE-S4-densityAngle: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-densityAngle)
+OK   GE-S4-orbit: frozen
+WARN GE-S4-orbit: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-orbit)
+OK   GE-S5-exist: frozen
+OK   GE-S4-crofton: frozen
+WARN GE-S4-crofton: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-crofton)
+OK   GE-S5-current: frozen
+WARN GE-S5-current: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S5-current)
+OK   GE-D5-conformal: proved
+OK   GE-S4-count: frozen
+WARN GE-S4-count: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-count)
+OK   GE-L4.2: frozen
+WARN GE-L4.2: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-L4.2)
+OK   GE-S5-log: frozen
+WARN GE-S5-log: reviewer confirms intended Lean meaning of divByZero, Real.log, Real.sqrt (see --review GE-S5-log)
+OK   GE-S5-uniform: frozen
+WARN GE-S5-uniform: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S5-uniform)
+OK   GE-S5-penalty: frozen
+WARN GE-S5-penalty: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S5-penalty)
+OK   GE-X-greenLine: external
+OK   GE-X-primeReturnPerturbation: external
+WARN GE-X-primeReturnPerturbation: reviewer confirms intended Lean meaning of divByZero (see --review GE-X-primeReturnPerturbation)
+OK   GE-S5-prime: frozen
+OK   GE-S5-iterate: frozen
+OK   GE-S5-shrink: frozen
+OK   GE-S5-match: frozen
+OK   GE-L5.2: frozen
+OK   GE-S5-continue: frozen
+OK   GE-S5-variation: frozen
+WARN GE-S5-variation: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S5-variation)
+OK   GE-S5-moments: frozen
+WARN GE-S5-moments: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S5-moments)
+OK   GE-S5-diagonal: frozen
+WARN GE-S5-diagonal: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S5-diagonal)
+OK   GE-L2.1: proved, conditional on external stub(s) GE-X-liouville (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-S4-local: frozen
+OK   GE-S4-test: frozen
+WARN GE-S4-test: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-test)
+OK   GE-L4.1: frozen
+WARN GE-L4.1: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-L4.1)
+OK   GE-S4-frame: frozen
+WARN GE-S4-frame: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-frame)
+OK   GE-S4-sine: proved
+WARN GE-S4-sine: reviewer confirms intended Lean meaning of divByZero (see --review GE-S4-sine)
+OK   GE-S4-diff: frozen
+WARN GE-S4-diff: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-diff)
+OK   GE-S4-jac: proved
+WARN GE-S4-jac: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-jac)
+OK   GE-S4-fatou: proved
+WARN GE-S4-fatou: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-fatou)
+OK   GE-S4-bigon: proved; unused proof_inputs ['GE-S4-min']
+WARN GE-S4-bigon: reviewer confirms intended Lean meaning of Real.sqrt (see --review GE-S4-bigon)
+OK   GE-S4-short: frozen
+WARN GE-S4-short: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-short)
+OK   GE-S4-first: frozen
+WARN GE-S4-first: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-first)
+OK   GE-S4-max: frozen
+WARN GE-S4-max: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-max)
+OK   GE-S5-limit: frozen
+WARN GE-S5-limit: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S5-limit)
+OK   GE-S5-normalize: proved
+OK   GE-P5.3: frozen
+OK   GE-S6-hopfIndex: proved, conditional on external stub(s) GE-X-liouville, GE-X-morseIndex (proved modulo cited results frozen as `by sorry`; not complete)
+WARN GE-S6-hopfIndex: reviewer confirms intended Lean meaning of divByZero (see --review GE-S6-hopfIndex)
+OK   GE-S6-Hopf: proved, conditional on external stub(s) GE-X-liouville, GE-X-morseIndex (proved modulo cited results frozen as `by sorry`; not complete); unused proof_inputs ['GE-D1-admissible']
+WARN GE-S6-Hopf: reviewer confirms intended Lean meaning of divByZero (see --review GE-S6-Hopf)
+OK   GE-S6-flat: proved
+WARN GE-S6-flat: reviewer confirms intended Lean meaning of divByZero (see --review GE-S6-flat)
+OK   GE-S6-empty: proved, conditional on external stub(s) GE-S6-GB, GE-X-liouville, GE-X-morseIndex (proved modulo cited results frozen as `by sorry`; not complete)
+OK   GE-S5-move: sketched; unused proof_inputs ['GE-S6-empty']
+OK   GE-S5-residual: sketched
+WARN GE-S5-residual: reviewer confirms intended Lean meaning of divByZero (see --review GE-S5-residual)
+OK   GE-T1.4: frozen
+OK   GE-S6-O: sketched
+OK   GE-S6-dense: proved
+OK   GE-S6-glue: proved
+OK   GE-T1.1: sketched; unused proof_inputs ['GE-S1-curves']
+OK   GE-C1.2: frozen
+OK   GE-D1-orbitLaw: proved
+OK   GE-D2-normalize: proved
+OK   GE-D2-map: proved

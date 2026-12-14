@@ -1,7 +1,7 @@
 ---
 id: GE-S4-min
 kind: step
-status: accepted
+status: audited
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:60-65"
 package: currents
 statement_inputs: [GE-D1-region, GE-D1-metric]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000fa6baae9
 provider_target: GrassmannianYangyang.Provider.universalCoverMinimization
 provider_module: GrassmannianYangyang.Provider.Paper.UniversalCoverMinimization
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S4-min: Global minimization on the universal cover

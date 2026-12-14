@@ -17,7 +17,7 @@ lean_fingerprint: n1:00000000bcdf0710
 provider_target: GrassmannianYangyang.Provider.poincareDiskBoundary
 provider_module: GrassmannianYangyang.Provider.Paper.PoincareDiskBoundary
 layer: paper
-audited_by: 20261214T0359Z-721b81e0
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S4-diskBoundary: Boundary extension of Poincaré disk isometries

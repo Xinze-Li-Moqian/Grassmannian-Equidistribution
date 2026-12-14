@@ -1,7 +1,7 @@
 ---
 id: GE-S5-shrink
 kind: step
-status: accepted
+status: audited
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:41-48"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-region, GE-D5-conformal, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-base, GE-D1-sphere]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.sameTrace
 provider_module: GrassmannianYangyang.Provider.Paper.SameTrace
 layer: paper
 lean_fingerprint: n1:00000000d99eae59
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S5-shrink: Coincidence of traces

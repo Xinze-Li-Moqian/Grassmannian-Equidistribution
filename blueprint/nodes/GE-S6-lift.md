@@ -1,7 +1,7 @@
 ---
 id: GE-S6-lift
 kind: step
-status: accepted
+status: audited
 source: "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · paper/sections/06-conclusion.tex:62-71"
 package: special
 statement_inputs: [GE-D1-orbit, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.periodicFibreLift
 provider_module: GrassmannianYangyang.Provider.Paper.PeriodicFibreLift
 layer: paper
 lean_fingerprint: n1:00000000c5d5f310
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S6-lift: Lift quotient periods

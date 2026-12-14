@@ -1,7 +1,7 @@
 ---
 id: GE-S3-sign
 kind: step
-status: accepted
+status: audited
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · paper/sections/03-conjugate-points.tex:40-50"
 package: support
 statement_inputs: [GE-D2-mode, GE-D1-admissible, GE-D2-index, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-base, GE-D1-area, GE-D1-normal]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.derivativeSign
 provider_module: GrassmannianYangyang.Provider.Paper.DerivativeSign
 layer: paper
 lean_fingerprint: n1:00000000a520be06
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S3-sign: Pointwise vertical sign

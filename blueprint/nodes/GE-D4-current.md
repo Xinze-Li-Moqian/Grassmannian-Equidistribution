@@ -15,7 +15,7 @@ lean_target: GrassmannianYangyang.geodesicCurrents
 lean_module: GrassmannianYangyang.Frozen.Paper.GeodesicCurrent
 lean_fingerprint: n1:00000000b39408f3:000000005cf8f95c
 layer: paper
-audited_by: 20261214T0359Z-721b81e0
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-D4-current: Current and vague topology

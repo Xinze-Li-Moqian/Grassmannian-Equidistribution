@@ -17,7 +17,7 @@ provider_target: GrassmannianYangyang.Provider.orientationSheetLift
 provider_module: GrassmannianYangyang.Provider.Paper.SheetLift
 layer: paper
 lean_fingerprint: n1:00000000afdba62f
-audited_by: 20261214T0359Z-721b81e0
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S2-sheet: Equal-weight lift and area factor

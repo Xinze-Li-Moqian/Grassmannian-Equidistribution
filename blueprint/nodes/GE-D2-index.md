@@ -15,7 +15,7 @@ lean_target: GrassmannianYangyang.normalIndex
 lean_module: GrassmannianYangyang.Frozen.Paper.NormalIndex
 lean_fingerprint: n1:0000000042ea1da4:000000004f1d4f49
 layer: paper
-audited_by: 20261214T0359Z-721b81e0
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-D2-index: Compact index variation

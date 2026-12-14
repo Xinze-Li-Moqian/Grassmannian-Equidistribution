@@ -1,7 +1,7 @@
 ---
 id: GE-S5-bumpIndex
 kind: step
-status: accepted
+status: audited
 source: "Periodic index argument · paper/sections/05-selection.tex:62–95"
 package: geodesics
 statement_inputs: []
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.bumpIndex
 provider_module: GrassmannianYangyang.Provider.Paper.BumpIndex
 layer: paper
 lean_fingerprint: n1:00000000d809e73e
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S5-bumpIndex: Strictly negative periodic index after increasing curvature

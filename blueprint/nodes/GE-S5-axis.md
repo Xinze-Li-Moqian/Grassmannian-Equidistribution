@@ -1,7 +1,7 @@
 ---
 id: GE-S5-axis
 kind: step
-status: accepted
+status: audited
 source: "§5 lem:minimizing (overleaf/sections/05-selection.tex:6) · paper/sections/05-selection.tex:14-19"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-region, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-base, GE-D1-sphere]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000edb580e9
 provider_target: GrassmannianYangyang.Provider.liftedAxis
 provider_module: GrassmannianYangyang.Provider.Paper.LiftedAxis
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S5-axis: Lift to a marked axis

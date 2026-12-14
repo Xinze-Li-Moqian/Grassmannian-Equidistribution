@@ -1,7 +1,7 @@
 ---
 id: GE-D1-sym
 kind: definition
-status: accepted
+status: audited
 source: "§1 eq:orbital (overleaf/sections/01-introduction.tex:106) · overleaf/sections/01-introduction.tex:104-111 · paper/sections/01-introduction.tex:154-161"
 package: geometry
 statement_inputs: [GE-D1-reverse, GE-D1-orbit]
@@ -16,6 +16,7 @@ lean_target: GrassmannianYangyang.symmetrizedOrbit
 lean_module: GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit
 lean_fingerprint: n1:00000000a95d3449:0000000013073ac3
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-D1-sym: Symmetrized orbital probability

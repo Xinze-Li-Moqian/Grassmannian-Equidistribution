@@ -1,7 +1,7 @@
 ---
 id: GE-S3-cut
 kind: step
-status: accepted
+status: audited
 source: "§3 lem:analytic (overleaf/sections/03-conjugate-points.tex:74) · paper/sections/03-conjugate-points.tex:105-118"
 package: analytic
 statement_inputs: [GE-D2-wave]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000072846e20
 provider_target: GrassmannianYangyang.Provider.angularCutoffs
 provider_module: GrassmannianYangyang.Provider.Paper.AngularCutoffs
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S3-cut: Angular cutoffs

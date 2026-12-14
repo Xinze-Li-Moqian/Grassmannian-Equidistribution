@@ -1,7 +1,7 @@
 ---
 id: GE-S5-displacement
 kind: step
-status: accepted
+status: audited
 source: "§5 lem:minimizing (overleaf/sections/05-selection.tex:6) · paper/sections/05-selection.tex:18-24"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-region]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000004f50637d
 provider_target: GrassmannianYangyang.Provider.displacement
 provider_module: GrassmannianYangyang.Provider.Paper.Displacement
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S5-displacement: Asymptotic displacement lower bound

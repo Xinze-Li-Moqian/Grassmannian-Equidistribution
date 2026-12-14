@@ -1,7 +1,7 @@
 ---
 id: GE-S2-WF-local
 kind: step
-status: accepted
+status: audited
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:260-277 · paper/sections/02-preliminaries.tex:249-258"
 package: fourier
 statement_inputs: [GE-D2-wave]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000afc50d26
 provider_target: GrassmannianYangyang.Provider.analyticLocal
 provider_module: GrassmannianYangyang.Provider.Paper.AnalyticLocal
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S2-WF-local: Local cutoff criterion and analytic regularity

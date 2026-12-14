@@ -1,7 +1,7 @@
 ---
 id: GE-S1-frame
 kind: step
-status: accepted
+status: audited
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:15-23 · paper/sections/01-introduction.tex:19-28"
 package: main
 statement_inputs: [GE-D1-line, GE-D1-law, GE-D1-angle, GE-D1-normal, GE-D1-sphere, GE-D1-lines, GE-D1-metric, GE-D1-base]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000386caa61
 provider_target: GrassmannianYangyang.Provider.halfTurn
 provider_module: GrassmannianYangyang.Provider.Paper.HalfTurn
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S1-frame: Frame independence and the half-circle formula

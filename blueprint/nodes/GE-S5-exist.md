@@ -1,7 +1,7 @@
 ---
 id: GE-S5-exist
 kind: step
-status: accepted
+status: audited
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:33-39"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-base, GE-D1-sphere]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000f0d24a00
 provider_target: GrassmannianYangyang.Provider.classMinimizer
 provider_module: GrassmannianYangyang.Provider.Paper.ClassMinimizer
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S5-exist: Existence in a nontrivial class

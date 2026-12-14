@@ -1,7 +1,7 @@
 ---
 id: GE-S6-convex
 kind: step
-status: accepted
+status: audited
 source: "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · paper/sections/06-conclusion.tex:79-88"
 package: special
 statement_inputs: [GE-D1-flow]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000b4ca8332
 provider_target: GrassmannianYangyang.Provider.orbitBlocks
 provider_module: GrassmannianYangyang.Provider.Paper.OrbitBlocks
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S6-convex: Equally weighted orbit blocks

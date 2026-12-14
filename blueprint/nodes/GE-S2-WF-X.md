@@ -1,7 +1,7 @@
 ---
 id: GE-S2-WF-X
 kind: step
-status: accepted
+status: audited
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:281-284 · paper/sections/02-preliminaries.tex:253-257 · paper/sections/03-conjugate-points.tex:144-147"
 package: fourier
 statement_inputs: [GE-D2-wave, GE-D1-flow]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000acfc4360
 provider_target: GrassmannianYangyang.Provider.characteristic
 provider_module: GrassmannianYangyang.Provider.Paper.Characteristic
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S2-WF-X: Transport characteristic set

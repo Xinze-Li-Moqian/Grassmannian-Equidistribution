@@ -17,7 +17,7 @@ lean_fingerprint: n1:000000006726809a
 provider_target: GrassmannianYangyang.Provider.weightedLimit
 provider_module: GrassmannianYangyang.Provider.Paper.WeightedLimit
 layer: paper
-audited_by: 20261214T0359Z-721b81e0
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S6-average: Positive weighted averages preserve limits

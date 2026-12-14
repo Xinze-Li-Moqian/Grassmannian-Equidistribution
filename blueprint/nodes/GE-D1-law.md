@@ -1,7 +1,7 @@
 ---
 id: GE-D1-law
 kind: definition
-status: accepted
+status: audited
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:12-23 · paper/sections/01-introduction.tex:17-28"
 package: geometry
 statement_inputs: [GE-D1-liouville, GE-D1-line, GE-D1-lines, GE-D1-metric]
@@ -16,6 +16,7 @@ lean_target: GrassmannianYangyang.lineProbability
 lean_module: GrassmannianYangyang.Frozen.Geometry.LineProbability
 lean_fingerprint: n1:00000000ca6c5850:00000000aa2a69c9
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-D1-law: Grassmannian probability

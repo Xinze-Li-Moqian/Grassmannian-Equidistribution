@@ -17,7 +17,7 @@ provider_target: GrassmannianYangyang.Provider.smoothBaire
 provider_module: GrassmannianYangyang.Provider.Paper.SmoothBaire
 layer: paper
 lean_fingerprint: n1:000000001be372bc
-audited_by: 20261214T0359Z-721b81e0
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S3-baire: Baire space of smooth metrics

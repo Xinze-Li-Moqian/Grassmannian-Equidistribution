@@ -1,7 +1,7 @@
 ---
 id: GE-S2-covector
 kind: step
-status: accepted
+status: audited
 source: "§2 lem:jacobi-transport (overleaf/sections/02-preliminaries.tex:120) · overleaf/sections/02-preliminaries.tex:120-129 · paper/sections/02-preliminaries.tex:78-87"
 package: jacobi
 statement_inputs: [GE-D1-flow, GE-D2-index, GE-D1-angle, GE-D1-metric, GE-D1-sphere]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000000676142e
 provider_target: GrassmannianYangyang.Provider.covectorTransport
 provider_module: GrassmannianYangyang.Provider.Paper.CovectorTransport
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S2-covector: Transported covectors

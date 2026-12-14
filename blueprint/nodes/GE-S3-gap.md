@@ -1,7 +1,7 @@
 ---
 id: GE-S3-gap
 kind: step
-status: accepted
+status: audited
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · overleaf/sections/03-conjugate-points.tex:24-44 · paper/sections/03-conjugate-points.tex:22-48"
 package: support
 statement_inputs: [GE-D2-mode, GE-D1-admissible, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-base, GE-D1-area, GE-D1-normal]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000035cc083f
 provider_target: GrassmannianYangyang.Provider.gapIdentity
 provider_module: GrassmannianYangyang.Provider.Paper.GapIdentity
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S3-gap: Boundary value on a support gap

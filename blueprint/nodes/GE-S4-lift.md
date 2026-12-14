@@ -1,7 +1,7 @@
 ---
 id: GE-S4-lift
 kind: step
-status: accepted
+status: audited
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:104-113"
 package: currents
 statement_inputs: [GE-D4-push, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-reverse, GE-D1-sphere]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.transverseDisintegration
 provider_module: GrassmannianYangyang.Provider.Paper.TransverseDisintegration
 layer: paper
 lean_fingerprint: n1:000000005f1cbd01
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S4-lift: Local lift and transverse disintegration

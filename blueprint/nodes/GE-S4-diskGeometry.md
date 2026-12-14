@@ -1,7 +1,7 @@
 ---
 id: GE-S4-diskGeometry
 kind: step
-status: accepted
+status: audited
 source: none
 package: currents
 statement_inputs: []
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.diskGeometry
 provider_module: GrassmannianYangyang.Provider.Paper.DiskGeometry
 layer: paper
 lean_fingerprint: n1:000000000f6a5053
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S4-diskGeometry: Lines, rays and hyperbolicity of the Poincaré disk

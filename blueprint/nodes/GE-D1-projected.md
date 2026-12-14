@@ -1,7 +1,7 @@
 ---
 id: GE-D1-projected
 kind: definition
-status: accepted
+status: audited
 source: "§1 eq:grassmannian (overleaf/sections/01-introduction.tex:33) · overleaf/sections/01-introduction.tex:28-43 · overleaf/sections/01-introduction.tex:61-64 · paper/sections/01-introduction.tex:30-45 · paper/sections/01-introduction.tex:55-59"
 package: geometry
 statement_inputs: [GE-D1-orbit]
@@ -16,6 +16,7 @@ lean_target: GrassmannianYangyang.ProjectedEquidistributed
 lean_module: GrassmannianYangyang.Frozen.Geometry.ProjectedEquidistributed
 lean_fingerprint: n1:00000000237a9a16:00000000b7126051
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-D1-projected: Cumulative projected equidistribution

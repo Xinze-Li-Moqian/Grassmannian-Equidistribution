@@ -1,7 +1,7 @@
 ---
 id: GE-S5-periodicIndex
 kind: step
-status: accepted
+status: audited
 source: "Periodic index argument · paper/sections/05-selection.tex:62–95"
 package: geodesics
 statement_inputs: [GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere, GE-D1-base, GE-D1-region, GE-D5-class]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000091f2c171
 provider_target: GrassmannianYangyang.Provider.periodicIndex
 provider_module: GrassmannianYangyang.Provider.Paper.PeriodicIndex
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S5-periodicIndex: Length second variation for a periodic normal field

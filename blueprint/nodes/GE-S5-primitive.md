@@ -1,7 +1,7 @@
 ---
 id: GE-S5-primitive
 kind: step
-status: accepted
+status: audited
 source: "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/05-selection.tex:218-224"
 package: special
 statement_inputs: [GE-D1-sym, GE-D1-orbit, GE-D1-base, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-reverse, GE-D1-liouville]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000276f15fe
 layer: paper
 provider_target: GrassmannianYangyang.Provider.primitiveSymmetrization
 provider_module: GrassmannianYangyang.Provider.Paper.PrimitiveSymmetrization
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S5-primitive: Symmetrization and primitive representatives

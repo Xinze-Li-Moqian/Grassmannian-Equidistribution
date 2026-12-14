@@ -1,7 +1,7 @@
 ---
 id: GE-D5-class
 kind: definition
-status: accepted
+status: audited
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · overleaf/sections/05-selection.tex:3-4 · paper/sections/04-currents.tex:24-26 · paper/sections/05-selection.tex:3-7"
 package: geodesics
 statement_inputs: [GE-D1-orbit, GE-D1-base, GE-D1-metric, GE-D1-sphere, GE-D1-flow]
@@ -15,6 +15,7 @@ lean_target: GrassmannianYangyang.Represents
 lean_module: GrassmannianYangyang.Frozen.Paper.Represents
 lean_fingerprint: n1:00000000c0bb04ef:00000000d4063490
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-D5-class: Free classes and multiplicities

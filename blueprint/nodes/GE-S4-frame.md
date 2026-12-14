@@ -1,7 +1,7 @@
 ---
 id: GE-S4-frame
 kind: step
-status: accepted
+status: audited
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:325-340"
 package: angular
 statement_inputs: [GE-D1-angle, GE-D1-area, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-region, GE-D4-chi]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000008fc4af1d
 provider_target: GrassmannianYangyang.Provider.angularFrameError
 provider_module: GrassmannianYangyang.Provider.Paper.AngularFrameError
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S4-frame: Remove short parallel transport

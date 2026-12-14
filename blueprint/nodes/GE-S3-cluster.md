@@ -1,7 +1,7 @@
 ---
 id: GE-S3-cluster
 kind: step
-status: accepted
+status: audited
 source: "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · paper/sections/03-conjugate-points.tex:74-81 · paper/sections/03-conjugate-points.tex:347-356"
 package: support
 statement_inputs: [GE-D1-sym, GE-D1-projected, GE-D1-admissible, GE-D1-normal, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-orbit, GE-D1-reverse, GE-D1-flow]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.admissibleClusters
 provider_module: GrassmannianYangyang.Provider.Paper.AdmissibleClusters
 layer: paper
 lean_fingerprint: n1:00000000e9d8de33
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S3-cluster: Admissible cluster of cumulative laws

@@ -1,7 +1,7 @@
 ---
 id: GE-S6-GB
 kind: theorem
-status: accepted
+status: audited
 source: "paper/sections/06-conclusion.tex:7-9 · substitute Claire Burrin, Spectral theory of hyperbolic surfaces, ETH Spring 2021, §1.5 Theorem 6 p. 11"
 package: conclusion
 statement_inputs: [GE-D4-chi, GE-D1-area, GE-D1-metric]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000393dccdc
 provider_target: GrassmannianYangyang.Provider.gaussBonnet
 provider_module: GrassmannianYangyang.Provider.Paper.GaussBonnet
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S6-GB: Gauss–Bonnet with the surface convention

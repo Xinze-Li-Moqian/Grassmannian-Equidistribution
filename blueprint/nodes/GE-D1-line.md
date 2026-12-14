@@ -1,7 +1,7 @@
 ---
 id: GE-D1-line
 kind: definition
-status: accepted
+status: audited
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:12-15 · paper/sections/01-introduction.tex:17-20"
 package: geometry
 statement_inputs: [GE-D1-sphere, GE-D1-lines, GE-D1-metric]
@@ -16,6 +16,7 @@ lean_target: GrassmannianYangyang.lineProjection
 lean_module: GrassmannianYangyang.Frozen.Geometry.LineProjection
 lean_fingerprint: n1:00000000df14b13c:000000009d693721
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-D1-line: Tangent-line map

@@ -1,7 +1,7 @@
 ---
 id: GE-S4-coverComparison
 kind: step
-status: accepted
+status: audited
 source: none
 package: currents
 statement_inputs: [GE-D1-metric]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.coverComparison
 provider_module: GrassmannianYangyang.Provider.Paper.CoverComparison
 layer: paper
 lean_fingerprint: n1:000000000d229b04
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S4-coverComparison: Uniform comparison of lifted metrics on the universal cover

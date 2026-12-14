@@ -1,7 +1,7 @@
 ---
 id: GE-S3-scale
 kind: step
-status: accepted
+status: audited
 source: "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · paper/sections/02-preliminaries.tex:183-197"
 package: cycles
 statement_inputs: [GE-D2-jet]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000002eff427d
 provider_target: GrassmannianYangyang.Provider.annularScaling
 provider_module: GrassmannianYangyang.Provider.Paper.AnnularScaling
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S3-scale: Cubic normal form and rescaling

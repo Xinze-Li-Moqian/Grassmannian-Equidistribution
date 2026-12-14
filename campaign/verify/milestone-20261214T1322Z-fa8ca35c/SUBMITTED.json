@@ -1,0 +1,7 @@
+{
+ "id": "milestone-20261214T1322Z-fa8ca35c",
+ "at": "2026-12-14T13:22:13+00:00",
+ "remote_dir": "/groups/yli68/AI4Math/crc-jobs/ge-campaign/milestone-20261214T1322Z-fa8ca35c",
+ "submit_command": "queue /groups/yli68/AI4Math/crc-jobs/ge-campaign/pane-jobs/milestone-20261214T1322Z-fa8ca35c.sh: cd /groups/yli68/AI4Math/crc-jobs/ge-campaign/milestone-20261214T1322Z-fa8ca35c && bash job.sh > job.out 2>&1",
+ "scheduler_output": "queued milestone-20261214T1322Z-fa8ca35c for the pane runner"
+}

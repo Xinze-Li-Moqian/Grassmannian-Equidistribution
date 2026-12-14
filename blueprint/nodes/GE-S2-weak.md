@@ -1,7 +1,7 @@
 ---
 id: GE-S2-weak
 kind: step
-status: accepted
+status: audited
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:23-27 · paper/sections/02-preliminaries.tex:14-24"
 package: measures
 statement_inputs: [GE-D1-flow, GE-D1-reverse, GE-D1-base, GE-D2-radial, GE-D1-metric, GE-D1-sphere]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000042f8a0f9
 provider_target: GrassmannianYangyang.Provider.weakLimitsInvariant
 provider_module: GrassmannianYangyang.Provider.Paper.WeakLimits
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S2-weak: Projection and invariance under weak limits

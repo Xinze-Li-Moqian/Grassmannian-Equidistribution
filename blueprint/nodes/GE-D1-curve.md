@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.IsClosedGeodesic
 lean_module: GrassmannianYangyang.Frozen.Geometry.ClosedGeodesic
 lean_fingerprint: n1:00000000ddc699f2:000000007e2bb9c5
 layer: paper
-audited_by: 20261214T0359Z-721b81e0
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-D1-curve: Closed unit-speed geodesic

@@ -15,7 +15,7 @@ lean_target: GrassmannianYangyang.currentLength
 lean_module: GrassmannianYangyang.Frozen.Paper.CurrentLength
 layer: paper
 lean_fingerprint: n1:00000000c6065d04:0000000007e1cfed
-audited_by: 20261214T0359Z-721b81e0
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-D4-length: Length of a current

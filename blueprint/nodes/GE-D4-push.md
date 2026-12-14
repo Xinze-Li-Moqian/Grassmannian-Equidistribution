@@ -1,7 +1,7 @@
 ---
 id: GE-D4-push
 kind: definition
-status: accepted
+status: audited
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:20-27 · paper/sections/04-currents.tex:104-117"
 package: currents
 statement_inputs: [GE-D4-current, GE-D1-region, GE-D1-flow, GE-D1-reverse, GE-D1-base, GE-D1-metric, GE-D1-sphere]
@@ -15,6 +15,7 @@ lean_target: GrassmannianYangyang.endpointCurrent
 lean_module: GrassmannianYangyang.Frozen.Paper.EndpointCurrent
 lean_fingerprint: n1:000000000b3e4c81:00000000429d2fa0
 layer: paper
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-D4-push: Endpoint current of an invariant measure

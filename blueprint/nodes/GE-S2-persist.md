@@ -17,7 +17,7 @@ lean_fingerprint: n1:00000000c5eabb9e
 provider_target: GrassmannianYangyang.Provider.normalIndexPersistence
 provider_module: GrassmannianYangyang.Provider.Paper.NormalIndexPersistence
 layer: paper
-audited_by: 20261214T0359Z-721b81e0
+audited_by: milestone-20261214T2149Z-9883c9e6
 ---
 
 # GE-S2-persist: Fixed-test persistence and transport
