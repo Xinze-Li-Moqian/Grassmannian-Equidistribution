@@ -5,7 +5,7 @@ status: statement-frozen
 source: none
 package: density
 statement_inputs: [GE-D1-metric, GE-D2-jet, GE-D2-KS]
-proof_inputs: [GE-T2.11, GE-X-symplecticReturn]
+proof_inputs: [GE-T2.11, GE-X-symplecticReturn, GE-D2-return]
 owner: unassigned
 interface_version: 1
 difficulty: hard
