@@ -1,7 +1,7 @@
 ---
 id: GE-S2-persist
 kind: step
-status: audited
+status: accepted
 source: "§2 lem:index-criterion (overleaf/sections/02-preliminaries.tex:90) · overleaf/sections/02-preliminaries.tex:90-97 · paper/sections/02-preliminaries.tex:56-60"
 package: jacobi
 statement_inputs: [GE-D2-index, GE-D2-radial, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-reverse]
