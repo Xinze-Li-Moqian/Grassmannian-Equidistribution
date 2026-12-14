@@ -36,35 +36,27 @@ See [GE-D2-wave](GE-D2-wave.md), [GE-D2-mode](GE-D2-mode.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:120–142).
+Outline. Localize the given positive expansion in a product box and obtain the decay from the angular variable alone (paper/sections/03-conjugate-points.tex:105–142). Rewrite the estimates of `Microlocal.analytic_estimate_of_positive_modes` and `Microlocal.HasPositiveAngularExpansion.nonneg_of_mem_chartAnalyticWaveFrontSet` in the chart pairing of the statement.
 
-~~~tex
-The distributions $u_N=\chi\psi_Nu$ form a bounded set in
-$\mathcal E'$ since two integrations by parts in the angle bound
-their action on a test by a fixed $C^2$ seminorm times
-$C\sum_{k\ge1}k^{-2}$. Use the Fourier phase
-$e^{-i(x\cdot\xi_x+\theta\xi_\theta)}$. The base factor satisfies
-$|\widehat{\chi a_k}|\le\|\chi a_k\|_{L^1}$ uniformly in $k$.
-For the angular factor, integration by parts $N+2$ times for
-$|\tau|\ge1$ and the trivial
-bound otherwise give
-$|\widehat\psi_N(\tau)|\le C(CN)^N(1+|\tau|)^{-N-2}$, increasing
-$C$ if necessary. Thus in a cone $\xi_\theta\le-c|\xi|$, $c>0$,
-\begin{equation}\label{eq:cutoff}
- \begin{aligned}
- |\widehat u_N(\xi_x,\xi_\theta)|
-   &\le C(CN)^N\sum_{k\ge1}(1+|\xi_\theta-k|)^{-N-2}\\
-   &\le C'(C'N)^N(1+|\xi|)^{-N}.
- \end{aligned}
-\end{equation}
-Here $|\xi_\theta-k|\ge c|\xi|+k$. The criterion in
-\cite[Proposition~B.2]{SW} requires a bounded sequence agreeing with
-$u$ near the point and satisfying this conic estimate. A fixed
-smooth base cutoff is admissible because all the decay in this cone
-comes from the angular factor.
-~~~
+### Step 1: Choose common supports and a uniform coefficient bound
 
-Use [GE-S3-cut](GE-S3-cut.md), [GE-S2-WF-local](GE-S2-WF-local.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:120-142.
+Justification: Fix the angular frame, the chart distribution v, p in the target and δ>0. Choose a product neighborhood of p with compact closure K inside that target, in the L coordinates. Take a fixed smooth base plateau b and use [GE-S3-cut](GE-S3-cut.md) for angular plateaux ψₙ inside the angular interval. Their products χₙ=bψₙ are supported in K and one on a common smaller open product W containing p. The base projection of K transported back to M is compact inside the frame patch. The given expansion therefore bounds all coefficients there by one constant almost everywhere. The chart density ρ is smooth, positive and bounded on the compact base. Its inclusion converts the base area integral to a Euclidean integral, with no extra density multiplying v.
+
+### Step 2: Control the order of every localized distribution
+
+Justification: Given a test f bounded through derivative order two by B on K, form the test χₙ f. Its pullback extends smoothly by zero because K lies strictly inside the chart. By the chart pairing and expansion the action is the limit of the finite mode sums, with mode k≥1 using coefficient a_{k−1} and phase exp(ikθ). For each base point integrate twice in θ against this phase. Boundary terms vanish by compact support, and ∂θ²(ψₙ f) has norm at most a fixed multiple of B by the uniform low derivative bounds and the unit angular direction L(0,1). The resulting mode integral is bounded by C B/k² after integrating |bρa_{k−1}| over the compact base. Summing and taking the given limit yields C′B independent of n. This argument justifies the estimate without differentiating the coefficients.
+
+### Step 3: Factor the Fourier test and estimate the angular transform
+
+Justification: Use the test χₙ(z) exp(−i⟨z,ξ⟩), where z=L(x,θ). In each finite sum Fubini applies by compact support and the coefficient bound. The base integral is bounded by the same uniform L¹ bound since its phase has modulus one. The angular integral is the Fourier transform of ψₙ at τ=⟨ξ,L(0,1)⟩−k. For |τ|≥1 integrate by parts n+2 times. The fixed support length times the high derivative bound gives C(Cn)ⁿ |τ|^(−n−2). Replace |τ| by 1+|τ| at cost 2^(n+2). For |τ|<1 the uniform L¹ bound works with the same enlargement. Absorb any fixed Fourier normalization into C.
+
+### Step 4: Sum uniformly on the closed negative cone
+
+Justification: On the specified cone |τ|≥δ‖ξ‖+k. Use n powers of 1+|τ| to gain min(1,δ)ⁿ(1+‖ξ‖)ⁿ in the denominator and the remaining two to gain k². Sum the bounds over k, pass to the expansion limit and enlarge one positive C to dominate both the order-two and Fourier estimates. This also works at ξ=0.
+
+### Step 5: Exclude each strictly negative direction
+
+Justification: For a given ξ with negative angular component choose δ strictly between zero and −⟨ξ,L(0,1)⟩/‖ξ‖. The strict cone for this δ is open, dilation invariant and contains ξ. Use χₙv as the sequence, duplicating index one at zero. The order-two bound gives common bounded support in K and the plateaux give agreement on W. An outer test one near K leaves the localized transform unchanged. Multiplying the decay estimate by ‖η‖ⁿ gives the required sequence bound on the open cone for every n≥1. Apply [GE-S2-WF-local](GE-S2-WF-local.md) to obtain exclusion at p.
 
 ## Lean correspondence
 
