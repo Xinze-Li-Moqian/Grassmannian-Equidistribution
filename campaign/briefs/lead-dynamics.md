@@ -444,3 +444,7 @@ nodes. A report does not authorize the next gated stage of that node
 - Keep a short checkpoint current (target, versions, what is done, next step,
   evidence paths); after a compaction re-read this brief and your checkpoint
   (efficiency README, "Context budget per session").
+
+## No original Section imports (owner decision msg_79fae0527d77)
+
+No file under formalization_Yangyang/GrassmannianYangyang may import GrassmannianEquidistribution.Paper.Section*, directly or transitively. Importing GrassmannianEquidistribution.Paper.Definitions stays allowed. A fact used from an original Section file moves into our own Library, re-proved or adapted and never re-exported, or is inlined. The coordinator does not link a provider into a Frozen module while it imports a Section file directly or transitively.
