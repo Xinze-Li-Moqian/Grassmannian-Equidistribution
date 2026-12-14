@@ -12,6 +12,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Area
 public import GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianPorted.MeasureTheory.Measure.WeightedProbability
+import GrassmannianYangyang.Provider.Paper.DiskLimit
 
 @[expose] public noncomputable section
 
@@ -54,6 +55,7 @@ theorem diskLimit
         (Finset.sum_pos (fun i _ ↦ (a i).period_pos)
           (Finset.nonempty_range_iff.mpr (Nat.succ_ne_zero n)))
         (fun i ↦ symmetrizedOrbit (reversal g) (a i))) n).map (lineProjection g) : Measure Y).real W)
-        atTop (𝓝 ((A).real D * (r-l) / (π * (A).real univ))) := by sorry
+        atTop (𝓝 ((A).real D * (r-l) / (π * (A).real univ))) :=
+  Provider.diskLimit g a h D hd hb l r hl hr J hj hk
 
 end GrassmannianYangyang
