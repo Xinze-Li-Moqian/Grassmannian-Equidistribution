@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.endpointCurrentContinuity
 lean_module: GrassmannianYangyang.Frozen.Paper.EndpointCurrentContinuity
+provider_target: GrassmannianYangyang.Provider.endpointCurrentContinuity
+provider_module: GrassmannianYangyang.Provider.Paper.EndpointCurrentContinuity
+layer: paper
 lean_fingerprint: n1:00000000b59f2af5
 ---
 
@@ -63,7 +66,7 @@ The candidate uses finite measures on the varying unit spheres and weak converge
 ## Open issues
 
 - [filled] The varying-test passage uses uniform compact mass bounds and convergence on the actual radially transported lifts.
-- [note] The exact cutoff and local-lift statement candidates must be frozen before the sketch can use them.
+- [filled] The sketch uses the frozen cutoff and local-lift statements and checks convergence by the coordinates of the frozen vague topology.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_214295c735f2 | scope: statement | verdict: pass | campaign/reviews/currents-continuity-length-orbit-statement-v1.md
