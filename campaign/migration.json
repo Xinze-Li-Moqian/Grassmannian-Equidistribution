@@ -1039,18 +1039,18 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.BranchExistence": {
-   "commit": null,
+   "commit": "90806877f33bb574d6cde1a3924aa30575507c6f",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.HomoclinicReturns",
     "GrassmannianEquidistribution.Dynamics.StableManifold.BranchGraph",
     "GrassmannianEquidistribution.Dynamics.StableManifold.LocalBranch"
    ],
    "depth": 11,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-229",
    "lines": 63,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:19:45+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.BranchGraph": {
    "commit": "3dced3c5f0dd8ebac779a526e3b6f140ceaf4211",
@@ -1621,11 +1621,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.TimeMap"
    ],
    "depth": 11,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-230",
    "lines": 101,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:19:34+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart": {
    "commit": "6c1621cb1a68d29376ecf77d230865be806dbd99",
