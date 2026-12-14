@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§4 lem:current-continuity (overleaf/sections/04-currents.tex:44) · paper/sections/04-currents.tex:174-201"
 package: currents
 statement_inputs: [GE-D4-push, GE-D2-radial, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-sphere]
-proof_inputs: [GE-S4-track, GE-S4-end, GE-S4-radon]
+proof_inputs: [GE-S4-track, GE-S4-end, GE-S4-radon, GE-S4-lift]
 owner: unassigned
 interface_version: 1
 difficulty: hard
