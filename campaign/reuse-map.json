@@ -5561,5 +5561,490 @@
     "external_inputs": [],
     "distance": "different",
     "gap": "The orientation-cover transfer is available, but spherical rigidity via the mode recurrence is missing."
+  },
+  {
+    "node": "GE-T2.8",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.BLPSingularSupport",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/BLP.lean",
+        "line": 79,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.blpSingularSupport",
+        "file": "formalization/ExternalInputs/BLP.lean",
+        "line": 47,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.blpSingularSupport",
+        "node": "GE-T2.8"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Translate the two smooth mode representatives and the singular support relative to Liouville density."
+  },
+  {
+    "node": "GE-T2.10",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.StrohmaierWitten",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/StrohmaierWitten.lean",
+        "line": 31,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.strohmaierWitten",
+        "file": "formalization/ExternalInputs/StrohmaierWitten.lean",
+        "line": 30,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.strohmaierWitten",
+        "node": "GE-T2.10"
+      }
+    ],
+    "distance": "different",
+    "gap": "The original predicate states the connected global implication only. The local hypersurface conclusion is additional."
+  },
+  {
+    "node": "GE-T2.11",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.Contreras",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/Contreras.lean",
+        "line": 27,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.contreras",
+        "file": "formalization/ExternalInputs/Contreras.lean",
+        "line": 33,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.contreras",
+        "node": "GE-T2.11"
+      }
+    ],
+    "distance": "different",
+    "gap": "The old predicate specializes to smooth surfaces. The citation includes finite regularity and higher-dimensional center jets."
+  },
+  {
+    "node": "GE-X-abbondandoloMajer",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.AbbondandoloMajer",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/AbbondandoloMajer.lean",
+        "line": 54,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.abbondandoloMajer",
+        "file": "formalization/ExternalInputs/AbbondandoloMajer.lean",
+        "line": 25,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.abbondandoloMajer",
+        "node": "GE-X-abbondandoloMajer"
+      }
+    ],
+    "distance": "different",
+    "gap": "The project predicate covers analytic planar stable graphs only, not the general Banach splitting and regularity range."
+  },
+  {
+    "node": "GE-X-blpExpansion",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.BLPExpansion",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/BLP.lean",
+        "line": 53,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.blpExpansion",
+        "file": "formalization/ExternalInputs/BLP.lean",
+        "line": 41,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Translate conjugate-linear tests to the opposite bilinear degree. The predicate gives symmetric partial sums, with mode membership separate."
+  },
+  {
+    "node": "GE-X-blpSmoothProjection",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.BLPSmoothProjection",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/BLP.lean",
+        "line": 47,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.blpSmoothProjection",
+        "file": "formalization/ExternalInputs/BLP.lean",
+        "line": 38,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      }
+    ],
+    "distance": "different",
+    "gap": "Only smoothness of each dual projection is registered. The full orthogonal decomposition is additional."
+  },
+  {
+    "node": "GE-X-blpSzego",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.BLPSzego",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/BLP.lean",
+        "line": 63,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.blpSzego",
+        "file": "formalization/ExternalInputs/BLP.lean",
+        "line": 44,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      }
+    ],
+    "distance": "different",
+    "gap": "The registered invariant case assumes smoothness of three modes only. Recover all-mode smoothness before applying the cited attenuated identity."
+  },
+  {
+    "node": "GE-X-contrerasOliveira",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.ContrerasOliveira",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/ContrerasOliveira.lean",
+        "line": 27,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.contrerasOliveira",
+        "file": "formalization/ExternalInputs/ContrerasOliveira.lean",
+        "line": 35,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.contrerasOliveira",
+        "node": "GE-X-contrerasOliveira"
+      }
+    ],
+    "distance": "different",
+    "gap": "The predicate supplies one homoclinic with two phases on an oriented surface. It omits every-component existence and equality of closures."
+  },
+  {
+    "node": "GE-X-greenLine",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.GreenLine",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Return.lean",
+        "line": 35,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.greenLine",
+        "file": "formalization/ExternalInputs/GeodesicReturn.lean",
+        "line": 46,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.greenLine",
+        "node": "GE-X-greenLine"
+      }
+    ],
+    "distance": "different",
+    "gap": "The registered conclusion is a real return multiplier on a surface. The source constructs equivariant limiting graphs along one geodesic."
+  },
+  {
+    "node": "GE-X-liStaffa",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.LiStaffa",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/LiStaffa.lean",
+        "line": 34,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.liStaffa",
+        "file": "formalization/ExternalInputs/LiStaffa.lean",
+        "line": 27,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.liStaffa",
+        "node": "GE-X-liStaffa"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Use arclength parametrizations on the marked circle without dropping multiplicities or extending smooth tests inside the stub."
+  },
+  {
+    "node": "GE-X-liouville",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.Liouville",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/Liouville.lean",
+        "line": 41,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.liouville",
+        "file": "formalization/ExternalInputs/Liouville.lean",
+        "line": 29,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Convert the integral identity on continuous tests to invariance of the unnormalized measure in the oriented case."
+  },
+  {
+    "node": "GE-X-morseIndex",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.MorseIndex",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/MorseIndex.lean",
+        "line": 44,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.External.segmentIndex",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/MorseIndex.lean",
+        "line": 35,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.morseIndex",
+        "file": "formalization/ExternalInputs/MorseIndex.lean",
+        "line": 30,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.morseIndex",
+        "node": "GE-X-morseIndex"
+      }
+    ],
+    "distance": "identical",
+    "gap": "Same surface Dirichlet criterion in a parallel orthonormal frame with an interior conjugate endpoint."
+  },
+  {
+    "node": "GE-X-morseTracking",
+    "package": "literature",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "No registered metric-space Morse tracking theorem with the explicit Hausdorff constant."
+  },
+  {
+    "node": "GE-X-primeReturnPerturbation",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.PrimeReturnPerturbation",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Return.lean",
+        "line": 43,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.primeReturnPerturbation",
+        "file": "formalization/ExternalInputs/GeodesicReturn.lean",
+        "line": 50,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.primeReturnPerturbation",
+        "node": "GE-X-primeReturnPerturbation"
+      }
+    ],
+    "distance": "different",
+    "gap": "The registered smooth-neighborhood trace variation is not the cited C² segment product. Use an internal smooth perturbation argument."
+  },
+  {
+    "node": "GE-X-swCriterion",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.IsAnalyticDirection",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/Basic.lean",
+        "line": 57,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.isAnalyticDirection_iff_hasAnalyticCutoffs",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/ChangeOfVariables.lean",
+        "line": 41,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The strict scalar definition uses the estimate. It does not identify Hilbert-valued microsupport with this criterion."
+  },
+  {
+    "node": "GE-X-swOperator",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.inner_eq_zero_of_analytic_vector_field",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/VectorField.lean",
+        "line": 159,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The analytic transport characteristic lemma is a first-order special case, without a general operator inclusion."
+  },
+  {
+    "node": "GE-X-symplecticReturn",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.SymplecticReturn",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/SymplecticReturn.lean",
+        "line": 34,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.symplecticReturn",
+        "file": "formalization/ExternalInputs/SymplecticReturn.lean",
+        "line": 30,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      }
+    ],
+    "distance": "different",
+    "gap": "The original predicate asks for some invariant alternating form in a planar return chart. The source uses the contact plane and normal Jacobi data."
+  },
+  {
+    "node": "GE-X-whitneyApproximation",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.WhitneyApproximation",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/Whitney.lean",
+        "line": 43,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.whitneyApproximation",
+        "file": "formalization/ExternalInputs/Whitney.lean",
+        "line": 45,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.whitneyApproximation",
+        "node": "GE-X-whitneyApproximation"
+      }
+    ],
+    "distance": "different",
+    "gap": "The original neighborhood predicate is for a compact embedded source and vector target. The citation allows manifold targets with variable tolerance."
+  },
+  {
+    "node": "GE-X-whitneyEmbedding",
+    "package": "literature",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.External.WhitneyEmbedding",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/Whitney.lean",
+        "line": 33,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.whitneyEmbedding",
+        "file": "formalization/ExternalInputs/Whitney.lean",
+        "line": 42,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "External",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.whitneyEmbedding",
+        "node": "GE-X-whitneyEmbedding"
+      }
+    ],
+    "distance": "different",
+    "gap": "The original smooth surface application embeds into dimension five. The citation allows all dimensions and positive regularities."
   }
 ]
