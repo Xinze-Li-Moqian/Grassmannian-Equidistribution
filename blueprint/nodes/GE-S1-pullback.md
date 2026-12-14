@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.pullbackPeriodicMarks
 lean_module: GrassmannianYangyang.Frozen.Paper.PullbackPeriodicMarks
 lean_fingerprint: n1:00000000af2f8e8c
+provider_target: GrassmannianYangyang.Provider.pullbackPeriodicMarks
+provider_module: GrassmannianYangyang.Provider.Paper.PullbackPeriodicMarks
+layer: paper
 ---
 
 # GE-S1-pullback: Pullback preserves the marked return
@@ -54,10 +57,10 @@ Justification: The bilinear hypothesis makes $F_n$ an isometry from $k_n$ to $h_
 
 ## Lean correspondence
 
-The return identity applies at each index. The convergence argument for a fixed metric must be adapted to a varying sequence of metrics tending to g.
-
-- Import `GrassmannianEquidistribution.SmoothMetric.return_pullback` from `formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Pullback.lean:47` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.SmoothMetric.close_at_fixed_metric` from `formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Pullback.lean:68` at `836d63c`.
+- Provider: `GrassmannianYangyang.Provider.pullbackPeriodicMarks` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PullbackPeriodicMarks.lean` (native proof importing only `GrassmannianYangyang.Frozen.Geometry.*` and `TauCeti.*`, with no `GrassmannianEquidistribution.Paper.*` imports).
+- Step 1 (smooth convergence of pullbacks): uses `ContMDiffRiemannianMetric.tendsto_chartCk_iff` and `ContMDiffRiemannianMetric.chartMetric_pullback` together with uniform `iteratedFDeriv` convergence under bilinear maps and composition with chart maps converging smoothly to `id`.
+- Step 2 (unit norm and unit mark): uses the pointwise pullback inner-product identity and `ContMDiffRiemannianMetric.norm_sq` to form the `UnitSphere` element at `z.val`.
+- Step 3 (return transfer): uses `ContMDiffRiemannianMetric.pullbackRiemannianIsometry`, `maximalGeodesic`, and `UnitTangent.velocity_lift` to identify the image geodesic velocity with `geodesicFlow` and deduce the return at `T n`.
 
 ## Open issues
 
