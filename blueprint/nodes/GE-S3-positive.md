@@ -34,20 +34,27 @@ See [GE-D2-wave](GE-D2-wave.md), [GE-D1-flow](GE-D1-flow.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:144–151).
+Outline. Prove the characteristic constraint, transport the chart wavefront and then exclude zero vertical components by the Jacobi equation (paper/sections/03-conjugate-points.tex:144–151). Rewrite `Microlocal.MotionAtlas.analytic_time_maps`, `Microlocal.FlowAtlas.waveFront_bound` and `Microlocal.OrbitCharts.waveFront_bound` with the given angular charts.
 
-~~~tex
-Analytic elliptic regularity for $X$ gives
-$\WF_A(u)\subset\{\xi(X)=0\}$. Since each $\varphi_t^g$ is an
-analytic diffeomorphism and $(\varphi_t^g)^*u=u$, covariance makes
-$\WF_A(u)$ invariant under cotangent transport. For
-$(z,\xi)\in\WF_A(u)$ take $\xi_t$ and $j(t)=\xi_t(V)$ as in
-Section~\ref{sec:fourier}. Then $j$ is a nonnegative Jacobi solution
-and cannot vanish together with its derivative. A zero would be a
-minimum, so $j>0$. This proves \eqref{eq:wavefront}.
-~~~
+### Step 1: Distinguish the chart pairing from the scalar distribution
 
-Use the pullback clause of GE-L2.9 for the analytic flow maps, the direct vector-field characteristic proof GE-S2-WF-X, then GE-S3-cone and the GE-L2.5 Jacobi transport formula. This uses no general PDE beyond transport.
+Justification: For each chart c let v_c act by applying u to the chart test extended by zero. The positive expansion gives a distribution here: on a fixed compact chart support, two angular integrations by parts give a summable constant times k⁻² times the order-two seminorm, as in [GE-S3-cone](GE-S3-cone.md). Hence this construction works also in every destination chart. The supplied law identifies v with v_c. In the chart the invariant Liouville density is ρ_c(x)=√det(gᵢⱼ(x))/(2π area_g(M)), analytic and positive. Write w_c=ρ_c⁻¹ v_c for the scalar distribution. Invariance of the density follows in cotangent coordinates from the Hamiltonian flow preserving the canonical volume and energy, restricting the volume divided by the energy differential to the regular unit level. Equivalently div(ρ_c X_c)=0 for the chart generator X_c.
+
+### Step 2: Check invariance of analytic directions under a nonvanishing analytic factor
+
+Justification: For clarity, take a regular sequence v_L for one direction in the criterion of [GE-L2.9](GE-L2.9.md), with common order m, chart dimension d and L=N+m+d+1. On a compact ball of agreement take plateaux b_L equal to one on a smaller ball, with derivatives uniformly bounded through m and bounded by C(CL)^j through L, by convolving a fixed plateau with L mollifiers of radius ε/L. For an analytic multiplier a on the ball the same bounds hold for a b_L by Leibniz and factorial derivative estimates. Thus a b_L v_L is bounded with the required local agreement. In the Fourier convolution at ξ in a smaller cone, split at |η−ξ|≤ε′|ξ| for small ε′. There η stays in the original cone with |η| comparable to |ξ|, and the multiplier transform is bounded uniformly by its spatial L¹ norm. The volume costs O(|ξ|^d). Outside, |η−ξ| controls |η|+|ξ|, so L integrations by parts on the multiplier give C(CL)^L(|η|+|ξ|)^(−L). Integrating against C(1+|η|)^m costs at most C′(C′L)^L |ξ|^(m+d−L) for |ξ|≥1. Fixed extra powers of N absorb into an exponential and bounded frequencies use uniform order. This proves the regular sequence estimate. Apply also to 1/a when a is nowhere zero. In particular w_c and v_c have the same wavefront.
+
+### Step 3: Pass from weak invariance to scalar transport
+
+Justification: The weak equation gives v_c(X_c f)=0 for every compactly supported chart test f. Since div(ρ_c X_c)=0, div(f X_c)/ρ_c=X_c(f/ρ_c). Hence w_c(div(f X_c))=0, exactly the weak scalar equation in constant coordinate directions with analytic coefficients. Apply [GE-S2-WF-X](GE-S2-WF-X.md) to w_c to obtain ξ(X_c)=0 at the given wavefront point. Here X_c is the derivative at zero of the charted orbit. Globally differentiate t↦u(f∘φ_t). On the compact bundle the test curve is differentiable in all finite smooth seminorms, so the distribution pairs its derivative with u. That derivative is X(f∘φ_t) and gives zero. Therefore u is invariant for every t.
+
+### Step 4: Transport to each angular chart along the orbit
+
+Justification: The analytic geodesic equation gives analytic time maps by local analytic ODE dependence composed over a finite time interval, with inverse time −t. In a destination chart d containing φ_t z let e=d∘φ_t∘c⁻¹ on a neighborhood of c(z). Invariance of u transports the chart pairing by pushforward, and ρ_c=(ρ_d∘e)|det De|. Thus w_c=e* w_d locally with the scalar pullback Jacobian. By [GE-L2.9](GE-L2.9.md) the destination covector (De⁻¹)ᵀξ lies in the wavefront of w_d and hence of v_d. Apply [GE-S3-cone](GE-S3-cone.md) there. Its value on the positive vertical direction L(0,1) is nonnegative. This value equals ⟨ξ,D(c∘φ_{−t}∘d⁻¹)L(0,1)⟩ at the destination, independently of the chosen oriented frame.
+
+### Step 5: Turn the weak inequality into strict positivity
+
+Justification: Every point of the orbit has an oriented analytic angular chart by local analytic orthonormalization and a choice of angle branch. Thus the transported vertical evaluation j(t) is nonnegative on all of ℝ. By [GE-L2.5](GE-L2.5.md) it is differentiable and cannot vanish together with its derivative since the initial covector is nonzero and annihilates X. A zero would be a minimum with derivative zero. Consequently j(t)>0 at every time. Taking t=0 and the original chart gives the initial strict inequality as well.
 
 ## Lean correspondence
 
