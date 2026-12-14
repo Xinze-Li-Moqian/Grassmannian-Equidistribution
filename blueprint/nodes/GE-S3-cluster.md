@@ -1,7 +1,7 @@
 ---
 id: GE-S3-cluster
 kind: step
-status: formalized
+status: accepted
 source: "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · paper/sections/03-conjugate-points.tex:74-81 · paper/sections/03-conjugate-points.tex:347-356"
 package: support
 statement_inputs: [GE-D1-sym, GE-D1-projected, GE-D1-admissible, GE-D1-normal, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-orbit, GE-D1-reverse, GE-D1-flow]
