@@ -1,7 +1,7 @@
 ---
 id: GE-L3-local
 kind: lemma
-status: formalized
+status: accepted
 source: "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · overleaf/sections/03-conjugate-points.tex:101-109 · paper/sections/02-preliminaries.tex:168-171 · paper/sections/02-preliminaries.tex:173-247"
 package: cycles
 statement_inputs: [GE-D2-jet, GE-D2-return]
