@@ -15,6 +15,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.PenaltyMaximizers
 
 @[expose] public noncomputable section
 
@@ -112,6 +113,7 @@ theorem penaltyMaximizers
             ∀ t : ℕ → EuclideanSpace ℝ (Fin m),
               (∀ n : ℕ, t n ∈ K ∧ IsMaxOn (Q n) K (t n)) →
                 Tendsto t atTop (𝓝 (0 : EuclideanSpace ℝ (Fin m))) ∧
-                ∀ᶠ n : ℕ in atTop, ‖t n‖ < R := by sorry
+                ∀ᶠ n : ℕ in atTop, ‖t n‖ < R :=
+  Provider.penaltyMaximizers g hAux o hg f h1 R hR hBall
 
 end GrassmannianYangyang
