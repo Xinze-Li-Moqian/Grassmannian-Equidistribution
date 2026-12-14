@@ -125,7 +125,7 @@ def penalty (n : ℕ) (t : E) :=
 /-- GE-S5-variation. Full marked period without normalization. -/
 theorem firstVariation
     (t : E) (ht : metric g f t ∈ O) (i : Fin m) (δ : Γ) (α : Law) (ha : ClassLaw A δ α)
-    (a : MarkedOrbit (metric g f t)) (hr : Represents P (metric g f t) a δ) :
+    (a : MarkedOrbit (metric g f t)) (hr : Currents.Represents P (metric g f t) a δ) :
     HasDerivAt (fun s : ℝ ↦ length D (C (metric g f (t + s • EuclideanSpace.single i 1))) α)
       (∫ u in (0:ℝ)..a.period, f i (baseProjection (metric g f t) (geodesicFlow (metric g f t) u a.point))) 0 := by sorry
 
@@ -159,7 +159,7 @@ theorem moments
     (t : ℕ → E) (ht : ∀ n, t n ∈ Metric.closedBall 0 R ∧
       IsMaxOn (penalty g D C w c f n) (Metric.closedBall 0 R) (t n))
     (a : ∀ n, MarkedOrbit (metric g f (t n)))
-    (ha : ∀ n, ∃ δ, ClassLaw A δ (c n) ∧ Represents P (metric g f (t n)) (a n) δ) :
+    (ha : ∀ n, ∃ δ, ClassLaw A δ (c n) ∧ Currents.Represents P (metric g f (t n)) (a n) δ) :
     let I := fun n i ↦ w n * ∫ u in (0:ℝ)..(a n).period,
       f i (baseProjection (metric g f (t n)) (geodesicFlow (metric g f (t n)) u (a n).point))
     (∀ᶠ n in atTop, ∀ i, I n i =
