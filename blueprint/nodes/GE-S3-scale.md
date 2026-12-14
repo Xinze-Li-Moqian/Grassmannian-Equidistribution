@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.annularScaling
 lean_module: GrassmannianYangyang.Frozen.Paper.AnnularScaling
 lean_fingerprint: n1:000000002eff427d
+provider_target: GrassmannianYangyang.Provider.annularScaling
+provider_module: GrassmannianYangyang.Provider.Paper.AnnularScaling
+layer: paper
 ---
 
 # GE-S3-scale: Cubic normal form and rescaling
@@ -56,10 +59,18 @@ Justification: On the disk |d|≤1/2 the functions Im log(1+d) and |1+d|²−1 v
 
 ## Lean correspondence
 
-Partial. The cited declarations cover ingredients only.
+Provider: `GrassmannianYangyang.Provider.annularScaling` in
+`GrassmannianYangyang.Provider.Paper.AnnularScaling`. The proof is native
+and unconditional (axioms `propext`, `Classical.choice`, `Quot.sound` only,
+no `Section*` imports), implementing Steps 1–4 directly via iterated mean
+value estimates from the vanishing 3-jet, explicit annular derivative
+bounds on the enlarged strip `Ioo (l / 2) (2 * r)`, the principal
+logarithm branch `Im log(1 + d)` on `‖d‖ ≤ 1 / 2`, and `C¹` lifted error
+bounds.
 
-- Adapt `GrassmannianEquidistribution.scaled_tangent_error` from `formalization/GrassmannianEquidistribution/Dynamics/Iteration/Rescaling.lean:48` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.Elliptic.rescaled_twist` from `formalization/GrassmannianEquidistribution/Dynamics/Iteration/Twist.lean:64` at `836d63c`.
+Earlier ingredient references at `836d63c`:
+- `GrassmannianEquidistribution.scaled_tangent_error` (`formalization/GrassmannianEquidistribution/Dynamics/Iteration/Rescaling.lean:48`).
+- `GrassmannianEquidistribution.Elliptic.rescaled_twist` (`formalization/GrassmannianEquidistribution/Dynamics/Iteration/Twist.lean:64`).
 
 ## Open issues
 
