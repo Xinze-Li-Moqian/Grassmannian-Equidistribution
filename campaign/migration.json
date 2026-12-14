@@ -1220,7 +1220,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.LocalBranch": {
-   "commit": null,
+   "commit": "1b0a126f0f9f0986d3c0a97f11e0937c787df598",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.StableManifold.Flatten",
     "GrassmannianEquidistribution.Dynamics.StableManifold.Transport"
@@ -1229,8 +1229,8 @@
    "holder": "Statement lead",
    "id": "MIG-191",
    "lines": 89,
-   "since": "2026-12-14T17:12:12+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:12:27+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.LocalInverse": {
    "commit": "45c12e3acb7fd474868b6d15f504571bf27e5c77",
@@ -1355,11 +1355,11 @@
     "GrassmannianEquidistribution.Dynamics.StableManifold.Arc"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-192",
    "lines": 95,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:12:26+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Transport": {
    "commit": "340df84ad9d24bc397a11f19cdc7eb25c9fb848a",
