@@ -73,3 +73,4 @@ Relative to registered literature inputs.
 - [note] Apply pointwise to the properties of the set in Theorem 2.11. Its residuality is used at metric selection.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_e16f155b6c8f | scope: statement | verdict: pass | campaign/reviews/dynamics-wave4-statement-v1.md

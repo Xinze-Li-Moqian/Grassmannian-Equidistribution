@@ -58,3 +58,4 @@ Relative to registered literature inputs.
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_e16f155b6c8f | scope: statement | verdict: pass | campaign/reviews/dynamics-wave4-statement-v1.md
