@@ -1971,7 +1971,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularLaw": {
-   "commit": null,
+   "commit": "0ef6be904cef6deccd01a3d5eb3c5ac81a492f42",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Fourier.Angular.CircleMeasure",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Reversal",
@@ -1981,8 +1981,8 @@
    "holder": "Statement lead",
    "id": "MIG-132",
    "lines": 94,
-   "since": "2026-12-14T16:58:36+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:58:58+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Circle": {
    "commit": null,
@@ -2026,11 +2026,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Reversal"
    ],
    "depth": 3,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-133",
    "lines": 80,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:58:57+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.LocalIsometry": {
    "commit": null,
