@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.gap
 lean_module: GrassmannianYangyang.Frozen.Paper.Gap
 lean_fingerprint: n1:00000000eb57c747
+provider_target: GrassmannianYangyang.Provider.gap
+provider_module: GrassmannianYangyang.Provider.Paper.Gap
+layer: paper
 ---
 
 # GE-S2-gap: Kernel convergence away from the pole
@@ -52,7 +55,7 @@ Justification: For fixed n the formula in Step 2 is jointly continuous on [1/2,1
 
 ## Lean correspondence
 
-Partial. The cited declarations cover ingredients only.
+The provider adapts the lifted-angle calculation and derives joint continuity on the compact product with radial coordinate in [1/2, 1]. Compact uniform continuity gives the limit for every fixed derivative order.
 
 - Adapt `GrassmannianEquidistribution.uniform_herglotz_on_gap` from `formalization/GrassmannianEquidistribution/Analysis/Fourier/Angular/Boundary.lean:137` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.continuousAt_angularHerglotzDerivative` from `formalization/GrassmannianEquidistribution/Analysis/Fourier/Angular/Boundary.lean:107` at `836d63c`.
