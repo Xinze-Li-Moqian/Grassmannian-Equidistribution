@@ -1,6 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+import GrassmannianYangyang.Provider.Paper.AnalyticModel
 
 @[expose] public noncomputable section
 
@@ -27,6 +28,7 @@ theorem analyticModel
       (_ : IsManifold IB ω N) (_ : M ≃ₘ^∞⟮IB,IB⟯ N)
       (n : ℕ) (ι : N → EuclideanSpace ℝ (Fin n)), Topology.IsEmbedding ι ∧
       ContMDiff IB 𝓘(ℝ,EuclideanSpace ℝ (Fin n)) ω ι ∧ ∀ x : N, Function.Injective (mfderiv IB
-        𝓘(ℝ,EuclideanSpace ℝ (Fin n)) ι x) := by sorry
+        𝓘(ℝ,EuclideanSpace ℝ (Fin n)) ι x) :=
+  Provider.analyticModel
 
 end GrassmannianYangyang

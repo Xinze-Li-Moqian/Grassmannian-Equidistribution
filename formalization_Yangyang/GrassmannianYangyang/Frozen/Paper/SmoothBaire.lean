@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import Mathlib.Topology.Metrizable.CompletelyMetrizable
+import GrassmannianYangyang.Provider.Paper.SmoothBaire
 
 @[expose] public noncomputable section
 
@@ -26,6 +27,7 @@ local notation "IB" => 𝓘(ℝ,B)
 theorem smoothBaire
     (U : Set G) (hu : IsOpen U) (hn : U.Nonempty)
     (W : ℕ → Set G) (hw : ∀ n : ℕ, W n ∈ residual G) :
-    IsCompletelyMetrizableSpace G ∧ BaireSpace G ∧ (U ∩ ⋂ n, W n).Nonempty := by sorry
+    IsCompletelyMetrizableSpace G ∧ BaireSpace G ∧ (U ∩ ⋂ n, W n).Nonempty :=
+  Provider.smoothBaire U hu hn W hw
 
 end GrassmannianYangyang

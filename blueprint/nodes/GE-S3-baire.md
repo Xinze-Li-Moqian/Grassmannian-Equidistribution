@@ -1,7 +1,7 @@
 ---
 id: GE-S3-baire
 kind: step
-status: sketched
+status: formalized
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:209-214 · paper/sections/06-conclusion.tex:36-41"
 package: density
 statement_inputs: [GE-D1-metric]

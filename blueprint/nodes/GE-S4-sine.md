@@ -1,7 +1,7 @@
 ---
 id: GE-S4-sine
 kind: step
-status: statement-frozen
+status: formalized
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:342-346"
 package: angular
 statement_inputs: []
