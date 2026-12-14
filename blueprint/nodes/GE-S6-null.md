@@ -1,7 +1,7 @@
 ---
 id: GE-S6-null
 kind: step
-status: formalized
+status: accepted
 source: "paper/sections/06-conclusion.tex:73-77"
 package: special
 statement_inputs: [GE-D1-liouville, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D4-chi]
@@ -79,3 +79,4 @@ The Liouville argument adapts `GrassmannianEquidistribution.SmoothMetric.integra
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_3995c7dc4255 | scope: statement | verdict: pass | campaign/reviews/special-fibres-statement-v1.md
+- 2026-12-14 | reviewer: ctx_dcfa206c2c1a | scope: acceptance | verdict: pass | campaign/reviews/special-null-acceptance-v1.md
