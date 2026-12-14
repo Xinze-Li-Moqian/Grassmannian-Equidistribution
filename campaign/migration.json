@@ -76,11 +76,11 @@
     "GrassmannianEquidistribution.Analysis.Calculus.PeriodicImplicit"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-057",
    "lines": 46,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:43:54+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Calculus.SeparatedBumps": {
    "commit": "7ee2447c37b56f0c81c4f0b0728dfffd3a712e69",
@@ -2926,14 +2926,14 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Topology.Diagonal": {
-   "commit": null,
+   "commit": "ed38f9e81757aaab03fac70a820de094256345f0",
    "deps": [],
    "depth": 0,
    "holder": "Statement lead",
    "id": "MIG-056",
    "lines": 36,
-   "since": "2026-12-14T16:43:51+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:44:09+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Topology.TwoSheeted": {
    "commit": null,
