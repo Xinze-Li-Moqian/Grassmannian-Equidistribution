@@ -65,3 +65,4 @@ Adapt the induction and the Archimedean contradiction in `GrassmannianEquidistri
 ## Review log
 
 - 2026-12-13 | reviewer: ctx_a222261f9c01 | scope: statement | verdict: pass | campaign/reviews/geodesics-bridges-statement-v1.md
+- 2026-12-14 | reviewer: ctx_50ef878602fe | scope: expansion | verdict: pass | campaign/reviews/geodesics-displacement-expansion-v1.md
