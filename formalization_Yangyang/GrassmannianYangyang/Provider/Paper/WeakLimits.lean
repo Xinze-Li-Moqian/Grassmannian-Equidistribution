@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
+public import GrassmannianPorted.Paper.Definitions.Measures.Borel
 public import TauCeti.Dynamics.Flow.Conjugacy
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
@@ -8,7 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
-import GrassmannianYangyang.Ported.MeasureTheory.Measure.Parametric
+import GrassmannianPorted.MeasureTheory.Measure.Parametric
 import GrassmannianYangyang.Library.Measures.RadialFlow
 
 @[expose] public noncomputable section

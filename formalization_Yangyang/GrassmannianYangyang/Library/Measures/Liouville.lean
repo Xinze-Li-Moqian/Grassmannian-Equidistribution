@@ -5,7 +5,7 @@ module
 public import GrassmannianYangyang.Library.Measures.AngularFrame
 public import GrassmannianYangyang.Library.Measures.Area
 import GrassmannianYangyang.Library.Measures.Orthogonal
-import GrassmannianYangyang.Ported.MeasureTheory.Measure.MixtureContinuity
+import GrassmannianPorted.MeasureTheory.Measure.MixtureContinuity
 import TauCeti.Topology.VectorBundle.Section
 
 /-!

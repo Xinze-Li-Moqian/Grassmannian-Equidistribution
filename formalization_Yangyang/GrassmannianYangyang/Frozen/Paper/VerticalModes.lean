@@ -6,7 +6,7 @@ public import GrassmannianYangyang.Frozen.Geometry.AngularLaw
 public import GrassmannianYangyang.Frozen.Geometry.Admissible
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
-public import GrassmannianYangyang.Ported.Paper.Definitions.Fourier.Transport
+public import GrassmannianPorted.Paper.Definitions.Fourier.Transport
 
 @[expose] public noncomputable section
 

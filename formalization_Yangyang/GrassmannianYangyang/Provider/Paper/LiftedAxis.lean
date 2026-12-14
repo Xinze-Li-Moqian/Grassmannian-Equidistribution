@@ -3,7 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Paper.Represents
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 import GrassmannianYangyang.Frozen.Paper.UniversalCoverMinimization
-import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.LengthLift
+import GrassmannianPorted.Geometry.Manifold.Riemannian.Geodesic.LengthLift
 import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.Length
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Exponential

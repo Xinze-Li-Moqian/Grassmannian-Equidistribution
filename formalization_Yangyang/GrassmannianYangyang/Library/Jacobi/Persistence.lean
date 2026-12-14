@@ -2,7 +2,7 @@ module
 
 -- Adapted from the local proof in formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Persistence.lean.
 
-public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Index
+public import GrassmannianPorted.Paper.Definitions.Geometry.Index
 public import GrassmannianYangyang.Library.Measures.RadialFlow
 import TauCeti.Geometry.Manifold.Riemannian.PositiveScalarCurvature.Topology
 import Mathlib.Analysis.Calculus.Deriv.Support

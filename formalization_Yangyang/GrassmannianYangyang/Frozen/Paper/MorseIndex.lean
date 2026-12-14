@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianYangyang.Ported.Paper.External.MorseIndex
+public import GrassmannianPorted.Paper.External.MorseIndex
 public import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 

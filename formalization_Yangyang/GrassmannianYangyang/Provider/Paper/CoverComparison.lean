@@ -1,7 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
-public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Radial
+public import GrassmannianPorted.Paper.Definitions.Geometry.Radial
 public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology

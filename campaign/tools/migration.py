@@ -2,8 +2,9 @@
 """Migration of ../formalization (GrassmannianEquidistribution) into formalization_Yangyang.
 
 Owner decisions msg_f708fe8136d4 and msg_d861678191ef. Every module of the original
-library that our modules reach is copied to GrassmannianYangyang/Ported/<same path>,
-with imports of GrassmannianEquidistribution.X rewritten to GrassmannianYangyang.Ported.X
+library that our modules reach is copied to formalization_Yangyang/GrassmannianPorted/<same path> (a separate
+lean_lib, so the blueprint checker treats it as upstream, not as project code),
+with imports of GrassmannianEquidistribution.X rewritten to GrassmannianPorted.X
 and a provenance header. Declaration names are kept, so frozen statements read the same;
 the switch of our own imports happens once, after every unit is ported (phase B).
 
@@ -25,7 +26,7 @@ STATE = os.path.join(ROOT, 'campaign', 'migration.json')
 MD = os.path.join(ROOT, 'campaign', 'migration.md')
 LOCK = os.path.join(ROOT, 'campaign', 'migration.lock')
 PFX = 'GrassmannianEquidistribution'
-NEW = 'GrassmannianYangyang.Ported'
+NEW = 'GrassmannianPorted'
 IMP = re.compile(r'^\s*(?:public\s+|private\s+)*(?:meta\s+)?import\s+(.+)$')
 
 
@@ -126,7 +127,7 @@ def ready(s, u):
 
 
 def target(m):
-    return os.path.join(OURS, 'GrassmannianYangyang', 'Ported', *m.split('.')[1:]) + '.lean'
+    return os.path.join(OURS, 'GrassmannianPorted', *m.split('.')[1:]) + '.lean'
 
 
 def port(m):

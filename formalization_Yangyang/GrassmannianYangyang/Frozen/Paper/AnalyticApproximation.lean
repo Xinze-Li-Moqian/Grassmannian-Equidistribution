@@ -2,7 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
-public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.AnalyticMetric
+public import GrassmannianPorted.Paper.Definitions.Geometry.AnalyticMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 import GrassmannianYangyang.Provider.Paper.AnalyticApproximation
 

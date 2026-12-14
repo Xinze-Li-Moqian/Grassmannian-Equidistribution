@@ -11,7 +11,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.TangentLines
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
-public import GrassmannianYangyang.Ported.MeasureTheory.Measure.WeightedProbability
+public import GrassmannianPorted.MeasureTheory.Measure.WeightedProbability
 
 /-!
 # Equidistribution of both orientations (`GE-S1-even`)

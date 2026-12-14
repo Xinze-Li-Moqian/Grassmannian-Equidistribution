@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianYangyang.Ported.Paper.Definitions.Dynamics.Twist
+public import GrassmannianPorted.Paper.Definitions.Dynamics.Twist
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
 

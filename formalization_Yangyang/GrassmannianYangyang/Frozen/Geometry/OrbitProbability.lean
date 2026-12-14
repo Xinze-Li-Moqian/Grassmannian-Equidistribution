@@ -1,7 +1,7 @@
 module
 
-public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
-public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Orbital
+public import GrassmannianPorted.Paper.Definitions.Measures.Borel
+public import GrassmannianPorted.Paper.Definitions.Measures.Orbital
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 
 @[expose] public noncomputable section

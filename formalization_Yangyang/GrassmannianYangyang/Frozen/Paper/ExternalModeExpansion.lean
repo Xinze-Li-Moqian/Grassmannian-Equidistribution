@@ -4,7 +4,7 @@ public import GrassmannianYangyang.Frozen.Paper.VerticalModes
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
-public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
+public import GrassmannianPorted.Paper.Definitions.Measures.Borel
 
 @[expose] public noncomputable section
 

@@ -4,13 +4,13 @@ public import GrassmannianYangyang.Frozen.Paper.VerticalModes
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
-public import GrassmannianYangyang.Ported.Paper.Definitions.Fourier.ModeDensity
-public import GrassmannianYangyang.Ported.Analysis.Fourier.Angular.Boundary
-public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
+public import GrassmannianPorted.Paper.Definitions.Fourier.ModeDensity
+public import GrassmannianPorted.Analysis.Fourier.Angular.Boundary
+public import GrassmannianPorted.Paper.Definitions.Measures.Borel
 import GrassmannianYangyang.Frozen.Paper.OrientedFrameBrackets
 import GrassmannianYangyang.Frozen.Paper.ExternalSmoothProjection
 import GrassmannianYangyang.Frozen.Paper.ExternalModeExpansion
-import GrassmannianYangyang.Ported.Paper.Section03.Lemma_3_1.AngularTests
+import GrassmannianPorted.Paper.Section03.Lemma_3_1.AngularTests
 import Mathlib.Analysis.Calculus.ParametricIntegral
 
 /-!

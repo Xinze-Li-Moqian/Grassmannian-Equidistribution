@@ -12,11 +12,11 @@ public import GrassmannianYangyang.Frozen.Geometry.AreaProbability
 public import GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.LineProjection
-public import GrassmannianYangyang.Ported.MeasureTheory.Measure.WeightedProbability
+public import GrassmannianPorted.MeasureTheory.Measure.WeightedProbability
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.TangentLines
 import GrassmannianYangyang.Frozen.Paper.AdmissibleClusters
-import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
+import GrassmannianPorted.Paper.Definitions.Measures.Borel
 import Mathlib.MeasureTheory.Measure.Prokhorov
 
 @[expose] public noncomputable section

@@ -9,7 +9,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
-import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
+import GrassmannianPorted.Paper.Definitions.Measures.Borel
 
 /-! # Provider for `GE-S5-normalize` (`normalizeWeightedOrbits`)
 

@@ -1,8 +1,8 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.AnalyticWaveFront
-public import GrassmannianYangyang.Ported.Analysis.Distribution.WaveFrontSet.Analytic.SingularSupport
-public import GrassmannianYangyang.Ported.Analysis.Distribution.WaveFrontSet.Analytic.ChangeOfVariables
+public import GrassmannianPorted.Analysis.Distribution.WaveFrontSet.Analytic.SingularSupport
+public import GrassmannianPorted.Analysis.Distribution.WaveFrontSet.Analytic.ChangeOfVariables
 import GrassmannianYangyang.Provider.Paper.AnalyticRules
 
 @[expose] public noncomputable section

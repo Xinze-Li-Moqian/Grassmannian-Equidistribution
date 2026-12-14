@@ -9,7 +9,7 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
-public import GrassmannianYangyang.Ported.MeasureTheory.Measure.WeightedProbability
+public import GrassmannianPorted.MeasureTheory.Measure.WeightedProbability
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 import GrassmannianYangyang.Frozen.Paper.WeakLimits
 import Mathlib.MeasureTheory.Measure.Prokhorov

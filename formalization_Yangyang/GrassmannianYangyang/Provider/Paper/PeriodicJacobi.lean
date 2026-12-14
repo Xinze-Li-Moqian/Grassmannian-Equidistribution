@@ -9,7 +9,7 @@ public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
 public import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
-import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Jacobi.ParallelNormal
+import GrassmannianPorted.Geometry.Manifold.Riemannian.Jacobi.ParallelNormal
 import GrassmannianYangyang.Library.Jacobi.ClosedGeodesics
 import GrassmannianYangyang.Provider.Paper.PeriodicJacobi.NormalSliceFixed
 import TauCeti.Geometry.Manifold.Riemannian.Basic

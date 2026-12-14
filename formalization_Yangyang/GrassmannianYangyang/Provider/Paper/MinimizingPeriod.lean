@@ -7,7 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Paper.Represents
-import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.LengthLift
+import GrassmannianPorted.Geometry.Manifold.Riemannian.Geodesic.LengthLift
 import GrassmannianYangyang.Frozen.Paper.Displacement
 import GrassmannianYangyang.Frozen.Paper.LiftedAxis
 import TauCeti.Geometry.Manifold.Riemannian.Covering.Deck

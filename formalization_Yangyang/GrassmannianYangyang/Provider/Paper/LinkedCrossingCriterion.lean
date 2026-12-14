@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.Nonconjugate
+public import GrassmannianPorted.Geometry.Manifold.Riemannian.Geodesic.Nonconjugate
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Paper.CurrentIntersection
 public import GrassmannianYangyang.Frozen.Paper.IntersectingLinesDisjointEndpoints

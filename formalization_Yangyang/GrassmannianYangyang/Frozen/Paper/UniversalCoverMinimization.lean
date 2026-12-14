@@ -1,7 +1,7 @@
 module
 
-public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.MinimizeLift
-public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.Nonconjugate
+public import GrassmannianPorted.Geometry.Manifold.Riemannian.Geodesic.MinimizeLift
+public import GrassmannianPorted.Geometry.Manifold.Riemannian.Geodesic.Nonconjugate
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 import GrassmannianYangyang.Provider.Paper.UniversalCoverMinimization
 

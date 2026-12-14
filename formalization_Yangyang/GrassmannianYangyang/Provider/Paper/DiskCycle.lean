@@ -6,8 +6,8 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
-import GrassmannianYangyang.Ported.Dynamics.Flow.HittingCycle
-import GrassmannianYangyang.Ported.Dynamics.Iteration.AreaDerivative
+import GrassmannianPorted.Dynamics.Flow.HittingCycle
+import GrassmannianPorted.Dynamics.Iteration.AreaDerivative
 
 @[expose] public noncomputable section
 

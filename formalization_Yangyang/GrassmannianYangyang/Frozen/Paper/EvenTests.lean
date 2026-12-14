@@ -11,7 +11,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.TangentLines
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
-public import GrassmannianYangyang.Ported.MeasureTheory.Measure.WeightedProbability
+public import GrassmannianPorted.MeasureTheory.Measure.WeightedProbability
 import GrassmannianYangyang.Provider.Paper.EvenTests
 
 @[expose] public noncomputable section

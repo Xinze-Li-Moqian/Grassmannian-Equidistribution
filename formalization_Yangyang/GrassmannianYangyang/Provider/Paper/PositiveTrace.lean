@@ -1,13 +1,13 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
-public import GrassmannianYangyang.Ported.LinearAlgebra.Planar.Multipliers
+public import GrassmannianPorted.LinearAlgebra.Planar.Multipliers
 import GrassmannianYangyang.Frozen.Paper.AnnularScaling
 import GrassmannianYangyang.Frozen.Paper.AnnularIteration
 import GrassmannianYangyang.Frozen.Paper.ResonanceGraph
 import GrassmannianYangyang.Frozen.Paper.ZeroMeanDisplacement
-import GrassmannianYangyang.Ported.Analysis.Calculus.PeriodicMinimum
-import GrassmannianYangyang.Ported.LinearAlgebra.Planar.Crossing
+import GrassmannianPorted.Analysis.Calculus.PeriodicMinimum
+import GrassmannianPorted.LinearAlgebra.Planar.Crossing
 import Mathlib.Analysis.Calculus.Deriv.Prod
 import Mathlib.LinearAlgebra.Complex.FiniteDimensional
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic

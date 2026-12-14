@@ -2,8 +2,8 @@ module
 
 -- Adapted from the local proof in formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Proof.lean.
 
-public import GrassmannianYangyang.Ported.MeasureTheory.Measure.Parametric
-public import GrassmannianYangyang.Ported.Paper.Admissible
+public import GrassmannianPorted.MeasureTheory.Measure.Parametric
+public import GrassmannianPorted.Paper.Admissible
 import Mathlib.MeasureTheory.Measure.Prokhorov
 
 /-!

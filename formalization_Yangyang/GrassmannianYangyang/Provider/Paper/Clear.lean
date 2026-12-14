@@ -9,17 +9,17 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.Area
-public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
-public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.AnalyticMetric
-public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.AngularChart
+public import GrassmannianPorted.Paper.Definitions.Measures.Borel
+public import GrassmannianPorted.Paper.Definitions.Geometry.AnalyticMetric
+public import GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.AngularChart
 
 import GrassmannianYangyang.Frozen.Paper.StrictPositive
 import GrassmannianYangyang.Frozen.Paper.JacobiCotangentTransport
 import GrassmannianYangyang.Frozen.Paper.PositiveJacobiIndex
 import GrassmannianYangyang.Frozen.Paper.AnalyticLocal
 import GrassmannianYangyang.Provider.Paper.StrictPositive.FlowInvariance
-import GrassmannianYangyang.Ported.Paper.Section03.Proposition_3_4.BranchDensity
-import GrassmannianYangyang.Ported.Paper.Section03.Proposition_3_4.FiberAverage
+import GrassmannianPorted.Paper.Section03.Proposition_3_4.BranchDensity
+import GrassmannianPorted.Paper.Section03.Proposition_3_4.FiberAverage
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
 
 /-!

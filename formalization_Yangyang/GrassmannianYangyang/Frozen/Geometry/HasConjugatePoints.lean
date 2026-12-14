@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Jacobi.ConjugatePoints
+public import GrassmannianPorted.Geometry.Manifold.Riemannian.Jacobi.ConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 
 @[expose] public noncomputable section

@@ -8,7 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.Area
-public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
+public import GrassmannianPorted.Paper.Definitions.Measures.Borel
 public import GrassmannianYangyang.Frozen.Geometry.AreaProbability
 import GrassmannianYangyang.Provider.Paper.DerivativeSign
 

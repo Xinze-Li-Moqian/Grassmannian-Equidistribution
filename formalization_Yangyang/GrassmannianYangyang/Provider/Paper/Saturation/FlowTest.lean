@@ -1,8 +1,8 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.VerticalModes
-public import GrassmannianYangyang.Ported.Dynamics.Flow.AnalyticMotion
-public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.Overlap
+public import GrassmannianPorted.Dynamics.Flow.AnalyticMotion
+public import GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.Overlap
 import Mathlib.Analysis.Calculus.ContDiff.Bounds
 import Mathlib.Analysis.Calculus.MeanValue
 

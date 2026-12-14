@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Radial
+public import GrassmannianPorted.Paper.Definitions.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 
 @[expose] public noncomputable section

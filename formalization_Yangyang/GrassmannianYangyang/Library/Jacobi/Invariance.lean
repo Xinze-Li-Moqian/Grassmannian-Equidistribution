@@ -2,7 +2,7 @@ module
 
 -- Adapted from the local proof in formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Invariance.lean.
 
-public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Index
+public import GrassmannianPorted.Paper.Definitions.Geometry.Index
 import Mathlib.MeasureTheory.Group.Integral
 import Mathlib.Analysis.Calculus.Deriv.Shift
 

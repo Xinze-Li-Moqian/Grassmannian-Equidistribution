@@ -1,10 +1,10 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.AnalyticWaveFront
-public import GrassmannianYangyang.Ported.Analysis.Distribution.WaveFrontSet.Analytic.LatticeExpansion
-public import GrassmannianYangyang.Ported.Analysis.Distribution.WaveFrontSet.Analytic.NonstationaryPhase
-public import GrassmannianYangyang.Ported.Analysis.Distribution.WaveFrontSet.Analytic.Witness
-public import GrassmannianYangyang.Ported.Analysis.Fourier.ConicSummation
+public import GrassmannianPorted.Analysis.Distribution.WaveFrontSet.Analytic.LatticeExpansion
+public import GrassmannianPorted.Analysis.Distribution.WaveFrontSet.Analytic.NonstationaryPhase
+public import GrassmannianPorted.Analysis.Distribution.WaveFrontSet.Analytic.Witness
+public import GrassmannianPorted.Analysis.Fourier.ConicSummation
 import TauCeti.Analysis.Calculus.FDeriv.Equiv
 import TauCeti.Analysis.Normed.Module.Cone
 

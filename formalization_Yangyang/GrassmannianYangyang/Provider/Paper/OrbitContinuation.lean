@@ -8,7 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
-import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.MetricDependence
+import GrassmannianPorted.Geometry.Manifold.Riemannian.Geodesic.MetricDependence
 import GrassmannianYangyang.Frozen.Paper.UniqueNondegenerate
 import GrassmannianYangyang.Library.Measures.RadialFlow
 import GrassmannianYangyang.Provider.Paper.OrbitContinuation.RadialSpray

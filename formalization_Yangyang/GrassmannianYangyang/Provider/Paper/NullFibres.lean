@@ -4,11 +4,11 @@ public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
-public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.FreeClass
+public import GrassmannianPorted.Paper.Definitions.Geometry.FreeClass
 public import TauCeti.Geometry.Manifold.Orientation.Cover.Smooth
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
-import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.LengthLift
-import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.UnitTangent.AngularCoordinates
+import GrassmannianPorted.Geometry.Manifold.Riemannian.Geodesic.LengthLift
+import GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.AngularCoordinates
 import GrassmannianYangyang.Frozen.Paper.ExternalGRCountable
 import GrassmannianYangyang.Frozen.Paper.ExternalGRStrip
 import GrassmannianYangyang.Frozen.Paper.StripQuotient

@@ -7,9 +7,9 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
-import GrassmannianYangyang.Ported.Dynamics.Flow.AsymptoticPhase
-import GrassmannianYangyang.Ported.Dynamics.Flow.IteratedReturn
-import GrassmannianYangyang.Ported.Dynamics.Flow.LiftTransversality
+import GrassmannianPorted.Dynamics.Flow.AsymptoticPhase
+import GrassmannianPorted.Dynamics.Flow.IteratedReturn
+import GrassmannianPorted.Dynamics.Flow.LiftTransversality
 import GrassmannianYangyang.Frozen.Paper.PrimePeriodsUpstairs
 import GrassmannianYangyang.Library.Dynamics.OrientationCoverEquivariance
 import GrassmannianYangyang.Library.Dynamics.SymplecticFlowBox

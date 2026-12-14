@@ -2,7 +2,7 @@ module
 
 -- Adapted from the local proof in formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Orthogonal.lean.
 
-public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Radial
+public import GrassmannianPorted.Paper.Definitions.Geometry.Radial
 import TauCeti.Topology.VectorBundle.Section
 
 /-!

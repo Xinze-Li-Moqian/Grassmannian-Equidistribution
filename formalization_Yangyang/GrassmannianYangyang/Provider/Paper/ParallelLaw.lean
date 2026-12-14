@@ -8,7 +8,7 @@ public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvatu
 import GrassmannianYangyang.Provider.Paper.ParallelLaw.CoverMotion
 import GrassmannianYangyang.Provider.Paper.ParallelLaw.FlatCover
 import GrassmannianYangyang.Provider.Paper.ParallelLaw.SectionMeasure
-import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Geodesic
+import GrassmannianPorted.Paper.Definitions.Geometry.Geodesic
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Geodesic
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita.VectorSpace
 

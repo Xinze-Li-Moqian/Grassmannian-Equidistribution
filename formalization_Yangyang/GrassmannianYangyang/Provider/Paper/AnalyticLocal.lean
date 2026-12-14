@@ -1,9 +1,9 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.AnalyticWaveFront
-public import GrassmannianYangyang.Ported.Analysis.Distribution.WaveFrontSet.Analytic.SingularSupport
-import GrassmannianYangyang.Ported.Analysis.Distribution.WaveFrontSet.Analytic.CommonCutoffs
-import GrassmannianYangyang.Ported.Analysis.Distribution.WaveFrontSet.Analytic.SmoothInclusion
+public import GrassmannianPorted.Analysis.Distribution.WaveFrontSet.Analytic.SingularSupport
+import GrassmannianPorted.Analysis.Distribution.WaveFrontSet.Analytic.CommonCutoffs
+import GrassmannianPorted.Analysis.Distribution.WaveFrontSet.Analytic.SmoothInclusion
 import TauCeti.Analysis.Distribution.WaveFrontSet.SingularSupport
 import TauCeti.Analysis.Fourier.Decay
 

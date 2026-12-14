@@ -1,11 +1,11 @@
 module
 
-public import GrassmannianYangyang.Ported.Dynamics.Flow.PeriodicSection
-public import GrassmannianYangyang.Ported.Dynamics.Flow.ReturnConjugacy
-public import GrassmannianYangyang.Ported.LinearAlgebra.Planar.Diagonalization
+public import GrassmannianPorted.Dynamics.Flow.PeriodicSection
+public import GrassmannianPorted.Dynamics.Flow.ReturnConjugacy
+public import GrassmannianPorted.LinearAlgebra.Planar.Diagonalization
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Analysis.Calculus.FDeriv.Defs
-import GrassmannianYangyang.Ported.Dynamics.StableManifold.Graph
+import GrassmannianPorted.Dynamics.StableManifold.Graph
 import Mathlib.Analysis.SpecificLimits.Normed
 import Mathlib.LinearAlgebra.Charpoly.Basic
 import Mathlib.Topology.Compactness.Compact

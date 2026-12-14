@@ -1,7 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
-public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.FlowEquation
+public import GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.FlowEquation
 public import GrassmannianYangyang.Provider.Paper.OrientedFrameBrackets
 
 @[expose] public noncomputable section

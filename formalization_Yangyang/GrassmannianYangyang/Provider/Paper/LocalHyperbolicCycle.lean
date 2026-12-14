@@ -1,7 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
-public import GrassmannianYangyang.Ported.LinearAlgebra.Planar.Multipliers
+public import GrassmannianPorted.LinearAlgebra.Planar.Multipliers
 import GrassmannianYangyang.Frozen.Paper.PositiveTrace
 import Mathlib.Analysis.Real.Sqrt
 import Mathlib.Analysis.SpecificLimits.Basic

@@ -7,7 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.TangentLines
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
-import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Geodesic
+import GrassmannianPorted.Paper.Definitions.Geometry.Geodesic
 import Mathlib.Geometry.Manifold.LocalDiffeomorph
 
 public noncomputable section

@@ -1,7 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.GenericJets
-public import GrassmannianYangyang.Ported.LinearAlgebra.Planar.Multipliers
+public import GrassmannianPorted.LinearAlgebra.Planar.Multipliers
 import GrassmannianYangyang.Provider.Paper.ResonanceGraph
 
 @[expose] public noncomputable section

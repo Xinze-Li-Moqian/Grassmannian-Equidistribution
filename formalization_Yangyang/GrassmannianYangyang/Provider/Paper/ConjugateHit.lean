@@ -1,7 +1,7 @@
 module
 
-public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
-public import GrassmannianYangyang.Ported.MeasureTheory.Measure.WeightedProbability
+public import GrassmannianPorted.Paper.Definitions.Measures.Borel
+public import GrassmannianPorted.MeasureTheory.Measure.WeightedProbability
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints

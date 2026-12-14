@@ -1,8 +1,8 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
-public import GrassmannianYangyang.Ported.Dynamics.Flow.Saddle
-import GrassmannianYangyang.Ported.Dynamics.StableManifold.StableSequences
+public import GrassmannianPorted.Dynamics.Flow.Saddle
+import GrassmannianPorted.Dynamics.StableManifold.StableSequences
 import TauCeti.Analysis.Calculus.ImplicitFunction.FixedPoint
 import TauCeti.Analysis.Normed.Operator.Banach
 import Mathlib.Analysis.Calculus.FDeriv.Partial

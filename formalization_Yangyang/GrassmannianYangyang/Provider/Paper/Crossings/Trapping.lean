@@ -1,7 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
-public import GrassmannianYangyang.Ported.Dynamics.Flow.Saddle
+public import GrassmannianPorted.Dynamics.Flow.Saddle
 import Mathlib.Topology.Compactness.Compact
 
 /-!

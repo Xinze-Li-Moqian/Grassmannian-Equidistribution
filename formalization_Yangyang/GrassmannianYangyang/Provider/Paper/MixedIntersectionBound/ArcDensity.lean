@@ -7,7 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Provider.Paper.MixedIntersectionBound.DeckFreeness
-import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Geodesic
+import GrassmannianPorted.Paper.Definitions.Geometry.Geodesic
 import GrassmannianYangyang.Library.Jacobi.ClosedGeodesics
 import Mathlib.Analysis.Calculus.Deriv.Inv
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse

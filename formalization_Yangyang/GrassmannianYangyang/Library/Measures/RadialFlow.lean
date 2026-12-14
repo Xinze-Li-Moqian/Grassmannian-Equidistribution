@@ -2,9 +2,9 @@ module
 
 -- Adapted from the local proof in formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/RadialFlow.lean.
 
-public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Radial
+public import GrassmannianPorted.Paper.Definitions.Geometry.Radial
 public import TauCeti.Dynamics.Flow.Conjugacy
-import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.MetricDependence
+import GrassmannianPorted.Geometry.Manifold.Riemannian.Geodesic.MetricDependence
 
 /-!
 # The common unit bundle of `lem:closed-graph`

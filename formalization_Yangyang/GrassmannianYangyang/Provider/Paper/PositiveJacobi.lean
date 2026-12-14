@@ -6,15 +6,15 @@ public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
-public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
+public import GrassmannianPorted.Paper.Definitions.Measures.Borel
 import GrassmannianYangyang.Frozen.Paper.Regular
 import GrassmannianYangyang.Frozen.Paper.DerivativeSign
 import GrassmannianYangyang.Frozen.Paper.Disintegration
 import GrassmannianYangyang.Frozen.Paper.JacobiCotangentTransport
 import GrassmannianYangyang.Library.Measures.Disintegration
-import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.RelativeAngle
-import GrassmannianYangyang.Ported.Paper.Section03.Lemma_3_1.AngularTests
-import GrassmannianYangyang.Ported.Paper.Section03.Lemma_3_1.Representative
+import GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.RelativeAngle
+import GrassmannianPorted.Paper.Section03.Lemma_3_1.AngularTests
+import GrassmannianPorted.Paper.Section03.Lemma_3_1.Representative
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
 import Mathlib.Probability.Kernel.Composition.MapComap
 import TauCeti.MeasureTheory.Integral.Bind

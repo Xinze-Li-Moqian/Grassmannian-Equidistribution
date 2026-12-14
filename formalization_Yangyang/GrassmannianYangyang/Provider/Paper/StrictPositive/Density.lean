@@ -3,10 +3,10 @@ module
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
-public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.AnalyticMetric
-public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.Jacobian
-public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.Analytic
-public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.Motion
+public import GrassmannianPorted.Paper.Definitions.Geometry.AnalyticMetric
+public import GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.Jacobian
+public import GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.Analytic
+public import GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.Motion
 import Mathlib.Analysis.Calculus.FDeriv.Symmetric
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart

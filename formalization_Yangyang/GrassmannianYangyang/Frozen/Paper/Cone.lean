@@ -8,9 +8,9 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.Area
-public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
-public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.AnalyticMetric
-public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.AngularChart
+public import GrassmannianPorted.Paper.Definitions.Measures.Borel
+public import GrassmannianPorted.Paper.Definitions.Geometry.AnalyticMetric
+public import GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.AngularChart
 import GrassmannianYangyang.Provider.Paper.Cone
 
 @[expose] public noncomputable section

@@ -1,9 +1,9 @@
 module
 
-public import GrassmannianYangyang.Ported.Paper.Definitions.Dynamics.Multipliers
+public import GrassmannianPorted.Paper.Definitions.Dynamics.Multipliers
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
-import GrassmannianYangyang.Ported.Dynamics.Flow.LiftReturn
+import GrassmannianPorted.Dynamics.Flow.LiftReturn
 import GrassmannianYangyang.Library.Dynamics.OrientationCoverEquivariance
 import Mathlib.Tactic.Linarith
 

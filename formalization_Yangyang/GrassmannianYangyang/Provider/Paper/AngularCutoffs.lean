@@ -2,7 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Paper.AnalyticWaveFront
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
-import GrassmannianYangyang.Ported.Analysis.Distribution.TestFunction.Mollification
+import GrassmannianPorted.Analysis.Distribution.TestFunction.Mollification
 import TauCeti.Analysis.Calculus.BumpFunction.Rescale
 import TauCeti.Analysis.Calculus.ContDiff.Convolution
 import TauCeti.Analysis.Calculus.ContDiff.Bounds

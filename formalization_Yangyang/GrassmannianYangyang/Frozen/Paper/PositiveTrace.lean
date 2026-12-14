@@ -1,7 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
-public import GrassmannianYangyang.Ported.LinearAlgebra.Planar.Multipliers
+public import GrassmannianPorted.LinearAlgebra.Planar.Multipliers
 import GrassmannianYangyang.Provider.Paper.PositiveTrace
 
 @[expose] public noncomputable section

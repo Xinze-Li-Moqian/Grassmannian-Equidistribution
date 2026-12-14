@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.SmoothMetric
+public import GrassmannianPorted.Paper.Definitions.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 
 @[expose] public noncomputable section

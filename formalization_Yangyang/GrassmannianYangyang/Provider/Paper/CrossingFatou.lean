@@ -4,7 +4,7 @@ public import GrassmannianYangyang.Frozen.Paper.CrossingJacobian
 public import GrassmannianYangyang.Frozen.Paper.EndpointCurrent
 public import GrassmannianYangyang.Frozen.Geometry.Area
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
-import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.UnitTangent.AbsoluteSine
+import GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.AbsoluteSine
 import Mathlib.MeasureTheory.Integral.Prod
 import TauCeti.Geometry.Manifold.Riemannian.Distance.Length
 import TauCeti.Geometry.Manifold.Riemannian.Geodesic.HopfRinow

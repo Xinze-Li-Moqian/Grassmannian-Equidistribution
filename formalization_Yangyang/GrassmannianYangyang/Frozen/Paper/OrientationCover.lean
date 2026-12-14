@@ -1,7 +1,7 @@
 module
 
-public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.OrientationLift
-public import GrassmannianYangyang.Ported.Paper.Section02.Lemma_2_2.Directions
+public import GrassmannianPorted.Paper.Definitions.Geometry.OrientationLift
+public import GrassmannianPorted.Paper.Section02.Lemma_2_2.Directions
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 

@@ -2,10 +2,10 @@ module
 
 public import GrassmannianYangyang.Frozen.Paper.ExternalSymplecticReturn
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
-import GrassmannianYangyang.Ported.Dynamics.Flow.FlowBoxDerivative
-import GrassmannianYangyang.Ported.Dynamics.Flow.LiftReturn
-import GrassmannianYangyang.Ported.Dynamics.Flow.TransverseFrame
-import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.JointAction
+import GrassmannianPorted.Dynamics.Flow.FlowBoxDerivative
+import GrassmannianPorted.Dynamics.Flow.LiftReturn
+import GrassmannianPorted.Dynamics.Flow.TransverseFrame
+import GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.JointAction
 import GrassmannianYangyang.Library.Dynamics.OrientationCoverEquivariance
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Basic
 

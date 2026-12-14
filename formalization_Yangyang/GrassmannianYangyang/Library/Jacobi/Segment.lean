@@ -3,7 +3,7 @@ module
 -- Adapted from the local proof in formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Segment.lean.
 
 public import GrassmannianYangyang.Library.Jacobi.NormalFrame
-public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Jacobi.Segment
+public import GrassmannianPorted.Geometry.Manifold.Riemannian.Jacobi.Segment
 import GrassmannianYangyang.Library.Jacobi.ClosedGeodesics
 
 /-!

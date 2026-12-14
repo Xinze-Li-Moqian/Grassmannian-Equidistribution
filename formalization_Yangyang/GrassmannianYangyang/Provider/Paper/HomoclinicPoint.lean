@@ -1,7 +1,7 @@
 module
 
-public import GrassmannianYangyang.Ported.Dynamics.Flow.AsymptoticPhase
-public import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.Oriented
+public import GrassmannianPorted.Dynamics.Flow.AsymptoticPhase
+public import GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.Oriented
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric

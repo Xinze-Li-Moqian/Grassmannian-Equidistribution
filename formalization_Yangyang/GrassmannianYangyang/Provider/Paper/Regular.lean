@@ -3,12 +3,12 @@ module
 public import GrassmannianYangyang.Frozen.Paper.VerticalModes
 public import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
-public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
+public import GrassmannianPorted.Paper.Definitions.Measures.Borel
 import GrassmannianYangyang.Frozen.Paper.PositiveModes
 import GrassmannianYangyang.Frozen.Paper.ExternalSingularSupport
 import GrassmannianYangyang.Frozen.Paper.ExternalLiouville
 import GrassmannianYangyang.Frozen.Paper.IndexCriterion
-import GrassmannianYangyang.Ported.Paper.Section03.Lemma_3_1.StrongTransport
+import GrassmannianPorted.Paper.Section03.Lemma_3_1.StrongTransport
 import Mathlib.Geometry.Manifold.PartitionOfUnity
 import Mathlib.Topology.Compactness.LocallyFinite
 import TauCeti.MeasureTheory.Measure.Support

@@ -3,7 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
-public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.FreeClass
+public import GrassmannianPorted.Paper.Definitions.Geometry.FreeClass
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 

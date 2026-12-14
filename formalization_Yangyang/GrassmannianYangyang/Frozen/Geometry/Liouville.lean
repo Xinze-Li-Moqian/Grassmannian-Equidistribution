@@ -1,6 +1,6 @@
 module
 
-public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Liouville
+public import GrassmannianPorted.Paper.Definitions.Measures.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.AreaProbability
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 

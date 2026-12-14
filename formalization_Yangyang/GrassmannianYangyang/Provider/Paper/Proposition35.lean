@@ -14,8 +14,8 @@ import GrassmannianYangyang.Frozen.Paper.OpenMarked
 import GrassmannianYangyang.Frozen.Paper.DescendUniqueness
 import GrassmannianYangyang.Frozen.Paper.ClosedNoConjugate
 import GrassmannianYangyang.Frozen.Paper.IndexCriterion
-import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Index
-import GrassmannianYangyang.Ported.Paper.Definitions.Measures.ChangeAtlas
+import GrassmannianPorted.Paper.Definitions.Geometry.Index
+import GrassmannianPorted.Paper.Definitions.Measures.ChangeAtlas
 import TauCeti.Geometry.Manifold.Riemannian.Isometry.Pullback
 
 @[expose] public noncomputable section

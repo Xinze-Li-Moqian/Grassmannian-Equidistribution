@@ -7,16 +7,16 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
-import GrassmannianYangyang.Ported.Dynamics.StableManifold.Change
-import GrassmannianYangyang.Ported.Dynamics.StableManifold.Variation
-import GrassmannianYangyang.Ported.Dynamics.Flow.TransverseFrame
-import GrassmannianYangyang.Ported.Dynamics.Flow.FlowBoxDerivative
-import GrassmannianYangyang.Ported.Dynamics.Flow.LiftReturn
-import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.FamilyFlow
+import GrassmannianPorted.Dynamics.StableManifold.Change
+import GrassmannianPorted.Dynamics.StableManifold.Variation
+import GrassmannianPorted.Dynamics.Flow.TransverseFrame
+import GrassmannianPorted.Dynamics.Flow.FlowBoxDerivative
+import GrassmannianPorted.Dynamics.Flow.LiftReturn
+import GrassmannianPorted.Geometry.Manifold.Riemannian.Geodesic.FamilyFlow
 import TauCeti.Dynamics.Flow.Conjugacy
 import TauCeti.Geometry.Manifold.ContMDiff.Sqrt
 import TauCeti.Geometry.Manifold.VectorBundle.Scalar
-import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Surface.FlowEquation
+import GrassmannianPorted.Geometry.Manifold.Riemannian.Surface.FlowEquation
 import Mathlib.Analysis.Calculus.ImplicitContDiff
 import Mathlib.Topology.UniformSpace.LocallyUniformConvergence
 import TauCeti.Analysis.Calculus.ImplicitFunction.FixedPoint

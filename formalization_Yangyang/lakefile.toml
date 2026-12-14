@@ -10,3 +10,8 @@ path = "../formalization"
 
 [[lean_lib]]
 name = "GrassmannianYangyang"
+
+# Copies of the ../formalization modules we use (campaign/migration.md). A separate
+# library root, so the blueprint checker treats it as upstream rather than project code.
+[[lean_lib]]
+name = "GrassmannianPorted"

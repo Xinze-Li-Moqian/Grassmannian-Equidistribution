@@ -1,8 +1,8 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.VerticalModes
-public import GrassmannianYangyang.Ported.Analysis.Fourier.Angular.Herglotz
-public import GrassmannianYangyang.Ported.Paper.Definitions.Fourier.ModeDensity
+public import GrassmannianPorted.Analysis.Fourier.Angular.Herglotz
+public import GrassmannianPorted.Paper.Definitions.Fourier.ModeDensity
 import GrassmannianYangyang.Frozen.Paper.Disintegration
 import Mathlib.Analysis.Complex.AbelLimit
 import Mathlib.MeasureTheory.Integral.DominatedConvergence

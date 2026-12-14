@@ -8,17 +8,17 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.Area
-public import GrassmannianYangyang.Ported.Paper.Definitions.Measures.Borel
-public import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.AnalyticMetric
-public import GrassmannianYangyang.Ported.Paper.Section03.Proposition_3_4.BranchDensity
+public import GrassmannianPorted.Paper.Definitions.Measures.Borel
+public import GrassmannianPorted.Paper.Definitions.Geometry.AnalyticMetric
+public import GrassmannianPorted.Paper.Section03.Proposition_3_4.BranchDensity
 import TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.SmoothDensity
-import GrassmannianYangyang.Ported.Paper.Section03.Proposition_3_4.FiberAverage
+import GrassmannianPorted.Paper.Section03.Proposition_3_4.FiberAverage
 public import GrassmannianYangyang.Frozen.Paper.AngularCutoffs
-public import GrassmannianYangyang.Ported.Analysis.Fourier.Angular.LocalExpansion
-public import GrassmannianYangyang.Ported.Analysis.Fourier.Angular.PositiveModes
-public import GrassmannianYangyang.Ported.Analysis.Fourier.Angular.Transform
+public import GrassmannianPorted.Analysis.Fourier.Angular.LocalExpansion
+public import GrassmannianPorted.Analysis.Fourier.Angular.PositiveModes
+public import GrassmannianPorted.Analysis.Fourier.Angular.Transform
 public import GrassmannianYangyang.Frozen.Paper.AnalyticLocal
-import GrassmannianYangyang.Ported.Analysis.Distribution.WaveFrontSet.CutoffTest
+import GrassmannianPorted.Analysis.Distribution.WaveFrontSet.CutoffTest
 import TauCeti.Analysis.Calculus.ContDiff.Bounds
 import TauCeti.Analysis.Fourier.Decay
 

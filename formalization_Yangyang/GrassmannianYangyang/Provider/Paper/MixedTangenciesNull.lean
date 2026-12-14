@@ -9,8 +9,8 @@ public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
 import GrassmannianYangyang.Frozen.Paper.UniformHyperbolicTracking
-import GrassmannianYangyang.Ported.Paper.Definitions.Geometry.Geodesic
-import GrassmannianYangyang.Ported.Geometry.Manifold.Riemannian.Geodesic.FamilyFlow
+import GrassmannianPorted.Paper.Definitions.Geometry.Geodesic
+import GrassmannianPorted.Geometry.Manifold.Riemannian.Geodesic.FamilyFlow
 import GrassmannianYangyang.Library.Measures.LiouvilleChart
 import Mathlib.Analysis.SpecialFunctions.Log.ENNRealLogExp
 import Mathlib.Topology.MetricSpace.HausdorffDimension
