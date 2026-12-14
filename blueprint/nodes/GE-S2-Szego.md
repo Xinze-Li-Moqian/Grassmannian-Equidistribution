@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.szego
 lean_module: GrassmannianYangyang.Frozen.Paper.Szego
 lean_fingerprint: n1:000000008b40c4e6
+provider_target: GrassmannianYangyang.Provider.szego
+provider_module: GrassmannianYangyang.Provider.Paper.Szego
+layer: paper
 ---
 
 # GE-S2-Szego: Reconstruction and invariant positive part
@@ -54,13 +57,25 @@ Justification: Use the test form of [GE-S2-Fourier](GE-S2-Fourier.md). At output
 
 ## Lean correspondence
 
-The older proof uses the optional Szegő input. Reuse its reconstruction lemmas and supply the mode argument above for invariance.
+The provider uses the two-sided distribution expansion to obtain convergence
+on each fixed test. For continuity it differentiates the angular integral
+in each angular chart and uses compactness to control the translated
+iterated derivatives uniformly in the mode. Every sequence of modes
+therefore sends a test-null sequence to another test-null sequence.
+Apply that estimate to two vertical derivatives of the tests and use
+periodic integration by parts twice. The resulting summable inverse-square
+majorant gives continuity of the positive sum.
 
-The direct proof uses smooth projection, Fourier reconstruction and invariance of the background density.
+Conjugation of the positive coefficients reconstructs the negative
+coefficients. Orthogonality gives the projected modes of the new
+distribution. The Haar average gives the Liouville zero mode, and flow
+invariance gives the constant's two vanishing ladder terms. The frozen
+transport recurrence then gives weak invariance in each degree.
 
-- Import `GrassmannianEquidistribution.SmoothMetric.positive_modes` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Proof.lean:38` at `836d63c`.
-- Import `GrassmannianEquidistribution.Surface.negative_first_zero` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Szego.lean:51` at `836d63c`.
-- Import `GrassmannianEquidistribution.Surface.IsSzego.reconstruct` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Szego.lean:79` at `836d63c`.
+The reconstruction adapts the original Lemma 2.6 conjugation argument.
+The Liouville calculation uses the lower-level angular average and
+integration identities. The formal proof uses the frozen Fourier
+projection, mode expansion, Liouville invariance and transport results.
 
 ## Open issues
 
