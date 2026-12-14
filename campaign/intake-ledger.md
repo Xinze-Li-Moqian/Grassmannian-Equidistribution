@@ -8,8 +8,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | msg_13b8ee0b58c0 (1) | dynamics | ready_for_review | GE-D2-return | 2026-12-13T23:34:12+00:00 | `layer: paper` set at `d0100cad0b4a` (sha256 `9402e38d...` verified); request definition gate promotion (`formalized`, `accepted`); forwarded to coordinator. |
 | 2 | msg_b3acf71c0716 / msg_499e4d5491b8 | jacobi | ready_for_review | GE-S2-covector, GE-L2.5 | 2026-12-13T23:45:46+00:00 | Acceptance PASS x2 unconditional (`ctx_30c2d660181e`, candidate `46e6458c6a93`, `campaign/reviews/jacobi-transport-acceptance.md`); `check-receipt` `16/0/2` (`lean-toolchain` & manifest verified by hand); `check-names` `28/28` (`msg_c0e39a19fd40`); forwarded to coordinator & review assistant. |
-| 3 | msg_e64c71554087 | conclusion | ready_for_review | GE-S6-hopfIndex, GE-S6-Hopf | 2026-12-13T23:51:53+00:00 | Compiled provider (`9514f2108e7a`, `campaign/worker-reports/conclusion-hopf-index-proof.md` `check-receipt` `3/3 ok`); request `GE-D1-jacobi` proof edge + link child & parent to `formalized`; forwarded to coordinator. |
-| 4 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
+| 3 | msg_13b8ee0b58c0 (2) | dynamics | interface_change | GE-S2-spectrum, GE-L2.12, GE-S2-cross | 2026-12-13T23:34:12+00:00 | Request `+[GE-D1-flow, GE-D1-sphere]` in `statement_inputs`; forwarded to coordinator. |
 
 ## Active Leads & Coordinator
 - **Coordinator:** `run:run_cef001381d97` (review assistant: `ctx_7c0f5f592da1`)
@@ -197,6 +196,8 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_d6f2322d3dbf`** — Owner decision (`orca_session_id:3af1d6d0-eec2-4a7e-9364-0dde4ed05a9d`): live now, run `campaign_ops.py freeze-due --apply` on each statement-review PASS and forward only coordinator/failed items + 1-line count of frozen nodes. Dry-run `freeze-due` showed 0 nodes due (`GE-S5-distinct`, `GE-S5-residual`, `GE-D2-jet`, `GE-S2-lift`, `GE-L2.13`, `GE-T2.14`, `GE-X-symplecticReturn` already `statement-frozen`); removed those 3 rows from queue (5 open items remain).
 - **2026-12-13 `msg_80704c508772`** — From `currents` lead (`structworker_8e364116-3267-42fe-ba52-dd3a8ff8ead8`): `Currents boundary statement review started` (`GE-D4-current`, `GE-S4-hyp` under `ctx_da88faa6f78e` / `task_e7b9602fe580`; `GE-D4-mass`, `GE-S4-min` edges published). Removed `msg_c81094d525e9` from queue (4 open items remain); logged for digest.
 - **2026-12-13 `msg_63e1e6c33ef7`** — From `currents` lead (`structworker_8e364116-3267-42fe-ba52-dd3a8ff8ead8`): `Currents Liouville and minimization review started` (`GE-D4-mass`, `GE-S4-min` under `ctx_eefd31081690` / `task_cf0ebfa21ff7`, candidate `497b03cd36c872146eccc1d123a609fd87271b8d`). Logged for digest.
+- **2026-12-13 `msg_fab0ce2d73c4`, `msg_37c83b062174`, `msg_6f35fa3e175d`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): froze `GE-D2-jet`, `GE-S2-lift`, `GE-L2.13`, `GE-T2.14`, `GE-X-symplecticReturn` (`605243f2c`); added `GE-D1-jacobi` edge (`497b03cd3`) and formalized `GE-S6-hopfIndex` and `GE-S6-Hopf` (`a83926555`). Removed `msg_e64c71554087` from queue (3 open items remain).
+- **2026-12-13 `msg_1a8fb5881e3d`** — From coordinator (`orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb`): added `currents` `statement_inputs` edges on `GE-D4-mass`, `GE-S4-min` at `497b03cd3` (already pruned from queue).
 
 ## Pending / Open Issues
 (None.)

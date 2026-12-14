@@ -92,6 +92,7 @@
 - Processed `msg_d6f2322d3dbf` (owner decision: run `freeze-due --apply` on statement-review PASS): dry-run `freeze-due` showed 0 due (7 nodes in queue #3/#4/#6 already `statement-frozen`); pruned queue to 5 open items.
 - Processed `msg_80704c508772` (`Currents boundary statement review started`, `ctx_da88faa6f78e`): removed resolved `msg_c81094d525e9` (`GE-D4-mass`, `GE-S4-min` edges) from queue (4 open items remain) and logged for digest.
 - Processed `msg_63e1e6c33ef7` (`Currents Liouville and minimization review started`, `ctx_eefd31081690`): logged for digest.
+- Processed `msg_fab0ce2d73c4`, `msg_37c83b062174`, `msg_6f35fa3e175d` (coordinator froze 5 dynamics/literature nodes and formalized `GE-S6-hopfIndex` & `GE-S6-Hopf`): removed `msg_e64c71554087` from queue (3 open items remain).
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
