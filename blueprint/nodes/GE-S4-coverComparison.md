@@ -31,7 +31,7 @@ To be written by the currents lead. Internal proof child of GE-S4-track Steps 1â
 
 ## Lean correspondence
 
-To be written with the Lean statement.
+The candidate quantifies over a compact set in the scoped chart smooth topology. It constructs the two pullback bundle structures on the same universal cover and compares their intrinsic extended path distances. The norm inequality uses each pulled-back inner product on the same tangent vector.
 
 ## Open issues
 

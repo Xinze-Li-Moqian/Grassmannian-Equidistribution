@@ -31,7 +31,7 @@ To be written by the currents lead. Internal proof child of GE-S4-track Steps 1‚
 
 ## Lean correspondence
 
-To be written with the Lean statement.
+The candidate fixes the Poincar√© distance explicitly and gives a proper metric structure compatible with the original disk topology. It uses one continuous family on the product of disk centers, circle directions and signed time. The ray clause identifies the direction uniquely and gives its formula from the ideal end. It states the Gromov-product inequality with the same sign convention as GE-X-morseTracking.
 
 ## Open issues
 
