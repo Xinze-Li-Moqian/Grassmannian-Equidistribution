@@ -2147,14 +2147,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers": {
-   "commit": null,
+   "commit": "0bb7818fa1658265eb29fd52c0e942044cd50dbb",
    "deps": [],
    "depth": 0,
    "holder": "Statement lead",
    "id": "MIG-048",
    "lines": 97,
-   "since": "2026-12-14T16:42:22+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:42:59+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.MeasureTheory.Measure.Disintegration": {
    "commit": "aa860243d50a198215b6f1b47670daf381579cde",
