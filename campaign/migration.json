@@ -695,14 +695,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.FlowBoxDerivative": {
-   "commit": null,
+   "commit": "a5ec84f7d31ef764a1f84deba7db3c04e2497d1c",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-024",
    "lines": 87,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:38:35+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.Generator": {
    "commit": null,
