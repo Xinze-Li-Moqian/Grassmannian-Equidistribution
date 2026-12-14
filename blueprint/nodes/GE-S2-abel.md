@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.abel
 lean_module: GrassmannianYangyang.Frozen.Paper.Abel
 lean_fingerprint: n1:00000000f0040484
+provider_target: GrassmannianYangyang.Provider.abel
+provider_module: GrassmannianYangyang.Provider.Paper.Abel
+layer: paper
 ---
 
 # GE-S2-abel: Abel integral and limit
@@ -50,15 +53,13 @@ Justification: For fixed r the density sum times f is dominated by ‖f‖∞ ti
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
-
-- Import `GrassmannianEquidistribution.angular_abel_eq` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean:67` at `836d63c`.
-- Import `GrassmannianEquidistribution.angular_abel_pairing` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean:76` at `836d63c`.
-- Import `GrassmannianEquidistribution.angular_abel_limit` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean:103` at `836d63c`.
-- Import `GrassmannianEquidistribution.Surface.angular_abel_limit` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Pairing.lean:68` at `836d63c`.
+- `GrassmannianYangyang.Provider.abel` splits the constant term from `GrassmannianEquidistribution.hasSum_herglotz` for the pointwise probability formula.
+- The pairing proof adapts `GrassmannianEquidistribution.SmoothMetric.pairing_modeDensity`. It applies [GE-S2-disint](GE-S2-disint.md) and identifies its witness with the kernel used in the mode densities by uniqueness of disintegration. It then pairs the Fourier character using Haar rotation on each fiber.
+- The radial integration proof adapts the geometric domination argument of `GrassmannianEquidistribution.angular_abel_pairing`. It retains the constant Liouville pairing and applies `Complex.tendsto_tsum_powerSeries_nhdsWithin_lt` to the convergent partial sums in the frozen hypothesis.
 
 ## Open issues
 
+- [note] Step 3 uses Abel's limit theorem on the convergent test-pairing partial sums supplied by the statement. This yields the stated limit directly.
 
 
 ## Review log

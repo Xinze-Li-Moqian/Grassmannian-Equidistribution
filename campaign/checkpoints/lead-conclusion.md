@@ -140,3 +140,9 @@ Under msg_34a7d4b5009c, the orchestrator prepares expansions in GE-T1.1 priority
 Lead 4 paused again under msg_ba6217f9ad21. The 15-minute load was 19.81 at the safe point. There was no active Lead 4 Lean build, worker, reviewer, or uncommitted GE-S6-O change. GE-S6-O remains the sole claim and still awaits GE-T1.4. Resume when the coordinator reports that the 15-minute load is below 8 and the waiting reviews have started.
 
 Under msg_0e0e8a0bac94, use Lean search or restrict ripgrep to the relevant subfolder when looking up declarations in Tau Ceti and Mathlib. Whole-package recursive searches are prohibited in cached packages and shared stores. Include this rule in future Lead 4 worker briefs. There were no active workers to notify when the instruction arrived.
+
+## GE-S2-abel is the current node
+
+The coordinator resumed Lead 4 in msg_96d4b0870b4f and directed it to choose the next available node when blocked. GE-S6-O still awaits GE-T1.4, so Lead 4 released it. After other leads claimed the earlier available nodes, the next eligible node was GE-S2-abel in the Fourier package. Lead 4 took it as its sole claim and notified Lead 7 in msg_c76b5afc4261. The v1 frozen declaration is `GrassmannianYangyang.abel`.
+
+The provider applies the frozen disintegration theorem, identifies the witness kernel by uniqueness, and pairs the modes with Haar measure on each fiber. Geometric domination exchanges the radial series with the integral. The partial-sum hypothesis then gives the required limit via Mathlib's Abel theorem. The provider compiles individually and passes the quality check. The scoped blueprint check requires four audited proof edges before canonical sketch promotion and linkage. The evidence is in `campaign/reviews/fourier-abel-sketch.md`. No worker or reviewer is active for this node.
