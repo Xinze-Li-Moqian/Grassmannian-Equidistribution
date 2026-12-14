@@ -31,7 +31,7 @@ To be written by the currents lead. Internal proof child of GE-S4-track Steps 4â
 
 ## Lean correspondence
 
-To be written with the Lean statement.
+The candidate fixes the explicit complex disk distance and the same signed-time conventions as GE-S4-track. The input compact chords use the MÃ¶bius line from the first point with a direction in the unit circle and with its terminal parameter equal to the endpoint distance. The conclusions give the ordered limits, whole-line matching and both based half-ray matches, with the original bound in every direction.
 
 ## Open issues
 
