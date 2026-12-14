@@ -389,6 +389,8 @@ The live request queue is maintained in `campaign/events.jsonl` / `campaign/queu
 - **2026-12-13 `msg_7d9dc59a54a9`, `msg_ca86d807fe2e`** — Incremental statement PASSes: `GE-S3-cut` (`ctx_ad524123e1b0`, `9eb5c7b3b`) and `GE-S2-gap` (`ctx_250e214686f5`, `c1c8370b8`). Logged for digest.
 - **2026-12-13 `msg_a3409d924ba5`** — Incremental statement PASS: `GE-S3-scale` (`ctx_82d0d730fc0b`, `0fd3d2b58`). Logged for digest.
 - **2026-12-13 `msg_54e2c2e95599`** — From conclusion lead (`ctx_e5f7c27d582e`): `GE-S6-empty` ready to link and promote to `formalized` at `1e552d036cdf3ab12416d8f4050fdeb5aaf75365` (cond. `GE-S6-GB`, `GE-X-liouville`, `GE-X-morseIndex`). Forwarded to coordinator (`msg_5b37051e6f4a`) and queued as `a42`.
+- **2026-12-13 `msg_65bc5da5e91e`** — From density lead (`ctx_f4d29d705b5e`): first `density` provider integration batch (`GE-S3-baire` at `66f2758ff`, `GE-S3-model`, `GE-S3-Gdelta`) ready to link. Forwarded to coordinator (`msg_3a7322c2569f`) and queued as `a43`.
+- **2026-12-13 `msg_7fbe2186e8d3`, `msg_8cb2b71be887`, `msg_9ab58608cd07`, `msg_25006d29b545`** — Incremental statement PASSes: `GE-S3-iterate` (`ctx_82d0d730fc0b`, `0fd3d2b58`), `GE-S3-cone` (`ctx_ad524123e1b0`, `9eb5c7b3b`), `GE-S5-prime` (`ctx_43b2811bf0ac`, `23f21ef85`), `GE-L2.7` (`ctx_250e214686f5`, `c1c8370b8`). Logged for digest.
 
 ## Pending / Open Issues
 - `GE-S4-bigon` & `GE-S4-frame` statement FAIL (`msg_cf9c22a6d6bb`, `ctx_534e4deb1cf6`): coordinator assistant (`ctx_8faa6c2760cb`) submitted revised candidates at `1064461022842e4eb9baf6deae0ec77954cb577f` (`msg_9306a60edd17`); awaiting statement review relaunch.
