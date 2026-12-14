@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.actualCrossingIntersection
 lean_module: GrassmannianYangyang.Frozen.Paper.ActualCrossingIntersection
 lean_fingerprint: n1:0000000046748c5b
+provider_target: GrassmannianYangyang.Provider.actualCrossingIntersection
+provider_module: GrassmannianYangyang.Provider.Paper.ActualCrossingIntersection
+layer: paper
 ---
 
 # GE-S4-actual: Pairing via actual crossing domains
@@ -60,7 +63,7 @@ Justification: The componentwise pushforward of the two sigma-finite transverse 
 
 ## Lean correspondence
 
-The candidate uses the chosen oriented transverse laws and their measurable endpoint maps. The measurable crossing set restricts both paths to actual lifted geodesics whose endpoint maps give their genuine endpoints, requires the frozen linked predicate, and restricts the common point to a Borel section of the cover. The equality is in the frozen extended nonnegative intersection range.
+The candidate uses the chosen oriented transverse laws and their measurable endpoint maps. The measurable crossing set restricts both paths to actual lifted geodesics whose endpoint maps give their genuine endpoints, requires the frozen linked predicate, and restricts the common point to a Borel section of the cover. The equality is in the frozen extended nonnegative intersection range. Native provider `GrassmannianYangyang.Provider.actualCrossingIntersection` is implemented in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ActualCrossingIntersection.lean` (`layer: paper`) with support module `formalization_Yangyang/GrassmannianYangyang/Library/Measures/LinkedDeckFreeness.lean` (openness/irreflexivity of linked pairs, countability of `FundamentalGroup M o`, and freeness of the diagonal boundary action on linked pairs).
 
 ## Open issues
 
