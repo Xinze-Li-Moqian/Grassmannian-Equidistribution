@@ -1558,14 +1558,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.ParallelNormal": {
-   "commit": null,
+   "commit": "20038f3fc0b494e3439fcfc4f02f3eaf0435b18e",
    "deps": [],
    "depth": 0,
    "holder": "Statement lead",
    "id": "MIG-038",
    "lines": 61,
-   "since": "2026-12-14T16:40:33+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:40:53+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.Segment": {
    "commit": null,
@@ -1583,11 +1583,11 @@
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-039",
    "lines": 81,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:40:52+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Ambient": {
    "commit": null,
