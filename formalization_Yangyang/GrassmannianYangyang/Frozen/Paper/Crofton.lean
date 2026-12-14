@@ -9,6 +9,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.Crofton
 
 public noncomputable section
 
@@ -67,6 +68,7 @@ theorem crofton
             ∀ (γ : MarkedOrbit g) (α : (geodesicCurrents action).1),
               (closedCurveCurrent g o boundary).2 γ α.val →
               ((currentIntersection action).2 D α C).toReal = (2 / Real.pi) * γ.period ∧
-                currentLength g p hp action D α C hC = γ.period := by sorry
+                currentLength g p hp action D α C hC = γ.period :=
+  Provider.crofton g h hg o
 
 end GrassmannianYangyang
