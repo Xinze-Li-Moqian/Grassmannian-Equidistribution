@@ -17,7 +17,9 @@ velocities after one period follows by differentiating periodicity on ℝ.
 open Bundle Set TauCeti TauCeti.Manifold
 open scoped ContDiff Manifold
 
-namespace GrassmannianEquidistribution.SmoothMetric
+open GrassmannianEquidistribution GrassmannianEquidistribution.SmoothMetric
+
+namespace GrassmannianYangyang.Library.Jacobi
 
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
   {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
@@ -43,12 +45,12 @@ theorem trajectory_isClosedGeodesic (γ : g.flow.PeriodicTrajectory) :
   refine ⟨γ.period_pos, fun t ↦ ?_, (UnitTangent.geodesic γ.point).isGeodesicCurveOn, fun t ↦ ?_⟩
   · simp only [g.flow.map_add, γ.apply_period]
   · have h := (g.flow t γ.point).property
-    rw [g.flow_is_velocity] at h
+    rw [(flow_is_velocity g)] at h
     exact h
 
 theorem lift_trajectory (γ : g.flow.PeriodicTrajectory) (t : ℝ) :
-    (g.trajectory_isClosedGeodesic γ).lift t = g.flow t γ.point :=
-  Subtype.ext (g.flow_is_velocity γ.point t).symm
+    ((trajectory_isClosedGeodesic g) γ).lift t = g.flow t γ.point :=
+  Subtype.ext ((flow_is_velocity g) γ.point t).symm
 
 theorem exists_trajectory_of_closed {c : ℝ → M} {ℓ : ℝ} (hc : g.IsClosedGeodesic c ℓ) :
     ∃ γ : g.flow.PeriodicTrajectory, γ.period = ℓ ∧ ∀ t, g.base (g.flow t γ.point) = c t := by
@@ -62,7 +64,7 @@ theorem exists_trajectory_of_closed {c : ℝ → M} {ℓ : ℝ} (hc : g.IsClosed
       (hi.eq_maximalGeodesic_of_univ t)
   have hl (t : ℝ) : (g.flow t z).val = TotalSpace.mk' B (c t) (curveVelocity IB c t) := by
     rw [← baseCurve]
-    exact g.flow_is_velocity z t
+    exact (flow_is_velocity g) z t
   have hret : g.flow ℓ z = z := by
     apply Subtype.ext
     rw [hl]
@@ -75,4 +77,4 @@ theorem exists_trajectory_of_closed {c : ℝ → M} {ℓ : ℝ} (hc : g.IsClosed
     rwa [zero_add] at hal
   exact ⟨⟨z, ℓ, hℓ, hret, g.exists_flow_ne z⟩, rfl, congrFun baseCurve⟩
 
-end GrassmannianEquidistribution.SmoothMetric
+end GrassmannianYangyang.Library.Jacobi

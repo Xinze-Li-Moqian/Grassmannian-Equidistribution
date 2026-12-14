@@ -39,11 +39,11 @@ theorem weakContinuityMeasures
       (⟨p.2, GrassmannianEquidistribution.metricSpray p.1 p.2⟩ :
         TangentBundle (𝓘(ℝ, B)).tangent (TangentBundle 𝓘(ℝ, B) M))) := by
   refine ⟨?_, ?_, ?_, ?_, ?_⟩
-  · exact GrassmannianEquidistribution.SmoothMetric.continuous_area B M ⊤
-  · exact GrassmannianEquidistribution.SmoothMetric.continuous_areaProbability B M
-  · exact GrassmannianEquidistribution.SmoothMetric.continuous_liouville_reference r
-  · simpa [GrassmannianEquidistribution.SmoothMetric.radialFlow_apply] using
-      GrassmannianEquidistribution.SmoothMetric.continuous_radialFlow r ⊤ le_top
+  · exact GrassmannianYangyang.Library.Measures.continuous_area B M ⊤
+  · exact GrassmannianYangyang.Library.Measures.continuous_areaProbability B M
+  · exact GrassmannianYangyang.Library.Measures.continuous_liouville_reference r
+  · simpa [GrassmannianYangyang.Library.Measures.radialFlow_apply] using
+      GrassmannianYangyang.Library.Measures.continuous_radialFlow r ⊤ le_top
   · exact GrassmannianEquidistribution.continuous_metricSpray ⊤ le_top
 
 end GrassmannianYangyang.Provider

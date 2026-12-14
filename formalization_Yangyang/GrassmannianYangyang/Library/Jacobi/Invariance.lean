@@ -15,7 +15,9 @@ import Mathlib.Analysis.Calculus.Deriv.Shift
 open Bundle Set TauCeti TauCeti.Manifold Filter
 open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
 
-namespace GrassmannianEquidistribution.SmoothMetric
+open GrassmannianEquidistribution GrassmannianEquidistribution.SmoothMetric
+
+namespace GrassmannianYangyang.Library.Jacobi
 
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
   {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
@@ -44,14 +46,14 @@ theorem negativeIndex_flow (s : ℝ) : g.negativeIndex (g.flow s z) ↔ g.negati
   have h (t : ℝ) (w : g.Sphere) (hw : g.negativeIndex w) : g.negativeIndex (g.flow t w) := by
     obtain ⟨b,hb,hs,hn⟩ := hw
     exact ⟨fun a ↦ b (a+t), hb.comp (contDiff_id.add contDiff_const),
-      hs.comp_homeomorph (Homeomorph.addRight t), (g.normalIndex_flow w t b).trans_lt hn⟩
+      hs.comp_homeomorph (Homeomorph.addRight t), ((normalIndex_flow g) w t b).trans_lt hn⟩
   exact ⟨fun hz ↦ by simpa [← g.flow.map_add] using h (-s) _ hz, h s z⟩
 
 theorem negativeIndex_reverse : g.negativeIndex (g.reverse z) ↔ g.negativeIndex z := by
   have h (w : g.Sphere) (hw : g.negativeIndex w) : g.negativeIndex (g.reverse w) := by
     obtain ⟨b,hb,hs,hn⟩ := hw
     exact ⟨fun a ↦ b (-a), hb.comp contDiff_id.neg, hs.comp_homeomorph (Homeomorph.neg ℝ),
-      (g.normalIndex_reverse w b).trans_lt hn⟩
+      ((normalIndex_reverse g) w b).trans_lt hn⟩
   exact ⟨fun hz ↦ by simpa only [g.reverse_involutive z] using h _ hz, h z⟩
 
-end GrassmannianEquidistribution.SmoothMetric
+end GrassmannianYangyang.Library.Jacobi

@@ -19,7 +19,9 @@ The weak limit statement for finite measures does not presume mass one.
 open Filter MeasureTheory Set
 open scoped Topology
 
-namespace GrassmannianEquidistribution
+open GrassmannianEquidistribution
+
+namespace GrassmannianYangyang.Library.Measures
 
 variable {G M Y : Type*} [TopologicalSpace G] [TopologicalSpace M] [TopologicalSpace Y]
   [MeasurableSpace M] [BorelSpace M] [MeasurableSpace Y] [BorelSpace Y] [CompactSpace Y]
@@ -78,4 +80,4 @@ theorem admissible_of_weak_limit (hφ : ∀ t, Continuous fun p : G × Y ↦ φ 
   (admissible_closed_graph hφ ha R π).mem_of_tendsto (hg.prodMk_nhds hμ)
     (Eventually.of_forall h)
 
-end GrassmannianEquidistribution
+end GrassmannianYangyang.Library.Measures

@@ -35,7 +35,7 @@ theorem conjugateDirection_iff_negativeIndex
   let γ : ℝ → M := fun t ↦ baseProjection g (geodesicFlow g t z)
   have hγ : IsGeodesicCurve 𝓘(ℝ, B) γ := isGeodesicCurveOn_univ.mp
     (GrassmannianEquidistribution.UnitTangent.geodesic z).isGeodesicCurveOn
-  have segment := GrassmannianEquidistribution.SmoothMetric.interior_conjugate_iff_negative_test
+  have segment := GrassmannianYangyang.Library.Jacobi.interior_conjugate_iff_negative_test
     g (morseIndex B M) z
   change GrassmannianEquidistribution.HasConjugatePoints 𝓘(ℝ, B) γ ↔ _
   rw [GrassmannianEquidistribution.hasConjugatePoints_iff_segment hγ]

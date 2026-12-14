@@ -25,7 +25,7 @@ universe u v
 /-- Provider for Lemma 2.2 (`GE-L2.2`), assembling the orientation double cover
 lift, base marginal, area doubling, pushforward of admissible and Liouville
 probabilities, and descent of admissible uniqueness from `GE-S2-sheet` and
-`GrassmannianEquidistribution.OrientationLift.map_admissible`. -/
+`GrassmannianYangyang.Library.Measures.map_admissible`. -/
 theorem orientationDoubleCover
     {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
@@ -49,7 +49,7 @@ theorem orientationDoubleCover
   have hmap_adm : ∀ (ν : ProbabilityMeasure (UnitSphere (orientationCover g).2.2.1)),
       ν ∈ admissible (orientationCover g).2.2.1 →
       ν.map (orientationCover g).2.2.2.1 ∈ admissible g :=
-    fun _ hν ↦ GrassmannianEquidistribution.OrientationLift.map_admissible g hν
+    fun _ hν ↦ GrassmannianYangyang.Library.Measures.map_admissible g hν
   refine ⟨fun μ hμ ↦ ⟨hs.2.2.2.2.2.2.1 μ hμ, hs.2.2.2.1 μ hμ.areaProjection, hs.2.1 μ⟩,
     hs.2.2.1,
     hmap_adm,

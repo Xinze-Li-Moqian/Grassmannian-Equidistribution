@@ -14,6 +14,7 @@ open scoped ContDiff Manifold Topology
 namespace GrassmannianYangyang.Provider
 
 open GrassmannianEquidistribution.SmoothMetric
+open GrassmannianYangyang.Library.Jacobi
 
 universe u v
 

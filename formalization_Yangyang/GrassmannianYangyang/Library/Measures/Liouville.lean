@@ -22,7 +22,9 @@ and descend. No choice of an orientation is involved.
 open Bundle Set TauCeti TauCeti.Manifold Filter
 open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
 
-namespace GrassmannianEquidistribution.SmoothMetric
+open GrassmannianEquidistribution GrassmannianEquidistribution.SmoothMetric
+
+namespace GrassmannianYangyang.Library.Measures
 
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
   {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
@@ -42,7 +44,7 @@ theorem continuous_angular_of_fields {P : Type*} [TopologicalSpace P]
     (hn : ∀ p, v p ≠ 0) (hi : ∀ p (a : ℝ), w p ≠ a • v p) :
     Continuous (fun p ↦ ((g p).angular (x p)).map ((g p).radial r)) := by
   obtain ⟨u,b,hu,hb,ho⟩ := continuous_orthogonalization hg hv hw hn hi
-  choose f hf h using fun p ↦ r.angular_frame_on_reference (g p) (x p) (u p) (b p)
+  choose f hf h using fun p ↦ (angular_frame_on_reference r) (g p) (x p) (u p) (b p)
     (ho p).1 (ho p).2.1 (ho p).2.2
   let Z : P × Θ → TangentBundle IB M := fun q ↦ TotalSpace.mk' B (x q.1)
     ((angularVector q.2).re • u q.1 + (angularVector q.2).im • b q.1)
@@ -91,12 +93,12 @@ theorem continuous_liouville_reference :
     Continuous (fun g : SmoothMetric B M ↦ g.liouville.map (g.radial r)) := by
   let K : SmoothMetric B M → C(M, ProbabilityMeasure r.Sphere) := fun g ↦
     ⟨fun x ↦ (g.angular x).map (g.radial r),
-      r.continuous_angular_reference.comp (f := fun x : M ↦ (g,x))
+      (continuous_angular_reference r).comp (f := fun x : M ↦ (g,x))
         (continuous_const.prodMk continuous_id)⟩
   apply (continuous_mixture (K := K) (continuous_areaProbability B M)
-    r.continuous_angular_reference).congr
+    (continuous_angular_reference r)).congr
   intro g
   exact ProbabilityMeasure.toMeasure_injective
     (map_mixture g.areaProbability g.angular (g.radial r).continuous.measurable).symm
 
-end GrassmannianEquidistribution.SmoothMetric
+end GrassmannianYangyang.Library.Measures

@@ -19,7 +19,11 @@ belongs to the fixed test, independently of the orbit and of any period.
 open Bundle Set TauCeti TauCeti.Manifold Filter
 open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
 
-namespace GrassmannianEquidistribution.SmoothMetric
+open GrassmannianEquidistribution GrassmannianEquidistribution.SmoothMetric
+
+open GrassmannianYangyang.Library.Measures
+
+namespace GrassmannianYangyang.Library.Jacobi
 
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
   {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
@@ -38,7 +42,7 @@ theorem continuous_normalIndex_C2 (hb : ContDiff ℝ 1 b) (hs : HasCompactSuppor
   let _ := chartC2Topology (I := IB) (M := M)
   apply continuousOn_univ.mp
   apply continuousOn_integral_of_compact_support (k := tsupport b) hs
-  · have hγ := (g.continuous_geodesic_from_reference 2 (by decide)).comp
+  · have hγ := ((continuous_geodesic_from_reference g) 2 (by decide)).comp
       (f := fun p : (SmoothMetric B M × g.Sphere) × ℝ ↦ (p.1.1,p.2,p.1.2))
       (continuous_fst.fst.prodMk (continuous_snd.prodMk continuous_fst.snd))
     have hK := continuous_scalarCurvature_chartC2.comp
@@ -53,7 +57,7 @@ theorem continuous_normalIndex (hb : ContDiff ℝ 1 b) (hs : HasCompactSupport b
     Continuous (fun p : SmoothMetric B M × g.Sphere ↦ p.1.normalIndex (g.radial p.1 p.2) b) :=
   @Continuous.comp _ _ _ (@instTopologicalSpaceProd _ _ chartCInftyTopology _)
     (@instTopologicalSpaceProd _ _ chartC2Topology _) _ _ _
-    (g.continuous_normalIndex_C2 hb hs)
+    ((continuous_normalIndex_C2 g) hb hs)
     (@Continuous.prodMap _ _ _ _ chartC2Topology _ chartCInftyTopology _ _ _
       (continuous_id_of_le chartCInftyTopology_le_chartC2Topology) continuous_id)
 
@@ -63,9 +67,9 @@ theorem normalIndex_persists (z : g.Sphere)
     ∀ᶠ p : SmoothMetric B M × g.Sphere in 𝓝 (g,z),
       p.1.normalIndex (g.radial p.1 p.2) b < 0 := by
   let _ := chartC2Topology (I := IB) (M := M)
-  refine (g.continuous_normalIndex_C2 (hb.of_le (by simp)) hs).continuousAt.eventually
+  refine ((continuous_normalIndex_C2 g) (hb.of_le (by simp)) hs).continuousAt.eventually
     (gt_mem_nhds ?_)
   change g.normalIndex (g.radial g z) b < 0
   rwa [g.radial_self]
 
-end GrassmannianEquidistribution.SmoothMetric
+end GrassmannianYangyang.Library.Jacobi

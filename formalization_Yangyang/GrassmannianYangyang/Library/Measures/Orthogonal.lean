@@ -14,7 +14,9 @@ import TauCeti.Topology.VectorBundle.Section
 open Bundle Set TauCeti TauCeti.Manifold Filter
 open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
 
-namespace GrassmannianEquidistribution.SmoothMetric
+open GrassmannianEquidistribution GrassmannianEquidistribution.SmoothMetric
+
+namespace GrassmannianYangyang.Library.Measures
 
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
   {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
@@ -59,4 +61,4 @@ theorem continuous_orthogonalization {x : P → M} {g : P → SmoothMetric B M}
   have h1 : (g p).inner (x p) (u p) (u p) = 1 := hu1 p
   simp only [s, map_smul, map_sub, h1, smul_eq_mul, mul_one, c, sub_self, mul_zero]
 
-end GrassmannianEquidistribution.SmoothMetric
+end GrassmannianYangyang.Library.Measures

@@ -55,19 +55,19 @@ theorem orientationSheetLift
     (∀ (μ : ProbabilityMeasure (UnitSphere g)),
       μ ∈ admissible g → c.2.2.2.2.2 μ ∈ admissible c.2.2.1) ∧
     ((liouville c.2.2.1).map c.2.2.2.1 = liouville g) := by
-  refine ⟨fun μ f s hs ↦ GrassmannianEquidistribution.OrientationLift.lift_integral g μ f s hs,
+  refine ⟨fun μ f s hs ↦ GrassmannianYangyang.Library.Measures.lift_integral g μ f s hs,
     fun μ ↦ (GrassmannianYangyang.Library.Dynamics.sphereTwoSheeted g).map_lift μ,
-    GrassmannianEquidistribution.OrientationLift.area_mass g,
+    GrassmannianYangyang.Library.Measures.area_mass g,
     fun μ hbase ↦ ?_,
     GrassmannianYangyang.Library.Dynamics.sphereProjection_flow g,
-    GrassmannianEquidistribution.OrientationLift.sphereProjection_reverse g,
-    fun _ hμ ↦ GrassmannianEquidistribution.OrientationLift.lift_admissible g hμ,
-    GrassmannianEquidistribution.OrientationLift.map_liouville g⟩
+    GrassmannianYangyang.Library.Measures.sphereProjection_reverse g,
+    fun _ hμ ↦ GrassmannianYangyang.Library.Measures.lift_admissible g hμ,
+    GrassmannianYangyang.Library.Measures.map_liouville g⟩
   rw [(GrassmannianYangyang.Library.Dynamics.sphereTwoSheeted g).lift_natural
     (GrassmannianEquidistribution.OrientationLift.twoSheeted B M) μ
     (baseProjection (orientationCover g).2.2.1) (baseProjection g)
     (baseProjection (orientationCover g).2.2.1).continuous (baseProjection g).continuous
     (fun _ ↦ rfl) (fun _ ↦ rfl), hbase,
-    GrassmannianEquidistribution.OrientationLift.area_lift g]
+    GrassmannianYangyang.Library.Measures.area_lift g]
 
 end GrassmannianYangyang.Provider

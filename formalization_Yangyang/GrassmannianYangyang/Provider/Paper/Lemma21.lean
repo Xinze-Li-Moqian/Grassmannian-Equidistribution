@@ -59,7 +59,7 @@ theorem lemma21WeakLimitsClosedGraph
     fun g ↦ ⟨hgraph.2.1 g, ?_⟩,
     hgraph.1⟩
   change ((liouville g).map (radial g r)).map (radial r g) ∈ admissible g
-  rw [GrassmannianEquidistribution.SmoothMetric.radial_probability_inverse r g (liouville g)]
+  rw [GrassmannianYangyang.Library.Measures.radial_probability_inverse r g (liouville g)]
   exact liouvilleMemAdmissible g
 
 end GrassmannianYangyang.Provider

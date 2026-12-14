@@ -15,7 +15,9 @@ import GrassmannianYangyang.Library.Jacobi.ClosedGeodesics
 open Bundle Set TauCeti TauCeti.Manifold Filter
 open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
 
-namespace GrassmannianEquidistribution
+open GrassmannianEquidistribution GrassmannianEquidistribution.SmoothMetric
+
+namespace GrassmannianYangyang.Library.Jacobi
 
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
   {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
@@ -25,7 +27,6 @@ local notation "IB" => 𝓘(ℝ, B)
 open TopologicalSpace MeasureTheory BoundedContinuousFunction CovariantDerivative
 open scoped InnerProductSpace Distributions
 
-namespace SmoothMetric
 
 variable [T2Space M] [CompactSpace M] [Fact (Module.finrank ℝ B = 2)] (g : SmoothMetric B M)
 
@@ -40,7 +41,7 @@ theorem interior_conjugate_iff_negative_test (hm : External.MorseIndex B M)
     (UnitTangent.geodesic z).isGeodesicCurveOn
   have hvel (t : ℝ) : ‖curveVelocity IB γ t‖ = 1 := by
     have h := (g.flow t z).property
-    rw [g.flow_is_velocity] at h
+    rw [(flow_is_velocity g)] at h
     exact h
   obtain hd : Module.finrank ℝ B = 2 := Fact.out
   obtain ⟨P, hp, hpar, ho⟩ := parallel_tangent_frame hγ (hvel 0) hd
@@ -57,5 +58,4 @@ theorem interior_conjugate_iff_negative_test (hm : External.MorseIndex B M)
   exact (hm hd g γ hγ hvel a b hab P (fun i t _ ↦ hpar i t) (fun t _ ↦ ho t) C hc).trans
     (negative_segment_index_iff ⟨Ioo a b,isOpen_Ioo⟩ K)
 
-end SmoothMetric
-end GrassmannianEquidistribution
+end GrassmannianYangyang.Library.Jacobi

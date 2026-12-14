@@ -19,7 +19,9 @@ argument only needs the topology of uniform convergence in charts.
 open Bundle Set TauCeti TauCeti.Manifold Filter
 open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
 
-namespace GrassmannianEquidistribution.SmoothMetric
+open GrassmannianEquidistribution GrassmannianEquidistribution.SmoothMetric
+
+namespace GrassmannianYangyang.Library.Measures
 
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
   {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
@@ -50,7 +52,7 @@ theorem continuous_area (k : ℕ∞) :
   let _ := chartCkTopology (I := IB) (M := M) k
   refine continuous_iff_continuousAt.mpr fun g ↦
     FiniteMeasure.tendsto_iff_forall_integral_tendsto.mpr fun F ↦ ?_
-  exact (g.continuous_integral_area k (u := fun _ ↦ F)
+  exact ((continuous_integral_area g) k (u := fun _ ↦ F)
     (F.continuous.comp continuous_snd)).tendsto g
 
 variable (B M) in
@@ -59,4 +61,4 @@ theorem continuous_areaProbability [Nonempty M] :
   continuous_iff_continuousAt.mpr fun g ↦
     FiniteMeasure.tendsto_normalize_of_tendsto ((continuous_area B M ⊤).tendsto g) g.area_ne_zero
 
-end GrassmannianEquidistribution.SmoothMetric
+end GrassmannianYangyang.Library.Measures

@@ -20,14 +20,15 @@ open MeasureTheory Filter TopologicalSpace
 open Bundle Set TauCeti Module
 open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
 
-namespace GrassmannianEquidistribution
+open GrassmannianEquidistribution GrassmannianEquidistribution.SmoothMetric
+
+namespace GrassmannianYangyang.Library.Measures
 
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
   {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
   [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
   [MeasurableSpace M] [BorelSpace M] [Nonempty M]
 
-namespace SmoothMetric
 
 open ProbabilityTheory
 
@@ -66,7 +67,7 @@ theorem conditional_admissible (h : μ ∈ g.admissible) :
       (fiberKernel g.base μ x).map g.reverse = fiberKernel g.base μ x ∧
       ∀ᵐ z ∂fiberKernel g.base μ x, g.base z = x ∧ z ∈ (μ : Measure g.Sphere).support := by
   change IsAdmissible g.flow g.reverse g.base g.areaProbability μ at h
-  rw [← g.areaProbability_ae, ← h.areaProjection]
+  rw [← (areaProbability_ae g), ← h.areaProjection]
   have := fiberKernel_markov g.base μ
   have hp := g.base.continuous.measurable
   filter_upwards [fiberKernel_concentrated g.base μ hp,
@@ -77,5 +78,4 @@ theorem conditional_admissible (h : μ ∈ g.admissible) :
   exact ⟨inferInstance, hr, hx.and hs⟩
 
 
-end SmoothMetric
-end GrassmannianEquidistribution
+end GrassmannianYangyang.Library.Measures

@@ -18,7 +18,9 @@ component of the orthogonal frame space.
 open Bundle Set TauCeti TauCeti.Manifold Filter
 open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
 
-namespace GrassmannianEquidistribution.SmoothMetric
+open GrassmannianEquidistribution GrassmannianEquidistribution.SmoothMetric
+
+namespace GrassmannianYangyang.Library.Measures
 
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
   {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
@@ -69,4 +71,4 @@ theorem angular_frame_on_reference (g : SmoothMetric B M) (x : M)
       exact hn
     · exact congrArg r.normalizeVector heq
 
-end GrassmannianEquidistribution.SmoothMetric
+end GrassmannianYangyang.Library.Measures

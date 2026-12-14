@@ -15,6 +15,7 @@ import GrassmannianYangyang.Library.Measures.Disintegration
 open MeasureTheory ProbabilityTheory TopologicalSpace Module
 open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
 open scoped GrassmannianEquidistribution.SmoothMetric
+open scoped GrassmannianYangyang.Library.Measures
 
 namespace GrassmannianYangyang.Provider
 
@@ -41,10 +42,10 @@ theorem disintegrationAdmissible
         ∀ᵐ z ∂(κ x), baseProjection g z = x ∧ z ∈ (μ : Measure (UnitSphere g)).support) := by
   refine ⟨GrassmannianEquidistribution.fiberKernel (baseProjection g) μ,
     GrassmannianEquidistribution.fiberKernel_markov (baseProjection g) μ,
-    g.disintegrate_admissible hμ,
-    fun f hf ↦ g.integral_disintegrate_admissible hμ hf,
+    (GrassmannianYangyang.Library.Measures.disintegrate_admissible g) hμ,
+    fun f hf ↦ (GrassmannianYangyang.Library.Measures.integral_disintegrate_admissible g) hμ hf,
     ?_⟩
-  filter_upwards [g.conditional_admissible hμ] with x hx
+  filter_upwards [(GrassmannianYangyang.Library.Measures.conditional_admissible g) hμ] with x hx
   exact ⟨hx.2.1, hx.2.2⟩
 
 end GrassmannianYangyang.Provider

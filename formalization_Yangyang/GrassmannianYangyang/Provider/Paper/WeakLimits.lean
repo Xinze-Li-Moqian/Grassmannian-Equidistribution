@@ -42,8 +42,8 @@ theorem weakLimitsInvariant
   · exact FiniteMeasure.tendsto_map_of_tendsto_of_continuous _ _ hμ (baseProjection r).continuous
   · intro hf t
     have ht := GrassmannianEquidistribution.tendsto_finiteMeasure_map ha hμ
-      (f := fun b ↦ r.radialFlow b t)
-      (GrassmannianEquidistribution.SmoothMetric.continuous_radial_time r t)
+      (f := fun b ↦ (GrassmannianYangyang.Library.Measures.radialFlow r) b t)
+      (GrassmannianYangyang.Library.Measures.continuous_radial_time r t)
     exact tendsto_nhds_unique (ht.congr (hf t)) hμ
   · intro hr
     have ht := FiniteMeasure.tendsto_map_of_tendsto_of_continuous _ _ hμ (reversal r).continuous

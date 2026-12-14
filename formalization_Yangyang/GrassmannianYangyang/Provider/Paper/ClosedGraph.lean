@@ -32,12 +32,12 @@ theorem admissibleClosedGraph
       IsCompact {μ : ProbabilityMeasure (UnitSphere r) | μ.map (radial r g) ∈ admissible g}) ∧
     (∀ (g : SmoothMetric B M), IsCompact (admissible g)) := by
   have transport (g : SmoothMetric B M) (μ : ProbabilityMeasure (UnitSphere r)) :
-      μ.map (radial r g) ∈ admissible g ↔ μ ∈ r.referenceAdmissible g := by
-    refine ⟨fun h ↦ ?_, r.reference_to_admissible g⟩
-    have h' := r.admissible_to_reference g h
-    rwa [g.radial_probability_inverse r μ] at h'
-  refine ⟨?_, fun g ↦ ?_, fun g ↦ g.compact_admissible⟩
-  · simpa only [transport] using r.reference_closed_graph
-  · simpa only [transport, Set.ofPred_mem_eq] using r.compact_referenceAdmissible g
+      μ.map (radial r g) ∈ admissible g ↔ μ ∈ (GrassmannianYangyang.Library.Measures.referenceAdmissible r) g := by
+    refine ⟨fun h ↦ ?_, (GrassmannianYangyang.Library.Measures.reference_to_admissible r) g⟩
+    have h' := (GrassmannianYangyang.Library.Measures.admissible_to_reference r) g h
+    rwa [(GrassmannianYangyang.Library.Measures.radial_probability_inverse g) r μ] at h'
+  refine ⟨?_, fun g ↦ ?_, fun g ↦ (GrassmannianYangyang.Library.Measures.compact_admissible g)⟩
+  · simpa only [transport] using (GrassmannianYangyang.Library.Measures.reference_closed_graph r)
+  · simpa only [transport, Set.ofPred_mem_eq] using (GrassmannianYangyang.Library.Measures.compact_referenceAdmissible r) g
 
 end GrassmannianYangyang.Provider

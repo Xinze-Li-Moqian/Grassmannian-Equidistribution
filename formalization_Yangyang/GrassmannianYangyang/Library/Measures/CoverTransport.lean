@@ -14,7 +14,9 @@ import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Ang
 open Bundle Set TauCeti TauCeti.Manifold Module TopologicalSpace MeasureTheory
 open scoped ContDiff Manifold TauCeti.MetricCInfty
 
-namespace GrassmannianEquidistribution.OrientationLift
+open GrassmannianEquidistribution GrassmannianEquidistribution.OrientationLift
+
+namespace GrassmannianYangyang.Library.Measures
 
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
   [FiniteDimensional ℝ B] {M : Type*} [TopologicalSpace M]
@@ -22,7 +24,7 @@ variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
 
 local notation "IB" => 𝓘(ℝ, B)
 local notation "Mc" => OrientationCover IB M
-open SmoothMetric
+open GrassmannianEquidistribution.SmoothMetric
 open GrassmannianYangyang.Library.Dynamics
 
 variable (g : SmoothMetric B M)
@@ -120,4 +122,4 @@ theorem uniqueness_descends (hu : (gu).admissible = {(gu).liouville}) :
     apply map_admissible
     simp [hu]
 
-end GrassmannianEquidistribution.OrientationLift
+end GrassmannianYangyang.Library.Measures

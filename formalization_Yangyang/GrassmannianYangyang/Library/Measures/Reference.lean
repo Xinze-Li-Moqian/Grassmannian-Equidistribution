@@ -22,19 +22,20 @@ open MeasureTheory Filter TopologicalSpace
 open Bundle Set TauCeti Module
 open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
 
-namespace GrassmannianEquidistribution
+open GrassmannianEquidistribution GrassmannianEquidistribution.SmoothMetric
+
+namespace GrassmannianYangyang.Library.Measures
 
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
   {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
   [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
   [MeasurableSpace M] [BorelSpace M] [Nonempty M]
 
-namespace SmoothMetric
 
 variable (r g : SmoothMetric B M)
 
 def referenceAdmissible : Set (ProbabilityMeasure r.Sphere) :=
-  admissibleProbabilities (r.radialFlow g) r.reverse r.base g.areaProbability
+  admissibleProbabilities ((radialFlow r) g) r.reverse r.base g.areaProbability
 
 omit [CompactSpace M] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M]
     [BorelSpace M] [Nonempty M] in
@@ -45,12 +46,12 @@ theorem radial_probability_inverse (μ : ProbabilityMeasure g.Sphere) :
 
 omit [SecondCountableTopology M] in
 theorem admissible_to_reference {μ : ProbabilityMeasure g.Sphere} (hμ : μ ∈ g.admissible) :
-    μ.map (g.radial r) ∈ r.referenceAdmissible g := by
+    μ.map (g.radial r) ∈ (referenceAdmissible r) g := by
   change IsAdmissible g.flow g.reverse g.base g.areaProbability μ at hμ
-  have transported := hμ.push (ψ := r.radialFlow g) (S := r.reverse) (ρ := r.base)
+  have transported := hμ.push (ψ := (radialFlow r) g) (S := r.reverse) (ρ := r.base)
     (g.radial r).continuous continuous_id
     (fun t z ↦ by
-      rw [r.radialFlow_apply, show r.radial g (g.radial r z) = z from g.radialMap_inverse r z])
+      rw [(radialFlow_apply r), show r.radial g (g.radial r z) = z from g.radialMap_inverse r z])
     (g.radial_reverse r) (fun _ ↦ rfl)
   rw [show g.areaProbability.map id = g.areaProbability from
     ProbabilityMeasure.toMeasure_injective Measure.map_id] at transported
@@ -58,11 +59,11 @@ theorem admissible_to_reference {μ : ProbabilityMeasure g.Sphere} (hμ : μ ∈
 
 omit [SecondCountableTopology M] in
 theorem reference_to_admissible {μ : ProbabilityMeasure r.Sphere}
-    (hμ : μ ∈ r.referenceAdmissible g) : μ.map (r.radial g) ∈ g.admissible := by
-  change IsAdmissible (r.radialFlow g) r.reverse r.base g.areaProbability μ at hμ
+    (hμ : μ ∈ (referenceAdmissible r) g) : μ.map (r.radial g) ∈ g.admissible := by
+  change IsAdmissible ((radialFlow r) g) r.reverse r.base g.areaProbability μ at hμ
   have transported := hμ.push (ψ := g.flow) (S := g.reverse) (ρ := g.base)
     (r.radial g).continuous continuous_id
-    (fun t z ↦ by rw [r.radialFlow_apply]; exact g.radialMap_inverse r _)
+    (fun t z ↦ by rw [(radialFlow_apply r)]; exact g.radialMap_inverse r _)
     (r.radial_reverse g) (fun _ ↦ rfl)
   rw [show g.areaProbability.map id = g.areaProbability from
     ProbabilityMeasure.toMeasure_injective Measure.map_id] at transported
@@ -70,33 +71,32 @@ theorem reference_to_admissible {μ : ProbabilityMeasure r.Sphere}
 
 omit [SecondCountableTopology M] in
 theorem referenceAdmissible_eq_image :
-    r.referenceAdmissible g = (fun μ : ProbabilityMeasure g.Sphere ↦ μ.map (g.radial r)) ''
+    (referenceAdmissible r) g = (fun μ : ProbabilityMeasure g.Sphere ↦ μ.map (g.radial r)) ''
       g.admissible :=
-  Set.ext fun μ ↦ ⟨fun h ↦ ⟨_, r.reference_to_admissible g h, g.radial_probability_inverse r μ⟩,
-    by rintro ⟨ν, hν, rfl⟩; exact r.admissible_to_reference g hν⟩
+  Set.ext fun μ ↦ ⟨fun h ↦ ⟨_, (reference_to_admissible r) g h, (radial_probability_inverse g) r μ⟩,
+    by rintro ⟨ν, hν, rfl⟩; exact (admissible_to_reference r) g hν⟩
 
 theorem uniqueness_radial_iff [Fact (finrank ℝ B = 2)] :
-    r.referenceAdmissible g = {g.liouville.map (g.radial r)} ↔ g.admissible = {g.liouville} := by
+    (referenceAdmissible r) g = {g.liouville.map (g.radial r)} ↔ g.admissible = {g.liouville} := by
   let F := fun μ : ProbabilityMeasure g.Sphere ↦ μ.map (g.radial r)
   have hi : Function.Injective F :=
     Function.LeftInverse.injective (f := F) (g := fun μ : ProbabilityMeasure r.Sphere ↦
       μ.map (r.radial g))
-      (r.radial_probability_inverse g)
+      ((radial_probability_inverse r) g)
   rw [referenceAdmissible_eq_image]
   simpa only [Set.image_singleton] using
     (Set.image_injective.mpr hi).eq_iff (a := g.admissible) (b := {g.liouville})
 
 theorem reference_closed_graph :
     IsClosed {p : SmoothMetric B M × ProbabilityMeasure r.Sphere |
-      p.2 ∈ r.referenceAdmissible p.1} :=
-  admissible_closed_graph (φ := r.radialFlow) r.continuous_radial_time
+      p.2 ∈ (referenceAdmissible r) p.1} :=
+  admissible_closed_graph (φ := (radialFlow r)) (continuous_radial_time r)
     (continuous_areaProbability B M) r.reverse r.base
 
 theorem compact_admissible : IsCompact g.admissible :=
   isCompact_admissible g.flow g.reverse g.base g.areaProbability
 
-theorem compact_referenceAdmissible : IsCompact (r.referenceAdmissible g) :=
-  isCompact_admissible (r.radialFlow g) r.reverse r.base g.areaProbability
+theorem compact_referenceAdmissible : IsCompact ((referenceAdmissible r) g) :=
+  isCompact_admissible ((radialFlow r) g) r.reverse r.base g.areaProbability
 
-end SmoothMetric
-end GrassmannianEquidistribution
+end GrassmannianYangyang.Library.Measures

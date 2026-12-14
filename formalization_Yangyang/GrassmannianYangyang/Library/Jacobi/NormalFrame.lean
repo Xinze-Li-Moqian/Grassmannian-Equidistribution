@@ -19,7 +19,9 @@ tangential component is nonnegative.
 open Bundle Set TauCeti TauCeti.Manifold Filter
 open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
 
-namespace GrassmannianEquidistribution
+open GrassmannianEquidistribution
+
+namespace GrassmannianYangyang.Library.Jacobi
 
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
   {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
@@ -63,4 +65,4 @@ theorem normal_curvature_matrix (hd : Module.finrank ℝ B = 2) (g : SmoothMetri
   fin_cases i <;> fin_cases j <;>
     simp [ho, he.norm_eq_one, real_inner_smul_left, g.scalarCurvature_def]
 
-end GrassmannianEquidistribution
+end GrassmannianYangyang.Library.Jacobi

@@ -13,7 +13,9 @@ import Mathlib.Algebra.GroupWithZero.Units.Fintype
 open Bundle Set TauCeti TauCeti.Manifold Module TopologicalSpace MeasureTheory
 open scoped ContDiff Manifold TauCeti.MetricCInfty
 
-namespace GrassmannianEquidistribution.OrientationLift
+open GrassmannianEquidistribution GrassmannianEquidistribution.OrientationLift
+
+namespace GrassmannianYangyang.Library.Measures
 
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
   [FiniteDimensional ℝ B] {M : Type*} [TopologicalSpace M]
@@ -86,4 +88,4 @@ theorem area_lift :
     FiniteMeasure.toMeasure_normalize_eq_of_ne_zero _ (gu).area_ne_zero,
     Measure.map_smul _ (deck B M).continuous.measurable.aemeasurable, deck_area]
 
-end GrassmannianEquidistribution.OrientationLift
+end GrassmannianYangyang.Library.Measures
