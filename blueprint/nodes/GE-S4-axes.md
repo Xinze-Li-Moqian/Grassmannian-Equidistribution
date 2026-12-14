@@ -5,7 +5,7 @@ status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:31-51"
 package: currents
 statement_inputs: [GE-D4-curve, GE-D2-cover, GE-D1-metric, GE-D1-orbit, GE-D1-sphere]
-proof_inputs: [GE-S4-hyp, GE-S4-diskGeometry]
+proof_inputs: [GE-S4-diskGeometry]
 owner: unassigned
 interface_version: 1
 difficulty: hard
