@@ -29,8 +29,10 @@ variable {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDim
 
 /-- `compCLMOfOpenPartialHomeomorph` along `OpenPartialHomeomorph.refl E` equals `restrictCLM`. -/
 private theorem compCLM_refl_eq_restrict {U Ω : Opens E} (_hU : U ≤ Ω)
-    (he : ContDiffOn ℝ (⊤ : ℕ∞) (OpenPartialHomeomorph.refl E) (OpenPartialHomeomorph.refl E).source)
-    (he' : ContDiffOn ℝ (⊤ : ℕ∞) (OpenPartialHomeomorph.refl E).symm (OpenPartialHomeomorph.refl E).target)
+    (he : ContDiffOn ℝ (⊤ : ℕ∞) (OpenPartialHomeomorph.refl E)
+      (OpenPartialHomeomorph.refl E).source)
+    (he' : ContDiffOn ℝ (⊤ : ℕ∞) (OpenPartialHomeomorph.refl E).symm
+      (OpenPartialHomeomorph.refl E).target)
     (hUs : (U : Set E) ⊆ (OpenPartialHomeomorph.refl E).source)
     (hUΩ : MapsTo (OpenPartialHomeomorph.refl E) U Ω)
     (T : 𝓓'(Ω, ℂ)) :
@@ -121,8 +123,9 @@ private theorem phaseIntegral_id_smul_bound [MeasurableSpace E] [BorelSpace E]
       simpa [norm_iteratedFDeriv_zero] using hψ_deriv 0 (Nat.zero_le q) x) ζ η
     refine hle.trans ?_
     have hbase : 1 ≤ 2 * (1 + max 1 (2 / c) * (2 * max 1 (2 / c))) * R := by
-      have : 1 ≤ 2 * (1 + max 1 (2 / c) * (2 * max 1 (2 / c))) := by nlinarith [le_max_left (1 : ℝ) (2 / c)]
-      exact one_le_mul_of_one_le_of_one_le this hR
+      have h1 : 1 ≤ 2 * (1 + max 1 (2 / c) * (2 * max 1 (2 / c))) := by
+        nlinarith [le_max_left (1 : ℝ) (2 / c)]
+      exact one_le_mul_of_one_le_of_one_le h1 hR
     exact le_mul_of_one_le_right (mul_nonneg (by positivity) measureReal_nonneg)
       (one_le_pow₀ hbase)
   · have hpos : 0 < ‖ζ - η‖ := norm_pos_iff.mpr hdiff
@@ -136,11 +139,13 @@ private theorem phaseIntegral_id_smul_bound [MeasurableSpace E] [BorelSpace E]
       rw [div_le_div_iff₀ hpos hc]
       have hpair_le : ‖(ζ, η)‖ ≤ ‖η‖ + ‖ζ‖ := by
         rw [Prod.norm_def]
-        exact max_le (le_add_of_nonneg_left (norm_nonneg η)) (le_add_of_nonneg_right (norm_nonneg ζ))
+        exact max_le (le_add_of_nonneg_left (norm_nonneg η))
+          (le_add_of_nonneg_right (norm_nonneg ζ))
       nlinarith [norm_nonneg η, norm_nonneg ζ]
     have hg_nonneg : 0 ≤ g_val := by positivity
     have hslope (x : E) : phaseSlope id v (x, ζ, η) * g x = ‖(ζ, η)‖ := by
-      simp only [phaseSlope, fderiv_id, ContinuousLinearMap.id_apply, ← inner_sub_right, v, g, g_val]
+      simp only [phaseSlope, fderiv_id, ContinuousLinearMap.id_apply, ← inner_sub_right, v, g,
+        g_val]
       rw [inner_smul_left, RCLike.conj_to_real, real_inner_self_eq_norm_sq, sq]
       field_simp [hpos.ne']
     have hq_g : 2 * max 1 (2 / c) * q ≤ R := by
@@ -156,6 +161,30 @@ private theorem phaseIntegral_id_smul_bound [MeasurableSpace E] [BorelSpace E]
       rwa [abs_of_nonneg hg_nonneg]
     | succ k =>
       simp only [iteratedFDeriv_const_of_ne (Nat.succ_ne_zero k), Pi.zero_apply, norm_zero]
+      positivity
+
+/-- Uniform bound on `phaseIntegral id (a • φ)` from pointwise bounds on `a` and `φ`. -/
+private theorem phaseIntegral_id_smul_unif_bound [MeasurableSpace E] [BorelSpace E]
+    {V : Opens E} {a : E → ℝ} (ha : ContDiffOn ℝ ∞ a V)
+    {K : Compacts E} (hKV : (K : Set E) ⊆ V) {Ca M₀ : ℝ} (hCa : 1 ≤ Ca)
+    (hVa : ∀ x ∈ V, ∀ j : ℕ, ‖iteratedFDeriv ℝ j a x‖ ≤ Ca * Ca ^ j * j.factorial)
+    {φ : 𝓓(V, ℂ)} (hφK : tsupport φ ⊆ K) (hM₀ : 0 ≤ M₀)
+    (hφ0 : ∀ x, ‖iteratedFDeriv ℝ 0 (φ : E → ℂ) x‖ ≤ M₀) (ζ η : E) :
+    ‖phaseIntegral id (TestFunction.smulLeftCLMOfContDiffOn ha φ) ζ η‖ ≤
+      (Ca * M₀) * volume.real (K : Set E) := by
+  refine phaseIntegral_le id (K := K) ?_ (fun x ↦ ?_) ζ η
+  · refine Subset.trans ?_ hφK
+    have hψ_eq : (TestFunction.smulLeftCLMOfContDiffOn ha φ : E → ℂ) = fun y ↦ a y • φ y := by
+      ext y; exact TestFunction.smulLeftCLMOfContDiffOn_apply ha φ y
+    rw [hψ_eq]
+    exact tsupport_smul_subset_right (f := a) (g := (φ : E → ℂ))
+  · by_cases hx : x ∈ V
+    · rw [TestFunction.smulLeftCLMOfContDiffOn_apply, norm_smul]
+      have ha0 : ‖a x‖ ≤ Ca := by simpa [norm_iteratedFDeriv_zero] using hVa x hx 0
+      have hφx : ‖φ x‖ ≤ M₀ := by simpa [norm_iteratedFDeriv_zero] using hφ0 x
+      exact mul_le_mul ha0 hφx (norm_nonneg _) (zero_le_one.trans hCa)
+    · have h0 : φ x = 0 := image_eq_zero_of_notMem_tsupport (fun h ↦ hx (hKV (hφK h)))
+      rw [TestFunction.smulLeftCLMOfContDiffOn_apply, h0, smul_zero, norm_zero]
       positivity
 
 /-- Multiplying a distribution by a smooth function that is real-analytic at `p` preserves
@@ -196,64 +225,38 @@ theorem isAnalyticDirection_smulLeft [MeasurableSpace E] [BorelSpace E]
   have hVs_id : (V : Set E) ⊆ (OpenPartialHomeomorph.refl E).source := subset_univ _
   have hVΩ_id : MapsTo (OpenPartialHomeomorph.refl E) V Ω := fun _ hx ↦ hVΩ hx
   obtain ⟨ι, w, κ, hw, hex⟩ := exists_lattice_expansion (e := OpenPartialHomeomorph.refl E)
-    (he := he_id) (he' := he'_id) (hU := hVs_id) (hUΩ := hVΩ_id)
-    χ hVχ
+    (he := he_id) (he' := he'_id) (hU := hVs_id) (hUΩ := hVΩ_id) χ hVχ
   obtain ⟨s, hsK, hsw⟩ := exists_weighted_cutoffs (Ω := V) hpV (V.isOpen.mem_nhds hpV)
   let ψ (N : ℕ) : 𝓓(V, ℂ) := TestFunction.smulLeftCLMOfContDiffOn (ha.mono hVΩ) (s.φ N)
-  -- Uniform bound on `phaseIntegral id (ψ N)`
   obtain ⟨M₀, hM₀, hM₀_b⟩ := s.bounded 0
-  have hm_unif : ∀ (N : ℕ) (ζ η : E),
-      ‖phaseIntegral id (ψ N) ζ η‖ ≤ (Ca * M₀) * volume.real (s.K : Set E) := by
-    intro N ζ η
-    refine phaseIntegral_le id (K := s.K) ?_ (fun x ↦ ?_) ζ η
-    · refine Subset.trans ?_ (s.support N)
-      have hψ_eq : (ψ N : E → ℂ) = fun y ↦ a y • s.φ N y := by
-        ext y; exact TestFunction.smulLeftCLMOfContDiffOn_apply (ha.mono hVΩ) (s.φ N) y
-      rw [hψ_eq]
-      exact tsupport_smul_subset_right (f := a) (g := (s.φ N : E → ℂ))
-    · by_cases hx : x ∈ V
-      · rw [TestFunction.smulLeftCLMOfContDiffOn_apply, norm_smul]
-        have ha0 : ‖a x‖ ≤ Ca := by
-          simpa [norm_iteratedFDeriv_zero] using hVa x hx 0
-        have hφ0 : ‖s.φ N x‖ ≤ M₀ := by
-          simpa [norm_iteratedFDeriv_zero] using hM₀_b N 0 le_rfl x
-        exact mul_le_mul ha0 hφ0 (norm_nonneg _) (zero_le_one.trans hCa)
-      · have h0 : s.φ N x = 0 :=
-          image_eq_zero_of_notMem_tsupport (fun h ↦ hx (hsK (s.support N h)))
-        rw [TestFunction.smulLeftCLMOfContDiffOn_apply, h0, smul_zero, norm_zero]
-        positivity
-  -- Off-cone bound on `phaseIntegral id (ψ N)`
+  have hm_unif (N : ℕ) (ζ η : E) :
+      ‖phaseIntegral id (ψ N) ζ η‖ ≤ (Ca * M₀) * volume.real (s.K : Set E) :=
+    phaseIntegral_id_smul_unif_bound (ha.mono hVΩ) hsK hCa hVa (s.support N) hM₀
+      (hM₀_b N 0 le_rfl) ζ η
   let Cmax := max Ca (max 1 (2 / c))
-  have hCmax : 0 ≤ Cmax := by positivity
-  obtain ⟨D₀, hD₀, hD₀_s⟩ := CutoffSequence.Weighted.scaled hsw hCmax (q + k)
+  obtain ⟨D₀, hD₀, hD₀_s⟩ := CutoffSequence.Weighted.scaled hsw (by positivity : 0 ≤ Cmax) (q + k)
   let P₀ := 2 * (1 + max 1 (2 / c) * (2 * max 1 (2 / c))) * D₀
   obtain ⟨B, hB, hB_shift⟩ := analytic_growth_shift (q + k)
     (mul_nonneg (by positivity : 0 ≤ 2 * Ca * D₀)
       (measureReal_nonneg (μ := volume) (s := (s.K : Set E)))) (by positivity : 0 ≤ P₀)
-  have hphase_sep : ∀ N : ℕ, 1 ≤ N → ∀ η ∈ Γ', ∀ ζ : E,
-      (ζ ∉ Γ ∨ ‖ζ‖ < c * ‖η‖) →
+  have hphase_sep : ∀ N : ℕ, 1 ≤ N → ∀ η ∈ Γ', ∀ ζ : E, (ζ ∉ Γ ∨ ‖ζ‖ < c * ‖η‖) →
       (1 + ‖(ζ, η)‖) ^ (N + (q + k)) * ‖phaseIntegral id (ψ N) ζ η‖ ≤ B * (B * N) ^ N := by
     intro N hN η hη ζ hζ
-    have hsep' : c * (‖η‖ + ‖ζ‖) ≤ ‖ζ - η‖ := by
-      simpa using hsep η hη ζ hζ
-    have hDN : 1 ≤ D₀ * N :=
-      one_le_mul_of_one_le_of_one_le hD₀ (by exact_mod_cast hN)
+    have hDN : 1 ≤ D₀ * N := one_le_mul_of_one_le_of_one_le hD₀ (by exact_mod_cast hN)
     have hbd := phaseIntegral_id_smul_bound (ha.mono hVΩ) hsK hCa hVa (s.support N) hc₀
-      (zero_le_one.trans hD₀) hDN (hD₀_s N hN).1 (hD₀_s N hN).2 hsep'
+      (zero_le_one.trans hD₀) hDN (hD₀_s N hN).1 (hD₀_s N hN).2 (by simpa using hsep η hη ζ hζ)
     refine hbd.trans (le_trans ?_ (hB_shift N hN))
     have hmul_eq : 2 * (1 + max 1 (2 / c) * (2 * max 1 (2 / c))) * (D₀ * N) = P₀ * N := by
       simp only [P₀]; ring
     rw [hmul_eq]
     have hN_le : (N : ℝ) ≤ (N : ℝ) + (q + k : ℕ) := le_add_of_nonneg_right (Nat.cast_nonneg _)
     gcongr
-  -- Combine via `conic_product_estimate` and `analytic_bound_of_hasSum`
   let afn := fun (N : ℕ) ↦ phaseIntegral id (ψ N)
   let bfn := fun (N : ℕ) ↦ (v (N + q)).localFourier χ
   obtain ⟨D, hD, hD_est⟩ := conic_product_estimate (a := afn) (b := bfn) (Γ := Γ) (Γ' := Γ')
     (q := q) hc₀ hA (zero_le_one.trans hB)
     (mul_nonneg (by positivity : 0 ≤ Ca * M₀) measureReal_nonneg)
-    (zero_le_one.trans hF)
-    (fun N ↦ hb (N + q)) hm_unif hd hphase_sep
+    (zero_le_one.trans hF) (fun N ↦ hb (N + q)) hm_unif hd hphase_sep
   have hsum (N : ℕ) (_ : 1 ≤ N) (η : E) (_ : η ∈ Γ') :
       HasSum (fun i ↦ (κ * afn N (w i) η) • bfn N (w i))
         ((restrictCLM T : 𝓓'(V, ℂ)).localFourier (s.φ N) η) := by
@@ -264,11 +267,11 @@ theorem isAnalyticDirection_smulLeft [MeasurableSpace E] [BorelSpace E]
       rw [restrictCLM_smulLeftCLMOfContDiffOn hVΩ ha u, localFourier_smulLeftCLMOfContDiffOn]
     rwa [hloc]
   obtain ⟨C, hC, hfinal⟩ := analytic_bound_of_hasSum w hw hD hD_est hsum
-  have hcutV : HasAnalyticCutoffs (restrictCLM T : 𝓓'(V, ℂ)) p ξ :=
-    hasAnalyticCutoffs_of_localFourier s ho' hξ' hc' hC hfinal
-  exact (hcutV.of_restrict hVΩ).isAnalyticDirection hp
+  exact ((hasAnalyticCutoffs_of_localFourier s ho' hξ' hc' hC hfinal).of_restrict
+    hVΩ).isAnalyticDirection hp
 
-/-- Multiplying by a nowhere-vanishing real-analytic function leaves `analyticWaveFront` unchanged. -/
+/-- Multiplying by a nowhere-vanishing real-analytic function leaves `analyticWaveFront`
+unchanged. -/
 theorem analyticWaveFront_smulLeft_eq [MeasurableSpace E] [BorelSpace E]
     {Ω : Opens E} (u : 𝓓'(Ω, ℂ)) {a : E → ℝ}
     (ha_an : AnalyticOnNhd ℝ a Ω) (ha_ne : ∀ x ∈ Ω, a x ≠ 0) :

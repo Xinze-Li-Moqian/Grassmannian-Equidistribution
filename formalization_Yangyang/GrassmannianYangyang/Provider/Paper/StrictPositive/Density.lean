@@ -75,7 +75,10 @@ private theorem exists_orthogonal_frame_change
       ring
     ext i j
     fin_cases i <;> fin_cases j <;>
-      simp [Matrix.mul_apply, Fin.sum_univ_two, R]
+      simp only [Matrix.mul_apply, Matrix.transpose_apply, Fin.sum_univ_two, R, Matrix.of_apply,
+        Matrix.cons_val', Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.one_apply_eq,
+        Matrix.one_apply_ne, ne_eq, Fin.isValue, Fin.zero_eta, Fin.mk_one, zero_ne_one,
+        one_ne_zero, not_false_eq_true]
     · rw [← hinner 0 0, real_inner_self_eq_norm_sq, (d.ortho _ hpd).1 0, one_pow]
     · rw [← hinner 0 1, (d.ortho _ hpd).2 (show (0 : Fin 2) ≠ 1 by decide)]
     · rw [← hinner 1 0, (d.ortho _ hpd).2 (show (1 : Fin 2) ≠ 0 by decide)]
@@ -136,21 +139,29 @@ private theorem div_det_identities_2d {B : Type*} [NormedAddCommGroup B] [InnerP
     have ht := congrArg r1 h.torsion
     simp only [lieBracket, map_sub, map_add, map_smul, smul_eq_mul] at ht
     exact ht
-  have hba0 : r0 (fderiv ℝ b x (a x)) = r0 (a x) * r0 (fderiv ℝ b x (bB 0)) + r1 (a x) * r0 (fderiv ℝ b x (bB 1)) := by
+  have hba0 : r0 (fderiv ℝ b x (a x)) =
+      r0 (a x) * r0 (fderiv ℝ b x (bB 0)) + r1 (a x) * r0 (fderiv ℝ b x (bB 1)) := by
     rw [hlin (fderiv ℝ b x) (a x)]; simp only [map_add, map_smul, smul_eq_mul]
-  have hba1 : r1 (fderiv ℝ b x (a x)) = r0 (a x) * r1 (fderiv ℝ b x (bB 0)) + r1 (a x) * r1 (fderiv ℝ b x (bB 1)) := by
+  have hba1 : r1 (fderiv ℝ b x (a x)) =
+      r0 (a x) * r1 (fderiv ℝ b x (bB 0)) + r1 (a x) * r1 (fderiv ℝ b x (bB 1)) := by
     rw [hlin (fderiv ℝ b x) (a x)]; simp only [map_add, map_smul, smul_eq_mul]
-  have hab0 : r0 (fderiv ℝ a x (b x)) = r0 (b x) * r0 (fderiv ℝ a x (bB 0)) + r1 (b x) * r0 (fderiv ℝ a x (bB 1)) := by
+  have hab0 : r0 (fderiv ℝ a x (b x)) =
+      r0 (b x) * r0 (fderiv ℝ a x (bB 0)) + r1 (b x) * r0 (fderiv ℝ a x (bB 1)) := by
     rw [hlin (fderiv ℝ a x) (b x)]; simp only [map_add, map_smul, smul_eq_mul]
-  have hab1 : r1 (fderiv ℝ a x (b x)) = r0 (b x) * r1 (fderiv ℝ a x (bB 0)) + r1 (b x) * r1 (fderiv ℝ a x (bB 1)) := by
+  have hab1 : r1 (fderiv ℝ a x (b x)) =
+      r0 (b x) * r1 (fderiv ℝ a x (bB 0)) + r1 (b x) * r1 (fderiv ℝ a x (bB 1)) := by
     rw [hlin (fderiv ℝ a x) (b x)]; simp only [map_add, map_smul, smul_eq_mul]
-  have haa0 : r0 (fderiv ℝ a x (a x)) = r0 (a x) * r0 (fderiv ℝ a x (bB 0)) + r1 (a x) * r0 (fderiv ℝ a x (bB 1)) := by
+  have haa0 : r0 (fderiv ℝ a x (a x)) =
+      r0 (a x) * r0 (fderiv ℝ a x (bB 0)) + r1 (a x) * r0 (fderiv ℝ a x (bB 1)) := by
     rw [hlin (fderiv ℝ a x) (a x)]; simp only [map_add, map_smul, smul_eq_mul]
-  have haa1 : r1 (fderiv ℝ a x (a x)) = r0 (a x) * r1 (fderiv ℝ a x (bB 0)) + r1 (a x) * r1 (fderiv ℝ a x (bB 1)) := by
+  have haa1 : r1 (fderiv ℝ a x (a x)) =
+      r0 (a x) * r1 (fderiv ℝ a x (bB 0)) + r1 (a x) * r1 (fderiv ℝ a x (bB 1)) := by
     rw [hlin (fderiv ℝ a x) (a x)]; simp only [map_add, map_smul, smul_eq_mul]
-  have hbb0 : r0 (fderiv ℝ b x (b x)) = r0 (b x) * r0 (fderiv ℝ b x (bB 0)) + r1 (b x) * r0 (fderiv ℝ b x (bB 1)) := by
+  have hbb0 : r0 (fderiv ℝ b x (b x)) =
+      r0 (b x) * r0 (fderiv ℝ b x (bB 0)) + r1 (b x) * r0 (fderiv ℝ b x (bB 1)) := by
     rw [hlin (fderiv ℝ b x) (b x)]; simp only [map_add, map_smul, smul_eq_mul]
-  have hbb1 : r1 (fderiv ℝ b x (b x)) = r0 (b x) * r1 (fderiv ℝ b x (bB 0)) + r1 (b x) * r1 (fderiv ℝ b x (bB 1)) := by
+  have hbb1 : r1 (fderiv ℝ b x (b x)) =
+      r0 (b x) * r1 (fderiv ℝ b x (bB 0)) + r1 (b x) * r1 (fderiv ℝ b x (bB 1)) := by
     rw [hlin (fderiv ℝ b x) (b x)]; simp only [map_add, map_smul, smul_eq_mul]
   constructor
   · rw [Fin.sum_univ_two, hfΔ (a x)]
@@ -214,7 +225,8 @@ def baseBasis (B : Type*) [NormedAddCommGroup B] [InnerProductSpace ℝ B]
 
 /-- Fixed orthonormal basis of the 3-dimensional angular-chart model space `WithLp 2 (B × ℝ)`. -/
 def chartBasis (B : Type*) [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-    [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)] : OrthonormalBasis (Fin 3) ℝ (WithLp 2 (B × ℝ)) :=
+    [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)] :
+    OrthonormalBasis (Fin 3) ℝ (WithLp 2 (B × ℝ)) :=
   OrthonormalBasis.mkOfOrthogonalEqBot
     (v := ![WithLp.toLp 2 (baseBasis B 0, (0 : ℝ)),
             WithLp.toLp 2 (baseBasis B 1, (0 : ℝ)),
@@ -249,19 +261,22 @@ def chartBasis (B : Type*) [NormedAddCommGroup B] [InnerProductSpace ℝ B]
 @[simp] theorem chartBasis_zero (B : Type*) [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)] :
     chartBasis B 0 =
-      (ContinuousLinearEquiv.symm (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ)) (baseBasis B 0, (0 : ℝ)) := by
+      (ContinuousLinearEquiv.symm (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ))
+        (baseBasis B 0, (0 : ℝ)) := by
   simp [chartBasis]
 /-- Second base basis vector of `chartBasis B`. -/
 @[simp] theorem chartBasis_one (B : Type*) [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)] :
     chartBasis B 1 =
-      (ContinuousLinearEquiv.symm (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ)) (baseBasis B 1, (0 : ℝ)) := by
+      (ContinuousLinearEquiv.symm (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ))
+        (baseBasis B 1, (0 : ℝ)) := by
   simp [chartBasis]
 /-- Angular basis vector `L (0, 1)` of `chartBasis B`. -/
 @[simp] theorem chartBasis_two (B : Type*) [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)] :
     chartBasis B 2 =
-      (ContinuousLinearEquiv.symm (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ)) ((0 : B), (1 : ℝ)) := by
+      (ContinuousLinearEquiv.symm (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ))
+        ((0 : B), (1 : ℝ)) := by
   simp [chartBasis]
 
 end BasisDefs
@@ -320,7 +335,10 @@ theorem frameDet_ne_zero (c : AngularFrame o ω) {w : E} (hw : w ∈ c.target L)
         ⟪baseBasis B k, v0⟫ * r + ⟪baseBasis B k, v1⟫ * s = ⟪baseBasis B k, u⟫ := by
       rw [hu, inner_add_right, inner_smul_right, inner_smul_right]; ring
     fin_cases i <;> fin_cases j <;>
-      simp [Mmat, Nmat, Matrix.mul_apply, Fin.sum_univ_two]
+      simp only [Mmat, Nmat, Matrix.mul_apply, Fin.sum_univ_two, Matrix.of_apply,
+        Matrix.cons_val', Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.one_apply_eq,
+        Matrix.one_apply_ne, ne_eq, Fin.isValue, Fin.zero_eta, Fin.mk_one, zero_ne_one,
+        one_ne_zero, not_false_eq_true]
     · rw [heq _ r0 s0 hr0 0, real_inner_self_eq_norm_sq, (baseBasis B).orthonormal.1 0, one_pow]
     · rw [heq _ r1 s1 hr1 0, (baseBasis B).orthonormal.2 (show (0 : Fin 2) ≠ 1 by decide)]
     · rw [heq _ r0 s0 hr0 1, (baseBasis B).orthonormal.2 (show (1 : Fin 2) ≠ 0 by decide)]
@@ -335,7 +353,7 @@ theorem frameDensity_pos (c : AngularFrame o ω) {w : E} (hw : w ∈ c.target L)
   inv_pos.mpr (abs_pos.mpr (frameDet_ne_zero o c hw))
 
 omit [T2Space M] [IsContMDiffRiemannianBundle 𝓘(ℝ, B) ω B (fun x : M ↦ TangentSpace 𝓘(ℝ, B) x)] in
-/-- The frame determinant `frameDet o c` is real-analytic at the base coordinate of any chart point. -/
+/-- `frameDet o c` is real-analytic at the base coordinate of any chart point. -/
 theorem analyticAt_frameDet (c : AngularFrame o ω) {w : E} (hw : w ∈ c.target L) :
     AnalyticAt ℝ (frameDet o c) (baseCoord L w) := by
   let f := (chartAt B c.center).symm
@@ -377,20 +395,25 @@ theorem analyticOnNhd_inv_frameDensity (c : AngularFrame o ω) :
     AnalyticOnNhd ℝ (fun w ↦ (frameDensity o c w)⁻¹) (c.target L) :=
   fun w hw ↦ (analyticOnNhd_frameDensity o c w hw).inv (frameDensity_pos o c hw).ne'
 
-/-- Chart-overlap transformation law for `frameDensity`:
-`frameDensity o c w = frameDensity o d (τ w) * |(fderiv ℝ τ w).det|`. -/
-theorem frameDensity_change (c d : AngularFrame o ω) {w : E}
+omit [Fact (finrank ℝ B = 2)] [T2Space M] in
+/-- Pullback of frame `d` along a chart overlap expressed as `Dβ` times an orthogonal combination
+of the pullback of frame `c`. -/
+private theorem frame_pullback_overlap (c d : AngularFrame o ω) {w : E}
     (hw : w ∈ ((c.chart L).symm.trans (d.chart L)).source) :
-    frameDensity o c w =
-      frameDensity o d (((c.chart L).symm.trans (d.chart L)) w) *
-        |(fderiv ℝ ((c.chart L).symm.trans (d.chart L)) w).det| := by
+    let β := (chartAt B c.center).symm.trans (chartAt B d.center)
+    let fc := (chartAt B c.center).symm
+    let fd := (chartAt B d.center).symm
+    let x := baseCoord L w
+    ∃ R : Matrix (Fin 2) (Fin 2) ℝ, R.transpose * R = 1 ∧ ∀ j : Fin 2,
+      (mpullback IB IB fd (d.s j) (β x) : B) =
+        R 0 j • fderiv ℝ β x (mpullback IB IB fc (c.s 0) x) +
+        R 1 j • fderiv ℝ β x (mpullback IB IB fc (c.s 1) x) := by
   let τ := (c.chart L).symm.trans (d.chart L)
   let β := (chartAt B c.center).symm.trans (chartAt B d.center)
   let fc := (chartAt B c.center).symm
   let fd := (chartAt B d.center).symm
   let x := baseCoord L w
   have hxy : baseCoord L (τ w) = β x := c.base_change L d hw
-  have hdet_τ : (fderiv ℝ τ w).det = (fderiv ℝ β x).det := c.det_change L d hw
   have hx_ov : x ∈ c.baseOverlap d := c.base_overlap L d hw
   have hxc : fc x ∈ c.U := hx_ov.2.1
   have hxd : fc x ∈ d.U := hx_ov.2.2
@@ -413,46 +436,59 @@ theorem frameDensity_change (c d : AngularFrame o ω) {w : E}
     intro u
     have hu := congrArg (fun T : TangentSpace IB x →L[ℝ] TangentSpace IB (fd (β x)) ↦ (T u : B))
       hchain.symm
-    have hβu : mfderiv IB IB β x u = fderiv ℝ β x u := by
-      rw [mfderiv_eq_fderiv]; rfl
-    change (mfderiv IB IB fd (β x) (mfderiv IB IB β x u) : B) = (mfderiv IB IB (fd ∘ β) x u : B) at hu
+    have hβu : mfderiv IB IB β x u = fderiv ℝ β x u := by rw [mfderiv_eq_fderiv]; rfl
+    change (mfderiv IB IB fd (β x) (mfderiv IB IB β x u) : B) =
+      (mfderiv IB IB (fd ∘ β) x u : B) at hu
     rw [hβu] at hu
     rw [hu]
     exact congrArg (fun T : TangentSpace IB x →L[ℝ] TangentSpace IB (fc x) ↦ (T u : B)) h1
   obtain ⟨R, hR_orth, hR_eq⟩ := exists_orthogonal_frame_change c d hxc hxd
-  have hpush (j : Fin 2) :
-      (mpullback IB IB fd (d.s j) (β x) : B) =
-        R 0 j • fderiv ℝ β x (mpullback IB IB fc (c.s 0) x) +
-        R 1 j • fderiv ℝ β x (mpullback IB IB fc (c.s 1) x) := by
-    have hinv_d : (mfderiv IB IB fd (β x)).IsInvertible := by
-      rw [← hxy]; exact d.invertible_base L (τ.map_source hw).1
-    have hinv_c : (mfderiv IB IB fc x).IsInvertible := c.invertible_base L hw.1
-    apply hinv_d.injective
-    have hmp : mfderiv IB IB fd (β x) (mpullback IB IB fd (d.s j) (β x)) = d.s j (fd (β x)) := by
-      rw [mpullback_apply, hinv_d.self_apply_inverse]
-    rw [hmp]
-    let u0 : TangentSpace IB (β x) := fderiv ℝ β x (mpullback IB IB fc (c.s 0) x)
-    let u1 : TangentSpace IB (β x) := fderiv ℝ β x (mpullback IB IB fc (c.s 1) x)
-    have hadd : mfderiv IB IB fd (β x) (R 0 j • u0 + R 1 j • u1) =
-        R 0 j • mfderiv IB IB fd (β x) u0 + R 1 j • mfderiv IB IB fd (β x) u1 := by
-      rw [map_add, map_smul, map_smul]
-    change (d.s j (fd (β x)) : B) = (mfderiv IB IB fd (β x) (R 0 j • u0 + R 1 j • u1) : B)
-    rw [hadd]
-    have hstep (i : Fin 2) :
-        (mfderiv IB IB fd (β x) (fderiv ℝ β x (mpullback IB IB fc (c.s i) x)) : B) =
-        (c.s i (fc x) : B) :=
-      (hcomp (mpullback IB IB fc (c.s i) x)).trans (by
-        change (mfderiv IB IB fc x (mpullback IB IB fc (c.s i) x) : B) = _
-        rw [mpullback_apply, hinv_c.self_apply_inverse])
-    change (d.s j (fd (β x)) : B) =
-      R 0 j • (mfderiv IB IB fd (β x) (fderiv ℝ β x (mpullback IB IB fc (c.s 0) x)) : B) +
-      R 1 j • (mfderiv IB IB fd (β x) (fderiv ℝ β x (mpullback IB IB fc (c.s 1) x)) : B)
-    rw [hstep 0, hstep 1]
-    have hdj : (d.s j (fd (β x)) : B) = (d.s j (fc x) : B) := by
-      change (fun p : M ↦ (d.s j p : B)) (fd (β x)) = (fun p : M ↦ (d.s j p : B)) (fc x)
-      rw [hfdy]
-    rw [hdj]
-    exact hR_eq j
+  refine ⟨R, hR_orth, fun j ↦ ?_⟩
+  have hinv_d : (mfderiv IB IB fd (β x)).IsInvertible := by
+    rw [← hxy]; exact d.invertible_base L (τ.map_source hw).1
+  have hinv_c : (mfderiv IB IB fc x).IsInvertible := c.invertible_base L hw.1
+  apply hinv_d.injective
+  have hmp : mfderiv IB IB fd (β x) (mpullback IB IB fd (d.s j) (β x)) = d.s j (fd (β x)) := by
+    rw [mpullback_apply, hinv_d.self_apply_inverse]
+  rw [hmp]
+  let u0 : TangentSpace IB (β x) := fderiv ℝ β x (mpullback IB IB fc (c.s 0) x)
+  let u1 : TangentSpace IB (β x) := fderiv ℝ β x (mpullback IB IB fc (c.s 1) x)
+  have hadd : mfderiv IB IB fd (β x) (R 0 j • u0 + R 1 j • u1) =
+      R 0 j • mfderiv IB IB fd (β x) u0 + R 1 j • mfderiv IB IB fd (β x) u1 := by
+    rw [map_add, map_smul, map_smul]
+  change (d.s j (fd (β x)) : B) = (mfderiv IB IB fd (β x) (R 0 j • u0 + R 1 j • u1) : B)
+  rw [hadd]
+  have hstep (i : Fin 2) :
+      (mfderiv IB IB fd (β x) (fderiv ℝ β x (mpullback IB IB fc (c.s i) x)) : B) =
+      (c.s i (fc x) : B) :=
+    (hcomp (mpullback IB IB fc (c.s i) x)).trans (by
+      change (mfderiv IB IB fc x (mpullback IB IB fc (c.s i) x) : B) = _
+      rw [mpullback_apply, hinv_c.self_apply_inverse])
+  change (d.s j (fd (β x)) : B) =
+    R 0 j • (mfderiv IB IB fd (β x) (fderiv ℝ β x (mpullback IB IB fc (c.s 0) x)) : B) +
+    R 1 j • (mfderiv IB IB fd (β x) (fderiv ℝ β x (mpullback IB IB fc (c.s 1) x)) : B)
+  rw [hstep 0, hstep 1]
+  have hdj : (d.s j (fd (β x)) : B) = (d.s j (fc x) : B) := by
+    change (fun p : M ↦ (d.s j p : B)) (fd (β x)) = (fun p : M ↦ (d.s j p : B)) (fc x)
+    rw [hfdy]
+  rw [hdj]
+  exact hR_eq j
+
+/-- Chart-overlap transformation law for `frameDensity`:
+`frameDensity o c w = frameDensity o d (τ w) * |(fderiv ℝ τ w).det|`. -/
+theorem frameDensity_change (c d : AngularFrame o ω) {w : E}
+    (hw : w ∈ ((c.chart L).symm.trans (d.chart L)).source) :
+    frameDensity o c w =
+      frameDensity o d (((c.chart L).symm.trans (d.chart L)) w) *
+        |(fderiv ℝ ((c.chart L).symm.trans (d.chart L)) w).det| := by
+  let τ := (c.chart L).symm.trans (d.chart L)
+  let β := (chartAt B c.center).symm.trans (chartAt B d.center)
+  let fc := (chartAt B c.center).symm
+  let fd := (chartAt B d.center).symm
+  let x := baseCoord L w
+  have hxy : baseCoord L (τ w) = β x := c.base_change L d hw
+  have hdet_τ : (fderiv ℝ τ w).det = (fderiv ℝ β x).det := c.det_change L d hw
+  obtain ⟨R, hR_orth, hpush⟩ := frame_pullback_overlap o c d hw
   let Mc : Matrix (Fin 2) (Fin 2) ℝ :=
     !![⟪baseBasis B 0, (mpullback IB IB fc (c.s 0) x : B)⟫,
        ⟪baseBasis B 0, (mpullback IB IB fc (c.s 1) x : B)⟫;
@@ -472,25 +508,32 @@ theorem frameDensity_change (c d : AngularFrame o ω) {w : E}
       have h1 := LinearMap.toMatrix_mulVec_repr (baseBasis B).toBasis (baseBasis B).toBasis
         (fderiv ℝ β x).toLinearMap u
       have h2 := congrFun h1 k
-      simpa [Dβ, Matrix.mulVec, dotProduct, Fin.sum_univ_two, OrthonormalBasis.repr_apply_apply] using h2.symm
+      simpa [Dβ, Matrix.mulVec, dotProduct, Fin.sum_univ_two,
+        OrthonormalBasis.repr_apply_apply] using h2.symm
     ext i j
     fin_cases j
     · have hp := congrArg (fun u : B ↦ ⟪baseBasis B i, u⟫) (hpush 0)
-      rw [inner_add_right, inner_smul_right, inner_smul_right] at hp
-      rw [hcol (mpullback IB IB fc (c.s 0) x : B) i, hcol (mpullback IB IB fc (c.s 1) x : B) i] at hp
+      rw [inner_add_right, inner_smul_right, inner_smul_right,
+        hcol (mpullback IB IB fc (c.s 0) x : B) i,
+        hcol (mpullback IB IB fc (c.s 1) x : B) i] at hp
       fin_cases i <;>
-        simp [Md, Mc, Matrix.mul_apply, Fin.sum_univ_two] at hp ⊢ <;>
+        simp only [Md, Mc, Matrix.mul_apply, Fin.sum_univ_two, Matrix.of_apply,
+          Matrix.cons_val', Matrix.cons_val_zero, Matrix.cons_val_one, Fin.isValue,
+          Fin.zero_eta, Fin.mk_one] at hp ⊢ <;>
         linarith
     · have hp := congrArg (fun u : B ↦ ⟪baseBasis B i, u⟫) (hpush 1)
-      rw [inner_add_right, inner_smul_right, inner_smul_right] at hp
-      rw [hcol (mpullback IB IB fc (c.s 0) x : B) i, hcol (mpullback IB IB fc (c.s 1) x : B) i] at hp
+      rw [inner_add_right, inner_smul_right, inner_smul_right,
+        hcol (mpullback IB IB fc (c.s 0) x : B) i,
+        hcol (mpullback IB IB fc (c.s 1) x : B) i] at hp
       fin_cases i <;>
-        simp [Md, Mc, Matrix.mul_apply, Fin.sum_univ_two] at hp ⊢ <;>
+        simp only [Md, Mc, Matrix.mul_apply, Fin.sum_univ_two, Matrix.of_apply,
+          Matrix.cons_val', Matrix.cons_val_zero, Matrix.cons_val_one, Fin.isValue,
+          Fin.zero_eta, Fin.mk_one] at hp ⊢ <;>
         linarith
   have hdetR_abs : |R.det| = 1 := by
     have hsq : R.det ^ 2 = 1 := by
-      have := congrArg Matrix.det hR_orth
-      rw [Matrix.det_mul, Matrix.det_transpose, Matrix.det_one] at this
+      have h1 := congrArg Matrix.det hR_orth
+      rw [Matrix.det_mul, Matrix.det_transpose, Matrix.det_one] at h1
       nlinarith
     nlinarith [sq_abs R.det, abs_nonneg R.det]
   have hdet_rel : |frameDet o d (β x)| = |(fderiv ℝ τ w).det| * |frameDet o c x| := by
@@ -516,6 +559,44 @@ theorem frameDensity_change (c d : AngularFrame o ω) {w : E}
       rw [h0, zero_mul] at hdet_rel
       exact hne_d hdet_rel), mul_one]
 
+/-- Derivative of `frameDensity o c` in terms of `frameDet o c`. -/
+private theorem fderiv_frameDensity (c : AngularFrame o ω) {w : E} (hw : w ∈ c.target L) (v : E) :
+    fderiv ℝ (frameDensity o c) w v =
+      -(frameDensity o c w / frameDet o c (baseCoord L w)) *
+        fderiv ℝ (frameDet o c) (baseCoord L w) (baseCoord L v) := by
+  let x := baseCoord L w
+  have hdet_ne : frameDet o c x ≠ 0 := frameDet_ne_zero o c hw
+  have hdet_da : DifferentiableAt ℝ (frameDet o c) x :=
+    (analyticAt_frameDet o c hw).differentiableAt
+  have hcomp : HasFDerivAt (fun y : E ↦ frameDet o c (baseCoord L y))
+      ((fderiv ℝ (frameDet o c) x).comp (baseCoord L)) w := by
+    change HasFDerivAt (frameDet o c ∘ baseCoord L) _ w
+    exact hdet_da.hasFDerivAt.comp w (baseCoord L).hasFDerivAt
+  rcases lt_or_gt_of_ne hdet_ne with hlt | hgt
+  · have hev : frameDensity o c =ᶠ[𝓝 w] fun y ↦ (-(frameDet o c (baseCoord L y)))⁻¹ := by
+      filter_upwards [hcomp.continuousAt.eventually (Iio_mem_nhds hlt)] with y hy
+      simp [frameDensity, abs_of_neg hy]
+    have hfd := ((hasDerivAt_inv (neg_ne_zero.mpr hdet_ne)).comp_hasFDerivAt w
+      hcomp.neg).congr_of_eventuallyEq hev
+    rw [hfd.fderiv]
+    change (-((-frameDet o c x) ^ 2)⁻¹) * -(fderiv ℝ (frameDet o c) x (baseCoord L v)) =
+      -(frameDensity o c w / frameDet o c x) * fderiv ℝ (frameDet o c) x (baseCoord L v)
+    have hρ_val : frameDensity o c w = (-frameDet o c x)⁻¹ := by
+      simp [frameDensity, x, abs_of_neg hlt]
+    rw [hρ_val]
+    field_simp [hdet_ne]
+  · have hev : frameDensity o c =ᶠ[𝓝 w] fun y ↦ (frameDet o c (baseCoord L y))⁻¹ := by
+      filter_upwards [hcomp.continuousAt.eventually (Ioi_mem_nhds hgt)] with y hy
+      simp [frameDensity, abs_of_pos hy]
+    have hfd := ((hasDerivAt_inv hdet_ne).comp_hasFDerivAt w hcomp).congr_of_eventuallyEq hev
+    rw [hfd.fderiv]
+    change (-(frameDet o c x ^ 2)⁻¹) * fderiv ℝ (frameDet o c) x (baseCoord L v) =
+      -(frameDensity o c w / frameDet o c x) * fderiv ℝ (frameDet o c) x (baseCoord L v)
+    have hρ_val : frameDensity o c w = (frameDet o c x)⁻¹ := by
+      simp [frameDensity, x, abs_of_pos hgt]
+    rw [hρ_val]
+    field_simp [hdet_ne]
+
 /-- Divergence of `frameDensity • c.X L` in `E` vanishes identically on `c.target L`. -/
 theorem div_frameDensity_mul_X (c : AngularFrame o ω) {w : E} (hw : w ∈ c.target L) :
     ∑ i : Fin 3, fderiv ℝ (fun y ↦ frameDensity o c y * ⟪chartBasis B i, c.X L y⟫) w
@@ -531,38 +612,9 @@ theorem div_frameDensity_mul_X (c : AngularFrame o ω) {w : E} (hw : w ∈ c.tar
     c.frame_equations L hw
   have h2d := div_det_identities_2d (baseBasis B) hsf
   have hdet_ne : frameDet o c x ≠ 0 := frameDet_ne_zero o c hw
-  have hdet_da : DifferentiableAt ℝ (frameDet o c) x := (analyticAt_frameDet o c hw).differentiableAt
   have hρ_da : DifferentiableAt ℝ (frameDensity o c) w :=
     (analyticOnNhd_frameDensity o c w hw).differentiableAt
   have hX_da : DifferentiableAt ℝ (c.X L) w := (c.analytic_XH L hw).1.differentiableAt
-  have hρ_fderiv (v : E) :
-      fderiv ℝ (frameDensity o c) w v =
-        -(frameDensity o c w / frameDet o c x) * fderiv ℝ (frameDet o c) x (baseCoord L v) := by
-    have hcomp : HasFDerivAt (fun y : E ↦ frameDet o c (baseCoord L y))
-        ((fderiv ℝ (frameDet o c) x).comp (baseCoord L)) w := by
-      change HasFDerivAt (frameDet o c ∘ baseCoord L) _ w
-      exact hdet_da.hasFDerivAt.comp w (baseCoord L).hasFDerivAt
-    rcases lt_or_gt_of_ne hdet_ne with hlt | hgt
-    · have hev : frameDensity o c =ᶠ[𝓝 w] fun y ↦ (-(frameDet o c (baseCoord L y)))⁻¹ := by
-        filter_upwards [hcomp.continuousAt.eventually (Iio_mem_nhds hlt)] with y hy
-        simp [frameDensity, abs_of_neg hy]
-      have hfd := ((hasDerivAt_inv (neg_ne_zero.mpr hdet_ne)).comp_hasFDerivAt w hcomp.neg).congr_of_eventuallyEq hev
-      rw [hfd.fderiv]
-      change (-((-frameDet o c x) ^ 2)⁻¹) * -(fderiv ℝ (frameDet o c) x (baseCoord L v)) = _
-      have hρ_val : frameDensity o c w = (-frameDet o c x)⁻¹ := by
-        simp [frameDensity, x, abs_of_neg hlt]
-      rw [hρ_val]
-      field_simp [hdet_ne]
-    · have hev : frameDensity o c =ᶠ[𝓝 w] fun y ↦ (frameDet o c (baseCoord L y))⁻¹ := by
-        filter_upwards [hcomp.continuousAt.eventually (Ioi_mem_nhds hgt)] with y hy
-        simp [frameDensity, abs_of_pos hy]
-      have hfd := ((hasDerivAt_inv hdet_ne).comp_hasFDerivAt w hcomp).congr_of_eventuallyEq hev
-      rw [hfd.fderiv]
-      change (-(frameDet o c x ^ 2)⁻¹) * fderiv ℝ (frameDet o c) x (baseCoord L v) = _
-      have hρ_val : frameDensity o c w = (frameDet o c x)⁻¹ := by
-        simp [frameDensity, x, abs_of_pos hgt]
-      rw [hρ_val]
-      field_simp [hdet_ne]
   have hterm (i : Fin 3) :
       fderiv ℝ (fun y ↦ frameDensity o c y * ⟪chartBasis B i, c.X L y⟫) w (chartBasis B i) =
         fderiv ℝ (frameDensity o c) w (chartBasis B i) * ⟪chartBasis B i, c.X L w⟫ +
@@ -583,7 +635,7 @@ theorem div_frameDensity_mul_X (c : AngularFrame o ω) {w : E} (hw : w ∈ c.tar
     rw [map_sum]
     refine Finset.sum_congr rfl fun i _ ↦ ?_
     rw [map_smul, smul_eq_mul, mul_comm]
-  rw [hsum1, hρ_fderiv (c.X L w)]
+  rw [hsum1, fderiv_frameDensity o c hw (c.X L w)]
   have hX_val : c.X L w =
       Real.cos θ • L (a x, -p x) + Real.sin θ • L (b x, -q x) := rfl
   have hbase_X : baseCoord L (c.X L w) = Real.cos θ • a x + Real.sin θ • b x := by
@@ -618,7 +670,8 @@ theorem div_frameDensity_mul_X (c : AngularFrame o ω) {w : E} (hw : w ∈ c.tar
   have h1 := h2d.1
   have h2 := h2d.2
   have hdet_eq : frameDet o c = fun y ↦
-      ⟪baseBasis B 0, a y⟫ * ⟪baseBasis B 1, b y⟫ - ⟪baseBasis B 1, a y⟫ * ⟪baseBasis B 0, b y⟫ := rfl
+      ⟪baseBasis B 0, a y⟫ * ⟪baseBasis B 1, b y⟫ -
+        ⟪baseBasis B 1, a y⟫ * ⟪baseBasis B 0, b y⟫ := rfl
   change -(frameDensity o c w / frameDet o c x) *
       (Real.cos θ * fderiv ℝ (frameDet o c) x (a x) +
        Real.sin θ * fderiv ℝ (frameDet o c) x (b x)) +
@@ -742,11 +795,13 @@ theorem frameDensity_smoothMotion_const (d : AngularFrame o ω)
       have h1 := (innerSL ℝ (chartBasis B i)).hasFDerivAt.comp_hasDerivAt s
         (hasDerivAt_fderiv_smoothMotion m hs hx (chartBasis B j))
       have h2 : (fun r ↦ Amat r i j) =
-          (fun w ↦ innerSL ℝ (chartBasis B i) w) ∘ (fun r ↦ fderiv ℝ (m.e r) x (chartBasis B j)) := by
+          (fun w ↦ innerSL ℝ (chartBasis B i) w) ∘
+            (fun r ↦ fderiv ℝ (m.e r) x (chartBasis B j)) := by
         ext r
         simp [Amat, LinearMap.toMatrix_apply, OrthonormalBasis.repr_apply_apply]
       have h3 : (Bmat * Amat s) i j =
-          innerSL ℝ (chartBasis B i) (fderiv ℝ (d.X L) (m.e s x) (fderiv ℝ (m.e s) x (chartBasis B j))) := by
+          innerSL ℝ (chartBasis B i)
+            (fderiv ℝ (d.X L) (m.e s x) (fderiv ℝ (m.e s) x (chartBasis B j))) := by
         have hmul := LinearMap.toMatrix_comp (chartBasis B).toBasis (chartBasis B).toBasis
           (chartBasis B).toBasis (fderiv ℝ (d.X L) (m.e s x)).toLinearMap
           (fderiv ℝ (m.e s) x).toLinearMap
@@ -760,9 +815,8 @@ theorem frameDensity_smoothMotion_const (d : AngularFrame o ω)
       exact hasDerivAt_det_fin_three hA_entry
     have hρ_deriv : HasDerivAt (fun r ↦ frameDensity o d (m.e r x))
         (fderiv ℝ (frameDensity o d) (m.e s x) (d.X L (m.e s x))) s := by
-      have h1 := ((analyticOnNhd_frameDensity o d _ hms).differentiableAt.hasFDerivAt).comp_hasDerivAt s
-        (m.ode s hs x hx)
-      exact h1
+      have hρ_fd := (analyticOnNhd_frameDensity o d _ hms).differentiableAt.hasFDerivAt
+      exact hρ_fd.comp_hasDerivAt s (m.ode s hs x hx)
     have hprod := hρ_deriv.mul hdet_deriv
     have hdiv := div_frameDensity_mul_X o d hms
     have hX_da : DifferentiableAt ℝ (d.X L) (m.e s x) := (d.analytic_XH L hms).1.differentiableAt
@@ -773,7 +827,8 @@ theorem frameDensity_smoothMotion_const (d : AngularFrame o ω)
       have hterm (i : Fin 3) :
           fderiv ℝ (fun y ↦ frameDensity o d y * ⟪chartBasis B i, d.X L y⟫) (m.e s x)
             (chartBasis B i) =
-          fderiv ℝ (frameDensity o d) (m.e s x) (chartBasis B i) * ⟪chartBasis B i, d.X L (m.e s x)⟫ +
+          fderiv ℝ (frameDensity o d) (m.e s x) (chartBasis B i) *
+            ⟪chartBasis B i, d.X L (m.e s x)⟫ +
           frameDensity o d (m.e s x) * Bmat i i := by
         have hXi : HasFDerivAt (fun y ↦ ⟪chartBasis B i, d.X L y⟫)
             ((innerSL ℝ (chartBasis B i)).comp (fderiv ℝ (d.X L) (m.e s x))) (m.e s x) :=
@@ -781,8 +836,10 @@ theorem frameDensity_smoothMotion_const (d : AngularFrame o ω)
         change fderiv ℝ (frameDensity o d * fun y ↦ ⟪chartBasis B i, d.X L y⟫) (m.e s x)
           (chartBasis B i) = _
         rw [(hρ_da.hasFDerivAt.mul hXi).fderiv]
-        change frameDensity o d (m.e s x) * ⟪chartBasis B i, fderiv ℝ (d.X L) (m.e s x) (chartBasis B i)⟫ +
-            ⟪chartBasis B i, d.X L (m.e s x)⟫ * fderiv ℝ (frameDensity o d) (m.e s x) (chartBasis B i) = _
+        change frameDensity o d (m.e s x) *
+            ⟪chartBasis B i, fderiv ℝ (d.X L) (m.e s x) (chartBasis B i)⟫ +
+          ⟪chartBasis B i, d.X L (m.e s x)⟫ *
+            fderiv ℝ (frameDensity o d) (m.e s x) (chartBasis B i) = _
         have hBi : Bmat i i = ⟪chartBasis B i, fderiv ℝ (d.X L) (m.e s x) (chartBasis B i)⟫ := by
           simp [Bmat, LinearMap.toMatrix_apply, OrthonormalBasis.repr_apply_apply]
         rw [hBi]; ring
