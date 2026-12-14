@@ -408,3 +408,9 @@ The committed scoped integration manifest is campaign/reviews/conclusion-gauss-b
 The independent acceptance review was admitted on Antigravity Gemini 4 Neon Medium as Task task_09a53ec769b9 and Dispatch ctx_724f17fd030b in run_e20c634ce13c. The reviewer writes campaign/reviews/conclusion-gauss-bonnet-acceptance-v1.md and independently copies it to intake. Lead 4 is waiting for that verdict before canonical acceptance and reviewer release.
 
 The independent reviewer returned unconditional PASS for GE-S6-GB. The immutable report is campaign/reviews/conclusion-gauss-bonnet-acceptance-v1.md. The receipt check matched 13 claims and check-names resolved 36 names. Lead 4 recorded completion for ctx_724f17fd030b and requested canonical publication and acceptance through intake. Reviewer release and the next whole-blueprint assignment follow the canonical decision.
+
+### GE-S6-GB accepted and GE-C6.1 claimed
+
+GE-S6-GB is canonically accepted without external stubs. The original acceptance report is published, its committed digest matches the independent copy, and Orca confirms the reviewer terminal was released.
+
+Under the whole-blueprint one-node rule, Lead 4 claimed GE-C6.1 after skipping the excluded smooth-return entries. Lead 5 received the notice because its GE-S6-sphere is the remaining proof dependency. The GE-C6.1 provider compiled and passed quality. Its scoped sketch probe found three missing proof edges through the exact types of sphere uniqueness and the projected-uniqueness conjunction. The request and evidence for their registration and the sketched gate are in campaign/reviews/special-sphere-implication-sketch.md. Formalization waits for the GE-S6-sphere result.
