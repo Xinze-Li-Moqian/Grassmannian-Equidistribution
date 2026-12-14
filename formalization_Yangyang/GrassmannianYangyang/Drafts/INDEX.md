@@ -75,10 +75,8 @@ GE-S4-Bonahon is drafted in the disk presentation of an oriented finite-type sur
 | GE-S5-axis | `axis` | [Geodesics.lean](Geodesics.lean) |
 | GE-S5-displacement | `displacement` | [Geodesics.lean](Geodesics.lean) |
 | GE-S5-exist | `existence` | [Geodesics.lean](Geodesics.lean) |
-| GE-S5-iterate | `hyperbolic` | [Geodesics.lean](Geodesics.lean) |
 | GE-S5-match | `matchClass` | [Geodesics.lean](Geodesics.lean) |
 | GE-S5-periodic | `periodic` | [Geodesics.lean](Geodesics.lean) |
-| GE-S5-prime | `prime` | [Geodesics.lean](Geodesics.lean) |
 | GE-S5-self | `selfPairs` | [Geodesics.lean](Geodesics.lean) |
 | GE-S5-shrink | `sameTrace` | [Geodesics.lean](Geodesics.lean) |
 
@@ -238,10 +236,8 @@ GE-S6-quotient uses uniqueness up to orbit as approved for review (GR pp. 19–2
 | GE-X-blpSmoothProjection | `projection` | [Literature.lean](Literature.lean) |
 | GE-X-blpSzego | `commutator` | [Literature.lean](Literature.lean) |
 | GE-X-contrerasOliveira | `homoclinics` | [Literature.lean](Literature.lean) |
-| GE-X-greenLine | `greenLimits` | [Literature.lean](Literature.lean) |
 | GE-X-liStaffa | `baseSequence` | [Literature.lean](Literature.lean) |
 | GE-X-morseTracking | `tracking` | [Literature.lean](Literature.lean) |
-| GE-X-primeReturnPerturbation | `perturbSegments` | [Literature.lean](Literature.lean) |
 | GE-X-swCriterion | `criterion` | [Literature.lean](Literature.lean) |
 | GE-X-swOperator | `operator` | [Literature.lean](Literature.lean) |
 | GE-X-whitneyApproximation | `approximation` | [Literature.lean](Literature.lean) |
@@ -249,6 +245,6 @@ GE-S6-quotient uses uniqueness up to orbit as approved for review (GR pp. 19–2
 
 GE-T2.11 has both the general finite or infinite regularity statement and its smooth surface instance (Contreras pp. 768–770, paper/sections/02-preliminaries.tex:148–155). The general draft uses chart derivative neighborhoods, unit-geodesic families, the differential of the contact form on the center section and plots continuous on the corresponding whole half-orbit to read immersed tangents. Check this last topology against the weak-manifold formulation when reviewing GE-T2.11 and GE-X-contrerasOliveira. The latter uses the project Kupka–Smale hypothesis, including same-orbit transversality.
 
-GE-X-greenLine expresses the normal Jacobi system in a parallel frame along the chosen geodesic. GE-X-primeReturnPerturbation uses scalar Jacobi transfer in a parallel unit normal, determinant one in dimension two, and basic chart C² neighborhoods restricted to Cʳ metrics. The same parametrized curve supplies the same velocity lift. GE-X-liStaffa records the full length as a marked period.
+GE-X-liStaffa records the full length as a marked period.
 
 GE-X-swCriterion uses the equivalent FBI condition (Strohmaier–Witten Prop. B.1 p. 32) against Prop. B.2 p. 33. GE-X-swOperator uses the chart form of the assertion. GE-T2.10 uses distribution densities read in analytic charts. GE-X-blpExpansion conjugates the test argument. GE-X-blpSzego requires all modes smooth in (4.1). These equivalences and convention changes need review before freezing.

@@ -157,12 +157,6 @@ theorem stableGraph
 
 variable {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
 
-/- Normal Jacobi data in a parallel frame. T s t transports data at s to t. -/
-abbrev JacobiMap (E : Type*) [NormedAddCommGroup E] [InnerProductSpace ℝ E] :=
-  ℝ → ℝ → ((E × E) ≃L[ℝ] (E × E))
-def symmetric (a : E →L[ℝ] E) := ∀ x y, ⟪a x,y⟫ = ⟪x,a y⟫
-def graphOf (a : E →L[ℝ] E) := {p : E × E | p.2 = a p.1}
-
 open Fourier
 variable {H : Type*} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
 abbrev Func (E H : Type*) [NormedAddCommGroup H] [InnerProductSpace ℂ H] := (E → ℂ) →ₗ[ℂ] H
@@ -274,14 +268,6 @@ abbrev Coeff (E : Type*) [NormedAddCommGroup E] [InnerProductSpace ℝ E] := E �
 def components (g : Metrics r) (p : M) (x : E) : Form E :=
   g.toNondegenerateMetric.chartMetric p x
 
-/- Finite intersections of uniform chart derivative neighborhoods restricted to Cʳ. -/
-def Ctwo (g : Metrics r) (U : Set (Metrics r)) :=
-  ∃ (n : ℕ) (p : Fin n → M) (K : Fin n → Set E) (ε : ℝ), 0 < ε ∧
-    (∀ i, IsCompact (K i) ∧ K i ⊆ (chartAt E (p i)).target) ∧
-    ∀ h : Metrics r, (∀ i, ∀ d : ℕ, d ≤ 2 → ∀ x ∈ K i,
-      ‖iteratedFDeriv ℝ d (components h (p i)) x -
-       iteratedFDeriv ℝ d (components g (p i)) x‖ < ε) → h ∈ U
-
 def christoffel (G : E → Form E) (V : Set E) (A : E → Coeff E) :=
   ∀ x ∈ V, ∀ u v w, 2 * G x (A x u v) w =
     fderiv ℝ G x u v w + fderiv ℝ G x v u w - fderiv ℝ G x w u v
@@ -377,64 +363,6 @@ theorem genericAll
       ∀ g ∈ ⋂ i, U i, transverse g n ∧ ∀ c, unitLine g c → ∀ T > 0, Function.Periodic c T →
         ∃ (s : Disk n → ℝ → M) (F : Disk n → Disk n), sectionReturn g c T s F ∧ jetQ g c s F := by sorry
 
-/-- GE-X-greenLine. Disconjugate normal Jacobi system in parallel coordinates. -/
-theorem greenLimits
-    {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
-    (hd : finrank ℝ E = finrank ℝ B + 1) (hnormal : 0 < finrank ℝ B)
-    (g : SmoothMetric E M) (c : ℝ → M) (hc : unitLine g c)
-    (F : ∀ t, B →L[ℝ] TangentSpace IE (c t)) (K : ℝ → B →L[ℝ] B)
-    (hframe : ∀ t : ℝ, ∀ p : M, c t ∈ (chartAt E p).source →
-      let e := chartAt E p
-      let x := e (c t)
-      let v := deriv (e ∘ c) t
-      let J := fun s u ↦ mfderiv IE IE e (c s) (F s u)
-      let G := components g p
-      ∃ A, christoffel G e.target A ∧ ∀ u : B,
-        G x (J t u) v = 0 ∧ (∀ w, G x (J t u) (J t w) = ⟪u,w⟫) ∧
-        HasDerivAt (fun s ↦ J s u) (-A x v (J t u)) t ∧
-        J t (K t u) = fderiv ℝ A x (J t u) v v - fderiv ℝ A x v (J t u) v +
-          A x (J t u) (A x v v) - A x v (A x (J t u) v))
-    (T : JacobiMap B) (hid : ∀ s p, T s s p = p)
-    (he : ∀ s t p, HasDerivAt (fun r ↦ T s r p) ((T s t p).2, -K t (T s t p).1) t)
-    (hn : ∀ s t : ℝ, s ≠ t → ∀ p : B × B, p.1 = 0 → (T s t p).1 = 0 → p = 0) :
-    ∃ (A : ℝ → ℝ → B →L[ℝ] B) (plus minus : ℝ → B →L[ℝ] B),
-      (∀ s t, s ≠ t → symmetric (A s t) ∧ graphOf (A s t) = {p | (T s t p).1 = 0}) ∧
-      (∀ s, Tendsto (A s) atTop (𝓝 (plus s)) ∧ Tendsto (A s) atBot (𝓝 (minus s))) ∧
-      ∀ a ∈ ({plus,minus} : Set (ℝ → B →L[ℝ] B)), ∀ s t, symmetric (a s) ∧
-        T s t '' graphOf (a s) = graphOf (a t) := by sorry
-
-def largeInj (g : Metrics r) :=
-  ∃ R > (1:ℝ), ∀ c d, unitLine g c → unitLine g d → c 0 = d 0 →
-    ∀ s ∈ Ioc 0 R, ∀ t ∈ Ioc 0 R, c s = d t → c = d ∧ s = t
-
-def curvatureAlong (g : Metrics r) (c : ℝ → M) (K : ℝ → ℝ) :=
-  ∀ t : ℝ, let p := c t;
-    let e := chartAt E p
-    let x := e p
-    let G := components g p
-    ∃ A, christoffel G e.target A ∧ ∀ u v,
-      G x (fderiv ℝ A x u v v - fderiv ℝ A x v u v +
-        A x u (A x v v) - A x v (A x u v)) u =
-        K t * (G x u u * G x v v - G x u v ^ 2)
-
-abbrev PlaneMap := Space 2 →L[ℝ] Space 2
-def transfer (g : Metrics r) (c : ℝ → M) (a b : ℝ) (L : PlaneMap) :=
-  ∃ K, curvatureAlong g c K ∧ ∀ v : Space 2, ∃ y : ℝ → ℝ, ContDiff ℝ 2 y ∧
-    (∀ t, deriv (deriv y) t + K t * y t = 0) ∧ y a = v 0 ∧ deriv y a = v 1 ∧
-      y b = L v 0 ∧ deriv y b = L v 1
-
-/-- GE-X-primeReturnPerturbation. Corollary 4.2 in parallel unit normal coordinates. -/
-theorem perturbSegments
-    (hdim : finrank ℝ E = 2) (hr : 4 ≤ r) (hr' : r ≤ ∞) (g : Metrics r) (hi : largeInj g)
-    (U : Set (Metrics r)) (hU : Ctwo g U) :
-    ∃ δ > (0:ℝ), ∀ (c : ℝ → M) (m : ℕ) (τ : ℝ), 0 < m → τ ∈ Icc (1/2:ℝ) 1 →
-      unitLine g c → Function.Periodic c (m*τ) →
-      (∀ t > 0, Function.Periodic c t → (m:ℝ)*τ ≤ t) →
-      ∀ W : Set M, IsOpen W → range c ⊆ W →
-      ∀ L B : Fin m → PlaneMap, (∀ i, transfer g c (i.val*τ) ((i.val+1:ℝ)*τ) (L i)) →
-      (∀ i, (B i).toLinearMap.det = 1 ∧ ‖B i - L i‖ < δ) →
-      ∃ h ∈ U, closure {x | h.inner x ≠ g.inner x} ⊆ W ∧ unitLine h c ∧
-        ∀ i, transfer h c (i.val*τ) ((i.val+1:ℝ)*τ) (B i) := by sorry
 end Perturbation
 
 end GrassmannianYangyang.Drafts.Literature

@@ -92,22 +92,6 @@ theorem sameTrace
     (ha : Represents g δ γ) (hb : Represents g δ β) :
     γ.period = β.period ∧ range (g.traversal γ) = range (g.traversal β) := by sorry
 
-/-- GE-S5-iterate. Every marked period including all powers. -/
-theorem hyperbolic
-    (hg : g ∈ O) (γ : MarkedOrbit g) :
-    g.HyperbolicReturn γ.point γ.period ∧ g.NondegenerateReturn γ.point γ.period := by sorry
-
-/-- GE-S5-prime. Robust real return roots and prime hyperbolicity. -/
-theorem prime
-    (hg : g ∈ O) :
-    (∀ᶠ h in 𝓝 g, ∀ β : MarkedOrbit h, ∃ τ a : ℝ,
-      (∃ e : GrassmannianEquidistribution.FlowCoordinates h.flow β.point (ℝ × ℝ),
-        h.ReturnChart β.period e ∧
-        LinearMap.trace ℝ (ℝ × ℝ) (fderiv ℝ (e.poincare β.period) 0).toLinearMap = τ) ∧
-      a^2-τ*a+1=0) ∧
-    ∀ γ : MarkedOrbit g, γ.period = (geodesicFlow g).minimalPeriod γ.point →
-      g.HyperbolicReturn γ.point γ.period := by sorry
-
 /-- GE-S5-periodic. Alternative normal index route to the same exclusion. -/
 theorem periodic
     (hg : g ∈ O) (γ : MarkedOrbit g) : ¬ g.HasMultiplier γ.point γ.period 1 := by sorry
