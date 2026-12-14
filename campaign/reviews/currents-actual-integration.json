@@ -1,0 +1,489 @@
+{
+ "schema": "campaign-integration-manifest/v2",
+ "package": "currents",
+ "nodes": [
+  "GE-S4-actual"
+ ],
+ "not_covered": [
+  "GE-D4-L",
+  "GE-D4-current",
+  "GE-D4-curve",
+  "GE-D4-intersection",
+  "GE-D4-length",
+  "GE-D4-mass",
+  "GE-D4-push",
+  "GE-L4.1",
+  "GE-L4.2",
+  "GE-S4-Bonahon",
+  "GE-S4-axes",
+  "GE-S4-count",
+  "GE-S4-coverComparison",
+  "GE-S4-crofton",
+  "GE-S4-density",
+  "GE-S4-densityAngle",
+  "GE-S4-densityBox",
+  "GE-S4-disk",
+  "GE-S4-diskBoundary",
+  "GE-S4-diskGeometry",
+  "GE-S4-diverge",
+  "GE-S4-domain",
+  "GE-S4-end",
+  "GE-S4-hyp",
+  "GE-S4-lift",
+  "GE-S4-linked",
+  "GE-S4-local",
+  "GE-S4-min",
+  "GE-S4-orbit",
+  "GE-S4-pair",
+  "GE-S4-radon",
+  "GE-S4-tangent",
+  "GE-S4-test",
+  "GE-S4-track",
+  "GE-S4-trackLimits"
+ ],
+ "scope": "Operational readiness of the listed nodes at the commit and file hashes recorded here. Not a judgement of source fidelity, mathematical correctness or proof quality beyond the mechanical report, not an acceptance verdict, not coverage and not a global audit: those stay with the independent acceptance reviewer and the full build and axiom check (remote_verify.py).",
+ "conditional_on": {
+  "GE-S4-actual": [
+   "GE-X-morseTracking"
+  ]
+ },
+ "at": "2026-12-14T07:38:29+00:00",
+ "commit": "b500e1b0167d4052ad6a7d30407cea3176df8c4b",
+ "checkout": "/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution",
+ "lake_dir": "formalization_Yangyang",
+ "verdict": "PASS",
+ "failed": [],
+ "generated_by": {
+  "script": "modules/verification/integration_check.py",
+  "skill_commit": null,
+  "min_status": "formalized",
+  "linters": true,
+  "build": true
+ },
+ "checks": [
+  {
+   "id": "integration-baseline",
+   "status": "SKIP",
+   "summary": "no separately pinned library",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "status",
+   "status": "PASS",
+   "summary": "1 node(s) at formalized or later",
+   "findings": [],
+   "notes": [
+    "GE-S4-actual formalized, conditional on external stub(s) GE-X-morseTracking (proved modulo cited results frozen as `by sorry`; not complete)",
+    "package nodes not covered (below statement-frozen, superseded or not named): GE-D4-L, GE-D4-current, GE-D4-curve, GE-D4-intersection, GE-D4-length, GE-D4-mass, GE-D4-push, GE-L4.1, GE-L4.2, GE-S4-Bonahon, GE-S4-axes, GE-S4-count, GE-S4-coverComparison, GE-S4-crofton, GE-S4-density, GE-S4-densityAngle, GE-S4-densityBox, GE-S4-disk, GE-S4-diskBoundary, GE-S4-diskGeometry, GE-S4-diverge, GE-S4-domain, GE-S4-end, GE-S4-hyp, GE-S4-lift, GE-S4-linked, GE-S4-local, GE-S4-min, GE-S4-orbit, GE-S4-pair, GE-S4-radon, GE-S4-tangent, GE-S4-test, GE-S4-track, GE-S4-trackLimits"
+   ],
+   "details": {
+    "GE-S4-actual": "formalized",
+    "conditional_on": {
+     "GE-S4-actual": [
+      "GE-X-morseTracking"
+     ]
+    }
+   }
+  },
+  {
+   "id": "node-gates",
+   "status": "PASS",
+   "summary": "structure, graph, status and review gates pass (reviewer identities and independence)",
+   "findings": [],
+   "notes": [
+    "GE-S4-actual: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-actual)"
+   ],
+   "details": {
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-S4-actual --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-currents/20261214T073651Z/blueprint.err"
+   }
+  },
+  {
+   "id": "lean",
+   "status": "PASS",
+   "summary": "frozen module shape, body, inputs and provider pass; lean state matches each status",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S4-actual": "proved"
+   }
+  },
+  {
+   "id": "fingerprints",
+   "status": "PASS",
+   "summary": "live fingerprints equal the recorded ones",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S4-actual": {
+     "recorded": "n1:0000000046748c5b",
+     "live": "n1:0000000046748c5b"
+    }
+   }
+  },
+  {
+   "id": "consumer-uses",
+   "status": "SKIP",
+   "summary": "no definition and no declared consumer use among the checked nodes",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "importers",
+   "status": "PASS",
+   "summary": "4 frozen node(s) outside the package that import a changed package module keep their recorded fingerprints",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "changed_modules": {
+     "GrassmannianYangyang.Frozen.Paper.ActualCrossingIntersection": [
+      "GE-S4-actual"
+     ],
+     "GrassmannianYangyang.Provider.Paper.ActualCrossingIntersection": [
+      "GE-S4-actual"
+     ]
+    },
+    "importers": {
+     "GE-P4.3": [
+      "GrassmannianYangyang.Frozen.Paper.ActualCrossingIntersection",
+      "GrassmannianYangyang.Provider.Paper.ActualCrossingIntersection"
+     ],
+     "GE-S4-first": [
+      "GrassmannianYangyang.Frozen.Paper.ActualCrossingIntersection",
+      "GrassmannianYangyang.Provider.Paper.ActualCrossingIntersection"
+     ],
+     "GE-S4-short": [
+      "GrassmannianYangyang.Frozen.Paper.ActualCrossingIntersection",
+      "GrassmannianYangyang.Provider.Paper.ActualCrossingIntersection"
+     ],
+     "GE-S5-limit": [
+      "GrassmannianYangyang.Frozen.Paper.ActualCrossingIntersection",
+      "GrassmannianYangyang.Provider.Paper.ActualCrossingIntersection"
+     ]
+    },
+    "global_instance_attributes": {},
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-P4.3 GE-S4-first GE-S4-short GE-S5-limit --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-currents/20261214T073651Z/importers.err",
+    "fingerprints": {
+     "GE-P4.3": {
+      "recorded": "n1:00000000e72ba411",
+      "live": "n1:00000000e72ba411"
+     },
+     "GE-S4-first": {
+      "recorded": "n1:00000000e1ce3674",
+      "live": "n1:00000000e1ce3674"
+     },
+     "GE-S4-short": {
+      "recorded": "n1:0000000054f6bfc9",
+      "live": "n1:0000000054f6bfc9"
+     },
+     "GE-S5-limit": {
+      "recorded": "n1:00000000022134dd",
+      "live": "n1:00000000022134dd"
+     }
+    }
+   }
+  },
+  {
+   "id": "freeze-to-current",
+   "status": "PASS",
+   "summary": "node identity unchanged since each freeze; frozen modules changed only in permitted ways",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S4-actual": {
+     "freeze_commit": "b835bcb222f5d1274649897f9edffec11f93e738",
+     "freeze_subject": "Freeze GE-S4-actual after its independent statement review (ctx_1fb1504e6d65, campaign/reviews/currents-crossings-and-lifts-statement-v1.md)",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    }
+   }
+  },
+  {
+   "id": "review-chronology",
+   "status": "PASS",
+   "summary": "statement reviews precede the freeze (or, for a node shared only after a package-internal freeze, review the unchanged frozen statement); reviewers precede their verdicts; nothing changed after acceptance",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S4-actual": {
+     "freeze_commit": "b835bcb222f5d1274649897f9edffec11f93e738",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_1fb1504e6d65",
+       "scope": "statement",
+       "launched": "2026-12-14T03:40:52+00:00",
+       "verdict_commit": "c15ae6dfbe90e75be698d0f1d57619a252054ee4"
+      },
+      {
+       "reviewer": "ctx_2e8edb3cee52",
+       "scope": "expansion",
+       "launched": "2026-12-14T04:08:18+00:00",
+       "verdict_commit": "e877d1d08362ad193af8a2f066bba6c6e125e2f7"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "import-closure",
+   "status": "PASS",
+   "summary": "frozen modules import only upstream, statement inputs' frozen modules and their provider; no cycle",
+   "findings": [],
+   "notes": [
+    "not imported by the roots ['GrassmannianYangyang'] (the full build and axiom check still covers every node's modules and their imports): formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ActualCrossingIntersection.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ActualCrossingIntersection.lean"
+   ],
+   "details": {
+    "GE-S4-actual": {
+     "frozen_upstream_imports": [
+      "Mathlib.Analysis.SpecialFunctions.Arsinh",
+      "Mathlib.Geometry.Manifold.Riemannian.PathELength",
+      "TauCeti.AlgebraicTopology.UniversalCover.Action",
+      "TauCeti.Geometry.Manifold.Riemannian.Covering.Universal",
+      "TauCeti.Geometry.Manifold.Topology"
+     ],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Paper.CurrentIntersection",
+      "GrassmannianYangyang.Frozen.Paper.EndpointCurrent",
+      "GrassmannianYangyang.Provider.Paper.ActualCrossingIntersection"
+     ],
+     "provider_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.BaseProjection",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints",
+      "GrassmannianYangyang.Frozen.Geometry.Reversal",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Paper.CoverComparison",
+      "GrassmannianYangyang.Frozen.Paper.CurrentIntersection",
+      "GrassmannianYangyang.Frozen.Paper.DiskGeometry",
+      "GrassmannianYangyang.Frozen.Paper.EndpointCurrent",
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Frozen.Paper.GeodesicCurrent",
+      "GrassmannianYangyang.Frozen.Paper.IntersectingLinesDisjointEndpoints",
+      "GrassmannianYangyang.Frozen.Paper.LinkedCrossingCriterion",
+      "GrassmannianYangyang.Frozen.Paper.TrackLimits",
+      "GrassmannianYangyang.Frozen.Paper.TransverseDisintegration",
+      "GrassmannianYangyang.Frozen.Paper.UniformHyperbolicTracking",
+      "GrassmannianYangyang.Frozen.Paper.UniversalCoverMinimization",
+      "GrassmannianYangyang.Library.Measures.CoveringFlowDisintegration",
+      "GrassmannianYangyang.Library.Measures.LinkedDeckFreeness",
+      "GrassmannianYangyang.Provider.Paper.CoverComparison",
+      "GrassmannianYangyang.Provider.Paper.DiskGeometry",
+      "GrassmannianYangyang.Provider.Paper.IntersectingLinesDisjointEndpoints",
+      "GrassmannianYangyang.Provider.Paper.IntersectingLinesDisjointEndpoints.Analysis",
+      "GrassmannianYangyang.Provider.Paper.LinkedCrossingCriterion",
+      "GrassmannianYangyang.Provider.Paper.TrackLimits",
+      "GrassmannianYangyang.Provider.Paper.TransverseDisintegration",
+      "GrassmannianYangyang.Provider.Paper.UniformHyperbolicTracking",
+      "GrassmannianYangyang.Provider.Paper.UniversalCoverMinimization"
+     ]
+    },
+    "reached_from_roots": {
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ActualCrossingIntersection.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ActualCrossingIntersection.lean": false
+    }
+   }
+  },
+  {
+   "id": "provider-chronology",
+   "status": "PASS",
+   "summary": "providers and package-only helpers were first committed after their node's freeze",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S4-actual": {
+     "freeze_commit": "b835bcb222f5d1274649897f9edffec11f93e738",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ActualCrossingIntersection.lean",
+     "provider_added": "9024d5bfe1250a7c76ac7f663b1317817541fb20"
+    }
+   }
+  },
+  {
+   "id": "file-hashes",
+   "status": "PASS",
+   "summary": "every module, node, root, pin and evidence file is committed and unchanged against HEAD",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "commit": "b500e1b0167d4052ad6a7d30407cea3176df8c4b",
+    "branch": "formalize-thm11",
+    "files": {
+     "modules": {
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ActualCrossingIntersection.lean": {
+       "sha256": "76c613b0ed2ea1ed1e3ab93faf3255fb09aef17ae34c274e8e479db941d08708",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ActualCrossingIntersection.lean": {
+       "sha256": "9d273a282ee99b5562e22470b45d9b5dc1011a76a7a1d951bc273ca80e02d1f5",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "nodes": {
+      "blueprint/nodes/GE-S4-actual.md": {
+       "sha256": "772701ebe79291d3c54ff2a22619da2b83d35266ce32e7379d2a81554fdba503",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "roots": {
+      "formalization_Yangyang/GrassmannianYangyang.lean": {
+       "sha256": "e628c700bdaf3b3ec895a24fec97d6431049b0223caf7b55d089102cdea1e1a2",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "pins": {
+      "formalization_Yangyang/lean-toolchain": {
+       "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lakefile.toml": {
+       "sha256": "68bb050bad6976d30e98c7eb8bccdefc092da07305b1065bf0cd2a775285fab3",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lake-manifest.json": {
+       "sha256": "fd7fe8725d04948ee7e249dbc5f3fa808188b1d62c4fcf2382e64f87de167a44",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "config": {
+      "formalization.json": {
+       "sha256": "75adad13e2bb7c6b2d12138cea65f233e07472011c461de7722591fcee8bcca3",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "evidence": {
+      "campaign/reviews/currents-crossings-and-lifts-statement-v1.md": {
+       "sha256": "8e5880ef6a480e9f4e231e360007eaf6b23fc419f98f2b827a6fbe36e13713ba",
+       "tracked": true,
+       "clean": true
+      },
+      "campaign/reviews/currents-tracking-and-comparison-expansion.md": {
+       "sha256": "28c88c371c1f2f6dc0680e0234871c0422f6256af366c2a6ef2ab6c6b1b7789c",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "mentioned": {
+      "paper/sections/04-currents.tex": {
+       "sha256": "d3a11886fcd7a4ae88e11c39635cd136a5ba73014cba04ef12bbac779abbd7a8",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Library/Measures/LinkedDeckFreeness.lean": {
+       "sha256": "736075af947f0fbab6f4244ffc590ec1fdf841b4a6532b4e3e05f2bc233376b8",
+       "tracked": true,
+       "clean": true
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "source-provenance",
+   "status": "PASS",
+   "summary": "paper/main.pdf matches the inventory's source_sha256",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "inventory": "blueprint/inventory.json",
+    "source": "paper/main.pdf",
+    "recorded_sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4",
+    "sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4"
+   }
+  },
+  {
+   "id": "quality",
+   "status": "PASS",
+   "summary": "2 module(s) meet the code standard, linters included (frozen modules are reported, not failed)",
+   "findings": [],
+   "notes": [
+    "[warn] formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ActualCrossingIntersection.lean: file_long@1213 1213 lines > 1000"
+   ],
+   "details": {
+    "files": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ActualCrossingIntersection.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ActualCrossingIntersection.lean"
+    ],
+    "linters": true,
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-currents/20261214T073651Z/quality.out"
+   }
+  },
+  {
+   "id": "joint-import",
+   "status": "PASS",
+   "summary": "2 module(s) import together without a name clash (0 declare unnamed instances)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "imported": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ActualCrossingIntersection.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ActualCrossingIntersection.lean"
+    ],
+    "package": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ActualCrossingIntersection.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ActualCrossingIntersection.lean"
+    ],
+    "with_unnamed_instances": [],
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-currents/20261214T073651Z/joint-import.out"
+   }
+  },
+  {
+   "id": "holes",
+   "status": "PASS",
+   "summary": "no sorry, admit or axiom in the package's modules outside frozen stubs",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "exit": 0,
+    "hits": []
+   }
+  },
+  {
+   "id": "config-pins",
+   "status": "PASS",
+   "summary": "configuration valid; lakefile, lake-manifest and installed packages agree on the pins, with no tracked changes in the installed packages",
+   "findings": [],
+   "notes": [
+    "12 configured model(s) not listable here (checked at launch)",
+    "GrassmannianEquidistribution: local path dependency ../formalization (no pin; its sources are checked with the project)"
+   ],
+   "details": {
+    "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "packages": {
+     "GrassmannianEquidistribution": null,
+     "TauCeti": "c7c4564a2d2b8569c6b0b754ab2de02515355909",
+     "mathlib": "a7bad5ae42e320dcf36ebf887120108d5239c727",
+     "plausible": "10a034bc597af9a00d9a375e525ec4a2cc927a07",
+     "LeanSearchClient": "ea7f49dfb79d83c4be55752d361cac9a90586fb4",
+     "importGraph": "8ed31b1765ebc5b43f2076e6c166c578db04cc12",
+     "proofwidgets": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a",
+     "aesop": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+     "Qq": "7a1919c71246628c549c802b971212a21af77eb3",
+     "batteries": "9366b6c3c179c5467e413af7137bd07c5e3b573b",
+     "Cli": "ede83ee5d3be8ccd213d851768a67f53536c52b1"
+    },
+    "unverified_packages": [],
+    "config_exit": 0
+   }
+  }
+ ],
+ "logs": "formalization_Yangyang/.lake/logs/integration-currents/20261214T073651Z"
+}
