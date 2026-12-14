@@ -1,7 +1,7 @@
 ---
 id: GE-L2.9
 kind: lemma
-status: formalized
+status: accepted
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:260-284 · paper/sections/02-preliminaries.tex:249-258"
 package: fourier
 statement_inputs: [GE-D2-wave]
