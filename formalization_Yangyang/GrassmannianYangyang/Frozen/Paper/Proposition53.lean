@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.ReferenceOrbit
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
+import GrassmannianYangyang.Provider.Paper.Proposition53
 
 @[expose] public noncomputable section
 
@@ -33,6 +34,7 @@ theorem proposition53
         (a : ∀ n : ℕ, MarkedOrbit (h n).val),
         Tendsto h atTop (𝓝 g) ∧
         Tendsto (fun n : ℕ ↦ referenceOrbit r (h n).val (a n)) atTop
-          (𝓝 ((liouville g.val).map (radial g.val r))) := by sorry
+          (𝓝 ((liouville g.val).map (radial g.val r))) :=
+  Provider.proposition53 hχ r
 
 end GrassmannianYangyang

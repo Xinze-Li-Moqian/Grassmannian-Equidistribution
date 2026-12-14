@@ -4,6 +4,7 @@ public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.Admissible
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+import GrassmannianYangyang.Provider.Paper.Proposition35
 
 @[expose] public noncomputable section
 
@@ -24,6 +25,7 @@ theorem proposition35
     [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
     [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] :
     Dense {g : ↥{g : SmoothMetric B M | NoConjugatePoints g}ᶜ |
-      admissible g.val = {liouville g.val}} := by sorry
+      admissible g.val = {liouville g.val}} :=
+  Provider.proposition35
 
 end GrassmannianYangyang
