@@ -1,7 +1,7 @@
 ---
 id: GE-S4-hyp
 kind: step
-status: statement-frozen
+status: sketched
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:3-6 · paper/sections/04-currents.tex:9-13"
 package: currents
 statement_inputs: [GE-D4-chi, GE-D1-metric]
