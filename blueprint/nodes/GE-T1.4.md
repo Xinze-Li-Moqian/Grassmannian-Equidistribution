@@ -14,6 +14,9 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.theorem14
 lean_module: GrassmannianYangyang.Frozen.Paper.Theorem14
+provider_target: GrassmannianYangyang.Provider.theorem14
+provider_module: GrassmannianYangyang.Provider.Paper.Theorem14
+layer: paper
 lean_fingerprint: n1:0000000035db2f95
 ---
 
@@ -57,6 +60,7 @@ Justification: The countable intersection of these relative open dense sets has 
 Draft `GrassmannianYangyang.theorem14` in `GrassmannianYangyang.Frozen.Paper.Theorem14`. Source conclusion on the relative interior domain for every Euler characteristic. The selection and persistence premises belong in the proof. Geometric distinctness is injectivity of base images.
 
 - Adapt `GrassmannianEquidistribution.theorem14_of_selection` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Proof.lean:31` at `836d63c`.
+- Provider implementation: `GrassmannianYangyang.Provider.theorem14` in `GrassmannianYangyang.Provider.Paper.Theorem14`, assembling `GE-S6-empty` (`GrassmannianYangyang.emptyInteriorOfNonnegativeEuler`), `GE-S5-residual` (`GrassmannianYangyang.residualApproximation`), and `GE-S5-distinct` (`GrassmannianYangyang.distinctOrbitImages`).
 
 ## Open issues
 
@@ -66,3 +70,4 @@ Draft `GrassmannianYangyang.theorem14` in `GrassmannianYangyang.Frozen.Paper.The
 
 - 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
 - 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md
+- 2026-12-14 | reviewer: ctx_432b17b6bead | scope: expansion | verdict: pass | campaign/reviews/main-T1.4-expansion-v1.md
