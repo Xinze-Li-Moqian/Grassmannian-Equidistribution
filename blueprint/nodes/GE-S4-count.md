@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.mixedIntersectionBound
 lean_module: GrassmannianYangyang.Frozen.Paper.MixedIntersectionBound
+provider_target: GrassmannianYangyang.Provider.mixedIntersectionBound
+provider_module: GrassmannianYangyang.Provider.Paper.MixedIntersectionBound
+layer: paper
 lean_fingerprint: n1:0000000042d6ab68
 ---
 
@@ -59,6 +62,11 @@ The open-sheet pushforward identity for the lift can be tested on each Borel bas
 ## Lean correspondence
 
 The candidate compares the ordered intersection mass in the extended nonnegative range with the real speed integral embedded there. It uses the target norm of a source unit vector, the unnormalized source Liouville measure, and the factor $2/\pi$. Both endpoints and the diagonal action use the same auxiliary disk.
+
+Provider implementation: `GrassmannianYangyang.Provider.mixedIntersectionBound` in `GrassmannianYangyang.Provider.Paper.MixedIntersectionBound` (with helper modules `GrassmannianYangyang.Provider.Paper.MixedIntersectionBound.DeckFreeness` and `GrassmannianYangyang.Provider.Paper.MixedIntersectionBound.ArcDensity`) proves the bound from the frozen inputs:
+- Measurable crossing detection and sheet gluing (`closedMeet`, `measurableMeet`, `openSheets`, `sectionPieces`, `glueSheets`, `sourceSheet`, `targetSpeedIntegral`) construct the Borel covering section `W` and reduce the bound to a sectionwise crossing estimate integrated against the lifted source Liouville measure.
+- Deck transport (`transportMeet`, `transportEnds`, `GrassmannianYangyang.transverseDisintegration`, `GrassmannianYangyang.mixedTangenciesNull`, and freeness of the diagonal boundary action on linked endpoint pairs in `MixedIntersectionBound.action_free_on_linked`) bounds `(C.val.prod K.val) D.val` by the product transverse mass of pairs meeting inside `W`.
+- For a.e. source line `c`, `MixedIntersectionBound.exists_arclength_reparametrization` and `MixedIntersectionBound.exists_local_unit_normal_cover` globally reparametrize `c` by `h`-arclength and cover `ℝ` by local `h`-unit normal frames; applying the folded angle law of `GrassmannianYangyang.liouvilleCrossingDensity` together with `GrassmannianYangyang.mixedTangenciesNull`, `MixedIntersectionBound.exists_angle_of_not_collinear`, `reparametrizeDensity`, and `sumArcCounts` yields the sectionwise `2/π` speed bound.
 
 ## Open issues
 

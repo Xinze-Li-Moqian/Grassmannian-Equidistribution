@@ -7,6 +7,8 @@ public import GrassmannianYangyang.Frozen.Paper.IntersectionFundamentalDomain
 public import GrassmannianYangyang.Frozen.Paper.MixedTangenciesNull
 public import GrassmannianYangyang.Frozen.Paper.LiouvilleCrossingDensity
 public import GrassmannianYangyang.Frozen.Paper.TransverseDisintegration
+import GrassmannianYangyang.Provider.Paper.MixedIntersectionBound.ArcDensity
+import GrassmannianYangyang.Provider.Paper.MixedIntersectionBound.DeckFreeness
 
 noncomputable section
 
@@ -475,5 +477,355 @@ private theorem transportEnds
   have eu := tendsto_nhds_unique (lim atBot U hu (tendsto_atBot_add_const_right _ _ tendsto_id)) hu'
   have ev := tendsto_nhds_unique (lim atTop V hv (tendsto_atTop_add_const_right _ _ tendsto_id)) hv'
   exact Subtype.ext ((ha U V x hx.symm).trans (by rw [eu,ev,hy]))
+
+/-- A non-tangent crossing produces a polar angle in `(0, 2π) \ {π}` in the local `h`-frame. -/
+private theorem crossing_angle_witness
+    {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
+    {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
+    (h : SmoothMetric B M) {x : M} {u n w : UnitSphere h}
+    (hu : u.val.proj = x) (hn : n.val.proj = x) (hw : w.val.proj = x)
+    (hun : h.inner x u.val.snd n.val.snd = 0)
+    (hnt : u ≠ w ∧ u ≠ reversal h w) :
+    ∃ θ ∈ Ioo (0 : ℝ) (2 * Real.pi), θ ≠ Real.pi ∧
+      ∃ uvec nvec : TangentSpace 𝓘(ℝ, B) x,
+        u.val = ⟨x, uvec⟩ ∧ n.val = ⟨x, nvec⟩ ∧
+        w.val = ⟨x, Real.cos θ • uvec + Real.sin θ • nvec⟩ := by
+  let _ : RiemannianBundle (fun y : M ↦ TangentSpace 𝓘(ℝ, B) y) := ⟨h.toRiemannianMetric⟩
+  let uvec : TangentSpace 𝓘(ℝ, B) x := u.val.snd
+  let nvec : TangentSpace 𝓘(ℝ, B) x := n.val.snd
+  let wvec : TangentSpace 𝓘(ℝ, B) x := w.val.snd
+  have hne1 : wvec ≠ uvec := fun heq ↦
+    hnt.1 (Subtype.ext (TotalSpace.ext (hu.trans hw.symm) (heq_of_eq heq.symm)))
+  have hne2 : wvec ≠ -uvec := fun heq ↦ hnt.2 (Subtype.ext
+    (TotalSpace.ext (hu.trans hw.symm) (heq_of_eq (by rw [heq, neg_neg] : uvec = -wvec))))
+  have hu_in : inner ℝ uvec uvec = 1 := by have h1 := h.unit_inner u; rwa [hu] at h1
+  have hn_in : inner ℝ nvec nvec = 1 := by have h1 := h.unit_inner n; rwa [hn] at h1
+  have hw_in : inner ℝ wvec wvec = 1 := by have h1 := h.unit_inner w; rwa [hw] at h1
+  obtain ⟨θ, hθ_Ioo, hθ_ne, hθ_eq⟩ := MixedIntersectionBound.exists_angle_of_not_collinear
+    (V := TangentSpace 𝓘(ℝ, B) x) (Fact.out : finrank ℝ B = 2)
+    hu_in hn_in hun hw_in hne1 hne2
+  exact ⟨θ, hθ_Ioo, hθ_ne, uvec, nvec, TotalSpace.ext hu HEq.rfl, TotalSpace.ext hn HEq.rfl,
+    TotalSpace.ext hw (heq_of_eq hθ_eq)⟩
+
+/-- For a fixed lifted `g`-geodesic `c`, bound the target transverse mass of `h`-geodesics
+meeting `c` inside `W` by `2/π` times the `h`-speed integral along `c ⁻¹' W`. -/
+private theorem sectionwise_crossing_bound
+    {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
+    [Fact (finrank ℝ B = 2)] {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
+    [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
+    (g h : SmoothMetric B M) (p : C(Disk, M)) (τ_h : Measure Paths) (init_h : Paths → UnitSphere h)
+    (hinit_h_ae : ∀ᵐ d ∂τ_h, ∀ t : ℝ, p (d t) = baseProjection h (geodesicFlow h t (init_h d)))
+    (hangle : ∀ (a b : ℝ) (arc : Paths) (tangent normal : ℝ → UnitSphere h),
+      ContMDiffOn 𝓘(ℝ) 𝓘(ℝ, B) ∞ (p ∘ arc) (Ioo a b) →
+      ContinuousOn tangent (Ioo a b) → ContinuousOn normal (Ioo a b) →
+      (∀ s ∈ Ioo a b, (tangent s).val = tangentMap 𝓘(ℝ) 𝓘(ℝ, B) (p ∘ arc) ⟨s, 1⟩ ∧
+        ∃ u n : TangentSpace 𝓘(ℝ, B) (p (arc s)), (tangent s).val = ⟨p (arc s), u⟩ ∧
+          (normal s).val = ⟨p (arc s), n⟩ ∧ h.inner (p (arc s)) u n = 0) →
+      ∀ S : Set (ℝ × ℝ), MeasurableSet S →
+        let visits : Paths → Set (ℝ × ℝ) := fun line ↦ {q |
+          q.1 ∈ Ioo a b ∧
+          (∀ t : ℝ, p (line t) = baseProjection h (geodesicFlow h t (init_h line))) ∧
+          arc q.1 = line q.2 ∧ ∃ θ ∈ Ioo (0 : ℝ) (2 * Real.pi), θ ≠ Real.pi ∧
+            (q.1, if θ < Real.pi then θ else θ - Real.pi) ∈ S ∧
+            ∃ u n : TangentSpace 𝓘(ℝ, B) (p (arc q.1)), (tangent q.1).val = ⟨p (arc q.1), u⟩ ∧
+              (normal q.1).val = ⟨p (arc q.1), n⟩ ∧ (geodesicFlow h q.2 (init_h line)).val =
+                ⟨p (arc q.1), Real.cos θ • u + Real.sin θ • n⟩}
+        Measurable (fun line ↦ Measure.count (visits line)) ∧
+          (∫⁻ line, Measure.count (visits line) ∂τ_h) = ∫⁻ z in S ∩ (Ioo a b ×ˢ Ioo 0 Real.pi),
+            ENNReal.ofReal (|Real.sin z.2| / Real.pi) ∂(volume : Measure (ℝ × ℝ)))
+    (W : Set Disk) (hW : MeasurableSet W) (c : Paths) (v : UnitSphere g)
+    (hc_lift : ∀ s : ℝ, p (c s) = baseProjection g (geodesicFlow g s v))
+    (htang : τ_h {d | (∀ t : ℝ, p (d t) = baseProjection h (geodesicFlow h t (init_h d))) ∧
+      ∃ s t : ℝ, c s = d t ∧
+        (radial g h (geodesicFlow g s v) = geodesicFlow h t (init_h d) ∨
+          radial g h (geodesicFlow g s v) = reversal h (geodesicFlow h t (init_h d)))} = 0) :
+    let speed : ℝ → ℝ := fun s ↦ Real.sqrt
+      (h.inner (geodesicFlow g s v).val.proj (geodesicFlow g s v).val.snd
+        (geodesicFlow g s v).val.snd)
+    τ_h {d | ∃ s t : ℝ, c s = d t ∧ c s ∈ W} ≤
+      ENNReal.ofReal (2 / Real.pi) *
+        ∫⁻ s : ℝ, W.indicator (fun _ ↦ ENNReal.ofReal (speed s)) (c s) := by
+  intro speed
+  obtain ⟨eσ, arc, tangent, heσ, hσ_strict, hσ_deriv, harc, harc_sm, htan_cont,
+    htan_eq, htan_map⟩ :=
+    MixedIntersectionBound.exists_arclength_reparametrization g h p c v hc_lift
+  have htan_proj (u : ℝ) : (tangent u).val.proj = p (arc u) := by
+    rw [htan_eq u, harc u]; exact (hc_lift (eσ.symm u)).symm
+  obtain ⟨a, b, normal, hcover, hnorm⟩ :=
+    MixedIntersectionBound.exists_local_unit_normal_cover h (p ∘ arc) harc_sm.continuous
+      tangent htan_cont htan_proj
+  let J : ℕ → Set ℝ := disjointed fun n ↦ Ioo (a n) (b n)
+  let S : ℕ → Set ℝ := fun n ↦ (c ⁻¹' W) ∩ (eσ ⁻¹' J n)
+  have hS_meas (n : ℕ) : MeasurableSet (S n) :=
+    (hW.preimage c.continuous.measurable).inter
+      ((MeasurableSet.disjointed (fun _ ↦ measurableSet_Ioo) n).preimage eσ.continuous.measurable)
+  have hIm_meas (n : ℕ) : MeasurableSet (eσ '' S n) := by
+    have hEq : eσ '' S n = eσ.symm ⁻¹' S n := by
+      ext u; exact ⟨by rintro ⟨s, hs, rfl⟩; simpa using hs,
+        fun hu ↦ ⟨eσ.symm u, hu, eσ.apply_symm_apply u⟩⟩
+    rw [hEq]; exact (hS_meas n).preimage eσ.symm.continuous.measurable
+  have hlaw (n : ℕ) := hangle (a n) (b n) arc tangent (normal n) harc_sm.contMDiffOn
+    htan_cont.continuousOn (hnorm n).1
+    (fun u hu ↦ ⟨htan_map u, (tangent u).val.snd, (normal n u).val.snd,
+      TotalSpace.ext (htan_proj u) HEq.rfl,
+      TotalSpace.ext ((hnorm n).2 u hu).1 HEq.rfl, ((hnorm n).2 u hu).2⟩)
+    ((eσ '' S n) ×ˢ univ) ((hIm_meas n).prod MeasurableSet.univ)
+  refine sumArcCounts τ_h {d | ∃ s t : ℝ, c s = d t ∧ c s ∈ W} _ S hS_meas
+    (fun i j hij ↦ ((disjoint_disjointed _ hij).preimage eσ).mono
+      inter_subset_right inter_subset_right)
+    (ENNReal.ofReal (2 / Real.pi)) (fun s ↦ W.indicator (fun _ ↦ ENNReal.ofReal (speed s)) (c s))
+    (fun n ↦ (hlaw n).1) ?_ (fun n ↦ ?_)
+  · filter_upwards [hinit_h_ae, ae_iff.mpr (by simpa only [not_not] using htang :
+        τ_h {d | ¬¬((∀ t : ℝ, p (d t) = baseProjection h (geodesicFlow h t (init_h d))) ∧
+          ∃ s t : ℝ, c s = d t ∧
+            (radial g h (geodesicFlow g s v) = geodesicFlow h t (init_h d) ∨
+              radial g h (geodesicFlow g s v) =
+                reversal h (geodesicFlow h t (init_h d))))} = 0)] with d hd_lift hd_nt
+    rintro ⟨s, t, hst, hsW⟩
+    obtain ⟨n, hn⟩ := mem_iUnion.mp ((iUnion_disjointed.trans hcover).symm ▸ mem_univ (eσ s))
+    have hu_mem : eσ s ∈ Ioo (a n) (b n) := disjointed_le (fun i ↦ Ioo (a i) (b i)) n hn
+    have harc_hit : arc (eσ s) = d t := by rw [harc, eσ.symm_apply_apply, hst]
+    have htan_s : tangent (eσ s) = radial g h (geodesicFlow g s v) := by
+      rw [htan_eq, eσ.symm_apply_apply]
+    obtain ⟨θ, hθ_Ioo, hθ_ne, uvec, nvec, hu_eq, hn_eq, hw_eq⟩ := crossing_angle_witness h
+      (htan_proj (eσ s)) ((hnorm n).2 (eσ s) hu_mem).1
+      (by rw [harc_hit]; exact (hd_lift t).symm) ((hnorm n).2 (eσ s) hu_mem).2
+      ⟨fun h1 ↦ hd_nt ⟨hd_lift, s, t, hst, Or.inl (htan_s.symm.trans h1)⟩,
+       fun h2 ↦ hd_nt ⟨hd_lift, s, t, hst, Or.inr (htan_s.symm.trans h2)⟩⟩
+    exact ⟨n, (eσ s, t), hu_mem, hd_lift, harc_hit, θ, hθ_Ioo, hθ_ne,
+      ⟨⟨s, ⟨hsW, hn⟩, rfl⟩, mem_univ _⟩, uvec, nvec, hu_eq, hn_eq, hw_eq⟩
+  · rw [(hlaw n).2, reparametrizeDensity (S n) (hS_meas n) (fun s ↦ eσ s) speed
+      (fun x _ y _ hxy ↦ by dsimp only; rw [heσ x, heσ y]; exact hσ_strict.monotone hxy)
+      (fun s _ ↦ by simpa only [← heσ] using (hσ_deriv s).hasDerivWithinAt)
+      (a n) (b n) (by rintro _ ⟨s, hs, rfl⟩; exact disjointed_le (fun i ↦ Ioo (a i) (b i)) n hs.2)]
+    refine mul_le_mul_of_nonneg_left (lintegral_mono_ae ?_) bot_le
+    filter_upwards [ae_restrict_mem (hS_meas n)] with s hs
+    rw [indicator_of_mem (show c s ∈ W from hs.1)]
+
+/-- Combine measure-preserving deck path transport with `transportEnds` to get a.e. endpoint
+equivariance and shift witnesses. -/
+private theorem transport_ae_shift {Γ : Type*} [Group Γ]
+    (dDisk : Γ →* (Disk ≃ₜ Disk)) (deck : Γ →* (ClosedDisk ≃ₜ ClosedDisk))
+    (boundary : Γ →* (Circle ≃ₜ Circle)) (action : Γ →* (Ends ≃ₜ Ends))
+    (hdDisk_deck : ∀ δ (z : Disk),
+      (deck δ ⟨z.val, Metric.ball_subset_closedBall z.property⟩).val = (dDisk δ z).val)
+    (hbdry : ∀ δ (z : Circle),
+      (deck δ ⟨z.val, Metric.sphere_subset_closedBall z.property⟩).val = (boundary δ z).val)
+    (hact : ∀ δ (a b : Circle) (q : Ends), q.val = (a.val + b.val, a.val * b.val) →
+      (action δ q).val =
+        ((boundary δ a).val + (boundary δ b).val, (boundary δ a).val * (boundary δ b).val))
+    {μ : Measure Paths} {ends : Paths → Ends} (hends : ∀ᵐ c ∂μ, hasEnds c (ends c))
+    {Smap : Γ → Paths → Paths} (hSm : ∀ δ, Measurable (Smap δ))
+    (hSmp : ∀ δ, μ.map (Smap δ) = μ)
+    (hSae : ∀ δ, ∀ᵐ c ∂μ, (∃ r, ∀ t, Smap δ c t = dDisk δ (c (t + r))) ∧
+      ∀ t, ‖(Smap δ c 0).val‖ ≤ ‖(Smap δ c t).val‖ ∧
+        (‖(Smap δ c 0).val‖ = ‖(Smap δ c t).val‖ → 0 ≤ t))
+    (δ : Γ) :
+    ∀ᵐ c ∂μ, action δ⁻¹ (ends (Smap δ c)) = ends c ∧
+      ∃ r, ∀ t, Smap δ c t = dDisk δ (c (t + r)) := by
+  have hSe : ∀ᵐ c ∂μ, hasEnds (Smap δ c) (ends (Smap δ c)) :=
+    (⟨hSm δ, hSmp δ⟩ : MeasurePreserving (Smap δ) μ μ).quasiMeasurePreserving.ae hends
+  filter_upwards [hends, hSe, hSae δ] with c hc hSc ⟨⟨r, hr⟩, _⟩
+  have hact_eq := transportEnds (dDisk δ) (deck δ) (boundary δ) (action δ) (hdDisk_deck δ)
+    (hbdry δ) (hact δ) c (Smap δ c) (ends c) (ends (Smap δ c)) hc hSc r hr
+  refine ⟨?_, r, hr⟩
+  rw [← hact_eq, ← Homeomorph.mul_apply, ← map_mul, inv_mul_cancel, map_one]; rfl
+
+/-- Transport the endpoint-domain pairing to crossings inside a covering section `W`. -/
+private theorem deck_transport_bound
+    {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
+    {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
+    (g h k : SmoothMetric B M) (hg : NoConjugatePoints g) (hh : NoConjugatePoints h) (o : M)
+    [LocallyPathConnectedSpace M] [SemilocallySimplyConnectedSpace M]
+    (e : UniversalCover o ≃ₜ Disk) (p : C(Disk, M)) (hp : IsCoveringMap p)
+    (hpe : ∀ x : UniversalCover o, p (e x) = UniversalCover.proj x)
+    (hdist : letI : RiemannianBundle (fun x : UniversalCover o ↦ TangentSpace 𝓘(ℝ, B) x) :=
+        ⟨(k.universalCover o).toRiemannianMetric⟩
+      ∀ x y : UniversalCover o, Manifold.riemannianEDist 𝓘(ℝ, B) x y = ENNReal.ofReal
+        (2 * Real.arsinh (‖(e x).val - (e y).val‖ /
+          Real.sqrt ((1 - ‖(e x).val‖ ^ 2) * (1 - ‖(e y).val‖ ^ 2)))))
+    (deck : FundamentalGroup M o →* (ClosedDisk ≃ₜ ClosedDisk))
+    (boundary : FundamentalGroup M o →* (Circle ≃ₜ Circle))
+    (action : FundamentalGroup M o →* (Ends ≃ₜ Ends))
+    (hdeck : ∀ (δ : FundamentalGroup M o) (x : UniversalCover o),
+      (deck δ ⟨(e x).val, Metric.ball_subset_closedBall (e x).property⟩).val = (e (δ • x)).val)
+    (hbdry : ∀ (δ : FundamentalGroup M o) (z : Circle),
+      (deck δ ⟨z.val, Metric.sphere_subset_closedBall z.property⟩).val = (boundary δ z).val)
+    (hact : ∀ (δ : FundamentalGroup M o) (a b : Circle) (q : Ends),
+      q.val = (a.val + b.val, a.val * b.val) →
+        (action δ q).val =
+          ((boundary δ a).val + (boundary δ b).val, (boundary δ a).val * (boundary δ b).val))
+    (D : {S : Set (Ends × Ends) // MeasurableSet S ∧ S ⊆ (currentIntersection action).1 ∧
+      ∀ q : Ends × Ends, q ∈ (currentIntersection action).1 → ∃! z : Ends × Ends, z ∈ S ∧
+        ∃ δ : FundamentalGroup M o, z = (action δ q.1, action δ q.2)})
+    (τ_g τ_h : Measure Paths) [SFinite τ_g] [SFinite τ_h]
+    (ends_g ends_h : Paths → Ends) (hends_g_m : Measurable ends_g) (hends_h_m : Measurable ends_h)
+    (hends_g_ae : ∀ᵐ c ∂τ_g, hasEnds c (ends_g c)) (hends_h_ae : ∀ᵐ d ∂τ_h, hasEnds d (ends_h d))
+    (hrev_g : (unnormalizedLiouville g : Measure (UnitSphere g)).map (reversal g) =
+      unnormalizedLiouville g)
+    (hflow_g : ∀ t, (unnormalizedLiouville g : Measure (UnitSphere g)).map (geodesicFlow g t) =
+      unnormalizedLiouville g)
+    (hτ_g : (endpointCurrent g p hp).2.1 (unnormalizedLiouville g) τ_g)
+    (hrev_h : (unnormalizedLiouville h : Measure (UnitSphere h)).map (reversal h) =
+      unnormalizedLiouville h)
+    (hflow_h : ∀ t, (unnormalizedLiouville h : Measure (UnitSphere h)).map (geodesicFlow h t) =
+      unnormalizedLiouville h)
+    (hτ_h : (endpointCurrent h p hp).2.1 (unnormalizedLiouville h) τ_h)
+    (W : Set Disk) (hW_surj : p '' W = univ)
+    (hH_m : MeasurableSet {z : Paths × Paths | ∃ s t, z.1 s = z.2 t ∧ z.1 s ∈ W})
+    (hmeet : ∀ᵐ c ∂τ_g, ∀ᵐ d ∂τ_h, (ends_g c, ends_h d) ∈ D.val → ∃ s t, c s = d t) :
+    ((τ_g.map ends_g).prod (τ_h.map ends_h)) D.val ≤
+      (τ_g.prod τ_h) {z | ∃ s t, z.1 s = z.2 t ∧ z.1 s ∈ W} := by
+  let : SecondCountableTopology (UniversalCover o) := e.secondCountableTopology
+  let : Countable (FundamentalGroup M o) :=
+    MixedIntersectionBound.countable_deck_of_cover (UniversalCover.isCoveringMap o)
+      UniversalCover.proj_smul (UniversalCover.basepointLift o)
+  let dDisk := MixedIntersectionBound.deckDisk (B := B) o e
+  have hdDisk_eq (δ : FundamentalGroup M o) (x : UniversalCover o) : dDisk δ (e x) = e (δ • x) := by
+    simp [dDisk, MixedIntersectionBound.deckDisk]
+  have hdDisk_deck (δ : FundamentalGroup M o) (z : Disk) :
+      (deck δ ⟨z.val, Metric.ball_subset_closedBall z.property⟩).val = (dDisk δ z).val := by
+    have h1 : dDisk δ z = e (δ • e.symm z) := rfl
+    rw [h1]; simpa only [Homeomorph.apply_symm_apply] using hdeck δ (e.symm z)
+  obtain ⟨_, _, htr_g⟩ := GrassmannianYangyang.transverseDisintegration g hg o e p hp dDisk
+    hpe hdDisk_eq
+  obtain ⟨_, τ_g', _, huniq_g, htrans_g⟩ := htr_g (unnormalizedLiouville g) hrev_g hflow_g
+  choose T hT_m hT_mp hT_ae using fun δ ↦ (huniq_g τ_g hτ_g) ▸ htrans_g δ
+  obtain ⟨_, _, htr_h⟩ := GrassmannianYangyang.transverseDisintegration h hh o e p hp dDisk
+    hpe hdDisk_eq
+  obtain ⟨_, τ_h', _, huniq_h, htrans_h⟩ := htr_h (unnormalizedLiouville h) hrev_h hflow_h
+  choose U hU_m hU_mp hU_ae using fun δ ↦ (huniq_h τ_h hτ_h) ▸ htrans_h δ
+  have hw_cover (z : Disk) : ∃ δ : FundamentalGroup M o, dDisk δ z ∈ W := by
+    obtain ⟨w, hwW, hpw⟩ := hW_surj.symm ▸ mem_univ (p z)
+    have hproj : UniversalCover.proj (e.symm w) = UniversalCover.proj (e.symm z) := by
+      rw [← hpe (e.symm w), ← hpe (e.symm z), e.apply_symm_apply, e.apply_symm_apply, hpw]
+    obtain ⟨δ, hδ⟩ := UniversalCover.proj_eq_iff_mem_orbit.mp hproj
+    refine ⟨δ, ?_⟩
+    dsimp only at hδ
+    have h1 : dDisk δ z = e (δ • e.symm z) := rfl
+    rwa [h1, hδ, e.apply_symm_apply]
+  have hsep (x y : Ends) (i j : FundamentalGroup M o)
+      (hi : (action i⁻¹ x, action i⁻¹ y) ∈ D.val) (hj : (action j⁻¹ x, action j⁻¹ y) ∈ D.val) :
+      i = j := by
+    let q : Ends × Ends := (action i⁻¹ x, action i⁻¹ y)
+    have huniq := D.property.2.2 q (D.property.2.1 hi)
+    have hz1 : q ∈ D.val ∧ ∃ δ : FundamentalGroup M o, q = (action δ q.1, action δ q.2) :=
+      ⟨hi, 1, by simp⟩
+    have hz2 : (action j⁻¹ x, action j⁻¹ y) ∈ D.val ∧
+        ∃ δ : FundamentalGroup M o, (action j⁻¹ x, action j⁻¹ y) = (action δ q.1, action δ q.2) :=
+      ⟨hj, j⁻¹ * i, by simp [q, map_mul]⟩
+    have heq : (action (j⁻¹ * i) q.1, action (j⁻¹ * i) q.2) = (action 1 q.1, action 1 q.2) := by
+      simpa [q, map_mul] using huniq.unique hz2 hz1
+    have h1 := MixedIntersectionBound.action_free_on_linked k o e hdist deck boundary action
+      hdeck hbdry hact q (D.property.2.1 hi) (j⁻¹ * i) 1 heq
+    exact (inv_mul_eq_one.mp h1).symm
+  exact transportMeet τ_g τ_h ends_g ends_h hends_g_m hends_h_m
+    (fun c t ↦ c t) (fun d t ↦ d t) D.val D.property.1 W (fun δ z ↦ dDisk δ z) hw_cover
+    (fun δ x ↦ action δ⁻¹ x) (fun δ ↦ (action δ⁻¹).continuous.measurable) hsep T U
+    (fun δ ↦ ⟨hT_m δ, hT_mp δ⟩) (fun δ ↦ ⟨hU_m δ, hU_mp δ⟩)
+    (transport_ae_shift dDisk deck boundary action hdDisk_deck hbdry hact hends_g_ae hT_m hT_mp
+      hT_ae)
+    (transport_ae_shift dDisk deck boundary action hdDisk_deck hbdry hact hends_h_ae hU_m hU_mp
+      hU_ae)
+    hmeet hH_m
+
+universe u v
+
+/-- GE-S4-count. The ordered mixed Liouville intersection mass is bounded by the factor
+`2 / π` times the integral of the target speed against the source Liouville measure. -/
+public theorem mixedIntersectionBound
+    {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
+    (g h k : SmoothMetric B M) (hg : NoConjugatePoints g) (hh : NoConjugatePoints h) (o : M) :
+    letI := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
+    letI := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
+    letI : RiemannianBundle (fun x : UniversalCover o ↦ TangentSpace 𝓘(ℝ, B) x) :=
+      ⟨(k.universalCover o).toRiemannianMetric⟩
+    let disk : Set ℂ := Metric.ball 0 1
+    let closedDisk : Set ℂ := Metric.closedBall 0 1
+    let circle : Set ℂ := Metric.sphere 0 1
+    let E : Type := {q : ℂ × ℂ // ∃ a b : ℂ,
+      ‖a‖ = 1 ∧ ‖b‖ = 1 ∧ a ≠ b ∧ (a + b, a * b) = q}
+    ∀ (e : UniversalCover o ≃ₜ disk) (p : C(disk, M)) (hp : IsCoveringMap p),
+      (∀ x : UniversalCover o, p (e x) = UniversalCover.proj x) →
+      (∀ x y : UniversalCover o,
+        let z : ℂ := (e x).val
+        let w : ℂ := (e y).val
+        Manifold.riemannianEDist 𝓘(ℝ, B) x y =
+          ENNReal.ofReal
+            (2 * Real.arsinh (‖z - w‖ / Real.sqrt ((1 - ‖z‖ ^ 2) * (1 - ‖w‖ ^ 2))))) →
+      ∀ (deck : FundamentalGroup M o →* (closedDisk ≃ₜ closedDisk))
+        (boundary : FundamentalGroup M o →* (circle ≃ₜ circle))
+        (action : FundamentalGroup M o →* (E ≃ₜ E)),
+        (∀ (δ : FundamentalGroup M o) (x : UniversalCover o),
+          (deck δ ⟨(e x).val, Metric.ball_subset_closedBall (e x).property⟩).val =
+            (e (δ • x)).val) →
+        (∀ (δ : FundamentalGroup M o) (z : circle),
+          (deck δ ⟨z.val, Metric.sphere_subset_closedBall z.property⟩).val =
+            (boundary δ z).val) →
+        (∀ (δ : FundamentalGroup M o) (a b : circle) (q : E),
+          q.val = (a.val + b.val, a.val * b.val) →
+            (action δ q).val =
+              ((boundary δ a).val + (boundary δ b).val, (boundary δ a).val * (boundary δ b).val)) →
+        ∀ (D : {S : Set (E × E) // MeasurableSet S ∧ S ⊆ (currentIntersection action).1 ∧
+          ∀ q : E × E, q ∈ (currentIntersection action).1 → ∃! z : E × E, z ∈ S ∧
+            ∃ δ : FundamentalGroup M o, z = (action δ q.1, action δ q.2)})
+          (C K : (geodesicCurrents action).1),
+          liouvilleCurrent g p hp C.val → liouvilleCurrent h p hp K.val →
+          (currentIntersection action).2 D C K ≤
+            ENNReal.ofReal ((2 / Real.pi) *
+              ∫ z : UnitSphere g, Real.sqrt (h.inner z.val.proj z.val.snd z.val.snd)
+                ∂(unnormalizedLiouville g : Measure (UnitSphere g))) := by
+  dsimp only
+  let : LocallyPathConnectedSpace M := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
+  let : SemilocallySimplyConnectedSpace M := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
+  let : PathConnectedSpace M := pathConnectedSpace_iff_connectedSpace.mpr inferInstance
+  let : RiemannianBundle (fun x : UniversalCover o ↦ TangentSpace 𝓘(ℝ, B) x) :=
+    ⟨(k.universalCover o).toRiemannianMetric⟩
+  intro e p hp hpe hdist deck boundary action hdeck hbdry hact D C K hC hK
+  obtain ⟨_, hrev_g, hflow_g, τ_g, ends_g, hτ_g, hends_g_m, hends_g_ae, hmap_g⟩ := hC
+  obtain ⟨hSig_g, init_g, hinit_g_m, hinit_g_ae, hlift_g⟩ := hτ_g
+  have hK' : liouvilleCurrent h p hp K.val := hK
+  obtain ⟨_, hrev_h, hflow_h, τ_h, ends_h, hτ_h, hends_h_m, hends_h_ae, hmap_h⟩ := hK
+  obtain ⟨hSig_h, init_h, hinit_h_m, hinit_h_ae, hlift_h⟩ := hτ_h
+  have hsurj : Function.Surjective p := fun y ↦ by
+    obtain ⟨x, hx⟩ := UniversalCover.proj_surjective_of_preconnectedSpace o y
+    exact ⟨e x, (hpe x).trans hx⟩
+  obtain ⟨W, hW_m, hW_surj, hH_m, hsheet⟩ :=
+    sourceSheet g h p hp hsurj τ_g τ_h init_g hinit_g_m hlift_g
+  have hmt := GrassmannianYangyang.mixedTangenciesNull g h k hg hh o e p hp hpe hdist
+    deck boundary action hdeck hbdry hact
+  have hmeet : ∀ᵐ c ∂τ_g, ∀ᵐ d ∂τ_h, (ends_g c, ends_h d) ∈ D.val → ∃ s t, c s = d t := by
+    filter_upwards [hinit_g_ae, hends_g_ae] with c hc_lift hc_ends
+    filter_upwards [hinit_h_ae, hends_h_ae] with d hd_lift hd_ends hD
+    exact (hmt c (init_g c) (ends_g c) (fun t ↦ (hc_lift t).1) hc_ends).1 d (init_h d) (ends_h d)
+      (fun t ↦ (hd_lift t).1) hd_ends (D.property.2.1 hD)
+  have htrans_le : (currentIntersection action).2 D C K ≤
+      (τ_g.prod τ_h) {z | ∃ s t, z.1 s = z.2 t ∧ z.1 s ∈ W} := by
+    change (C.val.prod K.val) D.val ≤ _
+    rw [← hmap_g, ← hmap_h]
+    exact deck_transport_bound g h k hg hh o e p hp hpe hdist deck boundary action hdeck hbdry
+      hact D τ_g τ_h ends_g ends_h hends_g_m hends_h_m hends_g_ae hends_h_ae hrev_g hflow_g
+      ⟨hSig_g, init_g, hinit_g_m, hinit_g_ae, hlift_g⟩ hrev_h hflow_h
+      ⟨hSig_h, init_h, hinit_h_m, hinit_h_ae, hlift_h⟩ W hW_surj hH_m hmeet
+  have hdens := (GrassmannianYangyang.liouvilleCrossingDensity h k hh o e p hp hpe hdist
+    action K.val τ_h ends_h init_h hK' ⟨hSig_h, init_h, hinit_h_m, hinit_h_ae, hlift_h⟩
+    hends_h_m hends_h_ae hmap_h hinit_h_m (hinit_h_ae.mono fun _ hd t ↦ (hd t).1) hlift_h).1
+  refine htrans_le.trans (hsheet ?_)
+  filter_upwards [hinit_g_ae, hends_g_ae] with c hc_lift hc_ends
+  have htang := ((hmt c (init_g c) (ends_g c) (fun t ↦ (hc_lift t).1) hc_ends).2
+    K.val τ_h ends_h init_h hK' ⟨hSig_h, init_h, hinit_h_m, hinit_h_ae, hlift_h⟩
+    hends_h_m hends_h_ae hmap_h hinit_h_m (hinit_h_ae.mono fun _ hd t ↦ (hd t).1)).1
+  exact sectionwise_crossing_bound g h p τ_h init_h (hinit_h_ae.mono fun _ hd t ↦ (hd t).1)
+    (fun a b arc tan norm ha ht hn hfr S hS ↦ (hdens a b arc tan norm ha ht hn hfr).2 S hS)
+    W hW_m c (init_g c) (fun t ↦ (hc_lift t).1) htang
 
 end GrassmannianYangyang.Provider
