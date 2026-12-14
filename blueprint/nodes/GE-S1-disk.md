@@ -67,3 +67,4 @@ Justification: For each continuous line test the integral against the displayed 
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_7f92fae9ca38 | scope: statement | verdict: pass | campaign/reviews/main-lineapplications-statement-v1.md
+- 2026-12-14 | reviewer: ctx_0e94e12c86f6 | scope: acceptance | verdict: pass | campaign/reviews/lead2-s1-disk-acceptance-v1.md
