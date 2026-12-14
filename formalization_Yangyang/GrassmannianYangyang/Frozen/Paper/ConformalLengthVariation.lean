@@ -17,6 +17,7 @@ public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.ConformalLengthVariation
 
 @[expose] public noncomputable section
 
@@ -97,6 +98,7 @@ theorem conformalLengthVariation
                 HasDerivAt L
                   (∫ u in (0 : ℝ)..γ.period,
                     f i (baseProjection (conformalFamily g f t)
-                      (geodesicFlow (conformalFamily g f t) u γ.point))) 0 := by sorry
+                      (geodesicFlow (conformalFamily g f t) u γ.point))) 0 :=
+  Provider.conformalLengthVariation g hAux o f t ht i
 
 end GrassmannianYangyang
