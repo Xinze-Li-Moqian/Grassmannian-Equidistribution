@@ -130,3 +130,5 @@ GE-S6-O is Lead 4's sole claim. GE-S6-O and GE-S6-C are each direct GE-T1.1 proo
 The coordinator received the current node and blocker in msg_8e79157e3893. Intake received the copy in msg_d447afacce0d. Lead 4 holds the node pending GE-T1.4. No worker is active.
 
 The standing rule in msg_bc1e5cef363d keeps this claim through acceptance. After GE-S6-O is accepted, use `campaign_ops.py next-node --target GE-T1.1` and claim the highest-ranked available node in any package. Tell the corresponding lead which shared files will be touched when taking a node in that lead's package. Continue to rewrite or adapt proofs from the original library.
+
+Before launching any reviewer, apply the campaign-wide cap in msg_ec54f171574e. Use the third number from `sysctl -n vm.loadavg`. The cap is six below 10, four from 10 through 12, and two above 12. Prioritize acceptance reviews in GE-T1.1 critical-path order and choose an independent Codex or Antigravity reviewer across families, with Claude as the last resort.
