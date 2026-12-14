@@ -34,20 +34,23 @@ See [GE-D2-wave](GE-D2-wave.md), [GE-D1-flow](GE-D1-flow.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:144–151).
+Outline. Prove the first-order characteristic inclusion directly by constructing a forbidden regular direction (overleaf/sections/02-preliminaries.tex:281–284, paper/sections/02-preliminaries.tex:253–257 and paper/sections/03-conjugate-points.tex:144–147). Rewrite the arguments of `Microlocal.SolvesAnalyticTransport.characteristic` and `Microlocal.inner_eq_zero_of_analytic_vector_field` in the chart.
 
-~~~tex
-Analytic elliptic regularity for $X$ gives
-$\WF_A(u)\subset\{\xi(X)=0\}$. Since each $\varphi_t^g$ is an
-analytic diffeomorphism and $(\varphi_t^g)^*u=u$, covariance makes
-$\WF_A(u)$ invariant under cotangent transport. For
-$(z,\xi)\in\WF_A(u)$ take $\xi_t$ and $j(t)=\xi_t(V)$ as in
-Section~\ref{sec:fourier}. Then $j$ is a nonnegative Jacobi solution
-and cannot vanish together with its derivative. A zero would be a
-minimum, so $j>0$. This proves \eqref{eq:wavefront}.
-~~~
+### Step 1: Localize where the symbol is invertible
 
-Localize the X equation with analytic coefficients in each chart. Apply the strict characteristic theorem to annihilate the field. This proves the first-order homogeneous case of SW App. C p. 35 directly.
+Justification: Unpack weak transport as X=∑ aⱼvⱼ on Ω, with analytic scalar coefficients and ∑ aⱼ∂ᵥⱼu=0. Wavefront membership gives p∈Ω and ξ≠0. Suppose ⟨X(p),ξ⟩≠0. Choose a closed ball K about p inside Ω and an open cap around ξ/‖ξ‖ so that s(x,ω)=⟨X(x),ω⟩ stays bounded away from zero on K times the closed cap. On K the coefficients of X/s and their first derivatives have uniform analytic bounds A B^k k! for derivatives of order k by compactness and analyticity. Any smooth extension needed outside Ω is obtained by multiplying the entire equation by one plateau equal to one near K.
+
+### Step 2: Choose a bounded localizing family
+
+Justification: Fix an order m and constant bounding u on tests supported in K by their derivatives through m. For N≥1 put L=N+m. Convolve a fixed smooth inner plateau with L probability mollifiers each of radius δ/L, choosing δ small enough to leave a common neighborhood W of p unchanged at value one and all supports inside K. The resulting b_N have uniform bounds through m by differentiating the plateau, and bounds C(CL)^k through k=L by placing one derivative on each of k separate mollifiers. Thus b_N u are uniformly bounded by Leibniz, supported in K and equal to u on W. Use b₁ also for index zero and one fixed outer test equal to one near K.
+
+### Step 3: Iterate the transposed equation
+
+Justification: For η=rω in the cone, r=‖η‖>0, put e(x)=exp(−ir⟨x,ω⟩). Testing the equation with e b/s gives ir u(e b)=u(e T b), where T b=div(b X/s). Each iterate preserves support inside K. For 0≤j≤L and k≤L−j the sup norm of the k-th derivative of T^j b_N is bounded by C D^j (H L)^(j+k). Indeed choose H above the cutoff constant and 2B. In the Leibniz expansion for a first-order or zeroth-order coefficient, h derivatives on that coefficient cost at most A binom(k,h) B^h h!/(H L)^h ≤ A(B/H)^h relative to the next bound. Sum the geometric series and absorb the fixed number of terms into D.
+
+### Step 4: Obtain the cone bound
+
+Justification: For r≥1 iterate L times. The order-m estimate on e T^L b_N costs at most C(1+r)^m D^L(HL)^L. Dividing by r^L cancels r^m and leaves r^(−N). Since m is fixed, the extra polynomial in N from L=N+m is absorbed into C′(C′(N+1))^N. For r≤1 use the uniform order-m bound directly on the fixed outer test times e. These estimates give the chart Fourier witnesses on the open cone over the cap, contradicting wavefront membership. Hence ⟨X(p),ξ⟩=0.
 
 ## Lean correspondence
 
