@@ -3828,5 +3828,373 @@
     "external_inputs": [],
     "distance": "bridge needed",
     "gap": "Transfer the chart bound from the kernel derivative to the smooth representative in each gap."
+  },
+  {
+    "node": "GE-L3.3",
+    "package": "analytic",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.lemma33",
+        "file": "formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/Analytic.lean",
+        "line": 38,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Identify angular charts and convert the Liouville pairing to the scalar distribution by dividing out its positive analytic density."
+  },
+  {
+    "node": "GE-P3.4",
+    "package": "analytic",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.proposition34",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Proof.lean",
+        "line": 40,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.proposition34",
+        "file": "formalization/ExternalInputs/AnalyticApplications.lean",
+        "line": 117,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.abbondandoloMajer",
+        "node": "GE-X-abbondandoloMajer"
+      },
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      },
+      {
+        "declaration": "ExternalInputs.strohmaierWitten",
+        "node": "GE-T2.10"
+      },
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Package the off-orbit transverse mark and the fixed negative test in the strict rigidity hypothesis."
+  },
+  {
+    "node": "GE-S3-clear",
+    "package": "analytic",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.OrbitCharts.no_waveFront_of_negative_index",
+        "file": "formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticOrbit.lean",
+        "line": 76,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.FlowAtlas.analytic_of_negative_index",
+        "file": "formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticAtlas.lean",
+        "line": 47,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.OrbitCharts.analytic_of_negative_index",
+        "file": "formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticOrbit.lean",
+        "line": 86,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Use the transported no-wavefront conclusion and read its analytic representative in the project chart."
+  },
+  {
+    "node": "GE-S3-cone",
+    "package": "analytic",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.analytic_estimate_of_positive_modes",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Fourier/Angular/PositiveModes.lean",
+        "line": 76,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.HasPositiveAngularExpansion.nonneg_of_mem_chartAnalyticWaveFrontSet",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/Angular.lean",
+        "line": 23,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Absorb the positive base density into the amplitude and translate the cutoff estimate to the chosen Fourier phase."
+  },
+  {
+    "node": "GE-S3-continue",
+    "package": "analytic",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.constant_of_one_sided_waveFront",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Continuation.lean",
+        "line": 24,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.probability_eq_of_constant",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/MeasureIdentity.lean",
+        "line": 28,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.liouville_of_patch",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Patch.lean",
+        "line": 42,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.analytic_obstruction",
+        "file": "formalization/ExternalInputs/AnalyticApplications.lean",
+        "line": 60,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      },
+      {
+        "declaration": "ExternalInputs.strohmaierWitten",
+        "node": "GE-T2.10"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Subtract the constant on the open patch, apply the one-sided continuation result and recover the original probability."
+  },
+  {
+    "node": "GE-S3-cut",
+    "package": "analytic",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.exists_angular_cutoffs",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Fourier/Angular/Cutoff.lean",
+        "line": 129,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Restrict the common-support cutoff family to a compact angular interval and retain the stated derivative orders."
+  },
+  {
+    "node": "GE-S3-factor",
+    "package": "analytic",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.analytic_constant_at_crossings",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Analytic/TransverseZeros.lean",
+        "line": 112,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.analytic_constant_at_graph",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Analytic/GraphCrossings.lean",
+        "line": 16,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Straighten the graph and use off-axis zeros near each transverse crossing for division by the stable coordinate."
+  },
+  {
+    "node": "GE-S3-positive",
+    "package": "analytic",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.MotionAtlas.analytic_time_maps",
+        "file": "formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticAtlas.lean",
+        "line": 64,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.FlowAtlas.waveFront_bound",
+        "file": "formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticAtlas.lean",
+        "line": 42,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.OrbitCharts.waveFront_bound",
+        "file": "formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticOrbit.lean",
+        "line": 70,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Read the flow-atlas bound as positivity of the transported vertical component for every time."
+  },
+  {
+    "node": "GE-S3-realize",
+    "package": "analytic",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Surface.positiveAngularSpectrum_of_weakLimit",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/PositiveSeries.lean",
+        "line": 34,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.analytic_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Admissible.lean",
+        "line": 48,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.analytic_admissible",
+        "file": "formalization/ExternalInputs/AnalyticApplications.lean",
+        "line": 44,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Match the positive part of the distribution with the bounded scalar coefficients before the analytic regularity application."
+  },
+  {
+    "node": "GE-S3-saturate",
+    "package": "analytic",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Surface.analyticValue_flow",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/InvariantLocus.lean",
+        "line": 39,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.constant_at_homoclinic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Homoclinic.lean",
+        "line": 25,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.abbondandoloMajer",
+        "node": "GE-X-abbondandoloMajer"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Extract the weak-branch constancy argument from the local homoclinic proof using the analytic stable graph."
+  },
+  {
+    "node": "GE-S3-stable",
+    "package": "analytic",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.hyperbolic_saddle",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Multipliers.lean",
+        "line": 29,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.stableGraph_of_saddle",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/AbbondandoloMajer.lean",
+        "line": 61,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      },
+      {
+        "declaration": "ExternalInputs.abbondandoloMajer",
+        "node": "GE-X-abbondandoloMajer"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Combine a diagonal saddle return with the analytic graph and straighten its stable axis."
+  },
+  {
+    "node": "GE-S3-transverse",
+    "package": "analytic",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.FlowCoordinates.frequent_marks",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/Flow/HomoclinicReturns.lean",
+        "line": 43,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.constant_at_transverse",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Transverse.lean",
+        "line": 23,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.abbondandoloMajer",
+        "node": "GE-X-abbondandoloMajer"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Read the recurrent marks in the straightened chart. Preserve transverse arcs rather than only their germ-uniqueness consequence."
   }
 ]
