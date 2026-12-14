@@ -75,3 +75,4 @@ The closed set $π^{-1}C$ has zero Liouville mass by the normalized area margina
 ## Review log
 - 2026-12-14 | reviewer: ctx_b81aa6c7ee1f | scope: statement | verdict: pass | campaign/reviews/special-leaves-statement-v1.md
 - 2026-12-14 | reviewer: ctx_89b57ae28022 | scope: expansion | verdict: pass | campaign/reviews/special-primitive-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_9bddbfe74b02 | scope: acceptance | verdict: pass | campaign/reviews/lead2-s5-primitive-acceptance-v1.md
