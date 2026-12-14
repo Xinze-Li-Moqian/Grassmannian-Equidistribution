@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.evenTests
 lean_module: GrassmannianYangyang.Frozen.Paper.EvenTests
+provider_target: GrassmannianYangyang.Provider.evenTests
+provider_module: GrassmannianYangyang.Provider.Paper.EvenTests
+layer: paper
 lean_fingerprint: n1:00000000878156a0
 ---
 
@@ -55,6 +58,7 @@ Partial. The cited declarations cover ingredients only.
 - Adapt `GrassmannianEquidistribution.symmetrizedOrbit_map` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Orbital.lean:53` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.UnitTangent.line_eq_iff` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Lines.lean:58` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.SmoothMetric.line_eq_iff` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean:82` at `836d63c`.
+- Provider implementation: `GrassmannianYangyang.Provider.evenTests` in `GrassmannianYangyang.Provider.Paper.EvenTests`, descending the even part along `lineProjection g`, identifying its integral via `GrassmannianEquidistribution.SmoothMetric.liouville_reverse`, and concluding weak convergence via `ProbabilityMeasure.tendsto_iff_forall_integral_tendsto` and `GrassmannianEquidistribution.integral_weightedProbability`.
 
 ## Open issues
 
