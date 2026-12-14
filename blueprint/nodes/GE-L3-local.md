@@ -66,3 +66,4 @@ The generic jet supplier must deliver this chart convention. No independent norm
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_7b1d96c37203 | scope: statement | verdict: pass | campaign/reviews/cycles-bridges-statement-v1.md
+- 2026-12-14 | reviewer: ctx_2615565a1713 | scope: expansion | verdict: pass | campaign/reviews/cycles-local-expansion-v1.md
