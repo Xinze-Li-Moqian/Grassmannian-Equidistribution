@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · paper/sections/06-conclusion.tex:62-71"
 package: special
-statement_inputs: [GE-D1-orbit]
-proof_inputs: [GE-S6-quotient, GE-S6-lower]
+statement_inputs: [GE-D1-orbit, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base]
+proof_inputs: [GE-S6-lower]
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.periodicFibreLift
+lean_module: GrassmannianYangyang.Frozen.Paper.PeriodicFibreLift
 ---
 
 # GE-S6-lift: Lift quotient periods
@@ -46,7 +48,7 @@ no stationary points, since one would give arbitrarily short
 positive periods upstairs.
 ~~~
 
-Use [GE-S6-quotient](GE-S6-quotient.md), [GE-S6-lower](GE-S6-lower.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:62-71.
+Use [GE-S6-lower](GE-S6-lower.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:62-71.
 
 ## Lean correspondence
 

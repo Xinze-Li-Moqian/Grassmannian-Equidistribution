@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "paper/sections/06-conclusion.tex:73-77"
 package: special
-statement_inputs: [GE-D1-liouville]
+statement_inputs: [GE-D1-liouville, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D4-chi]
 proof_inputs: [GE-S6-quotient]
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.nullFibres
+lean_module: GrassmannianYangyang.Frozen.Paper.NullFibres
 ---
 
 # GE-S6-null: Singleton fibres almost everywhere

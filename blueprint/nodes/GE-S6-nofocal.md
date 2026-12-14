@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · overleaf/sections/06-conclusion.tex:7-7 · paper/sections/01-introduction.tex:119-123 · paper/sections/06-conclusion.tex:100-106"
 package: special
-statement_inputs: [GE-D1-orbitLaw, GE-D1-liouville, GE-D4-chi]
-proof_inputs: [GE-S6-null, GE-S6-spec, GE-S6-lift, GE-L2.2]
+statement_inputs: [GE-D1-orbitLaw, GE-D1-liouville, GE-D4-chi, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D1-orbit, GE-D1-reverse, GE-D1-sym]
+proof_inputs: [GE-S6-null, GE-S6-spec, GE-S6-lift, GE-L2.2, GE-S4-hyp, GE-S6-quotient]
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.noFocalApproximation
+lean_module: GrassmannianYangyang.Frozen.Paper.NoFocalApproximation
 ---
 
 # GE-S6-nofocal: Single-orbit approximation without focal points
@@ -43,7 +45,7 @@ surface apply the argument to the orientation cover and project its
 periodic orbits. In either case symmetrization preserves the limit.
 ~~~
 
-Use [GE-S6-null](GE-S6-null.md), [GE-S6-spec](GE-S6-spec.md), [GE-S6-lift](GE-S6-lift.md), [GE-L2.2](GE-L2.2.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:100-106.
+Use [GE-S6-null](GE-S6-null.md), [GE-S6-spec](GE-S6-spec.md), [GE-S6-lift](GE-S6-lift.md), [GE-L2.2](GE-L2.2.md), [GE-S4-hyp](GE-S4-hyp.md), [GE-S6-quotient](GE-S6-quotient.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:100-106.
 
 ## Lean correspondence
 
