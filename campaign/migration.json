@@ -1015,16 +1015,16 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Bounds": {
-   "commit": null,
+   "commit": "eb1bc7a0d017602579e1a6d8e5a6049f966ed0a8",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.StableManifold.Periodic"
    ],
    "depth": 9,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-213",
    "lines": 92,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:16:45+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.BranchCoordinates": {
    "commit": "7b88edd63f79e310153998b104fdf60e167aee33",
