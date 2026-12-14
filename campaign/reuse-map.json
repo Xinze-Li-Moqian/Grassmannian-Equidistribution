@@ -2374,5 +2374,367 @@
     "external_inputs": [],
     "distance": "identical",
     "gap": "Same completed square against a positive Jacobi solution with compact support on the test."
+  },
+  {
+    "node": "GE-D2-cover",
+    "package": "measures",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.projection",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/OrientationLift.lean",
+        "line": 27,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.deck",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/OrientationLift.lean",
+        "line": 31,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.metric",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/OrientationLift.lean",
+        "line": 79,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.sphereProjection",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/OrientationLift.lean",
+        "line": 103,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.sphereDeck",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/OrientationLift.lean",
+        "line": 108,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.sphereTwoSheeted",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Directions.lean",
+        "line": 39,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.TwoSheeted.lift",
+        "file": "formalization/GrassmannianEquidistribution/MeasureTheory/Measure/TwoSheeted.lean",
+        "line": 68,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean",
+        "line": 30,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Reuse the prescribed orientation cover, its metric and the two-sheeted sphere projection."
+  },
+  {
+    "node": "GE-L2.1",
+    "package": "measures",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.weak_limits_invariant",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Proof.lean",
+        "line": 27,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.admissible_closed_graph",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Proof.lean",
+        "line": 43,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.isCompact_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Proof.lean",
+        "line": 63,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.liouville_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Invariance.lean",
+        "line": 37,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Graph and weak-limit results are strict. The combined claim also needs membership on the base or orientation cover."
+  },
+  {
+    "node": "GE-L2.2",
+    "package": "measures",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.lift_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean",
+        "line": 52,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.map_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean",
+        "line": 66,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.map_liouville",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean",
+        "line": 86,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.uniqueness_descends",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean",
+        "line": 95,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Assemble the two admissibility maps, pushforward of Liouville probability and descent of uniqueness."
+  },
+  {
+    "node": "GE-S2-cont",
+    "package": "measures",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.continuous_liouville_reference",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Liouville.lean",
+        "line": 88,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.continuous_area",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Area.lean",
+        "line": 47,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.continuous_areaProbability",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Area.lean",
+        "line": 57,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.continuous_radialFlow",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/RadialFlow.lean",
+        "line": 53,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.continuous_metricSpray",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/MetricDependence.lean",
+        "line": 91,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Collect the reference-bundle convergence and area conclusions for the same varying sequence."
+  },
+  {
+    "node": "GE-S2-disint",
+    "package": "measures",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.disintegrate_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Disintegration/Proof.lean",
+        "line": 46,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.integral_disintegrate_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Disintegration/Proof.lean",
+        "line": 52,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.conditional_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Disintegration/Proof.lean",
+        "line": 61,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Package the disintegration kernel with its almost-everywhere reversal identity for Borel tests."
+  },
+  {
+    "node": "GE-S2-generator",
+    "package": "measures",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.integral_generator_eq_zero",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/Flow/Generator.lean",
+        "line": 25,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Surface.integral_flowDerivative_zero",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Generator.lean",
+        "line": 72,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.continuous_metricSpray",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/MetricDependence.lean",
+        "line": 91,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The forward integral identity does not prove the converse for ambient tests or the varying-generator uniform-limit clause."
+  },
+  {
+    "node": "GE-S2-graph",
+    "package": "measures",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.admissible_closed_graph",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Proof.lean",
+        "line": 43,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.reference_closed_graph",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Reference.lean",
+        "line": 87,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.compact_referenceAdmissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Reference.lean",
+        "line": 96,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Transport compact fibres and closed graph to the chosen reference sphere."
+  },
+  {
+    "node": "GE-S2-liouville",
+    "package": "measures",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.liouville_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Invariance.lean",
+        "line": 37,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.liouville_mem",
+        "file": "formalization/ExternalInputs/SupportApplications.lean",
+        "line": 29,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      }
+    ],
+    "distance": "identical",
+    "gap": "Same membership using the oriented input also on the connected double cover."
+  },
+  {
+    "node": "GE-S2-sheet",
+    "package": "measures",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.lift_integral",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean",
+        "line": 43,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.area_mass",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Area.lean",
+        "line": 40,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.area_lift",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Area.lean",
+        "line": 79,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.sphereProjection_flow",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Directions.lean",
+        "line": 73,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.sphereProjection_reverse",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Directions.lean",
+        "line": 60,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.lift_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean",
+        "line": 52,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.map_liouville",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean",
+        "line": 86,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Combine equal sheet weights, the area factor two, and commutation with reversal and flow."
+  },
+  {
+    "node": "GE-S2-weak",
+    "package": "measures",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.weak_limits_invariant",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Proof.lean",
+        "line": 27,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.weak_limit_varying_metric",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Reference.lean",
+        "line": 106,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.continuous_radial_time",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/RadialFlow.lean",
+        "line": 67,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Split projection, reversal and each fixed flow time into independent implications."
   }
 ]
