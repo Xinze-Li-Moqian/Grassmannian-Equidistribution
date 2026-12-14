@@ -1,7 +1,7 @@
 ---
 id: GE-S6-null
 kind: step
-status: statement-frozen
+status: formalized
 source: "paper/sections/06-conclusion.tex:73-77"
 package: special
 statement_inputs: [GE-D1-liouville, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D4-chi]

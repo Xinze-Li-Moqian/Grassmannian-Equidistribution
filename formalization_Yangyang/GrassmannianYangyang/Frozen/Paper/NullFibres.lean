@@ -9,6 +9,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 public import GrassmannianPorted.Paper.Definitions.Geometry.FreeClass
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 public import TauCeti.Geometry.Manifold.Orientation.Cover.Smooth
+import GrassmannianYangyang.Provider.Paper.NullFibres
 
 @[expose] public noncomputable section
 
@@ -55,6 +56,7 @@ theorem nullFibres
     (Function.Surjective q ∧ (∀ (t : ℝ) (z : S), q (Φ t z) = ψ t (q z)) ∧
       (∀ v w : S, q v = q w ↔ related v w)) →
     let N := {y : X | ¬(q ⁻¹' {y}).Subsingleton}
-    MeasurableSet N ∧ (m₀).map q N = 0 := by sorry
+    MeasurableSet N ∧ (m₀).map q N = 0 :=
+  Provider.nullFibres g p hp hs ψ hχ ho hf q
 
 end GrassmannianYangyang
