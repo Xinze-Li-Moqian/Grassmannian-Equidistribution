@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.currentTestRepresentation
+lean_module: GrassmannianYangyang.Frozen.Paper.CurrentTestRepresentation
 ---
 
 # GE-S4-test: Common cutoff representation
@@ -69,7 +71,7 @@ Use [GE-S4-track](GE-S4-track.md), [GE-S4-end](GE-S4-end.md), [GE-S4-radon](GE-S
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate uses one nonnegative compactly supported cutoff and one compact support for all radially identified tests. Its linewise clause gives integrability of the cutoff, a uniform positive lower bound on the denominator when the endpoint test is nonzero, and the normalized quotient with Lean's division by zero convention. Its integral clause compares the endpoint and local-lift projections of the frozen graph for each metric.
 
 ## Open issues
 
