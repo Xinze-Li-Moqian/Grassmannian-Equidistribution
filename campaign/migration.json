@@ -1958,7 +1958,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularIsometry": {
-   "commit": null,
+   "commit": "ff20bd2fc328b8851e48a9260183aaa7c9cec609",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularLaw",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.LocalIsometry"
@@ -1967,8 +1967,8 @@
    "holder": "Lead 6",
    "id": "MIG-149",
    "lines": 52,
-   "since": "2026-12-14T17:01:16+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:01:41+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularLaw": {
    "commit": "0ef6be904cef6deccd01a3d5eb3c5ac81a492f42",
@@ -1985,16 +1985,16 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Circle": {
-   "commit": null,
+   "commit": "3a0d975692f2d213f1dca21188c0429ce559b9aa",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularLaw"
    ],
    "depth": 4,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-150",
    "lines": 82,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:01:41+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Compact": {
    "commit": "67ae3e4923692f46d7fbb3da9c65edca6bedc74e",
