@@ -34,7 +34,7 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D2-mode](GE-D2-mode.md), [GE-D2
 
 ## Proof
 
-Outline. Construct the reconstruction on the complement of its singular support and restrict to a support-free neighborhood of the orbit (paper/sections/03-conjugate-points.tex:14–20, overleaf/sections/03-conjugate-points.tex:10–24). Rewrite `SmoothMetric.support_flow_iff` and the reduction `SmoothMetric.admissible_regular`. Its former `ExternalInputs.admissible_regular` is replaced here by the explicit low-mode argument.
+Outline. Construct the reconstruction on the complement of its singular support and restrict to a support-free neighborhood of the orbit (paper/sections/03-conjugate-points.tex:14–20, overleaf/sections/03-conjugate-points.tex:10–23,46–62). Rewrite `SmoothMetric.support_flow_iff` and the reduction `SmoothMetric.admissible_regular`. Its former `ExternalInputs.admissible_regular` is replaced here by the explicit low-mode argument.
 
 ### Step 1: Choose a single invariant distribution
 
@@ -50,18 +50,27 @@ Justification: For any open null neighborhood of z its image by φ_t is open by 
 
 ### Step 4: Glue the smooth representatives on W
 
-Justification: At each point take a neighborhood inside W with a smooth representative relative to Liouville probability, by the definition of singular support. On overlaps their difference integrates to zero against all supported smooth tests. If nonzero at a point, rotate its complex phase to have positive real part there and test with a nonnegative bump supported where that persists. Positive smooth Liouville density gives a contradiction. Thus the functions agree pointwise and define a smooth F on W. Extend arbitrarily off W. A smooth partition of unity over the compact support of each test in W gives the representation identity for u on W.
+Justification: At each point take a neighborhood inside W with a smooth representative relative to Liouville probability, by the definition of singular support. On overlaps their difference integrates to zero against all supported smooth tests. If nonzero at a point, rotate its complex phase to have positive real part there and test with a nonnegative bump supported where that persists. Positive smooth Liouville density gives a contradiction. Thus the functions agree pointwise and define a smooth F on W. Extend arbitrarily off W. For any test in W choose finitely many nonnegative smooth bumps supported in representative neighborhoods with sum positive on its compact support. Multiply the test by each bump divided by their sum where positive and extend by zero elsewhere. These pieces are smooth, since the sum stays positive near the support. Adding the local pairing identities gives the representation identity for u on W.
 
 ### Step 5: Convert weak transport into a pointwise identity
 
-Justification: For a smooth test f supported in W the generator derivative Xf is supported there too, so ∫F Xf dm=u(Xf)=0. The product Ff extended by zero is globally smooth. Invariance of Liouville probability gives ∫X(Ff) dm=0 by differentiation on the compact bundle. Equivalently this invariance follows from preservation of Hamiltonian volume and energy on the unit level. The product rule leaves ∫(XF)f dm=0. The same positive-density bump argument gives XF=0 on W. Use u with the original partial sums and this representative for recOn.
+Justification: For a smooth test f supported in W the generator derivative Xf is supported there too, so ∫F Xf dm=u(Xf)=0. The product Ff extended by zero is globally smooth. Apply [GE-X-liouville](GE-X-liouville.md) on this oriented closed surface. Its invariant measure dA_g dθ has total mass 2π area_g(M)>0. Division by this constant commutes with pushforward, so Liouville probability m is invariant at each time. Differentiate the constant integral of (Ff)∘φ_t at zero. Smoothness and compactness give a uniform bound on the time derivative for |t|≤1, justifying ∫X(Ff) dm=0. The product rule leaves ∫(XF)f dm=0. The same positive-density bump argument gives XF=0 on W. Use u with the original partial sums and this representative for recOn.
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
+Adapt the low-mode argument in Steps 1–2 to the full reconstruction 1+2∑ including the constant term. The zeroth mode is represented by one. Step 3 uses support invariance. The local representatives in Step 4 require the additional finite partition argument for a single pairing identity on W. Step 5 uses normalized Liouville invariance and integration of the flow derivative.
 
-- Import `GrassmannianEquidistribution.SmoothMetric.admissible_regular` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/RegularLocus.lean:34` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.support_flow_iff` from `formalization/GrassmannianEquidistribution/Paper/Section02/Disintegration/Proof.lean:78` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.SmoothMetric.admissible_regular` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/RegularLocus.lean:34` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.SmoothMetric.support_flow_iff` from `formalization/GrassmannianEquidistribution/Paper/Section02/Disintegration/Proof.lean:78` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Surface.zero_of_local_tests` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Separation.lean:78` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Surface.RepresentsOn.eq_on` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Representative.lean:51` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Surface.exists_representative` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Representative.lean:67` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Surface.SmoothTest.flowDerivative` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Differentiation.lean:41` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Surface.flowDerivative_support` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Differentiation.lean:71` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Surface.smoothTest_mul_of_support` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Differentiation.lean:84` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Surface.RepresentsOn.flowDerivative_zero` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/StrongTransport.lean:46` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Surface.integral_flowDerivative_zero` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Generator.lean:72` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.SmoothMetric.liouville_admissible_oriented` from `formalization/GrassmannianEquidistribution/Paper/External/Liouville.lean:70` at `836d63c`.
 
 ## Open issues
 
