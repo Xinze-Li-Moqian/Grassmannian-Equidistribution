@@ -65,3 +65,4 @@ Adapt `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_
 ## Review log
 
 - 2026-12-13 | reviewer: ctx_139ee486ebd4 | scope: statement | verdict: pass | campaign/reviews/density-statement-v2.md
+- 2026-12-13 | reviewer: ctx_aad9ef20ea61 | scope: expansion | verdict: pass | campaign/reviews/density-expansion-selection-and-c2.md

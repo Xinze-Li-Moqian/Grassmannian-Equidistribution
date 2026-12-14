@@ -63,3 +63,5 @@ The target specializes the registered contreras jet statement to the project sur
 - [filled] The area-preserving realization of the $C^3$ transition is obtained by the order-four generating-function polynomial. This preserves the prescribed finite jet while allowing the genuine smooth disk and hit time required by the frozen project definitions.
 
 ## Review log
+
+- 2026-12-13 | reviewer: ctx_aad9ef20ea61 | scope: expansion | verdict: pass | campaign/reviews/density-expansion-selection-and-c2.md
