@@ -4840,5 +4840,346 @@
     "external_inputs": [],
     "distance": "bridge needed",
     "gap": "Retain the linear lower bound used internally before taking the limit."
+  },
+  {
+    "node": "GE-T1.1",
+    "package": "main",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.surface_main_reduction",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Surfaces.lean",
+        "line": 33,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.arclength_conclusion",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Surfaces.lean",
+        "line": 51,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.main_of_individual",
+        "file": "formalization/ExternalInputs/DensityApplications.lean",
+        "line": 93,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Reduction",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.abbondandoloMajer",
+        "node": "GE-X-abbondandoloMajer"
+      },
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSingularSupport",
+        "node": "GE-T2.8"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.contreras",
+        "node": "GE-T2.11"
+      },
+      {
+        "declaration": "ExternalInputs.contrerasOliveira",
+        "node": "GE-X-contrerasOliveira"
+      },
+      {
+        "declaration": "ExternalInputs.liStaffa",
+        "node": "GE-X-liStaffa"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      },
+      {
+        "declaration": "ExternalInputs.morseIndex",
+        "node": "GE-X-morseIndex"
+      },
+      {
+        "declaration": "ExternalInputs.strohmaierWitten",
+        "node": "GE-T2.10"
+      },
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      },
+      {
+        "declaration": "ExternalInputs.whitneyApproximation",
+        "node": "GE-X-whitneyApproximation"
+      },
+      {
+        "declaration": "ExternalInputs.whitneyEmbedding",
+        "node": "GE-X-whitneyEmbedding"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "The density and generic-base applications are supplied. Residual individual convergence on the interior is still assumed."
+  },
+  {
+    "node": "GE-T1.3",
+    "package": "main",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.theorem13_of_density",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Surfaces.lean",
+        "line": 60,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.theorem13",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Rigidity.lean",
+        "line": 34,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.theorem13",
+        "file": "formalization/ExternalInputs/DensityApplications.lean",
+        "line": 64,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.abbondandoloMajer",
+        "node": "GE-X-abbondandoloMajer"
+      },
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSingularSupport",
+        "node": "GE-T2.8"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.contreras",
+        "node": "GE-T2.11"
+      },
+      {
+        "declaration": "ExternalInputs.contrerasOliveira",
+        "node": "GE-X-contrerasOliveira"
+      },
+      {
+        "declaration": "ExternalInputs.liStaffa",
+        "node": "GE-X-liStaffa"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      },
+      {
+        "declaration": "ExternalInputs.morseIndex",
+        "node": "GE-X-morseIndex"
+      },
+      {
+        "declaration": "ExternalInputs.strohmaierWitten",
+        "node": "GE-T2.10"
+      },
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      },
+      {
+        "declaration": "ExternalInputs.whitneyApproximation",
+        "node": "GE-X-whitneyApproximation"
+      },
+      {
+        "declaration": "ExternalInputs.whitneyEmbedding",
+        "node": "GE-X-whitneyEmbedding"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Use the same fourteen inputs as density, then transfer the marked cumulative statement to curve notation."
+  },
+  {
+    "node": "GE-T1.4",
+    "package": "main",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.theorem14_of_selection",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Proof.lean",
+        "line": 31,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Reduction",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Supply a reference metric, hmove and hsel. Handle empty domains before choosing the reference."
+  },
+  {
+    "node": "GE-S1-curves",
+    "package": "main",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.trajectory_isClosedGeodesic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/ClosedGeodesics/Proof.lean",
+        "line": 38,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.lift_trajectory",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/ClosedGeodesics/Proof.lean",
+        "line": 47,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.exists_trajectory_of_closed",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/ClosedGeodesics/Proof.lean",
+        "line": 51,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.arclength_conclusion",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Surfaces.lean",
+        "line": 51,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Combine the two conversions with unit-speed arclength integration over the marked period."
+  },
+  {
+    "node": "GE-S1-disk",
+    "package": "main",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.integral_liouville",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean",
+        "line": 77,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.UnitTangent.framedLaw_eq",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AngularLaw.lean",
+        "line": 53,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The smooth disk frontier and angular endpoints need null-boundary estimates and weak convergence on continuity sets."
+  },
+  {
+    "node": "GE-S1-even",
+    "package": "main",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.symmetrizedOrbit_map",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Orbital.lean",
+        "line": 53,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.line_eq_iff",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean",
+        "line": 82,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Construct a continuous descendant of the even test and use reversal symmetry to recover its Liouville integral."
+  },
+  {
+    "node": "GE-S1-frame",
+    "package": "main",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.UnitTangent.framedLaw_eq",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AngularLaw.lean",
+        "line": 53,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.integral_liouville",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean",
+        "line": 77,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.line_reverse",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean",
+        "line": 89,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.grassmannian_open_pos",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean",
+        "line": 72,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Split the full turn into equal half turns after projecting to lines and apply open-set positivity."
+  },
+  {
+    "node": "GE-S1-generic",
+    "package": "main",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.generic_base_of_liStaffa",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/LiStaffa.lean",
+        "line": 46,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.generic_base",
+        "file": "formalization/ExternalInputs/Applications.lean",
+        "line": 37,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.liStaffa",
+        "node": "GE-X-liStaffa"
+      }
+    ],
+    "distance": "identical",
+    "gap": "Same simultaneous continuous-test convergence for one sequence at a generic metric."
+  },
+  {
+    "node": "GE-S1-smooth",
+    "package": "main",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.baseEquidistributed_of_smooth_tests",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/SmoothTests/Proof.lean",
+        "line": 60,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Specialize the abstract projection and use that reversal fixes the base point."
   }
 ]
