@@ -1,7 +1,7 @@
 ---
 id: GE-S6-GB
 kind: theorem
-status: formalized
+status: accepted
 source: "paper/sections/06-conclusion.tex:7-9 · substitute Claire Burrin, Spectral theory of hyperbolic surfaces, ETH Spring 2021, §1.5 Theorem 6 p. 11"
 package: conclusion
 statement_inputs: [GE-D4-chi, GE-D1-area, GE-D1-metric]
