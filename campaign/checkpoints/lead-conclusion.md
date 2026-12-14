@@ -392,3 +392,9 @@ After the coordinator lifts the load pause, remove the local pause marker and re
 The serial build resumed under msg_a118e0bf1c78 and reused all 26 prior artifacts. The pinned Hermitian-line Euler-number endpoint compiled in the isolated overlay. The resumed run compiled 261 of its 272 remaining files, through `TauCeti.AlgebraicTopology.Cellular.EulerCharacteristic.MorseInequalities`, then exited 75 between files after 15-minute load readings of 12.92 and 13.09 and a burst of 15 host Lean processes. Lead 4 has no running Lean process and retains only GE-S6-GB.
 
 After the load pause lifts, remove the existing local pause marker and rerun the same dependency command. Log the remaining compilation separately from `compile-euler-resumed.log`. The local `check-complete.sh` script then checks the current Lean modules in sequence and runs the exact frozen-signature axiom probe without changing the frozen file. The orientation-free linked theorem has yet to be verified.
+
+### Shared-store provider verified and ready to link
+
+The CRC artifacts for all six requested TauCeti closures are present at the project pin. Lead 4 removed the local overlay under msg_8cdf685d59b9. All four project modules compiled sequentially against the shared store and passed quality with Lean linters. The copied frozen signature elaborated with the provider body and uses only propext, Classical.choice and Quot.sound. A scoped blueprint check confirmed the existing external interface before reclassification.
+
+The provider candidate and exact link instructions are in campaign/reviews/conclusion-gauss-bonnet-link.md. Once intake links and formalizes the node with the existing frozen fingerprint, run the scoped integration manifest and launch an independent acceptance review. No provider build or reviewer is active. GE-S6-GB remains the sole claim.
