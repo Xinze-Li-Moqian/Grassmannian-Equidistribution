@@ -62,3 +62,4 @@ The provider `GrassmannianYangyang.Provider.hopfCurvature` applies the frozen av
 ## Review log
 - 2026-12-13 | reviewer: ctx_602d5f6d18ac | scope: statement | verdict: pass | campaign/reviews/conclusion-eight-statements.md
 - 2026-12-13 | reviewer: ctx_27fdd043f0ee | scope: expansion | verdict: pass | campaign/reviews/conclusion-hopf-expansion.md
+- 2026-12-13 | reviewer: ctx_dee397afccc0 | scope: acceptance | verdict: pass | campaign/reviews/conclusion-hopf-acceptance.md
