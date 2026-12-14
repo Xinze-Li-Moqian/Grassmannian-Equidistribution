@@ -125,3 +125,4 @@ Frozen target `GrassmannianYangyang.fixedCurveCurrentSequence` in `GrassmannianY
 - 2026-12-13 | reviewer: ctx_9443b6a176cf | scope: statement | verdict: pass | campaign/reviews/selection-final8-statement-v1.md
 - 2026-12-13 | reviewer: ctx_808f85e254ba | scope: expansion | verdict: fail | campaign/reviews/selection-expansion-v3.md
 - 2026-12-13 | reviewer: ctx_7bce2a557c92 | scope: expansion | verdict: fail | campaign/reviews/selection-expansion-v5.md
+- 2026-12-14 | reviewer: ctx_d1835086c832 | scope: expansion | verdict: pass | campaign/reviews/selection-expansion-v6.md

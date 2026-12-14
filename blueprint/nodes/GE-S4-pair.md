@@ -97,3 +97,4 @@ The candidate uses the fundamental-group map of the frozen orientation-cover pro
 ## Review log
 - 2026-12-13 | reviewer: ctx_cbc90a4da3ad | scope: statement | verdict: pass | campaign/reviews/currents-orientation-cover-statement-v1.md
 - 2026-12-14 | reviewer: ctx_2a5b18e63140 | scope: expansion | verdict: fail | campaign/reviews/currents-orientation-cover-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_44e13a679953 | scope: expansion | verdict: pass | campaign/reviews/currents-orientation-cover-expansion-v2.md
