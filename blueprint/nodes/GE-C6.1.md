@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.sphereImplication
 lean_module: GrassmannianYangyang.Frozen.Paper.SphereImplication
 lean_fingerprint: n1:000000006452d803
+provider_target: GrassmannianYangyang.Provider.sphereImplication
+provider_module: GrassmannianYangyang.Provider.Paper.SphereImplication
+layer: paper
 ---
 
 # GE-C6.1: Corollary 6.1 · Sphere and projective plane
@@ -46,7 +49,7 @@ Justification: Fix an arbitrary sequence $a$ and its base equidistribution proof
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+`GrassmannianYangyang.Provider.sphereImplication` applies the frozen sphere uniqueness theorem and projects the second conjunct of `GrassmannianYangyang.projectUnique` for the same marked sequence and base convergence proof.
 
 ## Open issues
 
