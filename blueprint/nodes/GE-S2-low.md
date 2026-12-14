@@ -34,24 +34,23 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D2-mode](GE-D2-mode.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/02-preliminaries.tex:106–117).
+Outline. Use invariance on ambient tests and compute the Fourier pairing by conditional integration (paper/sections/02-preliminaries.tex:106–123 and overleaf/sections/02-preliminaries.tex:178–204). Adapt `SmoothMetric.firstIntegral_admissible`, `SmoothMetric.modeDensity_bound`, `SmoothMetric.zero_admissible` and `SmoothMetric.odd_admissible`.
 
-~~~tex
-For $\mu\in\mathcal P_g$ disintegrate over normalized area.
-Use a local oriented orthonormal frame to write
-\begin{equation}\label{eq:disintegration}
- d\mu=\frac{dA_g(x)}{A_g}\,d\mu_x(\theta),
- \qquad a_k(x)=\int e^{-ik\theta}\,d\mu_x(\theta).
-\end{equation}
-The conditional measures are probabilities almost everywhere.
-Regard $\mu$ as a scalar distribution relative to the invariant
-density $m_g$. Thus $X\mu=0$ and its $k$th mode is locally
-$\mu_k=a_k(x)e^{ik\theta}$. A change of frame changes the coefficient
-by the phase compensating the change of angle. We have
-$|a_k|\le1$, $\mu_0=1$, and $\mu_k=0$ for odd $k$ by reversal.
-~~~
+### Step 1: The measure pairing is a real weak first integral
 
-Apply GE-S2-disint and GE-X-blpSmoothProjection to the angular coefficients. Reversal kills odd modes. Apply the forward implication of GE-S2-generator to express flow invariance as the distributional equation.
+Justification: The probability integral is complex linear, commutes with conjugation, and is bounded by the uniform norm. In particular it sends test-null sequences to zero. To apply [GE-S2-generator](GE-S2-generator.md) to a smooth bundle test, take its real and imaginary parts. Extend each to the tangent bundle by radial normalization v↦v/‖v‖_g away from zero, multiplying by a smooth cutoff of ‖v‖²_g supported in (1/2,2) and equal to one near 1. Extend by zero near the zero section. These are smooth since the normalization is smooth in angular coordinates away from zero. Along unit trajectories the extensions have exactly the original derivatives. Invariance gives integral zero for each derivative, hence for the complex flow derivative.
+
+### Step 2: The canonical density is bounded everywhere
+
+Justification: Let κₓ be the canonical fibre kernel of μ. It is a Markov kernel at every base point, even where the conditional fibre support statement is only almost everywhere. The character on pairs (w,z) is exp(ikt) when z=Rₜw and zero off common fibres. It is measurable because the turn graph parametrization is a continuous injection from a compact space into a Hausdorff space and has continuous inverse on its closed image. The density bₖ(z)=∫characterₖ(w,z)dκ_{πz}(w) is measurable and bounded in modulus by one for every z. This argument uses no pointwise choice of a disintegration on an exceptional set.
+
+### Step 3: The density represents the distributional mode
+
+Justification: [GE-S2-disint](GE-S2-disint.md) gives the normalized base measure and almost-everywhere support on the corresponding fibre. In an oriented frame bₖ(x,θ)=exp(ikθ)∫exp(−ikφ)dκₓ(φ) there. Integrate bₖf against m_g, interchange the two angular integrals by boundedness, and translate θ to φ+t. The Haar integral in t is the test projection dualMode(k,f) at (x,φ), smooth by [GE-X-blpSmoothProjection](GE-X-blpSmoothProjection.md). Integrating against κₓ and normalized area gives μ(dualMode(k,f)), exactly HasMode with the bilinear pairing. The relative angle expression makes the identity independent of frame.
+
+### Step 4: Read the low modes and all odd modes
+
+Justification: For k=0 the density equals one on almost every fibre. Reversal invariance of the conditional probabilities from [GE-S2-disint](GE-S2-disint.md) makes the kth moment equal to (−1)ᵏ times itself, hence zero for odd k. Taking countable intersections permits all degrees on the same full-measure set. Step 3 gives the zeroth and odd pairing identities. Combine degrees zero and one with Step 1 to obtain Low, retaining the everywhere bound of Step 2.
 
 ## Lean correspondence
 
