@@ -787,7 +787,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.LiftSection": {
-   "commit": null,
+   "commit": "7578bcff332e2f84f93b7d0cdf6f1cedc27ab9a5",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.DifferentiableSection"
    ],
@@ -795,8 +795,8 @@
    "holder": "Statement lead",
    "id": "MIG-141",
    "lines": 58,
-   "since": "2026-12-14T17:00:05+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:00:22+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.LiftTransversality": {
    "commit": "6ea72e8f7e14844c473a6e0a461bf0e09dcf3c51",
@@ -913,11 +913,11 @@
     "GrassmannianEquidistribution.Dynamics.Flow.Saddle"
    ],
    "depth": 4,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-143",
    "lines": 56,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:00:21+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.SmoothMotion": {
    "commit": "d0ffc4025591abee3409a920709232e221dc7984",
