@@ -10,6 +10,7 @@ public import GrassmannianYangyang.Frozen.Paper.Represents
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 public import TauCeti.Geometry.Manifold.Riemannian.Jacobi.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import GrassmannianYangyang.Provider.Paper.PeriodicIndex
 
 @[expose] public noncomputable section
 
@@ -41,6 +42,7 @@ theorem periodicIndex (hg : NoConjugatePoints g) (γ : MarkedOrbit g) :
       ContDiff ℝ ∞ y ∧
       (∀ t : ℝ, y (t + γ.period) = σ * y t) →
       0 ≤ ∫ t in (0 : ℝ)..γ.period,
-        (deriv y t) ^ 2 - g.scalarCurvature (c t) / 2 * y t ^ 2 := by sorry
+        (deriv y t) ^ 2 - g.scalarCurvature (c t) / 2 * y t ^ 2 :=
+  Provider.periodicIndex g hg γ
 
 end GrassmannianYangyang
