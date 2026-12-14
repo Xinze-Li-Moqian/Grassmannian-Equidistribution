@@ -408,14 +408,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.FourierConvention": {
-   "commit": null,
+   "commit": "db09576acd9af9762991cc87eac9470c52644fa9",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-015",
    "lines": 104,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:23:30+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary": {
    "commit": null,
@@ -433,11 +433,11 @@
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-016",
    "lines": 67,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:23:01+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.Expansion": {
    "commit": null,
