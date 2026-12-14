@@ -1388,24 +1388,24 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.AnalyticFlow": {
-   "commit": null,
+   "commit": "31a78d5aeaabf611b6a1023b9a3d3833b76d5212",
    "deps": [],
    "depth": 0,
    "holder": "Statement lead",
    "id": "MIG-031",
    "lines": 50,
-   "since": "2026-12-14T16:39:29+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:39:48+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.FiniteOrder": {
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-032",
    "lines": 66,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:39:37+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.AnalyticDensity": {
    "commit": null,
