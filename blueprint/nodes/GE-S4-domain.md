@@ -66,3 +66,4 @@ Justification: All auxiliary lines meeting the compact set of Step 2 have endpoi
 ## Review log
 - 2026-12-13 | reviewer: ctx_1fb1504e6d65 | scope: statement | verdict: pass | campaign/reviews/currents-crossings-and-lifts-statement-v1.md
 - 2026-12-13 | reviewer: ctx_df5ab130845d | scope: expansion | verdict: pass | campaign/reviews/currents-measure-and-crofton-expansion.md
+- 2026-12-14 | reviewer: ctx_6edc8a8c29d1 | scope: acceptance | verdict: pass | campaign/reviews/lead-3-domain-acceptance.md
