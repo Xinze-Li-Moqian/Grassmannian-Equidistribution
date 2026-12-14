@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Paper.GenericJets
 public import GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers
+import GrassmannianYangyang.Provider.Paper.ResonanceGraph
 
 @[expose] public noncomputable section
 
@@ -29,6 +30,7 @@ theorem resonanceGraph
       ∀ t s : ℝ, s ∈ ann → ((G (t,s)).1 = t + 2*π*m ↔ s = h t) ∧
         0 < b * deriv (fun y ↦ (G (t,y)).1) s
     ∀ᶠ q : ℕ in atTop, ∃ m : ℤ, (b/|b|)*(2*π*m-q*a) ∈ Icc (2*π) (4*π) ∧
-      ∀ G : Plane → Plane, lift q large G → ∃ h : ℝ → ℝ, graph (G^[q]) m h := by sorry
+      ∀ G : Plane → Plane, lift q large G → ∃ h : ℝ → ℝ, graph (G^[q]) m h :=
+  Provider.resonanceGraph F a b D hd hz hb ha hj hs
 
 end GrassmannianYangyang

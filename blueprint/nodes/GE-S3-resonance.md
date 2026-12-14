@@ -1,7 +1,7 @@
 ---
 id: GE-S3-resonance
 kind: step
-status: statement-frozen
+status: formalized
 source: "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · paper/sections/02-preliminaries.tex:215-220"
 package: cycles
 statement_inputs: [GE-D2-jet]
