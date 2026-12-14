@@ -1,7 +1,7 @@
 ---
 id: GE-T1.1
 kind: theorem
-status: statement-frozen
+status: sketched
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:28-43 · paper/sections/01-introduction.tex:30-45 · paper/sections/06-conclusion.tex:18-46"
 package: main
 statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-line, GE-D1-law, GE-D1-lines, GE-D1-liouville, GE-D1-sphere]
@@ -78,3 +78,4 @@ Frozen `GrassmannianYangyang.theorem11` in `GrassmannianYangyang.Frozen.Paper.Th
 
 - 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
 - 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md
+- 2026-12-13 | reviewer: ctx_efad070460ee | scope: expansion | verdict: pass | campaign/reviews/main-theorem11-expansion-v1.md
