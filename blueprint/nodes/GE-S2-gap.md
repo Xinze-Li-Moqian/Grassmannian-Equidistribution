@@ -36,43 +36,19 @@ See [GE-D2-mode](GE-D2-mode.md).
 
 ## Proof
 
-Outline. On [0,1]×J′×(circle∖J), 1−z never vanishes. Induction gives a polynomial numerator over (1−z)^(m+1) for the mth derivative. Uniform continuity on this compact product gives uniform convergence at r=1 separately for every m. The empty product case is vacuous.
+Outline. Use the lifted angular derivative to reduce each order to continuity of a rational function on a compact set (overleaf/sections/02-preliminaries.tex:233–237 and paper/sections/03-conjugate-points.tex:32–39). Adapt `uniform_herglotz_on_gap` and `continuousAt_angularHerglotzDerivative` for a fixed arbitrary order.
 
-Reference argument (paper/sections/03-conjugate-points.tex:22–50).
+### Step 1: The denominator has a common lower bound
 
-~~~tex
-Around any such point take a product chart $U\times J$ in this
-smooth locus disjoint from the support. For almost every $x\in U$
-we have $\mu_x(J)=0$. By \eqref{eq:disintegration}, for $0<r<1$
-the angular Abel means of $F$ are
-\[
- 1+2\sum_{k\ge1}r^ka_k(x)e^{ik\theta}
-   =\int\frac{1+r e^{i(\theta-\phi)}}
-              {1-r e^{i(\theta-\phi)}}\,d\mu_x(\phi).
-\]
-The left side tends to $F$ in distributions by rapid decay of
-the test coefficients. On every $J'\Subset J$ the denominator on
-the right stays uniformly away from zero for $\phi\notin J$ as
-$r\uparrow1$. The kernel and its angular derivatives thus converge
-uniformly there. Bounded convergence therefore identifies the limit
-in distributions with the boundary value of the integral on
-$U\times J'$. Both representatives are smooth in the angle for
-almost every $x$. Thus for almost every $x$ the identity and its
-angular derivative hold for every $\theta\in J'$, giving
-\begin{equation}\label{eq:gap}
- \begin{aligned}
- F(x,\theta)&=i\int\cot\!\left(\frac{\theta-\phi}{2}\right)
-                                  d\mu_x(\phi),\\
- V\operatorname{Im} F(x,\theta)
-   &=-\frac12\int\csc^2\!\left(\frac{\theta-\phi}{2}\right)
-                                  d\mu_x(\phi)\le-\frac12 .
- \end{aligned}
-\end{equation}
-The inequality uses that $\mu_x$ has mass one. By smoothness it
-holds everywhere along the orbit.
-~~~
+Justification: If K or Jᶜ is empty the uniform estimate is vacuous. Otherwise K×Jᶜ is compact in the product of circles. For 1/2≤r≤1 and θ∈K, φ∉J, the equation r exp(i(θ−φ))=1 forces r=1 and θ=φ modulo 2π, impossible since K⊆J. Thus |1−r exp(i(θ−φ))| attains a strictly positive minimum on the compact product.
 
-The source argument is located at paper/sections/03-conjugate-points.tex:32-39.
+### Step 2: Compute derivatives without choosing an angle branch
+
+Justification: Set Q₀(z)=(1+z)/(1−z) and Qₙ₊₁(z)=iz Qₙ′(z). Each Qₙ is rational with no possible finite pole except 1. For z=r exp(i(θ−φ)), the lifted curve s↦z exp(is) stays away from 1 near zero. By induction its kernel has nth derivative Qₙ(z exp(is)) there, using the chain rule at every nearby s. Evaluation at zero is precisely angularHerglotzDerivative n r (θ−φ), also for n=0 and r=1.
+
+### Step 3: Obtain uniform convergence for each order
+
+Justification: For fixed n the formula in Step 2 is jointly continuous on [1/2,1]×K×Jᶜ by Step 1. Uniform continuity there gives a single δ for any tolerance by comparing (r,θ,φ) with (1,θ,φ). Eventually r lies in [1/2,1) and 1−r<δ in the left neighborhood filter. The resulting estimate holds for all pairs simultaneously. No uniformity in n is required.
 
 ## Lean correspondence
 
