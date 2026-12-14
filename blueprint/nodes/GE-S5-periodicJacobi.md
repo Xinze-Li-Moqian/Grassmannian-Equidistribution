@@ -63,3 +63,4 @@ Provider `GrassmannianYangyang.Provider.periodicJacobi` is proved with zero `sor
 ## Review log
 - 2026-12-14 | reviewer: ctx_f5ace7c946d1 | scope: statement | verdict: pass | campaign/reviews/geodesics-periodic-statement-v1.md
 - 2026-12-14 | reviewer: ctx_6d7a44327257 | scope: expansion | verdict: pass | campaign/reviews/geodesics-periodic-children-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_08e628b3f11a | scope: acceptance | verdict: pass | campaign/reviews/lead2-periodic-jacobi-acceptance-v1.md
