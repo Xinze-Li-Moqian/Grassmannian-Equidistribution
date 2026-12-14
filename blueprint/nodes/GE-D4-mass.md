@@ -14,6 +14,7 @@ ml: []
 lean_target: GrassmannianYangyang.unnormalizedLiouville
 lean_module: GrassmannianYangyang.Frozen.Paper.UnnormalizedLiouville
 lean_fingerprint: n1:0000000086b59cac:00000000cfc7b352
+layer: paper
 ---
 
 # GE-D4-mass: Unnormalized Liouville measure
