@@ -7,6 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.SmoothReturnFamily
 
 @[expose] public noncomputable section
 
@@ -48,6 +49,7 @@ theorem smoothReturnFamily
       (∀ᶠ p in 𝓝 (0 : ℝ × Plane), radial g (h p.1) (e.slice (F p)) =
         geodesicFlow (h p.1) (τ p) (radial g (h p.1) (e.slice p.2))) ∧
       ∀ᶠ t in 𝓝 (0:ℝ), F (t,x t) = x t ∧ 0 < τ (t,x t) ∧
-        (h t).HyperbolicReturn (radial g (h t) (e.slice (x t))) (τ (t,x t)) := by sorry
+        (h t).HyperbolicReturn (radial g (h t) (e.slice (x t))) (τ (t,x t)) :=
+  Provider.smoothReturnFamily g a ha ho h h0 hs
 
 end GrassmannianYangyang

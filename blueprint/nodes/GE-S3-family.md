@@ -1,7 +1,7 @@
 ---
 id: GE-S3-family
 kind: step
-status: statement-frozen
+status: formalized
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:267-274"
 package: density
 statement_inputs: [GE-D2-return, GE-D2-radial, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]

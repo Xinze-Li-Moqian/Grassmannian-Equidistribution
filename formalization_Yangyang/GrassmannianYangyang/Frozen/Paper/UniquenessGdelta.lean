@@ -5,6 +5,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.UniquenessGdelta
 
 @[expose] public noncomputable section
 
@@ -35,6 +36,7 @@ theorem uniquenessGdelta
     let bad := fun n : ℕ ↦ {h : G | ∃ μ : ProbabilityMeasure (UnitSphere h), μ ∈ admissible h ∧
       1/(n+1:ℝ) ≤ d (μ.map (radial h r)) ((liouville h).map (radial h r))}
     (∀ n : ℕ, IsClosed (bad n)) ∧ (⋃ n, bad n) = {h : G | admissible h = {liouville h}}ᶜ ∧
-      IsGδ {h : G | admissible h = {liouville h}} := by sorry
+      IsGδ {h : G | admissible h = {liouville h}} :=
+  Provider.uniquenessGdelta r d hc hz hs ht
 
 end GrassmannianYangyang
