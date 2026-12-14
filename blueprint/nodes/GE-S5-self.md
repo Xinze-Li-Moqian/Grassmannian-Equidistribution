@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.selfPairs
 lean_module: GrassmannianYangyang.Frozen.Paper.SelfPairs
+provider_target: GrassmannianYangyang.Provider.selfPairs
+provider_module: GrassmannianYangyang.Provider.Paper.SelfPairs
+layer: paper
 lean_fingerprint: n1:00000000ae600ad8
 ---
 
@@ -54,7 +57,9 @@ Justification: At every parameter a coordinate component of the immersed curve h
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The provider adapts the local exponential calculation from the original orbit proof. At a coincidence, small offsets in each geodesic arc give scaled vectors in a single normal neighborhood. A second meeting gives equality of those scaled vectors. Equal orientations force equal offsets, and opposite orientations would make the flow velocity at the midpoint equal to its reversal. The prime period excludes equality of lifted velocities for distinct parameters in the half-open interval.
+
+For finiteness the proof covers the compact closed coincidence set in the closed parameter rectangle. Each neighborhood from the exponential calculation meets the half-open self-pair set only at its center, if at all. This covers the diagonal and both sides of the period seam using the same argument. A finite subcover gives finitely many ordered pairs. Equality of line projections would give equality or reversal of the two unit velocities, so both alternatives are ruled out.
 
 ## Open issues
 
