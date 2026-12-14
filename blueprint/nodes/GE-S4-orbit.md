@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.orbitalCurrent
 lean_module: GrassmannianYangyang.Frozen.Paper.OrbitalCurrent
 lean_fingerprint: n1:0000000052a3b8fc
+provider_target: GrassmannianYangyang.Provider.orbitalCurrent
+provider_module: GrassmannianYangyang.Provider.Paper.OrbitalCurrent
+layer: paper
 ---
 
 # GE-S4-orbit: Orbital current identification
@@ -55,6 +58,12 @@ Justification: Above each distinct ideal axis translate there are $n$ actual lin
 ## Lean correspondence
 
 The candidate uses the class current graph on a marked orbit in the same disk as the endpoint graph. It scales the equal mixture of the full-period orbital probability and its reversal by the marked period, giving the full time measure including repeated traversals.
+
+The provider `GrassmannianYangyang.Provider.orbitalCurrent` is proved with zero `sorry` across four modules under `GrassmannianYangyang/Provider/Paper/`:
+- `OrbitalCurrent/PeriodicLift.lean` (`GrassmannianYangyang.Provider.OrbitalCurrent.exists_periodic_lift`, `GrassmannianYangyang.Provider.OrbitalCurrent.deck_action_props`, `GrassmannianYangyang.Provider.OrbitalCurrent.exists_earliest_closest`): lifts the marked closed geodesic from `Represents` to a periodic equivariant disk path and constructs earliest-closest-point centering.
+- `OrbitalCurrent/Stabilizer.lean` (`GrassmannianYangyang.Provider.OrbitalCurrent.orbit_stabilizer_and_period`): identifies the ideal axis via `GrassmannianYangyang.diskGeometry` and `GrassmannianYangyang.uniformHyperbolicTracking`, compares the ideal and actual-line stabilizers to produce the divisor $n \mid m$, least period $L$ with $T = (m/n) L$, and rules out orientation-reversing deck symmetries.
+- `OrbitalCurrent/TransverseMeasure.lean` (`GrassmannianYangyang.Provider.OrbitalCurrent.coset_time_sum_eq_period_volume`, `GrassmannianYangyang.Provider.OrbitalCurrent.fiber_count_eq_mul`): proves the local-sheet occupation-time sum over cosets of the actual stabilizer and the $n$-to-$1$ fiber count under the unordered endpoint map.
+- `OrbitalCurrent.lean` (`GrassmannianYangyang.Provider.orbitalCurrent`): builds the centered forward/reversed transverse counting measure with weight $(m/n)/2$, checks local-sheet disintegration against the full-period symmetrized orbital measure, and pushes forward to $m$ times counting measure on the distinct ideal axis translates.
 
 ## Open issues
 
