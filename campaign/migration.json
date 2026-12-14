@@ -2719,7 +2719,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section02.Lemma_2_6.Generator": {
-   "commit": null,
+   "commit": "c1110201f8302d6a3537f68cf993e4bb67d316dc",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.Generator",
     "GrassmannianEquidistribution.Paper.Definitions.Fourier.Transport",
@@ -2729,8 +2729,8 @@
    "holder": "Statement lead",
    "id": "MIG-238",
    "lines": 79,
-   "since": "2026-12-14T17:20:59+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:21:19+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section02.Lemma_2_7.Abel": {
    "commit": "796c0a515c777df31ed624121485d7d6092a1ebb",
@@ -2789,11 +2789,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Fourier.Transport"
    ],
    "depth": 13,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-239",
    "lines": 104,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:21:19+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.StrongTransport": {
    "commit": null,
