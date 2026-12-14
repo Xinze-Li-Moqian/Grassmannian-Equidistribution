@@ -2397,16 +2397,16 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.ClosedGeodesic": {
-   "commit": null,
+   "commit": "5b2b3d947715f2c5b0ec70ca12dc2d5f787502ab",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
    ],
    "depth": 5,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-163",
    "lines": 35,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:07:49+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.Conformal": {
    "commit": null,
@@ -2415,11 +2415,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
    ],
    "depth": 5,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-164",
    "lines": 74,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:07:38+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.FreeClass": {
    "commit": null,
