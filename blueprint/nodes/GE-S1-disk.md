@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.diskLimit
 lean_module: GrassmannianYangyang.Frozen.Paper.DiskLimit
 lean_fingerprint: n1:00000000c34cb039
+layer: paper
+provider_target: GrassmannianYangyang.Provider.diskLimit
+provider_module: GrassmannianYangyang.Provider.Paper.DiskLimit
 ---
 
 # GE-S1-disk: Disk and angle continuity sets
@@ -52,7 +55,11 @@ Justification: For each continuous line test the integral against the displayed 
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+- Provider module: `GrassmannianYangyang.Provider.Paper.DiskLimit`
+- Provider declaration: `GrassmannianYangyang.Provider.diskLimit` (exact signature match for `GrassmannianYangyang.diskLimit` in `GrassmannianYangyang.Frozen.Paper.DiskLimit`; unconditional, zero `sorry`)
+- Step 1: `framedLine_eq_iff`, `framedLineDescend`, `interiorTrivialization`, `isOpen_framedLineDescend_image`, `measurableSet_framedLineDescend_closed`
+- Step 2: `haarAddCircle_singleton`, `haarAddCircle_mk_Ioo`, `frontier_mk_subset`, `frontier_and_sandwich_W`, `fiber_line_law_eq` (via `GrassmannianYangyang.halfTurn` from `GE-S1-frame`), `lineProbability_apply_eq_lintegral`, `lineProbability_null_boundary_pieces`, `lineProbability_frontier_and_mass`
+- Step 3: `tendsto_projected_weightedProbability`, `diskLimit` (via `MeasureTheory.ProbabilityMeasure.tendsto_measure_of_null_frontier_of_tendsto'`)
 
 ## Open issues
 
