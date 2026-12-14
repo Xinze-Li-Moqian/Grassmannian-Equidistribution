@@ -1,7 +1,7 @@
 ---
 id: GE-S4-coverComparison
 kind: step
-status: statement-specified
+status: statement-frozen
 source: none
 package: currents
 statement_inputs: [GE-D1-metric]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.coverComparison
 lean_module: GrassmannianYangyang.Frozen.Paper.CoverComparison
+lean_fingerprint: n1:000000000d229b04
 ---
 
 # GE-S4-coverComparison: Uniform comparison of lifted metrics on the universal cover
