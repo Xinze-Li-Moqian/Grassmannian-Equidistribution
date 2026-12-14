@@ -123,3 +123,7 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
   ctx_8faa6c2760cb to take nodes marked reusable first (provider = bridge to the original theorem).
 - Unblock selection first (owner msg_cbe991f8af0e): GE-D5-class review ctx_5a844ccc4a16 running; currents freezes GE-D4-curve,
   GE-D4-length, GE-S4-crofton, GE-D4-L, GE-D4-push first.
+- 21:32: 15-min load 7.20 -> conclusion resumed (msg_a405c3f37062), review cap back to 4, relay told. Statement lead
+  still paused (owner decides). Dynamics: owner chose to move the 7 Section02 covering facts now (msg_fbfdc6cdb1ac);
+  dynamics close-out (all 10 accepted) waits until that move is committed and verified, then tell the relay.
+  GE-S4-hyp sketched; GE-S3-selectJets created (ab5e5c192) and frozen; density sketches incl. GE-P3.5 (5b6a38128).
