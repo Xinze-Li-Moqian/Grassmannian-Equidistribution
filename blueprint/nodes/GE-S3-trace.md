@@ -57,11 +57,11 @@ Use [GE-S3-action](GE-S3-action.md) for this implication. The detailed argument 
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Adapt `crossing_identity` and `action_minimum` from radii to the lifted angular equation and the periodic primitive of signed area displacement. `derivative_hyperbolic` excludes unit-modulus multipliers. Here the conclusion requires trace strictly above two for every sufficiently large q.
 
-- Import `GrassmannianEquidistribution.Elliptic.crossing_identity` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Crossing.lean:47` at `836d63c`.
-- Import `GrassmannianEquidistribution.Elliptic.action_minimum` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Action.lean:51` at `836d63c`.
-- Import `GrassmannianEquidistribution.Elliptic.derivative_hyperbolic` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Crossing.lean:28` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Elliptic.crossing_identity` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Crossing.lean:47` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Elliptic.action_minimum` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Action.lean:51` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Elliptic.derivative_hyperbolic` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Crossing.lean:28` at `836d63c`.
 
 ## Open issues
 
