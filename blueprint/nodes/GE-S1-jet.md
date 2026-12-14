@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.realizeTangentJet
 lean_module: GrassmannianYangyang.Frozen.Paper.RealizeTangentJet
 lean_fingerprint: n1:000000004eb918db
+provider_target: GrassmannianYangyang.Provider.realizeTangentJet
+provider_module: GrassmannianYangyang.Provider.Paper.RealizeTangentJet
+layer: paper
 ---
 
 # GE-S1-jet: Realize nearby marked tangent data
@@ -56,9 +59,9 @@ Fix any preferred chart $p$ and compact $A$ in its target. Cover $p^{-1}(A)$ by 
 
 ## Lean correspondence
 
-The cited motion theorem omits the common compact support in a single chart required here. Retain that support from the cutoff construction.
+The provider adapts the constructions in `GrassmannianEquidistribution.exists_smooth_motion_of_vector` and `GrassmannianEquidistribution.exists_smooth_tangent_motion`. The spatial cutoff fixes one closed ball in the preferred chart. A parameter cutoff keeps the Lipschitz bound below one for every term and leaves small parameters unchanged. The provider retains the compact image of that same ball under the inverse chart as the common support. Its tangent-map calculation transfers the value and directional derivative identities through the chart extension.
 
-- Adapt `GrassmannianEquidistribution.exists_smooth_tangent_motion` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Diffeomorph/TangentMotion.lean:61` at `836d63c`.
+The extended family is jointly smooth in the parameter and the manifold point. In any preferred chart, compactness gives eventual inclusion of each compact test set in the chart source after applying the diffeomorphisms. The derivative of a parameter slice is the joint iterated derivative restricted to directions with zero parameter component. It depends continuously on the parameter and spatial coordinates where the chart composition is defined. Compactness makes that continuity uniform on each test set, and at parameter zero the chart composition agrees locally with the identity.
 
 ## Open issues
 
