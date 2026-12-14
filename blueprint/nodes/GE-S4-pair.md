@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.orientationCoverIntersection
+lean_module: GrassmannianYangyang.Frozen.Paper.OrientationCoverIntersection
 ---
 
 # GE-S4-pair: Intersection descends
@@ -69,7 +71,7 @@ Use [GE-S4-domain](GE-S4-domain.md), [GE-S4-Bonahon](GE-S4-Bonahon.md) for this 
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate uses the fundamental-group map of the frozen orientation-cover projection to restrict the common disk action. The restriction of a current keeps its measure on the same endpoint space. The formula holds for any Borel fundamental domains upstairs and downstairs. Joint continuity uses the frozen vague topology on the current subspace. The two additivity and scalar identities are evaluated on the underlying product measures, with their finiteness stated in the extended nonnegative range.
 
 ## Open issues
 

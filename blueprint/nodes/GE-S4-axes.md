@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.orientationCoverAxisCounting
+lean_module: GrassmannianYangyang.Frozen.Paper.OrientationCoverAxisCounting
 ---
 
 # GE-S4-axes: Index-two axis counting
@@ -51,7 +53,7 @@ Use [GE-S4-hyp](GE-S4-hyp.md) for this implication. The detailed argument is loc
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate uses the fundamental-group homomorphism of the frozen orientation-cover projection. Both curve laws are the frozen closed-curve graph for the same boundary, with the action restricted upstairs. The equality adds the second-sheet translate. The cyclic stabilizer, disjoint two-sided orbit split, and even one-sided multiplicity are explicit conclusions.
 
 ## Open issues
 

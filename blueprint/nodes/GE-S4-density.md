@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.orientationCoverCurveDensity
+lean_module: GrassmannianYangyang.Frozen.Paper.OrientationCoverCurveDensity
 ---
 
 # GE-S4-density: Single-curve density downstairs
@@ -69,7 +71,7 @@ Use [GE-S4-Bonahon](GE-S4-Bonahon.md), [GE-S4-axes](GE-S4-axes.md) for this impl
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate gives positive weights and an approximating sequence of individual closed classes on the connected orientation double cover. The same endpoint measures, acted on through the fundamental-group map of the frozen projection, give the projected closed classes. Each downstairs measure includes the second-sheet translate and its weight is halved. Vague convergence of both sequences uses the frozen current topology on the single endpoint space.
 
 ## Open issues
 
