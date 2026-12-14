@@ -1,7 +1,7 @@
 ---
 id: GE-S5-uniform
 kind: step
-status: formalized
+status: accepted
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:143-156"
 package: selection
 statement_inputs: [GE-D5-conformal, GE-D4-length, GE-D4-curve, GE-D4-L, GE-D4-current, GE-D4-intersection, GE-D1-metric, GE-D1-region, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
@@ -109,3 +109,4 @@ Frozen target `GrassmannianYangyang.uniformLengthConvergence` in `GrassmannianYa
 - 2026-12-13 | reviewer: ctx_9443b6a176cf | scope: statement | verdict: fail | campaign/reviews/selection-final8-statement-v1.md
 - 2026-12-13 | reviewer: ctx_4f2036011393 | scope: statement | verdict: pass | campaign/reviews/selection-uniform-statement-v2.md
 - 2026-12-13 | reviewer: ctx_4a8fd70c09f9 | scope: expansion | verdict: pass | campaign/reviews/selection-expansion-v4.md
+- 2026-12-14 | reviewer: ctx_167170952c2e | scope: acceptance | verdict: pass | campaign/reviews/lead-3-uniform-length-acceptance.md

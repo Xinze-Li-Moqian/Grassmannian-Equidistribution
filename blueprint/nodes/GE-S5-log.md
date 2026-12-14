@@ -1,7 +1,7 @@
 ---
 id: GE-S5-log
 kind: step
-status: formalized
+status: accepted
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:143-154"
 package: selection
 statement_inputs: [GE-D5-conformal, GE-D4-length, GE-D4-curve, GE-D4-L, GE-D4-current, GE-D4-intersection, GE-D1-metric, GE-D1-region, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
@@ -100,3 +100,4 @@ The provider `GrassmannianYangyang.Provider.conformalLogComparison` uses the sam
 
 - 2026-12-13 | reviewer: ctx_9443b6a176cf | scope: statement | verdict: pass | campaign/reviews/selection-final8-statement-v1.md
 - 2026-12-13 | reviewer: ctx_808f85e254ba | scope: expansion | verdict: pass | campaign/reviews/selection-expansion-v3.md
+- 2026-12-14 | reviewer: ctx_b8539e93bca6 | scope: acceptance | verdict: pass | campaign/reviews/selection-log-acceptance-v1.md
