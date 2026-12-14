@@ -1,7 +1,7 @@
 ---
 id: GE-S3-action
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · paper/sections/02-preliminaries.tex:219-231"
 package: cycles
 statement_inputs: [GE-D2-jet]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.zeroMeanDisplacement
 lean_module: GrassmannianYangyang.Frozen.Paper.ZeroMeanDisplacement
+lean_fingerprint: n1:0000000058beb428
 ---
 
 # GE-S3-action: Radial displacement has a periodic primitive
