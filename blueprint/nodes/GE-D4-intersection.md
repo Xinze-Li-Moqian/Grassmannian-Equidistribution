@@ -1,7 +1,7 @@
 ---
 id: GE-D4-intersection
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:10-14 · paper/sections/04-currents.tex:13-22"
 package: currents
 statement_inputs: [GE-D4-current]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.currentIntersection
 lean_module: GrassmannianYangyang.Frozen.Paper.CurrentIntersection
+lean_fingerprint: n1:00000000c0bf7b6d:00000000d3bf6b7b
 ---
 
 # GE-D4-intersection: Linked-pair intersection
