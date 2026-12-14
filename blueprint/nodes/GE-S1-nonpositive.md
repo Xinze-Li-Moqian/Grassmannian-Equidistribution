@@ -1,7 +1,7 @@
 ---
 id: GE-S1-nonpositive
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "paper/sections/01-introduction.tex:102-113"
 package: special
 statement_inputs: [GE-D1-admissible, GE-D4-chi, GE-D1-projected, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D1-orbit, GE-D1-line, GE-D1-lines, GE-D1-law, GE-D1-normal, GE-D1-liouville]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.nonpositiveImplication
 lean_module: GrassmannianYangyang.Frozen.Paper.NonpositiveImplication
+lean_fingerprint: n1:0000000002fddef4
 ---
 
 # GE-S1-nonpositive: Base rigidity from ergodicity in nonpositive curvature
