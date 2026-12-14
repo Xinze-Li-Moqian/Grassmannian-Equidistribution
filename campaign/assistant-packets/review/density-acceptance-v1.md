@@ -2,7 +2,15 @@
 
 Handoff msg_7beeee8f3b4e. I authored no part of the targets.
 
-**All four PASS verdicts verified. Package-wide reviewer independence requires coordinator disposition.**
+**All four verdicts were published and accepted at 852567141. The three recorded conditions remain in force.**
+
+The coordinator confirmed node-level independence under `formalization.json` line 95. Earlier contributions to other nodes do not disqualify this reviewer.
+
+~~~text
+$ git show 852567141:formalization.json | grep -n independence_scope
+exit 0
+95:      "independence_scope": "node",
+~~~
 
 ## 1. Receipt
 
@@ -163,7 +171,7 @@ blueprint/nodes/GE-S3-Gdelta.md one new verdict, blank separators 0
 
 ## 4. Reviewer independence
 
-The reviewer at event 3473 disclaims authorship and has no contribution event. The resolver identifies only Codex authors for these nodes. Events 2985, 3083 and 3123 record a different Antigravity session contributing GE-S3-hyper in the same package before this review. Commit 46c8e7880 is an ancestor of this candidate. This conflicts with the assigned package-wide separation check despite distinct Dispatches.
+The reviewer at event 3473 disclaims authorship and has no contribution event. The resolver identifies only Codex authors for these nodes. Events 2985, 3083 and 3123 record a different Antigravity session contributing GE-S3-hyper in the same package before this review. Commit 46c8e7880 is an ancestor of this candidate.
 
 ~~~text
 $ head -13 campaign/reviews/density-acceptance-v1.md && grep -E 'PASS|FAIL' campaign/reviews/density-acceptance-v1.md | cut -c1-160 | head -12

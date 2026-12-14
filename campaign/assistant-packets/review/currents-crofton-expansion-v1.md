@@ -2,7 +2,15 @@
 
 Handoff msg_f0f2f540ea85. I authored no part of the target.
 
-**GE-S4-crofton — not ready: expansion FAIL on Steps 1 and 2, plus a package-level independence conflict.**
+**GE-S4-crofton — not ready: expansion FAIL on Steps 1 and 2.**
+
+The coordinator confirmed node-level independence under `formalization.json` line 95. Earlier contributions to other nodes do not disqualify this reviewer.
+
+~~~text
+$ git show 852567141:formalization.json | grep -n independence_scope
+exit 0
+95:      "independence_scope": "node",
+~~~
 
 The reviewer identifies missing restricted crossing-mass and measurability contracts involving GE-S4-densityAngle and GE-S4-actual. The prior statement PASS remains in the log. This packet makes no mathematical determination.
 
@@ -127,9 +135,9 @@ exit 0
 ### Finding 4 (PASS) — Length evaluation and marked minimum in Step 4 (`GE-D4-length`, `GE-S5-exist`, `GE-L5.1`)
 ~~~
 
-## 4. Independence exception
+## 4. Reviewer independence
 
-The reviewer at event 3177 has no recorded authorship. The contribution events list Codex. However, events 2956 and 2961 identify an earlier Antigravity worker on GE-S4-disk in currents. Its report identifies e52294e98 as the Lean commit and 1c1bab433 is the worker report commit. The helper predates the Crofton candidate. The two sessions are distinct, but both use Antigravity. This fails the assigned package-wide agent separation check. The resolver returns node scope and only Codex authors even when both agents are supplied. The coordinator should determine the applicable scope for re-review.
+The reviewer at event 3177 has no recorded authorship. The contribution events list Codex. However, events 2956 and 2961 identify an earlier Antigravity worker on GE-S4-disk in currents. Its report identifies e52294e98 as the Lean commit and 1c1bab433 is the worker report commit. The helper predates the Crofton candidate. The two sessions are distinct, but both use Antigravity. The resolver returns node scope and only Codex authors even when both agents are supplied.
 
 ~~~text
 $ python3 -c 'import json

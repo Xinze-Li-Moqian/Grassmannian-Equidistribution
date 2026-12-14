@@ -2,7 +2,15 @@
 
 Handoff msg_a2444bfd8a03. I authored no part of the targets.
 
-**GE-L4.1, GE-L4.2 and GE-S4-orbit — freezes verified, package-level independence requires coordinator disposition.**
+**GE-L4.1, GE-L4.2 and GE-S4-orbit — freezes verified.**
+
+The coordinator confirmed node-level independence under `formalization.json` line 95. Earlier contributions to other nodes do not disqualify this reviewer.
+
+~~~text
+$ git show 852567141:formalization.json | grep -n independence_scope
+exit 0
+95:      "independence_scope": "node",
+~~~
 
 ## 1. Receipt
 
@@ -170,7 +178,7 @@ GE-S4-orbit 3200dc063 sole verdict, blank separators 0 only freeze metadata, mod
 
 ## 4. Reviewer independence
 
-The Antigravity reviewer at event 3193 disclaims authorship. Contribution events and the node resolver identify Codex. However, another Antigravity session had already contributed the disk helper in e52294e98 before this candidate. This conflicts with the assigned package-wide agent separation check despite distinct Dispatches.
+The Antigravity reviewer at event 3193 disclaims authorship. Contribution events and the node resolver identify Codex. However, another Antigravity session had already contributed the disk helper in e52294e98 before this candidate.
 
 ~~~text
 $ head -13 campaign/reviews/currents-continuity-length-orbit-statement-v1.md && grep -E 'PASS|FAIL' campaign/reviews/currents-continuity-length-orbit-statement-v1.md | cut -c1-160 | head -12

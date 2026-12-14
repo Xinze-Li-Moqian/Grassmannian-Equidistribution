@@ -2,7 +2,15 @@
 
 Handoff msg_248c87634863. I authored no part of the targets.
 
-**All eight nodes — not ready under the package-wide independence check.** The reviewer recorded eight unconditional PASS verdicts. The node-level resolver cleared the reviewer. The coordinator needs to resolve the scope difference before relying on those verdicts.
+**All eight unconditional PASS verdicts were published and accepted at 852567141.**
+
+The coordinator confirmed node-level independence under `formalization.json` line 95. Earlier contributions to other nodes do not disqualify this reviewer. The coordinator confirmed that the line 56 parser mismatch concerns formatting only.
+
+~~~text
+$ git show 852567141:formalization.json | grep -n independence_scope
+exit 0
+95:      "independence_scope": "node",
+~~~
 
 ## 1. Strict receipt and manifests
 
@@ -284,7 +292,7 @@ exit 0
 | `GE-S4-diskBoundary` | step | project | `GrassmannianYangyang.poincareDiskBoundary` | `n1:00000000bcdf0710` | **PASS** |
 ~~~
 
-## 4. Independence exception
+## 4. Reviewer independence
 
 Event 3435 records the Antigravity reviewer, who disclaims authorship and has no recorded contribution. The contribution events list Codex. However, events 2956 and 2961 identify an earlier Antigravity proof worker for GE-S4-disk in currents. Its helper commit e52294e98 predates this candidate. The two Dispatches are distinct but use the same agent. The resolver checks node scope and returns only Codex authors even with both agents supplied. No evidence ties the reviewer personally to authoring these targets.
 
