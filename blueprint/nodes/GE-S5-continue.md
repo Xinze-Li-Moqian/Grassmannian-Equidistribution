@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.orbitContinuation
 lean_module: GrassmannianYangyang.Frozen.Paper.OrbitContinuation
 lean_fingerprint: n1:0000000083751f06
+provider_target: GrassmannianYangyang.Provider.orbitContinuation
+provider_module: GrassmannianYangyang.Provider.Paper.OrbitContinuation
+layer: paper
 ---
 
 # GE-S5-continue: Continuation at a prescribed period
@@ -85,10 +88,11 @@ Justification: Fix any base parameter $t_0 \in \operatorname{Fin} d \to \mathbb{
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.orbitContinuation` in `GrassmannianYangyang.Frozen.Paper.OrbitContinuation`. Exposes the open neighborhood `U ⊆ O`, local marked orbit branch `b : ∀ k : U, MarkedOrbit k.val`, preserved unoriented free class `Represents k.val δ (b k)`, initial match `(e ▸ b k) = a`, explicit exact hit equation `geodesicFlow k.val (b k).period (b k).point = (b k).point`, continuous period `k ↦ (b k).period`, continuous radially transported section point `k ↦ radial k.val g (b k).point` (satisfying `GE-S5-move` Step 2 note N-2), and `C^∞` dependence along finite-dimensional smooth metric families.
+Frozen target `GrassmannianYangyang.orbitContinuation` in `GrassmannianYangyang.Frozen.Paper.OrbitContinuation`, proved by `GrassmannianYangyang.Provider.orbitContinuation` in `GrassmannianYangyang.Provider.Paper.OrbitContinuation` (with helper module `GrassmannianYangyang.Provider.Paper.OrbitContinuation.RadialSpray`, using `GE-L5.2` `GrassmannianYangyang.uniqueNondegenerate`). Exposes the open neighborhood `U ⊆ O`, local marked orbit branch `b : ∀ k : U, MarkedOrbit k.val`, preserved unoriented free class `Represents k.val δ (b k)`, initial match `(e ▸ b k) = a`, explicit exact hit equation `geodesicFlow k.val (b k).period (b k).point = (b k).point`, continuous period `k ↦ (b k).period`, continuous radially transported section point `k ↦ radial k.val g (b k).point` (satisfying `GE-S5-move` Step 2 note N-2), and `C^∞` dependence along finite-dimensional smooth metric families.
 
-- Adapt `GrassmannianEquidistribution.EmbeddedFlow.SectionFamily.periodic_continuation` from `formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Periodic.lean:53` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.SmoothMetric.isOpen_of_smooth_families` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothFamilies.lean:23` at `836d63c`.
+- `GrassmannianYangyang.Provider.OrbitContinuation.unitSphereChartedSpace`, `unitSphere_isManifold`, `unitSphere_isSmoothEmbedding_val`, `retractToSphere`, `radialSpray`, `contMDiff_radialSpray_family`, `flowOf_radialSpray` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrbitContinuation/RadialSpray.lean`: equips `UnitSphere g` with its regular-level smooth 3-manifold structure and defines the radially conjugated geodesic spray and its flow.
+- `GrassmannianYangyang.Provider.orbitContinuation` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrbitContinuation.lean`: transfers `g.NondegenerateReturn` via `TauCeti.exists_partialDiffeomorph_mfderiv_eq_const` to `TauCeti.returnDerivative`, continues on the open `C²` positive-definite Banach cone via `TauCeti.exists_contMDiffAt_closedOrbit_continuation` (`n = 1`), preserves free homotopy class via `HasMonodromy.eventually_of_continuous` and `GrassmannianYangyang.Library.Measures.continuous_geodesic_from_reference`, and upgrades to `C^∞` along finite-dimensional smooth families via `n = ∞` continuation and local uniqueness.
+- References from `../formalization` (adapted/rewritten into our project rather than wrapped): `GrassmannianEquidistribution.EmbeddedFlow.SectionFamily.periodic_continuation` (`formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Periodic.lean:53`) and `GrassmannianEquidistribution.SmoothMetric.isOpen_of_smooth_families` (`formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothFamilies.lean:23`).
 
 ## Open issues
 
