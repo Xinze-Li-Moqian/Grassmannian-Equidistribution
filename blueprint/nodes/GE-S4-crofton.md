@@ -59,7 +59,8 @@ Candidate `GrassmannianYangyang.crofton` uses the same auxiliary disk homeomorph
 ## Open issues
 
 - [filled] The self-intersection calculation uses the local lift on a crossing-point transversal to recover exactly the downstairs mass. The angular marginal counts each crossing with its arclength parameter.
-- [doubt] The marked branch uses the orbital identification of GE-S4-orbit directly. Add that proof edge before the sketch. The formal interfaces of GE-S4-actual and GE-S4-densityAngle must expose measurable restricted crossing masses for the Fubini step.
+- [filled] The marked branch uses the orbital identification from GE-S4-orbit, which is now a direct proof input.
+- [note] The interfaces of GE-S4-actual and GE-S4-densityAngle need to expose the measurable restricted crossing masses used in Step 2.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_d7a69267d556 | scope: statement | verdict: pass | campaign/reviews/currents-crofton-statement-v1.md
