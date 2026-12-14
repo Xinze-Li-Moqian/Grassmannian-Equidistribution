@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:186-192"
 package: analytic
 statement_inputs: [GE-D2-KS, GE-D1-metric, GE-D1-orbit, GE-D2-return, GE-D1-flow, GE-D1-sphere]
-proof_inputs: [GE-S3-stable]
+proof_inputs: [GE-X-symplecticReturn, GE-X-abbondandoloMajer]
 owner: unassigned
 interface_version: 1
 difficulty: hard
