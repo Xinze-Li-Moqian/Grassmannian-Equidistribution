@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: [GrassmannianEquidistribution.Microlocal.mem_chartAnalyticWaveFrontSet_iff_of_pullback]
+lean_target: GrassmannianYangyang.analyticMap
+lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticMap
 ---
 
 # GE-S2-WF-map: Analytic pullback covariance

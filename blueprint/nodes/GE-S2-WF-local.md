@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: [GrassmannianEquidistribution.Microlocal.isAnalyticDirection_iff_hasAnalyticCutoffs, GrassmannianEquidistribution.Microlocal.hasAnalyticRepresentative_of_no_waveFront]
+lean_target: GrassmannianYangyang.analyticLocal
+lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticLocal
 ---
 
 # GE-S2-WF-local: Local cutoff criterion and analytic regularity

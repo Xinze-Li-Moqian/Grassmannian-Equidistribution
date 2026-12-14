@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: [GrassmannianEquidistribution.Microlocal.SolvesAnalyticTransport.characteristic]
+lean_target: GrassmannianYangyang.characteristic
+lean_module: GrassmannianYangyang.Frozen.Paper.Characteristic
 ---
 
 # GE-S2-WF-X: Transport characteristic set
