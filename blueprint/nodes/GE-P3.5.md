@@ -32,18 +32,32 @@ See [GE-D1-region](GE-D1-region.md), [GE-D1-admissible](GE-D1-admissible.md), [G
 
 ## Proof
 
-Outline. Use [GE-S3-mark](GE-S3-mark.md), [GE-S3-open](GE-S3-open.md), [GE-S3-approx](GE-S3-approx.md), [GE-S3-descend](GE-S3-descend.md), [GE-S2-closed](GE-S2-closed.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:208-329.
+Outline. Work on a compatible embedded analytic model, choose a smooth marked metric in an arbitrary relatively open part of the conjugate locus, then approximate the metric and apply analytic rigidity. Transport the dense locus back by the smooth metric homeomorphism.
+
+### Step 1: Choose and transport to an embedded analytic model
+
+Justification: At paper lines 309–311 choose the compatible analytic manifold $N$, the smooth diffeomorphism $\Phi:M\to N$, and the analytic embedding with injective tangent map from [GE-S3-model](GE-S3-model.md). Transport compactness, Hausdorffness, second countability and connectedness to $N$ by the diffeomorphism, and equip $N$ with its Borel measurable structure. The smooth metric pullback by $\Phi$ is a homeomorphism with inverse pullback by $\Phi^{-1}$. The metric-isometric tangent lift preserves unit speed, conjugates the flow and reversals and preserves normal index tests by curvature pullback and unchanged time. Using the Morse index characterization on both manifolds, absence of negative tests is preserved in both directions, hence the homeomorphism identifies the conjugate loci. These are the transport calculations of the original `TransferIndex.lean` and `Transfer.lean`.
+
+### Step 2: Select the tested hyperbolic mark in an arbitrary open set on the model
+
+Justification: Let $W$ be a nonempty relatively open set in the conjugate locus on $N$. The conjugate locus is open by [GE-S2-closed](GE-S2-closed.md), so the image of $W$ under subtype inclusion is open in the full smooth space. Apply [GE-S3-select](GE-S3-select.md) there to obtain a metric $g_0$, a prime marked orbit and one smooth compactly supported negative test $b$, together with generic jets and transverse intersections. Use [GE-S3-hyper](GE-S3-hyper.md) at $g_0$ to choose a hyperbolic mark with the same strictly negative test. [GE-L2.12](GE-L2.12.md) combines the selected jets and transverse intersections into the Kupka–Smale property. Apply [GE-S3-mark](GE-S3-mark.md) to this mark to get the designated oriented witness: the original mark if orientable, or the tested lift on the prescribed cover if nonorientable. This implements paper lines 208–265 on the smooth metrics of the model.
+
+### Step 3: Approximate within the open set where the tested mark exists
+
+Justification: By [GE-S3-open](GE-S3-open.md), the downstairs marked locus is open in the smooth metric topology and contains $g_0$. Intersect it with the ambient image of $W$. The smooth metric topology is induced by the product of compact-open chart derivative tests of all finite orders. A basic open set about $g_0$ inside this intersection uses finitely many such coordinates. Choose $r$ as the maximum of their orders and $2$, and use the same finite tests to obtain a chart $C^r$ neighborhood contained in the intersection. Apply [GE-S3-approx](GE-S3-approx.md) in the atlas of $N$ with the very embedding from Step 1. The resulting analytic metric belongs to the intersection, so it has the designated mark with a smooth compactly supported strict test. Step 4 uses that witness at the approximant.
+
+### Step 4: Obtain uniqueness on the model and transfer to the original manifold
+
+Justification: Apply [GE-S3-descend](GE-S3-descend.md) at the analytic approximant using the mark and test supplied by membership in the marked open locus. Its conclusion is exact uniqueness downstairs on $N$. The tangent lift of $\Phi$ is a probability-space isomorphism under pushforward. It conjugates flow and reversal and intertwines the base maps, and normalized area is carried to normalized area by the isometry. Hence it identifies admissible probabilities bijectively. It also carries the Liouville law to Liouville since normalized area and angular fibre probability are preserved by the isometry. Thus the metric pullback homeomorphism preserves singleton admissibility and carries density on the model conjugate locus back to the original one. The construction proves density by meeting every nonempty relatively open set.
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.proposition35` in `GrassmannianYangyang.Frozen.Paper.Proposition35`. Source conclusion. The literature assumptions of the existing reduction must be discharged in its provider. Borel data on the model vector space can be installed locally.
-
-- Import `GrassmannianEquidistribution.proposition35` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Proof.lean:34` at `836d63c`.
-- Adapt `ExternalInputs.proposition35` from `formalization/ExternalInputs/DensityApplications.lean:38` at `836d63c`.
+Port the assembly in the original `Proof.lean:34` with its explicit reductions in `Density.lean`, `Marked.lean`, `Approximation.lean` and `Transfer.lean` under `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/`. The density provider applies the frozen project results for the constituent steps. The original atlas transport proofs record how the period, area, and admissible fibres are related.
 
 ## Open issues
 
 - [note] Use the smooth generic stage before analytic approximation. No genericity upstairs or preservation of genericity after approximation is available.
+- [filled] The frozen GE-S3-approx v2 receives the embedding chosen in Step 1 on the same analytic atlas as the approximating metric.
 
 ## Review log
 

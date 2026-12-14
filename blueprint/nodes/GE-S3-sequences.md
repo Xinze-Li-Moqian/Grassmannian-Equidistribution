@@ -36,45 +36,44 @@ See [GE-D2-return](GE-D2-return.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:276–298).
+Outline. Solve the forward orbit equation on the Banach space of null sequences with one bounded inverse for the limiting saddle. Perturb the nonlinear equation in the uniform derivative norm and retain a common trapping square.
 
-~~~tex
-For continuity of the stable arcs in the $C^1$ topology, we use
-the sequence construction of \cite[Sections~2--3]{AbbondandoloMajer}.
-Recenter each return $\Phi$ at the continued fixed point. Write
-$c_0$ for the space of null sequences $x=(x_j)_{j\ge0}$ in the
-section coordinates, with the supremum norm.
+### Step 1: Invert the linear saddle recurrence on null sequences
 
-On a neighborhood of zero in $c_0$ consider the map
-\[
- x\longmapsto\bigl(\operatorname{pr}^s x_0,\,
-                   (x_{j+1}-\Phi(x_j))_{j\ge0}\bigr)
-\]
-where $\operatorname{pr}^s$ projects onto the original
-stable space $E^s$ along the unstable space. The map into
-$E^s\times c_0$ is $C^1$ jointly in $x$ and the $C^1$ map $\Phi$
-fixing zero, by uniform continuity of $D\Phi$ on a closed disk.
-At the original return and the zero sequence the derivative in $x$
-is invertible. One solves the stable recurrence forward from the
-prescribed stable component and the unstable recurrence backward
-from infinity, with geometrically summable bounds in both directions.
-Setting the sequence component of the image to zero, the implicit
-function theorem gives the local stable arc of initial points, varying
-continuously in $C^1$. Apply the same argument to inverse returns
-for the unstable arc.
-~~~
+Justification: Work in the fixed eigenbasis of the limiting map and the maximum norm. Write $A=\mathrm{diag}(\alpha,\beta)$ with $0<|\alpha|<1<|\beta|$. Let $c_0$ consist of plane-valued null sequences with the supremum norm. The linear operator
+$Lx=(x_0^s,(x_{j+1}-Ax_j)_{j\ge0})$
+from $c_0$ to $\mathbb R\times c_0$ is invertible. For data $(u,f)$ solve
+$x_j^s=\alpha^j u+\sum_{k<j}\alpha^{j-1-k} f_k^s$
+and
+$x_j^u=-\sum_{k\ge j}\beta^{j-1-k}f_k^u$.
+These formulas satisfy the prescribed stable initial coordinate and the recurrence, by canceling successive sums. They are null sequences. For the forward sum, a fixed finite prefix tends to zero geometrically and the remaining terms are bounded by the tail supremum of $f$ times $(1-|\alpha|)^{-1}$. For the backward sum, the whole expression is bounded by the tail supremum times $(|\beta|-1)^{-1}$. The geometric bounds give a finite inverse norm $C$. Uniqueness follows from the homogeneous stable recurrence with zero first coordinate and the homogeneous unstable recurrence, whose nonzero solutions grow.
 
-The source argument is located at paper/sections/03-conjugate-points.tex:276-298.
+### Step 2: Use a common contraction at the limiting and nearby maps
+
+Justification: Choose a closed plane square of radius $R>0$ in the interior neighborhood on which the maps are $C^1$. Shrink it so the limiting derivative differs from $A$ by at most $\varepsilon/2$, where $C\varepsilon<1/2$. For all sufficiently large indices the nearby derivatives differ from $A$ by at most $\varepsilon$ throughout this square, by the assumed uniform derivative convergence. For any such map $G$ including the limiting map, set $N_G(y)=G(y)-Ay$. It fixes zero, is $\varepsilon$-Lipschitz on the square by the derivative bound and sends null sequences in the square to null sequences term by term. With prescribed stable coordinate $u$, the iteration on $c_0$ is
+$K_{G,u}(x)=L^{-1}(u,(N_G(x_j))_{j\ge0})$.
+Its Lipschitz constant in $x$ is at most $q=C\varepsilon<1$. Choose $0<r<R$ small enough that $Cr<(1-q)R$. Then, for $|u|<r$, the iteration maps the closed radius-$R$ ball into itself and its fixed point has norm strictly below $R$, by comparison with zero. Banach's theorem gives a unique fixed point $X_G(u)$ in this closed ball for each such $u$.
+
+### Step 3: Identify the graph by the stated trapped-iterate condition
+
+Justification: By the fixed point equation the first stable coordinate of $X_G(u)_0$ is $u$, and its successive coordinates are the iterates of $G$ on this starting point. Put $w_G(u)=X_G(u)_0^u$. The iterate sequence stays in the closed square and tends to zero by membership in $c_0$. Conversely, for a point in the radius-$r$ square with the stated trapped convergence, its iterate sequence is in the closed ball of $c_0$ and solves exactly the same equation at its first stable coordinate. Uniqueness from Step 2 identifies its unstable coordinate with $w_G$. This gives both directions at the prescribed $R$ and $r$.
+
+### Step 4: Differentiate the fixed point and compare graph derivatives uniformly
+
+Justification: On the open sequence ball let the termwise derivative of $x\mapsto (N_G(x_j))_j$ send $v$ to $(DN_G(x_j)v_j)_j$. The uniform derivative bound makes this a bounded operator on $c_0$. The uniform continuity of $DN_G$ on the compact plane square and the segment integral remainder estimate imply Fréchet differentiability and continuity of this derivative in the supremum norm. Thus the implicit function theorem applies at each fixed point since $I-D_xK_{G,u}$ is invertible with inverse norm at most $(1-q)^{-1}$, by the Neumann series. It gives $X'_G(u)=(I-D_xK_{G,u})^{-1}L^{-1}(1,0)$, and consequently $w_G$ is $C^1$ on $(-r,r)$.
+
+For the limiting map $F$ and nearby map $G_i$, the contraction bound yields
+$\sup_{|u|<r}\|X_{G_i}(u)-X_F(u)\|_\infty
+ \le C(1-q)^{-1}\sup_{\|y\|\le R}\|G_i(y)-F(y)\|$.
+Uniform convergence of derivatives and uniform continuity of $DF$ on the closed square therefore give uniform convergence of the operators $D_xK_{G_i,u}$ at the respective solutions on the entire interval. The identity $A_i^{-1}-A^{-1}=A_i^{-1}(A-A_i)A^{-1}$ with the uniform inverse bound then yields uniform convergence of $X'_{G_i}$ to $X'_F$. Bounded coordinate evaluation gives the two uniform graph limits. At the finitely many early indices where the contraction estimates were unavailable, set the graph equal to the limiting graph. This supplies the requested $C^1$ regularity at every index and preserves the eventual characterization and both limits.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
-
-- Import `GrassmannianEquidistribution.Saddle.stable_sequences` from `formalization/GrassmannianEquidistribution/Dynamics/StableManifold/StableSequences.lean:25` at `836d63c`.
-- Import `GrassmannianEquidistribution.Saddle.stable_graph` from `formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Graph.lean:54` at `836d63c`.
-- Import `GrassmannianEquidistribution.EmbeddedFlow.SectionFamily.Periodic.flipped_saddle` from `formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Reverse.lean:83` at `836d63c`.
+Adapt the fixed-point sequence and trapped-graph constructions in `formalization/GrassmannianEquidistribution/Dynamics/StableManifold/StableSequences.lean:25–57` and `Graph.lean:54–111` to an arbitrary convergent sequence of maps. Use the same map and derivative norm estimates on a common square and apply the conclusion to inverse germs in exchanged axes when used for unstable branches.
 
 ## Open issues
+
+- [filled] The perturbation proof uses uniform estimates for each germ and the derivative of the fixed point with respect to its stable coordinate. No differentiability in the sequence index is needed.
 
 
 

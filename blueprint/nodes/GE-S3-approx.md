@@ -32,40 +32,31 @@ See [GE-D1-metric](GE-D1-metric.md), [GE-D2-cover](GE-D2-cover.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:306–322).
+Outline. On the fixed embedded analytic model, approximate smooth Euclidean symmetric coefficients in finite-order chart neighborhoods. Transfer this to density of analytic symmetric sections, restrict to the positive metric cone and pull the resulting analytic metric back to the orientation cover.
 
-~~~tex
-Since $M$ is compact, a basic smooth neighborhood imposes only
-finitely many derivative bounds. Choose a finite $r\ge2$ and a $C^r$
-ball about $g_0$ small enough for the preceding persistence and with
-all its smooth metrics in $\mathcal U$. By Whitney
-\cite[Section~8, Theorem~1]{Whitney} choose a compatible analytic
-structure and analytic embedding $\iota:M\hookrightarrow\mathbb R^N$.
-Identify $T_xM$ with its image and let $P_x$ be orthogonal projection
-onto it. Since $v=\sum_j d\iota_j(v)P_xe_j$ for a tangent vector $v$,
-\[
- g_0=\sum_{j,k}a_{jk}\,d\iota_j\otimes d\iota_k,\qquad
- a_{jk}(x)=g_0(P_xe_j,P_xe_k).
-\]
-Approximate the coefficients for $j\le k$ in $C^r$ by analytic
-functions \cite[Section~8, Theorem~2(a),(d)]{Whitney} and extend by
-symmetry. For a sufficiently close approximation the resulting tensor
-$g$ is positive definite and lies in the ball. Its pullback, when
-needed, is analytic in the lifted atlas.
-~~~
+### Step 1: Apply Whitney to a finite-dimensional coefficient target
 
-Use [GE-S3-model](GE-S3-model.md), [GE-X-whitneyApproximation](GE-X-whitneyApproximation.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:306-322.
+Justification: Let $H$ be the Euclidean ambient space and $E$ the finite-dimensional real space of symmetric bilinear forms on $H$. Choose a linear equivalence from $E$ to a Euclidean space of its dimension. Use the analytic embedding supplied in the v2 statement for the source and the identity analytic embedding for this Euclidean target. For the source, recenter analytic charts at their chosen centers and choose small positive radii with closed balls in the chart targets. Compactness and shrinking give finitely many such balls whose smaller concentric balls cover the source. A finite chart family automatically satisfies the source finiteness condition. On the target, use translations of the identity chart centered at integer lattice points and balls of a fixed radius greater than the distance to the nearest lattice center. Every point is covered, all closed balls lie in the full chart targets, and only finitely many translates meet a given compact set because their lattice centers lie in a fixed bounded enlargement of the compact set.
+
+### Step 2: Convert derivative estimates into any selected finite-order coefficient neighborhood
+
+Justification: Apply [GE-X-whitneyApproximation](GE-X-whitneyApproximation.md) at the selected finite order to the Euclidean coordinates of the smooth coefficient map and a positive constant tolerance. The target charts are translations. Their differences at order zero and differences of derivatives through the chosen order equal those in the fixed Euclidean coordinates. At order $d$, the Whitney estimate is for the basis inputs of a $d$-linear form. Expanding each unit vector in the fixed orthonormal basis bounds its operator norm by the maximum basis estimate times a finite dimension-dependent factor, for example $(\dim B)^d$ when $d>0$ and $1$ for $d=0$. Thus the approximation is uniformly small in all required derivatives on the chosen source chart balls. For a compact test set of the finite-order topology, take a finite closed refinement of its cover by these smaller balls. The transition maps between the test chart and each selected analytic ball have bounded derivatives through the order on the corresponding compact pieces. The chain rule bounds the derivatives of the difference in the test chart by finite multiples of the estimates in those balls, including the zero-order term. The inverse linear coefficient equivalence contributes its fixed operator norm. Choose the Whitney tolerance below the minimum of the finitely many desired test tolerances divided by these bounds. The analytic map returned by Whitney then meets the selected finite-order neighborhood. Since smooth neighborhoods of coefficient maps have a basis of finitely many chart derivative tests, finite-order approximation yields smooth density of analytic coefficient maps by the finite-order-lift argument in the original proof.
+
+### Step 3: Transfer coefficient density to analytic positive metrics
+
+Justification: At each point $x$ the linear map $T_x:E\to\operatorname{Sym}^2(T_x^*M)$ is pullback by $d\iota_x$. Its surjectivity follows from injectivity of $d\iota_x$. Use a left inverse of this linear map, or orthogonal projection onto the image followed by the inverse on the image, to extend any form on the tangent space. The analytic embedding gives an analytic bundle map $T$, since its local coefficient formula uses products of entries of the analytic derivative. The induced operator on smooth sections is continuous and surjective by local right inverses and a smooth partition of unity on the compact source. It maps analytic coefficients to analytic sections. The dense set of analytic coefficient maps therefore has dense image among smooth symmetric sections. The smooth topology on metrics is the topology induced by its open embedding into the positive symmetric sections. In local frames, positivity remains open under a uniform zero-order bound on the compact base, since the starting metric has a positive lower bound on the reference unit vectors. Hence any smooth-open neighborhood of a metric corresponds to an open portion of the symmetric section space containing its image and contains an analytic positive metric.
+
+### Step 4: Meet the chart Cʳ neighborhood and obtain analytic pullback
+
+Justification: The identity from chart $C^\infty$ metrics to chart $C^r$ metrics is continuous by antitonicity of the chart topology in the order. The given neighborhood at the starting metric is therefore also a smooth neighborhood. Density from Step 3 gives an analytic metric in it. Its analytic pullback along the fixed orientation covering projection is analytic in the lifted analytic atlas, because that projection is an analytic local diffeomorphism and its tangent map gives the pullback tensor. This is exactly the metric component of the frozen orientation cover.
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
-
-- Import `GrassmannianEquidistribution.analytic_metric_density` from `formalization/GrassmannianEquidistribution/Paper/External/Whitney.lean:54` at `836d63c`.
-- Import `GrassmannianEquidistribution.proposition35_on_analytic_model` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Approximation.lean:56` at `836d63c`.
+Port the assembly of formalization/GrassmannianEquidistribution/Paper/External/Whitney.lean:54–59 and its symmetric-section step in formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/AnalyticDensity.lean:39–61. The provider must derive finite-order coefficient neighborhood approximation from the registered derivative estimates on recentered charts. The original proof takes that neighborhood approximation as an input.
 
 ## Open issues
 
-- [filled] Version 2 records the analytic immersion and embedding on the same atlas as the metric. Proposition 3.5 supplies this embedding from its compatible model choice.
+- [filled] The approved v2 statement supplies the embedding of the fixed atlas, and the finite coefficient order is chosen before applying Whitney. Positivity is enforced in the open metric cone and analyticity on the cover follows by pullback.
 
 ## Review log
 
