@@ -1315,14 +1315,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Sequence": {
-   "commit": null,
+   "commit": "8f9cbfe855e6ed710102b18b18dc17a7443da504",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-030",
    "lines": 116,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:39:29+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Shift": {
    "commit": null,
