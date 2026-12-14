@@ -15,3 +15,33 @@ Per node: claim it first (campaign_ops.py claim take, per package batch). Write 
 Per package batch: commit by pathspec (your frozen modules and those node files only; never amend), record authorship with campaign_ops.py contribute --dispatch <your Dispatch> --package <pkg> --evidence <one module> --summary "freeze candidates" --nodes <ids>, release the claims, and send me (run:run_cef001381d97, copy to intake dispatch:ctx_6b3063b291d6) the candidate commit, the node list, the receipt from campaign_ops.py receipt-hashes --commit <commit>, and any node you skipped with the reason. Then continue with the next package without waiting. I launch the statement reviews (at most two at once) and freeze on PASS.
 
 Do not start, stop or restart the live map or the session watcher. Never run lake update, cache get or a full build, and never edit ../formalization.
+
+## Statement lead delegation (owner decision msg_0b2513f41345, 2026-12-13 19:25 EST)
+
+From now on this session is the **Statement lead**. It owns the statement stage of every package that has no lead of its own,
+under the bounded delegation of coordinator-assistants.md (a support role may dispatch agents through the normal launch route).
+It is not a package lead and holds no lead slot.
+
+- Scope, in owner priority order: density, support, main, geodesics, analytic, cycles, closing, fourier, special, literature;
+  angular stays with you until it gets a lead. Selection, currents, conclusion and dynamics have their own leads: hand
+  their nodes over and do not touch them. When a package gets its own lead, hand it over at once (claims released, a short
+  handover note to intake).
+- Per package: make freeze candidates in dependency order (as before), then launch the statement review yourself:
+  `campaign_ops.py launch --role reviewer --stage statement --package <pkg> --target <nodes> --contributors codex
+  --worktree current --run <your Run>` after `brief --role reviewer ... --candidate <commit> --report campaign/reviews/<name>.md`
+  (delete the brief's leading "Resolved configuration" line). Independence is per node through resolve
+  (Antigravity Neon first, Claude fallback). The reviewer's task text asks for per-node verdicts sent incrementally to
+  intake with a copy to run:run_cef001381d97, and for the report sha256 in its final_result (exact, unedited).
+- Concurrency: the statement-review batch cap is shared with the leads. It is **2** at present (load rule triggered
+  19:16, owner msg_5649a4be29dc); the coordinator tells you when it returns to 4. Count running batches before each launch.
+- Failed nodes: revise the candidate within the node Statement and relaunch. Any change to a node Statement, an interface
+  (statement_inputs, lean_target, lean_module) or a convention outside the node goes to the coordinator as a proposal with
+  exact text, source line and reason.
+- Never freeze, never promote, never touch constitutional nodes. Intake publishes PASS reviews and freezes automatically
+  (advance-due).
+- Report to intake (dispatch:ctx_6b3063b291d6); blockers directly to the coordinator with a copy to intake.
+- Already prepared and not yet reviewed (launch in this order): 7ecf4bcda (GE-D5-conformal, GE-S1-generic: blocks the
+  conclusion lead), 106446102 (GE-S4-bigon, GE-S4-frame revision; check the frame determinant gives the absolute sine and
+  the common deck action fits GE-S4-short), 09a8148d1 (GE-D2-mode, 22 consumers; check the opposite Fourier signs and the
+  frozen Liouville law), 7774237f5 (density batch 2, eight nodes; check GE-S3-cross off-orbit chart restriction and the
+  GE-S3-disk real trace criterion).
