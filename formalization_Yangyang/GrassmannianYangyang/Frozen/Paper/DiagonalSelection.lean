@@ -17,6 +17,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.DiagonalSelection
 
 @[expose] public noncomputable section
 
@@ -97,6 +98,7 @@ theorem diagonalSelection
                 (ENNReal.ofReal (w (i m)) • (c (i m)).val)) ∧
             Tendsto (fun m : ℕ ↦ (ν m).map (baseProjection (h m))) atTop (𝓝 (area g)) ∧
             Tendsto (fun m : ℕ ↦ ENNReal.ofReal (w (i m)) • (c (i m)).val) atTop
-              (𝓝 Cg.val) := by sorry
+              (𝓝 Cg.val) :=
+  Provider.diagonalSelection g hAux o hg
 
 end GrassmannianYangyang

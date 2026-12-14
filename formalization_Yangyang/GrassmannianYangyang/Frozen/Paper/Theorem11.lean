@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.LineProjection
 public import GrassmannianYangyang.Frozen.Geometry.LineProbability
 public import GrassmannianYangyang.Frozen.Geometry.TangentLines
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
+import GrassmannianYangyang.Provider.Paper.Theorem11
 
 @[expose] public noncomputable section
 
@@ -30,6 +31,7 @@ theorem theorem11
     ∀ᶠ g : SmoothMetric B M in residual (SmoothMetric B M),
       ∃ γ : ℕ → MarkedOrbit g,
         ProjectedEquidistributed γ (lineProjection g) (lineProbability g) ∧
-        Dense (⋃ j : ℕ, lineProjection g '' (geodesicFlow g).orbit (γ j).point) := by sorry
+        Dense (⋃ j : ℕ, lineProjection g '' (geodesicFlow g).orbit (γ j).point) :=
+  Provider.theorem11
 
 end GrassmannianYangyang

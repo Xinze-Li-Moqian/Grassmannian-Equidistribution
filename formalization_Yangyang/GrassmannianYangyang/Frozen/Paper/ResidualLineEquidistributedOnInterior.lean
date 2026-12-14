@@ -6,6 +6,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.ProjectedEquidistributed
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+import GrassmannianYangyang.Provider.Paper.ResidualLineEquidistributedOnInterior
 
 public noncomputable section
 
@@ -27,6 +28,7 @@ theorem residualLineEquidistributedOnInterior
     ∀ᶠ g : interior {g : SmoothMetric B M | NoConjugatePoints g} in
       residual (interior {g : SmoothMetric B M | NoConjugatePoints g}),
       ∃ γ : ℕ → MarkedOrbit g.val,
-        ProjectedEquidistributed γ (lineProjection g.val) (lineProbability g.val) := by sorry
+        ProjectedEquidistributed γ (lineProjection g.val) (lineProbability g.val) :=
+  Provider.residualLineEquidistributedOnInterior
 
 end GrassmannianYangyang

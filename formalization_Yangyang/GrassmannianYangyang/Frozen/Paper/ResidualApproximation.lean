@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.Radial
+import GrassmannianYangyang.Provider.Paper.ResidualApproximation
 
 @[expose] public noncomputable section
 
@@ -38,6 +39,7 @@ theorem residualApproximation
     (∀ n : ℕ, IsOpen (E n) ∧ Dense (E n)) ∧
     ∀ h : ↥O, h ∈ ⋂ n, E n → ∃ a : ℕ → MarkedOrbit h.val,
       Tendsto (fun n ↦ referenceOrbit r h.val (a n)) atTop
-        (𝓝 ((liouville h.val).map (radial h.val r))) := by sorry
+        (𝓝 ((liouville h.val).map (radial h.val r))) :=
+  Provider.residualApproximation r χ d hc hz hs ht
 
 end GrassmannianYangyang

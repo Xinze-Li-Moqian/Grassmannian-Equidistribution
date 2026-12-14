@@ -17,6 +17,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.DiagonalMeasureLimit
 
 @[expose] public noncomputable section
 
@@ -68,6 +69,7 @@ theorem diagonalMeasureLimit
           liouvilleCurrent g p hp C →
           Tendsto α atTop (𝓝 C) →
           Tendsto (fun n : ℕ ↦ (ν n).map (radial (h n) r)) atTop
-            (𝓝 ((unnormalizedLiouville g).map (radial g r))) := by sorry
+            (𝓝 ((unnormalizedLiouville g).map (radial g r))) :=
+  Provider.diagonalMeasureLimit r g hAux o hg h hh ht
 
 end GrassmannianYangyang
