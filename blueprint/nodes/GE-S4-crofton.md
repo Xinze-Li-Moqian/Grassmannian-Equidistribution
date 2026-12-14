@@ -89,3 +89,5 @@ over a marked geodesic.
 - 2026-12-13 | reviewer: ctx_d7a69267d556 | scope: statement | verdict: pass | campaign/reviews/currents-crofton-statement-v1.md
 - 2026-12-13 | reviewer: ctx_3413e124d64d | scope: expansion | verdict: fail | campaign/reviews/currents-crofton-expansion-v1.md
 - 2026-12-13 | reviewer: ctx_df5ab130845d | scope: expansion | verdict: pass | campaign/reviews/currents-measure-and-crofton-expansion.md
+- 2026-12-14 | reviewer: ctx_f3ffd1ef903c | scope: acceptance | verdict: pass | campaign/reviews/currents-crofton-acceptance-v1.md
+- 2026-12-14 | reviewer: ctx_9eeb7a71dafe | scope: acceptance (helpers CoverSection, CrossingMass) | verdict: pass | campaign/reviews/currents-crofton-helpers-acceptance-v1.md
