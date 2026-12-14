@@ -1,7 +1,7 @@
 ---
 id: GE-T2.8
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "§2 Theorem 2.8 · BLP Cor. 4.2, arXiv 2301.07391v3 p. 17 · thm:singular-support (overleaf/sections/02-preliminaries.tex:246) · overleaf/sections/02-preliminaries.tex:245-252 · paper/sections/02-preliminaries.tex:101-104"
 package: literature
 statement_inputs: [GE-D2-mode, GE-D1-liouville, GE-D1-jacobi, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalSingularSupport
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalSingularSupport
+lean_fingerprint: n1:00000000d61b0911
 ---
 
 # GE-T2.8: Theorem 2.8 · BLP Cor. 4.2, arXiv 2301.07391v3 p. 17
