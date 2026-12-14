@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.uniqueCrossing
 lean_module: GrassmannianYangyang.Frozen.Paper.UniqueCrossing
 lean_fingerprint: n1:00000000f74043b0
+provider_target: GrassmannianYangyang.Provider.uniqueCrossing
+provider_module: GrassmannianYangyang.Provider.Paper.UniqueCrossing
+layer: paper
 ---
 
 # GE-S4-bigon: Uniqueness of a short crossing
@@ -50,7 +53,7 @@ Justification: Let `X` be `SimplyConnectedSpace`, `q : X → M` with `IsCovering
 
 ### Step 4: Existence and uniqueness of intersecting lifts modulo one common deck homeomorphism
 
-Justification: Let `a, b : Icc (0 : ℝ) s` with `(a.val, b.val) ∈ hits s z w`, so `segment z a = segment w b`. By `Function.Surjective q`, choose `x₀ : X` with `q x₀ = segment z a = segment w b`. Since `Icc (0 : ℝ) s` is convex and nonempty (containing `a`), `Convex.contractibleSpace` makes `Icc (0 : ℝ) s` contractible, hence `SimplyConnectedSpace` and `LocallyPathConnectedSpace`. Applying `IsCoveringMap.existsUnique_continuousMap_lifts` to `segment z` at `a` with target `x₀` gives continuous `c : Icc 0 s → X` with `c a = x₀` and `q ∘ c = segment z`; applying it to `segment w` at `b` with target `x₀` gives continuous `d : Icc 0 s → X` with `d b = x₀` and `q ∘ d = segment w`. Thus `c a = x₀ = d b`, so `lifts c d` holds. Now let `c', d' : Icc 0 s → X` satisfy `lifts c' d'`. Set `x' := c' a = d' b`. Then `q x' = q (c' a) = segment z a = q x₀`. Step 3 yields a unique homeomorphism `e : X ≃ₜ X` with `q ∘ e = q` and `e x₀ = x'`. Since `q ∘ (e ∘ c) = q ∘ c = segment z = q ∘ c'` and `(e ∘ c) a = e x₀ = x' = c' a`, `IsCoveringMap.eq_of_comp_eq` on the preconnected domain `Icc 0 s` yields `e ∘ c = c'`, and symmetrically `e ∘ d = d'`. Conversely, any `e₁ : X ≃ₜ X` with `q ∘ e₁ = q`, `e₁ ∘ c = c'`, and `e₁ ∘ d = d'` satisfies `e₁ x₀ = e₁ (c a) = c' a = x'`, hence `e₁ = e` by uniqueness in Step 3.
+Justification: Let `a, b : Icc (0 : ℝ) s` with `(a.val, b.val) ∈ hits s z w`, so `segment z a = segment w b`. By `Function.Surjective q`, choose `x₀ : X` with `q x₀ = segment z a = segment w b`. Since `Icc (0 : ℝ) s` is convex and nonempty (containing `a`), `Convex.contractibleSpace` makes `Icc (0 : ℝ) s` contractible (hence `SimplyConnectedSpace`) and `Convex.locallyPathConnectedSpace` gives `LocallyPathConnectedSpace`. Applying `IsCoveringMap.existsUnique_continuousMap_lifts` to `segment z` at `a` with target `x₀` gives continuous `c : Icc 0 s → X` with `c a = x₀` and `q ∘ c = segment z`; applying it to `segment w` at `b` with target `x₀` gives continuous `d : Icc 0 s → X` with `d b = x₀` and `q ∘ d = segment w`. Thus `c a = x₀ = d b`, so `lifts c d` holds. Now let `c', d' : Icc 0 s → X` satisfy `lifts c' d'`. Set `x' := c' a = d' b`. Then `q x' = q (c' a) = segment z a = q x₀`. Step 3 yields a unique homeomorphism `e : X ≃ₜ X` with `q ∘ e = q` and `e x₀ = x'`. Since `q ∘ (e ∘ c) = q ∘ c = segment z = q ∘ c'` and `(e ∘ c) a = e x₀ = x' = c' a`, `IsCoveringMap.eq_of_comp_eq` on the preconnected domain `Icc 0 s` yields `e ∘ c = c'`, and symmetrically `e ∘ d = d'`. Conversely, any `e₁ : X ≃ₜ X` with `q ∘ e₁ = q`, `e₁ ∘ c = c'`, and `e₁ ∘ d = d'` satisfies `e₁ x₀ = e₁ (c a) = c' a = x'`, hence `e₁ = e` by uniqueness in Step 3.
 
 ## Lean correspondence
 
