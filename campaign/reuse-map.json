@@ -1621,5 +1621,500 @@
     ],
     "distance": "bridge needed",
     "gap": "Forget the stronger transversality conclusion after extracting the off-orbit intersection."
+  },
+  {
+    "node": "GE-D1-admissible",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean",
+        "line": 44,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.IsAdmissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Admissible.lean",
+        "line": 24,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same invariant probabilities with normalized area projection and reversal symmetry."
+  },
+  {
+    "node": "GE-D1-angle",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.angular",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean",
+        "line": 33,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.UnitTangent.angularLaw",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AngularLaw.lean",
+        "line": 79,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.UnitTangent.framedLaw",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AngularLaw.lean",
+        "line": 44,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same fibre Haar probability in an orthonormal frame."
+  },
+  {
+    "node": "GE-D1-area",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.area",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Borel.lean",
+        "line": 68,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "The Riemannian density already defines area without an orientation."
+  },
+  {
+    "node": "GE-D1-base",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.base",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean",
+        "line": 41,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.UnitTangent.footpoint",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Reversal.lean",
+        "line": 26,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "The footpoint continuous map is the original projection."
+  },
+  {
+    "node": "GE-D1-curve",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.IsClosedGeodesic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/ClosedGeodesic.lean",
+        "line": 25,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same unit-speed periodic curve with the supplied period."
+  },
+  {
+    "node": "GE-D1-flow",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.flow",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean",
+        "line": 104,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.UnitTangent.flow",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent.lean",
+        "line": 75,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.UnitTangent.sprayFlow",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent.lean",
+        "line": 44,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "The same smooth metric geodesic flow acts on the unit sphere."
+  },
+  {
+    "node": "GE-D1-jacobi",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.HasConjugatePoints",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Jacobi/ConjugatePoints.lean",
+        "line": 27,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Both endpoints vary along the complete geodesic."
+  },
+  {
+    "node": "GE-D1-law",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.grassmannianProbability",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean",
+        "line": 42,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "The target law is the original pushforward to unoriented lines."
+  },
+  {
+    "node": "GE-D1-line",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.line",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean",
+        "line": 70,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.UnitTangent.line",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Lines.lean",
+        "line": 36,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same projection of a unit vector to its real span."
+  },
+  {
+    "node": "GE-D1-lines",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.Grassmannian",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean",
+        "line": 64,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.UnitTangent.Lines",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Lines.lean",
+        "line": 27,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.linesMeasurable",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Borel.lean",
+        "line": 42,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.linesBorel",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Borel.lean",
+        "line": 47,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same projective bundle and Borel structure."
+  },
+  {
+    "node": "GE-D1-liouville",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.liouville",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean",
+        "line": 40,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.mixture",
+        "file": "formalization/GrassmannianEquidistribution/MeasureTheory/Measure/Mixture.lean",
+        "line": 30,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Both mix angular probabilities against normalized area."
+  },
+  {
+    "node": "GE-D1-metric",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean",
+        "line": 30,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same smooth metric carrier with the scoped chart derivative topology."
+  },
+  {
+    "node": "GE-D1-normal",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.areaProbability",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Borel.lean",
+        "line": 86,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "The same normalized area probability is reused."
+  },
+  {
+    "node": "GE-D1-orbit",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.trajectory_isClosedGeodesic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/ClosedGeodesics/Proof.lean",
+        "line": 38,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Reuse the imported Tau Ceti Flow.PeriodicTrajectory appearing in this lemma, with all traversals retained."
+  },
+  {
+    "node": "GE-D1-orbitLaw",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.orbitProbability",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Orbital.lean",
+        "line": 26,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.integral_orbitProbability",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Orbital.lean",
+        "line": 33,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Marked-period integration already divides by the full period."
+  },
+  {
+    "node": "GE-D1-projected",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.ProjectedEquidistributed",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Projected.lean",
+        "line": 23,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same cumulative test ratio with multiplicity."
+  },
+  {
+    "node": "GE-D1-region",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.noConjugatePoints",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean",
+        "line": 118,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Form the complement and smooth interior of the original no-conjugate predicate."
+  },
+  {
+    "node": "GE-D1-reverse",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.reverse",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean",
+        "line": 45,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.UnitTangent.reversal",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Reversal.lean",
+        "line": 31,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same negative-velocity involution."
+  },
+  {
+    "node": "GE-D1-sphere",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.Sphere",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean",
+        "line": 37,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.UnitTangent",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent.lean",
+        "line": 28,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.sphereMeasurable",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Borel.lean",
+        "line": 32,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.sphereBorel",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Borel.lean",
+        "line": 36,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same unit subbundle and Borel instances."
+  },
+  {
+    "node": "GE-D1-sym",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.symmetrizedOrbit",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Orbital.lean",
+        "line": 30,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.midpointProbability",
+        "file": "formalization/GrassmannianEquidistribution/MeasureTheory/Measure/WeightedProbability.lean",
+        "line": 66,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "The same midpoint of forward and reversed probabilities is used."
+  },
+  {
+    "node": "GE-D2-map",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.radialMap",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Radial.lean",
+        "line": 74,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Rescale at the original footpoint using the target metric."
+  },
+  {
+    "node": "GE-D2-normalize",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.normalizeVector",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Radial.lean",
+        "line": 49,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same tangent-vector normalization before sphere restriction."
+  },
+  {
+    "node": "GE-D2-radial",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.radial",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Radial.lean",
+        "line": 94,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same continuous radial comparison between unit bundles."
+  },
+  {
+    "node": "GE-D2-ref",
+    "package": "geometry",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.referenceOrbit",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/ReferenceOrbit.lean",
+        "line": 24,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same symmetrized marked law transported to a fixed sphere."
+  },
+  {
+    "node": "GE-D4-chi",
+    "package": "geometry",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "No original project declaration. Use TauCeti.FiniteCWType.of_isManifold and TauCeti.eulerChar directly."
   }
 ]
