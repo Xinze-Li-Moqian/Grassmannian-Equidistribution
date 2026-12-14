@@ -4,7 +4,7 @@ kind: theorem
 status: statement-specified
 source: "Xiaolong Han, Theorem 1.1 p. 3 and equation (1.1) p. 2, arXiv:2611.18817v1"
 package: literature
-statement_inputs: []
+statement_inputs: [GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D1-liouville, GE-D1-normal]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalHan
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalHan
 ---
 
 # GE-X-Han: Xiaolong Han, Theorem 1.1 p. 3 and equation (1.1) p. 2
@@ -36,14 +38,17 @@ The quotation normalizes mathematical typography and line breaks. Checked PDF SH
 
 ## Proof
 
-Outline. External literature obligation. Verify the quoted scope before registration.
+External literature input. The owner checked the quoted statement in msg_fec860923d5f.
 
 ## Lean correspondence
 
-No registered signature yet.
+`GrassmannianYangyang.externalHan`
+
+The closed smooth surface is complete and has finite area. The ergodicity premise uses the full flow. The probability has normalized base marginal and is invariant under every time map. No flip symmetry is assumed.
 
 ## Open issues
 
-Pending citation check before freeze.
+
 
 ## Review log
+- 2026-12-14 | reviewer: owner | scope: statement | verdict: pass | msg_fec860923d5f (owner citation check, b4fe7d272)
