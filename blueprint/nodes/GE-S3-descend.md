@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:324-329"
 package: density
 statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D2-cover, GE-D1-metric, GE-D1-orbit, GE-D2-return, GE-D2-index, GE-D2-KS, GE-D1-sphere, GE-D1-flow]
-proof_inputs: [GE-P3.4, GE-L2.2]
+proof_inputs: [GE-P3.4, GE-L2.2, GE-D1-area, GE-D1-base, GE-D1-normal]
 owner: unassigned
 interface_version: 1
 difficulty: hard
