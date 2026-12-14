@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.currentTestRepresentation
 lean_module: GrassmannianYangyang.Frozen.Paper.CurrentTestRepresentation
+provider_target: GrassmannianYangyang.Provider.currentTestRepresentation
+provider_module: GrassmannianYangyang.Provider.Paper.CurrentTestRepresentation
+layer: paper
 lean_fingerprint: n1:00000000ca4d0b5e
 ---
 
@@ -60,6 +63,8 @@ Justification: For each endpoint representative, use the transverse law and the 
 ## Lean correspondence
 
 The candidate uses one nonnegative compactly supported cutoff and one compact support for all radially identified tests. Its linewise clause gives integrability of the cutoff, a uniform positive lower bound on the denominator when the endpoint test is nonzero, and the normalized quotient with Lean's division by zero convention. Its integral clause compares the endpoint and local-lift projections of the frozen graph for each metric.
+
+Provider implementation: `GrassmannianYangyang.Provider.currentTestRepresentation` in `GrassmannianYangyang.Provider.Paper.CurrentTestRepresentation` follows Steps 1–4 directly: `GrassmannianYangyang.uniformHyperbolicTracking` (`GE-S4-track`) and `ContDiffBump` supply the common cutoff and uniform linewise time-integral bounds (Step 1); `GrassmannianYangyang.weakContinuityMeasures` (`GE-S2-cont`), covering homotopy lifting, and `GrassmannianYangyang.jointEndpointContinuity` (`GE-S4-end`) construct the jointly continuous integrand on the closed incidence space (Step 2); Tietze extension and a common disk cutoff produce the uniformly convergent ambient family (Step 3); and `GrassmannianYangyang.transverseDisintegration` (`GE-S4-lift`) identifies the endpoint-current and local-lift integrals (Step 4).
 
 ## Open issues
 
