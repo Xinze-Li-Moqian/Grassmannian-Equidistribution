@@ -91,8 +91,12 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
   Queue it holds: 7ecf4bcda (conformal, generic: conclusion blocker), 106446102 (bigon, frame rev), 09a8148d1 (D2-mode),
   7774237f5 (density batch 2).
 - Load rule triggered 19:16 (12.15, 13.10): review cap 2. Owner correction msg_0813ac3ce685: pause order conclusion first, then dynamics;
-  never currents or selection. Dynamics resumed; conclusion pauses after its Hopf acceptance is integrated. At each
-  boundary check `uptime`: 15-min < 8 -> resume conclusion (dispatch:ctx_58bf1285d338), cap back to 4, tell the relay.
+  never currents or selection. Conclusion paused 19:31 (765d1fb6b). Load still >12 at 19:58/20:01: dynamics asked to pause
+  at its next safe point (msg_1d86cb15e1ac, relay told). At each boundary check `uptime`: 15-min < 8 -> resume conclusion
+  (dispatch:ctx_58bf1285d338, take reusable nodes first) and dynamics (dispatch:ctx_dad8d2deef0d), cap back to 4, tell the relay.
+- 20:01: GE-D4-push/intersection frozen (a3c6b45a0, 4fa5d3f8f) after restoring stray working-tree blank lines. Analytic five
+  statement_inputs approved (msg_bfc1e30704fe). Reuse map complete (239 nodes, 538e51c0a). Geodesics four (df0cd0fa1) wait
+  for cap room; density v2 7 PASS / GE-S3-cross FAIL (Statement lead revises; intake asked to publish).
 - Leads: currents ctx_ba9c3ab674ba, conclusion ctx_58bf1285d338 (Hopf acceptance review, config-pins disposition 7401fadb4),
   dynamics ctx_dad8d2deef0d (resumed), conclusion pausing after Hopf acceptance, selection ctx_b40b550fd859 (launched fdb928cf2, antigravity neon-high, allocation
   q1213-190855). Jacobi closed out and released.
