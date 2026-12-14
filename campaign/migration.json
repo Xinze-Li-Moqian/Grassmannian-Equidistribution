@@ -2285,7 +2285,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Twist": {
-   "commit": null,
+   "commit": "0c436f979ec5d78fe0afa83fe1aa523d688b3c30",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Calculus.FlatJet",
     "GrassmannianEquidistribution.Dynamics.Flow.Recenter",
@@ -2295,8 +2295,8 @@
    "holder": "Statement lead",
    "id": "MIG-210",
    "lines": 62,
-   "since": "2026-12-14T17:16:10+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:16:30+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Fourier.Bump": {
    "commit": null,
@@ -2878,11 +2878,11 @@
     "GrassmannianEquidistribution.Paper.Section02.Lemma_2_1.RadialFlow"
    ],
    "depth": 8,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-212",
    "lines": 61,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:16:29+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_5.RadialTransfer": {
    "commit": null,
