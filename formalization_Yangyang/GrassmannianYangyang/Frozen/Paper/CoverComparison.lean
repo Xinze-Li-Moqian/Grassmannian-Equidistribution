@@ -4,6 +4,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.CoverComparison
 
 public noncomputable section
 
@@ -40,6 +41,6 @@ theorem coverComparison
       ∀ x y : UniversalCover o,
         ENNReal.ofReal scale⁻¹ * liftedDistance h x y ≤ liftedDistance g x y ∧
           liftedDistance g x y ≤ ENNReal.ofReal scale * liftedDistance h x y :=
-  by sorry
+  Provider.coverComparison o h K hK
 
 end GrassmannianYangyang
