@@ -53,7 +53,7 @@ The provider adapts the open-subtype argument of `GrassmannianEquidistribution.r
 
 ## Open issues
 
-- The provider compiles against the frozen statements of GE-S1-generic and GE-T1.3. Their proofs remain open.
+- [note] The provider compiles against the frozen statements of GE-S1-generic and GE-T1.3. Their proofs remain open.
 
 
 ## Review log
