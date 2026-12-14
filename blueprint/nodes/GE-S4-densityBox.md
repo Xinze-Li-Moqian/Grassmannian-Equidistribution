@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.liouvilleCrossingFlowBox
 lean_module: GrassmannianYangyang.Frozen.Paper.LiouvilleCrossingFlowBox
 lean_fingerprint: n1:000000002b27ae81
+provider_target: GrassmannianYangyang.Provider.liouvilleCrossingFlowBox
+provider_module: GrassmannianYangyang.Provider.Paper.LiouvilleCrossingFlowBox
+layer: paper
 ---
 
 # GE-S4-densityBox: Liouville volume in a crossing flow box
@@ -105,11 +108,24 @@ conclusion use only points in Q.
 
 The open box is Polish as an open subset of Euclidean three-space. The
 target is Polish as a closed incidence subtype of the open disk times the
-compact metrizable unit sphere bundle. Lusin–Souslin therefore gives Borel
-measurability of Ψ[A × J] from continuity and injectivity on the box.
+compact metrizable unit sphere bundle. In the Lean proof, Borel
+measurability of Ψ[A × J] (and of its unit-sphere and chart images) is
+proved directly without Lusin–Souslin by intersecting the continuous
+preimages of the open partial homeomorphism inverse, the local polar
+readout, and the injective covering sheet with their open domains.
+
+Provider: `GrassmannianYangyang.Provider.liouvilleCrossingFlowBox` in
+`GrassmannianYangyang.Provider.Paper.LiouvilleCrossingFlowBox`, with
+reusable local Liouville chart-angle disintegration, Gram-determinant
+conversion, sheet-lift measure identity, crossing-section construction,
+and flow-box stationarity helpers in
+`GrassmannianYangyang.Library.Measures.LiouvilleChart`. The proof is
+unconditional (axioms `propext`, `Classical.choice`, `Quot.sound` only,
+no `Section04` imports).
 
 ## Open issues
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_202d118175e3 | scope: statement | verdict: pass | campaign/reviews/currents-density-box-statement-v1.md
 - 2026-12-14 | reviewer: ctx_81cd5f3c71d4 | scope: statement | verdict: pass | campaign/reviews/currents-density-box-statement-v2.md
+- 2026-12-14 | reviewer: ctx_d8931ecadc97 | scope: expansion | verdict: pass | campaign/reviews/currents-density-box-expansion-v1.md
