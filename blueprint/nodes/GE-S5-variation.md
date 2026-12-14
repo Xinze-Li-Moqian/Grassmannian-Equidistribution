@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.conformalLengthVariation
 lean_module: GrassmannianYangyang.Frozen.Paper.ConformalLengthVariation
 lean_fingerprint: n1:000000000fce1db2
+provider_target: GrassmannianYangyang.Provider.conformalLengthVariation
+provider_module: GrassmannianYangyang.Provider.Paper.ConformalLengthVariation
+layer: paper
 ---
 
 # GE-S5-variation: Conformal first variation of marked length
@@ -94,7 +97,7 @@ completing `GrassmannianYangyang.conformalLengthVariation`.
 
 ## Lean correspondence
 
-Statement candidate `GrassmannianYangyang.conformalLengthVariation` in `GrassmannianYangyang.Frozen.Paper.ConformalLengthVariation`, using the frozen auxiliary hyperbolic model signature matching `GE-S4-crofton`, `GE-D4-length`, `GE-D4-curve`, `GE-D5-conformal`, and `GE-D5-class`.
+Frozen target `GrassmannianYangyang.conformalLengthVariation` in `GrassmannianYangyang.Frozen.Paper.ConformalLengthVariation`; provider sketch `GrassmannianYangyang.Provider.conformalLengthVariation` in `GrassmannianYangyang.Provider.Paper.ConformalLengthVariation`, using the frozen auxiliary hyperbolic model signature matching `GE-S4-crofton`, `GE-D4-length`, `GE-D4-curve`, `GE-D5-conformal`, and `GE-D5-class`.
 
 - Adapt `GrassmannianEquidistribution.SmoothMetric.conformal_traversal_length` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Length.lean:73` at `836d63c`.
 

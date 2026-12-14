@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.uniformLengthConvergence
 lean_module: GrassmannianYangyang.Frozen.Paper.UniformLengthConvergence
 lean_fingerprint: n1:000000006b1ddb73
+provider_target: GrassmannianYangyang.Provider.uniformLengthConvergence
+provider_module: GrassmannianYangyang.Provider.Paper.UniformLengthConvergence
+layer: paper
 ---
 
 # GE-S5-uniform: Uniform convergence on compact parameter balls
@@ -95,7 +98,7 @@ since $(B \cdot M_f) \delta < C \delta = \varepsilon / 3$. This establishes `Ten
 
 ## Lean correspondence
 
-Statement candidate `GrassmannianYangyang.uniformLengthConvergence` in `GrassmannianYangyang.Frozen.Paper.UniformLengthConvergence`, stating uniform convergence `TendstoUniformlyOn` on a closed Euclidean ball `B_R ⊆ ℝ^m` inside `O` using `GE-D5-conformal`, `GE-D4-length`, `GE-D4-curve`, `GE-D4-L`, and `GE-D4-current`.
+Frozen target `GrassmannianYangyang.uniformLengthConvergence` in `GrassmannianYangyang.Frozen.Paper.UniformLengthConvergence`; provider sketch `GrassmannianYangyang.Provider.uniformLengthConvergence` in `GrassmannianYangyang.Provider.Paper.UniformLengthConvergence`, stating uniform convergence `TendstoUniformlyOn` on a closed Euclidean ball `B_R ⊆ ℝ^m` inside `O` using `GE-D5-conformal`, `GE-D4-length`, `GE-D4-curve`, `GE-D4-L`, and `GE-D4-current`.
 
 ## Open issues
 

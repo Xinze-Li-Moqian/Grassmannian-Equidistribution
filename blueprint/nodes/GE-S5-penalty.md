@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.penaltyMaximizers
 lean_module: GrassmannianYangyang.Frozen.Paper.PenaltyMaximizers
 lean_fingerprint: n1:0000000066987d79
+provider_target: GrassmannianYangyang.Provider.penaltyMaximizers
+provider_module: GrassmannianYangyang.Provider.Paper.PenaltyMaximizers
+layer: paper
 ---
 
 # GE-S5-penalty: Interior maximizing parameters tend to zero
@@ -73,7 +76,7 @@ hence $\|t_n\|^2 < \varepsilon^2$ and therefore $\|t_n\| < \varepsilon$ (since $
 
 ## Lean correspondence
 
-Statement candidate `GrassmannianYangyang.penaltyMaximizers` in `GrassmannianYangyang.Frozen.Paper.PenaltyMaximizers`, stating existence of maximizers on `Metric.closedBall (0 : EuclideanSpace ℝ (Fin m)) R`, convergence to `0`, and eventual interiority `‖t n‖ < R`.
+Frozen target `GrassmannianYangyang.penaltyMaximizers` in `GrassmannianYangyang.Frozen.Paper.PenaltyMaximizers`; provider sketch `GrassmannianYangyang.Provider.penaltyMaximizers` in `GrassmannianYangyang.Provider.Paper.PenaltyMaximizers`, stating existence of maximizers on `Metric.closedBall (0 : EuclideanSpace ℝ (Fin m)) R`, convergence to `0`, and eventual interiority `‖t n‖ < R`.
 
 ## Open issues
 

@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.simultaneousMoments
 lean_module: GrassmannianYangyang.Frozen.Paper.SimultaneousMoments
 lean_fingerprint: n1:00000000373e23df
+provider_target: GrassmannianYangyang.Provider.simultaneousMoments
+provider_module: GrassmannianYangyang.Provider.Paper.SimultaneousMoments
+layer: paper
 ---
 
 # GE-S5-moments: Simultaneous weighted moments
@@ -80,7 +83,7 @@ Since $2(t_n)_i \to 0$ and $I_n(i)$ eventually equals $\int_M f_i e^{\sum_j (t_n
 
 ## Lean correspondence
 
-Statement candidate `GrassmannianYangyang.simultaneousMoments` in `GrassmannianYangyang.Frozen.Paper.SimultaneousMoments`, stating the simultaneous first-order optimality moment identities and convergence to `∫ f_i dA_g` at the common penalty maximizers `t n`.
+Frozen target `GrassmannianYangyang.simultaneousMoments` in `GrassmannianYangyang.Frozen.Paper.SimultaneousMoments`; provider sketch `GrassmannianYangyang.Provider.simultaneousMoments` in `GrassmannianYangyang.Provider.Paper.SimultaneousMoments`, stating the simultaneous first-order optimality moment identities and convergence to `∫ f_i dA_g` at the common penalty maximizers `t n`.
 
 ## Open issues
 

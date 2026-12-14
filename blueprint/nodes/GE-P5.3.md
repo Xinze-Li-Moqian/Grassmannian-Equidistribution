@@ -15,6 +15,9 @@ constitutional: true
 lean_target: GrassmannianYangyang.proposition53
 lean_module: GrassmannianYangyang.Frozen.Paper.Proposition53
 lean_fingerprint: n1:00000000fa227152
+provider_target: GrassmannianYangyang.Provider.proposition53
+provider_module: GrassmannianYangyang.Provider.Paper.Proposition53
+layer: paper
 ---
 
 # GE-P5.3: Proposition 5.3 · Nearby metric selection
@@ -81,7 +84,7 @@ Justification: For every $m \in \mathbb{N}$, the weight $w_{i(m)} > 0$ from Step
 
 ## Lean correspondence
 
-Draft `GrassmannianYangyang.proposition53` in `GrassmannianYangyang.Frozen.Paper.Proposition53`. Source specialization of the selection premise to negative Euler characteristic. Radial transport to any fixed reference realizes the varying-bundle convergence. All approximating metrics lie in the interior.
+Frozen target `GrassmannianYangyang.proposition53` in `GrassmannianYangyang.Frozen.Paper.Proposition53`; provider sketch `GrassmannianYangyang.Provider.proposition53` in `GrassmannianYangyang.Provider.Paper.Proposition53`. Source specialization of the selection premise to negative Euler characteristic. Radial transport to any fixed reference realizes the varying-bundle convergence. All approximating metrics lie in the interior.
 
 - Adapt the premise of `GrassmannianEquidistribution.theorem14_of_selection` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Proof.lean:31` at `836d63c`.
 

@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.conformalLogComparison
 lean_module: GrassmannianYangyang.Frozen.Paper.ConformalLogComparison
 lean_fingerprint: n1:0000000059e26eac
+provider_target: GrassmannianYangyang.Provider.conformalLogComparison
+provider_module: GrassmannianYangyang.Provider.Paper.ConformalLogComparison
+layer: paper
 ---
 
 # GE-S5-log: Log comparison in a fixed conformal family
@@ -84,7 +87,7 @@ Substituting the Step 1 period identities and combining with `abs_le` yields the
 
 ## Lean correspondence
 
-Statement candidate `GrassmannianYangyang.conformalLogComparison` in `GrassmannianYangyang.Frozen.Paper.ConformalLogComparison`, using the frozen auxiliary hyperbolic model signature matching `GE-S4-crofton`, `GE-D4-length`, `GE-D4-curve`, and `GE-D5-conformal`.
+Frozen target `GrassmannianYangyang.conformalLogComparison` in `GrassmannianYangyang.Frozen.Paper.ConformalLogComparison`; provider sketch `GrassmannianYangyang.Provider.conformalLogComparison` in `GrassmannianYangyang.Provider.Paper.ConformalLogComparison`, using the frozen auxiliary hyperbolic model signature matching `GE-S4-crofton`, `GE-D4-length`, `GE-D4-curve`, and `GE-D5-conformal`.
 
 - Adapt `GrassmannianEquidistribution.SmoothMetric.conformal_traversal_length` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Length.lean:73` at `836d63c`.
 
