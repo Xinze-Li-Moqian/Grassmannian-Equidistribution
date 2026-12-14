@@ -97,6 +97,11 @@
 - Processed `msg_21d8ba773c2a` (`GE-S4-bigon` incremental FAIL, `ctx_534e4deb1cf6`): sent FAIL to `angular` lead and coordinator.
 - Processed `msg_fc1b559b33da` (`conclusion` blocked on `GE-D5-conformal` & `GE-S1-generic` freeze): queued #1 and forwarded to coordinator; logged `msg_25b99f0ea2c0` (`GE-S3-sequences` saddle fix) for digest.
 - Processed `msg_6e1f508cc2f8` (owner decision: run `advance-due --only promote --apply` on proof reports / acceptance PASS), `msg_c9d348d409da` (`GE-S3-cone/L3.3/realize` draft), and `msg_820247422d56` (`GE-S4-jac` incremental PASS, report/log to follow).
+- Processed `msg_014957e5e18b`, `msg_c1b01709978f` (coordinator assigned `GE-D5-conformal`, `GE-S1-generic`, and `GE-S4-bigon` revision to `ctx_8faa6c2760cb`): removed `msg_fc1b559b33da` from queue (3 open items remain).
+- Processed `msg_339b11be2735` (`currents` v1 statement PASS `GE-D4-current, GE-S4-hyp`: `check-receipt` `6/0/2` + logs verified; `freeze-due --apply` showed 4 uncommitted/unpublished), `msg_1984dc09072f` (`Current chart conventions`), `msg_3719325ecbc7` (`conclusion` Hopf `config-pins` disposition queued #1 and forwarded), and `msg_43f6a20b30c1` (`GE-S4-frame` incremental FAIL sent to `angular` lead and coordinator).
+- Processed `msg_cf9d2ac17062` (`GE-S4-diff` incremental PASS, report/log to follow): logged for digest.
+- Processed `msg_379057fa03e7` (coordinator confirmed `conclusion` Hopf `config-pins` disposition at `7401fadb4`): removed `msg_3719325ecbc7` from queue (3 open items remain).
+- Processed `msg_012a317f9cec` (`GE-S3-baire, GE-S3-Gdelta` incremental PASS), `msg_16dd81f5af2c` (coordinator assistant revising `GE-S4-frame`), and `msg_86602aa58911` (`contribute` cwd issue): logged for digest.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
