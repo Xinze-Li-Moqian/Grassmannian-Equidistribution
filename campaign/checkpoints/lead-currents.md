@@ -1,11 +1,11 @@
-# Currents lead checkpoint
+# Lead 1 checkpoint
 
-- Lead is Codex gpt-6.2-sol, high. Source Task `task_746f5efa196d`, Dispatch `ctx_ba9c3ab674ba`, paper Run `run_cef001381d97`. Owned Run `run_9f77944b8d22`. Intake is `dispatch:ctx_6b3063b291d6`.
+- Lead 1 is Codex gpt-6.2-sol, high. Source Task `task_746f5efa196d`, Dispatch `ctx_ba9c3ab674ba`, paper Run `run_cef001381d97`. Owned Run `run_9f77944b8d22`. Intake is `dispatch:ctx_6b3063b291d6`.
 - The checkout is the shared project on `formalize-thm11`. Use explicit owned-file pathspecs. The local campaign project and its logs are under formalization_Yangyang. Compile only owned modules in sequence, using the existing shared caches.
 
 ## Single active node
 
-- Owner rule `msg_06bed9ad67c1` limits each lead to one node through acceptance. GE-S4-track is the only claim under the currents lead and its workers. Coordinator reply `msg_8fb5d89862b1` was copied to intake in `msg_894a394da260`. No node workers are active.
+- Owner rule `msg_06bed9ad67c1` limits each lead to one node through acceptance. GE-S4-track is the only claim under Lead 1 and its workers. Coordinator reply `msg_8fb5d89862b1` was copied to intake in `msg_894a394da260`. No proof workers are active. Multiple workers may split separate lemmas or proof routes within the same hard node under `msg_195cb436d629`.
 - GE-S4-track and its disk-geometry and tracking-limit providers are linked and formalized at `899412697`. The tracking provider uses the supplied auxiliary distance and the coordinator removed the unused GE-S4-hyp edge. GE-S4-track is conditional only on GE-X-morseTracking. Its linked axioms are in `formalization_Yangyang/.lake/logs/currents-GE-S4-track-linked-axioms.log`. The [scoped manifest](../reviews/currents-uniform-tracking-integration.json) at `e0b393d3f96e3c1b3a9daf015a9fb8bab4f1c5a9` records a raw PASS, including config-pins. Its name scan ended with `OK check-names: 1 file(s), 0 distinct name(s), 0 found in sources, 0 by Lean probe, 0 unresolved`. Independent acceptance of GE-S4-track alone is active under Task `task_7bdb7c8838f8`, Dispatch `ctx_b9fef256a2ef`, terminal `structworker_48653206-e822-4d0d-b993-c80707707bc1`. Continue only this node until acceptance is published.
 - The cutoff worker was stopped by the owner rule. Its saved uncommitted `Provider/Paper/CurrentTestRepresentation.lean` remains in the shared checkout. GE-S4-local has a complete compiled provider at `637a9db4b47fdbf8a8d1cf303989f825628f01b3` with lead metadata at `a4560ef333f60a72d1198d37df5815bae10107fd`. Its worker was released and the coordinator added the direct GE-D1-base proof edge at `ed468ef9d`. Local lift linkage and joint endpoint probes remain parked until the active node is accepted.
 
