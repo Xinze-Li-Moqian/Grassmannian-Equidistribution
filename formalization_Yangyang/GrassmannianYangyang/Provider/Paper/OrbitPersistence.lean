@@ -1,6 +1,10 @@
 module
 
-public import GrassmannianYangyang.Frozen.Paper.OrbitPersistence
+public import GrassmannianYangyang.Frozen.Geometry.ReferenceOrbit
+public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
+public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
+public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Paper.OrbitContinuation
 public import GrassmannianYangyang.Frozen.Paper.LiftedAxis
 public import GrassmannianYangyang.Frozen.Paper.WeakContinuity
