@@ -1,7 +1,7 @@
 ---
 id: GE-S3-cut
 kind: step
-status: formalized
+status: accepted
 source: "§3 lem:analytic (overleaf/sections/03-conjugate-points.tex:74) · paper/sections/03-conjugate-points.tex:105-118"
 package: analytic
 statement_inputs: [GE-D2-wave]
