@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.intersectionFundamentalDomain
+lean_module: GrassmannianYangyang.Frozen.Paper.IntersectionFundamentalDomain
 ---
 
 # GE-S4-domain: Fundamental domains on linked pairs
@@ -54,7 +56,7 @@ Use [GE-S4-hyp](GE-S4-hyp.md) for this implication. The detailed argument is loc
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate asserts a Borel transversal exists for the frozen ordered linked-pair action in one auxiliary disk. For every current pair and any two transversals it gives finiteness in the extended nonnegative range and equality of the two product masses.
 
 ## Open issues
 
