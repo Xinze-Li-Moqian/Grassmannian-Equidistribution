@@ -2546,11 +2546,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Measures.Borel"
    ],
    "depth": 6,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-186",
    "lines": 83,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:11:30+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Measures.Orbital": {
    "commit": "23f215ca36f9954ffedda9f82260dbc64d3b3e10",
@@ -2655,16 +2655,16 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Section02.ClosedGeodesics.Proof": {
-   "commit": null,
+   "commit": "b4fee0116ecff540bfa2a1c7444da4eab9006c1c",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.ClosedGeodesic"
    ],
    "depth": 6,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-187",
    "lines": 76,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:11:50+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section02.Disintegration.Proof": {
    "commit": null,
