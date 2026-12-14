@@ -160,3 +160,11 @@ Lead 6 handed over its untracked `formalization_Yangyang/GrassmannianYangyang/Pr
 In the parent draft, the repaired visit partition, compact shrink to an orbit-injective slice, comparison of the measured strip to the path hit set, and open-cover count glue compiled together. The later draft adds oriented-angle calculations and phase setup. Its last compile failed when rewriting the membership condition under a dependent `ite` in `crossing_integral_without_pi`. The new `crossing_slice_angle_injective` declaration has not been compiled. The log is `formalization_Yangyang/.lake/logs/lead4-crossing-density-cover.log`. The parent proof still needs the small-box result wired to these helpers, the folded law, and the linked-crossing marginal over the Borel arclength restriction. The untracked draft is parked in place.
 
 Lead 4 paused on msg_177bbe73b204. No Lead 4 Lean compile, worker, or reviewer is running. Lead 4 retains only GE-S4-densityAngle. Resume when the coordinator reports a 15-minute load below 8.
+
+## Crossing-density provider compiles
+
+The coordinator resumed Lead 4 in msg_c8274bc27089. Lead 5 owns GE-S4-densityBox. The boundary was confirmed in msg_49a29c3c5699, and the private geometry copies in the parent were removed after Lead 5 ported the ones needed by the child.
+
+The provider for GE-S4-densityAngle now proves both angle laws and the complete-line marginal against the frozen flow-box child. Its reusable count and angle arguments are in `GrassmannianYangyang/Library/Measures/TransverseCounting.lean`. Both changed modules compile per file, and the quality report with linters has zero failing files. The provider is eight lines over the preferred size and below the enforced limit. Intake registered the normalized Liouville, reversal and minimizing-cover dependencies. The scoped checker now returns `OK   GE-S4-densityAngle: sketched`. Command evidence is in `campaign/reviews/currents-density-angle-sketch.md`.
+
+The next gate is canonical sketch promotion through intake. GE-S4-densityBox remains the sole unfinished direct proof input for parent linkage. Lead 4 retains GE-S4-densityAngle and owns no child files. No worker or reviewer is active for this node.
