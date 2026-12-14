@@ -1,7 +1,7 @@
 ---
 id: GE-S4-density
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:31-52"
 package: currents
 statement_inputs: [GE-D4-curve, GE-D2-cover, GE-D1-metric, GE-D1-orbit, GE-D1-sphere, GE-D4-current]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.orientationCoverCurveDensity
 lean_module: GrassmannianYangyang.Frozen.Paper.OrientationCoverCurveDensity
+lean_fingerprint: n1:00000000c9dea17b
 ---
 
 # GE-S4-density: Single-curve density downstairs
