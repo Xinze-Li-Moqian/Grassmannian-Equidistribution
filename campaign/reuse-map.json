@@ -4533,5 +4533,312 @@
     "external_inputs": [],
     "distance": "bridge needed",
     "gap": "Pair the even characters and use the coefficient majorant for uniform absolute convergence."
+  },
+  {
+    "node": "GE-S6-C",
+    "package": "conclusion",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.residual_on_open",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section06/ResidualSets/Proof.lean",
+        "line": 21,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.surface_main_reduction",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Surfaces.lean",
+        "line": 33,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.generic_base_of_liStaffa",
+        "file": "formalization/GrassmannianEquidistribution/Paper/External/LiStaffa.lean",
+        "line": 46,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.isClosed_noConjugatePoints",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean",
+        "line": 76,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.theorem13",
+        "file": "formalization/ExternalInputs/DensityApplications.lean",
+        "line": 64,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.abbondandoloMajer",
+        "node": "GE-X-abbondandoloMajer"
+      },
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSingularSupport",
+        "node": "GE-T2.8"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.contreras",
+        "node": "GE-T2.11"
+      },
+      {
+        "declaration": "ExternalInputs.contrerasOliveira",
+        "node": "GE-X-contrerasOliveira"
+      },
+      {
+        "declaration": "ExternalInputs.liStaffa",
+        "node": "GE-X-liStaffa"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      },
+      {
+        "declaration": "ExternalInputs.morseIndex",
+        "node": "GE-X-morseIndex"
+      },
+      {
+        "declaration": "ExternalInputs.strohmaierWitten",
+        "node": "GE-T2.10"
+      },
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      },
+      {
+        "declaration": "ExternalInputs.whitneyApproximation",
+        "node": "GE-X-whitneyApproximation"
+      },
+      {
+        "declaration": "ExternalInputs.whitneyEmbedding",
+        "node": "GE-X-whitneyEmbedding"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Extract the complement argument using closedness and generic base equidistribution. The density route supplies rigidity."
+  },
+  {
+    "node": "GE-S6-GB",
+    "package": "conclusion",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Gauss–Bonnet with Gaussian curvature equal to half scalar curvature has no original registered placeholder."
+  },
+  {
+    "node": "GE-S6-Hopf",
+    "package": "conclusion",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.normalIndex",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Index.lean",
+        "line": 30,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The scalar quadratic form does not provide an averaged Hopf inequality or characterize equality."
+  },
+  {
+    "node": "GE-S6-O",
+    "package": "conclusion",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.projectedEquidistributed_of_individual",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Proof.lean",
+        "line": 23,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.lengthEquidistributed_of_tendsto",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean",
+        "line": 50,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Reduction",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "The strict averaging implication needs the residual interior sequence provided only conditionally by Theorem 1.4."
+  },
+  {
+    "node": "GE-S6-average",
+    "package": "conclusion",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.tendsto_weighted_averages",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean",
+        "line": 27,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same nonempty weighted partial sums and divergent denominator convention."
+  },
+  {
+    "node": "GE-S6-dense",
+    "package": "conclusion",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.grassmannian_open_pos",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean",
+        "line": 72,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.ProjectedEquidistributed.dense",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Density.lean",
+        "line": 23,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Apply density of the projected images using positivity on each open set of the line bundle."
+  },
+  {
+    "node": "GE-S6-empty",
+    "package": "conclusion",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Need Gauss–Bonnet, the Hopf equality case and empty interior of flat metrics."
+  },
+  {
+    "node": "GE-S6-flat",
+    "package": "conclusion",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.continuous_conformal_ray",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Conformal.lean",
+        "line": 68,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Smooth continuity of a conformal ray leaves the nonzero curvature variation to construct."
+  },
+  {
+    "node": "GE-S6-glue",
+    "package": "conclusion",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.residual_of_compl_and_interior",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section06/ResidualSets/Proof.lean",
+        "line": 33,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "The residual filter conclusion is strict. Add the dense Gδ refinement for a Baire ambient space."
+  },
+  {
+    "node": "GE-S6-hopfIndex",
+    "package": "conclusion",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.normalIndex",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Index.lean",
+        "line": 30,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Microlocal.index_eq_of_positive_jacobi",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/IndexForm/Scalar.lean",
+        "line": 42,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The compact-test identity has no averaging or cutoff limit on the full unit bundle."
+  },
+  {
+    "node": "GE-S6-lower",
+    "package": "conclusion",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.UnitTangent.exists_flow_ne",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Reversal.lean",
+        "line": 65,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.exists_flow_ne",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean",
+        "line": 113,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.tendsto_sum_period",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean",
+        "line": 63,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Extract the Tau Ceti period bound used in tendsto_sum_period from compactness and absence of stationary points."
+  },
+  {
+    "node": "GE-S6-sum",
+    "package": "conclusion",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.tendsto_sum_period",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean",
+        "line": 63,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.tendsto_length_sum",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean",
+        "line": 21,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.UnitTangent.exists_flow_ne",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Reversal.lean",
+        "line": 65,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.exists_flow_ne",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean",
+        "line": 113,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Retain the linear lower bound used internally before taking the limit."
   }
 ]
