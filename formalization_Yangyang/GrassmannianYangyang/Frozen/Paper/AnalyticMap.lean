@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Paper.AnalyticWaveFront
 public import GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.ChangeOfVariables
+import GrassmannianYangyang.Provider.Paper.AnalyticMap
 
 @[expose] public noncomputable section
 
@@ -21,6 +22,7 @@ theorem analyticMap :
       (restrictCLM u : 𝓓'(U, ℂ)) = compCLMOfOpenPartialHomeomorph e he hi hs hm w →
       ∀ p ξ : E, p ∈ U → AnalyticAt ℝ e p → AnalyticAt ℝ e.symm (e p) →
         ((p, ξ) ∈ analyticWaveFront u ↔
-          (e p, ((fderiv ℝ e.symm (e p))†) ξ) ∈ analyticWaveFront w) := by sorry
+          (e p, ((fderiv ℝ e.symm (e p))†) ξ) ∈ analyticWaveFront w) :=
+  Provider.analyticMap u
 
 end GrassmannianYangyang
