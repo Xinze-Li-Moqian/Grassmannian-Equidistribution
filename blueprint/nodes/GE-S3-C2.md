@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.persistence
 lean_module: GrassmannianYangyang.Frozen.Paper.Persistence
+provider_target: GrassmannianYangyang.Provider.persistence
+provider_module: GrassmannianYangyang.Provider.Paper.Persistence
+layer: paper
 lean_fingerprint: n1:0000000055d94e97
 ---
 
@@ -56,7 +59,7 @@ Justification: The connected orientation cover is fixed. Pullback of the metric 
 
 ## Lean correspondence
 
-Adapt `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Openness.lean:32–82` through a $C^1$ radial flow family induced by a rapidly convergent chart C² sequence. The smooth-family result alone cannot yield the finer persistence contract here. The index and crossing conclusions are the frozen project ones.
+Adapt `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Openness.lean:32–82` through a $C^1$ radial flow family induced by a rapidly convergent chart C² sequence. Apply the diagonal interpolation argument at order two in the complete topology of symmetric sections, then read one derivative of the metric to form the jointly $C^1$ spray. The fixed-section argument uses the symplectic flow-box adapter at the base metric and applies the frozen project crossing and index results to the continued mark.
 
 ## Open issues
 
