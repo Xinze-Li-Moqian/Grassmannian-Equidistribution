@@ -3,6 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Paper.AnalyticWaveFront
 public import GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.SingularSupport
 public import GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.ChangeOfVariables
+import GrassmannianYangyang.Provider.Paper.AnalyticRules
 
 @[expose] public noncomputable section
 
@@ -35,6 +36,7 @@ theorem analyticRules [MeasurableSpace E] [BorelSpace E] :
         ∑ i, u.complexPairing (ψ i) = 0) →
       ∀ p ξ : E, (p, ξ) ∈ analyticWaveFront u →
         ∑ i, (if (v i).length = m then a i p *
-          ((v i).map (fun d ↦ Complex.I * (⟪ξ,d⟫ : ℂ))).prod else 0) = 0 := by sorry
+          ((v i).map (fun d ↦ Complex.I * (⟪ξ,d⟫ : ℂ))).prod else 0) = 0 :=
+  Provider.analyticRules u
 
 end GrassmannianYangyang
