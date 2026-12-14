@@ -129,3 +129,4 @@ no `Section04` imports).
 - 2026-12-14 | reviewer: ctx_202d118175e3 | scope: statement | verdict: pass | campaign/reviews/currents-density-box-statement-v1.md
 - 2026-12-14 | reviewer: ctx_81cd5f3c71d4 | scope: statement | verdict: pass | campaign/reviews/currents-density-box-statement-v2.md
 - 2026-12-14 | reviewer: ctx_d8931ecadc97 | scope: expansion | verdict: pass | campaign/reviews/currents-density-box-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_b0fc28b7ee70 | scope: acceptance | verdict: pass | campaign/reviews/currents-density-box-acceptance-v1.md
