@@ -31,14 +31,14 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Calculus.AreaPrimitive": {
-   "commit": null,
+   "commit": "c615ddde24c73f8387180688ce5f4d27fcadcb31",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-004",
    "lines": 60,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:19:02+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Calculus.FlatJet": {
    "commit": null,
