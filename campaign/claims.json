@@ -1,28 +1,39 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-14T09:55:53+00:00",
+ "updated": "2026-12-14T10:21:33+00:00",
  "claims": [
   {
-   "node": "GE-S3-J",
+   "node": "GE-L3.1",
+   "claimant": "Lead 2",
+   "role": "lead",
+   "package": "support",
+   "dispatch": "ctx_b40b550fd859",
+   "session": "",
+   "since": "2026-12-14T10:19:35+00:00",
+   "by": "structworker_7f2100a1-e940-489f-b28d-d6cc9f57b1b3",
+   "note": "Top actionable unclaimed node on next-node --target GE-T1.1 (#4 overall, chain 8, proof_inputs 5/5 proved, expansion PASS published at b7bca8ac9; #1-#3 await upstream proofs). Sole Lead 2 claim."
+  },
+  {
+   "node": "GE-S3-action",
+   "claimant": "Lead 7",
+   "role": "lead",
+   "package": "cycles",
+   "dispatch": "ctx_c7d0b222b5f9",
+   "session": "",
+   "since": "2026-12-14T10:20:44+00:00",
+   "by": "structworker_52816672-e287-49f3-b9fe-61d6bdd0b1aa",
+   "note": "Top actionable unclaimed node on next-node --target GE-T1.1 (#4 overall, chain 8, 1/1 proof inputs proved, expansion PASS in working tree). Sole Lead 7 claim."
+  },
+  {
+   "node": "GE-S3-hit",
    "claimant": "Lead 4",
    "role": "lead",
    "package": "support",
    "dispatch": "ctx_58bf1285d338",
    "session": "",
-   "since": "2026-12-14T09:55:53+00:00",
+   "since": "2026-12-14T10:21:33+00:00",
    "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Top actionable node after GE-L4.2 acceptance. Higher-ranked selection sketches await upstream proofs. All five GE-S3-J proof inputs are formalized or better; expansion PASS is on disk and awaits canonical publication."
-  },
-  {
-   "node": "GE-S3-cone",
-   "claimant": "Lead 3",
-   "role": "lead",
-   "package": "analytic",
-   "dispatch": "ctx_f4d29d705b5e",
-   "session": "orca_session_id:8e99e1d1-67a7-4863-bf09-3a983c128420",
-   "since": "2026-12-14T08:28:31+00:00",
-   "by": "structworker_d398698c-576a-44a7-ad4a-0b1c29931ef8",
-   "note": "Coordinator assigned sole ownership in msg_bc400713968f. GE-S3-cone claim restored after a subsequent ledger write dropped the entry."
+   "note": "Top actionable unclaimed GE-T1.1 node after GE-S3-J acceptance; first three nodes await upstream proofs. Sole Lead 4 claim."
   },
   {
    "node": "GE-S4-crofton",
@@ -36,26 +47,15 @@
    "note": "Top next-node target GE-T1.1 after GE-S2-Szego acceptance. Expansion PASS and all proof input statements frozen. Sole active node through acceptance."
   },
   {
-   "node": "GE-S4-densityBox",
-   "claimant": "Lead 5",
-   "role": "",
-   "package": "currents",
+   "node": "GE-S5-log",
+   "claimant": "Lead 6",
+   "role": "lead",
+   "package": "selection",
    "dispatch": "",
-   "session": "orca_session_id:7c3f5d93-bc13-4217-904b-c07ccbf3779b",
-   "since": "2026-12-14T07:48:33+00:00",
-   "by": "structworker_f98d903a-a70e-4284-bd34-3cb2ba9986bb",
-   "note": "Lead 5 sole active node (#1 next-node --target GE-T1.1, chain 14, expansion PASS); proving Provider.Paper.LiouvilleCrossingFlowBox through acceptance."
-  },
-  {
-   "node": "GE-S5-periodicJacobi",
-   "claimant": "Lead 2",
-   "role": "",
-   "package": "geodesics",
-   "dispatch": "ctx_b40b550fd859",
    "session": "",
-   "since": "2026-12-14T08:07:48+00:00",
-   "by": "structworker_7f2100a1-e940-489f-b28d-d6cc9f57b1b3",
-   "note": "Lead 2: top unclaimed next-node (#2, chain 13, geodesics, expansion PASS, 1/1 proof inputs proved; #1 GE-S5-periodicIndex claimed by Lead 6)"
+   "since": "2026-12-14T09:03:40+00:00",
+   "by": "structworker_9d6104e9-982c-429d-9680-80598e8f7ac8",
+   "note": "Sole Lead 6 node, source Task task_0ea9d6c105ee Dispatch ctx_e7f43c5d0ffd. Top unclaimed actionable GE-T1.1 node after GE-S4-tangent acceptance; GE-S3-scale is already held in practice by Lead 5. Expansion PASS and parent sketch checked; GA-S4-crofton interface frozen."
   }
  ]
 }
