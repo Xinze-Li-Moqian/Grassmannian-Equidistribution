@@ -1,7 +1,7 @@
 ---
 id: GE-S3-factor
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:181-193"
 package: analytic
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.zeroGerm
 lean_module: GrassmannianYangyang.Frozen.Paper.ZeroGerm
+lean_fingerprint: n1:00000000acb4f919
 ---
 
 # GE-S3-factor: Analytic germ vanishes at accumulating crossings
