@@ -38,3 +38,4 @@ The candidate fixes the Poincaré distance explicitly and gives a proper metric 
 None.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_6270689aa859 | scope: statement | verdict: pass | campaign/reviews/currents-tracking-inputs-and-tangencies-statement-v1.md
