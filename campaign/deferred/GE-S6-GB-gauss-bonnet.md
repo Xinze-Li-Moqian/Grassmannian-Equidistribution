@@ -1,0 +1,28 @@
+# Deferred: prove GE-S6-GB (Gauss–Bonnet) in the project
+
+Decision (msg_13499ad37352, 2026-12-14): GE-S6-GB stays a cited result
+(`external: true`, frozen statement unchanged). Its in-project proof is
+deferred until Theorem 1.1 is done. Do not reclassify the node before then.
+
+Detailed APIs, pinned Mathlib declarations and the open transport step are in
+`campaign/checkpoints/lead-conclusion.md` (Lead 4 read-only preparation).
+
+## Proof plan
+
+Derive the frozen statement from the Euler-class endpoint theorems in the
+pinned library. The pinned RiemannSurface/Genus proof is the model for shrinking
+the manifold. Closing the Euler-class cache dependencies is a substantial job.
+
+## Missing bridges
+
+1. Parallelism of the complex structure. Differentiate skew-adjointness and
+   J^2 = -1: the derivative of J is skew-adjoint and anticommutes with J, so it
+   is zero on a real plane.
+2. Curvature sign. The sectional-curvature convention gives
+   R(e, Je) = -(Scal/2) J, which fixes the negative sign in the Hermitian form.
+3. Degree-two transfers. The canonical orientation cover gives both transfers
+   without splitting into connected cases.
+
+A fourth bridge found during preparation: universes. The two Euler-class
+endpoint theorems are stated in universe 0, but the frozen declaration is
+universe-polymorphic, so a universe transport (or lowering) is needed.
