@@ -10,9 +10,8 @@ public import GrassmannianYangyang.Frozen.Paper.OrientationCover
 import GrassmannianEquidistribution.Dynamics.Flow.AsymptoticPhase
 import GrassmannianEquidistribution.Dynamics.Flow.IteratedReturn
 import GrassmannianEquidistribution.Dynamics.Flow.LiftTransversality
-import GrassmannianEquidistribution.Geometry.Manifold.TangentLocalInverse
-import GrassmannianEquidistribution.Topology.TwoSheeted
 import GrassmannianYangyang.Frozen.Paper.PrimePeriodsUpstairs
+import GrassmannianYangyang.Library.Dynamics.OrientationCoverEquivariance
 import GrassmannianYangyang.Library.Dynamics.SymplecticFlowBox
 
 /-!
@@ -64,7 +63,7 @@ private theorem multiplier_iff_local (g : SmoothMetric B M)
   obtain ⟨d, hd⟩ := hex
   obtain ⟨D, hD, he, _⟩ := hper.2.2.2 γ.point d γ.period hd
   have hdown : g.flow γ.period (sphereProjection g γ.point) = sphereProjection g γ.point := by
-    rw [← sphereProjection_flow, γ.apply_period]
+    rw [← Library.Dynamics.sphereProjection_flow, γ.apply_period]
   change (metric g).HasMultiplier γ.point γ.period z ↔
     g.HasMultiplier (sphereProjection g γ.point) γ.period z
   rw [(metric g).hasMultiplier_iff γ.apply_period hD,
@@ -113,10 +112,11 @@ private theorem hyperbolic_lift_local (g : SmoothMetric B M)
     rw [hp, γ.apply_period]
   have hdouble : (metric g).flow (2 * γ.period) p = p := by
     rw [two_mul, (metric g).flow.map_add]
-    rcases ((sphereTwoSheeted g).fiber _ _).mp ((sphereProjection_flow g γ.period p).trans hret)
-      with hw | hw
+    rcases ((Library.Dynamics.sphereTwoSheeted g).fiber _ _).mp
+        ((Library.Dynamics.sphereProjection_flow g γ.period p).trans hret) with hw | hw
     · rw [hw, hw]
-    · rw [hw, ← sphereDeck_flow, hw, (sphereTwoSheeted g).involutive]
+    · rw [hw, ← Library.Dynamics.sphereDeck_flow, hw,
+        (Library.Dynamics.sphereTwoSheeted g).involutive]
   let δ : MarkedOrbit (metric g) :=
     ⟨p, 2 * γ.period, mul_pos (by norm_num) γ.period_pos, hdouble, (metric g).exists_flow_ne _⟩
   refine ⟨δ, rfl, rfl, (hyperbolic_iff_local g δ).mpr ?_⟩
@@ -133,31 +133,24 @@ private theorem transverse_lift_local (g : SmoothMetric B M)
     (ht : g.transverse (sphereProjection g p) (sphereProjection g δ.point)
       (sphereProjection g z)) :
     (metric g).transverse p δ.point z := by
-  have _ := (metric g).sphere_compact
-  have hloc : IsLocalHomeomorph (sphereProjection g) := (sphereTwoSheeted g).isLocalHomeomorph
   have hdeck_compact : IsCompact ((metric g).flow.orbit (sphereDeck g δ.point)) := by
     let δ' : MarkedOrbit (metric g) :=
       ⟨sphereDeck g δ.point, δ.period, δ.period_pos,
-        by rw [← sphereDeck_flow, δ.apply_period], (metric g).exists_flow_ne _⟩
+        by rw [← Library.Dynamics.sphereDeck_flow, δ.apply_period], (metric g).exists_flow_ne _⟩
     exact compact_periodic_orbit δ'
   have hpre : (sphereProjection g) ⁻¹' g.flow.orbit (sphereProjection g δ.point) ⊆
       (metric g).flow.orbit δ.point ∪ (metric g).flow.orbit (sphereDeck g δ.point) := by
     intro w hw
     obtain ⟨t, ht'⟩ := g.flow.mem_orbit_iff.mp hw
     have he : sphereProjection g w = sphereProjection g ((metric g).flow t δ.point) := by
-      rw [sphereProjection_flow, ht']
-    rcases ((sphereTwoSheeted g).fiber _ _).mp he with h | h
+      rw [Library.Dynamics.sphereProjection_flow, ht']
+    rcases ((Library.Dynamics.sphereTwoSheeted g).fiber _ _).mp he with h | h
     · exact .inl ⟨t, h.symm⟩
-    · exact .inr ⟨t, (sphereDeck_flow g t δ.point).symm.trans h.symm⟩
-  have htp : MDifferentiable (IB).tangent (IB).tangent (tangentMap IB IB (projection B M)) :=
-    ((show ContMDiff IB IB ∞ (projection B M) from OrientationCover.contMDiff_proj
-      ).contMDiff_tangentMap (m := ∞) (by simp)).mdifferentiable (by simp)
-  obtain ⟨Q, hQ, hinv⟩ := tangent_local_inverse
-    (f := projection B M) OrientationCover.isLocalDiffeomorph_proj z.val
-  have hinv' : ∀ᶠ w in 𝓝 z, Q (tangentMap IB IB (projection B M) w.val) = w.val :=
-    continuous_subtypeVal.continuousAt.tendsto.eventually hinv
-  exact TransverseBranches.lift ht hloc (sphereProjection_flow g)
-    (compact_periodic_orbit δ) hdeck_compact hpre ha (htp z.val) (fun _ ↦ rfl) hQ hinv'
+    · exact .inr ⟨t, (Library.Dynamics.sphereDeck_flow g t δ.point).symm.trans h.symm⟩
+  obtain ⟨Q, hQ, hinv'⟩ := Library.Dynamics.ambient_inverse g z
+  exact TransverseBranches.lift ht (Library.Dynamics.local_sphereProjection g)
+    (Library.Dynamics.sphereProjection_flow g) (compact_periodic_orbit δ) hdeck_compact hpre ha
+    (Library.Dynamics.tangent_projection B M z.val) (fun _ ↦ rfl) hQ hinv'
 
 end LiftedSpectraProof
 

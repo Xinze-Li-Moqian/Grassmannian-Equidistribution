@@ -6,7 +6,7 @@ import GrassmannianEquidistribution.Dynamics.Flow.FlowBoxDerivative
 import GrassmannianEquidistribution.Dynamics.Flow.LiftReturn
 import GrassmannianEquidistribution.Dynamics.Flow.TransverseFrame
 import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.JointAction
-import GrassmannianEquidistribution.Paper.Section02.Lemma_2_13.Local
+import GrassmannianYangyang.Library.Dynamics.OrientationCoverEquivariance
 import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.AlongCurve.Basic
 
 /-! # Option B flow-box bridge for `GE-X-symplecticReturn`
@@ -250,10 +250,10 @@ private theorem exists_surface_flowBox (g : SmoothMetric B M)
   let gu := OrientationLift.metric g
   let πg := OrientationLift.sphereProjection g
   let TP := tangentMap IB IB (OrientationLift.projection B M)
-  obtain ⟨phat, hphat⟩ := (OrientationLift.sphereTwoSheeted g).surjective γ.point
+  obtain ⟨phat, hphat⟩ := (Library.Dynamics.sphereTwoSheeted g).surjective γ.point
   obtain ⟨D, Fp, Fc, hDsl, hFp, hFp_eq, hFc, hFc_eq⟩ := exists_cover_flowBox g phat
-  obtain ⟨Q, hQ, hQ_inv⟩ := OrientationLift.ambient_inverse g phat
-  have hloc : IsLocalHomeomorph πg := OrientationLift.local_sphereProjection g
+  obtain ⟨Q, hQ, hQ_inv⟩ := Library.Dynamics.ambient_inverse g phat
+  have hloc : IsLocalHomeomorph πg := Library.Dynamics.local_sphereProjection g
   obtain ⟨h, hphath, hheq⟩ := hloc phat
   have hheq' : ∀ x, OrientationLift.sphereProjection g x = h x := congrFun hheq
   have hp_tgt : γ.point ∈ h.target := by
@@ -277,14 +277,14 @@ private theorem exists_surface_flowBox (g : SmoothMetric B M)
         filter_upwards [D.time, ht1 (h.open_source.mem_nhds hphath),
           ht2 (h.open_source.mem_nhds hphath)] with w hw hw1 hw2
         change h (D.invFun w) = g.flow w.1 (h (D.invFun (0, w.2)))
-        rw [hw, ← hheq', ← hheq', OrientationLift.sphereProjection_flow g] }
+        rw [hw, ← hheq', ← hheq', Library.Dynamics.sphereProjection_flow g] }
   have he₀_slice : ∀ᶠ y in 𝓝 (0 : P), (e₀.slice y).val = TP (D.slice y).val := by
     filter_upwards [D.slice_tendsto (h.open_source.mem_nhds hphath)] with y hy
     change (h (D.slice y)).val = TP (D.slice y).val
     rw [← hheq']
     rfl
   have hTP : MDifferentiable (IB).tangent (IB).tangent TP :=
-    OrientationLift.tangent_projection B M
+    Library.Dynamics.tangent_projection B M
   have he₀_sl_diff : MDifferentiableAt 𝓘(ℝ, P) (IB).tangent (fun y ↦ (e₀.slice y).val) 0 := by
     have hcomp := (hTP (D.slice 0).val).comp_of_eq 0 hDsl (by rw [D.slice_zero])
     exact hcomp.congr_of_eventuallyEq he₀_slice

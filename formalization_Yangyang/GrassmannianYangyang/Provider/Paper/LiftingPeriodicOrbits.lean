@@ -7,9 +7,9 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
 import GrassmannianEquidistribution.Dynamics.Flow.LiftBranch
-import GrassmannianEquidistribution.Paper.Section02.Lemma_2_13.Local
 import GrassmannianYangyang.Frozen.Paper.LiftedSpectraTransversality
 import GrassmannianYangyang.Frozen.Paper.PrimePeriodsUpstairs
+import GrassmannianYangyang.Library.Dynamics.OrientationCoverEquivariance
 
 @[expose] public noncomputable section
 
@@ -80,10 +80,10 @@ theorem liftingPeriodicOrbits
     have hy := (hLift.2.1 δ).mp hδ
     have ha' := ha.project
       (GrassmannianEquidistribution.OrientationLift.sphereProjection g).continuous
-      (GrassmannianEquidistribution.OrientationLift.sphereProjection_flow g)
+      (Library.Dynamics.sphereProjection_flow g)
     have hb' := hb.project
       (GrassmannianEquidistribution.OrientationLift.sphereProjection g).continuous
-      (GrassmannianEquidistribution.OrientationLift.sphereProjection_flow g)
+      (Library.Dynamics.sphereProjection_flow g)
     obtain ⟨γ', h₁, h₂⟩ := hPer.1 γ
     obtain ⟨δ', h₃, h₄⟩ := hPer.1 δ
     rw [← h₁, ← h₂] at hx
