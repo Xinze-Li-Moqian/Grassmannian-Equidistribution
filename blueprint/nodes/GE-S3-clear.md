@@ -1,7 +1,7 @@
 ---
 id: GE-S3-clear
 kind: step
-status: formalized
+status: accepted
 source: "§3 lem:analytic (overleaf/sections/03-conjugate-points.tex:74) · paper/sections/03-conjugate-points.tex:153-156"
 package: analytic
 statement_inputs: [GE-D2-wave, GE-D2-index, GE-D2-mode, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-base, GE-D1-flow, GE-D1-area]
@@ -80,3 +80,4 @@ normalization by the total area.
 ## Review log
 - 2026-12-13 | reviewer: ctx_ad524123e1b0 | scope: statement | verdict: pass | campaign/reviews/analytic-wavefront-statement-v1.md
 - 2026-12-14 | reviewer: ctx_95130f41ac62 | scope: expansion | verdict: pass | campaign/reviews/analytic-clear-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_ff5ff51fdf61 | scope: acceptance | verdict: pass | campaign/reviews/lead-3-clear-acceptance.md
