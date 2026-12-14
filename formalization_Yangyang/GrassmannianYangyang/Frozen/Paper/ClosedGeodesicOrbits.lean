@@ -28,10 +28,17 @@ local notation "R" => RiemannianBundle (fun x : M ↦ TangentSpace 𝓘(ℝ,B) x
 /-- GE-S1-curves. Arclength parametrization with the specified period. -/
 theorem closedGeodesicOrbits
     : letI : R := ⟨g.toRiemannianMetric⟩
-      ∀ (c : ℝ → M) (T : ℝ), IsClosedGeodesic g c T ↔
-      ∃ γ : MarkedOrbit g, γ.period = T ∧
+      (∀ γ : MarkedOrbit g,
+        let c : ℝ → M := fun t ↦ baseProjection g (geodesicFlow g t γ.point)
+        IsClosedGeodesic g c γ.period ∧
         (∀ t : ℝ, (geodesicFlow g t γ.point).val = TotalSpace.mk' B (c t) (curveVelocity IB c t)) ∧
-        (∀ f : C(M,ℝ), (∫ t in (0:ℝ)..T, f (c t)*‖curveVelocity IB c t‖) =
-          ∫ t in (0:ℝ)..T, f (baseProjection g (geodesicFlow g t γ.point))) := by sorry
+        (∫ t in (0:ℝ)..γ.period, ‖curveVelocity IB c t‖) = γ.period ∧
+        ∀ f : C(M, ℝ), (∫ t in (0:ℝ)..γ.period, f (c t) * ‖curveVelocity IB c t‖) =
+          ∫ t in (0:ℝ)..γ.period, f (baseProjection g (geodesicFlow g t γ.point))) ∧
+      (∀ (c : ℝ → M) (T : ℝ), IsClosedGeodesic g c T →
+        ∃ γ : MarkedOrbit g, γ.period = T ∧
+          (∀ t : ℝ, (geodesicFlow g t γ.point).val = TotalSpace.mk' B (c t) (curveVelocity IB c t)) ∧
+          ∀ f : C(M, ℝ), (∫ t in (0:ℝ)..T, f (c t) * ‖curveVelocity IB c t‖) =
+            ∫ t in (0:ℝ)..T, f (baseProjection g (geodesicFlow g t γ.point))) := by sorry
 
 end GrassmannianYangyang
