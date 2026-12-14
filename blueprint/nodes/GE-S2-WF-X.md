@@ -1,7 +1,7 @@
 ---
 id: GE-S2-WF-X
 kind: step
-status: statement-frozen
+status: formalized
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:281-284 · paper/sections/02-preliminaries.tex:253-257 · paper/sections/03-conjugate-points.tex:144-147"
 package: fourier
 statement_inputs: [GE-D2-wave, GE-D1-flow]
