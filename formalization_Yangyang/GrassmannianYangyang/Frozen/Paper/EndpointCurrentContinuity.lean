@@ -7,6 +7,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.EndpointCurrentContinuity
 
 public noncomputable section
 
@@ -58,6 +59,7 @@ theorem endpointCurrentContinuity
               Tendsto α atTop (𝓝 β)) ∧
         (∀ (C : ℕ → Measure E) (K : Measure E),
           (∀ j : ℕ, liouvilleCurrent (gSeq j) p hp (C j)) →
-          liouvilleCurrent g p hp K → Tendsto C atTop (𝓝 K)) := by sorry
+          liouvilleCurrent g p hp K → Tendsto C atTop (𝓝 K)) :=
+  Provider.endpointCurrentContinuity g h o gSeq hg hgSeq hconv
 
 end GrassmannianYangyang
