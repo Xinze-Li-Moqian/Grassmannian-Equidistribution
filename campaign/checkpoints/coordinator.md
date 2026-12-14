@@ -220,3 +220,12 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - Expansion PASS this stretch: GE-L3.3, GE-S3-cover, GE-S3-resonance, GE-S4-tangent v2. Task text template now at /var/folders/z5/j_0z9d4s2tl_2lcq1f_p5fr40000gs/T/clear-task.txt ($TMPDIR changed).
 - link.py misses a `sorry` on its own line after `:= by`; replace by hand (as for LiouvilleCrossingFlowBox).
 - Claims: Lead 1 GE-S4-crofton, Lead 2 GE-S5-periodic, Lead 3 GE-L5.2, Lead 6 GE-S4-tangent, Lead 7 GE-S3-positive; Leads 4 and 5 picking via next-node.
+
+## 2026-12-14 ~05:10 EST update (supersedes conflicting lines above)
+
+- Accepted since 03:57: GE-S5-periodic (fcedce86b, cond. symplecticReturn), GE-S4-tangent (22e2351fb, cond. morseTracking), GE-L5.2 (d4ee685e3, cond. symplecticReturn; owner informed, paper route complete), GE-S5-continue (fc222cef6), GE-S3-scale, GE-S3-gap, GE-S3-sign, GE-S3-iterate (intake, uncond.), GE-S3-regular (df0911e06, cond. T2.8/blpExpansion/blpSmoothProjection/liouville/morseIndex), GE-S4-count (25c6c1c0e), GE-L4.2 (9703844fe), GE-S3-positive (a75d0146a), GE-L3.3 (39b017c17), GE-S3-clear (933903475), GE-S3-cover (8541d3494).
+- Pending link: GE-S5-log (Lead 6) waits on GE-S4-crofton (Lead 1); notify Lead 6 when crofton is formalized.
+- Edge decisions: GE-S3-action -> [GE-S3-iterate]; GE-S3-trace -> [scale, iterate, resonance, action] (1423ab582). GE-S3-continue -> [GE-L2.6, GE-T2.10] (833c50f5e). GE-L3.1 += regular, L2.4, L2.2 (88d3ecf92). GE-S3-realize += S2-disint, X-liouville (7317d03a5). GE-S4-count dropped unused GE-S4-domain.
+- Orchestrator worker structworker_fd510ad9 sends interface_change requests for text-only "adaptation" notes in Lean correspondence: authorize text-only, require claim + pathspec commit + hash; verify the diff.
+- Expansion PASS: GE-L3.3, cover, resonance, cluster, realize, L3.1, action, hit, stable, tangent v2.
+- Lesson: run set-status alone and stop at FAIL before committing a link (GE-L3.3 mistake, reverted 914d51f9f).
