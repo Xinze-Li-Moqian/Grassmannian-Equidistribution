@@ -1,7 +1,7 @@
 ---
 id: GE-S4-radon
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:110-117 · paper/sections/04-currents.tex:174-189"
 package: currents
 statement_inputs: [GE-D4-push, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-reverse, GE-D1-sphere, GE-D4-current]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.endpointCurrentRadon
 lean_module: GrassmannianYangyang.Frozen.Paper.EndpointCurrentRadon
+lean_fingerprint: n1:00000000e0cbffd1
 ---
 
 # GE-S4-radon: Radon property of the endpoint push
