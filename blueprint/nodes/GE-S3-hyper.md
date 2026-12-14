@@ -61,3 +61,4 @@ Port the elliptic and test-preserving constructions in `formalization/Grassmanni
 ## Review log
 
 - 2026-12-13 | reviewer: ctx_139ee486ebd4 | scope: statement | verdict: pass | campaign/reviews/density-statement-v2.md
+- 2026-12-13 | reviewer: ctx_a8e9ef54f790 | scope: expansion | verdict: pass | campaign/reviews/density-expansion-dynamics-ports-v1.md

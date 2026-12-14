@@ -63,3 +63,4 @@ Adapt the two branch constructions and transversality calculation in `formalizat
 
 - 2026-12-13 | reviewer: ctx_139ee486ebd4 | scope: statement | verdict: fail | campaign/reviews/density-statement-v2.md
 - 2026-12-13 | reviewer: ctx_83eb2eb00707 | scope: statement | verdict: pass | campaign/reviews/density-crossing-statement-v3.md
+- 2026-12-13 | reviewer: ctx_a8e9ef54f790 | scope: expansion | verdict: pass | campaign/reviews/density-expansion-dynamics-ports-v1.md
