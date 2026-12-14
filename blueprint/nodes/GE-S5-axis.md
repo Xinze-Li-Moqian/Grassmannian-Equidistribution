@@ -1,7 +1,7 @@
 ---
 id: GE-S5-axis
 kind: step
-status: formalized
+status: accepted
 source: "§5 lem:minimizing (overleaf/sections/05-selection.tex:6) · paper/sections/05-selection.tex:14-19"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-region, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-base, GE-D1-sphere]
