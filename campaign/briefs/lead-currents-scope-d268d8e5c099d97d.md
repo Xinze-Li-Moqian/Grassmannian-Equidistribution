@@ -858,3 +858,4 @@ Provision and retain at least **2 actual subordinate workers** as your first sta
 - Extra workers only to split a hard node (msg_195cb436d629): you may run several workers only on your one current node, and only when that node is hard and the work splits into separate lemmas or proof routes. Those workers share your single claim and take no other node.
 - Numbered names (msg_195cb436d629): leads are named "Lead 1", "Lead 2", ... with no package name. Use your number in claims notes, reports and brief titles. The mapping is in campaign/lead-names.md.
 - Next node (msg_ca1912138a91): leads are not tied to packages. When your node is accepted, run `campaign_ops.py next-node --target GE-T1.1` and claim the top node you can take, one at a time, in any package.
+- Review cap (msg_eb296c799805): at most 6 concurrent reviews campaign-wide while the 15-minute load is below 10, 4 from 10 to 12, 2 above 12. Acceptance reviews first, in next-node order.
