@@ -4,8 +4,8 @@ kind: step
 status: statement-specified
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:200-202"
 package: selection
-statement_inputs: [GE-D1-sym, GE-D1-liouville, GE-D4-mass, GE-D2-ref, GE-D1-metric]
-proof_inputs: [GE-S5-limit]
+statement_inputs: [GE-D1-sym, GE-D1-liouville, GE-D4-mass, GE-D2-ref, GE-D1-metric, GE-D1-orbit, GE-D1-sphere, GE-D2-radial, GE-D1-reverse]
+proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: hard
