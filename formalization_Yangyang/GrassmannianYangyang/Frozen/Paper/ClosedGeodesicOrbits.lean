@@ -6,6 +6,7 @@ public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.ClosedGeodesicOrbits
 
 @[expose] public noncomputable section
 
@@ -39,6 +40,7 @@ theorem closedGeodesicOrbits
         ∃ γ : MarkedOrbit g, γ.period = T ∧
           (∀ t : ℝ, (geodesicFlow g t γ.point).val = TotalSpace.mk' B (c t) (curveVelocity IB c t)) ∧
           ∀ f : C(M, ℝ), (∫ t in (0:ℝ)..T, f (c t) * ‖curveVelocity IB c t‖) =
-            ∫ t in (0:ℝ)..T, f (baseProjection g (geodesicFlow g t γ.point))) := by sorry
+            ∫ t in (0:ℝ)..T, f (baseProjection g (geodesicFlow g t γ.point))) :=
+  Provider.closedGeodesicOrbits g
 
 end GrassmannianYangyang
