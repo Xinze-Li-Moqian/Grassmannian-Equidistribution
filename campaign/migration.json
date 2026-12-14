@@ -957,14 +957,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.TransverseFrame": {
-   "commit": null,
+   "commit": "2589ba71fafa3b96515d45280d00a8bd46f44e92",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-027",
    "lines": 42,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:39:09+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.TransverseSection": {
    "commit": null,
