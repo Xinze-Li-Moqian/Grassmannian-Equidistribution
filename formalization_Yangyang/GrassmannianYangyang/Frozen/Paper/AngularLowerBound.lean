@@ -18,6 +18,7 @@ public import Mathlib.Probability.Kernel.Basic
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.AngularLowerBound
 
 @[expose] public noncomputable section
 
@@ -91,6 +92,7 @@ theorem angularLowerBound
           ∀ D : {U : Set (E × E) // MeasurableSet U ∧ U ⊆ (currentIntersection action).1 ∧
             ∀ q : E × E, q ∈ (currentIntersection action).1 → ∃! z : E × E, z ∈ U ∧
               ∃ δ : FundamentalGroup M o, z = (action δ q.1, action δ q.2)},
-            (currentIntersection action).2 D α α ≤ ENNReal.ofReal J := by sorry
+            (currentIntersection action).2 D α α ≤ ENNReal.ofReal J :=
+  Provider.angularLowerBound g h χ hg o ν hr hi hm κ hk hd hf
 
 end GrassmannianYangyang
