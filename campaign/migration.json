@@ -1831,14 +1831,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Oriented": {
-   "commit": null,
+   "commit": "65b2c7ec8ec26877ed64968dd46bab741b99839c",
    "deps": [],
    "depth": 0,
    "holder": "Statement lead",
    "id": "MIG-041",
    "lines": 90,
-   "since": "2026-12-14T16:41:09+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:41:32+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Overlap": {
    "commit": null,
@@ -1882,11 +1882,11 @@
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-042",
    "lines": 94,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:41:21+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.TimeMap": {
    "commit": null,
