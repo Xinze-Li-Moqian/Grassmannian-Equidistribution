@@ -1,7 +1,7 @@
 ---
 id: GE-S6-inject
 kind: step
-status: statement-frozen
+status: formalized
 source: "paper/sections/06-conclusion.tex:115-123"
 package: special
 statement_inputs: [GE-D2-mode, GE-D1-metric, GE-D1-sphere, GE-D4-chi, GE-D1-flow]

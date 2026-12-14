@@ -5,6 +5,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
+import GrassmannianYangyang.Provider.Paper.LoweringInjective
 
 @[expose] public noncomputable section
 
@@ -31,6 +32,7 @@ theorem loweringInjective
     letI : RiemannianBundle (fun x : M ↦ TangentSpace IB x) := ⟨g.toRiemannianMetric⟩
     ∀ (k : ℤ), 1 ≤ k → ∀ w : (S → ℂ) → ℂ, (verticalModes g o w).1 → HasMode o w k w →
       (∀ f : S → ℂ, SmoothTest o f → w (fun z ↦ (flowDerivative f z +
-        Complex.I * horizontalDerivative o f z)/2) = 0) → ∀ f : S → ℂ, SmoothTest o f → w f = 0 := by sorry
+        Complex.I * horizontalDerivative o f z)/2) = 0) → ∀ f : S → ℂ, SmoothTest o f → w f = 0 :=
+  Provider.loweringInjective g h o
 
 end GrassmannianYangyang
