@@ -2693,7 +2693,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section02.Lemma_2_2.Directions": {
-   "commit": null,
+   "commit": "1b6d9723fdcc2e180a4680054b5fc78af41820fd",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.OrientationLift"
    ],
@@ -2701,8 +2701,8 @@
    "holder": "Statement lead",
    "id": "MIG-204",
    "lines": 84,
-   "since": "2026-12-14T17:14:55+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:15:21+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section02.Lemma_2_5.FirstIntegral": {
    "commit": null,
@@ -2838,11 +2838,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-205",
    "lines": 76,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:15:09+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.LocalModes": {
    "commit": null,
