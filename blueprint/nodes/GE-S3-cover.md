@@ -1,11 +1,11 @@
 ---
 id: GE-S3-cover
 kind: step
-status: statement-frozen
+status: formalized
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · paper/sections/03-conjugate-points.tex:63-66"
 package: support
 statement_inputs: [GE-D2-cover, GE-D1-admissible, GE-D2-index, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-jacobi]
-proof_inputs: [GE-L2.2, GE-S2-segment]
+proof_inputs: [GE-L2.2, GE-S2-segment, GE-D1-area, GE-D1-liouville, GE-D1-normal]
 owner: unassigned
 interface_version: 1
 difficulty: hard

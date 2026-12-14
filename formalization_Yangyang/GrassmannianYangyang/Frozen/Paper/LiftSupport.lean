@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
+import GrassmannianYangyang.Provider.Paper.LiftSupport
 
 @[expose] public noncomputable section
 
@@ -35,6 +36,7 @@ theorem liftSupport
     let p := a.2.2.2.1
     (∀ z : UnitSphere k, HasConjugatePoints g (fun t ↦ baseProjection g (geodesicFlow g t (p z))) →
       HasConjugatePoints k (fun t ↦ baseProjection k (geodesicFlow k t z))) ∧
-    p '' (a.2.2.2.2.2 μ : Measure (UnitSphere k)).support ⊆ (μ : Measure S).support := by sorry
+    p '' (a.2.2.2.2.2 μ : Measure (UnitSphere k)).support ⊆ (μ : Measure S).support :=
+  Provider.liftSupport g μ hn h
 
 end GrassmannianYangyang
