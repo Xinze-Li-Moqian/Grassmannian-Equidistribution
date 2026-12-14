@@ -1,7 +1,7 @@
 ---
 id: GE-S5-continue
 kind: step
-status: formalized
+status: accepted
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · overleaf/sections/05-selection.tex:19-19 · paper/sections/05-selection.tex:97-104"
 package: selection
 statement_inputs: [GE-D5-class, GE-D2-return, GE-D1-region, GE-D1-metric, GE-D1-orbit, GE-D2-radial, GE-D1-sphere, GE-D1-flow]
@@ -104,3 +104,4 @@ Frozen target `GrassmannianYangyang.orbitContinuation` in `GrassmannianYangyang.
 - 2026-12-13 | reviewer: ctx_034e80d71319 | scope: statement | verdict: pass | campaign/reviews/selection-continue-statement-v1.md
 - 2026-12-13 | reviewer: ctx_808f85e254ba | scope: expansion | verdict: fail | campaign/reviews/selection-expansion-v3.md
 - 2026-12-13 | reviewer: ctx_7bce2a557c92 | scope: expansion | verdict: pass | campaign/reviews/selection-expansion-v5.md
+- 2026-12-14 | reviewer: ctx_c346701b6fa3 | scope: acceptance | verdict: pass | campaign/reviews/lead-3-orbit-continuation-acceptance.md
