@@ -2089,14 +2089,14 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.VectorField.Parameters": {
-   "commit": null,
+   "commit": "ff398aa5152947b53a1ec4a3a9dc169cec3ac86f",
    "deps": [],
    "depth": 0,
    "holder": "Lead 6",
    "id": "MIG-047",
    "lines": 179,
-   "since": "2026-12-14T16:42:06+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:42:30+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.LinearAlgebra.Planar.Area": {
    "commit": null,
@@ -2150,11 +2150,11 @@
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-048",
    "lines": 97,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:42:22+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.MeasureTheory.Measure.Disintegration": {
    "commit": null,
