@@ -10,6 +10,7 @@ public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
 public import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
+import GrassmannianYangyang.Provider.Paper.AnalyticRigidity
 
 @[expose] public noncomputable section
 
@@ -33,6 +34,7 @@ theorem analyticRigidity
     (hm : g.HyperbolicReturn a.point a.period ∧
         normalIndex g a.point b < 0 ∧
         g.HasTransverseHomoclinic a.point) :
-    admissible g = {liouville g} := by sorry
+    admissible g = {liouville g} :=
+  Provider.analyticRigidity g ha o a b hs hc hm
 
 end GrassmannianYangyang
