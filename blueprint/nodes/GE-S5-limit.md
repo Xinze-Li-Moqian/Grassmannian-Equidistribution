@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.diagonalMeasureLimit
 lean_module: GrassmannianYangyang.Frozen.Paper.DiagonalMeasureLimit
 lean_fingerprint: n1:00000000022134dd
+provider_target: GrassmannianYangyang.Provider.diagonalMeasureLimit
+provider_module: GrassmannianYangyang.Provider.Paper.DiagonalMeasureLimit
+layer: paper
 ---
 
 # GE-S5-limit: Every cluster equals unnormalized Liouville
@@ -82,7 +85,7 @@ Justification: The sequence $\mu_n$ takes values in the compact sequentially com
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.diagonalMeasureLimit` in `GrassmannianYangyang.Frozen.Paper.DiagonalMeasureLimit`, aligning directly with frozen `GE-D4-push`, `GE-D4-L`, `GE-D4-mass`, `GE-D4-current`, `GE-L4.1`, and `GE-S5-normalize` (`FiniteMeasure` weak convergence on `UnitSphere r` and `(geodesicCurrents action).2` vague convergence on `Measure E`).
+Frozen target `GrassmannianYangyang.diagonalMeasureLimit` in `GrassmannianYangyang.Frozen.Paper.DiagonalMeasureLimit`, proved sorry-free by `GrassmannianYangyang.Provider.diagonalMeasureLimit` in `GrassmannianYangyang.Provider.Paper.DiagonalMeasureLimit` (conditional on the frozen upstream theorem inputs `GE-L2.1`, `GE-L4.1`, `GE-P4.3`, `GE-S6-empty`, `GE-S4-diskBoundary`, `GE-S4-domain`, and `GE-S4-radon`). Uses `IsQuotientCoveringMap.deckIsometry` (`TauCeti.Geometry.Manifold.Riemannian.Covering.Deck`) with `poincareDiskBoundary` to recover the deck/boundary actions for the given `e`, and `ProbabilityMeasure` compactness (`Prokhorov`) + Lévy–Prokhorov metrizability (`LevyProkhorovMetric`) with `FiniteMeasure.normalize` for sequential compactness of the bounded-mass sequence on `UnitSphere r`.
 
 ## Open issues
 

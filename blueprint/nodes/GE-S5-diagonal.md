@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.diagonalSelection
 lean_module: GrassmannianYangyang.Frozen.Paper.DiagonalSelection
 lean_fingerprint: n1:00000000318ea4c5
+provider_target: GrassmannianYangyang.Provider.diagonalSelection
+provider_module: GrassmannianYangyang.Provider.Paper.DiagonalSelection
+layer: paper
 ---
 
 # GE-S5-diagonal: Diagonal selection of metrics and orbits
@@ -76,7 +79,7 @@ $$
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.diagonalSelection` in `GrassmannianYangyang.Frozen.Paper.DiagonalSelection`, selecting strictly increasing `i : ℕ → ℕ`, smooth interior metrics `h m → g`, and marked orbits `a m` whose weighted symmetrized measures `ν m` plug directly into `GE-S5-limit` (`diagonalMeasureLimit`) and `GE-S5-normalize` (`normalizeWeightedOrbits`).
+Frozen target `GrassmannianYangyang.diagonalSelection` in `GrassmannianYangyang.Frozen.Paper.DiagonalSelection`, proved sorry-free by `GrassmannianYangyang.Provider.diagonalSelection` in `GrassmannianYangyang.Provider.Paper.DiagonalSelection` (conditional on the frozen upstream theorem inputs `GE-S5-moments`, `GE-S5-penalty`, `GE-S5-exist`, `GE-S4-orbit`, `GE-S4-crofton`, `GE-S4-radon`, and `GE-S2-liouville`). Selects strictly increasing `i : ℕ → ℕ`, smooth interior metrics `h m → g`, and marked orbits `a m` whose weighted symmetrized measures `ν m` plug directly into `GE-S5-limit` (`diagonalMeasureLimit`) and `GE-S5-normalize` (`normalizeWeightedOrbits`).
 
 ## Open issues
 
