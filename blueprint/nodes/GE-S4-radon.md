@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.endpointCurrentRadon
 lean_module: GrassmannianYangyang.Frozen.Paper.EndpointCurrentRadon
+provider_target: GrassmannianYangyang.Provider.endpointCurrentRadon
+provider_module: GrassmannianYangyang.Provider.Paper.EndpointCurrentRadon
+layer: paper
 lean_fingerprint: n1:00000000e0cbffd1
 ---
 
@@ -61,7 +64,11 @@ u$. Deck transport is the action on each path followed by a finite time shift to
 
 ## Lean correspondence
 
-The candidate exposes the common compact-ball and positive visit-time estimates in the auxiliary disk. For each finite invariant input the endpoint graph has a representative, and each representative belongs to the frozen invariant Radon current set for the induced boundary action.
+The provider constructs the common compact-ball and positive visit-time estimate before producing the endpoint representatives. For Steps 1–2 it proves the normalized-line bound directly from the disk distance formula. After multiplying the exponentials of the two half-segment distances by the disk-deficit factors, the equality on a hyperbolic line has a continuous limit at both ideal ends. At a point equidistant from those ends the equality and the Euclidean triangle inequality give the squared-radius bound with the same endpoint separation as in the expansion. Apply GE-S4-track at the constant sequence, use its line-to-geodesic matching and the auxiliary Riemannian triangle inequality, and take the unit time interval about the resulting visit.
+
+Step 3 uses GE-S4-lift for the transverse law and GE-S4-end for the continuous endpoint map on the incidence subtype with reference metric equal to the metric of the line. The measurable initial map and uniqueness of covering lifts identify the endpoints of almost every centered path. Steps 4–5 apply the occupation-time bound to any represented pushforward, using compact-finiteness of the local lift on finitely many injective sheets. The coefficient space is the open set of distinct-root pairs in the compact image of the circle squared. The closed-disk deck action restricts to the open action for GE-S4-lift, and the limits of the transported path give the stipulated boundary action on each coefficient pair.
+
+The open-disk restriction adapts the construction in the short-identity provider. The local compactness argument adapts the coefficient-space proof in the intersection fundamental-domain provider. The provider proves both supporting arguments locally. The conditional dependence on the cited Morse result is inherited through the frozen tracking and endpoint-continuity inputs.
 
 ## Open issues
 
