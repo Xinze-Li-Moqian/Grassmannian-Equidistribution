@@ -12,6 +12,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 public import TauCeti.Geometry.Manifold.Orientation.Cover.Smooth
+import GrassmannianYangyang.Provider.Paper.ParallelLaw
 
 @[expose] public noncomputable section
 
@@ -39,6 +40,7 @@ theorem parallelLaw
       (∀ (x : M) (t : ℝ), Φ t (v x) = v (baseProjection g (Φ t (v x)))) ∧
       ∃ μ : ProbabilityMeasure S, μ ∈ admissible g ∧ μ ≠ liouville g ∧ ∀ f : C(S,ℝ),
         (∫ z, f z ∂(μ : Measure S)) =
-        ∫ x, (f (v x) + f (reversal g (v x)))/2 ∂(areaProbability g : Measure M) := by sorry
+        ∫ x, (f (v x) + f (reversal g (v x)))/2 ∂(areaProbability g : Measure M) :=
+  Provider.parallelLaw g ho h hk
 
 end GrassmannianYangyang
