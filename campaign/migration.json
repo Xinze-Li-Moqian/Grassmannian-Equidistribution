@@ -1,0 +1,2951 @@
+{
+ "units": {
+  "GrassmannianEquidistribution.Analysis.Analytic.DerivativeBounds": {
+   "commit": "b292959b01",
+   "deps": [],
+   "depth": 0,
+   "holder": "coordinator",
+   "id": "MIG-001",
+   "lines": 84,
+   "since": "2026-12-14T16:16:58+00:00",
+   "state": "ported"
+  },
+  "GrassmannianEquidistribution.Analysis.Analytic.Growth": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-002",
+   "lines": 42,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Analytic.TaylorCriterion": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-003",
+   "lines": 82,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Calculus.AreaPrimitive": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-004",
+   "lines": 60,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Calculus.FlatJet": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-005",
+   "lines": 51,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Calculus.PeriodicImplicit": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-006",
+   "lines": 70,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Calculus.PeriodicMinimum": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-007",
+   "lines": 42,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Calculus.RegularCrossing": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Calculus.PeriodicImplicit"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-057",
+   "lines": 46,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Calculus.SeparatedBumps": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-008",
+   "lines": 42,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Calculus.VectorField": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-009",
+   "lines": 43,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.AnalyticTransport": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.Transport"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-058",
+   "lines": 41,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.CutoffSequence": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-010",
+   "lines": 32,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.DerivativeCutoff": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.CutoffSequence",
+    "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.Mollification"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-059",
+   "lines": 158,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.Mollification": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-011",
+   "lines": 106,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.TimeSlice": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-012",
+   "lines": 70,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.WeightedCutoff": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.CutoffSequence"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-060",
+   "lines": 54,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.Transport": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-013",
+   "lines": 68,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Basic": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.CutoffDistribution",
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.CutoffTest"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-095",
+   "lines": 122,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.BoundedFamily": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Basic"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-118",
+   "lines": 85,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.ChangeOfVariables": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Pullback"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-169",
+   "lines": 103,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.CommonCutoffs": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Pullback"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-170",
+   "lines": 76,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.CutoffDistribution": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.CutoffSequence",
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.FourierConvention"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-061",
+   "lines": 104,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.LatticeExpansion": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.PhaseIntegral"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-135",
+   "lines": 54,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.NonstationaryPhase": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Analytic.Growth",
+    "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.DerivativeCutoff",
+    "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.WeightedCutoff",
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.PhaseIntegral"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-136",
+   "lines": 85,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.PhaseDirection": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Symbol"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-096",
+   "lines": 154,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.PhaseIntegral": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.PhaseDirection",
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.WeightedLeibniz"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-119",
+   "lines": 143,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Pullback": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.LatticeExpansion",
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.NonstationaryPhase",
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Witness",
+    "GrassmannianEquidistribution.Analysis.Fourier.ConicSummation"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-152",
+   "lines": 138,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.SingularSupport": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.CommonCutoffs",
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.SmoothInclusion",
+    "GrassmannianEquidistribution.Analysis.Fourier.DerivativeBounds"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-188",
+   "lines": 127,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.SmoothInclusion": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Basic"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-120",
+   "lines": 86,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Subtraction": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.CommonCutoffs"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-189",
+   "lines": 42,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Symbol": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Analytic.DerivativeBounds"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-062",
+   "lines": 118,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.TransportIdentity": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.WeightedLeibniz",
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.FourierConvention"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-063",
+   "lines": 85,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.WeightedLeibniz": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-014",
+   "lines": 150,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Witness": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Analytic.Growth",
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.BoundedFamily"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-137",
+   "lines": 107,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.CutoffTest": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.CutoffSequence",
+    "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.FourierConvention"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-064",
+   "lines": 29,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.FourierConvention": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-015",
+   "lines": 104,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Fourier.Angular.Herglotz"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-121",
+   "lines": 188,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Fourier.Angular.CircleMeasure": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-016",
+   "lines": 67,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Fourier.Angular.Expansion": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-017",
+   "lines": 33,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Fourier.Angular.Herglotz": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Fourier.Angular.Moments"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-097",
+   "lines": 110,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Fourier.Angular.LocalExpansion": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Fourier.Angular.Series"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-138",
+   "lines": 149,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Fourier.Angular.ModeCalculus": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Fourier.Angular.Transform",
+    "GrassmannianEquidistribution.Analysis.Normed.Module.ProductCoordinates"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-065",
+   "lines": 103,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Fourier.Angular.Moments": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Fourier.Angular.CircleMeasure"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-066",
+   "lines": 125,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Fourier.Angular.PositiveModes": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-018",
+   "lines": 107,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Fourier.Angular.Series": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Fourier.Angular.Expansion",
+    "GrassmannianEquidistribution.Analysis.Fourier.Angular.SeriesPrimitive"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-122",
+   "lines": 95,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Fourier.Angular.SeriesPrimitive": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Fourier.Angular.ModeCalculus"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-098",
+   "lines": 86,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Fourier.Angular.Transform": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-019",
+   "lines": 34,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Fourier.ConicSummation": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-020",
+   "lines": 106,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Fourier.DerivativeBounds": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Analytic.Growth",
+    "GrassmannianEquidistribution.Analysis.Analytic.TaylorCriterion"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-067",
+   "lines": 106,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Normed.Module.ProductCoordinates": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-021",
+   "lines": 36,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.Normed.Module.ProductDeterminant": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Normed.Module.ProductCoordinates"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-068",
+   "lines": 37,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.ODE.PathSeries": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-022",
+   "lines": 88,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.ODE.PicardInverse": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.ODE.PathSeries"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-069",
+   "lines": 89,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Analysis.ODE.PicardPath": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.ODE.PicardInverse"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-099",
+   "lines": 74,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.AnalyticBox": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.FlowBoxDerivative",
+    "GrassmannianEquidistribution.Dynamics.Flow.TransverseSection"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-100",
+   "lines": 73,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.AnalyticMotion": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.ODE.PicardPath",
+    "GrassmannianEquidistribution.Dynamics.Flow.SmoothMotion"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-123",
+   "lines": 95,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.Asymptotic": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-023",
+   "lines": 87,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.AsymptoticPhase": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.Asymptotic"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-070",
+   "lines": 46,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.CoveringTube": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.Asymptotic"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-071",
+   "lines": 61,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.DifferentiableSection": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.ReturnConjugacy"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-124",
+   "lines": 75,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.FlowBoxDerivative": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-024",
+   "lines": 87,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.Generator": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-025",
+   "lines": 52,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.HittingCycle": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.ReturnGerm"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-139",
+   "lines": 75,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.HomoclinicReturns": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.StableTube"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-153",
+   "lines": 69,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.IteratedReturn": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.DifferentiableSection"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-140",
+   "lines": 46,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.LiftBranch": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.CoveringTube"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-101",
+   "lines": 99,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.LiftRegular": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.LiftSection"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-154",
+   "lines": 51,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.LiftReturn": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.LiftRegular"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-171",
+   "lines": 39,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.LiftSection": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.DifferentiableSection"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-141",
+   "lines": 58,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.LiftTransversality": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.LiftBranch",
+    "GrassmannianEquidistribution.Dynamics.Flow.WeakTransversality"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-125",
+   "lines": 102,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.LinearChange": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.TransverseSection"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-102",
+   "lines": 58,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.LocalFamily": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.SmoothMotion"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-103",
+   "lines": 124,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.Overlap": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.SmoothMotion"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-104",
+   "lines": 54,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.PeriodicSection": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.TransverseSection"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-105",
+   "lines": 59,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.Recenter": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.DifferentiableSection"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-142",
+   "lines": 64,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.ReturnConjugacy": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.TransverseSection"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-106",
+   "lines": 88,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.ReturnGerm": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.ReturnConjugacy"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-126",
+   "lines": 37,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.Saddle": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-026",
+   "lines": 51,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.SaddleSection": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.DifferentiableSection",
+    "GrassmannianEquidistribution.Dynamics.Flow.LinearChange",
+    "GrassmannianEquidistribution.Dynamics.Flow.Saddle"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-143",
+   "lines": 56,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.SmoothMotion": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Distribution.TestFunction.TimeSlice"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-072",
+   "lines": 141,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.StableReturns": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.PeriodicSection",
+    "GrassmannianEquidistribution.Dynamics.Flow.Saddle"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-127",
+   "lines": 112,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.StableTube": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.StableReturns"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-144",
+   "lines": 138,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.TransverseFrame": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-027",
+   "lines": 42,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.TransverseSection": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.Asymptotic"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-073",
+   "lines": 107,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Flow.WeakTransversality": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.Asymptotic"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-074",
+   "lines": 58,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.Iteration.AreaDerivative": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Calculus.AreaPrimitive"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-075",
+   "lines": 37,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Arc": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.BranchCoordinates"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-172",
+   "lines": 84,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Bounds": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Periodic"
+   ],
+   "depth": 9,
+   "holder": null,
+   "id": "MIG-213",
+   "lines": 92,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.BranchCoordinates": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.EmbeddedFlow"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-155",
+   "lines": 81,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.BranchExistence": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.HomoclinicReturns",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.BranchGraph",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.LocalBranch"
+   ],
+   "depth": 11,
+   "holder": null,
+   "id": "MIG-229",
+   "lines": 63,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.BranchGraph": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Bounds",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.BranchTails",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Graph"
+   ],
+   "depth": 10,
+   "holder": null,
+   "id": "MIG-221",
+   "lines": 95,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.BranchTails": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.StableTube",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.FinitePassage"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-156",
+   "lines": 50,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Change": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.SectionFamily"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-173",
+   "lines": 87,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Continuation": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.Saddle"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-076",
+   "lines": 66,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Crossing": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Calculus.RegularCrossing",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Tangent"
+   ],
+   "depth": 8,
+   "holder": null,
+   "id": "MIG-206",
+   "lines": 83,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Diagonalize": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.SaddleSection",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Change",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.RegularSection"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-190",
+   "lines": 60,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.EmbeddedFlow": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.DifferentiableSection",
+    "GrassmannianEquidistribution.Dynamics.Flow.WeakTransversality"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-145",
+   "lines": 76,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Existence": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.FlowBoxDerivative",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.ParameterInverse",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.SectionFamily"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-174",
+   "lines": 113,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.FinitePassage": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.StableReturns"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-146",
+   "lines": 82,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Flatten": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.SectionFamily"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-175",
+   "lines": 86,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Graph": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.StableSequences"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-147",
+   "lines": 107,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Homoclinic": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.BranchExistence",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Crossing",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Reverse"
+   ],
+   "depth": 12,
+   "holder": null,
+   "id": "MIG-234",
+   "lines": 95,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Linearization": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.OrbitEquation"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-107",
+   "lines": 96,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.LocalBranch": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Flatten",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Transport"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-191",
+   "lines": 89,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.LocalInverse": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-028",
+   "lines": 39,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.OrbitEquation": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Sequence"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-077",
+   "lines": 90,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.ParameterInverse": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-029",
+   "lines": 45,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Periodic": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Continuation",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Diagonalize"
+   ],
+   "depth": 8,
+   "holder": null,
+   "id": "MIG-207",
+   "lines": 103,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.RegularSection": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.LocalInverse",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.SectionFamily"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-176",
+   "lines": 105,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Reverse": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Periodic"
+   ],
+   "depth": 9,
+   "holder": null,
+   "id": "MIG-214",
+   "lines": 116,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.SectionFamily": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.EmbeddedFlow"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-157",
+   "lines": 90,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Sequence": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-030",
+   "lines": 116,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Shift": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.Asymptotic"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-078",
+   "lines": 37,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.StableSequences": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Continuation",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Linearization"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-128",
+   "lines": 61,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Tangent": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Arc"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-192",
+   "lines": 95,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Transport": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.BranchCoordinates",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Shift"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-177",
+   "lines": 71,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Dynamics.StableManifold.Variation": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Reverse",
+    "GrassmannianEquidistribution.LinearAlgebra.Planar.Hyperbolicity"
+   ],
+   "depth": 10,
+   "holder": null,
+   "id": "MIG-222",
+   "lines": 63,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.AnalyticFlow": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-031",
+   "lines": 50,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.FiniteOrder": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-032",
+   "lines": 66,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.AnalyticDensity": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.SymmetricGenerators",
+    "GrassmannianEquidistribution.Geometry.Manifold.VectorBundle.Section.AnalyticApproximation"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-108",
+   "lines": 62,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.Conformal": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MetricDependence"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-109",
+   "lines": 107,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.ExponentialCover": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-033",
+   "lines": 95,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.FamilyFlow": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.FamilySpray"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-129",
+   "lines": 41,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.FamilySpray": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MetricDependence"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-110",
+   "lines": 75,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.LengthLift": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Topology.Covering.Loop"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-079",
+   "lines": 64,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MetricDependence": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent",
+    "GrassmannianEquidistribution.Geometry.Manifold.VectorField.Parameters"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-080",
+   "lines": 152,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MinimizeLift": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-034",
+   "lines": 61,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.Nonconjugate": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.ExponentialCover",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.ConjugatePoints",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-081",
+   "lines": 69,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.IndexForm.Dirichlet": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-035",
+   "lines": 76,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.IndexForm.Scalar": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-036",
+   "lines": 90,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.ConjugatePoints": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-037",
+   "lines": 30,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.FirstIntegral": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Frame"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-111",
+   "lines": 93,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.ParallelNormal": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-038",
+   "lines": 61,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.Segment": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.ConjugatePoints"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-082",
+   "lines": 60,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Pullback.Parameter": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-039",
+   "lines": 81,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Ambient": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularFrame"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-158",
+   "lines": 86,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Analytic": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Coordinates",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Oriented"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-130",
+   "lines": 102,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AnalyticAction": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.ODE.PicardPath",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.TimeMap"
+   ],
+   "depth": 11,
+   "holder": null,
+   "id": "MIG-230",
+   "lines": 101,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Ambient"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-178",
+   "lines": 157,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularFrame": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Analytic",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Polar",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-148",
+   "lines": 124,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Change": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Calculus.VectorField",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Vertical"
+   ],
+   "depth": 9,
+   "holder": null,
+   "id": "MIG-215",
+   "lines": 91,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.ChartFields": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-193",
+   "lines": 110,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.CircleAction": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Vertical",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularCoordinates"
+   ],
+   "depth": 8,
+   "holder": null,
+   "id": "MIG-208",
+   "lines": 152,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Connection": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-040",
+   "lines": 111,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Coordinates": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Connection",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Frame"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-112",
+   "lines": 86,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Direction": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Connection"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-083",
+   "lines": 109,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.ChartFields",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Horizontal"
+   ],
+   "depth": 8,
+   "holder": null,
+   "id": "MIG-209",
+   "lines": 99,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FourierPhase": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Fourier.Angular.LocalExpansion",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Jacobian"
+   ],
+   "depth": 11,
+   "holder": null,
+   "id": "MIG-231",
+   "lines": 153,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Frame": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Normed.Module.ProductCoordinates",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Rotation"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-084",
+   "lines": 135,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Horizontal": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Direction",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Frame"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-113",
+   "lines": 151,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Intrinsic": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Direction"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-114",
+   "lines": 77,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Jacobian": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Normed.Module.ProductDeterminant",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Change"
+   ],
+   "depth": 10,
+   "holder": null,
+   "id": "MIG-223",
+   "lines": 96,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.JointAction": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation"
+   ],
+   "depth": 9,
+   "holder": null,
+   "id": "MIG-216",
+   "lines": 54,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Motion": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.LocalFamily",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.TimeMap"
+   ],
+   "depth": 11,
+   "holder": null,
+   "id": "MIG-232",
+   "lines": 78,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Oriented": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-041",
+   "lines": 90,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Overlap": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.Overlap",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Change",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Motion"
+   ],
+   "depth": 12,
+   "holder": null,
+   "id": "MIG-235",
+   "lines": 77,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Polar": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Intrinsic"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-131",
+   "lines": 111,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.RelativeAngle": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.CircleAction"
+   ],
+   "depth": 9,
+   "holder": null,
+   "id": "MIG-217",
+   "lines": 87,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Rotation": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-042",
+   "lines": 94,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.TimeMap": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.JointAction"
+   ],
+   "depth": 10,
+   "holder": null,
+   "id": "MIG-224",
+   "lines": 127,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Vertical": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-194",
+   "lines": 104,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.SymmetricGenerators": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-043",
+   "lines": 59,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-044",
+   "lines": 97,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AbsoluteSine": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularCoordinates"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-179",
+   "lines": 93,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularCoordinates": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Fourier.Angular.Moments",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Circle"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-159",
+   "lines": 84,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularIsometry": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularLaw",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.LocalIsometry"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-149",
+   "lines": 52,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularLaw": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Fourier.Angular.CircleMeasure",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Reversal",
+    "GrassmannianEquidistribution.MeasureTheory.Measure.Parametric"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-132",
+   "lines": 94,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Circle": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularLaw"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-150",
+   "lines": 82,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Compact": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-085",
+   "lines": 31,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Connected": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularCoordinates"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-180",
+   "lines": 39,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Lines": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Reversal"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-133",
+   "lines": 80,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.LocalIsometry": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Reversal"
+   ],
+   "depth": 3,
+   "holder": null,
+   "id": "MIG-134",
+   "lines": 80,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Reversal": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Compact"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-115",
+   "lines": 75,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.TangentLocalInverse": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-045",
+   "lines": 57,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.VectorBundle.Section.AnalyticApproximation": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.VectorBundle.Section.AnalyticGenerators"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-086",
+   "lines": 99,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.VectorBundle.Section.AnalyticGenerators": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-046",
+   "lines": 91,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Geometry.Manifold.VectorField.Parameters": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-047",
+   "lines": 179,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.LinearAlgebra.Planar.Area": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-087",
+   "lines": 40,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.LinearAlgebra.Planar.Crossing": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-088",
+   "lines": 52,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.LinearAlgebra.Planar.Diagonalization": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-089",
+   "lines": 84,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.LinearAlgebra.Planar.Hyperbolicity": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-090",
+   "lines": 37,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-048",
+   "lines": 97,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.MeasureTheory.Measure.Disintegration": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-049",
+   "lines": 85,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.MeasureTheory.Measure.Mixture": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-050",
+   "lines": 80,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.MeasureTheory.Measure.MixtureContinuity": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.MeasureTheory.Measure.Mixture",
+    "GrassmannianEquidistribution.MeasureTheory.Measure.Parametric"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-091",
+   "lines": 34,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.MeasureTheory.Measure.Parametric": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-051",
+   "lines": 56,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.MeasureTheory.Measure.TwoSheeted": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.MeasureTheory.Measure.Mixture",
+    "GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-092",
+   "lines": 149,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-052",
+   "lines": 103,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Admissible": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-053",
+   "lines": 40,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Homoclinic": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.WeakTransversality",
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-160",
+   "lines": 37,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Dynamics.KupkaSmale": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Homoclinic",
+    "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Multipliers"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-195",
+   "lines": 51,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Multipliers": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers",
+    "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Saddle"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-181",
+   "lines": 65,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Saddle": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.SaddleSection",
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-161",
+   "lines": 44,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Twist": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Calculus.FlatJet",
+    "GrassmannianEquidistribution.Dynamics.Flow.Recenter",
+    "GrassmannianEquidistribution.Paper.Definitions.Dynamics.KupkaSmale"
+   ],
+   "depth": 8,
+   "holder": null,
+   "id": "MIG-210",
+   "lines": 62,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Fourier.Bump": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Fourier.Tests"
+   ],
+   "depth": 10,
+   "holder": null,
+   "id": "MIG-225",
+   "lines": 94,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Fourier.Functional": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Fourier.Tests"
+   ],
+   "depth": 10,
+   "holder": null,
+   "id": "MIG-226",
+   "lines": 109,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Fourier.ModeDensity": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.RelativeAngle",
+    "GrassmannianEquidistribution.Paper.Section02.Disintegration.Proof"
+   ],
+   "depth": 10,
+   "holder": null,
+   "id": "MIG-227",
+   "lines": 69,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Fourier.Projection": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Fourier.Functional"
+   ],
+   "depth": 11,
+   "holder": null,
+   "id": "MIG-233",
+   "lines": 87,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Fourier.Tests": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.CircleAction"
+   ],
+   "depth": 9,
+   "holder": null,
+   "id": "MIG-218",
+   "lines": 108,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Fourier.Transport": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Fourier.Projection"
+   ],
+   "depth": 12,
+   "holder": null,
+   "id": "MIG-236",
+   "lines": 81,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.OrientationLift"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-196",
+   "lines": 56,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Geometry.ChangeAtlas": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.LocalIsometry",
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-162",
+   "lines": 63,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Geometry.ClosedGeodesic": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-163",
+   "lines": 35,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Geometry.Conformal": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Pullback.Parameter",
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-164",
+   "lines": 74,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Geometry.FreeClass": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.Geodesic",
+    "GrassmannianEquidistribution.Topology.Covering.Loop"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-182",
+   "lines": 56,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Geometry.Geodesic": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-165",
+   "lines": 82,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Geometry.Index": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Intrinsic",
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.Geodesic"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-183",
+   "lines": 52,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Geometry.OrientationLift": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.LocalIsometry",
+    "GrassmannianEquidistribution.MeasureTheory.Measure.TwoSheeted",
+    "GrassmannianEquidistribution.Paper.Definitions.Measures.Borel"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-184",
+   "lines": 112,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Geometry.Radial": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.Geodesic"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-185",
+   "lines": 117,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.ConjugatePoints",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Lines"
+   ],
+   "depth": 4,
+   "holder": null,
+   "id": "MIG-151",
+   "lines": 123,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Geometry.Topology": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-166",
+   "lines": 48,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Measures.Borel": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-167",
+   "lines": 100,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Measures.ChangeAtlas": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularIsometry",
+    "GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability",
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.ChangeAtlas",
+    "GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-197",
+   "lines": 118,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Circle",
+    "GrassmannianEquidistribution.MeasureTheory.Measure.Mixture",
+    "GrassmannianEquidistribution.Paper.Admissible",
+    "GrassmannianEquidistribution.Paper.Definitions.Measures.Borel"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-186",
+   "lines": 83,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Measures.Orbital": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-093",
+   "lines": 95,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Measures.Projected": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Measures.Orbital",
+    "GrassmannianEquidistribution.Paper.Equidistribution"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-116",
+   "lines": 38,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Measures.ReferenceOrbit": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.Radial",
+    "GrassmannianEquidistribution.Paper.Definitions.Measures.Borel",
+    "GrassmannianEquidistribution.Paper.Definitions.Measures.Orbital"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-198",
+   "lines": 29,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Definitions.Measures.Transport": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability",
+    "GrassmannianEquidistribution.Paper.Admissible"
+   ],
+   "depth": 1,
+   "holder": null,
+   "id": "MIG-094",
+   "lines": 48,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Equidistribution": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-054",
+   "lines": 30,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.External.Liouville": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Oriented",
+    "GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-199",
+   "lines": 85,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.External.MorseIndex": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.IndexForm.Dirichlet",
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.Index"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-200",
+   "lines": 62,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.External.SymplecticReturn": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.ReturnGerm",
+    "GrassmannianEquidistribution.LinearAlgebra.Planar.Area",
+    "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Multipliers"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-201",
+   "lines": 74,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section02.ClosedGeodesics.Proof": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.ClosedGeodesic"
+   ],
+   "depth": 6,
+   "holder": null,
+   "id": "MIG-187",
+   "lines": 76,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section02.Disintegration.Proof": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.MeasureTheory.Measure.Disintegration",
+    "GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-202",
+   "lines": 92,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section02.Lemma_2_1.RadialFlow": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MetricDependence",
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.Radial"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-203",
+   "lines": 81,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section02.Lemma_2_2.Directions": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Geometry.OrientationLift"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-204",
+   "lines": 84,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section02.Lemma_2_5.FirstIntegral": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.FirstIntegral",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Vertical"
+   ],
+   "depth": 9,
+   "holder": null,
+   "id": "MIG-219",
+   "lines": 96,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section02.Lemma_2_6.Generator": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.Generator",
+    "GrassmannianEquidistribution.Paper.Definitions.Fourier.Transport",
+    "GrassmannianEquidistribution.Paper.Section02.Lemma_2_5.FirstIntegral"
+   ],
+   "depth": 13,
+   "holder": null,
+   "id": "MIG-238",
+   "lines": 79,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section02.Lemma_2_7.Abel": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Analysis.Fourier.Angular.Herglotz",
+    "GrassmannianEquidistribution.Analysis.Fourier.Angular.LocalExpansion"
+   ],
+   "depth": 5,
+   "holder": null,
+   "id": "MIG-168",
+   "lines": 121,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.AngularTests": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.StrongTransport"
+   ],
+   "depth": 16,
+   "holder": null,
+   "id": "MIG-245",
+   "lines": 102,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.Differentiation": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.JointAction",
+    "GrassmannianEquidistribution.Paper.Section02.Lemma_2_6.Generator"
+   ],
+   "depth": 14,
+   "holder": null,
+   "id": "MIG-241",
+   "lines": 94,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.Representative": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.Separation"
+   ],
+   "depth": 14,
+   "holder": null,
+   "id": "MIG-242",
+   "lines": 94,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.Separation": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Fourier.Bump",
+    "GrassmannianEquidistribution.Paper.Definitions.Fourier.Transport"
+   ],
+   "depth": 13,
+   "holder": null,
+   "id": "MIG-239",
+   "lines": 104,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.StrongTransport": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.Differentiation",
+    "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.Representative"
+   ],
+   "depth": 15,
+   "holder": null,
+   "id": "MIG-244",
+   "lines": 100,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.AngularIntegral": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.LocalModes"
+   ],
+   "depth": 13,
+   "holder": null,
+   "id": "MIG-240",
+   "lines": 104,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.BranchDensity": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.AngularIntegral"
+   ],
+   "depth": 14,
+   "holder": null,
+   "id": "MIG-243",
+   "lines": 73,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.FiberAverage": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville"
+   ],
+   "depth": 7,
+   "holder": null,
+   "id": "MIG-205",
+   "lines": 76,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.LocalModes": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.CircleAction",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FourierPhase",
+    "GrassmannianEquidistribution.Paper.Section02.Lemma_2_7.Abel"
+   ],
+   "depth": 12,
+   "holder": null,
+   "id": "MIG-237",
+   "lines": 78,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.Multipliers": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.LinearAlgebra.Planar.Diagonalization",
+    "GrassmannianEquidistribution.Paper.External.SymplecticReturn"
+   ],
+   "depth": 8,
+   "holder": null,
+   "id": "MIG-211",
+   "lines": 39,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section03.Proposition_3_5.RadialFamily": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.FamilyFlow",
+    "GrassmannianEquidistribution.Paper.Section02.Lemma_2_1.RadialFlow"
+   ],
+   "depth": 8,
+   "holder": null,
+   "id": "MIG-212",
+   "lines": 61,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section03.Proposition_3_5.RadialTransfer": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.LiftReturn",
+    "GrassmannianEquidistribution.Dynamics.Flow.LiftTransversality",
+    "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Homoclinic",
+    "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Multipliers",
+    "GrassmannianEquidistribution.Paper.Section03.Proposition_3_5.TransverseDisk"
+   ],
+   "depth": 10,
+   "holder": null,
+   "id": "MIG-228",
+   "lines": 95,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Paper.Section03.Proposition_3_5.TransverseDisk": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.Dynamics.Flow.TransverseFrame",
+    "GrassmannianEquidistribution.Dynamics.StableManifold.Existence",
+    "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation",
+    "GrassmannianEquidistribution.Paper.Section03.Proposition_3_5.RadialFamily"
+   ],
+   "depth": 9,
+   "holder": null,
+   "id": "MIG-220",
+   "lines": 59,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Topology.Covering.Loop": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-055",
+   "lines": 153,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Topology.Diagonal": {
+   "commit": null,
+   "deps": [],
+   "depth": 0,
+   "holder": null,
+   "id": "MIG-056",
+   "lines": 36,
+   "since": null,
+   "state": "open"
+  },
+  "GrassmannianEquidistribution.Topology.TwoSheeted": {
+   "commit": null,
+   "deps": [
+    "GrassmannianEquidistribution.MeasureTheory.Measure.TwoSheeted"
+   ],
+   "depth": 2,
+   "holder": null,
+   "id": "MIG-117",
+   "lines": 49,
+   "since": null,
+   "state": "open"
+  }
+ }
+}
