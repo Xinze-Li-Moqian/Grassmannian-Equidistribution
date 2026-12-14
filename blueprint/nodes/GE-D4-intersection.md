@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.currentIntersection
+lean_module: GrassmannianYangyang.Frozen.Paper.CurrentIntersection
 ---
 
 # GE-D4-intersection: Linked-pair intersection
@@ -35,7 +37,19 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Candidate `GrassmannianYangyang.currentIntersection` uses the endpoint coordinates and current predicate of GE-D4-current. Its first projection gives the set of ordered linked pairs. The strict determinant sign forces four distinct endpoints and places the two endpoints of the second chord on opposite sides of the first. The second projection is the product mass on a measurable subset of the linked set meeting every linked orbit in exactly one point. It returns extended nonnegative mass. GE-S4-domain supplies finiteness and independence of the transversal.
+
+```lean consumer-uses
+noncomputable section
+open GrassmannianYangyang
+local notation "EndpointPairs" =>
+  {q : ℂ × ℂ // ∃ a b : ℂ, ‖a‖ = 1 ∧ ‖b‖ = 1 ∧ a ≠ b ∧ (a + b, a * b) = q}
+universe u
+variable {Γ : Type u} [Group Γ] (action : Γ →* (EndpointPairs ≃ₜ EndpointPairs))
+example (a b : EndpointPairs) : Prop := (a, b) ∈ (currentIntersection action).1
+example := (currentIntersection action).2
+end
+```
 
 ## Open issues
 
