@@ -12,6 +12,8 @@ difficulty: standard
 variant: project
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalPerturbSegments
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalPerturbSegments
 ---
 
 # GE-X-primeReturnPerturbation: Contreras–Paternain §4 Cor. 4.2 p. 16 and conventions pp. 14–15

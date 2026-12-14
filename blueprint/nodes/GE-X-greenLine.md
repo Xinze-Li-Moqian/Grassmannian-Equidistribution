@@ -4,7 +4,7 @@ kind: theorem
 status: statement-specified
 source: "Contreras–Mazzucchelli App. A.1 pp. 15–16 before Thm. A.2 · paper/sections/05-selection.tex:62-95"
 package: literature
-statement_inputs: [GE-D2-return, GE-D1-region]
+statement_inputs: [GE-D2-return, GE-D1-region, GE-D1-metric]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: project
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalGreenLimits
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalGreenLimits
 ---
 
 # GE-X-greenLine: Contreras–Mazzucchelli App. A.1 pp. 15–16 before Thm. A.2

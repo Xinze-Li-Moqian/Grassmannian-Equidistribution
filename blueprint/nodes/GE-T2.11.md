@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalGenericJets
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalGenericJets
 ---
 
 # GE-T2.11: Theorem 2.11 · Contreras C(i) p. 764 and pp. 763, 766–770
