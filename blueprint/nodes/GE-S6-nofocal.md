@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.noFocalApproximation
 lean_module: GrassmannianYangyang.Frozen.Paper.NoFocalApproximation
 lean_fingerprint: n1:00000000fd1af32c
+provider_target: GrassmannianYangyang.Provider.noFocalApproximation
+provider_module: GrassmannianYangyang.Provider.Paper.NoFocalApproximation
+layer: paper
 ---
 
 # GE-S6-nofocal: Single-orbit approximation without focal points
@@ -54,7 +57,11 @@ Justification: In the nonorientable case the orientation double cover is connect
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The provider obtains the disk covering from `GrassmannianYangyang.auxiliaryHyperbolicModel` and fixes the quotient given by `GrassmannianYangyang.stripQuotient`. It uses `GrassmannianYangyang.quotientSpecification` on finite prefixes of a dense continuous test family. Each period lifts at the same time by `GrassmannianYangyang.periodicFibreLift`. The marked orbit probabilities then push forward to the corresponding quotient probabilities, and uniform approximation extends the convergence to all continuous tests.
+
+The uniqueness argument uses closed test sets. A closed set and the preimage of its compact image differ only above the exceptional fibres from `GrassmannianYangyang.nullFibres`. Any two probabilities over the projected Liouville law therefore agree on every closed set. Compactness of the space of probabilities then gives convergence upstairs: the image of the closed complement of a neighborhood of Liouville is compact and excludes its limiting pushforward.
+
+For a nonorientable surface the connected orientation cover doubles Euler characteristic. Scalar curvature is preserved by the pullback local isometry, and the projected geodesic flow has the same time parameter. The provider projects each marked orbit with its full period and uses `GrassmannianYangyang.orientationDoubleCover` to identify the limiting pushforward. Averaging with reversal preserves the limit since Liouville is reversal invariant. This gives the individual convergence used before the averaging implication in formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Proof.lean:23–31.
 
 ## Open issues
 
