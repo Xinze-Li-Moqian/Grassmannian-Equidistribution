@@ -66,3 +66,4 @@ Open. No complete provider identified for this scope.
 Propose external GE-X-BLP-genusZero for Lemma 2.2(i) p. 9, dim ker(η₋ on smooth degree k)=max(1−2k,0) for every integer k on a closed oriented genus-zero surface. Supply the elliptic regularity bridge internally. The authors of the present paper observe that the induction in the proof of BLP Lemma 5.2, p. 24, (5.3), uses no curvature assumption (paper/sections/06-conclusion.tex:115–123). No second stub for that induction is needed.
 
 ## Review log
+- 2026-12-14 | reviewer: ctx_b81aa6c7ee1f | scope: statement | verdict: pass | campaign/reviews/special-leaves-statement-v1.md
