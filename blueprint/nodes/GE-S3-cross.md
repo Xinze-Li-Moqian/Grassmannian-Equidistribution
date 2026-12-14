@@ -1,7 +1,7 @@
 ---
 id: GE-S3-cross
 kind: step
-status: statement-frozen
+status: sketched
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:300-304"
 package: density
 statement_inputs: [GE-D2-KS]
