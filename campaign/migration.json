@@ -2578,7 +2578,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Measures.ReferenceOrbit": {
-   "commit": null,
+   "commit": "eaea0af0b8623b73e47b8f8245c105e4b40f8d34",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.Radial",
     "GrassmannianEquidistribution.Paper.Definitions.Measures.Borel",
@@ -2588,8 +2588,8 @@
    "holder": "Lead 6",
    "id": "MIG-198",
    "lines": 29,
-   "since": "2026-12-14T17:13:40+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:14:02+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Measures.Transport": {
    "commit": "df1a89016835543fa94d370db7974d3c85e228f1",
@@ -2621,11 +2621,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-199",
    "lines": 85,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:13:40+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.External.MorseIndex": {
    "commit": null,
