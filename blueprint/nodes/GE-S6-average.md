@@ -1,7 +1,7 @@
 ---
 id: GE-S6-average
 kind: step
-status: audited
+status: accepted
 source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:29-34"
 package: conclusion
 statement_inputs: []
@@ -17,7 +17,6 @@ lean_fingerprint: n1:000000006726809a
 provider_target: GrassmannianYangyang.Provider.weightedLimit
 provider_module: GrassmannianYangyang.Provider.Paper.WeightedLimit
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-S6-average: Positive weighted averages preserve limits

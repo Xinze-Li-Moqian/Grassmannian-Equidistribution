@@ -1,7 +1,7 @@
 ---
 id: GE-S6-dense
 kind: step
-status: audited
+status: accepted
 source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:42-45"
 package: conclusion
 statement_inputs: [GE-D1-law, GE-D1-projected, GE-D1-line, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-lines, GE-D1-sphere]
@@ -17,7 +17,6 @@ lean_fingerprint: n1:00000000a5718e1e
 provider_target: GrassmannianYangyang.Provider.denseLineLifts
 provider_module: GrassmannianYangyang.Provider.Paper.DenseLineLifts
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-S6-dense: Full support forces density of the same lifts

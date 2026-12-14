@@ -1,7 +1,7 @@
 ---
 id: GE-D1-lines
 kind: definition
-status: audited
+status: accepted
 source: "§1 sec:intro (overleaf/sections/01-introduction.tex:1) · overleaf/sections/01-introduction.tex:3-7 · paper/sections/01-introduction.tex:12-15"
 package: geometry
 statement_inputs: [GE-D1-metric]
@@ -16,7 +16,6 @@ lean_target: GrassmannianYangyang.TangentLines
 lean_module: GrassmannianYangyang.Frozen.Geometry.TangentLines
 lean_fingerprint: n1:0000000024192452:0000000026261f4f
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-D1-lines: Unoriented line bundle

@@ -1,7 +1,7 @@
 ---
 id: GE-S6-sum
 kind: step
-status: audited
+status: accepted
 source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:25-29"
 package: conclusion
 statement_inputs: [GE-D1-flow, GE-D1-orbit, GE-D1-metric, GE-D1-sphere]
@@ -17,7 +17,6 @@ lean_fingerprint: n1:00000000d68e722c
 provider_target: GrassmannianYangyang.Provider.tendstoMarkedPeriodSum
 provider_module: GrassmannianYangyang.Provider.Paper.MarkedPeriodSum
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-S6-sum: Period sums diverge
