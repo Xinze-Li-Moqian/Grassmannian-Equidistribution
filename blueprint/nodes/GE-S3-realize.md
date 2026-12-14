@@ -55,10 +55,10 @@ Use [GE-L2.6](GE-L2.6.md), [GE-L3.3](GE-L3.3.md) for this implication. The detai
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
+Adapt the scalar chart distribution to the Liouville pairing. The frozen target requires the quantitative coefficient bound one and positivity after arbitrary cotangent transport. Weak invariance of the subtracted constant uses [GE-X-liouville](GE-X-liouville.md).
 
-- Import `GrassmannianEquidistribution.Surface.positiveAngularSpectrum_of_weakLimit` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/PositiveSeries.lean:34` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.analytic_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Admissible.lean:48` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Surface.positiveAngularSpectrum_of_weakLimit` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/PositiveSeries.lean:34` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.SmoothMetric.analytic_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Admissible.lean:48` at `836d63c`.
 
 ## Open issues
 
