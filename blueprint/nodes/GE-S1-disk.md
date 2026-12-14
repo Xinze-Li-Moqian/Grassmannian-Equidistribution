@@ -34,11 +34,21 @@ See [GE-D1-metric](GE-D1-metric.md), [GE-D1-flow](GE-D1-flow.md), [GE-D1-orbit](
 
 ## Proof
 
-Outline. In the interior of D the frame identifies the line bundle with a product, so only angles in ∂I can be boundary points there. Over the exterior of the closure there are none. Smooth boundary arcs have zero area by local straightening and absolute continuity of the area density. Thus π⁻¹(∂D) is Λ_g-null. On each interior fibre ∂I is finite and has zero dθ/π mass, so disintegration kills the remaining frontier even if the frame does not extend to the boundary. The continuity-set theorem now applies to the full-length cumulative line laws (paper/sections/01-introduction.tex:47–53).
+Outline. Compute the mass using fibre coordinates on the interior and discard the area-null frontier of the base. This handles the full measurable-domain hypothesis and all endpoint conventions in paper/sections/01-introduction.tex:47–53.
 
-Apply the continuity-set criterion. The boundary is contained in fibres over the disk boundary and the two angular endpoint graphs. Area and angular probability respectively annihilate these sets.
+### Step 1: Identify the interior trivialization
 
-Use [GE-S1-frame](GE-S1-frame.md) for this implication. The detailed argument is located at paper/sections/01-introduction.tex:47-53.
+Justification: Let $π_Y$ send a line to its footpoint. On the interior of $D$, the given continuous line map $H$ is periodic modulo $π$ and descends to a continuous map from the product with the angle circle of period $π$. Continuity follows since the open quotient in the second coordinate remains open after taking the product. This map is a fibrewise bijection by orthonormality. Restricting it over any compact neighborhood contained in the interior gives a continuous bijection from a compact space onto a Hausdorff space, hence a homeomorphism. Such neighborhoods cover the interior, giving a product chart there without any frame extension across the frontier.
+
+### Step 2: Compute the continuity set and its mass
+
+Justification: The image of $J$ in the angle circle is Borel, differing from the open arc by at most the two endpoint classes. Its boundary is contained in these classes, even for length zero or $π$. Its normalized angular mass is $(r-l)/π$ by using the fundamental interval starting at $l$. By Step 1, above the interior the frontier of $W$ can only occur at those endpoint classes. Outside the closure of $D$, the inverse image of the open exterior misses $W$.
+
+By [GE-S1-frame](GE-S1-frame.md) the fibre line law equals the image of normalized half-turn length, since the two probabilities agree on every continuous line test. Use the disintegration underlying GrassmannianEquidistribution.SmoothMetric.integral_liouville and GrassmannianEquidistribution.UnitTangent.framedLaw_eq, extending continuous-test equalities to Borel laws by uniqueness of finite measures. The inverse image of the base frontier is null by the marginal and the hypothesis. The remaining frontier has zero conditional mass by the finite endpoint bound. Integrating over the interior gives $Λ(W)=A(D)(r-l)/(π A(M))$ in real masses. Indeed the interior part is Borel in the product chart and the remainder lies in a Borel null set, so monotonicity and subadditivity suffice even for outer measure.
+
+### Step 3: Apply weak convergence at this set
+
+Justification: For each continuous line test the integral against the displayed projected weighted probability is exactly the cumulative quotient in the hypothesis. Reversal keeps the line, and each positive period weight cancels the orbit normalization. Hence these probabilities tend weakly to $Λ$ on the compact line space. Apply the open lower and closed upper bounds to the interior and closure of $W$. Their limiting masses coincide by Step 2. Squeezing gives the claimed convergence of real masses, with no requirement that a finite-stage orbit misses the boundary.
 
 ## Lean correspondence
 
