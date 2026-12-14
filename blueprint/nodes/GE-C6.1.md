@@ -1,7 +1,7 @@
 ---
 id: GE-C6.1
 kind: corollary
-status: formalized
+status: accepted
 source: "§6 cor:sphere (overleaf/sections/06-conclusion.tex:9) · overleaf/sections/06-conclusion.tex:9-13 · paper/sections/06-conclusion.tex:108-128"
 package: special
 statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-line, GE-D1-law, GE-D1-base, GE-D1-normal, GE-D4-chi, GE-D1-sphere, GE-D1-lines]
@@ -57,3 +57,4 @@ Justification: Fix an arbitrary sequence $a$ and its base equidistribution proof
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_9540dcaf6b52 | scope: statement | verdict: pass | campaign/reviews/special-rigidity-statement-v1.md
+- 2026-12-14 | reviewer: ctx_c4b234c90d73 | scope: acceptance | verdict: pass | campaign/reviews/special-sphere-implication-acceptance-v1.md
