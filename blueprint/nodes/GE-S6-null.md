@@ -5,7 +5,7 @@ status: statement-frozen
 source: "paper/sections/06-conclusion.tex:73-77"
 package: special
 statement_inputs: [GE-D1-liouville, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D4-chi]
-proof_inputs: [GE-S6-quotient]
+proof_inputs: [GE-S6-quotient, GE-X-GR-countable, GE-X-GR-strip]
 owner: unassigned
 interface_version: 1
 difficulty: standard

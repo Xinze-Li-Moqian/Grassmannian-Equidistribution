@@ -5,7 +5,7 @@ status: statement-frozen
 source: "paper/sections/06-conclusion.tex:48-61"
 package: special
 statement_inputs: [GE-D4-chi, GE-D1-flow, GE-D1-metric, GE-D1-sphere, GE-D1-base]
-proof_inputs: []
+proof_inputs: [GE-X-GR-model, GE-X-GR-strip, GE-S4-hyp]
 owner: unassigned
 interface_version: 1
 difficulty: research
