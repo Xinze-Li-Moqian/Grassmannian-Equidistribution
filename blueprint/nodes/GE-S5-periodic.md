@@ -5,7 +5,7 @@ status: statement-specified
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:78-95"
 package: geodesics
 statement_inputs: [GE-D2-return, GE-D1-region, GE-D5-conformal, GE-D1-jacobi, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
-proof_inputs: [GE-S5-Fermi, GE-L5.1]
+proof_inputs: [GE-S5-self, GE-S5-Fermi, GE-S5-periodicJacobi, GE-S5-periodicIndex, GE-S5-bumpIndex]
 owner: unassigned
 interface_version: 1
 difficulty: hard
