@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.smoothBaire
+lean_module: GrassmannianYangyang.Frozen.Paper.SmoothBaire
 ---
 
 # GE-S3-baire: Baire space of smooth metrics

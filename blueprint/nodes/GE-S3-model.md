@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.analyticModel
+lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticModel
 ---
 
 # GE-S3-model: Compatible analytic model

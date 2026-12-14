@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:306-322"
 package: density
-statement_inputs: [GE-D1-metric, GE-D2-cover]
+statement_inputs: [GE-D1-metric, GE-D2-cover, GE-D1-sphere]
 proof_inputs: [GE-S3-model, GE-X-whitneyApproximation]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.analyticApproximation
+lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticApproximation
 ---
 
 # GE-S3-approx: Approximate in the chosen finite orders

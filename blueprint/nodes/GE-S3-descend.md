@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:324-329"
 package: density
-statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D2-cover, GE-D1-metric]
+statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D2-cover, GE-D1-metric, GE-D1-orbit, GE-D2-return, GE-D2-index, GE-D2-KS, GE-D1-sphere, GE-D1-flow]
 proof_inputs: [GE-P3.4, GE-L2.2]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.descendUniqueness
+lean_module: GrassmannianYangyang.Frozen.Paper.DescendUniqueness
 ---
 
 # GE-S3-descend: Analytic rigidity descends

@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§3 thm:rigidity (overleaf/sections/01-introduction.tex:97) · paper/sections/03-conjugate-points.tex:331-345"
 package: density
-statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D2-radial]
+statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D2-radial, GE-D1-metric, GE-D1-sphere]
 proof_inputs: [GE-S2-graph, GE-S2-cont, GE-S2-liouville]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.uniquenessGdelta
+lean_module: GrassmannianYangyang.Frozen.Paper.UniquenessGdelta
 ---
 
 # GE-S3-Gdelta: Singleton admissible locus is Gδ

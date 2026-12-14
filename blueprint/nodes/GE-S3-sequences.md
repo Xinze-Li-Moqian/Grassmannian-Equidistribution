@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.stableGraphs
+lean_module: GrassmannianYangyang.Frozen.Paper.StableGraphs
 ---
 
 # GE-S3-sequences: Stable and unstable graphs with parameters

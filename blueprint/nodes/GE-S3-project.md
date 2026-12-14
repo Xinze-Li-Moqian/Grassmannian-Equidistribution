@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§3 thm:rigidity (overleaf/sections/01-introduction.tex:97) · paper/sections/03-conjugate-points.tex:347-360"
 package: density
-statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D1-projected, GE-D1-law]
+statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D1-projected, GE-D1-law, GE-D1-metric, GE-D1-sphere, GE-D1-orbit, GE-D1-base, GE-D1-normal, GE-D1-sym, GE-D1-reverse, GE-D1-line, GE-D1-flow, GE-D1-lines]
 proof_inputs: [GE-S3-cluster]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.projectUnique
+lean_module: GrassmannianYangyang.Frozen.Paper.ProjectUnique
 ---
 
 # GE-S3-project: Unique cluster gives all line tests
