@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.abelMeans
 lean_module: GrassmannianYangyang.Frozen.Paper.AbelMeans
+provider_target: GrassmannianYangyang.Provider.abelMeans
+provider_module: GrassmannianYangyang.Provider.Paper.AbelMeans
+layer: paper
 lean_fingerprint: n1:0000000064574d08
 ---
 
@@ -65,12 +68,16 @@ Justification: Apply [GE-S2-gap](GE-S2-gap.md) to the given open J, compact K⊆
 
 ## Lean correspondence
 
-Partial. The cited declarations cover ingredients only.
+Unconditional provider `GrassmannianYangyang.Provider.abelMeans` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AbelMeans.lean`, directly assembling the two accepted project theorems `GrassmannianYangyang.abel` (`GE-S2-abel`, `Frozen/Paper/Abel.lean`) and `GrassmannianYangyang.gap` (`GE-S2-gap`, `Frozen/Paper/Gap.lean`) without importing or wrapping `Paper.Section02.Lemma_2_7.*` (depends only on `[propext, Classical.choice, Quot.sound]`).
 
-- Adapt `GrassmannianEquidistribution.angular_abel_eq` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean:67` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.angular_abel_limit` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean:103` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.Surface.angular_abel_limit` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Pairing.lean:68` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.Surface.pairing_on_gap` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Pairing.lean:99` at `836d63c`.
+- Steps 1–2 (radial Herglotz formula for any angular probability `ν` and distributional Abel limit as `r ↑ 1` against smooth tests): `GrassmannianYangyang.abel g o μ h F hF` (`GE-S2-abel`).
+- Step 3 (uniform convergence on `K ×ˢ Jᶜ` of every angular derivative order `n : ℕ`): `GrassmannianYangyang.gap` (`GE-S2-gap`).
+
+Original reference declarations superseded by accepted project providers `GE-S2-abel` and `GE-S2-gap` (not wrapped):
+- `GrassmannianEquidistribution.angular_abel_eq` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean:67` at `836d63c`.
+- `GrassmannianEquidistribution.angular_abel_limit` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean:103` at `836d63c`.
+- `GrassmannianEquidistribution.Surface.angular_abel_limit` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Pairing.lean:68` at `836d63c`.
+- `GrassmannianEquidistribution.Surface.pairing_on_gap` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Pairing.lean:99` at `836d63c`.
 
 ## Open issues
 
