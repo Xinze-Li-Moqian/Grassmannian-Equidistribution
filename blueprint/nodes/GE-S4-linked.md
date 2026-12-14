@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.linkedCrossingCriterion
 lean_module: GrassmannianYangyang.Frozen.Paper.LinkedCrossingCriterion
 lean_fingerprint: n1:000000009235c8d9
+provider_target: GrassmannianYangyang.Provider.linkedCrossingCriterion
+provider_module: GrassmannianYangyang.Provider.Paper.LinkedCrossingCriterion
+layer: paper
 ---
 
 # GE-S4-linked: Linked endpoints characterize crossings
@@ -53,6 +56,12 @@ Conversely, at a transverse meeting the second path locally changes sides of the
 ## Lean correspondence
 
 The candidate connects existence of a meeting of two distinct lifted lines to the frozen linked predicate. It states uniqueness for the two arclength parameters. At a meeting the compared vectors are at the same base point, and transversality is expressed by excluding equality with either orientation of the second unit vector.
+
+The provider applies `GrassmannianYangyang.universalCoverMinimization` to the lifted unit-speed geodesics. At a meeting, the global exponential chart sends the two trajectories to independent lines. Its second coordinate vanishes exactly on the first trajectory and equals the centered parameter on the second. Uniqueness of a covering lift compares the projected directions in both orientations.
+
+The coefficient identity fixes the two ideal endpoints up to order. The compactified first trajectory is a disk crosscut. The pinned Tau Ceti decomposition supplies the two connected cells and their closed hulls. The determinant sign is constant on each open boundary arc and differs between the arcs. The second trajectory approaches the cell of each of its endpoints. When it meets the first trajectory, the exponential coordinate forces its tails into different cells. When its tails lie in different cells, connectedness forces a meeting. The provider uses `GrassmannianYangyang.intersectingLinesDisjointEndpoints` at a meeting to exclude shared ideal endpoints.
+
+The reuse map lists no original declaration for the boundary alternation criterion. The provider proves the criterion from the named project inputs and the pinned Jordan separation API.
 
 ## Open issues
 
