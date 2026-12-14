@@ -9,6 +9,7 @@ public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.Area
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
 public import GrassmannianYangyang.Frozen.Geometry.AreaProbability
+import GrassmannianYangyang.Provider.Paper.GapIdentity
 
 @[expose] public noncomputable section
 
@@ -58,6 +59,7 @@ theorem gapIdentity
       (κ x).toMeasure J = 0 ∧ ∀ θ : ℝ, θ ∈ K →
       F (turn o θ (e x)) = Complex.I * (↑(∫ φ, Real.cot ((θ-φ)/2) ∂(κ x).toMeasure) : ℂ) ∧
       verticalDerivative o F (turn o θ (e x)) =
-        -Complex.I/2 * (↑(∫ φ, (Real.sin ((θ-φ)/2)^2)⁻¹ ∂(κ x).toMeasure) : ℂ) := by sorry
+        -Complex.I/2 * (↑(∫ φ, (Real.sin ((θ-φ)/2)^2)⁻¹ ∂(κ x).toMeasure) : ℂ) :=
+  Provider.gapIdentity g o μ U J e κ F h K hc hk
 
 end GrassmannianYangyang
