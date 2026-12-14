@@ -450,7 +450,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.Herglotz": {
-   "commit": null,
+   "commit": "1f2f07701c687c845cbb5e16c49db3afe121d1ce",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Fourier.Angular.Moments"
    ],
@@ -458,8 +458,8 @@
    "holder": "Lead 6",
    "id": "MIG-097",
    "lines": 110,
-   "since": "2026-12-14T16:52:31+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:52:55+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.LocalExpansion": {
    "commit": null,
@@ -527,11 +527,11 @@
     "GrassmannianEquidistribution.Analysis.Fourier.Angular.ModeCalculus"
    ],
    "depth": 2,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-098",
    "lines": 86,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:52:41+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.Transform": {
    "commit": "bb63a30fddb5baf56b102cfa94407cedab70f14a",
