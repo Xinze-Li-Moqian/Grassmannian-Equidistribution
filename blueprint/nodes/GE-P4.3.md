@@ -46,129 +46,42 @@ See [GE-D4-intersection](GE-D4-intersection.md), [GE-D4-push](GE-D4-push.md), [G
 
 ## Proof
 
-Outline. For 0<s<inj/3 combine GE-S4-short, GE-S4-fatou and GE-S4-diff through GE-S4-first, giving s²i≤s²J. Only the lower bound s²i≤P_s is needed. Cancel s² and apply GE-S4-max to the same kernel. When the current equals C_g, GE-S4-crofton gives i=2A_g/π, forcing equality in GE-S4-max and hence ν=L_g.
+Outline. Fix the metric `g` with `NoConjugatePoints g`, `χ : surfaceEuler B M < 0`, the auxiliary hyperbolic disk covering `(h, o, e, p, hp, deck, boundary, action)`, the Borel linked-pair fundamental domain `D`, the flow- and reversal-invariant finite measure `ν` on `S := UnitSphere g` projecting to `A₀ := (area g : Measure M)`, and its endpoint current `α`. (1) For any Markov fibre disintegration `κ` of `ν` over `A₀`, combine `GE-S4-first` (`GrassmannianYangyang.angularLowerBound`) and `GE-S4-max` (`GrassmannianYangyang.angularMaximum`) to obtain `(currentIntersection action).2 D α α ≤ ENNReal.ofReal J ≤ ENNReal.ofReal (2 / Real.pi * ((area g).mass : ℝ))`. (2) Construct a canonical Markov fibre disintegration `κ := ((ν : Measure S).map (fun z ↦ (pBase z, z))).condKernel` on the standard Borel bundle `S` using Mathlib's `Measure.disintegrate` (`Measure.instIsMarkovKernelCondKernel`). (3) Under `liouvilleCurrent g p hp α.val`, `GE-S4-crofton` (`GrassmannianYangyang.crofton`) evaluates `((currentIntersection action).2 D α α).toReal = (2 / Real.pi) * ((area g).mass : ℝ) > 0`, which rules out `⊤`, forces `J = (2 / Real.pi) * A₀.real univ` for the Step 2 kernel `κ`, and yields `ν = unnormalizedLiouville g` from the equality clause of `GE-S4-max` (`GrassmannianYangyang.angularMaximum`). This expands `paper/sections/04-currents.tex:249-371`.
 
-Reference argument (paper/sections/04-currents.tex:266–370).
+### Step 1: Double inequality `(currentIntersection action).2 D α α ≤ ENNReal.ofReal J` and `J ≤ (2 / π) A_g`
 
-~~~tex
-Fix $0<s<\inj_g(M)/3$. Two forward geodesic segments of length
-$s$ have at most one transverse crossing. Two crossings would give
-a bigon of perimeter at most $2s$ contained in a normal ball and
-hence lifting to a bigon in $\widetilde M$, contrary to uniqueness
-of segments. Also, each segment is embedded. A crossing therefore
-specifies a unique pair of intersecting lifts of the two segments
-up to a common deck transformation, by lifting both at the crossing.
+Justification: Fix any Markov kernel `κ : Kernel M S` (`IsMarkovKernel κ`) satisfying `A₀.bind κ = (ν : Measure S)` and `∀ᵐ x ∂A₀, ∀ᵐ z ∂κ x, pBase z = x`, and put `J := ∫ x, ∫ z, ∫ w, sine z w ∂κ x ∂κ x ∂A₀`.
+- Applying `GrassmannianYangyang.angularLowerBound` (`GE-S4-first`, v2) directly to `(g, h, χ, hg, o, ν, hr, hi, hm, κ, hk, hd, hf, e, p, hp, ..., deck, boundary, action, ..., α, hα, D)` yields `(currentIntersection action).2 D α α ≤ ENNReal.ofReal J`.
+- Applying the second conjunct of `GrassmannianYangyang.angularMaximum` (`GE-S4-max`) to `(g, χ, hg, (ν : Measure S), κ, inferInstance, hr, hi, hm, hk, hd, hf)` yields `J ≤ 2 / Real.pi * A₀.real univ`.
+- By definition of `Measure.real` and `FiniteMeasure.mass` (`(area g : Measure M) univ = ((area g).mass : ℝ≥0∞)`), `A₀.real univ = ((area g).mass : ℝ)` (`ENNReal.toReal_coe`), so `J ≤ 2 / Real.pi * ((area g).mass : ℝ)`.
 
-Let $P_s$ be the $\nu\otimes\nu$ mass of ordered pairs of vectors
-whose forward length-$s$ segments cross transversely in their
-interiors. Disintegrate the lifted measures along lines. For each
-ordered pair of crossing unoriented lines modulo the deck group,
-and either orientation of each, the starting times placing the
-crossing in the two segments range over intervals of length $s$.
-Reversal symmetry gives weight $1/4$ to each of the four orientation
-choices. Endpoint times have zero mass by arclength disintegration.
-Since every pair of representatives of linked endpoints crosses
-once and the lifted crossing is unique, we obtain
-\begin{equation}\label{eq:short-crossing}
- P_s=s^2 i(\mathcal C_g(\nu),\mathcal C_g(\nu)).
-\end{equation}
+### Step 2: Existence of a Markov fibre disintegration `κ` of `ν` over `A₀`
 
-To estimate $P_s$, for small $\varepsilon>0$ put
-\[
- K_\varepsilon(x,y)
-   =\frac{\mathbf 1_{\{d_g(x,y)<\varepsilon\}}}{\pi\varepsilon^2}.
-\]
-Let $P_{y\to x}$ denote parallel transport along the short joining
-geodesic. For $v,w\in S_gM$ put
-\[
- I_\varepsilon(v,w)=\int_{(0,s)^2}
- K_\varepsilon(\gamma_v(t),\gamma_w(a))
- \bigl|\sin\angle\bigl(\dot\gamma_v(t),
- P_{\gamma_w(a)\to\gamma_v(t)}\dot\gamma_w(a)\bigr)\bigr|\,dt\,da ,
-\]
-with integrand zero outside the support of the kernel.
-At an interior transverse crossing the displacement
-\[
- (t,a)\longmapsto\exp_{\gamma_v(t)}^{-1}\bigl(\gamma_w(a)\bigr)
-\]
-in a local orthonormal frame has derivative with columns
-$-\dot\gamma_v(t)$ and $\dot\gamma_w(a)$. Its absolute Jacobian
-there equals the nonzero absolute sine of the crossing angle.
-Changing variables near the crossing thus gives a contribution
-tending to one, since the ratio of the sine factor to the absolute
-Jacobian tends to one at the origin. Hence
-\[
- \mathbf 1_{\{\text{interior transverse crossing}\}}
- \le\liminf_{\varepsilon\downarrow0} I_\varepsilon(v,w).
-\]
-Applying Fatou's lemma along any sequence $\varepsilon\downarrow0$
-and using flow invariance for the independent shifts $t$ and $a$
-gives
-\begin{equation}\label{eq:fatou}
- P_s\le s^2\liminf_{\varepsilon\downarrow0}
- \iint K_\varepsilon(x,y)
-   |\sin\angle(v,P_{y\to x}w)|\,d\nu(x,v)\,d\nu(y,w).
-\end{equation}
+Justification: Since `M` is compact, `T2Space`, and `SecondCountableTopology` (and connected, hence nonempty), `S = UnitSphere g` is compact, `T2Space`, second countable (`SmoothMetric.sphereBorel`, `SmoothMetric.sphereSecondCountable`, `SmoothMetric.sphereMetrizable`), hence a `PolishSpace` and `StandardBorelSpace` (`SmoothMetric.sphereStandardBorel`); moreover `S` is `Nonempty` because `finrank ℝ B = 2` supplies a unit tangent vector over `o : M`. Define the finite pushforward measure `ρ : Measure (M × S) := (ν : Measure S).map (fun z ↦ (pBase z, z))`. Since `pBase` is continuous (hence measurable), `ρ` is finite (`IsFiniteMeasure ρ`), with first marginal `ρ.fst = (ν : Measure S).map pBase = A₀` (`Measure.fst_map_prodMk`, `hm`) and second marginal `ρ.snd = (ν : Measure S)` (`Measure.snd_map_prodMk`).
 
-We compute the limit also for singular conditional measures.
-By the area expansion in normal coordinates, uniformly in $x$,
-\[
- \int_M K_\varepsilon(x,y)\,dA_g(y)
-   =\frac{\Area_g(B_g(x,\varepsilon))}{\pi\varepsilon^2}
-   =1+O(\varepsilon^2).
-\]
-Take a partition of unity in $x$ subordinate to finitely many
-orthonormal frame charts, with each support compactly inside its
-chart. Take $\varepsilon$ less than a Lebesgue number of this cover
-and less than the distance from each support to the complement of
-its chart. Thus the joining segment stays in the chosen chart.
-Parallel transport changes the angular difference in this frame
-by $O(\varepsilon)$. The resulting error in \eqref{eq:fatou} tends
-to zero since $\pi_*\nu=dA_g$ and the displayed masses are uniformly
-bounded.
+Set `κ : Kernel M S := ρ.condKernel`. By `MeasureTheory.Measure.instIsMarkovKernelCondKernel`, `IsMarkovKernel κ`. By `Measure.disintegrate`, `A₀ ⊗ₘ κ = ρ.fst ⊗ₘ ρ.condKernel = ρ`. Evaluating the second marginal (`Measure.snd_compProd` or evaluating both sides on `univ ×ˢ E` via `Measure.compProd_apply` and `Measure.bind_apply`) yields `A₀.bind κ = ρ.snd = (ν : Measure S)`. For fibre concentration, the graph `G := {(x, z) : M × S | pBase z = x}` is closed (continuity of `pBase` and `T2Space M`), hence `MeasurableSet Gᶜ`, and `(A₀ ⊗ₘ κ) Gᶜ = ρ Gᶜ = (ν : Measure S) ((fun z ↦ (pBase z, z)) ⁻¹' Gᶜ) = (ν : Measure S) ∅ = 0`. Expanding `(A₀ ⊗ₘ κ) Gᶜ = ∫⁻ x, κ x {z | pBase z ≠ x} ∂A₀` (`Measure.compProd_apply`) and applying `lintegral_eq_zero_iff` gives `∀ᵐ x ∂A₀, κ x {z | pBase z ≠ x} = 0`, i.e., `∀ᵐ x ∂A₀, ∀ᵐ z ∂κ x, pBase z = x`.
 
-Use the absolutely convergent Fourier expansion
-\begin{equation}\label{eq:sine}
- |\sin t|=\frac{2}{\pi}
-    -\frac{4}{\pi}\sum_{n\ge1}\frac{\cos(2nt)}{4n^2-1}.
-\end{equation}
-With $\widehat\nu_x(k)=\int e^{-ik\theta}\,d\nu_x(\theta)$ in a
-frame, each cosine term integrates in the two angles to
-$\operatorname{Re}\bigl(\widehat\nu_x(2n)
-\overline{\widehat\nu_y(2n)}\bigr)$. The $K_\varepsilon$ averages
-in $y$ of each bounded measurable coefficient converge to its value
-at $x$ almost everywhere by Lebesgue differentiation and the mass
-estimate above. Dominated convergence in $x$ and absolute summability
-justify the limit through the series. Thus the limit in
-\eqref{eq:fatou} is the first integral in \eqref{eq:angular-bound}.
-Together with \eqref{eq:short-crossing} this gives the first
-inequality.
+### Step 3: Rigidity `liouvilleCurrent g p hp α.val → ν = unnormalizedLiouville g`
 
-Finally, at almost every $x$, \eqref{eq:sine} gives
-\begin{equation}\label{eq:angular-fourier}
- \iint|\sin(\theta-\phi)|\,d\nu_x(\theta)\,d\nu_x(\phi)
-   =\frac{2}{\pi}
-     -\frac{4}{\pi}\sum_{n\ge1}
-         \frac{|\widehat\nu_x(2n)|^2}{4n^2-1}.
-\end{equation}
-This proves the second inequality. If $\mathcal C_g(\nu)=C_g$,
-\eqref{eq:crofton} forces equality throughout. Hence all nonconstant
-even coefficients vanish almost everywhere. Reversal symmetry kills
-the odd modes, so almost every $\nu_x$ is uniform by Fourier
-uniqueness. Thus $\nu=L_g$.
-~~~
+Justification: Assume `hC : liouvilleCurrent g p hp α.val`. Applying the first conjunct of `GrassmannianYangyang.crofton` (`GE-S4-crofton`) to `(g, h, hg, o, e, p, hp, ..., deck, boundary, action, ..., D, α, hC)` gives
+`((currentIntersection action).2 D α α).toReal = (2 / Real.pi) * ((area g).mass : ℝ)`.
+Since `M` is a compact connected smooth 2-manifold, `0 < ((area g).mass : ℝ)` (`SmoothMetric.area_ne_zero` together with `NNReal.coe_nonneg`), hence `0 < (2 / Real.pi) * ((area g).mass : ℝ)`. Because `ENNReal.toReal ⊤ = 0`, positivity of `((currentIntersection action).2 D α α).toReal` forces `(currentIntersection action).2 D α α ≠ ⊤`, so `ENNReal.ofReal_toReal` yields
+`(currentIntersection action).2 D α α = ENNReal.ofReal ((2 / Real.pi) * ((area g).mass : ℝ))`.
 
-Use [GE-S4-first](GE-S4-first.md), [GE-S4-max](GE-S4-max.md), [GE-S4-crofton](GE-S4-crofton.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:265-371.
+Let `κ : Kernel M S` be the Markov fibre disintegration of `ν` constructed in Step 2, and put `J := ∫ x, ∫ z, ∫ w, sine z w ∂κ x ∂κ x ∂A₀`. Step 1 gives
+`ENNReal.ofReal ((2 / Real.pi) * ((area g).mass : ℝ)) ≤ ENNReal.ofReal J` and `J ≤ (2 / Real.pi) * ((area g).mass : ℝ)`.
+Since `0 ≤ Real.sqrt (1 - dot z w ^ 2)` everywhere, `0 ≤ J` (`integral_nonneg`), so `ENNReal.ofReal_le_ofReal_iff` gives `(2 / Real.pi) * ((area g).mass : ℝ) ≤ J`. By `le_antisymm` and `A₀.real univ = ((area g).mass : ℝ)`, we obtain `J = 2 / Real.pi * A₀.real univ`. Applying the fourth conjunct of `GrassmannianYangyang.angularMaximum` (`GE-S4-max`) to `(ν, κ)` then yields `(ν : Measure S) = (unnormalizedLiouville g : Measure S)`, whence `ν = unnormalizedLiouville g` by `FiniteMeasure.toMeasure_injective`.
 
 ## Lean correspondence
 
-Statement candidate `GrassmannianYangyang.angularRigidity` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularRigidity.lean` formalizes Proposition 4.3 (`paper/sections/04-currents.tex:249-263`, `eq:angular-bound`): for any auxiliary hyperbolic disk covering `(h, o, e, p, hp, deck, boundary, action)` and Borel linked-pair fundamental domain `D` (matching `GE-S4-crofton`, `GE-S4-actual`, and `GE-S5-limit`), any finite flow- and reversal-invariant measure `ν` on `UnitSphere g` with base marginal `area g` and endpoint current `α`, and any Markov disintegration `κ` of `ν` over `area g`, it asserts `(currentIntersection action).2 D α α ≤ ENNReal.ofReal J ∧ J ≤ 2 / Real.pi * ((area g).mass : ℝ)` together with rigidity `liouvilleCurrent g p hp α.val → ν = unnormalizedLiouville g`.
+Frozen target `GrassmannianYangyang.angularRigidity` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularRigidity.lean` (fingerprint `n1:00000000e72ba411`), formalizing Proposition 4.3 (`paper/sections/04-currents.tex:249-263`, `eq:angular-bound`). Planned provider: `GrassmannianYangyang.Provider.angularRigidity` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AngularRigidity.lean` (`layer: paper`), assembling `GE-S4-first` (`GrassmannianYangyang.angularLowerBound`), `GE-S4-max` (`GrassmannianYangyang.angularMaximum`), and `GE-S4-crofton` (`GrassmannianYangyang.crofton`) together with Mathlib's `Measure.condKernel` disintegration.
 
 Original proof ingredients in `formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean` are reference source only (rewrite-not-link rule).
 
 ## Open issues
 
-Proof still requires the crossing estimate and the self-pairing part of Crofton. Neither is a hypothesis of the proposition.
+- [filled] Existence of a Markov fibre disintegration `κ` for the rigidity conjunct (which does not take `κ` as an argument, matching consumer `GE-S5-limit`) is obtained directly from Mathlib's `Measure.condKernel` on the compact metrizable standard Borel bundle `UnitSphere g`, without adding `GE-S2-disint` to `proof_inputs`.
+- [filled] Finiteness `(currentIntersection action).2 D α α ≠ ⊤` in the rigidity case follows directly from `((currentIntersection action).2 D α α).toReal = (2 / Real.pi) * ((area g).mass : ℝ) > 0` (`GE-S4-crofton` + `SmoothMetric.area_ne_zero`).
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_014c138374af | scope: statement | verdict: pass | campaign/reviews/angular-statement-v4.md

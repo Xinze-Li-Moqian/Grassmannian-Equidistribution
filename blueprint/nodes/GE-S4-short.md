@@ -34,31 +34,63 @@ See [GE-D4-intersection](GE-D4-intersection.md), [GE-D4-push](GE-D4-push.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:274–286).
+Outline. Fix `Short s` (`0 < s`), the auxiliary hyperbolic disk covering `(e, p, hp, deck, boundary, action)`, the endpoint current `α` with `(endpointCurrent g p hp).2.2 ν α.val`, and the linked-pair fundamental domain `D`. (1) Construct a Borel section `W ⊆ disk` of `p` from a countable cover by open injective sheets (`IsCoveringMap.isOpenMap`), extract the transverse law `τ`, measurable `initial`, and `ends` from `endpointCurrent`, verify lift compatibility via `GE-S4-lift`, and apply `GE-S4-actual` (`GrassmannianYangyang.actualCrossingIntersection`) to identify `(currentIntersection action).2 D α α = (τ.prod τ) crossings`. (2) Define the continuous lifted flow on the incidence space `Inc := {(y, z) : disk × S | p y = pBase z}` and the Borel lifted short-crossing set `L_W ⊆ Inc ×ˢ Inc` whose crossing point lies in `W`; use `GE-S4-linked` (`GrassmannianYangyang.linkedCrossingCriterion`) and Tonelli on `(τ.prod τ) × (volume.prod volume)` to prove `(lift.prod lift) L_W = ENNReal.ofReal (s ^ 2) * (τ.prod τ) crossings`. (3) Use `GE-S4-bigon` (`GrassmannianYangyang.uniqueCrossing`) and unique path lifting (`IsCoveringMap.eq_of_comp_eq`) to prove that the base projection `Π ((y₁, z₁), (y₂, z₂)) := (z₁, z₂)` maps `L_W` bijectively onto `{q : S × S | (hits s q.1 q.2).Nonempty}`, and sum the `lifted` open-sheet identities over a countable Borel partition of `disk × disk` into injective sheets to prove `(lift.prod lift) L_W = (ν.prod ν) {q | (hits s q.1 q.2).Nonempty} = crossing`. (4) Combine Steps 1–3. This expands `paper/sections/04-currents.tex:274-286`.
 
-~~~tex
-Let $P_s$ be the $\nu\otimes\nu$ mass of ordered pairs of vectors
-whose forward length-$s$ segments cross transversely in their
-interiors. Disintegrate the lifted measures along lines. For each
-ordered pair of crossing unoriented lines modulo the deck group,
-and either orientation of each, the starting times placing the
-crossing in the two segments range over intervals of length $s$.
-Reversal symmetry gives weight $1/4$ to each of the four orientation
-choices. Endpoint times have zero mass by arclength disintegration.
-Since every pair of representatives of linked endpoints crosses
-once and the lifted crossing is unique, we obtain
-\begin{equation}\label{eq:short-crossing}
- P_s=s^2 i(\mathcal C_g(\nu),\mathcal C_g(\nu)).
-\end{equation}
-~~~
+### Step 1: Build a Borel section `W` of `p` and apply `GE-S4-actual` and `GE-S4-lift`
 
-Use [GE-S4-bigon](GE-S4-bigon.md), [GE-S4-actual](GE-S4-actual.md), [GE-S4-lift](GE-S4-lift.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:274-286.
+Justification: Unfolding `(endpointCurrent g p hp).2.2 ν α.val` supplies a sigma-finite measure `τ : Measure C(ℝ, disk)` and measurable `ends : C(ℝ, disk) → E` with `(endpointCurrent g p hp).2.1 ν τ`, `∀ᵐ c ∂τ, hasEnds c (ends c)`, and `τ.map ends = α.val`. Unfolding `(endpointCurrent g p hp).2.1 ν τ` further supplies `SigmaFinite τ`, measurable `initial : C(ℝ, disk) → S`, the full-`τ` lifted-geodesic and earliest-closest-point property, and `lifted ν lift` for `lift := (τ.prod (volume : Measure ℝ)).map Ψ`, where `Ψ (c, t) := (c t, Φ t (initial c))`. Restricting `deck δ : closedDisk ≃ₜ closedDisk` to `disk` (valid since `(deck δ ⟨(e x).val, _⟩).val = (e (δ • x)).val ∈ disk` and `e` is surjective onto `disk`) gives `deck_disk : FundamentalGroup M o →* (disk ≃ₜ disk)` satisfying `GE-S4-lift` (`GrassmannianYangyang.transverseDisintegration`), confirming that `lift` is the unique local lift and `τ` is the unique transverse measure for `ν`.
+
+To construct a Borel section `W ⊆ disk` of `p`: every `y : disk` lies in an evenly covered open sheet `U_y ⊆ disk` with `IsOpen U_y` and `InjOn p U_y` (from `(hp (p y)).isEvenlyCovered`). Since `disk` has `SecondCountableTopology`, extract a countable open cover `(V k)_{k : ℕ}` of `disk` with `IsOpen (V k)` and `InjOn p (V k)`. By `IsCoveringMap.isOpenMap`, each `p '' V k` is open in `M`, so `p ⁻¹' (p '' V k)` is open (hence Borel) in `disk`. Set `W_k := V k \ ⋃ j < k, p ⁻¹' (p '' V j)` and `W := ⋃ k : ℕ, W_k`. Then `MeasurableSet W`. Because `p (e x) = UniversalCover.proj x` and `UniversalCover.proj` is surjective on connected `M`, `p` is surjective; for each `x : M`, letting `k` be the least index (`Nat.find`) with `x ∈ p '' V k`, the unique `z ∈ V k` with `p z = x` lies in `W_k ⊆ W`, and no `z' ∈ W_m` with `m ≠ k` can satisfy `p z' = x` (by minimality of `k` for `m < k`, and by definition of `W_m` for `m > k`). Thus `∀ x : M, ∃! z : disk, z ∈ W ∧ p z = x`. Applying `GrassmannianYangyang.actualCrossingIntersection` (`GE-S4-actual`) to `(g, h, hg, o, e, p, hp, deck, boundary, action, D, W, α, α, ν, ν, τ, τ, ends, ends)` yields `MeasurableSet crossings` and `(currentIntersection action).2 D α α = (τ.prod τ) crossings`, where
+`crossings = {q : paths × paths | isLine q.1 ∧ isLine q.2 ∧ hasEnds q.1 (ends q.1) ∧ hasEnds q.2 (ends q.2) ∧ (ends q.1, ends q.2) ∈ linked ∧ ∃ t₁ t₂ : ℝ, q.1 t₁ = q.2 t₂ ∧ q.1 t₁ ∈ W}`.
+
+### Step 2: Evaluate `(lift.prod lift) L_W` via `GE-S4-linked` and Tonelli
+
+Justification: Define the closed incidence subspace `Inc := {(y, z) : disk × S | p y = pBase z}` (closed because `p` and `pBase` are continuous and `M` is `T2Space`, hence a `PolishSpace` and `StandardBorelSpace`). For every `(y, z) ∈ Inc`, there is a unique continuous lifted geodesic `γ_{y,z} : ℝ → disk` with `γ_{y,z} 0 = y` and `∀ t : ℝ, p (γ_{y,z} t) = pBase (Φ t z)` (obtained by lifting `t ↦ pBase (Φ t z)` along the covering `UniversalCover.proj` starting at `e.symm y` and composing with `e`, with uniqueness from `IsCoveringMap.eq_of_comp_eq` on connected `ℝ`). On an evenly covered open neighborhood of `p y`, for sufficiently small `|t|` (uniformly in compact `S`), `γ_{y,z} t` is the local sheet inverse applied to `pBase (Φ t z)`, which is jointly continuous in `(y, z, t)`; iterating the semigroup identity `γ_{y,z} (t₁ + t₂) = γ_{γ_{y,z} t₁, Φ t₁ z} t₂` over finitely many small steps gives joint continuity of `(y, z, t) ↦ γ_{y,z} t` on `Inc × ℝ`.
+
+Define the lifted short-crossing set with crossing point in `W`:
+`L_W := {((y₁, z₁), (y₂, z₂)) ∈ Inc ×ˢ Inc | ∃ u ∈ Ioo 0 s ×ˢ Ioo 0 s, γ_{y₁,z₁} u.1 = γ_{y₂,z₂} u.2 ∧ γ_{y₁,z₁} u.1 ∈ W ∧ 0 < sine (Φ u.1 z₁) (Φ u.2 z₂)}`.
+Consider the Borel incidence graph `G := {(((y₁, z₁), (y₂, z₂)), u) ∈ (Inc ×ˢ Inc) × (Ioo 0 s ×ˢ Ioo 0 s) | γ_{y₁,z₁} u.1 = γ_{y₂,z₂} u.2 ∧ γ_{y₁,z₁} u.1 ∈ W ∧ 0 < sine (Φ u.1 z₁) (Φ u.2 z₂)}` (Borel because `(y, z, u) ↦ γ_{y,z} u` is continuous, `W` is Borel, and `sine` is Borel). Whenever `(((y₁, z₁), (y₂, z₂)), u) ∈ G`, projecting via `p` gives `u ∈ hits s z₁ z₂`; by `GrassmannianYangyang.uniqueCrossing` (`GE-S4-bigon`), `(hits s z₁ z₂).Subsingleton`, so `Prod.fst : G → Inc ×ˢ Inc` is injective on `G`. Since `(Inc ×ˢ Inc) × (Ioo 0 s ×ˢ Ioo 0 s)` and `(disk × S) × (disk × S)` are `StandardBorelSpace`, `MeasurableSet.image_of_continuousOn_injOn` yields `MeasurableSet L_W`.
+
+Next verify `SigmaFinite lift`: each `V k ×ˢ univ` has `lift (V k ×ˢ univ) = ν (pBase ⁻¹' (p '' V k)) ≤ ν univ < ⊤` by the open-sheet identity of `lifted ν lift`, and `⋃ k, V k ×ˢ univ = univ`. Since `τ` and `volume` are `SigmaFinite` and `Ψ : paths × ℝ → disk × S` is measurable (joint continuity of evaluation `C(ℝ, disk) × ℝ → disk` on locally compact `ℝ`, continuity of `Φ`, measurability of `initial`), `Measure.map_prod_map` and `Measure.map_apply` give
+`(lift.prod lift) L_W = ((τ.prod volume).prod (τ.prod volume)) ((Prod.map Ψ Ψ) ⁻¹' L_W)`.
+Swapping the middle coordinates to `((paths × paths) × (ℝ × ℝ))` preserves the product measure `(τ.prod τ).prod (volume.prod volume)`, so `Measure.prod_apply` gives
+`(lift.prod lift) L_W = ∫⁻ q : paths × paths, (volume.prod volume) {t : ℝ × ℝ | (Ψ (q.1, t.1), Ψ (q.2, t.2)) ∈ L_W} ∂(τ.prod τ)`.
+
+Let `good := {c : paths | (∀ t : ℝ, p (c t) = pBase (Φ t (initial c))) ∧ hasEnds c (ends c)}`. Then `goodᶜ` is `τ`-null, so `(good ×ˢ good)ᶜ` is `(τ.prod τ)`-null. Fix `(c₁, c₂) ∈ good ×ˢ good`. By uniqueness of path lifting, `γ_{cᵢ tᵢ, Φ tᵢ (initial cᵢ)} u = cᵢ (tᵢ + u)` for all `tᵢ, u : ℝ`. Thus `(Ψ (c₁, t₁), Ψ (c₂, t₂)) ∈ L_W` iff there exist `u₁, u₂ ∈ Ioo 0 s` with `c₁ (t₁ + u₁) = c₂ (t₂ + u₂) ∈ W` and `0 < sine (Φ (t₁ + u₁) (initial c₁)) (Φ (t₂ + u₂) (initial c₂))`.
+- If such `u₁, u₂` exist, put `s₁ := t₁ + u₁`, `s₂ := t₂ + u₂`. Positivity of `sine` means `Φ s₁ (initial c₁)` is neither equal nor opposite (`reversal g`) to `Φ s₂ (initial c₂)`, so `range c₁ ≠ range c₂` (if the two unit-speed lifted geodesics had the same range and met at `c₁ s₁ = c₂ s₂`, geodesic uniqueness would make their velocities equal or opposite, forcing `sine = 0`). Applying `GrassmannianYangyang.linkedCrossingCriterion` (`GE-S4-linked`) to `c₁, c₂` yields `(ends c₁, ends c₂) ∈ linked` (so `(c₁, c₂) ∈ crossings`) and uniqueness of `(s₁, s₂)` in `{r : ℝ × ℝ | c₁ r.1 = c₂ r.2}`, forcing `(t₁, t₂) ∈ Ioo (s₁ - s) s₁ ×ˢ Ioo (s₂ - s) s₂`.
+- Conversely, if `(c₁, c₂) ∈ crossings`, then `(ends c₁, ends c₂) ∈ linked` forces `range c₁ ≠ range c₂` (same range implies `ends c₁ = ends c₂`, where the linking determinant product vanishes), and `c₁ s₁ = c₂ s₂ ∈ W` for some `(s₁, s₂)`. By `GrassmannianYangyang.linkedCrossingCriterion` (`GE-S4-linked`), `(s₁, s₂)` is unique and `Φ s₁ (initial c₁)` is neither equal nor opposite to `Φ s₂ (initial c₂)`; for unit vectors in the same fibre `T_{p (c₁ s₁)} M`, the Cauchy–Schwarz equality case implies `|dot| < 1`, hence `0 < sine (Φ s₁ (initial c₁)) (Φ s₂ (initial c₂))`. Therefore every `(t₁, t₂) ∈ Ioo (s₁ - s) s₁ ×ˢ Ioo (s₂ - s) s₂` satisfies `(Ψ (c₁, t₁), Ψ (c₂, t₂)) ∈ L_W` via `uᵢ := sᵢ - tᵢ ∈ Ioo 0 s`.
+
+Hence for every `(c₁, c₂) ∈ good ×ˢ good`: if `(c₁, c₂) ∈ crossings` with unique crossing `(s₁, s₂)`, the time fibre is `Ioo (s₁ - s) s₁ ×ˢ Ioo (s₂ - s) s₂`, whose `(volume.prod volume)` measure is `ENNReal.ofReal s * ENNReal.ofReal s = ENNReal.ofReal (s ^ 2)` (`Real.volume_Ioo`, `ENNReal.ofReal_mul`); otherwise the fibre is `∅` of measure `0`. Integrating over `τ.prod τ` yields
+`(lift.prod lift) L_W = ENNReal.ofReal (s ^ 2) * (τ.prod τ) crossings = ENNReal.ofReal (s ^ 2) * (currentIntersection action).2 D α α`.
+
+### Step 3: Project `L_W` bijectively onto `{q : S × S | (hits s q.1 q.2).Nonempty}` via `GE-S4-bigon`
+
+Justification: Define the continuous projection `Π : (disk × S) × (disk × S) → S × S := fun q ↦ (q.1.2, q.2.2)` and `H := {q : S × S | (hits s q.1 q.2).Nonempty}`. We show `Π` restricts to a bijection from `L_W` onto `H`:
+- **Image in `H`**: For any `((y₁, z₁), (y₂, z₂)) ∈ L_W`, the witness `u ∈ Ioo 0 s ×ˢ Ioo 0 s` satisfies `pBase (Φ u.1 z₁) = p (γ_{y₁,z₁} u.1) = p (γ_{y₂,z₂} u.2) = pBase (Φ u.2 z₂)` and `0 < sine (Φ u.1 z₁) (Φ u.2 z₂)`, so `u ∈ hits s z₁ z₂`, hence `(z₁, z₂) ∈ H`.
+- **Injectivity on `L_W`**: Suppose `((y₁, z₁), (y₂, z₂))` and `((y₁', z₁), (y₂', z₂))` both lie in `L_W` with crossing parameters `u, u' ∈ hits s z₁ z₂`. By `GrassmannianYangyang.uniqueCrossing` (`GE-S4-bigon`), `(hits s z₁ z₂).Subsingleton`, so `u = u'`. Then `γ_{y₁,z₁} u.1 ∈ W` and `γ_{y₁',z₁} u.1 ∈ W` have the same `p`-image `pBase (Φ u.1 z₁)`, so the uniqueness of the section `W` gives `γ_{y₁,z₁} u.1 = γ_{y₁',z₁} u.1`. Since `γ_{y₁,z₁}` and `γ_{y₁',z₁}` are two continuous lifts under `p` of `t ↦ pBase (Φ t z₁)` agreeing at `t = u.1`, `IsCoveringMap.eq_of_comp_eq` on connected `ℝ` gives `y₁ = γ_{y₁,z₁} 0 = γ_{y₁',z₁} 0 = y₁'`, and symmetrically `y₂ = y₂'`.
+- **Surjectivity onto `H`**: Given `(z₁, z₂) ∈ H`, choose `u ∈ hits s z₁ z₂` and let `w ∈ W` be the unique point with `p w = pBase (Φ u.1 z₁) = pBase (Φ u.2 z₂)`. Lift `t ↦ pBase (Φ (u.1 + t) z₁)` and `t ↦ pBase (Φ (u.2 + t) z₂)` starting at `w` (`t = 0`) to continuous paths `c₁, c₂ : ℝ → disk`, and set `y₁ := c₁ (-u.1)` and `y₂ := c₂ (-u.2)`. By uniqueness of path lifting, `γ_{yᵢ,zᵢ} t = cᵢ (t - u.i)`, so `γ_{y₁,z₁} u.1 = w = γ_{y₂,z₂} u.2 ∈ W` and `((y₁, z₁), (y₂, z₂)) ∈ L_W` with `Π`-image `(z₁, z₂)`.
+
+Now disjointify the open sheet cover `(V k)_{k : ℕ}` from Step 1 into Borel pieces `B k := V k \ ⋃ j < k, V j`, so `P (j, k) := (B j ×ˢ univ) ×ˢ (B k ×ˢ univ)` (`(j, k) : ℕ × ℕ`) is a countable pairwise-disjoint Borel partition of `(disk × S) × (disk × S)` with `B j ⊆ V j` and `B k ⊆ V k`. Set `A (j, k) := L_W ∩ P (j, k)`. For each `(j, k)`:
+- `A (j, k)` is Borel and `Π` is continuous and injective on `A (j, k)`, so `MeasurableSet (Π '' A (j, k))` by `MeasurableSet.image_of_continuousOn_injOn`.
+- Because `InjOn p (V j)` and `InjOn p (V k)`, `Π` is injective on `((V j ×ˢ univ) ×ˢ (V k ×ˢ univ)) ∩ (Inc ×ˢ Inc)`, so `Π ⁻¹' (Π '' A (j, k)) ∩ ((V j ×ˢ univ) ×ˢ (V k ×ˢ univ)) ∩ (Inc ×ˢ Inc) = A (j, k)`.
+- By the open-sheet identity of `lifted ν lift` on `V j` and `V k` together with `Measure.map_prod_map`, `((lift.prod lift).restrict ((V j ×ˢ univ) ×ˢ (V k ×ˢ univ))).map Π = ((ν : Measure S).prod (ν : Measure S)).restrict ((pBase ⁻¹' (p '' V j)) ×ˢ (pBase ⁻¹' (p '' V k)))`. Since `lift` is concentrated on `Inc` (`∀ᵐ y ∂lift, p y.1 = pBase y.2`), `lift.prod lift` is concentrated on `Inc ×ˢ Inc`; evaluating both sides on `Π '' A (j, k)` (which is contained in `(pBase ⁻¹' (p '' V j)) ×ˢ (pBase ⁻¹' (p '' V k))`) yields `(lift.prod lift) (A (j, k)) = ((ν : Measure S).prod (ν : Measure S)) (Π '' A (j, k))`.
+
+Because `Π` is injective on `L_W` and the `A (j, k)` partition `L_W`, the Borel sets `Π '' A (j, k)` are pairwise disjoint with union `Π '' L_W = H`. Applying `measure_iUnion` to both measures gives
+`(lift.prod lift) L_W = ∑' jk : ℕ × ℕ, (lift.prod lift) (A jk) = ∑' jk : ℕ × ℕ, ((ν : Measure S).prod (ν : Measure S)) (Π '' A jk) = ((ν : Measure S).prod (ν : Measure S)) H = crossing`.
+
+### Step 4: Conclude `crossing = ENNReal.ofReal (s ^ 2) * (currentIntersection action).2 D α α`
+
+Justification: Combining Step 2 and Step 3 immediately gives
+`crossing = (lift.prod lift) L_W = ENNReal.ofReal (s ^ 2) * (currentIntersection action).2 D α α`.
 
 ## Lean correspondence
 
-Statement candidate v2 (`a105`) `GrassmannianYangyang.shortIdentity` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ShortIdentity.lean` freezes `crossing = ENNReal.ofReal (s ^ 2) * (currentIntersection action).2 D α α` using the canonical `currents` auxiliary hyperbolic disk covering `(h, o, e, p, hp, deck, boundary, action)` matching `GE-S4-actual`, `GE-S4-lift`, `GE-S4-linked`, and `GE-S4-crofton`, together with verbatim `dot`, `sine`, `Short`, `hits` from `UniqueCrossing.lean` (`GE-S4-bigon`). Coordinator-approved interface bump `a105` (v1 → v2, adding `GE-S4-linked` to `proof_inputs`).
+Frozen target v2 (`a105`) `GrassmannianYangyang.shortIdentity` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ShortIdentity.lean` (fingerprint `n1:0000000054f6bfc9`), using the canonical `currents` auxiliary hyperbolic disk covering `(h, o, e, p, hp, deck, boundary, action)` matching `GE-S4-actual`, `GE-S4-lift`, `GE-S4-linked`, and `GE-S4-crofton`, together with verbatim `dot`, `sine`, `Short`, `hits` from `UniqueCrossing.lean` (`GE-S4-bigon`). Planned provider: `GrassmannianYangyang.Provider.shortIdentity` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ShortIdentity.lean` (`layer: paper`), assembling `GE-S4-bigon`, `GE-S4-actual`, `GE-S4-lift`, and `GE-S4-linked`.
 
 ## Open issues
+
+- [filled] Borel measurability of the lifted short-crossing set `L_W`, its sheetwise projections `Π '' A (j, k)`, and the downstairs crossing event `{q | (hits s q.1 q.2).Nonempty}` is established directly via Lusin–Suslin (`MeasurableSet.image_of_continuousOn_injOn`) using the uniqueness of short crossings from `GE-S4-bigon` (`(hits s z₁ z₂).Subsingleton`).
+- [filled] Both orientations of each unoriented line are already encoded inside the oriented transverse measure `τ` of `endpointCurrent` (`τ.map ends = α.val`), so the Tonelli fibre integral over `(Ioo (s₁ - s) s₁) ×ˢ (Ioo (s₂ - s) s₂)` directly produces `ENNReal.ofReal (s ^ 2) * (τ.prod τ) crossings` without a separate factor of `1/4` or `4`.
 
 
 
