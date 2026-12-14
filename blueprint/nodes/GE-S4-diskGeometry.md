@@ -1,7 +1,7 @@
 ---
 id: GE-S4-diskGeometry
 kind: step
-status: statement-specified
+status: statement-frozen
 source: none
 package: currents
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.diskGeometry
 lean_module: GrassmannianYangyang.Frozen.Paper.DiskGeometry
+lean_fingerprint: n1:000000000f6a5053
 ---
 
 # GE-S4-diskGeometry: Lines, rays and hyperbolicity of the Poincaré disk
