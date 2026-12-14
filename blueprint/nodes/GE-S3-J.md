@@ -1,7 +1,7 @@
 ---
 id: GE-S3-J
 kind: step
-status: formalized
+status: accepted
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · paper/sections/03-conjugate-points.tex:52-61"
 package: support
 statement_inputs: [GE-D2-index, GE-D1-admissible, GE-D2-mode, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-base, GE-D1-flow, GE-D1-jacobi]
@@ -75,3 +75,4 @@ The provider equates the two reconstructions on smooth tests and applies local r
 ## Review log
 - 2026-12-13 | reviewer: ctx_ea8b13a4ec25 | scope: statement | verdict: pass | campaign/reviews/support-gap-statement-v1.md
 - 2026-12-14 | reviewer: ctx_e40002fd1924 | scope: expansion | verdict: pass | campaign/reviews/support-J-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_ad420130c589 | scope: acceptance | verdict: pass | campaign/reviews/support-J-acceptance-v1.md
