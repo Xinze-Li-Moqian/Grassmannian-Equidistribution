@@ -7,6 +7,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.IntersectionFundamentalDomain
 
 public noncomputable section
 
@@ -63,6 +64,6 @@ theorem intersectionFundamentalDomain
           ∀ (α β : (geodesicCurrents action).1) (D₁ D₂ : Domain),
             (currentIntersection action).2 D₁ α β ≠ ⊤ ∧
               (currentIntersection action).2 D₁ α β = (currentIntersection action).2 D₂ α β :=
-  by sorry
+  Provider.intersectionFundamentalDomain h o
 
 end GrassmannianYangyang
