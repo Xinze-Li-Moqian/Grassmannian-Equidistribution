@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§5 lem:minimizing (overleaf/sections/05-selection.tex:6) · paper/sections/05-selection.tex:18-24"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-region]
-proof_inputs: [GE-S5-axis]
+proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: hard
