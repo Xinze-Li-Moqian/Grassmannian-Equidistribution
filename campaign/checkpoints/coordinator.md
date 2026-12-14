@@ -313,3 +313,5 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - GE-S5-residual accepted 95a6203ce (a339, report 1cf6919b; decision 31257f6e1). Lead 1 next: GE-T1.4, then S6-O, T1.1, then promote GE-C1.2.
 - Clean build (task ba6us1o8f) at 455/748, 0 failures. Leads 5, 6, 7 still paused (load15 8.21 at 14:44; resume < 8).
 - 14:50: drafts of deleted nodes removed 991a04977 (msg_99483eae66cf). Told owner the Drafts files still have 24 GrassmannianEquidistribution imports (not in any lean_lib); awaiting decision.
+- 14:50: owner msg_348f50ee77ea: switched 24 Drafts imports to GrassmannianPorted (uncommitted); serial draft builds running (task b0maml1h6, logs $TMPDIR/draft-*.log). Then commit + reply msg_348f50ee77ea with failures.
+- Drafts imports switched 3151ba47a; 12/13 drafts build, Selection fails (Represents name clash, pre-existing); reported.
