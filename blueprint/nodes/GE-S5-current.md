@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.fixedCurveCurrentSequence
 lean_module: GrassmannianYangyang.Frozen.Paper.FixedCurveCurrentSequence
+provider_target: GrassmannianYangyang.Provider.fixedCurveCurrentSequence
+provider_module: GrassmannianYangyang.Provider.Paper.FixedCurveCurrentSequence
+layer: paper
 lean_fingerprint: n1:00000000a721c9cf
 ---
 
@@ -112,6 +115,12 @@ Multiplying both sides by $\pi / 2$ and substituting Step 3 gives `w n * current
 ## Lean correspondence
 
 Frozen target `GrassmannianYangyang.fixedCurveCurrentSequence` in `GrassmannianYangyang.Frozen.Paper.FixedCurveCurrentSequence`, using the frozen auxiliary hyperbolic model signature matching `GE-S4-crofton`, `GE-D4-length`, `GE-D4-curve`, `GE-D4-L`, and `GE-D4-current`.
+
+The provider constructs a sequence of positive weights and individual class measures in the prescribed
+endpoint model. The connected-cover branch uses the frozen density and pairing results. The orientable
+branch applies Bonahon to the full deck group and uses the shared Klein stabilizer and vague-extraction
+lemmas. The class minimizer and orbital endpoint theorems certify current membership. The final limit
+uses joint intersection continuity and the fixed factor $\pi/2$ in the frozen current length.
 
 ## Open issues
 
