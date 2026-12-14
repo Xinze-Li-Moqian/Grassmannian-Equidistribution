@@ -2111,7 +2111,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.LinearAlgebra.Planar.Crossing": {
-   "commit": null,
+   "commit": "532936768c21454a4f37c48fc167e38746f022d5",
    "deps": [
     "GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers"
    ],
@@ -2119,8 +2119,8 @@
    "holder": "Statement lead",
    "id": "MIG-088",
    "lines": 52,
-   "since": "2026-12-14T16:51:13+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:51:29+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.LinearAlgebra.Planar.Diagonalization": {
    "commit": null,
@@ -2128,11 +2128,11 @@
     "GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-089",
    "lines": 84,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:51:20+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.LinearAlgebra.Planar.Hyperbolicity": {
    "commit": null,
