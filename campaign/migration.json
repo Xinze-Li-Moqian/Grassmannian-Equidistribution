@@ -2323,7 +2323,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Fourier.ModeDensity": {
-   "commit": null,
+   "commit": "3faf9b97a501b04fa08ef161ff2320430e3759d4",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.RelativeAngle",
     "GrassmannianEquidistribution.Paper.Section02.Disintegration.Proof"
@@ -2332,8 +2332,8 @@
    "holder": "Statement lead",
    "id": "MIG-227",
    "lines": 69,
-   "since": "2026-12-14T17:19:14+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:19:34+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Fourier.Projection": {
    "commit": null,
@@ -2885,7 +2885,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_5.RadialTransfer": {
-   "commit": null,
+   "commit": "cecbef49c0a3b1cd5acedf0c07ed20f634ae7230",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.LiftReturn",
     "GrassmannianEquidistribution.Dynamics.Flow.LiftTransversality",
@@ -2894,11 +2894,11 @@
     "GrassmannianEquidistribution.Paper.Section03.Proposition_3_5.TransverseDisk"
    ],
    "depth": 10,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-228",
    "lines": 95,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:19:34+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_5.TransverseDisk": {
    "commit": "0a2058252ae29806d4ccf8c9c1f015f873dcc1dd",
