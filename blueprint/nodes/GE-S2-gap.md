@@ -1,7 +1,7 @@
 ---
 id: GE-S2-gap
 kind: step
-status: formalized
+status: accepted
 source: "§2 lem:herglotz (overleaf/sections/02-preliminaries.tex:222) · overleaf/sections/02-preliminaries.tex:233-237 · paper/sections/03-conjugate-points.tex:32-39"
 package: fourier
 statement_inputs: [GE-D2-mode]
