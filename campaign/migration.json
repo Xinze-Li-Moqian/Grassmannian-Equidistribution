@@ -799,7 +799,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.LiftTransversality": {
-   "commit": null,
+   "commit": "6ea72e8f7e14844c473a6e0a461bf0e09dcf3c51",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.LiftBranch",
     "GrassmannianEquidistribution.Dynamics.Flow.WeakTransversality"
@@ -808,8 +808,8 @@
    "holder": "Statement lead",
    "id": "MIG-125",
    "lines": 102,
-   "since": "2026-12-14T16:57:38+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:57:58+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.LinearChange": {
    "commit": "0c235941c8b02fa091391e01ed888414e161fe78",
@@ -889,11 +889,11 @@
     "GrassmannianEquidistribution.Dynamics.Flow.ReturnConjugacy"
    ],
    "depth": 3,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-126",
    "lines": 37,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:57:45+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.Saddle": {
    "commit": "e1869c2c0c2eb0a4a3dabf6c700d9d74be6f5f2f",
