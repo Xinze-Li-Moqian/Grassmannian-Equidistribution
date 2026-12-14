@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Paper.GenericJets
 public import GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers
+import GrassmannianYangyang.Provider.Paper.ZeroMeanDisplacement
 
 @[expose] public noncomputable section
 
@@ -30,6 +31,7 @@ theorem zeroMeanDisplacement
         0 < b * deriv (fun y ↦ (G (t,y)).1) s
     ∀ᶠ q : ℕ in atTop, ∀ G : Plane → Plane, lift q large G →
       ∀ (m : ℤ) (h : ℝ → ℝ), graph (G^[q]) m h →
-        (∫ t in (0:ℝ)..2*π, (G^[q] (t,h t)).2 - h t) = 0 := by sorry
+        (∫ t in (0:ℝ)..2*π, (G^[q] (t,h t)).2 - h t) = 0 :=
+  Provider.zeroMeanDisplacement F a b D hd hz hb ha hj hs
 
 end GrassmannianYangyang
