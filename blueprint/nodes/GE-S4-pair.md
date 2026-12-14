@@ -1,7 +1,7 @@
 ---
 id: GE-S4-pair
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:52-57"
 package: currents
 statement_inputs: [GE-D4-intersection, GE-D2-cover, GE-D1-metric, GE-D1-sphere, GE-D4-current]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.orientationCoverIntersection
 lean_module: GrassmannianYangyang.Frozen.Paper.OrientationCoverIntersection
+lean_fingerprint: n1:0000000023c1fe14
 ---
 
 # GE-S4-pair: Intersection descends
