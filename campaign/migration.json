@@ -2272,7 +2272,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Saddle": {
-   "commit": null,
+   "commit": "b4cdfac80910bf897b52ab0819ea29784f6a5894",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.SaddleSection",
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
@@ -2281,8 +2281,8 @@
    "holder": "Lead 6",
    "id": "MIG-161",
    "lines": 44,
-   "since": "2026-12-14T17:03:41+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:04:18+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Twist": {
    "commit": null,
@@ -2390,11 +2390,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
    ],
    "depth": 5,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-162",
    "lines": 63,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:03:57+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.ClosedGeodesic": {
    "commit": null,
