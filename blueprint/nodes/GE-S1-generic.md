@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/01-introduction.tex:5-8 · paper/sections/03-conjugate-points.tex:209-215 · paper/sections/06-conclusion.tex:19-23"
 package: main
-statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-base, GE-D1-normal]
+statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-base, GE-D1-normal, GE-D1-sphere]
 proof_inputs: [GE-X-liStaffa, GE-S1-smooth, GE-S1-curves]
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.genericBase
+lean_module: GrassmannianYangyang.Frozen.Paper.GenericBase
 ---
 
 # GE-S1-generic: Generic base sequence for continuous tests

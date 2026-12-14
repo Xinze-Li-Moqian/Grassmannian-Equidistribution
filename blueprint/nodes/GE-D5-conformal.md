@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.conformalFamily
+lean_module: GrassmannianYangyang.Frozen.Paper.ConformalFamily
 ---
 
 # GE-D5-conformal: Smooth conformal family
@@ -40,6 +42,24 @@ Outline. Definition only. Check the stated convention and its consumer operation
 Definition available in the existing library.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.conformal` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Conformal.lean:30` at `836d63c`.
+
+```lean consumer-uses
+open MeasureTheory Filter TopologicalSpace Module Set
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open scoped GrassmannianEquidistribution.SmoothMetric
+
+namespace GrassmannianYangyang
+
+variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
+  [Fact (finrank ℝ B = 2)] {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
+  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
+
+variable (g : SmoothMetric B M)
+example {m : ℕ} [NeZero m] (f : Fin m → C^∞⟮𝓘(ℝ,B), M; 𝓘(ℝ), ℝ⟯)
+    (t : Fin m → ℝ) : conformalFamily g f t = g.conformal (∑ i, t i • f i) := rfl
+end GrassmannianYangyang
+```
 
 ## Open issues
 
