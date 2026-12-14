@@ -2474,7 +2474,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.Radial": {
-   "commit": null,
+   "commit": "bfb628295ad8897f40b9f08e6a27fd2e93f323fb",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.Geodesic"
    ],
@@ -2482,8 +2482,8 @@
    "holder": "Statement lead",
    "id": "MIG-185",
    "lines": 117,
-   "since": "2026-12-14T17:11:12+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:11:30+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric": {
    "commit": "a5f7486bbb53ea7116f4ab5b141acf22509475e5",
