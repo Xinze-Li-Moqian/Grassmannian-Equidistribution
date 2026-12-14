@@ -1,11 +1,11 @@
 ---
 id: GE-S4-max
 kind: step
-status: statement-frozen
+status: formalized
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:359-370"
 package: angular
 statement_inputs: [GE-D1-angle, GE-D1-area, GE-D4-mass, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse, GE-D1-region, GE-D4-chi]
-proof_inputs: [GE-S4-sine, GE-S2-disint]
+proof_inputs: [GE-S4-sine, GE-S2-disint, GE-D1-admissible, GE-D1-liouville, GE-D1-normal]
 owner: unassigned
 interface_version: 1
 difficulty: hard
@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.angularMaximum
 lean_module: GrassmannianYangyang.Frozen.Paper.AngularMaximum
 lean_fingerprint: n1:00000000b3503e8a
+provider_target: GrassmannianYangyang.Provider.angularMaximum
+provider_module: GrassmannianYangyang.Provider.Paper.AngularMaximum
+layer: paper
 ---
 
 # GE-S4-max: Sharp fibre inequality and equality
@@ -70,7 +73,7 @@ Justification: By definition, `unnormalizedLiouville g = (area g).mass • (liou
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.angularMaximum` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularMaximum.lean` (fingerprint `n1:00000000b3503e8a`). Planned provider: `GrassmannianYangyang.Provider.angularMaximum` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AngularMaximum.lean` (`layer: paper`), adapted natively from the Fourier fibre route using `GE-S4-sine` (`GrassmannianYangyang.sineSeries`) and `GE-S2-disint` (`GrassmannianYangyang.disintegrationAdmissible`).
+Frozen target `GrassmannianYangyang.angularMaximum` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularMaximum.lean` (fingerprint `n1:00000000b3503e8a`). Provider `GrassmannianYangyang.Provider.angularMaximum` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AngularMaximum.lean` (`layer: paper`) proves the even-Fourier deficit identity, sharp upper bound `J ≤ (2 / π) A_g`, and both equality characterizations natively using `GE-S4-sine` (`GrassmannianYangyang.sineSeries`), `GE-S2-disint` (`GrassmannianYangyang.disintegrationAdmissible`), `Measure.compProd`/`condKernel_compProd` uniqueness, and `AddCircle (2 * π)` Fourier uniqueness (no `Section04` wrappers).
 
 Read-only original reference implementations:
 - `GrassmannianEquidistribution.hasSum_sineAverage_self` (`formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AngularFourier.lean:80`)

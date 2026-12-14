@@ -11,6 +11,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 public import Mathlib.Probability.Kernel.Basic
+import GrassmannianYangyang.Provider.Paper.AngularMaximum
 
 @[expose] public noncomputable section
 
@@ -49,6 +50,7 @@ theorem angularMaximum (χ : surfaceEuler B M < 0) (hg : NoConjugatePoints g)
         (2 / π - energy x)) ∧
     J ≤ bound ∧
     (J = bound ↔ ∀ᵐ x ∂A₀, κ x = (angularLaw g x : Measure S)) ∧
-    (J = bound ↔ ν = (unnormalizedLiouville g : Measure S)) := by sorry
+    (J = bound ↔ ν = (unnormalizedLiouville g : Measure S)) :=
+  Provider.angularMaximum g χ hg ν κ hν hr hi hm hk hd hf
 
 end GrassmannianYangyang
