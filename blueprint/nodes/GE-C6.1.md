@@ -1,11 +1,11 @@
 ---
 id: GE-C6.1
 kind: corollary
-status: statement-frozen
+status: sketched
 source: "§6 cor:sphere (overleaf/sections/06-conclusion.tex:9) · overleaf/sections/06-conclusion.tex:9-13 · paper/sections/06-conclusion.tex:108-128"
 package: special
 statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-line, GE-D1-law, GE-D1-base, GE-D1-normal, GE-D4-chi, GE-D1-sphere, GE-D1-lines]
-proof_inputs: [GE-S6-sphere, GE-S3-project]
+proof_inputs: [GE-S6-sphere, GE-S3-project, GE-D1-liouville, GE-D1-reverse, GE-D1-sym]
 owner: unassigned
 interface_version: 1
 difficulty: standard
