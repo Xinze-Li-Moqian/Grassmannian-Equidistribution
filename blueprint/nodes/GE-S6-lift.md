@@ -59,3 +59,4 @@ Open. No complete provider identified for this scope.
 
 
 ## Review log
+- 2026-12-14 | reviewer: ctx_3995c7dc4255 | scope: statement | verdict: pass | campaign/reviews/special-fibres-statement-v1.md
