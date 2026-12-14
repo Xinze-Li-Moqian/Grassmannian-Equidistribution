@@ -6,6 +6,7 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianEquidistribution.Paper.Definitions.Geometry.FreeClass
+import GrassmannianYangyang.Provider.Paper.PeriodicFibreLift
 
 @[expose] public noncomputable section
 
@@ -47,6 +48,7 @@ theorem periodicFibreLift
       (∀ v w : S, q v = q w ↔ related v w)) →
     (∀ y : X, (q ⁻¹' {y}).Subsingleton ∨ Nonempty ((↥(q ⁻¹' {y})) ≃ₜ (↥(Icc (0:ℝ) 1)))) →
     (∀ y : X, ∀ T > 0, ψ T y = y → ∃ z : S, q z = y ∧ Φ T z = z) ∧
-      ∀ y : X, ¬∀ t : ℝ, ψ t y = y := by sorry
+      ∀ y : X, ¬∀ t : ℝ, ψ t y = y :=
+  Provider.periodicFibreLift g p hp hs ψ q
 
 end GrassmannianYangyang
