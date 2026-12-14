@@ -79,3 +79,4 @@ Adapt the low-mode argument in Steps 1–2 to the full reconstruction 1+2∑ inc
 ## Review log
 - 2026-12-13 | reviewer: ctx_ea8b13a4ec25 | scope: statement | verdict: pass | campaign/reviews/support-gap-statement-v1.md
 - 2026-12-14 | reviewer: ctx_ee7586211337 | scope: expansion | verdict: fail | campaign/reviews/support-regular-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_2f9c68e8ca01 | scope: expansion | verdict: pass | campaign/reviews/support-regular-expansion-v2.md
