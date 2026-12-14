@@ -727,7 +727,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.HomoclinicReturns": {
-   "commit": null,
+   "commit": "87e318edd2019c5d5abdadb0daa73427c77d51e3",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.StableTube"
    ],
@@ -735,8 +735,8 @@
    "holder": "Lead 6",
    "id": "MIG-153",
    "lines": 69,
-   "since": "2026-12-14T17:02:07+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:02:32+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.IteratedReturn": {
    "commit": "4de160f46a3542b889a1057de19778f4c711925c",
@@ -1032,11 +1032,11 @@
     "GrassmannianEquidistribution.Dynamics.StableManifold.EmbeddedFlow"
    ],
    "depth": 5,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-155",
    "lines": 81,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:02:27+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.BranchExistence": {
    "commit": null,
