@@ -1,7 +1,7 @@
 ---
 id: GE-S3-Gdelta
 kind: step
-status: statement-frozen
+status: sketched
 source: "§3 thm:rigidity (overleaf/sections/01-introduction.tex:97) · paper/sections/03-conjugate-points.tex:331-345"
 package: density
 statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D2-radial, GE-D1-metric, GE-D1-sphere]
