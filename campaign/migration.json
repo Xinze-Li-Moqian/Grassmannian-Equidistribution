@@ -1615,7 +1615,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AnalyticAction": {
-   "commit": null,
+   "commit": "d3c5cc834c2ac4871b9b183596162b713e9becd4",
    "deps": [
     "GrassmannianEquidistribution.Analysis.ODE.PicardPath",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.TimeMap"
@@ -1624,8 +1624,8 @@
    "holder": "Statement lead",
    "id": "MIG-230",
    "lines": 101,
-   "since": "2026-12-14T17:19:34+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:19:56+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart": {
    "commit": "6c1621cb1a68d29376ecf77d230865be806dbd99",
@@ -1748,11 +1748,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Jacobian"
    ],
    "depth": 11,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-231",
    "lines": 153,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:19:46+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Frame": {
    "commit": "b403c2feb57eefab0961ae55c7d48a823e7a15e0",
