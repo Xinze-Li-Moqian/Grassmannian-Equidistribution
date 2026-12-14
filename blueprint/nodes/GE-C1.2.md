@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · overleaf/sections/01-introduction.tex:48-58 · audit/CLOSING_LEMMA.md:39-87"
 package: closing
 statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-sphere]
-proof_inputs: [GE-T1.1, GE-S1-directions, GE-S1-approx, GE-S1-jet, GE-S1-pullback]
+proof_inputs: [GE-T1.1, GE-S3-baire, GE-S1-directions, GE-S1-approx, GE-S1-jet, GE-S1-pullback]
 owner: unassigned
 interface_version: 1
 difficulty: standard
