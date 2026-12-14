@@ -10,6 +10,7 @@ public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
 public import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart
+import GrassmannianYangyang.Provider.Paper.Continuation
 
 @[expose] public noncomputable section
 
@@ -56,6 +57,7 @@ theorem continuation (μ : ProbabilityMeasure S) (h : μ ∈ admissible g)
       ∀ (z : S) (ξ : E), z ∈ c.source → (c.chart L z, ξ) ∈ analyticWaveFront v →
         0 < ⟪ξ,L (0,1)⟫) →
     IsOpen V → V.Nonempty → RegularOn u V (fun _ ↦ a) →
-    a = 0 ∧ μ = liouville g ∧ ∀ f : S → ℂ, SmoothTest o f → u f = 0 := by sorry
+    a = 0 ∧ μ = liouville g ∧ ∀ f : S → ℂ, SmoothTest o f → u f = 0 :=
+  Provider.continuation g o ha μ h u a V
 
 end GrassmannianYangyang
