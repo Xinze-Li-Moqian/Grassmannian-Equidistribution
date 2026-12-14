@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.annularIteration
 lean_module: GrassmannianYangyang.Frozen.Paper.AnnularIteration
 lean_fingerprint: n1:00000000aa07d090
+provider_target: GrassmannianYangyang.Provider.annularIteration
+provider_module: GrassmannianYangyang.Provider.Paper.AnnularIteration
+layer: paper
 ---
 
 # GE-S3-iterate: Uniform control of all prefixes
@@ -60,10 +63,17 @@ Justification: Write R=G−H. The value errors eⱼ=pⱼ−H^[j](p) and derivati
 
 ## Lean correspondence
 
-Partial. The cited declarations cover ingredients only.
+Provider: `GrassmannianYangyang.Provider.annularIteration` in
+`GrassmannianYangyang.Provider.Paper.AnnularIteration`. The proof is native
+and unconditional (axioms `propext`, `Classical.choice`, `Quot.sound` only,
+importing only the frozen `GE-S3-scale` theorem
+`GrassmannianYangyang.annularScaling` and no `Section*` modules),
+implementing Steps 1–5 directly via lift uniqueness on `large`, open-strip
+germ transfer, and simultaneous prefix-containment and `C¹` error induction.
 
-- Adapt `GrassmannianEquidistribution.Elliptic.twist_estimate` from `formalization/GrassmannianEquidistribution/Dynamics/Iteration/TwistEstimate.lean:52` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.uniform_iteration` from `formalization/GrassmannianEquidistribution/Dynamics/Iteration/Uniform.lean:20` at `836d63c`.
+Earlier ingredient references at `836d63c`:
+- `GrassmannianEquidistribution.Elliptic.twist_estimate` (`formalization/GrassmannianEquidistribution/Dynamics/Iteration/TwistEstimate.lean:52`).
+- `GrassmannianEquidistribution.uniform_iteration` (`formalization/GrassmannianEquidistribution/Dynamics/Iteration/Uniform.lean:20`).
 
 ## Open issues
 
