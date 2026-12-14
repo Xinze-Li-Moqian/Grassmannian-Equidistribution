@@ -1,7 +1,7 @@
 ---
 id: GE-S4-min
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:60-65"
 package: currents
 statement_inputs: [GE-D1-region, GE-D1-metric]
@@ -13,6 +13,7 @@ variant: generalized
 ml: []
 lean_target: GrassmannianYangyang.universalCoverMinimization
 lean_module: GrassmannianYangyang.Frozen.Paper.UniversalCoverMinimization
+lean_fingerprint: n1:00000000fa6baae9
 ---
 
 # GE-S4-min: Global minimization on the universal cover
