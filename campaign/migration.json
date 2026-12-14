@@ -2033,16 +2033,16 @@
    "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.LocalIsometry": {
-   "commit": null,
+   "commit": "210f592b32b145adab0ed1da30777e36c457b425",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Reversal"
    ],
    "depth": 3,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-134",
    "lines": 80,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:59:08+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Reversal": {
    "commit": "135b4a10102038ddadb6c594a839a9bd61b1afaa",
