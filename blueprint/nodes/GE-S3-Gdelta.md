@@ -65,3 +65,5 @@ Strict library implementation for the indicated claim or its stated specializati
 
 
 ## Review log
+
+- 2026-12-13 | reviewer: ctx_630f15fb4d26 | scope: statement | verdict: pass | campaign/reviews/density-statement-v1.md
