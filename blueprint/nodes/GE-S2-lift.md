@@ -71,3 +71,4 @@ Frozen theorem `GrassmannianYangyang.liftedSpectraTransversality` in `Grassmanni
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_07e88afaa711 | scope: statement | verdict: pass | campaign/reviews/dynamics-wave3-statement-v1.md
+- 2026-12-13 | reviewer: ctx_8c1b23e801fc | scope: acceptance | verdict: pass | campaign/reviews/dynamics-acceptance-v1.md

@@ -67,3 +67,4 @@ Frozen statement `GrassmannianYangyang.simpleReturns_spectrum` in `GrassmannianY
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_e16f155b6c8f | scope: statement | verdict: pass | campaign/reviews/dynamics-wave4-statement-v1.md
+- 2026-12-13 | reviewer: ctx_8c1b23e801fc | scope: acceptance | verdict: pass | campaign/reviews/dynamics-acceptance-v1.md
