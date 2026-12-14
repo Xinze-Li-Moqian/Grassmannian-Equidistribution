@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.orbitBlocks
+lean_module: GrassmannianYangyang.Frozen.Paper.OrbitBlocks
 ---
 
 # GE-S6-convex: Equally weighted orbit blocks

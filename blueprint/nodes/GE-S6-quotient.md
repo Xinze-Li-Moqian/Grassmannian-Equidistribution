@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "paper/sections/06-conclusion.tex:48-61"
 package: special
-statement_inputs: [GE-D4-chi, GE-D1-flow]
+statement_inputs: [GE-D4-chi, GE-D1-flow, GE-D1-metric, GE-D1-sphere, GE-D1-base]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: research
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.stripQuotient
+lean_module: GrassmannianYangyang.Frozen.Paper.StripQuotient
 ---
 
 # GE-S6-quotient: No-focal-points quotient

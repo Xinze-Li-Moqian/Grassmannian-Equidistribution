@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "paper/sections/06-conclusion.tex:115-123"
 package: special
-statement_inputs: [GE-D2-mode]
+statement_inputs: [GE-D2-mode, GE-D1-metric, GE-D1-sphere, GE-D4-chi, GE-D1-flow]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: research
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.loweringInjective
+lean_module: GrassmannianYangyang.Frozen.Paper.LoweringInjective
 ---
 
 # GE-S6-inject: Injectivity of lowering on the sphere
