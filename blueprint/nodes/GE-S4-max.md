@@ -1,7 +1,7 @@
 ---
 id: GE-S4-max
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:359-370"
 package: angular
 statement_inputs: [GE-D1-angle, GE-D1-area, GE-D4-mass, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse, GE-D1-region, GE-D4-chi]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.angularMaximum
 lean_module: GrassmannianYangyang.Frozen.Paper.AngularMaximum
+lean_fingerprint: n1:00000000b3503e8a
 ---
 
 # GE-S4-max: Sharp fibre inequality and equality
