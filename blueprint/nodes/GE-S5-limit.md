@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.diagonalMeasureLimit
+lean_module: GrassmannianYangyang.Frozen.Paper.DiagonalMeasureLimit
 ---
 
 # GE-S5-limit: Every cluster equals unnormalized Liouville
@@ -48,7 +50,7 @@ Use GE-S5-diagonal and the finite-measure clause of GE-L2.1 to pass both invaria
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Statement candidate `GrassmannianYangyang.diagonalMeasureLimit` in `GrassmannianYangyang.Frozen.Paper.DiagonalMeasureLimit`, aligning directly with frozen `GE-D4-push`, `GE-D4-L`, `GE-D4-mass`, `GE-D4-current`, `GE-L4.1`, and `GE-S5-normalize` (`FiniteMeasure` weak convergence on `UnitSphere r` and `(geodesicCurrents action).2` vague convergence on `Measure E`).
 
 ## Open issues
 

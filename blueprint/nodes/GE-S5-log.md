@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.conformalLogComparison
+lean_module: GrassmannianYangyang.Frozen.Paper.ConformalLogComparison
 ---
 
 # GE-S5-log: Log comparison in a fixed conformal family
@@ -54,7 +56,7 @@ Use [GE-L5.1](GE-L5.1.md), [GE-S4-crofton](GE-S4-crofton.md), [GE-S5-exist](GE-S
 
 ## Lean correspondence
 
-Partial. The cited declarations cover ingredients only.
+Statement candidate `GrassmannianYangyang.conformalLogComparison` in `GrassmannianYangyang.Frozen.Paper.ConformalLogComparison`, using the frozen auxiliary hyperbolic model signature matching `GE-S4-crofton`, `GE-D4-length`, `GE-D4-curve`, and `GE-D5-conformal`.
 
 - Adapt `GrassmannianEquidistribution.SmoothMetric.conformal_traversal_length` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Length.lean:73` at `836d63c`.
 

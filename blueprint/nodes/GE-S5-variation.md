@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.conformalLengthVariation
+lean_module: GrassmannianYangyang.Frozen.Paper.ConformalLengthVariation
 ---
 
 # GE-S5-variation: Conformal first variation of marked length
@@ -64,7 +66,7 @@ Use [GE-S5-continue](GE-S5-continue.md), [GE-S4-crofton](GE-S4-crofton.md), [GE-
 
 ## Lean correspondence
 
-Partial. The cited declarations cover ingredients only.
+Statement candidate `GrassmannianYangyang.conformalLengthVariation` in `GrassmannianYangyang.Frozen.Paper.ConformalLengthVariation`, using the frozen auxiliary hyperbolic model signature matching `GE-S4-crofton`, `GE-D4-length`, `GE-D4-curve`, `GE-D5-conformal`, and `GE-D5-class`.
 
 - Adapt `GrassmannianEquidistribution.SmoothMetric.conformal_traversal_length` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Length.lean:73` at `836d63c`.
 
