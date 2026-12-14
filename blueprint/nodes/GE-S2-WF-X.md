@@ -1,7 +1,7 @@
 ---
 id: GE-S2-WF-X
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:281-284 · paper/sections/02-preliminaries.tex:253-257 · paper/sections/03-conjugate-points.tex:144-147"
 package: fourier
 statement_inputs: [GE-D2-wave, GE-D1-flow]
@@ -13,6 +13,7 @@ variant: source
 ml: [GrassmannianEquidistribution.Microlocal.SolvesAnalyticTransport.characteristic]
 lean_target: GrassmannianYangyang.characteristic
 lean_module: GrassmannianYangyang.Frozen.Paper.Characteristic
+lean_fingerprint: n1:00000000acfc4360
 ---
 
 # GE-S2-WF-X: Transport characteristic set
