@@ -18,6 +18,7 @@ public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.SimultaneousMoments
 
 @[expose] public noncomputable section
 
@@ -127,6 +128,7 @@ theorem simultaneousMoments
                       ∂(area g : Measure M)) + 2 * t n i) ∧
                 ∀ i : Fin m,
                   Tendsto (fun n : ℕ ↦ I n i) atTop
-                    (𝓝 (∫ x : M, f i x ∂(area g : Measure M))) := by sorry
+                    (𝓝 (∫ x : M, f i x ∂(area g : Measure M))) :=
+  Provider.simultaneousMoments g hAux o hg f h1 R hR hBall
 
 end GrassmannianYangyang
