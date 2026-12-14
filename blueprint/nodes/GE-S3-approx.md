@@ -1,7 +1,7 @@
 ---
 id: GE-S3-approx
 kind: step
-status: statement-frozen
+status: formalized
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:306-322"
 package: density
 statement_inputs: [GE-D1-metric, GE-D2-cover, GE-D1-sphere]

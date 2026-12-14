@@ -4,6 +4,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
 public import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.AnalyticApproximation
 
 @[expose] public noncomputable section
 
@@ -33,6 +34,7 @@ theorem analyticApproximation
       ∀ x : M, Function.Injective (mfderiv IB 𝓘(ℝ, EuclideanSpace ℝ (Fin n)) ι x))
     (r : ℕ) (hr : 2 ≤ r)
     (U : Set G) (hu : U ∈ @nhds (SmoothMetric B M) (chartCkTopology r) g) :
-    ∃ k : G, k ∈ U ∧ k.IsAnalytic ∧ (orientationCover k).2.2.1.IsAnalytic := by sorry
+    ∃ k : G, k ∈ U ∧ k.IsAnalytic ∧ (orientationCover k).2.2.1.IsAnalytic :=
+  Provider.analyticApproximation g n ι hι r hr U hu
 
 end GrassmannianYangyang

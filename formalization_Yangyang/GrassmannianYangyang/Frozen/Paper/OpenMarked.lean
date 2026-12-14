@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
+import GrassmannianYangyang.Provider.Paper.OpenMarked
 
 @[expose] public noncomputable section
 
@@ -37,6 +38,7 @@ theorem openMarked
       (¬ Orientable IB M ∧ ∃ a : MarkedOrbit ((orientationCover h).2.2.1),
         ((orientationCover h).2.2.1).HyperbolicReturn a.point a.period ∧
         normalIndex ((orientationCover h).2.2.1) a.point b < 0 ∧
-        ((orientationCover h).2.2.1).HasTransverseHomoclinic a.point))} := by sorry
+        ((orientationCover h).2.2.1).HasTransverseHomoclinic a.point))} :=
+  Provider.openMarked
 
 end GrassmannianYangyang

@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
+import GrassmannianYangyang.Provider.Paper.UniqueCrossing
 
 @[expose] public noncomputable section
 
@@ -51,6 +52,7 @@ theorem uniqueCrossing (χ : surfaceEuler B M < 0) (hg : NoConjugatePoints g)
             Continuous c ∧ Continuous d ∧ q ∘ c = segment z ∧ q ∘ d = segment w ∧ c a = d b
           ∃ c d : Icc (0 : ℝ) s → X, lifts c d ∧
             ∀ c' d' : Icc (0 : ℝ) s → X, lifts c' d' →
-              ∃! e : X ≃ₜ X, q ∘ e = q ∧ e ∘ c = c' ∧ e ∘ d = d' := by sorry
+              ∃! e : X ≃ₜ X, q ∘ e = q ∧ e ∘ c = c' ∧ e ∘ d = d' :=
+  Provider.uniqueCrossing g χ hg s z w
 
 end GrassmannianYangyang

@@ -7,6 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
+import GrassmannianYangyang.Provider.Paper.CrossingJacobian
 
 @[expose] public noncomputable section
 
@@ -53,6 +54,7 @@ theorem crossingJacobian (χ : surfaceEuler B M < 0) (hg : NoConjugatePoints g)
     Short s → Transport T →
       (if (hits s z w).Nonempty then 1 else 0 : ℝ≥0∞) ≤
         liminf (fun ε ↦ ∫⁻ a in Ioo 0 s, ∫⁻ b in Ioo 0 s,
-          ENNReal.ofReal (kernel T ε (Φ a z) (Φ b w))) (𝓝[>] 0) := by sorry
+          ENNReal.ofReal (kernel T ε (Φ a z) (Φ b w))) (𝓝[>] 0) :=
+  Provider.crossingJacobian g χ hg s T z w
 
 end GrassmannianYangyang
