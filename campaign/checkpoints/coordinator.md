@@ -98,3 +98,7 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - Milestone 20261213T2340Z-9b63d6d6 published; 44 audited statuses reapplied at 1d8cdd3b1 after the relay's checker fixes.
 - Frozen this stretch: GE-S4-diff/jac/sine (64547f1d3, by hand: batch receipt), density seven (freeze-due), GE-D4-current,
   GE-S4-hyp (freeze-due). Selection edges 1b8f49814.
+- Tau Ceti local build exception (owner msg_1bd8a335705a): when the currents lead says the GE-S4-hyp sketch/provider needs
+  them AND the 15-min load < 8, run ONE single-process `lake build` of exactly TauCeti.Geometry.Manifold.Riemannian.Hyperbolic.ClosedSurface,
+  ...Riemannian.Covering.CartanHadamard, ...Riemannian.Geodesic.Gauss.Polar.JacobiEquation, ...VectorBundle.Riemannian.Existence
+  in the shared local Tau Ceti folder; then tell the currents lead. CRC builds its own copy (no cross-machine copying).
