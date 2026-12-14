@@ -57,3 +57,4 @@ A compatible transverse law pulls back to one Radon measure on this transversal,
 The external theorem is a cited obligation. The paper uses only the closed oriented case before descent.
 
 ## Review log
+- 2026-12-14 | reviewer: ctx_7e0596c3146d | scope: statement | verdict: pass | campaign/reviews/currents-bonahon-statement-v1.md
