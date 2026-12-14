@@ -257,5 +257,19 @@
   "owner_relay": {
     "address": "run:run_ab2819a145ec",
     "note": "Math Verification bot (owner's Orca Home chat), Interaction session"
+  },
+  "freeze": {
+    "import_substitutions": {
+      "map": "campaign/migration.json",
+      "map_states": [
+        "ported"
+      ],
+      "prefixes": [
+        [
+          "GrassmannianEquidistribution",
+          "GrassmannianPorted"
+        ]
+      ]
+    }
   }
 }
