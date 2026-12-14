@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
+import GrassmannianYangyang.Provider.Paper.AngularFrameError
 
 @[expose] public noncomputable section
 
@@ -68,6 +69,7 @@ theorem angularFrameError (χ : surfaceEuler B M < 0) (hg : NoConjugatePoints g)
         |angular i z w - sine z (T (p z) w)| ≤ C * d (p z) (p w)) ∧
       ∀ δ : ℝ, 0 < δ → ∀ᶠ ε in 𝓝[>] (0 : ℝ), ∀ ρ : Measure S, IsFiniteMeasure ρ →
         ρ.map p = A₀ →
-          |total ρ T ε - (∫ z, ∫ w, ball ε (p z) (p w)*F z w ∂ρ ∂ρ)| < δ := by sorry
+          |total ρ T ε - (∫ z, ∫ w, ball ε (p z) (p w)*F z w ∂ρ ∂ρ)| < δ :=
+  Provider.angularFrameError g χ hg T
 
 end GrassmannianYangyang
