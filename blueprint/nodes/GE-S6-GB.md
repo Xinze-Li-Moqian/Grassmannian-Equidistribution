@@ -57,7 +57,7 @@ Justification: Identify the model space linearly with the standard real plane. C
 
 ## Lean correspondence
 
-New external obligation in the campaign. This extends the registry used by the older reductions.
+The frozen declaration is `GrassmannianYangyang.gaussBonnet`. The project proof candidate is `GrassmannianYangyang.Provider.gaussBonnet`. The Hermitian curvature and oriented integral lemmas establish the oriented formula with the pinned Euler-class results. The provider then applies the two covering identities and transports the equality to the frozen universes.
 
 ## Open issues
 
