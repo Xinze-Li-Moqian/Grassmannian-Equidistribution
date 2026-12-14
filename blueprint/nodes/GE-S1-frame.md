@@ -34,9 +34,19 @@ See [GE-D1-line](GE-D1-line.md), [GE-D1-law](GE-D1-law.md), [GE-D1-angle](GE-D1-
 
 ## Proof
 
-Outline. Frame transitions act by angle translations or reflected translations. A nonempty open set contains a product of an open base patch and an angular interval of positive length.
+Outline. Compute the fibre integral in an arbitrary orthonormal frame, then prove full support by localizing over a base patch (paper/sections/01-introduction.tex:19–28).
 
-The source argument is located at paper/sections/01-introduction.tex:19-28.
+### Step 1: Compare the full and half turns
+
+Justification: Fix $x,e,f$ and use the function $h$ of the statement. Adding $π$ negates the framed unit vector. The line projection is unchanged by reversal, as in GrassmannianEquidistribution.SmoothMetric.line_reverse, so $h(t+π)=h(t)$. It is continuous. Split its integral at $π$ and translate the second interval back by $π$. Both terms equal the integral from zero to $π$, proving the first normalized identity.
+
+### Step 2: Identify the angular law
+
+Justification: Any two orthonormal frames differ by a real orthogonal map of the plane. On the circle this is a translation of angle or a translation after reflection. Either preserves normalized full-turn integration by change of variables and periodicity. Thus the pushforward of normalized angle by the given framed direction agrees with the angular probability at $x$, as in GrassmannianEquidistribution.UnitTangent.framedLaw_eq. Apply the pushforward integral formula to the continuous line test composed with the projection and use Step 1 to obtain the second identity.
+
+### Step 3: Obtain positive mass on every nonempty open set
+
+Justification: Adapt GrassmannianEquidistribution.SmoothMetric.grassmannian_open_pos and GrassmannianEquidistribution.SmoothMetric.integral_liouville. Choose a line in the open set and a unit representative. In a local orthonormal frame the inverse image of the open set contains a product of a nonempty open base patch and an angular interval of positive length less than $π$. Each fibre over this patch assigns at least the interval length divided by $2π$ to the inverse image. The patch has positive normalized area because the chart density is continuous and strictly positive. Integrating the fibre probabilities over normalized area gives strictly positive mass for the line law. Equivalently one can integrate a continuous nonnegative bump supported in the open set and bounded below by a positive constant on a smaller such product.
 
 ## Lean correspondence
 
