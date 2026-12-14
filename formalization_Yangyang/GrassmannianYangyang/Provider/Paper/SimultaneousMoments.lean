@@ -1,8 +1,25 @@
 module
 
-public import GrassmannianYangyang.Frozen.Paper.SimultaneousMoments
-public import GrassmannianYangyang.Frozen.Paper.PenaltyMaximizers
-public import GrassmannianYangyang.Frozen.Paper.ConformalLengthVariation
+public import GrassmannianYangyang.Frozen.Geometry.Area
+public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
+public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
+public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
+public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
+public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+public import GrassmannianYangyang.Frozen.Paper.ClosedCurveCurrent
+public import GrassmannianYangyang.Frozen.Paper.ConformalFamily
+public import GrassmannianYangyang.Frozen.Paper.CurrentLength
+public import GrassmannianYangyang.Frozen.Paper.Represents
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.SpecialFunctions.Arsinh
+public import Mathlib.Geometry.Manifold.Riemannian.PathELength
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+public import TauCeti.AlgebraicTopology.UniversalCover.Action
+public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
+public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Frozen.Paper.PenaltyMaximizers
+import GrassmannianYangyang.Frozen.Paper.ConformalLengthVariation
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
 import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
 import Mathlib.MeasureTheory.Integral.DominatedConvergence
