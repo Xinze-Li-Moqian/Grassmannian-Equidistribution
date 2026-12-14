@@ -1841,7 +1841,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Overlap": {
-   "commit": null,
+   "commit": "69a44a7b9f171747cb3e98580cc0fbd38622ddc7",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.Overlap",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Change",
@@ -1851,8 +1851,8 @@
    "holder": "Lead 6",
    "id": "MIG-235",
    "lines": 77,
-   "since": "2026-12-14T17:20:29+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:20:57+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Polar": {
    "commit": "002fef1b4ab26994c64dacd252cf2d8f6d22c49c",
@@ -2365,11 +2365,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Fourier.Projection"
    ],
    "depth": 12,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-236",
    "lines": 81,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:20:37+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric": {
    "commit": "744a83857ec160684a5b94ffeac252bed42c76e8",
