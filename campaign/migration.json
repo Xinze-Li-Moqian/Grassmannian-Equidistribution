@@ -1867,7 +1867,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.RelativeAngle": {
-   "commit": null,
+   "commit": "88120320151b832e773f42cf535d5ed881201d14",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.CircleAction"
    ],
@@ -1875,8 +1875,8 @@
    "holder": "Statement lead",
    "id": "MIG-217",
    "lines": 87,
-   "since": "2026-12-14T17:17:27+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:17:50+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Rotation": {
    "commit": "00c94f295e796b70c99de21e9b6e3b9a115cb0de",
@@ -2353,11 +2353,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.CircleAction"
    ],
    "depth": 9,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-218",
    "lines": 108,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:17:28+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Fourier.Transport": {
    "commit": null,
