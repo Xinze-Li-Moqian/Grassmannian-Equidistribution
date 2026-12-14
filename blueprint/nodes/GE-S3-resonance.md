@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.resonanceGraph
 lean_module: GrassmannianYangyang.Frozen.Paper.ResonanceGraph
+provider_target: GrassmannianYangyang.Provider.resonanceGraph
+provider_module: GrassmannianYangyang.Provider.Paper.ResonanceGraph
+layer: paper
 lean_fingerprint: n1:00000000e60fc31a
 ---
 
@@ -66,3 +69,4 @@ Justification: At (t,h(t)) the smooth map (x,y)↦(x,f(x,y)) has invertible deri
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_82d0d730fc0b | scope: statement | verdict: pass | campaign/reviews/cycles-estimates-statement-v1.md
+- 2026-12-14 | reviewer: ctx_cf4bd5620342 | scope: expansion | verdict: pass | campaign/reviews/cycles-resonance-expansion-v1.md
