@@ -58,3 +58,4 @@ Justification: The controls are now fixed before varying p. The determinant diff
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_4ffc05e95680 | scope: statement | verdict: pass | campaign/reviews/geodesics-smooth-return-statement-v1.md
+- 2026-12-14 | reviewer: ctx_4a74ea797a5c | scope: expansion | verdict: pass | campaign/reviews/geodesics-smooth-return-expansion-v1.md
