@@ -54,3 +54,4 @@ Relative to registered literature inputs.
 - [note] Overleaf uses u for the original real distribution. The reference uses u for the strictly positive part and F=1+2u. The strict theorem also takes PSU invariance.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_5dd555bf6c72 | scope: statement | verdict: pass | campaign/reviews/fourier-positive-statement-v1.md
