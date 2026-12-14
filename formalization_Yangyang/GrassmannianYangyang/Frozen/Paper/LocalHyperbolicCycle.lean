@@ -3,6 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Paper.GenericJets
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
 public import GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers
+import GrassmannianYangyang.Provider.Paper.LocalHyperbolicCycle
 
 @[expose] public noncomputable section
 
@@ -23,6 +24,7 @@ theorem localHyperbolicCycle
     (∀ (n : ℕ) (x : ℂ), closes n x → ((fderiv ℝ (F^[n]) x) - 1).det ≠ 0) →
       ∀ U : Set ℂ, U ∈ 𝓝 (0 : ℂ) → ∃ (q : ℕ) (x : ℂ), x ≠ 0 ∧ closes q x ∧
         (∀ j : ℕ, j < q → F^[j] x ∈ U) ∧
-        2 < |LinearMap.trace ℝ ℂ (fderiv ℝ (F^[q]) x).toLinearMap| := by sorry
+        2 < |LinearMap.trace ℝ ℂ (fderiv ℝ (F^[q]) x).toLinearMap| :=
+  Provider.localHyperbolicCycle F a b D hd hz hb ha hj hs
 
 end GrassmannianYangyang
