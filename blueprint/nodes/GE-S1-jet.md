@@ -34,9 +34,25 @@ See [GE-D1-metric](GE-D1-metric.md).
 
 ## Proof
 
-Outline. Write the vectors as (0,b),(a_j,b_j). Choose λ(b)=1 and a smooth compact cutoff ρ equal to one near zero. Add ρ(y)(a_j+λ(y)(b_j−b)) to y. All derivative errors tend to zero. A first derivative error below one gives a global inverse by contraction, and the maps extend by identity.
+Outline. Use the chart construction of GrassmannianEquidistribution.exists_smooth_tangent_motion, retaining a common support throughout and proving the chart estimates required here (audit/CLOSING_LEMMA.md:55–75).
 
-The source argument is located at audit/CLOSING_LEMMA.md:55-75.
+### Step 1: Use the prescribed chart and fix one compact set
+
+Justification: Put $x=z.proj$ and translate the values of the preferred chart at $x$ so its coordinate map $c$ sends $x$ to zero. Write $U$ for the translated target. The bundle chart induced by $Tc$ sends $z$ to $(0,b)$ with $b≠0$ by invertibility of the chart derivative. Eventually the given sequence is in this bundle chart with coordinates $(a_n,b_n)→(0,b)$. Choose concentric balls about zero whose larger closed ball $L$ lies in $U$. Use a smooth cutoff $ρ$ equal to one on the smaller ball with support in the interior of $L$, extended by zero on the model space. Then $K=c^{-1}(L)$ is compact and contained in the required chart source. Set $λ(y)=⟨y,b⟩/‖b‖²$, so $λ(b)=1$.
+
+### Step 2: Solve the jet equations and obtain global diffeomorphisms
+
+Justification: On the model space set
+$$
+ u_n(y)=ρ(y)a_n+(ρλ)(y)(b_n-b),\qquad f_n(y)=y+u_n(y).
+$$
+At zero the value of $f_n$ is $a_n$ and its derivative carries $b$ to $b_n$. For every order $k$ the supremum norm of the derivative of $u_n$ is at most $C_k(‖a_n‖+‖b_n-b‖)$ since the two fixed scalar functions have compact support and bounded derivatives, including order zero. Choose a single tail on which the first derivative bound is below $1/2$. For each target $p$ the map $y↦p-u_n(y)$ is a contraction on the complete model space by the mean value bound. Its unique fixed point gives bijectivity of $f_n$. The derivative is invertible by the Neumann series, so the smooth local inverses agree with the global inverse. Because $f_n$ fixes every point outside $L$, bijectivity forces it to carry $L$ and $U$ onto themselves.
+
+### Step 3: Extend by identity and prove convergence in every chart
+
+Justification: Transfer $f_n$ back by $c$ on its source and use the identity on the complement of $K$. The formulas agree on the open overlap, and the same holds for the inverse. This gives $F_n$ fixing $K^c$ and realizing both components of the tangent equality by the chain rule. Take the identity for every discarded index so the support statement holds for all $n$.
+
+Fix any preferred chart $p$ and compact $A$ in its target. Cover $p^{-1}(A)$ by finitely many neighborhoods with compact closures in the source of $p$, each lying either outside $K$ or in the source of $c$. On the former the formula is the identity. On each latter closure the $c$-coordinates lie in a compact subset of the open transition domain, so choose a compact neighborhood there. Uniform smallness of $u_n$ keeps the images inside that neighborhood eventually, proving the required chart inclusion after taking a finite maximum. In $p$-coordinates the expression is $τ∘f_n∘τ^{-1}$ for $τ=p∘c^{-1}$. The outer transition derivatives are uniformly continuous on the compact neighborhood, and inverse transition derivatives bounded on the compact pieces. Thus for each fixed order the iterated chain rule gives uniform convergence of each finite product of derivatives to the corresponding product for $τ∘\mathrm{id}∘τ^{-1}$. At order zero use uniform continuity directly. Taking the maximum over finitely many pieces proves the stated uniform limits on $A$.
 
 ## Lean correspondence
 
