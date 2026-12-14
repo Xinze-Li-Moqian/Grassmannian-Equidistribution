@@ -14,6 +14,9 @@ ml: [GrassmannianEquidistribution.Microlocal.mem_chartAnalyticWaveFrontSet_iff_o
 lean_target: GrassmannianYangyang.analyticMap
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticMap
 lean_fingerprint: n1:00000000ba872eac
+layer: paper
+provider_target: GrassmannianYangyang.Provider.analyticMap
+provider_module: GrassmannianYangyang.Provider.Paper.AnalyticMap
 ---
 
 # GE-S2-WF-map: Analytic pullback covariance
@@ -54,9 +57,9 @@ Justification: The open image V=e(U) lies in the domain of w. Pull the restricte
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Strict library implementation for the indicated claim or its stated specialization. Proved directly in `GrassmannianYangyang.Provider.Paper.AnalyticMap` without wrapping `Microlocal.mem_chartAnalyticWaveFrontSet_iff_of_pullback`, rewriting the separated-cone, lattice-expansion, nonstationary-phase pullback, and inverse-chart reversal directly for `analyticWaveFront`.
 
-- Import `GrassmannianEquidistribution.Microlocal.mem_chartAnalyticWaveFrontSet_iff_of_pullback` from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/ChangeOfVariables.lean:74` at `836d63c`.
+- Adapts `GrassmannianEquidistribution.Microlocal.mem_chartAnalyticWaveFrontSet_iff_of_pullback` from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/ChangeOfVariables.lean:74` at `836d63c` (and `Pullback.lean`) directly into `GrassmannianYangyang.Provider.analyticMap`.
 
 ## Open issues
 
