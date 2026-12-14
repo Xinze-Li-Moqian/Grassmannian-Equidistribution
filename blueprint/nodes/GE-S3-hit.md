@@ -51,10 +51,10 @@ Use [GE-L2.3](GE-L2.3.md) for this implication. The detailed argument is located
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
+Apply `orbit_hits_open_of_cluster_support` directly after converting the subsequence to a `MapClusterPt`. Adapt the final step of `corollary32_of_support`. Its existence argument uses base equidistribution and support inclusion, while the frozen target takes the cluster and support witness directly.
 
 - Import `GrassmannianEquidistribution.orbit_hits_open_of_cluster_support` from `formalization/GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Limits.lean:30` at `836d63c`.
-- Import `GrassmannianEquidistribution.corollary32_of_support` from `formalization/GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Proof.lean:35` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.corollary32_of_support` from `formalization/GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Proof.lean:35` at `836d63c`.
 
 ## Open issues
 
