@@ -705,14 +705,14 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.Generator": {
-   "commit": null,
+   "commit": "9e242148aa5384c6825ef372a583cf21358cbe9f",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-025",
    "lines": 52,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:38:45+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.HittingCycle": {
    "commit": null,
