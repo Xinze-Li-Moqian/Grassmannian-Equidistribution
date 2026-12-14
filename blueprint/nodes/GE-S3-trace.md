@@ -1,7 +1,7 @@
 ---
 id: GE-S3-trace
 kind: step
-status: formalized
+status: accepted
 source: "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · paper/sections/02-preliminaries.tex:233-246"
 package: cycles
 statement_inputs: [GE-D2-return]
