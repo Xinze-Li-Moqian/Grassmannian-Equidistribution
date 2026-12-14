@@ -11,6 +11,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import GrassmannianYangyang.Provider.Paper.NoFocalApproximation
 
 @[expose] public noncomputable section
 
@@ -37,6 +38,7 @@ theorem noFocalApproximation
   (∀ t : ℝ, deriv (deriv j) t + g.scalarCurvature (baseProjection g (Φ t z))/2 * j t = 0) →
     ∀ t : ℝ, 0 < t → 0 < j t * deriv j t)) :
     ∃ a : ℕ → MarkedOrbit g, Tendsto (fun n ↦ orbitProbability (a n)) atTop (𝓝 (liouville g)) ∧
-      Tendsto (fun n ↦ symmetrizedOrbit (reversal g) (a n)) atTop (𝓝 (liouville g)) := by sorry
+      Tendsto (fun n ↦ symmetrizedOrbit (reversal g) (a n)) atTop (𝓝 (liouville g)) :=
+  Provider.noFocalApproximation g h hn
 
 end GrassmannianYangyang
