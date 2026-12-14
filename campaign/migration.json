@@ -2057,14 +2057,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.TangentLocalInverse": {
-   "commit": null,
+   "commit": "f0fbdc77debe51e85f47ca72f86e09caa3001f8f",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-045",
    "lines": 57,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:42:05+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.VectorBundle.Section.AnalyticApproximation": {
    "commit": null,
@@ -2082,11 +2082,11 @@
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-046",
    "lines": 91,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:41:54+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.VectorField.Parameters": {
    "commit": null,
