@@ -1,7 +1,7 @@
 ---
 id: GE-S2-sheet
 kind: step
-status: accepted
+status: audited
 source: "§2 lem:orientation-lift (overleaf/sections/02-preliminaries.tex:36) · overleaf/sections/02-preliminaries.tex:36-55 · paper/sections/02-preliminaries.tex:26-36"
 package: measures
 statement_inputs: [GE-D2-cover, GE-D1-area, GE-D1-flow, GE-D1-reverse, GE-D1-admissible, GE-D1-liouville, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-normal]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.orientationSheetLift
 provider_module: GrassmannianYangyang.Provider.Paper.SheetLift
 layer: paper
 lean_fingerprint: n1:00000000afdba62f
+audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-S2-sheet: Equal-weight lift and area factor
