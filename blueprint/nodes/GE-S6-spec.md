@@ -23,6 +23,8 @@ For every finite family of continuous real quotient tests and ε>0 there exists 
 
 ## Conventions
 
+Use the same phase and period P>0 for all tests. The quotient integral of f against a periodic law is P⁻¹∫₀ᴾ f(ψ_t x) dt for ψ_P x=x. The target integral is ∫ f(q(v)) dm_g(v). A multiple of the least period gives exactly the same average by partitioning the interval into repeated periods. No reversal average enters this comparison (paper/sections/06-conclusion.tex:79–106).
+
 Use the specified GR quotient for periodic specification directly by GR Corollary 6.4, with the shifts of §6.1 p. 27, as in paper/sections/06-conclusion.tex:79–98. No transfer to an arbitrary expansive system is needed.
 
 GR arXiv 1703.07455v2, SHA-256 `7feb207ffca369c74fee0f6dd0c61d91fdd916d04d6a635ba1279dbf54db62a4`. Use the final prefix of §6.1 p. 27 with n=k−1, tⱼ=j(L+T), k≥3. Project adaptation. Given the source transition time T₀>0, take T>max(T₀,δ). For spacing L+T the source traces through time L+T−T₀ in each block. Restrict to [0,L] without changing the shifts or period bound.

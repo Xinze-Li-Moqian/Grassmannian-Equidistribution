@@ -23,6 +23,8 @@ For each such metric there exists a continuous surjection q from the unit bundle
 
 ## Conventions
 
+For lifts c,d use synchronous bounded distance for all real times and fix their relative origin by lim_{t→∞}(dist(d(0),c(t))−t)=0. This is the forward Busemann level through c(0). In flat strip coordinates (s,t), t is unit flow time and the transverse fibre is taken at fixed t. In the quotient compare the forward orbit of a proposed intersection with that of x for t≥0 and its backward orbit with that of y for t≤0. The intersection set must be nonempty and contained in one orbit, with no choice of distinguished time along it (GR Definition 4.1 p. 10 and Theorem 5.1(iv) p. 20).
+
 Use GR Definition 1.1 p. 2. There is ε>0 such that for every x,y and every continuous surjection ρ:ℝ→ℝ fixing zero, if d(ψ_t x,ψ_{ρ(t)}y)≤ε for all real t, then y=ψ_s x for some |s|<ε. This time comparison occurs only in expansivity. The quotient map itself intertwines identical times.
 
 GR arXiv 1703.07455v2, SHA-256 `7feb207ffca369c74fee0f6dd0c61d91fdd916d04d6a635ba1279dbf54db62a4`. Use the specific relation of Def. 4.1 p. 10, namely membership in the same strong stable leaf with bi-asymptotic geodesics for lifts on the same lifted stable leaf.
