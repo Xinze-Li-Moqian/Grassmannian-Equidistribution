@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.localLiftConvergence
+lean_module: GrassmannianYangyang.Frozen.Paper.LocalLiftConvergence
 ---
 
 # GE-S4-local: Weak convergence after local lifting
@@ -37,7 +39,7 @@ The source argument is located at paper/sections/04-currents.tex:202-204.
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate uses the local-lift projection of the endpoint graph, then transports the lifted measures by the radial identification on the sphere coordinate. The three conclusions give convergence on fixed compactly supported tests, uniform bounds on each compact set, and convergence of uniformly varying tests on a common compact support.
 
 ## Open issues
 
