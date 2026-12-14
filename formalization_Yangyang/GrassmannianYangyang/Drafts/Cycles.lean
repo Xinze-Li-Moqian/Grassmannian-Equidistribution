@@ -1,4 +1,4 @@
-import GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers
+import GrassmannianPorted.LinearAlgebra.Planar.Multipliers
 import GrassmannianYangyang.Frozen.Geometry.Admissible
 import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 import GrassmannianYangyang.Frozen.Geometry.Liouville
@@ -7,7 +7,7 @@ import GrassmannianYangyang.Frozen.Geometry.Radial
 import GrassmannianYangyang.Frozen.Geometry.OrbitProbability
 import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
-import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+import GrassmannianPorted.Paper.Definitions.Measures.Borel
 
 noncomputable section
 open MeasureTheory Filter TopologicalSpace Module Set

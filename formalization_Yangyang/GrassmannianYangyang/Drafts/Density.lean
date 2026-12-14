@@ -2,9 +2,9 @@ import GrassmannianYangyang.Drafts.Support
 import GrassmannianYangyang.Drafts.Cycles
 import GrassmannianYangyang.Frozen.Geometry.LineProbability
 import GrassmannianYangyang.Frozen.Geometry.LineProjection
-import GrassmannianEquidistribution.Paper.Definitions.Dynamics.Twist
-import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
-import GrassmannianEquidistribution.Dynamics.Flow.Saddle
+import GrassmannianPorted.Paper.Definitions.Dynamics.Twist
+import GrassmannianPorted.Paper.Definitions.Geometry.AnalyticMetric
+import GrassmannianPorted.Dynamics.Flow.Saddle
 import Mathlib.Topology.Metrizable.CompletelyMetrizable
 import GrassmannianYangyang.Frozen.Geometry.Admissible
 import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
@@ -14,7 +14,7 @@ import GrassmannianYangyang.Frozen.Geometry.Radial
 import GrassmannianYangyang.Frozen.Geometry.OrbitProbability
 import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
-import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+import GrassmannianPorted.Paper.Definitions.Measures.Borel
 
 noncomputable section
 open MeasureTheory Filter TopologicalSpace Module Set

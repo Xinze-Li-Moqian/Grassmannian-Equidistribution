@@ -12,7 +12,7 @@ import GrassmannianYangyang.Frozen.Geometry.Radial
 import GrassmannianYangyang.Frozen.Geometry.OrbitProbability
 import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
-import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+import GrassmannianPorted.Paper.Definitions.Measures.Borel
 
 noncomputable section
 open MeasureTheory Filter TopologicalSpace Module Set

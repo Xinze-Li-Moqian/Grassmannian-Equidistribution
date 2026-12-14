@@ -1,6 +1,6 @@
-import GrassmannianEquidistribution.Paper.Definitions.Fourier.Transport
-import GrassmannianEquidistribution.Paper.Definitions.Fourier.ModeDensity
-import GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary
+import GrassmannianPorted.Paper.Definitions.Fourier.Transport
+import GrassmannianPorted.Paper.Definitions.Fourier.ModeDensity
+import GrassmannianPorted.Analysis.Fourier.Angular.Boundary
 import GrassmannianYangyang.Frozen.Geometry.Admissible
 import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 import GrassmannianYangyang.Frozen.Geometry.Liouville
@@ -9,7 +9,7 @@ import GrassmannianYangyang.Frozen.Geometry.Radial
 import GrassmannianYangyang.Frozen.Geometry.OrbitProbability
 import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
-import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+import GrassmannianPorted.Paper.Definitions.Measures.Borel
 
 noncomputable section
 open MeasureTheory Filter TopologicalSpace Module Set

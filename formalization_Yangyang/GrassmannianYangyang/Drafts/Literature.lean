@@ -1,5 +1,5 @@
 import GrassmannianYangyang.Drafts.Analytic
-import GrassmannianEquidistribution.Paper.Definitions.Dynamics.Twist
+import GrassmannianPorted.Paper.Definitions.Dynamics.Twist
 import GrassmannianYangyang.Frozen.Geometry.Admissible
 import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 import GrassmannianYangyang.Frozen.Geometry.Liouville
@@ -8,7 +8,7 @@ import GrassmannianYangyang.Frozen.Geometry.Radial
 import GrassmannianYangyang.Frozen.Geometry.OrbitProbability
 import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
-import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+import GrassmannianPorted.Paper.Definitions.Measures.Borel
 
 noncomputable section
 open MeasureTheory Filter TopologicalSpace Module Set

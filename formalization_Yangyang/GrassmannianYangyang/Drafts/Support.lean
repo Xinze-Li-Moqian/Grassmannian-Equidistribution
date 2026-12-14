@@ -4,7 +4,7 @@ import GrassmannianYangyang.Frozen.Paper.NormalIndex
 import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 import GrassmannianYangyang.Frozen.Geometry.ProjectedEquidistributed
 import GrassmannianYangyang.Frozen.Geometry.ReferenceOrbit
-import GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability
+import GrassmannianPorted.MeasureTheory.Measure.WeightedProbability
 import GrassmannianYangyang.Frozen.Geometry.Admissible
 import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 import GrassmannianYangyang.Frozen.Geometry.Liouville
@@ -13,7 +13,7 @@ import GrassmannianYangyang.Frozen.Geometry.Radial
 import GrassmannianYangyang.Frozen.Geometry.OrbitProbability
 import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
-import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+import GrassmannianPorted.Paper.Definitions.Measures.Borel
 
 noncomputable section
 open MeasureTheory Filter TopologicalSpace Module Set
