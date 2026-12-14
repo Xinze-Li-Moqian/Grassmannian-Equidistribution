@@ -39,9 +39,9 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Candidate `GrassmannianYangyang.unnormalizedLiouville` scales the frozen Liouville probability's `toFiniteMeasure` by the frozen area's `mass`. Its coercion to a measure is the area-scaled Liouville measure in paper/sections/04-currents.tex:130–134.
+`GrassmannianYangyang.unnormalizedLiouville` scales the frozen Liouville probability's `toFiniteMeasure` by the frozen area's `mass`. Its coercion to a measure is the area-scaled Liouville measure in paper/sections/04-currents.tex:130–134.
 
-- Import `GrassmannianEquidistribution.SmoothMetric.unnormalizedLiouville` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Unnormalized.lean:29` at `836d63c`.
+The original `GrassmannianEquidistribution.SmoothMetric.unnormalizedLiouville` in `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Unnormalized.lean:29` defines the same total-area multiple. This project spells out the scalar multiplication with its frozen area, probability and sphere interfaces.
 
 ```lean consumer-uses
 noncomputable section
