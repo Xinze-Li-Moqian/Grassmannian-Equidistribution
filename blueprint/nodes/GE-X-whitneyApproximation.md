@@ -1,7 +1,7 @@
 ---
 id: GE-X-whitneyApproximation
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "Whitney §8 Thm. 2(a),(d) p. 654 · paper/sections/03-conjugate-points.tex:318-322"
 package: literature
 statement_inputs: [GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalWhitneyApproximation
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalWhitneyApproximation
+lean_fingerprint: n1:0000000040b3acd3
 ---
 
 # GE-X-whitneyApproximation: Whitney §8 Thm. 2(a),(d) p. 654
