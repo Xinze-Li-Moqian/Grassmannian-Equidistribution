@@ -1,17 +1,39 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-14T10:37:32+00:00",
+ "updated": "2026-12-14T10:49:21+00:00",
  "claims": [
   {
-   "node": "GE-S1-generic",
+   "node": "GE-S3-factor",
+   "claimant": "Lead 2",
+   "role": "lead",
+   "package": "analytic",
+   "dispatch": "ctx_b40b550fd859",
+   "session": "",
+   "since": "2026-12-14T10:47:53+00:00",
+   "by": "structworker_7f2100a1-e940-489f-b28d-d6cc9f57b1b3",
+   "note": "Top actionable unclaimed node on next-node --target GE-T1.1 (#8 overall, chain 7, proof_inputs 0/0, expansion PASS; #1-#6 await upstream proofs, #7 GE-S3-continue claimed by Lead 5 in events.jsonl). Sole Lead 2 claim."
+  },
+  {
+   "node": "GE-S3-saturate",
+   "claimant": "Lead 7",
+   "role": "lead",
+   "package": "analytic",
+   "dispatch": "ctx_c7d0b222b5f9",
+   "session": "",
+   "since": "2026-12-14T10:48:52+00:00",
+   "by": "structworker_52816672-e287-49f3-b9fe-61d6bdd0b1aa",
+   "note": "Top actionable unclaimed node on next-node --target GE-T1.1 (#8 overall, chain 7, 1/1 proof inputs proved, expansion PASS in working tree; #1-#6 await upstream proofs, #7 GE-S3-continue held by Lead 5). Sole Lead 7 claim."
+  },
+  {
+   "node": "GE-S3-stable",
    "claimant": "Lead 4",
    "role": "lead",
-   "package": "main",
+   "package": "analytic",
    "dispatch": "ctx_58bf1285d338",
    "session": "",
-   "since": "2026-12-14T10:37:32+00:00",
+   "since": "2026-12-14T10:49:21+00:00",
    "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Top actionable unclaimed GE-T1.1 node after GE-S3-hit acceptance (#5; first four selection sketches wait on upstream proofs). Sole Lead 4 node."
+   "note": "Top actionable unclaimed GE-T1.1 node after GE-S1-generic acceptance. Six upstream-gated sketches precede Lead 5’s recorded GE-S3-continue claim. Sole Lead 4 node."
   },
   {
    "node": "GE-S4-crofton",
@@ -23,17 +45,6 @@
    "since": "2026-12-14T07:36:15+00:00",
    "by": "structworker_8e364116-3267-42fe-ba52-dd3a8ff8ead8",
    "note": "Top next-node target GE-T1.1 after GE-S2-Szego acceptance. Expansion PASS and all proof input statements frozen. Sole active node through acceptance."
-  },
-  {
-   "node": "GE-S4-test",
-   "claimant": "Lead 2",
-   "role": "lead",
-   "package": "currents",
-   "dispatch": "ctx_b40b550fd859",
-   "session": "",
-   "since": "2026-12-14T10:33:32+00:00",
-   "by": "structworker_7f2100a1-e940-489f-b28d-d6cc9f57b1b3",
-   "note": "Top actionable unclaimed node on next-node --target GE-T1.1 (#4 overall, chain 8, proof_inputs 4/4 proved, expansion PASS published at ce307b233; #1-#3 await upstream proofs). Sole Lead 2 claim."
   },
   {
    "node": "GE-S5-log",
