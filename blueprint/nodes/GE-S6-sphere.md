@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§6 cor:sphere (overleaf/sections/06-conclusion.tex:9) · paper/sections/06-conclusion.tex:115-126 · paper/sections/01-introduction.tex:97-100"
 package: special
-statement_inputs: [GE-D1-liouville, GE-D1-admissible]
+statement_inputs: [GE-D1-liouville, GE-D1-admissible, GE-D1-metric, GE-D1-sphere, GE-D4-chi]
 proof_inputs: [GE-S6-inject, GE-S2-Fourier, GE-S2-low, GE-S2-liouville, GE-L2.2]
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.sphereUniqueness
+lean_module: GrassmannianYangyang.Frozen.Paper.SphereUniqueness
 ---
 
 # GE-S6-sphere: Uniqueness on sphere and projective plane

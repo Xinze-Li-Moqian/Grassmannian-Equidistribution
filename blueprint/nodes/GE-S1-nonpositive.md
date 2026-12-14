@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "paper/sections/01-introduction.tex:102-113"
 package: special
-statement_inputs: [GE-D1-admissible, GE-D4-chi, GE-D1-projected]
-proof_inputs: [GE-L2.2, GE-S3-project]
+statement_inputs: [GE-D1-admissible, GE-D4-chi, GE-D1-projected, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D1-orbit, GE-D1-line, GE-D1-lines, GE-D1-law, GE-D1-normal, GE-D1-liouville]
+proof_inputs: [GE-L2.2, GE-S3-project, GE-S2-liouville]
 owner: unassigned
 interface_version: 1
 difficulty: research
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.nonpositiveImplication
+lean_module: GrassmannianYangyang.Frozen.Paper.NonpositiveImplication
 ---
 
 # GE-S1-nonpositive: Base rigidity from ergodicity in nonpositive curvature
@@ -58,7 +60,7 @@ property we use in the transport equation. We make no ergodicity
 assumption.
 ~~~
 
-Use [GE-L2.2](GE-L2.2.md), [GE-S3-project](GE-S3-project.md) for this implication. The detailed argument is located at paper/sections/01-introduction.tex:102-113.
+Use [GE-L2.2](GE-L2.2.md), [GE-S3-project](GE-S3-project.md), [GE-S2-liouville](GE-S2-liouville.md) for this implication. The detailed argument is located at paper/sections/01-introduction.tex:102-113.
 
 ## Lean correspondence
 

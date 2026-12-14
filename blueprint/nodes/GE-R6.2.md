@@ -4,13 +4,15 @@ kind: remark
 status: statement-specified
 source: "§6 rem:torus (overleaf/sections/06-conclusion.tex:16) · overleaf/sections/06-conclusion.tex:16-19 · paper/sections/06-conclusion.tex:130-140"
 package: special
-statement_inputs: [GE-D1-admissible, GE-D1-liouville]
+statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D4-chi, GE-D1-metric, GE-D1-sphere]
 proof_inputs: [GE-S6-parallel]
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.torusCounterexample
+lean_module: GrassmannianYangyang.Frozen.Paper.TorusCounterexample
 ---
 
 # GE-R6.2: Remark 6.2 · Flat torus
