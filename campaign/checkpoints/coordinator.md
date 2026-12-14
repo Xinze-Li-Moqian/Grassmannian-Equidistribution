@@ -278,4 +278,4 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - msg_1a1cb566335c (rec 9c38100fb): Lead 7 targets GE-C1.2. Helpers S1-directions/approx/jet/pullback are in statement review (ctx_f507c956cec4,
   e2582c8e8) and are unparked; intake freezes them and notifies Lead 7. GE-C1.2 += GE-S3-baire (268197b76). PENDING: reply to msg_1a1cb566335c when
   Lead 7 claims its first node.
-- msg_30c424f9aa60 (rec eef705ad5): orchestrator sketches external nodes; brief 5e7886931. PENDING: forward its first-pass list to the owner (reply msg_30c424f9aa60).
+- msg_30c424f9aa60 WITHDRAWN by msg_40c52104c054; brief reverted. External nodes stay cited stubs.
