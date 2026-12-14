@@ -32,29 +32,19 @@ Work in a real-analytic section with possibly complex values.
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:176–192).
+Outline. Use paper/sections/03-conjugate-points.tex:181–193. Rewrite `GrassmannianEquidistribution.analytic_constant_at_graph` at graph function w=0 and constant c=0, with its straight-axis step `GrassmannianEquidistribution.analytic_constant_at_crossings` specialized below.
 
-~~~tex
-Take an analytic transverse section $\Sigma$ through $p\in\Gamma$.
-Its local return is analytic by the implicit function theorem.
-By the analytic stable manifold theorem
-\cite[Theorem~3.1]{AbbondandoloMajer}, choose analytic coordinates
-on $\Sigma$ with $p=(0,0)$ and the local stable curve given by
-$y=0$. If the germ of $u|_\Sigma-c$ at $p$ is nonzero, its
-convergent power series gives
-\[
- u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0 .
-\]
-Successive returns of the forward tail of the transverse homoclinic
-give distinct points $(x_n,0)\to(0,0)$, $x_n\ne0$, at which global
-unstable arcs cross the local stable curve transversely. Along each
-arc $u=c$. Dividing by $y^m$ off the stable curve and taking the
-limit at the crossing gives $B(x_n,0)=0$. This contradicts the
-one-variable analytic identity theorem. The argument allows negative
-multipliers and complex-valued $u$.
-~~~
+### Step 1: Read the accumulation hypothesis on the straight graph
 
-The source argument is located at paper/sections/03-conjugate-points.tex:181-193.
+Justification: The map x↦(x,0) carries punctured neighborhoods toward the punctured origin in the plane. Hence every sufficiently small neighborhood of the origin contains a nonzero graph point (x,0) in the closure of the off-axis zero set, exactly the frequent graph hypothesis for w=0. Conversely on this graph a nonzero point has x≠0. We therefore work with the supplied frequently condition in x. Transverse zero arcs would imply the closure condition because the transverse coordinate has nonzero derivative at the crossing. The proof uses only the closure assertion.
+
+### Step 2: Divide by the first possible power of y
+
+Justification: Suppose the germ is nonzero. Choose a small rectangle around zero where the real-analytic expansion converges absolutely, and group the monomials as ∑_{j≥0}Aⱼ(x)yʲ with complex coefficients. Vanishing on the axis near zero gives A₀=0 as a germ. Choose the least m with Aₘ a nonzero germ. Such m exists because otherwise every Taylor coefficient would vanish. On a smaller rectangle the finitely many lower terms vanish identically. Removing the common yᵐ from the power series leaves a convergent analytic series B there, with f(x,y)=yᵐB(x,y) and B(x,0)=Aₘ(x). Absolute convergence on smaller polydisks justifies this regrouping and division even at y=0.
+
+### Step 3: Use closure before one-variable uniqueness
+
+Justification: For every crossing point inside the rectangle each neighborhood still meets the off-axis zeros inside that rectangle, by openness. At those zeros division gives B=0. Continuity therefore gives B(x,0)=0 at each such crossing. Restricting the frequently hypothesis to this neighborhood supplies nonzero zeros of Aₘ arbitrarily close to zero. A nonzero complex-valued real-analytic germ in one real variable has a least nonzero Taylor coefficient. Factoring its power of x leaves a continuous function nonzero at zero and therefore nearby, contradicting these punctured zeros. Thus f vanishes on a neighborhood of the origin, as required.
 
 ## Lean correspondence
 
