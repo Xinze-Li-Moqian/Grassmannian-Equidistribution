@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.analyticRules
+lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticRules
 ---
 
 # GE-L2.9: Lemma 2.9 · Analytic wavefront set

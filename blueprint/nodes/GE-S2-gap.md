@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.gap
+lean_module: GrassmannianYangyang.Frozen.Paper.Gap
 ---
 
 # GE-S2-gap: Kernel convergence away from the pole

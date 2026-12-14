@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§2 eq:fourier (overleaf/sections/02-preliminaries.tex:158) · overleaf/sections/02-preliminaries.tex:146-165 · paper/sections/02-preliminaries.tex:89-100"
 package: fourier
-statement_inputs: [GE-D2-mode, GE-D1-flow]
+statement_inputs: [GE-D2-mode, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
 proof_inputs: [GE-S2-frame, GE-X-blpSmoothProjection, GE-X-blpExpansion]
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.transportModes
+lean_module: GrassmannianYangyang.Frozen.Paper.TransportModes
 ---
 
 # GE-S2-Fourier: Raising and lowering transport
