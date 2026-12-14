@@ -37,7 +37,23 @@ See [GE-D4-chi](GE-D4-chi.md), [GE-D1-area](GE-D1-area.md), [GE-D1-metric](GE-D1
 
 ## Proof
 
-Outline. Apply Burrin, Theorem 6, p. 11, directly. For the normalization, the two diagonal terms in the scalar curvature trace vanish and each off-diagonal term equals Gaussian curvature by the curvature symmetries in an orthonormal frame. Euler–Poincaré identifies ordinary Euler characteristic with the alternating cell count of the finite CW model.
+Outline. Use Chern–Weil on the tangent Hermitian line of an oriented surface. Apply this calculation to the orientation double cover, and identify the two invariants on the cover with twice their values downstairs. A smooth change of coordinates transports the calculation from universe zero to the frozen universes.
+
+### Step 1: The positive tangent quarter-turn is parallel
+
+Justification: In a tangent plane with a positive orthonormal frame, let \(J\) be positive rotation by a right angle. Smoothness follows from the smooth dependence of \(J\) on the metric and orientation. For a local unit section \(u\), metric compatibility gives \(\langle\nabla_v u,u\rangle=0\) and \(\langle\nabla_v Ju,Ju\rangle=0\). Differentiating \(\langle u,Ju\rangle=0\) then gives \(\nabla_v Ju=J\nabla_v u\). The same argument applies to \(Ju\), and \(u,Ju\) span each plane. Thus the Levi-Civita connection gives the tangent bundle the structure of a Hermitian line.
+
+### Step 2: Evaluate the oriented curvature integral
+
+Justification: The rank-two curvature polarization identity gives \(R(e,Je)=-(\mathrm{Scal}/2)J\) on a positive orthonormal frame. Hence the Hermitian line curvature form is \(-(\mathrm{Scal}/2)dA\). Its top-form integral is \(-2\pi\) times the tangent Euler number by rank-one Chern–Weil. Evaluation of the tangent Euler class on the fundamental class equals the finite-CW Euler characteristic. Converting the top-form integral to the Riemannian area integral and cancelling the negative sign gives the oriented formula. This argument follows [TauCeti PR #56495](https://github.com/TauCetiProject/TauCeti/pull/56495).
+
+### Step 3: Descend from the orientation double cover
+
+Justification: The orientation cover carries a canonical orientation and the pullback metric. The projection is a local isometry, so its scalar curvature is the pullback of the scalar curvature downstairs. Integration against the pulled-back metric multiplies the base integral by the number of sheets. Finite-cover multiplicativity gives the same factor for the Euler characteristic. Cancelling this positive factor gives the formula on the base. The oriented calculation applies to the whole cover, which may be disconnected.
+
+### Step 4: Transport to the frozen universes
+
+Justification: Identify the model space linearly with the standard real plane. Compactness gives a countable chart cover and therefore a universe-zero copy of the surface. Transport each chart to the copy and postcompose with the linear equivalence. This conjugates the chart transitions, and the homeomorphism of the surfaces is a diffeomorphism in the transported charts. Pull the metric back along this diffeomorphism. Scalar curvature pulls back pointwise and the resulting isometry preserves the Riemannian area measure. The Euler characteristic is invariant under the underlying homeomorphism. Apply Steps 1–3 on the small copy and substitute these identities.
 
 ## Lean correspondence
 
@@ -46,6 +62,7 @@ New external obligation in the campaign. This extends the registry used by the o
 ## Open issues
 
 - [note] The cited orientation-free formula requires no double-cover reduction. The scalar-curvature and finite CW conventions are project identifications.
+- [filled] The internal route authorized in msg_afaf9096cd37 obtains the orientation-free result and handles the universes of the frozen statement while preserving the pinned dependencies.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_e3df3afe28c6 | scope: statement | verdict: pass | campaign/reviews/conclusion-gauss-bonnet-statement.md
