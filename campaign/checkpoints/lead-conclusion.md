@@ -138,3 +138,5 @@ If the load-based cap blocks an otherwise eligible review, send intake a ready_f
 Under msg_34a7d4b5009c, the orchestrator prepares expansions in GE-T1.1 priority order ahead of the leads. Use an existing expansion as the starting point for the Lean sketch. For hard nodes, wait for the independent expansion PASS. Report any gap in the expansion to the coordinator.
 
 Lead 4 paused again under msg_ba6217f9ad21. The 15-minute load was 19.81 at the safe point. There was no active Lead 4 Lean build, worker, reviewer, or uncommitted GE-S6-O change. GE-S6-O remains the sole claim and still awaits GE-T1.4. Resume when the coordinator reports that the 15-minute load is below 8 and the waiting reviews have started.
+
+Under msg_0e0e8a0bac94, use Lean search or restrict ripgrep to the relevant subfolder when looking up declarations in Tau Ceti and Mathlib. Whole-package recursive searches are prohibited in cached packages and shared stores. Include this rule in future Lead 4 worker briefs. There were no active workers to notify when the instruction arrived.
