@@ -1,7 +1,7 @@
 ---
 id: GE-S5-bumpIndex
 kind: step
-status: formalized
+status: accepted
 source: "Periodic index argument · paper/sections/05-selection.tex:62–95"
 package: geodesics
 statement_inputs: []
