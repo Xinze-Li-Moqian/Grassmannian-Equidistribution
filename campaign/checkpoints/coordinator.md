@@ -201,3 +201,13 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - Edges: GE-S3-regular += GE-X-liouville (adf4f5a12); GE-S4-densityAngle += GE-S4-densityBox (fd1b9c1ff, child frozen 5426ea387).
 - Expansion reviews: GE-S3-cone PASS, GE-S3-positive PASS, GE-S5-match PASS, GE-S3-gap v1 FAIL → v2 PASS (9c8a27fa4), GE-S3-regular v1 FAIL → v2 running ctx_2f9c68e8ca01, GE-S3-scale running ctx_5df80ab6753c. Reviewer launch recipe: task text template $TMPDIR/cone-task.txt (sed node/commit/sha/name), `CO brief ... --task-text FILE`, drop "Resolved configuration", `CO launch`, commit briefs.
 - Claims: Lead 1 GE-S2-Szego, Lead 2 GE-S4-orbit, Lead 5 GE-S4-actual, Lead 6 GE-S4-densityAngle, orchestrator GE-S5-periodic (after releasing smoothReturn); Leads 3, 4, 7 picking via next-node.
+
+## 2026-12-14 ~03:20 EST update (supersedes conflicting lines above)
+
+- All leads active: pause of Leads 4/6 lifted at 15-min load 7.63. Owner reply on msg_e6bab7fe4734 sent (route change done).
+- Paper route: GE-S5-periodic + GE-L5.2 expansion PASS; children GE-S5-periodicJacobi (Lead 2), GE-S5-periodicIndex (Lead 6), GE-S5-bumpIndex (Lead 7, accepted unconditional) all expansion PASS.
+- Accepted since last update: GE-S2-Szego, GE-L2.6 (cond. blpExpansion/blpSmoothProjection/liouville), GE-S4-actual, GE-S4-orbit, GE-S4-short, GE-S4-first (cond. morseTracking), GE-L2.9 (cond. swCriterion/swOperator), GE-S2-gap, GE-S2-abel, GE-S2-WF-map, GE-S2-WF-X, GE-S3-cut, GE-S5-shrink, GE-L2.7, GE-S5-bumpIndex, GE-S5-Fermi, GE-S5-self.
+- Edges: GE-S4-orbit -GE-S4-hyp +GE-D1-base +GE-D5-class; GE-S3-clear += GE-L2.5; GE-S5-periodic -> [self, Fermi, periodicJacobi, periodicIndex, bumpIndex]; GE-S4-densityAngle += GE-S4-densityBox.
+- GE-S4-densityBox now Lead 5 (Lead 6's claim lapsed when I closed its reviewer: closing a reviewer dispatch ends claims on its nodes). Lead 4 GE-S4-densityAngle, Lead 1 GE-S4-crofton, Lead 3 next-node.
+- Expansion PASS published: GE-S3-cone, -positive, -gap(v2), -regular(v2), -scale, -iterate, -clear. Orchestrator keeps writing ~10 ahead.
+- Contribution events for Statement lead follow-up ctx_71d7dd8c1d79 added by hand (GE-S5-periodic + 3 children).
