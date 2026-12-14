@@ -2348,7 +2348,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Fourier.Tests": {
-   "commit": null,
+   "commit": "a9400760c645f89a90b8ccfc86a7881b0d65e0df",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.CircleAction"
    ],
@@ -2356,8 +2356,8 @@
    "holder": "Lead 6",
    "id": "MIG-218",
    "lines": 108,
-   "since": "2026-12-14T17:17:28+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:17:50+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Fourier.Transport": {
    "commit": null,
@@ -2712,11 +2712,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Vertical"
    ],
    "depth": 9,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-219",
    "lines": 96,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:17:50+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Section02.Lemma_2_6.Generator": {
    "commit": null,
