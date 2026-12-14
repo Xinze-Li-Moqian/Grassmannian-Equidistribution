@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:158-170"
 package: selection
 statement_inputs: [GE-D5-conformal, GE-D4-length, GE-D1-area, GE-D4-curve, GE-D4-L, GE-D4-current, GE-D4-intersection, GE-D1-metric, GE-D1-region, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
-proof_inputs: [GE-S5-uniform, GE-L4.2, GE-S4-crofton]
+proof_inputs: [GE-S5-uniform, GE-L4.2, GE-S4-crofton, GE-D4-mass]
 owner: unassigned
 interface_version: 1
 difficulty: hard
