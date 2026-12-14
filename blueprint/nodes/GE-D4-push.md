@@ -14,6 +14,7 @@ ml: []
 lean_target: GrassmannianYangyang.endpointCurrent
 lean_module: GrassmannianYangyang.Frozen.Paper.EndpointCurrent
 lean_fingerprint: n1:000000000b3e4c81:00000000429d2fa0
+layer: paper
 ---
 
 # GE-D4-push: Endpoint current of an invariant measure
