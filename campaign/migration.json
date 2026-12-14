@@ -323,7 +323,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.SmoothInclusion": {
-   "commit": null,
+   "commit": "a52641f834b1126563eb5080fa967b6766093625",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Basic"
    ],
@@ -331,8 +331,8 @@
    "holder": "Statement lead",
    "id": "MIG-120",
    "lines": 86,
-   "since": "2026-12-14T16:56:34+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:57:00+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Subtraction": {
    "commit": null,
@@ -423,11 +423,11 @@
     "GrassmannianEquidistribution.Analysis.Fourier.Angular.Herglotz"
    ],
    "depth": 3,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-121",
    "lines": 188,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:56:54+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.CircleMeasure": {
    "commit": "01811d4b891e41dce64fc6c3095c34ba0498dad6",
