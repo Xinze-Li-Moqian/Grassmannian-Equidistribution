@@ -1,7 +1,7 @@
 ---
 id: GE-S4-short
 kind: step
-status: formalized
+status: accepted
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:274-286"
 package: angular
 statement_inputs: [GE-D4-intersection, GE-D4-push, GE-D1-area, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse, GE-D1-region, GE-D4-chi, GE-D4-current]
@@ -104,3 +104,4 @@ Frozen target v2 (`a105`) `GrassmannianYangyang.shortIdentity` in `formalization
 - 2026-12-13 | reviewer: ctx_014c138374af | scope: statement | verdict: pass | campaign/reviews/angular-statement-v4.md
 - 2026-12-13 | reviewer: ctx_2b1739e0002f | scope: expansion | verdict: fail | campaign/reviews/angular-expansion-v4.md
 - 2026-12-13 | reviewer: ctx_1f448955c689 | scope: expansion | verdict: pass | campaign/reviews/angular-expansion-v5.md
+- 2026-12-14 | reviewer: ctx_aa6c3ba623d5 | scope: acceptance | verdict: pass | campaign/reviews/angular-acceptance-v2.md
