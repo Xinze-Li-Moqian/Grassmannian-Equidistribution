@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.crossingJacobian
 lean_module: GrassmannianYangyang.Frozen.Paper.CrossingJacobian
 lean_fingerprint: n1:00000000fd8ec0a8
+provider_target: GrassmannianYangyang.Provider.crossingJacobian
+provider_module: GrassmannianYangyang.Provider.Paper.CrossingJacobian
+layer: paper
 ---
 
 # GE-S4-jac: Crossing Jacobian estimate
@@ -60,7 +63,7 @@ Since this holds for all `0 < λ < 1` and `C > 1`, every `y < (1 : ℝ≥0∞)` 
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.crossingJacobian` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/CrossingJacobian.lean` (fingerprint `n1:00000000fd8ec0a8`). Planned provider: `GrassmannianYangyang.Provider.crossingJacobian` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/CrossingJacobian.lean` (`layer: paper`), using pinned TauCeti/Mathlib variable-base exponential, local diffeomorphism, and Haar preimage APIs (`campaign/worker-reports/angular-prep-bigon-jac.md`).
+Frozen target `GrassmannianYangyang.crossingJacobian` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/CrossingJacobian.lean` (fingerprint `n1:00000000fd8ec0a8`). Provider `GrassmannianYangyang.Provider.crossingJacobian` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/CrossingJacobian.lean` (`layer: paper`, proved at commit `a28f3bc2e039a3e96c3510ff481f24fce92a2a4c`, sha256 `664a2145b581cbc9ddcb6fb74ef6d615f3fe70473771d74a88cd53c91f043073`) proves the crossing Jacobian estimate directly via `TauCeti.Manifold.isLocalDiffeomorphAt_prodMk_proj_riemannianExp_zeroSection`, compactness/connectedness diagonal continuity of `T`, and a localized linear-ellipse minorant.
 
 ## Open issues
 
