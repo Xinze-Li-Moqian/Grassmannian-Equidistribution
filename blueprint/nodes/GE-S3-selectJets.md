@@ -1,7 +1,7 @@
 ---
 id: GE-S3-selectJets
 kind: step
-status: statement-specified
+status: statement-frozen
 source: none
 package: density
 statement_inputs: [GE-D1-metric, GE-D2-jet, GE-D2-KS]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.selectGenericJets
 lean_module: GrassmannianYangyang.Frozen.Paper.SelectGenericJets
+lean_fingerprint: n1:000000005c656553
 ---
 
 # GE-S3-selectJets: From Contreras chart data to the smooth generic locus
