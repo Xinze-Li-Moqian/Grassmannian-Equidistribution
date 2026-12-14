@@ -4,13 +4,15 @@ kind: lemma
 status: statement-specified
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · overleaf/sections/05-selection.tex:12-16 · paper/sections/05-selection.tex:27-95"
 package: geodesics
-statement_inputs: [GE-D5-class, GE-D1-region, GE-D2-return, GE-D1-metric]
+statement_inputs: [GE-D5-class, GE-D1-region, GE-D2-return, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-base, GE-D1-sphere, GE-D1-reverse]
 proof_inputs: [GE-S5-match, GE-S5-iterate]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: generalized
 ml: []
+lean_target: GrassmannianYangyang.uniqueNondegenerate
+lean_module: GrassmannianYangyang.Frozen.Paper.UniqueNondegenerate
 ---
 
 # GE-L5.2: Lemma 5.2 · Unique classes and nondegenerate returns
