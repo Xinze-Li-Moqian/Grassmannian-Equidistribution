@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.MatchClass
 
 @[expose] public noncomputable section
 
@@ -30,6 +31,7 @@ theorem matchClass
     ∃ γ : MarkedOrbit g, g.represents δ γ ∧
       ∀ β : MarkedOrbit g, Represents g δ β → γ.period = β.period ∧ ∃ s : ℝ,
         geodesicFlow g s β.point = γ.point ∨
-        geodesicFlow g s β.point = reversal g γ.point := by sorry
+        geodesicFlow g s β.point = reversal g γ.point :=
+  Provider.matchClass g δ hg hd
 
 end GrassmannianYangyang
