@@ -1265,7 +1265,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Periodic": {
-   "commit": null,
+   "commit": "be0dd7c46d71cdb200bad761d46c5e6d68e79fa0",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.StableManifold.Continuation",
     "GrassmannianEquidistribution.Dynamics.StableManifold.Diagonalize"
@@ -1274,8 +1274,8 @@
    "holder": "Statement lead",
    "id": "MIG-207",
    "lines": 103,
-   "since": "2026-12-14T17:15:37+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:15:55+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.RegularSection": {
    "commit": "ec2c595fbbdf39a0152870470b8c04978cb79ac6",
@@ -1687,11 +1687,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularCoordinates"
    ],
    "depth": 8,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-208",
    "lines": 152,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:15:38+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Connection": {
    "commit": "e01d8cb0670b25f5376db49906e2013af03d30c2",
