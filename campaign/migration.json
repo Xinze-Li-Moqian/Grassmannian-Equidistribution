@@ -83,14 +83,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Analysis.Calculus.SeparatedBumps": {
-   "commit": null,
+   "commit": "7ee2447c37b56f0c81c4f0b0728dfffd3a712e69",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-008",
    "lines": 42,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:20:23+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Calculus.VectorField": {
    "commit": null,
