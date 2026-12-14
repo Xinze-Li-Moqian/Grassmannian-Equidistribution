@@ -34,20 +34,19 @@ See [GE-D1-orbit](GE-D1-orbit.md), [GE-D2-index](GE-D2-index.md).
 
 ## Proof
 
-Outline. An open set meeting the limiting support has positive limiting mass, hence positive mass for some finite average by the open-set inequality. Positive periods give a contributing summand. Reversal stability brings a hit on the reverse traversal to the original orbit, and invariance brings it to the mark (paper/sections/03-conjugate-points.tex:74–80).
+Outline. Use paper/sections/03-conjugate-points.tex:74–80. Rewrite `GrassmannianEquidistribution.orbit_hits_open_of_cluster_support` for the specified cumulative probabilities and adapt the final reversal and flow step of `GrassmannianEquidistribution.corollary32_of_support`.
 
-Reference argument (paper/sections/03-conjugate-points.tex:74–80).
+### Step 1: Turn the subsequence into a cluster point
 
-~~~tex
-Otherwise the length-weighted averages of the probabilities
-\eqref{eq:orbital} are supported on the closed set of directions
-without conjugate points. A weak subsequential limit has the same
-support restriction. It is invariant under the flow and reversal
-and projects to normalized area, contradicting Lemma~\ref{lem:support}
-since $g\in\mathcal C$.
-~~~
+Justification: Let U be the set of directions whose complete geodesic has conjugate points. [GE-L2.3](GE-L2.3.md) gives openness and invariance under every flow time. Take the supplied z∈U∩supp μ and a strictly increasing k with avg(k(n))→μ. Since k(n)→∞, every neighborhood of μ contains avg(j) for arbitrarily large j, by taking j=k(n) sufficiently far out. This is the MapClusterPt hypothesis for the full sequence of weighted probabilities.
 
-Use [GE-L2.3](GE-L2.3.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:74-80.
+### Step 2: Find a contributing traversal
+
+Justification: In the compact metrizable bundle choose continuous f with 0≤f≤1, f(z)=1 and f zero on the closed complement of U. The open neighborhood {f>1/2} of z has positive μ mass, so ∫f dμ>0. Integration against f is weakly continuous. Hence by Step 1 some avg(N) integrates f strictly positively. Its denominator is the positive sum of periods. Each numerator term is half the sum of the time integrals of f along an orbit and along its pointwise reversal, because multiplication by the period cancels normalization. If both trajectories avoided U at every time for every j≤N all terms would vanish. Thus for some j and t either w=φₜ(γⱼ.point) or ιw belongs to U.
+
+### Step 3: Remove reversal and move to the marked point
+
+Justification: If ιw∈U, take its smooth compact negative test b from the equivalence in [GE-L2.3](GE-L2.3.md). The projected geodesic of ιw at time s equals that of w at −s by uniqueness of the geodesic equation. The reflected test s↦b(−s) is smooth with compact support. Its squared derivative is b′(−s)² and changing variables s↦−s identifies its index at w with the negative index at ιw. Apply the converse criterion to put w in U. In either case the flow equivalence of Step 1 puts γⱼ.point in U, as claimed.
 
 ## Lean correspondence
 
