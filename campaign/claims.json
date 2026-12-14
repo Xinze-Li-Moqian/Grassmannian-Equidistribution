@@ -1,17 +1,17 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-14T09:43:57+00:00",
+ "updated": "2026-12-14T09:55:53+00:00",
  "claims": [
   {
-   "node": "GE-L4.2",
+   "node": "GE-S3-J",
    "claimant": "Lead 4",
    "role": "lead",
-   "package": "currents",
+   "package": "support",
    "dispatch": "ctx_58bf1285d338",
    "session": "",
-   "since": "2026-12-14T09:43:57+00:00",
+   "since": "2026-12-14T09:55:53+00:00",
    "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Top available GE-T1.1 node after GE-S3-regular conditional acceptance. Existing parent is sketched and GE-S4-count is accepted. Verify the existing provider, request its frozen linkage and shepherd acceptance."
+   "note": "Top actionable node after GE-L4.2 acceptance. Higher-ranked selection sketches await upstream proofs. All five GE-S3-J proof inputs are formalized or better; expansion PASS is on disk and awaits canonical publication."
   },
   {
    "node": "GE-S3-cone",
