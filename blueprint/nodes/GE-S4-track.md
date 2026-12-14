@@ -94,3 +94,4 @@ Candidate `GrassmannianYangyang.uniformHyperbolicTracking` uses a fixed auxiliar
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_db0dc52b99e9 | scope: statement | verdict: pass | campaign/reviews/currents-lifted-endpoints-statement-v1.md
+- 2026-12-13 | reviewer: ctx_d1e76c50f872 | scope: expansion | verdict: pass | campaign/reviews/currents-lifted-endpoints-expansion-v1.md
