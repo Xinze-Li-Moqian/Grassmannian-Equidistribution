@@ -51,3 +51,5 @@ Relative to registered literature inputs.
 
 
 ## Review log
+
+- 2026-12-13 | reviewer: ctx_a222261f9c01 | scope: statement | verdict: fail | campaign/reviews/geodesics-bridges-statement-v1.md

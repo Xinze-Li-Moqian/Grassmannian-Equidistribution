@@ -56,3 +56,5 @@ Relative to registered literature inputs.
 - [note] Apply with U=O at g∈O. For all sufficiently small θ take B=RθA with Rθ=[[cos θ,−sin θ],[sin θ,cos θ]]. Its trace is cos θ tr(A)+sin θ(A₁₂−A₂₁), giving the precise nearby traces needed above. The construction uses the existing scalar Fermi formula with three disjoint supports and works on a single arc even for a one-sided orbit.
 
 ## Review log
+
+- 2026-12-13 | reviewer: ctx_a222261f9c01 | scope: statement | verdict: fail | campaign/reviews/geodesics-bridges-statement-v1.md
