@@ -79,3 +79,4 @@ The candidate expresses freeness and properness through the equality at time zer
 ## Review log
 - 2026-12-13 | reviewer: ctx_1fb1504e6d65 | scope: statement | verdict: pass | campaign/reviews/currents-crossings-and-lifts-statement-v1.md
 - 2026-12-13 | reviewer: ctx_df5ab130845d | scope: expansion | verdict: fail | campaign/reviews/currents-measure-and-crofton-expansion.md
+- 2026-12-13 | reviewer: ctx_2e8edb3cee52 | scope: expansion | verdict: pass | campaign/reviews/currents-tracking-and-comparison-expansion.md
