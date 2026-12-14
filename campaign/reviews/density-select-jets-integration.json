@@ -1,0 +1,486 @@
+{
+ "schema": "campaign-integration-manifest/v2",
+ "package": "density",
+ "nodes": [
+  "GE-S3-selectJets"
+ ],
+ "not_covered": [
+  "GE-P3.5",
+  "GE-S3-C2",
+  "GE-S3-Gdelta",
+  "GE-S3-approx",
+  "GE-S3-baire",
+  "GE-S3-cross",
+  "GE-S3-descend",
+  "GE-S3-disk",
+  "GE-S3-family",
+  "GE-S3-hyper",
+  "GE-S3-mark",
+  "GE-S3-model",
+  "GE-S3-open",
+  "GE-S3-project",
+  "GE-S3-select",
+  "GE-S3-sequences"
+ ],
+ "scope": "Operational readiness of the listed nodes at the commit and file hashes recorded here. Not a judgement of source fidelity, mathematical correctness or proof quality beyond the mechanical report, not an acceptance verdict, not coverage and not a global audit: those stay with the independent acceptance reviewer and the full build and axiom check (remote_verify.py).",
+ "conditional_on": {
+  "GE-S3-selectJets": [
+   "GE-T2.11",
+   "GE-X-symplecticReturn"
+  ]
+ },
+ "at": "2026-12-14T05:47:19+00:00",
+ "commit": "fbae3f46bd090861169a0936c567454dca51cd7d",
+ "checkout": "/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution",
+ "lake_dir": "formalization_Yangyang",
+ "verdict": "PASS",
+ "failed": [],
+ "generated_by": {
+  "script": "modules/verification/integration_check.py",
+  "skill_commit": null,
+  "min_status": "formalized",
+  "linters": true,
+  "build": false
+ },
+ "checks": [
+  {
+   "id": "integration-baseline",
+   "status": "SKIP",
+   "summary": "no separately pinned library",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "status",
+   "status": "PASS",
+   "summary": "1 node(s) at formalized or later",
+   "findings": [],
+   "notes": [
+    "GE-S3-selectJets formalized, conditional on external stub(s) GE-T2.11, GE-X-symplecticReturn (proved modulo cited results frozen as `by sorry`; not complete)",
+    "package nodes not covered (below statement-frozen, superseded or not named): GE-P3.5, GE-S3-C2, GE-S3-Gdelta, GE-S3-approx, GE-S3-baire, GE-S3-cross, GE-S3-descend, GE-S3-disk, GE-S3-family, GE-S3-hyper, GE-S3-mark, GE-S3-model, GE-S3-open, GE-S3-project, GE-S3-select, GE-S3-sequences"
+   ],
+   "details": {
+    "GE-S3-selectJets": "formalized",
+    "conditional_on": {
+     "GE-S3-selectJets": [
+      "GE-T2.11",
+      "GE-X-symplecticReturn"
+     ]
+    }
+   }
+  },
+  {
+   "id": "node-gates",
+   "status": "PASS",
+   "summary": "structure, graph, status and review gates pass (reviewer identities and independence)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-S3-selectJets --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T054531Z/blueprint.err"
+   }
+  },
+  {
+   "id": "lean",
+   "status": "PASS",
+   "summary": "frozen module shape, body, inputs and provider pass; lean state matches each status",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S3-selectJets": "proved"
+   }
+  },
+  {
+   "id": "fingerprints",
+   "status": "PASS",
+   "summary": "live fingerprints equal the recorded ones",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S3-selectJets": {
+     "recorded": "n1:000000005c656553",
+     "live": "n1:000000005c656553"
+    }
+   }
+  },
+  {
+   "id": "consumer-uses",
+   "status": "SKIP",
+   "summary": "no definition and no declared consumer use among the checked nodes",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "importers",
+   "status": "PASS",
+   "summary": "1 frozen node(s) outside the package that import a changed package module keep their recorded fingerprints",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "changed_modules": {
+     "GrassmannianYangyang.Frozen.Paper.SelectGenericJets": [
+      "GE-S3-selectJets"
+     ],
+     "GrassmannianYangyang.Library.Dynamics.SelectJetsContact": [
+      "GE-S3-selectJets"
+     ],
+     "GrassmannianYangyang.Library.Dynamics.SelectJetsFlowBox": [
+      "GE-S3-selectJets"
+     ],
+     "GrassmannianYangyang.Library.Dynamics.SelectJetsRealization": [
+      "GE-S3-selectJets"
+     ],
+     "GrassmannianYangyang.Library.Dynamics.SelectJetsTransverse": [
+      "GE-S3-selectJets"
+     ],
+     "GrassmannianYangyang.Provider.Paper.SelectGenericJets": [
+      "GE-S3-selectJets"
+     ]
+    },
+    "importers": {
+     "GE-S3-select": [
+      "GrassmannianYangyang.Frozen.Paper.SelectGenericJets",
+      "GrassmannianYangyang.Library.Dynamics.SelectJetsContact",
+      "GrassmannianYangyang.Library.Dynamics.SelectJetsFlowBox",
+      "GrassmannianYangyang.Library.Dynamics.SelectJetsRealization",
+      "GrassmannianYangyang.Library.Dynamics.SelectJetsTransverse",
+      "GrassmannianYangyang.Provider.Paper.SelectGenericJets"
+     ]
+    },
+    "global_instance_attributes": {},
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-S3-select --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T054531Z/importers.err",
+    "fingerprints": {
+     "GE-S3-select": {
+      "recorded": "n1:0000000030ecbc6e",
+      "live": "n1:0000000030ecbc6e"
+     }
+    }
+   }
+  },
+  {
+   "id": "freeze-to-current",
+   "status": "PASS",
+   "summary": "node identity unchanged since each freeze; frozen modules changed only in permitted ways",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S3-selectJets": {
+     "freeze_commit": "edcdba9ce3d3ca66cfd08ce6a56e6a82b807c095",
+     "freeze_subject": "Freeze GE-S3-selectJets (package-internal, no statement review required)",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    }
+   }
+  },
+  {
+   "id": "review-chronology",
+   "status": "PASS",
+   "summary": "statement reviews precede the freeze (or, for a node shared only after a package-internal freeze, review the unchanged frozen statement); reviewers precede their verdicts; nothing changed after acceptance",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S3-selectJets": {
+     "freeze_commit": "edcdba9ce3d3ca66cfd08ce6a56e6a82b807c095",
+     "statement_review_required": false,
+     "reviews": [
+      {
+       "reviewer": "ctx_aad9ef20ea61",
+       "scope": "expansion",
+       "launched": "2026-12-14T02:25:47+00:00",
+       "verdict_commit": "a0e037048c096ad4d44cea9ed062536394419b08"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "import-closure",
+   "status": "PASS",
+   "summary": "frozen modules import only upstream, statement inputs' frozen modules and their provider; no cycle",
+   "findings": [],
+   "notes": [
+    "not imported by the roots ['GrassmannianYangyang'] (the full build and axiom check still covers every node's modules and their imports): formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/SelectGenericJets.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/SelectGenericJets.lean, formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsTransverse.lean, formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsFlowBox.lean, formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsRealization.lean, formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsContact.lean"
+   ],
+   "details": {
+    "GE-S3-selectJets": {
+     "frozen_upstream_imports": [
+      "Mathlib.Topology.Baire.Lemmas"
+     ],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Paper.GenericJets",
+      "GrassmannianYangyang.Frozen.Paper.KupkaSmale",
+      "GrassmannianYangyang.Provider.Paper.SelectGenericJets"
+     ],
+     "provider_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.MarkedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Paper.ExternalGenericJets",
+      "GrassmannianYangyang.Frozen.Paper.ExternalSymplecticReturn",
+      "GrassmannianYangyang.Frozen.Paper.GenericJets",
+      "GrassmannianYangyang.Frozen.Paper.HasMultiplier",
+      "GrassmannianYangyang.Frozen.Paper.KupkaSmale",
+      "GrassmannianYangyang.Library.Dynamics.OrientationCoverEquivariance",
+      "GrassmannianYangyang.Library.Dynamics.SelectJetsContact",
+      "GrassmannianYangyang.Library.Dynamics.SelectJetsFlowBox",
+      "GrassmannianYangyang.Library.Dynamics.SelectJetsRealization",
+      "GrassmannianYangyang.Library.Dynamics.SelectJetsTransverse",
+      "GrassmannianYangyang.Library.Dynamics.SymplecticFlowBox"
+     ]
+    },
+    "reached_from_roots": {
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/SelectGenericJets.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/SelectGenericJets.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsTransverse.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsFlowBox.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsRealization.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsContact.lean": false
+    }
+   }
+  },
+  {
+   "id": "provider-chronology",
+   "status": "PASS",
+   "summary": "providers and package-only helpers were first committed after their node's freeze",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S3-selectJets": {
+     "freeze_commit": "edcdba9ce3d3ca66cfd08ce6a56e6a82b807c095",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/SelectGenericJets.lean",
+     "provider_added": "ee4f40a5cb9408473f0d10823e2d32ccfc0fcc7d"
+    },
+    "helpers": {
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsContact.lean": {
+      "used_by": [
+       "GE-S3-selectJets"
+      ],
+      "added": "ee4f40a5cb9408473f0d10823e2d32ccfc0fcc7d"
+     },
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsFlowBox.lean": {
+      "used_by": [
+       "GE-S3-selectJets"
+      ],
+      "added": "ee4f40a5cb9408473f0d10823e2d32ccfc0fcc7d"
+     },
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsRealization.lean": {
+      "used_by": [
+       "GE-S3-selectJets"
+      ],
+      "added": "ee4f40a5cb9408473f0d10823e2d32ccfc0fcc7d"
+     },
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsTransverse.lean": {
+      "used_by": [
+       "GE-S3-selectJets"
+      ],
+      "added": "ee4f40a5cb9408473f0d10823e2d32ccfc0fcc7d"
+     }
+    }
+   }
+  },
+  {
+   "id": "file-hashes",
+   "status": "PASS",
+   "summary": "every module, node, root, pin and evidence file is committed and unchanged against HEAD",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "commit": "fbae3f46bd090861169a0936c567454dca51cd7d",
+    "branch": "formalize-thm11",
+    "files": {
+     "modules": {
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/SelectGenericJets.lean": {
+       "sha256": "782461a861c1e23d52aa9c48a94bcb6d6c41854467b4b5b1441835a255768a5a",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/SelectGenericJets.lean": {
+       "sha256": "f75f38e344b1cde6d4427de507afd4b047f62f34d74b58d8be2ae194d6c66eea",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsTransverse.lean": {
+       "sha256": "d192a08c29b8ee60e15216c9037d252e8f46cabc3b4ea276b672a80fa2480395",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsFlowBox.lean": {
+       "sha256": "72de3dd6f42e2f916d0a1d3452856ecc9f9f54abf49a9da488ea6b8726050e29",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsRealization.lean": {
+       "sha256": "f2d106b2dcbec66a4ba777dc10e455dceb4bfd7a798d1fd54d43db996c4bad33",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsContact.lean": {
+       "sha256": "ac7eb0f50ccdf7c5ee2785bbce51045ebf446b41bc6739641888c6b256233112",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "nodes": {
+      "blueprint/nodes/GE-S3-selectJets.md": {
+       "sha256": "0cf3461d5356a6e2f50155ebbe8051d46ddd3b4b4270fd6259bad2a7c94d9f26",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "roots": {
+      "formalization_Yangyang/GrassmannianYangyang.lean": {
+       "sha256": "e628c700bdaf3b3ec895a24fec97d6431049b0223caf7b55d089102cdea1e1a2",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "pins": {
+      "formalization_Yangyang/lean-toolchain": {
+       "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lakefile.toml": {
+       "sha256": "68bb050bad6976d30e98c7eb8bccdefc092da07305b1065bf0cd2a775285fab3",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lake-manifest.json": {
+       "sha256": "fd7fe8725d04948ee7e249dbc5f3fa808188b1d62c4fcf2382e64f87de167a44",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "config": {
+      "formalization.json": {
+       "sha256": "75adad13e2bb7c6b2d12138cea65f233e07472011c461de7722591fcee8bcca3",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "evidence": {
+      "campaign/reviews/density-expansion-selection-and-c2.md": {
+       "sha256": "92eb68d0c65612320cd0866fbbca7ab4fc01ed15cac813356a830cd307ece037",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "mentioned": {}
+    }
+   }
+  },
+  {
+   "id": "source-provenance",
+   "status": "PASS",
+   "summary": "paper/main.pdf matches the inventory's source_sha256",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "inventory": "blueprint/inventory.json",
+    "source": "paper/main.pdf",
+    "recorded_sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4",
+    "sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4"
+   }
+  },
+  {
+   "id": "quality",
+   "status": "PASS",
+   "summary": "6 module(s) meet the code standard, linters included (frozen modules are reported, not failed)",
+   "findings": [],
+   "notes": [
+    "[warn] formalization_Yangyang/GrassmannianYangyang/Provider/Paper/SelectGenericJets.lean: file_long@1049 1049 lines > 1000",
+    "[warn] formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsFlowBox.lean: file_long@1267 1267 lines > 1000"
+   ],
+   "details": {
+    "files": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/SelectGenericJets.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/SelectGenericJets.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsTransverse.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsFlowBox.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsRealization.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsContact.lean"
+    ],
+    "linters": true,
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T054531Z/quality.out"
+   }
+  },
+  {
+   "id": "joint-import",
+   "status": "PASS",
+   "summary": "6 module(s) import together without a name clash (0 declare unnamed instances)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "imported": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/SelectGenericJets.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsContact.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsFlowBox.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsRealization.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsTransverse.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/SelectGenericJets.lean"
+    ],
+    "package": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/SelectGenericJets.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsContact.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsFlowBox.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsRealization.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/SelectJetsTransverse.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/SelectGenericJets.lean"
+    ],
+    "with_unnamed_instances": [],
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T054531Z/joint-import.out"
+   }
+  },
+  {
+   "id": "holes",
+   "status": "PASS",
+   "summary": "no sorry, admit or axiom in the package's modules outside frozen stubs",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "exit": 0,
+    "hits": []
+   }
+  },
+  {
+   "id": "config-pins",
+   "status": "PASS",
+   "summary": "configuration valid; lakefile, lake-manifest and installed packages agree on the pins, with no tracked changes in the installed packages",
+   "findings": [],
+   "notes": [
+    "12 configured model(s) not listable here (checked at launch)",
+    "GrassmannianEquidistribution: local path dependency ../formalization (no pin; its sources are checked with the project)"
+   ],
+   "details": {
+    "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "packages": {
+     "GrassmannianEquidistribution": null,
+     "TauCeti": "c7c4564a2d2b8569c6b0b754ab2de02515355909",
+     "mathlib": "a7bad5ae42e320dcf36ebf887120108d5239c727",
+     "plausible": "10a034bc597af9a00d9a375e525ec4a2cc927a07",
+     "LeanSearchClient": "ea7f49dfb79d83c4be55752d361cac9a90586fb4",
+     "importGraph": "8ed31b1765ebc5b43f2076e6c166c578db04cc12",
+     "proofwidgets": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a",
+     "aesop": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+     "Qq": "7a1919c71246628c549c802b971212a21af77eb3",
+     "batteries": "9366b6c3c179c5467e413af7137bd07c5e3b573b",
+     "Cli": "ede83ee5d3be8ccd213d851768a67f53536c52b1"
+    },
+    "unverified_packages": [],
+    "config_exit": 0
+   }
+  }
+ ],
+ "logs": "formalization_Yangyang/.lake/logs/integration-density/20261214T054531Z"
+}
