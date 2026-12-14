@@ -2246,17 +2246,17 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Dynamics.KupkaSmale": {
-   "commit": null,
+   "commit": "3c12a6f283ba4917e3e3c1e63f5b576b70184335",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Homoclinic",
     "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Multipliers"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-195",
    "lines": 51,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:13:08+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Multipliers": {
    "commit": "f217d8578b538c2b76dae9c593ba947242e5da28",
