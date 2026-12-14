@@ -1889,7 +1889,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.TimeMap": {
-   "commit": null,
+   "commit": "0b37ef82f86ba1715b205b4547424394da3fe86d",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.JointAction"
    ],
@@ -1897,8 +1897,8 @@
    "holder": "Lead 6",
    "id": "MIG-224",
    "lines": 127,
-   "since": "2026-12-14T17:18:27+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:18:51+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Vertical": {
    "commit": "20743f4304b48caae86ad6a8d1b5399f8a6a580c",
@@ -2304,11 +2304,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Fourier.Tests"
    ],
    "depth": 10,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-225",
    "lines": 94,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:18:50+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Fourier.Functional": {
    "commit": null,
