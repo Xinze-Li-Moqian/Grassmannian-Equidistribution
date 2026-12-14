@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.quotientSpecification
 lean_module: GrassmannianYangyang.Frozen.Paper.QuotientSpecification
 lean_fingerprint: n1:00000000fd222cca
+provider_target: GrassmannianYangyang.Provider.quotientSpecification
+provider_module: GrassmannianYangyang.Provider.Paper.QuotientSpecification
+layer: paper
 ---
 
 # GE-S6-spec: Periodic specification approximates the quotient law
@@ -96,7 +99,7 @@ This uses the full-period normalization of GrassmannianEquidistribution.integral
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+`GrassmannianYangyang.Provider.quotientSpecification` composes the given fibre identity with `GrassmannianYangyang.Library.Dynamics.grRelated_iff_related` and applies `GrassmannianYangyang.externalGRSpec` to $q$ and $ψ$. It uses `GrassmannianYangyang.liouvilleMemAdmissible` for invariance of the pushed-forward law and `GrassmannianYangyang.orbitBlocks` for equal-weight block averages. Its schedule and integral estimates control the consecutive gaps, the final endpoint, and the change from block length to period normalization. The map integral identity then expresses the target average against the original Liouville law.
 
 ## Open issues
 
