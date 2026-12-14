@@ -67,3 +67,4 @@ Strict library implementation for the indicated claim or its stated specializati
 ## Review log
 
 - 2026-12-13 | reviewer: ctx_a222261f9c01 | scope: statement | verdict: pass | campaign/reviews/geodesics-bridges-statement-v1.md
+- 2026-12-14 | reviewer: ctx_da1930f88465 | scope: expansion | verdict: pass | campaign/reviews/geodesics-match-expansion-v1.md
