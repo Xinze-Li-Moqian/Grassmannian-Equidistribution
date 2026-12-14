@@ -71,3 +71,4 @@ Relative to registered literature inputs.
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_c76aff2037d2 | scope: statement | verdict: pass | campaign/reviews/analytic-bridges-statement-v1.md
