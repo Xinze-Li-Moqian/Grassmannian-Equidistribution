@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.poincareDiskBoundary
 lean_module: GrassmannianYangyang.Frozen.Paper.PoincareDiskBoundary
 lean_fingerprint: n1:00000000bcdf0710
+provider_target: GrassmannianYangyang.Provider.poincareDiskBoundary
+provider_module: GrassmannianYangyang.Provider.Paper.PoincareDiskBoundary
+layer: paper
 ---
 
 # GE-S4-diskBoundary: Boundary extension of Poincaré disk isometries
@@ -30,7 +33,7 @@ The Poincaré distance on the open unit disk is 2 arsinh(|z−w|/sqrt((1−|z|²
 
 ## Proof
 
-Outline. Normalize the image of zero by a Möbius map, classify the normalized isometry using Euclidean inner products, and extend the resulting factors to the closed disk. Prove the group laws and compatibility by uniqueness.
+Outline. Normalize the image of zero by a Möbius map. The normalized map preserves the Euclidean distance, so it and its inverse extend by uniform continuity to the closed disk. Prove the group laws and compatibility by uniqueness.
 
 ### Step 1: Extend the Möbius maps and check the distance formula directly
 
@@ -44,13 +47,13 @@ m_a(z)-m_a(w)=\frac{(1-|a|^2)(z-w)}{(1-\bar a z)(1-\bar a w)}
 \]
 shows that the factor multiplying the numerator norm in the frozen distance formula also multiplies its denominator. Thus $m_a$ preserves that distance directly.
 
-### Step 2: Recover the Euclidean orthogonal map
+### Step 2: Recover the Euclidean distance and the radius
 
-Justification: For a distance-preserving permutation $F$ let $a=F(0)$ and $G=m_a\circ F$. Then $G(0)=0$. The function $\rho\mapsto 2\operatorname{arsinh}(\rho/\sqrt{1-\rho^2})$ is strictly increasing for $0\le\rho<1$, giving $|G(z)|=|z|$. The positive denominator in the two-point distance formula is therefore preserved. Injectivity of $\operatorname{arsinh}$ now gives $|G(z)-G(w)|=|z-w|$. The identity $2\langle z,w\rangle=|z|^2+|w|^2-|z-w|^2$ gives preservation of real inner products. Fix $r=1/2$. The vectors $G(r)/r$ and $G(ri)/r$ are orthonormal and hence span the real two-dimensional plane. For every disk point $z$, taking inner products against those two vectors gives coordinates $\operatorname{Re}z$ and $\operatorname{Im}z$, respectively. Thus $G$ agrees on the disk with the orthogonal linear map $L$ carrying $1,i$ to this basis. Both determinants of $L$ are allowed.
+Justification: For a distance-preserving permutation $F$ let $a=F(0)$ and $G=m_a\circ F$. Then $G(0)=0$. The formula for the distance to zero and injectivity of $\operatorname{arsinh}$ give equality of the ratios $\rho/\sqrt{1-\rho^2}$ at the two radii. Squaring and clearing the positive denominators gives equality of their squares, hence $|G(z)|=|z|$. The denominator in the two-point distance formula is therefore preserved. Injectivity of $\operatorname{arsinh}$ now gives $|G(z)-G(w)|=|z-w|$. The inverse of $G$ is a Euclidean isometry as well. This argument applies to both orientation types.
 
 ### Step 3: Prove existence and uniqueness for each isometry
 
-Justification: The map $A=m_{-a}\circ L$ is a homeomorphism of the closed disk. The equality $G=m_a\circ F$ on the disk gives the required equality of underlying complex values there. Both factors preserve the unit circle in both directions, so $A$ satisfies the boundary equivalence. If two such homeomorphisms extend $F$, they agree on the open disk. This set is dense in the closed disk, as every boundary point is a limit of its inward radial rescalings. The closed disk is Hausdorff, so equality extends to the entire closed disk.
+Justification: The open disk embeds isometrically with dense image in the closed disk, as every boundary point is a limit of its inward radial rescalings. The closed disk is complete as a closed subset of the Euclidean plane. Extend $G$ and its inverse by uniform continuity into the closed disk. The two continuous composites equal the identity on the dense open disk, so they equal the identity throughout the closed disk. The extension $K$ is therefore a homeomorphism. The identity $|K(z)|=|z|$ also extends by continuity to the whole closed disk. The homeomorphism $A=m_{-a}\circ K$ agrees with $F$ on the open disk, and both factors preserve the boundary in both directions, giving the stated equivalence. Any two continuous extensions agree on the closed disk by density and the Hausdorff property.
 
 ### Step 4: Assemble the compatible actions
 
@@ -58,7 +61,7 @@ Justification: For each group element take the unique extension from Step 3. The
 
 ## Lean correspondence
 
-Candidate `GrassmannianYangyang.poincareDiskBoundary` includes the unique extension of each individual bijective Poincaré isometry and the unique compatible pair of closed-disk and circle group actions. Its open and closed disks and boundary circle are subspaces of `ℂ`, and the distance is given explicitly on the open disk.
+`GrassmannianYangyang.poincareDiskBoundary` includes the unique extension of each individual bijective Poincaré isometry and the unique compatible pair of closed-disk and circle group actions. Its open and closed disks and boundary circle are subspaces of `ℂ`, and the distance is given explicitly on the open disk. The provider `GrassmannianYangyang.Provider.poincareDiskBoundary` uses Mathlib's uniform extension from dense subspaces for the normalized Euclidean isometry and its inverse.
 
 ## Open issues
 
