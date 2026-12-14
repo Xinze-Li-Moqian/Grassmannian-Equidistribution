@@ -1,7 +1,7 @@
 ---
 id: GE-S3-J
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · paper/sections/03-conjugate-points.tex:52-61"
 package: support
 statement_inputs: [GE-D2-index, GE-D1-admissible, GE-D2-mode, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-base, GE-D1-flow, GE-D1-jacobi]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.positiveJacobi
 lean_module: GrassmannianYangyang.Frozen.Paper.PositiveJacobi
+lean_fingerprint: n1:000000008152ffa5
 ---
 
 # GE-S3-J: Positive global Jacobi contradiction
