@@ -9,10 +9,12 @@ import TauCeti.Analysis.Calculus.IteratedFDeriv.Prod
 
 @[expose] public noncomputable section
 
-open Bundle Filter Metric Module Set TauCeti
+open Bundle Filter MeasureTheory Metric Module Set TauCeti TopologicalSpace
 open scoped ContDiff Manifold NNReal Topology
 
 namespace GrassmannianYangyang.Provider
+
+section Construction
 
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
   {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M] [T2Space M]
@@ -242,8 +244,7 @@ private theorem tangentMap_supportedExtension {x y : M}
       mfderiv_eq_fderiv] at he
   exact (congrArg (fun A ↦ A v) he).trans hder
 
-/-- Realize nearby tangent marks by a single chart-supported family with smooth convergence. -/
-theorem realizeTangentJet
+private theorem realizeTangentJetGeneral
     (z : TM) (hz : z.snd ≠ 0) (w : ℕ → TM) (hw : Tendsto w atTop (𝓝 z)) :
     ∃ (F : ℕ → Diff) (K : Set M), IsCompact K ∧ K ⊆ (chartAt B z.proj).source ∧
       (∀ n : ℕ, EqOn (F n) id Kᶜ) ∧ (∀ (x : M) (K : Set B), IsCompact K →
@@ -294,5 +295,30 @@ theorem realizeTangentJet
     apply tangentMap_supportedExtension z.snd (w n).snd hLc hL _ (hsupport _) hy
     · exact hn.1.trans (add_sub_cancel (C z).1 (C (w n)).1)
     · exact hn.2.trans (add_sub_cancel (C z).2 (C (w n)).2)
+
+end Construction
+
+variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
+  [Fact (finrank ℝ B = 2)] {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
+  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
+local notation "IB" => 𝓘(ℝ, B)
+local notation "TM" => TangentBundle IB M
+local notation "Diff" => M ≃ₘ^∞⟮IB, IB⟯ M
+
+-- The frozen interface includes the standing surface assumptions.
+set_option linter.unusedSectionVars false in
+/-- Realize nearby tangent marks by a single chart-supported family with smooth convergence. -/
+theorem realizeTangentJet
+    (z : TM) (hz : z.snd ≠ 0) (w : ℕ → TM) (hw : Tendsto w atTop (𝓝 z)) :
+    ∃ (F : ℕ → Diff) (K : Set M), IsCompact K ∧ K ⊆ (chartAt B z.proj).source ∧
+      (∀ n : ℕ, EqOn (F n) id Kᶜ) ∧ (∀ (x : M) (K : Set B), IsCompact K →
+        K ⊆ (chartAt B x).target →
+        (∀ᶠ n in atTop, MapsTo (F n) ((chartAt B x).symm '' K) (chartAt B x).source) ∧
+        ∀ k : ℕ, TendstoUniformlyOn
+          (fun n ↦ iteratedFDeriv ℝ k ((chartAt B x) ∘ F n ∘ (chartAt B x).symm))
+          (iteratedFDeriv ℝ k (id : B → B)) atTop K) ∧
+      ∀ᶠ n in atTop, tangentMap IB IB (F n) z = w n :=
+  realizeTangentJetGeneral z hz w hw
 
 end GrassmannianYangyang.Provider
