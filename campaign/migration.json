@@ -2680,7 +2680,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section02.Lemma_2_1.RadialFlow": {
-   "commit": null,
+   "commit": "6cb6cfc62a414401f0929fa763e8a316af5d31f3",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MetricDependence",
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.Radial"
@@ -2689,8 +2689,8 @@
    "holder": "Lead 6",
    "id": "MIG-203",
    "lines": 81,
-   "since": "2026-12-14T17:14:35+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:15:08+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section02.Lemma_2_2.Directions": {
    "commit": null,
@@ -2698,11 +2698,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.OrientationLift"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-204",
    "lines": 84,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:14:55+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Section02.Lemma_2_5.FirstIntegral": {
    "commit": null,
