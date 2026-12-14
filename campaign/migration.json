@@ -1408,7 +1408,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.AnalyticDensity": {
-   "commit": null,
+   "commit": "eedc8833d1c62186bb940d07838b23726c9941c7",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.SymmetricGenerators",
     "GrassmannianEquidistribution.Geometry.Manifold.VectorBundle.Section.AnalyticApproximation"
@@ -1417,8 +1417,8 @@
    "holder": "Lead 6",
    "id": "MIG-108",
    "lines": 62,
-   "since": "2026-12-14T16:54:28+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:54:51+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.Conformal": {
    "commit": "2a69dd4f26232d614425e6656b10c7c847788b33",
@@ -1460,11 +1460,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MetricDependence"
    ],
    "depth": 2,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-110",
    "lines": 75,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:54:48+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.LengthLift": {
    "commit": "24c1f3943bfbbc305b92c4c773e8927a12f3dd5e",
