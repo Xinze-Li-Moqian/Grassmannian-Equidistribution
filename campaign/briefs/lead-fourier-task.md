@@ -17,3 +17,9 @@ Resources: iMac 16 GB, shared with six other leads. Per-file compiles only, at m
 One node at a time (owner msg_06bed9ad67c1, correcting msg_729f678c6583): hold exactly one claimed node, the next one in GE-T1.1 critical-path order whose proof inputs are statement-frozen. Take it through formalized and its acceptance, then claim the next. Release every other claim. Do not run several node workers at once; parallelism comes from the number of leads. Load and pause rules are unchanged (pause order: conclusion, dynamics, angular, fourier, geodesics; never currents or selection).
 
 Records: claim each node before working on it (campaign_ops.py claim take). Record your own workers' completions and release them yourself. The live map and the session watcher belong to the relay: do not start, stop or restart them.
+
+## Standing owner rules added after launch (2026-12-14)
+
+- One node at a time (msg_06bed9ad67c1): hold exactly one claimed node, the next one in GE-T1.1 critical-path order whose proof inputs are statement-frozen. Take it through formalized and its acceptance, then claim the next. Release every other claim. Parallelism comes from the number of leads. Load and pause rules are unchanged (pause order: conclusion, dynamics, angular, fourier, geodesics; never currents or selection).
+- Extra workers only to split a hard node (msg_195cb436d629): you may run several workers only on your one current node, and only when that node is hard and the work splits into separate lemmas or proof routes. Those workers share your single claim and take no other node.
+- Numbered names (msg_195cb436d629): leads are named "Lead 1", "Lead 2", ... with no package name. Use your number in claims notes, reports and brief titles. The mapping is in campaign/lead-names.md.
