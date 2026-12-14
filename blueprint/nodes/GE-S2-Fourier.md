@@ -1,11 +1,11 @@
 ---
 id: GE-S2-Fourier
 kind: step
-status: statement-frozen
+status: formalized
 source: "§2 eq:fourier (overleaf/sections/02-preliminaries.tex:158) · overleaf/sections/02-preliminaries.tex:146-165 · paper/sections/02-preliminaries.tex:89-100"
 package: fourier
 statement_inputs: [GE-D2-mode, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
-proof_inputs: [GE-S2-frame, GE-X-blpSmoothProjection, GE-X-blpExpansion]
+proof_inputs: [GE-S2-frame, GE-X-blpSmoothProjection, GE-X-blpExpansion, GE-D1-liouville]
 owner: unassigned
 interface_version: 1
 difficulty: standard

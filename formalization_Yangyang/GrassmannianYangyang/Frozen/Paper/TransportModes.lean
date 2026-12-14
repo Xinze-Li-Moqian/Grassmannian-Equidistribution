@@ -7,6 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianEquidistribution.Paper.Definitions.Fourier.ModeDensity
 public import GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+import GrassmannianYangyang.Provider.Paper.TransportModes
 
 @[expose] public noncomputable section
 
@@ -43,6 +44,7 @@ theorem transportModes
         u (flowDerivative (dualMode o k f)) =
         mode (k-1) (η 1 f) + mode (k+1) (η (-1) f)) ∧
       (WeakFirstIntegral o u ↔ ∀ (k : ℤ) (f : S → ℂ), SmoothTest o f →
-        mode (k-1) (η 1 f) + mode (k+1) (η (-1) f) = 0) := by sorry
+        mode (k-1) (η 1 f) + mode (k+1) (η (-1) f) = 0) :=
+  Provider.transportModes g o
 
 end GrassmannianYangyang
