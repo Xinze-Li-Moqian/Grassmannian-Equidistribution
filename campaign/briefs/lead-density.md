@@ -607,3 +607,4 @@ nodes. A report does not authorize the next gated stage of that node
 - Numbered names (msg_195cb436d629): leads are named "Lead 1", "Lead 2", ... with no package name. Use your number in claims notes, reports and brief titles. The mapping is in campaign/lead-names.md.
 - Next node (msg_ca1912138a91): leads are not tied to packages. When your node is accepted, run `campaign_ops.py next-node --target GE-T1.1` and claim the top node you can take, one at a time, in any package.
 - Review cap (msg_eb296c799805): at most 6 concurrent reviews campaign-wide while the 15-minute load is below 10, 4 from 10 to 12, 2 above 12. Acceptance reviews first, in next-node order.
+- Reviews first (msg_c9e385d3a502, msg_ad103e39565e): if the cap stops a review, tell intake 'waiting for a review slot' with the node and scope. Launch every reviewer through campaign_ops.py launch --role reviewer. The coordinator pauses leads in the order Lead 4, 5, 7, 6, 3 (never 1 or 2) to free slots.

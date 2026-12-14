@@ -190,3 +190,4 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - Open: GE-S5-moments link waits for the provider to drop its Frozen self-import. Lead 5 GE-S4-short claim restored
   (worker ctx_03eea76ed0eb).
 - 06:00 UTC: review cap by 15-min load 6/<10, 4/10-12, 2/>12 (msg_eb296c799805). Leads pick nodes with next-node, any package (msg_ca1912138a91). Lead 5 on GE-S4-end (formalized 79b099e5f); Lead 3 GE-S4-domain; Lead 7 GE-S4-diverge. Closed 36 stale ready_for_review entries.
+- Reviews-first pause rule recorded (msg_c9e385d3a502 + correction msg_ad103e39565e). Detection: python3 campaign/tools/review-slots.py (running reviewer launches without end, formalized nodes lacking acceptance PASS, load cap).
