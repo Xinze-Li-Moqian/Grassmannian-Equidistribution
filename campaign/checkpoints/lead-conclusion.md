@@ -79,3 +79,20 @@ GE-S6-flat is formalized on main. The provider adapts the smooth conformal-famil
 The GE-S6-O provider adapts the projected integral argument directly by measure maps and Haar normalization, then uses the frozen period-sum and weighted-limit lemmas. It passes per-file compilation, lint, and the scoped proof audit. The remaining internal input is GE-T1.4. GE-S6-empty also passed lint and the audit after the lead qualified its frozen dependencies. Intake has its canonical link request in msg_54e2c2e95599. The intended acceptance batch is GE-S6-flat and GE-S6-empty after the link.
 
 The published Hopf acceptance findings F1 and F2 are resolved in the affected proof notes. The lead released both documentation claims after the edits. The minimal staffing rule remains in force.
+
+## Section import remediation and second CPU pause
+
+The owner assigned five conclusion providers for Section import removal in msg_c848ca07d7df. The corrected link gate in msg_a5e69f8b6f55 stops at another node's Frozen module. The full transitive import restriction still applies to the campaign.
+
+The following four providers and their published frozen modules rebuilt individually with exit 0. The four-provider quality report has zero failing files. Commit 1876ca6e3d71e66ab845ae185beebc630fdb67ec is verified by `campaign_ops.py receipt-hashes --commit 1876ca6e3d71e66ab845ae185beebc630fdb67ec`. No frozen statement was edited in that commit.
+
+| Provider | Direct grep matches | Transitive Section import matches |
+| --- | --- | --- |
+| DenseLineLifts | 0 | 0 |
+| MarkedPeriodSum | 0 | 0 |
+| ResidualOfComplAndInterior | 0 | 0 |
+| WeightedLimit | 0 | 0 |
+
+The earlier inline HopfAveragedIndex variant rebuilt with exit 0 and removed the direct original Section import. The current working draft uses the newly published shared `GrassmannianYangyang.Library.Jacobi.ClosedGeodesics` port. The draft and matching GE-S6-hopfIndex proof note are uncommitted. On resumption, verify the shared port and its frozen inputs in the current cache, then rebuild the Hopf provider and frozen module one file at a time. The full working-source scan found no Section import in the closures of the Hopf draft or GE-S6-empty. This scan includes upstream edits in the shared checkout. The coordinator has the GE-S6-empty link clearance in msg_fcbedc441dbe. Its build and subsequent link await the Statement lead's OrientationDoubleCover fix.
+
+The coordinator paused the conclusion lead in msg_332e8348aaed. The four-provider post-build blueprint audit was stopped before it returned a verdict. No lead-owned Lean process remained after the stop. The remaining conclusion claims were released. The per-file compiler, quality, and grep evidence is under `formalization_Yangyang/.lake/logs/conclusion-section-removal/`. Wait for the coordinator to resume below the load threshold before starting any further compile, audit, or review.
