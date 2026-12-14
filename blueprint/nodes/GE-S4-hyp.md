@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:3-6 · paper/sections/04-currents.tex:9-13"
 package: currents
 statement_inputs: [GE-D4-chi, GE-D1-metric]
-proof_inputs: [GE-S6-GB]
+proof_inputs: [GE-S6-GB, GE-S4-disk, GE-S4-diskBoundary]
 owner: unassigned
 interface_version: 1
 difficulty: hard
