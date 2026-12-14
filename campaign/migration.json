@@ -2565,17 +2565,17 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Measures.Projected": {
-   "commit": null,
+   "commit": "f9dc573ff0fd58b208556944a209176a3552df12",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Measures.Orbital",
     "GrassmannianEquidistribution.Paper.Equidistribution"
    ],
    "depth": 2,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-116",
    "lines": 38,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:56:03+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Measures.ReferenceOrbit": {
    "commit": null,
