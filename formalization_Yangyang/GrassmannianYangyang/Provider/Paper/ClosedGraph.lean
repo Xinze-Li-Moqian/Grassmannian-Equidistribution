@@ -4,7 +4,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Admissible
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
-import GrassmannianEquidistribution.Paper.Section02.Lemma_2_1.Reference
+import GrassmannianYangyang.Library.Measures.Reference
 
 @[expose] public noncomputable section
 

@@ -9,7 +9,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 import GrassmannianEquidistribution.MeasureTheory.Measure.Parametric
-import GrassmannianEquidistribution.Paper.Section02.Lemma_2_1.RadialFlow
+import GrassmannianYangyang.Library.Measures.RadialFlow
 
 @[expose] public noncomputable section
 
