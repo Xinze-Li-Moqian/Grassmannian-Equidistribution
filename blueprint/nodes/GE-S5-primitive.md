@@ -1,7 +1,7 @@
 ---
 id: GE-S5-primitive
 kind: step
-status: formalized
+status: accepted
 source: "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/05-selection.tex:218-224"
 package: special
 statement_inputs: [GE-D1-sym, GE-D1-orbit, GE-D1-base, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-reverse, GE-D1-liouville]
