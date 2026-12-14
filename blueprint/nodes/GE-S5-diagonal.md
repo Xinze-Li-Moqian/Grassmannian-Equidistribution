@@ -1,7 +1,7 @@
 ---
 id: GE-S5-diagonal
 kind: step
-status: formalized
+status: accepted
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:179-193"
 package: selection
 statement_inputs: [GE-D4-L, GE-D4-push, GE-D1-area, GE-D1-sym, GE-D4-curve, GE-D2-radial, GE-D4-current, GE-D4-intersection, GE-D4-length, GE-D1-metric, GE-D1-region, GE-D1-orbit, GE-D1-flow, GE-D1-sphere, GE-D1-base, GE-D1-reverse]
@@ -94,3 +94,4 @@ Frozen target `GrassmannianYangyang.diagonalSelection` in `GrassmannianYangyang.
 - 2026-12-13 | reviewer: ctx_9443b6a176cf | scope: statement | verdict: pass | campaign/reviews/selection-final8-statement-v1.md
 - 2026-12-13 | reviewer: ctx_4a8fd70c09f9 | scope: expansion | verdict: fail | campaign/reviews/selection-expansion-v4.md
 - 2026-12-13 | reviewer: ctx_7bce2a557c92 | scope: expansion | verdict: pass | campaign/reviews/selection-expansion-v5.md
+- 2026-12-14 | reviewer: ctx_8b173712bce9 | scope: acceptance | verdict: pass | campaign/reviews/lead1-diagonal-acceptance-v1.md
