@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.universalCoverMinimization
 lean_module: GrassmannianYangyang.Frozen.Paper.UniversalCoverMinimization
 lean_fingerprint: n1:00000000fa6baae9
+provider_target: GrassmannianYangyang.Provider.universalCoverMinimization
+provider_module: GrassmannianYangyang.Provider.Paper.UniversalCoverMinimization
+layer: paper
 ---
 
 # GE-S4-min: Global minimization on the universal cover
@@ -55,6 +58,8 @@ Justification: Take the complete geodesic $\gamma:\mathbb R\to X$, the assumptio
 ## Lean correspondence
 
 Candidate `GrassmannianYangyang.universalCoverMinimization` uses a simply connected Riemannian covering with the lifted metric specified by the local-isometry condition. Surjectivity and injectivity of the lifted exponential give exactly one radial geodesic segment between each pair of points, and the distance–norm identity makes that segment minimizing. The last clause gives the distance equality for every complete unit-speed geodesic.
+
+The provider candidate `GrassmannianYangyang.Provider.universalCoverMinimization` assembles the reviewed four steps from the strict library and the pinned Tau Ceti geodesic API. The frozen module can be linked after the coordinator checks the candidate.
 
 Strict library implementations of the exponential and distance components:
 
