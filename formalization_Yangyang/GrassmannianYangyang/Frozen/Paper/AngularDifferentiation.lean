@@ -10,6 +10,7 @@ public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
+import GrassmannianYangyang.Provider.Paper.AngularDifferentiation
 
 @[expose] public noncomputable section
 
@@ -58,6 +59,7 @@ theorem angularDifferentiation (χ : surfaceEuler B M < 0) (hg : NoConjugatePoin
       IsMarkovKernel κ ∧ (A₀).bind κ = ν ∧ (∀ᵐ x ∂A₀, ∀ᵐ z ∂κ x, p z = x)
     Transport T → IsFiniteMeasure ν → ν.map (reversal g) = ν →
       (∀ t : ℝ, ν.map (Φ t) = ν) → ν.map p = A₀ → Disintegration ν κ →
-      Tendsto (total ν T) (𝓝[>] 0) (𝓝 (energy κ)) := by sorry
+      Tendsto (total ν T) (𝓝[>] 0) (𝓝 (energy κ)) :=
+  Provider.angularDifferentiation g χ hg ν κ T
 
 end GrassmannianYangyang
