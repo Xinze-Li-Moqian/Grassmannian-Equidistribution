@@ -51,14 +51,14 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Calculus.PeriodicImplicit": {
-   "commit": null,
+   "commit": "42e9113fb0cd00226510f6f35b6c04997337a829",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-006",
    "lines": 70,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:19:42+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Calculus.PeriodicMinimum": {
    "commit": null,
