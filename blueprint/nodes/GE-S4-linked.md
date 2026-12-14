@@ -34,24 +34,21 @@ See [GE-D4-intersection](GE-D4-intersection.md), [GE-D1-region](GE-D1-region.md)
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:91–102).
+Outline. Minimization and uniqueness of initial data make a meeting unique and transverse. Compactify the arcs and use Jordan separation to relate that meeting to alternation on the ideal circle. This expands paper/sections/04-currents.tex:91–102.
 
-~~~tex
-Two distinct lifted $g$-lines meet at most once, by uniqueness of
-segments, and a meeting is transverse by uniqueness of initial data.
-Intersecting lines have no common ideal endpoint. Otherwise the two
-rays from their intersection to that endpoint would be at bounded
-Hausdorff distance by tracking, hence at bounded distance at equal
-times by minimization and the triangle inequality. But by Green's
-divergence theorem \cite{Green1954}, in the uniform form of
-\cite[Proposition~A.1]{MR}, distinct rays from a point diverge.
-Here we may pass to the orientation cover. Each line extends to a simple
-arc in the closed disk. A crossing changes the side of the other
-arc, and there can be no second crossing. The lines therefore cross
-exactly when their endpoints alternate.
-~~~
+### Step 1: Prove crossing uniqueness and transversality
 
-Use [GE-S4-diverge](GE-S4-diverge.md), [GE-S4-min](GE-S4-min.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:91-102.
+Justification: Lift the unit-speed flow lines to geodesics in the pulled-back metric by the local Riemannian isometry of the projection. [GE-S4-min](GE-S4-min.md) gives distance equal to elapsed absolute time along either line. Each is therefore injective. If they met at two different points, orient the subsegments in the same direction between these points. Both lengths are their common endpoint distance. The two velocity vectors multiplied by that distance have the same image under the lifted exponential at the first point. The exponential is injective by GE-S4-min, so the unit directions at the first point coincide. Uniqueness of the geodesic initial-value problem would then identify the two complete line ranges, contrary to the assumption. Hence there is at most one crossing point and at most one pair of crossing parameters. At any meeting coincident or opposite unit directions would likewise identify the ranges, so the meeting is transverse. The differential of the local Riemannian covering is invertible, so comparison of the projected unit vectors and their reversals detects the same transversality.
+
+### Step 2: Extend both lines to simple disk arcs
+
+Justification: Each supplied endpoint coefficient pair is the monic quadratic whose roots are its two distinct unit circle values. The two given complex limits with those coefficients are exactly these roots. Compactify the real parameter by adjoining the two ends, for example by first identifying it with the interior of a closed interval. The prescribed limits give a continuous extension and injectivity in the interior follows from Step 1. The endpoints are distinct on the boundary and disjoint from the open-disk image, so each extended path is a simple arc. If the lines meet, [GE-S4-diverge](GE-S4-diverge.md) makes their endpoint sets disjoint.
+
+### Step 3: Compare crossing parity with alternation
+
+Justification: Join the first extended arc to one of the two closed circle subarcs between its endpoints. The union is a Jordan curve. The bounded and unbounded components of its complement have this curve as their common frontier, by the planar Jordan separation theorem in `TauCeti.Analysis.Complex.PlaneSeparation.JordanCurve`. Near an interior point of the chosen circle subarc, the inward side of the circle is on the bounded side of the Jordan curve: the outward side leads to infinity, and the two local sides of the arc are in different components. Near the complementary circle subarc the disk is on the unbounded side, since a neighborhood there avoids the curve and meets the exterior. Thus alternating endpoints put the two ends of the second arc on opposite sides. A connected path between these sides has a meeting with the Jordan curve. In the open disk that meeting lies on the first line.
+
+Conversely, at a transverse meeting the second path locally changes sides of the first arc in a smooth chart of the universal cover. This local side change is topological and is preserved by the disk homeomorphism. Both Jordan components meet each neighborhood of the crossing, so these two local sides are the two global components. By Step 1 there is no other meeting. By Step 2 the ideal ends of the second path avoid the first ideal ends. They must therefore lie on opposite boundary subarcs. On unit-circle points this is exactly the negative product of determinants in the frozen linked predicate, because the two subarcs lie on opposite sides of the chord of the first pair. This proves the equivalence and the stated crossing conclusions.
 
 ## Lean correspondence
 
