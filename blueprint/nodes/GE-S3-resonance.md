@@ -60,11 +60,11 @@ Use [GE-S3-iterate](GE-S3-iterate.md) for this implication. The detailed argumen
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+`periodic_zero_graph` assumes global periodicity and gives differentiability. Here periodicity holds on the strip and the graph must be smooth and unique. Adapt the radial arguments of `fixed_point_in_band` and `profile_has_twist` to the signed lifted angle in area coordinates.
 
-- Import `GrassmannianEquidistribution.periodic_zero_graph` from `formalization/GrassmannianEquidistribution/Analysis/Calculus/PeriodicImplicit.lean:42` at `836d63c`.
-- Import `GrassmannianEquidistribution.Elliptic.fixed_point_in_band` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Graph.lean:41` at `836d63c`.
-- Import `GrassmannianEquidistribution.Elliptic.profile_has_twist` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Resonance.lean:71` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.periodic_zero_graph` from `formalization/GrassmannianEquidistribution/Analysis/Calculus/PeriodicImplicit.lean:42` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Elliptic.fixed_point_in_band` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Graph.lean:41` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Elliptic.profile_has_twist` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Resonance.lean:71` at `836d63c`.
 
 ## Open issues
 
