@@ -36,29 +36,23 @@ See [GE-D2-jet](GE-D2-jet.md).
 
 ## Proof
 
-Outline. Bound the fourth derivative on a closed disk and apply Taylor to E and DE. On a fixed w-annulus, √q E(w/√q) and its derivative DE(w/√q) are bounded by Cq^(−3/2). Divide by the nonvanishing model output before taking the local argument near 1. The argument and squared-radius maps have bounded first and second derivatives there on compact sets, giving the same C¹ order.
+Outline. Rescale the Cartesian error before lifting the angular coordinate (paper/sections/02-preliminaries.tex:183–197). Adapt `Elliptic.rescaled_twist` with twist coefficient b/2 and strengthen the qualitative `scaled_tangent_error` estimate by using a bounded fourth derivative.
 
-Reference argument (paper/sections/02-preliminaries.tex:183–197).
+### Step 1: Get quantitative bounds from the vanishing jet
 
-~~~tex
-In area coordinates centered at the fixed point the cubic Birkhoff
-normal form \cite[(3)--(4)]{Contreras} reads
-\[
- \Phi(z)=e^{i(\alpha+b|z|^2/2)}z+E(z),\qquad
- b\ne0,\qquad E(z)=O(|z|^4),\quad DE(z)=O(|z|^3).
-\]
-For a large positive integer $q$ write $z=\sqrt{2s/q}\,e^{i\theta}$.
-On a fixed compact interval of positive $s$, choose the angular lift
-close to $\theta+\alpha$. The map in these coordinates satisfies
-\[
- \Phi_q(\theta,s)=(\theta+\alpha+bs/q,s)+O_{C^1}(q^{-3/2}).
-\]
-Indeed, in $w=\sqrt q\,z$ the remainder $\sqrt q\,E(w/\sqrt q)$
-and its first derivatives are of this order. The polar coordinate
-change now takes place on a fixed annulus away from zero.
-~~~
+Justification: Let P(z)=exp(i(a+b‖z‖²/2))z and R=F−P. Take a closed disk about zero of positive radius inside D. The continuous fourth derivative of R is bounded there by M. Along the segment from zero to z integrate successively using vanishing derivatives through order three at zero. This gives ‖DR(z)‖≤M‖z‖³/6 and ‖R(z)‖≤M‖z‖⁴/24. Both are real derivative estimates.
 
-The source argument is located at paper/sections/02-preliminaries.tex:183-197.
+### Step 2: Work on a fixed enlarged annulus
+
+Justification: Fix 0<l≤r and enlarge [l,r] to [l/2,2r]. For p=(θ,s) write w=√(2s) exp(iθ). The norm of w is bounded above and away from zero and its first derivatives are uniformly bounded for all θ. For q large and positive w/√q lies strictly in the disk. In √q F(w/√q)=Z+E the model is Z=exp(i(a+bs/q))w and the error E=√q R(w/√q). Its derivative in p is DR(w/√q)Dw. Thus ‖E‖+‖DE‖≤C₀ q^(−3/2). Both Z and 1/Z have bounded values and first derivatives uniformly in q and p.
+
+### Step 3: Choose one smooth branch of the correction
+
+Justification: Set d=E/Z. By the product rule its value and first derivative satisfy the same order estimate. Increase the lower threshold on q so |d|<1/2. Then 1+d is in the right half-plane, with smooth principal logarithm. For l/2<s<2r put G(p)=(θ+a+bs/q+Im log(1+d), s|1+d|²) and extend arbitrarily outside this open strip. The second coordinate is positive and the polar identity for 1+d gives chart_q(G(p))=F(chart_q(p)). Smoothness holds on a neighborhood of every target point, including the endpoints of [l,r]. For large q the sum of |b|r/q and the uniform logarithmic correction is less than π.
+
+### Step 4: Bound both parts of the lifted error
+
+Justification: On the disk |d|≤1/2 the functions Im log(1+d) and |1+d|²−1 vanish at zero and have uniformly bounded real derivatives. Their values are bounded by a constant times |d| and their derivatives in p by a constant times ‖Dd‖. Multiplying the second by s costs at most another fixed factor by the product rule. Enlarge one positive constant to control the sum of the plane and operator norms by C/(q√q). The estimates and threshold are uniform in θ and s, and the construction includes l=r.
 
 ## Lean correspondence
 
