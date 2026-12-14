@@ -5181,5 +5181,172 @@
     "external_inputs": [],
     "distance": "bridge needed",
     "gap": "Specialize the abstract projection and use that reversal fixes the base point."
+  },
+  {
+    "node": "GE-C1.2",
+    "package": "closing",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.corollary12_of_main",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Proof.lean",
+        "line": 65,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.closing_of_individual",
+        "file": "formalization/ExternalInputs/DensityApplications.lean",
+        "line": 103,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Reduction",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.abbondandoloMajer",
+        "node": "GE-X-abbondandoloMajer"
+      },
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSingularSupport",
+        "node": "GE-T2.8"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.contreras",
+        "node": "GE-T2.11"
+      },
+      {
+        "declaration": "ExternalInputs.contrerasOliveira",
+        "node": "GE-X-contrerasOliveira"
+      },
+      {
+        "declaration": "ExternalInputs.liStaffa",
+        "node": "GE-X-liStaffa"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      },
+      {
+        "declaration": "ExternalInputs.morseIndex",
+        "node": "GE-X-morseIndex"
+      },
+      {
+        "declaration": "ExternalInputs.strohmaierWitten",
+        "node": "GE-T2.10"
+      },
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      },
+      {
+        "declaration": "ExternalInputs.whitneyApproximation",
+        "node": "GE-X-whitneyApproximation"
+      },
+      {
+        "declaration": "ExternalInputs.whitneyEmbedding",
+        "node": "GE-X-whitneyEmbedding"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "The closing deduction from the main theorem is strict. The instantiated application still requires the individual interior conclusion."
+  },
+  {
+    "node": "GE-S1-approx",
+    "package": "closing",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.exists_normalization",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Rescaling.lean",
+        "line": 31,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.dense_periodic_rescale",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Rescaling.lean",
+        "line": 51,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.closing_of_dense_periodic_metrics",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Proof.lean",
+        "line": 29,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Retain the intermediate approximating periodic vectors before the proof moves them to the fixed vector."
+  },
+  {
+    "node": "GE-S1-directions",
+    "package": "closing",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.dense_periodic_of_dense_lines",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Directions.lean",
+        "line": 36,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.periodic_directions_of_grassmannian",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Surfaces.lean",
+        "line": 72,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Restrict to the specified union of lifts and use reversal for the missing sign."
+  },
+  {
+    "node": "GE-S1-jet",
+    "package": "closing",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.exists_smooth_tangent_motion",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Diffeomorph/TangentMotion.lean",
+        "line": 61,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "The parameterized motion realizes nearby vectors. Expose the common compact chart support from the construction."
+  },
+  {
+    "node": "GE-S1-pullback",
+    "package": "closing",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.return_pullback",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Pullback.lean",
+        "line": 47,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.close_at_fixed_metric",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Pullback.lean",
+        "line": 68,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Pull back the metric and periodic vector together, retaining the given period and smooth convergence."
   }
 ]
