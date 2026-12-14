@@ -4196,5 +4196,161 @@
     ],
     "distance": "bridge needed",
     "gap": "Read the recurrent marks in the straightened chart. Preserve transverse arcs rather than only their germ-uniqueness consequence."
+  },
+  {
+    "node": "GE-L3-local",
+    "package": "cycles",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Elliptic.hyperbolic_cycles",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Proof.lean",
+        "line": 89,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Elliptic.small_cycle",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Proof.lean",
+        "line": 25,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Convert the specified normal form to flat third jet in symplectic coordinates. The local theorem already controls the entire cycle."
+  },
+  {
+    "node": "GE-S3-action",
+    "package": "cycles",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Elliptic.disk_primitive",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Calculus/AreaPrimitive.lean",
+        "line": 51,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Elliptic.action_iterate",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/Iteration/Action.lean",
+        "line": 28,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Elliptic.action_derivative",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Action.lean",
+        "line": 40,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Integrate the derivative of the periodic primitive and convert the squared-radius difference to the scaled action variable."
+  },
+  {
+    "node": "GE-S3-iterate",
+    "package": "cycles",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Elliptic.twist_estimate",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/Iteration/TwistEstimate.lean",
+        "line": 52,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.uniform_iteration",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/Iteration/Uniform.lean",
+        "line": 20,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The library controls all prefixes qualitatively. The stated q to the power −1/2 rate requires a quantitative recurrence."
+  },
+  {
+    "node": "GE-S3-resonance",
+    "package": "cycles",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.periodic_zero_graph",
+        "file": "formalization/GrassmannianEquidistribution/Analysis/Calculus/PeriodicImplicit.lean",
+        "line": 42,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Elliptic.fixed_point_in_band",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Graph.lean",
+        "line": 41,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Elliptic.profile_has_twist",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Resonance.lean",
+        "line": 71,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "The differentiable graph on a limiting phase band needs smoothness, uniqueness and the specified integer choice for each large q."
+  },
+  {
+    "node": "GE-S3-scale",
+    "package": "cycles",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.scaled_tangent_error",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/Iteration/Rescaling.lean",
+        "line": 48,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Elliptic.rescaled_twist",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/Iteration/Twist.lean",
+        "line": 64,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "A flat third jet yields a small remainder but does not supply the explicit q to the power −3/2 C¹ rate."
+  },
+  {
+    "node": "GE-S3-trace",
+    "package": "cycles",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Elliptic.crossing_identity",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Crossing.lean",
+        "line": 47,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Elliptic.action_minimum",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Action.lean",
+        "line": 51,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Elliptic.derivative_hyperbolic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Crossing.lean",
+        "line": 28,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Elliptic.small_cycle",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Proof.lean",
+        "line": 25,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Convert the determinant sign to trace greater than two and replace the subsequence argument by the uniform large-q band."
   }
 ]
