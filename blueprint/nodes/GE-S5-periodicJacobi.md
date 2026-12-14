@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.periodicJacobi
 lean_module: GrassmannianYangyang.Frozen.Paper.PeriodicJacobi
 lean_fingerprint: n1:00000000372e1e97
+provider_target: GrassmannianYangyang.Provider.periodicJacobi
+provider_module: GrassmannianYangyang.Provider.Paper.PeriodicJacobi
+layer: paper
 ---
 
 # GE-S5-periodicJacobi: Fixed marked return data give a periodic normal Jacobi field
@@ -50,6 +53,10 @@ Justification: At T the normal is σN(0) for a sign σ because both base point a
 ## Lean correspondence
 
 Suggested target `periodicJacobi`. Quantify N as a dependent function and require smoothness of its tangent-bundle lift. Use `deriv` twice on y and explicitly retain the twisted identities on ℝ. The vector-field conclusion follows by the product rule.
+
+Provider `GrassmannianYangyang.Provider.periodicJacobi` is proved with zero `sorry` across two modules under `GrassmannianYangyang/Provider/Paper/`:
+- `PeriodicJacobi/NormalSliceFixed.lean` (`GrassmannianYangyang.Provider.PeriodicJacobi.exists_fixed_normal_data`): constructs a smooth regular surface flow box via the orientation double cover, conjugates the normal-slice return map of `GrassmannianYangyang.externalSymplecticReturn` (`GE-X-symplecticReturn`) to the flow-box Poincaré map, and transports a nonzero real fixed vector from `HasMultiplier` at `1` to a nonzero fixed normal initial-data pair `w₀`.
+- `PeriodicJacobi.lean` (`GrassmannianYangyang.Provider.periodicJacobi`): constructs the parallel unit normal frame `N` and its holonomy sign `σ ∈ {-1, 1}` via `parallel_tangent_frame`, solves for the global normal Jacobi field `J` along `c` with initial data `w₀` via `IsGeodesicCurveOn.exists_isJacobiFieldOn`, projects `y(t) = ⟨J(t), N(t)⟩` to obtain `C^∞` regularity and the scalar Jacobi equation `y'' + (scalarCurvature / 2) y = 0`, and deduces twisted periodicity of `y` and `deriv y` from Jacobi uniqueness (`IsJacobiFieldOn.eq_of_eq_of_alongCurveWithin_eq`) and the return identity.
 
 ## Open issues
 
