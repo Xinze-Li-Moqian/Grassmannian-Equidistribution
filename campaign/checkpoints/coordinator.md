@@ -266,3 +266,16 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - Claude hold now covers: S3-descend, T1.3, S6-C, S5-current, P4.3. A decision request (msg_ff9372) went to the relay, together with the question of what the leads do next. Leads 2, 5 and 7 are standing by.
 - GE-S4-crofton accepted at da808229d (a289), with an antigravity review of the node and main provider and a codex review of the helpers. daaa9f67a only published the reports: the gate failed there because of my malformed review line. Correction sent. a218 closed (GE-S5-log was already done at 101c00bdd).
 - HOLD list +GE-S5-log (Lead 6): now 6 nodes.
+
+## 2026-12-14 ~14:55 UTC
+- msg_afaf9096cd37 (rec 2782a6a38): dynamics lead closed out (1a0854a2e) and released (ctx_3fd9255d05fb, d6eac4613). Lead 7 kept.
+  Claude reviews only for mixed or constitutional nodes; Codex-only nodes go to Antigravity. Lead 4 owns GE-S6-GB (port TauCeti PR #56495; no pin bump).
+- node_authors fix (claims no longer count as authorship) is pending in the skill. GE-S6-C (Lead 7) and GE-P4.3 (Lead 5) wait for it.
+  GE-P4.3: Lead 5 says all committed content is Antigravity; the Codex attribution comes only from orchestrator drafts.
+- msg_6958462ff480: Claude reviews run on the other account, 7ed83c70 (68% weekly). Running: GE-T1.3 ctx_1748d69be424 (Lead 2),
+  GE-S5-log ctx_b8539e93bca6 (Lead 6); GE-S5-current (Lead 4) and GE-S5-uniform told to launch.
+- GE-S3-descend accepted e9c006fae (conditional on 8 stubs; a292).
+- msg_1a1cb566335c (rec 9c38100fb): Lead 7 targets GE-C1.2. Helpers S1-directions/approx/jet/pullback are in statement review (ctx_f507c956cec4,
+  e2582c8e8) and are unparked; intake freezes them and notifies Lead 7. GE-C1.2 += GE-S3-baire (268197b76). PENDING: reply to msg_1a1cb566335c when
+  Lead 7 claims its first node.
+- msg_30c424f9aa60 (rec eef705ad5): orchestrator sketches external nodes; brief 5e7886931. PENDING: forward its first-pass list to the owner (reply msg_30c424f9aa60).
