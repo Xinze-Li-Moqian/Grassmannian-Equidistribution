@@ -1,7 +1,7 @@
 ---
 id: GE-S4-disk
 kind: step
-status: statement-frozen
+status: formalized
 source: none
 package: currents
 statement_inputs: []

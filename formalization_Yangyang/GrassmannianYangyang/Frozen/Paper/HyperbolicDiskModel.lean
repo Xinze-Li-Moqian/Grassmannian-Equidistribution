@@ -7,6 +7,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.LeviCivita
 public import TauCeti.Geometry.Manifold.Riemannian.Distance
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Sectional.Basic
+import GrassmannianYangyang.Provider.Paper.HyperbolicDiskModel
 
 public noncomputable section
 
@@ -33,6 +34,6 @@ theorem hyperbolicDiskModel
       let w : ℂ := (e y).val
       Manifold.riemannianEDist 𝓘(ℝ, B) x y =
         ENNReal.ofReal (2 * Real.arsinh (‖z - w‖ / Real.sqrt ((1 - ‖z‖ ^ 2) * (1 - ‖w‖ ^ 2)))) :=
-  by sorry
+  Provider.hyperbolicDiskModel hK
 
 end GrassmannianYangyang
