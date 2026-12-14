@@ -1208,7 +1208,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Linearization": {
-   "commit": null,
+   "commit": "4e8054ef3a2c3a89cd4ab635380147620d23afea",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.StableManifold.OrbitEquation"
    ],
@@ -1216,8 +1216,8 @@
    "holder": "Statement lead",
    "id": "MIG-107",
    "lines": 96,
-   "since": "2026-12-14T16:54:18+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:54:33+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.LocalBranch": {
    "commit": null,
@@ -1414,11 +1414,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.VectorBundle.Section.AnalyticApproximation"
    ],
    "depth": 2,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-108",
    "lines": 62,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:54:28+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.Conformal": {
    "commit": null,
