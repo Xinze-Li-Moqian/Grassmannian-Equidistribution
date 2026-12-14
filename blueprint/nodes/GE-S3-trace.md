@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · paper/sections/02-preliminaries.tex:233-246"
 package: cycles
 statement_inputs: [GE-D2-return]
-proof_inputs: [GE-S3-action]
+proof_inputs: [GE-S3-scale, GE-S3-iterate, GE-S3-resonance, GE-S3-action]
 owner: unassigned
 interface_version: 1
 difficulty: hard
