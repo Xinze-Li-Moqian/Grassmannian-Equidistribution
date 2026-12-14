@@ -1,9 +1,23 @@
 module
 
-public import GrassmannianYangyang.Frozen.Paper.UniformLengthConvergence
-public import GrassmannianYangyang.Frozen.Paper.ConformalLogComparison
-public import GrassmannianYangyang.Frozen.Paper.ClassMinimizer
-public import GrassmannianYangyang.Frozen.Paper.Crofton
+public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
+public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
+public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
+public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+public import GrassmannianYangyang.Frozen.Paper.ClosedCurveCurrent
+public import GrassmannianYangyang.Frozen.Paper.ConformalFamily
+public import GrassmannianYangyang.Frozen.Paper.CurrentLength
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.SpecialFunctions.Arsinh
+public import Mathlib.Geometry.Manifold.Riemannian.PathELength
+public import Mathlib.Topology.UniformSpace.UniformConvergence
+public import TauCeti.AlgebraicTopology.UniversalCover.Action
+public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
+public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Frozen.Paper.ConformalLogComparison
+import GrassmannianYangyang.Frozen.Paper.ClassMinimizer
+import GrassmannianYangyang.Frozen.Paper.Crofton
 import Mathlib.Analysis.Calculus.MeanValue
 
 /-!
@@ -197,7 +211,7 @@ theorem uniformLengthConvergence
     [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
     [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
     (g hAux : SmoothMetric B M) (o : M)
-    (hg : g ∈ interior {k : SmoothMetric B M | NoConjugatePoints k})
+    (_hg : g ∈ interior {k : SmoothMetric B M | NoConjugatePoints k})
     {m : ℕ} [NeZero m] (f : Fin m → C^∞⟮𝓘(ℝ, B), M; 𝓘(ℝ), ℝ⟯)
     (_h1 : ∃ i : Fin m, ∀ x : M, f i x = 1) (R : ℝ) (hR : (0 : ℝ) < R)
     (hBall : ∀ t : EuclideanSpace ℝ (Fin m),
