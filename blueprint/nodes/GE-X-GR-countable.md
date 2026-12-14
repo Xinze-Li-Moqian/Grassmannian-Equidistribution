@@ -4,7 +4,7 @@ kind: theorem
 status: statement-specified
 source: "Gelfert–Ruggiero, Lemma 3.7 and Corollary 3.8, p. 10, arXiv:1703.07455v2"
 package: literature
-statement_inputs: []
+statement_inputs: [GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D4-chi]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalGRCountable
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalGRCountable
 ---
 
 # GE-X-GR-countable: Gelfert–Ruggiero, Lemma 3.7 and Corollary 3.8, p. 10
@@ -36,14 +38,15 @@ The quotation normalizes mathematical typography and line breaks. Checked PDF SH
 
 ## Proof
 
-Outline. External literature obligation. Verify the quoted scope before registration.
+External literature input. The owner checked the quoted statements in msg_1e7fc15f972a.
 
 ## Lean correspondence
 
-No registered signature yet.
+`GrassmannianYangyang.externalGRCountable` exports the countability conclusion of Corollary 3.8 used by GE-S6-null. It uses the disk covering, lifted path distance and no-focal hypothesis of GE-S6-quotient. For each lifted geodesic take the entire family of images of its bi-asymptotic unit geodesics. A uniform distance bound for all real times allows arbitrary fixed phase shifts. Taking images identifies all parametrizations of a single line. A nontrivial maximal strip contains at least two distinct lines. The family is counted upstairs before taking deck orbits. The statement makes no Liouville nullity claim.
 
 ## Open issues
 
-Pending citation check before freeze.
+
 
 ## Review log
+- 2026-12-14 | reviewer: owner | scope: statement | verdict: pass | msg_1e7fc15f972a (owner citation check)
