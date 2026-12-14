@@ -198,11 +198,11 @@
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Basic"
    ],
    "depth": 3,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-118",
    "lines": 85,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:56:13+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.ChangeOfVariables": {
    "commit": null,
@@ -2936,7 +2936,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Topology.TwoSheeted": {
-   "commit": null,
+   "commit": "761d334f5cb6822c6a563301e8b98d656870db60",
    "deps": [
     "GrassmannianEquidistribution.MeasureTheory.Measure.TwoSheeted"
    ],
@@ -2944,8 +2944,8 @@
    "holder": "Lead 6",
    "id": "MIG-117",
    "lines": 49,
-   "since": "2026-12-14T16:56:03+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:56:31+00:00",
+   "state": "ported"
   }
  }
 }
