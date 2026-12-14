@@ -2360,7 +2360,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Fourier.Transport": {
-   "commit": null,
+   "commit": "d2b4fb8a34459acc8dfc28689b8cb14d2db5e225",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Fourier.Projection"
    ],
@@ -2368,8 +2368,8 @@
    "holder": "Statement lead",
    "id": "MIG-236",
    "lines": 81,
-   "since": "2026-12-14T17:20:37+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:20:58+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric": {
    "commit": "744a83857ec160684a5b94ffeac252bed42c76e8",
@@ -2852,11 +2852,11 @@
     "GrassmannianEquidistribution.Paper.Section02.Lemma_2_7.Abel"
    ],
    "depth": 12,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-237",
    "lines": 78,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:20:57+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_4.Multipliers": {
    "commit": "5ee4804c7eb13a865dc297d429d31b7aceef41e4",
