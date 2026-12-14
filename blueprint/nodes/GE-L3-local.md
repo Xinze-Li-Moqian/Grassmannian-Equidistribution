@@ -116,10 +116,10 @@ Apply the signed primitive argument to produce a cycle in a shrinking annulus. T
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+The uniform radius estimate for every sufficiently large q and the strict signed trace bound replace the limiting phase argument and the multiplier conclusion. Pass to the absolute trace in the frozen target.
 
-- Import `GrassmannianEquidistribution.Elliptic.hyperbolic_cycles` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Proof.lean:89` at `836d63c`.
-- Import `GrassmannianEquidistribution.Elliptic.small_cycle` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Proof.lean:25` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Elliptic.hyperbolic_cycles` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Proof.lean:89` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Elliptic.small_cycle` from `formalization/GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Proof.lean:25` at `836d63c`.
 
 ## Open issues
 
