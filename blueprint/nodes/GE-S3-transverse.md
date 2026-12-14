@@ -62,10 +62,10 @@ Use [GE-S3-stable](GE-S3-stable.md) for this implication. The detailed argument 
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
+Adapt `frequent_marks` to trap a whole reversed branch germ at one late visit. `constant_at_transverse` concludes constancy. Here retain the transverse velocities and construct C¹ arcs at the individual marks.
 
-- Import `GrassmannianEquidistribution.FlowCoordinates.frequent_marks` from `formalization/GrassmannianEquidistribution/Dynamics/Flow/HomoclinicReturns.lean:43` at `836d63c`.
-- Import `GrassmannianEquidistribution.constant_at_transverse` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Transverse.lean:23` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.FlowCoordinates.frequent_marks` from `formalization/GrassmannianEquidistribution/Dynamics/Flow/HomoclinicReturns.lean:43` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.constant_at_transverse` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Transverse.lean:23` at `836d63c`.
 
 ## Open issues
 
