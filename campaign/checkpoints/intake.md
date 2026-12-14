@@ -116,7 +116,9 @@
 - Processed `msg_019a9663f1a6` (`fourier` statement candidate `GE-D2-mode` at `09a8148d1fa4`; `check-receipt` `2/2 ok`): logged for digest.
 - Processed `msg_f918cd8bed42` (`selection` lead `ctx_b40b550fd859` child Run `run_d26569f797bd`, 2 standing prepare workers, `selection-expansion-v1` launched under `ctx_390dd4e43afb`): logged for digest.
 - Processed `msg_a411a505d0d2` (`density-statement-v1` 7/7 PASS, `ctx_630f15fb4d26`, `42e3c8bed764`): `check-receipt` `14/14 ok`, `shasum -a 256` verified (`f13ba9d5...`), `freeze-due --apply` hit `advance-due.lock` (report/verdicts uncommitted); queued #5 and forwarded to coordinator and review assistant.
-- Processed `msg_3e8ee0027fed` (`selection interface_change` for `GE-S5-normalize, GE-S5-continue, GE-P5.3`): `check-receipt` `2/2 ok` on worker reports at `f2aac94ad656`; queued #7 and forwarded to coordinator.
+- Processed `msg_3e8ee0027fed` (`selection interface_change` for `GE-S5-normalize, GE-S5-continue, GE-P5.3`): `check-receipt` `2/2 ok` on worker reports at `f2aac94ad656`; queued #8 and forwarded to coordinator.
+- Processed `msg_ced623e07e46` (owner decision: run `advance-due --apply` on reviewer `final_result` & statement/acceptance PASS): `advance-due --apply` blocked by `campaign/advance-due.lock` (PID 14117 `freeze-due --apply`); dry run showed 5 density nodes due; replied to owner (`msg_24136b6d91d9`).
+- Processed `msg_88cfb3e3a4e3` (`currents-mass-minimization-statement-v1` PASS x2 for `GE-D4-mass, GE-S4-min` at `497b03cd36c8`): `check-receipt` `6/0/2` + both `.lake/logs/` verified, `shasum -a 256` verified (`b9fd7c39...`); queued #6 and forwarded to coordinator and review assistant.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
