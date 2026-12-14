@@ -40,34 +40,57 @@ See [GE-D1-liouville](GE-D1-liouville.md).
 
 ## Proof
 
-Outline. Let E be the last shadow endpoint and τ the supplied period. Since r₀=0 and |rⱼ₊₁−rⱼ|<δ, the k intervals are disjoint with total internal gap ≤(k−1)(T+δ), and |E−τ|≤T+(2k−1)δ. Compare integrals first on [0,E], then on [0,τ], allowing E>τ by periodic extension. Dividing by kL and correcting the normalization costs at most (T+δ)‖f‖∞/L for the latter correction since |τ−kL|≤k(T+δ). The total error relative to the selected block mean is ≤ω_f(δ)+4(T+δ)‖f‖∞/L, independently of k.
+Outline. Check the exact stable relation for the given quotient. Apply periodic specification to an equal-weight list, controlling the end of the last traced interval separately from the period (paper/sections/06-conclusion.tex:62–71, 79–98).
 
-Reference argument (paper/sections/06-conclusion.tex:79–98).
+### Step 1: Set up the lifted metric and forward levels
 
-~~~tex
-By \cite[Section~6.1, Corollary~6.4]{GR} the quotient has periodic
-specification. We explain why this gives approximation of the image
-of $m_g$ by single periodic probabilities. Fix finitely many
-continuous tests, a shadowing tolerance $\delta$ and a corresponding
-transition time $T>\delta$. By invariance the desired integrals
-are the mean of the vectors of time averages over intervals of
-length $L$, with initial point distributed according to the image
-of $m_g$. Approximate this mean by an equally weighted average of
-$k\ge3$ such vectors, using compactness and rational approximation
-of finite convex weights, with repetitions allowed.
+Justification: Give the open disk the smooth structure and metric pulled back by the covering charts of $p$. No smoothness of $p$ in the original Euclidean coordinates is assumed. This is the simply connected universal cover. Its length distance is the displayed $d$ on disk points, because piecewise smoothness of order one can be checked after projection and lengths agree. Paths on the compact interval extend constantly outside it. Lifts are complete unit geodesics by local isometry and unique path lifting. Completeness follows by lifting complete base geodesics.
 
-Apply specification with $k$ blocks of length $L+T$ starting at zero.
-The shadowing intervals have length $L$, successive gaps are
-$T\pm\delta$, and the period differs from $k(L+T)$ by at most
-$k\delta$. The final endpoint can therefore differ from the period
-by at most $T+2k\delta$. For each test, the error in replacing the
-finite average by the periodic average is bounded by its modulus of
-continuity at $\delta$ plus $O((T+\delta)/L)$ times its uniform
-norm, independently of $k$. Taking $\delta$ small and then $L$ large
-gives the claimed weak approximation.
-~~~
+In polar coordinates about any point the metric is $dr^2+A(r,θ)^2dθ^2$ by the Gauss lemma, with $A$ the normal Jacobi scalar of initial data $(0,1)$. The no-focal hypothesis gives $A>0$ and $A'>0$ for $r>0$, so the exponential has no singularity. Its pullback metric on the tangent plane is complete since length bounds radial change and closed bounded radial disks are compact. Thus the exponential is a covering (lift short radial paths in a normal ball by completeness to produce inverse sheets), hence a diffeomorphism by simple connectivity. In particular every lifted line minimizes, and distance from a point is convex on geodesics by the polar tangential Hessian $A'/A$ and the absolute-value formula through the center.
 
-Use [GE-S6-quotient](GE-S6-quotient.md), [GE-S6-lift](GE-S6-lift.md), [GE-S2-liouville](GE-S2-liouville.md), [GE-S6-convex](GE-S6-convex.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:79-98.
+For a lifted line $c$ set $B_c(x)=\lim_{T→∞}(d(x,c(T))-T)$, a finite decreasing limit by the triangle inequality and $d(c(0),c(T))=T$. It is 1-Lipschitz and $B_c(c(u))=-u$. The source stable condition is $B_c(b(u))=-u$ for every real $u$.
+
+### Step 2: Show that a stable lift stays forward bounded
+
+Justification: Suppose $b$ satisfies this condition. The convex functions $u↦d(b(u),c(T))-T$ converge pointwise to $-u$. Their derivatives at zero converge to $-1$ by squeezing between the two secant slopes on $[-1,0]$ and $[0,1]$. First variation gives convergence of the initial direction from $b(0)$ toward $c(T)$ to $b'(0)$. Thus for fixed $s≥0$ the points at length $s$ along those segments converge to $b(s)$.
+
+Moving every point toward $c(T)$ by distance $s$, stopping at the center, is 1-Lipschitz. In the polar metric the radial coordinate is truncated by $r↦\max(r-s,0)$ and the angular length coefficient decreases, so path lengths cannot increase. Apply this to $b(0),c(0)$ and pass to the limit to get $d(b(s),c(s))≤d(b(0),c(0))$.
+
+For any two forward bounded-distance rays their forward levels differ by a constant. Here are details for this implication. At a fixed polar center $x$, the minimum over directions of $A(r,θ)$ tends to infinity. Indeed along any ray take the Jacobi scalar $J$ vanishing at time $-1$ with derivative one there. It stays positive for $r≥0$, and the constant Wronskian gives $(J/A)'=-J(0)/A^2$ for $r>0$. Bounded $A$ would force $J/A$ negative. Monotonicity and compactness of the direction circle make growth uniform for this center. Join the time-$T$ points of the two rays by a segment of uniformly bounded length. Its minimum radius from $x$ tends to infinity, so the polar angular variation tends to zero by the length bound divided by that minimum angular coefficient. First variation now shows that the gradients at $x$ of the two distance functions differ by a vector tending to zero. Integrate the difference along any fixed compact connecting path, using the bound twice the speed and dominated convergence. The limiting difference is independent of $x$. In particular a stable $b$ has $B_b=B_c$ by evaluation at $b(0)$.
+
+### Step 3: Exclude a second stable lift and identify the two relations
+
+Justification: If $b$ and $hb$ are stable lifts of the same marked direction relative to $c$, where $h$ is a deck transformation, Step 2 gives $B_b=B_{hb}=B_b∘h^{-1}$. Also $d(b(t),hb(t))$ is bounded for $t≥0$. Use [GE-S4-hyp](GE-S4-hyp.md) at a base point, identifying the two universal covers by the based covering equivalence. The auxiliary hyperbolic distance and $d$ are uniformly comparable by compactness of the base applied to the two tangent norms and then to lengths. Deck maps are isometries for both.
+
+If $h$ is nonidentity, its hyperbolic action translates along an axis. Indeed it preserves the pulled-back orientation, and displacements have a uniform positive lower bound for all nonidentity deck maps by lifting a finite evenly covered cover with positive Lebesgue number. In the upper half-plane the orientation-preserving isometries are real fractional linear maps (translations, positive dilations and the stabilizer rotations realize every oriented frame, which determines an isometry by geodesics). A map with an interior fixed point is excluded by freeness, and one double boundary fixed point gives a translation after conjugating that point to infinity, with arbitrarily small displacement high in the half-plane. The remaining case is $z↦λz$ with $λ>1$ after ordering the two fixed points. The displacement formula $\cosh d_{\rm hyp}(z,λz)=1+(λ-1)^2|z|^2/(2λ(\Im z)^2)$ bounds $|\Re z|/\Im z$ on $b([0,∞))$. Powers of $h$ therefore move every such point into one compact set by scaling the height into $[1,λ]$. This contradicts invariance of the continuous $B_b$ with values $-t$ there. Thus $h=1$.
+
+A source-related pair gives the project condition by using its stable witnesses at $u=0$ and their bounded distance. Conversely take project witnesses $c,b$. Apply [GE-X-GR-strip](GE-X-GR-strip.md) at $c$ with the given covering, Euler, orientation and no-focal data. Both $c$ and $b$ belong to its sectionLines. Its distance formula gives $d(b(u),c(T))=\sqrt{a^2+(T-u)^2}$ for a fixed transverse separation $a$, hence the full stable condition. For any other stable pair, move its first lift to $c$ by a common deck transformation, preserving the equations. The second lift must then be $b$ by the uniqueness just proved, so the required synchronous bound holds for every stable pair.
+
+### Step 4: Check the quotient and fix the approximation parameters
+
+Justification: For the given $q$, [GE-S6-quotient](GE-S6-quotient.md) supplies an auxiliary quotient for the very same project relation. For each $y$, take $v$ with $qv=y$. The fibre over $y$ equals the auxiliary fibre over the auxiliary image of $v$, by comparing both equivalences pointwise. Thus the interval or subsingleton premise of [GE-S6-lift](GE-S6-lift.md) holds for $q$. Its second conclusion checks the absence of stationary points used in GR Corollary 6.4. The cited specification is already specialized to this geometric quotient, so we do not invoke a general implication from a weakened definition of local product structure.
+
+Give $X$ its Borel structure and set $ν=q_*m_g$. The flow invariance field of [GE-S2-liouville](GE-S2-liouville.md) and $qΦ_t=ψ_tq$ give $(ψ_t)_*ν=ν$ by composition of continuous pushforwards. Write $A_i=∫ f_i\,dν=∫ f_i(qz)\,dm_g(z)$ and $B=1+∑_i‖f_i‖_∞$. For the requested $ε>0$ choose $δ>0$ so that distance below $δ$ makes every test vary by less than $ε/3$, by uniform continuity and finiteness. For the empty list any positive $δ$ works.
+
+Apply [GE-X-GR-spec](GE-X-GR-spec.md) to the given $ψ,q$ using Step 3 for its fibre equivalence, keeping surjectivity and the time identity. At tolerance $δ$ get transition time $T_0$. Choose $T>\max(T_0,δ)$ and then $L>0$ with $4B(T+δ)/L<ε/3$. These choices precede the number of blocks.
+
+### Step 5: Obtain a single period for all the tests
+
+Justification: Apply [GE-S6-convex](GE-S6-convex.md) to $ν$, its invariance, the list, length $L$ and tolerance $ε/3$. This gives $k≥3$ and points $x_0,…,x_{k-1}$ whose block integrals, summed and divided by $kL$, approximate each $A_i$ within $ε/3$. Extend the list by $x_0$ and put $t_j=j(L+T)$. The increments exceed $T_0$. Use the specification conclusion with $n=k-1≥2$ and take the final prefix at that index. It gives $r_0=0$, consecutive differences of absolute value below $δ$, and one point $y$ with $ψ_τ y=y$, $τ>0$ and $|τ-k(L+T)|≤kδ$.
+
+Put $s_j=t_j+r_j$. The source interval ends at $t_{j+1}-T_0≥t_j+L$. Substituting $u=t_j+t$ therefore gives $d_X(ψ_{s_j+t}y,ψ_t x_j)<δ$ throughout $0≤t≤L$, for every $j<k$. The shift is applied only to the tracing orbit.
+
+### Step 6: Estimate gaps, endpoint and normalization
+
+Justification: Fix any test $f_i$. Replacing its block integrals by integrals on the tracing intervals $[s_j,s_j+L]$ costs at most $kLε/3$. These intervals start at zero for $j=0$ and are disjoint since the gaps lie between $T-δ$ and $T+δ$. Writing $E=s_{k-1}+L$, the omitted internal gaps have total length at most $(k-1)(T+δ)$. Also
+$$
+ |E-τ|≤T+|r_{k-1}|+kδ≤T+(2k-1)δ.
+$$
+Thus replacing the sum of traced integrals by the integral $I$ over $[0,τ]$ costs at most $3kB(T+δ)$, even if $E>τ$, by the uniform bound on the entire real orbit. Finally $|I|≤Bτ$ and $|τ-kL|≤k(T+δ)$ give
+$$
+ |I/τ-I/(kL)|≤B(T+δ)/L.
+$$
+This uses the full-period normalization of GrassmannianEquidistribution.integral_orbitProbability directly on the quotient flow. Adding the block approximation and tracing errors yields at most $2ε/3+4B(T+δ)/L<ε$. The same $y,τ$ work simultaneously, as required.
 
 ## Lean correspondence
 
