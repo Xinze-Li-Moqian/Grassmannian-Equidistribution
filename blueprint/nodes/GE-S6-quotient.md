@@ -1,7 +1,7 @@
 ---
 id: GE-S6-quotient
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "paper/sections/06-conclusion.tex:48-61"
 package: special
 statement_inputs: [GE-D4-chi, GE-D1-flow, GE-D1-metric, GE-D1-sphere, GE-D1-base]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.stripQuotient
 lean_module: GrassmannianYangyang.Frozen.Paper.StripQuotient
+lean_fingerprint: n1:000000005d93c507
 ---
 
 # GE-S6-quotient: No-focal-points quotient
