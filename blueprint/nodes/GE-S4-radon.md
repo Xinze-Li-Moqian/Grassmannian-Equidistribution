@@ -1,7 +1,7 @@
 ---
 id: GE-S4-radon
 kind: step
-status: formalized
+status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:110-117 · paper/sections/04-currents.tex:174-189"
 package: currents
 statement_inputs: [GE-D4-push, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-reverse, GE-D1-sphere, GE-D4-current]
@@ -77,3 +77,4 @@ The open-disk restriction adapts the construction in the short-identity provider
 ## Review log
 - 2026-12-13 | reviewer: ctx_1fb1504e6d65 | scope: statement | verdict: pass | campaign/reviews/currents-crossings-and-lifts-statement-v1.md
 - 2026-12-13 | reviewer: ctx_df5ab130845d | scope: expansion | verdict: pass | campaign/reviews/currents-measure-and-crofton-expansion.md
+- 2026-12-14 | reviewer: ctx_21a7a342ce57 | scope: acceptance | verdict: pass | campaign/reviews/currents-endpoint-radon-acceptance-v1.md
