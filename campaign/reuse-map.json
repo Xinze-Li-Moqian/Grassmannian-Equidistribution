@@ -1440,6 +1440,18 @@
         "visibility": "public"
       },
       {
+        "name": "GrassmannianEquidistribution.OrientationLift.lifted_return",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Returns.lean",
+        "line": 35,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.prime_period",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Periods.lean",
+        "line": 83,
+        "visibility": "public"
+      },
+      {
         "name": "ExternalInputs.lift_kupka_smale",
         "file": "formalization/ExternalInputs/OrientationApplications.lean",
         "line": 26,
@@ -1491,6 +1503,24 @@
         "name": "GrassmannianEquidistribution.OrientationLift.multiplier_iff",
         "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Returns.lean",
         "line": 51,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.transverse_lift",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Branches.lean",
+        "line": 33,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.hyperbolic_lift",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Proof.lean",
+        "line": 63,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.hyperbolic_iterate_iff",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Iteration.lean",
+        "line": 26,
         "visibility": "public"
       }
     ],
