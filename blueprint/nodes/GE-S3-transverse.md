@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.crossings
 lean_module: GrassmannianYangyang.Frozen.Paper.Crossings
+provider_target: GrassmannianYangyang.Provider.crossings
+provider_module: GrassmannianYangyang.Provider.Paper.Crossings
+layer: provider
 lean_fingerprint: n1:00000000af8c524b
 ---
 
@@ -66,6 +69,7 @@ Adapt `frequent_marks` to trap a whole reversed branch germ at one late visit. `
 
 - Adapt `GrassmannianEquidistribution.FlowCoordinates.frequent_marks` from `formalization/GrassmannianEquidistribution/Dynamics/Flow/HomoclinicReturns.lean:43` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.constant_at_transverse` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Transverse.lean:23` at `836d63c`.
+- Provider implementation: `GrassmannianYangyang.Provider.crossings` in `GrassmannianYangyang.Provider.Paper.Crossings`, supported by `GrassmannianYangyang.Provider.Paper.Crossings.Trapping` (`GrassmannianYangyang.Provider.Crossings.trapped_of_stableBranch`, `GrassmannianYangyang.Provider.Crossings.exists_late_trapped_visit`) and `GrassmannianYangyang.Provider.Paper.Crossings.SmoothBox` (`GrassmannianYangyang.Provider.Crossings.smooth_ambient_extensions`, `GrassmannianYangyang.Provider.Crossings.hyperbolic_saddle_diagonalization`, `GrassmannianYangyang.Provider.Crossings.unstable_graph_of_hyperbolic`, `GrassmannianYangyang.Provider.Crossings.stable_graph_of_hyperbolic`), proving the result via `GE-X-symplecticReturn` and `GE-X-abbondandoloMajer`.
 
 ## Open issues
 
@@ -73,3 +77,4 @@ Adapt `frequent_marks` to trap a whole reversed branch germ at one late visit. `
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_c76aff2037d2 | scope: statement | verdict: pass | campaign/reviews/analytic-bridges-statement-v1.md
+- 2026-12-14 | reviewer: ctx_d675dda62ac4 | scope: expansion | verdict: pass | campaign/reviews/analytic-transverse-expansion-v1.md
