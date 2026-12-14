@@ -75,3 +75,5 @@ Relative to registered literature inputs.
 
 
 ## Review log
+
+- 2026-12-13 | reviewer: ctx_139ee486ebd4 | scope: statement | verdict: pass | campaign/reviews/density-statement-v2.md

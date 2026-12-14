@@ -95,3 +95,5 @@ Partial. The cited declarations cover ingredients only.
 None at statement level. The proof obligations above remain.
 
 ## Review log
+
+- 2026-12-13 | reviewer: ctx_139ee486ebd4 | scope: statement | verdict: pass | campaign/reviews/density-statement-v2.md
