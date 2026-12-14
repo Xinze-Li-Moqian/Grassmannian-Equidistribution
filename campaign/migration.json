@@ -2177,7 +2177,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.MeasureTheory.Measure.MixtureContinuity": {
-   "commit": null,
+   "commit": "8ca104cec7edf6d49b2a5265fb86887100802e73",
    "deps": [
     "GrassmannianEquidistribution.MeasureTheory.Measure.Mixture",
     "GrassmannianEquidistribution.MeasureTheory.Measure.Parametric"
@@ -2186,8 +2186,8 @@
    "holder": "Lead 6",
    "id": "MIG-091",
    "lines": 34,
-   "since": "2026-12-14T16:51:38+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:51:58+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.MeasureTheory.Measure.Parametric": {
    "commit": "d84162b5813d92adb41ce2e70d24a955fd678665",
@@ -2206,11 +2206,11 @@
     "GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-092",
    "lines": 149,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:51:46+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability": {
    "commit": "454ffde2d4d3584b1bf665a654536a755c5ee075",
