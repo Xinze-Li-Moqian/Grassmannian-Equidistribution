@@ -4,7 +4,7 @@ kind: step
 status: statement-specified
 source: "Contreras–Mazzucchelli arXiv 2407.02995v2 App. A.1 p. 15 · Contreras–Paternain §4 Thm. 4.1 proof and Cor. 4.2 pp. 14–25 · Contreras §2 pp. 766–767 · replaces paper 5:62–95 (paper/sections/05-selection.tex:62-95)"
 package: geodesics
-statement_inputs: [GE-D2-return, GE-D1-region, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D4-chi, GE-D1-sphere]
+statement_inputs: [GE-D2-return, GE-D1-region, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
 proof_inputs: [GE-S5-prime, GE-X-symplecticReturn]
 owner: unassigned
 interface_version: 1
@@ -27,7 +27,7 @@ Thus for each z and marked T=nT₀, n≥1, the transverse derivative has no eige
 
 Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
-For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.
+For surface statements take M closed, connected and smooth of real dimension two. This project generalization of the Section 5 argument requires no Euler characteristic bound. Classes are unoriented, marked periods retain powers. O means smooth interior.
 
 See [GE-D2-return](GE-D2-return.md), [GE-D1-region](GE-D1-region.md), [GE-D1-metric](GE-D1-metric.md).
 
