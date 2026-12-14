@@ -63,3 +63,4 @@ This specialization rests on Gelfert–Ruggiero’s claim that their quotient ha
 
 ## Review log
 - 2026-12-14 | reviewer: owner | scope: statement | verdict: pass | campaign/reviews/owner-citation-check-v1.md (msg_30dbb9666cb9, citation scope)
+- 2026-12-14 | reviewer: ctx_57fa6171612a | scope: statement | verdict: pass | campaign/reviews/literature-quotientflow-statement-v1.md
