@@ -34,29 +34,28 @@ See [GE-D2-KS](GE-D2-KS.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:300–304).
+Outline. Use the given recentered periodic section family to describe each specified branch by a varying local graph, then solve the crossing equation and exclude the full continued orbit.
 
-~~~tex
-In a section through the homoclinic point disjoint from the orbit,
-the two crossing arcs are obtained by following
-pieces of these local manifolds for finite forward and backward times
-and projecting along the flow. Their transverse crossing persists
-away from the continued orbit.
-~~~
+### Step 1: Establish branch coordinates at the specified homoclinic point
 
-Use [GE-S3-family](GE-S3-family.md), [GE-S3-sequences](GE-S3-sequences.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:300-304.
+Justification: The assumed periodic section data give jointly $C^1$ returns on the recentered sections. They fix zero for nearby parameters, and the derivative of the return at parameter zero is a diagonal saddle. Solve the forward graph equation by the stable sequence construction for a jointly $C^1$ family on one small disk. Finite hits from a neighborhood of $q$ to that disk exist by the forward approach assumption, and their hit maps stay jointly $C^1$ by the section coordinates and the finite-time flow. The resulting stable branch near $q$ is the zero set of a $C^1$ scalar normal function, obtained by subtracting the stable graph coordinate from the transported unstable coordinate. The identification is of the selected weak immersed branch: the trapped orbit tails imply uniform forward approach, and conversely the weak branch curves have tails inside the trapping neighborhood. For the unstable branch apply the same construction to the reversed flow and swapped saddle axes. The reversed return derivative exchanges the stable and unstable eigenspaces of the inverse; both branch constructions therefore apply at the given $q$.
+
+### Step 2: Continue a simple zero and recover the designated transverse witnesses
+
+Justification: The initial transversality witness gives a tangent to the unstable branch with nonzero derivative under the stable normal. Use the unstable regular chart to represent that direction by a straight arc in its branch sheet: differentiate the given curve in the chart, and take its first two coordinates with normal component zero, since the curve lies on the unstable sheet. The derivative of the stable normal on the resulting arc is the original nonzero derivative. The arc and stable normal are jointly $C^1$ in parameter and arc coordinate and their composition vanishes at $(0,0)$. The scalar implicit function theorem gives a $C^1$ root coordinate $r(s)$ near zero with $r(0)=0$ and derivative in the arc coordinate still nonzero. Evaluate the unstable arc at $r(s)$ to get $z(s)$, with $z(0)=q$ and continuity at zero. For nearby parameters the point is on both prescribed weak branches, since the stable normal vanishes and the unstable arc stays in its sheet. The stable normal annihilates the stable branch tangents and the shifted unstable arc has nonzero derivative under that normal, giving the required nearby transversality.
+
+### Step 3: Exclude the full continued periodic orbit
+
+Justification: The moving period $T(s)$ is positive and eventually smaller than $T(0)+1$. For every time $t\in[0,T(0)+1]$, the original orbit point is distinct from $q$. Joint continuity of the moving orbit at $(0,t)$ and continuity of $z$ give a product neighborhood on which the points are distinct, since the diagonal in the Hausdorff phase space is closed. Compactness of the interval gives eventual separation simultaneously for all its times. Any time on the continued periodic orbit is equivalent to one in $[0,T(s))$, so $z(s)$ is off the entire orbit. Together with Step 2 this gives the exact eventual conclusion.
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
-
-- Import `GrassmannianEquidistribution.EmbeddedFlow.SectionFamily.Periodic.branch_graph` from `formalization/GrassmannianEquidistribution/Dynamics/StableManifold/BranchGraph.lean:34` at `836d63c`.
-- Import `GrassmannianEquidistribution.EmbeddedFlow.BranchCoordinates.tangent_arc` from `formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Tangent.lean:36` at `836d63c`.
-- Import `GrassmannianEquidistribution.EmbeddedFlow.BranchCoordinates.crossing` from `formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Crossing.lean:49` at `836d63c`.
-- Import `GrassmannianEquidistribution.EmbeddedFlow.SectionFamily.Periodic.off_orbit` from `formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Homoclinic.lean:41` at `836d63c`.
-- Import `GrassmannianEquidistribution.EmbeddedFlow.SectionFamily.persistence` from `formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Persistence.lean:32` at `836d63c`.
+Adapt the two branch constructions and transversality calculation in `formalization/GrassmannianEquidistribution/Dynamics/StableManifold/BranchGraph.lean`, `Tangent.lean`, `Crossing.lean` and the period compactness argument in `Homoclinic.lean:41–65`. The provider must exhibit the continuous crossing graph.
 
 ## Open issues
+
+- [filled] Exclude the entire continued orbit using a compact time window, including when the chosen period is nonprime.
+- [note] The v1 generic crossing statement already assumes a recentered periodic section family. Its proof uses a jointly C¹ graph construction; the separately stated smooth-metric family and sequence-specialized graph do not supply this input.
 
 
 

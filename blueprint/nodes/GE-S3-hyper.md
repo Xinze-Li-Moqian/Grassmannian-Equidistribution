@@ -34,36 +34,27 @@ See [GE-D2-index](GE-D2-index.md), [GE-D2-return](GE-D2-return.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:229–243).
+Outline. Shrink the target neighborhood to where the original test stays negative. Keep the initial mark if hyperbolic, and otherwise use the elliptic twist return at its prime phase to produce a hyperbolic disk cycle inside this neighborhood.
 
-~~~tex
-If $z$ is hyperbolic, mark it on its orbit. Otherwise take a small
-transverse disk through $z$ and the local return near the prime
-period. The return preserves the area given by the restriction of
-$d\lambda$ for the geodesic contact form $\lambda$
-\cite[pp.~766--767]{Contreras}. Indeed, the variable return time
-contributes only a flow-direction term, annihilated by $d\lambda$.
-At any cycle the derivative of a closing iterate represents the
-linearized flow modulo the flow direction at the sum of the return
-times. This sum is a positive multiple of the prime period of the
-resulting closed orbit. Thus Section~\ref{sec:inputs} gives
-nondegeneracy for every closing iterate, and a hyperbolic cycle gives
-a hyperbolic flow orbit. By the local lemma in that section choose
-a hyperbolic periodic point on the disk close enough to $z$ for the
-same index inequality to hold. Mark this point on its orbit.
-In either case let $\Gamma$ be the marked hyperbolic orbit.
-~~~
+### Step 1: Preserve the given test in a neighborhood of its phase
 
-Use [GE-S3-select](GE-S3-select.md), [GE-S3-disk](GE-S3-disk.md), [GE-L3-local](GE-L3-local.md), [GE-S2-persist](GE-S2-persist.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:229-243.
+Justification: Apply [GE-S2-persist](GE-S2-persist.md) at the given metric, mark and compact test. Restrict the joint metric-sphere neighborhood to the constant metric by continuity of the map $z\mapsto(g,z)$ and the radial identity on one sphere. Intersect with the given phase neighborhood $U$. Every point of this resulting neighborhood satisfies the same strict test.
+
+### Step 2: Reduce the nonhyperbolic alternative to the prime elliptic twist return
+
+Justification: Take the primitive marked trajectory with the same initial point. Apply [GE-S2-spectrum](GE-S2-spectrum.md) to the metric and the first conjunct of the generic data, which gives two distinct multipliers for every marked period. At the prime mark this yields the hyperbolic or irrationally elliptic dichotomy and excludes root-of-unity multipliers. In the hyperbolic case the prime mark already belongs to $U$ because it has the original initial point, and its index is identical because the test uses that point. In the elliptic case apply the jet conjunct of the generic data at that prime orbit, obtaining the symplectic disk-return witness and a nonzero cubic twist coefficient. In a dimension-one center block its determinant is that coefficient.
+
+### Step 3: Apply the disk cycle theorem and transfer the new mark
+
+Justification: Pull the phase neighborhood from Step 1 back along the continuous centered slice. Intersect the resulting disk neighborhood with that supplied by [GE-S3-disk](GE-S3-disk.md) and the open germ where the disk return is smooth and area preserving. At the elliptic center the twist three-jet has the form of [GE-L3-local](GE-L3-local.md) with angle $2\pi a$ and quadratic phase coefficient $2\pi\beta$. In the target convention with coefficient $b/2$, use $b=4\pi\beta\ne0$. The root of unity exclusion from Step 2 applies to the linear complex rotation because the hit derivative represents a multiplier at the prime mark. Any closing cycle in the disk is nondegenerate by [GE-S3-disk](GE-S3-disk.md), which makes the real determinant of $DF^{n}-I$ nonzero by the multiplier equivalence. Use [GE-L3-local](GE-L3-local.md) to choose a cycle with absolute trace greater than two and starting point in the selected disk neighborhood. The marked point and positive time from [GE-S3-disk](GE-S3-disk.md) give a closed geodesic mark, with hyperbolicity by the trace conclusion and the strict original test by inclusion in the phase neighborhood.
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
-
-- Import `GrassmannianEquidistribution.SmoothMetric.hyperbolic_with_test` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Hyperbolic.lean:64` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.TwistJet.hyperbolic_near` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Hyperbolic.lean:33` at `836d63c`.
+Port the elliptic and test-preserving constructions in `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Hyperbolic.lean:33–84`, retaining the requested neighborhood and applying the project disk and local cycle results.
 
 ## Open issues
+
+- [filled] The frozen simple-spectrum result applies pointwise at the given metric using the first conjunct of the generic jets. Primitivization preserves the phase and the strict index inequality.
 
 
 

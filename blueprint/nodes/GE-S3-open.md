@@ -34,60 +34,19 @@ See [GE-D2-KS](GE-D2-KS.md), [GE-D2-index](GE-D2-index.md), [GE-D2-cover](GE-D2-
 
 ## Proof
 
-Outline. Continue that one mark on a fixed section through the tested phase. Keep [a,b] and f unchanged and continue the crossing on a second section disjoint from the orbit. Pull back nearby downstairs metrics on the same cover. The C² neighborhood supplied by persistence restricts to a smooth-open neighborhood (paper/sections/03-conjugate-points.tex:267–304).
+Outline. Use the chart $C^2$ persistence result pointwise and transfer its neighborhood to the smooth topology by the continuous identity map.
 
-Reference argument (paper/sections/03-conjugate-points.tex:267–304).
+### Step 1: Persistence supplies a downstairs neighborhood of each witness
 
-~~~tex
-Only the marked hyperbolic orbit, its strict index inequality and
-this transverse intersection are needed from now on. All three persist
-under sufficiently small $C^2$ perturbations downstairs. Pullback to
-the fixed cover is continuous. By the geodesic equation the vector
-fields vary in $C^1$, and so do the return maps on fixed transverse
-sections by the implicit function theorem. On a section at the
-mark the hyperbolic fixed point continues, retaining the strict
-inequality.
+Justification: Take a metric in the locus and unpack its test $b$, smoothness, compact support and the oriented or nonorientable marked alternative. For the oriented case apply the first conjunct of [GE-S3-C2](GE-S3-C2.md) to the displayed orbit and the whole marked point-period space as the neighborhood of its point and period. It supplies, eventually in the downstairs chart $C^2$ neighborhood filter, a marked orbit with the three required properties using the same $b$. In the nonorientable case apply the second conjunct to the orbit on the specified cover, again taking the whole point-period space. Its filter is still on the downstairs metrics and its eventual witnesses live on the pullback of each of them. The orientability alternatives refer to the base manifold, so the chosen one is valid for all nearby metrics.
 
-For continuity of the stable arcs in the $C^1$ topology, we use
-the sequence construction of \cite[Sections~2--3]{AbbondandoloMajer}.
-Recenter each return $\Phi$ at the continued fixed point. Write
-$c_0$ for the space of null sequences $x=(x_j)_{j\ge0}$ in the
-section coordinates, with the supremum norm.
+### Step 2: The same locus is a smooth neighborhood
 
-On a neighborhood of zero in $c_0$ consider the map
-\[
- x\longmapsto\bigl(\operatorname{pr}^s x_0,\,
-                   (x_{j+1}-\Phi(x_j))_{j\ge0}\bigr)
-\]
-where $\operatorname{pr}^s$ projects onto the original
-stable space $E^s$ along the unstable space. The map into
-$E^s\times c_0$ is $C^1$ jointly in $x$ and the $C^1$ map $\Phi$
-fixing zero, by uniform continuity of $D\Phi$ on a closed disk.
-At the original return and the zero sequence the derivative in $x$
-is invertible. One solves the stable recurrence forward from the
-prescribed stable component and the unstable recurrence backward
-from infinity, with geometrically summable bounds in both directions.
-Setting the sequence component of the image to zero, the implicit
-function theorem gives the local stable arc of initial points, varying
-continuously in $C^1$. Apply the same argument to inverse returns
-for the unstable arc.
-
-In a section through the homoclinic point disjoint from the orbit,
-the two crossing arcs are obtained by following
-pieces of these local manifolds for finite forward and backward times
-and projecting along the flow. Their transverse crossing persists
-away from the continued orbit.
-~~~
-
-Use GE-S3-C2 and continuity of the identity from the smooth topology to the C² topology, including pullback on the fixed cover. The existing smooth-family argument is an alternative if only smooth openness is needed.
+Justification: The metric topology controlling all finite chart derivatives is finer than the metric topology controlling through order two, by antitonicity of the chart topology as a function of the order. The identity from the smooth metric space to the chart $C^2$ metric space is continuous. Transfer the eventual statement to the smooth neighborhood filter and repackage the nearby mark with the same $b$ and its smooth compact support. Since this works at every point of the locus, it is open.
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
-
-- Import `GrassmannianEquidistribution.SmoothMetric.continued_homoclinic` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Openness.lean:32` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.isOpen_markedHomoclinic` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Openness.lean:84` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.isOpen_of_smooth_families` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothFamilies.lean:23` at `836d63c`.
+Adapt the original smooth openness step at `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Openness.lean:70–88` using the frozen pointwise chart C² persistence contract directly. Pullback continuity belongs to that contract in the nonorientable alternative.
 
 ## Open issues
 

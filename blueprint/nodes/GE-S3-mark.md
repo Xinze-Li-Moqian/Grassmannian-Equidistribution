@@ -36,42 +36,27 @@ See [GE-D2-index](GE-D2-index.md), [GE-D2-cover](GE-D2-cover.md), [GE-D2-KS](GE-
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:245–265).
+Outline. On the oriented base obtain the crossing at the displayed mark. In the nonorientable case use the prescribed cover, preserving the phase, the test and the Kupka–Smale property, and apply the same oriented crossing result there.
 
-~~~tex
-If $M$ is nonorientable, pass to its connected orientation double
-cover with the pullback of $g_0$. We check the Kupka--Smale property
-for this particular metric. Over a prime orbit of period $T$ the
-time-$T$ map permutes the two points above a mark. Thus there are
-two lifts of prime period $T$ or one of prime period $2T$, and every
-periodic orbit upstairs arises this way. The lifted return germs
-are conjugate to the downstairs return or its square. No multiplier
-upstairs is a root of unity, and hyperbolicity is preserved in both
-directions. A hyperbolic return and its square have the same local
-stable and unstable germs. Transport by the flow therefore identifies
-the corresponding tangent planes under the covering on the global
-manifolds. Transversality follows from Section~\ref{sec:inputs} even
-for distinct lifts projecting to the same orbit. Choose a lift of
-$\Gamma$ through a lift of its mark. Its index test is unchanged
-by local isometry.
+### Step 1: Obtain the crossing on an oriented base
 
-On the resulting oriented surface, which is $M$ itself if orientable,
-the metric is smooth and Kupka--Smale. Contreras and Oliveira
-\cite[Theorem~A]{CO} give a homoclinic point off the chosen orbit.
-The intersection is transverse by the equal-orbit case of the
-Kupka--Smale condition.
-~~~
+Justification: In the orientable alternative choose a surface orientation with index set $\mathrm{Fin}\,2$. Apply [GE-S2-cross](GE-S2-cross.md) on the original metric to the given Kupka–Smale condition, the marked orbit and its hyperbolicity. Its output is the transverse homoclinic predicate at the same point, which includes existence of a point off the orbit. Pair this with the given index inequality and hyperbolicity.
 
-Use [GE-S3-hyper](GE-S3-hyper.md), [GE-L2.13](GE-L2.13.md), [GE-S2-cross](GE-S2-cross.md), [GE-S2-persist](GE-S2-persist.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:245-265.
+### Step 2: Lift the phase, hyperbolicity and the original compact test
+
+Justification: In the nonorientable alternative, the prescribed orientation cover is connected and canonically oriented. Its sphere covering is surjective, so choose a preimage of the marked point. The first and third conjuncts of [GE-L2.13](GE-L2.13.md) give Kupka–Smale for the pullback and a hyperbolic mark through this preimage, with period twice the given marked period. A multiple period suffices in the frozen conclusion. The lift projects to the selected phase by construction. The index integrand for the same function $b$ agrees at each time upstairs and downstairs: the sphere covering intertwines unit-speed flows, curvature is preserved by the local isometry, and the derivative term of the test is unchanged. Integrate to get the same strict negativity upstairs.
+
+### Step 3: Obtain the crossing on the lifted branch
+
+Justification: Apply [GE-S2-cross](GE-S2-cross.md) on the connected canonical cover, with its orientation, pullback metric, transferred Kupka–Smale property, and the hyperbolic lift of Step 2. Its output combines with the lift's projection identity and retained negative test to give the nonorientable alternative. The theorem's membership is on that prescribed pullback.
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
-
-- Import `GrassmannianEquidistribution.SmoothMetric.homoclinic_or_lift` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Homoclinic.lean:39` at `836d63c`.
-- Import `GrassmannianEquidistribution.smooth_marked_in_open` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Marked.lean:31` at `836d63c`.
+Port the case split and lift in `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Homoclinic.lean:53–65`. Apply the normal-index local-isometry identity to the displayed test, as in the original orientation index computation, before packaging the lifted witness.
 
 ## Open issues
+
+- [filled] Use the doubled marked period supplied by Lemma 2.13. The phase is fixed by the sphere projection identity, and the index equality is for the original test function.
 
 
 

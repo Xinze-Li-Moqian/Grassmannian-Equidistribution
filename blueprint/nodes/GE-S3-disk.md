@@ -34,40 +34,31 @@ See [GE-D2-jet](GE-D2-jet.md), [GE-D2-return](GE-D2-return.md).
 
 ## Proof
 
-Outline. Use the GE-D2-return hit near the prime time. At every nearby point, differentiating the hit adds X dτ, killed by dλ. Flow invariance of dλ therefore preserves its nondegenerate disk restriction everywhere in the germ. For a q-cycle sum its q positive hit times. Modulo X its derivative is the time-sum derivative, hence conjugate to a positive power of the prime transverse return of the closed orbit through the cycle point. Apply nondegeneracy at that multiple. Hyperbolicity descends since any unit-modulus eigenvalue remains so under powers (paper/sections/03-conjugate-points.tex:229–242).
+Outline. Choose a common disk for the marked return, compute each cycle's actual sum of hitting times and identify its spectrum at that time. Use the disk's symplecticity and generic simplicity to derive nondegeneracy and the trace criterion.
 
-Reference argument (paper/sections/03-conjugate-points.tex:229–243).
+### Step 1: Every point in a common smaller disk has a regular return germ
 
-~~~tex
-If $z$ is hyperbolic, mark it on its orbit. Otherwise take a small
-transverse disk through $z$ and the local return near the prime
-period. The return preserves the area given by the restriction of
-$d\lambda$ for the geodesic contact form $\lambda$
-\cite[pp.~766--767]{Contreras}. Indeed, the variable return time
-contributes only a flow-direction term, annihilated by $d\lambda$.
-At any cycle the derivative of a closing iterate represents the
-linearized flow modulo the flow direction at the sum of the return
-times. This sum is a positive multiple of the prime period of the
-resulting closed orbit. Thus Section~\ref{sec:inputs} gives
-nondegeneracy for every closing iterate, and a hyperbolic cycle gives
-a hyperbolic flow orbit. By the local lemma in that section choose
-a hyperbolic periodic point on the disk close enough to $z$ for the
-same index inequality to hold. Mark this point on its orbit.
-In either case let $\Gamma$ be the marked hyperbolic orbit.
-~~~
+Justification: The given symplectic disk-return data include a regular flow box at the mark, smoothness of the disk map and time, the exact hit equation, and preservation of planar area in a germ. The time at zero is the given positive period. Shrink to a neighborhood of zero on which the time is positive and continuous, the disk map differentiable with determinant one, and the hit identity holds in a neighborhood of every point. Shrink further so the flow box can be recentered at each disk point, with slice given by translation of the original slice in the real disk coordinates. This follows by continuity of the original slice and restricting inside the chart domain. The determinant-one condition follows by evaluating the preserved area form on the coordinate basis.
 
-Use [GE-L2.12](GE-L2.12.md) for this implication. The detailed argument is located at overleaf/sections/02-preliminaries.tex:299-305.
+### Step 2: Every closing cycle has the stated positive total time and spectrum
+
+Justification: Consider $n>0$ and $x$ with $F^n(x)=x$ and all the first $n$ points in the smaller disk. Let $z=e.\mathrm{slice}(Lx)$ for the fixed real linear equivalence $L:\mathbb C\to\mathbb R^2$. Concatenate the hit identities using the flow law. The sum $T=\sum_{j<n}\tau(F^jx)$ is positive and closes the orbit of $z$. Because the finitely many initial iterates stay in the disk and are continuous at $x$, the same concatenation holds as a germ at $x$ with continuous total time. In the recentered box at $z$, changing this time to the constant $T$ adjusts only the time coordinate. The projected section germ at $T$ is thus $y\mapsto L(F^n(x+L^{-1}y)-x)$. The derivative at zero is the real conjugate by $L$ of $D(F^n)(x)$. Chart-invariance of multipliers at the closing time and extension of scalars identify the actual flow multipliers with the complex eigenvalues of the latter derivative.
+
+### Step 3: Simplicity excludes degeneracy at the exact closing time
+
+Justification: By the chain rule the cycle derivative is a finite product of the individual area-one derivatives, so its determinant is one. Apply the simple-returns conjunct of the frozen generic jets to the marked orbit with point $z$ and time $T$. This is an eligible marked period even when it is a positive multiple of the prime period. It yields two distinct multipliers. By Step 2 these are eigenvalues of the area-one planar derivative. If one eigenvalue were $1$, the characteristic polynomial with constant term one would force both roots to be $1$, contradicting simplicity. Thus no multiplier at time $T$ equals $1$. This is the nondegeneracy argument in Lemma 2.12 specialized to a disk that already carries the invariant area form.
+
+### Step 4: A strictly large absolute trace gives a hyperbolic marked return
+
+Justification: A real two-by-two matrix of determinant one and trace $s$ has characteristic polynomial $X^2-sX+1$. If $|s|>2$ its discriminant is positive, and neither root is $1$ or $-1$ since these would force trace $2$ or $-2$. The two real roots consequently have modulus different from one. Transfer this property to the multipliers from Step 2 at the same period $T$.
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
-
-- Import `GrassmannianEquidistribution.SmoothMetric.SymplecticDiskReturn.area` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Cycles.lean:36` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.SymplecticDiskReturn.flow_cycles` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Cycles.lean:46` at `836d63c`.
+Port the disk shrink and centered cycle in `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Cycles.lean:46–71` and the root argument from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_12/Proof.lean:38–48`. The current target retains the sum of hit times and the full multiplier identity.
 
 ## Open issues
 
-- [note] Registered linear symplecticity alone is insufficient for a nonlinear area germ. The generic twist data contain the disk.
+- [filled] The nonlinear area germ is already in the disk-return hypothesis. The determinant and simple-spectrum argument uses the jets of the induced marked period directly, since the standalone Lemma 2.12 declaration also takes a transversality hypothesis absent here.
 
 ## Review log
 
