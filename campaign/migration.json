@@ -2628,7 +2628,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.External.MorseIndex": {
-   "commit": null,
+   "commit": "05400eaec1d042acb4fe53b444bd8ae9c80f76d9",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.IndexForm.Dirichlet",
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.Index"
@@ -2637,22 +2637,22 @@
    "holder": "Lead 6",
    "id": "MIG-200",
    "lines": 62,
-   "since": "2026-12-14T17:14:02+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:14:27+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.External.SymplecticReturn": {
-   "commit": null,
+   "commit": "3fc7641587527050fee66f5fd19fa618994c66b2",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.ReturnGerm",
     "GrassmannianEquidistribution.LinearAlgebra.Planar.Area",
     "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Multipliers"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-201",
    "lines": 74,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:14:27+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section02.ClosedGeodesics.Proof": {
    "commit": "b4fee0116ecff540bfa2a1c7444da4eab9006c1c",
