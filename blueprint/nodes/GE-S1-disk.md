@@ -48,3 +48,4 @@ Open. No complete provider identified for this scope.
 
 
 ## Review log
+- 2026-12-14 | reviewer: ctx_7f92fae9ca38 | scope: statement | verdict: pass | campaign/reviews/main-lineapplications-statement-v1.md
