@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.diskCycle
 lean_module: GrassmannianYangyang.Frozen.Paper.DiskCycle
+provider_target: GrassmannianYangyang.Provider.diskCycle
+provider_module: GrassmannianYangyang.Provider.Paper.DiskCycle
+layer: paper
 lean_fingerprint: n1:00000000faf94da8
 ---
 

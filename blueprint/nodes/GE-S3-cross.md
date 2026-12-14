@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.persistentCrossing
 lean_module: GrassmannianYangyang.Frozen.Paper.PersistentCrossing
+provider_target: GrassmannianYangyang.Provider.persistentCrossing
+provider_module: GrassmannianYangyang.Provider.Paper.PersistentCrossing
+layer: paper
 lean_fingerprint: n1:00000000e0af5256
 ---
 
