@@ -1,7 +1,7 @@
 ---
 id: GE-D5-conformal
 kind: definition
-status: statement-frozen
+status: accepted
 source: "§5 sec:selection (overleaf/sections/05-selection.tex:1) · overleaf/sections/05-selection.tex:19-19 · paper/sections/05-selection.tex:105-109"
 package: geodesics
 statement_inputs: [GE-D1-metric]
