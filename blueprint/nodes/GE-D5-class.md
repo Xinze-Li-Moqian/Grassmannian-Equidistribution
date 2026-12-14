@@ -14,6 +14,7 @@ ml: []
 lean_target: GrassmannianYangyang.Represents
 lean_module: GrassmannianYangyang.Frozen.Paper.Represents
 lean_fingerprint: n1:00000000c0bb04ef:00000000d4063490
+layer: paper
 ---
 
 # GE-D5-class: Free classes and multiplicities
@@ -40,11 +41,9 @@ Outline. Definition only. Check the stated convention and its consumer operation
 
 ## Lean correspondence
 
-Definition available in the existing library.
+`GrassmannianYangyang.Represents` adapts the oriented predicate in `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/FreeClass.lean:33–44`. For either deck representative, a witness is a continuous lift of the projected flow at time `s * γ.period`, with endpoint equal to that deck representative acting on the initial point. Translating a lift by `a` sends the initial point `x` to `a • x` and the endpoint `δ • x` to `(a * δ * a⁻¹) • (a • x)`. Conversely, two initial points above the same basepoint differ by a deck transformation; uniqueness of the lift with prescribed initial point and freeness of the deck action give precisely that conjugation. Reversing the parameter swaps the endpoint and initial point, so the deck representative is inverted. These operations give the convention of `paper/sections/05-selection.tex:14–24`.
 
-- Import `GrassmannianEquidistribution.SmoothMetric.represents` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/FreeClass.lean:43` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.traversal` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/FreeClass.lean:34` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.loopLength` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/FreeClass.lean:47` at `836d63c`.
+`GrassmannianEquidistribution.SmoothMetric.traversal` uses the full marked period. Concatenating `n` translates of a lifted traversal gives endpoint `δⁿ • x`, as required by the multiplicity convention in `paper/sections/04-currents.tex:24–26`. The separately imported `GrassmannianEquidistribution.SmoothMetric.loopLength` measures the competitor on `[0,1]`, the parameter interval used in `GE-L5.1`.
 
 ```lean consumer-uses
 open MeasureTheory Filter TopologicalSpace Module Set
@@ -61,6 +60,12 @@ variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDim
 variable (g : SmoothMetric B M)
 example {o : M} (δ : FundamentalGroup M o) (γ : MarkedOrbit g) :
     Represents g δ γ ↔ g.represents δ γ ∨ g.represents δ⁻¹ γ := Iff.rfl
+
+example {o : M} (δ : FundamentalGroup M o) (γ : MarkedOrbit g) :
+    Represents g δ γ ↔ Represents g δ⁻¹ γ := by
+  change (g.represents δ γ ∨ g.represents δ⁻¹ γ) ↔
+    (g.represents δ⁻¹ γ ∨ g.represents (δ⁻¹)⁻¹ γ)
+  rw [inv_inv, or_comm]
 end GrassmannianYangyang
 ```
 
