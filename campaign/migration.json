@@ -1104,17 +1104,17 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Crossing": {
-   "commit": null,
+   "commit": "2b6541412ada82b0dd9a2b8e1c9c5e3a58f63ad2",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Calculus.RegularCrossing",
     "GrassmannianEquidistribution.Dynamics.StableManifold.Tangent"
    ],
    "depth": 8,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-206",
    "lines": 83,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:15:36+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Diagonalize": {
    "commit": "68e5a2be08f7d4308346299b81d495100c62af73",
