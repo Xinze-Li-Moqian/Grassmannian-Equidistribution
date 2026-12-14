@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianEquidistribution.Paper.Definitions.Fourier.ModeDensity
 public import GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+import GrassmannianYangyang.Provider.Paper.Abel
 
 @[expose] public noncomputable section
 
@@ -48,6 +49,7 @@ theorem abel
             (fun z ↦ 1 + 2 * ∑' k : ℕ, (r : ℂ)^(k+1) * g.modeDensity o μ (k+1) z) f)
             (𝓝[<] 1) (𝓝 (F f))
       Series (pairing μ.toMeasure) F →
-      Abel μ F := by sorry
+      Abel μ F :=
+  Provider.abel g o μ h F
 
 end GrassmannianYangyang

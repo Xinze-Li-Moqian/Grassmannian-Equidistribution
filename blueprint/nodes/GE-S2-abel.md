@@ -1,11 +1,11 @@
 ---
 id: GE-S2-abel
 kind: step
-status: statement-frozen
+status: formalized
 source: "§2 lem:herglotz (overleaf/sections/02-preliminaries.tex:222) · overleaf/sections/02-preliminaries.tex:222-233 · paper/sections/03-conjugate-points.tex:22-32"
 package: fourier
 statement_inputs: [GE-D2-mode, GE-D1-admissible, GE-D1-metric, GE-D1-sphere, GE-D1-liouville]
-proof_inputs: [GE-S2-disint]
+proof_inputs: [GE-S2-disint, GE-D1-area, GE-D1-base, GE-D1-normal, GE-D1-reverse]
 owner: unassigned
 interface_version: 1
 difficulty: standard
