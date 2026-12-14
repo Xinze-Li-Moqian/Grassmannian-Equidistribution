@@ -132,3 +132,5 @@ The coordinator received the current node and blocker in msg_8e79157e3893. Intak
 The standing rule in msg_bc1e5cef363d keeps this claim through acceptance. After GE-S6-O is accepted, use `campaign_ops.py next-node --target GE-T1.1` and claim the highest-ranked available node in any package. Tell the corresponding lead which shared files will be touched when taking a node in that lead's package. Continue to rewrite or adapt proofs from the original library.
 
 Before launching any reviewer, apply the campaign-wide cap in msg_ec54f171574e. Use the third number from `sysctl -n vm.loadavg`. The cap is six below 10, four from 10 through 12, and two above 12. Prioritize acceptance reviews in GE-T1.1 critical-path order and choose an independent Codex or Antigravity reviewer across families, with Claude as the last resort.
+
+If the load-based cap blocks an otherwise eligible review, send intake a ready_for_review message with the node, review scope, and the phrase “waiting for a review slot” (msg_bde460efb60a). Launch every reviewer with `campaign_ops.py launch --role reviewer` so that the campaign event ledger includes the launch.
