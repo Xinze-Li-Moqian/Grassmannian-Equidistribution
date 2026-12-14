@@ -1,7 +1,7 @@
 ---
 id: GE-S4-actual
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:119-125"
 package: currents
 statement_inputs: [GE-D4-push, GE-D4-intersection, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-reverse, GE-D1-sphere, GE-D4-current]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.actualCrossingIntersection
 lean_module: GrassmannianYangyang.Frozen.Paper.ActualCrossingIntersection
+lean_fingerprint: n1:0000000046748c5b
 ---
 
 # GE-S4-actual: Pairing via actual crossing domains
