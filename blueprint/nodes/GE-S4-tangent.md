@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§4 lem:length-bound (overleaf/sections/04-currents.tex:55) · paper/sections/04-currents.tex:219-225"
 package: currents
 statement_inputs: [GE-D4-L, GE-D4-intersection, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-reverse, GE-D1-sphere, GE-D2-radial, GE-D4-current, GE-D4-mass, GE-D4-push]
-proof_inputs: [GE-S4-lift, GE-S4-track, GE-S4-densityAngle]
+proof_inputs: [GE-S4-track]
 owner: unassigned
 interface_version: 1
 difficulty: hard
