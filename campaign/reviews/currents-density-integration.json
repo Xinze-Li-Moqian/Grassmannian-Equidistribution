@@ -1,0 +1,527 @@
+{
+ "schema": "campaign-integration-manifest/v2",
+ "package": "currents",
+ "nodes": [
+  "GE-S4-density"
+ ],
+ "not_covered": [
+  "GE-D4-L",
+  "GE-D4-current",
+  "GE-D4-curve",
+  "GE-D4-intersection",
+  "GE-D4-length",
+  "GE-D4-mass",
+  "GE-D4-push",
+  "GE-L4.1",
+  "GE-L4.2",
+  "GE-S4-Bonahon",
+  "GE-S4-actual",
+  "GE-S4-axes",
+  "GE-S4-count",
+  "GE-S4-coverComparison",
+  "GE-S4-crofton",
+  "GE-S4-densityAngle",
+  "GE-S4-densityBox",
+  "GE-S4-disk",
+  "GE-S4-diskBoundary",
+  "GE-S4-diskGeometry",
+  "GE-S4-diverge",
+  "GE-S4-domain",
+  "GE-S4-end",
+  "GE-S4-hyp",
+  "GE-S4-lift",
+  "GE-S4-linked",
+  "GE-S4-local",
+  "GE-S4-min",
+  "GE-S4-orbit",
+  "GE-S4-pair",
+  "GE-S4-radon",
+  "GE-S4-tangent",
+  "GE-S4-test",
+  "GE-S4-track",
+  "GE-S4-trackLimits"
+ ],
+ "scope": "Operational readiness of the listed nodes at the commit and file hashes recorded here. Not a judgement of source fidelity, mathematical correctness or proof quality beyond the mechanical report, not an acceptance verdict, not coverage and not a global audit: those stay with the independent acceptance reviewer and the full build and axiom check (remote_verify.py).",
+ "conditional_on": {
+  "GE-S4-density": [
+   "GE-S4-Bonahon"
+  ]
+ },
+ "at": "2026-12-14T12:35:56+00:00",
+ "commit": "5f34280021749fe635847054fb6185e4c6aa9a4e",
+ "checkout": "/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution",
+ "lake_dir": "formalization_Yangyang",
+ "verdict": "PASS",
+ "failed": [],
+ "generated_by": {
+  "script": "modules/verification/integration_check.py",
+  "skill_commit": null,
+  "min_status": "formalized",
+  "linters": true,
+  "build": true
+ },
+ "checks": [
+  {
+   "id": "integration-baseline",
+   "status": "SKIP",
+   "summary": "no separately pinned library",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "status",
+   "status": "PASS",
+   "summary": "1 node(s) at formalized or later",
+   "findings": [],
+   "notes": [
+    "GE-S4-density formalized, conditional on external stub(s) GE-S4-Bonahon (proved modulo cited results frozen as `by sorry`; not complete)",
+    "package nodes not covered (below statement-frozen, superseded or not named): GE-D4-L, GE-D4-current, GE-D4-curve, GE-D4-intersection, GE-D4-length, GE-D4-mass, GE-D4-push, GE-L4.1, GE-L4.2, GE-S4-Bonahon, GE-S4-actual, GE-S4-axes, GE-S4-count, GE-S4-coverComparison, GE-S4-crofton, GE-S4-densityAngle, GE-S4-densityBox, GE-S4-disk, GE-S4-diskBoundary, GE-S4-diskGeometry, GE-S4-diverge, GE-S4-domain, GE-S4-end, GE-S4-hyp, GE-S4-lift, GE-S4-linked, GE-S4-local, GE-S4-min, GE-S4-orbit, GE-S4-pair, GE-S4-radon, GE-S4-tangent, GE-S4-test, GE-S4-track, GE-S4-trackLimits"
+   ],
+   "details": {
+    "GE-S4-density": "formalized",
+    "conditional_on": {
+     "GE-S4-density": [
+      "GE-S4-Bonahon"
+     ]
+    }
+   }
+  },
+  {
+   "id": "node-gates",
+   "status": "PASS",
+   "summary": "structure, graph, status and review gates pass (reviewer identities and independence)",
+   "findings": [],
+   "notes": [
+    "GE-S4-density: reviewer confirms intended Lean meaning of divByZero, Real.sqrt (see --review GE-S4-density)"
+   ],
+   "details": {
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-S4-density --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-currents/20261214T123424Z/blueprint.err"
+   }
+  },
+  {
+   "id": "lean",
+   "status": "PASS",
+   "summary": "frozen module shape, body, inputs and provider pass; lean state matches each status",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S4-density": "proved"
+   }
+  },
+  {
+   "id": "fingerprints",
+   "status": "PASS",
+   "summary": "live fingerprints equal the recorded ones",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S4-density": {
+     "recorded": "n1:00000000c9dea17b",
+     "live": "n1:00000000c9dea17b"
+    }
+   }
+  },
+  {
+   "id": "consumer-uses",
+   "status": "SKIP",
+   "summary": "no definition and no declared consumer use among the checked nodes",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "importers",
+   "status": "PASS",
+   "summary": "6 frozen node(s) outside the package that import a changed package module keep their recorded fingerprints",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "changed_modules": {
+     "GrassmannianYangyang.Frozen.Paper.OrientationCoverCurveDensity": [
+      "GE-S4-density"
+     ],
+     "GrassmannianYangyang.Provider.Paper.OrientationCoverCurveDensity": [
+      "GE-S4-density"
+     ]
+    },
+    "importers": {
+     "GE-P5.3": [
+      "GrassmannianYangyang.Frozen.Paper.OrientationCoverCurveDensity",
+      "GrassmannianYangyang.Provider.Paper.OrientationCoverCurveDensity"
+     ],
+     "GE-S5-current": [
+      "GrassmannianYangyang.Frozen.Paper.OrientationCoverCurveDensity",
+      "GrassmannianYangyang.Provider.Paper.OrientationCoverCurveDensity"
+     ],
+     "GE-S5-residual": [
+      "GrassmannianYangyang.Frozen.Paper.OrientationCoverCurveDensity",
+      "GrassmannianYangyang.Provider.Paper.OrientationCoverCurveDensity"
+     ],
+     "GE-S6-O": [
+      "GrassmannianYangyang.Frozen.Paper.OrientationCoverCurveDensity",
+      "GrassmannianYangyang.Provider.Paper.OrientationCoverCurveDensity"
+     ],
+     "GE-T1.1": [
+      "GrassmannianYangyang.Frozen.Paper.OrientationCoverCurveDensity",
+      "GrassmannianYangyang.Provider.Paper.OrientationCoverCurveDensity"
+     ],
+     "GE-T1.4": [
+      "GrassmannianYangyang.Frozen.Paper.OrientationCoverCurveDensity",
+      "GrassmannianYangyang.Provider.Paper.OrientationCoverCurveDensity"
+     ]
+    },
+    "global_instance_attributes": {},
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-P5.3 GE-S5-current GE-S5-residual GE-S6-O GE-T1.1 GE-T1.4 --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-currents/20261214T123424Z/importers.err",
+    "fingerprints": {
+     "GE-P5.3": {
+      "recorded": "n1:00000000fa227152",
+      "live": "n1:00000000fa227152"
+     },
+     "GE-S5-current": {
+      "recorded": "n1:00000000a721c9cf",
+      "live": "n1:00000000a721c9cf"
+     },
+     "GE-S5-residual": {
+      "recorded": "n1:00000000f8b0a8de",
+      "live": "n1:00000000f8b0a8de"
+     },
+     "GE-S6-O": {
+      "recorded": "n1:00000000c803fc51",
+      "live": "n1:00000000c803fc51"
+     },
+     "GE-T1.1": {
+      "recorded": "n1:000000003c2782d0",
+      "live": "n1:000000003c2782d0"
+     },
+     "GE-T1.4": {
+      "recorded": "n1:0000000035db2f95",
+      "live": "n1:0000000035db2f95"
+     }
+    }
+   }
+  },
+  {
+   "id": "freeze-to-current",
+   "status": "PASS",
+   "summary": "node identity unchanged since each freeze; frozen modules changed only in permitted ways",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S4-density": {
+     "freeze_commit": "4bb40f8c38ef5a5156e4464073f1dcedad071d87",
+     "freeze_subject": "Freeze GE-S4-density after its independent statement review (ctx_cbc90a4da3ad, campaign/reviews/currents-orientation-cover-statement-v1.md)",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    }
+   }
+  },
+  {
+   "id": "review-chronology",
+   "status": "PASS",
+   "summary": "statement reviews precede the freeze (or, for a node shared only after a package-internal freeze, review the unchanged frozen statement); reviewers precede their verdicts; nothing changed after acceptance",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S4-density": {
+     "freeze_commit": "4bb40f8c38ef5a5156e4464073f1dcedad071d87",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_cbc90a4da3ad",
+       "scope": "statement",
+       "launched": "2026-12-14T04:06:32+00:00",
+       "verdict_commit": "efe16f296ebc052eb4521ce5b519dd5a938da4ed"
+      },
+      {
+       "reviewer": "ctx_2a5b18e63140",
+       "scope": "expansion",
+       "launched": "2026-12-14T10:43:10+00:00",
+       "verdict_commit": "17034533504b2e171e920b42a6e5c051b0500ec7"
+      },
+      {
+       "reviewer": "ctx_66ffc2230040",
+       "scope": "expansion",
+       "launched": "2026-12-14T11:12:01+00:00",
+       "verdict_commit": "0b1c7ae0bee561cb78678076e5a82f4bf4b1159f"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "import-closure",
+   "status": "PASS",
+   "summary": "frozen modules import only upstream, statement inputs' frozen modules and their provider; no cycle",
+   "findings": [],
+   "notes": [
+    "not imported by the roots ['GrassmannianYangyang'] (the full build and axiom check still covers every node's modules and their imports): formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/OrientationCoverCurveDensity.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrientationCoverCurveDensity.lean"
+   ],
+   "details": {
+    "GE-S4-density": {
+     "frozen_upstream_imports": [
+      "Mathlib.Analysis.SpecialFunctions.Arsinh",
+      "Mathlib.Geometry.Manifold.Riemannian.PathELength",
+      "TauCeti.AlgebraicTopology.UniversalCover.Action",
+      "TauCeti.Geometry.Manifold.Riemannian.Covering.Universal",
+      "TauCeti.Geometry.Manifold.Topology"
+     ],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Paper.ClosedCurveCurrent",
+      "GrassmannianYangyang.Frozen.Paper.OrientationCover",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Provider.Paper.OrientationCoverCurveDensity"
+     ],
+     "provider_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.BaseProjection",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.MarkedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Paper.ClosedCurveCurrent",
+      "GrassmannianYangyang.Frozen.Paper.CurrentIntersection",
+      "GrassmannianYangyang.Frozen.Paper.DiskGeometry",
+      "GrassmannianYangyang.Frozen.Paper.ExternalBonahon",
+      "GrassmannianYangyang.Frozen.Paper.GeodesicCurrent",
+      "GrassmannianYangyang.Frozen.Paper.OrientationCover",
+      "GrassmannianYangyang.Frozen.Paper.OrientationCoverAxisCounting",
+      "GrassmannianYangyang.Frozen.Paper.Represents",
+      "GrassmannianYangyang.Library.Measures.KleinDisk",
+      "GrassmannianYangyang.Library.Measures.KleinIsometries",
+      "GrassmannianYangyang.Library.Measures.KleinModel",
+      "GrassmannianYangyang.Library.Measures.KleinStabilizer",
+      "GrassmannianYangyang.Library.Measures.KleinVagueExtract",
+      "GrassmannianYangyang.Provider.Paper.DiskGeometry",
+      "GrassmannianYangyang.Provider.Paper.OrientationCoverAxisCounting",
+      "GrassmannianYangyang.Provider.Paper.OrientationCoverAxisCounting.DiskAlgebra"
+     ]
+    },
+    "reached_from_roots": {
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/OrientationCoverCurveDensity.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrientationCoverCurveDensity.lean": false
+    }
+   }
+  },
+  {
+   "id": "provider-chronology",
+   "status": "PASS",
+   "summary": "providers and package-only helpers were first committed after their node's freeze",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S4-density": {
+     "freeze_commit": "4bb40f8c38ef5a5156e4464073f1dcedad071d87",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrientationCoverCurveDensity.lean",
+     "provider_added": "1e2be6e0344625232a6522bafe91e4a86e229085"
+    }
+   }
+  },
+  {
+   "id": "file-hashes",
+   "status": "PASS",
+   "summary": "every module, node, root, pin and evidence file is committed and unchanged against HEAD",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "commit": "12fa8d7fc846790b0dbcfd2c484915daac11fb4c",
+    "branch": "formalize-thm11",
+    "files": {
+     "modules": {
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/OrientationCoverCurveDensity.lean": {
+       "sha256": "d5110b19aa0e269e8ecbc53b3df3d442e0949bb42382f84830a29b6ac9007c4a",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrientationCoverCurveDensity.lean": {
+       "sha256": "f1f3a60d323866abcffd7c2e75cae432b35027fe439d6bce23fb5bc630c6328c",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "nodes": {
+      "blueprint/nodes/GE-S4-density.md": {
+       "sha256": "1430108313cb56c500f578dc483a91b5eaf1a39245646eb0a16552b5b1110932",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "roots": {
+      "formalization_Yangyang/GrassmannianYangyang.lean": {
+       "sha256": "e628c700bdaf3b3ec895a24fec97d6431049b0223caf7b55d089102cdea1e1a2",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "pins": {
+      "formalization_Yangyang/lean-toolchain": {
+       "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lakefile.toml": {
+       "sha256": "68bb050bad6976d30e98c7eb8bccdefc092da07305b1065bf0cd2a775285fab3",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lake-manifest.json": {
+       "sha256": "fd7fe8725d04948ee7e249dbc5f3fa808188b1d62c4fcf2382e64f87de167a44",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "config": {
+      "formalization.json": {
+       "sha256": "75adad13e2bb7c6b2d12138cea65f233e07472011c461de7722591fcee8bcca3",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "evidence": {
+      "campaign/reviews/currents-orientation-cover-statement-v1.md": {
+       "sha256": "21a29f9a12f1c26a97ea59094396090e792b7498bb1b5dde51cfad34f5f70e3e",
+       "tracked": true,
+       "clean": true
+      },
+      "campaign/reviews/currents-orientation-cover-expansion-v1.md": {
+       "sha256": "4974f3cc937c4ff174694dcd3f64b4b46ceb6fe1fdfac62c44cb7b0d2131ddec",
+       "tracked": true,
+       "clean": true
+      },
+      "campaign/reviews/currents-orientation-cover-expansion-v3.md": {
+       "sha256": "33491e8c331ba450cfc1ed75a95173c1787f7eda6065b520e4b85b111fa1591c",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "mentioned": {
+      "paper/sections/04-currents.tex": {
+       "sha256": "d3a11886fcd7a4ae88e11c39635cd136a5ba73014cba04ef12bbac779abbd7a8",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Library/Measures/KleinDisk.lean": {
+       "sha256": "137e415b54a401276418171def0efae68852ea866e41163bf9408bbf063ab589",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Library/Measures/KleinModel.lean": {
+       "sha256": "14a54b4208df17e94fc2b25be688b7118c175e2ecd8be3d404a8ba9c24f72211",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Library/Measures/KleinIsometries.lean": {
+       "sha256": "be61aee84ec42eaa317af5f792e0c7a6686da52847440ffc504929540d77e0e3",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Library/Measures/KleinStabilizer.lean": {
+       "sha256": "cd438c8ce3a7d44496ee66510d78fff586ec735f2588bb90aaf10c6b552ce990",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Library/Measures/KleinVagueExtract.lean": {
+       "sha256": "82851bfa31ad5dd648d1d63d224d21d66f75b5fd57a54c5144565105847b3e27",
+       "tracked": true,
+       "clean": true
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "source-provenance",
+   "status": "PASS",
+   "summary": "paper/main.pdf matches the inventory's source_sha256",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "inventory": "blueprint/inventory.json",
+    "source": "paper/main.pdf",
+    "recorded_sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4",
+    "sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4"
+   }
+  },
+  {
+   "id": "quality",
+   "status": "PASS",
+   "summary": "2 module(s) meet the code standard, linters included (frozen modules are reported, not failed)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "files": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/OrientationCoverCurveDensity.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrientationCoverCurveDensity.lean"
+    ],
+    "linters": true,
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-currents/20261214T123424Z/quality.out"
+   }
+  },
+  {
+   "id": "joint-import",
+   "status": "PASS",
+   "summary": "2 module(s) import together without a name clash (0 declare unnamed instances)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "imported": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/OrientationCoverCurveDensity.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrientationCoverCurveDensity.lean"
+    ],
+    "package": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/OrientationCoverCurveDensity.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrientationCoverCurveDensity.lean"
+    ],
+    "with_unnamed_instances": [],
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-currents/20261214T123424Z/joint-import.out"
+   }
+  },
+  {
+   "id": "holes",
+   "status": "PASS",
+   "summary": "no sorry, admit or axiom in the package's modules outside frozen stubs",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "exit": 0,
+    "hits": []
+   }
+  },
+  {
+   "id": "config-pins",
+   "status": "PASS",
+   "summary": "configuration valid; lakefile, lake-manifest and installed packages agree on the pins, with no tracked changes in the installed packages",
+   "findings": [],
+   "notes": [
+    "12 configured model(s) not listable here (checked at launch)",
+    "GrassmannianEquidistribution: local path dependency ../formalization (no pin; its sources are checked with the project)"
+   ],
+   "details": {
+    "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "packages": {
+     "GrassmannianEquidistribution": null,
+     "TauCeti": "c7c4564a2d2b8569c6b0b754ab2de02515355909",
+     "mathlib": "a7bad5ae42e320dcf36ebf887120108d5239c727",
+     "plausible": "10a034bc597af9a00d9a375e525ec4a2cc927a07",
+     "LeanSearchClient": "ea7f49dfb79d83c4be55752d361cac9a90586fb4",
+     "importGraph": "8ed31b1765ebc5b43f2076e6c166c578db04cc12",
+     "proofwidgets": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a",
+     "aesop": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+     "Qq": "7a1919c71246628c549c802b971212a21af77eb3",
+     "batteries": "9366b6c3c179c5467e413af7137bd07c5e3b573b",
+     "Cli": "ede83ee5d3be8ccd213d851768a67f53536c52b1"
+    },
+    "unverified_packages": [],
+    "config_exit": 0
+   }
+  }
+ ],
+ "logs": "formalization_Yangyang/.lake/logs/integration-currents/20261214T123424Z"
+}
