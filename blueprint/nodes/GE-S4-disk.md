@@ -67,3 +67,4 @@ Candidate `GrassmannianYangyang.hyperbolicDiskModel` assumes completeness for th
 - [note] Created by the coordinator on the currents lead request msg_174faf662a81; sole consumer GE-S4-hyp.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_6fa366994eec | scope: expansion | verdict: pass | campaign/reviews/currents-disk-expansion-v1.md
