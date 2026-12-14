@@ -28,7 +28,19 @@ All length distances are intrinsic to the common cover, and the pointwise norms 
 
 ## Proof
 
-To be written by the currents lead. Internal proof child of GE-S4-track Steps 1–2 (paper/sections/04-currents.tex:65–71 and 78–85): it lets tracking obtain all its quasigeodesic inequalities from the frozen minimization result.
+Outline. Bound a varying norm on the compact reference unit sphere and transport the bounds to the common universal cover. Integration over paths gives the intrinsic distance comparison.
+
+### Step 1: Bound norm evaluation uniformly
+
+Justification: If $K$ is empty, use $lambda=1$. Otherwise take the product of $K$ with the reference unit sphere, which is compact because its base and fibers are compact. A tangent vector at the given base point supplies a point of that sphere. The function $(g,v)mapsto g(v,v)$ on this product is continuous. In each chart it is the evaluation of the zeroth chart metric derivative on the base point and the two vector coordinates. Compact-open evaluation is jointly continuous on the locally compact chart, and the chart expression agrees on overlaps. The smooth topology induces all the zeroth-order chart evaluations, so this holds jointly in the metric and the vector. The value is strictly positive because the reference norm of $v$ is one. Thus it has a positive minimum $m$ and finite maximum $M_0$ on the compact product.
+
+### Step 2: Compare all tangent norms on the same cover
+
+Justification: Set $lambda=max(1,sqrt{M_0},1/sqrt m)$. For a nonzero tangent vector normalize it by its reference norm and apply the two extremal bounds. Homogeneity of the norms gives $lambda^{-1}|v|_hle |v|_glelambda|v|_h$. For the zero vector both sides vanish. On the universal cover both norms are pulled back by the differential of the same projection, as given by `Bundle.ContMDiffRiemannianMetric.universalCover_inner`. Apply the base inequalities to that image tangent vector to obtain the same bounds upstairs.
+
+### Step 3: Pass to the intrinsic distances
+
+Justification: For each smooth enough path with the specified endpoints, apply Step 2 to its velocity and integrate the nonnegative speeds. The path length inequalities use the same positive factor and its reciprocal in the extended nonnegative range. Both path lengths are taken over the same set of paths and the same differentiability condition. Since the two factors are finite and nonzero, multiplication by either preserves infima. Taking the infimum in `Manifold.riemannianEDist` gives the two inequalities for every pair of points, with the same $lambda$ as in Step 2.
 
 ## Lean correspondence
 
