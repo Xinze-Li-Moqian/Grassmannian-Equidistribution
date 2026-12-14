@@ -4,7 +4,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Admissible
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
-import GrassmannianEquidistribution.Paper.Section02.Lemma_2_1.Invariance
+import GrassmannianEquidistribution.Paper.External.Liouville
 import GrassmannianYangyang.Frozen.Paper.ExternalLiouville
 import GrassmannianYangyang.Frozen.Paper.OrientationDoubleCover
 
@@ -32,7 +32,10 @@ theorem liouvilleMemAdmissible
     (g : SmoothMetric B M) :
     liouville g ∈ admissible g := by
   by_cases ho : TauCeti.Orientable 𝓘(ℝ, B) M
-  · obtain ⟨o⟩ := GrassmannianEquidistribution.SmoothMetric.orientation_of_orientable ho
+  · have hor : Nonempty (TauCeti.Manifold.Orientation 𝓘(ℝ, B) M (Fin 2)) := by
+      rw [← Fact.out (p := finrank ℝ B = 2)]
+      exact ho.nonempty_orientation
+    obtain ⟨o⟩ := hor
     exact g.liouville_admissible_oriented (externalLiouville B M) o
   · have : ConnectedSpace (TauCeti.Manifold.OrientationCover 𝓘(ℝ, B) M) :=
       GrassmannianEquidistribution.OrientationLift.connected ho
