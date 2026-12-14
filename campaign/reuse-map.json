@@ -1,0 +1,279 @@
+[
+  {
+    "node": "GE-P5.3",
+    "package": "selection",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.theorem14_of_selection",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Proof.lean",
+        "line": 31,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The hsel premise is the desired approximation on the interior, assumed there even without the negative Euler restriction."
+  },
+  {
+    "node": "GE-S5-continue",
+    "package": "selection",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.EmbeddedFlow.SectionFamily.periodic_continuation",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Periodic.lean",
+        "line": 53,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.isOpen_of_smooth_families",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothFamilies.lean",
+        "line": 23,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "The section construction needs marking by the free class and passage from smooth paths to general metric parameters."
+  },
+  {
+    "node": "GE-S5-current",
+    "package": "selection",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.traversal_length",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Proof.lean",
+        "line": 34,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The period gives a single length. Simultaneous weighted current approximation for all comparison metrics is missing."
+  },
+  {
+    "node": "GE-S5-diagonal",
+    "package": "selection",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.probability_tendsto_of_smooth_tests",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/SmoothTests/Proof.lean",
+        "line": 37,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Smooth tests detect convergence but do not select one increasing sequence controlling both currents and mass."
+  },
+  {
+    "node": "GE-S5-distinct",
+    "package": "selection",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.distinct_subsequence",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Distinct.lean",
+        "line": 68,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.trace_ne_univ",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Distinct.lean",
+        "line": 38,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.base_orbit_zero",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Distinct.lean",
+        "line": 55,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.injective_subsequence_of_escape",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Residual.lean",
+        "line": 17,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Extract the intermediate strictly increasing indices before the original proof repackages the sequence."
+  },
+  {
+    "node": "GE-S5-limit",
+    "package": "selection",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.weak_limit_varying_metric",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Reference.lean",
+        "line": 106,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.angularEnergy_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean",
+        "line": 47,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Weak invariance and the angular equality case still need continuity of the current and the crossing bound."
+  },
+  {
+    "node": "GE-S5-log",
+    "package": "selection",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.conformal_traversal_length",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Length.lean",
+        "line": 73,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.period_le_of_represents",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Preserve.lean",
+        "line": 62,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Compare both minimizing representatives and take logarithms to cancel the common weight."
+  },
+  {
+    "node": "GE-S5-moments",
+    "package": "selection",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.conformal_traversal_length",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Length.lean",
+        "line": 73,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The fixed-curve formula does not give the stationarity identity for the penalized maximizer."
+  },
+  {
+    "node": "GE-S5-move",
+    "package": "selection",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.theorem14_of_selection",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Proof.lean",
+        "line": 31,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.EmbeddedFlow.SectionFamily.periodic_continuation",
+        "file": "formalization/GrassmannianEquidistribution/Dynamics/StableManifold/Periodic.lean",
+        "line": 53,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The hmove premise needs marked continuation and continuity of normalized integration for each reference neighborhood."
+  },
+  {
+    "node": "GE-S5-normalize",
+    "package": "selection",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.mass_eq_area_of_projection",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Unnormalized.lean",
+        "line": 33,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.area_ne_zero",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Borel.lean",
+        "line": 80,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Supply weak continuity of normalization at positive mass and identify the normalized marked law."
+  },
+  {
+    "node": "GE-S5-penalty",
+    "package": "selection",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "No checked strict penalty maximum or convergence of maximizing parameters for the selection family."
+  },
+  {
+    "node": "GE-S5-residual",
+    "package": "selection",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.residual_individual_of_selection",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Residual.lean",
+        "line": 40,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.theorem14_of_selection",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Proof.lean",
+        "line": 31,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Reduction",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Instantiate with reference probabilities and expose the open dense sets inside the proof. Persistence and selection remain hypotheses."
+  },
+  {
+    "node": "GE-S5-uniform",
+    "package": "selection",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.conformal_traversal_length",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Length.lean",
+        "line": 73,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Need uniform equicontinuity of weighted minima and a finite net on the parameter ball."
+  },
+  {
+    "node": "GE-S5-variation",
+    "package": "selection",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.conformal_traversal_length",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Length.lean",
+        "line": 73,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.traversal_speed",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Length.lean",
+        "line": 57,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Differentiate the continued marked representative and cancel the path term by periodic first variation."
+  }
+]
