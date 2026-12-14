@@ -1,7 +1,7 @@
 ---
 id: GE-S4-test
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 lem:current-continuity (overleaf/sections/04-currents.tex:44) · paper/sections/04-currents.tex:174-201"
 package: currents
 statement_inputs: [GE-D4-push, GE-D2-radial, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.currentTestRepresentation
 lean_module: GrassmannianYangyang.Frozen.Paper.CurrentTestRepresentation
+lean_fingerprint: n1:00000000ca4d0b5e
 ---
 
 # GE-S4-test: Common cutoff representation
