@@ -1,7 +1,7 @@
 ---
 id: GE-S3-select
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:208-227"
 package: density
 statement_inputs: [GE-D1-region, GE-D2-index, GE-D2-KS, GE-D2-jet, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere, GE-D2-radial]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.selectPrimeMark
 lean_module: GrassmannianYangyang.Frozen.Paper.SelectPrimeMark
+lean_fingerprint: n1:0000000030ecbc6e
 ---
 
 # GE-S3-select: Smooth generic selection with a fixed test
