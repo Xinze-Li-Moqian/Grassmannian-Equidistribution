@@ -22,8 +22,12 @@ From now on this session is the **Statement lead**. It owns the statement stage 
 under the bounded delegation of coordinator-assistants.md (a support role may dispatch agents through the normal launch route).
 It is not a package lead and holds no lead slot.
 
-- Scope, in owner priority order: density, support, main, geodesics, analytic, cycles, closing, fourier, special, literature;
-  angular stays with you until it gets a lead. Selection, currents, conclusion and dynamics have their own leads: hand
+- Scope: every lead-less package (density, support, main, geodesics, analytic, cycles, closing, fourier, special, literature,
+  and angular until it gets a lead). Freeze priority (owner msg_c7b5b5c6b610, supersedes the package order above it):
+  (1) definitions (GE-D nodes); (2) the literature package (external statements; 18 of its nodes in the Theorem 1.1
+  closure are not frozen, and once frozen they are citable inputs); (3) outer-ring lemmas on the critical path whose parent
+  statements are already frozen, currents, selection, density and dynamics parents first; (4) inner parents; (5) nodes
+  outside the Theorem 1.1 closure last or deferred. Keep per-node independence and the current review cap. Selection, currents, conclusion and dynamics have their own leads: hand
   their nodes over and do not touch them. When a package gets its own lead, hand it over at once (claims released, a short
   handover note to intake).
 - Per package: make freeze candidates in dependency order (as before), then launch the statement review yourself:
