@@ -1,7 +1,7 @@
 ---
 id: GE-S3-mark
 kind: step
-status: formalized
+status: accepted
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:245-265"
 package: density
 statement_inputs: [GE-D2-index, GE-D2-cover, GE-D2-KS, GE-D1-metric, GE-D1-orbit, GE-D2-return, GE-D1-sphere, GE-D1-flow]
@@ -67,3 +67,4 @@ Port the case split and lift in `formalization/GrassmannianEquidistribution/Pape
 
 - 2026-12-13 | reviewer: ctx_139ee486ebd4 | scope: statement | verdict: pass | campaign/reviews/density-statement-v2.md
 - 2026-12-13 | reviewer: ctx_a8e9ef54f790 | scope: expansion | verdict: pass | campaign/reviews/density-expansion-dynamics-ports-v1.md
+- 2026-12-13 | reviewer: ctx_19723b8cbc1c | scope: acceptance | verdict: pass | campaign/reviews/density-acceptance-v2.md

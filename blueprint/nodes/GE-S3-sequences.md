@@ -1,7 +1,7 @@
 ---
 id: GE-S3-sequences
 kind: step
-status: formalized
+status: accepted
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:276-298"
 package: density
 statement_inputs: [GE-D2-return]
@@ -86,3 +86,4 @@ For Step 4, `jets` is the closed subspace of continuous value and derivative pai
 
 - 2026-12-13 | reviewer: ctx_139ee486ebd4 | scope: statement | verdict: pass | campaign/reviews/density-statement-v2.md
 - 2026-12-13 | reviewer: ctx_fbd791b21a55 | scope: expansion | verdict: pass | campaign/reviews/density-expansion-density-and-approx.md
+- 2026-12-13 | reviewer: ctx_19723b8cbc1c | scope: acceptance | verdict: pass | campaign/reviews/density-acceptance-v2.md

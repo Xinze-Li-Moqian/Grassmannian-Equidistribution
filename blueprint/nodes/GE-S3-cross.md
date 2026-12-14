@@ -1,7 +1,7 @@
 ---
 id: GE-S3-cross
 kind: step
-status: formalized
+status: accepted
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:300-304"
 package: density
 statement_inputs: [GE-D2-KS]
@@ -67,3 +67,4 @@ Adapt the two branch constructions and transversality calculation in `formalizat
 - 2026-12-13 | reviewer: ctx_139ee486ebd4 | scope: statement | verdict: fail | campaign/reviews/density-statement-v2.md
 - 2026-12-13 | reviewer: ctx_83eb2eb00707 | scope: statement | verdict: pass | campaign/reviews/density-crossing-statement-v3.md
 - 2026-12-13 | reviewer: ctx_a8e9ef54f790 | scope: expansion | verdict: pass | campaign/reviews/density-expansion-dynamics-ports-v1.md
+- 2026-12-13 | reviewer: ctx_19723b8cbc1c | scope: acceptance | verdict: pass | campaign/reviews/density-acceptance-v2.md
