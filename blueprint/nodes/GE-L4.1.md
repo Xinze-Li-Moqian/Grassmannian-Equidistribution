@@ -38,44 +38,23 @@ See [GE-D4-push](GE-D4-push.md), [GE-D4-L](GE-D4-L.md), [GE-D2-radial](GE-D2-rad
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:173–204).
+Outline. Pass invariance to the radial weak limit, express every current test through a common cutoff, and use weak convergence of local lifts with varying integrands. For the Liouville application, apply the same result to the radially transported unnormalized finite measures (paper/sections/04-currents.tex:172–205).
 
-~~~tex
-The limit is invariant by \eqref{eq:invariance-limit} and reversal
-symmetry passes to the limit. Let $\psi$ be continuous with compact
-support on endpoint pairs. Hyperbolic lines with endpoint pairs
-in a compact neighborhood of $\supp\psi$ meet a fixed compact ball.
-Uniform tracking puts all corresponding lines for $g$ and the $g_j$
-through a common larger ball. Take
-$\chi\in C_c^\infty(\widetilde M)$ nonnegative and equal to one on
-a still larger ball. For $(h,\rho)$ equal to $(g_j,\nu_j)$ or
-$(g,\nu)$, put
-\[
- T_h(v)=\int_{\mathbb R}\chi(\gamma_v^h(t))\,dt .
-\]
-This is uniformly bounded below by a positive constant on the
-relevant lines. For starting points in $\supp\chi$, all visits to
-$\supp\chi$ occur in a common bounded time interval by minimization.
-Hence $T_h(v)$ varies continuously there with $h$ and $v$. If
-$\widetilde\rho$ denotes the local lift of $\rho$, disintegration gives
-\begin{equation}\label{eq:current-test}
- \int\psi\,d\mathcal C_h(\rho)
- =\int_{S_h\widetilde M}
-   \frac{\chi(\pi v)\psi(v_h^-,v_h^+)}{T_h(v)}\,d\widetilde\rho(v).
-\end{equation}
-The factor $\chi/T_h$ integrates to one along each relevant line.
-Define the quotient in \eqref{eq:current-test} to be zero wherever
-$T_h=0$. At such a point either the base point lies outside
-$\supp\chi$ or the endpoint pair lies outside the chosen neighborhood
-of $\supp\psi$. Thus the numerator vanishes on a neighborhood there.
-Joint continuity and the common compact support give uniform convergence
-of the integrands under radial identification.
-The lifted measures converge on compactly supported tests by a
-partition of unity in finitely many covering charts. This proves
-the assertion, including its application to $L_{g_j}\to L_g$.
-~~~
+### Step 1: Recover the invariance of the limit measure
 
-Use [GE-S2-weak](GE-S2-weak.md), [GE-S2-cont](GE-S2-cont.md), [GE-S4-test](GE-S4-test.md), [GE-S4-local](GE-S4-local.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:172-205.
+Justification: Use the limit metric $g$ as reference. Under the radial identification the pushforward of each finite input is invariant under the conjugate flow. This follows by mapping its original flow-invariance equation and applying associativity of pushforward and the inverse radial identification. Positive normalization at a fixed base point commutes with reversal, so the transported input is invariant under the reference reversal too. Apply [GE-S2-weak](GE-S2-weak.md) to the smoothly converging metrics and this weakly converging sequence of finite measures. Both invariances pass to the limit, and the conjugate flow at $g$ is the original flow because its radial self-identification is the identity. This gives both invariance conclusions of the frozen theorem before using any endpoint representatives.
+
+### Step 2: Express all endpoint integrals on the same reference bundle
+
+Justification: Fix a compactly supported continuous endpoint test. [GE-S4-test](GE-S4-test.md) provides the same cutoff for all metrics and the limit in the chosen disk. Its output includes continuous integrands on the reference sphere over the disk, a common compact support, uniform convergence there and the corresponding local-lift integral identities. For each given representative of the endpoint graph, extract the local lift from its transverse disintegration. Do this also for the limit representative. The formula applies to these lifts, including the zero-denominator convention. The theorem of the cutoff uses the actual oriented line law and its endpoint push, so this step does not require an inverse endpoint map or uniqueness of a geodesic with given ends.
+
+### Step 3: Pass to the limit in the local-lift integrals
+
+Justification: Push each local lift to the common product of the disk and the reference unit sphere by keeping the disk point and applying the radial identification to its vector. Each pushforward of a lift has the same integral of a test as the corresponding integral of its radial pullback. The map is continuous and therefore measurable. The integrands are integrable because their common compact support has finite lifted mass and their continuous restrictions to it are bounded. [GE-S4-local](GE-S4-local.md) gives uniform compact mass bounds and convergence for the uniformly varying tests on that support. Invoke it with the finite weak convergence downstairs. Substituting the identities from Step 2 yields convergence of the original integrals for the chosen endpoint test. This applies to every compactly supported continuous real test. The frozen vague topology is induced by the map sending a measure to the vector of all such integrals, so coordinatewise convergence gives the stated vague convergence.
+
+### Step 4: Apply the argument to the Liouville representatives
+
+Justification: The two measure continuity clauses of [GE-S2-cont](GE-S2-cont.md) for area and radially transported Liouville probability give weak continuity of their unnormalized product. Indeed, the area mass converges by testing area against the constant function one. For each bounded continuous reference-sphere test, its integral against the unnormalized measure is the real area mass times its integral against the transported probability. Both factors converge. The unnormalized measure is exactly the input of the frozen Liouville current graph. Each provided sequence representative therefore supplies the corresponding flow and reversal invariances by the endpoint graph. Apply Steps 1–3 to the unnormalized measures and the given sequence and limit representatives. This proves the second convergence clause with area mass $A_g$.
 
 ## Lean correspondence
 
@@ -83,7 +62,8 @@ The candidate uses finite measures on the varying unit spheres and weak converge
 
 ## Open issues
 
-
+- [filled] The varying-test passage uses uniform compact mass bounds and convergence on the actual radially transported lifts.
+- [note] The exact cutoff and local-lift statement candidates must be frozen before the sketch can use them.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_214295c735f2 | scope: statement | verdict: pass | campaign/reviews/currents-continuity-length-orbit-statement-v1.md

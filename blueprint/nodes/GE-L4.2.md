@@ -39,34 +39,19 @@ See [GE-D4-length](GE-D4-length.md), [GE-D4-mass](GE-D4-mass.md), [GE-D1-region]
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:219–240).
+Outline. Use the ordered mixed Liouville count to obtain the length inequality. For a conformal change rewrite the target speed as a function of the footpoint and integrate it against the projected source Liouville measure (paper/sections/04-currents.tex:218–241).
 
-~~~tex
-Consider an actual lifted $g$-line and an actual lifted $h$-line.
-Linked endpoints force a meeting, although there can now be several.
-For a fixed $g$-line the tangent $h$-lines have transverse Liouville
-measure zero. In the two-dimensional space of $h$-lines these are
-the image of the smooth one-parameter family of tangent initial
-data, using countably many flow boxes. Thus almost every linked pair
-contributes at least one transverse crossing.
+### Step 1: Keep the mixed count in the extended nonnegative range
 
-Count all transverse crossings modulo deck transformations, retaining
-the crossing point as part of the data. Forgetting that point on
-linked pairs counts each pair at least once. Equivalently, one may
-first fix a fundamental domain on linked pairs and sum over all
-their crossings, then use the crossing point to choose a fundamental
-domain and include also crossings of unlinked pairs. Tonelli's
-theorem and \eqref{eq:crofton-density} for $h$ along a $g$-line
-give a density $2|v|_h/\pi$ per unit of $g$-arclength. Integrating
-against the transverse $g$-Liouville measure therefore gives
-\[
- i(C_g,C_h)\le\frac{2}{\pi}\int_{S_gM}|v|_h\,dL_g(v).
-\]
-Now use \eqref{eq:length-current} and, for $h=e^{2f}g$, the equality
-$|v|_h=e^f$ on $S_gM$.
-~~~
+Justification: For the supplied source and target Liouville representatives use [GE-S4-count](GE-S4-count.md) in the same auxiliary disk and with the same linked-pair transversal. Its bound is $i(C_g,C_h)\le \operatorname{ofReal}\bigl((2/\pi)I\bigr)$, where $I=\int_{S_gM}|v|_h\,dL_g(v)$. The target norm is continuous on the compact source unit sphere. It is bounded and integrable against the finite source measure, and its integral is nonnegative. The right side is finite, so the intersection mass is finite before taking the real value.
 
-Use [GE-S4-count](GE-S4-count.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:218-241.
+### Step 2: Apply the target length definition
+
+Justification: Convert the extended inequality to a real inequality using finiteness and the nonnegativity of $(2/\pi)I$. The frozen length in the target metric is $(\pi/2)i(C_g,C_h)$ with $C_h$ as the second factor. Multiplication preserves the inequality because $\pi>0$, and $(\pi/2)(2/\pi)=1$. The result is $\ell_h(C_g)\le I$.
+
+### Step 3: Compute the conformal integral by projection
+
+Justification: For $h=e^{2f}g$, the squared target norm of a $g$-unit vector over $x$ is $e^{2f(x)}$, hence its norm is $e^{f(x)}$. The probability Liouville measure projects under the footpoint map to normalized area by `GrassmannianEquidistribution.SmoothMetric.liouville_base`. Pushforward commutes with multiplication by the finite nonnegative area mass. Multiplying the normalized projection by that mass therefore gives exactly $dA_g$, using the normalization of the area probability. The integral of $e^f$ composed with the footpoint map equals the downstairs area integral of $e^f$ by the pushforward integration identity. This test is continuous and integrable by compactness and finiteness. Substituting into Step 2 gives the conformal inequality with the stated factor.
 
 ## Lean correspondence
 
@@ -74,7 +59,8 @@ The candidate applies the frozen real-valued length in the target metric to the 
 
 ## Open issues
 
-
+- [filled] The extended mixed-count inequality supplies finiteness before the real conversion.
+- [note] The mixed-count statement must be frozen before the sketch, with the same ordering and normalization used here.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_214295c735f2 | scope: statement | verdict: pass | campaign/reviews/currents-continuity-length-orbit-statement-v1.md
