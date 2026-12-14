@@ -108,9 +108,9 @@ Use [GE-S3-positive](GE-S3-positive.md), [GE-S3-clear](GE-S3-clear.md) for this 
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+The global scalar-distribution conclusion of `GrassmannianEquidistribution.lemma33` omits positivity after arbitrary cotangent transport. The frozen target `GrassmannianYangyang.analyticBound` pairs `strictPositive` and `clear` under the same `Expansion u none` premise.
 
-- Import `GrassmannianEquidistribution.lemma33` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/Analytic.lean:38` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.lemma33` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/Analytic.lean:38` at `836d63c`.
 
 ## Open issues
 
