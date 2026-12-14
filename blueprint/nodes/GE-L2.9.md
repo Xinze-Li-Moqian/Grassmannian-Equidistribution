@@ -92,3 +92,4 @@ The general operator clause depends on the external operator rule. The transport
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_250e214686f5 | scope: statement | verdict: pass | campaign/reviews/fourier-rules-statement-v1.md
+- 2026-12-14 | reviewer: ctx_a23e8456010b | scope: acceptance | verdict: pass | campaign/reviews/lead2-l29-acceptance-v1.md
