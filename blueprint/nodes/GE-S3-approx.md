@@ -69,3 +69,4 @@ Relative to registered literature inputs.
 ## Review log
 
 - 2026-12-13 | reviewer: ctx_630f15fb4d26 | scope: statement | verdict: pass | campaign/reviews/density-statement-v1.md
+- 2026-12-13 | reviewer: ctx_87d623925ef0 | scope: statement | verdict: pass | campaign/reviews/density-approx-statement-v2.md
