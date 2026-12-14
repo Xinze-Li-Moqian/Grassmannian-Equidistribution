@@ -11,6 +11,7 @@ public import GrassmannianYangyang.Frozen.Geometry.AreaProbability
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.TangentLines
+import GrassmannianYangyang.Provider.Paper.SphereImplication
 
 @[expose] public noncomputable section
 
@@ -34,6 +35,7 @@ local notation "S" => UnitSphere g
 theorem sphereImplication
     (h : 0 < surfaceEuler B M) : (∀ a : ℕ → MarkedOrbit g,
   ProjectedEquidistributed a (baseProjection g) (areaProbability g) →
-  ProjectedEquidistributed a (lineProjection g) (lineProbability g)) := by sorry
+  ProjectedEquidistributed a (lineProjection g) (lineProbability g)) :=
+  Provider.sphereImplication g h
 
 end GrassmannianYangyang
