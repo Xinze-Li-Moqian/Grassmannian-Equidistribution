@@ -30,6 +30,8 @@ open scoped GrassmannianEquidistribution.SmoothMetric
 
 namespace GrassmannianYangyang.Provider
 
+section Helpers
+
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
   {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
   [CompactSpace M] [T2Space M]
@@ -173,6 +175,18 @@ private theorem regular_support_flow (μ : ProbabilityMeasure S) (h : μ ∈ adm
     exact h'
   exact ⟨fun hz ↦ by simpa [← g.flow.map_add] using hmap (-t) _ hz, hmap t z⟩
 
+end Helpers
+
+variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
+  [Fact (finrank ℝ B = 2)] {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
+  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
+
+variable (g : GrassmannianYangyang.SmoothMetric B M)
+  (o : TauCeti.Manifold.Orientation 𝓘(ℝ, B) M (Fin 2))
+local notation "S" => UnitSphere g
+local notation "R" => RiemannianBundle (fun x : M ↦ TangentSpace 𝓘(ℝ, B) x)
+
 /-- Smooth invariant representative near a conjugate orbit which misses
 the measure support. -/
 theorem regular (μ : ProbabilityMeasure S) (h : μ ∈ admissible g) (z : S)
@@ -191,8 +205,8 @@ theorem regular (μ : ProbabilityMeasure S) (h : μ ∈ admissible g) (z : S)
   let _ : R := ⟨g.toRiemannianMetric⟩
   let ℓ : Measure S := liouville g
   let _ : ℓ.IsOpenPosMeasure := g.liouville_open_pos
-  obtain ⟨u, ⟨hu, hseries⟩, -, hX, hzero, hone⟩ :=
-    (positiveModes g o).1 _ ((positiveModes g o).2 μ h)
+  have hpositive := GrassmannianYangyang.positiveModes g o
+  obtain ⟨u, ⟨hu, hseries⟩, -, hX, hzero, hone⟩ := hpositive.1 _ (hpositive.2 μ h)
   have hzero' : HasMode o u 0 (functionPairing ℓ (fun _ ↦ 1)) := by
     intro f hf
     rw [hzero f hf]
@@ -201,16 +215,16 @@ theorem regular (μ : ProbabilityMeasure S) (h : μ ∈ admissible g) (z : S)
     intro f hf
     rw [hone f hf]
     simp [functionPairing]
-  have hsing := (externalSingularSupport g o u _ _ hu hX (smoothTest_const 1)
+  have hsing := (GrassmannianYangyang.externalSingularSupport g o u _ _ hu hX (smoothTest_const 1)
     (smoothTest_const 0) hzero' hone').2.2
   let C := {w : S | HasConjugatePoints g (fun t ↦ baseProjection g (geodesicFlow g t w))}
-  have hC := (indexCriterion (B := B) (M := M)).2.2.1 g
+  have hC := (GrassmannianYangyang.indexCriterion (B := B) (M := M)).2.2.1 g
   let W := C ∩ μ.toMeasure.supportᶜ
   have hW : IsOpen W := hC.1.inter Measure.isClosed_support.isOpen_compl
   have hCW : ∀ w ∈ W, w ∉ singularSupport o ℓ u := fun w hw hws ↦ hsing w hws hw.1
   obtain ⟨F, hF⟩ := exists_representative o ℓ u
   have hrep := regular_glue g o u F W hu fun w hw ↦ hF w (hCW w hw)
-  have hl := g.liouville_admissible_oriented (externalLiouville B M) o
+  have hl := g.liouville_admissible_oriented (GrassmannianYangyang.externalLiouville B M) o
   have hflow (t : ℝ) : ℓ.map (g.flow t) = ℓ :=
     congrArg ProbabilityMeasure.toMeasure (hl.flowInvariant t)
   refine ⟨W, F, hW, ?_, disjoint_sdiff_left, ⟨u, hu, ?_, hrep⟩, ?_⟩
