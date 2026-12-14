@@ -1,7 +1,7 @@
 ---
 id: GE-T2.10
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "§2 Theorem 2.10 · Strohmaier–Witten Prop. D.2, v2 p. 36 · thm:unique-continuation (overleaf/sections/02-preliminaries.tex:287) · overleaf/sections/02-preliminaries.tex:286-294 · paper/sections/02-preliminaries.tex:258-265"
 package: literature
 statement_inputs: [GE-D2-wave]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalUniqueContinuation
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalUniqueContinuation
+lean_fingerprint: n1:00000000dbab2994
 ---
 
 # GE-T2.10: Theorem 2.10 · Strohmaier–Witten Prop. D.2, v2 p. 36
