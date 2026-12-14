@@ -72,7 +72,7 @@ The project deliberately reads the local product condition of GR p. 19 up to the
 Confirm the one-ε formulation with continuous surjective time change against GR Definition 1.1 p. 2 during statement review.
 
 Propose external GE-X-GR-model for compact metrizability and the continuous expansive mixing flow with local product structure induced by all real times on this quotient of a closed oriented smooth genus>1 surface without focal points. Propose GE-X-GR-strip for the flat strip and bounded convex horosphere section assertions on its cover. An abstract semiconjugacy alone does not identify the fibres.
-- Citation support (owner check msg_1e7fc15f972a): although the statement cites only Gelfert–Ruggiero Theorem 5.1(iv), uniqueness up to orbit uses Lemma 5.9 on the cover, transported through the locally isometric covering of Remark 4.9 below the covering scale (see GE-X-GR-model).
+- [note] Citation support (owner check msg_1e7fc15f972a): although the statement cites only Gelfert–Ruggiero Theorem 5.1(iv), uniqueness up to orbit uses Lemma 5.9 on the cover, transported through the locally isometric covering of Remark 4.9 below the covering scale (see GE-X-GR-model).
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_b81aa6c7ee1f | scope: statement | verdict: pass | campaign/reviews/special-leaves-statement-v1.md
