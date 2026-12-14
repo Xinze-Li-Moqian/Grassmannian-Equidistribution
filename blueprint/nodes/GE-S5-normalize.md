@@ -62,7 +62,7 @@ $$
  (c \cdot \mu.\mathrm{toFiniteMeasure}).\mathrm{normalize} = \mu.
 $$
 
-Justification: Because `liouville r` is a probability measure on `UnitSphere r` (`[Nonempty M]`), `IsProbabilityMeasure.nonempty` (or `(liouville r).nonempty`) yields `Nonempty (UnitSphere r)`, providing the instance needed by `FiniteMeasure.normalize`. For any $c \neq 0$ and $\mu \in \mathrm{ProbabilityMeasure}(S_r M)$, the finite measure $\sigma := c \cdot \mu.\mathrm{toFiniteMeasure}$ has mass $\sigma.\mathrm{mass} = c \cdot 1 = c \neq 0$, so $\sigma \neq 0$. By `FiniteMeasure.toMeasure_normalize_eq_of_ne_zero`, the underlying measure of $\sigma.\mathrm{normalize}$ is
+Justification: Because `liouville r` is a probability measure on `UnitSphere r` (`[Nonempty M]`), `MeasureTheory.nonempty_of_isProbabilityMeasure` yields `Nonempty (UnitSphere r)`, providing the instance needed by `FiniteMeasure.normalize`. For any $c \neq 0$ and $\mu \in \mathrm{ProbabilityMeasure}(S_r M)$, the finite measure $\sigma := c \cdot \mu.\mathrm{toFiniteMeasure}$ has mass $\sigma.\mathrm{mass} = c \cdot 1 = c \neq 0$, so $\sigma \neq 0$. By `FiniteMeasure.toMeasure_normalize_eq_of_ne_zero`, the underlying measure of $\sigma.\mathrm{normalize}$ is
 $$
  (\sigma.\mathrm{mass})^{-1} \cdot (\sigma : \mathrm{Measure}\;S_r M) = c^{-1} \cdot (c \cdot (\mu : \mathrm{Measure}\;S_r M)) = (\mu : \mathrm{Measure}\;S_r M),
 $$
