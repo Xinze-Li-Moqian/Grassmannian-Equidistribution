@@ -400,6 +400,9 @@ The live request queue is maintained in `campaign/events.jsonl` / `campaign/queu
 - **2026-12-13 `msg_b1d8bbce020e`** — From statement lead (`ctx_8faa6c2760cb`): `literature` candidate `GE-X-blpSzego` ready at `ae19a433d3b7939a3e23cb35ec1c365b920bf9c3`. `check-receipt /tmp/receipt-szego`: `2 hash claims, 0 mismatches, 0 unchecked`. Logged for digest.
 - **2026-12-13 `msg_0e3759233aa9`** — Incremental statement PASS: `GE-L2.9` (`ctx_250e214686f5`, `c1c8370b8`). Logged for digest.
 - **2026-12-13 `msg_df432bb90f24`** — From currents lead (`ctx_ba9c3ab674ba`): priority `GE-L4.1` and `GE-L4.2` at `146ec0ab94d58a1980e44a6a0eeebb5b86c2fab4` request `statement_inputs` front-matter replacements (`currents-GE-L4.1-review.log`, `currents-GE-L4.2-review.log`). Forwarded to coordinator (`msg_f218983953db`) and queued as `a45`.
+- **2026-12-13 `msg_9a5cfb5e43db`** — Incremental statement PASS: `GE-L3.3` (`ctx_ad524123e1b0`, `9eb5c7b3b`). Logged for digest.
+- **2026-12-13 `msg_522d629a5c48`** — From statement lead (`ctx_8faa6c2760cb`): `Paper.Definitions.Fourier.ModeDensity` imports `Paper.Section02.Disintegration.Proof` and `Paper.External.LiStaffa` has a Section dependency; asks coordinator to decide interface-change route. Forwarded to coordinator (`msg_3a83bfb16d27`) and queued as `a46`.
+- **2026-12-13 `msg_f1fb68acac93`** — From conclusion lead (`ctx_e5f7c27d582e`): `GE-S6-empty` and `GE-S6-hopfIndex` blocked on 5 upstream `Section02` imports (`ConjugateDirectionIffNegativeIndex`, `LiouvilleAdmissible`, `OrientationCover`, `OrientationDoubleCover`, `SheetLift`). Forwarded to coordinator (`msg_3334bfba82e9`) and queued as `a47` (tier 1).
 
 ## Pending / Open Issues
 - `GE-S4-bigon` & `GE-S4-frame` statement FAIL (`msg_cf9c22a6d6bb`, `ctx_534e4deb1cf6`): coordinator assistant (`ctx_8faa6c2760cb`) submitted revised candidates at `1064461022842e4eb9baf6deae0ec77954cb577f` (`msg_9306a60edd17`); awaiting statement review relaunch.
