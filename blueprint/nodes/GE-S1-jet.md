@@ -1,7 +1,7 @@
 ---
 id: GE-S1-jet
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · audit/CLOSING_LEMMA.md:55-75"
 package: closing
 statement_inputs: [GE-D1-metric]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.realizeTangentJet
 lean_module: GrassmannianYangyang.Frozen.Paper.RealizeTangentJet
+lean_fingerprint: n1:000000004eb918db
 ---
 
 # GE-S1-jet: Realize nearby marked tangent data
