@@ -18,6 +18,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
   - `jacobi`: `ctx_ecf3b2e00f26`
   - `measures`: `ctx_842d321192f9`
   - `conclusion`: `ctx_58bf1285d338`
+  - `selection`: `ctx_b40b550fd859`
 
 ## Received Reports
 - **2026-12-13 `msg_f90c54b136f2`** — From `conclusion` lead (`ctx_58bf1285d338` / `structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d`), Subject: `Conclusion statement batch and custody receipt`.
@@ -233,6 +234,7 @@ Initialized 2026-12-13 at `3b76ac402a056ac1ae563ff2cd2387a40d850376`.
 - **2026-12-13 `msg_9306a60edd17`** — From coordinator assistant (`ctx_8faa6c2760cb` / `structworker_238679f6-0522-4dcd-ac33-d07da4ecb19f`): `angular statement candidates ready` (revised `GE-S4-bigon, GE-S4-frame` at `1064461022842e4eb9baf6deae0ec77954cb577f`; all 4 blob hashes verified via `campaign_ops.py receipt-hashes`). Logged for digest (awaiting statement review relaunch).
 - **2026-12-13 `msg_4968133b6cd9`** — From coordinator assistant (`ctx_8faa6c2760cb` / `structworker_238679f6-0522-4dcd-ac33-d07da4ecb19f`): `density statement candidates ready` (batch 2 of 8: `GE-S3-sequences, GE-S3-C2, GE-S3-cross, GE-S3-mark, GE-S3-open, GE-S3-hyper, GE-S3-select, GE-S3-disk` at `7774237f5f59d1ed1b115e8581d04d20fa960f1b`; `check-receipt`: `16 hash claims, 0 mismatches, 0 unchecked`). Logged for digest (awaiting statement review launch).
 - **2026-12-13 `msg_019a9663f1a6`** — From coordinator assistant (`ctx_8faa6c2760cb` / `structworker_238679f6-0522-4dcd-ac33-d07da4ecb19f`): `fourier statement candidates ready` (`GE-D2-mode`, 22 direct statement consumers, at `09a8148d1fa468c1879ac5e4aad6982a0dd5f4f5`; `check-receipt`: `2 hash claims, 0 mismatches, 0 unchecked`). Logged for digest (awaiting statement review launch).
+- **2026-12-13 `msg_f918cd8bed42`** — From `selection` lead (`ctx_b40b550fd859` / `structworker_7f2100a1-e940-489f-b28d-d6cc9f57b1b3`): `selection lead: child Run, 2/2 standing workers provisioned, expansion review v1 launched` (child Run `run_d26569f797bd`, claimed `GE-P5.3, GE-S5-distinct, GE-S5-move, GE-S5-residual`, 2 standing prepare workers `ctx_f208915892a9` in progress & `ctx_79ac167cef68` retained, expanded proofs committed at `442c296bfb5a097be248d2960fc620a1a210667e`, batched expansion review `selection-expansion-v1` active under `ctx_390dd4e43afb` / Claude Opus 5.5 Medium). Logged for digest.
 
 ## Pending / Open Issues
 - `GE-S4-bigon` & `GE-S4-frame` statement FAIL (`msg_cf9c22a6d6bb`, `ctx_534e4deb1cf6`): coordinator assistant (`ctx_8faa6c2760cb`) submitted revised candidates at `1064461022842e4eb9baf6deae0ec77954cb577f` (`msg_9306a60edd17`); awaiting statement review relaunch.
