@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.angularCutoffs
 lean_module: GrassmannianYangyang.Frozen.Paper.AngularCutoffs
 lean_fingerprint: n1:0000000072846e20
+provider_target: GrassmannianYangyang.Provider.angularCutoffs
+provider_module: GrassmannianYangyang.Provider.Paper.AngularCutoffs
+layer: paper
 ---
 
 # GE-S3-cut: Angular cutoffs
@@ -50,9 +53,9 @@ Justification: Commutativity and the derivative identity for smooth compactly su
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+The provider uses the fixed plateau and repeated normalized convolution from `GrassmannianEquidistribution.Microlocal.Mollification.plateau`. It proves the pointwise high-order derivative bound by assigning one derivative to each mollifier and bounding its L¹ mass after rescaling. Taking real parts preserves the common support and plateau and gives the required real-valued cutoffs.
 
-- Import `GrassmannianEquidistribution.Microlocal.exists_angular_cutoffs` from `formalization/GrassmannianEquidistribution/Analysis/Fourier/Angular/Cutoff.lean:129` at `836d63c`.
+- Adapt the construction in `GrassmannianEquidistribution.Microlocal.exists_angular_cutoffs` from `formalization/GrassmannianEquidistribution/Analysis/Fourier/Angular/Cutoff.lean:129` at `836d63c`. That declaration estimates Fourier decay. The provider establishes the pointwise derivative estimate in the frozen statement.
 
 ## Open issues
 
