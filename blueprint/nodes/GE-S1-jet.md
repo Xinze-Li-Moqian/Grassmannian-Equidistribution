@@ -1,7 +1,7 @@
 ---
 id: GE-S1-jet
 kind: step
-status: statement-frozen
+status: formalized
 source: "§1 cor:smooth-closing (overleaf/sections/01-introduction.tex:49) · audit/CLOSING_LEMMA.md:55-75"
 package: closing
 statement_inputs: [GE-D1-metric]

@@ -1,6 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+import GrassmannianYangyang.Provider.Paper.RealizeTangentJet
 
 @[expose] public noncomputable section
 
@@ -29,6 +30,7 @@ theorem realizeTangentJet
     ∀ k : ℕ, TendstoUniformlyOn
       (fun n ↦ iteratedFDeriv ℝ k ((chartAt B x) ∘ F n ∘ (chartAt B x).symm))
       (iteratedFDeriv ℝ k (id : B → B)) atTop K) ∧
-      ∀ᶠ n in atTop, tangentMap IB IB (F n) z = w n := by sorry
+      ∀ᶠ n in atTop, tangentMap IB IB (F n) z = w n :=
+  Provider.realizeTangentJet z hz w hw
 
 end GrassmannianYangyang
