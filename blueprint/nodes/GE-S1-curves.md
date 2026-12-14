@@ -1,7 +1,7 @@
 ---
 id: GE-S1-curves
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:25-43 · overleaf/sections/02-preliminaries.tex:64-69 · paper/sections/01-introduction.tex:47-49"
 package: main
 statement_inputs: [GE-D1-curve, GE-D1-orbit, GE-D1-flow, GE-D1-base, GE-D1-metric, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.closedGeodesicOrbits
 lean_module: GrassmannianYangyang.Frozen.Paper.ClosedGeodesicOrbits
+lean_fingerprint: n1:0000000063961215
 ---
 
 # GE-S1-curves: Marked orbit and curve correspondence
@@ -50,3 +51,5 @@ Strict library implementation for the indicated claim or its stated specializati
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_50421e8a8b40 | scope: statement | verdict: fail | campaign/reviews/main-pair-statement-v1.md
+- 2026-12-13 | reviewer: ctx_4e2dc582367f | scope: statement | verdict: pass | campaign/reviews/main-curves-statement-v2.md

@@ -1,7 +1,7 @@
 ---
 id: GE-S1-smooth
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:61-64 · paper/sections/01-introduction.tex:55-59"
 package: main
 statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-base, GE-D1-normal, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.extendTests
 lean_module: GrassmannianYangyang.Frozen.Paper.ExtendTests
+lean_fingerprint: n1:000000003c432751
 ---
 
 # GE-S1-smooth: Smooth tests suffice on the base
@@ -48,3 +49,4 @@ Strict library implementation for the indicated claim or its stated specializati
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_50421e8a8b40 | scope: statement | verdict: pass | campaign/reviews/main-pair-statement-v1.md
