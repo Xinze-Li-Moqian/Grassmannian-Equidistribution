@@ -1,7 +1,7 @@
 ---
 id: GE-S5-uniform
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:143-156"
 package: selection
 statement_inputs: [GE-D5-conformal, GE-D4-length, GE-D4-curve, GE-D4-L, GE-D4-current, GE-D4-intersection, GE-D1-metric, GE-D1-region, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.uniformLengthConvergence
 lean_module: GrassmannianYangyang.Frozen.Paper.UniformLengthConvergence
+lean_fingerprint: n1:000000006b1ddb73
 ---
 
 # GE-S5-uniform: Uniform convergence on compact parameter balls
