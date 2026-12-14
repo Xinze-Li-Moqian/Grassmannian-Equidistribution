@@ -65,3 +65,4 @@ Justification: With $m$ pieces and $B=1+∑_i‖f_i‖_∞$, take $k≥3$ so lar
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_b81aa6c7ee1f | scope: statement | verdict: pass | campaign/reviews/special-leaves-statement-v1.md
+- 2026-12-14 | reviewer: ctx_caba422cdd1a | scope: acceptance | verdict: pass | campaign/reviews/lead-3-orbit-blocks-acceptance.md
