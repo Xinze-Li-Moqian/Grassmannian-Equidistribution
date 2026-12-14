@@ -1,6 +1,6 @@
 # 数学等价性审计
 
-2026-12-14 · [修订稿](main.pdf) · [比较基线](before-dynamics-revision.zip) · [记号对照](GLOBAL_NOTATION_MIGRATION.md)
+2026-12-14 · [修订稿](../../main.pdf) · [比较基线](../backups/before-dynamics-revision.zip) · [记号对照](GLOBAL_NOTATION_MIGRATION.md)
 
 **结论**　本轮从旧稿的无向线测度转为反向不变的单位切丛测度。对固定度量和变度量两种极限，转换均可逆。未发现由本轮替换引入的额外方向假设、周期重数损失或归一化因子变化。以下核验以备份和最终源码为依据，针对命题等价性及证明接口。未完成的证明仍须作者完成，文献结果沿用稿中所引版本。
 
