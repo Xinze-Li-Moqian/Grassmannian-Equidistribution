@@ -94,3 +94,4 @@ Partial. The cited declarations cover ingredients only.
 The general operator clause depends on the external operator rule. The transport specialization alone does not prove it.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_250e214686f5 | scope: statement | verdict: pass | campaign/reviews/fourier-rules-statement-v1.md
