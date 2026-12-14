@@ -80,3 +80,4 @@ Propose external GE-X-BLP-genusZero for Lemma 2.2(i) p. 9, dim ker(η₋ on smoo
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_b81aa6c7ee1f | scope: statement | verdict: pass | campaign/reviews/special-leaves-statement-v1.md
+- 2026-12-14 | reviewer: ctx_6ebe638ff15a | scope: expansion | verdict: pass | campaign/reviews/special-research-expansion-v1.md

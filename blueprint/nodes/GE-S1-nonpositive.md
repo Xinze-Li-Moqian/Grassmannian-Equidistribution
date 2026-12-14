@@ -68,3 +68,4 @@ Propose two external children. GE-X-RHW (Thm. 1.1 p. 1) gives Liouville ergodici
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_9540dcaf6b52 | scope: statement | verdict: pass | campaign/reviews/special-rigidity-statement-v1.md
+- 2026-12-14 | reviewer: ctx_6ebe638ff15a | scope: expansion | verdict: pass | campaign/reviews/special-research-expansion-v1.md
