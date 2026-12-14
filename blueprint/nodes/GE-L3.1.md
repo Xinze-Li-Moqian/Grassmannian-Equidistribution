@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.supportInclusion
 lean_module: GrassmannianYangyang.Frozen.Paper.SupportInclusion
+provider_target: GrassmannianYangyang.Provider.supportInclusion
+provider_module: GrassmannianYangyang.Provider.Paper.SupportInclusion
+layer: paper
 lean_fingerprint: n1:0000000000978e76
 ---
 
@@ -57,6 +60,8 @@ Justification: Take the sheet-average lift μ̂ of μ. [GE-L2.2](GE-L2.2.md) giv
 ## Lean correspondence
 
 Relative to registered literature inputs.
+
+Provider implementation: `GrassmannianYangyang.Provider.supportInclusion` in `GrassmannianYangyang.Provider.Paper.SupportInclusion` follows Steps 1–4 directly: on any oriented closed connected surface, `GrassmannianYangyang.regular` (`GE-S3-regular`), `GrassmannianYangyang.positiveJacobi` (`GE-S3-J`), and `GrassmannianYangyang.positiveJacobiSolutions` (`GE-L2.4`) contradict conjugacy outside support (Steps 1–2); in the nonorientable case, `GrassmannianEquidistribution.OrientationLift.connected` and `GrassmannianEquidistribution.OrientationLift.sphereTwoSheeted` lift each conjugate direction to the connected orientation double cover with `GrassmannianEquidistribution.OrientationLift.canonical` (Step 3), while `GrassmannianYangyang.orientationDoubleCover` (`GE-L2.2`) and `GrassmannianYangyang.liftSupport` (`GE-S3-cover`) lift admissibility and descend closed support (Step 4).
 
 - Import `GrassmannianEquidistribution.SmoothMetric.lemma31` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Proof.lean:36` at `836d63c`.
 - Adapt `ExternalInputs.support` from `formalization/ExternalInputs/SupportApplications.lean:33` at `836d63c`.
