@@ -13,6 +13,9 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.smoothReturnFamily
 lean_module: GrassmannianYangyang.Frozen.Paper.SmoothReturnFamily
+provider_target: GrassmannianYangyang.Provider.smoothReturnFamily
+provider_module: GrassmannianYangyang.Provider.Paper.SmoothReturnFamily
+layer: paper
 lean_fingerprint: n1:000000004a49a8d9
 ---
 
