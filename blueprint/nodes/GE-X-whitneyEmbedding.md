@@ -1,7 +1,7 @@
 ---
 id: GE-X-whitneyEmbedding
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "Whitney §8 Thm. 1 p. 654 · paper/sections/03-conjugate-points.tex:306-313"
 package: literature
 statement_inputs: [GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalWhitneyEmbedding
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalWhitneyEmbedding
+lean_fingerprint: n1:00000000281c72ed
 ---
 
 # GE-X-whitneyEmbedding: Whitney §8 Thm. 1 p. 654
