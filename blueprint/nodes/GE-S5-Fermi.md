@@ -38,9 +38,27 @@ See [GE-D1-region](GE-D1-region.md), [GE-D5-conformal](GE-D5-conformal.md).
 
 ## Proof
 
-Outline. Multiply by a normal cutoff equal to one near r=0. On the trace f=df=0 and Δf=−χ. Substitute into K_new=e^(−2εf)(K_g−εΔf) and the conformal connection formula.
+Outline. Construct the functions before choosing any coefficients, then compute their jets along the trace (paper/sections/05-selection.tex:50–56,62–76). Rewrite the conformal metric and orbit arguments of `SmoothMetric.conformal` and `SmoothMetric.conformal_same_orbit` for the signed finite family.
 
-Use [GE-S5-self](GE-S5-self.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:62-76.
+### Step 1: Separate the compact parameter supports from other visits
+
+Justification: For a prime traversal [GE-S5-self](GE-S5-self.md) supplies isolated arcs by avoiding the finite projections of self-pairs. Here the hypothesis already supplies uniqueness at every s∈I, so the construction works without a further primeness assumption. Put S equal to the union of the finitely many closed supports in one period. Periodicity and exclusion of 0 from I exclude a neighborhood of the seam at both ends, making S compact inside I. If S is empty use zero functions. Otherwise cover S by finitely many intervals with closure inside I and merge overlaps, enlarging slightly within I to get disjoint intervals with disjoint closures. Choose smaller intervals still covering S. The curve on each larger closed interval is an injective immersion and hence embedded. Its smaller closed subarc has compact image disjoint from the image of the parameter circle outside the larger open interval, by uniqueness.
+
+### Step 2: Choose normal coordinates on each arc
+
+Justification: Along each larger interval transport a unit normal N parallel to the geodesic. Define F(s,r) by the base of the time-r geodesic flow from (c(s),N(s)). At r=0 the derivative columns are the unit tangent and N(s), so F is a local diffeomorphism. Shrinking the width gives injectivity over the closed interval. Otherwise two distinct preimages with normal coordinates tending to zero would have subsequential limits with equal base images, hence the same parameter, contradicting local injectivity there. Use a slight interval extension for endpoint charts. By compact separation shrink again so the tube over each smaller closed interval misses the trace outside the larger interval and the other such tubes. Inside the larger interval injectivity identifies every trace visit to this tube with r=0.
+
+### Step 3: Extend the controls and check every real time
+
+Justification: In each tube take fᵢ(F(s,r))=−r²χᵢ(s)ρ(r)/2 with a smooth normal cutoff supported inside the width and equal to one near zero. The parameter supports lie in the smaller intervals, so the pieces extend smoothly by zero and sum to a global fᵢ. Its support meets the trace only at parameters in the support of χᵢ modulo T. Outside that support χᵢ vanishes and fᵢ vanishes in a neighborhood of the trace point. At a support parameter, including a zero of χᵢ there, use the local formula with ρ=1. Translating the parameter by an integer multiple of T gives the required chart germ at any real time, with the same flow description and orthogonal unit normal derivative. No global choice of normal is required.
+
+### Step 4: Compute the jets for arbitrary signed sums
+
+Justification: At r=0 each fᵢ and its differential vanish. Its second derivatives in the tangential, mixed and normal directions are respectively 0, 0 and −χᵢ(s). The connection correction in the Hessian vanishes because dfᵢ=0. The two coordinate directions are orthonormal there, so Δ_g fᵢ=−χᵢ with Δ=div grad, also valid off the supports. For u=∑ εᵢfᵢ the value and differential vanish and Δ_g u=−∑ εᵢχᵢ. Thus exp(2u)=1 with zero differential on the trace. Differentiating the metric components in any chart gives the identical first jet, hence unchanged speed and Levi-Civita connection there.
+
+### Step 5: Evaluate the exact curvature change
+
+Justification: In a g-normal orthonormal chart at a trace point the conformal connection difference has components δᵏᵢuⱼ+δᵏⱼuᵢ−gᵢⱼuᵏ. These vanish at the point, so only derivatives of the difference enter the curvature change. The component pairing R(e₁,e₂)e₂ with e₁ changes by ∂₁(−u₁)−∂₂(u₂)=−Δ_g u there. The metric is unchanged at that point, and scalar curvature is twice Gaussian curvature in dimension two. Thus the new half scalar curvature is the old one plus ∑ εᵢχᵢ(t), with no restriction on signs or overlap.
 
 ## Lean correspondence
 
