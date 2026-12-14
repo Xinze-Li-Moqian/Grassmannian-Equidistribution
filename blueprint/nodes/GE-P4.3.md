@@ -170,3 +170,4 @@ Original proof ingredients in `formalization/GrassmannianEquidistribution/Paper/
 Proof still requires the crossing estimate and the self-pairing part of Crofton. Neither is a hypothesis of the proposition.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_014c138374af | scope: statement | verdict: pass | campaign/reviews/angular-statement-v4.md
