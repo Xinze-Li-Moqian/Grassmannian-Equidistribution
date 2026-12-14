@@ -1793,17 +1793,17 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Jacobian": {
-   "commit": null,
+   "commit": "f7df27ff53ca772ebf05190b964054682e7c84ad",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Normed.Module.ProductDeterminant",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Change"
    ],
    "depth": 10,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-223",
    "lines": 96,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:18:50+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.JointAction": {
    "commit": "a1e04f56280d2480bac6bccf8d37a5639aeacaa0",
@@ -1894,11 +1894,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.JointAction"
    ],
    "depth": 10,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-224",
    "lines": 127,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:18:27+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Vertical": {
    "commit": "20743f4304b48caae86ad6a8d1b5399f8a6a580c",
