@@ -1,7 +1,7 @@
 ---
 id: GE-S5-displacement
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§5 lem:minimizing (overleaf/sections/05-selection.tex:6) · paper/sections/05-selection.tex:18-24"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-region]
@@ -13,6 +13,7 @@ variant: generalized
 ml: []
 lean_target: GrassmannianYangyang.displacement
 lean_module: GrassmannianYangyang.Frozen.Paper.Displacement
+lean_fingerprint: n1:000000004f50637d
 ---
 
 # GE-S5-displacement: Asymptotic displacement lower bound
