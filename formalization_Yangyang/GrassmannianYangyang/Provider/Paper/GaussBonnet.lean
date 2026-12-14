@@ -47,13 +47,16 @@ private theorem gaussBonnet_small
   exact mul_left_cancel₀ (Nat.cast_ne_zero.mpr Nat.card_pos.ne')
     (hcover.trans (by ring))
 
+universe u v
+
 /-- The complete orientation-free Gauss–Bonnet formula for the frozen paper statement. -/
 theorem gaussBonnet
-    {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
-    {M : Type*} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
-    [CompactSpace M] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M]
-    [BorelSpace M] [ConnectedSpace M] (g : SmoothMetric B M) :
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
+    (g : SmoothMetric B M) :
     (∫ x : M, g.scalarCurvature x / 2 ∂(area g : Measure M)) =
       2 * Real.pi * (surfaceEuler B M : ℝ) := by
   let P := EuclideanSpace ℝ (Fin 2)
