@@ -1,7 +1,7 @@
 ---
 id: GE-S3-hyper
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:229-243"
 package: density
 statement_inputs: [GE-D2-index, GE-D2-return, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere, GE-D2-jet]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.nearbyHyperbolic
 lean_module: GrassmannianYangyang.Frozen.Paper.NearbyHyperbolic
+lean_fingerprint: n1:000000005d4b43e4
 ---
 
 # GE-S3-hyper: Hyperbolic mark retaining the same variation
