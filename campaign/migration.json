@@ -649,14 +649,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.Asymptotic": {
-   "commit": null,
+   "commit": "514ca9e052772fc5f34079ffa11ef879384387c1",
    "deps": [],
    "depth": 0,
    "holder": "Lead 6",
    "id": "MIG-023",
    "lines": 87,
-   "since": "2026-12-14T16:25:35+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:26:18+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.AsymptoticPhase": {
    "commit": null,
