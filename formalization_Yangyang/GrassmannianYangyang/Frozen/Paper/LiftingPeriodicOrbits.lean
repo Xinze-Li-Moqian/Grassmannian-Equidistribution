@@ -6,6 +6,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
+import GrassmannianYangyang.Provider.Paper.LiftingPeriodicOrbits
 
 @[expose] public noncomputable section
 
@@ -62,6 +63,7 @@ theorem liftingPeriodicOrbits
         c.2.2.1.ReturnChart T D ∧
         D.poincare T =ᶠ[𝓝 (0 : ℝ × ℝ)] d.poincare T ∧
         (geodesicFlow g T (c.2.2.2.1 p) = c.2.2.2.1 p →
-          D.poincare (2 * T) =ᶠ[𝓝 (0 : ℝ × ℝ)] d.poincare T ∘ d.poincare T)) := by sorry
+          D.poincare (2 * T) =ᶠ[𝓝 (0 : ℝ × ℝ)] d.poincare T ∘ d.poincare T)) :=
+  Provider.liftingPeriodicOrbits g
 
 end GrassmannianYangyang

@@ -7,6 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
 public import GrassmannianYangyang.Frozen.Paper.OrientationCover
+import GrassmannianYangyang.Provider.Paper.LiftedSpectraTransversality
 
 @[expose] public noncomputable section
 
@@ -50,6 +51,7 @@ theorem liftedSpectraTransversality
         (δ : MarkedOrbit c.2.2.1),
       GrassmannianEquidistribution.Approaches (geodesicFlow c.2.2.1) δ.point z Filter.atBot →
       g.transverse (c.2.2.2.1 p) (c.2.2.2.1 δ.point) (c.2.2.2.1 z) →
-      c.2.2.1.transverse p δ.point z) := by sorry
+      c.2.2.1.transverse p δ.point z) :=
+  Provider.liftedSpectraTransversality g
 
 end GrassmannianYangyang

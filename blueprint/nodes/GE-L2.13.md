@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.liftingPeriodicOrbits
 lean_module: GrassmannianYangyang.Frozen.Paper.LiftingPeriodicOrbits
 lean_fingerprint: n1:00000000739ac8e9
+provider_target: GrassmannianYangyang.Provider.liftingPeriodicOrbits
+provider_module: GrassmannianYangyang.Provider.Paper.LiftingPeriodicOrbits
+layer: paper
 ---
 
 # GE-L2.13: Lemma 2.13 · Lifting periodic orbits
@@ -38,37 +41,28 @@ See [GE-D2-cover](GE-D2-cover.md), [GE-D2-KS](GE-D2-KS.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:245–259).
+Outline. Assemble Lemma 2.13 (`lem:lifted-kupka-smale`) directly from the two frozen steps [GE-S2-period](GE-S2-period.md) (`GrassmannianYangyang.primePeriodsUpstairs`) and [GE-S2-lift](GE-S2-lift.md) (`GrassmannianYangyang.liftedSpectraTransversality`).
 
-~~~tex
-If $M$ is nonorientable, pass to its connected orientation double
-cover with the pullback of $g_0$. We check the Kupka--Smale property
-for this particular metric. Over a prime orbit of period $T$ the
-time-$T$ map permutes the two points above a mark. Thus there are
-two lifts of prime period $T$ or one of prime period $2T$, and every
-periodic orbit upstairs arises this way. The lifted return germs
-are conjugate to the downstairs return or its square. No multiplier
-upstairs is a root of unity, and hyperbolicity is preserved in both
-directions. A hyperbolic return and its square have the same local
-stable and unstable germs. Transport by the flow therefore identifies
-the corresponding tangent planes under the covering on the global
-manifolds. Transversality follows from Section~\ref{sec:inputs} even
-for distinct lifts projecting to the same orbit. Choose a lift of
-$\Gamma$ through a lift of its mark. Its index test is unchanged
-by local isometry.
-~~~
+### Step 1: Nonresonance of lifted periodic orbits
+Assuming `KupkaSmale g`, no periodic orbit `γ` upstairs has a root-of-unity return multiplier at `γ.period`.
 
-Use [GE-S2-period](GE-S2-period.md), [GE-S2-lift](GE-S2-lift.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:245-259.
+Justification: By [GE-S2-lift](GE-S2-lift.md) (conjunct 1), any multiplier `z` of `γ` upstairs is a multiplier of `πg γ.point` downstairs at period `γ.period`. By [GE-S2-period](GE-S2-period.md) (conjunct 1), there is a downstairs `MarkedOrbit` `δ` with `δ.point = πg γ.point` and `δ.period = γ.period`. The first clause of `KupkaSmale g` rules out `z` being a root of unity.
+
+### Step 2: Transversality of lifted weak stable and unstable manifolds
+Assuming `KupkaSmale g`, for any two hyperbolic periodic orbits `γ`, `δ` upstairs (including distinct lifts of the same downstairs orbit) and any `z` approaching `γ` in forward time and `δ` in backward time, `gu.transverse γ.point δ.point z` holds.
+
+Justification: By [GE-S2-lift](GE-S2-lift.md) (conjunct 2), the projected orbits `γ'`, `δ'` obtained from [GE-S2-period](GE-S2-period.md) (conjunct 1) are hyperbolic downstairs. Continuity and flow equivariance of `πg` (`OrientationLift.sphereProjection_flow`) project the forward and backward asymptotic approaches (`Approaches.project`) to `πg z` approaching `γ'` and `δ'`. The second clause of `KupkaSmale g` yields `g.transverse (πg γ.point) (πg δ.point) (πg z)`, and [GE-S2-lift](GE-S2-lift.md) (conjunct 4) lifts this transversality upstairs.
+
+### Step 3: Hyperbolicity preservation, prime periods, and lifted return germs
+Bidirectional hyperbolicity equivalence, existence of a doubled-period hyperbolic lift at any lifted mark, the prime-period dichotomy (`T` vs `2T`), and conjugacy of lifted return germs to the first or second iterate downstairs all hold.
+
+Justification: Conjuncts 2 and 3 are directly conjuncts 2 and 3 of [GE-S2-lift](GE-S2-lift.md), while conjuncts 4 and 5 are directly conjuncts 3 and 4 of [GE-S2-period](GE-S2-period.md).
 
 ## Lean correspondence
 
-Frozen statement candidate `GrassmannianYangyang.liftingPeriodicOrbits` in `GrassmannianYangyang.Frozen.Paper.LiftingPeriodicOrbits` (with `[Fact (finrank ℝ B = 2)]` per GE-D2-return advisory A1 and `MarkedOrbit` per advisory A2).
+Frozen theorem `GrassmannianYangyang.liftingPeriodicOrbits` in `GrassmannianYangyang.Frozen.Paper.LiftingPeriodicOrbits`, proved via provider `GrassmannianYangyang.Provider.liftingPeriodicOrbits` in `GrassmannianYangyang.Provider.Paper.LiftingPeriodicOrbits` purely from frozen `GrassmannianYangyang.primePeriodsUpstairs` (`GE-S2-period`) and frozen `GrassmannianYangyang.liftedSpectraTransversality` (`GE-S2-lift`), conditional only on `GE-X-symplecticReturn` via `GE-S2-lift`.
 
-Relative to registered literature inputs.
-
-- Import `GrassmannianEquidistribution.OrientationLift.lemma213` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Proof.lean:38` at `836d63c`.
-- Import `GrassmannianEquidistribution.OrientationLift.lifted_return` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Returns.lean:35` at `836d63c`.
-- Import `GrassmannianEquidistribution.OrientationLift.prime_period` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Periods.lean:83` at `836d63c`.
+- Follows `GrassmannianEquidistribution.OrientationLift.lemma213` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Proof.lean:38` at `836d63c`, factoring through the frozen campaign interfaces.
 
 ## Open issues
 
