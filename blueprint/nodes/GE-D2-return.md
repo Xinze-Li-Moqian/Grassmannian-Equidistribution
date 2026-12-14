@@ -15,7 +15,7 @@ lean_target: GrassmannianYangyang.HasMultiplier
 lean_module: GrassmannianYangyang.Frozen.Paper.HasMultiplier
 lean_fingerprint: n1:00000000bc0b32ab:0000000036b867fa
 layer: paper
-audited_by: milestone-20261214T0209Z-690435c4
+audited_by: 20261214T0214Z-969a9bb8
 ---
 
 # GE-D2-return: Return multipliers and nondegeneracy

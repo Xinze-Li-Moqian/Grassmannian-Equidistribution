@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.UnitSphere
 lean_module: GrassmannianYangyang.Frozen.Geometry.UnitSphere
 lean_fingerprint: n1:0000000014f60fca:00000000b0c6afd2
 layer: paper
-audited_by: milestone-20261214T0209Z-690435c4
+audited_by: 20261214T0214Z-969a9bb8
 ---
 
 # GE-D1-sphere: Unit tangent bundle

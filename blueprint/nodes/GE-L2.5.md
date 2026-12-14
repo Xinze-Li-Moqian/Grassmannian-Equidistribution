@@ -17,7 +17,7 @@ lean_fingerprint: n1:0000000019fd6da7
 provider_target: GrassmannianYangyang.Provider.jacobiCotangentTransport
 provider_module: GrassmannianYangyang.Provider.Paper.JacobiCotangentTransport
 layer: paper
-audited_by: milestone-20261214T0209Z-690435c4
+audited_by: 20261214T0214Z-969a9bb8
 ---
 
 # GE-L2.5: Lemma 2.5 · Cotangent transport

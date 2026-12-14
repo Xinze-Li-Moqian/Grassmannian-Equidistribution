@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.area
 lean_module: GrassmannianYangyang.Frozen.Geometry.Area
 lean_fingerprint: n1:000000007acc4aa7:000000006a21289c
 layer: paper
-audited_by: milestone-20261214T0209Z-690435c4
+audited_by: 20261214T0214Z-969a9bb8
 ---
 
 # GE-D1-area: Riemannian area

@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.NoConjugatePoints
 lean_module: GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 lean_fingerprint: n1:0000000046e56692:000000008132fef0
 layer: paper
-audited_by: milestone-20261214T0209Z-690435c4
+audited_by: 20261214T0214Z-969a9bb8
 ---
 
 # GE-D1-region: No conjugate points and metric regions

@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.lineProjection
 lean_module: GrassmannianYangyang.Frozen.Geometry.LineProjection
 lean_fingerprint: n1:00000000df14b13c:000000009d693721
 layer: paper
-audited_by: milestone-20261214T0209Z-690435c4
+audited_by: 20261214T0214Z-969a9bb8
 ---
 
 # GE-D1-line: Tangent-line map

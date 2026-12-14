@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.liouville
 lean_module: GrassmannianYangyang.Frozen.Geometry.Liouville
 lean_fingerprint: n1:0000000013f36306:0000000002d0df2a
 layer: paper
-audited_by: milestone-20261214T0209Z-690435c4
+audited_by: 20261214T0214Z-969a9bb8
 ---
 
 # GE-D1-liouville: Liouville probability

@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.areaProbability
 lean_module: GrassmannianYangyang.Frozen.Geometry.AreaProbability
 lean_fingerprint: n1:0000000058e8e36e:0000000009c19fed
 layer: paper
-audited_by: milestone-20261214T0209Z-690435c4
+audited_by: 20261214T0214Z-969a9bb8
 ---
 
 # GE-D1-normal: Normalized area

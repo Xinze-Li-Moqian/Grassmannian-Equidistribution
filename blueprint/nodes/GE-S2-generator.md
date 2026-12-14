@@ -17,7 +17,7 @@ provider_target: GrassmannianYangyang.Provider.generatorInvariance
 provider_module: GrassmannianYangyang.Provider.Paper.GeneratorInvariance
 layer: paper
 lean_fingerprint: n1:0000000084125604
-audited_by: milestone-20261214T0209Z-690435c4
+audited_by: 20261214T0214Z-969a9bb8
 ---
 
 # GE-S2-generator: Infinitesimal invariance criterion

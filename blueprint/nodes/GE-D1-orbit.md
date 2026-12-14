@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.MarkedOrbit
 lean_module: GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 lean_fingerprint: n1:00000000e12297ac:000000008f2acb68
 layer: paper
-audited_by: milestone-20261214T0209Z-690435c4
+audited_by: 20261214T0214Z-969a9bb8
 ---
 
 # GE-D1-orbit: Marked periodic trajectory

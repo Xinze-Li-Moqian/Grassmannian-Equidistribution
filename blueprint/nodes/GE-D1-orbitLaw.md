@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.orbitProbability
 lean_module: GrassmannianYangyang.Frozen.Geometry.OrbitProbability
 lean_fingerprint: n1:0000000085784cdb:0000000061f9a6f3
 layer: paper
-audited_by: milestone-20261214T0209Z-690435c4
+audited_by: 20261214T0214Z-969a9bb8
 ---
 
 # GE-D1-orbitLaw: Oriented orbital probability

@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.lineProbability
 lean_module: GrassmannianYangyang.Frozen.Geometry.LineProbability
 lean_fingerprint: n1:00000000ca6c5850:00000000aa2a69c9
 layer: paper
-audited_by: milestone-20261214T0209Z-690435c4
+audited_by: 20261214T0214Z-969a9bb8
 ---
 
 # GE-D1-law: Grassmannian probability
