@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Paper.HasMultiplier
 public import GrassmannianEquidistribution.Dynamics.Flow.Saddle
+import GrassmannianYangyang.Provider.Paper.StableGraphs
 
 @[expose] public noncomputable section
 
@@ -24,6 +25,7 @@ theorem stableGraphs
       TendstoUniformlyOn a b atTop (Ioo (-r) r) ∧
       TendstoUniformlyOn (fun n ↦ fderiv ℝ (a n)) (fderiv ℝ b) atTop (Ioo (-r) r) ∧
       (∀ p : Plane, ‖p‖ < r → (p ∈ trappedStable F R ↔ p.2 = b p.1)) ∧
-      ∀ᶠ n in atTop, ∀ p : Plane, ‖p‖ < r → (p ∈ trappedStable (G n) R ↔ p.2 = a n p.1) := by sorry
+      ∀ᶠ n in atTop, ∀ p : Plane, ‖p‖ < r → (p ∈ trappedStable (G n) R ↔ p.2 = a n p.1) :=
+  Provider.stableGraphs F G hF hG hd U hu hf hg hc hc'
 
 end GrassmannianYangyang

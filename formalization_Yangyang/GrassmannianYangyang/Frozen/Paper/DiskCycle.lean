@@ -6,6 +6,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.DiskCycle
 
 @[expose] public noncomputable section
 
@@ -37,6 +38,7 @@ theorem diskCycle
       0 < T ∧ geodesicFlow g T z = z ∧ g.NondegenerateReturn z T ∧
       (∀ w : ℂ, HasMultiplier g z T w ↔ Module.End.HasEigenvalue
         ((fderiv ℝ (F^[n]) x).toLinearMap.baseChange ℂ) w) ∧
-      (2 < |LinearMap.trace ℝ ℂ (fderiv ℝ (F^[n]) x).toLinearMap| → g.HyperbolicReturn z T) := by sorry
+      (2 < |LinearMap.trace ℝ ℂ (fderiv ℝ (F^[n]) x).toLinearMap| → g.HyperbolicReturn z T) :=
+  Provider.diskCycle g hj a hp e F τ hd
 
 end GrassmannianYangyang

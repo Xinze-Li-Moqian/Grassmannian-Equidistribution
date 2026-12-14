@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
 public import GrassmannianEquidistribution.Dynamics.StableManifold.Homoclinic
+import GrassmannianYangyang.Provider.Paper.PersistentCrossing
 
 @[expose] public noncomputable section
 
@@ -31,6 +32,7 @@ theorem persistentCrossing (h : D.Periodic T)
       ∀ᶠ s in 𝓝 0, z s ∉ (φ s).orbit (D.slice s 0) ∧
         Approaches (φ s) (D.slice s 0) (z s) atTop ∧
         Approaches (φ s) (D.slice s 0) (z s) atBot ∧
-        TransverseBranches I j (φ s) (D.slice s 0) (D.slice s 0) (z s) := by sorry
+        TransverseBranches I j (φ s) (D.slice s 0) (D.slice s 0) (z s) :=
+  Provider.persistentCrossing h hd ho hs hu ht
 
 end GrassmannianYangyang

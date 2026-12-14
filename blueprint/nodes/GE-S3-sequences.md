@@ -1,7 +1,7 @@
 ---
 id: GE-S3-sequences
 kind: step
-status: statement-frozen
+status: formalized
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:276-298"
 package: density
 statement_inputs: [GE-D2-return]
@@ -15,6 +15,7 @@ lean_target: GrassmannianYangyang.stableGraphs
 lean_module: GrassmannianYangyang.Frozen.Paper.StableGraphs
 provider_target: GrassmannianYangyang.Provider.stableGraphs
 provider_module: GrassmannianYangyang.Provider.Paper.StableGraphs
+layer: paper
 lean_fingerprint: n1:00000000b80a836d
 ---
 

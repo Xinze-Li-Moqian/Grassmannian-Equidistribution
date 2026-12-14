@@ -11,6 +11,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
+import GrassmannianYangyang.Provider.Paper.Persistence
 
 @[expose] public noncomputable section
 
@@ -51,6 +52,7 @@ theorem persistence (b : ℝ → ℝ) (hs : ContDiff ℝ ∞ b) (hc : HasCompact
           ((orientationCover h).2.2.1).HyperbolicReturn c.point c.period ∧
         normalIndex ((orientationCover h).2.2.1) c.point b < 0 ∧
         ((orientationCover h).2.2.1).HasTransverseHomoclinic c.point ∧
-          (radial ((orientationCover h).2.2.1) ((orientationCover g).2.2.1) c.point,c.period) ∈ V) := by sorry
+          (radial ((orientationCover h).2.2.1) ((orientationCover g).2.2.1) c.point,c.period) ∈ V) :=
+  Provider.persistence g b hs hc
 
 end GrassmannianYangyang

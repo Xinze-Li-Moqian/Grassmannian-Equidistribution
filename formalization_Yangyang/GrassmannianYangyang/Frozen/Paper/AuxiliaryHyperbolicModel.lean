@@ -8,6 +8,7 @@ public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.AuxiliaryHyperbolicModel
 
 public noncomputable section
 
@@ -58,6 +59,7 @@ theorem auxiliaryHyperbolicModel
           {a : FundamentalGroup M x₀ |
             ∃ x : UniversalCover x₀, x ∈ K ∧ a • x ∈ K}.Finite) ∧
         ∃ K : Set (UniversalCover x₀), IsCompact K ∧
-          ∀ x : UniversalCover x₀, ∃ a : FundamentalGroup M x₀, a • x ∈ K := by sorry
+          ∀ x : UniversalCover x₀, ∃ a : FundamentalGroup M x₀, a • x ∈ K :=
+  Provider.auxiliaryHyperbolicModel x₀ hχ
 
 end GrassmannianYangyang

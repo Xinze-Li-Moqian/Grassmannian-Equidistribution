@@ -1,7 +1,7 @@
 ---
 id: GE-S3-disk
 kind: step
-status: sketched
+status: formalized
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:229-240 · overleaf/sections/02-preliminaries.tex:299-305"
 package: density
 statement_inputs: [GE-D2-jet, GE-D2-return, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
