@@ -1654,7 +1654,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Change": {
-   "commit": null,
+   "commit": "7147b1ebd0b5c7026be3c7bf17250f8fc8eae5bf",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Calculus.VectorField",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation",
@@ -1664,8 +1664,8 @@
    "holder": "Lead 6",
    "id": "MIG-215",
    "lines": 91,
-   "since": "2026-12-14T17:16:58+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:17:28+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.ChartFields": {
    "commit": "b668cdc9fc59839e2e1a0fc4d876c91cb39c2259",
@@ -1872,11 +1872,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.CircleAction"
    ],
    "depth": 9,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-217",
    "lines": 87,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:17:27+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Rotation": {
    "commit": "00c94f295e796b70c99de21e9b6e3b9a115cb0de",
