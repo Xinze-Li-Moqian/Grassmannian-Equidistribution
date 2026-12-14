@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.periodicIndex
 lean_module: GrassmannianYangyang.Frozen.Paper.PeriodicIndex
 lean_fingerprint: n1:0000000091f2c171
+provider_target: GrassmannianYangyang.Provider.periodicIndex
+provider_module: GrassmannianYangyang.Provider.Paper.PeriodicIndex
+layer: paper
 ---
 
 # GE-S5-periodicIndex: Length second variation for a periodic normal field
@@ -56,7 +59,9 @@ Justification: This competitor is smooth, hence piecewise C¹. Apply [GE-L5.1](G
 
 ## Lean correspondence
 
-Suggested target `periodicIndex`. Use the interval integral with respect to real volume for I. The length expansion may be local to the proof if only the inequality is exported. An explicit expansion clause is `IsLittleO` at zero of the real length minus T minus s² I/2 with respect to s↦s². Require `ContDiff ℝ ∞ y` and smoothness of the total-space lift of N.
+The provider `GrassmannianYangyang.Provider.periodicIndex` proves the frozen inequality. Compactness supplies an everywhere-defined exponential variation. The transported signs cancel in its tangent input, so each varied curve is a loop. The monodromy is locally constant in the variation parameter by covering homotopy lifting, allowing `GrassmannianYangyang.minimizingPeriod` to give a local length minimum after rescaling to [0,1].
+
+The provider uses TauCeti's moving-endpoint second variation of length and the nonnegativity of the normal index at a local minimum. The test field is orthogonal to the unit velocity, so its normal projection is the field itself. The scalar formula follows from the covariant derivative of yN and the surface curvature tensor with Gaussian curvature equal to half the scalar curvature. The frozen conclusion is the nonnegativity of the real interval integral.
 
 ## Open issues
 
