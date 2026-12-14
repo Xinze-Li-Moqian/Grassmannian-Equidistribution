@@ -1,0 +1,399 @@
+{
+ "schema": "campaign-integration-manifest/v2",
+ "package": "main",
+ "nodes": [
+  "GE-S1-even"
+ ],
+ "not_covered": [
+  "GE-S1-curves",
+  "GE-S1-disk",
+  "GE-S1-frame",
+  "GE-S1-generic",
+  "GE-S1-smooth",
+  "GE-T1.1",
+  "GE-T1.3",
+  "GE-T1.4"
+ ],
+ "scope": "Operational readiness of the listed nodes at the commit and file hashes recorded here. Not a judgement of source fidelity, mathematical correctness or proof quality beyond the mechanical report, not an acceptance verdict, not coverage and not a global audit: those stay with the independent acceptance reviewer and the full build and axiom check (remote_verify.py).",
+ "conditional_on": {},
+ "at": "2026-12-14T15:21:48+00:00",
+ "commit": "d1d2c1df1f10cdb33d2cdb64f5a0bad869b8f28b",
+ "checkout": "/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution",
+ "lake_dir": "formalization_Yangyang",
+ "verdict": "PASS",
+ "failed": [],
+ "generated_by": {
+  "script": "modules/verification/integration_check.py",
+  "skill_commit": null,
+  "min_status": "formalized",
+  "linters": true,
+  "build": true
+ },
+ "checks": [
+  {
+   "id": "integration-baseline",
+   "status": "SKIP",
+   "summary": "no separately pinned library",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "status",
+   "status": "PASS",
+   "summary": "1 node(s) at formalized or later",
+   "findings": [],
+   "notes": [
+    "package nodes not covered (below statement-frozen, superseded or not named): GE-S1-curves, GE-S1-disk, GE-S1-frame, GE-S1-generic, GE-S1-smooth, GE-T1.1, GE-T1.3, GE-T1.4"
+   ],
+   "details": {
+    "GE-S1-even": "formalized"
+   }
+  },
+  {
+   "id": "node-gates",
+   "status": "PASS",
+   "summary": "structure, graph, status and review gates pass (reviewer identities and independence)",
+   "findings": [],
+   "notes": [
+    "GE-S1-even: reviewer confirms intended Lean meaning of divByZero (see --review GE-S1-even)"
+   ],
+   "details": {
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-S1-even --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-main/20261214T152019Z/blueprint.err"
+   }
+  },
+  {
+   "id": "lean",
+   "status": "PASS",
+   "summary": "frozen module shape, body, inputs and provider pass; lean state matches each status",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S1-even": "proved"
+   }
+  },
+  {
+   "id": "fingerprints",
+   "status": "PASS",
+   "summary": "live fingerprints equal the recorded ones",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S1-even": {
+     "recorded": "n1:00000000878156a0",
+     "live": "n1:00000000878156a0"
+    }
+   }
+  },
+  {
+   "id": "consumer-uses",
+   "status": "SKIP",
+   "summary": "no definition and no declared consumer use among the checked nodes",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "importers",
+   "status": "SKIP",
+   "summary": "no other frozen node imports the 2 changed package module(s)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "changed_modules": {
+     "GrassmannianYangyang.Frozen.Paper.EvenTests": [
+      "GE-S1-even"
+     ],
+     "GrassmannianYangyang.Provider.Paper.EvenTests": [
+      "GE-S1-even"
+     ]
+    },
+    "importers": {},
+    "global_instance_attributes": {}
+   }
+  },
+  {
+   "id": "freeze-to-current",
+   "status": "PASS",
+   "summary": "node identity unchanged since each freeze; frozen modules changed only in permitted ways",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S1-even": {
+     "freeze_commit": "4d9e18eb19e6407bd4304ddae311281ad0ea29dc",
+     "freeze_subject": "Freeze GE-S1-even after its independent statement review (ctx_7f92fae9ca38, campaign/reviews/main-lineapplications-statement-v1.md)",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    }
+   }
+  },
+  {
+   "id": "review-chronology",
+   "status": "PASS",
+   "summary": "statement reviews precede the freeze (or, for a node shared only after a package-internal freeze, review the unchanged frozen statement); reviewers precede their verdicts; nothing changed after acceptance",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S1-even": {
+     "freeze_commit": "4d9e18eb19e6407bd4304ddae311281ad0ea29dc",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_7f92fae9ca38",
+       "scope": "statement",
+       "launched": "2026-12-14T15:00:18+00:00",
+       "verdict_commit": "f40d35f3db47c29a6defb25b1f36a54ea14bd0c9"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "import-closure",
+   "status": "PASS",
+   "summary": "frozen modules import only upstream, statement inputs' frozen modules and their provider; no cycle",
+   "findings": [],
+   "notes": [
+    "not imported by the roots ['GrassmannianYangyang'] (the full build and axiom check still covers every node's modules and their imports): formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/EvenTests.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/EvenTests.lean"
+   ],
+   "details": {
+    "GE-S1-even": {
+     "frozen_upstream_imports": [
+      "GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability"
+     ],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.MarkedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.ProjectedEquidistributed",
+      "GrassmannianYangyang.Frozen.Geometry.LineProjection",
+      "GrassmannianYangyang.Frozen.Geometry.LineProbability",
+      "GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.Liouville",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Geometry.TangentLines",
+      "GrassmannianYangyang.Frozen.Geometry.Reversal",
+      "GrassmannianYangyang.Provider.Paper.EvenTests"
+     ],
+     "provider_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.AreaProbability",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.LineProbability",
+      "GrassmannianYangyang.Frozen.Geometry.LineProjection",
+      "GrassmannianYangyang.Frozen.Geometry.Liouville",
+      "GrassmannianYangyang.Frozen.Geometry.MarkedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.ProjectedEquidistributed",
+      "GrassmannianYangyang.Frozen.Geometry.Reversal",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.TangentLines",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere"
+     ]
+    },
+    "reached_from_roots": {
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/EvenTests.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/EvenTests.lean": false
+    }
+   }
+  },
+  {
+   "id": "provider-chronology",
+   "status": "PASS",
+   "summary": "providers and package-only helpers were first committed after their node's freeze",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S1-even": {
+     "freeze_commit": "4d9e18eb19e6407bd4304ddae311281ad0ea29dc",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/EvenTests.lean",
+     "provider_added": "1e206929d571d3df0a5667bedbf6769d885d660e"
+    }
+   }
+  },
+  {
+   "id": "file-hashes",
+   "status": "PASS",
+   "summary": "every module, node, root, pin and evidence file is committed and unchanged against HEAD",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "commit": "d1d2c1df1f10cdb33d2cdb64f5a0bad869b8f28b",
+    "branch": "formalize-thm11",
+    "files": {
+     "modules": {
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/EvenTests.lean": {
+       "sha256": "5c57b35bb09571c0fd59678704d8b534a002d193fbbca58cf6cac3d1b1616d53",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/EvenTests.lean": {
+       "sha256": "22afdde1aabfa4a28427e7c74cac87fbca857622d5c8e54acc307b8dbaf216f9",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "nodes": {
+      "blueprint/nodes/GE-S1-even.md": {
+       "sha256": "11e40f1ea95427d0e5ffea84fe1b4fa2323ee82b71b256e99e13db84fcb0bef3",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "roots": {
+      "formalization_Yangyang/GrassmannianYangyang.lean": {
+       "sha256": "e628c700bdaf3b3ec895a24fec97d6431049b0223caf7b55d089102cdea1e1a2",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "pins": {
+      "formalization_Yangyang/lean-toolchain": {
+       "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lakefile.toml": {
+       "sha256": "68bb050bad6976d30e98c7eb8bccdefc092da07305b1065bf0cd2a775285fab3",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lake-manifest.json": {
+       "sha256": "fd7fe8725d04948ee7e249dbc5f3fa808188b1d62c4fcf2382e64f87de167a44",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "config": {
+      "formalization.json": {
+       "sha256": "d9cb7275879da0d1b2d2553c7facfb654bb8fa518f0fb77ff3541e2afd28e3f4",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "evidence": {
+      "campaign/reviews/main-lineapplications-statement-v1.md": {
+       "sha256": "9ce081d22ad67920ea45f08d7da7508edde8a3d74466abbc7a1acd7578a2b7c4",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "mentioned": {
+      "paper/sections/01-introduction.tex": {
+       "sha256": "87eb77a157f91f699551073f192b9602c754c119429143c071cbfa5b23dcc35d",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Orbital.lean": {
+       "sha256": "7d7738a46c74830d8df2aebaf7ec621f4fe62781d8766b256542de6671fce79d",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Lines.lean": {
+       "sha256": "649d42ea9915cb25466b7c7e59fe62feda35bdf3cd47c6a2a4519456c6a713e5",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean": {
+       "sha256": "682943044fe421acd71b7d92092cafe8b34bf3b6a5334e27181389ce0f7d3cd5",
+       "tracked": true,
+       "clean": true
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "source-provenance",
+   "status": "PASS",
+   "summary": "paper/main.pdf matches the inventory's source_sha256",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "inventory": "blueprint/inventory.json",
+    "source": "paper/main.pdf",
+    "recorded_sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4",
+    "sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4"
+   }
+  },
+  {
+   "id": "quality",
+   "status": "PASS",
+   "summary": "2 module(s) meet the code standard, linters included (frozen modules are reported, not failed)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "files": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/EvenTests.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/EvenTests.lean"
+    ],
+    "linters": true,
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-main/20261214T152019Z/quality.out"
+   }
+  },
+  {
+   "id": "joint-import",
+   "status": "PASS",
+   "summary": "2 module(s) import together without a name clash (0 declare unnamed instances)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "imported": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/EvenTests.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/EvenTests.lean"
+    ],
+    "package": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/EvenTests.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/EvenTests.lean"
+    ],
+    "with_unnamed_instances": [],
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-main/20261214T152019Z/joint-import.out"
+   }
+  },
+  {
+   "id": "holes",
+   "status": "PASS",
+   "summary": "no sorry, admit or axiom in the package's modules outside frozen stubs",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "exit": 0,
+    "hits": []
+   }
+  },
+  {
+   "id": "config-pins",
+   "status": "PASS",
+   "summary": "configuration valid; lakefile, lake-manifest and installed packages agree on the pins, with no tracked changes in the installed packages",
+   "findings": [],
+   "notes": [
+    "12 configured model(s) not listable here (checked at launch)",
+    "GrassmannianEquidistribution: local path dependency ../formalization (no pin; its sources are checked with the project)"
+   ],
+   "details": {
+    "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "packages": {
+     "GrassmannianEquidistribution": null,
+     "TauCeti": "c7c4564a2d2b8569c6b0b754ab2de02515355909",
+     "mathlib": "a7bad5ae42e320dcf36ebf887120108d5239c727",
+     "plausible": "10a034bc597af9a00d9a375e525ec4a2cc927a07",
+     "LeanSearchClient": "ea7f49dfb79d83c4be55752d361cac9a90586fb4",
+     "importGraph": "8ed31b1765ebc5b43f2076e6c166c578db04cc12",
+     "proofwidgets": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a",
+     "aesop": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+     "Qq": "7a1919c71246628c549c802b971212a21af77eb3",
+     "batteries": "9366b6c3c179c5467e413af7137bd07c5e3b573b",
+     "Cli": "ede83ee5d3be8ccd213d851768a67f53536c52b1"
+    },
+    "unverified_packages": [],
+    "config_exit": 0
+   }
+  }
+ ],
+ "logs": "formalization_Yangyang/.lake/logs/integration-main/20261214T152019Z"
+}

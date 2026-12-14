@@ -1,0 +1,13 @@
+watch.log
+watch.pid
+watch-state.json
+owner-ping.json
+owner-ping.lock
+.owner-ping.*.tmp
+advance.log
+advance.lock
+periodic-resume.json
+map.pid
+map.log
+claims.lock
+claims.json.tmp

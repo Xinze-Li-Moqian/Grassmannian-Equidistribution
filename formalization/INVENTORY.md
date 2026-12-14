@@ -25,9 +25,9 @@ The definition and theorem columns give public / private counts. Structures and 
 | Cotangent geometry | 1 | 1 / 0 | 0 | 0 | 4 / 0 | 0 | 2 | 0 |
 | Diffeomorphisms | 2 | 0 / 0 | 0 | 0 | 3 / 0 | 1 | 2 | 2 |
 | Manifold vector fields | 2 | 0 / 0 | 0 | 0 | 7 / 0 | 0 | 6 | 5 |
-| Riemannian geometry | 60 | 51 / 0 | 3 | 2 | 231 / 8 | 84 | 63 | 18 |
+| Riemannian geometry | 61 | 51 / 0 | 3 | 2 | 234 / 10 | 85 | 64 | 18 |
 | Manifolds | 6 | 0 / 0 | 0 | 0 | 9 / 0 | 2 | 11 | 6 |
-| Planar linear algebra | 5 | 1 / 0 | 0 | 0 | 18 / 0 | 4 | 0 | 14 |
+| Planar linear algebra | 6 | 1 / 0 | 0 | 0 | 19 / 0 | 4 | 0 | 16 |
 | Independent examples | 2 | 3 / 0 | 0 | 0 | 8 / 0 | 5 | 1 | 0 |
 | Topology | 4 | 1 / 0 | 0 | 0 | 14 / 0 | 1 | 0 | 9 |
 | Weak limits and probability | 6 | 6 / 0 | 1 | 0 | 34 / 0 | 4 | 5 | 7 |
@@ -36,12 +36,12 @@ The definition and theorem columns give public / private counts. Structures and 
 | Paper, preliminaries | 38 | 3 / 0 | 0 | 0 | 143 / 0 | 84 | 13 | 11 |
 | Paper, conjugate points | 71 | 20 / 0 | 7 | 0 | 158 / 4 | 179 | 12 | 25 |
 | Paper, intersections | 3 | 3 / 0 | 0 | 0 | 8 / 6 | 5 | 0 | 2 |
-| Paper, selection | 2 | 0 / 0 | 0 | 0 | 6 / 0 | 6 | 6 | 0 |
+| Paper, selection | 13 | 3 / 0 | 0 | 0 | 30 / 0 | 27 | 14 | 3 |
 | Paper, conclusion | 2 | 0 / 0 | 0 | 0 | 7 / 0 | 1 | 1 | 3 |
 | Paper, conjugate points | 71 | 20 / 0 | 7 | 0 | 158 / 4 | 179 | 12 | 25 |
 | Paper, flat regression | 2 | 4 / 0 | 0 | 2 | 6 / 1 | 4 | 0 | 0 |
-| Paper, definitions | 34 | 74 / 0 | 1 | 3 | 104 / 0 | 58 | 17 | 16 |
-| Total | 429 | 286 / 9 | 21 | 10 | 1290 / 81 | 698 | 235 | 285 |
+| Paper, definitions | 35 | 75 / 0 | 1 | 3 | 109 / 0 | 60 | 19 | 17 |
+| Total | 443 | 290 / 9 | 21 | 10 | 1323 / 83 | 722 | 246 | 291 |
 
 ## Dependencies between subjects
 
@@ -77,7 +77,7 @@ Each row lists other subjects imported directly. Within-subject imports are omit
 | Paper, preliminaries | Fourier analysis, Local flows, Manifolds, Paper, definitions, Paper, literature statements and applications, Riemannian geometry, Topology, Weak limits and probability |
 | Paper, conjugate points | Analytic wave front sets, Analytic wave front sets on manifolds, Differential calculus, Distributions and test functions, Distributions on manifolds, Fourier analysis, Iteration and local return maps, Local flows, Paper, conclusion, Paper, definitions, Paper, literature statements and applications, Paper, main results, Paper, preliminaries, Planar linear algebra, Real analytic estimates, Riemannian geometry, Smooth wave front sets, Stable manifolds and continuation |
 | Paper, intersections | Fourier analysis, Paper, preliminaries, Riemannian geometry |
-| Paper, selection | Paper, definitions, Riemannian geometry, Topology |
+| Paper, selection | Paper, definitions, Paper, preliminaries, Planar linear algebra, Riemannian geometry, Topology |
 | Paper, conclusion | Paper, definitions |
 | Paper, conjugate points | Analytic wave front sets, Analytic wave front sets on manifolds, Differential calculus, Distributions and test functions, Distributions on manifolds, Fourier analysis, Iteration and local return maps, Local flows, Paper, conclusion, Paper, definitions, Paper, literature statements and applications, Paper, main results, Paper, preliminaries, Planar linear algebra, Real analytic estimates, Riemannian geometry, Smooth wave front sets, Stable manifolds and continuation |
 | Paper, flat regression | Analytic wave front sets, Independent examples, Paper, conjugate points |
@@ -87,7 +87,7 @@ In the TSV, local dependencies follow references in elaborated types and values 
 
 ## Module map
 
-Names below omit the package prefix `GrassmannianEquidistribution.`. Each dependency number refers to a row of this table. An asterisk marks a proof-only local import. The root adds 23 public imports and reaches every row.
+Names below omit the package prefix `GrassmannianEquidistribution.`. Each dependency number refers to a row of this table. An asterisk marks a proof-only local import. The root adds 24 public imports and reaches every row.
 
 | No. | Module | Declarations | Direct local inputs |
 | ---: | --- | ---: | --- |
@@ -241,285 +241,299 @@ Names below omit the package prefix `GrassmannianEquidistribution.`. Each depend
 | 148 | [`Dynamics.StableManifold.StableSequences`](GrassmannianEquidistribution/Dynamics/StableManifold/StableSequences.lean) | 1 | 136, 127 |
 | 149 | [`Dynamics.StableManifold.Tangent`](GrassmannianEquidistribution/Dynamics/StableManifold/Tangent.lean) | 2 | 120 |
 | 150 | [`Dynamics.StableManifold.Transport`](GrassmannianEquidistribution/Dynamics/StableManifold/Transport.lean) | 1 | 122, 147 |
-| 151 | [`Dynamics.StableManifold.Variation`](GrassmannianEquidistribution/Dynamics/StableManifold/Variation.lean) | 3 | 144, 241 |
+| 151 | [`Dynamics.StableManifold.Variation`](GrassmannianEquidistribution/Dynamics/StableManifold/Variation.lean) | 3 | 144, 242 |
 | 152 | [`Examples.FlatFunction`](GrassmannianEquidistribution/Examples/FlatFunction.lean) | 2 | 36 |
-| 153 | [`Examples.FlatMotion`](GrassmannianEquidistribution/Examples/FlatMotion.lean) | 9 | 13, 59, 103, 192 |
+| 153 | [`Examples.FlatMotion`](GrassmannianEquidistribution/Examples/FlatMotion.lean) | 9 | 13, 59, 103, 193 |
 | 154 | [`Geometry.Manifold.AnalyticFlow`](GrassmannianEquidistribution/Geometry/Manifold/AnalyticFlow.lean) | 1 | None |
 | 155 | [`Geometry.Manifold.Diffeomorph.MovingJet`](GrassmannianEquidistribution/Geometry/Manifold/Diffeomorph/MovingJet.lean) | 1 | None |
 | 156 | [`Geometry.Manifold.Diffeomorph.TangentMotion`](GrassmannianEquidistribution/Geometry/Manifold/Diffeomorph/TangentMotion.lean) | 2 | 155 |
 | 157 | [`Geometry.Manifold.FiniteOrder`](GrassmannianEquidistribution/Geometry/Manifold/FiniteOrder.lean) | 2 | None |
-| 158 | [`Geometry.Manifold.Riemannian.AnalyticDensity`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/AnalyticDensity.lean) | 1 | 206, 220 |
-| 159 | [`Geometry.Manifold.Riemannian.Geodesic.ExponentialCover`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/ExponentialCover.lean) | 2 | None |
-| 160 | [`Geometry.Manifold.Riemannian.Geodesic.FamilyFlow`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/FamilyFlow.lean) | 1 | 161 |
-| 161 | [`Geometry.Manifold.Riemannian.Geodesic.FamilySpray`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/FamilySpray.lean) | 2 | 163 |
-| 162 | [`Geometry.Manifold.Riemannian.Geodesic.LengthLift`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/LengthLift.lean) | 2 | 427 |
-| 163 | [`Geometry.Manifold.Riemannian.Geodesic.MetricDependence`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/MetricDependence.lean) | 7 | 207, 237\* |
-| 164 | [`Geometry.Manifold.Riemannian.Geodesic.MinimizeLift`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/MinimizeLift.lean) | 2 | None |
-| 165 | [`Geometry.Manifold.Riemannian.Geodesic.Nonconjugate`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/Nonconjugate.lean) | 2 | 159, 207, 168 |
-| 166 | [`Geometry.Manifold.Riemannian.IndexForm.Dirichlet`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/IndexForm/Dirichlet.lean) | 4 | None |
-| 167 | [`Geometry.Manifold.Riemannian.IndexForm.Scalar`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/IndexForm/Scalar.lean) | 4 | None |
-| 168 | [`Geometry.Manifold.Riemannian.Jacobi.ConjugatePoints`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Jacobi/ConjugatePoints.lean) | 1 | None |
-| 169 | [`Geometry.Manifold.Riemannian.Jacobi.Cotangent`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Jacobi/Cotangent.lean) | 6 | 167 |
-| 170 | [`Geometry.Manifold.Riemannian.Jacobi.FirstIntegral`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Jacobi/FirstIntegral.lean) | 4 | 192 |
-| 171 | [`Geometry.Manifold.Riemannian.Jacobi.LieTransport`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Jacobi/LieTransport.lean) | 2 | 169 |
-| 172 | [`Geometry.Manifold.Riemannian.Jacobi.ParallelNormal`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Jacobi/ParallelNormal.lean) | 1 | None |
-| 173 | [`Geometry.Manifold.Riemannian.Jacobi.Segment`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Jacobi/Segment.lean) | 2 | 168 |
-| 174 | [`Geometry.Manifold.Riemannian.Pullback.Parameter`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Pullback/Parameter.lean) | 3 | None |
-| 175 | [`Geometry.Manifold.Riemannian.SmoothInterpolation`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/SmoothInterpolation.lean) | 2 | 231, 11 |
-| 176 | [`Geometry.Manifold.Riemannian.Surface.Ambient`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Ambient.lean) | 4 | 181 |
-| 177 | [`Geometry.Manifold.Riemannian.Surface.Analytic`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Analytic.lean) | 4 | 187, 199 |
-| 178 | [`Geometry.Manifold.Riemannian.Surface.AnalyticAction`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/AnalyticAction.lean) | 2 | 204, 75 |
-| 179 | [`Geometry.Manifold.Riemannian.Surface.AnalyticSection`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/AnalyticSection.lean) | 1 | 178, 154, 76, 106, 81 |
-| 180 | [`Geometry.Manifold.Riemannian.Surface.AngularChart`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/AngularChart.lean) | 15 | 176 |
-| 181 | [`Geometry.Manifold.Riemannian.Surface.AngularFrame`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/AngularFrame.lean) | 12 | 201, 177, 207 |
-| 182 | [`Geometry.Manifold.Riemannian.Surface.Canonical`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Canonical.lean) | 5 | 190, 205, 236 |
-| 183 | [`Geometry.Manifold.Riemannian.Surface.Change`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Change.lean) | 4 | 190, 205, 12\* |
-| 184 | [`Geometry.Manifold.Riemannian.Surface.ChartFields`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/ChartFields.lean) | 12 | 180 |
-| 185 | [`Geometry.Manifold.Riemannian.Surface.CircleAction`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/CircleAction.lean) | 12 | 205, 209, 54 |
-| 186 | [`Geometry.Manifold.Riemannian.Surface.Connection`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Connection.lean) | 5 | None |
-| 187 | [`Geometry.Manifold.Riemannian.Surface.Coordinates`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Coordinates.lean) | 3 | 186, 192 |
-| 188 | [`Geometry.Manifold.Riemannian.Surface.Direction`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Direction.lean) | 5 | 186 |
-| 189 | [`Geometry.Manifold.Riemannian.Surface.Distribution`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Distribution.lean) | 4 | 191, 182, 213, 222, 226 |
-| 190 | [`Geometry.Manifold.Riemannian.Surface.FlowEquation`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/FlowEquation.lean) | 4 | 184, 193 |
-| 191 | [`Geometry.Manifold.Riemannian.Surface.FourierPhase`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/FourierPhase.lean) | 11 | 195, 61 |
-| 192 | [`Geometry.Manifold.Riemannian.Surface.Frame`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Frame.lean) | 11 | 71, 203 |
-| 193 | [`Geometry.Manifold.Riemannian.Surface.Horizontal`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Horizontal.lean) | 4 | 188, 192 |
-| 194 | [`Geometry.Manifold.Riemannian.Surface.Intrinsic`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Intrinsic.lean) | 5 | 188 |
-| 195 | [`Geometry.Manifold.Riemannian.Surface.Jacobian`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Jacobian.lean) | 10 | 183, 72\* |
-| 196 | [`Geometry.Manifold.Riemannian.Surface.JointAction`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/JointAction.lean) | 1 | 190 |
-| 197 | [`Geometry.Manifold.Riemannian.Surface.Motion`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Motion.lean) | 4 | 204, 95 |
-| 198 | [`Geometry.Manifold.Riemannian.Surface.Orbit`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Orbit.lean) | 1 | 200 |
-| 199 | [`Geometry.Manifold.Riemannian.Surface.Oriented`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Oriented.lean) | 2 | None |
-| 200 | [`Geometry.Manifold.Riemannian.Surface.Overlap`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Overlap.lean) | 2 | 197, 183, 96\* |
-| 201 | [`Geometry.Manifold.Riemannian.Surface.Polar`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Polar.lean) | 9 | 194 |
-| 202 | [`Geometry.Manifold.Riemannian.Surface.RelativeAngle`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/RelativeAngle.lean) | 10 | 185 |
-| 203 | [`Geometry.Manifold.Riemannian.Surface.Rotation`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Rotation.lean) | 8 | None |
-| 204 | [`Geometry.Manifold.Riemannian.Surface.TimeMap`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/TimeMap.lean) | 12 | 196 |
-| 205 | [`Geometry.Manifold.Riemannian.Surface.Vertical`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Vertical.lean) | 7 | 180 |
-| 206 | [`Geometry.Manifold.Riemannian.SymmetricGenerators`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/SymmetricGenerators.lean) | 2 | None |
-| 207 | [`Geometry.Manifold.Riemannian.UnitTangent`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent.lean) | 10 | None |
-| 208 | [`Geometry.Manifold.Riemannian.UnitTangent.AbsoluteSine`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AbsoluteSine.lean) | 4 | 209 |
-| 209 | [`Geometry.Manifold.Riemannian.UnitTangent.AngularCoordinates`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AngularCoordinates.lean) | 5 | 212, 63 |
-| 210 | [`Geometry.Manifold.Riemannian.UnitTangent.AngularIsometry`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AngularIsometry.lean) | 1 | 216, 211 |
-| 211 | [`Geometry.Manifold.Riemannian.UnitTangent.AngularLaw`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AngularLaw.lean) | 10 | 217, 55, 246 |
-| 212 | [`Geometry.Manifold.Riemannian.UnitTangent.Circle`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Circle.lean) | 6 | 211 |
-| 213 | [`Geometry.Manifold.Riemannian.UnitTangent.Compact`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Compact.lean) | 1 | 207 |
-| 214 | [`Geometry.Manifold.Riemannian.UnitTangent.Connected`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Connected.lean) | 2 | 209 |
-| 215 | [`Geometry.Manifold.Riemannian.UnitTangent.Lines`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Lines.lean) | 6 | 217 |
-| 216 | [`Geometry.Manifold.Riemannian.UnitTangent.LocalIsometry`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/LocalIsometry.lean) | 5 | 217 |
-| 217 | [`Geometry.Manifold.Riemannian.UnitTangent.Reversal`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Reversal.lean) | 6 | 213 |
-| 218 | [`Geometry.Manifold.TangentLocalInverse`](GrassmannianEquidistribution/Geometry/Manifold/TangentLocalInverse.lean) | 1 | None |
-| 219 | [`Geometry.Manifold.VectorBundle.Cotangent.Coordinates`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Cotangent/Coordinates.lean) | 5 | None |
-| 220 | [`Geometry.Manifold.VectorBundle.Section.AnalyticApproximation`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/AnalyticApproximation.lean) | 2 | 221 |
-| 221 | [`Geometry.Manifold.VectorBundle.Section.AnalyticGenerators`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/AnalyticGenerators.lean) | 2 | None |
-| 222 | [`Geometry.Manifold.VectorBundle.Section.Distribution.Atlas`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/Atlas.lean) | 9 | 229 |
-| 223 | [`Geometry.Manifold.VectorBundle.Section.Distribution.ChartTest`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/ChartTest.lean) | 4 | 228 |
-| 224 | [`Geometry.Manifold.VectorBundle.Section.Distribution.DensityRatio`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/DensityRatio.lean) | 3 | 223 |
-| 225 | [`Geometry.Manifold.VectorBundle.Section.Distribution.InverseRatio`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/InverseRatio.lean) | 2 | 224 |
-| 226 | [`Geometry.Manifold.VectorBundle.Section.Distribution.LieDerivative`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/LieDerivative.lean) | 8 | 229, 23 |
-| 227 | [`Geometry.Manifold.VectorBundle.Section.Distribution.Measurable`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/Measurable.lean) | 3 | 229 |
-| 228 | [`Geometry.Manifold.VectorBundle.Section.Distribution.Regular`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/Regular.lean) | 5 | 227, 222 |
-| 229 | [`Geometry.Manifold.VectorBundle.Section.Distribution.Scalar`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/Scalar.lean) | 17 | 16 |
-| 230 | [`Geometry.Manifold.VectorBundle.Section.Distribution.WeakLimit`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/WeakLimit.lean) | 3 | 222 |
-| 231 | [`Geometry.Manifold.VectorBundle.Section.SmoothInterpolation`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/SmoothInterpolation.lean) | 1 | 428 |
-| 232 | [`Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Analytic`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/WaveFrontSet/Analytic.lean) | 5 | 219, 222, 27 |
-| 233 | [`Geometry.Manifold.VectorBundle.Section.WaveFrontSet.AnalyticValue`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/WaveFrontSet/AnalyticValue.lean) | 4 | 234, 14 |
-| 234 | [`Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Representative`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/WaveFrontSet/Representative.lean) | 6 | 232, 36 |
-| 235 | [`Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Subtraction`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/WaveFrontSet/Subtraction.lean) | 1 | 39, 234, 228 |
-| 236 | [`Geometry.Manifold.VectorField.Chart`](GrassmannianEquidistribution/Geometry/Manifold/VectorField/Chart.lean) | 3 | None |
-| 237 | [`Geometry.Manifold.VectorField.Parameters`](GrassmannianEquidistribution/Geometry/Manifold/VectorField/Parameters.lean) | 4 | None |
-| 238 | [`LinearAlgebra.Planar.Area`](GrassmannianEquidistribution/LinearAlgebra/Planar/Area.lean) | 2 | 242 |
-| 239 | [`LinearAlgebra.Planar.Crossing`](GrassmannianEquidistribution/LinearAlgebra/Planar/Crossing.lean) | 2 | 242 |
-| 240 | [`LinearAlgebra.Planar.Diagonalization`](GrassmannianEquidistribution/LinearAlgebra/Planar/Diagonalization.lean) | 3 | 242 |
-| 241 | [`LinearAlgebra.Planar.Hyperbolicity`](GrassmannianEquidistribution/LinearAlgebra/Planar/Hyperbolicity.lean) | 1 | 242 |
-| 242 | [`LinearAlgebra.Planar.Multipliers`](GrassmannianEquidistribution/LinearAlgebra/Planar/Multipliers.lean) | 11 | None |
-| 243 | [`MeasureTheory.Measure.Disintegration`](GrassmannianEquidistribution/MeasureTheory/Measure/Disintegration.lean) | 8 | None |
-| 244 | [`MeasureTheory.Measure.Mixture`](GrassmannianEquidistribution/MeasureTheory/Measure/Mixture.lean) | 7 | None |
-| 245 | [`MeasureTheory.Measure.MixtureContinuity`](GrassmannianEquidistribution/MeasureTheory/Measure/MixtureContinuity.lean) | 1 | 244, 246\* |
-| 246 | [`MeasureTheory.Measure.Parametric`](GrassmannianEquidistribution/MeasureTheory/Measure/Parametric.lean) | 3 | None |
-| 247 | [`MeasureTheory.Measure.TwoSheeted`](GrassmannianEquidistribution/MeasureTheory/Measure/TwoSheeted.lean) | 11 | 244, 248 |
-| 248 | [`MeasureTheory.Measure.WeightedProbability`](GrassmannianEquidistribution/MeasureTheory/Measure/WeightedProbability.lean) | 11 | None |
-| 249 | [`Paper.Admissible`](GrassmannianEquidistribution/Paper/Admissible.lean) | 2 | None |
-| 250 | [`Paper.ConjugatePoints.Analytic`](GrassmannianEquidistribution/Paper/ConjugatePoints/Analytic.lean) | 1 | 256, 234 |
-| 251 | [`Paper.ConjugatePoints.AnalyticAtlas`](GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticAtlas.lean) | 8 | 77, 252, 258 |
-| 252 | [`Paper.ConjugatePoints.AnalyticOrbit`](GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticOrbit.lean) | 8 | 24, 27, 36, 42, 254 |
-| 253 | [`Paper.ConjugatePoints.ChartSegments`](GrassmannianEquidistribution/Paper/ConjugatePoints/ChartSegments.lean) | 3 | 15, 86, 254 |
-| 254 | [`Paper.ConjugatePoints.Charts`](GrassmannianEquidistribution/Paper/ConjugatePoints/Charts.lean) | 7 | 57, 171 |
-| 255 | [`Paper.ConjugatePoints.FlowAtlas`](GrassmannianEquidistribution/Paper/ConjugatePoints/FlowAtlas.lean) | 4 | 108, 253 |
-| 256 | [`Paper.ConjugatePoints.GeometricAtlas`](GrassmannianEquidistribution/Paper/ConjugatePoints/GeometricAtlas.lean) | 4 | 189, 198, 251 |
-| 257 | [`Paper.ConjugatePoints.SmoothOrbit`](GrassmannianEquidistribution/Paper/ConjugatePoints/SmoothOrbit.lean) | 4 | 48, 51, 52, 254 |
-| 258 | [`Paper.ConjugatePoints.SurfaceAtlas`](GrassmannianEquidistribution/Paper/ConjugatePoints/SurfaceAtlas.lean) | 5 | 192, 255 |
-| 259 | [`Paper.Definitions.Dynamics.Homoclinic`](GrassmannianEquidistribution/Paper/Definitions/Dynamics/Homoclinic.lean) | 2 | 280, 110 |
-| 260 | [`Paper.Definitions.Dynamics.Iteration`](GrassmannianEquidistribution/Paper/Definitions/Dynamics/Iteration.lean) | 1 | 262, 87 |
-| 261 | [`Paper.Definitions.Dynamics.KupkaSmale`](GrassmannianEquidistribution/Paper/Definitions/Dynamics/KupkaSmale.lean) | 4 | 262, 259 |
-| 262 | [`Paper.Definitions.Dynamics.Multipliers`](GrassmannianEquidistribution/Paper/Definitions/Dynamics/Multipliers.lean) | 6 | 263, 242 |
-| 263 | [`Paper.Definitions.Dynamics.Saddle`](GrassmannianEquidistribution/Paper/Definitions/Dynamics/Saddle.lean) | 2 | 280, 102 |
-| 264 | [`Paper.Definitions.Dynamics.Twist`](GrassmannianEquidistribution/Paper/Definitions/Dynamics/Twist.lean) | 3 | 261, 98, 7 |
-| 265 | [`Paper.Definitions.Fourier.Bump`](GrassmannianEquidistribution/Paper/Definitions/Fourier/Bump.lean) | 1 | 269 |
-| 266 | [`Paper.Definitions.Fourier.Functional`](GrassmannianEquidistribution/Paper/Definitions/Fourier/Functional.lean) | 8 | 269 |
-| 267 | [`Paper.Definitions.Fourier.ModeDensity`](GrassmannianEquidistribution/Paper/Definitions/Fourier/ModeDensity.lean) | 4 | 202, 321 |
-| 268 | [`Paper.Definitions.Fourier.Projection`](GrassmannianEquidistribution/Paper/Definitions/Fourier/Projection.lean) | 6 | 266 |
-| 269 | [`Paper.Definitions.Fourier.Tests`](GrassmannianEquidistribution/Paper/Definitions/Fourier/Tests.lean) | 11 | 185 |
-| 270 | [`Paper.Definitions.Fourier.Transport`](GrassmannianEquidistribution/Paper/Definitions/Fourier/Transport.lean) | 9 | 268 |
-| 271 | [`Paper.Definitions.Geometry.AnalyticMetric`](GrassmannianEquidistribution/Paper/Definitions/Geometry/AnalyticMetric.lean) | 3 | 277 |
-| 272 | [`Paper.Definitions.Geometry.ChangeAtlas`](GrassmannianEquidistribution/Paper/Definitions/Geometry/ChangeAtlas.lean) | 5 | 280, 216 |
-| 273 | [`Paper.Definitions.Geometry.ClosedGeodesic`](GrassmannianEquidistribution/Paper/Definitions/Geometry/ClosedGeodesic.lean) | 2 | 280 |
-| 274 | [`Paper.Definitions.Geometry.FreeClass`](GrassmannianEquidistribution/Paper/Definitions/Geometry/FreeClass.lean) | 5 | 427, 275 |
-| 275 | [`Paper.Definitions.Geometry.Geodesic`](GrassmannianEquidistribution/Paper/Definitions/Geometry/Geodesic.lean) | 7 | 280 |
-| 276 | [`Paper.Definitions.Geometry.Index`](GrassmannianEquidistribution/Paper/Definitions/Geometry/Index.lean) | 5 | 275, 194 |
-| 277 | [`Paper.Definitions.Geometry.OrientationLift`](GrassmannianEquidistribution/Paper/Definitions/Geometry/OrientationLift.lean) | 15 | 282, 216, 247 |
-| 278 | [`Paper.Definitions.Geometry.Radial`](GrassmannianEquidistribution/Paper/Definitions/Geometry/Radial.lean) | 12 | 275 |
-| 279 | [`Paper.Definitions.Geometry.SmoothFamilies`](GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothFamilies.lean) | 1 | 281, 175 |
-| 280 | [`Paper.Definitions.Geometry.SmoothMetric`](GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean) | 18 | 215, 168 |
-| 281 | [`Paper.Definitions.Geometry.Topology`](GrassmannianEquidistribution/Paper/Definitions/Geometry/Topology.lean) | 2 | 280 |
-| 282 | [`Paper.Definitions.Measures.Borel`](GrassmannianEquidistribution/Paper/Definitions/Measures/Borel.lean) | 12 | 280 |
-| 283 | [`Paper.Definitions.Measures.ChangeAtlas`](GrassmannianEquidistribution/Paper/Definitions/Measures/ChangeAtlas.lean) | 5 | 272, 285, 210\*, 248\* |
-| 284 | [`Paper.Definitions.Measures.Cumulative`](GrassmannianEquidistribution/Paper/Definitions/Measures/Cumulative.lean) | 5 | 248, 291 |
-| 285 | [`Paper.Definitions.Measures.Liouville`](GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean) | 9 | 282, 212, 244, 249 |
-| 286 | [`Paper.Definitions.Measures.Orbital`](GrassmannianEquidistribution/Paper/Definitions/Measures/Orbital.lean) | 9 | 248 |
-| 287 | [`Paper.Definitions.Measures.Projected`](GrassmannianEquidistribution/Paper/Definitions/Measures/Projected.lean) | 2 | 286, 291 |
-| 288 | [`Paper.Definitions.Measures.ReferenceOrbit`](GrassmannianEquidistribution/Paper/Definitions/Measures/ReferenceOrbit.lean) | 1 | 286, 282, 278 |
-| 289 | [`Paper.Definitions.Measures.Transport`](GrassmannianEquidistribution/Paper/Definitions/Measures/Transport.lean) | 2 | 249, 248 |
-| 290 | [`Paper.Definitions.Measures.Unnormalized`](GrassmannianEquidistribution/Paper/Definitions/Measures/Unnormalized.lean) | 2 | 285 |
-| 291 | [`Paper.Equidistribution`](GrassmannianEquidistribution/Paper/Equidistribution.lean) | 1 | None |
-| 292 | [`Paper.Examples.FlatPlane`](GrassmannianEquidistribution/Paper/Examples/FlatPlane.lean) | 6 | 293 |
-| 293 | [`Paper.Examples.FlatWaveFront`](GrassmannianEquidistribution/Paper/Examples/FlatWaveFront.lean) | 7 | 153, 251, 29\* |
-| 294 | [`Paper.External.AbbondandoloMajer`](GrassmannianEquidistribution/Paper/External/AbbondandoloMajer.lean) | 5 | 101 |
-| 295 | [`Paper.External.BLP`](GrassmannianEquidistribution/Paper/External/BLP.lean) | 4 | 270, 276, 285 |
-| 296 | [`Paper.External.Contreras`](GrassmannianEquidistribution/Paper/External/Contreras.lean) | 1 | 264, 281 |
-| 297 | [`Paper.External.ContrerasOliveira`](GrassmannianEquidistribution/Paper/External/ContrerasOliveira.lean) | 1 | 261, 79, 199 |
-| 298 | [`Paper.External.LiStaffa`](GrassmannianEquidistribution/Paper/External/LiStaffa.lean) | 2 | 282, 319, 355 |
-| 299 | [`Paper.External.Liouville`](GrassmannianEquidistribution/Paper/External/Liouville.lean) | 4 | 285, 199 |
-| 300 | [`Paper.External.MorseIndex`](GrassmannianEquidistribution/Paper/External/MorseIndex.lean) | 2 | 276, 166 |
-| 301 | [`Paper.External.StrohmaierWitten`](GrassmannianEquidistribution/Paper/External/StrohmaierWitten.lean) | 1 | 232 |
-| 302 | [`Paper.External.SymplecticReturn`](GrassmannianEquidistribution/Paper/External/SymplecticReturn.lean) | 3 | 262, 100, 238 |
-| 303 | [`Paper.External.Whitney`](GrassmannianEquidistribution/Paper/External/Whitney.lean) | 3 | 157, 158, 271 |
-| 304 | [`Paper.Section01.Corollary_1_2.Directions`](GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Directions.lean) | 2 | None |
-| 305 | [`Paper.Section01.Corollary_1_2.Proof`](GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Proof.lean) | 3 | 306, 307, 310, 281 |
-| 306 | [`Paper.Section01.Corollary_1_2.Pullback`](GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Pullback.lean) | 3 | 275, 174, 156 |
-| 307 | [`Paper.Section01.Corollary_1_2.Rescaling`](GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Rescaling.lean) | 2 | 278 |
-| 308 | [`Paper.Section01.Theorem_1_1.Density`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Density.lean) | 2 | 287 |
-| 309 | [`Paper.Section01.Theorem_1_1.Proof`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Proof.lean) | 2 | 311, 308, 424, 425 |
-| 310 | [`Paper.Section01.Theorem_1_1.Surfaces`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Surfaces.lean) | 3 | 285, 298, 309, 304 |
-| 311 | [`Paper.Section01.Theorem_1_3.Equidistribution`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Equidistribution.lean) | 1 | 315, 287 |
-| 312 | [`Paper.Section01.Theorem_1_3.Proof`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Proof.lean) | 2 | 311, 327, 426 |
-| 313 | [`Paper.Section01.Theorem_1_3.Rigidity`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Rigidity.lean) | 1 | 314, 412 |
-| 314 | [`Paper.Section01.Theorem_1_3.Surfaces`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Surfaces.lean) | 3 | 312, 329, 325, 281\* |
-| 315 | [`Paper.Section01.Theorem_1_3.WeakLimits`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/WeakLimits.lean) | 4 | 249, 284, 286 |
-| 316 | [`Paper.Section01.Theorem_1_4.Distinct`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Distinct.lean) | 3 | 318, 286, 285 |
-| 317 | [`Paper.Section01.Theorem_1_4.Proof`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Proof.lean) | 1 | 316, 288, 329, 325 |
-| 318 | [`Paper.Section01.Theorem_1_4.Residual`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Residual.lean) | 2 | None |
-| 319 | [`Paper.Section02.ClosedGeodesics.Proof`](GrassmannianEquidistribution/Paper/Section02/ClosedGeodesics/Proof.lean) | 4 | 273 |
-| 320 | [`Paper.Section02.Disintegration.AreaProjection`](GrassmannianEquidistribution/Paper/Section02/Disintegration/AreaProjection.lean) | 1 | 290, 321 |
-| 321 | [`Paper.Section02.Disintegration.Proof`](GrassmannianEquidistribution/Paper/Section02/Disintegration/Proof.lean) | 6 | 243, 285 |
-| 322 | [`Paper.Section02.Lemma_2_1.AngularFrame`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/AngularFrame.lean) | 1 | 285, 278, 289\* |
-| 323 | [`Paper.Section02.Lemma_2_1.Area`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Area.lean) | 3 | 282 |
-| 324 | [`Paper.Section02.Lemma_2_1.Invariance`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Invariance.lean) | 2 | 340, 299 |
-| 325 | [`Paper.Section02.Lemma_2_1.Liouville`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Liouville.lean) | 3 | 322, 323, 326\*, 245\* |
-| 326 | [`Paper.Section02.Lemma_2_1.Orthogonal`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Orthogonal.lean) | 2 | 278 |
-| 327 | [`Paper.Section02.Lemma_2_1.Proof`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Proof.lean) | 4 | 246, 249 |
-| 328 | [`Paper.Section02.Lemma_2_1.RadialFlow`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/RadialFlow.lean) | 6 | 278, 163\* |
-| 329 | [`Paper.Section02.Lemma_2_1.Reference`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Reference.lean) | 11 | 285, 328, 323, 327, 289\* |
-| 330 | [`Paper.Section02.Lemma_2_12.Proof`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_12/Proof.lean) | 5 | 261, 260, 302 |
-| 331 | [`Paper.Section02.Lemma_2_13.Branches`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Branches.lean) | 1 | 333, 261, 93 |
-| 332 | [`Paper.Section02.Lemma_2_13.Iteration`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Iteration.lean) | 1 | 330 |
-| 333 | [`Paper.Section02.Lemma_2_13.Local`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Local.lean) | 7 | 334, 218, 429, 79 |
-| 334 | [`Paper.Section02.Lemma_2_13.Periods`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Periods.lean) | 5 | 338 |
-| 335 | [`Paper.Section02.Lemma_2_13.Proof`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Proof.lean) | 2 | 336, 331, 332 |
-| 336 | [`Paper.Section02.Lemma_2_13.Returns`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Returns.lean) | 3 | 333, 302, 91 |
-| 337 | [`Paper.Section02.Lemma_2_2.Area`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Area.lean) | 5 | 277 |
-| 338 | [`Paper.Section02.Lemma_2_2.Directions`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Directions.lean) | 6 | 277 |
-| 339 | [`Paper.Section02.Lemma_2_2.Index`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Index.lean) | 3 | 338, 344 |
-| 340 | [`Paper.Section02.Lemma_2_2.Proof`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean) | 6 | 337, 338, 285, 210\* |
-| 341 | [`Paper.Section02.Lemma_2_3.Invariance`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Invariance.lean) | 4 | 276 |
-| 342 | [`Paper.Section02.Lemma_2_3.Normal`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Normal.lean) | 3 | 300, 172 |
-| 343 | [`Paper.Section02.Lemma_2_3.Persistence`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Persistence.lean) | 6 | 276, 328 |
-| 344 | [`Paper.Section02.Lemma_2_3.Proof`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean) | 6 | 345, 341, 343 |
-| 345 | [`Paper.Section02.Lemma_2_3.Segment`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Segment.lean) | 1 | 342, 173, 319\* |
-| 346 | [`Paper.Section02.Lemma_2_4.Proof`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_4/Proof.lean) | 1 | 344, 167 |
-| 347 | [`Paper.Section02.Lemma_2_5.FirstIntegral`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_5/FirstIntegral.lean) | 3 | 170, 190, 205 |
-| 348 | [`Paper.Section02.Lemma_2_6.Admissible`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Admissible.lean) | 4 | 295, 349 |
-| 349 | [`Paper.Section02.Lemma_2_6.Generator`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Generator.lean) | 5 | 270, 347, 83 |
-| 350 | [`Paper.Section02.Lemma_2_6.Proof`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Proof.lean) | 1 | 352, 348, 299 |
-| 351 | [`Paper.Section02.Lemma_2_6.Series`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Series.lean) | 1 | 350 |
-| 352 | [`Paper.Section02.Lemma_2_6.Szego`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Szego.lean) | 6 | 270 |
-| 353 | [`Paper.Section02.Lemma_2_7.Abel`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean) | 8 | 60, 61 |
-| 354 | [`Paper.Section02.Lemma_2_7.Pairing`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Pairing.lean) | 6 | 270, 58 |
-| 355 | [`Paper.Section02.SmoothTests.Proof`](GrassmannianEquidistribution/Paper/Section02/SmoothTests/Proof.lean) | 3 | 284, 287 |
-| 356 | [`Paper.Section02.Theorem_2_14.Proof`](GrassmannianEquidistribution/Paper/Section02/Theorem_2_14/Proof.lean) | 1 | 297 |
-| 357 | [`Paper.Section03.Corollary_3_2.Limits`](GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Limits.lean) | 2 | 315, 287 |
-| 358 | [`Paper.Section03.Corollary_3_2.Oriented`](GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Oriented.lean) | 1 | 359 |
-| 359 | [`Paper.Section03.Corollary_3_2.Proof`](GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Proof.lean) | 3 | 357, 373 |
-| 360 | [`Paper.Section03.HyperbolicCycles.Action`](GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Action.lean) | 4 | 362, 9 |
-| 361 | [`Paper.Section03.HyperbolicCycles.Band`](GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Band.lean) | 4 | 365, 363 |
-| 362 | [`Paper.Section03.HyperbolicCycles.Crossing`](GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Crossing.lean) | 3 | 114, 113, 239 |
-| 363 | [`Paper.Section03.HyperbolicCycles.Graph`](GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Graph.lean) | 5 | 360, 8 |
-| 364 | [`Paper.Section03.HyperbolicCycles.Proof`](GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Proof.lean) | 2 | 361, 111, 118 |
-| 365 | [`Paper.Section03.HyperbolicCycles.Resonance`](GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Resonance.lean) | 6 | 117, 114 |
-| 366 | [`Paper.Section03.Lemma_3_1.AngularTests`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/AngularTests.lean) | 7 | 378 |
-| 367 | [`Paper.Section03.Lemma_3_1.BoundaryValue`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/BoundaryValue.lean) | 6 | 353, 371 |
-| 368 | [`Paper.Section03.Lemma_3_1.CircleParts`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/CircleParts.lean) | 3 | 371, 58, 83 |
-| 369 | [`Paper.Section03.Lemma_3_1.Differentiation`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Differentiation.lean) | 3 | 349, 196 |
-| 370 | [`Paper.Section03.Lemma_3_1.FiberIntegration`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/FiberIntegration.lean) | 5 | 354, 368, 366 |
-| 371 | [`Paper.Section03.Lemma_3_1.GapDerivative`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/GapDerivative.lean) | 4 | 54 |
-| 372 | [`Paper.Section03.Lemma_3_1.Oriented`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Oriented.lean) | 1 | 374, 377, 321, 346 |
-| 373 | [`Paper.Section03.Lemma_3_1.Proof`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Proof.lean) | 1 | 372, 339, 324 |
-| 374 | [`Paper.Section03.Lemma_3_1.RegularLocus`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/RegularLocus.lean) | 1 | 351 |
-| 375 | [`Paper.Section03.Lemma_3_1.Representative`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Representative.lean) | 3 | 376 |
-| 376 | [`Paper.Section03.Lemma_3_1.Separation`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Separation.lean) | 3 | 265, 270 |
-| 377 | [`Paper.Section03.Lemma_3_1.StrictSign`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/StrictSign.lean) | 2 | 370 |
-| 378 | [`Paper.Section03.Lemma_3_1.StrongTransport`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/StrongTransport.lean) | 2 | 369, 375 |
-| 379 | [`Paper.Section03.Lemma_3_1.Vertical`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Vertical.lean) | 2 | 367 |
-| 380 | [`Paper.Section03.Proposition_3_4.Admissible`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Admissible.lean) | 1 | 382, 389, 392, 351, 250 |
-| 381 | [`Paper.Section03.Proposition_3_4.AngularIntegral`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/AngularIntegral.lean) | 4 | 390 |
-| 382 | [`Paper.Section03.Proposition_3_4.AngularLimit`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/AngularLimit.lean) | 1 | 396, 402 |
-| 383 | [`Paper.Section03.Proposition_3_4.BranchDensity`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/BranchDensity.lean) | 2 | 381 |
-| 384 | [`Paper.Section03.Proposition_3_4.Continuation`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Continuation.lean) | 1 | 235, 301 |
-| 385 | [`Paper.Section03.Proposition_3_4.FiberAverage`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/FiberAverage.lean) | 3 | 285 |
-| 386 | [`Paper.Section03.Proposition_3_4.Homoclinic`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Homoclinic.lean) | 1 | 2, 88, 294 |
-| 387 | [`Paper.Section03.Proposition_3_4.IntrinsicTests`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/IntrinsicTests.lean) | 4 | 369, 182 |
-| 388 | [`Paper.Section03.Proposition_3_4.InvariantLocus`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/InvariantLocus.lean) | 1 | 398, 256, 233 |
-| 389 | [`Paper.Section03.Proposition_3_4.LiouvilleDensity`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/LiouvilleDensity.lean) | 1 | 383, 385 |
-| 390 | [`Paper.Section03.Proposition_3_4.LocalModes`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/LocalModes.lean) | 5 | 191, 185, 353 |
-| 391 | [`Paper.Section03.Proposition_3_4.MeasureIdentity`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/MeasureIdentity.lean) | 1 | 225, 355 |
-| 392 | [`Paper.Section03.Proposition_3_4.ModePairing`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/ModePairing.lean) | 1 | 267, 268 |
-| 393 | [`Paper.Section03.Proposition_3_4.Multipliers`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Multipliers.lean) | 1 | 302, 240 |
-| 394 | [`Paper.Section03.Proposition_3_4.Obstruction`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Obstruction.lean) | 1 | 395, 388, 341 |
-| 395 | [`Paper.Section03.Proposition_3_4.Patch`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Patch.lean) | 1 | 380, 391, 384, 214 |
-| 396 | [`Paper.Section03.Proposition_3_4.PositiveSeries`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/PositiveSeries.lean) | 1 | 189, 228, 230, 390 |
-| 397 | [`Paper.Section03.Proposition_3_4.Proof`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Proof.lean) | 1 | 393, 399 |
-| 398 | [`Paper.Section03.Proposition_3_4.ReturnValue`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/ReturnValue.lean) | 2 | 14, 255 |
-| 399 | [`Paper.Section03.Proposition_3_4.Saddle`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Saddle.lean) | 1 | 400, 263, 179 |
-| 400 | [`Paper.Section03.Proposition_3_4.Section`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Section.lean) | 1 | 394, 401, 343, 259 |
-| 401 | [`Paper.Section03.Proposition_3_4.Transverse`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Transverse.lean) | 1 | 386, 110 |
-| 402 | [`Paper.Section03.Proposition_3_4.WeakTransport`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/WeakTransport.lean) | 3 | 387, 224, 226 |
-| 403 | [`Paper.Section03.Proposition_3_5.Analytic`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Analytic.lean) | 1 | 397, 408, 271 |
-| 404 | [`Paper.Section03.Proposition_3_5.AnalyticModel`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/AnalyticModel.lean) | 1 | 303 |
-| 405 | [`Paper.Section03.Proposition_3_5.Approximation`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Approximation.lean) | 2 | 410, 403, 411 |
-| 406 | [`Paper.Section03.Proposition_3_5.Cycles`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Cycles.lean) | 2 | 264, 364, 84 |
-| 407 | [`Paper.Section03.Proposition_3_5.Density`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Density.lean) | 1 | 416, 404 |
-| 408 | [`Paper.Section03.Proposition_3_5.Homoclinic`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Homoclinic.lean) | 2 | 335, 356, 339, 324 |
-| 409 | [`Paper.Section03.Proposition_3_5.Hyperbolic`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Hyperbolic.lean) | 2 | 406, 330, 343 |
-| 410 | [`Paper.Section03.Proposition_3_5.Marked`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Marked.lean) | 1 | 415, 409, 408, 296 |
-| 411 | [`Paper.Section03.Proposition_3_5.Openness`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Openness.lean) | 3 | 408, 414, 393, 279, 142 |
-| 412 | [`Paper.Section03.Proposition_3_5.Proof`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Proof.lean) | 1 | 405, 407 |
-| 413 | [`Paper.Section03.Proposition_3_5.RadialFamily`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/RadialFamily.lean) | 4 | 160, 328 |
-| 414 | [`Paper.Section03.Proposition_3_5.RadialTransfer`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/RadialTransfer.lean) | 5 | 418, 259, 262, 91\*, 93\* |
-| 415 | [`Paper.Section03.Proposition_3_5.Selection`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Selection.lean) | 2 | 359, 298, 424, 281 |
-| 416 | [`Paper.Section03.Proposition_3_5.Transfer`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Transfer.lean) | 1 | 283, 417 |
-| 417 | [`Paper.Section03.Proposition_3_5.TransferIndex`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/TransferIndex.lean) | 2 | 272, 344 |
-| 418 | [`Paper.Section03.Proposition_3_5.TransverseDisk`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/TransverseDisk.lean) | 3 | 413, 131, 190, 106\* |
-| 419 | [`Paper.Section04.Proposition_4_3.AngularFourier`](GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AngularFourier.lean) | 10 | 53 |
-| 420 | [`Paper.Section04.Proposition_4_3.AreaBound`](GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean) | 4 | 320, 421 |
-| 421 | [`Paper.Section04.Proposition_4_3.FiberBound`](GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/FiberBound.lean) | 3 | 208, 419 |
-| 422 | [`Paper.Section05.Lemma_5_1.Axis`](GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Axis.lean) | 3 | 427, 164 |
-| 423 | [`Paper.Section05.Lemma_5_1.Proof`](GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Proof.lean) | 3 | 274, 422, 165, 162 |
-| 424 | [`Paper.Section06.ResidualSets.Proof`](GrassmannianEquidistribution/Paper/Section06/ResidualSets/Proof.lean) | 3 | None |
-| 425 | [`Paper.Section06.WeightedAverages.Proof`](GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean) | 4 | 291 |
-| 426 | [`Topology.ClosedGraph`](GrassmannianEquidistribution/Topology/ClosedGraph.lean) | 3 | None |
-| 427 | [`Topology.Covering.Loop`](GrassmannianEquidistribution/Topology/Covering/Loop.lean) | 9 | None |
-| 428 | [`Topology.Diagonal`](GrassmannianEquidistribution/Topology/Diagonal.lean) | 1 | None |
-| 429 | [`Topology.TwoSheeted`](GrassmannianEquidistribution/Topology/TwoSheeted.lean) | 2 | 247 |
+| 158 | [`Geometry.Manifold.Riemannian.AnalyticDensity`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/AnalyticDensity.lean) | 1 | 207, 221 |
+| 159 | [`Geometry.Manifold.Riemannian.Geodesic.Conformal`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/Conformal.lean) | 5 | 164 |
+| 160 | [`Geometry.Manifold.Riemannian.Geodesic.ExponentialCover`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/ExponentialCover.lean) | 2 | None |
+| 161 | [`Geometry.Manifold.Riemannian.Geodesic.FamilyFlow`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/FamilyFlow.lean) | 1 | 162 |
+| 162 | [`Geometry.Manifold.Riemannian.Geodesic.FamilySpray`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/FamilySpray.lean) | 2 | 164 |
+| 163 | [`Geometry.Manifold.Riemannian.Geodesic.LengthLift`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/LengthLift.lean) | 2 | 441 |
+| 164 | [`Geometry.Manifold.Riemannian.Geodesic.MetricDependence`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/MetricDependence.lean) | 7 | 208, 238\* |
+| 165 | [`Geometry.Manifold.Riemannian.Geodesic.MinimizeLift`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/MinimizeLift.lean) | 2 | None |
+| 166 | [`Geometry.Manifold.Riemannian.Geodesic.Nonconjugate`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/Nonconjugate.lean) | 2 | 160, 208, 169 |
+| 167 | [`Geometry.Manifold.Riemannian.IndexForm.Dirichlet`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/IndexForm/Dirichlet.lean) | 4 | None |
+| 168 | [`Geometry.Manifold.Riemannian.IndexForm.Scalar`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/IndexForm/Scalar.lean) | 4 | None |
+| 169 | [`Geometry.Manifold.Riemannian.Jacobi.ConjugatePoints`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Jacobi/ConjugatePoints.lean) | 1 | None |
+| 170 | [`Geometry.Manifold.Riemannian.Jacobi.Cotangent`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Jacobi/Cotangent.lean) | 6 | 168 |
+| 171 | [`Geometry.Manifold.Riemannian.Jacobi.FirstIntegral`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Jacobi/FirstIntegral.lean) | 4 | 193 |
+| 172 | [`Geometry.Manifold.Riemannian.Jacobi.LieTransport`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Jacobi/LieTransport.lean) | 2 | 170 |
+| 173 | [`Geometry.Manifold.Riemannian.Jacobi.ParallelNormal`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Jacobi/ParallelNormal.lean) | 1 | None |
+| 174 | [`Geometry.Manifold.Riemannian.Jacobi.Segment`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Jacobi/Segment.lean) | 2 | 169 |
+| 175 | [`Geometry.Manifold.Riemannian.Pullback.Parameter`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Pullback/Parameter.lean) | 3 | None |
+| 176 | [`Geometry.Manifold.Riemannian.SmoothInterpolation`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/SmoothInterpolation.lean) | 2 | 232, 11 |
+| 177 | [`Geometry.Manifold.Riemannian.Surface.Ambient`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Ambient.lean) | 4 | 182 |
+| 178 | [`Geometry.Manifold.Riemannian.Surface.Analytic`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Analytic.lean) | 4 | 188, 200 |
+| 179 | [`Geometry.Manifold.Riemannian.Surface.AnalyticAction`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/AnalyticAction.lean) | 2 | 205, 75 |
+| 180 | [`Geometry.Manifold.Riemannian.Surface.AnalyticSection`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/AnalyticSection.lean) | 1 | 179, 154, 76, 106, 81 |
+| 181 | [`Geometry.Manifold.Riemannian.Surface.AngularChart`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/AngularChart.lean) | 15 | 177 |
+| 182 | [`Geometry.Manifold.Riemannian.Surface.AngularFrame`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/AngularFrame.lean) | 12 | 202, 178, 208 |
+| 183 | [`Geometry.Manifold.Riemannian.Surface.Canonical`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Canonical.lean) | 5 | 191, 206, 237 |
+| 184 | [`Geometry.Manifold.Riemannian.Surface.Change`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Change.lean) | 4 | 191, 206, 12\* |
+| 185 | [`Geometry.Manifold.Riemannian.Surface.ChartFields`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/ChartFields.lean) | 12 | 181 |
+| 186 | [`Geometry.Manifold.Riemannian.Surface.CircleAction`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/CircleAction.lean) | 12 | 206, 210, 54 |
+| 187 | [`Geometry.Manifold.Riemannian.Surface.Connection`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Connection.lean) | 5 | None |
+| 188 | [`Geometry.Manifold.Riemannian.Surface.Coordinates`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Coordinates.lean) | 3 | 187, 193 |
+| 189 | [`Geometry.Manifold.Riemannian.Surface.Direction`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Direction.lean) | 5 | 187 |
+| 190 | [`Geometry.Manifold.Riemannian.Surface.Distribution`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Distribution.lean) | 4 | 192, 183, 214, 223, 227 |
+| 191 | [`Geometry.Manifold.Riemannian.Surface.FlowEquation`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/FlowEquation.lean) | 4 | 185, 194 |
+| 192 | [`Geometry.Manifold.Riemannian.Surface.FourierPhase`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/FourierPhase.lean) | 11 | 196, 61 |
+| 193 | [`Geometry.Manifold.Riemannian.Surface.Frame`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Frame.lean) | 11 | 71, 204 |
+| 194 | [`Geometry.Manifold.Riemannian.Surface.Horizontal`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Horizontal.lean) | 4 | 189, 193 |
+| 195 | [`Geometry.Manifold.Riemannian.Surface.Intrinsic`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Intrinsic.lean) | 5 | 189 |
+| 196 | [`Geometry.Manifold.Riemannian.Surface.Jacobian`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Jacobian.lean) | 10 | 184, 72\* |
+| 197 | [`Geometry.Manifold.Riemannian.Surface.JointAction`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/JointAction.lean) | 1 | 191 |
+| 198 | [`Geometry.Manifold.Riemannian.Surface.Motion`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Motion.lean) | 4 | 205, 95 |
+| 199 | [`Geometry.Manifold.Riemannian.Surface.Orbit`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Orbit.lean) | 1 | 201 |
+| 200 | [`Geometry.Manifold.Riemannian.Surface.Oriented`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Oriented.lean) | 2 | None |
+| 201 | [`Geometry.Manifold.Riemannian.Surface.Overlap`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Overlap.lean) | 2 | 198, 184, 96\* |
+| 202 | [`Geometry.Manifold.Riemannian.Surface.Polar`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Polar.lean) | 9 | 195 |
+| 203 | [`Geometry.Manifold.Riemannian.Surface.RelativeAngle`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/RelativeAngle.lean) | 10 | 186 |
+| 204 | [`Geometry.Manifold.Riemannian.Surface.Rotation`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Rotation.lean) | 8 | None |
+| 205 | [`Geometry.Manifold.Riemannian.Surface.TimeMap`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/TimeMap.lean) | 12 | 197 |
+| 206 | [`Geometry.Manifold.Riemannian.Surface.Vertical`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Surface/Vertical.lean) | 7 | 181 |
+| 207 | [`Geometry.Manifold.Riemannian.SymmetricGenerators`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/SymmetricGenerators.lean) | 2 | None |
+| 208 | [`Geometry.Manifold.Riemannian.UnitTangent`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent.lean) | 10 | None |
+| 209 | [`Geometry.Manifold.Riemannian.UnitTangent.AbsoluteSine`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AbsoluteSine.lean) | 4 | 210 |
+| 210 | [`Geometry.Manifold.Riemannian.UnitTangent.AngularCoordinates`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AngularCoordinates.lean) | 5 | 213, 63 |
+| 211 | [`Geometry.Manifold.Riemannian.UnitTangent.AngularIsometry`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AngularIsometry.lean) | 1 | 217, 212 |
+| 212 | [`Geometry.Manifold.Riemannian.UnitTangent.AngularLaw`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AngularLaw.lean) | 10 | 218, 55, 248 |
+| 213 | [`Geometry.Manifold.Riemannian.UnitTangent.Circle`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Circle.lean) | 6 | 212 |
+| 214 | [`Geometry.Manifold.Riemannian.UnitTangent.Compact`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Compact.lean) | 1 | 208 |
+| 215 | [`Geometry.Manifold.Riemannian.UnitTangent.Connected`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Connected.lean) | 2 | 210 |
+| 216 | [`Geometry.Manifold.Riemannian.UnitTangent.Lines`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Lines.lean) | 6 | 218 |
+| 217 | [`Geometry.Manifold.Riemannian.UnitTangent.LocalIsometry`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/LocalIsometry.lean) | 5 | 218 |
+| 218 | [`Geometry.Manifold.Riemannian.UnitTangent.Reversal`](GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Reversal.lean) | 6 | 214 |
+| 219 | [`Geometry.Manifold.TangentLocalInverse`](GrassmannianEquidistribution/Geometry/Manifold/TangentLocalInverse.lean) | 1 | None |
+| 220 | [`Geometry.Manifold.VectorBundle.Cotangent.Coordinates`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Cotangent/Coordinates.lean) | 5 | None |
+| 221 | [`Geometry.Manifold.VectorBundle.Section.AnalyticApproximation`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/AnalyticApproximation.lean) | 2 | 222 |
+| 222 | [`Geometry.Manifold.VectorBundle.Section.AnalyticGenerators`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/AnalyticGenerators.lean) | 2 | None |
+| 223 | [`Geometry.Manifold.VectorBundle.Section.Distribution.Atlas`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/Atlas.lean) | 9 | 230 |
+| 224 | [`Geometry.Manifold.VectorBundle.Section.Distribution.ChartTest`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/ChartTest.lean) | 4 | 229 |
+| 225 | [`Geometry.Manifold.VectorBundle.Section.Distribution.DensityRatio`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/DensityRatio.lean) | 3 | 224 |
+| 226 | [`Geometry.Manifold.VectorBundle.Section.Distribution.InverseRatio`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/InverseRatio.lean) | 2 | 225 |
+| 227 | [`Geometry.Manifold.VectorBundle.Section.Distribution.LieDerivative`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/LieDerivative.lean) | 8 | 230, 23 |
+| 228 | [`Geometry.Manifold.VectorBundle.Section.Distribution.Measurable`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/Measurable.lean) | 3 | 230 |
+| 229 | [`Geometry.Manifold.VectorBundle.Section.Distribution.Regular`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/Regular.lean) | 5 | 228, 223 |
+| 230 | [`Geometry.Manifold.VectorBundle.Section.Distribution.Scalar`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/Scalar.lean) | 17 | 16 |
+| 231 | [`Geometry.Manifold.VectorBundle.Section.Distribution.WeakLimit`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/Distribution/WeakLimit.lean) | 3 | 223 |
+| 232 | [`Geometry.Manifold.VectorBundle.Section.SmoothInterpolation`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/SmoothInterpolation.lean) | 1 | 442 |
+| 233 | [`Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Analytic`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/WaveFrontSet/Analytic.lean) | 5 | 220, 223, 27 |
+| 234 | [`Geometry.Manifold.VectorBundle.Section.WaveFrontSet.AnalyticValue`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/WaveFrontSet/AnalyticValue.lean) | 4 | 235, 14 |
+| 235 | [`Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Representative`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/WaveFrontSet/Representative.lean) | 6 | 233, 36 |
+| 236 | [`Geometry.Manifold.VectorBundle.Section.WaveFrontSet.Subtraction`](GrassmannianEquidistribution/Geometry/Manifold/VectorBundle/Section/WaveFrontSet/Subtraction.lean) | 1 | 39, 235, 229 |
+| 237 | [`Geometry.Manifold.VectorField.Chart`](GrassmannianEquidistribution/Geometry/Manifold/VectorField/Chart.lean) | 3 | None |
+| 238 | [`Geometry.Manifold.VectorField.Parameters`](GrassmannianEquidistribution/Geometry/Manifold/VectorField/Parameters.lean) | 4 | None |
+| 239 | [`LinearAlgebra.Planar.Area`](GrassmannianEquidistribution/LinearAlgebra/Planar/Area.lean) | 2 | 243 |
+| 240 | [`LinearAlgebra.Planar.Crossing`](GrassmannianEquidistribution/LinearAlgebra/Planar/Crossing.lean) | 2 | 243 |
+| 241 | [`LinearAlgebra.Planar.Diagonalization`](GrassmannianEquidistribution/LinearAlgebra/Planar/Diagonalization.lean) | 3 | 243 |
+| 242 | [`LinearAlgebra.Planar.Hyperbolicity`](GrassmannianEquidistribution/LinearAlgebra/Planar/Hyperbolicity.lean) | 1 | 243 |
+| 243 | [`LinearAlgebra.Planar.Multipliers`](GrassmannianEquidistribution/LinearAlgebra/Planar/Multipliers.lean) | 11 | None |
+| 244 | [`LinearAlgebra.Planar.Rotation`](GrassmannianEquidistribution/LinearAlgebra/Planar/Rotation.lean) | 1 | None |
+| 245 | [`MeasureTheory.Measure.Disintegration`](GrassmannianEquidistribution/MeasureTheory/Measure/Disintegration.lean) | 8 | None |
+| 246 | [`MeasureTheory.Measure.Mixture`](GrassmannianEquidistribution/MeasureTheory/Measure/Mixture.lean) | 7 | None |
+| 247 | [`MeasureTheory.Measure.MixtureContinuity`](GrassmannianEquidistribution/MeasureTheory/Measure/MixtureContinuity.lean) | 1 | 246, 248\* |
+| 248 | [`MeasureTheory.Measure.Parametric`](GrassmannianEquidistribution/MeasureTheory/Measure/Parametric.lean) | 3 | None |
+| 249 | [`MeasureTheory.Measure.TwoSheeted`](GrassmannianEquidistribution/MeasureTheory/Measure/TwoSheeted.lean) | 11 | 246, 250 |
+| 250 | [`MeasureTheory.Measure.WeightedProbability`](GrassmannianEquidistribution/MeasureTheory/Measure/WeightedProbability.lean) | 11 | None |
+| 251 | [`Paper.Admissible`](GrassmannianEquidistribution/Paper/Admissible.lean) | 2 | None |
+| 252 | [`Paper.ConjugatePoints.Analytic`](GrassmannianEquidistribution/Paper/ConjugatePoints/Analytic.lean) | 1 | 258, 235 |
+| 253 | [`Paper.ConjugatePoints.AnalyticAtlas`](GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticAtlas.lean) | 8 | 77, 254, 260 |
+| 254 | [`Paper.ConjugatePoints.AnalyticOrbit`](GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticOrbit.lean) | 8 | 24, 27, 36, 42, 256 |
+| 255 | [`Paper.ConjugatePoints.ChartSegments`](GrassmannianEquidistribution/Paper/ConjugatePoints/ChartSegments.lean) | 3 | 15, 86, 256 |
+| 256 | [`Paper.ConjugatePoints.Charts`](GrassmannianEquidistribution/Paper/ConjugatePoints/Charts.lean) | 7 | 57, 172 |
+| 257 | [`Paper.ConjugatePoints.FlowAtlas`](GrassmannianEquidistribution/Paper/ConjugatePoints/FlowAtlas.lean) | 4 | 108, 255 |
+| 258 | [`Paper.ConjugatePoints.GeometricAtlas`](GrassmannianEquidistribution/Paper/ConjugatePoints/GeometricAtlas.lean) | 4 | 190, 199, 253 |
+| 259 | [`Paper.ConjugatePoints.SmoothOrbit`](GrassmannianEquidistribution/Paper/ConjugatePoints/SmoothOrbit.lean) | 4 | 48, 51, 52, 256 |
+| 260 | [`Paper.ConjugatePoints.SurfaceAtlas`](GrassmannianEquidistribution/Paper/ConjugatePoints/SurfaceAtlas.lean) | 5 | 193, 257 |
+| 261 | [`Paper.Definitions.Dynamics.Homoclinic`](GrassmannianEquidistribution/Paper/Definitions/Dynamics/Homoclinic.lean) | 2 | 283, 110 |
+| 262 | [`Paper.Definitions.Dynamics.Iteration`](GrassmannianEquidistribution/Paper/Definitions/Dynamics/Iteration.lean) | 1 | 264, 87 |
+| 263 | [`Paper.Definitions.Dynamics.KupkaSmale`](GrassmannianEquidistribution/Paper/Definitions/Dynamics/KupkaSmale.lean) | 4 | 264, 261 |
+| 264 | [`Paper.Definitions.Dynamics.Multipliers`](GrassmannianEquidistribution/Paper/Definitions/Dynamics/Multipliers.lean) | 6 | 265, 243 |
+| 265 | [`Paper.Definitions.Dynamics.Saddle`](GrassmannianEquidistribution/Paper/Definitions/Dynamics/Saddle.lean) | 2 | 283, 102 |
+| 266 | [`Paper.Definitions.Dynamics.Twist`](GrassmannianEquidistribution/Paper/Definitions/Dynamics/Twist.lean) | 3 | 263, 98, 7 |
+| 267 | [`Paper.Definitions.Fourier.Bump`](GrassmannianEquidistribution/Paper/Definitions/Fourier/Bump.lean) | 1 | 271 |
+| 268 | [`Paper.Definitions.Fourier.Functional`](GrassmannianEquidistribution/Paper/Definitions/Fourier/Functional.lean) | 8 | 271 |
+| 269 | [`Paper.Definitions.Fourier.ModeDensity`](GrassmannianEquidistribution/Paper/Definitions/Fourier/ModeDensity.lean) | 4 | 203, 324 |
+| 270 | [`Paper.Definitions.Fourier.Projection`](GrassmannianEquidistribution/Paper/Definitions/Fourier/Projection.lean) | 6 | 268 |
+| 271 | [`Paper.Definitions.Fourier.Tests`](GrassmannianEquidistribution/Paper/Definitions/Fourier/Tests.lean) | 11 | 186 |
+| 272 | [`Paper.Definitions.Fourier.Transport`](GrassmannianEquidistribution/Paper/Definitions/Fourier/Transport.lean) | 9 | 270 |
+| 273 | [`Paper.Definitions.Geometry.AnalyticMetric`](GrassmannianEquidistribution/Paper/Definitions/Geometry/AnalyticMetric.lean) | 3 | 280 |
+| 274 | [`Paper.Definitions.Geometry.ChangeAtlas`](GrassmannianEquidistribution/Paper/Definitions/Geometry/ChangeAtlas.lean) | 5 | 283, 217 |
+| 275 | [`Paper.Definitions.Geometry.ClosedGeodesic`](GrassmannianEquidistribution/Paper/Definitions/Geometry/ClosedGeodesic.lean) | 2 | 283 |
+| 276 | [`Paper.Definitions.Geometry.Conformal`](GrassmannianEquidistribution/Paper/Definitions/Geometry/Conformal.lean) | 6 | 283, 175\* |
+| 277 | [`Paper.Definitions.Geometry.FreeClass`](GrassmannianEquidistribution/Paper/Definitions/Geometry/FreeClass.lean) | 5 | 441, 278 |
+| 278 | [`Paper.Definitions.Geometry.Geodesic`](GrassmannianEquidistribution/Paper/Definitions/Geometry/Geodesic.lean) | 7 | 283 |
+| 279 | [`Paper.Definitions.Geometry.Index`](GrassmannianEquidistribution/Paper/Definitions/Geometry/Index.lean) | 5 | 278, 195 |
+| 280 | [`Paper.Definitions.Geometry.OrientationLift`](GrassmannianEquidistribution/Paper/Definitions/Geometry/OrientationLift.lean) | 15 | 285, 217, 249 |
+| 281 | [`Paper.Definitions.Geometry.Radial`](GrassmannianEquidistribution/Paper/Definitions/Geometry/Radial.lean) | 12 | 278 |
+| 282 | [`Paper.Definitions.Geometry.SmoothFamilies`](GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothFamilies.lean) | 1 | 284, 176 |
+| 283 | [`Paper.Definitions.Geometry.SmoothMetric`](GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean) | 18 | 216, 169 |
+| 284 | [`Paper.Definitions.Geometry.Topology`](GrassmannianEquidistribution/Paper/Definitions/Geometry/Topology.lean) | 2 | 283 |
+| 285 | [`Paper.Definitions.Measures.Borel`](GrassmannianEquidistribution/Paper/Definitions/Measures/Borel.lean) | 12 | 283 |
+| 286 | [`Paper.Definitions.Measures.ChangeAtlas`](GrassmannianEquidistribution/Paper/Definitions/Measures/ChangeAtlas.lean) | 5 | 274, 288, 211\*, 250\* |
+| 287 | [`Paper.Definitions.Measures.Cumulative`](GrassmannianEquidistribution/Paper/Definitions/Measures/Cumulative.lean) | 5 | 250, 294 |
+| 288 | [`Paper.Definitions.Measures.Liouville`](GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean) | 9 | 285, 213, 246, 251 |
+| 289 | [`Paper.Definitions.Measures.Orbital`](GrassmannianEquidistribution/Paper/Definitions/Measures/Orbital.lean) | 9 | 250 |
+| 290 | [`Paper.Definitions.Measures.Projected`](GrassmannianEquidistribution/Paper/Definitions/Measures/Projected.lean) | 2 | 289, 294 |
+| 291 | [`Paper.Definitions.Measures.ReferenceOrbit`](GrassmannianEquidistribution/Paper/Definitions/Measures/ReferenceOrbit.lean) | 1 | 289, 285, 281 |
+| 292 | [`Paper.Definitions.Measures.Transport`](GrassmannianEquidistribution/Paper/Definitions/Measures/Transport.lean) | 2 | 251, 250 |
+| 293 | [`Paper.Definitions.Measures.Unnormalized`](GrassmannianEquidistribution/Paper/Definitions/Measures/Unnormalized.lean) | 2 | 288 |
+| 294 | [`Paper.Equidistribution`](GrassmannianEquidistribution/Paper/Equidistribution.lean) | 1 | None |
+| 295 | [`Paper.Examples.FlatPlane`](GrassmannianEquidistribution/Paper/Examples/FlatPlane.lean) | 6 | 296 |
+| 296 | [`Paper.Examples.FlatWaveFront`](GrassmannianEquidistribution/Paper/Examples/FlatWaveFront.lean) | 7 | 153, 253, 29\* |
+| 297 | [`Paper.External.AbbondandoloMajer`](GrassmannianEquidistribution/Paper/External/AbbondandoloMajer.lean) | 5 | 101 |
+| 298 | [`Paper.External.BLP`](GrassmannianEquidistribution/Paper/External/BLP.lean) | 4 | 272, 279, 288 |
+| 299 | [`Paper.External.Contreras`](GrassmannianEquidistribution/Paper/External/Contreras.lean) | 1 | 266, 284 |
+| 300 | [`Paper.External.ContrerasOliveira`](GrassmannianEquidistribution/Paper/External/ContrerasOliveira.lean) | 1 | 263, 79, 200 |
+| 301 | [`Paper.External.LiStaffa`](GrassmannianEquidistribution/Paper/External/LiStaffa.lean) | 2 | 285, 322, 358 |
+| 302 | [`Paper.External.Liouville`](GrassmannianEquidistribution/Paper/External/Liouville.lean) | 4 | 288, 200 |
+| 303 | [`Paper.External.MorseIndex`](GrassmannianEquidistribution/Paper/External/MorseIndex.lean) | 2 | 279, 167 |
+| 304 | [`Paper.External.StrohmaierWitten`](GrassmannianEquidistribution/Paper/External/StrohmaierWitten.lean) | 1 | 233 |
+| 305 | [`Paper.External.SymplecticReturn`](GrassmannianEquidistribution/Paper/External/SymplecticReturn.lean) | 3 | 264, 100, 239 |
+| 306 | [`Paper.External.Whitney`](GrassmannianEquidistribution/Paper/External/Whitney.lean) | 3 | 157, 158, 273 |
+| 307 | [`Paper.Section01.Corollary_1_2.Directions`](GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Directions.lean) | 2 | None |
+| 308 | [`Paper.Section01.Corollary_1_2.Proof`](GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Proof.lean) | 3 | 309, 310, 313, 284 |
+| 309 | [`Paper.Section01.Corollary_1_2.Pullback`](GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Pullback.lean) | 3 | 278, 175, 156 |
+| 310 | [`Paper.Section01.Corollary_1_2.Rescaling`](GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Rescaling.lean) | 2 | 281 |
+| 311 | [`Paper.Section01.Theorem_1_1.Density`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Density.lean) | 2 | 290 |
+| 312 | [`Paper.Section01.Theorem_1_1.Proof`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Proof.lean) | 2 | 314, 311, 438, 439 |
+| 313 | [`Paper.Section01.Theorem_1_1.Surfaces`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Surfaces.lean) | 3 | 288, 301, 312, 307 |
+| 314 | [`Paper.Section01.Theorem_1_3.Equidistribution`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Equidistribution.lean) | 1 | 318, 290 |
+| 315 | [`Paper.Section01.Theorem_1_3.Proof`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Proof.lean) | 2 | 314, 330, 440 |
+| 316 | [`Paper.Section01.Theorem_1_3.Rigidity`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Rigidity.lean) | 1 | 317, 415 |
+| 317 | [`Paper.Section01.Theorem_1_3.Surfaces`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Surfaces.lean) | 3 | 315, 332, 328, 284\* |
+| 318 | [`Paper.Section01.Theorem_1_3.WeakLimits`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/WeakLimits.lean) | 4 | 251, 287, 289 |
+| 319 | [`Paper.Section01.Theorem_1_4.Distinct`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Distinct.lean) | 3 | 321, 289, 288 |
+| 320 | [`Paper.Section01.Theorem_1_4.Proof`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Proof.lean) | 1 | 319, 291, 332, 328 |
+| 321 | [`Paper.Section01.Theorem_1_4.Residual`](GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Residual.lean) | 2 | None |
+| 322 | [`Paper.Section02.ClosedGeodesics.Proof`](GrassmannianEquidistribution/Paper/Section02/ClosedGeodesics/Proof.lean) | 4 | 275 |
+| 323 | [`Paper.Section02.Disintegration.AreaProjection`](GrassmannianEquidistribution/Paper/Section02/Disintegration/AreaProjection.lean) | 1 | 293, 324 |
+| 324 | [`Paper.Section02.Disintegration.Proof`](GrassmannianEquidistribution/Paper/Section02/Disintegration/Proof.lean) | 6 | 245, 288 |
+| 325 | [`Paper.Section02.Lemma_2_1.AngularFrame`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/AngularFrame.lean) | 1 | 288, 281, 292\* |
+| 326 | [`Paper.Section02.Lemma_2_1.Area`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Area.lean) | 3 | 285 |
+| 327 | [`Paper.Section02.Lemma_2_1.Invariance`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Invariance.lean) | 2 | 343, 302 |
+| 328 | [`Paper.Section02.Lemma_2_1.Liouville`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Liouville.lean) | 3 | 325, 326, 329\*, 247\* |
+| 329 | [`Paper.Section02.Lemma_2_1.Orthogonal`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Orthogonal.lean) | 2 | 281 |
+| 330 | [`Paper.Section02.Lemma_2_1.Proof`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Proof.lean) | 4 | 248, 251 |
+| 331 | [`Paper.Section02.Lemma_2_1.RadialFlow`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/RadialFlow.lean) | 6 | 281, 164\* |
+| 332 | [`Paper.Section02.Lemma_2_1.Reference`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Reference.lean) | 11 | 288, 331, 326, 330, 292\* |
+| 333 | [`Paper.Section02.Lemma_2_12.Proof`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_12/Proof.lean) | 5 | 263, 262, 305 |
+| 334 | [`Paper.Section02.Lemma_2_13.Branches`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Branches.lean) | 1 | 336, 263, 93 |
+| 335 | [`Paper.Section02.Lemma_2_13.Iteration`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Iteration.lean) | 1 | 333 |
+| 336 | [`Paper.Section02.Lemma_2_13.Local`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Local.lean) | 7 | 337, 219, 443, 79 |
+| 337 | [`Paper.Section02.Lemma_2_13.Periods`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Periods.lean) | 5 | 341 |
+| 338 | [`Paper.Section02.Lemma_2_13.Proof`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Proof.lean) | 2 | 339, 334, 335 |
+| 339 | [`Paper.Section02.Lemma_2_13.Returns`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Returns.lean) | 3 | 336, 305, 91 |
+| 340 | [`Paper.Section02.Lemma_2_2.Area`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Area.lean) | 5 | 280 |
+| 341 | [`Paper.Section02.Lemma_2_2.Directions`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Directions.lean) | 6 | 280 |
+| 342 | [`Paper.Section02.Lemma_2_2.Index`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Index.lean) | 3 | 341, 347 |
+| 343 | [`Paper.Section02.Lemma_2_2.Proof`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean) | 6 | 340, 341, 288, 211\* |
+| 344 | [`Paper.Section02.Lemma_2_3.Invariance`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Invariance.lean) | 4 | 279 |
+| 345 | [`Paper.Section02.Lemma_2_3.Normal`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Normal.lean) | 3 | 303, 173 |
+| 346 | [`Paper.Section02.Lemma_2_3.Persistence`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Persistence.lean) | 6 | 279, 331 |
+| 347 | [`Paper.Section02.Lemma_2_3.Proof`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Proof.lean) | 6 | 348, 344, 346 |
+| 348 | [`Paper.Section02.Lemma_2_3.Segment`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_3/Segment.lean) | 1 | 345, 174, 322\* |
+| 349 | [`Paper.Section02.Lemma_2_4.Proof`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_4/Proof.lean) | 1 | 347, 168 |
+| 350 | [`Paper.Section02.Lemma_2_5.FirstIntegral`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_5/FirstIntegral.lean) | 3 | 171, 191, 206 |
+| 351 | [`Paper.Section02.Lemma_2_6.Admissible`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Admissible.lean) | 4 | 298, 352 |
+| 352 | [`Paper.Section02.Lemma_2_6.Generator`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Generator.lean) | 5 | 272, 350, 83 |
+| 353 | [`Paper.Section02.Lemma_2_6.Proof`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Proof.lean) | 1 | 355, 351, 302 |
+| 354 | [`Paper.Section02.Lemma_2_6.Series`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Series.lean) | 1 | 353 |
+| 355 | [`Paper.Section02.Lemma_2_6.Szego`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Szego.lean) | 6 | 272 |
+| 356 | [`Paper.Section02.Lemma_2_7.Abel`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Abel.lean) | 8 | 60, 61 |
+| 357 | [`Paper.Section02.Lemma_2_7.Pairing`](GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Pairing.lean) | 6 | 272, 58 |
+| 358 | [`Paper.Section02.SmoothTests.Proof`](GrassmannianEquidistribution/Paper/Section02/SmoothTests/Proof.lean) | 3 | 287, 290 |
+| 359 | [`Paper.Section02.Theorem_2_14.Proof`](GrassmannianEquidistribution/Paper/Section02/Theorem_2_14/Proof.lean) | 1 | 300 |
+| 360 | [`Paper.Section03.Corollary_3_2.Limits`](GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Limits.lean) | 2 | 318, 290 |
+| 361 | [`Paper.Section03.Corollary_3_2.Oriented`](GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Oriented.lean) | 1 | 362 |
+| 362 | [`Paper.Section03.Corollary_3_2.Proof`](GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Proof.lean) | 3 | 360, 376 |
+| 363 | [`Paper.Section03.HyperbolicCycles.Action`](GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Action.lean) | 4 | 365, 9 |
+| 364 | [`Paper.Section03.HyperbolicCycles.Band`](GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Band.lean) | 4 | 368, 366 |
+| 365 | [`Paper.Section03.HyperbolicCycles.Crossing`](GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Crossing.lean) | 3 | 114, 113, 240 |
+| 366 | [`Paper.Section03.HyperbolicCycles.Graph`](GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Graph.lean) | 5 | 363, 8 |
+| 367 | [`Paper.Section03.HyperbolicCycles.Proof`](GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Proof.lean) | 2 | 364, 111, 118 |
+| 368 | [`Paper.Section03.HyperbolicCycles.Resonance`](GrassmannianEquidistribution/Paper/Section03/HyperbolicCycles/Resonance.lean) | 6 | 117, 114 |
+| 369 | [`Paper.Section03.Lemma_3_1.AngularTests`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/AngularTests.lean) | 7 | 381 |
+| 370 | [`Paper.Section03.Lemma_3_1.BoundaryValue`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/BoundaryValue.lean) | 6 | 356, 374 |
+| 371 | [`Paper.Section03.Lemma_3_1.CircleParts`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/CircleParts.lean) | 3 | 374, 58, 83 |
+| 372 | [`Paper.Section03.Lemma_3_1.Differentiation`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Differentiation.lean) | 3 | 352, 197 |
+| 373 | [`Paper.Section03.Lemma_3_1.FiberIntegration`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/FiberIntegration.lean) | 5 | 357, 371, 369 |
+| 374 | [`Paper.Section03.Lemma_3_1.GapDerivative`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/GapDerivative.lean) | 4 | 54 |
+| 375 | [`Paper.Section03.Lemma_3_1.Oriented`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Oriented.lean) | 1 | 377, 380, 324, 349 |
+| 376 | [`Paper.Section03.Lemma_3_1.Proof`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Proof.lean) | 1 | 375, 342, 327 |
+| 377 | [`Paper.Section03.Lemma_3_1.RegularLocus`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/RegularLocus.lean) | 1 | 354 |
+| 378 | [`Paper.Section03.Lemma_3_1.Representative`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Representative.lean) | 3 | 379 |
+| 379 | [`Paper.Section03.Lemma_3_1.Separation`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Separation.lean) | 3 | 267, 272 |
+| 380 | [`Paper.Section03.Lemma_3_1.StrictSign`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/StrictSign.lean) | 2 | 373 |
+| 381 | [`Paper.Section03.Lemma_3_1.StrongTransport`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/StrongTransport.lean) | 2 | 372, 378 |
+| 382 | [`Paper.Section03.Lemma_3_1.Vertical`](GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Vertical.lean) | 2 | 370 |
+| 383 | [`Paper.Section03.Proposition_3_4.Admissible`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Admissible.lean) | 1 | 385, 392, 395, 354, 252 |
+| 384 | [`Paper.Section03.Proposition_3_4.AngularIntegral`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/AngularIntegral.lean) | 4 | 393 |
+| 385 | [`Paper.Section03.Proposition_3_4.AngularLimit`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/AngularLimit.lean) | 1 | 399, 405 |
+| 386 | [`Paper.Section03.Proposition_3_4.BranchDensity`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/BranchDensity.lean) | 2 | 384 |
+| 387 | [`Paper.Section03.Proposition_3_4.Continuation`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Continuation.lean) | 1 | 236, 304 |
+| 388 | [`Paper.Section03.Proposition_3_4.FiberAverage`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/FiberAverage.lean) | 3 | 288 |
+| 389 | [`Paper.Section03.Proposition_3_4.Homoclinic`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Homoclinic.lean) | 1 | 2, 88, 297 |
+| 390 | [`Paper.Section03.Proposition_3_4.IntrinsicTests`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/IntrinsicTests.lean) | 4 | 372, 183 |
+| 391 | [`Paper.Section03.Proposition_3_4.InvariantLocus`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/InvariantLocus.lean) | 1 | 401, 258, 234 |
+| 392 | [`Paper.Section03.Proposition_3_4.LiouvilleDensity`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/LiouvilleDensity.lean) | 1 | 386, 388 |
+| 393 | [`Paper.Section03.Proposition_3_4.LocalModes`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/LocalModes.lean) | 5 | 192, 186, 356 |
+| 394 | [`Paper.Section03.Proposition_3_4.MeasureIdentity`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/MeasureIdentity.lean) | 1 | 226, 358 |
+| 395 | [`Paper.Section03.Proposition_3_4.ModePairing`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/ModePairing.lean) | 1 | 269, 270 |
+| 396 | [`Paper.Section03.Proposition_3_4.Multipliers`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Multipliers.lean) | 1 | 305, 241 |
+| 397 | [`Paper.Section03.Proposition_3_4.Obstruction`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Obstruction.lean) | 1 | 398, 391, 344 |
+| 398 | [`Paper.Section03.Proposition_3_4.Patch`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Patch.lean) | 1 | 383, 394, 387, 215 |
+| 399 | [`Paper.Section03.Proposition_3_4.PositiveSeries`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/PositiveSeries.lean) | 1 | 190, 229, 231, 393 |
+| 400 | [`Paper.Section03.Proposition_3_4.Proof`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Proof.lean) | 1 | 396, 402 |
+| 401 | [`Paper.Section03.Proposition_3_4.ReturnValue`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/ReturnValue.lean) | 2 | 14, 257 |
+| 402 | [`Paper.Section03.Proposition_3_4.Saddle`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Saddle.lean) | 1 | 403, 265, 180 |
+| 403 | [`Paper.Section03.Proposition_3_4.Section`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Section.lean) | 1 | 397, 404, 346, 261 |
+| 404 | [`Paper.Section03.Proposition_3_4.Transverse`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Transverse.lean) | 1 | 389, 110 |
+| 405 | [`Paper.Section03.Proposition_3_4.WeakTransport`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/WeakTransport.lean) | 3 | 390, 225, 227 |
+| 406 | [`Paper.Section03.Proposition_3_5.Analytic`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Analytic.lean) | 1 | 400, 411, 273 |
+| 407 | [`Paper.Section03.Proposition_3_5.AnalyticModel`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/AnalyticModel.lean) | 1 | 306 |
+| 408 | [`Paper.Section03.Proposition_3_5.Approximation`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Approximation.lean) | 2 | 413, 406, 414 |
+| 409 | [`Paper.Section03.Proposition_3_5.Cycles`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Cycles.lean) | 2 | 266, 367, 84 |
+| 410 | [`Paper.Section03.Proposition_3_5.Density`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Density.lean) | 1 | 419, 407 |
+| 411 | [`Paper.Section03.Proposition_3_5.Homoclinic`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Homoclinic.lean) | 2 | 338, 359, 342, 327 |
+| 412 | [`Paper.Section03.Proposition_3_5.Hyperbolic`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Hyperbolic.lean) | 2 | 409, 333, 346 |
+| 413 | [`Paper.Section03.Proposition_3_5.Marked`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Marked.lean) | 1 | 418, 412, 411, 299 |
+| 414 | [`Paper.Section03.Proposition_3_5.Openness`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Openness.lean) | 3 | 411, 417, 396, 282, 142 |
+| 415 | [`Paper.Section03.Proposition_3_5.Proof`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Proof.lean) | 1 | 408, 410 |
+| 416 | [`Paper.Section03.Proposition_3_5.RadialFamily`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/RadialFamily.lean) | 4 | 161, 331 |
+| 417 | [`Paper.Section03.Proposition_3_5.RadialTransfer`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/RadialTransfer.lean) | 5 | 421, 261, 264, 91\*, 93\* |
+| 418 | [`Paper.Section03.Proposition_3_5.Selection`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Selection.lean) | 2 | 362, 301, 438, 284 |
+| 419 | [`Paper.Section03.Proposition_3_5.Transfer`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Transfer.lean) | 1 | 286, 420 |
+| 420 | [`Paper.Section03.Proposition_3_5.TransferIndex`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/TransferIndex.lean) | 2 | 274, 347 |
+| 421 | [`Paper.Section03.Proposition_3_5.TransverseDisk`](GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/TransverseDisk.lean) | 3 | 416, 131, 191, 106\* |
+| 422 | [`Paper.Section04.Proposition_4_3.AngularFourier`](GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AngularFourier.lean) | 10 | 53 |
+| 423 | [`Paper.Section04.Proposition_4_3.AreaBound`](GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean) | 4 | 323, 424 |
+| 424 | [`Paper.Section04.Proposition_4_3.FiberBound`](GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/FiberBound.lean) | 3 | 209, 422 |
+| 425 | [`Paper.Section05.Lemma_5_1.Axis`](GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Axis.lean) | 3 | 441, 165 |
+| 426 | [`Paper.Section05.Lemma_5_1.Proof`](GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Proof.lean) | 3 | 277, 425, 166, 163 |
+| 427 | [`Paper.Section05.Lemma_5_2.Corner`](GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Corner.lean) | 1 | 436 |
+| 428 | [`Paper.Section05.Lemma_5_2.Existence`](GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Existence.lean) | 1 | 277, 430, 427 |
+| 429 | [`Paper.Section05.Lemma_5_2.Length`](GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Length.lean) | 4 | 426, 276, 281 |
+| 430 | [`Paper.Section05.Lemma_5_2.Minimum`](GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Minimum.lean) | 1 | 436, 214\* |
+| 431 | [`Paper.Section05.Lemma_5_2.Nondegenerate`](GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Nondegenerate.lean) | 3 | 435, 244 |
+| 432 | [`Paper.Section05.Lemma_5_2.Orbit`](GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Orbit.lean) | 4 | 437, 428 |
+| 433 | [`Paper.Section05.Lemma_5_2.Preserve`](GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Preserve.lean) | 4 | 429, 159\* |
+| 434 | [`Paper.Section05.Lemma_5_2.Proof`](GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Proof.lean) | 1 | 432, 431 |
+| 435 | [`Paper.Section05.Lemma_5_2.Return`](GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Return.lean) | 3 | 335 |
+| 436 | [`Paper.Section05.Lemma_5_2.Segment`](GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Segment.lean) | 2 | 441, 208 |
+| 437 | [`Paper.Section05.Lemma_5_2.Trace`](GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Trace.lean) | 3 | 433 |
+| 438 | [`Paper.Section06.ResidualSets.Proof`](GrassmannianEquidistribution/Paper/Section06/ResidualSets/Proof.lean) | 3 | None |
+| 439 | [`Paper.Section06.WeightedAverages.Proof`](GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean) | 4 | 294 |
+| 440 | [`Topology.ClosedGraph`](GrassmannianEquidistribution/Topology/ClosedGraph.lean) | 3 | None |
+| 441 | [`Topology.Covering.Loop`](GrassmannianEquidistribution/Topology/Covering/Loop.lean) | 9 | None |
+| 442 | [`Topology.Diagonal`](GrassmannianEquidistribution/Topology/Diagonal.lean) | 1 | None |
+| 443 | [`Topology.TwoSheeted`](GrassmannianEquidistribution/Topology/TwoSheeted.lean) | 2 | 249 |
 
 ## Previous import paths
 

@@ -1,0 +1,512 @@
+{
+ "schema": "campaign-integration-manifest/v2",
+ "package": "special",
+ "nodes": [
+  "GE-R6.2"
+ ],
+ "not_covered": [
+  "GE-C6.1",
+  "GE-S1-nonpositive",
+  "GE-S5-primitive",
+  "GE-S6-convex",
+  "GE-S6-inject",
+  "GE-S6-lift",
+  "GE-S6-nofocal",
+  "GE-S6-null",
+  "GE-S6-parallel",
+  "GE-S6-quotient",
+  "GE-S6-spec",
+  "GE-S6-sphere"
+ ],
+ "scope": "Operational readiness of the listed nodes at the commit and file hashes recorded here. Not a judgement of source fidelity, mathematical correctness or proof quality beyond the mechanical report, not an acceptance verdict, not coverage and not a global audit: those stay with the independent acceptance reviewer and the full build and axiom check (remote_verify.py).",
+ "conditional_on": {},
+ "at": "2026-12-14T18:33:51+00:00",
+ "commit": "1e067718899d25c703abe23946ee5cd95f3048f9",
+ "checkout": "/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution",
+ "lake_dir": "formalization_Yangyang",
+ "verdict": "PASS",
+ "failed": [],
+ "generated_by": {
+  "script": "modules/verification/integration_check.py",
+  "skill_commit": null,
+  "min_status": "formalized",
+  "linters": true,
+  "build": false
+ },
+ "checks": [
+  {
+   "id": "integration-baseline",
+   "status": "SKIP",
+   "summary": "no separately pinned library",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "status",
+   "status": "PASS",
+   "summary": "1 node(s) at formalized or later",
+   "findings": [],
+   "notes": [
+    "package nodes not covered (below statement-frozen, superseded or not named): GE-C6.1, GE-S1-nonpositive, GE-S5-primitive, GE-S6-convex, GE-S6-inject, GE-S6-lift, GE-S6-nofocal, GE-S6-null, GE-S6-parallel, GE-S6-quotient, GE-S6-spec, GE-S6-sphere"
+   ],
+   "details": {
+    "GE-R6.2": "formalized"
+   }
+  },
+  {
+   "id": "node-gates",
+   "status": "PASS",
+   "summary": "structure, graph, status and review gates pass (reviewer identities and independence)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-R6.2 --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-special/20261214T183125Z/blueprint.err"
+   }
+  },
+  {
+   "id": "lean",
+   "status": "PASS",
+   "summary": "frozen module shape, body, inputs and provider pass; lean state matches each status",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-R6.2": "proved"
+   }
+  },
+  {
+   "id": "fingerprints",
+   "status": "PASS",
+   "summary": "live fingerprints equal the recorded ones",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-R6.2": {
+     "recorded": "n1:000000003c248652",
+     "live": "n1:000000003c248652"
+    }
+   }
+  },
+  {
+   "id": "consumer-uses",
+   "status": "SKIP",
+   "summary": "no definition and no declared consumer use among the checked nodes",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "importers",
+   "status": "PASS",
+   "summary": "1 frozen node(s) outside the package that import a changed package module keep their recorded fingerprints",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "changed_modules": {
+     "GrassmannianYangyang.Frozen.Paper.TorusCounterexample": [
+      "GE-R6.2"
+     ],
+     "GrassmannianYangyang.Provider.Paper.ParallelLaw.CoverMotion": [
+      "GE-R6.2"
+     ],
+     "GrassmannianYangyang.Provider.Paper.ParallelLaw.DeckTranslations": [
+      "GE-R6.2"
+     ],
+     "GrassmannianYangyang.Provider.Paper.ParallelLaw.FlatCover": [
+      "GE-R6.2"
+     ],
+     "GrassmannianYangyang.Provider.Paper.ParallelLaw.FlatExponential": [
+      "GE-R6.2"
+     ],
+     "GrassmannianYangyang.Provider.Paper.ParallelLaw.SectionMeasure": [
+      "GE-R6.2"
+     ],
+     "GrassmannianYangyang.Provider.Paper.TorusCounterexample": [
+      "GE-R6.2"
+     ]
+    },
+    "importers": {
+     "GE-S6-parallel": [
+      "GrassmannianYangyang.Provider.Paper.ParallelLaw.CoverMotion",
+      "GrassmannianYangyang.Provider.Paper.ParallelLaw.DeckTranslations",
+      "GrassmannianYangyang.Provider.Paper.ParallelLaw.FlatCover",
+      "GrassmannianYangyang.Provider.Paper.ParallelLaw.FlatExponential",
+      "GrassmannianYangyang.Provider.Paper.ParallelLaw.SectionMeasure"
+     ]
+    },
+    "global_instance_attributes": {},
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-S6-parallel --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-special/20261214T183125Z/importers.err",
+    "fingerprints": {
+     "GE-S6-parallel": {
+      "recorded": "n1:000000008a095e54",
+      "live": "n1:000000008a095e54"
+     }
+    }
+   }
+  },
+  {
+   "id": "freeze-to-current",
+   "status": "PASS",
+   "summary": "node identity unchanged since each freeze; frozen modules changed only in permitted ways",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-R6.2": {
+     "freeze_commit": "78b9624e40fe0a778de60210200f6da266cf40dc",
+     "freeze_subject": "Freeze GE-R6.2 after its independent statement review (ctx_9540dcaf6b52, campaign/reviews/special-rigidity-statement-v1.md)",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    }
+   }
+  },
+  {
+   "id": "review-chronology",
+   "status": "PASS",
+   "summary": "statement reviews precede the freeze (or, for a node shared only after a package-internal freeze, review the unchanged frozen statement); reviewers precede their verdicts; nothing changed after acceptance",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-R6.2": {
+     "freeze_commit": "78b9624e40fe0a778de60210200f6da266cf40dc",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_9540dcaf6b52",
+       "scope": "statement",
+       "launched": "2026-12-14T15:12:53+00:00",
+       "verdict_commit": "5e59f574bf8801deb81c552d4822cdee29fe39ca"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "import-closure",
+   "status": "PASS",
+   "summary": "frozen modules import only upstream, statement inputs' frozen modules and their provider; no cycle",
+   "findings": [],
+   "notes": [
+    "not imported by the roots ['GrassmannianYangyang'] (the full build and axiom check still covers every node's modules and their imports): formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/TorusCounterexample.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/TorusCounterexample.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/SectionMeasure.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/FlatCover.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/FlatExponential.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/DeckTranslations.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/CoverMotion.lean"
+   ],
+   "details": {
+    "GE-R6.2": {
+     "frozen_upstream_imports": [
+      "TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic",
+      "TauCeti.Geometry.Manifold.Orientation.Cover.Smooth"
+     ],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.Admissible",
+      "GrassmannianYangyang.Frozen.Geometry.Liouville",
+      "GrassmannianYangyang.Frozen.Geometry.SurfaceEuler",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Provider.Paper.TorusCounterexample"
+     ],
+     "provider_project_imports": [
+      "GrassmannianPorted.Analysis.Fourier.Angular.CircleMeasure",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.Jacobi.ConjugatePoints",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.AngularLaw",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.Circle",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.Compact",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.Lines",
+      "GrassmannianPorted.Geometry.Manifold.Riemannian.UnitTangent.Reversal",
+      "GrassmannianPorted.MeasureTheory.Measure.Mixture",
+      "GrassmannianPorted.MeasureTheory.Measure.Parametric",
+      "GrassmannianPorted.MeasureTheory.Measure.WeightedProbability",
+      "GrassmannianPorted.Paper.Admissible",
+      "GrassmannianPorted.Paper.Definitions.Geometry.Geodesic",
+      "GrassmannianPorted.Paper.Definitions.Geometry.SmoothMetric",
+      "GrassmannianPorted.Paper.Definitions.Measures.Borel",
+      "GrassmannianPorted.Paper.Definitions.Measures.Liouville",
+      "GrassmannianYangyang.Frozen.Geometry.Admissible",
+      "GrassmannianYangyang.Frozen.Geometry.AngularLaw",
+      "GrassmannianYangyang.Frozen.Geometry.AreaProbability",
+      "GrassmannianYangyang.Frozen.Geometry.BaseProjection",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.Liouville",
+      "GrassmannianYangyang.Frozen.Geometry.Reversal",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.SurfaceEuler",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Paper.ParallelLaw",
+      "GrassmannianYangyang.Provider.Paper.ParallelLaw",
+      "GrassmannianYangyang.Provider.Paper.ParallelLaw.CoverMotion",
+      "GrassmannianYangyang.Provider.Paper.ParallelLaw.DeckTranslations",
+      "GrassmannianYangyang.Provider.Paper.ParallelLaw.FlatCover",
+      "GrassmannianYangyang.Provider.Paper.ParallelLaw.FlatExponential",
+      "GrassmannianYangyang.Provider.Paper.ParallelLaw.SectionMeasure"
+     ]
+    },
+    "reached_from_roots": {
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/TorusCounterexample.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/TorusCounterexample.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/SectionMeasure.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/FlatCover.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/FlatExponential.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/DeckTranslations.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/CoverMotion.lean": false
+    }
+   }
+  },
+  {
+   "id": "provider-chronology",
+   "status": "PASS",
+   "summary": "providers and package-only helpers were first committed after their node's freeze",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-R6.2": {
+     "freeze_commit": "78b9624e40fe0a778de60210200f6da266cf40dc",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/TorusCounterexample.lean",
+     "provider_added": "4f7956726db80af8c4482effa58bc7c3e2bac6a6"
+    },
+    "helpers": {
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/CoverMotion.lean": {
+      "used_by": [
+       "GE-R6.2"
+      ],
+      "added": "08c8cb95c6ba661f473d92e119b7f30822e50709"
+     },
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/DeckTranslations.lean": {
+      "used_by": [
+       "GE-R6.2"
+      ],
+      "added": "08c8cb95c6ba661f473d92e119b7f30822e50709"
+     },
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/FlatCover.lean": {
+      "used_by": [
+       "GE-R6.2"
+      ],
+      "added": "08c8cb95c6ba661f473d92e119b7f30822e50709"
+     },
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/FlatExponential.lean": {
+      "used_by": [
+       "GE-R6.2"
+      ],
+      "added": "08c8cb95c6ba661f473d92e119b7f30822e50709"
+     },
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/SectionMeasure.lean": {
+      "used_by": [
+       "GE-R6.2"
+      ],
+      "added": "08c8cb95c6ba661f473d92e119b7f30822e50709"
+     }
+    }
+   }
+  },
+  {
+   "id": "file-hashes",
+   "status": "PASS",
+   "summary": "every module, node, root, pin and evidence file is committed and unchanged against HEAD",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "commit": "1e067718899d25c703abe23946ee5cd95f3048f9",
+    "branch": "formalize-thm11",
+    "files": {
+     "modules": {
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/TorusCounterexample.lean": {
+       "sha256": "502b6db3065a9ded743f2f7470174c9cb08c4ee2020134926eee68c4937366e7",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/TorusCounterexample.lean": {
+       "sha256": "081d0631ceced80106c445fe3be11946a45007fb5c13e8c5208982f5d15c531a",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/SectionMeasure.lean": {
+       "sha256": "2b969f11d14926e204c3f5d8a4de3bc4e9abeb78e3c944ab68c98e2b92117948",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/FlatCover.lean": {
+       "sha256": "a2cb56a026e6b3f3d11858cf996fae0d7fe93c283575af3659f0f4174dd2ce12",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/FlatExponential.lean": {
+       "sha256": "e6dbd4d989ebccdb2a9318d0e6e693b80e56009814c3d42775e64cf6008406db",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/DeckTranslations.lean": {
+       "sha256": "4fa9afd72cd77fb5ae6829498bcca6d046c9c7de9830dd4ccbac1b87683fc8e1",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/CoverMotion.lean": {
+       "sha256": "6fa17ce7d4a16fc77b7fe6ff3aaff400dc742f2d3d606bf716183e6225131af0",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "nodes": {
+      "blueprint/nodes/GE-R6.2.md": {
+       "sha256": "3a04ee5b32bd4ebe9c71e36f6bf0749297b5aa8a7d44d14bd07ed5dec0bdc852",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "roots": {
+      "formalization_Yangyang/GrassmannianYangyang.lean": {
+       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "pins": {
+      "formalization_Yangyang/lean-toolchain": {
+       "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lakefile.toml": {
+       "sha256": "1caf76178de20b03d7b8aa670f6e1b3283fba05889ed8997b844ef25a34203d9",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lake-manifest.json": {
+       "sha256": "fd7fe8725d04948ee7e249dbc5f3fa808188b1d62c4fcf2382e64f87de167a44",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "config": {
+      "formalization.json": {
+       "sha256": "89e1b51f1f9edd553a13282b3c72e9044c274ecc5b433003fb4404b14d5acd9f",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "evidence": {
+      "campaign/reviews/special-rigidity-statement-v1.md": {
+       "sha256": "ee8c9bc4c99a70131f94be253376435de6fcb9d347eac684e06185f1842ba87a",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "mentioned": {
+      "paper/sections/06-conclusion.tex": {
+       "sha256": "97094e7404431a9765048982b83f1c6249507754c09c51d2ac4ff167239d2b75",
+       "tracked": true,
+       "clean": true
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "source-provenance",
+   "status": "PASS",
+   "summary": "paper/main.pdf matches the inventory's source_sha256",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "inventory": "blueprint/inventory.json",
+    "source": "paper/main.pdf",
+    "recorded_sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4",
+    "sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4"
+   }
+  },
+  {
+   "id": "quality",
+   "status": "PASS",
+   "summary": "7 module(s) meet the code standard, linters included (frozen modules are reported, not failed)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "files": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/TorusCounterexample.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/TorusCounterexample.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/SectionMeasure.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/FlatCover.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/FlatExponential.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/DeckTranslations.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/CoverMotion.lean"
+    ],
+    "linters": true,
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-special/20261214T183125Z/quality.out"
+   }
+  },
+  {
+   "id": "joint-import",
+   "status": "PASS",
+   "summary": "7 module(s) import together without a name clash (0 declare unnamed instances)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "imported": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/TorusCounterexample.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/CoverMotion.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/DeckTranslations.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/FlatCover.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/FlatExponential.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/SectionMeasure.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/TorusCounterexample.lean"
+    ],
+    "package": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/TorusCounterexample.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/CoverMotion.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/DeckTranslations.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/FlatCover.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/FlatExponential.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ParallelLaw/SectionMeasure.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/TorusCounterexample.lean"
+    ],
+    "with_unnamed_instances": [],
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-special/20261214T183125Z/joint-import.out"
+   }
+  },
+  {
+   "id": "holes",
+   "status": "PASS",
+   "summary": "no sorry, admit or axiom in the package's modules outside frozen stubs",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "exit": 0,
+    "hits": []
+   }
+  },
+  {
+   "id": "config-pins",
+   "status": "PASS",
+   "summary": "configuration valid; lakefile, lake-manifest and installed packages agree on the pins, with no tracked changes in the installed packages",
+   "findings": [],
+   "notes": [
+    "12 configured model(s) not listable here (checked at launch)",
+    "GrassmannianEquidistribution: local path dependency ../formalization (no pin; its sources are checked with the project)",
+    "pin files changed since the freeze 78b9624e40fe: formalization_Yangyang/lakefile.toml (the fingerprints above were computed at the current pins)"
+   ],
+   "details": {
+    "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "packages": {
+     "GrassmannianEquidistribution": null,
+     "TauCeti": "c7c4564a2d2b8569c6b0b754ab2de02515355909",
+     "mathlib": "a7bad5ae42e320dcf36ebf887120108d5239c727",
+     "plausible": "10a034bc597af9a00d9a375e525ec4a2cc927a07",
+     "LeanSearchClient": "ea7f49dfb79d83c4be55752d361cac9a90586fb4",
+     "importGraph": "8ed31b1765ebc5b43f2076e6c166c578db04cc12",
+     "proofwidgets": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a",
+     "aesop": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+     "Qq": "7a1919c71246628c549c802b971212a21af77eb3",
+     "batteries": "9366b6c3c179c5467e413af7137bd07c5e3b573b",
+     "Cli": "ede83ee5d3be8ccd213d851768a67f53536c52b1"
+    },
+    "unverified_packages": [],
+    "config_exit": 0
+   }
+  }
+ ],
+ "logs": "formalization_Yangyang/.lake/logs/integration-special/20261214T183125Z"
+}

@@ -123,3 +123,10 @@ import ExternalInputs
 #print axioms ExternalInputs.main_of_individual
 #check @ExternalInputs.closing_of_individual
 #print axioms ExternalInputs.closing_of_individual
+
+#check @ExternalInputs.greenLine
+#check @ExternalInputs.primeReturnPerturbation
+#print GrassmannianEquidistribution.External.GreenLine
+#print GrassmannianEquidistribution.External.PrimeReturnPerturbation
+#check @ExternalInputs.lemma52
+#print axioms ExternalInputs.lemma52

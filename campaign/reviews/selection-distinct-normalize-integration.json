@@ -1,0 +1,521 @@
+{
+ "schema": "campaign-integration-manifest/v2",
+ "package": "selection",
+ "nodes": [
+  "GE-S5-distinct",
+  "GE-S5-normalize"
+ ],
+ "not_covered": [
+  "GE-P5.3",
+  "GE-S5-continue",
+  "GE-S5-current",
+  "GE-S5-diagonal",
+  "GE-S5-limit",
+  "GE-S5-log",
+  "GE-S5-moments",
+  "GE-S5-move",
+  "GE-S5-penalty",
+  "GE-S5-residual",
+  "GE-S5-uniform",
+  "GE-S5-variation"
+ ],
+ "scope": "Operational readiness of the listed nodes at the commit and file hashes recorded here. Not a judgement of source fidelity, mathematical correctness or proof quality beyond the mechanical report, not an acceptance verdict, not coverage and not a global audit: those stay with the independent acceptance reviewer and the full build and axiom check (remote_verify.py).",
+ "conditional_on": {},
+ "at": "2026-12-14T04:28:26+00:00",
+ "commit": "578f7507e0c1ae6e0533adee3d2aec8996eafb7d",
+ "checkout": "/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution",
+ "lake_dir": "formalization_Yangyang",
+ "verdict": "FAIL",
+ "failed": [
+  "config-pins"
+ ],
+ "generated_by": {
+  "script": "modules/verification/integration_check.py",
+  "skill_commit": null,
+  "min_status": "formalized",
+  "linters": true,
+  "build": false
+ },
+ "checks": [
+  {
+   "id": "integration-baseline",
+   "status": "SKIP",
+   "summary": "no separately pinned library",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "status",
+   "status": "PASS",
+   "summary": "2 node(s) at formalized or later",
+   "findings": [],
+   "notes": [
+    "package nodes not covered (below statement-frozen, superseded or not named): GE-P5.3, GE-S5-continue, GE-S5-current, GE-S5-diagonal, GE-S5-limit, GE-S5-log, GE-S5-moments, GE-S5-move, GE-S5-penalty, GE-S5-residual, GE-S5-uniform, GE-S5-variation"
+   ],
+   "details": {
+    "GE-S5-distinct": "formalized",
+    "GE-S5-normalize": "formalized"
+   }
+  },
+  {
+   "id": "node-gates",
+   "status": "PASS",
+   "summary": "structure, graph, status and review gates pass (reviewer identities and independence)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-S5-distinct GE-S5-normalize --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-selection/20261214T042656Z/blueprint.err"
+   }
+  },
+  {
+   "id": "lean",
+   "status": "PASS",
+   "summary": "frozen module shape, body, inputs and provider pass; lean state matches each status",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S5-distinct": "proved",
+    "GE-S5-normalize": "proved"
+   }
+  },
+  {
+   "id": "fingerprints",
+   "status": "PASS",
+   "summary": "live fingerprints equal the recorded ones",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S5-distinct": {
+     "recorded": "n1:00000000078457ea",
+     "live": "n1:00000000078457ea"
+    },
+    "GE-S5-normalize": {
+     "recorded": "n1:000000006c90add4",
+     "live": "n1:000000006c90add4"
+    }
+   }
+  },
+  {
+   "id": "consumer-uses",
+   "status": "SKIP",
+   "summary": "no definition and no declared consumer use among the checked nodes",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "importers",
+   "status": "PASS",
+   "summary": "1 frozen node(s) outside the package that import a changed package module keep their recorded fingerprints",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "changed_modules": {
+     "GrassmannianYangyang.Frozen.Paper.DistinctOrbitImages": [
+      "GE-S5-distinct"
+     ],
+     "GrassmannianYangyang.Frozen.Paper.NormalizeWeightedOrbits": [
+      "GE-S5-normalize"
+     ],
+     "GrassmannianYangyang.Provider.Paper.DistinctOrbitImages": [
+      "GE-S5-distinct"
+     ],
+     "GrassmannianYangyang.Provider.Paper.NormalizeWeightedOrbits": [
+      "GE-S5-normalize"
+     ]
+    },
+    "importers": {
+     "GE-P5.3": [
+      "GrassmannianYangyang.Frozen.Paper.NormalizeWeightedOrbits",
+      "GrassmannianYangyang.Provider.Paper.NormalizeWeightedOrbits"
+     ]
+    },
+    "global_instance_attributes": {},
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-P5.3 --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-selection/20261214T042656Z/importers.err",
+    "fingerprints": {
+     "GE-P5.3": {
+      "recorded": "n1:00000000fa227152",
+      "live": "n1:00000000fa227152"
+     }
+    }
+   }
+  },
+  {
+   "id": "freeze-to-current",
+   "status": "PASS",
+   "summary": "node identity unchanged since each freeze; frozen modules changed only in permitted ways",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S5-distinct": {
+     "freeze_commit": "5764c97071d8c2826bac321896c5ab6363ef982c",
+     "freeze_subject": "Freeze GE-S5-distinct and GE-S5-residual after their statement review",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    },
+    "GE-S5-normalize": {
+     "freeze_commit": "3b61a669a0d7d22d36447214d582eb571b13a4f8",
+     "freeze_subject": "Freeze GE-S5-normalize after its independent statement review (ctx_04c5ad818c23, campaign/reviews/selection-normalize-statement-v1.md)",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    }
+   }
+  },
+  {
+   "id": "review-chronology",
+   "status": "PASS",
+   "summary": "statement reviews precede the freeze (or, for a node shared only after a package-internal freeze, review the unchanged frozen statement); reviewers precede their verdicts; nothing changed after acceptance",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S5-distinct": {
+     "freeze_commit": "5764c97071d8c2826bac321896c5ab6363ef982c",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_53f28653138d",
+       "scope": "statement",
+       "launched": "2026-12-13T23:44:06+00:00",
+       "verdict_commit": "9cb397126dac9471ce0ac89eff6a00957e9cb97f"
+      },
+      {
+       "reviewer": "ctx_390dd4e43afb",
+       "scope": "expansion",
+       "launched": "2026-12-14T00:15:07+00:00",
+       "verdict_commit": "32816a5d5388cc5d2885d24a2cc8286330e0eb7d"
+      }
+     ]
+    },
+    "GE-S5-normalize": {
+     "freeze_commit": "3b61a669a0d7d22d36447214d582eb571b13a4f8",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_04c5ad818c23",
+       "scope": "statement",
+       "launched": "2026-12-14T00:33:00+00:00",
+       "verdict_commit": "f5d3a9f8a61c370d8fb18566b5ab296ea331c16d"
+      },
+      {
+       "reviewer": "ctx_ae3be21d5d2a",
+       "scope": "expansion",
+       "launched": "2026-12-14T00:39:52+00:00",
+       "verdict_commit": "811bae995fd71ad55529aac5d99ebcd032420eb5"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "import-closure",
+   "status": "PASS",
+   "summary": "frozen modules import only upstream, statement inputs' frozen modules and their provider; no cycle",
+   "findings": [],
+   "notes": [
+    "not imported by the roots ['GrassmannianYangyang'] (the full build and axiom check still covers every node's modules and their imports): formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/DistinctOrbitImages.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/DistinctOrbitImages.lean, formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NormalizeWeightedOrbits.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NormalizeWeightedOrbits.lean"
+   ],
+   "details": {
+    "GE-S5-distinct": {
+     "frozen_upstream_imports": [],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.Liouville",
+      "GrassmannianYangyang.Frozen.Geometry.BaseProjection",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.MarkedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.Reversal",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints",
+      "GrassmannianYangyang.Frozen.Geometry.SurfaceEuler",
+      "GrassmannianYangyang.Provider.Paper.DistinctOrbitImages"
+     ],
+     "provider_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.AreaProbability",
+      "GrassmannianYangyang.Frozen.Geometry.BaseProjection",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.Liouville",
+      "GrassmannianYangyang.Frozen.Geometry.MarkedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints",
+      "GrassmannianYangyang.Frozen.Geometry.Reversal",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.SurfaceEuler",
+      "GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere"
+     ]
+    },
+    "GE-S5-normalize": {
+     "frozen_upstream_imports": [],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.Liouville",
+      "GrassmannianYangyang.Frozen.Paper.UnnormalizedLiouville",
+      "GrassmannianYangyang.Frozen.Geometry.ReferenceOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.MarkedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Geometry.Radial",
+      "GrassmannianYangyang.Frozen.Geometry.Reversal",
+      "GrassmannianYangyang.Provider.Paper.NormalizeWeightedOrbits"
+     ],
+     "provider_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.Area",
+      "GrassmannianYangyang.Frozen.Geometry.AreaProbability",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.Liouville",
+      "GrassmannianYangyang.Frozen.Geometry.MarkedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.Radial",
+      "GrassmannianYangyang.Frozen.Geometry.ReferenceOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.Reversal",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.SymmetrizedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Paper.UnnormalizedLiouville"
+     ]
+    },
+    "reached_from_roots": {
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/DistinctOrbitImages.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/DistinctOrbitImages.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NormalizeWeightedOrbits.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NormalizeWeightedOrbits.lean": false
+    }
+   }
+  },
+  {
+   "id": "provider-chronology",
+   "status": "PASS",
+   "summary": "providers and package-only helpers were first committed after their node's freeze",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S5-distinct": {
+     "freeze_commit": "5764c97071d8c2826bac321896c5ab6363ef982c",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/DistinctOrbitImages.lean",
+     "provider_added": "b12beb7ddb0bb1c9a1da74a476de56ec9d322c36"
+    },
+    "GE-S5-normalize": {
+     "freeze_commit": "3b61a669a0d7d22d36447214d582eb571b13a4f8",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NormalizeWeightedOrbits.lean",
+     "provider_added": "68c0879203740868f6877b6e40077e0d63bb636a"
+    }
+   }
+  },
+  {
+   "id": "file-hashes",
+   "status": "PASS",
+   "summary": "every module, node, root, pin and evidence file is committed and unchanged against HEAD",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "commit": "259df0cd8da828f88849a229db025313299ffb49",
+    "branch": "formalize-thm11",
+    "files": {
+     "modules": {
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/DistinctOrbitImages.lean": {
+       "sha256": "e842184f92f6f0ef9c8a04c885401951fb1304cfea8194d40877a956740b7fd9",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/DistinctOrbitImages.lean": {
+       "sha256": "ded5e8acda9d30042b8ab850a9f8bf4c45f608aa4871936bb5fdc0330e024d24",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NormalizeWeightedOrbits.lean": {
+       "sha256": "f87c7f262771adbd7fccb27128a47cf1415f2e811f17aae7f24023a4232e414b",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NormalizeWeightedOrbits.lean": {
+       "sha256": "d9772371e15ee8c82818245a728943c3bfd55d2b3bf5600cb0bcaac949f1d031",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "nodes": {
+      "blueprint/nodes/GE-S5-distinct.md": {
+       "sha256": "38d7f5e0af0749a30d08db9f175b3d388fac7af370e6ac1e3a3efd13ce85d2ca",
+       "tracked": true,
+       "clean": true
+      },
+      "blueprint/nodes/GE-S5-normalize.md": {
+       "sha256": "588ccbdeb4f919d69d3c47131d5e67e445d31b52b19efd2d57f653d48630fa5b",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "roots": {
+      "formalization_Yangyang/GrassmannianYangyang.lean": {
+       "sha256": "e628c700bdaf3b3ec895a24fec97d6431049b0223caf7b55d089102cdea1e1a2",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "pins": {
+      "formalization_Yangyang/lean-toolchain": {
+       "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lakefile.toml": {
+       "sha256": "68bb050bad6976d30e98c7eb8bccdefc092da07305b1065bf0cd2a775285fab3",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lake-manifest.json": {
+       "sha256": "fd7fe8725d04948ee7e249dbc5f3fa808188b1d62c4fcf2382e64f87de167a44",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "config": {
+      "formalization.json": {
+       "sha256": "f2d15f729a4e95fa101474139ab7f5eb1b117a76ce1f6334125183b851f940ac",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "evidence": {
+      "campaign/reviews/selection-statement-v1.md": {
+       "sha256": "89c1133bd0b0721be71cb734494b256bcfb0eb54c6feff9b45a8d650b2ebb796",
+       "tracked": true,
+       "clean": true
+      },
+      "campaign/reviews/selection-expansion-v1.md": {
+       "sha256": "544b9c6f1a532d32bf4763deb50d9c34737f925cffa0ab428fe35fc13b16ce7a",
+       "tracked": true,
+       "clean": true
+      },
+      "campaign/reviews/selection-normalize-statement-v1.md": {
+       "sha256": "fa8122fbb96e2440ed46828638ce863c3ba543a4b927199ab93c8f7f9d871c19",
+       "tracked": true,
+       "clean": true
+      },
+      "campaign/reviews/selection-expansion-v2.md": {
+       "sha256": "7d637f74d84ec5e39050a2fc13490ed5c509b3eeb6e103ba4f228973f866ce09",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "mentioned": {
+      "paper/sections/05-selection.tex": {
+       "sha256": "e05bed89f64b45185e59ed3467c90d040e2741ebc62e4066357115da4a935123",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_4/Distinct.lean": {
+       "sha256": "a20d8311a8c861d8a0951c1df8be3d9a6fa765d3df11235a7da1ef43d9ed1e34",
+       "tracked": true,
+       "clean": true
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "source-provenance",
+   "status": "PASS",
+   "summary": "paper/main.pdf matches the inventory's source_sha256",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "inventory": "blueprint/inventory.json",
+    "source": "paper/main.pdf",
+    "recorded_sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4",
+    "sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4"
+   }
+  },
+  {
+   "id": "quality",
+   "status": "PASS",
+   "summary": "4 module(s) meet the code standard, linters included (frozen modules are reported, not failed)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "files": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/DistinctOrbitImages.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/DistinctOrbitImages.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NormalizeWeightedOrbits.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NormalizeWeightedOrbits.lean"
+    ],
+    "linters": true,
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-selection/20261214T042656Z/quality.out"
+   }
+  },
+  {
+   "id": "joint-import",
+   "status": "PASS",
+   "summary": "4 module(s) import together without a name clash (0 declare unnamed instances)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "imported": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/DistinctOrbitImages.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NormalizeWeightedOrbits.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/DistinctOrbitImages.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NormalizeWeightedOrbits.lean"
+    ],
+    "package": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/DistinctOrbitImages.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NormalizeWeightedOrbits.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/DistinctOrbitImages.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NormalizeWeightedOrbits.lean"
+    ],
+    "with_unnamed_instances": [],
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-selection/20261214T042656Z/joint-import.out"
+   }
+  },
+  {
+   "id": "holes",
+   "status": "PASS",
+   "summary": "no sorry, admit or axiom in the package's modules outside frozen stubs",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "exit": 0,
+    "hits": []
+   }
+  },
+  {
+   "id": "config-pins",
+   "status": "FAIL",
+   "summary": "configuration valid; lakefile, lake-manifest and installed packages agree on the pins, with no tracked changes in the installed packages",
+   "findings": [
+    "GrassmannianEquidistribution is not installed under formalization_Yangyang/.lake/packages"
+   ],
+   "notes": [
+    "12 configured model(s) not listable here (checked at launch)"
+   ],
+   "details": {
+    "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "packages": {
+     "GrassmannianEquidistribution": null,
+     "TauCeti": "c7c4564a2d2b8569c6b0b754ab2de02515355909",
+     "mathlib": "a7bad5ae42e320dcf36ebf887120108d5239c727",
+     "plausible": "10a034bc597af9a00d9a375e525ec4a2cc927a07",
+     "LeanSearchClient": "ea7f49dfb79d83c4be55752d361cac9a90586fb4",
+     "importGraph": "8ed31b1765ebc5b43f2076e6c166c578db04cc12",
+     "proofwidgets": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a",
+     "aesop": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+     "Qq": "7a1919c71246628c549c802b971212a21af77eb3",
+     "batteries": "9366b6c3c179c5467e413af7137bd07c5e3b573b",
+     "Cli": "ede83ee5d3be8ccd213d851768a67f53536c52b1"
+    },
+    "unverified_packages": [],
+    "config_exit": 0
+   }
+  }
+ ],
+ "logs": "formalization_Yangyang/.lake/logs/integration-selection/20261214T042656Z"
+}

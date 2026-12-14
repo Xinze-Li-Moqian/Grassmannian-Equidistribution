@@ -1,0 +1,69 @@
+module
+
+public import GrassmannianYangyang.Frozen.Paper.CurrentIntersection
+public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+public import Mathlib.Analysis.SpecialFunctions.Arsinh
+public import Mathlib.Geometry.Manifold.Riemannian.PathELength
+public import TauCeti.AlgebraicTopology.UniversalCover.Action
+public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
+public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.IntersectionFundamentalDomain
+
+public noncomputable section
+
+open Bundle Module TauCeti
+open scoped ContDiff Manifold
+
+namespace GrassmannianYangyang
+
+universe u v
+
+/-- The diagonal deck action on ordered linked pairs has a Borel fundamental domain.
+The product of any two current measures has finite mass on such a domain, independent
+of the choice of domain. -/
+theorem intersectionFundamentalDomain
+    {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
+    (h : SmoothMetric B M) (o : M) :
+    letI := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
+    letI := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
+    letI : RiemannianBundle (fun x : UniversalCover o ↦ TangentSpace 𝓘(ℝ, B) x) :=
+      ⟨(h.universalCover o).toRiemannianMetric⟩
+    let disk : Set ℂ := Metric.ball 0 1
+    let closedDisk : Set ℂ := Metric.closedBall 0 1
+    let circle : Set ℂ := Metric.sphere 0 1
+    let E : Type := {q : ℂ × ℂ // ∃ a b : ℂ,
+      ‖a‖ = 1 ∧ ‖b‖ = 1 ∧ a ≠ b ∧ (a + b, a * b) = q}
+    ∀ e : UniversalCover o ≃ₜ disk,
+      (∀ x y : UniversalCover o,
+        let z : ℂ := (e x).val
+        let w : ℂ := (e y).val
+        Manifold.riemannianEDist 𝓘(ℝ, B) x y =
+          ENNReal.ofReal
+            (2 * Real.arsinh (‖z - w‖ / Real.sqrt ((1 - ‖z‖ ^ 2) * (1 - ‖w‖ ^ 2))))) →
+      ∀ (deck : FundamentalGroup M o →* (closedDisk ≃ₜ closedDisk))
+        (boundary : FundamentalGroup M o →* (circle ≃ₜ circle))
+        (action : FundamentalGroup M o →* (E ≃ₜ E)),
+        (∀ (δ : FundamentalGroup M o) (x : UniversalCover o),
+          (deck δ ⟨(e x).val, Metric.ball_subset_closedBall (e x).property⟩).val =
+            (e (δ • x)).val) →
+        (∀ (δ : FundamentalGroup M o) (z : circle),
+          (deck δ ⟨z.val, Metric.sphere_subset_closedBall z.property⟩).val = (boundary δ z).val) →
+        (∀ (δ : FundamentalGroup M o) (a b : circle) (q : E),
+          q.val = (a.val + b.val, a.val * b.val) →
+            (action δ q).val =
+              ((boundary δ a).val + (boundary δ b).val, (boundary δ a).val * (boundary δ b).val)) →
+        let linked := (currentIntersection action).1
+        let Domain := {S : Set (E × E) // MeasurableSet S ∧ S ⊆ linked ∧
+          ∀ q : E × E, q ∈ linked → ∃! z : E × E, z ∈ S ∧
+            ∃ δ : FundamentalGroup M o, z = (action δ q.1, action δ q.2)}
+        Nonempty Domain ∧
+          ∀ (α β : (geodesicCurrents action).1) (D₁ D₂ : Domain),
+            (currentIntersection action).2 D₁ α β ≠ ⊤ ∧
+              (currentIntersection action).2 D₁ α β = (currentIntersection action).2 D₂ α β :=
+  Provider.intersectionFundamentalDomain h o
+
+end GrassmannianYangyang

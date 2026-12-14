@@ -8,6 +8,10 @@ ROOT = Path(__file__).resolve().parents[1]
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 # Every entry gives the imported theorem's name and its shared strict predicate.
 INPUTS = {
+    "ExternalInputs.GeodesicReturn": {
+        "ExternalInputs.greenLine": "External.GreenLine B M",
+        "ExternalInputs.primeReturnPerturbation": "External.PrimeReturnPerturbation B M",
+    },
     "ExternalInputs.Whitney": {
         "ExternalInputs.whitneyEmbedding": "External.WhitneyEmbedding B M",
         "ExternalInputs.whitneyApproximation": "External.WhitneyApproximation B M",
@@ -45,6 +49,10 @@ INPUTS = {
 }
 # Applications have no holes. Assert the exact transitive set of citations for each.
 APPLICATIONS = {
+    "ExternalInputs.GeodesicApplications": {
+        "ExternalInputs.lemma52": {"ExternalInputs.symplecticReturn", "ExternalInputs.greenLine",
+                                   "ExternalInputs.primeReturnPerturbation"},
+    },
     "ExternalInputs.DensityApplications": {
         "ExternalInputs.proposition35": {"ExternalInputs.liStaffa", "ExternalInputs.blpSmoothProjection", "ExternalInputs.blpExpansion", "ExternalInputs.blpSzego", "ExternalInputs.liouville", "ExternalInputs.blpSingularSupport", "ExternalInputs.morseIndex", "ExternalInputs.symplecticReturn", "ExternalInputs.contreras", "ExternalInputs.contrerasOliveira", "ExternalInputs.whitneyEmbedding", "ExternalInputs.whitneyApproximation", "ExternalInputs.strohmaierWitten", "ExternalInputs.abbondandoloMajer"},
         "ExternalInputs.theorem13": {"ExternalInputs.liStaffa", "ExternalInputs.blpSmoothProjection", "ExternalInputs.blpExpansion", "ExternalInputs.blpSzego", "ExternalInputs.liouville", "ExternalInputs.blpSingularSupport", "ExternalInputs.morseIndex", "ExternalInputs.symplecticReturn", "ExternalInputs.contreras", "ExternalInputs.contrerasOliveira", "ExternalInputs.whitneyEmbedding", "ExternalInputs.whitneyApproximation", "ExternalInputs.strohmaierWitten", "ExternalInputs.abbondandoloMajer"},

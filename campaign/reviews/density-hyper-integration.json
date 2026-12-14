@@ -1,0 +1,448 @@
+{
+ "schema": "campaign-integration-manifest/v2",
+ "package": "density",
+ "nodes": [
+  "GE-S3-hyper"
+ ],
+ "not_covered": [
+  "GE-P3.5",
+  "GE-S3-C2",
+  "GE-S3-Gdelta",
+  "GE-S3-approx",
+  "GE-S3-baire",
+  "GE-S3-cross",
+  "GE-S3-descend",
+  "GE-S3-disk",
+  "GE-S3-family",
+  "GE-S3-mark",
+  "GE-S3-model",
+  "GE-S3-open",
+  "GE-S3-project",
+  "GE-S3-select",
+  "GE-S3-selectJets",
+  "GE-S3-sequences"
+ ],
+ "scope": "Operational readiness of the listed nodes at the commit and file hashes recorded here. Not a judgement of source fidelity, mathematical correctness or proof quality beyond the mechanical report, not an acceptance verdict, not coverage and not a global audit: those stay with the independent acceptance reviewer and the full build and axiom check (remote_verify.py).",
+ "conditional_on": {
+  "GE-S3-hyper": [
+   "GE-X-symplecticReturn"
+  ]
+ },
+ "at": "2026-12-14T11:35:37+00:00",
+ "commit": "5620cec692db290ed7871c120104106c39b00e01",
+ "checkout": "/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution",
+ "lake_dir": "formalization_Yangyang",
+ "verdict": "PASS",
+ "failed": [],
+ "generated_by": {
+  "script": "modules/verification/integration_check.py",
+  "skill_commit": null,
+  "min_status": "formalized",
+  "linters": true,
+  "build": false
+ },
+ "checks": [
+  {
+   "id": "integration-baseline",
+   "status": "SKIP",
+   "summary": "no separately pinned library",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "status",
+   "status": "PASS",
+   "summary": "1 node(s) at formalized or later",
+   "findings": [],
+   "notes": [
+    "GE-S3-hyper formalized, conditional on external stub(s) GE-X-symplecticReturn (proved modulo cited results frozen as `by sorry`; not complete)",
+    "package nodes not covered (below statement-frozen, superseded or not named): GE-P3.5, GE-S3-C2, GE-S3-Gdelta, GE-S3-approx, GE-S3-baire, GE-S3-cross, GE-S3-descend, GE-S3-disk, GE-S3-family, GE-S3-mark, GE-S3-model, GE-S3-open, GE-S3-project, GE-S3-select, GE-S3-selectJets, GE-S3-sequences"
+   ],
+   "details": {
+    "GE-S3-hyper": "formalized",
+    "conditional_on": {
+     "GE-S3-hyper": [
+      "GE-X-symplecticReturn"
+     ]
+    }
+   }
+  },
+  {
+   "id": "node-gates",
+   "status": "PASS",
+   "summary": "structure, graph, status and review gates pass (reviewer identities and independence)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-S3-hyper --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T113449Z/blueprint.err"
+   }
+  },
+  {
+   "id": "lean",
+   "status": "PASS",
+   "summary": "frozen module shape, body, inputs and provider pass; lean state matches each status",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S3-hyper": "proved"
+   }
+  },
+  {
+   "id": "fingerprints",
+   "status": "PASS",
+   "summary": "live fingerprints equal the recorded ones",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S3-hyper": {
+     "recorded": "n1:000000005d4b43e4",
+     "live": "n1:000000005d4b43e4"
+    }
+   }
+  },
+  {
+   "id": "consumer-uses",
+   "status": "SKIP",
+   "summary": "no definition and no declared consumer use among the checked nodes",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "importers",
+   "status": "PASS",
+   "summary": "1 frozen node(s) outside the package that import a changed package module keep their recorded fingerprints",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "changed_modules": {
+     "GrassmannianYangyang.Frozen.Paper.NearbyHyperbolic": [
+      "GE-S3-hyper"
+     ],
+     "GrassmannianYangyang.Provider.Paper.NearbyHyperbolic": [
+      "GE-S3-hyper"
+     ]
+    },
+    "importers": {
+     "GE-P3.5": [
+      "GrassmannianYangyang.Frozen.Paper.NearbyHyperbolic",
+      "GrassmannianYangyang.Provider.Paper.NearbyHyperbolic"
+     ]
+    },
+    "global_instance_attributes": {},
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-P3.5 --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T113449Z/importers.err",
+    "fingerprints": {
+     "GE-P3.5": {
+      "recorded": "n1:00000000be9e3482",
+      "live": "n1:00000000be9e3482"
+     }
+    }
+   }
+  },
+  {
+   "id": "freeze-to-current",
+   "status": "PASS",
+   "summary": "node identity unchanged since each freeze; frozen modules changed only in permitted ways",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S3-hyper": {
+     "freeze_commit": "737e20aa34f144b81103bee1f4248181e65047d7",
+     "freeze_subject": "Freeze GE-S3-hyper after its independent statement review (ctx_139ee486ebd4, campaign/reviews/density-statement-v2.md)",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    }
+   }
+  },
+  {
+   "id": "review-chronology",
+   "status": "PASS",
+   "summary": "statement reviews precede the freeze (or, for a node shared only after a package-internal freeze, review the unchanged frozen statement); reviewers precede their verdicts; nothing changed after acceptance",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S3-hyper": {
+     "freeze_commit": "737e20aa34f144b81103bee1f4248181e65047d7",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_139ee486ebd4",
+       "scope": "statement",
+       "launched": "2026-12-14T00:53:05+00:00",
+       "verdict_commit": "776aafe4e4207a3fb7a345e83e4205ec5a7bdd23"
+      },
+      {
+       "reviewer": "ctx_a8e9ef54f790",
+       "scope": "expansion",
+       "launched": "2026-12-14T01:55:10+00:00",
+       "verdict_commit": "b6898eb2c4e22289debd025c94572d5f344f542d"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "import-closure",
+   "status": "PASS",
+   "summary": "frozen modules import only upstream, statement inputs' frozen modules and their provider; no cycle",
+   "findings": [],
+   "notes": [
+    "not imported by the roots ['GrassmannianYangyang'] (the full build and axiom check still covers every node's modules and their imports): formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NearbyHyperbolic.lean, formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NearbyHyperbolic.lean"
+   ],
+   "details": {
+    "GE-S3-hyper": {
+     "frozen_upstream_imports": [],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Paper.NormalIndex",
+      "GrassmannianYangyang.Frozen.Paper.HasMultiplier",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.MarkedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Paper.GenericJets",
+      "GrassmannianYangyang.Provider.Paper.NearbyHyperbolic"
+     ],
+     "provider_project_imports": [
+      "GrassmannianYangyang.Frozen.Geometry.BaseProjection",
+      "GrassmannianYangyang.Frozen.Geometry.GeodesicFlow",
+      "GrassmannianYangyang.Frozen.Geometry.MarkedOrbit",
+      "GrassmannianYangyang.Frozen.Geometry.Radial",
+      "GrassmannianYangyang.Frozen.Geometry.Reversal",
+      "GrassmannianYangyang.Frozen.Geometry.SmoothMetric",
+      "GrassmannianYangyang.Frozen.Geometry.UnitSphere",
+      "GrassmannianYangyang.Frozen.Paper.AnnularIteration",
+      "GrassmannianYangyang.Frozen.Paper.AnnularScaling",
+      "GrassmannianYangyang.Frozen.Paper.DiskCycle",
+      "GrassmannianYangyang.Frozen.Paper.ExternalSymplecticReturn",
+      "GrassmannianYangyang.Frozen.Paper.GenericJets",
+      "GrassmannianYangyang.Frozen.Paper.HasMultiplier",
+      "GrassmannianYangyang.Frozen.Paper.LocalHyperbolicCycle",
+      "GrassmannianYangyang.Frozen.Paper.NormalIndex",
+      "GrassmannianYangyang.Frozen.Paper.NormalIndexPersistence",
+      "GrassmannianYangyang.Frozen.Paper.PositiveTrace",
+      "GrassmannianYangyang.Frozen.Paper.ResonanceGraph",
+      "GrassmannianYangyang.Frozen.Paper.SimpleSpectrum",
+      "GrassmannianYangyang.Frozen.Paper.ZeroMeanDisplacement",
+      "GrassmannianYangyang.Library.Dynamics.OrientationCoverEquivariance",
+      "GrassmannianYangyang.Library.Dynamics.SymplecticFlowBox",
+      "GrassmannianYangyang.Library.Jacobi.Invariance",
+      "GrassmannianYangyang.Library.Jacobi.Persistence",
+      "GrassmannianYangyang.Library.Measures.RadialFlow",
+      "GrassmannianYangyang.Provider.Paper.AnnularIteration",
+      "GrassmannianYangyang.Provider.Paper.AnnularScaling",
+      "GrassmannianYangyang.Provider.Paper.DiskCycle",
+      "GrassmannianYangyang.Provider.Paper.LocalHyperbolicCycle",
+      "GrassmannianYangyang.Provider.Paper.NormalIndexPersistence",
+      "GrassmannianYangyang.Provider.Paper.PositiveTrace",
+      "GrassmannianYangyang.Provider.Paper.ResonanceGraph",
+      "GrassmannianYangyang.Provider.Paper.SimpleSpectrum",
+      "GrassmannianYangyang.Provider.Paper.ZeroMeanDisplacement"
+     ]
+    },
+    "reached_from_roots": {
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NearbyHyperbolic.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NearbyHyperbolic.lean": false
+    }
+   }
+  },
+  {
+   "id": "provider-chronology",
+   "status": "PASS",
+   "summary": "providers and package-only helpers were first committed after their node's freeze",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-S3-hyper": {
+     "freeze_commit": "737e20aa34f144b81103bee1f4248181e65047d7",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NearbyHyperbolic.lean",
+     "provider_added": "46c8e78807ef6b119c12a4b0cbaa9804317a43a2"
+    }
+   }
+  },
+  {
+   "id": "file-hashes",
+   "status": "PASS",
+   "summary": "every module, node, root, pin and evidence file is committed and unchanged against HEAD",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "commit": "2a450785ec5850108938d181a6d6c2246da8e9cb",
+    "branch": "formalize-thm11",
+    "files": {
+     "modules": {
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NearbyHyperbolic.lean": {
+       "sha256": "599b6eb4d5c544f4edd28f4355116ca32f6c3326f7eca9b977a30e9b18d8be40",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NearbyHyperbolic.lean": {
+       "sha256": "b5e9774e29244c7bda3957493ffd8f4ab02557ca8fcd33ad61b8d0b88f4a5bee",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "nodes": {
+      "blueprint/nodes/GE-S3-hyper.md": {
+       "sha256": "842a24bcfc406fd2e2c4744d9ca9a6bd9bf93d4c2b61969ff00d901ff8daa150",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "roots": {
+      "formalization_Yangyang/GrassmannianYangyang.lean": {
+       "sha256": "e628c700bdaf3b3ec895a24fec97d6431049b0223caf7b55d089102cdea1e1a2",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "pins": {
+      "formalization_Yangyang/lean-toolchain": {
+       "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lakefile.toml": {
+       "sha256": "68bb050bad6976d30e98c7eb8bccdefc092da07305b1065bf0cd2a775285fab3",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lake-manifest.json": {
+       "sha256": "fd7fe8725d04948ee7e249dbc5f3fa808188b1d62c4fcf2382e64f87de167a44",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "config": {
+      "formalization.json": {
+       "sha256": "75adad13e2bb7c6b2d12138cea65f233e07472011c461de7722591fcee8bcca3",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "evidence": {
+      "campaign/reviews/density-statement-v2.md": {
+       "sha256": "43927f997b8b68b268451c1b3bfc6afcff82df2f30ca6a46788a239f65f76a17",
+       "tracked": true,
+       "clean": true
+      },
+      "campaign/reviews/density-expansion-dynamics-ports-v1.md": {
+       "sha256": "6c48894ea410e38ba6dec5d3693c6feb9ac5beb96403ab425b1363ac5347f56f",
+       "tracked": true,
+       "clean": true
+      },
+      "campaign/reviews/density-hyper-sketch.md": {
+       "sha256": "b1ac530c417390509e71cfbe13699a92e1251538cb57a8eafa944f3cfb6a1e03",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "mentioned": {
+      "formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_5/Hyperbolic.lean": {
+       "sha256": "59c17216a0bf364c8c88db0830e5743cb366b6f68ce7b4edaae8ebe858db6f20",
+       "tracked": true,
+       "clean": true
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "source-provenance",
+   "status": "PASS",
+   "summary": "paper/main.pdf matches the inventory's source_sha256",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "inventory": "blueprint/inventory.json",
+    "source": "paper/main.pdf",
+    "recorded_sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4",
+    "sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4"
+   }
+  },
+  {
+   "id": "quality",
+   "status": "PASS",
+   "summary": "2 module(s) meet the code standard, linters included (frozen modules are reported, not failed)",
+   "findings": [],
+   "notes": [
+    "[frozen] formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NearbyHyperbolic.lean: linter@0 /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NearbyHyperbolic.lean: [linter.style.longLine]"
+   ],
+   "details": {
+    "files": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NearbyHyperbolic.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NearbyHyperbolic.lean"
+    ],
+    "linters": true,
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T113449Z/quality.out"
+   }
+  },
+  {
+   "id": "joint-import",
+   "status": "PASS",
+   "summary": "2 module(s) import together without a name clash (0 declare unnamed instances)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "imported": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NearbyHyperbolic.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NearbyHyperbolic.lean"
+    ],
+    "package": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/NearbyHyperbolic.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Provider/Paper/NearbyHyperbolic.lean"
+    ],
+    "with_unnamed_instances": [],
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-density/20261214T113449Z/joint-import.out"
+   }
+  },
+  {
+   "id": "holes",
+   "status": "PASS",
+   "summary": "no sorry, admit or axiom in the package's modules outside frozen stubs",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "exit": 0,
+    "hits": []
+   }
+  },
+  {
+   "id": "config-pins",
+   "status": "PASS",
+   "summary": "configuration valid; lakefile, lake-manifest and installed packages agree on the pins, with no tracked changes in the installed packages",
+   "findings": [],
+   "notes": [
+    "12 configured model(s) not listable here (checked at launch)",
+    "GrassmannianEquidistribution: local path dependency ../formalization (no pin; its sources are checked with the project)"
+   ],
+   "details": {
+    "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "packages": {
+     "GrassmannianEquidistribution": null,
+     "TauCeti": "c7c4564a2d2b8569c6b0b754ab2de02515355909",
+     "mathlib": "a7bad5ae42e320dcf36ebf887120108d5239c727",
+     "plausible": "10a034bc597af9a00d9a375e525ec4a2cc927a07",
+     "LeanSearchClient": "ea7f49dfb79d83c4be55752d361cac9a90586fb4",
+     "importGraph": "8ed31b1765ebc5b43f2076e6c166c578db04cc12",
+     "proofwidgets": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a",
+     "aesop": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+     "Qq": "7a1919c71246628c549c802b971212a21af77eb3",
+     "batteries": "9366b6c3c179c5467e413af7137bd07c5e3b573b",
+     "Cli": "ede83ee5d3be8ccd213d851768a67f53536c52b1"
+    },
+    "unverified_packages": [],
+    "config_exit": 0
+   }
+  }
+ ],
+ "logs": "formalization_Yangyang/.lake/logs/integration-density/20261214T113449Z"
+}

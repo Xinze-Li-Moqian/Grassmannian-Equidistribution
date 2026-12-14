@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "set_by": "owner",
+  "set_at": "2026-12-13",
+  "allowed_agents": [
+    "claude",
+    "codex",
+    "antigravity"
+  ],
+  "roles": {
+    "coordinator": {
+      "agent": "claude",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "note": "A separate coordinator session in the project folder (owner, 2026-12-13). The Math Verification bot is the owner's Interaction session (owner relay) only."
+    },
+    "math_orchestrator": {
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "medium"
+    },
+    "coordinator_assistant": {
+      "pool": [
+        {
+          "agent": "codex",
+          "model": "gpt-6.3-astra",
+          "effort": "medium"
+        },
+        {
+          "agent": "antigravity",
+          "model": "gemini-4-neon-medium"
+        }
+      ],
+      "selection": "rotation"
+    },
+    "coordinator_review_assistant": {
+      "pool": [
+        {
+          "agent": "codex",
+          "model": "gpt-6.3-astra",
+          "effort": "medium"
+        },
+        {
+          "agent": "antigravity",
+          "model": "gemini-4-neon-medium"
+        }
+      ],
+      "selection": "rotation"
+    },
+    "lead": {
+      "pool": [
+        {
+          "agent": "codex",
+          "model": "gpt-6.2-sol",
+          "effort": "high"
+        },
+        {
+          "agent": "antigravity",
+          "model": "gemini-4-neon-high"
+        }
+      ],
+      "selection": "rotation",
+      "note": "Owner 2026-12-13: leads and workers also use agy Neon, especially when Codex weekly usage is high."
+    },
+    "worker_hard": {
+      "pool": [
+        {
+          "agent": "codex",
+          "model": "gpt-6.3-astra",
+          "effort": "medium"
+        },
+        {
+          "agent": "antigravity",
+          "model": "gemini-4-neon-medium"
+        }
+      ],
+      "selection": "rotation"
+    },
+    "worker_routine": {
+      "pool": [
+        {
+          "agent": "codex",
+          "model": "gpt-6.3-astra",
+          "effort": "low"
+        },
+        {
+          "agent": "antigravity",
+          "model": "gemini-4-neon-low"
+        }
+      ],
+      "selection": "rotation"
+    },
+    "reviewer": {
+      "rule": "different_agent_from_all_contributors",
+      "independence_scope": "node",
+      "by_author_agent": {
+        "codex": [
+          {
+            "agent": "antigravity",
+            "model": "gemini-4-neon-medium"
+          },
+          {
+            "agent": "claude",
+            "model": "claude-opus-5-5",
+            "effort": "medium"
+          }
+        ],
+        "antigravity": [
+          {
+            "agent": "codex",
+            "model": "gpt-6.3-astra",
+            "effort": "medium"
+          },
+          {
+            "agent": "claude",
+            "model": "claude-opus-5-5",
+            "effort": "medium"
+          }
+        ],
+        "claude": [
+          {
+            "agent": "codex",
+            "model": "gpt-6.3-astra",
+            "effort": "medium"
+          },
+          {
+            "agent": "antigravity",
+            "model": "gemini-4-neon-medium"
+          }
+        ]
+      },
+      "constitutional": [
+        {
+          "agent": "claude",
+          "model": "claude-opus-5-5",
+          "effort": "medium"
+        },
+        {
+          "agent": "antigravity",
+          "model": "gemini-4-neon-medium"
+        }
+      ],
+      "rule_note": "Reviewer is always a different agent from every contributor. Constitutional statements (Theorem 1.1, 1.3, 1.4, Prop 5.3 and their defining notions) get two independent statement reviews.",
+      "review_note": "Owner 2026-12-13: Claude quota is limited, so ordinary reviews are Codex/Antigravity cross-reviews; Claude reviews only when both contributed. The constitutional pair stays Claude Opus medium + Neon medium: all 27 constitutional reviews were done with it and the checker counts them only while it matches.",
+      "non_authoring_evidence": [
+        "campaign/reuse-map.md"
+      ]
+    },
+    "intake": {
+      "agent": "antigravity",
+      "model": "gemini-4-hydrogen-medium"
+    },
+    "qmd_author": null,
+    "qmd_polish": null,
+    "qmd_reviewer": null,
+    "verifier": {
+      "agent": "antigravity",
+      "model": "gemini-4-hydrogen-medium"
+    }
+  },
+  "fallback": {
+    "default_mode": "switch",
+    "by_agent": {
+      "codex": {
+        "mode": "switch",
+        "trigger": "usage above stop_percent, or unavailable",
+        "use": {
+          "agent": "antigravity",
+          "model": "gemini-4-neon-medium"
+        },
+        "note": "Owner 2026-12-13: when Codex is at STOP, use agy Neon."
+      },
+      "claude": {
+        "mode": "switch",
+        "trigger": "usage above stop_percent, or unavailable",
+        "use": {
+          "agent": "antigravity",
+          "model": "gemini-4-hydrogen-high"
+        }
+      },
+      "antigravity": {
+        "mode": "switch",
+        "trigger": "usage above stop_percent, or unavailable",
+        "use": {
+          "agent": "claude",
+          "model": "claude-opus-5-5",
+          "effort": "high"
+        }
+      }
+    }
+  },
+  "budgets": {
+    "max_leads": 8,
+    "intake_when_leads_at_least": 4,
+    "revision_cap": 3,
+    "no_progress_turns": 300,
+    "expansion_review_min_difficulty": "hard",
+    "min_workers_per_lead": 2,
+    "review_batch_window_minutes": 10
+  },
+  "usage": {
+    "source": "orca",
+    "command": "orca account list --json",
+    "providers": {
+      "claude": "rateLimits.claude",
+      "codex": "rateLimits.codex",
+      "antigravity": "rateLimits.antigravity"
+    },
+    "stop_percent": 95,
+    "check_at": "before every launch and at task boundaries; no polling",
+    "startup_test": "docs/setup/usage-test.json",
+    "windows_by_agent": {
+      "claude": [
+        "session",
+        "weekly"
+      ]
+    },
+    "report_thresholds": {
+      "codex": {
+        "weekly": [
+          70,
+          85
+        ]
+      }
+    }
+  },
+  "verification": {
+    "placement": "remote",
+    "setup": "done",
+    "when": "milestones: a batch of accepted packages, or before reporting coverage; never per edit",
+    "milestone_quiet_minutes": 30,
+    "milestone_max_wait_minutes": 120,
+    "milestone_batch_size": 20,
+    "roots": [
+      "GrassmannianYangyang"
+    ],
+    "remote": {
+      "ssh_target": "yli68@daccssfe.crc.nd.edu",
+      "control_socket": "~/.ssh/crc-control.sock",
+      "base_dir": "/groups/yli68/AI4Math/crc-jobs/ge-campaign",
+      "dispatch": "queue",
+      "toolchain_setup": [
+        "export PATH=\"$HOME/.elan/bin:$PATH\"",
+        "export CURL_CA_BUNDLE=/etc/pki/tls/certs/ca-bundle.crt GIT_SSL_CAINFO=/etc/pki/tls/certs/ca-bundle.crt SSL_CERT_FILE=/etc/pki/tls/certs/ca-bundle.crt"
+      ],
+      "cache_command": "lake exe cache get",
+      "packages_dir": "/groups/yli68/AI4Math/lake-packages/ge-yangyang-v4.37.0-rc2-a7bad5ae42e3",
+      "tmux_target": "herdr tab GE-build on the qrsh node (to be wired at remote setup)",
+      "allocation_process": "qrsh",
+      "project_artifact_cache": "fresh"
+    },
+    "notes": "Campaign Lake project is formalization_Yangyang (separate from formalization/, whose strict library allows no sorry). formalization.json, blueprint/ and campaign/ live at the repository root; run campaign_ops and integration_check from the root, check_blueprint from formalization_Yangyang with --root ../blueprint, and pass --lake-dir formalization_Yangyang to quality_report and remote_verify.",
+    "integration": {
+      "lake_dir": "formalization_Yangyang"
+    }
+  },
+  "owner_relay": {
+    "address": "run:run_ab2819a145ec",
+    "note": "Math Verification bot (owner's Orca Home chat), Interaction session"
+  },
+  "freeze": {
+    "import_substitutions": {
+      "map": "campaign/migration.json",
+      "map_states": [
+        "ported"
+      ],
+      "prefixes": [
+        [
+          "GrassmannianEquidistribution",
+          "GrassmannianPorted"
+        ]
+      ]
+    }
+  }
+}

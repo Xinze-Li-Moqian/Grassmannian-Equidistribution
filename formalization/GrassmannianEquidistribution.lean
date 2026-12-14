@@ -8,6 +8,7 @@ public import GrassmannianEquidistribution.Dynamics.Flow.Overlap
 public import GrassmannianEquidistribution.Dynamics.StableManifold.LocalInverse
 public import GrassmannianEquidistribution.Dynamics.StableManifold.ParameterInverse
 public import GrassmannianEquidistribution.Examples.FlatFunction
+public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.Conformal
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularIsometry
 public import GrassmannianEquidistribution.Geometry.Manifold.VectorField.Parameters
 public import GrassmannianEquidistribution.MeasureTheory.Measure.MixtureContinuity
@@ -21,7 +22,7 @@ public import GrassmannianEquidistribution.Paper.Section02.Lemma_2_1.Orthogonal
 public import GrassmannianEquidistribution.Paper.Section03.Corollary_3_2.Oriented
 public import GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.Vertical
 public import GrassmannianEquidistribution.Paper.Section04.Proposition_4_3.AreaBound
-public import GrassmannianEquidistribution.Paper.Section05.Lemma_5_1.Proof
+public import GrassmannianEquidistribution.Paper.Section05.Lemma_5_2.Proof
 
 /-!
 # Grassmannian equidistribution
