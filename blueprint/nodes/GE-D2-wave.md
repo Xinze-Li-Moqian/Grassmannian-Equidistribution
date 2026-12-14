@@ -1,7 +1,7 @@
 ---
 id: GE-D2-wave
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:254-259 · paper/sections/02-preliminaries.tex:249-258"
 package: fourier
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.analyticWaveFront
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticWaveFront
+lean_fingerprint: n1:00000000efcb4f25:000000007cff90af
 ---
 
 # GE-D2-wave: Analytic wavefront convention
