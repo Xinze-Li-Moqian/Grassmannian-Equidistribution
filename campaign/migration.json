@@ -1602,17 +1602,17 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Analytic": {
-   "commit": null,
+   "commit": "5fc28b22f49bfd343cad290d87e20c63d63169b4",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Coordinates",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Oriented"
    ],
    "depth": 3,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-130",
    "lines": 102,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:58:35+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AnalyticAction": {
    "commit": null,
