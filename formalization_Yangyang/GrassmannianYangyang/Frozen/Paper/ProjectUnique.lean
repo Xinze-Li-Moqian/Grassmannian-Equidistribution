@@ -15,6 +15,7 @@ public import GrassmannianYangyang.Frozen.Geometry.LineProjection
 public import GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.TangentLines
+import GrassmannianYangyang.Provider.Paper.ProjectUnique
 
 @[expose] public noncomputable section
 
@@ -45,6 +46,7 @@ theorem projectUnique
         (Finset.sum_pos (fun i _ ↦ (a i).period_pos)
           (Finset.nonempty_range_iff.mpr (Nat.succ_ne_zero n)))
         (fun i ↦ symmetrizedOrbit (reversal g) (a i))) atTop (𝓝 (liouville g)) ∧
-    ProjectedEquidistributed a (lineProjection g) (lineProbability g) := by sorry
+    ProjectedEquidistributed a (lineProjection g) (lineProbability g) :=
+  Provider.projectUnique g hu a ha
 
 end GrassmannianYangyang
