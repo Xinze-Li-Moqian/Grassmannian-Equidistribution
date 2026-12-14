@@ -15,6 +15,7 @@ public import Mathlib.Topology.UniformSpace.UniformConvergence
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.UniformLengthConvergence
 
 @[expose] public noncomputable section
 
@@ -106,6 +107,7 @@ theorem uniformLengthConvergence
             (∀ n : ℕ, ContinuousOn (F n)
               (Metric.closedBall (0 : EuclideanSpace ℝ (Fin m)) R)) ∧
             TendstoUniformlyOn F L atTop
-              (Metric.closedBall (0 : EuclideanSpace ℝ (Fin m)) R) := by sorry
+              (Metric.closedBall (0 : EuclideanSpace ℝ (Fin m)) R) :=
+  Provider.uniformLengthConvergence g hAux o hg f h1 R hR hBall
 
 end GrassmannianYangyang
