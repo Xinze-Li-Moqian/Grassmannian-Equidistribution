@@ -34,18 +34,27 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D2-mode](GE-D2-mode.md), [GE-D2
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:15–20).
+Outline. Construct the reconstruction on the complement of its singular support and restrict to a support-free neighborhood of the orbit (paper/sections/03-conjugate-points.tex:14–20, overleaf/sections/03-conjugate-points.tex:10–24). Rewrite `SmoothMetric.support_flow_iff` and the reduction `SmoothMetric.admissible_regular`. Its former `ExternalInputs.admissible_regular` is replaced here by the explicit low-mode argument.
 
-~~~tex
-Assume first that $M$ is oriented and form $F$ as in
-\eqref{eq:herglotz}. Suppose that $z\notin\supp\mu$ and that
-$\gamma_z$ has conjugate points. The complement of the support is
-open and invariant. Since $F_0=1$ and $F_1=0$, the regularity
-theorem in Section~\ref{sec:fourier} makes $F$ smooth near every
-point of the orbit of $z$.
-~~~
+### Step 1: Choose a single invariant distribution
 
-Use [GE-L2.6](GE-L2.6.md), [GE-T2.8](GE-T2.8.md), [GE-L2.3](GE-L2.3.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:14-20.
+Justification: Use the admissible clause of [GE-L2.6](GE-L2.6.md) for the pairing with μ, then its positive-mode clause. Denote the resulting distribution by u. Its partial sums have constant Liouville pairing and twice the modes indexed k+1 for k starting at zero. Distribute the scalar two over the finite sum and unfold each mode as pairing with the dual test. This gives exactly the convergence required by recOn. Retain weak invariance and the two low modes.
+
+### Step 2: Exclude the entire orbit from the singular support
+
+Justification: Apply [GE-T2.8](GE-T2.8.md) to u with smooth functions identically one and zero. Their Liouville function pairings are the supplied zeroth and first modes. The singular support is closed and contains no direction with conjugate points. By [GE-L2.3](GE-L2.3.md) the set C of directions whose complete geodesic has conjugate points is open and invariant, so the full orbit through z lies in C and avoids that singular support.
+
+### Step 3: Separate the measure support
+
+Justification: For any open null neighborhood of z its image by φ_t is open by the inverse φ_{−t} and remains μ-null by admissibility. Thus every orbit point lies outside supp μ. Set W=C∩(supp μ)ᶜ. It is open, contains the entire orbit, is disjoint from the measure support and lies in the regular set of u.
+
+### Step 4: Glue the smooth representatives on W
+
+Justification: At each point take a neighborhood inside W with a smooth representative relative to Liouville probability, by the definition of singular support. On overlaps their difference integrates to zero against all supported smooth tests. If nonzero at a point, rotate its complex phase to have positive real part there and test with a nonnegative bump supported where that persists. Positive smooth Liouville density gives a contradiction. Thus the functions agree pointwise and define a smooth F on W. Extend arbitrarily off W. A smooth partition of unity over the compact support of each test in W gives the representation identity for u on W.
+
+### Step 5: Convert weak transport into a pointwise identity
+
+Justification: For a smooth test f supported in W the generator derivative Xf is supported there too, so ∫F Xf dm=u(Xf)=0. The product Ff extended by zero is globally smooth. Invariance of Liouville probability gives ∫X(Ff) dm=0 by differentiation on the compact bundle. Equivalently this invariance follows from preservation of Hamiltonian volume and energy on the unit level. The product rule leaves ∫(XF)f dm=0. The same positive-density bump argument gives XF=0 on W. Use u with the original partial sums and this representative for recOn.
 
 ## Lean correspondence
 
