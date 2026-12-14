@@ -39,9 +39,9 @@ The source argument is located at audit/CLOSING_LEMMA.md:55-75.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+The cited motion theorem omits the common compact support in a single chart required here. Retain that support from the cutoff construction.
 
-- Import `GrassmannianEquidistribution.exists_smooth_tangent_motion` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Diffeomorph/TangentMotion.lean:61` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.exists_smooth_tangent_motion` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Diffeomorph/TangentMotion.lean:61` at `836d63c`.
 
 ## Open issues
 

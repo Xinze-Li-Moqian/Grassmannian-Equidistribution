@@ -39,10 +39,10 @@ The source argument is located at audit/CLOSING_LEMMA.md:39-47.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+The hypothesis is density of the projected set of all periodic vectors. The proof must work without a chosen sequence or equidistribution.
 
-- Import `GrassmannianEquidistribution.dense_periodic_of_dense_lines` from `formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Directions.lean:36` at `836d63c`.
-- Import `GrassmannianEquidistribution.periodic_directions_of_grassmannian` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Surfaces.lean:72` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.dense_periodic_of_dense_lines` from `formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Directions.lean:36` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.periodic_directions_of_grassmannian` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Surfaces.lean:72` at `836d63c`.
 
 ## Open issues
 

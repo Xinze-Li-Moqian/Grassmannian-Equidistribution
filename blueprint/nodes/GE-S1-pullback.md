@@ -41,10 +41,10 @@ The detailed argument is located at audit/CLOSING_LEMMA.md:77-86.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+The return identity applies at each index. The convergence argument for a fixed metric must be adapted to a varying sequence of metrics tending to g.
 
 - Import `GrassmannianEquidistribution.SmoothMetric.return_pullback` from `formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Pullback.lean:47` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.close_at_fixed_metric` from `formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Pullback.lean:68` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.SmoothMetric.close_at_fixed_metric` from `formalization/GrassmannianEquidistribution/Paper/Section01/Corollary_1_2/Pullback.lean:68` at `836d63c`.
 
 ## Open issues
 
