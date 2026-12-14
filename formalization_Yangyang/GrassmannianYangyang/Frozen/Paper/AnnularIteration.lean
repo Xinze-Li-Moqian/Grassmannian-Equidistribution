@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Paper.GenericJets
 public import GrassmannianEquidistribution.LinearAlgebra.Planar.Multipliers
+import GrassmannianYangyang.Provider.Paper.AnnularIteration
 
 @[expose] public noncomputable section
 
@@ -28,6 +29,7 @@ theorem annularIteration
       ∀ p : Plane, p.2 ∈ J → ‖G p - H p‖ + ‖fderiv ℝ G p - fderiv ℝ H p‖ ≤ r
     ∃ C : ℝ, 0 < C ∧ ∀ᶠ q : ℕ in atTop, ∀ G : Plane → Plane, lift q large G →
       (∀ p : Plane, p.2 ∈ ann → ∀ j : ℕ, j ≤ q → (G^[j] p).2 ∈ large) ∧
-      close (G^[q]) (fun p ↦ (p.1+q*a+b*p.2,p.2)) ann (C/√q) := by sorry
+      close (G^[q]) (fun p ↦ (p.1+q*a+b*p.2,p.2)) ann (C/√q) :=
+  Provider.annularIteration F a b D hd hz hb ha hj hs
 
 end GrassmannianYangyang
