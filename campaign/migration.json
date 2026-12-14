@@ -544,14 +544,14 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.ConicSummation": {
-   "commit": null,
+   "commit": "24010bc62bc2cc25b22f828821d36cae15b08b58",
    "deps": [],
    "depth": 0,
    "holder": "Lead 6",
    "id": "MIG-020",
    "lines": 106,
-   "since": "2026-12-14T16:24:41+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:25:33+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.DerivativeBounds": {
    "commit": null,
@@ -592,11 +592,11 @@
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-022",
    "lines": 88,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:25:28+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.ODE.PicardInverse": {
    "commit": null,
