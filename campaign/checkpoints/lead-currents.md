@@ -3,14 +3,36 @@
 - Lead is Codex gpt-6.2-sol, high. Source Task `task_746f5efa196d`, Dispatch `ctx_ba9c3ab674ba`, paper Run `run_cef001381d97`. Owned Run `run_9f77944b8d22`. Intake is `dispatch:ctx_6b3063b291d6`.
 - The checkout is the shared project on `formalize-thm11`. Use explicit owned-file pathspecs. The local campaign project and its logs are under formalization_Yangyang. Compile only owned modules in sequence, using the existing shared caches.
 
-## Standing workers
+## Single active node
+
+- Owner rule `msg_06bed9ad67c1` limits each lead to one node through acceptance. GE-S4-track is the only claim under the currents lead and its workers. Coordinator reply `msg_8fb5d89862b1` was copied to intake in `msg_894a394da260`. No node workers are active.
+- GE-S4-track is sketched at `17263afbf` with the compiled provider at `298e148cfaf0466af66aa4a8db2902555e217feb`. GE-S4-coverComparison is accepted unconditionally at `cc70e6aaab1a`. The complete disk-geometry and tracking-limit providers pass scoped sketch checks at `2ab9b961b29ed8913ec877fe62018d9000976daa`. They are queued for sequential canonical linkage in intake item `a125`, message `msg_4dcf3304ea7c`. The same item requests removal of GE-S4-hyp from the track proof inputs because the provider uses the supplied auxiliary distance instead. Once linked, verify the GE-S4-track axiom closure, run scoped integration and launch its acceptance review.
+- The cutoff worker was stopped by the owner rule. Its saved uncommitted `Provider/Paper/CurrentTestRepresentation.lean` remains in the shared checkout. GE-S4-local has a complete compiled provider at `637a9db4b47fdbf8a8d1cf303989f825628f01b3` with lead metadata at `a4560ef333f60a72d1198d37df5815bae10107fd`. Its worker was released and the coordinator added the direct GE-D1-base proof edge at `ed468ef9d`. Local lift linkage and joint endpoint probes remain parked until the active node is accepted.
+
+## Previous standing workers and proof frontier
+
+| Proof obligation | Task and Dispatch | Retained terminal | Output |
+| --- | --- | --- | --- |
+| GE-S4-trackLimits under GE-S4-track | `task_8026b9a857f8`, `ctx_90a9455a1afc` | `structworker_1f567516-90df-4ea9-bd68-8cd578e2ef08` | Codex gpt-6.3-astra medium, completed and released. [Proof report](../worker-reports/currents-tracking-limits-proof-v1.md). |
+| GE-S4-test under GE-L4.1 | `task_e54c31786215`, `ctx_0f4bd394f871` | `structworker_51dbddb4-97c6-40ae-b46c-b839de5439eb` | Antigravity Gemini 4 Neon Medium default, stopped under the single-node rule before delivery. |
+| GE-S4-local under GE-L4.1 | `task_cff7002eac6c`, `ctx_a5d51c53cd4e` | `structworker_6433b4c7-a4cb-4eb4-9b84-ecf8b6ef82b2` | Antigravity Gemini 4 Neon Medium default, completed and released. [Proof report](../worker-reports/currents-local-lift-convergence-proof-v1.md). |
+
+Both original preparation terminals were released after their gated replacements arrived. During parallel proof work the cutoff worker and lead serialized Lean using `formalization_Yangyang/.lake/logs/currents-cutoff-lead-lean-slot.py`.
+
+- The first gated GE-S4-count proof worker `task_99cb6947983d` / `ctx_85432708f346`, terminal `structworker_cc7901f9-b1e9-495d-9b68-08dc3e1f34b1`, delivered a compiled private-helper module at `4ce18f3d743a17d5a0236801c7916f5d830bdd1c` and a [partial report](../worker-reports/currents-mixed-crossing-count-proof-v1.md). Its checked receipt returned `1 hash claims, 0 mismatches, 0 unchecked`. Completion is recorded and the terminal was released after the new tracking-limit worker was admitted. Mixed-count gaps are the free action on linked pairs, the local framed arclength, and applying the angle law to the crossing estimate. The schematic bound remains open.
+
+- Lemma 4.2 is canonically sketched at `2502323bd`. Its provider proves the area and conformal normalization from the frozen mixed-count result. Lemma 4.1 and GE-S4-track are canonically sketched at `17263afbf` after both passed single-file Lean, lint and scoped blueprint checks. The continuity provider is at `815e9b9b07c0c428e2b64c3ba7d97e2e126dc55e` and awaits GE-S4-test and GE-S4-local. The tracking provider is at `298e148cfaf0466af66aa4a8db2902555e217feb` and requires the reviewed compact exhaustion and disk geometry plus the external Morse input. The joint check is `formalization_Yangyang/.lake/logs/currents-track-and-continuity-sketch-check.log`.
+- GE-S4-coverComparison is proved by compact evaluation on the reference unit sphere and comparison of the two length infima. Its provider is at `1f6fd25d44c75236a129c98876cb7295840d0e19`. The single-file compile, quality lints and scoped sketch check exit 0. Intake linked and formalized it at `93ec612be`. The [scoped integration manifest](../reviews/currents-cover-comparison-integration.json) at `bbdbe906c50be5b29c24e9f0431e7837bf7621be` passes every applicable row except the raw config-pins result covered by the standing path-package disposition. The manifest and mixed-count report scan ended with `OK check-names: 2 file(s), 0 distinct name(s), 0 found in sources, 0 by Lean probe, 0 unresolved`. Independent acceptance is active under Task `task_5a44240080ba`, Dispatch `ctx_68b538106d9c`, terminal `structworker_1d664c75-f693-4df2-8d92-019a8f231e6a`.
+- GE-S4-trackLimits is frozen, expanded and independently approved. The [expansion review](../reviews/currents-disk-tracking-exhaustion-expansion-v1.md), Task `task_070a63444473` and Dispatch `ctx_7d1b8f68b3f4`, is published at `ec577bdb1466` with completion and terminal release recorded. Its worker may use the frozen GE-S4-diskGeometry contract. The lead's Cayley proper metric, Möbius signed line and scalar Gromov estimates compile separately in `CurrentsDiskGeometryCayley.lean`, `CurrentsDiskGeometryMobius.lean` and `CurrentsDiskGeometryGromov.lean` under `formalization_Yangyang/.lake/logs/`. Their assembly in `CurrentsDiskGeometryComplete.lean` adds the ray and four-point conclusions and is undergoing its first complete check. Pair and density still depend on the separate Bonahon node.
+
+## Integrated preparation workers
 
 | Preparation obligation | Task and Dispatch | Retained terminal | Accepted report and next obligation |
 | --- | --- | --- | --- |
 | Lemma 4.1 common cutoff and local lift | `task_65469d0cc43d`, `ctx_378b15762102` | `structworker_b0ddd073-8705-4296-b60c-d0d0a6d5afb5` | [Report](../worker-reports/currents-l41-cutoff-prep-ctx_ba9c3ab674ba.md). Wait for the cutoff and lifted weak convergence obligations after their statement inputs and proof gates are ready. |
 | Lemma 4.2 mixed crossing and normalization | `task_3b378a57eb8e`, `ctx_0f80155b9101` | `structworker_96b257c3-b24f-4637-a1f3-10233ffcc6d3` | [Report](../worker-reports/currents-l42-count-prep-ctx_ba9c3ab674ba.md). Wait for the mixed-crossing counting and normalization obligations after intersection and Liouville current freeze and proof gates are ready. |
 
-Both completions are recorded in the campaign ledger. Staffing is two retained preparation workers and zero proof workers. There were no launch refusals.
+Both completions are recorded in the campaign ledger. These preparation workers have been released. The exact gated proof workers are listed above.
 
 ## First statement batch
 
