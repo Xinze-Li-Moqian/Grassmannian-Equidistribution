@@ -1,7 +1,7 @@
 ---
 id: GE-S5-bumpIndex
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "Periodic index argument · paper/sections/05-selection.tex:62–95"
 package: geodesics
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: generalized
 ml: []
 lean_target: GrassmannianYangyang.bumpIndex
 lean_module: GrassmannianYangyang.Frozen.Paper.BumpIndex
+lean_fingerprint: n1:00000000d809e73e
 ---
 
 # GE-S5-bumpIndex: Strictly negative periodic index after increasing curvature
