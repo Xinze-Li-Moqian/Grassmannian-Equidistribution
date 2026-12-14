@@ -58,3 +58,4 @@ Open. No complete provider identified for this scope.
 Propose external GE-X-GR-countable for GR Lemma 3.7 and Cor. 3.8 p. 10, that nontrivial maximal strips in the universal cover are periodic and form an at most countable family under the hypotheses of GE-S6-quotient. Only countability is used for nullity.
 
 ## Review log
+- 2026-12-14 | reviewer: ctx_3995c7dc4255 | scope: statement | verdict: pass | campaign/reviews/special-fibres-statement-v1.md
