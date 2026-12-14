@@ -1182,7 +1182,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Graph": {
-   "commit": null,
+   "commit": "3318e0eea7d1783e3d5686679af1009a21ac9e06",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.StableManifold.StableSequences"
    ],
@@ -1190,8 +1190,8 @@
    "holder": "Lead 6",
    "id": "MIG-147",
    "lines": 107,
-   "since": "2026-12-14T17:00:51+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:01:15+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Homoclinic": {
    "commit": null,
@@ -1647,11 +1647,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent"
    ],
    "depth": 4,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-148",
    "lines": 124,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:00:52+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Change": {
    "commit": null,
