@@ -1,11 +1,11 @@
 ---
 id: GE-S5-periodic
 kind: step
-status: statement-frozen
+status: formalized
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:78-95"
 package: geodesics
 statement_inputs: [GE-D2-return, GE-D1-region, GE-D5-conformal, GE-D1-jacobi, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
-proof_inputs: [GE-S5-self, GE-S5-Fermi, GE-S5-periodicJacobi, GE-S5-periodicIndex, GE-S5-bumpIndex]
+proof_inputs: [GE-S5-self, GE-S5-Fermi, GE-S5-periodicJacobi, GE-S5-periodicIndex, GE-S5-bumpIndex, GE-D1-base, GE-D1-line, GE-D1-lines]
 owner: unassigned
 interface_version: 1
 difficulty: hard

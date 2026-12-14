@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.PeriodicNondegenerate
 
 @[expose] public noncomputable section
 
@@ -29,6 +30,7 @@ the transverse return has no nonzero fixed vector. -/
 theorem periodicNondegenerate
     (hg : g ∈ interior {k : SmoothMetric B M | NoConjugatePoints k})
     (γ : MarkedOrbit g) :
-    g.NondegenerateReturn γ.point γ.period := by sorry
+    g.NondegenerateReturn γ.point γ.period :=
+  Provider.periodicNondegenerate g hg γ
 
 end GrassmannianYangyang
