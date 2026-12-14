@@ -2492,11 +2492,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Lines"
    ],
    "depth": 4,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-151",
    "lines": 123,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:01:42+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.Topology": {
    "commit": null,
