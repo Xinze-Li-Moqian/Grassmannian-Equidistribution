@@ -1,7 +1,7 @@
 ---
 id: GE-X-blpExpansion
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "BLP §2.1.2 after (2.5), arXiv 2301.07391v3 p. 8 · overleaf/sections/02-preliminaries.tex:146-157 · paper/sections/02-preliminaries.tex:89-100"
 package: literature
 statement_inputs: [GE-D2-mode, GE-D1-metric, GE-D1-sphere, GE-D1-liouville]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalModeExpansion
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalModeExpansion
+lean_fingerprint: n1:000000000a0a8a9d
 ---
 
 # GE-X-blpExpansion: BLP §2.1.2 after (2.5), arXiv 2301.07391v3 p. 8
