@@ -1,7 +1,7 @@
 ---
 id: GE-S5-primitive
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/05-selection.tex:218-224"
 package: special
 statement_inputs: [GE-D1-sym, GE-D1-orbit, GE-D1-base, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-reverse, GE-D1-liouville]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.primitiveSymmetrization
 lean_module: GrassmannianYangyang.Frozen.Paper.PrimitiveSymmetrization
+lean_fingerprint: n1:00000000276f15fe
 ---
 
 # GE-S5-primitive: Symmetrization and primitive representatives
