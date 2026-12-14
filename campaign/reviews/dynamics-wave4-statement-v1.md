@@ -25,7 +25,7 @@ None of the three targets is frozen yet, so no fingerprint applies. Advisories B
 
 ## Mechanical checks (rerun by me, serially, one Lean process)
 
-From `formalization_Yangyang`, I ran `python3 …/check_blueprint.py --root ../blueprint --no-build --review <NODE>` once for each node. Every run exited 0 and printed `[statement checked]`. Each output is byte-identical (`cmp`) to the pre-verified `.lake/logs/<NODE>.review.log`. Each print contains zero `⋯` elisions and no printer fallback marker. `wave4.quality.json` reports `failing_files: 0`. Each module body is `:= by sorry` only. Every binder is explicit and typed, including universes `u v`. The imports are only the frozen input modules: MarkedOrbit, SmoothMetric and HasMultiplier / GenericJets / KupkaSmale. HomoclinicTransversality also imports the library's `Surface.Oriented` for `TauCeti.Manifold.Orientation`, the same import as the frozen GE-T2.14 module.
+From formalization_Yangyang, I ran `python3 …/check_blueprint.py --root ../blueprint --no-build --review <NODE>` once for each node. Every run exited 0 and printed `[statement checked]`. Each output is byte-identical (`cmp`) to the pre-verified `.lake/logs/<NODE>.review.log`. Each print contains zero `⋯` elisions and no printer fallback marker. `wave4.quality.json` reports `failing_files: 0`. Each module body is `:= by sorry` only. Every binder is explicit and typed, including universes `u v`. The imports are only the frozen input modules: MarkedOrbit, SmoothMetric and HasMultiplier / GenericJets / KupkaSmale. HomoclinicTransversality also imports the library's `Surface.Oriented` for `TauCeti.Manifold.Orientation`, the same import as the frozen GE-T2.14 module.
 
 ## GE-S2-spectrum: `GrassmannianYangyang.simpleReturns_spectrum`
 
@@ -69,3 +69,7 @@ Comparison:
 - The cited literature itself: Contreras Theorem C and Contreras–Oliveira Theorem A. None of the three targets is external.
 - Whether the bridges named in B1 and B2 are provable.
 - The mathematical-truth arguments above are my reasoning, not Lean-checked.
+
+## Report receipt check
+
+`check_blueprint.py --root ../blueprint --check-names ../campaign/reviews/dynamics-wave4-statement-v1.md`, run from formalization_Yangyang. The first version of this report (commit cfd59582) failed it on one backticked directory name. I fixed that in this version. The receipt for this version is in the deliveries, computed after its commit.
