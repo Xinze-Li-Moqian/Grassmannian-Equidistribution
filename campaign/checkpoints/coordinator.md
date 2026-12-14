@@ -322,3 +322,4 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - GE-S6-inject formalized 9af51f34e (a344); GE-S6-nofocal proof_inputs e56af8045 (a343), formalized 47c66cfaa (a345). Both need acceptance reviews (Lead 7, Lead 6).
 - GE-S6-nofocal accepted 24293f4a5 (a346); GE-S6-inject accepted 99855df18 (a347); decisions d9895151c. Leads 6, 7 told to take next node (release if none eligible).
 - GE-S6-sphere formalized f6b4c73f0 (a348; added provider fields + 5 accepted D-inputs). Leads 6, 7 RELEASED (standing rule, no eligible node). Active: Lead 1 (GE-T1.1, waiver pending), Lead 4 (GE-C6.1), Lead 5 (GE-S6-sphere acceptance).
+- GE-C6.1 formalized aeb76e8af (a349). Needs acceptance (Lead 4); GE-S6-sphere acceptance (Lead 5).
