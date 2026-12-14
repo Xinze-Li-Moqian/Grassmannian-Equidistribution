@@ -1,7 +1,7 @@
 ---
 id: GE-S4-diskGeometry
 kind: step
-status: formalized
+status: accepted
 source: none
 package: currents
 statement_inputs: []
