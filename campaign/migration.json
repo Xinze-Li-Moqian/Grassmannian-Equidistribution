@@ -309,7 +309,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.SingularSupport": {
-   "commit": null,
+   "commit": "a00673ddeae7e34fd76d8b7ec91e872a9bd87301",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.CommonCutoffs",
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.SmoothInclusion",
@@ -319,8 +319,8 @@
    "holder": "Statement lead",
    "id": "MIG-188",
    "lines": 127,
-   "since": "2026-12-14T17:11:50+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:12:12+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.SmoothInclusion": {
    "commit": "a52641f834b1126563eb5080fa967b6766093625",
@@ -1124,11 +1124,11 @@
     "GrassmannianEquidistribution.Dynamics.StableManifold.RegularSection"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-190",
    "lines": 60,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:12:12+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.EmbeddedFlow": {
    "commit": "ef50b29750f328b2b34e7c9deffc18465718f059",
