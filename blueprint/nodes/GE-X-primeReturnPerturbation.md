@@ -1,7 +1,7 @@
 ---
 id: GE-X-primeReturnPerturbation
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "Contreras–Paternain §4 Cor. 4.2 p. 16 and conventions pp. 14–15"
 package: literature
 statement_inputs: [GE-D2-return, GE-D1-metric]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalPerturbSegments
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalPerturbSegments
+lean_fingerprint: n1:00000000baa7bb6b
 ---
 
 # GE-X-primeReturnPerturbation: Contreras–Paternain §4 Cor. 4.2 p. 16 and conventions pp. 14–15
