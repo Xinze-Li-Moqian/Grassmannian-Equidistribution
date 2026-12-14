@@ -1,7 +1,7 @@
 ---
 id: GE-S3-factor
 kind: step
-status: statement-frozen
+status: formalized
 source: "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:181-193"
 package: analytic
 statement_inputs: []
