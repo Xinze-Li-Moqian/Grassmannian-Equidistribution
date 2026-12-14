@@ -1781,16 +1781,16 @@
    "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Intrinsic": {
-   "commit": null,
+   "commit": "3e14387d645b44037e38c8fd3733f46d78f1512f",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Direction"
    ],
    "depth": 2,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-114",
    "lines": 77,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:55:46+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Jacobian": {
    "commit": null,
