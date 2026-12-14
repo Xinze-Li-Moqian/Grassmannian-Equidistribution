@@ -1913,24 +1913,24 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.SymmetricGenerators": {
-   "commit": null,
+   "commit": "79728e442d681595f1dd98525ce4480e6db15783",
    "deps": [],
    "depth": 0,
    "holder": "Statement lead",
    "id": "MIG-043",
    "lines": 59,
-   "since": "2026-12-14T16:41:32+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:41:54+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent": {
-   "commit": null,
+   "commit": "57d530f65630ffa8c5be853666f2ba2ef08109c6",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-044",
    "lines": 97,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:41:54+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AbsoluteSine": {
    "commit": null,
