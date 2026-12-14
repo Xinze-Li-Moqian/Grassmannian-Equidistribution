@@ -7,6 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.ProjectedEquidistributed
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.AreaProbability
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.GenericBase
 
 @[expose] public noncomputable section
 
@@ -24,6 +25,7 @@ variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDim
 /-- GE-S1-generic. One simultaneous sequence per generic metric. -/
 theorem genericBase
     : ∀ᶠ h : SmoothMetric B M in residual (SmoothMetric B M), ∃ γ : ℕ → MarkedOrbit h,
-      ProjectedEquidistributed γ (baseProjection h) (areaProbability h) := by sorry
+      ProjectedEquidistributed γ (baseProjection h) (areaProbability h) :=
+  Provider.genericBase
 
 end GrassmannianYangyang
