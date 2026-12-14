@@ -1,7 +1,7 @@
 ---
 id: GE-P5.3
 kind: proposition
-status: sketched
+status: formalized
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · overleaf/sections/05-selection.tex:21-28 · paper/sections/05-selection.tex:3-7 · paper/sections/05-selection.tex:118-203"
 package: selection
 statement_inputs: [GE-D4-chi, GE-D1-region, GE-D1-metric, GE-D1-orbit, GE-D2-ref, GE-D2-radial, GE-D1-liouville, GE-D1-flow, GE-D1-sphere]

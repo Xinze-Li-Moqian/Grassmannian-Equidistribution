@@ -1,7 +1,7 @@
 ---
 id: GE-S5-diagonal
 kind: step
-status: sketched
+status: formalized
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:179-193"
 package: selection
 statement_inputs: [GE-D4-L, GE-D4-push, GE-D1-area, GE-D1-sym, GE-D4-curve, GE-D2-radial, GE-D4-current, GE-D4-intersection, GE-D4-length, GE-D1-metric, GE-D1-region, GE-D1-orbit, GE-D1-flow, GE-D1-sphere, GE-D1-base, GE-D1-reverse]
