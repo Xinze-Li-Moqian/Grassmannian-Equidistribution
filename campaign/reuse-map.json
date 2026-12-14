@@ -5348,5 +5348,218 @@
     "external_inputs": [],
     "distance": "bridge needed",
     "gap": "Pull back the metric and periodic vector together, retaining the given period and smooth convergence."
+  },
+  {
+    "node": "GE-C6.1",
+    "package": "special",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.projectedEquidistributed_of_unique_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Equidistribution.lean",
+        "line": 27,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The general implication needs the missing spherical and projective-plane uniqueness theorem."
+  },
+  {
+    "node": "GE-R6.2",
+    "package": "special",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean",
+        "line": 44,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.liouville",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean",
+        "line": 40,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Construct the invariant parallel antipodal law and separate it from Liouville probability."
+  },
+  {
+    "node": "GE-S1-nonpositive",
+    "package": "special",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.projectedEquidistributed_of_unique_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Equidistribution.lean",
+        "line": 27,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "No fixed-metric uniqueness argument from nonpositive curvature. Generic rigidity does not cover this assertion."
+  },
+  {
+    "node": "GE-S5-primitive",
+    "package": "special",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.orbit_of_trace_subset",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Orbit.lean",
+        "line": 70,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.integral_symmetrizedOrbit",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Orbital.lean",
+        "line": 75,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Identify phases and multiplicities, then prove equality of the normalized repeated and reversed traversal laws."
+  },
+  {
+    "node": "GE-S6-convex",
+    "package": "special",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.tendsto_weighted_averages",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean",
+        "line": 27,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "A limit of given weighted sequences does not produce equal-weight samples for a finite list of block tests."
+  },
+  {
+    "node": "GE-S6-inject",
+    "package": "special",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Surface.dualMode",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/Projection.lean",
+        "line": 41,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The vertical mode calculus lacks genus-zero injectivity for the lowering operator on distributions."
+  },
+  {
+    "node": "GE-S6-lift",
+    "package": "special",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.exists_flow_ne",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean",
+        "line": 113,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Nonstationarity upstairs does not imply the fixed point or nonstationarity assertions on the strip quotient."
+  },
+  {
+    "node": "GE-S6-nofocal",
+    "package": "special",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.projectedEquidistributed_of_individual",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Proof.lean",
+        "line": 23,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The existing implication assumes a convergent sequence. The no-focal construction of one periodic law per stage is missing."
+  },
+  {
+    "node": "GE-S6-null",
+    "package": "special",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.integral_liouville",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean",
+        "line": 77,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "No countable strip description or proof of nullity for the nontrivial quotient fibres."
+  },
+  {
+    "node": "GE-S6-parallel",
+    "package": "special",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean",
+        "line": 44,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Need a parallel unit section and proof of invariance and distinctness of its antipodal law."
+  },
+  {
+    "node": "GE-S6-quotient",
+    "package": "special",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "No time-preserving expansive quotient by strip fibres or local product theorem in the original project."
+  },
+  {
+    "node": "GE-S6-spec",
+    "package": "special",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.integral_orbitProbability",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Orbital.lean",
+        "line": 33,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Normalized period integration supplies no specification shadowing or error estimate for the quotient."
+  },
+  {
+    "node": "GE-S6-sphere",
+    "package": "special",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.uniqueness_descends",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean",
+        "line": 95,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The orientation-cover transfer is available, but spherical rigidity via the mode recurrence is missing."
   }
 ]
