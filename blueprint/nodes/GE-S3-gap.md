@@ -77,3 +77,4 @@ Adapt the following arguments. Step 2 uses the binding and concentration calcula
 - 2026-12-13 | reviewer: ctx_ea8b13a4ec25 | scope: statement | verdict: pass | campaign/reviews/support-gap-statement-v1.md
 - 2026-12-14 | reviewer: ctx_38d962167b85 | scope: expansion | verdict: fail | campaign/reviews/support-gap-expansion-v1.md
 - 2026-12-14 | reviewer: ctx_521c0721ae9a | scope: expansion | verdict: pass | campaign/reviews/support-gap-expansion-v2.md
+- 2026-12-14 | reviewer: ctx_938cb80ebfc0 | scope: acceptance | verdict: pass | campaign/reviews/support-gap-acceptance-v1.md
