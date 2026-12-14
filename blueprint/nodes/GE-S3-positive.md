@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.strictPositive
 lean_module: GrassmannianYangyang.Frozen.Paper.StrictPositive
 lean_fingerprint: n1:000000001871d692
+provider_target: GrassmannianYangyang.Provider.strictPositive
+provider_module: GrassmannianYangyang.Provider.Paper.StrictPositive
+layer: paper
 ---
 
 # GE-S3-positive: Strict positivity after transport
@@ -58,11 +61,12 @@ Justification: Every point of the orbit has an oriented analytic angular chart b
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Native provider implementation (no imports from `Paper.ConjugatePoints.*` or `Paper.Section03.*`), consuming all four registered proof inputs (`GrassmannianYangyang.cone`, `GrassmannianYangyang.analyticRules`, `GrassmannianYangyang.characteristic`, and `GrassmannianYangyang.jacobiCotangentTransport`):
 
-- Import `GrassmannianEquidistribution.Microlocal.MotionAtlas.analytic_time_maps` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticAtlas.lean:64` at `836d63c`.
-- Import `GrassmannianEquidistribution.Microlocal.FlowAtlas.waveFront_bound` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticAtlas.lean:42` at `836d63c`.
-- Import `GrassmannianEquidistribution.Microlocal.OrbitCharts.waveFront_bound` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticOrbit.lean:70` at `836d63c`.
+- `GrassmannianYangyang.Provider.strictPositive` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/StrictPositive.lean`: assembles Steps 1–5 to prove the characteristic constraint, initial vertical positivity, and strict positivity along the full inverse-transpose geodesic flow.
+- `GrassmannianYangyang.Provider.StrictPositive.frameDensity`, `GrassmannianYangyang.Provider.StrictPositive.frameDensity_change`, `GrassmannianYangyang.Provider.StrictPositive.div_frameDensity_mul_X`, and `GrassmannianYangyang.Provider.StrictPositive.frameDensity_smoothMotion_const` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/StrictPositive/Density.lean`: intrinsic real-analytic Liouville chart density, overlap Jacobian law, exact divergence-free identity, and constancy along geodesic smooth motions.
+- `GrassmannianYangyang.Provider.StrictPositive.analyticWaveFront_smulLeft_eq` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/StrictPositive/Multiplier.lean`: invariance of `analyticWaveFront` under multiplication by a nowhere-zero real-analytic function via `GrassmannianYangyang.analyticRules`.
+- `GrassmannianYangyang.Provider.StrictPositive.chartDist`, `GrassmannianYangyang.Provider.StrictPositive.solvesAnalyticTransport_scalarDist`, `GrassmannianYangyang.Provider.StrictPositive.global_flow_invariance`, and `GrassmannianYangyang.Provider.StrictPositive.analytic_and_pullback_timeMap` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/StrictPositive/FlowInvariance.lean`: chart distribution construction, scalar transport equation, global flow invariance, and analyticity and pullback of geodesic time maps.
 
 ## Open issues
 
