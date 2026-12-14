@@ -1,7 +1,7 @@
 ---
 id: GE-S4-linked
 kind: step
-status: formalized
+status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:91-102"
 package: currents
 statement_inputs: [GE-D4-intersection, GE-D1-region, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-reverse, GE-D1-sphere, GE-D4-current]
@@ -70,3 +70,4 @@ The reuse map lists no original declaration for the boundary alternation criteri
 ## Review log
 - 2026-12-13 | reviewer: ctx_1fb1504e6d65 | scope: statement | verdict: pass | campaign/reviews/currents-crossings-and-lifts-statement-v1.md
 - 2026-12-13 | reviewer: ctx_373ec3301142 | scope: expansion | verdict: pass | campaign/reviews/currents-cutoff-and-crossing-count-expansion.md
+- 2026-12-14 | reviewer: ctx_f31ad5c159d5 | scope: acceptance | verdict: pass | campaign/reviews/currents-linked-acceptance-v1.md
