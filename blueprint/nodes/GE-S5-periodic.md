@@ -1,7 +1,7 @@
 ---
 id: GE-S5-periodic
 kind: step
-status: formalized
+status: accepted
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:78-95"
 package: geodesics
 statement_inputs: [GE-D2-return, GE-D1-region, GE-D5-conformal, GE-D1-jacobi, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
