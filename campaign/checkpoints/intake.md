@@ -131,6 +131,7 @@
 - Migrated permanent request queue (`msg_573ca9395eb0`): ran `queue sync --since 2026-12-13T23:34`, added `GE-D2-return` (`a1`) and `GE-S4-hyp` blocker (`a2`), and replaced manual Queue table in `campaign/intake-ledger.md` with pointer to `campaign_ops.py queue show`.
 - Processed `msg_3c0b2b2ef5c8`, `msg_62cd20011971`, `task-1492`: `currents-cover-minimization-expansion-v1.md` (`6/6 ok`) published (`29c75305d2af`); `GE-D5-conformal` (`04e72bf541f4`) and `GE-S1-generic` (`35ab0c07195f`) frozen; `advance` deferred (HEAD changed at `e3f65ac39`).
 - Processed `msg_d52148e2f47b` (3 external statement candidates `6/6 ok`) and `msg_a8d6114c6507` / `msg_c663a88b0220` (`source: none` on `GE-S4-disk` & `GE-S4-diskBoundary` queued `a3`, committed at `e3f65ac39`, relayed `msg_3b0359e3ba7a`).
+- Processed `msg_14f6b8627e64` & `msg_6478599d5b03` (`GE-P3.4` edge `a4` already approved), `msg_158c9403a40d` & `msg_2ec22f4c7f58` (`currents-push-intersection-statement-v1` `4/0/2` + 2 logs verified, priority freeze), `msg_2795c9bbcba0` & `msg_3f6b1a3ced4a` (4 geodesics metadata `a5` already approved), `msg_f7f0f2b38881` (`selection-expansion-v2` `3/3 ok`), and `task-1536` (`advance-due --apply` deferred `advance`, flagged `GE-S4-disk/diskBoundary`): forwarded to coordinator and review assistant.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
