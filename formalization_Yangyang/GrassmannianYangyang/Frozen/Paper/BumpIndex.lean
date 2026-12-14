@@ -3,6 +3,7 @@ module
 public import Mathlib.Analysis.Calculus.ContDiff.Defs
 public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+import GrassmannianYangyang.Provider.Paper.BumpIndex
 
 @[expose] public noncomputable section
 
@@ -21,6 +22,7 @@ theorem bumpIndex (T σ ε : ℝ) (hT : 0 < T) (hσ : σ = -1 ∨ σ = 1) (hε :
     (hnn : ∀ t ∈ Icc 0 T, 0 ≤ χ t) (hpos : ∃ t ∈ Ioo 0 T, 0 < χ t) :
     (∫ t in (0 : ℝ)..T, (deriv y t) ^ 2 - (K t + ε * χ t) * y t ^ 2) =
       -ε * (∫ t in (0 : ℝ)..T, χ t * y t ^ 2) ∧
-    -ε * (∫ t in (0 : ℝ)..T, χ t * y t ^ 2) < 0 := by sorry
+    -ε * (∫ t in (0 : ℝ)..T, χ t * y t ^ 2) < 0 :=
+  Provider.bumpIndex T σ ε hT hσ hε y K χ hy hK hχ hinit hval hvel hode hnn hpos
 
 end GrassmannianYangyang
