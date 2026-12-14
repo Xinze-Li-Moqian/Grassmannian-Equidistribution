@@ -13,6 +13,9 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.trackLimits
 lean_module: GrassmannianYangyang.Frozen.Paper.TrackLimits
+provider_target: GrassmannianYangyang.Provider.trackLimits
+provider_module: GrassmannianYangyang.Provider.Paper.TrackLimits
+layer: paper
 lean_fingerprint: n1:00000000a404ab6a
 ---
 
@@ -53,6 +56,8 @@ At either signed end of the comparison line from Step 3, reverse match points wi
 ## Lean correspondence
 
 The candidate fixes the explicit complex disk distance and the same signed-time conventions as GE-S4-track. The input compact chords use the Möbius line from the first point with a direction in the unit circle and with its terminal parameter equal to the endpoint distance. The conclusions give the ordered limits, whole-line matching and both based half-ray matches, with the original bound in every direction.
+
+The provider uses a common ultrafilter refining the natural-number tail filter to take limits of the recentered chords and their compact matching parameters. Unit speed controls moving-time limits, which retain the original matching bound. The disk ray classification then gives the two ideal ends and fixes the orientation of the full line.
 
 ## Open issues
 

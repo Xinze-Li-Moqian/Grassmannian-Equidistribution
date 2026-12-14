@@ -13,6 +13,9 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.diskGeometry
 lean_module: GrassmannianYangyang.Frozen.Paper.DiskGeometry
+provider_target: GrassmannianYangyang.Provider.diskGeometry
+provider_module: GrassmannianYangyang.Provider.Paper.DiskGeometry
+layer: paper
 lean_fingerprint: n1:000000000f6a5053
 ---
 
@@ -61,6 +64,8 @@ The denominator lies between one and four. The numerator is at most $4m_{xy}$, s
 ## Lean correspondence
 
 The candidate fixes the Poincaré distance explicitly and gives a proper metric structure compatible with the original disk topology. It uses one continuous family on the product of disk centers, circle directions and signed time. The ray clause identifies the direction uniquely and gives its formula from the ideal end. It states the Gromov-product inequality with the same sign convention as GE-X-morseTracking.
+
+The provider transports the proper upper-half-plane metric through the Cayley homeomorphism. The Möbius norm identities give invariance of the explicit distance and classify signed lines and based rays. The exponentiated product estimate proves the four-point bound at zero, then Möbius invariance moves the base point to zero.
 
 ## Open issues
 
