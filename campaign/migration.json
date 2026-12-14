@@ -281,7 +281,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.PhaseIntegral": {
-   "commit": null,
+   "commit": "d6cdb31c8fa14ea3977a164fb6bbc61519858fde",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.PhaseDirection",
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.WeightedLeibniz"
@@ -290,8 +290,8 @@
    "holder": "Lead 6",
    "id": "MIG-119",
    "lines": 143,
-   "since": "2026-12-14T16:56:32+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:56:54+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Pullback": {
    "commit": null,
@@ -328,11 +328,11 @@
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Basic"
    ],
    "depth": 3,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-120",
    "lines": 86,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:56:34+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Subtraction": {
    "commit": null,
