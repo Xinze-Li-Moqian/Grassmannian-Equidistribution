@@ -8,7 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
-import GrassmannianEquidistribution.Paper.Section02.Disintegration.Proof
+import GrassmannianYangyang.Library.Measures.Disintegration
 
 @[expose] public noncomputable section
 
