@@ -24,6 +24,8 @@ In the setting of §4.1, let S be a finite-type surface without boundary with χ
 
 ## Conventions
 
+For the comparison outside the citation, lift a small transversal in P(S) to the hyperbolic disk. Shrink it so sending a crossing line to its unordered ends is a homeomorphism onto an open set of pairs. Overlap maps are holonomy followed by deck transformations. Transport of transverse measures therefore glues to a deck-invariant measure, and restriction to these charts is the inverse. Compactly supported tests transfer by finite partitions of unity. The core condition means both ends lie in the limit set. On linked ordered pairs the unique crossing identifies the product measure with the transverse product. The draft uses this disk description in the case without cusps (Bonahon translation pp. 1–3, 5, 7–8 and paper/sections/04-currents.tex:10–30).
+
 Irmer–Przytycki–Tapie translation pp. 1–3, 5, 7–8. Currents are positive holonomy-invariant transverse Radon measures for the geodesic foliation of P(S), supported on lines staying in the convex core. Use the weak topology tested by compactly supported continuous functions on transversals. A closed leaf carries transverse counting measure. The pairing is the mass of the transverse product off the diagonal of P(S)×_S P(S), with tangent lines in order.
 
 **Project application outside the stub.** Use the closed oriented case, for which the convex core is all of S. Pass to invariant endpoint measures and extract a sequence in GE-S4-density. Compare ordered tangent lines to linked pairs in GE-S4-pair. Traversal multiplicities enter by positive scaling. Descent along the orientation cover is internal.

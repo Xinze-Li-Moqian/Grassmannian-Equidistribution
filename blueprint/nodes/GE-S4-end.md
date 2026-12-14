@@ -23,6 +23,8 @@ This is joint continuity into the ordered distinct boundary pairs for all h∈N 
 
 ## Conventions
 
+Use the same auxiliary disk for all metrics. The ordered ends are the limits at −∞ and +∞ respectively. Normalize a lifted initial vector to hⱼ-unit length by a positive radial factor at the lifted base point. On each [−R,R], smooth convergence of metrics gives convergence of geodesic sprays on compact sets. Continuous dependence along the limiting compact orbit segment gives uniform convergence of the lifted paths there. This supplies the compact-open hypothesis of the endpoint argument (paper/sections/04-currents.tex:73–89).
+
 Let Γ be the deck group and E=((∂∞M̃)² ∖ diagonal)/swap for the fixed auxiliary hyperbolic metric. Current convergence is vague on E. In the endpoint construction the metric belongs to N, the locus without conjugate points.
 
 For surface statements take M closed, connected and smooth of real dimension two. Assume χ(M)<0. Use one boundary circle, unordered endpoint pairs and ordered pairs of lines. L_g has mass A_g.

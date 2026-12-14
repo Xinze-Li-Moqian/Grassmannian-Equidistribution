@@ -23,6 +23,8 @@ Here 0<θ<π is the unoriented angle and ds denotes arclength for the metric def
 
 ## Conventions
 
+For each parameter pair (s,t) giving an interior transverse hit, choose the sign of the unit line tangent w so det(c′(s),w)>0 in the oriented disk. Take θ=arccos g(c′(s),w). Reversing the line leaves θ fixed. A change of disk orientation replaces θ by π−θ and preserves the density. Sum over parameter pairs before integration, retaining the two original oriented contributions of weight 1/(2π) each (paper/sections/04-currents.tex:135–142).
+
 Let Γ be the deck group and E=((∂∞M̃)² ∖ diagonal)/swap for the fixed auxiliary hyperbolic metric. Current convergence is vague on E. In the endpoint construction the metric belongs to N, the locus without conjugate points.
 
 For surface statements take M closed, connected and smooth of real dimension two. Assume χ(M)<0. Use one boundary circle, unordered endpoint pairs and ordered pairs of lines. L_g has mass A_g.
