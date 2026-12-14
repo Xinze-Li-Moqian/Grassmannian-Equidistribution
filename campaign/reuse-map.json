@@ -275,5 +275,437 @@
     "external_inputs": [],
     "distance": "bridge needed",
     "gap": "Differentiate the continued marked representative and cancel the path term by periodic first variation."
+  },
+  {
+    "node": "GE-D4-L",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.unnormalizedLiouville",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Unnormalized.lean",
+        "line": 29,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The invariant mass is available, but its push to unordered ideal pairs is absent."
+  },
+  {
+    "node": "GE-D4-current",
+    "package": "currents",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "No endpoint-pair space of invariant Radon measures with the vague topology."
+  },
+  {
+    "node": "GE-D4-curve",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.represents",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/FreeClass.lean",
+        "line": 43,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The deck representative retains powers but supplies no counting measure on its axis translates."
+  },
+  {
+    "node": "GE-D4-intersection",
+    "package": "currents",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "No linked-pair product mass modulo simultaneous deck action."
+  },
+  {
+    "node": "GE-D4-length",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.angularEnergy",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean",
+        "line": 43,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The angular functional does not define length by pairing with the Liouville current."
+  },
+  {
+    "node": "GE-D4-mass",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.unnormalizedLiouville",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Unnormalized.lean",
+        "line": 29,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same total-area multiple of Liouville probability."
+  },
+  {
+    "node": "GE-D4-push",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.unnormalizedLiouville",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Unnormalized.lean",
+        "line": 29,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Need transverse disintegration on lifted lines and the unordered endpoint push."
+  },
+  {
+    "node": "GE-L4.1",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.weak_limit_varying_metric",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/Reference.lean",
+        "line": 106,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Radial weak limits stay invariant, but continuity of the endpoint push is missing."
+  },
+  {
+    "node": "GE-L4.2",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.lemma51",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Proof.lean",
+        "line": 60,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Minimization is for representatives of one class, not comparison of two metrics on currents."
+  },
+  {
+    "node": "GE-S4-Bonahon",
+    "package": "currents",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "No Bonahon predicate or placeholder in ExternalInputs. Density and intersection require a new external boundary."
+  },
+  {
+    "node": "GE-S4-actual",
+    "package": "currents",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "No pullback of linked-pair domains to actual intersections with coincident endpoint fibres."
+  },
+  {
+    "node": "GE-S4-axes",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.period_deck",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Periods.lean",
+        "line": 50,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Period doubling on a double cover does not count stabilizer cosets of axes."
+  },
+  {
+    "node": "GE-S4-count",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.lemma51",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Proof.lean",
+        "line": 60,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Length minimization alone cannot count crossings of mixed-metric representatives."
+  },
+  {
+    "node": "GE-S4-crofton",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.angularEnergy",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean",
+        "line": 43,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The fibre integral lacks the identification with curve and self-intersection numbers."
+  },
+  {
+    "node": "GE-S4-density",
+    "package": "currents",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Need single-curve approximation, including descent to nonorientable surfaces."
+  },
+  {
+    "node": "GE-S4-densityAngle",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.unnormalizedLiouville",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Unnormalized.lean",
+        "line": 29,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Derive the transverse normal-speed Jacobian and sum both orientations with each hit."
+  },
+  {
+    "node": "GE-S4-disk",
+    "package": "currents",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "No isometry identifying the simply connected hyperbolic model with the disk."
+  },
+  {
+    "node": "GE-S4-diskBoundary",
+    "package": "currents",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Need extensions of disk isometries to ideal pairs and control of cyclic order."
+  },
+  {
+    "node": "GE-S4-diverge",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.dist_exp_of_injective",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/MinimizeLift.lean",
+        "line": 51,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Radial distance is insufficient to rule out a shared end for intersecting lifts."
+  },
+  {
+    "node": "GE-S4-domain",
+    "package": "currents",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "No Borel fundamental-domain construction for ordered linked pairs."
+  },
+  {
+    "node": "GE-S4-end",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.continuous_radialFlow",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_1/RadialFlow.lean",
+        "line": 53,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Finite-time dependence does not identify limits of the forward and backward ideal endpoints."
+  },
+  {
+    "node": "GE-S4-hyp",
+    "package": "currents",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "No auxiliary constant-curvature metric or common hyperbolic covering model."
+  },
+  {
+    "node": "GE-S4-lift",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.lift_integral",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean",
+        "line": 43,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Probability lift on two sheets differs from full mass per sheet and the arclength factorization."
+  },
+  {
+    "node": "GE-S4-linked",
+    "package": "currents",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Need the boundary alternation criterion for actual lifted intersections."
+  },
+  {
+    "node": "GE-S4-local",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.lift_integral",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean",
+        "line": 43,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "A fixed double-cover integral does not give weak convergence on local universal-cover sheets."
+  },
+  {
+    "node": "GE-S4-min",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.isCoveringMap_exp_of_no_conjugate",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/Nonconjugate.lean",
+        "line": 62,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.bijective_exp_on_cover",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/MinimizeLift.lean",
+        "line": 32,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.dist_exp_of_injective",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/MinimizeLift.lean",
+        "line": 51,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Transfer the injective exponential distance identity along every translated lifted geodesic and extract segment uniqueness."
+  },
+  {
+    "node": "GE-S4-orbit",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.represents",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/FreeClass.lean",
+        "line": 43,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.axis_of_periodic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Axis.lean",
+        "line": 51,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "The deck displacement identity lacks the endpoint counting law and traversal weights."
+  },
+  {
+    "node": "GE-S4-pair",
+    "package": "currents",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Need the index-two transfer of the ordered intersection pairing and its normalization."
+  },
+  {
+    "node": "GE-S4-radon",
+    "package": "currents",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Local finiteness requires uniform tracking of lines over compact endpoint sets."
+  },
+  {
+    "node": "GE-S4-tangent",
+    "package": "currents",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Need a null-set argument for mixed-metric tangencies in the transverse measure."
+  },
+  {
+    "node": "GE-S4-test",
+    "package": "currents",
+    "original_declarations": [],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "No common compact cutoff recovering endpoint tests from time integrals for varying metrics."
+  },
+  {
+    "node": "GE-S4-track",
+    "package": "currents",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.dist_exp_of_injective",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/MinimizeLift.lean",
+        "line": 51,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Global minimization alone gives no auxiliary hyperbolic tracking constant or ideal-end extension."
   }
 ]
