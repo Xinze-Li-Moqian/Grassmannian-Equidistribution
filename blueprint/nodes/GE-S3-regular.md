@@ -1,7 +1,7 @@
 ---
 id: GE-S3-regular
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · overleaf/sections/03-conjugate-points.tex:10-62 · paper/sections/03-conjugate-points.tex:14-20"
 package: support
 statement_inputs: [GE-D1-admissible, GE-D2-mode, GE-D2-index, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-base, GE-D1-flow, GE-D1-jacobi]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.regular
 lean_module: GrassmannianYangyang.Frozen.Paper.Regular
+lean_fingerprint: n1:000000005798b881
 ---
 
 # GE-S3-regular: Smooth locus along a missing orbit
