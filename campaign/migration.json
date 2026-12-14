@@ -269,16 +269,16 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.PhaseDirection": {
-   "commit": null,
+   "commit": "82899176b79c1a40ce012de9dc8a258fbc9ceaa0",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.Symbol"
    ],
    "depth": 2,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-096",
    "lines": 154,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:52:31+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.PhaseIntegral": {
    "commit": null,
