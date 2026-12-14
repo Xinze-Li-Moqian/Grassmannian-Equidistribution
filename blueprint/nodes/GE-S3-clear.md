@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.clear
 lean_module: GrassmannianYangyang.Frozen.Paper.Clear
 lean_fingerprint: n1:00000000733f7087
+provider_target: GrassmannianYangyang.Provider.clear
+provider_module: GrassmannianYangyang.Provider.Paper.Clear
+layer: paper
 ---
 
 # GE-S3-clear: Analyticity over negative directions
@@ -59,6 +62,16 @@ Adapt the chart arguments below. Their analytic representative is relative to Eu
 - Adapt `GrassmannianEquidistribution.Microlocal.OrbitCharts.no_waveFront_of_negative_index` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticOrbit.lean:76` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.Microlocal.FlowAtlas.analytic_of_negative_index` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticAtlas.lean:47` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.Microlocal.OrbitCharts.analytic_of_negative_index` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticOrbit.lean:86` at `836d63c`.
+
+The provider constructs the chart distribution with the continuity of the global
+distribution, via `GrassmannianYangyang.Provider.StrictPositive.chartDist` and
+`GrassmannianYangyang.Provider.StrictPositive.chartDist_lawOn`. The positive-mode
+expansion enters the frozen strict positivity theorem. The chart-model chain rule
+identifies the transported positive evaluations with the Jacobi solution in
+`GrassmannianYangyang.jacobiCotangentTransport`. The squared-index identity then
+eliminates the wavefront fiber. The Liouville density comes from the analytic
+Riemannian Jacobian of the inverse base chart, the angular branch integral, and
+normalization by the total area.
 
 ## Open issues
 
