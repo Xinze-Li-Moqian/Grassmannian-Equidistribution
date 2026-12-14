@@ -208,3 +208,11 @@ Intake registered both proof edges, linked the provider, and formalized GE-S3-re
 Independent acceptance review is live with Antigravity Gemini 4 Neon Medium, default effort, Task task_67774ba27d81, Dispatch ctx_c107536a1317, terminal structworker_23a72426-0efb-49e6-b6de-0391d9e920a8. The report endpoint is `campaign/reviews/support-regular-acceptance-v1.md`, with its independent copy to intake. Lead 4 retains this acceptance obligation and takes no next node until the verdict is integrated. No Lead 4 Lean process or proof worker is running.
 
 The independent reviewer returned PASS conditional on the expected five cited stubs. All five receipt claims matched. The report and manifest names returned `OK check-names: 2 file(s), 34 distinct name(s), 34 found in sources, 0 by Lean probe, 0 unresolved`. Reviewer completion is recorded, and intake has the publication and acceptance request in msg_3d8530ed56d9. Release the reviewer after publication, then select the next available GE-T1.1 node after acceptance.
+
+## GE-L4.2 is the current node
+
+Intake published the unchanged GE-S3-regular review and accepted it at df0911e068c8ade520ce42cb84c0c699482cf221, verified with `campaign_ops.py receipt-hashes --commit df0911e068` on the node and report. Acceptance is conditional on GE-T2.8, GE-X-blpExpansion, GE-X-blpSmoothProjection, GE-X-liouville, and GE-X-morseIndex. Reviewer ctx_c107536a1317 was released and the transcript archived.
+
+Lead 4 claimed GE-L4.2, the highest-ranked available node with both proof inputs now accepted or audited. The sole claim is recorded at e101377b007ccd94457567fdf99404a6d6037de7, verified with `campaign_ops.py receipt-hashes --commit e101377 campaign/claims.json`. Lead 1 was notified in msg_2a9729901dc9. The provider was already sketched by Lead 1. Lead 4 will verify the existing provider against the accepted counting input, ask intake for the frozen link, and shepherd acceptance.
+
+The unchanged GE-L4.2 provider compiled against the accepted GE-S4-count. The provider's lints, scoped sketch check, and isolated frozen link all passed. The inherited stubs are GE-X-liouville and GE-X-morseTracking. Evidence is in `campaign/reviews/currents-length-link.md`. Intake must perform the canonical link and formalization before scoped integration and acceptance review.
