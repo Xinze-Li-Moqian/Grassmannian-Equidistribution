@@ -61,8 +61,8 @@ Justification: Choose a nonzero smooth compactly supported real ρ on ℝ with c
 
 ## Open issues
 
-- [note] Provider `GrassmannianYangyang.Provider.hopfAveragedIndexNonnegative` is implemented and checked without `sorry`; linking `GrassmannianYangyang.Frozen.Paper.HopfAveragedIndex` to the provider is pending coordinator publication. Conditional on registered external stubs `GE-X-liouville` and `GE-X-morseIndex`.
-- [note] Targeted blueprint audit (`check_blueprint.py --lean GE-S6-hopfIndex`) exposed one missing frozen dependency edge `GE-S6-hopfIndex -> GE-D1-jacobi` (`GrassmannianYangyang.HasConjugatePoints`, appearing as the implicit LHS of `Iff.mpr` on `GrassmannianYangyang.conjugateDirection_iff_negativeIndex`); `proof_inputs` was left unchanged per worker boundary for coordinator/lead update.
+- [resolved] The frozen averaged-index theorem is linked to its provider and accepted conditional on GE-X-liouville and GE-X-morseIndex.
+- [resolved] GE-D1-jacobi is registered as a proof input. Its conjugate-points proposition occurs in the segment index implication.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_c7b20d610662 | scope: statement | verdict: pass | campaign/reviews/conclusion-hopf-index-statement.md

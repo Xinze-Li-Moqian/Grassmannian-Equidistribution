@@ -53,7 +53,7 @@ Justification: Assume the integral in Step 2 is zero. For any $s\in\mathbb R$ us
 
 ## Lean correspondence
 
-The provider `GrassmannianYangyang.Provider.hopfCurvature` applies the frozen averaged-index inequality to $1+sK$, extracts the sign and equality from the resulting real quadratic, and uses the Liouville marginal to recover the unnormalized area integral. Full support of area then gives pointwise vanishing. The averaged-index child remains an open proof obligation.
+The provider `GrassmannianYangyang.Provider.hopfCurvature` applies the frozen averaged-index inequality to $1+sK$, extracts the sign and equality from the resulting real quadratic, and uses the Liouville marginal to recover the unnormalized area integral. Full support of area then gives pointwise vanishing. Both the parent and its averaged-index child are accepted conditional on GE-X-liouville and GE-X-morseIndex.
 
 ## Open issues
 
