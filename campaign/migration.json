@@ -979,16 +979,16 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.WeakTransversality": {
-   "commit": null,
+   "commit": "45caf3149162ca94d49c13359991e6a0e58c2310",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.Asymptotic"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-074",
    "lines": 58,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:49:26+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Iteration.AreaDerivative": {
    "commit": null,
