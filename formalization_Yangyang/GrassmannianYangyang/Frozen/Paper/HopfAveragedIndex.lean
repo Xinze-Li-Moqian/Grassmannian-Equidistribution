@@ -7,6 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import GrassmannianYangyang.Provider.Paper.HopfAveragedIndex
 
 public noncomputable section
 
@@ -30,6 +31,7 @@ theorem hopfAveragedIndexNonnegative
     0 ≤ ∫ z : UnitSphere g,
       (let df : ℝ := mfderiv 𝓘(ℝ, B) 𝓘(ℝ) f (baseProjection g z) z.val.snd
        df ^ 2 - (g.scalarCurvature (baseProjection g z) / 2) * (f (baseProjection g z)) ^ 2)
-        ∂(liouville g : Measure (UnitSphere g)) := by sorry
+        ∂(liouville g : Measure (UnitSphere g)) :=
+  Provider.hopfAveragedIndexNonnegative g hg f hf
 
 end GrassmannianYangyang

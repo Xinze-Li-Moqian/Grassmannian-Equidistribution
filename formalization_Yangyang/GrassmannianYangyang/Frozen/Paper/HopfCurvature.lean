@@ -5,6 +5,7 @@ public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import GrassmannianYangyang.Provider.Paper.HopfCurvature
 
 public noncomputable section
 
@@ -26,6 +27,7 @@ theorem hopfCurvature
     (g : SmoothMetric B M) (hg : NoConjugatePoints g) :
     (∫ x : M, g.scalarCurvature x / 2 ∂(area g : Measure M)) ≤ 0 ∧
       ((∫ x : M, g.scalarCurvature x / 2 ∂(area g : Measure M)) = 0 →
-        ∀ x : M, g.scalarCurvature x / 2 = 0) := by sorry
+        ∀ x : M, g.scalarCurvature x / 2 = 0) :=
+  Provider.hopfCurvature g hg
 
 end GrassmannianYangyang
