@@ -1,7 +1,7 @@
 ---
 id: GE-S4-disk
 kind: step
-status: formalized
+status: accepted
 source: none
 package: currents
 statement_inputs: []
@@ -73,3 +73,4 @@ The provider uses the Cartan–Hadamard exponential diffeomorphism and the `TauC
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_6fa366994eec | scope: expansion | verdict: pass | campaign/reviews/currents-disk-expansion-v1.md
+- 2026-12-13 | reviewer: ctx_18997eaa4934 | scope: acceptance | verdict: pass | campaign/reviews/currents-hyperbolic-model-disk-acceptance-v1.md

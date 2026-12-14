@@ -1,7 +1,7 @@
 ---
 id: GE-S4-hyp
 kind: step
-status: formalized
+status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:3-6 · paper/sections/04-currents.tex:9-13"
 package: currents
 statement_inputs: [GE-D4-chi, GE-D1-metric]
@@ -80,3 +80,4 @@ The provider applies the frozen GE-S6-GB, GE-S4-disk and GE-S4-diskBoundary decl
 
 - 2026-12-13 | reviewer: ctx_da88faa6f78e | scope: statement | verdict: pass | campaign/reviews/currents-boundary-model-statement-v1.md
 - 2026-12-13 | reviewer: ctx_5515baebf83f | scope: expansion | verdict: pass | campaign/reviews/currents-hyperbolic-model-expansion-v1.md
+- 2026-12-13 | reviewer: ctx_18997eaa4934 | scope: acceptance | verdict: pass | campaign/reviews/currents-hyperbolic-model-disk-acceptance-v1.md
