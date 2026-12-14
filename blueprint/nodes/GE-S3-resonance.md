@@ -34,29 +34,23 @@ See [GE-D2-jet](GE-D2-jet.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/02-preliminaries.tex:215–231).
+Outline. Use paper/sections/02-preliminaries.tex:200–219. Adapt the signed twist test of `GrassmannianEquidistribution.Elliptic.profile_has_twist` and the graph construction of `GrassmannianEquidistribution.Elliptic.fixed_point_in_band` to the lifted angle, then rewrite `GrassmannianEquidistribution.periodic_zero_graph` on the closed strip using smooth local inverses.
 
-~~~tex
-Choose $p\in\mathbb Z$ with
-$2\pi\le\operatorname{sgn}(b)(2\pi p-q\alpha)\le4\pi$.
-Then $\Theta-\theta-2\pi p$ has opposite signs at the endpoints of
-$J$, and $\Theta_s=b+o(1)$. Its zero set in the strip is a smooth
-$2\pi$-periodic graph $s=h(\theta)$. The radial displacement
-$\delta(\theta)=S(\theta,h(\theta))-h(\theta)$ satisfies
-\[
- \int_0^{2\pi}\delta(\theta)\,d\theta=0 .
-\]
-To see this, write $z=x+iy$. The form
-$\lambda_q=s\,d\theta=q(x\,dy-y\,dx)/2$ extends over zero with
-differential $q\,dx\wedge dy$. On a small disk mapped into the
-chart by $\Phi$, the difference $\Phi^*\lambda_q-\lambda_q$ is closed by
-area preservation and hence exact. All $q$ steps stay in this disk
-for large $q$. Summing the pullbacks gives exactness for the
-iterate on the annulus. On the graph the angle advances by $2\pi p$,
-so the pullback difference there is $\delta(\theta)\,d\theta$.
-~~~
+### Step 1: Choose the integer before choosing a lift
 
-Use [GE-S3-iterate](GE-S3-iterate.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:215-220.
+Justification: Put σ=b/|b|∈{−1,1}. Take C and the eventual estimates from [GE-S3-iterate](GE-S3-iterate.md) with the given jet, smoothness and nonresonance hypotheses. Restrict to q>0 large enough that C/√q < min(π/2,|b|/2). For x=qα/(2π), let n=⌈σx⌉+1 and choose m=n if σ=1, m=−n otherwise. Then 1≤σ(m−x)=n−σx<2. Hence d=σ(2πm−qα) belongs to [2π,4π]. Neither m nor the threshold depends on G.
+
+### Step 2: Show smoothness and translation covariance on the strip
+
+Justification: Fix any allowed G and write (Θ,S)=G^[q]. Starting at (t,s) with s∈J, every prefix has second coordinate in the larger interval by Step 1. Compose the smooth germs of G at these finitely many points to get smoothness of the iterate at the starting point. For T(t,s)=(t+2π,s), inputs p and Tp in the larger strip have the same chart image. Their two G-images also have equal chart images, so their positive second coordinates agree by taking norms. The difference of their angular increments is a multiple of 2π and has absolute value strictly less than 2π by the two strict lift bounds around α. Thus GTp=TGp. Induction over the prefixes gives Θ(t+2π,s)=Θ(t,s)+2π for s∈J.
+
+### Step 3: Establish a unique interior root at each angle
+
+Justification: Define f(t,s)=σ(Θ(t,s)−t−2πm). The value estimate gives |f−(|b|s−d)|≤C/√q. Applying the derivative error to (0,1) and taking the first component gives |∂ₛΘ−b|≤C/√q. Therefore ∂ₛf>|b|/2 throughout J, including its endpoints, and b∂ₛΘ=|b|∂ₛf>0. At the lower endpoint the affine comparison is at most −π, and at the upper it is at least π. The strict signs persist. Continuity and the intermediate value theorem give a zero h(t) in the interior. Strict increase by the mean value theorem gives f(t,s)=0 iff s=h(t) on J. Since σ≠0 this is exactly the unsigned closing equation.
+
+### Step 4: Patch the local graphs and recover the period
+
+Justification: At (t,h(t)) the smooth map (x,y)↦(x,f(x,y)) has invertible derivative with determinant ∂ₛf>0. Restrict its local inverse to (x,0) for x near t. By continuity its second coordinate stays in the interior of J after shrinking, so uniqueness identifies that smooth function with h. This gives smoothness at every t without assuming prior continuity of h. Step 2 makes f(t+2π,h(t))=0, hence h(t+2π)=h(t) by uniqueness. This uses periodicity only at points of the strip and proves all graph clauses for the chosen G.
 
 ## Lean correspondence
 
