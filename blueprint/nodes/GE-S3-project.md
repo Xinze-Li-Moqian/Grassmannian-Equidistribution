@@ -1,7 +1,7 @@
 ---
 id: GE-S3-project
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 thm:rigidity (overleaf/sections/01-introduction.tex:97) · paper/sections/03-conjugate-points.tex:347-360"
 package: density
 statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D1-projected, GE-D1-law, GE-D1-metric, GE-D1-sphere, GE-D1-orbit, GE-D1-base, GE-D1-normal, GE-D1-sym, GE-D1-reverse, GE-D1-line, GE-D1-flow, GE-D1-lines]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.projectUnique
 lean_module: GrassmannianYangyang.Frozen.Paper.ProjectUnique
+lean_fingerprint: n1:00000000b4042405
 ---
 
 # GE-S3-project: Unique cluster gives all line tests
