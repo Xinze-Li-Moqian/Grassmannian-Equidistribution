@@ -5,7 +5,7 @@ status: statement-frozen
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · overleaf/sections/03-conjugate-points.tex:3-9 · paper/sections/03-conjugate-points.tex:3-12 · paper/sections/03-conjugate-points.tex:14-66"
 package: support
 statement_inputs: [GE-D1-admissible, GE-D1-jacobi, GE-D1-flow, GE-D1-metric, GE-D1-sphere, GE-D1-base]
-proof_inputs: [GE-S3-J, GE-S3-cover]
+proof_inputs: [GE-S3-J, GE-S3-cover, GE-S3-regular, GE-L2.4, GE-L2.2]
 owner: unassigned
 interface_version: 1
 difficulty: hard
