@@ -1,7 +1,7 @@
 ---
 id: GE-X-RHW
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "F. Rodriguez Hertz, J. Rodriguez Hertz and W. Wu, Theorem 1.1, p. 1, arXiv:2610.27697v2"
 package: literature
 statement_inputs: [GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D1-liouville, GE-D4-chi]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalRHW
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalRHW
+lean_fingerprint: n1:00000000bbe0bee3
 ---
 
 # GE-X-RHW: F. Rodriguez Hertz, J. Rodriguez Hertz and W. Wu, Theorem 1.1, p. 1
