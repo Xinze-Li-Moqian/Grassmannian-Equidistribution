@@ -611,7 +611,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.ODE.PicardPath": {
-   "commit": null,
+   "commit": "1052011d244919d822100de618520cb9b39a3bf5",
    "deps": [
     "GrassmannianEquidistribution.Analysis.ODE.PicardInverse"
    ],
@@ -619,8 +619,8 @@
    "holder": "Lead 6",
    "id": "MIG-099",
    "lines": 74,
-   "since": "2026-12-14T16:52:56+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:53:15+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.AnalyticBox": {
    "commit": null,
@@ -629,11 +629,11 @@
     "GrassmannianEquidistribution.Dynamics.Flow.TransverseSection"
    ],
    "depth": 2,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-100",
    "lines": 73,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:53:09+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.AnalyticMotion": {
    "commit": null,
