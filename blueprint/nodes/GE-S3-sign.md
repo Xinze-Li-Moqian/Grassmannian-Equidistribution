@@ -34,30 +34,26 @@ See [GE-D2-mode](GE-D2-mode.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:40–50).
+Outline. Use the conditional derivative at one fixed angle and continuity in the base (paper/sections/03-conjugate-points.tex:40–50). Adapt the integral comparison of `im_herglotz_derivative_le` and the fixed-angle argument of `vertical_im_le_on_gap` to the given real-angle probabilities.
 
-~~~tex
-\begin{equation}\label{eq:gap}
- \begin{aligned}
- F(x,\theta)&=i\int\cot\!\left(\frac{\theta-\phi}{2}\right)
-                                  d\mu_x(\phi),\\
- V\operatorname{Im} F(x,\theta)
-   &=-\frac12\int\csc^2\!\left(\frac{\theta-\phi}{2}\right)
-                                  d\mu_x(\phi)\le-\frac12 .
- \end{aligned}
-\end{equation}
-The inequality uses that $\mu_x$ has mass one. By smoothness it
-holds everywhere along the orbit.
-~~~
+### Step 1: Exclude every periodic copy of a pole
 
-Use [GE-S3-regular](GE-S3-regular.md), [GE-S3-gap](GE-S3-gap.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:40-50.
+Justification: Fix any θ∈J. Let q be reduction modulo 2π and G=q(J), open on the circle. The local disintegration on continuous bundle tests identifies the corresponding finite Borel measures, so it holds for the indicator of W. By disjointness from support μ(W)=0. For x∈U the set of φ with turn(φ,e(x))∈W is exactly q⁻¹G by the base point condition and freeness of circle rotation. Hence κₓ(q⁻¹G)=0 for almost every x in U for normalized area, equivalently for area. This stronger null set is needed because κₓ lives on the real line and the integrand is periodic.
+
+### Step 2: Apply the gap formula at the singleton
+
+Justification: Take K={θ} in [GE-S3-gap](GE-S3-gap.md) with the supplied hypotheses, including recOn. For almost every x in U the imaginary part of the vertical derivative is −1/2 times the κₓ-integral of 1/sin²((θ−φ)/2). On the compact complement of G the circle function sin²((θ−φ)/2) is positive, since its only zero modulo 2π is q(θ). Thus its reciprocal is bounded there and integrable after pullback against the probability concentrated there. If the complement is empty no such probability exists and the almost-everywhere assertion follows by contradiction. The reciprocal is at least one there, so the integral is at least one. Multiplication by −1/2 gives the required upper bound.
+
+### Step 3: Remove the exceptional base set
+
+Justification: The recOn witness makes F smooth on W. The generator of positive rotation is smooth, so the imaginary part of the vertical derivative is continuous there. Composition with x↦turn(θ,e(x)) is continuous on U even though the section need only be continuous. A strict violation would persist on a nonempty open subset of U, which has positive area by the positive local density. Equivalently one could integrate against a nonzero nonnegative bump supported there. This contradicts the almost-everywhere bound for the fixed θ. Since θ was arbitrary this proves the bound for all base points and all angles without intersecting uncountably many full-measure sets.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Adapt the circle integral comparison and the fixed-angle continuity argument to the real-angle conditional law and the supplied smooth representative.
 
-- Import `GrassmannianEquidistribution.vertical_im_le_on_gap` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Vertical.lean:76` at `836d63c`.
-- Import `GrassmannianEquidistribution.im_herglotz_derivative_le` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/GapDerivative.lean:95` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.vertical_im_le_on_gap` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Vertical.lean:76` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.im_herglotz_derivative_le` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/GapDerivative.lean:95` at `836d63c`.
 
 ## Open issues
 
