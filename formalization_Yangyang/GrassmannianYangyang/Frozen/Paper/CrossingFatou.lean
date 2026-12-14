@@ -10,6 +10,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Paper.EndpointCurrent
+import GrassmannianYangyang.Provider.Paper.CrossingFatou
 
 @[expose] public noncomputable section
 
@@ -59,6 +60,7 @@ theorem crossingFatou (χ : surfaceEuler B M < 0) (hg : NoConjugatePoints g)
     let crossing := (ν.toMeasure.prod ν.toMeasure) {q : S × S | (hits s q.1 q.2).Nonempty}
     Short s → Transport T →
       crossing ≤ ENNReal.ofReal (s ^ 2) * liminf (fun ε ↦
-        ENNReal.ofReal (∫ z, ∫ w, kernel T ε z w ∂ν.toMeasure ∂ν.toMeasure)) (𝓝[>] 0) := by sorry
+        ENNReal.ofReal (∫ z, ∫ w, kernel T ε z w ∂ν.toMeasure ∂ν.toMeasure)) (𝓝[>] 0) :=
+  Provider.crossingFatou g χ hg ν hr hi hm s T
 
 end GrassmannianYangyang
