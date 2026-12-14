@@ -1,7 +1,7 @@
 ---
 id: GE-S3-scale
 kind: step
-status: formalized
+status: accepted
 source: "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · paper/sections/02-preliminaries.tex:183-197"
 package: cycles
 statement_inputs: [GE-D2-jet]
