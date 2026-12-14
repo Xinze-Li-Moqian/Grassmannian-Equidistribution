@@ -70,3 +70,4 @@ The provider uses incidence and the sheet pushforward identities to turn each co
 ## Review log
 - 2026-12-13 | reviewer: ctx_1fb1504e6d65 | scope: statement | verdict: pass | campaign/reviews/currents-crossings-and-lifts-statement-v1.md
 - 2026-12-13 | reviewer: ctx_2e8edb3cee52 | scope: expansion | verdict: pass | campaign/reviews/currents-tracking-and-comparison-expansion.md
+- 2026-12-14 | reviewer: ctx_ce0f7e7033b1 | scope: acceptance | verdict: pass | campaign/reviews/lead-3-local-lift-acceptance.md
