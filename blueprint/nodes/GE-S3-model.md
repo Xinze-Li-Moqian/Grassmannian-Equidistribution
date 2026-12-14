@@ -1,7 +1,7 @@
 ---
 id: GE-S3-model
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:306-313"
 package: density
 statement_inputs: [GE-D1-metric]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.analyticModel
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticModel
+lean_fingerprint: n1:00000000fd6d4a7e
 ---
 
 # GE-S3-model: Compatible analytic model
