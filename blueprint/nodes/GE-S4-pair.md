@@ -78,3 +78,4 @@ The candidate uses the fundamental-group map of the frozen orientation-cover pro
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_cbc90a4da3ad | scope: statement | verdict: pass | campaign/reviews/currents-orientation-cover-statement-v1.md
