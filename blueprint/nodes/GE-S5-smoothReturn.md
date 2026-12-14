@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "Internal signed-control argument adapting Contreras–Paternain §4, Lemma 4.3 and (19)–(26), pp. 20–23 · paper/sections/05-selection.tex:50–56,62–76"
 package: geodesics
-statement_inputs: [GE-D1-metric, GE-D1-orbit, GE-D2-return]
+statement_inputs: [GE-D1-metric, GE-D1-orbit, GE-D2-return, GE-D1-flow, GE-D1-sphere]
 proof_inputs: [GE-S5-self, GE-S5-Fermi, GE-X-symplecticReturn]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.smoothReturn
+lean_module: GrassmannianYangyang.Frozen.Paper.SmoothReturn
 ---
 
 # GE-S5-smoothReturn: Smooth realization of nearby prime returns
@@ -41,7 +43,7 @@ Justification: Write the rows of Y₀ as (a,b),(a′,b′). On a smaller interva
 
 ## Lean correspondence
 
-Open.
+`GrassmannianYangyang.smoothReturn` in `GrassmannianYangyang.Frozen.Paper.SmoothReturn`. The horizontal and covariant vertical derivatives of the transverse slice realize the fixed symplectic frame (X,Y) at the initial point for both metrics. The derivative of the marked Poincaré map is thus already in the initial frame. The determinant-one condition restricts an ambient neighborhood to SL₂(ℝ). Equality of total-space trajectories includes equality of the parametrized base curves and velocities.
 
 ## Open issues
 

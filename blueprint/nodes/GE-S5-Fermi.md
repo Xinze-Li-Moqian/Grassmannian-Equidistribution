@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · paper/sections/05-selection.tex:62-76"
 package: geodesics
-statement_inputs: [GE-D1-region, GE-D5-conformal]
+statement_inputs: [GE-D1-region, GE-D5-conformal, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
 proof_inputs: [GE-S5-self]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.fermiControls
+lean_module: GrassmannianYangyang.Frozen.Paper.FermiControls
 ---
 
 # GE-S5-Fermi: Curvature bump along one embedded arc
@@ -41,7 +43,7 @@ Use [GE-S5-self](GE-S5-self.md) for this implication. The detailed argument is l
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+`GrassmannianYangyang.fermiControls` in `GrassmannianYangyang.Frozen.Paper.FermiControls`. The functions are chosen simultaneously before the signed coefficients. The arc is isolated among times in one half-open period. Periodic extension expresses the controls along the entire marked orbit. Equality of the metric components and their first derivatives fixes the speed and Levi-Civita connection along the trace. Gaussian curvature is half the scalar curvature.
 
 ## Open issues
 
