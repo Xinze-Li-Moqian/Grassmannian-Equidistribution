@@ -48,11 +48,11 @@ Use [GE-S3-realize](GE-S3-realize.md), [GE-T2.10](GE-T2.10.md) for this implicat
 
 ## Lean correspondence
 
-Relative to registered literature inputs.
+Adapt continuation to the chart densities and extend the law linearly off smooth tests. For measure recovery use the undoubled normalization u=(F−1)/2.
 
-- Import `GrassmannianEquidistribution.constant_of_one_sided_waveFront` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Continuation.lean:24` at `836d63c`.
-- Import `GrassmannianEquidistribution.probability_eq_of_constant` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/MeasureIdentity.lean:28` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.liouville_of_patch` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Patch.lean:42` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.constant_of_one_sided_waveFront` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Continuation.lean:24` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.probability_eq_of_constant` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/MeasureIdentity.lean:28` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.SmoothMetric.liouville_of_patch` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Patch.lean:42` at `836d63c`.
 
 ## Open issues
 
