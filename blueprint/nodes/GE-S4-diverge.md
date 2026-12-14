@@ -61,3 +61,4 @@ Candidate `GrassmannianYangyang.intersectingLinesDisjointEndpoints` fixes one au
 - [note] The direct polar-coordinate proof replaces Green and Mamani–Ruggiero.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_db0dc52b99e9 | scope: statement | verdict: pass | campaign/reviews/currents-lifted-endpoints-statement-v1.md

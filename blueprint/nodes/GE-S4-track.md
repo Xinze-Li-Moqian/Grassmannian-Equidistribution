@@ -65,3 +65,4 @@ Candidate `GrassmannianYangyang.uniformHyperbolicTracking` uses a fixed auxiliar
 Only the compact-segment Morse theorem is external here. Exhaustion and endpoint uniqueness are internal.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_db0dc52b99e9 | scope: statement | verdict: pass | campaign/reviews/currents-lifted-endpoints-statement-v1.md
