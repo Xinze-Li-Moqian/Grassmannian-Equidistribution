@@ -28,9 +28,8 @@
 - **`GE-S3-action`** (`cycles`, `step`, `difficulty: hard`): `accepted` (unconditional) at `1aa05a51ddb0` (`ctx_d2f2b90a5f6e` recorded & closed via `campaign_ops.py close`; claim released).
 - **`GE-C3.2`** (`support`, `corollary`, `difficulty: standard`): `accepted` (conditional on `GE-T2.8`, `GE-X-blpExpansion`, `GE-X-blpSmoothProjection`, `GE-X-liouville`, `GE-X-morseIndex`) at `95c81df64` (`ctx_ae3edacd4dac` recorded & closed via `campaign_ops.py close`; claim released).
 - **`GE-S3-saturate`** (`analytic`, `step`, `difficulty: hard`): `accepted` (conditional on `GE-X-liouville`) at `44b4e0a4b` (`ctx_d4d5f34d8519` recorded & closed via `campaign_ops.py close`; claim released).
+- **`GE-S4-pair`** (`currents`, `step`, `difficulty: hard`): `accepted` (conditional on `GE-S4-Bonahon`) at `25c68edc4` (`ctx_5c7976616d56` recorded & closed via `campaign_ops.py close`; claim released). Exported shared Library modules `Library/Measures/KleinCover.lean`, `KleinCoverDisk.lean` (including `mobius_apply` at `f76de35273f0`), and `KleinCoverSection.lean` (`8f9503c02172`) per decision `a276`.
 
-## Current Active Node (1 claim)
-- **`GE-S4-pair`** (`currents`, `step`, `difficulty: hard`, `proof_inputs: [GE-S4-domain, GE-S4-Bonahon]`, `chain 12`, expansion PASS v3 `currents-orientation-cover-expansion-v3.md`).
-  - Implemented native provider `GrassmannianYangyang.Provider.orientationCoverIntersection` in `Provider/Paper/OrientationCoverIntersection.lean` (initial candidate `eb0e0a162d73`).
-  - Per coordinator decision `a276`, exported general Klein cover & disk lemmas into shared Library modules `Library/Measures/KleinCover.lean` (including `halfSpaceDeck_preserves_orientation_of_orientation` for oriented bases) and `Library/Measures/KleinCoverDisk.lean` (namespace `GrassmannianYangyang.Library.KleinCover`), re-imported into `Provider/Paper/OrientationCoverIntersection.lean`, removed internal submodules, built with 0 warnings, `quality_report --linters` 3 files checked / 0 failing, `rfl` signature equality, and axioms `[propext, sorryAx, Classical.choice, Quot.sound]` (`sorryAx` solely from `GE-S4-Bonahon`).
-  - Next: commit Library export + provider update, notify Lead 4 / coordinator / intake on `a276`, and request intake linkage & formalization of `GE-S4-pair`.
+## Current Active Node (0 claims — awaiting coordinator next-node direction)
+- Every unclaimed node in `next-node --target GE-T1.1` is either `GE-S4-density` (actively worked on by Lead 5) or already `sketched` with a 0-sorry provider waiting on upstream nodes held by Leads 1/2/4/5/6 (`GE-S4-crofton`, `GE-S4-density`, `GE-S5-current`, `GE-S5-log`, `GE-S3-descend`).
+- Asked coordinator (`run:run_cef001381d97`) for next assignment.
