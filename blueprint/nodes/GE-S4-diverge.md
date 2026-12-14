@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.intersectingLinesDisjointEndpoints
 lean_module: GrassmannianYangyang.Frozen.Paper.IntersectingLinesDisjointEndpoints
 lean_fingerprint: n1:0000000007e8895b
+layer: paper
+provider_target: GrassmannianYangyang.Provider.intersectingLinesDisjointEndpoints
+provider_module: GrassmannianYangyang.Provider.Paper.IntersectingLinesDisjointEndpoints
 ---
 
 # GE-S4-diverge: Intersecting lifts have disjoint endpoints
@@ -56,7 +59,7 @@ Lift a connector's angular coordinate continuously to the real line. On the comp
 
 ## Lean correspondence
 
-Candidate `GrassmannianYangyang.intersectingLinesDisjointEndpoints` fixes one auxiliary disk chart by the lifted Poincaré distance identity. Each path projects to the complete unit-speed flow for its own initial vector under the same metric. Distinctness is inequality of the two path ranges, so translations of parameter and orientation reversal represent the same actual line. Endpoints are the two ordered circle limits, and the conclusion compares the resulting unordered endpoint sets.
+Candidate `GrassmannianYangyang.intersectingLinesDisjointEndpoints` fixes one auxiliary disk chart by the lifted Poincaré distance identity. Each path projects to the complete unit-speed flow for its own initial vector under the same metric. Distinctness is inequality of the two path ranges, so translations of parameter and orientation reversal represent the same actual line. Endpoints are the two ordered circle limits, and the conclusion compares the resulting unordered endpoint sets. Proved directly in `GrassmannianYangyang.Provider.Paper.IntersectingLinesDisjointEndpoints` (with 1D scalar Jacobi/Riccati and polar-angle helpers in `GrassmannianYangyang.Provider.Paper.IntersectingLinesDisjointEndpoints.Analysis`).
 
 ## Open issues
 
