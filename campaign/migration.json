@@ -1433,14 +1433,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.ExponentialCover": {
-   "commit": null,
+   "commit": "9010b1ce717527468a5e6e9feb7f3cc5949d7691",
    "deps": [],
    "depth": 0,
    "holder": "Statement lead",
    "id": "MIG-033",
    "lines": 95,
-   "since": "2026-12-14T16:39:49+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:40:10+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.FamilyFlow": {
    "commit": null,
@@ -1495,11 +1495,11 @@
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-034",
    "lines": 61,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:39:56+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.Nonconjugate": {
    "commit": null,
