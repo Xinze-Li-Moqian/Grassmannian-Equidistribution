@@ -1,6 +1,6 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-13T23:37:53+00:00",
+ "updated": "2026-12-14T00:29:22+00:00",
  "claims": [
   {
    "node": "GE-C6.1",
@@ -113,39 +113,6 @@
    "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
   },
   {
-   "node": "GE-S6-C",
-   "claimant": "Conclusion lead",
-   "role": "lead",
-   "package": "conclusion",
-   "dispatch": "ctx_58bf1285d338",
-   "session": "",
-   "since": "2026-12-13T22:39:39+00:00",
-   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Frozen-statement proof expansions and eligible provider work"
-  },
-  {
-   "node": "GE-S6-Hopf",
-   "claimant": "Conclusion lead",
-   "role": "lead",
-   "package": "conclusion",
-   "dispatch": "ctx_58bf1285d338",
-   "session": "",
-   "since": "2026-12-13T22:47:01+00:00",
-   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Integrate passed expansion and prepare internal averaged-index child interface"
-  },
-  {
-   "node": "GE-S6-O",
-   "claimant": "Conclusion lead",
-   "role": "lead",
-   "package": "conclusion",
-   "dispatch": "ctx_58bf1285d338",
-   "session": "",
-   "since": "2026-12-13T22:39:39+00:00",
-   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Frozen-statement proof expansions and eligible provider work"
-  },
-  {
    "node": "GE-S6-convex",
    "claimant": "math_orchestrator",
    "role": "math_orchestrator",
@@ -155,28 +122,6 @@
    "since": "2026-12-13T23:36:09+00:00",
    "by": "structworker_fd510ad9-62f4-4fcc-9eac-46368c5c4ab6",
    "note": "Lean statement drafts (owner decision msg_373299b4d2e0)"
-  },
-  {
-   "node": "GE-S6-empty",
-   "claimant": "Conclusion lead",
-   "role": "lead",
-   "package": "conclusion",
-   "dispatch": "ctx_58bf1285d338",
-   "session": "",
-   "since": "2026-12-13T22:39:39+00:00",
-   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Frozen-statement proof expansions and eligible provider work"
-  },
-  {
-   "node": "GE-S6-flat",
-   "claimant": "Conclusion lead",
-   "role": "lead",
-   "package": "conclusion",
-   "dispatch": "ctx_58bf1285d338",
-   "session": "",
-   "since": "2026-12-13T22:39:39+00:00",
-   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Frozen-statement proof expansions and eligible provider work"
   },
   {
    "node": "GE-S6-hopfIndex",
