@@ -14,6 +14,9 @@ ml: [GrassmannianEquidistribution.Microlocal.isAnalyticDirection_iff_hasAnalytic
 lean_target: GrassmannianYangyang.analyticLocal
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticLocal
 lean_fingerprint: n1:00000000afc50d26
+provider_target: GrassmannianYangyang.Provider.analyticLocal
+provider_module: GrassmannianYangyang.Provider.Paper.AnalyticLocal
+layer: paper
 ---
 
 # GE-S2-WF-local: Local cutoff criterion and analytic regularity
@@ -34,16 +37,33 @@ See [GE-D2-wave](GE-D2-wave.md).
 
 ## Proof
 
-Outline. Apply the chart criterion to the common compact support and uniform distribution order. Project closed conic directions after intersecting with the unit cosphere to obtain openness of the analytic locus.
+Outline. Unfold the frozen definition `analyticWaveFront` (`GE-D2-wave`) to obtain the pointwise direction equivalence for `p ∈ Ω` and `ξ ≠ 0`. For analytic regularity over an empty wavefront fiber at `p ∈ Ω`, pass first from analytic directions in every nonzero covector direction to microlocal smoothness and a smooth integral representative `f` on an open neighborhood `W ∋ p`, then apply compactness of the unit cosphere via a common analytic cutoff family `s` supported inside `W` to transfer the uniform factorial local-Fourier bounds of `u` to the classical Fourier transforms of `s.φ N * f`, concluding real-analyticity of `f` at `p` and shrinking to an open neighborhood `V ⊆ Ω ∩ W`.
 
-Use the bounded-sequence definition of analytic directions in each chart. Pass to cutoff representatives and apply the analytic representative theorem to the empty fibre. SW §2.3 p. 9 and Proposition B.2 p. 33 are the source conventions. GE-X-swCriterion records the independent comparison used in the full Lemma 2.9.
+### Step 1: Chart-level equivalence outside the analytic wavefront set
+
+For every `p ∈ Ω` and `ξ ≠ 0`, `(p, ξ) ∉ analyticWaveFront u` is equivalent to `IsAnalyticDirection u p ξ`.
+
+Justification: By definition of `GE-D2-wave` (`GrassmannianYangyang.analyticWaveFront`), `(p, ξ) ∈ analyticWaveFront u` holds if and only if `p ∈ Ω`, `ξ ≠ 0`, and `¬IsAnalyticDirection u p ξ`. Under the hypotheses `p ∈ Ω` and `ξ ≠ 0`, negating membership eliminates the first two conjuncts and leaves `IsAnalyticDirection u p ξ`.
+
+### Step 2: Smooth integral representative near a point with empty wavefront fiber
+
+If `p ∈ Ω` and `(p, ξ) ∉ analyticWaveFront u` for all `ξ : E`, then there exist an open neighborhood `W` of `p` and a smooth function `f : E → ℂ` (`ContDiff ℝ ∞ f`) such that `u φ = ∫ x, φ x • f x` for every real test function `φ : 𝓓(Ω, ℝ)` with `tsupport φ ⊆ W`.
+
+Justification: For every nonzero `ξ : E`, Step 1 gives `IsAnalyticDirection u p ξ`, which implies `u.IsMicrolocallySmoothAt p ξ` (`IsAnalyticDirection.isMicrolocallySmoothAt`). Applying `exists_nhds_forall_decay_of_forall_isMicrolocallySmoothAt` yields a neighborhood `U ∈ 𝓝 p` where `u` paired with any smooth cutoff supported in `U` has rapid Fourier decay. Choosing a smooth plateau `χ` identically `1` on an open neighborhood `W ∋ p` with `tsupport χ ⊆ U` (`exists_eqOn_one_tsupport_subset`), `exists_contDiff_apply_eq_integral_of_forall_decay` supplies a smooth function `f : E → ℂ` representing `u` on tests with `tsupport φ ⊆ W`.
+
+### Step 3: Real-analyticity of the representative via common analytic cutoffs
+
+The smooth representative `f` from Step 2 satisfies `AnalyticAt ℝ f p`, and restricting to an open neighborhood `V ⊆ Ω ∩ W ∩ {x | AnalyticAt ℝ f x}` containing `p` yields `HasAnalyticRepresentative u p`.
+
+Justification: Since `(p, ξ) ∉ chartAnalyticWaveFrontSet u` for every `ξ : E` and `W ∈ 𝓝 p`, compactness of the unit cosphere produces a common analytic cutoff sequence `s` supported in `W`, plateauing to `1` on a neighborhood of `p`, with uniform constant `D > 0` bounding `‖η‖ ^ N * ‖u.localFourier (s.φ N) η‖` (`exists_common_cutoffs`). Because `f` is continuous (hence locally integrable on `W`) and represents `u` on `W`, `localFourier_eq_fourier` identifies `u.localFourier (s.φ N) η` with the classical Fourier transform of `fun x ↦ s.φ N x * f x`. Then `analyticAt_of_fourier_sequence` yields `AnalyticAt ℝ f p`. Intersecting the open sets `Ω`, `W`, and the neighborhood on which `f` is analytic produces an open set `V ⊆ Ω` with `p ∈ V`, `AnalyticOnNhd ℝ f V`, and the integral representation for all `φ : 𝓓(Ω, ℝ)` with `tsupport φ ⊆ V`.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Provider `GrassmannianYangyang.Provider.analyticLocal` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AnalyticLocal.lean` (`layer: paper`) implements `GE-S2-WF-local` (`GrassmannianYangyang.analyticLocal`), adapting the proof structure of `GrassmannianEquidistribution.Microlocal.hasAnalyticRepresentative_of_no_waveFront` (`formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/SingularSupport.lean:39` at `836d63c`) directly against `GrassmannianYangyang.analyticWaveFront` (`GE-D2-wave`) without wrapping the original theorem.
 
-- Import `GrassmannianEquidistribution.Microlocal.isAnalyticDirection_iff_hasAnalyticCutoffs` from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/ChangeOfVariables.lean:41` at `836d63c`.
-- Import `GrassmannianEquidistribution.Microlocal.hasAnalyticRepresentative_of_no_waveFront` from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/SingularSupport.lean:39` at `836d63c`.
+- Reference declarations in `formalization/` (read as source only):
+  - `GrassmannianEquidistribution.Microlocal.isAnalyticDirection_iff_hasAnalyticCutoffs` (`formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/ChangeOfVariables.lean:41` at `836d63c`)
+  - `GrassmannianEquidistribution.Microlocal.hasAnalyticRepresentative_of_no_waveFront` (`formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/SingularSupport.lean:39` at `836d63c`)
 
 ## Open issues
 
