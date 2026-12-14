@@ -1,7 +1,7 @@
 ---
 id: GE-S6-C
 kind: step
-status: formalized
+status: accepted
 source: "§6 thm:main (overleaf/sections/01-introduction.tex:28) · paper/sections/06-conclusion.tex:19-23"
 package: conclusion
 statement_inputs: [GE-D1-region, GE-D1-projected, GE-D1-law, GE-D1-orbit, GE-D1-metric, GE-D1-line, GE-D1-flow, GE-D1-lines, GE-D1-sphere]
@@ -58,3 +58,4 @@ The provider adapts the open-subtype argument of `GrassmannianEquidistribution.r
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_602d5f6d18ac | scope: statement | verdict: pass | campaign/reviews/conclusion-eight-statements.md
+- 2026-12-14 | reviewer: ctx_d90fc993736d | scope: acceptance | verdict: pass | campaign/reviews/conclusion-c-acceptance-v1.md
