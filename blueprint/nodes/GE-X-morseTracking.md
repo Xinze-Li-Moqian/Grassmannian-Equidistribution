@@ -1,7 +1,7 @@
 ---
 id: GE-X-morseTracking
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "paper/references.tex Morse · Gouëzel–Shchur arXiv 1810.04579 dated 28 September 2018 Thm. 1.1 pp. 1–2"
 package: literature
 statement_inputs: []
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalMorseTracking
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking
+lean_fingerprint: n1:000000001f8b6c83
 ---
 
 # GE-X-morseTracking: Quantitative Morse lemma
