@@ -1717,7 +1717,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Direction": {
-   "commit": null,
+   "commit": "a1a0dddc9134b7c48a4a3cdd562bf24a4b8814f6",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Connection"
    ],
@@ -1725,8 +1725,8 @@
    "holder": "Lead 6",
    "id": "MIG-083",
    "lines": 109,
-   "since": "2026-12-14T16:50:30+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:50:58+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation": {
    "commit": null,
@@ -2002,11 +2002,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-085",
    "lines": 31,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:50:49+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Connected": {
    "commit": null,
