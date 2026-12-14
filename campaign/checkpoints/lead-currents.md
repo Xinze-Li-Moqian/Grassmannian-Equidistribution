@@ -16,7 +16,7 @@ Both completions are recorded in the campaign ledger. Staffing is two retained p
 
 All four v1 nodes are claimed under the source Dispatch. The GE-D4-current adopted conventions are on main. The candidates are `GeodesicCurrent.lean`, `UnnormalizedLiouville.lean`, `AuxiliaryHyperbolicModel.lean` and `UniversalCoverMinimization.lean` under `GrassmannianYangyang/Frozen/Paper`. Reviews are per-node independent.
 
-Antigravity Gemini 4 Neon Medium has started the independent statement review of GE-D4-current and GE-S4-hyp at the first candidate commit. Task `task_e7b9602fe580`, Dispatch `ctx_da88faa6f78e`, terminal `structworker_a99ac133-4ad0-4d3d-b850-a674fc15d01c`. The reviewer will write [the boundary and hyperbolic model report](../reviews/currents-boundary-model-statement-v1.md) and copy intake directly. The two candidates awaiting geometry edges were left for the next batch so the current gate can move first.
+Antigravity Gemini 4 Neon Medium reported independent statement PASS for GE-D4-current and GE-S4-hyp at the first candidate commit. Task `task_e7b9602fe580`, Dispatch `ctx_da88faa6f78e`, terminal `structworker_a99ac133-4ad0-4d3d-b850-a674fc15d01c`. [The boundary and hyperbolic model report](../reviews/currents-boundary-model-statement-v1.md) and its two verdict lines await canonical publication. Completion is recorded. The two candidates awaiting geometry edges were left for the next batch so the current gate could move first.
 
 Antigravity Gemini 4 Neon Medium has started the independent statement review of GE-D4-mass and GE-S4-min after the edge publication. Task `task_cf0ebfa21ff7`, Dispatch `ctx_eefd31081690`, terminal `structworker_c596c838-15eb-41b8-9d3e-f75b3a0605fb`. The reviewer will write [the Liouville mass and minimization report](../reviews/currents-mass-minimization-statement-v1.md) and copy intake directly. This second batch keeps the Liouville current and the angular and geodesics proof dependencies moving.
 
@@ -43,7 +43,7 @@ The second pair after the edge update is at commit `497b03cd36c872146eccc1d123a6
 
 All four public module-mode consumer probes exited 0. The Lean names are `GrassmannianYangyang.geodesicCurrents`, `GrassmannianYangyang.unnormalizedLiouville`, `GrassmannianYangyang.auxiliaryHyperbolicModel` and `GrassmannianYangyang.universalCoverMinimization`.
 
-The two statement checker reruns after the edge update and their print validation exited 0. Their prints are `.lake/logs/currents-GE-D4-mass-review.log` and `.lake/logs/currents-GE-S4-min-review.log` within formalization_Yangyang. The current wait endpoints are both independent review reports and the coordinator's subsequent freeze or revision decisions.
+The two statement checker reruns after the edge update and their print validation exited 0. Their prints are `.lake/logs/currents-GE-D4-mass-review.log` and `.lake/logs/currents-GE-S4-min-review.log` within formalization_Yangyang. The current wait endpoints are the first batch's canonical freeze and the second batch's independent review.
 
 ## After statement review
 
