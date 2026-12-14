@@ -2009,16 +2009,16 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Connected": {
-   "commit": null,
+   "commit": "fcde1034a401f9090b78528be15a0dce7bf798b1",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularCoordinates"
    ],
    "depth": 6,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-180",
    "lines": 39,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:10:49+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Lines": {
    "commit": "1dc27a42f98887c1a7c8e7c12fca342fdb450789",
@@ -2265,11 +2265,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Saddle"
    ],
    "depth": 6,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-181",
    "lines": 65,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:10:25+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Dynamics.Saddle": {
    "commit": "b4cdfac80910bf897b52ab0819ea29784f6a5894",
