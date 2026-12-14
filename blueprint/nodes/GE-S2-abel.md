@@ -34,41 +34,19 @@ See [GE-D2-mode](GE-D2-mode.md), [GE-D1-admissible](GE-D1-admissible.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:22–50).
+Outline. Sum the angular kernel first and test on the whole bundle second (paper/sections/03-conjugate-points.tex:22–32 and overleaf/sections/02-preliminaries.tex:222–233). Adapt `angular_abel_eq`, `angular_abel_pairing`, `angular_abel_limit` and `Surface.angular_abel_limit`, restoring the constant mode in the bundle formula.
 
-~~~tex
-Around any such point take a product chart $U\times J$ in this
-smooth locus disjoint from the support. For almost every $x\in U$
-we have $\mu_x(J)=0$. By \eqref{eq:disintegration}, for $0<r<1$
-the angular Abel means of $F$ are
-\[
- 1+2\sum_{k\ge1}r^ka_k(x)e^{ik\theta}
-   =\int\frac{1+r e^{i(\theta-\phi)}}
-              {1-r e^{i(\theta-\phi)}}\,d\mu_x(\phi).
-\]
-The left side tends to $F$ in distributions by rapid decay of
-the test coefficients. On every $J'\Subset J$ the denominator on
-the right stays uniformly away from zero for $\phi\notin J$ as
-$r\uparrow1$. The kernel and its angular derivatives thus converge
-uniformly there. Bounded convergence therefore identifies the limit
-in distributions with the boundary value of the integral on
-$U\times J'$. Both representatives are smooth in the angle for
-almost every $x$. Thus for almost every $x$ the identity and its
-angular derivative hold for every $\theta\in J'$, giving
-\begin{equation}\label{eq:gap}
- \begin{aligned}
- F(x,\theta)&=i\int\cot\!\left(\frac{\theta-\phi}{2}\right)
-                                  d\mu_x(\phi),\\
- V\operatorname{Im} F(x,\theta)
-   &=-\frac12\int\csc^2\!\left(\frac{\theta-\phi}{2}\right)
-                                  d\mu_x(\phi)\le-\frac12 .
- \end{aligned}
-\end{equation}
-The inequality uses that $\mu_x$ has mass one. By smoothness it
-holds everywhere along the orbit.
-~~~
+### Step 1: Evaluate the kernel for any circle probability
 
-Use [GE-S2-disint](GE-S2-disint.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:22-32.
+Justification: For fixed 0<r<1 put z=r exp(i(θ−φ)). The identity (1+z)/(1−z)=1+2∑_{j≥1}zʲ follows from the geometric series. The bound 2rʲ is summable independently of θ,φ. Integrate termwise against ν. The constant integrates to one and the jth term is twice (r exp(iθ))ʲ times the moment ∫exp(−ijφ)dν. This proves the first clause at every θ, with j=k+1.
+
+### Step 2: Match each global pairing with the opposite test degree
+
+Justification: Apply [GE-S2-disint](GE-S2-disint.md) to μ and use normalized Haar measure dθ/(2π) for the conditional direction of m_g. At almost every x the density for mode j at θ is ∫exp(ij(θ−φ)) dμₓ(φ). The angle character is measurable and bounded by one, so the kernel integrals are measurable and Fubini applies to each bounded test f. Integrate against f(x,θ) in θ first and substitute t=θ−φ. The inner integral is exactly dualMode(j,f)(x,φ). Integration in φ and x therefore gives μⱼ(f). The calculation is independent of the choice of angular origin.
+
+### Step 3: Take the one-sided limit against smooth tests
+
+Justification: For fixed r the density sum times f is dominated by ‖f‖∞ times 1+2r/(1−r), so the function pairing is m_g(f)+2∑_{j≥1}rʲμⱼ(f). Two integrations by parts in the Haar integral for dualMode give |μⱼ(f)|≤‖V²f‖∞/j² since the test is smooth on the compact unit bundle. This second majorant is independent of r. Dominated convergence for counting measure gives the unweighted series as r tends to one from below. Its partial sums are exactly those in the assumed Series predicate, so uniqueness of the limit identifies the result with F(f).
 
 ## Lean correspondence
 
