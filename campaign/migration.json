@@ -1694,14 +1694,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Connection": {
-   "commit": null,
+   "commit": "e01d8cb0670b25f5376db49906e2013af03d30c2",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-040",
    "lines": 111,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:41:08+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Coordinates": {
    "commit": null,
