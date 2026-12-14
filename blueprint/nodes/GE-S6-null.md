@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.nullFibres
 lean_module: GrassmannianYangyang.Frozen.Paper.NullFibres
 lean_fingerprint: n1:00000000f734e81c
+provider_target: GrassmannianYangyang.Provider.nullFibres
+provider_module: GrassmannianYangyang.Provider.Paper.NullFibres
+layer: paper
 ---
 
 # GE-S6-null: Singleton fibres almost everywhere
@@ -62,11 +65,17 @@ Justification: Above a fixed base point the lifts form a countable discrete set 
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The provider exhibits the exceptional quotient set as a countable union of compact images of separated pairs. It transfers the nontrivial fibre description of `stripQuotient` to the given quotient by equality of their fibre relations.
+
+The projected piecewise-smooth path length agrees with distance on the Riemannian universal cover. The proof uses `GrassmannianEquidistribution.lift_edist_le_length` for the lower bound and projects smooth cover paths for the upper bound. The selected lifted lines are isometric by the two-time distance formulas of `stripQuotient` and `externalGRStrip`.
+
+Each countable range family is swept by the strip supplied by `externalGRStrip` after choosing a zero of the forward Busemann function. Compact time windows and the closed graph of the projected geodesics give Borel sets of unit directions. Each point of a covering fibre determines at most one strip parameter pair and at most two unit vectors, one for each time direction.
+
+The Liouville argument adapts `GrassmannianEquidistribution.SmoothMetric.integral_liouville` in `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean:77`. It evaluates the underlying mixture on the Borel swept sets and uses the atomless normalized angular law on each countable fibre section.
 
 ## Open issues
 
-Propose external GE-X-GR-countable for GR Lemma 3.7 and Cor. 3.8 p. 10, that nontrivial maximal strips in the universal cover are periodic and form an at most countable family under the hypotheses of GE-S6-quotient. Only countability is used for nullity.
+- [filled] The countability step uses the frozen GR Corollary 3.8 interface in [GE-X-GR-countable](GE-X-GR-countable.md). The horosphere parametrization uses [GE-X-GR-strip](GE-X-GR-strip.md).
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_3995c7dc4255 | scope: statement | verdict: pass | campaign/reviews/special-fibres-statement-v1.md
