@@ -36,24 +36,25 @@ See [GE-D5-class](GE-D5-class.md), [GE-D1-region](GE-D1-region.md), [GE-D2-retur
 
 ## Proof
 
-Outline. Minimize within the class. Equality of traces follows by conformal shortening and equality of periods by minimality. Match velocities up to sign, then use uniqueness of the geodesic equation. For nondegeneracy use the project replacement for lines 62–95. Every prime return is hyperbolic by real Green lines and the small return perturbation, so no positive power has eigenvalue one.
+Outline. Combine marked-class uniqueness with the periodic-index argument (paper/sections/05-selection.tex:27–60,62–95, overleaf/sections/05-selection.tex:12–16). Adapt the assembly of `lemma52` to the two current inputs. The former `ExternalInputs.lemma52` records the result being proved and is not a premise.
 
-Combine existence and trace matching with the hyperbolic prime and iterate argument. Apply the generalized assertion in §5 by keeping the same metric and class and dropping the unused Euler hypothesis.
+### Step 1: Obtain the stated uniqueness for every class
+
+Justification: Fix the interior metric g. For each base point x and nonidentity a∈π₁(M,x) apply [GE-S5-match](GE-S5-match.md) with these data. Keep its representative γ in the specified orientation. For every β representing a up to inversion, retain both equality of periods and the shift giving γ.point or its reversal. This supplies the first conjunct including the multiplicity of nonprimitive classes.
+
+### Step 2: Apply the marked index contradiction
+
+Justification: Given any marked orbit γ, apply [GE-S5-periodic](GE-S5-periodic.md) to g and γ. Its conclusion is exactly nondegeneracy at γ.point and γ.period. The periodic normal-field proof works on the marked traversal and imposes no class or Euler characteristic condition.
+
+### Step 3: Retain all positive powers
+
+Justification: For each positive integer n the iterated orbit γ.iterate n is a marked unit orbit with period n times γ.period. Apply the same result directly to that orbit. A fixed transverse vector for this longer hit would give its own periodic normal field, so no implication from nondegeneracy at the shorter hit is required. Pair these conclusions and quantify over γ.
 
 ## Lean correspondence
 
-Owner-approved project route at `2341bde`. The Green line and fixed-orbit perturbation are non-paper inputs. This argument replaces paper 5:62–95. The alternative via GE-S5-Fermi, GE-S5-periodic and GE-L5.1 stays outside the chosen nondegeneracy proof.
-
-Relative to registered literature inputs.
-
-- Import `GrassmannianEquidistribution.lemma52` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Proof.lean:23` at `2341bde`.
-- Adapt `ExternalInputs.lemma52` from `formalization/ExternalInputs/GeodesicApplications.lean:24` at `2341bde`.
-
-Registered scope of the proposed route includes `ExternalInputs.greenLine`, `ExternalInputs.primeReturnPerturbation`, `ExternalInputs.symplecticReturn`.
+The target `GrassmannianYangyang.uniqueNondegenerate` combines the two marked-orbit results directly. Use `GrassmannianEquidistribution.lemma52` at `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Proof.lean:23` only as a reference for the outer quantifiers. The proof of the nondegeneracy conjunct follows the periodic index argument in the paper.
 
 ## Open issues
-
-- [note] At 2341bde the full conclusion holds relative to three registered results. The proof needs no χ bound. Source lines 62–95 give the separate Fermi route.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_859bf9102eea | scope: statement | verdict: pass | campaign/reviews/geodesics-four-statement-v1.md
