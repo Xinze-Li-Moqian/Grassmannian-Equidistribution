@@ -8,6 +8,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.MixedTangenciesNull
 
 public noncomputable section
 
@@ -83,6 +84,6 @@ theorem mixedTangenciesNull
             τ tangentLines = 0 ∧
               (∀ᵐ d ∂τ, (x, ends d) ∈ linked →
                 ∃ s t : ℝ, c s = d t ∧ ¬tangent (initial d) s t) :=
-  by sorry
+  Provider.mixedTangenciesNull g h k hg hh o
 
 end GrassmannianYangyang
