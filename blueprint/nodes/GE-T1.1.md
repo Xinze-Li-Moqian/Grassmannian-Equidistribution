@@ -1,7 +1,7 @@
 ---
 id: GE-T1.1
 kind: theorem
-status: formalized
+status: accepted
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:28-43 · paper/sections/01-introduction.tex:30-45 · paper/sections/06-conclusion.tex:18-46"
 package: main
 statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-line, GE-D1-law, GE-D1-lines, GE-D1-liouville, GE-D1-sphere]
@@ -18,6 +18,7 @@ lean_fingerprint: n1:000000003c2782d0
 provider_target: GrassmannianYangyang.Provider.theorem11
 provider_module: GrassmannianYangyang.Provider.Paper.Theorem11
 layer: paper
+expansion_chronology_waiver: "orca item 5 event e631"
 ---
 
 # GE-T1.1: Theorem 1.1 · Grassmannian equidistribution
@@ -80,3 +81,4 @@ Frozen `GrassmannianYangyang.theorem11` in `GrassmannianYangyang.Frozen.Paper.Th
 - 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
 - 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md
 - 2026-12-13 | reviewer: ctx_efad070460ee | scope: expansion | verdict: pass | campaign/reviews/main-theorem11-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_22338e2da3ee | scope: acceptance | verdict: pass | campaign/reviews/lead1-theorem11-acceptance-v1.md
