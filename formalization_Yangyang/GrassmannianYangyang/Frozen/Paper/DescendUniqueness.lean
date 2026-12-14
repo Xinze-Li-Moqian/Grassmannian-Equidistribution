@@ -12,6 +12,7 @@ public import GrassmannianEquidistribution.Paper.Definitions.Dynamics.Homoclinic
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
+import GrassmannianYangyang.Provider.Paper.DescendUniqueness
 
 @[expose] public noncomputable section
 
@@ -45,6 +46,7 @@ theorem descendUniqueness
           ((orientationCover g).2.2.1).HyperbolicReturn a.point a.period ∧
           normalIndex ((orientationCover g).2.2.1) a.point b < 0 ∧
           ((orientationCover g).2.2.1).HasTransverseHomoclinic a.point))) :
-    admissible g = {liouville g} := by sorry
+    admissible g = {liouville g} :=
+  Provider.descendUniqueness g ha b hb hc hm
 
 end GrassmannianYangyang
