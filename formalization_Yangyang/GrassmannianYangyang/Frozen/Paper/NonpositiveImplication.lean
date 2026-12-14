@@ -14,6 +14,7 @@ public import GrassmannianYangyang.Frozen.Geometry.LineProbability
 public import GrassmannianYangyang.Frozen.Geometry.AreaProbability
 public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import GrassmannianYangyang.Provider.Paper.NonpositiveImplication
 
 @[expose] public noncomputable section
 
@@ -38,6 +39,7 @@ theorem nonpositiveImplication
     (h : surfaceEuler B M < 0) (hk : ∀ x : M, g.scalarCurvature x ≤ 0) :
     admissible g = {liouville g} ∧ (∀ a : ℕ → MarkedOrbit g,
   ProjectedEquidistributed a (baseProjection g) (areaProbability g) →
-  ProjectedEquidistributed a (lineProjection g) (lineProbability g)) := by sorry
+  ProjectedEquidistributed a (lineProjection g) (lineProbability g)) :=
+  Provider.nonpositiveImplication g h hk
 
 end GrassmannianYangyang
