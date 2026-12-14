@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:208-227"
 package: density
-statement_inputs: [GE-D1-region, GE-D2-index, GE-D2-KS, GE-D2-jet]
+statement_inputs: [GE-D1-region, GE-D2-index, GE-D2-KS, GE-D2-jet, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere, GE-D2-radial]
 proof_inputs: [GE-S3-baire, GE-S1-generic, GE-C3.2, GE-T2.11, GE-L2.12, GE-L2.3, GE-S2-closed]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.selectPrimeMark
+lean_module: GrassmannianYangyang.Frozen.Paper.SelectPrimeMark
 ---
 
 # GE-S3-select: Smooth generic selection with a fixed test

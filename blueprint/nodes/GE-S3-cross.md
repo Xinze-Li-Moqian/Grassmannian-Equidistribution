@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.persistentCrossing
+lean_module: GrassmannianYangyang.Frozen.Paper.PersistentCrossing
 ---
 
 # GE-S3-cross: Persistence on the chosen branches

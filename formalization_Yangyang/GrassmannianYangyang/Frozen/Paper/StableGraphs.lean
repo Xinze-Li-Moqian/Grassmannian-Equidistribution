@@ -10,7 +10,8 @@ open scoped Topology ContDiff
 namespace GrassmannianYangyang
 local notation "Plane" => ℝ × ℝ
 
-/-- Continuous dependence of the stable graph in saddle coordinates.
+/-- C¹ continuity of stable graphs for recentered planar saddles in a fixed eigenbasis.
+The nearby derivatives need not be diagonal. Both squares use the product max norm.
 The same statement applies to the inverse in coordinates with the two axes exchanged. -/
 theorem stableGraphs
     (F : Plane → Plane) (G : ℕ → Plane → Plane) (hF : F 0 = 0) (hG : ∀ n : ℕ, G n 0 = 0)
