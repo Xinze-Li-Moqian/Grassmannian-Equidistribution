@@ -1296,11 +1296,11 @@
     "GrassmannianEquidistribution.Dynamics.StableManifold.Periodic"
    ],
    "depth": 9,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-214",
    "lines": 116,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:16:45+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.SectionFamily": {
    "commit": "43833c3043d8345a723e29dc2dfc7d3faf677423",
@@ -2872,7 +2872,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_5.RadialFamily": {
-   "commit": null,
+   "commit": "e565ee153692084830e388759ccb9f3fec250f0b",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.FamilyFlow",
     "GrassmannianEquidistribution.Paper.Section02.Lemma_2_1.RadialFlow"
@@ -2881,8 +2881,8 @@
    "holder": "Lead 6",
    "id": "MIG-212",
    "lines": 61,
-   "since": "2026-12-14T17:16:29+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:16:58+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section03.Proposition_3_5.RadialTransfer": {
    "commit": null,
