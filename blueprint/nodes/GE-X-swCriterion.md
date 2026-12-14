@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalWaveCriterion
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalWaveCriterion
 ---
 
 # GE-X-swCriterion: Analytic wavefront criterion

@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalUniqueContinuation
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalUniqueContinuation
 ---
 
 # GE-T2.10: Theorem 2.10 · Strohmaier–Witten Prop. D.2, v2 p. 36

@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalWaveOperator
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalWaveOperator
 ---
 
 # GE-X-swOperator: Analytic differential operators
