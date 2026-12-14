@@ -1,9 +1,25 @@
 module
 
-public import GrassmannianYangyang.Frozen.Paper.ConformalLengthVariation
-public import GrassmannianYangyang.Frozen.Paper.OrbitContinuation
-public import GrassmannianYangyang.Frozen.Paper.Crofton
-public import GrassmannianYangyang.Frozen.Paper.ClassMinimizer
+public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
+public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
+public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
+public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
+public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+public import GrassmannianYangyang.Frozen.Paper.ClosedCurveCurrent
+public import GrassmannianYangyang.Frozen.Paper.ConformalFamily
+public import GrassmannianYangyang.Frozen.Paper.CurrentLength
+public import GrassmannianYangyang.Frozen.Paper.Represents
+public import Mathlib.Analysis.Calculus.Deriv.Basic
+public import Mathlib.Analysis.SpecialFunctions.Arsinh
+public import Mathlib.Geometry.Manifold.Riemannian.PathELength
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic
+public import TauCeti.AlgebraicTopology.UniversalCover.Action
+public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
+public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Frozen.Paper.OrbitContinuation
+import GrassmannianYangyang.Frozen.Paper.Crofton
+import GrassmannianYangyang.Frozen.Paper.ClassMinimizer
 import GrassmannianYangyang.Library.Measures.RadialFlow
 import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
 import TauCeti.Geometry.Manifold.Riemannian.ArcLength
