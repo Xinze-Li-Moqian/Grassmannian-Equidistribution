@@ -1,7 +1,7 @@
 ---
 id: GE-L5.2
 kind: lemma
-status: formalized
+status: accepted
 source: "§5 lem:nondegenerate (overleaf/sections/05-selection.tex:12) · overleaf/sections/05-selection.tex:12-16 · paper/sections/05-selection.tex:27-95"
 package: geodesics
 statement_inputs: [GE-D5-class, GE-D1-region, GE-D2-return, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-base, GE-D1-sphere, GE-D1-reverse]
@@ -62,3 +62,4 @@ The provider `GrassmannianYangyang.Provider.uniqueNondegenerate` adapts the oute
 ## Review log
 - 2026-12-13 | reviewer: ctx_859bf9102eea | scope: statement | verdict: pass | campaign/reviews/geodesics-four-statement-v1.md
 - 2026-12-14 | reviewer: ctx_3878c0a90f0d | scope: expansion | verdict: pass | campaign/reviews/geodesics-periodic-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_6c56a84d0760 | scope: acceptance | verdict: pass | campaign/reviews/lead-3-unique-nondegenerate-acceptance.md
