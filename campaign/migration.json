@@ -430,24 +430,24 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.CircleMeasure": {
-   "commit": null,
+   "commit": "01811d4b891e41dce64fc6c3095c34ba0498dad6",
    "deps": [],
    "depth": 0,
    "holder": "Lead 6",
    "id": "MIG-016",
    "lines": 67,
-   "since": "2026-12-14T16:23:01+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:23:55+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.Expansion": {
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-017",
    "lines": 33,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:23:31+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.Herglotz": {
    "commit": null,
