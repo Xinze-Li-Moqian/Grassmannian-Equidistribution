@@ -1,7 +1,7 @@
 ---
 id: GE-S6-spec
 kind: step
-status: formalized
+status: accepted
 source: "paper/sections/06-conclusion.tex:79-98"
 package: special
 statement_inputs: [GE-D1-liouville, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base, GE-D4-chi]
@@ -108,3 +108,4 @@ The specification input is the frozen literature stub [GE-X-GR-spec](GE-X-GR-spe
 ## Review log
 - 2026-12-14 | reviewer: ctx_3995c7dc4255 | scope: statement | verdict: pass | campaign/reviews/special-fibres-statement-v1.md
 - 2026-12-14 | reviewer: ctx_fcf997937050 | scope: expansion | verdict: pass | campaign/reviews/lead-3-quotient-spec-expansion-v2.md
+- 2026-12-14 | reviewer: ctx_a95d46fc5ff9 | scope: acceptance | verdict: pass | campaign/reviews/lead-3-quotient-spec-acceptance.md
