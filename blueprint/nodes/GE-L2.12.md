@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.lemma212
+lean_module: GrassmannianYangyang.Frozen.Paper.Lemma212
 ---
 
 # GE-L2.12: Lemma 2.12 · Generic metrics are Kupka–Smale
@@ -58,6 +60,8 @@ follows from the case $\Gamma=\Delta$ above.
 Use [GE-S2-spectrum](GE-S2-spectrum.md) for this implication. The detailed argument is located at paper/sections/02-preliminaries.tex:148-166.
 
 ## Lean correspondence
+
+Frozen statement candidate `GrassmannianYangyang.lemma212` in `GrassmannianYangyang.Frozen.Paper.Lemma212` (with `[Fact (finrank ℝ B = 2)]` per GE-D2-return advisory A1 and `g.flow.PeriodicTrajectory` defeq to `MarkedOrbit g` per advisory A2).
 
 Relative to registered literature inputs.
 

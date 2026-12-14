@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.homoclinicTransversality
+lean_module: GrassmannianYangyang.Frozen.Paper.HomoclinicTransversality
 ---
 
 # GE-S2-cross: Homoclinic transversality
@@ -44,6 +46,8 @@ Kupka--Smale condition.
 Use [GE-T2.14](GE-T2.14.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:261-265.
 
 ## Lean correspondence
+
+Frozen statement candidate `GrassmannianYangyang.homoclinicTransversality` in `GrassmannianYangyang.Frozen.Paper.HomoclinicTransversality` (with `[Fact (finrank ℝ B = 2)]` per GE-D2-return advisory A1 and `g.flow.PeriodicTrajectory` defeq to `MarkedOrbit g` per advisory A2).
 
 Relative to registered literature inputs.
 

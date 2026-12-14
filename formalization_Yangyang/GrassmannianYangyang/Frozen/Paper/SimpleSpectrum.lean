@@ -24,14 +24,14 @@ theorem simpleReturns_spectrum
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
     [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
     (g : SmoothMetric B M)
-    (hsim : ∀ (γ : MarkedOrbit g),
+    (hsim : ∀ (γ : g.flow.PeriodicTrajectory),
       ∃ (a : ℂ) (b : ℂ),
         HasMultiplier g γ.point γ.period a ∧
         HasMultiplier g γ.point γ.period b ∧ a ≠ b) :
-    (∀ (γ : MarkedOrbit g) (z : ℂ),
+    (∀ (γ : g.flow.PeriodicTrajectory) (z : ℂ),
       HasMultiplier g γ.point γ.period z →
       ∀ (n : ℕ), 0 < n → z ^ n ≠ 1) ∧
-    (∀ (γ : MarkedOrbit g),
+    (∀ (γ : g.flow.PeriodicTrajectory),
       ((∀ (z : ℂ), HasMultiplier g γ.point γ.period z → ‖z‖ ≠ 1) ∨
         (∀ (z : ℂ), HasMultiplier g γ.point γ.period z →
           z.im ≠ 0 ∧ ‖z‖ = 1 ∧ ∀ (n : ℕ), 0 < n → z ^ n ≠ 1)) ∧

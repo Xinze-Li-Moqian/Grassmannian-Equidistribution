@@ -14,6 +14,7 @@ ml: []
 lean_target: GrassmannianYangyang.GenericJets
 lean_module: GrassmannianYangyang.Frozen.Paper.GenericJets
 lean_fingerprint: n1:0000000046e56692:00000000e7438777
+layer: paper
 ---
 
 # GE-D2-jet: Elliptic twist and simple spectra
