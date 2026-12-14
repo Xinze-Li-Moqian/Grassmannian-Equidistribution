@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.conjugateHit
 lean_module: GrassmannianYangyang.Frozen.Paper.ConjugateHit
 lean_fingerprint: n1:0000000008adf1ed
+provider_target: GrassmannianYangyang.Provider.conjugateHit
+provider_module: GrassmannianYangyang.Provider.Paper.ConjugateHit
+layer: paper
 ---
 
 # GE-S3-hit: A closed orbit meets the conjugate set
@@ -50,9 +53,9 @@ Justification: If ιw∈U, take its smooth compact negative test b from the equi
 
 ## Lean correspondence
 
-Apply `orbit_hits_open_of_cluster_support` directly after converting the subsequence to a `MapClusterPt`. Adapt the final step of `corollary32_of_support`. Its existence argument uses base equidistribution and support inclusion, while the frozen target takes the cluster and support witness directly.
+Adapt the open-set argument after converting the subsequence to a `MapClusterPt`. A continuous separator has positive integral in some cumulative average. Expand that average with the weighted probability and symmetrized orbital integral identities. The negative-test reflection transfers the conjugate property from a possible reversed traversal, and GE-L2.3 moves it from the traversal to the marked point.
 
-- Import `GrassmannianEquidistribution.orbit_hits_open_of_cluster_support` from `formalization/GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Limits.lean:30` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.orbit_hits_open_of_cluster_support` from `formalization/GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Limits.lean:30` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.corollary32_of_support` from `formalization/GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Proof.lean:35` at `836d63c`.
 
 ## Open issues
