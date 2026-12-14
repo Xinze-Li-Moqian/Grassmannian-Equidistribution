@@ -1945,7 +1945,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularCoordinates": {
-   "commit": null,
+   "commit": "706f6be4446ae93555e3d938b82b936dcd44f32f",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Fourier.Angular.Moments",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Circle"
@@ -1954,8 +1954,8 @@
    "holder": "Lead 6",
    "id": "MIG-159",
    "lines": 84,
-   "since": "2026-12-14T17:03:09+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:03:41+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.AngularIsometry": {
    "commit": "ff20bd2fc328b8851e48a9260183aaa7c9cec609",
@@ -2239,11 +2239,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
    ],
    "depth": 5,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-160",
    "lines": 37,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:03:23+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Dynamics.KupkaSmale": {
    "commit": null,
