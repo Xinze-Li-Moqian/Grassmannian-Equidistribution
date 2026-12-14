@@ -69,3 +69,4 @@ The extended family is jointly smooth in the parameter and the manifold point. I
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_f507c956cec4 | scope: statement | verdict: pass | campaign/reviews/closing-helpers-statement-v1.md
+- 2026-12-14 | reviewer: ctx_42331684259a | scope: acceptance | verdict: pass | campaign/reviews/lead1-realize-tangent-jet-acceptance-v1.md
