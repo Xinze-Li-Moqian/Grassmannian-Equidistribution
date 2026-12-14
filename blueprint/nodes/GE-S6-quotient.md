@@ -1,7 +1,7 @@
 ---
 id: GE-S6-quotient
 kind: step
-status: formalized
+status: accepted
 source: "paper/sections/06-conclusion.tex:48-61"
 package: special
 statement_inputs: [GE-D4-chi, GE-D1-flow, GE-D1-metric, GE-D1-sphere, GE-D1-base]
