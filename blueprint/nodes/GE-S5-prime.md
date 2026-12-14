@@ -32,9 +32,27 @@ See [GE-D2-return](GE-D2-return.md), [GE-D1-region](GE-D1-region.md), [GE-D1-met
 
 ## Proof
 
-Outline. Write A for the prime return. The Green line and det A=1 give real reciprocal eigenvalues for every nearby realization. At trace ±2, tr(Rθ A)=tr(A)cos θ+(A₁₂−A₂₁)sin θ. Choose the sign of θ to decrease the absolute trace, using the cosine term alone if necessary. Realize the rotation inside O, contradicting the real spectrum.
+Outline. Use the Green graph at the marked period, then realize a rotation of a prime return within the smooth interior. This is the project replacement for paper/sections/05-selection.tex:62–95. Adapt `SmoothMetric.real_return_root`, `SmoothMetric.prime_hyperbolic` and `Planar.trace_sq_ne_four_of_small_rotations`. The smooth realization input is GE-S5-smoothReturn. [GE-X-primeReturnPerturbation](GE-X-primeReturnPerturbation.md) (Contreras–Paternain, Corollary 4.2, p. 16) controls C² neighborhoods only and cannot supply this step.
 
-Use a real eigenline and determinant one to reduce the nonhyperbolic case to trace ±2. Perturb the fixed prime return in the smooth interior and contradict existence of a real eigenline.
+### Step 1: Each nearby marked orbit has disconjugate normal transport
+
+Justification: Take the open neighborhood O=int N of g. Fix any h∈O and marked h-orbit with period T, allowing powers. Along its complete unit geodesic c choose a parallel unit normal n on ℝ. Parallel transport is defined on each compact interval by the linear connection equation and the solutions agree on overlaps. Identify normal coordinates by F(t)u=u n(t). In a chart the unit geodesic equation is c″+Γ(c′,c′)=0 and parallelism gives n′=−Γ(c′,n). Computing R(n,c′)c′ by differentiating Γ in the two directions and adding the two connection products gives the curvature endomorphism in [GE-X-greenLine](GE-X-greenLine.md). It is scalar in this orthonormal frame. Write Y(s,t) for the fundamental map of y″+K(t)y=0 on data (y,y′). Existence, uniqueness and backward solution give the identity at s and invertibility. If a solution has two distinct zeros, yn is a Jacobi field vanishing twice. Since h∈N it vanishes identically and the initial data are zero.
+
+### Step 2: The limiting graph is a real invariant line at the marked return
+
+Justification: Apply [GE-X-greenLine](GE-X-greenLine.md) (Contreras–Mazzucchelli, Appendix A.1, pp. 15–16) with one-dimensional normal space. The forward limiting graph at s maps to the graph at s+T. To compare the two, periodicity and uniqueness of parallel transport give n(t+T)=σn(t) for a fixed σ=±1. Thus K(t+T)=K(t) and Y(s+T,t+T)=Y(s,t). The finite graphs defined by zero terminal position coincide after shifting both times by T, so their limits coincide as well. Expressed back in the initial frame the full return is A=σY(0,T). The common sign on both coordinates preserves the graph, including on a one-sided orbit. Its spanning vector therefore has a real eigenvalue a.
+
+### Step 3: Pass to a regular return chart and compute its polynomial
+
+Justification: [GE-X-symplecticReturn](GE-X-symplecticReturn.md) (Contreras §2, pp. 766–767) identifies the derivative with normal Jacobi transport on every initial pair, and preserves the nonzero alternating form there. Thus det A=1. Identify the initial data plane with ℝ². The section differential gives the normal horizontal and vertical pair, and the time direction adds the independent geodesic velocity. The inverse function theorem on the unit bundle applied to the time extension therefore gives regular flow coordinates. The supplied hitting relation and continuity of the hitting time near T identify its germ with the marked Poincaré return by uniqueness in this flow box. Any other regular section has conjugate derivative, by sliding along flow lines between the sections and using the inverse slide. Hence the chart trace τ equals tr A. Its characteristic polynomial is λ²−τλ+1, and a is a real root. The neighborhood O was fixed independently of h and the orbit, proving the eventual assertion.
+
+### Step 4: A unit multiplier forces the extremal trace
+
+Justification: Specialize to a prime mark of g. The two roots are real because one root is real and the product is one. If any return chart has a multiplier of modulus one, Step 3 transfers it to A. It is 1 or −1 and its reciprocal is the same. Thus τ=2 or −2, including the nondiagonalizable case.
+
+### Step 5: Smooth realization contradicts real spectrum
+
+Justification: Apply GE-S5-smoothReturn with U=O and the same initial Jacobi frame. For every sufficiently small θ the determinant-one matrix B=Rθ A belongs to the resulting neighborhood, where Rθ has first row (cos θ,−sin θ) and second row (sin θ,cos θ). Its trace is τ cos θ+(A₁₂−A₂₁) sin θ. Choose arbitrarily small nonzero θ with the sine term opposite in sign to τ or zero. By continuity the trace retains the sign of τ and its absolute value is bounded by 2 cos θ<2. Realization gives a smooth metric in O with this full marked derivative. Its polynomial has negative discriminant, contradicting Step 3 at that same marked orbit. Therefore every prime return is hyperbolic.
 
 ## Lean correspondence
 
