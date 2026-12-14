@@ -175,3 +175,17 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
   - GE-S5-distinct (a1754c117)
 - GE-S5-current failed selection-expansion-v5 again (K2, K3). K3 waits on GE-S4-Bonahon being frozen.
 - GE-S5-moments is sketched but not linked. Link and formalize it once GE-S5-variation and GE-S5-penalty are proved.
+
+## 2026-12-14 00:15 EST update (supersedes conflicting lines above)
+- Leads are numbered (campaign/lead-names.md): Lead 1 currents ctx_ba9c3ab674ba, Lead 2 selection ctx_b40b550fd859,
+  Lead 3 density ctx_f4d29d705b5e, Lead 4 conclusion ctx_58bf1285d338, Lead 5 angular ctx_45ed61a6f73b,
+  Lead 6 geodesics ctx_e7f43c5d0ffd, Lead 7 fourier ctx_c7d0b222b5f9; Statement lead keeps its name. max_leads 8.
+- Rules: one node per lead at a time through formalized+acceptance (msg_06bed9ad67c1); extra workers only to split
+  that one hard node under its single claim (msg_195cb436d629). Pause order conclusion, dynamics, angular, fourier,
+  geodesics (never currents/selection); pause at 15-min load >12 twice, resume <8.
+- Proofless definitions are accepted on a passed statement review (definition gate); no acceptance review needed.
+- a661ef615: GE-D5-class, GE-D2-mode, GE-S5-normalize accepted; GE-S4-track accepted conditional on GE-X-morseTracking.
+- GE-S6-GB stays cited (msg_13499ad37352); proof deferred to after Thm 1.1 in campaign/deferred/GE-S6-GB-gauss-bonnet.md;
+  Lead 4 told to release it and take the next critical-path node.
+- Open: GE-S5-moments link waits for the provider to drop its Frozen self-import. Lead 5 GE-S4-short claim restored
+  (worker ctx_03eea76ed0eb).
