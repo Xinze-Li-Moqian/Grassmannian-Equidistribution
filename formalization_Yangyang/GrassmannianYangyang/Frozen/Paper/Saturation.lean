@@ -11,6 +11,7 @@ public import GrassmannianYangyang.Frozen.Paper.VerticalModes
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
 public import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart
+import GrassmannianYangyang.Provider.Paper.Saturation
 
 @[expose] public noncomputable section
 
@@ -50,6 +51,7 @@ theorem saturation (u : D) (a : MarkedOrbit g) (V : Set S) (f : S → ℂ) :
     ∃ F : S → ℂ, RegularOn u W F ∧ ∀ z : S,
       GrassmannianEquidistribution.Approaches (geodesicFlow g) a.point z atTop ∨
       GrassmannianEquidistribution.Approaches (geodesicFlow g) a.point z atBot →
-      z ∈ W ∧ F z = f a.point := by sorry
+      z ∈ W ∧ F z = f a.point :=
+  Provider.saturation g o ha u a V f
 
 end GrassmannianYangyang
