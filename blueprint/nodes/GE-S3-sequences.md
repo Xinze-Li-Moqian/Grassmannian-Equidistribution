@@ -13,6 +13,8 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.stableGraphs
 lean_module: GrassmannianYangyang.Frozen.Paper.StableGraphs
+provider_target: GrassmannianYangyang.Provider.stableGraphs
+provider_module: GrassmannianYangyang.Provider.Paper.StableGraphs
 lean_fingerprint: n1:00000000b80a836d
 ---
 
@@ -69,7 +71,9 @@ Uniform convergence of derivatives and uniform continuity of $DF$ on the closed 
 
 ## Lean correspondence
 
-Adapt the fixed-point sequence and trapped-graph constructions in `formalization/GrassmannianEquidistribution/Dynamics/StableManifold/StableSequences.lean:25–57` and `Graph.lean:54–111` to an arbitrary convergent sequence of maps. Use the same map and derivative norm estimates on a common square and apply the conclusion to inverse germs in exchanged axes when used for unstable branches.
+The provider `GrassmannianYangyang.Provider.stableGraphs` adapts the orbit equation, continuation, convergent sequences and graph arguments in `formalization/GrassmannianEquidistribution/Dynamics/StableManifold/{OrbitEquation,Continuation,StableSequences,Graph}.lean` to a Banach parameter. In Steps 1–2 the preconditioned update shifts the stable component forward and corrects the unstable component by the reverse shift divided by the expanding eigenvalue. Its partial derivative agrees with the constant-family derivative in `Saddle.operator_partial_norm`. The implicit function theorem gives a unique small convergent orbit. Local uniqueness of the continued fixed point forces its limit to be zero. Step 3 uses the same uniqueness neighborhood for every parameter and compares the recurrence only inside the chosen disk.
+
+For Step 4, `jets` is the closed subspace of continuous value and derivative pairs on the disk satisfying the derivative identity in the interior. The mean value bound makes evaluation Lipschitz in the base point in operator norm. Joint C¹ evaluation follows from the two continuous partial derivatives. Apply the orbit construction to the limiting map plus the perturbation with its value at zero subtracted. The two given uniform limits give convergence of perturbations to zero in this space. The tube lemma on a smaller closed interval gives uniform convergence of the graph and of its partial derivative in the stable coordinate. Parameters outside the chosen neighborhood are replaced by zero at the finitely many exceptional indices.
 
 ## Open issues
 
