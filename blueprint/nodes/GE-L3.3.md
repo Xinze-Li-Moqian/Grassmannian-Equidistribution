@@ -48,63 +48,19 @@ See [GE-D2-wave](GE-D2-wave.md), [GE-D2-mode](GE-D2-mode.md), [GE-D2-index](GE-D
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:106–156).
+Outline. Combine the two conclusions of paper/sections/03-conjugate-points.tex:88–103, proved at lines 105–151 and 153–156. Adapt the conjunction in `GrassmannianEquidistribution.lemma33` to the chart pairings and retain the full transported inequality.
 
-~~~tex
-We first exclude $\xi(V)<0$. In analytic base and angle coordinates
-take a fixed smooth compactly supported base cutoff $\chi$ equal
-to one near the given base point. Choose angular cutoffs $\psi_N$
-supported in a common compact subinterval, equal to one on a common
-neighborhood of the given angle, with uniformly bounded derivatives
-through order two and
-\[
- \|\psi_N^{(N+2)}\|_\infty\le C(CN)^N .
-\]
-Indeed, convolve a fixed smooth cutoff with $N$ copies of a unit-mass
-mollifier rescaled to support radius $\varepsilon/N$, for small fixed
-$\varepsilon$. Apply two derivatives to the cutoff and one to each
-mollifier, whose differentiated $L^1$ norm is $O(N)$.
+### Step 1: Use a single expansion hypothesis
 
-The distributions $u_N=\chi\psi_Nu$ form a bounded set in
-$\mathcal E'$ since two integrations by parts in the angle bound
-their action on a test by a fixed $C^2$ seminorm times
-$C\sum_{k\ge1}k^{-2}$. Use the Fourier phase
-$e^{-i(x\cdot\xi_x+\theta\xi_\theta)}$. The base factor satisfies
-$|\widehat{\chi a_k}|\le\|\chi a_k\|_{L^1}$ uniformly in $k$.
-For the angular factor, integration by parts $N+2$ times for
-$|\tau|\ge1$ and the trivial
-bound otherwise give
-$|\widehat\psi_N(\tau)|\le C(CN)^N(1+|\tau|)^{-N-2}$, increasing
-$C$ if necessary. Thus in a cone $\xi_\theta\le-c|\xi|$, $c>0$,
-\begin{equation}\label{eq:cutoff}
- \begin{aligned}
- |\widehat u_N(\xi_x,\xi_\theta)|
-   &\le C(CN)^N\sum_{k\ge1}(1+|\xi_\theta-k|)^{-N-2}\\
-   &\le C'(C'N)^N(1+|\xi|)^{-N}.
- \end{aligned}
-\end{equation}
-Here $|\xi_\theta-k|\ge c|\xi|+k$. The criterion in
-\cite[Proposition~B.2]{SW} requires a bounded sequence agreeing with
-$u$ near the point and satisfying this conic estimate. A fixed
-smooth base cutoff is admissible because all the decay in this cone
-comes from the angular factor.
+Justification: Fix g, the orientation, the analytic structure and u. Introduce H : Expansion u none once. Its coefficient a k belongs to frequency k+1. For each compact base patch the essential bound is simultaneous in k, and the condition none = some b is impossible, so no common bound across patches is required. The weak transport equation and convergence on smooth tests supported in the angular chart are exactly those in both child premises. The charts in both use the same identification L with the Euclidean product.
 
-Analytic elliptic regularity for $X$ gives
-$\WF_A(u)\subset\{\xi(X)=0\}$. Since each $\varphi_t^g$ is an
-analytic diffeomorphism and $(\varphi_t^g)^*u=u$, covariance makes
-$\WF_A(u)$ invariant under cotangent transport. For
-$(z,\xi)\in\WF_A(u)$ take $\xi_t$ and $j(t)=\xi_t(V)$ as in
-Section~\ref{sec:fourier}. Then $j$ is a nonnegative Jacobi solution
-and cannot vanish together with its derivative. A zero would be a
-minimum, so $j>0$. This proves \eqref{eq:wavefront}.
+### Step 2: Keep the transported part of the cone bound
 
-Over a direction with a negative variation, such a solution is
-impossible by \eqref{eq:positive-jacobi}. Hence there is no analytic
-wavefront covector there. By closedness and conicity, the same
-holds over a neighborhood, and $u$ is analytic on that neighborhood.
-~~~
+Justification: Apply [GE-S3-positive](GE-S3-positive.md) to H. For any analytic angular chart c take any distribution v satisfying lawOn, namely the pairing obtained by extending the pulled-back test by zero. This is the chart pushforward with its density already included. No further division by density occurs in the child application. At each wavefront pair the child gives annihilation of the chart velocity and strict positivity on L(0,1), the chart vertical vector. Its third conjunct pairs the original frequency with the derivative of c∘φ_{−t}∘d⁻¹ on L(0,1) at d(φₜz). By transpose duality this is precisely the transported covector evaluated on the new vertical vector. Keep that inequality for every t and every chart d containing φₜz. Together these assertions give Pos u.
 
-Use [GE-S3-positive](GE-S3-positive.md), [GE-S3-clear](GE-S3-clear.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:105-157.
+### Step 3: Extract the analytic representative for each negative test
+
+Justification: Given z and a smooth compactly supported b with normalIndex g z b < 0, apply [GE-S3-clear](GE-S3-clear.md) to the same H, z, b and these three test hypotheses. Its open neighborhood V contains z. Its function f represents u relative to Liouville probability there and is analytic in every analytic angular chart at every point of the overlap. These are exactly the two clauses of RegularOn. Return V and f for this test, then pair this universally quantified implication with Pos u from Step 2.
 
 ## Lean correspondence
 
