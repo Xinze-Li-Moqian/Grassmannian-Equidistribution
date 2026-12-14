@@ -115,6 +115,7 @@
 - Processed `msg_8daca05b8243` (`Hopf acceptance review dispatched`, `ctx_dee397afccc0`), `msg_9306a60edd17` (revised `GE-S4-bigon, GE-S4-frame` candidates at `106446102284`; 4 hashes verified), and `msg_4968133b6cd9` (`density` batch 2 of 8 candidates at `7774237f5f59`; `check-receipt` `16/16 ok`): logged for digest.
 - Processed `msg_019a9663f1a6` (`fourier` statement candidate `GE-D2-mode` at `09a8148d1fa4`; `check-receipt` `2/2 ok`): logged for digest.
 - Processed `msg_f918cd8bed42` (`selection` lead `ctx_b40b550fd859` child Run `run_d26569f797bd`, 2 standing prepare workers, `selection-expansion-v1` launched under `ctx_390dd4e43afb`): logged for digest.
+- Processed `msg_a411a505d0d2` (`density-statement-v1` 7/7 PASS, `ctx_630f15fb4d26`, `42e3c8bed764`): `check-receipt` `14/14 ok`, `shasum -a 256` verified (`f13ba9d5...`), `freeze-due --apply` hit `advance-due.lock` (report/verdicts uncommitted); queued #5 and forwarded to coordinator and review assistant.
 
 ## Next step
 - Wait event-driven for incoming reports from leads (`jacobi`, `measures`, `conclusion`), reviewers, or coordinator instructions.
