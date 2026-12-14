@@ -34,22 +34,39 @@ See [GE-D4-push](GE-D4-push.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:104–113).
+Outline. Construct the local lift on the incidence bundle. Use minimization to parametrize the lifted flow by its oriented line and the time from the earliest closest point. Translation invariance then gives the transverse product measure. This expands paper/sections/04-currents.tex:104–113.
 
-~~~tex
-Let $\nu$ be a finite measure on $S_gM$ invariant under the flow
-and reversal. Lift it locally to $S_g\widetilde M$, with the same
-mass on each lift of an evenly covered set. In flow boxes the lifted
-measure is the product of a transverse measure and arclength $dt$,
-by translation invariance. These transverse measures agree under
-transport and define a measure on actual oriented lines. Indeed,
-the lifted flow acts freely and properly, since a segment with both
-ends in a compact set has bounded time by minimization. Forget
-orientation, adding the two transverse measures, and push forward by
-the endpoint map. Denote the resulting current by $\mathcal C_g(\nu)$.
-~~~
+### Step 1: Lift the phase measure with the open-sheet identities
 
-Use [GE-S4-min](GE-S4-min.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:104-113.
+Justification: The incidence space consists of $(y,v)$ with $p(y)=operatorname{baseProjection}_g(v)$. It is closed in the product and is the pulled-back unit sphere bundle over the disk. On an open injective sheet $V$ of $p$, projection to $v$ is a homeomorphism onto the base-footpoint preimage of $p(V)$. Transport the restriction of $
+u$ along each inverse sheet. On intersections the transported measures agree because they use the same projection on the overlap. Take a countable such cover of the disk and partition it by removing earlier sheets. Summing the transported restrictions on these disjoint Borel pieces gives the lift $widetilde
+u$ and the identity on every open injective sheet. Conversely those identities and incidence determine the measure on each member of the partition, hence on the whole space. The measure is locally finite since every point has an open sheet of finite mass, and is finite on compact phase sets by a finite sheet cover. Deck transformations permute sheets and act trivially on the downstairs vector, so uniqueness gives deck invariance. Lifted flow invariance follows by covering any fixed flow time by open neighborhoods on which the starting and arriving points are in injective sheets. On each such neighborhood, the lifted flow is identified by projection with the downstairs geodesic flow. The two projected restricted measures agree by invariance of $
+u$. A countable Borel partition subordinate to those neighborhoods gives equality globally.
+
+### Step 2: Prove freeness, properness and the Borel centering rule
+
+Justification: The lifted flow is the unit-speed geodesic flow for the pulled-back metric. [GE-S4-min](GE-S4-min.md) gives distance $|t|$ from the initial point at time $t$. In particular a return implies $t=0$, and if both points are in a compact subset of the disk then $|t|$ is bounded by its diameter in the lifted metric. This diameter is finite by continuity of the lifted distance. The full lifted path through a phase vector depends continuously on that vector in the compact-open topology, using continuity of the flow and the covering homotopy lift.
+
+An actual line escapes every compact subset in both time directions. On each line the Euclidean norm in the disk has a minimum, since any sublevel through one point is a compact subdisk and the set of times spent there is closed and bounded. The least minimizing parameter exists in that compact set. This parameter is Borel in the initial phase vector. The full minimum is the infimum over rational times. For any rational $q$, the minimum on times $tle q$ is attained and equals the infimum over rational times $tle q$. Equality of the two Borel infima is exactly the event that the least minimizing parameter is at most $q$. Shifting time by this parameter is Borel and selects the same centered vector from any translate of the orbit.
+
+### Step 3: Identify the centered section with the Borel space of its paths
+
+Justification: The phase-to-path map is continuous and injective. The lifted curve gives the initial footpoint, and its downstairs derivative at zero gives the initial unit vector. The phase bundle has a countable compact exhaustion, by local compactness and second countability, and the target path space is Hausdorff. On each compact piece the phase-to-path map is a homeomorphism onto a compact image. The maps inverse to these restrictions combine on the countable union to a Borel inverse. In particular the actual paths and the centered subspace of actual paths are Borel. This inverse gives a Borel assignment of the initial vector to each centered path. Extend it off the centered subspace by a fixed unit vector. A point of the base and the two-dimensional tangent model supply such a vector.
+
+Mapping a phase vector to its centered path and signed time since centering is a Borel bijection to the centered path subspace times the real line. Its inverse evaluates the path and its flow vector at that time. Under this bijection, lifted flow becomes time translation on the second coordinate.
+
+### Step 4: Recover the transverse measure and prove uniqueness
+
+Justification: Transport the lift to the product of the centered paths with $mathbb R$. On a Borel set $A$ of centered paths whose initial phase vectors lie in one compact piece, its restriction to time rectangles $A	imes I$ defines a translation-invariant locally finite Borel measure as a function of the Borel time set $I$. Local finiteness follows because the image of the compact initial piece times a compact time interval lies in a compact phase set. The measure on $mathbb R$ is its mass on $[0,1)$ times Lebesgue measure, by translation invariance and uniqueness of locally finite Haar measure on the line. Partition the centered paths by the first compact piece containing the initial phase vector. Countable additivity gives the same rectangle identity for arbitrary centered Borel sets. The set function $	au(A)=widetilde
+u(A	imes[0,1))$ in these coordinates is a measure and is finite on each piece of the partition. The two sigma-finite measures agreeing on rectangles are equal. Extend $	au$ by zero off the centered paths. Its initial map and the product identity give exactly the frozen transverse predicate.
+
+Any other measure satisfying that predicate is concentrated on centered paths: the almost-everywhere conditions specify a genuine lifted line and the least minimizing parameter. Its product with Lebesgue measure maps to a local lift, hence to the same unique $widetilde
+u$. On rectangles with the unit time interval, this recovers the same transverse measure.
+
+### Step 5: Show deck transport preserves the transverse law
+
+Justification: For each deck transformation apply it to a centered path and then use the Borel centering rule on the transformed path. This gives a Borel transport map on the centered paths with exactly the stated translated-path formula. Extend it by any fixed path off that Borel set. In product coordinates the deck transformation sends $(c,t)$ to the newly centered path and to $t-s(c)$, where $s(c)$ is its new centering time. Lebesgue measure is unchanged by this shift for each $c$. Evaluate invariance of $widetilde
+u$ on the inverse image of an arbitrary centered Borel set times $[0,1)$ and use the product formula. The resulting identity is $	au$-invariance for the transport map.
 
 ## Lean correspondence
 

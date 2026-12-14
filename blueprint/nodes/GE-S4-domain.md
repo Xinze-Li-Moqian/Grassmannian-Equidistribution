@@ -34,26 +34,23 @@ See [GE-D4-intersection](GE-D4-intersection.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:9–22).
+Outline. Identify the ordered linked-pair space with pairs of crossing hyperbolic lines in the auxiliary disk. Choose one crossing point above each point of the base, then compare all Borel transversals using countable deck invariance. This expands paper/sections/04-currents.tex:13–22.
 
-~~~tex
-Fix an auxiliary hyperbolic metric, so the ideal boundary of the
-universal cover $\widetilde M$ is a circle. A geodesic current is
-a $\pi_1(M)$-invariant Radon measure on the space of unordered
-pairs of distinct points of this circle. Convergence is tested on
-continuous compactly supported functions. Call two pairs
-\emph{linked} if their four endpoints alternate. The intersection
-$i(\alpha,\beta)$ is the mass for $\alpha\otimes\beta$ of
-\emph{ordered} pairs of linked unoriented lines modulo the diagonal
-deck action. Equivalently, restrict the product to a Borel fundamental
-domain on linked pairs. In the hyperbolic plane each such pair has
-a unique crossing, so one may use a fundamental domain for the
-crossing point. This is Bonahon's convention
-\cite[proof of Proposition~4.5]{Bonahon}. In particular a transverse
-self-crossing contributes twice to $i(c,c)$.
-~~~
+### Step 1: Define the continuous deck-equivariant crossing point
 
-Use [GE-S4-hyp](GE-S4-hyp.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:13-22.
+Justification: Use the Klein coordinate $zmapsto 2z/(1+|z|^2)$. It fixes the ideal circle and sends the auxiliary hyperbolic lines to straight chords. For diameters this follows directly. Every other auxiliary line is the image of a diameter by a disk Möbius automorphism. Its circle meets the ideal circle orthogonally, and writing the circle equation as $2operatorname{Re}(overline q z)=1+|z|^2$ gives the straight line in Klein coordinates. The determinant sign in the frozen linked condition means that the endpoints of the second chord are in opposite open half-planes determined by the first. By convexity of the disk the chords have exactly one interior meeting point. Conversely an interior crossing of two distinct chords gives opposite signs and linked endpoints. For local continuity label each distinct pair of circle points in disjoint neighborhoods. The coefficient parametrization is locally invertible there: converging coefficients force converging unordered root sets, by compactness of the circle and uniqueness of the two roots. The crossing is the solution of a planar linear system of nonzero determinant and is continuous in these labeled endpoints. It is independent of either labeling, so the crossing map is continuous on the linked-pair space. Each deck transformation is an isometry for the auxiliary distance inherited from the cover. It sends each auxiliary line to the auxiliary line with the corresponding translated ends and sends the crossing to the translated crossing. This proves equivariance.
+
+### Step 2: Construct a Borel transversal with relatively compact crossing points
+
+Justification: Around each point of the base choose an open injective sheet neighborhood in the disk with compact closure. Its image under the covering projection is open. Take finitely many such images $U_i$ covering the compact base, with the corresponding sheets $V_i$. Partition by $A_i=U_isetminusigcup_{j<i}U_j$ and take $W=igcup_i(V_icap p^{-1}(A_i))$. This is Borel, meets every projection fiber once, and is contained in the compact union of the sheet closures. Pull it back by the crossing map to obtain a Borel set of linked pairs. The fibers of the universal covering projection are exactly the deck orbits. By equivariance each ordered linked-pair orbit has a representative crossing over $W$. If two translates of the same pair cross over $W$, their crossing points coincide. Deck freeness on points then gives equality of the translates and shows the diagonal action on linked pairs is free.
+
+### Step 3: Prove independence of the Borel transversal
+
+Justification: The deck group is countable: it injects into a discrete covering fiber in the second-countable disk by evaluation at one point. The endpoint homeomorphisms are measurable bijections and preserve each invariant current. Consequently their diagonal action preserves the product measure. For Borel transversals $D,D'$ partition $D$ by the sets $Dcapgamma^{-1}D'$ indexed by deck transformations $gamma$. Each point belongs to exactly one piece by the transversal condition and freeness. Translating each piece by its index gives exactly a disjoint Borel partition of $D'$. Countable additivity and invariance give equal extended nonnegative masses.
+
+### Step 4: Prove finiteness and respect the ordering convention
+
+Justification: All auxiliary lines meeting the compact set of Step 2 have endpoint pairs in a compact subset $K$ of the endpoint space. Indeed, choose any meeting point as a center and a direction in the unit circle. For centers in that compact set the two limits of the Möbius diameter formula depend continuously on the center and direction and are distinct. Taking unordered coefficients gives the compact image of the product with the circle. Hence the crossing transversal is contained in $K	imes K$. The regular current measures are finite on $K$ and their product is finite there. By Step 3 all Borel transversals have this finite mass. The construction uses ordered pairs throughout. Exchanging the two distinct lines gives the other ordered pair at a transverse self-crossing, with the same choice of crossing point representative.
 
 ## Lean correspondence
 
