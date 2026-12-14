@@ -1,7 +1,7 @@
 ---
 id: GE-P3.4
 kind: proposition
-status: formalized
+status: accepted
 source: "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · overleaf/sections/03-conjugate-points.tex:93-98 · paper/sections/03-conjugate-points.tex:159-164 · paper/sections/03-conjugate-points.tex:166-199"
 package: analytic
 statement_inputs: [GE-D2-index, GE-D2-KS, GE-D1-admissible, GE-D1-liouville, GE-D1-metric, GE-D1-orbit, GE-D2-return, GE-D1-sphere, GE-D1-flow]
@@ -78,3 +78,4 @@ measure to carry constancy from the slice to an open flow box, then applies froz
 ## Review log
 - 2026-12-13 | reviewer: ctx_c76aff2037d2 | scope: statement | verdict: pass | campaign/reviews/analytic-bridges-statement-v1.md
 - 2026-12-14 | reviewer: ctx_7879e92611a3 | scope: expansion | verdict: pass | campaign/reviews/analytic-P3.4-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_53f809a0fbb8 | scope: acceptance | verdict: pass | campaign/reviews/lead-3-analytic-rigidity-acceptance.md
