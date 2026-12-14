@@ -5,6 +5,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Admissible
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
+import GrassmannianYangyang.Provider.Paper.SphereUniqueness
 
 @[expose] public noncomputable section
 
@@ -26,6 +27,7 @@ local notation "S" => UnitSphere g
 
 /-- GE-S6-sphere. Positive Euler characteristic. -/
 theorem sphereUniqueness
-    (h : 0 < surfaceEuler B M) : admissible g = {liouville g} := by sorry
+    (h : 0 < surfaceEuler B M) : admissible g = {liouville g} :=
+  Provider.sphereUniqueness g h
 
 end GrassmannianYangyang

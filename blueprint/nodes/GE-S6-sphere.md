@@ -1,11 +1,11 @@
 ---
 id: GE-S6-sphere
 kind: step
-status: statement-frozen
+status: formalized
 source: "§6 cor:sphere (overleaf/sections/06-conclusion.tex:9) · paper/sections/06-conclusion.tex:115-126 · paper/sections/01-introduction.tex:97-100"
 package: special
 statement_inputs: [GE-D1-liouville, GE-D1-admissible, GE-D1-metric, GE-D1-sphere, GE-D4-chi]
-proof_inputs: [GE-S6-inject, GE-S2-Fourier, GE-S2-low, GE-S2-liouville, GE-L2.2]
+proof_inputs: [GE-S6-inject, GE-S2-Fourier, GE-S2-low, GE-S2-liouville, GE-L2.2, GE-D1-area, GE-D1-base, GE-D1-normal, GE-D2-cover, GE-D2-mode]
 owner: unassigned
 interface_version: 1
 difficulty: standard
@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.sphereUniqueness
 lean_module: GrassmannianYangyang.Frozen.Paper.SphereUniqueness
 lean_fingerprint: n1:000000007b759bb7
+provider_target: GrassmannianYangyang.Provider.sphereUniqueness
+provider_module: GrassmannianYangyang.Provider.Paper.SphereUniqueness
+layer: paper
 ---
 
 # GE-S6-sphere: Uniqueness on sphere and projective plane
