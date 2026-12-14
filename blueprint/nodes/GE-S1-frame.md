@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.halfTurn
 lean_module: GrassmannianYangyang.Frozen.Paper.HalfTurn
 lean_fingerprint: n1:00000000386caa61
+provider_target: GrassmannianYangyang.Provider.halfTurn
+provider_module: GrassmannianYangyang.Provider.Paper.HalfTurn
+layer: paper
 ---
 
 # GE-S1-frame: Frame independence and the half-circle formula
@@ -50,11 +53,11 @@ Justification: Adapt GrassmannianEquidistribution.SmoothMetric.grassmannian_open
 
 ## Lean correspondence
 
-Partial. The cited declarations cover ingredients only.
+The provider proves the normalized half-turn identities and open-set positivity of the projected measure.
 
-- Adapt `GrassmannianEquidistribution.UnitTangent.framedLaw_eq` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/AngularLaw.lean:53` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.SmoothMetric.integral_liouville` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean:77` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.SmoothMetric.line_reverse` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean:89` at `836d63c`.
+- The half-turn split adapts `GrassmannianEquidistribution.SmoothMetric.line_reverse` using the line equality criterion after shifting the framed direction by π. Translating the second interval gives the same integral as the first.
+- Frame independence adapts `GrassmannianEquidistribution.UnitTangent.framedLaw_eq` by comparing the two maps from the normalized circle measure using the measure-preserving reparametrization. The pushforward integral yields the full-turn formula before the half-turn split.
+- Positivity adapts `GrassmannianEquidistribution.SmoothMetric.integral_liouville` and `GrassmannianEquidistribution.SmoothMetric.grassmannian_open_pos`. The mixture has full support because normalized area has full support and each unit vector lies in its conditional circle law's support. Pulling a nonempty open set back along the continuous surjective line projection preserves nonemptiness and openness.
 
 ## Open issues
 
