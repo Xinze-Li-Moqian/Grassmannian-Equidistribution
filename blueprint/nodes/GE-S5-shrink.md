@@ -34,9 +34,23 @@ See [GE-D5-class](GE-D5-class.md), [GE-D1-region](GE-D1-region.md), [GE-D5-confo
 
 ## Proof
 
-Outline. Apply minimality twice. If traces differ choose f≥0 supported off the second trace and positive on part of the first. For small ε>0, exp(−2εf)g stays in O and preserves the second geodesic while strictly shortening the competitor.
+Outline. Compare marked lengths twice and shrink a short piece of a putative excess trace (paper/sections/05-selection.tex:41–48). Adapt `SmoothMetric.same_period`, `SmoothMetric.conformal_same_orbit`, `SmoothMetric.traversal_lt_of_shrink` and `SmoothMetric.trace_subset` to the unoriented class.
 
-Use [GE-L5.1](GE-L5.1.md) for this implication. The detailed argument is located at paper/sections/05-selection.tex:41-48.
+### Step 1: Orient competitors consistently and compare periods
+
+Justification: Let c and d be the traversals of γ and β, with periods T and S. These smooth loops on [0,1] have constant speeds T and S because their times are sT and sS. Each monodromy is δ or δ⁻¹. When comparing with γ, reverse d by s↦1−s if necessary. A lift from y to αy reverses to a lift from αy to y with deck element α⁻¹, and reversing preserves length by substitution. Thus [GE-L5.1](GE-L5.1.md) at g∈N bounds T by S. Interchange the roles, reversing the competitor as needed, to obtain S≤T. In both uses compare finite extended lengths via ENNReal.ofReal on nonnegative reals. Set L=T=S.
+
+### Step 2: Separate an excess point from the other full trace
+
+Justification: By the marked return, both traversals are 1-periodic, so each range over ℝ equals its compact image of [0,1]. Suppose c meets the complement of the range of d. This is an open set. Choose a smooth nonnegative function f supported in a relatively compact coordinate ball in this complement and positive at such a point, using a Euclidean bump extended by zero. Then f vanishes on an open neighborhood of the entire second trace. By continuity and periodicity there is a closed subinterval of (0,1) of positive length on which f∘c≥b for some b>0, even if the original point was a seam point.
+
+### Step 3: The changed metric retains the second marked orbit
+
+Justification: Take h=exp(−2εf)g. All chart derivatives converge on compact subsets to those of g as ε→0, so smooth openness of O allows a sufficiently small ε>0 with h∈O⊆N. On the open neighborhood from Step 2 the two metrics and connections agree. The entire second unit-speed trajectory therefore solves the h-geodesic equation with unchanged velocity. Its initial vector is h-unit and uniqueness gives the same projected curve and velocity at all times, including the marked return at L. This defines an h-marked orbit with traversal d and the same deck element.
+
+### Step 4: The first traversal is a strictly shorter competitor
+
+Justification: The smooth path c is still a competitor, since its lift and monodromy are independent of the metric. Its h-length is L∫₀¹exp(−ε f(c(s))) ds. The factor is at most one everywhere and at most exp(−ε b)<1 on the interval from Step 2. Since L>0 the length is strictly below L. Reverse c if the second orbit has the opposite marking. [GE-L5.1](GE-L5.1.md) at h now forces this same length to be at least L, a contradiction. This proves range c⊆range d. Interchanging the marks proves the reverse inclusion, giving the asserted pair of equalities without replacing either period by a primitive one.
 
 ## Lean correspondence
 
