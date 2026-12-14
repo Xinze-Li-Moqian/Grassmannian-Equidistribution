@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.liftSupport
 lean_module: GrassmannianYangyang.Frozen.Paper.LiftSupport
+provider_target: GrassmannianYangyang.Provider.liftSupport
+provider_module: GrassmannianYangyang.Provider.Paper.LiftSupport
+layer: paper
 lean_fingerprint: n1:00000000f28bb470
 ---
 
