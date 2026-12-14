@@ -29,3 +29,5 @@ GE-S2-low, GE-S3-cut, GE-S5-prime (hard), GE-S5-shrink (hard), GE-L2.6.
 Send the coordinator a ready_for_review message with the node ID, its difficulty, the commit and the node sha256.
 For hard nodes the coordinator launches the expansion review within the review cap. Standard nodes need no
 expansion review.
+- Searching (msg_ebf9126715c4): never grep -rn over whole TauCeti/Mathlib packages (.lake/packages or shared stores). Use rg on the specific subfolder (rg -n --type-add 'lean:*.lean' -tlean <pattern> <subfolder>) or Lean search tools (exact?, apply?, #find, loogle, LeanSearch, the skill name lookup). Tell your workers.
+- Searching (msg_ebf9126715c4): never grep -rn over whole TauCeti/Mathlib packages (.lake/packages or shared stores). Use rg on the specific subfolder (rg -n --type-add 'lean:*.lean' -tlean <pattern> <subfolder>) or Lean search tools (exact?, apply?, #find, loogle, LeanSearch, the skill name lookup). Tell your workers.
