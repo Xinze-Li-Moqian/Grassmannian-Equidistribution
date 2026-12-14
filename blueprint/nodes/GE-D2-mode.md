@@ -1,7 +1,7 @@
 ---
 id: GE-D2-mode
 kind: definition
-status: formalized
+status: accepted
 source: "§2 eq:fourier (overleaf/sections/02-preliminaries.tex:158) · overleaf/sections/02-preliminaries.tex:141-158 · overleaf/sections/02-preliminaries.tex:242-243 · paper/sections/02-preliminaries.tex:89-104"
 package: fourier
 statement_inputs: [GE-D1-liouville, GE-D1-flow, GE-D1-angle, GE-D1-admissible, GE-D1-metric, GE-D1-sphere]
