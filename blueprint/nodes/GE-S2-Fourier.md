@@ -1,7 +1,7 @@
 ---
 id: GE-S2-Fourier
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§2 eq:fourier (overleaf/sections/02-preliminaries.tex:158) · overleaf/sections/02-preliminaries.tex:146-165 · paper/sections/02-preliminaries.tex:89-100"
 package: fourier
 statement_inputs: [GE-D2-mode, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.transportModes
 lean_module: GrassmannianYangyang.Frozen.Paper.TransportModes
+lean_fingerprint: n1:000000005c661198
 ---
 
 # GE-S2-Fourier: Raising and lowering transport
