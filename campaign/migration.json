@@ -302,11 +302,11 @@
     "GrassmannianEquidistribution.Analysis.Fourier.ConicSummation"
    ],
    "depth": 5,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-152",
    "lines": 138,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:01:43+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.SingularSupport": {
    "commit": null,
@@ -2486,7 +2486,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric": {
-   "commit": null,
+   "commit": "a5f7486bbb53ea7116f4ab5b141acf22509475e5",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.ConjugatePoints",
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Lines"
@@ -2495,8 +2495,8 @@
    "holder": "Lead 6",
    "id": "MIG-151",
    "lines": 123,
-   "since": "2026-12-14T17:01:42+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:02:07+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.Topology": {
    "commit": null,
