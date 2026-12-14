@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.saturation
 lean_module: GrassmannianYangyang.Frozen.Paper.Saturation
 lean_fingerprint: n1:000000007a321d88
+provider_target: GrassmannianYangyang.Provider.saturation
+provider_module: GrassmannianYangyang.Provider.Paper.Saturation
+layer: paper
 ---
 
 # GE-S3-saturate: Constancy on weak manifolds
@@ -54,10 +57,12 @@ Justification: For either filter atTop or atBot the Approaches hypothesis gives 
 
 ## Lean correspondence
 
-Adapt scalar chart values to one analytic representative on the open saturation. Use the orbit-neighborhood argument for either `Approaches` filter independently of the homoclinic crossing argument.
+Native provider proof in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/Saturation.lean` (`GrassmannianYangyang.Provider.saturation`) with helper `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/Saturation/FlowTest.lean`, importing only the frozen statement inputs, `GrassmannianYangyang.Frozen.Paper.LiouvilleAdmissible` (`GE-S2-liouville`), and non-`Paper` library/Mathlib modules (no `Paper.Section03.*` imports).
 
-- Adapt `GrassmannianEquidistribution.Surface.analyticValue_flow` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/InvariantLocus.lean:39` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.constant_at_homoclinic` from `formalization/GrassmannianEquidistribution/Paper/Section03/Proposition_3_4/Homoclinic.lean:25` at `836d63c`.
+- Step 1 (`Saturation/FlowTest.lean`, `GrassmannianYangyang.Provider.Saturation.global_flow_invariance` and `GrassmannianYangyang.Provider.Saturation.analytic_timeMap`): proves `SmoothTest` closure under geodesic flow precomposition, `TestNull` convergence of flow difference quotients via mean-value commutation of `deriv` and `iteratedFDeriv`, global flow invariance `u (fun z ↦ ψ (Φ t z)) = u ψ`, and real analyticity of the chart time map `AngularFrame.timeMap` via `SmoothMotion.analyticAt_nearby` and connectedness along `ℝ`.
+- Step 2 (`Saturation.lean`): translates the local analytic representative `f` on `V` to `f ∘ Φ (-t)` on `Φ t '' V` via `analytic_timeMap`, `global_flow_invariance`, and Liouville flow invariance from `GrassmannianYangyang.liouvilleMemAdmissible`.
+- Step 3 (`Saturation.lean`): proves overlap agreement of representatives on any open set using a nonnegative `ContDiffBump` chart bump and `SmoothMetric.liouville_open_pos`, glues `F` on `W = ⋃ t, Φ t '' V`, proves `RepresentsOn` on `W` via a finite bump partition of unity on `tsupport ψ`, and deduces analyticity and flow invariance of `F` on `W`.
+- Step 4 (`Saturation.lean`): applies `GrassmannianEquidistribution.Approaches.value` for both the forward (`Filter.atTop`) and backward time filters to conclude `z ∈ W ∧ F z = f a.point`.
 
 ## Open issues
 
