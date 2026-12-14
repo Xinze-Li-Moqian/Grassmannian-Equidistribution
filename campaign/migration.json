@@ -1901,7 +1901,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Vertical": {
-   "commit": null,
+   "commit": "20743f4304b48caae86ad6a8d1b5399f8a6a580c",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart"
    ],
@@ -1909,8 +1909,8 @@
    "holder": "Lead 6",
    "id": "MIG-194",
    "lines": 104,
-   "since": "2026-12-14T17:12:42+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:13:09+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.SymmetricGenerators": {
    "commit": "79728e442d681595f1dd98525ce4480e6db15783",
@@ -2377,11 +2377,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.OrientationLift"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-196",
    "lines": 56,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:13:08+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.ChangeAtlas": {
    "commit": "9015484987c92d52615114b03a4afacf01bf5e19",
