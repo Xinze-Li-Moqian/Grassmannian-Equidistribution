@@ -34,24 +34,31 @@ See [GE-D2-wave](GE-D2-wave.md), [GE-D2-index](GE-D2-index.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:153–156).
+Outline. Apply the negative test to a hypothetical transported wavefront direction, then recover a scalar representative (paper/sections/03-conjugate-points.tex:153–156). Adapt `Microlocal.OrbitCharts.no_waveFront_of_negative_index`, `Microlocal.OrbitCharts.analytic_of_negative_index` and `Microlocal.FlowAtlas.analytic_of_negative_index` to the stated angular frames.
 
-~~~tex
-Over a direction with a negative variation, such a solution is
-impossible by \eqref{eq:positive-jacobi}. Hence there is no analytic
-wavefront covector there. By closedness and conicity, the same
-holds over a neighborhood, and $u$ is analytic on that neighborhood.
-~~~
+### Step 1: Construct the chart distribution at z
 
-Use [GE-S3-positive](GE-S3-positive.md), [GE-S2-square](GE-S2-square.md), [GE-S2-WF-local](GE-S2-WF-local.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:153-156.
+Justification: Choose an oriented analytic angular chart c containing z by local analytic orthonormalization and an angle branch. Write p=c(z). Pair a real test on the target with u after pullback and extension by zero. Support compactly inside the chart guarantees smooth extension. This is real linear by the distribution hypothesis and continuous on each fixed compact support: the mode expansion there bounds the action by a constant times the order-two seminorm, by integrating each positive exponential twice in the angle and summing k⁻². The bound uses only the uniform base coefficient bound and the angle-independent Liouville density. The resulting chart distribution v has the required complex pairing by applying linearity to real and imaginary parts.
+
+### Step 2: Recover a positive Jacobi solution from any singular covector
+
+Justification: Suppose (p,ξ) belongs to the analytic wavefront of v. By [GE-S3-positive](GE-S3-positive.md) its transported vertical evaluations are strictly positive at every time in every destination chart. Choose one analytic frame dₜ about each orbit point and forget the extra regularity to obtain the smooth frames for [GE-L2.5](GE-L2.5.md). Use the real functional w↦⟨ξ,Lw⟩ on the product model, with L the linear identification with the Hilbert product in the statement. Each chart with L is the chart with the identity model followed by L. The chain rule therefore identifies the lemma’s vertical evaluation j(t) with the displayed positive pairing, since L sends (0,1) to the angular vector. The lemma gives C² regularity and j″=−Kj with K equal to half scalar curvature along the orbit. No regular choice of dₜ in t is required.
+
+### Step 3: Eliminate the whole fiber
+
+Justification: Apply [GE-S2-square](GE-S2-square.md) to this j and the given smooth compactly supported b. The resulting integral of j² times the square of (b/j)′ is nonnegative, contradicting the strict negative index. Thus every ξ is excluded, including zero by the punctured definition. The second clause of [GE-S2-WF-local](GE-S2-WF-local.md) gives an open neighborhood O of p inside the target and an analytic function H there representing v against Euclidean volume. This clause already supplies the neighborhood from the empty fiber.
+
+### Step 4: Convert the measure and check every chart
+
+Justification: In the c coordinates write dm_g=ρ(x) dx dθ with ρ=√det(gᵢⱼ)/(2π area_g(M)) relative to the orthonormal base coordinates. This density is analytic and strictly positive. Set V=c⁻¹(O) inside the chart source and f=(H/ρ)∘c there, extending by zero elsewhere. For each smooth test supported in V its chart expression extends by zero to a compactly supported test in O. Apply the representative identity to its real and imaginary parts, then change variables using ρ to obtain u(test)=∫ f test dm_g. At any point of V in a second angular chart, f in those coordinates is H/ρ composed with the analytic transition near the point. This proves the required analyticity in all frames, in particular smoothness on V, and hence both parts of RegularOn.
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Adapt the chart arguments below. Their analytic representative is relative to Euclidean volume. Step 4 converts it into the Liouville representative required here.
 
-- Import `GrassmannianEquidistribution.Microlocal.OrbitCharts.no_waveFront_of_negative_index` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticOrbit.lean:76` at `836d63c`.
-- Import `GrassmannianEquidistribution.Microlocal.FlowAtlas.analytic_of_negative_index` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticAtlas.lean:47` at `836d63c`.
-- Import `GrassmannianEquidistribution.Microlocal.OrbitCharts.analytic_of_negative_index` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticOrbit.lean:86` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Microlocal.OrbitCharts.no_waveFront_of_negative_index` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticOrbit.lean:76` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Microlocal.FlowAtlas.analytic_of_negative_index` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticAtlas.lean:47` at `836d63c`.
+- Adapt `GrassmannianEquidistribution.Microlocal.OrbitCharts.analytic_of_negative_index` from `formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticOrbit.lean:86` at `836d63c`.
 
 ## Open issues
 
