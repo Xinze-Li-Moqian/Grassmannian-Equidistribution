@@ -8,9 +8,9 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
-import GrassmannianEquidistribution.Paper.Section02.Lemma_2_1.Area
-import GrassmannianEquidistribution.Paper.Section02.Lemma_2_1.Liouville
-import GrassmannianEquidistribution.Paper.Section02.Lemma_2_1.RadialFlow
+import GrassmannianYangyang.Library.Measures.Area
+import GrassmannianYangyang.Library.Measures.Liouville
+import GrassmannianYangyang.Library.Measures.RadialFlow
 
 @[expose] public noncomputable section
 
