@@ -1,7 +1,7 @@
 ---
 id: GE-S5-iterate
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "Contreras–Mazzucchelli arXiv 2407.02995v2 App. A.1 p. 15 · Contreras–Paternain §4 Thm. 4.1 proof and Cor. 4.2 pp. 14–25 · Contreras §2 pp. 766–767 · replaces paper 5:62–95 (paper/sections/05-selection.tex:62-95)"
 package: geodesics
 statement_inputs: [GE-D2-return, GE-D1-region, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.iterateHyperbolic
 lean_module: GrassmannianYangyang.Frozen.Paper.IterateHyperbolic
+lean_fingerprint: n1:00000000d9ce9069
 ---
 
 # GE-S5-iterate: Nondegeneracy at every marked period
@@ -53,3 +54,4 @@ Relative to registered literature inputs.
 ## Review log
 
 - 2026-12-13 | reviewer: ctx_a222261f9c01 | scope: statement | verdict: fail | campaign/reviews/geodesics-bridges-statement-v1.md
+- 2026-12-13 | reviewer: ctx_43b2811bf0ac | scope: statement | verdict: pass | campaign/reviews/geodesics-returns-statement-v2.md
