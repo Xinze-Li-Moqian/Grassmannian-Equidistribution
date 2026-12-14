@@ -5,6 +5,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
+import GrassmannianYangyang.Provider.Paper.GaussBonnet
 
 public noncomputable section
 
@@ -25,6 +26,7 @@ theorem gaussBonnet
     [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
     (g : SmoothMetric B M) :
     (∫ x : M, g.scalarCurvature x / 2 ∂(area g : Measure M)) =
-      2 * Real.pi * (surfaceEuler B M : ℝ) := by sorry
+      2 * Real.pi * (surfaceEuler B M : ℝ) :=
+  Provider.gaussBonnet g
 
 end GrassmannianYangyang
