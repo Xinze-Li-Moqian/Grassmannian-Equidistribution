@@ -34,41 +34,21 @@ See [GE-D4-intersection](GE-D4-intersection.md), [GE-D2-cover](GE-D2-cover.md).
 
 ## Proof
 
-Outline. Sending linked hyperbolic lines to their unique crossing and ordered tangent lines gives a deck-equivariant homeomorphism, with inverse given by the complete geodesics through these directions. In lifted transverse boxes the product measure on endpoint pairs is the transverse product of Prop. 4.5, p. 8. Partition into countably many disjoint Borel pieces subordinate to these boxes and use GE-S4-domain to descend. Thus the two pairings agree, including both orders of a self-crossing.
+Outline. Interpret the oriented-cover pairing in the common endpoint space. Use the two translates of a downstairs transversal and transfer the three pairing properties through restriction of invariance. This expands paper/sections/04-currents.tex:52–57.
 
-Reference argument (paper/sections/04-currents.tex:31–57).
+### Step 1: Identify the oriented-cover pairing on this endpoint space
 
-~~~tex
-For clarity, these two facts pass to a nonorientable $M$ as follows.
-Regard a downstairs current $\alpha$ as an upstairs current
-$J\alpha$ on the same boundary-pair space for the index-two subgroup
-of the orientation cover $\widehat M$. If $w_n\widehat c_n\to
-J\alpha$ is a single-curve approximation upstairs and $\tau$ is
-the deck involution, then
-\[
- \frac{w_n}{2}\bigl(\widehat c_n+\tau_*\widehat c_n\bigr)
-   \longrightarrow J\alpha .
-\]
-Here the action on currents is independent of the choice of lift of
-$\tau$ to $\widetilde M$. For the projected parametrized curve $c_n$,
-$Jc_n=\widehat c_n+\tau_*\widehat c_n$. Indeed, the stabilizer of
-an axis acts faithfully on it by translations, since fixing a point
-is impossible for a nonidentity deck transformation. This subgroup
-of translations is discrete by proper discontinuity and hence cyclic.
-For a two-sided primitive curve the stabilizer lies in the index-two
-subgroup, so the axes split into two orbits of that subgroup.
-For a one-sided primitive curve they form a single orbit, and a
-closed lift traverses the primitive curve downstairs an even number
-of times. The two terms then agree and supply the factor of two.
-Thus $(w_n/2)c_n\to\alpha$. Also
-\begin{equation}\label{eq:double-intersection}
- i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta)
-\end{equation}
-by taking two translates of a fundamental domain. This gives the
-assertions about the pairing downstairs.
-~~~
+Justification: The common disk covers the orientation double cover as well, with deck group the image $H$ of its based fundamental group. The upstairs action is its restriction. On the oriented surface, use the local transverse charts from the conventions of [GE-S4-Bonahon](GE-S4-Bonahon.md). A small transverse box of unoriented auxiliary lines lifts to an open endpoint-pair chart by taking the two limits of each line. The charts overlap by holonomy and deck transformations. The local transverse measure is precisely the restriction of the invariant endpoint measure, and conversely these restrictions glue over the covering charts. Compactly supported tests transfer by finite partitions of unity in these charts, so the weak transverse topology is the frozen vague topology on endpoint measures.
 
-Use [GE-S4-domain](GE-S4-domain.md), [GE-S4-Bonahon](GE-S4-Bonahon.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:52-57.
+At an ordered linked pair the two auxiliary lines have a unique crossing and two distinct tangent directions, as in [GE-S4-domain](GE-S4-domain.md). Taking that crossing and the two unoriented tangent directions identifies the linked pair with an element of the ordered fiber product off the diagonal. Its inverse follows the two geodesics from those directions. On each transverse chart the upstairs measure on this fiber product is the transverse product in Proposition 4.5. Partition it by countably many disjoint Borel pieces subordinate to such charts and use the comparison of fundamental domains in GE-S4-domain. The mass agrees with the upstairs endpoint product on any Borel transversal. Thus the Bonahon pairing is jointly continuous, symmetric and bilinear in the endpoint description with exactly the ordered convention of the node.
+
+### Step 2: Double the mass by the index-two partition
+
+Justification: Let $D$ be the downstairs Borel transversal and $b$ the chosen representative of the second coset. The two translates $D$ and $bD$ are disjoint because the action on ordered linked pairs is free. Their union is an upstairs transversal: each full deck orbit splits into its $H$ orbit and the $H$ orbit of the second translate, with one representative in each. Translating a product of full deck-invariant measures preserves its mass. Consequently the mass of the union is twice the mass of $D$. Independence of the upstairs transversal then gives the same equality for the supplied upstairs domain, and the downstairs mass is finite by GE-S4-domain.
+
+### Step 3: Descend the pairing laws and the topology
+
+Justification: The restriction map $J$ leaves each underlying endpoint measure unchanged, so it is continuous for the topology induced by the same family of compactly supported tests. The downstairs pairing is one half of the finite upstairs pairing evaluated on the two restricted currents. Continuity of scalar multiplication by one half on the finite nonnegative values gives joint continuity. Symmetry follows by exchanging the two ordered inputs in the upstairs pairing. The same restriction commutes with addition and multiplication of the underlying measures by any nonnegative real scalar. Applying upstairs bilinearity and the doubling identity gives the two additivity identities and the two scalar identities in the extended nonnegative range, with the same finite values as in the real pairing.
 
 ## Lean correspondence
 

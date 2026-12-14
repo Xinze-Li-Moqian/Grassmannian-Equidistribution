@@ -34,41 +34,19 @@ See [GE-D4-curve](GE-D4-curve.md), [GE-D2-cover](GE-D2-cover.md).
 
 ## Proof
 
-Outline. Transverse boxes identify local transverse measures with restrictions of the invariant measure on the line space. Partitions of unity on compact supports therefore identify the weak transverse and vague topologies. Take a compact exhaustion of the locally compact second countable line space and countably many uniformly dense tests on each compact support, including cutoffs equal to one on successive compact sets. By Prop. 4.4 choose a positive multiple of one closed curve matching the first n tests within 1/n. The cutoffs give local mass bounds, so uniform approximation gives convergence on every compactly supported test.
+Outline. Obtain a sequence of weighted single classes upstairs in the common vague topology. Average the deck translate and use the exact full-period projection law. This expands paper/sections/04-currents.tex:31–52.
 
-Reference argument (paper/sections/04-currents.tex:31–57).
+### Step 1: Interpret the oriented-cover approximation on the shared endpoint carrier
 
-~~~tex
-For clarity, these two facts pass to a nonorientable $M$ as follows.
-Regard a downstairs current $\alpha$ as an upstairs current
-$J\alpha$ on the same boundary-pair space for the index-two subgroup
-of the orientation cover $\widehat M$. If $w_n\widehat c_n\to
-J\alpha$ is a single-curve approximation upstairs and $\tau$ is
-the deck involution, then
-\[
- \frac{w_n}{2}\bigl(\widehat c_n+\tau_*\widehat c_n\bigr)
-   \longrightarrow J\alpha .
-\]
-Here the action on currents is independent of the choice of lift of
-$\tau$ to $\widetilde M$. For the projected parametrized curve $c_n$,
-$Jc_n=\widehat c_n+\tau_*\widehat c_n$. Indeed, the stabilizer of
-an axis acts faithfully on it by translations, since fixing a point
-is impossible for a nonidentity deck transformation. This subgroup
-of translations is discrete by proper discontinuity and hence cyclic.
-For a two-sided primitive curve the stabilizer lies in the index-two
-subgroup, so the axes split into two orbits of that subgroup.
-For a one-sided primitive curve they form a single orbit, and a
-closed lift traverses the primitive curve downstairs an even number
-of times. The two terms then agree and supply the factor of two.
-Thus $(w_n/2)c_n\to\alpha$. Also
-\begin{equation}\label{eq:double-intersection}
- i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta)
-\end{equation}
-by taking two translates of a fundamental domain. This gives the
-assertions about the pairing downstairs.
-~~~
+Justification: The connected orientation cover is oriented and has twice the Euler characteristic of the base, so the lifted auxiliary metric supplies the closed hyperbolic case of [GE-S4-Bonahon](GE-S4-Bonahon.md). The common universal disk has the upstairs subgroup action. Restrict the downstairs invariant current to this subgroup without changing the endpoint measure. Lift each small transverse chart of the oriented geodesic foliation to the disk. The map from a line in the chart to its unordered ideal ends identifies the transverse chart with an open endpoint-pair chart. The endpoint measure gives the transverse law on each chart, with the changes of chart given by holonomy and deck action. Cover compact supports by finitely many charts and transfer continuous tests by a partition of unity. Thus the weak transverse convergence in the Bonahon statement has the same tests as vague convergence on the shared endpoint carrier. The transverse count of one closed orbit gives counting on the distinct translates of its primitive axis, with the full traversal multiplicity.
 
-Use [GE-S4-Bonahon](GE-S4-Bonahon.md), [GE-S4-axes](GE-S4-axes.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:31-52.
+### Step 2: Choose a sequence of positive single-curve weights
+
+Justification: The locally compact second-countable endpoint space admits a compact exhaustion with interiors covering it. Choose continuous compactly supported cutoffs that are one on the exhaustion sets. For each compact support choose countably many continuous compactly supported functions uniformly dense among the tests supported there. Include the cutoffs in one countable list. Use the single-curve density of Proposition 4.4 to choose at stage $n$ a positive weight and one individual upstairs class whose first $n$ tests are within $1/n$ of the corresponding tests of the restricted current. The cutoffs bound the masses of the sequence on every compact set. Uniform approximation by the listed tests now gives convergence of all compactly supported continuous tests. This proves the required sequential vague convergence without imposing an abstract metrizability premise on the cone.
+
+### Step 3: Symmetrize and project the full marked class
+
+Justification: The second-coset action is a homeomorphism on the endpoint carrier, so it sends compactly supported continuous tests to tests of the same kind. Therefore the pushforward of the upstairs sequence converges to the same restricted current, since the limit is invariant under the full downstairs group. Addition of measures and positive scaling preserve coordinatewise convergence of these finite test integrals. Average the original sequence and its translate. By [GE-S4-axes](GE-S4-axes.md), each sum of the two class measures is exactly the class current of the projected parametrized curve under the induced based map. This includes the double multiplicity when the two translates agree. The averaged sequence is therefore the one projected class at each stage, with its original weight divided by two, and converges vaguely to the downstairs current.
 
 ## Lean correspondence
 
