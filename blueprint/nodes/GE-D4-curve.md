@@ -1,7 +1,7 @@
 ---
 id: GE-D4-curve
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:16-16 · paper/sections/04-currents.tex:24-29"
 package: currents
 statement_inputs: [GE-D4-current, GE-D5-class, GE-D1-metric, GE-D1-orbit]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.closedCurveCurrent
 lean_module: GrassmannianYangyang.Frozen.Paper.ClosedCurveCurrent
+lean_fingerprint: n1:0000000000d4b6b5:00000000722ace88
 ---
 
 # GE-D4-curve: Closed-curve current
