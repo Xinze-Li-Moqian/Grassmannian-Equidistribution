@@ -860,16 +860,16 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.Recenter": {
-   "commit": null,
+   "commit": "f83ffab17a2a1af9459eeaacad428e7ac7270895",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.DifferentiableSection"
    ],
    "depth": 4,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-142",
    "lines": 64,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:00:21+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.ReturnConjugacy": {
    "commit": "9543630754e22a21233240cc3057c25755cc13a1",
