@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.radialMap
 lean_module: GrassmannianYangyang.Frozen.Geometry.RadialMap
 lean_fingerprint: n1:00000000d0e38982:00000000fd102709
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
+audited_by: milestone-20261214T0209Z-690435c4
 ---
 
 # GE-D2-map: Radial rescaling on spheres

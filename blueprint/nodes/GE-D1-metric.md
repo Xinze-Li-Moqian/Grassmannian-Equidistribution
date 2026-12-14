@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.SmoothMetric
 lean_module: GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 lean_fingerprint: n1:000000001000e036:00000000174edb8f
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
+audited_by: milestone-20261214T0209Z-690435c4
 ---
 
 # GE-D1-metric: Smooth metrics and smooth topology

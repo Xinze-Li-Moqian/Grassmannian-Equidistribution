@@ -17,7 +17,7 @@ lean_fingerprint: n1:0000000011ed97d5
 provider_target: GrassmannianYangyang.Provider.orientedFrameBrackets
 provider_module: GrassmannianYangyang.Provider.Paper.OrientedFrameBrackets
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
+audited_by: milestone-20261214T0209Z-690435c4
 ---
 
 # GE-S2-frame: Oriented frame brackets

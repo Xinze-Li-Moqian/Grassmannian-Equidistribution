@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.radial
 lean_module: GrassmannianYangyang.Frozen.Geometry.Radial
 lean_fingerprint: n1:000000006ca1db71:00000000beeadc95
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
+audited_by: milestone-20261214T0209Z-690435c4
 ---
 
 # GE-D2-radial: Reference identification

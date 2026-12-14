@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.baseProjection
 lean_module: GrassmannianYangyang.Frozen.Geometry.BaseProjection
 lean_fingerprint: n1:00000000a7ca59f0:00000000b8bca3b8
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
+audited_by: milestone-20261214T0209Z-690435c4
 ---
 
 # GE-D1-base: Footpoint projection

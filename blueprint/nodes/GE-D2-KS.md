@@ -1,7 +1,7 @@
 ---
 id: GE-D2-KS
 kind: definition
-status: accepted
+status: audited
 source: "§2 sec:dynamics (overleaf/sections/02-preliminaries.tex:297) · overleaf/sections/02-preliminaries.tex:307-316 · paper/sections/02-preliminaries.tex:140-166"
 package: dynamics
 statement_inputs: [GE-D2-return, GE-D1-flow, GE-D1-metric]
@@ -15,6 +15,7 @@ lean_target: GrassmannianYangyang.KupkaSmale
 lean_module: GrassmannianYangyang.Frozen.Paper.KupkaSmale
 lean_fingerprint: n1:0000000046e56692:00000000a525503e
 layer: paper
+audited_by: milestone-20261214T0209Z-690435c4
 ---
 
 # GE-D2-KS: Weak branches and Kupka–Smale condition

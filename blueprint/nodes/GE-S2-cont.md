@@ -17,7 +17,7 @@ lean_fingerprint: n1:0000000033c38e6d
 provider_target: GrassmannianYangyang.Provider.weakContinuityMeasures
 provider_module: GrassmannianYangyang.Provider.Paper.WeakContinuity
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
+audited_by: milestone-20261214T0209Z-690435c4
 ---
 
 # GE-S2-cont: Weak continuity of area and Liouville laws

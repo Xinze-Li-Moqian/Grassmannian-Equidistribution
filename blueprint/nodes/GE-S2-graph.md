@@ -17,7 +17,7 @@ provider_target: GrassmannianYangyang.Provider.admissibleClosedGraph
 provider_module: GrassmannianYangyang.Provider.Paper.ClosedGraph
 layer: paper
 lean_fingerprint: n1:0000000041af59d8
-audited_by: 20261213T2340Z-9b63d6d6
+audited_by: milestone-20261214T0209Z-690435c4
 ---
 
 # GE-S2-graph: Closed graph and compact fibres

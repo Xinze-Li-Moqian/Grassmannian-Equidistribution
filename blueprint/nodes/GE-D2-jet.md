@@ -1,7 +1,7 @@
 ---
 id: GE-D2-jet
 kind: definition
-status: accepted
+status: audited
 source: "§2 thm:generic-dynamics (overleaf/sections/02-preliminaries.tex:318) · overleaf/sections/02-preliminaries.tex:318-329 · paper/sections/02-preliminaries.tex:148-159 · paper/sections/02-preliminaries.tex:183-188"
 package: dynamics
 statement_inputs: [GE-D2-return, GE-D1-metric]
@@ -15,6 +15,7 @@ lean_target: GrassmannianYangyang.GenericJets
 lean_module: GrassmannianYangyang.Frozen.Paper.GenericJets
 lean_fingerprint: n1:0000000046e56692:00000000e7438777
 layer: paper
+audited_by: milestone-20261214T0209Z-690435c4
 ---
 
 # GE-D2-jet: Elliptic twist and simple spectra

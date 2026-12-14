@@ -17,7 +17,7 @@ provider_target: GrassmannianYangyang.Provider.disintegrationAdmissible
 provider_module: GrassmannianYangyang.Provider.Paper.Disintegration
 layer: paper
 lean_fingerprint: n1:00000000b6bf7458
-audited_by: 20261213T2340Z-9b63d6d6
+audited_by: milestone-20261214T0209Z-690435c4
 ---
 
 # GE-S2-disint: Disintegration with antipodal conditionals
