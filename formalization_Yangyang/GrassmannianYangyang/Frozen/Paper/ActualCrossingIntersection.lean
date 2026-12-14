@@ -7,6 +7,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.ActualCrossingIntersection
 
 public noncomputable section
 
@@ -85,6 +86,6 @@ theorem actualCrossingIntersection
               ∃ s t : ℝ, q.1 s = q.2 t ∧ q.1 s ∈ W}
             MeasurableSet crossings ∧
               (currentIntersection action).2 D α β = (τ₁.prod τ₂) crossings :=
-  by sorry
+  Provider.actualCrossingIntersection g h hg o
 
 end GrassmannianYangyang
