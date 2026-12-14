@@ -1568,7 +1568,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.Segment": {
-   "commit": null,
+   "commit": "81399b4992965a870bf8cd787fae083637adcd90",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Jacobi.ConjugatePoints"
    ],
@@ -1576,8 +1576,8 @@
    "holder": "Statement lead",
    "id": "MIG-082",
    "lines": 60,
-   "since": "2026-12-14T16:50:27+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:50:38+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Pullback.Parameter": {
    "commit": "3f8ea34aa341a59bbddceb8c033af8eda98f743d",
@@ -1722,11 +1722,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Connection"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-083",
    "lines": 109,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:50:30+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.FlowEquation": {
    "commit": null,
