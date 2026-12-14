@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.admissibleClusters
 lean_module: GrassmannianYangyang.Frozen.Paper.AdmissibleClusters
+provider_target: GrassmannianYangyang.Provider.admissibleClusters
+provider_module: GrassmannianYangyang.Provider.Paper.AdmissibleClusters
+layer: paper
 lean_fingerprint: n1:00000000e9d8de33
 ---
 
@@ -56,6 +59,8 @@ Justification: Now let ν and k be any witnesses of convergence as in the cluste
 
 Specialize `cumulative_invariant` directly. The two cluster results use `MapClusterPt`. Adapt them to strictly increasing subsequences, using [GE-S2-weak](GE-S2-weak.md) for the finite-measure limit passage.
 
+Provider implementation: `GrassmannianYangyang.Provider.admissibleClusters` in `GrassmannianYangyang.Provider.Paper.AdmissibleClusters` follows Steps 1–4 directly on `GrassmannianEquidistribution.weightedProbability` and `GrassmannianYangyang.symmetrizedOrbit`: flow and reversal invariance via `GrassmannianEquidistribution.symmetrizedOrbit_flow`, `GrassmannianEquidistribution.symmetrizedOrbit_reversal`, and `GrassmannianEquidistribution.map_weightedProbability` (Step 1); base-projection weak convergence via `GrassmannianEquidistribution.period_mul_integral_projection` and `ProbabilityMeasure.tendsto_iff_forall_integral_tendsto` (Step 2); subsequence extraction from compact metrizability of `ProbabilityMeasure` via `isCompact_univ.tendsto_subseq` (Step 3); and admissibility of every subsequential weak limit via `GrassmannianYangyang.weakLimitsInvariant` (`GE-S2-weak`) and `tendsto_nhds_unique` (Step 4).
+
 - Import `GrassmannianEquidistribution.cumulative_invariant` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Cumulative.lean:32` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.exists_admissible_cluster` from `formalization/GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Limits.lean:57` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.admissible_of_mapClusterPt` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/WeakLimits.lean:37` at `836d63c`.
@@ -66,3 +71,4 @@ Specialize `cumulative_invariant` directly. The two cluster results use `MapClus
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_c12f887f4da6 | scope: statement | verdict: pass | campaign/reviews/support-first-statement-v1.md
+- 2026-12-14 | reviewer: ctx_a1c95cc38488 | scope: expansion | verdict: pass | campaign/reviews/support-cluster-expansion-v1.md
