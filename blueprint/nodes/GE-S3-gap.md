@@ -34,41 +34,23 @@ See [GE-D2-mode](GE-D2-mode.md), [GE-D1-admissible](GE-D1-admissible.md).
 
 ## Proof
 
-Outline. Use F=1+2p with p the strict positive projection. On compact subintervals of J the kernel and its θ derivative converge uniformly off J. Equality as distributions gives equality almost everywhere for each representative. Fubini and angular continuity give both identities for all angles on one full-measure base set, by a countable exhaustion (paper/sections/03-conjugate-points.tex:22–48).
+Outline. Pass from the given real-angle conditional law to the circle before using the gap estimate (paper/sections/03-conjugate-points.tex:22–48 and overleaf/sections/03-conjugate-points.tex:24–44). Rewrite `Surface.pairing_on_gap`, `angularIntegral_distribution_eq` and `Surface.derivative_pairing_on_gap` for the stated local disintegration.
 
-Reference argument (paper/sections/03-conjugate-points.tex:22–48).
+### Step 1: Remove the entire periodic gap from the conditionals
 
-~~~tex
-Around any such point take a product chart $U\times J$ in this
-smooth locus disjoint from the support. For almost every $x\in U$
-we have $\mu_x(J)=0$. By \eqref{eq:disintegration}, for $0<r<1$
-the angular Abel means of $F$ are
-\[
- 1+2\sum_{k\ge1}r^ka_k(x)e^{ik\theta}
-   =\int\frac{1+r e^{i(\theta-\phi)}}
-              {1-r e^{i(\theta-\phi)}}\,d\mu_x(\phi).
-\]
-The left side tends to $F$ in distributions by rapid decay of
-the test coefficients. On every $J'\Subset J$ the denominator on
-the right stays uniformly away from zero for $\phi\notin J$ as
-$r\uparrow1$. The kernel and its angular derivatives thus converge
-uniformly there. Bounded convergence therefore identifies the limit
-in distributions with the boundary value of the integral on
-$U\times J'$. Both representatives are smooth in the angle for
-almost every $x$. Thus for almost every $x$ the identity and its
-angular derivative hold for every $\theta\in J'$, giving
-\begin{equation}\label{eq:gap}
- \begin{aligned}
- F(x,\theta)&=i\int\cot\!\left(\frac{\theta-\phi}{2}\right)
-                                  d\mu_x(\phi),\\
- V\operatorname{Im} F(x,\theta)
-   &=-\frac12\int\csc^2\!\left(\frac{\theta-\phi}{2}\right)
-                                  d\mu_x(\phi)\le-\frac12 .
- \end{aligned}
-\end{equation}
-~~~
+Justification: Let q:ℝ→ℝ/(2πℤ) be the quotient, G=q(J) open, νₓ=q_*κₓ and rₓ the angular parametrization based at e(x). On U this gives a continuous trivialization by the circle, so W corresponds to U×G. The assumed equality on continuous real tests identifies two finite Borel measures on the compact bundle and hence holds on Borel sets. Apply it to W. Its mass is zero by disjointness from the support and second countability. Thus ∫_U νₓ(G) d(areaProbability)=0, giving νₓ(G)=0 almost everywhere in U. In particular κₓ(J)=0, even if q is many-to-one on J. Normalizing area does not change null sets.
 
-Use GE-S2-disint to discard the null set of basepoints. GE-L2.7 gives the Abel integral and uniform convergence of the kernel and its first angular derivative on every compact subarc of the gap. Pass to the distributional limit and differentiate under the integral.
+### Step 2: Identify the radial representatives
+
+Justification: Use [GE-S2-disint](GE-S2-disint.md) to express the bundle conditional probabilities. On U they agree almost everywhere with (rₓ)_*νₓ by uniqueness: test against a countable dense set of continuous bundle functions multiplied by arbitrary base Borel indicators, then use uniform approximation. Thus all angular moments agree simultaneously. In the recOn witness move the factor two outside each finite sum. This is exactly the series premise of [GE-L2.7](GE-L2.7.md). Its radial density at rₓ(θ) is therefore the νₓ-integral of (1+z)/(1−z) with z=r exp(i(θ−φ)), and the densities converge distributionally to the witness. This equality uses only fiber rotation and is independent of the choice of angular origin.
+
+### Step 3: Take the boundary value on the open gap
+
+Justification: For any compact subset of G, [GE-L2.7](GE-L2.7.md) gives uniform convergence of the kernel and its angular derivative there against φ outside G. The bound passes to every probability integral on the common full-measure base set. Each smooth test compactly supported in W has angular projection compact in G by continuity of the inverse trivialization. Integrate the uniform error against its absolute value and Liouville probability. The resulting limit equals the distribution paired with the test, hence the pairing with F by recOn. Therefore F equals the boundary integral Liouville-almost everywhere on W by local uniqueness of locally integrable representatives. No smoothness of the moving section e in the base is used.
+
+### Step 4: Upgrade to every angle before differentiating
+
+Justification: In this trivialization Liouville probability is normalized area times uniform angular probability since changing the frame rotates each fiber. By Fubini, for almost every x∈U equality holds for almost every angle of G. Both sides are continuous there, the integral locally by separation on compact subarcs. Every nonempty open subarc has positive Haar mass, so equality holds throughout G for that same x. On a smaller neighborhood of each angle the derivative is uniformly bounded off G, justifying differentiation under the integral. At r=1 the kernel is i cot((θ−φ)/2) and the derivative is −i/(2 sin²((θ−φ)/2)). Both are periodic and the possible poles have zero conditional mass. Pull the integrals back to κₓ and use the rotation group law to identify the derivative with the vertical derivative of F. Restriction to K⊆J gives both formulas on one full-measure base set.
 
 ## Lean correspondence
 
