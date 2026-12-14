@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:61-64 · paper/sections/01-introduction.tex:55-59"
 package: main
-statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-base, GE-D1-normal]
+statement_inputs: [GE-D1-metric, GE-D1-flow, GE-D1-orbit, GE-D1-projected, GE-D1-base, GE-D1-normal, GE-D1-sphere]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.extendTests
+lean_module: GrassmannianYangyang.Frozen.Paper.ExtendTests
 ---
 
 # GE-S1-smooth: Smooth tests suffice on the base

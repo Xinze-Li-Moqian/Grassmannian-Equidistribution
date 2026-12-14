@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§1 thm:main (overleaf/sections/01-introduction.tex:28) · overleaf/sections/01-introduction.tex:25-43 · overleaf/sections/02-preliminaries.tex:64-69 · paper/sections/01-introduction.tex:47-49"
 package: main
-statement_inputs: [GE-D1-curve, GE-D1-orbit, GE-D1-flow, GE-D1-base]
+statement_inputs: [GE-D1-curve, GE-D1-orbit, GE-D1-flow, GE-D1-base, GE-D1-metric, GE-D1-sphere]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.closedGeodesicOrbits
+lean_module: GrassmannianYangyang.Frozen.Paper.ClosedGeodesicOrbits
 ---
 
 # GE-S1-curves: Marked orbit and curve correspondence
