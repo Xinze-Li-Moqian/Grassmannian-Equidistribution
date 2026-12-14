@@ -2538,7 +2538,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville": {
-   "commit": null,
+   "commit": "98caa4ab46b21ea924e5819d601ec01ad6220ffa",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Circle",
     "GrassmannianEquidistribution.MeasureTheory.Measure.Mixture",
@@ -2549,8 +2549,8 @@
    "holder": "Lead 6",
    "id": "MIG-186",
    "lines": 83,
-   "since": "2026-12-14T17:11:30+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:11:50+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Measures.Orbital": {
    "commit": "23f215ca36f9954ffedda9f82260dbc64d3b3e10",
