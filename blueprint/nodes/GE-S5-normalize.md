@@ -99,3 +99,4 @@ Frozen declaration `GrassmannianYangyang.normalizeWeightedOrbits` in `Grassmanni
 - 2026-12-13 | reviewer: ctx_04c5ad818c23 | scope: statement | verdict: pass | campaign/reviews/selection-normalize-statement-v1.md
 - 2026-12-13 | reviewer: ctx_ae3be21d5d2a | scope: expansion | verdict: pass | campaign/reviews/selection-expansion-v2.md
 - 2026-12-13 | reviewer: ctx_805befdbf969 | scope: acceptance | verdict: fail | campaign/reviews/selection-acceptance-v1.md
+- 2026-12-14 | reviewer: ctx_e6230009b995 | scope: acceptance | verdict: pass | campaign/reviews/selection-normalize-acceptance-v2.md
