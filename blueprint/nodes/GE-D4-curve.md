@@ -64,3 +64,4 @@ end
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_e5459aab2bb6 | scope: statement | verdict: pass | campaign/reviews/currents-closed-curve-statement-v1.md
