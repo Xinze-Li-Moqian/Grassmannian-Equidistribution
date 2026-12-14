@@ -1,7 +1,7 @@
 ---
 id: GE-S4-fatou
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:316-323"
 package: angular
 statement_inputs: [GE-D1-flow, GE-D4-push, GE-D1-area, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-reverse, GE-D1-region, GE-D4-chi]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.crossingFatou
 lean_module: GrassmannianYangyang.Frozen.Paper.CrossingFatou
+lean_fingerprint: n1:0000000045db94d3
 ---
 
 # GE-S4-fatou: Fatou and independent time shifts
