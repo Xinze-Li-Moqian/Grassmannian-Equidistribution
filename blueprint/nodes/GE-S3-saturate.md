@@ -1,7 +1,7 @@
 ---
 id: GE-S3-saturate
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:168-174"
 package: analytic
 statement_inputs: [GE-D2-KS, GE-D2-wave, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-orbit, GE-D1-liouville, GE-D2-mode]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.saturation
 lean_module: GrassmannianYangyang.Frozen.Paper.Saturation
+lean_fingerprint: n1:000000007a321d88
 ---
 
 # GE-S3-saturate: Constancy on weak manifolds
