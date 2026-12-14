@@ -67,7 +67,7 @@ For an oriented surface, the provider supplies the exact invariant-set ergodicit
 
 Without an orientation, the connected orientation cover carries a canonical one. The covering doubles Euler characteristic, using the finite-fibre Euler formula after lifting the target to the cover's universe. The pullback scalar-curvature identity preserves the curvature inequality at each point. The final implication of `GrassmannianYangyang.orientationDoubleCover` descends uniqueness for the cover metric.
 
-The provider applies the line-projection conclusion of `GrassmannianYangyang.projectUnique` to the original sequence and base limit. This is the fixed-metric projection step corresponding to `GrassmannianEquidistribution.projectedEquidistributed_of_unique_admissible`.
+The provider applies the line-projection conclusion of `GrassmannianYangyang.projectUnique` to the original sequence and base limit. This is the fixed-metric projection step developed in the original library at formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/Equidistribution.lean:27–40.
 
 ## Open issues
 
