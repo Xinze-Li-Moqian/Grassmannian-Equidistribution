@@ -3511,5 +3511,322 @@
     ],
     "distance": "bridge needed",
     "gap": "Combine the strict zeroth mode, first integral and density bound with the projection input for odd modes."
+  },
+  {
+    "node": "GE-C3.2",
+    "package": "support",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.corollary32",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Proof.lean",
+        "line": 59,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.negative",
+        "file": "formalization/ExternalInputs/SupportApplications.lean",
+        "line": 45,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSingularSupport",
+        "node": "GE-T2.8"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      },
+      {
+        "declaration": "ExternalInputs.morseIndex",
+        "node": "GE-X-morseIndex"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Recast absence of the no-conjugate property and retain the witnessing marked orbit of the sequence."
+  },
+  {
+    "node": "GE-L3.1",
+    "package": "support",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.lemma31",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Proof.lean",
+        "line": 36,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.support",
+        "file": "formalization/ExternalInputs/SupportApplications.lean",
+        "line": 33,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSingularSupport",
+        "node": "GE-T2.8"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      },
+      {
+        "declaration": "ExternalInputs.morseIndex",
+        "node": "GE-X-morseIndex"
+      }
+    ],
+    "distance": "identical",
+    "gap": "The conjugate-direction inclusion is exactly the pointwise strict theorem with its named inputs supplied."
+  },
+  {
+    "node": "GE-S3-J",
+    "package": "support",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Surface.jacobi_on_regular_locus",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/StrongTransport.lean",
+        "line": 78,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.lemma31_oriented",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Oriented.lean",
+        "line": 38,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.support_oriented",
+        "file": "formalization/ExternalInputs/FourierApplications.lean",
+        "line": 56,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSingularSupport",
+        "node": "GE-T2.8"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      },
+      {
+        "declaration": "ExternalInputs.morseIndex",
+        "node": "GE-X-morseIndex"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Extract the positive scalar Jacobi solution and contradiction from the oriented support proof."
+  },
+  {
+    "node": "GE-S3-cluster",
+    "package": "support",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.cumulative_invariant",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Cumulative.lean",
+        "line": 32,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.exists_admissible_cluster",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Limits.lean",
+        "line": 57,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.admissible_of_mapClusterPt",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_3/WeakLimits.lean",
+        "line": 37,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Use compactness for existence, and turn each convergent subsequence into a cluster point."
+  },
+  {
+    "node": "GE-S3-cover",
+    "package": "support",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.conjugateDirection",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Index.lean",
+        "line": 43,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.OrientationLift.map_admissible",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_2/Proof.lean",
+        "line": 66,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Partial",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.morseIndex",
+        "node": "GE-X-morseIndex"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Conjugacy is transported through the index criterion. Add the closed-support inclusion from continuity and pushforward."
+  },
+  {
+    "node": "GE-S3-gap",
+    "package": "support",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.Surface.pairing_on_gap",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_7/Pairing.lean",
+        "line": 99,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.angularIntegral_distribution_eq",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/BoundaryValue.lean",
+        "line": 104,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Surface.derivative_pairing_on_gap",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/FiberIntegration.lean",
+        "line": 76,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Convert the gap pairing and derivative identities into almost-everywhere slices, then use angular continuity for all angles."
+  },
+  {
+    "node": "GE-S3-hit",
+    "package": "support",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.orbit_hits_open_of_cluster_support",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Corollary_3_2/Limits.lean",
+        "line": 30,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "The abstract open-set hitting lemma suffices once openness and reversal stability are given. Deriving those properties uses Morse index."
+  },
+  {
+    "node": "GE-S3-regular",
+    "package": "support",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.admissible_regular",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/RegularLocus.lean",
+        "line": 34,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.support_flow_iff",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Disintegration/Proof.lean",
+        "line": 78,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.admissible_regular",
+        "file": "formalization/ExternalInputs/FourierApplications.lean",
+        "line": 43,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.blpExpansion",
+        "node": "GE-X-blpExpansion"
+      },
+      {
+        "declaration": "ExternalInputs.blpSingularSupport",
+        "node": "GE-T2.8"
+      },
+      {
+        "declaration": "ExternalInputs.blpSmoothProjection",
+        "node": "GE-X-blpSmoothProjection"
+      },
+      {
+        "declaration": "ExternalInputs.blpSzego",
+        "node": "GE-X-blpSzego"
+      },
+      {
+        "declaration": "ExternalInputs.liouville",
+        "node": "GE-X-liouville"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Choose the regular representative on the full orbit and use invariance of the support complement."
+  },
+  {
+    "node": "GE-S3-sign",
+    "package": "support",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.vertical_im_le_on_gap",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Vertical.lean",
+        "line": 76,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.im_herglotz_derivative_le",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/GapDerivative.lean",
+        "line": 95,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Transfer the chart bound from the kernel derivative to the smooth representative in each gap."
   }
 ]
