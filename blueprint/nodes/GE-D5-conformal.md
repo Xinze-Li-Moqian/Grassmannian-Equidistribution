@@ -36,7 +36,19 @@ See [GE-D1-metric](GE-D1-metric.md).
 
 ## Proof
 
-Outline. Definition only. Check the stated convention and its consumer operations before freezing.
+Outline. Unfold the family in paper/sections/05-selection.tex:105–114 and distinguish its metric and length factors. The small-ball restriction in lines 143–146 is a consequence of continuity at zero.
+
+### Step 1: Evaluate the defining rescaling
+
+Justification: For the given nonempty finite family, $u_t=∑_i t_i f_i$ is a smooth real function by finite addition and scalar multiplication. The frozen definition is exactly GrassmannianEquidistribution.SmoothMetric.conformal applied to $g,u_t$. It rescales by the strictly positive smooth function $x↦\exp(2u_t(x))$, preserving symmetry and positive definiteness. Thus $g_t(v,w)=\exp(2u_t(x))g(v,w)$ in every fiber, including $g_0=g$.
+
+### Step 2: Check the length and area conventions
+
+Justification: Taking the nonnegative square root on the diagonal gives $|v|_{g_t}=\exp(u_t(x))|v|_g$, also for zero velocity. Apply this to the velocity of a fixed curve to obtain the arclength factor. In dimension two the metric determinant scales by $\exp(4u_t)$, hence the area density scales by $\exp(2u_t)$ independently of orientation. In particular integration of the length factor against the fixed base area uses just $\exp(u_t)$.
+
+### Step 3: Restrict parameters when the initial metric lies in the open locus
+
+Justification: In any chart the coefficient functions are jointly smooth in the parameter and position. On a compact parameter neighborhood times a compact chart test set, each fixed spatial derivative is uniformly continuous. This gives continuity in every smooth metric seminorm. If $g∈O$, the preimage of $O$ is therefore an open neighborhood of zero. Take a positive radius with open ball contained in this preimage and halve the radius for the closed ball. The definition itself is valid for all parameters.
 
 ## Lean correspondence
 
