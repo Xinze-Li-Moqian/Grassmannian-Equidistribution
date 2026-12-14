@@ -279,3 +279,16 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
   e2582c8e8) and are unparked; intake freezes them and notifies Lead 7. GE-C1.2 += GE-S3-baire (268197b76). PENDING: reply to msg_1a1cb566335c when
   Lead 7 claims its first node.
 - msg_30c424f9aa60 WITHDRAWN by msg_40c52104c054; brief reverted. External nodes stay cited stubs.
+
+## 2026-12-14 ~16:00 UTC
+- Accepted since last entry: GE-S3-descend, GE-S5-current, GE-T1.3, GE-S5-uniform, GE-S5-log, GE-S6-C, GE-P4.3, GE-D5-conformal, GE-S1-approx.
+  Formalized by my links: GE-S1-even, -frame, -pullback, -approx, GE-S6-convex, GE-S6-lift.
+- Skill node_authors fix landed (msg_9cca285db95f); reuse-map is non_authoring_evidence (be4f18d66). Claude reviews use account 7ed83c70.
+- msg_dcc7df5e2ca3: one node at a time, whole-blueprint next-node (lead briefs d3e0bb983). Skip external nodes and the smooth-return route.
+  Claim-pruning skill fix is pending; leads use claimant-keyed claims.
+- Seven new cited nodes (GE-X-GR-model/strip/countable/spec, BLP-genusZero, RHW, Han): owner citation check
+  (campaign/reviews/owner-citation-check-v1.md), Lean statement reviews, all frozen. Edges at 3c449d7d5.
+- All 27 statements are frozen; the Statement lead is idle (do not release without the owner).
+- HOLD: GE-S6-quotient until expansion review ctx_79358268f7cd passes. inject, nonpositive, null and spec are released.
+- Load pause: Leads 4 and 5 are paused until load15 < 8. Review cap 2 at load15 > 12 (saturated); acceptance reviews come first, and I launch
+  no expansion reviews until the acceptance queue drains. Lead 7 holds GE-S1-pullback awaiting an acceptance slot (Claude).
