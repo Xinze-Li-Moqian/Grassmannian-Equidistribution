@@ -34,18 +34,19 @@ See [GE-D1-metric](GE-D1-metric.md), [GE-D1-flow](GE-D1-flow.md), [GE-D1-orbit](
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:74–81).
+Outline. Follow paper/sections/03-conjugate-points.tex:68–81. Rewrite `GrassmannianEquidistribution.corollary32` and adapt `ExternalInputs.negative` to the explicit subsequence witness and the given marked sequence.
 
-~~~tex
-Otherwise the length-weighted averages of the probabilities
-\eqref{eq:orbital} are supported on the closed set of directions
-without conjugate points. A weak subsequential limit has the same
-support restriction. It is invariant under the flow and reversal
-and projects to normalized area, contradicting Lemma~\ref{lem:support}
-since $g\in\mathcal C$.
-~~~
+### Step 1: Choose a direction and a cluster
 
-Use [GE-L3.1](GE-L3.1.md), [GE-S3-cluster](GE-S3-cluster.md), [GE-S3-hit](GE-S3-hit.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:74-81.
+Justification: Unfold NoConjugatePoints as the universal assertion that every unit direction has a complete geodesic without conjugate points. Its negation supplies z whose complete projected orbit has conjugate points. Apply [GE-S3-cluster](GE-S3-cluster.md) to the base-equidistribution hypothesis for γ. Choose μ and its strictly increasing subsequence witnessing convergence of the symmetrized period-weighted averages, then use the universal clause of that result on this same witness to get μ∈P_g.
+
+### Step 2: Locate z in the limiting support
+
+Justification: Apply [GE-L3.1](GE-L3.1.md) at g to μ with this admissibility proof. Since z belongs to its conjugate-direction set, z∈supp μ. Pair this membership with the conjugate-points witness from Step 1.
+
+### Step 3: Return an index of the original sequence
+
+Justification: Apply [GE-S3-hit](GE-S3-hit.md) to γ, μ, the cluster witness and the support witness. The averages coincide term for term, including the range through n and the original marked periods. The resulting index j refers to γ itself, with conjugate points on the whole real-time geodesic from γ(j).point. This is exactly the desired existential claim.
 
 ## Lean correspondence
 
