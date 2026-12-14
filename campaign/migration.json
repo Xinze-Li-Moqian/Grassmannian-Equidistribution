@@ -1848,11 +1848,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Motion"
    ],
    "depth": 12,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-235",
    "lines": 77,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:20:29+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Polar": {
    "commit": "002fef1b4ab26994c64dacd252cf2d8f6d22c49c",
@@ -2336,7 +2336,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Fourier.Projection": {
-   "commit": null,
+   "commit": "094a593620ef062bbb3364f9898541c49edb6f94",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Fourier.Functional"
    ],
@@ -2344,8 +2344,8 @@
    "holder": "Statement lead",
    "id": "MIG-233",
    "lines": 87,
-   "since": "2026-12-14T17:20:12+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:20:37+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Fourier.Tests": {
    "commit": "a9400760c645f89a90b8ccfc86a7881b0d65e0df",
