@@ -34,9 +34,19 @@ See [GE-D1-metric](GE-D1-metric.md), [GE-D1-flow](GE-D1-flow.md), [GE-D1-orbit](
 
 ## Proof
 
-Outline. Approximate f within ε in supremum norm by a smooth function. The integral error is at most ε for each probability including the limit. Take the limsup then let ε tend to zero.
+Outline. Use paper/sections/01-introduction.tex:55–59. Rewrite `GrassmannianEquidistribution.baseEquidistributed_of_smooth_tests` with the geodesic flow, footpoint projection and normalized area. Reversal fixes the footpoint, so the projected average in that argument equals the given time average. The estimates below apply directly to its interval integrals.
 
-The source argument is located at paper/sections/01-introduction.tex:55-59.
+### Step 1: Bound every averaging functional by the uniform norm
+
+Justification: Let Aₙ(f) denote the displayed quotient and Dₙ the sum of the marked periods for j=0,…,n. This finite index set contains zero and each period is positive, so Dₙ>0. For continuous real f and h all orbit integrals exist by continuity. If |f−h|≤δ everywhere, the difference of the jth integrals has absolute value at most δTⱼ. Sum and divide by Dₙ to get |Aₙ(f)−Aₙ(h)|≤δ for every n. The normalized area integrals differ by at most δ as well since that measure has mass one.
+
+### Step 2: Choose one smooth test independent of n
+
+Justification: Fix a continuous real f and ε>0. Around each x take an open neighborhood where |f(y)−f(x)|<ε/3. Choose a finite subcover by compactness and a subordinate smooth partition of unity on the smooth surface. The sum of the partition functions multiplied by the corresponding center values is a smooth real h. At each y the contributing weights are nonnegative and sum to one, so |h(y)−f(y)|≤ε/3.
+
+### Step 3: Pass to all continuous tests
+
+Justification: Apply the hypothesis to this h and its smoothness proof. Eventually Aₙ(h) differs from the normalized area integral of h by less than ε/3. The two estimates in Step 1 and the triangle inequality make the corresponding discrepancy for f strictly less than ε. This gives convergence for each continuous test on the original sequence, exactly ProjectedEquidistributed.
 
 ## Lean correspondence
 
