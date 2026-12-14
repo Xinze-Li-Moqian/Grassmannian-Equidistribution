@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.nearbyHyperbolic
 lean_module: GrassmannianYangyang.Frozen.Paper.NearbyHyperbolic
+provider_target: GrassmannianYangyang.Provider.nearbyHyperbolic
+provider_module: GrassmannianYangyang.Provider.Paper.NearbyHyperbolic
+layer: paper
 lean_fingerprint: n1:000000005d4b43e4
 ---
 
