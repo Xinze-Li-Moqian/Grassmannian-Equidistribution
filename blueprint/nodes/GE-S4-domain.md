@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.intersectionFundamentalDomain
 lean_module: GrassmannianYangyang.Frozen.Paper.IntersectionFundamentalDomain
+provider_target: GrassmannianYangyang.Provider.intersectionFundamentalDomain
+provider_module: GrassmannianYangyang.Provider.Paper.IntersectionFundamentalDomain
+layer: paper
 lean_fingerprint: n1:00000000936a4c3f
 ---
 
@@ -54,7 +57,7 @@ Justification: All auxiliary lines meeting the compact set of Step 2 have endpoi
 
 ## Lean correspondence
 
-The candidate asserts a Borel transversal exists for the frozen ordered linked-pair action in one auxiliary disk. For every current pair and any two transversals it gives finiteness in the extended nonnegative range and equality of the two product masses.
+`GrassmannianYangyang.Provider.intersectionFundamentalDomain` constructs the crossing directly from the unordered endpoint coefficients in Klein coordinates. The boundary distance ratio identifies the chord condition and is preserved by the supplied disk isometries, giving deck equivariance in Poincaré coordinates. The provider pulls back a Borel section of the universal cover obtained from finitely many relatively compact injective sheets. For the product measure restricted to linked pairs, countability and freeness make each transversal a fundamental domain in Mathlib's sense, so all transversals have equal mass. The compact incidence space of boundary pairs whose chords meet the compact crossing set gives the finite product bound.
 
 ## Open issues
 
