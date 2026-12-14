@@ -1,7 +1,7 @@
 ---
 id: GE-S3-realize
 kind: step
-status: statement-frozen
+status: formalized
 source: "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:167-170 · paper/sections/02-preliminaries.tex:106-134"
 package: analytic
 statement_inputs: [GE-D1-admissible, GE-D2-wave, GE-D2-mode, GE-D2-index, GE-D1-metric, GE-D1-sphere, GE-D1-liouville, GE-D1-base, GE-D1-flow, GE-D1-area]

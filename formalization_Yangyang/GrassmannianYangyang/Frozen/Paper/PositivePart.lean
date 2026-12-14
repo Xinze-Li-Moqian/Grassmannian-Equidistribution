@@ -13,6 +13,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Area
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
 public import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart
+import GrassmannianYangyang.Provider.Paper.PositivePart
 
 @[expose] public noncomputable section
 
@@ -72,6 +73,7 @@ theorem positivePart (μ : ProbabilityMeasure S) (h : μ ∈ admissible g) :
               (d.chart L (geodesicFlow g t z)) (L (0,1))⟫
     ∃ u : D, Part μ u ∧ Expansion u (some 1) ∧ Pos u ∧
     ∀ (z : S) (b : ℝ → ℝ), ContDiff ℝ ∞ b → HasCompactSupport b → normalIndex g z b < 0 →
-      ∃ (V : Set S) (f : S → ℂ), IsOpen V ∧ z ∈ V ∧ RegularOn u V f := by sorry
+      ∃ (V : Set S) (f : S → ℂ), IsOpen V ∧ z ∈ V ∧ RegularOn u V f :=
+  Provider.positivePart g o ha μ h
 
 end GrassmannianYangyang
