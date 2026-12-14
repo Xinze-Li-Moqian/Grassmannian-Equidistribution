@@ -1,7 +1,7 @@
 ---
 id: GE-S6-empty
 kind: step
-status: sketched
+status: formalized
 source: "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · overleaf/sections/06-conclusion.tex:3-3 · paper/sections/06-conclusion.tex:3-16"
 package: conclusion
 statement_inputs: [GE-D4-chi, GE-D1-region, GE-D1-metric]

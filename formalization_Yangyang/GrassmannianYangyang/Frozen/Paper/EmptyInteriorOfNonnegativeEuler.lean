@@ -3,6 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Geometry.SurfaceEuler
 public import GrassmannianYangyang.Frozen.Geometry.NoConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+import GrassmannianYangyang.Provider.Paper.EmptyInteriorOfNonnegativeEuler
 
 @[expose] public noncomputable section
 
@@ -21,6 +22,7 @@ theorem emptyInteriorOfNonnegativeEuler
     [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
     [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
     (hχ : 0 ≤ surfaceEuler B M) :
-    interior {g : SmoothMetric B M | NoConjugatePoints g} = ∅ := by sorry
+    interior {g : SmoothMetric B M | NoConjugatePoints g} = ∅ :=
+  Provider.emptyInteriorOfNonnegativeEuler hχ
 
 end GrassmannianYangyang
