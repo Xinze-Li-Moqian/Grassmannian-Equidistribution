@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: research
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.endpointCurrentContinuity
+lean_module: GrassmannianYangyang.Frozen.Paper.EndpointCurrentContinuity
 ---
 
 # GE-L4.1: Lemma 4.1 · Continuity of the endpoint current
@@ -76,7 +78,7 @@ Use [GE-S2-weak](GE-S2-weak.md), [GE-S2-cont](GE-S2-cont.md), [GE-S4-test](GE-S4
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate uses finite measures on the varying unit spheres and weak convergence after the frozen radial identifications to the limit sphere. Flow and reversal invariance are premises for the sequence and conclusions for the limit. The first convergence clause compares representatives of the frozen endpoint graph in a single auxiliary disk using its vague topology. The second compares representatives of the frozen unnormalized Liouville current graph.
 
 ## Open issues
 

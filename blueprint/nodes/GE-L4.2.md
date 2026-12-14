@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.currentLengthBound
+lean_module: GrassmannianYangyang.Frozen.Paper.CurrentLengthBound
 ---
 
 # GE-L4.2: Lemma 4.2 · Length comparison
@@ -67,7 +69,7 @@ Use [GE-S4-count](GE-S4-count.md) for this implication. The detailed argument is
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate applies the frozen real-valued length in the target metric to the source Liouville current, using one auxiliary disk and its induced action throughout. It integrates the norm in the target metric of a source unit vector against the unnormalized source measure. For a conformal change it uses the exponential of the log length scale against the source Riemannian area.
 
 ## Open issues
 
