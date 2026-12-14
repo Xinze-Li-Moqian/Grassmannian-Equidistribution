@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.derivativeSign
 lean_module: GrassmannianYangyang.Frozen.Paper.DerivativeSign
+provider_target: GrassmannianYangyang.Provider.derivativeSign
+provider_module: GrassmannianYangyang.Provider.Paper.DerivativeSign
+layer: paper
 lean_fingerprint: n1:00000000a520be06
 ---
 
@@ -61,3 +64,4 @@ Adapt the circle integral comparison and the fixed-angle continuity argument to 
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_ea8b13a4ec25 | scope: statement | verdict: pass | campaign/reviews/support-gap-statement-v1.md
+- 2026-12-14 | reviewer: ctx_1656ba615c7b | scope: expansion | verdict: pass | campaign/reviews/support-sign-expansion-v1.md
