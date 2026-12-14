@@ -11,6 +11,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Area
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
 public import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart
+import GrassmannianYangyang.Provider.Paper.Cone
 
 @[expose] public noncomputable section
 
@@ -64,6 +65,7 @@ theorem cone (u : D) :
           (∀ j : ℕ, j ≤ 2 → ∀ x : E, x ∈ K → ‖iteratedFDeriv ℝ j f x‖ ≤ b) →
           ∃ ψ : 𝓓(Ω c, ℂ), (∀ x : E, ψ x = χ n x * f x) ∧ ‖v.complexPairing ψ‖ ≤ C*b) ∧
         ∀ ξ : E, ⟪ξ,L (0,1)⟫ ≤ -δ*‖ξ‖ →
-          ‖cutoffFourier v (χ n) ξ‖ ≤ C*(C*n)^n / (1+‖ξ‖)^n := by sorry
+          ‖cutoffFourier v (χ n) ξ‖ ≤ C*(C*n)^n / (1+‖ξ‖)^n :=
+  Provider.cone g o ha u
 
 end GrassmannianYangyang
