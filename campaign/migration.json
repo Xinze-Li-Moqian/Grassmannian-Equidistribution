@@ -2615,7 +2615,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.External.Liouville": {
-   "commit": null,
+   "commit": "47a4e9287ad08103fd6b56baab9b243bd0f44b10",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.Oriented",
     "GrassmannianEquidistribution.Paper.Definitions.Measures.Liouville"
@@ -2624,8 +2624,8 @@
    "holder": "Statement lead",
    "id": "MIG-199",
    "lines": 85,
-   "since": "2026-12-14T17:13:40+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:14:02+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.External.MorseIndex": {
    "commit": null,
@@ -2634,11 +2634,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.Index"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-200",
    "lines": 62,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:14:02+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.External.SymplecticReturn": {
    "commit": null,
