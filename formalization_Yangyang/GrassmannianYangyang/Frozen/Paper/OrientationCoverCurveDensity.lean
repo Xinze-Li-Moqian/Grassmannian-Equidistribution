@@ -8,6 +8,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.OrientationCoverCurveDensity
 
 public noncomputable section
 
@@ -77,6 +78,6 @@ theorem orientationCoverCurveDensity
               (∀ n : ℕ, (closedCurveCurrent h o boundary).1 (j (γ n)) (down n)) ∧
               (∀ n : ℕ, down n = up n + (up n).map (action b)) ∧
               Tendsto (fun n ↦ ENNReal.ofReal (w n / 2) • down n) atTop (𝓝 α.val) :=
-  by sorry
+  Provider.orientationCoverCurveDensity h x
 
 end GrassmannianYangyang
