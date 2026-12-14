@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.primitiveSymmetrization
 lean_module: GrassmannianYangyang.Frozen.Paper.PrimitiveSymmetrization
 lean_fingerprint: n1:00000000276f15fe
+layer: paper
+provider_target: GrassmannianYangyang.Provider.primitiveSymmetrization
+provider_module: GrassmannianYangyang.Provider.Paper.PrimitiveSymmetrization
 ---
 
 # GE-S5-primitive: Symmetrization and primitive representatives
@@ -58,10 +61,12 @@ The closed set $π^{-1}C$ has zero Liouville mass by the normalized area margina
 
 ## Lean correspondence
 
-Partial. The cited declarations cover ingredients only.
-
-- Adapt `GrassmannianEquidistribution.SmoothMetric.orbit_of_trace_subset` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Orbit.lean:70` at `2341bde`.
-- Adapt `GrassmannianEquidistribution.integral_symmetrizedOrbit` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Orbital.lean:75` at `836d63c`.
+- Provider module: `GrassmannianYangyang.Provider.Paper.PrimitiveSymmetrization`
+- Provider declaration: `GrassmannianYangyang.Provider.primitiveSymmetrization` (exact signature match for `GrassmannianYangyang.primitiveSymmetrization` in `GrassmannianYangyang.Frozen.Paper.PrimitiveSymmetrization`; unconditional, zero `sorry`)
+- Step 1: `intervalIntegral_nat_mul_period`, `orbitProbability_eq_primitive` (via `GrassmannianEquidistribution.integral_orbitProbability` and `MeasureTheory.FiniteMeasure.ext_of_forall_integral_eq`)
+- Step 2: `orbitProbability_vadd`, `orbitProbability_eq_of_mem_orbit`, `reverseMarkedOrbit`, `orbitProbability_reverseMarkedOrbit`, `symmetrizedOrbit_eq_of_mem_orbit_or_reverse`
+- Step 3: `area_baseTrace_eq_zero` (via `TauCeti.IsNullSet.image_of_mdifferentiableOn` and `TauCeti.IsNullSet.riemannianVolume_eq_zero`), `mutuallySingular_symmetrizedOrbit_liouville` (via `GrassmannianEquidistribution.SmoothMetric.liouville_base` and `GrassmannianEquidistribution.symmetrizedOrbit_map`)
+- Prior ingredients: uses `GrassmannianEquidistribution.integral_orbitProbability` and `GrassmannianEquidistribution.symmetrizedOrbit_map` from `GrassmannianPorted.Paper.Definitions.Measures.Orbital`.
 
 ## Open issues
 
