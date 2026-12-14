@@ -186,11 +186,11 @@
     "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.CutoffTest"
    ],
    "depth": 2,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-095",
    "lines": 122,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:52:13+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Distribution.WaveFrontSet.Analytic.BoundedFamily": {
    "commit": null,
@@ -2553,7 +2553,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Measures.Orbital": {
-   "commit": null,
+   "commit": "23f215ca36f9954ffedda9f82260dbc64d3b3e10",
    "deps": [
     "GrassmannianEquidistribution.MeasureTheory.Measure.WeightedProbability"
    ],
@@ -2561,8 +2561,8 @@
    "holder": "Lead 6",
    "id": "MIG-093",
    "lines": 95,
-   "since": "2026-12-14T16:51:59+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:52:15+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Measures.Projected": {
    "commit": null,
