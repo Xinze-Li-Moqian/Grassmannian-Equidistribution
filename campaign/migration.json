@@ -2045,7 +2045,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Reversal": {
-   "commit": null,
+   "commit": "135b4a10102038ddadb6c594a839a9bd61b1afaa",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.UnitTangent.Compact"
    ],
@@ -2053,8 +2053,8 @@
    "holder": "Statement lead",
    "id": "MIG-115",
    "lines": 75,
-   "since": "2026-12-14T16:55:46+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:56:12+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.TangentLocalInverse": {
    "commit": "f0fbdc77debe51e85f47ca72f86e09caa3001f8f",
@@ -2941,11 +2941,11 @@
     "GrassmannianEquidistribution.MeasureTheory.Measure.TwoSheeted"
    ],
    "depth": 2,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-117",
    "lines": 49,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:56:03+00:00",
+   "state": "taken"
   }
  }
 }
