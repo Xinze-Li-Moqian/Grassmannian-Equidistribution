@@ -34,38 +34,23 @@ See [GE-D2-mode](GE-D2-mode.md), [GE-D1-liouville](GE-D1-liouville.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/02-preliminaries.tex:112–137).
+Outline. Construct the positive sum on bilinear tests, reconstruct the real part, and check transport mode by mode (overleaf/sections/02-preliminaries.tex:205–220 and paper/sections/02-preliminaries.tex:118–134). Adapt `Surface.negative_first_zero` and `Surface.IsSzego.reconstruct`. Replace the extra commutator premise of `SmoothMetric.positive_modes` and `ExternalInputs.positive_modes` by the transport recurrence.
 
-~~~tex
-The conditional measures are probabilities almost everywhere.
-Regard $\mu$ as a scalar distribution relative to the invariant
-density $m_g$. Thus $X\mu=0$ and its $k$th mode is locally
-$\mu_k=a_k(x)e^{ik\theta}$. A change of frame changes the coefficient
-by the phase compensating the change of angle. We have
-$|a_k|\le1$, $\mu_0=1$, and $\mu_k=0$ for odd $k$ by reversal.
-The positive modes of $\mu-m_g$ define the distribution
-\begin{equation}\label{eq:positive-modes}
- u=\sum_{k\ge1}a_k(x)e^{ik\theta}
-   =\sum_{j\ge1}a_{2j}(x)e^{2ij\theta},
-\end{equation}
-since the Fourier coefficients of a smooth test decay rapidly.
-For modes $k\ge2$ the equations for $Xu$ are those for $X\mu$.
-At the two endpoints they read
-\[
- (Xu)_1=\eta_-\mu_2=-\eta_+\mu_0=-\eta_+1=0,
- \qquad (Xu)_0=\eta_-\mu_1=0 .
-\]
-All negative modes vanish as well. Thus $Xu=0$, and
-\begin{equation}\label{eq:herglotz}
- F=1+2u
-\end{equation}
-is invariant. This positive-frequency construction also appears in
-Han \cite[Section~2.3]{Han}. The Herglotz integral for $F$ will turn
-a gap in the support of $\mu$ into a sign condition on the angular
-derivative of $\operatorname{Im} F$.
-~~~
+### Step 1: The positive series defines a continuous distribution
 
-Follow Overleaf §2 lines 210–219. Reality gives $u_{-1}=0$ and $2u=F+\bar F$. By GE-S2-Fourier the constant mode of $F$ differentiates to zero and $F_1=0$, so $XF$ has only strictly positive modes. Its conjugate has only strictly negative modes. Their sum is zero by invariance, hence both vanish by uniqueness of the expansion.
+Justification: Write Pⱼ for the smooth degree-j projection from [GE-X-blpSmoothProjection](GE-X-blpSmoothProjection.md). Then uₖ(f)=u(P₋ₖ f). For any smooth test f, integrating by parts three times in the rotation variable gives k²P₋ₖ f→0 in the smooth test topology. Indeed, differentiate f(Rₜz) in any fixed compact chart to any fixed order first. On the circle times that compact set, finitely many target charts control the resulting derivatives and three further t-derivatives. There are no endpoint terms. The same estimates hold uniformly for any test-null sequence fₙ, since its derivatives are bounded on each of these finitely many compact sets. Consequently sup over n,k≥1 of k²|u(P₋ₖ fₙ)| is finite. Otherwise take a diverging subsequence of values. For bounded k use a fixed k and continuity, and for k→∞ use test-nullity of k²P₋ₖ fₙ along that subsequence. The same reasoning applies to a single fixed f. Thus F(f)=m_g(f)+2∑ₖ₌₁^∞uₖ(f) converges absolutely and tends to zero on test-null sequences by the summable k⁻² majorant. Linearity is termwise. This proves the required partial-sum limit.
+
+### Step 2: Reality reconstructs the missing half
+
+Justification: Conjugate a distribution by ū(f)=conj(u(conj f)). Conjugation reverses projected degrees, so ūₖ in the sense of the conjugate of uₖ equals u₋ₖ and u₋₁=0. Orthogonality PᵢPⱼ=0 for i≠j and idempotence give F₀=m_g, Fₖ=2uₖ for k>0 and zero for k<0. Here m_g is rotation invariant by its Haar-fibre definition. In particular F₁=0. [GE-X-blpExpansion](GE-X-blpExpansion.md) applied to u gives (F+F̄)/2=u on every test, since u₀=m_g.
+
+### Step 3: The constant distribution contributes no ladder term
+
+Justification: By [GE-X-liouville](GE-X-liouville.md) the integral of f∘φₜ is constant. Differentiate under the integral on the compact bundle to obtain m_g(Xf)=0. Use [GE-S2-Fourier](GE-S2-Fourier.md) for m_g at degrees 1 and −1. Its only mode is degree zero, so the two equations separately give m_g(η₊f)=m_g(η₋f)=0.
+
+### Step 4: All transport equations for F vanish
+
+Justification: Use the test form of [GE-S2-Fourier](GE-S2-Fourier.md). At output degree k≥2 the two neighboring modes are twice those of u and their sum vanishes by weak invariance. At k=1 the term from degree 2 vanishes by the equation for u and Step 3. The degree-zero contribution vanishes separately. At k=0 both neighbors vanish. At k=−1 only the constant could contribute and Step 3 kills it. Lower degrees have zero neighbors. The converse direction of [GE-S2-Fourier](GE-S2-Fourier.md) now gives weak invariance of F.
 
 ## Lean correspondence
 
