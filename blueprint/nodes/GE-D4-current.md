@@ -1,7 +1,7 @@
 ---
 id: GE-D4-current
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:3-8 · paper/sections/04-currents.tex:9-13"
 package: currents
 statement_inputs: [GE-D4-chi]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.geodesicCurrents
 lean_module: GrassmannianYangyang.Frozen.Paper.GeodesicCurrent
+lean_fingerprint: n1:00000000b39408f3:000000005cf8f95c
 ---
 
 # GE-D4-current: Current and vague topology
