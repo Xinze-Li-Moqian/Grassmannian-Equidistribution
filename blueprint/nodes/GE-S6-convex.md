@@ -1,7 +1,7 @@
 ---
 id: GE-S6-convex
 kind: step
-status: formalized
+status: accepted
 source: "§6 sec:conclusion (overleaf/sections/06-conclusion.tex:1) · paper/sections/06-conclusion.tex:79-88"
 package: special
 statement_inputs: [GE-D1-flow]
