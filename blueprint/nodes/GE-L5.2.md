@@ -58,3 +58,4 @@ The target `GrassmannianYangyang.uniqueNondegenerate` combines the two marked-or
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_859bf9102eea | scope: statement | verdict: pass | campaign/reviews/geodesics-four-statement-v1.md
+- 2026-12-14 | reviewer: ctx_3878c0a90f0d | scope: expansion | verdict: pass | campaign/reviews/geodesics-periodic-expansion-v1.md
