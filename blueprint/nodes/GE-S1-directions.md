@@ -61,3 +61,4 @@ The hypothesis is density of the projected set of all periodic vectors. The proo
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_f507c956cec4 | scope: statement | verdict: pass | campaign/reviews/closing-helpers-statement-v1.md
+- 2026-12-14 | reviewer: ctx_95a7b1ba96e6 | scope: acceptance | verdict: pass | campaign/reviews/closing-directions-acceptance-v1.md
