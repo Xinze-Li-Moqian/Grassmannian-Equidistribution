@@ -1,7 +1,7 @@
 ---
 id: GE-S4-sine
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:342-346"
 package: angular
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.sineSeries
 lean_module: GrassmannianYangyang.Frozen.Paper.SineSeries
+lean_fingerprint: n1:000000009ab4d5de
 ---
 
 # GE-S4-sine: Absolutely summable sine series
