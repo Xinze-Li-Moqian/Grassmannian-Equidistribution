@@ -17,7 +17,6 @@ lean_fingerprint: n1:00000000d68e722c
 provider_target: GrassmannianYangyang.Provider.tendstoMarkedPeriodSum
 provider_module: GrassmannianYangyang.Provider.Paper.MarkedPeriodSum
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-S6-sum: Period sums diverge
@@ -50,12 +49,7 @@ Justification: The real coercion of $n$ tends to $+\infty$ along the natural num
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
-
-- Import `GrassmannianEquidistribution.tendsto_sum_period` from `formalization/GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean:63` at `836d63c`.
-- Import `GrassmannianEquidistribution.tendsto_length_sum` from `formalization/GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean:21` at `836d63c`.
-- Import `GrassmannianEquidistribution.UnitTangent.exists_flow_ne` from `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/UnitTangent/Reversal.lean:65` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.exists_flow_ne` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/SmoothMetric.lean:113` at `836d63c`.
+The provider adapts the sum comparison in `formalization/GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean:21–25`. It obtains the positive bound from the frozen GE-S6-lower theorem and compares the marked period sum to the sum of that constant.
 
 ## Open issues
 

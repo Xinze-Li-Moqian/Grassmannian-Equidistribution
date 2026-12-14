@@ -17,7 +17,6 @@ lean_fingerprint: n1:000000006726809a
 provider_target: GrassmannianYangyang.Provider.weightedLimit
 provider_module: GrassmannianYangyang.Provider.Paper.WeightedLimit
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-S6-average: Positive weighted averages preserve limits
@@ -73,11 +72,8 @@ theorem weightedLimit {ℓ a : ℕ → ℝ} {L : ℝ}
       (∑ j ∈ Finset.range (n + 1), ℓ j)) atTop (𝓝 L)
 ```
 
-The paper-layer provider `GrassmannianYangyang.Provider.weightedLimit` applies
-`GrassmannianEquidistribution.tendsto_weighted_averages` with strict positivity,
-divergence and convergence in that order. The defining upstream module,
-`GrassmannianEquidistribution.Paper.Section06.WeightedAverages.Proof`, contains the
-three steps above at formalization/GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean:27–43.
+The paper-layer provider `GrassmannianYangyang.Provider.weightedLimit` adapts
+the little-o summation proof in `formalization/GrassmannianEquidistribution/Paper/Section06/WeightedAverages/Proof.lean:27–43`.
 The frozen declaration applies the provider to its three explicit hypotheses.
 
 ## Open issues

@@ -17,7 +17,6 @@ lean_fingerprint: n1:0000000064f119ea
 provider_target: GrassmannianYangyang.Provider.residualOfComplAndInterior
 provider_module: GrassmannianYangyang.Provider.Paper.ResidualOfComplAndInterior
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-S6-glue: Glue two relative residual sets
@@ -48,9 +47,7 @@ Justification: On each of $N^\complement$ and $\operatorname{int}N$, the set of 
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
-
-- Import `GrassmannianEquidistribution.residual_of_compl_and_interior` from `formalization/GrassmannianEquidistribution/Paper/Section06/ResidualSets/Proof.lean:33` at `836d63c`.
+The provider adapts the relative residual and frontier arguments in `formalization/GrassmannianEquidistribution/Paper/Section06/ResidualSets/Proof.lean:25–41` using the corresponding Mathlib Baire lemmas.
 
 ## Open issues
 

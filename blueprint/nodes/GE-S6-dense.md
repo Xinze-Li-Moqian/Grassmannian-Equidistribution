@@ -17,7 +17,6 @@ lean_fingerprint: n1:00000000a5718e1e
 provider_target: GrassmannianYangyang.Provider.denseLineLifts
 provider_module: GrassmannianYangyang.Provider.Paper.DenseLineLifts
 layer: paper
-audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-S6-dense: Full support forces density of the same lifts
@@ -50,10 +49,7 @@ Justification: If none of the given projected orbits meets $U$, the integrand of
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
-
-- Import `GrassmannianEquidistribution.SmoothMetric.grassmannian_open_pos` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Measures/Liouville.lean:72` at `836d63c`.
-- Import `GrassmannianEquidistribution.ProjectedEquidistributed.dense` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Density.lean:23` at `836d63c`.
+The provider adapts the separation argument in `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Density.lean:23–47` to the frozen line projection and marked orbits. The full-support result `GrassmannianEquidistribution.SmoothMetric.grassmannian_open_pos` comes from the Liouville definitions.
 
 ## Open issues
 

@@ -2,8 +2,8 @@ module
 
 public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
-import GrassmannianEquidistribution.Paper.Section06.WeightedAverages.Proof
 import GrassmannianYangyang.Frozen.Paper.UniformPeriodLowerBound
+import Mathlib.Topology.Algebra.Order.Archimedean
 
 public noncomputable section
 
@@ -22,6 +22,8 @@ theorem tendstoMarkedPeriodSum
     {g : SmoothMetric B M} (γ : ℕ → MarkedOrbit g) :
     Tendsto (fun n : ℕ ↦ ∑ j ∈ Finset.range n, (γ j).period) atTop atTop := by
   obtain ⟨b, hb, hbound⟩ := _root_.GrassmannianYangyang.existsUniformPeriodLowerBound g
-  exact GrassmannianEquidistribution.tendsto_length_sum hb (fun j ↦ hbound (γ j))
+  refine tendsto_atTop_mono (f := fun n : ℕ ↦ (n : ℝ) * b) (fun n ↦ ?_)
+    (tendsto_natCast_atTop_atTop.atTop_mul_const hb)
+  simpa using Finset.sum_le_sum (s := Finset.range n) (fun j _ ↦ hbound (γ j))
 
 end GrassmannianYangyang.Provider
