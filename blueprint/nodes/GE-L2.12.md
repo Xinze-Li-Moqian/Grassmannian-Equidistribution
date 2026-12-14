@@ -1,7 +1,7 @@
 ---
 id: GE-L2.12
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:kupka-smale (overleaf/sections/02-preliminaries.tex:331) · overleaf/sections/02-preliminaries.tex:331-335 · paper/sections/02-preliminaries.tex:148-166"
 package: dynamics
 statement_inputs: [GE-D2-KS, GE-D2-jet, GE-D1-metric, GE-D1-orbit]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.lemma212
 lean_module: GrassmannianYangyang.Frozen.Paper.Lemma212
+lean_fingerprint: n1:00000000c22a5d63
 ---
 
 # GE-L2.12: Lemma 2.12 · Generic metrics are Kupka–Smale

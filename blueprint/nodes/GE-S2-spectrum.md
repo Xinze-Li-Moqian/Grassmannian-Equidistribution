@@ -1,7 +1,7 @@
 ---
 id: GE-S2-spectrum
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:kupka-smale (overleaf/sections/02-preliminaries.tex:331) · overleaf/sections/02-preliminaries.tex:331-335 · paper/sections/02-preliminaries.tex:153-159"
 package: dynamics
 statement_inputs: [GE-D2-return, GE-D1-metric, GE-D1-orbit]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.simpleReturns_spectrum
 lean_module: GrassmannianYangyang.Frozen.Paper.SimpleSpectrum
+lean_fingerprint: n1:00000000ccf6b36b
 ---
 
 # GE-S2-spectrum: Simple iterates rule out roots of unity
