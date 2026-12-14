@@ -2746,16 +2746,16 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.AngularTests": {
-   "commit": null,
+   "commit": "7cc081bc16784a0793b99eb2daf845527d57ec9d",
    "deps": [
     "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.StrongTransport"
    ],
    "depth": 16,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-245",
    "lines": 102,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:23:04+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.Differentiation": {
    "commit": "9168e3d151dbf53cff006368ec21f28f7ecb7026",
