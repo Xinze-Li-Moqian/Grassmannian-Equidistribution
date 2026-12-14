@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianPorted.Paper.Definitions.Geometry.FreeClass
 public import TauCeti.Geometry.Manifold.VectorBundle.CovariantDerivative.Curvature.Scalar.Basic
 public import TauCeti.Geometry.Manifold.Orientation.Cover.Smooth
+import GrassmannianYangyang.Provider.Paper.StripQuotient
 
 @[expose] public noncomputable section
 
@@ -63,6 +64,7 @@ theorem stripQuotient
         ∃ L > (0:ℝ), ∃ (v : ℝ → S) (c : ℝ → ℝ → ℂ),
           (∀ s ∈ Icc 0 L, lifts (v s) (c s)) ∧ v '' Icc 0 L = q ⁻¹' {y} ∧
           ∀ s ∈ Icc 0 L, ∀ r ∈ Icc 0 L, ∀ t u : ℝ,
-            d (c s t) (c r u) = Real.sqrt ((s-r)^2+(t-u)^2) := by sorry
+            d (c s t) (c r u) = Real.sqrt ((s-r)^2+(t-u)^2) :=
+  Provider.stripQuotient g p hp hs hχ ho hf
 
 end GrassmannianYangyang
