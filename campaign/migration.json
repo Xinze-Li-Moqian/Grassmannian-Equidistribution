@@ -1467,7 +1467,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.LengthLift": {
-   "commit": null,
+   "commit": "24c1f3943bfbbc305b92c4c773e8927a12f3dd5e",
    "deps": [
     "GrassmannianEquidistribution.Topology.Covering.Loop"
    ],
@@ -1475,8 +1475,8 @@
    "holder": "Lead 6",
    "id": "MIG-079",
    "lines": 64,
-   "since": "2026-12-14T16:49:58+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:50:15+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MetricDependence": {
    "commit": null,
@@ -1485,11 +1485,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.VectorField.Parameters"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-080",
    "lines": 152,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:50:07+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.MinimizeLift": {
    "commit": "d4ecbf02571b265b76a61aeaef5aece0e934532f",
