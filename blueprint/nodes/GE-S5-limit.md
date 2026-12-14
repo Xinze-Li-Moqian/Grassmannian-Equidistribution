@@ -1,7 +1,7 @@
 ---
 id: GE-S5-limit
 kind: step
-status: formalized
+status: accepted
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:195-200"
 package: selection
 statement_inputs: [GE-D4-L, GE-D4-push, GE-D4-mass, GE-D2-radial, GE-D4-current, GE-D1-metric, GE-D1-region, GE-D1-sphere, GE-D1-base, GE-D1-area, GE-D1-flow, GE-D1-reverse]
@@ -100,3 +100,4 @@ Frozen target `GrassmannianYangyang.diagonalMeasureLimit` in `GrassmannianYangya
 - 2026-12-13 | reviewer: ctx_9443b6a176cf | scope: statement | verdict: pass | campaign/reviews/selection-final8-statement-v1.md
 - 2026-12-13 | reviewer: ctx_808f85e254ba | scope: expansion | verdict: fail | campaign/reviews/selection-expansion-v3.md
 - 2026-12-13 | reviewer: ctx_7bce2a557c92 | scope: expansion | verdict: pass | campaign/reviews/selection-expansion-v5.md
+- 2026-12-14 | reviewer: ctx_74049d18838d | scope: acceptance | verdict: pass | campaign/reviews/lead1-limit-acceptance-v1.md
