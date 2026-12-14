@@ -13,6 +13,9 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.openMarked
 lean_module: GrassmannianYangyang.Frozen.Paper.OpenMarked
+provider_target: GrassmannianYangyang.Provider.openMarked
+provider_module: GrassmannianYangyang.Provider.Paper.OpenMarked
+layer: paper
 lean_fingerprint: n1:00000000a43df079
 ---
 

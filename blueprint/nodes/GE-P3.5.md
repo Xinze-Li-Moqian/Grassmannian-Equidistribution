@@ -14,6 +14,9 @@ ml: []
 constitutional: true
 lean_target: GrassmannianYangyang.proposition35
 lean_module: GrassmannianYangyang.Frozen.Paper.Proposition35
+provider_target: GrassmannianYangyang.Provider.proposition35
+provider_module: GrassmannianYangyang.Provider.Paper.Proposition35
+layer: paper
 lean_fingerprint: n1:00000000be9e3482
 ---
 

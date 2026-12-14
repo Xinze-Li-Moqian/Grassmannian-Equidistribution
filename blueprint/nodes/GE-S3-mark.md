@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.orientedMark
 lean_module: GrassmannianYangyang.Frozen.Paper.OrientedMark
+provider_target: GrassmannianYangyang.Provider.orientedMark
+provider_module: GrassmannianYangyang.Provider.Paper.OrientedMark
+layer: paper
 lean_fingerprint: n1:00000000163767b7
 ---
 
