@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§2 lem:positive-modes (overleaf/sections/02-preliminaries.tex:167) · overleaf/sections/02-preliminaries.tex:178-204 · paper/sections/02-preliminaries.tex:106-123 · paper/sections/01-introduction.tex:114-117"
 package: fourier
-statement_inputs: [GE-D1-admissible, GE-D2-mode]
+statement_inputs: [GE-D1-admissible, GE-D2-mode, GE-D1-metric, GE-D1-sphere, GE-D1-liouville]
 proof_inputs: [GE-S2-disint, GE-X-blpSmoothProjection, GE-S2-generator]
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.lowModes
+lean_module: GrassmannianYangyang.Frozen.Paper.LowModes
 ---
 
 # GE-S2-low: Low modes of admissible measures

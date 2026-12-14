@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§2 lem:positive-modes (overleaf/sections/02-preliminaries.tex:167) · overleaf/sections/02-preliminaries.tex:205-220 · paper/sections/02-preliminaries.tex:118-134"
 package: fourier
-statement_inputs: [GE-D2-mode, GE-D1-liouville]
+statement_inputs: [GE-D2-mode, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]
 proof_inputs: [GE-S2-Fourier, GE-X-blpSmoothProjection, GE-X-blpExpansion, GE-X-liouville]
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.szego
+lean_module: GrassmannianYangyang.Frozen.Paper.Szego
 ---
 
 # GE-S2-Szego: Reconstruction and invariant positive part
