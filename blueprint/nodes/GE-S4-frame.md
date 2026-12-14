@@ -1,7 +1,7 @@
 ---
 id: GE-S4-frame
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:325-340"
 package: angular
 statement_inputs: [GE-D1-angle, GE-D1-area, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-region, GE-D4-chi]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.angularFrameError
 lean_module: GrassmannianYangyang.Frozen.Paper.AngularFrameError
+lean_fingerprint: n1:000000008fc4af1d
 ---
 
 # GE-S4-frame: Remove short parallel transport
