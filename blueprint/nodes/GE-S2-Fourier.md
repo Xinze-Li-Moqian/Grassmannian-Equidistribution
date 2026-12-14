@@ -1,7 +1,7 @@
 ---
 id: GE-S2-Fourier
 kind: step
-status: formalized
+status: accepted
 source: "§2 eq:fourier (overleaf/sections/02-preliminaries.tex:158) · overleaf/sections/02-preliminaries.tex:146-165 · paper/sections/02-preliminaries.tex:89-100"
 package: fourier
 statement_inputs: [GE-D2-mode, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
@@ -79,3 +79,4 @@ The displayed projection identity is the general interface. The positive-mode Sz
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_250e214686f5 | scope: statement | verdict: pass | campaign/reviews/fourier-rules-statement-v1.md
+- 2026-12-14 | reviewer: ctx_274e41bae513 | scope: acceptance | verdict: pass | campaign/reviews/fourier-transport-acceptance-v1.md
