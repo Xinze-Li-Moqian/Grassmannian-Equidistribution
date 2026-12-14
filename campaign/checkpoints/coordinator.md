@@ -97,6 +97,16 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - 20:01: GE-D4-push/intersection frozen (a3c6b45a0, 4fa5d3f8f) after restoring stray working-tree blank lines. Analytic five
   statement_inputs approved (msg_bfc1e30704fe). Reuse map complete (239 nodes, 538e51c0a). Geodesics four (df0cd0fa1) wait
   for cap room; density v2 7 PASS / GE-S3-cross FAIL (Statement lead revises; intake asked to publish).
+- 20:55 state. Owner decisions: density lead launched (ctx_f4d29d705b5e, codex sol high, keep-open, task
+  campaign/briefs/lead-density-task.md; allocation q1213-200503; max_leads raised to 5 at 66095d5a0). Owner rule
+  msg_54c1f3f45341: leads rewrite/adapt original proofs, never just link (sent to all running leads with their reuse rows).
+  Statement lead PAUSED by owner (msg_b6bd375fa259; checkpoint b90b67890); a16/a17/a18 approved, it implements on resume.
+  Dynamics RESUMED by owner regardless of load (msg_0dbf9ee93d69). Conclusion still paused (resume when 15-min < 8).
+  Tau Ceti for GE-S4-hyp: CRC builds ClosedSurface, CartanHadamard, Polar.ConstantCurvature, VectorBundle Existence and
+  copies back (owner msg_7af412346d4d); relay will confirm; then tell currents lead. No local build.
+- Freezes this stretch (many by hand: mixed or superseding reviews, stray blank-line working-tree diffs after
+  publication -> restore file to HEAD when the diff is blank-only, then freeze-due --node). CRC milestone rerun from HEAD
+  requested (all five missing inputs frozen). Density interface change approved: GE-S3-approx v2 needs re-review.
 - Leads: currents ctx_ba9c3ab674ba, conclusion ctx_58bf1285d338 (Hopf acceptance review, config-pins disposition 7401fadb4),
   dynamics ctx_dad8d2deef0d (resumed), conclusion pausing after Hopf acceptance, selection ctx_b40b550fd859 (launched fdb928cf2, antigravity neon-high, allocation
   q1213-190855). Jacobi closed out and released.
