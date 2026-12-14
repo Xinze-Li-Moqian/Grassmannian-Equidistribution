@@ -487,7 +487,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.Moments": {
-   "commit": null,
+   "commit": "bb4733a5136332300ff622adb04c068cb9a43a27",
    "deps": [
     "GrassmannianEquidistribution.Analysis.Fourier.Angular.CircleMeasure"
    ],
@@ -495,8 +495,8 @@
    "holder": "Statement lead",
    "id": "MIG-066",
    "lines": 125,
-   "since": "2026-12-14T16:45:32+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:45:57+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Analysis.Fourier.Angular.PositiveModes": {
    "commit": "79c03dfc53ac8052490e58f306478e6aea9e0e97",
@@ -560,11 +560,11 @@
     "GrassmannianEquidistribution.Analysis.Analytic.TaylorCriterion"
    ],
    "depth": 1,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-067",
    "lines": 106,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:45:55+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Analysis.Normed.Module.ProductCoordinates": {
    "commit": "f3ca4a45d22068a437b0b79804ad42176dea42ba",
