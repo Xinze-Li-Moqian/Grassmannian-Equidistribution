@@ -1,7 +1,7 @@
 ---
 id: GE-S5-residual
 kind: step
-status: statement-frozen
+status: sketched
 source: "§5 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/05-selection.tex:205-219"
 package: selection
 statement_inputs: [GE-D1-region, GE-D2-ref, GE-D1-liouville, GE-D4-chi, GE-D1-metric, GE-D1-orbit, GE-D1-sphere, GE-D2-radial]

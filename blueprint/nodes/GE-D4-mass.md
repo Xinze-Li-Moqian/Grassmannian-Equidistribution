@@ -1,7 +1,7 @@
 ---
 id: GE-D4-mass
 kind: definition
-status: statement-frozen
+status: formalized
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:31-35 · paper/sections/04-currents.tex:130-134"
 package: currents
 statement_inputs: [GE-D1-area, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]
