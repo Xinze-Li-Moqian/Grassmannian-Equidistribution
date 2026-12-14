@@ -1,7 +1,7 @@
 ---
 id: GE-S3-select
 kind: step
-status: formalized
+status: accepted
 source: "§3 prop:density (overleaf/sections/03-conjugate-points.tex:112) · paper/sections/03-conjugate-points.tex:208-227"
 package: density
 statement_inputs: [GE-D1-region, GE-D2-index, GE-D2-KS, GE-D2-jet, GE-D1-metric, GE-D1-orbit, GE-D1-flow, GE-D1-sphere, GE-D2-radial]
@@ -65,3 +65,4 @@ Port the residual selection, choice of trajectory and phase-preserving primitive
 
 - 2026-12-13 | reviewer: ctx_139ee486ebd4 | scope: statement | verdict: pass | campaign/reviews/density-statement-v2.md
 - 2026-12-13 | reviewer: ctx_aad9ef20ea61 | scope: expansion | verdict: pass | campaign/reviews/density-expansion-selection-and-c2.md
+- 2026-12-14 | reviewer: ctx_266e1feed8a4 | scope: acceptance | verdict: pass | campaign/reviews/lead-3-select-prime-acceptance.md
