@@ -1,29 +1,36 @@
 module
 
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
+public import GrassmannianEquidistribution.Dynamics.StableManifold.Homoclinic
 
 @[expose] public noncomputable section
 
-open Filter Set
-open scoped ContDiff Topology
-namespace GrassmannianYangyang
-local notation "Plane" => ℝ × ℝ
+open Filter Set Topology
+open scoped Manifold ContDiff Topology
 
-/-- GE-S3-cross. Persistence in a section avoiding the continued orbit. -/
-theorem persistentCrossing
-    (a b : ℕ → ℝ → Plane) (f h : ℝ → Plane) (r : ℝ) (hr : 0 < r)
-    (ha : ContDiffOn ℝ 1 f (Ioo (-r) r) ∧
-      (∀ n : ℕ, ContDiffOn ℝ 1 (a n) (Ioo (-r) r)) ∧
-      TendstoUniformlyOn a f atTop (Ioo (-r) r) ∧
-      TendstoUniformlyOn (fun n ↦ fderiv ℝ (a n)) (fderiv ℝ f) atTop (Ioo (-r) r))
-    (hb : ContDiffOn ℝ 1 h (Ioo (-r) r) ∧
-      (∀ n : ℕ, ContDiffOn ℝ 1 (b n) (Ioo (-r) r)) ∧
-      TendstoUniformlyOn b h atTop (Ioo (-r) r) ∧
-      TendstoUniformlyOn (fun n ↦ fderiv ℝ (b n)) (fderiv ℝ h) atTop (Ioo (-r) r))
-    (he : f 0 = h 0) (hd : (fderiv ℝ (fun p : Plane ↦ f p.1 - h p.2) 0).det ≠ 0)
-    (U : Set Plane) (hu : U ∈ 𝓝 (f 0)) :
-    ∀ᶠ n in atTop, ∃ x y : ℝ, x ∈ Ioo (-r) r ∧ y ∈ Ioo (-r) r ∧
-       a n x = b n y ∧ a n x ∈ U ∧
-      (fderiv ℝ (fun p : Plane ↦ a n p.1 - b n p.2) (x,y)).det ≠ 0 := by sorry
+open GrassmannianEquidistribution GrassmannianEquidistribution.EmbeddedFlow
+namespace GrassmannianYangyang
+
+variable {N : Type*} [TopologicalSpace N]
+  {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  {H : Type*} [TopologicalSpace H]
+  {Z : Type*} [TopologicalSpace Z] [ChartedSpace H Z]
+  {I : ModelWithCorners ℝ E H} {j : N → Z} {φ : ℝ → Flow ℝ N}
+
+variable [IsManifold I 1 Z] [T2Space N] [RegularSpace N]
+variable {F : EmbeddedFlow I j φ} {D : SectionFamily F} {T : ℝ → ℝ}
+
+/-- Continuation on the transported stable and unstable branches, off the full moving orbit. -/
+theorem persistentCrossing (h : D.Periodic T)
+    (hd : DiagonalSaddle (D.returns T 0))
+    {q : N} (ho : q ∉ (φ 0).orbit (D.slice 0 0))
+    (hs : Approaches (φ 0) (D.slice 0 0) q atTop)
+    (hu : Approaches (φ 0) (D.slice 0 0) q atBot)
+    (ht : TransverseBranches I j (φ 0) (D.slice 0 0) (D.slice 0 0) q) :
+    ∃ z : ℝ → N, z 0 = q ∧ Tendsto z (𝓝 0) (𝓝 q) ∧
+      ∀ᶠ s in 𝓝 0, z s ∉ (φ s).orbit (D.slice s 0) ∧
+        Approaches (φ s) (D.slice s 0) (z s) atTop ∧
+        Approaches (φ s) (D.slice s 0) (z s) atBot ∧
+        TransverseBranches I j (φ s) (D.slice s 0) (D.slice s 0) (z s) := by sorry
 
 end GrassmannianYangyang
