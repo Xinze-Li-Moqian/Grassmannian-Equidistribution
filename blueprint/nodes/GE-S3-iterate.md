@@ -71,3 +71,4 @@ Partial. The cited declarations cover ingredients only.
 Use the quantitative argument here when claiming the source rate. Qualitative convergence suffices for the cycle application.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_82d0d730fc0b | scope: statement | verdict: pass | campaign/reviews/cycles-estimates-statement-v1.md
