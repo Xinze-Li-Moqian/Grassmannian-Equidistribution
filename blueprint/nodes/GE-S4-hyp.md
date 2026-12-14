@@ -74,3 +74,4 @@ Upstream candidate Bundle.ContMDiffRiemannianMetric.exists_hyperbolicMetric_metr
 ## Review log
 
 - 2026-12-13 | reviewer: ctx_da88faa6f78e | scope: statement | verdict: pass | campaign/reviews/currents-boundary-model-statement-v1.md
+- 2026-12-13 | reviewer: ctx_5515baebf83f | scope: expansion | verdict: pass | campaign/reviews/currents-hyperbolic-model-expansion-v1.md
