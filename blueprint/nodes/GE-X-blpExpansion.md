@@ -4,7 +4,7 @@ kind: theorem
 status: statement-specified
 source: "BLP §2.1.2 after (2.5), arXiv 2301.07391v3 p. 8 · overleaf/sections/02-preliminaries.tex:146-157 · paper/sections/02-preliminaries.tex:89-100"
 package: literature
-statement_inputs: [GE-D2-mode]
+statement_inputs: [GE-D2-mode, GE-D1-metric, GE-D1-sphere, GE-D1-liouville]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalModeExpansion
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalModeExpansion
 ---
 
 # GE-X-blpExpansion: BLP §2.1.2 after (2.5), arXiv 2301.07391v3 p. 8
