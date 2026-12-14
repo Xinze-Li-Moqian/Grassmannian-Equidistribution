@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.diagonalSelection
+lean_module: GrassmannianYangyang.Frozen.Paper.DiagonalSelection
 ---
 
 # GE-S5-diagonal: Diagonal selection of metrics and orbits
@@ -57,7 +59,7 @@ Use [GE-S5-moments](GE-S5-moments.md), [GE-S4-orbit](GE-S4-orbit.md), [GE-S5-cur
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Statement candidate `GrassmannianYangyang.diagonalSelection` in `GrassmannianYangyang.Frozen.Paper.DiagonalSelection`, selecting strictly increasing `i : ℕ → ℕ`, smooth interior metrics `h m → g`, and marked orbits `a m` whose weighted symmetrized measures `ν m` plug directly into `GE-S5-limit` (`diagonalMeasureLimit`) and `GE-S5-normalize` (`normalizeWeightedOrbits`).
 
 ## Open issues
 

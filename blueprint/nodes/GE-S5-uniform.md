@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.uniformLengthConvergence
+lean_module: GrassmannianYangyang.Frozen.Paper.UniformLengthConvergence
 ---
 
 # GE-S5-uniform: Uniform convergence on compact parameter balls
@@ -54,7 +56,7 @@ Use [GE-S5-log](GE-S5-log.md), [GE-S5-current](GE-S5-current.md) for this implic
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Statement candidate `GrassmannianYangyang.uniformLengthConvergence` in `GrassmannianYangyang.Frozen.Paper.UniformLengthConvergence`, stating uniform convergence `TendstoUniformlyOn` on a closed Euclidean ball `B_R ⊆ ℝ^m` inside `O` using `GE-D5-conformal`, `GE-D4-length`, `GE-D4-curve`, `GE-D4-L`, and `GE-D4-current`.
 
 ## Open issues
 

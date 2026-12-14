@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.simultaneousMoments
+lean_module: GrassmannianYangyang.Frozen.Paper.SimultaneousMoments
 ---
 
 # GE-S5-moments: Simultaneous weighted moments
@@ -47,7 +49,7 @@ Use [GE-S5-variation](GE-S5-variation.md), [GE-S5-penalty](GE-S5-penalty.md) for
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Statement candidate `GrassmannianYangyang.simultaneousMoments` in `GrassmannianYangyang.Frozen.Paper.SimultaneousMoments`, stating the simultaneous first-order optimality moment identities and convergence to `∫ f_i dA_g` at the common penalty maximizers `t n`.
 
 ## Open issues
 

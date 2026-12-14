@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.fixedCurveCurrentSequence
+lean_module: GrassmannianYangyang.Frozen.Paper.FixedCurveCurrentSequence
 ---
 
 # GE-S5-current: Fixed single-curve approximation and length limit
@@ -54,7 +56,7 @@ Use [GE-S4-density](GE-S4-density.md), [GE-S4-pair](GE-S4-pair.md), [GE-S4-croft
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Statement candidate `GrassmannianYangyang.fixedCurveCurrentSequence` in `GrassmannianYangyang.Frozen.Paper.FixedCurveCurrentSequence`, using the frozen auxiliary hyperbolic model signature matching `GE-S4-crofton`, `GE-D4-length`, `GE-D4-curve`, `GE-D4-L`, and `GE-D4-current`.
 
 ## Open issues
 

@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.penaltyMaximizers
+lean_module: GrassmannianYangyang.Frozen.Paper.PenaltyMaximizers
 ---
 
 # GE-S5-penalty: Interior maximizing parameters tend to zero
@@ -53,7 +55,7 @@ Use [GE-S5-uniform](GE-S5-uniform.md), [GE-L4.2](GE-L4.2.md), [GE-S4-crofton](GE
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Statement candidate `GrassmannianYangyang.penaltyMaximizers` in `GrassmannianYangyang.Frozen.Paper.PenaltyMaximizers`, stating existence of maximizers on `Metric.closedBall (0 : EuclideanSpace ℝ (Fin m)) R`, convergence to `0`, and eventual interiority `‖t n‖ < R`.
 
 ## Open issues
 
