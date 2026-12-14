@@ -1,7 +1,7 @@
 ---
 id: GE-D2-normalize
 kind: definition
-status: audited
+status: accepted
 source: "§2 sec:measures (overleaf/sections/02-preliminaries.tex:3) · overleaf/sections/02-preliminaries.tex:18-21 · paper/sections/02-preliminaries.tex:4-9"
 package: geometry
 statement_inputs: [GE-D1-metric]
@@ -16,7 +16,6 @@ lean_target: GrassmannianYangyang.normalizeVector
 lean_module: GrassmannianYangyang.Frozen.Geometry.NormalizeVector
 lean_fingerprint: n1:0000000062563948:00000000e30daf8f
 layer: paper
-audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-D2-normalize: Radial vector normalization

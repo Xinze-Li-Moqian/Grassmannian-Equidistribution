@@ -1,7 +1,7 @@
 ---
 id: GE-D1-normal
 kind: definition
-status: audited
+status: accepted
 source: "§1 eq:liouville (overleaf/sections/01-introduction.tex:17) · overleaf/sections/01-introduction.tex:17-23 · paper/sections/01-introduction.tex:21-27"
 package: geometry
 statement_inputs: [GE-D1-metric]
@@ -16,7 +16,6 @@ lean_target: GrassmannianYangyang.areaProbability
 lean_module: GrassmannianYangyang.Frozen.Geometry.AreaProbability
 lean_fingerprint: n1:0000000058e8e36e:0000000009c19fed
 layer: paper
-audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-D1-normal: Normalized area

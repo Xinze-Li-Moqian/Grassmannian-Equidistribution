@@ -1,7 +1,7 @@
 ---
 id: GE-D1-flow
 kind: definition
-status: audited
+status: accepted
 source: "§1 sec:jacobi (overleaf/sections/02-preliminaries.tex:62) · overleaf/sections/01-introduction.tex:45-46 · overleaf/sections/02-preliminaries.tex:64-73 · paper/sections/01-introduction.tex:139-140"
 package: geometry
 statement_inputs: [GE-D1-sphere, GE-D1-metric]
@@ -16,7 +16,6 @@ lean_target: GrassmannianYangyang.geodesicFlow
 lean_module: GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 lean_fingerprint: n1:0000000074594bc4:000000009eb26a48
 layer: paper
-audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-D1-flow: Geodesic flow

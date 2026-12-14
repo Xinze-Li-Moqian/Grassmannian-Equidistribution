@@ -1,7 +1,7 @@
 ---
 id: GE-D2-return
 kind: definition
-status: audited
+status: accepted
 source: "§2 sec:dynamics (overleaf/sections/02-preliminaries.tex:297) · overleaf/sections/02-preliminaries.tex:299-305 · paper/sections/02-preliminaries.tex:151-159"
 package: dynamics
 statement_inputs: [GE-D1-flow, GE-D1-orbit, GE-D1-metric, GE-D1-sphere]
@@ -15,7 +15,6 @@ lean_target: GrassmannianYangyang.HasMultiplier
 lean_module: GrassmannianYangyang.Frozen.Paper.HasMultiplier
 lean_fingerprint: n1:00000000bc0b32ab:0000000036b867fa
 layer: paper
-audited_by: 20261214T0359Z-721b81e0
 ---
 
 # GE-D2-return: Return multipliers and nondegeneracy
