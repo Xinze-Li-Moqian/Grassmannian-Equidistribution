@@ -683,16 +683,16 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.DifferentiableSection": {
-   "commit": null,
+   "commit": "41c204c1ea875e4f3b5afa5f2bf41e121e30ad02",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.ReturnConjugacy"
    ],
    "depth": 3,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-124",
    "lines": 75,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:57:38+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.FlowBoxDerivative": {
    "commit": "a5ec84f7d31ef764a1f84deba7db3c04e2497d1c",
