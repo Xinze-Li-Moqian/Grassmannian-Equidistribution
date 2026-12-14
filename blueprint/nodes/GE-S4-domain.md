@@ -1,7 +1,7 @@
 ---
 id: GE-S4-domain
 kind: step
-status: formalized
+status: accepted
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:13-22"
 package: currents
 statement_inputs: [GE-D4-intersection, GE-D1-metric, GE-D4-current]
