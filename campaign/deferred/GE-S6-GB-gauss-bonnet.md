@@ -46,3 +46,21 @@ universe-polymorphic, so a universe transport (or lowering) is needed.
   `Shrink.homeomorph` pattern from the pinned genus proof. Transport the
   metric integral along the resulting diffeomorphism in addition to the
   Euler characteristic.
+
+## Preferred route (msg_c5068b99a6b1, supersedes the bridges above)
+
+Tau Ceti PR #56495 (merge commit 5a51bf5a3e70, 2026-12-12) proves Gauss–Bonnet
+for closed oriented Riemannian surfaces in
+`TauCeti.Geometry.Manifold.Riemannian.GaussBonnet.Closed.Basic`:
+`integral_scalarCurvature_div_two_eq_two_pi_mul_eulerChar` and
+`integral_scalarCurvature_leviCivitaConnection_div_two_eq_two_pi_mul_eulerChar`,
+with K = Scal/2 as in our statement. Our pin c7c4564a2d2b (2026-12-11) does not
+contain it: the pin is 61 commits behind that merge and about 1409 behind current main.
+
+Plan after Theorem 1.1:
+1. Bump the Tau Ceti pin, together with its Mathlib.
+2. Use that theorem for the oriented case.
+3. Add only the orientation-cover descent for nonorientable surfaces.
+
+The parallelism and curvature-sign bridges are then not needed. Check whether the
+universe bridge still applies against the new declarations.
