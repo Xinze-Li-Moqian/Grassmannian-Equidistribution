@@ -13,6 +13,9 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.currentLengthBound
 lean_module: GrassmannianYangyang.Frozen.Paper.CurrentLengthBound
+provider_target: GrassmannianYangyang.Provider.currentLengthBound
+provider_module: GrassmannianYangyang.Provider.Paper.CurrentLengthBound
+layer: paper
 lean_fingerprint: n1:00000000ebd18a6b
 ---
 
@@ -60,7 +63,7 @@ The candidate applies the frozen real-valued length in the target metric to the 
 ## Open issues
 
 - [filled] The extended mixed-count inequality supplies finiteness before the real conversion.
-- [note] The mixed-count statement must be frozen before the sketch, with the same ordering and normalization used here.
+- [filled] The provider applies the frozen mixed-count inequality with the same ordering and normalization. Its conformal calculation gives the area marginal directly from the frozen unnormalized definition.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_214295c735f2 | scope: statement | verdict: pass | campaign/reviews/currents-continuity-length-orbit-statement-v1.md
