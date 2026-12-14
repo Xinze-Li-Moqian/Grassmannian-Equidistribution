@@ -77,3 +77,4 @@ Open. No complete provider identified for this scope.
 Propose external GE-X-GR-spec for periodic orbit specification as in Cor. 6.4 p. 28 and the definition p. 27, with source transition time T₀>0. Derive the following equal-block project specialization internally. For the GR quotient of GE-S6-quotient, every δ>0 admits T>δ so for all L>0 and k≥3 prescribed points xⱼ there are y, τ>0 and shifts r₀=0 with successive differences below δ in absolute value, ψ_τ y=y, |τ−k(L+T)|≤kδ and d(ψ_{j(L+T)+rⱼ+t}y,ψ_t xⱼ)<δ for 0≤j<k and 0≤t≤L. GE-S6-lift supplies absence of stationary points.
 
 ## Review log
+- 2026-12-14 | reviewer: ctx_3995c7dc4255 | scope: statement | verdict: pass | campaign/reviews/special-fibres-statement-v1.md
