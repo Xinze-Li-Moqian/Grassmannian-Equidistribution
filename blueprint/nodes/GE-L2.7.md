@@ -1,7 +1,7 @@
 ---
 id: GE-L2.7
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:herglotz (overleaf/sections/02-preliminaries.tex:222) · overleaf/sections/02-preliminaries.tex:222-237 · paper/sections/03-conjugate-points.tex:22-39"
 package: fourier
 statement_inputs: [GE-D2-mode, GE-D1-admissible, GE-D1-metric, GE-D1-sphere, GE-D1-liouville]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.abelMeans
 lean_module: GrassmannianYangyang.Frozen.Paper.AbelMeans
+lean_fingerprint: n1:0000000064574d08
 ---
 
 # GE-L2.7: Lemma 2.7 · Radial Herglotz formula
