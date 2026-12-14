@@ -1,19 +1,18 @@
 ---
 id: GE-S4-first
 kind: step
-status: statement-frozen
+status: statement-specified
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:354-357"
 package: angular
 statement_inputs: [GE-D4-push, GE-D4-intersection, GE-D1-area, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse, GE-D1-region, GE-D4-chi, GE-D4-current]
 proof_inputs: [GE-S4-short, GE-S4-fatou, GE-S4-diff]
 owner: unassigned
-interface_version: 1
+interface_version: 2
 difficulty: hard
 variant: source
 ml: []
 lean_target: GrassmannianYangyang.angularLowerBound
 lean_module: GrassmannianYangyang.Frozen.Paper.AngularLowerBound
-lean_fingerprint: n1:0000000014975a2d
 ---
 
 # GE-S4-first: Intersection bounded by angular energy
@@ -65,7 +64,7 @@ Justification: Fix `s > 0` with `Short s` (Step 1) and `T` with `Transport T` (S
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.angularLowerBound` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularLowerBound.lean` (fingerprint `n1:0000000014975a2d`). Planned provider: `GrassmannianYangyang.Provider.angularLowerBound` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AngularLowerBound.lean` (`layer: paper`), assembling `GrassmannianYangyang.shortIdentity` (`GE-S4-short`), `GrassmannianYangyang.crossingFatou` (`GE-S4-fatou`), and `GrassmannianYangyang.angularDifferentiation` (`GE-S4-diff`).
+Statement candidate v2 (`a105`) `GrassmannianYangyang.angularLowerBound` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularLowerBound.lean` uses the canonical `currents` auxiliary hyperbolic disk covering `(h, o, e, p, hp, deck, boundary, action)` matching `GE-S4-short` v2, `GE-S4-crofton`, and `GE-P4.3`. Planned provider: `GrassmannianYangyang.Provider.angularLowerBound` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AngularLowerBound.lean` (`layer: paper`), assembling `GrassmannianYangyang.shortIdentity` (`GE-S4-short`), `GrassmannianYangyang.crossingFatou` (`GE-S4-fatou`), and `GrassmannianYangyang.angularDifferentiation` (`GE-S4-diff`).
 
 ## Open issues
 

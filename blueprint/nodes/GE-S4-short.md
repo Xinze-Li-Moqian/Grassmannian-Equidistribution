@@ -1,19 +1,18 @@
 ---
 id: GE-S4-short
 kind: step
-status: statement-frozen
+status: statement-specified
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:274-286"
 package: angular
 statement_inputs: [GE-D4-intersection, GE-D4-push, GE-D1-area, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse, GE-D1-region, GE-D4-chi, GE-D4-current]
-proof_inputs: [GE-S4-bigon, GE-S4-actual, GE-S4-lift]
+proof_inputs: [GE-S4-bigon, GE-S4-actual, GE-S4-lift, GE-S4-linked]
 owner: unassigned
-interface_version: 1
+interface_version: 2
 difficulty: hard
 variant: source
 ml: []
 lean_target: GrassmannianYangyang.shortIdentity
 lean_module: GrassmannianYangyang.Frozen.Paper.ShortIdentity
-lean_fingerprint: n1:0000000047f42c1c
 ---
 
 # GE-S4-short: Short-crossing mass
@@ -56,7 +55,7 @@ Use [GE-S4-bigon](GE-S4-bigon.md), [GE-S4-actual](GE-S4-actual.md), [GE-S4-lift]
 
 ## Lean correspondence
 
-Statement candidate `GrassmannianYangyang.shortIdentity` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ShortIdentity.lean` freezes `crossing = ENNReal.ofReal (s ^ 2) * (currentIntersection act).2 D α α` for any hyperbolic disk universal covering `(q, A, Bdy, act)` representing `α` via `endpointCurrent g q hq` and any Borel fundamental domain `D` for linked pairs. Uses verbatim `dot`, `sine`, `Short`, `hits` from `UniqueCrossing.lean` (`GE-S4-bigon`). Metadata approved by coordinator in `a16` (`msg_16b5bbd2a477`).
+Statement candidate v2 (`a105`) `GrassmannianYangyang.shortIdentity` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ShortIdentity.lean` freezes `crossing = ENNReal.ofReal (s ^ 2) * (currentIntersection action).2 D α α` using the canonical `currents` auxiliary hyperbolic disk covering `(h, o, e, p, hp, deck, boundary, action)` matching `GE-S4-actual`, `GE-S4-lift`, `GE-S4-linked`, and `GE-S4-crofton`, together with verbatim `dot`, `sine`, `Short`, `hits` from `UniqueCrossing.lean` (`GE-S4-bigon`). Coordinator-approved interface bump `a105` (v1 → v2, adding `GE-S4-linked` to `proof_inputs`).
 
 ## Open issues
 
