@@ -2739,11 +2739,11 @@
     "GrassmannianEquidistribution.Analysis.Fourier.Angular.LocalExpansion"
    ],
    "depth": 5,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-168",
    "lines": 121,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:08:31+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Section03.Lemma_3_1.AngularTests": {
    "commit": null,
