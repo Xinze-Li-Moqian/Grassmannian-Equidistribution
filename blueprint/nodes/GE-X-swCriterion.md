@@ -1,7 +1,7 @@
 ---
 id: GE-X-swCriterion
 kind: theorem
-status: statement-specified
+status: statement-frozen
 source: "paper/references.tex SW · arXiv 2302.02709v2 §2.3 p. 9 and Prop. B.2 p. 33"
 package: literature
 statement_inputs: [GE-D2-wave]
@@ -14,6 +14,7 @@ ml: []
 external: true
 lean_target: GrassmannianYangyang.externalWaveCriterion
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalWaveCriterion
+lean_fingerprint: n1:00000000a69ac771
 ---
 
 # GE-X-swCriterion: Analytic wavefront criterion
