@@ -4,6 +4,7 @@ public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Paper.GenericJets
 public import GrassmannianYangyang.Frozen.Paper.KupkaSmale
 public import Mathlib.Topology.Baire.Lemmas
+import GrassmannianYangyang.Provider.Paper.SelectGenericJets
 
 @[expose] public noncomputable section
 
@@ -22,6 +23,7 @@ theorem selectGenericJets
     [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
     [ConnectedSpace M] :
     ∀ᶠ g : SmoothMetric B M in residual (SmoothMetric B M),
-      GenericJets g ∧ g.TransverseIntersections := by sorry
+      GenericJets g ∧ g.TransverseIntersections :=
+  Provider.selectGenericJets
 
 end GrassmannianYangyang

@@ -1,7 +1,7 @@
 ---
 id: GE-S3-selectJets
 kind: step
-status: statement-frozen
+status: formalized
 source: none
 package: density
 statement_inputs: [GE-D1-metric, GE-D2-jet, GE-D2-KS]
