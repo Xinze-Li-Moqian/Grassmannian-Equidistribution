@@ -1,7 +1,7 @@
 ---
 id: GE-S4-first
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:354-357"
 package: angular
 statement_inputs: [GE-D4-push, GE-D4-intersection, GE-D1-area, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse, GE-D1-region, GE-D4-chi, GE-D4-current]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.angularLowerBound
 lean_module: GrassmannianYangyang.Frozen.Paper.AngularLowerBound
+lean_fingerprint: n1:00000000e1ce3674
 ---
 
 # GE-S4-first: Intersection bounded by angular energy

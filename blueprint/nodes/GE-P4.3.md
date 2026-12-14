@@ -1,7 +1,7 @@
 ---
 id: GE-P4.3
 kind: proposition
-status: statement-specified
+status: statement-frozen
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · overleaf/sections/04-currents.tex:67-81 · paper/sections/04-currents.tex:249-263 · paper/sections/04-currents.tex:265-371"
 package: angular
 statement_inputs: [GE-D4-intersection, GE-D4-push, GE-D4-L, GE-D4-mass, GE-D1-area, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse, GE-D1-region, GE-D4-chi, GE-D4-current]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.angularRigidity
 lean_module: GrassmannianYangyang.Frozen.Paper.AngularRigidity
+lean_fingerprint: n1:00000000e72ba411
 ---
 
 # GE-P4.3: Proposition 4.3 · Angular bound and rigidity
