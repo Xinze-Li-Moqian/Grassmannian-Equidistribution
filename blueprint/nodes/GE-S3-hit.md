@@ -1,7 +1,7 @@
 ---
 id: GE-S3-hit
 kind: step
-status: formalized
+status: accepted
 source: "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · paper/sections/03-conjugate-points.tex:74-80"
 package: support
 statement_inputs: [GE-D1-orbit, GE-D2-index, GE-D1-sym, GE-D1-jacobi, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse]
@@ -65,3 +65,4 @@ Adapt the open-set argument after converting the subsequence to a `MapClusterPt`
 ## Review log
 - 2026-12-13 | reviewer: ctx_c12f887f4da6 | scope: statement | verdict: pass | campaign/reviews/support-first-statement-v1.md
 - 2026-12-14 | reviewer: ctx_df433d640929 | scope: expansion | verdict: pass | campaign/reviews/support-hit-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_e5da01163826 | scope: acceptance | verdict: pass | campaign/reviews/support-hit-acceptance-v1.md
