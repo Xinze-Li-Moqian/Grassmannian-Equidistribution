@@ -36,27 +36,27 @@ See [GE-D4-current](GE-D4-current.md), [GE-D2-radial](GE-D2-radial.md), [GE-D1-r
 
 ## Proof
 
-Outline. Reference argument (paper/sections/04-currents.tex:75–89).
+Outline. Lift the jointly continuous flow in the initial vector parameters. Choose the two limits supplied by tracking, then prove sequential continuity by compactness of the ideal circle. The smooth metric topology on the compact surface reduces continuity to sequences (paper/sections/04-currents.tex:73–89).
 
-~~~tex
-\emph{The ordered endpoints $(v_h^-,v_h^+)$ of the lifted
-$h$-geodesic through $v$ depend jointly continuously on $h$ and $v$
-for $h\in\mathcal N$, using radial identification.}
-To prove this, take $h_j\to h$ smoothly and $v_j\to v$. The comparison
-constants are uniform. The Morse lemma \cite[Theorem~1.1]{Morse},
-applied to segments and then by exhaustion to rays, gives a common
-tracking bound for the forward rays and the hyperbolic rays from
-the same initial points to $v_{j,h_j}^+$. Along a subsequence on
-which these endpoints converge, the hyperbolic rays converge locally
-to the ray toward the limiting endpoint. The original rays converge
-on compact time intervals by the geodesic equation. The tracking
-bound passes to the limit, since points within bounded distance of
-a bounded segment have bounded parameters on either ray by uniform
-metric comparison and minimization. Thus the limiting endpoint is
-$v_h^+$. The backward rays give $v_h^-$.
-~~~
+### Step 1: Construct the lifted paths continuously in all initial data
 
-Use [GE-S4-track](GE-S4-track.md) for this implication. The detailed argument is located at paper/sections/04-currents.tex:74-89.
+Justification: The joint base flow with reference-sphere initial data is continuous by `GrassmannianYangyang.Library.Measures.continuous_geodesic_from_reference` at smooth regularity. Use the covering homotopy lift with the parameter space consisting of time and an admissible initial triple. At homotopy parameter $s\in[0,1]$, evaluate the base geodesic at time $st$, and start its lift at the specified point of the disk. At $s=0$ the compatibility condition is the initial triple's incidence equality and the footpoint identity for radial normalization. `IsCoveringMap.liftHomotopy` gives a continuous lift of this family. Evaluate it at $s=1$. This is jointly continuous in time and the initial data, with initial point and projection as in the frozen theorem. For a sequence of initial triples tending to a limit, compact-open continuity gives uniform convergence on each compact time interval.
+
+### Step 2: Define the endpoint values and reduce the continuity check to sequences
+
+Justification: Apply [GE-S4-track](GE-S4-track.md) to a constant metric sequence at any admissible initial triple and use the lifted path of Step 1. It gives two distinct limits in the circle, uniquely determined in the Hausdorff ambient disk plane. This defines the ordered pair at each triple.
+
+A finite collection of open chart frames covers the compact surface. The chart $C^\infty$ topology is induced by the corresponding finite family of section-coordinate topologies by `Bundle.ContMDiffRiemannianMetric.chartCkTopology_eq_induced_ofLE`. Each coordinate topology uses the compact-open topology for the countably many derivatives on the open chart. A countable compact exhaustion of the finite-dimensional open chart yields a countable local basis for that compact-open topology by uniform norm balls of rational radii about the fixed derivative. The finite product over frames and countable product over derivative orders have countable local bases, and the induced topology inherits first countability. The disk and reference unit sphere bundle are first countable, the latter by the local bundle charts. Hence so is the subspace of admissible triples. It suffices to prove convergence of the ordered ends along every sequence tending to an admissible triple.
+
+### Step 3: Pass the common tracking estimates to a subsequential limit
+
+Justification: Apply GE-S4-track to the metric sequence of such triples and its limit. The paths from Step 1 have the required unit-speed projections, so all rays have one factor $\lambda$ and one bound $D$. Take a subsequence on which the future circle endpoints converge. The auxiliary rays have the same initial points as the corresponding lifted paths. In the disk model a unit-speed ray from $a$ to $b$ is $t\mapsto m_a^{-1}(\tanh(t/2)m_a(b))$, with the fractional-linear map from the tracking proof. To see that every ray in the frozen specification is of this form, move $a$ to zero. Its distance from zero forces its norm to be $\tanh(t/2)$, and its pairwise distance formula forces equality in the Euclidean reverse triangle inequality for points at positive times. They therefore lie on the same radial half-line. Since initial points and ideal ends converge, these explicit rays converge uniformly on compact parameter intervals to the ray at the limit initial point with the subsequential ideal end.
+
+For a fixed lifted time $s\ge0$, the track parameter on every auxiliary ray is at most $D+\lambda s$. For a fixed auxiliary time $t\ge0$, the parameter of a matching lifted point is at most $\lambda(D+t)$. These bounds follow by comparison with the common initial point. Extract matching parameters in these compact intervals, using uniform convergence of both path families on them. The continuous disk distance preserves the two track bounds in the limit.
+
+### Step 4: Identify the subsequential ends and conclude joint continuity
+
+Justification: Along the limit lifted future ray, a matching auxiliary parameter is at least $s/\lambda-D$ and tends to infinity. The auxiliary ray tends to the subsequential ideal end. The distance formula bounds the Euclidean separation of two points within $D$ by $\sinh(D/2)\sqrt{(1-|x|^2)(1-|y|^2)}$, so the lifted future ray has the same ideal limit. Uniqueness from Step 2 identifies it with the future value of the limiting initial triple. Every subsequence has a convergent further subsequence because the circle is compact. If the full sequence failed to converge to this value, a subsequence in the closed complement of a neighborhood would contradict the identification. The argument for the past uses the negative sign in the frozen tracking statement. Thus the map into the product of circles is continuous, and its lift to the open subspace of distinct pairs is continuous as well.
 
 ## Lean correspondence
 
@@ -64,7 +64,8 @@ Candidate `GrassmannianYangyang.jointEndpointContinuity` uses the subspace of me
 
 ## Open issues
 
-
+- [filled] Step 1 supplies the compact-open convergence hypothesis through a continuous covering lift.
+- [filled] Step 2 explains why a sequential argument proves joint continuity for the frozen smooth metric topology. Step 3 derives the explicit dependence of the comparison rays on their initial points and ideal ends.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_db0dc52b99e9 | scope: statement | verdict: pass | campaign/reviews/currents-lifted-endpoints-statement-v1.md
