@@ -53,7 +53,7 @@ Justification: In each direction the speed equals one pointwise, so its integral
 
 ## Lean correspondence
 
-Native provider proof in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ClosedGeodesicOrbits.lean` (`GrassmannianYangyang.Provider.closedGeodesicOrbits`), importing only the six frozen geometry modules (`GrassmannianYangyang.Frozen.Geometry.ClosedGeodesic`, `MarkedOrbit`, `GeodesicFlow`, `BaseProjection`, `SmoothMetric`, `UnitSphere`) and no `Paper.Section02.*` modules.
+Native provider proof in `formalization/GrassmannianYangyang/Provider/Paper/ClosedGeodesicOrbits.lean` (`GrassmannianYangyang.Provider.closedGeodesicOrbits`), importing only the six frozen geometry modules (`GrassmannianYangyang.Frozen.Geometry.ClosedGeodesic`, `MarkedOrbit`, `GeodesicFlow`, `BaseProjection`, `SmoothMetric`, `UnitSphere`) and no `Paper.Section02.*` modules.
 
 - Step 1 (marked orbit to closed geodesic and velocity lift): identifies `baseProjection g (geodesicFlow g t z)` with `TauCeti.Manifold.maximalGeodesic` via `GrassmannianEquidistribution.UnitTangent.velocity_lift`, deduces unit speed from membership in `UnitSphere g`, periodicity from the flow additive law and `γ.apply_period`, and the geodesic equation from `GrassmannianEquidistribution.UnitTangent.geodesic`.
 - Step 2 (closed geodesic to marked orbit): builds `z : UnitSphere g` from `(c 0, curveVelocity IB c 0)`, proves `baseProjection g (geodesicFlow g · z) = c` via `TauCeti.Manifold.IsGeodesicCurveOnFrom.eq_maximalGeodesic_of_univ`, checks the return `geodesicFlow g T z = z` using `TauCeti.Manifold.curveVelocity_comp_add_right` and periodicity of `c`, and rules out stationarity by `GrassmannianEquidistribution.SmoothMetric.exists_flow_ne`.

@@ -45,7 +45,7 @@ Justification: Continuity makes χ positive on an open interval about t₀ insid
 
 ## Lean correspondence
 
-Unconditional pure-Mathlib provider `GrassmannianYangyang.Provider.bumpIndex` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/BumpIndex.lean` (depends only on `[propext, Classical.choice, Quot.sound]`, zero `sorryAx`, no metric or bundle imports).
+Unconditional pure-Mathlib provider `GrassmannianYangyang.Provider.bumpIndex` in `formalization/GrassmannianYangyang/Provider/Paper/BumpIndex.lean` (depends only on `[propext, Classical.choice, Quot.sound]`, zero `sorryAx`, no metric or bundle imports).
 
 - Step 1 (boundary sign cancellation & integral identity): `hasDerivAt_mul_deriv`, `integral_index_eq_zero` (via `intervalIntegral.integral_eq_sub_of_hasDerivAt` and `σ ∈ {-1, 1}`), and linear splitting of `(y')^2 - (K + ε χ) y^2` in `GrassmannianYangyang.Provider.bumpIndex`.
 - Step 2 (ODE uniqueness on `[0, T]` & strict positivity of `∫₀ᵀ χ y²`): `ode_zero_at_zero_of_zero_in_Icc` (exponential energy `G(t) = exp(L t) (y(t)^2 + (y'(t))^2)` monotone on `[0, T]` via `monotoneOn_of_deriv_nonneg` for `L = 1 + max C 0`), `integral_chi_sq_pos` (via `intervalIntegral.integral_lt_integral_of_continuousOn_of_le_of_exists_lt`), and multiplication by `-ε < 0` in `GrassmannianYangyang.Provider.bumpIndex`.

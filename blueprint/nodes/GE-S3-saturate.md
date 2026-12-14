@@ -57,7 +57,7 @@ Justification: For either filter atTop or atBot the Approaches hypothesis gives 
 
 ## Lean correspondence
 
-Native provider proof in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/Saturation.lean` (`GrassmannianYangyang.Provider.saturation`) with helper `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/Saturation/FlowTest.lean`, importing only the frozen statement inputs, `GrassmannianYangyang.Frozen.Paper.LiouvilleAdmissible` (`GE-S2-liouville`), and non-`Paper` library/Mathlib modules (no `Paper.Section03.*` imports).
+Native provider proof in `formalization/GrassmannianYangyang/Provider/Paper/Saturation.lean` (`GrassmannianYangyang.Provider.saturation`) with helper `formalization/GrassmannianYangyang/Provider/Paper/Saturation/FlowTest.lean`, importing only the frozen statement inputs, `GrassmannianYangyang.Frozen.Paper.LiouvilleAdmissible` (`GE-S2-liouville`), and non-`Paper` library/Mathlib modules (no `Paper.Section03.*` imports).
 
 - Step 1 (`Saturation/FlowTest.lean`, `GrassmannianYangyang.Provider.Saturation.global_flow_invariance` and `GrassmannianYangyang.Provider.Saturation.analytic_timeMap`): proves `SmoothTest` closure under geodesic flow precomposition, `TestNull` convergence of flow difference quotients via mean-value commutation of `deriv` and `iteratedFDeriv`, global flow invariance `u (fun z ↦ ψ (Φ t z)) = u ψ`, and real analyticity of the chart time map `AngularFrame.timeMap` via `SmoothMotion.analyticAt_nearby` and connectedness along `ℝ`.
 - Step 2 (`Saturation.lean`): translates the local analytic representative `f` on `V` to `f ∘ Φ (-t)` on `Φ t '' V` via `analytic_timeMap`, `global_flow_invariance`, and Liouville flow invariance from `GrassmannianYangyang.liouvilleMemAdmissible`.

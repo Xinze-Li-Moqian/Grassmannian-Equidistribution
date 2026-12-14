@@ -20,13 +20,13 @@ identifies differences between the working draft and the reference edition.
 
 ## Lean formalization
 
-The [Lean library](formalization/GrassmannianEquidistribution/) formalizes parts of
-the argument. At the [Phase 1 checkpoint](formalization/VERIFICATION.md),
-[`MotionAtlas.analytic_waveFront`](formalization/GrassmannianEquidistribution/Paper/ConjugatePoints/AnalyticAtlas.lean)
-proves both conclusions of Lemma 3.3 under explicit geometric and analytic
-hypotheses. Deriving those inputs from the surface and distribution in the
-paper remains open at that checkpoint. The main theorems do not yet have
-complete Lean proofs.
+Both developments share [one Lake project](formalization/README.md). The default
+[strict library](formalization/GrassmannianEquidistribution/) proves results
+including Lemma 3.3 without placeholders. [Yangyang Li's development](formalization/GrassmannianYangyang/)
+uses the same library to derive [Theorem 1.1](blueprint/nodes/GE-T1.1.md)
+and [the smooth closing lemma](blueprint/nodes/GE-C1.2.md) from literature
+assumptions. These results still depend on `sorry`. The joint audit reports
+the assumptions used by each main result.
 
 Use the [mathematical index](formalization/INFRASTRUCTURE.md) to look up a
 manuscript result and its hypotheses, or the [library inventory](formalization/INVENTORY.md)
@@ -38,6 +38,8 @@ cd formalization
 lake exe cache get
 lake build
 lake test
+lake build ExternalInputs GrassmannianYangyang
+lake env lean scripts/AuditCombined.lean
 ```
 
 The [Lean project guide](formalization/README.md) covers pinned dependencies,

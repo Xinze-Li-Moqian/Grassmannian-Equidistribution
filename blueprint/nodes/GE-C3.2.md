@@ -53,7 +53,7 @@ Justification: Apply [GE-S3-hit](GE-S3-hit.md) to γ, μ, the cluster witness an
 
 ## Lean correspondence
 
-Native provider proof in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ConjugateMember.lean` (`GrassmannianYangyang.Provider.conjugateMember`), importing only the frozen geometry definitions and the three frozen proof inputs `GrassmannianYangyang.Frozen.Paper.SupportInclusion` (`GE-L3.1`), `GrassmannianYangyang.Frozen.Paper.AdmissibleClusters` (`GE-S3-cluster`), and `GrassmannianYangyang.Frozen.Paper.ConjugateHit` (`GE-S3-hit`), with no `Paper.Section03.*` or `ExternalInputs.*` imports.
+Native provider proof in `formalization/GrassmannianYangyang/Provider/Paper/ConjugateMember.lean` (`GrassmannianYangyang.Provider.conjugateMember`), importing only the frozen geometry definitions and the three frozen proof inputs `GrassmannianYangyang.Frozen.Paper.SupportInclusion` (`GE-L3.1`), `GrassmannianYangyang.Frozen.Paper.AdmissibleClusters` (`GE-S3-cluster`), and `GrassmannianYangyang.Frozen.Paper.ConjugateHit` (`GE-S3-hit`), with no `Paper.Section03.*` or `ExternalInputs.*` imports.
 
 - Step 1 (conjugate direction and admissible cluster): extracts a direction `z : UnitSphere g` with `HasConjugatePoints g (fun t ↦ baseProjection g (geodesicFlow g t z))` from `¬ NoConjugatePoints g` by contradiction, and applies `GrassmannianYangyang.admissibleClusters` to the base-equidistribution hypothesis to obtain a cluster measure `μ ∈ admissible g`.
 - Step 2 (support membership): applies `GrassmannianYangyang.supportInclusion` to `μ ∈ admissible g` to place `z ∈ (μ : Measure (UnitSphere g)).support`.

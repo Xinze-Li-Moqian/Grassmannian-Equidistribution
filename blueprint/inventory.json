@@ -24,7 +24,7 @@
     "paper/references.tex": "e60e886615cfc76923194e579d0de16a3b5cc89f815b3c68a1d8a0094c96e204",
     "audit/G1_INDEPENDENT.md": "1a05daaf0ac7e96f2614cd7d5a75698dceba2e464231cc62f3e5c0a17440811f"
   },
-  "path_convention": "source relative to formalization_Yangyang. Other locators and source_files_sha256 keys are repository-relative. O and P stand for Overleaf and the reference edition respectively.",
+  "path_convention": "source relative to formalization. Other locators and source_files_sha256 keys are repository-relative. O and P stand for Overleaf and the reference edition respectively.",
   "review": {
     "reviewer": "claude-opus-5-5 ctx_9328bd6bea25 (source re-check of ctx_3a175dae2004)",
     "verdict": "pass",

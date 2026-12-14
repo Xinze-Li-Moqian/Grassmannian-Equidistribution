@@ -79,7 +79,7 @@ Justification: In [GE-X-swOperator](GE-X-swOperator.md) (SW Appendix C, p. 35) t
 
 ## Lean correspondence
 
-Provider `GrassmannianYangyang.Provider.analyticRules` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AnalyticRules.lean` (`layer: paper`) implements `GE-L2.9` (`GrassmannianYangyang.analyticRules`) by assembling `GrassmannianYangyang.analyticLocal` (`GE-S2-WF-local`), `GrassmannianYangyang.analyticMap` (`GE-S2-WF-map`), and `GrassmannianYangyang.externalWaveOperator` (`GE-X-swOperator`) specialized to `w = 0`, discharging `(p, ξ) ∉ analyticWaveFront 0` directly via the constant zero sequence on a compact ball neighborhood inside `Ω` with the punctured cone and `C = 1`.
+Provider `GrassmannianYangyang.Provider.analyticRules` in `formalization/GrassmannianYangyang/Provider/Paper/AnalyticRules.lean` (`layer: paper`) implements `GE-L2.9` (`GrassmannianYangyang.analyticRules`) by assembling `GrassmannianYangyang.analyticLocal` (`GE-S2-WF-local`), `GrassmannianYangyang.analyticMap` (`GE-S2-WF-map`), and `GrassmannianYangyang.externalWaveOperator` (`GE-X-swOperator`) specialized to `w = 0`, discharging `(p, ξ) ∉ analyticWaveFront 0` directly via the constant zero sequence on a compact ball neighborhood inside `Ω` with the punctured cone and `C = 1`.
 
 Reference declarations in `formalization/` (read as source only):
 - `GrassmannianEquidistribution.Microlocal.isAnalyticDirection_iff_hasAnalyticCutoffs` from `formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/ChangeOfVariables.lean:41` at `836d63c`.

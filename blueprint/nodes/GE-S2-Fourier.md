@@ -67,7 +67,7 @@ Justification: In the forward direction, `WeakFirstIntegral o u` gives `u (flowD
 
 ## Lean correspondence
 
-Provider `GrassmannianYangyang.Provider.transportModes` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/TransportModes.lean` (`layer: paper`) proves `GE-S2-Fourier` (`GrassmannianYangyang.transportModes`) directly from `GE-S2-frame` (`GrassmannianYangyang.orientedFrameBrackets`), `GE-X-blpSmoothProjection` (`GrassmannianYangyang.externalSmoothProjection`), and `GE-X-blpExpansion` (`GrassmannianYangyang.externalModeExpansion`), conditional only on external stubs `GE-X-blpSmoothProjection` and `GE-X-blpExpansion`.
+Provider `GrassmannianYangyang.Provider.transportModes` in `formalization/GrassmannianYangyang/Provider/Paper/TransportModes.lean` (`layer: paper`) proves `GE-S2-Fourier` (`GrassmannianYangyang.transportModes`) directly from `GE-S2-frame` (`GrassmannianYangyang.orientedFrameBrackets`), `GE-X-blpSmoothProjection` (`GrassmannianYangyang.externalSmoothProjection`), and `GE-X-blpExpansion` (`GrassmannianYangyang.externalModeExpansion`), conditional only on external stubs `GE-X-blpSmoothProjection` and `GE-X-blpExpansion`.
 
 - Reference ingredients in `formalization/` (read as source only):
   - `GrassmannianEquidistribution.Surface.dualMode_turn` (`formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/Projection.lean:51` at `836d63c`)

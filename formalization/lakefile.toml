@@ -22,3 +22,7 @@ name = "Checks"
 
 [[lean_lib]]
 name = "ExternalInputs"
+
+# The paper proofs use frozen literature assumptions. Keep the default strict.
+[[lean_lib]]
+name = "GrassmannianYangyang"

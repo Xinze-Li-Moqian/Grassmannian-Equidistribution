@@ -57,7 +57,7 @@ Justification: With the common base point the velocity equality gives φᵍ_s β
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.matchClass` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/MatchClass.lean` (fingerprint `n1:00000000b99038eb`). Native provider `GrassmannianYangyang.Provider.matchClass` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/MatchClass.lean` (`layer: paper`), adapting the normal-chart velocity comparison and uniqueness argument directly on top of `GrassmannianYangyang.classMinimizer` (`GE-S5-exist`) and `GrassmannianYangyang.sameTrace` (`GE-S5-shrink`) using `TauCeti.Manifold.isLocalDiffeomorphAt_riemannianExp_zero` without importing `Paper.Section05.*`.
+Frozen target `GrassmannianYangyang.matchClass` in `formalization/GrassmannianYangyang/Frozen/Paper/MatchClass.lean` (fingerprint `n1:00000000b99038eb`). Native provider `GrassmannianYangyang.Provider.matchClass` in `formalization/GrassmannianYangyang/Provider/Paper/MatchClass.lean` (`layer: paper`), adapting the normal-chart velocity comparison and uniqueness argument directly on top of `GrassmannianYangyang.classMinimizer` (`GE-S5-exist`) and `GrassmannianYangyang.sameTrace` (`GE-S5-shrink`) using `TauCeti.Manifold.isLocalDiffeomorphAt_riemannianExp_zero` without importing `Paper.Section05.*`.
 
 Reference library implementation (source-only, adapted natively above rather than imported):
 

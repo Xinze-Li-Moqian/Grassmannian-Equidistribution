@@ -57,7 +57,7 @@ Justification: Unpack `hm` to a continuous lift `l : C(unitInterval, UniversalCo
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.classMinimizer` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ClassMinimizer.lean` (fingerprint `n1:00000000f0d24a00`). Native provider `GrassmannianYangyang.Provider.classMinimizer` is implemented in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ClassMinimizer.lean` (`layer: paper`), adapting the displacement-minimization and corner-removal argument natively from pinned `TauCeti`, `GrassmannianEquidistribution.Topology.Covering.Loop`, `GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.LengthLift`, and `GrassmannianEquidistribution.Paper.Definitions` APIs without importing `Section05`.
+Frozen target `GrassmannianYangyang.classMinimizer` in `formalization/GrassmannianYangyang/Frozen/Paper/ClassMinimizer.lean` (fingerprint `n1:00000000f0d24a00`). Native provider `GrassmannianYangyang.Provider.classMinimizer` is implemented in `formalization/GrassmannianYangyang/Provider/Paper/ClassMinimizer.lean` (`layer: paper`), adapting the displacement-minimization and corner-removal argument natively from pinned `TauCeti`, `GrassmannianEquidistribution.Topology.Covering.Loop`, `GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Geodesic.LengthLift`, and `GrassmannianEquidistribution.Paper.Definitions` APIs without importing `Section05`.
 
 ## Open issues
 

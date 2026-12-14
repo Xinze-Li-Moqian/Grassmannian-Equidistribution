@@ -53,7 +53,7 @@ Justification: Applying [GE-S5-displacement](GE-S5-displacement.md) (`Grassmanni
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.minimizingPeriod` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/MinimizingPeriod.lean` (fingerprint `n1:000000002768ee5a`). Provider `GrassmannianYangyang.Provider.minimizingPeriod` is implemented natively in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/MinimizingPeriod.lean` (`layer: paper`), assembling `GrassmannianYangyang.liftedAxis` (`GE-S5-axis`) and `GrassmannianYangyang.displacement` (`GE-S5-displacement`) via `IsQuotientCoveringMap.deckIsometry` and `Manifold.exists_lt_of_riemannianEDist_lt` (adapting the idea of `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Proof.lean` without wrapping or importing `Section05`).
+Frozen target `GrassmannianYangyang.minimizingPeriod` in `formalization/GrassmannianYangyang/Frozen/Paper/MinimizingPeriod.lean` (fingerprint `n1:000000002768ee5a`). Provider `GrassmannianYangyang.Provider.minimizingPeriod` is implemented natively in `formalization/GrassmannianYangyang/Provider/Paper/MinimizingPeriod.lean` (`layer: paper`), assembling `GrassmannianYangyang.liftedAxis` (`GE-S5-axis`) and `GrassmannianYangyang.displacement` (`GE-S5-displacement`) via `IsQuotientCoveringMap.deckIsometry` and `Manifold.exists_lt_of_riemannianEDist_lt` (adapting the idea of `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Proof.lean` without wrapping or importing `Section05`).
 
 ## Open issues
 

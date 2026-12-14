@@ -1,6 +1,6 @@
 # Theorem 1.1 · blueprint and adopted constitutional surface
 
-Prepared for the Math Verification coordinator by the mathematical orchestrator, Codex gpt-6.3-astra high, dispatch `ctx_f2436e50323e`. Candidate version 1 uses `formalize-thm11` at `3f0b690`. All paths in this packet are relative to the repository except local links. The Lean project lives under `formalization_Yangyang/`; blueprint/, campaign/ and formalization.json are at the repository root (moved 2026-12-13). The follow-up draft by `ctx_621695412063` includes Lean interfaces and the source-review revisions. No declaration is frozen or independently accepted.
+Prepared for the Math Verification coordinator by the mathematical orchestrator, Codex gpt-6.3-astra high, dispatch `ctx_f2436e50323e`. Candidate version 1 uses `formalize-thm11` at `3f0b690`. All paths in this packet are relative to the repository except local links. The Lean project lives under `formalization/`; blueprint/, campaign/ and formalization.json are at the repository root (moved 2026-12-13). The follow-up draft by `ctx_621695412063` includes Lean interfaces and the source-review revisions. No declaration is frozen or independently accepted.
 
 **Review scope.** The source re-check passed at `66dfba71d`. The coordinator adopted the 27 declarations below for dual Lean statement review. The largest open part of Theorem 1.1 is the individual-orbit assertion. In particular, the available reduction assumes both persistence of individual orbits and selection at nearby metrics. A separate topological case split is needed because §5 assumes negative Euler characteristic.
 
@@ -45,33 +45,33 @@ Names are in `GrassmannianYangyang`. Each file under `GrassmannianYangyang/Froze
 
 | Node | Declaration | File and line | Provenance |
 | --- | --- | --- | --- |
-| [GE-D1-metric](nodes/GE-D1-metric.md) | `SmoothMetric` | [Geometry/SmoothMetric.lean:16](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/SmoothMetric.lean#L16) | Reused |
-| [GE-D1-lines](nodes/GE-D1-lines.md) | `TangentLines` | [Geometry/TangentLines.lean:17](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/TangentLines.lean#L17) | Reused |
-| [GE-D1-normal](nodes/GE-D1-normal.md) | `areaProbability` | [Geometry/AreaProbability.lean:17](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/AreaProbability.lean#L17) | Reused |
-| [GE-D1-sphere](nodes/GE-D1-sphere.md) | `UnitSphere` | [Geometry/UnitSphere.lean:17](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/UnitSphere.lean#L17) | Reused |
-| [GE-D1-base](nodes/GE-D1-base.md) | `baseProjection` | [Geometry/BaseProjection.lean:17](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/BaseProjection.lean#L17) | Reused |
-| [GE-D1-flow](nodes/GE-D1-flow.md) | `geodesicFlow` | [Geometry/GeodesicFlow.lean:17](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/GeodesicFlow.lean#L17) | Reused |
-| [GE-D1-line](nodes/GE-D1-line.md) | `lineProjection` | [Geometry/LineProjection.lean:18](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/LineProjection.lean#L18) | Reused |
-| [GE-D1-liouville](nodes/GE-D1-liouville.md) | `liouville` | [Geometry/Liouville.lean:19](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/Liouville.lean#L19) | Reused |
-| [GE-D1-law](nodes/GE-D1-law.md) | `lineProbability` | [Geometry/LineProbability.lean:20](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/LineProbability.lean#L20) | Reused |
-| [GE-D1-orbit](nodes/GE-D1-orbit.md) | `MarkedOrbit` | [Geometry/MarkedOrbit.lean:17](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/MarkedOrbit.lean#L17) | Reused |
-| [GE-D1-projected](nodes/GE-D1-projected.md) | `ProjectedEquidistributed` | [Geometry/ProjectedEquidistributed.lean:17](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/ProjectedEquidistributed.lean#L17) | Reused |
-| [GE-D1-region](nodes/GE-D1-region.md) | `NoConjugatePoints` | [Geometry/NoConjugatePoints.lean:18](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/NoConjugatePoints.lean#L18) | Reused |
-| [GE-D1-reverse](nodes/GE-D1-reverse.md) | `reversal` | [Geometry/Reversal.lean:17](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/Reversal.lean#L17) | Reused |
-| [GE-D1-admissible](nodes/GE-D1-admissible.md) | `admissible` | [Geometry/Admissible.lean:22](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/Admissible.lean#L22) | Reused |
-| [GE-D1-sym](nodes/GE-D1-sym.md) | `symmetrizedOrbit` | [Geometry/SymmetrizedOrbit.lean:18](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/SymmetrizedOrbit.lean#L18) | Reused |
-| [GE-D2-radial](nodes/GE-D2-radial.md) | `radial` | [Geometry/Radial.lean:17](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/Radial.lean#L17) | Reused |
-| [GE-D2-ref](nodes/GE-D2-ref.md) | `referenceOrbit` | [Geometry/ReferenceOrbit.lean:20](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/ReferenceOrbit.lean#L20) | Reused |
-| [GE-D4-chi](nodes/GE-D4-chi.md) | `surfaceEuler` | [Geometry/SurfaceEuler.lean:16](../formalization_Yangyang/GrassmannianYangyang/Frozen/Geometry/SurfaceEuler.lean#L16) | New |
-| [GE-P5.3](nodes/GE-P5.3.md) | `proposition53` | [Paper/Proposition53.lean:24](../formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/Proposition53.lean#L24) | Adapted |
-| [GE-S2-closed](nodes/GE-S2-closed.md) | `closedNoConjugate` | [Paper/ClosedNoConjugate.lean:17](../formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ClosedNoConjugate.lean#L17) | Adapted |
-| [GE-P3.5](nodes/GE-P3.5.md) | `proposition35` | [Paper/Proposition35.lean:20](../formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/Proposition35.lean#L20) | Adapted |
-| [GE-S6-empty](nodes/GE-S6-empty.md) | `emptyInteriorOfNonnegativeEuler` | [Paper/EmptyInteriorOfNonnegativeEuler.lean:17](../formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/EmptyInteriorOfNonnegativeEuler.lean#L17) | New |
-| [GE-S5-move](nodes/GE-S5-move.md) | `orbitPersistence` | [Paper/OrbitPersistence.lean:21](../formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/OrbitPersistence.lean#L21) | Adapted |
-| [GE-T1.3](nodes/GE-T1.3.md) | `theorem13` | [Paper/Theorem13.lean:27](../formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/Theorem13.lean#L27) | Adapted |
-| [GE-T1.4](nodes/GE-T1.4.md) | `theorem14` | [Paper/Theorem14.lean:24](../formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/Theorem14.lean#L24) | Adapted |
-| [GE-T1.1](nodes/GE-T1.1.md) | `theorem11` | [Paper/Theorem11.lean:24](../formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/Theorem11.lean#L24) | Adapted |
-| [GE-C1.2](nodes/GE-C1.2.md) | `corollary12` | [Paper/Corollary12.lean:18](../formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/Corollary12.lean#L18) | Adapted |
+| [GE-D1-metric](nodes/GE-D1-metric.md) | `SmoothMetric` | [Geometry/SmoothMetric.lean:16](../formalization/GrassmannianYangyang/Frozen/Geometry/SmoothMetric.lean#L16) | Reused |
+| [GE-D1-lines](nodes/GE-D1-lines.md) | `TangentLines` | [Geometry/TangentLines.lean:17](../formalization/GrassmannianYangyang/Frozen/Geometry/TangentLines.lean#L17) | Reused |
+| [GE-D1-normal](nodes/GE-D1-normal.md) | `areaProbability` | [Geometry/AreaProbability.lean:17](../formalization/GrassmannianYangyang/Frozen/Geometry/AreaProbability.lean#L17) | Reused |
+| [GE-D1-sphere](nodes/GE-D1-sphere.md) | `UnitSphere` | [Geometry/UnitSphere.lean:17](../formalization/GrassmannianYangyang/Frozen/Geometry/UnitSphere.lean#L17) | Reused |
+| [GE-D1-base](nodes/GE-D1-base.md) | `baseProjection` | [Geometry/BaseProjection.lean:17](../formalization/GrassmannianYangyang/Frozen/Geometry/BaseProjection.lean#L17) | Reused |
+| [GE-D1-flow](nodes/GE-D1-flow.md) | `geodesicFlow` | [Geometry/GeodesicFlow.lean:17](../formalization/GrassmannianYangyang/Frozen/Geometry/GeodesicFlow.lean#L17) | Reused |
+| [GE-D1-line](nodes/GE-D1-line.md) | `lineProjection` | [Geometry/LineProjection.lean:18](../formalization/GrassmannianYangyang/Frozen/Geometry/LineProjection.lean#L18) | Reused |
+| [GE-D1-liouville](nodes/GE-D1-liouville.md) | `liouville` | [Geometry/Liouville.lean:19](../formalization/GrassmannianYangyang/Frozen/Geometry/Liouville.lean#L19) | Reused |
+| [GE-D1-law](nodes/GE-D1-law.md) | `lineProbability` | [Geometry/LineProbability.lean:20](../formalization/GrassmannianYangyang/Frozen/Geometry/LineProbability.lean#L20) | Reused |
+| [GE-D1-orbit](nodes/GE-D1-orbit.md) | `MarkedOrbit` | [Geometry/MarkedOrbit.lean:17](../formalization/GrassmannianYangyang/Frozen/Geometry/MarkedOrbit.lean#L17) | Reused |
+| [GE-D1-projected](nodes/GE-D1-projected.md) | `ProjectedEquidistributed` | [Geometry/ProjectedEquidistributed.lean:17](../formalization/GrassmannianYangyang/Frozen/Geometry/ProjectedEquidistributed.lean#L17) | Reused |
+| [GE-D1-region](nodes/GE-D1-region.md) | `NoConjugatePoints` | [Geometry/NoConjugatePoints.lean:18](../formalization/GrassmannianYangyang/Frozen/Geometry/NoConjugatePoints.lean#L18) | Reused |
+| [GE-D1-reverse](nodes/GE-D1-reverse.md) | `reversal` | [Geometry/Reversal.lean:17](../formalization/GrassmannianYangyang/Frozen/Geometry/Reversal.lean#L17) | Reused |
+| [GE-D1-admissible](nodes/GE-D1-admissible.md) | `admissible` | [Geometry/Admissible.lean:22](../formalization/GrassmannianYangyang/Frozen/Geometry/Admissible.lean#L22) | Reused |
+| [GE-D1-sym](nodes/GE-D1-sym.md) | `symmetrizedOrbit` | [Geometry/SymmetrizedOrbit.lean:18](../formalization/GrassmannianYangyang/Frozen/Geometry/SymmetrizedOrbit.lean#L18) | Reused |
+| [GE-D2-radial](nodes/GE-D2-radial.md) | `radial` | [Geometry/Radial.lean:17](../formalization/GrassmannianYangyang/Frozen/Geometry/Radial.lean#L17) | Reused |
+| [GE-D2-ref](nodes/GE-D2-ref.md) | `referenceOrbit` | [Geometry/ReferenceOrbit.lean:20](../formalization/GrassmannianYangyang/Frozen/Geometry/ReferenceOrbit.lean#L20) | Reused |
+| [GE-D4-chi](nodes/GE-D4-chi.md) | `surfaceEuler` | [Geometry/SurfaceEuler.lean:16](../formalization/GrassmannianYangyang/Frozen/Geometry/SurfaceEuler.lean#L16) | New |
+| [GE-P5.3](nodes/GE-P5.3.md) | `proposition53` | [Paper/Proposition53.lean:24](../formalization/GrassmannianYangyang/Frozen/Paper/Proposition53.lean#L24) | Adapted |
+| [GE-S2-closed](nodes/GE-S2-closed.md) | `closedNoConjugate` | [Paper/ClosedNoConjugate.lean:17](../formalization/GrassmannianYangyang/Frozen/Paper/ClosedNoConjugate.lean#L17) | Adapted |
+| [GE-P3.5](nodes/GE-P3.5.md) | `proposition35` | [Paper/Proposition35.lean:20](../formalization/GrassmannianYangyang/Frozen/Paper/Proposition35.lean#L20) | Adapted |
+| [GE-S6-empty](nodes/GE-S6-empty.md) | `emptyInteriorOfNonnegativeEuler` | [Paper/EmptyInteriorOfNonnegativeEuler.lean:17](../formalization/GrassmannianYangyang/Frozen/Paper/EmptyInteriorOfNonnegativeEuler.lean#L17) | New |
+| [GE-S5-move](nodes/GE-S5-move.md) | `orbitPersistence` | [Paper/OrbitPersistence.lean:21](../formalization/GrassmannianYangyang/Frozen/Paper/OrbitPersistence.lean#L21) | Adapted |
+| [GE-T1.3](nodes/GE-T1.3.md) | `theorem13` | [Paper/Theorem13.lean:27](../formalization/GrassmannianYangyang/Frozen/Paper/Theorem13.lean#L27) | Adapted |
+| [GE-T1.4](nodes/GE-T1.4.md) | `theorem14` | [Paper/Theorem14.lean:24](../formalization/GrassmannianYangyang/Frozen/Paper/Theorem14.lean#L24) | Adapted |
+| [GE-T1.1](nodes/GE-T1.1.md) | `theorem11` | [Paper/Theorem11.lean:24](../formalization/GrassmannianYangyang/Frozen/Paper/Theorem11.lean#L24) | Adapted |
+| [GE-C1.2](nodes/GE-C1.2.md) | `corollary12` | [Paper/Corollary12.lean:18](../formalization/GrassmannianYangyang/Frozen/Paper/Corollary12.lean#L18) | Adapted |
 
 ### Deferred definitions
 

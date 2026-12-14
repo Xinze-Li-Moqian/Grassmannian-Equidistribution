@@ -63,7 +63,7 @@ Since this holds for all `0 < λ < 1` and `C > 1`, every `y < (1 : ℝ≥0∞)` 
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.crossingJacobian` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/CrossingJacobian.lean` (fingerprint `n1:00000000fd8ec0a8`). Provider `GrassmannianYangyang.Provider.crossingJacobian` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/CrossingJacobian.lean` (`layer: paper`, proved at commit `a28f3bc2e039a3e96c3510ff481f24fce92a2a4c`, sha256 `664a2145b581cbc9ddcb6fb74ef6d615f3fe70473771d74a88cd53c91f043073`) proves the crossing Jacobian estimate directly via `TauCeti.Manifold.isLocalDiffeomorphAt_prodMk_proj_riemannianExp_zeroSection`, compactness/connectedness diagonal continuity of `T`, and a localized linear-ellipse minorant.
+Frozen target `GrassmannianYangyang.crossingJacobian` in `formalization/GrassmannianYangyang/Frozen/Paper/CrossingJacobian.lean` (fingerprint `n1:00000000fd8ec0a8`). Provider `GrassmannianYangyang.Provider.crossingJacobian` in `formalization/GrassmannianYangyang/Provider/Paper/CrossingJacobian.lean` (`layer: paper`, proved at commit `a28f3bc2e039a3e96c3510ff481f24fce92a2a4c`, sha256 `664a2145b581cbc9ddcb6fb74ef6d615f3fe70473771d74a88cd53c91f043073`) proves the crossing Jacobian estimate directly via `TauCeti.Manifold.isLocalDiffeomorphAt_prodMk_proj_riemannianExp_zeroSection`, compactness/connectedness diagonal continuity of `T`, and a localized linear-ellipse minorant.
 
 ## Open issues
 

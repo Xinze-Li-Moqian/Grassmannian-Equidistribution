@@ -1,8 +1,21 @@
 # Grassmannian equidistribution in Lean
 
-Open this directory as a standalone Lake project. The [working manuscript](../overleaf/main.tex)
-sets the labels. The [reference edition](../paper/main.tex) contains the longer proofs.
-The two editions differ in several places listed in the [mathematical index](INFRASTRUCTURE.md#manuscript-crosswalk).
+Open this directory as a single Lake project. The three library targets share
+one Lean toolchain, dependency manifest and build cache.
+
+| Import | Scope | Proof status |
+| --- | --- | --- |
+| [GrassmannianEquidistribution](GrassmannianEquidistribution.lean) | Shared mathematical library and paper results | Default target, no placeholders |
+| [ExternalInputs](ExternalInputs.lean) | Literature statements and their applications to the strict library | Conditional, checked by [external.py](scripts/external.py) |
+| [GrassmannianYangyang](GrassmannianYangyang.lean) | Yangyang Li's proofs of Theorems 1.1, 1.3, 1.4 and Corollary 1.2 | Conditional, checked by [AuditCombined.lean](scripts/AuditCombined.lean) |
+
+Both conditional targets import the strict library independently. The
+[proof guide](GrassmannianYangyang/README.md) follows the theorem numbering
+at the time of the [blueprint](../blueprint/nodes/). For later manuscript
+revisions compare the actual statements in the [working manuscript](../overleaf/main.tex)
+and [reference edition](../paper/main.tex).
+
+## Strict library checkpoints
 
 **Phase 2 · Lemma 3.3.** [`GrassmannianEquidistribution.lemma33`](GrassmannianEquidistribution/Paper/ConjugatePoints/Analytic.lean#L38)
 is the geometric theorem on the unit tangent bundle of any closed oriented
@@ -34,6 +47,11 @@ lake build
 lake test
 lake lean Infrastructure.lean
 python3 scripts/inventory.py        # standard library only
+
+# Conditional results and joint checks
+lake build ExternalInputs GrassmannianYangyang
+python3 scripts/external.py
+lake env lean scripts/AuditCombined.lean
 ```
 
 The first build can take time to compile Tau Ceti. [lakefile.toml](lakefile.toml),
@@ -56,7 +74,7 @@ open GrassmannianEquidistribution GrassmannianEquidistribution.Microlocal
 #check FlatModel.boundarySeries_origin
 ```
 
-The [root](GrassmannianEquidistribution.lean) exports the entire library. The
+The [root](GrassmannianEquidistribution.lean) exports the strict library. The
 `Microlocal` **namespace** survives the directory change so existing expressions
 continue to elaborate. To import a single result, use its current file path.
 For example, the following builds the smooth orbit argument without importing
@@ -74,10 +92,8 @@ lake build GrassmannianEquidistribution.Paper.ConjugatePoints.SmoothOrbit
 | [Examples](GrassmannianEquidistribution/Examples/) | A smooth nonanalytic function and a flat motion independent of the paper |
 | [Paper](GrassmannianEquidistribution/Paper/) | Admissibility and cumulative convergence, angular orbit data, Lemma 3.3 on surfaces and the flat application |
 
-The first four branches contain 105 modules and never import `Paper`, even
-indirectly. The 13 modules under `Paper` specialize this material. Topics
-represented only by upstream results have entries in [Infrastructure.lean](Infrastructure.lean)
-until there are local declarations to place in a subject directory.
+See the [inventory](INVENTORY.md) for all current subject areas and modules.
+[Infrastructure.lean](Infrastructure.lean) also lists relevant upstream results.
 
 ## Find a result or reproduce the checkpoint
 

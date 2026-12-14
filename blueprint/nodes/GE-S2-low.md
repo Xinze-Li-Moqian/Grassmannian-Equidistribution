@@ -57,7 +57,7 @@ Justification: For k=0 the density equals one on almost every fibre. Reversal in
 
 ## Lean correspondence
 
-Unconditional provider `GrassmannianYangyang.Provider.lowModes` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/LowModes.lean`, rewriting and adapting the proof directly for `GrassmannianYangyang.lowModes` without importing or wrapping `Paper.Section02.Lemma_2_6.Admissible`, `Paper.Section02.Lemma_2_6.Generator`, or `Paper.Section03.Proposition_3_4.ModePairing`, and without invoking `GE-X-blpSmoothProjection` (depends only on `[propext, Classical.choice, Quot.sound]`).
+Unconditional provider `GrassmannianYangyang.Provider.lowModes` in `formalization/GrassmannianYangyang/Provider/Paper/LowModes.lean`, rewriting and adapting the proof directly for `GrassmannianYangyang.lowModes` without importing or wrapping `Paper.Section02.Lemma_2_6.Admissible`, `Paper.Section02.Lemma_2_6.Generator`, or `Paper.Section03.Proposition_3_4.ModePairing`, and without invoking `GE-X-blpSmoothProjection` (depends only on `[propext, Classical.choice, Quot.sound]`).
 
 - Step 1 (`IsDistribution`, `IsRealDistribution`, `WeakFirstIntegral`): `pairing_isDistribution`, `pairing_isReal`, `orbit_hasDerivAt_in_chart`, `flowDerivative_eq_in_chart`, `smoothAtDirection_orbit_hasDerivAt`, `continuous_flowDerivative_of_smooth`, and `weakFirstIntegral_of_admissible` (differentiating smooth angular-frame tests directly along unit geodesic orbits on `UnitSphere g` and applying `GrassmannianEquidistribution.integral_generator_eq_zero`).
 - Step 2 (canonical density bound & measurability): `modeDensity_norm_le_one`, `measurable_modeDensity_aux`, and `modeDensity_turn_aux`.

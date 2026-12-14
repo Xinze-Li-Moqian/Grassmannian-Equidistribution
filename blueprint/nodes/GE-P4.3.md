@@ -77,7 +77,7 @@ Since `0 ≤ Real.sqrt (1 - dot z w ^ 2)` everywhere, `0 ≤ J` (`integral_nonne
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.angularRigidity` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularRigidity.lean` (fingerprint `n1:00000000e72ba411`), formalizing Proposition 4.3 (`paper/sections/04-currents.tex:249-263`, `eq:angular-bound`). Provider `GrassmannianYangyang.Provider.angularRigidity` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AngularRigidity.lean` (`layer: paper`) implements Proposition 4.3 by assembling `GE-S4-first` (`GrassmannianYangyang.angularLowerBound`), `GE-S4-max` (`GrassmannianYangyang.angularMaximum`), and `GE-S4-crofton` (`GrassmannianYangyang.crofton`) together with Mathlib's `Measure.condKernel` disintegration.
+Frozen target `GrassmannianYangyang.angularRigidity` in `formalization/GrassmannianYangyang/Frozen/Paper/AngularRigidity.lean` (fingerprint `n1:00000000e72ba411`), formalizing Proposition 4.3 (`paper/sections/04-currents.tex:249-263`, `eq:angular-bound`). Provider `GrassmannianYangyang.Provider.angularRigidity` in `formalization/GrassmannianYangyang/Provider/Paper/AngularRigidity.lean` (`layer: paper`) implements Proposition 4.3 by assembling `GE-S4-first` (`GrassmannianYangyang.angularLowerBound`), `GE-S4-max` (`GrassmannianYangyang.angularMaximum`), and `GE-S4-crofton` (`GrassmannianYangyang.crofton`) together with Mathlib's `Measure.condKernel` disintegration.
 
 Original proof ingredients in `formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean` are reference source only (rewrite-not-link rule).
 

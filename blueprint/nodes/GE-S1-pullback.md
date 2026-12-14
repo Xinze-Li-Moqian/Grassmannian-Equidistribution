@@ -57,7 +57,7 @@ Justification: The bilinear hypothesis makes $F_n$ an isometry from $k_n$ to $h_
 
 ## Lean correspondence
 
-- Provider: `GrassmannianYangyang.Provider.pullbackPeriodicMarks` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/PullbackPeriodicMarks.lean` (native proof importing only `GrassmannianYangyang.Frozen.Geometry.*` and `TauCeti.*`, with no `GrassmannianEquidistribution.Paper.*` imports).
+- Provider: `GrassmannianYangyang.Provider.pullbackPeriodicMarks` in `formalization/GrassmannianYangyang/Provider/Paper/PullbackPeriodicMarks.lean` (native proof importing only `GrassmannianYangyang.Frozen.Geometry.*` and `TauCeti.*`, with no `GrassmannianEquidistribution.Paper.*` imports).
 - Step 1 (smooth convergence of pullbacks): uses `ContMDiffRiemannianMetric.tendsto_chartCk_iff` and `ContMDiffRiemannianMetric.chartMetric_pullback` together with uniform `iteratedFDeriv` convergence under bilinear maps and composition with chart maps converging smoothly to `id`.
 - Step 2 (unit norm and unit mark): uses the pointwise pullback inner-product identity and `ContMDiffRiemannianMetric.norm_sq` to form the `UnitSphere` element at `z.val`.
 - Step 3 (return transfer): uses `ContMDiffRiemannianMetric.pullbackRiemannianIsometry`, `maximalGeodesic`, and `UnitTangent.velocity_lift` to identify the image geodesic velocity with `geodesicFlow` and deduce the return at `T n`.

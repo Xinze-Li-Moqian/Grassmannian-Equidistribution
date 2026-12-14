@@ -73,7 +73,7 @@ Justification: By definition, `unnormalizedLiouville g = (area g).mass • (liou
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.angularMaximum` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularMaximum.lean` (fingerprint `n1:00000000b3503e8a`). Provider `GrassmannianYangyang.Provider.angularMaximum` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AngularMaximum.lean` (`layer: paper`) proves the even-Fourier deficit identity, sharp upper bound `J ≤ (2 / π) A_g`, and both equality characterizations natively using `GE-S4-sine` (`GrassmannianYangyang.sineSeries`), `GE-S2-disint` (`GrassmannianYangyang.disintegrationAdmissible`), `Measure.compProd`/`condKernel_compProd` uniqueness, and `AddCircle (2 * π)` Fourier uniqueness (no `Section04` wrappers).
+Frozen target `GrassmannianYangyang.angularMaximum` in `formalization/GrassmannianYangyang/Frozen/Paper/AngularMaximum.lean` (fingerprint `n1:00000000b3503e8a`). Provider `GrassmannianYangyang.Provider.angularMaximum` in `formalization/GrassmannianYangyang/Provider/Paper/AngularMaximum.lean` (`layer: paper`) proves the even-Fourier deficit identity, sharp upper bound `J ≤ (2 / π) A_g`, and both equality characterizations natively using `GE-S4-sine` (`GrassmannianYangyang.sineSeries`), `GE-S2-disint` (`GrassmannianYangyang.disintegrationAdmissible`), `Measure.compProd`/`condKernel_compProd` uniqueness, and `AddCircle (2 * π)` Fourier uniqueness (no `Section04` wrappers).
 
 Read-only original reference implementations:
 - `GrassmannianEquidistribution.hasSum_sineAverage_self` (`formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AngularFourier.lean:80`)

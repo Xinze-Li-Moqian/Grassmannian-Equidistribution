@@ -71,13 +71,13 @@ Justification: The second-coset action is a homeomorphism on the endpoint carrie
 
 The candidate gives positive weights and an approximating sequence of individual closed classes on the connected orientation double cover. The same endpoint measures, acted on through the fundamental-group map of the frozen projection, give the projected closed classes. Each downstairs measure includes the second-sheet translate and its weight is halved. Vague convergence of both sequences uses the frozen current topology on the single endpoint space.
 
-- Provider: `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/OrientationCoverCurveDensity.lean` (`GrassmannianYangyang.Provider.orientationCoverCurveDensity`).
+- Provider: `formalization/GrassmannianYangyang/Provider/Paper/OrientationCoverCurveDensity.lean` (`GrassmannianYangyang.Provider.orientationCoverCurveDensity`).
 - Shared Library support modules:
-  - `formalization_Yangyang/GrassmannianYangyang/Library/Measures/KleinDisk.lean`
-  - `formalization_Yangyang/GrassmannianYangyang/Library/Measures/KleinModel.lean`
-  - `formalization_Yangyang/GrassmannianYangyang/Library/Measures/KleinIsometries.lean`
-  - `formalization_Yangyang/GrassmannianYangyang/Library/Measures/KleinStabilizer.lean`
-  - `formalization_Yangyang/GrassmannianYangyang/Library/Measures/KleinVagueExtract.lean`
+  - `formalization/GrassmannianYangyang/Library/Measures/KleinDisk.lean`
+  - `formalization/GrassmannianYangyang/Library/Measures/KleinModel.lean`
+  - `formalization/GrassmannianYangyang/Library/Measures/KleinIsometries.lean`
+  - `formalization/GrassmannianYangyang/Library/Measures/KleinStabilizer.lean`
+  - `formalization/GrassmannianYangyang/Library/Measures/KleinVagueExtract.lean`
 
 ## Open issues
 

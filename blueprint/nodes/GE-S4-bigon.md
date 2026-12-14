@@ -58,7 +58,7 @@ Justification: Let `a, b : Icc (0 : ℝ) s` with `(a.val, b.val) ∈ hits s z w`
 
 ## Lean correspondence
 
-Frozen target `GrassmannianYangyang.uniqueCrossing` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/UniqueCrossing.lean` (fingerprint `n1:00000000f74043b0`). Planned provider: `GrassmannianYangyang.Provider.uniqueCrossing` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/UniqueCrossing.lean` (`layer: paper`), using pinned Mathlib/TauCeti covering-map and flow APIs (`campaign/worker-reports/angular-prep-bigon-jac.md`).
+Frozen target `GrassmannianYangyang.uniqueCrossing` in `formalization/GrassmannianYangyang/Frozen/Paper/UniqueCrossing.lean` (fingerprint `n1:00000000f74043b0`). Planned provider: `GrassmannianYangyang.Provider.uniqueCrossing` in `formalization/GrassmannianYangyang/Provider/Paper/UniqueCrossing.lean` (`layer: paper`), using pinned Mathlib/TauCeti covering-map and flow APIs (`campaign/worker-reports/angular-prep-bigon-jac.md`).
 
 ## Open issues
 

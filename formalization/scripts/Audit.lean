@@ -20,7 +20,8 @@ run_cmd do
     String.intercalate "," ((ns.map toString).qsort (· < ·)).toList
   let mut owners : NameSet := {}
   for mod in env.header.moduleNames, data in env.header.moduleData do
-    if (`ExternalInputs).isPrefixOf mod then throwError "external module in strict closure: {mod}"
+    if [`ExternalInputs, `GrassmannianYangyang, `GrassmannianPorted].any (·.isPrefixOf mod) then
+      throwError "non-strict module in strict closure: {mod}"
     unless root.isPrefixOf mod do continue
     unless data.isModule do throwError "missing module header in {mod}"
     for n in data.constNames, ci in data.constants do

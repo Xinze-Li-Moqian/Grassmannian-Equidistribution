@@ -68,7 +68,7 @@ Justification: Apply [GE-S2-gap](GE-S2-gap.md) to the given open J, compact K⊆
 
 ## Lean correspondence
 
-Unconditional provider `GrassmannianYangyang.Provider.abelMeans` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AbelMeans.lean`, directly assembling the two accepted project theorems `GrassmannianYangyang.abel` (`GE-S2-abel`, `Frozen/Paper/Abel.lean`) and `GrassmannianYangyang.gap` (`GE-S2-gap`, `Frozen/Paper/Gap.lean`) without importing or wrapping `Paper.Section02.Lemma_2_7.*` (depends only on `[propext, Classical.choice, Quot.sound]`).
+Unconditional provider `GrassmannianYangyang.Provider.abelMeans` in `formalization/GrassmannianYangyang/Provider/Paper/AbelMeans.lean`, directly assembling the two accepted project theorems `GrassmannianYangyang.abel` (`GE-S2-abel`, `Frozen/Paper/Abel.lean`) and `GrassmannianYangyang.gap` (`GE-S2-gap`, `Frozen/Paper/Gap.lean`) without importing or wrapping `Paper.Section02.Lemma_2_7.*` (depends only on `[propext, Classical.choice, Quot.sound]`).
 
 - Steps 1–2 (radial Herglotz formula for any angular probability `ν` and distributional Abel limit as `r ↑ 1` against smooth tests): `GrassmannianYangyang.abel g o μ h F hF` (`GE-S2-abel`).
 - Step 3 (uniform convergence on `K ×ˢ Jᶜ` of every angular derivative order `n : ℕ`): `GrassmannianYangyang.gap` (`GE-S2-gap`).

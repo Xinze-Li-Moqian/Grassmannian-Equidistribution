@@ -1,0 +1,62 @@
+module
+
+public import GrassmannianYangyang.Frozen.Paper.AnalyticWaveFront
+public import GrassmannianYangyang.Frozen.Paper.NormalIndex
+public import GrassmannianYangyang.Frozen.Paper.VerticalModes
+public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+public import GrassmannianYangyang.Frozen.Geometry.Liouville
+public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
+public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
+public import GrassmannianYangyang.Frozen.Geometry.Area
+public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+public import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
+public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart
+import GrassmannianYangyang.Provider.Paper.Clear
+
+@[expose] public noncomputable section
+
+open MeasureTheory Filter TopologicalSpace Module Set
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open scoped GrassmannianEquidistribution.SmoothMetric
+
+namespace GrassmannianYangyang
+
+variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
+  [Fact (finrank ℝ B = 2)] {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
+  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
+
+open Bundle Real
+open GrassmannianEquidistribution.Surface GrassmannianEquidistribution.Microlocal
+open scoped Distributions RealInnerProductSpace
+variable [IsManifold 𝓘(ℝ,B) ω M] (g : SmoothMetric B M)
+  (o : TauCeti.Manifold.Orientation 𝓘(ℝ,B) M (Fin 2)) (ha : g.IsAnalytic)
+local notation "S" => UnitSphere g
+local notation "E" => WithLp 2 (B × ℝ)
+local notation "L" => ContinuousLinearEquiv.symm (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ)
+local notation "R" => RiemannianBundle (fun x : M ↦ TangentSpace 𝓘(ℝ,B) x)
+local notation "RA" => IsContMDiffRiemannianBundle 𝓘(ℝ,B) ω B (fun x : M ↦ TangentSpace 𝓘(ℝ,B) x)
+local notation "D" => (S → ℂ) → ℂ
+
+/-- GE-S3-clear. Local analytic regularity at a negative test. -/
+theorem clear (u : D) :
+    letI : R := ⟨g.toRiemannianMetric⟩
+    letI : RA := ha.bundle
+    let Expansion := fun (u : D) (bound : Option ℝ) ↦
+      (verticalModes g o u).1 ∧ WeakFirstIntegral o u ∧
+      ∀ c : AngularFrame o ω, ∃ a : ℕ → M → ℂ, (∀ n : ℕ, Measurable (a n)) ∧
+        (∀ K : Set M, K ⊆ c.U → IsCompact K → ∃ C : ℝ, (∀ b : ℝ, bound = some b → C ≤ b) ∧
+          ∀ᵐ x ∂(area g).toMeasure, x ∈ K → ∀ n : ℕ, ‖a n x‖ ≤ C) ∧
+        ∀ f : S → ℂ, SmoothTest o f → tsupport f ⊆ c.source →
+          Tendsto (fun n : ℕ ↦ ∑ k ∈ Finset.range n, ∫ z : S,
+            a k (baseProjection g z) * Complex.exp (Complex.I * ((k+1:ℝ) * angleCoord L (c.chart L z))) *
+              f z ∂(liouville g).toMeasure) atTop (𝓝 (u f))
+    let RegularOn := fun (u : D) (V : Set S) (f : S → ℂ) ↦
+      RepresentsOn o (liouville g) u f V ∧ ∀ c : AngularFrame o ω, ∀ z : S, z ∈ V ∩ c.source →
+        AnalyticAt ℝ (f ∘ (c.chart L).symm) (c.chart L z)
+    Expansion u none → ∀ (z : S) (b : ℝ → ℝ), ContDiff ℝ ∞ b → HasCompactSupport b → normalIndex g z b < 0 →
+      ∃ (V : Set S) (f : S → ℂ), IsOpen V ∧ z ∈ V ∧ RegularOn u V f :=
+  Provider.clear g o ha u
+
+end GrassmannianYangyang

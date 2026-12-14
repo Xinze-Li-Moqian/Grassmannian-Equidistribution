@@ -59,7 +59,7 @@ Justification: Since `(p, ξ) ∉ chartAnalyticWaveFrontSet u` for every `ξ : E
 
 ## Lean correspondence
 
-Provider `GrassmannianYangyang.Provider.analyticLocal` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AnalyticLocal.lean` (`layer: paper`) implements `GE-S2-WF-local` (`GrassmannianYangyang.analyticLocal`), adapting the proof structure of `GrassmannianEquidistribution.Microlocal.hasAnalyticRepresentative_of_no_waveFront` (`formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/SingularSupport.lean:39` at `836d63c`) directly against `GrassmannianYangyang.analyticWaveFront` (`GE-D2-wave`) without wrapping the original theorem.
+Provider `GrassmannianYangyang.Provider.analyticLocal` in `formalization/GrassmannianYangyang/Provider/Paper/AnalyticLocal.lean` (`layer: paper`) implements `GE-S2-WF-local` (`GrassmannianYangyang.analyticLocal`), adapting the proof structure of `GrassmannianEquidistribution.Microlocal.hasAnalyticRepresentative_of_no_waveFront` (`formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/SingularSupport.lean:39` at `836d63c`) directly against `GrassmannianYangyang.analyticWaveFront` (`GE-D2-wave`) without wrapping the original theorem.
 
 - Reference declarations in `formalization/` (read as source only):
   - `GrassmannianEquidistribution.Microlocal.isAnalyticDirection_iff_hasAnalyticCutoffs` (`formalization/GrassmannianEquidistribution/Analysis/Distribution/WaveFrontSet/Analytic/ChangeOfVariables.lean:41` at `836d63c`)

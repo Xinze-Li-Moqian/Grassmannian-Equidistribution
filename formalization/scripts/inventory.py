@@ -98,19 +98,22 @@ def sources():
     texts = {".".join(p.relative_to(PACKAGE).with_suffix("").parts): p.read_text() for p in files}
     drivers = set()
     for path, dirs, entries in os.walk(PACKAGE):
-        dirs[:] = [d for d in dirs if d != ".lake"]
+        # The conditional paper library has its own entry point and joint audit.
+        dirs[:] = [d for d in dirs if d != ".lake" and
+                   Path(path) / d != PACKAGE / "GrassmannianYangyang"]
         for entry in entries:
             p = Path(path) / entry
             if p.suffix == ".lean" and p not in files:
                 drivers.add(p.relative_to(PACKAGE).as_posix())
     expected = {"Checks.lean", "Infrastructure.lean", "scripts/Audit.lean", "scripts/CompareAPI.lean"}
+    expected |= {"GrassmannianYangyang.lean", "scripts/AuditCombined.lean"}
     expected |= external.FILES | external.DRIVERS
     external.check_sources()
     require(drivers == expected, f"Review standalone drivers: {drivers ^ expected}")
     for m, text in texts.items():
         require(not re.search(r"\b(?:sorry|sorryAx|admit|native_decide|unsafe)\b|^axiom\s", text, re.M),
                 f"forbidden token in strict source {m}")
-        require(not any(i == "ExternalInputs" or i.startswith("ExternalInputs.")
+        require(not any(i.partition(".")[0] in {"ExternalInputs", "GrassmannianYangyang", "GrassmannianPorted"}
                         for _, i in IMPORT.findall(text)), f"external import in strict module {m}")
     edges = {m: [(i, bool(p)) for p, i in IMPORT.findall(t)] for m, t in texts.items()}
 

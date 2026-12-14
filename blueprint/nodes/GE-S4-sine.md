@@ -58,7 +58,7 @@ Justification: Define `b n = (4 / π) / (4 (n + 1)² - 1)`. For every `n : ℕ`,
 
 ## Lean correspondence
 
-Standalone rewritten provider `GrassmannianYangyang.Provider.sineSeries` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/SineSeries.lean`, proving the frozen statement `GrassmannianYangyang.sineSeries` (`GrassmannianYangyang.Frozen.Paper.SineSeries`, fingerprint `n1:000000009ab4d5de`) directly from Mathlib without importing any `GrassmannianEquidistribution` module.
+Standalone rewritten provider `GrassmannianYangyang.Provider.sineSeries` in `formalization/GrassmannianYangyang/Provider/Paper/SineSeries.lean`, proving the frozen statement `GrassmannianYangyang.sineSeries` (`GrassmannianYangyang.Frozen.Paper.SineSeries`, fingerprint `n1:000000009ab4d5de`) directly from Mathlib without importing any `GrassmannianEquidistribution` module.
 
 Adapted from the Fourier-series route of `GrassmannianEquidistribution.hasSum_absoluteSine` (`formalization/GrassmannianEquidistribution/Analysis/Fourier/Angular/AbsoluteSine.lean:111`, read-only source reference at `836d63c`), rewritten directly to the frozen cosine-series and uniform-majorant statement.
 
