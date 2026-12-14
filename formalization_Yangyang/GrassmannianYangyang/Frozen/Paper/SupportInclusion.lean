@@ -6,6 +6,7 @@ public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
+import GrassmannianYangyang.Provider.Paper.SupportInclusion
 
 @[expose] public noncomputable section
 
@@ -26,6 +27,7 @@ variable (μ : ProbabilityMeasure (UnitSphere g))
 
 /-- GE-L3.1. Support of an admissible probability. -/
 theorem supportInclusion
-    (h : μ ∈ admissible g) : {z | HasConjugatePoints g (fun t ↦ baseProjection g (geodesicFlow g t z))} ⊆ (μ : Measure S).support := by sorry
+    (h : μ ∈ admissible g) : {z | HasConjugatePoints g (fun t ↦ baseProjection g (geodesicFlow g t z))} ⊆ (μ : Measure S).support :=
+  Provider.supportInclusion g μ h
 
 end GrassmannianYangyang
