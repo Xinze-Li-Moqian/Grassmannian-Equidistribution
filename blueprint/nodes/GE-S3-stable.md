@@ -34,29 +34,27 @@ See [GE-D2-return](GE-D2-return.md), [GE-D2-KS](GE-D2-KS.md).
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:176–192).
+Outline. Expand paper/sections/03-conjugate-points.tex:176–181. Adapt `GrassmannianEquidistribution.SmoothMetric.hyperbolic_saddle` by comparing two transverse germs and `GrassmannianEquidistribution.stableGraph_of_saddle` by tracking the trapping condition through the change of coordinates.
 
-~~~tex
-Take an analytic transverse section $\Sigma$ through $p\in\Gamma$.
-Its local return is analytic by the implicit function theorem.
-By the analytic stable manifold theorem
-\cite[Theorem~3.1]{AbbondandoloMajer}, choose analytic coordinates
-on $\Sigma$ with $p=(0,0)$ and the local stable curve given by
-$y=0$. If the germ of $u|_\Sigma-c$ at $p$ is nonzero, its
-convergent power series gives
-\[
- u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0 .
-\]
-Successive returns of the forward tail of the transverse homoclinic
-give distinct points $(x_n,0)\to(0,0)$, $x_n\ne0$, at which global
-unstable arcs cross the local stable curve transversely. Along each
-arc $u=c$. Dividing by $y^m$ off the stable curve and taking the
-limit at the crossing gives $B(x_n,0)=0$. This contradicts the
-one-variable analytic identity theorem. The argument allows negative
-multipliers and complex-valued $u$.
-~~~
+### Step 1: Construct regular analytic flow coordinates
 
-Use [GE-X-abbondandoloMajer](GE-X-abbondandoloMajer.md), [GE-X-symplecticReturn](GE-X-symplecticReturn.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:176-181.
+Justification: Write p=a.point and T=a.period. The unit bundle is the analytic level set g(v,v)=1 in the tangent bundle, regular since the radial derivative is 2. Its geodesic vector field X is analytic by the Christoffel formula and nonzero since its base projection is the unit vector. Local analytic dependence for the geodesic ODE gives the analytic flow germ at time zero and, by finitely many compositions along the compact time segment, at time T near p. In local analytic coordinates choose a plane complementary to X(p) and parametrize it by an analytic slice s with s(0)=p. The map (t,y)↦φₜs(y) has invertible derivative at zero. Its analytic local inverse e gives FlowCoordinates, with clock and projection π. The slice into the ambient tangent bundle is analytic. Extend π locally to nonzero tangent vectors by first normalizing v↦v/√g(v,v), and arbitrarily elsewhere. This verifies the ambient extension in Regular. The map R=π∘φ_T∘s fixes zero and is analytic there, hence e is a ReturnChart.
+
+### Step 2: Transfer the determinant to this section
+
+Justification: Use [GE-X-symplecticReturn](GE-X-symplecticReturn.md) at the given marked period to get σ,P,δ with σ(Pu)=φ_{δ(u)}σ(u) near zero and δ(0)=T. Put H=π∘σ. The prescribed horizontal and covariant vertical derivatives of σ identify its tangent image with p⊥⊕p⊥ in the connection splitting. This is complementary to the flow line spanned by (p,0) in velocity notation. Thus DH(0) is invertible since Dπ kills precisely that line. Write σ(u)=φ_{τ(u)}s(Hu) with τ the box clock. Then H(Pu)=R(Hu) near zero, since the extra time δ(u)−T+τ(u) tends to zero and projection is unchanged by small time shifts near p. Differentiation conjugates DP(0) to DR(0). The given symplectic form is nonzero in dimension two, so preservation forces determinant one and hence det DR(0)=1.
+
+### Step 3: Apply the analytic graph theorem in an eigenbasis
+
+Justification: HyperbolicReturn excludes every unit-modulus multiplier of this regular chart. Nonreal roots would be conjugate with product one and a repeated real root would be ±1. Thus there are distinct real eigenvalues λ,ν with 0<|λ|<1<|ν|. Change the transverse coordinates linearly to the corresponding eigenbasis, leaving time unchanged. Denote the new analytic return by f. Its derivative is diagonal and invertible. Restrict by the analytic inverse function theorem to an open partial homeomorphism with analytic inverse. Apply [GE-X-abbondandoloMajer](GE-X-abbondandoloMajer.md) at order ω with real factors and the maximum norm. The stable and inverse unstable norms are |λ| and 1/|ν|. Choose an allowed radius R₀>0 within the germ agreement domain. The graph y=w(x) on |x|≤R₀ equals the points trapped in the closed R₀-ball and converging to zero. The restricted return and the actual return have identical iterates as long as they stay in this ball. Also w is analytic near zero with w(0)=w′(0)=0.
+
+### Step 4: Straighten the graph without changing the flow time
+
+Justification: Use Ψ(x,y)=(x,y+w(x)) from new transverse coordinates to old ones, with inverse subtracting w. Compose the inverse flow box in the eigenbasis with (t,u)↦(t,Ψu) on sufficiently small open sets. The new slice is the previous slice composed with Ψ, and its projection is Ψ⁻¹ composed with the previous projection. This preserves the flow-coordinate law, analytic ambient slice and differentiable ambient extension. Its return G agrees with Ψ⁻¹∘f∘Ψ near zero. Hence it is analytic at zero, with the same diagonal derivative since DΨ(0)=I.
+
+### Step 5: Verify both trapping implications at one radius
+
+Justification: Choose r>0 so the closed r-ball lies in the conjugacy neighborhood and Ψ maps it inside the R₀-ball. If u is trapped there under G and converges to zero, induction transports all iterates by Ψ. The graph criterion implies Ψu lies on the graph, hence u₂=0. Conversely for small |x|, Ψ(x,0) belongs to the graph. Its f-image remains trapped and convergent by dropping the first iterate, so G(x,0)=(a(x),0) locally. Since a(0)=0 and a′(0)=λ, choose |λ|<c<1 and 0<ε<r with |a(x)|≤c|x| for |x|<ε. Induction traps every such axis point inside the r-ball and gives convergence by the geometric bound. This proves the required equivalence in a neighborhood of zero for that single r.
 
 ## Lean correspondence
 
