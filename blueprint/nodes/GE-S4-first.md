@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:354-357"
 package: angular
-statement_inputs: [GE-D4-push, GE-D4-intersection, GE-D1-area]
+statement_inputs: [GE-D4-push, GE-D4-intersection, GE-D1-area, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse, GE-D1-region, GE-D4-chi, GE-D4-current]
 proof_inputs: [GE-S4-short, GE-S4-fatou, GE-S4-diff]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.angularLowerBound
+lean_module: GrassmannianYangyang.Frozen.Paper.AngularLowerBound
 ---
 
 # GE-S4-first: Intersection bounded by angular energy
@@ -53,7 +55,7 @@ Use [GE-S4-short](GE-S4-short.md), [GE-S4-fatou](GE-S4-fatou.md), [GE-S4-diff](G
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Statement candidate `GrassmannianYangyang.angularLowerBound` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularLowerBound.lean` freezes `(currentIntersection act).2 D α α ≤ ENNReal.ofReal J` for any hyperbolic disk universal covering `(q, A, Bdy, act)`, endpoint current `α`, linked-pair fundamental domain `D`, and Markov disintegration `κ` over `area g`, with `J` matching `AngularDifferentiation.lean` (`GE-S4-diff`) and `AngularMaximum.lean` (`GE-S4-max`) definitionally. Metadata approved by coordinator in `a16` (`msg_16b5bbd2a477`).
 
 ## Open issues
 

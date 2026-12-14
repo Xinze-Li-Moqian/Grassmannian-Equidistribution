@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:316-323"
 package: angular
-statement_inputs: [GE-D1-flow, GE-D4-push, GE-D1-area]
+statement_inputs: [GE-D1-flow, GE-D4-push, GE-D1-area, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-reverse, GE-D1-region, GE-D4-chi]
 proof_inputs: [GE-S4-jac]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.crossingFatou
+lean_module: GrassmannianYangyang.Frozen.Paper.CrossingFatou
 ---
 
 # GE-S4-fatou: Fatou and independent time shifts
@@ -48,7 +50,7 @@ Use [GE-S4-jac](GE-S4-jac.md) for this implication. The detailed argument is loc
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Statement candidate `GrassmannianYangyang.crossingFatou` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/CrossingFatou.lean` freezes the Fatou and flow-invariance crossing bound in `ℝ≥0∞` (`crossing ≤ ENNReal.ofReal (s ^ 2) * liminf (fun ε ↦ ENNReal.ofReal (∫ z, ∫ w, kernel T ε z w ∂ν.toMeasure ∂ν.toMeasure)) (𝓝[>] 0)`), matching the `ENNReal` conventions of `GE-S4-jac` (`CrossingJacobian.lean`) and `GE-S4-short` (`ShortIdentity.lean`) and avoiding the conditionally complete `ℝ` `Filter.liminf` junk value. Metadata approved by coordinator in `a16` (`msg_16b5bbd2a477`).
 
 ## Open issues
 

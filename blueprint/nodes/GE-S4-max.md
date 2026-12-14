@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:359-370"
 package: angular
-statement_inputs: [GE-D1-angle, GE-D1-area, GE-D4-mass]
+statement_inputs: [GE-D1-angle, GE-D1-area, GE-D4-mass, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse, GE-D1-region, GE-D4-chi]
 proof_inputs: [GE-S4-sine, GE-S2-disint]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.angularMaximum
+lean_module: GrassmannianYangyang.Frozen.Paper.AngularMaximum
 ---
 
 # GE-S4-max: Sharp fibre inequality and equality
@@ -54,12 +56,14 @@ Use [GE-S4-sine](GE-S4-sine.md), [GE-S2-disint](GE-S2-disint.md) for this implic
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Statement candidate `GrassmannianYangyang.angularMaximum` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularMaximum.lean` freezes the fibrewise even-Fourier deficit identity (using arbitrary orthonormal fibre frames `(e, f)` at `A₀`-a.e. base point), the sharp upper bound `J ≤ (2 / π) * A₀.real univ`, and both equality characterizations (`κ x = angularLaw g x` a.e. and `ν = unnormalizedLiouville g`).
 
-- Import `GrassmannianEquidistribution.hasSum_sineAverage_self` from `formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AngularFourier.lean:80` at `836d63c`.
-- Import `GrassmannianEquidistribution.UnitTangent.meanSine_bound_and_rigidity` from `formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/FiberBound.lean:48` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.angularEnergy_bound` from `formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean:86` at `836d63c`.
-- Import `GrassmannianEquidistribution.SmoothMetric.angularEnergy_admissible` from `formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean:47` at `836d63c`.
+Read-only original reference implementations (to be rewritten/adapted natively in `GrassmannianYangyang` without importing `GrassmannianEquidistribution.Paper.Section*`, per owner rules `msg_54c1f3f45341` and `msg_79fae0527d77`):
+
+- `GrassmannianEquidistribution.hasSum_sineAverage_self` in `formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AngularFourier.lean:80` at `836d63c`.
+- `GrassmannianEquidistribution.UnitTangent.meanSine_bound_and_rigidity` in `formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/FiberBound.lean:48` at `836d63c`.
+- `GrassmannianEquidistribution.SmoothMetric.angularEnergy_bound` in `formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean:86` at `836d63c`.
+- `GrassmannianEquidistribution.SmoothMetric.angularEnergy_admissible` in `formalization/GrassmannianEquidistribution/Paper/Section04/Proposition_4_3/AreaBound.lean:47` at `836d63c`.
 
 ## Open issues
 

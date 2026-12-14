@@ -4,13 +4,15 @@ kind: step
 status: statement-specified
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:274-286"
 package: angular
-statement_inputs: [GE-D4-intersection, GE-D4-push, GE-D1-area]
+statement_inputs: [GE-D4-intersection, GE-D4-push, GE-D1-area, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse, GE-D1-region, GE-D4-chi, GE-D4-current]
 proof_inputs: [GE-S4-bigon, GE-S4-actual, GE-S4-lift]
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.shortIdentity
+lean_module: GrassmannianYangyang.Frozen.Paper.ShortIdentity
 ---
 
 # GE-S4-short: Short-crossing mass
@@ -53,7 +55,7 @@ Use [GE-S4-bigon](GE-S4-bigon.md), [GE-S4-actual](GE-S4-actual.md), [GE-S4-lift]
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+Statement candidate `GrassmannianYangyang.shortIdentity` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ShortIdentity.lean` freezes `crossing = ENNReal.ofReal (s ^ 2) * (currentIntersection act).2 D α α` for any hyperbolic disk universal covering `(q, A, Bdy, act)` representing `α` via `endpointCurrent g q hq` and any Borel fundamental domain `D` for linked pairs. Uses verbatim `dot`, `sine`, `Short`, `hits` from `UniqueCrossing.lean` (`GE-S4-bigon`). Metadata approved by coordinator in `a16` (`msg_16b5bbd2a477`).
 
 ## Open issues
 
