@@ -1,7 +1,7 @@
 ---
 id: GE-L4.2
 kind: lemma
-status: formalized
+status: accepted
 source: "§4 lem:length-bound (overleaf/sections/04-currents.tex:55) · overleaf/sections/04-currents.tex:55-64 · paper/sections/04-currents.tex:207-216 · paper/sections/04-currents.tex:218-241"
 package: currents
 statement_inputs: [GE-D4-length, GE-D4-mass, GE-D1-region, GE-D5-conformal, GE-D1-area, GE-D1-metric, GE-D1-sphere, GE-D4-L, GE-D4-current, GE-D4-intersection]
@@ -68,3 +68,4 @@ The candidate applies the frozen real-valued length in the target metric to the 
 ## Review log
 - 2026-12-13 | reviewer: ctx_214295c735f2 | scope: statement | verdict: pass | campaign/reviews/currents-continuity-length-orbit-statement-v1.md
 - 2026-12-13 | reviewer: ctx_2e8edb3cee52 | scope: expansion | verdict: pass | campaign/reviews/currents-tracking-and-comparison-expansion.md
+- 2026-12-14 | reviewer: ctx_3405a8519713 | scope: acceptance | verdict: pass | campaign/reviews/currents-length-acceptance-v1.md
