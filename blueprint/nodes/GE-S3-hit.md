@@ -60,3 +60,4 @@ Relative to registered literature inputs.
 
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_c12f887f4da6 | scope: statement | verdict: pass | campaign/reviews/support-first-statement-v1.md

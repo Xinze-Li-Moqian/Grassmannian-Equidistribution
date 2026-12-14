@@ -55,3 +55,4 @@ Partial. The cited declarations cover ingredients only.
 - [note] The geometric transfer and measure push are available. The support consequence is used inside the proof of Lemma 3.1.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_c12f887f4da6 | scope: statement | verdict: pass | campaign/reviews/support-first-statement-v1.md
