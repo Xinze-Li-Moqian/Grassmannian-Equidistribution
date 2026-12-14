@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.crofton
 lean_module: GrassmannianYangyang.Frozen.Paper.Crofton
 lean_fingerprint: n1:00000000f2d97084
+provider_target: GrassmannianYangyang.Provider.crofton
+provider_module: GrassmannianYangyang.Provider.Paper.Crofton
+layer: paper
 ---
 
 # GE-S4-crofton: Marked length and self-intersection
@@ -58,7 +61,23 @@ Justification: Convert the finite extended masses to real values and multiply by
 
 ## Lean correspondence
 
-Candidate `GrassmannianYangyang.crofton` uses the same auxiliary disk homeomorphism, covering map, deck action, and induced circle and endpoint-pair actions for both factors. Its first two conclusions give the Liouville self-intersection and length. Its marked-curve conclusions give the ordered pairing and the length for the full marked period. GE-S5-exist realizes each nontrivial class and GE-L5.1 identifies the represented period with the minimum in the class.
+The provider uses the restricted GE-S4-densityAngle marginal directly for
+the arclength preimage of the chosen Borel section. The GE-S4-actual
+crossing set uses the same cover and actions. The transverse predicates
+identify the initial unit vectors and give the lifted measures. Almost
+every first path satisfies the lift and endpoint conditions, and the two
+formulations of its crossing section agree almost everywhere for the
+second transverse measure. The generic Tonelli lemma integrates that
+section and the covering-section lemma recovers the total source mass
+from the open-sheet identities.
+
+The two source measures are the area-scaled Liouville probability and
+the marked-period-scaled symmetrized orbital probability from
+GE-S4-orbit. The pairing formula is evaluated in the extended
+nonnegative reals, then converted to the real pairing and multiplied by
+π/2 for the current length. GE-S5-exist and GE-L5.1 give the paper's
+marked-minimum interpretation. The frozen conclusion already quantifies
+over a marked geodesic.
 
 ## Open issues
 
