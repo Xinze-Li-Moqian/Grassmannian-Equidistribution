@@ -33,21 +33,15 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D1-liouville](GE-D1-liouville.m
 
 ## Proof
 
-Outline. Reference argument (paper/sections/06-conclusion.tex:131–139).
+Outline. Extract the counterexample from the parallel-direction construction of paper/sections/06-conclusion.tex:130–134. GrassmannianEquidistribution.SmoothMetric.admissible and GrassmannianEquidistribution.SmoothMetric.liouville identify the two predicates to compare, with the actual witness supplied by GE-S6-parallel.
 
-~~~tex
-On a flat torus, take normalized area times the probability giving
-mass $1/2$ to each of two fixed opposite directions in a parallel
-frame. This measure satisfies \eqref{eq:conditions} and differs from
-$m_g$. Thus uniform base projection alone need not determine a
-reversal-symmetric invariant probability. In negative Euler
-characteristic, Proposition~\ref{prop:angular} uses both the base
-projection and the endpoint current. This distinction is why the
-selection argument for Theorem~\ref{thm:individual} seeks a
-particular sequence.
-~~~
+### Step 1: Obtain the probability for the fixed flat metric
 
-Use [GE-S6-parallel](GE-S6-parallel.md) for this implication. The detailed argument is located at paper/sections/06-conclusion.tex:130-140.
+Justification: Pass the orientability witness, zero Euler characteristic and pointwise zero scalar curvature to [GE-S6-parallel](GE-S6-parallel.md) at the given metric. Choose its continuous parallel section and then the probability supplied after the section and flow identities.
+
+### Step 2: Retain both required properties
+
+Justification: The first two conjuncts for this same probability give admissibility and inequality to Liouville probability. Introduce it as the existential witness and pair those conjuncts. The additional integral identity describes the witness but imposes no further condition on the conclusion.
 
 ## Lean correspondence
 
