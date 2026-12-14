@@ -1,7 +1,7 @@
 ---
 id: GE-S2-Szego
 kind: step
-status: formalized
+status: accepted
 source: "§2 lem:positive-modes (overleaf/sections/02-preliminaries.tex:167) · overleaf/sections/02-preliminaries.tex:205-220 · paper/sections/02-preliminaries.tex:118-134"
 package: fourier
 statement_inputs: [GE-D2-mode, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]
@@ -83,3 +83,4 @@ projection, mode expansion, Liouville invariance and transport results.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_5dd555bf6c72 | scope: statement | verdict: pass | campaign/reviews/fourier-positive-statement-v1.md
+- 2026-12-14 | reviewer: ctx_7988ccda79f2 | scope: acceptance | verdict: pass | campaign/reviews/fourier-szego-acceptance-v1.md
