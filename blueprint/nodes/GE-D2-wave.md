@@ -1,7 +1,7 @@
 ---
 id: GE-D2-wave
 kind: definition
-status: statement-frozen
+status: accepted
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:254-259 · paper/sections/02-preliminaries.tex:249-258"
 package: fourier
 statement_inputs: []

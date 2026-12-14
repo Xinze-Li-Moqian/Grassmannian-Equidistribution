@@ -79,3 +79,4 @@ end GrassmannianYangyang
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_a87d63136a35 | scope: statement | verdict: pass | campaign/reviews/fourier-definitions-statement-v1.md
+- 2026-12-14 | reviewer: ctx_130eb58ebffe | scope: acceptance | verdict: pass | campaign/reviews/fourier-mode-acceptance-v1.md
