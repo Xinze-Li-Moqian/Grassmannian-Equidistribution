@@ -12,6 +12,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Area
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
 public import GrassmannianEquidistribution.Paper.Definitions.Geometry.AnalyticMetric
 public import GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart
+import GrassmannianYangyang.Provider.Paper.Clear
 
 @[expose] public noncomputable section
 
@@ -55,6 +56,7 @@ theorem clear (u : D) :
       RepresentsOn o (liouville g) u f V ∧ ∀ c : AngularFrame o ω, ∀ z : S, z ∈ V ∩ c.source →
         AnalyticAt ℝ (f ∘ (c.chart L).symm) (c.chart L z)
     Expansion u none → ∀ (z : S) (b : ℝ → ℝ), ContDiff ℝ ∞ b → HasCompactSupport b → normalIndex g z b < 0 →
-      ∃ (V : Set S) (f : S → ℂ), IsOpen V ∧ z ∈ V ∧ RegularOn u V f := by sorry
+      ∃ (V : Set S) (f : S → ℂ), IsOpen V ∧ z ∈ V ∧ RegularOn u V f :=
+  Provider.clear g o ha u
 
 end GrassmannianYangyang
