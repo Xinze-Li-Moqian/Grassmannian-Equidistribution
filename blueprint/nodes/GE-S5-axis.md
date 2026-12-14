@@ -23,6 +23,8 @@ For g∈N and any such lift γ̃ one has γ̃(t+T)=δγ̃(t) for all real t, hen
 
 ## Conventions
 
+Use the pullback length metric upstairs. For fixed endpoints take the infimum of lengths on [0,1] of projected piecewise C¹ paths with continuous lifts joining those endpoints. Local isometry gives equal lengths on the cover. Infimizing over projected paths without fixing the lifted endpoints would forget the deck class. Choose the orientation and lift once so the marked translation is δ, hence the nth traversal uses δⁿ (paper/sections/05-selection.tex:14–19).
+
 Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
 For surface statements take M closed, connected and smooth of real dimension two. Section 5 assumes χ(M)<0. Classes are unoriented, marked periods retain powers. O means smooth interior.

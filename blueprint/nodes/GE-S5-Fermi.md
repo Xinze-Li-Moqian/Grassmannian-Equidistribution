@@ -23,6 +23,8 @@ Here χ≥0 is smooth, nonzero and compactly supported inside the arc, Δ=div gr
 
 ## Conventions
 
+Take s to be unit arclength and r signed normal distance in a local choice of unit normal. The cutoff in r is identically one near zero. Reversing that normal does not change the second jet of −r²χ(s)/2. On the trace the value and gradient vanish and Δf=−χ, so the curvature increments add even when the supports overlap. The sign restriction belongs to the later index argument (paper/sections/05-selection.tex:62–95).
+
 Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
 Use the isolated-arc calculation in paper/sections/05-selection.tex:62–76 also for the proposed smooth prime-return helper. The subsequent periodic index argument stays outside the project route.

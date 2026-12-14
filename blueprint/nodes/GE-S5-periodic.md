@@ -23,6 +23,8 @@ In particular, no marked orbit at g∈O admits a fixed nonzero transverse vector
 
 ## Conventions
 
+On [0,T] write J=yN in a parallel unit normal, with N(T)=σN(0), σ=±1. The fixed-vector condition for the actual marked return is (y(T),y′(T))=σ(y(0),y′(0)). Thus y(T)y′(T)=y(0)y′(0), even in the antiperiodic case. Use the holonomy sign of the marked traversal, including powers (paper/sections/05-selection.tex:78–95).
+
 Write N for the metrics without conjugate points and O=int N in the smooth topology. For a unit orbit, T>0 means its marked period and T₀ its least positive period. The return acts on a two-dimensional transverse section.
 
 Alternative manuscript route for Lemma 5.2 only. The chosen proof uses the prime return argument.
