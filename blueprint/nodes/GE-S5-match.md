@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.matchClass
 lean_module: GrassmannianYangyang.Frozen.Paper.MatchClass
 lean_fingerprint: n1:00000000b99038eb
+provider_target: GrassmannianYangyang.Provider.matchClass
+provider_module: GrassmannianYangyang.Provider.Paper.MatchClass
+layer: paper
 ---
 
 # GE-S5-match: Trace determines the marked geodesic
@@ -54,11 +57,13 @@ Justification: With the common base point the velocity equality gives φᵍ_s β
 
 ## Lean correspondence
 
-Strict library implementation for the indicated claim or its stated specialization.
+Frozen target `GrassmannianYangyang.matchClass` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/MatchClass.lean` (fingerprint `n1:00000000b99038eb`). Native provider `GrassmannianYangyang.Provider.matchClass` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/MatchClass.lean` (`layer: paper`), adapting the normal-chart velocity comparison and uniqueness argument directly on top of `GrassmannianYangyang.classMinimizer` (`GE-S5-exist`) and `GrassmannianYangyang.sameTrace` (`GE-S5-shrink`) using `TauCeti.Manifold.isLocalDiffeomorphAt_riemannianExp_zero` without importing `Paper.Section05.*`.
 
-- Import `GrassmannianEquidistribution.SmoothMetric.line_eq_of_meet` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Orbit.lean:28` at `2341bde`.
-- Import `GrassmannianEquidistribution.SmoothMetric.orbit_of_trace_subset` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Orbit.lean:70` at `2341bde`.
-- Import `GrassmannianEquidistribution.SmoothMetric.exists_unique_geodesic` from `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Orbit.lean:127` at `2341bde`.
+Reference library implementation (source-only, adapted natively above rather than imported):
+
+- `GrassmannianEquidistribution.SmoothMetric.line_eq_of_meet` in `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Orbit.lean:28` at `2341bde`.
+- `GrassmannianEquidistribution.SmoothMetric.orbit_of_trace_subset` in `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Orbit.lean:70` at `2341bde`.
+- `GrassmannianEquidistribution.SmoothMetric.exists_unique_geodesic` in `formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Orbit.lean:127` at `2341bde`.
 
 ## Open issues
 
