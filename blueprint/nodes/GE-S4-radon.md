@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.endpointCurrentRadon
+lean_module: GrassmannianYangyang.Frozen.Paper.EndpointCurrentRadon
 ---
 
 # GE-S4-radon: Radon property of the endpoint push
@@ -54,7 +56,7 @@ Use [GE-S4-lift](GE-S4-lift.md), [GE-S4-end](GE-S4-end.md), [GE-S4-track](GE-S4-
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+The candidate exposes the common compact-ball and positive visit-time estimates in the auxiliary disk. For each finite invariant input the endpoint graph has a representative, and each representative belongs to the frozen invariant Radon current set for the induced boundary action.
 
 ## Open issues
 
