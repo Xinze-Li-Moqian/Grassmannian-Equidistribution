@@ -85,3 +85,4 @@ Partial. The cited declarations cover ingredients only.
 None at statement level. The proof obligations above remain.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_250e214686f5 | scope: statement | verdict: pass | campaign/reviews/fourier-rules-statement-v1.md
