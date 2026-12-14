@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.regular
 lean_module: GrassmannianYangyang.Frozen.Paper.Regular
 lean_fingerprint: n1:000000005798b881
+provider_target: GrassmannianYangyang.Provider.regular
+provider_module: GrassmannianYangyang.Provider.Paper.Regular
+layer: paper
 ---
 
 # GE-S3-regular: Smooth locus along a missing orbit
@@ -71,6 +74,8 @@ Adapt the low-mode argument in Steps 1–2 to the full reconstruction 1+2∑ inc
 - Adapt `GrassmannianEquidistribution.Surface.RepresentsOn.flowDerivative_zero` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/StrongTransport.lean:46` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.Surface.integral_flowDerivative_zero` from `formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_6/Generator.lean:72` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.SmoothMetric.liouville_admissible_oriented` from `formalization/GrassmannianEquidistribution/Paper/External/Liouville.lean:70` at `836d63c`.
+- `GrassmannianYangyang.Provider.regular` first forms the entire positive reconstruction and supplies its constant and zero representatives in the two low modes. The open set is the intersection of the conjugate locus and the complement of the measure support.
+- Local representatives agree on overlaps. A smooth partition subordinate to the representative neighborhoods splits each supported test into finitely many smooth terms, since the sphere bundle is compact. Linearity gives one representation identity on the entire open set. The normalized Liouville time-map invariance then gives the vanishing flow derivative.
 
 ## Open issues
 
