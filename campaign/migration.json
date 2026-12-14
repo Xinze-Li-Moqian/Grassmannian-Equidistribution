@@ -884,7 +884,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.ReturnGerm": {
-   "commit": null,
+   "commit": "a652a10828f23f383ff9488f6cac052159c86b80",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.ReturnConjugacy"
    ],
@@ -892,8 +892,8 @@
    "holder": "Lead 6",
    "id": "MIG-126",
    "lines": 37,
-   "since": "2026-12-14T16:57:45+00:00",
-   "state": "taken"
+   "since": "2026-12-14T16:57:58+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.Saddle": {
    "commit": "e1869c2c0c2eb0a4a3dabf6c700d9d74be6f5f2f",
