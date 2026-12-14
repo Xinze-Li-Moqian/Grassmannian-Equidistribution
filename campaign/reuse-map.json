@@ -2736,5 +2736,383 @@
     "external_inputs": [],
     "distance": "bridge needed",
     "gap": "Split projection, reversal and each fixed flow time into independent implications."
+  },
+  {
+    "node": "GE-D5-class",
+    "package": "geodesics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.represents",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/FreeClass.lean",
+        "line": 43,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.traversal",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/FreeClass.lean",
+        "line": 34,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.loopLength",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/FreeClass.lean",
+        "line": 47,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Pair the two deck representatives for a class modulo inversion without discarding powers."
+  },
+  {
+    "node": "GE-D5-conformal",
+    "package": "geodesics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.conformal",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Conformal.lean",
+        "line": 30,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.continuous_conformal",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Conformal.lean",
+        "line": 53,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Insert the finite linear combination and read the exponential factor on vector lengths."
+  },
+  {
+    "node": "GE-L5.1",
+    "package": "geodesics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.lemma51",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Proof.lean",
+        "line": 60,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.traversal_length",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Proof.lean",
+        "line": 34,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "identical",
+    "gap": "Same monodromy comparison for arbitrary marked periods against piecewise C¹ loops."
+  },
+  {
+    "node": "GE-L5.2",
+    "package": "geodesics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.lemma52",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Proof.lean",
+        "line": 23,
+        "visibility": "public"
+      },
+      {
+        "name": "ExternalInputs.lemma52",
+        "file": "formalization/ExternalInputs/GeodesicApplications.lean",
+        "line": 24,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.greenLine",
+        "node": "GE-X-greenLine"
+      },
+      {
+        "declaration": "ExternalInputs.primeReturnPerturbation",
+        "node": "GE-X-primeReturnPerturbation"
+      },
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "The original smooth trace perturbation assumption exceeds the cited C² result. Supply the smooth bridge before applying the theorem."
+  },
+  {
+    "node": "GE-S5-Fermi",
+    "package": "geodesics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.conformal",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Conformal.lean",
+        "line": 30,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.conformal_same_orbit",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Preserve.lean",
+        "line": 29,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Need a local signed Fermi construction with controlled second jet for a finite sum."
+  },
+  {
+    "node": "GE-S5-axis",
+    "package": "geodesics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.axis_of_periodic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Axis.lean",
+        "line": 51,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.exists_displacement_le_length",
+        "file": "formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Geodesic/LengthLift.lean",
+        "line": 47,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Translate the deck identity to the length infimum over compatible lifts and apply it at n periods."
+  },
+  {
+    "node": "GE-S5-displacement",
+    "package": "geodesics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.displacement_le_of_axis",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Axis.lean",
+        "line": 30,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.period_le_displacement",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Axis.lean",
+        "line": 93,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Extract the abstract isometry inequality from the deck displacement proof."
+  },
+  {
+    "node": "GE-S5-exist",
+    "package": "geodesics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.exists_representative",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Existence.lean",
+        "line": 28,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.lemma51",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_1/Proof.lean",
+        "line": 60,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Combine existence with marked minimization under no conjugate points."
+  },
+  {
+    "node": "GE-S5-iterate",
+    "package": "geodesics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.hyperbolic_iterate_iff",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section02/Lemma_2_13/Iteration.lean",
+        "line": 26,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.nondegenerate_of_interior",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Nondegenerate.lean",
+        "line": 67,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      },
+      {
+        "declaration": "ExternalInputs.greenLine",
+        "node": "GE-X-greenLine"
+      },
+      {
+        "declaration": "ExternalInputs.primeReturnPerturbation",
+        "node": "GE-X-primeReturnPerturbation"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Recover hyperbolicity before the weaker nondegeneracy conclusion. Prime perturbation needs the smooth bridge."
+  },
+  {
+    "node": "GE-S5-match",
+    "package": "geodesics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.line_eq_of_meet",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Orbit.lean",
+        "line": 28,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.orbit_of_trace_subset",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Orbit.lean",
+        "line": 70,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.exists_unique_geodesic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Orbit.lean",
+        "line": 127,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Retain the shift and possible reversal in the trace argument with equal marked periods."
+  },
+  {
+    "node": "GE-S5-periodic",
+    "package": "geodesics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.nondegenerate_of_interior",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Nondegenerate.lean",
+        "line": 67,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      },
+      {
+        "declaration": "ExternalInputs.greenLine",
+        "node": "GE-X-greenLine"
+      },
+      {
+        "declaration": "ExternalInputs.primeReturnPerturbation",
+        "node": "GE-X-primeReturnPerturbation"
+      }
+    ],
+    "distance": "different",
+    "gap": "The same fixed-vector exclusion follows via prime perturbation, without the periodic index proof."
+  },
+  {
+    "node": "GE-S5-prime",
+    "package": "geodesics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.real_return_root",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Nondegenerate.lean",
+        "line": 28,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.prime_hyperbolic",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Nondegenerate.lean",
+        "line": 43,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.Planar.trace_sq_ne_four_of_small_rotations",
+        "file": "formalization/GrassmannianEquidistribution/LinearAlgebra/Planar/Rotation.lean",
+        "line": 17,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Relative",
+    "external_inputs": [
+      {
+        "declaration": "ExternalInputs.symplecticReturn",
+        "node": "GE-X-symplecticReturn"
+      },
+      {
+        "declaration": "ExternalInputs.greenLine",
+        "node": "GE-X-greenLine"
+      },
+      {
+        "declaration": "ExternalInputs.primeReturnPerturbation",
+        "node": "GE-X-primeReturnPerturbation"
+      }
+    ],
+    "distance": "bridge needed",
+    "gap": "Derive the actual invariant line and smooth trace variations. Segment control in a C² neighborhood alone is insufficient."
+  },
+  {
+    "node": "GE-S5-self",
+    "package": "geodesics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.line_eq_of_meet",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Orbit.lean",
+        "line": 28,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Open",
+    "external_inputs": [],
+    "distance": "different",
+    "gap": "Coincident tangent lines can be analyzed, but finiteness of off-diagonal self-pairs needs a compactness argument."
+  },
+  {
+    "node": "GE-S5-shrink",
+    "package": "geodesics",
+    "original_declarations": [
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.trace_subset",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Trace.lean",
+        "line": 59,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.traversal_lt_of_shrink",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Trace.lean",
+        "line": 39,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.conformal_same_orbit",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Preserve.lean",
+        "line": 29,
+        "visibility": "public"
+      },
+      {
+        "name": "GrassmannianEquidistribution.SmoothMetric.same_period",
+        "file": "formalization/GrassmannianEquidistribution/Paper/Section05/Lemma_5_2/Preserve.lean",
+        "line": 69,
+        "visibility": "public"
+      }
+    ],
+    "original_status": "Verified",
+    "external_inputs": [],
+    "distance": "bridge needed",
+    "gap": "Apply the trace inclusion argument in both directions and allow inversion of the deck class."
   }
 ]
