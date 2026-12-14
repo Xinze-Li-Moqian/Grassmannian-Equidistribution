@@ -78,3 +78,4 @@ Adapt `frequent_marks` to trap a whole reversed branch germ at one late visit. `
 ## Review log
 - 2026-12-13 | reviewer: ctx_c76aff2037d2 | scope: statement | verdict: pass | campaign/reviews/analytic-bridges-statement-v1.md
 - 2026-12-14 | reviewer: ctx_d675dda62ac4 | scope: expansion | verdict: pass | campaign/reviews/analytic-transverse-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_c1dac309137c | scope: acceptance | verdict: pass | campaign/reviews/lead2-transverse-acceptance-v1.md
