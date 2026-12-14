@@ -82,15 +82,19 @@ pathspec. `record` refuses a coordinator decision whose summary mentions "owner"
 | math_orchestrator (codex astra medium) | ctx_ff696098b8fe (follow-up of ctx_b536b02f1f08) | - | Lean statement drafts, fourier first. Still holds GE-D2-mode, GE-D2-wave, GE-S5-prime claims from the 021e731b6..4d9d084b7 revisions. |
 Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9d9, ctx_7ba8cbfaea66 (coordinator assistant).
 
-## Pending (rewritten 19:10 EST)
-- Reviews running: angular ctx_534e4deb1cf6 (5 nodes at 05059b978f31; GE-S4-bigon FAIL -> assistant revises, relaunch on
-  receipt); density ctx_630f15fb4d26 (7 nodes at 42e3c8bed; GE-S3-sequences held for the orchestrator's saddle narrowing,
-  next density batch); currents lead's own review ctx_eefd31081690.
-- Assistant (ctx_8faa6c2760cb) next candidate: GE-D5-conformal + GE-S1-generic (block conclusion GE-S6-flat, GE-S6-C);
-  then the remaining ~45 candidates in dependency order. Launch each review on receipt, up to 4 at once.
-- Orchestrator ctx_ff696098b8fe: GE-S3-sequences narrowing, then Drafts/INDEX.md coordinate conventions.
-- Jacobi lead closed out and released (63633b0c9). Leads now: currents, conclusion, dynamics (3 of 4 slots).
-  A freed slot can be filled without the load rule; next by owner order (selection and angular are covered by the assistant).
-- Fifth lead / pause: check `uptime` at each boundary. 19:03 load 7.98 / 9.87 / 11.36.
-- Done this stretch: froze GE-X-symplecticReturn + dynamics wave 3 (605243f2c); accepted GE-S2-covector, GE-L2.5
-  (e8cb4e586); GE-S6-hopfIndex, GE-S6-Hopf formalized cond. (a83926555); currents edges and hopfIndex jacobi edge (497b03cd3).
+## Pending (rewritten 19:30 EST)
+- Automation now does publication, freezes, promotions and acceptances of ordinary PASS reviews (advance-due, intake;
+  msg_608e49ddfaeb, msg_f5e693281bfe, msg_0722d7d683fc). Coordinator: FAIL/disputed/constitutional/stale/edited, doubts,
+  interface and statement changes, owner rules.
+- Statement lead (owner msg_0b2513f41345): ctx_8faa6c2760cb (chat retitled by the relay) owns the statement stage of all
+  lead-less packages and launches its own reviews; brief section in coordinator-assistant-freeze-candidates.md (8bf889125).
+  Queue it holds: 7ecf4bcda (conformal, generic: conclusion blocker), 106446102 (bigon, frame rev), 09a8148d1 (D2-mode),
+  7774237f5 (density batch 2).
+- Load rule triggered 19:16 (12.15, 13.10): review cap 2, dynamics lead PAUSED (checkpoint 87b0ed1aa). At each boundary
+  check `uptime`: 15-min < 8 -> resume dynamics (send to dispatch:ctx_dad8d2deef0d), cap back to 4, tell the relay.
+- Leads: currents ctx_ba9c3ab674ba, conclusion ctx_58bf1285d338 (Hopf acceptance review, config-pins disposition 7401fadb4),
+  dynamics ctx_dad8d2deef0d (paused), selection ctx_b40b550fd859 (launched fdb928cf2, antigravity neon-high, allocation
+  q1213-190855). Jacobi closed out and released.
+- Milestone 20261213T2340Z-9b63d6d6 published; 44 audited statuses reapplied at 1d8cdd3b1 after the relay's checker fixes.
+- Frozen this stretch: GE-S4-diff/jac/sine (64547f1d3, by hand: batch receipt), density seven (freeze-due), GE-D4-current,
+  GE-S4-hyp (freeze-due). Selection edges 1b8f49814.
