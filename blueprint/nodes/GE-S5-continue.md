@@ -75,3 +75,4 @@ No extension beyond the §5 hypothesis is needed for selection.
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_034e80d71319 | scope: statement | verdict: pass | campaign/reviews/selection-continue-statement-v1.md
+- 2026-12-13 | reviewer: ctx_808f85e254ba | scope: expansion | verdict: fail | campaign/reviews/selection-expansion-v3.md
