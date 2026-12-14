@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.nonpositiveImplication
 lean_module: GrassmannianYangyang.Frozen.Paper.NonpositiveImplication
 lean_fingerprint: n1:0000000002fddef4
+provider_target: GrassmannianYangyang.Provider.nonpositiveImplication
+provider_module: GrassmannianYangyang.Provider.Paper.NonpositiveImplication
+layer: paper
 ---
 
 # GE-S1-nonpositive: Base rigidity from ergodicity in nonpositive curvature
@@ -60,11 +63,15 @@ Justification: Retain the equality from Step 2 or Step 3 as the first conjunct. 
 
 ## Lean correspondence
 
-Open. No complete provider identified for this scope.
+For an oriented surface, the provider supplies the exact invariant-set ergodicity of `GrassmannianYangyang.externalRHW` to `GrassmannianYangyang.externalHan`. An admissible probability gives the required flow and base-marginal identities. The reverse inclusion follows from `GrassmannianYangyang.liouvilleMemAdmissible`.
+
+Without an orientation, the connected orientation cover carries a canonical one. The covering doubles Euler characteristic, using the finite-fibre Euler formula after lifting the target to the cover's universe. The pullback scalar-curvature identity preserves the curvature inequality at each point. The final implication of `GrassmannianYangyang.orientationDoubleCover` descends uniqueness for the cover metric.
+
+The provider applies the line-projection conclusion of `GrassmannianYangyang.projectUnique` to the original sequence and base limit. This is the fixed-metric projection step corresponding to `GrassmannianEquidistribution.projectedEquidistributed_of_unique_admissible`.
 
 ## Open issues
 
-Propose two external children. GE-X-RHW (Thm. 1.1 p. 1) gives Liouville ergodicity for every closed connected χ<0 surface with C³⁺ᴸⁱᵖ metric and K≤0. GE-X-Han (Thm. 1.1 p. 3, (1.1) p. 2) gives equality to Liouville probability for every invariant probability projecting to normalized area on a connected complete oriented finite-area surface with ergodic Liouville law. Neither input requires reversal symmetry.
+- [filled] The proof uses the frozen cited interfaces [GE-X-RHW](GE-X-RHW.md) and [GE-X-Han](GE-X-Han.md) for ergodicity and uniqueness, respectively.
 
 ## Review log
 - 2026-12-14 | reviewer: ctx_9540dcaf6b52 | scope: statement | verdict: pass | campaign/reviews/special-rigidity-statement-v1.md
