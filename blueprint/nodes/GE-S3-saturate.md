@@ -1,7 +1,7 @@
 ---
 id: GE-S3-saturate
 kind: step
-status: formalized
+status: accepted
 source: "§3 prop:analytic (overleaf/sections/03-conjugate-points.tex:93) · paper/sections/03-conjugate-points.tex:168-174"
 package: analytic
 statement_inputs: [GE-D2-KS, GE-D2-wave, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-orbit, GE-D1-liouville, GE-D2-mode]
@@ -71,3 +71,4 @@ Native provider proof in `formalization_Yangyang/GrassmannianYangyang/Provider/P
 ## Review log
 - 2026-12-13 | reviewer: ctx_ad524123e1b0 | scope: statement | verdict: pass | campaign/reviews/analytic-wavefront-statement-v1.md
 - 2026-12-14 | reviewer: ctx_ac0e78be013d | scope: expansion | verdict: pass | campaign/reviews/analytic-saturate-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_d4d5f34d8519 | scope: acceptance | verdict: pass | campaign/reviews/analytic-saturate-acceptance-v1.md
