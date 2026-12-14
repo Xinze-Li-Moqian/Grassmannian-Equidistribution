@@ -34,15 +34,23 @@ See [GE-D2-cover](GE-D2-cover.md), [GE-D1-admissible](GE-D1-admissible.md), [GE-
 
 ## Proof
 
-Outline. Reference argument (paper/sections/03-conjugate-points.tex:63–65).
+Outline. Expand paper/sections/03-conjugate-points.tex:63–66. Adapt `GrassmannianEquidistribution.OrientationLift.conjugateDirection` using the compact index criterion on both surfaces. Use the continuous projection and flow intertwining of `GrassmannianEquidistribution.OrientationLift.map_admissible`, obtaining the exact pushforward of the specified lift from [GE-L2.2](GE-L2.2.md).
 
-~~~tex
-On a nonorientable surface, use the lift of $\mu$ from
-Section~\ref{sec:measures}. Conjugate points lift by local isometry
-and the image of the lifted support lies in $\supp\mu$.
-~~~
+### Step 1: Check the covering hypotheses
 
-Use [GE-L2.2](GE-L2.2.md), [GE-S2-segment](GE-S2-segment.md) for this implication. The detailed argument is located at paper/sections/03-conjugate-points.tex:63-66.
+Justification: Let π be the orientation projection, k=π*g the prescribed metric, p its map on unit vectors and μ̂ the sheet-average lift. The base is nonempty by connectedness and every fiber has two points. The cover is Hausdorff by separating distinct base points or using disjoint sheets. Countably many evenly covered coordinate patches give second countability, and finitely many smaller patches with compact closures in such charts cover the compact base. Their closed lifts on both sheets give compactness. If the cover had a nonempty proper clopen subset, the number of its points in each fiber would be locally constant by the two sheet charts. Connectedness forces a constant count, necessarily one. Choosing that point in each fiber gives a continuous section, hence an orientation, contradicting hn. Thus the lifted surface is connected, as required for the index criterion.
+
+### Step 2: Transport the scalar index without a change of parameter
+
+Justification: Fix any lifted direction w. In coordinates on a sheet induced from the base, the metric coefficients agree, hence so do the Christoffel symbols, geodesic equations and scalar curvature. The projected unit-speed geodesic has initial direction p(w). Uniqueness gives p(φᵏₜw)=φᵍₜp(w) for all real t, since both flows are complete. Thus the scalar curvature divided by two along the lifted orbit agrees pointwise with that downstairs. For each smooth compactly supported real b the integrands (b′)²−Kb² agree at every t. Consequently normalIndex k w b = normalIndex g (p w) b. The scalar test on the time line requires no choice of a periodic normal frame.
+
+### Step 3: Lift conjugate times by the negative test
+
+Justification: Apply the forward implication of [GE-S2-segment](GE-S2-segment.md) downstairs to the conjugate-points hypothesis at p(w). Keep the resulting b, its smoothness and compact support. Step 2 makes its lifted index strictly negative. The reverse implication of [GE-S2-segment](GE-S2-segment.md) upstairs gives conjugate points for the complete geodesic from w. This works for either choice of sheet.
+
+### Step 4: Push support down by neighborhoods
+
+Justification: Apply the first clause of [GE-L2.2](GE-L2.2.md) to μ and its admissibility. It gives admissibility of μ̂ and the equality p_*μ̂=μ. Given w∈supp μ̂ and any open neighborhood O of p(w), continuity makes p⁻¹O an open neighborhood of w. Hence μ(O)=μ̂(p⁻¹O)>0. This proves p(w)∈supp μ and the required image inclusion. For the subsequent descent, any downstairs direction lifts by the inverse differential on a sheet. If it has conjugate points, Step 3 lets the oriented support result be applied to that lift, and the inclusion just proved projects its membership back down. The frozen conjunction itself ends before invoking oriented support.
 
 ## Lean correspondence
 
