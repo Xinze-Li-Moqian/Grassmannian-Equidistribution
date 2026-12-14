@@ -1158,7 +1158,7 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.FinitePassage": {
-   "commit": null,
+   "commit": "bf8247adc4aa38aa314da827e156b623a1e07619",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.StableReturns"
    ],
@@ -1166,8 +1166,8 @@
    "holder": "Statement lead",
    "id": "MIG-146",
    "lines": 82,
-   "since": "2026-12-14T17:00:33+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:00:52+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Flatten": {
    "commit": null,
@@ -1187,11 +1187,11 @@
     "GrassmannianEquidistribution.Dynamics.StableManifold.StableSequences"
    ],
    "depth": 4,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-147",
    "lines": 107,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:00:51+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Homoclinic": {
    "commit": null,
