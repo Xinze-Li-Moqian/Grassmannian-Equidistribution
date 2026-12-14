@@ -8,6 +8,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.MixedIntersectionBound
 
 public noncomputable section
 
@@ -67,6 +68,6 @@ theorem mixedIntersectionBound
             ENNReal.ofReal ((2 / Real.pi) *
               ∫ z : UnitSphere g, Real.sqrt (h.inner z.val.proj z.val.snd z.val.snd)
                 ∂(unnormalizedLiouville g : Measure (UnitSphere g))) :=
-  by sorry
+  Provider.mixedIntersectionBound g h k hg hh o
 
 end GrassmannianYangyang
