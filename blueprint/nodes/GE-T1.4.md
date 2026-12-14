@@ -1,7 +1,7 @@
 ---
 id: GE-T1.4
 kind: theorem
-status: formalized
+status: accepted
 source: "§1 thm:individual (overleaf/sections/01-introduction.tex:113) · overleaf/sections/01-introduction.tex:113-120 · paper/sections/01-introduction.tex:163-170 · paper/sections/05-selection.tex:205-225 · paper/sections/06-conclusion.tex:3-16"
 package: main
 statement_inputs: [GE-D1-region, GE-D1-flow, GE-D1-base, GE-D1-orbit, GE-D1-reverse, GE-D1-sym, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]
@@ -71,3 +71,4 @@ Draft `GrassmannianYangyang.theorem14` in `GrassmannianYangyang.Frozen.Paper.The
 - 2026-12-13 | reviewer: ctx_9b788ceac6d7 | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-B.md
 - 2026-12-13 | reviewer: ctx_848429e196ad | scope: statement | verdict: pass | campaign/reviews/constitutional-statement-A.md
 - 2026-12-14 | reviewer: ctx_432b17b6bead | scope: expansion | verdict: pass | campaign/reviews/main-T1.4-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_2ca4b1e092dd | scope: acceptance | verdict: pass | campaign/reviews/lead1-theorem14-acceptance-v1.md
