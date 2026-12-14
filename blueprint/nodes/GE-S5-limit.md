@@ -1,7 +1,7 @@
 ---
 id: GE-S5-limit
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:195-200"
 package: selection
 statement_inputs: [GE-D4-L, GE-D4-push, GE-D4-mass, GE-D2-radial, GE-D4-current, GE-D1-metric, GE-D1-region, GE-D1-sphere, GE-D1-base, GE-D1-area, GE-D1-flow, GE-D1-reverse]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.diagonalMeasureLimit
 lean_module: GrassmannianYangyang.Frozen.Paper.DiagonalMeasureLimit
+lean_fingerprint: n1:00000000022134dd
 ---
 
 # GE-S5-limit: Every cluster equals unnormalized Liouville
