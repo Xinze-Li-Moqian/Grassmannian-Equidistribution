@@ -2409,7 +2409,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.Conformal": {
-   "commit": null,
+   "commit": "51003466218ce9b10ccd11860226064b11178d28",
    "deps": [
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Pullback.Parameter",
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
@@ -2418,8 +2418,8 @@
    "holder": "Lead 6",
    "id": "MIG-164",
    "lines": 74,
-   "since": "2026-12-14T17:07:38+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:08:01+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.FreeClass": {
    "commit": null,
@@ -2440,11 +2440,11 @@
     "GrassmannianEquidistribution.Paper.Definitions.Geometry.SmoothMetric"
    ],
    "depth": 5,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-165",
    "lines": 82,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:07:49+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Geometry.Index": {
    "commit": null,
