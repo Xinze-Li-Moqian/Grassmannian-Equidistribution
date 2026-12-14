@@ -89,3 +89,4 @@ Statement candidate `GrassmannianYangyang.simultaneousMoments` in `GrassmannianY
 ## Review log
 
 - 2026-12-13 | reviewer: ctx_9443b6a176cf | scope: statement | verdict: pass | campaign/reviews/selection-final8-statement-v1.md
+- 2026-12-13 | reviewer: ctx_4a8fd70c09f9 | scope: expansion | verdict: pass | campaign/reviews/selection-expansion-v4.md
