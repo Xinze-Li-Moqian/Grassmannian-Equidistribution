@@ -300,3 +300,4 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - GE-S6-GB: owner msg_6ec39e353288 builds the whole EulerClass closure on CRC into the shared TauCeti store; Lead 4 drops its local overlay after. Waiting for owner notice.
 - 11:40: CRC store has all six GE-S6-GB closures (msg_8cdf685d59b9); Lead 4 resumed by owner decision, overlay to be deleted. Lead 5 still paused until load15 < 8.
 - GE-S6-GB formalized 89254a376 (a318, reclassified paper). GE-C1.2 formalized 64bc384d3e (a320, conditional on 17 stubs). a315 applied 00ec7a0b8; a319 9db26d890; GE-S6-parallel accepted.
+- 12:05: load15 12.11, 12.36 → Lead 7 paused (GE-S6-inject). Paused: 5, 7 (Lead 4 self-limits). GE-S6-GB integration waits on Lead 3 QuotientSpecification provider build (importers row).
