@@ -10,6 +10,7 @@ public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.Area
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
 public import GrassmannianYangyang.Frozen.Geometry.AreaProbability
+import GrassmannianYangyang.Provider.Paper.DerivativeSign
 
 @[expose] public noncomputable section
 
@@ -54,6 +55,7 @@ theorem derivativeSign
       Measurable κ ∧ ∀ f : C(S,ℝ),
         (∫ z in baseProjection g ⁻¹' U, f z ∂μ.toMeasure) =
         ∫ x in U, (∫ t, f (r x t) ∂(κ x).toMeasure) ∂(areaProbability g).toMeasure) →
-    ∀ x : M, x ∈ U → ∀ θ : ℝ, θ ∈ J → (verticalDerivative o F (turn o θ (e x))).im ≤ -1/2 := by sorry
+    ∀ x : M, x ∈ U → ∀ θ : ℝ, θ ∈ J → (verticalDerivative o F (turn o θ (e x))).im ≤ -1/2 :=
+  Provider.derivativeSign g o μ U J e κ F h
 
 end GrassmannianYangyang
