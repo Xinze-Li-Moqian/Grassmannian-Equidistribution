@@ -14,6 +14,7 @@ ml: []
 lean_target: GrassmannianYangyang.liouvilleCurrent
 lean_module: GrassmannianYangyang.Frozen.Paper.LiouvilleCurrent
 lean_fingerprint: n1:000000000f639e5c:00000000e826d4c7
+layer: paper
 ---
 
 # GE-D4-L: Liouville current
