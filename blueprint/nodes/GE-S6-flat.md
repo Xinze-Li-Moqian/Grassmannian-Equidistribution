@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.existsNonflatMetricInNeighborhood
 lean_module: GrassmannianYangyang.Frozen.Paper.NonflatMetricInNeighborhood
 lean_fingerprint: n1:00000000b9092cac
+provider_target: GrassmannianYangyang.Provider.existsNonflatMetricInNeighborhood
+provider_module: GrassmannianYangyang.Provider.Paper.NonflatMetricInNeighborhood
+layer: paper
 ---
 
 # GE-S6-flat: Flat metrics have empty smooth interior
@@ -50,9 +53,7 @@ Justification: The conformal ray is continuous in the all-orders metric topology
 
 ## Lean correspondence
 
-Partial. The cited declarations cover ingredients only.
-
-- Adapt `GrassmannianEquidistribution.SmoothMetric.continuous_conformal_ray` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Conformal.lean:68` at `836d63c`.
+The provider specializes the frozen conformal family to a single smooth test. It adapts the chart-derivative continuity argument in `formalization/GrassmannianEquidistribution/Geometry/Manifold/Riemannian/Pullback/Parameter.lean:31–61` and the conformal-ray argument in `formalization/GrassmannianEquidistribution/Paper/Definitions/Geometry/Conformal.lean:51–71`. At a point where the Laplacian of the test is nonzero, the surface conformal curvature equation rules out flatness for every nonzero parameter. A punctured neighborhood of zero supplies such a parameter.
 
 ## Open issues
 
