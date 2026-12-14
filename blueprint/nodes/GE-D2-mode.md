@@ -4,13 +4,15 @@ kind: definition
 status: statement-specified
 source: "§2 eq:fourier (overleaf/sections/02-preliminaries.tex:158) · overleaf/sections/02-preliminaries.tex:141-158 · overleaf/sections/02-preliminaries.tex:242-243 · paper/sections/02-preliminaries.tex:89-104"
 package: fourier
-statement_inputs: [GE-D1-liouville, GE-D1-flow, GE-D1-angle, GE-D1-admissible]
+statement_inputs: [GE-D1-liouville, GE-D1-flow, GE-D1-angle, GE-D1-admissible, GE-D1-metric, GE-D1-sphere]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: standard
 variant: source
 ml: []
+lean_target: GrassmannianYangyang.verticalModes
+lean_module: GrassmannianYangyang.Frozen.Paper.VerticalModes
 ---
 
 # GE-D2-mode: Vertical modes and scalar distributions
@@ -44,6 +46,30 @@ Definition available in the existing library.
 - Import `GrassmannianEquidistribution.Surface.WeakFirstIntegral` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/Transport.lean:64` at `836d63c`.
 - Import `GrassmannianEquidistribution.Surface.dualMode` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/Projection.lean:41` at `836d63c`.
 - Import `GrassmannianEquidistribution.Surface.singularSupport` from `formalization/GrassmannianEquidistribution/Paper/Definitions/Fourier/Transport.lean:78` at `836d63c`.
+
+```lean consumer-uses
+open MeasureTheory Filter TopologicalSpace Module Set
+open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
+open scoped GrassmannianEquidistribution.SmoothMetric
+
+namespace GrassmannianYangyang
+
+variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
+  [Fact (finrank ℝ B = 2)] {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
+  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
+
+open GrassmannianEquidistribution.Surface Bundle
+variable (g : SmoothMetric B M) (o : TauCeti.Manifold.Orientation 𝓘(ℝ, B) M (Fin 2))
+local notation "S" => UnitSphere g
+local notation "D" => (S → ℂ) → ℂ
+
+noncomputable example (u : D) : Prop := (verticalModes g o u).1
+noncomputable example (u : D) (k : ℤ) (f : S → ℂ) : ℂ := (verticalModes g o u).2.1 k f
+noncomputable example (u : D) (k : ℤ) (f : S → ℂ) (z : S) : ℂ := (verticalModes g o u).2.2.1 k f z
+noncomputable example (u : D) (z : S) : Prop := z ∈ (verticalModes g o u).2.2.2
+end GrassmannianYangyang
+```
 
 ## Open issues
 
