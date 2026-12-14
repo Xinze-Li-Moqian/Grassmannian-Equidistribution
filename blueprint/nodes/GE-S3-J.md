@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.positiveJacobi
 lean_module: GrassmannianYangyang.Frozen.Paper.PositiveJacobi
 lean_fingerprint: n1:000000008152ffa5
+provider_target: GrassmannianYangyang.Provider.positiveJacobi
+provider_module: GrassmannianYangyang.Provider.Paper.PositiveJacobi
+layer: paper
 ---
 
 # GE-S3-J: Positive global Jacobi contradiction
@@ -59,6 +62,8 @@ Justification: Use [GE-L2.4](GE-L2.4.md) with the C² restriction of Step 3, str
 ## Lean correspondence
 
 Adapt the transport argument to the chart formula of GE-L2.5 and the oriented support argument to the given representative and the quantitative bound.
+
+The provider equates the two reconstructions on smooth tests and applies local representative uniqueness. It uses the rotation graph to choose a Borel real angle on each fibre and pushes the disintegration kernel to that angle. The bound then comes from GE-S3-sign. The negative differential of the imaginary part gives the transport pairing in GE-L2.5, and smoothness of the angular derivative gives the full regularity along the orbit. GE-L2.4 is the final downstream contradiction after the positive Jacobi field supplied by this interface.
 
 - Adapt `GrassmannianEquidistribution.Surface.jacobi_on_regular_locus` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/StrongTransport.lean:78` at `836d63c`.
 - Adapt `GrassmannianEquidistribution.SmoothMetric.lemma31_oriented` from `formalization/GrassmannianEquidistribution/Paper/Section03/Lemma_3_1/Oriented.lean:38` at `836d63c`.
