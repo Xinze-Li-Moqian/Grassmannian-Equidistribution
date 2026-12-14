@@ -81,3 +81,4 @@ def BLPExpansion : Prop :=
 The p. 8 display gives the same test index but does not spell out scalar linearity in each slot. The pairing convention here is the one compatible with the stated orthogonal projection.
 
 ## Review log
+- 2026-12-13 | reviewer: ctx_29d951274ecd | scope: statement | verdict: pass | campaign/reviews/literature-seven-statement-v2.md
