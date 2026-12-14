@@ -1350,7 +1350,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Tangent": {
-   "commit": null,
+   "commit": "7c8eb602c961812296d4e8989e84494b05f466fa",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.StableManifold.Arc"
    ],
@@ -1358,8 +1358,8 @@
    "holder": "Lead 6",
    "id": "MIG-192",
    "lines": 95,
-   "since": "2026-12-14T17:12:26+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:12:42+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.StableManifold.Transport": {
    "commit": "340df84ad9d24bc397a11f19cdc7eb25c9fb848a",
@@ -1673,11 +1673,11 @@
     "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.AngularChart"
    ],
    "depth": 7,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-193",
    "lines": 110,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:12:27+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.Surface.CircleAction": {
    "commit": null,
