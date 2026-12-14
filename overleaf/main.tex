@@ -7,6 +7,7 @@
 \usepackage{enumitem}
 \usepackage{microtype}
 \usepackage{xcolor}
+\usepackage{tikz}
 \usepackage[colorlinks,bookmarksnumbered]{hyperref}
 
 \definecolor{ReferenceBlue}{HTML}{0060FF}
@@ -37,17 +38,30 @@
 \begin{document}
 
 \begin{abstract}
-We prove that for a Baire-generic smooth Riemannian metric on any closed surface, there exists a sequence of closed geodesics whose \emph{symmetric} tangent lifts equidistribute in the unit tangent bundle with respect to Liouville measure, when averaged with weights given by their lengths.
+For a Baire-generic smooth Riemannian metric on a closed surface,
+we prove that a sequence of closed geodesics equidistributes in
+position and direction. More precisely, the sum of their symmetric
+tangent lifts, divided by the total length, converges weakly to the
+Liouville probability on the unit tangent bundle.
 \end{abstract}
 
 \maketitle
 
 \input{sections/01-introduction}
-\input{sections/02-preliminaries}
+\input{sections/02-measures}
 \input{sections/03-conjugate-points}
-\input{sections/04-currents}
-\input{sections/05-selection}
-\input{sections/06-conclusion}
-\input{references}
+\input{sections/04-rigidity}
+\input{sections/05-currents}
+\input{sections/06-selection}
+\input{sections/07-consequences}
 
+\appendix
+\input{appendices/A-geometry}
+\input{appendices/B-fourier}
+\input{appendices/C-microlocal}
+\input{appendices/D-dynamics}
+\input{appendices/E-currents}
+
+\clearpage
+\input{references}
 \end{document}

@@ -1,0 +1,150 @@
+\section{Equidistribution and invariant measures}\label{sec:measures}\label{sec:preliminaries}
+
+To relate base equidistribution to the uniqueness question in
+Theorem~\ref{thm:rigidity}, we lift the distribution of tangent
+lines to a reversal-invariant measure on $S_gM$.
+
+\begin{definition}\label{def:symmetric-lift}
+For a $1$-varifold $V$ on $M$, we denote by $\symmlift{V}$
+its \emph{symmetric lift} to $S_gM$, namely the unique
+$R$-invariant Radon measure satisfying $q_*\symmlift{V}=V$.
+For $f\in C(S_gM)$ it is given by
+\[
+ \int_{S_gM} f\,\dd\symmlift{V}
+ =\int_{G_1(M)}\frac{f(x,v)+f(x,-v)}{2}\,\dd V(x,[v]),
+\]
+where $v$ is either unit representative of the line $[v]$.
+\end{definition}
+
+The integrand on the right is continuous on $G_1(M)$, so the
+formula defines an $R$-invariant measure. It projects to $V$ under $q$ and to $\|V\|$
+under $\pi$. Uniqueness follows since
+an $R$-invariant measure integrates $f$ and $(f+f\circ R)/2$ equally.
+Both the lift and $q_*$ preserve weak convergence. In particular
+$\symmlift{\Lambda}_g=\LiouvilleProb{g}$ by \eqref{eq:liouville-varifold}.
+
+For a closed unit-speed geodesic $\gamma$ of period $T$,
+\eqref{eq:varifold} gives the symmetric tangent lift
+\begin{equation}\label{eq:orbital}
+ \int_{S_gM} f\,\dd\symmlift{V}_\gamma
+ =\frac12\int_0^T
+ \bigl(f(\gamma(t),\dot\gamma(t))+f(\gamma(t),-\dot\gamma(t))\bigr)
+ \,\dd t .
+\end{equation}
+Each orientation contributes a flow-invariant measure of mass $T/2$.
+In particular,
+\[
+ q_*\symmlift{V}_\gamma=V_\gamma,\qquad
+ \pi_*\symmlift{V}_\gamma=\|V_\gamma\|,\qquad
+ \symmlift{V}_\gamma(S_gM)=\|V_\gamma\|(M)=T.
+\]
+The limit in \eqref{eq:individual} is equivalent to convergence of the
+individual orbital probabilities
+\[
+ \frac{\symmlift{V}_{\gamma_j}}{\|V_{\gamma_j}\|(M)}
+ \rightharpoonup\LiouvilleProb{g},
+\]
+whereas \eqref{eqn:equidistribution} is equivalent to convergence
+of their length-weighted averages
+\begin{equation}\label{eq:averages}
+ \frac{\sum_{j=1}^N\symmlift{V}_{\gamma_j}}
+      {\sum_{j=1}^N\|V_{\gamma_j}\|(M)}
+ \rightharpoonup\LiouvilleProb{g}.
+\end{equation}
+
+To compare measures for different metrics, fix a reference metric
+$g_*$ and identify $S_{g_*}M$ with $S_gM$ by the radial diffeomorphism
+\[
+ \rho_g:S_{g_*}M\longrightarrow S_gM,\qquad
+ (x,v)\longmapsto\left(x,\frac{v}{|v|_g}\right).
+\]
+We regard measures on $S_gM$ as measures on $S_{g_*}M$ via
+$(\rho_g^{-1})_*$. Fix a metric $d_w$ inducing the weak topology
+on $\Prob(S_{g_*}M)$.
+
+\begin{lemma}[Weak limits and closed graph]\label{lem:closed-graph}
+Suppose $g_j\to g$ smoothly and finite measures $\nu_j$ on $S_{g_j}M$
+converge weakly to $\nu$. Then $\pi_*\nu_j\rightharpoonup\pi_*\nu$.
+Flow invariance for the respective metrics
+and reversal invariance both pass to the limit.
+
+The probability $\LiouvilleProb{g}$ depends weakly continuously on $g$.
+Each $\mathcal P_g$ is a compact subset of $\Prob(S_{g_*}M)$ containing
+$\LiouvilleProb{g}$, and $g\mapsto\mathcal P_g$ has closed graph.
+In particular, if $\nu_j\in\mathcal P_{g_j}$, then $\nu\in\mathcal P_g$.
+\end{lemma}
+\begin{proof}
+Each $\rho_g$ commutes with reversal and preserves the base point.
+For each fixed $t$, continuous dependence of the geodesic equation
+on the metric gives
+\[
+ \rho_{g_j}^{-1}\circ\geoflow{g_j}{t}\circ\rho_{g_j}
+ \longrightarrow
+ \rho_g^{-1}\circ\geoflow{g}{t}\circ\rho_g
+\]
+uniformly on $S_{g_*}M$. The pullbacks of any continuous test
+function therefore converge uniformly, and the masses are bounded.
+Hence flow invariance passes to the limit.
+
+In local orthonormal frames varying smoothly with the metric,
+\eqref{eq:liouville} gives weak continuity of $\LiouvilleProb{g}$.
+The normalized area measures also vary continuously.
+The remaining assertions follow from compactness of
+$\Prob(S_{g_*}M)$ and Liouville invariance (Appendix~\ref{sec:jacobi}).
+\end{proof}
+
+\begin{lemma}\label{lem:upgrade}
+For a base-equidistributed sequence every cluster point of the
+averages in \eqref{eq:averages} belongs to $\mathcal P_g$.
+If $\mathcal P_g=\{\LiouvilleProb{g}\}$, the sequence is
+Grassmannian-equidistributed.
+\end{lemma}
+
+\begin{proof}
+    Let $\mu_N$ denote the averages in~\eqref{eq:averages}, and let
+    $\mu$ be any weak limit of a subsequence $\mu_{N_k}$.
+    Since each $\symmlift{V}_{\gamma_j}$ is invariant under both
+    the geodesic flow and reversal, so is $\mu_N$.
+    By Lemma~\ref{lem:closed-graph}, both invariance
+    properties pass to the limit.
+
+    By base equidistribution,
+    \[
+        \pi_*\mu_N
+        =\frac{\sum_{j=1}^N\|V_{\gamma_j}\|}
+              {\sum_{j=1}^N\|V_{\gamma_j}\|(M)}
+        \rightharpoonup\frac{\dd\Ar{g}}{\Ar{g}}.
+    \]
+    By weak continuity of pushforward, $\pi_*\mu=\dd\Ar{g}/\Ar{g}$.
+    Thus $\mu\in\mathcal P_g$.
+
+    If $\mathcal P_g=\{\LiouvilleProb{g}\}$, compactness of
+    $\Prob(S_gM)$ and uniqueness of the cluster point give
+    $\mu_N\rightharpoonup\LiouvilleProb{g}$. Pushing forward by $q$
+    yields~\eqref{eqn:equidistribution}.
+\end{proof}
+
+\subsection*{Reduction of Theorem~\ref{thm:main}}
+On $\mathcal C$ we use Theorem~\ref{thm:rigidity} together with
+the residual set of metrics supplied by Li and Staffa
+\cite[Theorem~1.1, pp.~1--2]{LiStaffa}. Their smooth tests suffice
+by uniform approximation since the normalized measures have mass one.
+On $\mathcal O$ we pass from individual convergence in
+Theorem~\ref{thm:individual} to the averages in \eqref{eq:averages}.
+
+% \begin{proof}[Proof of Theorem~\ref{thm:main}]
+% WRITE HERE — Proof of Theorem~\ref{thm:main} (thm:main).
+% Intersect residual sets on C. On O use length averaging with divergent
+% total length. Pass from relative category to the open dense union.
+% \end{proof}
+
+For Theorem~\ref{cor:closing-lemma}, the point is to close the
+prescribed vector itself. The change of coordinates correcting
+both the point and the vector has a precedent in Rifford
+\cite[p.~363, between Theorem~3 and Corollary~4]{Rifford}.
+
+% \begin{proof}[Proof of Theorem~\ref{cor:closing-lemma}]
+% WRITE HERE — Proof of Theorem~\ref{cor:closing-lemma} (cor:closing-lemma).
+% Use both sheets and positive periods, then prescribe the first jet.
+% Check smooth convergence of the pullbacks and the exact unit constraint.
+% \end{proof}

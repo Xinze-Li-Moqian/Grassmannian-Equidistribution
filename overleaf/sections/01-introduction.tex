@@ -1,41 +1,91 @@
 \section{Introduction}\label{sec:intro}
 
-Let $M$ be a closed connected smooth surface (possibly nonorientable). We write $\Met^\infty(M)$ for the space of smooth Riemannian metrics on $M$ with the $C^\infty$ topology.
+How much of the length of a closed geodesic lies in a given disk,
+and in which directions does it cross the disk? For a Baire-generic smooth
+metric on a closed surface, Li and Staffa
+\cite[Theorem~1.1]{LiStaffa} obtained a sequence of closed geodesics
+whose cumulative length is distributed according to area.
+We ask that the tangent lines also be uniformly distributed in
+angle over each disk.
+% WRITE HERE — Geometric motivation and context (sec:intro).
 
-For a metric $g \in \Met^\infty(M)$, we denote by $SM$ the unit tangent bundle of $(M,g)$. We use $S_gM$ when the dependency on the metric $g$ needs to be emphasized. Let $\dd \Ar{g}$ be the area form on $(M,g)$, and $\Ar{g}$ the total area of $(M,g)$.
-The \emph{Liouville measure} $\Liouville{g}$ on $SM$ is the geodesic-flow-invariant smooth measure characterized, in local orthonormal coordinates $(x,\theta)$ on $SM$, by
-\begin{equation}\label{eq:liouville}
- \dd\Liouville{g} = \dd \Ar{g} \wedge \dd\theta\,.
-\end{equation}
-In particular,
+Let $M$ be a closed connected smooth surface, possibly nonorientable.
+Throughout the paper, genericity is understood in the Baire sense
+with respect to the $C^\infty$ topology on the space $\Met^\infty(M)$
+of smooth Riemannian metrics, or the relative topology on the open
+subset under consideration.
+
+For $g\in\Met^\infty(M)$ write
+$SM=S_gM=\{(x,v)\in TM:g_x(v,v)=1\}$
+for the unit tangent bundle and $G_1(M)$ for the bundle of unoriented
+tangent lines. The natural projections are
 \[
-  \Liouville{g}(SM) = 2\pi \Ar{g}\,.
+ \pi:S_gM\to M,\quad (x,v)\mapsto x,\qquad
+ q:S_gM\to G_1(M),\quad (x,v)\mapsto(x,[v]),
 \]
-We write $\LiouvilleProb{g}=\Liouville{g}/\Liouville{g}(SM)$ for the Liouville probability.
+where $[v]$ is the line spanned by $v$.
+Write $\dd\Ar{g}$ for Riemannian area measure and $\Ar{g}$ for total
+area. In a local orthonormal frame the Liouville measure and its
+normalization are given by
+\begin{equation}\label{eq:liouville}
+ \dd\Liouville{g}=\dd\Ar{g}\,\dd\theta,\qquad
+ \Liouville{g}(S_gM)=2\pi\Ar{g},\qquad
+ \LiouvilleProb{g}=\frac{\Liouville{g}}{2\pi\Ar{g}}.
+\end{equation}
+The product of densities is independent of the orientation of the frame.
 
-Let $G_1(M)$ be the bundle of pairs $(x,P)$, where $x\in M$ and $P$ is an unoriented line in $T_xM$. A \emph{$1$-varifold} $V$ on $M$ is a finite Radon measure on $G_1(M)$; we denote by $\|V\|$ its weight measure on $M$. For a closed unit-speed $g$-geodesic $\gamma:\mathbb R/T\mathbb Z\to M$, where $T>0$ need not be the minimal period, we define its \emph{symmetric tangent lift} to be the $1$-varifold $V_\gamma$ given by
+A $1$-varifold $V$ is a finite Radon measure on $G_1(M)$.
+Its projection to $M$ is its weight measure $\|V\|$.
+A closed unit-speed $g$-geodesic $\gamma$ of period $T>0$ defines
+the integral $1$-varifold
 \begin{equation}\label{eq:varifold}
-  V_\gamma(H)=\int_{\mathbb R/T\mathbb Z} H\bigl(\gamma(t),[\dot\gamma(t)]\bigr)\,\dd t,
-  \qquad H\in C(G_1(M)),
+ V_\gamma(f)=\int_0^T f(\gamma(t),[\dot\gamma(t)])\,\dd t,
+ \qquad f\in C(G_1(M)).
 \end{equation}
-where $[v]$ denotes the line spanned by $v$. Its mass $\|V_\gamma\|(M)=T$ is the length of $\gamma$, counted with multiplicity: if $\gamma$ goes $k$ times around a prime closed geodesic, then $V_\gamma$ is $k$ times the varifold induced by the image of $\gamma$.
-
-The Liouville measure likewise determines the $1$-varifold $\Lambda_g$ of mass $1$ given by
+The period need not be minimal. The mass $\|V_\gamma\|(M)=T$
+counts every traversal. The corresponding distribution of lines
+for the Liouville probability is
 \begin{equation}\label{eq:liouville-varifold}
-  \Lambda_g(H)=\int_{SM}H(x,[v])\,\dd\LiouvilleProb{g}(x,v),
-  \qquad H\in C(G_1(M)).
+ \Lambda_g=q_*\LiouvilleProb{g},\qquad
+ \Lambda_g(f)=\int_{S_gM} f(x,[v])\,\dd\LiouvilleProb{g}(x,v).
 \end{equation}
-
-The first main result of this paper is the following equidistribution theorem for closed geodesics.
+We use $\rightharpoonup$ for weak convergence of Radon measures.
 
 \begin{theorem}[Equidistribution of closed geodesics]\label{thm:main}
-  Let $M$ be a closed smooth surface. There exists a residual set of metrics $\mathcal{R} \subset \Met^\infty(M)$ such that for every $g \in \mathcal{R}$, there exists a sequence of closed geodesics $\{\gamma_j\}_{j=1}^\infty$ satisfying, in the sense of varifolds,
+  Let $M$ be a closed smooth surface. For a Baire-generic smooth
+  Riemannian metric $g$ on $M$, there exists a sequence of closed
+  $g$-geodesics $\gamma_j$ such that, in the sense of varifolds,
   \begin{equation}\label{eqn:equidistribution}
-    \lim_{N \to \infty} \frac{\sum^N_{j = 1} V_{\gamma_j}}{\sum^N_{j = 1} \|V_{\gamma_j}\|(M)} = \Lambda_g.
+    \frac{\sum_{j=1}^N V_{\gamma_j}}{\sum_{j=1}^N \|V_{\gamma_j}\|(M)}
+    \rightharpoonup \Lambda_g \qquad (N\to\infty).
   \end{equation}
 \end{theorem}
 
-Let $\geoflow{g}{t}: SM \to SM$ be the geodesic flow of $(M,g)$. The $C^\infty$-closing lemma on surfaces is a consequence of Theorem~\ref{thm:main}.
+\begin{figure}[t]
+\centering
+\input{figures/equidistribution}
+\caption{The squares show finite samples of closed geodesics on the
+flat torus. We highlight all segments in $D$ in (a) and only those
+in $D$ with angle in $I$ in (b). The semicircles show limiting
+angle distributions in $D$.}
+\label{fig:equidistribution}
+\end{figure}
+
+For a smoothly bounded disk $D$ in a frame chart and an interval
+$I$ of line angles modulo $\pi$, the limiting fraction of length
+in $D$ with angle in $I$ (Figure~\ref{fig:equidistribution}(b)) is
+\[
+ \frac{\Ar{g}(D)}{\Ar{g}}\,\frac{|I|}{\pi},
+\]
+where $\Ar{g}(D)=\int_D\dd\Ar{g}$. This follows from
+\eqref{eqn:equidistribution} since the test set has $\Lambda_g$-null
+boundary. Li and Staffa's theorem controls only the first factor.
+
+Write $\geoflow{g}{t}$ for the geodesic flow on $S_gM$.
+Since $\Lambda_g$ has full support, Theorem~\ref{thm:main}
+gives periodic directions in every open set for generic metrics.
+The closing statement concerns a prescribed vector at an arbitrary
+metric.
 
 \begin{theorem}[$C^\infty$-closing lemma on surfaces]\label{cor:closing-lemma}
   Let $(M, g)$ be a closed smooth Riemannian surface. For every $(x, v) \in SM$, there exists a sequence of metrics $\{g_j\}_{j=1}^\infty \subset \Met^\infty(M)$ converging to $g$ in the $C^\infty$ topology, and positive times $\{T_j\}_{j=1}^\infty \subset \mathbb{R}$, such that
@@ -43,14 +93,25 @@ Let $\geoflow{g}{t}: SM \to SM$ be the geodesic flow of $(M,g)$. The $C^\infty$-
     (g_j)_x(v, v) = 1 \quad \text{and} \quad \geoflow{g_j}{T_j}(x, v) = (x, v).
   \end{equation}
 \end{theorem}
-% WRITE HERE — Proof of Theorem 1.2 (cor:closing-lemma).
+We give the deduction in Section~\ref{sec:measures}.
 
-We call a sequence of closed $g$-geodesics \emph{Grassmannian-equidistributed} if it satisfies~\eqref{eqn:equidistribution}, and \emph{base-equidistributed} if the weight measures satisfy
+A sequence of closed $g$-geodesics is
+\emph{Grassmannian-equidistributed} if it satisfies
+\eqref{eqn:equidistribution} and \emph{base-equidistributed} if
 \[
-  \frac{\sum^N_{j = 1} \|V_{\gamma_j}\|}{\sum^N_{j = 1} \|V_{\gamma_j}\|(M)}
-  \rightharpoonup \frac{\dd\Ar{g}}{\Ar{g}}.
+ \frac{\sum_{j=1}^N\|V_{\gamma_j}\|}{\sum_{j=1}^N\|V_{\gamma_j}\|(M)}
+ \rightharpoonup\frac{\dd\Ar{g}}{\Ar{g}}.
 \]
+On a flat torus, normalized area is compatible with a single
+parallel line direction (Figure~\ref{fig:equidistribution}(a)
+and Remark~\ref{rem:torus}). This raises the following question.
+\emph{To what extent does the projection to $M$ determine a
+geodesic-flow-invariant probability on $S_gM$?}
+Giving equal weight to the two unit vectors on each line leads us
+to consider reversal-invariant probabilities projecting to normalized
+area. We distinguish metrics with and without conjugate points.
 
+\begin{definition}\label{def:regions}
 A metric $g\in\Met^\infty(M)$ \emph{has conjugate points} if some complete unit-speed $g$-geodesic admits a nonzero Jacobi field vanishing at two distinct times. We consider the sets
 \begin{equation}\label{eq:regions}
  \begin{aligned}
@@ -59,34 +120,67 @@ A metric $g\in\Met^\infty(M)$ \emph{has conjugate points} if some complete unit-
  \mathcal O&=\Int_{C^\infty}\mathcal N,
  \end{aligned}
 \end{equation}
-where the interior is taken in the $C^\infty$ topology. Thus $g\in\mathcal O$ if and only if every metric in some $C^\infty$-neighborhood of $g$ has no conjugate points. The set $\mathcal C$ is open by Lemma~\ref{lem:index-criterion}. Consequently, $\mathcal C\cup\mathcal O$ is open and dense in $\Met^\infty(M)$, and the proof of Theorem~\ref{thm:main} treats these two regions separately.
+with interior taken in the smooth topology.
+\end{definition}
 
-Let $\pi:SM\to M$ be the projection. For $g\in\Met^\infty(M)$, we denote by $\mathcal P_g$ the set of Borel probability measures $\mu$ on $S_gM$ satisfying the following three conditions.
-\begin{subequations}\label{eq:conditions}
-\begin{enumerate}[label=\textup{(\theparentequation\alph*)},
-                  ref=\theparentequation\alph*, leftmargin=*, itemsep=1pt, parsep=0pt]
+By Lemma~\ref{lem:index-criterion}, $\mathcal C$ is open.
+Thus $\mathcal C\cup\mathcal O$ is open and dense.
+
+\begin{definition}\label{def:admissible}\label{eq:conditions}
+Let $R(x,v)=(x,-v)$ be the
+reversal map. We write $\mathcal P_g$ for the set of
+\emph{admissible} Borel probabilities $\mu$ on $S_gM$, those satisfying
+\begin{enumerate}[label=\textup{(\roman*)}, ref=(\roman*),
+                  leftmargin=*, itemsep=1pt, parsep=0pt]
   \item\label{eq:flow-invariance}
     \textbf{Geodesic flow invariance}\quad
     $(\geoflow{g}{t})_*\mu=\mu$ for every $t\in\mathbb R$.
   \item\label{eq:reversal-invariance}
-    \textbf{Reversal invariance}\quad $\mu$ is invariant under $(x,v)\mapsto(x,-v)$.
+    \textbf{Reversal invariance}\quad $R_*\mu=\mu$.
   \item\label{eq:area-projection}
     \textbf{Normalized area projection}\quad $\pi_*\mu=\dd \Ar{g}/\Ar{g}$.
 \end{enumerate}
-\end{subequations}
+\end{definition}
 
-\begin{theorem}\label{thm:rigidity}
-There is a residual subset of $\mathcal C$ such that for every metric
-$g$ in this subset, $\mathcal P_g=\{\LiouvilleProb{g}\}$.
-Consequently, for such a metric every base-equidistributed sequence
-of closed geodesics is Grassmannian-equidistributed.
+The Liouville probability belongs to $\mathcal P_g$ for every $g$
+(Appendix~\ref{sec:jacobi}).
+
+\begin{theorem}[Generic measure rigidity]\label{thm:rigidity}
+For a Baire-generic $g\in\mathcal C$,
+\[
+ \mathcal P_g=\{\LiouvilleProb{g}\}.
+\]
+Thus every base-equidistributed sequence of closed
+$g$-geodesics is Grassmannian-equidistributed.
 \end{theorem}
 
-\begin{theorem}\label{thm:individual}
-There is a residual subset of $\mathcal O$ such that for every metric
-$g$ in this subset there exists a sequence of geometrically distinct
-closed geodesics $\gamma_j$ with
+On $\mathcal O$ we select individual closed geodesics. This
+conclusion requires no assertion of uniqueness in $\mathcal P_g$.
+
+\begin{theorem}[Individual equidistribution]\label{thm:individual}
+For a Baire-generic $g\in\mathcal O$, there exists a sequence of
+geometrically distinct closed $g$-geodesics $\gamma_j$ with
 \begin{equation}\label{eq:individual}
  \frac{V_{\gamma_j}}{\|V_{\gamma_j}\|(M)}\rightharpoonup \Lambda_g .
 \end{equation}
 \end{theorem}
+
+% WRITE HERE — Discussion of the two conclusions and related results (sec:intro).
+\subsection*{Outline of the proof}
+Section~\ref{sec:measures} relates both forms of equidistribution
+to weak limits of invariant probabilities. On $\mathcal C$,
+Section~\ref{sec:conjugate} uses the support of such a limit to find
+a geodesic with conjugate points in a base-equidistributed sequence. In Section~\ref{sec:analytic}
+we retain a negative index variation while locating a hyperbolic
+orbit with a transverse homoclinic. For analytic metrics this
+configuration forces uniqueness. Approximation and a category
+argument give Theorem~\ref{thm:rigidity}.
+
+On $\mathcal O$ the main case is $\chi(M)<0$. Section~\ref{sec:currents}
+characterizes $\Liouville{g}/(2\pi)$ among finite measures
+invariant under the flow and reversal by its area projection and
+its geodesic current together.
+In Section~\ref{sec:selection} we approximate this current by
+choosing free homotopy classes and control the projection by varying
+the metric conformally. Continuation then allows us to return to a
+fixed generic metric.

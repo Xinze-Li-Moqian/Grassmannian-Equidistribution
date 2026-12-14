@@ -1,0 +1,74 @@
+\section{Microlocal analysis}\label{sec:regularity}
+
+Lemma~\ref{lem:support} uses smoothness near a geodesic with
+conjugate points. Lemma~\ref{lem:analytic} requires control of the
+analytic wavefront set. We use the scalar distributions of
+Appendix~\ref{sec:fourier}, acting on compactly supported smooth
+test densities.
+
+The singular support $\singsupp u$ is the complement of the largest
+open set where $u$ is smooth. It is the projection of the smooth
+wavefront set $\WF(u)$.
+A nonzero covector lies outside $\WF(u)$ if a smooth compactly supported
+cutoff equal
+to one near its base point and supported in a coordinate chart
+localizes $u$ to a distribution whose Fourier transform decays
+rapidly in an open cone about the covector \cite[Section~8.1]{Hormander}.
+
+\begin{theorem}[Bohr--Lefeuvre--Paternain {\cite[Corollary~4.2]{BLP}}]
+\label{thm:singular-support}
+Let $(M,g)$ be a closed oriented Riemannian surface. If
+$u\in\mathcal D'(S_gM)$ satisfies $Xu=0$ and its modes $u_0,u_1$
+are smooth, then $\singsupp u$ is a closed invariant set and
+$\gamma_{x,v}$ has no conjugate points for every
+$(x,v)\in\singsupp u$.
+\end{theorem}
+
+For a real-analytic metric $g$ and $u\in\mathcal D'(S_gM)$,
+$\WF_A(u)$ denotes the analytic wavefront set of $u$ in the sense
+of H\"ormander
+\cite[Sections~8.4--8.6]{Hormander}. We use the Fourier phase
+$e^{-i(x\cdot\xi_x+\theta\xi_\theta)}$ in local angular coordinates.
+
+\begin{lemma}[Analytic wavefront set]\label{lem:analytic-wavefront}
+Let $u$ be a distribution on a real-analytic manifold $Z$.
+In analytic coordinates, $(x_0,\xi_0)$ with $\xi_0\ne0$ lies outside
+$\WF_A(u)$ if and only if there is a bounded sequence $(u_N)$ in
+the space $\mathcal E'$ of compactly supported distributions in the
+chart, agreeing with $u$ on a fixed neighborhood of $x_0$, such that
+on an open cone about $\xi_0$
+\begin{equation}\label{eq:analytic-cutoff}
+ |\xi|^N|\widehat u_N(\xi)|\le C\bigl(C(N+1)\bigr)^N
+ \qquad(N\ge1)
+\end{equation}
+for a constant $C$ independent of $N$ and $\xi$
+\cite[Proposition~B.2]{SW}.
+
+If $\WF_A(u)$ has no covectors over an open set, then $u$
+is analytic there. For an analytic
+diffeomorphism $f:Z'\to Z$ one has
+\[
+ \WF_A(f^*u)=
+ \{(x,(D_x f)^*\xi):(f(x),\xi)\in\WF_A(u)\}.
+\]
+If $Pu=0$ for a linear differential operator with analytic coefficients,
+then $\WF_A(u)$ lies in the zero set of the principal symbol of $P$
+\cite[Section~2.3 and Appendix~C]{SW}.
+\end{lemma}
+
+\begin{theorem}[Unique continuation {\cite[Proposition~D.2]{SW}}]
+\label{thm:unique-continuation}
+Let $Z$ be a connected real-analytic manifold and
+$u\in\mathcal D'(Z)$. If
+\begin{equation}\label{eq:unique-continuation}
+ \WF_A(u)\cap\bigl(-\WF_A(u)\bigr)=\varnothing
+\end{equation}
+and $u$ vanishes on a nonempty open subset of $Z$, then $u=0$ on $Z$.
+\end{theorem}
+
+For $Xu=0$ the pullback by each flow map fixes $u$. Thus for
+analytic $g$ the transformation law in Lemma~\ref{lem:analytic-wavefront}
+gives invariance of $\WF_A(u)$ under the cotangent transport in
+Lemma~\ref{lem:jacobi-transport}. The strict sign in
+\eqref{eq:wavefront} is a separate assertion of
+Lemma~\ref{lem:analytic}.

@@ -1,0 +1,76 @@
+\section{Selection of closed geodesics}\label{sec:selection}
+
+For Theorem~\ref{thm:individual}, assume first that $\chi(M)<0$.
+We approximate $C_g$ by positive multiples of single closed-curve
+currents (Appendix~\ref{sec:current}). To control several base integrals
+at once we differentiate length in a fixed free homotopy class.
+
+\begin{lemma}\label{lem:minimizing}
+For a metric without conjugate points, every closed geodesic minimizes
+length in its free homotopy class.
+\end{lemma}
+% \begin{proof}[Proof of Lemma~\ref{lem:minimizing}]
+% WRITE HERE — Proof of Lemma~\ref{lem:minimizing} (lem:minimizing).
+% \end{proof}
+
+\begin{lemma}\label{lem:nondegenerate}
+For every $g\in\mathcal O$, each nontrivial free homotopy class has
+a unique closed geodesic up to reparametrization. Every closed
+geodesic and every iterate is nondegenerate modulo reparametrization.
+\end{lemma}
+% \begin{proof}[Proof of Lemma~\ref{lem:nondegenerate}]
+% WRITE HERE — Proof of Lemma~\ref{lem:nondegenerate} (lem:nondegenerate).
+% \end{proof}
+
+For a nontrivial class $c$ and $h\in\mathcal O$ write
+$\gamma_c(h)$ for its representative, counted with multiplicity.
+For the return $\Phi$ on a transverse disk near the prescribed
+period, $D\Phi-I$ is invertible by Lemma~\ref{lem:nondegenerate}. The implicit function theorem
+continues its fixed point and period continuously in $h$ and
+smoothly along smooth finite-dimensional families. Nearby loops
+are freely homotopic by short joining segments, so uniqueness
+identifies the continuation with $\gamma_c(h)$ up to parametrization.
+This applies to each class separately.
+
+For smooth real functions $f_1,\ldots,f_m$ put
+$g_t=e^{2\sum_i t_i f_i}g$ for $t$ near zero and $g\in\mathcal O$.
+The curve term in the first variation vanishes because
+$\gamma_c(g_t)$ is a closed geodesic. Since
+$\partial_{t_i}g_t=2f_i g_t$, the metric term gives
+\begin{equation}\label{eq:length-variation}
+ \partial_{t_i}\Len{g_t}(c)=\int_{\gamma_c(g_t)} f_i\,\dd s_{g_t}.
+\end{equation}
+The comparison \eqref{eq:conformal-bound} and the variation
+formula \eqref{eq:length-variation} concern the base integrals.
+Lemma~\ref{lem:current-continuity} and Proposition~\ref{prop:angular}
+allow us to identify the full limit once its base projection and
+current are known.
+
+\begin{proposition}\label{prop:selection}
+Each $g\in\mathcal O$ admits metrics $h_j\in\mathcal O$ and
+closed $h_j$-geodesics $\gamma_j$ with
+\[
+ h_j\longrightarrow g\ \text{smoothly},\qquad
+ \frac{V_{\gamma_j}}{\|V_{\gamma_j}\|(M)}\rightharpoonup \Lambda_g .
+\]
+\end{proposition}
+% \begin{proof}[Proof of Proposition~\ref{prop:selection}]
+% WRITE HERE — Proof of Proposition~\ref{prop:selection} (prop:selection).
+% \end{proof}
+
+For $\chi(M)<0$, it remains to obtain geometrically distinct
+orbits at a single metric. As we continue an orbit to nearby
+metrics $h$, we compare its normalized symmetric lift with
+$\LiouvilleProb{h}$ using $d_w$ on $\Prob(S_{g_*}M)$.
+For $\chi(M)\ge0$ the relevant obstruction is
+Hopf's theorem \cite[p.~47]{Hopf}. On a closed surface without
+conjugate points the total curvature is nonpositive and equality
+implies flatness. The same conclusion follows on a nonorientable
+surface by applying the theorem on its orientation cover.
+
+% \begin{proof}[Proof of Theorem~\ref{thm:individual}]
+% WRITE HERE — Proof of Theorem~\ref{thm:individual} (thm:individual).
+% Negative Euler characteristic: persistence, Baire and distinct traces.
+% Nonnegative Euler characteristic: Gauss--Bonnet and the empty interior
+% of flat metrics in the smooth topology.
+% \end{proof}

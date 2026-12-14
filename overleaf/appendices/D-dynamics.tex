@@ -1,0 +1,111 @@
+\section{Dynamical preliminaries}\label{sec:dynamics}
+
+The smooth metric in Proposition~\ref{prop:density} is chosen
+generically. The analytic approximation need only preserve the
+specified orbit, index inequality and transverse intersection.
+
+The first return germ $\Phi$ on a disk transverse to a prime orbit
+preserves the area form induced by the differential of the geodesic
+contact form. The multipliers of the $q$th iterate are the eigenvalues
+of $D\Phi^q$ at the fixed point. A return is nondegenerate if neither
+multiplier is $1$, hyperbolic if both lie off the unit circle, and
+elliptic if they are nonreal and lie on it. In the elliptic case
+irrationality means that neither multiplier is a root of unity.
+
+To see area preservation, write $\lambda_{(x,v)}(\zeta)
+=g_x(v,D\pi\,\zeta)$ for the contact form. The term from differentiating
+the return time is parallel to $X$ and hence annihilated by
+$\dd\lambda$. The flow preserves $\dd\lambda$, whose restriction
+to the section is nondegenerate \cite[pp.~766--767]{Contreras}.
+
+For a hyperbolic periodic orbit $\Gamma$, write $W^s(\Gamma)$ and
+$W^u(\Gamma)$ for the sets of points approaching $\Gamma$ in forward
+and backward time, respectively. A transverse homoclinic to $\Gamma$
+is a transverse intersection in $S_gM$ of these weak stable and
+unstable manifolds outside $\Gamma$.
+
+Following \cite[p.~2]{CO}, we call $g$ \emph{Kupka--Smale} if no
+multiplier of a periodic orbit is a root of unity and $W^s(\Gamma)$
+and $W^u(\Delta)$ meet transversely wherever they intersect for all
+hyperbolic periodic orbits $\Gamma,\Delta$, including $\Gamma=\Delta$.
+
+\begin{theorem}[Contreras]\label{thm:generic-dynamics}
+Let $M$ be a closed surface, possibly nonorientable.
+For a Baire-generic smooth Riemannian metric $g$ on $M$, the above
+transversality condition holds and every closed $g$-geodesic and
+all its iterates have simple multipliers. At elliptic returns
+each multiplier $\lambda$ satisfies $\lambda^j\ne1$
+for $1\le j\le4$ and the first Birkhoff coefficient is nonzero.
+\end{theorem}
+
+We apply \cite[Theorem~C(i), p.~764]{Contreras} directly with
+$k=\infty$. The convention on p.~763 includes homoclinic
+intersections. The conditions on pp.~769--770 concern the $3$-jet,
+using truncation at higher orders as on p.~768. The twist matrix
+in normal form~(4) is a scalar on a surface.
+
+\begin{lemma}\label{lem:kupka-smale}
+Every metric satisfying the conclusions of
+Theorem~\ref{thm:generic-dynamics} is Kupka--Smale.
+Every periodic orbit is hyperbolic or irrationally elliptic, and every
+iterate is nondegenerate.
+\end{lemma}
+\begin{proof}
+The return derivative has determinant one. A root of unity would
+give a power with two eigenvalues equal to one, contrary to simplicity
+for that iterate. The reciprocal pair is therefore real off the unit
+circle or nonreal on it. Transversality is already part of the
+hypotheses.
+\end{proof}
+
+\begin{lemma}[Lifting periodic orbits]\label{lem:lifted-kupka-smale}
+On a nonorientable surface the orientation lift of a Kupka--Smale
+metric is Kupka--Smale, including transversality between distinct
+lifts of the same hyperbolic orbit. A prime orbit of period $T$ lifts
+to two prime orbits of period $T$ or one of period $2T$ according as
+the time-$T$ map fixes or exchanges the lifts of a marked point.
+The return germs are conjugate to $\Phi$ or $\Phi^2$, respectively,
+and hyperbolicity is preserved.
+\end{lemma}
+
+% \begin{proof}
+% WRITE HERE — Proof for the prescribed lift (lem:lifted-kupka-smale).
+% Prescribed pullback metric. Compare the stable and unstable germs
+% of the return and its square, then transport the tangent planes.
+% \end{proof}
+\begin{theorem}[Contreras--Oliveira {\cite[Theorem~A]{CO}}]
+\label{thm:homoclinic}
+For a smooth Kupka--Smale metric on a closed oriented surface,
+every hyperbolic periodic orbit $\Gamma$ has a homoclinic point
+outside $\Gamma$.
+\end{theorem}
+
+The Kupka--Smale condition with $\Delta=\Gamma$ gives transversality.
+For the elliptic case see \emph{\nameref{lem:hyperbolic-cycles}}
+before Proposition~\ref{prop:density}.
+
+\subsection*{Analytic sections and approximation}
+For an analytic return fixing a hyperbolic point on a disk,
+the local stable curve is analytic by
+\cite[Theorem~3.1, p.~10]{AbbondandoloMajer}. In coordinates
+centered there, the points remaining in a sufficiently small
+closed ball and converging to the origin form a graph over the
+stable space, tangent to that space at zero. Use the maximum norm
+in the invariant splitting. The inverse map gives the unstable
+curve. Dependence on perturbations of the return is a separate
+issue in Proposition~\ref{prop:density}.
+
+By Whitney \cite[Section~8, Theorems~1 and~2(a),(d)]{Whitney},
+$M$ admits a compatible analytic embedding $\iota$ in Euclidean
+space, and smooth real functions on this model admit analytic
+approximations in any prescribed finite $C^r$ norm.
+To apply this to a metric, let $P_x$ project orthogonally onto
+the embedded tangent plane. For the coordinate vectors $e_j$,
+\[
+ g=\sum_{j,k}g(P_x e_j,P_x e_k)\,\dd\iota_j\otimes\dd\iota_k,
+\]
+since $v=\sum_j\dd\iota_j(v)P_xe_j$. Approximate the scalar
+coefficients symmetrically. Compactness preserves positivity
+for sufficiently small error and a basic smooth neighborhood
+involves only finitely many derivative bounds. Pullback by the
+orientation covering is analytic in the induced atlas.

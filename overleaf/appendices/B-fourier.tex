@@ -1,0 +1,127 @@
+\section{Invariant measures and Fourier analysis}\label{sec:fourier}
+
+For $\mu\in\mathcal P_g$, the projection condition in
+Definition~\ref{def:admissible}\ref{eq:area-projection} gives
+the disintegration
+\begin{equation}\label{eq:disintegration}
+ \dd\mu(y,w)=\frac{\dd\Ar{g}(y)}{\Ar{g}}\,\dd\mu_y(w),
+ \qquad w\in S_yM.
+\end{equation}
+Here $\mu_y$ is a probability on the unit circle for almost every
+$y$. Since $R$ fixes the base and preserves $\mu$, uniqueness of
+disintegration gives $(w\mapsto-w)_*\mu_y=\mu_y$ almost everywhere
+\cite[Theorems~1 and~2(iii)]{ChangPollard}.
+
+Assume $M$ oriented and use the frame $X,H,V$ of
+Appendix~\ref{sec:jacobi}. We identify measures with scalar
+distributions by pairing $\mu$ with the test density
+$\psi\,\dd\LiouvilleProb{g}$ via $\int\psi\,\dd\mu$.
+Thus $\LiouvilleProb{g}$ is represented by $1$ and flow
+invariance reads $X\mu=0$.
+
+Write $\Omega_k=\ker(V-ik)$ in $\mathcal D'(S_gM)$ and denote the
+$k$th mode of $u$ by $u_k\in\Omega_k$. In a local oriented
+orthonormal frame, $u_k(y,\theta)=a_k(y)e^{ik\theta}$, where for
+smooth $u$
+\[
+ a_k(y)=\int_0^{2\pi}u(y,\theta)e^{-ik\theta}\,\frac{\dd\theta}{2\pi}.
+\]
+Rotating the frame by $\alpha(y)$ replaces $\theta$ by
+$\theta-\alpha(y)$ and $a_k$ by $e^{ik\alpha(y)}a_k$.
+Thus $u_k$ is global. In the bilinear pairing it acts on the
+$(-k)$th test mode. The fiberwise Szeg\H{o} projection
+$\sum_{k\ge0}u_k$ is therefore defined by transposing the
+nonpositive projection on smooth tests
+\cite[Section~2.1.2 and Definition~2.3]{BLP}.
+All expansions below are distributional and require no pointwise
+density.
+
+The raising and lowering operators $\eta_\pm=(X\mp iH)/2$ satisfy
+\begin{equation}\label{eq:fourier}
+ \begin{gathered}
+ X=\eta_++\eta_-,\qquad
+ \eta_\pm:\Omega_k\longrightarrow\Omega_{k\pm1},\\
+ (Xu)_k=\eta_+u_{k-1}+\eta_-u_{k+1}\qquad(k\in\mathbb Z).
+ \end{gathered}
+\end{equation}
+These identities follow from $[V,\eta_\pm]=\pm i\eta_\pm$.
+
+\begin{lemma}[Positive Fourier modes]\label{lem:positive-modes}
+Let $u\in\mathcal D'(S_gM)$ be real with $Xu=0$, $u_0=1$ and $u_1=0$.
+Set
+\begin{equation}\label{eq:positive-modes}
+ F=1+2\sum_{k\ge1}u_k.
+\end{equation}
+Then $\Re F=u$, $XF=0$, $F_0=1$ and $F_1=0$.
+In particular, the hypotheses hold for $u=\mu$ whenever
+$\mu\in\mathcal P_g$.
+\end{lemma}
+
+\begin{proof}
+First take $\mu\in\mathcal P_g$ and use the conditional probabilities
+in~\eqref{eq:disintegration}. All coefficient identities below hold
+for almost every $y$.
+In local angular coordinates, define the fiberwise
+Fourier coefficients of $\mu$ by
+\[
+    a_k(y):=\int_{S_yM}e^{-ik\theta}\,\dd\mu_y(\theta),
+    \qquad k\in\mathbb Z.
+\]
+Thus $\mu_k(y,\theta)=a_k(y)e^{ik\theta}$ for almost every $y$.
+Since $\mu_y$ is a probability measure, we have
+\[
+    a_0(y)=1,\qquad |a_k(y)|\leq 1.
+\]
+Moreover, by reversal invariance,
+\[
+    a_k(y)=(-1)^k a_k(y),
+\]
+and hence all odd Fourier coefficients vanish. In this case the
+complex-valued distribution in~\eqref{eq:positive-modes} is given by
+\[
+    F(y,\theta)=1+2\sum_{j=1}^{\infty}
+    a_{2j}(y)e^{2ij\theta}.
+\]
+The series converges in the sense of distributions
+since the coefficients $a_{2j}$ are uniformly bounded
+and the Fourier coefficients of smooth test functions
+decay rapidly.
+By geodesic flow invariance, $X\mu=0$.
+
+Now let $u$ be any real distribution satisfying the hypotheses.
+Then $u_{-k}=\overline{u_k}$, so in particular $u_{-1}=0$. We have
+\[
+ u=\Re F=\tfrac12(F+\overline F),\qquad
+ 0=2Xu=XF+X\overline F.
+\]
+Since $F_0=1$ and $F_1=0$, it follows from~\eqref{eq:fourier} that
+the distribution $XF$ has only strictly positive Fourier modes,
+whereas $X\overline F$ has only strictly negative Fourier modes.
+By uniqueness of the Fourier decomposition, $XF=0$.
+\end{proof}
+
+\begin{lemma}[Radial Herglotz formula]\label{lem:herglotz}
+Let $\mu\in\mathcal P_g$ and take $u=\mu$ in~\eqref{eq:positive-modes}.
+In a local oriented orthonormal frame, for almost every $y$ and
+$0<r<1$ the Abel means of $F$ are
+\begin{equation}\label{eq:herglotz}
+ F_r(y,\theta)
+ =1+2\sum_{k\ge1}r^ka_k(y)e^{ik\theta}
+ =\int_{S_yM}\frac{1+r e^{i(\theta-\phi)}}{1-r e^{i(\theta-\phi)}}
+       \,\dd\mu_y(\phi).
+\end{equation}
+As $r\uparrow1$, $F_r\to F$ in $\mathcal D'(S_gM)$.
+If an open arc $J$ satisfies $\mu_y(J)=0$ for almost every $y$
+in a base chart, then on each compact subarc $J'\Subset J$ the
+kernel and each of its $\theta$-derivatives converge to their values
+at $r=1$ uniformly for $\theta\in J'$ and $\phi\notin J$.
+\end{lemma}
+\begin{proof}
+Expand $(1+z)/(1-z)=1+2\sum_{k\ge1}z^k$ with
+$z=r e^{i(\theta-\phi)}$ and integrate the absolutely convergent
+series. Rapid decay of test coefficients and $|a_k|\le1$ permit
+termwise passage to the limit in the pairing. On the indicated
+separated arcs the denominator stays bounded away from zero
+up to $r=1$, also giving uniform convergence after angular
+differentiation.
+\end{proof}

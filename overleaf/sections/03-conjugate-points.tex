@@ -1,4 +1,35 @@
-\section{Metrics with conjugate points}\label{sec:conjugate}
+\section{Conjugate points and the support of invariant measures}\label{sec:conjugate}
+
+For $g\in\mathcal C$, the first step towards
+Theorem~\ref{thm:rigidity} is to find a closed geodesic with
+conjugate points. For a base-equidistributed sequence, every
+cluster point of the averages in \eqref{eq:averages} belongs to
+$\mathcal P_g$ by Lemma~\ref{lem:upgrade}. Which directions
+must its support contain?
+
+Write $\gamma_{x,v}(t)=\pi(\geoflow{g}{t}(x,v))$.
+Along a complete unit-speed geodesic $\gamma$, use a parallel
+unit normal over $\mathbb R$ and write $K_g$ for Gaussian curvature.
+The normal index form is
+\begin{equation}\label{eq:index}
+ I_\gamma(b,b)=\int_{\mathbb R}
+ \bigl((b')^2-K_g(\gamma(t))b^2\bigr)\,\dd t,
+ \qquad b\in C_c^\infty(\mathbb R).
+\end{equation}
+A compactly supported index variation $b$ is negative if
+$I_\gamma(b,b)<0$.
+
+By Lemma~\ref{lem:index-criterion}, such a variation exists
+precisely when $\gamma$ has conjugate points. The test is taken on
+the parameter line even if $\gamma$ is closed.
+
+A gap in the angular support gives a sign condition through
+the radial formula of Lemma~\ref{lem:herglotz}. The geometric
+obstruction is a positive Jacobi solution along the whole orbit
+(Lemmas~\ref{lem:positive-jacobi} and~\ref{lem:jacobi-transport}).
+We use the distributional conventions of Appendix~\ref{sec:fourier}
+on an oriented surface and the lift of Lemma~\ref{lem:orientation-lift}
+otherwise.
 
 \begin{lemma}\label{lem:support}
 For every $g\in\Met^\infty(M)$ and every $\mu\in\mathcal P_g$,
@@ -14,7 +45,7 @@ For every $g\in\Met^\infty(M)$ and every $\mu\in\mathcal P_g$,
         (x,v)\in S_gM\setminus\supp\mu
     \]
     such that $\gamma_{x,v}$ has conjugate points.
-    By geodesic flow invariance~\eqref{eq:flow-invariance},
+    By geodesic flow invariance,
     $\supp\mu$ is invariant under $\geoflow{g}{t}$ for every
     $t\in\mathbb R$. Hence
     \[
@@ -69,51 +100,7 @@ If $g\in\mathcal C$ admits a base-equidistributed sequence of closed
 geodesics, then one member of the sequence has conjugate points
 along its complete geodesic.
 \end{corollary}
-% WRITE HERE — Proof of Corollary 3.2 (cor:negative).
 
-\begin{lemma}\label{lem:analytic}
-Let $g$ be a real-analytic metric on a closed oriented surface.
-Suppose that $Xu=0$ and that in every local oriented analytic
-angular chart
-\[
- u(x,\theta)=\sum_{k\ge1}a_k(x)e^{ik\theta},
- \qquad \sup_{k\ge1}\|a_k\|_{L^\infty(K)}<\infty
-\]
-for each compact subset $K$ of the base chart. Then
-\begin{equation}\label{eq:wavefront}
- \WF_A(u)\subseteq
- \bigl\{((x,v),\xi)\in T^*(S_gM)\setminus 0 :
-   \xi(X_{(x,v)})=0,\ \xi(V_{(x,v)})>0\bigr\}.
-\end{equation}
-Moreover, $u$ is analytic near every $(x,v)\in S_gM$ for which
-$\gamma_{x,v}$ admits a negative compactly supported index variation.
-\end{lemma}
-% WRITE HERE — Proof of Lemma 3.3 (lem:analytic).
-
-\begin{proposition}\label{prop:analytic}
-Let $g$ be a real-analytic metric on a closed connected oriented
-surface. Suppose its geodesic flow has a hyperbolic periodic orbit
-$\Gamma$ admitting a negative compactly supported index variation
-and a transverse homoclinic. Then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
-\end{proposition}
-% WRITE HERE — Proof of Proposition 3.4 (prop:analytic).
-
-\begin{locallemma}[Hyperbolic cycles near an elliptic point]
-\phantomsection\label{lem:hyperbolic-cycles}
-Let $\Phi$ be a smooth area-preserving local diffeomorphism of a
-surface with an irrational elliptic fixed point and nonzero first
-Birkhoff coefficient there. Suppose that whenever $\Phi^q(w)=w$
-with $q\ge1$ and the cycle stays in the chart, $D_w\Phi^q$ has no
-eigenvalue $1$. Then every neighborhood of the fixed point contains
-an entire hyperbolic cycle of $\Phi$ distinct from the fixed point.
-\end{locallemma}
-% WRITE HERE — Proof of the local lemma (Hyperbolic cycles near an elliptic point).
-
-\begin{proposition}\label{prop:density}
-The set $\{g\in\mathcal C:\mathcal P_g=\{\LiouvilleProb{g}\}\}$
-is dense in $\mathcal C$.
-\end{proposition}
-% WRITE HERE — Proof of Proposition 3.5 (prop:density).
-
-% WRITE HERE — Proof of Theorem 1.3 (thm:rigidity).
-
+% \begin{proof}
+% WRITE HERE — Proof of the corollary (cor:negative).
+% \end{proof}

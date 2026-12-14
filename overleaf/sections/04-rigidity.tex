@@ -1,0 +1,139 @@
+\section{Generic rigidity of invariant measures}\label{sec:analytic}
+
+To prove Theorem~\ref{thm:rigidity}, we first seek uniqueness
+at analytic metrics with a suitable periodic orbit. On an oriented
+surface, let $F$ be the invariant distribution associated to
+$\mu\in\mathcal P_g$ by Lemma~\ref{lem:positive-modes}.
+The distribution $u=(F-1)/2$ is the sum of the strictly positive
+Fourier modes of $\mu$.
+We need analyticity of $u$ near the orbit. The smooth regularity
+in Theorem~\ref{thm:singular-support} does not suffice.
+
+We use $X$ for the geodesic vector field and $V$ for the generator
+of fiber rotation as in Appendix~\ref{sec:jacobi}.
+For the analytic wavefront criterion see
+Lemma~\ref{lem:analytic-wavefront}. Compare the smooth estimate
+in \cite[Corollary~4.3]{BLP}.
+
+\begin{lemma}\label{lem:analytic}
+Let $g$ be a real-analytic metric on a closed oriented surface.
+Suppose that $Xu=0$ and that in every local oriented analytic
+angular chart
+\[
+ u(x,\theta)=\sum_{k\ge1}a_k(x)e^{ik\theta},
+ \qquad \sup_{k\ge1}\|a_k\|_{L^\infty(K)}<\infty
+\]
+for each compact subset $K$ of the base chart. Then
+\begin{equation}\label{eq:wavefront}
+ \WF_A(u)\subseteq
+ \bigl\{((x,v),\xi)\in T^*(S_gM)\setminus 0 :
+   \xi(X_{(x,v)})=0,\ \xi(V_{(x,v)})>0\bigr\}.
+\end{equation}
+Moreover, $u$ is analytic near every $(x,v)\in S_gM$ for which
+$\gamma_{x,v}$ admits a negative compactly supported index variation.
+\end{lemma}
+% \begin{proof}[Proof of Lemma~\ref{lem:analytic}]
+% WRITE HERE — Proof of Lemma~\ref{lem:analytic} (lem:analytic).
+% \end{proof}
+
+The next proposition uses a transverse homoclinic intersection to
+pass from analyticity near the orbit to local constancy. The sign in
+\eqref{eq:wavefront} is the condition needed for unique continuation
+after subtraction of a constant (Theorem~\ref{thm:unique-continuation}).
+For the stable and unstable manifolds and the analytic local stable
+curve see Appendix~\ref{sec:dynamics}.
+
+\begin{proposition}\label{prop:analytic}
+Let $g$ be a real-analytic metric on a closed connected oriented
+surface. Suppose its geodesic flow has a hyperbolic periodic orbit
+$\Gamma$ admitting a negative compactly supported index variation
+and a transverse homoclinic. Then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
+\end{proposition}
+% \begin{proof}[Proof of Proposition~\ref{prop:analytic}]
+% WRITE HERE — Proof of Proposition~\ref{prop:analytic} (prop:analytic).
+% \end{proof}
+
+\subsection*{Finding the hyperbolic orbit}\label{sec:density}
+We now work with smooth metrics in $\mathcal C$ satisfying both
+the base equidistribution theorem of Li and Staffa
+\cite[Theorem~1.1]{LiStaffa} and the generic conditions of
+Theorem~\ref{thm:generic-dynamics}. Corollary~\ref{cor:negative}
+and Lemma~\ref{lem:index-criterion} give a strict index inequality
+at a marked point of a periodic orbit. If the orbit is elliptic,
+the hyperbolic orbit we seek must pass close enough to that point
+to retain the same test.
+
+In symplectic coordinates the cubic normal form at an
+irrational elliptic point is
+\[
+ \Phi(z)=e^{i(\alpha+b|z|^2/2)}z+E(z),\qquad
+ E(z)=O(|z|^4),\quad DE(z)=O(|z|^3).
+\]
+Here $b$ is the twist coefficient in this angle convention.
+For the normal form see \cite[pp.~768--770]{Contreras}.
+We need the following local assertion.
+
+\begin{locallemma}[Hyperbolic cycles near an elliptic point]
+\phantomsection\label{lem:hyperbolic-cycles}
+Let $\Phi$ be a smooth area-preserving local diffeomorphism of a
+surface with an irrational elliptic fixed point and nonzero first
+Birkhoff coefficient there. Suppose that whenever $\Phi^q(w)=w$
+with $q\ge1$ and the cycle stays in the chart, $D_w\Phi^q$ has no
+eigenvalue $1$. Then every neighborhood of the fixed point contains
+an entire hyperbolic cycle of $\Phi$ distinct from the fixed point.
+\end{locallemma}
+% \begin{proof}
+% WRITE HERE — Proof of the local lemma (lem:hyperbolic-cycles).
+% Scale |z|^2=2s/q. Control every prefix on an enlarged annulus and
+% the q-step C^1 error for both signs of b. Obtain zero mean from
+% exactness on the disk, not merely area preservation on the annulus.
+% Check the signed trace test and the least period even if gcd(p,q)>1.
+% \end{proof}
+
+For a return near the prime period, a closing iterate at a nearby
+point has elapsed time equal to the sum of the successive return
+times. This may be a multiple of the new prime period, which is why
+we use nondegeneracy of every iterate in Lemma~\ref{lem:kupka-smale}.
+
+On a nonorientable surface Lemma~\ref{lem:lifted-kupka-smale}
+concerns the specific pullback metric to which we apply
+Theorem~\ref{thm:homoclinic}. In passing to an analytic metric
+(Appendix~\ref{sec:dynamics}), we perturb downstairs and retain
+the marked hyperbolic orbit upstairs, the strict index inequality
+and the transverse homoclinic intersection. Uniqueness descends by
+Lemma~\ref{lem:orientation-lift}.
+
+\begin{proposition}\label{prop:density}
+The set $\{g\in\mathcal C:\mathcal P_g=\{\LiouvilleProb{g}\}\}$
+is dense in $\mathcal C$.
+\end{proposition}
+
+% \begin{proof}
+% WRITE HERE — Proof of the density proposition (prop:density).
+% Choose a smooth metric downstairs in both residual sets. Fix the same
+% compact test on the parameter line, possibly over several periods.
+% Apply the local lemma at the prime return if necessary. Keep the mark.
+% For the prescribed orientation lift check periods, transversality and
+% the lifted test before applying Theorem~\ref{thm:homoclinic}.
+% WRITE HERE — Persistence (prop:density). Continue the marked saddle
+% and the two chosen branches in C^1 sections for C^2 changes downstairs.
+% Include the parameter-dependent stable graph and finite transport of
+% the transverse crossing off the orbit. Do not assume genericity persists.
+% Approximate downstairs at finite order, lift analytically, apply
+% prop:analytic and descend by lem:orientation-lift.
+% \end{proof}
+
+To pass from density to genericity we use the closed graph of
+Lemma~\ref{lem:closed-graph} and the fixed weak metric $d_w$ of
+Section~\ref{sec:measures}. Lemma~\ref{lem:upgrade} relates
+uniqueness to equidistribution.
+
+% \begin{proof}[Proof of Theorem~\ref{thm:rigidity}]
+% WRITE HERE — Proof of Theorem~\ref{thm:rigidity} (thm:rigidity).
+% Compare the measures on $S_{g_*}M$ via $(\rho_g^{-1})_*$.
+% \[
+% B_n=\left\{g\in\mathcal C :
+% d_w(\mu,\LiouvilleProb{g})\ge \frac1n
+% \text{ for some }\mu\in\mathcal P_g\right\}.
+% \]
+% \end{proof}
