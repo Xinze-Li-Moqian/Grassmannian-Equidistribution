@@ -1516,14 +1516,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.IndexForm.Dirichlet": {
-   "commit": null,
+   "commit": "6a1ebcc7b823af2022a0386de6f07d5629c07285",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-035",
    "lines": 76,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:40:25+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Geometry.Manifold.Riemannian.IndexForm.Scalar": {
    "commit": null,
