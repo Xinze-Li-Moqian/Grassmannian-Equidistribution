@@ -1,7 +1,7 @@
 ---
 id: GE-L2.9
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:260-284 · paper/sections/02-preliminaries.tex:249-258"
 package: fourier
 statement_inputs: [GE-D2-wave]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.analyticRules
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticRules
+lean_fingerprint: n1:0000000080bbf842
 ---
 
 # GE-L2.9: Lemma 2.9 · Analytic wavefront set
