@@ -72,3 +72,4 @@ Provider implementation: `GrassmannianYangyang.Provider.admissibleClusters` in `
 ## Review log
 - 2026-12-13 | reviewer: ctx_c12f887f4da6 | scope: statement | verdict: pass | campaign/reviews/support-first-statement-v1.md
 - 2026-12-14 | reviewer: ctx_a1c95cc38488 | scope: expansion | verdict: pass | campaign/reviews/support-cluster-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_fc6984a835ed | scope: acceptance | verdict: pass | campaign/reviews/lead2-cluster-acceptance-v1.md
