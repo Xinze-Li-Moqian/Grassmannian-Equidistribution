@@ -68,3 +68,4 @@ For finiteness the proof covers the compact closed coincidence set in the closed
 ## Review log
 - 2026-12-14 | reviewer: ctx_4ffc05e95680 | scope: statement | verdict: pass | campaign/reviews/geodesics-smooth-return-statement-v1.md
 - 2026-12-14 | reviewer: ctx_d4c3e8042234 | scope: expansion | verdict: pass | campaign/reviews/geodesics-self-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_88acbf491bf5 | scope: acceptance | verdict: pass | campaign/reviews/geodesics-self-pairs-acceptance-v1.md
