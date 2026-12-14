@@ -34,9 +34,19 @@ See [GE-D1-curve](GE-D1-curve.md), [GE-D1-orbit](GE-D1-orbit.md), [GE-D1-flow](G
 
 ## Proof
 
-Outline. Use the defining geodesic flow equation and the flow law to obtain periodicity of position and velocity. Unit speed identifies the volume element with dt.
+Outline. Use overleaf/sections/02-preliminaries.tex:64–69 and the multiplicity convention of paper/sections/01-introduction.tex:47–49. Rewrite `GrassmannianEquidistribution.SmoothMetric.trajectory_isClosedGeodesic`, `GrassmannianEquidistribution.SmoothMetric.lift_trajectory` and `GrassmannianEquidistribution.SmoothMetric.exists_trajectory_of_closed` with the total-space velocity equalities retained. Adapt the termwise substitution of `GrassmannianEquidistribution.arclength_conclusion` to one marked interval.
 
-The source argument is located at paper/sections/01-introduction.tex:47-49.
+### Step 1: Project a marked trajectory
+
+Justification: Write z=γ.point and T=γ.period>0. By the defining geodesic equation the complete curve c(t)=πφₜz is geodesic and the underlying tangent-bundle point of φₜz is (c(t),ċ(t)). This identity also identifies ‖ċ(t)‖ with one by membership in the unit sphere. The flow law gives φ_{t+T}z=φₜ(φ_T z)=φₜz. Projection gives periodicity, hence descent to ℝ/Tℤ. These facts supply all closed-geodesic clauses and the asserted velocity lift.
+
+### Step 2: Recover the marked return from the curve
+
+Justification: Given a closed geodesic c of period T, take z=(c(0),ċ(0)), using the unit-speed hypothesis. Uniqueness for the geodesic equation with these initial data identifies the projected complete trajectory with c as functions on ℝ. Rewrite the flow velocity identity by this function equality. To check the return in the dependent tangent bundle, the shifted curve s↦c(s+T) equals c as a function. Its total velocity at zero is (c(T),ċ(T)) by the chain rule for translation and also (c(0),ċ(0)) by function equality. Thus φ_T z=z by subtype extensionality. A stationary trajectory would have constant projection and zero velocity, contradicting unit speed. Together with the given positivity of T this defines a marked orbit with period exactly T.
+
+### Step 3: Evaluate the marked integrals
+
+Justification: In each direction the speed equals one pointwise, so its integral from zero to T equals T. For every continuous real base test f the integrand f(c(t))‖ċ(t)‖ is f(πφₜz) throughout the interval. Integral congruence gives the two test identities. Integrating over the given T counts each traversal even when a smaller positive return exists.
 
 ## Lean correspondence
 
