@@ -763,16 +763,16 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.LiftRegular": {
-   "commit": null,
+   "commit": "77001bcf5cf18b4414eacdbec7dd56cfe9817fbd",
    "deps": [
     "GrassmannianEquidistribution.Dynamics.Flow.LiftSection"
    ],
    "depth": 5,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-154",
    "lines": 51,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:02:27+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Dynamics.Flow.LiftReturn": {
    "commit": null,
