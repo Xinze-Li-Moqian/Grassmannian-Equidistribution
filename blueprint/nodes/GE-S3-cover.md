@@ -1,7 +1,7 @@
 ---
 id: GE-S3-cover
 kind: step
-status: formalized
+status: accepted
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · paper/sections/03-conjugate-points.tex:63-66"
 package: support
 statement_inputs: [GE-D2-cover, GE-D1-admissible, GE-D2-index, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-jacobi]
@@ -69,3 +69,4 @@ Partial. The cited declarations cover ingredients only.
 ## Review log
 - 2026-12-13 | reviewer: ctx_c12f887f4da6 | scope: statement | verdict: pass | campaign/reviews/support-first-statement-v1.md
 - 2026-12-14 | reviewer: ctx_981f2cd27352 | scope: expansion | verdict: pass | campaign/reviews/support-cover-expansion-v1.md
+- 2026-12-14 | reviewer: ctx_0e4d2e05ed05 | scope: acceptance | verdict: pass | campaign/reviews/support-cover-acceptance-v1.md
