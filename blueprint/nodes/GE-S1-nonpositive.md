@@ -38,30 +38,25 @@ See [GE-D1-admissible](GE-D1-admissible.md), [GE-D4-chi](GE-D4-chi.md), [GE-D1-p
 
 ## Proof
 
-Outline. Smoothness on a compact surface gives locally Lipschitz third derivatives. If M is orientable, choose an orientation and apply RHW on M to obtain Liouville ergodicity. Han then identifies every admissible probability with m_g. If M is nonorientable, its connected orientation double cover preserves K≤0 and doubles χ. Apply RHW and Han there to the equal-sheet lift from GE-L2.2 and push down. In both cases GE-S3-project gives the sequence conclusion.
+Outline. Prove uniqueness for an oriented metric, descend that equality when necessary, and only then apply the sequence implication (paper/sections/01-introduction.tex:102–113).
 
-Reference argument (paper/sections/01-introduction.tex:102–117).
+### Step 1: Supply ergodicity on the oriented surface
 
-~~~tex
-Katok, Knieper and Weiss \cite[Conjecture~3]{KKW} asked whether
-Liouville measure is the only invariant probability projecting to
-normalized volume on a compact negatively curved manifold.
-Han \cite[Theorem~1.1]{Han} proved this in dimension two, more
-generally on connected complete oriented surfaces of finite area
-with ergodic Liouville measure. No symmetry under velocity reversal
-is needed in his theorem. Together with the ergodicity theorem of
-Rodriguez Hertz, Rodriguez Hertz and Wu \cite[Theorem~1.1]{RHW}, this
-gives uniqueness on closed surfaces of nonpositive curvature and
-negative Euler characteristic, by passage to the orientation cover
-when necessary. In these cases every base-equidistributed sequence
-satisfies \eqref{eq:grassmannian}. Theorem~\ref{thm:rigidity} below
-uses reversal symmetry, automatic for the measures associated with
-tangent lines. It makes the first angular Fourier mode vanish, a
-property we use in the transport equation. We make no ergodicity
-assumption.
-~~~
+Justification: First suppose the surface admits an orientation and choose one, $o$. Compactness gives completeness and finite area. Smoothness implies the regularity required in Rodriguez Hertz–Rodriguez Hertz–Wu, Theorem 1.1, since on relatively compact coordinate balls bounded fourth derivatives give locally Lipschitz third derivatives. On a surface the Gaussian curvature is half the scalar curvature, hence nonpositive. Apply [GE-X-RHW](GE-X-RHW.md) with the given negative Euler characteristic and scalar curvature inequality. Its conclusion for every measurable set preserved by inverse image under all time maps is exactly the ergodicity argument of [GE-X-Han](GE-X-Han.md). Both use the same normalized Liouville law. No choice of an ergodic individual time or change from exact to almost-everywhere invariance is needed.
 
-Use [GE-L2.2](GE-L2.2.md), [GE-S3-project](GE-S3-project.md), [GE-S2-liouville](GE-S2-liouville.md) for this implication. The detailed argument is located at paper/sections/01-introduction.tex:102-113.
+### Step 2: Identify the admissible set on this surface
+
+Justification: For any member $μ$, unfold admissibility. Supply its flowInvariant field at all real times and its areaProjection field to Han's Theorem 1.1 with $o$ and Step 1. These give precisely (1.1) in Han, so $μ=m_g$. The reversal field imposes an additional constraint that this implication need not use. Conversely [GE-S2-liouville](GE-S2-liouville.md) gives membership of $m_g$ itself. By extensionality the admissible set is the singleton.
+
+### Step 3: Descend in the nonorientable case
+
+Justification: Use the orientation double cover with the pullback metric of [GE-L2.2](GE-L2.2.md). It is nonempty since a basis at any base point gives a local orientation. The tautological choice gives an orientation upstairs. The sheets of a finite evenly covered atlas give a countable basis, and finitely many compact subpatches covering the base lift to pairs of compact sets, giving compactness. Distinct points separate by base neighborhoods or by sheets. Each connected component is open by local path connectivity and closed, so its image is open and compact, hence the entire base. Disconnection would therefore give two one-sheeted components, each furnishing a continuous orientation downstairs. This proves connectedness.
+
+Equip the cover with its Borel structure. Lift a finite triangulation, subdivided into evenly covered patches. Each open cell has exactly two lifts, so the alternating cell count gives twice the negative Euler characteristic. In lifted charts the metric coefficients agree with those downstairs, hence so does scalar curvature at corresponding points. Apply Steps 1–2 on this cover. The last implication of GE-L2.2 now gives exactly the singleton equality downstairs.
+
+### Step 4: Project the original sequence
+
+Justification: Retain the equality from Step 2 or Step 3 as the first conjunct. Given any sequence and its stated base limit, apply [GE-S3-project](GE-S3-project.md) with this equality, sequence and convergence. Its second conjunct gives the required line limit with the same periods and ordering. This uses the projection argument of GrassmannianEquidistribution.projectedEquidistributed_of_unique_admissible at the original metric.
 
 ## Lean correspondence
 
