@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Paper.AnalyticWaveFront
 public import Mathlib.Analysis.Calculus.IteratedDeriv.Defs
+import GrassmannianYangyang.Provider.Paper.AngularCutoffs
 
 @[expose] public noncomputable section
 
@@ -16,6 +17,7 @@ theorem angularCutoffs
     (∀ᶠ t in 𝓝 x, ∀ n : ℕ, ψ n t = 1) ∧ ∀ n : ℕ, 1 ≤ n →
       ContDiff ℝ ∞ (ψ n) ∧ tsupport (ψ n) ⊆ Icc a b ∧
       (∀ j : ℕ, j ≤ 2 → ∀ t : ℝ, |iteratedDeriv j (ψ n) t| ≤ C) ∧
-      ∀ t : ℝ, |iteratedDeriv (n+2) (ψ n) t| ≤ C*(C*n)^n := by sorry
+      ∀ t : ℝ, |iteratedDeriv (n+2) (ψ n) t| ≤ C*(C*n)^n :=
+  Provider.angularCutoffs J hj x hx
 
 end GrassmannianYangyang
