@@ -312,3 +312,4 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - 14:45: owner msg_744d23bd42cf: smooth-return route DELETED at 7d4159b7c (9 nodes, 5 frozen modules, inventory, DRAFT, reuse-map). CB OK 250 nodes; root builds. Reported (msg_d607ba9bc82d). Left: GE-S5-Fermi line 74 note (accepted, receipt hashes file), Drafts files (asked owner), history, STATUS.md (regenerate). Counts: 189 accepted, 28 audited, 4 formalized, 1 sketched, 27 frozen, 1 specified.
 - GE-S5-residual accepted 95a6203ce (a339, report 1cf6919b; decision 31257f6e1). Lead 1 next: GE-T1.4, then S6-O, T1.1, then promote GE-C1.2.
 - Clean build (task ba6us1o8f) at 455/748, 0 failures. Leads 5, 6, 7 still paused (load15 8.21 at 14:44; resume < 8).
+- 14:50: drafts of deleted nodes removed 991a04977 (msg_99483eae66cf). Told owner the Drafts files still have 24 GrassmannianEquidistribution imports (not in any lean_lib); awaiting decision.
