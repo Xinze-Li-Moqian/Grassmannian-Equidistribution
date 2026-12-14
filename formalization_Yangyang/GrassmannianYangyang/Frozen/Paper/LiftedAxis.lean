@@ -7,6 +7,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.LiftedAxis
 
 @[expose] public noncomputable section
 
@@ -43,6 +44,7 @@ theorem liftedAxis
       (∀ t : ℝ, c (t + γ.period) = δ • c t) ∧
       ∀ n : ℕ, (⨅ p : ℝ → UniversalCover o, ⨅ (_ : Continuous p ∧ p 0 = c 0 ∧
         p 1 = δ^n • c 0 ∧ IsPiecewiseContMDiffOn 𝓘(ℝ, B) 1 (UniversalCover.proj ∘ p) 0 1),
-        g.loopLength (UniversalCover.proj ∘ p)) = ENNReal.ofReal (n*γ.period) := by sorry
+        g.loopLength (UniversalCover.proj ∘ p)) = ENNReal.ofReal (n*γ.period) :=
+  GrassmannianYangyang.Provider.liftedAxis g δ hg γ
 
 end GrassmannianYangyang
