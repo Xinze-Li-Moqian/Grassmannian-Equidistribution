@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.normalizeWeightedOrbits
 lean_module: GrassmannianYangyang.Frozen.Paper.NormalizeWeightedOrbits
 lean_fingerprint: n1:000000006c90add4
+provider_target: GrassmannianYangyang.Provider.normalizeWeightedOrbits
+provider_module: GrassmannianYangyang.Provider.Paper.NormalizeWeightedOrbits
+layer: paper
 ---
 
 # GE-S5-normalize: Remove the positive weights
@@ -86,7 +89,7 @@ Justification: By Step 1 ($c_n \neq 0$) and Step 3, $(\nu_n).\mathrm{normalize} 
 
 ## Lean correspondence
 
-Statement candidate `GrassmannianYangyang.normalizeWeightedOrbits` in `GrassmannianYangyang.Frozen.Paper.NormalizeWeightedOrbits`, aligning with frozen `GE-D4-mass` (`unnormalizedLiouville : FiniteMeasure (UnitSphere g)`), `GE-S2-weak`/`GE-L2.1` (`FiniteMeasure` weak convergence), and `GE-P5.3` (`referenceOrbit`). The weighted symmetrized orbital measure $w_n \nu_{a_n} = w_n (a_n).\mathrm{period} \cdot \eta_{a_n}$ is pushed forward by `radial (h n) r` in `FiniteMeasure (UnitSphere r)`.
+Frozen declaration `GrassmannianYangyang.normalizeWeightedOrbits` in `GrassmannianYangyang.Frozen.Paper.NormalizeWeightedOrbits` linked to unconditional provider `GrassmannianYangyang.Provider.normalizeWeightedOrbits` in `GrassmannianYangyang.Provider.Paper.NormalizeWeightedOrbits` (`layer: paper`), using `FiniteMeasure.tendsto_normalize_of_tendsto`, `FiniteMeasure.map_smul`, and `SmoothMetric.area_ne_zero`.
 
 ## Open issues
 

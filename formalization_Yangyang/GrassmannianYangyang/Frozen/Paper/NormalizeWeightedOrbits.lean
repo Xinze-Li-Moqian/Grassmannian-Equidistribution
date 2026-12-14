@@ -9,6 +9,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
 public import GrassmannianYangyang.Frozen.Geometry.Radial
 public import GrassmannianYangyang.Frozen.Geometry.Reversal
+import GrassmannianYangyang.Provider.Paper.NormalizeWeightedOrbits
 
 @[expose] public noncomputable section
 
@@ -41,6 +42,7 @@ theorem normalizeWeightedOrbits
           (radial (h n) r))
       atTop (𝓝 ((unnormalizedLiouville g).map (radial g r)))) :
     Tendsto (fun n : ℕ ↦ referenceOrbit r (h n) (a n)) atTop
-      (𝓝 ((liouville g).map (radial g r))) := by sorry
+      (𝓝 ((liouville g).map (radial g r))) :=
+  Provider.normalizeWeightedOrbits r g h a w hw hl
 
 end GrassmannianYangyang
