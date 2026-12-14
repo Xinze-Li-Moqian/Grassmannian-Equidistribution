@@ -1,7 +1,7 @@
 ---
 id: GE-S5-smoothReturn
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "Internal signed-control argument adapting Contreras–Paternain §4, Lemma 4.3 and (19)–(26), pp. 20–23 · paper/sections/05-selection.tex:50–56,62–76"
 package: geodesics
 statement_inputs: [GE-D1-metric, GE-D1-orbit, GE-D2-return, GE-D1-flow, GE-D1-sphere]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.smoothReturn
 lean_module: GrassmannianYangyang.Frozen.Paper.SmoothReturn
+lean_fingerprint: n1:000000006412bd72
 ---
 
 # GE-S5-smoothReturn: Smooth realization of nearby prime returns
