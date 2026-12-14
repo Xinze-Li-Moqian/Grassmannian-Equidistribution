@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.MarkedOrbit
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
 public import GrassmannianYangyang.Frozen.Geometry.BaseProjection
 public import GrassmannianYangyang.Frozen.Geometry.UnitSphere
+import GrassmannianYangyang.Provider.Paper.SameTrace
 
 @[expose] public noncomputable section
 
@@ -28,6 +29,7 @@ variable (g : SmoothMetric B M) {o : M} (δ : FundamentalGroup M o)
 theorem sameTrace
     (hg : g ∈ interior {k : SmoothMetric B M | NoConjugatePoints k}) (hd : δ ≠ 1) (γ β : MarkedOrbit g)
     (ha : Represents g δ γ) (hb : Represents g δ β) :
-    γ.period = β.period ∧ range (g.traversal γ) = range (g.traversal β) := by sorry
+    γ.period = β.period ∧ range (g.traversal γ) = range (g.traversal β) :=
+  Provider.sameTrace g δ hg hd γ β ha hb
 
 end GrassmannianYangyang
