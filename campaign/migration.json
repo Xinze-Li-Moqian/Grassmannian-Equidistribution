@@ -2170,11 +2170,11 @@
    "commit": null,
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Lead 6",
    "id": "MIG-050",
    "lines": 80,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:42:59+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.MeasureTheory.Measure.MixtureContinuity": {
    "commit": null,
@@ -2190,14 +2190,14 @@
    "state": "open"
   },
   "GrassmannianEquidistribution.MeasureTheory.Measure.Parametric": {
-   "commit": null,
+   "commit": "d84162b5813d92adb41ce2e70d24a955fd678665",
    "deps": [],
    "depth": 0,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-051",
    "lines": 56,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T16:43:16+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.MeasureTheory.Measure.TwoSheeted": {
    "commit": null,
