@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.jointEndpointContinuity
 lean_module: GrassmannianYangyang.Frozen.Paper.JointEndpointContinuity
 lean_fingerprint: n1:000000004da5250e
+provider_target: GrassmannianYangyang.Provider.jointEndpointContinuity
+provider_module: GrassmannianYangyang.Provider.Paper.JointEndpointContinuity
+layer: paper
 ---
 
 # GE-S4-end: Joint endpoint continuity
@@ -62,7 +65,7 @@ Justification: Along the limit lifted future ray, a matching auxiliary parameter
 
 ## Lean correspondence
 
-Candidate `GrassmannianYangyang.jointEndpointContinuity` uses the subspace of metric, lifted footpoint and radially identified initial vector triples satisfying the incidence and no-conjugate-points conditions. It gives a single continuous map into ordered distinct circle pairs. The values are identified by the past and future limits of the lifted flow line through each initial condition.
+Frozen target `GrassmannianYangyang.jointEndpointContinuity` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/JointEndpointContinuity.lean` (fingerprint `n1:000000004da5250e`) uses the subspace of metric, lifted footpoint and radially identified initial vector triples satisfying the incidence and no-conjugate-points conditions, giving a single continuous map into ordered distinct circle pairs whose values are the past and future limits of the lifted flow line. Provider `GrassmannianYangyang.Provider.jointEndpointContinuity` is implemented in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/JointEndpointContinuity.lean` (`layer: paper`), lifting `GrassmannianYangyang.Library.Measures.continuous_geodesic_from_reference` along `UniversalCover.isCoveringMap`, proving `FirstCountableTopology (SmoothMetric B M)` via `chartCkTopology_eq_induced`, and combining `GE-S4-track` and `GE-S4-diskGeometry`.
 
 ## Open issues
 
