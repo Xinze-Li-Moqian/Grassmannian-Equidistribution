@@ -320,3 +320,4 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
 - GE-T1.1: integration fails only provider-chronology (top-down provider 00ba50ae4 before expansion PASS). Asked owner for expansion_chronology_waiver; Lead 1 launching acceptance review. Record waiver (owner msg id) + accept when both arrive.
 - 15:18: clean build 748/748 OK, reported to owner (msg_b0e84914d395), worktree removed. load15 7.83 → Leads 5, 6, 7 resumed. GE-T1.1 a342 held for owner waiver answer.
 - GE-S6-inject formalized 9af51f34e (a344); GE-S6-nofocal proof_inputs e56af8045 (a343), formalized 47c66cfaa (a345). Both need acceptance reviews (Lead 7, Lead 6).
+- GE-S6-nofocal accepted 24293f4a5 (a346); GE-S6-inject accepted 99855df18 (a347); decisions d9895151c. Leads 6, 7 told to take next node (release if none eligible).
