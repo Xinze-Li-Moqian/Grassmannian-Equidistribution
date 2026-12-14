@@ -40,26 +40,45 @@ See [GE-D4-chi](GE-D4-chi.md), [GE-D1-flow](GE-D1-flow.md).
 
 ## Proof
 
-Outline. Use the quotient of this relation throughout. Theorem A pp. 3–4 and Thm. 5.1(i),(iv),(vii) pp. 19–20 give its dynamical properties. Thm. 3.2 and Lemmas 3.4–3.5 p. 9 identify the lifted fibre with the bounded closed transverse interval in a maximal flat strip, allowing zero width. Leave injectivity of projection to GE-S6-lift.
+Outline. Identify the stable-leaf and normalized distance relations before taking the quotient. Retain the orbit form of local product structure and parametrize each fibre by one lifted transverse section (paper/sections/06-conclusion.tex:48–68).
 
-Reference argument (paper/sections/06-conclusion.tex:50–61).
+### Step 1: Set up the lifted metric and forward levels
 
-~~~tex
-We justify the assertion in Section~\ref{sec:previous} for a fixed
-metric without focal points on a closed surface with $\chi(M)<0$.
-Assume first that $M$ is oriented, so its genus is greater than one.
-Gelfert and Ruggiero \cite[Theorem~A and Theorem~5.1(i),(iv),(vii)]{GR}
-construct a time-preserving quotient of the geodesic flow which is
-expansive and topologically mixing and has local product structure
-on a compact metric space.
+Justification: Give the open disk the smooth structure and metric pulled back by the covering charts of $p$. No smoothness of $p$ in the original Euclidean coordinates is assumed. This is the simply connected universal cover. Its length distance is the displayed $d$ on disk points, because piecewise smoothness of order one can be checked after projection and lengths agree. Paths on the compact interval extend constantly outside it. Lifts are complete unit geodesics by local isometry and unique path lifting. Completeness follows by lifting complete base geodesics.
 
-The fibers of the quotient are singletons or compact intervals.
-Indeed, by \cite[Theorem~3.2, Lemmas~3.4--3.5 and Definition~4.1]{GR}
-a nontrivial fiber is the projection of a transverse interval of
-parallel vectors cut out by a horosphere in a maximal flat strip.
-~~~
+In polar coordinates about any point the metric is $dr^2+A(r,θ)^2dθ^2$ by the Gauss lemma, with $A$ the normal Jacobi scalar of initial data $(0,1)$. The no-focal hypothesis gives $A>0$ and $A'>0$ for $r>0$, so the exponential has no singularity. Its pullback metric on the tangent plane is complete since length bounds radial change and closed bounded radial disks are compact. Thus the exponential is a covering (lift short radial paths in a normal ball by completeness to produce inverse sheets), hence a diffeomorphism by simple connectivity. In particular every lifted line minimizes, and distance from a point is convex on geodesics by the polar tangential Hessian $A'/A$ and the absolute-value formula through the center.
 
-The source argument is located at paper/sections/06-conclusion.tex:48-61.
+For a lifted line $c$ set $B_c(x)=\lim_{T→∞}(d(x,c(T))-T)$, a finite decreasing limit by the triangle inequality and $d(c(0),c(T))=T$. It is 1-Lipschitz and $B_c(c(u))=-u$. The source stable condition is $B_c(b(u))=-u$ for every real $u$.
+
+### Step 2: Show that a stable lift stays forward bounded
+
+Justification: Suppose $b$ satisfies this condition. The convex functions $u↦d(b(u),c(T))-T$ converge pointwise to $-u$. Their derivatives at zero converge to $-1$ by squeezing between the two secant slopes on $[-1,0]$ and $[0,1]$. First variation gives convergence of the initial direction from $b(0)$ toward $c(T)$ to $b'(0)$. Thus for fixed $s≥0$ the points at length $s$ along those segments converge to $b(s)$.
+
+Moving every point toward $c(T)$ by distance $s$, stopping at the center, is 1-Lipschitz. In the polar metric the radial coordinate is truncated by $r↦\max(r-s,0)$ and the angular length coefficient decreases, so path lengths cannot increase. Apply this to $b(0),c(0)$ and pass to the limit to get $d(b(s),c(s))≤d(b(0),c(0))$.
+
+For any two forward bounded-distance rays their forward levels differ by a constant. Here are details for this implication. At a fixed polar center $x$, the minimum over directions of $A(r,θ)$ tends to infinity. Indeed along any ray take the Jacobi scalar $J$ vanishing at time $-1$ with derivative one there. It stays positive for $r≥0$, and the constant Wronskian gives $(J/A)'=-J(0)/A^2$ for $r>0$. Bounded $A$ would force $J/A$ negative. Monotonicity and compactness of the direction circle make growth uniform for this center. Join the time-$T$ points of the two rays by a segment of uniformly bounded length. Its minimum radius from $x$ tends to infinity, so the polar angular variation tends to zero by the length bound divided by that minimum angular coefficient. First variation now shows that the gradients at $x$ of the two distance functions differ by a vector tending to zero. Integrate the difference along any fixed compact connecting path, using the bound twice the speed and dominated convergence. The limiting difference is independent of $x$. In particular a stable $b$ has $B_b=B_c$ by evaluation at $b(0)$.
+
+### Step 3: Exclude a second stable lift and identify the two relations
+
+Justification: If $b$ and $hb$ are stable lifts of the same marked direction relative to $c$, where $h$ is a deck transformation, Step 2 gives $B_b=B_{hb}=B_b∘h^{-1}$. Also $d(b(t),hb(t))$ is bounded for $t≥0$. Use [GE-S4-hyp](GE-S4-hyp.md) at a base point, identifying the two universal covers by the based covering equivalence. The auxiliary hyperbolic distance and $d$ are uniformly comparable by compactness of the base applied to the two tangent norms and then to lengths. Deck maps are isometries for both.
+
+If $h$ is nonidentity, its hyperbolic action translates along an axis. Indeed it preserves the pulled-back orientation, and displacements have a uniform positive lower bound for all nonidentity deck maps by lifting a finite evenly covered cover with positive Lebesgue number. In the upper half-plane the orientation-preserving isometries are real fractional linear maps (translations, positive dilations and the stabilizer rotations realize every oriented frame, which determines an isometry by geodesics). A map with an interior fixed point is excluded by freeness, and one double boundary fixed point gives a translation after conjugating that point to infinity, with arbitrarily small displacement high in the half-plane. The remaining case is $z↦λz$ with $λ>1$ after ordering the two fixed points. The displacement formula $\cosh d_{\rm hyp}(z,λz)=1+(λ-1)^2|z|^2/(2λ(\Im z)^2)$ bounds $|\Re z|/\Im z$ on $b([0,∞))$. Powers of $h$ therefore move every such point into one compact set by scaling the height into $[1,λ]$. This contradicts invariance of the continuous $B_b$ with values $-t$ there. Thus $h=1$.
+
+A source-related pair gives the project condition by using its stable witnesses at $u=0$ and their bounded distance. Conversely take project witnesses $c,b$. Apply [GE-X-GR-strip](GE-X-GR-strip.md) at $c$ with the given covering, Euler, orientation and no-focal data. Both $c$ and $b$ belong to its sectionLines. Its distance formula gives $d(b(u),c(T))=\sqrt{a^2+(T-u)^2}$ for a fixed transverse separation $a$, hence the full stable condition. For any other stable pair, move its first lift to $c$ by a common deck transformation, preserving the equations. The second lift must then be $b$ by the uniqueness just proved, so the required synchronous bound holds for every stable pair.
+
+### Step 4: Remove the shift from the local product conclusion
+
+Justification: Apply [GE-X-GR-model](GE-X-GR-model.md) with the same hypotheses. Keep its compact metric space, continuous flow, continuous surjection and time identity. Substitute Step 3 into the equality-of-fibres clause. Take expansivity with its given constant $e>0$ and mixing unchanged.
+
+The shifted intersection clause uses GR Lemma 5.9, p. 25, on the cover of Remark 4.9, pp. 18–19. At scales below the covering scale choose nearby lifts of the two centers. A local intersection lifts near both centers at time zero. Uniqueness of close lifts keeps it in the same sheets along the positive and negative half-orbits by continuity, using the uniform local isometry scale from compactness. Thus the lifted intersections lie on the single orbit of Lemma 5.9 and projection carries that orbit to one orbit. This is the orbit assertion already included in the cited input. It does not assert uniqueness of the small shift on p. 19.
+
+For each $0<ε<e/2$ choose a sufficiently small admissible shifted tolerance $0<η<ε/2$ such that $|s|≤η$ implies $d_X(ψ_s u,u)<ε/2$ uniformly in $u$ by compactness. Take its supplied $δ$. For centers within $δ$, the shifted witness $z$ belongs to the target unshifted set $W$ by the triangle inequality on the forward half-orbit and the original bound on the backward one. To include even the extra points in this larger $W$, compare any $w∈W$ to $z$. Their distances at each equal time are at most $2ε<e$. Expansivity with the identity reparametrization puts $w$ on the same orbit. This proves the eventual assertion for all sufficiently small positive $ε$.
+
+### Step 5: Identify the whole projected interval
+
+Justification: For $y$ choose $v$ over it and a lift $c$ of its trajectory. Use the strip input at $c$ to obtain $0≤L≤Q$ and $a$ on $[0,L]$. At each $s$ there, let $v_s$ be the projected initial unit velocity of $a(s,·)$, necessarily the direction in its lift witness. Extend arbitrarily outside the interval using $v$. Step 3 puts all these vectors over $y$. Conversely for any $w$ over $y$ take project witnesses from the fibre equality and move the first lift to $c$. The other is now a section line, hence equals $a(s,·)$ for some $s$. Projecting and differentiating at zero gives $w=v_s$. The image equality and the strip input's distance formula give the last conjunct whenever $L>0$, and $L=0$ gives a singleton.
+
+The map $s↦v_s$ is continuous. The distance formula makes both evaluations $a(s,0)$ and $a(s,1)$ continuous in the lifted metric topology, and the initial velocity is the smooth inverse exponential of the second point based at the first, followed by the covering differential. If two projected velocities agree, the lifted lines are deck translates and are both stable relative to $c$ by Step 3. The uniqueness there forces agreement, and the distance formula at time zero forces the parameters equal. Corestricting to the fibre gives a continuous bijection from a compact interval to a Hausdorff space, hence a homeomorphism. For $L>0$ invert it and rescale by $1/L$ to obtain precisely the required homeomorphism onto $[0,1]$.
 
 ## Lean correspondence
 
