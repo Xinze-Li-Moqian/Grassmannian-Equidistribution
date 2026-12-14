@@ -1,7 +1,7 @@
 ---
 id: GE-D4-curve
 kind: definition
-status: statement-frozen
+status: formalized
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:16-16 · paper/sections/04-currents.tex:24-29"
 package: currents
 statement_inputs: [GE-D4-current, GE-D5-class, GE-D1-metric, GE-D1-orbit]

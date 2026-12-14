@@ -1,7 +1,7 @@
 ---
 id: GE-D4-length
 kind: definition
-status: statement-frozen
+status: formalized
 source: "§4 eq:length-current (overleaf/sections/04-currents.tex:40) · overleaf/sections/04-currents.tex:39-42 · paper/sections/04-currents.tex:156-160"
 package: currents
 statement_inputs: [GE-D4-L, GE-D4-intersection, GE-D1-metric, GE-D4-current]

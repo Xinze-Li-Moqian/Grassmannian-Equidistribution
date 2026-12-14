@@ -1,7 +1,7 @@
 ---
 id: GE-D4-L
 kind: definition
-status: statement-frozen
+status: formalized
 source: "§4 eq:liouville-current (overleaf/sections/04-currents.tex:32) · overleaf/sections/04-currents.tex:31-35 · paper/sections/04-currents.tex:130-134"
 package: currents
 statement_inputs: [GE-D4-push, GE-D4-mass, GE-D1-metric, GE-D1-sphere]

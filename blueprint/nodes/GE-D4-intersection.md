@@ -1,7 +1,7 @@
 ---
 id: GE-D4-intersection
 kind: definition
-status: statement-frozen
+status: formalized
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · overleaf/sections/04-currents.tex:10-14 · paper/sections/04-currents.tex:13-22"
 package: currents
 statement_inputs: [GE-D4-current]
