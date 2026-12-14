@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.residualLineEquidistributedOnComplement
 lean_module: GrassmannianYangyang.Frozen.Paper.ResidualLineEquidistributedOnComplement
 lean_fingerprint: n1:00000000a063a957
+provider_target: GrassmannianYangyang.Provider.residualLineEquidistributedOnComplement
+provider_module: GrassmannianYangyang.Provider.Paper.ResidualLineEquidistributedOnComplement
+layer: paper
 ---
 
 # GE-S6-C: Residual line equidistribution on C
@@ -46,13 +49,11 @@ Justification: Intersect the residual event of Step 1 with the relative residual
 
 ## Lean correspondence
 
-Reduction. The remaining manuscript premises are open.
-
-- Adapt `GrassmannianEquidistribution.residual_on_open` from `formalization/GrassmannianEquidistribution/Paper/Section06/ResidualSets/Proof.lean:21` at `836d63c`.
-- Adapt `GrassmannianEquidistribution.surface_main_reduction` from `formalization/GrassmannianEquidistribution/Paper/Section01/Theorem_1_1/Surfaces.lean:33` at `836d63c`.
+The provider adapts the open-subtype argument of `GrassmannianEquidistribution.residual_on_open` in `formalization/GrassmannianEquidistribution/Paper/Section06/ResidualSets/Proof.lean:21`. It applies the underlying Mathlib open-map lemma to the complement of the closed no-conjugate-points locus, intersects the result with the frozen rigidity event, and uses the marked sequence supplied by the frozen generic base event.
 
 ## Open issues
 
+- The provider compiles against the frozen statements of GE-S1-generic and GE-T1.3. Their proofs remain open.
 
 
 ## Review log
