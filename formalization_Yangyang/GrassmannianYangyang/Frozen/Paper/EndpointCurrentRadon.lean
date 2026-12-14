@@ -6,6 +6,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.EndpointCurrentRadon
 
 public noncomputable section
 
@@ -68,6 +69,6 @@ theorem endpointCurrentRadon
           (∃ α : Measure E, (endpointCurrent g p hp).2.2 ν α) ∧
             ∀ α : Measure E, (endpointCurrent g p hp).2.2 ν α →
               α ∈ (geodesicCurrents action).1) :=
-  by sorry
+  Provider.endpointCurrentRadon g h hg o
 
 end GrassmannianYangyang
