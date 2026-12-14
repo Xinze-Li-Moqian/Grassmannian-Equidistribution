@@ -6,6 +6,7 @@ public import Mathlib.Analysis.SpecialFunctions.Arsinh
 public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import GrassmannianYangyang.Provider.Paper.JointEndpointContinuity
 
 public noncomputable section
 
@@ -47,6 +48,7 @@ theorem jointEndpointContinuity
           (∀ t : ℝ, p (c t) =
             baseProjection z.val.1 (geodesicFlow z.val.1 t (radial r z.val.1 z.val.2.2))) ∧
           Tendsto (fun t ↦ (c t).val) atBot (𝓝 (endpoint z).val.1.val) ∧
-          Tendsto (fun t ↦ (c t).val) atTop (𝓝 (endpoint z).val.2.val) := by sorry
+          Tendsto (fun t ↦ (c t).val) atTop (𝓝 (endpoint z).val.2.val) :=
+  Provider.jointEndpointContinuity x₀ h₀ r
 
 end GrassmannianYangyang
