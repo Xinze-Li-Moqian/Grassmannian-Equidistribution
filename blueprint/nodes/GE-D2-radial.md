@@ -1,7 +1,7 @@
 ---
 id: GE-D2-radial
 kind: definition
-status: accepted
+status: audited
 source: "§2 sec:measures (overleaf/sections/02-preliminaries.tex:3) · overleaf/sections/02-preliminaries.tex:18-21 · paper/sections/02-preliminaries.tex:4-9"
 package: geometry
 statement_inputs: [GE-D1-sphere, GE-D1-metric]
@@ -16,6 +16,7 @@ lean_target: GrassmannianYangyang.radial
 lean_module: GrassmannianYangyang.Frozen.Geometry.Radial
 lean_fingerprint: n1:000000006ca1db71:00000000beeadc95
 layer: paper
+audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-D2-radial: Reference identification

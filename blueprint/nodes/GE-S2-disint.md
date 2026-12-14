@@ -1,7 +1,7 @@
 ---
 id: GE-S2-disint
 kind: step
-status: accepted
+status: audited
 source: "§2 eq:disintegration (overleaf/sections/02-preliminaries.tex:9) · overleaf/sections/02-preliminaries.tex:5-16 · paper/sections/02-preliminaries.tex:106-117"
 package: measures
 statement_inputs: [GE-D1-admissible, GE-D1-angle, GE-D1-normal, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-reverse, GE-D1-area]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.disintegrationAdmissible
 provider_module: GrassmannianYangyang.Provider.Paper.Disintegration
 layer: paper
 lean_fingerprint: n1:00000000b6bf7458
+audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-S2-disint: Disintegration with antipodal conditionals

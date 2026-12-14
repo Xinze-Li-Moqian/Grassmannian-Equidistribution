@@ -1,7 +1,7 @@
 ---
 id: GE-S2-generator
 kind: step
-status: accepted
+status: audited
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · paper/sections/02-preliminaries.tex:14-24 · overleaf/sections/02-preliminaries.tex:141-144"
 package: measures
 statement_inputs: [GE-D1-flow, GE-D2-radial, GE-D1-metric, GE-D1-sphere]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.generatorInvariance
 provider_module: GrassmannianYangyang.Provider.Paper.GeneratorInvariance
 layer: paper
 lean_fingerprint: n1:0000000084125604
+audited_by: 20261213T2340Z-9b63d6d6
 ---
 
 # GE-S2-generator: Infinitesimal invariance criterion
