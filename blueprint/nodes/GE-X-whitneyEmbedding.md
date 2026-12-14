@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalWhitneyEmbedding
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalWhitneyEmbedding
 ---
 
 # GE-X-whitneyEmbedding: Whitney §8 Thm. 1 p. 654

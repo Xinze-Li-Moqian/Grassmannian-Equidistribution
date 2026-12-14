@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalMorseTracking
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking
 ---
 
 # GE-X-morseTracking: Quantitative Morse lemma

@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalStableGraph
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalStableGraph
 ---
 
 # GE-X-abbondandoloMajer: Abbondandolo–Majer Thm. 3.1, arXiv math/0506292v2 pp. 9–10

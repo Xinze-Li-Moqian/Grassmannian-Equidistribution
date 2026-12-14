@@ -12,6 +12,8 @@ difficulty: standard
 variant: source
 ml: []
 external: true
+lean_target: GrassmannianYangyang.externalWhitneyApproximation
+lean_module: GrassmannianYangyang.Frozen.Paper.ExternalWhitneyApproximation
 ---
 
 # GE-X-whitneyApproximation: Whitney §8 Thm. 2(a),(d) p. 654
