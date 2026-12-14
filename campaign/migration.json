@@ -2311,7 +2311,7 @@
    "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Fourier.Functional": {
-   "commit": null,
+   "commit": "16123c50557d9a85124e41470652d6eb042c1f2d",
    "deps": [
     "GrassmannianEquidistribution.Paper.Definitions.Fourier.Tests"
    ],
@@ -2319,8 +2319,8 @@
    "holder": "Lead 6",
    "id": "MIG-226",
    "lines": 109,
-   "since": "2026-12-14T17:18:51+00:00",
-   "state": "taken"
+   "since": "2026-12-14T17:19:14+00:00",
+   "state": "ported"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Fourier.ModeDensity": {
    "commit": null,
@@ -2329,11 +2329,11 @@
     "GrassmannianEquidistribution.Paper.Section02.Disintegration.Proof"
    ],
    "depth": 10,
-   "holder": null,
+   "holder": "Statement lead",
    "id": "MIG-227",
    "lines": 69,
-   "since": null,
-   "state": "open"
+   "since": "2026-12-14T17:19:14+00:00",
+   "state": "taken"
   },
   "GrassmannianEquidistribution.Paper.Definitions.Fourier.Projection": {
    "commit": null,
