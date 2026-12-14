@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.angularLowerBound
 lean_module: GrassmannianYangyang.Frozen.Paper.AngularLowerBound
 lean_fingerprint: n1:00000000e1ce3674
+provider_target: GrassmannianYangyang.Provider.angularLowerBound
+provider_module: GrassmannianYangyang.Provider.Paper.AngularLowerBound
+layer: paper
 ---
 
 # GE-S4-first: Intersection bounded by angular energy
@@ -34,7 +37,7 @@ See [GE-D4-push](GE-D4-push.md), [GE-D4-intersection](GE-D4-intersection.md), [G
 
 ## Proof
 
-Outline. To prove `(currentIntersection act).2 D α α ≤ ENNReal.ofReal J` for any hyperbolic disk model `(q, hq, A, Bdy, act)`, endpoint current `α` of `ν`, linked-pair fundamental domain `D`, and Markov disintegration `κ`: (1) prove `d x y = dist x y` via Hopf–Rinow and pick a short length `s > 0` satisfying `Short s` from the positive injectivity radius of compact `(M, g)`; (2) construct a measurable short parallel-transport map `T : M → S → S` satisfying `Transport T` explicitly on a finite smooth orthonormal frame cover using 90°-rotation along the unique short minimizing geodesic, with the global continuous curve `v : ℝ → S` built by gluing local frame normals across uniform grid intervals of length `δ = r_cov / 2` along the entire geodesic line; (3) combine `GE-S4-short` (`shortIdentity`), `GE-S4-fatou` (`crossingFatou`), and `GE-S4-diff` (`angularDifferentiation` composed with `ENNReal.continuous_ofReal`) to obtain `ENNReal.ofReal (s ^ 2) * (currentIntersection act).2 D α α ≤ ENNReal.ofReal (s ^ 2) * ENNReal.ofReal J`, then cancel `0 < ENNReal.ofReal (s ^ 2) < ⊤`.
+Outline. To prove `(currentIntersection action).2 D α α ≤ ENNReal.ofReal J` for any hyperbolic disk covering `(h, o, e, p, hp, deck, boundary, action)`, endpoint current `α` of `ν`, linked-pair fundamental domain `D`, and Markov disintegration `κ`: (1) prove `d x y = dist x y` via Hopf–Rinow and pick a short length `s > 0` satisfying `Short s` from the positive injectivity radius of compact `(M, g)`; (2) construct a measurable short parallel-transport map `T : M → S → S` satisfying `Transport T` explicitly on a finite smooth orthonormal frame cover using 90°-rotation along the unique short minimizing geodesic, with the global continuous curve `v : ℝ → S` built by gluing local frame normals across uniform grid intervals of length `δ = r_cov / 2` along the entire geodesic line; (3) combine `GE-S4-short` (`shortIdentity`), `GE-S4-fatou` (`crossingFatou`), and `GE-S4-diff` (`angularDifferentiation` composed with `ENNReal.continuous_ofReal`) to obtain `ENNReal.ofReal (s ^ 2) * (currentIntersection action).2 D α α ≤ ENNReal.ofReal (s ^ 2) * ENNReal.ofReal J`, then cancel `0 < ENNReal.ofReal (s ^ 2) < ⊤`.
 
 ### Step 1: Travel-time identity `d = dist`, connectedness of normal balls, and existence of `Short s`
 
@@ -65,7 +68,7 @@ Justification: Fix `s > 0` with `Short s` (Step 1) and `T` with `Transport T` (S
 
 ## Lean correspondence
 
-Frozen target v2 (`a105`) `GrassmannianYangyang.angularLowerBound` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularLowerBound.lean` (fingerprint `n1:00000000e1ce3674`), using the canonical `currents` auxiliary hyperbolic disk covering `(h, o, e, p, hp, deck, boundary, action)` matching `GE-S4-short` v2, `GE-S4-crofton`, and `GE-P4.3`. Planned provider: `GrassmannianYangyang.Provider.angularLowerBound` in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AngularLowerBound.lean` (`layer: paper`), assembling `GrassmannianYangyang.shortIdentity` (`GE-S4-short`), `GrassmannianYangyang.crossingFatou` (`GE-S4-fatou`), and `GrassmannianYangyang.angularDifferentiation` (`GE-S4-diff`).
+Frozen target v2 (`a105`) `GrassmannianYangyang.angularLowerBound` in `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/AngularLowerBound.lean` (fingerprint `n1:00000000e1ce3674`), using the canonical `currents` auxiliary hyperbolic disk covering `(h, o, e, p, hp, deck, boundary, action)` matching `GE-S4-short` v2, `GE-S4-crofton`, and `GE-P4.3`. Provider `GrassmannianYangyang.Provider.angularLowerBound` is implemented in `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/AngularLowerBound.lean` (`layer: paper`), supported by `formalization_Yangyang/GrassmannianYangyang/Library/Angular/TangentFrames.lean`, assembling `GrassmannianYangyang.shortIdentity` (`GE-S4-short`), `GrassmannianYangyang.crossingFatou` (`GE-S4-fatou`), and `GrassmannianYangyang.angularDifferentiation` (`GE-S4-diff`) with zero `sorry`s in either module (`sorryAx` solely from the three statement-frozen `currents` inputs of `GE-S4-short`).
 
 ## Open issues
 
