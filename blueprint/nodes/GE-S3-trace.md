@@ -1,7 +1,7 @@
 ---
 id: GE-S3-trace
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§3 lem:hyperbolic-cycles (overleaf/sections/03-conjugate-points.tex:102) · paper/sections/02-preliminaries.tex:233-246"
 package: cycles
 statement_inputs: [GE-D2-return]
@@ -13,6 +13,7 @@ variant: source
 ml: []
 lean_target: GrassmannianYangyang.positiveTrace
 lean_module: GrassmannianYangyang.Frozen.Paper.PositiveTrace
+lean_fingerprint: n1:000000004aa55092
 ---
 
 # GE-S3-trace: Sign of a nondegenerate crossing
