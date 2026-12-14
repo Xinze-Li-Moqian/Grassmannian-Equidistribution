@@ -2,7 +2,7 @@
 id: GE-S4-disk
 kind: step
 status: statement-specified
-source: "§4 auxiliary hyperbolic model (paper/sections/04-currents.tex:9-13) · blueprint/nodes/GE-S4-hyp.md Steps 2-3"
+source: none
 package: currents
 statement_inputs: []
 proof_inputs: []
