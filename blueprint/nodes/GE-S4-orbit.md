@@ -72,3 +72,4 @@ The provider `GrassmannianYangyang.Provider.orbitalCurrent` is proved with zero 
 ## Review log
 - 2026-12-13 | reviewer: ctx_214295c735f2 | scope: statement | verdict: pass | campaign/reviews/currents-continuity-length-orbit-statement-v1.md
 - 2026-12-13 | reviewer: ctx_373ec3301142 | scope: expansion | verdict: pass | campaign/reviews/currents-cutoff-and-crossing-count-expansion.md
+- 2026-12-14 | reviewer: ctx_964452e39e76 | scope: acceptance | verdict: pass | campaign/reviews/lead2-orbit-acceptance-v1.md
