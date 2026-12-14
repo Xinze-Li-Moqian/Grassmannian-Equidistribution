@@ -1,7 +1,7 @@
 ---
 id: GE-S2-WF-map
 kind: step
-status: statement-specified
+status: statement-frozen
 source: "§2 lem:analytic-wavefront (overleaf/sections/02-preliminaries.tex:260) · overleaf/sections/02-preliminaries.tex:276-281 · paper/sections/02-preliminaries.tex:249-256"
 package: fourier
 statement_inputs: [GE-D2-wave]
@@ -13,6 +13,7 @@ variant: source
 ml: [GrassmannianEquidistribution.Microlocal.mem_chartAnalyticWaveFrontSet_iff_of_pullback]
 lean_target: GrassmannianYangyang.analyticMap
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticMap
+lean_fingerprint: n1:00000000ba872eac
 ---
 
 # GE-S2-WF-map: Analytic pullback covariance
