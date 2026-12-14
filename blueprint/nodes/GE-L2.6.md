@@ -1,7 +1,7 @@
 ---
 id: GE-L2.6
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "§2 lem:positive-modes (overleaf/sections/02-preliminaries.tex:167) · overleaf/sections/02-preliminaries.tex:167-176 · overleaf/sections/02-preliminaries.tex:178-220 · paper/sections/02-preliminaries.tex:106-137"
 package: fourier
 statement_inputs: [GE-D2-mode, GE-D1-admissible, GE-D1-metric, GE-D1-sphere, GE-D1-liouville]

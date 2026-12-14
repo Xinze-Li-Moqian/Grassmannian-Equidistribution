@@ -8,6 +8,7 @@ public import GrassmannianYangyang.Frozen.Geometry.Liouville
 public import GrassmannianEquidistribution.Paper.Definitions.Fourier.ModeDensity
 public import GrassmannianEquidistribution.Analysis.Fourier.Angular.Boundary
 public import GrassmannianEquidistribution.Paper.Definitions.Measures.Borel
+import GrassmannianYangyang.Provider.Paper.PositiveModes
 
 @[expose] public noncomputable section
 
@@ -46,6 +47,7 @@ theorem positiveModes
           (∀ f : S → ℂ, SmoothTest o f → (F f + conj (F (fun z ↦ conj (f z)))) / 2 = u f) ∧
           WeakFirstIntegral o F ∧ HasMode o F 0 (pairing (liouville g)) ∧ HasMode o F 1 (fun _ ↦ 0)
       (∀ u : D, Low u → Positive u) ∧
-      ∀ μ : ProbabilityMeasure S, μ ∈ admissible g → Low (pairing μ.toMeasure) := by sorry
+      ∀ μ : ProbabilityMeasure S, μ ∈ admissible g → Low (pairing μ.toMeasure) :=
+  Provider.positiveModes g o
 
 end GrassmannianYangyang
