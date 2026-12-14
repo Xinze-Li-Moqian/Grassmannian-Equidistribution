@@ -1,18 +1,7 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-14T11:46:53+00:00",
+ "updated": "2026-12-14T12:38:19+00:00",
  "claims": [
-  {
-   "node": "GE-S3-transverse",
-   "claimant": "Lead 2",
-   "role": "lead",
-   "package": "analytic",
-   "dispatch": "ctx_b40b550fd859",
-   "session": "",
-   "since": "2026-12-14T11:00:44+00:00",
-   "by": "structworker_7f2100a1-e940-489f-b28d-d6cc9f57b1b3",
-   "note": "Top actionable unclaimed node on next-node --target GE-T1.1 (#7 overall, chain 7, proof_inputs 2/2 proved, expansion PASS; #1-#6 await upstream proofs). Sole Lead 2 claim."
-  },
   {
    "node": "GE-S4-crofton",
    "claimant": "Lead 1",
@@ -25,28 +14,6 @@
    "note": "Top next-node target GE-T1.1 after GE-S2-Szego acceptance. Expansion PASS and all proof input statements frozen. Sole active node through acceptance."
   },
   {
-   "node": "GE-S4-pair",
-   "claimant": "Lead 7",
-   "role": "lead",
-   "package": "currents",
-   "dispatch": "ctx_c7d0b222b5f9",
-   "session": "",
-   "since": "2026-12-14T11:14:43+00:00",
-   "by": "structworker_52816672-e287-49f3-b9fe-61d6bdd0b1aa",
-   "note": "Top actionable unclaimed node on next-node --target GE-T1.1 (#2 overall, chain 12, 2/2 proof inputs proved, expansion PASS v2 committed; #1 GE-S4-density claimed by Lead 5 in events.jsonl). Sole Lead 7 claim."
-  },
-  {
-   "node": "GE-S5-current",
-   "claimant": "Lead 4",
-   "role": "lead",
-   "package": "selection",
-   "dispatch": "ctx_58bf1285d338",
-   "session": "",
-   "since": "2026-12-14T11:46:53+00:00",
-   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
-   "note": "Highest actionable unclaimed Thm 1.1 node after GE-S3-hyper acceptance. Rank 2, chain 11, with a frozen interface and published v7 expansion PASS. GE-S4-density remains with Lead 5. Sketch against frozen inputs while GE-S4-density, GE-S4-pair, and GE-S4-crofton finish. Sole Lead 4 claim."
-  },
-  {
    "node": "GE-S5-log",
    "claimant": "Lead 6",
    "role": "lead",
@@ -56,6 +23,28 @@
    "since": "2026-12-14T09:03:40+00:00",
    "by": "structworker_9d6104e9-982c-429d-9680-80598e8f7ac8",
    "note": "Sole Lead 6 node, source Task task_0ea9d6c105ee Dispatch ctx_e7f43c5d0ffd. Top unclaimed actionable GE-T1.1 node after GE-S4-tangent acceptance; GE-S3-scale is already held in practice by Lead 5. Expansion PASS and parent sketch checked; GA-S4-crofton interface frozen."
+  },
+  {
+   "node": "GE-S5-penalty",
+   "claimant": "Lead 4",
+   "role": "lead",
+   "package": "selection",
+   "dispatch": "ctx_58bf1285d338",
+   "session": "",
+   "since": "2026-12-14T12:38:19+00:00",
+   "by": "structworker_31c16194-1f21-442e-8e67-3f2f8cf6922d",
+   "note": "Top ranked unclaimed node after GE-S5-current reached formalized and was put on the coordinator reviewer hold. Already linked and sketched. Revalidate the provider while GE-S4-crofton and GE-S5-uniform finish. Sole Lead 4 claim."
+  },
+  {
+   "node": "GE-S5-uniform",
+   "claimant": "Lead 3",
+   "role": "lead",
+   "package": "selection",
+   "dispatch": "",
+   "session": "",
+   "since": "2026-12-14T12:32:12+00:00",
+   "by": "structworker_d398698c-576a-44a7-ad4a-0b1c29931ef8",
+   "note": "Rank 1 unclaimed on GE-T1.1 after GE-P3.5 acceptance. Revalidate the linked provider and prepare the scoped gates while GE-S5-log and GE-S4-crofton are completed. Sole Lead 3 node through acceptance, source Task task_80c9e7134526 / Dispatch ctx_f4d29d705b5e."
   }
  ]
 }
