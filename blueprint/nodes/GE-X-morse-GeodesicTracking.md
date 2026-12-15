@@ -51,11 +51,11 @@ Justification: The replacement image is compact because $g$ is continuous on the
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 120 Lean lines. Planned dependencies are [ContinuousReplacement](GE-X-morse-ContinuousReplacement.md), [ContinuousTracking](GE-X-morse-ContinuousTracking.md), [SegmentMap](GE-X-morse-SegmentMap.md), [Hyperbolic](GE-X-morse-Hyperbolic.md).
+The library provider `GrassmannianYangyang.Hyperbolic.Provider.geodesicMorseTracking` uses [ContinuousReplacement](GE-X-morse-ContinuousReplacement.md) and [ContinuousTracking](GE-X-morse-ContinuousTracking.md). The nearby-endpoint estimate and boundedness of the specified segment image are private lemmas in the provider module.
 
 ## Open issues
 
-- [note] The statement is frozen and the provider proof remains open.
+- [note] The provider sketch compiles and awaits the replacement and continuous tracking proofs.
 
 ## Review log
 
