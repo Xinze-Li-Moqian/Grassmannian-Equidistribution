@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-Quasi
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "Isometries.thy, quasi_isometry_onD and quasi_geodesic_made_lipschitz"
 package: literature
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.QuasiGeodesicOn
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Quasi
+lean_fingerprint: n1:000000005aa7e77c:00000000d6fb8b89
 ---
 
 # GE-X-morse-Quasi: Interval-local quasi-geodesic inequalities

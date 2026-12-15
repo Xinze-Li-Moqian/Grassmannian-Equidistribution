@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-Potential
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, definition of Main"
 package: literature
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.morsePotential
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Potential
+lean_fingerprint: n1:0000000082caf909:0000000005c0777f
 ---
 
 # GE-X-morse-Potential: Potential for the forward Morse induction
