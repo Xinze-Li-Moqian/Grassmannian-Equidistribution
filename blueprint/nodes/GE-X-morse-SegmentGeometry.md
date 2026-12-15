@@ -37,7 +37,15 @@ The subsegment is oriented from the first stated point to the second. The endpoi
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. Work with a witness parametrization of the segment. Its unit-speed formula gives compactness, parameter recovery, and parametrized subsegments.
+
+### Step 1: Derive compactness and the coordinate formula
+
+Justification: Take a segment map $c$ witnessing $G=c([0,d(x,y)])$. The unit-speed condition makes it one-Lipschitz on this interval, so its image is compact. The endpoint identities show $x,y\in G$. Given $u,v\in G$, choose corresponding parameters $s,t$ in the interval. The unit-speed condition comparing each with parameter zero gives $d(x,u)=s$, $d(x,v)=t$. Comparing $s$ with $t$ gives the claimed coordinate formula for $d(u,v)$.
+
+### Step 2: Restrict and orient the segment between any two points
+
+Justification: If $s\le t$, use the total map $r\mapsto c(s+r)$ on the parameter interval $[0,t-s]$. Its endpoints are $u,v$, its interval length is $d(u,v)$ by Step 1, and its distances are absolute parameter differences. If $t<s$, use $r\mapsto c(s-r)$ on $[0,s-t]$. In each case the shifted parameters lie in the original interval, so the resulting image lies in $G$. The first case covers $s=t$, including a singleton segment. [AFP Isometries.thy, geodesic_segment_dist and geodesic_subsegment_exists](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Isometries.thy#L335).
 
 ## Lean correspondence
 
@@ -45,7 +53,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The statement is frozen and the provider proof remains open.
 
 ## Review log
 

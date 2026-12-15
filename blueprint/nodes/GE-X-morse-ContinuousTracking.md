@@ -37,7 +37,15 @@ The hypothesis is continuity on the compact interval. The segment is supplied by
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. Lower the auxiliary parameter in the forward estimate to the space's hyperbolicity parameter. Use the reverse estimate at the resulting radius and combine the two directions.
+
+### Step 1: Take the forward bound at the original parameter
+
+Justification: Put $D=\lambda^2(11C/2+91\delta)\ge0$. For a parameter $t\in[a,b]$ let $r$ be the distance from $f(t)$ to the supplied segment. For every $\eta>\delta$, ForwardTracking gives $r\le\lambda^2(11C/2+91\eta)$. If $r>D$, set $\eta=\delta+(r-D)/(182\lambda^2)$. Since $\lambda\ge1$, this is strictly larger than $\delta$ and the right-hand side becomes $(D+r)/2<r$, a contradiction. Hence $r\le D$, including when $\delta=0$.
+
+### Step 2: Bound the other direction and assemble the result
+
+Justification: ReverseTracking with radius $D$ gives distance at most $D+\delta$ from each segment point to the continuous image. Both one-sided bounds are at most $D+\lambda^2\delta=\lambda^2(11C/2+92\delta)$ because $\lambda\ge1$ and $\delta\ge0$. Apply the real Hausdorff bound from the two one-sided infimum-distance bounds. [AFP Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux2](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L2345).
 
 ## Lean correspondence
 
@@ -45,7 +53,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The statement is frozen and the provider proof remains open.
 
 ## Review log
 

@@ -38,7 +38,15 @@ The conclusion with image loss 2C is separate from the pointwise loss 4C. At C=0
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. Use the original path when $C=0$. If $C>0$, divide by parameter span into a one-cell replacement and a mesh replacement.
+
+### Step 1: Handle zero additive error and short parameter spans
+
+Justification: If $C=0$, the original upper estimate is a Lipschitz bound with constant $\lambda$, so take $g=f$ and use $\lambda\le2\lambda$ for the requested Lipschitz norm. For $C>0$ put $h=C/\lambda$. If $b-a\le2h$, the assumed endpoint separation and the original upper estimate at $a,b$ give $2C\le d(f(a),f(b))\le\lambda(b-a)+C$, hence $h\le b-a$. In particular the one-cell interpolation is valid. Use ReplacementInterpolation on the single cell. Its speed is at most $\lambda+C/(b-a)\le2\lambda$. Its upper bound has error at most $C$ using $|t-s|\le b-a$, and the lower bound with error $4C$ holds because $|t-s|/\lambda\le2C/\lambda^2\le2C$.
+
+### Step 2: Control the one-cell image error and handle longer spans
+
+Justification: For one cell choose the nearer endpoint of each parameter. Its parameter difference is at most $(b-a)/2\le h$, so the original and interpolated images are each within $2C$ of the common endpoint image. This gives the Hausdorff estimate $2C$ and the pointwise estimate $4C$. If $b-a>2h$, use ReplacementMesh and ReplacementInterpolation. Apply ReplacementUpper for the Lipschitz, upper quasi-geodesic, image, and pointwise bounds, and ReplacementLower for the additive $4C$ lower bound. Endpoint agreement follows at the initial and final knots. In both cases the Lipschitz bound gives continuity on the interval. [AFP Isometries.thy, quasi_geodesic_made_lipschitz](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Isometries.thy#L2324).
 
 ## Lean correspondence
 
@@ -46,7 +54,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The statement is frozen and the provider proof remains open.
 
 ## Review log
 
