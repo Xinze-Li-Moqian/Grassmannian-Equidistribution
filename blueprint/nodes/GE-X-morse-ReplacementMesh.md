@@ -35,7 +35,15 @@ Early cells have width exactly h. The two equal final widths are at least h and 
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. Take the natural floor of the ratio of the full parameter length to the desired step size. Use that many cells, with equal-width early cells and the final tail cut in half.
+
+### Step 1: Choose the number of cells and the last equally spaced knot
+
+Justification: Write $R=(b-a)/h$, $n=\lfloor R\rfloor_+$, and $N=n-2$. The hypotheses imply $R>2$. The two natural floor inequalities give $n\le R<n+1$, where $n$ is cast to the reals. In particular $2\le n$, so $N+2=n$ before casting. Let $q_i=a+ih$ for all $i\in\mathbb N$. Multiplying the floor inequalities by $h>0$ gives $2h\le b-q_N<3h$. This includes $n=2$, when $N=0$.
+
+### Step 2: Place the knots and check every cell width
+
+Justification: For indices through $N$ put $p_i=q_i$. Set $p_{N+1}=(q_N+b)/2$ and $p_i=b$ for every $i\ge N+2$. The endpoint identities are $p_0=q_0=a$ and $p_n=b$. If $i<N$, then $i+1\le N$ and $p_{i+1}-p_i=h$. If $i=N$ or $i=N+1$, the difference is $(b-q_N)/2$, which lies between $h$ and $3h/2$. These cases exhaust $i<n$ because $n=N+2$. The early-cell condition $i+2<n$ forces $i<N$, so it gives the promised exact width. [AFP Isometries.thy, quasi_geodesic_made_lipschitz](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Isometries.thy#L2529).
 
 ## Lean correspondence
 
@@ -43,7 +51,7 @@ The candidate declaration occupies its own frozen statement module. Estimated im
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The indexed formulation uses the two final width bounds. The construction also supplies equality of the final widths.
 
 ## Review log
 
