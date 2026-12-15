@@ -3,6 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Hyperbolic.Hyperbolic
 public import GrassmannianYangyang.Frozen.Hyperbolic.Geodesic
 public import Mathlib.Topology.MetricSpace.Isometry
+import GrassmannianYangyang.Library.Hyperbolic.SameDeltaExtension
 
 /-!
 # SameDeltaExtension
@@ -26,6 +27,7 @@ theorem sameDeltaGeodesicExtension (X : Type u) [MetricSpace X] [Nonempty X]
     {δ : ℝ} (hδ : ProductBound X δ) :
     ∃ Y : Type u, ∃ m : MetricSpace Y,
       letI : MetricSpace Y := m
-      ∃ i : X → Y, Isometry i ∧ ProductBound Y δ ∧ HasSegments Y := by sorry
+      ∃ i : X → Y, Isometry i ∧ ProductBound Y δ ∧ HasSegments Y :=
+  GrassmannianYangyang.Hyperbolic.Provider.sameDeltaGeodesicExtension X hδ
 
 end GrassmannianYangyang.Hyperbolic

@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-SameDeltaExtension
 kind: lemma
-status: sketched
+status: formalized
 source: "Lang Prop"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic]
