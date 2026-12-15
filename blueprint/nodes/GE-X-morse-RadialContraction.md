@@ -39,7 +39,21 @@ G is a specified segment with endpoint witnesses g₀,g₁. Both radial maps are
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. Bound the distance between the projections, use product inequalities along both lifted radial segments, and apply the four-point inequality to their points of common depth.
+
+### Step 1: Bound the separation of the two projections
+
+Justification: The given target segment is zero-quasiconvex. Apply ProjectionBounds with zero quasiconvex constant to the given nearest points. The larger-distance branch is at most $10\delta-2M$ since the two depths sum to at least $2M+10\eta+C$ and $d(x,y)\le10\eta+C$. As $M\ge15\eta/2$ and $\delta\le\eta$, both branches are at most $5\eta$. Hence $d(p_x,p_y)\le5\eta\le2M-10\eta$.
+
+### Step 2: Bound products at each of the two basepoints
+
+Justification: Put $x'=c(M)$, $y'=d(M)$. The parameter and depth hypotheses put both points on their chosen radial segments, and $d(p_x,x')=d(p_y,y')=M$. The projections $p_x,p_y$ remain nearest to $G$ from their respective radial points, by ThickProjection at radius zero. The segment additivity gives $(x',x)_{p_x}=(y,y')_{p_y}=M$. At base $p_y$, the two distances to $x',x$ are at least their distances to $p_x$ by nearest-point minimality. Therefore $(x',x)_{p_y}\ge M$. Exchanging the roles gives $(y,y')_{p_x}\ge M$. The two original depths minus $d(x,y)$ sum to at least $2M$. Using nearest-point minimality to replace one of these distances in each case gives $(x,y)_{p_x}\ge M$ and $(x,y)_{p_y}\ge M$.
+
+### Step 3: Apply the product inequality twice and the four-point inequality once
+
+Justification: At each basepoint apply the product inequality twice along $x',x,y,y'$. The resulting lower bound for $(x',y')$ is $M-2\delta\ge M-2\eta$. Expanding at $p_x$ and at $p_y$ and using the radial depths gives
+$d(p_x,y')\ge M-4\eta+d(x',y')$ and $d(p_y,x')\ge M-4\eta+d(x',y')$.
+Write $R=d(x',y')$. Apply FourPoint to the sum of these crossed distances. After bounding its error by $2\eta$ and subtracting it, we get $2M-10\eta+2R\le\max(d(p_x,p_y)+R,2M)$. If the first branch gives the maximum, Step 1 implies $R\le0$. In the other branch $2R\le10\eta$. Both give $R\le5\eta$. [AFP Morse_Gromov_Theorem.thy, geodesic_projection_exp_contracting_aux](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L488).
 
 ## Lean correspondence
 
@@ -47,7 +61,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The statement is frozen and the provider proof remains open.
 
 ## Review log
 

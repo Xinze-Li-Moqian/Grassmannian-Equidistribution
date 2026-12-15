@@ -36,7 +36,19 @@ Use exactly the union of closed balls, including radius zero. The first conclusi
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. A segment contains its subsegments. For the thickening of a quasiconvex set, compare a segment between thickened points to the two radial sides and a quasiconvex witness segment.
+
+### Step 1: Prove zero quasiconvexity of the specified segment
+
+Justification: If both points lie on a supplied segment, SegmentGeometry gives a subsegment joining them contained in that segment. Every point of the subsegment has distance zero to the original segment, which gives zero quasiconvexity.
+
+### Step 2: Construct a quadrilateral for two thickened points
+
+Justification: Let $y,z$ lie in the union $V$ of closed radius-$r$ balls centered in $G$. Choose centers $p,q\in G$ within radius $r$ of $y,z$. Quasiconvexity gives a witness side $[p,q]$ whose points have infimum distance at most $K$ to $G$. By ambient geodesicity choose sides from $y$ to $p$, $q$ to $z$, and $y$ to $z$. Every point of the first or second radial side lies within $r$ of its center, by the segment coordinate identity, so these sides are contained in $V$.
+
+### Step 3: Use thinness to verify the chosen side
+
+Justification: For any point $w$ on $[y,z]$, ThinPolygons bounds its distance to the union of the three other sides by $8\delta$. Those sides are compact and their union is nonempty, so there is a nearest point realizing the bound. A point on a radial side belongs to $V$. A point on the middle side has infimum distance at most $K$ to $V$, because $G\subseteq V$ for $r\ge0$. The triangle inequality with infimum distance yields $d(w,V)\le8\delta+K$ in either case. [AFP Morse_Gromov_Theorem.thy, quasiconvex_of_geodesic and quasiconvex_thickening](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L41).
 
 ## Lean correspondence
 
@@ -44,7 +56,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The statement is frozen and the provider proof remains open.
 
 ## Review log
 

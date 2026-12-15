@@ -38,7 +38,19 @@ The set G can be arbitrary. Only the listed nearest points are assumed to exist.
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. A triangle-side point gives the additive estimate for going through a nearest point. Apply that estimate to one or both endpoints to obtain the two projection bounds.
+
+### Step 1: Bound the route through a projection
+
+Justification: For $q\in G$ choose the quasiconvex witness side from $p_x$ to $q$. TriangleSide gives a point $m$ on it with $d(x,m)\le(p_x,q)_x+2\delta$. As $d(m,G)\le K$ and $d(x,G)=d(x,p_x)$, the triangle inequality with infimum distance gives $d(x,p_x)\le d(x,m)+K$. Expand the Gromov product and rearrange to obtain $d(x,p_x)+d(p_x,q)\le d(x,q)+4\delta+2K$.
+
+### Step 2: Obtain the additive estimate
+
+Justification: If $d(y,p_y)\le d(x,p_x)$, use Step 1 with $q=p_y$ and $d(x,p_y)\le d(x,y)+d(y,p_y)$. Subtract $d(x,p_x)$ to get the additive projection bound. If the two depth inequalities are ordered the other way, exchange the two points.
+
+### Step 3: Obtain the maximum estimate
+
+Justification: Apply Step 1 at $x$ with $q=p_y$ and at $y$ with $q=p_x$, and add. FourPoint bounds the cross sum $d(x,p_y)+d(y,p_x)$ by $2\delta$ plus the maximum of $d(x,y)+d(p_x,p_y)$ and $d(x,p_x)+d(y,p_y)$. After adding back the two errors and rearranging, the first maximum branch gives projected gap at most $d(x,y)-d(x,p_x)-d(y,p_y)+10\delta+4K$. The second branch gives projected gap at most $5\delta+2K$. [AFP Morse_Gromov_Theorem.thy, dist_along_quasiconvex and both projection contractions](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L139).
 
 ## Lean correspondence
 
@@ -46,7 +58,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The statement is frozen and the provider proof remains open.
 
 ## Review log
 

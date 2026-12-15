@@ -41,7 +41,19 @@ The endpoint projections are given. The regularity of the path is the interval-l
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. Replace the quasiconvex target by a witness segment connecting the supplied endpoint projections. Apply exponential contraction to this segment and compare the endpoint projections.
+
+### Step 1: Compare depths relative to the witness segment
+
+Justification: Quasiconvexity gives a segment $H$ from $p_a$ to $p_b$ with distance at most $K$ to $G$ at each point. For $t\in[a,b]$ and $h\in H$, the triangle inequality for infimum distance gives $D\le d(f(t),G)\le d(f(t),h)+K$. Thus the distance from $f(t)$ to $H$ is at least $D-K$. The depth threshold for SegmentExpContraction holds with that reduced depth.
+
+### Step 2: Compare the projections at the two endpoints
+
+Justification: Choose nearest points $q_a,q_b$ of the endpoint images on $H$, using compactness and nonemptiness of the segment. For endpoint $a$, the quasiconvex witness bound and the infimum triangle inequality give $d(f(a),p_a)\le d(f(a),q_a)+K$. Apply the along-projection estimate of ProjectionBounds to $H$ with quasiconvex constant zero, input $f(a)$, projection $q_a$, and point $p_a\in H$. It follows that $d(q_a,p_a)\le K+4\delta\le K+4\eta$. Use the same comparison at $b$.
+
+### Step 3: Add the endpoint errors to the segment contraction
+
+Justification: Apply SegmentExpContraction on $H$ with endpoint projections $q_a,q_b$ and depth $D-K$. The triangle inequality along $p_a,q_a,q_b,p_b$ adds at most $2K+8\eta$ to that bound. Its exponential argument is exactly $D-K-C/2$. [AFP Morse_Gromov_Theorem.thy, quasiconvex_projection_exp_contracting](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L960).
 
 ## Lean correspondence
 
@@ -49,7 +61,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The statement is frozen and the provider proof remains open.
 
 ## Review log
 
