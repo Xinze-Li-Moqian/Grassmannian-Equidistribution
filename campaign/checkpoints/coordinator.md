@@ -10,6 +10,9 @@ unchanged (only `by sorry` replaced). Stop a node and tell the relay if it needs
   (TauCeti Riemannian/IndexForm, Jacobi/Conjugate). Leads: Gemini or Codex; Claude only where required.
 - When all three are accepted: CRC milestone (relay routes store repair); report GE-T1.1/GE-C1.2 stub count (now 16) and
   audited count (now 128). Reply id msg_caaaec390b38. Never push.
+- GE-X-morseTracking STOPPED (msg_83f3f2b38bcb: constant 92 needs AFP Morse_Gromov ~3400 + Bonk-Schramm ~1300 lines; told
+  the relay msg_5d733e3e422d). Lead 8 closing out 2 report workers (run_c9495ae697d9), then release it (standing rule).
+- Lead 9 = agy neon high, ctx_1e7e60d0373b, on GE-X-liouville (c748003fe). morseIndex after liouville.
 
 # CAMPAIGN STOPPED (2026-12-14 21:02 EST, msg_f33cbc765bbe)
 The goal is met and the campaign is stopped by decision. Do not resume or start new work.
