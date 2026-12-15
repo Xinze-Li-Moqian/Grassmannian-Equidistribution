@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-QuasiconvexExpContraction
 kind: lemma
-status: sketched
+status: formalized
 source: "Morse_Gromov_Theorem.thy, quasiconvex_projection_exp_contracting"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Quasiconvex, GE-X-morse-Projection]
@@ -60,11 +60,11 @@ Justification: Apply SegmentExpContraction on $H$ with endpoint projections $q_a
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 160 Lean lines. Planned dependencies are [SegmentExpContraction](GE-X-morse-SegmentExpContraction.md), [ProjectionBounds](GE-X-morse-ProjectionBounds.md), [TriangleSide](GE-X-morse-TriangleSide.md), [SegmentGeometry](GE-X-morse-SegmentGeometry.md).
+The provider `GrassmannianYangyang.Hyperbolic.Provider.quasiconvexExpContraction` uses [SegmentGeometry](GE-X-morse-SegmentGeometry.md) on a witness segment between the projections. It invokes [SegmentExpContraction](GE-X-morse-SegmentExpContraction.md) at depth $D-K$ and [ProjectionBounds](GE-X-morse-ProjectionBounds.md) to transfer the estimate back at a cost of at most $K+4η$ per endpoint.
 
 ## Open issues
 
-- [note] The statement is frozen and the provider proof remains open.
+- [note] The frozen theorem calls the library provider directly.
 
 ## Review log
 

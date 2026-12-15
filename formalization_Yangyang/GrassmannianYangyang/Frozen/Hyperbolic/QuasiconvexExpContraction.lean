@@ -5,6 +5,7 @@ public import GrassmannianYangyang.Frozen.Hyperbolic.Geodesic
 public import GrassmannianYangyang.Frozen.Hyperbolic.Quasiconvex
 public import GrassmannianYangyang.Frozen.Hyperbolic.Projection
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import GrassmannianYangyang.Library.Hyperbolic.QuasiconvexExpContraction
 
 /-!
 # QuasiconvexExpContraction
@@ -31,6 +32,7 @@ theorem quasiconvexExpContraction {X : Type*} [MetricSpace X] {δ η K a b L C D
     (hfar : ∀ t : ℝ, t ∈ Icc a b → D ≤ Metric.infDist (f t) G) :
     dist pa pb ≤ 2 * K + 8 * η + max (5 * δ)
       (4 * Real.exp (Real.log 2 / 2) * L * (b-a) *
-        Real.exp (-(D - K - C / 2) * Real.log 2 / (5 * η))) := by sorry
+        Real.exp (-(D - K - C / 2) * Real.log 2 / (5 * η))) :=
+  GrassmannianYangyang.Hyperbolic.Provider.quasiconvexExpContraction hδ hX hη hab hL hC hD hG hpa hpb hf hfar
 
 end GrassmannianYangyang.Hyperbolic
