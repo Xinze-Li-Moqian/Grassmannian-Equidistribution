@@ -1,6 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Hyperbolic.TightFunction
+import GrassmannianYangyang.Library.Hyperbolic.TightRetraction
 
 /-!
 # TightRetraction
@@ -23,6 +24,7 @@ theorem existsTightRetraction {X : Type*} [MetricSpace X] [Nonempty X] :
       (∀ f : X → ℝ, A f → IsTightFunction (P f)) ∧
       (∀ f : X → ℝ, IsTightFunction f → P f = f) ∧
       ∀ f g : X → ℝ, ∀ r : ℝ, A f → A g →
-        (∀ x : X, |f x - g x| ≤ r) → ∀ x : X, |P f x - P g x| ≤ r := by sorry
+        (∀ x : X, |f x - g x| ≤ r) → ∀ x : X, |P f x - P g x| ≤ r :=
+  GrassmannianYangyang.Library.Hyperbolic.existsTightRetraction
 
 end GrassmannianYangyang.Hyperbolic

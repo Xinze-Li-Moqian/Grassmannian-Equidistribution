@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TightRetraction
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Lang §3, Prop"
 package: literature
 statement_inputs: [GE-X-morse-TightFunction]
