@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ThickProjection
 kind: lemma
-status: formalized
+status: accepted
 source: "Isometries.thy, proj_set_geodesic_same_basepoint and proj_set_thickening'"
 package: literature
 statement_inputs: [GE-X-morse-SegmentMap, GE-X-morse-Projection]
@@ -89,3 +89,4 @@ identity in the Lean statement.
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_14a975911418 | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave2-review.md
+- 2026-12-14 | reviewer: ctx_31ae6fe19173 | scope: acceptance | verdict: pass | campaign/reviews/lead-14-thick-projection-acceptance.md
