@@ -2,6 +2,7 @@ module
 
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking
 
 @[expose] public noncomputable section
 
@@ -19,6 +20,7 @@ theorem externalMorseTracking
     (h₀ : c 0 = f a) (h₁ : c (dist (f a) (f b)) = f b)
     (hc : ∀ s t : ℝ, s ∈ Icc 0 (dist (f a) (f b)) → t ∈ Icc 0 (dist (f a) (f b)) →
       dist (c s) (c t) = |s-t|) :
-    Metric.hausdorffDist (f '' Icc a b) (c '' Icc 0 (dist (f a) (f b))) ≤ 92*L^2*(C+δ) := by sorry
+    Metric.hausdorffDist (f '' Icc a b) (c '' Icc 0 (dist (f a) (f b))) ≤ 92*L^2*(C+δ) :=
+  GrassmannianYangyang.Hyperbolic.Provider.externalMorseTracking δ a b L C hδ hyp hab hL hC f c hf h₀ h₁ hc
 
 end GrassmannianYangyang

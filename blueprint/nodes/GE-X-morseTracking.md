@@ -1,7 +1,7 @@
 ---
 id: GE-X-morseTracking
 kind: theorem
-status: statement-frozen
+status: formalized
 source: "paper/references.tex Morse · Gouëzel–Shchur arXiv 1810.04579 dated 28 September 2018 Thm. 1.1 pp. 1–2"
 package: literature
 statement_inputs: []
@@ -11,7 +11,6 @@ interface_version: 1
 difficulty: standard
 variant: source
 ml: []
-external: true
 lean_target: GrassmannianYangyang.externalMorseTracking
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking
 lean_fingerprint: n1:000000001f8b6c83
@@ -58,12 +57,12 @@ Justification: Composition sends the original images to $i(f([a,b]))$ and $i(c([
 
 ## Lean correspondence
 
-The detached provider is `GrassmannianYangyang.Hyperbolic.Provider.externalMorseTracking` in `GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking`. It uses the two theorem children [GE-X-morse-SameDeltaExtension](GE-X-morse-SameDeltaExtension.md) and [GE-X-morse-GeodesicTracking](GE-X-morse-GeodesicTracking.md), and the frozen definitions [GE-X-morse-Hyperbolic](GE-X-morse-Hyperbolic.md), [GE-X-morse-Geodesic](GE-X-morse-Geodesic.md), [GE-X-morse-Quasi](GE-X-morse-Quasi.md) and [GE-X-morse-SegmentMap](GE-X-morse-SegmentMap.md). It applies `Metric.gromovProduct_eq` to translate the product normalization and `Metric.hausdorffDist_image` to transport the conclusion. The [child plan](../../campaign/worker-reports/ge-x-morse-tracking-child-plan.md) records the proposed source correspondence and dependency order.
+The frozen theorem calls `GrassmannianYangyang.Hyperbolic.Provider.externalMorseTracking` in `GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking`. It uses the two theorem children [GE-X-morse-SameDeltaExtension](GE-X-morse-SameDeltaExtension.md) and [GE-X-morse-GeodesicTracking](GE-X-morse-GeodesicTracking.md), and the frozen definitions [GE-X-morse-Hyperbolic](GE-X-morse-Hyperbolic.md), [GE-X-morse-Geodesic](GE-X-morse-Geodesic.md), [GE-X-morse-Quasi](GE-X-morse-Quasi.md) and [GE-X-morse-SegmentMap](GE-X-morse-SegmentMap.md). It applies `Metric.gromovProduct_eq` to translate the product normalization and `Metric.hausdorffDist_image` to transport the conclusion. The [child plan](../../campaign/worker-reports/ge-x-morse-tracking-child-plan.md) records the proposed source correspondence and dependency order.
 
 ## Open issues
 
 - [rewritten] Lang’s tight span supplies the ambient extension used in the AFP. The input and output product parameter is the same $\delta$, including $\delta=0$.
-- [note] SameDeltaExtension is accepted. The detached provider still depends on the completion of GeodesicTracking.
+- [note] Both theorem inputs are proved. The bound retains the constant 92 and applies to the specified segment without a continuity hypothesis on the interval map.
 
 ## Review log
 
