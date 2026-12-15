@@ -1,7 +1,7 @@
 ---
 id: GE-X-morseTracking
 kind: theorem
-status: formalized
+status: accepted
 source: "paper/references.tex Morse · Gouëzel–Shchur arXiv 1810.04579 dated 28 September 2018 Thm. 1.1 pp. 1–2"
 package: literature
 statement_inputs: []
@@ -67,3 +67,4 @@ The frozen theorem calls `GrassmannianYangyang.Hyperbolic.Provider.externalMorse
 ## Review log
 
 - 2026-12-13 | reviewer: ctx_5a844ccc4a16 | scope: statement | verdict: pass | campaign/reviews/geodesics-tracking-statement-v1.md
+- 2026-12-14 | reviewer: ctx_8d1a9763741c | scope: acceptance | verdict: pass | campaign/reviews/lead-10-morse-tracking-root-acceptance.md
