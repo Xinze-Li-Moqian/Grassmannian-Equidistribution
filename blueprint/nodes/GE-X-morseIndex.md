@@ -1,7 +1,7 @@
 ---
 id: GE-X-morseIndex
 kind: theorem
-status: formalized
+status: accepted
 source: "PSU Def. 3.7.14 and Thm. 3.7.18 pp. 97–100 · paper/sections/02-preliminaries.tex:50-55 · overleaf/sections/02-preliminaries.tex:90-97"
 package: literature
 statement_inputs: [GE-D1-metric, GE-D1-jacobi]
@@ -81,7 +81,7 @@ Justification: If $j(t) = 0$ for some $t\in(a,b)$, then $J(t) = j(t)E(t) = 0$ wh
 
 ## Lean correspondence
 
-Detached provider `GrassmannianYangyang.Provider.morseIndex` in `GrassmannianYangyang.Provider.Paper.MorseIndex` proves `GrassmannianEquidistribution.External.MorseIndex B M` (matching `GrassmannianYangyang.morseIndex` in `GrassmannianYangyang.Frozen.Paper.MorseIndex` without modifying the frozen statement). Once reclassified and linked, the frozen body `by sorry` becomes `:= Provider.morseIndex B M`.
+The frozen theorem `GrassmannianYangyang.morseIndex` in `GrassmannianYangyang.Frozen.Paper.MorseIndex` applies `GrassmannianYangyang.Provider.morseIndex B M` from `GrassmannianYangyang.Provider.Paper.MorseIndex` to prove `GrassmannianEquidistribution.External.MorseIndex B M`. The frozen statement is unchanged.
 
 Key reused declarations:
 - `GrassmannianYangyang.Library.Jacobi.normal_curvature_matrix` (surface curvature matrix in an adapted orthonormal frame)
@@ -100,3 +100,4 @@ Key reused declarations:
 
 ## Review log
 - 2026-12-13 | reviewer: ctx_3014a426f9a7 | scope: statement | verdict: pass | campaign/reviews/GE-X-morseIndex-statement.md
+- 2026-12-14 | reviewer: ctx_2cfb03638fc2 | scope: acceptance | verdict: pass | campaign/reviews/GE-X-morseIndex-acceptance.md
