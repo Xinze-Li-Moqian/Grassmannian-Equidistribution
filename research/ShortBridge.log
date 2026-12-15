@@ -1,0 +1,18 @@
+'Grassmannian.Surfaces.propagate_rotation_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grassmannian.Surface.SmoothTest.turn_test 872 44
+_private.Alt.ShortBridge.0.Grassmannian.termΘ 39 16
+_private.Alt.ShortBridge.0.Grassmannian.Surfaces.series_on_arc.match_1_2 59 16
+_private.Alt.ShortBridge.0.Grassmannian.Surfaces._aux_Alt_ShortBridge___macroRules__private_Alt_ShortBridge_0_Grassmannian_Surfaces_termR_1 428 47
+_private.Alt.ShortBridge.0.Grassmannian.Surfaces.termR 42 18
+_private.Alt.ShortBridge.0.Grassmannian.Surfaces._aux_Alt_ShortBridge___unexpand_Bundle_RiemannianBundle_1 448 87
+Grassmannian.Surfaces.propagate_rotation_tests 5092 91
+_private.Alt.ShortBridge.0.Grassmannian._aux_Alt_ShortBridge___unexpand_AddCircle_1 288 47
+_private.Alt.ShortBridge.0.Grassmannian.Surfaces._aux_Alt_ShortBridge___macroRules__private_Alt_ShortBridge_0_Grassmannian_Surfaces_termS_1 248 38
+_private.Alt.ShortBridge.0.Grassmannian.Surfaces.series_on_arc 2002 57
+_private.Alt.ShortBridge.0.Grassmannian._aux_Alt_ShortBridge___macroRules__private_Alt_ShortBridge_0_Grassmannian_term𝕙_1 313 35
+_private.Alt.ShortBridge.0.Grassmannian.Surfaces._aux_Alt_ShortBridge___unexpand_Grassmannian_Surfaces_UnitSphere_1 247 41
+_private.Alt.ShortBridge.0.Grassmannian.term𝕙 39 16
+_private.Alt.ShortBridge.0.Grassmannian._aux_Alt_ShortBridge___macroRules__private_Alt_ShortBridge_0_Grassmannian_termΘ_1 299 34
+_private.Alt.ShortBridge.0.Grassmannian.Surfaces.series_on_arc._simp_1_1 24 11
+_private.Alt.ShortBridge.0.Grassmannian.Surfaces.termS 42 18
+ShortBridge objects 10482, depth 91

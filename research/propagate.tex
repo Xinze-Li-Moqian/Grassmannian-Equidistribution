@@ -1,0 +1,69 @@
+\subsection{From a constant patch to global rigidity}
+
+Let $M$ be a closed connected oriented surface with an analytic
+Riemannian metric, $S$ its unit tangent bundle, $\varphi_s$ its geodesic
+flow, $X$ the generator, $R_\theta$ fiber rotation and $m$ Liouville
+probability. Suppose $u$ is a complex distribution on $S$ satisfying
+$u(Xf)=0$ for every smooth test $f$. Fix $c\in\mathbb C$. Assume that
+$u=c\,m$ on a nonempty open patch and that, for each smooth $f$,
+\[
+ u(f\circ R_t)=c\int f\,dm\quad\text{for small $t$}
+ \quad\Longrightarrow\quad
+ u(f\circ R_t)=c\int f\,dm\quad\text{for every $t$}.
+\]
+Then $u=c\,m$ globally. The rotation argument gives exactly this
+implication for the positive part of an admissible measure.
+
+\begin{proof}
+Let $P$ consist of the points $z$ having an open neighborhood $W$ on
+which $u=c\,m$, meaning equality on every smooth test supported in $W$.
+For every smooth $f$ the derivative of $u(f\circ\varphi_s)$ with
+respect to $s$ is $u(X(f\circ\varphi_s))=0$. Here differentiation is
+valid in the smooth test topology by smoothness and compactness.
+Thus $u$ and $m$ are flow invariant. Pulling back a test supported
+in $\varphi_s W$ shows that $\varphi_s z\in P$.
+
+Fix $z\in P$ with witness $W$, and any angle $\theta$. By continuity of
+$(t,y)\mapsto R_{-(\theta+t)}y$, there are an open neighborhood $U$ of
+$R_\theta z$ and an arc $A$ about $0$ such that
+\[
+ R_{-(\theta+t)}U\subset W\qquad(t\in A).
+\]
+For any smooth $f$ supported in $U$, put $\psi=f\circ R_\theta$.
+The support of $\psi\circ R_t$ is
+$R_{-(\theta+t)}\operatorname{supp} f$, since rotation is a
+homeomorphism. For $t\in A$ we therefore have
+\[
+ u(\psi\circ R_t)=c\int\psi\circ R_t\,dm=c\int\psi\,dm.
+\]
+The last equality follows from the uniform angular conditionals of
+$m$. By the assumed implication this holds at $t=-\theta$, so
+$u(f)=c\int f\,dm$. The same $U$ works for every such $f$, proving
+$R_\theta z\in P$.
+
+Choose $z\in P$ over $x$ and an arbitrary target $w$ over $y$.
+Hopf--Rinow gives $v\in T_xM$ with $\exp_x(v)=y$.
+For $v\ne0$, rotate $z$ to $v/|v|$, flow for time $|v|$, and rotate
+the resulting unit vector to $w$. When $v=0$ a single rotation
+suffices. This proves $P=S$. A smooth partition of unity subordinate
+to the witnessing neighborhoods gives equality on every smooth test.
+\end{proof}
+
+For the undoubled positive part $u$, testing against $1$ gives
+$c=u(1)=0$ since all strictly positive modes of $1$ vanish. For every
+real smooth $f$, pairing the conjugate angular modes and using the
+prescribed base projection gives
+\[
+ \int f\,d\mu=\int f\,dm+2\operatorname{Re}u(f)=\int f\,dm.
+\]
+Smooth approximation on the compact bundle extends equality to
+continuous real functions, hence $\mu=m$. Liouville probability is
+itself admissible. This concludes the singleton assertion of
+Proposition~4.2 once the constant patch has been obtained.
+
+The Lean proofs \texttt{propagate} and \texttt{recoverPositivePart}
+use only this scalar continuation property for the last step. The
+general external continuation assertion for distributions is absent
+from the argument. In particular the proof transports equality of
+distributions on open sets throughout, without assigning pointwise
+values to a singular distribution.

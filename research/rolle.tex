@@ -1,0 +1,40 @@
+\subsection{Accumulating crossings and Rolle's theorem}
+
+The following argument simplifies the final analytic step of
+Proposition~4.2. The earlier proof chose a least nonvanishing vertical
+Taylor coefficient, factored out a power of the vertical coordinate,
+and proved continuity of the remaining factor using an integral
+remainder. The same zeros propagate directly under differentiation
+after passing to the squared modulus.
+
+Let $f$ be complex valued and real analytic near $(0,0)$ in the plane.
+Suppose there are nonzero $x_j\to0$ such that
+\[
+ (x_j,0)\in\overline{\{(u,v):v\ne0,\ f(u,v)=0\}}.
+\]
+Then $f$ vanishes in a neighborhood of the origin. No separate
+assumption on its restriction to the axis is required.
+
+\begin{proof}
+Work in a fixed open rectangle $I\times J$ about the origin where $f$
+is analytic. Discard finitely many $j$ so that $x_j\in I$.
+Set $G=|f|^2$ and $D_k=\partial_y^kG$. These are real-valued,
+real-analytic functions. We prove inductively that each $(x_j,0)$ is
+in the closure of the off-axis zeros of $D_k$. This holds for $D_0$.
+If it holds for $D_k$, continuity gives $D_k(x_j,0)=0$. By the
+one-variable identity theorem, $D_k(x,0)=0$ for every $x\in I$.
+
+Given an off-axis zero $(u,v)$ of $D_k$ in the rectangle, apply
+Rolle's theorem to $y\mapsto D_k(u,y)$ between $0$ and $v$.
+It gives a zero $(u,w)$ of $D_{k+1}$ with $0<|w|<|v|$.
+The new zero is at most as far from $(x_j,0)$ as the old one.
+This proves the induction step without shrinking the rectangle.
+Thus for every $x\in I$ all derivatives of $G(x,\cdot)$ vanish at
+zero. Analyticity gives $G(x,\cdot)=0$ on the connected interval $J$,
+and hence $f=0$ on the rectangle.
+\end{proof}
+
+The Lean theorem \texttt{zeroGerm\_of\_crossings} is stronger than the
+previous statement \texttt{zeroGerm}, which follows immediately.
+Both use only the standard Lean axioms. In particular the argument
+makes no application of Rolle's theorem to a complex-valued function.

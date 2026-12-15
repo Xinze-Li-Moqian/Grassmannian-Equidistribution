@@ -1,0 +1,41 @@
+{
+  "baseline": {
+    "Grassmannian.Surfaces.Measures.kleinArea_kleinProj": "cb28dcb322a3eaf06c6395759a7b55e693635ebe26d64e61cb04b1028633f518",
+    "Grassmannian.Surfaces.analyticRigidity": "2a4f7f03b6f51c9c6d09a50fc1bc6b21e46fbf3c4b04d84e2c6720d965be7616",
+    "Grassmannian.Surfaces.conjugateMember": "47948a18b7faa3bc56494ccd9e3182bf15a9f9ab36a43d8d97c4200724086e57",
+    "Grassmannian.Surfaces.continuation": "66d9d96c1a3678a947eabf01aa7dc9f4846a26973ebe8bf5daa11ce6d75cf6c6",
+    "Grassmannian.Surfaces.extendTests": "c00a3c6d894021c8216d780e5e3e2a43839ebd7e6292b2972eb72fbba4020ec6",
+    "Grassmannian.Surfaces.fixedCurveCurrentSequence": "c1f602faaa2cf6ac04dcc3406a251acf5070214c7c9cbcda633e79ba4f6f2e87",
+    "Grassmannian.Surfaces.orientationCoverIntersection": "fd1ae9e2018341a2b31c9ed1dff19a4fc22ae9581d784d9fc1f441dadce49933",
+    "Grassmannian.Surfaces.penaltyMaximizers": "ba4bb917cd169f211c1f919b1bceba1501862e579c490a4eb91ee5e06b6ef426",
+    "Grassmannian.Surfaces.selectPrimeMark": "37ea20044463cc2dc43d233f9d8a9e1ba6f99361cf0fe7a5899f8fa53aad8a10",
+    "Grassmannian.Surfaces.uniformLengthConvergence": "4d5043ee6839b2485ecffdff9e0bd0f50c409d006dfc201774464eac7fc63f98",
+    "Grassmannian.Surfaces.zeroGerm": "2676081c19e0968eb62d0c84939e0afbfd48d7ed9ae44c68d386a57a2100ef36"
+  },
+  "eight": {
+    "Grassmannian.Surfaces.Measures.kleinArea_kleinProj": "cb28dcb322a3eaf06c6395759a7b55e693635ebe26d64e61cb04b1028633f518",
+    "Grassmannian.Surfaces.analyticRigidity": "2a4f7f03b6f51c9c6d09a50fc1bc6b21e46fbf3c4b04d84e2c6720d965be7616",
+    "Grassmannian.Surfaces.conjugateMember": "47948a18b7faa3bc56494ccd9e3182bf15a9f9ab36a43d8d97c4200724086e57",
+    "Grassmannian.Surfaces.continuation": "66d9d96c1a3678a947eabf01aa7dc9f4846a26973ebe8bf5daa11ce6d75cf6c6",
+    "Grassmannian.Surfaces.extendTests": "c00a3c6d894021c8216d780e5e3e2a43839ebd7e6292b2972eb72fbba4020ec6",
+    "Grassmannian.Surfaces.fixedCurveCurrentSequence": "c1f602faaa2cf6ac04dcc3406a251acf5070214c7c9cbcda633e79ba4f6f2e87",
+    "Grassmannian.Surfaces.orientationCoverIntersection": "fd1ae9e2018341a2b31c9ed1dff19a4fc22ae9581d784d9fc1f441dadce49933",
+    "Grassmannian.Surfaces.penaltyMaximizers": "ba4bb917cd169f211c1f919b1bceba1501862e579c490a4eb91ee5e06b6ef426",
+    "Grassmannian.Surfaces.selectPrimeMark": "37ea20044463cc2dc43d233f9d8a9e1ba6f99361cf0fe7a5899f8fa53aad8a10",
+    "Grassmannian.Surfaces.uniformLengthConvergence": "4d5043ee6839b2485ecffdff9e0bd0f50c409d006dfc201774464eac7fc63f98",
+    "Grassmannian.Surfaces.zeroGerm": "2676081c19e0968eb62d0c84939e0afbfd48d7ed9ae44c68d386a57a2100ef36"
+  },
+  "optimized": {
+    "Grassmannian.Surfaces.Measures.kleinArea_kleinProj": "cb28dcb322a3eaf06c6395759a7b55e693635ebe26d64e61cb04b1028633f518",
+    "Grassmannian.Surfaces.analyticRigidity": "2a4f7f03b6f51c9c6d09a50fc1bc6b21e46fbf3c4b04d84e2c6720d965be7616",
+    "Grassmannian.Surfaces.conjugateMember": "47948a18b7faa3bc56494ccd9e3182bf15a9f9ab36a43d8d97c4200724086e57",
+    "Grassmannian.Surfaces.continuation": "66d9d96c1a3678a947eabf01aa7dc9f4846a26973ebe8bf5daa11ce6d75cf6c6",
+    "Grassmannian.Surfaces.extendTests": "c00a3c6d894021c8216d780e5e3e2a43839ebd7e6292b2972eb72fbba4020ec6",
+    "Grassmannian.Surfaces.fixedCurveCurrentSequence": "c1f602faaa2cf6ac04dcc3406a251acf5070214c7c9cbcda633e79ba4f6f2e87",
+    "Grassmannian.Surfaces.orientationCoverIntersection": "fd1ae9e2018341a2b31c9ed1dff19a4fc22ae9581d784d9fc1f441dadce49933",
+    "Grassmannian.Surfaces.penaltyMaximizers": "ba4bb917cd169f211c1f919b1bceba1501862e579c490a4eb91ee5e06b6ef426",
+    "Grassmannian.Surfaces.selectPrimeMark": "37ea20044463cc2dc43d233f9d8a9e1ba6f99361cf0fe7a5899f8fa53aad8a10",
+    "Grassmannian.Surfaces.uniformLengthConvergence": "4d5043ee6839b2485ecffdff9e0bd0f50c409d006dfc201774464eac7fc63f98",
+    "Grassmannian.Surfaces.zeroGerm": "2676081c19e0968eb62d0c84939e0afbfd48d7ed9ae44c68d386a57a2100ef36"
+  }
+}

@@ -1,0 +1,184 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.05in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{133A49}
+\definecolor{accent}{HTML}{08685F}
+\usepackage[colorlinks,linkcolor=accent,pdftitle={Shorter routes to rigidity and selection}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Grassmannian equidistribution}
+\fancyhead[R]{\small\color{ink}Proposed revisions}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{2pt}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+{\color{accent}\small\bfseries RESEARCH NOTE \quad / \quad 15 DECEMBER 2026\par}
+\vspace{6pt}
+{\color{ink}\LARGE\bfseries Shorter routes to rigidity and selection\par}
+\vspace{5pt}
+{\large Proposed proofs for the surface equidistribution manuscript\par}
+\vspace{8pt}\hrule\vspace{8pt}
+\noindent
+Two reductions change the hypotheses actually used by the four main
+proofs. A single supported direction at an analytic metric supplies
+the nearby periodic mark. One-sided angular moments then propagate a
+constant patch by rotations and the geodesic flow. Thus one can omit
+both general singular support and general unique continuation from
+this route to generic rigidity. The main results remain conditional
+on the seven inputs specified in Section~\ref{sec:cost}.
+
+\smallskip
+\noindent
+The current manuscript already treats smooth support by Jacobi
+transport and angular uniqueness by a Cauchy transform. The first
+reduction is optional if the full smooth support result is wanted.
+The second gives an elementary replacement for the angular argument.
+The numbering of the results below follows the manuscript.
+\begingroup
+\setcounter{tocdepth}{1}
+\tableofcontents
+\endgroup
+\section{Finding a periodic mark and a constant patch}
+\input{rigidity.tex}
+\section{Continuation by angular moments}
+\input{arc.tex}
+\input{bridge.tex}
+\input{propagate.tex}
+
+\paragraph{A weaker starting hypothesis.}
+Even if the given functional is only specified by convergence of
+the positive partial sums on smooth tests, the propagation step still
+applies to an admissible probability on the analytic surface.
+Construct the invariant distribution from the same probability by
+the positive-part theorem. The two limits coincide on each smooth
+test by uniqueness of limits in $\mathbb C$. In particular the patch
+identity transfers to the invariant distribution. Propagation and
+the preceding recovery argument give $c=0$, $\mu=m$ and vanishing
+of the original functional on all smooth tests. This gives the
+comparison lemma \texttt{continuation\_of\_limits}.
+
+\section{Projected averages and one periodic hit}
+Write $a_j$ for marked periodic orbits, $T_j>0$ for their periods and
+$\nu_j$ for the projection of the symmetrized orbit probability.
+Given normalized base area $\sigma$, suppose the length-weighted
+averages converge to $\sigma$ on smooth real tests. Set
+\[
+  \eta_n=\frac{\sum_{j=0}^n T_j\nu_j}{\sum_{j=0}^n T_j}.
+\]
+Reversal fixes the projection. Consequently $\eta_n(f)$ equals the
+sum of the unnormalized integrals along the projected orbits divided
+by total period. For a continuous $f$ choose a smooth $h$ with
+$\|f-h\|_\infty<\varepsilon/3$ by smooth approximation on a compact
+manifold. Since both laws are probabilities,
+\[
+ |\eta_n(f)-\sigma(f)|\le 2\|f-h\|_\infty+|\eta_n(h)-\sigma(h)|
+ <\varepsilon
+\]
+for large $n$. The same sequence works for all continuous tests.
+The proof of \texttt{extendTests} now needs a single probability
+estimate in place of bounds for individual period integrals.
+
+The corresponding cumulative laws before projection have a weak
+cluster point by compactness. Every such law is invariant under
+flow and reversal, and testing proves that its projection is
+$\sigma$. If a cluster point supports a point of an open invariant,
+reversal-invariant set, some $a_j$ belongs to that set. Indeed, in
+the contrary case all laws are supported on its closed complement,
+and the same follows for the limit. Applied to conjugate directions
+under the smooth support conclusion, this proves
+\texttt{conjugateMember} directly. It leaves the stronger uniform
+length-fraction theorem intact. In the density proof one uses the
+open support test of Section~1 instead.
+
+\section{A centered formula for Klein triangle area}
+Let $[u,v]=\operatorname{Im}(\bar u v)$ and write
+$A(x,y,z)=[y-x,z-x]$. The direct coordinate proof expanded two
+components of each vertex and cleared a common denominator.
+Instead take $|a|<1$ and $|x|\le1$, and put
+\[
+ k=1-|a|^2,\qquad D(x)=1+|a|^2-2\operatorname{Re}(\bar a x),
+ \qquad P(x)=\frac{x-2a+a^2\bar x}{D(x)} .
+\]
+The denominator is at least $(1-|a|)^2>0$. Multiplication by $D(x)$
+and cancellation of $a^2\bar x$ give
+\[
+ P(x)+a=\frac{k(x-a)}{D(x)},\qquad
+ D(w+a)=k-2\operatorname{Re}(\bar a w).
+\]
+More generally let $d(w)=k+\lambda(w)$ for a real linear functional
+$\lambda$ on the plane and set $F(w)=kw/d(w)$ at nonzero denominators.
+By the cyclic identity $A(x,y,z)=\sum_{\rm cyc}[x,y]$,
+\[
+ d(x)d(y)d(z)A(Fx,Fy,Fz)
+  = k^2\sum_{\rm cyc}d(z)[x,y] = k^3 A(x,y,z).
+\]
+Indeed $\sum_{\rm cyc}\lambda(z)[x,y]$ is an alternating trilinear
+form on a plane and hence vanishes. Applying this formula to the
+translated vertices proves
+\[
+ A(Px,Py,Pz)=\frac{k^3}{D(x)D(y)D(z)}A(x,y,z).
+\]
+The multiplier is positive. This proves the needed orientation
+statement, including the degenerate case by equality. The Lean proof
+\texttt{kleinArea\_kleinProj} uses this affine denominator identity.
+The determinant argument extends in dimension $n$ by using homogeneous
+columns $(w,1)$ and the linear map $(w,t)\mapsto(kw,\lambda(w)+kt)$.
+Its determinant is $k^{n+1}$. Dividing the transformed columns by
+their last entries gives the same simplex formula with exponent
+$n+1$ and one denominator per vertex. Only the planar case was
+checked in Lean.
+
+\input{currents.tex}
+\clearpage
+\section{Scope and measured costs}\label{sec:cost}
+The reference is the canonical Lean library at \texttt{3499e9c5}.
+The first alternative \texttt{51b3f235} incorporates the new support
+and selection argument, local homoclinic separation, Rolle's theorem
+and the changes to projected averages, lengths and currents. The second
+alternative \texttt{8ceee42a} adds angular propagation.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Quantity & Reference & First & Second\\
+\midrule
+Open inputs in the four proofs & 9 & 8 & 7\\
+Local declarations in their union & 5,680 & 5,589 & 5,604\\
+Local theorem objects in their union & 14,462,243 & 13,817,862 & 13,748,691\\
+\midrule
+Closure of \texttt{denseRigidity} & 6,925,368 & 6,446,869 & 6,377,698\\
+Closure of \texttt{analyticRigidity} & 4,052,013 & 3,573,927 & 3,531,711\\
+Closure of \texttt{zeroGerm} & 29,862 & 4,077 & 4,077\\
+Closure of the Klein area identity & 112,249 & 17,345 & 17,345\\
+Closure of \texttt{conjugateMember} & 2,111,624 & 2,109,024 & 2,109,024\\
+Closure of \texttt{extendTests} & 25,794 & 27,823 & 27,823\\
+\midrule
+Uniform length module & 27,241 & 13,958 & 13,958\\
+Penalty maximizers module & 28,164 & 20,299 & 20,299\\
+Simultaneous moments module & 34,918 & 19,503 & 19,503\\
+Fixed curve sequence module & 143,690 & 132,204 & 132,204\\
+Orientation cover intersection module & 219,866 & 219,853 & 219,853\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Closure and module rows count expression objects in local theorem
+bodies. Closure rows include shared dependencies and cannot be added.
+Module rows count even independent proofs. For example, the projected
+test module shrinks from 14,610 to 8,659 objects but uses more
+shared infrastructure. The angular argument removes one input at a
+cost of fifteen additional reachable declarations relative to the first
+alternative. The original conditional smooth and continuation results
+remain available separately.
+
+The second alternative uses Li--Staffa base equidistribution, generic
+jets and transversality, homoclinic existence, the stable graph theorem,
+analytic modeling and approximation, and Bonahon's current theorem.
+The conditional diffuse-kernel argument in Section~5 has no credit in
+these reductions. The other changes to lengths and orientation covers
+preserve the hypotheses on currents. The compactness and determinant
+arguments can be used independently of the changes to rigidity.
+\end{document}

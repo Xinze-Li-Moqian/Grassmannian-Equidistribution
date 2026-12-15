@@ -1,0 +1,49 @@
+\subsection{One-sided circle uniqueness by a rational multiplier}
+
+Write $z=e^{-it}$ on the circle, and let $I$ denote integration
+against $dt/(2\pi)$. Suppose a continuous complex function $T$
+vanishes near $t=0$ and
+\[
+ I(z^k T)=0\qquad(k=1,2,\ldots).
+\]
+Then $T=0$. The argument below also handles a nonzero constant term
+in the proposed Fourier expansion.
+
+\begin{proof}
+Suppose $T$ has nonempty support $K$. Since $K$ is compact and
+misses $z=1$, choose
+\[
+ \max\{0,\max_K \operatorname{Re} z\}<a<b<1,
+ \qquad q(z)=\frac{1-az}{1-bz}.
+\]
+This multiplier is continuous on the entire circle. On $K$ it is a
+strict contraction in modulus, since
+\[
+ |1-bz|^2-|1-az|^2=(b-a)(a+b-2\operatorname{Re} z)>0.
+\]
+
+Consider any continuous $w$ supported in $K$ with
+$I(z^k w)=0$ for all $k\geq1$. Write $d_k=I(z^k wq)$ for $k\geq0$.
+The identity $q=1+bzq-az$ gives
+\[
+ d_k=I(z^k w)+b d_{k+1}.
+\]
+For $k\geq1$ iteration yields $d_k=b^n d_{k+n}$, which tends
+to zero since $|d_{k+n}|\leq I(|wq|)$ and $b<1$.
+Thus $wq$ has the same vanishing positive moments as $w$,
+and $d_0=I(w)$. Iterating multiplication by $q$ now gives
+$I(w)=I(wq^n)\to0$ by dominated convergence, with majorant $|w|$.
+
+Apply this implication first to $T$ and then successively to
+$z^{-j}T$ for $j=1,2,\ldots$. At step $j$, the required moments
+have exponents $k-j>-j$, all settled at earlier steps or given
+initially. This proves that every Fourier coefficient vanishes.
+The Fourier series with these coefficients is absolutely summable,
+so Fourier inversion for continuous functions gives $T=0$.
+\end{proof}
+
+The Lean theorem \texttt{arc\_unique} uses this recurrence.
+The manuscript uses a Cauchy transform on the complement of the
+support of a circle distribution. By rotating the test function
+first, one works with a continuous scalar function and can avoid
+both a moving pole and estimates for derivatives of angular cutoffs.

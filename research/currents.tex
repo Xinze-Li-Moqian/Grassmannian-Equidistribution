@@ -1,0 +1,171 @@
+\section{Conformal selection and intersection of currents}
+
+\subsection{A multiplicative estimate for varying lengths}
+
+Let $X$ be a compact metric space and suppose $F_n:X\to\mathbb R$
+converges pointwise to $L$. Suppose that for all $a,t\in X$ and all $n$,
+with one constant $C\geq 0$,
+\[
+ e^{-C d(t,a)}F_n(a)\leq F_n(t)\leq e^{C d(t,a)}F_n(a).
+\]
+Then each $F_n$ and $L$ is continuous and convergence is uniform.
+In particular the limit may vanish. The same proof works for a compact
+subset of a pseudometric space.
+
+\begin{proof}
+Pass to the pointwise limit in both inequalities with $a,t$ fixed.
+The resulting inequalities for $L$, like the original ones for $F_n$,
+imply continuity by squeezing as $t\to a$. Now as $n\to\infty$ and
+$t\to a$ simultaneously, the lower and upper bounds for $F_n(t)$
+both tend to $L(a)$. Thus $F_n(t)-L(t)$ tends to zero in this joint
+limit. For a fixed $\varepsilon>0$ each $a$ therefore has a relative
+neighborhood on which $|F_n-L|<\varepsilon$ for all sufficiently large
+$n$. Take the largest of the finitely many thresholds from a finite
+subcover.
+\end{proof}
+
+For Proposition~6.2 take $M$ a closed connected surface of negative
+Euler characteristic, $g$ in the smooth interior of the metrics
+without conjugate points, and $f_1,\ldots,f_m$ smooth real base tests.
+Choose a closed ball $B$ about zero in $\mathbb R^m$ of positive radius
+so that $g_t=e^{2t\cdot f}g$ stays in that interior.
+Write $\ell_h(c)$ for minimum length in a nontrivial free homotopy
+class, including multiplicity. Put $F_n(t)=w_n\ell_{g_t}(c_n)$, where
+$w_n>0$ and each $c_n$ is fixed as $t$ varies. Comparing the two
+minimizers as competitors gives the displayed inequalities on $B$ with
+$C=\sum_i\|f_i\|_\infty$. Indeed the arclength ratio is
+$e^{(t-a)\cdot f(x)}$, whose exponent has absolute value at most
+$C|t-a|$. Thus pointwise convergence of the weighted lengths suffices.
+The earlier formal proof first bounded the entire family from its values
+at zero and converted the logarithmic estimate to an additive Lipschitz
+bound by the mean value theorem. Neither estimate is needed here.
+
+\subsection{One compactness argument for conformal moments}
+
+For a finite Borel measure $\sigma$ on $M$ and continuous $b:M\to\mathbb R$
+put
+\[
+ E_b(t)=\int_M b(x)e^{t\cdot f(x)}\,d\sigma(x).
+\]
+Then $E_b$ is continuous and $\partial_i E_1=E_{f_i}$. Indeed the
+integrand is jointly continuous, hence uniformly continuous on any
+compact parameter ball times $M$. For fixed $t$ the derivative in $s$
+of $e^{t\cdot f(x)+sf_i(x)}$ is continuous on $[-1,1]\times M$.
+Its maximum absolute value dominates the difference quotients at zero
+by the mean value theorem. This constant is integrable, so differentiation
+under the integral gives the identity. The formal proof previously
+estimated a second-order Taylor remainder and proved continuity twice
+with different bounds.
+
+For $\sigma=dA_g$ assume $L\leq E_1$ on $B$ with equality at zero.
+Choose $t_n$ maximizing $F_n(t)-E_1(t)-|t|^2$ on $B$. Comparing with
+zero gives $|t_n|^2\leq 2\|F_n-L\|_{\infty,B}$, so the maximizing
+parameters tend to zero and are eventually interior. Using the
+marked-length variation formula there, for a minimizing $g_{t_n}$-orbit
+$\gamma_n$ in class $c_n$, yields
+\[
+ w_n\int_{\gamma_n} f_i\,ds_{g_{t_n}}
+   = E_{f_i}(t_n)+2(t_n)_i
+   \longrightarrow \int_M f_i\,dA_g.
+\]
+The main savings are in the formal proofs.
+The manuscript already uses a short subsequence argument for the
+maximizers.
+
+\subsection{One transversal for the orientation cover}
+
+Let $\Gamma$ be the deck group of a closed hyperbolic surface and
+$H$ an index-two subgroup. The action on ordered pairs of crossing
+unoriented lines is free, since a stabilizer fixes their intersection
+point. If $D$ is a Borel transversal for $\Gamma$ and $b\notin H$,
+then $D\sqcup bD$ is a Borel transversal for $H$. Indeed each
+$\Gamma$-orbit identifies with $\Gamma$ by choosing its unique point
+in $D$ as origin. The $H$-orbits correspond to the two right cosets
+$H$ and $Hb$, with representatives $1$ and $b$. For two
+$\Gamma$-invariant currents their product gives equal mass to $D$
+and $bD$, proving the factor of two in the lifted pairing. The same
+construction thus supplies the domain for upstairs continuity and the
+doubling identity. The former formalization proved the transversal
+property separately in these two applications.
+
+\subsection{A conditional reduction of the Bonahon input}
+
+The geometric argument below is a proposal for the manuscript.
+It uses the density of weighted individual closed curves. It bypasses
+the general continuity theorem for intersection in the applications
+under consideration. The geometric construction and its identification
+with the Lean definition of intersection remain unformalized.
+
+Let $\mathcal L$ be the space of unoriented hyperbolic lines in the disk,
+equivalently unordered pairs of distinct ideal endpoints. Currents
+are $\Gamma$-invariant Radon measures on $\mathcal L$, with vague
+convergence. Let $D$ be a Borel fundamental set for the diagonal action
+on ordered crossing pairs. Define $i(\alpha,\beta)=(\alpha\otimes\beta)(D)$.
+For the free, properly discontinuous, cocompact deck action on the disk
+choose $\rho\geq0$ continuous with compact support and
+$\sum_{\delta\in\Gamma}\rho(\delta x)=1$. To construct it, choose a
+nonnegative compactly supported continuous function positive on a compact
+set meeting every orbit. Divide it by the sum of its translates, which is
+positive, locally finite and invariant. Set
+\[
+ K(l,m)=
+ \begin{cases}
+   \rho(l\cap m),& l,m\text{ cross transversely},\\
+   0,&\text{otherwise}.
+ \end{cases}
+\]
+The set $A$ of lines meeting $\operatorname{supp}\rho$ is compact,
+as the continuous image of the unit tangent bundle over that compact
+set. Thus $K$ is bounded and supported in $A\times A$. It is Borel
+and continuous away from $l=m$. At a transverse crossing this follows
+from continuous dependence of the intersection point. At a pair of
+distinct disjoint lines, any converging sequence of pairs with nonzero
+kernel values would have intersection points in a fixed compact set.
+A subsequential limit would lie on both lines, a contradiction.
+This includes pairs sharing one ideal endpoint.
+
+Since the translates of $D$ partition the crossing pairs, invariance
+and nonnegative summation give
+\[
+ \int K\,d(\alpha\otimes\beta)
+   =\int_D\sum_{\delta\in\Gamma}K(\delta l,\delta m)\,d(\alpha\otimes\beta)
+   =i(\alpha,\beta).
+\]
+If $\beta$ gives zero mass to every singleton, then
+$l\mapsto\int K(l,m)\,d\beta(m)$ belongs to $C_c(\mathcal L)$.
+Indeed the only exceptional $m$ at a fixed $l$ is $m=l$, and
+$\|\rho\|_\infty\mathbf 1_A$ is an integrable majorant. Consequently
+$i(\alpha_n,\beta)\to i(\alpha,\beta)$ whenever $\alpha_n\to\alpha$
+vaguely.
+
+For a metric $h$ without conjugate points assume the endpoint and
+transverse measure constructions of Section~5, including the fact
+that distinct intersecting lifted $h$-lines have disjoint ideal
+endpoint sets. The Liouville current $C_h$ is diffuse. For any fixed
+endpoint pair, at each lifted base point there are at most two oriented
+unit vectors producing the pair. The corresponding set has zero lifted
+Liouville measure by angular integration. In the decomposition into
+transverse measure times arclength this set is saturated, so restricting
+the time coordinate to a unit interval gives zero transverse mass.
+Pushing forward by endpoints proves the assertion. The fixed-current
+argument applies to every comparison $C_h$ and therefore to every
+length limit needed for the conformal family.
+
+The manuscript also uses $i(\alpha_n,\alpha_n)$ for
+$\alpha_n=w_nc_n\to C_g$. Here $\alpha_n\otimes\alpha_n$ converges
+vaguely to $C_g\otimes C_g$. To see this, fix a continuous compactly
+supported test, choose a compactly supported continuous cutoff equal
+to one on both projections of its support, and approximate on the
+product of the cutoff supports by finite sums of product tests using
+Stone--Weierstrass. Multiplying both factors by the cutoff gives
+compactly supported approximants, with uniformly bounded integration
+errors tending to zero because the masses on the compact support are
+uniformly bounded by vague convergence. The diagonal is null for
+$C_g\otimes C_g$ by Fubini. Multiplying the product measures by a
+compactly supported continuous cutoff equal to one on $A\times A$
+now gives weak convergence of finite measures. The bounded,
+almost-everywhere continuous test form of the Portmanteau theorem
+applied to $K$ yields
+$i(\alpha_n,\alpha_n)\to i(C_g,C_g)$.
+The Lean proof instead estimates intersections directly for the limit
+measure. Neither route here supplies periodic approximation of a current.

@@ -1,0 +1,328 @@
+\subsection{Support at one analytic metric}
+
+Let $M$ be a closed connected smooth surface. Write $S_g$ for its unit
+tangent bundle, $\pi$ for projection, $\varphi_t$ for geodesic flow,
+$K_g$ for Gaussian curvature and $m_g$ for Liouville probability.
+An admissible probability on $S_g$ is invariant under the flow and
+velocity reversal and projects to normalized area. Write $C_g$ for
+the directions whose complete geodesics contain a conjugate pair.
+We use the index criterion, according to which $z\in C_g$ precisely
+when some real $b\in C^\infty_c(\mathbb R)$ satisfies
+\[
+ I_{g,z}(b)=\int_{\mathbb R}
+       \left((b')^2-K_g(\pi\varphi_t z)b^2\right)\,dt<0.
+\]
+In particular $C_g$ is open and invariant under flow and reversal.
+
+The original Lean proof of smooth support used an external estimate
+on the singular support of first integrals. For Proposition~4.4
+it suffices to prove the assertion at analytic metrics, where the
+regularity result already used in Proposition~4.2 applies.
+
+\paragraph{Analytic support assertion.}
+Suppose $M$ and $g$ are real analytic. Every admissible probability
+$\mu$ satisfies $C_g\subset\operatorname{supp}\mu$.
+
+\begin{proof}
+First choose an orientation if $M$ is orientable. In an angular
+frame disintegrate $\mu$ over normalized area, with conditional
+probabilities $\mu_x$. Let $u$ be the distribution with local
+positive angular expansion relative to $m_g$
+\[
+ \sum_{n\ge1}a_n(x)e^{in\theta},\qquad
+ a_n(x)=\int e^{-in\alpha}\,d\mu_x(\alpha).
+\]
+These coefficients have modulus at most one. The positive-mode
+identity for admissible laws gives $Xu=0$ weakly, where $X$ generates
+the geodesic flow. We use the analytic regularity conclusion of
+Lemma~4.1 for this series. At every direction with a negative index
+test it has a local analytic representative $F$ relative to $m_g$.
+The completion employed in the support argument is $v=m_g+2u$,
+by uniqueness of the limit of the paired partial sums on smooth
+tests. Its local representative is therefore $1+2F$.
+
+On $W=C_g\setminus\operatorname{supp}\mu$ these representatives
+agree on overlaps, since equality against smooth tests determines
+continuous functions for a smooth positive density. A partition
+of unity gives a smooth representative $G$ of $v$ throughout $W$.
+Flow invariance of $m_g$ and the weak equation give $XG=0$ there.
+
+Write $V=\partial_\theta$. In every angular box contained in $W$
+the conditional law misses the angular interval for almost every
+base point. On a smaller interval the kernel
+\[
+ 1+2\sum_{n\ge1}r^ne^{in(\theta-\alpha)}
+ =\frac{1+r e^{i(\theta-\alpha)}}{1-r e^{i(\theta-\alpha)}}
+ \longrightarrow i\cot\frac{\theta-\alpha}{2}
+\]
+converges uniformly together with its first angular derivative for
+$\alpha$ outside the original interval, as $r\uparrow1$. The
+regularized series converges to $v$ on tests by absolute summability
+of the paired terms, obtained by twice integrating by parts in the
+angle. Thus the integrated kernel limit represents $G$ almost
+everywhere on the smaller box. For almost every base point equality
+holds throughout the smaller interval by continuity in the angle,
+and differentiation gives
+\[
+ -V\operatorname{Im}G(x,\theta)
+ =\frac12\int\csc^2\frac{\theta-\alpha}{2}\,d\mu_x(\alpha)
+ \ge\frac12 .
+\]
+Continuity of the left side and full support of area give the
+inequality everywhere on $W$.
+
+If $z\in W$, its entire orbit lies in $W$ by invariance. Along that
+orbit put $w(t)=-(V\operatorname{Im}G)(\varphi_t z)$. Cotangent
+Jacobi transport gives $w''+K_g(\pi\varphi_t z)w=0$. Indeed, writing
+$H=[V,X]$, the surface frame identity $[X,H]=K_gV$ and $XG=0$
+give $X^2VG=-K_gVG$. Since $w\ge1/2$, expansion and integration
+by parts with compact support give
+\[
+ I_{g,z}(b)=\int_{\mathbb R}w^2\big((b/w)'\big)^2\,dt\ge0.
+\]
+This contradicts $z\in C_g$.
+
+For nonorientable $M$ take the connected orientation double cover
+with its analytic lifted metric. Lift $\mu$ by averaging equally
+over the two lifts of each direction. The flow and reversal map
+the two lifts bijectively to the corresponding new pair. The base
+projection is normalized area upstairs, since total area doubles
+and the covering is locally isometric. Thus the lifted law is
+admissible. Each lift of a conjugate direction has the same negative
+test. Applying the oriented assertion and projecting support points
+back proves the claim.
+\end{proof}
+
+\subsection{Two analytic approximations in the density argument}
+
+We explain the replacement for the selection step in
+Proposition~4.4. We use the existing analytic model and metric
+approximation results, generic base equidistribution and generic
+return jets with transverse intersections. We also use the existing
+hyperbolic approximation, homoclinic existence and persistence
+results, and analytic rigidity for a tested transverse homoclinic
+proved in Proposition~4.2. Under these hypotheses the singleton
+admissible locus is dense among smooth metrics with conjugate points.
+
+\begin{proof}
+Work on a fixed analytically embedded model smoothly diffeomorphic
+to $M$. Pullback is a homeomorphism on spaces of smooth metrics.
+The differential identifies geodesic flows and the curvature along
+corresponding orbits, so it preserves the index test. It also
+transports admissibility and Liouville probability. Hence we can
+transfer the density conclusion back to $M$.
+
+Let $D$ be any nonempty relatively open subset of the conjugate
+locus. Strict negativity of a fixed test persists under small
+$C^2$ changes of the metric and initial direction, by continuous
+dependence on the compact time support of the test. Thus $D$ is
+open in the smooth metric space. By analytic approximation choose
+an analytic $k\in D$. Fix a single $z\in C_k$ and a negative test
+$b$ there. Put $R_{kh}(v)=v/|v|_h$ for $v\in S_k$. There are
+an open $V\ni z$ and a neighborhood of $k$ in $D$ such that
+\[
+ I_{h,R_{kh}v}(b)<0\qquad(v\in V)
+\]
+throughout this neighborhood.
+
+Choose a continuous $0\le f\le1$ on $S_k$ with $f(z)=1$ vanishing
+outside $V$. Consider pairs $(h,\nu)$ with $\nu$ the pushforward
+under $R_{hk}$ of an admissible probability for $h$. They form a
+closed subset of the metric space times the weak space of
+probabilities on $S_k$. Indeed, the conjugated flow maps at each
+fixed time converge uniformly when metrics converge smoothly,
+reversal commutes with radial transport, and normalized area varies
+continuously. Testing these identities on continuous functions
+passes each of them to the limit. Intersect this graph with
+$\int f\,d\nu=0$ and project to the first factor. The projection
+is closed by compactness of probabilities on $S_k$. It misses
+$k$, since every admissible probability there supports $z$.
+Consequently for all sufficiently close $h$ each admissible law
+has a support point in $R_{kh}V$. This is the only support
+information required at the nearby metrics.
+
+By Baire's theorem choose such an $h$ satisfying simultaneously
+the residual base equidistribution and return jet and
+transversality conditions. Take a weak cluster point of the
+length-weighted cumulative symmetrized periodic orbit probabilities
+from base equidistribution. It is admissible by flow and reversal
+invariance and the prescribed base limit. Its support meets $C_h$
+by the preceding paragraph. Some periodic orbit therefore meets
+$C_h$, since otherwise every cumulative law would be carried by
+the closed complement, as would its cluster point. Flow and
+reversal invariance of $C_h$ give a negative test at the chosen
+mark of this orbit. The test may change at this step.
+
+Pass to the minimal period at this mark. The generic return
+dichotomy gives either a hyperbolic orbit already, or an elliptic
+one with nearby hyperbolic cycles for the same metric by the local
+cycle result. Negativity persists at a sufficiently close mark.
+The Kupka--Smale and homoclinic results now give a transverse
+homoclinic to a tested hyperbolic orbit on the oriented surface.
+In the nonorientable case use the lifting result for Kupka--Smale
+metrics and hyperbolic orbits on the connected orientation cover
+before applying homoclinic existence. The lifted period may double,
+and the index integral along the lifted orbit is unchanged.
+
+Existence of this marked configuration on the designated oriented
+surface is open by persistence. Apply analytic approximation a
+second time, in the intersection of this open locus with $D$.
+For the resulting analytic metric, Proposition~4.2 gives uniqueness
+on the oriented surface. If a cover was used, lift any admissible
+law equally to the two sheets as above and project the resulting
+Liouville probability back down. This proves uniqueness in $D$.
+\end{proof}
+
+The two approximations serve different purposes. The first supplies
+one common support point, the second permits analytic rigidity after
+the dynamical configuration has become open. There is no assertion
+that the residual sets contain an analytic metric. The Lean steps
+\texttt{analyticSupportInclusion}, \texttt{nearby\_support\_hit}
+and \texttt{selectSupportedMark} leave the independent smooth
+support theorem and its quantitative applications available.
+
+\paragraph{Uniform mass on nearby metrics.}
+There is a quantitative improvement for the fixed neighborhood $V$.
+There exist $\varepsilon>0$ and a neighborhood of $k$ such that
+\[
+ ((R_{hk})_*\mu)(V)\geq\varepsilon
+ \qquad\text{for every admissible $\mu$ of every $h$ in that neighborhood.}
+\]
+In fact, for any closed correspondence $C\subset X\times Y$ with
+$Y$ compact and any continuous $J:Y\to\mathbb R$ strictly positive
+on $C_k$, project
+\[
+ \{(h,t,y):(h,y)\in C,\ J(y)\leq t\}
+\]
+to $X\times\mathbb R$. This is a closed set missing $(k,0)$.
+Its complement contains a product neighborhood. Fix a positive
+$\varepsilon$ in the second factor. Throughout the first factor
+every $y\in C_h$ satisfies $J(y)>\varepsilon$. Take $C$ to be the
+transported admissible graph above and $J(\nu)=\int f\,d\nu$.
+Since $0\le f\le\mathbf 1_V$, this proves the claim. The constant
+can depend on $V$ and $k$. No rate for approach to the set of
+admissible laws is asserted. The Lean comparison lemma is
+\texttt{nearby\_uniform\_mass}.
+
+For the negative-test rectangle above this also bounds the
+asymptotic length fraction uniformly over nearby metrics.
+Fix any such $h$ and any base-equidistributed sequence there.
+Along a subsequence attaining the lower limit of its fractions,
+take a further weakly convergent subsequence of cumulative
+symmetrized orbit laws. Its limit is admissible. The limiting
+integral of $f\circ R_{hk}$ is at least $\varepsilon$ by the same
+proof. On every orbit this test is bounded by the indicator of
+$C_h$, since $R_{kh}V\subset C_h$. Flow and reversal invariance
+make that indicator's average exactly the length fraction.
+Thus the lower limit is at least $\varepsilon$. This last
+sequence consequence is a paper deduction from the verified mass
+bound. It applies near each analytic metric with a conjugate pair.
+
+\subsection{Homoclinic separation using only a germ}
+
+Let $M$ be closed, connected and oriented with analytic metric $g$.
+Let $p\in S_g$ have period $T>0$, hyperbolic return and a negative
+compact index test. Suppose its orbit $\Gamma$ has a transverse
+homoclinic point $q\notin\Gamma$. For any admissible $\mu$, the
+positive part $u$ above is represented by a constant on some open
+neighborhood of $p$.
+
+\begin{proof}
+Let $F$ represent $u$ analytically in an open patch $W$ around $p$,
+as furnished by the negative test. Weak invariance implies invariance
+on tests at every fixed time by differentiating transported tests.
+On $W\cap\varphi_{-t}W$ the functions $F$ and $F\circ\varphi_t$
+then represent the same distribution by Liouville invariance.
+Continuity and full support give
+\[
+ F(\varphi_t z)=F(z)\qquad(z,\varphi_t z\in W).
+\]
+The intermediate segment may leave $W$. If $z\in W$ approaches
+$\Gamma$ in backward time, then $F(z)=F(p)$. Indeed, for any open
+neighborhood $A\subset W$ of $p$, its saturation
+$\bigcup_s\varphi_s A$ is an open neighborhood of $\Gamma$.
+The orbit of $z$ meets this saturation, hence meets $A$. Use the
+endpoint identity and continuity at $p$.
+
+Take an analytic transverse section $\sigma$ with $\sigma(0)=p$
+and local return $P$ near time $T$. Write
+\[
+ E_r=\{y:\ |P^ny|\le r\text{ for every }n\ge0,\quad P^ny\to0\}.
+\]
+Use the analytic stable graph at the saddle and straighten it by
+subtracting its graph function from the second coordinate. In
+these fixed coordinates, for every sufficiently small $r>0$,
+$E_r$ agrees near zero with the horizontal axis. To see this, take
+$r$ small enough that the closed disk maps back into the original
+stable graph box. Any trapped orbit then belongs locally to the
+stable graph by its characterization there. Conversely the axis
+is locally invariant and the derivative of its return at zero has
+modulus less than one. On a sufficiently short interval the
+absolute value of the first coordinate contracts by a fixed
+factor less than one. Points of this interval within radius $r$
+belong to $E_r$. The neighborhood of agreement may depend on $r$.
+
+We spell out the separation needed at $q$. A forward stable branch
+germ $c$ has both of the following properties. For all sufficiently
+small $a$, the orbit of $c(a)$ approaches $\Gamma$ in forward time.
+Also, for every tube $U$ about $\Gamma$, some $L$ and neighborhood
+of $0$ in the parameter satisfy $\varphi_t c(a)\in U$ for every
+$t\ge L$ and every parameter in that neighborhood. Transversality
+supplies a germ $c$ continuous at $0$, with $c(0)=q$, whose nearby
+points approach $\Gamma$ in backward time, and which fails the
+forward branch condition. Indeed the separating differential
+annihilates derivatives of all differentiable forward branch germs
+at $q$ and has nonzero value on the chosen backward branch
+derivative. From now on only continuity at zero and these dynamical
+properties of $c$ are used.
+
+In a flow box write $z=\varphi_{\ell(z)}\sigma(\rho z)$, with
+$|\ell(z)|<1$. Shrink the section so the return times lie between
+$T/2$ and $2T$. For all sufficiently small $r$ and any fixed
+visit $\varphi_s q$ inside the box, the projections
+$\rho(\varphi_s c(a))$ must escape $E_r$ for parameters arbitrarily
+close to zero. Otherwise all nearby projections would be trapped.
+Convergence at returns implies convergence to $\Gamma$ in continuous
+time by continuity on the compact time interval $[0,2T]$.
+This rules out failure of the first branch property. If the second
+fails, fix a witnessing tube $U$ and choose $r$ small enough that
+all segments of length $2T$ from the disk of radius $r$ lie in
+$U$. Trapping then puts every nearby trajectory inside $U$ for
+all times $t\ge s+1$, since the clock shift has modulus less than
+one. This also gives a contradiction. The choice of $r$ is
+independent of $s$.
+
+Fix such an $r$ small enough for the axis characterization. The
+orbit of $q$ approaches $\Gamma$ in forward time and has visits
+arbitrarily near $p$ at arbitrarily late times. For example, a
+sequence of times tending to infinity has a subsequence converging
+in phase space to a point of $\Gamma$, and a fixed time shift
+moves that limit to $p$. The projections of sufficiently late
+visits near $p$ lie in $E_r$. Indeed, the section meets $\Gamma$
+locally only at zero. Shrink $r$ if needed so that $P$ maps the
+closed disk into this section neighborhood. The compact set
+$\sigma(P(\overline B_r)\setminus B_r)$ is disjoint from $\Gamma$. Late visits avoid it, so
+induction keeps every return inside the disk. The return times
+sum to infinity, and the same compact separation away from zero
+shows convergence to zero. No projection can equal zero since
+$q\notin\Gamma$.
+
+We therefore obtain nonzero axis marks $(x_j,0)\to0$. At each
+sufficiently close mark, continuity of projection and the escape
+property give off-axis projected points tending to that mark.
+Each comes from a time shift of a backward-asymptotic point of
+$c$. Hence the analytic function
+\[
+ H(y)=F(\sigma(y))-F(p)
+\]
+vanishes at those off-axis points. The following Rolle argument
+shows that $H$ vanishes near zero. The endpoint identity then
+makes $F$ constant on an open flow box around $p$.
+\end{proof}
+
+The Lean proof \texttt{homoclinic\_zero\_germ} bypasses construction
+of differentiable crossing arcs in the section. It uses the same
+straightened chart at every sufficiently small trapping radius
+and never needs a global analytic extension of $F$.
+
+\input{rolle.tex}

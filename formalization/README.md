@@ -2,13 +2,13 @@
 
 The Lean library for [the manuscript](../overleaf/main.tex) on geodesic flows on closed connected surfaces. It has one Lake target and one root namespace. Import `Grassmannian.Paper.Main` for the four principal results, or `Grassmannian` to include the independent results and examples.
 
-**All four main results remain conditional.** Their statements can be imported independently of the nine [open inputs](Grassmannian/External/). Each row counts distinct admitted theorems reached from the proof.
+**All four main results remain conditional.** The four proofs together reach seven of the nine [open inputs](Grassmannian/External/). Their statements are independent of all nine. The [research report](../research/PROOF_OPTIMIZATION.md) compares the alternatives. Each row counts distinct admitted theorems reached from the proof.
 
 | Result | Statement | Proof in namespace `Grassmannian` | Inputs |
 |---|---|---|---:|
-| 1.1 · Equidistribution | [Target11](Grassmannian/Paper/Definitions/Theorem_1_1.lean) | [theorem11](Grassmannian/Paper/Theorem_1_1/Proof.lean) | 9 |
-| 1.2 · Smooth closing | [Target12](Grassmannian/Paper/Definitions/Theorem_1_2.lean) | [corollary12](Grassmannian/Paper/Theorem_1_2/Proof.lean) | 9 |
-| 1.3 · Generic rigidity | [Target13](Grassmannian/Paper/Definitions/Theorem_1_3.lean) | [theorem13](Grassmannian/Paper/Theorem_1_3/Proof.lean) | 8 |
+| 1.1 · Equidistribution | [Target11](Grassmannian/Paper/Definitions/Theorem_1_1.lean) | [theorem11](Grassmannian/Paper/Theorem_1_1/Proof.lean) | 7 |
+| 1.2 · Smooth closing | [Target12](Grassmannian/Paper/Definitions/Theorem_1_2.lean) | [corollary12](Grassmannian/Paper/Theorem_1_2/Proof.lean) | 7 |
+| 1.3 · Generic rigidity | [Target13](Grassmannian/Paper/Definitions/Theorem_1_3.lean) | [theorem13](Grassmannian/Paper/Theorem_1_3/Proof.lean) | 6 |
 | 1.4 · Individual equidistribution | [Target14](Grassmannian/Paper/Definitions/Theorem_1_4.lean) | [theorem14](Grassmannian/Paper/Theorem_1_4/Proof.lean) | 1 |
 
 ## Read the proofs
@@ -39,7 +39,7 @@ The common objects used in both the targets and the external statements live wit
 | | Lemma 6.1 | [Uniqueness](Grassmannian/Paper/Theorem_1_4/Lemma_6_1/Orbit.lean), [weak persistence](Grassmannian/Paper/Theorem_1_4/Lemma_6_1/Proof.lean) and [marked-length variation](Grassmannian/Paper/Theorem_1_4/Lemma_6_1/MarkedLength.lean) |
 | | Proposition 6.2 | [Diagonal limit](Grassmannian/Paper/Theorem_1_4/Proposition_6_2/DiagonalMeasureLimit.lean) and [selection for nearby metrics](Grassmannian/Paper/Theorem_1_4/Proposition_6_2/Proof.lean) |
 
-A numbered directory identifies the mathematical role of its files. Lean sometimes proves the result by a different route. For example, 3.1 still uses [singular support](Grassmannian/External/SingularSupport.lean). The [three-time identity](Grassmannian/Geometry/Jacobi/ThreeTimes.lean) and [weak obstruction](Grassmannian/Geometry/Jacobi/Transport.lean) are available independently.
+A numbered directory identifies the mathematical role of its files. Lean sometimes proves the result by a different route. For the four principal proofs the [analytic support lemma](Grassmannian/Paper/Theorem_1_3/Lemma_3_1/AnalyticSupport.lean) and [nearby selection](Grassmannian/Paper/Theorem_1_3/Proposition_4_4/GenericMetrics/SupportedMark.lean) replace smooth support. The [angular moment proof](Grassmannian/Analysis/Fourier/ArcMoments.lean) enables [global propagation](Grassmannian/Paper/Theorem_1_3/Proposition_4_2/Propagate.lean). The independent smooth version of 3.1 still uses [singular support](Grassmannian/External/SingularSupport.lean). The [three-time identity](Grassmannian/Geometry/Jacobi/ThreeTimes.lean) and [weak obstruction](Grassmannian/Geometry/Jacobi/Transport.lean) are available independently.
 
 ## Add a result
 

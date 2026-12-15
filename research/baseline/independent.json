@@ -1,0 +1,221 @@
+{
+  "nonlocalRowsOutsideLibrary": [
+    "ContDiffAt.implicitFunction.congr_simp",
+    "ContDiffAt.localInverse.congr_simp",
+    "CovariantDerivative.scalarCurvature.congr_simp",
+    "Homeomorph.neg.congr_simp",
+    "LinearMap.linearEquivOfInjective.congr_simp",
+    "MeasurableEquiv.addRight.congr_simp",
+    "MeasureTheory.Measure.addHaarScalarFactor.congr_simp",
+    "Orientation.areaForm'.congr_simp",
+    "TauCeti.eulerChar.congr_simp",
+    "basisOfOrthonormalOfCardEqFinrank.congr_simp"
+  ],
+  "Grassmannian.theorem11": {
+    "reachable": 125350,
+    "project": 5657,
+    "depth": 363,
+    "proofObjects": 14377238,
+    "hyperedges": 11264,
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon",
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalHomoclinics",
+      "Grassmannian.Surfaces.externalLiStaffa",
+      "Grassmannian.Surfaces.externalSingularSupport",
+      "Grassmannian.Surfaces.externalStableGraph",
+      "Grassmannian.Surfaces.externalUniqueContinuation",
+      "Grassmannian.Surfaces.externalWhitneyApproximation",
+      "Grassmannian.Surfaces.externalWhitneyEmbedding"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "theorems": 4818,
+    "definitions": 795
+  },
+  "Grassmannian.corollary12": {
+    "reachable": 125456,
+    "project": 5680,
+    "depth": 364,
+    "proofObjects": 14462243,
+    "hyperedges": 11310,
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon",
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalHomoclinics",
+      "Grassmannian.Surfaces.externalLiStaffa",
+      "Grassmannian.Surfaces.externalSingularSupport",
+      "Grassmannian.Surfaces.externalStableGraph",
+      "Grassmannian.Surfaces.externalUniqueContinuation",
+      "Grassmannian.Surfaces.externalWhitneyApproximation",
+      "Grassmannian.Surfaces.externalWhitneyEmbedding"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "theorems": 4840,
+    "definitions": 796
+  },
+  "Grassmannian.theorem13": {
+    "reachable": 97012,
+    "project": 2734,
+    "depth": 353,
+    "proofObjects": 6997433,
+    "hyperedges": 5454,
+    "open": [
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalHomoclinics",
+      "Grassmannian.Surfaces.externalLiStaffa",
+      "Grassmannian.Surfaces.externalSingularSupport",
+      "Grassmannian.Surfaces.externalStableGraph",
+      "Grassmannian.Surfaces.externalUniqueContinuation",
+      "Grassmannian.Surfaces.externalWhitneyApproximation",
+      "Grassmannian.Surfaces.externalWhitneyEmbedding"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "theorems": 2367,
+    "definitions": 341
+  },
+  "Grassmannian.theorem14": {
+    "reachable": 119952,
+    "project": 3558,
+    "depth": 362,
+    "proofObjects": 8232539,
+    "hyperedges": 7078,
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "theorems": 2996,
+    "definitions": 540
+  },
+  "union": {
+    "reachable": 125456,
+    "project": 5680,
+    "depth": 364,
+    "proofObjects": 14462243,
+    "hyperedges": 11310,
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon",
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalHomoclinics",
+      "Grassmannian.Surfaces.externalLiStaffa",
+      "Grassmannian.Surfaces.externalSingularSupport",
+      "Grassmannian.Surfaces.externalStableGraph",
+      "Grassmannian.Surfaces.externalUniqueContinuation",
+      "Grassmannian.Surfaces.externalWhitneyApproximation",
+      "Grassmannian.Surfaces.externalWhitneyEmbedding"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "theorems": 4840,
+    "definitions": 796
+  },
+  "shared": {
+    "reachable": 91688,
+    "project": 652,
+    "depth": 340,
+    "proofObjects": 866508,
+    "hyperedges": 1302,
+    "open": [],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "theorems": 561,
+    "definitions": 87
+  },
+  "library": {
+    "reachable": 129553,
+    "project": 9123,
+    "depth": 364,
+    "proofObjects": 15227689,
+    "hyperedges": 18195,
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon",
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalHomoclinics",
+      "Grassmannian.Surfaces.externalLiStaffa",
+      "Grassmannian.Surfaces.externalSingularSupport",
+      "Grassmannian.Surfaces.externalStableGraph",
+      "Grassmannian.Surfaces.externalUniqueContinuation",
+      "Grassmannian.Surfaces.externalWhitneyApproximation",
+      "Grassmannian.Surfaces.externalWhitneyEmbedding"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "theorems": 6070,
+    "definitions": 2984
+  },
+  "files": 562,
+  "lines": 106827,
+  "bytes": 5727696,
+  "signatures": {
+    "Grassmannian.theorem11": "1aab86940301272f8a2cc1b364f0d549acc800cd231fb2681846cf541c324656",
+    "Grassmannian.corollary12": "1e03ecb6b1c7f0fd3fcff743b531c3c11b70ca81ae8b27759c00a61f8a9b1812",
+    "Grassmannian.theorem13": "ab4a3577518b6332397d319aaef2455ebe76f09f91264c55ad08f427dffa0530",
+    "Grassmannian.theorem14": "0e54c35e4988d1b44edc834ba4131a052f30757b792209bdd1ae83c751172122",
+    "Grassmannian.Target11": "8ce74e5f0745ad862888edb5b9771446c3b99283b9f268e4422f72070eb436fc",
+    "Grassmannian.Target12": "c46730da36c7b8d38889876d0305db009f218ad0da4d0147b290ccd7d94235bf",
+    "Grassmannian.Target13": "7a5e28579422d194105e31e1361532b5ea64c91d15bd67632d1be649aecd317c",
+    "Grassmannian.Target14": "b1d4694783b1454cd82cf2ada725c25b25a83037dba278d9151ac0163cbf90e5",
+    "Grassmannian.Surfaces.externalBonahon": "ffe73c61fa993874010c29a21ac3eb3071850abe54f0943c7d1f994f0360899d",
+    "Grassmannian.Surfaces.externalGenericJets": "ed6e12fba4e7824c417dbe63f3196e199d6f13cc0184afcbe3c7db4ebd736929",
+    "Grassmannian.Surfaces.externalHomoclinics": "a0c0023508889d45aeb481b4a9857379589974b0ccd707cc49b7f76e8ada8d88",
+    "Grassmannian.Surfaces.externalLiStaffa": "4cd0561130bbc39d20614b8890a9294289af545fefa23bfb8514aae89758ca6d",
+    "Grassmannian.Surfaces.externalSingularSupport": "b01d54eea64fef969d49b5027390f301ec9f9d0682aa5fe6bfdc3b399b3c00ad",
+    "Grassmannian.Surfaces.externalStableGraph": "3c1130d5574f3183673b45e4225f9966bce927902d5ac85c01ff2af2ffb50f6b",
+    "Grassmannian.Surfaces.externalUniqueContinuation": "0776606517fcec6914198d42000f5abe30dde4edd12b89a89483a792b19209b2",
+    "Grassmannian.Surfaces.externalWhitneyApproximation": "2f8017d3b8b773d07e0f3faf2d83e373c7030b64afa887a1359fda4dc60399c9",
+    "Grassmannian.Surfaces.externalWhitneyEmbedding": "35ed983fff7933f8735f421f2d8fdebfe5e52bca779e92a94ab8993aedca44cc"
+  },
+  "fixedSources": {
+    "Grassmannian/External/Bonahon.lean": "b238735008fb9ef1e1c5745ca057c57be32f8a3b55587a1a25b5921bf55bfd0d",
+    "Grassmannian/External/GenericJets.lean": "c775b3e812d4b520f2e480ea3d27499a57833935b220924facda44f7fddce0e1",
+    "Grassmannian/External/Homoclinics.lean": "fa4ebf19475526dfbdc4e808f8cdd7dee883277968e839f97a070ccfab84da59",
+    "Grassmannian/External/LiStaffa.lean": "146d9267727f166d417747c9b0652913a4366ea7b96b96def1224943c8b468a2",
+    "Grassmannian/External/SingularSupport.lean": "08de344ad20351e5c9876d56739e75cd755f989b7ec27411cd1116ec3f3dd09e",
+    "Grassmannian/External/StableGraph.lean": "48324245e46916b2f4d3aee442f4955c1db870784b265a990abebc2c02300a97",
+    "Grassmannian/External/UniqueContinuation.lean": "1786380c0313112785ac8380704708e73970322d90a552a58ca8d40de5273ab3",
+    "Grassmannian/External/WhitneyApproximation.lean": "1c9fbe97475fa6a3695a03e151277cecfc3fcc81ba22cf8a6d2a1fc9b4063e4c",
+    "Grassmannian/External/WhitneyEmbedding.lean": "1e67361b848be020ee06fd26ca136284610a05260eb15da1d81a5cf83de360c1",
+    "Grassmannian/Paper/Definitions/Cumulative.lean": "c10ab2f02243ae7df33b3feddf0af9a5cd64af9da6b84c1a34059e4647a20d21",
+    "Grassmannian/Paper/Definitions/Equidistribution.lean": "f2a29d5f1ac2b68e69233e6c2fcbde3d5d7170b11f9a3b9e19f502fe13c25791",
+    "Grassmannian/Paper/Definitions/ProjectedEquidistribution.lean": "a59cc3a4065797210f351567cac8de19ee60e4fb2730190947fe3992ccfaa35c",
+    "Grassmannian/Paper/Definitions/Theorem_1_1.lean": "8cf33ff36a39a8d1791951c0ea8aa5cb9c268df51e1db660a85b33fa7aeccdf1",
+    "Grassmannian/Paper/Definitions/Theorem_1_2.lean": "b7cb952aa04903ea80594e1f7ba4b10f0df303a5d994f49cc3f0585ef748ee52",
+    "Grassmannian/Paper/Definitions/Theorem_1_3.lean": "5a8a33d843d8ec2951e842be058990a70f822f6ebabdf48d27fce8b08fd261b2",
+    "Grassmannian/Paper/Definitions/Theorem_1_4.lean": "5b5b63832c68fe84e43684b2ff0c50f3cedba5c17faf1e1db0889bd8c5f06a44",
+    "lake-manifest.json": "9a37a76a7d6c0803bdc82772c36e1604793ab5b7d9442c5e0a2e29799f65689c",
+    "lakefile.toml": "75e980cbfa8ee43fb48d90507bb406dcefc26cb011253975cf16316bd80edd4a",
+    "lean-toolchain": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+    "tools/Statements.lean": "437818e1c591f48fee1da5ea0fb3d0e5dd4a2a5f7db7b78685cd3e4f5d47b18c"
+  }
+}

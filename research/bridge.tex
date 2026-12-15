@@ -1,0 +1,41 @@
+\subsection{Rotating a smooth test against the positive part}
+
+Work on an oriented closed Riemannian surface, with fiber rotation
+$R_t$ through $t\in\mathbb R/(2\pi\mathbb Z)$ on the unit tangent bundle.
+Write $m$ for Liouville probability and $\mu$ for the admissible
+probability under consideration. For a smooth complex test $f$ put
+\[
+ P_j f(z)=\int_0^{2\pi}e^{ijs} f(R_s z)\,\frac{ds}{2\pi},
+ \qquad
+ a_j=\int P_j f\,d\mu .
+\]
+Under the bilinear distribution pairing, the undoubled positive part
+$u$ satisfies $u(f)=\lim_{N\to\infty}\sum_{j=1}^N a_j$.
+The sign of the character in $P_j$ matters here.
+
+\begin{proof}[Rotation argument]
+The coefficients are absolutely summable for $j\geq 1$. Indeed two
+integrations by parts on the circle give
+$|a_j|\leq j^{-2}\|\partial_s^2(f\circ R_s)|_{s=0}\|_\infty$,
+uniformly in the initial vector before integration against $\mu$.
+The formal argument uses the existing unconditional Fourier expansion
+for distributions. Translation of the integration variable gives
+$P_j(f\circ R_t)=e^{-ijt}P_j f$. Each rotated test is smooth, so for any
+$c\in\mathbb C$ the scalar function
+\[
+ T(t)=u(f\circ R_t)-c\int f\,dm
+     =\sum_{j\geq1}a_j e^{-ijt}-c\int f\,dm
+\]
+is continuous by uniform convergence. For every integer $k\geq1$,
+termwise integration gives
+$\int_0^{2\pi}e^{-ikt}T(t)\,dt=0$, since both $k$ and every $k+j$
+are nonzero. Hence the one-sided circle uniqueness lemma implies
+that constancy of $u(f\circ R_t)$ at $c\int f\,dm$ for all $t$
+near zero extends to every rotation. Rotation invariance of $m$
+identifies this constant with $c\int f\circ R_t\,dm$.
+\end{proof}
+
+This argument applies to smooth tests on the entire bundle. It requires
+no restriction of a distribution to an individual fiber. The subsequent
+propagation step uses tests supported inside a patch where $u$ already
+has constant representative.

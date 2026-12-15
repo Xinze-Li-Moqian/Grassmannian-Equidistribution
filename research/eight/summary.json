@@ -1,0 +1,352 @@
+{
+  "files": 567,
+  "lines": 106313,
+  "library": {
+    "reachable": 129522,
+    "project": 9099,
+    "hyperedges": 18147,
+    "proofObjects": 15112852,
+    "depth": 364,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon",
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalHomoclinics",
+      "Grassmannian.Surfaces.externalLiStaffa",
+      "Grassmannian.Surfaces.externalSingularSupport",
+      "Grassmannian.Surfaces.externalStableGraph",
+      "Grassmannian.Surfaces.externalUniqueContinuation",
+      "Grassmannian.Surfaces.externalWhitneyApproximation",
+      "Grassmannian.Surfaces.externalWhitneyEmbedding"
+    ]
+  },
+  "Grassmannian.theorem11": {
+    "reachable": 125247,
+    "project": 5568,
+    "hyperedges": 11086,
+    "proofObjects": 13735291,
+    "depth": 363,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon",
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalHomoclinics",
+      "Grassmannian.Surfaces.externalLiStaffa",
+      "Grassmannian.Surfaces.externalStableGraph",
+      "Grassmannian.Surfaces.externalUniqueContinuation",
+      "Grassmannian.Surfaces.externalWhitneyApproximation",
+      "Grassmannian.Surfaces.externalWhitneyEmbedding"
+    ]
+  },
+  "Grassmannian.corollary12": {
+    "reachable": 125351,
+    "project": 5589,
+    "hyperedges": 11128,
+    "proofObjects": 13817862,
+    "depth": 364,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon",
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalHomoclinics",
+      "Grassmannian.Surfaces.externalLiStaffa",
+      "Grassmannian.Surfaces.externalStableGraph",
+      "Grassmannian.Surfaces.externalUniqueContinuation",
+      "Grassmannian.Surfaces.externalWhitneyApproximation",
+      "Grassmannian.Surfaces.externalWhitneyEmbedding"
+    ]
+  },
+  "Grassmannian.theorem13": {
+    "reachable": 96922,
+    "project": 2658,
+    "hyperedges": 5302,
+    "proofObjects": 6498534,
+    "depth": 348,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "open": [
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalHomoclinics",
+      "Grassmannian.Surfaces.externalLiStaffa",
+      "Grassmannian.Surfaces.externalStableGraph",
+      "Grassmannian.Surfaces.externalUniqueContinuation",
+      "Grassmannian.Surfaces.externalWhitneyApproximation",
+      "Grassmannian.Surfaces.externalWhitneyEmbedding"
+    ]
+  },
+  "Grassmannian.theorem14": {
+    "reachable": 119935,
+    "project": 3545,
+    "hyperedges": 7052,
+    "proofObjects": 8090337,
+    "depth": 362,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon"
+    ]
+  },
+  "union": {
+    "reachable": 125351,
+    "project": 5589,
+    "hyperedges": 11128,
+    "proofObjects": 13817862,
+    "depth": 364,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon",
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalHomoclinics",
+      "Grassmannian.Surfaces.externalLiStaffa",
+      "Grassmannian.Surfaces.externalStableGraph",
+      "Grassmannian.Surfaces.externalUniqueContinuation",
+      "Grassmannian.Surfaces.externalWhitneyApproximation",
+      "Grassmannian.Surfaces.externalWhitneyEmbedding"
+    ]
+  },
+  "Grassmannian.Surfaces.Dynamics.symplecticReturn": {
+    "reachable": 60760,
+    "project": 303,
+    "hyperedges": 602,
+    "proofObjects": 521655,
+    "depth": 313,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": []
+  },
+  "Grassmannian.smooth_dualMode": {
+    "reachable": 49196,
+    "project": 129,
+    "hyperedges": 257,
+    "proofObjects": 87260,
+    "depth": 272,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": []
+  },
+  "Grassmannian.hasSum_dualMode": {
+    "reachable": 53918,
+    "project": 174,
+    "hyperedges": 347,
+    "proofObjects": 221546,
+    "depth": 281,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": []
+  },
+  "Grassmannian.hasDerivAt_markedLength": {
+    "reachable": 63112,
+    "project": 255,
+    "hyperedges": 510,
+    "proofObjects": 364604,
+    "depth": 333,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": []
+  },
+  "Grassmannian.Fundamental.three_times": {
+    "reachable": 18199,
+    "project": 18,
+    "hyperedges": 35,
+    "proofObjects": 11659,
+    "depth": 213,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": []
+  },
+  "Grassmannian.Surfaces.indexCriterion": {
+    "reachable": 63550,
+    "project": 235,
+    "hyperedges": 470,
+    "proofObjects": 385866,
+    "depth": 342,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": []
+  },
+  "Grassmannian.Surfaces.cumulative_fraction": {
+    "reachable": 22202,
+    "project": 17,
+    "hyperedges": 34,
+    "proofObjects": 4491,
+    "depth": 209,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": []
+  },
+  "Grassmannian.Surfaces.torusCounterexample": {
+    "reachable": 80761,
+    "project": 178,
+    "hyperedges": 355,
+    "proofObjects": 124382,
+    "depth": 330,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": []
+  },
+  "Grassmannian.Surfaces.analyticSupportInclusion": {
+    "reachable": 79023,
+    "project": 1605,
+    "hyperedges": 3202,
+    "proofObjects": 3593818,
+    "depth": 345,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": []
+  },
+  "Grassmannian.Surfaces.nearby_support_hit": {
+    "reachable": 73454,
+    "project": 138,
+    "hyperedges": 275,
+    "proofObjects": 103103,
+    "depth": 310,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": []
+  },
+  "Grassmannian.Surfaces.zeroGerm_of_crossings": {
+    "reachable": 27235,
+    "project": 4,
+    "hyperedges": 8,
+    "proofObjects": 3898,
+    "depth": 214,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": []
+  },
+  "Grassmannian.Surfaces.homoclinic_zero_germ": {
+    "reachable": 28134,
+    "project": 57,
+    "hyperedges": 113,
+    "proofObjects": 45635,
+    "depth": 215,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": []
+  },
+  "Grassmannian.Surfaces.Measures.kleinArea_kleinProj": {
+    "reachable": 12046,
+    "project": 12,
+    "hyperedges": 24,
+    "proofObjects": 17345,
+    "depth": 151,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": []
+  },
+  "Grassmannian.Surfaces.supportInclusion": {
+    "reachable": 73758,
+    "project": 1130,
+    "hyperedges": 2256,
+    "proofObjects": 2085853,
+    "depth": 347,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "open": [
+      "Grassmannian.Surfaces.externalSingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.conjugate_fraction": {
+    "reachable": 74132,
+    "project": 1165,
+    "hyperedges": 2326,
+    "proofObjects": 2116686,
+    "depth": 349,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "open": [
+      "Grassmannian.Surfaces.externalSingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.conjugateMember": {
+    "reachable": 74134,
+    "project": 1164,
+    "hyperedges": 2324,
+    "proofObjects": 2109024,
+    "depth": 348,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "open": [
+      "Grassmannian.Surfaces.externalSingularSupport"
+    ]
+  }
+}

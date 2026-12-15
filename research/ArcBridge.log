@@ -1,0 +1,23 @@
+'Grassmannian.Surfaces.propagate_rotation_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+_private.Alt.ArcBridge.0.Grassmannian.Surfaces.series_on_arc._simp_1_1 24 11
+_private.Alt.ArcBridge.0.Grassmannian.Surfaces.termS 42 18
+Grassmannian.Surface.SmoothTest.turn_test 872 44
+_private.Alt.ArcBridge.0.Grassmannian.termΘ 39 16
+_private.Alt.ArcBridge.0.Grassmannian.Surfaces.series_on_arc._simp_1_5 42 17
+_private.Alt.ArcBridge.0.Grassmannian.Surfaces._aux_Alt_ArcBridge___unexpand_Bundle_RiemannianBundle_1 448 87
+_private.Alt.ArcBridge.0.Grassmannian._aux_Alt_ArcBridge___macroRules__private_Alt_ArcBridge_0_Grassmannian_termΘ_1 299 34
+_private.Alt.ArcBridge.0.Grassmannian.Surfaces.series_on_arc._proof_1_2 304 26
+_private.Alt.ArcBridge.0.Grassmannian.Surfaces.series_on_arc._proof_1_3 248 25
+Grassmannian.Surfaces.propagate_rotation_tests 4799 89
+_private.Alt.ArcBridge.0.Grassmannian.Surfaces._aux_Alt_ArcBridge___macroRules__private_Alt_ArcBridge_0_Grassmannian_Surfaces_termR_1 428 47
+_private.Alt.ArcBridge.0.Grassmannian.Surfaces.series_on_arc 2641 78
+_private.Alt.ArcBridge.0.Grassmannian.Surfaces.series_on_arc._simp_1_4 105 24
+_private.Alt.ArcBridge.0.Grassmannian.Surfaces.series_on_arc._simp_1_6 112 23
+_private.Alt.ArcBridge.0.Grassmannian.Surfaces._aux_Alt_ArcBridge___macroRules__private_Alt_ArcBridge_0_Grassmannian_Surfaces_termS_1 248 38
+_private.Alt.ArcBridge.0.Grassmannian._aux_Alt_ArcBridge___unexpand_AddCircle_1 288 47
+_private.Alt.ArcBridge.0.Grassmannian.term𝕙 39 16
+_private.Alt.ArcBridge.0.Grassmannian.Surfaces._aux_Alt_ArcBridge___unexpand_Grassmannian_Surfaces_UnitSphere_1 247 41
+_private.Alt.ArcBridge.0.Grassmannian._aux_Alt_ArcBridge___macroRules__private_Alt_ArcBridge_0_Grassmannian_term𝕙_1 313 35
+_private.Alt.ArcBridge.0.Grassmannian.Surfaces.series_on_arc._proof_1_7 386 34
+_private.Alt.ArcBridge.0.Grassmannian.Surfaces.termR 42 18
+ArcBridge objects 11966, depth 89
