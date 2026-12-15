@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-DyadicContraction
 kind: lemma
-status: statement-frozen
+status: sketched
 source: "Morse_Gromov_Theorem.thy, geodesic_projection_exp_contracting, local Main"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Projection]
-proof_inputs: []
+proof_inputs: [GE-X-morse-ProjectionBounds, GE-X-morse-Quasiconvex, GE-X-morse-QuasiconvexThickening, GE-X-morse-RadialContraction, GE-X-morse-SegmentMap, GE-X-morse-ThickProjection]
 owner: unassigned
 interface_version: 1
 difficulty: standard
