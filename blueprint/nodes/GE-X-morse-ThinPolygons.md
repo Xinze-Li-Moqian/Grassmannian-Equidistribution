@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.thinPolygons
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ThinPolygons
 lean_fingerprint: n1:00000000e5722b0f
+provider_target: GrassmannianYangyang.Library.Hyperbolic.thinPolygons
+provider_module: GrassmannianYangyang.Library.Hyperbolic.ThinPolygons
+layer: library
 ---
 
 # GE-X-morse-ThinPolygons: Thin triangles and quadrilaterals
@@ -39,27 +42,40 @@ Each side is a specified segment. The diagonal needed for the quadrilateral is a
 
 ## Proof
 
-Outline. Compare equal-distance points on the parts of two sides that precede the appropriate Gromov product. Use the triangle result twice across a chosen diagonal.
+Outline. First compare equal-distance points on the initial parts of two unit-speed geodesic segments issuing from a common vertex up to the Gromov product of their terminal endpoints, using two applications of `ProductBound`. Split a third side of a triangle at that Gromov product and reverse parametrizations on the second half to obtain an explicit witness within $4\delta$ of the other two sides. Finally, insert a diagonal supplied by `HasSegments` and apply the triangle witness lemma twice to obtain an explicit witness within $8\delta$ of the three remaining sides of a quadrilateral.
 
 ### Step 1: Compare the initial parts of two geodesics from the same vertex
 
-Justification: Let $x$ be the common initial vertex and $y,z$ the terminal vertices. For $0\le s\le (y,z)_x$, let $u,v$ be the points at parameter $s$ on the two given sides. The parameter condition and the product upper bounds ensure that both points exist. The segment identities give $(u,y)_x=(z,v)_x=s$. Apply the product inequality along the chain $u,y,z,v$ twice. Since all three successive products are at least $s$, we get $(u,v)_x\ge s-2\delta$. Expanding this product and using $d(x,u)=d(x,v)=s$ gives $d(u,v)\le4\delta$.
+Justification: Let $c_1, c_2 : \mathbb{R} \to X$ satisfy `SegmentMap` from $x$ to $y$ and from $x$ to $z$, respectively, and let $0 \le s \le (y, z)_x$. By `Metric.gromovProduct_le_dist_left` and `Metric.gromovProduct_le_dist_right`, $s$ lies in both $[0, d(x, y)]$ and $[0, d(x, z)]$. Let $u = c_1(s)$ and $v = c_2(s)$. The unit-speed identities give $d(x, u) = s$, $d(u, y) = d(x, y) - s$, $d(x, v) = s$, and $d(v, z) = d(x, z) - s$, whence $(u, y)_x = s$ and $(z, v)_x = s$ by `Metric.gromovProduct_eq`. Applying `ProductBound` at basepoint $x$ to $(y, z, v)$ yields $(y, v)_x \ge \min((y, z)_x, (z, v)_x) - \delta \ge s - \delta$. Applying `ProductBound` at basepoint $x$ to $(u, y, v)$ together with $0 \le \delta$ yields $(u, v)_x \ge \min((u, y)_x, (y, v)_x) - \delta \ge s - 2\delta$. Expanding $(u, v)_x = (s + s - d(u, v)) / 2$ gives $d(u, v) \le 4\delta$, matching *thin_triangles1* in [AFP Gromov_Hyperbolicity.thy](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Gromov_Hyperbolicity.thy#L248).
 
-### Step 2: Cover an entire third side
+### Step 2: Cover an entire third side with an explicit witness
 
-Justification: On a side from $x$ to $z$, let $w$ have parameter $s$. If $s\le(y,z)_x$, Step 1 bounds its distance to the side from $x$ to $y$. In the other case let $s'=d(x,z)-s$. The product identity $(y,z)_x+(x,y)_z=d(x,z)$ gives $s'\le(x,y)_z$. Reverse the two relevant segment parametrizations and apply Step 1 from $z$ to compare $w$ to the side from $z$ to $y$. Each witness yields the triangle distance bound to the prescribed union.
+Justification: Given `SegmentBetween` for $A$ from $x$ to $y$, $B$ from $y$ to $z$, and $C$ from $x$ to $z$, and a point $u = c_C(s) \in C$ with $s \in [0, d(x, z)]$, split on whether $s \le (y, z)_x$:
+- If $s \le (y, z)_x$, unpack $c_A$ witnessing $A$. Then $s \in [0, d(x, y)]$, so $v = c_A(s) \in A \subseteq A \cup B$, and Step 1 applied to $c_A$ and $c_C$ gives $d(u, v) \le 4\delta$.
+- If $s > (y, z)_x$, set $s' = d(x, z) - s \ge 0$. Expanding with `Metric.gromovProduct_eq` gives $(y, z)_x + (y, x)_z = d(x, z)$, so $s' \le (y, x)_z$. Reversing the parametrizations $c_B$ and $c_C$ via $r \mapsto c_B(d(y, z) - r)$ and $r \mapsto c_C(d(x, z) - r)$ gives unit-speed segment maps from $z$ to $y$ and from $z$ to $x$, with the reversed $c_C$ mapping $s'$ to $c_C(s) = u$. Since $s' \le (y, x)_z \le d(y, z)$, the point $v = c_B(d(y, z) - s')$ lies in $B \subseteq A \cup B$, and Step 1 from basepoint $z$ gives $d(u, v) \le 4\delta$.
+
+In either branch, `Metric.infDist_le_dist_of_mem` turns the witness $v \in A \cup B$ into `Metric.infDist` at $u$ to $A \cup B$ being at most $4\delta$, matching *thin_triangles* ([AFP Gromov_Hyperbolicity.thy](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Gromov_Hyperbolicity.thy#L283)).
 
 ### Step 3: Cut a quadrilateral along a diagonal
 
-Justification: For the chain $x,y,z,t$, use ambient geodesicity to choose a diagonal from $x$ to $z$. A point on $[x,t]$ is within $4\delta$ of the union of that diagonal and $[z,t]$ by Step 2, which supplies an actual witness. If the witness lies on $[z,t]$, it is already on the three-side union. Otherwise apply Step 2 to its position on the diagonal and obtain a witness on $[x,y]\cup[y,z]$ within another $4\delta$. The triangle inequality proves the $8\delta$ infimum bound. [AFP Gromov_Hyperbolicity.thy, thin_triangles and thin_quadrilaterals](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Gromov_Hyperbolicity.thy#L248).
+Justification: Given `SegmentBetween` for $A$ from $x$ to $y$, $B$ from $y$ to $z$, $C$ from $z$ to $t$, and $D$ from $x$ to $t$, and $u \in D$, use `HasSegments` at $(x, z)$ to choose a diagonal segment $E$ with `SegmentBetween` from $x$ to $z$. Applying the witness form of Step 2 to the triangle $(x, z, t)$ with sides $E, C, D$ yields $v \in E \cup C$ with $d(u, v) \le 4\delta$.
+- If $v \in C$, then $v \in A \cup B \cup C$ and $d(u, v) \le 4\delta \le 8\delta$ since $0 \le \delta$.
+- If $v \in E$, applying the witness form of Step 2 to the triangle $(x, y, z)$ with sides $A, B, E$ yields $w \in A \cup B \subseteq A \cup B \cup C$ with $d(v, w) \le 4\delta$, so $d(u, w) \le d(u, v) + d(v, w) \le 8\delta$ by `dist_triangle`.
+
+Applying `Metric.infDist_le_dist_of_mem` yields the $8\delta$ `Metric.infDist` bound for $A \cup B \cup C$, matching *thin_quadrilaterals* ([AFP Gromov_Hyperbolicity.thy](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Gromov_Hyperbolicity.thy#L474)).
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 220 Lean lines. Planned dependencies are [SegmentGeometry](GE-X-morse-SegmentGeometry.md), [FourPoint](GE-X-morse-FourPoint.md), [Geodesic](GE-X-morse-Geodesic.md).
+- Frozen statement: `GrassmannianYangyang.Hyperbolic.thinPolygons` in `GrassmannianYangyang.Frozen.Hyperbolic.ThinPolygons`.
+- Library provider: `GrassmannianYangyang.Library.Hyperbolic.thinPolygons` in `GrassmannianYangyang.Library.Hyperbolic.ThinPolygons` (layer `library`).
+- Exported library API: `GrassmannianYangyang.Library.Hyperbolic.dist_le_four_mul_of_segmentMap`, `GrassmannianYangyang.Library.Hyperbolic.exists_mem_union_dist_le_four_mul`, `GrassmannianYangyang.Library.Hyperbolic.infDist_union_le_four_mul`, `GrassmannianYangyang.Library.Hyperbolic.exists_mem_union_dist_le_eight_mul`, `GrassmannianYangyang.Library.Hyperbolic.infDist_union_le_eight_mul`, and `GrassmannianYangyang.Library.Hyperbolic.thinPolygons`.
+- Proof dependencies: uses the frozen statement inputs `GrassmannianYangyang.Hyperbolic.ProductBound`, `GrassmannianYangyang.Hyperbolic.SegmentBetween`, and `GrassmannianYangyang.Hyperbolic.HasSegments`, together with their underlying frozen definition `GrassmannianYangyang.Hyperbolic.SegmentMap` (`GE-X-morse-SegmentMap`, required in `proof_inputs` because unfolding `SegmentBetween` and `HasSegments` introduces `SegmentMap` in the proof term), and Mathlib's `Metric.gromovProduct_eq`, `Metric.gromovProduct_le_dist_left`, `Metric.gromovProduct_le_dist_right`, and `Metric.infDist_le_dist_of_mem`. (names-exception)
+- Upstream candidate: all exported component lemmas are general Gromov-hyperbolic metric-space lemmas reusable across hyperbolic geometry.
 
 ## Open issues
 
-- [note] The statement is frozen and the provider proof remains open.
+- [note] Unfolding `SegmentBetween` and `HasSegments` introduces the already-frozen definition `SegmentMap` (`GE-X-morse-SegmentMap`) into the proof term; `check_blueprint.py --lean` therefore requires `GE-X-morse-SegmentMap` in `proof_inputs` (owned by the coordinator). (names-exception)
+- [note] The earlier planned dependencies on `GE-X-morse-FourPoint` and `GE-X-morse-SegmentGeometry` are unnecessary: `ProductBound` supplies the Gromov-product inequality used by *thin_triangles1* directly, and retaining the explicit witness `v ∈ A ∪ B` in `exists_mem_union_dist_le_four_mul` proves *thin_quadrilaterals* directly without invoking compactness of segments to attain the infimum distance. (names-exception)
 
 ## Review log
 
