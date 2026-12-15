@@ -42,7 +42,17 @@ The earlier of two separated cells has width exactly C/λ. The threshold in both
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. Handle same and adjacent cells by their total width. For separated cells choose the endpoints by testing whether the parameter has reached three fifths of the fixed early width.
+
+### Step 1: Reduce to separated cells with a fixed early width
+
+Justification: Let $h=C/\lambda>0$. As the positive cells cover $[a,b]$, choose their indices for $x\le y$. If they are the same or adjacent, then $y-x\le3h$ and $(y-x)/\lambda-4C\le0$ since $\lambda\ge1$. If the cells are separated, write their endpoints as $u,r$ and $v,s$, in increasing order. The first cell has index $i$ with $i+2<n$, and therefore $r-u=h$. The second has width at most $3h/2$.
+
+### Step 2: Compare the endpoint pairs with the two three-fifths tests
+
+Justification: Compare $x-u$ and $y-v$ with $3h/5$. Choose $u$ for the first parameter when $x-u\le3h/5$ and $r$ otherwise. Choose $v$ for the second parameter when $y-v\le3h/5$ and $s$ otherwise. The ordered endpoint pair $(A,B)$ gives
+$d(g(x),g(y))\ge (B-A)/\lambda-C-2\lambda(|x-A|+|y-B|)$
+by knot agreement, the original lower quasi-geodesic bound, the interpolant Lipschitz bound, and the triangle inequality. In the four cases $(u,v),(r,v),(u,s),(r,s)$ the travel loss in units of $C$ is at most $12/5,2,3,13/5$, respectively. Indeed, the first parameter is within $3h/5$ of $u$ or $2h/5$ of $r$, and the second is within $3h/5$ of $v$ or $9h/10$ of $s$. The corresponding upper bounds on $(y-x)-(B-A)$ in units of $h$ are $3/5,1,0,2/5$, from the signed differences on the two ends. Dividing by $\lambda$ costs at most those same fractions of $C$, since $h/\lambda=C/\lambda^2\le C$. With the original error $C$, each total is at most $4C$. Exchange the two parameters for the opposite order. [AFP Isometries.thy, quasi_geodesic_made_lipschitz](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Isometries.thy#L2910).
 
 ## Lean correspondence
 
@@ -50,7 +60,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The proof uses the indexed version of the AFP mesh and its published quantitative constants.
 
 ## Review log
 

@@ -43,7 +43,19 @@ Bounds concern the full positive mesh. The image estimate uses a nearest knot as
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. The mesh covers the parameter interval, and the affine slope on each cell controls the two pieces of a general interval that meet its boundary. Use a nearest knot for the pointwise and Hausdorff estimates.
+
+### Step 1: Establish coverage and the local slope bounds
+
+Justification: Each width is positive because $C>0$ and $\lambda\ge1$. Thus the knots through $n$ are strictly increasing, and induction using adjacent closed interval unions covers $[a,b]$ by the cells. Write $w=p_{i+1}-p_i$ for a cell width. The quasi-geodesic upper bound gives its speed $d(f(p_i),f(p_{i+1}))/w\le\lambda+C/w\le2\lambda$. For two parameters in that cell the distance between their interpolated images is also at most $\lambda$ times their parameter distance plus $C$, since that distance in the parameter is at most $w$.
+
+### Step 2: Compare ordered parameters in distinct cells
+
+Justification: For $x\le y$ in cells $i<j$, pass through parameters $p_{i+1}$ and $p_j$. Apply the local bound on the first and last pieces and the quasi-geodesic upper bound on the middle piece, using the common images of the knots. The parameter lengths add to $y-x$, giving an error at most $3C$. For the Lipschitz bound use the local slope $2\lambda$ on the first and last pieces. The middle piece has length zero if its knots coincide, and otherwise length at least $C/\lambda$ by strict increase and the lower cell width bound. In either case its image distance is at most $2\lambda$ times its parameter length. Together with Steps 1 and 2 this handles all pairs, including boundary choices and the reversed order.
+
+### Step 3: Use one nearby knot for both images
+
+Justification: Every parameter lies within half a cell width of one of its boundary knots, so choose $u$ with $|x-u|\le C/\lambda$. The original path gives $d(f(x),f(u))\le2C$, and the new Lipschitz bound gives $d(g(x),g(u))\le2C$. As $g(u)=f(u)$, the triangle inequality gives the pointwise error $4C$. The common knot separately witnesses each image direction with radius $2C$ and therefore gives the asserted Hausdorff bound. [AFP Isometries.thy, quasi_geodesic_made_lipschitz](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Isometries.thy#L2680).
 
 ## Lean correspondence
 
@@ -51,7 +63,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The proof uses the indexed version of the AFP mesh and its published quantitative constants.
 
 ## Review log
 
