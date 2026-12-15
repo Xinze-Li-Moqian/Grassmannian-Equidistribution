@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-ThinPolygons
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Gromov_Hyperbolicity.thy, thin_triangles1, thin_triangles and thin_quadrilaterals"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-SegmentBetween, GE-X-morse-Geodesic]
-proof_inputs: []
+proof_inputs: [GE-X-morse-SegmentMap]
 owner: unassigned
 interface_version: 1
 difficulty: standard

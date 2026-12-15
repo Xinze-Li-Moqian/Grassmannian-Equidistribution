@@ -4,6 +4,7 @@ public import GrassmannianYangyang.Frozen.Hyperbolic.Hyperbolic
 public import GrassmannianYangyang.Frozen.Hyperbolic.SegmentBetween
 public import GrassmannianYangyang.Frozen.Hyperbolic.Geodesic
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
+import GrassmannianYangyang.Library.Hyperbolic.ThinPolygons
 
 /-!
 # ThinPolygons
@@ -28,6 +29,7 @@ theorem thinPolygons {X : Type*} [MetricSpace X] {δ : ℝ}
       Metric.infDist u (A ∪ B) ≤ 4 * δ) ∧
     (∀ x y z t u : X, ∀ A B C D : Set X,
       SegmentBetween A x y → SegmentBetween B y z → SegmentBetween C z t →
-      SegmentBetween D x t → u ∈ D → Metric.infDist u (A ∪ B ∪ C) ≤ 8 * δ) := by sorry
+      SegmentBetween D x t → u ∈ D → Metric.infDist u (A ∪ B ∪ C) ≤ 8 * δ) :=
+  GrassmannianYangyang.Library.Hyperbolic.thinPolygons hδ hX
 
 end GrassmannianYangyang.Hyperbolic
