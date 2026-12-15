@@ -63,7 +63,7 @@ The detached provider is `GrassmannianYangyang.Hyperbolic.Provider.externalMorse
 ## Open issues
 
 - [rewritten] Lang’s tight span supplies the ambient extension used in the AFP. The input and output product parameter is the same $\delta$, including $\delta=0$.
-- [note] The proof of the detached provider still depends on the proofs of the two theorem children.
+- [note] SameDeltaExtension is accepted. The detached provider still depends on the completion of GeodesicTracking.
 
 ## Review log
 
