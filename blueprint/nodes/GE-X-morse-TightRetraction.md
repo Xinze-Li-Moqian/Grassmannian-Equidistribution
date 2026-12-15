@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.existsTightRetraction
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TightRetraction
 lean_fingerprint: n1:00000000da319b4f
+provider_target: GrassmannianYangyang.Library.Hyperbolic.existsTightRetraction
+provider_module: GrassmannianYangyang.Library.Hyperbolic.TightRetraction
+layer: library
 ---
 
 # GE-X-morse-TightRetraction: Nonexpansive retraction onto tight functions
@@ -38,7 +41,7 @@ Admissible means d(x,y)≤f(x)+f(y) for all pairs. The retraction has a single c
 
 ## Proof
 
-Outline. Average each function successively with its metric dual and take the pointwise decreasing infimum.
+Outline. Average each function successively with its metric dual and take the pointwise decreasing infimum. This is Lang's tight-span construction for the ambient-extension step used in the AFP's `Morse_Gromov_theorem'`.
 
 ### Step 1: The dual is finite, reverses order, and preserves uniform error
 
@@ -58,11 +61,11 @@ Justification: If $f$ is tight, $B(f)=f$ and hence $P(f)=f$. For admissible $f,g
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 270 Lean lines. Planned dependencies are [TightFunction](GE-X-morse-TightFunction.md).
+The reusable provider `GrassmannianYangyang.Library.Hyperbolic.existsTightRetraction` has the frozen type and uses [TightFunction](GE-X-morse-TightFunction.md). The private definitions `dual`, `averageDual`, `averagedIterate`, and `retract` implement the dual, the average, its iterates, and their pointwise infimum. The proof uses the indexed supremum and infimum API for conditionally complete lattices in Mathlib.
 
 ## Open issues
 
-- [note] The expanded proof uses the frozen tight-function convention of Lang’s construction.
+- [filled] Lang's pointwise limit is expressed as an infimum. Step 3 uses a common later index to preserve pairwise domination and an explicit lower bound for the infimum to prove the fixed-dual equation.
 
 ## Review log
 
