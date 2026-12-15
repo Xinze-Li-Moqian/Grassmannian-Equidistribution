@@ -1,0 +1,20 @@
+'Grassmannian.Surfaces.sharpGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+seconds 11.484759957995266 peakChildRSS 1419313152
+  _private.Sharp.0.Grassmannian.Surfaces.fejer_limit: 5436
+  _private.Sharp.0.Grassmannian.Surfaces.sharpGap._proof_1_1: 217
+  _private.Sharp.0.Grassmannian.Surfaces.mode_bound: 7527
+  _private.Sharp.0.Grassmannian.Surfaces.fejer_minorant: 7152
+  _private.Sharp.0.Grassmannian.Surfaces.integrated_fejer._proof_1_1: 526
+  Grassmannian.Surfaces.sharpGap: 11239
+  _private.Sharp.0.Grassmannian.Surfaces.integrated_fejer: 3069
+Sharp: thms=7 proofObjects=35166 statementObjects=3525 otherBodyObjects=2426
+  Grassmannian.Surfaces.weakGap: 11184
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.WeakGap.0.Grassmannian.Surfaces.fejer_limit: 4089
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.WeakGap.0.Grassmannian.Surfaces.fejer_minorant: 5592
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.WeakGap.0.Grassmannian.Surfaces.mode_bound: 7418
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.WeakGap.0.Grassmannian.Surfaces.weakGap._proof_1_1: 217
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.WeakGap.0.Grassmannian.Surfaces.integrated_fejer: 1870
+Grassmannian.Paper.Theorem_1_3.Lemma_3_1.WeakGap: thms=6 proofObjects=30370 statementObjects=3358 otherBodyObjects=2571
+'Grassmannian.Surfaces.sharpGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+

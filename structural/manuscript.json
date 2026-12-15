@@ -1,0 +1,11 @@
+{
+  "main.pdf": "d98b82bd895e74fdcddc04b5007089249e9d0afed6040ac04aeb9c6f484ace32",
+  "main.tex": "bdd2d8f88fa9918061fe73b94d8ec74e9be2ec3d490c9c8be55cf9c3d17d0cc6",
+  "sections/01-introduction.tex": "87f9c375bcc9cedbde2cc1b131367067f476327c91cfa8dc89d6afad514fe923",
+  "sections/02-preliminaries.tex": "f6617beef934b82134eda6461d474848708032bbfaa958473dac6acbdcef0b92",
+  "sections/03-conjugate-points.tex": "b863a4ce1798b6ac056972c50aff88377d9da5c614cec98c05a65f4da5036cd5",
+  "sections/04-rigidity.tex": "c7bb59aa33b2989cbb107132267be5b26fa48cad8216a63655efb5dc9b4453f1",
+  "sections/05-currents.tex": "a350cc9beb1a7b3e85292a84c0c3a4775b6bbaa403e3283cb2a83ff3bbe3e2a3",
+  "sections/06-selection.tex": "89b81a87d05198eb938205321e07b989ab100e38d2c3bbab58f8795dd74f1c78",
+  "sections/07-consequences.tex": "d63c48aa060e1a87d772b837ca20bfa16a1df8bd3fc1e8d2b5319729db621ab8"
+}

@@ -1,0 +1,81 @@
+⚠ [14114/14294] Replayed Grassmannian.Analysis.Fourier.TransportModes
+warning: Grassmannian/Analysis/Fourier/TransportModes.lean:355:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Analysis.Fourier.TransportModes.0.Grassmannian.Surfaces.fderiv_dualMode_in_chart`:
+  [Fact (finrank ℝ B = 2)]
+  [CompactSpace M]
+  [T2Space M]
+  [SecondCountableTopology M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact
+  (finrank ℝ B =
+    2)] [CompactSpace
+  M] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [15328/15366] Replayed Grassmannian.External.StableGraph
+warning: Grassmannian/External/StableGraph.lean:12:8: declaration uses `sorry`
+✔ [15351/15430] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.PositivePart (7.3s)
+✔ [15353/15430] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Saturation (7.1s)
+✔ [15400/15432] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.ZeroGerm (3.1s)
+✔ [15407/15438] Built Grassmannian.Paper.Preliminaries.ExtendTests (3.8s)
+⚠ [15411/15438] Replayed Grassmannian.External.UniqueContinuation
+warning: Grassmannian/External/UniqueContinuation.lean:19:8: declaration uses `sorry`
+⚠ [15413/15438] Built Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox (11s)
+warning: Grassmannian/Dynamics/PoincareMap/SelectJetsFlowBox.lean:75:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.Dynamics.christoffelSecondKind_isChristoffel`:
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/PoincareMap/SelectJetsFlowBox.lean:515:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox.0.Grassmannian.Surfaces.Dynamics.smooth_ambient_inverse`:
+  [Fact (finrank ℝ B = 2)]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (finrank ℝ B = 2)] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [15417/15438] Replayed Grassmannian.Dynamics.Contact.Pullback
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:501:15: This simp argument is unused:
+  liftedCurve
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tangentSpaceCast_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:509:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.Dynamics.contDiffAt_contactOneForm`:
+  [FiniteDimensional ℝ B]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:545:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.Dynamics.contDiffAt_contactArea`:
+  [FiniteDimensional ℝ B]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:601:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Dynamics.Contact.Pullback.0.Grassmannian.Surfaces.Dynamics.contactOneForm_pullback_mfderiv_split`:
+  [FiniteDimensional ℝ B]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [15421/15438] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Homoclinic (2.3s)
+✔ [15425/15438] Built Grassmannian.Analysis.Fourier.ArcMoments (3.2s)
+✔ [15427/15438] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Recovery (5.3s)
+✔ [15429/15438] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.ArcBridge (3.1s)
+✔ [15431/15438] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.StableChart (9.8s)
+✔ [15433/15438] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Propagate (5.6s)
+✔ [15435/15438] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Continuation (10s)
+✔ [15437/15438] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Proof (5.5s)
+Build completed successfully (15438 jobs).

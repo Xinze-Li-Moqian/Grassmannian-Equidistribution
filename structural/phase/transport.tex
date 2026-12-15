@@ -1,0 +1,48 @@
+\section{Integrating in the angle with a fixed cutoff}
+Here is a real-variable substitute for the change of phase in Lemma 4.1.
+Keep its flow coordinates $(r,x)$, angular rectangles, and
+$R_t=(r,x)\circ\varphi_{-t}$. Write $Y=(R_t)_*\partial_\theta$
+in the original box. For a minimizing time $t$ put
+\[
+ \lambda=k+|\xi|,\qquad
+ q=\big(k/\lambda-(\xi/\lambda)\cdot Yx\big)^{-1},
+ \qquad Th=Y(qh).
+\]
+The denominator is at least $\min(1,c)$ on the common compact
+box. At $\xi=0$ any time works and $q=1$. For each of the finitely many times this bound
+persists on the compact closure of its normalized frequencies.
+Hence the coefficients of the first-order operator $T$, including
+its zeroth-order coefficient $Yq$, have derivative bounds
+$C^{j+1}j!$ at every order $j$, uniformly by real analyticity and
+compactness.
+
+Set $S=C_0L$ with $C_0\ge 2C$ large enough for the cutoff bounds
+and write
+\[
+ \|h\|_m=\max_{|\beta|\le m}S^{-|\beta|}
+\|\partial^\beta h\|_\infty.
+\]
+For $m\le L$, multiplication by
+any coefficient has norm at most
+\[
+ C\sum_{j=0}^m\binom mj j! (C/S)^j
+ \le C\sum_{j\ge0}(CL/S)^j\le2C
+\]
+by Leibniz's rule. Thus $\|Th\|_{m-1}\le 2C(3S+1)\|h\|_m$
+for $1\le m\le L$. Since $T$ does not enlarge support,
+$\|T^LB_L\|_\infty\le C_1^{L+1} L!$ follows from $L^L\le e^L L!$.
+
+In the integral for the $k$th mode the phase derivative is
+$\lambda/(q\circ R_t)$. The density and $a_k(y)$ are independent
+of $\theta$, and $\partial_\theta((qh)\circ R_t)=(Th)\circ R_t$.
+One integration by parts therefore replaces $h\circ R_t$ by
+$-(Th)\circ R_t/(i\lambda)$, with no boundary term. Applying this
+$L$ times gives the desired $C_2^{L+1}L!\lambda^{-L}$ bound.
+The Fourier series against each fixed smooth test converges absolutely
+by angular differentiation. The new estimate sums absolutely and
+$\sum_{k\ge1}(k+|\xi|)^{-L}\le2(1+|\xi|)^{1-L}$ for $L\ge 2$.
+For $|\beta|=n$ take $L=n+4$. Inverting in two variables costs at
+most the integral of $(1+|\xi|)^{-3}$ times $C_2^{n+5}(n+4)!$,
+bounded by $C_3^{n+1}n!$. On the common disk all these continuous
+representatives coincide by distributional uniqueness. Division by
+the nonvanishing analytic density gives the analytic representative.

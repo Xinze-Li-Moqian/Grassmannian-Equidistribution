@@ -1,0 +1,105 @@
+\section{A sharp angular gap estimate and support for smooth metrics}
+
+The following argument can replace the radial Herglotz lemma in
+Section 2 and the oriented part of the proof of Lemma 3.1.
+We use the bilinear pairing of distributions with tests.
+
+\paragraph{A sharp estimate.}
+On the oriented unit tangent bundle let $Q_t$ denote fiber rotation,
+$V$ its generator, $m$ Liouville probability and $\mu$ an admissible
+probability. Put $F=1+2\sum_{k\ge1}\mu_k$ and $h=\operatorname{Im} F$.
+For every smooth real $\psi\ge0$ with $\mu(\psi)=0$ one has
+\[
+ \langle -Vh,\psi\rangle
+ =\int_0^{2\pi}\frac{\mu(\psi\circ Q_t)}{\sin^2 t}\,\frac{dt}{2\pi}
+ \ \ge\ m(\psi).
+\]
+The inequality is strict for $\psi\ne0$. The constant $1$ is optimal.
+
+\begin{proof}
+Write $A(t)=\mu(\psi\circ Q_t)$, $d\sigma=dt/(2\pi)$ and
+$a_k=\int A(t)\cos(kt)\,d\sigma(t)$. Differentiation under the
+integral shows that $A$ is smooth. It is nonnegative, $\pi$-periodic
+by reversal and vanishes at zero. Its mean $a_0=m(\psi)$ follows
+from the prescribed base marginal. Fourier inversion at zero gives
+$a_0+2\sum_{k\ge1}a_k=0$. As $\mu_k(\psi)=\int A(t)e^{ikt}\,d\sigma(t)$,
+integration by parts yields
+\[
+ \operatorname{Im} F(V\psi)=-2\sum_{k\ge1}k a_k.
+\]
+The series converges absolutely since $A$ is smooth. For $N\ge1$,
+\[
+ \int \left|\sum_{j=0}^{N-1}e^{ijt}\right|^2 A(t)\,d\sigma(t)
+ =Na_0+2\sum_{1\le k<N}(N-k)a_k
+ =-2\sum_{k\ge1}\min(k,N)a_k .
+\]
+The left side is the integral of $(1-\cos Nt)A(t)/(1-\cos t)$.
+Since $A(0)=A'(0)=0$, the quotient extends smoothly across $0$.
+The cosine term tends to zero by integration by parts. Averaging
+the remaining quotient with its translate by $\pi$ gives $A(t)/\sin^2t$.
+The same quadratic vanishing holds at $\pi$. This proves the formula.
+For a nonzero test the mean is positive and $\sin^2t<1$ almost
+everywhere, proving strictness.
+
+On the flat two-torus take normalized area times the equal mixture
+of the two horizontal directions. Translation and reversal preserve
+this law. For $\psi_n(\theta)=\sin^{2n}\theta$, $n\ge1$, we have
+$A(t)=\sin^{2n}t$. Integration of the derivative of
+$\sin^{2n-1}t\cos t$ gives the ratio
+$\langle -Vh,\psi_n\rangle/m(\psi_n)=2n/(2n-1)\to1$.
+Even for tests supported strictly in the gap the ratio can approach
+one, by concentrating smooth angular bumps around $\pi/2$.
+\end{proof}
+
+\paragraph{Finite inequality used in Lean.}
+For the lower bound alone one may avoid dividing by a trigonometric
+function. The squared geometric sum above dominates
+$(1+\cos t)(1-\cos Nt)$, since the latter is the former times
+$\sin^2t$. Integrate against $A$. The right side tends to
+$a_0+a_1=a_0$ by decay of the coefficients and vanishing of the
+first mode. The finite argument only uses the first mode at this
+last step. An even shorter estimate with constant $1/2$ follows
+from $1-\cos t\le 2$.
+
+\paragraph{Smooth support.}
+Write $\varphi_t$ for the geodesic flow and
+$Y_tf=(V(f\circ\varphi_{-t}))\circ\varphi_t$.
+Suppose a conjugate direction $z$ lies in the open invariant
+complement $W$ of the support. Choose $s<l<r$ as in the
+three-time lemma. At $z$ let $A_s,B_s$ be the two scalar
+Jacobi solutions normalized by the identity matrix at $s$.
+Choose global smooth real tests $f,g$ with
+$(df(V),-df(H))$ and $(dg(V),-dg(H))$ at $z$ equal to their
+respective Cauchy data at zero. This is possible since $V,H$
+are independent and a prescribed first jet can be cut off in a
+chart. Cotangent transport and uniqueness give $Y_tf(z)=A_s(t)$
+and $Y_tg(z)=B_s(t)$.
+
+Put $D_{ij}=Y_if\,Y_jg-Y_ig\,Y_jf$. Then
+$D_{lr},D_{rs},D_{sl}$ are positive at $z$, with values
+$A_s(l)B_s(r)-B_s(l)A_s(r),-B_s(r),B_s(l)$.
+Multiply all three by a common smooth nonnegative bump supported
+in their positivity region inside $W$ and equal to one at $z$.
+Denote the resulting weights by $a_s,a_l,a_r$. For every smooth
+test $P$ we have $\sum_i a_iY_iP=0$ globally. Indeed, at each
+point the three functions of time obtained from $f,g,P$ solve
+the same scalar second-order equation. Their three-by-three
+evaluation determinant vanishes, even where the first two
+solutions are dependent.
+
+Each $Y_i$ is divergence-free for $m$, by invariance under both
+flows. To check the transpose with variable coefficients, put
+$D=\sum_i Y_i a_i$. The product rule gives
+$D^2=\sum_i Y_i(a_iD)$. Integration shows $D=0$ by full support.
+Yet invariance of $F$ and the gap estimate give
+\[
+ 0=\operatorname{Im}F(D)
+ =\sum_i\operatorname{Im}F\big(V(a_i\circ\varphi_{-i})\big)
+ \ge\sum_i m(a_i)>0 .
+\]
+Indeed, every pulled-back weight is nonnegative and has zero
+$\mu$-mass. This contradiction proves the inclusion. For a
+nonorientable surface lift the probability with equal sheet weights
+to the orientation double cover. The local isometry preserves the
+Jacobi equation and projection sends support into support, proving
+the same conclusion downstairs.

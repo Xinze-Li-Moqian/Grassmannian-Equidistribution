@@ -1,0 +1,27 @@
+'PhasePrototype.angular_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhasePrototype.phase_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhasePrototype.phase_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhasePrototype.sum_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhasePrototype.integrated_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase: thms=10 proofObjects=42781 statementObjects=4442 otherBodyObjects=796
+Decay: thms=2 proofObjects=6152 statementObjects=1159 otherBodyObjects=0
+  _private.Substitution.0.PhasePrototype.amplitude_at: 321
+  PhasePrototype.substitute: 1326
+  _private.Substitution.0.PhasePrototype.phase_deriv: 490
+  PhasePrototype.phase_integral._simp_1_4: 76
+  PhasePrototype.phase_integral._simp_1_6: 84
+  PhasePrototype.phase_integral._simp_1_2: 51
+  PhasePrototype.phase_integral._simp_1_7: 79
+  PhasePrototype.phase_integral._simp_1_5: 98
+  PhasePrototype.phase_integral: 7901
+  PhasePrototype.phase_integral._simp_1_1: 51
+  PhasePrototype.phase_integral._simp_1_3: 51
+  _private.Substitution.0.PhasePrototype.jac_inv: 2947
+  _private.Substitution.0.PhasePrototype.supported: 714
+  PhasePrototype.slope.eq_1: 38
+  _private.Substitution.0.PhasePrototype.germ: 1795
+Substitution: thms=15 proofObjects=16022 statementObjects=2716 otherBodyObjects=344
+Summation: thms=2 proofObjects=5653 statementObjects=331 otherBodyObjects=0
+Integrated: thms=1 proofObjects=3725 statementObjects=856 otherBodyObjects=144
+'PhasePrototype.phase_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhasePrototype.integrated_modes' depends on axioms: [propext, Classical.choice, Quot.sound]

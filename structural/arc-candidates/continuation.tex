@@ -1,0 +1,47 @@
+% Candidate for the end of Proposition 4.2.
+\paragraph{Propagation of a constant patch.}
+Suppose $u=c$ on a nonempty open set $U$. For every smooth test
+$\psi$ supported in $U$, the series
+\[
+ h(z)=\sum_{k\ge1}\langle u,\psi_{-k}\rangle z^k
+\]
+converges absolutely and uniformly on the closed unit disk, by rapid
+decay of the modes in every smooth norm. It defines a holomorphic
+function on the open disk with $h(0)=0$ and
+$h(e^{it})=\langle u,\psi\circ Q_{-t}\rangle$. For small $|t|$,
+the support of the rotated test stays in $U$. By rotation invariance
+of Liouville measure, $h$ is constant on an arc around $1$.
+
+Subtract this constant and call the resulting function $f$.
+There is an $a<1$ such that $f(w)=0$ for every $|w|=1$ with
+$\operatorname{Re}w>a$. Fix $z$ inside the disk with
+$\operatorname{Re}z>a$. The maximum modulus principle applied to
+$w\mapsto f(w)\exp(n(w-z))$ gives
+\[
+ |f(z)|\le\|f\|_\infty
+         \exp\big(n(a-\operatorname{Re}z)\big)\longrightarrow0.
+\]
+Hence $f$ vanishes on an open cap, and thus on the whole disk by the
+identity theorem and continuity. Consequently $h=h(0)=0$.
+
+This proves that $u$ vanishes on every rotation of $U$, since every
+test supported on a rotated patch is a rotated test from $U$.
+Its vanishing set in the sense of distributions is invariant under
+the geodesic flow and, by the same argument, fiber rotation.
+A geodesic between two base points, preceded and followed by fiber
+rotations, takes any direction to any other. Thus $u=0$ and
+$\mu=\operatorname{Re}F$ is Liouville probability.
+
+\paragraph{An alternative using reflection.}
+Here is the zero boundary case of the reflection argument.
+In angular coordinates $G(\zeta)=f(\exp(i\zeta))$ on
+$\operatorname{Im}\zeta\ge0$. Near zero, extend it by zero to the
+lower half-plane. This is continuous by the boundary condition.
+The integral around each rectangle inside this neighborhood vanishes.
+For a rectangle crossing the real axis split it along that axis.
+On each piece use Cauchy--Goursat with continuity on the closed
+rectangle and holomorphy inside. The shared edges cancel.
+Morera's theorem gives a holomorphic extension. It vanishes in the
+lower half of a small disk, hence throughout the union of the disk
+with the open upper half-plane by the identity theorem. Continuity
+gives zero on the whole real axis.

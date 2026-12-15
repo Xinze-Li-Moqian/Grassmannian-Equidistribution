@@ -1,0 +1,21 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype}
+\title{Angular gap estimates and shorter proofs for geodesic equidistribution}
+\date{}
+\author{}
+\begin{document}
+\maketitle
+\input{support}
+\input{phase/transport}
+\section{One-sided angular continuation}
+\input{arc-candidates/continuation}
+\paragraph{A Fourier-only alternative.}
+If $f(t)=\sum_{k\ge0}c_ke^{ikt}$ is absolutely convergent and
+vanishes on an open arc, choose finitely many shifts $t_j$ so
+the shifted arcs cover the circle. Then $\prod_{j=1}^m f(t+t_j)=0$.
+If $n$ is the first index with $c_n\ne0$, the coefficient of
+degree $mn$ is $c_n^m\exp(in\sum_j t_j)\ne0$, a contradiction.
+Absolute convergence justifies multiplication and integration termwise.
+\input{currents}
+\end{document}

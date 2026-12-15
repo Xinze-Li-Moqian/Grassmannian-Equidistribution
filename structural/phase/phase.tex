@@ -1,0 +1,99 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm}
+\begin{document}
+\section*{Real jets after a change of angular coordinate}
+
+Let $K$ be a compact subset of $E\times\mathbb R$ for a
+finite-dimensional real normed parameter space $E$. Assume
+$p(u,\theta)$ and $R(u,\theta)$ are real analytic near $K$, with
+values in $\mathbb R$ and a real Banach space $Y$, respectively, and
+$\partial_\theta p\ne0$ on $K$. Write
+$I(u,t)=(u,\Theta(u,t))$ for a local inverse of
+$(u,\theta)\mapsto(u,p(u,\theta))$ and put $Q=R\circ I$.
+There is a constant $C\ge1$ such that the following estimate holds
+at every $z=(u,\theta)\in K$ and $t=p(z)$. Let $B$ be a smooth
+complex function on $Y$ and assume
+$\|D^j B(R(z))\|\le M(Dn)^j$ for $0\le j\le n$,
+where $D\ge1$ and $M\ge0$. Then
+\[
+ \left|\partial_t^n\big(\partial_t\Theta(u,t)\,B(Q(u,t))\big)\right|
+ \le 2CM(2CDe)^n n!.
+\]
+
+\begin{proof}
+The Jacobian of the coordinate change is block triangular with
+invertible diagonal. The real analytic inverse function theorem
+applied jointly in all variables gives $I$. On a neighborhood of
+each transformed point, both $DQ$ and $J=\partial_t\Theta$ have
+derivatives of order $i$ bounded by $C^{i+1}i!$. Indeed, if
+$\sum_{k\ge0}P_k(h,\ldots,h)$ is a convergent expansion of either
+map about that point, choose $r>0$ so that
+$A_0=\sum_k\|P_k\|(2r)^k<\infty$. On the $r$-ball its derivative
+of order $i$ has norm at most
+\[
+ i!\sum_{k\ge i}\binom{k}{i}\|P_k\|r^{k-i}
+ \le i! r^{-i}A_0.
+\]
+This follows by differentiating the multilinear factors in order.
+The displayed majorant ensures uniform convergence of each
+derivative series. Pull these neighborhoods back and take a finite
+subcover to obtain one $C\ge1$ for both maps.
+
+Consider a bilinear pairing of norm at most one. If a factor $a$
+satisfies the preceding analytic bounds and a second factor $b$
+has derivatives bounded by $H S^j$ up to order $m$, with
+$S\ge 2Cm$, the product has derivative of order $m$ bounded by
+$2CH S^m$. Indeed term $i$ of the Leibniz bound is at most
+\[
+ \binom{m}{i} C^{i+1} i!\,H S^{m-i}
+ \le 2^{-i} C H S^m,
+\]
+since $\binom{m}{i} i!\le m^i$.
+
+Put $A=Dn$, $S=2CA$. For every $j+k\le n$ we claim
+\[
+ \|D^k((D^j B)\circ Q)\|\le M A^j S^k.
+\]
+This holds at $k=0$ by hypothesis. For $k>0$, the first derivative
+is the composition of $(D^{j+1} B)\circ Q$ with $DQ$. Apply the
+bilinear estimate at order $k-1$ using the induction hypothesis
+at all lower orders. The result is $2CM A^{j+1}S^{k-1}=MA^j S^k$.
+One last application to $J$ and $B\circ Q$ bounds the full derivative
+of order $n$ by $2CM S^n$. Restricting to the last coordinate
+costs at most one for the product maximum norm.
+Finally $n^n\le e^n n!$ by the exponential series.
+\end{proof}
+
+\paragraph{Application to an angular integral.}
+Take $u$ to include the base point and the normalized frequency
+parameters. For a fixed $u$, let $J_u$ be a bounded open interval
+with $\{u\}\times\overline{J_u}\subset K$, and assume
+$\partial_\theta p>0$ there. Suppose $B(R(u,\cdot))$ is compactly
+supported inside $J_u$ and the jet hypotheses hold on this slice.
+The strictly increasing phase identifies $J_u$ with its open image
+interval. The local inverse formulas agree there by injectivity,
+and the transformed amplitude $G(t)=\partial_t\Theta(u,t)B(Q(u,t))$
+has support contained in the image of that compact support. Its
+extension by zero is smooth. Substitution and the Fourier transform
+of the $n$th derivative give, for all $\lambda\in\mathbb R$,
+\[
+\begin{aligned}
+ |\lambda|^n\left|\int_{J_u} B(R(u,\theta))
+          e^{i\lambda p(u,\theta)}\,d\theta\right|
+ &= |\lambda|^n |\widehat G(-\lambda/(2\pi))|\\
+ &\le \int_{\mathbb R}|G^{(n)}(t)|\,dt\\
+ &\le |\operatorname{supp}G|\,2CM(2CDe)^n n!.
+\end{aligned}
+\]
+The last support length is bounded by the diameter of $p(K)$.
+For the phase $(k\theta-\xi\cdot x_t)/(k+|\xi|)$ use
+$\lambda=k+|\xi|$. Thus finite real jets of the smooth cutoff
+suffice, without extending any function to a complex disk.
+
+\paragraph{Formal scope.}
+The Lean proof constructs the smooth zero
+extension, proves the substitution identity, and gives the bound
+with the measure of the compact image in place of its diameter.
+The geometric application also requires uniform data on the
+transported boxes and the original distributional pairing.
+\end{document}

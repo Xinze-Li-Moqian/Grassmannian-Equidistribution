@@ -1,0 +1,79 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm}
+\begin{document}
+\section*{The angular substitution and the support of the amplitude}
+
+This supplement records the extension of the real jet argument to
+the original oscillatory integral. Let $K\subset E\times\mathbb R$
+be compact, $E$ a finite-dimensional real normed space, and $Y$
+a real Banach space. Let $p$ and $R$ take values in $\mathbb R$
+and $Y$, respectively, and be real analytic at every point of $K$.
+Assume $\partial_\theta p>0$ there. Fix $u\in E$ and an open interval
+$J$ with $\{u\}\times J\subset K$. Let $B:Y\to\mathbb C$ be smooth,
+$M\ge0$, $D\ge1$ and $n\ge0$ an integer. Suppose
+\[
+ \|D^j B(R(z))\|\le M(Dn)^j\qquad(z\in K,\ 0\le j\le n).
+\]
+Suppose the nonzero set of $\theta\mapsto B(R(u,\theta))$ in $J$
+is contained in a compact set $L\subset J$. Values outside $J$
+are unrestricted. For all $\lambda\in\mathbb R$ one then has
+\[
+ |\lambda|^n\left|\int_J e^{i\lambda p(u,\theta)}B(R(u,\theta))\,d\theta\right|
+ \le 2CM(2CDe)^n n!\,|p(K)|,
+\]
+where $|p(K)|$ is Lebesgue measure and $C$ is the constant from
+the real jet estimate. It depends only on $p,R,K$.
+
+\begin{proof}
+Set $P(\theta)=p(u,\theta)$. The mean value theorem gives strict
+increase on $J$. Define $G$ on $\mathbb R$ by
+\[
+ G(t)=
+ \begin{cases}
+ B(R(u,\theta))/P'(\theta), & t=P(\theta),\ \theta\in J,\\
+ 0,&t\notin P(J).
+ \end{cases}
+\]
+The first line is unambiguous. The nonzero set is contained in
+$P(L)$, which is compact by continuity, hence
+$\operatorname{supp}G\subset P(L)\subset p(K)$.
+
+Fix $t\in\operatorname{supp}G$ and write $t=P(\theta)$ with
+$\theta\in L$. Let $I$ be any real analytic right inverse germ of
+$H(v,s)=(v,p(v,s))$ at $(u,t)$ taking that point to $(u,\theta)$.
+Such a germ exists by the analytic inverse function theorem.
+For $w$ near $(u,t)$, differentiating $H\circ I$ on the last
+coordinate vector gives
+\[
+ DH(I(w))\,DI(w)(0,1)=(0,1).
+\]
+Its first component forces $DI(w)(0,1)$ to be vertical, so the
+last component gives
+$\partial_t I_2(w)=1/\partial_\theta p(I(w))$.
+For $s$ sufficiently near $t$, $I(u,s)$ still lies in
+$\{u\}\times J$ because $I_1(u,s)=u$ and $I_2$ is continuous.
+Injectivity of $P$ identifies this inverse with the branch defining
+$G$. Thus on a neighborhood of $t$,
+\[
+ G(s)=\partial_t I_2(u,s)\,B(R(I(u,s))).
+\]
+This argument works at every point of the closed support. Off the
+support $G$ is locally zero. Consequently $G$ is smooth on the entire
+line, including the boundary of $P(J)$.
+
+The real jet estimate now bounds $|G^{(n)}|$ by $2CM(2CDe)^n n!$.
+Substitution for the injective $P$ with positive derivative yields
+\[
+ \int_J e^{i\lambda P(\theta)} B(R(u,\theta))\,d\theta
+ =\int_{\mathbb R}e^{i\lambda s}G(s)\,ds
+ =\widehat G(-\lambda/(2\pi)).
+\]
+Multiplying the absolute value by $|\lambda|^n$ and using the
+Fourier transform of the $n$th derivative gives the claim, since
+$\operatorname{supp}G^{(n)}\subset\operatorname{supp}G$.
+\end{proof}
+
+The theorem \texttt{phase\_integral} appears
+in \texttt{Substitution.lean}. The compact support hypothesis
+concerns only the original cutoff in the source interval.
+\end{document}

@@ -1,0 +1,147 @@
+\section{A single differentiation argument for angular energy}
+
+\subsection{Keep the first direction free}
+
+Let $M$ be a closed Riemannian surface, $S$ its unit tangent bundle,
+$p:S\to M$ its projection and $A$ Riemannian area. Write a finite positive
+measure $\nu$ with $p_*\nu=A$ as $d\nu(z)=d\kappa_x(z)\,dA(x)$,
+where $\kappa_x$ is a probability supported on $p^{-1}(x)$ for almost
+every $x$. Define
+\[
+ b_r(x,y)=\frac{\mathbf 1_{\{d(x,y)<r\}}}{\pi r^2}.
+\]
+In each local orthonormal frame let $\zeta:S\to D$ be the complex
+coordinate of a vector, extended by zero outside the chart, where
+$D=\{v\in\mathbb C:|v|\leq 1\}$. Write
+$K(v,w)=|\operatorname{Im}(v\overline w)|$.
+For every continuous weight $0\leq\phi\leq 1$ on $M$ one has
+\begin{align*}
+ &\lim_{r\downarrow0}\iint b_r(pz,pw)\,\phi(pz)\,
+                   K(\zeta(z),\zeta(w))\,d\nu(w)\,d\nu(z)\\
+ &\qquad=\int_M\phi(x)\iint K(\zeta(z),\zeta(w))\,
+                  d\kappa_x(w)\,d\kappa_x(z)\,dA(x).
+\end{align*}
+In fact every measurable map $\zeta:S\to D$ satisfies this identity.
+
+\begin{proof}
+Use the real Banach space $E=C(D,\mathbb R)$ with the supremum norm.
+The map $J(w)=K(\cdot,w)$ from $D$ into $E$ is $1$-Lipschitz,
+since $|K(v,w)-K(v,w')|\leq |v|\,|w-w'|$. Its norm is at most one.
+Thus the Bochner integral
+\[
+ F(x)=\int_S J(\zeta(w))\,d\kappa_x(w)
+\]
+is strongly measurable in $x$ and $\|F(x)\|_\infty\leq1$.
+Indeed $J\circ\zeta$ admits uniform simple approximations by compactness
+of $J(D)$, and kernel integration preserves the uniform error.
+
+Lebesgue differentiation on the surface gives, for almost every $x$,
+\[
+ \left\|\int_M b_r(x,y)F(y)\,dA(y)-F(x)\right\|_\infty\longrightarrow0.
+\]
+Here the usual Banach-valued differentiation theorem applies to the
+locally doubling area measure. The factor $A(B(x,r))/(\pi r^2)$ tends
+uniformly to one, so replacing the normalized average by this integral
+preserves the limit. In the formal proof the closed balls of the Vitali
+family give the same integrals, since geodesic spheres have zero area.
+
+The exceptional set pulls back to a $\nu$-null set by $p_*\nu=A$.
+For each remaining $z$ we may evaluate the limit at $v=\zeta(z)$.
+Evaluation is a bounded linear functional, so it commutes with both
+Bochner integrals. Disintegration in $w$ therefore gives
+\begin{align*}
+ &\int_S b_r(pz,pw) K(\zeta(z),\zeta(w))\,d\nu(w)\\
+ &\qquad=\left(\int_M b_r(pz,y)F(y)\,dA(y)\right)(\zeta(z))
+  \longrightarrow F(pz)(\zeta(z)).
+\end{align*}
+The expression is bounded by $2$ for all sufficiently small $r$,
+uniformly in $z$. Multiply by $\phi(pz)$, apply dominated convergence
+and disintegrate in $z$ to obtain the formula.
+\end{proof}
+
+In the formal proof of Proposition~5.3, apply the formula to each
+member of a finite partition of unity subordinate to the frame charts.
+On each contributing fiber the determinant $K$ is the absolute sine
+of the angle, and the weights sum to one. The existing geometric
+estimate comparing the transported sine with these frame expressions
+has integrated error tending to zero. This proves angular
+differentiation without an expansion in Fourier modes at positive
+radius. The geometric comparison remains necessary in this approach.
+For the manuscript this argument concerns the regularized integral
+used in Lean. It does not by itself estimate the meeting set of two
+short segments.
+
+\subsection{One Fourier identity for both choices of coordinates}
+
+Let $\mu,\lambda$ be probability measures on a measurable space $X$ and
+$\zeta:X\to D$ measurable with $|\zeta|=1$ almost everywhere for both laws.
+Write $c_j(\rho)=\int\zeta^j\,d\rho$. Then
+\[
+ \frac2\pi-\iint K(\zeta(z),\zeta(w))\,d\lambda(w)\,d\mu(z)
+  =\frac4\pi\sum_{k\geq1}
+   \frac{\operatorname{Re}\!\left(c_{2k}(\mu)
+                 \overline{c_{2k}(\lambda)}\right)}{4k^2-1}.
+\]
+
+\begin{proof}
+For unit complex numbers $v,w$, the cosine series of the absolute
+sine gives
+\[
+ \frac2\pi-K(v,w)
+ =\frac4\pi\sum_{k\geq1}\frac{\operatorname{Re}(v^{2k}
+                                      \overline{w^{2k}})}{4k^2-1}.
+\]
+Each term is bounded in absolute value by $4/(\pi(4k^2-1))$.
+The majorant is summable by partial fractions. Integrate first in
+$w$ and then in $v$. Dominated convergence and complex conjugation
+commuting with integration give the asserted identity.
+\end{proof}
+
+For equal laws the numerator becomes $|c_{2k}(\mu)|^2$. With
+$\zeta=e^{i\theta}$ the conjugate moment is the usual negative-sign
+Fourier coefficient. On a fixed tangent fiber take any orthonormal
+pair $e,f$ and put
+$\zeta(z)=\langle z,e\rangle+i\langle z,f\rangle$ there, zero elsewhere.
+The coordinate has modulus one on the fiber and elementary orthogonality
+gives $K(\zeta(z),\zeta(w))^2=1-\langle z,w\rangle^2$ on that fiber.
+This proves the same deficit formula in arbitrary frame coordinates
+without extending $e,f$ to a local frame.
+
+For a reversal-invariant law on the fiber every odd moment vanishes.
+Equality in the upper bound $2/\pi$ forces each even moment of positive
+order to vanish by positivity of its weight. Conjugation handles negative
+indices, so Fourier uniqueness identifies the law with normalized angular
+measure. Conversely that law annihilates every nonconstant character.
+For the disintegrated measure the integrated deficit is zero precisely
+when the fiber deficit vanishes almost everywhere, since the latter
+is nonnegative. Reversal invariance descends to the conditionals by
+uniqueness of disintegration, as reversal fixes the base.
+
+\subsection{Compact parameters and unordered endpoints}
+
+For a convergent sequence of metrics $g_n\to g$, give
+$P=\mathbb N\cup\{\infty\}$ the one-point compactification topology.
+The map $n\mapsto g_n$, $\infty\mapsto g$ is continuous because the finite
+points are isolated and neighborhoods of $\infty$ contain a tail.
+This compact Hausdorff parameter space is first countable, with the
+tails together with $\infty$ giving a countable neighborhood basis.
+Consequently a jointly continuous family of current tests on $P\times X$
+supported in a common compact $L\subset X$ converges uniformly as
+$n\to\infty$. Indeed for each $\varepsilon>0$, continuity gives for each
+$x\in L$ a neighborhood of $x$ and a tail on which the difference from
+the limiting test has absolute value below $\varepsilon$. Finitely many
+neighborhoods cover $L$ and the intersection of their tails works on
+all of $X$. This removes the auxiliary embedding of the sequence into
+the real line.
+
+The same endpoint action serves both the choice of currents and the
+diagonal limit. Encode an unordered pair of distinct unit complex
+numbers $u,w$ by $(u+w,uw)$. The two roots of the associated monic
+quadratic recover the pair with multiplicity. The map from the product
+of unit circles onto the space of all such coefficients, allowing
+coincidence, is a continuous surjection from a compact space to a
+Hausdorff space. It is a quotient map. Every circle homeomorphism acting
+on both entries therefore descends continuously, with inverse induced
+by its inverse. Restriction to nonzero discriminant gives a homeomorphism
+of the locally compact distinct-pair space. Composition is preserved
+because it is preserved before passing to the quotient.
