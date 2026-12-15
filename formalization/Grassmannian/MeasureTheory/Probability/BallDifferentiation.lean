@@ -324,12 +324,13 @@ theorem area_doubling (g : SmoothMetric B M)
     ← ENNReal.ofReal_mul (by norm_num : (0 : ℝ) ≤ 27)]
   exact ENNReal.ofReal_le_ofReal hreal
 
-/-- Lebesgue differentiation of bounded measurable `f : M → ℂ` against the ball kernel. -/
-theorem ae_tendsto_ball_average (g : SmoothMetric B M)
+/-- Lebesgue differentiation of bounded Banach-valued maps against the ball kernel. -/
+theorem ae_tendsto_ball_average {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E]
+    [CompleteSpace E] (g : SmoothMetric B M)
     (hball : ∃ C₀ : ℝ, ∀ᶠ ε in 𝓝[>] (0 : ℝ), ∀ x : M,
       |(∫ y, (if gDist g x y < ε then 1 / (π * ε ^ 2) else 0) ∂(area g : Measure M)) - 1| ≤
         C₀ * ε ^ 2)
-    (f : M → ℂ) (hf_meas : StronglyMeasurable f) (hf_bd : ∀ x : M, ‖f x‖ ≤ 1) :
+    (f : M → E) (hf_meas : StronglyMeasurable f) (hf_bd : ∀ x : M, ‖f x‖ ≤ 1) :
     ∀ᵐ x ∂(area g : Measure M),
       Tendsto (fun ε : ℝ ↦
         ∫ y, (if gDist g x y < ε then 1 / (π * ε ^ 2) else 0) • f y ∂(area g : Measure M))
@@ -488,6 +489,112 @@ theorem frame_coords_unit_and_sine (g : SmoothMetric B M)
       ((⟨sDot g z e, sDot g z f⟩ : ℂ) * star (⟨sDot g w e, sDot g w f⟩ : ℂ)).im ^ 2 by linarith,
     Real.sqrt_sq_eq_abs]
 
+/-- Average the sine series against an arbitrary law with unit complex coordinates. -/
+private theorem hasSum_angular_inner {X : Type*} [MeasurableSpace X]
+    (ν : Measure X) [IsProbabilityMeasure ν] (ζ : X → ℂ)
+    (hζ_meas : Measurable ζ) (hζ_bd : ∀ z, ‖ζ z‖ ≤ 1)
+    (hfy : ∀ᵐ w ∂ν, ‖ζ w‖ = 1) {z : X} (h1 : ‖ζ z‖ = 1) :
+    let c := fun m : ℕ ↦ ∫ w, (ζ w) ^ (2 * (m + 1)) ∂ν
+    HasSum (fun m : ℕ ↦
+      (4 / π) * ((ζ z) ^ (2 * (m + 1)) * star (c m)).re / (4 * (m + 1 : ℝ) ^ 2 - 1))
+      (2 / π - ∫ w, |(ζ z * star (ζ w)).im| ∂ν) := by
+  intro c
+  obtain ⟨_, b, hb_sum, hb_le⟩ := _root_.Grassmannian.Surfaces.sineSeries
+  have him_le : ∀ w : X, |(ζ z * star (ζ w)).im| ≤ 1 := fun w ↦
+    (Complex.abs_im_le_norm _).trans (by
+      rw [norm_mul, norm_star]
+      exact mul_le_of_le_one (norm_nonneg _) (norm_nonneg _) (hζ_bd w) (hζ_bd z))
+  have hdom : HasSum (fun m : ℕ ↦
+      ∫ w, (4 / π) * ((ζ z) ^ (2 * (m + 1)) * star ((ζ w) ^ (2 * (m + 1)))).re /
+        (4 * (m + 1 : ℝ) ^ 2 - 1) ∂ν)
+      (∫ w, (2 / π - |(ζ z * star (ζ w)).im|) ∂ν) := by
+    refine hasSum_integral_of_dominated_convergence (fun m _ ↦ b m) (fun m ↦ ?_) (fun m ↦ ?_)
+      (Eventually.of_forall fun _ ↦ hb_sum) (integrable_const _) ?_
+    · exact ((Complex.continuous_re.comp (continuous_const.mul
+        (continuous_star.comp (continuous_pow _)))).measurable.comp hζ_meas |>.const_mul _
+        |>.div_const _).aestronglyMeasurable
+    · filter_upwards [hfy] with w hwp
+      exact sineSeries_majorant_bound b hb_le m ((Complex.abs_re_le_norm _).trans (by
+        simp [norm_pow, h1, hwp]))
+    · filter_upwards [hfy] with w hwp
+      exact hasSum_unit_complex_im_sine h1 (hwp)
+  have hrhs : ∫ w, (2 / π - |(ζ z * star (ζ w)).im|) ∂ν =
+      2 / π - ∫ w, |(ζ z * star (ζ w)).im| ∂ν := by
+    have hint : Integrable (fun w ↦ |(ζ z * star (ζ w)).im|) (ν) :=
+      Integrable.of_bound
+        ((continuous_abs.comp (Complex.continuous_im.comp (continuous_const.mul
+          continuous_star))).measurable.comp hζ_meas).aestronglyMeasurable 1
+        (Eventually.of_forall fun w ↦ by rw [Real.norm_eq_abs, abs_abs]; exact him_le w)
+    rw [integral_sub (integrable_const _) hint, integral_const, smul_eq_mul]
+    simp [Measure.real]
+  rw [hrhs] at hdom
+  refine hdom.congr_fun fun m ↦ ?_
+  have hint_pow : Integrable (fun w ↦ (ζ w) ^ (2 * (m + 1))) (ν) :=
+    Integrable.of_bound ((continuous_pow _).measurable.comp hζ_meas).aestronglyMeasurable 1
+      (Eventually.of_forall fun w ↦ by rw [norm_pow]; exact pow_le_one₀ (norm_nonneg _) (hζ_bd w))
+  rw [integral_div, integral_const_mul]
+  congr 2
+  have hre_int := (ContinuousLinearMap.integral_comp_comm Complex.reCLM
+    ((integrable_star_complex hint_pow).const_mul ((ζ z) ^ (2 * (m + 1))))).symm
+  simpa only [Complex.reCLM_apply, integral_const_mul, integral_conj, Complex.star_def, c] using
+    hre_int
+
+/-- The mixed series depends only on the laws of two unit complex coordinates. -/
+theorem hasSum_angular_pair {X : Type*} [MeasurableSpace X]
+    (μ ν : Measure X) [IsProbabilityMeasure μ] [IsProbabilityMeasure ν]
+    (ζ : X → ℂ) (hζ_meas : Measurable ζ) (hζ_bd : ∀ z, ‖ζ z‖ ≤ 1)
+    (hfx : ∀ᵐ z ∂μ, ‖ζ z‖ = 1) (hfy : ∀ᵐ w ∂ν, ‖ζ w‖ = 1) :
+    let c := fun (m : ℕ) (ρ : Measure X) ↦ ∫ z, (ζ z) ^ (2 * (m + 1)) ∂ρ
+    HasSum (fun m : ℕ ↦ (4 / π) * (c m μ * star (c m ν)).re / (4 * (m + 1 : ℝ) ^ 2 - 1))
+      (2 / π - ∫ z, ∫ w, |(ζ z * star (ζ w)).im| ∂ν ∂μ) := by
+  intro c
+  obtain ⟨_, b, hb_sum, hb_le⟩ := _root_.Grassmannian.Surfaces.sineSeries
+  have hinner : ∀ᵐ z ∂μ, HasSum (fun m : ℕ ↦
+      (4 / π) * ((ζ z) ^ (2 * (m + 1)) * star (c m ν)).re / (4 * (m + 1 : ℝ) ^ 2 - 1))
+      (2 / π - ∫ w, |(ζ z * star (ζ w)).im| ∂ν) := by
+    exact hfx.mono fun z hz ↦ hasSum_angular_inner ν ζ hζ_meas hζ_bd hfy hz
+  have houter : HasSum (fun m : ℕ ↦
+      ∫ z, (4 / π) * ((ζ z) ^ (2 * (m + 1)) * star (c m ν)).re / (4 * (m + 1 : ℝ) ^ 2 - 1) ∂μ)
+      (∫ z, (2 / π - ∫ w, |(ζ z * star (ζ w)).im| ∂ν) ∂μ) := by
+    refine hasSum_integral_of_dominated_convergence (fun m _ ↦ b m) (fun m ↦ ?_) (fun m ↦ ?_)
+      (Eventually.of_forall fun _ ↦ hb_sum) (integrable_const _) hinner
+    · exact ((Complex.continuous_re.comp ((continuous_pow _).mul continuous_const)).measurable.comp
+        hζ_meas |>.const_mul _ |>.div_const _).aestronglyMeasurable
+    · refine Eventually.of_forall fun z ↦ sineSeries_majorant_bound b hb_le m
+        ((Complex.abs_re_le_norm _).trans ?_)
+      have hc_bd : ‖c m ν‖ ≤ 1 := (norm_integral_le_integral_norm _).trans
+        ((integral_mono_of_nonneg (Eventually.of_forall fun _ ↦ norm_nonneg _) (integrable_const 1)
+          (Eventually.of_forall fun w ↦ by
+            dsimp only; rw [norm_pow]; exact pow_le_one₀ (norm_nonneg _) (hζ_bd w))).trans
+          (by simp))
+      rw [norm_mul, norm_pow, norm_star]
+      exact mul_le_of_le_one (pow_nonneg (norm_nonneg _) _) (norm_nonneg _) hc_bd
+        (pow_le_one₀ (norm_nonneg _) (hζ_bd z))
+  have hrhs2 : ∫ z, (2 / π - ∫ w, |(ζ z * star (ζ w)).im| ∂ν) ∂μ =
+      2 / π - ∫ z, ∫ w, |(ζ z * star (ζ w)).im| ∂ν ∂μ := by
+    have hm_pair : Measurable (fun q : X × X ↦ |(ζ q.1 * star (ζ q.2)).im|) :=
+      (continuous_abs.comp (Complex.continuous_im.comp (continuous_fst.mul
+        (continuous_star.comp continuous_snd)))).measurable.comp
+        ((hζ_meas.comp measurable_fst).prodMk (hζ_meas.comp measurable_snd))
+    have hint_z : Integrable (fun z ↦ ∫ w, |(ζ z * star (ζ w)).im| ∂ν) (μ) :=
+      Integrable.of_bound hm_pair.stronglyMeasurable.integral_prod_right'.aestronglyMeasurable 1
+        (Eventually.of_forall fun z ↦ by
+          rw [Real.norm_of_nonneg (integral_nonneg fun _ ↦ abs_nonneg _)]
+          exact (integral_mono_of_nonneg (Eventually.of_forall fun _ ↦ abs_nonneg _)
+            (integrable_const 1) (Eventually.of_forall fun w ↦ (Complex.abs_im_le_norm _).trans (by
+              rw [norm_mul, norm_star]
+              exact mul_le_of_le_one (norm_nonneg _) (norm_nonneg _) (hζ_bd w) (hζ_bd z)))).trans
+            (by simp))
+    rw [integral_sub (integrable_const _) hint_z, integral_const, smul_eq_mul]; simp [Measure.real]
+  rw [hrhs2] at houter
+  refine houter.congr_fun fun m ↦ ?_
+  have hint_pow : Integrable (fun z ↦ (ζ z) ^ (2 * (m + 1))) (μ) :=
+    Integrable.of_bound ((continuous_pow _).measurable.comp hζ_meas).aestronglyMeasurable 1
+      (Eventually.of_forall fun z ↦ by rw [norm_pow]; exact pow_le_one₀ (norm_nonneg _) (hζ_bd z))
+  rw [integral_div, integral_const_mul]; congr 2
+  simpa only [Complex.reCLM_apply, integral_mul_const, c] using
+    (ContinuousLinearMap.integral_comp_comm Complex.reCLM (hint_pow.mul_const (star (c m ν)))).symm
+
 omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
   [BorelSpace M] [ConnectedSpace M] in
 /-- Inner fibre `HasSum` expansion over `κ y` for a fixed unit vector `z` over `x ∈ U`. -/
@@ -505,50 +612,11 @@ theorem hasSum_chart_fibre_inner (g : SmoothMetric B M) (κ : Kernel M (UnitSphe
     HasSum (fun m : ℕ ↦
       (4 / π) * ((ζ z) ^ (2 * (m + 1)) * star (c m y)).re / (4 * (m + 1 : ℝ) ^ 2 - 1))
       (2 / π - ∫ w, |(ζ z * star (ζ w)).im| ∂κ y) := by
-  intro c
-  obtain ⟨_, b, hb_sum, hb_le⟩ := _root_.Grassmannian.Surfaces.sineSeries
-  have hnorm_y : ∀ w : UnitSphere g, baseProjection g w = y → ‖ζ w‖ = 1 := fun w hwp ↦ by
-    obtain ⟨heq, hfq, hdot_ef⟩ := hef y hyU
-    rw [hζ_eq w (hwp ▸ hyU), hwp]
-    exact (frame_coords_unit_and_sine g heq hfq hdot_ef hwp).1
-  have him_le : ∀ w : UnitSphere g, |(ζ z * star (ζ w)).im| ≤ 1 := fun w ↦
-    (Complex.abs_im_le_norm _).trans (by
-      rw [norm_mul, norm_star]
-      exact mul_le_of_le_one (norm_nonneg _) (norm_nonneg _) (hζ_bd w) (hζ_bd z))
-  have hdom : HasSum (fun m : ℕ ↦
-      ∫ w, (4 / π) * ((ζ z) ^ (2 * (m + 1)) * star ((ζ w) ^ (2 * (m + 1)))).re /
-        (4 * (m + 1 : ℝ) ^ 2 - 1) ∂κ y)
-      (∫ w, (2 / π - |(ζ z * star (ζ w)).im|) ∂κ y) := by
-    refine hasSum_integral_of_dominated_convergence (fun m _ ↦ b m) (fun m ↦ ?_) (fun m ↦ ?_)
-      (Eventually.of_forall fun _ ↦ hb_sum) (integrable_const _) ?_
-    · exact ((Complex.continuous_re.comp (continuous_const.mul
-        (continuous_star.comp (continuous_pow _)))).measurable.comp hζ_meas |>.const_mul _
-        |>.div_const _).aestronglyMeasurable
-    · filter_upwards [hfy] with w hwp
-      exact sineSeries_majorant_bound b hb_le m ((Complex.abs_re_le_norm _).trans (by
-        simp [norm_pow, h1, hnorm_y w hwp]))
-    · filter_upwards [hfy] with w hwp
-      exact hasSum_unit_complex_im_sine h1 (hnorm_y w hwp)
-  have hrhs : ∫ w, (2 / π - |(ζ z * star (ζ w)).im|) ∂κ y =
-      2 / π - ∫ w, |(ζ z * star (ζ w)).im| ∂κ y := by
-    have hint : Integrable (fun w ↦ |(ζ z * star (ζ w)).im|) (κ y) :=
-      Integrable.of_bound
-        ((continuous_abs.comp (Complex.continuous_im.comp (continuous_const.mul
-          continuous_star))).measurable.comp hζ_meas).aestronglyMeasurable 1
-        (Eventually.of_forall fun w ↦ by rw [Real.norm_eq_abs, abs_abs]; exact him_le w)
-    rw [integral_sub (integrable_const _) hint, integral_const, smul_eq_mul]
-    simp [Measure.real]
-  rw [hrhs] at hdom
-  refine hdom.congr_fun fun m ↦ ?_
-  have hint_pow : Integrable (fun w ↦ (ζ w) ^ (2 * (m + 1))) (κ y) :=
-    Integrable.of_bound ((continuous_pow _).measurable.comp hζ_meas).aestronglyMeasurable 1
-      (Eventually.of_forall fun w ↦ by rw [norm_pow]; exact pow_le_one₀ (norm_nonneg _) (hζ_bd w))
-  rw [integral_div, integral_const_mul]
-  congr 2
-  have hre_int := (ContinuousLinearMap.integral_comp_comm Complex.reCLM
-    ((integrable_star_complex hint_pow).const_mul ((ζ z) ^ (2 * (m + 1))))).symm
-  simpa only [Complex.reCLM_apply, integral_const_mul, integral_conj, Complex.star_def, c] using
-    hre_int
+  refine hasSum_angular_inner (κ y) ζ hζ_meas hζ_bd ?_ h1
+  filter_upwards [hfy] with w hwp
+  obtain ⟨heq, hfq, hdot_ef⟩ := hef y hyU
+  rw [hζ_eq w (hwp ▸ hyU), hwp]
+  exact (frame_coords_unit_and_sine g heq hfq hdot_ef hwp).1
 
 omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
   [BorelSpace M] [ConnectedSpace M] in
@@ -566,58 +634,13 @@ theorem hasSum_chart_fibre (g : SmoothMetric B M) (κ : Kernel M (UnitSphere g))
     let c := fun (m : ℕ) (q : M) ↦ ∫ z, (ζ z) ^ (2 * (m + 1)) ∂κ q
     HasSum (fun m : ℕ ↦ (4 / π) * (c m x * star (c m y)).re / (4 * (m + 1 : ℝ) ^ 2 - 1))
       (2 / π - ∫ z, ∫ w, |(ζ z * star (ζ w)).im| ∂κ y ∂κ x) := by
-  intro c
-  obtain ⟨_, b, hb_sum, hb_le⟩ := _root_.Grassmannian.Surfaces.sineSeries
-  have hinner : ∀ᵐ z ∂κ x, HasSum (fun m : ℕ ↦
-      (4 / π) * ((ζ z) ^ (2 * (m + 1)) * star (c m y)).re / (4 * (m + 1 : ℝ) ^ 2 - 1))
-      (2 / π - ∫ w, |(ζ z * star (ζ w)).im| ∂κ y) := by
-    filter_upwards [hfx] with z hzp
-    obtain ⟨heq, hfq, hdot_ef⟩ := hef x hxU
-    have h1 : ‖ζ z‖ = 1 := by
-      rw [hζ_eq z (hzp ▸ hxU), hzp]
-      exact (frame_coords_unit_and_sine g heq hfq hdot_ef hzp).1
-    exact hasSum_chart_fibre_inner g κ U e f hef ζ hζ_eq hζ_meas hζ_bd hyU hfy h1
-  have houter : HasSum (fun m : ℕ ↦
-      ∫ z, (4 / π) * ((ζ z) ^ (2 * (m + 1)) * star (c m y)).re / (4 * (m + 1 : ℝ) ^ 2 - 1) ∂κ x)
-      (∫ z, (2 / π - ∫ w, |(ζ z * star (ζ w)).im| ∂κ y) ∂κ x) := by
-    refine hasSum_integral_of_dominated_convergence (fun m _ ↦ b m) (fun m ↦ ?_) (fun m ↦ ?_)
-      (Eventually.of_forall fun _ ↦ hb_sum) (integrable_const _) hinner
-    · exact ((Complex.continuous_re.comp ((continuous_pow _).mul continuous_const)).measurable.comp
-        hζ_meas |>.const_mul _ |>.div_const _).aestronglyMeasurable
-    · refine Eventually.of_forall fun z ↦ sineSeries_majorant_bound b hb_le m
-        ((Complex.abs_re_le_norm _).trans ?_)
-      have hc_bd : ‖c m y‖ ≤ 1 := (norm_integral_le_integral_norm _).trans
-        ((integral_mono_of_nonneg (Eventually.of_forall fun _ ↦ norm_nonneg _) (integrable_const 1)
-          (Eventually.of_forall fun w ↦ by
-            dsimp only; rw [norm_pow]; exact pow_le_one₀ (norm_nonneg _) (hζ_bd w))).trans
-          (by simp))
-      rw [norm_mul, norm_pow, norm_star]
-      exact mul_le_of_le_one (pow_nonneg (norm_nonneg _) _) (norm_nonneg _) hc_bd
-        (pow_le_one₀ (norm_nonneg _) (hζ_bd z))
-  have hrhs2 : ∫ z, (2 / π - ∫ w, |(ζ z * star (ζ w)).im| ∂κ y) ∂κ x =
-      2 / π - ∫ z, ∫ w, |(ζ z * star (ζ w)).im| ∂κ y ∂κ x := by
-    have hm_pair : Measurable (fun q : UnitSphere g × UnitSphere g ↦ |(ζ q.1 * star (ζ q.2)).im|) :=
-      (continuous_abs.comp (Complex.continuous_im.comp (continuous_fst.mul
-        (continuous_star.comp continuous_snd)))).measurable.comp
-        ((hζ_meas.comp measurable_fst).prodMk (hζ_meas.comp measurable_snd))
-    have hint_z : Integrable (fun z ↦ ∫ w, |(ζ z * star (ζ w)).im| ∂κ y) (κ x) :=
-      Integrable.of_bound hm_pair.stronglyMeasurable.integral_prod_right'.aestronglyMeasurable 1
-        (Eventually.of_forall fun z ↦ by
-          rw [Real.norm_of_nonneg (integral_nonneg fun _ ↦ abs_nonneg _)]
-          exact (integral_mono_of_nonneg (Eventually.of_forall fun _ ↦ abs_nonneg _)
-            (integrable_const 1) (Eventually.of_forall fun w ↦ (Complex.abs_im_le_norm _).trans (by
-              rw [norm_mul, norm_star]
-              exact mul_le_of_le_one (norm_nonneg _) (norm_nonneg _) (hζ_bd w) (hζ_bd z)))).trans
-            (by simp))
-    rw [integral_sub (integrable_const _) hint_z, integral_const, smul_eq_mul]; simp [Measure.real]
-  rw [hrhs2] at houter
-  refine houter.congr_fun fun m ↦ ?_
-  have hint_pow : Integrable (fun z ↦ (ζ z) ^ (2 * (m + 1))) (κ x) :=
-    Integrable.of_bound ((continuous_pow _).measurable.comp hζ_meas).aestronglyMeasurable 1
-      (Eventually.of_forall fun z ↦ by rw [norm_pow]; exact pow_le_one₀ (norm_nonneg _) (hζ_bd z))
-  rw [integral_div, integral_const_mul]; congr 2
-  simpa only [Complex.reCLM_apply, integral_mul_const, c] using
-    (ContinuousLinearMap.integral_comp_comm Complex.reCLM (hint_pow.mul_const (star (c m y)))).symm
+  have hunit {q : M} (hq : q ∈ U) (h : ∀ᵐ z ∂κ q, baseProjection g z = q) :
+      ∀ᵐ z ∂κ q, ‖ζ z‖ = 1 := by
+    filter_upwards [h] with z hz
+    obtain ⟨heq, hfq, hdot_ef⟩ := hef q hq
+    rw [hζ_eq z (hz ▸ hq), hz]
+    exact (frame_coords_unit_and_sine g heq hfq hdot_ef hz).1
+  exact hasSum_angular_pair (κ x) (κ y) ζ hζ_meas hζ_bd (hunit hxU hfx) (hunit hyU hfy)
 
 omit [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)] [CompactSpace M] [T2Space M]
   [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in

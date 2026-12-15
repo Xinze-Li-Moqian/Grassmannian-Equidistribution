@@ -1,215 +1,113 @@
 module
 
 public import Grassmannian.Analysis.Fourier.Angles.CircleMeasure
-import Mathlib.Analysis.Normed.Algebra.Basic
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.LinearCombination
-
-/-!
-# A one-sided continuous circle function cannot vanish on an arc
-
-For z the negative first character, choose 0 < a < b < 1 such that
-q = (1-a z)/(1-b z) contracts on the support. Multiplication by q
-preserves vanishing positive moments in z and preserves the average.
-Iterating and taking the limit therefore kills the average.
--/
-
-open Filter
-open scoped Topology
-
+public import Mathlib.Analysis.Complex.AbsMax
+import Mathlib.Analysis.Complex.LocallyUniformLimit
+import Mathlib.Analysis.Analytic.IsolatedZeros
+open Complex Metric Filter Set
+open scoped Topology Interval
 namespace Grassmannian.Surfaces
-namespace ArcMoments
+local notation "Θ" => AddCircle (2 * Real.pi)
+local notation "𝔻" => ball (0 : ℂ) 1
 
-/-- Uniform separation from 1 on a compact arc allows a and b to be fixed. -/
-private theorem contract {z : ℂ} (hz : ‖z‖ = 1) {a b : ℝ} (hab : a < b)
-    (h : 2 * z.re < a + b) :
-    ‖(1 - (a : ℂ) * z) / (1 - (b : ℂ) * z)‖ < 1 := by
-  have sq (t : ℝ) : ‖1 - (t : ℂ) * z‖ ^ 2 = 1 - 2 * t * z.re + t ^ 2 := by
-    have hz' : z.re * z.re + z.im * z.im = 1 := by
-      rw [← Complex.normSq_apply, ← Complex.sq_norm, hz, one_pow]
-    rw [Complex.sq_norm, Complex.normSq_apply]
-    simp only [Complex.sub_re, Complex.sub_im, Complex.one_re, Complex.one_im,
-      Complex.re_ofReal_mul, Complex.im_ofReal_mul]
-    linear_combination t^2 * hz'
-  have hs : ‖1 - (a : ℂ) * z‖ ^ 2 < ‖1 - (b : ℂ) * z‖ ^ 2 := by
-    rw [sq, sq]
-    nlinarith only [mul_pos (sub_pos.mpr hab) (sub_pos.mpr h)]
-  have hl := lt_of_pow_lt_pow_left₀ 2 (norm_nonneg _) hs
-  rw [norm_div]
-  exact (div_lt_one ((norm_nonneg _).trans_lt hl)).mpr hl
+/-- Exponentially damp a disk-algebra function away from a boundary cap. -/
+public theorem disk_arc_unique {f : ℂ → ℂ} (hf : DiffContOnCl ℂ f 𝔻)
+    (h0 : ∀ᶠ t : Θ in 𝓝 0, f (angularVector t) = 0) :
+    EqOn f 0 (closedBall 0 1) := by
+  by_cases hn : ∀ t : Θ, f (angularVector t) = 0
+  · rw [← closure_ball _ one_ne_zero]
+    refine Complex.eqOn_closure_of_eqOn_frontier isBounded_ball hf diffContOnCl_const ?_
+    rw [frontier_ball _ one_ne_zero]
+    intro z hz
+    obtain ⟨t,rfl⟩ := angularVector_surjective (show ‖z‖ = 1 by simpa using hz)
+    exact hn t
+  obtain ⟨t,ht⟩ := not_forall.mp hn
+  obtain ⟨U,hU,ho,hm⟩ := _root_.mem_nhds_iff.mp h0
+  obtain ⟨p,hp,hmax⟩ := ho.isClosed_compl.isCompact.exists_isMaxOn
+    ⟨t, fun h ↦ ht (hU h)⟩ (continuous_re.comp angularVector.continuous).continuousOn
+  let a := (angularVector p).re
+  have ha : a < 1 := by
+    refine lt_of_le_of_ne ((re_le_norm _).trans_eq (angularVector_norm p)) ?_
+    intro h
+    have hi := Complex.sq_norm (angularVector p)
+    rw [angularVector_norm, normSq_apply, show (angularVector p).re = 1 from h] at hi
+    have he : angularVector p = 1 := Complex.ext h (by rw [one_im]; nlinarith)
+    apply hp
+    have h' : p = 0 := AddCircle.injective_toCircle (by positivity : 2 * Real.pi ≠ 0)
+      (Circle.coe_injective (by simpa [angularVector] using he))
+    exact h' ▸ hm
+  obtain ⟨C,hC⟩ := (isCompact_closedBall (0 : ℂ) 1).exists_bound_of_continuousOn
+    (show ContinuousOn f (closedBall 0 1) by rw [← closure_ball _ one_ne_zero]; exact hf.2)
+  have hC0 : 0 ≤ C := (norm_nonneg _).trans (hC 0 (mem_closedBall_self zero_le_one))
+  have vanish (z : ℂ) (hz : z ∈ 𝔻) (ha' : a < z.re) : f z = 0 := by
+    have hb (n : ℕ) : ‖f z‖ ≤ C * Real.exp (a - z.re) ^ n := by
+      let q := fun w : ℂ ↦ cexp (w - z) ^ n
+      have hq : Differentiable ℂ q := by unfold q; fun_prop
+      have hg : DiffContOnCl ℂ (fun w ↦ f w * q w) 𝔻 :=
+        ⟨hf.1.mul hq.differentiableOn,hf.2.mul hq.continuous.continuousOn⟩
+      have he : ‖f z * q z‖ = ‖f z‖ := by simp [q]
+      rw [← he]
+      refine Complex.norm_le_of_forall_mem_frontier_norm_le isBounded_ball hg ?_ (subset_closure hz)
+      rw [frontier_ball _ one_ne_zero]
+      intro w hw
+      rw [norm_mul]
+      by_cases hw' : f w = 0
+      · rw [hw',norm_zero,zero_mul]; positivity
+      refine mul_le_mul (hC w (sphere_subset_closedBall hw)) ?_ (norm_nonneg _) hC0
+      unfold q; rw [norm_pow, norm_exp,sub_re]
+      refine pow_le_pow_left₀ (Real.exp_pos _).le (Real.exp_le_exp.mpr (sub_le_sub ?_ le_rfl)) n
+      obtain ⟨s,rfl⟩ := angularVector_surjective (show ‖w‖ = 1 by simpa using hw)
+      exact hmax (show s ∈ Uᶜ from fun h ↦ hw' (hU h))
+    have hlim := (tendsto_pow_atTop_nhds_zero_of_lt_one (Real.exp_pos _).le
+      (Real.exp_lt_one_iff.mpr (sub_neg.mpr ha'))).const_mul C
+    rw [mul_zero] at hlim
+    exact norm_le_zero_iff.mp (ge_of_tendsto hlim (Eventually.of_forall hb))
+  obtain ⟨b,hb,hb'⟩ := exists_between (max_lt ha zero_lt_one)
+  have hm' : (b : ℂ) ∈ 𝔻 := by simpa [mem_ball, abs_of_pos (max_lt_iff.mp hb).2] using hb'
+  have he := (hf.1.analyticOnNhd isOpen_ball).eqOn_zero_of_preconnected_of_eventuallyEq_zero
+    (convex_ball _ _).isPreconnected hm' (by
+      filter_upwards [isOpen_ball.eventually_mem hm', (isOpen_lt (continuous_const (y := a)) continuous_re).eventually_mem
+        (show a < (b:ℂ).re from (max_lt_iff.mp hb).1)] with z hz ha' using vanish z hz ha')
+  rw [← closure_ball _ one_ne_zero]
+  exact he.of_subset_closure hf.2 continuousOn_const subset_closure Subset.rfl
 
-variable {A : Type*} [NormedCommRing A] [NormedAlgebra ℂ A]
-
-/-- If all strictly positive moments vanish, so does the constant moment.
-The same implication applies after multiplication by any fixed weight w. -/
-private theorem descend (T : A →L[ℂ] ℂ) {z q : A} {a b : ℂ}
-    (hb : ‖b • z‖ < 1) (hr : q = 1 + b • (z * q) - a • z)
-    (w : A) (hq : Tendsto (fun n : ℕ ↦ T (w * q ^ n)) atTop (𝓝 0))
-    (h : ∀ k : ℕ, T (z ^ (k+1) * w) = 0) : T w = 0 := by
-  have step (u : A) (hu : ∀ k : ℕ, T (z ^ (k+1) * u) = 0) :
-      ∀ k : ℕ, T (z ^ k * (u * q)) = T (z ^ k * u) := by
-    have recu (k : ℕ) : T (z ^ k * (u * q)) =
-        T (z ^ k * u) + b * T (z ^ (k+1) * (u * q)) := by
-      have he : z ^ k * (u * q) = z ^ k * u +
-          b • (z ^ (k+1) * (u * q)) - a • (z ^ (k+1) * u) := by
-        calc
-          _ = z ^ k * (u * (1 + b • (z * q) - a • z)) := by rw [← hr]
-          _ = _ := by
-            simp only [pow_succ, mul_sub, mul_add, mul_smul_comm, mul_one]
-            simp only [mul_assoc, mul_left_comm, mul_comm]
-      rw [he, map_sub, map_add, map_smul, map_smul, hu, smul_zero, sub_zero, smul_eq_mul]
-    have vanish (k : ℕ) : T (z ^ (k+1) * (u * q)) = 0 := by
-      have he (n : ℕ) : T (z ^ (k+1) * (u * q)) =
-          b ^ n * T (z ^ (k+1+n) * (u * q)) := by
-        induction n with
-        | zero => simp
-        | succ n ih =>
-          rw [ih, recu (k+1+n), show k+1+n = k+n+1 by omega, hu, zero_add, pow_succ b, mul_assoc]
-          rw [show k+n+1+1 = k+1+(n+1) by omega]
-      have ht := ((T.continuous.tendsto _).comp
-        ((tendsto_pow_atTop_nhds_zero_of_norm_lt_one hb).mul_const (z ^ (k+1) * (u * q))))
-      rw [zero_mul, map_zero] at ht
-      apply tendsto_nhds_unique tendsto_const_nhds (ht.congr _)
-      intro n
-      simp only [Function.comp_apply, smul_pow, smul_mul_assoc, map_smul, smul_eq_mul]
-      rw [he n, add_comm (k+1), pow_add z n (k+1), mul_assoc]
-    intro k
-    rw [recu, vanish, mul_zero, add_zero]
-  have hm (n k : ℕ) : T (z ^ k * (w * q ^ n)) = T (z ^ k * w) := by
-    induction n generalizing k with
-    | zero => simp
-    | succ n ih =>
-      rw [pow_succ, ← mul_assoc w, step (w * q ^ n) (fun i ↦ (by rw [ih, h])), ih]
-  apply tendsto_nhds_unique tendsto_const_nhds (hq.congr _)
-  intro n
-  simpa using hm n 0
-
-end ArcMoments
-
-open MeasureTheory Real
-
-
-local notation "Θ" => AddCircle (2 * π)
-local notation "𝕙" => @AddCircle.haarAddCircle (2 * π) _
-local notation "Z" => (AddCircle.fourier (-1) : C(Θ, ℂ))
-
-private noncomputable def averageArc : C(Θ, ℂ) →L[ℂ] ℂ :=
-  let I : C(Θ, ℂ) →ₗ[ℂ] ℂ :=
-    { toFun := fun f ↦ ∫ θ, f θ ∂𝕙
-      map_add' := fun f g ↦ integral_add
-        (f.continuous.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _))
-        (g.continuous.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _))
-      map_smul' := fun c f ↦ integral_smul c f }
-  I.mkContinuous 1 (fun f ↦ by
-    simpa only [I, LinearMap.coe_mk, AddHom.coe_mk, probReal_univ, mul_one, one_mul] using
-      norm_integral_le_of_norm_le_const (μ := 𝕙)
-        (Eventually.of_forall fun θ ↦ f.norm_coe_le_norm θ))
-
-private theorem arc_contract {T : Θ → ℂ} (h0 : ∀ᶠ θ in 𝓝 0, T θ = 0)
-    (hn : ∃ x, T x ≠ 0) :
-    ∃ (q : C(Θ, ℂ)) (a b : ℂ), ‖b • Z‖ < 1 ∧ q = 1 + b • (Z * q) - a • Z ∧
-      ∀ x, T x ≠ 0 → ‖q x‖ < 1 := by
-  obtain ⟨U,hU,hOp,hmem⟩ := mem_nhds_iff.mp h0
-  obtain ⟨x,hx⟩ := hn
-  have hc : Continuous (fun x ↦ (Z x).re) := Complex.continuous_re.comp (Z).continuous
-  obtain ⟨p,hp,hmax⟩ := (isClosed_compl_iff.mpr hOp).isCompact.exists_isMaxOn
-    ⟨x,fun h ↦ hx (hU h)⟩ hc.continuousOn
-  have hz (x : Θ) : ‖Z x‖ = 1 := Circle.norm_coe _
-  have hp' : (Z p).re < 1 := by
-    refine lt_of_le_of_ne ((Complex.re_le_norm _).trans_eq (hz p)) ?_
-    intro he
-    have hi : (Z p).im = 0 := by
-      have eq := Complex.sq_norm (Z p)
-      rw [hz, Complex.normSq_apply, he] at eq
-      nlinarith
-    have heq : Z p = Z 0 := by rw [AddCircle.fourier_eval_zero]; exact Complex.ext he hi
-    have hne : -p = -(0 : Θ) := by
-      apply AddCircle.injective_toCircle (by positivity : 2 * π ≠ 0)
-      apply Circle.coe_injective
-      simpa only [AddCircle.fourier_apply, neg_one_zsmul] using heq
-    exact hp ((neg_injective hne).symm ▸ hmem)
-  obtain ⟨a,ha,ha'⟩ := exists_between (max_lt hp' zero_lt_one)
-  obtain ⟨b,hb,hb'⟩ := exists_between ha'
-  have hb0 : 0 < b := ((le_max_right _ _).trans_lt ha).trans hb
-  have hd (x : Θ) : 1 - (b : ℂ) * Z x ≠ 0 := sub_ne_zero.mpr (by
-    intro he
-    have hn := congrArg norm he
-    rw [norm_one, norm_mul, hz, Complex.norm_of_nonneg hb0.le, mul_one] at hn
-    exact hb'.ne hn.symm)
-  let q : C(Θ, ℂ) := ⟨fun x ↦ (1 - (a : ℂ) * Z x) / (1 - (b : ℂ) * Z x),
-    (continuous_const.sub (continuous_const.mul (Z).continuous)).div
-      (continuous_const.sub (continuous_const.mul (Z).continuous)) hd⟩
-  refine ⟨q,a,b,?_,?_,fun x hx ↦ ArcMoments.contract (hz x) hb ?_⟩
-  · rw [norm_smul, Complex.norm_of_nonneg hb0.le, AddCircle.fourier_norm, mul_one]
-    exact hb'
-  · ext1 x
-    change q x = 1 + (b : ℂ) * (Z x * q x) - (a : ℂ) * Z x
-    have he : q x * (1 - (b : ℂ) * Z x) = 1 - (a : ℂ) * Z x := div_mul_cancel₀ _ (hd x)
-    linear_combination he
-  · have ht : (Z x).re ≤ (Z p).re := hmax (show x ∈ Uᶜ from fun h ↦ hx (hU h))
-    linarith [((le_max_left _ _).trans_lt ha : (Z p).re < a)]
-
-private theorem arc_limit (w q : C(Θ, ℂ)) (hq : ∀ x, w x ≠ 0 → ‖q x‖ < 1) :
-    Tendsto (fun n : ℕ ↦ averageArc (w * q ^ n)) atTop (𝓝 0) := by
-  have h := tendsto_integral_of_dominated_convergence (μ := 𝕙)
-    (F := fun n θ ↦ w θ * q θ ^ n) (f := fun _ ↦ (0 : ℂ)) (fun θ ↦ ‖w θ‖)
-    (fun n ↦ (w.continuous.mul (q.continuous.pow n)).aestronglyMeasurable)
-    (w.continuous.norm.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _))
-    (fun n ↦ Eventually.of_forall fun θ ↦ by
-      by_cases hw : w θ = 0
-      · simp [hw]
-      rw [norm_mul, norm_pow]
-      exact mul_le_of_le_one_right (norm_nonneg _) (pow_le_one₀ (norm_nonneg _) (hq θ hw).le))
-    (Eventually.of_forall fun θ ↦ by
-      by_cases hw : w θ = 0
-      · simp [hw]
-      simpa using (tendsto_pow_atTop_nhds_zero_of_norm_lt_one (hq θ hw)).const_mul (w θ))
-  rw [integral_zero] at h
-  exact h
-
-private theorem arc_power (k : ℕ) : Z ^ k = AddCircle.fourier (-(k:ℤ)) := by
-  induction k with
-  | zero => ext1 x; simp only [pow_zero, Nat.cast_zero, neg_zero, AddCircle.fourier_zero]; rfl
-  | succ k ih =>
-    rw [pow_succ, ih, Nat.cast_succ, neg_add]
-    ext1 x
-    exact AddCircle.fourier_add.symm
-
-/-- A continuous circle function with only nonpositive frequencies is determined
-by its values on any neighborhood of the identity. -/
-public theorem arc_unique (T : Θ → ℂ) (hT : Continuous T) (h0 : ∀ᶠ θ in 𝓝 0, T θ = 0)
-    (h : ∀ k : ℕ, ∫ θ, (AddCircle.fourier (-1) θ : ℂ) ^ (k+1) * T θ ∂𝕙 = 0) :
-    ∀ θ, T θ = 0 := by
-  by_contra! hn
-  obtain ⟨q,a,b,hb,hr,hq⟩ := arc_contract h0 hn
-  let F : C(Θ, ℂ) := ⟨T,hT⟩
-  have hm (n : ℕ) : ∀ j : ℤ, j < n → averageArc (AddCircle.fourier j * F) = 0 := by
-    induction n with
-    | zero =>
-      intro j hj
-      let k := (-j - 1).toNat
-      rw [show j = -((k+1:ℕ) : ℤ) by dsimp [k]; omega, ← arc_power]
-      exact h k
-    | succ n ih =>
-      intro j hj
-      obtain hlt | rfl := (show j ≤ (n:ℤ) by omega).lt_or_eq
-      · exact ih j hlt
-      apply ArcMoments.descend averageArc hb hr
-      · apply arc_limit
-        exact fun x hx ↦ hq x (fun hz ↦ hx (by rw [mul_apply, show F x = 0 from hz, mul_zero]))
-      intro k
-      rw [arc_power, ← mul_assoc, show (AddCircle.fourier _ * AddCircle.fourier _ : C(Θ,ℂ)) =
-        AddCircle.fourier (-((k+1:ℕ):ℤ) + n) from ContinuousMap.ext fun x ↦ AddCircle.fourier_add.symm]
-      exact ih _ (by omega)
-  have hc : AddCircle.fourierCoeff F = 0 := by
-    ext1 n
-    exact hm ((-n).toNat+1) (-n) (by omega)
-  have hs : Summable (AddCircle.fourierCoeff F) := by rw [hc]; exact summable_zero
-  have he := AddCircle.hasSum_fourier_series_of_summable hs
-  rw [hc] at he
-  have hzero : F = 0 := by simpa using he.tsum_eq.symm
-  obtain ⟨x,hx⟩ := hn
-  exact hx (congrArg (fun f : C(Θ,ℂ) ↦ f x) hzero)
+/-- An absolutely summable strictly one-sided series constant on an arc
+vanishes on the whole circle. The negative sign reflects the bilinear test pairing. -/
+public theorem arc_unique {F : Θ → ℂ} {a : ℕ → ℂ} (ha : Summable a)
+    (hs : ∀ θ, F θ = ∑' n : ℕ, AddCircle.fourier (-((n : ℤ) + 1)) θ * a n)
+    {c : ℂ} (h0 : ∀ᶠ θ in 𝓝 0, F θ = c) : ∀ θ, F θ = 0 := by
+  let g (n : ℕ) (z : ℂ) := z ^ (n + 1) * a n
+  let f (z : ℂ) := ∑' n, g n z
+  have hb (n : ℕ) (z : ℂ) (hz : z ∈ closedBall 0 1) : ‖g n z‖ ≤ ‖a n‖ := by
+    dsimp only [g]
+    rw [norm_mul, norm_pow]
+    exact mul_le_of_le_one_left (norm_nonneg _) (pow_le_one₀ (norm_nonneg _) (by simpa using hz))
+  have hg (n : ℕ) : Differentiable ℂ (g n) :=
+    by unfold g; fun_prop
+  have hf : DiffContOnCl ℂ f 𝔻 := DiffContOnCl.mk_ball
+    (Complex.differentiableOn_tsum_of_summable_norm (F := g) ha.norm
+      (fun n ↦ (hg n).differentiableOn) isOpen_ball
+      (fun n z hz ↦ hb n z (ball_subset_closedBall hz)))
+    (continuousOn_tsum (f := g) (fun n ↦ (hg n).continuous.continuousOn) ha.norm hb)
+  have he (t : Θ) : F t = f (angularVector (-t)) := by
+    rw [hs]
+    apply tsum_congr
+    intro n
+    simp only [g, angularVector, ContinuousMap.coe_mk, AddCircle.fourier_apply,
+      neg_zsmul, ← Nat.cast_succ, natCast_zsmul, smul_neg, ← AddCircle.toCircle_nsmul,
+      ← Circle.coe_pow]
+  have hneg : Tendsto (fun t : Θ ↦ -t) (𝓝 0) (𝓝 0) := by
+    simpa only [neg_zero, id_eq] using (tendsto_id (x := 𝓝 (0 : Θ))).neg
+  have hv := disk_arc_unique (hf.sub_const c) (by
+    filter_upwards [hneg.eventually h0] with t ht
+    simpa only [he, neg_neg, sub_eq_zero] using ht)
+  have hc : c = 0 := by
+    have h := sub_eq_zero.mp (hv (mem_closedBall_self zero_le_one))
+    simpa [f, g] using h.symm
+  subst c
+  intro t
+  rw [he]
+  exact sub_eq_zero.mp (hv (show angularVector (-t) ∈ closedBall 0 1 by
+    simp only [mem_closedBall, dist_zero_right, angularVector_norm, le_refl]))
 
 end Grassmannian.Surfaces

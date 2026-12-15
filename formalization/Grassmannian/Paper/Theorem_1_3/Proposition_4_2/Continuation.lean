@@ -1,4 +1,5 @@
 module
+import Grassmannian.Paper.Theorem_1_3.Proposition_4_2.ArcBridge
 
 public import Grassmannian.Analysis.Microlocal.AnalyticWaveFront
 public import Grassmannian.Analysis.Fourier.VerticalModes
@@ -595,7 +596,15 @@ theorem continuation (μ : ProbabilityMeasure S) (h : μ ∈ admissible g)
       (HasCompactSupport.of_compactSpace f) (subset_univ _)
     rw [hw_eq f hf] at h0
     exact sub_eq_zero.mp h0
-  exact recoverPositivePart g o ha μ h u a hu_part hu_eq
+  have hu_one : u (fun _ ↦ 1) = 0 :=
+    propagate_rotation_tests g o μ u hu_part _ (smoothTest_const 1) (u (fun _ ↦ 1))
+      (Eventually.of_forall fun _ ↦ rfl) 0
+  have ha_zero : a = 0 := by
+    have h1 := hu_eq (fun _ ↦ 1) (smoothTest_const 1)
+    simpa [hu_one, pairing] using h1.symm
+  have hzero (f : S → ℂ) (hf : SmoothTest o f) : u f = 0 := by
+    rw [hu_eq f hf, ha_zero, zero_mul]
+  exact ⟨ha_zero, recoverPositivePart g o ha μ h u hu_part hzero, hzero⟩
 
 end ContinuationMain
 

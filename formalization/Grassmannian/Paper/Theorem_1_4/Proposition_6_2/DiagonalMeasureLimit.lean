@@ -5,6 +5,7 @@ public import Grassmannian.Geometry.UnitTangentBundle.Surface
 public import Grassmannian.Geometry.Riemannian.Reference
 public import Grassmannian.Geometry.Riemannian.SmoothMetric
 public import Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent
+public import Grassmannian.Geometry.GeodesicCurrents.KleinCoverSection
 public import Grassmannian.Geometry.GeodesicCurrents.GeodesicCurrent
 public import Grassmannian.Geometry.GeodesicCurrents.LiouvilleCurrent
 public import Grassmannian.Geometry.Liouville.UnnormalizedLiouville
@@ -60,49 +61,6 @@ private lemma limit_unordered_pair_eq {u₁ w₁ u₂ w₂ : ℂ}
   rcases mul_eq_zero.mp hprod with h1 | h2
   · left; have hu : u₁ = u₂ := sub_eq_zero.mp h1; exact ⟨hu, by linear_combination hs - hu⟩
   · right; have hu : u₁ = w₂ := sub_eq_zero.mp h2; exact ⟨hu, by linear_combination hs - hu⟩
-
-private lemma limit_locallyCompactSpace_endpoint : LocallyCompactSpace limitEndpointSpace := by
-  let S : Set (ℂ × ℂ) :=
-    (fun p : limitCircle × limitCircle ↦ (p.1.val + p.2.val, p.1.val * p.2.val)) '' univ
-  have hS_comp : IsCompact S := isCompact_univ.image
-    (((continuous_subtypeVal.comp continuous_fst).add
-      (continuous_subtypeVal.comp continuous_snd)).prodMk
-      ((continuous_subtypeVal.comp continuous_fst).mul
-        (continuous_subtypeVal.comp continuous_snd)))
-  have : CompactSpace S := isCompact_iff_compactSpace.mp hS_comp
-  let U : Set S := {x : S | x.val.1 ^ 2 ≠ 4 * x.val.2}
-  have hUo : IsOpen U := isOpen_ne_fun
-    ((continuous_fst.comp continuous_subtypeVal).pow 2)
-    (continuous_const.mul (continuous_snd.comp continuous_subtypeVal))
-  have : LocallyCompactSpace U := hUo.locallyCompactSpace
-  have hqS : ∀ q : limitEndpointSpace, q.val ∈ S := fun q ↦ by
-    obtain ⟨u, w, hu, hw, _, hq⟩ := q.property
-    exact ⟨(⟨u, by simpa [limitCircle] using hu⟩, ⟨w, by simpa [limitCircle] using hw⟩),
-      mem_univ _, hq⟩
-  have hqU : ∀ q : limitEndpointSpace, (⟨q.val, hqS q⟩ : S) ∈ U := fun q heq ↦ by
-    obtain ⟨u, w, _, _, hne, hq⟩ := q.property
-    have hpair := Prod.mk.inj hq
-    have hsq : (u - w) ^ 2 = 0 := by
-      have h1 : (u + w) ^ 2 = 4 * (u * w) := by simpa [U, hpair.1, hpair.2] using heq
-      linear_combination h1
-    exact hne (sub_eq_zero.mp (sq_eq_zero_iff.mp hsq))
-  have hxE : ∀ x : U,
-      ∃ u w : ℂ, ‖u‖ = 1 ∧ ‖w‖ = 1 ∧ u ≠ w ∧ (u + w, u * w) = x.val.val := fun x ↦ by
-    obtain ⟨⟨u, w⟩, -, hq⟩ := x.val.property
-    refine ⟨u.val, w.val, by simp [limitCircle],
-      by simp [limitCircle], fun heq ↦ x.property ?_, hq⟩
-    have hpair := Prod.mk.inj hq
-    simp only [← hpair.1, ← hpair.2, heq]; ring
-  let e : limitEndpointSpace ≃ₜ U :=
-    { toFun := fun q ↦ ⟨⟨q.val, hqS q⟩, hqU q⟩
-      invFun := fun x ↦ ⟨x.val.val, hxE x⟩
-      left_inv := fun _ ↦ Subtype.ext rfl
-      right_inv := fun _ ↦ Subtype.ext (Subtype.ext rfl)
-      continuous_toFun :=
-        (continuous_subtypeVal.subtype_mk hqS).subtype_mk hqU
-      continuous_invFun :=
-        (continuous_subtypeVal.comp continuous_subtypeVal).subtype_mk hxE }
-  exact e.isClosedEmbedding.locallyCompactSpace
 
 private def limitMapEndpointFun (φ : limitCircle ≃ₜ limitCircle) (q : limitEndpointSpace) :
     limitEndpointSpace :=
@@ -215,6 +173,16 @@ private def limitInducedAction {Γ : Type*} [Group Γ]
     rw [hmul, hmul] at h1
     exact h1.trans h3.symm
 
+/-- A boundary action descends to unordered pairs, encoded by their sum and product. -/
+theorem exists_endpoint_action {Γ : Type*} [Group Γ]
+    (boundary : Γ →* (KleinCover.Circle ≃ₜ KleinCover.Circle)) :
+    ∃ action : Γ →* (KleinCover.Ends ≃ₜ KleinCover.Ends),
+      ∀ (δ : Γ) (u w : KleinCover.Circle) (q : KleinCover.Ends),
+        q.val = (u.val + w.val, u.val * w.val) →
+          (action δ q).val = ((boundary δ u).val + (boundary δ w).val,
+            (boundary δ u).val * (boundary δ w).val) :=
+  ⟨limitInducedAction boundary, fun δ u w q hq ↦ limitMapEndpointFun_val (boundary δ) u w q hq⟩
+
 private lemma recover_deck_boundary_domain
     {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
@@ -286,12 +254,7 @@ private lemma recover_deck_boundary_domain
   have hdeckE : ∀ (δ : FundamentalGroup M o) (x : UniversalCover o),
       (deck δ ⟨(e x).val, Metric.ball_subset_closedBall (e x).property⟩).val = (e (δ • x)).val :=
     fun δ x ↦ by simpa [conjPerm] using (hext δ).1 (e x)
-  let action₀ := limitInducedAction boundary
-  have hact : ∀ (δ : FundamentalGroup M o) (u w : limitCircle) (q : limitEndpointSpace),
-      q.val = (u.val + w.val, u.val * w.val) →
-        (action₀ δ q).val = ((boundary δ u).val + (boundary δ w).val,
-          (boundary δ u).val * (boundary δ w).val) :=
-    fun δ u w q hq ↦ limitMapEndpointFun_val (boundary δ) u w q hq
+  obtain ⟨action₀, hact⟩ := exists_endpoint_action boundary
   obtain ⟨hDom, _⟩ := Grassmannian.Surfaces.intersectionFundamentalDomain hAux o e hdist
     deck boundary action₀ hdeckE hbd hact
   exact ⟨deck, boundary, action₀, hdeckE, hbd, hact, hDom⟩
@@ -328,7 +291,7 @@ private lemma vague_unique_of_regular
       (@nhds _ (geodesicCurrents action).2 C)) :
     β = C := by
   let _ : TopologicalSpace (Measure limitEndpointSpace) := (geodesicCurrents action).2
-  have : LocallyCompactSpace limitEndpointSpace := limit_locallyCompactSpace_endpoint
+  have : LocallyCompactSpace limitEndpointSpace := KleinCover.ends_locallyCompact
   have : β.Regular := hβ
   have : C.Regular := hC
   refine Measure.ext_of_integral_eq_on_compactlySupported fun f ↦ ?_

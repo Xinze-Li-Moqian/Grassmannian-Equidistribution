@@ -35,16 +35,13 @@ private theorem rolle_crossing {f : Plane → ℝ} {x : ℝ} {U : Set Plane}
   have hcont : ContinuousOn (fun t ↦ f (u, t)) (uIcc 0 v) :=
     hf.comp (continuous_const.prodMk continuous_id).continuousOn fun _ ht ↦ (hseg _ ht).1
   have hEq : f (u, 0) = f (u, v) := (hz u (hseg 0 left_mem_uIcc).1).trans hzero.symm
-  change v ≠ 0 at hv
-  rcases hv.lt_or_gt with h | h
-  · rw [uIcc_of_ge h.le] at hcont
-    obtain ⟨t, ht, hder⟩ := exists_deriv_eq_zero h hcont hEq.symm
-    exact ⟨(u,t), ⟨ht.2.ne, hder⟩, (dist_comm _ _).trans_lt
-      (hseg t (by rw [uIcc_of_ge h.le]; exact Ioo_subset_Icc_self ht)).2⟩
-  · rw [uIcc_of_le h.le] at hcont
-    obtain ⟨t, ht, hder⟩ := exists_deriv_eq_zero h hcont hEq
-    exact ⟨(u,t), ⟨ht.1.ne', hder⟩, (dist_comm _ _).trans_lt
-      (hseg t (Icc_subset_uIcc (Ioo_subset_Icc_self ht))).2⟩
+  obtain ⟨t, ht, hder⟩ := exists_deriv_eq_zero (min_lt_max.mpr (Ne.symm hv)) hcont (by
+    rcases le_total 0 v with h | h
+    · simpa only [min_eq_left h, max_eq_right h] using hEq
+    · simpa only [min_eq_right h, max_eq_left h] using hEq.symm)
+  have ht0 : t ≠ 0 := fun he ↦ left_notMem_uIoo (a := 0) (b := v) (he ▸ ht)
+  exact ⟨(u,t), ⟨ht0, hder⟩, (dist_comm _ _).trans_lt
+    (hseg t (uIoo_subset_uIcc_self ht)).2⟩
 
 /-- Off-axis zeros accumulating at nonzero axis points arbitrarily close to
 the origin force every vertical derivative to vanish on the same interval. -/
@@ -105,13 +102,5 @@ public theorem zeroGerm_of_crossings
   have h : AnalyticAt ℝ (fun p ↦ Complex.normSq (f p)) 0 := (hr.mul hr).add (hi.mul hi)
   simpa only [Complex.normSq_eq_zero] using real_zero_germ _ h (by
     simpa only [Complex.normSq_eq_zero] using hx)
-
-/-- Original formulation with explicit vanishing along the axis. -/
-public theorem zeroGerm
-    (f : Plane → ℂ) (ha : AnalyticAt ℝ f 0) (hz : ∀ᶠ x in 𝓝 (0:ℝ), f (x,0) = 0)
-    (hx : ∃ᶠ x in 𝓝[≠] (0:ℝ), (x,0) ∈ closure {p : Plane | p.2 ≠ 0 ∧ f p = 0}) :
-    ∀ᶠ p in 𝓝 (0:Plane), f p = 0 := by
-  clear hz
-  exact zeroGerm_of_crossings f ha hx
 
 end Grassmannian.Surfaces

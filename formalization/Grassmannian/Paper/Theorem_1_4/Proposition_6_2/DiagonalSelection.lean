@@ -2,6 +2,7 @@ module
 
 public import Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws
 public import Grassmannian.Geometry.UnitTangentBundle.Surface
+public import Grassmannian.Geometry.Liouville.UnnormalizedLiouville
 public import Grassmannian.Geometry.Riemannian.SmoothMetric
 public import Grassmannian.MeasureTheory.OrbitalMeasures.Orbital
 public import Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent
@@ -150,7 +151,8 @@ private lemma continuous_conformal_fin
     exact haux Finset.univ
   exact g.continuous_conformal (f := fun t : P ↦ ∑ i : Fin m, t i • f i) hsmooth
 
-private lemma unnormalizedLiouville_invariance_diag
+/-- The unnormalized Liouville measure inherits both symmetries by scaling. -/
+lemma unnormalizedLiouville_invariance
     {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
@@ -408,7 +410,7 @@ private lemma diagonalSelection_stage
   have hBall : ∀ t ∈ K, gm t ∈ interior {k | NoConjugatePoints k} :=
     fun t ht ↦ hUO (hBallU t ht)
   have hEx : ∀ t ∈ K, ∃ Ct : GC, liouvilleCurrent (gm t) p hp Ct.val := fun t ht ↦ by
-    have hI := unnormalizedLiouville_invariance_diag (gm t)
+    have hI := unnormalizedLiouville_invariance (gm t)
     obtain ⟨⟨α, hα⟩, hrad⟩ := (Grassmannian.Surfaces.endpointCurrentRadon _ hAux
       (interior_subset (hBall t ht)) o e p hp hpe hdist deck boundary action
       hdeckE hdeckB hact).2 (unnormalizedLiouville _) hI.1 hI.2

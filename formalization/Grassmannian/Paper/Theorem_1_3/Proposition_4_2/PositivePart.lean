@@ -277,18 +277,7 @@ theorem positivePart (μ : ProbabilityMeasure S) (h : μ ∈ admissible g) :
     let RegularOn := fun (u : D) (V : Set S) (f : S → ℂ) ↦
       RepresentsOn o (liouville g) u f V ∧ ∀ c : AngularFrame o ω, ∀ z : S, z ∈ V ∩ c.source →
         AnalyticAt ℝ (f ∘ (c.chart L).symm) (c.chart L z)
-    let Ω := fun c : AngularFrame o ω ↦ (⟨c.target L, c.open_target L⟩ : Opens E)
-    let lawOn := fun (c : AngularFrame o ω) (u : D) (v : 𝓓'(Ω c, ℂ)) ↦
-      ∀ φ : 𝓓(Ω c, ℂ), v.complexPairing φ = u (c.source.indicator (φ ∘ c.chart L))
-    let Pos := fun u : D ↦
-      ∀ (c : AngularFrame o ω) (v : 𝓓'(Ω c, ℂ)), lawOn c u v →
-        ∀ (z : S) (ξ : E), z ∈ c.source → (c.chart L z, ξ) ∈ analyticWaveFront v →
-          ⟪ξ, deriv (fun t ↦ c.chart L (geodesicFlow g t z)) 0⟫ = 0 ∧
-          0 < ⟪ξ,L (0,1)⟫ ∧ ∀ (t : ℝ) (d : AngularFrame o ω),
-            geodesicFlow g t z ∈ d.source →
-            0 < ⟪ξ,fderiv ℝ (fun y ↦ c.chart L (geodesicFlow g (-t) ((d.chart L).symm y)))
-              (d.chart L (geodesicFlow g t z)) (L (0,1))⟫
-    ∃ u : D, Part μ u ∧ Expansion u (some 1) ∧ Pos u ∧
+    ∃ u : D, Part μ u ∧ Expansion u (some 1) ∧
     ∀ (z : S) (b : ℝ → ℝ),
       ContDiff ℝ ∞ b → HasCompactSupport b → Grassmannian.SmoothMetric.normalIndex g z b < 0 →
       ∃ (V : Set S) (f : S → ℂ), IsOpen V ∧ z ∈ V ∧ RegularOn u V f := by
@@ -321,7 +310,7 @@ theorem positivePart (μ : ProbabilityMeasure S) (h : μ ∈ admissible g) :
     · rw [hread k z hz]
     · have hfz : f z = 0 := image_eq_zero_of_notMem_tsupport fun h ↦ hz (hs h)
       simp [hfz]
-  have hbound := _root_.Grassmannian.Surfaces.analyticBound g o ha u
+  have hbound := _root_.Grassmannian.Surfaces.clear g o ha u
     ⟨hud, hflow, fun c ↦ by
       obtain ⟨a, ham, hab, hconv⟩ := hcharts c
       exact ⟨a, ham, fun _ _ _ ↦ ⟨1, by simp, ae_of_all _ fun x _ n ↦ hab n x⟩, hconv⟩⟩

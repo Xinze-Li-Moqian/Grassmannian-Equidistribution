@@ -10,6 +10,7 @@ public import Mathlib.Analysis.Calculus.BumpFunction.Basic
 public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 public import Mathlib.Analysis.SpecialFunctions.Arsinh
 public import Mathlib.Geometry.Manifold.Riemannian.PathELength
+import Mathlib.Topology.Compactification.OnePoint.Basic
 public import Mathlib.Topology.Homotopy.Lifting
 public import Mathlib.Topology.TietzeExtension
 public import Mathlib.Topology.UniformSpace.CompactConvergence
@@ -282,158 +283,35 @@ private lemma endpoint_min_sep (ψ : Endpoints →C_c ℝ) :
     simpa [Real.sqrt_sq (norm_nonneg (a - b))] using Real.sqrt_le_sqrt hle
   · refine ⟨1, zero_lt_one, fun x hx ↦ False.elim (hne ⟨x, subset_tsupport ψ hx⟩)⟩
 
-private def seqParamSet : Set ℝ :=
-  insert (0 : ℝ) (range (fun n : ℕ ↦ (1 : ℝ) / (n + 1 : ℝ)))
+/-- The compact parameter space for a convergent family, with the limit at infinity. -/
+private abbrev SeqParam := OnePoint ℕ
+private abbrev seqParamLim : SeqParam := OnePoint.infty
+private abbrev seqParamAt (n : ℕ) : SeqParam := n
 
-private abbrev SeqParam : Type := seqParamSet
+private instance : FirstCountableTopology SeqParam where
+  nhds_generated_countable a := by
+    cases a using OnePoint.rec with
+    | infty =>
+      rw [OnePoint.nhds_infty_eq, coclosedCompact_eq_cocompact, cocompact_eq_cofinite,
+        Nat.cofinite_eq_atTop]
+      infer_instance
+    | coe n => rw [OnePoint.nhds_coe_eq]; infer_instance
 
-private lemma seqParamSet_compact : IsCompact seqParamSet :=
-  tendsto_one_div_add_atTop_nhds_zero_nat.isCompact_insert_range
+private lemma tendsto_seqParamAt : Tendsto seqParamAt atTop (𝓝 seqParamLim) :=
+  (OnePoint.continuous_iff_from_nat id).mp continuous_id
 
-private instance : CompactSpace SeqParam :=
-  isCompact_iff_compactSpace.mp seqParamSet_compact
+private def metricOf {X : Type*} (g : X) (gSeq : ℕ → X) (a : SeqParam) : X :=
+  a.elim g gSeq
 
-private def seqParamLim : SeqParam := ⟨0, mem_insert 0 _⟩
-
-private def seqParamAt (n : ℕ) : SeqParam :=
-  ⟨(1 : ℝ) / (n + 1 : ℝ), mem_insert_of_mem _ (mem_range_self n)⟩
-
-private lemma tendsto_seqParamAt : Tendsto seqParamAt atTop (𝓝 seqParamLim) := by
-  rw [tendsto_subtype_rng]
-  exact tendsto_one_div_add_atTop_nhds_zero_nat
-
-private def metricOf {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-    [FiniteDimensional ℝ B] {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-    (g : SmoothMetric B M) (gSeq : ℕ → SmoothMetric B M) (a : SeqParam) : SmoothMetric B M :=
-  if h : a.val = 0 then g
-  else gSeq (Classical.choose ((mem_insert_iff.mp a.property).resolve_left h))
-
-private lemma metricOf_lim {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-    [FiniteDimensional ℝ B] {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-    (g : SmoothMetric B M) (gSeq : ℕ → SmoothMetric B M) :
-    metricOf g gSeq seqParamLim = g := by
-  simp [metricOf, seqParamLim]
-
-private lemma metricOf_at {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-    [FiniteDimensional ℝ B] {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-    (g : SmoothMetric B M) (gSeq : ℕ → SmoothMetric B M) (n : ℕ) :
-    metricOf g gSeq (seqParamAt n) = gSeq n := by
-  have hne : (seqParamAt n).val ≠ 0 := by simp only [seqParamAt]; positivity
-  unfold metricOf
-  rw [dite_eq_right_of_eq_false (eq_false hne)]
-  congr 1
-  generalize_proofs h
-  set m : ℕ := Classical.choose h
-  have hspec : (1 : ℝ) / ((m : ℝ) + 1) = (1 : ℝ) / ((n : ℝ) + 1) := Classical.choose_spec h
-  have hinv : (m : ℝ) + 1 = (n : ℝ) + 1 := by
-    have h1 := congrArg Inv.inv hspec
-    simpa [one_div] using h1
-  exact Nat.cast_injective (add_right_cancel hinv)
-
-private lemma metricOf_mem {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-    [FiniteDimensional ℝ B] {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-    (g : SmoothMetric B M) (gSeq : ℕ → SmoothMetric B M) (a : SeqParam) :
+private lemma metricOf_mem {X : Type*} (g : X) (gSeq : ℕ → X) (a : SeqParam) :
     metricOf g gSeq a ∈ insert g (range gSeq) := by
-  by_cases h : a.val = 0
-  · simp [metricOf, h]
-  · unfold metricOf
-    rw [dite_eq_right_of_eq_false (eq_false h)]
-    exact mem_insert_of_mem _ (mem_range_self _)
+  cases a using OnePoint.rec with
+  | infty => exact mem_insert _ _
+  | coe n => exact mem_insert_of_mem _ (mem_range_self n)
 
-private lemma seqParamAt_isolated (n : ℕ) :
-    ({seqParamAt n} : Set SeqParam) ∈ 𝓝 (seqParamAt n) := by
-  let ε : ℝ := 1 / ((n + 1 : ℝ) * (n + 2 : ℝ))
-  have hε : 0 < ε := by positivity
-  filter_upwards [Metric.ball_mem_nhds (seqParamAt n) hε] with y hy
-  rw [mem_singleton_iff]
-  by_cases hy0 : y.val = 0
-  · exfalso
-    have hdist : (1 : ℝ) / (n + 1 : ℝ) < ε := by
-      have h1 : |0 - (1 : ℝ) / (n + 1 : ℝ)| < ε := by
-        simpa [Metric.mem_ball, Subtype.dist_eq, Real.dist_eq, hy0, seqParamAt] using hy
-      rw [zero_sub, abs_neg, abs_of_pos (by positivity)] at h1
-      exact h1
-    have hlt : (n + 1 : ℝ) * (n + 2 : ℝ) < (n + 1 : ℝ) :=
-      (one_div_lt_one_div (by positivity) (by positivity)).mp hdist
-    nlinarith
-  · obtain ⟨m, hm⟩ := (mem_insert_iff.mp y.property).resolve_left hy0
-    have hy_eq : y = seqParamAt m := Subtype.ext hm.symm
-    suffices m = n by rw [hy_eq, this]
-    by_contra hmn
-    have hdist : |(1 : ℝ) / (m + 1 : ℝ) - 1 / (n + 1 : ℝ)| < ε := by
-      simpa [Metric.mem_ball, Subtype.dist_eq, Real.dist_eq, hy_eq, seqParamAt] using hy
-    have hden_pos : (0 : ℝ) < (m + 1 : ℝ) * (n + 1 : ℝ) := by positivity
-    have heq : (1 : ℝ) / (m + 1 : ℝ) - 1 / (n + 1 : ℝ) =
-        ((n + 1 : ℝ) - (m + 1 : ℝ)) / ((m + 1 : ℝ) * (n + 1 : ℝ)) := by field_simp
-    rw [heq, abs_div, abs_of_pos hden_pos] at hdist
-    rcases lt_or_gt_of_ne hmn with hlt | hgt
-    · have hmn_r : (m : ℝ) + 1 ≤ (n : ℝ) := by exact_mod_cast hlt
-      have hge1 : (1 : ℝ) ≤ (n + 1 : ℝ) - (m + 1 : ℝ) := by linarith
-      have hle_den : (m + 1 : ℝ) * (n + 1 : ℝ) ≤ (n + 1 : ℝ) * (n + 2 : ℝ) := by nlinarith
-      have hge_eps : ε ≤ |(n + 1 : ℝ) - (m + 1 : ℝ)| / ((m + 1 : ℝ) * (n + 1 : ℝ)) := by
-        rw [abs_of_pos (by linarith)]
-        exact div_le_div₀ (by linarith) hge1 hden_pos hle_den
-      linarith
-    · have hnm_r : (n : ℝ) + 1 ≤ (m : ℝ) := by exact_mod_cast hgt
-      have habs : |(n + 1 : ℝ) - (m + 1 : ℝ)| = (m : ℝ) - (n : ℝ) := by
-        rw [abs_sub_comm, abs_of_pos (by linarith)]; ring
-      rw [habs] at hdist
-      have hcross : ((m : ℝ) - (n : ℝ)) * ((n + 1 : ℝ) * (n + 2 : ℝ)) <
-          (m + 1 : ℝ) * (n + 1 : ℝ) := by
-        have := (div_lt_div_iff₀ hden_pos
-          (by positivity : (0 : ℝ) < (n + 1 : ℝ) * (n + 2 : ℝ))).mp hdist
-        linarith
-      have hcancel : ((m : ℝ) - (n : ℝ)) * (n + 2 : ℝ) < (m + 1 : ℝ) :=
-        lt_of_mul_lt_mul_right
-          (by linarith : ((m : ℝ) - (n : ℝ)) * (n + 2 : ℝ) * (n + 1 : ℝ) <
-            (m + 1 : ℝ) * (n + 1 : ℝ))
-          (by positivity)
-      nlinarith
-
-private lemma continuous_metricOf {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-    [FiniteDimensional ℝ B] {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
-    (g : SmoothMetric B M) (gSeq : ℕ → SmoothMetric B M)
-    (hconv : Tendsto gSeq atTop (𝓝 g)) :
-    Continuous (metricOf g gSeq) := by
-  rw [continuous_iff_continuousAt]
-  intro a
-  by_cases ha : a.val = 0
-  · have ha_eq : a = seqParamLim := Subtype.ext ha
-    subst ha_eq
-    rw [ContinuousAt, metricOf_lim, Filter.tendsto_def]
-    intro U hU
-    obtain ⟨N, hN⟩ := (hconv.eventually hU).exists_forall_of_atTop
-    have hball : Metric.ball (seqParamLim : SeqParam) (1 / (N + 1 : ℝ)) ∈ 𝓝 seqParamLim :=
-      Metric.ball_mem_nhds _ (by positivity)
-    filter_upwards [hball] with y hy
-    change metricOf g gSeq y ∈ U
-    by_cases hy0 : y.val = 0
-    · rw [show y = seqParamLim from Subtype.ext hy0, metricOf_lim]
-      exact mem_of_mem_nhds hU
-    · obtain ⟨n, hn⟩ := (mem_insert_iff.mp y.property).resolve_left hy0
-      have hy_eq : y = seqParamAt n := Subtype.ext hn.symm
-      rw [hy_eq, metricOf_at]
-      apply hN
-      have hdist : (1 : ℝ) / (n + 1 : ℝ) < 1 / (N + 1 : ℝ) := by
-        have h1 : |y.val - 0| < 1 / (N + 1 : ℝ) := by
-          simpa [Metric.mem_ball, Subtype.dist_eq, Real.dist_eq, seqParamLim] using hy
-        rw [sub_zero, hy_eq] at h1
-        change |(1 : ℝ) / (n + 1 : ℝ)| < 1 / (N + 1 : ℝ) at h1
-        rwa [abs_of_pos (by positivity)] at h1
-      have hlt : (N + 1 : ℝ) < (n + 1 : ℝ) :=
-        (one_div_lt_one_div (by positivity) (by positivity)).mp hdist
-      have : (N : ℝ) < (n : ℝ) := by linarith
-      exact le_of_lt (Nat.cast_lt.mp this)
-  · obtain ⟨n, hn⟩ := (mem_insert_iff.mp a.property).resolve_left ha
-    have ha_eq : a = seqParamAt n := Subtype.ext hn.symm
-    subst ha_eq
-    exact continuousAt_const.congr (Filter.eventually_of_mem (seqParamAt_isolated n)
-      fun y hy ↦ by rw [mem_singleton_iff.mp hy])
+private lemma continuous_metricOf {X : Type*} [TopologicalSpace X] (g : X) (gSeq : ℕ → X)
+    (hconv : Tendsto gSeq atTop (𝓝 g)) : Continuous (metricOf g gSeq) :=
+  (OnePoint.continuous_iff_from_nat _).mpr hconv
 
 private lemma lift_compact_lt_top
     {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
@@ -1370,8 +1248,8 @@ theorem currentTestRepresentation
   exact ⟨χ, r, 1, {z : Disk | ‖z.val‖ ≤ rOut} ×ˢ univ, fun j z ↦ F_param (seqParamAt j) z,
     F_param seqParamLim, hχ_smooth, hχ_supp, hχ_disk, hχ_nonneg, hr_pos, hr_lt_rOut.trans hrOut_lt,
     hχ_one, zero_lt_one, hK_comp,
-    fun j ↦ hFormula (seqParamAt j) (gSeq j) (metricOf_at g gSeq j).symm,
-    hFormula seqParamLim g (metricOf_lim g gSeq).symm,
+    fun j ↦ hFormula (seqParamAt j) (gSeq j) rfl,
+    hFormula seqParamLim g rfl,
     tendstoUniformly_of_compact_support F_param hF_cont ({z : Disk | ‖z.val‖ ≤ rOut} ×ˢ univ)
       hK_comp (fun a z hz ↦ hF_zero a z (fun hm ↦ hz ⟨hm, trivial⟩))⟩
 

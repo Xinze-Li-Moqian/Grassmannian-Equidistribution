@@ -3,10 +3,14 @@ module
 public import Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws
 public import Grassmannian.Geometry.UnitTangentBundle.Surface
 public import Grassmannian.Geometry.Riemannian.SmoothMetric
-import Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction
+import Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Minors
+import Grassmannian.Paper.Theorem_1_3.Lemma_3_1.WeakGap
 import Grassmannian.Paper.Theorem_1_3.Lemma_3_1.LiftSupport
-import Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity
-import Grassmannian.Paper.Theorem_1_3.Lemma_3_1.PositiveSolutions
+import Grassmannian.Paper.Theorem_1_3.Lemma_4_1.FlowInvariance
+import Grassmannian.Paper.Preliminaries.NegativeIndex
+import Grassmannian.MeasureTheory.Disintegration.SurfaceDisintegration
+import Grassmannian.Analysis.Fourier.AngularTests
+import TauCeti.MeasureTheory.Measure.Support
 import Grassmannian.Geometry.OrientationCover.DoubleCover
 
 /-!
@@ -29,6 +33,8 @@ namespace Grassmannian.Surfaces
 
 section Helpers
 
+open Transport Surface StrictPositive Bundle
+
 variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
   [Fact (finrank ℝ B = 2)]
 
@@ -43,13 +49,41 @@ private theorem supportInclusion_oriented
       (ν : Measure (UnitSphere k)).support := by
   intro z hz
   by_contra hs
-  obtain ⟨W, F, hW, hOrb, _, hRec, _⟩ := Grassmannian.Surfaces.regular k o ν hν z hz hs
-  obtain ⟨hSmooth, hProp⟩ :=
-    Grassmannian.Surfaces.positiveJacobi k o ν F hν z hz hs W hW hOrb hRec
-  exact (Grassmannian.Surfaces.positiveJacobiSolutions k z _
-    (hSmooth.of_le (by norm_num : (2 : WithTop ℕ∞) ≤ ∞))
-    (fun t ↦ lt_of_lt_of_le (by norm_num) (hProp t).1)
-    (fun t ↦ by linarith [(hProp t).2])).2 hz
+  let : RiemannianBundle (fun x : N ↦ TangentSpace 𝓘(ℝ, B) x) := ⟨k.toRiemannianMetric⟩
+  obtain ⟨β, hβ, hcomp, hn⟩ := (conjugateDirection_iff_negativeIndex k z).mp hz
+  obtain ⟨s,l,r,a,b,c,ha,hb,hc,hY⟩ := relation k o z
+    (Measure.isClosed_support.isOpen_compl.mem_nhds hs)
+    (hβ.of_le (by simp : (1 : WithTop ℕ∞) ≤ ∞)) hcomp hn
+  have had := adjoint k o ha.1 hb.1 hc.1 s l r hY
+  have hpos := positiveModes k o
+  obtain ⟨u, ⟨hu, huLim⟩, huRe, huX, -⟩ := hpos.1 _ (hpos.2 ν hν)
+  let φ := geodesicFlow k
+  let D := fun (t : ℝ) f x ↦ (Y k o t f x : ℂ)
+  have positive (t : ℝ) (f : UnitSphere k → ℝ) (hf : Test k o f)
+      (hp : ∀ x, 0 ≤ f x) (hfz : 0 < f z) (ht : tsupport f ⊆ ν.toMeasure.supportᶜ) :
+      0 < (u (D t f)).im := by
+    have hf' := smoothTest_comp_flow o hf (-t)
+    have he : D t f = fun x ↦ verticalDerivative o
+        (fun w ↦ (f (φ (-t) w) : ℂ)) (φ t x) := funext (Y_cast k o hf t)
+    erw [he, global_flow_invariance o u hu huX hf'.vertical t]
+    apply weakGap k o ν hν u huLim huRe (fun x ↦ f (φ (-t) x)) hf' (fun _ ↦ hp _)
+    · exact ⟨φ t z, by simpa only [← φ.map_add, neg_add_cancel, Flow.map_zero_apply] using hfz⟩
+    · intro x hx hmem
+      exact ht (tsupport_comp_subset_preimage f (φ.continuous_toFun (-t)) hx)
+        ((k.support_flow_iff hν (-t) x).mpr hmem)
+  have hp := add_pos (add_pos (positive s a ha.1 ha.2.1 ha.2.2.1 ha.2.2.2)
+    (positive l b hb.1 hb.2.1 hb.2.2.1 hb.2.2.2))
+    (positive r c hc.1 hc.2.1 hc.2.2.1 hc.2.2.2)
+  have ha' : SmoothTest o (D s a) := ha.1.transported k o s
+  have hb' : SmoothTest o (D l b) := hb.1.transported k o l
+  have hc' : SmoothTest o (D r c) := hc.1.transported k o r
+  have he : (fun x ↦ D s a x + D l b x + D r c x) = fun _ ↦ (0 : ℂ) := by
+    funext x
+    simp only [D, ← Complex.ofReal_add, had x, Complex.ofReal_zero]
+  have hzero : u (fun _ ↦ 0) = 0 := by simpa using hu.2.1 0 _ ha'
+  rw [← Complex.add_im, ← Complex.add_im, ← hu.1 _ _ ha' hb',
+    ← hu.1 _ _ (ha'.add hb') hc', he, hzero, Complex.zero_im] at hp
+  exact lt_irrefl _ hp
 
 /-- Step 2 helper: extract a `Fin 2`-indexed orientation from `TauCeti.Orientable`. -/
 private theorem exists_orientation_fin2

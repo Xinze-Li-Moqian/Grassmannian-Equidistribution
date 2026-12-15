@@ -6,6 +6,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
+import Grassmannian.Geometry.GeodesicCurrents.KleinCoverSection
 import Grassmannian.Paper.Theorem_1_4.Currents.JointEndpointContinuity
 import Grassmannian.MeasureTheory.Disintegration.TransverseDisintegration
 import Grassmannian.Paper.Theorem_1_4.Currents.UniformHyperbolicTracking
@@ -65,45 +66,6 @@ private theorem endpoint_coefficients_unit {a b : ℂ} {q : EndPairs}
   · have had := sub_eq_zero.mp h
     have hbc : b = c := by linear_combination hs - had
     exact ⟨had.symm ▸ hd, hbc.symm ▸ hc, fun he => hne (hbc.symm.trans (he.symm.trans had))⟩
-
-private theorem ends_locallyCompact : LocallyCompactSpace EndPairs := by
-  let coeff (p : Circle × Circle) := (p.1.val + p.2.val, p.1.val * p.2.val)
-  let C : Set (ℂ × ℂ) := range coeff
-  have hc : Continuous coeff := by fun_prop
-  let _ : CompactSpace C := isCompact_iff_compactSpace.mp (isCompact_range hc)
-  let U : Set C := {x | x.val.1 ^ 2 ≠ 4 * x.val.2}
-  have hU : IsOpen U := isOpen_ne_fun ((continuous_fst.comp continuous_subtypeVal).pow 2)
-    (continuous_const.mul (continuous_snd.comp continuous_subtypeVal))
-  let _ : LocallyCompactSpace U := hU.locallyCompactSpace
-  have hC (q : EndPairs) : q.val ∈ C := by
-    obtain ⟨a, b, ha, hb, _, hq⟩ := q.property
-    exact ⟨(⟨a, by simpa only [mem_sphere, dist_zero_right] using ha⟩,
-      ⟨b, by simpa only [mem_sphere, dist_zero_right] using hb⟩), hq⟩
-  have hdist (q : EndPairs) : (⟨q.val, hC q⟩ : C) ∈ U := by
-    obtain ⟨a, b, _, _, hab, hq⟩ := q.property
-    intro h
-    change q.val.1 ^ 2 = 4 * q.val.2 at h
-    rw [← hq] at h
-    have hz : (a - b) ^ 2 = 0 := by linear_combination h
-    exact hab (sub_eq_zero.mp (sq_eq_zero_iff.mp hz))
-  have hEnds (x : U) :
-      ∃ a b : ℂ, ‖a‖ = 1 ∧ ‖b‖ = 1 ∧ a ≠ b ∧ (a + b, a * b) = x.val.val := by
-    obtain ⟨⟨a,b⟩, h⟩ := x.val.property
-    change (a.val + b.val, a.val * b.val) = x.val.val at h
-    refine ⟨a.val, b.val, circle_norm a, circle_norm b, ?_, h⟩
-    intro heq
-    have hp := Prod.mk.inj h
-    apply x.property
-    rw [← hp.1, ← hp.2, heq]
-    ring
-  let homeo : EndPairs ≃ₜ U :=
-    { toFun := fun q ↦ ⟨⟨q.val, hC q⟩, hdist q⟩
-      invFun := fun x ↦ ⟨x.val.val, hEnds x⟩
-      left_inv := fun _ ↦ Subtype.ext rfl
-      right_inv := fun _ ↦ Subtype.ext (Subtype.ext rfl)
-      continuous_toFun := (continuous_subtypeVal.subtype_mk hC).subtype_mk hdist
-      continuous_invFun := (continuous_subtypeVal.comp continuous_subtypeVal).subtype_mk hEnds }
-  exact homeo.isClosedEmbedding.locallyCompactSpace
 
 private theorem compact_disk_norm {R : ℝ} (hR : R < 1) :
     IsCompact {z : Disk | ‖z.val‖ ≤ R} := by
@@ -736,7 +698,7 @@ private theorem endpoint_push_regular (g : SmoothMetric B M) (p : C(Disk, M))
     (τ : Measure Paths) (hτ : (endpointCurrent g p hp).2.1 ν τ)
     (ends : Paths → EndPairs) (hends : Measurable ends) (hae : ∀ᵐ c ∂τ, HasEnds c (ends c))
     (hvisits : CompactVisits g p) : (τ.map ends).Regular := by
-  let _ : LocallyCompactSpace EndPairs := ends_locallyCompact
+  let _ : LocallyCompactSpace EndPairs := KleinCover.ends_locallyCompact
   let _ : IsFiniteMeasureOnCompacts (τ.map ends) := ⟨fun K hK => by
     obtain ⟨_, R, _, _, hR, h⟩ := hvisits K hK
     exact endpoint_push_finite_on_compact g p hp ν τ hτ ends hends hae hK R hR 1 zero_lt_one

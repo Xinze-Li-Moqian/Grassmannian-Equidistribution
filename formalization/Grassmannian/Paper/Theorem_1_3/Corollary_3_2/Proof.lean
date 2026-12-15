@@ -1,6 +1,6 @@
 module
 
-public import Grassmannian.Paper.Theorem_1_3.Corollary_3_2.LengthFraction
+public import Grassmannian.Paper.Theorem_1_3.Corollary_3_2.OrbitalIndicator
 
 import Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Proof
 import Grassmannian.Paper.Preliminaries.ConjugatePoints

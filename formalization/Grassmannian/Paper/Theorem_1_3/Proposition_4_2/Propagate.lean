@@ -17,8 +17,8 @@ import Mathlib.MeasureTheory.Group.Integral
 
 /-! # Propagation by turns and geodesic segments
 
-A constant patch spreads around its base fiber by one-dimensional continuation
-on rotated tests. A flow translation then reaches every base point, where
+One-dimensional continuation of rotated tests shows that a constant patch
+vanishes on a neighborhood of its whole base fiber. A flow translation then reaches every base point, where
 one more turn reaches any specified direction.
 -/
 
@@ -91,29 +91,28 @@ private theorem connected_via_turn (P : S → Prop) (z : S) (hz : P z)
   change w.val.proj = maximalGeodesic IB M z.val.proj (‖v‖⁻¹ • v) ‖v‖
   rw [← riemannianExp_smul, smul_smul, mul_inv_cancel₀ (norm_ne_zero_iff.mpr h), one_smul, hv]
 
-/-- Angular continuation of each test propagates local constancy, first to a
-whole fiber, then via a geodesic and a second turn to any point. -/
+/-- The first turn forces vanishing, which then propagates by the flow and turns. -/
 theorem propagate (u : D) (a : ℂ) (V : Set S) :
     letI : R := ⟨g.toRiemannianMetric⟩
     IsDistribution o u → WeakFirstIntegral o u → IsOpen V → V.Nonempty →
     RepresentsOn o m u (fun _ ↦ a) V →
-    (∀ f : S → ℂ, SmoothTest o f →
-      (∀ᶠ t : Θ in 𝓝 0, u (fun z ↦ f (turn o t z)) = a * pairing m f) →
-      ∀ θ : Θ, u (fun z ↦ f (turn o θ z)) = a * pairing m f) →
-    ∀ f : S → ℂ, SmoothTest o f → u f = a * pairing m f := by
+    (∀ f : S → ℂ, SmoothTest o f → ∀ c : ℂ,
+      (∀ᶠ t : Θ in 𝓝 0, u (fun z ↦ f (turn o t z)) = c) →
+      ∀ θ : Θ, u (fun z ↦ f (turn o θ z)) = 0) →
+    ∀ f : S → ℂ, SmoothTest o f → u f = 0 := by
   let : R := ⟨g.toRiemannianMetric⟩
   let : RA := ha.bundle
   let : RS := IsContMDiffRiemannianBundle.of_le (n := ω) (n' := ∞) (by simp)
   intro hd hw hV hne hrep hrot
   obtain ⟨z, hz⟩ := hne
-  let P := fun w : S ↦ ∃ W : Set S, IsOpen W ∧ w ∈ W ∧ RepresentsOn o m u (fun _ ↦ a) W
+  let P := fun w : S ↦ ∃ W : Set S, IsOpen W ∧ w ∈ W ∧ RepresentsOn o m u (fun _ ↦ 0) W
   have hflow : ∀ w, P w → ∀ t, P (Φ t w) := by
     rintro w ⟨W,hW,hwW,hf⟩ t
     exact ⟨Φ t '' W, ((Φ).toHomeomorph t).isOpenMap W hW, mem_image_of_mem _ hwW,
       (analyticRep_translate g o ha hd hw
-        (f := fun _ ↦ a) ⟨hf, fun _ _ _ ↦ analyticAt_const⟩ t).1⟩
-  have hturn : ∀ w, P w → ∀ θ, P (turn o θ w) := by
-    rintro w ⟨W,hW,hwW,hf⟩ θ
+        (f := fun _ ↦ 0) ⟨hf, fun _ _ _ ↦ analyticAt_const⟩ t).1⟩
+  have hturn {w : S} {W : Set S} {b : ℂ} (hW : IsOpen W) (hwW : w ∈ W)
+      (hf : RepresentsOn o m u (fun _ ↦ b) W) (θ : Θ) : P (turn o θ w) := by
     have hc : Continuous (fun p : Θ × S ↦ turn o (-(θ+p.1)) p.2) :=
       (continuous_turn o).comp ((continuous_const.add continuous_fst).neg.prodMk continuous_snd)
     have hmem : turn o (-(θ+0)) (turn o θ w) ∈ W := by
@@ -121,36 +120,30 @@ theorem propagate (u : D) (a : ℂ) (V : Set S) :
     obtain ⟨A,hA,B',hB,hsub⟩ := mem_nhds_prod_iff.mp (hc.continuousAt.preimage_mem_nhds
       (x := (0,turn o θ w)) (hW.mem_nhds hmem))
     obtain ⟨U,hUB,hU,hu⟩ := _root_.mem_nhds_iff.mp hB
-    refine ⟨U,hU,hu,fun y _ ↦ smoothTest_const a y, ?_⟩
+    refine ⟨U,hU,hu,fun y _ ↦ smoothTest_const 0 y, ?_⟩
     intro f htest hs
     let ψ := fun y ↦ f (turn o θ y)
     have hψ : SmoothTest o ψ := htest.turn_test θ
-    have he : ∀ᶠ t : Θ in 𝓝 0, u (fun y ↦ ψ (turn o t y)) = a * pairing m ψ := by
+    have he : ∀ᶠ t : Θ in 𝓝 0, u (fun y ↦ ψ (turn o t y)) = b * pairing m ψ := by
       filter_upwards [hA] with t ht
-      let e : S ≃ₜ S := {
-        toFun := turn o (θ+t)
-        invFun := turn o (-(θ+t))
-        left_inv := fun y ↦ by simp [← turn_add]
-        right_inv := fun y ↦ by simp [← turn_add]
-        continuous_toFun := (continuous_turn o).comp (continuous_const.prodMk continuous_id)
-        continuous_invFun := (continuous_turn o).comp (continuous_const.prodMk continuous_id) }
       have hts : tsupport (fun y ↦ ψ (turn o t y)) ⊆ W := by
         simp only [ψ, ← turn_add]
-        rw [show (fun y ↦ f (turn o (θ+t) y)) = f ∘ e from rfl,
-          tsupport_comp_eq_preimage f e]
+        have hc' : Continuous (turn o (θ+t)) :=
+          (continuous_turn o).comp (continuous_const.prodMk continuous_id)
         intro y hy
-        have h1 : e.symm (e y) ∈ W := hsub (a := (t,e y)) ⟨ht, hUB (hs hy)⟩
-        rwa [e.symm_apply_apply] at h1
+        have h₁ := hsub (a := (t,turn o (θ+t) y))
+          ⟨ht, hUB (hs (tsupport_comp_subset_preimage f hc' hy))⟩
+        simpa only [mem_preimage, ← turn_add, neg_add_cancel, turn_zero] using h₁
       rw [hf.2 _ (hψ.turn_test t) hts, functionPairing, integral_const_mul]
-      exact congrArg (a * ·) (integral_turn g o ha t hψ)
-    have hval := hrot ψ hψ he (-θ)
-    rw [show pairing m ψ = pairing m f from integral_turn g o ha θ htest] at hval
+      exact congrArg (b * ·) (integral_turn g o ha t hψ)
     simpa only [ψ, ← turn_add, add_neg_cancel, turn_zero, functionPairing,
-      integral_const_mul, pairing] using hval
-  have hall := connected_via_turn g o ha P z ⟨V,hV,hz,hrep⟩ hflow hturn
-  have hre := regular_glue g o u (fun _ ↦ a) univ hd (fun y _ ↦ hall y)
+      zero_mul, integral_zero] using hrot ψ hψ _ he (-θ)
+  have hz' : P z := by simpa only [turn_zero] using hturn hV hz hrep 0
+  have hall := connected_via_turn g o ha P z hz' hflow (by
+    rintro w ⟨W,hW,hw,hf⟩
+    exact hturn hW hw hf)
+  have hre := regular_glue g o u (fun _ ↦ 0) univ hd (fun y _ ↦ hall y)
   intro f hf
-  rw [hre.2 f hf (subset_univ _), functionPairing, integral_const_mul]
-  rfl
+  simpa only [functionPairing, zero_mul, integral_zero] using hre.2 f hf (subset_univ _)
 
 end Grassmannian.Surfaces

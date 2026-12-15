@@ -5,14 +5,16 @@ public import Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws
 public import Grassmannian.Geometry.Riemannian.SmoothMetric
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticModel
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticApproximation
-import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SupportedMark
+import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SelectGenericJets
+import Grassmannian.Paper.Preliminaries.GenericBase
+import Grassmannian.Paper.Theorem_1_3.Corollary_3_2.Proof
+import Grassmannian.Geometry.Riemannian.Topology
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.NearbyHyperbolic
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.GenericKupkaSmale
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.OrientedMark
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.OpenMarked
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.DescendUniqueness
 import Grassmannian.Paper.Preliminaries.ClosedNoConjugate
-import Grassmannian.Paper.Theorem_1_3.Lemma_3_1.AnalyticSupport
 import Grassmannian.Paper.Preliminaries.ConjugatePoints
 import Grassmannian.Geometry.Jacobi.Index
 import Grassmannian.MeasureTheory.Probability.ChangeAtlas
@@ -61,16 +63,18 @@ private theorem densityOnModel [IsManifold IB ω M] (n : ℕ)
     (_root_.Grassmannian.Surfaces.closedNoConjugate (B := B) (M := M)).isOpen_compl
   let W := Subtype.val '' U
   have hW := hconj.isOpenMap_subtypeVal U hU
-  -- For support inclusion only the first metric needs to be analytic. Compactness transfers
-  -- a support hit to an open set where both generic conditions can be imposed.
-  have hd := analyticMetricDensity n ι hι
-  obtain ⟨k₀,hk₀,ha₀⟩ := hd.inter_open_nonempty W hW (hne.image _)
-  obtain ⟨z,hz⟩ := not_forall.mp (show ¬ NoConjugatePoints k₀ from by
-    obtain ⟨w,_,rfl⟩ := hk₀
-    exact w.property)
-  obtain ⟨g, hg, hj, ht, a, b, hb, hsupport, hneg⟩ :=
-    selectSupportedMark W hW k₀ hk₀ z (not_not.mp hz)
-      (fun μ hμ ↦ analyticSupportInclusion k₀ ha₀ μ hμ (not_not.mp hz))
+  -- Choose the generic metric first. Smooth support gives a conjugate
+  -- orbit for this very metric, with no transfer of support between metrics.
+  have := Grassmannian.smoothMetric_baire B M
+  have hgDense := dense_of_mem_residual (inter_mem (genericBase (B := B) (M := M))
+    (selectGenericJets (B := B) (M := M)))
+  obtain ⟨g, hg, ⟨γ, hγ⟩, hj, ht⟩ := hgDense.inter_open_nonempty W hW (hne.image _)
+  have hgC : ¬ NoConjugatePoints g := by
+    obtain ⟨w, _, rfl⟩ := hg
+    exact w.property
+  obtain ⟨i, hi⟩ := conjugateMember g γ hgC hγ
+  let a := γ i
+  obtain ⟨b, hb, hsupport, hneg⟩ := (indexCriterion (B := B) (M := M)).1 g a.point |>.mp hi
   obtain ⟨c, _, hhyper, htest⟩ :=
     _root_.Grassmannian.Surfaces.nearbyHyperbolic g hj a b hb hsupport hneg univ univ_mem
   have hKS := (_root_.Grassmannian.Surfaces.genericKupkaSmale g hj ht).1
@@ -81,7 +85,8 @@ private theorem densityOnModel [IsManifold IB ω M] (n : ℕ)
     · exact .inl ⟨ho, c, hh⟩
     · exact .inr ⟨ho, d, hd⟩
   have hMarked : IsOpen (markedLocus : Set G) := _root_.Grassmannian.Surfaces.openMarked
-  -- Return to the analytic locus after the marked configuration is open.
+  -- Analyticity is needed only for rigidity of the marked configuration.
+  have hd := analyticMetricDensity n ι hι
   obtain ⟨k, hk, hak⟩ :=
     hd.inter_open_nonempty (W ∩ markedLocus) (hW.inter hMarked) ⟨g,hg,hgMarked⟩
   obtain ⟨w', hw', he⟩ := hk.1

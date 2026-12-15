@@ -6,10 +6,10 @@ public import Grassmannian.Geometry.Riemannian.SmoothMetric
 public import Grassmannian.Geometry.UnitTangentBundle.Surface
 public import Grassmannian.Geometry.GaussBonnet.Euler
 public import Mathlib.Probability.Kernel.Basic
-import Grassmannian.Analysis.Fourier.SineSeries
+import Grassmannian.MeasureTheory.Probability.BallDifferentiation
+import Grassmannian.Analysis.Fourier.Angles.Herglotz
 import Grassmannian.Paper.Preliminaries.AngularDisintegration
 import Grassmannian.Geometry.UnitTangentBundle.AbsoluteSine
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
 import Mathlib.Probability.Kernel.Disintegration.Unique
 import Mathlib.Probability.Kernel.MeasurableIntegral
 
@@ -39,87 +39,17 @@ private lemma smul_measure_bind {X Y : Type*} [MeasurableSpace X] [MeasurableSpa
   rw [Measure.bind_apply hs (Kernel.aemeasurable κ), smul_apply,
     Measure.bind_apply hs (Kernel.aemeasurable κ), lintegral_smul_measure, smul_eq_mul]
 
-private lemma sineSeries_angle (θ φ : AddCircle (2 * π)) :
-    HasSum (fun n : ℕ ↦ (4 / π) *
-        (AddCircle.fourier (-(2 * (n + 1) : ℕ) : ℤ) θ *
-          conj (AddCircle.fourier (-(2 * (n + 1) : ℕ) : ℤ) φ)).re /
+/-- Specialize the mixed identity to equal laws. The sign of the angular
+coordinate disappears upon taking the squared norm. -/
+private lemma hasSum_angular_self {X : Type*} [MeasurableSpace X]
+    (μ : Measure X) [IsProbabilityMeasure μ] (ζ : X → ℂ)
+    (hm : Measurable ζ) (hb : ∀ z, ‖ζ z‖ ≤ 1) (hu : ∀ᵐ z ∂μ, ‖ζ z‖ = 1) :
+    HasSum (fun n : ℕ ↦ (4 / π) * ‖∫ z, (conj (ζ z)) ^ (2 * (n + 1)) ∂μ‖ ^ 2 /
         (4 * (n + 1 : ℝ) ^ 2 - 1))
-      (2 / π - |(Grassmannian.angularVector (θ - φ)).im|) := by
-  obtain ⟨t, rfl⟩ := QuotientAddGroup.mk_surjective θ
-  obtain ⟨s, rfl⟩ := QuotientAddGroup.mk_surjective φ
-  have hsin := (Grassmannian.Surfaces.sineSeries).1 (t - s)
-  have him : |(Grassmannian.angularVector
-      ((t : AddCircle (2 * π)) - (s : AddCircle (2 * π)))).im| = |Real.sin (t - s)| := by
-    rw [← QuotientAddGroup.mk_sub, Grassmannian.angularVector_coe,
-      Complex.exp_ofReal_mul_I_im]
-  rw [him]
-  refine hsin.congr_fun fun n ↦ ?_
-  congr 2
-  rw [← AddCircle.fourier_neg, neg_neg, AddCircle.fourier_apply, AddCircle.fourier_apply,
-    ← Circle.coe_mul, ← AddCircle.toCircle_add]
-  have harg : (-(2 * (n + 1) : ℕ) : ℤ) • (t : AddCircle (2 * π)) +
-      ((2 * (n + 1) : ℕ) : ℤ) • (s : AddCircle (2 * π)) =
-      ((-(2 * ((n : ℝ) + 1) * (t - s)) : ℝ) : AddCircle (2 * π)) := by
-    rw [← QuotientAddGroup.mk_zsmul, ← QuotientAddGroup.mk_zsmul, ← QuotientAddGroup.mk_add]
-    congr 1
-    simp only [zsmul_eq_mul]
-    push_cast
-    ring
-  rw [harg]
-  change (Grassmannian.angularVector
-    ((-(2 * ((n : ℝ) + 1) * (t - s)) : ℝ) : AddCircle (2 * π))).re = _
-  rw [Grassmannian.angularVector_coe, Complex.exp_ofReal_mul_I_re, Real.cos_neg]
-
-private lemma fourier_norm_one (n : ℤ) (θ : AddCircle (2 * π)) :
-    ‖AddCircle.fourier n θ‖ = 1 := by
-  rw [AddCircle.fourier_apply]
-  exact Circle.norm_coe _
-
-private lemma hasSum_angle_deficit_inner (ρ : ProbabilityMeasure (AddCircle (2 * π)))
-    (b : ℕ → ℝ) (hb_sum : Summable b)
-    (hbound : ∀ (n : ℕ) (z : ℂ), ‖z‖ ≤ 1 → |(4 / π) * z.re / (4 * (n + 1 : ℝ) ^ 2 - 1)| ≤ b n)
-    (θ : AddCircle (2 * π)) :
-    HasSum (fun n : ℕ ↦ (4 / π) *
-        (AddCircle.fourier (-(2 * (n + 1) : ℕ) : ℤ) θ *
-          conj (Grassmannian.angularMoment (ρ : Measure _) (2 * (n + 1)))).re /
-        (4 * (n + 1 : ℝ) ^ 2 - 1))
-      (2 / π - ∫ φ, |(Grassmannian.angularVector (θ - φ)).im|
-        ∂(ρ : Measure _)) := by
-  have h1 := hasSum_integral_of_dominated_convergence (μ := (ρ : Measure _))
-    (fun n _ ↦ b n)
-    (fun n ↦ (by fun_prop : Continuous fun φ : AddCircle (2 * π) ↦ (4 / π) *
-      (AddCircle.fourier (-(2 * (n + 1) : ℕ) : ℤ) θ *
-        conj (AddCircle.fourier (-(2 * (n + 1) : ℕ) : ℤ) φ)).re /
-      (4 * (n + 1 : ℝ) ^ 2 - 1)).aestronglyMeasurable)
-    (fun n ↦ Eventually.of_forall fun φ ↦ by
-      rw [Real.norm_eq_abs]
-      exact hbound n _ (by rw [norm_mul, RCLike.norm_conj, fourier_norm_one, fourier_norm_one,
-        mul_one]))
-    (Eventually.of_forall fun _ ↦ hb_sum)
-    (integrable_const _)
-    (Eventually.of_forall fun φ ↦ sineSeries_angle θ φ)
-  have hrhs : (∫ φ, (2 / π - |(Grassmannian.angularVector (θ - φ)).im|)
-      ∂(ρ : Measure _)) =
-      2 / π - ∫ φ, |(Grassmannian.angularVector (θ - φ)).im|
-        ∂(ρ : Measure _) := by
-    have hint_im : Integrable (fun φ : AddCircle (2 * π) ↦
-        |(Grassmannian.angularVector (θ - φ)).im|) (ρ : Measure _) :=
-      (by fun_prop : Continuous _).integrable_of_hasCompactSupport
-        (HasCompactSupport.of_compactSpace _)
-    rw [integral_sub (integrable_const _) hint_im, integral_const, probReal_univ, one_smul]
-  rw [hrhs] at h1
-  refine h1.congr_fun fun n ↦ ?_
-  rw [integral_div, integral_const_mul]
-  congr 2
-  have hint : Integrable (fun φ : AddCircle (2 * π) ↦
-      AddCircle.fourier (-(2 * (n + 1) : ℕ) : ℤ) θ *
-        conj (AddCircle.fourier (-(2 * (n + 1) : ℕ) : ℤ) φ)) (ρ : Measure _) :=
-    (by fun_prop : Continuous _).integrable_of_hasCompactSupport
-      (HasCompactSupport.of_compactSpace _)
-  have hcomm := Complex.reCLM.integral_comp_comm hint
-  simp only [Complex.reCLM_apply] at hcomm
-  rw [hcomm, integral_const_mul, integral_conj]
-  rfl
+      (2 / π - ∫ z, ∫ w, |(ζ z * star (ζ w)).im| ∂μ ∂μ) := by
+  refine (Angular.hasSum_angular_pair μ μ ζ hm hb hu hu).congr_fun fun n ↦ ?_
+  simp only [Complex.star_def, Complex.mul_conj, Complex.ofReal_re, Complex.normSq_eq_norm_sq,
+    ← map_pow, integral_conj, RCLike.norm_conj]
 
 private lemma hasSum_angle_deficit (ρ : ProbabilityMeasure (AddCircle (2 * π))) :
     HasSum (fun n : ℕ ↦ (4 / π) *
@@ -127,77 +57,18 @@ private lemma hasSum_angle_deficit (ρ : ProbabilityMeasure (AddCircle (2 * π))
         (4 * (n + 1 : ℝ) ^ 2 - 1))
       (2 / π - ∫ θ, ∫ φ, |(Grassmannian.angularVector (θ - φ)).im|
         ∂(ρ : Measure _) ∂(ρ : Measure _)) := by
-  obtain ⟨_, b, hb_sum, hb_le⟩ := Grassmannian.Surfaces.sineSeries
-  have hbound : ∀ (n : ℕ) (z : ℂ), ‖z‖ ≤ 1 →
-      |(4 / π) * z.re / (4 * (n + 1 : ℝ) ^ 2 - 1)| ≤ b n := by
-    intro n z hz
-    have hden : (0 : ℝ) < 4 * (n + 1 : ℝ) ^ 2 - 1 := by
-      have hn : (0 : ℝ) ≤ n := Nat.cast_nonneg n
-      nlinarith
-    have hre : |z.re| ≤ 1 := (Complex.abs_re_le_norm z).trans hz
-    have h0 := hb_le n 0
-    simp only [mul_zero, Real.cos_zero, mul_one] at h0
-    rw [abs_div, abs_mul, abs_of_pos (show (0 : ℝ) < 4 / π by positivity), abs_of_pos hden]
-    rw [abs_div, abs_of_pos (show (0 : ℝ) < 4 / π by positivity), abs_of_pos hden] at h0
-    calc (4 / π) * |z.re| / (4 * (n + 1 : ℝ) ^ 2 - 1)
-        ≤ (4 / π) * 1 / (4 * (n + 1 : ℝ) ^ 2 - 1) := by gcongr
-      _ = (4 / π) / (4 * (n + 1 : ℝ) ^ 2 - 1) := by rw [mul_one]
-      _ ≤ b n := h0
-  have houter := hasSum_integral_of_dominated_convergence (μ := (ρ : Measure _))
-    (fun n _ ↦ b n)
-    (fun n ↦ (by fun_prop : Continuous fun θ : AddCircle (2 * π) ↦ (4 / π) *
-      (AddCircle.fourier (-(2 * (n + 1) : ℕ) : ℤ) θ *
-        conj (Grassmannian.angularMoment (ρ : Measure _) (2 * (n + 1)))).re /
-      (4 * (n + 1 : ℝ) ^ 2 - 1)).aestronglyMeasurable)
-    (fun n ↦ Eventually.of_forall fun θ ↦ by
-      rw [Real.norm_eq_abs]
-      exact hbound n _ (by
-        rw [norm_mul, RCLike.norm_conj, fourier_norm_one, one_mul]
-        exact Grassmannian.norm_angularMoment_le _ _))
-    (Eventually.of_forall fun _ ↦ hb_sum)
-    (integrable_const _)
-    (Eventually.of_forall (hasSum_angle_deficit_inner ρ b hb_sum hbound))
-  have hrhs2 : (∫ θ, (2 / π - ∫ φ, |(Grassmannian.angularVector (θ - φ)).im|
-      ∂(ρ : Measure _)) ∂(ρ : Measure _)) =
-      2 / π - ∫ θ, ∫ φ, |(Grassmannian.angularVector (θ - φ)).im|
-        ∂(ρ : Measure _) ∂(ρ : Measure _) := by
-    have hcont : Continuous (fun q : AddCircle (2 * π) × AddCircle (2 * π) ↦
-        |(Grassmannian.angularVector (q.1 - q.2)).im|) :=
-      (Complex.continuous_im.comp
-        (Grassmannian.angularVector.continuous.comp
-          (continuous_fst.sub continuous_snd))).abs
-    have hmeas : StronglyMeasurable (fun θ : AddCircle (2 * π) ↦
-        ∫ φ, |(Grassmannian.angularVector (θ - φ)).im| ∂(ρ : Measure _)) :=
-      hcont.measurable.stronglyMeasurable.integral_prod_right'
-    have hint2 : Integrable (fun θ : AddCircle (2 * π) ↦
-        ∫ φ, |(Grassmannian.angularVector (θ - φ)).im| ∂(ρ : Measure _))
-        (ρ : Measure _) := by
-      refine Integrable.of_bound hmeas.aestronglyMeasurable 1 (Eventually.of_forall fun θ ↦ ?_)
-      have hnb := norm_integral_le_of_norm_le_const (μ := (ρ : Measure _))
-        (f := fun φ ↦ |(Grassmannian.angularVector (θ - φ)).im|) (C := 1)
-        (Eventually.of_forall fun φ ↦ by
-          rw [Real.norm_eq_abs, abs_abs]
-          exact (Complex.abs_im_le_norm _).trans
-            (Grassmannian.angularVector_norm _).le)
-      simpa [probReal_univ] using hnb
-    rw [integral_sub (integrable_const _) hint2, integral_const, probReal_univ, one_smul]
-  rw [hrhs2] at houter
-  refine houter.congr_fun fun n ↦ ?_
-  rw [integral_div, integral_const_mul]
-  congr 2
-  have hint : Integrable (fun θ : AddCircle (2 * π) ↦
-      AddCircle.fourier (-(2 * (n + 1) : ℕ) : ℤ) θ *
-        conj (Grassmannian.angularMoment (ρ : Measure _) (2 * (n + 1))))
-      (ρ : Measure _) :=
-    (by fun_prop : Continuous _).integrable_of_hasCompactSupport
-      (HasCompactSupport.of_compactSpace _)
-  have hcomm := Complex.reCLM.integral_comp_comm hint
-  simp only [Complex.reCLM_apply] at hcomm
-  rw [hcomm, integral_mul_const]
-  symm
-  change (Grassmannian.angularMoment (ρ : Measure _) (2 * (n + 1)) *
-    conj (Grassmannian.angularMoment (ρ : Measure _) (2 * (n + 1)))).re = _
-  rw [Complex.mul_conj, Complex.ofReal_re, Complex.normSq_eq_norm_sq]
+  have h := hasSum_angular_self (ρ : Measure _) angularVector angularVector.continuous.measurable
+    (fun z ↦ (angularVector_norm z).le) (Eventually.of_forall angularVector_norm)
+  simp_rw [angularVector_sub]
+  refine h.congr_fun fun n ↦ ?_
+  have he (θ : AddCircle (2 * π)) :
+      (conj (angularVector θ)) ^ (2 * (n + 1)) =
+        AddCircle.fourier (-(2 * (n + 1) : ℤ)) θ := by
+    rw [AddCircle.fourier_neg, fourier_radians, ← map_pow, ← zpow_natCast]
+    push_cast
+    rfl
+  simp_rw [he]
+  rfl
 
 section Geometry
 
@@ -403,157 +274,7 @@ private lemma ae_map_reversal_eq (g : SmoothMetric B M)
   filter_upwards [hκ_eq, hae₀] with x hxeq hx₀
   rw [hxeq, hx₀.1]
 
-/-! ### Step 2: Frame construction and fibrewise even-Fourier deficit identity -/
-
-private def frameOfPairEquiv (g : SmoothMetric B M) {x : M} {e f : UnitSphere g}
-    (he : baseProjection g e = x) (hf : baseProjection g f = x)
-    (hef : fibreDot g e f = 0) :
-    letI : RiemannianBundle (fun y : M ↦ TangentSpace 𝓘(ℝ, B) y) := ⟨g.toRiemannianMetric⟩
-    ℂ ≃ₗᵢ[ℝ] TangentSpace 𝓘(ℝ, B) x := by
-  letI : RiemannianBundle (fun y : M ↦ TangentSpace 𝓘(ℝ, B) y) := ⟨g.toRiemannianMetric⟩
-  have he' : e.val.proj = x := he
-  have hf' : f.val.proj = x := hf
-  let v₀ : TangentSpace 𝓘(ℝ, B) x := he' ▸ e.val.snd
-  let v₁ : TangentSpace 𝓘(ℝ, B) x := hf' ▸ f.val.snd
-  have hv₀ : ‖v₀‖ = 1 := by
-    obtain ⟨⟨bx, vx⟩, hvx⟩ := e
-    change bx = x at he'
-    subst bx
-    exact hvx
-  have hv₁ : ‖v₁‖ = 1 := by
-    obtain ⟨⟨by_, vy⟩, hvy⟩ := f
-    change by_ = x at hf'
-    subst by_
-    exact hvy
-  have horth : ⟪v₀, v₁⟫ = 0 := by
-    obtain ⟨⟨bx, vx⟩, hvx⟩ := e
-    obtain ⟨⟨by_, vy⟩, hvy⟩ := f
-    change bx = x at he'
-    change by_ = x at hf'
-    subst bx
-    subst by_
-    have h0 : g.inner x vx vy = 0 := by simpa [fibreDot] using hef
-    exact h0
-  have hon : Orthonormal ℝ ![v₀, v₁] := by
-    rw [orthonormal_iff_ite]
-    intro i j
-    fin_cases i <;> fin_cases j <;>
-      simp [hv₀, hv₁, horth, real_inner_comm]
-  have hcard : Fintype.card (Fin 2) = finrank ℝ (TangentSpace 𝓘(ℝ, B) x) := by
-    rw [Fintype.card_fin]
-    exact (show finrank ℝ (TangentSpace 𝓘(ℝ, B) x) = 2 from (Fact.out : finrank ℝ B = 2)).symm
-  let b : OrthonormalBasis (Fin 2) ℝ (TangentSpace 𝓘(ℝ, B) x) :=
-    (basisOfOrthonormalOfCardEqFinrank hon hcard).toOrthonormalBasis
-      (by rwa [coe_basisOfOrthonormalOfCardEqFinrank])
-  exact Complex.isometryOfOrthonormal b
-
-private abbrev frameOfPair (g : SmoothMetric B M) {x : M} {e f : UnitSphere g}
-    (he : baseProjection g e = x) (hf : baseProjection g f = x)
-    (hef : fibreDot g e f = 0) : fibreFrames g :=
-  letI : RiemannianBundle (fun y : M ↦ TangentSpace 𝓘(ℝ, B) y) := ⟨g.toRiemannianMetric⟩
-  ⟨x, frameOfPairEquiv g he hf hef⟩
-
-omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
-  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in
-private lemma frameOfPair_apply_one (g : SmoothMetric B M) {x : M} {e f : UnitSphere g}
-    (he : baseProjection g e = x) (hf : baseProjection g f = x)
-    (hef : fibreDot g e f = 0) :
-    letI : RiemannianBundle (fun y : M ↦ TangentSpace 𝓘(ℝ, B) y) := ⟨g.toRiemannianMetric⟩
-    frameOfPairEquiv g he hf hef 1 = ((show e.val.proj = x from he) ▸ e.val.snd) := by
-  let _ : RiemannianBundle (fun y : M ↦ TangentSpace 𝓘(ℝ, B) y) := ⟨g.toRiemannianMetric⟩
-  unfold frameOfPairEquiv
-  rw [Complex.isometryOfOrthonormal_apply]
-  simp [Basis.coe_toOrthonormalBasis, coe_basisOfOrthonormalOfCardEqFinrank]
-
-omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
-  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in
-private lemma frameOfPair_apply_I (g : SmoothMetric B M) {x : M} {e f : UnitSphere g}
-    (he : baseProjection g e = x) (hf : baseProjection g f = x)
-    (hef : fibreDot g e f = 0) :
-    letI : RiemannianBundle (fun y : M ↦ TangentSpace 𝓘(ℝ, B) y) := ⟨g.toRiemannianMetric⟩
-    frameOfPairEquiv g he hf hef Complex.I = ((show f.val.proj = x from hf) ▸ f.val.snd) := by
-  let _ : RiemannianBundle (fun y : M ↦ TangentSpace 𝓘(ℝ, B) y) := ⟨g.toRiemannianMetric⟩
-  unfold frameOfPairEquiv
-  rw [Complex.isometryOfOrthonormal_apply]
-  simp [Basis.coe_toOrthonormalBasis, coe_basisOfOrthonormalOfCardEqFinrank]
-
-omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
-  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in
-private lemma psi_framedDirection (g : SmoothMetric B M) {x : M} {e f : UnitSphere g}
-    (he : baseProjection g e = x) (hf : baseProjection g f = x)
-    (hef : fibreDot g e f = 0) (θ : AddCircle (2 * π)) :
-    letI : RiemannianBundle (fun y : M ↦ TangentSpace 𝓘(ℝ, B) y) := ⟨g.toRiemannianMetric⟩
-    let z := Grassmannian.UnitTangent.framedDirection
-      (I := 𝓘(ℝ, B)) (frameOfPair g he hf hef) θ
-    ((fibreDot g z e : ℂ) - Complex.I * fibreDot g z f) = AddCircle.fourier (-1 : ℤ) θ := by
-  let _ : RiemannianBundle (fun y : M ↦ TangentSpace 𝓘(ℝ, B) y) := ⟨g.toRiemannianMetric⟩
-  obtain ⟨⟨be, ve⟩, hve⟩ := e
-  obtain ⟨⟨bf, vf⟩, hvf⟩ := f
-  change be = x at he
-  change bf = x at hf
-  subst be
-  subst bf
-  let e' : UnitSphere g := ⟨⟨x, ve⟩, hve⟩
-  let f' : UnitSphere g := ⟨⟨x, vf⟩, hvf⟩
-  have he' : baseProjection g e' = x := rfl
-  have hf' : baseProjection g f' = x := rfl
-  let pFr : fibreFrames g := frameOfPair g (x := x) he' hf' hef
-  let z := Grassmannian.UnitTangent.framedDirection (I := 𝓘(ℝ, B)) pFr θ
-  have hze : fibreDot g z e' = (Grassmannian.angularVector θ).re := by
-    dsimp only [fibreDot, z, pFr, Grassmannian.UnitTangent.framedDirection]
-    rw [dite_eq_left (rfl : x = x)]
-    have h1 : ve = frameOfPairEquiv g (x := x) he' hf' hef 1 :=
-      (frameOfPair_apply_one g (x := x) he' hf' hef).symm
-    change ⟪frameOfPairEquiv g (x := x) he' hf' hef
-      (Grassmannian.angularVector θ), ve⟫ = _
-    rw [h1, (frameOfPairEquiv g (x := x) he' hf' hef).inner_map_map]
-    simp
-  have hzf : fibreDot g z f' = (Grassmannian.angularVector θ).im := by
-    dsimp only [fibreDot, z, pFr, Grassmannian.UnitTangent.framedDirection]
-    rw [dite_eq_left (rfl : x = x)]
-    have h1 : vf = frameOfPairEquiv g (x := x) he' hf' hef Complex.I :=
-      (frameOfPair_apply_I g (x := x) he' hf' hef).symm
-    change ⟪frameOfPairEquiv g (x := x) he' hf' hef
-      (Grassmannian.angularVector θ), vf⟫ = _
-    rw [h1, (frameOfPairEquiv g (x := x) he' hf' hef).inner_map_map]
-    simp
-  change ((fibreDot g z e' : ℂ) - Complex.I * fibreDot g z f') = _
-  rw [hze, hzf, Grassmannian.fourier_radians, zpow_neg_one]
-  have hinv : (Grassmannian.angularVector θ)⁻¹ =
-      conj (Grassmannian.angularVector θ) := by
-    change ((AddCircle.toCircle θ : ℂ)⁻¹) = _
-    rw [← Circle.coe_inv, Circle.coe_inv_eq_conj]
-    rfl
-  rw [hinv]
-  apply Complex.ext <;> simp
-
-omit [FiniteDimensional ℝ B] [CompactSpace M] [SecondCountableTopology M]
-  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in
-private lemma coeff_eq_angularMoment (g : SmoothMetric B M) {x : M} {e f : UnitSphere g}
-    (he : baseProjection g e = x) (hf : baseProjection g f = x)
-    (hef : fibreDot g e f = 0) (ρ : ProbabilityMeasure (AddCircle (2 * π))) (n : ℕ) :
-    letI : RiemannianBundle (fun y : M ↦ TangentSpace 𝓘(ℝ, B) y) := ⟨g.toRiemannianMetric⟩
-    let pFr := frameOfPair g he hf hef
-    let μ := (ρ : Measure (AddCircle (2 * π))).map
-      (Grassmannian.UnitTangent.framedDirection (I := 𝓘(ℝ, B)) pFr)
-    (∫ z, ((fibreDot g z e : ℂ) - Complex.I * fibreDot g z f) ^ n ∂μ) =
-      Grassmannian.angularMoment (ρ : Measure (AddCircle (2 * π))) (n : ℤ) := by
-  let _ : RiemannianBundle (fun y : M ↦ TangentSpace 𝓘(ℝ, B) y) := ⟨g.toRiemannianMetric⟩
-  dsimp only
-  set pFr := frameOfPair g he hf hef
-  have hm_psi : Measurable (fun z : UnitSphere g ↦
-      ((fibreDot g z e : ℂ) - Complex.I * fibreDot g z f) ^ n) :=
-    ((Complex.continuous_ofReal.measurable.comp (measurable_fibreDot_left g e)).sub
-      (measurable_const.mul
-        (Complex.continuous_ofReal.measurable.comp (measurable_fibreDot_left g f)))).pow_const n
-  have hfd := (Grassmannian.UnitTangent.continuous_framedDirection_at
-    (I := 𝓘(ℝ, B)) pFr).measurable
-  rw [integral_map hfd.aemeasurable hm_psi.aestronglyMeasurable]
-  refine integral_congr_ae (Eventually.of_forall fun θ ↦ ?_)
-  dsimp only
-  rw [psi_framedDirection g he hf hef θ, Grassmannian.fourier_radians,
-    Grassmannian.fourier_radians, zpow_neg_one, ← zpow_natCast,
-    ← zpow_neg_one, ← zpow_mul, neg_one_mul]
+/-! ### Step 2: The deficit in arbitrary orthonormal coordinates -/
 
 omit [Fact (finrank ℝ B = 2)] [CompactSpace M] [MeasurableSpace M] [BorelSpace M]
   [ConnectedSpace M] in
@@ -588,7 +309,8 @@ private lemma energy_eq_angle_integral (g : SmoothMetric B M) (pFr : fibreFrames
     (w := Grassmannian.UnitTangent.framedDirection (I := 𝓘(ℝ, B)) pFr φ) rfl]
   exact Grassmannian.UnitTangent.absoluteSine_frame pFr θ φ
 
-omit [CompactSpace M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in
+omit [FiniteDimensional ℝ B] [SecondCountableTopology M] [CompactSpace M]
+  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in
 private lemma hasSum_fibre_deficit (g : SmoothMetric B M)
     {x : M} {μ : Measure (UnitSphere g)} [IsProbabilityMeasure μ]
     (hfx : ∀ᵐ z ∂μ, baseProjection g z = x)
@@ -597,19 +319,28 @@ private lemma hasSum_fibre_deficit (g : SmoothMetric B M)
     let coeff := fun n : ℕ ↦ ∫ z, ((fibreDot g z e : ℂ) - Complex.I * fibreDot g z f) ^ n ∂μ
     HasSum (fun n : ℕ ↦ (4 / π) * ‖coeff (2 * (n + 1))‖ ^ 2 / (4 * (n + 1 : ℝ) ^ 2 - 1))
       (2 / π - ∫ z, ∫ w, √(1 - fibreDot g z w ^ 2) ∂μ ∂μ) := by
-  let _ : RiemannianBundle (fun y : M ↦ TangentSpace 𝓘(ℝ, B) y) := ⟨g.toRiemannianMetric⟩
-  set pFr := frameOfPair g he hf hef
-  have hfx' : ∀ᵐ z ∂μ, z.val.proj = pFr.proj := hfx
-  obtain ⟨ρ, hρ⟩ := Grassmannian.UnitTangent.exists_angleMeasure
-    (I := 𝓘(ℝ, B)) pFr μ hfx'
-  rw [← hρ]
-  have hsum := hasSum_angle_deficit ρ
-  rw [← energy_eq_angle_integral g pFr ρ] at hsum
-  refine hsum.congr_fun fun n ↦ ?_
-  have hc := coeff_eq_angularMoment g he hf hef ρ (2 * (n + 1))
-  dsimp only at hc ⊢
-  rw [hc]
-  norm_cast
+  let ζ : UnitSphere g → ℂ := fun z ↦ ⟨fibreDot g z e, fibreDot g z f⟩
+  have hm : Measurable ζ := Complex.equivRealProdCLM.symm.continuous.measurable.comp
+    ((measurable_fibreDot_left g e).prodMk (measurable_fibreDot_left g f))
+  have hu (z : UnitSphere g) (hz : baseProjection g z = x) : ‖ζ z‖ = 1 :=
+    (Angular.frame_coords_unit_and_sine g he hf hef hz).1
+  have hb (z : UnitSphere g) : ‖ζ z‖ ≤ 1 := by
+    by_cases hz : baseProjection g z = x
+    · exact (hu z hz).le
+    have he' : z.val.proj ≠ e.val.proj := fun h ↦ hz (h.trans he)
+    have hf' : z.val.proj ≠ f.val.proj := fun h ↦ hz (h.trans hf)
+    simp only [ζ, fibreDot, dite_eq_right he', dite_eq_right hf']
+    exact (norm_zero (E := ℂ)).le.trans zero_le_one
+  have hs := hasSum_angular_self μ ζ hm hb (hfx.mono hu)
+  have hi : (∫ z, ∫ w, |(ζ z * star (ζ w)).im| ∂μ ∂μ) =
+      ∫ z, ∫ w, √(1 - fibreDot g z w ^ 2) ∂μ ∂μ :=
+    integral_congr_ae (hfx.mono fun z hz ↦ integral_congr_ae (hfx.mono
+      (Angular.frame_coords_unit_and_sine g he hf hef hz).2))
+  have hc (z : UnitSphere g) :
+      conj (ζ z) = (fibreDot g z e : ℂ) - Complex.I * fibreDot g z f := by
+    apply Complex.ext <;> simp [ζ]
+  simp_rw [hi, hc] at hs
+  exact hs
 
 /-! ### Steps 3–4: Fibrewise bound and equality characterization -/
 
