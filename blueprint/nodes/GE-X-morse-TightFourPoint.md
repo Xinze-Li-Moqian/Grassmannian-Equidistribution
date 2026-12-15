@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TightFourPoint
 kind: lemma
-status: formalized
+status: accepted
 source: "Lang Prop"
 package: literature
 statement_inputs: [GE-X-morse-TightFunction]
@@ -64,3 +64,4 @@ The library provider `GrassmannianYangyang.Library.Hyperbolic.tightFourPoint` in
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_14a975911418 | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave2-review.md
+- 2026-12-14 | reviewer: ctx_65e96e50cb90 | scope: acceptance | verdict: pass | campaign/reviews/lead-19-tight-four-point-acceptance.md
