@@ -1,4 +1,4 @@
-# Coordinator handoff, 2026-12-15 03:55 UTC
+# Coordinator handoff, 2026-12-15 04:00 UTC
 
 This entry supersedes earlier routing and staffing notes. The paper Run is
 `run:run_cef001381d97`. The current coordinator is Codex session
@@ -9,7 +9,7 @@ The owner relay is `run:run_ab2819a145ec`, now Gemini session
 
 Keep all work local on `formalize-thm11`. Keep the eight-lead ceiling, one node per lead,
 the shared three-process Lean limit and the three external targets in `formalization.json`.
-Intake is off. The watcher recovered at 03:40 UTC. The next CRC milestone waits for all
+Intake is off. The watcher recovered at 03:40 UTC. The concluding CRC milestone waits for all
 three acceptances. Report the audited count and actual remaining assumptions of GE-T1.1 and
 GE-C1.2 to the current relay. The latest scoped importer check lists 15 for each.
 
@@ -22,18 +22,20 @@ GE-C1.2 to the current relay. The latest scoped importer check lists 15 for each
   external stub. SameDeltaExtension was sketched at 1d4a38ac4, linked at 973310130
   and passed scoped integration at 42e5f2c44. Lead 10 launched independent acceptance.
   GeodesicTracking (sketched at 6b9c5c8543) uses ContinuousTracking (sketched at
-  026e57d0f7, waiting for ForwardTracking) and ContinuousReplacement. Lead 10 is
-  checking a provider type mismatch in the latter before linking. Do not alter the frozen
-  statement. Expansion reviews were published at 22e894e0c and 9a4567ab7.
-- Eleven children are accepted through ReplacementLower (4d6cd6c1c) and TightRetraction
-  (3572fafe7f). Leads 18 and 20 confirmed their workers were released. Lead 21 holds
-  ThinPolygons (ctx_f255d33a0ddc), Lead 22 ProjectionBounds (ctx_4187143ee490) and
-  Lead 11 NearCase (ctx_c34053eb97f9). Lead 10 supplied a NearCase expansion at 4345f27b2.
-  Claims for follow-ups use the preceding dispatches of the same leads.
-- Lead 17 holds TightGeodesic (ctx_81d7baf233da, linked cfda0d3f8, candidate 92be8a1d8).
-  Lead 19 holds TightFourPoint (ctx_82b6332ee672, linked 62d76f1bb, candidate 8edf3c876).
-  Both launched independent acceptance. Each scoped manifest is under
-  campaign/reviews/literature-integration-GE-X-morse-<suffix>.json.
+  026e57d0f7) and ContinuousReplacement (helper scope corrected at 23cf83804, linked
+  at e988fabda, scoped PASS 040e385e0). ForwardTracking was sketched at db8ebc406 with two open theorem inputs,
+  FrameExists and PotentialGain. Lead 10 assigned the latter to ctx_eed18f539f20 and has a
+  FrameExists expansion reviewer. Expansion reviews were published at 22e894e0c and 9a4567ab7.
+- Thirteen children are accepted through ReplacementLower (4d6cd6c1c), TightRetraction
+  (3572fafe7f), TightFourPoint (804dbc5e5) and TightGeodesic (ad435c17f). Lead 21 has
+  ThinPolygons (candidate c92372089, ctx_f255d33a0ddc), Lead 22 ProjectionBounds
+  (8e8cdc771, reviewer ctx_0a79d2c97d45) and Lead 11 NearCase (b95ecec08, review
+  handoff ctx_45f8cd9b689b). Require independent review before acceptance. Each scoped
+  manifest is under campaign/reviews/literature-integration-GE-X-morse-<suffix>.json.
+- Lead 18 has ProjectionFirstCrossing (ctx_4f6f1ec73305), Lead 20 QuasiconvexThickening
+  (ctx_305dd81eba8d), Lead 17 RadialContraction (ctx_da605f8ba362), Lead 19
+  DyadicContraction (ctx_4c7348f66dda). Claims use the original registered dispatch of
+  each lead. Check sketches against frozen inputs, then link only after dependencies close.
 - Watcher milestone-20261215T0339Z-34784d9b stopped at preflight before building or
   auditing. Evidence and the list of 42 stale TauCeti targets are in 42f7b2c11.
   The relay routed CRC maintenance to ctx_32bc2cab0d8b (msg_cb8fd70e8b64).
