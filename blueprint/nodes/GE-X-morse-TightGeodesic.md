@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-TightGeodesic
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Lang Prop"
 package: literature
 statement_inputs: [GE-X-morse-TightFunction]
-proof_inputs: []
+proof_inputs: [GE-X-morse-TightMetric, GE-X-morse-TightRetraction]
 owner: unassigned
 interface_version: 1
 difficulty: standard

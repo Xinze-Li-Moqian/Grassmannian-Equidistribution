@@ -1,6 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Hyperbolic.TightFunction
+import GrassmannianYangyang.Library.Hyperbolic.TightGeodesic
 
 /-!
 # TightGeodesic
@@ -22,6 +23,7 @@ theorem tightGeodesic {X : Type*} [MetricSpace X] [Nonempty X]
     let D : (X → ℝ) → (X → ℝ) → ℝ := fun u v => ⨆ x : X, |u x - v x|
     ∃ c : ℝ → X → ℝ, c 0 = f ∧ c (D f g) = g ∧ (∀ t : ℝ, IsTightFunction (c t)) ∧
       ∀ s t : ℝ, s ∈ Icc 0 (D f g) → t ∈ Icc 0 (D f g) →
-        D (c s) (c t) = |s-t| := by sorry
+        D (c s) (c t) = |s-t| :=
+  GrassmannianYangyang.Library.Hyperbolic.tightGeodesic hf hg
 
 end GrassmannianYangyang.Hyperbolic
