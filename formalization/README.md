@@ -2,7 +2,7 @@
 
 The Lean library for [the manuscript](../overleaf/main.tex) on geodesic flows on closed connected surfaces. It has one Lake target and one root namespace. Import `Grassmannian.Paper.Main` for the four principal results, or `Grassmannian` to include the independent results and examples.
 
-**All four main results remain conditional.** The four proofs together reach seven of the nine [open inputs](Grassmannian/External/). Their statements are independent of all nine. The [research report](../research/PROOF_OPTIMIZATION.md) compares the alternatives. Each row counts distinct admitted theorems reached from the proof.
+**All four main results remain conditional.** The four proofs together reach all seven [open inputs](Grassmannian/External/). Their statements are independent of all seven. The [research report](../research/manuscript/RESEARCH_SUMMARY.md) compares the alternatives. Each row counts distinct admitted theorems reached from the proof.
 
 | Result | Statement | Proof in namespace `Grassmannian` | Inputs |
 |---|---|---|---:|
@@ -27,7 +27,7 @@ The common objects used in both the targets and the external statements live wit
 
 | Branch | Result | Start here |
 |---|---|---|
-| 1.3 | Lemma 3.1 | [Support inclusion](Grassmannian/Paper/Theorem_1_3/Lemma_3_1/Proof.lean) and the [Jacobi obstruction](Grassmannian/Paper/Theorem_1_3/Lemma_3_1/JacobiObstruction.lean) |
+| 1.3 | Lemma 3.1 | [Support inclusion](Grassmannian/Paper/Theorem_1_3/Lemma_3_1/Proof.lean) and the [Jacobi obstruction](Grassmannian/Paper/Theorem_1_3/Lemma_3_1/TransportPositivity.lean) |
 | | Corollary 3.2 | [Orbital indicator](Grassmannian/Paper/Theorem_1_3/Corollary_3_2/OrbitalIndicator.lean), [uniform lower bound](Grassmannian/Paper/Theorem_1_3/Corollary_3_2/LengthFraction.lean) and [existence](Grassmannian/Paper/Theorem_1_3/Corollary_3_2/Proof.lean) |
 | | Lemma 4.1 | [Analytic regularity at conjugate directions](Grassmannian/Paper/Theorem_1_3/Lemma_4_1/Proof.lean) |
 | | Proposition 4.2 | [Rigidity near a hyperbolic orbit](Grassmannian/Paper/Theorem_1_3/Proposition_4_2/Proof.lean) |
@@ -39,13 +39,13 @@ The common objects used in both the targets and the external statements live wit
 | | Lemma 6.1 | [Uniqueness](Grassmannian/Paper/Theorem_1_4/Lemma_6_1/Orbit.lean), [weak persistence](Grassmannian/Paper/Theorem_1_4/Lemma_6_1/Proof.lean) and [marked-length variation](Grassmannian/Paper/Theorem_1_4/Lemma_6_1/MarkedLength.lean) |
 | | Proposition 6.2 | [Diagonal limit](Grassmannian/Paper/Theorem_1_4/Proposition_6_2/DiagonalMeasureLimit.lean) and [selection for nearby metrics](Grassmannian/Paper/Theorem_1_4/Proposition_6_2/Proof.lean) |
 
-A numbered directory identifies the mathematical role of its files. Lean sometimes proves the result by a different route. For the four principal proofs the [analytic support lemma](Grassmannian/Paper/Theorem_1_3/Lemma_3_1/AnalyticSupport.lean) and [nearby selection](Grassmannian/Paper/Theorem_1_3/Proposition_4_4/GenericMetrics/SupportedMark.lean) replace smooth support. The [angular moment proof](Grassmannian/Analysis/Fourier/ArcMoments.lean) enables [global propagation](Grassmannian/Paper/Theorem_1_3/Proposition_4_2/Propagate.lean). The independent smooth version of 3.1 still uses [singular support](Grassmannian/External/SingularSupport.lean). The [three-time identity](Grassmannian/Geometry/Jacobi/ThreeTimes.lean) and [weak obstruction](Grassmannian/Geometry/Jacobi/Transport.lean) are available independently.
+[Weak angular positivity](Grassmannian/Paper/Theorem_1_3/Lemma_3_1/WeakGap.lean) and the [three-time relation](Grassmannian/Geometry/Jacobi/ThreeTimes.lean) give smooth support. [Selection](Grassmannian/Paper/Theorem_1_3/Proposition_4_4/GenericMetrics/SelectPrimeMark.lean) uses this theorem through Corollary 3.2. The analytic proof shares the scalar obstruction and retains the wavefront estimates. [Disk uniqueness](Grassmannian/Analysis/Fourier/ArcMoments.lean) supplies [propagation](Grassmannian/Paper/Theorem_1_3/Proposition_4_2/Propagate.lean).
 
 ## Add a result
 
-Reusable lemmas belong in [Analysis](Grassmannian/Analysis/), [Dynamics](Grassmannian/Dynamics/), [Geometry](Grassmannian/Geometry/), [MeasureTheory](Grassmannian/MeasureTheory/) or [Topology](Grassmannian/Topology/). These folders import neither `External` nor `Paper`. Each external statement uses only this infrastructure and upstream packages. Shared manuscript arguments belong under `Paper/Preliminaries`. A calculation particular to one theorem goes next to the result it serves. Independent applications live in [Examples](Grassmannian/Paper/Examples/).
+Reusable lemmas belong in [Analysis](Grassmannian/Analysis/), [Dynamics](Grassmannian/Dynamics/), [Geometry](Grassmannian/Geometry/), [MeasureTheory](Grassmannian/MeasureTheory/) or [Topology](Grassmannian/Topology/). These folders import neither `External` nor `Paper`. Each external statement uses only this infrastructure and upstream packages. Shared manuscript arguments belong under `Paper/Preliminaries`. A calculation particular to one theorem goes next to the result it serves. Independent examples remain available at commit `0980bccf`.
 
-The [obligation guide](../archive/lean/OBLIGATIONS.md) links each open statement to its first applications and suggests a proof strategy. [Bonahon](Grassmannian/External/Bonahon.lean) is the sole remaining input for 1.4. The [dependency map](../archive/lean/DEPENDENCIES.md) explains the reductions.
+The [obligation guide](../research/manuscript/REMAINING_OBLIGATIONS.md) links each open statement to its first applications and suggests a proof strategy. [Bonahon](Grassmannian/External/Bonahon.lean) is the sole remaining input for 1.4. The [dependency map](../research/manuscript/MANUSCRIPT_TO_LEAN.md) explains the reductions.
 
 ## Build and verify
 

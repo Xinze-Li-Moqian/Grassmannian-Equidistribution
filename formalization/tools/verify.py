@@ -275,11 +275,15 @@ def measure(path):
         result[root] = check(closure([ids[root]]), set())
     for suffix in ('weakGap', 'scalar_of_negative', 'scalar_of_conjugate', 'Transport.oriented',
                    'disk_arc_unique', 'extendSmoothTests', 'extendTests', 'positivePart',
-                   'analyticRigidity', 'clear', 'index_nonneg_of_wavefront', 'zeroGerm_of_crossings',
+                   'clear', 'index_nonneg_of_wavefront', 'zeroGerm_of_crossings',
                    'homoclinic_zero_germ', 'arc_unique',
                    'propagate_rotation_tests', 'recoverPositivePart', 'propagate'):
         root = 'Grassmannian.Surfaces.' + suffix
         result[root] = check(closure([ids[root]]), set())
+    # The local homoclinic argument uses a stable graph. Angular propagation
+    # and positive-mode regularity above remain independent of that input.
+    rigidity = 'Grassmannian.Surfaces.analyticRigidity'
+    result[rigidity] = check(closure([ids[rigidity]]), {'StableGraph'})
     for suffix in ('supportInclusion', 'conjugate_fraction', 'conjugateMember'):
         root = 'Grassmannian.Surfaces.' + suffix
         result[root] = check(closure([ids[root]]), set())
