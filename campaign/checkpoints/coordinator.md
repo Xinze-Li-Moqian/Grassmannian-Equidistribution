@@ -13,6 +13,9 @@ unchanged (only `by sorry` replaced). Stop a node and tell the relay if it needs
 - GE-X-morseTracking STOPPED (msg_83f3f2b38bcb: constant 92 needs AFP Morse_Gromov ~3400 + Bonk-Schramm ~1300 lines; told
   the relay msg_5d733e3e422d). Lead 8 closing out 2 report workers (run_c9495ae697d9), then release it (standing rule).
 - Lead 9 = agy neon high, ctx_1e7e60d0373b, on GE-X-liouville (c748003fe). morseIndex after liouville.
+- Lead 8 released and recorded ended (bce6e11a8). msg_3ce2db980d24 reopened morseTracking with constant 92 (AFP
+  Morse_Gromov_Theorem, ~5000 lines): Lead 10 = codex sol high, ctx_ba3e352a9d6f (f868ae6a0), plans child nodes. Report
+  to the relay when the subtree plan is frozen (node count, expected size) and when morseTracking is accepted.
 
 # CAMPAIGN STOPPED (2026-12-14 21:02 EST, msg_f33cbc765bbe)
 The goal is met and the campaign is stopped by decision. Do not resume or start new work.
