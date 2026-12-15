@@ -8958,3 +8958,29 @@
 {"at": "2026-12-14T22:58:12+00:00", "kind": "status", "summary": "GE-S6-convex: accepted -> audited (milestone-20261214T2149Z-9883c9e6)", "node": "GE-S6-convex", "from": "accepted", "to": "audited"}
 {"at": "2026-12-14T22:58:12+00:00", "kind": "status", "summary": "GE-S6-lift: accepted -> audited (milestone-20261214T2149Z-9883c9e6)", "node": "GE-S6-lift", "from": "accepted", "to": "audited"}
 {"at": "2026-12-14T22:58:12+00:00", "kind": "status", "summary": "GE-S6-parallel: accepted -> audited (milestone-20261214T2149Z-9883c9e6)", "node": "GE-S6-parallel", "from": "accepted", "to": "audited"}
+{"at": "2026-12-14T23:03:03+00:00", "kind": "lifecycle", "summary": "session watcher started (pid 62510)"}
+{"at": "2026-12-14T23:03:14+00:00", "kind": "lifecycle", "summary": "periodic runs resumed by owner (paused since 2026-12-14T23:03:04+00:00: run did not complete (no exit line for fetch-pending, advance, milestone, prune, custody))", "package": "coordination"}
+{"at": "2026-12-14T23:17:52+00:00", "kind": "lifecycle", "summary": "session watcher started (pid 64337)"}
+{"at": "2026-12-14T23:17:55+00:00", "kind": "lifecycle", "summary": "periodic runs resumed by owner (paused since 2026-12-14T23:17:52+00:00: run did not complete (no exit line for fetch-pending, advance, milestone, prune, custody))", "package": "coordination"}
+{"at": "2026-12-14T23:32:53+00:00", "kind": "lifecycle", "summary": "session watcher started (pid 66636)"}
+{"at": "2026-12-14T23:33:01+00:00", "kind": "lifecycle", "summary": "periodic runs resumed by owner (paused since 2026-12-14T23:32:53+00:00: run did not complete (no exit line for fetch-pending, advance, milestone, prune, custody))", "package": "coordination"}
+{"at": "2026-12-14T23:47:57+00:00", "kind": "lifecycle", "summary": "session watcher started (pid 69565)"}
+{"at": "2026-12-14T23:48:36+00:00", "kind": "lifecycle", "summary": "periodic runs resumed by owner (paused since 2026-12-14T23:47:58+00:00: run did not complete (no exit line for fetch-pending, advance, milestone, prune, custody))", "package": "coordination"}
+{"at": "2026-12-15T00:02:52+00:00", "kind": "lifecycle", "summary": "session watcher started (pid 72762)"}
+{"at": "2026-12-15T00:03:00+00:00", "kind": "lifecycle", "summary": "periodic runs resumed by owner (paused since 2026-12-15T00:02:53+00:00: run did not complete (no exit line for fetch-pending, advance, milestone, prune, custody))", "package": "coordination"}
+{"at": "2026-12-15T00:17:58+00:00", "kind": "lifecycle", "summary": "session watcher started (pid 76705)"}
+{"at": "2026-12-15T00:18:06+00:00", "kind": "lifecycle", "summary": "periodic runs resumed by owner (paused since 2026-12-15T00:17:58+00:00: run did not complete (no exit line for fetch-pending, advance, milestone, prune, custody))", "package": "coordination"}
+{"at": "2026-12-15T00:33:03+00:00", "kind": "lifecycle", "summary": "session watcher started (pid 79440)"}
+{"at": "2026-12-15T00:33:22+00:00", "kind": "lifecycle", "summary": "periodic runs resumed by owner (paused since 2026-12-15T00:33:03+00:00: run did not complete (no exit line for fetch-pending, advance, milestone, prune, custody))", "package": "coordination"}
+{"at": "2026-12-15T00:48:00+00:00", "kind": "lifecycle", "summary": "session watcher started (pid 82451)"}
+{"at": "2026-12-15T00:48:19+00:00", "kind": "lifecycle", "summary": "periodic runs resumed by owner (paused since 2026-12-15T00:48:00+00:00: run did not complete (no exit line for fetch-pending, advance, milestone, prune, custody))", "package": "coordination"}
+{"at": "2026-12-15T01:02:56+00:00", "kind": "lifecycle", "summary": "session watcher started (pid 86520)"}
+{"at": "2026-12-15T01:03:29+00:00", "kind": "lifecycle", "summary": "periodic runs resumed by owner (paused since 2026-12-15T01:02:56+00:00: run did not complete (no exit line for fetch-pending, advance, milestone, prune, custody))", "package": "coordination"}
+{"at": "2026-12-15T01:17:53+00:00", "kind": "lifecycle", "summary": "session watcher started (pid 92939)"}
+{"at": "2026-12-15T01:18:02+00:00", "kind": "lifecycle", "summary": "periodic runs resumed by owner (paused since 2026-12-15T01:17:54+00:00: run did not complete (no exit line for fetch-pending, advance, milestone, prune, custody))", "package": "coordination"}
+{"at": "2026-12-15T01:32:55+00:00", "kind": "lifecycle", "summary": "session watcher started (pid 96188)"}
+{"at": "2026-12-15T01:33:05+00:00", "kind": "lifecycle", "summary": "periodic runs resumed by owner (paused since 2026-12-15T01:32:55+00:00: run did not complete (no exit line for fetch-pending, advance, milestone, prune, custody))", "package": "coordination"}
+{"at": "2026-12-15T01:47:53+00:00", "kind": "lifecycle", "summary": "session watcher started (pid 220)"}
+{"at": "2026-12-15T01:48:05+00:00", "kind": "lifecycle", "summary": "periodic runs resumed by owner (paused since 2026-12-15T01:47:54+00:00: run did not complete (no exit line for fetch-pending, advance, milestone, prune, custody))", "package": "coordination"}
+{"at": "2026-12-15T02:01:24+00:00", "kind": "lifecycle", "summary": "released dispatch ctx_6b3063b291d6 (requested): stopped ctx_6b3063b291d6 (was ready); released ctx_6b3063b291d6", "dispatch": "ctx_6b3063b291d6", "ended": true, "role": "intake", "package": "main", "agent": "antigravity", "model": "gemini-4-hydrogen-medium", "minutes": 1670}
+{"at": "2026-12-15T02:01:30+00:00", "kind": "decision", "summary": "Campaign finished and stopped: watcher stopped with periodic runs paused, intake ctx_6b3063b291d6 released, retained worker terminals ctx_a82f078a48ce and ctx_638567d05962 released", "by": "owner", "quote": "The goal is met, and the owner decided to stop the campaign.", "source": "msg_f33cbc765bbe"}

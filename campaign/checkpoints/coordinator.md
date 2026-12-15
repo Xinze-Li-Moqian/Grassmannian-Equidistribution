@@ -1,3 +1,11 @@
+# CAMPAIGN STOPPED (2026-12-14 21:02 EST, msg_f33cbc765bbe)
+The goal is met and the campaign is stopped by decision. Do not resume or start new work.
+- Session watcher not running; periodic runs left PAUSED (no leftover lake/lean/rsync processes).
+- Intake ctx_6b3063b291d6 stopped and released; retained finished workers ctx_a82f078a48ce and ctx_638567d05962 released.
+  No lead, reviewer or worker dispatch remains open. Hourly push and keep-alive automations were removed separately.
+- Final state: milestone-20261214T2149Z-9883c9e6 PASS (published 9817d25f8); 128 audited, 97 accepted (conditional on
+  cited stubs), 25 cited/external stubs. Branch not pushed after e95fe08c3.
+
 # Coordinator checkpoint: Theorem 1.1 campaign (chat coordinator, phoenix account, 2026-12-13 ~18:40 EST)
 
 This coordinator: orca_session_id:7e1fa106-… (Claude Opus 5.5 medium), which took over from 780e853f-… (handover 2). Earlier checkpoints are in git history.
