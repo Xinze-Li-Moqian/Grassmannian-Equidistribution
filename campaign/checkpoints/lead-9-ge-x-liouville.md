@@ -1,0 +1,22 @@
+# Lead 9 Checkpoint — GE-X-liouville
+
+- **Target:** `GE-X-liouville` (`GrassmannianYangyang.externalLiouville`, fingerprint `n1:0000000087dae9ec`, status `formalized`, independent acceptance review: **PASS**)
+- **Lead config:** `antigravity / gemini-4-neon-high / default`, pool index 1, Task `task_1f967a5e6855`, Dispatch `ctx_1e7e60d0373b`, child Run `run_651c2fe383e0`
+- **Branch & Proof Commit:** `formalize-thm11` @ `3de565a954287a6c7e916acb14034b944ef6adc1`
+- **Committed blob receipt-hashes at `3de565a954287a6c7e916acb14034b944ef6adc1` (`campaign_ops.py receipt-hashes`):**
+  - `blueprint/nodes/GE-X-liouville.md`: `e3507e70ad08310c83b92eb1867c1eba6774491d5ed4e04d45cd09cdb63072d1`
+  - `formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ExternalLiouville.lean`: `53f1feb1e4c25913915008d52fcaf6f76dd7fd9b54913c37059219e5a11ebb41`
+  - `formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/CartanLiouvilleMeasure.lean`: `c31d9fba4e006c7c1b1c747230ef1b6079ffbd53085b1915871a0c209044ee65`
+  - `formalization_Yangyang/GrassmannianYangyang/Library/Dynamics/GeodesicLiouville.lean`: `c4b28272901fcd9811ba2f84d493ccc08e78b4926c7a9258457b4b5203a33a0b`
+  - `formalization_Yangyang/GrassmannianYangyang/Provider/Paper/ExternalLiouville.lean`: `cf44335ef82dbf8bc645422fe1695f9aa0838cb34ec0e4656682e398bd1f6519`
+- **Verification completed:**
+  - `lake build GrassmannianYangyang.Frozen.Paper.ExternalLiouville` (exit 0, `.lake/logs/lead-9-frozen.log`)
+  - `quality_report.py --json --linters` on all 4 Lean files (exit 0, `failing_files: 0`, `.lake/logs/lead-9-quality.json`, `.lake/logs/lead-9-quality-frozen.json`)
+  - Detached check `check_blueprint.py --lean GE-X-liouville` (`OK GE-X-liouville: external; detached provider proved`, exit 0, `.lake/logs/lead-9-detached-lean.log`)
+  - Reclassification and status advance `--set-status GE-X-liouville sketched` -> `formalized` -> `--lean GE-X-liouville` (`OK GE-X-liouville: proved`, exit 0, `.lake/logs/lead-9-lean-final.log`)
+  - Independent acceptance review (`claude / claude-opus-5-5 / medium`, `task_29a9836b9640`, `ctx_b57895ad923a`): **PASS** (`campaign/reviews/GE-X-liouville-acceptance.md`), including `check_blueprint.py --lean GE-X-liouville --deep` (`OK GE-X-liouville: proved`, standard axioms only) and independent copy to `run:run_cef001381d97`.
+- **Subordinate workers / reviewer in `run_651c2fe383e0` (all settled, completions recorded, and released):**
+  - Worker 1 (`worker_hard`, `antigravity/gemini-4-neon-medium`): `task_daa0a730386d` / `ctx_d90667d42a70` -> `campaign/worker-reports/ge-x-liouville-flow-api.md` (released)
+  - Worker 2 (`worker_routine`, `antigravity/gemini-4-neon-low`): `task_eee2654a1ccb` / `ctx_a537a8e98740` -> `campaign/worker-reports/ge-x-liouville-measure-bridge.md` (released)
+  - Acceptance reviewer (`reviewer`, `claude/claude-opus-5-5/medium`): `task_29a9836b9640` / `ctx_b57895ad923a` -> `campaign/reviews/GE-X-liouville-acceptance.md` (released)
+- **Next step:** Commit acceptance review evidence on `formalize-thm11`, record `final_result`, and send `worker_done` to coordinator (`run:run_cef001381d97`). Coordinator owns advancing `GE-X-liouville` from `formalized` to `audited`.
