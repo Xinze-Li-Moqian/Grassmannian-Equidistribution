@@ -36,7 +36,19 @@ Nonemptiness is used to form the tight span and is supplied by f(a) in the paper
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. Form Lang's tight span with its sup metric, embed by distance functions, use the retracted affine paths for geodesicity, and transfer the four-point bound at parameter $2\delta$.
+
+### Step 1: Assemble the metric on the tight functions
+
+Justification: Put $Y=\{f:X\to\mathbb{R}\mid f\text{ is tight}\}$ and give it distance $D(f,g)=\sup_x|f(x)-g(x)|$. TightMetric supplies the finite supremum and the uniform coordinate criterion. Reflexivity and symmetry follow by evaluating the absolute difference. For the triangle inequality, the difference at each coordinate is bounded by the sum of the two intermediate sup distances, and the criterion passes the bound to $D$. If $D(f,g)=0$, the same criterion makes their values equal at every coordinate. Function extensionality and subtype extensionality give $f=g$. These four properties supply the metric structure on $Y$.
+
+### Step 2: Construct the isometry and the ambient segments
+
+Justification: Map $x$ to the tight function $d(x,\cdot)$, using the first part of TightMetric. Its evaluation identity gives $D(d(x,\cdot),d(y,\cdot))=d(x,y)$, so the map is an isometry. For any two tight functions use TightGeodesic. Lift its total real-parameter map into $Y$ with the stated tightness proof at each parameter. The endpoint identities pass through subtype extensionality and the specified distance equation is precisely the segment condition for the chosen metric.
+
+### Step 3: Preserve the product parameter
+
+Justification: FourPoint converts the hypothesis on $X$ to the four-point distance sum inequality with error $2\delta$. TightFourPoint transfers it to $D$ on $Y$ at the same value. The reverse implication of FourPoint recovers the product inequality on $Y$ with parameter $\delta$, using the nonnegativity already supplied by the original ProductBound assumption. Return the metric, embedding, product bound and segment witnesses together. [Lang, Proposition 1.3 and §3](https://arxiv.org/pdf/1107.5971v2).
 
 ## Lean correspondence
 
@@ -44,7 +56,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The statement is frozen and the provider proof remains open.
 
 ## Review log
 
