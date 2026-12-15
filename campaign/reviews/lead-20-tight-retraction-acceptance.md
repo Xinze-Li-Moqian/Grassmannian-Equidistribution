@@ -95,14 +95,14 @@ For tight f, `averageDual f = f` and so every iterate is f. The infimum of a con
 
 ### 9. Distinction from the AFP extension transfer: pass, with a wording note
 
-The AFP's `Morse_Gromov_theorem'` (lines 1300–1316 of the local `.thy`) transfers the Morse bound through `to_Bonk_Schramm_extension`. That map is an isometric embedding into the Bonk–Schramm extension, interpreted as `Gromov_hyperbolic_space_geodesic` with the same `deltaG`. The AFP never forms a tight span.
+The AFP's `Morse_Gromov_theorem'` (lines 1300–1316 of the local `.thy`) transfers the Morse bound through `to_Bonk_Schramm_extension`. That map is an isometric embedding into the Bonk–Schramm extension, interpreted as `Gromov_hyperbolic_space_geodesic` with the same `deltaG`. The AFP never forms a tight span. (names-exception: Isabelle identifiers, not Lean names.)
 
 The provider's docstring separates the two correctly: "The tight span supplies the ambient extension for the variant of the quantitative Morse lemma …". The link request also does: "the tight-span substitute for the Bonk–Schramm extension". The node's Statement prose ("This is the tight-span construction used to supply the ambient extension for the AFP's Morse_Gromov_theorem'") and its Proof outline are looser. They could be read as saying the AFP uses the tight span. This is non-blocking because it is explanatory prose and not part of the statement. A future edit could read "used by this project in place of the AFP's Bonk–Schramm extension".
 
 ### 10. Module API: pass
 
 - The frozen module keeps the frozen type byte for byte (the diff from freeze ab267020d is the added import and the term `:= GrassmannianYangyang.Library.Hyperbolic.existsTightRetraction`).
-- The provider exports only `existsTightRetraction`. All helpers are `private`, so nothing leaks under the `Library.Hyperbolic` namespace.
+- The provider exports only `existsTightRetraction`. All helpers are `private`, so nothing leaks under the Library.Hyperbolic namespace.
 - Imports are minimal: the frozen `TightFunction` plus `Mathlib.Tactic.Linarith`.
 - Not imported by the root `GrassmannianYangyang` (manifest note), as with the other nodes not yet consumed. Integration is left to the coordinator.
 
