@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.tightFourPoint
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TightFourPoint
 lean_fingerprint: n1:00000000325b4289
+provider_target: GrassmannianYangyang.Library.Hyperbolic.tightFourPoint
+provider_module: GrassmannianYangyang.Library.Hyperbolic.TightFourPoint
+layer: library
 ---
 
 # GE-X-morse-TightFourPoint: Four-point inequality on the tight span
@@ -51,11 +54,12 @@ Justification: Apply the four-point hypothesis on $X$. After subtracting the fou
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 95 Lean lines. Planned dependencies are [TightMetric](GE-X-morse-TightMetric.md), [FourPoint](GE-X-morse-FourPoint.md).
+The library provider `GrassmannianYangyang.Library.Hyperbolic.tightFourPoint` in `GrassmannianYangyang.Library.Hyperbolic.TightFourPoint` proves the frozen theorem `GrassmannianYangyang.Hyperbolic.tightFourPoint` using `GrassmannianYangyang.Hyperbolic.IsTightFunction` from [TightFunction](GE-X-morse-TightFunction.md) and the cross-coordinate equivalence of `GrassmannianYangyang.Hyperbolic.tightMetricBounds` from [TightMetric](GE-X-morse-TightMetric.md). Applying the reverse cross-coordinate criterion twice implements Step 1, and applying the forward criterion to the four pairs `(f, g)`, `(h, j)`, `(f, j)`, `(g, h)` along with `le_total` and `linarith` on the two branches of `hX` implements Step 2. [FourPoint](GE-X-morse-FourPoint.md) fixes the matching quadruple ordering used by [SameDeltaExtension](GE-X-morse-SameDeltaExtension.md) and `GrassmannianYangyang.Hyperbolic.Provider.sameDeltaExtensionOfTightSpan`, while this provider takes the four-point inequality directly as `hX`.
 
 ## Open issues
 
 - [note] The expanded proof uses the frozen tight-function convention of Lang’s construction.
+- [note] The Lean provider imports only `GrassmannianYangyang.Frozen.Hyperbolic.TightFunction` and `GrassmannianYangyang.Frozen.Hyperbolic.TightMetric`, so the required `proof_inputs` edge is `[GE-X-morse-TightMetric]` (and `[GE-X-morse-FourPoint]` is not needed by the proof because `hX` is already in four-point sum form).
 
 ## Review log
 
