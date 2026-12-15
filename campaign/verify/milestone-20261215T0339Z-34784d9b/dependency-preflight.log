@@ -1,0 +1,128 @@
+✖ [18938/18980] Building TauCeti.LinearAlgebra.BilinearForm.Contact
+error: target is out-of-date and needs to be rebuilt
+✖ [18972/19032] Building TauCeti.Geometry.Manifold.Distribution.Horizontal
+error: target is out-of-date and needs to be rebuilt
+✖ [18974/19032] Building TauCeti.Geometry.Manifold.Distribution
+error: target is out-of-date and needs to be rebuilt
+✖ [18978/19032] Building TauCeti.Geometry.Manifold.VectorBundle.Tangent.Restriction
+error: target is out-of-date and needs to be rebuilt
+✖ [18980/19032] Building TauCeti.LinearAlgebra.Quotient.Basic
+error: target is out-of-date and needs to be rebuilt
+✖ [18984/19032] Building TauCeti.Topology.VectorBundle.Quotient
+error: target is out-of-date and needs to be rebuilt
+✖ [18998/19032] Building TauCeti.Analysis.Calculus.QuotientRange
+error: target is out-of-date and needs to be rebuilt
+✖ [19010/19032] Building TauCeti.Geometry.Manifold.MFDeriv.Slice
+error: target is out-of-date and needs to be rebuilt
+✖ [19012/19032] Building TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Topology
+error: target is out-of-date and needs to be rebuilt
+✖ [19016/19032] Building TauCeti.Geometry.Manifold.VectorBundle.Euler
+error: target is out-of-date and needs to be rebuilt
+✖ [19020/19032] Building TauCeti.Topology.VectorBundle.Affine
+error: target is out-of-date and needs to be rebuilt
+✖ [19032/19090] Building TauCeti.LinearAlgebra.Multilinear.Quotient
+error: target is out-of-date and needs to be rebuilt
+✖ [19038/19090] Building TauCeti.Geometry.Manifold.TwoForm.Basic
+error: target is out-of-date and needs to be rebuilt
+✖ [19044/19090] Building TauCeti.Geometry.Symplectic.Transport
+error: target is out-of-date and needs to be rebuilt
+✖ [19048/19090] Building TauCeti.Geometry.Symplectic.TameMetric
+error: target is out-of-date and needs to be rebuilt
+✖ [19052/19090] Building TauCeti.Topology.Algebra.Module.ContinuousLinearMap.FiniteDimensional
+error: target is out-of-date and needs to be rebuilt
+✖ [19056/19090] Building TauCeti.Analysis.InnerProductSpace.Isometry
+error: target is out-of-date and needs to be rebuilt
+✖ [19060/19090] Building TauCeti.LinearAlgebra.BilinearForm.TotallyIsotropic
+error: target is out-of-date and needs to be rebuilt
+✖ [19064/19090] Building TauCeti.LinearAlgebra.BilinearForm.PolarizationForm
+error: target is out-of-date and needs to be rebuilt
+✖ [19080/19090] Building TauCeti.Geometry.Manifold.DifferentialForm.Interior
+error: target is out-of-date and needs to be rebuilt
+✖ [19082/19090] Building TauCeti.Geometry.Manifold.Flow.Diffeomorph
+error: target is out-of-date and needs to be rebuilt
+✖ [19086/19090] Building TauCeti.Analysis.Calculus.DifferentialForm.LieDeriv
+error: target is out-of-date and needs to be rebuilt
+✖ [19092/19144] Building TauCeti.Geometry.Symplectic.Liouville.Linear
+error: target is out-of-date and needs to be rebuilt
+✖ [19104/19144] Building TauCeti.LinearAlgebra.Projection.SplittingEquiv
+error: target is out-of-date and needs to be rebuilt
+✖ [19124/19144] Building TauCeti.Analysis.Calculus.IntervalIntegral.Periodic
+error: target is out-of-date and needs to be rebuilt
+✖ [19132/19144] Building TauCeti.Analysis.Normed.Algebra.Basic
+error: target is out-of-date and needs to be rebuilt
+✖ [19136/19144] Building TauCeti.Geometry.Symplectic.CompatibleMetric
+error: target is out-of-date and needs to be rebuilt
+✖ [19148/19204] Building TauCeti.Geometry.Symplectic.Complex.Module.Basic
+error: target is out-of-date and needs to be rebuilt
+✖ [19158/19204] Building TauCeti.LinearAlgebra.Basis.Fin
+error: target is out-of-date and needs to be rebuilt
+✖ [19164/19204] Building TauCeti.LinearAlgebra.Basis.Triangular
+error: target is out-of-date and needs to be rebuilt
+✖ [19168/19204] Building TauCeti.Geometry.Manifold.DeRham.Wedge
+error: target is out-of-date and needs to be rebuilt
+✖ [19170/19204] Building TauCeti.LinearAlgebra.LinearPMap.Basic
+error: target is out-of-date and needs to be rebuilt
+✖ [19178/19204] Building TauCeti.LinearAlgebra.Alternating.TopDegree
+error: target is out-of-date and needs to be rebuilt
+✖ [19192/19204] Building TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Musical
+error: target is out-of-date and needs to be rebuilt
+✖ [19196/19204] Building TauCeti.Geometry.Symplectic.Hamiltonian.EulerLagrange.Covariance
+error: target is out-of-date and needs to be rebuilt
+✖ [19205/19306] Building TauCeti.Geometry.Diffeomorphism.Action
+error: target is out-of-date and needs to be rebuilt
+✖ [19209/19306] Building TauCeti.Analysis.ODE.ScalarLinear
+error: target is out-of-date and needs to be rebuilt
+✖ [19211/19306] Building TauCeti.Analysis.Calculus.ParametricFDeriv.Velocity
+error: target is out-of-date and needs to be rebuilt
+✖ [19217/19306] Building TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
+error: target is out-of-date and needs to be rebuilt
+✖ [19225/19306] Building TauCeti.Geometry.Manifold.RegularValue.Factorization
+error: target is out-of-date and needs to be rebuilt
+✖ [19227/19306] Building TauCeti.Topology.Connected.TotallyDisconnected
+error: target is out-of-date and needs to be rebuilt
+✖ [19239/19306] Building TauCeti.Geometry.Manifold.ContMDiff.Pi
+error: target is out-of-date and needs to be rebuilt
+Some required targets logged failures:
+- TauCeti.LinearAlgebra.BilinearForm.Contact
+- TauCeti.Geometry.Manifold.Distribution.Horizontal
+- TauCeti.Geometry.Manifold.Distribution
+- TauCeti.Geometry.Manifold.VectorBundle.Tangent.Restriction
+- TauCeti.LinearAlgebra.Quotient.Basic
+- TauCeti.Topology.VectorBundle.Quotient
+- TauCeti.Analysis.Calculus.QuotientRange
+- TauCeti.Geometry.Manifold.MFDeriv.Slice
+- TauCeti.Geometry.Manifold.RegularValue.Scalar.Sublevel.Topology
+- TauCeti.Geometry.Manifold.VectorBundle.Euler
+- TauCeti.Topology.VectorBundle.Affine
+- TauCeti.LinearAlgebra.Multilinear.Quotient
+- TauCeti.Geometry.Manifold.TwoForm.Basic
+- TauCeti.Geometry.Symplectic.Transport
+- TauCeti.Geometry.Symplectic.TameMetric
+- TauCeti.Topology.Algebra.Module.ContinuousLinearMap.FiniteDimensional
+- TauCeti.Analysis.InnerProductSpace.Isometry
+- TauCeti.LinearAlgebra.BilinearForm.TotallyIsotropic
+- TauCeti.LinearAlgebra.BilinearForm.PolarizationForm
+- TauCeti.Geometry.Manifold.DifferentialForm.Interior
+- TauCeti.Geometry.Manifold.Flow.Diffeomorph
+- TauCeti.Analysis.Calculus.DifferentialForm.LieDeriv
+- TauCeti.Geometry.Symplectic.Liouville.Linear
+- TauCeti.LinearAlgebra.Projection.SplittingEquiv
+- TauCeti.Analysis.Calculus.IntervalIntegral.Periodic
+- TauCeti.Analysis.Normed.Algebra.Basic
+- TauCeti.Geometry.Symplectic.CompatibleMetric
+- TauCeti.Geometry.Symplectic.Complex.Module.Basic
+- TauCeti.LinearAlgebra.Basis.Fin
+- TauCeti.LinearAlgebra.Basis.Triangular
+- TauCeti.Geometry.Manifold.DeRham.Wedge
+- TauCeti.LinearAlgebra.LinearPMap.Basic
+- TauCeti.LinearAlgebra.Alternating.TopDegree
+- TauCeti.Geometry.Manifold.VectorBundle.NondegenerateMetric.Musical
+- TauCeti.Geometry.Symplectic.Hamiltonian.EulerLagrange.Covariance
+- TauCeti.Geometry.Diffeomorphism.Action
+- TauCeti.Analysis.ODE.ScalarLinear
+- TauCeti.Analysis.Calculus.ParametricFDeriv.Velocity
+- TauCeti.Geometry.Manifold.Flow.TimeDependent.Complete
+- TauCeti.Geometry.Manifold.RegularValue.Factorization
+- TauCeti.Topology.Connected.TotallyDisconnected
+- TauCeti.Geometry.Manifold.ContMDiff.Pi
+refused: prepare the frozen upstream targets separately before retrying; no project build or audit started
