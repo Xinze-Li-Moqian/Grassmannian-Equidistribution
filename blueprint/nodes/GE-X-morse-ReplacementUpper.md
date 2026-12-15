@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.replacementUpper
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ReplacementUpper
 lean_fingerprint: n1:00000000c4052d11
+provider_target: GrassmannianYangyang.Library.Hyperbolic.replacementUpper
+provider_module: GrassmannianYangyang.Library.Hyperbolic.ReplacementUpper
+layer: library
 ---
 
 # GE-X-morse-ReplacementUpper: Upper, Lipschitz, and image bounds for the interpolant
@@ -59,7 +62,7 @@ Justification: Every parameter lies within half a cell width of one of its bound
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 180 Lean lines. Planned dependencies are [ReplacementMesh](GE-X-morse-ReplacementMesh.md), [ReplacementInterpolation](GE-X-morse-ReplacementInterpolation.md), [Quasi](GE-X-morse-Quasi.md).
+The library provider `GrassmannianYangyang.Library.Hyperbolic.replacementUpper` implements Steps 1–3 directly against `GrassmannianYangyang.Hyperbolic.QuasiGeodesicOn`. Private helpers establish knot monotonicity, knot separation by at least $C/L$, closed-cell coverage of $[a,b]$ by induction on the mesh size, local cell slope and upper bounds, ordered distinct-cell bounds via $p_{i+1}$ and $p_j$, and nearest-knot witnesses within $C/L$. The four conclusions follow by `lipschitzOnWith_iff_dist_le_mul`, symmetry on unordered pairs, the triangle inequality through the common knot, and `Metric.hausdorffDist_le_of_mem_dist`.
 
 ## Open issues
 
