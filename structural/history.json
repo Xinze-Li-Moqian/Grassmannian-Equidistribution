@@ -1,0 +1,350 @@
+{
+  "Grassmannian/External/SingularSupport.lean": {
+    "original": "0980bccf",
+    "lines": 42,
+    "bytes": 1875,
+    "sha256": "08de344ad20351e5c9876d56739e75cd755f989b7ec27411cd1116ec3f3dd09e",
+    "imports": [
+      "Grassmannian.Analysis.Fourier.VerticalModes",
+      "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+      "Grassmannian.Geometry.UnitTangentBundle.Surface",
+      "Grassmannian.Geometry.Riemannian.SmoothMetric",
+      "Grassmannian.MeasureTheory.Probability.Borel"
+    ]
+  },
+  "Grassmannian/External/UniqueContinuation.lean": {
+    "original": "0980bccf",
+    "lines": 38,
+    "bytes": 1976,
+    "sha256": "1786380c0313112785ac8380704708e73970322d90a552a58ca8d40de5273ab3",
+    "imports": [
+      "Grassmannian.Analysis.Microlocal.AnalyticWaveFront"
+    ]
+  },
+  "Grassmannian/Geometry/UnitTangentBundle/Connected.lean": {
+    "original": "0980bccf",
+    "lines": 38,
+    "bytes": 1630,
+    "sha256": "1576d40dfd2e1c598cf60f91017bfffbadd902d6dbdf0464025ae9f4c29ca50a",
+    "imports": [
+      "Grassmannian.Geometry.UnitTangentBundle.AngularCoordinates"
+    ]
+  },
+  "Grassmannian/MeasureTheory/Probability/CapVariance.lean": {
+    "original": "0980bccf",
+    "lines": 243,
+    "bytes": 12853,
+    "sha256": "1bed8a8b68373679a76ad8c9864dc54a9ea3c4b012eea40b5d3e2f00f4c4eca0",
+    "imports": []
+  },
+  "Grassmannian/MeasureTheory/Disintegration/FamilyKernel.lean": {
+    "original": "0980bccf",
+    "lines": 80,
+    "bytes": 3773,
+    "sha256": "ffd4f1cac756e2ae28ca5b4c9e329b86f402b633971b7571c79c25942d73ba7a",
+    "imports": []
+  },
+  "Grassmannian/Analysis/Microlocal/AnalyticLocal.lean": {
+    "original": "0980bccf",
+    "lines": 68,
+    "bytes": 3446,
+    "sha256": "ae0013bddfef44107b16b7f4fd719c3360f62ba041c6b0d6737136481b64b5ba",
+    "imports": [
+      "Grassmannian.Analysis.Microlocal.AnalyticWaveFront",
+      "Grassmannian.Analysis.Microlocal.Analytic.SingularSupport",
+      "Grassmannian.Analysis.Microlocal.Analytic.CommonCutoffs",
+      "Grassmannian.Analysis.Microlocal.Analytic.SmoothInclusion"
+    ]
+  },
+  "Grassmannian/Analysis/Fourier/HerglotzGap.lean": {
+    "original": "0980bccf",
+    "lines": 97,
+    "bytes": 4779,
+    "sha256": "11da44cfff2390c23f8f1f69c3f54e363b068e96264bf5b5104a1bc8187325c9",
+    "imports": [
+      "Grassmannian.Analysis.Fourier.Angles.Boundary"
+    ]
+  },
+  "Grassmannian/Analysis/Calculus/AffineMoments.lean": {
+    "original": "0980bccf",
+    "lines": 255,
+    "bytes": 13922,
+    "sha256": "79274cf8475cb1f03350d1d39b97129dabc6b4fe9cb25a91e3a10c38b7a195dd",
+    "imports": []
+  },
+  "Grassmannian/Analysis/Microlocal/Analytic/Subtraction.lean": {
+    "original": "0980bccf",
+    "lines": 41,
+    "bytes": 1894,
+    "sha256": "e2caf2651f9164fe5160000db7b6cb4b7819d13b5a29f2532ef221e62a69e99b",
+    "imports": [
+      "Grassmannian.Analysis.Microlocal.Analytic.CommonCutoffs"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Proposition_4_2/Crossings.lean": {
+    "original": "0980bccf",
+    "lines": 901,
+    "bytes": 57723,
+    "sha256": "510b016b9e648369714ff67e293935ea554b16784e73a0a42d0e5a61aa406a41",
+    "imports": [
+      "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+      "Grassmannian.Geometry.Riemannian.SmoothMetric",
+      "Grassmannian.Geometry.UnitTangentBundle.Surface",
+      "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+      "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+      "Grassmannian.Dynamics.Flow.Saddle",
+      "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Trapping",
+      "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.SmoothBox"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Proposition_4_2/Continuation.lean": {
+    "original": "0980bccf",
+    "lines": 602,
+    "bytes": 33344,
+    "sha256": "1cf373e7225bccb44c266fc1f8b8546bb38fa5a9e618248fdd6f63385b6b1c25",
+    "imports": [
+      "Grassmannian.Analysis.Microlocal.AnalyticWaveFront",
+      "Grassmannian.Analysis.Fourier.VerticalModes",
+      "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+      "Grassmannian.Geometry.Riemannian.SmoothMetric",
+      "Grassmannian.Geometry.UnitTangentBundle.Surface",
+      "Grassmannian.MeasureTheory.Probability.Borel",
+      "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+      "Grassmannian.Geometry.Surface.AngularChart",
+      "Grassmannian.Paper.Preliminaries.PositiveModes",
+      "Grassmannian.External.UniqueContinuation",
+      "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Recovery",
+      "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.FlowInvariance",
+      "Grassmannian.Analysis.Microlocal.Analytic.SingularSupport",
+      "Grassmannian.Analysis.Microlocal.Analytic.Subtraction",
+      "Grassmannian.Geometry.UnitTangentBundle.Connected"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Proposition_4_2/SmoothBox.lean": {
+    "original": "0980bccf",
+    "lines": 890,
+    "bytes": 53075,
+    "sha256": "8c9a19aa9b23931f37515515821f8859909a2d814d8fcdc6a7c0b7d1c3a0ca8a",
+    "imports": [
+      "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+      "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+      "Grassmannian.External.StableGraph",
+      "Grassmannian.Dynamics.Flow.Saddle",
+      "Grassmannian.Dynamics.Flow.FlowBoxDerivative",
+      "Grassmannian.Dynamics.Flow.TransverseFrame",
+      "Grassmannian.Geometry.Surface.JointAction",
+      "Grassmannian.Geometry.OrientationCover.Equivariance",
+      "Grassmannian.Dynamics.Contact.ContactReturn"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Lemma_4_1/AnalyticRepresentative.lean": {
+    "original": "0980bccf",
+    "lines": 407,
+    "bytes": 21614,
+    "sha256": "9540aaeae144ecc7b812ef87a5699ad0b7a0b2c1d6a1e58899067f3e1a233599",
+    "imports": [
+      "Grassmannian.Analysis.Microlocal.AnalyticWaveFront",
+      "Grassmannian.Geometry.Jacobi.Index",
+      "Grassmannian.Geometry.UnitTangentBundle.Surface",
+      "Grassmannian.Analysis.Fourier.VerticalModes",
+      "Grassmannian.Geometry.Riemannian.SmoothMetric",
+      "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+      "Grassmannian.MeasureTheory.Probability.Borel",
+      "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+      "Grassmannian.Geometry.Surface.AngularChart",
+      "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.StrictPositive",
+      "Grassmannian.Geometry.Jacobi.CotangentTransport",
+      "Grassmannian.Geometry.Jacobi.PositiveJacobiIndex",
+      "Grassmannian.Analysis.Microlocal.AnalyticLocal",
+      "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.FlowInvariance",
+      "Grassmannian.Analysis.Fourier.BranchDensity",
+      "Grassmannian.Analysis.Fourier.FiberAverage"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Lemma_4_1/AngularCutoffs.lean": {
+    "original": "0980bccf",
+    "lines": 169,
+    "bytes": 9094,
+    "sha256": "5baf578ed1aa4ee0ad96a7db5989b65f701d92d31b60acf6e64c9dd2c12cc46e",
+    "imports": [
+      "Grassmannian.Analysis.Microlocal.AnalyticWaveFront",
+      "Grassmannian.Analysis.Microlocal.TestFunction.Mollification"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Lemma_4_1/Multiplier.lean": {
+    "original": "0980bccf",
+    "lines": 321,
+    "bytes": 17857,
+    "sha256": "78d440e62fb4e185d400cf6b707d750491d82ea3deaa2b95b38fc2635982af4c",
+    "imports": [
+      "Grassmannian.Analysis.Microlocal.AnalyticWaveFront",
+      "Grassmannian.Analysis.Microlocal.AnalyticLocal",
+      "Grassmannian.Analysis.Microlocal.Analytic.Pullback"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/JacobiObstruction.lean": {
+    "original": "0980bccf",
+    "lines": 75,
+    "bytes": 4093,
+    "sha256": "d553b3c6b9f0b1d1d1f1639cfce48ec3c2d734b8963bcc4f32a8e82c4ad8d125",
+    "imports": [
+      "Grassmannian.Analysis.Fourier.VerticalModes",
+      "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+      "Grassmannian.Geometry.UnitTangentBundle.Surface",
+      "Grassmannian.MeasureTheory.Probability.Borel",
+      "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity",
+      "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Gap",
+      "Grassmannian.Analysis.Distribution.Representative"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/AnalyticSupport.lean": {
+    "original": "0980bccf",
+    "lines": 103,
+    "bytes": 5106,
+    "sha256": "05bb42c8e92215919543d5336592e25ecfe737eae38d8607b753ee451349828f",
+    "imports": [
+      "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+      "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+      "Grassmannian.Geometry.UnitTangentBundle.Surface",
+      "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Gap",
+      "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.LiftSupport",
+      "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.PositiveSolutions",
+      "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.PositivePart",
+      "Grassmannian.Paper.Preliminaries.PositiveModes",
+      "Grassmannian.Paper.Preliminaries.ConjugatePoints",
+      "Grassmannian.Geometry.OrientationCover.DoubleCover",
+      "Grassmannian.Analysis.Distribution.Representative"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/AbelMeans.lean": {
+    "original": "0980bccf",
+    "lines": 67,
+    "bytes": 3326,
+    "sha256": "31f9e36a5e8cbd3706a42c97f03b750d9ec4af73dc593c5961af45897f493059",
+    "imports": [
+      "Grassmannian.Analysis.Fourier.VerticalModes",
+      "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+      "Grassmannian.Geometry.Riemannian.SmoothMetric",
+      "Grassmannian.Geometry.UnitTangentBundle.Surface",
+      "Grassmannian.Analysis.Fourier.Tests.ModeDensity",
+      "Grassmannian.Analysis.Fourier.Angles.Boundary",
+      "Grassmannian.MeasureTheory.Probability.Borel",
+      "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.SurfaceAbel",
+      "Grassmannian.Analysis.Fourier.HerglotzGap"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/Gap.lean": {
+    "original": "0980bccf",
+    "lines": 398,
+    "bytes": 21780,
+    "sha256": "127306da69fcb3802d6822359593416bae0c48ae0da2b597a2f90cbed85f9698",
+    "imports": [
+      "Grassmannian.Analysis.Fourier.VerticalModes",
+      "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+      "Grassmannian.Geometry.UnitTangentBundle.Surface",
+      "Grassmannian.MeasureTheory.Probability.Borel",
+      "Grassmannian.Geometry.Liouville.FlowInvariance",
+      "Grassmannian.Paper.Preliminaries.ConjugatePoints",
+      "Grassmannian.Analysis.Fourier.StrongTransport",
+      "Grassmannian.Paper.Theorem_1_3.Representatives",
+      "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.DerivativeSign",
+      "Grassmannian.Paper.Preliminaries.AngularDisintegration",
+      "Grassmannian.Geometry.Jacobi.CotangentTransport",
+      "Grassmannian.MeasureTheory.Disintegration.SurfaceDisintegration",
+      "Grassmannian.Geometry.Surface.RelativeAngle",
+      "Grassmannian.Analysis.Fourier.AngularTests",
+      "Grassmannian.Analysis.Distribution.Representative"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/DerivativeSign.lean": {
+    "original": "0980bccf",
+    "lines": 296,
+    "bytes": 15438,
+    "sha256": "b44ff82c91833bdc185157d597998aa269cf5b7cc656cbb8e965a5a2f00cb80c",
+    "imports": [
+      "Grassmannian.MeasureTheory.Disintegration.FamilyKernel",
+      "Grassmannian.Analysis.Fourier.VerticalModes",
+      "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+      "Grassmannian.Geometry.Jacobi.Index",
+      "Grassmannian.Geometry.UnitTangentBundle.Surface",
+      "Grassmannian.Geometry.Riemannian.SmoothMetric",
+      "Grassmannian.MeasureTheory.Probability.Borel",
+      "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.GapIdentity"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/PositiveSolutions.lean": {
+    "original": "0980bccf",
+    "lines": 40,
+    "bytes": 1848,
+    "sha256": "ac788c724eb98b4b8b5836cfbc67eab1f256c06092e365187d18746b19ff46e7",
+    "imports": [
+      "Grassmannian.Geometry.UnitTangentBundle.Surface",
+      "Grassmannian.Geometry.Jacobi.Index",
+      "Grassmannian.Paper.Preliminaries.NegativeIndex",
+      "Grassmannian.Geometry.Jacobi.PositiveJacobiIndex"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/GapIdentity.lean": {
+    "original": "0980bccf",
+    "lines": 803,
+    "bytes": 43443,
+    "sha256": "9b09b37e741cf9e4f8da8713f904808a666d73c2f2d59a8d8232a41ba177ade8",
+    "imports": [
+      "Grassmannian.MeasureTheory.Disintegration.FamilyKernel",
+      "Grassmannian.Analysis.Fourier.VerticalModes",
+      "Grassmannian.MeasureTheory.Probability.Borel",
+      "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+      "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.AbelMeans",
+      "Grassmannian.Paper.Preliminaries.AngularDisintegration",
+      "Grassmannian.MeasureTheory.Disintegration.SurfaceDisintegration"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/SurfaceAbel.lean": {
+    "original": "0980bccf",
+    "lines": 234,
+    "bytes": 11985,
+    "sha256": "0a0ee4a1d018c990e0ed04e471e8a7d126ee74d1d70840866582cfb130336c0e",
+    "imports": [
+      "Grassmannian.Analysis.Fourier.VerticalModes",
+      "Grassmannian.Analysis.Fourier.Angles.Herglotz",
+      "Grassmannian.Analysis.Fourier.Tests.ModeDensity",
+      "Grassmannian.Paper.Preliminaries.AngularDisintegration"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/Regularity.lean": {
+    "original": "0980bccf",
+    "lines": 68,
+    "bytes": 3098,
+    "sha256": "18f8e950326d972ab888325b6fa444cfe9ccb0136c16873659834e5598d102fd",
+    "imports": [
+      "Grassmannian.Analysis.Fourier.VerticalModes",
+      "Grassmannian.Geometry.UnitTangentBundle.Surface",
+      "Grassmannian.MeasureTheory.Probability.Borel",
+      "Grassmannian.Paper.Preliminaries.PositiveModes",
+      "Grassmannian.External.SingularSupport",
+      "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Gap"
+    ]
+  },
+  "Grassmannian/Paper/Theorem_1_3/Proposition_4_4/GenericMetrics/SupportedMark.lean": {
+    "original": "0980bccf",
+    "lines": 110,
+    "bytes": 6007,
+    "sha256": "4160c5a63321c2a0f3d85b4524263575efa502631f87310d7f3e591c9d6c5be9",
+    "imports": [
+      "Grassmannian.Geometry.UnitTangentBundle.Surface",
+      "Grassmannian.Geometry.Jacobi.Index",
+      "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+      "Grassmannian.Dynamics.Hyperbolicity.GenericJets",
+      "Grassmannian.Geometry.Riemannian.SmoothMetric",
+      "Grassmannian.Geometry.Riemannian.Reference",
+      "Grassmannian.Paper.Theorem_1_3.Corollary_3_2.OrbitalIndicator",
+      "Grassmannian.Paper.Preliminaries.GenericBase",
+      "Grassmannian.Paper.Preliminaries.ConjugatePoints",
+      "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SelectGenericJets",
+      "Grassmannian.Geometry.Liouville.Reference",
+      "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+      "Grassmannian.Geometry.Riemannian.Topology",
+      "Grassmannian.Paper.Preliminaries.AdmissibleLimits"
+    ]
+  }
+}
