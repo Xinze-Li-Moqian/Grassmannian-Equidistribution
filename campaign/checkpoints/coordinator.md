@@ -20,6 +20,12 @@ unchanged (only `by sorry` replaced). Stop a node and tell the relay if it needs
   Waiting frozen leaves for free slots: ReplacementUpper, ReplacementLower, TightMetric, TightRetraction, TightGeodesic,
   TightFourPoint. Launch: task text = leaf header + $TMPDIR/common.txt (load guard: wait while pgrep -x lean >= 3), no
   --pool-index (rotation), --keep-open --worktree current --generate-brief; commit briefs + events.
+- 03:20 UTC: GE-X-liouville ACCEPTED unconditionally (07c12d9a6). Morse accepted: FourPoint b2bb1bbda, ReplacementMesh 7bb9a3557.
+  Formalized awaiting acceptance: ThickProjection (L14), TriangleSide (L13), ReverseTracking (L15). All 40 children frozen
+  except 7 final ones (Lead 10 drafting after Quasiconvex/Frame freeze). Leads 9, 12, 16 released (9fef54b25).
+  Active: 10, 11, 13, 14, 15, 17 ReplacementUpper ctx_c8aba1c1bb02, 18 ReplacementLower ctx_eb9f6d3749a4, 19 TightMetric
+  ctx_5111f8ccdecb. Waiting leaves: TightGeodesic, TightFourPoint (+ wave-3 nodes once their inputs are proved).
+  Link helper: scratchpad/linknode.sh NODE FrozenRelPath ProviderModule "term" (links, gates, commits, integration).
 - Math orchestrator ctx_1a7e69e3ec16 (codex astra medium, msg_f6033d519653), scope the three subtrees only.
 - Freezes so far: 19 Morse children (2dcdf0294 6e39f1b53 48987f7f9 ede21867f ab267020d). Recipe: shasum report, diff since
   reviewed commit = review lines only, commit report+nodes, --record-lean + --set-status statement-frozen, commit nodes.
