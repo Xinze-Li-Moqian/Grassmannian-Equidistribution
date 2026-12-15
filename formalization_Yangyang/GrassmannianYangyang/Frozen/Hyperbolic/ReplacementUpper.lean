@@ -3,6 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Hyperbolic.Quasi
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
 public import Mathlib.Topology.MetricSpace.Lipschitz
+import GrassmannianYangyang.Library.Hyperbolic.ReplacementUpper
 
 /-!
 # ReplacementUpper
@@ -30,6 +31,7 @@ theorem replacementUpper {X : Type*} [MetricSpace X] {a b L C : ℝ}
     LipschitzOnWith (Real.toNNReal (2*L)) g (Icc a b) ∧
       (∀ s t : ℝ, s ∈ Icc a b → t ∈ Icc a b → dist (g s) (g t) ≤ L * |s-t| + 3*C) ∧
       (∀ t : ℝ, t ∈ Icc a b → dist (f t) (g t) ≤ 4*C) ∧
-      Metric.hausdorffDist (f '' Icc a b) (g '' Icc a b) ≤ 2*C := by sorry
+      Metric.hausdorffDist (f '' Icc a b) (g '' Icc a b) ≤ 2*C :=
+  GrassmannianYangyang.Library.Hyperbolic.replacementUpper hf hC hn hp₀ hpn hwidth hknots hcells
 
 end GrassmannianYangyang.Hyperbolic
