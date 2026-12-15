@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-FourPoint
 kind: lemma
-status: formalized
+status: accepted
 source: "Gromov_Hyperbolicity.thy, hyperb_quad_ineq and Gromov_hyperbolic_subsetI2"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic]
@@ -65,3 +65,4 @@ The library provider uses the frozen product predicate from [Hyperbolic](GE-X-mo
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_14a975911418 | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave2-review.md
+- 2026-12-14 | reviewer: ctx_81d8358ef113 | scope: acceptance | verdict: pass | campaign/reviews/lead-12-four-point-acceptance.md
