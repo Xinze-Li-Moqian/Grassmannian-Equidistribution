@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-ReplacementInterpolation
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Isometries.thy, quasi_geodesic_made_lipschitz (2381–2394, 2643–2696)"
 package: literature
 statement_inputs: [GE-X-morse-Geodesic]
-proof_inputs: []
+proof_inputs: [GE-X-morse-SegmentMap]
 owner: unassigned
 interface_version: 1
 difficulty: standard

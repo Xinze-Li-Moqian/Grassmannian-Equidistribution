@@ -1,6 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Hyperbolic.Geodesic
+import GrassmannianYangyang.Library.Hyperbolic.ReplacementInterpolation
 
 /-!
 # ReplacementInterpolation
@@ -24,6 +25,7 @@ theorem existsReplacementInterpolation {X : Type*} [MetricSpace X] (hX : HasSegm
     ∃ g : ℝ → X, (∀ i : ℕ, i ≤ n → g (p i) = f (p i)) ∧
       ∀ i : ℕ, i < n → ∀ s t : ℝ, s ∈ Icc (p i) (p (i+1)) →
         t ∈ Icc (p i) (p (i+1)) →
-        dist (g s) (g t) = dist (f (p i)) (f (p (i+1))) / (p (i+1) - p i) * |s-t| := by sorry
+        dist (g s) (g t) = dist (f (p i)) (f (p (i+1))) / (p (i+1) - p i) * |s-t| :=
+  GrassmannianYangyang.Library.Hyperbolic.existsReplacementInterpolation hX f n p hn hp
 
 end GrassmannianYangyang.Hyperbolic
