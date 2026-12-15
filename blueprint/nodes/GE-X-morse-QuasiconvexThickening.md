@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-QuasiconvexThickening
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Morse_Gromov_Theorem.thy, quasiconvex_of_geodesic and quasiconvex_thickening"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Quasiconvex]
-proof_inputs: []
+proof_inputs: [GE-X-morse-SegmentGeometry, GE-X-morse-SegmentMap, GE-X-morse-ThinPolygons]
 owner: unassigned
 interface_version: 1
 difficulty: standard
