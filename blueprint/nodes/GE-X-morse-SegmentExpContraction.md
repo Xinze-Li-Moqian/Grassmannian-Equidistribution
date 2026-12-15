@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.segmentExpContraction
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.SegmentExpContraction
 ---
 
 # GE-X-morse-SegmentExpContraction: Exponential contraction of segment projections

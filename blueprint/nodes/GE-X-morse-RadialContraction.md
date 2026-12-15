@@ -4,13 +4,15 @@ kind: lemma
 status: statement-specified
 source: "Morse_Gromov_Theorem.thy, geodesic_projection_exp_contracting_aux"
 package: literature
-statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Projection]
+statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Projection, GE-X-morse-SegmentMap]
 proof_inputs: []
 owner: unassigned
 interface_version: 1
 difficulty: hard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.radialContraction
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.RadialContraction
 ---
 
 # GE-X-morse-RadialContraction: Contraction at equal depth along projection segments
@@ -40,7 +42,7 @@ Outline. The detailed proof expansion follows the statement freeze.
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 230 Lean lines. Planned dependencies are [ProjectionBounds](GE-X-morse-ProjectionBounds.md), [ThinPolygons](GE-X-morse-ThinPolygons.md), [QuasiconvexThickening](GE-X-morse-QuasiconvexThickening.md), [SegmentGeometry](GE-X-morse-SegmentGeometry.md), [ThickProjection](GE-X-morse-ThickProjection.md).
+Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 230 Lean lines. Planned dependencies are [ProjectionBounds](GE-X-morse-ProjectionBounds.md), [FourPoint](GE-X-morse-FourPoint.md), [QuasiconvexThickening](GE-X-morse-QuasiconvexThickening.md), [SegmentGeometry](GE-X-morse-SegmentGeometry.md), [ThickProjection](GE-X-morse-ThickProjection.md).
 
 ## Open issues
 

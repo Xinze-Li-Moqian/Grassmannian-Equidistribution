@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.continuousForwardTracking
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ForwardTracking
 ---
 
 # GE-X-morse-ForwardTracking: Continuous path-to-segment bound with coefficient 91
@@ -37,7 +39,7 @@ Outline. The detailed proof expansion follows the statement freeze.
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 200 Lean lines. Planned dependencies are [FrameExists](GE-X-morse-FrameExists.md), [PotentialGain](GE-X-morse-PotentialGain.md), [TriangleSide](GE-X-morse-TriangleSide.md).
+Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 200 Lean lines. Planned dependencies are [FrameExists](GE-X-morse-FrameExists.md), [PotentialGain](GE-X-morse-PotentialGain.md), [Potential](GE-X-morse-Potential.md), [TriangleSide](GE-X-morse-TriangleSide.md).
 
 ## Open issues
 

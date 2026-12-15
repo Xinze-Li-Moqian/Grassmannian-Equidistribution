@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: routine
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.IsQuasiconvex
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Quasiconvex
 ---
 
 # GE-X-morse-Quasiconvex: Quasiconvex subsets

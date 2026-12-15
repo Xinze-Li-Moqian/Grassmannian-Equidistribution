@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.segmentGeometry
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.SegmentGeometry
 ---
 
 # GE-X-morse-SegmentGeometry: Compactness, coordinates, and subsegments

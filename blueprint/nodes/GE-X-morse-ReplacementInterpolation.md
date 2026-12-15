@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.existsReplacementInterpolation
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ReplacementInterpolation
 ---
 
 # GE-X-morse-ReplacementInterpolation: Constant-speed interpolation between mesh points

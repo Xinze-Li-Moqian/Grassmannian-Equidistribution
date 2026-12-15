@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.geodesicMorseTracking
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.GeodesicTracking
 ---
 
 # GE-X-morse-GeodesicTracking: Quantitative Morse tracking in geodesic spaces

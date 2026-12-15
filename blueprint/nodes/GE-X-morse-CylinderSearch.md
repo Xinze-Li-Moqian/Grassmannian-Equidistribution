@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.morseCylinderSearch
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.CylinderSearch
 ---
 
 # GE-X-morse-CylinderSearch: Separation at a finite thickening radius

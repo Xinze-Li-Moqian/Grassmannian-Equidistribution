@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: routine
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.MorseFrame
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Frame
 ---
 
 # GE-X-morse-Frame: Connector and outer intervals for the Morse induction

@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.dyadicContraction
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.DyadicContraction
 ---
 
 # GE-X-morse-DyadicContraction: Projection contraction for dyadic chains

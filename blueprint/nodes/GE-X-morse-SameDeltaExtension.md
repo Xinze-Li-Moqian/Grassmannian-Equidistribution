@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.sameDeltaGeodesicExtension
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.SameDeltaExtension
 ---
 
 # GE-X-morse-SameDeltaExtension: Geodesic extension with the original hyperbolicity parameter

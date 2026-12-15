@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.continuousReplacement
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ContinuousReplacement
 ---
 
 # GE-X-morse-ContinuousReplacement: Lipschitz replacement with additive constant 4C

@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.thinPolygons
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ThinPolygons
 ---
 
 # GE-X-morse-ThinPolygons: Thin triangles and quadrilaterals

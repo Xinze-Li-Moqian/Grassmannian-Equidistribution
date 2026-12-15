@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.continuousMorseTracking
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ContinuousTracking
 ---
 
 # GE-X-morse-ContinuousTracking: Continuous Hausdorff tracking with coefficient 92
