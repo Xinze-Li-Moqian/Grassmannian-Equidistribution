@@ -267,6 +267,15 @@ local notation "IB" => 𝓘(ℝ,B)
 open TauCeti ContMDiffRiemannianMetric
 open scoped Grassmannian.OrientationLift
 
+omit [Fact (finrank ℝ B = 2)] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in
+/-- Smooth-topology density, used both before and after the dynamical selection. -/
+theorem analyticMetricDensity
+    [IsManifold IB ω M] (n : ℕ) (ι : M → EuclideanSpace ℝ (Fin n))
+    (hι : Topology.IsEmbedding ι ∧ ContMDiff IB 𝓘(ℝ,EuclideanSpace ℝ (Fin n)) ω ι ∧
+      ∀ x : M, Function.Injective (mfderiv IB 𝓘(ℝ, EuclideanSpace ℝ (Fin n)) ι x))
+    : Dense {k : G | k.IsAnalytic} :=
+  Grassmannian.dense_analytic_metrics hι.2.1 hι.2.2 (coefficient_density ι hι)
+
 /-- GE-S3-approx. Analytic approximation on the fixed analytic model. -/
 theorem analyticApproximation
     [IsManifold IB ω M] (n : ℕ) (ι : M → EuclideanSpace ℝ (Fin n))
@@ -275,9 +284,7 @@ theorem analyticApproximation
     (r : ℕ) (_hr : 2 ≤ r)
     (U : Set G) (hu : U ∈ @nhds (SmoothMetric B M) (chartCkTopology r) g) :
     ∃ k : G, k ∈ U ∧ k.IsAnalytic ∧ (orientationCover k).2.2.1.IsAnalytic := by
-  have hd : Dense {k : G | k.IsAnalytic} :=
-    Grassmannian.dense_analytic_metrics hι.2.1 hι.2.2
-      (coefficient_density ι hι)
+  have hd := analyticMetricDensity n ι hι
   have hU : U ∈ 𝓝 g :=
     _root_.nhds_mono (antitone_chartCkTopology (show (r : ℕ∞) ≤ ⊤ from le_top)) hu
   obtain ⟨k, hk, ha⟩ := mem_closure_iff_nhds.mp (hd g) U hU

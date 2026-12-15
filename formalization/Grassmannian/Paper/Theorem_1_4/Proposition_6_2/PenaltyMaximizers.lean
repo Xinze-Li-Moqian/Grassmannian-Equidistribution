@@ -15,7 +15,7 @@ public import TauCeti.Geometry.Manifold.Topology
 import Grassmannian.Paper.Theorem_1_4.Proposition_6_2.UniformLengthConvergence
 import Grassmannian.Paper.Theorem_1_4.Lemma_5_2.Proof
 import Grassmannian.Paper.Theorem_1_4.Currents.Crofton
-import Mathlib.Analysis.Calculus.MeanValue
+import Mathlib.MeasureTheory.Integral.Bochner.Set
 import Mathlib.Topology.Algebra.Monoid
 
 /-!
@@ -35,111 +35,20 @@ namespace Grassmannian.Surfaces
 
 universe u v
 
-private lemma exp_sub_abs_le' {B y₁ y₂ : ℝ}
-    (h1 : Real.exp y₁ ≤ B) (h2 : Real.exp y₂ ≤ B) :
-    |Real.exp y₁ - Real.exp y₂| ≤ B * |y₁ - y₂| := by
-  have aux : ∀ a b : ℝ, a ≤ b → Real.exp b ≤ B → Real.exp b - Real.exp a ≤ B * (b - a) := by
-    intro a b hab hb
-    rcases eq_or_lt_of_le hab with rfl | hlt
-    · simp
-    · obtain ⟨c, hc, hslope⟩ := exists_hasDerivAt_eq_slope Real.exp (fun x ↦ Real.exp x) hlt
-        Real.continuous_exp.continuousOn (fun x _ ↦ Real.hasDerivAt_exp x)
-      have hdiff : Real.exp b - Real.exp a = Real.exp c * (b - a) :=
-        (div_eq_iff (sub_ne_zero.mpr hlt.ne')).mp hslope.symm
-      rw [hdiff]
-      exact mul_le_mul_of_nonneg_right ((Real.exp_le_exp.mpr hc.2.le).trans hb) (sub_nonneg.mpr hab)
-  rcases le_total y₁ y₂ with hle | hle
-  · rw [abs_of_nonpos (sub_nonpos.mpr (Real.exp_le_exp.mpr hle)), neg_sub,
-      abs_of_nonpos (sub_nonpos.mpr hle), neg_sub]
-    exact aux y₁ y₂ hle h2
-  · rw [abs_of_nonneg (sub_nonneg.mpr (Real.exp_le_exp.mpr hle)),
-      abs_of_nonneg (sub_nonneg.mpr hle)]
-    exact aux y₂ y₁ hle h1
-
-private lemma continuous_exp_area_integral
-    {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
-    {M : Type v} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
-    [CompactSpace M] [T2Space M] [MeasurableSpace M] [BorelSpace M] [Nonempty M]
-    (g : SmoothMetric B M) {m : ℕ}
-    (f : Fin m → C^∞⟮𝓘(ℝ, B), M; 𝓘(ℝ), ℝ⟯) :
+/-- Integrating any continuous test against a finite conformal family gives a
+continuous moment. Joint continuity on the compact base suffices. -/
+theorem continuous_conformal_moment {X : Type*} [TopologicalSpace X] [CompactSpace X]
+    [MeasurableSpace X] [BorelSpace X] {μ : Measure X} [IsFiniteMeasure μ]
+    {m : ℕ} {f : Fin m → X → ℝ} {b : X → ℝ} (hf : ∀ i, Continuous (f i)) (hb : Continuous b) :
     Continuous (fun t : EuclideanSpace ℝ (Fin m) ↦
-      ∫ x : M, Real.exp (∑ i : Fin m, t i * f i x) ∂(area g : Measure M)) := by
-  have hBdd : ∀ i : Fin m, BddAbove (range fun x : M ↦ |f i x|) := fun i ↦
-    (isCompact_univ.image (continuous_abs.comp (f i).property.continuous)).bddAbove.mono
-      (by rintro _ ⟨x, rfl⟩; exact ⟨x, mem_univ x, rfl⟩)
-  let Mf : ℝ := ∑ i : Fin m, ⨆ x : M, |f i x|
-  have hMf : 0 ≤ Mf := Finset.sum_nonneg fun i _ ↦
-    (abs_nonneg _).trans (le_ciSup (hBdd i) (Classical.arbitrary M))
-  have hlin : ∀ (t a : EuclideanSpace ℝ (Fin m)) (x : M),
-      |(∑ i : Fin m, t i * f i x) - (∑ i : Fin m, a i * f i x)| ≤ Mf * dist t a := by
-    intro t a x
-    rw [← Finset.sum_sub_distrib]
-    calc |∑ i : Fin m, (t i * f i x - a i * f i x)|
-        ≤ ∑ i : Fin m, |(t i - a i) * f i x| := by
-          simpa only [sub_mul] using Finset.abs_sum_le_sum_abs _ _
-      _ = ∑ i : Fin m, |t i - a i| * |f i x| := by simp_rw [abs_mul]
-      _ ≤ ∑ i : Fin m, dist t a * ⨆ y : M, |f i y| := by
-          refine Finset.sum_le_sum fun i _ ↦ mul_le_mul ?_ (le_ciSup (hBdd i) x) (abs_nonneg _)
-            dist_nonneg
-          simpa [Real.norm_eq_abs, dist_eq_norm] using PiLp.norm_apply_le (t - a) i
-      _ = Mf * dist t a := by rw [← Finset.mul_sum, mul_comm]
-  rw [continuous_iff_continuousAt]
-  intro t₀
-  rw [Metric.continuousAt_iff]
-  intro ε hε
-  let C : ℝ := Real.exp (Mf * (‖t₀‖ + 1)) * Mf * ((area g).mass : ℝ)
-  have hC : 0 ≤ C := by positivity
-  refine ⟨min 1 (ε / (C + 1)), lt_min zero_lt_one (by positivity), fun t ht ↦ ?_⟩
-  have ht1 : dist t t₀ < 1 := lt_of_lt_of_le ht (min_le_left _ _)
-  have ht2 : dist t t₀ < ε / (C + 1) := lt_of_lt_of_le ht (min_le_right _ _)
-  have hint : ∀ u : EuclideanSpace ℝ (Fin m),
-      Integrable (fun x : M ↦ Real.exp (∑ i : Fin m, u i * f i x)) (area g : Measure M) := by
-    intro u
-    have hsum_cont : Continuous (fun x : M ↦ ∑ i : Fin m, u i * f i x) := by
-      have haux : ∀ s : Finset (Fin m), Continuous (fun x : M ↦ ∑ i ∈ s, u i * f i x) := fun s ↦ by
-        classical
-        induction s using Finset.induction_on with
-        | empty => simpa using continuous_const
-        | insert j s hj ih =>
-          simp only [Finset.sum_insert hj]
-          exact (continuous_const.mul (f j).property.continuous).add ih
-      exact haux Finset.univ
-    exact (Real.continuous_exp.comp hsum_cont).integrable_of_hasCompactSupport
-      (HasCompactSupport.of_compactSpace _)
-  rw [Real.dist_eq, ← integral_sub (hint t) (hint t₀)]
-  have hpt : ∀ x : M,
-      ‖Real.exp (∑ i : Fin m, t i * f i x) - Real.exp (∑ i : Fin m, t₀ i * f i x)‖ ≤
-        Real.exp (Mf * (‖t₀‖ + 1)) * (Mf * dist t t₀) := by
-    intro x
-    have hnorm : ‖t‖ ≤ ‖t₀‖ + 1 := by
-      have : ‖t‖ - ‖t₀‖ ≤ ‖t - t₀‖ := norm_sub_norm_le t t₀
-      rw [dist_eq_norm] at ht1; linarith
-    have h1 : Real.exp (∑ i : Fin m, t i * f i x) ≤ Real.exp (Mf * (‖t₀‖ + 1)) := by
-      apply Real.exp_le_exp.mpr
-      have := hlin t 0 x
-      simp only [PiLp.zero_apply, zero_mul, Finset.sum_const_zero, sub_zero,
-        dist_zero_right] at this
-      exact ((le_abs_self _).trans this).trans (mul_le_mul_of_nonneg_left hnorm hMf)
-    have h2 : Real.exp (∑ i : Fin m, t₀ i * f i x) ≤ Real.exp (Mf * (‖t₀‖ + 1)) := by
-      apply Real.exp_le_exp.mpr
-      have := hlin t₀ 0 x
-      simp only [PiLp.zero_apply, zero_mul, Finset.sum_const_zero, sub_zero,
-        dist_zero_right] at this
-      exact ((le_abs_self _).trans this).trans (mul_le_mul_of_nonneg_left (by linarith) hMf)
-    rw [Real.norm_eq_abs]
-    exact (exp_sub_abs_le' h1 h2).trans
-      (mul_le_mul_of_nonneg_left (hlin t t₀ x) (Real.exp_pos _).le)
-  have hle :=
-    norm_integral_le_of_norm_le_const (μ := (area g : Measure M)) (Eventually.of_forall hpt)
-  have hmass : ((area g : Measure M) univ).toReal = ((area g).mass : ℝ) := by
-    rw [← FiniteMeasure.ennreal_mass]; rfl
-  rw [Real.norm_eq_abs, Measure.real, hmass] at hle
-  have hle' : |∫ x : M, (Real.exp (∑ i : Fin m, t i * f i x) -
-      Real.exp (∑ i : Fin m, t₀ i * f i x)) ∂(area g : Measure M)| ≤ C * dist t t₀ := by
-    calc _ ≤ Real.exp (Mf * (‖t₀‖ + 1)) * (Mf * dist t t₀) * ((area g).mass : ℝ) := hle
-      _ = C * dist t t₀ := by dsimp [C]; ring
-  have h3 : (C + 1) * dist t t₀ < ε := (lt_div_iff₀' (by linarith : (0 : ℝ) < C + 1)).mp ht2
-  nlinarith [dist_nonneg (x := t) (y := t₀)]
+      ∫ x, b x * Real.exp (∑ j : Fin m, t j * f j x) ∂μ) := by
+  let F := fun (t : EuclideanSpace ℝ (Fin m)) (x : X) ↦
+    b x * Real.exp (∑ j : Fin m, t j * f j x)
+  have hc : Continuous F.uncurry :=
+    (hb.comp continuous_snd).mul (Real.continuous_exp.comp (continuous_finsetSum _ fun j _ ↦
+      ((EuclideanSpace.proj j).continuous.comp continuous_fst).mul ((hf j).comp continuous_snd)))
+  simpa only [Measure.restrict_univ] using
+    continuous_parametric_integral_of_continuous (μ := μ) hc isCompact_univ
 
 private lemma penaltyMaximizers_aux {m : ℕ} {R : ℝ} (hR : 0 < R)
     {F : ℕ → EuclideanSpace ℝ (Fin m) → ℝ} {L E : EuclideanSpace ℝ (Fin m) → ℝ}
@@ -297,7 +206,10 @@ theorem penaltyMaximizers
   have hUnif := Grassmannian.Surfaces.uniformLengthConvergence g hAux o hg f h1 R hR hBall e p hp
     hpe hdist deck boundary action hdeckE hdeckB hact D Cg hCg w δ c hw hδ hVag hLim F L hEx
     (fun t ht Ct hCt ↦ ⟨hL t ht Ct hCt, hF t ht Ct hCt⟩)
-  refine penaltyMaximizers_aux hR hUnif.1 (continuous_exp_area_integral g f) hUnif.2
+  have hE := continuous_conformal_moment (μ := (area g : Measure M)) (f := fun i x ↦ f i x)
+    (b := fun _ ↦ 1) (fun i ↦ (f i).property.continuous) continuous_const
+  simp only [one_mul] at hE
+  refine penaltyMaximizers_aux hR hUnif.1 hE hUnif.2
     (fun t ht ↦ ?_) ?_
   · obtain ⟨Ct, hCt⟩ := hEx t ht; rw [hL t ht Ct hCt]
     simpa [sum_smul_apply] using (Grassmannian.Surfaces.currentLengthBound g _ hAux

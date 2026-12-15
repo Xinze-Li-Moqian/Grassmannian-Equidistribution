@@ -1,6 +1,7 @@
 module
 
 public import Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection
+public import Grassmannian.Geometry.GeodesicCurrents.KleinCoverDisk
 public import Grassmannian.Geometry.OrientationCover.Cover
 public import Grassmannian.Geometry.Riemannian.SmoothMetric
 public import Mathlib.Analysis.SpecialFunctions.Arsinh
@@ -39,7 +40,7 @@ private abbrev diagAction {Γ : Type*} [Group Γ] (action : Γ →* (Ends ≃ₜ
     simp
 
 /-- Transport of Klein chord incidence under a deck transformation. -/
-private lemma meetsChord_transport
+lemma meetsChord_transport
     {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
@@ -92,7 +93,7 @@ private lemma meetsChord_transport
   simpa only [MeetsChord, (Prod.mk.inj hact').1, (Prod.mk.inj hact').2] using htr
 
 /-- Equivariance and freeness of the diagonal deck action on linked pairs of ends. -/
-private lemma linked_equivariant_and_free
+lemma linked_equivariant_and_free
     {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
@@ -500,7 +501,7 @@ private theorem upstairs_pairing_properties
     fun q ↦ (hIup_eq q.1 q.2).symm
 
 /-- Index-two decomposition `D ⊔ T_b D` is a disjoint Borel upstairs transversal. -/
-private lemma indexTwo_double_transversal
+lemma indexTwo_double_transversal
     {G H : Type*} [Group G] [Group H] (j : H →* G) (action : G →* (Ends ≃ₜ Ends))
     (hlinked_inv : ∀ (δ : G) (q : Ends × Ends),
       (action δ q.1, action δ q.2) ∈ (currentIntersection action).1 ↔

@@ -2,8 +2,7 @@ module
 
 public import Grassmannian.Geometry.Riemannian.SmoothMetric
 public import Mathlib.Topology.Metrizable.CompletelyMetrizable
-import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.ChartSectionTopology
-import TauCeti.Geometry.Manifold.VectorBundle.Riemannian.FixedLocus
+import Grassmannian.Geometry.Riemannian.Topology
 import Mathlib.Topology.Baire.Lemmas
 
 @[expose] public noncomputable section
@@ -32,17 +31,8 @@ theorem smoothBaire
     (U : Set G) (hu : IsOpen U) (hn : U.Nonempty)
     (W : ℕ → Set G) (hw : ∀ n : ℕ, W n ∈ residual G) :
     IsCompletelyMetrizableSpace G ∧ BaireSpace G ∧ (U ∩ ⋂ n, W n).Nonempty := by
-  let e := trivializationAt (symmetricBilinearMaps ℝ B ℝ)
-    (fun x : M ↦ symmetricBilinearMaps ℝ (TangentSpace IBs x) ℝ)
-  let chartDomain : M → Opens M := fun x ↦ ⟨(e x).baseSet, (e x).open_baseSet⟩
-  have hsub : ∀ x : M, (chartDomain x : Set M) ⊆ (e x).baseSet := fun _ ↦ Subset.rfl
-  have hcover : ∀ x : M, ∃ i : M, x ∈ chartDomain i := fun x ↦
-    ⟨x, FiberBundle.mem_baseSet_trivializationAt _ _ x⟩
-  have hcomplete : IsCompletelyMetrizableSpace G := by
-    rw [chartCInftyTopology_eq_frameTopology e chartDomain hsub hcover]
-    exact isCompletelyMetrizableSpace_frameTopology (IB := IBs) (n := ∞)
-      e chartDomain hsub hcover
-  let : IsCompletelyMetrizableSpace G := hcomplete
+  have hcomplete := Grassmannian.smoothMetric_completelyMetrizable B M
+  have : BaireSpace G := Grassmannian.smoothMetric_baire B M
   have hW : (⋂ n, W n) ∈ residual G := countable_iInter_mem.mpr hw
   exact ⟨hcomplete, inferInstance, (dense_of_mem_residual hW).inter_open_nonempty U hu hn⟩
 

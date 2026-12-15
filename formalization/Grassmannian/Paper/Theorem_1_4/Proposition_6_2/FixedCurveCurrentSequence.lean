@@ -228,56 +228,6 @@ private theorem exists_index_two_coset {G H : Type*} [Group G] [Group H] (j : H 
   · exact Or.inr ⟨γ, by rw [hγ, inv_mul_cancel_left]⟩
   · exact Or.inl ha
 
-private theorem index_two_transversal
-    {G X : Type*} [Group G] [TopologicalSpace X] [MeasurableSpace X] [BorelSpace X]
-    (act : G →* (X ≃ₜ X)) (H : Subgroup G) (hindex : H.index = 2)
-    {b : G} (hb : b ∉ H) {L D : Set X} (hDm : MeasurableSet D) (hDL : D ⊆ L)
-    (hstable : ∀ a : G, ∀ x ∈ L, act a x ∈ L)
-    (hfree : ∀ x ∈ L, Function.Injective (fun a : G ↦ act a x))
-    (hfund : ∀ x ∈ L, ∃! y : X, y ∈ D ∧ ∃ a : G, y = act a x) :
-    MeasurableSet (D ∪ act b '' D) ∧ D ∪ act b '' D ⊆ L ∧
-      ∀ x ∈ L, ∃! y : X, y ∈ D ∪ act b '' D ∧ ∃ a : H, y = act a.val x := by
-  refine ⟨hDm.union ((act b).measurableEmbedding.measurableSet_image.mpr hDm), ?_, ?_⟩
-  · rintro y (hy | ⟨z, hz, rfl⟩)
-    · exact hDL hy
-    · exact hstable b z (hDL hz)
-  intro x hx
-  obtain ⟨y, ⟨hyD, a, hya⟩, _⟩ := hfund x hx
-  have hex : ∃ y' : X, y' ∈ D ∪ act b '' D ∧ ∃ k : H, y' = act k.val x := by
-    by_cases ha : a ∈ H
-    · exact ⟨y, Or.inl hyD, ⟨a, ha⟩, hya⟩
-    · have hba : b * a ∈ H :=
-        (H.mul_mem_iff_of_index_two hindex).mpr ⟨fun hm ↦ (hb hm).elim, fun hm ↦ (ha hm).elim⟩
-      exact ⟨act b y, Or.inr ⟨y, hyD, rfl⟩, ⟨b * a, hba⟩, by
-        rw [hya, map_mul, Homeomorph.mul_apply]⟩
-  obtain ⟨y₀, hy₀⟩ := hex
-  refine ⟨y₀, hy₀, ?_⟩
-  rintro y' ⟨hy', k', hk'⟩
-  obtain ⟨hy₀, k₀, hk₀⟩ := hy₀
-  have hbase {z : X} {k : H} (hz : act b z = act k.val x) :
-      z = act (b⁻¹ * k.val) x := by
-    apply (act b).injective
-    simpa only [← Homeomorph.mul_apply, ← map_mul, mul_inv_cancel_left] using hz
-  have hcross {z w : X} {k l : H} (hzD : z ∈ D) (hwD : w ∈ D)
-      (hz : z = act k.val x) (hw : act b w = act l.val x) : False := by
-    have hw' := hbase hw
-    have hzw := (hfund x hx).unique ⟨hzD, _, hz⟩ ⟨hwD, _, hw'⟩
-    have hkl := hfree x hx (hz.symm.trans (hzw.trans hw'))
-    have heq : b = l.val * k.val⁻¹ := by rw [hkl, mul_inv_rev, inv_inv, mul_inv_cancel_left]
-    exact hb (heq ▸ H.mul_mem l.property (H.inv_mem k.property))
-  rcases hy' with hz' | ⟨w', hw', rfl⟩ <;> rcases hy₀ with hz₀ | ⟨w₀, hw₀, rfl⟩
-  · exact (hfund x hx).unique ⟨hz', _, hk'⟩ ⟨hz₀, _, hk₀⟩
-  · exact (hcross hz' hw₀ hk' hk₀).elim
-  · exact (hcross hz₀ hw' hk₀ hk').elim
-  · exact congrArg (act b)
-      ((hfund x hx).unique ⟨hw', _, hbase hk'⟩ ⟨hw₀, _, hbase hk₀⟩)
-
-private def diagonal_action {G X : Type*} [Group G] [TopologicalSpace X]
-    (action : G →* (X ≃ₜ X)) : G →* ((X × X) ≃ₜ (X × X)) where
-  toFun a := (action a).prodCongr (action a)
-  map_one' := by ext x <;> simp
-  map_mul' a b := by ext x <;> simp
-
 private theorem connected_cover_approximation
     {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
@@ -310,9 +260,6 @@ private theorem connected_cover_approximation
           q.val = (a.val + b.val, a.val * b.val) →
             (action δ q).val =
               ((boundary δ a).val + (boundary δ b).val, (boundary δ a).val * (boundary δ b).val)) →
-        (∀ (δ : FundamentalGroup M o) (q : Endpoints × Endpoints),
-          q ∈ (currentIntersection action).1 →
-            (action δ q.1, action δ q.2) ∈ (currentIntersection action).1) →
         letI : TopologicalSpace (Measure Endpoints) := (geodesicCurrents action).2
         ∀ (D : IntersectionDomain action) (Cg : Current action),
           (∃ (w : ℕ → ℝ) (δ : ℕ → FundamentalGroup M o) (d : ℕ → Measure Endpoints),
@@ -321,7 +268,7 @@ private theorem connected_cover_approximation
           Continuous (fun q : Current action × Current action ↦
             ((currentIntersection action).2 D q.1 q.2).toReal) := by
   dsimp only
-  intro e hdist deck boundary action hdeck hboundary haction hstable D Cg
+  intro e hdist deck boundary action hdeck hboundary haction D Cg
   let : LocallyPathConnectedSpace M :=
     𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
   let : SemilocallySimplyConnectedSpace M := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
@@ -333,31 +280,13 @@ private theorem connected_cover_approximation
   have hindex : j.range.index = 2 := orientation_cover_index hAux x
   obtain ⟨b, hb, hcoset⟩ := exists_index_two_coset j hindex
   have : SecondCountableTopology Cover := ChartedSpace.secondCountable_of_sigmaCompact B Cover
-  have hfree (q : Endpoints × Endpoints) (hq : q ∈ (currentIntersection action).1) :
-      Function.Injective (fun a : FundamentalGroup M o ↦ diagonal_action action a q) := by
-    intro a c heq
-    have hs (r : Endpoints) (hr : action a r = action c r) :
-        action (c⁻¹ * a) r = r := by
-      rw [map_mul, Homeomorph.mul_apply, hr, ← Homeomorph.mul_apply, ← map_mul, inv_mul_cancel,
-        map_one, Homeomorph.one_apply]
-    have h1 := hs q.1 (congrArg Prod.fst heq)
-    have h2 := hs q.2 (congrArg Prod.snd heq)
-    exact (eq_of_inv_mul_eq_one
-      (Grassmannian.Surfaces.LinkedDeck.action_free_on_linked
-        hAux o e hdist deck boundary action hdeck hboundary haction hq h1 h2)).symm
-  obtain ⟨hDm, hDL, hDtr⟩ := index_two_transversal (diagonal_action action) j.range hindex
-    hb D.property.1 D.property.2.1 hstable hfree D.property.2.2
+  -- The same double transversal computes the upstairs pairing and provides its domain.
+  have hmeets := meetsChord_transport hAux o e hdist deck boundary action hdeck hboundary haction
+  obtain ⟨hinv, hfree⟩ := linked_equivariant_and_free (B := B) o e action hmeets
+  obtain ⟨hm, hl, _, htr⟩ := indexTwo_double_transversal j action hinv hfree b hb hcoset D
   let Dhat : IntersectionDomain (action.comp j) :=
-    ⟨D.val ∪ diagonal_action action b '' D.val, hDm, hDL, fun q hq ↦ by
-      obtain ⟨y, ⟨hyU, k, hky⟩, huniq⟩ := hDtr q hq
-      obtain ⟨γ, hγ⟩ := k.property
-      refine ⟨y, ⟨hyU, γ, ?_⟩, ?_⟩
-      · change y = (action (j γ) q.1, action (j γ) q.2)
-        rw [hγ]
-        exact hky
-      · rintro z ⟨hzU, η, hz⟩
-        apply huniq z
-        exact ⟨hzU, ⟨j η, ⟨η, rfl⟩⟩, hz⟩⟩
+    ⟨D.val ∪ (action b).prodCongr (action b) '' D.val, D.property.1.union hm,
+      union_subset D.property.2.1 hl, htr⟩
   obtain ⟨w, γ, _up, down, hw, _hup, _hlup, hdown, _havedown, hlim⟩ :=
     _root_.Grassmannian.Surfaces.orientationCoverCurveDensity hAux x
       e hdist deck boundary action hdeck hboundary haction b hb hcoset Cg
@@ -374,8 +303,7 @@ private theorem connected_cover_approximation
 /-! ## Transport to Klein coordinates -/
 
 open Grassmannian.Surfaces.KleinCover
-  (MeetsChord coshSq diskRatio diskRatio_eq_of_dist_eq ideal_chord_transport
-  linked_iff_chords_cross toKlein toKleinEquiv)
+  (MeetsChord coshSq diskRatio linked_iff_chords_cross toKleinEquiv)
 
 private def conjugate_action {G X Y : Type*} [Group G] [TopologicalSpace X]
     [TopologicalSpace Y] (e : X ≃ₜ Y) (act : G →* (X ≃ₜ X)) : G →* (Y ≃ₜ Y) where
@@ -409,49 +337,6 @@ private def disk_deck_action
         apply Homeomorph.ext
         intro z
         exact mul_smul a b z }
-
-private theorem preserves_chord
-    {Γ : Type*} [Group Γ] (act : Γ →* (Disk ≃ₜ Disk))
-    (deck : Γ →* (ClosedDisk ≃ₜ ClosedDisk)) (boundary : Γ →* (Circle ≃ₜ Circle))
-    (action : Γ →* (Endpoints ≃ₜ Endpoints))
-    (hdeck : ∀ (δ : Γ) (z : Disk),
-      (deck δ ⟨z.val, Metric.ball_subset_closedBall z.property⟩).val = (act δ z).val)
-    (hboundary : ∀ (δ : Γ) (z : Circle),
-      (deck δ ⟨z.val, Metric.sphere_subset_closedBall z.property⟩).val = (boundary δ z).val)
-    (haction : ∀ (δ : Γ) (a b : Circle) (q : Endpoints),
-      q.val = (a.val + b.val, a.val * b.val) →
-        (action δ q).val =
-          ((boundary δ a).val + (boundary δ b).val, (boundary δ a).val * (boundary δ b).val))
-    (hratio : ∀ (δ : Γ) (z w : Disk),
-      diskRatio (act δ z).val (act δ w).val = diskRatio z.val w.val)
-    (δ : Γ) (q : Endpoints) (z : Disk)
-    (hz : MeetsChord (toKleinEquiv z).val q) :
-    MeetsChord (toKleinEquiv (act δ z)).val (action δ q) := by
-  obtain ⟨a₀, b₀, ha₀, hb₀, _, hq⟩ := q.property
-  let a : Circle := ⟨a₀, by simpa [Circle] using ha₀⟩
-  let b : Circle := ⟨b₀, by simpa [Circle] using hb₀⟩
-  have hp := Prod.mk.inj hq
-  have hq' := Prod.mk.inj (haction δ a b q hq.symm)
-  have hcoord (w : Disk) : (toKleinEquiv w).val = toKlein w.val := rfl
-  have hz' : toKlein z.val + conj (toKlein z.val) * (a.val * b.val) = a.val + b.val := by
-    simpa only [MeetsChord, hcoord, a, b, ← hp.1, ← hp.2] using hz
-  have h := ideal_chord_transport (deck δ) (act δ) (boundary δ)
-    (hdeck δ) (hboundary δ) (hratio δ) z a b hz'
-  simpa only [MeetsChord, hcoord, hq'.1, hq'.2] using h
-
-private theorem preserves_linked {Γ : Type*} [Group Γ] (act : Γ →* (Disk ≃ₜ Disk))
-    (action : Γ →* (Endpoints ≃ₜ Endpoints))
-    (hchord : ∀ (δ : Γ) (q : Endpoints) (z : Disk),
-      MeetsChord (toKleinEquiv z).val q → MeetsChord (toKleinEquiv (act δ z)).val (action δ q))
-    (δ : Γ) (q : Endpoints × Endpoints)
-    (hq : q ∈ (currentIntersection action).1) :
-    (action δ q.1, action δ q.2) ∈ (currentIntersection action).1 := by
-  obtain ⟨hne, w, h₁, h₂⟩ := (linked_iff_chords_cross action q).mp hq
-  let z : Disk := toKleinEquiv.symm w
-  have hz : toKleinEquiv z = w := toKleinEquiv.apply_symm_apply w
-  exact (linked_iff_chords_cross action _).mpr
-    ⟨(action δ).injective.ne hne, toKleinEquiv (act δ z),
-      hchord δ q.1 z (hz.symm ▸ h₁), hchord δ q.2 z (hz.symm ▸ h₂)⟩
 
 open Grassmannian.Surfaces.KleinCover
   (Line lineEquiv onLine onLine_lineEquiv_iff meetsChord_unique)
@@ -1150,8 +1035,7 @@ theorem fixedCurveCurrentSequence
     change (deck δ ⟨z.val, Metric.ball_subset_closedBall z.property⟩).val =
       (e (δ • e.symm z)).val
     simpa only [e.apply_symm_apply] using hdeck δ (e.symm z)
-  have hratio := deck_preserves_diskRatio hAux o e hdist
-  have hchord := preserves_chord P deck boundary action hP hboundary haction hratio
+
   have happrox :
       (∃ (w : ℕ → ℝ) (δ : ℕ → FundamentalGroup M o) (c : ℕ → Measure Endpoints),
         (∀ n : ℕ, 0 < w n) ∧ (∀ n : ℕ, (closedCurveCurrent g o boundary).1 (δ n) (c n)) ∧
@@ -1164,12 +1048,13 @@ theorem fixedCurveCurrentSequence
           (E := fun z : M ↦ TangentSpace 𝓘(ℝ, B) z) (Fintype.card_fin _)
       obtain ⟨x, rfl⟩ := hsurj o
       exact connected_cover_approximation g hAux x e hdist deck boundary action
-        hdeck hboundary haction (preserves_linked P action hchord) D Cg
+        hdeck hboundary haction D Cg
     · have hori : Orientable 𝓘(ℝ, B) M :=
         (Manifold.OrientationCover.orientable_iff_not_connectedSpace
           (I := 𝓘(ℝ, B)) (M := M)).mpr hconn
       exact orientable_approximation g hAux o hori e hdist deck boundary action hP hboundary
-        haction hchord
+        haction
+        (meetsChord_transport hAux o e hdist deck boundary action hdeck hboundary haction)
         ((_root_.Grassmannian.Surfaces.intersectionFundamentalDomain
           hAux o e hdist deck boundary action hdeck hboundary haction).2) D Cg
   obtain ⟨⟨w, δ, d, hw, hd, hlim⟩, hcontinuous⟩ := happrox

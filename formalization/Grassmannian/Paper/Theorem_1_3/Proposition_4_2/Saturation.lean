@@ -12,6 +12,7 @@ public import Grassmannian.Geometry.Surface.AngularChart
 import Grassmannian.Paper.Preliminaries.LiouvilleAdmissible
 import Grassmannian.Paper.Theorem_1_3.Lemma_4_1.FlowInvariance
 import Grassmannian.Analysis.Distribution.Representative
+import Grassmannian.Paper.Theorem_1_3.Representatives
 
 /-!
 # Analytic representatives on a flow saturation
@@ -57,142 +58,6 @@ def AnalyticRep (u : D) (V : Set S) (f : S → ℂ) : Prop :=
     ∀ c : AngularFrame o ω, ∀ z : S, z ∈ V ∩ c.source →
       AnalyticAt ℝ (f ∘ (c.chart L).symm) (c.chart L z)
 
-omit [Fact (finrank ℝ B = 2)] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
-  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] [IsManifold 𝓘(ℝ, B) ω M] in
-/-- Finite sums of `SmoothTest o` functions are `SmoothTest o`. -/
-private theorem smoothTest_finset_sum {ι : Type*} (s : Finset ι) (ψ : ι → S → ℂ)
-    (hψ : letI : R := ⟨g.toRiemannianMetric⟩; ∀ i ∈ s, SmoothTest o (ψ i)) :
-    letI : R := ⟨g.toRiemannianMetric⟩
-    SmoothTest o (fun z ↦ ∑ i ∈ s, ψ i z) := by
-  let : R := ⟨g.toRiemannianMetric⟩
-  classical
-  induction s using Finset.induction_on with
-  | empty => simpa only [Finset.sum_empty] using smoothTest_const 0
-  | @insert a s ha_not ih =>
-    have hstep : (fun z ↦ ∑ i ∈ insert a s, ψ i z) = fun z ↦ ψ a z + ∑ i ∈ s, ψ i z :=
-      funext fun z ↦ Finset.sum_insert ha_not
-    rw [hstep]
-    exact (hψ a (Finset.mem_insert_self a s)).add
-      (ih (fun i hi ↦ hψ i (Finset.mem_insert_of_mem hi)))
-
-omit [Fact (finrank ℝ B = 2)] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
-  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] [IsManifold 𝓘(ℝ, B) ω M] in
-/-- Linearity of an `IsDistribution o` functional over finite sums of `SmoothTest o` functions. -/
-private theorem isDistribution_sum {u : D}
-    (hdist : letI : R := ⟨g.toRiemannianMetric⟩; IsDistribution o u)
-    {ι : Type*} (s : Finset ι) (ψ : ι → S → ℂ)
-    (hψ : letI : R := ⟨g.toRiemannianMetric⟩; ∀ i ∈ s, SmoothTest o (ψ i)) :
-    u (fun z ↦ ∑ i ∈ s, ψ i z) = ∑ i ∈ s, u (ψ i) := by
-  let : R := ⟨g.toRiemannianMetric⟩
-  classical
-  induction s using Finset.induction_on with
-  | empty =>
-    simp only [Finset.sum_empty]
-    have h0 := hdist.2.1 0 (fun _ ↦ 0) (smoothTest_const 0)
-    simpa only [zero_mul] using h0
-  | @insert a s ha_not ih =>
-    have hsub : ∀ i ∈ s, SmoothTest o (ψ i) := fun i hi ↦ hψ i (Finset.mem_insert_of_mem hi)
-    have hstep : (fun z ↦ ∑ i ∈ insert a s, ψ i z) = fun z ↦ ψ a z + ∑ i ∈ s, ψ i z :=
-      funext fun z ↦ Finset.sum_insert ha_not
-    rw [hstep, hdist.1 _ _ (hψ a (Finset.mem_insert_self a s))
-      (smoothTest_finset_sum g o s ψ hsub), Finset.sum_insert ha_not, ih hsub]
-
-include ha in
-/-- A finite partition of unity splits a test on an open union into tests on its patches. -/
-private theorem representsOn_iUnion {ι : Type*} {u : D} {V : ι → Set S} {F : S → ℂ}
-    (hdist : letI : R := ⟨g.toRiemannianMetric⟩; IsDistribution o u) (hV : ∀ i, IsOpen (V i))
-    (hF_sm : letI : R := ⟨g.toRiemannianMetric⟩;
-      ∀ z ∈ ⋃ i, V i, SmoothAtDirection o F z)
-    (hF_rep : letI : R := ⟨g.toRiemannianMetric⟩;
-      ∀ i, RepresentsOn o (liouville g) u F (V i)) :
-    letI : R := ⟨g.toRiemannianMetric⟩
-    RepresentsOn o (liouville g) u F (⋃ i, V i) := by
-  let : R := ⟨g.toRiemannianMetric⟩
-  let : RA := ha.bundle
-  let : RS := IsContMDiffRiemannianBundle.of_le (n := ω) (n' := ∞) (by simp)
-  classical
-  refine ⟨hF_sm, fun ψ hψ hsupp ↦ ?_⟩
-  have : CompactSpace S := UnitTangent.compactSpace 𝓘(ℝ, B) M
-  have hloc : ∀ z : tsupport ψ, ∃ (i : ι) (χ : S → ℝ),
-      (∀ y, 0 ≤ χ y) ∧ χ z = 1 ∧ Continuous χ ∧ SmoothTest o (fun y ↦ (χ y : ℂ)) ∧
-      tsupport χ ⊆ V i := by
-    rintro ⟨z, hz⟩
-    obtain ⟨i, hzi⟩ := mem_iUnion.mp (hsupp hz)
-    obtain ⟨χ, hsm, hts, hnn, h1⟩ := exists_direction_bump o ((hV i).mem_nhds hzi)
-    have hcont : Continuous χ := Complex.continuous_re.comp hsm.continuous
-    exact ⟨i, χ, hnn, h1, hcont, hsm, hts⟩
-  choose tf χf hχ_nn hχ_one hχ_cont hχ_sm hχ_supp using hloc
-  obtain ⟨s, hs_cov⟩ := (isClosed_tsupport ψ).isCompact.elim_finite_subcover
-    (fun z : tsupport ψ ↦ {y : S | 0 < χf z y})
-    (fun z ↦ isOpen_lt continuous_const (hχ_cont z))
-    (fun z hz ↦ mem_iUnion.mpr ⟨⟨z, hz⟩,
-      by simp only [Set.mem_ofPred_eq, hχ_one ⟨z, hz⟩, zero_lt_one]⟩)
-  let U_cov : Set S := ⋃ z ∈ s, {y : S | 0 < χf z y}
-  have hU_open : IsOpen U_cov := isOpen_biUnion fun z _ ↦ isOpen_lt continuous_const (hχ_cont z)
-  let G : S → ℝ := fun y ↦ ∑ z ∈ s, χf z y
-  have hG_sm : SmoothTest o (fun y ↦ (G y : ℂ)) := by
-    intro y c hy
-    have heq : (fun w ↦ (G w : ℂ)) ∘ (c.chart L).symm =
-        fun x ↦ ∑ z ∈ s, ((fun w ↦ (χf z w : ℂ)) ∘ (c.chart L).symm) x :=
-      funext fun x ↦ by simp only [Function.comp_apply, G, Complex.ofReal_sum]
-    rw [heq]; exact ContDiffAt.sum fun z _ ↦ hχ_sm z y c hy
-  have hG_pos : ∀ y ∈ U_cov, 0 < G y := fun y hy ↦ by
-    obtain ⟨z, hzs, hzy⟩ := mem_iUnion₂.mp hy
-    exact lt_of_lt_of_le hzy (Finset.single_le_sum (fun w _ ↦ hχ_nn w y) hzs)
-  let ψf : tsupport ψ → S → ℂ :=
-    fun z y ↦ if y ∈ U_cov then ((χf z y / G y : ℝ) : ℂ) * ψ y else 0
-  have hψf_sm : ∀ z ∈ s, SmoothTest o (ψf z) := by
-    intro z _ y
-    by_cases hy : y ∈ U_cov
-    · intro c hyc
-      have h1 : ContDiffAt ℝ ∞ (χf z ∘ (c.chart L).symm) (c.chart L y) :=
-        Complex.reCLM.contDiff.contDiffAt.comp _ (hχ_sm z y c hyc)
-      have h2 : ContDiffAt ℝ ∞ (G ∘ (c.chart L).symm) (c.chart L y) :=
-        Complex.reCLM.contDiff.contDiffAt.comp _ (hG_sm y c hyc)
-      have hG_ne : (G ∘ (c.chart L).symm) (c.chart L y) ≠ 0 := by
-        simpa only [Function.comp_apply, (c.chart L).left_inv hyc] using (hG_pos y hy).ne'
-      have hquot : ContDiffAt ℝ ∞
-          ((fun w ↦ ((χf z w / G w : ℝ) : ℂ) * ψ w) ∘ (c.chart L).symm) (c.chart L y) :=
-        (Complex.ofRealCLM.contDiff.contDiffAt.comp _ (h1.div h2 hG_ne)).mul (hψ y c hyc)
-      refine hquot.congr_of_eventuallyEq ?_
-      have hmem_y : (c.chart L).symm (c.chart L y) ∈ U_cov := by rwa [(c.chart L).left_inv hyc]
-      filter_upwards [((c.chart L).symm.continuousAt (c.read_mem L hyc)).preimage_mem_nhds
-        (hU_open.mem_nhds hmem_y)] with w hw
-      have hw' : (c.chart L).symm w ∈ U_cov := hw
-      simp only [Function.comp_apply, ψf, hw', ↓reduceIte]
-    · have hy_not : y ∉ tsupport ψ := fun hmem ↦ hy (hs_cov hmem)
-      refine (smoothTest_const 0 y).congr ?_
-      filter_upwards [(isClosed_tsupport ψ).isOpen_compl.mem_nhds hy_not] with w hw
-      have hψ0 : ψ w = 0 := image_eq_zero_of_notMem_tsupport hw
-      simp only [ψf, hψ0, mul_zero, ite_self]
-  have hψf_supp : ∀ z ∈ s, tsupport (ψf z) ⊆ V (tf z) := fun z _ ↦
-    (closure_minimal (by
-      intro y hy
-      exact subset_tsupport (χf z) fun h0 ↦
-        hy (by simp only [ψf, h0, zero_div, Complex.ofReal_zero, zero_mul, ite_self]))
-      (isClosed_tsupport (χf z))).trans (hχ_supp z)
-  have hψ_eq : ψ = fun y ↦ ∑ z ∈ s, ψf z y := by
-    funext y
-    by_cases hy : y ∈ U_cov
-    · simp only [ψf, hy, ↓reduceIte, ← Finset.sum_mul, ← Complex.ofReal_sum, ← Finset.sum_div]
-      change ψ y = ((G y / G y : ℝ) : ℂ) * ψ y
-      rw [div_self (hG_pos y hy).ne', Complex.ofReal_one, one_mul]
-    · have hψ0 : ψ y = 0 := image_eq_zero_of_notMem_tsupport fun hmem ↦ hy (hs_cov hmem)
-      simp only [ψf, hy, ↓reduceIte, Finset.sum_const_zero, hψ0]
-  have hint_z : ∀ z ∈ s, Integrable (fun y ↦ F y * ψf z y) (liouville g : Measure S) := fun z hzs ↦
-    integrable_local_test (m := (liouville g : Measure S))
-      (fun y hy ↦ (hF_sm y (mem_iUnion.mpr ⟨tf z, hy⟩)).continuousAt)
-      (hψf_sm z hzs) (hψf_supp z hzs)
-  rw [hψ_eq, isDistribution_sum g o hdist s ψf hψf_sm]
-  calc
-    ∑ z ∈ s, u (ψf z)
-      = ∑ z ∈ s, ∫ y, F y * ψf z y ∂(liouville g : Measure S) :=
-        Finset.sum_congr rfl fun z hzs ↦ (hF_rep (tf z)).2 (ψf z) (hψf_sm z hzs) (hψf_supp z hzs)
-    _ = ∫ y, ∑ z ∈ s, F y * ψf z y ∂(liouville g : Measure S) :=
-        (integral_finsetSum s hint_z).symm
-    _ = ∫ y, F y * ∑ z ∈ s, ψf z y ∂(liouville g : Measure S) :=
-        integral_congr_ae (Eventually.of_forall fun y ↦ (Finset.mul_sum s _ _).symm)
-
 theorem analyticRep_iUnion {ι : Type*} {u : D}
     (hdist : letI : R := ⟨g.toRiemannianMetric⟩; IsDistribution o u)
     {V : ι → Set S} {f : ι → S → ℂ}
@@ -219,14 +84,12 @@ theorem analyticRep_iUnion {ι : Type*} {u : D}
     filter_upwards [((c.chart L).symm.continuousAt (c.read_mem L hzc)).preimage_mem_nhds
       ((hV i).mem_nhds hmem)] with w hw
     exact (hF i hw).symm
-  have hsm (z : S) (hz : z ∈ ⋃ i, V i) : SmoothAtDirection o F z := by
-    let c : AngularFrame o ω := AngularFrame.atPoint o z
-    have hzc : z ∈ c.source := AngularFrame.mem_atPoint o z
-    exact SmoothAtDirection.of_chart (c := StrictPositive.toSmoothFrame c) hzc
-      ((hVan c z ⟨hz, hzc⟩).contDiffAt.of_le le_top)
-  refine ⟨F, representsOn_iUnion g o ha hdist hV hsm ?_, hVan⟩
-  intro i
-  refine ⟨fun z hz ↦ hsm z (mem_iUnion.mpr ⟨i, hz⟩), fun ψ hψ hsupp ↦ ?_⟩
+  refine ⟨F, regular_glue g o u F _ hdist ?_, hVan⟩
+  intro w hw
+  obtain ⟨i, hi⟩ := mem_iUnion.mp hw
+  refine ⟨V i, hV i, hi, ?_, fun ψ hψ hsupp ↦ ?_⟩
+  · intro z hz
+    exact ((hrep i).1.1 z hz).congr (((hV i).eventually_mem hz).mono fun _ hm ↦ hF i hm)
   rw [(hrep i).1.2 ψ hψ hsupp]
   refine integral_congr_ae (Eventually.of_forall fun z ↦ ?_)
   change f i z * ψ z = F z * ψ z
@@ -301,25 +164,34 @@ private theorem analyticRep_translate {u : D} {V : Set S} {f : S → ℂ}
     refine integral_congr_ae (Eventually.of_forall fun z ↦ ?_)
     simp only [ψt, ← (Φ).map_add, add_neg_cancel, Flow.map_zero_apply]
 
+/-- Endpoints in the patch suffice, even for returns which leave it in between. -/
+theorem analyticRep_return {u : D} {V : Set S} {F : S → ℂ}
+    (hdist : letI : R := ⟨g.toRiemannianMetric⟩; IsDistribution o u)
+    (hweak : letI : R := ⟨g.toRiemannianMetric⟩; WeakFirstIntegral o u)
+    (hV : IsOpen V) (hF : AnalyticRep g o ha u V F) :
+    ∀ z ∈ V, ∀ t, Φ t z ∈ V → F (Φ t z) = F z := by
+  let : R := ⟨g.toRiemannianMetric⟩
+  let : RA := ha.bundle
+  let : RS := IsContMDiffRiemannianBundle.of_le (n := ω) (n' := ∞) (by simp)
+  let : Measure.IsOpenPosMeasure (liouville g : Measure S) := g.liouville_open_pos
+  intro z hz t htW
+  have htr := analyticRep_translate g o ha hdist hweak hF t
+  have he := hF.1.eq_on htr.1 hV (((Φ).toHomeomorph t).isOpenMap V hV) htW
+    (mem_image_of_mem (Φ t) hz)
+  simpa only [← (Φ).map_add, neg_add_cancel, Flow.map_zero_apply] using he
+
 theorem saturation_flow_invariant {u : D} {V : Set S} {F : S → ℂ}
     (hdist : letI : R := ⟨g.toRiemannianMetric⟩; IsDistribution o u)
     (hweak : letI : R := ⟨g.toRiemannianMetric⟩; WeakFirstIntegral o u)
     (hV : IsOpen V) (hF : AnalyticRep g o ha u (⋃ t : ℝ, Φ t '' V) F) :
     ∀ z ∈ ⋃ t : ℝ, Φ t '' V, ∀ t, F (Φ t z) = F z := by
-  let : R := ⟨g.toRiemannianMetric⟩
-  let : RA := ha.bundle
-  let : RS := IsContMDiffRiemannianBundle.of_le (n := ω) (n' := ∞) (by simp)
-  let : Measure.IsOpenPosMeasure (liouville g : Measure S) := g.liouville_open_pos
   let W := ⋃ t : ℝ, Φ t '' V
   have hW : IsOpen W := isOpen_iUnion fun t ↦ ((Φ).toHomeomorph t).isOpenMap V hV
   intro z hz t
   have htW : Φ t z ∈ W := by
     obtain ⟨s, x, hx, rfl⟩ := mem_iUnion.mp hz
     exact mem_iUnion.mpr ⟨t+s, x, hx, (Φ).map_add t s x⟩
-  have htr := analyticRep_translate g o ha hdist hweak hF t
-  have he := hF.1.eq_on htr.1 hW (((Φ).toHomeomorph t).isOpenMap W hW) htW
-    (mem_image_of_mem (Φ t) hz)
-  simpa only [← (Φ).map_add, neg_add_cancel, Flow.map_zero_apply] using he
+  exact analyticRep_return g o ha hdist hweak hW hF z hz t htW
 
 /-- Extend the representative along the flow. Its value on a periodic orbit
 determines its values on the stable and unstable manifolds of that orbit. -/

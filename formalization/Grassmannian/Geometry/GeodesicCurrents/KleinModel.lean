@@ -503,43 +503,53 @@ lemma kleinArea_mul_unit (u : Circle) (z w : ℂ) :
     simp only [kleinArea, mul_re, mul_im]; ring
   rw [halg, hu, one_mul]
 
+/-- Recentering the source at a and the target at −a leaves just a radial rescaling. -/
+lemma kleinProj_center (a : Disk) {x : ℂ} (hx : ‖x‖ ≤ 1) :
+    kleinProj a x + a.val = ((1 - ‖a.val‖ ^ 2 : ℝ) : ℂ) * (x - a.val) /
+      (kleinProjDenom a x : ℂ) := by
+  rw [kleinProj, div_add' _ _ _ (Complex.ofReal_ne_zero.mpr (kleinProjDenom_pos a hx).ne')]
+  congr 1
+  simp only [kleinProjDenom, Complex.sq_norm, Complex.normSq_apply]
+  apply Complex.ext <;> simp [pow_two] <;> ring
+
+/-- A radial map with affine reciprocal scale acts on triangle area by
+one factor per vertex. The formula allows arbitrary signs. -/
+private lemma area_radial (x y z : ℂ) (k b c : ℝ) {d : ℂ → ℝ}
+    (hd : ∀ w, d w = k + b * w.re + c * w.im)
+    (hx : d x ≠ 0) (hy : d y ≠ 0) (hz : d z ≠ 0) :
+    let f := fun w ↦ (k : ℂ) * w / (d w : ℂ)
+    kleinArea (f y - f x) (f z - f x) =
+      k ^ 3 / (d x * d y * d z) * kleinArea (y - x) (z - x) := by
+  intro f
+  have cyclic (u v w : ℂ) : kleinArea (v - u) (w - u) =
+      kleinArea u v + kleinArea v w + kleinArea w u := by
+    simp only [kleinArea, sub_re, sub_im]
+    ring
+  rw [cyclic, cyclic x]
+  simp only [f, kleinArea, Complex.div_ofReal_re, Complex.div_ofReal_im,
+    Complex.re_ofReal_mul, Complex.im_ofReal_mul]
+  field_simp
+  simp only [hd]
+  ring
+
 /-- Explicit positive Jacobian formula for `kleinArea` under `kleinProj a`. -/
 lemma kleinArea_kleinProj (a : Disk) {x y z : ℂ} (hx : ‖x‖ ≤ 1) (hy : ‖y‖ ≤ 1) (hz : ‖z‖ ≤ 1) :
     kleinArea (kleinProj a y - kleinProj a x) (kleinProj a z - kleinProj a x) =
       ((1 - ‖a.val‖ ^ 2) ^ 3 /
         (kleinProjDenom a x * kleinProjDenom a y * kleinProjDenom a z)) *
         kleinArea (y - x) (z - x) := by
-  have hdx := (kleinProjDenom_pos a hx).ne'
-  have hdy := (kleinProjDenom_pos a hy).ne'
-  have hdz := (kleinProjDenom_pos a hz).ne'
-  set dx := kleinProjDenom a x
-  set dy := kleinProjDenom a y
-  set dz := kleinProjDenom a z
-  have h1 : kleinArea (kleinProj a y - kleinProj a x) (kleinProj a z - kleinProj a x) *
-      (dx * dy * dz) = (1 - ‖a.val‖ ^ 2) ^ 3 * kleinArea (y - x) (z - x) := by
-    have hre_p : ∀ w : ℂ, (kleinProj a w).re =
-        (w.re - 2 * a.val.re + ((a.val.re ^ 2 - a.val.im ^ 2) * w.re +
-          2 * a.val.re * a.val.im * w.im)) / kleinProjDenom a w := fun w ↦ by
-      simp only [kleinProj, Complex.div_ofReal_re, add_re, sub_re, mul_re, mul_im, pow_two,
-        conj_re, conj_im, Complex.re_ofNat, Complex.im_ofNat]
-      ring
-    have him_p : ∀ w : ℂ, (kleinProj a w).im =
-        (w.im - 2 * a.val.im + (2 * a.val.re * a.val.im * w.re -
-          (a.val.re ^ 2 - a.val.im ^ 2) * w.im)) / kleinProjDenom a w := fun w ↦ by
-      simp only [kleinProj, Complex.div_ofReal_im, add_im, sub_im, mul_im, mul_re, pow_two,
-        conj_re, conj_im, Complex.re_ofNat, Complex.im_ofNat]
-      ring
-    simp only [kleinArea, sub_re, sub_im, hre_p, him_p]
-    have hdx' : kleinProjDenom a x = dx := rfl
-    have hdy' : kleinProjDenom a y = dy := rfl
-    have hdz' : kleinProjDenom a z = dz := rfl
-    rw [hdx', hdy', hdz']
-    field_simp [hdx, hdy, hdz]
-    simp only [dx, dy, dz, kleinProjDenom, Complex.sq_norm, Complex.normSq_apply,
-      mul_re, conj_re, conj_im]
+  let d := fun w : ℂ ↦ kleinProjDenom a (w + a.val)
+  have hd (w : ℂ) : d w = (1 - ‖a.val‖ ^ 2) + (-2 * a.val.re) * w.re +
+      (-2 * a.val.im) * w.im := by
+    simp only [d, kleinProjDenom, Complex.sq_norm, Complex.normSq_apply,
+      mul_re, conj_re, conj_im, add_re, add_im]
     ring
-  rw [div_mul_eq_mul_div, eq_div_iff (mul_ne_zero (mul_ne_zero hdx hdy) hdz)]
-  exact h1
+  have he (w : ℂ) : d (w - a.val) = kleinProjDenom a w := by simp [d]
+  have hn (w : ℂ) (hw : ‖w‖ ≤ 1) : d (w - a.val) ≠ 0 :=
+    (he w).trans_ne (kleinProjDenom_pos a hw).ne'
+  have h := area_radial _ _ _ _ _ _ hd (hn x hx) (hn y hy) (hn z hz)
+  simpa only [he, ← kleinProj_center a hx, ← kleinProj_center a hy, ← kleinProj_center a hz,
+    add_sub_add_right_eq_sub, sub_sub_sub_cancel_right] using h
 
 /-- Holomorphic Möbius maps in the Klein model preserve positive triangle orientation. -/
 lemma kleinArea_holomorphic_pos (a : Disk) (u : Circle) {x y z : ℂ}

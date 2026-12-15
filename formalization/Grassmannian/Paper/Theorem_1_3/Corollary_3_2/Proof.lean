@@ -2,6 +2,10 @@ module
 
 public import Grassmannian.Paper.Theorem_1_3.Corollary_3_2.LengthFraction
 
+import Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Proof
+import Grassmannian.Paper.Preliminaries.ConjugatePoints
+import Grassmannian.Paper.Preliminaries.AdmissibleLimits
+
 @[expose] public noncomputable section
 open MeasureTheory Filter Set Module TopologicalSpace
 open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
@@ -23,11 +27,13 @@ theorem conjugateMember (γ : ℕ → MarkedOrbit g)
     (hg : ¬ NoConjugatePoints g)
     (he : ProjectedEquidistributed γ (baseProjection g) (areaProbability g)) :
     ∃ n : ℕ, HasConjugatePoints g (fun t ↦ baseProjection g (geodesicFlow g t (γ n).point)) := by
-  obtain ⟨ε,hε,h⟩ := conjugate_fraction g hg
-  obtain ⟨n,hn⟩ := (h γ he).exists
-  by_contra! hnone
-  have hz (j : ℕ) : (γ j).point ∉ K := hnone j
-  simp only [indicator_of_notMem (hz _), Finset.sum_const_zero, zero_div] at hn
-  exact hε.not_ge hn
+  obtain ⟨z,hz⟩ := not_forall.mp hg
+  obtain ⟨μ,hμ,hcl⟩ := exists_admissible_cluster g.reverse_involutive
+    g.flow_reverse g.base_reverse he
+  have hc : z ∈ K := not_not.mp hz
+  obtain ⟨ho,hf⟩ := (indexCriterion (B := B) (M := M)).2.2.1 g
+  obtain ⟨j,t,hj⟩ := orbit_hits_open_of_cluster_support hcl ho hc (supportInclusion g μ hμ hc)
+  refine ⟨j, (hf _ t).mp ?_⟩
+  exact hj.elim id (conjugate_reverse g _).mp
 
 end Grassmannian.Surfaces

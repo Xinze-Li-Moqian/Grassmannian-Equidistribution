@@ -376,17 +376,16 @@ private theorem stable_shear_trapping {F : Plane → Plane} (hF : AnalyticAt ℝ
     (hgraph : ∀ u : Plane, u.1 ∈ closedBall 0 R ∧ u.2 = v u.1 ↔ u ∈ trappedStable F R) :
     let S := stable_shear v hv
     let G := S.symm ∘ F ∘ S
-    ∃ r : ℝ, 0 < r ∧ ∀ᶠ u in 𝓝 (0 : Plane), u ∈ trappedStable G r ↔ u.2 = 0 := by
+    ∀ᶠ r in 𝓝[>] (0 : ℝ), ∀ᶠ u in 𝓝 (0 : Plane), u ∈ trappedStable G r ↔ u.2 = 0 := by
   intro S G
   have hS0 : S 0 = 0 := Prod.ext rfl (by change 0 + v 0 = 0; rw [hv0, add_zero])
   obtain ⟨ρ, hρ, hball⟩ := Metric.mem_nhds_iff.mp
     (S.continuous.continuousAt.preimage_mem_nhds (by rw [hS0]; exact ball_mem_nhds 0 hR))
-  let r := ρ / 2
-  have hr : 0 < r := half_pos hρ
+  filter_upwards [Ioo_mem_nhdsGT hρ] with r hr
   have hmaps (u : Plane) (hu : ‖u‖ ≤ r) : ‖S u‖ ≤ R := by
     have hm : u ∈ ball 0 ρ := by
       rw [mem_ball, dist_zero_right]
-      exact hu.trans_lt (half_lt_self hρ)
+      exact hu.trans_lt hr.2
     exact le_of_lt (by simpa only [mem_preimage, mem_ball, dist_zero_right] using hball hm)
   have hit (u : Plane) (n : ℕ) : F^[n] (S u) = S (G^[n] u) := by
     induction n with
@@ -416,8 +415,7 @@ private theorem stable_shear_trapping {F : Plane → Plane} (hF : AnalyticAt ℝ
       (hgraph _).mp ⟨hx, by change 0 + v x = v x; exact zero_add _⟩
     have hy := ((hgraph _).mpr (trappedStable.mapsTo hstable)).2
     exact Prod.ext rfl (sub_eq_zero.mpr hy)
-  refine ⟨r, hr, ?_⟩
-  have hback := stable_axis_trapped hc hc₁ hr haxis hb
+  have hback := stable_axis_trapped hc hc₁ hr.1 haxis hb
   have ht : Tendsto (fun u : Plane ↦ u.1) (𝓝 0) (𝓝 0) := continuousAt_fst
   filter_upwards [ht.eventually hback] with u hu
   constructor
@@ -447,14 +445,15 @@ variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDim
 local notation "IB" => 𝓘(ℝ, B)
 local notation "Plane" => ℝ × ℝ
 
-/-- The analytic return of a hyperbolic marked orbit can be straightened along its stable axis. -/
-theorem stableChart [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M]
+/-- The analytic return of a hyperbolic marked orbit can be straightened at all small trapping radii
+with the same coordinates. -/
+theorem stableChart_all_small [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M]
     [ConnectedSpace M] [IsManifold 𝓘(ℝ, B) ω M] (g : SmoothMetric B M)
     (ha : g.IsAnalytic) (a : MarkedOrbit g) (hh : g.HyperbolicReturn a.point a.period) :
     ∃ e : FlowCoordinates (geodesicFlow g) a.point Plane,
       g.ReturnChart a.period e ∧ AnalyticAt ℝ (e.poincare a.period) 0 ∧
       ContMDiffAt 𝓘(ℝ, Plane) (IB).tangent ω (fun x ↦ (e.slice x).val) 0 ∧
-      ∃ r : ℝ, 0 < r ∧ ∀ᶠ x in 𝓝 (0 : Plane), x ∈ trappedStable (e.poincare a.period) r ↔
+      ∀ᶠ r in 𝓝[>] (0 : ℝ), ∀ᶠ x in 𝓝 (0 : Plane), x ∈ trappedStable (e.poincare a.period) r ↔
         x.2 = 0 := by
   obtain ⟨d, hd, hda, hds⟩ := stable_analytic_return g ha a
   have hdet := g.det_return (Grassmannian.Surfaces.Dynamics.symplecticReturn B M) a hd
@@ -505,6 +504,19 @@ theorem stableChart [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace 
   refine ⟨e', ⟨⟨hSlice'.mdifferentiableAt (by simp), S.symm ∘ prj, hPr, ?_⟩,
     hF'.differentiableAt⟩, hF', hSlice', stable_shear_trapping hF hF0 hs hR v hv hv0 hvd hvg⟩
   exact hprjEq.mono fun _ hz ↦ congrArg S.symm hz
+
+/-- The analytic return of a hyperbolic marked orbit can be straightened along its stable axis. -/
+theorem stableChart [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M]
+    [ConnectedSpace M] [IsManifold 𝓘(ℝ, B) ω M] (g : SmoothMetric B M)
+    (ha : g.IsAnalytic) (a : MarkedOrbit g) (hh : g.HyperbolicReturn a.point a.period) :
+    ∃ e : FlowCoordinates (geodesicFlow g) a.point Plane,
+      g.ReturnChart a.period e ∧ AnalyticAt ℝ (e.poincare a.period) 0 ∧
+      ContMDiffAt 𝓘(ℝ, Plane) (IB).tangent ω (fun x ↦ (e.slice x).val) 0 ∧
+      ∃ r : ℝ, 0 < r ∧ ∀ᶠ x in 𝓝 (0 : Plane), x ∈ trappedStable (e.poincare a.period) r ↔
+        x.2 = 0 := by
+  obtain ⟨e, he, hF, hs, ht⟩ := stableChart_all_small g ha a hh
+  obtain ⟨r, hr, h⟩ := (ht.and self_mem_nhdsWithin).exists
+  exact ⟨e, he, hF, hs, r, h, hr⟩
 
 end StableChart
 

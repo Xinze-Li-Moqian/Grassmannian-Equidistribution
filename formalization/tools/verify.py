@@ -21,6 +21,8 @@ RIGIDITY = {'GenericJets', 'Homoclinics', 'LiStaffa', 'SingularSupport', 'Stable
             'UniqueContinuation', 'WhitneyApproximation', 'WhitneyEmbedding'}
 SELECTION = {'Bonahon'}
 INPUTS = RIGIDITY | SELECTION
+# Smooth support remains available independently of the principal proofs.
+MAIN_INPUTS = INPUTS - {'SingularSupport'}
 INFRASTRUCTURE = {'Analysis', 'Dynamics', 'Geometry', 'MeasureTheory', 'Topology'}
 MAIN = 'Grassmannian.Paper.Main'
 EXTERNAL = 'Grassmannian.External.'
@@ -30,7 +32,7 @@ T11, T12, T13, T14 = [f'Theorem_1_{n}' for n in range(1, 5)]
 THEOREMS = {T11: 'Grassmannian.theorem11', T12: 'Grassmannian.corollary12',
             T13: 'Grassmannian.theorem13', T14: 'Grassmannian.theorem14'}
 PREREQUISITES = {T11: {T13, T14}, T12: {T11}, T13: set(), T14: set()}
-EXPECTED = {T11: INPUTS, T12: INPUTS, T13: RIGIDITY, T14: SELECTION}
+EXPECTED = {T11: MAIN_INPUTS, T12: MAIN_INPUTS, T13: RIGIDITY - {'SingularSupport'}, T14: SELECTION}
 PROOFS = {t: f'Grassmannian.Paper.{t}.Proof' for t in THEOREMS}
 DEFINITIONS = {t: f'Grassmannian.Paper.Definitions.{t}' for t in THEOREMS}
 ROOTS = list(THEOREMS.values())
@@ -128,7 +130,7 @@ def check_imports(imports, public):
 
     unused = imports.keys() - visit('Grassmannian')
     require(not unused, f'Not imported by Grassmannian: {sorted(unused)}')
-    expected = {'Grassmannian': INPUTS, MAIN: INPUTS}
+    expected = {'Grassmannian': INPUTS, MAIN: MAIN_INPUTS}
     for t, proof in PROOFS.items():
         require(DEFINITIONS[t] in closures[proof], f'{proof} needs {DEFINITIONS[t]}')
         missing = {PROOFS[p] for p in PREREQUISITES[t]} - imports[proof]
@@ -136,7 +138,9 @@ def check_imports(imports, public):
         expected[proof] = EXPECTED[t]
     for module, seen in closures.items():
         # A helper exported separately by the library still belongs to its branch.
-        allowed = EXPECTED.get(section(module), INPUTS)
+        allowed = expected.get(module, {T13: RIGIDITY, T14: SELECTION}.get(section(module), MAIN_INPUTS))
+        if module == 'Grassmannian' or module.startswith(EXTERNAL):
+            allowed = INPUTS
         actual = {m[len(EXTERNAL):] for m in seen if m.startswith(EXTERNAL)}
         missing = expected.get(module, set()) - actual
         require(not missing and actual <= allowed, f'{module} external imports: missing '
@@ -264,11 +268,15 @@ def measure(path):
     for t, root in THEOREMS.items():
         check(closure(targets[root]), set())
         result[root] = check(closure([ids[root]]), EXPECTED[t])
-    result['union'] = check(closure(ids[n] for n in ROOTS), INPUTS)
+    result['union'] = check(closure(ids[n] for n in ROOTS), MAIN_INPUTS)
     for suffix in ('Surfaces.Dynamics.symplecticReturn', 'smooth_dualMode', 'hasSum_dualMode',
                    'hasDerivAt_markedLength', 'Fundamental.three_times', 'Surfaces.indexCriterion',
                    'Surfaces.cumulative_fraction', 'Surfaces.torusCounterexample'):
         root = 'Grassmannian.' + suffix
+        result[root] = check(closure([ids[root]]), set())
+    for suffix in ('analyticSupportInclusion', 'nearby_support_hit', 'zeroGerm_of_crossings',
+                   'homoclinic_zero_germ', 'Measures.kleinArea_kleinProj'):
+        root = 'Grassmannian.Surfaces.' + suffix
         result[root] = check(closure([ids[root]]), set())
     for suffix in ('supportInclusion', 'conjugate_fraction', 'conjugateMember'):
         root = 'Grassmannian.Surfaces.' + suffix

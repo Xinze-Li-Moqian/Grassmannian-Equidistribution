@@ -12,7 +12,7 @@ import Grassmannian.Paper.Theorem_1_3.Corollary_3_2.Proof
 import Grassmannian.Paper.Preliminaries.GenericBase
 import Grassmannian.Paper.Preliminaries.ConjugatePoints
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SelectGenericJets
-import Grassmannian.Geometry.Riemannian.SmoothBaire
+import Grassmannian.Geometry.Riemannian.Topology
 
 @[expose] public noncomputable section
 
@@ -38,27 +38,11 @@ theorem selectPrimeMark
       ∃ V : Set (UnitSphere h), V ∈ 𝓝 a.point ∧
         ∀ᶠ k in @nhds G (chartCkTopology 2) h, ∀ z : UnitSphere h, z ∈ V →
           Grassmannian.SmoothMetric.normalIndex k (radial h k z) b < 0 := by
-  let C : Set G := {h | NoConjugatePoints h}ᶜ
-  let P : Set G := {h | ∃ γ : ℕ → MarkedOrbit h,
-    ProjectedEquidistributed γ (baseProjection h) (areaProbability h)}
-  let Q : Set G := {h | GenericJets h ∧ h.TransverseIntersections}
-  let W : ℕ → Set G
-    | 0 => P
-    | 1 => Q
-    | _ + 2 => univ
-  have hW (n : ℕ) : W n ∈ residual G := by
-    cases n with
-    | zero => exact genericBase
-    | succ n =>
-      cases n with
-      | zero => exact selectGenericJets
-      | succ n => exact univ_mem
-  obtain ⟨h, ⟨hhU, hhC⟩, hhW⟩ :=
-    (smoothBaire (U ∩ C) (hu.inter _root_.Grassmannian.Surfaces.closedNoConjugate.isOpen_compl)
-      hn W hW).2.2
-  have hP : h ∈ P := mem_iInter.mp hhW 0
-  have hQ : h ∈ Q := mem_iInter.mp hhW 1
-  obtain ⟨γ, hγ⟩ := hP
+  have := Grassmannian.smoothMetric_baire B M
+  have hd := dense_of_mem_residual (inter_mem (genericBase (B := B) (M := M))
+    (selectGenericJets (B := B) (M := M)))
+  obtain ⟨h, ⟨hhU, hhC⟩, ⟨γ, hγ⟩, hQ⟩ := hd.inter_open_nonempty
+    (U ∩ {h : G | NoConjugatePoints h}ᶜ) (hu.inter closedNoConjugate.isOpen_compl) hn
   obtain ⟨n, hj⟩ := conjugateMember h γ hhC hγ
   let a := (γ n).primitive
   have hconj : HasConjugatePoints h (fun t ↦ baseProjection h (geodesicFlow h t a.point)) := by

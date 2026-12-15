@@ -17,8 +17,8 @@ public import TauCeti.Geometry.Manifold.Topology
 import Grassmannian.Paper.Theorem_1_4.Proposition_6_2.PenaltyMaximizers
 import Grassmannian.Paper.Theorem_1_4.Proposition_6_2.ConformalLengthVariation
 import Mathlib.Analysis.Calculus.LocalExtr.Basic
-import Mathlib.Analysis.SpecialFunctions.Complex.LogBounds
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+import Mathlib.Analysis.Calculus.ParametricIntegral
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.Topology.Algebra.Monoid
 
 /-!
@@ -51,18 +51,6 @@ private lemma sum_update_mul {m : ℕ} (t : EuclideanSpace ℝ (Fin m)) (i : Fin
   rw [h1, Finset.sum_add_distrib, Finset.sum_ite_eq' Finset.univ i]
   simp
 
-private lemma continuous_lincomb {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
-    [FiniteDimensional ℝ B] {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
-    [IsManifold 𝓘(ℝ, B) ∞ M] {m : ℕ} (f : Fin m → C^∞⟮𝓘(ℝ, B), M; 𝓘(ℝ), ℝ⟯)
-    (t : EuclideanSpace ℝ (Fin m)) : Continuous (fun x : M ↦ ∑ j : Fin m, t j * f j x) := by
-  have haux : ∀ s : Finset (Fin m), Continuous (fun x : M ↦ ∑ j ∈ s, t j * f j x) := fun s ↦ by
-    induction s using Finset.induction_on with
-    | empty => simpa using continuous_const
-    | insert k s hk ih =>
-      simp only [Finset.sum_insert hk]
-      exact (continuous_const.mul (f k).property.continuous).add ih
-  exact haux Finset.univ
-
 private lemma hasDerivAt_exp_area_integral
     {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
     {M : Type v} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
@@ -76,84 +64,31 @@ private lemma hasDerivAt_exp_area_integral
       (∫ x : M, f i x * Real.exp (∑ j : Fin m, t j * f j x) ∂(area g : Measure M)) 0 := by
   simp_rw [sum_update_mul]
   let A : M → ℝ := fun x ↦ ∑ j : Fin m, t j * f j x
-  have hA_cont : Continuous A := continuous_lincomb f t
-  obtain ⟨MA, hMA⟩ := isCompact_univ.exists_bound_of_continuousOn hA_cont.continuousOn
-  obtain ⟨My, hMy⟩ :=
-    isCompact_univ.exists_bound_of_continuousOn (f i).property.continuous.continuousOn
-  have hMy0 : 0 ≤ max My 0 := le_max_right _ _
-  let My' : ℝ := max My 0
-  have hMy' : ∀ x : M, |f i x| ≤ My' := fun x ↦
-    (show |f i x| ≤ My from hMy x (mem_univ x)).trans (le_max_left My 0)
-  have hMA' : ∀ x : M, A x ≤ max MA 0 := fun x ↦
-    (le_abs_self _).trans ((Real.norm_eq_abs _ ▸ hMA x (mem_univ x)).trans (le_max_left MA 0))
-  have hint : ∀ s : ℝ, Integrable (fun x : M ↦ Real.exp (A x + s * f i x)) (area g : Measure M) :=
-    fun s ↦
-      (Real.continuous_exp.comp (hA_cont.add (continuous_const.mul (f i).property.continuous)))
-      |>.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
-  have hintD : Integrable (fun x : M ↦ f i x * Real.exp (A x)) (area g : Measure M) :=
-    ((f i).property.continuous.mul (Real.continuous_exp.comp hA_cont))
-      |>.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
-  rw [hasDerivAt_iff_tendsto_slope_zero, Metric.tendsto_nhds]
-  intro ε hε
-  let C : ℝ := Real.exp (max MA 0) * My' ^ 2 * ((area g).mass : ℝ)
-  have hC : 0 ≤ C := by positivity
-  let δ : ℝ := min (1 / (My' + 1)) (ε / (C + 1))
-  have hδ : 0 < δ := lt_min (by positivity) (by positivity)
-  filter_upwards [nhdsWithin_le_nhds (Metric.ball_mem_nhds (0 : ℝ) hδ),
-    self_mem_nhdsWithin] with s hs_dist hs_ne
-  have hs0 : s ≠ 0 := hs_ne
-  have hs_abs : |s| < δ := by simpa [Metric.mem_ball, Real.dist_eq] using hs_dist
-  have hs_le1 : ∀ x : M, |s * f i x| ≤ 1 := fun x ↦ by
-    rw [abs_mul]
-    have h2 : |s| * (My' + 1) < 1 := (lt_div_iff₀ (by positivity : (0 : ℝ) < My' + 1)).mp
-      (lt_of_lt_of_le hs_abs (min_le_left _ _))
-    nlinarith [hMy' x, abs_nonneg s]
-  have hpt : ∀ x : M,
-      ‖(Real.exp (A x + s * f i x) - Real.exp (A x)) - s * (f i x * Real.exp (A x))‖ ≤
-        Real.exp (max MA 0) * My' ^ 2 * s ^ 2 := fun x ↦ by
-    have hfac : (Real.exp (A x + s * f i x) - Real.exp (A x)) - s * (f i x * Real.exp (A x)) =
-        Real.exp (A x) * (Real.exp (s * f i x) - 1 - s * f i x) := by rw [Real.exp_add]; ring
-    rw [Real.norm_eq_abs, hfac, abs_mul, abs_of_pos (Real.exp_pos _)]
-    calc Real.exp (A x) * |Real.exp (s * f i x) - 1 - s * f i x|
-        ≤ Real.exp (max MA 0) * (s * f i x) ^ 2 := mul_le_mul (Real.exp_le_exp.mpr (hMA' x))
-          (Real.abs_exp_sub_one_sub_id_le (hs_le1 x)) (abs_nonneg _) (Real.exp_pos _).le
-      _ = Real.exp (max MA 0) * (f i x) ^ 2 * s ^ 2 := by ring
-      _ ≤ Real.exp (max MA 0) * My' ^ 2 * s ^ 2 := by
-          have hf2 : (f i x) ^ 2 ≤ My' ^ 2 := by
-            rw [← sq_abs (f i x)]
-            exact sq_le_sq' (by linarith [abs_nonneg (f i x), hMy' x]) (hMy' x)
-          gcongr
-  have hint0 : Integrable (fun x : M ↦ Real.exp (A x)) (area g : Measure M) := by simpa using hint 0
-  have hsub :
-      s⁻¹ • ((∫ x, Real.exp (A x + s * f i x) ∂(area g : Measure M)) -
-          ∫ x, Real.exp (A x) ∂(area g : Measure M)) -
-        ∫ x, f i x * Real.exp (A x) ∂(area g : Measure M) =
-      s⁻¹ * ∫ x, ((Real.exp (A x + s * f i x) - Real.exp (A x)) -
-        s * (f i x * Real.exp (A x))) ∂(area g : Measure M) := by
-    have hsub_int : Integrable (fun x : M ↦ Real.exp (A x + s * f i x) - Real.exp (A x))
-        (area g : Measure M) := (hint s).sub hint0
-    have hmul_int : Integrable (fun x : M ↦ s * (f i x * Real.exp (A x)))
-        (area g : Measure M) := hintD.const_mul s
-    rw [integral_sub hsub_int hmul_int, integral_sub (hint s) hint0, integral_const_mul,
-      smul_eq_mul, mul_sub]
-    field_simp [hs0]
-  simp only [zero_add]
-  rw [Real.dist_eq, show (∫ x, Real.exp (A x + 0 * f i x) ∂(area g : Measure M)) =
-      ∫ x, Real.exp (A x) ∂(area g : Measure M) by simp, hsub, abs_mul, abs_inv]
-  have hint_le :=
-    norm_integral_le_of_norm_le_const (μ := (area g : Measure M)) (Eventually.of_forall hpt)
-  have hmass : ((area g : Measure M) univ).toReal = ((area g).mass : ℝ) := by
-    rw [← FiniteMeasure.ennreal_mass]; rfl
-  rw [Real.norm_eq_abs, Measure.real, hmass] at hint_le
-  have hprod : |s|⁻¹ * |∫ x, ((Real.exp (A x + s * f i x) - Real.exp (A x)) -
-      s * (f i x * Real.exp (A x))) ∂(area g : Measure M)| ≤ C * |s| := by
-    calc _ ≤ |s|⁻¹ * (Real.exp (max MA 0) * My' ^ 2 * s ^ 2 * ((area g).mass : ℝ)) :=
-          mul_le_mul_of_nonneg_left hint_le (inv_nonneg.mpr (abs_nonneg s))
-      _ = C * |s| := by
-          dsimp [C]; rw [← sq_abs s]; have habs : |s| ≠ 0 := abs_ne_zero.mpr hs0; field_simp [habs]
-  have hlt : |s| * (C + 1) < ε :=
-    (lt_div_iff₀ (by linarith : (0 : ℝ) < C + 1)).mp (lt_of_lt_of_le hs_abs (min_le_right _ _))
-  nlinarith [abs_nonneg s]
+  have hA : Continuous A :=
+    continuous_finsetSum _ fun j _ ↦ continuous_const.mul (f j).property.continuous
+  have hi := (f i).property.continuous
+  let F := fun (s : ℝ) (x : M) ↦ Real.exp (A x + s * f i x)
+  let G := fun (s : ℝ) (x : M) ↦ f i x * F s x
+  have hc (s : ℝ) : Continuous (F s) :=
+    Real.continuous_exp.comp (hA.add (continuous_const.mul hi))
+  have hG : Continuous G.uncurry := (hi.comp continuous_snd).mul
+    (Real.continuous_exp.comp ((hA.comp continuous_snd).add
+      (continuous_fst.mul (hi.comp continuous_snd))))
+  -- One compact product controls every nearby directional derivative.
+  obtain ⟨C, hC⟩ := ((isCompact_closedBall (0 : ℝ) 1).prod isCompact_univ)
+    |>.exists_bound_of_continuousOn hG.continuousOn
+  have hd (x : M) (s : ℝ) : HasDerivAt (fun t ↦ F t x) (G s x) s := by
+    simpa only [F, G, one_mul, mul_comm] using
+      (((hasDerivAt_id' s).mul_const (f i x)).const_add (A x)).exp
+  have h := (hasDerivAt_integral_of_dominated_loc_of_deriv_le
+    (F := F) (F' := G) (μ := (area g : Measure M)) (x₀ := (0 : ℝ)) (bound := fun _ ↦ C)
+    (Metric.closedBall_mem_nhds 0 zero_lt_one) (Eventually.of_forall fun s ↦
+      (hc s).aestronglyMeasurable)
+    ((hc 0).integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _))
+    (hi.mul (hc 0)).aestronglyMeasurable
+    (Eventually.of_forall fun x s hs ↦ hC (s, x) ⟨hs, mem_univ x⟩)
+    (integrable_const _) (Eventually.of_forall fun x s _ ↦ hd x s)).2
+  simpa only [G, F, zero_mul, add_zero] using h
 
 private lemma hasDerivAt_norm_sq_update {m : ℕ} (t : EuclideanSpace ℝ (Fin m)) (i : Fin m) :
     HasDerivAt
@@ -183,62 +118,21 @@ private lemma hasDerivAt_norm_sq_update {m : ℕ} (t : EuclideanSpace ℝ (Fin m
       exact hasDerivAt_const 0 ((t j) ^ 2)
   simpa using HasDerivAt.fun_sum hd
 
-private lemma tendsto_exp_mul_area_integral
-    {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
-    {M : Type v} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
-    [CompactSpace M] [T2Space M] [MeasurableSpace M] [BorelSpace M] [Nonempty M]
-    (g : SmoothMetric B M) {m : ℕ}
-    (f : Fin m → C^∞⟮𝓘(ℝ, B), M; 𝓘(ℝ), ℝ⟯) (i : Fin m)
-    {R : ℝ} {t : ℕ → EuclideanSpace ℝ (Fin m)}
-    (ht_bdd : ∀ n, ‖t n‖ ≤ R) (ht_zero : Tendsto t atTop (𝓝 0)) :
-    Tendsto
-      (fun n : ℕ ↦
-        ∫ x : M, f i x * Real.exp (∑ j : Fin m, t n j * f j x) ∂(area g : Measure M))
-      atTop (𝓝 (∫ x : M, f i x ∂(area g : Measure M))) := by
-  have hBdd : ∀ j : Fin m, BddAbove (range fun x : M ↦ |f j x|) := fun j ↦
-    (isCompact_univ.image (continuous_abs.comp (f j).property.continuous)).bddAbove.mono
-      (by rintro _ ⟨x, rfl⟩; exact ⟨x, mem_univ x, rfl⟩)
-  let Mf : ℝ := ∑ j : Fin m, ⨆ x : M, |f j x|
-  let Mi : ℝ := ⨆ x : M, |f i x|
-  have hMi : 0 ≤ Mi := (abs_nonneg _).trans (le_ciSup (hBdd i) (Classical.arbitrary M))
-  have hR0 : 0 ≤ R := (norm_nonneg (t 0)).trans (ht_bdd 0)
-  refine tendsto_integral_of_dominated_convergence (fun _ : M ↦ Mi * Real.exp (R * Mf)) ?_ ?_ ?_ ?_
-  · intro n
-    exact ((f i).property.continuous.mul
-      (Real.continuous_exp.comp (continuous_lincomb f (t n)))).aestronglyMeasurable
-  · exact integrable_const _
-  · intro n
-    refine Eventually.of_forall fun x ↦ ?_
-    rw [Real.norm_eq_abs, abs_mul, abs_of_pos (Real.exp_pos _)]
-    have hexp : ∑ j : Fin m, t n j * f j x ≤ R * Mf := by
-      calc ∑ j : Fin m, t n j * f j x
-          ≤ |∑ j : Fin m, t n j * f j x| := le_abs_self _
-        _ ≤ ∑ j : Fin m, |t n j * f j x| := Finset.abs_sum_le_sum_abs _ _
-        _ = ∑ j : Fin m, |t n j| * |f j x| := by simp_rw [abs_mul]
-        _ ≤ ∑ j : Fin m, R * ⨆ y : M, |f j y| := by
-            refine Finset.sum_le_sum fun j _ ↦
-              mul_le_mul ?_ (le_ciSup (hBdd j) x) (abs_nonneg _) hR0
-            have hnj : |t n j| ≤ ‖t n‖ := by
-              simpa [Real.norm_eq_abs] using PiLp.norm_apply_le (t n) j
-            exact hnj.trans (ht_bdd n)
-        _ = R * Mf := (Finset.mul_sum _ _ _).symm
-    exact mul_le_mul (le_ciSup (hBdd i) x) (Real.exp_le_exp.mpr hexp) (Real.exp_pos _).le hMi
-  · refine Eventually.of_forall fun x ↦ ?_
-    have hsum : Tendsto (fun n : ℕ ↦ ∑ j : Fin m, t n j * f j x) atTop (𝓝 0) := by
-      have hcoord : ∀ j : Fin m, Tendsto (fun n : ℕ ↦ t n j * f j x) atTop (𝓝 0) := fun j ↦ by
-        have hj : Tendsto (fun n : ℕ ↦ t n j) atTop (𝓝 (0 : ℝ)) := by
-          simpa [Function.comp_def] using
-            (EuclideanSpace.proj j).continuous.tendsto 0 |>.comp ht_zero
-        simpa using hj.mul_const (f j x)
-      have haux : ∀ s : Finset (Fin m),
-          Tendsto (fun n : ℕ ↦ ∑ j ∈ s, t n j * f j x) atTop (𝓝 0) := fun s ↦ by
-        induction s using Finset.induction_on with
-        | empty => simp
-        | insert k s hk ih =>
-          simp only [Finset.sum_insert hk]
-          simpa using (hcoord k).add ih
-      exact haux Finset.univ
-    simpa using (Real.continuous_exp.tendsto 0 |>.comp hsum).const_mul (f i x)
+private lemma eventually_update_mem_closedBall {m : ℕ} {R : ℝ}
+    (x : EuclideanSpace ℝ (Fin m)) (hx : ‖x‖ < R) (i : Fin m) :
+    ∀ᶠ s : ℝ in 𝓝 (0 : ℝ),
+      (WithLp.toLp 2 (Function.update (fun j ↦ x j) i (x i + s)) :
+        EuclideanSpace ℝ (Fin m)) ∈ Metric.closedBall 0 R := by
+  let u : ℝ → EuclideanSpace ℝ (Fin m) :=
+    fun s ↦ WithLp.toLp 2 (Function.update (fun j ↦ x j) i (x i + s))
+  have hu_cont : Continuous u := (PiLp.continuous_toLp 2 (fun _ : Fin m ↦ ℝ)).comp
+    (continuous_pi fun j ↦ by
+      by_cases hj : j = i
+      · subst hj; simp only [Function.update_self]; exact continuous_const.add continuous_id
+      · simp only [Function.update_of_ne hj]; exact continuous_const)
+  exact Filter.mem_of_superset (hu_cont.continuousAt (Metric.isOpen_ball.mem_nhds
+    (by simpa [show u 0 = x by ext j; by_cases hj : j = i <;> simp [u, hj]] using hx)))
+    fun _ hs ↦ Metric.ball_subset_closedBall hs
 
 private lemma simultaneousMoments_core
     {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
@@ -266,15 +160,9 @@ private lemma simultaneousMoments_core
     filter_upwards [ht_int] with n hn i
     let u : ℝ → EuclideanSpace ℝ (Fin m) :=
       fun s ↦ WithLp.toLp 2 (Function.update (fun j ↦ t n j) i (t n i + s))
-    have hu_cont : Continuous u := (PiLp.continuous_toLp 2 (fun _ : Fin m ↦ ℝ)).comp
-      (continuous_pi fun j ↦ by
-        by_cases hj : j = i
-        · subst hj; simp only [Function.update_self]; exact continuous_const.add continuous_id
-        · simp only [Function.update_of_ne hj]; exact continuous_const)
     have hu0 : u 0 = t n := by ext j; by_cases hj : j = i <;> simp [u, hj]
     have hu_mem : ∀ᶠ s : ℝ in 𝓝 (0 : ℝ), u s ∈ Metric.closedBall 0 R :=
-      Filter.mem_of_superset (hu_cont.continuousAt (Metric.isOpen_ball.mem_nhds
-        (by simpa [hu0] using hn))) fun _ hs ↦ Metric.ball_subset_closedBall hs
+      eventually_update_mem_closedBall (t n) hn i
     have hQ_d := ((hF_deriv n hn i).sub (hasDerivAt_exp_area_integral g f (t n) i)).sub
       (hasDerivAt_norm_sq_update (t n) i)
     have hmax : IsLocalMax (fun s : ℝ ↦ F n (u s) -
@@ -282,29 +170,16 @@ private lemma simultaneousMoments_core
       hu_mem.mono fun s hs ↦ by simpa [hu0] using (ht n).2 hs
     linarith [hmax.hasDerivAt_eq_zero hQ_d]
   refine ⟨hEq, fun i ↦ ?_⟩
-  have h1 := tendsto_exp_mul_area_integral g f i
-    (fun n ↦ by simpa [Metric.mem_closedBall, dist_zero_right] using (ht n).1) ht_zero
+  have hcont := continuous_conformal_moment (μ := (area g : Measure M)) (f := fun j x ↦ f j x)
+    (b := fun x ↦ f i x) (fun j ↦ (f j).property.continuous) (f i).property.continuous
+  have h1 := (hcont.tendsto 0).comp ht_zero
+  simp only [Function.comp_def, PiLp.zero_apply, zero_mul, Finset.sum_const_zero, Real.exp_zero,
+    mul_one] at h1
   have h2 : Tendsto (fun n : ℕ ↦ 2 * t n i) atTop (𝓝 0) := by
     simpa [Function.comp_def] using
       ((EuclideanSpace.proj i).continuous.tendsto 0 |>.comp ht_zero).const_mul 2
   exact (by simpa using h1.add h2 : Tendsto _ atTop _).congr'
     (hEq.mono fun n hn ↦ (hn i).symm)
-
-private lemma eventually_update_mem_closedBall {m : ℕ} {R : ℝ}
-    (x : EuclideanSpace ℝ (Fin m)) (hx : ‖x‖ < R) (i : Fin m) :
-    ∀ᶠ s : ℝ in 𝓝 (0 : ℝ),
-      (WithLp.toLp 2 (Function.update (fun j ↦ x j) i (x i + s)) :
-        EuclideanSpace ℝ (Fin m)) ∈ Metric.closedBall 0 R := by
-  let u : ℝ → EuclideanSpace ℝ (Fin m) :=
-    fun s ↦ WithLp.toLp 2 (Function.update (fun j ↦ x j) i (x i + s))
-  have hu_cont : Continuous u := (PiLp.continuous_toLp 2 (fun _ : Fin m ↦ ℝ)).comp
-    (continuous_pi fun j ↦ by
-      by_cases hj : j = i
-      · subst hj; simp only [Function.update_self]; exact continuous_const.add continuous_id
-      · simp only [Function.update_of_ne hj]; exact continuous_const)
-  exact Filter.mem_of_superset (hu_cont.continuousAt (Metric.isOpen_ball.mem_nhds
-    (by simpa [show u 0 = x by ext j; by_cases hj : j = i <;> simp [u, hj]] using hx)))
-    fun _ hs ↦ Metric.ball_subset_closedBall hs
 
 /-- Proof of `GE-S5-moments` (`Grassmannian.Surfaces.simultaneousMoments`). -/
 theorem simultaneousMoments
