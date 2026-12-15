@@ -5,6 +5,7 @@ public import GrassmannianYangyang.Frozen.Hyperbolic.Quasi
 public import GrassmannianYangyang.Frozen.Hyperbolic.Potential
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
 public import Mathlib.Topology.MetricSpace.GromovProduct
+import GrassmannianYangyang.Library.Hyperbolic.NearCase
 
 /-!
 # NearCase
@@ -28,6 +29,7 @@ theorem morseNearCase {X : Type*} [MetricSpace X] {η L C u l z r v s t : ℝ}
     (hs : s ∈ Icc u l) (ht : t ∈ Icc r v)
     (hsH : Metric.infDist (f s) H ≤ 55 * η + 4 * C)
     (htH : Metric.infDist (f t) H ≤ 55 * η + 4 * C) :
-    Metric.gromovProduct (f z) (f u) (f v) ≤ morsePotential η L C (v-u) := by sorry
+    Metric.gromovProduct (f z) (f u) (f v) ≤ morsePotential η L C (v-u) :=
+  GrassmannianYangyang.Library.Hyperbolic.morseNearCase hη hf hF hs ht hsH htH
 
 end GrassmannianYangyang.Hyperbolic

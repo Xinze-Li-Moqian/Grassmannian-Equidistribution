@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-NearCase
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, case 2.1 (1544–1612)"
 package: literature
 statement_inputs: [GE-X-morse-Frame, GE-X-morse-Quasi, GE-X-morse-Potential]
-proof_inputs: []
+proof_inputs: [GE-X-morse-Projection, GE-X-morse-SegmentBetween]
 owner: unassigned
 interface_version: 1
 difficulty: standard
