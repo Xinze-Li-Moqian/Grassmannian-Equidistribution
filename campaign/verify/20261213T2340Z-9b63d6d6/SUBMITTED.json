@@ -1,7 +1,0 @@
-{
- "id": "20261213T2340Z-9b63d6d6",
- "at": "2026-12-13T23:40:22+00:00",
- "remote_dir": "/groups/yli68/AI4Math/crc-jobs/ge-campaign/20261213T2340Z-9b63d6d6",
- "submit_command": "queue /groups/yli68/AI4Math/crc-jobs/ge-campaign/pane-jobs/20261213T2340Z-9b63d6d6.sh: cd /groups/yli68/AI4Math/crc-jobs/ge-campaign/20261213T2340Z-9b63d6d6 && bash job.sh > job.out 2>&1",
- "scheduler_output": "queued 20261213T2340Z-9b63d6d6 for the pane runner"
-}

@@ -1,8 +1,6 @@
-name = "GrassmannianEquidistribution"
-defaultTargets = ["GrassmannianEquidistribution"]
-testDriver = "Checks"
+name = "Grassmannian"
+defaultTargets = ["Grassmannian"]
 
-# Match the mathlib revision in TauCeti's lake-manifest.json.
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4"
@@ -11,18 +9,7 @@ rev = "a7bad5ae42e320dcf36ebf887120108d5239c727"
 [[require]]
 name = "TauCeti"
 git = "https://github.com/TauCetiProject/TauCeti"
-# Tau Ceti's verified daily snapshot main-2026-12-12.
 rev = "c7c4564a2d2b8569c6b0b754ab2de02515355909"
 
 [[lean_lib]]
-name = "GrassmannianEquidistribution"
-
-[[lean_lib]]
-name = "Checks"
-
-[[lean_lib]]
-name = "ExternalInputs"
-
-# The paper proofs use frozen literature assumptions. Keep the default strict.
-[[lean_lib]]
-name = "GrassmannianYangyang"
+name = "Grassmannian"

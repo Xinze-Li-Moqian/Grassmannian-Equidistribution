@@ -15,35 +15,28 @@ equidistribute with respect to Liouville measure. The surface may be nonorientab
 | Overleaf working draft | [PDF](overleaf/main.pdf) · [LaTeX](overleaf/main.tex) | Use this draft for editing and for the manuscript labels in the Lean project. |
 | Yangyang Li’s draft | [main.tex](handwritten_paper_Yangyang/main.tex) · [Original folder](handwritten_paper_Yangyang/) | The folder preserves Yangyang’s draft and a separate AI-generated manuscript under their original filenames. |
 
-The editions evolve independently. The [manuscript crosswalk](formalization/INFRASTRUCTURE.md#manuscript-crosswalk)
-identifies differences between the working draft and the reference edition.
+The editions evolve independently. The [statement review](docs/lean/MATHEMATICAL_REVIEW.md)
+explains how the Lean statements relate to the unit tangent bundle formulation.
 
 ## Lean formalization
 
-Both developments share [one Lake project](formalization/README.md). The default
-[strict library](formalization/GrassmannianEquidistribution/) proves results
-including Lemma 3.3 without placeholders. [Yangyang Li's development](formalization/GrassmannianYangyang/)
-uses the same library to derive [Theorem 1.1](blueprint/nodes/GE-T1.1.md)
-and [the smooth closing lemma](blueprint/nodes/GE-C1.2.md) from literature
-assumptions. These results still depend on `sorry`. The joint audit reports
-the assumptions used by each main result.
+The [Grassmannian library](formalization/README.md) is the sole active Lean project.
+Start with [the four statements](formalization/Grassmannian/Theorems/Statements.lean)
+and their [proofs](formalization/Grassmannian/Theorems/Main.lean).
+All four proofs are conditional. The [nine open inputs](docs/lean/OBLIGATIONS.md)
+are grouped by mathematical problem and linked to their exact Lean declarations.
 
-Use the [mathematical index](formalization/INFRASTRUCTURE.md) to look up a
-manuscript result and its hypotheses, or the [library inventory](formalization/INVENTORY.md)
-to find a Lean module. With [elan](https://github.com/leanprover/elan) installed,
-run these commands from the repository root.
+From the repository root, with the pinned Lean toolchain and packages installed, run
 
-```sh
+~~~sh
 cd formalization
-lake exe cache get
 lake build
-lake test
-lake build ExternalInputs GrassmannianYangyang
-lake env lean scripts/AuditCombined.lean
-```
+python3 ../tools/lean/verify.py --no-build
+~~~
 
-The [Lean project guide](formalization/README.md) covers pinned dependencies,
-individual imports and additional checks.
+The [dependency map](docs/lean/DEPENDENCIES.md), [migration record](docs/lean/MIGRATION.md)
+and [verification report](docs/lean/VERIFICATION.md) describe the mathematical organization,
+earlier developments and reproducible checks.
 
 ## Interactive reader
 
