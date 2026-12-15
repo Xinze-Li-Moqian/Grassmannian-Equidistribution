@@ -52,11 +52,11 @@ Justification: FourPoint converts the hypothesis on $X$ to the four-point distan
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 135 Lean lines. Planned dependencies are [TightMetric](GE-X-morse-TightMetric.md), [TightGeodesic](GE-X-morse-TightGeodesic.md), [TightFourPoint](GE-X-morse-TightFourPoint.md), [FourPoint](GE-X-morse-FourPoint.md), [Geodesic](GE-X-morse-Geodesic.md).
+The library provider `GrassmannianYangyang.Hyperbolic.Provider.sameDeltaGeodesicExtension` applies the axiom-checked tight-span assembly to [TightGeodesic](GE-X-morse-TightGeodesic.md) and [TightFourPoint](GE-X-morse-TightFourPoint.md). The assembly uses [TightMetric](GE-X-morse-TightMetric.md), the equivalence [FourPoint](GE-X-morse-FourPoint.md), and the frozen [TightFunction](GE-X-morse-TightFunction.md) and [SegmentMap](GE-X-morse-SegmentMap.md) definitions.
 
 ## Open issues
 
-- [note] The statement is frozen and the provider proof remains open.
+- [note] The provider sketch compiles and depends on the frozen tight-span segment and four-point theorems.
 
 ## Review log
 
