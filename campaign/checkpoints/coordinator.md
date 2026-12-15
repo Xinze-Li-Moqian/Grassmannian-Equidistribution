@@ -1,4 +1,4 @@
-# Coordinator handoff, 2026-12-15 04:32 UTC
+# Coordinator handoff, 2026-12-15 04:40 UTC
 
 This entry supersedes earlier routing and staffing notes. The paper Run is
 `run:run_cef001381d97`. The current coordinator is Codex session
@@ -16,7 +16,7 @@ snapshots. Report the verified audit count and actual assumptions to the current
 - GE-X-liouville was accepted unconditionally at `07c12d9a6`. GE-X-morseIndex was
   reclassified and linked at `09b3d0ff8`. Integration passed at `7016b06e3` with 24
   importers checked. Independent review ctx_2cfb03638fc2 passed and MorseIndex was
-  accepted unconditionally at 344e70b5c. Only GE-X-morseTracking remains open of the three.
+  accepted unconditionally at 344e70b5c. All three approved targets are now accepted.
 - The confirmed answer to q1214-230116 (Item 42, event e714, relay msg_eb92d0b7d2b7)
   is implemented in ad533aa1e. All new leads, authors, preparation workers and the math
   orchestrator use Codex. Use Neon for independent review only. Do not switch Claude
@@ -28,7 +28,7 @@ snapshots. Report the verified audit count and actual assumptions to the current
   at df48c764e. The fresh Codex radial proof used no part of the retired draft archived
   under formalization_Yangyang/.lake/logs/unadopted-ctx_da605f8ba362. Leads 23 and 24
   and their six children have completed and been released. No free proof leaf remains.
-- Lead 10 (ctx_92c4adedebae) owns the tracking result. PotentialGain, ForwardTracking,
+- Lead 10 (ctx_92c4adedebae) finished tracking. PotentialGain, ForwardTracking,
   ContinuousTracking and GeodesicTracking have unconditional scoped integration passes
   at 45667a4fc, 4447d88bf, 57b47e47c and f04379808 respectively. All four were accepted at
   5f8b0f42d after review by ctx_ed832426b875. SameDeltaExtension was accepted at 03602b3a0.
@@ -39,8 +39,11 @@ snapshots. Report the verified audit count and actual assumptions to the current
   importer fingerprints matched after the serial rebuild and Lake freshness check on
   134 targets. Both downstream assumption lists are in the importer log under
   formalization_Yangyang/.lake/logs/integration-literature/20261215T043049Z.
-  Lead 10 launched Neon root review task_29a1fbbd7444 / ctx_8d1a9763741c on that candidate.
-  Publish only upon verified independent PASS. The last confirmed audit count is 128.
+  Independent Neon root review task_29a1fbbd7444 / ctx_8d1a9763741c passed at ed27a336c.
+  Unconditional acceptance is committed at be5a1968f4121dc240a17bcd45a5a5b603ffcbe6.
+  See campaign/reviews/GE-X-morseTracking-acceptance-receipt.md for the six verified
+  hashes, PDF attribution and reproduced axiom log. The reviewer report is unchanged.
+  All 23 child releases were verified and Lead 10 was released under msg_0216ff92f2f3.
   Use the scoped checker in formalization_Yangyang with --root ../blueprint. For large
   importer sets build stale modules individually in dependency order and use --no-build
   immediately afterwards. The default checker can launch concurrent importer builds.
@@ -54,8 +57,12 @@ snapshots. Report the verified audit count and actual assumptions to the current
   Each manifest is under campaign/reviews/literature-integration-GE-X-morse-<suffix>.json.
 - The relay confirmed all 538 frozen upstream targets passed after CRC store repair
   (msg_b4fb33173358). The watcher submitted intermediate milestone-20261215T0409Z-58b06142.
-  This snapshot predates several local promotions. Await its actual result. The concluding
-  milestone still waits for the three approved external targets.
+  That snapshot predates the root link. Item 46 is with the standing CRC assistant
+  ctx_32bc2cab0d8b via the current relay (msg_f253b842abd2, msg_afaf52df68b8).
+  It will fetch the intermediate result and coordinate the concluding run at be5a1968f
+  or a descendant, using the watcher submission if available. Do not duplicate it.
+  Verify the returned manifest and checksums before publishing the exact listed files.
+  The last confirmed audit count is 128. No concluding verdict has been received.
 - Keep the original provider session read-only and use the paper Run for future requests.
 
 # RESTART FOR THREE STUBS (2026-12-14 21:15 EST, msg_caaaec390b38; supersedes the stop note below)

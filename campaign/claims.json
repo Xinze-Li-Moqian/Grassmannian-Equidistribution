@@ -1,5 +1,5 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-15T04:32:40+00:00",
+ "updated": "2026-12-15T04:39:10+00:00",
  "claims": []
 }
