@@ -271,5 +271,34 @@
         ]
       ]
     }
+  },
+  "external_proof": {
+    "packages": [
+      "literature"
+    ],
+    "exclude": {
+      "GE-T2.10": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-T2.11": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-T2.8": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-BLP-genusZero": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-GR-countable": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-GR-model": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-GR-spec": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-GR-strip": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-Han": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-RHW": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-abbondandoloMajer": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-blpExpansion": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-blpSmoothProjection": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-blpSzego": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-contrerasOliveira": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-liStaffa": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-swCriterion": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-swOperator": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-symplecticReturn": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-whitneyApproximation": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)",
+      "GE-X-whitneyEmbedding": "stays a cited stub (msg_caaaec390b38: only morseTracking, liouville, morseIndex are proved)"
+    },
+    "note": "Decision msg_caaaec390b38 (2026-12-14): prove only GE-X-morseTracking, GE-X-liouville, GE-X-morseIndex, one lead per node, one node at a time."
   }
 }
