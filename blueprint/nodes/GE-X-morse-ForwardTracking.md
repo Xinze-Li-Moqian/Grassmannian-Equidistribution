@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ForwardTracking
 kind: lemma
-status: sketched
+status: formalized
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, local Main and final 91η estimate"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentMap, GE-X-morse-Quasi]
@@ -61,11 +61,11 @@ Justification: Since $q>0$, choose a natural $n$ with $b-a\le nq$ by the Archime
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 200 Lean lines. Planned dependencies are [FrameExists](GE-X-morse-FrameExists.md), [PotentialGain](GE-X-morse-PotentialGain.md), [Potential](GE-X-morse-Potential.md), [TriangleSide](GE-X-morse-TriangleSide.md).
+The provider `GrassmannianYangyang.Hyperbolic.Provider.continuousForwardTracking` uses [FrameExists](GE-X-morse-FrameExists.md) and [PotentialGain](GE-X-morse-PotentialGain.md) for induction on the span. It converts the product bound into distance to the segment via [TriangleSide](GE-X-morse-TriangleSide.md).
 
 ## Open issues
 
-- [note] The statement is frozen. The scalar estimates and pinned API are recorded in the preparation report.
+- [note] The frozen theorem calls the library provider directly.
 
 ## Review log
 

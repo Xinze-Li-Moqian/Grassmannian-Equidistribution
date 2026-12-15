@@ -5,6 +5,7 @@ public import GrassmannianYangyang.Frozen.Hyperbolic.Geodesic
 public import GrassmannianYangyang.Frozen.Hyperbolic.SegmentMap
 public import GrassmannianYangyang.Frozen.Hyperbolic.Quasi
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
+import GrassmannianYangyang.Library.Hyperbolic.ForwardTracking
 
 /-!
 # ForwardTracking
@@ -26,6 +27,7 @@ theorem continuousForwardTracking {X : Type*} [MetricSpace X] {δ η a b L C z :
     (hδ : ProductBound X δ) (hX : HasSegments X) (hη : δ < η)
     {f c : ℝ → X} (hf : QuasiGeodesicOn a b L C f) (hcont : ContinuousOn f (Icc a b))
     (hc : SegmentMap c (f a) (f b)) (hz : z ∈ Icc a b) :
-    Metric.infDist (f z) (c '' Icc 0 (dist (f a) (f b))) ≤ L ^ 2 * (11 * C / 2 + 91 * η) := by sorry
+    Metric.infDist (f z) (c '' Icc 0 (dist (f a) (f b))) ≤ L ^ 2 * (11 * C / 2 + 91 * η) :=
+  GrassmannianYangyang.Hyperbolic.Provider.continuousForwardTracking hδ hX hη hf hcont hc hz
 
 end GrassmannianYangyang.Hyperbolic
