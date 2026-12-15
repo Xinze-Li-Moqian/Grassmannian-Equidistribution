@@ -5,6 +5,7 @@ public import GrassmannianYangyang.Frozen.Hyperbolic.Geodesic
 public import GrassmannianYangyang.Frozen.Hyperbolic.Frame
 public import GrassmannianYangyang.Frozen.Hyperbolic.Quasi
 public import GrassmannianYangyang.Frozen.Hyperbolic.Potential
+import GrassmannianYangyang.Library.Hyperbolic.PotentialGain
 
 /-!
 # PotentialGain
@@ -30,6 +31,7 @@ theorem morsePotentialGain {X : Type*} [MetricSpace X] {δ η L C u l z r v : �
     ∃ s t : ℝ, s ∈ Icc u z ∧ t ∈ Icc z v ∧
       t-s + η / (4*L) ≤ v-u ∧
       Metric.gromovProduct (f z) (f u) (f v) ≤ Metric.gromovProduct (f z) (f s) (f t) + 22 * η ∧
-      morsePotential η L C (t-s) + 22 * η ≤ morsePotential η L C (v-u) := by sorry
+      morsePotential η L C (t-s) + 22 * η ≤ morsePotential η L C (v-u) :=
+  GrassmannianYangyang.Hyperbolic.Provider.morsePotentialGain hδ hX hη hf hcont hF
 
 end GrassmannianYangyang.Hyperbolic

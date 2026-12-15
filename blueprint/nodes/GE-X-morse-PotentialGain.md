@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-PotentialGain
 kind: lemma
-status: sketched
+status: formalized
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, case 2.2, local A/B/C"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Frame, GE-X-morse-Quasi, GE-X-morse-Potential]
@@ -67,11 +67,11 @@ The coefficient $M=3200\lambda^2\eta E/\log 2$ satisfies $MK=(22/5)\cdot4\lambda
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 210 Lean lines. Planned dependencies are [NearCase](GE-X-morse-NearCase.md), [CylinderSearch](GE-X-morse-CylinderSearch.md), [Quasi](GE-X-morse-Quasi.md), [Potential](GE-X-morse-Potential.md), [Frame](GE-X-morse-Frame.md).
+The provider `GrassmannianYangyang.Hyperbolic.Provider.morsePotentialGain` unpacks the Morse frame and minimizes distance to its segment on each side. It uses [NearCase](GE-X-morse-NearCase.md) and [CylinderSearch](GE-X-morse-CylinderSearch.md) to obtain either the potential bound or a shorter span with a potential gain of at least $22η$.
 
 ## Open issues
 
-- [note] The statement is frozen. The scalar estimates and pinned API are recorded in the preparation report.
+- [note] The frozen theorem calls the library provider directly.
 
 ## Review log
 
