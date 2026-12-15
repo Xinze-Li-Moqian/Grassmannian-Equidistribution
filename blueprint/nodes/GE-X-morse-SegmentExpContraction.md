@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-SegmentExpContraction
 kind: lemma
-status: sketched
+status: formalized
 source: "Morse_Gromov_Theorem.thy, geodesic_projection_exp_contracting"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Projection]
@@ -64,11 +64,11 @@ Justification: From $R-5/2<k$ and $\log 2>0$ we obtain $-k\log 2\le(5/2-R)\log 2
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 275 Lean lines. Planned dependencies are [DyadicContraction](GE-X-morse-DyadicContraction.md), [SegmentGeometry](GE-X-morse-SegmentGeometry.md), [Projection](GE-X-morse-Projection.md).
+The provider `GrassmannianYangyang.Hyperbolic.Provider.segmentExpContraction` uses compactness from [SegmentGeometry](GE-X-morse-SegmentGeometry.md) to sample projections while retaining the prescribed endpoints. It applies [DyadicContraction](GE-X-morse-DyadicContraction.md) on successive blocks, then bounds the reciprocal block length in terms of depth.
 
 ## Open issues
 
-- [note] The independent statement review and freeze are complete.
+- [note] The frozen theorem calls the library provider directly.
 
 ## Review log
 

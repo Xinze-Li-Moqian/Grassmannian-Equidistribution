@@ -5,6 +5,7 @@ public import GrassmannianYangyang.Frozen.Hyperbolic.Geodesic
 public import GrassmannianYangyang.Frozen.Hyperbolic.SegmentBetween
 public import GrassmannianYangyang.Frozen.Hyperbolic.Projection
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import GrassmannianYangyang.Library.Hyperbolic.SegmentExpContraction
 
 /-!
 # SegmentExpContraction
@@ -31,6 +32,7 @@ theorem segmentExpContraction {X : Type*} [MetricSpace X] {δ η a b L C D : ℝ
     (hfar : ∀ t : ℝ, t ∈ Icc a b → D ≤ Metric.infDist (f t) G) :
     dist pa pb ≤ max (5 * δ)
       (4 * Real.exp (Real.log 2 / 2) * L * (b-a) *
-        Real.exp (-(D - C / 2) * Real.log 2 / (5 * η))) := by sorry
+        Real.exp (-(D - C / 2) * Real.log 2 / (5 * η))) :=
+  GrassmannianYangyang.Hyperbolic.Provider.segmentExpContraction hδ hX hη hab hL hC hD hG hpa hpb hf hfar
 
 end GrassmannianYangyang.Hyperbolic
