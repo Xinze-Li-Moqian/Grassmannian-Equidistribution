@@ -1,6 +1,6 @@
-import Grassmannian.Theorems.Statements
-import Grassmannian.Geometry.UnitBundle
-import Grassmannian.Measures.SurfaceLaws
+import Grassmannian.Paper.Preliminaries.StatementEquivalence
+import Grassmannian.Geometry.UnitTangentBundle.Surface
+import Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws
 
 /-
 Regression checks for the four propositions of the original manuscript formalization.

@@ -1,9 +1,9 @@
 module
 
-public import Grassmannian.Foundations.Geometry.SmoothMetric
-public import Grassmannian.Foundations.Geometry.ClosedGeodesic
-public import Grassmannian.Measures.SurfaceLaws
-public import Grassmannian.Geometry.UnitBundle
+public import Grassmannian.Geometry.Riemannian.SmoothMetric
+public import Grassmannian.Geometry.GeodesicFlow.ClosedGeodesic
+public import Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws
+public import Grassmannian.Geometry.UnitTangentBundle.Surface
 
 @[expose] public noncomputable section
 

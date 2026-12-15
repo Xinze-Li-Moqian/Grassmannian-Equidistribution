@@ -1,9 +1,11 @@
 # Independent check of the compiled Lean proofs
 
+> This record describes the original consolidated library at `d2e7e159`. Links follow the current layout. See [the theorem-based organization](ORGANIZATION.md) for the subsequent checks.
+
 **All four main declarations are present and conditional.** Each theorem
-elaborated at its [declared target](../../formalization/Grassmannian/Theorems/Statements.lean).
+elaborated at its [declared target](../../formalization/Grassmannian/Paper/Definitions/).
 For 1.2 I omitted the second countability, measurability and Borel instances
-from the test context. The [proof](../../formalization/Grassmannian/Theorems/Main.lean)
+from the test context. The [proof](../../formalization/Grassmannian/Paper/Theorem_1_2/Proof.lean)
 supplies them locally. All four target definitions and the four theorem
 types are free of admissions.
 
@@ -42,16 +44,16 @@ axiom and no additional admission in the library.
 ## Why the private proofs matter
 
 * **1.3.** `denseRigidity` calls the private
-  [`densityOnModel`](../../formalization/Grassmannian/Rigidity/Density.lean).
+  [`densityOnModel`](../../formalization/Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Proof.lean).
   One branch goes through `selectPrimeMark`, `conjugateMember`,
   `conjugate_fraction`, `conjugate_mass` and `supportInclusion`.
-  The private [`supportInclusion_oriented`](../../formalization/Grassmannian/Support/SupportInclusion.lean)
+  The private [`supportInclusion_oriented`](../../formalization/Grassmannian/Paper/Theorem_1_3/Lemma_3_1/Proof.lean)
   then reaches `externalSingularSupport` through `regular`. This is the
   sole admission for both `conjugateMember` and `conjugate_fraction`.
 * **1.4.** `nearbyOrbitApproximation` calls `fixedCurveCurrentSequence`,
-  whose private [`connected_cover_approximation`](../../formalization/Grassmannian/Currents/FixedCurveCurrentSequence.lean)
+  whose private [`connected_cover_approximation`](../../formalization/Grassmannian/Paper/Theorem_1_4/Proposition_6_2/FixedCurveCurrentSequence.lean)
   calls `orientationCoverIntersection`. Its private
-  [`upstairs_pairing_properties`](../../formalization/Grassmannian/Currents/OrientationCoverIntersection.lean)
+  [`upstairs_pairing_properties`](../../formalization/Grassmannian/Paper/Theorem_1_4/Proposition_6_2/OrientationCoverIntersection.lean)
   uses `externalBonahon`.
 
 The contact return calculation, Fourier projection and expansion,

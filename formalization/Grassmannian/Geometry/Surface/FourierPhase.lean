@@ -1,7 +1,7 @@
 module
 
 public import Grassmannian.Geometry.Surface.Jacobian
-public import Grassmannian.Fourier.Angles.LocalExpansion
+public import Grassmannian.Analysis.Fourier.Angles.LocalExpansion
 public import TauCeti.Analysis.Distribution.ChangeOfVariables
 import TauCeti.Geometry.Manifold.MFDeriv.ModelChart
 

@@ -1,8 +1,8 @@
 module
 
 public import Grassmannian.Geometry.Surface.Vertical
-public import Grassmannian.Geometry.UnitTangent.AngularCoordinates
-public import Grassmannian.Fourier.Angles.Boundary
+public import Grassmannian.Geometry.UnitTangentBundle.AngularCoordinates
+public import Grassmannian.Analysis.Fourier.Angles.Boundary
 
 /-!
 # Positive circle action and normalized angular measure

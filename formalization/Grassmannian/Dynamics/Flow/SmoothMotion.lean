@@ -1,6 +1,6 @@
 module
 
-public import Grassmannian.Microlocal.TestFunction.TimeSlice
+public import Grassmannian.Analysis.Microlocal.TestFunction.TimeSlice
 public import TauCeti.Analysis.Distribution.ChangeOfVariables
 import Mathlib.Analysis.Calculus.Deriv.Abs
 import TauCeti.Analysis.Calculus.FDeriv.Det.Basic

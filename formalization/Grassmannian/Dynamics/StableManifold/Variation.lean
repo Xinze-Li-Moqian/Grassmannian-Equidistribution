@@ -1,7 +1,7 @@
 module
 
 public import Grassmannian.Dynamics.StableManifold.Reverse
-public import Grassmannian.Planar.Hyperbolicity
+public import Grassmannian.Dynamics.Planar.Hyperbolicity
 import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
 
 /-! # Continuity of the return derivative along the moving orbit -/

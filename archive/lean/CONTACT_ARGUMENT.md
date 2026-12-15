@@ -1,6 +1,6 @@
 # Area of a transverse return
 
-[Lean proof](../../formalization/Grassmannian/Dynamics/ContactReturn.lean) · [Contact form and pullback](../../formalization/Grassmannian/Dynamics/SelectJetsContact.lean)
+[Lean proof](../../formalization/Grassmannian/Dynamics/Contact/ContactReturn.lean) · [Contact form and pullback](../../formalization/Grassmannian/Dynamics/Contact/Pullback.lean)
 
 **Proposition.** Let $g$ be a smooth Riemannian metric on a closed surface, $p\in S^g M$ and $T>0$ a period of $p$ under the geodesic flow $\varphi_t$. There is a smooth transverse disk through $p$ on which the return germ near time $T$ has differential of determinant one at the mark. Equivalently, this differential preserves a nonzero alternating two-form on the parameter plane.
 

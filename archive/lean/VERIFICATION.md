@@ -1,5 +1,7 @@
 # Verification · 15 December 2026
 
+> This record describes the original consolidated library at `d2e7e159`. Links follow the current layout. See [the theorem-based organization](ORGANIZATION.md) for the subsequent checks.
+
 **The library and four statement comparisons compile. All four main results remain conditional.** The project introduces no axiom declaration. Lean reports `propext`, `Classical.choice`, `Quot.sound` and `sorryAx` on the four proofs. The complete set of direct admissions consists of the [nine named statements](OBLIGATIONS.md). Their types and the goal types are free of admissions. Each admission is a theorem in the corresponding `External` module.
 
 ## Scope and results

@@ -1,7 +1,7 @@
 module
 
-public import Grassmannian.Currents.ClosedCurveCurrent
-public import Grassmannian.Currents.CurrentIntersection
+public import Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent
+public import Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection
 public import Mathlib.Analysis.Convex.Hull
 
 @[expose] public noncomputable section

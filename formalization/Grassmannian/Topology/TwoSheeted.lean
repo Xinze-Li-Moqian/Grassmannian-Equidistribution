@@ -1,6 +1,6 @@
 module
 
-public import Grassmannian.Measures.TwoSheeted
+public import Grassmannian.Geometry.OrientationCover.TwoSheeted
 public import Mathlib.Topology.IsLocalHomeomorph
 
 /-! # The local homeomorphism of a compact free two-sheeted quotient -/

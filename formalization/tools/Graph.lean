@@ -1,10 +1,10 @@
 import Lean
 import Grassmannian
-import Grassmannian.Fourier.Expansion
-import Grassmannian.Selection.MarkedLength
-import Grassmannian.Dynamics.ContactReturn
-import Grassmannian.Jacobi.IndexCriterion
-import Grassmannian.Support.SupportInclusion
+import Grassmannian.Analysis.Fourier.Expansion
+import Grassmannian.Paper.Theorem_1_4.Lemma_6_1.MarkedLength
+import Grassmannian.Dynamics.Contact.ContactReturn
+import Grassmannian.Paper.Preliminaries.ConjugatePoints
+import Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Proof
 
 /-!
 Import the built library without project-local changes to the environment.

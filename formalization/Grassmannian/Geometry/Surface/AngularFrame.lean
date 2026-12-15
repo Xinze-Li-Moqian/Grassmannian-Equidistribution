@@ -2,7 +2,7 @@ module
 
 public import Grassmannian.Geometry.Surface.Polar
 public import Grassmannian.Geometry.Surface.Analytic
-public import Grassmannian.Geometry.UnitTangent
+public import Grassmannian.Geometry.UnitTangentBundle.Basic
 
 /-!
 # Angular coordinates from oriented analytic frames

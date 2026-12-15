@@ -1,9 +1,9 @@
 module
 
-public import Grassmannian.Dynamics.KupkaSmale
-public import Grassmannian.Geometry.UnitBundle
-public import Grassmannian.Foundations.Geometry.SmoothMetric
-public import Grassmannian.Dynamics.HasMultiplier
+public import Grassmannian.Dynamics.Hyperbolicity.KupkaSmale
+public import Grassmannian.Geometry.UnitTangentBundle.Surface
+public import Grassmannian.Geometry.Riemannian.SmoothMetric
+public import Grassmannian.Dynamics.Hyperbolicity.HasMultiplier
 
 @[expose] public noncomputable section
 

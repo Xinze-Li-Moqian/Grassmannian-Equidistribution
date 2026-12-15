@@ -1,4 +1,4 @@
-"""Build, check statement equivalences and audit the compiled dependency closure.
+"""Check imports, build, verify statement equivalences and audit the compiled proofs.
 
 Use --out DIR to retain the complete graph and the machine-readable summary.
 Only the Python standard library and the project's pinned Lean tools are required.
@@ -17,10 +17,23 @@ from tempfile import TemporaryDirectory
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parent
 STANDARD = {'propext', 'Classical.choice', 'Quot.sound'}
-ROOTS = ['Grassmannian.' + n for n in ('theorem11', 'corollary12', 'theorem13', 'theorem14')]
 RIGIDITY = {'GenericJets', 'Homoclinics', 'LiStaffa', 'SingularSupport', 'StableGraph',
             'UniqueContinuation', 'WhitneyApproximation', 'WhitneyEmbedding'}
 SELECTION = {'Bonahon'}
+INPUTS = RIGIDITY | SELECTION
+INFRASTRUCTURE = {'Analysis', 'Dynamics', 'Geometry', 'MeasureTheory', 'Topology'}
+MAIN = 'Grassmannian.Paper.Main'
+EXTERNAL = 'Grassmannian.External.'
+
+# Use the same dependencies for the source imports and the compiled proof terms.
+T11, T12, T13, T14 = [f'Theorem_1_{n}' for n in range(1, 5)]
+THEOREMS = {T11: 'Grassmannian.theorem11', T12: 'Grassmannian.corollary12',
+            T13: 'Grassmannian.theorem13', T14: 'Grassmannian.theorem14'}
+PREREQUISITES = {T11: {T13, T14}, T12: {T11}, T13: set(), T14: set()}
+EXPECTED = {T11: INPUTS, T12: INPUTS, T13: RIGIDITY, T14: SELECTION}
+PROOFS = {t: f'Grassmannian.Paper.{t}.Proof' for t in THEOREMS}
+DEFINITIONS = {t: f'Grassmannian.Paper.Definitions.{t}' for t in THEOREMS}
+ROOTS = list(THEOREMS.values())
 
 
 def require(ok, message):
@@ -28,31 +41,131 @@ def require(ok, message):
         raise RuntimeError(message)
 
 
+COMMENT_OR_STRING = re.compile(r'/-|--[^\n]*|"(?:\\.|[^"\\])*"')
+BLOCK_DELIMITER = re.compile(r'/-|-/')
+IMPORT = re.compile(r'\b((?:(?:public|private|meta)\s+)*)import\s+(?:all\s+)?'
+                    r'(Grassmannian(?:\.\S+)?)(?=\s|$)')
+
+
+def source_code(text):
+    """Ignore strings and comments, including nested Lean block comments."""
+    pieces, depth, pos = [], 0, 0
+    while match := (BLOCK_DELIMITER if depth else COMMENT_OR_STRING).search(text, pos):
+        if not depth:
+            pieces.append(text[pos:match.start()])
+        if match[0] == '/-':
+            depth += 1
+        elif match[0] == '-/':
+            depth -= 1
+        pos = match.end()
+    require(not depth, 'Unterminated block comment')
+    return ' '.join(pieces + [text[pos:]])
+
+
+def section(module):
+    if module == 'Grassmannian':
+        return 'Library'
+    parts = module.split('.')
+    if parts[1] in INFRASTRUCTURE:
+        return 'Infrastructure'
+    if parts[1] == 'External':
+        return 'External'
+    if module == MAIN:
+        return 'Main'
+    require(len(parts) >= 4 and parts[1] == 'Paper' and
+            parts[2] in {'Definitions', 'Preliminaries', 'Examples', *THEOREMS},
+            f'Unknown module section: {module}')
+    return parts[2]
+
+
+def check_edge(module, dep):
+    src, dst = section(module), section(dep)
+    if src == 'Library' or dst == 'Infrastructure':
+        return
+    if src in {'Infrastructure', 'External'}:
+        allowed = False
+    elif src == 'Definitions':
+        allowed = dst == 'Definitions'
+    elif src == 'Preliminaries':
+        allowed = dst in {'Definitions', 'Preliminaries'} or dep == EXTERNAL + 'LiStaffa'
+    elif src == 'Examples':
+        allowed = dst in {'Definitions', 'Preliminaries', 'Examples'}
+    elif src == 'Main':
+        allowed = dst in {'Definitions', 'Preliminaries'} or dep in PROOFS.values()
+    else:
+        allowed = (dst in {'Definitions', 'Preliminaries', 'External', src} or
+                   (module == PROOFS[src] and dst in PREREQUISITES[src] and dep == PROOFS[dst]))
+    require(allowed, f'Forbidden import: {module} -> {dep}')
+
+
+def check_imports(imports, public):
+    required = {'Grassmannian', MAIN, *PROOFS.values(), *DEFINITIONS.values()}
+    require(required <= imports.keys(), f'Missing modules: {sorted(required - imports.keys())}')
+    require(MAIN in public['Grassmannian'], f'Grassmannian must publicly import {MAIN}')
+    missing = set(PROOFS.values()) - public[MAIN]
+    require(not missing, f'{MAIN} must publicly import {sorted(missing)}')
+    for module, deps in imports.items():
+        section(module)
+        for dep in sorted(deps):
+            require(dep in imports, f'Missing import: {module} -> {dep}')
+            check_edge(module, dep)
+
+    # Retain the active path so the diagnostic reports the actual cycle.
+    closures, active = {}, []
+
+    def visit(module):
+        if module not in closures:
+            if module in active:
+                cycle = active[active.index(module):] + [module]
+                raise RuntimeError('Import cycle: ' + ' -> '.join(cycle))
+            active.append(module)
+            seen = {module}
+            for dep in sorted(imports[module]):
+                seen.update(visit(dep))
+            active.pop()
+            closures[module] = seen
+        return closures[module]
+
+    unused = imports.keys() - visit('Grassmannian')
+    require(not unused, f'Not imported by Grassmannian: {sorted(unused)}')
+    expected = {'Grassmannian': INPUTS, MAIN: INPUTS}
+    for t, proof in PROOFS.items():
+        require(DEFINITIONS[t] in closures[proof], f'{proof} needs {DEFINITIONS[t]}')
+        missing = {PROOFS[p] for p in PREREQUISITES[t]} - imports[proof]
+        require(not missing, f'{proof} must directly import {sorted(missing)}')
+        expected[proof] = EXPECTED[t]
+    for module, seen in closures.items():
+        # A helper exported separately by the library still belongs to its branch.
+        allowed = EXPECTED.get(section(module), INPUTS)
+        actual = {m[len(EXTERNAL):] for m in seen if m.startswith(EXTERNAL)}
+        missing = expected.get(module, set()) - actual
+        require(not missing and actual <= allowed, f'{module} external imports: missing '
+                f'{sorted(missing)}, unexpected {sorted(actual - allowed)}')
+
+
 def sources():
-    paths = list((PROJECT / 'Grassmannian').rglob('*.lean')) + [PROJECT / 'Grassmannian.lean']
-    modules = {'.'.join(p.relative_to(PROJECT).with_suffix('').parts): p for p in paths}
-    seen = set()
-    todo = ['Grassmannian']
-    while todo:
-        m = todo.pop()
-        if m in seen:
-            continue
-        seen.add(m)
-        src = modules[m].read_text()
-        for dep in re.findall(r'(?m)^(?:public |private |meta )*import (\S+)', src):
-            if dep.startswith('Grassmannian'):
-                todo.append(dep)
-        require(not re.search(r'(?m)^(?:public |private )?axiom\s|\b(?:admit|native_decide)\b', src), m)
-        count = len(re.findall(r'\bsorry\b', src))
-        require(count == int(m.startswith('Grassmannian.External.')), f'{count} admissions in {m}')
-    require(seen == modules.keys(), f'Not imported by Grassmannian: {modules.keys() - seen}')
-    return len(paths), sum(len(p.read_text().splitlines()) for p in paths)
+    paths = sorted((PROJECT / 'Grassmannian').rglob('*.lean')) + [PROJECT / 'Grassmannian.lean']
+    imports, public, lines = {}, {}, 0
+    for path in paths:
+        module = '.'.join(path.relative_to(PROJECT).with_suffix('').parts)
+        text = path.read_text()
+        lines += len(text.splitlines())
+        code = source_code(text)
+        edges = IMPORT.findall(code)
+        imports[module] = {dep for _, dep in edges}
+        public[module] = {dep for modifiers, dep in edges if 'public' in modifiers.split()}
+        require(not re.search(r'\b(?:axiom|admit|native_decide|sorryAx)\b', code),
+                f'Unexpected axiom or proof shortcut in {module}')
+        count = len(re.findall(r'\bsorry\b', code))
+        require(count == int(module.startswith(EXTERNAL)), f'{count} admissions in {module}')
+    check_imports(imports, public)
+    return len(paths), lines
 
 
 def measure(path):
     # Each nonempty family of direct prerequisites is one hyperedge.
     names, modules, kinds, deps, groups, size = [], [], [], [], [], []
-    targets = {}
+    targets, bodies = {}, {}
     with gzip.open(path, 'rt') as file:
         next(file)
         for line in file:
@@ -61,8 +174,7 @@ def measure(path):
             if name in ROOTS or name.startswith('Grassmannian.Surfaces.external'):
                 targets[name] = {int(i) for i in typ.split(',') if i}
             if name in ROOTS:
-                require(owner == 'Grassmannian.Theorems.Main' and kind == 'thm',
-                        f'Expected a theorem in Main: {name}')
+                bodies[name] = {int(i) for i in val.split(',') if i}
             names.append(name)
             modules.append(owner)
             kinds.append(kind)
@@ -71,9 +183,16 @@ def measure(path):
             groups.append(len(cols))
             size.append(int(body))
     ids = {n: i for i, n in enumerate(names)}
-    for root in ROOTS:
-        require(ids['Grassmannian.Target' + root[-2:]] in targets[root],
-                f'Wrong statement for {root}')
+    for t, root in THEOREMS.items():
+        target = 'Grassmannian.Target' + root[-2:]
+        require(root in ids and kinds[ids[root]] == 'thm' and modules[ids[root]] == PROOFS[t],
+                f'Expected theorem {root} in {PROOFS[t]}')
+        require(target in ids and kinds[ids[target]] == 'def' and modules[ids[target]] == DEFINITIONS[t],
+                f'Expected definition {target} in {DEFINITIONS[t]}')
+        require(ids[target] in targets[root], f'Wrong statement for {root}')
+        calls = {names[i] for i in bodies[root] if names[i] in ROOTS}
+        expected = {THEOREMS[p] for p in PREREQUISITES[t]}
+        require(calls == expected, f'{root} calls {sorted(calls)}, expected {sorted(expected)}')
     own = {i for i, m in enumerate(modules) if m.split('.')[0] == 'Grassmannian'}
     ax = {i for i, k in enumerate(kinds) if k == 'axiom'}
     require(not (own & ax), 'New axiom declarations in the project')
@@ -123,7 +242,7 @@ def measure(path):
         return dict(reachable=len(seen), project=len(project),
                     hyperedges=sum(groups[i] for i in project),
                     proofObjects=sum(size[i] for i in project if kinds[i] == 'thm'),
-                    depth=max(depth[i] for i in seen),
+                    depth=max((depth[i] for i in seen), default=0),
                     axioms=sorted(names[i] for i in seen & ax),
                     open=sorted(names[i] for i in seen & direct))
 
@@ -134,19 +253,18 @@ def measure(path):
         require(set(result['axioms']) <= STANDARD | ({'sorryAx'} if wanted else set()),
                 f"Unexpected axioms {result['axioms']}")
         for i in seen & direct:
-            require(modules[i] == 'Grassmannian.External.' + names[i].split('.external')[-1],
+            require(modules[i] == EXTERNAL + names[i].split('.external')[-1],
                     f'Admission outside its designated file: {names[i]}')
         return result
 
-    both = RIGIDITY | SELECTION
-    result = {'library': check(closure(own), both)}
+    result = {'library': check(closure(own), INPUTS)}
     for i in own & direct:
         require(kinds[i] == 'thm', f'Expected an admitted theorem: {names[i]}')
         check(closure(targets[names[i]]), set())
-    for root, expected in zip(ROOTS, [both, both, RIGIDITY, SELECTION]):
+    for t, root in THEOREMS.items():
         check(closure(targets[root]), set())
-        result[root] = check(closure([ids[root]]), expected)
-    result['union'] = check(closure(ids[n] for n in ROOTS), both)
+        result[root] = check(closure([ids[root]]), EXPECTED[t])
+    result['union'] = check(closure(ids[n] for n in ROOTS), INPUTS)
     for suffix in ('Surfaces.Dynamics.symplecticReturn', 'smooth_dualMode', 'hasSum_dualMode',
                    'hasDerivAt_markedLength', 'Fundamental.three_times', 'Surfaces.indexCriterion',
                    'Surfaces.cumulative_fraction', 'Surfaces.torusCounterexample'):
@@ -191,7 +309,13 @@ def verify(out, build):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out', type=Path, help='directory for a fresh graph, logs and summary')
-    parser.add_argument('--no-build', action='store_true', help='use the immediately preceding successful build')
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument('--no-build', action='store_true', help='use the immediately preceding successful build')
+    modes.add_argument('--sources-only', action='store_true', help='check source imports and admissions without Lean')
     args = parser.parse_args()
+    if args.sources_only:
+        files, lines = sources()
+        print(files, 'files,', lines, 'lines. Source checks passed.')
+        sys.exit(0)
     with TemporaryDirectory() as tmp:
         verify((args.out or Path(tmp)).resolve(), not args.no_build)

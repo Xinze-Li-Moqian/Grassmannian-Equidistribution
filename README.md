@@ -10,7 +10,7 @@ Edit the paper in [overleaf/](overleaf/). The main file is [main.tex](overleaf/m
 
 ## Lean formalization
 
-The [four statements](formalization/Grassmannian/Theorems/Statements.lean) and their [proofs](formalization/Grassmannian/Theorems/Main.lean) are in the `Grassmannian` library. All four proofs remain conditional on subsets of [nine open mathematical inputs](archive/lean/OBLIGATIONS.md).
+The [four statements](formalization/Grassmannian/Paper/Definitions/) and their [public entry point](formalization/Grassmannian/Paper/Main.lean) are in the `Grassmannian` library. All four proofs remain conditional on subsets of [nine open mathematical inputs](archive/lean/OBLIGATIONS.md).
 
 From the repository root, with the pinned dependencies installed, run
 

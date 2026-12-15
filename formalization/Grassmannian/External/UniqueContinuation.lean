@@ -1,6 +1,6 @@
 module
 
-public import Grassmannian.Microlocal.AnalyticWaveFront
+public import Grassmannian.Analysis.Microlocal.AnalyticWaveFront
 public import Mathlib.Geometry.Manifold.MFDeriv.Defs
 
 @[expose] public noncomputable section

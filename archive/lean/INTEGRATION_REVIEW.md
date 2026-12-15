@@ -1,5 +1,7 @@
 # Independent integration review
 
+> This record describes the original consolidated library at `d2e7e159`. Links follow the current layout. See [the theorem-based organization](ORGANIZATION.md) for the subsequent checks.
+
 **The canonical tree has one Lake library and nine admitted declarations.**
 I found no missing local import, dependency cycle, unreachable module or
 additional source admission. All four main results remain conditional. The
@@ -23,7 +25,7 @@ namespaces, the frozen interface and the old provider layer are absent
 from the active Lean sources. The earlier campaign files and blueprint
 remain available in Git history.
 
-[Main](../../formalization/Grassmannian/Theorems/Main.lean) reaches 541
+[Main](../../formalization/Grassmannian/Paper/Main.lean) reaches 541
 modules including itself. The other 13 consist of the library root and
 12 modules for the flat torus example and its parallel law, scalar Jacobi
 fields and transport, cap variance and affine moments. These are intentional
@@ -53,8 +55,8 @@ general analytic wave operator rule are absent from the current imports.
 
 ## Statement preservation
 
-The four target definitions and comparison proofs in
-[Statements](../../formalization/Grassmannian/Theorems/Statements.lean)
+The four [target definitions](../../formalization/Grassmannian/Paper/Definitions/) and
+[comparison proofs](../../formalization/Grassmannian/Paper/Preliminaries/StatementEquivalence.lean)
 match the research and temporary `Targets` modules under the same
 normalization. The SHA-256 values in the [replay checks](../../formalization/tools/Statements.lean)
 match all four original files in both main and the research overlay.
@@ -71,10 +73,10 @@ discusses the other statement and normalization checks.
 ## Reuse and remaining maintenance
 
 I found two copies of the disk separation argument. They now share
-[DiskCrosscut](../../formalization/Grassmannian/Currents/DiskCrosscut.lean).
-For [mixed tangencies](../../formalization/Grassmannian/Angular/MixedTangenciesNull.lean),
+[DiskCrosscut](../../formalization/Grassmannian/Geometry/GeodesicCurrents/DiskCrosscut.lean).
+For [mixed tangencies](../../formalization/Grassmannian/Paper/Theorem_1_4/Lemma_5_2/MixedTangenciesNull.lean),
 alternating ideal endpoints force a meeting. The
-[same-metric criterion](../../formalization/Grassmannian/Currents/LinkedCrossingCriterion.lean)
+[same-metric criterion](../../formalization/Grassmannian/Paper/Theorem_1_4/Currents/LinkedCrossingCriterion.lean)
 also proves the converse using a transverse coordinate. The shared proof
 requires that coordinate only in the converse. This change removes 362
 lines across the three files and preserves the two application statements.
@@ -82,9 +84,9 @@ I checked the shared module and both applications separately in Lean
 against an earlier build, adapting two geometry import paths for that
 build. The canonical sources match the generated files.
 
-[GapIdentity](../../formalization/Grassmannian/Support/GapIdentity.lean)
-and [DerivativeSign](../../formalization/Grassmannian/Support/DerivativeSign.lean)
-now use the same [pushforward kernel and restricted integration argument](../../formalization/Grassmannian/Measures/FamilyKernel.lean).
+[GapIdentity](../../formalization/Grassmannian/Paper/Theorem_1_3/Lemma_3_1/GapIdentity.lean)
+and [DerivativeSign](../../formalization/Grassmannian/Paper/Theorem_1_3/Lemma_3_1/DerivativeSign.lean)
+now use the same [pushforward kernel and restricted integration argument](../../formalization/Grassmannian/MeasureTheory/Disintegration/FamilyKernel.lean).
 No two complete module bodies matched after normalization. Short local
 calculations on endpoint pairs, finite sums of smooth maps and segment
 distances still recur in private helpers.

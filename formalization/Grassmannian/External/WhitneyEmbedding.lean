@@ -1,6 +1,6 @@
 module
 
-public import Grassmannian.Foundations.Geometry.SmoothMetric
+public import Grassmannian.Geometry.Riemannian.SmoothMetric
 
 @[expose] public noncomputable section
 

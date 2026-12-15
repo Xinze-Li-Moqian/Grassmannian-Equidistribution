@@ -1,10 +1,10 @@
 module
 
-public import Grassmannian.Fourier.VerticalModes
-public import Grassmannian.Measures.SurfaceLaws
-public import Grassmannian.Geometry.UnitBundle
-public import Grassmannian.Foundations.Geometry.SmoothMetric
-public import Grassmannian.Foundations.Measures.Borel
+public import Grassmannian.Analysis.Fourier.VerticalModes
+public import Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws
+public import Grassmannian.Geometry.UnitTangentBundle.Surface
+public import Grassmannian.Geometry.Riemannian.SmoothMetric
+public import Grassmannian.MeasureTheory.Probability.Borel
 
 @[expose] public noncomputable section
 

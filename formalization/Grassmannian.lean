@@ -1,10 +1,10 @@
 module
 
-public import Grassmannian.Theorems.Main
-public import Grassmannian.Support.ConjugateMember
-public import Grassmannian.Jacobi.Transport
-public import Grassmannian.Jacobi.Fundamental
-public import Grassmannian.Angular.CapVariance
-public import Grassmannian.Selection.AffineMoments
-public import Grassmannian.Examples.TorusCounterexample
-public import Grassmannian.Measures.ClosedGeodesics
+public import Grassmannian.Paper.Main
+public import Grassmannian.Paper.Theorem_1_3.Corollary_3_2.Proof
+public import Grassmannian.Geometry.Jacobi.Transport
+public import Grassmannian.Geometry.Jacobi.Fundamental
+public import Grassmannian.MeasureTheory.Probability.CapVariance
+public import Grassmannian.Analysis.Calculus.AffineMoments
+public import Grassmannian.Paper.Examples.TorusCounterexample
+public import Grassmannian.Paper.Preliminaries.ClosedGeodesics
