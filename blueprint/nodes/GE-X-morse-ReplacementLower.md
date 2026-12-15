@@ -73,3 +73,4 @@ The frozen declaration is in the GrassmannianYangyang.Hyperbolic namespace. The 
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_14a975911418 | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave2-review.md
+- 2026-12-14 | reviewer: ctx_6571476a1c3f | scope: expansion | verdict: pass | campaign/reviews/lead-18-replacement-lower-expansion.md
