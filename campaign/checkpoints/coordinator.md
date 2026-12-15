@@ -1,4 +1,4 @@
-# Coordinator handoff, 2026-12-15 04:14 UTC
+# Coordinator handoff, 2026-12-15 04:32 UTC
 
 This entry supersedes earlier routing and staffing notes. The paper Run is
 `run:run_cef001381d97`. The current coordinator is Codex session
@@ -9,9 +9,9 @@ The owner relay is `run:run_ab2819a145ec`, now Gemini session
 
 Keep all work local on `formalize-thm11`. Keep the eight-lead ceiling, one node per lead,
 the shared three-process Lean limit and the three external targets in `formalization.json`.
-Intake is off. The watcher recovered at 04:01 UTC. The concluding CRC milestone waits for all
-three acceptances. Report the audited count and actual remaining assumptions of GE-T1.1 and
-GE-C1.2 to the current relay. The latest scoped importer check lists 15 for each.
+Intake is off. The watcher was restarted at 04:29 UTC after its process exited.
+Keep the concluding CRC milestone for the three approved targets separate from intermediate
+snapshots. Report the verified audit count and actual assumptions to the current relay.
 
 - GE-X-liouville was accepted unconditionally at `07c12d9a6`. GE-X-morseIndex was
   reclassified and linked at `09b3d0ff8`. Integration passed at `7016b06e3` with 24
@@ -22,30 +22,34 @@ GE-C1.2 to the current relay. The latest scoped importer check lists 15 for each
   orchestrator use Codex. Use Neon for independent review only. Do not switch Claude
   accounts. Preserve the constitutional pair, the 95% stop threshold and node independence.
   The four outgoing leads (11, 17, 19 and 21) and all six of their reviewers were released.
-- All 40 child statuses agree with the event ledger. At 355e7e7, 26 were accepted,
-  five formalized, seven sketched and two statement-frozen. All ten library definitions
-  passed the formalization and acceptance gates with downstream consumer checks.
-  The watcher looked under the repository root and missed these modules. Use the
-  scoped checker from formalization_Yangyang with --root ../blueprint.
-- Lead 10 (ctx_92c4adedebae) owns GE-X-morseTracking. The detached sketch at 081e9b929
-  keeps 92 and the external stub. SameDeltaExtension is accepted at 03602b3a0. The other
-  input, GeodesicTracking (6b9c5c8543), uses ContinuousReplacement (accepted 3e961f5ff)
-  and ContinuousTracking (026e57d0f7). ForwardTracking (db8ebc406) needs FrameExists
-  (scope PASS a739326ac, independent acceptance requested) and PotentialGain (sketch
-  d4886a05b), which needs CylinderSearch. ProjectionBounds was accepted at 86bfb2639.
-- Codex Lead 23 (ctx_d535c5dac96b) is writing a fresh RadialContraction provider from
-  the frozen statement. No content from the uncommitted predecessor draft was adopted.
-  It is archived under formalization_Yangyang/.lake/logs/unadopted-ctx_da605f8ba362.
-  Lead 24 (ctx_3d4a267ba4f3) has CylinderSearch. Both are backed by Codex-only workers.
-  No other unassigned theorem leaf remains. The next links in dependency order are
-  RadialContraction, DyadicContraction (sketch 77a4f73b0), SegmentExpContraction and
-  QuasiconvexExpContraction (both 58b06142c), CylinderSearch and PotentialGain.
+- All 40 children of GE-X-morseTracking are proved, 35 accepted and five deferred. The ten definitions passed at
+  355e7e7a4. FrameExists was accepted at 60a3a9320, RadialContraction at 47c9e3dfd,
+  SegmentExpContraction and QuasiconvexExpContraction at e89f0288e, and CylinderSearch
+  at df48c764e. The fresh Codex radial proof used no part of the retired draft archived
+  under formalization_Yangyang/.lake/logs/unadopted-ctx_da605f8ba362. Leads 23 and 24
+  and their six children have completed and been released. No free proof leaf remains.
+- Lead 10 (ctx_92c4adedebae) owns the tracking result. PotentialGain, ForwardTracking,
+  ContinuousTracking and GeodesicTracking have unconditional scoped integration passes
+  at 45667a4fc, 4447d88bf, 57b47e47c and f04379808 respectively. All four were accepted at
+  5f8b0f42d after review by ctx_ed832426b875. SameDeltaExtension was accepted at 03602b3a0.
+- GE-X-morseTracking was reclassified and formalized at 5700181d2, fingerprint
+  n1:000000001f8b6c83. The direct proof retains 92. The dependency graph lists 14
+  remaining external assumptions each for GE-T1.1 and GE-C1.2. Both remain conditional.
+  Scoped integration passed at 304c7011af456fcea9ea7cff3ac9acc610105793. All 31
+  importer fingerprints matched after the serial rebuild and Lake freshness check on
+  134 targets. Both downstream assumption lists are in the importer log under
+  formalization_Yangyang/.lake/logs/integration-literature/20261215T043049Z.
+  Lead 10 launched Neon root review task_29a1fbbd7444 / ctx_8d1a9763741c on that candidate.
+  Publish only upon verified independent PASS. The last confirmed audit count is 128.
+  Use the scoped checker in formalization_Yangyang with --root ../blueprint. For large
+  importer sets build stale modules individually in dependency order and use --no-build
+  immediately afterwards. The default checker can launch concurrent importer builds.
 - Defer independent acceptance for the following five nodes until Claude quota permits
   an independent review. The recorded author set includes Codex and Antigravity.
-  ThinPolygons (c92372089), NearCase (b95ecec08), QuasiconvexThickening (4b53be9ee)
-  and ProjectionFirstCrossing (7242dca93) have unconditional integration PASS.
-  DyadicContraction still needs linking and integration. The first two and DyadicContraction
-  have provider contributions. The other two have preparation launches ctx_f2269e7e58cc
+  ThinPolygons (c92372089), NearCase (b95ecec08), QuasiconvexThickening (4b53be9ee),
+  ProjectionFirstCrossing (7242dca93) and DyadicContraction (05e9e140d) have unconditional
+  integration PASS. The first two and DyadicContraction have provider contributions.
+  The other two have preparation launches ctx_f2269e7e58cc
   and ctx_a4fad6a5f42e, which node_authors counts independently of report contents.
   Each manifest is under campaign/reviews/literature-integration-GE-X-morse-<suffix>.json.
 - The relay confirmed all 538 frozen upstream targets passed after CRC store repair
