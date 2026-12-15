@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-ContinuousTracking
 kind: lemma
-status: statement-frozen
+status: sketched
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux2"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentMap, GE-X-morse-Quasi]
-proof_inputs: []
+proof_inputs: [GE-X-morse-ForwardTracking, GE-X-morse-ReverseTracking]
 owner: unassigned
 interface_version: 1
 difficulty: standard
@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.continuousMorseTracking
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ContinuousTracking
 lean_fingerprint: n1:00000000456fc246
+provider_target: GrassmannianYangyang.Hyperbolic.Provider.continuousMorseTracking
+provider_module: GrassmannianYangyang.Library.Hyperbolic.ContinuousTracking
+layer: library
 ---
 
 # GE-X-morse-ContinuousTracking: Continuous Hausdorff tracking with coefficient 92
