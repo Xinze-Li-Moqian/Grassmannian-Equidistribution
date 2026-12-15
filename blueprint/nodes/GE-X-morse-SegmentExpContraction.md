@@ -41,7 +41,23 @@ The path hypothesis is only an upper quasi-geodesic estimate. The lower distance
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. Choose the maximum usable dyadic depth from the lower distance bound. Sample the path on an equal partition and apply DyadicContraction to one block or to a sequence of equal blocks.
+
+### Step 1: Choose the block length allowed by the depth
+
+Justification: Put $T=\lambda(b-a)$, $A=T/(10\eta)$ and $R=(D-C/2)/(5\eta)$. The assumptions give $\eta>0$ and $R\ge3/2$. Set $k=\lfloor R-3/2\rfloor_+$ and $m=2^k$. The floor gives $5\eta k+15\eta/2+C/2\le D$ and $R-5/2<k$. Thus any chain of $m$ links with the required step size and whose points lie on the given path meets the depth hypotheses of DyadicContraction.
+
+### Step 2: Sample the parameter interval and keep the specified end projections
+
+Justification: For any positive integer $H$ with $A\le H$, take parameters $t_j=a+(b-a)j/H$ for $0\le j\le H$. The endpoints are $a,b$, all parameters lie in $[a,b]$ and adjacent image distances are at most $T/H+C\le10\eta+C$. The segment is compact and nonempty, so choose projections for all sampled points, taking the already given projections at indices $0$ and $H$. Their distances realize the infimum and therefore are at least $D$. Even when the original interval is a point, $H>0$ permits the two endpoint choices at distinct indices.
+
+### Step 3: Bound the projection gap in the short and long cases
+
+Justification: If $A\le m$, take $H=m$ and one dyadic block, giving the $5\delta$ branch. If $m<A$, take $n$ with $2^n\le A<2^{n+1}$ and put $N=n+1$, $H=2^N$. The powers satisfy $k<N$ and $A\le H\le2A$. Split the $H$ links into $B=2^{N-k}$ consecutive blocks of $m$ links, since $mB=H$. Apply DyadicContraction to each block, reindexing from its initial vertex, and sum the projected distances through the block endpoints. The result is at most $5\delta B\le5\eta B\le T/m$. The pinned partition report identifies the exact natural-power rounding and triangle-sum declarations.
+
+### Step 4: Rewrite the long-case factor
+
+Justification: From $R-5/2<k$ and $\log 2>0$ we obtain $-k\log 2\le(5/2-R)\log 2$. Exponentiating yields $1/2^k\le4\exp((\log 2)/2)\exp(-(D-C/2)\log 2/(5\eta))$. Multiply by $T\ge0$ to get the second branch. The two cases give the stated maximum without any lower quasi-geodesic inequality. [AFP Morse_Gromov_Theorem.thy, geodesic_projection_exp_contracting](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L629).
 
 ## Lean correspondence
 
@@ -49,7 +65,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The independent statement review and freeze are complete.
 
 ## Review log
 

@@ -45,7 +45,23 @@ The path is on the oriented outer interval [u,l]. d is its positive minimum dist
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. Thicken the connector by radii that grow dyadically. Each unsuccessful level produces a prefix that stays farther from the connector and whose endpoint projections still have a prescribed gap.
+
+### Step 1: Define the projection at each radius and the prefix invariant
+
+Justification: Put $B_k=2^k d$, $r_k=B_k-d$, $V_k=\bigcup_{p\in G}\overline B(p,r_k)$, and $K_k=0$ for $k=0$ and $8\eta$ otherwise. We have $d>0$ from the depth assumption and $\eta>\delta\ge0$. At level zero $V_0=G$, which is zero-quasiconvex. At later levels the thickening lemma gives quasiconvexity with constant $8\delta\le8\eta$. For each parameter choose a segment from its projection on $G$ to its image. When the depth in $G$ is at least $r_k$, evaluate this segment at $r_k$ to obtain $q_k$, a nearest point on $V_k$. ThickProjection gives distance to $V_k$ equal to depth in $G$ minus $r_k$. The prefix invariant is a parameter $t\in[u,l]$ with depth at least $2B_k-d$ throughout $[u,t]$ and $d(q_k(u),q_k(t))\ge14\eta+7K_k$. At $k=0$, use $t=l$ and the original depth and gap hypotheses.
+
+### Step 2: Find a first crossing inside the prefix
+
+Justification: The threshold $9\eta+4K_k$ lies between $4\eta+2K_k$ and the endpoint gap. Apply ProjectionFirstCrossing to $q_k$ on $[u,t]$. It gives $w\in[u,t]$ with projected distance from $q_k(u)$ between $5\eta+2K_k$ and $9\eta+4K_k$, and keeps that distance at most $9\eta+4K_k$ throughout $[u,w]$.
+
+### Step 3: If there is a point at depth at most $4B_k-d$, obtain the exit estimate
+
+Justification: Suppose $s\in[u,w]$ has depth at most $4B_k-d$. The gap between $q_k(s)$ and $q_k(t)$ is at least $5\eta+3K_k$ by subtracting the upper bound from Step 2 from the invariant gap. On $[s,t]$ the distance to $V_k$ is at least $B_k$. At $k=0$, apply SegmentExpContraction; for $k>0$, apply QuasiconvexExpContraction with constant $K_k=8\eta$, whose additive loss $2K_k+8\eta$ equals $3K_k$. The depth hypothesis in either case follows from $B_k\ge55\eta+4C$. After removing the additive loss, the small maximum branch $5\delta$ is strictly below $5\eta$. Hence the exponential branch supplies the exact returned separation bound together with $k,s,t$.
+
+### Step 4: If the prefix has no such point, pass to the next radius
+
+Justification: Otherwise every point of $[u,w]$ has depth greater than $4B_k-d=2B_{k+1}-d$. The new radius exceeds the old one by $B_k$, so each of the two new lifted endpoints is exactly $B_k$ from its corresponding old projection. ThickProjection along the same radial segment shows that the old points $q_k(u),q_k(w)$ are projections of the new points onto $V_k$. The old gap is at least $5\eta+2K_k$, which excludes the $5\delta+2K_k$ small branch of ProjectionBounds. Its other branch gives new gap at least $2B_k-5\eta-2K_k\ge70\eta=14\eta+7K_{k+1}$. Use $w$ as the new prefix endpoint. If no exit ever occurs, induction gives the invariant at every natural $k$. This forces the fixed finite depth at $u$ to exceed the unbounded sequence $2^{k+1}d-d$, a contradiction. [AFP Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L1624).
 
 ## Lean correspondence
 
@@ -53,7 +69,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The independent statement review and freeze are complete.
 
 ## Review log
 
