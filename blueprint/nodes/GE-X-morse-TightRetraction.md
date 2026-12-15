@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TightRetraction
 kind: lemma
-status: formalized
+status: accepted
 source: "Lang §3, Prop"
 package: literature
 statement_inputs: [GE-X-morse-TightFunction]
@@ -71,3 +71,4 @@ The reusable provider `GrassmannianYangyang.Library.Hyperbolic.existsTightRetrac
 
 - 2026-12-14 | reviewer: ctx_14a975911418 | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave2-review.md
 - 2026-12-14 | reviewer: ctx_d255b21a6baa | scope: expansion | verdict: pass | campaign/reviews/lead-10-tight-retraction-expansion-review.md
+- 2026-12-14 | reviewer: ctx_952fdeeef653 | scope: acceptance | verdict: pass | campaign/reviews/lead-20-tight-retraction-acceptance.md
