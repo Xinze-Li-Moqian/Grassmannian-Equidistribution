@@ -1,7 +1,7 @@
 <!-- BEGIN GENERATED FACTS: campaign_ops.py status writes this block; edits inside it are lost -->
 ## Facts from records
 
-As of event 9744 (2026-12-15T04:00:32+00:00), main 040e385e0b35. Regenerate with `campaign_ops.py status`; durable detail is in the records named here.
+As of event 9761 (2026-12-15T04:01:48+00:00), main 57b49263c92d. Regenerate with `campaign_ops.py status`; durable detail is in the records named here.
 
 - Phase 1: recorded 2026-12-15T02:11 at d4f2a35a39ad (blueprint complete: 250 nodes, 532 inventory items (78 excluded) at d4f2a35a39ad); still holds
 - Nodes: 290 (statement-specified 1, statement-frozen 41, sketched 3, formalized 5, accepted 112, audited 128)
@@ -12,8 +12,8 @@ As of event 9744 (2026-12-15T04:00:32+00:00), main 040e385e0b35. Regenerate with
 - Open doubts: 0 line(s) on 0 node(s)
 - Ready queues (check_blueprint.py --ready): statements 0; freeze 1 (GE-X-blpSzego); sketch 10 (GE-X-morse-CylinderSearch, GE-X-morse-DyadicContraction, GE-X-morse-FrameExists, GE-X-morse-PotentialGain, GE-X-morse-ProjectionFirstCrossing, ...); prove 0
 - Leads active (launched, no end recorded): 8 of max_leads 8; allocation: q1213-235824 (approved (cumulative) geometry, jacobi, measures, conclusion, dynamics, currents, selection, density, angular, geodesics, fourier): "Owner via relay msg_5fb2a775db46: launch a geodesics lead and a fourier lead now, max_leads 7; keep-open; usual model r…"
-- Digest: 9744 event(s) since the last `digest --mark`, 967 decision item(s)
-- Watcher: running (pid 5760); OPEN PROBLEM (advance): periodic step failed: milestone exited 1; milestone problem: submit of milestone-20261215T0356Z-804dbc5e failed: upstre…; map: not running
+- Digest: 9761 event(s) since the last `digest --mark`, 969 decision item(s)
+- Watcher: running (pid 5760); map: not running
 
 ### Packages (check_blueprint.py --ready packages)
 
@@ -131,12 +131,12 @@ From the event log; Orca's own list is `campaign_ops.py sessions`. 'finished': a
 - worker_routine · literature · Lead 10 Dyadic chain and partition API · codex · ctx_8c3b819076e6 · since 12-15 03:04
 - worker_routine · literature · lead-16-worker-mesh-consumer-contract · codex · ctx_38001d12da4c · since 12-15 03:04
 - lead · - · Lead 17 · antigravity · ctx_c8aba1c1bb02 · since 12-15 03:20 · last claim 12-15 03:58 · finished
-- lead · - · Lead 18 · codex · ctx_eb9f6d3749a4 · since 12-15 03:20 · last completion 12-15 04:00 · finished
+- lead · - · Lead 18 · codex · ctx_eb9f6d3749a4 · since 12-15 03:20 · last completion 12-15 04:01 · finished
 - lead · - · Lead 19 · antigravity · ctx_5111f8ccdecb · since 12-15 03:20 · last claim 12-15 03:58 · finished
 - worker_hard · literature · lead-18-replacement-lower-afp · antigravity · ctx_d1003f27c981 · since 12-15 03:21
 - worker_routine · literature · lead-18-replacement-lower-api · antigravity · ctx_53ea06680b80 · since 12-15 03:21
-- lead · - · Lead 20 · codex · ctx_f5bc6a82cb69 · since 12-15 03:27 · last completion 12-15 04:00 · finished
-- lead · - · Lead 21 · antigravity · ctx_2e6c5c14b7e6 · since 12-15 03:27 · last ready_for_review 12-15 03:55 · finished
+- lead · - · Lead 20 · codex · ctx_f5bc6a82cb69 · since 12-15 03:27 · last completion 12-15 04:01 · finished
+- lead · - · Lead 21 · antigravity · ctx_2e6c5c14b7e6 · since 12-15 03:27 · last blocker 12-15 04:00 · finished
 - lead · - · Lead 22 · codex · ctx_fed617fac984 · since 12-15 03:27 · last final_result 12-15 03:57 · finished
 - worker_hard · literature · Lead 20 retraction source check · codex · ctx_ce18ae6ed426 · since 12-15 03:28
 - worker_routine · literature · Lead 22 Worker 1 Affine API · codex · ctx_f5c00486b64c · since 12-15 03:29
@@ -154,7 +154,7 @@ From the event log; Orca's own list is `campaign_ops.py sessions`. 'finished': a
 - coordinator_assistant (1, usually finished without a recorded end; check with `campaign_ops.py sessions`): ctx_ba7eaeba187d
 - coordinator_review_assistant (1, usually finished without a recorded end; check with `campaign_ops.py sessions`): ctx_7c0f5f592da1
 - math_orchestrator (4, usually finished without a recorded end; check with `campaign_ops.py sessions`): ctx_f2436e50323e, ctx_621695412063, ctx_e7ae844b6193, ctx_1a7e69e3ec16
-- reviewer (4, usually finished without a recorded end; check with `campaign_ops.py sessions`): ctx_f6b372e985de, ctx_42c774488f62, ctx_88aa860e1817, ctx_0a79d2c97d45
+- reviewer (4, usually finished without a recorded end; check with `campaign_ops.py sessions`): ctx_42c774488f62, ctx_88aa860e1817, ctx_0a79d2c97d45, ctx_4eeda3e68c7d
 
 ### Recent status transitions
 
@@ -177,17 +177,17 @@ From the event log; Orca's own list is `campaign_ops.py sessions`. 'finished': a
 
 ### Owner
 
-- No open owner question.
+- Open question q1214-230116: -, 2026-12-15T04:01: How should we handle acceptance for ThinPolygons and other Morse nodes jointly authored by Codex and Antigravity while Claude is above its usage limit?
 - Owner decision 2026-12-15T02:58: math_orchestrator launched for GE-X-morseTracking subtree, GE-X-liouville and GE-X-morseIndex only (ctx_1a7e69e3ec16) ("Launch the math_orchestrator now as a support role reporting to you", msg_f6033d519653)
 - Owner decision 2026-12-15T02:58: budgets.max_leads raised from 8 to 12; fill slots with eligible nodes of the three subtrees, one node per lead, pool ro… ("Raise budgets.max_leads in formalization.json from 8 to 12 and commit it.", msg_855ed1aad16f)
 - Owner decision 2026-12-15T02:58: budgets.max_leads kept at 8 (reverts the raise to 12); fill up to 8 leads with eligible nodes of the three subtrees ("keep budgets.max_leads at 8. If you already changed it to 12, revert it and commit.", msg_7a64dcc70747)
 
 ### Recorded issues
 
-- Blockers: 87 recorded; latest:
-  - 2026-12-15T03:39 lead: Acceptance reviewer dispatch for GE-X-morse-ReplacementLower waits on canonical frozen link and scoped integr… (formalization_Yangyang/.lake/logs/lead-18-replacement-lower-link.md)
-  - 2026-12-15T03:52 coordinator: full build and axiom check milestone-20261215T0339Z-34784d9b FAILED (see verify facts)
+- Blockers: 89 recorded; latest:
   - 2026-12-15T03:56 coordinator: session watcher: periodic step failed: milestone exited 1; milestone problem: submit of milestone-20261215T03…
+  - 2026-12-15T04:00 lead: Blocked launching independent acceptance review for GE-X-morse-ThinPolygons at candidate c92372089ec7e5b53249… (campaign/reviews/literature-integration-GE-X-morse-ThinPolygons.json)
+  - 2026-12-15T04:01 lead: GE-X-morse-NearCase independent acceptance reviewer launch on candidate b95ecec0870bc8810fded19418404c8a919b0… (campaign/reviews/literature-integration-GE-X-morse-NearCase.json)
 - Skill issues: 58 recorded; latest:
   - 2026-12-14T18:57 -: check_blueprint.py --check-names/--review from a reviewer session cannot locate frozen module files (module f…
   - 2026-12-15T02:18 lead: Two --stage prepare launches created node claims despite the coordination README stating preparation claims n… (campaign/claims.json)

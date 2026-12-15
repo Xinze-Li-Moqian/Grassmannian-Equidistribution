@@ -1,4 +1,4 @@
-# Coordinator handoff, 2026-12-15 04:00 UTC
+# Coordinator handoff, 2026-12-15 04:02 UTC
 
 This entry supersedes earlier routing and staffing notes. The paper Run is
 `run:run_cef001381d97`. The current coordinator is Codex session
@@ -9,7 +9,7 @@ The owner relay is `run:run_ab2819a145ec`, now Gemini session
 
 Keep all work local on `formalize-thm11`. Keep the eight-lead ceiling, one node per lead,
 the shared three-process Lean limit and the three external targets in `formalization.json`.
-Intake is off. The watcher recovered at 03:40 UTC. The concluding CRC milestone waits for all
+Intake is off. The watcher recovered at 04:01 UTC. The concluding CRC milestone waits for all
 three acceptances. Report the audited count and actual remaining assumptions of GE-T1.1 and
 GE-C1.2 to the current relay. The latest scoped importer check lists 15 for each.
 
@@ -24,8 +24,8 @@ GE-C1.2 to the current relay. The latest scoped importer check lists 15 for each
   GeodesicTracking (sketched at 6b9c5c8543) uses ContinuousTracking (sketched at
   026e57d0f7) and ContinuousReplacement (helper scope corrected at 23cf83804, linked
   at e988fabda, scoped PASS 040e385e0). ForwardTracking was sketched at db8ebc406 with two open theorem inputs,
-  FrameExists and PotentialGain. Lead 10 assigned the latter to ctx_eed18f539f20 and has a
-  FrameExists expansion reviewer. Expansion reviews were published at 22e894e0c and 9a4567ab7.
+  FrameExists and PotentialGain. Lead 10 assigned the latter to ctx_eed18f539f20.
+  FrameExists expansion passed at 57b49263c9. Expansion reviews were published at 22e894e0c and 9a4567ab7.
 - Thirteen children are accepted through ReplacementLower (4d6cd6c1c), TightRetraction
   (3572fafe7f), TightFourPoint (804dbc5e5) and TightGeodesic (ad435c17f). Lead 21 has
   ThinPolygons (candidate c92372089, ctx_f255d33a0ddc), Lead 22 ProjectionBounds
@@ -36,6 +36,11 @@ GE-C1.2 to the current relay. The latest scoped importer check lists 15 for each
   (ctx_305dd81eba8d), Lead 17 RadialContraction (ctx_da605f8ba362), Lead 19
   DyadicContraction (ctx_4c7348f66dda). Claims use the original registered dispatch of
   each lead. Check sketches against frozen inputs, then link only after dependencies close.
+- ThinPolygons and NearCase acceptance are on hold under q1214-230116, sent to the
+  relay as msg_44e631d0e527. The automatic non-answer leaves it open. Both nodes have
+  Codex and Antigravity authors. Claude usage reached 96% against the 95% threshold.
+  Preserve reviewer independence. Lead 10 launched ContinuousReplacement acceptance
+  ctx_4eeda3e68c7d. Wait for final reviewer receipts before publication.
 - Watcher milestone-20261215T0339Z-34784d9b stopped at preflight before building or
   auditing. Evidence and the list of 42 stale TauCeti targets are in 42f7b2c11.
   The relay routed CRC maintenance to ctx_32bc2cab0d8b (msg_cb8fd70e8b64).
