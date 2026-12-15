@@ -1,7 +1,7 @@
 {
   "version": 1,
   "set_by": "owner",
-  "set_at": "2026-12-13",
+  "set_at": "2026-12-14",
   "allowed_agents": [
     "claude",
     "codex",
@@ -25,10 +25,6 @@
           "agent": "codex",
           "model": "gpt-6.3-astra",
           "effort": "medium"
-        },
-        {
-          "agent": "antigravity",
-          "model": "gemini-4-neon-medium"
         }
       ],
       "selection": "rotation"
@@ -39,10 +35,6 @@
           "agent": "codex",
           "model": "gpt-6.3-astra",
           "effort": "medium"
-        },
-        {
-          "agent": "antigravity",
-          "model": "gemini-4-neon-medium"
         }
       ],
       "selection": "rotation"
@@ -53,14 +45,10 @@
           "agent": "codex",
           "model": "gpt-6.2-sol",
           "effort": "high"
-        },
-        {
-          "agent": "antigravity",
-          "model": "gemini-4-neon-high"
         }
       ],
       "selection": "rotation",
-      "note": "Owner 2026-12-13: leads and workers also use agy Neon, especially when Codex weekly usage is high."
+      "note": "Owner decision q1214-230116, 2026-12-14. Use Codex for all new lead and worker assignments, including preparation. Reserve Neon for independent review."
     },
     "worker_hard": {
       "pool": [
@@ -68,10 +56,6 @@
           "agent": "codex",
           "model": "gpt-6.3-astra",
           "effort": "medium"
-        },
-        {
-          "agent": "antigravity",
-          "model": "gemini-4-neon-medium"
         }
       ],
       "selection": "rotation"
@@ -82,10 +66,6 @@
           "agent": "codex",
           "model": "gpt-6.3-astra",
           "effort": "low"
-        },
-        {
-          "agent": "antigravity",
-          "model": "gemini-4-neon-low"
         }
       ],
       "selection": "rotation"
@@ -147,36 +127,27 @@
       ]
     },
     "intake": {
-      "agent": "antigravity",
-      "model": "gemini-4-hydrogen-medium"
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "medium"
     },
     "qmd_author": null,
     "qmd_polish": null,
     "qmd_reviewer": null,
     "verifier": {
-      "agent": "antigravity",
-      "model": "gemini-4-hydrogen-medium"
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "effort": "medium"
     }
   },
   "fallback": {
     "default_mode": "switch",
     "by_agent": {
       "codex": {
-        "mode": "switch",
-        "trigger": "usage above stop_percent, or unavailable",
-        "use": {
-          "agent": "antigravity",
-          "model": "gemini-4-neon-medium"
-        },
-        "note": "Owner 2026-12-13: when Codex is at STOP, use agy Neon."
+        "mode": "ask_owner"
       },
       "claude": {
-        "mode": "switch",
-        "trigger": "usage above stop_percent, or unavailable",
-        "use": {
-          "agent": "antigravity",
-          "model": "gemini-4-hydrogen-high"
-        }
+        "mode": "ask_owner"
       },
       "antigravity": {
         "mode": "switch",
