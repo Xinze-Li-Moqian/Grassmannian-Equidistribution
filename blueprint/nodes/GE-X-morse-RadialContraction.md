@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.radialContraction
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.RadialContraction
 lean_fingerprint: n1:00000000f0473fc9
+provider_target: GrassmannianYangyang.Library.Hyperbolic.radialContraction
+provider_module: GrassmannianYangyang.Library.Hyperbolic.RadialContraction
+layer: library
 ---
 
 # GE-X-morse-RadialContraction: Contraction at equal depth along projection segments
@@ -57,11 +60,11 @@ Write $R=d(x',y')$. Apply FourPoint to the sum of these crossed distances. After
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 230 Lean lines. Planned dependencies are [ProjectionBounds](GE-X-morse-ProjectionBounds.md), [FourPoint](GE-X-morse-FourPoint.md), [QuasiconvexThickening](GE-X-morse-QuasiconvexThickening.md), [SegmentGeometry](GE-X-morse-SegmentGeometry.md), [ThickProjection](GE-X-morse-ThickProjection.md).
+The library provider follows Sébastien Gouëzel's AFP proof and supports the quantitative Morse bound of Gouëzel–Shchur. The first step uses [QuasiconvexThickening](GE-X-morse-QuasiconvexThickening.md) and [ProjectionBounds](GE-X-morse-ProjectionBounds.md) to bound the separation directly by $2M-10\eta$. The second step uses the parameter identities of [SegmentMap](GE-X-morse-SegmentMap.md) and [ThickProjection](GE-X-morse-ThickProjection.md) at radius zero to bound each adjacent product from either projection basepoint. The last step combines these products using the defining product inequality and applies [FourPoint](GE-X-morse-FourPoint.md) to the crossed distances. The closed intervals and weak inequalities allow zero radius and either branch in a tie. [AFP proof](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L488-L615), [Gouëzel–Shchur](https://arxiv.org/abs/1810.04579).
 
 ## Open issues
 
-- [note] The statement is frozen and the provider proof remains open.
+- [note] The provider is ready for the coordinator's scoped integration check and frozen link.
 
 ## Review log
 
