@@ -1,6 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Hyperbolic.Hyperbolic
+import GrassmannianYangyang.Library.Hyperbolic.FourPoint
 
 /-!
 # FourPoint
@@ -20,6 +21,7 @@ namespace GrassmannianYangyang.Hyperbolic
 theorem productBound_iff_fourPoint {X : Type*} [MetricSpace X] (δ : ℝ)
     (hδ : 0 ≤ δ) :
     ProductBound X δ ↔ ∀ x y z w : X,
-      dist x z + dist y w ≤ max (dist x y + dist z w) (dist x w + dist y z) + 2 * δ := by sorry
+      dist x z + dist y w ≤ max (dist x y + dist z w) (dist x w + dist y z) + 2 * δ :=
+  GrassmannianYangyang.Library.Hyperbolic.productBound_iff_fourPoint δ hδ
 
 end GrassmannianYangyang.Hyperbolic

@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-FourPoint
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Gromov_Hyperbolicity.thy, hyperb_quad_ineq and Gromov_hyperbolic_subsetI2"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic]
