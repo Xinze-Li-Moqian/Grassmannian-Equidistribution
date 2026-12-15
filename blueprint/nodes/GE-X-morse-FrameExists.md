@@ -69,3 +69,4 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_d33e312eda1e | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave4-review.md
+- 2026-12-14 | reviewer: ctx_88aa860e1817 | scope: expansion | verdict: pass | campaign/reviews/lead-10-morse-frame-expansion-review.md
