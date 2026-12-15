@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ReplacementMesh
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Isometries.thy, quasi_geodesic_made_lipschitz (2529–2642)"
 package: literature
 statement_inputs: []
