@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ContinuousTracking
 kind: lemma
-status: sketched
+status: formalized
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux2"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentMap, GE-X-morse-Quasi]
@@ -56,7 +56,7 @@ The library provider `GrassmannianYangyang.Hyperbolic.Provider.continuousMorseTr
 
 ## Open issues
 
-- [note] The provider sketch compiles. The reverse theorem is proved and the forward theorem remains open.
+- [note] The frozen theorem calls the library provider directly.
 
 ## Review log
 
