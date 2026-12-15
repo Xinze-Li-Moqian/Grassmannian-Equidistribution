@@ -1,0 +1,475 @@
+{
+ "schema": "campaign-integration-manifest/v2",
+ "package": "literature",
+ "nodes": [
+  "GE-X-morse-SegmentExpContraction"
+ ],
+ "not_covered": [
+  "GE-T2.10",
+  "GE-T2.11",
+  "GE-T2.8",
+  "GE-X-BLP-genusZero",
+  "GE-X-GR-countable",
+  "GE-X-GR-model",
+  "GE-X-GR-spec",
+  "GE-X-GR-strip",
+  "GE-X-Han",
+  "GE-X-RHW",
+  "GE-X-abbondandoloMajer",
+  "GE-X-blpExpansion",
+  "GE-X-blpSmoothProjection",
+  "GE-X-blpSzego",
+  "GE-X-contrerasOliveira",
+  "GE-X-liStaffa",
+  "GE-X-liouville",
+  "GE-X-morse-ContinuousReplacement",
+  "GE-X-morse-ContinuousTracking",
+  "GE-X-morse-CylinderSearch",
+  "GE-X-morse-DyadicContraction",
+  "GE-X-morse-ForwardTracking",
+  "GE-X-morse-FourPoint",
+  "GE-X-morse-Frame",
+  "GE-X-morse-FrameExists",
+  "GE-X-morse-Geodesic",
+  "GE-X-morse-GeodesicTracking",
+  "GE-X-morse-Hyperbolic",
+  "GE-X-morse-NearCase",
+  "GE-X-morse-Potential",
+  "GE-X-morse-PotentialGain",
+  "GE-X-morse-Projection",
+  "GE-X-morse-ProjectionBounds",
+  "GE-X-morse-ProjectionFirstCrossing",
+  "GE-X-morse-Quasi",
+  "GE-X-morse-Quasiconvex",
+  "GE-X-morse-QuasiconvexExpContraction",
+  "GE-X-morse-QuasiconvexThickening",
+  "GE-X-morse-RadialContraction",
+  "GE-X-morse-ReplacementInterpolation",
+  "GE-X-morse-ReplacementLower",
+  "GE-X-morse-ReplacementMesh",
+  "GE-X-morse-ReplacementUpper",
+  "GE-X-morse-ReverseTracking",
+  "GE-X-morse-SameDeltaExtension",
+  "GE-X-morse-SegmentBetween",
+  "GE-X-morse-SegmentGeometry",
+  "GE-X-morse-SegmentMap",
+  "GE-X-morse-ThickProjection",
+  "GE-X-morse-ThinPolygons",
+  "GE-X-morse-TightFourPoint",
+  "GE-X-morse-TightFunction",
+  "GE-X-morse-TightGeodesic",
+  "GE-X-morse-TightMetric",
+  "GE-X-morse-TightRetraction",
+  "GE-X-morse-TriangleSide",
+  "GE-X-morseIndex",
+  "GE-X-morseTracking",
+  "GE-X-swCriterion",
+  "GE-X-swOperator",
+  "GE-X-symplecticReturn",
+  "GE-X-whitneyApproximation",
+  "GE-X-whitneyEmbedding"
+ ],
+ "scope": "Operational readiness of the listed nodes at the commit and file hashes recorded here. Not a judgement of source fidelity, mathematical correctness or proof quality beyond the mechanical report, not an acceptance verdict, not coverage and not a global audit: those stay with the independent acceptance reviewer and the full build and axiom check (remote_verify.py).",
+ "conditional_on": {},
+ "at": "2026-12-15T04:19:44+00:00",
+ "commit": "314f3c8a3e52f9c7c53dfbb8c127b5f46e379854",
+ "checkout": "/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution",
+ "lake_dir": "formalization_Yangyang",
+ "verdict": "PASS",
+ "failed": [],
+ "generated_by": {
+  "script": "modules/verification/integration_check.py",
+  "skill_commit": null,
+  "min_status": "formalized",
+  "linters": true,
+  "build": true
+ },
+ "checks": [
+  {
+   "id": "integration-baseline",
+   "status": "SKIP",
+   "summary": "no separately pinned library",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "status",
+   "status": "PASS",
+   "summary": "1 node(s) at formalized or later",
+   "findings": [],
+   "notes": [
+    "package nodes not covered (below statement-frozen, superseded or not named): GE-T2.10, GE-T2.11, GE-T2.8, GE-X-BLP-genusZero, GE-X-GR-countable, GE-X-GR-model, GE-X-GR-spec, GE-X-GR-strip, GE-X-Han, GE-X-RHW, GE-X-abbondandoloMajer, GE-X-blpExpansion, GE-X-blpSmoothProjection, GE-X-blpSzego, GE-X-contrerasOliveira, GE-X-liStaffa, GE-X-liouville, GE-X-morse-ContinuousReplacement, GE-X-morse-ContinuousTracking, GE-X-morse-CylinderSearch, GE-X-morse-DyadicContraction, GE-X-morse-ForwardTracking, GE-X-morse-FourPoint, GE-X-morse-Frame, GE-X-morse-FrameExists, GE-X-morse-Geodesic, GE-X-morse-GeodesicTracking, GE-X-morse-Hyperbolic, GE-X-morse-NearCase, GE-X-morse-Potential, GE-X-morse-PotentialGain, GE-X-morse-Projection, GE-X-morse-ProjectionBounds, GE-X-morse-ProjectionFirstCrossing, GE-X-morse-Quasi, GE-X-morse-Quasiconvex, GE-X-morse-QuasiconvexExpContraction, GE-X-morse-QuasiconvexThickening, GE-X-morse-RadialContraction, GE-X-morse-ReplacementInterpolation, GE-X-morse-ReplacementLower, GE-X-morse-ReplacementMesh, GE-X-morse-ReplacementUpper, GE-X-morse-ReverseTracking, GE-X-morse-SameDeltaExtension, GE-X-morse-SegmentBetween, GE-X-morse-SegmentGeometry, GE-X-morse-SegmentMap, GE-X-morse-ThickProjection, GE-X-morse-ThinPolygons, GE-X-morse-TightFourPoint, GE-X-morse-TightFunction, GE-X-morse-TightGeodesic, GE-X-morse-TightMetric, GE-X-morse-TightRetraction, GE-X-morse-TriangleSide, GE-X-morseIndex, GE-X-morseTracking, GE-X-swCriterion, GE-X-swOperator, GE-X-symplecticReturn, GE-X-whitneyApproximation, GE-X-whitneyEmbedding"
+   ],
+   "details": {
+    "GE-X-morse-SegmentExpContraction": "formalized"
+   }
+  },
+  {
+   "id": "node-gates",
+   "status": "PASS",
+   "summary": "structure, graph, status and review gates pass (reviewer identities and independence)",
+   "findings": [],
+   "notes": [
+    "GE-X-morse-SegmentExpContraction: reviewer confirms intended Lean meaning of divByZero, Real.log (see --review GE-X-morse-SegmentExpContraction)"
+   ],
+   "details": {
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-X-morse-SegmentExpContraction --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-literature/20261215T041916Z/blueprint.err"
+   }
+  },
+  {
+   "id": "lean",
+   "status": "PASS",
+   "summary": "frozen module shape, body, inputs and provider pass; lean state matches each status",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-X-morse-SegmentExpContraction": "proved"
+   }
+  },
+  {
+   "id": "fingerprints",
+   "status": "PASS",
+   "summary": "live fingerprints equal the recorded ones",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-X-morse-SegmentExpContraction": {
+     "recorded": "n1:0000000097dc49ed",
+     "live": "n1:0000000097dc49ed"
+    }
+   }
+  },
+  {
+   "id": "consumer-uses",
+   "status": "SKIP",
+   "summary": "no definition and no declared consumer use among the checked nodes",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "importers",
+   "status": "PASS",
+   "summary": "2 frozen node(s) outside the package that import a changed package module keep their recorded fingerprints",
+   "findings": [],
+   "notes": [
+    "GE-X-morse-CylinderSearch: provider uses frozen nodes not in proof_inputs: ['GE-X-morse-ProjectionBounds', 'GE-X-morse-ProjectionFirstCrossing', 'GE-X-morse-Quasiconvex', 'GE-X-morse-QuasiconvexExpContraction', 'GE-X-morse-QuasiconvexThickening', 'GE-X-morse-SegmentExpContraction', 'GE-X-morse-Segme"
+   ],
+   "details": {
+    "changed_modules": {
+     "GrassmannianYangyang.Frozen.Hyperbolic.SegmentExpContraction": [
+      "GE-X-morse-SegmentExpContraction"
+     ],
+     "GrassmannianYangyang.Library.Hyperbolic.SegmentExpContraction": [
+      "GE-X-morse-SegmentExpContraction"
+     ]
+    },
+    "importers": {
+     "GE-X-morse-CylinderSearch": [
+      "GrassmannianYangyang.Frozen.Hyperbolic.SegmentExpContraction",
+      "GrassmannianYangyang.Library.Hyperbolic.SegmentExpContraction"
+     ],
+     "GE-X-morse-QuasiconvexExpContraction": [
+      "GrassmannianYangyang.Frozen.Hyperbolic.SegmentExpContraction",
+      "GrassmannianYangyang.Library.Hyperbolic.SegmentExpContraction"
+     ]
+    },
+    "global_instance_attributes": {},
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-X-morse-CylinderSearch GE-X-morse-QuasiconvexExpContraction --json",
+    "exit": 1,
+    "log": "formalization_Yangyang/.lake/logs/integration-literature/20261215T041916Z/importers.err",
+    "fingerprints": {
+     "GE-X-morse-CylinderSearch": {
+      "recorded": "n1:00000000fa14ed0a",
+      "live": "n1:00000000fa14ed0a"
+     },
+     "GE-X-morse-QuasiconvexExpContraction": {
+      "recorded": "n1:000000006d0838de",
+      "live": "n1:000000006d0838de"
+     }
+    }
+   }
+  },
+  {
+   "id": "freeze-to-current",
+   "status": "PASS",
+   "summary": "node identity unchanged since each freeze; frozen modules changed only in permitted ways",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-X-morse-SegmentExpContraction": {
+     "freeze_commit": "abe62537f40c7fef2ef77cc0969f6120861eefdc",
+     "freeze_subject": "Freeze 14 Morse wave-3 children (review ctx_a7e4307ee4ca)",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    }
+   }
+  },
+  {
+   "id": "review-chronology",
+   "status": "PASS",
+   "summary": "statement reviews precede the freeze (or, for a node shared only after a package-internal freeze, review the unchanged frozen statement); reviewers precede their verdicts; nothing changed after acceptance",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-X-morse-SegmentExpContraction": {
+     "freeze_commit": "abe62537f40c7fef2ef77cc0969f6120861eefdc",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_a7e4307ee4ca",
+       "scope": "statement",
+       "launched": "2026-12-15T02:58:35+00:00",
+       "verdict_commit": "0681feb3979d6d21ca3deb8563312f6d95cb1baa"
+      },
+      {
+       "reviewer": "ctx_2d89ce08c118",
+       "scope": "expansion",
+       "launched": "2026-12-15T03:42:21+00:00",
+       "verdict_commit": "9a4567ab7e59bd5f6311962933e1e052aa812d19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "import-closure",
+   "status": "PASS",
+   "summary": "frozen modules import only upstream, statement inputs' frozen modules and their provider; no cycle",
+   "findings": [],
+   "notes": [
+    "not imported by the roots ['GrassmannianYangyang'] (the full build and axiom check still covers every node's modules and their imports): formalization_Yangyang/GrassmannianYangyang/Frozen/Hyperbolic/SegmentExpContraction.lean, formalization_Yangyang/GrassmannianYangyang/Library/Hyperbolic/SegmentExpContraction.lean"
+   ],
+   "details": {
+    "GE-X-morse-SegmentExpContraction": {
+     "frozen_upstream_imports": [
+      "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+     ],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Frozen.Hyperbolic.Hyperbolic",
+      "GrassmannianYangyang.Frozen.Hyperbolic.Geodesic",
+      "GrassmannianYangyang.Frozen.Hyperbolic.SegmentBetween",
+      "GrassmannianYangyang.Frozen.Hyperbolic.Projection",
+      "GrassmannianYangyang.Library.Hyperbolic.SegmentExpContraction"
+     ],
+     "provider_project_imports": [
+      "GrassmannianYangyang.Frozen.Hyperbolic.DyadicContraction",
+      "GrassmannianYangyang.Frozen.Hyperbolic.FourPoint",
+      "GrassmannianYangyang.Frozen.Hyperbolic.Geodesic",
+      "GrassmannianYangyang.Frozen.Hyperbolic.Hyperbolic",
+      "GrassmannianYangyang.Frozen.Hyperbolic.Projection",
+      "GrassmannianYangyang.Frozen.Hyperbolic.ProjectionBounds",
+      "GrassmannianYangyang.Frozen.Hyperbolic.Quasiconvex",
+      "GrassmannianYangyang.Frozen.Hyperbolic.QuasiconvexThickening",
+      "GrassmannianYangyang.Frozen.Hyperbolic.RadialContraction",
+      "GrassmannianYangyang.Frozen.Hyperbolic.SegmentBetween",
+      "GrassmannianYangyang.Frozen.Hyperbolic.SegmentGeometry",
+      "GrassmannianYangyang.Frozen.Hyperbolic.SegmentMap",
+      "GrassmannianYangyang.Frozen.Hyperbolic.ThickProjection",
+      "GrassmannianYangyang.Frozen.Hyperbolic.ThinPolygons",
+      "GrassmannianYangyang.Frozen.Hyperbolic.TriangleSide",
+      "GrassmannianYangyang.Library.Hyperbolic.DyadicContraction",
+      "GrassmannianYangyang.Library.Hyperbolic.FourPoint",
+      "GrassmannianYangyang.Library.Hyperbolic.ProjectionBounds",
+      "GrassmannianYangyang.Library.Hyperbolic.QuasiconvexThickening",
+      "GrassmannianYangyang.Library.Hyperbolic.RadialContraction",
+      "GrassmannianYangyang.Library.Hyperbolic.SegmentGeometry",
+      "GrassmannianYangyang.Library.Hyperbolic.ThickProjection",
+      "GrassmannianYangyang.Library.Hyperbolic.ThinPolygons",
+      "GrassmannianYangyang.Library.Hyperbolic.TriangleSide"
+     ]
+    },
+    "reached_from_roots": {
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Hyperbolic/SegmentExpContraction.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Library/Hyperbolic/SegmentExpContraction.lean": false
+    }
+   }
+  },
+  {
+   "id": "provider-chronology",
+   "status": "PASS",
+   "summary": "providers and package-only helpers were first committed after their node's freeze",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-X-morse-SegmentExpContraction": {
+     "freeze_commit": "abe62537f40c7fef2ef77cc0969f6120861eefdc",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Library/Hyperbolic/SegmentExpContraction.lean",
+     "provider_added": "16f0cd4b6b24d6a794c8b44c864d718288cc8169"
+    }
+   }
+  },
+  {
+   "id": "file-hashes",
+   "status": "PASS",
+   "summary": "every module, node, root, pin and evidence file is committed and unchanged against HEAD",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "commit": "314f3c8a3e52f9c7c53dfbb8c127b5f46e379854",
+    "branch": "formalize-thm11",
+    "files": {
+     "modules": {
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Hyperbolic/SegmentExpContraction.lean": {
+       "sha256": "b039dde8652e0eae1f01b4ce19b84032c5914e236ceea43822a220956aada568",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Library/Hyperbolic/SegmentExpContraction.lean": {
+       "sha256": "8104f6561a61d662718f6e022e58561de631f6bc6ab622234dbc0af21a27d29f",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "nodes": {
+      "blueprint/nodes/GE-X-morse-SegmentExpContraction.md": {
+       "sha256": "1584c4f716dcc57b7d0855840efe43b1c8b9ff579b62c134c79af51036781898",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "roots": {
+      "formalization_Yangyang/GrassmannianYangyang.lean": {
+       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "pins": {
+      "formalization_Yangyang/lean-toolchain": {
+       "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lakefile.toml": {
+       "sha256": "920999f396097621c7dc17c2bf123793ee20cd16f5be8b879da198b74c1be076",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lake-manifest.json": {
+       "sha256": "46d51ffe7cd25a57e5e8bd2329287202f7f3f5aec69a455ca5c41b7525ce1771",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "config": {
+      "formalization.json": {
+       "sha256": "2eb2eb096232977a6d923ebf5ff523c9cdfba16b47c0e5a6ee0217ff0e858658",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "evidence": {
+      "campaign/reviews/lead-10-morse-statements-wave3-review.md": {
+       "sha256": "9f9e484478fcdbd3b255a75550b44dbc02d4b9623034682aeb14766f77a2f405",
+       "tracked": true,
+       "clean": true
+      },
+      "campaign/reviews/lead-10-morse-contraction-expansion-review.md": {
+       "sha256": "4639d577ed84cc2a9fe6fd0e6e3ac053cbd83a7611e96f94859627c9ef8e0d85",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "mentioned": {}
+    }
+   }
+  },
+  {
+   "id": "source-provenance",
+   "status": "PASS",
+   "summary": "paper/main.pdf matches the inventory's source_sha256",
+   "findings": [],
+   "notes": [
+    "source-facing nodes no inventory item maps: GE-X-morse-SegmentExpContraction"
+   ],
+   "details": {
+    "inventory": "blueprint/inventory.json",
+    "source": "paper/main.pdf",
+    "recorded_sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4",
+    "sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4"
+   }
+  },
+  {
+   "id": "quality",
+   "status": "PASS",
+   "summary": "2 module(s) meet the code standard, linters included (frozen modules are reported, not failed)",
+   "findings": [],
+   "notes": [
+    "[frozen] formalization_Yangyang/GrassmannianYangyang/Frozen/Hyperbolic/SegmentExpContraction.lean: linter@0 /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/formalization_Yangyang/GrassmannianYangyang/Frozen/Hyperbolic/SegmentExpContrac [linter.style.longLine]"
+   ],
+   "details": {
+    "files": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Hyperbolic/SegmentExpContraction.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Hyperbolic/SegmentExpContraction.lean"
+    ],
+    "linters": true,
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-literature/20261215T041916Z/quality.out"
+   }
+  },
+  {
+   "id": "joint-import",
+   "status": "PASS",
+   "summary": "2 module(s) import together without a name clash (0 declare unnamed instances)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "imported": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Hyperbolic/SegmentExpContraction.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Hyperbolic/SegmentExpContraction.lean"
+    ],
+    "package": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Hyperbolic/SegmentExpContraction.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Hyperbolic/SegmentExpContraction.lean"
+    ],
+    "with_unnamed_instances": [],
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-literature/20261215T041916Z/joint-import.out"
+   }
+  },
+  {
+   "id": "holes",
+   "status": "PASS",
+   "summary": "no sorry, admit or axiom in the package's modules outside frozen stubs",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "exit": 0,
+    "hits": []
+   }
+  },
+  {
+   "id": "config-pins",
+   "status": "PASS",
+   "summary": "configuration valid; lakefile, lake-manifest and installed packages agree on the pins, with no tracked changes in the installed packages",
+   "findings": [],
+   "notes": [
+    "14 configured model(s) not listable here (checked at launch)"
+   ],
+   "details": {
+    "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "packages": {
+     "mathlib": "a7bad5ae42e320dcf36ebf887120108d5239c727",
+     "TauCeti": "c7c4564a2d2b8569c6b0b754ab2de02515355909",
+     "plausible": "10a034bc597af9a00d9a375e525ec4a2cc927a07",
+     "LeanSearchClient": "ea7f49dfb79d83c4be55752d361cac9a90586fb4",
+     "importGraph": "8ed31b1765ebc5b43f2076e6c166c578db04cc12",
+     "proofwidgets": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a",
+     "aesop": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+     "Qq": "7a1919c71246628c549c802b971212a21af77eb3",
+     "batteries": "9366b6c3c179c5467e413af7137bd07c5e3b573b",
+     "Cli": "ede83ee5d3be8ccd213d851768a67f53536c52b1"
+    },
+    "unverified_packages": [],
+    "config_exit": 0
+   }
+  }
+ ],
+ "logs": "formalization_Yangyang/.lake/logs/integration-literature/20261215T041916Z"
+}
