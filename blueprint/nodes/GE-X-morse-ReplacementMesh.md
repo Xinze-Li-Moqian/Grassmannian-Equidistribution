@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ReplacementMesh
 kind: lemma
-status: formalized
+status: accepted
 source: "Isometries.thy, quasi_geodesic_made_lipschitz (2529–2642)"
 package: literature
 statement_inputs: []
@@ -59,3 +59,4 @@ The library provider `GrassmannianYangyang.Library.Hyperbolic.existsReplacementM
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_95a81ff11068 | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-mesh-statement-review.md
+- 2026-12-14 | reviewer: ctx_9c9324c6eb63 | scope: acceptance | verdict: pass | campaign/reviews/lead-16-morse-mesh-acceptance.md
