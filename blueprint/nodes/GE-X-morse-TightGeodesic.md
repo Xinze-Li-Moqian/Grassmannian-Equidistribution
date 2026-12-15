@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.tightGeodesic
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TightGeodesic
 lean_fingerprint: n1:00000000d602922c
+provider_target: GrassmannianYangyang.Library.Hyperbolic.tightGeodesic
+provider_module: GrassmannianYangyang.Library.Hyperbolic.TightGeodesic
+layer: library
 ---
 
 # GE-X-morse-TightGeodesic: Geodesic parametrizations in the tight span
@@ -53,7 +56,7 @@ Justification: For $0\le s\le t\le L$, the triangle inequality through both inte
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 125 Lean lines. Planned dependencies are [TightRetraction](GE-X-morse-TightRetraction.md), [TightMetric](GE-X-morse-TightMetric.md), [SegmentMap](GE-X-morse-SegmentMap.md).
+The library provider `GrassmannianYangyang.Library.Hyperbolic.tightGeodesic` implements Steps 1–3 directly from `GrassmannianYangyang.Hyperbolic.tightMetricBounds` and `GrassmannianYangyang.Hyperbolic.existsTightRetraction` against `GrassmannianYangyang.Hyperbolic.IsTightFunction`. Private helpers establish the metric properties of the supremum distance on tight functions and admissibility of convex combinations on $[0,L]$; projecting the affine path handles $L>0$, the constant path handles $L=0$, and the triangle inequality through the endpoints forces unit speed.
 
 ## Open issues
 
