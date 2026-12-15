@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-SegmentMap
 kind: definition
-status: statement-frozen
+status: accepted
 source: "Isometries.thy, geodesic_segment_between"
 package: literature
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.SegmentMap
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.SegmentMap
+layer: library
 lean_fingerprint: n1:00000000a38b2283:000000001c9a1356
 ---
 
@@ -39,7 +40,7 @@ Outline. This definition is given by the displayed expression.
 
 ## Lean correspondence
 
-The proposed declaration occupies its own frozen statement module. Estimated implementation is 12 Lean lines.
+SegmentMap requires the two endpoint identities and distance preservation on the closed parameter interval.
 
 ```lean consumer-uses
 open GrassmannianYangyang.Hyperbolic
@@ -49,7 +50,7 @@ example {X : Type*} [MetricSpace X] {c : ℝ → X} {x y : X} (h : SegmentMap c 
 
 ## Open issues
 
-- [note] Statement candidate for independent review before canonical freeze.
+- [note] The statement review and Lean consumer checks passed.
 
 ## Review log
 

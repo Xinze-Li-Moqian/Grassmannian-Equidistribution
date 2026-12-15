@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-Geodesic
 kind: definition
-status: statement-frozen
+status: accepted
 source: "Isometries.thy, geodesic_space"
 package: literature
 statement_inputs: [GE-X-morse-SegmentMap]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.HasSegments
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Geodesic
+layer: library
 lean_fingerprint: n1:00000000c13a36a2:00000000c5c88b86
 ---
 
@@ -37,7 +38,7 @@ Outline. The detailed proof expansion follows the statement freeze.
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 10 Lean lines. Planned dependencies are [SegmentMap](GE-X-morse-SegmentMap.md).
+HasSegments gives a [SegmentMap](GE-X-morse-SegmentMap.md) for each ordered pair of points.
 
 ```lean consumer-uses
 open Set GrassmannianYangyang.Hyperbolic
@@ -47,7 +48,7 @@ example {X : Type*} [MetricSpace X] (h : HasSegments X) (x y : X) :
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The statement review and Lean consumer checks passed.
 
 ## Review log
 

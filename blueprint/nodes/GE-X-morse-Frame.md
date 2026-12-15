@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-Frame
 kind: definition
-status: statement-frozen
+status: accepted
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, geometric setup"
 package: literature
 statement_inputs: [GE-X-morse-SegmentBetween, GE-X-morse-Projection]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.MorseFrame
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Frame
+layer: library
 lean_fingerprint: n1:0000000080c512b2:000000000ca7aa52
 ---
 
@@ -43,7 +44,7 @@ Outline. The detailed proof expansion follows the statement freeze.
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 35 Lean lines. Planned dependencies are [SegmentBetween](GE-X-morse-SegmentBetween.md), [Projection](GE-X-morse-Projection.md).
+The frozen module defines this predicate in the GrassmannianYangyang.Hyperbolic namespace. Planned dependencies are [SegmentBetween](GE-X-morse-SegmentBetween.md), [Projection](GE-X-morse-Projection.md).
 
 ```lean consumer-uses
 open Set GrassmannianYangyang.Hyperbolic
@@ -53,7 +54,7 @@ example {X : Type*} [MetricSpace X] {η u l z r v : ℝ} {f p : ℝ → X}
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The statement review and Lean consumer checks passed.
 
 ## Review log
 

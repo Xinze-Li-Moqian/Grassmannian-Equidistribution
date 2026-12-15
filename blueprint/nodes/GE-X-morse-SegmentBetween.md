@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-SegmentBetween
 kind: definition
-status: statement-frozen
+status: accepted
 source: "Isometries.thy, geodesic_segment_between"
 package: literature
 statement_inputs: [GE-X-morse-SegmentMap]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.SegmentBetween
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.SegmentBetween
+layer: library
 lean_fingerprint: n1:000000006a9e986e:00000000ec4f5ef1
 ---
 
@@ -37,7 +38,7 @@ Outline. The detailed proof expansion follows the statement freeze.
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 10 Lean lines. Planned dependencies are [SegmentMap](GE-X-morse-SegmentMap.md).
+SegmentBetween identifies the set with the image of a [SegmentMap](GE-X-morse-SegmentMap.md) on its closed parameter interval.
 
 ```lean consumer-uses
 open Set GrassmannianYangyang.Hyperbolic
@@ -49,7 +50,7 @@ example {X : Type*} [MetricSpace X] {G : Set X} {x y : X}
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The statement review and Lean consumer checks passed.
 
 ## Review log
 

@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-Projection
 kind: definition
-status: statement-frozen
+status: accepted
 source: "Isometries.thy, proj_setI and proj_set_geodesic_same_basepoint"
 package: literature
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.IsProjection
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Projection
+layer: library
 lean_fingerprint: n1:000000006a9e986e:000000008e74ec2d
 ---
 
@@ -37,7 +38,7 @@ Outline. This definition is given by the displayed expression.
 
 ## Lean correspondence
 
-The proposed declaration occupies its own frozen statement module. Estimated implementation is 10 Lean lines.
+IsProjection requires membership in the set and equality of the distance to the infimum distance.
 
 ```lean consumer-uses
 open GrassmannianYangyang.Hyperbolic
@@ -47,7 +48,7 @@ example {X : Type*} [MetricSpace X] {G : Set X} {x p : X}
 
 ## Open issues
 
-- [note] Statement candidate for independent review before canonical freeze.
+- [note] The statement review and Lean consumer checks passed.
 
 ## Review log
 

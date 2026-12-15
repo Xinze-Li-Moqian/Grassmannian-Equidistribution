@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TightFunction
 kind: definition
-status: statement-frozen
+status: accepted
 source: "Lang §3, (3.1), and the alternate route for Bonk_Schramm_Extension.thy, Bonk_Schramm_extension_hyperbolic"
 package: literature
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.IsTightFunction
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TightFunction
+layer: library
 lean_fingerprint: n1:00000000292a05ee:000000006d174cb3
 ---
 
@@ -38,7 +39,7 @@ Outline. This definition is given by the displayed expression.
 
 ## Lean correspondence
 
-The proposed declaration occupies its own frozen statement module. Estimated implementation is 12 Lean lines.
+IsTightFunction combines the pairwise distance bound with a supremum identity at each point.
 
 ```lean consumer-uses
 open GrassmannianYangyang.Hyperbolic
@@ -48,7 +49,7 @@ example {X : Type*} [MetricSpace X] {f : X → ℝ} (h : IsTightFunction f) (x y
 
 ## Open issues
 
-- [note] Statement candidate for independent review before canonical freeze.
+- [note] The statement review and Lean consumer checks passed.
 
 ## Review log
 

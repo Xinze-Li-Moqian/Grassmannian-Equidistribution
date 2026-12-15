@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-Quasiconvex
 kind: definition
-status: statement-frozen
+status: accepted
 source: "Morse_Gromov_Theorem.thy, quasiconvex"
 package: literature
 statement_inputs: [GE-X-morse-SegmentBetween]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.IsQuasiconvex
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Quasiconvex
+layer: library
 lean_fingerprint: n1:00000000a2b92236:00000000e75d6ead
 ---
 
@@ -38,7 +39,7 @@ Outline. The detailed proof expansion follows the statement freeze.
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 12 Lean lines. Planned dependencies are [SegmentBetween](GE-X-morse-SegmentBetween.md).
+IsQuasiconvex requires a nonnegative bound and a [segment](GE-X-morse-SegmentBetween.md) between each pair of points in the set whose points lie within that bound of the set.
 
 ```lean consumer-uses
 open Set GrassmannianYangyang.Hyperbolic
@@ -48,7 +49,7 @@ example {X : Type*} [MetricSpace X] {K : ℝ} {G : Set X}
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The statement review and Lean consumer checks passed.
 
 ## Review log
 

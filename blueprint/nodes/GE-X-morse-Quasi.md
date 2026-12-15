@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-Quasi
 kind: definition
-status: statement-frozen
+status: accepted
 source: "Isometries.thy, quasi_isometry_onD and quasi_geodesic_made_lipschitz"
 package: literature
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.QuasiGeodesicOn
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Quasi
+layer: library
 lean_fingerprint: n1:000000005aa7e77c:00000000d6fb8b89
 ---
 
@@ -40,7 +41,7 @@ Outline. This definition is given by the displayed expression.
 
 ## Lean correspondence
 
-The proposed declaration occupies its own frozen statement module. Estimated implementation is 12 Lean lines.
+QuasiGeodesicOn includes the order of the endpoints, the restrictions on L and C, and both distance bounds on the interval.
 
 ```lean consumer-uses
 open GrassmannianYangyang.Hyperbolic
@@ -50,7 +51,7 @@ example {X : Type*} [MetricSpace X] {a b L C : ℝ} {f : ℝ → X}
 
 ## Open issues
 
-- [note] Statement candidate for independent review before canonical freeze.
+- [note] The statement review and Lean consumer checks passed.
 
 ## Review log
 

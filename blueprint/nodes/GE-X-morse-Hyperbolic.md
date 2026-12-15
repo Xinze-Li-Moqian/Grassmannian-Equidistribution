@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-Hyperbolic
 kind: definition
-status: statement-frozen
+status: accepted
 source: "Gromov_Hyperbolicity.thy, Gromov_hyperbolic_subsetI2 and hyperb_ineq"
 package: literature
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.ProductBound
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Hyperbolic
+layer: library
 lean_fingerprint: n1:000000001081bd81:000000002bde851e
 ---
 
@@ -39,7 +40,7 @@ Outline. This definition is given by the displayed expression.
 
 ## Lean correspondence
 
-The proposed declaration occupies its own frozen statement module. Estimated implementation is 12 Lean lines.
+ProductBound records nonnegativity of δ together with the Gromov product inequality for all four points.
 
 ```lean consumer-uses
 open GrassmannianYangyang.Hyperbolic
@@ -49,7 +50,7 @@ example {X : Type*} [MetricSpace X] {δ : ℝ} (h : ProductBound X δ) :
 
 ## Open issues
 
-- [note] Statement candidate for independent review before canonical freeze.
+- [note] The statement review and Lean consumer checks passed.
 
 ## Review log
 

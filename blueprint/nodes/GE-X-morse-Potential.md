@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-Potential
 kind: definition
-status: statement-frozen
+status: accepted
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, definition of Main"
 package: literature
 statement_inputs: []
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.morsePotential
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Potential
+layer: library
 lean_fingerprint: n1:0000000082caf909:0000000005c0777f
 ---
 
@@ -39,7 +40,7 @@ Outline. This definition is given by the displayed expression.
 
 ## Lean correspondence
 
-The proposed declaration occupies its own frozen statement module. Estimated implementation is 15 Lean lines.
+The real-valued function morsePotential unfolds to the expression below. The example checks the coefficients by definitional equality.
 
 ```lean consumer-uses
 open GrassmannianYangyang.Hyperbolic
@@ -52,7 +53,7 @@ example (η L C t : ℝ) :
 
 ## Open issues
 
-- [note] Statement candidate for independent review before canonical freeze.
+- [note] The statement review and Lean consumer checks passed.
 
 ## Review log
 
