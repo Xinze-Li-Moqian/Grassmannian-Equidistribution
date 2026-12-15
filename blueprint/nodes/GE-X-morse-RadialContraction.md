@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-RadialContraction
 kind: lemma
-status: formalized
+status: accepted
 source: "Morse_Gromov_Theorem.thy, geodesic_projection_exp_contracting_aux"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Projection, GE-X-morse-SegmentMap]
@@ -64,9 +64,10 @@ The library provider follows Sébastien Gouëzel's AFP proof and supports the qu
 
 ## Open issues
 
-- [note] The provider is ready for the coordinator's scoped integration check and frozen link.
+- [note] The frozen theorem calls the library provider directly. Scoped integration passed with no external assumptions.
 
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_a7e4307ee4ca | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave3-review.md
 - 2026-12-14 | reviewer: ctx_2d89ce08c118 | scope: expansion | verdict: pass | campaign/reviews/lead-10-morse-contraction-expansion-review.md
+- 2026-12-14 | reviewer: ctx_58a0ec6de3b3 | scope: acceptance | verdict: pass | campaign/reviews/lead-23-radial-contraction-acceptance-v1.md
