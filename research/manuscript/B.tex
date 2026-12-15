@@ -1,0 +1,50 @@
+% Candidate replacement in Section 4, starting with "Choose a minimizing time".
+% Use the original flow box with coordinates w=(r,x) and density b(x).
+Choose a minimizing time $t$ for $\omega=\xi/|\xi|$, where $\xi\ne0$.
+Write $(y,\theta)$ for the angular coordinates in $D_t$, pulled back
+by $\varphi_t$ to the original box, and let $Y_t=(\varphi_t)^*V$.
+In these coordinates $Y_t=\partial_\theta$. Expanding in the angle
+after transport gives
+\[
+ \widehat{\chi_L b f}(\xi)
+ =\sum_{k\ge1}\int a_k(y(w))e^{i\lambda p(w)}A_L(w)\,\dd w,
+ \qquad w=(r,x),\quad A_L(w)=b(x)B_L(w),
+\]
+where $\lambda=k+|\xi|$ and $p=(k\theta-\xi\cdot x)/\lambda$.
+Thus $q=Y_t p=(k-\xi\cdot Y_t x)/\lambda\ge\min(1,c)$.
+In the original coordinates put
+\[
+        T A=\operatorname{\mathbf{div}}_w(A Y_t/q).
+\]
+Here the divergence is taken with respect to $\dd w$.
+For every smooth $A$ supported compactly in the box,
+\[
+  \int a_k(y(w))e^{i\lambda p(w)}TA(w)\,\dd w
+  =-i\lambda\int a_k(y(w))e^{i\lambda p(w)}A(w)\,\dd w .
+\]
+Indeed, if $\dd w=J\,\dd y\,\dd\theta$, then
+$JTA=\partial_\theta(JA/q)$, so this follows by integration
+in $\theta$ for almost every $y$.
+
+All coefficients of $Y_t/q$, as well as $b$, have derivatives of
+order $j$ bounded by $C^{j+1}j!$ on the fixed compact support,
+uniformly in $k$ and $\xi$. This follows from real analyticity
+and compactness of the closure of the normalized parameters
+$(k/\lambda,\xi/\lambda)$ for each of the finitely many choices of $t$,
+since the lower bound for $q$ persists on this closure.
+Choose $R=C_0L$ with $C_0\ge 2C$ large enough for the cutoff bounds.
+If $|\partial^\beta A|\le M R^{|\beta|}$ for $|\beta|\le m\le L$,
+multiplication by any of these coefficients costs at most $2C$ in
+the same bounds. Indeed, for $j=|\beta|$ the Leibniz rule gives the factor
+\[
+ \sum_{i=0}^j\binom ji C^{i+1}i! R^{-i}
+ \le C\sum_{i=0}^j (Cj/R)^i\le 2C .
+\]
+Thus each application of $T$ costs at most $6CR$ and decreases
+the available order by one. It preserves the support constraint.
+Starting with $B_L$, multiplying once by $b$ and using $L^L\le e^L L!$,
+we obtain
+$\|T^L A_L\|_\infty\le C_1^{L+1}L!$.
+The $k$th integral is therefore bounded by
+$C_2^{L+1}L!\lambda^{-L}$, since the $a_k$ are uniformly bounded
+on the relevant compact set.

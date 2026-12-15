@@ -1,0 +1,6 @@
+'Grassmannian.Surfaces.scalar_of_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Fundamental.positive_dependence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.mem_analyticWaveFront_of_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.index_nonneg_of_wavefront' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.clear' depends on axioms: [propext, Classical.choice, Quot.sound]

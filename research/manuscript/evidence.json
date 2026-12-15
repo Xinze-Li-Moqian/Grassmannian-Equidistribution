@@ -1,0 +1,344 @@
+{
+  "sourceTotals": {
+    "Lean files": [
+      562,
+      571,
+      538
+    ],
+    "Active lines": [
+      106827,
+      106878,
+      99776
+    ],
+    "Paper.Main import closure, lines": [
+      105179,
+      102124,
+      99773
+    ],
+    "Extension lines": [
+      1638,
+      4740,
+      0
+    ],
+    "Umbrella lines": [
+      10,
+      14,
+      3
+    ],
+    "Local declarations (union)": [
+      5680,
+      5604,
+      5518
+    ],
+    "Local hyperedges (union)": [
+      11310,
+      11158,
+      10985
+    ],
+    "Local theorem body objects (union)": [
+      14462243,
+      13748691,
+      13294579
+    ],
+    "Maximum proof expression depth (union)": [
+      386,
+      345,
+      345
+    ],
+    "Project dependency depth (union)": [
+      43,
+      43,
+      43
+    ],
+    "All reachable declarations (union)": [
+      125456,
+      125375,
+      125399
+    ],
+    "Upstream theorem body objects (union)": [
+      49314676,
+      49305603,
+      49364158
+    ],
+    "Admitted inputs (union)": [
+      9,
+      7,
+      7
+    ],
+    "Local declarations (library)": [
+      9123,
+      9199,
+      8741
+    ],
+    "Local hyperedges (library)": [
+      18195,
+      18347,
+      17431
+    ],
+    "Local theorem body objects (library)": [
+      15227689,
+      15172188,
+      13951784
+    ],
+    "Maximum proof expression depth (library)": [
+      386,
+      345,
+      345
+    ],
+    "Project dependency depth (library)": [
+      43,
+      43,
+      43
+    ],
+    "All reachable declarations (library)": [
+      129553,
+      129637,
+      129089
+    ],
+    "Upstream theorem body objects (library)": [
+      49574080,
+      49573832,
+      49548517
+    ],
+    "Admitted inputs (library)": [
+      9,
+      9,
+      7
+    ],
+    "Build seconds": [
+      419.6,
+      224.81,
+      632.46
+    ],
+    "Peak child RSS in bytes": [
+      2164834304,
+      2168487936,
+      2097414144
+    ]
+  },
+  "hashes": [
+    "ca0ba8c046cf76c54932ca6dc213ae6a5e0047d1b780e70fb5c2e0da4952f744",
+    "0a918596b33ea2d5ce3697274939217f1a25b7ec389db7bdfc74b7003a5836ba",
+    "8db4100fef71391f0435072a5d9f454138c14675216d599a0ae06f98afdd9641"
+  ],
+  "matchingSignatures": {
+    "Grassmannian.theorem11": "1aab86940301272f8a2cc1b364f0d549acc800cd231fb2681846cf541c324656",
+    "Grassmannian.corollary12": "1e03ecb6b1c7f0fd3fcff743b531c3c11b70ca81ae8b27759c00a61f8a9b1812",
+    "Grassmannian.theorem13": "ab4a3577518b6332397d319aaef2455ebe76f09f91264c55ad08f427dffa0530",
+    "Grassmannian.theorem14": "0e54c35e4988d1b44edc834ba4131a052f30757b792209bdd1ae83c751172122",
+    "Grassmannian.Target11": "8ce74e5f0745ad862888edb5b9771446c3b99283b9f268e4422f72070eb436fc",
+    "Grassmannian.Target12": "c46730da36c7b8d38889876d0305db009f218ad0da4d0147b290ccd7d94235bf",
+    "Grassmannian.Target13": "7a5e28579422d194105e31e1361532b5ea64c91d15bd67632d1be649aecd317c",
+    "Grassmannian.Target14": "b1d4694783b1454cd82cf2ada725c25b25a83037dba278d9151ac0163cbf90e5",
+    "Grassmannian.Surfaces.externalBonahon": "ffe73c61fa993874010c29a21ac3eb3071850abe54f0943c7d1f994f0360899d",
+    "Grassmannian.Surfaces.externalGenericJets": "ed6e12fba4e7824c417dbe63f3196e199d6f13cc0184afcbe3c7db4ebd736929",
+    "Grassmannian.Surfaces.externalHomoclinics": "a0c0023508889d45aeb481b4a9857379589974b0ccd707cc49b7f76e8ada8d88",
+    "Grassmannian.Surfaces.externalLiStaffa": "4cd0561130bbc39d20614b8890a9294289af545fefa23bfb8514aae89758ca6d",
+    "Grassmannian.Surfaces.externalStableGraph": "3c1130d5574f3183673b45e4225f9966bce927902d5ac85c01ff2af2ffb50f6b",
+    "Grassmannian.Surfaces.externalWhitneyApproximation": "2f8017d3b8b773d07e0f3faf2d83e373c7030b64afa887a1359fda4dc60399c9",
+    "Grassmannian.Surfaces.externalWhitneyEmbedding": "35ed983fff7933f8735f421f2d8fdebfe5e52bca779e92a94ab8993aedca44cc"
+  },
+  "remaining": [
+    "Grassmannian.Surfaces.externalBonahon",
+    "Grassmannian.Surfaces.externalGenericJets",
+    "Grassmannian.Surfaces.externalHomoclinics",
+    "Grassmannian.Surfaces.externalLiStaffa",
+    "Grassmannian.Surfaces.externalStableGraph",
+    "Grassmannian.Surfaces.externalWhitneyApproximation",
+    "Grassmannian.Surfaces.externalWhitneyEmbedding"
+  ],
+  "retired": {
+    "Grassmannian/Analysis/Calculus/AffineMoments.lean": {
+      "core": false,
+      "lines": 255,
+      "sha256": "79274cf8475cb1f03350d1d39b97129dabc6b4fe9cb25a91e3a10c38b7a195dd"
+    },
+    "Grassmannian/Analysis/Fourier/HerglotzGap.lean": {
+      "core": true,
+      "lines": 97,
+      "sha256": "11da44cfff2390c23f8f1f69c3f54e363b068e96264bf5b5104a1bc8187325c9"
+    },
+    "Grassmannian/Analysis/Microlocal/Analytic/Subtraction.lean": {
+      "core": false,
+      "lines": 41,
+      "sha256": "e2caf2651f9164fe5160000db7b6cb4b7819d13b5a29f2532ef221e62a69e99b"
+    },
+    "Grassmannian/Analysis/Microlocal/AnalyticLocal.lean": {
+      "core": true,
+      "lines": 68,
+      "sha256": "ae0013bddfef44107b16b7f4fd719c3360f62ba041c6b0d6737136481b64b5ba"
+    },
+    "Grassmannian/Dynamics/Flow/HittingCycle.lean": {
+      "core": true,
+      "lines": 75,
+      "sha256": "4c3f714b702ef9461d17654e960aa3aff6980c53dac404d9004d216c5d37d6b9"
+    },
+    "Grassmannian/External/SingularSupport.lean": {
+      "core": false,
+      "lines": 42,
+      "sha256": "08de344ad20351e5c9876d56739e75cd755f989b7ec27411cd1116ec3f3dd09e"
+    },
+    "Grassmannian/External/UniqueContinuation.lean": {
+      "core": false,
+      "lines": 38,
+      "sha256": "1786380c0313112785ac8380704708e73970322d90a552a58ca8d40de5273ab3"
+    },
+    "Grassmannian/Geometry/IndexForm/Scalar.lean": {
+      "core": true,
+      "lines": 90,
+      "sha256": "8f8d5dc8f7d2aa2ebeb9da4a0a6be9c0a20a95778f781ac7379921b2374c2efe"
+    },
+    "Grassmannian/Geometry/Jacobi/PositiveJacobiIndex.lean": {
+      "core": true,
+      "lines": 31,
+      "sha256": "f4ef99bcfced1e8420550209d940740fa6934c7d23739a39cf6a60539bae5197"
+    },
+    "Grassmannian/Geometry/Jacobi/Transport.lean": {
+      "core": false,
+      "lines": 62,
+      "sha256": "79a8ab43b4967c15fb1418b8c22236015f8ccb2d3f460a7a4316d7f3cf62d477"
+    },
+    "Grassmannian/Geometry/Riemannian/SmoothBaire.lean": {
+      "core": false,
+      "lines": 39,
+      "sha256": "3341e72b0c21be7be74f36ebb31fa8a51eb3acedae69a4349f5bc8009f0b01eb"
+    },
+    "Grassmannian/Geometry/Surface/FourierPhase.lean": {
+      "core": true,
+      "lines": 153,
+      "sha256": "3fdb8bc0525b01ff17a8ca0eb1ee2cb77ed187637a99da116803dd65246b2883"
+    },
+    "Grassmannian/Geometry/UnitTangentBundle/Connected.lean": {
+      "core": false,
+      "lines": 38,
+      "sha256": "1576d40dfd2e1c598cf60f91017bfffbadd902d6dbdf0464025ae9f4c29ca50a"
+    },
+    "Grassmannian/MeasureTheory/Disintegration/FamilyKernel.lean": {
+      "core": true,
+      "lines": 80,
+      "sha256": "ffd4f1cac756e2ae28ca5b4c9e329b86f402b633971b7571c79c25942d73ba7a"
+    },
+    "Grassmannian/MeasureTheory/Probability/CapVariance.lean": {
+      "core": false,
+      "lines": 243,
+      "sha256": "1bed8a8b68373679a76ad8c9864dc54a9ea3c4b012eea40b5d3e2f00f4c4eca0"
+    },
+    "Grassmannian/Paper/Examples/ParallelLaw/CoverMotion.lean": {
+      "core": false,
+      "lines": 108,
+      "sha256": "fc58c9a14e48dee723771eb531eab8c4e13a3f939a84959fa40dbe8aa5991726"
+    },
+    "Grassmannian/Paper/Examples/ParallelLaw/DeckTranslations.lean": {
+      "core": false,
+      "lines": 48,
+      "sha256": "2847b9c6c56540ffa9e0e952f5a610095617c81c89770a56c5825fde7a89f58b"
+    },
+    "Grassmannian/Paper/Examples/ParallelLaw/FlatCover.lean": {
+      "core": false,
+      "lines": 133,
+      "sha256": "422e1f97d573f8bb176eefeb03d81aa1b3f5165860c12e5a5cb6f05355b07c82"
+    },
+    "Grassmannian/Paper/Examples/ParallelLaw/FlatExponential.lean": {
+      "core": false,
+      "lines": 83,
+      "sha256": "0f9a6f303d28ceb0554eff7ba1b082ba51a1e096cb54fd204ff0e1a9abb0a8ac"
+    },
+    "Grassmannian/Paper/Examples/ParallelLaw/SectionMeasure.lean": {
+      "core": false,
+      "lines": 92,
+      "sha256": "2e693be8d3d5ac177387105703a592582d5bbaffc14c16690b7611647daf429d"
+    },
+    "Grassmannian/Paper/Examples/ParallelLaw.lean": {
+      "core": false,
+      "lines": 156,
+      "sha256": "13d00f6ebbd301ab640768bc171e822679d056323eeab1e670f05b50f6cf1b2b"
+    },
+    "Grassmannian/Paper/Examples/TorusCounterexample.lean": {
+      "core": false,
+      "lines": 38,
+      "sha256": "8633050c9b6082383e1a132dfabc146fc6714119debae69f3dac1fddba4be6e3"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/AbelMeans.lean": {
+      "core": true,
+      "lines": 67,
+      "sha256": "31f9e36a5e8cbd3706a42c97f03b750d9ec4af73dc593c5961af45897f493059"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/AnalyticSupport.lean": {
+      "core": true,
+      "lines": 103,
+      "sha256": "05bb42c8e92215919543d5336592e25ecfe737eae38d8607b753ee451349828f"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/DerivativeSign.lean": {
+      "core": true,
+      "lines": 296,
+      "sha256": "b44ff82c91833bdc185157d597998aa269cf5b7cc656cbb8e965a5a2f00cb80c"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/Gap.lean": {
+      "core": true,
+      "lines": 398,
+      "sha256": "127306da69fcb3802d6822359593416bae0c48ae0da2b597a2f90cbed85f9698"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/GapIdentity.lean": {
+      "core": true,
+      "lines": 803,
+      "sha256": "9b09b37e741cf9e4f8da8713f904808a666d73c2f2d59a8d8232a41ba177ade8"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/JacobiObstruction.lean": {
+      "core": false,
+      "lines": 75,
+      "sha256": "d553b3c6b9f0b1d1d1f1639cfce48ec3c2d734b8963bcc4f32a8e82c4ad8d125"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/PositiveSolutions.lean": {
+      "core": true,
+      "lines": 40,
+      "sha256": "ac788c724eb98b4b8b5836cfbc67eab1f256c06092e365187d18746b19ff46e7"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/Regularity.lean": {
+      "core": false,
+      "lines": 68,
+      "sha256": "18f8e950326d972ab888325b6fa444cfe9ccb0136c16873659834e5598d102fd"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Lemma_3_1/SurfaceAbel.lean": {
+      "core": true,
+      "lines": 234,
+      "sha256": "0a0ee4a1d018c990e0ed04e471e8a7d126ee74d1d70840866582cfb130336c0e"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Lemma_4_1/AnalyticRepresentative.lean": {
+      "core": true,
+      "lines": 407,
+      "sha256": "9540aaeae144ecc7b812ef87a5699ad0b7a0b2c1d6a1e58899067f3e1a233599"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Lemma_4_1/AngularCutoffs.lean": {
+      "core": true,
+      "lines": 169,
+      "sha256": "5baf578ed1aa4ee0ad96a7db5989b65f701d92d31b60acf6e64c9dd2c12cc46e"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Lemma_4_1/Multiplier.lean": {
+      "core": true,
+      "lines": 321,
+      "sha256": "78d440e62fb4e185d400cf6b707d750491d82ea3deaa2b95b38fc2635982af4c"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Proposition_4_2/Continuation.lean": {
+      "core": false,
+      "lines": 602,
+      "sha256": "1cf373e7225bccb44c266fc1f8b8546bb38fa5a9e618248fdd6f63385b6b1c25"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Proposition_4_2/Crossings.lean": {
+      "core": false,
+      "lines": 901,
+      "sha256": "510b016b9e648369714ff67e293935ea554b16784e73a0a42d0e5a61aa406a41"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Proposition_4_2/SmoothBox.lean": {
+      "core": false,
+      "lines": 890,
+      "sha256": "8c9a19aa9b23931f37515515821f8859909a2d814d8fcdc6a7c0b7d1c3a0ca8a"
+    },
+    "Grassmannian/Paper/Theorem_1_3/Proposition_4_4/GenericMetrics/SupportedMark.lean": {
+      "core": true,
+      "lines": 110,
+      "sha256": "4160c5a63321c2a0f3d85b4524263575efa502631f87310d7f3e591c9d6c5be9"
+    }
+  },
+  "priorCoreRetired": 3542,
+  "promoted": 767
+}

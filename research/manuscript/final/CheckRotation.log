@@ -1,0 +1,14 @@
+'Grassmannian.Surfaces.disk_arc_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.arc_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.propagate_rotation_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.zeroGerm_of_crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.recoverPositivePart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.extendSmoothTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.extendTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grassmannian.Analysis.Fourier.ArcMoments 10 4906
+Grassmannian.Paper.Theorem_1_3.Proposition_4_2.ArcBridge 2 5147
+Grassmannian.Paper.Theorem_1_3.Proposition_4_2.ZeroGerm 4 3890
+Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Propagate 7 23834
+Grassmannian.Paper.Preliminaries.ExtendTests 6 9216
+Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Recovery 5 18584

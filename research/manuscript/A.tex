@@ -1,0 +1,51 @@
+% Candidate replacement for the oriented part of Lemma 3.1.
+Suppose first that $M$ is oriented. Write $m=\LiouvilleProb{g}$,
+$\varphi_t=\geoflow{g}{t}$ and $Q_\theta=\exp(\theta V)$.
+The open set $W=S^gM\setminus\supp\mu$ is flow invariant.
+By Lemma~\ref{lem:positive-modes},
+$F=1+2\sum_{k\ge1}\mu_k$ satisfies $XF=0$ and $\Real F=\mu$.
+Set $h=\Imag F$.
+
+We claim that for each nonnegative $\psi\in C_c^\infty(W)$,
+\[
+  \langle h,V\psi\rangle\geq \frac12\int\psi\,\dd m.
+\]
+Indeed, let $f(\theta)=\int\psi(Q_\theta z)\,\dd\mu(z)$ and put
+$a_k=\int_0^{2\pi} f(\theta)\cos(k\theta)\,\dd\theta/(2\pi)$.
+Then $f$ is smooth, nonnegative and vanishes at zero. Since
+$a_k=\Real\langle\mu_k,\psi\rangle$ and $\mu_0=1$, we have
+\[
+ a_0=\int\psi\,\dd m,\qquad a_0+2\sum_{k\ge1}a_k=0,\qquad
+ \langle h,V\psi\rangle=-2\sum_{k\ge1} k a_k.
+\]
+The last identity follows from $V\mu_k=ik\mu_k$ by duality.
+For $N\ge1$ the geometric sum gives
+\[
+ 1-\cos(N\theta)
+ \leq 2\left|\sum_{j=0}^{N-1}e^{ij\theta}\right|^2.
+\]
+Integrating against $f(\theta)\,\dd\theta/(2\pi)$ yields
+\[
+ a_0-a_N\leq
+ 2\left(Na_0+2\sum_{k=1}^{N-1}(N-k)a_k\right)
+ =-4\sum_{k\ge1}\min\{k,N\}a_k .
+\]
+Since $\sum k|a_k|<\infty$, the claim follows on letting $N\to\infty$.
+
+Suppose $z\in W\cap\mathcal K_g$. Choose the three times $E$ and
+smooth positive coefficients $c_t$ following
+Lemma~\ref{lem:jacobi-transport}, so that $\sum_{t\in E}c_tY_t=0$
+on a neighborhood $U\subset W$ of $z$. Take a nonzero nonnegative
+$\psi\in C_c^\infty(U)$ and extend $b_t=c_t\psi$ by zero.
+Since $\varphi_t$ and $Q_\theta$ preserve $m$, each $Y_t$ has zero
+divergence. Taking the divergence of $\sum_{t\in E}b_tY_t=0$ gives
+$\sum_{t\in E}Y_t b_t=0$. The distribution $h$ is flow invariant,
+and $b_t\circ\varphi_{-t}$ is supported in $W$. Hence
+\[
+ 0=\sum_{t\in E}\langle h,Y_t b_t\rangle
+  =\sum_{t\in E}\langle h,V(b_t\circ\varphi_{-t})\rangle
+  \geq \frac12\sum_{t\in E}\int b_t\,\dd m>0,
+\]
+a contradiction.
+
+% Retain the original orientation double cover paragraph.

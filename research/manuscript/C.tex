@@ -1,0 +1,35 @@
+% Candidate replacement for the last two paragraphs of Proposition 4.2.
+It remains to propagate constancy beyond the region of analyticity.
+We first recall a simple observation. Suppose that $f$ is holomorphic
+in the unit disk, continuous on its closure and constant, say equal to
+$b$, on a nonempty open arc of the unit circle. Choose finitely many
+unit complex numbers $\zeta_j$ such that the inverse rotations of this
+arc by the $\zeta_j$ cover the circle. The product
+\[
+    \prod_j \bigl(f(\zeta_j z)-b\bigr)
+\]
+vanishes on the boundary and hence throughout the disk by the maximum
+modulus principle. Unless $f=b$ identically,
+isolation of zeros gives an $r>0$ such that $f(z)\ne b$ for
+$0<|z|<r$. All the factors would then be nonzero there, a contradiction.
+
+Let $U$ be an open set on which $u=c$, and write $Q_t=\exp(tV)$.
+For $\psi\in C_c^\infty(U)$ the series
+\[
+    \langle u,\psi\circ Q_{-t}\rangle
+       =\sum_{k\ge1}\langle u,\psi_{-k}\rangle e^{ikt}
+\]
+converges absolutely by the rapid decay of the modes of $\psi$
+in every smooth norm. It gives the boundary values of a holomorphic
+function continuous on the closed disk and vanishing at the origin.
+For small $|t|$ the support of $\psi\circ Q_{-t}$ lies in $U$, so
+rotation invariance of Liouville measure makes the pairing constant
+on an arc. The observation above shows that it vanishes for all $t$.
+Thus $u$ vanishes on every rotation of $U$.
+
+In particular, the complement of the support of $u$ is nonempty.
+It is flow invariant and, by the same argument with $c=0$, invariant
+under all fiber rotations. Since any two points of $M$ can be joined
+by a geodesic, a rotation, a flow map and a second rotation carry any
+unit vector to any other. Hence $u=0$ and
+$\mu=\Real F=\LiouvilleProb{g}$.
