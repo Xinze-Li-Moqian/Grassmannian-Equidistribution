@@ -5,7 +5,7 @@ status: statement-frozen
 source: "paper/references.tex Morse · Gouëzel–Shchur arXiv 1810.04579 dated 28 September 2018 Thm. 1.1 pp. 1–2"
 package: literature
 statement_inputs: []
-proof_inputs: []
+proof_inputs: [GE-X-morse-SameDeltaExtension, GE-X-morse-GeodesicTracking, GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Quasi, GE-X-morse-SegmentMap]
 owner: unassigned
 interface_version: 1
 difficulty: standard
@@ -15,6 +15,9 @@ external: true
 lean_target: GrassmannianYangyang.externalMorseTracking
 lean_module: GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking
 lean_fingerprint: n1:000000001f8b6c83
+provider_target: GrassmannianYangyang.Hyperbolic.Provider.externalMorseTracking
+provider_module: GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking
+layer: library
 ---
 
 # GE-X-morseTracking: Quantitative Morse lemma
