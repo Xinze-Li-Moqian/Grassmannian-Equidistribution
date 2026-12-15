@@ -1,17 +1,39 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-15T04:01:46+00:00",
+ "updated": "2026-12-15T04:14:24+00:00",
  "claims": [
   {
-   "node": "GE-X-morse-DyadicContraction",
-   "claimant": "Lead 19",
+   "node": "GE-X-morse-CylinderSearch",
+   "claimant": "Lead 24",
    "role": "lead",
-   "package": "literature",
-   "dispatch": "ctx_5111f8ccdecb",
+   "package": "",
+   "dispatch": "ctx_3d4a267ba4f3",
    "session": "",
-   "since": "2026-12-15T03:58:53+00:00",
+   "since": "2026-12-15T04:08:51+00:00",
    "by": "orca_session_id:cf26097e-cffd-4fba-9dc3-efae00c5ea90",
-   "note": "Single next node following unconditional acceptance."
+   "note": "claimed at launch"
+  },
+  {
+   "node": "GE-X-morse-CylinderSearch",
+   "claimant": "Lead 24 cylinder radial projection API",
+   "role": "worker_hard",
+   "package": "literature",
+   "dispatch": "ctx_a7073dd61fbd",
+   "session": "",
+   "since": "2026-12-15T04:09:34+00:00",
+   "by": "structworker_0158a923-c62a-44af-b998-4e2ff12206f2",
+   "note": "claimed at launch"
+  },
+  {
+   "node": "GE-X-morse-CylinderSearch",
+   "claimant": "Lead 24 cylinder source and exit bounds",
+   "role": "worker_routine",
+   "package": "literature",
+   "dispatch": "ctx_24aed4134e90",
+   "session": "",
+   "since": "2026-12-15T04:09:47+00:00",
+   "by": "structworker_0158a923-c62a-44af-b998-4e2ff12206f2",
+   "note": "claimed at launch"
   },
   {
    "node": "GE-X-morse-PotentialGain",
@@ -25,81 +47,37 @@
    "note": "claimed at launch"
   },
   {
-   "node": "GE-X-morse-ProjectionFirstCrossing",
-   "claimant": "Lead 18",
+   "node": "GE-X-morse-RadialContraction",
+   "claimant": "Lead 23",
    "role": "lead",
-   "package": "literature",
-   "dispatch": "ctx_eb9f6d3749a4",
+   "package": "",
+   "dispatch": "ctx_d535c5dac96b",
    "session": "",
-   "since": "2026-12-15T03:56:33+00:00",
+   "since": "2026-12-15T04:08:34+00:00",
    "by": "orca_session_id:cf26097e-cffd-4fba-9dc3-efae00c5ea90",
-   "note": "Single next node following unconditional acceptance."
-  },
-  {
-   "node": "GE-X-morse-ProjectionFirstCrossing",
-   "claimant": "lead-18-projection-first-crossing-afp",
-   "role": "worker_hard",
-   "package": "literature",
-   "dispatch": "ctx_15845d116f16",
-   "session": "",
-   "since": "2026-12-15T03:58:10+00:00",
-   "by": "structworker_bb4d7f70-92cc-45fb-a402-003d41f0f4e5",
-   "note": "claimed at launch"
-  },
-  {
-   "node": "GE-X-morse-ProjectionFirstCrossing",
-   "claimant": "lead-18-projection-first-crossing-api",
-   "role": "worker_routine",
-   "package": "literature",
-   "dispatch": "ctx_a4fad6a5f42e",
-   "session": "",
-   "since": "2026-12-15T03:59:03+00:00",
-   "by": "structworker_bb4d7f70-92cc-45fb-a402-003d41f0f4e5",
-   "note": "claimed at launch"
-  },
-  {
-   "node": "GE-X-morse-QuasiconvexThickening",
-   "claimant": "Lead 20",
-   "role": "lead",
-   "package": "literature",
-   "dispatch": "ctx_f5bc6a82cb69",
-   "session": "",
-   "since": "2026-12-15T03:56:35+00:00",
-   "by": "orca_session_id:cf26097e-cffd-4fba-9dc3-efae00c5ea90",
-   "note": "Single next node following unconditional acceptance."
-  },
-  {
-   "node": "GE-X-morse-QuasiconvexThickening",
-   "claimant": "Lead 20 quasiconvex thickening infDist API",
-   "role": "worker_hard",
-   "package": "literature",
-   "dispatch": "ctx_f2269e7e58cc",
-   "session": "",
-   "since": "2026-12-15T03:57:51+00:00",
-   "by": "structworker_94c14d97-1ca8-446d-88ef-fbb615328bc5",
-   "note": "claimed at launch"
-  },
-  {
-   "node": "GE-X-morse-QuasiconvexThickening",
-   "claimant": "Lead 20 quasiconvex thickening source and edge check",
-   "role": "worker_routine",
-   "package": "literature",
-   "dispatch": "ctx_5e12318816a7",
-   "session": "",
-   "since": "2026-12-15T04:00:27+00:00",
-   "by": "structworker_94c14d97-1ca8-446d-88ef-fbb615328bc5",
    "note": "claimed at launch"
   },
   {
    "node": "GE-X-morse-RadialContraction",
-   "claimant": "Lead 17",
-   "role": "lead",
+   "claimant": "Lead 23 Worker 1 Radial AFP",
+   "role": "worker_hard",
    "package": "literature",
-   "dispatch": "ctx_c8aba1c1bb02",
+   "dispatch": "ctx_ef4113a3f0e6",
    "session": "",
-   "since": "2026-12-15T03:58:49+00:00",
-   "by": "orca_session_id:cf26097e-cffd-4fba-9dc3-efae00c5ea90",
-   "note": "Single next node following unconditional acceptance."
+   "since": "2026-12-15T04:09:23+00:00",
+   "by": "structworker_782d7865-15d7-491b-b75e-18d3c263e539",
+   "note": "claimed at launch"
+  },
+  {
+   "node": "GE-X-morse-RadialContraction",
+   "claimant": "Lead 23 Worker 2 Radial API",
+   "role": "worker_routine",
+   "package": "literature",
+   "dispatch": "ctx_505614461e6a",
+   "session": "",
+   "since": "2026-12-15T04:09:40+00:00",
+   "by": "structworker_782d7865-15d7-491b-b75e-18d3c263e539",
+   "note": "claimed at launch"
   },
   {
    "node": "GE-X-morseTracking",
