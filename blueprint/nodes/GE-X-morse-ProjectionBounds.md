@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ProjectionBounds
 kind: lemma
-status: formalized
+status: accepted
 source: "Morse_Gromov_Theorem.thy, dist_along_quasiconvex and both proj_along_quasiconvex_contraction lemmas"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Quasiconvex, GE-X-morse-Projection]
@@ -66,3 +66,4 @@ The library provider is `GrassmannianYangyang.Library.Hyperbolic.projectionBound
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_d33e312eda1e | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave4-review.md
+- 2026-12-14 | reviewer: ctx_0a79d2c97d45 | scope: acceptance | verdict: pass | campaign/reviews/lead-22-projection-bounds-acceptance.md
