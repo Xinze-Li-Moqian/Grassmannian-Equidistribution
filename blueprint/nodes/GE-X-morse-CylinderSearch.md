@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.morseCylinderSearch
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.CylinderSearch
 lean_fingerprint: n1:00000000fa14ed0a
+provider_target: GrassmannianYangyang.Library.Hyperbolic.morseCylinderSearch
+provider_module: GrassmannianYangyang.Library.Hyperbolic.CylinderSearch
+layer: library
 ---
 
 # GE-X-morse-CylinderSearch: Separation at a finite thickening radius
@@ -65,11 +68,12 @@ Justification: Otherwise every point of $[u,w]$ has depth greater than $4B_k-d=2
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 385 Lean lines. Planned dependencies are [ProjectionFirstCrossing](GE-X-morse-ProjectionFirstCrossing.md), [ThickProjection](GE-X-morse-ThickProjection.md), [ProjectionBounds](GE-X-morse-ProjectionBounds.md), [SegmentExpContraction](GE-X-morse-SegmentExpContraction.md), [QuasiconvexExpContraction](GE-X-morse-QuasiconvexExpContraction.md), [QuasiconvexThickening](GE-X-morse-QuasiconvexThickening.md), [Geodesic](GE-X-morse-Geodesic.md).
+The library provider `GrassmannianYangyang.Library.Hyperbolic.morseCylinderSearch` has the frozen type. It follows Sébastien Gouëzel's case 2.2 induction, returning the finite-level exit estimate used in the quantitative Morse bound of Gouëzel–Shchur. A single family of radial segment maps supplies compatible projections at all radii. The proof uses [ProjectionFirstCrossing](GE-X-morse-ProjectionFirstCrossing.md), [ThickProjection](GE-X-morse-ThickProjection.md), [ProjectionBounds](GE-X-morse-ProjectionBounds.md), [SegmentExpContraction](GE-X-morse-SegmentExpContraction.md), [QuasiconvexExpContraction](GE-X-morse-QuasiconvexExpContraction.md), and [QuasiconvexThickening](GE-X-morse-QuasiconvexThickening.md). The termination argument applies Mathlib's `pow_unbounded_of_one_lt` to the depth at the fixed left endpoint. [AFP, case 2.2](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L1624) [Gouëzel–Shchur](https://arxiv.org/abs/1810.04579)
 
 ## Open issues
 
 - [note] The independent statement review and freeze are complete.
+- [note] The checked sketch uses both frozen exponential contraction interfaces. Its proof closure depends on their canonical links.
 
 ## Review log
 
