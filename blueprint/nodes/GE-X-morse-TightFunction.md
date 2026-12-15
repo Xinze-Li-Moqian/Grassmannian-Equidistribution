@@ -50,3 +50,5 @@ example {X : Type*} [MetricSpace X] {f : X → ℝ} (h : IsTightFunction f) (x y
 - [note] Statement candidate for independent review before canonical freeze.
 
 ## Review log
+
+- 2026-12-14 | reviewer: ctx_d7389f80c139 | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave1-review.md
