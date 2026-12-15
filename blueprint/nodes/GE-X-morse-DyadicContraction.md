@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-DyadicContraction
 kind: lemma
-status: sketched
+status: formalized
 source: "Morse_Gromov_Theorem.thy, geodesic_projection_exp_contracting, local Main"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Projection]

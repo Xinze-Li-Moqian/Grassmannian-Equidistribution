@@ -4,6 +4,7 @@ public import GrassmannianYangyang.Frozen.Hyperbolic.Hyperbolic
 public import GrassmannianYangyang.Frozen.Hyperbolic.Geodesic
 public import GrassmannianYangyang.Frozen.Hyperbolic.SegmentBetween
 public import GrassmannianYangyang.Frozen.Hyperbolic.Projection
+import GrassmannianYangyang.Library.Hyperbolic.DyadicContraction
 
 /-!
 # DyadicContraction
@@ -28,6 +29,7 @@ theorem dyadicContraction {X : Type*} [MetricSpace X] {δ η C : ℝ}
     (hp : ∀ i : ℕ, i ≤ 2 ^ k → IsProjection G (g i) (p i))
     (hfar : ∀ i : ℕ, i ≤ 2 ^ k → 5 * η * (k : ℝ) + 15 * η / 2 + C / 2 ≤ dist (p i) (g i))
     (hstep : ∀ i : ℕ, i < 2 ^ k → dist (g i) (g (i + 1)) ≤ 10 * η + C) :
-    dist (p 0) (p (2 ^ k)) ≤ 5 * δ := by sorry
+    dist (p 0) (p (2 ^ k)) ≤ 5 * δ :=
+  GrassmannianYangyang.Library.Hyperbolic.dyadicContraction hδ hX hη hC hG k g p hp hfar hstep
 
 end GrassmannianYangyang.Hyperbolic
