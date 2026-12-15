@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-SameDeltaExtension
 kind: lemma
-status: statement-frozen
+status: sketched
 source: "Lang Prop"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic]
-proof_inputs: []
+proof_inputs: [GE-X-morse-TightGeodesic, GE-X-morse-TightFourPoint, GE-X-morse-TightMetric, GE-X-morse-FourPoint, GE-X-morse-TightFunction, GE-X-morse-SegmentMap]
 owner: unassigned
 interface_version: 1
 difficulty: standard
@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.sameDeltaGeodesicExtension
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.SameDeltaExtension
 lean_fingerprint: n1:00000000a898db4e
+provider_target: GrassmannianYangyang.Hyperbolic.Provider.sameDeltaGeodesicExtension
+provider_module: GrassmannianYangyang.Library.Hyperbolic.SameDeltaExtension
+layer: library
 ---
 
 # GE-X-morse-SameDeltaExtension: Geodesic extension with the original hyperbolicity parameter
