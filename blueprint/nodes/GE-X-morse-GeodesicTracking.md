@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-GeodesicTracking
 kind: lemma
-status: statement-frozen
+status: sketched
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Quasi, GE-X-morse-SegmentMap]
-proof_inputs: []
+proof_inputs: [GE-X-morse-ContinuousReplacement, GE-X-morse-ContinuousTracking]
 owner: unassigned
 interface_version: 1
 difficulty: standard
@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.geodesicMorseTracking
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.GeodesicTracking
 lean_fingerprint: n1:000000004b6a39c8
+provider_target: GrassmannianYangyang.Hyperbolic.Provider.geodesicMorseTracking
+provider_module: GrassmannianYangyang.Library.Hyperbolic.GeodesicTracking
+layer: library
 ---
 
 # GE-X-morse-GeodesicTracking: Quantitative Morse tracking in geodesic spaces
