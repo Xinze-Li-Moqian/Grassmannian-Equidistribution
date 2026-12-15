@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ProjectionFirstCrossing
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Morse_Gromov_Theorem.thy, both quasi_convex_projection_small_gaps lemmas"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Quasiconvex, GE-X-morse-Projection]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.projectionFirstCrossing
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ProjectionFirstCrossing
+lean_fingerprint: n1:00000000cff8aba7
 ---
 
 # GE-X-morse-ProjectionFirstCrossing: First approximate crossing for nearest-point projections

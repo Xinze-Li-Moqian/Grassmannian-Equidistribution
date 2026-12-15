@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ProjectionBounds
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Morse_Gromov_Theorem.thy, dist_along_quasiconvex and both proj_along_quasiconvex_contraction lemmas"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Quasiconvex, GE-X-morse-Projection]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.projectionBounds
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ProjectionBounds
+lean_fingerprint: n1:00000000adb520ae
 ---
 
 # GE-X-morse-ProjectionBounds: Additive bounds for quasiconvex projections

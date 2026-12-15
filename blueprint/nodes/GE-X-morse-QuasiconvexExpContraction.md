@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-QuasiconvexExpContraction
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Morse_Gromov_Theorem.thy, quasiconvex_projection_exp_contracting"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Quasiconvex, GE-X-morse-Projection]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.quasiconvexExpContraction
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.QuasiconvexExpContraction
+lean_fingerprint: n1:000000006d0838de
 ---
 
 # GE-X-morse-QuasiconvexExpContraction: Exponential contraction of quasiconvex projections

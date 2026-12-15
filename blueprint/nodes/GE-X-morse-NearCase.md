@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-NearCase
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, case 2.1 (1544–1612)"
 package: literature
 statement_inputs: [GE-X-morse-Frame, GE-X-morse-Quasi, GE-X-morse-Potential]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.morseNearCase
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.NearCase
+lean_fingerprint: n1:0000000067639bc9
 ---
 
 # GE-X-morse-NearCase: Potential bound when both outer intervals approach the connector

@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-QuasiconvexThickening
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Morse_Gromov_Theorem.thy, quasiconvex_of_geodesic and quasiconvex_thickening"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Quasiconvex]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.quasiconvexThickening
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.QuasiconvexThickening
+lean_fingerprint: n1:00000000fc440042
 ---
 
 # GE-X-morse-QuasiconvexThickening: Quasiconvexity of segments and their thickenings
