@@ -2,7 +2,7 @@
 
 This is the Lean project for equidistribution and smooth closing on closed connected surfaces. There is one Lake target. Import `Grassmannian` for the full library or a specific module for a smaller dependency set.
 
-**The four principal results are conditional.** Nine outstanding statements are isolated in [External](Grassmannian/External/). They are the only admitted proofs in the project. The [obligation guide](../docs/lean/OBLIGATIONS.md) explains the precise scope and use of each input.
+**The four principal results are conditional.** Nine outstanding statements are isolated in [External](Grassmannian/External/). They are the only admitted proofs in the project. The [obligation guide](../archive/lean/OBLIGATIONS.md) explains the precise scope and use of each input.
 
 ## Build and verify
 
@@ -11,7 +11,7 @@ Run the following commands in this directory with elan and Python 3 installed.
 ~~~sh
 lake exe cache get
 lake build
-python3 ../tools/lean/verify.py --no-build
+python3 tools/verify.py --no-build
 ~~~
 
 The cache command downloads precompiled Mathlib dependencies on a fresh installation. Lake builds uncached dependencies, including Tau Ceti, at the revisions in the manifest. The project requires no sibling checkout. Run the Python command without `--no-build` to build first. Use `--out /tmp/grassmannian-audit` to keep the proof graph and results. The check traverses types and values, including private declarations, and checks the four statement equivalences.
@@ -31,7 +31,7 @@ The closing statement is called Theorem 1.2 in the current manuscript. Its Lean 
 
 ## Where to contribute
 
-Replace the proof in the corresponding file while retaining its type, or prove the needed specialization and change the actual callers. Each input has a short [strategy and dependency description](../docs/lean/OBLIGATIONS.md).
+Replace the proof in the corresponding file while retaining its type, or prove the needed specialization and change the actual callers. Each input has a short [strategy and dependency description](../archive/lean/OBLIGATIONS.md).
 
 | Problem | File in Grassmannian/External |
 |---|---|
@@ -45,6 +45,6 @@ Replace the proof in the corresponding file while retaining its type, or prove t
 | Analytic approximation | [WhitneyApproximation](Grassmannian/External/WhitneyApproximation.lean) |
 | Propagation of vanishing | [UniqueContinuation](Grassmannian/External/UniqueContinuation.lean) |
 
-For example, run `lake build Grassmannian.External.Bonahon` to check that module. After any change, rebuild the library and rerun the verifier. It fails if a direct admission is added, moved or removed. When an input is proved, update the expected sets in [verify.py](../tools/lean/verify.py) after checking the new closure.
+For example, run `lake build Grassmannian.External.Bonahon` to check that module. After any change, rebuild the library and rerun the verifier. It fails if a direct admission is added, moved or removed. When an input is proved, update the expected sets in [verify.py](tools/verify.py) after checking the new closure.
 
-The [dependency map](../docs/lean/DEPENDENCIES.md) describes shared constructions, the [quantitative support result](Grassmannian/Support/ConjugateMember.lean) and independent results.
+The [dependency map](../archive/lean/DEPENDENCIES.md) describes shared constructions, the [quantitative support result](Grassmannian/Support/ConjugateMember.lean) and independent results.

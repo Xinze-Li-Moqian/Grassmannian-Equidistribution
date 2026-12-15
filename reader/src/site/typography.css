@@ -1,8 +1,0 @@
-/* Shared typography roles. Font files are self-hosted through app/layout.tsx.
- * Change these stacks to change the site, including Tailwind's font utilities. */
-:root {
-  --font-display: "Jost", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
-  --font-ui: "Jost", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
-  --font-reading: "STIX Two Text", "Cambria Math", "Latin Modern Roman", Georgia, "Times New Roman", serif;
-  --font-code: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-}

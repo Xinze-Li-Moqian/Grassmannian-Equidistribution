@@ -6,7 +6,7 @@ import Grassmannian.Measures.GenericBase
 import Grassmannian.Selection.Approximation
 import Grassmannian.Geometry.EmptyInteriorOfNonnegativeEuler
 
-/-! The four main results. The remaining inputs are listed in docs/lean/OBLIGATIONS.md. -/
+/-! The four main results. The remaining inputs are listed in archive/lean/OBLIGATIONS.md. -/
 @[expose] public section
 open Grassmannian Filter Set MeasureTheory TopologicalSpace Module
 open scoped ContDiff Manifold TauCeti.MetricCInfty Topology
