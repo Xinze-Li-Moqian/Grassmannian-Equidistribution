@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-SegmentGeometry
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Isometries.thy, geodesic_segment_dist, geodesic_subsegment_exists, geodesic_segment_topology"
 package: literature
 statement_inputs: [GE-X-morse-SegmentBetween]
-proof_inputs: []
+proof_inputs: [GE-X-morse-SegmentMap]
 owner: unassigned
 interface_version: 1
 difficulty: standard

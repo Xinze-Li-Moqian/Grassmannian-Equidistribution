@@ -1,6 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Hyperbolic.SegmentBetween
+import GrassmannianYangyang.Library.Hyperbolic.SegmentGeometry
 
 /-!
 # SegmentGeometry
@@ -23,6 +24,7 @@ theorem segmentGeometry {X : Type*} [MetricSpace X] {G : Set X} {x y : X}
     IsCompact G ∧ x ∈ G ∧ y ∈ G ∧
     (∀ u v : X, u ∈ G → v ∈ G →
       dist u v = |dist x u - dist x v| ∧
-        ∃ H : Set X, H ⊆ G ∧ SegmentBetween H u v) := by sorry
+        ∃ H : Set X, H ⊆ G ∧ SegmentBetween H u v) :=
+  GrassmannianYangyang.Library.Hyperbolic.segmentGeometry hG
 
 end GrassmannianYangyang.Hyperbolic
