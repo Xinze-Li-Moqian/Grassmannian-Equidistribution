@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-GeodesicTracking
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Quasi, GE-X-morse-SegmentMap]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.geodesicMorseTracking
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.GeodesicTracking
+lean_fingerprint: n1:000000004b6a39c8
 ---
 
 # GE-X-morse-GeodesicTracking: Quantitative Morse tracking in geodesic spaces

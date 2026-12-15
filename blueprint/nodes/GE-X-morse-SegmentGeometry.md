@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-SegmentGeometry
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Isometries.thy, geodesic_segment_dist, geodesic_subsegment_exists, geodesic_segment_topology"
 package: literature
 statement_inputs: [GE-X-morse-SegmentBetween]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.segmentGeometry
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.SegmentGeometry
+lean_fingerprint: n1:0000000090d315ad
 ---
 
 # GE-X-morse-SegmentGeometry: Compactness, coordinates, and subsegments

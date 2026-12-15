@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-DyadicContraction
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Morse_Gromov_Theorem.thy, geodesic_projection_exp_contracting, local Main"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Projection]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.dyadicContraction
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.DyadicContraction
+lean_fingerprint: n1:000000006d6d6ff2
 ---
 
 # GE-X-morse-DyadicContraction: Projection contraction for dyadic chains

@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ContinuousReplacement
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Isometries.thy, quasi_geodesic_made_lipschitz"
 package: literature
 statement_inputs: [GE-X-morse-Geodesic, GE-X-morse-Quasi]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.continuousReplacement
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ContinuousReplacement
+lean_fingerprint: n1:000000008fae08e1
 ---
 
 # GE-X-morse-ContinuousReplacement: Lipschitz replacement with additive constant 4C

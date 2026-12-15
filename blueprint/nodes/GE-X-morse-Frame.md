@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-Frame
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, geometric setup"
 package: literature
 statement_inputs: [GE-X-morse-SegmentBetween, GE-X-morse-Projection]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.MorseFrame
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Frame
+lean_fingerprint: n1:0000000080c512b2:000000000ca7aa52
 ---
 
 # GE-X-morse-Frame: Connector and outer intervals for the Morse induction

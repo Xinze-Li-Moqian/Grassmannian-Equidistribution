@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-SameDeltaExtension
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Lang Prop"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.sameDeltaGeodesicExtension
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.SameDeltaExtension
+lean_fingerprint: n1:00000000a898db4e
 ---
 
 # GE-X-morse-SameDeltaExtension: Geodesic extension with the original hyperbolicity parameter

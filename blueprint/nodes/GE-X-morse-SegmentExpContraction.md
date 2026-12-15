@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-SegmentExpContraction
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Morse_Gromov_Theorem.thy, geodesic_projection_exp_contracting"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Projection]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.segmentExpContraction
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.SegmentExpContraction
+lean_fingerprint: n1:0000000097dc49ed
 ---
 
 # GE-X-morse-SegmentExpContraction: Exponential contraction of segment projections

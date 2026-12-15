@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ThinPolygons
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Gromov_Hyperbolicity.thy, thin_triangles1, thin_triangles and thin_quadrilaterals"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-SegmentBetween, GE-X-morse-Geodesic]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.thinPolygons
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ThinPolygons
+lean_fingerprint: n1:00000000e5722b0f
 ---
 
 # GE-X-morse-ThinPolygons: Thin triangles and quadrilaterals

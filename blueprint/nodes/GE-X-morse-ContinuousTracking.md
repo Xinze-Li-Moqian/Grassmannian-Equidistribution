@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ContinuousTracking
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux2"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentMap, GE-X-morse-Quasi]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.continuousMorseTracking
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ContinuousTracking
+lean_fingerprint: n1:00000000456fc246
 ---
 
 # GE-X-morse-ContinuousTracking: Continuous Hausdorff tracking with coefficient 92
