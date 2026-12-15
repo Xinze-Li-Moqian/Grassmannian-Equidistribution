@@ -5,6 +5,7 @@ public import GrassmannianYangyang.Frozen.Hyperbolic.Geodesic
 public import GrassmannianYangyang.Frozen.Hyperbolic.SegmentBetween
 public import GrassmannianYangyang.Frozen.Hyperbolic.Projection
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import GrassmannianYangyang.Library.Hyperbolic.CylinderSearch
 
 /-!
 # CylinderSearch
@@ -35,6 +36,7 @@ theorem morseCylinderSearch {X : Type*} [MetricSpace X] {δ η L C u l d : ℝ}
       Metric.infDist (f s) G ≤ ((2 : ℝ) ^ (k+2) - 1) * d ∧
       5 * η ≤ 4 * Real.exp (Real.log 2 / 2) * L * (t-s) *
         Real.exp (-((2 : ℝ) ^ k * d - C / 2 - (if k = 0 then 0 else 8 * η)) *
-          Real.log 2 / (5 * η)) := by sorry
+          Real.log 2 / (5 * η)) :=
+  GrassmannianYangyang.Library.Hyperbolic.morseCylinderSearch hδ hX hη hL hC hul hd hG hf hup hp hfar hgap
 
 end GrassmannianYangyang.Hyperbolic

@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-CylinderSearch
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, local Ind_k in case 2.2"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Projection]
-proof_inputs: []
+proof_inputs: [GE-X-morse-ProjectionBounds, GE-X-morse-ProjectionFirstCrossing, GE-X-morse-Quasiconvex, GE-X-morse-QuasiconvexExpContraction, GE-X-morse-QuasiconvexThickening, GE-X-morse-SegmentExpContraction, GE-X-morse-SegmentMap, GE-X-morse-ThickProjection]
 owner: unassigned
 interface_version: 1
 difficulty: hard
@@ -73,7 +73,7 @@ The library provider `GrassmannianYangyang.Library.Hyperbolic.morseCylinderSearc
 ## Open issues
 
 - [note] The independent statement review and freeze are complete.
-- [note] The checked sketch uses both frozen exponential contraction interfaces. Its proof closure depends on their canonical links.
+- [note] Both exponential contraction theorems are linked. The proof uses the segment estimate at level zero and the quasiconvex estimate at positive levels.
 
 ## Review log
 
