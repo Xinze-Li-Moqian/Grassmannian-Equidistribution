@@ -1,6 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Hyperbolic.TightFunction
+import GrassmannianYangyang.Library.Hyperbolic.TightMetric
 
 /-!
 # TightMetric
@@ -24,6 +25,7 @@ theorem tightMetricBounds {X : Type*} [MetricSpace X] [Nonempty X] :
     (∀ f g : X → ℝ, IsTightFunction f → IsTightFunction g →
       BddAbove (Set.range (fun x : X => |f x - g x|)) ∧
       ∀ r : ℝ, (D f g ≤ r ↔ ∀ x : X, |f x - g x| ≤ r) ∧
-        (D f g ≤ r ↔ ∀ x y : X, dist x y - f x - g y ≤ r)) := by sorry
+        (D f g ≤ r ↔ ∀ x y : X, dist x y - f x - g y ≤ r)) :=
+  GrassmannianYangyang.Library.Hyperbolic.tightMetricBounds
 
 end GrassmannianYangyang.Hyperbolic

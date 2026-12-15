@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TightMetric
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Lang §3, (3.1)–(3.2)"
 package: literature
 statement_inputs: [GE-X-morse-TightFunction]
