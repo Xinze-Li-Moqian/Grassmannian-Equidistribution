@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ForwardTracking
 kind: lemma
-status: formalized
+status: accepted
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, local Main and final 91η estimate"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentMap, GE-X-morse-Quasi]
@@ -71,3 +71,4 @@ The provider `GrassmannianYangyang.Hyperbolic.Provider.continuousForwardTracking
 
 - 2026-12-14 | reviewer: ctx_a7e4307ee4ca | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave3-review.md
 - 2026-12-14 | reviewer: ctx_fa5506dea4e3 | scope: expansion | verdict: pass | campaign/reviews/lead-10-morse-induction-expansion-review.md
+- 2026-12-14 | reviewer: ctx_ed832426b875 | scope: acceptance | verdict: pass | campaign/reviews/lead-10-morse-geodesic-chain-acceptance.md

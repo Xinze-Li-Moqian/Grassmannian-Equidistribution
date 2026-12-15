@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ContinuousTracking
 kind: lemma
-status: formalized
+status: accepted
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux2"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentMap, GE-X-morse-Quasi]
@@ -61,3 +61,4 @@ The library provider `GrassmannianYangyang.Hyperbolic.Provider.continuousMorseTr
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_a7e4307ee4ca | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave3-review.md
+- 2026-12-14 | reviewer: ctx_ed832426b875 | scope: acceptance | verdict: pass | campaign/reviews/lead-10-morse-geodesic-chain-acceptance.md

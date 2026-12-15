@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-PotentialGain
 kind: lemma
-status: formalized
+status: accepted
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, case 2.2, local A/B/C"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Frame, GE-X-morse-Quasi, GE-X-morse-Potential]
@@ -77,3 +77,4 @@ The provider `GrassmannianYangyang.Hyperbolic.Provider.morsePotentialGain` unpac
 
 - 2026-12-14 | reviewer: ctx_d33e312eda1e | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave4-review.md
 - 2026-12-14 | reviewer: ctx_fa5506dea4e3 | scope: expansion | verdict: pass | campaign/reviews/lead-10-morse-induction-expansion-review.md
+- 2026-12-14 | reviewer: ctx_ed832426b875 | scope: acceptance | verdict: pass | campaign/reviews/lead-10-morse-geodesic-chain-acceptance.md
