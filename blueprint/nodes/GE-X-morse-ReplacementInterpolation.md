@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.existsReplacementInterpolation
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ReplacementInterpolation
 lean_fingerprint: n1:00000000cd010cd0
+provider_target: GrassmannianYangyang.Library.Hyperbolic.existsReplacementInterpolation
+provider_module: GrassmannianYangyang.Library.Hyperbolic.ReplacementInterpolation
+layer: library
 ---
 
 # GE-X-morse-ReplacementInterpolation: Constant-speed interpolation between mesh points
@@ -42,19 +45,19 @@ Outline. Choose an ambient segment for each pair of adjacent knot images. Rescal
 
 ### Step 1: Define the local interpolants
 
-Justification: For $i<n$ choose a unit-speed parametrization of the segment from $f(p_i)$ to $f(p_{i+1})$. On $[p_i,p_{i+1}]$, evaluate it at $D_i(t-p_i)/(p_{i+1}-p_i)$ where $D_i=d(f(p_i),f(p_{i+1}))$. The width is strictly positive. The new parameter lies in $[0,D_i]$, where its distances are absolute differences; this gives the exact slope formula and the two knot values. It also covers $D_i=0$.
+Justification: For $i<n$, choose a unit-speed segment from $f(p_i)$ to $f(p_{i+1})$ and write $D_i=d(f(p_i),f(p_{i+1}))$. On the cell, evaluate the segment at $q_i(t)=v_i(t-p_i)$ with $v_i=D_i/(p_{i+1}-p_i)$. The positive width gives $v_i\geq 0$, and $q_i(p_i)=0$ and $q_i(p_{i+1})=D_i$. Thus $q_i$ maps the entire cell into $[0,D_i]$. Segment distance is $|q_i(s)-q_i(t)|=v_i|s-t|$, including when $D_i=0$. This is the affine rescaling in the single-cell and adjacent-cell parts of the AFP proof. [AFP Isometries.thy, lines 2381–2394](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Isometries.thy#L2381)
 
 ### Step 2: Glue across endpoints by selecting any containing cell
 
-Justification: Positive widths give strict increase through knot $n$. Consequently two distinct cell intervals can intersect only at their common boundary knot, where the local interpolants agree with $f$. Define $g$ at a parameter in any cell by choosing one containing cell and taking its local value. Give $g$ an arbitrary value $f(p_0)$ outside the union. On every cell, agreement at intersections makes $g$ equal to its local interpolation. Each knot lies on at least one cell because $n>0$, including both mesh endpoints. Thus the chosen $g$ agrees at every knot and satisfies the stated equality on every cell. [AFP Isometries.thy, quasi_geodesic_made_lipschitz](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Isometries.thy#L2643).
+Justification: The knots through $n$ are strictly increasing. If cells $i<j$ contain the same $t$, then $p_j\le t\le p_{i+1}$, and strict increase forces $j=i+1$ and $t=p_j$. Both local interpolants take the value $f(p_j)$ there. Define $g(t)$ by choosing any containing cell when one exists and taking its local value. Set $g(t)=f(p_0)$ outside the cells. Agreement at intersections gives the local formula on each closed cell, the point also checked in the AFP construction using predecessor and successor in a finite set. For $i<n$ use cell $i$ to check knot $p_i$, and for $i=n$ use the right endpoint of cell $n-1$, which exists by $n>0$. The local distance computation then gives the stated formula for $g$. [AFP Isometries.thy, lines 2643–2696](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Isometries.thy#L2643)
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 155 Lean lines. Planned dependencies are [Geodesic](GE-X-morse-Geodesic.md).
+The provider is `GrassmannianYangyang.Library.Hyperbolic.existsReplacementInterpolation` in the library module `GrassmannianYangyang.Library.Hyperbolic.ReplacementInterpolation`. The single-cell calculation uses [Geodesic](GE-X-morse-Geodesic.md), and the overlap calculation uses strict monotonicity of the finite list of knots. The node has no frozen proof inputs.
 
 ## Open issues
 
-- [note] The statement is frozen and the provider proof remains open.
+- [filled] The indexed-mesh gluing argument checks that the affine formulas agree at shared endpoints and gives a total map outside the mesh cells.
 
 ## Review log
 
