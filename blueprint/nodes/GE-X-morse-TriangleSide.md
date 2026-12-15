@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TriangleSide
 kind: lemma
-status: formalized
+status: accepted
 source: "Gromov_Hyperbolicity.thy, dist_triangle_side_middle, infdist_triangle_side, dist_le_max_dist_triangle"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-SegmentMap]
@@ -77,3 +77,4 @@ Justification: Let $m \in G$, so $d(x, m) + d(m, y) = d(x, y)$ by Step 1. Split 
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_14a975911418 | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave2-review.md
+- 2026-12-14 | reviewer: ctx_53b23515bcff | scope: acceptance | verdict: pass | campaign/reviews/lead-13-triangle-side-acceptance.md
