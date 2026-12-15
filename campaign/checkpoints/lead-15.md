@@ -45,7 +45,14 @@ theorem continuousReverseTracking {X : Type*} [MetricSpace X] {δ D a b : ℝ}
 - Axiom check: `#print axioms GrassmannianYangyang.Library.Hyperbolic.continuousReverseTracking` -> exit 0, `[propext, Classical.choice, Quot.sound]` only (log `.lake/logs/lead-15-reverse-tracking-axioms.log`). <!-- names-exception -->
 - Report name check: `OK check-names: 2 file(s), 9 distinct name(s), 9 found in sources, 0 by Lean probe, 0 unresolved` (exit 0, log `.lake/logs/lead-15-reverse-tracking-check-names.log`). <!-- names-exception -->
 
+## Acceptance review (PASS, unconditional)
+
+- Coordinator linked and formalized `GE-X-morse-ReverseTracking` at commit `94d7ce26e7ffac3cd3d4c2cb2e2acfeb72f0ace4`, with scoped integration PASS in `campaign/reviews/literature-integration-GE-X-morse-ReverseTracking.json` at commit `7da6436d4ec14e85c561afb46bea6a6159cedcfa`. <!-- names-exception -->
+- Lead 15 Run: `run_669d368d5e3e`. Independent acceptance reviewer: `claude` / `claude-opus-5-5` / `medium`, Task `task_1d7e2e76c59b`, Dispatch `ctx_0c125b11515e`, brief `campaign/briefs/lead-15-morse-reverse-tracking-acceptance-v1.md`. <!-- names-exception -->
+- Verdict: PASS (unconditional; two non-blocking API nits). Report: `campaign/reviews/literature-morse-reverse-tracking-acceptance-v1.md` (sha256 `e67aef6001106d642ee1930192c0adc26c9324eb99d55680ab90833cded54a16`, uncommitted for canonical publication alongside the appended Review log line in `blueprint/nodes/GE-X-morse-ReverseTracking.md`). <!-- names-exception -->
+- Verification of report: `check-receipt`: 7 hash claims, 0 mismatches, 1 unchecked (untracked local AFP copy); `OK check-names: 1 file(s), 15 distinct name(s), 15 found in sources, 0 by Lean probe, 0 unresolved` (log `.lake/logs/lead-15-acceptance-review-check-names.log`). <!-- names-exception -->
+- Reviewer custody: completion recorded (`accepted`) and Dispatch `ctx_0c125b11515e` released (`closed_agent_terminal`). <!-- names-exception -->
+
 ## Next step
 
-1. Await coordinator linking `formalization_Yangyang/GrassmannianYangyang/Frozen/Hyperbolic/ReverseTracking.lean` to `GrassmannianYangyang.Library.Hyperbolic.continuousReverseTracking` and advancing `GE-X-morse-ReverseTracking` through `sketched` to `formalized`. <!-- names-exception -->
-2. Run scoped `integration_check.py` for `GE-X-morse-ReverseTracking` and launch independent acceptance reviewer (Codex) via `campaign_ops.py launch --role reviewer --stage acceptance --nodes GE-X-morse-ReverseTracking --package literature --contributors antigravity`. <!-- names-exception -->
+Await canonical publication and `[accepted]` status from the coordinator. <!-- names-exception -->
