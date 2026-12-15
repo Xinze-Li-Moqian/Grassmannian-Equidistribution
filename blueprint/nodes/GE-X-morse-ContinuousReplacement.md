@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-ContinuousReplacement
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Isometries.thy, quasi_geodesic_made_lipschitz"
 package: literature
 statement_inputs: [GE-X-morse-Geodesic, GE-X-morse-Quasi]
-proof_inputs: []
+proof_inputs: [GE-X-morse-ReplacementInterpolation, GE-X-morse-ReplacementLower, GE-X-morse-ReplacementMesh, GE-X-morse-ReplacementUpper]
 owner: unassigned
 interface_version: 1
 difficulty: standard
@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.continuousReplacement
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ContinuousReplacement
 lean_fingerprint: n1:000000008fae08e1
+provider_target: GrassmannianYangyang.Hyperbolic.Provider.continuousReplacement
+provider_module: GrassmannianYangyang.Library.Hyperbolic.ContinuousReplacement
+layer: library
 ---
 
 # GE-X-morse-ContinuousReplacement: Lipschitz replacement with additive constant 4C
@@ -50,11 +53,11 @@ Justification: For one cell choose the nearer endpoint of each parameter. Its pa
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 115 Lean lines. Planned dependencies are [Quasi](GE-X-morse-Quasi.md), [ReplacementMesh](GE-X-morse-ReplacementMesh.md), [ReplacementInterpolation](GE-X-morse-ReplacementInterpolation.md), [ReplacementUpper](GE-X-morse-ReplacementUpper.md), [ReplacementLower](GE-X-morse-ReplacementLower.md).
+The library provider `GrassmannianYangyang.Hyperbolic.Provider.continuousReplacement` takes the original map when the additive error vanishes. On a short interval it uses [ReplacementInterpolation](GE-X-morse-ReplacementInterpolation.md) with one cell. On a longer interval it uses [ReplacementMesh](GE-X-morse-ReplacementMesh.md) and the same interpolation, then combines [ReplacementUpper](GE-X-morse-ReplacementUpper.md) and [ReplacementLower](GE-X-morse-ReplacementLower.md). The image bound is twice the additive error, while the pointwise bound is four times that error.
 
 ## Open issues
 
-- [note] The statement is frozen and the provider proof remains open.
+- [note] The frozen theorem calls the library provider directly.
 
 ## Review log
 

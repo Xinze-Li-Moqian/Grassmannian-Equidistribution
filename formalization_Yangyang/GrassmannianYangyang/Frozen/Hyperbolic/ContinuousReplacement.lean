@@ -4,6 +4,7 @@ public import GrassmannianYangyang.Frozen.Hyperbolic.Geodesic
 public import GrassmannianYangyang.Frozen.Hyperbolic.Quasi
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
 public import Mathlib.Topology.MetricSpace.Lipschitz
+import GrassmannianYangyang.Library.Hyperbolic.ContinuousReplacement
 
 /-!
 # ContinuousReplacement
@@ -27,6 +28,7 @@ theorem continuousReplacement {X : Type*} [MetricSpace X] (hX : HasSegments X)
     ∃ g : ℝ → X, ContinuousOn g (Icc a b) ∧ g a = f a ∧ g b = f b ∧
       (∀ t : ℝ, t ∈ Icc a b → dist (f t) (g t) ≤ 4*C) ∧
       QuasiGeodesicOn a b L (4*C) g ∧ LipschitzOnWith (Real.toNNReal (2*L)) g (Icc a b) ∧
-      Metric.hausdorffDist (f '' Icc a b) (g '' Icc a b) ≤ 2*C := by sorry
+      Metric.hausdorffDist (f '' Icc a b) (g '' Icc a b) ≤ 2*C :=
+  GrassmannianYangyang.Hyperbolic.Provider.continuousReplacement hX hf hsep
 
 end GrassmannianYangyang.Hyperbolic
