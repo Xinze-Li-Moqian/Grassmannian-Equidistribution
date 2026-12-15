@@ -1,0 +1,47 @@
+---
+id: GE-X-morse-ContinuousTracking
+kind: lemma
+status: statement-specified
+source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux2"
+package: literature
+statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentMap, GE-X-morse-Quasi]
+proof_inputs: []
+owner: unassigned
+interface_version: 1
+difficulty: standard
+variant: project
+ml: []
+---
+
+# GE-X-morse-ContinuousTracking: Continuous Hausdorff tracking with coefficient 92
+
+## Statement
+
+Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux2. Take η down to δ and assemble the two directed bounds. [AFP Morse_Gromov_Theorem.thy](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L2345). [Gouëzel–Shchur, arXiv 1810.04579](https://arxiv.org/abs/1810.04579).
+
+```lean
+theorem continuousMorseTracking {X : Type*} [MetricSpace X] {δ a b L C : ℝ}
+    (hδ : ProductBound X δ) (hX : HasSegments X)
+    {f c : ℝ → X} (hf : QuasiGeodesicOn a b L C f) (hcont : ContinuousOn f (Icc a b))
+    (hc : SegmentMap c (f a) (f b)) :
+    Metric.hausdorffDist (f '' Icc a b) (c '' Icc 0 (dist (f a) (f b))) ≤
+      L ^ 2 * (11 * C / 2 + 92 * δ)
+```
+
+## Conventions
+
+The hypothesis is continuity on the compact interval. The segment is supplied by the caller and is preserved. The bound applies at δ=0.
+
+## Proof
+
+Outline. The detailed proof expansion follows the statement freeze.
+
+## Lean correspondence
+
+Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 75 Lean lines. Planned dependencies are [ForwardTracking](GE-X-morse-ForwardTracking.md), [ReverseTracking](GE-X-morse-ReverseTracking.md).
+
+## Open issues
+
+- [note] Independent statement review and canonical publication are pending.
+
+## Review log
