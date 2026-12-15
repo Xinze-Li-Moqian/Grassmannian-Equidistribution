@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-QuasiconvexExpContraction
 kind: lemma
-status: formalized
+status: accepted
 source: "Morse_Gromov_Theorem.thy, quasiconvex_projection_exp_contracting"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Quasiconvex, GE-X-morse-Projection]
@@ -69,3 +69,4 @@ The provider `GrassmannianYangyang.Hyperbolic.Provider.quasiconvexExpContraction
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_d33e312eda1e | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave4-review.md
+- 2026-12-14 | reviewer: ctx_cd119bdcbf91 | scope: acceptance | verdict: pass | campaign/reviews/lead-10-morse-exponential-acceptance.md

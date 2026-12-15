@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-SegmentExpContraction
 kind: lemma
-status: formalized
+status: accepted
 source: "Morse_Gromov_Theorem.thy, geodesic_projection_exp_contracting"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Projection]
@@ -74,3 +74,4 @@ The provider `GrassmannianYangyang.Hyperbolic.Provider.segmentExpContraction` us
 
 - 2026-12-14 | reviewer: ctx_a7e4307ee4ca | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave3-review.md
 - 2026-12-14 | reviewer: ctx_2d89ce08c118 | scope: expansion | verdict: pass | campaign/reviews/lead-10-morse-contraction-expansion-review.md
+- 2026-12-14 | reviewer: ctx_cd119bdcbf91 | scope: acceptance | verdict: pass | campaign/reviews/lead-10-morse-exponential-acceptance.md
