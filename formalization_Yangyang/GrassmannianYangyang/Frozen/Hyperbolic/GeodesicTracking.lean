@@ -5,6 +5,7 @@ public import GrassmannianYangyang.Frozen.Hyperbolic.Geodesic
 public import GrassmannianYangyang.Frozen.Hyperbolic.Quasi
 public import GrassmannianYangyang.Frozen.Hyperbolic.SegmentMap
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
+import GrassmannianYangyang.Library.Hyperbolic.GeodesicTracking
 
 /-!
 # GeodesicTracking
@@ -25,6 +26,7 @@ namespace GrassmannianYangyang.Hyperbolic
 theorem geodesicMorseTracking {X : Type*} [MetricSpace X] {δ a b L C : ℝ}
     (hδ : ProductBound X δ) (hX : HasSegments X)
     {f c : ℝ → X} (hf : QuasiGeodesicOn a b L C f) (hc : SegmentMap c (f a) (f b)) :
-    Metric.hausdorffDist (f '' Icc a b) (c '' Icc 0 (dist (f a) (f b))) ≤ 92 * L^2 * (C+δ) := by sorry
+    Metric.hausdorffDist (f '' Icc a b) (c '' Icc 0 (dist (f a) (f b))) ≤ 92 * L^2 * (C+δ) :=
+  GrassmannianYangyang.Hyperbolic.Provider.geodesicMorseTracking hδ hX hf hc
 
 end GrassmannianYangyang.Hyperbolic

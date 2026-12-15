@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-GeodesicTracking
 kind: lemma
-status: sketched
+status: formalized
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Quasi, GE-X-morse-SegmentMap]
@@ -58,7 +58,7 @@ The library provider `GrassmannianYangyang.Hyperbolic.Provider.geodesicMorseTrac
 
 ## Open issues
 
-- [note] The provider sketch compiles and awaits the replacement and continuous tracking proofs.
+- [note] The frozen theorem calls the library provider directly.
 
 ## Review log
 
