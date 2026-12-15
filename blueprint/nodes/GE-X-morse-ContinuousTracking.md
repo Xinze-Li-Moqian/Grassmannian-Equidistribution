@@ -49,11 +49,11 @@ Justification: ReverseTracking with radius $D$ gives distance at most $D+\delta$
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 75 Lean lines. Planned dependencies are [ForwardTracking](GE-X-morse-ForwardTracking.md), [ReverseTracking](GE-X-morse-ReverseTracking.md).
+The library provider `GrassmannianYangyang.Hyperbolic.Provider.continuousMorseTracking` invokes [ForwardTracking](GE-X-morse-ForwardTracking.md) and [ReverseTracking](GE-X-morse-ReverseTracking.md). It takes the forward radius at the exact parameter before applying the reverse estimate.
 
 ## Open issues
 
-- [note] The statement is frozen and the provider proof remains open.
+- [note] The provider sketch compiles. The reverse theorem is proved and the forward theorem remains open.
 
 ## Review log
 
