@@ -13,6 +13,16 @@ unchanged (only `by sorry` replaced). Stop a node and tell the relay if it needs
 - GE-X-morseTracking STOPPED (msg_83f3f2b38bcb: constant 92 needs AFP Morse_Gromov ~3400 + Bonk-Schramm ~1300 lines; told
   the relay msg_5d733e3e422d). Lead 8 closing out 2 report workers (run_c9495ae697d9), then release it (standing rule).
 - Lead 9 = agy neon high, ctx_1e7e60d0373b, on GE-X-liouville (c748003fe). morseIndex after liouville.
+- PARALLEL PHASE (msg_0d0e4b35b5f7, msg_7a64dcc70747): max_leads 8 (raise to 12 reverted, 06d7a84e6). Active leads:
+  9 liouville ctx_1e7e60d0373b agy; 10 Morse subtree plan/reviews ctx_ba3e352a9d6f codex; 11 morseIndex ctx_fe87f7b06b1b agy;
+  12 FourPoint ctx_da996607304f codex; 13 TriangleSide ctx_47fb5ead893f agy; 14 ThickProjection ctx_e80d35c03292 codex;
+  15 ReverseTracking ctx_14531c0a203d agy; 16 ReplacementMesh ctx_570ece379b9a codex (ef71c63b9).
+  Waiting frozen leaves for free slots: ReplacementUpper, ReplacementLower, TightMetric, TightRetraction, TightGeodesic,
+  TightFourPoint. Launch: task text = leaf header + $TMPDIR/common.txt (load guard: wait while pgrep -x lean >= 3), no
+  --pool-index (rotation), --keep-open --worktree current --generate-brief; commit briefs + events.
+- Math orchestrator ctx_1a7e69e3ec16 (codex astra medium, msg_f6033d519653), scope the three subtrees only.
+- Freezes so far: 19 Morse children (2dcdf0294 6e39f1b53 48987f7f9 ede21867f ab267020d). Recipe: shasum report, diff since
+  reviewed commit = review lines only, commit report+nodes, --record-lean + --set-status statement-frozen, commit nodes.
 - Lead 8 released and recorded ended (bce6e11a8). msg_3ce2db980d24 reopened morseTracking with constant 92 (AFP
   Morse_Gromov_Theorem, ~5000 lines): Lead 10 = codex sol high, ctx_ba3e352a9d6f (f868ae6a0), plans child nodes. Report
   to the relay when the subtree plan is frozen (node count, expected size) and when morseTracking is accepted.
