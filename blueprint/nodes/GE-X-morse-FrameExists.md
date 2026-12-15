@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-FrameExists
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, local proofs through Rec (1268–1539)"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Frame]
-proof_inputs: []
+proof_inputs: [GE-X-morse-TriangleSide, GE-X-morse-SegmentGeometry, GE-X-morse-ProjectionFirstCrossing, GE-X-morse-ProjectionBounds, GE-X-morse-QuasiconvexThickening, GE-X-morse-SegmentBetween, GE-X-morse-SegmentMap, GE-X-morse-Projection, GE-X-morse-Quasiconvex]
 owner: unassigned
 interface_version: 1
 difficulty: hard
@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.existsMorseFrame
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.FrameExists
 lean_fingerprint: n1:000000003b55924d
+provider_target: GrassmannianYangyang.Hyperbolic.Provider.existsMorseFrame
+provider_module: GrassmannianYangyang.Library.Hyperbolic.FrameExists
+layer: library
 ---
 
 # GE-X-morse-FrameExists: Existence of a connector for large Gromov products
@@ -60,11 +63,11 @@ Expanding the product gives $(f(s),p(s))_{f(z)}\ge\alpha_s-2\delta\ge P-18\eta-2
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 350 Lean lines. Planned dependencies are [Frame](GE-X-morse-Frame.md), [TriangleSide](GE-X-morse-TriangleSide.md), [SegmentGeometry](GE-X-morse-SegmentGeometry.md), [ProjectionFirstCrossing](GE-X-morse-ProjectionFirstCrossing.md), [ProjectionBounds](GE-X-morse-ProjectionBounds.md), [Geodesic](GE-X-morse-Geodesic.md), [QuasiconvexThickening](GE-X-morse-QuasiconvexThickening.md).
+The provider `GrassmannianYangyang.Hyperbolic.Provider.existsMorseFrame` applies [ProjectionFirstCrossing](GE-X-morse-ProjectionFirstCrossing.md) on the left interval and on the reflection of the right interval. It negates the reflected crossing parameter and compares pairs of projections to obtain the two bounds required by [Frame](GE-X-morse-Frame.md).
 
 ## Open issues
 
-- [note] The statement is frozen and the provider proof remains open.
+- [note] The provider uses the original frozen statement.
 
 ## Review log
 
