@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.replacementLower
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ReplacementLower
 lean_fingerprint: n1:00000000a0616828
+provider_target: GrassmannianYangyang.Library.Hyperbolic.replacementLower
+provider_module: GrassmannianYangyang.Library.Hyperbolic.ReplacementLower
+layer: library
 ---
 
 # GE-X-morse-ReplacementLower: Lower quasi-geodesic bound for the interpolant
@@ -64,7 +67,7 @@ Justification: The two chosen knots satisfy $A\le B$ and belong to $[a,b]$. The 
 
 ## Lean correspondence
 
-The frozen declaration is in the GrassmannianYangyang.Hyperbolic namespace. The library provider will use the [Quasi](GE-X-morse-Quasi.md) definition. The mesh, knot agreement, and Lipschitz control enter through the frozen hypotheses. Closed-cell coverage follows directly from the indexed mesh.
+The library provider `GrassmannianYangyang.Library.Hyperbolic.replacementLower` uses the frozen [Quasi](GE-X-morse-Quasi.md) definition. Its private mesh helpers apply `Fin.monotone_iff_le_succ` to the bounded mesh and use induction for closed-cell coverage. The ordered case handles the same and adjacent cells directly. For separated cells, `LipschitzOnWith.dist_le_mul` and `Real.coe_toNNReal` convert the full-interval Lipschitz hypothesis into the distance bound used in the two signed endpoint estimates. Knot agreement and the lower half of the quasi-geodesic predicate then supply the comparison between the selected knots.
 
 ## Open issues
 
