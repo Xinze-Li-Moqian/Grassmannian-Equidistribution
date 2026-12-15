@@ -1,3 +1,46 @@
+# Coordinator handoff, 2026-12-15 03:55 UTC
+
+This entry supersedes earlier routing and staffing notes. The paper Run is
+`run:run_cef001381d97`. The current coordinator is Codex session
+`cf26097e-cffd-4fba-9dc3-efae00c5ea90`. Use the Run directly for requests
+and review copies. Replies to earlier coordinator message IDs can wake a retired chat.
+The owner relay is `run:run_ab2819a145ec`, now Gemini session
+`956d75f6-3671-49e0-a227-2052bdbb4274` (msg_2cfa01400890).
+
+Keep all work local on `formalize-thm11`. Keep the eight-lead ceiling, one node per lead,
+the shared three-process Lean limit and the three external targets in `formalization.json`.
+Intake is off. The watcher recovered at 03:40 UTC. The next CRC milestone waits for all
+three acceptances. Report the audited count and actual remaining assumptions of GE-T1.1 and
+GE-C1.2 to the current relay. The latest scoped importer check lists 15 for each.
+
+- GE-X-liouville was accepted unconditionally at `07c12d9a6`. GE-X-morseIndex was
+  reclassified and linked at `09b3d0ff8`. Integration passed at `7016b06e3` with 24
+  importers checked. Independent review ctx_2cfb03638fc2 passed and MorseIndex was
+  accepted unconditionally at 344e70b5c. Only GE-X-morseTracking remains open of the three.
+- All 40 Morse children have frozen statements. Lead 10 (ctx_92c4adedebae) owns
+  GE-X-morseTracking. Its detached sketch at 081e9b929 keeps the constant 92 and the
+  external stub. SameDeltaExtension was sketched at 1d4a38ac4, linked at 973310130
+  and passed scoped integration at 42e5f2c44. Lead 10 launched independent acceptance.
+  GeodesicTracking (sketched at 6b9c5c8543) uses ContinuousTracking (sketched at
+  026e57d0f7, waiting for ForwardTracking) and ContinuousReplacement. Lead 10 is
+  checking a provider type mismatch in the latter before linking. Do not alter the frozen
+  statement. Expansion reviews were published at 22e894e0c and 9a4567ab7.
+- Eleven children are accepted through ReplacementLower (4d6cd6c1c) and TightRetraction
+  (3572fafe7f). Leads 18 and 20 confirmed their workers were released. Lead 21 holds
+  ThinPolygons (ctx_f255d33a0ddc), Lead 22 ProjectionBounds (ctx_4187143ee490) and
+  Lead 11 NearCase (ctx_c34053eb97f9). Lead 10 supplied a NearCase expansion at 4345f27b2.
+  Claims for follow-ups use the preceding dispatches of the same leads.
+- Lead 17 holds TightGeodesic (ctx_81d7baf233da, linked cfda0d3f8, candidate 92be8a1d8).
+  Lead 19 holds TightFourPoint (ctx_82b6332ee672, linked 62d76f1bb, candidate 8edf3c876).
+  Both launched independent acceptance. Each scoped manifest is under
+  campaign/reviews/literature-integration-GE-X-morse-<suffix>.json.
+- Watcher milestone-20261215T0339Z-34784d9b stopped at preflight before building or
+  auditing. Evidence and the list of 42 stale TauCeti targets are in 42f7b2c11.
+  The relay routed CRC maintenance to ctx_32bc2cab0d8b (msg_cb8fd70e8b64).
+  Await verification of all 538 frozen upstream targets. The audited count remains 128.
+- The handoff was confirmed with the owner relay. Keep the original provider session
+  read-only and use the paper Run for future coordination.
+
 # RESTART FOR THREE STUBS (2026-12-14 21:15 EST, msg_caaaec390b38; supersedes the stop note below)
 Prove only GE-X-morseTracking, GE-X-liouville, GE-X-morseIndex. One lead per node, one node at a time; frozen statements
 unchanged (only `by sorry` replaced). Stop a node and tell the relay if it needs a statement change or a much larger proof.
@@ -27,7 +70,7 @@ unchanged (only `by sorry` replaced). Stop a node and tell the relay if it needs
   ctx_5111f8ccdecb. Waiting leaves: TightGeodesic, TightFourPoint (+ wave-3 nodes once their inputs are proved).
   Link helper: scratchpad/linknode.sh NODE FrozenRelPath ProviderModule "term" (links, gates, commits, integration).
 - 03:35 UTC: all 40 Morse children frozen (5729f1337); root detached sketch OK (081e9b929); plan-frozen report sent to the relay
-  (send to orca_session_id:3af1d6d0-…, since reply ids may be refused after run-use). Accepted Morse: FourPoint, ReplacementMesh,
+  (current address above). Accepted Morse: FourPoint, ReplacementMesh,
   ThickProjection, TriangleSide, ReverseTracking. Formalized awaiting acceptance: ReplacementUpper (L17, cand c71d5c854),
   TightMetric (L19, cand 7391691b2). GE-X-morseIndex reclassified+formalized 09b3d0ff8, integration 7016b06e3; Lead 11 to
   launch Codex acceptance. Active leads: 10 (live dispatch ctx_92c4adedebae; worker ctx_d0828b0932de on SameDeltaExtension),
@@ -179,7 +222,7 @@ Released this session (owner msg_95250f3389a7): ctx_a761265e06d1, ctx_acd153d0d9
   GE-S4-hyp sketched; GE-S3-selectJets created (ab5e5c192) and frozen; density sketches incl. GE-P3.5 (5b6a38128).
 
 ## 22:55 EST state (supersedes conflicting lines above)
-- Owner relay is now `--to orca_session_id:3af1d6d0-eec2-4a7e-9364-0dde4ed05a9d --type handoff` (never the client question box).
+- See the current owner relay at the top of this checkpoint.
 - Owner decisions since 21:32:
   - msg_40e36cc75485 replaces msg_79fae0527d77 and msg_ce47acdba56c: importing the original Paper.Section* is allowed again
     and Section-import removal work stops. Keep committed, verified rewrites; return half-done frozen rewrites to their last

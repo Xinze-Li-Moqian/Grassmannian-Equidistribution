@@ -1,5 +1,94 @@
 {
  "about": "Claims ledger: who works on which node. Claim before working (campaign_ops.py claim take); a claim ends on completion, release or close.",
- "updated": "2026-12-15T02:01:30+00:00",
- "claims": []
+ "updated": "2026-12-15T03:55:38+00:00",
+ "claims": [
+  {
+   "node": "GE-X-morse-ContinuousReplacement",
+   "claimant": "Lead 10 ContinuousReplacement provider proof",
+   "role": "worker_hard",
+   "package": "literature",
+   "dispatch": "ctx_c048617ba93b",
+   "session": "",
+   "since": "2026-12-15T03:47:58+00:00",
+   "by": "structworker_19c94b22-0f50-48d9-8f98-012149ace9f7",
+   "note": "claimed at launch"
+  },
+  {
+   "node": "GE-X-morse-NearCase",
+   "claimant": "Lead 11",
+   "role": "lead",
+   "package": "literature",
+   "dispatch": "ctx_edc0242cca7e",
+   "session": "",
+   "since": "2026-12-15T03:48:41+00:00",
+   "by": "orca_session_id:cf26097e-cffd-4fba-9dc3-efae00c5ea90",
+   "note": "Single next node following unconditional acceptance."
+  },
+  {
+   "node": "GE-X-morse-ThinPolygons",
+   "claimant": "Lead 21",
+   "role": "lead",
+   "package": "literature",
+   "dispatch": "ctx_2e6c5c14b7e6",
+   "session": "",
+   "since": "2026-12-15T03:48:38+00:00",
+   "by": "orca_session_id:cf26097e-cffd-4fba-9dc3-efae00c5ea90",
+   "note": "Single next node following unconditional acceptance."
+  },
+  {
+   "node": "GE-X-morseTracking",
+   "claimant": "Lead 10",
+   "role": "lead",
+   "package": "",
+   "dispatch": "ctx_ba3e352a9d6f",
+   "session": "",
+   "since": "2026-12-15T02:24:33+00:00",
+   "by": "orca_session_id:7e1fa106-a93b-435d-89b2-e432f9f475fb",
+   "note": "claimed at launch"
+  },
+  {
+   "node": "GE-X-morseTracking",
+   "claimant": "Lead 10 Tight-span vs AFP extension contracts",
+   "role": "worker_hard",
+   "package": "literature",
+   "dispatch": "ctx_7812d4791852",
+   "session": "",
+   "since": "2026-12-15T02:25:46+00:00",
+   "by": "structworker_19c94b22-0f50-48d9-8f98-012149ace9f7",
+   "note": "claimed at launch"
+  },
+  {
+   "node": "GE-X-morseTracking",
+   "claimant": "Lead 10 Continuous replacement dependency contracts",
+   "role": "worker_routine",
+   "package": "literature",
+   "dispatch": "ctx_763791fafc71",
+   "session": "",
+   "since": "2026-12-15T02:25:54+00:00",
+   "by": "structworker_19c94b22-0f50-48d9-8f98-012149ace9f7",
+   "note": "claimed at launch"
+  },
+  {
+   "node": "GE-X-morseTracking",
+   "claimant": "Lead 10 Pinned potential and exponential bounds",
+   "role": "worker_hard",
+   "package": "literature",
+   "dispatch": "ctx_6660e0d8ba16",
+   "session": "",
+   "since": "2026-12-15T03:03:51+00:00",
+   "by": "structworker_19c94b22-0f50-48d9-8f98-012149ace9f7",
+   "note": "claimed at launch"
+  },
+  {
+   "node": "GE-X-morseTracking",
+   "claimant": "Lead 10 Dyadic chain and partition API",
+   "role": "worker_routine",
+   "package": "literature",
+   "dispatch": "ctx_8c3b819076e6",
+   "session": "",
+   "since": "2026-12-15T03:04:11+00:00",
+   "by": "structworker_19c94b22-0f50-48d9-8f98-012149ace9f7",
+   "note": "claimed at launch"
+  }
+ ]
 }
