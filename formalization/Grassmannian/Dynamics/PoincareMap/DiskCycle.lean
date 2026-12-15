@@ -4,7 +4,7 @@ public import Grassmannian.Dynamics.Hyperbolicity.GenericJets
 public import Grassmannian.Dynamics.Hyperbolicity.HasMultiplier
 public import Grassmannian.Geometry.Riemannian.SmoothMetric
 public import Grassmannian.Geometry.UnitTangentBundle.Surface
-import Grassmannian.Dynamics.Flow.HittingCycle
+import Grassmannian.Dynamics.Flow.ReturnGerm
 import Grassmannian.Dynamics.Iteration.AreaDerivative
 
 @[expose] public noncomputable section

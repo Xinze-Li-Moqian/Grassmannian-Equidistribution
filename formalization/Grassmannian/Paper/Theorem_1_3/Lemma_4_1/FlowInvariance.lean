@@ -1,5 +1,6 @@
 module
 
+public import Grassmannian.Analysis.Fourier.Differentiation
 public import Grassmannian.Analysis.Fourier.VerticalModes
 public import Grassmannian.Analysis.Microlocal.AnalyticWaveFront
 public import Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Density
@@ -833,6 +834,25 @@ theorem solvesAnalyticTransport_scalarDist (u : (SM → ℂ) → ℂ) (hdist : I
     rw [chartDist_apply, hflow_eq]
     exact hWFI G hG_sm
 
+end ChartAndFlow
+
+section ChartAndFlow
+
+variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
+  [Fact (finrank ℝ B = 2)] {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M]
+
+local notation "IB" => 𝓘(ℝ, B)
+local notation "E" => WithLp 2 (B × ℝ)
+local notation "L" => ContinuousLinearEquiv.symm (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ)
+local notation "SM" => Grassmannian.UnitTangent 𝓘(ℝ, B) M
+local notation "Φ" => Grassmannian.UnitTangent.flow 𝓘(ℝ, B) M
+
+variable [RiemannianBundle (fun x : M ↦ TangentSpace 𝓘(ℝ, B) x)]
+  [IsContMDiffRiemannianBundle 𝓘(ℝ, B) ∞ B (fun x : M ↦ TangentSpace 𝓘(ℝ, B) x)]
+
+variable (o : TauCeti.Manifold.Orientation 𝓘(ℝ, B) M (Fin 2))
+
 omit [Fact (finrank ℝ B = 2)] in
 /-- Precomposing a `SmoothTest o` with `Φ t` yields a `SmoothTest o`. -/
 theorem smoothTest_comp_flow {f : SM → ℂ} (hf : SmoothTest o f) (t : ℝ) :
@@ -854,50 +874,6 @@ theorem smoothTest_comp_flow {f : SM → ℂ} (hf : SmoothTest o f) (t : ℝ) :
   filter_upwards [hcont.preimage_mem_nhds (d.open_source.mem_nhds hmem_t)]
     with w hw
   simp only [Function.comp_apply, (d.chart L).left_inv hw]
-
-omit [Fact (finrank ℝ B = 2)] in
-/-- `flowDerivative` of a `SmoothTest o` is a `SmoothTest o`. -/
-theorem smoothTest_flowDerivative {f : SM → ℂ} (hf : SmoothTest o f) :
-    SmoothTest o (flowDerivative f) := by
-  intro z
-  let c := AngularFrame.atPoint o z
-  have hz : z ∈ c.source := AngularFrame.mem_atPoint o z
-  apply SmoothAtDirection.of_chart (c := toSmoothFrame c) hz
-  have hf_cd : ContDiffAt ℝ ∞ (f ∘ (c.chart L).symm) (c.chart L z) :=
-    hf z (toSmoothFrame c) hz
-  have hX_cd : ContDiffAt ℝ ∞ (c.X L) (c.chart L z) :=
-    ((c.analytic_XH L (c.read_mem L hz)).1.contDiffAt).of_le le_top
-  have hclm : ContDiffAt ℝ ∞
-      (fun w : E ↦ fderiv ℝ (f ∘ (c.chart L).symm) w (c.X L w)) (c.chart L z) :=
-    (hf_cd.fderiv_right (m := ∞) (by simp)).clm_apply hX_cd
-  refine hclm.congr_of_eventuallyEq ?_
-  filter_upwards [(c.open_target L).mem_nhds (c.read_mem L hz)] with w hw
-  have hmem : (c.chart L).symm w ∈ c.source := (c.chart L).map_target hw
-  have hmem0 : Φ 0 ((c.chart L).symm w) ∈ c.source := by rw [Flow.map_zero_apply]; exact hmem
-  have hval0 : c.chart L (Φ 0 ((c.chart L).symm w)) = w := by
-    rw [Flow.map_zero_apply, (c.chart L).right_inv hw]
-  have horb : HasDerivAt (fun t ↦ c.chart L (Φ t ((c.chart L).symm w)))
-      (c.X L w) 0 := by
-    have h0 := c.hasDerivAt_orbit L (t := 0) (z := (c.chart L).symm w) hmem0
-    rw [hval0] at h0
-    exact h0
-  have hf_w : DifferentiableAt ℝ (f ∘ (c.chart L).symm) w := by
-    have h1 := hf ((c.chart L).symm w) (toSmoothFrame c) hmem
-    rw [toSmoothFrame_chart, (c.chart L).right_inv hw] at h1
-    exact h1.differentiableAt (by simp)
-  have hchain : HasDerivAt (fun t ↦ (f ∘ (c.chart L).symm) (c.chart L (Φ t ((c.chart L).symm w))))
-      (fderiv ℝ (f ∘ (c.chart L).symm) w (c.X L w)) 0 := by
-    have hf_w' : HasFDerivAt (f ∘ (c.chart L).symm) (fderiv ℝ (f ∘ (c.chart L).symm) w)
-        (c.chart L (Φ 0 ((c.chart L).symm w))) := by
-      rw [hval0]; exact hf_w.hasFDerivAt
-    exact hf_w'.comp_hasDerivAt 0 horb
-  have hev : (fun t ↦ f (Φ t ((c.chart L).symm w))) =ᶠ[𝓝 0]
-      (fun t ↦ (f ∘ (c.chart L).symm) (c.chart L (Φ t ((c.chart L).symm w)))) := by
-    have hcont : Continuous (fun t ↦ Φ t ((c.chart L).symm w)) :=
-      (Φ).continuous continuous_id continuous_const
-    filter_upwards [hcont.continuousAt.preimage_mem_nhds (c.open_source.mem_nhds hmem0)] with t ht
-    simp only [Function.comp_apply, (c.chart L).left_inv ht]
-  exact (hchain.congr_of_eventuallyEq hev).deriv
 
 omit [Fact (finrank ℝ B = 2)] in
 /-- Flow difference quotients `(g (Φ (h n) z) - g z) / h n - flowDerivative g z` form a
@@ -971,7 +947,7 @@ private theorem testNull_flow_diff_quotient {g : SM → ℂ} (hg : SmoothTest o 
     · simp only [h0, ↓reduceIte]
       convert ((smoothTest_const (h n : ℂ)⁻¹).mul
         ((smoothTest_comp_flow o hg (h n)).add ((smoothTest_const (-1)).mul hg))).add
-          ((smoothTest_const (-1)).mul (smoothTest_flowDerivative o hg)) using 1
+          ((smoothTest_const (-1)).mul (hg.flowDerivative)) using 1
       ext z; ring
   · rw [Metric.tendstoUniformly_iff]
     intro ε hε
@@ -979,8 +955,7 @@ private theorem testNull_flow_diff_quotient {g : SM → ℂ} (hg : SmoothTest o 
     have hcov : ∀ z : SM, ∃ (c : AngularFrame o ∞) (K : Set E),
         IsCompact K ∧ K ⊆ c.target L ∧ (c.chart L).symm '' K ∈ 𝓝 z := by
       intro z
-      let c := toSmoothFrame (AngularFrame.atPoint o z)
-      have hz : z ∈ c.source := AngularFrame.mem_atPoint o z
+      obtain ⟨c, hz, -⟩ := AngularFrame.exists_centered_of_order (n := ∞) o z
       obtain ⟨r, hr, hball⟩ :=
         Metric.mem_nhds_iff.mp ((c.open_target L).mem_nhds (c.read_mem L hz))
       refine ⟨c, closedBall (c.chart L z) (r / 2), isCompact_closedBall _ _,
@@ -1030,14 +1005,33 @@ theorem global_flow_invariance (u : (SM → ℂ) → ℂ) (hdist : IsDistributio
     rw [hψ_eq, hdist.1 _ _
       ((smoothTest_const _).mul
         ((smoothTest_comp_flow o hg (h n)).add ((smoothTest_const (-1)).mul hg)))
-      ((smoothTest_const (-1)).mul (smoothTest_flowDerivative o hg)),
+      ((smoothTest_const (-1)).mul (hg.flowDerivative)),
       hdist.2.1 _ _ ((smoothTest_comp_flow o hg (h n)).add ((smoothTest_const (-1)).mul hg)),
       hdist.1 _ _ (smoothTest_comp_flow o hg (h n)) ((smoothTest_const (-1)).mul hg),
-      hdist.2.1 (-1) _ hg, hdist.2.1 (-1) _ (smoothTest_flowDerivative o hg),
+      hdist.2.1 (-1) _ hg, hdist.2.1 (-1) _ (hg.flowDerivative),
       hWFI g hg, hF_shift (h n), hFs]
     simp only [Complex.real_smul, Complex.ofReal_inv]
     ring
   exact (hdist.2.2 ψ hψ_null).congr' (hval.mono fun _ h ↦ h.symm)
+
+end ChartAndFlow
+
+section ChartAndFlow
+
+variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
+  [Fact (finrank ℝ B = 2)] {M : Type*} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold 𝓘(ℝ, B) ω M] [CompactSpace M] [T2Space M]
+
+local notation "IB" => 𝓘(ℝ, B)
+local notation "E" => WithLp 2 (B × ℝ)
+local notation "L" => ContinuousLinearEquiv.symm (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ)
+local notation "SM" => Grassmannian.UnitTangent 𝓘(ℝ, B) M
+local notation "Φ" => Grassmannian.UnitTangent.flow 𝓘(ℝ, B) M
+
+variable [RiemannianBundle (fun x : M ↦ TangentSpace 𝓘(ℝ, B) x)]
+  [IsContMDiffRiemannianBundle 𝓘(ℝ, B) ω B (fun x : M ↦ TangentSpace 𝓘(ℝ, B) x)]
+
+variable (o : TauCeti.Manifold.Orientation 𝓘(ℝ, B) M (Fin 2))
 
 /-- Analyticity and Liouville-Jacobian preservation along the orbit motion family `(C 0, C r)`. -/
 private theorem orbit_motions_analytic_and_jacobian (z : SM) :

@@ -1,6 +1,7 @@
 module
 
-public import Grassmannian.Geometry.Surface.FourierPhase
+public import Grassmannian.Geometry.Surface.Jacobian
+public import Grassmannian.Analysis.Fourier.Angles.LocalExpansion
 public import Grassmannian.Geometry.Surface.CircleAction
 public import Grassmannian.Analysis.Fourier.Abel
 

@@ -5,14 +5,13 @@ public import Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws
 public import Grassmannian.Geometry.Riemannian.SmoothMetric
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticModel
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticApproximation
-import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SupportedMark
+import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SelectPrimeMark
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.NearbyHyperbolic
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.GenericKupkaSmale
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.OrientedMark
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.OpenMarked
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.DescendUniqueness
 import Grassmannian.Paper.Preliminaries.ClosedNoConjugate
-import Grassmannian.Paper.Theorem_1_3.Lemma_3_1.AnalyticSupport
 import Grassmannian.Paper.Preliminaries.ConjugatePoints
 import Grassmannian.Geometry.Jacobi.Index
 import Grassmannian.MeasureTheory.Probability.ChangeAtlas
@@ -61,16 +60,10 @@ private theorem densityOnModel [IsManifold IB ω M] (n : ℕ)
     (_root_.Grassmannian.Surfaces.closedNoConjugate (B := B) (M := M)).isOpen_compl
   let W := Subtype.val '' U
   have hW := hconj.isOpenMap_subtypeVal U hU
-  -- For support inclusion only the first metric needs to be analytic. Compactness transfers
-  -- a support hit to an open set where both generic conditions can be imposed.
-  have hd := analyticMetricDensity n ι hι
-  obtain ⟨k₀,hk₀,ha₀⟩ := hd.inter_open_nonempty W hW (hne.image _)
-  obtain ⟨z,hz⟩ := not_forall.mp (show ¬ NoConjugatePoints k₀ from by
-    obtain ⟨w,_,rfl⟩ := hk₀
-    exact w.property)
-  obtain ⟨g, hg, hj, ht, a, b, hb, hsupport, hneg⟩ :=
-    selectSupportedMark W hW k₀ hk₀ z (not_not.mp hz)
-      (fun μ hμ ↦ analyticSupportInclusion k₀ ha₀ μ hμ (not_not.mp hz))
+  -- Smooth support gives a marked orbit at the generic metric itself.
+  obtain ⟨w, hw⟩ := hne
+  obtain ⟨g, hg, _, hj, ht, a, b, _, hb, hsupport, hneg, _⟩ :=
+    selectPrimeMark W hW ⟨w.val, ⟨w, hw, rfl⟩, w.property⟩
   obtain ⟨c, _, hhyper, htest⟩ :=
     _root_.Grassmannian.Surfaces.nearbyHyperbolic g hj a b hb hsupport hneg univ univ_mem
   have hKS := (_root_.Grassmannian.Surfaces.genericKupkaSmale g hj ht).1
@@ -81,7 +74,8 @@ private theorem densityOnModel [IsManifold IB ω M] (n : ℕ)
     · exact .inl ⟨ho, c, hh⟩
     · exact .inr ⟨ho, d, hd⟩
   have hMarked : IsOpen (markedLocus : Set G) := _root_.Grassmannian.Surfaces.openMarked
-  -- Return to the analytic locus after the marked configuration is open.
+  -- Analyticity enters only after the marked configuration is open.
+  have hd := analyticMetricDensity n ι hι
   obtain ⟨k, hk, hak⟩ :=
     hd.inter_open_nonempty (W ∩ markedLocus) (hW.inter hMarked) ⟨g,hg,hgMarked⟩
   obtain ⟨w', hw', he⟩ := hk.1

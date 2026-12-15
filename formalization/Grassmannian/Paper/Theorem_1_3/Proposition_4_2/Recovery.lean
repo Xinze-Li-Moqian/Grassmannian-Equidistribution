@@ -10,10 +10,10 @@ public import Grassmannian.Geometry.Riemannian.AnalyticMetric
 public import Grassmannian.Geometry.Surface.AngularChart
 import Grassmannian.Paper.Preliminaries.PositiveModes
 import Grassmannian.Paper.Theorem_1_3.Lemma_4_1.FlowInvariance
-import Mathlib.Geometry.Manifold.SmoothApprox
+import Grassmannian.Paper.Preliminaries.ExtendTests
 import Mathlib.MeasureTheory.Measure.HasOuterApproxClosed
 
-/-! # Recover an admissible measure from its constant positive part -/
+/-! # Recover an admissible measure from its vanishing positive part -/
 
 @[expose] public noncomputable section
 
@@ -93,69 +93,28 @@ private theorem prob_eq_of_eq_on_smooth (μ : ProbabilityMeasure S)
   have _ : BorelSpace (Grassmannian.UnitTangent 𝓘(ℝ, B) M) := g.sphereBorel
   let _ : CompactSpace S := g.sphere_compact
   let _ : MetrizableSpace S := g.sphereMetrizable
-  apply ProbabilityMeasure.toMeasure_injective
-  apply ext_of_forall_integral_eq_of_IsFiniteMeasure
-  intro ψ
-  apply eq_of_forall_dist_le
-  intro ε hε
-  have hδ : 0 < ε / 2 := half_pos hε
-  obtain ⟨u, hu_dist, _⟩ :=
-    ψ.continuous.exists_contMDiff_approx 𝓘(ℝ, E) ⊤ continuous_const (fun _ ↦ hδ)
-  have hu_sm : ContMDiff 𝓘(ℝ, E) 𝓘(ℝ) ∞ (u : S → ℝ) := u.contMDiff.of_le (by simp)
-  have hbound (ν : ProbabilityMeasure S) :
-      dist (∫ z, ψ z ∂ν.toMeasure) (∫ z, u z ∂ν.toMeasure) ≤ ε / 2 := by
-    have h1 : Integrable (fun z ↦ ψ z) ν.toMeasure :=
-      ψ.continuous.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
-    have h2 : Integrable (fun z ↦ u z) ν.toMeasure :=
-      hu_sm.continuous.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
-    rw [dist_eq_norm, ← integral_sub h1 h2]
-    have hb : ∀ᵐ z ∂ν.toMeasure, ‖ψ z - u z‖ ≤ ε / 2 := Eventually.of_forall fun z ↦ by
-      rw [← dist_eq_norm, dist_comm]; exact (hu_dist z).le
-    simpa only [probReal_univ, mul_one] using norm_integral_le_of_norm_le_const hb
-  have htri := dist_triangle_right
-    (∫ z, ψ z ∂μ.toMeasure) (∫ z, ψ z ∂(liouville g).toMeasure) (∫ z, u z ∂μ.toMeasure)
-  have hμ := hbound μ
-  have hm := hbound (liouville g)
-  rw [← heq u hu_sm] at hm
-  linarith
+  have hlim : Tendsto (fun _ : ℕ ↦ μ) atTop (𝓝 (liouville g)) := by
+    apply ProbabilityMeasure.tendsto_iff_forall_integral_tendsto.mpr
+    intro f
+    exact extendSmoothTests (B := E) (fun _ ↦ μ) (liouville g)
+      (fun u hu ↦ by rw [← heq u hu]; exact tendsto_const_nhds) f.toContinuousMap
+  exact tendsto_nhds_unique tendsto_const_nhds hlim
 
 include ha in
-/-- Test the constant mode first, then recover the original real measure. -/
+/-- When all positive modes vanish, reality leaves only the Liouville term. -/
 theorem recoverPositivePart (μ : ProbabilityMeasure S) (h : μ ∈ admissible g)
-    (u : D) (a : ℂ) :
+    (u : D) :
     letI : R := ⟨g.toRiemannianMetric⟩
     letI : RA := ha.bundle
     (∀ f : S → ℂ, SmoothTest o f →
       Tendsto (fun n : ℕ ↦ ∑ k ∈ Finset.range n,
         ∫ z, dualMode o ((k:ℤ)+1) f z ∂μ.toMeasure) atTop (𝓝 (u f))) →
-    (∀ f : S → ℂ, SmoothTest o f → u f = a * pairing (liouville g).toMeasure f) →
-    a = 0 ∧ μ = liouville g ∧ ∀ f : S → ℂ, SmoothTest o f → u f = 0 := by
+    (∀ f : S → ℂ, SmoothTest o f → u f = 0) → μ = liouville g := by
   let _ : R := ⟨g.toRiemannianMetric⟩
   let _ : RA := ha.bundle
   let _ := AngularFrame.chartedSpace o L
   have _ := AngularFrame.isManifold o L
-  intro hu_part hu_eq
-  have hu_one : u (fun _ ↦ 1) = 0 := by
-    have hsum_zero (n : ℕ) :
-        (∑ k ∈ Finset.range n, ∫ z, dualMode o ((k : ℤ) + 1) (fun _ ↦ 1) z ∂μ.toMeasure) = 0 := by
-      refine Finset.sum_eq_zero fun k _ ↦ ?_
-      have hdm (z : S) : dualMode o ((k : ℤ) + 1) (fun _ ↦ 1) z = 0 := by
-        have hne : -((k : ℤ) + 1) ≠ 0 := by omega
-        have hm := Grassmannian.angularMoment_haar (-((k : ℤ) + 1)) hne
-        simpa only [dualMode, mul_one, Grassmannian.angularMoment, neg_neg] using hm
-      simp only [hdm, integral_zero]
-    have ht := (hu_part (fun _ ↦ 1) (smoothTest_const 1)).congr (fun n ↦ hsum_zero n)
-    exact tendsto_nhds_unique ht tendsto_const_nhds
-  have ha_zero : a = 0 := by
-    have h1 := hu_eq (fun _ ↦ 1) (smoothTest_const 1)
-    rw [hu_one] at h1
-    have hp1 : pairing (liouville g).toMeasure (fun _ ↦ 1) = 1 := by
-      simp [pairing]
-    rw [hp1, mul_one] at h1
-    exact h1.symm
-  have hu_zero : ∀ f : S → ℂ, SmoothTest o f → u f = 0 := fun f hf ↦ by
-    rw [hu_eq f hf, ha_zero, zero_mul]
-  refine ⟨ha_zero, ?_, hu_zero⟩
+  intro hu_part hu_zero
   obtain ⟨F, ⟨_, hF_series⟩, hF_real, _, _, _⟩ :=
     (Grassmannian.Surfaces.positiveModes g o).1 (pairing μ.toMeasure)
       ((Grassmannian.Surfaces.positiveModes g o).2 μ h)

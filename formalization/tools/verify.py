@@ -17,13 +17,11 @@ from tempfile import TemporaryDirectory
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parent
 STANDARD = {'propext', 'Classical.choice', 'Quot.sound'}
-RIGIDITY = {'GenericJets', 'Homoclinics', 'LiStaffa', 'SingularSupport', 'StableGraph',
-            'UniqueContinuation', 'WhitneyApproximation', 'WhitneyEmbedding'}
+RIGIDITY = {'GenericJets', 'Homoclinics', 'LiStaffa', 'StableGraph',
+            'WhitneyApproximation', 'WhitneyEmbedding'}
 SELECTION = {'Bonahon'}
 INPUTS = RIGIDITY | SELECTION
-# Smooth support remains available independently of the principal proofs.
-INDEPENDENT = {'SingularSupport', 'UniqueContinuation'}
-MAIN_INPUTS = INPUTS - INDEPENDENT
+MAIN_INPUTS = INPUTS
 INFRASTRUCTURE = {'Analysis', 'Dynamics', 'Geometry', 'MeasureTheory', 'Topology'}
 MAIN = 'Grassmannian.Paper.Main'
 EXTERNAL = 'Grassmannian.External.'
@@ -33,7 +31,7 @@ T11, T12, T13, T14 = [f'Theorem_1_{n}' for n in range(1, 5)]
 THEOREMS = {T11: 'Grassmannian.theorem11', T12: 'Grassmannian.corollary12',
             T13: 'Grassmannian.theorem13', T14: 'Grassmannian.theorem14'}
 PREREQUISITES = {T11: {T13, T14}, T12: {T11}, T13: set(), T14: set()}
-EXPECTED = {T11: MAIN_INPUTS, T12: MAIN_INPUTS, T13: RIGIDITY - INDEPENDENT, T14: SELECTION}
+EXPECTED = {T11: MAIN_INPUTS, T12: MAIN_INPUTS, T13: RIGIDITY, T14: SELECTION}
 PROOFS = {t: f'Grassmannian.Paper.{t}.Proof' for t in THEOREMS}
 DEFINITIONS = {t: f'Grassmannian.Paper.Definitions.{t}' for t in THEOREMS}
 ROOTS = list(THEOREMS.values())
@@ -272,19 +270,23 @@ def measure(path):
     result['union'] = check(closure(ids[n] for n in ROOTS), MAIN_INPUTS)
     for suffix in ('Surfaces.Dynamics.symplecticReturn', 'smooth_dualMode', 'hasSum_dualMode',
                    'hasDerivAt_markedLength', 'Fundamental.three_times', 'Surfaces.indexCriterion',
-                   'Surfaces.cumulative_fraction', 'Surfaces.torusCounterexample'):
+                   'Surfaces.cumulative_fraction'):
         root = 'Grassmannian.' + suffix
         result[root] = check(closure([ids[root]]), set())
-    for suffix in ('analyticSupportInclusion', 'nearby_support_hit', 'zeroGerm_of_crossings',
-                   'homoclinic_zero_germ', 'Measures.kleinArea_kleinProj', 'arc_unique',
+    for suffix in ('weakGap', 'scalar_of_negative', 'scalar_of_conjugate', 'Transport.oriented',
+                   'disk_arc_unique', 'extendSmoothTests', 'extendTests', 'positivePart',
+                   'analyticRigidity', 'clear', 'index_nonneg_of_wavefront', 'zeroGerm_of_crossings',
+                   'homoclinic_zero_germ', 'arc_unique',
                    'propagate_rotation_tests', 'recoverPositivePart', 'propagate'):
         root = 'Grassmannian.Surfaces.' + suffix
         result[root] = check(closure([ids[root]]), set())
-    result['Grassmannian.Surfaces.continuation'] = check(
-        closure([ids['Grassmannian.Surfaces.continuation']]), {'UniqueContinuation'})
     for suffix in ('supportInclusion', 'conjugate_fraction', 'conjugateMember'):
         root = 'Grassmannian.Surfaces.' + suffix
-        result[root] = check(closure([ids[root]]), {'SingularSupport'})
+        result[root] = check(closure([ids[root]]), set())
+    for suffix in ('weakGap', 'scalar_of_conjugate', 'supportInclusion', 'conjugateMember',
+                   'disk_arc_unique', 'propagate'):
+        name = 'Grassmannian.Surfaces.' + suffix
+        require(ids[name] in closure([ids[THEOREMS[T13]]]), f'Unused by Theorem 1.3: {name}')
     return result
 
 

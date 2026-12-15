@@ -192,6 +192,7 @@ run_cmd do
 
 
 def main():
+    global INPUTS
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('folders', nargs='+', type=Path)
     p.add_argument('--project', type=Path)
@@ -206,6 +207,10 @@ def main():
         require(a['fixedSources'] == b['fixedSources'], 'statement, input or toolchain change')
         print('Matching compiled types, target bodies, source definitions, inputs and pins.')
         return
+    # The manuscript route retires both archived auxiliary admissions.
+    # Keep historical builds reproducible with their original nine-entry audit.
+    if args.project and not (args.project/'Grassmannian/External/SingularSupport.lean').exists():
+        INPUTS = [n for n in INPUTS if not n.endswith(('SingularSupport', 'UniqueContinuation'))]
     folder, = args.folders
     result = audit(folder)
     if args.project:

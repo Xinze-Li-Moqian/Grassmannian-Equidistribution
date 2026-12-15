@@ -259,36 +259,13 @@ private theorem undoubled_part (ha : g.IsAnalytic) (μ : ProbabilityMeasure S)
 theorem positivePart (μ : ProbabilityMeasure S) (h : μ ∈ admissible g) :
     letI : R := ⟨g.toRiemannianMetric⟩
     letI : RA := ha.bundle
-    let Part := fun (μ : ProbabilityMeasure S) (u : D) ↦
-      (verticalModes g o u).1 ∧ ∀ f : S → ℂ, SmoothTest o f →
-        Tendsto (fun n : ℕ ↦ ∑ k ∈ Finset.range n,
-          ∫ z, dualMode o ((k:ℤ)+1) f z ∂μ.toMeasure) atTop (𝓝 (u f))
-    let Expansion := fun (u : D) (bound : Option ℝ) ↦
-      (verticalModes g o u).1 ∧ WeakFirstIntegral o u ∧
-      ∀ c : AngularFrame o ω, ∃ a : ℕ → M → ℂ, (∀ n : ℕ, Measurable (a n)) ∧
-        (∀ K : Set M, K ⊆ c.U → IsCompact K → ∃ C : ℝ,
-          (∀ b : ℝ, bound = some b → C ≤ b) ∧
-          ∀ᵐ x ∂(area g).toMeasure, x ∈ K → ∀ n : ℕ, ‖a n x‖ ≤ C) ∧
-        ∀ f : S → ℂ, SmoothTest o f → tsupport f ⊆ c.source →
-          Tendsto (fun n : ℕ ↦ ∑ k ∈ Finset.range n, ∫ z : S,
-            a k (baseProjection g z) *
-              Complex.exp (Complex.I * ((k + 1 : ℝ) * angleCoord L (c.chart L z))) *
-              f z ∂(liouville g).toMeasure) atTop (𝓝 (u f))
     let RegularOn := fun (u : D) (V : Set S) (f : S → ℂ) ↦
       RepresentsOn o (liouville g) u f V ∧ ∀ c : AngularFrame o ω, ∀ z : S, z ∈ V ∩ c.source →
         AnalyticAt ℝ (f ∘ (c.chart L).symm) (c.chart L z)
-    let Ω := fun c : AngularFrame o ω ↦ (⟨c.target L, c.open_target L⟩ : Opens E)
-    let lawOn := fun (c : AngularFrame o ω) (u : D) (v : 𝓓'(Ω c, ℂ)) ↦
-      ∀ φ : 𝓓(Ω c, ℂ), v.complexPairing φ = u (c.source.indicator (φ ∘ c.chart L))
-    let Pos := fun u : D ↦
-      ∀ (c : AngularFrame o ω) (v : 𝓓'(Ω c, ℂ)), lawOn c u v →
-        ∀ (z : S) (ξ : E), z ∈ c.source → (c.chart L z, ξ) ∈ analyticWaveFront v →
-          ⟪ξ, deriv (fun t ↦ c.chart L (geodesicFlow g t z)) 0⟫ = 0 ∧
-          0 < ⟪ξ,L (0,1)⟫ ∧ ∀ (t : ℝ) (d : AngularFrame o ω),
-            geodesicFlow g t z ∈ d.source →
-            0 < ⟪ξ,fderiv ℝ (fun y ↦ c.chart L (geodesicFlow g (-t) ((d.chart L).symm y)))
-              (d.chart L (geodesicFlow g t z)) (L (0,1))⟫
-    ∃ u : D, Part μ u ∧ Expansion u (some 1) ∧ Pos u ∧
+    ∃ u : D, IsDistribution o u ∧ WeakFirstIntegral o u ∧
+      (∀ f : S → ℂ, SmoothTest o f →
+        Tendsto (fun n : ℕ ↦ ∑ k ∈ Finset.range n,
+          ∫ z, dualMode o ((k:ℤ)+1) f z ∂μ.toMeasure) atTop (𝓝 (u f))) ∧
     ∀ (z : S) (b : ℝ → ℝ),
       ContDiff ℝ ∞ b → HasCompactSupport b → Grassmannian.SmoothMetric.normalIndex g z b < 0 →
       ∃ (V : Set S) (f : S → ℂ), IsOpen V ∧ z ∈ V ∧ RegularOn u V f := by
@@ -321,11 +298,8 @@ theorem positivePart (μ : ProbabilityMeasure S) (h : μ ∈ admissible g) :
     · rw [hread k z hz]
     · have hfz : f z = 0 := image_eq_zero_of_notMem_tsupport fun h ↦ hz (hs h)
       simp [hfz]
-  have hbound := _root_.Grassmannian.Surfaces.analyticBound g o ha u
-    ⟨hud, hflow, fun c ↦ by
-      obtain ⟨a, ham, hab, hconv⟩ := hcharts c
-      exact ⟨a, ham, fun _ _ _ ↦ ⟨1, by simp, ae_of_all _ fun x _ n ↦ hab n x⟩, hconv⟩⟩
-  refine ⟨u, ⟨hud, hpart⟩, ⟨hud, hflow, ?_⟩, hbound⟩
+  refine ⟨u, hud, hflow, hpart, _root_.Grassmannian.Surfaces.clear g o ha u
+    ⟨hud, hflow, ?_⟩⟩
   intro c
   obtain ⟨a, ham, hab, hconv⟩ := hcharts c
   exact ⟨a, ham, fun _ _ _ ↦ ⟨1, by simp, ae_of_all _ fun x _ n ↦ hab n x⟩, hconv⟩

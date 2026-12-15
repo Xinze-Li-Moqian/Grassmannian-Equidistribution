@@ -209,7 +209,7 @@ private theorem continuous_quotient_sq_term {a b : ℝ} {K j j' : ℝ → ℝ}
       simp [this]
     exact continuousAt_const.congr hzero.symm
 
-private theorem scalar_index_nonneg_of_ne_zero_Ioo {a b : ℝ} {K j j' : ℝ → ℝ}
+theorem scalar_index_nonneg_of_ne_zero_Ioo {a b : ℝ} {K j j' : ℝ → ℝ}
     (hK : Continuous K)
     (hj_ne : ∀ t ∈ Ioo a b, j t ≠ 0)
     (hj_deriv : ∀ t ∈ Ioo a b, HasDerivAt j (j' t) t)
