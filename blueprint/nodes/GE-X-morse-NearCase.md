@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.morseNearCase
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.NearCase
 lean_fingerprint: n1:0000000067639bc9
+provider_target: GrassmannianYangyang.Library.Hyperbolic.morseNearCase
+provider_module: GrassmannianYangyang.Library.Hyperbolic.NearCase
+layer: library
 ---
 
 # GE-X-morse-NearCase: Potential bound when both outer intervals approach the connector
@@ -46,17 +49,17 @@ Justification: Write $h=d(f(s),f(t))$. Each projection realizes the infimum dist
 
 ### Step 2: Apply the quasi-geodesic bounds and the frame comparison
 
-Justification: The frame puts $s\le z\le t$ and all three parameters in $[u,v]$. The lower estimate between $s,t$ gives $t-s\le\lambda(h+C)$, and the two upper estimates from $z$ give $d(f(s),f(z))+d(f(z),f(t))\le\lambda(t-s)+2C$. Thus twice the product at the replacement pair is at most $(\lambda^2-1)h+\lambda^2 C+2C$. Since $\lambda\ge1$, substitute the upper bound from Step 1. The frame adds at most $44\eta$ to twice the product. The resulting bound is
+Justification: Writing $\lambda=L$, the frame puts $s\le z\le t$ and all three parameters in $[u,v]$. The lower estimate between $s,t$ gives $t-s\le\lambda(h+C)$, and the two upper estimates from $z$ give $d(f(s),f(z))+d(f(z),f(t))\le\lambda(t-s)+2C$. Thus twice the product at the replacement pair is at most $(\lambda^2-1)h+\lambda^2 C+2C$. Since $\lambda\ge1$, substitute the upper bound from Step 1. The frame adds at most $44\eta$ to twice the product. The resulting bound is
 $130\lambda^2\eta-86\eta+9\lambda^2C-6C\le2(\lambda^2(83\eta+11C/2)-2\eta)$.
-The comparison holds from $C\ge0$ and $\eta>0$. Since the span $v-u$ is nonnegative, the exponential correction in the potential is nonnegative, which proves the claim. [AFP Morse_Gromov_Theorem.thy, the shallow case of Morse_Gromov_theorem_aux1](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L1544).
+The comparison holds from $C\ge0$ and $\eta>0$. Since the span $v-u$ is nonnegative, $\eta>0$, $\lambda\ge1$, and $\log 2>0$, the exponential correction in the potential is nonnegative, which proves the claim. [AFP Morse_Gromov_Theorem.thy, the shallow case of Morse_Gromov_theorem_aux1](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L1544).
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 125 Lean lines. Planned dependencies are [Frame](GE-X-morse-Frame.md), [Quasi](GE-X-morse-Quasi.md), [Potential](GE-X-morse-Potential.md).
+The library provider `GrassmannianYangyang.Library.Hyperbolic.morseNearCase` in module `GrassmannianYangyang.Library.Hyperbolic.NearCase` proves the frozen statement `GrassmannianYangyang.Hyperbolic.morseNearCase` from the statement inputs [Frame](GE-X-morse-Frame.md) (`GrassmannianYangyang.Hyperbolic.MorseFrame`), [Quasi](GE-X-morse-Quasi.md) (`GrassmannianYangyang.Hyperbolic.QuasiGeodesicOn`), and [Potential](GE-X-morse-Potential.md) (`GrassmannianYangyang.Hyperbolic.morsePotential`); unfolding `GrassmannianYangyang.Hyperbolic.MorseFrame` also references its constituent frozen definitions [Projection](GE-X-morse-Projection.md) (`GrassmannianYangyang.Hyperbolic.IsProjection`) and [SegmentBetween](GE-X-morse-SegmentBetween.md) (`GrassmannianYangyang.Hyperbolic.SegmentBetween`), which are the required proof inputs. A private triangle-inequality helper implements Step 1 from `GrassmannianYangyang.Hyperbolic.IsProjection`, `Metric.infDist`, and `dist_triangle`; a private quasi-geodesic helper implements the replacement-pair estimate of Step 2 via `Metric.gromovProduct_eq`; and a private potential helper establishes nonnegativity of the exponential correction via `Real.log_pos` and `Real.exp_le_one_iff`. The frozen theorem links to the provider via `GrassmannianYangyang.Library.Hyperbolic.morseNearCase`. Provenance: Sébastien Gouëzel's AFP entry Morse_Gromov_Theorem (Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, case 2.1, lines 1544–1612) and Gouëzel–Shchur, arXiv:1810.04579.
 
 ## Open issues
 
-- [note] The statement is frozen and the provider proof remains open.
+- [rewritten] The AFP proof (Morse_Gromov_Theorem.thy, case 2.1, lines 1544–1612) splits on whether the shallow image distance is at most $12\eta$. Retaining the $-d(f(s),f(t))$ term from the Gromov product gives the nonnegative coefficient $\lambda^2-1$ on $d(f(s),f(t))$ and yields the same potential bound directly without a case split.
 
 ## Review log
 
