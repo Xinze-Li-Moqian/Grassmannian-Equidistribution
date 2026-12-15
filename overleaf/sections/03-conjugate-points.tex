@@ -1,105 +1,147 @@
 \section{Conjugate points and the support of invariant measures}\label{sec:conjugate}
 
-Suppose $g\in\mathcal C$ and $(\gamma_j)$ is base-equidistributed.
-Does some $\gamma_j$ have conjugate points? By Lemma~\ref{lem:upgrade},
-every cluster point of the symmetrized averages $\mu_N$ belongs to
-$\mathcal P_g$. We first determine which vectors must lie in the
-support of every member of $\mathcal P_g$.
-
-Write $\gamma_{x,v}(t)=\pi(\geoflow{g}{t}(x,v))$.
-Along a complete unit-speed geodesic $\gamma$, use a parallel
-unit normal over $\mathbb R$ and write $K_g$ for Gaussian curvature.
-The normal index form is
-\begin{equation}\label{eq:index}
- I_\gamma(b,b)=\int_{\mathbb R}
- \bigl((b')^2-K_g(\gamma(t))b^2\bigr)\,\dd t,
- \qquad b\in C_c^\infty(\mathbb R).
-\end{equation}
-A compactly supported index variation $b$ is negative if
-$I_\gamma(b,b)<0$.
-
-By Lemma~\ref{lem:index-criterion}, such a variation exists
-precisely when $\gamma$ has conjugate points. The test is taken on
-the parameter line even if $\gamma$ is closed.
-
-A gap in the angular support gives a sign condition through
-the radial formula of Lemma~\ref{lem:herglotz}. The geometric
-obstruction is a positive Jacobi solution along the whole orbit
-(Lemmas~\ref{lem:positive-jacobi} and~\ref{lem:jacobi-transport}).
-We use the distributional conventions of Appendix~\ref{sec:fourier}
-on an oriented surface and the lift of Lemma~\ref{lem:orientation-lift}
-otherwise.
+For $\mu\in\mathcal P_g$, we use the positive Fourier modes of $\mu$
+to construct a weak solution of the Jacobi equation along the flow.
+The radial Herglotz formula gives a positive lower bound almost
+everywhere off $\supp\mu$. The three times of Lemma~\ref{lem:three-times}
+allow us to test this bound on an open set of initial vectors.
 
 \begin{lemma}\label{lem:support}
-For every $g\in\Met^\infty(M)$ and every $\mu\in\mathcal P_g$,
-\[
-  \{(x,v)\in S_gM : \gamma_{x,v}\text{ has conjugate points}\}
-  \subseteq \supp\mu.
-\]
+For every $g\in\Met^\infty(M)$ and $\mu\in\mathcal P_g$,
+$\mathcal K_g\subseteq\supp\mu$.
 \end{lemma}
 \begin{proof}
-    Suppose first that $M$ is oriented.
-    Assume by contradiction that there exists
-    \[
-        (x,v)\in S_gM\setminus\supp\mu
-    \]
-    such that $\gamma_{x,v}$ has conjugate points.
-    By geodesic flow invariance,
-    $\supp\mu$ is invariant under $\geoflow{g}{t}$ for every
-    $t\in\mathbb R$. Hence
-    \[
-        \geoflow{g}{t}(x,v)\notin\supp\mu
-        \qquad\text{for all }t\in\mathbb R.
-    \]
-    Fix $t\in\mathbb R$. In the angular coordinates
-    induced by a local oriented orthonormal frame,
-    choose an open neighborhood $U\subset M$ of
-    $\gamma_{x,v}(t)$ and an interval $(\alpha,\beta)$
-    such that
-    \[
-        \geoflow{g}{t}(x,v)\in U\times(\alpha,\beta)
-        \subseteq S_gM\setminus\supp\mu.
-    \]
-    Since $U\times(\alpha,\beta)$ is disjoint from
-    $\supp\mu$, the disintegration~\eqref{eq:disintegration} gives
-    \[
-        0=\mu\bigl(U\times(\alpha,\beta)\bigr)
-        =\frac{1}{\Ar{g}}\int_U
-        \mu_y((\alpha,\beta))\,\dd \Ar{g}(y).
-    \]
-    By nonnegativity,
-    \[
-        \mu_y((\alpha,\beta))=0
-        \qquad\text{for a.e. }y\in U.
-    \]
+Suppose first that $M$ is oriented. Write $m=\LiouvilleProb{g}$,
+$\varphi_t=\geoflow{g}{t}$ and $\kappa=K_g\circ\pi$.
+Since $\mu$ is invariant under the geodesic flow, so is its support.
+Thus $W=S^gM\setminus\supp\mu$ is open and flow invariant.
 
-    Applying Lemma~\ref{lem:positive-modes} to $u=\mu$, we obtain
-    $F=1+2\sum_{k\ge1}\mu_k$ with $XF=0$, $F_0=1$ and $F_1=0$.
-    It follows from Theorem~\ref{thm:singular-support} that
-    \[
-        \singsupp F
-        \subseteq
-        \{(y,w)\in S_gM:
-        \gamma_{y,w}\text{ has no conjugate points}\}.
-    \]
-    Since $\gamma_{x,v}$ has conjugate points,
-    we may shrink $U\times(\alpha,\beta)$ about
-    $\geoflow{g}{t}(x,v)$ so that $F$ is smooth there.
-    As $t$ was arbitrary, $F$ is smooth in a neighborhood
-    of every point of the orbit
-    \[
-        \{\geoflow{g}{t}(x,v):t\in\mathbb R\}.
-    \]
-    % WRITE HERE — Proof of Lemma 3.1 (lem:support).
-    \renewcommand{\qed}{} % Remove when the proof is complete.
+By Lemma~\ref{lem:positive-modes}, the distribution
+$F=1+2\sum_{k\geq1}\mu_k$ satisfies $XF=0$. Set
+$h=\Imag F$ and $w=-Vh$. Since $Xh=0$, the commutator identities
+of Section~\ref{sec:flow} give
+\[
+    Xw=-XVh=[V,X]h=Hh,\qquad
+    X^2w=XHh=[X,H]h=\kappa Vh=-\kappa w.
+\]
+These identities hold in $\mathcal D'(S^gM)$ since they follow
+from identities of differential operators with smooth coefficients.
+
+We claim that $w$ is represented on $W$ by a locally bounded
+function satisfying $w\geq 1/2$ $m$-almost everywhere.
+In local angular coordinates choose an open product set
+$U\times J\subset W$, where $J$ is an open arc. By
+\eqref{eq:disintegration},
+\[
+    0=\mu(U\times J)=\int_U\mu_y(J)\,\dd\lambda_g(y).
+\]
+Hence $\mu_y(J)=0$ for almost every $y\in U$. For such $y$,
+the integral in~\eqref{eq:herglotz} is over $S^1\setminus J$.
+Fix an open arc $J'\Subset J$. For $\theta\in J'$ and
+$\phi\notin J$, the kernel and its $\theta$-derivative converge
+uniformly as $r\uparrow1$ to
+\[
+    i\cot\left(\frac{\theta-\phi}{2}\right)
+    \quad\text{and}\quad
+    -\frac{i}{2}\csc^2\left(\frac{\theta-\phi}{2}\right),
+\]
+respectively. Since $\mu_y$ is a probability, $-V\Imag F_r$
+therefore converges in $L^\infty(U\times J',m)$.
+By Lemma~\ref{lem:herglotz}, $F_r\to F$ in distributions, so the
+limit represents $w$ on $U\times J'$ and is given almost everywhere by
+\[
+    w(y,\theta)=\frac12\int_{S^1\setminus J}
+        \csc^2\left(\frac{\theta-\phi}{2}\right)\dd\mu_y(\phi)
+        \geq\frac12.
+\]
+Here we used $\mu_y(S^1\setminus J)=1$. A countable cover of $W$
+by such smaller product sets proves the claim.
+
+For $r\in\R$ put $w_r=\varphi_r^*w$ on $W$. Relative to $m$,
+\[
+ \langle w_r,\psi\rangle=\langle w,\psi\circ\varphi_{-r}\rangle,
+ \qquad \psi\in C_c^\infty(W).
+\]
+On compact time intervals the transported tests have common compact
+support in $W$. Differentiating in $r$ and using that $X$ is
+divergence free gives $\partial_r w_r=\varphi_r^*(Xw)$ and
+\[
+ \partial_r^2w_r+q_{\cdot}(r)w_r=0\quad\text{in }\mathcal D'(W),
+ \qquad q_y(r)=\kappa(\varphi_r y).
+\]
+Suppose $z\in W\cap\mathcal K_g$ and fix $s,t_-,t_+$ as in
+Lemma~\ref{lem:three-times}. For $y\in W$ let
+\[
+ P(r,y)=
+ \begin{pmatrix}
+ A_{y,s}(r)&B_{y,s}(r)\\
+ A'_{y,s}(r)&B'_{y,s}(r)
+ \end{pmatrix}.
+\]
+This smooth matrix has determinant one. By the product rule and
+\eqref{eq:jacobi},
+\[
+ \partial_r\left[P(r,\cdot)^{-1}
+ \binom{w_r}{\partial_r w_r}\right]=0.
+\]
+Indeed, both $P$ and the column of distributions solve the same
+first order system. Pairing with any test shows that the expression
+in brackets is constant in $r$. Evaluating at $s$ and using
+$P(s,\cdot)=I$ yields
+\[
+ w_r=A_{\cdot,s}(r)w_s+B_{\cdot,s}(r)\dot w_s,\qquad
+ \dot w_s=\left.\partial_r w_r\right|_{r=s}.
+\]
+
+Eliminating the derivative as in \eqref{eq:three-times} gives
+\[
+ (A_-B_+-B_-A_+)w_s-B_+w_{t_-}+B_-w_{t_+}=0
+ \quad\text{in }\mathcal D'(W),
+\]
+where the coefficients are now functions of $y$. All three are
+positive on a neighborhood of $z$ in $W$. For each of the three
+fixed times, $w_r\ge1/2$ almost everywhere there by invariance of
+$W$ and $m$. Pairing with a nonzero nonnegative test supported in
+this neighborhood gives a strictly positive left hand side,
+a contradiction.
+
+If $M$ is nonorientable, let $\widehat\mu\in\mathcal P_{\widehat g}$
+be the equal-weight lift to the orientation double cover as in
+Lemma~\ref{lem:orientation-lift}. Since the covering is a local
+isometry, the normal Jacobi equation is unchanged along either
+lift of a geodesic. Hence
+$\Pi^{-1}(\mathcal K_g)=\mathcal K_{\widehat g}$.
+The oriented case and $\Pi_*\widehat\mu=\mu$ now give
+\[
+    \mathcal K_g=\Pi(\mathcal K_{\widehat g})
+    \subseteq\Pi(\supp\widehat\mu)\subseteq\supp\mu.\qedhere
+\]
 \end{proof}
 
+\begin{samepage}
 \begin{corollary}\label{cor:negative}
-If $g\in\mathcal C$ admits a base-equidistributed sequence of closed
-geodesics, then one member of the sequence has conjugate points
-along its complete geodesic.
+\reviewed
+Let $g\in\mathcal C$. If a sequence $(\gamma_j)$ of closed
+$g$-geodesics is equidistributed on $M$, then some $\gamma_j$
+has conjugate points.
 \end{corollary}
+\begin{proof}
+By \eqref{eq:orbital-conjugate} and \eqref{eq:averages},
+it suffices to show that $\mu_N(\mathcal K_g)>0$ for some $N$.
 
-% \begin{proof}
-% WRITE HERE — Proof of the corollary (cor:negative).
-% \end{proof}
+Since $g\in\mathcal C$, $\mathcal K_g$ is nonempty
+and is open by Lemma~\ref{lem:conjugate-sign}.
+By compactness of $\Prob(S^gM)$ and
+Lemma~\ref{lem:upgrade}, we may pass to a subsequence of $(\mu_N)$
+such that $\mu_{N_k}\rightharpoonup\mu$ for some
+$\mu\in\mathcal P_g$ whose support contains
+$\mathcal K_g$ by Lemma~\ref{lem:support}.
+
+Therefore, by the Portmanteau theorem,
+\[
+    0<\mu(\mathcal K_g)
+    \leq\liminf_{k\to\infty}
+    \mu_{N_k}(\mathcal K_g). \qedhere
+\]
+\end{proof}
+\end{samepage}

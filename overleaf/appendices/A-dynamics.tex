@@ -1,0 +1,130 @@
+\section{Dynamical preliminaries}\label{sec:dynamics}
+
+\subsection{Generic metrics and homoclinic intersections}
+For the return $\Phi$ of Section~\ref{sec:analytic} the preserved
+area form is the restriction of $\dd\alpha$ from
+Section~\ref{sec:flow}. Indeed, the flow preserves $\dd\alpha$, whose kernel is the flow
+direction, so the term from differentiating the return time makes
+no contribution \cite[pp.~766--767]{Contreras}.
+
+Following \cite[p.~2]{CO}, we call $g$ \emph{Kupka--Smale} if no
+multiplier of a periodic orbit is a root of unity and $W^s(\Gamma)$
+and $W^u(\Delta)$ meet transversely wherever they intersect for all
+hyperbolic periodic orbits $\Gamma,\Delta$, including $\Gamma=\Delta$.
+
+\begin{theorem}[Contreras]\label{thm:generic-dynamics}
+On a closed surface, possibly nonorientable, a Baire-generic smooth
+metric is Kupka--Smale. Every periodic orbit is hyperbolic or
+irrationally elliptic, and in the latter case the first Birkhoff
+coefficient is nonzero.
+\end{theorem}
+
+Indeed, apply \cite[Theorem~C(i), p.~764]{Contreras} with $k=\infty$.
+The convention on p.~763 includes homoclinic intersections.
+The set $\mathcal G_0$ on pp.~769--770 imposes transversality
+and a condition on the $3$-jet of the return for each closed geodesic
+and all its iterates, using truncation as on p.~768. In particular,
+the multipliers of every iterate are simple. They are reciprocal
+since the derivative preserves area, so a root of unity would give
+a repeated eigenvalue $1$ for some power. Thus every iterate is
+nondegenerate and the pair is real off the unit circle or nonreal
+on it. At an elliptic point the nonsingular twist matrix in
+\cite[(4)]{Contreras} is a nonzero scalar.
+
+\begin{samepage}
+\begin{lemma}[Lifting periodic orbits]
+On a nonorientable surface the orientation lift of a Kupka--Smale
+metric is Kupka--Smale.\label{lem:lifted-kupka-smale} A prime orbit of period $T$ lifts to two
+prime orbits of period $T$ or one of period $2T$. The return germs
+are conjugate to $\Phi$ or $\Phi^2$, respectively, and hyperbolicity
+is preserved.
+\end{lemma}
+\end{samepage}
+\begin{proof}
+The time-$T$ map fixes or exchanges the two lifts of a marked point.
+This gives the periods and identifies the return germs on lifted
+disks. Every periodic orbit upstairs arises in this way. Squaring
+preserves the exclusion of roots of unity and the distinction
+between hyperbolic and elliptic multipliers.
+
+A hyperbolic return and its square have the same local stable and
+unstable germs, since convergence of the even iterates to the fixed
+point implies convergence of the odd ones as well, in either time
+direction. Transport by the flow therefore identifies the tangent
+planes of the corresponding global weak manifolds under the covering.
+Thus transversality lifts, even for distinct lifts of the same
+orbit by the case $\Gamma=\Delta$.
+\end{proof}
+
+\begin{theorem}[Contreras--Oliveira {\cite[Theorem~A]{CO}}]
+\label{thm:homoclinic}
+For a smooth Kupka--Smale metric on a closed oriented surface,
+every hyperbolic periodic orbit $\Gamma$ has a homoclinic point
+outside $\Gamma$.
+\end{theorem}
+
+\subsection{Stable curves and analytic approximation}\label{sec:analytic-sections}
+We give the details of persistence used in Proposition~\ref{prop:density}.
+Under the radial identification, $C^2$ changes of the metric give
+$C^1$ changes of the geodesic vector field, also after pullback to
+the fixed orientation cover. By continuous dependence of the flow
+and transversality to a fixed disk at the mark, the returns vary
+continuously in $C^1$. The hyperbolic fixed point continues by the
+implicit function theorem. Recenter the returns at this point.
+
+For both the regularity of the local stable curve and its dependence
+on the return, we use the sequence construction of
+\cite[Sections~1--2]{AbbondandoloMajer}. Let $E^s\oplus E^u$ be
+the splitting of the original derivative $A$ and let $c_0$ denote
+the null sequences $x=(x_j)_{j\ge0}$ in the disk coordinates, with
+the supremum norm. Near the zero sequence consider the map to
+$E^s\times c_0$ given by
+\[
+ x\longmapsto
+ \bigl(x_0^s,(x_{j+1}-\Phi(x_j))_{j\ge0}\bigr).
+\]
+It is $C^1$ jointly in $x$ and the $C^1$ map $\Phi$ fixing zero,
+by uniform continuity of $D\Phi$ on a closed disk. At the original
+return and the zero sequence the derivative in $x$ is invertible.
+Indeed, to solve $x_{j+1}-Ax_j=y_j$ with $x_0^s=a$, write
+\[
+ x_j^s=A_s^j a+\sum_{i=0}^{j-1}A_s^{j-1-i}y_i^s,\qquad
+ x_j^u=-\sum_{i=j}^\infty A_u^{j-1-i}y_i^u,
+\]
+where $A_s,A_u$ denote the restrictions of $A$. Both sums have
+geometrically summable bounds, giving a bounded inverse on null
+sequences.
+
+The implicit function theorem with right-hand side $(a,0)$ gives
+the local stable curve of initial points $x_0$, varying continuously
+in $C^1$. Indeed, the sequences obtained are precisely the forward
+orbits remaining sufficiently small and converging to zero. For a
+fixed analytic return the map on sequences is analytic by uniform
+convergence of the power series for $\Phi$ on a smaller ball.
+The analytic implicit function theorem then gives an analytic stable
+curve, as used in Proposition~\ref{prop:analytic}. Inverse returns
+give the unstable curves.
+
+Take a transverse disk through the homoclinic point with closure
+disjoint from the orbit. Sufficiently far along each tail the orbit
+of this point meets the corresponding local curve. Following small
+arcs there for finite times back to the disk, with the hitting times
+determined by transversality, gives two arcs varying continuously
+in $C^1$. Their transverse crossing persists off the continued orbit.
+
+Finally, by \cite[Section~8, Theorem~1, p.~654]{Whitney} choose a compatible
+real-analytic structure and analytic embedding
+$\iota:M\hookrightarrow\R^N$. Let $P_x$ project orthogonally onto
+the embedded tangent plane. Since
+$v=\sum_j\dd\iota_j(v)P_xe_j$ for tangent vectors, we have
+\[
+ g=\sum_{j,k}g(P_xe_j,P_xe_k)\,\dd\iota_j\otimes\dd\iota_k .
+\]
+Extend the scalar coefficients symmetrically to smooth compactly
+supported functions on $\R^N$ using a tubular neighborhood.
+Convolution with Gaussians of variance tending to zero gives analytic
+functions converging in every finite $C^r$ norm, since differentiation
+commutes with convolution. Restricting to $M$ gives analytic tensors
+converging smoothly to $g$, positive definite for sufficiently small
+variance by compactness. Their pullbacks to the orientation cover
+are analytic in the lifted atlas.

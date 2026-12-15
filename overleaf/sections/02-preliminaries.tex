@@ -1,0 +1,429 @@
+\section{Preliminaries}\label{sec:preliminaries}
+
+\subsection{Riemannian geometry and the geodesic flow}\label{sec:flow}
+For $g\in\Met^\infty(M)$ let $X$ generate the geodesic flow on
+$S^gM$. With the projection $\pi$ and reversal $R$ of
+Section~\ref{sec:intro}, we have
+\[
+ \pi(\geoflow{g}{t}z)=\gamma_z(t),\qquad
+ R\circ\geoflow{g}{t}=\geoflow{g}{-t}\circ R.
+\]
+The tautological form $\alpha_z(\zeta)=g_x(v,\dd\pi_z\zeta)$,
+$z=(x,v)$, satisfies $\alpha(X)=1$ and $\iota_X\dd\alpha=0$
+by the geodesic equation. In a local orthonormal coframe
+$(\omega_1,\omega_2)$ we have
+$\alpha=\cos\theta\,\pi^*\omega_1+\sin\theta\,\pi^*\omega_2$,
+so $|\alpha\wedge\dd\alpha|=\dd\Liouville{g}$.
+The flow preserves $\alpha$ and hence this density.
+Reversal preserves fiber arclength, so $\LiouvilleProb{g}\in\mathcal P_g$.
+
+Fix a reference metric $g_*$. We identify the unit tangent bundles
+by the radial diffeomorphism
+\[
+ \rho_g:S^{g_*}M\longrightarrow S^gM,\qquad
+ (x,v)\longmapsto\left(x,\frac{v}{|v|_g}\right).
+\]
+
+Write $K_g$ for Gaussian curvature. On an oriented surface
+let $V=\partial_\theta$ generate positive rotation in the fibers,
+where $\theta$ is the angle in a local oriented orthonormal frame.
+As in \cite[(2.1)]{BLP}, define the horizontal vector field
+$H=[V,X]$. The frame $X,H,V$ satisfies
+\[
+ [X,H]=(K_g\circ\pi)V,\qquad [H,V]=X.
+\]
+
+\subsection{Jacobi fields and conjugate points}\label{sec:jacobi}
+Along $\gamma_z$ choose a parallel unit normal on the parameter
+line, even when the geodesic is closed and one-sided. Write
+$q_z(r)=K_g(\gamma_z(r))$. Denote by $A_{z,s},B_{z,s}$ the
+solutions of the normal Jacobi equation
+\begin{equation}\label{eq:jacobi}
+ w''(r)+q_z(r)w(r)=0
+\end{equation}
+with initial data $(w(s),w'(s))=(1,0),(0,1)$, respectively.
+
+\begin{lemma}[Sign criterion]\label{lem:conjugate-sign}
+For $z\in S^gM$ we have
+\[
+ z\in\mathcal K_g\quad\Longleftrightarrow\quad
+ B_{z,s}(T)<0\quad\text{for some }s<T.
+\]
+The inequality persists at the same times under small changes
+of $z$ and small $C^2$ changes of $g$. In particular, $\mathcal K_g$
+and $\mathcal C$ are open in their respective spaces.
+The set $\mathcal K_g$ is invariant under the flow and reversal.
+\end{lemma}
+\begin{proof}
+The tangential coefficient of a Jacobi field is affine, hence
+identically zero if it has two zeros. Thus a time conjugate to $s$
+is a second zero of $B_{z,s}$. This solution is positive just after
+$s$, and all its zeros are simple by uniqueness. It therefore
+takes a negative value after $s$ if and only if it has a zero in
+$(s,\infty)$.
+
+Under the radial identification, the geodesics converge uniformly
+on compact time intervals as the initial data and the metric vary,
+with the metric in $C^2$. The curvatures converge uniformly as well.
+Continuous dependence in \eqref{eq:jacobi} on $[s,T]$ now preserves
+the strict sign. Taking one $z\in\mathcal K_g$ proves openness of
+$\mathcal C$. Translation and reversal preserve the existence of
+two zeros on $\R$.
+\end{proof}
+
+The following identity will be used both for distributions transported
+by the flow and for the angular frequencies of test functions.
+
+\begin{lemma}[Three times on a geodesic]\label{lem:three-times}
+For each $z\in\mathcal K_g$ there are times $s<t_-<t_+$ such
+that, writing $A_\pm=A_{z,s}(t_\pm)$ and $B_\pm=B_{z,s}(t_\pm)$,
+every solution of \eqref{eq:jacobi} satisfies
+\begin{equation}\label{eq:three-times}
+ (A_-B_+-B_-A_+)\,w(s)-B_+\,w(t_-)+B_-\,w(t_+)=0.
+\end{equation}
+All three coefficients are strictly positive and remain so,
+at the same times, for nearby initial vectors. Every nonzero real
+solution is negative at one of these times.
+\end{lemma}
+\begin{proof}
+Choose $s$ as in Lemma~\ref{lem:conjugate-sign} and let $t$ be the
+first zero of $B=B_{z,s}$ after $s$. Then $B'(t)<0$. The Wronskian
+$AB'-A'B=1$ gives $A(t)=1/B'(t)<0$ for $A=A_{z,s}$.
+Taking $t_-$ and $t_+$ sufficiently close to $t$ on opposite sides
+gives $A_\pm<0$ and $B_->0>B_+$. These signs persist by smooth
+dependence on $z$. Eliminating $w'(s)$ from
+$w(t_\pm)=A_\pm w(s)+B_\pm w'(s)$ yields \eqref{eq:three-times}.
+If the three values are nonnegative, all vanish, and $B_-\ne0$
+then forces $w'(s)=0$.
+\end{proof}
+
+On an oriented surface the same equation governs the vertical
+component of a transported covector.
+
+\begin{lemma}[Cotangent transport]\label{lem:jacobi-transport}
+Let $z\in S^gM$ and write $z_t=\geoflow{g}{t}z$.
+For $\xi\in T^*_z(S^gM)$ set
+\[
+    \xi_t=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi,
+    \qquad w(t)=\xi_t(V_{z_t}).
+\]
+Then $w'(t)=-\xi_t(H_{z_t})$ and $w$ solves the normal Jacobi
+equation along $\gamma_z$. If $\xi\ne0$ and $\xi(X_z)=0$,
+then $w$ and $w'$ never vanish simultaneously.
+\end{lemma}
+\begin{proof}
+Differentiating $\xi_t(W)$ gives $\xi_t([X,W])$ along the orbit.
+Taking $W=V,H$ gives the two equations, and $\xi_t(X)$ is constant.
+Since the transported covector cannot vanish unless $\xi=0$, the
+frame gives the assertion.
+\end{proof}
+
+\subsection{Invariant measures and equidistribution}\label{sec:measures}
+On a compact metric space $Y$ let $\Prob(Y)$ denote the Radon
+probabilities. We test weak convergence of finite Radon measures
+against all $f\in C(Y)$. The length-weighted
+averages $\mu_N$ in \eqref{eq:averages} inherit both invariances
+of the symmetrized orbital measures \eqref{eq:orbital}. Thus to
+place a weak limit in $\mathcal P_g$ it remains to identify its
+projection.
+
+For varying metrics we transport measures to $S^{g_*}M$ by
+$(\rho_g^{-1})_*$ as in Section~\ref{sec:flow}.
+Thus for $g_j\to g$, weak convergence of
+$\nu_j$ on $S^{g_j}M$ to $\nu$ on $S^gM$ means
+\[
+ (\rho_{g_j}^{-1})_*\nu_j\rightharpoonup(\rho_g^{-1})_*\nu
+ \quad\text{on }S^{g_*}M.
+\]
+Fix a metric $d_w$ inducing the weak topology
+on $\Prob(S^{g_*}M)$.
+
+\begin{lemma}[Weak limits and closed graph]\label{lem:closed-graph}
+Suppose $g_j\to g$ smoothly and finite measures $\nu_j$ on $S^{g_j}M$
+converge weakly to $\nu$. Then $\pi_*\nu_j\rightharpoonup\pi_*\nu$.
+Flow invariance for the respective metrics
+and reversal invariance both pass to the limit.
+
+The probability $\LiouvilleProb{g}$ depends weakly continuously on $g$.
+Each $\mathcal P_g$ is a compact subset of $\Prob(S^{g_*}M)$ containing
+$\LiouvilleProb{g}$, and $g\mapsto\mathcal P_g$ has closed graph.
+In particular, if $\nu_j\in\mathcal P_{g_j}$, then $\nu\in\mathcal P_g$.
+\end{lemma}
+\begin{proof}
+Each $\rho_g$ commutes with reversal and preserves the base point.
+For each fixed $t$, continuous dependence of the geodesic equation
+on the metric gives
+\[
+ \rho_{g_j}^{-1}\circ\geoflow{g_j}{t}\circ\rho_{g_j}
+ \longrightarrow
+ \rho_g^{-1}\circ\geoflow{g}{t}\circ\rho_g
+\]
+uniformly on $S^{g_*}M$. The pullbacks of any continuous test
+function therefore converge uniformly, and the masses are bounded.
+Hence flow invariance passes to the limit.
+
+In local orthonormal frames varying smoothly with the metric,
+\eqref{eq:liouville} gives weak continuity of $\LiouvilleProb{g}$.
+The normalized area measures also vary continuously.
+The remaining assertions follow from compactness of
+$\Prob(S^{g_*}M)$ and Liouville invariance (Section~\ref{sec:flow}).
+\end{proof}
+
+\begin{lemma}\label{lem:upgrade}
+Let $(\gamma_j)$ be a sequence of closed $g$-geodesics
+equidistributed on $M$. Every cluster point of the averages in
+\eqref{eq:averages} belongs to $\mathcal P_g$.
+If $\mathcal P_g=\{\LiouvilleProb{g}\}$, the symmetrized tangent lifts
+of the sequence equidistribute in $S^gM$.
+\end{lemma}
+
+\begin{proof}
+    By weak compactness of $\Prob(S^gM)$ the probabilities
+    \[
+        \mu_N=\frac{\sum_{j=1}^N\orbmeas{\gamma_j}}
+                    {\sum_{j=1}^N\ell_g(\gamma_j)}
+    \]
+    have a convergent subsequence. Let $\mu$ be any subsequential
+    limit. Since each $\orbmeas{\gamma_j}$ is invariant under both
+    the geodesic flow and reversal, so is $\mu_N$.
+    By Lemma~\ref{lem:closed-graph}, both invariance
+    properties pass to the limit.
+
+    Since $(\gamma_j)$ is equidistributed on $M$,
+    \[
+        \pi_*\mu_N
+        =\frac{\sum_{j=1}^N\pi_*\orbmeas{\gamma_j}}
+              {\sum_{j=1}^N\ell_g(\gamma_j)}
+        \rightharpoonup\frac{\dd\Ar{g}}{\Ar{g}}.
+    \]
+    By weak continuity of pushforward, $\pi_*\mu=\dd\Ar{g}/\Ar{g}$.
+    Thus $\mu\in\mathcal P_g$.
+
+    If $\mathcal P_g=\{\LiouvilleProb{g}\}$, the cluster point is
+    unique. Weak compactness gives $\mu_N\rightharpoonup\LiouvilleProb{g}$.
+\end{proof}
+
+\begin{lemma}[Orientation double cover]\label{lem:orientation-lift}
+Suppose $M$ is nonorientable. Let $p:\widehat M\to M$ be its connected
+orientation double cover, $\widehat g=p^*g$ and
+$\Pi:S^{\widehat g}\widehat M\to S^gM$ the induced covering.
+For $\mu\in\mathcal P_g$ the equal-weight lift defined on continuous
+tests $\psi$ by
+\[
+ \int_{S^{\widehat g}\widehat M}\psi\,\dd\widehat\mu
+ =\int_{S^gM}\frac12
+   \sum_{\Pi(\widehat x,\widehat v)=(x,v)}
+       \psi(\widehat x,\widehat v)\,\dd\mu(x,v)
+\]
+belongs to $\mathcal P_{\widehat g}$. With $\widehat\pi$ the base
+projection upstairs,
+\[
+ \widehat\pi_*\widehat\mu
+ =\frac{\dd \Ar{\widehat g}}{2\Ar{g}}
+ =\frac{\dd \Ar{\widehat g}}{\Ar{\widehat g}},\qquad
+ \Pi_*\widehat\mu=\mu,\qquad
+ \Pi_*\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+\]
+In particular, uniqueness of the admissible probability upstairs
+implies uniqueness downstairs.
+\end{lemma}
+\begin{proof}
+The lifted flow and reversal permute the two sheets over corresponding
+points. Averaging over the sheets therefore preserves both invariances.
+On an evenly covered disk each sheet receives half the normalized
+area downstairs. Formula~\eqref{eq:liouville} gives the same relation
+for the Liouville probabilities.
+\end{proof}
+
+\subsubsection{Reduction of Theorem~\ref{thm:main}}\label{sec:reduction-main}
+On $\mathcal C$ intersect the residual set of
+Theorem~\ref{thm:rigidity} with the residual set of Li and Staffa
+\cite[Theorem~1.1, pp.~1--2]{LiStaffa}. Their smooth tests suffice
+by uniform approximation since the normalized measures have mass one.
+The resulting sequence equidistributes on $M$, so its symmetrized
+tangent lifts equidistribute in $S^gM$ by Theorem~\ref{thm:rigidity}.
+
+On $\mathcal O$ we pass from individual convergence in
+Theorem~\ref{thm:individual} to the averages in \eqref{eq:averages}.
+Indeed, the lengths are bounded below by the positive injectivity
+radius of the fixed metric. Thus the total length tends to infinity
+and every fixed initial segment has vanishing weight. For each
+continuous test, all the remaining normalized integrals are as close
+to the Liouville integral as desired once the initial segment is
+long enough.
+
+The union $\mathcal C\cup\mathcal O$ is open and dense. A relatively
+meagre subset of either open set is meagre in $\Met^\infty(M)$.
+This proves Theorem~\ref{thm:main} once Theorems~\ref{thm:rigidity}
+and~\ref{thm:individual} are established.
+
+\subsubsection{From dense periodic vectors to Theorem~\ref{cor:closing-lemma}}\label{sec:reduction-closing}
+\begin{proof}
+Given $g$ and $z=(x,v)\in S^gM$, take $h_j\to g$ smoothly from
+the residual set in Theorem~\ref{thm:main}. Full support of
+$\LiouvilleProb{h_j}$ and \eqref{eqn:equidistribution} give density
+of periodic vectors for $h_j$. By radial identification choose
+periodic $z_j=(x_j,v_j)\in S^{h_j}M$ of period $T_j>0$ with $z_j\to z$.
+
+For the correction of both point and velocity, compare the
+observation preceding Corollary~4 in \cite[p.~363]{Rifford}.
+In coordinates about $x$ choose a compactly supported cutoff $\chi$
+equal to one near $x$ and a linear functional $\beta$ with $\beta(v)=1$.
+Set
+\[
+ F_j(y)=y+\chi(y)\bigl(x_j-x+\beta(y-x)(v_j-v)\bigr)
+\]
+in the chart, extending by the identity. These maps tend smoothly
+to the identity and hence are diffeomorphisms for large $j$, with
+$TF_j(z)=z_j$. Thus $g_j=F_j^*h_j\to g$ smoothly. The isometry
+$F_j$ makes $z$ a $g_j$-unit vector and conjugates the flows with
+the same time parameter, so $\geoflow{g_j}{T_j}z=z$.
+\end{proof}
+
+\subsection{Fourier decomposition on the unit tangent bundle}\label{sec:fourier}
+The uniqueness question in Lemma~\ref{lem:upgrade} concerns the
+angular distribution of an admissible probability, since its
+projection is fixed.
+
+Write $\dd\lambda_g=\dd\Ar{g}/\Ar{g}$. For $\mu\in\mathcal P_g$,
+the projection condition in
+Definition~\ref{def:admissible}\ref{eq:area-projection} gives
+the disintegration
+\[
+ \int_{S^gM} f\,\dd\mu
+ =\int_M\left(\int_{S_x^gM} f(x,v)\,\dd\mu_x(v)\right)\dd\lambda_g(x)
+\]
+for every bounded Borel function $f$. In a local orthonormal frame this reads
+\begin{equation}\label{eq:disintegration}
+ \dd\mu(x,\theta)=\frac{\dd\Ar{g}(x)}{\Ar{g}}\,\dd\mu_x(\theta),
+ \qquad \theta\in\R/(2\pi\mathbb Z).
+\end{equation}
+For almost every $x$, $\mu_x$ is a probability on the unit circle
+$S_x^gM=\pi^{-1}(x)$, equal to
+$\dd\theta/(2\pi)$ in the Liouville case. Since $R$ fixes the base
+and preserves $\mu$, uniqueness of disintegration gives
+$(\theta\mapsto\theta+\pi)_*\mu_x=\mu_x$ almost everywhere
+\cite[Theorems~1 and~2(iii)]{ChangPollard}.
+
+For the rest of this subsection assume $M$ oriented, using
+Lemma~\ref{lem:orientation-lift} to pass to the orientation cover
+when necessary. We identify measures with scalar
+distributions by pairing $\mu$ with the test density
+$\psi\,\dd\LiouvilleProb{g}$ via $\int\psi\,\dd\mu$.
+Thus $\LiouvilleProb{g}$ is represented by $1$ and flow
+invariance reads $X\mu=0$.
+
+Write $\Omega_k=\Ker(V-ik)$ in $\mathcal D'(S^gM)$ and denote the
+$k$th mode of $u$ by $u_k\in\Omega_k$. In a local oriented
+orthonormal frame, $u_k(y,\theta)=a_k(y)e^{ik\theta}$, where for
+smooth $u$
+\[
+ a_k(y)=\int_0^{2\pi}u(y,\theta)e^{-ik\theta}\,\frac{\dd\theta}{2\pi}.
+\]
+Rotating the frame by $\alpha(y)$ replaces $\theta$ by
+$\theta-\alpha(y)$ and $a_k$ by $e^{ik\alpha(y)}a_k$.
+Thus $u_k$ is global. In the bilinear pairing it acts on the
+$(-k)$th test mode. Integration by parts in the angle gives rapid
+decay of smooth test modes in every $C^r$ norm. Thus the Fourier
+series converges in distributions, and the projection onto
+nonnegative modes is the transpose of the nonpositive projection
+on smooth tests
+\cite[Section~2.1.2 and Definition~2.3]{BLP}.
+All expansions below are distributional and require no pointwise
+density.
+
+The raising and lowering operators $\eta_\pm=(X\mp iH)/2$ satisfy
+\begin{equation}\label{eq:fourier}
+ \begin{gathered}
+ X=\eta_++\eta_-,\qquad
+ \eta_\pm:\Omega_k\longrightarrow\Omega_{k\pm1},\\
+ (Xu)_k=\eta_+u_{k-1}+\eta_-u_{k+1}\qquad(k\in\mathbb Z).
+ \end{gathered}
+\end{equation}
+These identities follow from $[V,\eta_\pm]=\pm i\eta_\pm$.
+For $Xu=0$ this recurrence couples modes two apart.
+
+\begin{samepage}
+\begin{lemma}[Positive Fourier modes]\label{lem:positive-modes}
+Let $u\in\mathcal D'(S^gM)$ be real with $Xu=0$, $u_0=1$ and $u_1=0$.
+Set
+\begin{equation}\label{eq:positive-modes}
+ F=1+2\sum_{k\ge1}u_k.
+\end{equation}
+Then $\Real F=u$, $XF=0$, $F_0=1$ and $F_1=0$.
+In particular, the hypotheses hold for $u=\mu$ whenever
+$\mu\in\mathcal P_g$.
+\end{lemma}
+\end{samepage}
+
+\begin{proof}
+First take $\mu\in\mathcal P_g$ and use the conditional probabilities
+in~\eqref{eq:disintegration}. All coefficient identities below hold
+for almost every $y$.
+In local angular coordinates, define the fiberwise
+Fourier coefficients of $\mu$ by
+\[
+    a_k(y):=\int_{S_y^gM}e^{-ik\theta}\,\dd\mu_y(\theta),
+    \qquad k\in\mathbb Z.
+\]
+Thus $\mu_k(y,\theta)=a_k(y)e^{ik\theta}$ for almost every $y$.
+Since $\mu_y$ is a probability measure, we have
+\[
+    a_0(y)=1,\qquad |a_k(y)|\leq 1.
+\]
+Moreover, by reversal invariance,
+\[
+    a_k(y)=(-1)^k a_k(y),
+\]
+and hence all odd Fourier coefficients vanish. In this case the
+complex-valued distribution in~\eqref{eq:positive-modes} is given by
+\[
+    F(y,\theta)=1+2\sum_{j=1}^{\infty}
+    a_{2j}(y)e^{2ij\theta}.
+\]
+The series converges in the sense of distributions
+since the coefficients $a_{2j}$ are uniformly bounded
+and the Fourier coefficients of smooth test functions
+decay rapidly.
+By geodesic flow invariance, $X\mu=0$.
+
+Now let $u$ be any real distribution satisfying the hypotheses.
+Then $u_{-k}=\overline{u_k}$, so in particular $u_{-1}=0$. We have
+\[
+ u=\Real F=\tfrac12(F+\overline F),\qquad
+ 0=2Xu=XF+X\overline F.
+\]
+Since $F_0=1$ and $F_1=0$, it follows from~\eqref{eq:fourier} that
+the distribution $XF$ has only strictly positive Fourier modes,
+whereas $X\overline F$ has only strictly negative Fourier modes.
+By uniqueness of the Fourier decomposition, $XF=0$.
+\end{proof}
+
+To detect gaps in the angular support, we express the Abel means
+of $F$ in terms of $\mu_y$.
+
+\begin{lemma}[Radial Herglotz formula]\label{lem:herglotz}
+Let $\mu\in\mathcal P_g$ and take $u=\mu$ in~\eqref{eq:positive-modes}.
+In a local oriented orthonormal frame, for almost every $y$ and
+$0<r<1$ the Abel means of $F$ are
+\begin{equation}\label{eq:herglotz}
+ F_r(y,\theta)
+ =1+2\sum_{k\ge1}r^ka_k(y)e^{ik\theta}
+ =\int_{S_y^gM}\frac{1+r e^{i(\theta-\phi)}}{1-r e^{i(\theta-\phi)}}
+       \,\dd\mu_y(\phi).
+\end{equation}
+As $r\uparrow1$, $F_r\to F$ in $\mathcal D'(S^gM)$.
+If an open arc $J$ satisfies $\mu_y(J)=0$ for almost every $y$
+in a base chart, then on each compact subarc $J'\Subset J$ the
+kernel and each of its $\theta$-derivatives converge to their values
+at $r=1$ uniformly for $\theta\in J'$ and $\phi\notin J$.
+\end{lemma}
+\begin{proof}
+Expand $(1+z)/(1-z)=1+2\sum_{k\ge1}z^k$ with
+$z=r e^{i(\theta-\phi)}$ and integrate the absolutely convergent
+series. Rapid decay of test coefficients and $|a_k|\le1$ permit
+termwise passage to the limit in the pairing. On the indicated
+separated arcs the denominator stays bounded away from zero
+up to $r=1$, also giving uniform convergence after angular
+differentiation.
+\end{proof}

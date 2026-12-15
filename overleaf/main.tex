@@ -15,6 +15,7 @@
   allcolors=black,
   citecolor=ReferenceBlue,
   linkcolor=ReferenceBlue,
+  pdfauthor={Xinze Li and Yangyang Li},
   pdftitle={A C\unichar{8734}-closing lemma and equidistribution of closed geodesics on surfaces}
 }
 
@@ -28,10 +29,15 @@
 \newtheorem{remark}[theorem]{Remark}
 \numberwithin{equation}{section}
 
+\setcounter{tocdepth}{3}
+\hypersetup{bookmarksdepth=3}
 \makeatletter
 \def\subsection{\@startsection{subsection}{2}%
   \z@{.5\linespacing\@plus.2\linespacing}{.15\linespacing}%
-  {\normalfont\itshape}}
+  {\normalfont\bfseries}}
+\def\subsubsection{\@startsection{subsubsection}{3}%
+  \z@{.5\linespacing\@plus.2\linespacing}{.15\linespacing}%
+  {\normalfont\bfseries}}
 \makeatother
 
 \input{macros}
@@ -42,35 +48,32 @@
 \begin{document}
 
 \begin{abstract}
-For a Baire-generic smooth metric on a closed connected surface,
+For a Baire-generic smooth metric on a closed connected surface
 we construct a sequence of closed geodesics whose symmetrized
-tangent lifts equidistribute with respect to Liouville probability
-when weighted by length. For generic metrics with conjugate points,
-every base-equidistributed sequence has this property by a rigidity
-theorem for invariant measures. In the interior of the set of metrics
-without conjugate points, we use geodesic currents to obtain
-equidistribution of individual symmetrized orbits for generic metrics.
-We deduce a $C^\infty$-closing lemma for geodesic flows on surfaces.
+tangent lifts, weighted by length, equidistribute with respect
+to Liouville measure. We deduce a $C^\infty$-closing lemma for
+geodesic flows on surfaces. For generic metrics with conjugate
+points, equidistribution on the surface implies equidistribution
+of the symmetrized tangent lifts for every sequence. A three-time identity for Jacobi fields yields
+a support theorem for invariant measures and an analyticity
+criterion used to prove their rigidity. In the interior of the
+set of metrics without conjugate points, we obtain equidistribution
+of individual symmetrized orbits for generic metrics by varying
+marked lengths and counting intersections of short segments.
 \end{abstract}
 
 \maketitle
 
 \input{sections/01-introduction}
-\input{sections/02-measures}
+\input{sections/02-preliminaries}
 \input{sections/03-conjugate-points}
 \input{sections/04-rigidity}
 \input{sections/05-currents}
 \input{sections/06-selection}
 \input{sections/07-consequences}
 
-\clearpage
 \appendix
-\input{appendices/A-geometry}
-\input{appendices/B-fourier}
-\input{appendices/C-microlocal}
-\input{appendices/D-dynamics}
-\input{appendices/E-currents}
+\input{appendices/A-dynamics}
 
-\clearpage
 \input{references}
 \end{document}

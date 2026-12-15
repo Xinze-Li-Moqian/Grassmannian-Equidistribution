@@ -1,7 +1,25 @@
-% Spaces and topology.
-\DeclareMathOperator{\Met}{Met}
-\DeclareMathOperator{\Prob}{Prob}
-\DeclareMathOperator{\Int}{Int}
+% Internal reading status. Use \reviewmarksfalse for a clean copy.
+\newif\ifreviewmarks
+\reviewmarksfalse
+\definecolor{ReviewGreen}{HTML}{187345}
+\newcommand{\reviewed}{%
+  \ifreviewmarks
+    \textcolor{ReviewGreen}{\normalfont\small\sffamily[Reviewed]}\enspace
+  \fi}
+
+% Real numbers and named operators.
+\newcommand{\R}{\mathbb{R}}
+\DeclareMathOperator{\Real}{\mathbf{Re}}
+\DeclareMathOperator{\Imag}{\mathbf{Im}}
+\DeclareMathOperator{\Met}{\mathbf{Met}}
+\DeclareMathOperator{\Prob}{\mathbf{Prob}}
+\DeclareMathOperator{\Int}{\mathbf{Int}}
+\DeclareMathOperator{\supp}{\mathbf{supp}}
+\DeclareMathOperator{\Dist}{\mathbf{dist}}
+\DeclareMathOperator{\Sgn}{\mathbf{sgn}}
+\DeclareMathOperator{\Ker}{\mathbf{ker}}
+\DeclareMathOperator{\Tr}{\mathbf{tr}}
+\DeclareMathOperator*{\Det}{\mathbf{det}}
 
 % Riemannian geometry. \geoflow takes the metric first and the time second.
 \newcommand{\dd}{\mathrm{d}}                     % Upright differential
@@ -13,11 +31,6 @@
 
 % Symmetrized orbital measure, of mass equal to the marked length.
 \newcommand{\orbmeas}[1]{\nu_{#1}}
-
-% Support, singular support and wavefront set.
-\DeclareMathOperator{\supp}{supp}
-\DeclareMathOperator{\singsupp}{sing\,supp}
-\DeclareMathOperator{\WF}{WF}
 
 % Each argument is a metric, possibly with a hat or an index.
 \newcommand{\Liouville}[1]{\mu_{#1}}             % Liouville measure, mass 2\pi\Ar{g}

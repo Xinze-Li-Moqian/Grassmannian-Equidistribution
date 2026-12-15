@@ -1,19 +1,33 @@
 \section{Further consequences and examples}\label{sec:conclusion}
 
-For which fixed metrics does base equidistribution suffice?
-On the sphere the key is injectivity of $\eta_-$ on positive modes
-in genus zero \cite[Lemma~2.2(i)]{BLP}. We use
-\eqref{eq:fourier} as in the proof of \cite[Lemma~5.2]{BLP}
-and Lemma~\ref{lem:orientation-lift} for the projective plane.
+\subsection{The sphere, the projective plane and the flat torus}
+For which fixed metrics does equidistribution on $M$ imply
+equidistribution in $S^gM$?
+In genus zero the transport equation determines every angular mode
+from the zeroth and first modes.
 
 \begin{corollary}\label{cor:sphere}
-For every smooth metric $g$ on $M=S^2$ or $\mathbb{RP}^2$, the
-symmetrized tangent lifts of every base-equidistributed sequence
-of closed $g$-geodesics equidistribute in $S_gM$.
+Let $M=S^2$ or $\mathbb{RP}^2$. For every smooth metric $g$ on $M$,
+if a sequence of closed $g$-geodesics is equidistributed on $M$,
+then its symmetrized tangent lifts equidistribute in $S^gM$.
 \end{corollary}
-% \begin{proof}[Proof of Corollary~\ref{cor:sphere}]
-% WRITE HERE — Proof of Corollary~\ref{cor:sphere} (cor:sphere).
-% \end{proof}
+\begin{proof}
+On $S^2$ take $\mu\in\mathcal P_g$ and write $u=\mu-1$ as a
+distribution relative to $\LiouvilleProb{g}$. Then $Xu=0$ and
+$u_0=u_1=0$. For $k\ge1$, the kernel of $\eta_-$ on smooth
+$k$th modes identifies with the holomorphic $k$-differentials,
+which vanish on the sphere \cite[Lemma~2.2(i)]{BLP}.
+This holds also for distributions by elliptic regularity on the
+base. Indeed, the principal symbol of $\eta_-$ on the coefficient
+is, up to a nonzero factor, $\xi(e_1)+i\xi(e_2)$ in an oriented
+orthonormal frame. Now \eqref{eq:fourier} gives
+$\eta_-u_{k+1}=-\eta_+u_{k-1}$, so induction starting at $k=1$
+gives $u_k=0$ for all $k>0$. The negative modes vanish by conjugation.
+This argument from \cite[Lemma~5.2]{BLP} requires no curvature
+assumption. Thus $\mathcal P_g=\{\LiouvilleProb{g}\}$ on $S^2$,
+and the same conclusion holds on $\mathbb{RP}^2$ by
+Lemma~\ref{lem:orientation-lift}. Apply Lemma~\ref{lem:upgrade}.
+\end{proof}
 
 \begin{remark}\label{rem:torus}
 On a flat torus $(M,g)$, there exists $\mu\in\mathcal P_g$
@@ -31,18 +45,71 @@ one can approximate $\LiouvilleProb{g}$ by individual periodic
 orbit probabilities even before symmetrization, using a single
 orientation and normalized arclength on each orbit.
 
-For a smooth closed oriented surface of genus greater than one
-without focal points, Gelfert and Ruggiero
-\cite[Theorems~A and~5.1]{GR} give a time-preserving quotient
-on a compact metric space. The quotient flow is expansive,
-topologically mixing and has local product structure.
-Their Corollary~6.4 gives periodic orbit specification for such
-a flow provided it has no fixed points.
+Assume first that $M$ is oriented, so its genus is greater than one.
+Let $\chi:S^gM\to Y$ be the time-preserving quotient of Gelfert and
+Ruggiero \cite[Theorem~A and Definition~4.1]{GR}. The quotient flow
+on the compact metric space $Y$ has periodic specification by
+Mamani \cite[Section~3 and Theorem~6.1]{Mamani}. Indeed, absence of
+focal points implies absence of conjugate points, and the equivalence
+relation in \cite[Section~3]{Mamani} is the same one. For the precise
+timing convention see the end of the proof of that theorem and
+\cite[Section~6.1, Proposition~6.2]{GR}.
 
-% \begin{proof}[Individual approximation without focal points]
-% WRITE HERE — Individual approximation without focal points (sec:conclusion).
-% GR, Theorem 3.2, Lemmas 3.4--3.5, 3.7, Corollary 3.8, Definition 4.1.
-% Check projected interval fibers, periodic lifts, absence of fixed points
-% and a.e. singleton fibers. Include the time error in specification and
-% descend from the orientation cover when necessary.
-% \end{proof}
+The fibers of the quotient are singletons or compact intervals.
+Indeed, by \cite[Theorem~3.2, Lemmas~3.4--3.5 and Definition~4.1]{GR}
+a nontrivial fiber is the projection of a transverse interval of
+parallel vectors cut out by a horosphere in a maximal flat strip.
+This projection is injective. A deck transformation identifying two
+of the vectors would preserve the strip and its longitudinal
+direction. Since the vectors are on the same transverse interval,
+its longitudinal shift would be zero. Its action on that interval
+would then have a fixed point, impossible for a nonidentity deck
+transformation. If a point of the quotient has period $T>0$, the
+time-$T$ map preserves its fiber and has a fixed point there by the
+interval fixed point theorem. In particular the quotient flow has
+no stationary points, since one would give arbitrarily short
+positive periods upstairs.
+
+The set of quotient points whose fibers have positive diameter is
+Borel, since those with diameter at least $1/n$ form a closed set
+for each $n$. By \cite[Lemma~3.7 and Corollary~3.8]{GR} its preimage
+consists of parallel unit vectors tangent to countably many
+projected periodic flat strips. For each strip these vectors form
+a two-dimensional set of $\LiouvilleProb{g}$-measure zero.
+
+We approximate $\chi_*\LiouvilleProb{g}$ by single periodic orbit
+probabilities. Fix finitely many
+continuous tests, a shadowing tolerance $\delta$ and a corresponding
+transition time $T>\delta$ (enlarging it merely shortens the
+required shadowing intervals). By invariance the desired integrals
+are the mean of the vectors of time averages over intervals of
+length $L$, with initial point distributed according to
+$\chi_*\LiouvilleProb{g}$. Approximate this mean by an equally weighted average of
+$k\ge3$ such vectors, using compactness and rational approximation
+of finite convex weights, with repetitions allowed.
+
+Apply specification with block endpoints $j(L+T)$, $0\le j\le k$.
+A periodic orbit shadows the prescribed segments within $\delta$
+on intervals of length $L$ starting at $j(L+T)+r_j$,
+$0\le j<k$, with $r_0=0$ and $|r_{j+1}-r_j|<\delta$.
+The gaps are $T\pm\delta$ and the period differs from $k(L+T)$
+by at most $k\delta$. The final endpoint can therefore differ from the period
+by at most $T+2k\delta$. For a test $f$ the shadowing error,
+averaged over the $k$ intervals, is at most its modulus of
+continuity at $\delta$. The gaps, the final endpoint error and the
+change of normalization from $kL$ to the period contribute at most
+\[
+ \frac{\|f\|_\infty}{kL}
+ \bigl((k-1)(T+\delta)+T+2k\delta+k(T+\delta)\bigr).
+\]
+This bound is uniform in $k$. Taking $\delta$ small and then $L$ large
+gives the claimed weak approximation.
+
+Lift the periodic probabilities by the periodic points just obtained.
+Time preservation ensures that their projections are the prescribed
+probabilities. Every weak limit of the lifts projects to
+$\chi_*\LiouvilleProb{g}$ and hence equals $\LiouvilleProb{g}$ by
+disintegration, since almost every fiber for this image measure
+is a singleton. On a nonorientable
+surface apply the argument to the orientation cover and project its
+periodic orbits. In either case symmetrization preserves the limit.
