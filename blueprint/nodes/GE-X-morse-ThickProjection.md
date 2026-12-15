@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ThickProjection
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Isometries.thy, proj_set_geodesic_same_basepoint and proj_set_thickening'"
 package: literature
 statement_inputs: [GE-X-morse-SegmentMap, GE-X-morse-Projection]
