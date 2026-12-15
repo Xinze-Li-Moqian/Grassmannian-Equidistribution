@@ -9265,3 +9265,10 @@
 {"at": "2026-12-15T03:16:17+00:00", "kind": "check", "summary": "lean: ok", "mode": "lean", "nodes": 1, "seconds": 11.3, "commit": "a17e50f260a5", "warnings": 2}
 {"at": "2026-12-15T03:16:25+00:00", "kind": "check", "summary": "structure: ok", "mode": "structure", "seconds": 1.9, "commit": "a17e50f260a5"}
 {"at": "2026-12-15T03:16:33+00:00", "kind": "check", "summary": "integration literature: PASS", "mode": "integration", "package": "literature", "nodes": 1, "seconds": 27.2, "commit": "a17e50f260a5", "evidence": "campaign/reviews/literature-integration-GE-X-morse-ThickProjection.json"}
+{"at": "2026-12-15T03:16:48+00:00", "kind": "status", "summary": "GE-X-morse-TriangleSide: statement-frozen -> sketched", "node": "GE-X-morse-TriangleSide", "branch": "formalize-thm11", "from": "statement-frozen", "to": "sketched"}
+{"at": "2026-12-15T03:16:48+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 11.2, "commit": "3ed1406462a9"}
+{"at": "2026-12-15T03:16:54+00:00", "kind": "status", "summary": "GE-X-morse-TriangleSide: sketched -> formalized", "node": "GE-X-morse-TriangleSide", "branch": "formalize-thm11", "from": "sketched", "to": "formalized"}
+{"at": "2026-12-15T03:16:54+00:00", "kind": "check", "summary": "set-status: ok", "mode": "set-status", "nodes": 1, "seconds": 6.0, "commit": "3ed1406462a9"}
+{"at": "2026-12-15T03:16:56+00:00", "kind": "completion", "summary": "accepted: campaign/reviews/GE-X-liouville-acceptance.md (verdict PASS)", "role": "lead", "dispatch": "ctx_1e7e60d0373b", "about_dispatch": "ctx_b57895ad923a"}
+{"at": "2026-12-15T03:17:02+00:00", "kind": "check", "summary": "lean: ok", "mode": "lean", "nodes": 1, "seconds": 8.1, "commit": "87cc074e02cb", "warnings": 2}
+{"at": "2026-12-15T03:17:16+00:00", "kind": "check", "summary": "integration literature: PASS", "mode": "integration", "package": "literature", "nodes": 1, "seconds": 21.8, "commit": "87cc074e02cb", "evidence": "campaign/reviews/literature-integration-GE-X-morse-TriangleSide.json"}
