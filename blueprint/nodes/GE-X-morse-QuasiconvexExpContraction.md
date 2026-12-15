@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.quasiconvexExpContraction
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.QuasiconvexExpContraction
 ---
 
 # GE-X-morse-QuasiconvexExpContraction: Exponential contraction of quasiconvex projections

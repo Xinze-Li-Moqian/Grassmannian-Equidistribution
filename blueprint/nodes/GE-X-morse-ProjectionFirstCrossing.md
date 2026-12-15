@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.projectionFirstCrossing
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ProjectionFirstCrossing
 ---
 
 # GE-X-morse-ProjectionFirstCrossing: First approximate crossing for nearest-point projections

@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.morseNearCase
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.NearCase
 ---
 
 # GE-X-morse-NearCase: Potential bound when both outer intervals approach the connector

@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.existsMorseFrame
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.FrameExists
 ---
 
 # GE-X-morse-FrameExists: Existence of a connector for large Gromov products
@@ -37,7 +39,7 @@ Outline. The detailed proof expansion follows the statement freeze.
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 350 Lean lines. Planned dependencies are [Frame](GE-X-morse-Frame.md), [TriangleSide](GE-X-morse-TriangleSide.md), [SegmentGeometry](GE-X-morse-SegmentGeometry.md), [ProjectionFirstCrossing](GE-X-morse-ProjectionFirstCrossing.md), [Geodesic](GE-X-morse-Geodesic.md), [QuasiconvexThickening](GE-X-morse-QuasiconvexThickening.md).
+Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 350 Lean lines. Planned dependencies are [Frame](GE-X-morse-Frame.md), [TriangleSide](GE-X-morse-TriangleSide.md), [SegmentGeometry](GE-X-morse-SegmentGeometry.md), [ProjectionFirstCrossing](GE-X-morse-ProjectionFirstCrossing.md), [ProjectionBounds](GE-X-morse-ProjectionBounds.md), [Geodesic](GE-X-morse-Geodesic.md), [QuasiconvexThickening](GE-X-morse-QuasiconvexThickening.md).
 
 ## Open issues
 

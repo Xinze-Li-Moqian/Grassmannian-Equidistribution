@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.projectionBounds
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ProjectionBounds
 ---
 
 # GE-X-morse-ProjectionBounds: Additive bounds for quasiconvex projections
@@ -39,7 +41,7 @@ Outline. The detailed proof expansion follows the statement freeze.
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 175 Lean lines. Planned dependencies are [Quasiconvex](GE-X-morse-Quasiconvex.md), [TriangleSide](GE-X-morse-TriangleSide.md), [FourPoint](GE-X-morse-FourPoint.md), [Projection](GE-X-morse-Projection.md).
+Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 175 Lean lines. Planned dependencies are [Quasiconvex](GE-X-morse-Quasiconvex.md), [TriangleSide](GE-X-morse-TriangleSide.md), [SegmentGeometry](GE-X-morse-SegmentGeometry.md), [FourPoint](GE-X-morse-FourPoint.md), [Projection](GE-X-morse-Projection.md).
 
 ## Open issues
 

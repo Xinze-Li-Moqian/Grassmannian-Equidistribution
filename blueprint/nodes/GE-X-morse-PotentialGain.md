@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.morsePotentialGain
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.PotentialGain
 ---
 
 # GE-X-morse-PotentialGain: A shorter interval with sufficient potential drop

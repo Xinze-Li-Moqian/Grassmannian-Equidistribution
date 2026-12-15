@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.quasiconvexThickening
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.QuasiconvexThickening
 ---
 
 # GE-X-morse-QuasiconvexThickening: Quasiconvexity of segments and their thickenings
