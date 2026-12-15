@@ -4,6 +4,7 @@ public import GrassmannianPorted.Paper.External.Liouville
 public import GrassmannianYangyang.Frozen.Geometry.AngularLaw
 public import GrassmannianYangyang.Frozen.Geometry.Area
 public import GrassmannianYangyang.Frozen.Geometry.GeodesicFlow
+import GrassmannianYangyang.Provider.Paper.ExternalLiouville
 
 @[expose] public noncomputable section
 
@@ -24,6 +25,7 @@ theorem externalLiouville
     (M : Type v) [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
     [CompactSpace M] [T2Space M] [SecondCountableTopology M] [ConnectedSpace M]
     [MeasurableSpace M] [BorelSpace M] :
-    GrassmannianEquidistribution.External.Liouville B M := by sorry
+    GrassmannianEquidistribution.External.Liouville B M :=
+  Provider.externalLiouville B M
 
 end GrassmannianYangyang
