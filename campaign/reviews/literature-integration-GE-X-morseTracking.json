@@ -1,0 +1,740 @@
+{
+ "schema": "campaign-integration-manifest/v2",
+ "package": "literature",
+ "nodes": [
+  "GE-X-morseTracking"
+ ],
+ "not_covered": [
+  "GE-T2.10",
+  "GE-T2.11",
+  "GE-T2.8",
+  "GE-X-BLP-genusZero",
+  "GE-X-GR-countable",
+  "GE-X-GR-model",
+  "GE-X-GR-spec",
+  "GE-X-GR-strip",
+  "GE-X-Han",
+  "GE-X-RHW",
+  "GE-X-abbondandoloMajer",
+  "GE-X-blpExpansion",
+  "GE-X-blpSmoothProjection",
+  "GE-X-blpSzego",
+  "GE-X-contrerasOliveira",
+  "GE-X-liStaffa",
+  "GE-X-liouville",
+  "GE-X-morse-ContinuousReplacement",
+  "GE-X-morse-ContinuousTracking",
+  "GE-X-morse-CylinderSearch",
+  "GE-X-morse-DyadicContraction",
+  "GE-X-morse-ForwardTracking",
+  "GE-X-morse-FourPoint",
+  "GE-X-morse-Frame",
+  "GE-X-morse-FrameExists",
+  "GE-X-morse-Geodesic",
+  "GE-X-morse-GeodesicTracking",
+  "GE-X-morse-Hyperbolic",
+  "GE-X-morse-NearCase",
+  "GE-X-morse-Potential",
+  "GE-X-morse-PotentialGain",
+  "GE-X-morse-Projection",
+  "GE-X-morse-ProjectionBounds",
+  "GE-X-morse-ProjectionFirstCrossing",
+  "GE-X-morse-Quasi",
+  "GE-X-morse-Quasiconvex",
+  "GE-X-morse-QuasiconvexExpContraction",
+  "GE-X-morse-QuasiconvexThickening",
+  "GE-X-morse-RadialContraction",
+  "GE-X-morse-ReplacementInterpolation",
+  "GE-X-morse-ReplacementLower",
+  "GE-X-morse-ReplacementMesh",
+  "GE-X-morse-ReplacementUpper",
+  "GE-X-morse-ReverseTracking",
+  "GE-X-morse-SameDeltaExtension",
+  "GE-X-morse-SegmentBetween",
+  "GE-X-morse-SegmentExpContraction",
+  "GE-X-morse-SegmentGeometry",
+  "GE-X-morse-SegmentMap",
+  "GE-X-morse-ThickProjection",
+  "GE-X-morse-ThinPolygons",
+  "GE-X-morse-TightFourPoint",
+  "GE-X-morse-TightFunction",
+  "GE-X-morse-TightGeodesic",
+  "GE-X-morse-TightMetric",
+  "GE-X-morse-TightRetraction",
+  "GE-X-morse-TriangleSide",
+  "GE-X-morseIndex",
+  "GE-X-swCriterion",
+  "GE-X-swOperator",
+  "GE-X-symplecticReturn",
+  "GE-X-whitneyApproximation",
+  "GE-X-whitneyEmbedding"
+ ],
+ "scope": "Operational readiness of the listed nodes at the commit and file hashes recorded here. Not a judgement of source fidelity, mathematical correctness or proof quality beyond the mechanical report, not an acceptance verdict, not coverage and not a global audit: those stay with the independent acceptance reviewer and the full build and axiom check (remote_verify.py).",
+ "conditional_on": {},
+ "at": "2026-12-15T04:32:04+00:00",
+ "commit": "5f8b0f42db6e95a6a433531785a36aa644708ed2",
+ "checkout": "/Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution",
+ "lake_dir": "formalization_Yangyang",
+ "verdict": "PASS",
+ "failed": [],
+ "generated_by": {
+  "script": "modules/verification/integration_check.py",
+  "skill_commit": null,
+  "min_status": "formalized",
+  "linters": true,
+  "build": false
+ },
+ "checks": [
+  {
+   "id": "integration-baseline",
+   "status": "SKIP",
+   "summary": "no separately pinned library",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "status",
+   "status": "PASS",
+   "summary": "1 node(s) at formalized or later",
+   "findings": [],
+   "notes": [
+    "package nodes not covered (below statement-frozen, superseded or not named): GE-T2.10, GE-T2.11, GE-T2.8, GE-X-BLP-genusZero, GE-X-GR-countable, GE-X-GR-model, GE-X-GR-spec, GE-X-GR-strip, GE-X-Han, GE-X-RHW, GE-X-abbondandoloMajer, GE-X-blpExpansion, GE-X-blpSmoothProjection, GE-X-blpSzego, GE-X-contrerasOliveira, GE-X-liStaffa, GE-X-liouville, GE-X-morse-ContinuousReplacement, GE-X-morse-ContinuousTracking, GE-X-morse-CylinderSearch, GE-X-morse-DyadicContraction, GE-X-morse-ForwardTracking, GE-X-morse-FourPoint, GE-X-morse-Frame, GE-X-morse-FrameExists, GE-X-morse-Geodesic, GE-X-morse-GeodesicTracking, GE-X-morse-Hyperbolic, GE-X-morse-NearCase, GE-X-morse-Potential, GE-X-morse-PotentialGain, GE-X-morse-Projection, GE-X-morse-ProjectionBounds, GE-X-morse-ProjectionFirstCrossing, GE-X-morse-Quasi, GE-X-morse-Quasiconvex, GE-X-morse-QuasiconvexExpContraction, GE-X-morse-QuasiconvexThickening, GE-X-morse-RadialContraction, GE-X-morse-ReplacementInterpolation, GE-X-morse-ReplacementLower, GE-X-morse-ReplacementMesh, GE-X-morse-ReplacementUpper, GE-X-morse-ReverseTracking, GE-X-morse-SameDeltaExtension, GE-X-morse-SegmentBetween, GE-X-morse-SegmentExpContraction, GE-X-morse-SegmentGeometry, GE-X-morse-SegmentMap, GE-X-morse-ThickProjection, GE-X-morse-ThinPolygons, GE-X-morse-TightFourPoint, GE-X-morse-TightFunction, GE-X-morse-TightGeodesic, GE-X-morse-TightMetric, GE-X-morse-TightRetraction, GE-X-morse-TriangleSide, GE-X-morseIndex, GE-X-swCriterion, GE-X-swOperator, GE-X-symplecticReturn, GE-X-whitneyApproximation, GE-X-whitneyEmbedding"
+   ],
+   "details": {
+    "GE-X-morseTracking": "formalized"
+   }
+  },
+  {
+   "id": "node-gates",
+   "status": "PASS",
+   "summary": "structure, graph, status and review gates pass (reviewer identities and independence)",
+   "findings": [],
+   "notes": [
+    "GE-X-morseTracking: reviewer confirms intended Lean meaning of divByZero (see --review GE-X-morseTracking)"
+   ],
+   "details": {
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-X-morseTracking --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-literature/20261215T043049Z/blueprint.err"
+   }
+  },
+  {
+   "id": "lean",
+   "status": "PASS",
+   "summary": "frozen module shape, body, inputs and provider pass; lean state matches each status",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-X-morseTracking": "proved"
+   }
+  },
+  {
+   "id": "fingerprints",
+   "status": "PASS",
+   "summary": "live fingerprints equal the recorded ones",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-X-morseTracking": {
+     "recorded": "n1:000000001f8b6c83",
+     "live": "n1:000000001f8b6c83"
+    }
+   }
+  },
+  {
+   "id": "consumer-uses",
+   "status": "SKIP",
+   "summary": "no definition and no declared consumer use among the checked nodes",
+   "findings": [],
+   "notes": [],
+   "details": {}
+  },
+  {
+   "id": "importers",
+   "status": "PASS",
+   "summary": "31 frozen node(s) outside the package that import a changed package module keep their recorded fingerprints",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "changed_modules": {
+     "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking": [
+      "GE-X-morseTracking"
+     ],
+     "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking": [
+      "GE-X-morseTracking"
+     ]
+    },
+    "importers": {
+     "GE-C1.2": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-L4.1": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-L4.2": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-P4.3": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-P5.3": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S4-actual": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S4-count": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S4-crofton": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S4-densityAngle": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S4-diverge": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S4-end": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S4-first": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S4-linked": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S4-orbit": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S4-radon": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S4-short": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S4-tangent": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S4-test": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S4-track": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S5-current": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S5-diagonal": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S5-limit": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S5-log": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S5-moments": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S5-penalty": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S5-residual": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S5-uniform": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S5-variation": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-S6-O": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-T1.1": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "GE-T1.4": [
+      "GrassmannianYangyang.Frozen.Paper.ExternalMorseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ]
+    },
+    "global_instance_attributes": {},
+    "command": "check_blueprint.py --root /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/blueprint --lean GE-C1.2 GE-L4.1 GE-L4.2 GE-P4.3 GE-P5.3 GE-S4-actual GE-S4-count GE-S4-crofton GE-S4-densityAngle GE-S4-diverge GE-S4-end GE-S4-first GE-S4-linked GE-S4-orbit GE-S4-radon GE-S4-short GE-S4-tangent GE-S4-test GE-S4-track GE-S5-current GE-S5-diagonal GE-S5-limit GE-S5-log GE-S5-moments GE-S5-penalty GE-S5-residual GE-S5-uniform GE-S5-variation GE-S6-O GE-T1.1 GE-T1.4 --json",
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-literature/20261215T043049Z/importers.err",
+    "fingerprints": {
+     "GE-C1.2": {
+      "recorded": "n1:00000000495c6e5f",
+      "live": "n1:00000000495c6e5f"
+     },
+     "GE-L4.1": {
+      "recorded": "n1:00000000b59f2af5",
+      "live": "n1:00000000b59f2af5"
+     },
+     "GE-L4.2": {
+      "recorded": "n1:00000000ebd18a6b",
+      "live": "n1:00000000ebd18a6b"
+     },
+     "GE-P4.3": {
+      "recorded": "n1:00000000e72ba411",
+      "live": "n1:00000000e72ba411"
+     },
+     "GE-P5.3": {
+      "recorded": "n1:00000000fa227152",
+      "live": "n1:00000000fa227152"
+     },
+     "GE-S4-actual": {
+      "recorded": "n1:0000000046748c5b",
+      "live": "n1:0000000046748c5b"
+     },
+     "GE-S4-count": {
+      "recorded": "n1:0000000042d6ab68",
+      "live": "n1:0000000042d6ab68"
+     },
+     "GE-S4-crofton": {
+      "recorded": "n1:00000000f2d97084",
+      "live": "n1:00000000f2d97084"
+     },
+     "GE-S4-densityAngle": {
+      "recorded": "n1:00000000cd4d6c6b",
+      "live": "n1:00000000cd4d6c6b"
+     },
+     "GE-S4-diverge": {
+      "recorded": "n1:0000000007e8895b",
+      "live": "n1:0000000007e8895b"
+     },
+     "GE-S4-end": {
+      "recorded": "n1:000000004da5250e",
+      "live": "n1:000000004da5250e"
+     },
+     "GE-S4-first": {
+      "recorded": "n1:00000000e1ce3674",
+      "live": "n1:00000000e1ce3674"
+     },
+     "GE-S4-linked": {
+      "recorded": "n1:000000009235c8d9",
+      "live": "n1:000000009235c8d9"
+     },
+     "GE-S4-orbit": {
+      "recorded": "n1:0000000052a3b8fc",
+      "live": "n1:0000000052a3b8fc"
+     },
+     "GE-S4-radon": {
+      "recorded": "n1:00000000e0cbffd1",
+      "live": "n1:00000000e0cbffd1"
+     },
+     "GE-S4-short": {
+      "recorded": "n1:0000000054f6bfc9",
+      "live": "n1:0000000054f6bfc9"
+     },
+     "GE-S4-tangent": {
+      "recorded": "n1:0000000065ad518b",
+      "live": "n1:0000000065ad518b"
+     },
+     "GE-S4-test": {
+      "recorded": "n1:00000000ca4d0b5e",
+      "live": "n1:00000000ca4d0b5e"
+     },
+     "GE-S4-track": {
+      "recorded": "n1:0000000003eb1283",
+      "live": "n1:0000000003eb1283"
+     },
+     "GE-S5-current": {
+      "recorded": "n1:00000000a721c9cf",
+      "live": "n1:00000000a721c9cf"
+     },
+     "GE-S5-diagonal": {
+      "recorded": "n1:00000000318ea4c5",
+      "live": "n1:00000000318ea4c5"
+     },
+     "GE-S5-limit": {
+      "recorded": "n1:00000000022134dd",
+      "live": "n1:00000000022134dd"
+     },
+     "GE-S5-log": {
+      "recorded": "n1:0000000059e26eac",
+      "live": "n1:0000000059e26eac"
+     },
+     "GE-S5-moments": {
+      "recorded": "n1:00000000373e23df",
+      "live": "n1:00000000373e23df"
+     },
+     "GE-S5-penalty": {
+      "recorded": "n1:0000000066987d79",
+      "live": "n1:0000000066987d79"
+     },
+     "GE-S5-residual": {
+      "recorded": "n1:00000000f8b0a8de",
+      "live": "n1:00000000f8b0a8de"
+     },
+     "GE-S5-uniform": {
+      "recorded": "n1:000000006b1ddb73",
+      "live": "n1:000000006b1ddb73"
+     },
+     "GE-S5-variation": {
+      "recorded": "n1:000000000fce1db2",
+      "live": "n1:000000000fce1db2"
+     },
+     "GE-S6-O": {
+      "recorded": "n1:00000000c803fc51",
+      "live": "n1:00000000c803fc51"
+     },
+     "GE-T1.1": {
+      "recorded": "n1:000000003c2782d0",
+      "live": "n1:000000003c2782d0"
+     },
+     "GE-T1.4": {
+      "recorded": "n1:0000000035db2f95",
+      "live": "n1:0000000035db2f95"
+     }
+    }
+   }
+  },
+  {
+   "id": "freeze-to-current",
+   "status": "PASS",
+   "summary": "node identity unchanged since each freeze; frozen modules changed only in permitted ways",
+   "findings": [],
+   "notes": [
+    "GE-X-morseTracking: reclassified from an external stub since the freeze ca4738c1cd0f"
+   ],
+   "details": {
+    "GE-X-morseTracking": {
+     "freeze_commit": "ca4738c1cd0f6ff84de996b796cb447860745a85",
+     "freeze_subject": "Freeze GE-D5-class and GE-X-morseTracking (priority: unblocks selection and currents)",
+     "module_changes": [
+      "imports its provider",
+      "body links the provider"
+     ]
+    }
+   }
+  },
+  {
+   "id": "review-chronology",
+   "status": "PASS",
+   "summary": "statement reviews precede the freeze (or, for a node shared only after a package-internal freeze, review the unchanged frozen statement); reviewers precede their verdicts; nothing changed after acceptance",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-X-morseTracking": {
+     "freeze_commit": "ca4738c1cd0f6ff84de996b796cb447860745a85",
+     "statement_review_required": true,
+     "reviews": [
+      {
+       "reviewer": "ctx_5a844ccc4a16",
+       "scope": "statement",
+       "launched": "2026-12-14T00:47:30+00:00",
+       "verdict_commit": "b23ce4bf9246f91ec743df03927c9965bca48d89"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "import-closure",
+   "status": "PASS",
+   "summary": "frozen modules import only upstream, statement inputs' frozen modules and their provider; no cycle",
+   "findings": [],
+   "notes": [
+    "not imported by the roots ['GrassmannianYangyang'] (the full build and axiom check still covers every node's modules and their imports): formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ExternalMorseTracking.lean, formalization_Yangyang/GrassmannianYangyang/Library/Hyperbolic/ExternalMorseTracking.lean"
+   ],
+   "details": {
+    "GE-X-morseTracking": {
+     "frozen_upstream_imports": [
+      "Mathlib.Topology.MetricSpace.HausdorffDistance",
+      "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+     ],
+     "frozen_project_imports": [
+      "GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking"
+     ],
+     "provider_project_imports": [
+      "GrassmannianYangyang.Frozen.Hyperbolic.ContinuousReplacement",
+      "GrassmannianYangyang.Frozen.Hyperbolic.ContinuousTracking",
+      "GrassmannianYangyang.Frozen.Hyperbolic.CylinderSearch",
+      "GrassmannianYangyang.Frozen.Hyperbolic.DyadicContraction",
+      "GrassmannianYangyang.Frozen.Hyperbolic.ForwardTracking",
+      "GrassmannianYangyang.Frozen.Hyperbolic.FourPoint",
+      "GrassmannianYangyang.Frozen.Hyperbolic.Frame",
+      "GrassmannianYangyang.Frozen.Hyperbolic.FrameExists",
+      "GrassmannianYangyang.Frozen.Hyperbolic.Geodesic",
+      "GrassmannianYangyang.Frozen.Hyperbolic.GeodesicTracking",
+      "GrassmannianYangyang.Frozen.Hyperbolic.Hyperbolic",
+      "GrassmannianYangyang.Frozen.Hyperbolic.NearCase",
+      "GrassmannianYangyang.Frozen.Hyperbolic.Potential",
+      "GrassmannianYangyang.Frozen.Hyperbolic.PotentialGain",
+      "GrassmannianYangyang.Frozen.Hyperbolic.Projection",
+      "GrassmannianYangyang.Frozen.Hyperbolic.ProjectionBounds",
+      "GrassmannianYangyang.Frozen.Hyperbolic.ProjectionFirstCrossing",
+      "GrassmannianYangyang.Frozen.Hyperbolic.Quasi",
+      "GrassmannianYangyang.Frozen.Hyperbolic.Quasiconvex",
+      "GrassmannianYangyang.Frozen.Hyperbolic.QuasiconvexExpContraction",
+      "GrassmannianYangyang.Frozen.Hyperbolic.QuasiconvexThickening",
+      "GrassmannianYangyang.Frozen.Hyperbolic.RadialContraction",
+      "GrassmannianYangyang.Frozen.Hyperbolic.ReplacementInterpolation",
+      "GrassmannianYangyang.Frozen.Hyperbolic.ReplacementLower",
+      "GrassmannianYangyang.Frozen.Hyperbolic.ReplacementMesh",
+      "GrassmannianYangyang.Frozen.Hyperbolic.ReplacementUpper",
+      "GrassmannianYangyang.Frozen.Hyperbolic.ReverseTracking",
+      "GrassmannianYangyang.Frozen.Hyperbolic.SameDeltaExtension",
+      "GrassmannianYangyang.Frozen.Hyperbolic.SegmentBetween",
+      "GrassmannianYangyang.Frozen.Hyperbolic.SegmentExpContraction",
+      "GrassmannianYangyang.Frozen.Hyperbolic.SegmentGeometry",
+      "GrassmannianYangyang.Frozen.Hyperbolic.SegmentMap",
+      "GrassmannianYangyang.Frozen.Hyperbolic.ThickProjection",
+      "GrassmannianYangyang.Frozen.Hyperbolic.ThinPolygons",
+      "GrassmannianYangyang.Frozen.Hyperbolic.TightFourPoint",
+      "GrassmannianYangyang.Frozen.Hyperbolic.TightFunction",
+      "GrassmannianYangyang.Frozen.Hyperbolic.TightGeodesic",
+      "GrassmannianYangyang.Frozen.Hyperbolic.TightMetric",
+      "GrassmannianYangyang.Frozen.Hyperbolic.TightRetraction",
+      "GrassmannianYangyang.Frozen.Hyperbolic.TriangleSide",
+      "GrassmannianYangyang.Library.Hyperbolic.ContinuousReplacement",
+      "GrassmannianYangyang.Library.Hyperbolic.ContinuousTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.CylinderSearch",
+      "GrassmannianYangyang.Library.Hyperbolic.DyadicContraction",
+      "GrassmannianYangyang.Library.Hyperbolic.ForwardTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.FourPoint",
+      "GrassmannianYangyang.Library.Hyperbolic.FrameExists",
+      "GrassmannianYangyang.Library.Hyperbolic.GeodesicTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.NearCase",
+      "GrassmannianYangyang.Library.Hyperbolic.PotentialGain",
+      "GrassmannianYangyang.Library.Hyperbolic.ProjectionBounds",
+      "GrassmannianYangyang.Library.Hyperbolic.ProjectionFirstCrossing",
+      "GrassmannianYangyang.Library.Hyperbolic.QuasiconvexExpContraction",
+      "GrassmannianYangyang.Library.Hyperbolic.QuasiconvexThickening",
+      "GrassmannianYangyang.Library.Hyperbolic.RadialContraction",
+      "GrassmannianYangyang.Library.Hyperbolic.ReplacementInterpolation",
+      "GrassmannianYangyang.Library.Hyperbolic.ReplacementLower",
+      "GrassmannianYangyang.Library.Hyperbolic.ReplacementMesh",
+      "GrassmannianYangyang.Library.Hyperbolic.ReplacementUpper",
+      "GrassmannianYangyang.Library.Hyperbolic.ReverseTracking",
+      "GrassmannianYangyang.Library.Hyperbolic.SameDeltaExtension",
+      "GrassmannianYangyang.Library.Hyperbolic.SegmentExpContraction",
+      "GrassmannianYangyang.Library.Hyperbolic.SegmentGeometry",
+      "GrassmannianYangyang.Library.Hyperbolic.ThickProjection",
+      "GrassmannianYangyang.Library.Hyperbolic.ThinPolygons",
+      "GrassmannianYangyang.Library.Hyperbolic.TightFourPoint",
+      "GrassmannianYangyang.Library.Hyperbolic.TightGeodesic",
+      "GrassmannianYangyang.Library.Hyperbolic.TightMetric",
+      "GrassmannianYangyang.Library.Hyperbolic.TightRetraction",
+      "GrassmannianYangyang.Library.Hyperbolic.TightSpanAssembly",
+      "GrassmannianYangyang.Library.Hyperbolic.TriangleSide"
+     ]
+    },
+    "reached_from_roots": {
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ExternalMorseTracking.lean": false,
+     "formalization_Yangyang/GrassmannianYangyang/Library/Hyperbolic/ExternalMorseTracking.lean": false
+    }
+   }
+  },
+  {
+   "id": "provider-chronology",
+   "status": "PASS",
+   "summary": "providers and package-only helpers were first committed after their node's freeze",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "GE-X-morseTracking": {
+     "freeze_commit": "ca4738c1cd0f6ff84de996b796cb447860745a85",
+     "provider": "formalization_Yangyang/GrassmannianYangyang/Library/Hyperbolic/ExternalMorseTracking.lean",
+     "provider_added": "99c8aadf3fb542ac5dc1aaec245a5a3986dbf9df"
+    }
+   }
+  },
+  {
+   "id": "file-hashes",
+   "status": "PASS",
+   "summary": "every module, node, root, pin and evidence file is committed and unchanged against HEAD",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "commit": "5700181d21bc4096a206e4e9b9dae99a1a90f14f",
+    "branch": "formalize-thm11",
+    "files": {
+     "modules": {
+      "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ExternalMorseTracking.lean": {
+       "sha256": "85229c04a665f248c3f0d8e9777e73025fe2afaa18e1da9be60d08911669976a",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/GrassmannianYangyang/Library/Hyperbolic/ExternalMorseTracking.lean": {
+       "sha256": "1888307295a61b6d4465eccf8080adede4bdf1203b0b8ff2adf775a62b651504",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "nodes": {
+      "blueprint/nodes/GE-X-morseTracking.md": {
+       "sha256": "2667523a9087564731b7a4182519064bfd1b415faf8fca8738122f221e2a390b",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "roots": {
+      "formalization_Yangyang/GrassmannianYangyang.lean": {
+       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "pins": {
+      "formalization_Yangyang/lean-toolchain": {
+       "sha256": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lakefile.toml": {
+       "sha256": "920999f396097621c7dc17c2bf123793ee20cd16f5be8b879da198b74c1be076",
+       "tracked": true,
+       "clean": true
+      },
+      "formalization_Yangyang/lake-manifest.json": {
+       "sha256": "46d51ffe7cd25a57e5e8bd2329287202f7f3f5aec69a455ca5c41b7525ce1771",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "config": {
+      "formalization.json": {
+       "sha256": "2eb2eb096232977a6d923ebf5ff523c9cdfba16b47c0e5a6ee0217ff0e858658",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "evidence": {
+      "campaign/reviews/geodesics-tracking-statement-v1.md": {
+       "sha256": "be56767d297eac1835950ba023fcaf023e031e23935a9092f55901dbce423732",
+       "tracked": true,
+       "clean": true
+      }
+     },
+     "mentioned": {}
+    }
+   }
+  },
+  {
+   "id": "source-provenance",
+   "status": "PASS",
+   "summary": "paper/main.pdf matches the inventory's source_sha256",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "inventory": "blueprint/inventory.json",
+    "source": "paper/main.pdf",
+    "recorded_sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4",
+    "sha256": "f8e3c191b0c887dbd7b453b191f7f56a2994d0ea077eb9c428ff514ee852f8c4"
+   }
+  },
+  {
+   "id": "quality",
+   "status": "PASS",
+   "summary": "2 module(s) meet the code standard, linters included (frozen modules are reported, not failed)",
+   "findings": [],
+   "notes": [
+    "[frozen] formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ExternalMorseTracking.lean: linter@0 /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ExternalMorseTracking. [linter.style.longLine]",
+    "[frozen] formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ExternalMorseTracking.lean: linter@0 /Users/yli68/Documents/AI4Math/Grassmannian-Equidistribution/formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ExternalMorseTracking. [linter.style.longLine]"
+   ],
+   "details": {
+    "files": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ExternalMorseTracking.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Hyperbolic/ExternalMorseTracking.lean"
+    ],
+    "linters": true,
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-literature/20261215T043049Z/quality.out"
+   }
+  },
+  {
+   "id": "joint-import",
+   "status": "PASS",
+   "summary": "2 module(s) import together without a name clash (0 declare unnamed instances)",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "imported": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ExternalMorseTracking.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Hyperbolic/ExternalMorseTracking.lean"
+    ],
+    "package": [
+     "formalization_Yangyang/GrassmannianYangyang/Frozen/Paper/ExternalMorseTracking.lean",
+     "formalization_Yangyang/GrassmannianYangyang/Library/Hyperbolic/ExternalMorseTracking.lean"
+    ],
+    "with_unnamed_instances": [],
+    "exit": 0,
+    "log": "formalization_Yangyang/.lake/logs/integration-literature/20261215T043049Z/joint-import.out"
+   }
+  },
+  {
+   "id": "holes",
+   "status": "PASS",
+   "summary": "no sorry, admit or axiom in the package's modules outside frozen stubs",
+   "findings": [],
+   "notes": [],
+   "details": {
+    "exit": 0,
+    "hits": []
+   }
+  },
+  {
+   "id": "config-pins",
+   "status": "PASS",
+   "summary": "configuration valid; lakefile, lake-manifest and installed packages agree on the pins, with no tracked changes in the installed packages",
+   "findings": [],
+   "notes": [
+    "14 configured model(s) not listable here (checked at launch)",
+    "pin files changed since the freeze ca4738c1cd0f: formalization_Yangyang/lake-manifest.json, formalization_Yangyang/lakefile.toml (the fingerprints above were computed at the current pins)"
+   ],
+   "details": {
+    "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "packages": {
+     "mathlib": "a7bad5ae42e320dcf36ebf887120108d5239c727",
+     "TauCeti": "c7c4564a2d2b8569c6b0b754ab2de02515355909",
+     "plausible": "10a034bc597af9a00d9a375e525ec4a2cc927a07",
+     "LeanSearchClient": "ea7f49dfb79d83c4be55752d361cac9a90586fb4",
+     "importGraph": "8ed31b1765ebc5b43f2076e6c166c578db04cc12",
+     "proofwidgets": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a",
+     "aesop": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+     "Qq": "7a1919c71246628c549c802b971212a21af77eb3",
+     "batteries": "9366b6c3c179c5467e413af7137bd07c5e3b573b",
+     "Cli": "ede83ee5d3be8ccd213d851768a67f53536c52b1"
+    },
+    "unverified_packages": [],
+    "config_exit": 0
+   }
+  }
+ ],
+ "logs": "formalization_Yangyang/.lake/logs/integration-literature/20261215T043049Z"
+}
