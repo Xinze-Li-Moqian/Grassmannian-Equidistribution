@@ -1,6 +1,7 @@
 module
 
 public import GrassmannianYangyang.Frozen.Hyperbolic.TightFunction
+import GrassmannianYangyang.Library.Hyperbolic.TightFourPoint
 
 /-!
 # TightFourPoint
@@ -24,6 +25,7 @@ theorem tightFourPoint {X : Type*} [MetricSpace X] [Nonempty X] {K : ℝ}
     (hf : IsTightFunction f) (hg : IsTightFunction g) (hh : IsTightFunction h)
     (hj : IsTightFunction j) :
     let D : (X → ℝ) → (X → ℝ) → ℝ := fun u v => ⨆ x : X, |u x - v x|
-    D f h + D g j ≤ max (D f g + D h j) (D f j + D g h) + K := by sorry
+    D f h + D g j ≤ max (D f g + D h j) (D f j + D g h) + K :=
+  GrassmannianYangyang.Library.Hyperbolic.tightFourPoint hX hf hg hh hj
 
 end GrassmannianYangyang.Hyperbolic
