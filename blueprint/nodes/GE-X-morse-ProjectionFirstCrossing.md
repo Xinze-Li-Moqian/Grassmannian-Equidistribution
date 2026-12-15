@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.projectionFirstCrossing
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ProjectionFirstCrossing
 lean_fingerprint: n1:00000000cff8aba7
+provider_target: GrassmannianYangyang.Library.Hyperbolic.projectionFirstCrossing
+provider_module: GrassmannianYangyang.Library.Hyperbolic.ProjectionFirstCrossing
+layer: library
 ---
 
 # GE-X-morse-ProjectionFirstCrossing: First approximate crossing for nearest-point projections
@@ -38,23 +41,31 @@ The nearest-point selection p need not be continuous. η is strictly larger than
 
 ## Proof
 
-Outline. Use the infimum of the strict superlevel set for projected distance. Approximate it from each side using continuity of the original path and the coarse additive projection bound.
+Outline. Take the infimum of the strict superlevel set for the projected distance. Apply continuity to the original path at that boundary and transfer its local distance estimate to the projections. The choice of witness depends on whether the boundary itself lies in the strict superlevel set.
 
 ### Step 1: Locate the first possible strict crossing
 
-Justification: Put $F(t)=d(p(a),p(t))$ and let $S$ be the set of parameters in $[a,b]$ with $F(t)>d$. If $S$ is empty, $F(b)=d$ by the endpoint hypothesis and $t=b$ works. If $S$ is nonempty, let $t_0=\inf S$, which lies in $[a,b]$. ProjectionBounds gives $F(t)\le d(f(a),f(t))+4\delta+2K$. Because $d\ge4\eta+2K>4\delta+2K$, continuity of $f$ within the interval at $a$ gives a right-hand neighborhood of $a$ without points of $S$. Hence $t_0>a$.
+Justification: Write $F(t)=\operatorname{dist}(p(a),p(t))$ and $S=\{t\in[a,b]\mid F(t)>d\}$. The product bound gives $\delta\ge0$, quasiconvexity gives $K\ge0$, and $\eta>\delta$, so $4\eta+2K\ge0$ and hence $d\ge0$. If $S$ is empty, $F(s)\le d$ on all of $[a,b]$, and the hypothesis $d\le F(b)$ gives $F(b)=d$. Take $t=b$. If $S$ is nonempty, put $c=\inf S$. The left endpoint bounds $S$ below, so $a\le c$. Any member of $S$ lies above $c$ and at or below $b$, so $c\le b$. For $a\le s<c$, we have $s\in[a,b]$. The inequality $F(s)>d$ would put $s$ in $S$ and give $c\le s$. Thus every such $s$ satisfies $F(s)\le d$. The AFP source instead takes the supremum of parameters whose whole prefix satisfies the bound. [AFP Morse_Gromov_Theorem.thy, first crossing](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L256)
 
-### Step 2: Compare parameters close to the crossing
+### Step 2: Bound the change in the projection near the boundary
 
-Justification: By continuity within the interval at $t_0$, choose $t<t_0$ in $[a,b]$ close enough to $t_0$ and $u\in S$ close enough to $t_0$ that $d(f(t),f(u))<4(\eta-\delta)$. The existence of the second choice follows from the infimum property, including the case $u=t_0$. Every parameter in $[a,t]$ is strictly below the infimum of $S$, so its projected distance is at most $d$. Conversely $d<F(u)\le F(t)+d(p(t),p(u))\le F(t)+d(f(t),f(u))+4\delta+2K<F(t)+4\eta+2K$. Thus $F(t)$ belongs to the stated interval and every parameter through $t$ has the claimed prefix bound. [AFP Morse_Gromov_Theorem.thy, quasi_convex_projection_small_gaps](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L256).
+Justification: Since $c\in[a,b]$ and $4(\eta-\delta)>0$, continuity within $[a,b]$ gives $r>0$ with $\operatorname{dist}(f(u),f(c))<4(\eta-\delta)$ whenever $u\in[a,b]$ and $|u-c|<r$. The additive part of [ProjectionBounds](GE-X-morse-ProjectionBounds.md) at $f(u)$ and $f(c)$, with the two supplied projections to $G$, gives $\operatorname{dist}(p(u),p(c))\le\operatorname{dist}(f(u),f(c))+4\delta+2K<4\eta+2K$.
+
+### Step 3: Choose the last parameter needed for the prefix
+
+Justification: If $F(c)\le d$, take $t=c$. The prefix follows from Step 1 for $s<c$ and the case hypothesis at equality. Since $r>0$, the infimum property gives $u\in S$ with $c\le u<c+r$, so $|u-c|<r$. Then $d<F(u)\le F(c)+\operatorname{dist}(p(u),p(c))<F(c)+4\eta+2K$, which gives the lower endpoint of the required distance interval. If $F(c)>d$, then $c>a$ because $F(a)=0\le d$. Put $e=\min(r/2,(c-a)/2)>0$ and $t=c-e$. The bounds $e\le(c-a)/2$ and $e\le r/2$ give $t\in[a,b]$, $t<c$ and $|t-c|<r$. The whole prefix through $t$ lies below $c$, so $F(t)\le d$ and the prefix bound holds. Also $d<F(c)\le F(t)+\operatorname{dist}(p(t),p(c))<F(t)+4\eta+2K$, giving the lower distance bound in this case.
+
+### Step 4: Obtain suffix control by reversing the parameter
+
+Justification: For the reverse source lemma, use $u\mapsto f(-u)$ and $u\mapsto p(-u)$ on $[-b,-a]$. Negation carries this interval to $[a,b]$, so the reflected map satisfies the same projection condition and is continuous there. Its initial projected point is $p(b)$, and symmetry of distance gives the same endpoint threshold. A reflected prefix $[-b,u]$ corresponds to $[-u,b]$, giving suffix control based at $p(b)$. The frozen theorem is the prefix assertion. [AFP Morse_Gromov_Theorem.thy, reflected crossing](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L429)
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 155 Lean lines. Planned dependencies are [ProjectionBounds](GE-X-morse-ProjectionBounds.md).
+The library provider `GrassmannianYangyang.Library.Hyperbolic.projectionFirstCrossing` uses the additive estimate from the frozen declaration [ProjectionBounds](GE-X-morse-ProjectionBounds.md). It applies `Metric.continuousOn_iff` to $f$ and uses the real infimum of the strict superlevel set to obtain the prefix bound for the selected projections. Projecting the nonnegativity field of `IsQuasiconvex` brings [SegmentBetween](GE-X-morse-SegmentBetween.md) into the elaborated proof through the definition's witness-segment clause.
 
 ## Open issues
 
-- [note] The statement is frozen and the provider proof remains open.
+- [note] The source uses the supremum of bounded prefixes. The infimum formulation checks membership at the boundary separately, so the argument applies to arbitrary nearest-point selections satisfying the frozen hypotheses.
 
 ## Review log
 
