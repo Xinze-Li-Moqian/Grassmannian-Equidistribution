@@ -1,0 +1,7 @@
+'Grassmannian.Microlocal.scalarReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.weakGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Transport.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Transport.adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.supportInclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.conjugateMember' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
