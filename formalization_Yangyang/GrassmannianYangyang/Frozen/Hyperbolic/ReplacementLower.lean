@@ -2,6 +2,7 @@ module
 
 public import GrassmannianYangyang.Frozen.Hyperbolic.Quasi
 public import Mathlib.Topology.MetricSpace.Lipschitz
+import GrassmannianYangyang.Library.Hyperbolic.ReplacementLower
 
 /-!
 # ReplacementLower
@@ -28,6 +29,8 @@ theorem replacementLower {X : Type*} [MetricSpace X] {a b L C : ℝ}
       dist (g s) (g t) = dist (f (p i)) (f (p (i+1))) / (p (i+1) - p i) * |s-t|)
     (hearly : ∀ i : ℕ, i+2 < n → p (i+1) - p i = C/L)
     (hlip : LipschitzOnWith (Real.toNNReal (2*L)) g (Icc a b)) :
-    ∀ s t : ℝ, s ∈ Icc a b → t ∈ Icc a b → |s-t|/L - 4*C ≤ dist (g s) (g t) := by sorry
+    ∀ s t : ℝ, s ∈ Icc a b → t ∈ Icc a b → |s-t|/L - 4*C ≤ dist (g s) (g t) :=
+  GrassmannianYangyang.Library.Hyperbolic.replacementLower hf hC hn hp₀ hpn hwidth hknots
+    hcells hearly hlip
 
 end GrassmannianYangyang.Hyperbolic
