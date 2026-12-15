@@ -1,7 +1,7 @@
 ---
 id: GE-X-morseIndex
 kind: theorem
-status: statement-frozen
+status: formalized
 source: "PSU Def. 3.7.14 and Thm. 3.7.18 pp. 97–100 · paper/sections/02-preliminaries.tex:50-55 · overleaf/sections/02-preliminaries.tex:90-97"
 package: literature
 statement_inputs: [GE-D1-metric, GE-D1-jacobi]
@@ -11,7 +11,6 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
-external: true
 lean_target: GrassmannianYangyang.morseIndex
 lean_module: GrassmannianYangyang.Frozen.Paper.MorseIndex
 lean_fingerprint: n1:00000000a981ca77

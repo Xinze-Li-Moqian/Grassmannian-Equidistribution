@@ -3,6 +3,7 @@ module
 public import GrassmannianPorted.Paper.External.MorseIndex
 public import GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 public import GrassmannianYangyang.Frozen.Geometry.SmoothMetric
+import GrassmannianYangyang.Provider.Paper.MorseIndex
 
 @[expose] public section
 
@@ -20,6 +21,7 @@ theorem morseIndex
     (B : Type u) [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B]
     (M : Type v) [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
     [CompactSpace M] [T2Space M] [SecondCountableTopology M] [ConnectedSpace M] :
-    GrassmannianEquidistribution.External.MorseIndex B M := by sorry
+    GrassmannianEquidistribution.External.MorseIndex B M :=
+  GrassmannianYangyang.Provider.morseIndex B M
 
 end GrassmannianYangyang
