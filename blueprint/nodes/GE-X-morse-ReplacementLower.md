@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ReplacementLower
 kind: lemma
-status: formalized
+status: accepted
 source: "Isometries.thy, quasi_geodesic_made_lipschitz (2910–3150)"
 package: literature
 statement_inputs: [GE-X-morse-Quasi]
@@ -77,3 +77,4 @@ The library provider `GrassmannianYangyang.Library.Hyperbolic.replacementLower` 
 
 - 2026-12-14 | reviewer: ctx_14a975911418 | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave2-review.md
 - 2026-12-14 | reviewer: ctx_6571476a1c3f | scope: expansion | verdict: pass | campaign/reviews/lead-18-replacement-lower-expansion.md
+- 2026-12-14 | reviewer: ctx_a159ad579b74 | scope: acceptance | verdict: pass | campaign/reviews/lead-18-replacement-lower-acceptance.md
