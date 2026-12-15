@@ -20,6 +20,8 @@ open GrassmannianYangyang.Hyperbolic (IsTightFunction)
 
 namespace GrassmannianYangyang.Library.Hyperbolic
 
+section
+
 variable {X : Type*} [MetricSpace X]
 
 private def Admissible (f : X → ℝ) : Prop :=
@@ -150,6 +152,8 @@ private lemma retract_nonexpansive [Nonempty X] {f g : X → ℝ} {r : ℝ}
   exact abs_sub_le_iff.mpr
     ⟨hbound hf fun n => (abs_sub_le_iff.mp (hiter n x)).1,
       hbound hg fun n => (abs_sub_le_iff.mp (hiter n x)).2⟩
+
+end
 
 /-- A single retraction onto tight functions preserves every finite uniform bound on the
 coordinate differences of admissible inputs. -/
