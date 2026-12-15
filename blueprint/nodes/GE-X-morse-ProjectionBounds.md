@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-ProjectionBounds
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Morse_Gromov_Theorem.thy, dist_along_quasiconvex and both proj_along_quasiconvex_contraction lemmas"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Quasiconvex, GE-X-morse-Projection]
-proof_inputs: []
+proof_inputs: [GE-X-morse-FourPoint, GE-X-morse-SegmentBetween, GE-X-morse-SegmentMap, GE-X-morse-TriangleSide]
 owner: unassigned
 interface_version: 1
 difficulty: standard

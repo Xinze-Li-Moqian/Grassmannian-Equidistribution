@@ -3,6 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Hyperbolic.Hyperbolic
 public import GrassmannianYangyang.Frozen.Hyperbolic.Quasiconvex
 public import GrassmannianYangyang.Frozen.Hyperbolic.Projection
+import GrassmannianYangyang.Library.Hyperbolic.ProjectionBounds
 
 /-!
 # ProjectionBounds
@@ -26,6 +27,7 @@ theorem projectionBounds {X : Type*} [MetricSpace X] {δ K : ℝ}
     (∀ q : X, q ∈ G → dist x px + dist px q ≤ dist x q + 4 * δ + 2 * K) ∧
     (dist px py ≤ dist x y + 4 * δ + 2 * K) ∧
     (dist px py ≤ max (5 * δ + 2 * K)
-      (dist x y - dist x px - dist y py + 10 * δ + 4 * K)) := by sorry
+      (dist x y - dist x px - dist y py + 10 * δ + 4 * K)) :=
+  GrassmannianYangyang.Library.Hyperbolic.projectionBounds hδ hG hx hy
 
 end GrassmannianYangyang.Hyperbolic
