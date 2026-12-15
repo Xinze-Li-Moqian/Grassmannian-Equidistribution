@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TightGeodesic
 kind: lemma
-status: formalized
+status: accepted
 source: "Lang Prop"
 package: literature
 statement_inputs: [GE-X-morse-TightFunction]
@@ -65,3 +65,4 @@ The library provider `GrassmannianYangyang.Library.Hyperbolic.tightGeodesic` imp
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_14a975911418 | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave2-review.md
+- 2026-12-14 | reviewer: ctx_f6b372e985de | scope: acceptance | verdict: pass | campaign/reviews/lead-17-tight-geodesic-acceptance.md
