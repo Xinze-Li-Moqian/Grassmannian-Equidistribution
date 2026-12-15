@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.projectionBounds
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ProjectionBounds
 lean_fingerprint: n1:00000000adb520ae
+provider_target: GrassmannianYangyang.Library.Hyperbolic.projectionBounds
+provider_module: GrassmannianYangyang.Library.Hyperbolic.ProjectionBounds
+layer: library
 ---
 
 # GE-X-morse-ProjectionBounds: Additive bounds for quasiconvex projections
@@ -42,23 +45,23 @@ Outline. A triangle-side point gives the additive estimate for going through a n
 
 ### Step 1: Bound the route through a projection
 
-Justification: For $q\in G$ choose the quasiconvex witness side from $p_x$ to $q$. TriangleSide gives a point $m$ on it with $d(x,m)\le(p_x,q)_x+2\delta$. As $d(m,G)\le K$ and $d(x,G)=d(x,p_x)$, the triangle inequality with infimum distance gives $d(x,p_x)\le d(x,m)+K$. Expand the Gromov product and rearrange to obtain $d(x,p_x)+d(p_x,q)\le d(x,q)+4\delta+2K$.
+Justification: For $q\in G$, quasiconvexity supplies a side from $p_x$ to $q$ and bounds its points' infimum distances to $G$ by $K$. In its unit-speed parametrization $c$, the point $m=c((x,q)_{p_x})$ belongs to the side since $0\le (x,q)_{p_x}\le d(p_x,q)$. TriangleSide bounds $d(x,m)$ by $(p_x,q)_x+2\delta$. The projection equality and the triangle inequality for infimum distance give $d(x,p_x)=d(x,G)\le d(m,G)+d(x,m)\le K+(p_x,q)_x+2\delta$. Expanding $2(p_x,q)_x=d(x,p_x)+d(x,q)-d(p_x,q)$ gives $d(x,p_x)+d(p_x,q)\le d(x,q)+4\delta+2K$. In the AFP proof, a nearest point on the witness side and approximation within $G$ establish the same inequalities. [AFP Morse_Gromov_Theorem.thy, lines 139–170](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L139)
 
 ### Step 2: Obtain the additive estimate
 
-Justification: If $d(y,p_y)\le d(x,p_x)$, use Step 1 with $q=p_y$ and $d(x,p_y)\le d(x,y)+d(y,p_y)$. Subtract $d(x,p_x)$ to get the additive projection bound. If the two depth inequalities are ordered the other way, exchange the two points.
+Justification: If $d(y,p_y)\le d(x,p_x)$, use Step 1 with $q=p_y$ and $d(x,p_y)\le d(x,y)+d(y,p_y)$. Subtract $d(x,p_x)$ to get the additive projection bound. In the other case, use Step 1 at $y$ with $q=p_x$ and $d(y,p_x)\le d(y,x)+d(x,p_x)$. The symmetry of distance gives the same bound. [AFP Morse_Gromov_Theorem.thy, lines 209–227](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L209)
 
 ### Step 3: Obtain the maximum estimate
 
-Justification: Apply Step 1 at $x$ with $q=p_y$ and at $y$ with $q=p_x$, and add. FourPoint bounds the cross sum $d(x,p_y)+d(y,p_x)$ by $2\delta$ plus the maximum of $d(x,y)+d(p_x,p_y)$ and $d(x,p_x)+d(y,p_y)$. After adding back the two errors and rearranging, the first maximum branch gives projected gap at most $d(x,y)-d(x,p_x)-d(y,p_y)+10\delta+4K$. The second branch gives projected gap at most $5\delta+2K$. [AFP Morse_Gromov_Theorem.thy, dist_along_quasiconvex and both projection contractions](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L139).
+Justification: Apply Step 1 at $x$ with $q=p_y$ and at $y$ with $q=p_x$, and add. FourPoint applied to $(x,y,p_y,p_x)$ bounds the cross sum $d(x,p_y)+d(y,p_x)$ by $2\delta$ plus the maximum of $d(x,y)+d(p_x,p_y)$ and $d(x,p_x)+d(y,p_y)$. Combining the inequalities bounds $d(x,p_x)+d(y,p_y)+2d(p_x,p_y)$ by that maximum plus $10\delta+4K$. If the first expression is maximal, cancel one projected distance and subtract both depths. If the second is maximal, cancel the two depths and divide by two. These are the two alternatives in the desired bound. [AFP Morse_Gromov_Theorem.thy, lines 177–205](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L177)
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 175 Lean lines. Planned dependencies are [Quasiconvex](GE-X-morse-Quasiconvex.md), [TriangleSide](GE-X-morse-TriangleSide.md), [SegmentGeometry](GE-X-morse-SegmentGeometry.md), [FourPoint](GE-X-morse-FourPoint.md), [Projection](GE-X-morse-Projection.md).
+The library provider is `GrassmannianYangyang.Library.Hyperbolic.projectionBounds`. Its local route estimate takes the explicit center from [TriangleSide](GE-X-morse-TriangleSide.md) on a [SegmentBetween](GE-X-morse-SegmentBetween.md) witness. It then uses Mathlib's infimum-distance triangle inequality. The two projection estimates apply the route inequality at both points and use [FourPoint](GE-X-morse-FourPoint.md) for the cross sum.
 
 ## Open issues
 
-- [note] The statement is frozen and the provider proof remains open.
+- [filled] The explicit triangle-side center and the infimum-distance triangle inequality give the route bound for arbitrary $G$ with the supplied projections.
 
 ## Review log
 
