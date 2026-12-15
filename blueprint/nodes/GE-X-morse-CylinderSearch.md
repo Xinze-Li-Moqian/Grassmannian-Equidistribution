@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-CylinderSearch
 kind: lemma
-status: formalized
+status: accepted
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, local Ind_k in case 2.2"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Projection]
@@ -79,3 +79,4 @@ The library provider `GrassmannianYangyang.Library.Hyperbolic.morseCylinderSearc
 
 - 2026-12-14 | reviewer: ctx_a7e4307ee4ca | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave3-review.md
 - 2026-12-14 | reviewer: ctx_2d89ce08c118 | scope: expansion | verdict: pass | campaign/reviews/lead-10-morse-contraction-expansion-review.md
+- 2026-12-14 | reviewer: ctx_14a7c28835db | scope: acceptance | verdict: pass | campaign/reviews/lead-24-cylinder-search-acceptance.md
