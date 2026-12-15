@@ -40,7 +40,27 @@ Either the existing product already meets the target or the replacement pair los
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. Attain the minima on the two outer intervals. A pair of shallow minima gives the bound directly. Otherwise a finite cylinder search gives a shortening whose exponential decrease pays for the change of Gromov product.
+
+### Step 1: Choose the outer minima and orient the deeper side
+
+Justification: The distance from $f(t)$ to the fixed connector $H$ is continuous on $[u,v]$. Its restrictions to the two nonempty compact intervals $[u,l]$ and $[r,v]$ attain their minima. If both values are at most $55\eta+4C$, NearCase gives the first alternative. Otherwise orient the larger minimum $d$ on the left. If it is on the right, apply the left-oriented argument to the reflected parameter interval $[-v,-u]$, with $f(-t)$ and $p(-t)$. Reflection preserves parameter distances, continuity, the projection and cross-interval bounds, and the Gromov product after swapping the two inputs. The reflected endpoints convert back to the stated order with the same spans. Thus assume $55\eta+4C\le d$ on the left and let $y$ attain the right-hand minimum, at most $d$.
+
+### Step 2: Control the new span and its decay exponent
+
+Justification: Apply CylinderSearch on $[u,l]$, using the frame's projection gap and the lower bound $d$ on the connector distance. Let $k,s,t$ be its witnesses and put $B=2^k d$, $h=t-s$, $w=y-s$ and $T=v-u$. Then $0\le h\le w\le T$ and the new pair is $t,y$, of span $w-h$. The connector distances at $s,y$ are at most $4B-d$ and $d$. The frame bounds the distance between their projections by $20\eta$. The original lower quasi-geodesic inequality, rearranged, gives $w\le\lambda(4B+20\eta+C)$. Because $B\ge d\ge55\eta+4C$, we have $20\eta+C\le(20/55)B$. With $K=11\log 2/(2000\eta\lambda)$ and $\alpha=3/25$ this gives $Kw\le\alpha B\log 2/(5\eta)$.
+
+### Step 3: Use exponential separation to shorten by one length quantum
+
+Justification: In the CylinderSearch output let $Q=0$ for $k=0$ and $Q=8\eta$ otherwise. If $k=0$ then $B=d$; if $k>0$ then $B\ge2d$. In either case $(1-\alpha)(B-55\eta)\ge C/2+Q$. Thus
+$B-C/2-Q\ge(1-\alpha)55\eta+\alpha B$.
+Write $E=\exp(-(459/50)\log 2)$. Split the exponent at this lower bound and combine the constant part with the factor $\exp((\log 2)/2)$ in CylinderSearch. Monotonicity and Step 2 give $5\eta\le4\lambda E h\exp(-Kw)$. Both exponential factors are at most one, so $h\ge\eta/(4\lambda)$ and hence $w-h+\eta/(4\lambda)\le T$.
+
+### Step 4: Match the potential decrease to the product comparison
+
+Justification: From $Kh\le\exp(Kh)-1$ and $w\le T$ we get
+$Kh\exp(-Kw)\le\exp(-K(w-h))-\exp(-KT)$.
+The coefficient $M=3200\lambda^2\eta E/\log 2$ satisfies $MK=(22/5)\cdot4\lambda E$. Multiply the last inequality by $M$ and the separation bound in Step 3 by $22/5$. This gives $22\eta\le M(\exp(-K(w-h))-\exp(-KT))$, which is exactly the required drop in potential. The frame comparison at the new pair $t,y$ costs at most the same $22\eta$. Return this pair, or its reflected version, to obtain the second alternative. [AFP Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1](https://github.com/isabelle-prover/mirror-afp-devel/blob/master/thys/Gromov_Hyperbolicity/Morse_Gromov_Theorem.thy#L1612).
 
 ## Lean correspondence
 
@@ -48,7 +68,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The statement is frozen. The scalar estimates and pinned API are recorded in the preparation report.
 
 ## Review log
 
