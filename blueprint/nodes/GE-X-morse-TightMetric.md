@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TightMetric
 kind: lemma
-status: formalized
+status: accepted
 source: "Lang §3, (3.1)–(3.2)"
 package: literature
 statement_inputs: [GE-X-morse-TightFunction]
@@ -68,3 +68,4 @@ The library provider `GrassmannianYangyang.Library.Hyperbolic.tightMetricBounds`
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_14a975911418 | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave2-review.md
+- 2026-12-14 | reviewer: ctx_ba8e909d9d7a | scope: acceptance | verdict: pass | campaign/reviews/lead-19-tight-metric-acceptance.md
