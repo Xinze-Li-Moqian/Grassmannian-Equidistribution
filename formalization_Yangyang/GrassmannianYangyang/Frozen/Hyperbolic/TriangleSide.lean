@@ -3,6 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Hyperbolic.Hyperbolic
 public import GrassmannianYangyang.Frozen.Hyperbolic.SegmentMap
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
+import GrassmannianYangyang.Library.Hyperbolic.TriangleSide
 
 /-!
 # TriangleSide
@@ -25,6 +26,7 @@ theorem triangleSideBounds {X : Type*} [MetricSpace X] {δ : ℝ}
     (dist z (c (Metric.gromovProduct x z y)) ≤ Metric.gromovProduct z x y + 2 * δ) ∧
     (Metric.gromovProduct z x y ≤ Metric.infDist z G ∧
       Metric.infDist z G ≤ Metric.gromovProduct z x y + 2 * δ) ∧
-    (∀ m : X, m ∈ G → dist m z ≤ max (dist x z) (dist y z) + δ) := by sorry
+    (∀ m : X, m ∈ G → dist m z ≤ max (dist x z) (dist y z) + δ) :=
+  GrassmannianYangyang.Library.Hyperbolic.triangleSideBounds hδ hc
 
 end GrassmannianYangyang.Hyperbolic

@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TriangleSide
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Gromov_Hyperbolicity.thy, dist_triangle_side_middle, infdist_triangle_side, dist_le_max_dist_triangle"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-SegmentMap]
