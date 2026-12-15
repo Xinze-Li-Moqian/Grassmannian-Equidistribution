@@ -1,16 +1,119 @@
 \section{Introduction}\label{sec:intro}
 
-Li and Staffa \cite[Theorem~1.1]{LiStaffa} proved that for a generic
-smooth metric on a closed surface there is a sequence of closed
-geodesics whose cumulative arclength equidistributes with respect
-to normalized area. How much does this tell us about the directions
-in which the geodesics cross a given disk?
-We show that one can choose the sequence so that in every such
-disk the directions, counted with both orientations, are uniformly
-distributed in angle. In the presence of conjugate points this
-angular distribution is forced by equidistribution on the surface
-for a generic metric.
+Fix a point on a closed Riemannian surface $(M,g)$ and a unit
+tangent vector at that point. Can an arbitrarily small smooth perturbation
+of the metric make the geodesic return to its starting point with
+its initial velocity? We prove that it can. Our proof uses the
+distribution of both the positions and the directions of closed
+geodesics.
 
+The analogous closing problem for nonwandering points of
+diffeomorphisms is Problem~10 in Smale's list \cite{SmaleProblems}.
+For geodesic flows, Rifford \cite[pp.~363--364]{Rifford} proved a
+closing lemma for $C^1$ perturbations of the metric and conjectured
+that $C^2$ perturbations suffice. In his ICM survey, Irie
+\cite[Section~3.3]{IrieICM} noted that this conjecture was open to
+his knowledge.
+
+For a generic conformal factor on a closed Riemannian surface,
+Irie \cite[Theorem~1.5]{IrieDensity} proved that the union of the
+closed geodesics is dense in the surface. For a generic smooth
+Riemannian metric, one can choose a sequence of closed geodesics
+whose cumulative arclength equidistributes with respect to
+normalized area (Theorem~\ref{thm:base-equidistribution}). Thus we know
+what fraction of the total length lies in a small disk. For the closing problem it
+matters whether the geodesics cross that disk with velocities
+close to the prescribed one.
+
+We show that one can choose the sequence so that in each such
+disk the directions, counted with both orientations, are uniformly
+distributed in angle. In particular, periodic vectors are dense
+in the unit tangent bundle for a generic metric. Contreras,
+Knieper, Mazzucchelli and Schulz \cite[pp.~1699--1700]{CKMS}
+noted that equidistribution and density in the unit tangent
+bundle were both open for generic Riemannian metrics on surfaces. Burns and Matveev \cite[Question~8.3.3]{BM} asked
+for density of periodic vectors for a dense set of metrics, and
+Cristofaro-Gardiner \cite[Question~8.5(1)]{CG} for generic metrics
+on surfaces.
+
+For comparison, Chen
+\cite[Theorem~1.1]{Chen} proved a $C^\infty$-closing lemma for
+Finsler surfaces, with reversible perturbations in the reversible
+case. Irie \cite[Theorem~1.1 and Corollary~1.4]{Irie} proved
+equidistribution for generic contact forms defining a fixed
+cooriented contact structure on a closed three-manifold. Liu and
+Liu \cite[pp.~3--4]{LiuLiu} discuss even tests on the unit
+cotangent bundle for generic symmetric Finsler metrics.
+Genericity in these larger spaces need not persist upon restriction
+to Riemannian metrics.
+
+\subsection{From the volume spectrum to directions}
+The min--max approach to equidistribution grew out of work on
+Yau's conjecture \cite[Problem~88]{Yau} that every closed Riemannian
+three-manifold contains infinitely many closed immersed minimal
+surfaces. Building on Almgren's work on spaces of cycles
+\cite{Almgren}, the Almgren--Pitts min--max theory \cite{Pitts}
+and the regularity theory of Schoen and Simon \cite{SS}, Marques
+and Neves \cite{MN} proved the existence of infinitely many closed
+embedded minimal hypersurfaces in dimensions three through seven
+under positive Ricci curvature. Song \cite{Song} removed the
+curvature assumption.
+
+To study where these hypersurfaces lie, one can ask how the widths
+change when the metric varies in a small region. Gromov
+\cite{Gromov} and Guth \cite{Guth} established the order of growth
+of the widths. Liokumovich, Marques and Neves \cite{LMN} determined
+the leading term, proving Gromov's conjectured Weyl law for the
+volume spectrum. Applying this law to variations of the metric,
+Irie, Marques and Neves \cite{IMN} proved density of minimal
+hypersurfaces for generic metrics in dimensions three through seven,
+and Marques, Neves and Song \cite{MNS} proved equidistribution.
+
+On a closed surface of area $A$ the Weyl law takes the form
+\[
+                 \omega_p\sim\sqrt{\pi p A}\qquad(p\to\infty).
+\]
+Chodosh and Mantoulidis \cite[Theorem~1.2 and Corollary~1.5]{CM}
+computed the constant and showed that each width is a sum of
+lengths of closed geodesics with positive integer multiplicities.
+Li and Staffa used this description and the Weyl law to prove
+equidistribution on the surface, a result also obtained by Liu and Liu
+(Theorem~\ref{thm:base-equidistribution}). For stationary geodesic
+nets in three-manifolds, the corresponding argument
+\cite[Theorem~1.2]{LiStaffa} uses the Weyl law for one-cycles
+of Guth and Liokumovich \cite{GL}.
+
+To see why normalized area occurs here, compare the first
+variations of the length of a fixed curve and of the leading
+term in the Weyl law. Write $\dd\Ar{g}$ for the area element,
+$\Ar{g}$ for total area and $\ell_g$ for length. For a conformal
+variation $g_s=e^{2sf}g$ and a closed $g$-geodesic $\gamma$
+parametrized by arclength,
+\[
+ \left.\frac{\dd}{\dd s}\right|_{s=0}\log\ell_{g_s}(\gamma)
+   =\frac{1}{\ell_g(\gamma)}\int_0^{\ell_g(\gamma)} f(\gamma(t))\,\dd t,
+ \qquad
+ \left.\frac{\dd}{\dd s}\right|_{s=0}\log\sqrt{\Ar{g_s}}
+   =\frac{1}{\Ar{g}}\int_M f\,\dd\Ar{g}.
+\]
+Both averages test only position. Even for a general variation
+with $\dot g_0=h$, the integrand in the first variation of length is
+$\tfrac12 h_x(v,v)$ at a unit tangent vector $(x,v)$. On the unit
+circle at $x$, such a quadratic function has only the Fourier modes
+$0$ and $\pm2$. A continuous function of an unoriented tangent
+line can have all even modes.
+
+Marques, Neves and Song \cite[Introduction]{MNS} asked whether the
+positions and tangent hyperplanes of minimal hypersurfaces
+equidistribute jointly. De Rosa and Halavati
+\cite[Theorem~1.3]{DRH} proved an anisotropic version in dimensions
+three through six. They fix the ambient metric and construct
+hypersurfaces stationary for integrands $F_j$ converging smoothly
+to the area integrand. Here we obtain joint equidistribution of
+points and unoriented tangent lines for closed geodesics of a
+single generic Riemannian metric.
+
+\subsection{Equidistribution and the closing lemma}
 Let $M$ be a closed connected smooth surface, possibly nonorientable.
 Throughout, genericity is understood in the Baire sense for the
 $C^\infty$ topology on the space $\Met^\infty(M)$ of smooth
@@ -23,10 +126,9 @@ For $g\in\Met^\infty(M)$ write
  S_x^gM\coloneqq\{v\in T_xM:|v|_g=1\}
 \]
 for the unit tangent bundle and its fiber at $x$, respectively.
-Write $\geoflow{g}{t}:S^gM\to S^gM$ for the geodesic flow.
-The projection $\pi:S^gM\to M$ and velocity reversal $R:S^gM\to S^gM$
-are given by $\pi(x,v)=x$ and $R(x,v)=(x,-v)$.
-Write $\dd\Ar{g}$ for Riemannian area and $\Ar{g}$ for the total area.
+Let $\geoflow{g}{t}$ be the geodesic flow on $S^gM$,
+$\pi(x,v)=x$ the projection to $M$, and $R(x,v)=(x,-v)$ velocity
+reversal.
 In the angular coordinate $\theta\in\R/(2\pi\mathbb Z)$ of a
 local orthonormal frame, the Liouville measure is given by
 \begin{equation}\label{eq:liouville}
@@ -41,26 +143,26 @@ frame. Thus the Liouville probability satisfies
  \qquad \pi_*\LiouvilleProb{g}=\frac{\dd\Ar{g}}{\Ar{g}}.
 \]
 
-Throughout, closed geodesics are nonconstant and parametrized by
-arclength. We allow self-intersections and repeated traversals.
-For a closed $g$-geodesic $\gamma$ of length $\ell_g(\gamma)$ counted
-with multiplicity, we average the two orientations to remove the choice
-of direction. Its \emph{symmetrized orbital measure} $\orbmeas{\gamma}$
-on $S^gM$ is defined for $f\in C(S^gM)$ by
+Throughout, closed geodesics are nonconstant and parametrized
+by arclength. We allow self-intersections and count repeated traversals
+with multiplicity. To record the tangent line without choosing
+an orientation, we give equal weight to the two tangent lifts of
+$\gamma$. The resulting \emph{symmetrized orbital measure}
+$\orbmeas{\gamma}$ on $S^gM$ satisfies, for $f\in C(S^gM)$,
 \begin{equation}\label{eq:orbital}
  \int_{S^gM}f\,\dd\orbmeas{\gamma}
  =\frac12\int_0^{\ell_g(\gamma)}
  \bigl[f(\gamma(t),\dot\gamma(t))+f(\gamma(t),-\dot\gamma(t))\bigr]\,\dd t.
 \end{equation}
 The same identity holds for every bounded Borel function $f$.
-Each orientation contributes half the length. Translation of the
-periodic parameter preserves arclength, so
+Translation of the periodic parameter preserves arclength and
+reversal exchanges the two lifts. Thus
 \[
  \orbmeas{\gamma}(S^gM)=\ell_g(\gamma),\qquad
  (\geoflow{g}{t})_*\orbmeas{\gamma}=\orbmeas{\gamma},\qquad
  R_*\orbmeas{\gamma}=\orbmeas{\gamma}.
 \]
-Both orientations give the same base integral. For $f\in C(M)$,
+On projecting to $M$ we recover arclength along the curve. For $f\in C(M)$,
 \[
  \int_M f\,\dd(\pi_*\orbmeas{\gamma})
  =\int_0^{\ell_g(\gamma)} f(\gamma(t))\,\dd t.
@@ -83,7 +185,7 @@ Writing $\rightharpoonup$ for weak convergence, we say that $(\gamma_j)$ is
 and that its symmetrized tangent lifts \emph{equidistribute in $S^gM$}
 if $\mu_N\rightharpoonup\LiouvilleProb{g}$.
 
-Our first result gives a sequence with both properties for a generic metric.
+For a generic metric we can require both properties of the same sequence.
 
 \begin{theorem}[Equidistribution of closed geodesics]\label{thm:main}
 Let $M$ be a closed connected smooth surface. For a Baire-generic
@@ -96,7 +198,7 @@ nonconstant closed $g$-geodesics $\gamma_j$ such that
 \end{equation}
 \end{theorem}
 
-\begin{figure}[b]
+\begin{figure}[tb]
 \centering
 \input{figures/equidistribution}
 \caption{Closed geodesics on the flat torus and limiting angular
@@ -114,17 +216,20 @@ $I\subset\R/(2\pi\mathbb Z)$, \eqref{eqn:equidistribution} gives
  \qquad \Ar{g}(D)=\int_D\dd\Ar{g}.
 \]
 Indeed, the boundary of $D\times I$ has zero Liouville measure.
-Equidistribution on $M$ determines only the first factor.
-On the flat square torus, horizontal geodesics at equidistributed
-heights give normalized area on $M$ in the limit, but their
-symmetrized lifts have angular law $\tfrac12(\delta_0+\delta_\pi)$
-in $D$ (Figure~\ref{fig:equidistribution}(a)).
+Equidistribution on $M$ alone determines the first factor.
+On the flat square torus, take horizontal geodesics at
+equidistributed heights. They sample area uniformly, yet in every
+disk their symmetrized lifts have angular law
+$\tfrac12(\delta_0+\delta_\pi)$ in the standard parallel frame
+(Figure~\ref{fig:equidistribution}(a)).
 
-By full support of $\LiouvilleProb{g}$, each nonempty open set in
-$S^gM$ has positive $\mu_N$-mass for large $N$ in \eqref{eqn:equidistribution}.
-Both orientations are periodic, so periodic vectors are dense for
-generic metrics. At an arbitrary metric a smooth perturbation can
-close a prescribed vector.
+Since $\LiouvilleProb{g}$ has full support, every nonempty open
+set in $S^gM$ has positive $\mu_N$-mass for all sufficiently large
+$N$ in \eqref{eqn:equidistribution}. Each such set therefore
+contains a periodic vector. To close a prescribed vector for an
+arbitrary metric, we first approximate the metric by one with
+dense periodic vectors. A small change of coordinates then
+corrects both the base point and the velocity.
 
 \begin{theorem}[$C^\infty$-closing lemma on surfaces]\label{cor:closing-lemma}
 Let $(M,g)$ be a closed connected smooth Riemannian surface.
@@ -138,9 +243,21 @@ $T_j>0$ such that
 \end{theorem}
 
 \subsection{When does equidistribution on \texorpdfstring{$M$}{M} suffice?}
-Does equidistribution on $M$ imply equidistribution in $S^gM$?
-The flat torus shows that this can fail. We distinguish two cases
-according to whether some geodesic has conjugate points.
+In the flat torus example the limiting measure is supported on
+just two opposite directions over each point. Which directions
+must occur in the support for a general metric?
+
+Let $\mu$ be a subsequential weak limit of the averages
+\eqref{eq:averages} for a sequence equidistributed on $M$.
+If $z=(x,v)$ lies outside $\supp\mu$, then so does its entire
+orbit, by flow invariance. Now vary $v$ in $S_x^gM$ while keeping
+$x$ fixed. Suppose the
+resulting Jacobi field is nonzero and vanishes again, so that the
+position at some later time is stationary to first order under
+this variation. We shall show that every neighborhood of $z$
+must then have positive $\mu$-mass. Since we can start at any
+point of the orbit, the relevant condition is the existence of
+two conjugate points anywhere along the complete geodesic.
 
 \begin{definition}\label{def:regions}
 For $z=(x,v)\in S^gM$, let $\gamma_z(t)=\pi(\geoflow{g}{t}z)$,
@@ -172,35 +289,27 @@ $\mathcal K_g\subseteq S^gM$ and $\mathcal C\subseteq\Met^\infty(M)$
 are open. In particular, $\mathcal C\cup\mathcal O$ is open and
 dense in $\Met^\infty(M)$.
 
-The symmetrized orbital measure of a closed $g$-geodesic $\gamma$
-records whether $\gamma$ has conjugate points. Indeed, the existence
-of conjugate points along a complete geodesic is invariant under
-time translation and reversal. Hence for every $z\in S^gM$ and $t\in\R$,
-\[
-    \mathbf 1_{\mathcal K_g}(\geoflow{g}{t}z)
-    =\mathbf 1_{\mathcal K_g}(R\geoflow{g}{t}z)
-    =\mathbf 1_{\mathcal K_g}(z).
-\]
-The two oriented tangent lifts of $\gamma$ are therefore either
-both contained in $\mathcal K_g$ or both disjoint from it.
-Writing $z_\gamma=(\gamma(0),\dot\gamma(0))$, we obtain from
-\eqref{eq:orbital}
+Changing the time origin or reversing a complete geodesic leaves
+the existence of conjugate points unchanged. Thus the two oriented
+tangent lifts of a closed geodesic $\gamma$ either both lie in
+$\mathcal K_g$ or both miss it. With
+$z_\gamma=(\gamma(0),\dot\gamma(0))$, we may apply
+\eqref{eq:orbital} to $\mathbf 1_{\mathcal K_g}$ to obtain
 \begin{equation}\label{eq:orbital-conjugate}
     \frac{\orbmeas{\gamma}(\mathcal K_g)}{\ell_g(\gamma)}
     =\mathbf 1_{\mathcal K_g}(z_\gamma).
 \end{equation}
-Thus the normalized orbital mass of $\mathcal K_g$ is the indicator
-of whether $\gamma$ has conjugate points. For a sequence $(\gamma_j)$
-of closed $g$-geodesics, $\mu_N(\mathcal K_g)$ is therefore the
-proportion of the total length of $\gamma_1,\ldots,\gamma_N$
+In other words, the normalized orbital mass of $\mathcal K_g$ is
+the indicator of whether $\gamma$ has conjugate points. Averaging
+as in \eqref{eq:averages}, we see that $\mu_N(\mathcal K_g)$ is the
+fraction of the total length of $\gamma_1,\ldots,\gamma_N$
 contributed by geodesics with conjugate points.
 
-Each $\orbmeas{\gamma_j}$ is invariant under the geodesic flow
-by periodicity and under reversal by symmetrization. The averages
-$\mu_N$ in \eqref{eq:averages} and all their weak subsequential
-limits inherit both symmetries. If $(\gamma_j)$ is equidistributed
-on $M$, every such limit also projects to normalized area on $M$.
-These three properties motivate the following definition.
+For any sequence of closed geodesics, the averages $\mu_N$ and
+their weak limits inherit flow invariance from periodicity and
+reversal invariance from symmetrization. Equidistribution on $M$
+supplies a third condition by prescribing the projection of the
+limit.
 
 \begin{definition}\label{def:admissible}\label{eq:conditions}
 We write $\mathcal P_g$ for the set of
@@ -218,8 +327,20 @@ We write $\mathcal P_g$ for the set of
 \end{definition}
 
 The Liouville probability belongs to $\mathcal P_g$ for every $g$
-(Section~\ref{sec:flow}). When do these three conditions determine
-it uniquely?
+(Section~\ref{sec:flow}). In Lemma~\ref{lem:support} we show that
+the three conditions alone force
+\[
+              \mathcal K_g\subseteq\supp\mu
+              \qquad\text{for every }\mu\in\mathcal P_g.
+\]
+If $g\in\mathcal C$, then $\mathcal K_g$ is a nonempty open set,
+so every such $\mu$ assigns it positive mass. Along any subsequence
+$\mu_{N_k}\rightharpoonup\mu$ as above, weak lower semicontinuity
+on open sets gives $\mu_{N_k}(\mathcal K_g)>0$ for large $k$.
+By \eqref{eq:orbital-conjugate} the sequence must contain a
+closed geodesic with conjugate points
+(Corollary~\ref{cor:negative}). For a generic metric in
+$\mathcal C$ we can determine the entire measure.
 
 \begin{theorem}[Generic measure rigidity]\label{thm:rigidity}
 For a Baire-generic $g\in\mathcal C$,
@@ -231,10 +352,18 @@ $g$-geodesics is equidistributed on $M$, then its symmetrized
 tangent lifts equidistribute in $S^gM$.
 \end{theorem}
 
-This uniqueness is restricted to probabilities satisfying
-\ref{eq:flow-invariance}--\ref{eq:area-projection}. On $\mathcal O$ we instead use geodesic
-currents to select individual closed geodesics. Each orbit is now
-normalized by its own length, without averaging over the sequence.
+Katok, Knieper and Weiss \cite[Conjecture~3]{KKW} asked whether
+flow invariance and projection to normalized volume alone determine
+Liouville measure on a compact negatively curved manifold.
+Han \cite[Theorem~1.1]{Han} proved this uniqueness on complete
+oriented surfaces of finite area whose geodesic flow is ergodic
+with respect to Liouville measure. Theorem~\ref{thm:rigidity}
+assumes reversal invariance but requires no ergodicity.
+
+On $\mathcal O$ the support inclusion is vacuous. We use
+intersection numbers to select closed geodesics with the desired
+angular distribution. Here we obtain convergence for individual
+orbits, each normalized by its own length.
 
 \begin{theorem}[Individual equidistribution]\label{thm:individual}
 For a Baire-generic $g\in\mathcal O$, there exists a sequence of
@@ -245,48 +374,67 @@ geometrically distinct closed $g$-geodesics $\gamma_j$ such that
 \end{equation}
 \end{theorem}
 
-\subsection{Related results}
-Contreras, Knieper, Mazzucchelli and Schulz \cite[pp.~1699--1700]{CKMS}
-noted that both equidistribution in the unit tangent bundle and
-density of periodic vectors were open for generic Riemannian
-metrics on surfaces.
-Theorem~\ref{thm:main} gives equidistribution with both orientations
-counted equally. Theorem~\ref{thm:individual} gives the stronger
-individual approximation for generic metrics in $\mathcal O$.
-
-Irie \cite[Theorem~1.1 and Corollary~1.4]{Irie} proved
-equidistribution for generic contact forms defining a fixed
-cooriented contact structure on a closed three-manifold. Liu and Liu
-\cite[pp.~3--4 and Theorem~1.4]{LiuLiu} discuss even tests on
-the unit cotangent bundle for generic symmetric Finsler metrics
-and prove equidistribution on the surface for generic Riemannian
-metrics. Genericity in these larger spaces need not restrict to
-genericity among Riemannian metrics.
-
 \subsection{Outline of the proof}
-Section~\ref{sec:preliminaries} reduces Theorem~\ref{thm:main}
-to Theorems~\ref{thm:rigidity} and~\ref{thm:individual} and deduces
-Theorem~\ref{cor:closing-lemma} from density of periodic vectors.
-To study $\mathcal P_g$ we separate the positive angular modes of
-an admissible measure. Their sum is invariant under the flow.
+For a generic metric $g\in\mathcal C$, we start with a sequence
+of closed geodesics equidistributed on $M$. Let $\mu$ be a weak
+limit of their symmetrized orbital averages.
+Suppose first that $M$ is oriented. Let $X$ generate the
+geodesic flow and let $V$ differentiate in the angular variable.
 
-Along a geodesic with conjugate points, the values of every normal
-Jacobi solution at three fixed times satisfy a linear relation with
-positive coefficients. In Section~\ref{sec:conjugate} we apply this
-relation to a distribution which is positive off the support of
-the measure. It follows that the support contains $\mathcal K_g$.
-In Section~\ref{sec:analytic} the same relation controls angular
-derivatives of Fourier phases. For analytic metrics this yields
-analyticity of the sum of the positive modes on $\mathcal K_g$.
-If such a metric has a hyperbolic orbit in this set with a transverse
-homoclinic, the sum vanishes everywhere. We obtain the required configuration on a dense
-set of metrics in $\mathcal C$ and conclude by a category argument.
+To see which directions the support of $\mu$ can miss, rotate
+the velocity infinitesimally at time $t$ and follow the perturbed
+geodesic back to time zero. The resulting change in the initial
+data is the vector
+\[
+                 Y_t=(\geoflow{g}{t})^*V.
+\]
+Pairing $Y_t$ with a fixed covector at the initial vector gives
+a solution of the scalar normal Jacobi equation. Suppose $s$
+has a first subsequent conjugate time. Choose $t_-$ just before
+that time and $t_+$ just after it. The three vectors $Y_s$,
+$Y_{t_-}$ and $Y_{t_+}$ satisfy a linear relation with strictly
+positive coefficients (Lemma~\ref{lem:three-times}). The same
+times work for nearby initial vectors.
 
-On $\mathcal O$ we approximate the Liouville current by weighted
-closed curves. Section~\ref{sec:currents} uses intersections of
-short segments to show that a limit with the correct area
-projection must have uniform angular distribution.
-In Section~\ref{sec:selection} we arrange this projection by a
-conformal variation and use continuity of the minimizing orbits
-to pass to a fixed generic metric. Section~\ref{sec:conclusion}
-treats several classes of fixed metrics.
+If $h$ is invariant, $Y_t h$ is the pullback of $Vh$ by the flow.
+Thus $Vh$ cannot be strictly negative throughout a flow-invariant
+open set containing such an orbit. This argument works even for
+distributions, since the relation holds between smooth vector
+fields on an open set (Section~\ref{sec:conjugate}).
+
+Taking $h=\mu$ would tell us little outside $\supp\mu$, where
+$V\mu$ vanishes as well. We take $h$ to be twice the imaginary
+part of the sum of the positive angular Fourier modes of $\mu$.
+This distribution is still invariant. Testing against rotations
+of a single nonnegative function and using velocity reversal, we
+obtain $-Vh\geq1$ on the complement of $\supp\mu$ in the sense
+of distributions.
+This proves the support inclusion.
+
+In Section~\ref{sec:analytic} we pair the same three vectors with
+the differential of a phase. The sign of the pairing at one of
+the three times lets us estimate all positive modes at once.
+For a real-analytic metric their sum is
+then analytic on $\mathcal K_g$. A hyperbolic periodic orbit in
+this set with a transverse homoclinic forces the sum to vanish
+everywhere. We obtain this configuration for a dense set of
+analytic metrics in $\mathcal C$ and use a category argument to
+prove Theorem~\ref{thm:rigidity}. For nonorientable surfaces we
+pass to the orientation double cover.
+
+If $\mathcal O$ is nonempty, then $\chi(M)<0$
+(Section~\ref{sec:selection}). For $g\in\mathcal O$ we approximate
+the Liouville current by weighted free homotopy classes. Their
+intersection numbers give a lower bound on
+the frequency with which two short segments meet. The angle
+between the segments enters the upper bound through the absolute
+value of its sine. Once the projection is area, equality forces
+uniform angular measure on almost every fiber
+(Section~\ref{sec:currents}). In Section~\ref{sec:selection} we
+arrange this projection by conformal variation and pass to a fixed
+generic metric to prove Theorem~\ref{thm:individual}.
+
+Section~\ref{sec:preliminaries} explains how the two results on
+$\mathcal C$ and $\mathcal O$ imply Theorem~\ref{thm:main} and
+how to deduce Theorem~\ref{cor:closing-lemma} from density of
+periodic vectors. Section~\ref{sec:conclusion} treats fixed metrics.

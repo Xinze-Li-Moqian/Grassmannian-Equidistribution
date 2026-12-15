@@ -1,12 +1,20 @@
 \section{Generic rigidity of invariant measures}\label{sec:analytic}
 
 \subsection{Analyticity and rigidity}
-We first prove uniqueness in $\mathcal P_g$ for analytic metrics
-with a suitable periodic orbit in $\mathcal K_g$. The key point is
-that the positive Fourier modes of an admissible measure have an
-analytic sum near this orbit. We use the geometry of transported
-covectors in Bohr--Lefeuvre--Paternain \cite[Sections~2 and~4]{BLP}
-to estimate the Fourier transform on a transverse disk.
+By Lemma~\ref{lem:support}, every admissible measure assigns
+positive mass to each open set meeting $\mathcal K_g$. For a
+real-analytic metric on an oriented surface, a single hyperbolic
+periodic orbit in $\mathcal K_g$ with a transverse homoclinic
+will suffice to determine the measure. We shall prove that the
+sum of its positive angular modes is analytic near the orbit.
+The homoclinic intersection then forces this sum to be locally
+constant.
+
+In Section~\ref{sec:conjugate} the three vertical directions
+pulled back along a geodesic ruled out a gap in the support.
+Here we use them to choose where to estimate a Fourier transform.
+Following Bohr--Lefeuvre--Paternain \cite[Sections~2 and~4]{BLP},
+we consider the vertical component of a transported covector.
 
 \begin{lemma}\label{lem:analytic}
 Let $g$ be a real-analytic metric on a closed oriented surface.
@@ -20,133 +28,104 @@ for each compact subset $K$ of the base chart.
 Then $u$ is real analytic on $\mathcal K_g$.
 \end{lemma}
 \begin{proof}
-Fix $z\in\mathcal K_g$. Write $\varphi_t=\geoflow{g}{t}$ and
-$m=\LiouvilleProb{g}$. Pair distributions with test functions
-using $m$. Since $m$ is invariant, differentiating
-$\langle u,\psi\circ\varphi_{-t}\rangle$ gives
-$\langle Xu,\psi\circ\varphi_{-t}\rangle=0$.
-Take analytic flow box coordinates $(r,x)$ near $z$, with
-$X=\partial_r$ and $x$ in a disk in $\R^2$. Invariance gives
-$\dd m=b(x)\,\dd r\,\dd x$ with $b$ positive and analytic.
-In this box $u=f(x)$ for a distribution $f$ on the disk. Indeed,
-every test function of integral zero in $r$ for each $x$ is the
-$r$-derivative of a compactly supported test function. Thus the
-pairing depends only on the integral in $r$, and we have
+Fix $z\in\mathcal K_g$. Write $m=\LiouvilleProb{g}$ and
+$\varphi_t=\geoflow{g}{t}$. In an analytic flow box $(r,x)$ about
+$z$, with $x$ in a disk in $\R^2$, we have
 \[
- \langle u,\psi\rangle
- =\left\langle bf,\int\psi(r,\cdot)\,\dd r\right\rangle_{\dd x}.
+ X=\partial_r,\qquad \dd m=b(x)\,\dd r\,\dd x,\qquad u=f(x),
 \]
+where $b$ is positive and analytic. Indeed, $m$ and $u$ are
+invariant under the flow. Any test with zero integral in $r$
+for each $x$ is the $r$-derivative of a compactly supported test,
+so $u$ acts by pairing $bf$ with the integral of the test in $r$.
 
-Write $z_t=\varphi_t z$ and $R_t=(r_t,x_t)=(r,x)\circ\varphi_{-t}$
-on the image of the box. For a unit covector $\omega\in\R^2$,
+For each nonzero transverse frequency $\xi$ we choose one of
+the three times in $E=\{s,t_-,t_+\}$ from Lemma~\ref{lem:three-times}.
+Write
+$R_t=(r_t,x_t)=(r,x)\circ\varphi_{-t}$ on the transported box.
+For $|\omega|=1$ the covector $\xi_\omega=(D_zx)^*\omega$
+is nonzero and annihilates $X_z$. By
+Lemmas~\ref{lem:jacobi-transport} and~\ref{lem:three-times},
 \[
- w_\omega(t)=\omega\cdot D_{z_t}x_t(V_{z_t})
+ \omega\cdot\partial_\theta x_t(\varphi_t z)
+       =\xi_\omega(Y_t(z))<0\qquad\text{for some }t\in E.
 \]
-is the vertical component of the transport of $(D_zx)^*\omega$.
-This covector is nonzero and annihilates $X_z$, so
-Lemma~\ref{lem:jacobi-transport} gives a nonzero real solution
-of the normal Jacobi equation along $\gamma_z$.
-Take the three times $E=\{s,t_-,t_+\}$ of Lemma~\ref{lem:three-times}.
-By \eqref{eq:three-times} and compactness,
-\[
- \max_{|\omega|=1}\min_{t\in E}w_\omega(t)=-2c<0.
-\]
-For each $t\in E$ choose an oriented analytic angular rectangle
-$D_t$ about $z_t$, compactly contained in the transported box.
-By shrinking the rectangles we can make
-$\partial_\theta x_t$ differ from its value at $z_t$ by less
-than $c$ throughout $D_t$. Thus for each $\omega$ a minimizing
-time $t$ satisfies
-\[
- \omega\cdot\partial_\theta x_t\le -c\qquad\text{on }D_t.
-\]
-Fix a smaller flow box whose closure maps into $D_t$ under
-$\varphi_t$ for all three times.
+The minimum over $E$ is continuous in $\omega$, so its maximum
+on the unit circle is $-2c<0$. Choose oriented analytic angular
+rectangles $D_t$ about $\varphi_t z$, compactly contained in
+the transported boxes, so small that the minimizing time satisfies
+$\omega\cdot\partial_\theta x_t\le-c$ throughout $D_t$.
+Shrink the original box so that its closure maps into $D_t$
+under $\varphi_t$ for every $t\in E$.
 
-For each integer $L\ge4$ choose $B_L(r,x)=\alpha_L(r)\chi_L(x)$
-supported in a common compact subset of the smaller box, with
-$\int\alpha_L\,\dd r=1$, $\chi_L=1$ on a fixed disk about $x(z)$
-and
+For $L\ge4$ take $B_L(r,x)=\alpha_L(r)\chi_L(x)$ smooth and
+compactly supported in this smaller box, with $\int\alpha_L=1$,
+$\chi_L=1$ on a fixed disk about $x(z)$ and
 \[
- \|\partial^\beta B_L\|_\infty\le C_0(C_0L)^{|\beta|}
+ \|\partial^\beta B_L\|_\infty\le C(CL)^{|\beta|}
  \qquad (|\beta|\le L).
 \]
-For each factor convolve a fixed smooth cutoff with $L$ copies
-of a mollifier of mass one and radius $\varepsilon/L$. Choose
-the initial time factor of integral one and the initial disk
-cutoff equal to one on a slightly larger disk. For small fixed
-$\varepsilon$ these choices give the required supports and values.
-Each derivative may be placed on a separate mollifier, whose
-first derivatives have $L^1$ norm bounded by $CL$.
+To obtain these bounds, convolve fixed smooth cutoffs with $L$
+mollifiers of radius $\varepsilon/L$ and mass one, taking
+$\varepsilon$ small. Each derivative can fall on a different
+mollifier at a cost of $CL$ in $L^1$.
 
-For $\xi\ne0$ take the time chosen for $\omega=\xi/|\xi|$.
-Apply invariance to $B_L(r,x)e^{-ix\cdot\xi}$ and use the angular
-expansion on $D_t$ to obtain, with the Fourier phase $e^{-ix\cdot\xi}$,
+Choose a minimizing time $t$ for $\omega=\xi/|\xi|$.
+Transporting the test $B_L(r,x)e^{-ix\cdot\xi}$ by $\varphi_t$
+and expanding $u$ in the angle, we obtain
 \[
- \widehat{\chi_L bf}(\xi)
- =\sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
-             e^{i(k\theta-\xi\cdot x_t(y,\theta))}\,\dd m(y,\theta).
+ \widehat{\chi_L bf}(\xi)=
+ \sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
+          e^{i(k\theta-\xi\cdot x_t(y,\theta))}\,\dd m(y,\theta).
 \]
-Set $\lambda=k+|\xi|$ and $P=(k\theta-\xi\cdot x_t)/\lambda$.
-Then $\partial_\theta P\ge\min(1,c)$. Put $A=1/\partial_\theta P$
-and $D h=\partial_\theta(Ah)$. We claim that
+The same time works for every $k$. Indeed, with $\lambda=k+|\xi|$
+we can use the normalized phase itself as angular coordinate,
 \[
- \|D^L(B_L\circ R_t)\|_\infty\le C(CL)^L
+       p=\frac{k\theta-\xi\cdot x_t}{\lambda},\qquad
+       \partial_\theta p\ge\min(1,c).
 \]
-with $C$ independent of $L,k,\xi$ and the chosen time.
+For fixed $y$ let $\theta=\Theta(p)$ be its inverse. Around
+each real $p_0$ in the image, $\Theta$, $\Theta'$ and
+$Q(p)=R_t(y,\Theta(p))$ extend holomorphically with uniform
+bounds to a disk of fixed radius. Indeed, for each $t$ take
+the closure of the set of normalized parameters
+$(k/\lambda,\xi/\lambda)$ for which $t$ was chosen. This set is
+compact and the lower bound persists on $\overline{D_t}$.
+The analytic inverse function theorem with parameters and a
+finite cover now give the asserted uniformity.
 
-To see this, complexify only $\theta$. On a complex neighborhood
-of the angular interval of width $\delta>0$, $A$ and
-$\partial_\theta R_t$ are holomorphic and uniformly bounded.
-Indeed the rectangles have compact closure in analytic charts,
-the parameters $(k/\lambda,\xi/\lambda)$ range over a bounded set
-and the uniform lower bound on the real interval persists in
-modulus, with half the bound, after decreasing $\delta$.
-On the real interval expand
+Since $a_k(y)$ and the density of $m$ are independent of $\theta$,
+the amplitude in $p$ is $G_L(p)=B_L(Q(p))\Theta'(p)$. To compute
+$G_L^{(L)}(p_0)$ we may replace $B_L$ by its Taylor polynomial
+of degree $L$ at $Q(p_0)$. The resulting holomorphic function
+is bounded on the disk by
+$C\sum_{j=0}^L(CL)^j/j!\le Ce^{CL}$.
+Cauchy's estimate gives $|G_L^{(L)}(p_0)|\le C^{L+1}L!$.
+The transported cutoff is compactly supported in $D_t$, so
+integrating $e^{i\lambda p}$ by parts $L$ times produces no
+boundary terms. The uniform bound on the $a_k$ now bounds the
+$k$th integral by $C^{L+1}L!\lambda^{-L}$. Summing over $k$ and
+using continuity at zero, we obtain
 \[
- D^j(B_L\circ R_t)
- =\sum_{|\beta|\le j}d_{j,\beta}(\partial^\beta B_L)\circ R_t,
- \qquad d_{0,0}=1.
+ |\widehat{\chi_L bf}(\xi)|\le C^{L+1}L!(1+|\xi|)^{1-L}.
 \]
-Only the coefficients need holomorphic extensions. A coefficient
-$d$ contributes $\partial_\theta(Ad)$ at the same index and
-$Ad\,\partial_\theta R_{t,i}$ at the index raised in coordinate $i$.
-Let $\|\cdot\|_j$ denote the supremum norm on the neighborhood of
-width $\delta(1-j/(2L))$, uniformly in $y$. Cauchy's estimate
-gives $\|\partial_\theta(Ad)\|_{j+1}\le CL\|d\|_j$ for $j<L$.
-It follows that
-\[
- S_j=\sum_\beta(C_0L)^{|\beta|}\|d_{j,\beta}\|_j
- \quad\text{satisfies}\quad S_{j+1}\le CL S_j,\qquad S_0=1.
-\]
-The cutoff bounds now give the claim.
-
-Since $A\partial_\theta e^{i\lambda P}=i\lambda e^{i\lambda P}$,
-integrating by parts $L$ times bounds the $k$th integral by
-$C(CL)^L(k+|\xi|)^{-L}$. The amplitude is supported away from
-the boundary, the density of $m$ in these coordinates is independent
-of $\theta$, and the derivatives leave $a_k(y)$ untouched.
-Using $\sum_{k\ge1}(k+a)^{-L}\le2(1+a)^{1-L}$ for $a\ge0$
-and continuity at $\xi=0$, we get
-\[
- |\widehat{\chi_L bf}(\xi)|\le C(CL)^L(1+|\xi|)^{1-L}.
-\]
-For $n=|\beta|$ take $L=n+4$. Multiplication by $|\xi|^n$
-leaves the integrable majorant $C(CL)^L(1+|\xi|)^{-3}$ in two
-dimensions. Fourier inversion therefore gives on the fixed disk
-where all $\chi_L=1$
-\[
- \|\partial^\beta(bf)\|_\infty\le C(CL)^L\le C_1^{n+1}n!.
-\]
-Thus $bf$ is real analytic there, and so is $f$ since $b>0$ is
-analytic. This proves the assertion near $z$.
+For $n=|\beta|$ take $L=n+4$. Fourier inversion on $\R^2$
+bounds $\partial^\beta(\chi_L bf)$ by $C_1^{n+1}n!$, since
+$(1+|\xi|)^{-3}$ is integrable. On the fixed disk the resulting
+representatives all agree with $bf$. Thus $bf$ is analytic there,
+and so is $f$.
 \end{proof}
 
-We next use a transverse homoclinic to force an analytic invariant
-function to be locally constant. The first return germ $\Phi$ on a disk transverse to a prime orbit
-preserves the area form induced by the differential of the geodesic
-contact form (Appendix~\ref{sec:dynamics}). The multipliers of the
-$q$th iterate are the eigenvalues
+We recall the geometry of the return map near a periodic orbit.
+Let $\Phi(z)=\geoflow{g}{\tau(z)}z$ be the first return to
+a disk $\Sigma$ transverse to a prime orbit.
+Write $\beta=\alpha|_\Sigma$. Since the flow preserves $\alpha$
+and $\alpha(X)=1$ (Section~\ref{sec:flow}), the chain rule gives
+$\Phi^*\beta=\beta+\dd\tau$. Thus $\Phi$ preserves $\dd\beta$,
+an area form since $\Ker(\dd\alpha)=\R X$
+(see also \cite[pp.~766--767]{Contreras}).
+
+The multipliers of the $q$th iterate are the eigenvalues
 of $D\Phi^q$ at the fixed point. A return is nondegenerate if neither
 multiplier is $1$, hyperbolic if both lie off the unit circle, and
 elliptic if they are nonreal and lie on it. In the elliptic case
@@ -167,19 +146,23 @@ Then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
 \begin{proof}
 Let $\mu\in\mathcal P_g$ and set $u=(F-1)/2$ with $F$ as in
 Lemma~\ref{lem:positive-modes}. Then $Xu=0$, and the positive
-Fourier coefficients are bounded by one since the conditional
+Fourier coefficients of $u$ are bounded by one since the conditional
 measures are probabilities. By Lemma~\ref{lem:analytic}, $u$ is
 analytic near $\Gamma$. The flow maps are analytic and preserve
 $u$ as a distribution, so $u$ is analytic and pointwise invariant
-on the flow saturation of this neighborhood. Both $W^s(\Gamma)$
-and $W^u(\Gamma)$ lie in this saturation. By continuity and
-invariance, $u$ takes its constant value $c$ on $\Gamma$ throughout
-both manifolds.
+on the flow saturation of this neighborhood. In particular, $u$
+is constant on $\Gamma$, say equal to $c$. Every point of
+$W^s(\Gamma)$ or $W^u(\Gamma)$ lies in this saturation and
+approaches $\Gamma$ in one time direction. By continuity and
+invariance, $u=c$ on both manifolds.
 
-Take an analytic transverse section $\Sigma$ at $p\in\Gamma$.
-In analytic coordinates centered at $p$ the local stable curve
-is $y=0$ by Appendix~\ref{sec:analytic-sections}. If the germ of
-$u|_\Sigma-c$ is nonzero, its power series gives
+The homoclinic orbit brings infinitely many distinct unstable
+arcs across a single local stable curve. To see how this forces
+local constancy, take an analytic transverse section $\Sigma$ at
+$p\in\Gamma$. In analytic coordinates centered at $p$ we may write
+the local stable curve as $y=0$ by Appendix~\ref{sec:analytic-sections}.
+If the germ of $u|_\Sigma-c$ is nonzero, factor out the highest
+power of $y$ dividing it to obtain
 \[
  u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0.
 \]
@@ -192,44 +175,41 @@ and continuity give $B(x_n,0)=0$. This contradicts the analytic
 identity theorem in one real variable. Thus $u=c$ on an open
 subset of the section and hence in an open flow box.
 
-Put $v=u-c$. We show that if $v$ vanishes on an angular product
-$U\times J$ with $J$ an open arc, then $v$ vanishes on $\pi^{-1}U$.
-In an oriented frame over $U$ pair $v$ with any base test
-$\psi\in C_c^\infty(U)$ to obtain the circle distribution
-$T(\eta)=\langle v,\psi(y)\eta(\theta)\rangle$, using Liouville
-probability in the pairing. It has no negative Fourier modes
-and vanishes on $J$. Identifying the circle with the unit circle
-in $\mathbb C$, consider
+It remains to propagate constancy beyond the region of analyticity.
+Set $v=u-c$ and $W=S^gM\setminus\supp v$. This nonempty open set
+is flow invariant. We show that it is also invariant under the
+fiber rotations $Q_t=\exp(tV)$. For $\psi\in C_c^\infty(W)$,
 \[
- G(\zeta)=\left\langle T(\theta),(1-\zeta e^{-i\theta})^{-1}\right\rangle,
- \qquad \zeta\in\mathbb C\setminus\supp T .
+ f(t)=\langle v,\psi\circ Q_{-t}\rangle
+      =\sum_{k\ge0}a_k e^{ikt},\qquad a_k=\langle v,\psi_{-k}\rangle.
 \]
-This is holomorphic, since locally in $\zeta$ one may insert a
-smooth cutoff equal to one near $\supp T$ and avoiding any pole.
-For $|\zeta|>1$ the kernel expands in $C^\infty$ as
-$-\sum_{n\ge1}\zeta^{-n}e^{in\theta}$, so $G=0$ there.
-The domain is connected since $\supp T$ misses $J$.
-By the identity theorem $G$ vanishes also in the disk, where its
-Taylor coefficients are $\langle T,e^{-in\theta}\rangle$ for $n\ge0$.
-Hence $T=0$. Since $\psi$ was arbitrary, expansion of smooth
-tests in the angle gives $v=0$ on $\pi^{-1}U$.
+Indeed, $v$ has no negative modes, and the modes of $\psi$ decay
+rapidly in every smooth norm (Section~\ref{sec:fourier}).
+For small $|t|$ we have $Q_t(\supp\psi)\subset W$, so $f$
+vanishes on an open arc. Finitely many translates of this arc
+cover the circle, hence $\prod_{j=1}^N f(t+t_j)=0$ for suitable
+$t_1,\ldots,t_N$. Absolute convergence lets us multiply the
+series term by term. If $n$ were the least index with $a_n\ne0$,
+the coefficient of degree $Nn$ would be
+$a_n^N e^{in(t_1+\cdots+t_N)}\ne0$.
+Thus $f=0$, and varying $\psi$ gives $Q_tW\subset W$ for every $t$.
 
-Starting with a product in the open flow box, we now have $v=0$
-on the flow saturation of $\pi^{-1}U$. This open set projects onto
-$M$, since each point can be joined to $U$ by a geodesic.
-Repeating the product argument over each base point gives $u=c$
-everywhere. The zeroth mode of $u$ vanishes, so $c=0$. Thus
-$F=1$ and $\mu=\Real F=\LiouvilleProb{g}$.
+Any two points of $M$ can be joined by a geodesic. Hence a fiber
+rotation, a flow map and a second rotation carry any unit vector
+to any other. Thus $W=S^gM$ and $u=c$. Since $u_0=0$, we have
+$c=0$ and $\mu=\Real F=\LiouvilleProb{g}$.
 \end{proof}
 
 \subsection{Finding the hyperbolic orbit}\label{sec:density}
 
-Corollary~\ref{cor:negative} gives a periodic orbit in $\mathcal K_g$
-for every $g\in\mathcal C$ admitting a sequence of closed geodesics
-equidistributed on $M$. At a generic metric this orbit is hyperbolic
-or irrationally elliptic (Appendix~\ref{sec:dynamics}). In the latter
-case we need a hyperbolic orbit passing close enough to a prescribed
-point of the elliptic orbit to remain in $\mathcal K_g$.
+If $g\in\mathcal C$ admits a sequence of closed geodesics
+equidistributed on $M$, Corollary~\ref{cor:negative} supplies
+a periodic orbit in $\mathcal K_g$. For a generic metric this
+orbit is either hyperbolic or irrationally elliptic
+(Appendix~\ref{sec:dynamics}). In the latter case we need a
+hyperbolic orbit in the same open set. Since $\mathcal K_g$ is flow
+invariant, it suffices to find one passing sufficiently close
+to a single point of the elliptic orbit.
 Compare the proof of \cite[Theorem~C, p.~770]{Contreras}.
 
 \begin{lemma}[Hyperbolic cycles near an elliptic point]\label{lem:hyperbolic-cycles}
@@ -247,9 +227,11 @@ normal form \cite[(3)--(4)]{Contreras} reads
  \Phi(z)=e^{i(\alpha+b|z|^2/2)}z+E(z),\qquad
  b\ne0,\qquad E(z)=O(|z|^4),\quad DE(z)=O(|z|^3).
 \]
-For a large positive integer $q$ write $z=\sqrt{2s/q}\,e^{i\theta}$.
-On a fixed compact interval of positive $s$, choose the angular lift
-close to $\theta+\alpha$. The map in these coordinates satisfies
+To see the twist after $q$ iterates, we choose the radius so that
+$qb|z|^2/2$ stays of order one. For a large positive integer $q$
+write $z=\sqrt{2s/q}\,e^{i\theta}$. On a fixed compact interval
+of positive $s$, choose the angular lift close to $\theta+\alpha$.
+The map in these coordinates satisfies
 \[
  \Phi_q(\theta,s)=(\theta+\alpha+bs/q,s)+O_{C^1}(q^{-3/2}).
 \]
@@ -257,10 +239,11 @@ Indeed, in $w=\sqrt q\,z$ the remainder $\sqrt q\,E(w/\sqrt q)$
 and its first derivatives are of this order. The polar coordinate
 change now takes place on a fixed annulus away from zero.
 
-Start with $s\in J=[\pi/|b|,5\pi/|b|]$ and take the estimate on a
-slightly larger compact interval in $(0,\infty)$. Up to a first
-exit and for at most $q$ steps, the total change of $s$ is bounded
-by $Cq^{-1/2}$, precluding exit for large $q$. On the starting strip,
+Start with $s\in J=[\pi/|b|,5\pi/|b|]$ and use the estimate on a
+slightly larger compact interval in $(0,\infty)$. Up to the first
+exit from this interval or the $q$th step, whichever comes first,
+the total change in $s$ is at most $Cq^{-1/2}$. Thus for large $q$
+all $q$ iterates stay in the larger interval. On the initial strip,
 \[
  (\Theta,S)=\Phi_q^q(\theta,s)
      =(\theta+q\alpha+bs,s)+O_{C^1}(q^{-1/2}).
@@ -268,28 +251,30 @@ by $Cq^{-1/2}$, precluding exit for large $q$. On the starting strip,
 In fact the affine part has constant derivative
 $A=\left(\begin{smallmatrix}1&b/q\\0&1\end{smallmatrix}\right)$.
 Products of up to $q$ step derivatives and the corresponding powers
-of $A$ have norm at most $(1+C/q)^q$. Summing the step errors
-transported by powers of $A$ gives the bound on values. Telescoping
-the derivative product against $A^q$ gives the same bound on
-derivatives.
+of $A$ have norm at most $(1+C/q)^q$. For the values we sum the
+step errors transported by powers of $A$. For the derivatives we
+telescope the product against $A^q$. In either case we sum $q$
+terms of order $q^{-3/2}$.
 
-Choose $p\in\mathbb Z$ with
+We first close up the angular coordinate. Choose $p\in\mathbb Z$ with
 $2\pi\le\Sgn(b)(2\pi p-q\alpha)\le4\pi$.
 Then $\Theta-\theta-2\pi p$ has opposite signs at the endpoints of
 $J$, and $\Theta_s=b+o(1)$. Its zero set in the strip is a smooth
-$2\pi$-periodic graph $s=h(\theta)$. The radial displacement
-$\delta(\theta)=S(\theta,h(\theta))-h(\theta)$ satisfies
+$2\pi$-periodic graph $s=h(\theta)$. On this graph only the radial
+displacement $\delta(\theta)=S(\theta,h(\theta))-h(\theta)$
+remains. We claim that
 \[
  \int_0^{2\pi}\delta(\theta)\,\dd\theta=0 .
 \]
-To see this, write $z=x+iy$. The form
+Indeed, write $z=x+iy$. The form
 $\lambda_q=s\,\dd\theta=q(x\,\dd y-y\,\dd x)/2$ extends over zero with
 differential $q\,\dd x\wedge\dd y$. On a small disk mapped into the
 chart by $\Phi$, the difference $\Phi^*\lambda_q-\lambda_q$ is closed by
-area preservation and hence exact. All $q$ steps stay in this disk
-for large $q$. Summing the pullbacks gives exactness for the
-iterate on the annulus. On the graph the angle advances by $2\pi p$,
-so the pullback difference there is $\delta(\theta)\,\dd\theta$.
+area preservation and hence exact. For large $q$ all $q$ steps
+stay in this disk. Summing the pullbacks shows that
+$(\Phi^q)^*\lambda_q-\lambda_q$ is exact on the annulus.
+Its restriction to the graph is $\delta(\theta)\,\dd\theta$,
+since the angle advances by $2\pi p$.
 
 At a zero of $\delta$ the iterate fixes the point modulo $2\pi$.
 Differentiating along the graph gives
@@ -299,11 +284,11 @@ $\delta'=S_\theta+(S_s-1)h'$. Since the iterate preserves $\dd s\wedge\dd\theta$
  2-\Tr(D \Phi_q^q)=\Det(D \Phi_q^q-I)
      =-\Theta_s\,\delta'(\theta).
 \]
-Nondegeneracy excludes $\delta\equiv0$ and makes every zero simple.
-The mean-zero identity therefore gives crossings of both signs.
-Since $\Theta_s$ has constant sign, at one crossing the determinant
-is negative and the trace exceeds two. The least-period return is
-hyperbolic as well, since a power of its derivative is hyperbolic.
+By nondegeneracy, $\delta$ cannot vanish identically and every
+zero is simple. Since $\delta$ has mean zero, it crosses zero in
+both directions. At one crossing $\delta'$ has the same sign as
+$\Theta_s$, so the trace exceeds two. The least-period return is
+also hyperbolic, since a power of its derivative is hyperbolic.
 The entire cycle lies at distance $O(q^{-1/2})$ from the origin.
 \end{proof}
 
@@ -312,47 +297,59 @@ The set $\{g\in\mathcal C:\mathcal P_g=\{\LiouvilleProb{g}\}\}$
 is dense in $\mathcal C$.
 \end{proposition}
 \begin{proof}
+We shall first find the hyperbolic orbit and the transverse
+intersection for a smooth metric, passing to the orientation
+cover if necessary. Both persist under analytic approximation.
+
 Let $\mathcal U$ be a nonempty relatively open subset of $\mathcal C$.
 By Lemma~\ref{lem:conjugate-sign}, $\mathcal U$ is open in the Baire
-space $\Met^\infty(M)$. Choose $g_0\in\mathcal U$ satisfying
-Theorem~\ref{thm:generic-dynamics} and admitting a sequence of closed
-geodesics equidistributed on $M$ by \cite[Theorem~1.1]{LiStaffa}.
+space $\Met^\infty(M)$. By Theorems~\ref{thm:generic-dynamics}
+and~\ref{thm:base-equidistribution}, we can choose $g_0\in\mathcal U$
+with the stated generic dynamical properties and a sequence of
+closed geodesics equidistributed on $M$.
 By Corollary~\ref{cor:negative} we can mark a periodic vector
 $z\in\mathcal K_{g_0}$. Fix $s<T$ with $B_{z,s}(T)<0$ as in
 Lemma~\ref{lem:conjugate-sign}. The same inequality holds for nearby
 initial vectors and metrics, even if $[s,T]$ spans several periods.
 
-If the orbit is elliptic, take a small transverse disk through $z$
-and the return near the prime period. The return preserves area
-and has nonzero first Birkhoff coefficient. At a point of a cycle,
-the derivative of a closing iterate represents the linearized flow
-modulo the flow direction at the sum of the return times. This sum
-is a positive multiple of the prime period of the resulting orbit.
-Thus nondegeneracy of all iterates in Appendix~\ref{sec:dynamics}
-gives the hypothesis of Lemma~\ref{lem:hyperbolic-cycles}, and a
-hyperbolic cycle gives a hyperbolic flow orbit. Move the mark to
-such a cycle close enough to retain the strict inequality. In either
-case we now have a marked hyperbolic orbit $\Gamma\subset\mathcal K_{g_0}$.
+If the orbit is elliptic, consider the return near the prime
+period to a small transverse disk through $z$. It preserves area
+and has nonzero first Birkhoff coefficient. At a periodic point
+of this map, the derivative of any iterate fixing the point
+represents the linearized flow modulo the flow direction after
+the sum of the corresponding return times. This sum is a positive
+multiple of the prime period of the resulting flow orbit. Thus
+nondegeneracy of all iterates (Appendix~\ref{sec:dynamics})
+allows us to apply Lemma~\ref{lem:hyperbolic-cycles}. Choose a
+hyperbolic cycle so close to $z$ that moving the mark to it
+preserves the strict inequality. The corresponding flow orbit
+is hyperbolic. In either case we now have a marked hyperbolic
+orbit $\Gamma\subset\mathcal K_{g_0}$.
 
-If $M$ is nonorientable, lift $\Gamma$ through a lift of its mark
-to the orientation double cover. The scalar Jacobi equation is
-unchanged, and the pullback metric is Kupka--Smale by
-Lemma~\ref{lem:lifted-kupka-smale}. On the resulting oriented
-surface, which is $M$ itself in the orientable case,
-Theorem~\ref{thm:homoclinic} gives a homoclinic point off the
-chosen orbit. The Kupka--Smale condition gives transversality.
+Let $p:\widehat M\to M$ be the orientation double cover if $M$ is
+nonorientable and the identity otherwise. Lift the marked orbit
+to the unit tangent bundle of $\widehat M$. The normal Jacobi
+equation is unchanged, and
+$p^*g_0$ is Kupka--Smale (Lemma~\ref{lem:lifted-kupka-smale}).
+Theorem~\ref{thm:homoclinic} supplies a homoclinic point outside
+the lifted orbit, and the Kupka--Smale condition makes the
+intersection transverse.
 
-By Appendix~\ref{sec:analytic-sections} the marked hyperbolic orbit
-and the transverse homoclinic persist under small $C^2$ perturbations
-of the metric on $M$. The inequality at the continued mark also
-persists. We may therefore approximate $g_0$ on $M$ by a real-analytic
-metric $g\in\mathcal U$ retaining these properties, taking the
-pullback again if necessary. Proposition~\ref{prop:analytic} gives
-uniqueness on the oriented surface, and in the double cover case
-Lemma~\ref{lem:orientation-lift} gives uniqueness on $M$.
+By Appendix~\ref{sec:analytic-sections}, the hyperbolic orbit and
+its transverse homoclinic intersection persist for $p^*g$ whenever
+$g$ is sufficiently $C^2$-close to $g_0$. At the continued mark
+$\widehat z_g$ we still have $B_{\widehat z_g,s}(T)<0$ for the
+same $s,T$, so the entire orbit lies in $\mathcal K_{p^*g}$ by
+Lemma~\ref{lem:conjugate-sign}. Choose such a real-analytic
+$g\in\mathcal U$ by smooth approximation on $M$
+(Appendix~\ref{sec:analytic-sections}). By
+Proposition~\ref{prop:analytic} the admissible measure for $p^*g$
+is unique. In the double cover case uniqueness descends to $g$
+by Lemma~\ref{lem:orientation-lift}.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:rigidity}]
+It remains to show that uniqueness is a $G_\delta$ condition.
 Use the radial identification and the weak metric $d_w$ of
 Section~\ref{sec:measures}. For each $n\ge1$ the set
 \[
@@ -364,6 +361,6 @@ is relatively closed by compactness of $\Prob(S^{g_*}M)$,
 the closed graph property and weak continuity of $\LiouvilleProb{g}$
 (Lemma~\ref{lem:closed-graph}). Thus the uniqueness set
 $\bigcap_{n\ge1}(\mathcal C\setminus B_n)$ is a $G_\delta$,
-dense by Proposition~\ref{prop:density}. Lemma~\ref{lem:upgrade}
-gives the assertion on equidistribution.
+dense by Proposition~\ref{prop:density}. The equidistribution
+assertion follows from Lemma~\ref{lem:upgrade}.
 \end{proof}

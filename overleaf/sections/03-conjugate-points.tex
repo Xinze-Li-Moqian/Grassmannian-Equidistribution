@@ -1,108 +1,69 @@
 \section{Conjugate points and the support of invariant measures}\label{sec:conjugate}
 
-For $\mu\in\mathcal P_g$, we use the positive Fourier modes of $\mu$
-to construct a weak solution of the Jacobi equation along the flow.
-The radial Herglotz formula gives a positive lower bound almost
-everywhere off $\supp\mu$. The three times of Lemma~\ref{lem:three-times}
-allow us to test this bound on an open set of initial vectors.
+The conditional measures on the fibers may be singular. Can an
+admissible measure assign zero mass to an open arc of directions
+over an open disk? The following lemma rules this out as soon as
+one of those directions gives rise to a geodesic with conjugate
+points.
 
 \begin{lemma}\label{lem:support}
 For every $g\in\Met^\infty(M)$ and $\mu\in\mathcal P_g$,
 $\mathcal K_g\subseteq\supp\mu$.
 \end{lemma}
 \begin{proof}
-Suppose first that $M$ is oriented. Write $m=\LiouvilleProb{g}$,
-$\varphi_t=\geoflow{g}{t}$ and $\kappa=K_g\circ\pi$.
-Since $\mu$ is invariant under the geodesic flow, so is its support.
-Thus $W=S^gM\setminus\supp\mu$ is open and flow invariant.
-
+Suppose first that $M$ is oriented. Write $m=\LiouvilleProb{g}$
+and $\varphi_t=\geoflow{g}{t}$.
+The set $W=S^gM\setminus\supp\mu$ is open and flow invariant.
 By Lemma~\ref{lem:positive-modes}, the distribution
-$F=1+2\sum_{k\geq1}\mu_k$ satisfies $XF=0$. Set
-$h=\Imag F$ and $w=-Vh$. Since $Xh=0$, the commutator identities
-of Section~\ref{sec:flow} give
 \[
-    Xw=-XVh=[V,X]h=Hh,\qquad
-    X^2w=XHh=[X,H]h=\kappa Vh=-\kappa w.
+                    F=1+2\sum_{k\geq1}\mu_k
 \]
-These identities hold in $\mathcal D'(S^gM)$ since they follow
-from identities of differential operators with smooth coefficients.
+satisfies $XF=0$ and $\Real F=\mu$. As in
+Han~\cite[Section~2.3, Steps~2--3]{Han}, we use the positive
+modes to detect gaps in the angular support.
 
-We claim that $w$ is represented on $W$ by a locally bounded
-function satisfying $w\geq 1/2$ $m$-almost everywhere.
-In local angular coordinates choose an open product set
-$U\times J\subset W$, where $J$ is an open arc. By
-\eqref{eq:disintegration},
+Put $h=\Imag F$. We claim that $\langle -Vh,\psi\rangle\geq
+\int\psi\,\dd m$ for every smooth $\psi\geq0$ with
+$\int\psi\,\dd\mu=0$. Write $Q_t=\exp(tV)$ and let
+$\dd\sigma=\dd t/(2\pi)$ on $\R/(2\pi\mathbb Z)$. Set
 \[
-    0=\mu(U\times J)=\int_U\mu_y(J)\,\dd\lambda_g(y).
+ A(t)=\int\psi\circ Q_t\,\dd\mu,\qquad
+ B(t)=\frac{A(t)}{\sin^2 t}.
 \]
-Hence $\mu_y(J)=0$ for almost every $y\in U$. For such $y$,
-the integral in~\eqref{eq:herglotz} is over $S^1\setminus J$.
-Fix an open arc $J'\Subset J$. For $\theta\in J'$ and
-$\phi\notin J$, the kernel and its $\theta$-derivative converge
-uniformly as $r\uparrow1$ to
-\[
-    i\cot\left(\frac{\theta-\phi}{2}\right)
-    \quad\text{and}\quad
-    -\frac{i}{2}\csc^2\left(\frac{\theta-\phi}{2}\right),
-\]
-respectively. Since $\mu_y$ is a probability, $-V\Imag F_r$
-therefore converges in $L^\infty(U\times J',m)$.
-By Lemma~\ref{lem:herglotz}, $F_r\to F$ in distributions, so the
-limit represents $w$ on $U\times J'$ and is given almost everywhere by
-\[
-    w(y,\theta)=\frac12\int_{S^1\setminus J}
-        \csc^2\left(\frac{\theta-\phi}{2}\right)\dd\mu_y(\phi)
-        \geq\frac12.
-\]
-Here we used $\mu_y(S^1\setminus J)=1$. A countable cover of $W$
-by such smaller product sets proves the claim.
+By reversal symmetry $A$ is $\pi$-periodic. It is smooth,
+nonnegative and zero at $0$, so it vanishes to at least second
+order at every multiple of $\pi$. Thus $B$ extends smoothly.
+Write $a_j,b_j$ for the integrals of $A,B$ against
+$\cos(2jt)\,\dd\sigma$, respectively. Then
+$4a_j=2b_j-b_{j-1}-b_{j+1}$. Since
+$\langle\mu_{2j},V\psi\rangle=\int A'(t)e^{2ijt}\,\dd\sigma$,
+integration by parts gives
+\begin{align*}
+ \langle -Vh,\psi\rangle
+ &= -4\sum_{j\geq1}j a_j
+  =\sum_{j\geq1}j(b_{j-1}-2b_j+b_{j+1})\\
+ &= b_0=\int B\,\dd\sigma
+ \geq\int A\,\dd\sigma=\int\psi\,\dd m.
+\end{align*}
+The sum telescopes by rapid decay of the $b_j$. The last equality
+uses $\mu_0=1$, since averaging over rotations extracts the
+zeroth mode.
 
-For $r\in\R$ put $w_r=\varphi_r^*w$ on $W$. Relative to $m$,
+Suppose $z\in W\cap\mathcal K_g$. On a neighborhood $U\subset W$
+of $z$ we have $\sum_{t\in E}c_tY_t=0$ with smooth $c_t>0$ by
+the argument following Lemma~\ref{lem:jacobi-transport}.
+Take a nonzero $\psi\in C_c^\infty(U)$ with $\psi\geq0$ and
+extend each $c_t\psi$ by zero. Since both rotations and the flow
+preserve $m$, each $Y_t=\varphi_t^*V$ is divergence free.
+Taking the divergence of $\sum_{t\in E}(c_t\psi)Y_t=0$ gives
+$\sum_{t\in E}Y_t(c_t\psi)=0$. Now $Y_tf=V(f\circ\varphi_{-t})
+\circ\varphi_t$ and $h$ is flow invariant. As each
+$(c_t\psi)\circ\varphi_{-t}$ is supported in $W$, we obtain
 \[
- \langle w_r,\psi\rangle=\langle w,\psi\circ\varphi_{-r}\rangle,
- \qquad \psi\in C_c^\infty(W).
+ 0=\sum_{t\in E}\langle h,Y_t(c_t\psi)\rangle
+  =\sum_{t\in E}\langle -Vh,(c_t\psi)\circ\varphi_{-t}\rangle
+  \geq\sum_{t\in E}\int c_t\psi\,\dd m>0,
 \]
-On compact time intervals the transported tests have common compact
-support in $W$. Differentiating in $r$ and using that $X$ is
-divergence free gives $\partial_r w_r=\varphi_r^*(Xw)$ and
-\[
- \partial_r^2w_r+q_{\cdot}(r)w_r=0\quad\text{in }\mathcal D'(W),
- \qquad q_y(r)=\kappa(\varphi_r y).
-\]
-Suppose $z\in W\cap\mathcal K_g$ and fix $s,t_-,t_+$ as in
-Lemma~\ref{lem:three-times}. For $y\in W$ let
-\[
- P(r,y)=
- \begin{pmatrix}
- A_{y,s}(r)&B_{y,s}(r)\\
- A'_{y,s}(r)&B'_{y,s}(r)
- \end{pmatrix}.
-\]
-This smooth matrix has determinant one. By the product rule and
-\eqref{eq:jacobi},
-\[
- \partial_r\left[P(r,\cdot)^{-1}
- \binom{w_r}{\partial_r w_r}\right]=0.
-\]
-Indeed, both $P$ and the column of distributions solve the same
-first order system. Pairing with any test shows that the expression
-in brackets is constant in $r$. Evaluating at $s$ and using
-$P(s,\cdot)=I$ yields
-\[
- w_r=A_{\cdot,s}(r)w_s+B_{\cdot,s}(r)\dot w_s,\qquad
- \dot w_s=\left.\partial_r w_r\right|_{r=s}.
-\]
-
-Eliminating the derivative as in \eqref{eq:three-times} gives
-\[
- (A_-B_+-B_-A_+)w_s-B_+w_{t_-}+B_-w_{t_+}=0
- \quad\text{in }\mathcal D'(W),
-\]
-where the coefficients are now functions of $y$. All three are
-positive on a neighborhood of $z$ in $W$. For each of the three
-fixed times, $w_r\ge1/2$ almost everywhere there by invariance of
-$W$ and $m$. Pairing with a nonzero nonnegative test supported in
-this neighborhood gives a strictly positive left hand side,
 a contradiction.
 
 If $M$ is nonorientable, let $\widehat\mu\in\mathcal P_{\widehat g}$
@@ -118,6 +79,14 @@ The oriented case and $\Pi_*\widehat\mu=\mu$ now give
 \]
 \end{proof}
 
+The constant $1$ in the estimate for $-Vh$ is sharp. Consider the
+flat torus in Figure~\ref{fig:equidistribution}(a), with normalized
+area times the equal mixture of the two horizontal directions.
+For nonzero nonnegative angular tests
+supported in shrinking neighborhoods of the vertical directions,
+$A$ is supported where $\sin^2 t$ tends uniformly to $1$. Thus
+$\int B\,\dd\sigma/\int A\,\dd\sigma\to1$.
+
 \begin{samepage}
 \begin{corollary}\label{cor:negative}
 \reviewed
@@ -126,22 +95,19 @@ $g$-geodesics is equidistributed on $M$, then some $\gamma_j$
 has conjugate points.
 \end{corollary}
 \begin{proof}
-By \eqref{eq:orbital-conjugate} and \eqref{eq:averages},
-it suffices to show that $\mu_N(\mathcal K_g)>0$ for some $N$.
-
-Since $g\in\mathcal C$, $\mathcal K_g$ is nonempty
-and is open by Lemma~\ref{lem:conjugate-sign}.
-By compactness of $\Prob(S^gM)$ and
-Lemma~\ref{lem:upgrade}, we may pass to a subsequence of $(\mu_N)$
-such that $\mu_{N_k}\rightharpoonup\mu$ for some
-$\mu\in\mathcal P_g$ whose support contains
-$\mathcal K_g$ by Lemma~\ref{lem:support}.
-
-Therefore, by the Portmanteau theorem,
+By \eqref{eq:orbital-conjugate} and \eqref{eq:averages}, it
+suffices to show that $\mu_N(\mathcal K_g)>0$ for some $N$.
+By compactness of $\Prob(S^gM)$ and Lemma~\ref{lem:upgrade},
+take a subsequence $\mu_{N_k}\rightharpoonup\mu$ with
+$\mu\in\mathcal P_g$. Since $g\in\mathcal C$, the set
+$\mathcal K_g$ is nonempty. It is open by
+Lemma~\ref{lem:conjugate-sign} and is contained in $\supp\mu$
+by Lemma~\ref{lem:support}. Hence the Portmanteau theorem implies
 \[
     0<\mu(\mathcal K_g)
-    \leq\liminf_{k\to\infty}
-    \mu_{N_k}(\mathcal K_g). \qedhere
+    \leq\liminf_{k\to\infty}\mu_{N_k}(\mathcal K_g).
 \]
+In particular $\mu_{N_k}(\mathcal K_g)>0$ for all sufficiently
+large $k$.
 \end{proof}
 \end{samepage}

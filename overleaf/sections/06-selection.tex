@@ -1,14 +1,18 @@
 \section{Selection of closed geodesics}\label{sec:selection}
 
-We now prove Theorem~\ref{thm:individual}. Varying the metric
-conformally will allow us to prescribe finitely many base integrals
-to any desired accuracy. To return to a fixed generic metric we need
-continuity of the orbital measure in each free homotopy class.
+When $\chi(M)<0$, the first step towards
+Theorem~\ref{thm:individual} is to approximate $C_g$ by weighted
+classes. By Proposition~\ref{prop:angular},
+it remains to make the projections of the weighted orbital
+measures converge to area on $M$. To test the projection
+against $f$, we differentiate the marked length for
+$e^{2sf}g$ at $s=0$. Varying the metric will allow us to match
+finitely many integrals to arbitrary accuracy.
 
 \subsection{Minimizers in a fixed class}
-The following argument applies on any closed surface.
-As in Section~\ref{sec:currents}, classes are taken up to inversion
-and may be powers.
+We begin on an arbitrary closed surface. As in
+Section~\ref{sec:currents}, we take classes up to inversion
+and allow powers.
 
 \begin{lemma}\label{lem:unique-minimizer}
 For $h\in\mathcal O$ each nontrivial free homotopy class $c$ has a
@@ -19,58 +23,62 @@ continuously on $h$.
 \begin{proof}
 By Lemma~\ref{lem:minimizing} a representative exists and all
 geodesic representatives minimize length. If two have different
-images, take a nonnegative smooth function $f$ supported away from
-one image and positive somewhere on the other. For small
+images, choose a smooth function $f\ge0$ supported away from one
+image and positive somewhere on the other. For small
 $\varepsilon>0$ the metric $e^{-2\varepsilon f}h$ still belongs
-to $\mathcal O$. The first
-geodesic is unchanged while the second curve has become shorter,
-contradicting minimality of the first.
+to $\mathcal O$. The first curve remains a geodesic of the same
+length while the second becomes shorter, contradicting minimality
+of the first in the new metric.
 
-For equal images, cover one curve by finitely many compact embedded
-subarcs. Their preimages on the other parameter circle form a finite
-closed cover, so one contains an interval. The unit tangents then
-agree somewhere up to sign, and uniqueness of the geodesic equation
-identifies the orbits. Equality of lengths fixes the multiplicity.
+If the images agree, cover the first curve by finitely many
+compact embedded subarcs. Their preimages on the parameter circle
+of the second curve form a finite closed cover, so one contains
+an interval. The unit tangents therefore agree somewhere up to
+sign. Uniqueness for the geodesic equation identifies the orbits,
+and equality of lengths fixes the multiplicity.
 
-If $h_n\to h$ in $\mathcal O$, uniform comparison of the norms
-and minimality give $\Len{h_n}(c)\to\Len{h}(c)>0$.
-Parametrize the representatives at constant speed on $[0,1]$.
-Every subsequence has a further subsequence converging in $C^1$
-by compactness of the initial data and continuous dependence of
-the geodesic equation. The limit is a closed $h$-geodesic in $c$,
-since uniformly close loops are homotopic by short joining
-segments. Uniqueness and \eqref{eq:orbital} identify every such
-limit of the measures, proving continuity under radial identification.
+If $h_n\to h$ in $\mathcal O$, uniform comparison of norms and
+minimality imply $\Len{h_n}(c)\to\Len{h}(c)>0$. Parametrize the
+representatives at constant speed on $[0,1]$. By compactness of
+the initial data and continuous dependence for the geodesic equation,
+every subsequence has a further subsequence converging in $C^1$.
+The limit is a closed $h$-geodesic in $c$, since short joining
+segments give a homotopy between uniformly close loops. By uniqueness
+and \eqref{eq:orbital}, all these limits have the same symmetrized
+orbital measure. This proves weak continuity under radial identification.
 \end{proof}
 
-We can now see directly why $\mathcal O$ is empty for $\chi(M)\ge0$
-(cf.\ Hopf \cite{Hopf}). If $h\in\mathcal O$, the universal cover is
-a plane by the proof of Lemma~\ref{lem:minimizing}, excluding positive Euler characteristic.
-On the torus or Klein bottle take a nonidentity central deck
-transformation $\delta$ (on the Klein bottle take $a^2$ in the
-presentation $aba^{-1}=b^{-1}$). The smooth function
-$x\mapsto d_h(x,\delta x)$ descends to $M$ by centrality.
-At a maximum the first variation of distance shows that the unique
-joining segment has terminal velocity equal to the image of its
-initial velocity under $\dd\delta$. Thus it projects to a closed
-geodesic. Its length is minimal in the class of $\delta$, so this
-maximum equals the minimum. Every point would then lie on a
-geodesic in this class, contrary to Lemma~\ref{lem:unique-minimizer}.
+In particular, $\mathcal O$ is empty when $\chi(M)\ge0$
+(cf.\ Hopf \cite{Hopf}). If $h\in\mathcal O$, the universal cover
+is a plane by the proof of Lemma~\ref{lem:minimizing}, excluding
+$\chi(M)>0$. On the torus or Klein bottle take a nonidentity
+central deck transformation $\delta$ (on the Klein bottle take
+$a^2$ in the presentation $aba^{-1}=b^{-1}$). By centrality the
+smooth function $x\mapsto d_h(x,\delta x)$ descends to $M$.
+At a maximum, the first variation of distance shows that the
+terminal velocity of the unique joining segment is the image of
+its initial velocity under $\dd\delta$. The segment thus projects
+to a closed geodesic. Its length is minimal in the class of
+$\delta$, so the maximum displacement equals the minimum.
+Every point would then lie on a closed geodesic in this class,
+contrary to Lemma~\ref{lem:unique-minimizer}.
 
-Fix $h\in\mathcal O$ and a nontrivial class $c$. For smooth $f$ put $h_s=e^{2sf}h$,
-$\gamma_s=\gamma_c(h_s)$ and $L(s)=\Len{h_s}(c)$ for small $s$.
-Using each minimizer as a competitor for the other gives
+For $h\in\mathcal O$, a nontrivial class $c$ and smooth $f$,
+put $h_s=e^{2sf}h$, $\gamma_s=\gamma_c(h_s)$ and
+$L(s)=\Len{h_s}(c)$ for small $s$. To differentiate $L$ we need
+only continuity of the orbital measure. Indeed, testing $\gamma_0$
+in the metric $h_s$ and $\gamma_s$ in $h$, we obtain
 \[
  \int_{\gamma_s}(1-e^{-sf})\,\dd s_{h_s}
  \le L(s)-L(0)\le
  \int_{\gamma_0}(e^{sf}-1)\,\dd s_h .
 \]
-After division by $s$, both outer terms tend to
-$\int_{\gamma_0} f\,\dd s_h$ by uniform Taylor expansion and
-Lemma~\ref{lem:unique-minimizer}, also when $s<0$ and the
-inequalities reverse. Applying this at each parameter of the
-family $g_t=e^{2t\cdot f}g$, where $f=(f_1,\ldots,f_m)$ and
-$t\cdot f=\sum_i t_i f_i$, gives
+Divide by $s$, reversing the inequalities for $s<0$. Both outer
+terms tend to $\int_{\gamma_0} f\,\dd s_h$ by uniform Taylor
+expansion and Lemma~\ref{lem:unique-minimizer}. For the family
+$g_t=e^{2t\cdot f}g$, where $f=(f_1,\ldots,f_m)$ and
+$t\cdot f=\sum_i t_i f_i$, we apply this argument in each
+coordinate direction at $t$ to obtain
 \begin{equation}\label{eq:length-variation}
  \partial_{t_i}\Len{g_t}(c)
  =\int_{\gamma_c(g_t)}f_i\,\dd s_{g_t}
@@ -79,8 +87,9 @@ $t\cdot f=\sum_i t_i f_i$, gives
 \end{equation}
 
 \subsection{Selection by conformal variation}
-We may now assume $\chi(M)<0$. The approximating classes will
-be chosen using $C_g$ and kept fixed throughout each variation.
+We may now assume $\chi(M)<0$. We choose the classes using the
+current $C_g$ of the original metric and keep them fixed as the
+metric varies.
 
 \begin{proposition}\label{prop:selection}
 Each $g\in\mathcal O$ admits metrics $h_j\in\mathcal O$ and
@@ -93,77 +102,91 @@ closed $h_j$-geodesics $\gamma_j$ with
 \]
 \end{proposition}
 \begin{proof}
-By Section~\ref{sec:current}, choose classes $c_n$ and numbers
-$w_n>0$ such that $w_nc_n\rightharpoonup C_g$. Fix smooth real
-tests $f_1,\ldots,f_m$ with $f_1=1$ and a closed ball $B$ of
-positive radius about zero in $\R^m$ so small that $g_t\in\mathcal O$
-on a neighborhood of $B$. For each fixed $t\in B$,
-\eqref{eq:length-current}, continuity of intersection and
-\eqref{eq:conformal-bound} give
+By Section~\ref{sec:current}, choose classes $c_n$ and weights
+$w_n>0$ with $w_nc_n\rightharpoonup C_g$. Fix smooth real test
+functions $f_1,\ldots,f_m$ with $f_1=1$. Take a closed ball $B$
+of positive radius centered at zero in $\R^m$ so small that
+$g_t\in\mathcal O$ on a neighborhood of $B$. For each fixed
+$t\in B$, by \eqref{eq:length-current}, continuity of intersection
+and \eqref{eq:conformal-bound},
 \[
  F_n(t)\coloneqq w_n\Len{g_t}(c_n)\longrightarrow
  \Len{g_t}(C_g)\le\int_M e^{t\cdot f}\,\dd\Ar{g},
 \]
 with equality in the bound at zero.
 
-Let $t_n$ maximize the continuous function
+By \eqref{eq:length-variation}, we seek to approximate the
+derivatives of the upper bound at zero by those of $F_n$.
+Pointwise convergence alone gives no control of the derivatives
+at zero, but we can vary the point of evaluation. Let $t_n$ maximize
 \[
  Q_n(t)=F_n(t)-\int_M e^{t\cdot f}\,\dd\Ar{g}-|t|^2
 \]
-on $B$. Along any subsequence with $t_n\to a$, comparing lengths
-of the same curves and minimizing gives
+on $B$. The quadratic term makes zero the unique maximizer of
+the limiting function.
+
+To see that $t_n\to0$, pass to any subsequence along which
+$t_n\to a$. Comparing lengths in $g_{t_n}$ and $g_a$ and taking
+infima over $c_n$, we obtain
 \[
  |\log F_n(t_n)-\log F_n(a)|\le\|(t_n-a)\cdot f\|_\infty .
 \]
 Hence $F_n(t_n)\to\Len{g_a}(C_g)$ along this subsequence.
-Since $Q_n(t_n)\ge Q_n(0)\to0$, we obtain $0\le-|a|^2$.
-Thus $t_n\to0$ and the maxima are eventually interior.
-By \eqref{eq:length-variation}, for $1\le i\le m$ we have
+Since $Q_n(t_n)\ge Q_n(0)\to0$, we have $0\le-|a|^2$.
+Thus $t_n\to0$, and for large $n$ the maximum lies in the
+interior of $B$. Setting $\partial_{t_i}Q_n(t_n)=0$ and using
+\eqref{eq:length-variation}, we find for $1\le i\le m$ that
 \begin{equation}\label{eq:moments}
  w_n\int_{\gamma_{c_n}(g_{t_n})} f_i\,\dd s_{g_{t_n}}
  =\int_M f_i e^{t_n\cdot f}\,\dd\Ar{g}+2(t_n)_i
  \longrightarrow\int_M f_i\,\dd\Ar{g}.
 \end{equation}
 
-Take a countable uniformly dense family of smooth real tests in
-$C(M)$ starting with $1$. For the first $m$ tests choose $B$ so
-that all its metrics differ from $g$ by less than $1/m$ in the
-first $m$ seminorms defining the smooth topology. Choose strictly
-increasing indices $n(m)$ giving errors below $1/m$ in
-\eqref{eq:moments} for these tests. Write $h_m$ for the selected
-metrics, $\gamma_m=\gamma_{c_{n(m)}}(h_m)$ and
+Now choose a sequence of smooth real functions dense in $C(M)$
+for the uniform norm, starting with $1$. For the first $m$ tests
+take $B$ small enough that every $g_t$ with $t\in B$ differs from
+$g$ by less than $1/m$ in the first $m$ seminorms defining the
+smooth topology. Choose $n(m)$ strictly increasing so that the
+errors in \eqref{eq:moments} are below $1/m$ for all these tests.
+Set $h_m=g_{t_{n(m)}}$ for this choice of $B$ and tests, and write
+$\gamma_m=\gamma_{c_{n(m)}}(h_m)$ and
 $\nu_m=w_{n(m)}\orbmeas{\gamma_m}$. Then $h_m\to g$ smoothly.
-The constant test gives convergence of the masses to $\Ar{g}$,
-so uniform approximation yields
+The test $f_1=1$ shows that the masses converge to $\Ar{g}$.
+By uniform approximation and the choice of classes,
 \[
  \pi_*\nu_m\rightharpoonup\dd\Ar{g},\qquad
  w_{n(m)}c_{n(m)}\rightharpoonup C_g .
 \]
-The bounded masses give weak subsequential compactness on
-$S^{g_*}M$. Each limit is invariant under the flow and reversal
-by Lemma~\ref{lem:closed-graph} and equals $\Liouville{g}/(2\pi)$
-by Proposition~\ref{prop:angular}. The whole sequence therefore
-converges to this measure. Dividing by total mass cancels the
-weights and proves the assertion.
+Since the masses are bounded, the measures $\nu_m$ are weakly
+relatively compact on $S^{g_*}M$. Every limit is invariant under
+the flow and reversal by Lemma~\ref{lem:closed-graph}, and
+Proposition~\ref{prop:angular} identifies it with
+$\Liouville{g}/(2\pi)$. The whole sequence therefore converges
+to this measure. Dividing by the total mass cancels the weights
+and proves the assertion.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:individual}]
-Use the radial identification throughout. For $k\ge1$ let
+We now fix the metric by a Baire category argument. Using radial
+identification, for $k\ge1$ set
 \[
  E_k=\bigcup_c\left\{h\in\mathcal O:
  d_w\left(\frac{\orbmeas{\gamma_c(h)}}{\Len{h}(c)},
               \LiouvilleProb{h}\right)<1/k\right\},
 \]
-where $c$ ranges over nontrivial classes.
-Lemmas~\ref{lem:closed-graph} and~\ref{lem:unique-minimizer}
-give openness. Proposition~\ref{prop:selection} and continuity of
-$\LiouvilleProb{h}$ give density. Fix $g\in\bigcap_k E_k$ and
-choose a witnessing orbit for each $k$. Their probabilities
-converge to $\LiouvilleProb{g}$. As in the proof of
+where $c$ ranges over nontrivial classes. For fixed $c$ the
+inequality persists by Lemmas~\ref{lem:closed-graph}
+and~\ref{lem:unique-minimizer}, so $E_k$ is open.
+Proposition~\ref{prop:selection} and continuity of
+$\LiouvilleProb{h}$ imply density in $\mathcal O$.
+
+Fix $g$ in the residual set $\bigcap_k E_k$ and choose one
+geodesic for each $k$ satisfying the inequality. Their symmetrized
+probabilities converge to $\LiouvilleProb{g}$. As in the proof of
 Lemma~\ref{lem:unique-minimizer}, a geometric image determines
 the orbit up to reversal and iteration, hence determines its
 symmetrized probability. This probability is singular with respect
 to $\LiouvilleProb{g}$, so no image can recur infinitely often.
-Pass to a subsequence with pairwise distinct images and take the
+Pass to a subsequence with pairwise distinct images and take
 primitive representatives. This preserves \eqref{eq:individual}.
 \end{proof}
