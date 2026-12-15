@@ -23,6 +23,8 @@ open Set
 
 namespace GrassmannianYangyang.Hyperbolic.Provider
 
+section
+
 variable {X : Type*} [MetricSpace X] {a b L C : ℝ} {f g : ℝ → X}
 
 /-- On a short interval the nearer endpoint witnesses both image inclusions. -/
@@ -78,6 +80,8 @@ private lemma shortQuasi (hf : QuasiGeodesicOn a b L C f)
     have hmul := le_mul_of_one_le_left (abs_nonneg (s - t)) hf.2.1
     linarith [dist_nonneg (x := g s) (y := g t)]
   · linarith [hspeed s t hs ht]
+
+end
 
 /-- The conclusion with image loss 2C is separate from the pointwise loss 4C. -/
 theorem continuousReplacement {X : Type*} [MetricSpace X] (hX : HasSegments X)
