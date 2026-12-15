@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TightMetric
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Lang §3, (3.1)–(3.2)"
 package: literature
 statement_inputs: [GE-X-morse-TightFunction]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.tightMetricBounds
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TightMetric
+lean_fingerprint: n1:0000000080595fc3
 ---
 
 # GE-X-morse-TightMetric: Sup distance and coordinate bounds for tight functions

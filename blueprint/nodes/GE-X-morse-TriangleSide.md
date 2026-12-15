@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TriangleSide
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Gromov_Hyperbolicity.thy, dist_triangle_side_middle, infdist_triangle_side, dist_le_max_dist_triangle"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-SegmentMap]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.triangleSideBounds
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TriangleSide
+lean_fingerprint: n1:0000000000f470f7
 ---
 
 # GE-X-morse-TriangleSide: Distance bounds for points on a triangle side

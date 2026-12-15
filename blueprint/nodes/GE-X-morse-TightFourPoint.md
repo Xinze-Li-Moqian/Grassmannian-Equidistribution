@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TightFourPoint
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Lang Prop"
 package: literature
 statement_inputs: [GE-X-morse-TightFunction]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.tightFourPoint
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TightFourPoint
+lean_fingerprint: n1:00000000325b4289
 ---
 
 # GE-X-morse-TightFourPoint: Four-point inequality on the tight span

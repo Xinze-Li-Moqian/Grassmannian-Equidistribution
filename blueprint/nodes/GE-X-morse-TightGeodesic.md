@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TightGeodesic
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Lang Prop"
 package: literature
 statement_inputs: [GE-X-morse-TightFunction]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.tightGeodesic
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TightGeodesic
+lean_fingerprint: n1:00000000d602922c
 ---
 
 # GE-X-morse-TightGeodesic: Geodesic parametrizations in the tight span

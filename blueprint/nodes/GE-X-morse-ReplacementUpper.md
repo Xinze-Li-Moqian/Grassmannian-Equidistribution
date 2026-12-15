@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ReplacementUpper
 kind: lemma
-status: statement-specified
+status: statement-frozen
 source: "Isometries.thy, quasi_geodesic_made_lipschitz (2680–2909)"
 package: literature
 statement_inputs: [GE-X-morse-Quasi]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.replacementUpper
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ReplacementUpper
+lean_fingerprint: n1:00000000c4052d11
 ---
 
 # GE-X-morse-ReplacementUpper: Upper, Lipschitz, and image bounds for the interpolant

@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-SegmentBetween
 kind: definition
-status: statement-specified
+status: statement-frozen
 source: "Isometries.thy, geodesic_segment_between"
 package: literature
 statement_inputs: [GE-X-morse-SegmentMap]
@@ -13,6 +13,7 @@ variant: project
 ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.SegmentBetween
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.SegmentBetween
+lean_fingerprint: n1:000000006a9e986e:00000000ec4f5ef1
 ---
 
 # GE-X-morse-SegmentBetween: Geodesic segment as a set
