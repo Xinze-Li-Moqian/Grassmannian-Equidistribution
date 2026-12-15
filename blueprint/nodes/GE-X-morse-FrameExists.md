@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-FrameExists
 kind: lemma
-status: formalized
+status: accepted
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, local proofs through Rec (1268–1539)"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Frame]
@@ -73,3 +73,4 @@ The provider `GrassmannianYangyang.Hyperbolic.Provider.existsMorseFrame` applies
 
 - 2026-12-14 | reviewer: ctx_d33e312eda1e | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave4-review.md
 - 2026-12-14 | reviewer: ctx_88aa860e1817 | scope: expansion | verdict: pass | campaign/reviews/lead-10-morse-frame-expansion-review.md
+- 2026-12-14 | reviewer: ctx_d517003ade85 | scope: acceptance | verdict: pass | campaign/reviews/lead-10-morse-frame-acceptance.md
