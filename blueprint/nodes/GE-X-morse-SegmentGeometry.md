@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-SegmentGeometry
 kind: lemma
-status: formalized
+status: accepted
 source: "Isometries.thy, geodesic_segment_dist, geodesic_subsegment_exists, geodesic_segment_topology"
 package: literature
 statement_inputs: [GE-X-morse-SegmentBetween]
@@ -70,3 +70,4 @@ Both branches cover the degenerate case $s = t$, yielding the singleton subsegme
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_a7e4307ee4ca | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave3-review.md
+- 2026-12-14 | reviewer: ctx_313a699af6ec | scope: acceptance | verdict: pass | campaign/reviews/lead-21-segment-geometry-acceptance.md
