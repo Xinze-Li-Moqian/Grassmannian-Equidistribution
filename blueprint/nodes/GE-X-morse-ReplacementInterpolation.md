@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ReplacementInterpolation
 kind: lemma
-status: formalized
+status: accepted
 source: "Isometries.thy, quasi_geodesic_made_lipschitz (2381–2394, 2643–2696)"
 package: literature
 statement_inputs: [GE-X-morse-Geodesic]
@@ -53,7 +53,7 @@ Justification: The knots through $n$ are strictly increasing. If cells $i<j$ con
 
 ## Lean correspondence
 
-The provider is `GrassmannianYangyang.Library.Hyperbolic.existsReplacementInterpolation` in the library module `GrassmannianYangyang.Library.Hyperbolic.ReplacementInterpolation`. The single-cell calculation uses [Geodesic](GE-X-morse-Geodesic.md), and the overlap calculation uses strict monotonicity of the finite list of knots. The node has no frozen proof inputs.
+The provider is `GrassmannianYangyang.Library.Hyperbolic.existsReplacementInterpolation` in the library module `GrassmannianYangyang.Library.Hyperbolic.ReplacementInterpolation`. The single-cell calculation uses [Geodesic](GE-X-morse-Geodesic.md), and the overlap calculation uses strict monotonicity of the finite list of knots. The proof uses [SegmentMap](GE-X-morse-SegmentMap.md) when it unpacks the parametrization supplied by `HasSegments`.
 
 ## Open issues
 
@@ -62,3 +62,4 @@ The provider is `GrassmannianYangyang.Library.Hyperbolic.existsReplacementInterp
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_a7e4307ee4ca | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave3-review.md
+- 2026-12-14 | reviewer: ctx_332fa1f550b4 | scope: acceptance | verdict: pass | campaign/reviews/lead-22-replacement-interpolation-acceptance.md
