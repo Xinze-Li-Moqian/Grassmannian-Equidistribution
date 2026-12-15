@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.dyadicContraction
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.DyadicContraction
 lean_fingerprint: n1:000000006d6d6ff2
+provider_target: GrassmannianYangyang.Library.Hyperbolic.dyadicContraction
+provider_module: GrassmannianYangyang.Library.Hyperbolic.DyadicContraction
+layer: library
 ---
 
 # GE-X-morse-DyadicContraction: Projection contraction for dyadic chains
@@ -55,11 +58,12 @@ Justification: Use the chain $j\mapsto h_{2j}$ and projections $j\mapsto p_{2j}$
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 130 Lean lines. Planned dependencies are [RadialContraction](GE-X-morse-RadialContraction.md), [ProjectionBounds](GE-X-morse-ProjectionBounds.md), [QuasiconvexThickening](GE-X-morse-QuasiconvexThickening.md), [Geodesic](GE-X-morse-Geodesic.md), [ThickProjection](GE-X-morse-ThickProjection.md).
+The library provider `GrassmannianYangyang.Library.Hyperbolic.dyadicContraction` in `GrassmannianYangyang.Library.Hyperbolic.DyadicContraction` proves the frozen theorem `GrassmannianYangyang.Hyperbolic.dyadicContraction` by induction on `k` generalizing `C`, `g`, and `p`. The base case (`k = 0`) implements Step 1 using `GrassmannianYangyang.Hyperbolic.quasiconvexThickening` ([QuasiconvexThickening](GE-X-morse-QuasiconvexThickening.md)) and `GrassmannianYangyang.Hyperbolic.projectionBounds` ([ProjectionBounds](GE-X-morse-ProjectionBounds.md)). The inductive step (`k + 1`) implements Steps 2 and 3 using `GrassmannianYangyang.Hyperbolic.radialContraction` ([RadialContraction](GE-X-morse-RadialContraction.md)), `GrassmannianYangyang.Hyperbolic.thickProjection` ([ThickProjection](GE-X-morse-ThickProjection.md)) at radius `0` (via the private lemma identifying the radius-`0` closed-ball union with `G`), `GrassmannianYangyang.Hyperbolic.SegmentMap` ([SegmentMap](GE-X-morse-SegmentMap.md)), and the triangle inequality on even indices with additive constant `0`.
 
 ## Open issues
 
 - [note] The independent statement review and freeze are complete.
+- [note] Required `proof_inputs` edges detected by `check_blueprint.py --lean`: `[GE-X-morse-ProjectionBounds, GE-X-morse-Quasiconvex, GE-X-morse-QuasiconvexThickening, GE-X-morse-RadialContraction, GE-X-morse-SegmentMap, GE-X-morse-ThickProjection]`. Proof inputs `GE-X-morse-RadialContraction` and `GE-X-morse-QuasiconvexThickening` are currently `statement-frozen` while being proved in parallel; this provider compiles cleanly against their frozen statements and awaits their linking before final integration.
 
 ## Review log
 
