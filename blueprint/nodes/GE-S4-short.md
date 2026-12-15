@@ -1,7 +1,7 @@
 ---
 id: GE-S4-short
 kind: step
-status: accepted
+status: audited
 source: "§4 prop:angular (overleaf/sections/04-currents.tex:67) · paper/sections/04-currents.tex:274-286"
 package: angular
 statement_inputs: [GE-D4-intersection, GE-D4-push, GE-D1-area, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse, GE-D1-region, GE-D4-chi, GE-D4-current]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000054f6bfc9
 provider_target: GrassmannianYangyang.Provider.shortIdentity
 provider_module: GrassmannianYangyang.Provider.Paper.ShortIdentity
 layer: paper
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-short: Short-crossing mass

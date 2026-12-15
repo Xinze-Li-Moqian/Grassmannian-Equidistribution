@@ -1,7 +1,7 @@
 ---
 id: GE-X-morseIndex
 kind: theorem
-status: accepted
+status: audited
 source: "PSU Def. 3.7.14 and Thm. 3.7.18 pp. 97–100 · paper/sections/02-preliminaries.tex:50-55 · overleaf/sections/02-preliminaries.tex:90-97"
 package: literature
 statement_inputs: [GE-D1-metric, GE-D1-jacobi]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000a981ca77
 provider_target: GrassmannianYangyang.Provider.morseIndex
 provider_module: GrassmannianYangyang.Provider.Paper.MorseIndex
 layer: paper
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morseIndex: PSU Def. 3.7.14 and Thm. 3.7.18 pp. 97–100

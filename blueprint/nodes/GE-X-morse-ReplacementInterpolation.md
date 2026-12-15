@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ReplacementInterpolation
 kind: lemma
-status: accepted
+status: audited
 source: "Isometries.thy, quasi_geodesic_made_lipschitz (2381–2394, 2643–2696)"
 package: literature
 statement_inputs: [GE-X-morse-Geodesic]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000cd010cd0
 provider_target: GrassmannianYangyang.Library.Hyperbolic.existsReplacementInterpolation
 provider_module: GrassmannianYangyang.Library.Hyperbolic.ReplacementInterpolation
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-ReplacementInterpolation: Constant-speed interpolation between mesh points

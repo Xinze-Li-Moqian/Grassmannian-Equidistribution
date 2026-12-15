@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ContinuousReplacement
 kind: lemma
-status: accepted
+status: audited
 source: "Isometries.thy, quasi_geodesic_made_lipschitz"
 package: literature
 statement_inputs: [GE-X-morse-Geodesic, GE-X-morse-Quasi]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000008fae08e1
 provider_target: GrassmannianYangyang.Hyperbolic.Provider.continuousReplacement
 provider_module: GrassmannianYangyang.Library.Hyperbolic.ContinuousReplacement
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-ContinuousReplacement: Lipschitz replacement with additive constant 4C

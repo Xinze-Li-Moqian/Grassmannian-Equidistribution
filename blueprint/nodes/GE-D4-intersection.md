@@ -15,7 +15,7 @@ lean_target: GrassmannianYangyang.currentIntersection
 lean_module: GrassmannianYangyang.Frozen.Paper.CurrentIntersection
 lean_fingerprint: n1:00000000c0bf7b6d:00000000d3bf6b7b
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-D4-intersection: Linked-pair intersection

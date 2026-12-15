@@ -1,7 +1,7 @@
 ---
 id: GE-S4-crofton
 kind: step
-status: accepted
+status: audited
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:143-160"
 package: currents
 statement_inputs: [GE-D4-length, GE-D4-curve, GE-D4-L, GE-D1-area, GE-D1-flow, GE-D1-metric, GE-D1-orbit, GE-D1-region, GE-D1-sphere, GE-D4-current, GE-D4-intersection]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000f2d97084
 provider_target: GrassmannianYangyang.Provider.crofton
 provider_module: GrassmannianYangyang.Provider.Paper.Crofton
 layer: paper
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-crofton: Marked length and self-intersection

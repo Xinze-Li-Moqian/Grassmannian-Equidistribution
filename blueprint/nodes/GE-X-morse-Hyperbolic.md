@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-Hyperbolic
 kind: definition
-status: accepted
+status: audited
 source: "Gromov_Hyperbolicity.thy, Gromov_hyperbolic_subsetI2 and hyperb_ineq"
 package: literature
 statement_inputs: []
@@ -15,6 +15,7 @@ lean_target: GrassmannianYangyang.Hyperbolic.ProductBound
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Hyperbolic
 layer: library
 lean_fingerprint: n1:000000001081bd81:000000002bde851e
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-Hyperbolic: The four-point Gromov product bound

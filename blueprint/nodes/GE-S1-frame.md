@@ -17,7 +17,7 @@ lean_fingerprint: n1:00000000386caa61
 provider_target: GrassmannianYangyang.Provider.halfTurn
 provider_module: GrassmannianYangyang.Provider.Paper.HalfTurn
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S1-frame: Frame independence and the half-circle formula

@@ -17,7 +17,7 @@ lean_fingerprint: n1:000000005eb5fcc0
 provider_target: GrassmannianYangyang.Provider.angularDifferentiation
 provider_module: GrassmannianYangyang.Provider.Paper.AngularDifferentiation
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-diff: Limit for singular fibre laws

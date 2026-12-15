@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TriangleSide
 kind: lemma
-status: accepted
+status: audited
 source: "Gromov_Hyperbolicity.thy, dist_triangle_side_middle, infdist_triangle_side, dist_le_max_dist_triangle"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-SegmentMap]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000000f470f7
 provider_target: GrassmannianYangyang.Library.Hyperbolic.triangleSideBounds
 provider_module: GrassmannianYangyang.Library.Hyperbolic.TriangleSide
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-TriangleSide: Distance bounds for points on a triangle side

@@ -17,7 +17,7 @@ lean_fingerprint: n1:000000002768ee5a
 provider_target: GrassmannianYangyang.Provider.minimizingPeriod
 provider_module: GrassmannianYangyang.Provider.Paper.MinimizingPeriod
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-L5.1: Lemma 5.1 · Marked minimization

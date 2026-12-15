@@ -1,7 +1,7 @@
 ---
 id: GE-S4-track
 kind: step
-status: accepted
+status: audited
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:65-71 · paper/sections/04-currents.tex:78-85"
 package: currents
 statement_inputs: [GE-D1-region, GE-D4-current, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.uniformHyperbolicTracking
 provider_module: GrassmannianYangyang.Provider.Paper.UniformHyperbolicTracking
 layer: paper
 lean_fingerprint: n1:0000000003eb1283
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-track: Uniform tracking and ideal endpoints

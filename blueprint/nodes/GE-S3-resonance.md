@@ -17,7 +17,7 @@ provider_target: GrassmannianYangyang.Provider.resonanceGraph
 provider_module: GrassmannianYangyang.Provider.Paper.ResonanceGraph
 layer: paper
 lean_fingerprint: n1:00000000e60fc31a
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S3-resonance: Periodic angular closing graph

@@ -17,7 +17,7 @@ lean_fingerprint: n1:00000000b99038eb
 provider_target: GrassmannianYangyang.Provider.matchClass
 provider_module: GrassmannianYangyang.Provider.Paper.MatchClass
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S5-match: Trace determines the marked geodesic

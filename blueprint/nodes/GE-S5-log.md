@@ -1,7 +1,7 @@
 ---
 id: GE-S5-log
 kind: step
-status: accepted
+status: audited
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:143-154"
 package: selection
 statement_inputs: [GE-D5-conformal, GE-D4-length, GE-D4-curve, GE-D4-L, GE-D4-current, GE-D4-intersection, GE-D1-metric, GE-D1-region, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000059e26eac
 provider_target: GrassmannianYangyang.Provider.conformalLogComparison
 provider_module: GrassmannianYangyang.Provider.Paper.ConformalLogComparison
 layer: paper
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S5-log: Log comparison in a fixed conformal family

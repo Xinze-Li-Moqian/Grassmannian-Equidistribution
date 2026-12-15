@@ -1,7 +1,7 @@
 ---
 id: GE-S5-penalty
 kind: step
-status: accepted
+status: audited
 source: "§5 prop:selection (overleaf/sections/05-selection.tex:21) · paper/sections/05-selection.tex:158-170"
 package: selection
 statement_inputs: [GE-D5-conformal, GE-D4-length, GE-D1-area, GE-D4-curve, GE-D4-L, GE-D4-current, GE-D4-intersection, GE-D1-metric, GE-D1-region, GE-D1-orbit, GE-D1-flow, GE-D1-sphere]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000066987d79
 provider_target: GrassmannianYangyang.Provider.penaltyMaximizers
 provider_module: GrassmannianYangyang.Provider.Paper.PenaltyMaximizers
 layer: paper
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S5-penalty: Interior maximizing parameters tend to zero

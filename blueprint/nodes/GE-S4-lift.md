@@ -17,7 +17,7 @@ provider_target: GrassmannianYangyang.Provider.transverseDisintegration
 provider_module: GrassmannianYangyang.Provider.Paper.TransverseDisintegration
 layer: paper
 lean_fingerprint: n1:000000005f1cbd01
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-lift: Local lift and transverse disintegration

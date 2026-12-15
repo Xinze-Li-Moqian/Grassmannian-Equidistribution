@@ -1,7 +1,7 @@
 ---
 id: GE-S3-cover
 kind: step
-status: accepted
+status: audited
 source: "§3 lem:support (overleaf/sections/03-conjugate-points.tex:3) · paper/sections/03-conjugate-points.tex:63-66"
 package: support
 statement_inputs: [GE-D2-cover, GE-D1-admissible, GE-D2-index, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-jacobi]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.liftSupport
 provider_module: GrassmannianYangyang.Provider.Paper.LiftSupport
 layer: paper
 lean_fingerprint: n1:00000000f28bb470
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S3-cover: Support descent

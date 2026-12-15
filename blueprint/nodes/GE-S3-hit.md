@@ -1,7 +1,7 @@
 ---
 id: GE-S3-hit
 kind: step
-status: accepted
+status: audited
 source: "§3 cor:negative (overleaf/sections/03-conjugate-points.tex:67) · paper/sections/03-conjugate-points.tex:74-80"
 package: support
 statement_inputs: [GE-D1-orbit, GE-D2-index, GE-D1-sym, GE-D1-jacobi, GE-D1-metric, GE-D1-sphere, GE-D1-base, GE-D1-flow, GE-D1-reverse]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000008adf1ed
 provider_target: GrassmannianYangyang.Provider.conjugateHit
 provider_module: GrassmannianYangyang.Provider.Paper.ConjugateHit
 layer: paper
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S3-hit: A closed orbit meets the conjugate set

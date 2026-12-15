@@ -1,7 +1,7 @@
 ---
 id: GE-L4.1
 kind: lemma
-status: accepted
+status: audited
 source: "§4 lem:current-continuity (overleaf/sections/04-currents.tex:44) · overleaf/sections/04-currents.tex:44-52 · paper/sections/04-currents.tex:162-170 · paper/sections/04-currents.tex:172-205"
 package: currents
 statement_inputs: [GE-D4-push, GE-D4-L, GE-D2-radial, GE-D1-region, GE-D1-flow, GE-D1-metric, GE-D1-reverse, GE-D1-sphere, GE-D4-current]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.endpointCurrentContinuity
 provider_module: GrassmannianYangyang.Provider.Paper.EndpointCurrentContinuity
 layer: paper
 lean_fingerprint: n1:00000000b59f2af5
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-L4.1: Lemma 4.1 · Continuity of the endpoint current

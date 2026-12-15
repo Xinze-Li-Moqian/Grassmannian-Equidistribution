@@ -17,7 +17,7 @@ lean_fingerprint: n1:000000002eff427d
 provider_target: GrassmannianYangyang.Provider.annularScaling
 provider_module: GrassmannianYangyang.Provider.Paper.AnnularScaling
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S3-scale: Cubic normal form and rescaling

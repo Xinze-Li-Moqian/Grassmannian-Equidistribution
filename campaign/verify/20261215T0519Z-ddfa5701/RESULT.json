@@ -1,0 +1,32 @@
+{
+ "id": "20261215T0519Z-ddfa5701",
+ "started": "2026-12-15T05:19:36Z",
+ "finished": "2026-12-15T06:17:22Z",
+ "tarball_sha256": "05ddd8f773dfb062df1e5d87b0215753a8cadcc57a39b3684690cfe45da78dab",
+ "cache_exit": 0,
+ "dependency_preflight_exit": 0,
+ "upstream_targets": 540,
+ "build_exit": 0,
+ "build_seconds": 802,
+ "audit_exit": 0,
+ "audit_seconds": 1982,
+ "blueprint_exit": 0,
+ "shared_packages": 1,
+ "provisioned": 0,
+ "packages_not_ready": 0,
+ "dependency_writes": 0,
+ "artifact_cache": "fresh",
+ "artifact_cache_kb_before": 0,
+ "modules_built": 828,
+ "summary": {
+  "kind": "summary",
+  "declarations": 8620,
+  "bad": 0,
+  "project_axioms": 0,
+  "conditional": 191
+ },
+ "host": "d12chas203.crc.nd.edu",
+ "placement": "remote",
+ "verdict": "PASS",
+ "publication_required": true
+}

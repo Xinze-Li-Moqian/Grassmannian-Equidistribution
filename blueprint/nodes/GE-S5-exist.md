@@ -17,7 +17,7 @@ lean_fingerprint: n1:00000000f0d24a00
 provider_target: GrassmannianYangyang.Provider.classMinimizer
 provider_module: GrassmannianYangyang.Provider.Paper.ClassMinimizer
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S5-exist: Existence in a nontrivial class

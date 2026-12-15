@@ -1,7 +1,7 @@
 ---
 id: GE-S6-empty
 kind: step
-status: accepted
+status: audited
 source: "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · overleaf/sections/06-conclusion.tex:3-3 · paper/sections/06-conclusion.tex:3-16"
 package: conclusion
 statement_inputs: [GE-D4-chi, GE-D1-region, GE-D1-metric]
@@ -18,6 +18,7 @@ lean_fingerprint: n1:00000000cbb814b0
 provider_target: GrassmannianYangyang.Provider.emptyInteriorOfNonnegativeEuler
 provider_module: GrassmannianYangyang.Provider.Paper.EmptyInteriorOfNonnegativeEuler
 layer: paper
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S6-empty: No interior in nonnegative Euler characteristic

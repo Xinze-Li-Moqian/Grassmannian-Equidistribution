@@ -15,7 +15,7 @@ lean_target: GrassmannianYangyang.closedCurveCurrent
 lean_module: GrassmannianYangyang.Frozen.Paper.ClosedCurveCurrent
 lean_fingerprint: n1:0000000000d4b6b5:00000000722ace88
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-D4-curve: Closed-curve current

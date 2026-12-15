@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.normalizeVector
 lean_module: GrassmannianYangyang.Frozen.Geometry.NormalizeVector
 lean_fingerprint: n1:0000000062563948:00000000e30daf8f
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-D2-normalize: Radial vector normalization

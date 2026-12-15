@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TightMetric
 kind: lemma
-status: accepted
+status: audited
 source: "Lang §3, (3.1)–(3.2)"
 package: literature
 statement_inputs: [GE-X-morse-TightFunction]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000080595fc3
 provider_target: GrassmannianYangyang.Library.Hyperbolic.tightMetricBounds
 provider_module: GrassmannianYangyang.Library.Hyperbolic.TightMetric
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-TightMetric: Sup distance and coordinate bounds for tight functions

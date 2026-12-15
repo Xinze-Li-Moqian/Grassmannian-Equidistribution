@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-Geodesic
 kind: definition
-status: accepted
+status: audited
 source: "Isometries.thy, geodesic_space"
 package: literature
 statement_inputs: [GE-X-morse-SegmentMap]
@@ -15,6 +15,7 @@ lean_target: GrassmannianYangyang.Hyperbolic.HasSegments
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Geodesic
 layer: library
 lean_fingerprint: n1:00000000c13a36a2:00000000c5c88b86
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-Geodesic: Segments between every pair of points

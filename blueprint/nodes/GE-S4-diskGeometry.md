@@ -17,7 +17,7 @@ provider_target: GrassmannianYangyang.Provider.diskGeometry
 provider_module: GrassmannianYangyang.Provider.Paper.DiskGeometry
 layer: paper
 lean_fingerprint: n1:000000000f6a5053
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-diskGeometry: Lines, rays and hyperbolicity of the Poincaré disk

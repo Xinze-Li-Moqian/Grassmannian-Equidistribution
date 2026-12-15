@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ForwardTracking
 kind: lemma
-status: accepted
+status: audited
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, local Main and final 91η estimate"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentMap, GE-X-morse-Quasi]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000a79ff3b7
 provider_target: GrassmannianYangyang.Hyperbolic.Provider.continuousForwardTracking
 provider_module: GrassmannianYangyang.Library.Hyperbolic.ForwardTracking
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-ForwardTracking: Continuous path-to-segment bound with coefficient 91

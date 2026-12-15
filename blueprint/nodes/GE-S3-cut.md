@@ -17,7 +17,7 @@ lean_fingerprint: n1:0000000072846e20
 provider_target: GrassmannianYangyang.Provider.angularCutoffs
 provider_module: GrassmannianYangyang.Provider.Paper.AngularCutoffs
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S3-cut: Angular cutoffs

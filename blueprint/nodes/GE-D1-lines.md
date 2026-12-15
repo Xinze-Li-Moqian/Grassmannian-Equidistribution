@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.TangentLines
 lean_module: GrassmannianYangyang.Frozen.Geometry.TangentLines
 lean_fingerprint: n1:0000000024192452:0000000026261f4f
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-D1-lines: Unoriented line bundle

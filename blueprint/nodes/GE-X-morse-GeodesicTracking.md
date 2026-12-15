@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-GeodesicTracking
 kind: lemma
-status: accepted
+status: audited
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Quasi, GE-X-morse-SegmentMap]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000004b6a39c8
 provider_target: GrassmannianYangyang.Hyperbolic.Provider.geodesicMorseTracking
 provider_module: GrassmannianYangyang.Library.Hyperbolic.GeodesicTracking
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-GeodesicTracking: Quantitative Morse tracking in geodesic spaces

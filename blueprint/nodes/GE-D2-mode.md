@@ -15,7 +15,7 @@ lean_target: GrassmannianYangyang.verticalModes
 lean_module: GrassmannianYangyang.Frozen.Paper.VerticalModes
 lean_fingerprint: n1:00000000373db576:00000000a5750fb2
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-D2-mode: Vertical modes and scalar distributions

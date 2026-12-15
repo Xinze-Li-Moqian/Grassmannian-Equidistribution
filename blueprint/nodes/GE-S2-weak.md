@@ -17,7 +17,7 @@ lean_fingerprint: n1:0000000042f8a0f9
 provider_target: GrassmannianYangyang.Provider.weakLimitsInvariant
 provider_module: GrassmannianYangyang.Provider.Paper.WeakLimits
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S2-weak: Projection and invariance under weak limits

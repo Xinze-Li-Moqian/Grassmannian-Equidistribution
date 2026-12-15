@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-Projection
 kind: definition
-status: accepted
+status: audited
 source: "Isometries.thy, proj_setI and proj_set_geodesic_same_basepoint"
 package: literature
 statement_inputs: []
@@ -15,6 +15,7 @@ lean_target: GrassmannianYangyang.Hyperbolic.IsProjection
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Projection
 layer: library
 lean_fingerprint: n1:000000006a9e986e:000000008e74ec2d
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-Projection: An attained nearest point

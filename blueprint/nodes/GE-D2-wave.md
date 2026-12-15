@@ -15,7 +15,7 @@ lean_target: GrassmannianYangyang.analyticWaveFront
 lean_module: GrassmannianYangyang.Frozen.Paper.AnalyticWaveFront
 lean_fingerprint: n1:00000000efcb4f25:000000007cff90af
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-D2-wave: Analytic wavefront convention

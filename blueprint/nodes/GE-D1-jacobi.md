@@ -16,7 +16,7 @@ lean_target: GrassmannianYangyang.HasConjugatePoints
 lean_module: GrassmannianYangyang.Frozen.Geometry.HasConjugatePoints
 lean_fingerprint: n1:00000000e50658e8:00000000ee197974
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-D1-jacobi: Conjugacy along a complete geodesic

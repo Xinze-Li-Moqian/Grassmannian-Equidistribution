@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ReplacementLower
 kind: lemma
-status: accepted
+status: audited
 source: "Isometries.thy, quasi_geodesic_made_lipschitz (2910–3150)"
 package: literature
 statement_inputs: [GE-X-morse-Quasi]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000a0616828
 provider_target: GrassmannianYangyang.Library.Hyperbolic.replacementLower
 provider_module: GrassmannianYangyang.Library.Hyperbolic.ReplacementLower
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-ReplacementLower: Lower quasi-geodesic bound for the interpolant

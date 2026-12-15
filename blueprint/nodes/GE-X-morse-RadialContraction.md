@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-RadialContraction
 kind: lemma
-status: accepted
+status: audited
 source: "Morse_Gromov_Theorem.thy, geodesic_projection_exp_contracting_aux"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Projection, GE-X-morse-SegmentMap]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000f0473fc9
 provider_target: GrassmannianYangyang.Library.Hyperbolic.radialContraction
 provider_module: GrassmannianYangyang.Library.Hyperbolic.RadialContraction
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-RadialContraction: Contraction at equal depth along projection segments

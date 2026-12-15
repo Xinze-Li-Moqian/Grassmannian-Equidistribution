@@ -17,7 +17,7 @@ lean_fingerprint: n1:00000000af2f8e8c
 provider_target: GrassmannianYangyang.Provider.pullbackPeriodicMarks
 provider_module: GrassmannianYangyang.Provider.Paper.PullbackPeriodicMarks
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S1-pullback: Pullback preserves the marked return

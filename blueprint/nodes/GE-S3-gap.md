@@ -17,7 +17,7 @@ lean_fingerprint: n1:0000000035cc083f
 provider_target: GrassmannianYangyang.Provider.gapIdentity
 provider_module: GrassmannianYangyang.Provider.Paper.GapIdentity
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S3-gap: Boundary value on a support gap

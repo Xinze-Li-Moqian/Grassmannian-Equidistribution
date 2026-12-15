@@ -17,7 +17,7 @@ provider_target: GrassmannianYangyang.Provider.intersectionFundamentalDomain
 provider_module: GrassmannianYangyang.Provider.Paper.IntersectionFundamentalDomain
 layer: paper
 lean_fingerprint: n1:00000000936a4c3f
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-domain: Fundamental domains on linked pairs

@@ -17,7 +17,7 @@ lean_fingerprint: n1:000000004eb918db
 provider_target: GrassmannianYangyang.Provider.realizeTangentJet
 provider_module: GrassmannianYangyang.Provider.Paper.RealizeTangentJet
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S1-jet: Realize nearby marked tangent data

@@ -1,7 +1,7 @@
 ---
 id: GE-S4-diverge
 kind: step
-status: accepted
+status: audited
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:91-99 · audit/CLOSING_LEMMA.md:198-199"
 package: currents
 statement_inputs: [GE-D1-region, GE-D4-current, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-sphere]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000007e8895b
 layer: paper
 provider_target: GrassmannianYangyang.Provider.intersectingLinesDisjointEndpoints
 provider_module: GrassmannianYangyang.Provider.Paper.IntersectingLinesDisjointEndpoints
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-diverge: Intersecting lifts have disjoint endpoints

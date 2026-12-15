@@ -17,7 +17,7 @@ provider_target: GrassmannianYangyang.Provider.abelMeans
 provider_module: GrassmannianYangyang.Provider.Paper.AbelMeans
 layer: paper
 lean_fingerprint: n1:0000000064574d08
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-L2.7: Lemma 2.7 · Radial Herglotz formula

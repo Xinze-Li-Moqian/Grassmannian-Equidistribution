@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ThickProjection
 kind: lemma
-status: accepted
+status: audited
 source: "Isometries.thy, proj_set_geodesic_same_basepoint and proj_set_thickening'"
 package: literature
 statement_inputs: [GE-X-morse-SegmentMap, GE-X-morse-Projection]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000000c4ce4c8
 provider_target: GrassmannianYangyang.Hyperbolic.Provider.thickProjection
 provider_module: GrassmannianYangyang.Library.Hyperbolic.ThickProjection
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-ThickProjection: Projections onto closed-ball thickenings

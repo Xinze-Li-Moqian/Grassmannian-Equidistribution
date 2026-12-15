@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-Quasiconvex
 kind: definition
-status: accepted
+status: audited
 source: "Morse_Gromov_Theorem.thy, quasiconvex"
 package: literature
 statement_inputs: [GE-X-morse-SegmentBetween]
@@ -15,6 +15,7 @@ lean_target: GrassmannianYangyang.Hyperbolic.IsQuasiconvex
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Quasiconvex
 layer: library
 lean_fingerprint: n1:00000000a2b92236:00000000e75d6ead
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-Quasiconvex: Quasiconvex subsets

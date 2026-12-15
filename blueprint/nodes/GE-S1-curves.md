@@ -17,7 +17,7 @@ lean_fingerprint: n1:0000000063961215
 provider_target: GrassmannianYangyang.Provider.closedGeodesicOrbits
 provider_module: GrassmannianYangyang.Provider.Paper.ClosedGeodesicOrbits
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S1-curves: Marked orbit and curve correspondence

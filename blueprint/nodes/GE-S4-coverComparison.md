@@ -17,7 +17,7 @@ provider_target: GrassmannianYangyang.Provider.coverComparison
 provider_module: GrassmannianYangyang.Provider.Paper.CoverComparison
 layer: paper
 lean_fingerprint: n1:000000000d229b04
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-coverComparison: Uniform comparison of lifted metrics on the universal cover

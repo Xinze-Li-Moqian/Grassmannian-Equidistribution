@@ -17,7 +17,7 @@ provider_target: GrassmannianYangyang.Provider.auxiliaryHyperbolicModel
 provider_module: GrassmannianYangyang.Provider.Paper.AuxiliaryHyperbolicModel
 layer: paper
 lean_fingerprint: n1:000000002fe19901
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-hyp: Auxiliary hyperbolic model

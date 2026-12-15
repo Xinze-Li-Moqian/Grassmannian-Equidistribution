@@ -17,7 +17,7 @@ lean_fingerprint: n1:000000001d746130
 provider_target: GrassmannianYangyang.Provider.cone
 provider_module: GrassmannianYangyang.Provider.Paper.Cone
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S3-cone: Negative cone exclusion

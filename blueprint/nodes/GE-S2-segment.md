@@ -1,7 +1,7 @@
 ---
 id: GE-S2-segment
 kind: step
-status: accepted
+status: audited
 source: "§2 lem:index-criterion (overleaf/sections/02-preliminaries.tex:90) · overleaf/sections/02-preliminaries.tex:90-97 · paper/sections/02-preliminaries.tex:50-55"
 package: jacobi
 statement_inputs: [GE-D2-index, GE-D1-jacobi, GE-D1-metric, GE-D1-sphere, GE-D1-flow, GE-D1-base]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000006b48771d
 provider_target: GrassmannianYangyang.Provider.conjugateDirection_iff_negativeIndex
 provider_module: GrassmannianYangyang.Provider.Paper.ConjugateDirectionIffNegativeIndex
 layer: paper
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S2-segment: From segment index to a compact test

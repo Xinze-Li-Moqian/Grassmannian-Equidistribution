@@ -17,7 +17,7 @@ lean_fingerprint: n1:0000000045db94d3
 provider_target: GrassmannianYangyang.Provider.crossingFatou
 provider_module: GrassmannianYangyang.Provider.Paper.CrossingFatou
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-fatou: Fatou and independent time shifts

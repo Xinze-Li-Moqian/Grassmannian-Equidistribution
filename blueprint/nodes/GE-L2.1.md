@@ -1,7 +1,7 @@
 ---
 id: GE-L2.1
 kind: lemma
-status: accepted
+status: audited
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:23-33 · paper/sections/02-preliminaries.tex:4-24"
 package: measures
 statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D2-radial, GE-D1-flow, GE-D1-base, GE-D1-reverse, GE-D1-metric, GE-D1-sphere]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.lemma21WeakLimitsClosedGraph
 provider_module: GrassmannianYangyang.Provider.Paper.Lemma21
 layer: paper
 lean_fingerprint: n1:00000000033cdda3
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-L2.1: Lemma 2.1 · Weak limits and closed graph

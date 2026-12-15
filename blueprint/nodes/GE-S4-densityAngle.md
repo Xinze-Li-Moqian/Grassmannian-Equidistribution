@@ -1,7 +1,7 @@
 ---
 id: GE-S4-densityAngle
 kind: step
-status: accepted
+status: audited
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:135-143"
 package: currents
 statement_inputs: [GE-D4-L, GE-D4-mass, GE-D4-push, GE-D4-intersection, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-sphere, GE-D4-current]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000cd4d6c6b
 provider_target: GrassmannianYangyang.Provider.liouvilleCrossingDensity
 provider_module: GrassmannianYangyang.Provider.Paper.LiouvilleCrossingDensity
 layer: paper
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-densityAngle: Crofton density

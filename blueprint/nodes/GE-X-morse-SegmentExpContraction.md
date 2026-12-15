@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-SegmentExpContraction
 kind: lemma
-status: accepted
+status: audited
 source: "Morse_Gromov_Theorem.thy, geodesic_projection_exp_contracting"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Projection]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000097dc49ed
 provider_target: GrassmannianYangyang.Hyperbolic.Provider.segmentExpContraction
 provider_module: GrassmannianYangyang.Library.Hyperbolic.SegmentExpContraction
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-SegmentExpContraction: Exponential contraction of segment projections

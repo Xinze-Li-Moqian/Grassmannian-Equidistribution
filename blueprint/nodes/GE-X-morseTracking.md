@@ -1,7 +1,7 @@
 ---
 id: GE-X-morseTracking
 kind: theorem
-status: accepted
+status: audited
 source: "paper/references.tex Morse · Gouëzel–Shchur arXiv 1810.04579 dated 28 September 2018 Thm. 1.1 pp. 1–2"
 package: literature
 statement_inputs: []
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000001f8b6c83
 provider_target: GrassmannianYangyang.Hyperbolic.Provider.externalMorseTracking
 provider_module: GrassmannianYangyang.Library.Hyperbolic.ExternalMorseTracking
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morseTracking: Quantitative Morse lemma

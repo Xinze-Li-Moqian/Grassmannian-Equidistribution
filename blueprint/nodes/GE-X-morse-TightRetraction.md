@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TightRetraction
 kind: lemma
-status: accepted
+status: audited
 source: "Lang §3, Prop"
 package: literature
 statement_inputs: [GE-X-morse-TightFunction]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000da319b4f
 provider_target: GrassmannianYangyang.Library.Hyperbolic.existsTightRetraction
 provider_module: GrassmannianYangyang.Library.Hyperbolic.TightRetraction
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-TightRetraction: Nonexpansive retraction onto tight functions

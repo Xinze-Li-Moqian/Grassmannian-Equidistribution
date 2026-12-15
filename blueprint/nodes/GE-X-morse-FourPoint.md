@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-FourPoint
 kind: lemma
-status: accepted
+status: audited
 source: "Gromov_Hyperbolicity.thy, hyperb_quad_ineq and Gromov_hyperbolic_subsetI2"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000092c51169
 provider_target: GrassmannianYangyang.Library.Hyperbolic.productBound_iff_fourPoint
 provider_module: GrassmannianYangyang.Library.Hyperbolic.FourPoint
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-FourPoint: Equivalent four-point sum inequality

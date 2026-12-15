@@ -1,7 +1,7 @@
 ---
 id: GE-S4-tangent
 kind: step
-status: accepted
+status: audited
 source: "§4 lem:length-bound (overleaf/sections/04-currents.tex:55) · paper/sections/04-currents.tex:219-225"
 package: currents
 statement_inputs: [GE-D4-L, GE-D4-intersection, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-reverse, GE-D1-sphere, GE-D2-radial, GE-D4-current, GE-D4-mass, GE-D4-push]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000065ad518b
 provider_target: GrassmannianYangyang.Provider.mixedTangenciesNull
 provider_module: GrassmannianYangyang.Provider.Paper.MixedTangenciesNull
 layer: paper
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-tangent: Mixed-metric tangencies are null

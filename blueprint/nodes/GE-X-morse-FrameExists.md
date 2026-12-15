@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-FrameExists
 kind: lemma
-status: accepted
+status: audited
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, local proofs through Rec (1268–1539)"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Frame]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000003b55924d
 provider_target: GrassmannianYangyang.Hyperbolic.Provider.existsMorseFrame
 provider_module: GrassmannianYangyang.Library.Hyperbolic.FrameExists
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-FrameExists: Existence of a connector for large Gromov products

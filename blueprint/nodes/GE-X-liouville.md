@@ -1,7 +1,7 @@
 ---
 id: GE-X-liouville
 kind: theorem
-status: accepted
+status: audited
 source: "PSU §3.6 pp. 85–87 before Lemma 3.6.4 · paper/sections/02-preliminaries.tex:11-13 · paper/sections/02-preliminaries.tex:113-115"
 package: literature
 statement_inputs: [GE-D1-flow, GE-D1-angle, GE-D1-area]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000087dae9ec
 provider_target: GrassmannianYangyang.Provider.externalLiouville
 provider_module: GrassmannianYangyang.Provider.Paper.ExternalLiouville
 layer: paper
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-liouville: PSU §3.6 pp. 85–87 before Lemma 3.6.4

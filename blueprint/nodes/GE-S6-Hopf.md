@@ -1,7 +1,7 @@
 ---
 id: GE-S6-Hopf
 kind: step
-status: accepted
+status: audited
 source: "§6 thm:individual (overleaf/sections/01-introduction.tex:113) · paper/sections/06-conclusion.tex:3-7 · audit/CLOSING_LEMMA.md:234-238"
 package: conclusion
 statement_inputs: [GE-D1-region, GE-D1-area, GE-D1-metric]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000002caa052e
 provider_target: GrassmannianYangyang.Provider.hopfCurvature
 provider_module: GrassmannianYangyang.Provider.Paper.HopfCurvature
 layer: paper
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S6-Hopf: Hopf inequality and equality case

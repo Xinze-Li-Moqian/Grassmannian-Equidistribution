@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-PotentialGain
 kind: lemma
-status: accepted
+status: audited
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, case 2.2, local A/B/C"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Frame, GE-X-morse-Quasi, GE-X-morse-Potential]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000009d4bc2bd
 provider_target: GrassmannianYangyang.Hyperbolic.Provider.morsePotentialGain
 provider_module: GrassmannianYangyang.Library.Hyperbolic.PotentialGain
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-PotentialGain: A shorter interval with sufficient potential drop

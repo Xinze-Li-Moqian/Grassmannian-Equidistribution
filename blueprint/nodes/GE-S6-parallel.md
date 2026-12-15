@@ -17,7 +17,7 @@ lean_fingerprint: n1:000000008a095e54
 provider_target: GrassmannianYangyang.Provider.parallelLaw
 provider_module: GrassmannianYangyang.Provider.Paper.ParallelLaw
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S6-parallel: Parallel two-direction measure

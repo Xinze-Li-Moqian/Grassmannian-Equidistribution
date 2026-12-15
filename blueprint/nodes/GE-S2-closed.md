@@ -1,7 +1,7 @@
 ---
 id: GE-S2-closed
 kind: step
-status: accepted
+status: audited
 source: "§2 lem:index-criterion (overleaf/sections/02-preliminaries.tex:90) · overleaf/sections/02-preliminaries.tex:90-97 · paper/sections/01-introduction.tex:138-140 · paper/sections/02-preliminaries.tex:56-60"
 package: jacobi
 statement_inputs: [GE-D1-region, GE-D1-metric]
@@ -18,6 +18,7 @@ lean_fingerprint: n1:00000000d16fca03
 provider_target: GrassmannianYangyang.Provider.closedNoConjugate
 provider_module: GrassmannianYangyang.Provider.Paper.ClosedNoConjugate
 layer: paper
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S2-closed: Closedness of N

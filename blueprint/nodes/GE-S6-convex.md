@@ -17,7 +17,7 @@ lean_fingerprint: n1:00000000b4ca8332
 provider_target: GrassmannianYangyang.Provider.orbitBlocks
 provider_module: GrassmannianYangyang.Provider.Paper.OrbitBlocks
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S6-convex: Equally weighted orbit blocks

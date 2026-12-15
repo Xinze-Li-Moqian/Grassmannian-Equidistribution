@@ -17,7 +17,7 @@ lean_fingerprint: n1:0000000058beb428
 provider_target: GrassmannianYangyang.Provider.zeroMeanDisplacement
 provider_module: GrassmannianYangyang.Provider.Paper.ZeroMeanDisplacement
 layer: paper
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S3-action: Radial displacement has a periodic primitive

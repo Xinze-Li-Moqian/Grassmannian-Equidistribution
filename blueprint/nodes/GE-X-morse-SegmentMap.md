@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-SegmentMap
 kind: definition
-status: accepted
+status: audited
 source: "Isometries.thy, geodesic_segment_between"
 package: literature
 statement_inputs: []
@@ -15,6 +15,7 @@ lean_target: GrassmannianYangyang.Hyperbolic.SegmentMap
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.SegmentMap
 layer: library
 lean_fingerprint: n1:00000000a38b2283:000000001c9a1356
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-SegmentMap: Unit-speed parametrization of a geodesic segment

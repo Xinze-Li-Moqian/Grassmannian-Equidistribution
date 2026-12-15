@@ -1,7 +1,7 @@
 ---
 id: GE-S4-actual
 kind: step
-status: accepted
+status: audited
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:119-125"
 package: currents
 statement_inputs: [GE-D4-push, GE-D4-intersection, GE-D1-base, GE-D1-flow, GE-D1-metric, GE-D1-region, GE-D1-reverse, GE-D1-sphere, GE-D4-current]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000046748c5b
 provider_target: GrassmannianYangyang.Provider.actualCrossingIntersection
 provider_module: GrassmannianYangyang.Provider.Paper.ActualCrossingIntersection
 layer: paper
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-actual: Pairing via actual crossing domains

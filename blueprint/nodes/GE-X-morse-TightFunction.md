@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-TightFunction
 kind: definition
-status: accepted
+status: audited
 source: "Lang §3, (3.1), and the alternate route for Bonk_Schramm_Extension.thy, Bonk_Schramm_extension_hyperbolic"
 package: literature
 statement_inputs: []
@@ -15,6 +15,7 @@ lean_target: GrassmannianYangyang.Hyperbolic.IsTightFunction
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TightFunction
 layer: library
 lean_fingerprint: n1:00000000292a05ee:000000006d174cb3
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-TightFunction: Tight functions on a metric space

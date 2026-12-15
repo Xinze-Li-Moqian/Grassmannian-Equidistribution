@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-CylinderSearch
 kind: lemma
-status: accepted
+status: audited
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux1, local Ind_k in case 2.2"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-SegmentBetween, GE-X-morse-Projection]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000fa14ed0a
 provider_target: GrassmannianYangyang.Library.Hyperbolic.morseCylinderSearch
 provider_module: GrassmannianYangyang.Library.Hyperbolic.CylinderSearch
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-CylinderSearch: Separation at a finite thickening radius

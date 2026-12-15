@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ReplacementMesh
 kind: lemma
-status: accepted
+status: audited
 source: "Isometries.thy, quasi_geodesic_made_lipschitz (2529–2642)"
 package: literature
 statement_inputs: []
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000cb9e745d
 provider_target: GrassmannianYangyang.Library.Hyperbolic.existsReplacementMesh
 provider_module: GrassmannianYangyang.Library.Hyperbolic.ReplacementMesh
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-ReplacementMesh: Parameter mesh for Lipschitz replacement

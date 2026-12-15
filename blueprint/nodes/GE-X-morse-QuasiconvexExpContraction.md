@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-QuasiconvexExpContraction
 kind: lemma
-status: accepted
+status: audited
 source: "Morse_Gromov_Theorem.thy, quasiconvex_projection_exp_contracting"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Quasiconvex, GE-X-morse-Projection]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:000000006d0838de
 provider_target: GrassmannianYangyang.Hyperbolic.Provider.quasiconvexExpContraction
 provider_module: GrassmannianYangyang.Library.Hyperbolic.QuasiconvexExpContraction
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-QuasiconvexExpContraction: Exponential contraction of quasiconvex projections

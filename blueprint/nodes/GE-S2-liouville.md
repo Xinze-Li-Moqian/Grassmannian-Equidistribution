@@ -1,7 +1,7 @@
 ---
 id: GE-S2-liouville
 kind: step
-status: accepted
+status: audited
 source: "§2 lem:closed-graph (overleaf/sections/02-preliminaries.tex:23) · overleaf/sections/02-preliminaries.tex:29-33 · paper/sections/02-preliminaries.tex:11-13"
 package: measures
 statement_inputs: [GE-D1-admissible, GE-D1-liouville, GE-D1-metric, GE-D1-sphere]
@@ -17,6 +17,7 @@ provider_target: GrassmannianYangyang.Provider.liouvilleMemAdmissible
 provider_module: GrassmannianYangyang.Provider.Paper.LiouvilleAdmissible
 layer: paper
 lean_fingerprint: n1:0000000059e2c468
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S2-liouville: Liouville membership without orientability

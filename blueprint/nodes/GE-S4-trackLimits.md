@@ -17,7 +17,7 @@ provider_target: GrassmannianYangyang.Provider.trackLimits
 provider_module: GrassmannianYangyang.Provider.Paper.TrackLimits
 layer: paper
 lean_fingerprint: n1:00000000a404ab6a
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-trackLimits: Ideal limits and full tracking of a quasi-geodesic in the Poincaré disk

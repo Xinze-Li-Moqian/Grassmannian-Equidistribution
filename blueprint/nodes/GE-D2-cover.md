@@ -15,7 +15,7 @@ lean_target: GrassmannianYangyang.orientationCover
 lean_module: GrassmannianYangyang.Frozen.Paper.OrientationCover
 layer: paper
 lean_fingerprint: n1:000000000a7ace4a:0000000044ffb96a
-audited_by: milestone-20261214T2149Z-9883c9e6
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-D2-cover: Prescribed orientation cover

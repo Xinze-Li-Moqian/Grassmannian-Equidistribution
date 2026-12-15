@@ -1,7 +1,7 @@
 ---
 id: GE-S4-orbit
 kind: step
-status: accepted
+status: audited
 source: "§4 sec:currents (overleaf/sections/04-currents.tex:1) · paper/sections/04-currents.tex:125-128"
 package: currents
 statement_inputs: [GE-D4-push, GE-D4-curve, GE-D1-sym, GE-D1-flow, GE-D1-metric, GE-D1-orbit, GE-D1-region, GE-D1-reverse, GE-D1-sphere]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:0000000052a3b8fc
 provider_target: GrassmannianYangyang.Provider.orbitalCurrent
 provider_module: GrassmannianYangyang.Provider.Paper.OrbitalCurrent
 layer: paper
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-S4-orbit: Orbital current identification

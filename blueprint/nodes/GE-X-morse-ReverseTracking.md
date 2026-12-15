@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ReverseTracking
 kind: lemma
-status: accepted
+status: audited
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux2, reverse estimate"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-SegmentMap]
@@ -17,6 +17,7 @@ lean_fingerprint: n1:00000000d814d7c7
 provider_target: GrassmannianYangyang.Library.Hyperbolic.continuousReverseTracking
 provider_module: GrassmannianYangyang.Library.Hyperbolic.ReverseTracking
 layer: library
+audited_by: 20261215T0519Z-ddfa5701
 ---
 
 # GE-X-morse-ReverseTracking: Continuous segment-to-path bound
