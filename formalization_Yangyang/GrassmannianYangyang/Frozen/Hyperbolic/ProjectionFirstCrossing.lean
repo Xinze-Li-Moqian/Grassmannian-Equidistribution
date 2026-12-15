@@ -3,6 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Hyperbolic.Hyperbolic
 public import GrassmannianYangyang.Frozen.Hyperbolic.Quasiconvex
 public import GrassmannianYangyang.Frozen.Hyperbolic.Projection
+import GrassmannianYangyang.Library.Hyperbolic.ProjectionFirstCrossing
 
 /-!
 # ProjectionFirstCrossing
@@ -26,6 +27,7 @@ theorem projectionFirstCrossing {X : Type*} [MetricSpace X] {δ η K a b d : ℝ
     (hp : ∀ t : ℝ, t ∈ Icc a b → IsProjection G (f t) (p t))
     (hd : d ∈ Icc (4 * η + 2 * K) (dist (p a) (p b))) :
     ∃ t : ℝ, t ∈ Icc a b ∧ dist (p a) (p t) ∈ Icc (d - 4 * η - 2 * K) d ∧
-      ∀ s : ℝ, s ∈ Icc a t → dist (p a) (p s) ≤ d := by sorry
+      ∀ s : ℝ, s ∈ Icc a t → dist (p a) (p s) ≤ d :=
+  GrassmannianYangyang.Library.Hyperbolic.projectionFirstCrossing hδ hη hG hab hf hp hd
 
 end GrassmannianYangyang.Hyperbolic

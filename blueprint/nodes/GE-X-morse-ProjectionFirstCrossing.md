@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-ProjectionFirstCrossing
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Morse_Gromov_Theorem.thy, both quasi_convex_projection_small_gaps lemmas"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Quasiconvex, GE-X-morse-Projection]
-proof_inputs: []
+proof_inputs: [GE-X-morse-ProjectionBounds, GE-X-morse-SegmentBetween]
 owner: unassigned
 interface_version: 1
 difficulty: standard
