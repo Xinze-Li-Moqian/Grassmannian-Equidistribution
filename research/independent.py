@@ -209,9 +209,14 @@ def main():
         return
     # The manuscript route retires both archived auxiliary admissions.
     # Keep historical builds reproducible with their original nine-entry audit.
-    if args.project and not (args.project/'Grassmannian/External/SingularSupport.lean').exists():
-        INPUTS = [n for n in INPUTS if not n.endswith(('SingularSupport', 'UniqueContinuation'))]
     folder, = args.folders
+    legacy_file = 'Grassmannian/External/SingularSupport.lean'
+    if args.project:
+        legacy = (args.project/legacy_file).exists()
+    else:
+        legacy = legacy_file in json.loads((folder/'sources.json').read_text())
+    if not legacy:
+        INPUTS = [n for n in INPUTS if not n.endswith(('SingularSupport', 'UniqueContinuation'))]
     result = audit(folder)
     if args.project:
         project = args.project.resolve()

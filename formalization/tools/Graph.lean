@@ -5,6 +5,8 @@ import Grassmannian.Paper.Theorem_1_4.Lemma_6_1.MarkedLength
 import Grassmannian.Dynamics.Contact.ContactReturn
 import Grassmannian.Paper.Preliminaries.ConjugatePoints
 import Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Proof
+import Grassmannian.Paper.Theorem_1_3.Corollary_3_2.Proof
+import Grassmannian.Geometry.Jacobi.ThreeTimes
 
 /-!
 Import the built library without project-local changes to the environment.
