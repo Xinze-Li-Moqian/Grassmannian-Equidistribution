@@ -26,6 +26,13 @@ unchanged (only `by sorry` replaced). Stop a node and tell the relay if it needs
   Active: 10, 11, 13, 14, 15, 17 ReplacementUpper ctx_c8aba1c1bb02, 18 ReplacementLower ctx_eb9f6d3749a4, 19 TightMetric
   ctx_5111f8ccdecb. Waiting leaves: TightGeodesic, TightFourPoint (+ wave-3 nodes once their inputs are proved).
   Link helper: scratchpad/linknode.sh NODE FrozenRelPath ProviderModule "term" (links, gates, commits, integration).
+- 03:35 UTC: all 40 Morse children frozen (5729f1337); root detached sketch OK (081e9b929); plan-frozen report sent to the relay
+  (send to orca_session_id:3af1d6d0-…, since reply ids may be refused after run-use). Accepted Morse: FourPoint, ReplacementMesh,
+  ThickProjection, TriangleSide, ReverseTracking. Formalized awaiting acceptance: ReplacementUpper (L17, cand c71d5c854),
+  TightMetric (L19, cand 7391691b2). GE-X-morseIndex reclassified+formalized 09b3d0ff8, integration 7016b06e3; Lead 11 to
+  launch Codex acceptance. Active leads: 10 (live dispatch ctx_92c4adedebae; worker ctx_d0828b0932de on SameDeltaExtension),
+  11, 17, 18, 19, 20 TightRetraction ctx_f5bc6a82cb69, 21 SegmentGeometry ctx_2e6c5c14b7e6, 22 ReplacementInterpolation
+  ctx_fed617fac984. Next waiting: NearCase, TightFourPoint (after TightMetric), TightGeodesic (after TightRetraction).
 - Math orchestrator ctx_1a7e69e3ec16 (codex astra medium, msg_f6033d519653), scope the three subtrees only.
 - Freezes so far: 19 Morse children (2dcdf0294 6e39f1b53 48987f7f9 ede21867f ab267020d). Recipe: shasum report, diff since
   reviewed commit = review lines only, commit report+nodes, --record-lean + --set-status statement-frozen, commit nodes.
