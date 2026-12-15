@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.tightMetricBounds
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TightMetric
 lean_fingerprint: n1:0000000080595fc3
+provider_target: GrassmannianYangyang.Library.Hyperbolic.tightMetricBounds
+provider_module: GrassmannianYangyang.Library.Hyperbolic.TightMetric
+layer: library
 ---
 
 # GE-X-morse-TightMetric: Sup distance and coordinate bounds for tight functions
@@ -55,11 +58,12 @@ Justification: If $D(f,g)\le r$, admissibility of $f$ gives $d(x,y)-f(x)-g(y)\le
 
 ## Lean correspondence
 
-Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displayed Lean statement is a draft pending freeze eligibility and elaboration. Estimated implementation is 190 Lean lines. Planned dependencies are [TightFunction](GE-X-morse-TightFunction.md).
+The library provider `GrassmannianYangyang.Library.Hyperbolic.tightMetricBounds` in `GrassmannianYangyang.Library.Hyperbolic.TightMetric` proves the frozen theorem `GrassmannianYangyang.Hyperbolic.tightMetricBounds` using only the frozen definition `GrassmannianYangyang.Hyperbolic.IsTightFunction` from [TightFunction](GE-X-morse-TightFunction.md) and Mathlib (`ciSup_le`, `le_ciSup`, `dist_triangle`, `dist_comm`, `dist_self`, `abs_sub_le_iff`, `abs_of_nonneg`, `linarith`). Private helper lemmas implement Step 1 (tightness of `dist x`, diagonal nonnegativity, and the one-sided Lipschitz bound `f x ≤ dist x z + f z`), Step 2 (the basepoint upper bound `BddAbove` and evaluation `D f (dist x) = f x`), and Step 3 (equivalence between uniform pointwise bounds and the cross-coordinate inequality `dist x y - f x - g y ≤ r`).
 
 ## Open issues
 
 - [note] The expanded proof uses the frozen tight-function convention of Lang’s construction.
+- [filled] Explicit `BddAbove` witnesses for `le_ciSup` and diagonal nonnegativity `0 ≤ f x` from `dist x x ≤ f x + f x` are supplied in the Lean proof; the exact supremum equivalence in Step 3 avoids approximate maximizers.
 
 ## Review log
 
