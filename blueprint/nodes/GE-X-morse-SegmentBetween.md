@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: routine
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.SegmentBetween
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.SegmentBetween
 ---
 
 # GE-X-morse-SegmentBetween: Geodesic segment as a set

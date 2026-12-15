@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.replacementUpper
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ReplacementUpper
 ---
 
 # GE-X-morse-ReplacementUpper: Upper, Lipschitz, and image bounds for the interpolant

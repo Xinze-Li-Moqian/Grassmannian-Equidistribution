@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.tightGeodesic
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TightGeodesic
 ---
 
 # GE-X-morse-TightGeodesic: Geodesic parametrizations in the tight span

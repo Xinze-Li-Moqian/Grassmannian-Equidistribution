@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.continuousReverseTracking
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ReverseTracking
 ---
 
 # GE-X-morse-ReverseTracking: Continuous segment-to-path bound

@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.tightMetricBounds
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TightMetric
 ---
 
 # GE-X-morse-TightMetric: Sup distance and coordinate bounds for tight functions

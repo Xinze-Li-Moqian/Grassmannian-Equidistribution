@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.triangleSideBounds
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TriangleSide
 ---
 
 # GE-X-morse-TriangleSide: Distance bounds for points on a triangle side

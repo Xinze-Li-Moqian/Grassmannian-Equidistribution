@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.existsTightRetraction
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TightRetraction
 ---
 
 # GE-X-morse-TightRetraction: Nonexpansive retraction onto tight functions

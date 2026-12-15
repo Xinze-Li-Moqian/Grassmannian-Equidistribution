@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.tightFourPoint
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TightFourPoint
 ---
 
 # GE-X-morse-TightFourPoint: Four-point inequality on the tight span

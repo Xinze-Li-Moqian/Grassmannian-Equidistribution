@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: routine
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.HasSegments
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.Geodesic
 ---
 
 # GE-X-morse-Geodesic: Segments between every pair of points

@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: standard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.productBound_iff_fourPoint
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.FourPoint
 ---
 
 # GE-X-morse-FourPoint: Equivalent four-point sum inequality

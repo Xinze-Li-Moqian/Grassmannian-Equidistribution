@@ -11,6 +11,8 @@ interface_version: 1
 difficulty: hard
 variant: project
 ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.replacementLower
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ReplacementLower
 ---
 
 # GE-X-morse-ReplacementLower: Lower quasi-geodesic bound for the interpolant
