@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ReplacementUpper
 kind: lemma
-status: formalized
+status: accepted
 source: "Isometries.thy, quasi_geodesic_made_lipschitz (2680–2909)"
 package: literature
 statement_inputs: [GE-X-morse-Quasi]
@@ -71,3 +71,4 @@ The library provider `GrassmannianYangyang.Library.Hyperbolic.replacementUpper` 
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_14a975911418 | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave2-review.md
+- 2026-12-14 | reviewer: ctx_4d2c448d9f38 | scope: acceptance | verdict: pass | campaign/reviews/lead-17-replacement-upper-acceptance.md
