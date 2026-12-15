@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ReverseTracking
 kind: lemma
-status: formalized
+status: accepted
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux2, reverse estimate"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-SegmentMap]
@@ -94,3 +94,4 @@ The provider uses `GrassmannianYangyang.Hyperbolic.ProductBound` and `Grassmanni
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_14a975911418 | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave2-review.md
+- 2026-12-14 | reviewer: ctx_0c125b11515e | scope: acceptance | verdict: pass | campaign/reviews/literature-morse-reverse-tracking-acceptance-v1.md
