@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-ReverseTracking
 kind: lemma
-status: statement-frozen
+status: formalized
 source: "Morse_Gromov_Theorem.thy, Morse_Gromov_theorem_aux2, reverse estimate"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-SegmentMap]

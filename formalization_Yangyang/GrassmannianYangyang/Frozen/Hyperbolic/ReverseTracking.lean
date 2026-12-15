@@ -3,6 +3,7 @@ module
 public import GrassmannianYangyang.Frozen.Hyperbolic.Hyperbolic
 public import GrassmannianYangyang.Frozen.Hyperbolic.SegmentMap
 public import Mathlib.Topology.MetricSpace.HausdorffDistance
+import GrassmannianYangyang.Library.Hyperbolic.ReverseTracking
 
 /-!
 # ReverseTracking
@@ -23,6 +24,7 @@ theorem continuousReverseTracking {X : Type*} [MetricSpace X] {δ D a b : ℝ}
     (hδ : ProductBound X δ) (hD : 0 ≤ D) (hab : a ≤ b) {f c : ℝ → X}
     (hf : ContinuousOn f (Icc a b)) (hc : SegmentMap c (f a) (f b))
     (hnear : ∀ t : ℝ, t ∈ Icc a b → Metric.infDist (f t) (c '' Icc 0 (dist (f a) (f b))) ≤ D) :
-    ∀ x : X, x ∈ c '' Icc 0 (dist (f a) (f b)) → Metric.infDist x (f '' Icc a b) ≤ D + δ := by sorry
+    ∀ x : X, x ∈ c '' Icc 0 (dist (f a) (f b)) → Metric.infDist x (f '' Icc a b) ≤ D + δ :=
+  GrassmannianYangyang.Library.Hyperbolic.continuousReverseTracking hδ hD hab hf hc hnear
 
 end GrassmannianYangyang.Hyperbolic
