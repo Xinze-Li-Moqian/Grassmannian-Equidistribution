@@ -1,7 +1,7 @@
 ---
 id: GE-X-morse-SameDeltaExtension
 kind: lemma
-status: formalized
+status: accepted
 source: "Lang Prop"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic]
@@ -64,3 +64,4 @@ The library provider `GrassmannianYangyang.Hyperbolic.Provider.sameDeltaGeodesic
 ## Review log
 
 - 2026-12-14 | reviewer: ctx_a7e4307ee4ca | scope: statement | verdict: pass | campaign/reviews/lead-10-morse-statements-wave3-review.md
+- 2026-12-14 | reviewer: ctx_42c774488f62 | scope: acceptance | verdict: pass | campaign/reviews/lead-10-morse-samedelta-acceptance.md
