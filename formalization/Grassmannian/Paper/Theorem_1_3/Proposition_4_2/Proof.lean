@@ -11,7 +11,10 @@ import Grassmannian.Paper.Theorem_1_3.Proposition_4_2.PositivePart
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Saturation
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_2.StableChart
 import Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Homoclinic
-import Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Continuation
+import Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Recovery
+import Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Propagate
+import Grassmannian.Paper.Theorem_1_3.Proposition_4_2.ArcBridge
+import Grassmannian.Analysis.Fourier.ArcMoments
 import Grassmannian.Paper.Preliminaries.LiouvilleAdmissible
 
 /-! # Rigidity from a negative index test and a transverse homoclinic -/
@@ -104,7 +107,7 @@ theorem analyticRigidity
   let : RA := ha.bundle
   refine subset_antisymm ?_ (singleton_subset_iff.mpr (liouvilleMemAdmissible g))
   intro μ hμ
-  obtain ⟨u, hpart, hexp, hpos, hnear⟩ := positivePart g o ha μ hμ
+  obtain ⟨u, hpart, hexp, _, hnear⟩ := positivePart g o ha μ hμ
   obtain ⟨W, F, hW, hp, hF⟩ := hnear a.point b hs hc hm.2.1
   have hinv := analyticRep_return g o ha hexp.1 hexp.2.1 hW hF
   obtain ⟨e, _, _, he, haxis⟩ := stableChart_all_small g ha a hm.1
@@ -121,7 +124,8 @@ theorem analyticRigidity
     exact sub_eq_zero.mpr (local_return_value hback (hW.mem_nhds hp) hy
       (hF.1.1 _ hp).continuousAt hinv)
   obtain ⟨U, hU, hpU, hUrep⟩ := constant_rep_near_center g o ha hW hp hF hinv e hzero
-  exact mem_singleton_iff.mpr ((Grassmannian.Surfaces.continuation g o ha μ hμ u c U hpart
-    (fun d v hl z ξ hz hw ↦ (hpos d v hl z ξ hz hw).2.1) hU ⟨a.point, hpU⟩ hUrep).2.1)
+  have hrot := propagate_rotation_tests g o arc_unique μ u c hpart.2
+  have hglobal := propagate g o ha u c U hexp.1 hexp.2.1 hU ⟨a.point, hpU⟩ hUrep.1 hrot
+  exact mem_singleton_iff.mpr (recoverPositivePart g o ha μ hμ u c hpart.2 hglobal).2.1
 
 end Grassmannian.Surfaces

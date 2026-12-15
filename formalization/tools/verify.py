@@ -22,7 +22,8 @@ RIGIDITY = {'GenericJets', 'Homoclinics', 'LiStaffa', 'SingularSupport', 'Stable
 SELECTION = {'Bonahon'}
 INPUTS = RIGIDITY | SELECTION
 # Smooth support remains available independently of the principal proofs.
-MAIN_INPUTS = INPUTS - {'SingularSupport'}
+INDEPENDENT = {'SingularSupport', 'UniqueContinuation'}
+MAIN_INPUTS = INPUTS - INDEPENDENT
 INFRASTRUCTURE = {'Analysis', 'Dynamics', 'Geometry', 'MeasureTheory', 'Topology'}
 MAIN = 'Grassmannian.Paper.Main'
 EXTERNAL = 'Grassmannian.External.'
@@ -32,7 +33,7 @@ T11, T12, T13, T14 = [f'Theorem_1_{n}' for n in range(1, 5)]
 THEOREMS = {T11: 'Grassmannian.theorem11', T12: 'Grassmannian.corollary12',
             T13: 'Grassmannian.theorem13', T14: 'Grassmannian.theorem14'}
 PREREQUISITES = {T11: {T13, T14}, T12: {T11}, T13: set(), T14: set()}
-EXPECTED = {T11: MAIN_INPUTS, T12: MAIN_INPUTS, T13: RIGIDITY - {'SingularSupport'}, T14: SELECTION}
+EXPECTED = {T11: MAIN_INPUTS, T12: MAIN_INPUTS, T13: RIGIDITY - INDEPENDENT, T14: SELECTION}
 PROOFS = {t: f'Grassmannian.Paper.{t}.Proof' for t in THEOREMS}
 DEFINITIONS = {t: f'Grassmannian.Paper.Definitions.{t}' for t in THEOREMS}
 ROOTS = list(THEOREMS.values())
@@ -275,9 +276,12 @@ def measure(path):
         root = 'Grassmannian.' + suffix
         result[root] = check(closure([ids[root]]), set())
     for suffix in ('analyticSupportInclusion', 'nearby_support_hit', 'zeroGerm_of_crossings',
-                   'homoclinic_zero_germ', 'Measures.kleinArea_kleinProj'):
+                   'homoclinic_zero_germ', 'Measures.kleinArea_kleinProj', 'arc_unique',
+                   'propagate_rotation_tests', 'recoverPositivePart', 'propagate'):
         root = 'Grassmannian.Surfaces.' + suffix
         result[root] = check(closure([ids[root]]), set())
+    result['Grassmannian.Surfaces.continuation'] = check(
+        closure([ids['Grassmannian.Surfaces.continuation']]), {'UniqueContinuation'})
     for suffix in ('supportInclusion', 'conjugate_fraction', 'conjugateMember'):
         root = 'Grassmannian.Surfaces.' + suffix
         result[root] = check(closure([ids[root]]), {'SingularSupport'})

@@ -97,7 +97,7 @@ theorem analyticRep_iUnion {ι : Type*} {u : D}
   · rw [hF i hz]
   · rw [image_eq_zero_of_notMem_tsupport (fun h ↦ hz (hsupp h)), mul_zero, mul_zero]
 
-private theorem analyticRep_translate {u : D} {V : Set S} {f : S → ℂ}
+theorem analyticRep_translate {u : D} {V : Set S} {f : S → ℂ}
     (hdist : letI : R := ⟨g.toRiemannianMetric⟩; IsDistribution o u)
     (hweak : letI : R := ⟨g.toRiemannianMetric⟩; WeakFirstIntegral o u)
     (hrep : AnalyticRep g o ha u V f) (t : ℝ) :

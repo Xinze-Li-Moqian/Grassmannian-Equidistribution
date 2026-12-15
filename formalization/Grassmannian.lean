@@ -11,3 +11,4 @@ public import Grassmannian.Paper.Examples.TorusCounterexample
 public import Grassmannian.Paper.Preliminaries.ClosedGeodesics
 public import Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SelectPrimeMark
 public import Grassmannian.Geometry.Riemannian.SmoothBaire
+public import Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Continuation
