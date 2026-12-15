@@ -1,3 +1,16 @@
+# RESTART FOR THREE STUBS (2026-12-14 21:15 EST, msg_caaaec390b38; supersedes the stop note below)
+Prove only GE-X-morseTracking, GE-X-liouville, GE-X-morseIndex. One lead per node, one node at a time; frozen statements
+unchanged (only `by sorry` replaced). Stop a node and tell the relay if it needs a statement change or a much larger proof.
+- formalization.json external_proof: packages [literature], exclude = the other 21 literature stubs (a7378cbcb).
+  These are "stubs under proof" (blueprint README, "Proving an external stub"): detached sketch, then one-commit reclassify.
+- Phase 1 re-recorded (inventory changed by 7d4159b7c). The 8 old leads were recorded ended (Orca: stopped/released).
+- Watcher restarted (pid in campaign/watch.pid). Intake is NOT running: leads report straight to the coordinator.
+- Lead 8 = codex sol high, ctx_b211b9ace7ba, --worktree current, on GE-X-morseTracking (1cd0cd780). Next: liouville
+  (sketch from PSU §3.6 + TauCeti Dynamics/Flow/Volume.lean, Analysis/ODE/Propagator/Liouville), then morseIndex
+  (TauCeti Riemannian/IndexForm, Jacobi/Conjugate). Leads: Gemini or Codex; Claude only where required.
+- When all three are accepted: CRC milestone (relay routes store repair); report GE-T1.1/GE-C1.2 stub count (now 16) and
+  audited count (now 128). Reply id msg_caaaec390b38. Never push.
+
 # CAMPAIGN STOPPED (2026-12-14 21:02 EST, msg_f33cbc765bbe)
 The goal is met and the campaign is stopped by decision. Do not resume or start new work.
 - Session watcher not running; periodic runs left PAUSED (no leftover lake/lean/rsync processes).
