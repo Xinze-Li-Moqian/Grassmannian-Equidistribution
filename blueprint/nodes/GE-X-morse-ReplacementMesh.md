@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.existsReplacementMesh
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.ReplacementMesh
 lean_fingerprint: n1:00000000cb9e745d
+provider_target: GrassmannianYangyang.Library.Hyperbolic.existsReplacementMesh
+provider_module: GrassmannianYangyang.Library.Hyperbolic.ReplacementMesh
+layer: library
 ---
 
 # GE-X-morse-ReplacementMesh: Parameter mesh for Lipschitz replacement
@@ -47,7 +50,7 @@ Justification: For indices through $N$ put $p_i=q_i$. Set $p_{N+1}=(q_N+b)/2$ an
 
 ## Lean correspondence
 
-The candidate declaration occupies its own frozen statement module. Estimated implementation is 135 Lean lines.
+The library provider `GrassmannianYangyang.Library.Hyperbolic.existsReplacementMesh` implements both steps. It uses the natural floor for the cell count, subtracts two in the naturals before casting, and gives the mesh by a piecewise formula. The two tail-cell branches use the same half-tail estimate.
 
 ## Open issues
 
