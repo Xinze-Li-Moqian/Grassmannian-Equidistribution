@@ -39,7 +39,15 @@ Transfer the four-point inequality with its additive parameter K unchanged. The 
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. Reduce the required four-point estimate on the tight span to a four-point estimate on four original coordinates.
+
+### Step 1: Use the cross-coordinate criterion for the two terms on the left
+
+Justification: Set $B=\max(D(f,g)+D(h,j),D(f,j)+D(g,h))+K$. To show $D(f,h)+D(g,j)\le B$, apply the cross-coordinate criterion to $D(f,h)\le B-D(g,j)$. For fixed $x,z$, rearrange that result to require $D(g,j)\le B-d(x,z)+f(x)+h(z)$. Apply the same criterion to this second bound. It remains to prove $d(x,z)+d(y,w)-f(x)-h(z)-g(y)-j(w)\le B$ for arbitrary $x,y,z,w$.
+
+### Step 2: Bound both branches of the original four-point maximum
+
+Justification: Apply the four-point hypothesis on $X$. After subtracting the four values, the first branch is the sum of the cross-coordinate expressions for $(f,g)$ at $x,y$ and $(h,j)$ at $z,w$. Each is at most its corresponding sup distance by the forward direction of the criterion at $r=D$. The second branch uses $(f,j)$ at $x,w$ and $(g,h)$ at $y,z$. Therefore both branches plus $K$ are at most $B$. This retains the original additive constant. [Lang, Proposition 1.3](https://arxiv.org/pdf/1107.5971v2#page=31).
 
 ## Lean correspondence
 
@@ -47,7 +55,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The expanded proof uses the frozen tight-function convention of Lang’s construction.
 
 ## Review log
 

@@ -38,7 +38,23 @@ Admissible means d(x,y)≤f(x)+f(y) for all pairs. The retraction has a single c
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. Average each function successively with its metric dual and take the pointwise decreasing infimum.
+
+### Step 1: The dual is finite, reverses order, and preserves uniform error
+
+Justification: Write $A(f)$ for pairwise domination and put $f^*(x)=\sup_y(d(x,y)-f(y))$. If $A(f)$ holds, the set of terms is nonempty because $X$ is inhabited, and $f(x)$ is an upper bound by admissibility. Thus $f^*(x)\le f(x)$. If admissible $f,g$ satisfy $f\le g$, comparison of the supremum terms gives $g^*\le f^*$. If their pointwise absolute difference is at most $r$, then $d(x,y)-f(y)\le d(x,y)-g(y)+r\le g^*(x)+r$ for every $y$. Taking the supremum gives $f^*(x)\le g^*(x)+r$, and the opposite estimate follows by exchanging $f$ and $g$.
+
+### Step 2: Averaging preserves admissibility and decreases pointwise
+
+Justification: Put $B(f)=(f+f^*)/2$. Both $f(x)+f^*(y)$ and $f^*(x)+f(y)$ are at least $d(x,y)$, by taking the coordinate $x$ or $y$ in the relevant supremum. Averaging gives $A(B(f))$. The inequality $f^*\le f$ gives $B(f)\le f$. Diagonal admissibility gives nonnegativity at every point. Averaging also preserves the uniform error bound $r$, by the triangle inequality on the two coordinates and the bound for the dual.
+
+### Step 3: The decreasing infimum is admissible and fixed by the dual
+
+Justification: For admissible $f$, let $f_n=B^n(f)$ and $P(f)(x)=\inf_n f_n(x)$. Each coordinate of the sequence is bounded below by zero. For arbitrary $m,n$, use admissibility of $f_{\max(m,n)}$ and pointwise decrease to obtain $d(x,y)\le f_n(x)+f_m(y)$. Taking the two infima separately establishes $A(P(f))$. Therefore $P(f)^*\le P(f)$. Since $P(f)\le f_n$, order reversal gives $f_n^*\le P(f)^*$. Now $P(f)(x)\le f_{n+1}(x)=(f_n(x)+f_n^*(x))/2$ shows $2P(f)(x)-P(f)^*(x)\le f_n(x)$ for every $n$. Taking the infimum in $n$ gives $P(f)\le P(f)^*$.
+
+### Step 4: The same retraction fixes tight functions and is nonexpansive
+
+Justification: If $f$ is tight, $B(f)=f$ and hence $P(f)=f$. For admissible $f,g$ within $r$, induction gives $f_n(x)\le g_n(x)+r$ and $g_n(x)\le f_n(x)+r$. For each $n$ we have $P(f)(x)-r\le g_n(x)$, so $P(f)(x)-r\le P(g)(x)$. Apply the symmetric estimate to obtain the requested absolute error. The pointwise infimum formula defines a total $P$ on all functions. Its stated properties are on admissible inputs. [Lang, Proposition 3.1](https://arxiv.org/pdf/1107.5971v2#page=10).
 
 ## Lean correspondence
 
@@ -46,7 +62,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The expanded proof uses the frozen tight-function convention of Lang’s construction.
 
 ## Review log
 

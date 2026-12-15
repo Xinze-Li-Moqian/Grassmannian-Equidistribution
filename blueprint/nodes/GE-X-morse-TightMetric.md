@@ -39,7 +39,19 @@ D is the sup distance on tight functions, which is finite by the shared basepoin
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. Use admissibility and the fixed-dual equality to derive the metric identities in coordinates.
+
+### Step 1: Distance functions are tight, and every tight function is one-Lipschitz
+
+Justification: For the function $y\mapsto d(x,y)$, admissibility is the triangle inequality. The dual at $z$ has every term at most $d(x,z)$ and achieves that value at $y=x$. For a tight $f$, the inequality $d(x,y)-f(y)\le d(x,z)+d(z,y)-f(y)$ for every $y$ gives $f(x)\le d(x,z)+f(z)$ after taking the supremum. This proves the one-sided Lipschitz estimate, whose symmetric form follows by exchanging $x,z$.
+
+### Step 2: The sup distance is finite and evaluates against the embedded points
+
+Justification: Choose a point $o\in X$. The Lipschitz estimate for $f$ and admissibility of $g$ give $f(x)-g(x)\le f(o)+d(o,x)-g(x)\le f(o)+g(o)$. The same upper bound holds for $g(x)-f(x)$. This bounds the range of the absolute difference, and nonemptiness then gives the equivalence between $D(f,g)\le r$ and the pointwise uniform bound. Taking $g=d(x,\cdot)$, the Lipschitz and admissibility inequalities for $f$ bound $|f(y)-d(x,y)|$ by $f(x)$ for all $y$. At $y=x$ the absolute difference equals $f(x)$ by diagonal admissibility. Thus $D(f,d(x,\cdot))=f(x)$.
+
+### Step 3: Replace a sup distance bound by the equivalent two-coordinate bound
+
+Justification: If $D(f,g)\le r$, admissibility of $f$ gives $d(x,y)-f(x)-g(y)\le f(y)-g(y)\le r$. Conversely, if that two-coordinate bound holds for all $x,y$, then $d(x,y)-g(y)\le f(x)+r$. Taking the supremum in $y$ yields $g(x)\le f(x)+r$ by tightness of $g$. Swap the coordinate order in the hypothesis, use symmetry of distance, and take the other dual supremum to get $f(x)\le g(x)+r$. These two inequalities give the uniform absolute bound. [Lang, §3 and proof of Proposition 1.3](https://arxiv.org/pdf/1107.5971v2).
 
 ## Lean correspondence
 
@@ -47,7 +59,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The expanded proof uses the frozen tight-function convention of Lang’s construction.
 
 ## Review log
 

@@ -37,7 +37,19 @@ D is the real sup distance between tight functions. The conclusion includes D(f,
 
 ## Proof
 
-Outline. The detailed proof expansion follows the statement freeze.
+Outline. Take affine interpolants between the tight endpoints and send them back to the tight span by the same retraction.
+
+### Step 1: The sup distance on tight functions is a metric
+
+Justification: Apply the uniform coordinate criterion of TightMetric. The absolute value gives symmetry and nonnegativity. If the distance is zero every coordinate agrees. The pointwise triangle inequality bounds the distance through a third tight function. The distance of a function to itself is zero, including the constant-path case.
+
+### Step 2: Project the affine path and obtain its upper speed
+
+Justification: Let $L=D(f,g)$. If $L=0$, then $f=g$ and the constant path works. Assume $L>0$. For $0\le t\le L$ take the admissible function $(1-t/L)f+(t/L)g$ and apply the retraction from TightRetraction. Admissibility follows by the two input inequalities and the nonnegative coefficients summing to one. Use the constant value $f$ outside the interval. At $0$ and $L$ the retraction fixes the given endpoints. The pointwise difference of the affine functions at $s,t$ is bounded in absolute value by $(|s-t|/L)D(f,g)=|s-t|$, so the retraction and the uniform criterion bound $D(c(s),c(t))$ by $|s-t|$.
+
+### Step 3: The endpoint equality forces unit speed
+
+Justification: For $0\le s\le t\le L$, the triangle inequality through both intermediate points gives $L\le D(f,c(s))+D(c(s),c(t))+D(c(t),g)\le s+D(c(s),c(t))+L-t$. Rearranging gives $t-s\le D(c(s),c(t))$, and the corresponding estimate in reverse order follows by symmetry. [Lang, Propositions 3.1 and 3.8](https://arxiv.org/pdf/1107.5971v2).
 
 ## Lean correspondence
 
@@ -45,7 +57,7 @@ Proposed declaration in the GrassmannianYangyang.Hyperbolic namespace. The displ
 
 ## Open issues
 
-- [note] Independent statement review and canonical publication are pending.
+- [note] The expanded proof uses the frozen tight-function convention of Lang’s construction.
 
 ## Review log
 
