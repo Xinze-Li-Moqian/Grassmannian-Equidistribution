@@ -1,11 +1,11 @@
 ---
 id: GE-X-morse-QuasiconvexExpContraction
 kind: lemma
-status: statement-frozen
+status: sketched
 source: "Morse_Gromov_Theorem.thy, quasiconvex_projection_exp_contracting"
 package: literature
 statement_inputs: [GE-X-morse-Hyperbolic, GE-X-morse-Geodesic, GE-X-morse-Quasiconvex, GE-X-morse-Projection]
-proof_inputs: []
+proof_inputs: [GE-X-morse-SegmentExpContraction, GE-X-morse-ProjectionBounds, GE-X-morse-SegmentGeometry, GE-X-morse-SegmentBetween]
 owner: unassigned
 interface_version: 1
 difficulty: standard
@@ -14,6 +14,9 @@ ml: []
 lean_target: GrassmannianYangyang.Hyperbolic.quasiconvexExpContraction
 lean_module: GrassmannianYangyang.Frozen.Hyperbolic.QuasiconvexExpContraction
 lean_fingerprint: n1:000000006d0838de
+provider_target: GrassmannianYangyang.Hyperbolic.Provider.quasiconvexExpContraction
+provider_module: GrassmannianYangyang.Library.Hyperbolic.QuasiconvexExpContraction
+layer: library
 ---
 
 # GE-X-morse-QuasiconvexExpContraction: Exponential contraction of quasiconvex projections
