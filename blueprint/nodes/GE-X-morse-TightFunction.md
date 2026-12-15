@@ -1,0 +1,52 @@
+---
+id: GE-X-morse-TightFunction
+kind: definition
+status: statement-specified
+source: "Lang §3, (3.1), and the alternate route for Bonk_Schramm_Extension.thy, Bonk_Schramm_extension_hyperbolic"
+package: literature
+statement_inputs: []
+proof_inputs: []
+owner: unassigned
+interface_version: 1
+difficulty: routine
+variant: project
+ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.IsTightFunction
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.TightFunction
+---
+
+# GE-X-morse-TightFunction: Tight functions on a metric space
+
+## Statement
+
+Lang §3, (3.1), and the alternate route for Bonk_Schramm_Extension.thy, Bonk_Schramm_extension_hyperbolic. Pairwise domination and fixed dual.
+
+```lean
+def IsTightFunction {X : Type*} [MetricSpace X] (f : X → ℝ) : Prop :=
+  (∀ x y : X, dist x y ≤ f x + f y) ∧
+    ∀ x : X, (⨆ y : X, dist x y - f y) = f x
+```
+
+## Conventions
+
+Use unnormalized real functions, which can be unbounded. The supremum in the fixed-point equality is finite for every x on a nonempty space under the pairwise domination conjunct. This is Lang’s fixed-function presentation of the tight span.
+
+## Proof
+
+Outline. This definition is given by the displayed expression.
+
+## Lean correspondence
+
+The proposed declaration occupies its own frozen statement module. Estimated implementation is 12 Lean lines.
+
+```lean consumer-uses
+open GrassmannianYangyang.Hyperbolic
+example {X : Type*} [MetricSpace X] {f : X → ℝ} (h : IsTightFunction f) (x y : X) :
+    dist x y ≤ f x + f y := h.1 x y
+```
+
+## Open issues
+
+- [note] Statement candidate for independent review before canonical freeze.
+
+## Review log

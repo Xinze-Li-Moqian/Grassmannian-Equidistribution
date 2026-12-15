@@ -1,0 +1,53 @@
+---
+id: GE-X-morse-SegmentMap
+kind: definition
+status: statement-specified
+source: "Isometries.thy, geodesic_segment_between"
+package: literature
+statement_inputs: []
+proof_inputs: []
+owner: unassigned
+interface_version: 1
+difficulty: routine
+variant: project
+ml: []
+lean_target: GrassmannianYangyang.Hyperbolic.SegmentMap
+lean_module: GrassmannianYangyang.Frozen.Hyperbolic.SegmentMap
+---
+
+# GE-X-morse-SegmentMap: Unit-speed parametrization of a geodesic segment
+
+## Statement
+
+Isometries.thy, geodesic_segment_between. Parameter domain, endpoint identities, isometry on the interval.
+
+```lean
+def SegmentMap {X : Type*} [MetricSpace X] (c : ℝ → X) (x y : X) : Prop :=
+  c 0 = x ∧ c (dist x y) = y ∧
+    ∀ s t : ℝ, s ∈ Icc 0 (dist x y) → t ∈ Icc 0 (dist x y) →
+      dist (c s) (c t) = |s - t|
+```
+
+## Conventions
+
+Use a total function with its metric constraints restricted to [0,d(x,y)]. Both endpoint identities are required, including the degenerate case x=y.
+
+## Proof
+
+Outline. This definition is given by the displayed expression.
+
+## Lean correspondence
+
+The proposed declaration occupies its own frozen statement module. Estimated implementation is 12 Lean lines.
+
+```lean consumer-uses
+open GrassmannianYangyang.Hyperbolic
+example {X : Type*} [MetricSpace X] {c : ℝ → X} {x y : X} (h : SegmentMap c x y) :
+    c 0 = x := h.1
+```
+
+## Open issues
+
+- [note] Statement candidate for independent review before canonical freeze.
+
+## Review log
