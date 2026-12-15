@@ -1,7 +1,7 @@
 ---
 id: GE-X-liouville
 kind: theorem
-status: formalized
+status: accepted
 source: "PSU §3.6 pp. 85–87 before Lemma 3.6.4 · paper/sections/02-preliminaries.tex:11-13 · paper/sections/02-preliminaries.tex:113-115"
 package: literature
 statement_inputs: [GE-D1-flow, GE-D1-angle, GE-D1-area]
