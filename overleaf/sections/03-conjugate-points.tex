@@ -35,7 +35,7 @@ large $k$.
 \end{proof}
 \end{samepage}
 
-\subsection{A three-time identity for Jacobi fields}\label{sec:jacobi}
+\subsection{Conjugate points and positive dependence}\label{sec:jacobi}
 Suppose $M$ is oriented, $\mu\in\mathcal P_g$ and $z\notin\supp\mu$.
 By flow invariance, the entire orbit of $z$ lies outside $\supp\mu$.
 We shall use the positive Fourier modes of $\mu$ to construct an
@@ -64,14 +64,19 @@ As in the proof of Lemma~\ref{lem:conjugate-open}, the strict
 inequality persists at the same times under small changes of $z$
 and small $C^2$ changes of $g$.
 
-If $t$ is the first time after $s$ conjugate to $s$, the values
-$w(s)$ and $w(t)$ of any solution satisfy a linear relation with
-positive coefficients. But $t$ may vary with the initial vector.
-To test a distribution on a neighborhood of $z$, we need a relation
-that holds at fixed times throughout the neighborhood. We obtain
-one by replacing $t$ by two nearby times, one on each side.
+For fixed $z$, let $\mathcal J$ be the two-dimensional real
+solution space of \eqref{eq:jacobi} along $\gamma_z$. Write
+\[
+ \ev_t:\mathcal J\to\R,\qquad \ev_t(w)=w(t).
+\]
+If $t$ is the first time after $s$ conjugate to $s$, then
+$\ev_t$ is a negative multiple of $\ev_s$. The time $t$, however,
+may vary with the initial vector. To test a distribution on a
+neighborhood of $z$, we need a positive dependence that persists
+at fixed times. We obtain one by replacing $t$ by two nearby
+times, one on each side.
 
-\begin{lemma}[Three times on a geodesic]\label{lem:three-times}
+\begin{lemma}[Positive dependence of evaluation functionals]\label{lem:three-times}
 For each $z\in\mathcal K_g$ there are times $s<t_-<t_+$ such
 that every solution of \eqref{eq:jacobi} satisfies
 \begin{equation}\label{eq:three-times}
@@ -101,6 +106,20 @@ If the three values of $w$ are nonnegative, all vanish.
 Since $B_{z,s}(t_-)\ne0$, we also have $w'(s)=0$,
 so $w$ vanishes identically.
 \end{proof}
+
+Writing $c_s,c_-,c_+$ for the coefficients in \eqref{eq:three-times},
+we have the positive linear dependence
+\[
+ c_s\ev_s+c_-\ev_{t_-}+c_+\ev_{t_+}=0,\qquad c_s,c_-,c_+>0.
+\]
+The functionals $\ev_s$ and $\ev_{t_-}$ are linearly independent
+since their matrix in the basis $A_{z,s},B_{z,s}$ has determinant
+$B_{z,s}(t_-)>0$.
+The affine hull of the three functionals contains the origin and
+hence is all of $\mathcal J^*$. Dividing the coefficients by
+$c_s+c_-+c_+$ gives the barycentric coordinates of the origin.
+Thus positive dependence is equivalent to the origin lying in
+the interior of the convex hull of the three functionals.
 
 \subsection{Transport of the vertical vector field}\label{not:frame}
 On an oriented surface let $V=\partial_\theta$ generate positive
@@ -151,8 +170,8 @@ Pairing at $z$ with $\xi$ proves both identities. Since
 $\xi_t(X(\geoflow{g}{t}z))=\xi(X(z))$, a common zero of $w,w'$ when $\xi(X(z))=0$
 would force $\xi_t$ to annihilate the frame $X,H,V$.
 
-For $z\in\mathcal K_g$ take the three times of Lemma~\ref{lem:three-times}.
-Applying \eqref{eq:three-times} to $\xi(Y_t)$ for every covector at
+For $z\in\mathcal K_g$ fix $s,t_-,t_+$ as in Lemma~\ref{lem:three-times}.
+Applying \eqref{eq:three-times} to $t\mapsto\xi(Y_t)$ for every covector at
 every nearby initial vector gives the asserted vector field identity.
 \end{proof}
 
