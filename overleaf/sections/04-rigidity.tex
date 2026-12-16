@@ -1,7 +1,25 @@
 \section{Generic rigidity of invariant measures}\label{sec:analytic}
 
+In this section we prove Theorem~\ref{thm:rigidity}.
+
+Suppose that $\mu\in\Prob(S^gM)$ is invariant under the geodesic
+flow and that $\pi_*\mu=\dd\Ar{g}/\Ar{g}$. Must
+$\mu=\LiouvilleProb{g}$?
+
+Katok, Knieper and Weiss \cite[Conjecture~3]{KKW} conjectured
+that the answer is yes on every compact negatively curved manifold,
+with normalized volume in place of normalized area.
+Han \cite[Theorem~1.1]{Han} proved this uniqueness on complete
+oriented surfaces of finite area whose geodesic flow is ergodic
+with respect to Liouville measure.
+
+For a Baire-generic $g\in\mathcal C$, we prove uniqueness under
+the additional assumption $R_*\mu=\mu$, which holds for every
+weak limit of the symmetrized orbital averages in \eqref{eq:averages}.
+We make no ergodicity assumption on the geodesic flow.
+
 \subsection{Analyticity and rigidity}
-By Lemma~\ref{lem:support}, every admissible measure assigns
+By Proposition~\ref{prop:support}, every $\mu\in\mathcal P_g$ assigns
 positive mass to each open set meeting $\mathcal K_g$. For a
 real-analytic metric on an oriented surface, a single hyperbolic
 periodic orbit in $\mathcal K_g$ with a transverse homoclinic
@@ -9,12 +27,6 @@ will suffice to determine the measure. We shall prove that the
 sum of its positive angular modes is analytic near the orbit.
 The homoclinic intersection then forces this sum to be locally
 constant.
-
-In Section~\ref{sec:conjugate} the three vertical directions
-pulled back along a geodesic ruled out a gap in the support.
-Here we use them to choose where to estimate a Fourier transform.
-Following Bohr--Lefeuvre--Paternain \cite[Sections~2 and~4]{BLP},
-we consider the vertical component of a transported covector.
 
 \begin{lemma}\label{lem:analytic}
 Let $g$ be a real-analytic metric on a closed oriented surface.
@@ -28,35 +40,40 @@ for each compact subset $K$ of the base chart.
 Then $u$ is real analytic on $\mathcal K_g$.
 \end{lemma}
 \begin{proof}
-Fix $z\in\mathcal K_g$. Write $m=\LiouvilleProb{g}$ and
-$\varphi_t=\geoflow{g}{t}$. In an analytic flow box $(r,x)$ about
+Fix $z\in\mathcal K_g$. In an analytic flow box $(r,x)$ about
 $z$, with $x$ in a disk in $\R^2$, we have
 \[
- X=\partial_r,\qquad \dd m=b(x)\,\dd r\,\dd x,\qquad u=f(x),
+ X=\partial_r,\qquad \dd\LiouvilleProb{g}=b(x)\,\dd r\,\dd x,\qquad u=f(x),
 \]
-where $b$ is positive and analytic. Indeed, $m$ and $u$ are
+where $b$ is positive and analytic. Indeed, $\LiouvilleProb{g}$ and $u$ are
 invariant under the flow. Any test with zero integral in $r$
 for each $x$ is the $r$-derivative of a compactly supported test,
 so $u$ acts by pairing $bf$ with the integral of the test in $r$.
 
-For each nonzero transverse frequency $\xi$ we choose one of
-the three times in $E=\{s,t_-,t_+\}$ from Lemma~\ref{lem:three-times}.
-Write
-$R_t=(r_t,x_t)=(r,x)\circ\varphi_{-t}$ on the transported box.
+To estimate the Fourier transform of a localization of $bf$ at
+$\xi\ne0$, we would like to integrate by parts in $\theta$, since
+the coefficients $a_k(y)$ need only be measurable. Transporting
+the test by $\geoflow{g}{t}$ gives the phase $k\theta-\xi\cdot x_t$,
+where $x_t$ is the second component of
+$R_t=(r,x)\circ\geoflow{g}{-t}$. It therefore suffices
+to choose $t$ with $\xi\cdot\partial_\theta x_t<0$ to avoid
+stationary points for all $k\ge1$ at once.
+
+Let $E=\{s,t_-,t_+\}$ be as in Lemma~\ref{lem:three-times}.
 For $|\omega|=1$ the covector $\xi_\omega=(D_zx)^*\omega$
-is nonzero and annihilates $X_z$. By
+is nonzero and annihilates $X(z)$. By
 Lemmas~\ref{lem:jacobi-transport} and~\ref{lem:three-times},
 \[
- \omega\cdot\partial_\theta x_t(\varphi_t z)
+ \omega\cdot\partial_\theta x_t(\geoflow{g}{t} z)
        =\xi_\omega(Y_t(z))<0\qquad\text{for some }t\in E.
 \]
 The minimum over $E$ is continuous in $\omega$, so its maximum
 on the unit circle is $-2c<0$. Choose oriented analytic angular
-rectangles $D_t$ about $\varphi_t z$, compactly contained in
+rectangles $D_t$ about $\geoflow{g}{t} z$, compactly contained in
 the transported boxes, so small that the minimizing time satisfies
 $\omega\cdot\partial_\theta x_t\le-c$ throughout $D_t$.
 Shrink the original box so that its closure maps into $D_t$
-under $\varphi_t$ for every $t\in E$.
+under $\geoflow{g}{t}$ for every $t\in E$.
 
 For $L\ge4$ take $B_L(r,x)=\alpha_L(r)\chi_L(x)$ smooth and
 compactly supported in this smaller box, with $\int\alpha_L=1$,
@@ -71,19 +88,19 @@ $\varepsilon$ small. Each derivative can fall on a different
 mollifier at a cost of $CL$ in $L^1$.
 
 Choose a minimizing time $t$ for $\omega=\xi/|\xi|$.
-Transporting the test $B_L(r,x)e^{-ix\cdot\xi}$ by $\varphi_t$
+Transporting the test $B_L(r,x)e^{-ix\cdot\xi}$ by $\geoflow{g}{t}$
 and expanding $u$ in the angle, we obtain
 \[
  \widehat{\chi_L bf}(\xi)=
  \sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
-          e^{i(k\theta-\xi\cdot x_t(y,\theta))}\,\dd m(y,\theta).
+          e^{i(k\theta-\xi\cdot x_t(y,\theta))}\,\dd\LiouvilleProb{g}(y,\theta).
 \]
-The same time works for every $k$. Indeed, with $\lambda=k+|\xi|$
-we can use the normalized phase itself as angular coordinate,
+With $\lambda=k+|\xi|$, the choice of $t$ gives
 \[
        p=\frac{k\theta-\xi\cdot x_t}{\lambda},\qquad
        \partial_\theta p\ge\min(1,c).
 \]
+We can therefore use $p$ itself as the angular coordinate.
 For fixed $y$ let $\theta=\Theta(p)$ be its inverse. Around
 each real $p_0$ in the image, $\Theta$, $\Theta'$ and
 $Q(p)=R_t(y,\Theta(p))$ extend holomorphically with uniform
@@ -94,7 +111,7 @@ compact and the lower bound persists on $\overline{D_t}$.
 The analytic inverse function theorem with parameters and a
 finite cover now give the asserted uniformity.
 
-Since $a_k(y)$ and the density of $m$ are independent of $\theta$,
+Since $a_k(y)$ and the density of $\LiouvilleProb{g}$ are independent of $\theta$,
 the amplitude in $p$ is $G_L(p)=B_L(Q(p))\Theta'(p)$. To compute
 $G_L^{(L)}(p_0)$ we may replace $B_L$ by its Taylor polynomial
 of degree $L$ at $Q(p_0)$. The resulting holomorphic function
@@ -116,12 +133,13 @@ representatives all agree with $bf$. Thus $bf$ is analytic there,
 and so is $f$.
 \end{proof}
 
-We recall the geometry of the return map near a periodic orbit.
 Let $\Phi(z)=\geoflow{g}{\tau(z)}z$ be the first return to
 a disk $\Sigma$ transverse to a prime orbit.
-Write $\beta=\alpha|_\Sigma$. Since the flow preserves $\alpha$
-and $\alpha(X)=1$ (Section~\ref{sec:flow}), the chain rule gives
-$\Phi^*\beta=\beta+\dd\tau$. Thus $\Phi$ preserves $\dd\beta$,
+Recall that $X$ is the Reeb vector field of the canonical contact
+form $\alpha_z(\zeta)=g_x(v,\dd\pi_z\zeta)$, where $z=(x,v)$.
+Since the flow preserves $\alpha$ and $\alpha(X)=1$, the chain
+rule gives $\Phi^*(\alpha|_\Sigma)=\alpha|_\Sigma+\dd\tau$.
+Thus $\Phi$ preserves $(\dd\alpha)|_\Sigma$,
 an area form since $\Ker(\dd\alpha)=\R X$
 (see also \cite[pp.~766--767]{Contreras}).
 
@@ -136,6 +154,44 @@ $W^u(\Gamma)$ for the sets of points approaching $\Gamma$ in forward
 and backward time, respectively. A transverse homoclinic to $\Gamma$
 is a transverse intersection of these weak stable and unstable
 manifolds outside $\Gamma$.
+
+We shall use the analyticity of the local stable curve for an
+analytic return map and, later, its continuous dependence on
+the return map in $C^1$. For both assertions we center the maps
+at their hyperbolic fixed points and solve for a whole forward orbit
+at once, following \cite[Sections~1--2]{AbbondandoloMajer}.
+Let $E^s\oplus E^u$ be the hyperbolic splitting of the derivative
+$A$ of the original return at zero. Let $c_0$ be the space of null
+sequences $x=(x_j)_{j\ge0}$ in the coordinate plane, with the
+supremum norm. For a nearby return $\Phi$ and $x$ near the
+zero sequence, consider the map into $E^s\times c_0$ defined by
+\[
+ x\longmapsto
+ \bigl(x_0^s,(x_{j+1}-\Phi(x_j))_{j\ge0}\bigr).
+\]
+Uniform continuity of $D\Phi$ on a closed disk makes this map
+$C^1$ jointly in $x$ and in the $C^1$ map $\Phi$ fixing zero.
+At the original return and the zero sequence the derivative in
+$x$ is invertible. Indeed, in solving $x_{j+1}-Ax_j=y_j$ we
+prescribe $x_0^s=a$ and use $x_j^u\to0$ to determine the unstable
+component. The unique solution is
+\[
+ x_j^s=A_s^j a+\sum_{i=0}^{j-1}A_s^{j-1-i}y_i^s,\qquad
+ x_j^u=-\sum_{i=j}^\infty A_u^{j-1-i}y_i^u,
+\]
+where $A_s,A_u$ denote the restrictions of $A$. The powers of
+$A_s$ and $A_u^{-1}$ decay geometrically. Both sums therefore
+tend to zero for $y\in c_0$ and define bounded operators on $c_0$.
+
+Setting the nonlinear map equal to $(a,0)$ selects exactly the
+small forward orbits tending to zero with $x_0^s=a$. By the
+implicit function theorem their initial points trace out the
+local stable curve, which varies continuously in $C^1$ with
+$\Phi$. For a fixed analytic return, uniform convergence of its
+power series on a smaller ball makes the map on sequences analytic.
+The analytic implicit function theorem then yields the analyticity
+of the stable curve.
+For the unstable curve apply the argument to the inverse return.
 
 \begin{proposition}\label{prop:analytic}
 Let $g$ be a real-analytic metric on a closed connected oriented
@@ -160,7 +216,7 @@ The homoclinic orbit brings infinitely many distinct unstable
 arcs across a single local stable curve. To see how this forces
 local constancy, take an analytic transverse section $\Sigma$ at
 $p\in\Gamma$. In analytic coordinates centered at $p$ we may write
-the local stable curve as $y=0$ by Appendix~\ref{sec:analytic-sections}.
+the local stable curve as $y=0$ by the analyticity proved above.
 If the germ of $u|_\Sigma-c$ is nonzero, factor out the highest
 power of $y$ dividing it to obtain
 \[
@@ -176,23 +232,24 @@ identity theorem in one real variable. Thus $u=c$ on an open
 subset of the section and hence in an open flow box.
 
 It remains to propagate constancy beyond the region of analyticity.
-Set $v=u-c$ and $W=S^gM\setminus\supp v$. This nonempty open set
-is flow invariant. We show that it is also invariant under the
-fiber rotations $Q_t=\exp(tV)$. For $\psi\in C_c^\infty(W)$,
+The open set $W=S^gM\setminus\supp(u-c)$ is nonempty and flow
+invariant. We show that it is also invariant under the
+fiber rotations $\exp(tV)$. For $\psi\in C_c^\infty(W)$,
 \[
- f(t)=\langle v,\psi\circ Q_{-t}\rangle
-      =\sum_{k\ge0}a_k e^{ikt},\qquad a_k=\langle v,\psi_{-k}\rangle.
+ f(t)=\langle u-c,\psi\circ \exp(-tV)\rangle
+      =\sum_{k\ge0}a_k e^{ikt},\qquad a_k=\langle u-c,\psi_{-k}\rangle.
 \]
-Indeed, $v$ has no negative modes, and the modes of $\psi$ decay
-rapidly in every smooth norm (Section~\ref{sec:fourier}).
-For small $|t|$ we have $Q_t(\supp\psi)\subset W$, so $f$
-vanishes on an open arc. Finitely many translates of this arc
-cover the circle, hence $\prod_{j=1}^N f(t+t_j)=0$ for suitable
-$t_1,\ldots,t_N$. Absolute convergence lets us multiply the
-series term by term. If $n$ were the least index with $a_n\ne0$,
-the coefficient of degree $Nn$ would be
-$a_n^N e^{in(t_1+\cdots+t_N)}\ne0$.
-Thus $f=0$, and varying $\psi$ gives $Q_tW\subset W$ for every $t$.
+Indeed, $u-c$ has no negative modes, and the modes of $\psi$ decay
+rapidly in every smooth norm (Lemma~\ref{sec:fourier}).
+For small $|t|$ we have $\exp(tV)(\supp\psi)\subset W$, so $f$
+vanishes on an open arc. To use the absence of negative modes,
+observe that a product of translates of $f$ cannot vanish
+identically unless $f$ does. Indeed, if $n$ is the least index
+with $a_n\ne0$, the coefficient of degree $Nn$ in
+$\prod_{j=1}^N f(t+t_j)$ is $a_n^Ne^{in(t_1+\cdots+t_N)}\ne0$
+by absolute convergence. But we can choose finitely many translates
+whose arcs of vanishing cover the circle.
+Thus $f=0$, and varying $\psi$ gives $\exp(tV)W\subset W$ for every $t$.
 
 Any two points of $M$ can be joined by a geodesic. Hence a fiber
 rotation, a flow map and a second rotation carry any unit vector
@@ -200,14 +257,37 @@ to any other. Thus $W=S^gM$ and $u=c$. Since $u_0=0$, we have
 $c=0$ and $\mu=\Real F=\LiouvilleProb{g}$.
 \end{proof}
 
-\subsection{Finding the hyperbolic orbit}\label{sec:density}
-
+\subsection{Finding the hyperbolic orbit}\label{sec:dynamics}
 If $g\in\mathcal C$ admits a sequence of closed geodesics
 equidistributed on $M$, Corollary~\ref{cor:negative} supplies
-a periodic orbit in $\mathcal K_g$. For a generic metric this
-orbit is either hyperbolic or irrationally elliptic
-(Appendix~\ref{sec:dynamics}). In the latter case we need a
-hyperbolic orbit in the same open set. Since $\mathcal K_g$ is flow
+a periodic orbit in $\mathcal K_g$. To apply
+Proposition~\ref{prop:analytic} we need a hyperbolic orbit there.
+
+Following \cite[p.~2]{CO}, we call $g$ \emph{Kupka--Smale} if
+no multiplier of a periodic orbit is a root of unity and all
+intersections of $W^s(\Gamma)$ with $W^u(\Delta)$ are transverse
+for any two hyperbolic periodic orbits $\Gamma,\Delta$. We allow
+$\Gamma=\Delta$.
+
+On a closed surface, possibly nonorientable, a Baire-generic
+smooth metric is Kupka--Smale and every periodic orbit is either
+hyperbolic or irrationally elliptic with nonzero first Birkhoff
+coefficient. This follows from Contreras
+\cite[Theorem~C(i), p.~764]{Contreras} with $k=\infty$.
+His convention on p.~763 includes homoclinic intersections.
+The definition of $\mathcal G_0$ on pp.~769--770 imposes
+transversality and a condition on the $3$-jet of the return map
+for each closed geodesic and all its iterates, using the truncation
+on p.~768. In particular, every iterate has simple multipliers.
+They are reciprocal since the return map preserves area. If either
+were a root of unity, some iterate would have a double eigenvalue
+$1$. Thus every iterate is nondegenerate, and the multipliers are
+either real and off the unit circle or nonreal and on it. At an
+elliptic point the nonsingular twist matrix in \cite[(4)]{Contreras}
+reduces to a nonzero scalar.
+
+If the orbit given by Corollary~\ref{cor:negative} is elliptic,
+we look for a hyperbolic one nearby. Since $\mathcal K_g$ is flow
 invariant, it suffices to find one passing sufficiently close
 to a single point of the elliptic orbit.
 Compare the proof of \cite[Theorem~C, p.~770]{Contreras}.
@@ -292,24 +372,93 @@ also hyperbolic, since a power of its derivative is hyperbolic.
 The entire cycle lies at distance $O(q^{-1/2})$ from the origin.
 \end{proof}
 
+\subsection{Homoclinic intersections and analytic approximation}\label{sec:density}
+Contreras and Oliveira \cite[Theorem~A]{CO} proved that for a
+smooth Kupka--Smale metric on a closed oriented surface every
+hyperbolic periodic orbit $\Gamma$ has a homoclinic point outside
+$\Gamma$.
+The intersection is transverse by the Kupka--Smale condition.
+
+When $M$ is nonorientable, we apply this result on the orientation
+double cover. Indeed, the lift of a Kupka--Smale metric is again
+Kupka--Smale. Let $\Phi$ be the return map on a transverse disk
+at a marked point of a prime orbit of period $T$.
+If the time-$T$ map fixes both lifts of the point, we obtain
+two prime orbits of period $T$. If it exchanges them, we obtain
+one prime orbit of period $2T$. Projection thus conjugates the lifted return
+to $\Phi$ or $\Phi^2$, respectively. Every periodic orbit upstairs
+arises this way. Squaring the multipliers preserves the exclusion
+of roots of unity and the distinction between hyperbolic and
+elliptic orbits.
+
+A hyperbolic return and its square have the same local stable and
+unstable germs. Indeed, in either time direction, convergence of
+the even iterates to the fixed point implies convergence of the odd
+ones as well. Transporting these germs by the flow, we see that the
+covering identifies the tangent planes of the corresponding global
+weak manifolds. Transversality therefore lifts. For two distinct
+lifts of the same orbit we use transversality downstairs with
+$\Gamma=\Delta$.
+
+To apply Proposition~\ref{prop:analytic}, we must retain a hyperbolic
+orbit and its transverse homoclinic intersection while approximating
+the metric by analytic ones. Under the radial identification the geodesic
+vector field depends continuously in $C^1$ on the metric in $C^2$,
+also after pullback to the fixed orientation cover. By continuous
+dependence of the flow and transversality to a fixed disk at the
+marked point, the return maps vary continuously in $C^1$.
+The hyperbolic fixed point continues by the implicit function
+theorem.
+By the argument preceding Proposition~\ref{prop:analytic}, the
+local stable and unstable curves vary continuously in $C^1$.
+
+Take a transverse disk through the homoclinic point whose closure
+misses the periodic orbit. Sufficiently far along each tail the
+homoclinic trajectory meets the corresponding local curve. Flow
+short arcs of these curves back to the disk for finite times.
+Transversality to the disk determines the hitting times, so the two
+arcs in the disk vary continuously in $C^1$. In local coordinates
+on the disk let $a(s)$ and $b(t)$ parametrize the two arcs.
+At the crossing the derivative of $(s,t)\mapsto a(s)-b(t)$ is
+invertible. The implicit function theorem thus gives a transverse
+crossing for all nearby metrics. Since the closed disk remains
+disjoint from the continued periodic orbit, the crossing gives
+a homoclinic point outside that orbit.
+
+It remains to approximate $g$ on $M$ itself.
+By Whitney \cite[Section~8, Theorem~1, p.~654]{Whitney}, choose a compatible
+real-analytic structure and analytic embedding
+$\iota:M\hookrightarrow\R^N$. Let $P_x$ project orthogonally onto
+the embedded tangent plane. Since
+$v=\sum_j\dd\iota_j(v)P_xe_j$ for tangent vectors, we have
+\[
+ g=\sum_{j,k}g(P_xe_j,P_xe_k)\,\dd\iota_j\otimes\dd\iota_k .
+\]
+Extend the scalar coefficients symmetrically to smooth compactly
+supported functions on $\R^N$ using a tubular neighborhood.
+Convolving with Gaussians of variance tending to zero yields
+analytic functions converging in every finite $C^r$ norm, since
+differentiation commutes with convolution. Restricting to $M$ in
+the formula above, we obtain analytic symmetric tensors converging
+smoothly to $g$, positive definite for small variance by compactness.
+Their pullbacks to the orientation cover are analytic in the
+lifted atlas.
+
 \begin{proposition}\label{prop:density}
 The set $\{g\in\mathcal C:\mathcal P_g=\{\LiouvilleProb{g}\}\}$
 is dense in $\mathcal C$.
 \end{proposition}
 \begin{proof}
-We shall first find the hyperbolic orbit and the transverse
-intersection for a smooth metric, passing to the orientation
-cover if necessary. Both persist under analytic approximation.
-
 Let $\mathcal U$ be a nonempty relatively open subset of $\mathcal C$.
-By Lemma~\ref{lem:conjugate-sign}, $\mathcal U$ is open in the Baire
-space $\Met^\infty(M)$. By Theorems~\ref{thm:generic-dynamics}
-and~\ref{thm:base-equidistribution}, we can choose $g_0\in\mathcal U$
+By Lemma~\ref{lem:conjugate-open}, $\mathcal U$ is open in the Baire
+space $\Met^\infty(M)$. By the genericity result of Contreras in Section~\ref{sec:dynamics}
+and the equidistribution result recalled in Remark~\ref{rem:equidistribution},
+we can choose $g_0\in\mathcal U$
 with the stated generic dynamical properties and a sequence of
 closed geodesics equidistributed on $M$.
 By Corollary~\ref{cor:negative} we can mark a periodic vector
 $z\in\mathcal K_{g_0}$. Fix $s<T$ with $B_{z,s}(T)<0$ as in
-Lemma~\ref{lem:conjugate-sign}. The same inequality holds for nearby
+\eqref{eq:conjugate-sign}. The same inequality holds for nearby
 initial vectors and metrics, even if $[s,T]$ spans several periods.
 
 If the orbit is elliptic, consider the return near the prime
@@ -319,7 +468,7 @@ of this map, the derivative of any iterate fixing the point
 represents the linearized flow modulo the flow direction after
 the sum of the corresponding return times. This sum is a positive
 multiple of the prime period of the resulting flow orbit. Thus
-nondegeneracy of all iterates (Appendix~\ref{sec:dynamics})
+nondegeneracy of all iterates
 allows us to apply Lemma~\ref{lem:hyperbolic-cycles}. Choose a
 hyperbolic cycle so close to $z$ that moving the mark to it
 preserves the strict inequality. The corresponding flow orbit
@@ -330,28 +479,26 @@ Let $p:\widehat M\to M$ be the orientation double cover if $M$ is
 nonorientable and the identity otherwise. Lift the marked orbit
 to the unit tangent bundle of $\widehat M$. The normal Jacobi
 equation is unchanged, and
-$p^*g_0$ is Kupka--Smale (Lemma~\ref{lem:lifted-kupka-smale}).
-Theorem~\ref{thm:homoclinic} supplies a homoclinic point outside
-the lifted orbit, and the Kupka--Smale condition makes the
-intersection transverse.
+$p^*g_0$ is Kupka--Smale. By the theorem of Contreras--Oliveira
+recalled above, the lifted hyperbolic orbit has a transverse
+homoclinic intersection.
 
-By Appendix~\ref{sec:analytic-sections}, the hyperbolic orbit and
-its transverse homoclinic intersection persist for $p^*g$ whenever
+Both the orbit and the intersection persist for $p^*g$ whenever
 $g$ is sufficiently $C^2$-close to $g_0$. At the continued mark
 $\widehat z_g$ we still have $B_{\widehat z_g,s}(T)<0$ for the
-same $s,T$, so the entire orbit lies in $\mathcal K_{p^*g}$ by
-Lemma~\ref{lem:conjugate-sign}. Choose such a real-analytic
-$g\in\mathcal U$ by smooth approximation on $M$
-(Appendix~\ref{sec:analytic-sections}). By
-Proposition~\ref{prop:analytic} the admissible measure for $p^*g$
-is unique. In the double cover case uniqueness descends to $g$
-by Lemma~\ref{lem:orientation-lift}.
+same $s,T$. By \eqref{eq:conjugate-sign} and flow invariance,
+the entire orbit lies in $\mathcal K_{p^*g}$. Choose such a real-analytic
+$g\in\mathcal U$ by smooth approximation on $M$. By
+Proposition~\ref{prop:analytic}, $\mathcal P_{p^*g}=\{\LiouvilleProb{p^*g}\}$.
+In the double cover case uniqueness descends to $g$ by
+Lemma~\ref{lem:orientation-lift}.
 \end{proof}
 
+\begin{samepage}
 \begin{proof}[Proof of Theorem~\ref{thm:rigidity}]
 It remains to show that uniqueness is a $G_\delta$ condition.
-Use the radial identification and the weak metric $d_w$ of
-Section~\ref{sec:measures}. For each $n\ge1$ the set
+We use the radial identification and the metric $d_w$ from
+Section~\ref{sec:preliminaries}. For each $n\ge1$ the set
 \[
  B_n=\left\{g\in\mathcal C:
     d_w(\mu,\LiouvilleProb{g})\ge 1/n
@@ -362,5 +509,7 @@ the closed graph property and weak continuity of $\LiouvilleProb{g}$
 (Lemma~\ref{lem:closed-graph}). Thus the uniqueness set
 $\bigcap_{n\ge1}(\mathcal C\setminus B_n)$ is a $G_\delta$,
 dense by Proposition~\ref{prop:density}. The equidistribution
-assertion follows from Lemma~\ref{lem:upgrade}.
+assertion follows from the observation at the end of
+Section~\ref{sec:preliminaries}.
 \end{proof}
+\end{samepage}

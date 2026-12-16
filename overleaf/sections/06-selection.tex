@@ -1,13 +1,10 @@
 \section{Selection of closed geodesics}\label{sec:selection}
 
-When $\chi(M)<0$, the first step towards
-Theorem~\ref{thm:individual} is to approximate $C_g$ by weighted
-classes. By Proposition~\ref{prop:angular},
-it remains to make the projections of the weighted orbital
-measures converge to area on $M$. To test the projection
-against $f$, we differentiate the marked length for
-$e^{2sf}g$ at $s=0$. Varying the metric will allow us to match
-finitely many integrals to arbitrary accuracy.
+For $\chi(M)<0$, once the weighted classes approximate $C_g$,
+Proposition~\ref{prop:angular} reduces our task to making the
+projected measures converge to area. To test against $f$ we
+differentiate marked lengths for $e^{2sf}g$. We shall vary the
+metric to match finitely many integrals at once.
 
 \subsection{Minimizers in a fixed class}
 We begin on an arbitrary closed surface. As in
@@ -64,17 +61,17 @@ Every point would then lie on a closed geodesic in this class,
 contrary to Lemma~\ref{lem:unique-minimizer}.
 
 For $h\in\mathcal O$, a nontrivial class $c$ and smooth $f$,
-put $h_s=e^{2sf}h$, $\gamma_s=\gamma_c(h_s)$ and
-$L(s)=\Len{h_s}(c)$ for small $s$. To differentiate $L$ we need
-only continuity of the orbital measure. Indeed, testing $\gamma_0$
-in the metric $h_s$ and $\gamma_s$ in $h$, we obtain
+let $h_s=e^{2sf}h$ for small $s$. We can differentiate
+$\Len{h_s}(c)$ without differentiating $\gamma_c(h_s)$.
+Using $\gamma_c(h)$ as a competitor in $h_s$ and $\gamma_c(h_s)$
+as a competitor in $h$ gives
 \[
- \int_{\gamma_s}(1-e^{-sf})\,\dd s_{h_s}
- \le L(s)-L(0)\le
- \int_{\gamma_0}(e^{sf}-1)\,\dd s_h .
+ \int_{\gamma_c(h_s)}(1-e^{-sf})\,\dd s_{h_s}
+ \le \Len{h_s}(c)-\Len{h}(c)\le
+ \int_{\gamma_c(h)}(e^{sf}-1)\,\dd s_h .
 \]
 Divide by $s$, reversing the inequalities for $s<0$. Both outer
-terms tend to $\int_{\gamma_0} f\,\dd s_h$ by uniform Taylor
+terms tend to $\int_{\gamma_c(h)} f\,\dd s_h$ by uniform Taylor
 expansion and Lemma~\ref{lem:unique-minimizer}. For the family
 $g_t=e^{2t\cdot f}g$, where $f=(f_1,\ldots,f_m)$ and
 $t\cdot f=\sum_i t_i f_i$, we apply this argument in each
@@ -97,7 +94,7 @@ closed $h_j$-geodesics $\gamma_j$ with
 \[
  h_j\longrightarrow g\ \text{smoothly},\qquad
  (\rho_{h_j}^{-1})_*
- \left(\frac{\orbmeas{\gamma_j}}{\ell_{h_j}(\gamma_j)}\right)
+ \left(\frac{\orbmeas{\gamma_j}}{\Len{h_j}(\gamma_j)}\right)
  \rightharpoonup(\rho_g^{-1})_*\LiouvilleProb{g}.
 \]
 \end{proposition}
@@ -110,17 +107,22 @@ $g_t\in\mathcal O$ on a neighborhood of $B$. For each fixed
 $t\in B$, by \eqref{eq:length-current}, continuity of intersection
 and \eqref{eq:conformal-bound},
 \[
- F_n(t)\coloneqq w_n\Len{g_t}(c_n)\longrightarrow
+ w_n\Len{g_t}(c_n)\longrightarrow
  \Len{g_t}(C_g)\le\int_M e^{t\cdot f}\,\dd\Ar{g},
 \]
 with equality in the bound at zero.
 
-By \eqref{eq:length-variation}, we seek to approximate the
-derivatives of the upper bound at zero by those of $F_n$.
-Pointwise convergence alone gives no control of the derivatives
-at zero, but we can vary the point of evaluation. Let $t_n$ maximize
+Let us first see what we would gain by differentiating at zero.
+By \eqref{eq:length-variation}, the $t_i$-derivatives of the first
+and last terms are precisely the quantities we want to compare,
+$w_n\int_{\gamma_{c_n}(g)} f_i\,\dd s_g$ and
+$\int_M f_i\,\dd\Ar{g}$. Even uniform convergence would give no
+control of the derivatives at zero. Here, however, we are free to
+perturb $g$. We can therefore make the comparison at points
+$t_n\to0$, provided we use the same $t_n$ for all $m$ functions.
+Let $t_n$ maximize
 \[
- Q_n(t)=F_n(t)-\int_M e^{t\cdot f}\,\dd\Ar{g}-|t|^2
+ Q_n(t)=w_n\Len{g_t}(c_n)-\int_M e^{t\cdot f}\,\dd\Ar{g}-|t|^2
 \]
 on $B$. The quadratic term makes zero the unique maximizer of
 the limiting function.
@@ -129,9 +131,9 @@ To see that $t_n\to0$, pass to any subsequence along which
 $t_n\to a$. Comparing lengths in $g_{t_n}$ and $g_a$ and taking
 infima over $c_n$, we obtain
 \[
- |\log F_n(t_n)-\log F_n(a)|\le\|(t_n-a)\cdot f\|_\infty .
+ \left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|\le\|(t_n-a)\cdot f\|_\infty .
 \]
-Hence $F_n(t_n)\to\Len{g_a}(C_g)$ along this subsequence.
+Hence $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(C_g)$ along this subsequence.
 Since $Q_n(t_n)\ge Q_n(0)\to0$, we have $0\le-|a|^2$.
 Thus $t_n\to0$, and for large $n$ the maximum lies in the
 interior of $B$. Setting $\partial_{t_i}Q_n(t_n)=0$ and using
@@ -189,4 +191,53 @@ symmetrized probability. This probability is singular with respect
 to $\LiouvilleProb{g}$, so no image can recur infinitely often.
 Pass to a subsequence with pairwise distinct images and take
 primitive representatives. This preserves \eqref{eq:individual}.
+\end{proof}
+
+\subsection{Proofs of Theorems~\ref{thm:main} and~\ref{cor:closing-lemma}}
+\label{sec:reduction-main}\label{sec:reduction-closing}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+On $\mathcal C$ intersect the residual set of Theorem~\ref{thm:rigidity}
+with the one given by the equidistribution result recalled in
+Remark~\ref{rem:equidistribution}. For each such metric, choose a
+sequence of closed geodesics equidistributed on $M$.
+Theorem~\ref{thm:rigidity} gives $\mu_N\rightharpoonup\LiouvilleProb{g}$.
+
+On the residual subset of $\mathcal O$ in
+Theorem~\ref{thm:individual} the individual orbital probabilities
+already converge to $\LiouvilleProb{g}$. The lengths are bounded
+below by the injectivity radius of the fixed metric. Hence their
+sum diverges and every fixed initial segment has vanishing weight
+in \eqref{eq:averages}. For any continuous test the remaining
+integrals are uniformly close to the Liouville integral once the
+initial segment is sufficiently long.
+
+By Lemma~\ref{lem:conjugate-open}, $\mathcal C\cup\mathcal O$
+is open and dense. A relatively
+meagre subset of either open set is meagre in $\Met^\infty(M)$.
+Thus the two residual sets together form a residual subset of
+$\Met^\infty(M)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{cor:closing-lemma}]
+Given $g$ and $z=(x,v)\in S^gM$, take $h_j\to g$ smoothly from
+the residual set in Theorem~\ref{thm:main}. Full support of
+$\LiouvilleProb{h_j}$ and \eqref{eqn:equidistribution} give density
+of periodic vectors for $h_j$. By radial identification choose
+periodic $z_j=(x_j,v_j)\in S^{h_j}M$ of period $T_j>0$ with $z_j\to z$.
+
+We now move $x$ to $x_j$ and prescribe the derivative at $x$ to
+send $v$ to $v_j$. Compare the observation preceding Corollary~4
+in \cite[p.~363]{Rifford}.
+In coordinates about $x$ choose a compactly supported cutoff $\chi$
+equal to one near $x$ and a linear functional $\beta$ with $\beta(v)=1$.
+Set
+\[
+ F_j(y)=y+\chi(y)\bigl(x_j-x+\beta(y-x)(v_j-v)\bigr)
+\]
+in the chart, extending by the identity. These maps tend smoothly
+to the identity and hence are diffeomorphisms for large $j$, with
+$TF_j(z)=z_j$. Thus $g_j=F_j^*h_j\to g$ smoothly. The isometry
+$F_j$ makes $z$ a $g_j$-unit vector and conjugates the flows with
+the same time parameter, so $\geoflow{g_j}{T_j}z=z$.
 \end{proof}

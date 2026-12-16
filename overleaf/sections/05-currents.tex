@@ -141,19 +141,22 @@ width about a single hyperbolic ray. Up to $g$-radius $T$ the tube
 is truncated at hyperbolic distance $O(T+1)$, so the sector has
 $g$-area $O(T+1)$ by metric comparison.
 
-The Jacobi equation forces faster area growth in every open
-sector. Along each ray the polar area density $B$ is the normal
-Jacobi solution with $B(0)=0$, $B'(0)=1$. Let $D$ be the solution
-with $D(-1)=0$, $D'(-1)=1$. Both are positive for $t>0$.
-By the Wronskian identity $(D/B)'=-D(0)/B^2$ and H\"older's
-inequality,
+In fact the area of every open sector grows faster than linearly.
+Along each ray let $z\in S^gM$ be the projection of its initial
+vector. The polar area density is $B_{z,0}$ from \eqref{eq:jacobi},
+and both $B_{z,0}$ and $B_{z,-1}$ are positive for $t>0$.
+
+Integrating the Wronskian identity
+$(B_{z,-1}/B_{z,0})'=-B_{z,-1}(0)/B_{z,0}^2$
+and applying H\"older's inequality, we obtain
 \[
-    \int_1^T B^{-2}\,\dd t\leq\frac{D(1)}{D(0)B(1)},\qquad
-    (T-1)^3\leq\left(\int_1^T B\,\dd t\right)^2
-                   \int_1^T B^{-2}\,\dd t
+    \int_1^T B_{z,0}^{-2}\,\dd t\leq
+    \frac{B_{z,-1}(1)}{B_{z,-1}(0)B_{z,0}(1)},\qquad
+    (T-1)^3\leq\left(\int_1^T B_{z,0}\,\dd t\right)^2
+                   \int_1^T B_{z,0}^{-2}\,\dd t
 \]
 for $T>1$. The first bound is uniform by compactness of the
-circle of directions at $x$. Thus $\int_1^T B\,\dd t\ge
+circle of directions at $x$. Thus $\int_1^T B_{z,0}\,\dd t\ge
 c(T-1)^{3/2}$ uniformly in the direction. Integrating over the
 sector contradicts the linear area bound.
 
@@ -250,15 +253,18 @@ where the second limit uses radial identification.
 Then $\nu=\Liouville{g}/(2\pi)$.
 \end{proposition}
 \begin{proof}
-Fix $s>0$ less than a third of a common lower bound for the
-injectivity radii of $g$ and the $h_n$. Let $E_{h,s}$ consist of
-the ordered pairs of initial vectors whose forward $h$-geodesic
-segments on $[0,s]$ meet, including tangencies and endpoints.
-These segments are embedded and have at most one transverse
-crossing, by uniqueness of short minimizing arcs.
+If we choose two starting points independently and uniformly
+in the parameter circle of $\gamma_n$, how often do the two
+segments of length $s$ starting there meet? Take $s>0$ less than a third of a common lower
+bound for the injectivity radii of $g$ and the $h_n$. Write
+$E_{h,s}$ for the ordered pairs of initial vectors whose forward
+$h$-geodesic segments on $[0,s]$ meet, including tangencies and
+endpoints. By uniqueness of short minimizing arcs, the segments
+are embedded and cross transversely at most once.
 
-Write $T=\ell_{h_n}(\gamma_n)$ and choose a lift $\widetilde\gamma_n$
-with $\widetilde\gamma_n(u+T)=\delta\widetilde\gamma_n(u)$.
+Choose a lift $\widetilde\gamma_n$ and let $\delta$ be the deck
+transformation satisfying
+$\widetilde\gamma_n(u+\Len{h_n}(\gamma_n))=\delta\widetilde\gamma_n(u)$.
 Let $\Gamma$ be the deck group. Label the translates by
 $\Gamma/\langle\delta\rangle$. Each ideal axis occurs with the
 multiplicity of $c_n$, the index of $\langle\delta\rangle$ in
@@ -269,16 +275,16 @@ labels modulo the diagonal action of $\Gamma$.
 Fix an orientation for each segment. Each linked pair forces a
 transverse crossing. The starting parameters that place the
 crossing inside both segments form an open rectangle of area
-$s^2$ in $(\R/T\mathbb Z)^2$.
+$s^2$ in $(\R/\Len{h_n}(\gamma_n)\mathbb Z)^2$.
 
 These rectangles are disjoint even when $\gamma_n$ is an iterate.
 Indeed, the starting parameters fix the two embedded segments.
 Their unique crossing determines the elapsed times and hence the
-parameters $u,v$ modulo the full period $T$. For fixed representatives
+parameters $u,v$ modulo the full period $\Len{h_n}(\gamma_n)$. For fixed representatives
 of $u,v$ and a lift $\widetilde x$ of the crossing,
 there are unique $a,b\in\Gamma$ with
 $a\widetilde\gamma_n(u)=\widetilde x=b\widetilde\gamma_n(v)$.
-Adding $T$ to either parameter multiplies the corresponding element
+Adding a full period to either parameter multiplies the corresponding element
 on the right by $\delta^{-1}$. Changing $\widetilde x$ multiplies
 both on the left by the same deck transformation. This recovers
 the ordered pair of labels modulo $\Gamma$. Averaging over the four
@@ -286,28 +292,30 @@ choices of orientations, each of weight $1/4$, we find
 \[
     s^2w_n^2 i(c_n,c_n)\leq(\nu_n\otimes\nu_n)(E_{h_n,s}).
 \]
-We first let $n\to\infty$ with $s$ fixed. Including tangencies and
-endpoints makes the meeting condition closed jointly in the metric
-and the radially identified vectors, by continuous dependence and
-compactness of $[0,s]^2$. The closed-set bound for
+Keep $s$ fixed and let $n\to\infty$. By continuous dependence
+and compactness of $[0,s]^2$, the meeting condition is closed
+jointly in the metric and the radially identified vectors.
+The closed-set bound for
 $\delta_{h_n}\otimes\nu_n\otimes\nu_n$, continuity of intersection
 and \eqref{eq:crofton} now imply
 \begin{equation}\label{eq:short-crossing}
     \frac2\pi\Ar{g}\leq s^{-2}(\nu\otimes\nu)(E_{g,s}).
 \end{equation}
 
-To obtain the complementary upper bound, fix the first segment
-and ask where the second can start. We keep the limiting measure
-$\dd\nu=\dd\Ar{g}(x)\,\dd\mu_x(v)$ fixed and let $s$ tend to zero.
+Now fix $\dd\nu=\dd\Ar{g}(x)\,\dd\mu_x(v)$ and let $s\downarrow0$.
 Here $\mu_x$ is a probability on $S_x^gM$ for almost every $x$.
-A meeting requires $d_g(x,y)\leq 2s$, so we write
-$y=\exp_x(s\zeta)$ and transport the second vector back to
-$w\in S_x^gM$ along the short radial segment.
+In the plane, a segment of length $s$ in direction $w$ meets
+$[0,s]v$ precisely when it starts in $[0,s]v-[0,s]w$.
+To use this observation on $M$ we must account for the variation
+of $\mu_x$ with $x$.
 
+A meeting requires $d_g(x,y)\leq2s$. Write $y=\exp_x(s\zeta)$
+and transport the second vector back to $w\in S_x^gM$ along
+the short radial segment.
 For almost every $x$, the image of $s^{-2}\dd\nu(y,\cdot)$ over
 this ball under the map to $(\zeta,w)$ converges weakly on
 $\overline B_2(0)\times S_x^gM$ to $\dd\zeta\,\dd\mu_x(w)$.
-The conditional measures need only be measurable. In a local
+In a local
 orthonormal frame take $x$ to be a common Lebesgue point of
 $F_a(y)=\int a\,\dd\mu_y$ for a countable dense family of continuous
 angular tests. Parallel transport changes angles by $O(s)$ in this

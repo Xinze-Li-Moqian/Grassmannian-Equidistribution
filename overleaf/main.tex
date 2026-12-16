@@ -24,12 +24,13 @@
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{corollary}[theorem]{Corollary}
 \theoremstyle{definition}
-\newtheorem{definition}{Definition}[section]
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{notation}[theorem]{Notation}
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 \numberwithin{equation}{section}
 
-\setcounter{tocdepth}{3}
+\setcounter{tocdepth}{1}
 \hypersetup{bookmarksdepth=3}
 \makeatletter
 \def\subsection{\@startsection{subsection}{2}%
@@ -48,24 +49,37 @@
 \begin{document}
 
 \begin{abstract}
-On a closed connected Riemannian surface, an arbitrarily small
-$C^\infty$ perturbation of the metric can make any prescribed unit
-tangent vector periodic. We deduce this closing lemma from an
-equidistribution theorem. For a Baire-generic smooth metric, we
-find a sequence of closed geodesics whose symmetrized tangent
-lifts, averaged in proportion to their lengths, equidistribute
-with respect to Liouville measure. For a generic metric admitting
-conjugate points, every sequence equidistributed on the surface
-has this property. The proof uses a support theorem valid for
-every metric. If a probability measure on the unit tangent bundle
-is invariant under the geodesic flow and velocity reversal and
-projects to normalized area, its support contains the tangent lift
-of every geodesic with conjugate points. In the interior of the
-set of metrics without conjugate points, we prove equidistribution
-along individual closed geodesics for a generic metric.
+We show that, given a closed connected smooth surface $M$
+(possibly nonorientable), for a Baire-generic set of smooth
+Riemannian metrics $g$ on $M$, there exists a sequence of
+closed geodesics whose symmetrized orbital measures, after
+summation and normalization by the total length, converge
+weakly to the normalized Liouville measure on $S^gM$.
+As a consequence, we obtain a $C^\infty$ closing lemma
+for geodesic flows on surfaces.
+
+In fact, for a generic metric admitting conjugate points,
+the above convergence holds for every sequence of closed
+geodesics equidistributed on $M$. The proof relies on a
+support theorem valid for every Riemannian metric. Namely,
+the support of any probability measure on $S^gM$ invariant
+under the geodesic flow and velocity reversal and projecting
+to the normalized area measure contains every unit tangent
+vector whose geodesic has conjugate points.
+
+For a generic metric in the interior of the set of metrics
+without conjugate points, we obtain equidistribution along
+individual closed geodesics.
 \end{abstract}
 
 \maketitle
+
+\begingroup
+\hypersetup{linkcolor=black}
+\small
+\tableofcontents
+\unskip
+\endgroup
 
 \input{sections/01-introduction}
 \input{sections/02-preliminaries}
@@ -74,9 +88,6 @@ along individual closed geodesics for a generic metric.
 \input{sections/05-currents}
 \input{sections/06-selection}
 \input{sections/07-consequences}
-
-\appendix
-\input{appendices/A-dynamics}
 
 \input{references}
 \end{document}
