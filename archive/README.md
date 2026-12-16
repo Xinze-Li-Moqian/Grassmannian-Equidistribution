@@ -18,6 +18,9 @@ The [Yangyang folder](handwritten_paper_Yangyang/) also preserves a separately l
 - [Proof audit](audit/), [claim ledger](audit/CLAIM_LEDGER.md) and [literature checks](audit/DEPENDENCIES.md)
 - [Lean dependency map](lean/DEPENDENCIES.md), [open inputs](lean/OBLIGATIONS.md), [migration](lean/MIGRATION.md) and [verification](lean/VERIFICATION.md)
 - [Previous exports](exports/)
+- [Overleaf backups](overleaf/backups/), [editorial reports](overleaf/editorial-reports/) and [figure previews](overleaf/figures/)
+
+The optional `archive/local/` directory holds private working copies of reviews, notes and manuscript backups. Git ignores this directory. Keep a separate backup of any work stored there.
 
 ## Historical reading materials
 

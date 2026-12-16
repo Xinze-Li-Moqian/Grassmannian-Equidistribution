@@ -1,6 +1,6 @@
 # 全文记号迁移报告
 
-2026-12-14 · 作者审阅稿 · [正文 PDF](../../main.pdf) · [完整上传包](../../overleaf-source.zip) · [数学等价性审计](MATHEMATICAL_EQUIVALENCE_AUDIT.md)
+2026-12-14 · 作者审阅稿 · [正文 PDF](../../../overleaf/main.pdf) · [完整上传包](../../../overleaf/overleaf-source.zip) · [数学等价性审计](MATHEMATICAL_EQUIVALENCE_AUDIT.md)
 
 ## 阅读路径
 
@@ -45,7 +45,7 @@
 
 ## 交付与复现
 
-[源码入口](../../main.tex) · [图 1 源码](../../figures/equidistribution.tex) · [图 1 矢量预览](../../figure-1.pdf) · [PNG 预览](../../figure-1.png) · [修订前备份](../backups/before-dynamics-revision.zip)
+[源码入口](../../../overleaf/main.tex) · [图 1 源码](../../../overleaf/figures/equidistribution.tex) · [图 1 矢量预览](../figures/figure-1.pdf) · [PNG 预览](../figures/figure-1.png) · [修订前备份](../backups/before-dynamics-revision.zip)
 
 上传包根目录直接含 main.tex，另有宏、参考文献、7 节、5 个附录和 TikZ 图，共 16 个 TeX 文件。解压至空目录，以 pdfLaTeX 运行以下命令。
 

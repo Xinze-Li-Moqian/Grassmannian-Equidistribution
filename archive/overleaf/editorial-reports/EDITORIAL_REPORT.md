@@ -1,6 +1,6 @@
 # Overleaf 重排与核验记录
 
-2026-12-13 · 作者审阅稿。以重排前的 Overleaf 为准。正文和上传包均不含本报告。原版见 [before-restructuring.zip](../backups/before-dynamics-revision.zip)，在空目录解压即可恢复。当前[源码包](../../overleaf-source.zip)以 main.tex 为入口。
+2026-12-13 · 作者审阅稿。以重排前的 Overleaf 为准。正文和上传包均不含本报告。原版见 [before-restructuring.zip](../backups/before-dynamics-revision.zip)，在空目录解压即可恢复。当前[源码包](../../../overleaf/overleaf-source.zip)以 main.tex 为入口。
 
 ## 阅读顺序和逻辑依赖
 
@@ -22,7 +22,7 @@
 
 ## 编号与形式化索引
 
-编号取自两次编译的 aux。表中短名沿用 [PHASE3](../../../formalization/PHASE3.md) 及 [声明索引](../../../formalization/declarations.tsv)，必要时参考 [进度说明](../../../formalization/PROGRESS_REPORT.md) 和对应源码。保留旧 Lean 路径与名称。外部短名见 [ExternalInputs](../../../formalization/ExternalInputs/)。列出声明只表示对应关系，归约、局部步骤及带外部前提的结论均不代表无条件证明。未运行 Lean 或更改索引。
+编号取自两次编译的 aux。表中短名沿用 [PHASE3](https://github.com/Xinze-Li-Moqian/Grassmannian-Equidistribution/blob/82557b03d6685e1a473699982888a072f090c7a2/formalization/PHASE3.md) 及 [声明索引](https://github.com/Xinze-Li-Moqian/Grassmannian-Equidistribution/blob/82557b03d6685e1a473699982888a072f090c7a2/formalization/declarations.tsv)，必要时参考 [进度说明](https://github.com/Xinze-Li-Moqian/Grassmannian-Equidistribution/blob/82557b03d6685e1a473699982888a072f090c7a2/formalization/PROGRESS_REPORT.md) 和对应源码。保留旧 Lean 路径与名称。外部短名见 [ExternalInputs](https://github.com/Xinze-Li-Moqian/Grassmannian-Equidistribution/tree/82557b03d6685e1a473699982888a072f090c7a2/formalization/ExternalInputs)。列出声明只表示对应关系，归约、局部步骤及带外部前提的结论均不代表无条件证明。未运行 Lean 或更改索引。
 
 | 旧 | 新 | 标签 | 性质与已有声明或缺口 |
 | --- | --- | --- | --- |

@@ -1,6 +1,19 @@
 /.worktrees/
 __pycache__/
 .DS_Store
+
+# Local drafts, reviews and personal notes
+/archive/local/
+
+# LaTeX build files for the current manuscript
+/overleaf/main.aux
+/overleaf/main.fdb_latexmk
+/overleaf/main.fls
+/overleaf/main.log
+/overleaf/main.out
+/overleaf/main.synctex.gz
+/overleaf/main.toc
+
 /archive/handwritten_paper_Yangyang/*.fdb_latexmk
 /archive/handwritten_paper_Yangyang/*.aux
 /archive/handwritten_paper_Yangyang/*.fls
