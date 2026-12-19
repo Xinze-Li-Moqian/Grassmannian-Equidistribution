@@ -8,24 +8,28 @@ important here to count actual crossings, including those that
 might disappear under a homotopy.
 
 \subsection{Short arcs}
+\begin{definition}[Crossing rate]\label{def:crossing}
 Choose $s>0$ with $10s<\inj(M,g)$, decreasing $s$ below if
-necessary. Let $E_s^\times$ be the set of ordered pairs $(z,z')$
+necessary. Let $\CrossPairs s$ be the set of ordered pairs $(z,z')$
 for which $\pi\varphi_u z$ and $\pi\varphi_v z'$ meet
 transversely with $0<u,v<s$. There is at most one such pair of
 times, by uniqueness of short minimizing segments. Denote the
 angle there by $\vartheta\in(0,\pi)$. For invariant finite real
 signed measures $\rho,\sigma$ define
 \[
- I_b(\rho,\sigma)=s^{-2}\int_{E_s^\times} b(\vartheta)
+ I_b(\rho,\sigma)=s^{-2}\int_{\CrossPairs s} b(\vartheta)
                   \,\dd(\rho\otimes\sigma),\qquad I=I_1,
 \]
-where $b$ is a bounded Borel function on $[0,\pi]$. If
+where $b$ is a bounded Borel function on $[0,\pi]$.
+\end{definition}
+If
 $b(\pi-\vartheta)=b(\vartheta)$, either measure can be symmetrized
 without changing this integral, by reversing the arc from its
 other endpoint and using invariance.
 
-The mean counting measure of transverse parameter pairs on
-$\R^2$, with weight $b$, is translation invariant. Indeed one
+To see why Definition~\ref{def:crossing} is independent of $s$,
+consider the mean counting measure of transverse parameter pairs on
+$\R^2$, with weight $b$. It is translation invariant since one
 may translate the two initial vectors independently. This measure
 is locally finite by the short-arc bound and measurable by
 the implicit function theorem in small rectangles. It is
@@ -37,7 +41,8 @@ argument applied to total variations.
 For closed geodesics $\gamma,\beta$ let $D(\gamma,\beta)$ count
 the ordered transverse parameter pairs on the two period circles.
 Each such pair accounts for a rectangle of initial times of
-area $s^2$, and the rectangles have disjoint interiors. Thus
+area $s^2$ (Figure~\ref{fig:crossings}), and the rectangles have
+disjoint interiors. Thus
 \begin{equation}\label{eq:actual}
    I(\symorb\gamma,\symorb\beta)
    =\frac{D(\gamma,\beta)}{\Len g(\gamma)\Len g(\beta)} .
@@ -57,13 +62,15 @@ Jacobian in the local calculation below.}
 \end{figure}
 
 \subsection{An intersection identity}
-Use the unnormalized base area for the following coefficients.
+We now express the angular coefficients of a finite measure
+$\sigma$ relative to unnormalized base area. This convention
+introduces a factor $1/\Ar g$ for $\LiouvilleProb g$.
 In an orthonormal frame put
 \[
        a_j\,\areaform{g}=\pi\push(e^{-ij\theta}\sigma).
 \]
-Initially the right side is a measure. Its modulus, when expressed
-as the modulus of a density, is independent of the frame.
+Initially $a_j$ is a distribution. Whenever it is a density,
+its modulus is independent of the frame.
 
 \begin{theorem}[Crossing energy]\label{thm:energy}
 Let $\sigma$ be a finite real invariant signed measure and suppose
@@ -87,7 +94,7 @@ Symmetrize $\sigma$. In each oriented chart its coefficients
 satisfy the same transport equations as in
 Section~\ref{sec:rigidity}, since the reference measure here is
 $\areaform{g}\,\dd\theta/(2\pi)$. Starting with $a_0\in L^2$,
-$\eta_-\sigma_{2k}=-\eta_+\sigma_{2k-2}$ gives $a_{2k}\in L^2_{\rm loc}$
+$\ShiftDown\sigma_{2k}=-\ShiftUp\sigma_{2k-2}$ gives $a_{2k}\in L^2_{\rm loc}$
 by first-order elliptic regularity. Indeed the right side is
 locally in $H^{-1}$ and the left side is a smooth nonvanishing
 factor times $\bar\partial$ of a smooth nonvanishing multiple of

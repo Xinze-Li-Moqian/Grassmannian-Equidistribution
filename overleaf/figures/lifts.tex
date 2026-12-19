@@ -1,0 +1,78 @@
+% Local schematic over a short segment, using a parallel frame.
+\begingroup
+\def\basecurve#1{.0018*((#1)-100)^2+.053*((#1)-100)}
+\definecolor{LiftBlue}{HTML}{265A86}
+\definecolor{LiftRed}{HTML}{AA433B}
+\definecolor{LiftCool}{HTML}{86C2EA}
+\definecolor{LiftTeal}{HTML}{246B63}
+\definecolor{LiftMint}{HTML}{8BBEAE}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,inner sep=1bp,
+ line join=round,line cap=round,arr/.style={-latex,shorten <=3bp,shorten >=3bp,line width=.62bp},
+ p/.style={circle,fill=black,draw=white,inner sep=0bp,minimum size=3.55bp,line width=.4bp},
+ panel/.style={anchor=base}]
+ \begin{scope}
+  % The base and its geodesic in a local chart.
+  \begin{scope}[shift={(0,25)}]
+
+  \shade[top color=LiftMint!18,bottom color=LiftMint!56]
+    plot[variable=\a,domain=13:191,samples=32] ({\a-12},{\basecurve{\a}-12})
+    -- plot[variable=\a,domain=191:13,samples=32] ({\a+12},{\basecurve{\a}+12})--cycle;
+  \foreach \a in {13,31,...,175}{
+    \draw[LiftTeal,opacity=.42,line width=.28bp] ({\a-12},{\basecurve{\a}-12})--({\a+12},{\basecurve{\a}+12});}
+  \foreach \d in {-6,6}{
+    \draw[LiftTeal,opacity=.53,line width=.3bp] plot[variable=\a,domain=13:191,samples=32] ({\a+\d},{\basecurve{\a}+\d});}
+  \draw[LiftTeal,line width=.6bp] plot[variable=\a,domain=13:191,samples=32] ({\a-12},{\basecurve{\a}-12})
+    -- plot[variable=\a,domain=191:13,samples=32] ({\a+12},{\basecurve{\a}+12})--cycle;
+  \draw[line width=1bp] plot[variable=\a,domain=13:191,samples=32] (\a,{\basecurve{\a}});
+  \draw[line width=1bp,-latex] plot[variable=\a,domain=61:78,samples=8] (\a,{\basecurve{\a}});
+  \foreach \a in {28,176}{
+    \node[p] (b\a) at (\a,{\basecurve{\a}}) {};
+    }
+  \node[below=2.3bp,fill=white,fill opacity=.84,text opacity=1,inner sep=.65bp] at (b28) {$x$};
+  \draw[thin] (b176)--(180,-1)--(186,-1) node[right] {$\gamma_z(t)$};
+  \node[left] at (1,-6) {$M$};
+  \end{scope}
+  % The two curves pass through antipodal points on each fiber.
+  \begin{scope}[yshift=94bp]
+  \foreach \a in {28,65,102,139,176}{
+    \begin{scope}[shift={(\a,{\basecurve{\a}})}]
+      \ifnum\a=102\else
+        \draw[black!50,line width=.42bp,densely dashed] (0,-23)--(0,-68);
+      \fi
+      % Match the slope of each projected fiber at the two lifts.
+      \pgfmathsetmacro{\slope}{.0036*(\a-100)+.053}
+      \begin{scope}[yslant=\slope]
+       \shade[top color=LiftCool!8,bottom color=LiftCool!28,opacity=.6]
+         (0,0) ellipse (10bp and 22bp);
+       \draw[LiftBlue!74,line width=.55bp] (0,0) ellipse (10bp and 22bp);
+       \draw[black!38,line width=.38bp,densely dashed] (0,-22)--(0,22);
+      \end{scope}
+    \end{scope}}
+  \foreach \sg/\col in {1/LiftBlue,-1/LiftRed}{
+    \draw[\col,line width=1.08bp] plot[variable=\a,domain=13:191,samples=40] (\a,{\basecurve{\a}+\sg*22});
+    \foreach \a in {28,176}{\node[p] at (\a,{\basecurve{\a}+\sg*22}) {};}}
+  \draw[LiftBlue,line width=1.08bp,-latex] plot[variable=\a,domain=76:91,samples=8] (\a,{\basecurve{\a}+22});
+  \draw[LiftRed,line width=1.08bp,-latex] plot[variable=\a,domain=92:79,samples=8] (\a,{\basecurve{\a}-22});
+  \node[above=2bp,LiftBlue] at (28,{\basecurve{28}+22}) {$z$};
+  \node[above=2bp,LiftBlue] at (176,{\basecurve{176}+22}) {$z_t$};
+  \node[below left=1bp,LiftRed] at (28,{\basecurve{28}-22}) {$Rz$};
+  \node[below right=1bp,LiftRed] at (176,{\basecurve{176}-22}) {$Rz_t$};
+  \node[left=1.5bp] at (18,{\basecurve{28}}) {$S_x^gM$};
+  \end{scope}
+  \draw[black!78,line width=.56bp,-latex] (102,68)--(102,27) node[midway,right=2bp] {$\pi$};
+  \node[panel] at (100,-6) {(a) The two tangent lifts};
+ \end{scope}
+ \begin{scope}[shift={(329,0)},font=\small]
+  \node (z) at (-52,102) {$z$};
+  \node (w) at (52,102) {$z_t$};
+  \node (rz) at (-52,45) {$Rz$};
+  \node (rw) at (52,45) {$Rz_t$};
+  \draw[arr,LiftBlue] (z)--node[above=2bp] {$\geoflow{g}{t}$}(w);
+  \draw[arr,LiftRed] (rz)--node[below=2bp] {$\geoflow{g}{-t}$}(rw);
+  \draw[arr] (z)--node[left=2bp] {$R$}(rz);
+  \draw[arr] (w)--node[right=2bp] {$R$}(rw);
+  \node at (0,14) {$\geoflow{g}{t}(Rz_t)=Rz$};
+  \node[panel,font=\footnotesize] at (0,-6) {(b) Time reversal};
+ \end{scope}
+\end{tikzpicture}%
+\endgroup

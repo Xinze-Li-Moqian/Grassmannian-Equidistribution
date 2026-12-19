@@ -1,6 +1,7 @@
 \section{Equidistribution, closing and examples}\label{sec:closing}
 
-We first pass from a convex hull of orbit probabilities to a
+With the common set of metrics from Proposition~\ref{prop:common}
+we first pass from a convex hull of orbit probabilities to a
 sequence of actual geodesics. To close a prescribed ray in a
 conformal class we shall need a separate local perturbation.
 
@@ -28,16 +29,22 @@ preserves the limit.
 
 \subsection{The endpoint of a perturbed geodesic}\label{sec:periods}
 \begin{lemma}\label{lem:move}
-At a primitive periodic ray $d$ for $h$ there exist two smooth
-conformal directions such that the differential of the endpoint,
-with respect to these two parameters and time, has rank three.
-The directions can be supported away from a prescribed closed
+Let $d\in\Rays$ be periodic for $h$, of primitive period $T$.
+There exist smooth functions $f_1,f_2$ on $M$ such that for
+$h_b=e^{2(b_1f_1+b_2f_2)}h$ the map
+\[
+ (b_1,b_2,t)\longmapsto
+ \raymap{h_b}\circ\geoflow{h_b}{t}\circ(\raymap{h_b})^{-1}(d)
+\]
+has rank three at $(0,0,T)$.
+The functions can be supported away from a prescribed closed
 set $P$ as in the introduction. In particular every sufficiently
 nearby ray can be made periodic by a conformal change tending to
 zero with the displacement of the ray.
 \end{lemma}
 \begin{proof}
-Let $T$ be the primitive period. As in Lemma~\ref{lem:witness},
+Write $\gamma$ for the unit-speed geodesic through the
+$h$-unit representative of $d$. As in Lemma~\ref{lem:witness},
 take a short isolated arc
 of the orbit away from $P$ and the initial point. Use arclength and
 normal coordinates $(s,r)$ there. For two smooth functions
@@ -75,7 +82,7 @@ one can take $h_j\to g$ in its conformal class and $h_j$-unit
 periodic vectors $z_j=(x_j,v_j)\to z$.
 
 For unrestricted metric perturbations choose diffeomorphisms
-$F_j\to\id$ with $F_j(x)=x_j$ and $(\dd F_j)_x v=v_j$. In a
+$F_j\to\id$ as in Figure~\ref{fig:closing} with $F_j(x)=x_j$ and $(\dd F_j)_x v=v_j$. In a
 coordinate ball add to the identity a small affine correction
 times a cutoff equal to one near $x$. Then $g_j=F_j^*h_j\to g$
 and $z$ is a unit periodic vector for $g_j$. The same construction
@@ -101,7 +108,8 @@ of $\Fam$ and consider the set
 \[
     U_W=\bigcup_{h\in W}\periodic(h)\ \subset\ \Rays
 \]
-of positive rays periodic for some $h\in W$. It is dense by
+where $\periodic(h)$ denotes the positive rays periodic for $h$.
+The union is dense by
 the first part. It is open even at a ray witnessed
 by a degenerate orbit, since Lemma~\ref{lem:move} gives
 periodicity for every nearby ray by a perturbation in $W$.

@@ -6,6 +6,18 @@ $\pi(x,v)=x$ and fibers $S_x^gM$. Its geodesic flow and reversal satisfy
  \geoflow gt z=(\gamma_z(t),\dot\gamma_z(t)),\qquad
  R\circ\geoflow gt=\geoflow g{-t}\circ R.
 \]
+Figure~\ref{fig:lifts} shows how the two lifts of a segment are
+related by reversing time.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/lifts}
+\caption{Let $z=(x,v)$ and $z_t=\geoflow gt z$.
+The lifted velocities lie at antipodal points in each fiber.
+Forward time carries $z$ to $z_t$ and $Rz_t$ to $Rz$.}
+\label{fig:lifts}
+\end{figure}
+
 For a Borel map $F$ we use $(F\push m)(B)=m(F^{-1}B)$, so
 $(F\push m)(f)=m(f\circ F)$, where $m(f)=\int f\,\dd m$.
 For distributions on compact manifolds we use the same duality
@@ -49,8 +61,8 @@ Figure~\ref{fig:sampling} show why knowing this projection alone
 can leave the angular distribution undetermined.
 
 \begin{notation}[Comparing unit bundles]\label{not:rays}
-The map $(x,v)\mapsto(x,[v])$ identifies each $S^gM$ with $\Rays$.
-The change of unit representative is
+The map $\raymap g:S^gM\to\Rays$, $(x,v)\mapsto(x,[v])$ identifies each $S^gM$ with $\Rays$.
+Changing representatives as in Figure~\ref{fig:radial} gives
 \[
  \radial gh:S^gM\longrightarrow S^hM,\qquad
  (x,v)\longmapsto (x,v/|v|_h).
@@ -59,15 +71,28 @@ Weak convergence on varying bundles means convergence of the
 pushforwards on $\Rays$ against every continuous test.
 \end{notation}
 
+\begin{figure}[!htb]
+\centering
+\input{figures/radial}
+\caption{The two unit representatives of a positive ray can
+have different lengths in a fixed frame. Projection to $M$
+commutes with passage to rays. The bottom formula compares the
+pushforwards of probabilities on varying bundles.}
+\label{fig:radial}
+\end{figure}
+
+
 \begin{lemma}[Weak limits]\label{lem:closed-graph}
 Let $g_j\to g$ smoothly and let probabilities $m_j$ on $S^{g_j}M$
 converge weakly to $m$ on $S^gM$. Then $\pi\push m_j\weak\pi\push m$.
-Each of the assignments $g\mapsto\InvProb_g,\Iev_g,\AreaLifts_g$
+Each of the assignments
+$g\mapsto\InvProb_g$, $g\mapsto\Iev_g$ and $g\mapsto\AreaLifts_g$
 has closed graph and compact values. Moreover
 $\LiouvilleProb{g_j}\weak\LiouvilleProb g$.
 \end{lemma}
 \begin{proof}
-Projection and reversal are fixed on $\Rays$. For each fixed $t$
+Under the identification of Notation~\ref{not:rays}, projection
+and reversal are fixed on $\Rays$. For each fixed $t$
 the conjugated time maps converge uniformly by smooth dependence
 of the geodesic equation on compact time intervals. Composing a
 continuous test with these maps thus gives uniformly convergent

@@ -14,7 +14,7 @@ in $C(M,\R)$ and put
        \BaseSet=\bigcap_{j=1}^\infty\bigcap_{n=1}^\infty
                        \TestOpen{f_j}{1/n}.
 \end{equation}
-Each factor is open and meets each conformal class in a relatively
+Each factor in \eqref{eq:base-set} is open by Lemma~\ref{lem:witness} and meets each conformal class in a relatively
 open dense set. It is also dense in the full space, since a
 neighborhood of any metric meets its own class in a relative
 neighborhood. By the Baire property in Section~\ref{sec:metrics},
@@ -46,12 +46,24 @@ the sign so that
 \[
          \delta=\int_M f\,\AreaProbElement g-\sup_{\rho\in H}\rho(f)>0.
 \]
-Choose $j$ with $\|f_j-f\|_\infty<\delta/4$. Each integral changes
+In the picture of Figure~\ref{fig:separation} only the horizontal
+gap matters. Choose $j$ with $\|f_j-f\|_\infty<\delta/4$. Each integral changes
 by less than $\delta/4$ because all measures have mass one.
 The gap for $f_j$ is therefore greater than $\delta/2$. For
 $1/n<\delta/2$, membership in $\TestOpen{f_j}{1/n}$ supplies a
 projected orbit probability in $H$ contradicting this gap.
 \end{proof}
+
+\begin{figure}[!htb]
+\centering
+\input{figures/separation}
+\caption{The hypothetical separation, drawn in the coordinates
+$\rho(f),\rho(\psi)$ for a separating test $f$ and an auxiliary
+test $\psi$. Blue points represent projected orbit probabilities.
+A single test with error smaller than the gap rules out this picture.}
+\label{fig:separation}
+\end{figure}
+
 
 Every measure in the original hull is even and flow-invariant,
 and is supported on the closure of the nondegenerate periodic

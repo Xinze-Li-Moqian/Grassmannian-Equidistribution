@@ -8,8 +8,9 @@ the radial coordinate of any Cauchy sequence and closed Euclidean
 disks are compact. The resulting local isometry is a covering
 of the simply connected universal cover, hence a diffeomorphism.
 
-Each nontrivial free homotopy class $c$ has a shortest representative
-of length $\Len g(c)$. A constant speed minimizing sequence has
+For each nontrivial free homotopy class $c$ we write $\Len g(c)$
+for the infimum of lengths in $c$, counting traversals. This marked
+length is attained by a representative in $c$. A constant speed minimizing sequence has
 a uniformly convergent subsequence, short joining segments preserve
 the class, and local shortening gives a geodesic. Conversely every
 closed geodesic minimizes in its class. If a lift joins $x$ to
@@ -25,6 +26,7 @@ ends matters, will be to pass from convex combinations to individual
 orbits.
 
 \subsection{The endpoint map}\label{sec:endpoint}
+\begin{definition}[Endpoint currents]\label{def:currents}
 Fix an auxiliary hyperbolic metric. The deck group $\Gamma$ acts on
 the ideal circle of its universal cover. Write $\wc^+$ for ordered
 pairs of distinct ideal points, $\wc$ for unordered pairs and
@@ -32,6 +34,11 @@ $q:\wc^+\to\wc$ for the quotient. A positive Radon measure invariant
 under $\Gamma$ on either space is called an oriented or unoriented
 \emph{geodesic current}, respectively. Convergence is tested on
 continuous compactly supported functions.
+\end{definition}
+The two spaces in Definition~\ref{def:currents} record the ends
+of lines (Figure~\ref{fig:endpoints}). We call a complete geodesic in the universal cover a line and
+identify parametrizations differing by translation. For an
+unoriented line we also identify the two directions.
 
 \begin{lemma}\label{lem:ends}
 Each oriented $g$-line upstairs has an ordered pair of distinct
@@ -102,22 +109,24 @@ the endpoints do not alternate.}
 \end{figure}
 
 \subsection{Pushing invariant measures to endpoints}
+\begin{definition}[The current of an invariant measure]\label{def:endpoint-map}
 For a finite invariant measure $m$ on $S^gM$ lift it locally to
 $S^g\widetilde M$. The lifted flow is free and proper by
 minimization. In a flow box the lift factors as $\dd T_m\,\dd t$,
 where $t$ is arclength and $T_m$ is the transverse measure.
 Changes of section translate $t$, so $T_m$ is a measure on the
 space of oriented unparametrized $g$-lines. Push it forward by
-the ordered endpoint map to obtain $J_g^+m$, and put
-$J_gm=q\push J_g^+m$. For signed measures use linearity.
+the ordered endpoint map to obtain $\OrientedMap{g}m$, and put
+$\EndpointMap{g}m=q\push \OrientedMap{g}m$. For signed measures use linearity.
+\end{definition}
 
 \begin{lemma}\label{lem:J}
-These currents are locally finite. If $g_n\to g$ in $\Noc$ and
+The currents of Definition~\ref{def:endpoint-map} are locally finite. If $g_n\to g$ in $\Noc$ and
 invariant probabilities $m_n\weak m$ under radial identification,
-then $J_{g_n}^+m_n\weak J_g^+m$ and $J_{g_n}m_n\weak J_gm$.
+then $\OrientedMap{g_n}m_n\weak \OrientedMap{g}m$ and $\EndpointMap{g_n}m_n\weak \EndpointMap{g}m$.
 \end{lemma}
 \begin{proof}
-The limit is invariant by finite-time continuous dependence.
+The limit is invariant by Lemma~\ref{lem:closed-graph}.
 For $a\in C_c(\wc^+)$ the auxiliary lines in its support meet a
 common compact ball. All the corresponding lines for $h=g_n,g$
 therefore meet a fixed larger ball. Choose $\kappa\in C_c(\widetilde M)$
@@ -133,7 +142,7 @@ The denominator is constant along a line and equals $B_h\ge2$
 whenever $a(e_hz)\ne0$. Thus $H_h$ integrates to $a(e_hz)$
 along that line. Summing $H_h$ over the lifts of each vector gives
 a continuous function downstairs whose integral against $m_h$
-is $(J_h^+m_h)(a)$. The sums are locally finite with a uniform
+is $(\OrientedMap{h}m_h)(a)$. The sums are locally finite with a uniform
 finite set of possible terms, and they converge uniformly by
 Lemma~\ref{lem:ends}. This proves both assertions, since $q$ is
 proper.
@@ -149,13 +158,14 @@ $\CountingCurrent c=q\push\CountingCurrent{c}^+$, unchanged if $c$ is inverted.
 A lift of a $g$-geodesic in $c$ has the fixed ends of the
 corresponding deck transformation. Taking one marked period gives
 \begin{equation}\label{eq:normJ}
-  J_g^+\posorb\gamma=\frac{\CountingCurrent{c}^+}{\Len g(c)},\qquad
-  J_g\symorb\gamma=\frac{\CountingCurrent c}{\Len g(c)},\qquad
-  \LiouvilleCurrent g:=J_g\left(\frac{\Liouville g}{2\pi}\right)
-             =\Ar g\,J_g\LiouvilleProb g .
+  \OrientedMap{g}\posorb\gamma=\frac{\CountingCurrent{c}^+}{\Len g(c)},\qquad
+  \EndpointMap{g}\symorb\gamma=\frac{\CountingCurrent c}{\Len g(c)},\qquad
+  \LiouvilleCurrent g:=\EndpointMap{g}\left(\frac{\Liouville g}{2\pi}\right)
+             =\Ar g\,\EndpointMap{g}\LiouvilleProb g .
 \end{equation}
 
 \subsection{Intersection and length}\label{sec:crofton}
+\begin{definition}[Intersection and length]\label{def:current-length}
 For unoriented currents let $i(\alpha,\beta)$ be the product
 mass of a fundamental domain for the diagonal deck action on
 \emph{ordered} pairs of linked lines, meaning that the endpoints
@@ -166,18 +176,20 @@ Define
                  \Len g(\alpha)=\frac{\pi}{2}
                                 i(\alpha,\LiouvilleCurrent g).
 \]
+\end{definition}
 Our Liouville current is $2/\pi$ times the length-normalized
 one in the hyperbolic case \cite[Proposition~14]{BonahonCurrents}.
 
 \begin{lemma}\label{lem:crofton}
-For fixed $g$, $\Len g$ is continuous on positive currents.
+For fixed $g\in\Noc$, the functional $\Len g$ of
+Definition~\ref{def:current-length} is continuous on positive currents.
 For $g,h\in\Noc$ and invariant probabilities $m,n$ of the
 $g$-flow one has
 \begin{align}
- i(J_gm,J_gn)&=I(m,n),\label{eq:JI}\\
- \Len g(J_gm)&=1,\qquad \Len g(\CountingCurrent c)=\Len g(c),
+ i(\EndpointMap{g}m,\EndpointMap{g}n)&=I(m,n),\label{eq:JI}\\
+ \Len g(\EndpointMap{g}m)&=1,\qquad \Len g(\CountingCurrent c)=\Len g(c),
                                                      \label{eq:mass}\\
- \Len h(J_gm)&\le\int_{S^gM}|v|_h\,\dd m(x,v).\label{eq:stretch}
+ \Len h(\EndpointMap{g}m)&\le\int_{S^gM}|v|_h\,\dd m(x,v).\label{eq:stretch}
 \end{align}
 \end{lemma}
 
@@ -240,18 +252,21 @@ continuity of $\Len g$.
 
 \begin{corollary}\label{cor:joint}
 On a closed surface of negative Euler characteristic without
-conjugate points, the pair $(\pi\push m,J_gm)$ determines every
+conjugate points, the pair $(\pi\push m,\EndpointMap{g}m)$ determines every
 even invariant finite measure $m$.
 \end{corollary}
 \begin{proof}
 The difference $\sigma$ of two candidates has zero projection
-and $J_g\sigma=0$. By bilinearity \eqref{eq:JI} gives
+and $\EndpointMap{g}\sigma=0$. By bilinearity \eqref{eq:JI} gives
 $I(\sigma,\sigma)=0$. Apply Theorem~\ref{thm:energy}.
 \end{proof}
 
 \subsection{When the periodic closure is convex}
+\begin{notation}[Periodic probabilities]\label{not:periodic-closure}
 Write $\Orb_g$ for the weak closure of the probabilities
 $\posorb\gamma$ of \emph{individual oriented} closed geodesics.
+This closure is taken in $\Prob(S^gM)$.
+\end{notation}
 It is compact and invariant under reversal. Convexity will be
 a conclusion of the geometry.
 
@@ -259,10 +274,10 @@ a conclusion of the geometry.
 For a nonzero positive oriented current $\beta^+$ put
 $\beta=q\push\beta^+$. There is $p\in\Orb_g$ with
 \[
-           \Len g(\beta)\,J_g^+p=\beta^+,\qquad \Len g(\beta)>0.
+           \Len g(\beta)\,\OrientedMap{g}p=\beta^+,\qquad \Len g(\beta)>0.
 \]
 Consequently the analogous assertion holds for unoriented currents.
-If an invariant probability $m$ gives, via $J_g^+m$, full measure
+If an invariant probability $m$ gives, via $\OrientedMap{g}m$, full measure
 to ordered pairs represented by just one oriented $g$-line, then
 $m\in\Orb_g$.
 \end{lemma}
@@ -287,7 +302,7 @@ $p_n\weak p$, Lemma~\ref{lem:J} and \eqref{eq:normJ} give
 the formula. Its right side is nonzero. An unoriented current
 can be lifted by splitting the mass equally over the two orders.
 
-For the last assertion use $\beta^+=J_g^+m$, so $\Len g(\beta)=1$.
+For the last assertion use $\beta^+=\OrientedMap{g}m$, so $\Len g(\beta)=1$.
 The endpoint map on oriented unparametrized lines is proper,
 since the preimage of a compact set consists of lines meeting
 a fixed compact ball and is closed. The set of multiple fibers
@@ -299,15 +314,16 @@ Thus $T_m=T_p$ and multiplication by $\dd t$ gives $m=p$.
 \end{proof}
 
 \begin{lemma}\label{lem:unique}
-Suppose $g$ lies in the interior of $\Noc$ relative to its
-conformal class. Then $\chi(M)<0$, each nontrivial class has a
+Let $\Fam$ be any prescribed conformal class and
+$g\in\IntN_{\Fam}$. Then $\chi(M)<0$, each nontrivial class has a
 unique geodesic representative up to parameter shift and choice
 of orientation, and every periodic endpoint pair determines
 just one unoriented $g$-line. In particular $\Orb_g$ is convex.
-
 \end{lemma}
 \begin{proof}
-If two representatives have different images, choose a smooth
+If two representatives have different images, we can shorten
+one while preserving the other (Figure~\ref{fig:shortening}).
+Choose a smooth
 nonnegative $f$ supported away from the first and positive
 somewhere on the second. For small $\epsilon>0$ the metric
 $e^{-2\epsilon f}g$ still has no conjugate points. The first

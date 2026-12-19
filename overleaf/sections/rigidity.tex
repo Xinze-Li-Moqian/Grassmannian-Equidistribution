@@ -1,6 +1,6 @@
 \section{Rigidity in the presence of conjugate points}\label{sec:rigidity}
 
-Fix $g$ and suppress it in the notation for the flow. The open
+Fix a smooth metric $g$ and suppress it in the notation for the flow. The open
 set $\Kset_g$ of Definition~\ref{def:conjugate} is invariant under
 the flow and reversal by Lemma~\ref{lem:conjugate-open}.
 
@@ -45,30 +45,38 @@ gives
 The constant Wronskian would vanish, forcing $j$ to be a multiple
 of $w$.
 
+\begin{notation}[Angular modes]\label{not:modes}
 Use $\LiouvilleProb g$ to identify scalar distributions with
 functionals on test functions, with complex bilinear pairing.
-The $k$th mode $u_k=\Pi_k u$ has the local form
-$a_k(x)e^{ik\theta}$. The projections are defined by circle
-averaging, with $\langle\Pi_k u,\psi\rangle=\langle u,\Pi_{-k}\psi\rangle$.
+For $k\in\mathbb Z$ and a smooth test $\psi$ define
+\[
+ \ModeProj k\psi(x,\theta)=\frac1{2\pi}\int_0^{2\pi}
+      e^{-ik\alpha}\psi(x,\theta+\alpha)\,\dd\alpha,\qquad
+ \langle\ModeProj k u,\psi\rangle=\langle u,\ModeProj{-k}\psi\rangle .
+\]
+The mode $u_k=\ModeProj k u$ has local form $a_k(x)e^{ik\theta}$.
+On a pure mode put $\eta_\pm u_k=\ModeProj{k\pm1}Xu_k$.
+\end{notation}
 The series of modes converges in distributions, since the modes
 of a smooth test decay rapidly with all derivatives. The two
-terms of $X=\eta_++\eta_-$ shift the order by $+1$ and $-1$.
+terms of $X=\ShiftUp+\ShiftDown$ shift the order by $+1$ and $-1$.
 Indeed in isothermal coordinates $\zeta=x+iy$ with
 $g=e^{2l}|\dd\zeta|^2$,
 \[
  X=e^{-l}\big(\cos\theta\,\partial_x+\sin\theta\,\partial_y
       +(l_y\cos\theta-l_x\sin\theta)\partial_\theta\big).
 \]
-Thus $\eta_-u_k=0$ is equivalent to
+Thus $\ShiftDown u_k=0$ is equivalent to
 $\bar\partial(e^{kl}a_k)=0$. In particular the lowest nonzero
 mode of an invariant series supported in positive orders
 represents a holomorphic differential.
 
 \begin{lemma}\label{lem:smooth}
-If $Xu=0$ and $u_k=0$ for $k<0$, then $u$ is smooth on
+On a closed oriented surface let $u$ be a distribution on
+$S^gM$ with modes as in Notation~\ref{not:modes}. If $Xu=0$ and $u_k=0$ for $k<0$, then $u$ is smooth on
 $\Kset_g$. On every relatively compact frame chart its
-coefficients are smooth and for every $r$ satisfy
-$\|a_k\|_{C^r}\le C_r(1+k)^{N_r}$ on compact subsets, including
+coefficients are smooth and for every integer $r\ge0$ satisfy
+$\|a_k\|_{C^r}\le C_r(1+k)^{N_r}$ for $k\ge0$ on compact subsets, including
 over points outside $\pi(\Kset_g)$.
 \end{lemma}
 
@@ -137,7 +145,7 @@ $\pi\push\sigma=\AreaProbElement{g}$ gives $\sigma_0=1$. Define
  F=1+2\sum_{k>0}\sigma_k,\qquad q=\Imag F.
 \]
 Then $XF=0$. Indeed the equations
-$\eta_+\sigma_{k-1}+\eta_-\sigma_{k+1}=0$ split at zero because
+$\ShiftUp\sigma_{k-1}+\ShiftDown\sigma_{k+1}=0$ split at zero because
 the zero mode is constant and the first modes vanish. Moreover
 \begin{equation}\label{eq:poisson}
       \Real F=\sigma,\qquad Vq=|D_\theta|\sigma ,
@@ -176,7 +184,8 @@ all along its orbit by invariance. At each such point,
     -Vq=\lim_{r\uparrow1}
        \frac{P_r*\sigma_x-\sigma_x}{1-r}\ge1 .
 \]
-This contradicts \eqref{eq:jac} applied to $\dd q$.
+This contradicts the sign change in \eqref{eq:jac} applied to
+$\dd q$ (Figure~\ref{fig:poisson}).
 
 On a nonorientable surface take the connected orientation double
 cover with the lifted metric. Average a test over the two lifts
@@ -198,15 +207,22 @@ vanishes at $0,\pi$ while $w=-\cos t$ changes sign.}
 \end{figure}
 
 \subsection{What an isolated periodic orbit detects}
-Use isolation in the sense of Definition~\ref{def:return}.
-We do not impose a condition at any other period. Let $D_g$ be the set of such vectors in $\Kset_g$, allowing
-$T$ to vary, and set
+\begin{notation}\label{not:isolated}
+Let $\Isolated g$ consist of the periodic vectors in $\Kset_g$ isolated
+at some marked period in the sense of Definition~\ref{def:return}.
+The period may depend on the vector. Put
 \[
-                E_g=\Kset_g\cap\overline{D_g}.
+                \IsoClosure g=\Kset_g\cap\overline{\Isolated g}.
 \]
 
+\end{notation}
+On a nonorientable surface the two first modes are taken on the
+orientation cover. Reversing the local orientation interchanges
+their orders.
+
 \begin{theorem}[A fixed-metric criterion]\label{thm:criterion}
-Suppose that $E_g$ contains a nonempty open subset.
+For a smooth metric $g$ on $M$ suppose that the set
+$\IsoClosure g$ of Notation~\ref{not:isolated} contains a nonempty open subset.
 Then every flow-invariant distribution
 is determined by its modes of orders $0,1,-1$. In particular every
 even invariant distribution is determined by its projection.
@@ -214,13 +230,13 @@ even invariant distribution is determined by its projection.
 
 \begin{proof}
 Let $h$ be a smooth real invariant on $\Kset_g$.
-At a nondegenerate return $P$ on a transverse disk the restriction
+At a nondegenerate return $\Phi$ on a transverse disk the restriction
 $a$ satisfies
 \[
-                   a\circ P=a,\qquad
-                   \dd a_z(DP_z-I)=0.
+                   a\circ\Phi=a,\qquad
+                   \dd a_z(D_z\Phi-I)=0.
 \]
-This forces $\dd h_z=0$. To see why isolation at one period
+This forces $\dd h_z=0$ since $Xh=0$. To see why isolation at one period
 already suffices, solve
 \[
                    \lambda(Y)=0,\qquad \iota_Y\dd\lambda=\dd h .
@@ -230,7 +246,7 @@ $\dd\lambda$ is nondegenerate on $\ker\lambda$. Uniqueness
 makes $Y$ invariant under the flow. If $Y_z\ne0$ at a point
 fixed by $\varphi_T$, the short integral curve of $Y$ through
 $z$ is fixed pointwise by $\varphi_T$ and transverse to $X$.
-Thus $\dd h=0$ on $D_g$ and by continuity on $E_g$.
+Thus $\dd h=0$ on $\Isolated g$ and by continuity on $\IsoClosure g$.
 
 Take a real invariant distribution $\delta$ whose three indicated
 modes vanish. The complex case follows by taking real and imaginary
@@ -241,10 +257,10 @@ As in \eqref{eq:poisson}, $u=\sum_{k>0}\delta_k$ is invariant and
 $\delta=u+\bar u$. It is smooth on the lifted conjugate region.
 
 On an oriented surface the preceding argument gives $\dd u=0$
-on $E_g$. On a nonorientable surface let $u_1,u_2$ denote the two
+on $\IsoClosure g$. On a nonorientable surface let $u_1,u_2$ denote the two
 local values upstairs. Their sum and product are smooth invariant
-functions downstairs. Both have zero differential on $E_g$.
-On a connected open box in $E_g$ they are therefore constant.
+functions downstairs. Both have zero differential on $\IsoClosure g$.
+On a connected open box in $\IsoClosure g$ they are therefore constant.
 The unordered pair of roots is fixed, hence each branch is
 constant. This reasoning uses the marked period downstairs
 without an assumption about the return after twice that period.
@@ -271,15 +287,15 @@ cover.
 If $g\in\BaseSet\cap\Conj$, then the nondegenerate periodic
 vectors are dense in $\Kset_g$, the conclusion of
 Theorem~\ref{thm:criterion} holds, and $\LiouvilleProb g$
-belongs to the closed convex hull of the nondegenerate
-$\symorb\gamma$.
+belongs to the closed convex hull of the probabilities
+$\symorb\gamma$ of nondegenerate closed geodesics.
 \end{corollary}
 \begin{proof}
 The probability from Proposition~\ref{prop:base} lies in
 $\AreaLifts_g$ and is supported on the closure of the indicated
-periodic vectors, including their reversals. By
-Proposition~\ref{prop:positivity} its support contains $\Kset_g$.
-This open set is nonempty, so Theorem~\ref{thm:criterion} applies
+periodic vectors, including their reversals. By Proposition~\ref{prop:positivity} its support contains $\Kset_g$.
+This open set is nonempty. By Lemma~\ref{lem:persistence}
+the indicated vectors in $\Kset_g$ belong to $\Isolated g$, so Theorem~\ref{thm:criterion} applies
 and the probability equals $\LiouvilleProb g$.
 \end{proof}
 
