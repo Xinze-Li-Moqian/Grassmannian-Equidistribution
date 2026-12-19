@@ -1,175 +1,28 @@
 \section{Choosing closed geodesics by a conformal variation}\label{sec:selection}
 
-The first task is to approximate area at a single metric by closed
-geodesics that survive small changes of the metric. We shall ask
-for just one strict inequality at a time. This allows the index of
-a width, its realizing curves and the metric at which we find
-them all to depend on a single test function.
+We seek a probability on $S^gM$ with projection $\AreaProbElement g$
+whose support can be located by nondegenerate closed geodesics.
+The metric must be chosen in an arbitrary prescribed conformal class.
 
-\subsection{A continuous choice of critical values}
-The length of a realizing family can fail to have a differentiable
-continuation. The next lemma uses only continuity of its value.
+Marques, Neves and Song \cite{MNS} used metric variations and the
+Weyl law to obtain equidistribution of minimal hypersurfaces for
+generic metrics in dimensions three through seven. On surfaces,
+Li and Staffa \cite[Theorem~1.1]{LiStaffa} obtained equidistribution
+on the base using conformal variations, the Weyl law of Liokumovich,
+Marques and Neves \cite{LMN} and the realization theorem of
+Chodosh and Mantoulidis \cite{CM}. The differentiation step in
+\cite[Proposition~6.1]{LiStaffa} allows a small perturbation of an
+auxiliary family in the space of metrics. Its statement gives no
+guarantee that the perturbed family stays in a prescribed conformal
+class.
 
-\begin{lemma}\label{lem:first}
-Let $w:[0,b]\to\R$ be continuous with $w(b)>w(0)$. Suppose that
-at each $t\in(0,b)$ we are given at least one representation
-\[
-       w(t)=G(t,x),\qquad D_xG(t,x)=0,
-\]
-from a countable collection of smooth functions on open subsets of
-$\R\times\R^d$. The finite dimension $d$ may vary. At some given
-representation, $\partial_tG(t,x)\ge0$.
-\end{lemma}
+Here we vary the metric along a single conformal path for each
+test. We only need one strict inequality on one orbit. A continuous
+critical value suffices to obtain it even if the curves realizing
+the width change discontinuously. We return to all the tests at
+once only after establishing openness, when convex separation
+allows us to use a single measure.
 
-\begin{proof}
-For $w(0)<y<w(b)$ let $t_y$ be the first time $w$ reaches $y$.
-These times are strictly increasing with $y$. We show that, for
-each model $G$, the levels admitting a representation at $t_y$
-with $\partial_tG<0$ form a null set. Work on countably many
-relatively compact rectangular boxes on which $\partial_tG<0$.
-In dimension zero a box accounts for at most one such level.
-
-Assume the assertion in lower dimensions. First consider points
-where all spatial derivatives of orders $1,\ldots,d$ vanish.
-For two corresponding levels $y<z$ in the same box,
-\[
- z-y=G(t_z,x_z)-G(t_y,x_y)
- \le G(t_y,x_z)-G(t_y,x_y)\le C|x_z-x_y|^{d+1}.
-\]
-Covering the spatial box by $O(r^{-d})$ cubes of side $r$ gives
-total outer length $O(r)$. At a remaining point take the first
-nonzero spatial derivative, of order $j$ with $2\le j\le d$.
-A derivative of order $j-1$ vanishes there and has a nonzero
-partial derivative in one spatial coordinate. On its zero set
-solve for this coordinate, retaining $t$ as a parameter. At the
-critical points under consideration, substitution preserves both
-spatial criticality and $\partial_tG$. Countably many such charts
-and the induction hypothesis finish the proof, since the interval
-of levels has positive length.
-\end{proof}
-
-\begin{figure}[!htb]
-\centering
-\input{figures/first-hit}
-\caption{First hitting times order the two levels even if the
-selected value later decreases. On a box where $\partial_tG<0$ the vertical
-difference at $t_y$ bounds $z-y$ from above. The two descending
-graphs on the right belong to the same smooth model.}
-\label{fig:first-hit}
-\end{figure}
-
-\subsection{A single base test}
-Given $f\in C^\infty(M,\R)$ and $\epsilon>0$, we seek a closed
-geodesic $\gamma$ along which the arclength average of $f$ exceeds
-its area average on $M$ minus $\epsilon$. Thus we require
-\begin{equation}\label{eq:witness}
-    \frac{1}{\Len{g}(\gamma)}\int_\gamma f\,\LengthElement{g}
-    >
-    \frac{1}{\Ar{g}}\int_M f\,\areaform{g}-\epsilon .
-\end{equation}
-\begin{lemma}\label{lem:witness}
-The metrics admitting a nondegenerate closed geodesic satisfying
-\eqref{eq:witness} form an open set whose intersection with every
-conformal class is dense in that class.
-\end{lemma}
-
-\begin{proof}
-By Lemma~\ref{lem:persistence} the orbit continues and its
-arclength average varies continuously. The strict inequality persists.
-
-Fix $g$ and put $g_t=e^{2tf}g$. By Theorem~\ref{thm:widths},
-for any sufficiently small $b>0$,
-the continuous function
-\[
-   w_p(t)=\log\frac{\Width p(g_t)}{\sqrt{\Ar{g_t}}}
-                 +\frac{\epsilon t}{2}
-\]
-has $w_p(b)>w_p(0)$ once $p$ is large. We have used
-\eqref{eq:weyl} only at the two endpoints.
-
-For each realization $\Width p(g_t)=\sum_i m_i\Len{g_t}(\gamma_i)$,
-subdivide each $\gamma_i$ into nonzero segments shorter than the
-injectivity radius. Let $x$ denote the collection of vertices.
-In the formula for $w_p(t)$ replace $\Width p(g_t)$ by the
-weighted sum of $g_t$-distances between consecutive vertices
-around each curve. This gives a smooth function $G(t,x)$ near
-the realizing configuration. There are only countably many
-subdivision types, integer weights and coordinate charts.
-
-At each vertex the two endpoint terms cancel, so $D_xG(t,x)=0$.
-With the vertices fixed, the first variation of each segment
-length is the integral of $f$ along that segment. Since
-$\partial_t(\areaform{g_t})=2f\,\areaform{g_t}$, the square root
-in the normalization cancels the factor of two. Thus
-\[
-    \partial_tG(t,x)
-    =\frac{\sum_i m_i\int_{\gamma_i} f\,\LengthElement{g_t}}
-         {\sum_i m_i\Len{g_t}(\gamma_i)}
-     -\frac{1}{\Ar{g_t}}\int_M f\,\areaform{g_t}
-     +\frac{\epsilon}{2}.
-\]
-Lemma~\ref{lem:first} gives a realization with $\partial_tG(t,x)\ge0$.
-The first term is a weighted mean of the arclength averages, so
-at least one $\gamma_i$ satisfies \eqref{eq:witness} at $g_t$.
-
-It remains to preserve this curve while removing degeneracy.
-Pass to its primitive parametrization for $h=g_t$. Distinct
-passages through the same point are transverse. Equal velocities
-would reduce the period and opposite velocities would force zero
-velocity at the intervening midpoint by uniqueness. The parameter
-pairs lie off a uniform neighborhood of the diagonal and are
-isolated, hence finite. Along a short embedded arc disjoint from
-the other passages, choose a smooth function $a$ supported in a
-thin tube, vanishing on the curve and with $\dd a$ nonzero on a
-subarc. This is the local construction in
-\cite[Lemma~2.6]{White}, cf.\ \cite[Proposition~4.5]{LiStaffa}. For $h_s=e^{2sa^2}h$ the metric and its first derivatives
-are unchanged along the orbit, while there
-\[
-             K_{h_s}=K_h-sB,\qquad B=2|\dd a|_h^2 .
-\]
-Use a parallel normal along one period $T$. A degenerate return
-at period $mT$ gives a nonzero scalar Jacobi solution $j_s$ with
-both endpoint data periodic or both antiperiodic, according to
-normal holonomy. For fixed $m$, subtraction of the equations and
-integration by parts show that the functions $\sqrt B\,j_s$ for
-distinct exceptional $s$ are orthogonal in $L^2[0,mT]$. None is
-zero by uniqueness on the subarc. Separability excludes all but
-countably many $s$, even after taking the union over $m$.
-Arbitrarily small remaining choices retain \eqref{eq:witness}.
-\end{proof}
-
-\subsection{From tests to one measure}\label{sec:separation}
-Write $\rho(f)=\int f\,\dd\rho$. Reversal preserves the arclength
-average, so \eqref{eq:witness} becomes
-\[
-  (\pi\push\symorb\gamma)(f)
-     =\int_\gamma f\,\LengthProbElement{g}
-     >\int_M f\,\AreaProbElement{g}-\epsilon .
-\]
-
-Intersect the open sets in Lemma~\ref{lem:witness} over a countable
-family of smooth tests uniformly dense in $C(M,\R)$ and
-$\epsilon=1/n$, $n\ge1$. This gives a dense $G_\delta$ set
-$\mathcal A$ meeting each $\Fam$ in a dense $G_\delta$. Indeed,
-the space of metrics is open in a Fr\'echet space and
-$u\mapsto e^{2u}g_0$ identifies $\Fam$ with $C^\infty(M)$.
-
-\begin{proposition}\label{prop:base}
-For $g\in\mathcal A$ there is a probability $\sigma$ on $S^gM$ with
-\[
-  \sigma\in\overline{\operatorname{conv}}
-    \{\symorb\gamma:\gamma\text{ is a nondegenerate closed }g\text{-geodesic}\},
-  \qquad \pi\push\sigma=\AreaProbElement{g}.
-\]
-\end{proposition}
-\begin{proof}
-The projected hull is weakly compact and convex. If it missed
-$\AreaProbElement{g}$, strict separation and uniform approximation
-would give a test $f$ in our family with $\int_M f\,\AreaProbElement{g}$
-greater than the supremum of $\rho(f)$ on this hull, contradicting
-\eqref{eq:witness} for large $n$.
-\end{proof}
-
-All probabilities in this hull are invariant under the flow and
-under reversal. We next determine what the one exact projection
-obtained above says about their supports.
+\input{sections/selection/critical-values}
+\input{sections/selection/base-test}
+\input{sections/selection/separation}

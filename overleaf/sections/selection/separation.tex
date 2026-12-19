@@ -1,0 +1,62 @@
+\subsection{From tests to one measure}\label{sec:separation}
+
+The orbit selected in Lemma~\ref{lem:witness} depends on the
+test. To obtain a single measure, observe that reversal preserves
+the arclength average. Thus \eqref{eq:witness} reads
+\[
+  (\pi\push\symorb\gamma)(f)
+     =\int_\gamma f\,\LengthProbElement{g}
+     >\int_M f\,\AreaProbElement{g}-\epsilon .
+\]
+Choose $\{f_j\}_{j\ge1}\subset C^\infty(M,\R)$ uniformly dense
+in $C(M,\R)$ and put
+\begin{equation}\label{eq:base-set}
+       \BaseSet=\bigcap_{j=1}^\infty\bigcap_{n=1}^\infty
+                       \TestOpen{f_j}{1/n}.
+\end{equation}
+Each factor is open and meets each conformal class in a relatively
+open dense set. It is also dense in the full space, since a
+neighborhood of any metric meets its own class in a relative
+neighborhood. By the Baire property in Section~\ref{sec:metrics},
+$\BaseSet$ is a dense $G_\delta$ in the full space and
+$\BaseSet\cap\Fam$ is a dense $G_\delta$ in every $\Fam$.
+
+\begin{proposition}\label{prop:base}
+For every $g\in\BaseSet$ there exists $\sigma\in\Prob(S^gM)$ with
+\[
+  \sigma\in\overline{\operatorname{conv}}
+    \{\symorb\gamma:\gamma\text{ is a nondegenerate closed }g\text{-geodesic}\},
+  \qquad \pi\push\sigma=\AreaProbElement{g}.
+\]
+The closure is taken in the weak topology.
+\end{proposition}
+\begin{proof}
+The indicated closed convex hull is compact in $\Prob(S^gM)$.
+Projection is affine and weakly continuous, since a continuous
+test $f$ pulls back to $f\circ\pi$. Its image $H$ is therefore
+compact and convex. In particular $H$ is exactly the closed
+convex hull of the projected orbit probabilities.
+
+Suppose $\AreaProbElement g\notin H$. In the space of finite signed
+measures with the weak topology induced by $C(M,\R)$, Hahn--Banach
+separation gives a continuous linear functional strictly separating
+this point from $H$. Such a functional is evaluation on a continuous
+test $f$, since it depends on finitely many test integrals. Choose
+the sign so that
+\[
+         \delta=\int_M f\,\AreaProbElement g-\sup_{\rho\in H}\rho(f)>0.
+\]
+Choose $j$ with $\|f_j-f\|_\infty<\delta/4$. Each integral changes
+by less than $\delta/4$ because all measures have mass one.
+The gap for $f_j$ is therefore greater than $\delta/2$. For
+$1/n<\delta/2$, membership in $\TestOpen{f_j}{1/n}$ supplies a
+projected orbit probability in $H$ contradicting this gap.
+\end{proof}
+
+Every measure in the original hull is even and flow-invariant,
+and is supported on the closure of the nondegenerate periodic
+vectors. Indeed all its generating measures give this closed set
+full mass, a property preserved by weak limits. The probability
+just obtained lies in $\AreaLifts_g$. In the next section we show
+that it gives positive mass to every nonempty open subset of
+$\Kset_g$, so the indicated periodic vectors must be dense there.

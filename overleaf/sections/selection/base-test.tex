@@ -1,0 +1,127 @@
+\subsection{A single base test}\label{sec:base-test}
+
+For $f\in C^\infty(M,\R)$ and $\epsilon>0$ we seek a closed
+$g$-geodesic whose arclength average of $f$ exceeds its area
+average minus $\epsilon$. Explicitly, we ask for
+\begin{equation}\label{eq:witness}
+    \frac{1}{\Len{g}(\gamma)}\int_\gamma f\,\LengthElement{g}
+    >
+    \frac{1}{\Ar{g}}\int_M f\,\areaform{g}-\epsilon .
+\end{equation}
+We will need the inequalities for many tests at the same metric.
+A strict inequality survives a small perturbation provided the
+orbit can be continued. This is where nondegeneracy enters.
+
+\begin{definition}[The single-test condition]\label{def:test-open}
+Let $\TestOpen f\epsilon\subset\Met^\infty(M)$ consist of metrics
+admitting a primitive closed geodesic $\gamma$ nondegenerate at its
+primitive period and satisfying \eqref{eq:witness}.
+\end{definition}
+
+\begin{lemma}\label{lem:witness}
+For every $f\in C^\infty(M,\R)$ and $\epsilon>0$ the following hold.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item $\TestOpen f\epsilon$ is open in $\Met^\infty(M)$.
+\item For every $g_0\in\Met^\infty(M)$,
+\[
+ \overline{\TestOpen f\epsilon\cap\Fam_{g_0}}^{\,\Fam_{g_0}}
+                      =\Fam_{g_0}.
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:persistence} the orbit continues with continuous
+arclength average. The area average also varies continuously, so
+\eqref{eq:witness} persists. Passing to the primitive orbit if
+necessary preserves both the average and nondegeneracy. This
+proves (i).
+
+\subsubsection{Conformal variation and the Weyl law}
+For (ii) fix $g\in\Fam_{g_0}$ and a relative neighborhood of $g$.
+Take $b>0$ so small that $g_t=e^{2tf}g$ belongs to this neighborhood
+for $0\le t\le b$. By Theorem~\ref{thm:widths} the function
+\[
+ w_p(t)=\log\frac{\Width p(g_t)}{\sqrt{\Ar{g_t}}}
+                         +\frac{\epsilon t}{2}
+\]
+is continuous. At each endpoint the ratio inside the logarithm
+divided by $\sqrt p$ tends to the same positive $c$ by
+\eqref{eq:weyl}. Hence $w_p(b)-w_p(0)\to\epsilon b/2>0$.
+Fix $p$ with $w_p(b)>w_p(0)$. The added linear term will leave
+half the allowed error to make the inequality strict.
+
+\subsubsection{Finite-dimensional critical representations}
+At each $t\in(0,b)$ choose a realization
+$\Width p(g_t)=\sum_i m_i\Len{g_t}(\gamma_i)$.
+Subdivide each $\gamma_i$ into nonconstant segments shorter
+than the injectivity radius. Denote the vertices by $x_{i,k}$,
+with $k$ taken cyclically on each curve. Allowing all vertices
+$x=(x_{i,k})$ to move independently, set
+\[
+ G(t,x)=\log\frac{\sum_{i,k}m_i\,d_{g_t}(x_{i,k},x_{i,k+1})}
+                       {\sqrt{\Ar{g_t}}}+\frac{\epsilon t}{2}.
+\]
+Here $d_{g_t}$ is Riemannian distance. Each pair of consecutive
+vertices stays off the diagonal and the cut locus in an open
+neighborhood of the configuration. The minimizing segments
+depend smoothly on the endpoints and the parameter there.
+Using a countable atlas for the vertices, the numbers of curves
+and vertices and the integer weights give only countably many
+such smooth models.
+
+At the chosen vertices $G(t,x)=w_p(t)$. The two incident
+segments have matching unit tangents and equal weights, so
+their endpoint terms cancel in the first variation. Thus
+$D_xG(t,x)=0$. Holding the vertices fixed, the metric derivative
+$2fg_t$ contributes the integral of $f$ over each segment.
+Since $\partial_t(\areaform{g_t})=2f\,\areaform{g_t}$, the
+square root in the denominator cancels the factor of two. We get
+\begin{equation}\label{eq:width-variation}
+ \partial_tG(t,x)
+    =\frac{\sum_i m_i\int_{\gamma_i} f\,\LengthElement{g_t}}
+         {\sum_i m_i\Len{g_t}(\gamma_i)}
+     -\frac{1}{\Ar{g_t}}\int_M f\,\areaform{g_t}
+     +\frac{\epsilon}{2}.
+\end{equation}
+Apply Lemma~\ref{lem:first} with precisely these realizations.
+At the selected one $\partial_tG(t,x)\ge0$. The first term of
+\eqref{eq:width-variation} is a mean of the individual arclength
+averages with weights $m_i\Len{g_t}(\gamma_i)$. At least one
+average is therefore at least the area average minus $\epsilon/2$,
+which proves \eqref{eq:witness} for that curve at $h=g_t$.
+
+\subsubsection{Removal of degeneracy}
+We keep this primitive geodesic fixed. Distinct passages through
+the same point are transverse. Equal velocities would reduce the
+period, and opposite velocities would force zero velocity at the
+intervening midpoint by uniqueness. The corresponding parameter
+pairs are isolated and lie off a uniform neighborhood of the
+diagonal, hence are finite. On a short embedded arc disjoint from
+the other passages choose a normal coordinate times a cutoff
+supported in a thin tube. The resulting smooth function $a$
+vanishes on the whole curve and has $\dd a\ne0$ on a subarc.
+Compare \cite[Lemma~2.6]{White} and \cite[Proposition~4.5]{LiStaffa}.
+
+For $h_s=e^{2sa^2}h$ the metric and its first derivatives are
+unchanged along the curve, so it remains a unit-speed geodesic
+of the same period $T$. The conformal curvature formula there gives
+\[
+            K_{h_s}=K_h-sB,\qquad B=2|\dd a|_h^2.
+\]
+Fix $m\ge1$. By Remark~\ref{rem:holonomy} degeneracy at $mT$
+gives a nonzero solution of $j_s''+(K_h-sB)j_s=0$ with both
+endpoint data periodic or both antiperiodic. The sign is fixed
+by the normal holonomy and $m$. For two exceptional parameters
+$s\ne r$, subtraction and integration give
+\[
+ (s-r)\int_0^{mT} B j_s j_r\,\dd t
+       =[j_s'j_r-j_sj_r']_0^{mT}=0 .
+\]
+Each $\sqrt B\,j_s$ is nonzero in $L^2[0,mT]$ by uniqueness on
+the subarc. Separability makes this orthogonal family countable.
+Even after taking the union over all $m$, we can choose arbitrarily
+small parameters outside the exceptional set. The perturbed metric
+still lies in the chosen neighborhood and satisfies the strict
+test, proving (ii).
+\end{proof}

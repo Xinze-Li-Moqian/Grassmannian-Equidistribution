@@ -1,0 +1,92 @@
+\subsection{Continuous selections of critical values}\label{sec:critical-values}
+
+\begin{definition}[Continuous selection of critical values]\label{def:critical-selection}
+Let $b>0$ and let $G_j:U_j\to\R$ be a countable family of smooth
+functions on open sets $U_j\subset\R\times\R^{d_j}$, where the
+nonnegative integers $d_j$ may vary. A function
+$w\in C^0([0,b],\R)$ is a \emph{continuous selection of critical
+values} if for every $t\in(0,b)$ there is a pair $(j,x)$ with
+$(t,x)\in U_j$ and
+\[
+                w(t)=G_j(t,x),\qquad D_xG_j(t,x)=0 .
+\]
+We call such a pair a representation at $t$.
+\end{definition}
+
+\begin{lemma}[Selection principle]\label{lem:first}
+Suppose $w$ is as in Definition~\ref{def:critical-selection} and
+$w(b)>w(0)$. At each $t\in(0,b)$ prescribe any nonempty collection
+of its representations. There exist $t\in(0,b)$ and a
+\emph{prescribed} pair $(j,x)$ at $t$ such that
+$\partial_tG_j(t,x)\ge0$.
+\end{lemma}
+
+The prescribed collection may consist of just one pair at each
+time. No continuity or measurability of these choices is needed.
+This freedom will allow us to keep the geometric meaning of the
+critical points.
+
+\begin{proof}
+For $w(0)<y<w(b)$ set $t_y=\min\{t\in[0,b]:w(t)=y\}$.
+Continuity places $t_y$ in $(0,b)$. If $y<z$, the path must
+pass through $y$ before it first reaches $z$. Thus $t_y<t_z$,
+even though $w$ need not be monotone. This order lets us
+estimate a difference of levels using only spatial derivatives.
+
+Fix a single model $G$ with $d$ spatial variables. We prove by
+induction on $d$ that the levels $y$ admitting any $x_y$ with
+\[
+ G(t_y,x_y)=y,\qquad D_xG(t_y,x_y)=0,\qquad
+                         \partial_tG(t_y,x_y)<0
+\]
+form a set of outer measure zero. Cover the open region of negative
+time derivative by countably many rectangular boxes with compact
+closure in that region. For two such points in the same box and
+$y<z$, decreasing the time at $x_z$ gives
+\begin{equation}\label{eq:level-bound}
+ z-y=G(t_z,x_z)-G(t_y,x_y)
+       \le G(t_y,x_z)-G(t_y,x_y).
+\end{equation}
+For $d=0$ the right side is zero, so each box accounts for at most
+one level.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/first-hit}
+\caption{First hitting times give $t_y<t_z$ on the left.
+On the right the upper graph moves from the open point down to
+level $z$. The vertical gap at $t_y$ therefore bounds $z-y$ in
+\eqref{eq:level-bound}. Both graphs belong to one model.}
+\label{fig:first-hit}
+\end{figure}
+
+Suppose $d\ge1$. In a fixed box first keep only points at which
+all spatial derivatives of orders $1,\ldots,d$ vanish.
+Taylor expansion about $x_y$ at time $t_y$ bounds the right side
+of \eqref{eq:level-bound} by $C|x_z-x_y|^{d+1}$, uniformly on
+the box. Cover its spatial projection by $O(r^{-d})$ cubes of
+side $r$. The levels represented over each cube have diameter
+$O(r^{d+1})$, regardless of their times. Summing the lengths of
+covering intervals gives outer measure at most $O(r)$, which
+tends to zero.
+
+At any remaining point let $k\in\{2,\ldots,d\}$ be the first
+order of a nonzero spatial derivative. For some multi-index
+$\alpha$ of order $k-1$ and some coordinate $i$,
+$H=\partial_x^\alpha G$ satisfies $H=0$ and $\partial_{x_i}H\ne0$.
+For each such choice cover this part of $\{H=0\}$ by countably
+many implicit function charts $(t,u)\mapsto(t,x(t,u))$, solving
+for $x_i$ and keeping the other $d-1$ coordinates $u$.
+At every spatial critical point in a chart the restricted model
+$\widetilde G(t,u)=G(t,x(t,u))$ satisfies
+\[
+ D_u\widetilde G=D_xG\,D_ux=0,\qquad
+ \partial_t\widetilde G=\partial_tG+D_xG\,\partial_tx=\partial_tG.
+\]
+The same first hitting times therefore work in dimension $d-1$.
+Induction and countable subadditivity prove the claim.
+
+Choose a level outside the union of these null sets over all
+models. At its first hitting time every representation has
+nonnegative time derivative, in particular any prescribed one.
+\end{proof}
