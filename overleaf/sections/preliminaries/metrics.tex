@@ -1,0 +1,55 @@
+\subsection{Riemannian metrics and conformal classes}\label{sec:metrics}
+
+Throughout, $M$ is a closed connected smooth surface. We give
+$\Met^\infty(M)$ the topology of uniform convergence of the metric
+and all its derivatives in a finite system of relatively compact
+coordinate charts. It is open in the Fr\'echet space of smooth
+symmetric two-tensors. For any $g_0\in\Met^\infty(M)$ the map
+\[
+ C^\infty(M,\R)\longrightarrow\Fam_{g_0},\qquad u\longmapsto e^{2u}g_0
+\]
+is a homeomorphism onto the class with its relative topology.
+Indeed, the ratio of the area elements recovers $e^{2u}$.
+Both spaces of metrics are therefore Baire spaces. A residual
+set contains a countable intersection of open dense sets in the
+space under consideration. To obtain genericity in every $\Fam$ we
+will verify density of each open condition within each class.
+
+\begin{definition}[The conjugate region]\label{def:conjugate}
+For a unit vector $z$ let $\gamma_z$ be the complete geodesic with
+initial vector $z$. Two times $s<t$ are conjugate along $\gamma_z$
+if a nonzero Jacobi field vanishes at both. Put
+\[
+ \Kset_g=\{z\in S^gM:\gamma_z\text{ has a pair of conjugate times}\}.
+\]
+Neither time has to be zero. We use the following subsets of the
+space of metrics and of a prescribed conformal class $\Fam$:
+\[
+ \begin{aligned}
+ \Conj&=\{g:\Kset_g\ne\varnothing\},&
+ \Noc&=\{g:\Kset_g=\varnothing\},\\
+ \Conj_{\Fam}&=\Conj\cap\Fam,&
+ \IntN_{\Fam}&=\Int_{\Fam}(\Noc\cap\Fam).
+ \end{aligned}
+\]
+\end{definition}
+
+\begin{lemma}\label{lem:conjugate-open}
+The region $\Kset_g$ is open and invariant under the geodesic flow
+and reversal. The set $\Conj$ is open, and for every $\Fam$ the
+union $\Conj_{\Fam}\cup\IntN_{\Fam}$ is open and dense in $\Fam$.
+\end{lemma}
+\begin{proof}
+The tangential component of a Jacobi field is affine, so it vanishes
+identically if it has two zeros. In a parallel normal frame the
+remaining component satisfies $j''+K_g(\gamma_z)j=0$, where $K_g$
+is Gaussian curvature. Normalize the data at $s$ to $(0,1)$.
+The zero at $t$ is simple by uniqueness. The opposite signs on
+either side persist under small changes of the initial vector and
+of the metric, by continuous dependence of both differential
+equations. For a nearby metric $h$ use $(x,v/|v|_h)$ in place of
+$z=(x,v)$. This proves both openness assertions. Translation and
+reversal of time preserve the existence of the two zeros.
+Finally every relatively open set in $\Fam$ disjoint from $\Conj$
+lies in $\IntN_{\Fam}$.
+\end{proof}

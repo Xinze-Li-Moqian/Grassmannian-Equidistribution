@@ -1,4 +1,4 @@
-\section{Varying a current and keeping the orbits on one surface}\label{sec:fixed}
+\section{Approximation by periodic orbits}\label{sec:fixed}
 
 A current specifies an intersection pattern. Even when every
 periodic pair has a unique axis, a limit current may admit several
@@ -9,9 +9,9 @@ specified. By Lemma~\ref{lem:unique} the results of
 Section~\ref{sec:currents} apply.
 
 \subsection{One test at the original metric}
-Let $\mathcal I_g$ denote the invariant probabilities and
-$\Iev_g$ the even ones. As before $\Orb_g$ is the closure of
-individual oriented periodic probabilities. The hypothesis in
+Recall from Definition~\ref{def:admissible} that $\Iev_g$ consists
+of even invariant probabilities. Here $\Orb_g$ is the weak closure
+of individual oriented periodic probabilities. The hypothesis in
 the next result is automatic for $m=\LiouvilleProb g$.
 
 \begin{proposition}\label{prop:extend}
@@ -84,7 +84,7 @@ For a fixed conformal class, work in its relatively open set
 $\IntN_{\Fam}$. Regard all probabilities as elements of the
 compact metrizable space $Y=\Prob(\Rays)$ by sending a unit vector
 to its positive ray. The graph of $h\mapsto\Iev_h$ is closed by
-continuity of every fixed-time map. For a closed ball $B\subset Y$
+Lemma~\ref{lem:closed-graph}. For a closed ball $B\subset Y$
 the set
 \[
            \{h\in\IntN_{\Fam}:\Iev_h\cap B\ne\varnothing\}
@@ -132,7 +132,8 @@ hyperbolic oriented closed geodesic with
 $d(m,\posorb\gamma)<1/n$. This condition is open. Otherwise,
 at a sequence of nearby metrics choose violating probabilities.
 A subsequential limit is even and invariant at $g$, and a strict
-witness for it continues to the nearby metrics, a contradiction.
+witness for it continues to the nearby metrics by
+Lemma~\ref{lem:persistence}, a contradiction.
 The preceding argument proves that $\mathcal B_n$ is dense in
 each $\IntN_{\Fam}$.
 

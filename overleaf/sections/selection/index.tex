@@ -67,10 +67,6 @@ its area average on $M$ minus $\epsilon$. Thus we require
     >
     \frac{1}{\Ar{g}}\int_M f\,\areaform{g}-\epsilon .
 \end{equation}
-We call a periodic orbit \emph{nondegenerate at a marked period}
-if the transverse return at that period has no eigenvalue $1$.
-We use the primitive period unless another period is specified.
-
 \begin{lemma}\label{lem:witness}
 The metrics admitting a nondegenerate closed geodesic satisfying
 \eqref{eq:witness} form an open set whose intersection with every
@@ -78,36 +74,23 @@ conformal class is dense in that class.
 \end{lemma}
 
 \begin{proof}
-The implicit function theorem on a transverse disk continues a
-nondegenerate return, with its period, for all nearby metrics.
-The strict inequality persists by continuous dependence. If a
-continued period is a multiple of the primitive period, the latter
-return is still nondegenerate.
+By Lemma~\ref{lem:persistence} the orbit continues and its
+arclength average varies continuously. The strict inequality persists.
 
-Fix $g$ and put $g_t=e^{2tf}g$. Take the mod two, codimension one
-widths $\omega_p$ on the component of boundaries. We use three
-facts for closed connected surfaces. Each width is continuous in
-the metric. It is a finite positive integer combination of lengths
-of immersed closed geodesics. Finally,
-\begin{equation}\label{eq:weyl}
-    \frac{\omega_p(g)}{\sqrt{p\Ar g}}\longrightarrow c>0
-\end{equation}
-with the same $c$ for all metrics. See Chodosh--Mantoulidis
-\cite[Theorem~1.2 and Lemma~2.4]{CM} and
-Liokumovich--Marques--Neves \cite[Theorem~1.1]{LMN}. Neither
-result requires an orientation. For any sufficiently small $b>0$,
+Fix $g$ and put $g_t=e^{2tf}g$. By Theorem~\ref{thm:widths},
+for any sufficiently small $b>0$,
 the continuous function
 \[
-   w_p(t)=\log\frac{\omega_p(g_t)}{\sqrt{\Ar{g_t}}}
+   w_p(t)=\log\frac{\Width p(g_t)}{\sqrt{\Ar{g_t}}}
                  +\frac{\epsilon t}{2}
 \]
 has $w_p(b)>w_p(0)$ once $p$ is large. We have used
 \eqref{eq:weyl} only at the two endpoints.
 
-For each realization $\omega_p(g_t)=\sum_i m_i\Len{g_t}(\gamma_i)$,
+For each realization $\Width p(g_t)=\sum_i m_i\Len{g_t}(\gamma_i)$,
 subdivide each $\gamma_i$ into nonzero segments shorter than the
 injectivity radius. Let $x$ denote the collection of vertices.
-In the formula for $w_p(t)$ replace $\omega_p(g_t)$ by the
+In the formula for $w_p(t)$ replace $\Width p(g_t)$ by the
 weighted sum of $g_t$-distances between consecutive vertices
 around each curve. This gives a smooth function $G(t,x)$ near
 the realizing configuration. There are only countably many

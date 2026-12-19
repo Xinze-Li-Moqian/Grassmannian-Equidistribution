@@ -27,7 +27,7 @@ put
 \]
 Write $\Fam$ for any such class with its relative topology.
 A generic property holds on a residual set in the specified space.
-The same set of metrics works throughout.
+The same set of metrics works in all four theorems.
 
 Let $\pi:S^gM\to M$ be the unit tangent bundle projection,
 $\geoflow gt$ the geodesic flow and $R(x,v)=(x,-v)$ the reversal.
@@ -62,6 +62,10 @@ An $R$-invariant measure or distribution is \emph{even}.
 For compact metric $Y$, $\Prob(Y)$ denotes its Borel probabilities.
 We compare finite measures weakly on the common space of positive
 rays $\Rays=(TM\setminus0)/\R_{>0}$.
+
+A primitive closed geodesic traverses its orbit once. We recall the
+period conventions and the meaning of hyperbolicity in
+Section~\ref{sec:returns}.
 
 \begin{theorem}[Equidistribution in every conformal class]\label{thm:main}
 There exists a dense $G_\delta$ set $\mathcal R\subset\Met^\infty(M)$
@@ -128,15 +132,15 @@ Our two other results address different obstructions to
 conjugate points, let $\Noc$ be its complement and put
 \[
    \Conj_{\Fam}=\Conj\cap\Fam,\qquad
-   \IntN_{\Fam}=\operatorname{Int}_{\Fam}(\Noc\cap\Fam).
+   \IntN_{\Fam}=\Int_{\Fam}(\Noc\cap\Fam).
 \]
-Write $\mathcal P_g$ for the even flow-invariant probabilities
+Write $\AreaLifts_g$ for the even flow-invariant probabilities
 with projection $\AreaProbElement{g}$.
 
 \begin{theorem}[Rigidity of the projection]\label{thm:rigidity}
 For $g\in\mathcal R\cap\Conj$, every even flow-invariant
 distribution is determined by its projection. In particular
-$\mathcal P_g=\{\LiouvilleProb g\}$. For such a metric, if
+$\AreaLifts_g=\{\LiouvilleProb g\}$. For such a metric, if
 a sequence of even invariant probabilities projects to measures
 converging to $\AreaProbElement{g}$, the sequence itself converges to
 $\LiouvilleProb g$.
@@ -170,7 +174,9 @@ on an arbitrary closed surface in terms of actual self-intersections.
 See Corollary~\ref{cor:count}.
 
 \subsection{Strategy of the proof}\label{sec:outline}
-For metrics with conjugate points we first choose closed geodesics
+Section~\ref{sec:preliminaries} collects the facts about varying
+metrics, periodic orbits and widths that we need. For metrics
+with conjugate points we first choose closed geodesics
 by varying the metric against one function on $M$ at a time
 (Section~\ref{sec:selection}). The resulting measure has the right
 projection. Its support supplies the periodic vectors needed to

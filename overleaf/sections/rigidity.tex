@@ -1,14 +1,10 @@
-\section{Fourier analysis and rigidity along the flow}\label{sec:rigidity}
+\section{Rigidity in the presence of conjugate points}\label{sec:rigidity}
 
-Fix $g$ and suppress it in the notation for the flow. Write
-$\Kset_g$ for the vectors whose complete geodesics contain a pair
-of conjugate points. Neither point need occur at time zero. This
-set is invariant under the flow and reversal. It is open, also
-with respect to the metric. In fact the normal Jacobi solution
-with data $(0,1)$ at the earlier point changes sign at the later
-one, and the two strict signs persist under perturbation.
+Fix $g$ and suppress it in the notation for the flow. The open
+set $\Kset_g$ of Definition~\ref{def:conjugate} is invariant under
+the flow and reversal by Lemma~\ref{lem:conjugate-open}.
 
-We shall first show that every $\sigma\in\mathcal P_g$ has a
+We shall first show that every $\sigma\in\AreaLifts_g$ has a
 smooth, strictly positive density on $\Kset_g$. Thus the measure
 in Proposition~\ref{prop:base} will locate periodic orbits in
 \emph{every} open subset of this region. We shall then use these
@@ -130,7 +126,7 @@ number of base derivatives proves the claim.
 \subsection{Strict positivity on the conjugate region}
 
 \begin{proposition}\label{prop:positivity}
-For every smooth $g$ and every $\sigma\in\mathcal P_g$ the
+For every smooth $g$ and every $\sigma\in\AreaLifts_g$ the
 restriction of $\sigma$ to $\Kset_g$ has a smooth strictly
 positive density with respect to $\LiouvilleProb g$.
 \end{proposition}
@@ -202,11 +198,8 @@ vanishes at $0,\pi$ while $w=-\cos t$ changes sign.}
 \end{figure}
 
 \subsection{What an isolated periodic orbit detects}
-A periodic vector $z$ is \emph{isolated at the marked period}
-$T$ if $\Fix(\varphi_T)$ near $z$ consists only of its own
-orbit. A nondegenerate return suffices, by the implicit function
-theorem on a section. We do not impose a condition at any other
-period. Let $D_g$ be the set of such vectors in $\Kset_g$, allowing
+Use isolation in the sense of Definition~\ref{def:return}.
+We do not impose a condition at any other period. Let $D_g$ be the set of such vectors in $\Kset_g$, allowing
 $T$ to vary, and set
 \[
                 E_g=\Kset_g\cap\overline{D_g}.
@@ -283,7 +276,7 @@ $\symorb\gamma$.
 \end{corollary}
 \begin{proof}
 The probability from Proposition~\ref{prop:base} lies in
-$\mathcal P_g$ and is supported on the closure of the indicated
+$\AreaLifts_g$ and is supported on the closure of the indicated
 periodic vectors, including their reversals. By
 Proposition~\ref{prop:positivity} its support contains $\Kset_g$.
 This open set is nonempty, so Theorem~\ref{thm:criterion} applies

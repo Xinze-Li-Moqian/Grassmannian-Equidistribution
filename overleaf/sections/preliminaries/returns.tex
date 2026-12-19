@@ -1,0 +1,66 @@
+\subsection{Periodic orbits and Poincar\'e return maps}\label{sec:returns}
+
+A periodic vector $z$ has a least positive return time $T$, its
+\emph{primitive period}. Every marked period is $mT$ for an integer
+$m\ge1$. In a disk $\Sigma$ through $z$ transverse to the flow
+there is a unique return time $\tau(y)$ near $T$ for $y$ close
+to $z$, by transversality. The Poincar\'e map
+$\Phi(y)=\geoflow g{\tau(y)}y$ fixes $z$. Its $m$th iterate is
+defined as a germ at $z$, with return time near $mT$.
+
+\begin{definition}[Returns at a marked period]\label{def:return}
+The eigenvalues of $D_z\Phi$ are the multipliers of the primitive
+return. The orbit is \emph{hyperbolic} if neither multiplier has
+modulus one. It is \emph{nondegenerate at $mT$} if
+\[
+                       \det(D_z\Phi^m-I)\ne0.
+\]
+Unless a period is specified, nondegeneracy refers to $T$.
+We say that $z$ is \emph{isolated at $mT$} if some neighborhood
+$U$ of $z$ satisfies
+\[
+ U\cap\Fix(\geoflow g{mT})=U\cap\{\geoflow gt z:t\in\R\}.
+\]
+\end{definition}
+Changing the disk conjugates the return germs by sliding along
+orbits. Nondegeneracy at $mT$ excludes precisely the multipliers
+whose $m$th power is one. It implies primitive nondegeneracy.
+The converse can fail, for instance for a multiplier $-1$ and
+$m=2$. Nondegeneracy at all iterates excludes every root of unity.
+
+\begin{lemma}[Persistence]\label{lem:persistence}
+A return nondegenerate at $mT$ is isolated at $mT$. For all
+sufficiently close smooth metrics it continues uniquely on a
+fixed small transverse disk with period near $mT$. The period and
+the oriented and symmetrized orbit probabilities vary continuously.
+The continued marked return remains nondegenerate, and hyperbolicity
+persists if present.
+\end{lemma}
+\begin{proof}
+Work on $\Rays$. For this fixed $m$, transversality gives return
+maps near time $mT$ that vary continuously in $C^1$ with the
+metric, together with their return times. In disk coordinates the
+fixed point equation has invertible spatial derivative
+$D_z\Phi^m-I$. The implicit function theorem with parameters gives
+a unique nearby solution. Any point fixed by the time-$mT$ map
+near $z$ slides to a solution on the disk, proving isolation.
+Continuity of the derivative preserves the stated spectral
+conditions. Integrating continuous tests over the continued period
+and dividing by it gives weak continuity by \eqref{eq:orbits}.
+\end{proof}
+
+\begin{remark}[The normal holonomy]\label{rem:holonomy}
+The transverse linearization acts on the initial data of normal
+Jacobi fields. Indeed, varying unit initial data gives Jacobi
+fields with constant tangential component, and quotienting by
+the flow direction removes that component. Projecting back to the
+disk changes the variation only by a flow vector. In a parallel
+normal frame along one period, let $A$ propagate the scalar
+Jacobi data and let $\varepsilon=\pm1$ be the normal holonomy.
+Thus $D_z\Phi$ is represented by $\varepsilon A$. At period $mT$
+a fixed vector is equivalent to a nonzero solution with final
+data $\varepsilon^m$ times its initial data. This includes a
+one-sided orbit, whose lift to the orientation cover first closes
+after $2T$. In that case primitive nondegeneracy downstairs alone
+does not justify nondegeneracy upstairs.
+\end{remark}
