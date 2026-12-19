@@ -19,36 +19,36 @@
   \fill[MetWarm!24] \interface --(0,94)--(0,0)--cycle;
   \draw[black!60,line width=.5bp] (0,0) rectangle (192,94);
   \draw[black!90,line width=.94bp] \interface;
-  \node at (96,106) {$\Fam$};
-  \node[MetRed,font=\small] at (33,51) {$\Conj_{\Fam}$};
-  \node[MetBlue,font=\small] at (154,51) {$\IntN_{\Fam}$};
-  \node[MetRed] at (33,36) {$\Kset_g\ne\varnothing$};
-  \node[MetBlue] at (154,36) {$\Kset_g=\varnothing$};
+  \node at (96,106) {$\ConfClass{g_0}$};
+  \node[MetRed,font=\small] at (33,51) {$\Conj\cap\ConfClass{g_0}$};
+  \node[MetBlue,font=\small] at (154,51) {$\IntN{g_0}$};
+  \node[MetRed] at (33,36) {$\Kset_h\ne\varnothing$};
+  \node[MetBlue] at (154,36) {stable in $\ConfClass{g_0}$};
   \draw[line width=.62bp,dash pattern=on 2.6bp off 2bp] (92,48) circle (24bp);
   \node[pt] at (92,48) {};
   \node at (105,47) {$g$};
   \node[pt,fill=MetRed] at (79,39) {};
   \node[MetRed,above=2bp] at (79,39) {$h$};
   \node at (68,25) {$U$};
-  \draw[thin] (101,76)--(77,82) node[left=2bp] {$\partial_{\Fam}(\Noc\cap\Fam)$};
-  \node at (48,10) {$h\in U\cap\Conj_{\Fam}$};
+  \draw[thin] (101,76)--(77,82) node[left=2bp] {$\partial_{\ConfClass{g_0}}(\Noc\cap\ConfClass{g_0})$};
+  \node at (48,10) {$h\in U\cap\Conj$};
  \end{scope}
- \node[panel] at (96,-15) {(a) A neighborhood of $g\in\partial_{\Fam}(\Noc\cap\Fam)$};
+ \node[panel] at (96,-15) {(a) A relative neighborhood of $g$};
  \begin{scope}[shift={(322,0)}]
-  \node at (0,106) {$\Conj_{\Fam}\cup\IntN_{\Fam}$ is open and dense in $\Fam$};
+  \node at (0,106) {Their union is open and dense in $\ConfClass{g_0}$};
   \foreach \x/\col in {-56/MetRed,56/MetBlue}{
    \draw[branch,\col] ({.35*\x},96)--(\x,83);
    \draw[branch,\col] (\x,48)--(\x,35);
   }
-  \node[MetRed] at (-56,74) {$\Conj_{\Fam}$};
-  \node[MetBlue] at (56,74) {$\IntN_{\Fam}$};
+  \node[MetRed] at (-56,74) {$\Conj\cap\ConfClass{g_0}$};
+  \node[MetBlue] at (56,74) {$\IntN{g_0}$};
   \node at (-56,58) {Sections~\ref{sec:selection}--\ref{sec:rigidity}};
   \node at (56,58) {Sections~\ref{sec:crossings}--\ref{sec:fixed}};
   \node at (-56,25) {Theorem~\ref{thm:rigidity}};
   \node at (56,25) {Theorem~\ref{thm:individual}};
   \node[align=center] at (-56,6) {Generic projection\\rigidity};
   \node[align=center] at (56,6) {Individual orbit\\approximation};
-  \node[panel] at (0,-15) {(b) The two open sets};
+  \node[panel] at (0,-15) {(b) The two branches};
  \end{scope}
 \end{tikzpicture}
 \endgroup

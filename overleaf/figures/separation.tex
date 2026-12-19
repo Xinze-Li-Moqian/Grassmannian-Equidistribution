@@ -10,12 +10,12 @@
     (32,38)--(59,79)--(135,91)--(182,62)--(141,24)--(65,17)--cycle;
  \foreach \x/\y in {32/38,59/79,135/91,182/62,141/24,65/17,75/40,115/67}
     \node[pt] at (\x,\y) {};
- \node[HullBlue] at (101,50) {$H$};
+ \node[HullBlue] at (101,50) {$\pi\push K$};
  \draw[dashed,black!60] (182,0)--(182,100);
  \draw[dashed,AreaRed] (275,0)--(275,69);
  \node[pt,fill=AreaRed,label={[AreaRed]above:$\AreaProbElement g$}] at (275,69) {};
  \draw[<->,>=latex] (182,34)--node[above] {$\delta$}(275,34);
- \node[below] at (182,0) {$\sup_{\rho\in H}\rho(f)$};
+ \node[below] at (182,0) {$\sup_{\rho\in\pi\push K}\rho(f)$};
  \node[below] at (275,0) {$\int_M f\,\AreaProbElement g$};
 \end{tikzpicture}
 \endgroup

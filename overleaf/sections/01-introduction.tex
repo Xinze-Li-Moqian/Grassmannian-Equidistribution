@@ -19,15 +19,17 @@ to $I=[\pi/8,3\pi/8]$ tends to zero in (a) and to $1/8$ in (b).}
 \label{fig:sampling}
 \end{figure}
 
-Write $\Met^\infty(M)$ for the space of smooth Riemannian
-metrics with the $C^\infty$ topology. For any prescribed $g_0$
-put
+Write $\Met^\infty(M)$ for the space of smooth Riemannian metrics
+with the $C^\infty$ topology. The space $\Conf(M)$ of conformal
+structures on the fixed surface $M$ consists of the classes
 \[
-          \Fam_{g_0}=\{e^{2u}g_0:u\in C^\infty(M,\R)\}.
+ \ConfClass{g_0}=\{e^{2u}g_0:u\in C^\infty(M,\R)\},
+ \qquad g_0\in\Met^\infty(M).
 \]
-Write $\Fam$ for any such class with its relative topology.
+Each class carries the relative topology. We take no quotient
+by diffeomorphisms (Definition~\ref{def:conformal}).
 A generic property holds on a residual set in the specified space.
-The same set of metrics works in all four theorems.
+The same set of metrics will work in all four theorems.
 
 Let $\pi:S^gM\to M$ be the unit tangent bundle projection,
 $\geoflow gt$ the geodesic flow and $R(x,v)=(x,-v)$ the reversal.
@@ -69,7 +71,9 @@ Section~\ref{sec:returns}.
 
 \begin{theorem}[Equidistribution in every conformal class]\label{thm:main}
 There exists a dense $G_\delta$ set $\CommonSet\subset\Met^\infty(M)$
-such that $\CommonSet\cap\Fam$ is dense in every $\Fam$.
+such that, for every $\ConfClass{g_0}\in\Conf(M)$, the intersection
+$\CommonSet\cap\ConfClass{g_0}$ is a dense $G_\delta$ subset of
+$\ConfClass{g_0}$.
 For each $g\in\CommonSet$ there is a sequence of oriented
 primitive closed $g$-geodesics $\gamma_j$, with repetitions allowed,
 such that, writing $L_j=\Len g(\gamma_j)$,
@@ -91,14 +95,18 @@ orientations. Our goal is to control the oriented lifts while
 allowing the conformal class to be fixed in advance.
 
 One may even prescribe the metric and all its derivatives at
-finitely many points. More generally, for a closed set $P$ meeting
-every smooth immersed arc in a set of arclength zero, put
+finitely many points. More generally, fix a metric
+$g_0\in\Met^\infty(M)$ and a closed set $P\subset M$ meeting
+every smooth immersed arc in a set of arclength zero. Put
 \[
- \Fam_{g_0,P}=\{e^{2u}g_0:u\in C^\infty(M,\R),\
-                      u\text{ vanishes to all orders on }P\}.
+ \ConfClassJets{g_0}{P}
+   =\{e^{2u}g_0:u\in C^\infty(M,\R),\ \InfiniteJet P u=0\},
 \]
-The same set $\CommonSet$ meets every $\Fam_{g_0,P}$ in a dense
-$G_\delta$. See Section~\ref{sec:jets}.
+where $\InfiniteJet P u=0$ means that $u$ and all its derivatives
+vanish on $P$. This family depends on the jets of the chosen
+representative $g_0$ along $P$. For every such $g_0$ and $P$,
+$\CommonSet\cap\ConfClassJets{g_0}{P}$ is a dense $G_\delta$ in
+$\ConfClassJets{g_0}{P}$ (Section~\ref{sec:jets}).
 
 In particular periodic vectors are dense in $S^gM$ for
 $g\in\CommonSet$. This immediately allows a nearby initial
@@ -112,10 +120,10 @@ in $C^\infty$ and $T_j>0$ with
 \[
        (g_j)_x(v,v)=1,\qquad \geoflow{g_j}{T_j}(x,v)=(x,v).
 \]
-Moreover, for every $\Fam$ there is a dense $G_\delta$ set
-$\mathcal D_{\Fam}\subset\Rays$ such that for every $g\in\Fam$
-and every $(x,v)\in S^gM$ whose ray belongs to $\mathcal D_{\Fam}$
-we can choose all $g_j$ in $\Fam$.
+Moreover, for every $\ConfClass{g_0}\in\Conf(M)$ there is a dense
+$G_\delta$ set $\ClosingRays{g_0}\subset\Rays$ such that for every
+$g\in\ConfClass{g_0}$ and every $(x,v)\in S^gM$ whose ray belongs
+to $\ClosingRays{g_0}$ we can choose all $g_j$ in $\ConfClass{g_0}$.
 \end{theorem}
 
 Irie \cite[Theorem~1.5]{IrieDensity} proved generic density on the
@@ -130,10 +138,10 @@ perturbations.
 
 Our two other results address different obstructions to
 \eqref{eq:prefix}. Let $\Conj$ be the set of metrics admitting
-conjugate points, let $\Noc$ be its complement and put
+conjugate points and $\Noc$ its complement. Within a prescribed
+class $\ConfClass{g_0}$ we write
 \[
-   \Conj_{\Fam}=\Conj\cap\Fam,\qquad
-   \IntN_{\Fam}=\Int_{\Fam}(\Noc\cap\Fam).
+   \IntN{g_0}:=\Int_{\ConfClass{g_0}}\bigl(\Noc\cap\ConfClass{g_0}\bigr).
 \]
 For a distribution, invariance and projection are understood by
 duality on smooth tests as in Section~\ref{sec:measures}.
@@ -157,7 +165,8 @@ Section~\ref{sec:closing} where periodic vectors are dense
 everywhere yet the projected area has many even invariant lifts.
 
 \begin{theorem}[Individual oriented orbits]\label{thm:individual}
-For every $\Fam$ and \emph{every} $g\in\IntN_{\Fam}$ there are
+For every $\ConfClass{g_0}\in\Conf(M)$ and \emph{every}
+$g\in\IntN{g_0}$ there are
 geometrically distinct oriented primitive hyperbolic closed
 geodesics $\gamma_j$ such that
 \[
@@ -167,9 +176,14 @@ For $g\in\CommonSet\cap\Noc$ the same assertion holds with
 any even flow-invariant probability in place of $\LiouvilleProb g$.
 \end{theorem}
 
-The full-space interior of $\Noc$ lies in the union of the
-relative interiors above. The second assertion holds in
-particular for generic metrics in each $\IntN_{\Fam}$.
+For each $\ConfClass{g_0}\in\Conf(M)$ we have
+\[
+ \bigl(\Int_{\Met^\infty(M)}\Noc\bigr)\cap\ConfClass{g_0}
+       \subseteq \IntN{g_0}.
+\]
+The first assertion requires stability only under conformal
+perturbations. The second holds in particular for generic
+metrics in each $\IntN{g_0}$.
 The two assertions use different quantifiers. Neither requires
 uniform hyperbolicity or ergodicity of Liouville measure.
 We will also obtain a criterion for symmetrized equidistribution

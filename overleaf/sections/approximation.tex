@@ -3,9 +3,8 @@
 A current specifies an intersection pattern. Even when every
 periodic pair has a unique axis, a limit current may admit several
 lifts. We resolve this ambiguity by arranging the projection at
-the same time. Throughout this section $g$ belongs to
-$\IntN_{\Fam}$ for its conformal class $\Fam$ unless otherwise
-specified. By Lemma~\ref{lem:unique} the results of
+the same time. We first fix a class $\ConfClass{g_0}\in\Conf(M)$
+and a metric $g\in\IntN{g_0}$. By Lemma~\ref{lem:unique} the results of
 Section~\ref{sec:currents} apply.
 
 \subsection{One test at the original metric}
@@ -15,7 +14,7 @@ of individual oriented periodic probabilities. The hypothesis in
 the next result is automatic for $m=\LiouvilleProb g$.
 
 \begin{proposition}\label{prop:extend}
-Fix a conformal class $\Fam$, $g\in\IntN_{\Fam}$ and $m\in\Iev_g$.
+Fix $\ConfClass{g_0}\in\Conf(M)$, $g\in\IntN{g_0}$ and $m\in\Iev_g$.
 Suppose that for every $f\in C^\infty(M,\R)$
 there are $t_j\downarrow0$ and invariant probabilities for
 $h_j=e^{2t_jf}g$ converging to $m$. Then $m\in\Orb_g$.
@@ -88,19 +87,19 @@ sequence. Pass to a subsequence and remove multiple traversals.
 \end{remark}
 
 \subsection{A common set of metrics for all targets}
-For a fixed conformal class, work in its relatively open set
-$\IntN_{\Fam}$. Regard all probabilities as elements of the
+Fix $\ConfClass{g_0}\in\Conf(M)$ and work in its relatively open
+subset $\IntN{g_0}$. Regard all probabilities as elements of the
 compact metrizable space $Y=\Prob(\Rays)$ by sending a unit vector
 to its positive ray. The graph of $h\mapsto\Iev_h$ is closed by
 Lemma~\ref{lem:closed-graph}. For a closed ball $B\subset Y$
 the set
 \[
-           \{h\in\IntN_{\Fam}:\Iev_h\cap B\ne\varnothing\}
+           \{h\in\IntN{g_0}:\Iev_h\cap B\ne\varnothing\}
 \]
 is thus relatively closed by compactness. Avoid the boundaries of
 these sets for all balls of positive rational radius with centres
 in a fixed countable dense subset. This gives a residual set in
-$\IntN_{\Fam}$. At each of its points $g$, for every $m\in\Iev_g$
+$\IntN{g_0}$. At each of its points $g$, for every $m\in\Iev_g$
 and every $h_j\to g$ in this open set one can choose
 $m_j\in\Iev_{h_j}$ converging to $m$. Indeed each neighborhood
 of $m$ contains such a closed ball containing $m$ in its interior,
@@ -114,7 +113,7 @@ of the approximating orbits. The relative interior gives precisely
 the freedom to change curvature along a closed geodesic.
 
 \begin{lemma}\label{lem:interior-hyperbolic}
-For every conformal class $\Fam$ and every $g\in\IntN_{\Fam}$,
+For every $\ConfClass{g_0}\in\Conf(M)$ and every $g\in\IntN{g_0}$,
 all closed $g$-geodesics are hyperbolic.
 \end{lemma}
 \begin{proof}
@@ -163,28 +162,31 @@ A subsequential limit is even and invariant at $g$, and a strict
 witness for it continues to the nearby metrics by
 Lemma~\ref{lem:persistence}, a contradiction.
 By the continuity argument and Lemma~\ref{lem:interior-hyperbolic},
-$\OrbitOpen n\cap\IntN_{\Fam}$ is dense in $\IntN_{\Fam}$ for
-each class $\Fam$.
+$\OrbitOpen n\cap\IntN{g_0}$ is dense in $\IntN{g_0}$ for
+each $\ConfClass{g_0}\in\Conf(M)$.
 
 \begin{proposition}\label{prop:common}
 With $\BaseSet$ as in \eqref{eq:base-set}, the set
 \begin{equation}\label{eq:residual}
              \CommonSet=\BaseSet\cap
-                    \bigcap_{n\ge1}(\Conj\cup\OrbitOpen n).
+                    \bigcap_{n\ge1}(\Conj\cup\OrbitOpen n)
 \end{equation}
-is a dense $G_\delta$ in $\Met^\infty(M)$ and meets every
-$\Fam$ in a dense $G_\delta$. On $\CommonSet\cap\Noc$ every even
+is a dense $G_\delta$ in $\Met^\infty(M)$. For every
+$\ConfClass{g_0}\in\Conf(M)$, $\CommonSet\cap\ConfClass{g_0}$ is a
+dense $G_\delta$ in $\ConfClass{g_0}$. On $\CommonSet\cap\Noc$ every even
 invariant probability is a weak limit of individual oriented
 hyperbolic periodic probabilities.
 \end{proposition}
 \begin{proof}
-Each open factor in \eqref{eq:base-set} and each
-$\Conj\cup\OrbitOpen n$ meets every nonempty relatively open
-subset of every $\Fam$. For the former use
-Lemma~\ref{lem:witness}. For the latter such a subset either meets
-$\Conj$ or is contained in $\IntN_{\Fam}$. This proves density
-in each class and hence in the full space. Baire's theorem in
-each of the two spaces gives the asserted simultaneous genericity.
+Fix $\ConfClass{g_0}\in\Conf(M)$. By Section~\ref{sec:separation},
+$\BaseSet\cap\ConfClass{g_0}$ is a dense $G_\delta$ in this class.
+Each nonempty relatively open subset of $\ConfClass{g_0}$ either
+meets $\Conj$ or lies in $\IntN{g_0}$, where it meets $\OrbitOpen n$
+for each $n$. Thus each $(\Conj\cup\OrbitOpen n)\cap\ConfClass{g_0}$
+is relatively open and dense. Applying Lemma~\ref{lem:class-topology}
+to the intersection gives density in the chosen class. The set
+in \eqref{eq:residual} is independent of that choice, so it is dense
+in the full space as well, and is a $G_\delta$ there by construction.
 For $g\in\CommonSet\cap\Noc$ the conditions $\OrbitOpen n$ give
 successive hyperbolic approximants to each $m\in\Iev_g$ with
 errors less than $1/n$. Remark~\ref{rem:distinct} gives geometric
@@ -193,10 +195,28 @@ For $g\in\CommonSet\cap\Conj$, Corollary~\ref{cor:conj} applies.
 \end{proof}
 
 \subsection{Prescribing jets of the metric}\label{sec:jets}
-The set $\CommonSet$ in \eqref{eq:residual} also meets every $\Fam_{g_0,P}$ in
-a dense $G_\delta$. This space is Baire, since the factors
-vanishing to all orders on $P$ form a closed linear subspace of
-$C^\infty(M)$. The projection of \emph{every} invariant probability
+Fix $g_0\in\Met^\infty(M)$ and a closed set $P\subset M$ meeting
+every smooth immersed arc in a set of arclength zero. Recall that
+\[
+ \ConfClassJets{g_0}{P}\subseteq\ConfClass{g_0}\subseteq\Met^\infty(M),
+ \qquad \ConfClassJets{g_0}{\varnothing}=\ConfClass{g_0}.
+\]
+If $h=e^{2v}g_0$, then $\ConfClass h=\ConfClass{g_0}$, whereas
+$\ConfClassJets{h}{P}=\ConfClassJets{g_0}{P}$ precisely when
+$\InfiniteJet P v=0$. Indeed, in the coordinates of
+Lemma~\ref{lem:class-topology} based at $g_0$, the family
+$\ConfClassJets{h}{P}$ corresponds to
+\[
+       v+\{u\in C^\infty(M,\R):\InfiniteJet P u=0\}.
+\]
+The subspace in braces is closed since every derivative
+evaluation is continuous.
+By Lemma~\ref{lem:class-topology}, $\ConfClassJets{g_0}{P}$ is
+homeomorphic to this subspace and is therefore Baire.
+
+We show that the same $\CommonSet$ in \eqref{eq:residual} meets
+$\ConfClassJets{g_0}{P}$ in a dense $G_\delta$.
+The projection of \emph{every} invariant probability
 gives $P$ mass zero. Indeed, average $\mathbf1_P\circ\pi$ over a
 unit time interval and use the arclength hypothesis on $P$.
 
@@ -209,8 +229,11 @@ satisfies the original strict test. Choose the simple arc used
 to remove degeneracy off $P$. Both perturbations stay in the
 prescribed family.
 
-For the other branch take the interior relative to
-$\Fam_{g_0,P}$. In Lemma~\ref{lem:unique} the shortening can be
+For the other branch work in
+\[
+ \Int_{\ConfClassJets{g_0}{P}}\bigl(\Noc\cap\ConfClassJets{g_0}{P}\bigr).
+\]
+In Lemma~\ref{lem:unique} the shortening can be
 supported off $P$, as can the perturbation of the index form
 above. In Proposition~\ref{prop:extend} use only smooth $f$
 supported off $P$. These tests still suffice for separation.

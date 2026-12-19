@@ -78,7 +78,7 @@ ray tends to $d$.
 Full support of $\LiouvilleProb g$ and Theorem~\ref{thm:main}
 give density of periodic vectors for each $g\in\CommonSet$.
 In particular, for any prescribed $g$ and $z=(x,v)\in S^gM$
-one can take $h_j\to g$ in its conformal class and $h_j$-unit
+one can take $h_j\to g$ in $\ConfClass g$ and $h_j$-unit
 periodic vectors $z_j=(x_j,v_j)\to z$.
 
 For unrestricted metric perturbations choose diffeomorphisms
@@ -103,26 +103,30 @@ one with its original norm.}
 \label{fig:closing}
 \end{figure}
 
-To stay in $\Fam$, let $W$ be a nonempty relatively open subset
-of $\Fam$ and consider the set
+For the conformal assertion fix $\ConfClass{g_0}\in\Conf(M)$.
+For each nonempty relatively open $W\subset\ConfClass{g_0}$ consider
 \[
     U_W=\bigcup_{h\in W}\periodic(h)\ \subset\ \Rays
 \]
 where $\periodic(h)$ denotes the positive rays periodic for $h$.
-The union is dense by
-the first part. It is open even at a ray witnessed
+Since $W$ meets $\CommonSet$, some metric in $W$ has dense
+periodic rays. Thus $U_W$ is dense. It is open even at a ray witnessed
 by a degenerate orbit, since Lemma~\ref{lem:move} gives
 periodicity for every nearby ray by a perturbation in $W$.
-Intersect $U_W$ over a countable basis of nonempty open sets of
-$\Fam$ to obtain $\mathcal D_{\Fam}$. For each of its rays and
-\emph{every} $g\in\Fam$ choose witnessing $h_j\to g$ in that
-class. If $v$ is the $g$-unit representative of the ray, replace
-$h_j$ by $h_j/(h_j)_x(v,v)$. This constant change of scale
-preserves periodicity and makes the prescribed vector unit.
+Intersect the $U_W$ over a countable basis of nonempty open sets
+of $\ConfClass{g_0}$ to obtain a dense $G_\delta$ set
+$\ClosingRays{g_0}$ in $\Rays$. For each of its rays and
+\emph{every} $g\in\ConfClass{g_0}$ choose witnessing
+$h_j\in\ConfClass{g_0}$ with $h_j\to g$. If $v$ is the $g$-unit
+representative of the ray at $x$, set $g_j=h_j/(h_j)_x(v,v)$.
+This constant rescaling preserves periodicity and makes the
+prescribed vector unit. We still have $g_j\in\ConfClass{g_0}$
+and $g_j\to g$ smoothly.
 \end{proof}
 
 \begin{corollary}\label{cor:transversal}
-The same $\mathcal D_{\Fam}$ meets every smooth embedded surface
+For every $\ConfClass{g_0}\in\Conf(M)$ the same set
+$\ClosingRays{g_0}$ meets every smooth embedded surface
 in $\Rays$ in a residual subset of that surface. For
 $M=S^2,\mathbb{RP}^2$ or $\mathbb T^2$, every prescribed vector
 admits exact closing in its conformal class.

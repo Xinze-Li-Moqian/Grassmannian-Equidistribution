@@ -14,6 +14,8 @@
 \DeclareMathOperator{\Imag}{\mathbf{Im}}
 \DeclareMathOperator{\ev}{\mathbf{ev}}
 \DeclareMathOperator{\Met}{\mathbf{Met}}
+% Conformal structures on the fixed manifold, with no diffeomorphism quotient.
+\DeclareMathOperator{\Conf}{\mathbf{Conf}}
 \DeclareMathOperator{\Prob}{\mathbf{Prob}}
 \DeclareMathOperator{\Int}{\mathbf{Int}}
 \DeclareMathOperator{\supp}{\mathbf{supp}}
@@ -57,12 +59,21 @@
 \newcommand{\LiouvilleCurrent}[1]{\mathcal{L}_{#1}}
 \newcommand{\CountingCurrent}[1]{\eta_{#1}}
 
-% Metric classes, invariant measures and dynamical notation.
-\newcommand{\Fam}{\mathscr F}
+% Positive multipliers and their orbit through a representative metric.
+\newcommand{\ConfFactors}[1]{C^\infty(#1,\R_{>0})}
+\newcommand{\ConfClass}[1]{[#1]}
+% These metrics retain the infinite jet of the representative on the given set.
+\newcommand{\ConfClassJets}[2]{\ConfClass{#1}_{#2}}
+\newcommand{\InfiniteJet}[1]{j^\infty_{#1}}
+% The following sets depend only on the class, not on its representative.
+% Relative interior of the metrics without conjugate points, and closable rays.
+\newcommand{\IntN}[1]{\mathcal O_{\ConfClass{#1}}}
+\newcommand{\ClosingRays}[1]{\mathcal D_{\ConfClass{#1}}}
+
+% Metric regions, invariant measures and dynamical notation.
 \newcommand{\Conj}{\mathcal C}
 \newcommand{\Noc}{\mathcal N}
 \newcommand{\Kset}{\mathcal K}
-\newcommand{\IntN}{\mathcal O}
 \newcommand{\Iev}{\mathcal I^{\mathrm{ev}}}
 \newcommand{\Orb}{\mathcal Z}
 \newcommand{\Rays}{\mathbb P_+TM}

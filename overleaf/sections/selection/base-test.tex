@@ -23,10 +23,10 @@ Let $f\in C^\infty(M,\R)$ and $\epsilon>0$. The set in
 Definition~\ref{def:test-open} has the following properties.
 \begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
 \item $\TestOpen f\epsilon$ is open in $\Met^\infty(M)$.
-\item For every $g_0\in\Met^\infty(M)$,
+\item For every $\ConfClass{g_0}\in\Conf(M)$,
 \[
- \overline{\TestOpen f\epsilon\cap\Fam_{g_0}}^{\,\Fam_{g_0}}
-                      =\Fam_{g_0}.
+ \overline{\TestOpen f\epsilon\cap\ConfClass{g_0}}^{\,\ConfClass{g_0}}
+                      =\ConfClass{g_0}.
 \]
 \end{enumerate}
 \end{lemma}
@@ -39,7 +39,8 @@ necessary preserves both the average and nondegeneracy. This
 proves (i).
 
 \subsubsection{Conformal variation and the Weyl law}
-For (ii) fix $g\in\Fam_{g_0}$ and a relative neighborhood of $g$.
+For (ii) fix a class $\ConfClass{g_0}$, a metric $g\in\ConfClass{g_0}$
+and a relative neighborhood of $g$ in this class.
 Take $b>0$ so small that $g_t=e^{2tf}g$ belongs to this neighborhood
 for $0\le t\le b$. By Theorem~\ref{thm:widths} the function
 \[

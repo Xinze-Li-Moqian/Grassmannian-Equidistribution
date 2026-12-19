@@ -4,16 +4,85 @@ Throughout, $M$ is a closed connected smooth surface. We give
 $\Met^\infty(M)$ the topology of uniform convergence of the metric
 and all its derivatives in a finite system of relatively compact
 coordinate charts. It is open in the Fr\'echet space of smooth
-symmetric two-tensors. For any $g_0\in\Met^\infty(M)$ the map
+symmetric two-tensors and hence is a Baire space.
+
+\begin{definition}[Conformal classes]\label{def:conformal}
+The group $\ConfFactors M$ of positive smooth functions, with
+pointwise multiplication, acts on metrics by
 \[
- C^\infty(M,\R)\longrightarrow\Fam_{g_0},\qquad u\longmapsto e^{2u}g_0
+ \begin{aligned}
+ \ConfFactors M\times\Met^\infty(M)&\longrightarrow\Met^\infty(M),\\
+                   (\rho,g)&\longmapsto \rho g.
+ \end{aligned}
 \]
-is a homeomorphism onto the class with its relative topology.
-Indeed, the ratio of the area elements recovers $e^{2u}$.
-Both spaces of metrics are therefore Baire spaces. A residual
-set contains a countable intersection of open dense sets in the
-space under consideration. To obtain genericity in every $\Fam$ we
-will verify density of each open condition within each class.
+Two metrics $g,h$ are conformally equivalent if $h=e^{2u}g$ for
+some $u\in C^\infty(M,\R)$. Since every multiplier has this form,
+the conformal class of $g$ is its orbit
+\[
+           \ConfClass g=\{e^{2u}g:u\in C^\infty(M,\R)\}.
+\]
+The space of conformal structures on $M$ and the quotient map are
+\[
+ \Conf(M):=\frac{\Met^\infty(M)}{\ConfFactors M},
+ \qquad
+ \begin{aligned}
+ \Met^\infty(M)&\longrightarrow \Conf(M),\\
+              g&\longmapsto\ConfClass g .
+ \end{aligned}
+\]
+We keep $M$ fixed and take no further quotient by diffeomorphisms.
+\end{definition}
+
+Thus $\ConfClass{g_0}$ denotes both a point of $\Conf(M)$ and the
+fiber over that point. When varying a metric within this fiber we
+use the topology inherited from $\Met^\infty(M)$.
+
+\begin{lemma}[Topology of a conformal class]\label{lem:class-topology}
+For every $g_0\in\Met^\infty(M)$ the map
+\[
+ \begin{aligned}
+ C^\infty(M,\R)&\longrightarrow\ConfClass{g_0},\\
+ u&\longmapsto e^{2u}g_0
+ \end{aligned}
+\]
+is a homeomorphism for the relative $C^\infty$ topology.
+In particular, every conformal class is a Baire space.
+\end{lemma}
+\begin{proof}
+On a surface $g=e^{2u}g_0$ gives $\areaform g=e^{2u}\areaform{g_0}$.
+The inverse is therefore
+\[
+        g\longmapsto \frac12\log\left(\frac{\areaform g}{\areaform{g_0}}\right).
+\]
+The ratio of the two area densities is a positive smooth function,
+also on a nonorientable surface. Taking the area density is continuous
+in the $C^\infty$ topology by the local determinant formula.
+Multiplication, exponentiation and the logarithm on positive
+functions are continuous in this topology, so both maps are
+continuous. The conclusion follows since $C^\infty(M,\R)$ is a
+Fr\'echet space.
+\end{proof}
+
+A residual set contains a countable intersection of open dense
+sets. Even an open dense set of metrics can miss a whole fiber.
+For example, at a fixed point $x$ the condition that $g_x$ is
+not proportional to $(g_0)_x$ is open and dense among metrics
+and excludes $\ConfClass{g_0}$. To obtain Theorem~\ref{thm:main}
+we will use the same
+countable family of open conditions on $\Met^\infty(M)$ and
+prove density of each condition in every fiber
+(Figure~\ref{fig:conformal-quotient}).
+
+\begin{figure}[!htb]
+\centering
+\input{figures/conformal-quotient}
+\caption{The conformal quotient (schematic). The same set $\CommonSet$
+is dense in the space of metrics and meets every fiber in a dense
+$G_\delta$. The dots mark only a few members of each intersection.
+The curves depict the grouping of metrics by conformal class
+and carry no assumption about the local geometry of the quotient.}
+\label{fig:conformal-quotient}
+\end{figure}
 
 \begin{definition}[The conjugate region]\label{def:conjugate}
 For a unit vector $z$ let $\gamma_z$ be the complete geodesic with
@@ -22,22 +91,25 @@ if a nonzero Jacobi field vanishes at both. Put
 \[
  \Kset_g=\{z\in S^gM:\gamma_z\text{ has a pair of conjugate times}\}.
 \]
-Neither time has to be zero. We use the following subsets of the
-space of metrics and of a prescribed conformal class $\Fam$.
+Neither time has to be zero. The corresponding sets of metrics are
 \[
- \begin{aligned}
- \Conj&=\{g:\Kset_g\ne\varnothing\},&
- \Noc&=\{g:\Kset_g=\varnothing\},\\
- \Conj_{\Fam}&=\Conj\cap\Fam,&
- \IntN_{\Fam}&=\Int_{\Fam}(\Noc\cap\Fam).
- \end{aligned}
+ \Conj=\{g:\Kset_g\ne\varnothing\},\qquad
+ \Noc=\{g:\Kset_g=\varnothing\}.
+\]
+For $\ConfClass{g_0}\in\Conf(M)$ the metrics in this class that
+remain free of conjugate points under small conformal perturbations
+form the relative interior
+\[
+ \IntN{g_0}=\Int_{\ConfClass{g_0}}\bigl(\Noc\cap\ConfClass{g_0}\bigr).
 \]
 \end{definition}
 
 \begin{lemma}\label{lem:conjugate-open}
 The region $\Kset_g$ is open and invariant under the geodesic flow
-and reversal. The set $\Conj$ is open, and for every $\Fam$ the
-union $\Conj_{\Fam}\cup\IntN_{\Fam}$ is open and dense in $\Fam$.
+and reversal. The set $\Conj$ is open, and for every
+$\ConfClass{g_0}\in\Conf(M)$ the union
+$(\Conj\cap\ConfClass{g_0})\cup\IntN{g_0}$ is open and dense
+in $\ConfClass{g_0}$.
 \end{lemma}
 \begin{proof}
 The tangential component of a Jacobi field is affine, so it vanishes
@@ -50,17 +122,17 @@ of the metric, by continuous dependence of both differential
 equations. For a nearby metric $h$ use $(x,v/|v|_h)$ in place of
 $z=(x,v)$. This proves both openness assertions. Translation and
 reversal of time preserve the existence of the two zeros.
-Finally every relatively open set in $\Fam$ disjoint from $\Conj$
-lies in $\IntN_{\Fam}$, as illustrated in Figure~\ref{fig:metric-space}.
+Finally every relatively open set in $\ConfClass{g_0}$ disjoint
+from $\Conj$ lies in $\IntN{g_0}$ (Figure~\ref{fig:metric-space}).
 \end{proof}
 
 \begin{figure}[!htb]
 \centering
 \input{figures/metric-space}
-\caption{The topology is relative to $\Fam$. Every relative
+\caption{The topology is relative to $\ConfClass{g_0}$. Every relative
 neighborhood $U$ of a boundary metric $g$ contains a metric $h$
 with conjugate points. The boundary is schematic. The relative
-interior $\IntN_{\Fam}$ may be empty. The two arguments on the right supply dense
+interior $\IntN{g_0}$ may be empty. The two arguments on the right supply dense
 conditions within this same class.}
 \label{fig:metric-space}
 \end{figure}
