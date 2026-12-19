@@ -1,0 +1,186 @@
+\section{Varying a current and keeping the orbits on one surface}\label{sec:fixed}
+
+A current specifies an intersection pattern. Even when every
+periodic pair has a unique axis, a limit current may admit several
+lifts. We resolve this ambiguity by arranging the projection at
+the same time. Throughout this section $g$ belongs to
+$\IntN_{\Fam}$ for its conformal class $\Fam$ unless otherwise
+specified. By Lemma~\ref{lem:unique} the results of
+Section~\ref{sec:currents} apply.
+
+\subsection{One test at the original metric}
+Let $\mathcal I_g$ denote the invariant probabilities and
+$\Iev_g$ the even ones. As before $\Orb_g$ is the closure of
+individual oriented periodic probabilities. The hypothesis in
+the next result is automatic for $m=\LiouvilleProb g$.
+
+\begin{proposition}\label{prop:extend}
+Let $m\in\Iev_g$. Suppose that for every $f\in C^\infty(M,\R)$
+there are $t_j\downarrow0$ and invariant probabilities for
+$h_j=e^{2t_jf}g$ converging to $m$. Then $m\in\Orb_g$.
+\end{proposition}
+\begin{proof}
+Consider the compact convex set
+\[
+          Q=\{p\in\Orb_g:J_gp=J_gm\}.
+\]
+It is nonempty by Lemma~\ref{lem:lift} and \eqref{eq:mass}, and
+convex by Lemma~\ref{lem:unique}. We claim that for each smooth $f$
+there is $p\in Q$ such that $(\pi_\#p)(f)\ge(\pi_\#m)(f)$.
+
+Fix $f$. Along the sequence in the hypothesis write $t=t_j$,
+$h=e^{2tf}g$ and $m_t$ for the corresponding probabilities.
+Use the current of $m_t$ as the new target, setting
+\[
+               \beta_t=J_hm_t,\qquad b_t=\Len g(\beta_t).
+\]
+By Lemma~\ref{lem:lift} choose $p_t\in\Orb_g$ with
+$b_tJ_gp_t=\beta_t$. In particular the periodic orbits used to
+approximate $p_t$ all belong to the \emph{original} metric $g$.
+Apply \eqref{eq:stretch} in the two directions, using
+$\Len h(\beta_t)=1$, to get
+\begin{equation}\label{eq:two}
+     b_t\le\int_M e^{-tf}\,\dd(\pi_\#m_t),\qquad
+     1=b_t\Len h(J_gp_t)\le b_t\int_M e^{tf}\,\dd(\pi_\#p_t) .
+\end{equation}
+It follows first that $e^{-t\|f\|_\infty}\le b_t\le e^{t\|f\|_\infty}$.
+Any limit $p$ along a convergent subsequence of $p_t$ is therefore
+in $Q$ by Lemma~\ref{lem:J}. Multiplying the two integral bounds
+and expanding only the exponentials gives
+\[
+   1\le 1+t\big((\pi_\#p_t)(f)-(\pi_\#m_t)(f)\big)+O_f(t^2).
+\]
+The error is uniform for probabilities. Divide by $t$ and take the
+subsequence limit to prove the claim.
+
+By strict separation as in Proposition~\ref{prop:base}, there
+is a single $p\in Q$ with $\pi_\#p=\pi_\#m$. Since $Q$ is stable
+under reversal, $\sym p=(p+R_\#p)/2$ belongs to $Q$. It has
+both the projection and the current of $m$. By
+Corollary~\ref{cor:joint}, $\sym p=m$. Convexity has put this
+symmetrization in the closure of \emph{single oriented} orbits.
+\end{proof}
+
+\begin{figure}[!htb]
+\centering
+\input{figures/comparison}
+\caption{The target measure moves to a nearby metric. Its
+current, of $h$-length one, is realized up to the factor $b_t$
+by a periodic limit at $g$. The two length bounds are evaluated
+before passing to the limit in $t$.}
+\label{fig:comparison}
+\end{figure}
+
+Taking $m_t=\LiouvilleProb h$ gives $\LiouvilleProb g\in\Orb_g$
+at each relative interior point. Here and below an even probability
+in $\Orb_g$ is a limit along geometrically distinct primitive
+geodesics. Indeed a single oriented periodic probability is never
+even, since a geodesic cannot meet its reversal in the unit bundle.
+One geometric image gives at most two oriented probabilities.
+Consequently no image can occur infinitely often in an approximating
+sequence. Pass to a subsequence and remove multiple traversals.
+\subsection{A common set of metrics for all targets}
+For a fixed conformal class, work in its relatively open set
+$\IntN_{\Fam}$. Regard all probabilities as elements of the
+compact metrizable space $Y=\Prob(\Rays)$ by sending a unit vector
+to its positive ray. The graph of $h\mapsto\Iev_h$ is closed by
+continuity of every fixed-time map. For a closed ball $B\subset Y$
+the set
+\[
+           \{h\in\IntN_{\Fam}:\Iev_h\cap B\ne\varnothing\}
+\]
+is thus relatively closed by compactness. Avoid the boundaries of
+these sets for all balls of positive rational radius with centres
+in a fixed countable dense subset. This gives a residual set in
+$\IntN_{\Fam}$. At each of its points $g$, for every $m\in\Iev_g$
+and every $h_j\to g$ in this open set one can choose
+$m_j\in\Iev_{h_j}$ converging to $m$. Indeed each neighborhood
+of $m$ contains such a closed ball containing $m$ in its interior,
+and all nearby metrics meet that ball. One can take a closest
+point to $m$ in each $\Iev_{h_j}$. Proposition~\ref{prop:extend}
+now applies to all the targets at once.
+
+We next express this approximation by open conditions on the
+whole space of metrics. First note that at $g\in\IntN_{\Fam}$
+every closed orbit is nondegenerate at every marked period.
+If there were a nonzero periodic normal Jacobi field at some
+period, its index form would vanish. Use the function $a$ of
+Lemma~\ref{lem:witness} on a simple arc of the primitive orbit.
+For $e^{-2sa^2}g$ with small $s>0$ the same orbit is geodesic,
+the connection along it is unchanged, and the curvature there
+increases by $2s|\dd a|^2$. The same periodic normal field now
+has strictly negative index form. This contradicts minimality
+in the free homotopy class for the perturbed metric. The argument
+uses the normal field as a section, so it also covers a one-sided
+orbit.
+
+In fact a closed orbit without conjugate points that is
+nondegenerate at twice its primitive period $T$ is hyperbolic.
+In a parallel normal frame let $A\in\mathrm{SL}(2,\R)$ propagate
+Jacobi data over one period. The numbers $b_j=(A^j)_{12}$ are
+positive for $j\ge1$, since the solution with data $(0,1)$
+has no further zero. Thus $\operatorname{tr} A\ge2$. Indeed
+$b_{j+1}+b_{j-1}=(\operatorname{tr} A)b_j$ with $b_0=0$,
+so a smaller trace would make the positive sequence strictly
+concave with eventually negative increments. Equality would
+make the second return $A^2$ degenerate. The possible normal
+holonomy sign affects neither conclusion.
+
+Fix a compatible metric $d$ on $Y$. Let $\mathcal B_n$ consist of
+metrics $g$ such that for every $m\in\Iev_g$ there is a
+hyperbolic oriented closed geodesic with
+$d(m,\posorb\gamma)<1/n$. This condition is open. Otherwise,
+at a sequence of nearby metrics choose violating probabilities.
+A subsequential limit is even and invariant at $g$, and a strict
+witness for it continues to the nearby metrics, a contradiction.
+The preceding argument proves that $\mathcal B_n$ is dense in
+each $\IntN_{\Fam}$.
+
+\begin{proof}[Construction of the common residual set]
+Define
+\begin{equation}\label{eq:residual}
+             \mathcal R=\mathcal A\cap
+                    \bigcap_{n\ge1}(\Conj\cup\mathcal B_n).
+\end{equation}
+Each displayed open factor meets every nonempty relatively open
+subset of every $\Fam$. Indeed such a subset either meets
+$\Conj$ or is contained in $\IntN_{\Fam}$. This proves density
+in each class and hence in the full space. Baire's theorem in
+each of the two spaces gives the asserted simultaneous genericity.
+For $g\in\mathcal R\cap\Noc$ the conditions $\mathcal B_n$ give
+$\Iev_g\subset\Orb_g$. The observation following
+Proposition~\ref{prop:extend} gives geometric distinctness and
+proves Theorem~\ref{thm:individual}, since the approximants
+in $\mathcal B_n$ are hyperbolic. For $g\in\mathcal R\cap\Conj$ Corollary~\ref{cor:conj}
+applies.
+\end{proof}
+
+\subsection{Prescribing jets of the metric}\label{sec:jets}
+The set $\mathcal R$ above also meets every $\Fam_{g_0,P}$ in
+a dense $G_\delta$. This space is Baire, since the factors
+vanishing to all orders on $P$ form a closed linear subspace of
+$C^\infty(M)$. The projection of \emph{every} invariant probability
+gives $P$ mass zero. Indeed, average $\mathbf1_P\circ\pi$ over a
+unit time interval and use the arclength hypothesis on $P$.
+
+For Lemma~\ref{lem:witness} first subtract the minimum of $f$.
+Given $g$ in the family, choose $0\le\chi\le1$ smooth, zero
+near $P$, with $\alpha_g(f-\chi f)<\epsilon/3$. This persists
+near $g$. Apply the width argument there with $\chi f$ and
+tolerance $\epsilon/3$. Since $f\ge\chi f$, the resulting orbit
+satisfies the original strict test. Choose the simple arc used
+to remove degeneracy off $P$. Both perturbations stay in the
+prescribed family.
+
+For the other branch take the interior relative to
+$\Fam_{g_0,P}$. In Lemma~\ref{lem:unique} the shortening can be
+supported off $P$, as can the perturbation of the index form
+above. In Proposition~\ref{prop:extend} use only smooth $f$
+supported off $P$. These tests still suffice for separation.
+In fact for any smooth nonnegative $f$ the same cutoff loses
+arbitrarily little in the target integral and only decreases
+the integral on each competitor. The continuity argument for
+the compact sets $\Iev_h$ is unchanged. Thus the very same open
+conditions are dense in this family. This also proves the
+fixed-metric assertion of Theorem~\ref{thm:individual} throughout
+the corresponding relative interior.

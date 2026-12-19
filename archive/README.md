@@ -6,6 +6,7 @@ The current [manuscript](../overleaf/main.tex) and [Lean project](../formalizati
 
 | Edition | PDF | Source |
 |---|---|---|
+| Pre-compact edition, 47 pages (Overleaf `0da7531`) | [Paper](overleaf/2026-12-19-pre-compact/main.pdf) | [Complete LaTeX source](overleaf/2026-12-19-pre-compact/overleaf-source.zip) |
 | Reference edition with full proofs | [Paper](paper/main.pdf) | [LaTeX](paper/main.tex) · [Revision notes](paper/REVISION_NOTES.md) |
 | Yangyang Li’s handwritten draft | [Paper](handwritten_paper_Yangyang/main.pdf) | [LaTeX](handwritten_paper_Yangyang/main.tex) |
 | Original draft used for the audit | [Paper](paper/draft.pdf) | [Audit](audit/AUDIT.md) |

@@ -1,0 +1,172 @@
+\section{Choosing closed geodesics by a conformal variation}\label{sec:selection}
+
+The first task is to approximate area at a single metric by closed
+geodesics that survive small changes of the metric. We shall ask
+for just one strict inequality at a time. This allows the index of
+a width, its realizing curves and the metric at which we find
+them all to depend on a single test function.
+
+\subsection{A continuous choice of critical values}
+The length of a realizing family can fail to have a differentiable
+continuation. The next lemma uses only continuity of its value.
+
+\begin{lemma}\label{lem:first}
+Let $w:[0,b]\to\R$ be continuous with $w(b)>w(0)$. Suppose that
+at each $t\in(0,b)$ we are given at least one representation
+\[
+       w(t)=G(t,x),\qquad D_xG(t,x)=0,
+\]
+from a countable collection of smooth functions on open subsets of
+$\R\times\R^d$. The finite dimension $d$ may vary. At some given
+representation, $\partial_tG(t,x)\ge0$.
+\end{lemma}
+
+\begin{proof}
+For $w(0)<y<w(b)$ let $t_y$ be the first time $w$ reaches $y$.
+These times are strictly increasing with $y$. We show that, for
+each model $G$, the levels admitting a representation at $t_y$
+with $\partial_tG<0$ form a null set. Work on countably many
+relatively compact rectangular boxes on which $\partial_tG<0$.
+In dimension zero a box accounts for at most one such level.
+
+Assume the assertion in lower dimensions. First consider points
+where all spatial derivatives of orders $1,\ldots,d$ vanish.
+For two corresponding levels $y<z$ in the same box,
+\[
+ z-y=G(t_z,x_z)-G(t_y,x_y)
+ \le G(t_y,x_z)-G(t_y,x_y)\le C|x_z-x_y|^{d+1}.
+\]
+Covering the spatial box by $O(r^{-d})$ cubes of side $r$ gives
+total outer length $O(r)$. At a remaining point take the first
+nonzero spatial derivative, of order $j$ with $2\le j\le d$.
+A derivative of order $j-1$ vanishes there and has a nonzero
+partial derivative in one spatial coordinate. On its zero set
+solve for this coordinate, retaining $t$ as a parameter. At the
+critical points under consideration, substitution preserves both
+spatial criticality and $\partial_tG$. Countably many such charts
+and the induction hypothesis finish the proof, since the interval
+of levels has positive length.
+\end{proof}
+
+\begin{figure}[!htb]
+\centering
+\input{figures/first-hit}
+\caption{First hitting times order the two levels even if the
+selected value later decreases. On a box where $G_t<0$ the vertical
+difference at $t_y$ bounds $z-y$ from above. The two descending
+graphs on the right belong to the same smooth model.}
+\label{fig:first-hit}
+\end{figure}
+
+\subsection{A single base test}
+Write $\alpha_g=\dd\Ar g/\Ar g$ and use $\rho(f)$ for integration
+against a measure. For $f\in C^\infty(M,\R)$ and $\epsilon>0$ we
+seek a closed geodesic $\gamma$ with
+\begin{equation}\label{eq:witness}
+ (\pi_\#\symorb\gamma)(f)>\alpha_g(f)-\epsilon .
+\end{equation}
+We call a periodic orbit \emph{nondegenerate at a marked period}
+if the transverse return at that period has no eigenvalue $1$.
+We use the primitive period unless another period is specified.
+
+\begin{lemma}\label{lem:witness}
+The metrics admitting a nondegenerate closed geodesic satisfying
+\eqref{eq:witness} form an open set whose intersection with every
+conformal class is dense in that class.
+\end{lemma}
+
+\begin{proof}
+The implicit function theorem on a transverse disk continues a
+nondegenerate return, with its period, for all nearby metrics.
+The strict inequality persists by continuous dependence. If a
+continued period is a multiple of the primitive period, the latter
+return is still nondegenerate.
+
+Fix $g$ and put $g_t=e^{2tf}g$. Take the mod two, codimension one
+widths $\omega_p$ on the component of boundaries. We use three
+facts for closed connected surfaces. Each width is continuous in
+the metric. It is a finite positive integer combination of lengths
+of immersed closed geodesics. Finally,
+\begin{equation}\label{eq:weyl}
+    \frac{\omega_p(g)}{\sqrt{p\Ar g}}\longrightarrow c>0
+\end{equation}
+with the same $c$ for all metrics. See Chodosh--Mantoulidis
+\cite[Theorem~1.2 and Lemma~2.4]{CM} and
+Liokumovich--Marques--Neves \cite[Theorem~1.1]{LMN}. Neither
+result requires an orientation. For any sufficiently small $b>0$,
+the continuous function
+\[
+   w_p(t)=\log\frac{\omega_p(g_t)}{\sqrt{\Ar{g_t}}}
+                 +\frac{\epsilon t}{2}
+\]
+has $w_p(b)>w_p(0)$ once $p$ is large. We have used
+\eqref{eq:weyl} only at the two endpoints.
+
+For each realization subdivide the closed geodesics into nonzero
+segments shorter than the injectivity radius. Replace their lengths
+by the $g_t$-distances between consecutive vertices, with the last
+vertex joined to the first. Use this weighted sum in place of
+$\omega_p$ in $w_p$. The resulting function of $t$ and the
+vertices is smooth near the configuration. There are only countably
+many subdivision types, integer weights and coordinate charts.
+At the actual vertices the two endpoint terms cancel. Holding
+these vertices fixed, first variation gives the partial derivative
+\[
+    \frac{\sum_i m_i\int_{\gamma_i} f\,\dd s_{g_t}}
+         {\sum_i m_i\Len{g_t}(\gamma_i)}
+       -\alpha_{g_t}(f)+\frac{\epsilon}{2}.
+\]
+Apply Lemma~\ref{lem:first} to just the given realizations.
+One term of the weighted mean gives \eqref{eq:witness} at $g_t$.
+
+It remains to preserve this curve while removing degeneracy.
+Pass to its primitive parametrization for $h=g_t$. Distinct
+passages through the same point are transverse. Equal velocities
+would reduce the period and opposite velocities would force zero
+velocity at the intervening midpoint by uniqueness. The parameter
+pairs lie off a uniform neighborhood of the diagonal and are
+isolated, hence finite. Along a short embedded arc disjoint from
+the other passages, choose a smooth function $a$ supported in a
+thin tube, vanishing on the curve and with $\dd a$ nonzero on a
+subarc. This is the local construction in
+\cite[Lemma~2.6]{White}, cf.\ \cite[Proposition~4.5]{LiStaffa}. For $h_s=e^{2sa^2}h$ the metric and its first derivatives
+are unchanged along the orbit, while there
+\[
+             K_{h_s}=K_h-sB,\qquad B=2|\dd a|_h^2 .
+\]
+Use a parallel normal along one period $T$. A degenerate return
+at period $mT$ gives a nonzero scalar Jacobi solution $j_s$ with
+both endpoint data periodic or both antiperiodic, according to
+normal holonomy. For fixed $m$, subtraction of the equations and
+integration by parts show that the functions $\sqrt B\,j_s$ for
+distinct exceptional $s$ are orthogonal in $L^2[0,mT]$. None is
+zero by uniqueness on the subarc. Separability excludes all but
+countably many $s$, even after taking the union over $m$.
+Arbitrarily small remaining choices retain \eqref{eq:witness}.
+\end{proof}
+
+\subsection{From tests to one measure}\label{sec:separation}
+Fix a countable uniformly dense family of smooth real functions
+in $C(M,\R)$ and take $\epsilon=1/n$, $n\ge1$. The intersection
+$\mathcal A$ of the open sets in Lemma~\ref{lem:witness} is a
+dense $G_\delta$ in the space of smooth metrics and cuts every
+$\Fam$ in a dense $G_\delta$. Indeed, the space of metrics is open
+in a Fr\'echet space and $u\mapsto e^{2u}g_0$ identifies $\Fam$
+with $C^\infty(M)$.
+
+\begin{proposition}\label{prop:base}
+For $g\in\mathcal A$ the closed convex hull of the $\symorb\gamma$
+over nondegenerate closed geodesics contains a probability
+$\sigma$ with $\pi_\#\sigma=\alpha_g$.
+\end{proposition}
+\begin{proof}
+The projected hull is compact and convex in the weak topology.
+If it missed $\alpha_g$, strict separation and uniform approximation
+would give a test in the chosen family with value at $\alpha_g$
+strictly larger than its supremum on the projected hull. This
+contradicts \eqref{eq:witness} for large $n$.
+\end{proof}
+
+All probabilities in this hull are invariant under the flow and
+under reversal. We next determine what the one exact projection
+obtained above says about their supports.

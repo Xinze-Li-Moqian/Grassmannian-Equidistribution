@@ -1,379 +1,359 @@
-\section{Geodesic currents and angular rigidity}\label{sec:currents}
+\section{Geodesic currents and periodic approximation}\label{sec:currents}
 
-For $\chi(M)<0$ we shall choose weighted free homotopy classes
-converging to the Liouville current in the proof of
-Theorem~\ref{thm:individual}. What
-does this tell us about the directions of their closed geodesics?
+We now assume $g\in\Noc$. On the universal cover each lifted
+geodesic segment minimizes uniquely. Indeed the exponential map
+at any point is a local diffeomorphism. Its pullback metric on
+the tangent plane is complete, since the Gauss lemma bounds
+the radial coordinate of any Cauchy sequence and closed Euclidean
+disks are compact. The resulting local isometry is a covering
+of the simply connected universal cover, hence a diffeomorphism.
 
-We count crossings in two ways. The self-intersection number gives
-a lower bound for the frequency with which two short segments of
-the same geodesic meet. For an upper bound, observe that nearly parallel
-segments can meet only for a narrow range of relative positions.
-When the limiting orbital measure projects to area, the two bounds
-force the symmetrized directions to be uniformly distributed on
-almost every fiber (Proposition~\ref{prop:angular}).
+Each nontrivial free homotopy class $c$ has a shortest representative
+of length $\Len g(c)$. A constant speed minimizing sequence has
+a uniformly convergent subsequence, short joining segments preserve
+the class, and local shortening gives a geodesic. Conversely every
+closed geodesic minimizes in its class. If a lift joins $x$ to
+$\delta x$ in time $T$, then $d_g(x,\delta^n x)=nT$. In particular
+$\delta\ne1$. A competing loop of length $L$ lifting from $y$ to
+$\delta y$ gives $nT\le 2d_g(x,y)+nL$, whence $T\le L$.
 
-\subsection{Marked lengths and currents}\label{sec:current}
-For a nontrivial free homotopy class $c$, taken up to inversion,
-write $\Len{g}(c)$ for its minimum length, counting multiplicity.
+Except when establishing the sign of the Euler characteristic in
+Lemma~\ref{lem:unique}, we now assume $\chi(M)<0$. The purpose of
+using currents is to compare curves belonging to different metrics
+on a common space. A second use, for which the order of the two
+ends matters, will be to pass from convex combinations to individual
+orbits.
 
-\begin{lemma}\label{lem:minimizing}
-If $g$ has no conjugate points, every nontrivial class contains a
-closed geodesic, and every closed geodesic minimizes length in its class.
+\subsection{The endpoint map}\label{sec:endpoint}
+Fix an auxiliary hyperbolic metric. The deck group $\Gamma$ acts on
+the ideal circle of its universal cover. Write $\wc^+$ for ordered
+pairs of distinct ideal points, $\wc$ for unordered pairs and
+$q:\wc^+\to\wc$ for the quotient. A positive Radon measure invariant
+under $\Gamma$ on either space is called an oriented or unoriented
+\emph{geodesic current}, respectively. Convergence is tested on
+continuous compactly supported functions.
+
+\begin{lemma}\label{lem:ends}
+Each oriented $g$-line upstairs has an ordered pair of distinct
+ideal endpoints. The pair depends continuously on the initial
+vector and on $g$ in $\Noc$. Two distinct unoriented $g$-lines
+intersect if and only if their endpoints alternate on the ideal
+circle. In that case they cross once, transversely.
 \end{lemma}
+
 \begin{proof}
-Parametrize a minimizing sequence at constant speed on $[0,1]$.
-The speeds are bounded, so a subsequence converges uniformly.
-Short joining segments keep the limit in the same class, and
-lower semicontinuity of length shows that it minimizes. By local
-shortening, its arclength parametrization is geodesic.
+The auxiliary length of a $g$-segment is at most a constant $L$
+times the auxiliary distance of its endpoints. This holds locally
+uniformly in $g$ by metric comparison and minimization.
+Use normal coordinates $(r,u)$ about the auxiliary line through
+these endpoints. Its ambient metric is
+$\dd r^2+\cosh^2r\,\dd u^2$. Choose $\cosh R>2L$, $R>0$.
+An excursion beyond $|r|=R$ of auxiliary length $D$ has projected
+length at most $D/\cosh R$, so
+$D\le L(2R+D/\cosh R)$. The segment therefore stays within a
+uniform distance of the line. Its projection covers the chord.
+Any overshoot of the chord lies on a subarc starting and ending
+on the same normal, whose length is bounded by the same metric
+comparison. This gives a uniform Hausdorff bound for segments
+and their chords.
 
-To prove the second assertion, pass to the universal cover $\widetilde M$.
-In the absence of conjugate points each exponential map is a
-local diffeomorphism.
-By the Gauss lemma, the length of a path in the pullback metric
-bounds the change in its radial coordinate. Thus the pullback
-metric on the tangent plane is complete, so the exponential map
-is a covering and hence a diffeomorphism. Every lifted segment
-therefore minimizes uniquely.
+Exhaust a ray by segments and take a limit of the corresponding
+auxiliary rays from the initial point. The two-sided bound passes
+to the limit, since points in compact sets have bounded time
+parameters. Distinct hyperbolic rays from the same point separate,
+so the limiting endpoint is unique. The two ends of a complete
+$g$-line differ, as otherwise points arbitrarily far out on
+opposite rays would remain a bounded distance apart. Exhaustion
+gives the Hausdorff bound for lines as well. The same compactness
+argument with continuously varying initial data and metrics proves
+joint continuity.
 
-If a lift of a closed geodesic of length $T$ joins $x$ to $\delta x$
-for a deck transformation $\delta$, its iterates give
-$d_g(x,\delta^n x)=nT$. In particular $\delta$ is nontrivial.
-Orient a competitor of length $L$ and choose a lift joining $y$
-to $\delta y$. By the triangle inequality applied to $x,y,\delta^n y,
-\delta^n x$,
+We still have to show that distinct $g$-rays from one point have
+different endpoints. Otherwise two such rays and their common
+endpoint bound a Jordan domain in the closed disk. An open sector
+between them must stay inside it by uniqueness of segments.
+Its rays therefore all have the same endpoint, so up to radius
+$T$ the sector lies in a fixed-width hyperbolic tube of length
+$O(T+1)$. Its $g$-area is $O(T+1)$.
+
+Along each ray write $B_a$ for the normal Jacobi solution with
+data $(0,1)$ at time $a$. Both $B_0$ and $B_{-1}$ are positive
+for $t>0$. The Wronskian gives
 \[
-    nT\leq 2d_g(x,y)+nL .
+ (B_{-1}/B_0)'=-B_{-1}(0)/B_0^2,\qquad
+ \int_1^T B_0^{-2}\,\dd t\le
+           \frac{B_{-1}(1)}{B_{-1}(0)B_0(1)}.
 \]
-Letting $n\to\infty$ gives $T\leq L$.
+The bound is uniform on the initial circle. By H\"older's
+inequality $(T-1)^3\le(\int_1^T B_0\,\dd t)^2\int_1^T B_0^{-2}\,\dd t$.
+Since $B_0$ is the polar area density, the sector has superlinear
+area, a contradiction. Intersecting distinct lines now have four
+distinct ends and cross only once. Separation in the disk gives
+the assertion about their endpoints.
 \end{proof}
 
-For the rest of this section suppose $\chi(M)<0$. To compare
-geodesics for different metrics we fix an auxiliary hyperbolic
-metric on $M$. In the standard polygon presentation all vertices
-are identified. Taking a regular hyperbolic polygon with the
-prescribed number $n>4$ of sides and angle $2\pi/n$, we obtain
-a smooth metric even at the common vertex by the usual isometric
-side pairings.
+\begin{figure}[!htb]
+\centering
+\input{figures/endpoints}
+\caption{A minimizing line and its auxiliary hyperbolic line in
+the disk. The alternating pairs in (b) force a crossing. In (c)
+the endpoints do not alternate.}
+\label{fig:endpoints}
+\end{figure}
 
-An unoriented hyperbolic line in $\widetilde M$ is determined by
-an unordered pair of distinct points on the ideal boundary circle.
-A \emph{geodesic current} is a deck-invariant Radon measure on this
-space of pairs. We test convergence against continuous compactly
-supported functions. We also write $c$ for the current counting the
-distinct lifts of the underlying primitive hyperbolic geodesic,
-each with its traversal multiplicity. This description agrees
-with Bonahon's in terms of transverse measures
-\cite[Section~4.1]{Bonahon}. A small lifted transversal identifies
-with an open set of endpoint pairs, and changes of lift act by
-deck transformations. These charts identify the two weak topologies.
+\subsection{Pushing invariant measures to endpoints}
+For a finite invariant measure $m$ on $S^gM$ lift it locally to
+$S^g\widetilde M$. The lifted flow is free and proper by
+minimization. In a flow box the lift factors as $\dd T_m\,\dd t$,
+where $t$ is arclength and $T_m$ is the transverse measure.
+Changes of section translate $t$, so $T_m$ is a measure on the
+space of oriented unparametrized $g$-lines. Push it forward by
+the ordered endpoint map to obtain $J_g^+m$, and put
+$J_gm=q_\#J_g^+m$. For signed measures use linearity.
 
-Two pairs are \emph{linked} if their endpoints alternate. The
-intersection $i(\alpha,\beta)$ is the $\alpha\otimes\beta$ mass of a
-Borel fundamental domain for the diagonal deck action on ordered
-pairs of linked unoriented lines. We can choose representatives
-by the crossing point of the hyperbolic lines. Since the pairs are
-ordered, each transverse self-crossing counts twice. By Bonahon
-\cite[Propositions~4.4 and~4.5]{Bonahon}, positive multiples of
-single closed-curve currents are dense, and $i$ is continuous,
-symmetric and bilinear.
-
-For nonorientable $M$, regard $\alpha$ as a current $J\alpha$
-for the orientation subgroup of index two. A fundamental domain
-doubles, so $i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta)$.
-For density on $M$, let $\widehat c$ be a closed
-curve upstairs and $c$ its parametrized projection. We claim that
-$Jc=\widehat c+\tau_*\widehat c$, where $\tau$ is the covering
-involution. Indeed, the stabilizer of a hyperbolic axis is discrete
-and cyclic, acting by translations since a reflection would fix a
-point. For a two-sided primitive curve the axes split into two
-orbits upstairs. For a one-sided primitive curve the primitive
-period doubles upstairs, and the two equal summands account for
-both traversals downstairs. Further iterates multiply both sides
-equally. Thus if $w_n\widehat c_n\rightharpoonup J\alpha$, averaging
-over $\tau$ gives $(w_n/2)c_n\rightharpoonup\alpha$.
-
-\subsection{Ideal endpoints and the Liouville current}
-Let $g\in\mathcal N$. To read off crossings from the ideal circle, we first
-show that every lifted $g$-line stays at uniformly bounded Hausdorff
-distance from a hyperbolic line.
-
-Uniform metric comparison and minimization bound the hyperbolic
-length of each $g$-segment by a fixed multiple $L$ of the
-hyperbolic distance between its endpoints. In normal coordinates
-$(r,u)$ about the hyperbolic line through the endpoints, the metric
-is $\dd r^2+\cosh^2 r\,\dd u^2$. Choose $R>0$ with $\cosh R>2L$.
-An excursion outside $|r|\leq R$ of hyperbolic length $D$
-has projected length at most $D/\cosh R$. Thus
-\[
-    D\leq L(2R+D/\cosh R)\leq 2LR+D/2.
-\]
-Hence the arc stays within a fixed distance $C$ of the line.
-Its projection covers the hyperbolic chord. If the projection
-runs past either endpoint, the corresponding subarc begins and
-ends on the same normal within distance $C$ of the line. Its
-length is therefore at most $2LC$. This proves the uniform
-Hausdorff bound for segments.
-
-Exhaust a $g$-ray by segments and take a limit of the hyperbolic
-chords from its initial point. The bound passes to the limit in
-both directions since points in bounded sets have bounded parameters
-by metric comparison and minimization. Distinct hyperbolic rays
-from a point separate, so the limiting ray is unique. The $g$-ray
-converges to its ideal endpoint. The two
-ends of a line are distinct, since otherwise arbitrarily distant
-points on opposite rays would stay a bounded distance apart.
-Exhaustion by segments now gives the asserted bound for lines.
-The endpoint maps are continuous in the initial vector by the
-same subsequence argument, using continuous dependence on compact
-time intervals.
-
-We must still exclude two distinct $g$-rays from $x$ with the
-same ideal endpoint. If there were two, uniqueness of segments
-would make their union with the common endpoint a Jordan curve
-in the closed disk. Its interior lies in the open disk and its
-closure meets the ideal circle only at that endpoint. An open
-sector of directions at $x$ points into the interior. The rays in
-this sector cannot cross either bounding ray, so they all tend to
-the same endpoint. Thus the entire sector lies in a tube of fixed
-width about a single hyperbolic ray. Up to $g$-radius $T$ the tube
-is truncated at hyperbolic distance $O(T+1)$, so the sector has
-$g$-area $O(T+1)$ by metric comparison.
-
-In fact the area of every open sector grows faster than linearly.
-Along each ray let $z\in S^gM$ be the projection of its initial
-vector. The polar area density is $B_{z,0}$ from \eqref{eq:jacobi},
-and both $B_{z,0}$ and $B_{z,-1}$ are positive for $t>0$.
-
-Integrating the Wronskian identity
-$(B_{z,-1}/B_{z,0})'=-B_{z,-1}(0)/B_{z,0}^2$
-and applying H\"older's inequality, we obtain
-\[
-    \int_1^T B_{z,0}^{-2}\,\dd t\leq
-    \frac{B_{z,-1}(1)}{B_{z,-1}(0)B_{z,0}(1)},\qquad
-    (T-1)^3\leq\left(\int_1^T B_{z,0}\,\dd t\right)^2
-                   \int_1^T B_{z,0}^{-2}\,\dd t
-\]
-for $T>1$. The first bound is uniform by compactness of the
-circle of directions at $x$. Thus $\int_1^T B_{z,0}\,\dd t\ge
-c(T-1)^{3/2}$ uniformly in the direction. Integrating over the
-sector contradicts the linear area bound.
-
-Consequently, two distinct intersecting $g$-lines have four
-distinct endpoints. They meet transversely and only once, so
-their endpoints alternate on the ideal circle. Conversely, linked
-endpoints force a crossing by separation in the disk.
-
-We now construct the \emph{Liouville current} $C_g$. Lift
-$\Liouville{g}/(2\pi)$ locally to $S^g\widetilde M$. The lifted
-flow acts freely and properly by minimization. In flow boxes,
-translation invariance factors the lifted measure into arclength
-and a transverse measure on oriented lines. The transverse measures
-agree under changes of section. We add the two orientations and
-push the resulting measure forward by the endpoint map. The
-construction is equivariant. To see local finiteness, take a compact
-set of endpoint pairs. The corresponding hyperbolic lines all meet
-a common compact ball, so the $g$-lines meet a fixed enlargement
-of this ball. Each spends at least a unit of time in a further
-enlargement of finite Liouville mass.
-
-Across an arc of $g$-arclength $\dd s$, the transverse density on
-unoriented lines at angle $\theta$ is
-\begin{equation}\label{eq:crofton-density}
-    \frac{1}{\pi}\sin\theta\,\dd\theta\,\dd s,\qquad 0<\theta<\pi.
-\end{equation}
-The normal speed is $|\sin\theta|$, and each orientation
-contributes a factor $1/(2\pi)$. Integration in $\theta$ thus
-yields $2/\pi$ per unit of arclength.
-
-To compute intersections we may choose representatives by the
-actual crossing of the $g$-lines, even if several lines share
-endpoints. Indeed, the action on linked endpoint pairs is free,
-so the preimage of a fundamental domain under the endpoint maps
-is again a fundamental domain. For $i(c,C_g)$ we integrate
-\eqref{eq:crofton-density} along one full period of a lifted
-representative of $c$. The corresponding deck transformation
-$\delta$ fixes its two ideal endpoints. Labelling the translates
-by cosets of $\langle\delta\rangle$ counts each ideal axis with
-the prescribed multiplicity, even for a power. For $i(C_g,C_g)$
-we integrate against the transverse measure of the first line
-times arclength, of total mass $\Ar{g}$ downstairs. Hence
-\begin{equation}\label{eq:crofton}
-    i(c,C_g)=\frac2\pi\Len{g}(c),\qquad
-    i(C_g,C_g)=\frac2\pi\Ar{g}.
-\end{equation}
-Thus marked length extends continuously to currents by
-\begin{equation}\label{eq:length-current}
-    \Len{g}(\alpha)=\frac{\pi}{2}i(\alpha,C_g).
-\end{equation}
-
-\begin{lemma}\label{lem:length-bound}
-For $g,h\in\mathcal N$ we have
-\begin{equation}\label{eq:length-bound}
-    \Len{h}(C_g)\leq\frac1{2\pi}\int_{S^gM}|v|_h\,\dd\Liouville{g}(x,v).
-\end{equation}
-In particular, if $h=e^{2f}g$, then
-\begin{equation}\label{eq:conformal-bound}
-    \Len{h}(C_g)\leq\int_M e^f\,\dd\Ar{g}.
-\end{equation}
+\begin{lemma}\label{lem:J}
+These currents are locally finite. If $g_n\to g$ in $\Noc$ and
+invariant probabilities $m_n\weak m$ under radial identification,
+then $J_{g_n}^+m_n\weak J_g^+m$ and $J_{g_n}m_n\weak J_gm$.
 \end{lemma}
 \begin{proof}
-A $g$-line and an $h$-line with linked endpoints must meet,
-but now there may be several crossings. For a fixed $g$-line
-the tangent $h$-lines have transverse measure zero, as they form
-the image of a smooth one-parameter family in the two-dimensional
-space of $h$-lines. Thus almost every linked pair has at least
-one transverse crossing.
-
-Mark a transverse crossing and count these marked pairs modulo
-the deck group. This bounds $i(C_g,C_h)$ from above, since over a
-fundamental domain of linked pairs we count each pair once per
-crossing and we also admit unlinked pairs. Transverse crossings
-are locally smooth graphs over pairs of lines, so we can integrate
-this count in countably many charts. Choosing representatives by
-the marked point, we apply \eqref{eq:crofton-density} for $h$
-along the $g$-line. Integrating in angle yields $2|v|_h/\pi$
-per unit of $g$-arclength. Integrating against the first transverse
-measure and using \eqref{eq:length-current} proves
-\eqref{eq:length-bound}. For $h=e^{2f}g$ we have $|v|_h=e^f$
-on $S^gM$.
+The limit is invariant by finite-time continuous dependence.
+For $a\in C_c(\wc^+)$ the auxiliary lines in its support meet a
+common compact ball. All the corresponding lines for $h=g_n,g$
+therefore meet a fixed larger ball. Choose $\kappa\in C_c(\widetilde M)$
+nonnegative and equal to one on this ball and its unit
+neighborhoods for all these metrics. Write $e_h z$ for the
+ordered endpoints through $z$ and put
+\[
+ B_h(z)=\int_\R\kappa(\pi\geoflow ht z)\,\dd t,\qquad
+ H_h(z)=\frac{\kappa(\pi z)\,a(e_h z)}{\max(1,B_h(z))}.
+\]
+On compact initial sets the time support is uniformly bounded.
+The denominator is constant along a line and equals $B_h\ge2$
+whenever $a(e_hz)\ne0$. Thus $H_h$ integrates to $a(e_hz)$
+along that line. Summing $H_h$ over the lifts of each vector gives
+a continuous function downstairs whose integral against $m_h$
+is $(J_h^+m_h)(a)$. The sums are locally finite with a uniform
+finite set of possible terms, and they converge uniformly by
+Lemma~\ref{lem:ends}. This proves both assertions, since $q$ is
+proper.
 \end{proof}
 
-\subsection{Angular rigidity from short segments}\label{sec:angles}
-\begin{proposition}\label{prop:angular}
-Let $h_n\to g$ smoothly in $\mathcal O$. Let $\gamma_n$ be a closed
-$h_n$-geodesic in the class $c_n$ and $w_n>0$. Suppose
+For a primitive oriented class $c$, let $\eta_c^+$ count the
+distinct translates of the ordered endpoints of its axis. The
+stabilizer is infinite cyclic. It acts by translations along
+the auxiliary line, since a reversal of that line would have a
+fixed point. A generator may reverse the transverse orientation.
+A power $c^m$, $m\ge1$, has current $m\eta_c^+$. Write
+$\CountingCurrent c=q_\#\eta_c^+$, unchanged if $c$ is inverted.
+A lift of a $g$-geodesic in $c$ has the fixed ends of the
+corresponding deck transformation. Taking one marked period gives
+\begin{equation}\label{eq:normJ}
+  J_g^+\posorb\gamma=\frac{\eta_c^+}{\Len g(c)},\qquad
+  J_g\symorb\gamma=\frac{\CountingCurrent c}{\Len g(c)},\qquad
+  \LiouvilleCurrent g:=J_g\left(\frac{\Liouville g}{2\pi}\right)
+             =\Ar g\,J_g\LiouvilleProb g .
+\end{equation}
+
+\subsection{Intersection and length}\label{sec:crofton}
+For unoriented currents let $i(\alpha,\beta)$ be the product
+mass of a fundamental domain for the diagonal deck action on
+\emph{ordered} pairs of linked lines, meaning that the endpoints
+alternate. The auxiliary crossing gives such representatives.
+The action is free, since a stabilizer fixes the crossing.
+Define
 \[
-    w_nc_n\rightharpoonup C_g,\qquad
-    \nu_n=w_n\orbmeas{\gamma_n}\rightharpoonup\nu,\qquad
-    \pi_*\nu=\dd\Ar{g},
+                 \Len g(\alpha)=\frac{\pi}{2}
+                                i(\alpha,\LiouvilleCurrent g).
 \]
-where the second limit uses radial identification.
-Then $\nu=\Liouville{g}/(2\pi)$.
-\end{proposition}
+Our Liouville current is $2/\pi$ times the length-normalized
+one in the hyperbolic case \cite[Proposition~14]{BonahonCurrents}.
+
+\begin{lemma}\label{lem:crofton}
+For fixed $g$, $\Len g$ is continuous on positive currents.
+For $g,h\in\Noc$ and invariant probabilities $m,n$ of the
+$g$-flow one has
+\begin{align}
+ i(J_gm,J_gn)&=I(m,n),\label{eq:JI}\\
+ \Len g(J_gm)&=1,\qquad \Len g(\CountingCurrent c)=\Len g(c),
+                                                     \label{eq:mass}\\
+ \Len h(J_gm)&\le\int_{S^gM}|v|_h\,\dd m(x,v).\label{eq:stretch}
+\end{align}
+\end{lemma}
+
 \begin{proof}
-If we choose two starting points independently and uniformly
-in the parameter circle of $\gamma_n$, how often do the two
-segments of length $s$ starting there meet? Take $s>0$ less than a third of a common lower
-bound for the injectivity radii of $g$ and the $h_n$. Write
-$E_{h,s}$ for the ordered pairs of initial vectors whose forward
-$h$-geodesic segments on $[0,s]$ meet, including tangencies and
-endpoints. By uniqueness of short minimizing arcs, the segments
-are embedded and cross transversely at most once.
+For \eqref{eq:JI}, lift pairs of starting vectors, counting
+lifts modulo simultaneous deck transformations. Each pair of
+arcs that crosses downstairs has a unique such lift with crossing
+upstairs, by matching the two lifts at the crossing. For a pair
+of linked $g$-lines each of the starting times ranges over an
+interval of length $s$ preceding their unique intersection.
+Factoring the measures into $\dd T\,\dd t$ gives exactly $s^2$
+times the linked mass. Taking a fundamental domain by the actual
+crossing or by the auxiliary crossing gives the same integral,
+by partitioning according to the deck transformation relating
+the two choices. This argument takes the inverse image of a
+fundamental domain of linked pairs and makes no assumption of
+unique lines at fixed ends.
 
-Choose a lift $\widetilde\gamma_n$ and let $\delta$ be the deck
-transformation satisfying
-$\widetilde\gamma_n(u+\Len{h_n}(\gamma_n))=\delta\widetilde\gamma_n(u)$.
-Let $\Gamma$ be the deck group. Label the translates by
-$\Gamma/\langle\delta\rangle$. Each ideal axis occurs with the
-multiplicity of $c_n$, the index of $\langle\delta\rangle$ in
-the stabilizer of the original axis. Since the action on linked
-axes is free, $i(c_n,c_n)$ counts the ordered linked pairs of
-labels modulo the diagonal action of $\Gamma$.
-
-Fix an orientation for each segment. Each linked pair forces a
-transverse crossing. The starting parameters that place the
-crossing inside both segments form an open rectangle of area
-$s^2$ in $(\R/\Len{h_n}(\gamma_n)\mathbb Z)^2$.
-
-These rectangles are disjoint even when $\gamma_n$ is an iterate.
-Indeed, the starting parameters fix the two embedded segments.
-Their unique crossing determines the elapsed times and hence the
-parameters $u,v$ modulo the full period $\Len{h_n}(\gamma_n)$. For fixed representatives
-of $u,v$ and a lift $\widetilde x$ of the crossing,
-there are unique $a,b\in\Gamma$ with
-$a\widetilde\gamma_n(u)=\widetilde x=b\widetilde\gamma_n(v)$.
-Adding a full period to either parameter multiplies the corresponding element
-on the right by $\delta^{-1}$. Changing $\widetilde x$ multiplies
-both on the left by the same deck transformation. This recovers
-the ordered pair of labels modulo $\Gamma$. Averaging over the four
-choices of orientations, each of weight $1/4$, we find
+Along an arc of $h$-arclength $\dd s_h$ the transverse measure
+of $\Liouville h/(2\pi)$, summed over the two orientations, is
 \[
-    s^2w_n^2 i(c_n,c_n)\leq(\nu_n\otimes\nu_n)(E_{h_n,s}).
+               \frac1\pi\sin\theta\,\dd\theta\,\dd s_h,
+                       \qquad 0<\theta<\pi.
 \]
-Keep $s$ fixed and let $n\to\infty$. By continuous dependence
-and compactness of $[0,s]^2$, the meeting condition is closed
-jointly in the metric and the radially identified vectors.
-The closed-set bound for
-$\delta_{h_n}\otimes\nu_n\otimes\nu_n$, continuity of intersection
-and \eqref{eq:crofton} now imply
-\begin{equation}\label{eq:short-crossing}
-    \frac2\pi\Ar{g}\leq s^{-2}(\nu\otimes\nu)(E_{g,s}).
-\end{equation}
+Indeed the normal speed is $|\sin\theta|$. Integrating gives
+$2/\pi$ per unit length. For $h=g$ integrate this along the
+first lines against $T_m$, with each crossing marked modulo
+$\Gamma$. Multiplying back by arclength recovers mass one.
+This gives \eqref{eq:mass} using \eqref{eq:normJ}.
 
-Now fix $\dd\nu=\dd\Ar{g}(x)\,\dd\mu_x(v)$ and let $s\downarrow0$.
-Here $\mu_x$ is a probability on $S_x^gM$ for almost every $x$.
-In the plane, a segment of length $s$ in direction $w$ meets
-$[0,s]v$ precisely when it starts in $[0,s]v-[0,s]w$.
-To use this observation on $M$ we must account for the variation
-of $\mu_x$ with $x$.
+For $h\ne g$ linked endpoints still force an intersection.
+For a fixed $g$-line the tangent $h$-lines have zero transverse
+Liouville mass, since they are a smooth one-parameter image in
+the two-dimensional line space. Count all transverse intersections
+with multiplicity, allowing also unlinked pairs. This bounds the
+linked mass from above. Locally a transverse intersection is a
+smooth graph over the pair of lines. One may thus count marked
+intersections in countably many charts and integrate by Tonelli,
+choosing representatives by the marked point. The same density
+along the first line now gives $2|v|_h/\pi$ per unit $g$-time,
+which proves \eqref{eq:stretch}.
 
-A meeting requires $d_g(x,y)\leq2s$. Write $y=\exp_x(s\zeta)$
-and transport the second vector back to $w\in S_x^gM$ along
-the short radial segment.
-For almost every $x$, the image of $s^{-2}\dd\nu(y,\cdot)$ over
-this ball under the map to $(\zeta,w)$ converges weakly on
-$\overline B_2(0)\times S_x^gM$ to $\dd\zeta\,\dd\mu_x(w)$.
-In a local
-orthonormal frame take $x$ to be a common Lebesgue point of
-$F_a(y)=\int a\,\dd\mu_y$ for a countable dense family of continuous
-angular tests. Parallel transport changes angles by $O(s)$ in this
-frame, hence changes $a$ by $o(1)$ uniformly. For a product test
-$b(\zeta)a(w)$ the error in replacing
-$F_a(y)$ by $F_a(x)$ is bounded by
-\[
-    \|b\|_\infty s^{-2}
-    \int_{B_g(x,2s)}|F_a(y)-F_a(x)|\,\dd\Ar{g}(y)=o(1).
-\]
-The rescaled area Jacobian tends uniformly to one. Since the
-masses are uniformly bounded, we can pass from finite sums of
-product tests to arbitrary continuous tests by uniform approximation.
+For clarity, only a special case of continuity of intersection
+is needed. Choose $\chi\ge0$ continuous of compact support on
+the auxiliary plane with $\sum_{\delta\in\Gamma}\chi(\delta x)=1$,
+by normalizing a cutoff. On linked pairs take the value of
+$\chi$ at the auxiliary crossing and elsewhere take zero.
+This bounded kernel has compact support and is continuous off
+the diagonal of coincident lines. Indeed a crossing remaining
+in a fixed compact set gives an interior intersection in the
+limit. Its integral is the intersection number. The current
+$\LiouvilleCurrent g$ has no atoms, since at each point at most
+two directions have a given unordered pair of ends by
+Lemma~\ref{lem:ends}. The lifted Liouville measure, and hence
+its transverse measure, give this fiber zero mass. The diagonal
+therefore has zero limiting product mass. Weak convergence
+after inserting compact cutoffs in the two factors proves
+continuity of $\Len g$.
+\end{proof}
 
-A meeting at times $sp,sq$ with $0\leq p,q\leq1$ implies
-$\zeta=pv-qw+O(s)$ uniformly by Taylor expansion in normal
-coordinates at $x$. Thus the possible starting positions in the
-limit lie in the parallelogram spanned by $v$ and $-w$. Tensor
-the preceding weak limit with $\mu_x$ in $v$. For fixed
-$\varepsilon>0$, take the upper limit as $s\downarrow0$ using
-the closed-set bound for
-\[
-    \Dist\bigl(\zeta,[0,1]v-[0,1]w\bigr)
-    \leq\varepsilon
-\]
-and then let $\varepsilon\downarrow0$. The parallelogram lies in
-$\overline B_2(0)$ and has area $|\sin\angle(v,w)|$, including
-the degenerate case of parallel vectors.
-Since the rescaled masses are bounded uniformly in $x$ by
-$s^{-2}\Ar{g}(B_g(x,2s))\leq C$, reverse Fatou along a sequence
-realizing the upper limit gives
-\begin{equation}\label{eq:angular-bound}
-    \limsup_{s\downarrow0}s^{-2}(\nu\otimes\nu)(E_{g,s})
-    \leq\int_M\iint|\sin\angle(v,w)|\,\dd\mu_x(v)\,\dd\mu_x(w)\,\dd\Ar{g}(x).
-\end{equation}
+\begin{corollary}\label{cor:joint}
+On a closed surface of negative Euler characteristic without
+conjugate points, the pair $(\pi_\#m,J_gm)$ determines every
+even invariant finite measure $m$.
+\end{corollary}
+\begin{proof}
+The difference $\sigma$ of two candidates has zero projection
+and $J_g\sigma=0$. By bilinearity \eqref{eq:JI} gives
+$I(\sigma,\sigma)=0$. Apply Theorem~\ref{thm:energy}.
+\end{proof}
 
-For uniform directions the mean of $|\sin\angle(v,w)|$ is
-$2/\pi$, exactly the constant in \eqref{eq:short-crossing}.
-Any nonvanishing Fourier coefficient of positive even order
-lowers this mean. Indeed, in a local frame write
-$\widehat\mu_x(k)=\int e^{-ik\theta}\,\dd\mu_x(\theta)$.
-The integral of $\cos(2k(\theta-\phi))$ against
-$\dd\mu_x(\theta)\,\dd\mu_x(\phi)$ is $|\widehat\mu_x(2k)|^2$.
-Inserting the absolutely convergent expansion
+\subsection{When the periodic closure is convex}
+Write $\Orb_g$ for the weak closure of the probabilities
+$\posorb\gamma$ of \emph{individual oriented} closed geodesics.
+It is compact and invariant under reversal. Convexity will be
+a conclusion of the geometry.
+
+\begin{lemma}\label{lem:lift}
+For a nonzero positive oriented current $\beta^+$ put
+$\beta=q_\#\beta^+$. There is $p\in\Orb_g$ with
 \[
-    |\sin t|=\frac2\pi-\frac4\pi\sum_{k\geq1}
-    \frac{\cos(2kt)}{4k^2-1}
+           \Len g(\beta)\,J_g^+p=\beta^+,\qquad \Len g(\beta)>0.
 \]
-into \eqref{eq:angular-bound} and using \eqref{eq:short-crossing} gives
-\[
-    \frac2\pi\Ar{g}\leq\frac2\pi\Ar{g}
-    -\frac4\pi\sum_{k\geq1}
-    \frac{\int_M|\widehat\mu_x(2k)|^2\,\dd\Ar{g}(x)}{4k^2-1}.
-\]
-The moduli are independent of the frame. Each term in the sum
-must vanish, so all nonconstant even modes vanish almost everywhere.
-The kernel $|\sin t|$ has period $\pi$ and hence detects no odd
-modes. These vanish by reversal invariance, which passes from
-$\nu_n$ to $\nu$ and hence to almost every $\mu_x$. By Fourier
-uniqueness, $\dd\mu_x=\dd\theta/(2\pi)$ almost everywhere.
+Consequently the analogous assertion holds for unoriented currents.
+If an invariant probability $m$ gives, via $J_g^+m$, full measure
+to ordered pairs represented by just one oriented $g$-line, then
+$m\in\Orb_g$.
+\end{lemma}
+
+\begin{proof}
+We use the density of positive multiples of single oriented counting
+currents, in the form recalled in
+\cite[Section~3.4]{EPS}. The deck group is torsion-free and
+hyperbolic with boundary the ideal circle. Equivalently, for the
+auxiliary hyperbolic metric an oriented current times arclength
+gives a finite invariant measure downstairs, and individual
+periodic probabilities are dense among invariant probabilities
+for that flow \cite[Proposition~2.4]{CS}. This input concerns
+only the auxiliary metric. One can also pass to the orientation
+cover and project the approximating oriented probabilities.
+
+Choose $w_n\eta_{c_n}^+\weak\beta^+$ with $w_n>0$ and take any
+oriented $g$-representatives with probabilities $p_n$. By
+\eqref{eq:mass} and continuity,
+$w_n\Len g(c_n)\to\Len g(\beta)$. A convergent subsequence
+$p_n\weak p$, Lemma~\ref{lem:J} and \eqref{eq:normJ} give
+the formula. Its right side is nonzero. An unoriented current
+can be lifted by splitting the mass equally over the two orders.
+
+For the last assertion use $\beta^+=J_g^+m$, so $\Len g(\beta)=1$.
+The endpoint map on oriented unparametrized lines is proper,
+since the preimage of a compact set consists of lines meeting
+a fixed compact ball and is closed. The set of multiple fibers
+is Borel. Exhaust the endpoint space by compact sets and take
+images of pairs in a common fiber separated by at least $1/j$
+in a compatible metric on line space. The inverse on singleton
+fibers is continuous in the relative topology by properness.
+Thus $T_m=T_p$ and multiplication by $\dd t$ gives $m=p$.
+\end{proof}
+
+\begin{lemma}\label{lem:unique}
+Suppose $g$ lies in the interior of $\Noc$ relative to its
+conformal class. Then $\chi(M)<0$, each nontrivial class has a
+unique geodesic representative up to parameter shift and choice
+of orientation, and every periodic endpoint pair determines
+just one unoriented $g$-line. In particular $\Orb_g$ is convex.
+
+\end{lemma}
+\begin{proof}
+If two representatives have different images, choose a smooth
+nonnegative $f$ supported away from the first and positive
+somewhere on the second. For small $\epsilon>0$ the metric
+$e^{-2\epsilon f}g$ still has no conjugate points. The first
+geodesic is unchanged but the second curve is now a shorter
+competitor, contradicting minimality. If the images agree,
+a common embedded subarc identifies their primitive orbits by
+uniqueness of the geodesic equation. Such a subarc exists by
+the finiteness of primitive self-crossings. Equal lengths
+determine the multiplicities.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/shortening}
+\caption{The first curve remains geodesic under the conformal
+change. The second need only be a shorter competitor.}
+\label{fig:shortening}
+\end{figure}
+
+The universal cover is a plane, excluding $\chi(M)>0$.
+On the torus or Klein bottle take a nontrivial central deck
+transformation $\delta$. The smooth displacement
+$d_g(x,\delta x)$ descends to $M$. At a maximum, first variation
+makes the joining segment close smoothly downstairs. Its length
+is minimal in its class, so the maximum is also the minimum.
+Every point would lie on the unique representative, which is
+impossible. 
+
+Now let $\delta$ generate the stabilizer of a periodic pair and
+choose a $g$-axis $\ell$ for $\delta$ by minimizing in its class.
+All lines with these ends are disjoint or equal by
+Lemma~\ref{lem:ends}. They form a compact ordered family. Indeed,
+a $g$-line crossing $\ell$ meets each of them once, and the
+crossing coordinate is continuous and orders them by separation
+in the disk. Compactness follows from properness as above.
+The transformation $\delta^2$ preserves both ends and the
+transverse order, so it preserves each extremal line. These
+two lines give representatives of the class of $\delta^2$.
+By uniqueness they are deck translates of $\ell$. A translate
+with the same ends is obtained by an element of
+$\langle\delta\rangle$, hence equals $\ell$. The two extrema
+coincide. Squaring has accounted for one-sided geodesics.
+
+Compare the periodic strip assertion of
+\cite[Lemma~3.2]{GRgreen} on orientable surfaces.
+
+Every finite convex combination of oriented periodic probabilities
+has current supported on periodic pairs. Lemma~\ref{lem:lift}
+puts that combination in $\Orb_g$. Taking limits proves convexity.
 \end{proof}
