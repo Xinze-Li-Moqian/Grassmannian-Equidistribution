@@ -77,6 +77,14 @@ The same sequence satisfies
 $\sum_{j=1}^N\orbmeas{\gamma_j}/\sum_{j=1}^N L_j\weak\LiouvilleProb g$.
 \end{theorem}
 
+Projection gives equidistribution on $M$. For generic metrics in
+the full space this was proved by Li and Staffa
+\cite[Theorem~1.1]{LiStaffa} and by Liu and Liu
+\cite[Theorem~1.4]{LiuLiu}. The distinction in
+Figure~\ref{fig:sampling} persists even after averaging the two
+orientations. Our goal is to control the oriented lifts while
+allowing the conformal class to be fixed in advance.
+
 One may even prescribe the metric and all its derivatives at
 finitely many points. More generally, for a closed set $P$ meeting
 every smooth immersed arc in a set of arclength zero, put
@@ -105,7 +113,12 @@ and every $(x,v)\in S^gM$ whose ray belongs to $\mathcal D_{\Fam}$
 we can choose all $g_j$ in $\Fam$.
 \end{theorem}
 
-The second assertion holds for all rays on the sphere, projective
+Irie \cite[Theorem~1.5]{IrieDensity} proved generic density on the
+base under conformal perturbations. For the closing problem,
+Rifford \cite[Theorem~3 and Corollary~4]{Rifford} obtained a nearby
+periodic vector by a $C^1$-small conformal perturbation and used a
+pullback to prescribe the initial vector. We also use a pullback in
+the first assertion. The second assertion holds for all rays on the sphere, projective
 plane and torus (Corollary~\ref{cor:transversal}). We impose no
 upper bound on the periods and no localization condition on the
 perturbations.
@@ -156,9 +169,16 @@ We will also obtain a criterion for symmetrized equidistribution
 on an arbitrary closed surface in terms of actual self-intersections.
 See Corollary~\ref{cor:count}.
 
-\begingroup
-\definecolor{IntroGreen}{HTML}{005A36}
-\color{IntroGreen}
-\hypersetup{allcolors=IntroGreen}
-\input{sections/01-related}
-\input{sections/01-outline}\par\endgroup
+\subsection{Strategy of the proof}\label{sec:outline}
+For metrics with conjugate points we first choose closed geodesics
+by varying the metric against one function on $M$ at a time
+(Section~\ref{sec:selection}). The resulting measure has the right
+projection. Its support supplies the periodic vectors needed to
+determine its angular distribution by Fourier analysis
+(Section~\ref{sec:rigidity}). Without conjugate points we can
+record how often two geodesics cross by intersecting their endpoint
+currents. The projection and the current together determine an even
+invariant measure (Sections~\ref{sec:crossings} and~\ref{sec:currents}).
+In Section~\ref{sec:fixed} we arrange both data while approximating
+by individual orbits of the original metric. Section~\ref{sec:closing}
+constructs the length-weighted sequence and proves the closing results.
