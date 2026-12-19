@@ -1,4 +1,4 @@
-\subsection{Continuous selections of critical values}\label{sec:critical-values}
+\section{A selection principle for critical values}\label{sec:critical-values}
 
 \begin{definition}[Continuous selection of critical values]\label{def:critical-selection}
 Let $b>0$ and let $G_j:U_j\to\R$ be a countable family of smooth
@@ -21,10 +21,8 @@ of its representations. There exist $t\in(0,b)$ and a
 $\partial_tG_j(t,x)\ge0$.
 \end{lemma}
 
-The prescribed collection may consist of just one pair at each
-time. No continuity or measurability of these choices is needed.
-This freedom will allow us to keep the geometric meaning of the
-critical points.
+One may prescribe a single pair at each $t$ without any continuity
+or measurability assumption on the choice.
 
 \begin{proof}
 For $w(0)<y<w(b)$ set $t_y=\min\{t\in[0,b]:w(t)=y\}$.
@@ -33,7 +31,7 @@ pass through $y$ before it first reaches $z$. Thus $t_y<t_z$,
 even though $w$ need not be monotone. This order (Figure~\ref{fig:first-hit}) lets us
 estimate a difference of levels using only spatial derivatives.
 
-Fix a single model $G$ with $d$ spatial variables. We prove by
+Fix a function $G=G_j$ with $d$ spatial variables. We prove by
 induction on $d$ that the levels $y$ admitting any $x_y$ with
 \[
  G(t_y,x_y)=y,\qquad D_xG(t_y,x_y)=0,\qquad
@@ -52,11 +50,9 @@ one level.
 
 \begin{figure}[!htb]
 \centering
-\input{figures/first-hit}
-\caption{First hitting times give $t_y<t_z$ on the left.
-On the right the upper graph moves from the open point down to
-level $z$. The vertical gap at $t_y$ therefore bounds $z-y$ in
-\eqref{eq:level-bound}. Both graphs belong to one model.}
+\resizebox{.88\linewidth}{!}{\input{figures/first-hit}}
+\caption{First hitting times satisfy $t_y<t_z$ (left). The vertical
+gap at $t_y$ bounds $z-y$ in \eqref{eq:level-bound} (right).}
 \label{fig:first-hit}
 \end{figure}
 
@@ -77,7 +73,7 @@ $H=\partial_x^\alpha G$ satisfies $H=0$ and $\partial_{x_i}H\ne0$.
 For each such choice cover this part of $\{H=0\}$ by countably
 many implicit function charts $(t,u)\mapsto(t,x(t,u))$, solving
 for $x_i$ and keeping the other $d-1$ coordinates $u$.
-At every spatial critical point in a chart the restricted model
+At every spatial critical point in a chart the restriction
 $\widetilde G(t,u)=G(t,x(t,u))$ satisfies
 \[
  D_u\widetilde G=D_xG\,D_ux=0,\qquad
@@ -86,7 +82,6 @@ $\widetilde G(t,u)=G(t,x(t,u))$ satisfies
 The same first hitting times therefore work in dimension $d-1$.
 Induction and countable subadditivity prove the claim.
 
-Choose a level outside the union of these null sets over all
-models. At its first hitting time every representation has
-nonnegative time derivative, in particular any prescribed one.
+Choose a level $y$ outside the union of these null sets over all $j$. At its first hitting time $t_y$, every prescribed pair
+$(j,x)$ satisfies $\partial_tG_j(t_y,x)\geq0$.
 \end{proof}

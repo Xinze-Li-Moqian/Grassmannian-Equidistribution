@@ -11,7 +11,7 @@ might disappear under a homotopy.
 \begin{definition}[Crossing rate]\label{def:crossing}
 Choose $s>0$ with $10s<\inj(M,g)$, decreasing $s$ below if
 necessary. Let $\CrossPairs s$ be the set of ordered pairs $(z,z')$
-for which $\pi\varphi_u z$ and $\pi\varphi_v z'$ meet
+for which $\pi\FlowSymbol_u z$ and $\pi\FlowSymbol_v z'$ meet
 transversely with $0<u,v<s$. There is at most one such pair of
 times, by uniqueness of short minimizing segments. Denote the
 angle there by $\vartheta\in(0,\pi)$. For invariant finite real
@@ -104,12 +104,12 @@ smooth by induction. We need no bound uniform in $k$.
 Fix $k\ge1$ and put $b_k(\theta)=1-\cos(2k\theta)$.
 Let $\kappa(|u|)$ be a smooth radial probability density supported
 in the open unit disk of $\R^2$. Set
-$K_\epsilon(x,y)=\epsilon^{-2}\kappa(d_g(x,y)/\epsilon)$.
+$K_\varepsilon(x,y)=\varepsilon^{-2}\kappa(d_g(x,y)/\varepsilon)$.
 For close base points compare the two directions by parallel
 transport along the short joining segment, and write $\theta_{x,y}$
 for their angle. Consider
 \[
- A_\epsilon=\iint K_\epsilon(x,y)b_k(\theta_{x,y})
+ A_\varepsilon=\iint K_\varepsilon(x,y)b_k(\theta_{x,y})
                     \,\dd\sigma(x,v)\,\dd\sigma(y,w).
 \]
 In a local frame the cosine term uses the real part of
@@ -117,7 +117,7 @@ $a_{2k}(x)\overline{a_{2k}(y)}$ times a smooth phase factor
 equal to one on the diagonal. After a partition in the first
 variable the approximate identity gives
 \begin{equation}\label{eq:angular}
-          A_\epsilon\longrightarrow
+          A_\varepsilon\longrightarrow
                \|a_0\|_2^2-\|a_{2k}\|_2^2 .
 \end{equation}
 Indeed the kernel integrals in either variable are uniformly
@@ -130,7 +130,7 @@ $[0,s]^2$. Writing the two arcs as $\alpha(u),\beta(v)$,
 invariance replaces the integrand by
 \begin{equation}\label{eq:average-kernel}
  \frac1{s^2}\int_0^s\!\int_0^s
- K_\epsilon(\alpha(u),\beta(v))
+ K_\varepsilon(\alpha(u),\beta(v))
  b_k(\theta_{\alpha(u),\beta(v)})\,\dd u\,\dd v .
 \end{equation}
 For disjoint closed arcs this is eventually zero. For arcs
@@ -149,31 +149,31 @@ chart containing the ball of radius $4s$ about its initial point,
 with signed normal distance of uniformly bounded Hessian.
 This follows from the inverse function theorem with parameters
 and compactness of the unit bundle. If the kernel is ever nonzero
-and $\epsilon<s$, the second arc lies in this chart. Write
+and $\varepsilon<s$, the second arc lies in this chart. Write
 $r(v)$ for its signed distance coordinate. Then $|r'|\le1$,
 $|r''|\le C$, and wherever the kernel contributes,
 \[
- |r(v)|\le\epsilon,\qquad
- |\sin\theta_{\alpha(u),\beta(v)}|\le |r'(v)|+C\epsilon .
+ |r(v)|\le\varepsilon,\qquad
+ |\sin\theta_{\alpha(u),\beta(v)}|\le |r'(v)|+C\varepsilon .
 \]
 The latter estimate compares the transported normal with the
 gradient of signed distance. For fixed $v$ the relevant $u$ form
-a set of diameter at most $2\epsilon$. Since
+a set of diameter at most $2\varepsilon$. Since
 $b_k(\theta)\le2k^2\sin^2\theta$, the integral in
 \eqref{eq:average-kernel} is bounded by
 \[
- C_{k,s}\left(\epsilon+
-       \epsilon^{-1}\int_{|r|<\epsilon}|r'|^2\,\dd v\right).
+ C_{k,s}\left(\varepsilon+
+       \varepsilon^{-1}\int_{|r|<\varepsilon}|r'|^2\,\dd v\right).
 \]
-Truncate the identity function to $[-\epsilon,\epsilon]$, calling
-the result $q_\epsilon$. Integration by parts gives
+Truncate the identity function to $[-\varepsilon,\varepsilon]$, calling
+the result $q_\varepsilon$. Integration by parts gives
 \[
- \int_{|r|<\epsilon}|r'|^2\,\dd v
-  =[q_\epsilon(r)r']_0^s-\int_0^s q_\epsilon(r)r''\,\dd v
-  \le (2+Cs)\epsilon .
+ \int_{|r|<\varepsilon}|r'|^2\,\dd v
+  =[q_\varepsilon(r)r']_0^s-\int_0^s q_\varepsilon(r)r''\,\dd v
+  \le (2+Cs)\varepsilon .
 \]
 The chain rule holds almost everywhere, including almost every
-point of each level $r=\pm\epsilon$, where $r'=0$.
+point of each level $r=\pm\varepsilon$, where $r'=0$.
 
 Bounded convergence against total variation and
 \eqref{eq:angular} now give
@@ -217,8 +217,19 @@ crossing persists and disjoint closed arcs stay disjoint, jointly
 in the metric and the initial vectors. Weak convergence of the
 product measures, with the metric included as a point mass, and
 \eqref{eq:actual} give the limit $I(\rho,\rho)$ on this subsequence.
-In \eqref{eq:energy}, $a_0=1/\Ar g$. Equality with $2/(\pi\Ar g)$
-holds precisely when all other even coefficients vanish. This
-identifies $\rho$ with $\LiouvilleProb g$ and proves both assertions
-by compactness.
+Since $\pi\push\rho=\AreaProbElement g$, we have
+$a_0=1/\Ar g$ and $\norm{a_0}_2^2=1/\Ar g$. Along this subsequence,
+\eqref{eq:energy} gives
+\[
+\begin{aligned}
+ \lim_{n\to\infty}
+ \left(\frac{2}{\pi\Ar g}-\frac{D(\gamma_n,\gamma_n)}{L_n^2}\right)
+ &=\frac{2}{\pi\Ar g}-I(\rho,\rho)\\
+ &=\frac4\pi\sum_{k\geq1}\frac{\norm{a_{2k}}_2^2}{4k^2-1}
+ \geq0 .
+\end{aligned}
+\]
+Since $\rho$ is even, the sum vanishes precisely when
+$\rho=\LiouvilleProb g$. Applying this argument to every
+convergent subsequence proves both assertions by compactness.
 \end{proof}

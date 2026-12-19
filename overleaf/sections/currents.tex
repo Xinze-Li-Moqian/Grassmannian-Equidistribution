@@ -127,7 +127,7 @@ then $\OrientedMap{g_n}m_n\weak \OrientedMap{g}m$ and $\EndpointMap{g_n}m_n\weak
 \end{lemma}
 \begin{proof}
 The limit is invariant by Lemma~\ref{lem:closed-graph}.
-For $a\in C_c(\wc^+)$ the auxiliary lines in its support meet a
+For $\varphi\in C_c(\wc^+)$ the auxiliary lines in its support meet a
 common compact ball. All the corresponding lines for $h=g_n,g$
 therefore meet a fixed larger ball. Choose $\kappa\in C_c(\widetilde M)$
 nonnegative and equal to one on this ball and its unit
@@ -135,14 +135,14 @@ neighborhoods for all these metrics. Write $e_h z$ for the
 ordered endpoints through $z$ and put
 \[
  B_h(z)=\int_\R\kappa(\pi\geoflow ht z)\,\dd t,\qquad
- H_h(z)=\frac{\kappa(\pi z)\,a(e_h z)}{\max(1,B_h(z))}.
+ H_h(z)=\frac{\kappa(\pi z)\,\varphi(e_h z)}{\max(1,B_h(z))}.
 \]
 On compact initial sets the time support is uniformly bounded.
 The denominator is constant along a line and equals $B_h\ge2$
-whenever $a(e_hz)\ne0$. Thus $H_h$ integrates to $a(e_hz)$
+whenever $\varphi(e_hz)\ne0$. Thus $H_h$ integrates to $\varphi(e_hz)$
 along that line. Summing $H_h$ over the lifts of each vector gives
 a continuous function downstairs whose integral against $m_h$
-is $(\OrientedMap{h}m_h)(a)$. The sums are locally finite with a uniform
+is $(\OrientedMap{h}m_h)(\varphi)$. The sums are locally finite with a uniform
 finite set of possible terms, and they converge uniformly by
 Lemma~\ref{lem:ends}. This proves both assertions, since $q$ is
 proper.
@@ -263,7 +263,7 @@ $I(\sigma,\sigma)=0$. Apply Theorem~\ref{thm:energy}.
 
 \subsection{When the periodic closure is convex}
 \begin{notation}[Periodic probabilities]\label{not:periodic-closure}
-Write $\Orb_g$ for the weak closure of the probabilities
+Write $\Orb_g$ for the \weakstar{} closure of the probabilities
 $\posorb\gamma$ of \emph{individual oriented} closed geodesics.
 This closure is taken in $\Prob(S^gM)$.
 \end{notation}
@@ -321,14 +321,23 @@ of orientation, and every periodic endpoint pair determines
 just one unoriented $g$-line. In particular $\Orb_g$ is convex.
 \end{lemma}
 \begin{proof}
-If two representatives have different images, we can shorten
-one while preserving the other (Figure~\ref{fig:shortening}).
-Choose a smooth
-nonnegative $f$ supported away from the first and positive
-somewhere on the second. For small $\epsilon>0$ the metric
-$e^{-2\epsilon f}g$ still has no conjugate points. The first
-geodesic is unchanged but the second curve is now a shorter
-competitor, contradicting minimality. If the images agree,
+Suppose that two representatives $\gamma_1,\gamma_2$ have
+different images (Figure~\ref{fig:shortening}). Choose a smooth $u\geq0$ supported away from
+$\gamma_1$ and positive somewhere on $\gamma_2$. For small
+$\varepsilon>0$, the metric $h=e^{-2\varepsilon u}g$ has no conjugate
+points. Since $h=g$ near $\gamma_1$, this curve remains an
+$h$-geodesic. Both curves minimize length in their class for $g$.
+Thus
+\[
+\begin{aligned}
+ \Len h(\gamma_2)
+ &=\int_{\gamma_2}e^{-\varepsilon u}\,\LengthElement g\\
+ &<\Len g(\gamma_2)=\Len g(\gamma_1)=\Len h(\gamma_1),
+\end{aligned}
+\]
+contrary to the minimality of $\gamma_1$ in its free homotopy
+class for $h$.
+If the images agree,
 a common embedded subarc identifies their primitive orbits by
 uniqueness of the geodesic equation. Such a subarc exists by
 the finiteness of primitive self-crossings. Equal lengths

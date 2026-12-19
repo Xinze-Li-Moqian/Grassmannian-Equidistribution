@@ -27,7 +27,11 @@
 
 % Riemannian geometry. \geoflow takes the metric first and the time second.
 \newcommand{\dd}{\mathrm{d}}                     % Upright differential
-\newcommand{\geoflow}[2]{\varphi^{#1}_{#2}}
+% For a fixed metric the superscript may be suppressed.
+\newcommand{\FlowSymbol}{\Phi}
+\newcommand{\geoflow}[2]{\FlowSymbol^{#1}_{#2}}
+% Local Poincare return map on a transverse disk.
+\newcommand{\ReturnMap}{\Xi}
 
 % Arclength on a parametrized curve, of mass \Len g(\gamma) with
 % multiplicity. Divide by this length for the probability element.
@@ -52,7 +56,10 @@
 \newcommand{\Liouville}[1]{\mu_{#1}}
 \newcommand{\LiouvilleProb}[1]{\bar{\mu}_{#1}}
 \newcommand{\push}{_{\#}}
+% Weak convergence of measures and the weak-star topology on a dual.
+% Ordinary superscript * denotes a dual space or a pullback.
 \newcommand{\weak}{\rightharpoonup}
+\newcommand{\weakstar}{weak-\ensuremath{\star}}
 
 % Currents on ideal endpoint pairs. A superscript + keeps the order.
 % The Liouville current comes from \Liouville g/(2\pi), of mass \Ar g on S^gM.
@@ -78,6 +85,9 @@
 \newcommand{\Orb}{\mathcal Z}
 \newcommand{\Rays}{\mathbb P_+TM}
 \newcommand{\periodic}{\operatorname{Per}}
+% Periodic unit vectors nondegenerate at their primitive period and their closure in the unit bundle.
+\newcommand{\NondegPer}[1]{\periodic_{\mathrm{nd}}(#1)}
+\newcommand{\NondegClosure}[1]{\overline{\NondegPer{#1}}}
 \newcommand{\Fix}{\operatorname{Fix}}
 \newcommand{\dif}{\mathcal D'}
 \newcommand{\inj}{\operatorname{inj}}
@@ -99,7 +109,7 @@
 \newcommand{\SweepClass}{\bar\lambda}
 
 % Strict single-test conditions, their countable intersection, and the common residual set.
-\newcommand{\TestOpen}[2]{\mathcal U_{#1,#2}}
+\newcommand{\AdmissibleSet}[2]{\mathcal A_{#1,#2}}
 \newcommand{\BaseSet}{\mathcal A}
 \newcommand{\CommonSet}{\mathcal R}
 

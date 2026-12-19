@@ -1,11 +1,11 @@
-% A two-test image of the projected hull for the separating test f.
+% A two-test image of the projected hull for the separating test \varphi.
 \begingroup
 \definecolor{HullBlue}{HTML}{265A86}
 \definecolor{AreaRed}{HTML}{AA433B}
 \begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line join=round,
  line cap=round,pt/.style={fill=HullBlue,circle,inner sep=1.65bp}]
- \draw[-latex] (0,0)--(323,0) node[right] {$\rho(f)$};
- \draw[-latex] (0,0)--(0,98) node[above] {$\rho(\psi)$};
+ \draw[-latex] (0,0)--(323,0) node[right] {$\int_M \varphi\,\dd(\pi\push\sigma)$};
+ \draw[-latex] (0,0)--(0,98) node[above right] {$\int_M \psi\,\dd(\pi\push\sigma)$};
  \draw[HullBlue,line width=.9bp,fill=HullBlue!9]
     (32,38)--(59,79)--(135,91)--(182,62)--(141,24)--(65,17)--cycle;
  \foreach \x/\y in {32/38,59/79,135/91,182/62,141/24,65/17,75/40,115/67}
@@ -15,7 +15,7 @@
  \draw[dashed,AreaRed] (275,0)--(275,69);
  \node[pt,fill=AreaRed,label={[AreaRed]above:$\AreaProbElement g$}] at (275,69) {};
  \draw[<->,>=latex] (182,34)--node[above] {$\delta$}(275,34);
- \node[below] at (182,0) {$\sup_{\rho\in\pi\push K}\rho(f)$};
- \node[below] at (275,0) {$\int_M f\,\AreaProbElement g$};
+ \node[below] at (182,0) {$\sup_{\sigma\in K}\int_M \varphi\,\dd(\pi\push\sigma)$};
+ \node[below] at (275,0) {$\int_M \varphi\,\AreaProbElement g$};
 \end{tikzpicture}
 \endgroup

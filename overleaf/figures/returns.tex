@@ -25,7 +25,7 @@
     \node[point] at (64,13) {};
     \node[NearbyOrbit,left] at (62,14) {$y$};
     \node[point] at (66,27) {};
-    \node[NearbyOrbit,right] at (68,27) {$\Phi(y)$};
+    \node[NearbyOrbit,right] at (68,27) {$\ReturnMap(y)$};
     \node[panel] at (68,-13) {(a) Poincar\'e section};
   \end{scope}
   \begin{scope}[xshift=265pt,yshift=48pt]
@@ -33,11 +33,11 @@
     \node at (-63,23) {$\Sigma$};
     \node[point,label=above:$z$] at (0,13) {};
     \node[point,label=below:$y$] (a) at (-57,-11) {};
-    \node[point,label=below:$\Phi(y)$] (b) at (0,-20) {};
-    \node[point,label=below:$\Phi^2(y)$] (c) at (57,-11) {};
-    \draw[NearbyOrbit,-latex,line width=.9pt] (a) to[bend left=18] node[above] {$\Phi$} (b);
-    \draw[NearbyOrbit,-latex,line width=.9pt] (b) to[bend left=18] node[above] {$\Phi$} (c);
-    \node at (0,34) {$\Phi(z)=\Phi^2(z)=z$};
+    \node[point,label=below:$\ReturnMap(y)$] (b) at (0,-20) {};
+    \node[point,label=below:$\ReturnMap^2(y)$] (c) at (57,-11) {};
+    \draw[NearbyOrbit,-latex,line width=.9pt] (a) to[bend left=18] node[above] {$\ReturnMap$} (b);
+    \draw[NearbyOrbit,-latex,line width=.9pt] (b) to[bend left=18] node[above] {$\ReturnMap$} (c);
+    \node at (0,34) {$\ReturnMap(z)=\ReturnMap^2(z)=z$};
     \node[panel] at (0,-61) {(b) Two returns to the same disk};
   \end{scope}
 \end{tikzpicture}

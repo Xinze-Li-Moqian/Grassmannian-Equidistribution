@@ -9,15 +9,15 @@ Section~\ref{sec:currents} apply.
 
 \subsection{One test at the original metric}
 Recall from Definition~\ref{def:admissible} that $\Iev_g$ consists
-of even invariant probabilities. By Notation~\ref{not:periodic-closure}, $\Orb_g$ is the weak closure
+of even invariant probabilities. By Notation~\ref{not:periodic-closure}, $\Orb_g$ is the \weakstar{} closure
 of individual oriented periodic probabilities. The hypothesis in
 the next result is automatic for $m=\LiouvilleProb g$.
 
 \begin{proposition}\label{prop:extend}
 Fix $\ConfClass{g_0}\in\Conf(M)$, $g\in\IntN{g_0}$ and $m\in\Iev_g$.
-Suppose that for every $f\in C^\infty(M,\R)$
+Suppose that for every $\varphi\in C^\infty(M,\R)$
 there are $t_j\downarrow0$ and invariant probabilities for
-$h_j=e^{2t_jf}g$ converging to $m$. Then $m\in\Orb_g$.
+$h_j=e^{2t_j\varphi}g$ converging to $m$. Then $m\in\Orb_g$.
 \end{proposition}
 \begin{proof}
 Consider the compact convex set
@@ -25,11 +25,11 @@ Consider the compact convex set
           Q=\{p\in\Orb_g:\EndpointMap{g}p=\EndpointMap{g}m\}.
 \]
 It is nonempty by Lemma~\ref{lem:lift} and \eqref{eq:mass}, and
-convex by Lemma~\ref{lem:unique}. We claim that for each smooth $f$
-there is $p\in Q$ such that $(\pi\push p)(f)\ge(\pi\push m)(f)$.
+convex by Lemma~\ref{lem:unique}. We claim that for each smooth $\varphi$
+there is $p\in Q$ such that $(\pi\push p)(\varphi)\ge(\pi\push m)(\varphi)$.
 
-Fix $f$. Along the sequence in the hypothesis write $t=t_j$,
-$h=e^{2tf}g$ and $m_t$ for the corresponding probabilities.
+Fix $\varphi$. Along the sequence in the hypothesis write $t=t_j$,
+$h=e^{2t\varphi}g$ and $m_t$ for the corresponding probabilities.
 Use the current of $m_t$ as the new target
 (Figure~\ref{fig:comparison}), setting
 \[
@@ -41,18 +41,24 @@ approximate $p_t$ all belong to the \emph{original} metric $g$.
 Apply the stretch bound \eqref{eq:stretch} of Lemma~\ref{lem:crofton} in the two directions, using
 $\Len h(\beta_t)=1$, to get
 \begin{equation}\label{eq:two}
-     b_t\le\int_M e^{-tf}\,\dd(\pi\push m_t),\qquad
-     1=b_t\Len h(\EndpointMap{g}p_t)\le b_t\int_M e^{tf}\,\dd(\pi\push p_t) .
+     b_t\le\int_M e^{-t\varphi}\,\dd(\pi\push m_t),\qquad
+     1=b_t\Len h(\EndpointMap{g}p_t)\le b_t\int_M e^{t\varphi}\,\dd(\pi\push p_t) .
 \end{equation}
-It follows first that $e^{-t\|f\|_\infty}\le b_t\le e^{t\|f\|_\infty}$.
-Any limit $p$ along a convergent subsequence of $p_t$ is therefore
-in $Q$ by Lemma~\ref{lem:J}. Multiplying the bounds in \eqref{eq:two}
-and expanding only the exponentials gives
+The bounds in \eqref{eq:two} give
+$e^{-t\norm \varphi_\infty}\leq b_t\leq e^{t\norm \varphi_\infty}$,
+so $b_t\to1$. Pass to a subsequence along which $p_t\weak p$.
+Then $p\in Q$ by Lemma~\ref{lem:J}. Since $t>0$ and both measures have mass one,
+the two inequalities in \eqref{eq:two} give
 \[
-   1\le 1+t\big((\pi\push p_t)(f)-(\pi\push m_t)(f)\big)+O_f(t^2).
+ \int_M\frac{1-e^{-t\varphi}}{t}\,\dd(\pi\push m_t)
+ \leq\frac{1-b_t}{t}
+ \leq b_t\int_M\frac{e^{t\varphi}-1}{t}\,\dd(\pi\push p_t).
 \]
-The error is uniform for probabilities. Divide by $t$ and take the
-subsequence limit to prove the claim.
+Both integrands converge uniformly to $\varphi$. Passing to the limit
+in the two outer terms gives
+\[
+ \int_M \varphi\,\dd(\pi\push m)\leq\int_M \varphi\,\dd(\pi\push p).
+\]
 
 By strict separation as in Proposition~\ref{prop:base}, there
 is a single $p\in Q$ with $\pi\push p=\pi\push m$. Since $Q$ is stable
@@ -88,9 +94,10 @@ sequence. Pass to a subsequence and remove multiple traversals.
 
 \subsection{A common set of metrics for all targets}
 Fix $\ConfClass{g_0}\in\Conf(M)$ and work in its relatively open
-subset $\IntN{g_0}$. Regard all probabilities as elements of the
-compact metrizable space $Y=\Prob(\Rays)$ by sending a unit vector
-to its positive ray. The graph of $h\mapsto\Iev_h$ is closed by
+subset $\IntN{g_0}$. By sending each unit vector to its positive
+ray we regard all probabilities as elements of $Y=\Prob(\Rays)$.
+This space is compact and metrizable by Lemma~\ref{lem:weak-compactness}(i).
+The graph of $h\mapsto\Iev_h$ is closed by
 Lemma~\ref{lem:closed-graph}. For a closed ball $B\subset Y$
 the set
 \[
@@ -140,7 +147,7 @@ so a smaller trace would make the positive sequence strictly
 concave with eventually negative increments. Equality would
 make the second return $A^2$ degenerate. The possible normal
 holonomy sign affects neither conclusion by
-Remark~\ref{rem:holonomy}.
+Lemma~\ref{lem:holonomy}.
 \end{proof}
 This proves the fixed-metric assertion of Theorem~\ref{thm:individual}
 by Proposition~\ref{prop:extend} and Remark~\ref{rem:distinct}.
@@ -151,7 +158,7 @@ known to persist. This lets us formulate the approximation
 conditions in the full space of metrics.
 
 \begin{definition}\label{def:orbit-open}
-Fix a metric $d$ inducing the weak topology on $Y=\Prob(\Rays)$.
+Fix a metric $d$ inducing the \weakstar{} topology on $Y=\Prob(\Rays)$.
 For $n\ge1$ let $\OrbitOpen n$ consist of the smooth metrics $g$
 such that for every $m\in\Iev_g$ some oriented hyperbolic closed
 $g$-geodesic $\gamma$ satisfies $d(m,\posorb\gamma)<1/n$.
@@ -160,7 +167,7 @@ The condition in Definition~\ref{def:orbit-open} is open. Otherwise,
 at a sequence of nearby metrics choose violating probabilities.
 A subsequential limit is even and invariant at $g$, and a strict
 witness for it continues to the nearby metrics by
-Lemma~\ref{lem:persistence}, a contradiction.
+Lemma~\ref{lem:persistence}(ii)--(iv), a contradiction.
 By the continuity argument and Lemma~\ref{lem:interior-hyperbolic},
 $\OrbitOpen n\cap\IntN{g_0}$ is dense in $\IntN{g_0}$ for
 each $\ConfClass{g_0}\in\Conf(M)$.
@@ -178,8 +185,8 @@ invariant probability is a weak limit of individual oriented
 hyperbolic periodic probabilities.
 \end{proposition}
 \begin{proof}
-Fix $\ConfClass{g_0}\in\Conf(M)$. By Section~\ref{sec:separation},
-$\BaseSet\cap\ConfClass{g_0}$ is a dense $G_\delta$ in this class.
+Fix $\ConfClass{g_0}\in\Conf(M)$. By Corollary~\ref{cor:base-generic},
+$\BaseSet\cap\ConfClass{g_0}$ is residual in this class.
 Each nonempty relatively open subset of $\ConfClass{g_0}$ either
 meets $\Conj$ or lies in $\IntN{g_0}$, where it meets $\OrbitOpen n$
 for each $n$. Thus each $(\Conj\cup\OrbitOpen n)\cap\ConfClass{g_0}$
@@ -220,12 +227,24 @@ The projection of \emph{every} invariant probability
 gives $P$ mass zero. Indeed, average $\mathbf1_P\circ\pi$ over a
 unit time interval and use the arclength hypothesis on $P$.
 
-For Lemma~\ref{lem:witness} first subtract the minimum of $f$.
-Given $g$ in the family, choose $0\le\chi\le1$ smooth, zero
-near $P$, with $\int_M(f-\chi f)\,\AreaProbElement{g}<\epsilon/3$. This persists
-near $g$. Apply the width argument there with $\chi f$ and
-tolerance $\epsilon/3$. Since $f\ge\chi f$, the resulting orbit
-satisfies the original strict test. Choose the simple arc used
+For the density assertion of Lemma~\ref{lem:witness}, fix
+$g\in\ConfClassJets{g_0}{P}$ and subtract the minimum of $\varphi$ so that $\varphi\geq0$.
+Choose a smooth function $0\leq\chi\leq1$ vanishing near $P$ such
+that $\int_M(1-\chi)\varphi\,\AreaProbElement g<\varepsilon/3$.
+This inequality persists for metrics near $g$. Applying the width
+argument to $\chi \varphi$ with error $\varepsilon/3$ gives a nearby metric
+$h$ in the prescribed family and a closed $h$-geodesic $\gamma$.
+Since $\chi \varphi\leq \varphi$, we have
+\[
+\begin{aligned}
+ \int_M \varphi\,\AreaProbElement h-\int_\gamma \varphi\,\LengthProbElement h
+ &\leq \int_M(1-\chi)\varphi\,\AreaProbElement h\\
+ &\quad+\int_M\chi \varphi\,\AreaProbElement h
+          -\int_\gamma\chi \varphi\,\LengthProbElement h\\
+ &<\frac{\varepsilon}{3}+\frac{\varepsilon}{3}<\varepsilon .
+\end{aligned}
+\]
+Choose the simple arc used
 to remove degeneracy off $P$. Both perturbations stay in the
 prescribed family.
 
@@ -235,9 +254,9 @@ For the other branch work in
 \]
 In Lemma~\ref{lem:unique} the shortening can be
 supported off $P$, as can the perturbation of the index form
-above. In Proposition~\ref{prop:extend} use only smooth $f$
+above. In Proposition~\ref{prop:extend} use only smooth $\varphi$
 supported off $P$. These tests still suffice for separation.
-In fact for any smooth nonnegative $f$ the same cutoff loses
+In fact for any smooth nonnegative $\varphi$ the same cutoff loses
 arbitrarily little in the target integral and only decreases
 the integral on each competitor. The continuity argument for
 the compact sets $\Iev_h$ is unchanged. Thus the very same open

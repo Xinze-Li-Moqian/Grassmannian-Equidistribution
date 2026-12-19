@@ -30,8 +30,8 @@ preserves the limit.
 \subsection{The endpoint of a perturbed geodesic}\label{sec:periods}
 \begin{lemma}\label{lem:move}
 Let $d\in\Rays$ be periodic for $h$, of primitive period $T$.
-There exist smooth functions $f_1,f_2$ on $M$ such that for
-$h_b=e^{2(b_1f_1+b_2f_2)}h$ the map
+There exist smooth functions $u_1,u_2$ on $M$ such that for
+$h_b=e^{2(b_1u_1+b_2u_2)}h$ the map
 \[
  (b_1,b_2,t)\longmapsto
  \raymap{h_b}\circ\geoflow{h_b}{t}\circ(\raymap{h_b})^{-1}(d)
@@ -49,8 +49,8 @@ take a short isolated arc
 of the orbit away from $P$ and the initial point. Use arclength and
 normal coordinates $(s,r)$ there. For two smooth functions
 $\rho_i$ supported inside the arc, put
-$f_i=r\chi(r)\rho_i(s)$ with $\chi=1$ near zero and extend by
-zero in a thin tube. For the metrics $e^{2(b_1f_1+b_2f_2)}h$
+$u_i=r\chi(r)\rho_i(s)$ with $\chi=1$ near zero and extend by
+zero in a thin tube. For the metrics $e^{2(b_1u_1+b_2u_2)}h$
 the derivatives of the endpoint at time $T$, modulo the flow
 direction, are the pairs $(j_i(T),j_i'(T))$ where
 \[
@@ -58,7 +58,7 @@ direction, are the pairs $(j_i(T),j_i'(T))$ where
        j_i(0)=j_i'(0)=0 .
 \]
 Indeed the variation of the connection on $(v,v)$ is
-$2\dd f_i(v)v-\nabla f_i$. The functions vanish along the orbit
+$2\dd u_i(v)v-\nabla u_i$. The functions vanish along the orbit
 and their normal derivatives give the forcing. A parallel normal
 on the parameter interval suffices.
 
@@ -82,7 +82,7 @@ one can take $h_j\to g$ in $\ConfClass g$ and $h_j$-unit
 periodic vectors $z_j=(x_j,v_j)\to z$.
 
 For unrestricted metric perturbations choose diffeomorphisms
-$F_j\to\id$ as in Figure~\ref{fig:closing} with $F_j(x)=x_j$ and $(\dd F_j)_x v=v_j$. In a
+$F_j\to\id$ as in Figure~\ref{fig:closing} with $F_j(x)=x_j$ and $D_xF_j v=v_j$. In a
 coordinate ball add to the identity a small affine correction
 times a cutoff equal to one near $x$. Then $g_j=F_j^*h_j\to g$
 and $z$ is a unit periodic vector for $g_j$. The same construction
@@ -175,8 +175,8 @@ Consider the analytic torus
 \]
 The outer parallel $r=0$ has curvature $1/3$ and length $6\pi$.
 It has conjugate points and every iterate is nondegenerate.
-With $\phi$ measured from the meridian,
-$p=a^2\dot\theta=a\sin\phi$ is conserved.
+With $\vartheta$ measured from the meridian,
+$p=a^2\dot\theta=a\sin\vartheta$ is conserved.
 
 For $0<p<1$ the angular advance per meridian cycle is
 $\int_0^{2\pi}p/(a\sqrt{a^2-p^2})\,\dd r$, strictly increasing.
@@ -189,20 +189,30 @@ densely. The corresponding entire regular levels are periodic.
 Using reversal and taking closures gives density in the unit
 bundle.
 
+\vspace{0pt plus 3em}
 Nevertheless choose $0\ne\chi\ge0$ smooth with compact support
 in $(0,1)$ and set
 \[
       B(s)=\sqrt{s}\int_0^s\frac{\chi'(u)}{\sqrt{s-u}}\,\dd u .
 \]
 It is smooth, vanishes near zero and is negative for $s\ge1$
-by integration by parts. For $y>0$ the change of variables
-$s=y\sin^2\phi$ and the beta integral give
+by integration by parts.
+
+For $y>0$, the substitution $s=y\sin^2\vartheta$ and the definition
+of $B$ give
 \[
- \int_0^{2\pi}B(y\sin^2\phi)\,\frac{\dd\phi}{2\pi}
-  =\frac1\pi\int_0^y\frac{B(s)}{\sqrt{s(y-s)}}\,\dd s=\chi(y).
+\begin{aligned}
+ \int_0^{2\pi}B(y\sin^2\vartheta)\,\frac{\dd\vartheta}{2\pi}
+ &=\frac1\pi\int_0^y\frac{B(s)}{\sqrt{s(y-s)}}\,\dd s\\
+ &=\frac1\pi\int_0^y\chi'(u)
+   \left(\int_u^y\frac{\dd s}{\sqrt{(s-u)(y-s)}}\right)\dd u\\
+ &=\int_0^y\chi'(u)\,\dd u=\chi(y).
+\end{aligned}
 \]
-Since $a^2\ge1$, the measures $(1+\epsilon B(p^2))\LiouvilleProb g$
-for small nonzero $\epsilon$ are distinct smooth positive members
+Here $\chi(0)=0$ and $s=u+(y-u)\sin^2 v$ gives $\pi$ for the inner
+integral. Replacing $\chi'$ by $|\chi'|$ justifies the interchange.
+Since $a^2\ge1$, the measures $(1+\varepsilon B(p^2))\LiouvilleProb g$
+for small nonzero $\varepsilon$ are distinct smooth positive members
 of $\AreaLifts_g$. The regular periodic levels responsible for
 density carry whole families of orbits of the same period.
 
