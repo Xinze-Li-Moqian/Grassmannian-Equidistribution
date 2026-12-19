@@ -60,14 +60,14 @@ Jacobian in the local calculation below.}
 Use the unnormalized base area for the following coefficients.
 In an orthonormal frame put
 \[
-       a_j\,\dd\Ar g=\pi_\#(e^{-ij\theta}\sigma).
+       a_j\,\areaform{g}=\pi\push(e^{-ij\theta}\sigma).
 \]
 Initially the right side is a measure. Its modulus, when expressed
 as the modulus of a density, is independent of the frame.
 
 \begin{theorem}[Crossing energy]\label{thm:energy}
 Let $\sigma$ be a finite real invariant signed measure and suppose
-$\pi_\#\sigma=a_0\,\dd\Ar g$ with $a_0\in L^2(M,\dd\Ar g)$.
+$\pi\push\sigma=a_0\,\areaform{g}$ with $a_0\in L^2(M,\areaform{g})$.
 Then the even coefficients are in $L^2$ and
 \begin{equation}\label{eq:energy}
  I(\sigma,\sigma)=\frac2\pi\|a_0\|_2^2
@@ -86,7 +86,7 @@ densities against area would not be justified.
 Symmetrize $\sigma$. In each oriented chart its coefficients
 satisfy the same transport equations as in
 Section~\ref{sec:rigidity}, since the reference measure here is
-$\dd\Ar g\,\dd\theta/(2\pi)$. Starting with $a_0\in L^2$,
+$\areaform{g}\,\dd\theta/(2\pi)$. Starting with $a_0\in L^2$,
 $\eta_-\sigma_{2k}=-\eta_+\sigma_{2k-2}$ gives $a_{2k}\in L^2_{\rm loc}$
 by first-order elliptic regularity. Indeed the right side is
 locally in $H^{-1}$ and the left side is a smooth nonvanishing
@@ -187,7 +187,7 @@ every Fourier coefficient to vanish, hence the measure itself.
 
 \begin{corollary}[A test by actual self-intersections]\label{cor:count}
 Let $g_n\to g$ smoothly and let $\gamma_n$ be closed $g_n$-geodesics
-of lengths $L_n$. Suppose $\pi_\#\symorb{\gamma_n}\weak\alpha_g$.
+of lengths $L_n$. Suppose $\pi\push\symorb{\gamma_n}\weak\AreaProbElement{g}$.
 Then
 \[
  \limsup_n\frac{D(\gamma_n,\gamma_n)}{L_n^2}
@@ -199,7 +199,7 @@ Then
 \end{corollary}
 \begin{proof}
 Take a subsequence on which the symmetrized probabilities converge
-to $\rho$. It is even and invariant with projection $\alpha_g$.
+to $\rho$. It is even and invariant with projection $\AreaProbElement{g}$.
 Choose $s$ valid for all large $n$. The short-arc indicator
 converges at every limiting pair except possibly for transverse
 endpoint crossings and tangencies. The former have zero product

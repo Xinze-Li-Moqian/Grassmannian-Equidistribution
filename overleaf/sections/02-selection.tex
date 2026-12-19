@@ -52,18 +52,20 @@ of levels has positive length.
 \centering
 \input{figures/first-hit}
 \caption{First hitting times order the two levels even if the
-selected value later decreases. On a box where $G_t<0$ the vertical
+selected value later decreases. On a box where $\partial_tG<0$ the vertical
 difference at $t_y$ bounds $z-y$ from above. The two descending
 graphs on the right belong to the same smooth model.}
 \label{fig:first-hit}
 \end{figure}
 
 \subsection{A single base test}
-Write $\alpha_g=\dd\Ar g/\Ar g$ and use $\rho(f)$ for integration
-against a measure. For $f\in C^\infty(M,\R)$ and $\epsilon>0$ we
-seek a closed geodesic $\gamma$ with
+Given $f\in C^\infty(M,\R)$ and $\epsilon>0$, we seek a closed
+geodesic $\gamma$ along which the arclength average of $f$ exceeds
+its area average on $M$ minus $\epsilon$. Thus we require
 \begin{equation}\label{eq:witness}
- (\pi_\#\symorb\gamma)(f)>\alpha_g(f)-\epsilon .
+    \frac{1}{\Len{g}(\gamma)}\int_\gamma f\,\LengthElement{g}
+    >
+    \frac{1}{\Ar{g}}\int_M f\,\areaform{g}-\epsilon .
 \end{equation}
 We call a periodic orbit \emph{nondegenerate at a marked period}
 if the transverse return at that period has no eigenvalue $1$.
@@ -102,22 +104,30 @@ the continuous function
 has $w_p(b)>w_p(0)$ once $p$ is large. We have used
 \eqref{eq:weyl} only at the two endpoints.
 
-For each realization subdivide the closed geodesics into nonzero
-segments shorter than the injectivity radius. Replace their lengths
-by the $g_t$-distances between consecutive vertices, with the last
-vertex joined to the first. Use this weighted sum in place of
-$\omega_p$ in $w_p$. The resulting function of $t$ and the
-vertices is smooth near the configuration. There are only countably
-many subdivision types, integer weights and coordinate charts.
-At the actual vertices the two endpoint terms cancel. Holding
-these vertices fixed, first variation gives the partial derivative
+For each realization $\omega_p(g_t)=\sum_i m_i\Len{g_t}(\gamma_i)$,
+subdivide each $\gamma_i$ into nonzero segments shorter than the
+injectivity radius. Let $x$ denote the collection of vertices.
+In the formula for $w_p(t)$ replace $\omega_p(g_t)$ by the
+weighted sum of $g_t$-distances between consecutive vertices
+around each curve. This gives a smooth function $G(t,x)$ near
+the realizing configuration. There are only countably many
+subdivision types, integer weights and coordinate charts.
+
+At each vertex the two endpoint terms cancel, so $D_xG(t,x)=0$.
+With the vertices fixed, the first variation of each segment
+length is the integral of $f$ along that segment. Since
+$\partial_t(\areaform{g_t})=2f\,\areaform{g_t}$, the square root
+in the normalization cancels the factor of two. Thus
 \[
-    \frac{\sum_i m_i\int_{\gamma_i} f\,\dd s_{g_t}}
+    \partial_tG(t,x)
+    =\frac{\sum_i m_i\int_{\gamma_i} f\,\LengthElement{g_t}}
          {\sum_i m_i\Len{g_t}(\gamma_i)}
-       -\alpha_{g_t}(f)+\frac{\epsilon}{2}.
+     -\frac{1}{\Ar{g_t}}\int_M f\,\areaform{g_t}
+     +\frac{\epsilon}{2}.
 \]
-Apply Lemma~\ref{lem:first} to just the given realizations.
-One term of the weighted mean gives \eqref{eq:witness} at $g_t$.
+Lemma~\ref{lem:first} gives a realization with $\partial_tG(t,x)\ge0$.
+The first term is a weighted mean of the arclength averages, so
+at least one $\gamma_i$ satisfies \eqref{eq:witness} at $g_t$.
 
 It remains to preserve this curve while removing degeneracy.
 Pass to its primitive parametrization for $h=g_t$. Distinct
@@ -146,25 +156,35 @@ Arbitrarily small remaining choices retain \eqref{eq:witness}.
 \end{proof}
 
 \subsection{From tests to one measure}\label{sec:separation}
-Fix a countable uniformly dense family of smooth real functions
-in $C(M,\R)$ and take $\epsilon=1/n$, $n\ge1$. The intersection
-$\mathcal A$ of the open sets in Lemma~\ref{lem:witness} is a
-dense $G_\delta$ in the space of smooth metrics and cuts every
-$\Fam$ in a dense $G_\delta$. Indeed, the space of metrics is open
-in a Fr\'echet space and $u\mapsto e^{2u}g_0$ identifies $\Fam$
-with $C^\infty(M)$.
+Write $\rho(f)=\int f\,\dd\rho$. Reversal preserves the arclength
+average, so \eqref{eq:witness} becomes
+\[
+  (\pi\push\symorb\gamma)(f)
+     =\int_\gamma f\,\LengthProbElement{g}
+     >\int_M f\,\AreaProbElement{g}-\epsilon .
+\]
+
+Intersect the open sets in Lemma~\ref{lem:witness} over a countable
+family of smooth tests uniformly dense in $C(M,\R)$ and
+$\epsilon=1/n$, $n\ge1$. This gives a dense $G_\delta$ set
+$\mathcal A$ meeting each $\Fam$ in a dense $G_\delta$. Indeed,
+the space of metrics is open in a Fr\'echet space and
+$u\mapsto e^{2u}g_0$ identifies $\Fam$ with $C^\infty(M)$.
 
 \begin{proposition}\label{prop:base}
-For $g\in\mathcal A$ the closed convex hull of the $\symorb\gamma$
-over nondegenerate closed geodesics contains a probability
-$\sigma$ with $\pi_\#\sigma=\alpha_g$.
+For $g\in\mathcal A$ there is a probability $\sigma$ on $S^gM$ with
+\[
+  \sigma\in\overline{\operatorname{conv}}
+    \{\symorb\gamma:\gamma\text{ is a nondegenerate closed }g\text{-geodesic}\},
+  \qquad \pi\push\sigma=\AreaProbElement{g}.
+\]
 \end{proposition}
 \begin{proof}
-The projected hull is compact and convex in the weak topology.
-If it missed $\alpha_g$, strict separation and uniform approximation
-would give a test in the chosen family with value at $\alpha_g$
-strictly larger than its supremum on the projected hull. This
-contradicts \eqref{eq:witness} for large $n$.
+The projected hull is weakly compact and convex. If it missed
+$\AreaProbElement{g}$, strict separation and uniform approximation
+would give a test $f$ in our family with $\int_M f\,\AreaProbElement{g}$
+greater than the supremum of $\rho(f)$ on this hull, contradicting
+\eqref{eq:witness} for large $n$.
 \end{proof}
 
 All probabilities in this hull are invariant under the flow and

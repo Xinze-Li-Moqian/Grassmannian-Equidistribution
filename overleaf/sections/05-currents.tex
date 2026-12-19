@@ -109,7 +109,7 @@ where $t$ is arclength and $T_m$ is the transverse measure.
 Changes of section translate $t$, so $T_m$ is a measure on the
 space of oriented unparametrized $g$-lines. Push it forward by
 the ordered endpoint map to obtain $J_g^+m$, and put
-$J_gm=q_\#J_g^+m$. For signed measures use linearity.
+$J_gm=q\push J_g^+m$. For signed measures use linearity.
 
 \begin{lemma}\label{lem:J}
 These currents are locally finite. If $g_n\to g$ in $\Noc$ and
@@ -139,17 +139,17 @@ Lemma~\ref{lem:ends}. This proves both assertions, since $q$ is
 proper.
 \end{proof}
 
-For a primitive oriented class $c$, let $\eta_c^+$ count the
+For a primitive oriented class $c$, let $\CountingCurrent{c}^+$ count the
 distinct translates of the ordered endpoints of its axis. The
 stabilizer is infinite cyclic. It acts by translations along
 the auxiliary line, since a reversal of that line would have a
 fixed point. A generator may reverse the transverse orientation.
-A power $c^m$, $m\ge1$, has current $m\eta_c^+$. Write
-$\CountingCurrent c=q_\#\eta_c^+$, unchanged if $c$ is inverted.
+A power $c^m$, $m\ge1$, has current $m\CountingCurrent{c}^+$. Write
+$\CountingCurrent c=q\push\CountingCurrent{c}^+$, unchanged if $c$ is inverted.
 A lift of a $g$-geodesic in $c$ has the fixed ends of the
 corresponding deck transformation. Taking one marked period gives
 \begin{equation}\label{eq:normJ}
-  J_g^+\posorb\gamma=\frac{\eta_c^+}{\Len g(c)},\qquad
+  J_g^+\posorb\gamma=\frac{\CountingCurrent{c}^+}{\Len g(c)},\qquad
   J_g\symorb\gamma=\frac{\CountingCurrent c}{\Len g(c)},\qquad
   \LiouvilleCurrent g:=J_g\left(\frac{\Liouville g}{2\pi}\right)
              =\Ar g\,J_g\LiouvilleProb g .
@@ -196,10 +196,10 @@ the two choices. This argument takes the inverse image of a
 fundamental domain of linked pairs and makes no assumption of
 unique lines at fixed ends.
 
-Along an arc of $h$-arclength $\dd s_h$ the transverse measure
+Along a test arc with arclength element $\LengthElement{h}$, the transverse measure
 of $\Liouville h/(2\pi)$, summed over the two orientations, is
 \[
-               \frac1\pi\sin\theta\,\dd\theta\,\dd s_h,
+               \frac1\pi\sin\theta\,\dd\theta\,\LengthElement{h},
                        \qquad 0<\theta<\pi.
 \]
 Indeed the normal speed is $|\sin\theta|$. Integrating gives
@@ -240,7 +240,7 @@ continuity of $\Len g$.
 
 \begin{corollary}\label{cor:joint}
 On a closed surface of negative Euler characteristic without
-conjugate points, the pair $(\pi_\#m,J_gm)$ determines every
+conjugate points, the pair $(\pi\push m,J_gm)$ determines every
 even invariant finite measure $m$.
 \end{corollary}
 \begin{proof}
@@ -257,7 +257,7 @@ a conclusion of the geometry.
 
 \begin{lemma}\label{lem:lift}
 For a nonzero positive oriented current $\beta^+$ put
-$\beta=q_\#\beta^+$. There is $p\in\Orb_g$ with
+$\beta=q\push\beta^+$. There is $p\in\Orb_g$ with
 \[
            \Len g(\beta)\,J_g^+p=\beta^+,\qquad \Len g(\beta)>0.
 \]
@@ -279,7 +279,7 @@ for that flow \cite[Proposition~2.4]{CS}. This input concerns
 only the auxiliary metric. One can also pass to the orientation
 cover and project the approximating oriented probabilities.
 
-Choose $w_n\eta_{c_n}^+\weak\beta^+$ with $w_n>0$ and take any
+Choose $w_n\CountingCurrent{c_n}^+\weak\beta^+$ with $w_n>0$ and take any
 oriented $g$-representatives with probabilities $p_n$. By
 \eqref{eq:mass} and continuity,
 $w_n\Len g(c_n)\to\Len g(\beta)$. A convergent subsequence

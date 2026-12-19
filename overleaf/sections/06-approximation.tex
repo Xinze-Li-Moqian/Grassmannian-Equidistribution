@@ -26,7 +26,7 @@ Consider the compact convex set
 \]
 It is nonempty by Lemma~\ref{lem:lift} and \eqref{eq:mass}, and
 convex by Lemma~\ref{lem:unique}. We claim that for each smooth $f$
-there is $p\in Q$ such that $(\pi_\#p)(f)\ge(\pi_\#m)(f)$.
+there is $p\in Q$ such that $(\pi\push p)(f)\ge(\pi\push m)(f)$.
 
 Fix $f$. Along the sequence in the hypothesis write $t=t_j$,
 $h=e^{2tf}g$ and $m_t$ for the corresponding probabilities.
@@ -40,22 +40,22 @@ approximate $p_t$ all belong to the \emph{original} metric $g$.
 Apply \eqref{eq:stretch} in the two directions, using
 $\Len h(\beta_t)=1$, to get
 \begin{equation}\label{eq:two}
-     b_t\le\int_M e^{-tf}\,\dd(\pi_\#m_t),\qquad
-     1=b_t\Len h(J_gp_t)\le b_t\int_M e^{tf}\,\dd(\pi_\#p_t) .
+     b_t\le\int_M e^{-tf}\,\dd(\pi\push m_t),\qquad
+     1=b_t\Len h(J_gp_t)\le b_t\int_M e^{tf}\,\dd(\pi\push p_t) .
 \end{equation}
 It follows first that $e^{-t\|f\|_\infty}\le b_t\le e^{t\|f\|_\infty}$.
 Any limit $p$ along a convergent subsequence of $p_t$ is therefore
 in $Q$ by Lemma~\ref{lem:J}. Multiplying the two integral bounds
 and expanding only the exponentials gives
 \[
-   1\le 1+t\big((\pi_\#p_t)(f)-(\pi_\#m_t)(f)\big)+O_f(t^2).
+   1\le 1+t\big((\pi\push p_t)(f)-(\pi\push m_t)(f)\big)+O_f(t^2).
 \]
 The error is uniform for probabilities. Divide by $t$ and take the
 subsequence limit to prove the claim.
 
 By strict separation as in Proposition~\ref{prop:base}, there
-is a single $p\in Q$ with $\pi_\#p=\pi_\#m$. Since $Q$ is stable
-under reversal, $\sym p=(p+R_\#p)/2$ belongs to $Q$. It has
+is a single $p\in Q$ with $\pi\push p=\pi\push m$. Since $Q$ is stable
+under reversal, $\sym p=(p+R\push p)/2$ belongs to $Q$. It has
 both the projection and the current of $m$. By
 Corollary~\ref{cor:joint}, $\sym p=m$. Convexity has put this
 symmetrization in the closure of \emph{single oriented} orbits.
@@ -165,7 +165,7 @@ unit time interval and use the arclength hypothesis on $P$.
 
 For Lemma~\ref{lem:witness} first subtract the minimum of $f$.
 Given $g$ in the family, choose $0\le\chi\le1$ smooth, zero
-near $P$, with $\alpha_g(f-\chi f)<\epsilon/3$. This persists
+near $P$, with $\int_M(f-\chi f)\,\AreaProbElement{g}<\epsilon/3$. This persists
 near $g$. Apply the width argument there with $\chi f$ and
 tolerance $\epsilon/3$. Since $f\ge\chi f$, the resulting orbit
 satisfies the original strict test. Choose the simple arc used

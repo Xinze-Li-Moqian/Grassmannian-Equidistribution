@@ -27,23 +27,37 @@
 \newcommand{\dd}{\mathrm{d}}                     % Upright differential
 \newcommand{\geoflow}[2]{\varphi^{#1}_{#2}}
 
-% Area and length (curves, free homotopy classes and geodesic currents).
-\newcommand{\Ar}[1]{\mathrm{A}_{#1}}
+% Arclength on a parametrized curve, of mass \Len g(\gamma) with
+% multiplicity. Divide by this length for the probability element.
+% \Len also acts on free homotopy classes and geodesic currents.
 \newcommand{\Len}[1]{\mathrm{L}_{#1}}
+\newcommand{\LengthElement}[1]{\dd\Len{#1}}
+\newcommand{\LengthProbElement}[1]{\dd\bar{\mathrm{L}}_{#1}}
 
-% Currents on unordered ideal endpoint pairs.
+% Area on M, of mass \Ar g. Division by \Ar g gives probability area.
+\newcommand{\Ar}[1]{\mathrm{A}_{#1}}
+\newcommand{\areaform}[1]{\dd\Ar{#1}}
+\newcommand{\AreaProbElement}[1]{\dd\bar{\mathrm{A}}_{#1}}
+
+% Orbits in S^gM. The two lifts of arclength are averaged, of total
+% mass \Len g(\gamma). Both probabilities divide by the traversed length.
+\newcommand{\orbmeas}[1]{\nu_{#1}}
+\newcommand{\symorb}[1]{\bar{\nu}_{#1}}
+\newcommand{\posorb}[1]{\bar{\nu}_{#1}^{+}}     % Given orientation only
+\newcommand{\sym}{\operatorname{Sym}}
+
+% Liouville measure on S^gM has mass 2\pi\Ar g. Divide by it for probability.
+\newcommand{\Liouville}[1]{\mu_{#1}}
+\newcommand{\LiouvilleProb}[1]{\bar{\mu}_{#1}}
+\newcommand{\push}{_{\#}}
+\newcommand{\weak}{\rightharpoonup}
+
+% Currents on ideal endpoint pairs. A superscript + keeps the order.
+% The Liouville current comes from \Liouville g/(2\pi), of mass \Ar g on S^gM.
 \newcommand{\LiouvilleCurrent}[1]{\mathcal{L}_{#1}}
 \newcommand{\CountingCurrent}[1]{\eta_{#1}}
 
-% Symmetrized orbital measure, of mass equal to the traversed length.
-\newcommand{\orbmeas}[1]{\nu_{#1}}
-
-% Each argument is a metric, possibly with a hat or an index.
-\newcommand{\Liouville}[1]{\mu_{#1}}             % Liouville measure, mass 2\pi\Ar{g}
-\newcommand{\LiouvilleProb}[1]{\bar{\mu}_{#1}}   % The same, normalized to mass 1
-
-
-% Notation used in the independent candidate.
+% Metric classes, invariant measures and dynamical notation.
 \newcommand{\Fam}{\mathscr F}
 \newcommand{\Conj}{\mathcal C}
 \newcommand{\Noc}{\mathcal N}
@@ -51,15 +65,9 @@
 \newcommand{\IntN}{\mathcal O}
 \newcommand{\Iev}{\mathcal I^{\mathrm{ev}}}
 \newcommand{\Orb}{\mathcal Z}
-\newcommand{\posorb}[1]{\mu_{#1}^{+}}
-\newcommand{\symorb}[1]{s_{#1}}
-\newcommand{\sym}{\operatorname{Sym}}
 \newcommand{\Rays}{\mathbb P_+TM}
 \newcommand{\periodic}{\operatorname{Per}}
 \newcommand{\Fix}{\operatorname{Fix}}
-\newcommand{\areaform}[1]{\dd\Ar{#1}}
-\newcommand{\push}{_{\#}}
-\newcommand{\weak}{\rightharpoonup}
 \newcommand{\dif}{\mathcal D'}
 \newcommand{\inj}{\operatorname{inj}}
 \newcommand{\wc}{\mathcal G}

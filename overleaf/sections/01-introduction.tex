@@ -4,10 +4,9 @@ Let $M$ be a closed connected smooth surface, possibly
 nonorientable. A sequence of closed geodesics may spend the
 correct fraction of its length in every disk while missing most
 directions there. On a flat torus take horizontal circles at
-equidistributed heights. One can ask whether a different choice
-of closed geodesics samples both points and tangent directions
-according to Riemannian volume, and how much freedom to vary
-the metric is needed to obtain this conclusion.
+equidistributed heights. Can closed geodesics sample both points
+and directions according to Liouville measure? How much freedom
+to vary the metric does this require?
 
 \begin{figure}[!htb]
 \centering
@@ -26,35 +25,43 @@ put
 \[
           \Fam_{g_0}=\{e^{2u}g_0:u\in C^\infty(M,\R)\}.
 \]
-We write $\Fam$ for any such class, with its relative topology.
-By a generic property we mean one holding on a residual set in
-the specified space. The same set of metrics will work in all
-the statements below.
+Write $\Fam$ for any such class with its relative topology.
+A generic property holds on a residual set in the specified space.
+The same set of metrics works throughout.
 
-Let $\pi:S^gM\to M$ be the unit tangent bundle, $\geoflow gt$
-the geodesic flow and $R(x,v)=(x,-v)$ the reversal. We use the
-area element $\dd\Ar g$, the area $\Ar g$ and the probabilities
+Let $\pi:S^gM\to M$ be the unit tangent bundle projection,
+$\geoflow gt$ the geodesic flow and $R(x,v)=(x,-v)$ the reversal.
+For geometric measures, an overbar denotes normalization of a finite
+nonzero positive measure to a probability measure. With $\Len g(\gamma)$
+the length of $\gamma$, $\Ar g$ the area of $M$, $\Liouville g$
+Liouville measure on $S^gM$ and $\theta$ the angle in a local
+orthonormal frame, we have
 \[
-  \alpha_g=\frac{\dd\Ar g}{\Ar g},\qquad
-  \dd\LiouvilleProb g=\frac{\dd\Liouville g}{2\pi\Ar g}
-    =\frac{\dd\Ar g}{\Ar g}\,\frac{\dd\theta}{2\pi},
+  \LengthProbElement{g}=\frac{\LengthElement{g}}{\Len g(\gamma)},
+  \qquad
+  \AreaProbElement{g}=\frac{\areaform{g}}{\Ar g},\qquad
+  \LiouvilleProb g=\frac{\Liouville g}{2\pi\Ar g},\qquad
+  \dd\LiouvilleProb g=\AreaProbElement{g}\,\frac{\dd\theta}{2\pi}.
 \]
-where $\theta$ is the angle in a local orthonormal frame.
-For an oriented closed geodesic parametrized by arclength,
-write $L=\Len g(\gamma)>0$ for its length and put
+We use $\LengthProbElement{g}$ only for a specified curve of positive
+finite length. Arclength integrals count all passages at
+self-intersections and all traversals of a repeated curve.
+
+For an oriented unit-speed closed geodesic $\gamma$ of length
+$L=\Len g(\gamma)>0$, the average $\orbmeas\gamma$ of the two tangent
+lifts of arclength has mass $L$. The oriented and symmetrized orbit
+probabilities are
 \begin{equation}\label{eq:orbits}
  \posorb\gamma=\frac1L\int_0^L\delta_{(\gamma(t),\dot\gamma(t))}\,\dd t,
  \qquad
- \symorb\gamma=\frac{\posorb\gamma+R_\#\posorb\gamma}{2},
- \qquad \orbmeas\gamma=L\symorb\gamma .
+ \symorb\gamma=\frac{\orbmeas\gamma}{\Len g(\gamma)}
+              =\frac{\posorb\gamma+R\push\posorb\gamma}{2}.
 \end{equation}
-Write $\Prob(Y)$ for the Borel probabilities on a compact
-metric space $Y$. The first two measures in \eqref{eq:orbits}
-are probabilities. A measure or distribution is
-\emph{even} if it is invariant under $R$. We compare different
-unit bundles by identifying each unit vector with its positive
-ray in $\Rays=(TM\setminus0)/\R_{>0}$. All convergence of
-finite measures on these compact bundles is weak convergence.
+In \eqref{eq:orbits}, $R\push$ denotes pushforward by $R$.
+An $R$-invariant measure or distribution is \emph{even}.
+For compact metric $Y$, $\Prob(Y)$ denotes its Borel probabilities.
+We compare finite measures weakly on the common space of positive
+rays $\Rays=(TM\setminus0)/\R_{>0}$.
 
 \begin{theorem}[Equidistribution in every conformal class]\label{thm:main}
 There exists a dense $G_\delta$ set $\mathcal R\subset\Met^\infty(M)$
@@ -111,14 +118,14 @@ conjugate points, let $\Noc$ be its complement and put
    \IntN_{\Fam}=\operatorname{Int}_{\Fam}(\Noc\cap\Fam).
 \]
 Write $\mathcal P_g$ for the even flow-invariant probabilities
-with projection $\alpha_g$.
+with projection $\AreaProbElement{g}$.
 
 \begin{theorem}[Rigidity of the projection]\label{thm:rigidity}
 For $g\in\mathcal R\cap\Conj$, every even flow-invariant
 distribution is determined by its projection. In particular
 $\mathcal P_g=\{\LiouvilleProb g\}$. For such a metric, if
 a sequence of even invariant probabilities projects to measures
-converging to $\alpha_g$, the sequence itself converges to
+converging to $\AreaProbElement{g}$, the sequence itself converges to
 $\LiouvilleProb g$.
 \end{theorem}
 
