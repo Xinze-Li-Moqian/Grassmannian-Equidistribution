@@ -1,0 +1,22 @@
+{
+  "pages": 10,
+  "passes": 2,
+  "labels": 29,
+  "refs": 54,
+  "links": {
+    "/GoTo": 56,
+    "/URI": 1
+  },
+  "issues": [],
+  "pypdf": "6.21.4",
+  "source": "7091d72daea9d4110e1f93c31c227cbdd4f76db6eae4791d8b901ffd68583f11",
+  "pdf": "e33249e2fe5f65daf7c066d22aaaf67d6f1e048fda120554805dbde882a2f80d",
+  "command": [
+    "pdflatex",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "-file-line-error",
+    "-shell-restricted",
+    "local-first-integrals.tex"
+  ]
+}

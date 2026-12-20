@@ -1,0 +1,163 @@
+Checking statements
+Checking axioms
+Grassmannian.theorem11 Bonahon,GenericJets,Homoclinics,LiStaffa,SingularSupport,StableGraph,UniqueContinuation,WhitneyApproximation,WhitneyEmbedding
+Grassmannian.corollary12 Bonahon,GenericJets,Homoclinics,LiStaffa,SingularSupport,StableGraph,UniqueContinuation,WhitneyApproximation,WhitneyEmbedding
+Grassmannian.theorem13 GenericJets,Homoclinics,LiStaffa,SingularSupport,StableGraph,UniqueContinuation,WhitneyApproximation,WhitneyEmbedding
+Grassmannian.theorem14 Bonahon
+Grassmannian.theorem13_alternative LiStaffa
+Grassmannian.theorem13_of_surface_widths no admitted input
+Grassmannian.theorem13_of_liStaffa no admitted input
+Grassmannian.Surfaces.Alternative.fixedMetric_on_patch no admitted input
+Grassmannian.Surfaces.Alternative.exists_negative_vertical_wr no admitted input
+Grassmannian.Surfaces.Alternative.smooth_completion_wr no admitted input
+Grassmannian.Surfaces.Alternative.supportInclusion no admitted input
+Grassmannian.Surfaces.Alternative.square_countable_exceptions no admitted input
+Grassmannian.Optimization.ambient11 Bonahon,LiStaffa
+Grassmannian.Optimization.ambient12 Bonahon,LiStaffa
+Grassmannian.Optimization.relative11 Bonahon
+Grassmannian.Optimization.relative_oriented11 Bonahon
+Grassmannian.Optimization.conformal11 Bonahon
+Grassmannian.Optimization.conformal_dense Bonahon
+Grassmannian.Optimization.conformal_nearby12 Bonahon
+Grassmannian.Optimization.conformal_exact12 Bonahon
+Grassmannian.Surfaces.Alternative.fixedMetric_on_patch_wr no admitted input
+Grassmannian.Surfaces.Alternative.supportInclusion_wr no admitted input
+Grassmannian.Surfaces.Alternative.smooth_positive_wr no admitted input
+Grassmannian.Optimization.relative_individual Bonahon
+Grassmannian.Optimization.select_individual Bonahon
+Grassmannian.Surfaces.nearbyOrbitApproximation_leaf Bonahon
+Grassmannian.Surfaces.fixedCurveCurrentSequence_leaf Bonahon
+Grassmannian.Optimization.closed_slice no admitted input
+Grassmannian.Optimization.baire_slice no admitted input
+Grassmannian.Optimization.relative_selected no admitted input
+Grassmannian.Optimization.relative_rigidity no admitted input
+Grassmannian.Optimization.relative_conjugate no admitted input
+Grassmannian.Optimization.relativePeriodicApproximation no admitted input
+Grassmannian.Optimization.projected_of_single_test no admitted input
+Grassmannian.Optimization.Greedy.cumulative_of_single_test no admitted input
+Grassmannian.Optimization.rigid_selected no admitted input
+Grassmannian.Optimization.perturb_relative no admitted input
+Grassmannian.Optimization.persistence no admitted input
+Grassmannian.Optimization.Comparison.compare_limit no admitted input
+Grassmannian.Optimization.Comparison.recover_projection no admitted input
+Grassmannian.Optimization.Comparison.generic_closed_graph no admitted input
+Grassmannian.Optimization.Comparison.recover_fiber no admitted input
+Grassmannian.Optimization.Comparison.recover_fixed no admitted input
+Grassmannian.Optimization.Comparison.normalized_lift no admitted input
+Grassmannian.Optimization.Comparison.convex_joint no admitted input
+Grassmannian.Optimization.Comparison.convex_fiber no admitted input
+Grassmannian.Optimization.reverse_orbit no admitted input
+Grassmannian.Optimization.reverse_in_oriented no admitted input
+Grassmannian.Optimization.invariant_in_oriented no admitted input
+Grassmannian.Optimization.convex_projected no admitted input
+Grassmannian.Optimization.even_in_fiber no admitted input
+Grassmannian.Optimization.oriented_distinct_subsequence no admitted input
+Grassmannian.Optimization.CurrentLifts.convex no admitted input
+Grassmannian.Optimization.in_oriented_of_matching no admitted input
+Grassmannian.Optimization.fixed_oriented no admitted input
+Grassmannian.Optimization.scalar_from_cumulative no admitted input
+Grassmannian.Optimization.orient_cumulative no admitted input
+Grassmannian.Optimization.wronskian_obstruction no admitted input
+Grassmannian.Optimization.no_conjugate_of_nonvanishing no admitted input
+Grassmannian.Optimization.support_wronskian no admitted input
+Grassmannian.Optimization.generic_follow no admitted input
+Grassmannian.Optimization.generic_follow_invariant no admitted input
+Grassmannian.Optimization.generic_follow_surface no admitted input
+Grassmannian.Optimization.reverse_not_on_orbit no admitted input
+Grassmannian.Optimization.primitive_probability no admitted input
+Grassmannian.Optimization.distinct_even no admitted input
+Grassmannian.Optimization.EndpointData.transfer no admitted input
+Grassmannian.Optimization.EndpointData.bilateral no admitted input
+Grassmannian.Optimization.EndpointData.selection no admitted input
+Grassmannian.Optimization.EndpointData.fixed no admitted input
+Grassmannian.Optimization.EndpointData.all_even no admitted input
+Grassmannian.Optimization.ray_in_core no admitted input
+Grassmannian.Optimization.interior_core no admitted input
+Grassmannian.Optimization.relative_oriented14 no admitted input
+Grassmannian.Optimization.metric_second_countable no admitted input
+Grassmannian.Optimization.vary_ray no admitted input
+Grassmannian.Optimization.const_scale no admitted input
+Grassmannian.Optimization.rescale_returns no admitted input
+Grassmannian.Optimization.exact_of_dense no admitted input
+Grassmannian.Optimization.residual_exact no admitted input
+Grassmannian.Optimization.Away.cutoff no admitted input
+Grassmannian.Optimization.Away.lower_approx no admitted input
+Grassmannian.Optimization.Away.eq_restrict_null no admitted input
+Grassmannian.Optimization.Away.smooth_upper no admitted input
+Grassmannian.Optimization.Away.upper no admitted input
+Grassmannian.Optimization.Away.recover no admitted input
+Grassmannian.Optimization.Away.equal no admitted input
+Grassmannian.Optimization.Away.projection_null no admitted input
+Grassmannian.Optimization.Away.area_null no admitted input
+Grassmannian.Optimization.Away.ray_in_relative no admitted input
+Grassmannian.Optimization.Away.select no admitted input
+Grassmannian.Optimization.Away.fixed no admitted input
+Grassmannian.Optimization.Away.all_even no admitted input
+Grassmannian.Optimization.Away.exists_regular_off no admitted input
+Grassmannian.Optimization.Away.perturb_relative_off no admitted input
+Grassmannian.Optimization.Away.relativePeriodicApproximation_off no admitted input
+Grassmannian.Optimization.Away.relative_dense_test_off no admitted input
+Grassmannian.Optimization.Away.single_test no admitted input
+Grassmannian.Optimization.Away.relative_selected_off no admitted input
+Grassmannian.Optimization.Away.relative_rigidity_off no admitted input
+Grassmannian.Optimization.Away.both_of_oriented no admitted input
+Grassmannian.Optimization.Away.both no admitted input
+Grassmannian.Optimization.Away.self_frozen no admitted input
+Grassmannian.Optimization.Away.closed_frozen no admitted input
+Grassmannian.Optimization.Away.baire_frozen no admitted input
+Grassmannian.Optimization.Away.perturb_frozen no admitted input
+Grassmannian.Optimization.Away.frozen_family no admitted input
+Grassmannian.Optimization.Away.arc_null_hits no admitted input
+Grassmannian.Optimization.Away.frozen11 no admitted input
+Grassmannian.Optimization.Away.frozen_dense no admitted input
+Grassmannian.Optimization.Away.frozen_nearby12 no admitted input
+Grassmannian.Optimization.Windows.open_cross no admitted input
+Grassmannian.Optimization.Windows.boundary_null no admitted input
+Grassmannian.Optimization.Windows.rate_limit no admitted input
+Grassmannian.Optimization.Windows.strict_max no admitted input
+Grassmannian.Optimization.Windows.rate_iff no admitted input
+Grassmannian.Optimization.Windows.self_intersections_iff no admitted input
+Grassmannian.Optimization.Windows.sym_rate no admitted input
+Grassmannian.Optimization.Windows.before_haar no admitted input
+Grassmannian.Optimization.Windows.mass_rectangles no admitted input
+Grassmannian.Optimization.Windows.short_exists no admitted input
+Grassmannian.Optimization.Windows.count_rate no admitted input
+Grassmannian.Optimization.Windows.actual_iff no admitted input
+Grassmannian.Optimization.Drift.normalize no admitted input
+Grassmannian.Optimization.Drift.menu no admitted input
+Grassmannian.Optimization.Drift.slow_clock no admitted input
+Grassmannian.Optimization.Drift.update no admitted input
+Grassmannian.Optimization.Drift.Clock.run no admitted input
+Grassmannian.Optimization.Drift.all_constraints no admitted input
+Grassmannian.Optimization.Drift.powers_feasible no admitted input
+Grassmannian.Optimization.Drift.Tail.margin no admitted input
+Grassmannian.Optimization.Drift.prefix_one no admitted input
+Grassmannian.Optimization.Drift.simultaneous_list no admitted input
+Grassmannian.Optimization.Drift.simultaneous no admitted input
+Grassmannian.Optimization.Common.continuous_sampled no admitted input
+Grassmannian.Optimization.Common.sampled_eq no admitted input
+Grassmannian.Optimization.Common.dense_open_witness no admitted input
+Grassmannian.Optimization.Common.scalar_set no admitted input
+Grassmannian.Optimization.Common.Few.sparse no admitted input
+Grassmannian.Optimization.Common.open_small no admitted input
+Grassmannian.Optimization.Common.Sparse.small no admitted input
+Grassmannian.Optimization.Common.avoid_Gδ no admitted input
+Grassmannian.Optimization.Common.avoid_residual no admitted input
+Grassmannian.Optimization.Common.isolated no admitted input
+Grassmannian.Optimization.Common.countable_orbits no admitted input
+Grassmannian.Optimization.Common.sparse_of_countable no admitted input
+Grassmannian.Optimization.Common.sparse_of_some no admitted input
+Grassmannian.Optimization.Common.some_of_primitive no admitted input
+Grassmannian.Optimization.Common.dense_marks_Gδ no admitted input
+Grassmannian.Optimization.Common.conjugate_probability no admitted input
+Grassmannian.Optimization.Common.common_frozen no admitted input
+Grassmannian.Optimization.Common.tail no admitted input
+Grassmannian.Optimization.Common.powers no admitted input
+Grassmannian.Optimization.Common.common_all no admitted input
+Grassmannian.Optimization.Common.every_frozen no admitted input
+Grassmannian.Optimization.Common.sparse_of_bounded_few no admitted input
+Grassmannian.Optimization.Angular.energy no admitted input
+Grassmannian.Optimization.Angular.Modes.energy_identity no admitted input
+Grassmannian.Optimization.Angular.joint_unique no admitted input
+PASS 132401 declarations checked, 159 named targets + all extensions
+FINAL seconds 184.69584894180298

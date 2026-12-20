@@ -1,0 +1,59 @@
+\subsection{The volume spectrum}\label{sec:widths}
+
+We need a sequence of critical lengths whose leading growth detects
+the area of the surface. We recall the continuous definition of
+the mod-two widths in \cite[Section~2.1]{CM}. Write $\Boundaries$
+for the component of zero in the space of integral one-cycles
+modulo two with the flat topology. Its elements are boundaries
+of two-chains modulo two. The flat norm of a cycle is the infimum
+of $\Mass g(R)+\Mass g(S)$ over decompositions $R+\partial S$ of
+the cycle, with $\Mass g$ denoting mass. Thus filling a small
+region can make two cycles close even when their lengths differ.
+
+The first cohomology of this component with $\mathbb Z_2$
+coefficients has a single nonzero class $\SweepClass$
+\cite[Section~2.1]{CM}. It detects a loop of boundaries sweeping
+out the fundamental class of $M$ modulo two.
+
+\begin{definition}[Sweepouts and widths]\label{def:width}
+For an integer $p\ge1$ a $p$-sweepout is a flat-continuous map
+$\Phi:X\to\Boundaries$ from a finite cubical subcomplex of a
+subdivided cube such that $\Phi^*(\SweepClass^p)\ne0$ in
+$H^p(X;\mathbb Z_2)$, where the power denotes cup product.
+For the width we admit only sweepouts with no concentration of mass,
+meaning that their mass measures satisfy
+\[
+ \lim_{r\downarrow0}\ \sup_{x\in X,\,y\in M}
+                \|\Phi(x)\|_g(B_g(y,r))=0.
+\]
+The volume spectrum is the sequence of numbers
+\[
+ \Width p(g)=\inf_{\Phi}\ \sup_{x\in X}\Mass g(\Phi(x)),
+\]
+where both the domain and the admissible map vary.
+\end{definition}
+
+\begin{theorem}[Surface widths]\label{thm:widths}
+For every closed connected smooth Riemannian surface $(M,g)$,
+possibly nonorientable, the widths of Definition~\ref{def:width}
+satisfy the following assertions.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item For every integer $p\ge1$, $\Width p$ is continuous in the
+$C^0$ topology on metrics \cite[Lemma~2.4]{CM}.
+\item For each $p\ge1$ there are finitely many distinct primitive
+closed $g$-geodesics $\gamma_i$ and positive integers $m_i$ with
+\[
+             \Width p(g)=\sum_{i=1}^N m_i\Len g(\gamma_i)
+\]
+\textup{(Chodosh--Mantoulidis \cite[Theorem~1.2]{CM})}.
+\item There is a universal $c>0$ such that
+\begin{equation}\label{eq:weyl}
+              \lim_{p\to\infty}\frac{\Width p(g)}{\sqrt{p\Ar g}}=c
+\end{equation}
+\textup{(Liokumovich--Marques--Neves \cite[Theorem~1.1]{LMN})}.
+\end{enumerate}
+\end{theorem}
+The fundamental class modulo two exists also on a nonorientable
+surface. We use the Weyl law at two fixed metrics.
+Neither a rate of convergence nor a continuous choice of the
+realizing geodesics is required.

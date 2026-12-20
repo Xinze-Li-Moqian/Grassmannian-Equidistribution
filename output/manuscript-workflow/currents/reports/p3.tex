@@ -1,0 +1,36 @@
+\Title{scale}{从横截密度到角刚性}{§§5.2–5.3\quad / \quad 第 36–39 页\quad / \quad 保留原稿的所有系数}
+
+\Block{先取两向之和，再推到端点空间}{定义 5.4 与式 (5.1)}
+\para{在单位切丛上，$\Liouville{g}/(2\pi)$ 的质量为 $\Ar{g}$，其投影是 $\dd\Ar{g}$。局部提升并按轨道弧长分解后，每个方向贡献 $1/(2\pi)$，法向速度的绝对值给出正弦因子。在横截坐标中，}
+\[
+ \dd\lu=\frac{1}{\pi}\sin\theta\,\dd\theta\,\dd s,\qquad
+ 0<\theta<\pi,\qquad
+ \int_0^\pi\frac{\sin\theta}{\pi}\,\dd\theta=\frac2\pi .
+\]
+\para{此处的密度用弧长和交角表示。定义 5.4 把所得横截测度推到 $\mathcal G$。即使不同直线有相同的端点，交错有序对上的作用仍然自由，基本域的原像足以完成计数。}
+
+\Block{一次角积分与一次长度换算}{式 (5.2)–(5.5)}
+{\renewcommand{\arraystretch}{1.75}
+\begin{tabularx}{\linewidth}{@{}L{46mm}Y L{30mm}@{}}
+\thd{原稿}&\thd{定稿}&\thd{相等的量}\\\midrule
+$i(c,C_g)$ & $i(\ccur,\lu)$ & $(2/\pi)\Len{g}(c)$\\
+$i(C_g,C_g)$ & $i(\lu,\lu)$ & $(2/\pi)\Ar{g}$\\
+$(\pi/2)i(\alpha,C_g)$ & $(\pi/2)i(\alpha,\lu)$ & $\Len{g}(\alpha)$\\
+$\Len{g}(C_g)$ & $\Len{g}(\lu)$ & $\Ar{g}$\\
+\end{tabularx}\par}
+\para{第一行沿给定类的满周期积分。第二行以第一条线的横截测度乘弧长再积分。第三行用倒数换回长度。按 \href{https://doi.org/10.1007/BF01393996}{Bonahon 1988 年命题 14} 的双曲度量约定，直接给出长度的流为 $(\pi/2)\lu$。本文仍用式 (5.1)。}
+\para{度量不同，一对实际直线可能多次相交。按带标记的交点计算，只能给出上界。按 $g$ 弧长计算，单位长度的角积分为 $2|v|_h/\pi$。配上倒数系数后得到}
+\[
+ \Len{h}(\lu)\le \frac1{2\pi}\int_{S^gM}|v|_h\,\dd\Liouville{g}(x,v).
+\]
+\para{若 $h=e^{2f}g$，则单位 $g$ 向量的 $h$ 长度为 $e^f$。由面积投影，上界化为 $\int_M e^f\,\dd\Ar{g}$。}
+
+\Block{两个极限的依据不同}{命题 5.6 与图 17}
+\para{交数连续性与双线性给出}
+\[
+ w_n^2 i(\cncur,\cncur)=i(w_n\cncur,w_n\cncur)
+   \longrightarrow i(\lu,\lu)=\frac2\pi\Ar{g}.
+\]
+\para{固定短段长度 $s$ 时，每个有序交错对对应一个面积 $s^2$ 的起点矩形。四种取向各占 $1/4$。径向识别后，对相交事件用闭集上界，得到式 (5.6)。随后才让 $s$ 趋于零。}
+\para{切平面中的差集面积为 $|\sin\angle(v,w)|$，均匀方向的均值正是 $2/\pi$。等号消去非零偶模，反向不变性消去奇模。极限是 $\Liouville{g}/(2\pi)$，其总质量仍为面积。}
+\Note{独立换算可取曲率为 $-1$ 的闭定向曲面。将自交乘 $(\pi/2)^2$，可得 $(\pi/2)\Ar{g}=\pi^2|\chi(M)|$，与同文命题 15 一致。}

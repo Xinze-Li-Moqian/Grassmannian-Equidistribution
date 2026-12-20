@@ -1,0 +1,63 @@
+% Schematic moving frames. Both grids use H,V as coordinate directions.
+% At the left we depict the flat example Y_t=V-tH for t=0.7.
+\begingroup
+\definecolor{TrBlue}{HTML}{265A86}
+\definecolor{TrRed}{HTML}{97312C}
+\definecolor{TrGreen}{HTML}{246B63}
+\definecolor{TrCool}{HTML}{86C2EA}
+\definecolor{TrMint}{HTML}{8BBEAE}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line cap=round,
+    line join=round,inner sep=1bp,panel/.style={anchor=base},
+    map/.style={line width=.62bp,-latex},vec/.style={line width=1.13bp,-latex},
+    orbit/.style={line width=1.02bp},
+    halo/.style={fill=white,fill opacity=.84,text opacity=1,inner sep=.6bp},
+    pt/.style={fill=black,draw=white,line width=.4bp,circle,minimum size=3.6bp,inner sep=0pt}]
+ \coordinate (z) at (56,40);
+ \coordinate (zt) at (176,40);
+ % Each plane occludes the incoming part of the orbit.
+ \draw[orbit] (1,21) .. controls (20,21) and (37,29) .. (z);
+ \newcommand{\frameplane}[5]{%
+  \begin{scope}[shift={(#1)},cm={1,#2,#3,1,(0,0)}]
+   \shade[top color=#5!32,bottom color=#5!88,opacity=.78] (-33,-22) rectangle (39,48);
+   \foreach \j in {-22,-11,0,11,22}
+    \draw[#4,line width=.26bp,opacity=.5] (\j,-22)--(\j,48);
+   \foreach \j in {-11,0,11,22,33}
+    \draw[#4,line width=.26bp,opacity=.5] (-33,\j)--(39,\j);
+   \draw[#4,line width=.62bp] (-33,-22) rectangle (39,48);
+   \coordinate (V#1) at (0,34);
+   \coordinate (H#1) at (26,0);
+   \coordinate (Y#1) at (-18.2,34);
+  \end{scope}}
+ \frameplane{z}{-.34}{-.16}{TrBlue}{TrCool}
+ \draw[orbit] (z) .. controls (94,62) and (136,17) .. (zt);
+ \frameplane{zt}{-.43}{.17}{TrGreen}{TrMint}
+ \draw[orbit] (zt) .. controls (196,51.5) and (210,73) .. (232,88);
+ \draw[orbit,-latex] (z) .. controls (75,51) and (95,45.25) .. (115.25,39.625);
+ \node[below=3bp] at (115,38) {$\geoflow{g}{t}$};
+ \draw[TrBlue,vec] (z)--(Vz) node[halo,right=2bp,yshift=-1.5bp] {$V(z)$};
+ \draw[TrRed,vec] (zt)--(Vzt) node[halo,right=2bp,yshift=-1.5bp] {$V(z_t)$};
+ \draw[TrRed,vec] (z)--(Yz);
+ \draw[TrRed,line width=.45bp] (30,79)--(16,69) node[left] {$Y_t(z)$};
+ \draw[TrBlue,map] (z)--(Hz) node[halo,below=2bp,xshift=-4bp] {$H(z)$};
+ \draw[TrGreen,map] (zt)--(Hzt) node[halo,below=2bp,xshift=-4bp] {$H(z_t)$};
+ \node[pt] at (z) {}; \node[pt] at (zt) {};
+ \node[halo,below=3bp] at (z) {$z$};
+ \node[halo,below=3bp] at (zt) {$z_t$};
+ \draw[TrRed,map,dash pattern=on 3bp off 2bp,shorten <=2bp,shorten >=2.2bp]
+    (Vzt) .. controls (158,130) and (67,132) .. (Yz);
+ \node[TrRed,above] at (109,122) {$(D_z\geoflow{g}{t})^{-1}$};
+ \node[panel] at (114,-11) {(a) Pullback of the vertical vector};
+ \begin{scope}[shift={(342,0)}]
+  \node (P) at (-57,97) {$T_z(S^gM)$};
+  \node (Q) at (57,97) {$T_{z_t}(S^gM)$};
+  \node (R) at (-57,41) {$\R$};
+  \node (S) at (57,41) {$\R$};
+  \draw[map,shorten <=3bp,shorten >=3bp] (P)--node[above=3bp]{$D_z\geoflow{g}{t}$}(Q);
+  \draw[map,shorten <=3bp,shorten >=3bp,TrBlue] (P)--node[left=3bp]{$\xi$}(R);
+  \draw[map,shorten <=3bp,shorten >=3bp,TrGreen] (Q)--node[right=3bp]{$\xi_t$}(S);
+  \foreach \y in {40.1,41.9}\draw[line width=.46bp] (-48,\y)--(48,\y);
+  \node at (0,14) {$\xi(Y_t(z))=\xi_t(V(z_t))$};
+  \node[panel] at (0,-11) {(b) The dual pairing};
+ \end{scope}
+\end{tikzpicture}%
+\endgroup

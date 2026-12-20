@@ -1,0 +1,393 @@
+\subsection{Selecting a closed geodesic for a single test function}\label{sec:base-test}
+
+We\vadjust{\vbox to 0pt{\kern-2\baselineskip
+  \hbox{\llap{\parbox[t]{\marginparwidth}{\raggedleft
+    \normalfont\sffamily\scriptsize\bfseries\color{red}Review in\\progress}%
+    \hspace{\marginparsep}}}\vss}} fix $\varphi\in C^\infty(M,\R)$ and
+$\varepsilon>0$. Nondegeneracy ensures that the closed geodesic
+in Definition~\ref{def:test-open} persists under small perturbations.
+To prove density, we vary the metric within its conformal class.
+
+\begin{lemma}\label{lem:witness}
+For every $\varphi\in C^\infty(M,\R)$ and $\varepsilon>0$, the following hold.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item The set $\AdmissibleSet{\varphi}{\varepsilon}$ is open and dense in $\Met^\infty(M)$.
+\item For every $\ConfClass{g}\in\Conf(M)$, the set
+$\AdmissibleSet{\varphi}{\varepsilon}\cap\ConfClass{g}$ is relatively open and dense
+in $\ConfClass{g}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\emph{Openness in (i) and (ii).}
+We first show that admissibility is preserved under sufficiently small perturbations of the metric.
+Let $g\in\AdmissibleSet{\varphi}{\varepsilon}$ and choose a primitive closed $g$-geodesic $\gamma$ as in Definition~\ref{def:test-open}. Then
+\[
+ \frac{1}{\Len{g}(\gamma)}\int_\gamma\varphi\,\LengthElement{g}
+ >\frac{1}{\Ar{g}}\int_M\varphi\,\areaform{g}-\varepsilon.
+\]
+Moreover, $\gamma$ is nondegenerate at its primitive period $T=\Len{g}(\gamma)$ in the sense of Definition~\ref{def:return}.
+
+Let $z=(\gamma(0),\dot\gamma(0))\in S^gM$. Then $\geoflow gT(z)=z$. Identifying the unit tangent bundles with $\Rays$ as in Notation~\ref{not:rays}, we apply Lemma~\ref{lem:persistence}(ii) to obtain a neighborhood $\mathcal U$ of $g$ in $\Met^\infty(M)$ and a continuous family of periodic vectors and marked periods
+\[
+ \mathcal U\longrightarrow\Rays\times(0,\infty),
+ \qquad h\longmapsto(z_h,T_h),
+\]
+such that
+\[
+ \geoflow h{T_h}(z_h)=z_h,
+ \qquad (z_h,T_h)\longrightarrow(z,T)
+ \quad\text{as }h\to g.
+\]
+By Lemma~\ref{lem:persistence}(iii), $z_h$ remains nondegenerate at the marked period $T_h$.
+
+Let $\gamma_h$ be the corresponding unit-speed closed $h$-geodesic. We now verify that its underlying primitive closed geodesic $\gamma_h^0$ satisfies both conditions in Definition~\ref{def:test-open} for all $h$ sufficiently close to $g$.
+
+Write $T_h=m_h\Len{h}(\gamma_h^0)$ with $m_h\geq1$ an integer.
+If the derivative of the primitive return had a nonzero fixed
+vector, its $m_h$-th power would fix the same vector, contrary
+to nondegeneracy at $T_h$. Thus $\gamma_h^0$ satisfies
+Definition~\ref{def:test-open}(i).
+
+To verify Definition~\ref{def:test-open}(ii), observe that traversing $\gamma_h^0$ exactly $m_h$
+times multiplies both the arclength integral and the length by
+$m_h$. By Lemma~\ref{lem:persistence}(iv), we have
+$\symorb{\gamma_h}\weak\symorb\gamma$ as $h\to g$. Since $\varphi\circ\pi$
+is continuous on $\Rays$, Lemma~\ref{lem:orbit-projection} gives
+\[
+\begin{aligned}
+ \frac{1}{\Len{h}(\gamma_h^0)}\int_{\gamma_h^0}\varphi\,\LengthElement{h}
+ &=\frac{1}{T_h}\int_{\gamma_h}\varphi\,\LengthElement{h}
+ =\int_{\Rays}(\varphi\circ\pi)\,\dd\symorb{\gamma_h}\\
+ &\longrightarrow \int_{\Rays}(\varphi\circ\pi)\,\dd\symorb\gamma
+ =\frac{1}{\Len{g}(\gamma)}\int_\gamma\varphi\,\LengthElement{g}.
+\end{aligned}
+\]
+The density $\areaform{h}/\areaform{g}$ converges uniformly to $1$
+on $M$, so $\Ar{h}\to\Ar{g}>0$ and
+\[
+ \frac{1}{\Ar{h}}\int_M\varphi\,\areaform{h}
+ \longrightarrow \frac{1}{\Ar{g}}\int_M\varphi\,\areaform{g}.
+\]
+By \eqref{eq:witness}, the difference of the two averages at $g$
+is strictly greater than $-\varepsilon$. The two limits therefore
+give, for all $h$ sufficiently close to $g$,
+\[
+ \frac{1}{\Len{h}(\gamma_h^0)}\int_{\gamma_h^0}\varphi\,\LengthElement{h}
+ >\frac{1}{\Ar{h}}\int_M\varphi\,\areaform{h}-\varepsilon.
+\]
+Thus $h\in\AdmissibleSet{\varphi}{\varepsilon}$ for all such $h$,
+proving openness in (i). For every $\ConfClass{g}\in\Conf(M)$,
+the intersection of this open set with $\ConfClass{g}$ is open
+in the relative topology, as asserted in (ii).
+
+\smallskip
+\noindent\emph{Density in (ii).}
+We first prove density in each prescribed conformal class. More precisely,
+we show in three steps that
+\[
+ \overline{\AdmissibleSet{\varphi}{\varepsilon}\cap\ConfClass{g}}^{\,\ConfClass{g}}
+       =\ConfClass{g}
+ \qquad\text{for every }\ConfClass{g}\in\Conf(M).
+\]
+
+\ifdim\dimexpr\pagegoal-\pagetotal\relax<6\baselineskip\newpage\fi
+\smallskip
+\noindent\emph{Step 1. Conformal variation and the Weyl law.}
+Fix $g\in\Met^\infty(M)$
+and a relatively open neighborhood $U$ of $g$ in $\ConfClass{g}$.
+Take $b>0$ so small that $g_t=e^{2t\varphi}g$ belongs to $U$
+for all $t\in[0,b]$. By Theorem~\ref{thm:widths}, for each
+integer $p\geq1$ the function
+\[
+ w_p(t):=\log\frac{\Width p(g_t)}{\sqrt{\Ar{g_t}}}
+                         +\frac{\varepsilon t}{2}
+\]
+is continuous on $[0,b]$. With $b$ fixed, we apply the Weyl law
+\eqref{eq:weyl} at the two endpoints to obtain
+\[
+\begin{aligned}
+ \lim_{p\to\infty}\bigl(w_p(b)-w_p(0)\bigr)
+ &=\lim_{p\to\infty}\left(
+   \log\frac{\Width p(g_b)}{\sqrt{p\Ar{g_b}}}
+   -\log\frac{\Width p(g)}{\sqrt{p\Ar{g}}}
+   +\frac{\varepsilon b}{2}\right)\\
+ &=\log c-\log c+\frac{\varepsilon b}{2}
+ =\frac{\varepsilon b}{2}>0.
+\end{aligned}
+\]
+Thus, for all sufficiently large $p$, we have $w_p(b)>w_p(0)$.
+
+\smallskip
+\noindent\emph{Step 2. Finite-dimensional critical representations.}
+Fix such a $p$. For each $t\in(0,b)$, Theorem~\ref{thm:width-realization} gives distinct primitive closed $g_t$-geodesics $\gamma_1,\ldots,\gamma_N$ and positive integers
+$m_1,\ldots,m_N$ such that
+\[
+ \Width p(g_t)=\sum_{i=1}^N m_i\Len{g_t}(\gamma_i).
+\]
+Choose one such realization at each $t$. To apply the selection
+principle in Appendix~\ref{sec:critical-values}, we shall construct a
+countable family of smooth functions $G_j$ on open sets
+$U_j\subset\R\times\R^{d_j}$ such that for every $t\in(0,b)$
+the chosen realization gives a pair $(j,x)$ with $(t,x)\in U_j$ and
+\[
+ w_p(t)=G_j(t,x),\qquad D_xG_j(t,x)=0.
+\]
+Here $t$ is held fixed when we vary $x$. Both $j$ and $x$ may
+depend on $t$, and we need no continuous choice of either.
+
+Fix $t\in(0,b)$ and subdivide each $\gamma_i$ into $N_i$ nonconstant
+geodesic segments
+of length strictly less than the injectivity radius $\inj(M,g_t)$.
+As shown on the left of Figure~\ref{fig:vertex-variation}, we label
+the successive vertices
+\[
+ x_{i,0},\ldots,x_{i,N_i-1},\qquad x_{i,N_i}=x_{i,0}.
+\]
+Each segment is the unique minimizing geodesic between its endpoints.
+This gives an exact expression for the length in terms of the
+Riemannian distance $d_{g_t}$, namely
+\[
+ \Len{g_t}(\gamma_i)
+ =\sum_{k=0}^{N_i-1}d_{g_t}(x_{i,k},x_{i,k+1}).
+\]
+
+\begin{figure}[!htb]
+\centering
+\input{figures/vertex-variation}
+\caption{A subdivision of $\gamma_i$ (left) and a variation of one
+vertex (right). The dashed segments replace the two incident arcs.
+At $s=0$ their length derivatives cancel.}
+\label{fig:vertex-variation}
+\end{figure}
+
+We now allow the vertices $x=(x_{i,k})_{1\le i\le N,\,0\le k<N_i}$
+to vary independently, keeping $x_{i,N_i}=x_{i,0}$. Set
+\[
+ G(t,x):=\log\frac{\displaystyle\sum_{i=1}^N m_i
+                \sum_{k=0}^{N_i-1}d_{g_t}(x_{i,k},x_{i,k+1})}
+                       {\sqrt{\Ar{g_t}}}+\frac{\varepsilon t}{2}.
+\]
+Since $M$ is compact, we can cover it by finitely many coordinate
+charts. For fixed $N$, $m_1,\ldots,m_N$ and $N_1,\ldots,N_N$,
+the ordered tuple of vertices belongs to $M^{N_1+\cdots+N_N}$.
+Choosing one of these charts for each vertex gives local coordinates
+in which $G$ is defined on an open subset of
+\[
+ (0,b)\times\R^{2(N_1+\cdots+N_N)}.
+\]
+We take the open set of all $(t,x)$ in these coordinates for which
+each vertex is distinct from its successor and neither lies in the
+$g_t$-cut locus of the other. On this set the minimizing segments
+depend smoothly on $t$ and their endpoints, so $G$ is smooth.
+The chosen subdivision satisfies these conditions by the bound
+on the segment lengths.
+
+There are only countably many choices of the integers above and,
+for each choice, only finitely many assignments of charts to the
+vertices. The parameter $t$ and the vertex coordinates $x$ vary
+within the domain of each function. We thus obtain a countable
+family of smooth functions $G_j$.
+
+At the chosen vertices $G(t,x)=w_p(t)$. To see why $x$ is a
+critical point, move one vertex along a path $y(s)$ with
+$y(0)=x_{i,k}$ and $y'(0)=\xi$, keeping the other vertices fixed
+(see the right panel of Figure~\ref{fig:vertex-variation}).
+The incoming and outgoing segments have the same unit tangent
+$v$ at $x_{i,k}$. By the first variation of length,
+\[
+ \left.\frac{\dd}{\dd s}\right|_{s=0}
+ \bigl(d_{g_t}(x_{i,k-1},y(s))+d_{g_t}(y(s),x_{i,k+1})\bigr)
+ =\langle v,\xi\rangle_{g_t}-\langle v,\xi\rangle_{g_t}=0.
+\]
+For $k=0$ the preceding vertex is $x_{i,N_i-1}$. Since both
+segments carry the same weight $m_i$, the two contributions cancel
+for every vertex. Hence $D_xG(t,x)=0$. We have thus represented
+$w_p(t)$ as a critical value of $G(t,\cdot)$ for every $t\in(0,b)$
+(Figure~\ref{fig:critical-value}).
+
+\begin{figure}[!htb]
+\centering
+\input{figures/critical-value}
+\caption{The same value in two different variations (schematic).
+On the left the metric varies along $g_u$. On the right the metric
+is fixed at $g_t$ and the vertices vary in an arbitrary coordinate
+direction $\xi$. The horizontal tangent concerns only the variation
+of the vertices.}
+\label{fig:critical-value}
+\end{figure}
+
+Holding the vertices fixed, the metric derivative
+$2\varphi g_t$ contributes the integral of $\varphi$ over each segment.
+Since $\partial_t(\areaform{g_t})=2\varphi\,\areaform{g_t}$, the
+square root in the denominator cancels the factor of two. We get
+\begin{equation}\label{eq:width-variation}
+ \partial_tG(t,x)
+    =\frac{\sum_i m_i\int_{\gamma_i} \varphi\,\LengthElement{g_t}}
+         {\sum_i m_i\Len{g_t}(\gamma_i)}
+     -\frac{1}{\Ar{g_t}}\int_M \varphi\,\areaform{g_t}
+     +\frac{\varepsilon}{2}.
+\end{equation}
+
+To use \eqref{eq:width-variation}, we need a realization for which
+$\partial_tG(t,x)\geq0$. The geodesics realizing the width need
+not vary continuously with $t$. Nevertheless, since $w_p(b)>w_p(0)$,
+we have the following claim.
+
+\begin{claim}
+There exists $t\in(0,b)$ such that the chosen realization of
+$\Width p(g_t)$ satisfies
+\[
+ \partial_tG(t,x)\geq0.
+\]
+\end{claim}
+\begin{proof}[Proof of the claim]
+We apply Lemma~\ref{lem:first} in Appendix~\ref{sec:critical-values}
+to $w_p$. At each $t\in(0,b)$ we prescribe the single critical
+representation given by the function $G$ and the vertices $x$ of
+the chosen realization.
+\end{proof}
+
+For this realization, \eqref{eq:width-variation} gives
+\[
+\begin{aligned}
+ \max_i\int_{\gamma_i} \varphi\,\LengthProbElement{g_t}
+ &\geq
+ \frac{\sum_i m_i\int_{\gamma_i} \varphi\,\LengthElement{g_t}}
+      {\sum_i m_i\Len{g_t}(\gamma_i)}\\
+ &\geq\int_M \varphi\,\AreaProbElement{g_t}-\frac{\varepsilon}{2}\\
+ &>\int_M \varphi\,\AreaProbElement{g_t}-\varepsilon .
+\end{aligned}
+\]
+Any curve attaining the maximum satisfies \eqref{eq:witness} at $h=g_t$.
+
+\smallskip
+\noindent\emph{Step 3. Removal of degeneracy.}
+Let $\gamma$ be a primitive closed $h$-geodesic selected in Step~2
+and let $T=\Len h(\gamma)$. We already have the strict inequality
+\eqref{eq:witness}. It remains to make $\gamma$ nondegenerate.
+We shall vary the curvature along $\gamma$ while keeping $\gamma$
+itself a unit-speed geodesic.
+
+We first find a short arc of $\gamma$ visited only once in a period.
+Suppose $\gamma(t_1)=\gamma(t_2)$ with $0<t_2-t_1<T$. Equal velocities
+would give a smaller period. Opposite velocities would imply
+$\gamma(t_1+u)=\gamma(t_2-u)$ by uniqueness. Differentiating at
+$u=(t_2-t_1)/2$ would then give zero velocity at the midpoint.
+Thus the two branches meet transversely. The corresponding parameter
+pairs are isolated in $(\R/T\mathbb Z)^2$. Since $\gamma$ is locally
+embedded, no such pairs accumulate on the diagonal. By compactness
+there are only finitely many of them.
+
+Choose a point of $\gamma$ away from these crossings. In a small
+neighborhood $U_0$ meeting only this arc, take Fermi coordinates
+$(u,r)$, where $u$ is arclength along the arc and $r$ is signed
+normal distance. Choose $\chi\in C_c^\infty(U_0)$ equal to one near
+the point and extend $a(u,r)=r\chi(u,r)$ by zero outside $U_0$
+(Figure~\ref{fig:normal-perturbation}). Then $a$ vanishes along all
+of $\gamma$, whereas $\dd a=\dd r$ on a subarc.
+Compare \cite[Lemma~2.6]{White} and \cite[Proposition~4.5]{LiStaffa}.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/normal-perturbation}
+\caption{The perturbation is supported away from the self-intersections.
+On the green subarc $a^2=r^2$ near the curve, so its first normal
+derivative vanishes and its second normal derivative equals two.}
+\label{fig:normal-perturbation}
+\end{figure}
+
+For $s\in\R$ set $h_s=e^{2sa^2}h$. Since $a^2=0$ and
+$\dd(a^2)=2a\,\dd a=0$ along $\gamma$, the metrics $h_s$ and $h$
+agree there to first order. In particular, the connection along
+$\gamma$ is unchanged and $\gamma$ remains a unit-speed geodesic
+of primitive period $T$. With $\Delta_h=\operatorname{div}_h\nabla_h$,
+the conformal curvature formula gives, along $\gamma$,
+\[
+\begin{aligned}
+ K_{h_s}
+ &=e^{-2sa^2}\bigl(K_h-s\Delta_h(a^2)\bigr)\\
+ &=K_h-2s\bigl(a\Delta_h a+|\dd a|_h^2\bigr)
+ =K_h-2s|\dd a|_h^2.
+\end{aligned}
+\]
+Thus $K_{h_s}=K_h-sB$ along $\gamma$, where $B=2|\dd a|_h^2$
+is nonnegative and strictly positive on the chosen subarc.
+
+\begin{claim}
+For every integer $m\geq1$, the set
+\[
+ \mathcal E_m:=\{s\in\R:\gamma\text{ is degenerate at }mT
+                  \text{ for the metric }h_s\}
+\]
+is at most countable.
+\end{claim}
+\begin{proof}[Proof of the claim]
+Fix $m$. The normal holonomy is independent of $s$ because the
+connection along $\gamma$ is unchanged. Hence by Lemma~\ref{lem:holonomy},
+for each $s\in\mathcal E_m$ we may choose a nonzero solution
+\[
+ j_s''+(K_h-sB)j_s=0,\qquad
+ (j_s(mT),j_s'(mT))=\epsilon_m(j_s(0),j_s'(0)),
+\]
+where $K_h$ and $B$ are evaluated along $\gamma$ and the sign
+$\epsilon_m\in\{1,-1\}$ is the same for all $s$.
+
+For distinct $s,r\in\mathcal E_m$, the endpoint terms cancel since
+$\epsilon_m^2=1$. Thus
+\[
+\begin{aligned}
+ (s-r)\int_0^{mT}B j_sj_r\,\dd t
+ &=\int_0^{mT}(j_s''j_r-j_sj_r'')\,\dd t\\
+ &=[j_s'j_r-j_sj_r']_0^{mT}=0.
+\end{aligned}
+\]
+It follows that $\sqrt B\,j_s$ and $\sqrt B\,j_r$ are orthogonal in
+$L^2([0,mT])$. If $\sqrt B\,j_s$ vanished in this space, continuity
+would give $j_s=0$ on the subarc where $B>0$. Uniqueness for the
+Jacobi equation would force $j_s\equiv0$, contrary to our choice.
+Thus we have a nonzero orthogonal vector for each $s\in\mathcal E_m$.
+Separability of $L^2([0,mT])$ proves the claim.
+\end{proof}
+
+Choose $s_j\to0$ outside the countable union
+$\bigcup_{m\geq1}\mathcal E_m$. Then $\gamma$ is nondegenerate
+at every marked period for $h_{s_j}$. Since $h_{s_j}\to h$ smoothly
+within $\ConfClass{g}$ and $h\in U$, we have $h_{s_j}\in U$ for
+all sufficiently large $j$. The arclength average is unchanged,
+while the area average converges to that for $h$. Thus for all
+sufficiently large $j$,
+\[
+ \int_\gamma\varphi\,\LengthProbElement{h_{s_j}}
+ =\int_\gamma\varphi\,\LengthProbElement h
+ >\int_M\varphi\,\AreaProbElement{h_{s_j}}-\varepsilon.
+\]
+Hence $h_{s_j}\in U\cap\AdmissibleSet{\varphi}{\varepsilon}
+\cap\ConfClass{g}$, proving density in (ii).
+
+\smallskip
+\noindent\emph{Density in (i).}
+Let $V$ be a nonempty open subset of $\Met^\infty(M)$ and choose $g\in V$.
+Then $V\cap\ConfClass g$ is a nonempty relatively open subset of
+$\ConfClass g$. By (ii) it meets $\AdmissibleSet{\varphi}{\varepsilon}$,
+so $V$ does as well.
+\end{proof}
+
+\begin{corollary}\label{cor:base-generic}
+The set $\BaseSet$ is residual in $\Met^\infty(M)$, and
+$\BaseSet\cap\ConfClass{g}$ is residual in $\ConfClass{g}$
+for every $\ConfClass{g}\in\Conf(M)$.
+\end{corollary}
+\begin{proof}
+By Lemma~\ref{lem:witness}(i), \eqref{eq:base-set} expresses $\BaseSet$
+as a countable intersection of open dense sets in $\Met^\infty(M)$.
+For each $\ConfClass{g}\in\Conf(M)$ we have
+\[
+ \BaseSet\cap\ConfClass{g}
+   =\bigcap_{j,n\ge1}\bigl(\AdmissibleSet{\varphi_j}{1/n}\cap\ConfClass{g}\bigr).
+\]
+Each factor on the right is relatively open and dense in
+$\ConfClass{g}$ by Lemma~\ref{lem:witness}(ii). Since both spaces
+are Baire by Section~\ref{sec:metrics}, both intersections are dense
+$G_\delta$ sets in their respective spaces.
+\end{proof}

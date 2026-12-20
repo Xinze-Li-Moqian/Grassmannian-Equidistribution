@@ -1,0 +1,29 @@
+\begingroup
+\definecolor{B}{HTML}{265A86}
+\definecolor{R}{HTML}{AA433B}
+\definecolor{G}{HTML}{246B63}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line cap=round,
+ axis/.style={-{Latex[length=4bp]},line width=.5bp,black!75},
+ guide/.style={dashed,black!45,line width=.5bp}]
+\draw[axis] (10,9)--(10,104);
+\draw[axis] (10,9)--(175,9) node[right] {$u$};
+\draw[axis] (269,9)--(269,104);
+\draw[axis] (269,9)--(431,9) node[right] {$s$};
+\draw[guide] (10,58)--(350,58)--(350,9);
+\draw[guide] (88,58)--(88,9);
+\node[below] at (10,9) {$0$};
+\node[below] at (88,9) {$t$};
+\node[below] at (160,9) {$b$};
+\node[below] at (350,9) {$0$};
+\draw[B,line width=1.25bp] (10,23) .. controls (36,44) and (49,20) .. (88,58)
+ .. controls (116,48) and (130,89) .. (160,87);
+\node[B] at (56,86) {$w_p(u)$};
+\node[fill=white,inner sep=3bp] at (215,58) {$w_p(t)=G_j(t,x)$};
+\draw[G,line width=1.25bp] (282,22) .. controls (307,57) and (331,58) .. (350,58)
+ .. controls (369,58) and (395,59) .. (420,91);
+\node[G] at (336,96) {$G_j(t,x+s\xi)$};
+\draw[R,line width=1bp] (317,58)--(383,58);
+\node[R,fill=white,inner sep=1bp] at (350,38) {$D_xG_j(t,x)\,\xi=0$};
+\foreach \a in {88,350} \fill[R] (\a,58) circle[radius=2bp];
+\end{tikzpicture}
+\endgroup

@@ -1,0 +1,353 @@
+\section{Equidistribution, closing and examples}\label{sec:closing}
+
+We use a local perturbation twice. First we arrange that
+there are finitely many orbits below each period bound, which lets us discard
+short orbits when forming the averages. Later the same calculation
+will let us vary the initial vector of a closed geodesic.
+
+\subsection{The endpoint of a perturbed geodesic}\label{sec:periods}
+\begin{lemma}\label{lem:move}
+At a primitive periodic ray $d$ for $h$ there exist two smooth
+conformal directions such that the differential of the endpoint,
+with respect to these two parameters and time, has rank three.
+The directions can be supported away from a prescribed closed
+set $P$ as in the introduction. In particular every sufficiently
+nearby ray can be made periodic by a conformal change tending to
+zero with the displacement of the ray.
+\end{lemma}
+\begin{proof}
+Let $T$ be the primitive period. As in Lemma~\ref{lem:witness},
+take a short isolated arc
+of the orbit away from $P$ and the initial point. Use arclength and
+normal coordinates $(s,r)$ there. For two smooth functions
+$\rho_i$ supported inside the arc, put
+$f_i=r\chi(r)\rho_i(s)$ with $\chi=1$ near zero and extend by
+zero in a thin tube. For the metrics $e^{2(b_1f_1+b_2f_2)}h$
+the derivatives of the endpoint at time $T$, modulo the flow
+direction, are the pairs $(j_i(T),j_i'(T))$ where
+\[
+       j_i''+K_h(\gamma(s))j_i=\rho_i(s),\qquad
+       j_i(0)=j_i'(0)=0 .
+\]
+Indeed the variation of the connection on $(v,v)$ is
+$2\dd f_i(v)v-\nabla f_i$. The functions vanish along the orbit
+and their normal derivatives give the forcing. A parallel normal
+on the parameter interval suffices.
+
+If $A(t,s)$ is the homogeneous solution matrix, these columns
+are the integrals of $A(T,s)e_2\rho_i(s)$. The vector
+$A(T,s)e_2$ and its derivative $-A(T,s)e_1$ are independent.
+Choose unit-integral bumps near two sufficiently close distinct
+times so that the two columns are independent. Varying $T$
+supplies the third direction. The implicit function theorem,
+with unknowns $b_1,b_2$ and time, now closes every nearby
+initial ray for a metric arbitrarily close to $h$ as the
+ray tends to $d$.
+\end{proof}
+
+Let $\mathcal E$ consist of the metrics at which every closed orbit
+is nondegenerate at every period. This is a $G_\delta$. For
+periods in $[1/n,n]$ existence of a degenerate return is closed,
+by compactness of $\Rays$ and continuity of the linearized
+flow. We prove density in each $\Fam_{g_0,P}$, allowing
+$P=\varnothing$.
+
+First consider primitive returns in the product of this family,
+$\Rays$ and $(0,\infty)$. Near each of them write the return
+equation as a coordinate difference. By Lemma~\ref{lem:move}
+we have two fixed perturbations, supported off $P$, for which
+the difference is a submersion in the two parameters and time.
+This remains true on a product neighborhood. Use second
+countability to cover the primitive returns by countably many
+smaller closed boxes with interiors covering, each inside one
+such neighborhood and with compact ray and time factors.
+On a box, existence of a zero where the derivative in ray and
+time is not onto is a closed condition on the metric. It has
+empty interior. Indeed, perturb any metric in the box by the
+two parameters. Sard's theorem for the projection of the
+smooth zero set onto the parameter plane gives arbitrarily
+small parameters for which the derivative in ray and time
+is onto at all zeros in the box. Modulo the flow direction this
+is invertibility of the transverse return minus the identity.
+This proves residual nondegeneracy at primitive periods.
+
+Every nondegenerate primitive return belongs locally to one
+continued orbit, up to time shift. Cover these returns by
+countably many such neighborhoods and restrict the metric
+domains to countably many smaller closed sets with interiors
+covering. For each branch and each positive integer $m$,
+degeneracy at its $m$th iterate is closed on the smaller set
+and has empty interior by the last perturbation of
+Lemma~\ref{lem:witness}, supported off $P$. Baire's theorem
+proves the density claimed for $\mathcal E$. With the notation
+of \eqref{eq:residual}, take
+\[
+                          \mathcal R=\mathcal R_0\cap\mathcal E.
+\]
+Both factors meet every prescribed family in dense $G_\delta$
+sets. This finishes Theorems~\ref{thm:rigidity}
+and~\ref{thm:individual}. In the latter theorem, for
+$g\in\mathcal R\cap\Noc$ use the second hypothesis of
+Lemma~\ref{lem:unique} to apply Proposition~\ref{prop:windows}.
+All the resulting orbits are hyperbolic by the trace argument
+in Section~\ref{sec:fixed}.
+
+\subsection{All prefixes and all directions}
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+For $g\in\mathcal R$, Corollary~\ref{cor:conj} and
+Theorem~\ref{thm:individual} put $\LiouvilleProb g$ in the
+closed convex hull of the nondegenerate oriented periodic
+probabilities. In the conjugate case use both directions of
+each symmetrized orbit. There are only finitely many primitive
+orbits of length at most $k$. Otherwise compactness gives a
+limiting return of positive period at most $k$, contradicted
+by local uniqueness at that marked period. Their union has
+Liouville measure zero. Thus, in finite convex combinations
+tending to $\LiouvilleProb g$, the total weight on these orbits
+tends to zero by the closed-set inequality. Removing them and
+renormalizing preserves the limit.
+
+In fact, fix a countable set of exponents, including $0,1$,
+and let $Q_k$ be increasing finite subsets exhausting it. Measure
+weak approximation by a summable weighted sum of absolute
+differences on a dense sequence in the unit ball of continuous
+tests, normalized to have diameter at most one.
+
+For a finite block $B$ put $w_q(B)=\sum_{\gamma\in B}L_\gamma^q$,
+counting repetitions. For any single $q$ and any lower length
+bound, one can approximate the target arbitrarily closely by
+a block with weights $L^q$ above that bound. Indeed, for a finite
+convex combination with coefficients $a_i$ take
+$\lfloor na_i/L_i^q\rfloor$ copies of each orbit as $n\to\infty$.
+
+One block suffices for finitely many exponents. Add them in
+increasing order. Suppose a block $B$ satisfies the previous
+strict tolerances and we wish to add $q$. Choose a new block $C$
+accurate for $q$ with all lengths larger than $H$. In joining
+copies of $B$ and $C$ first prescribe the ratio of the total
+$q$-weights of $C$ to those of $B$ to be a large constant $D$.
+For each earlier $r<q$ the corresponding ratio is at most
+\[
+                D\,H^{r-q}\,w_q(B)/w_r(B).
+\]
+Thus first choosing $D$ large and then $H$ large gives all the
+strict tolerances. Rational approximation of the ratio of copy
+numbers realizes them with integers.
+
+Choose such a block $B_k$ with error $<1/k$ for every $q\in Q_k$
+and all lengths $>k$. Repeat each block at least once and often
+enough that for every $q\in Q_k$ the cumulative $q$-weight after
+stage $k$ is at least $k(1+w_q(B_{k+1}))$. For each fixed $q$
+this weight diverges. Completed blocks converge in average by
+splitting off a fixed initial part. An incomplete block at stage
+$k+1$ contributes a fraction at most $1/k$ for all large $k$.
+This proves the assertion for all prefixes. Symmetrization
+preserves the limit.
+\end{proof}
+
+\subsection{Prescribing a ray}
+\begin{proof}[Proof of Theorem~\ref{cor:closing-lemma}]
+Full support of $\LiouvilleProb g$ and Theorem~\ref{thm:main}
+give density of periodic vectors for each $g\in\mathcal R$.
+In particular, for any prescribed $g$ and $z=(x,v)\in S^gM$
+one can take $h_j\to g$ in its conformal class and $h_j$-unit
+periodic vectors $z_j=(x_j,v_j)\to z$.
+
+For unrestricted metric perturbations choose diffeomorphisms
+$F_j\to\id$ with $F_j(x)=x_j$ and $(\dd F_j)_x v=v_j$. In a
+coordinate ball add to the identity a small affine correction
+times a cutoff equal to one near $x$. Then $g_j=F_j^*h_j\to g$
+and $z$ is a unit periodic vector for $g_j$. The same construction
+works simultaneously at finitely many distinct base points by
+using disjoint balls. Even two independent velocities at one
+point can be prescribed. Choose two periodic arcs close to the
+given transverse arcs for the same $h_j$. They meet near $x$,
+and at their crossing the two velocities determine the required
+linear map. The pullback need not preserve the prescribed
+conformal class.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/closing}
+\caption{Moving an initial vector by a prescribed first jet.
+The pullback turns the nearby periodic vector into the specified
+one with its original norm.}
+\label{fig:closing}
+\end{figure}
+
+To stay in $\Fam$, let $W$ be a nonempty relatively open subset
+of $\Fam$ and consider the set
+\[
+    U_W=\bigcup_{h\in W}\periodic(h)\ \subset\ \Rays
+\]
+of positive rays periodic for some $h\in W$. It is dense by
+the first part. It is open even at a ray witnessed
+by a degenerate orbit, since Lemma~\ref{lem:move} gives
+periodicity for every nearby ray by a perturbation in $W$.
+Intersect $U_W$ over a countable basis of nonempty open sets of
+$\Fam$ to obtain $\mathcal D_{\Fam}$. For each of its rays and
+\emph{every} $g\in\Fam$ choose witnessing $h_j\to g$ in that
+class. If $v$ is the $g$-unit representative of the ray, replace
+$h_j$ by $h_j/(h_j)_x(v,v)$. This constant change of scale
+preserves periodicity and makes the prescribed vector unit.
+\end{proof}
+
+\begin{corollary}\label{cor:transversal}
+The same $\mathcal D_{\Fam}$ meets every smooth embedded surface
+in $\Rays$ in a residual subset of that surface. For
+$M=S^2,\mathbb{RP}^2$ or $\mathbb T^2$, every prescribed vector
+admits exact closing in its conformal class.
+\end{corollary}
+\begin{proof}
+On each open patch of the surface we can make some ray
+transverse to the patch for the flow of a metric in $W$.
+Indeed, for a fixed $h\in W$ the plane spanned by $X_h,V$
+cannot be tangent throughout a patch, since $[V,X_h]$ lies
+outside the plane. At a point of disagreement, if $X_h$ is
+tangent then $V$ is transverse. A conformal change to $e^{2u}h$
+replaces the ray field by
+$e^{-u}(X_h+\dd u(N)V)$ with $N$ the positive unit normal
+to the direction in a local frame. A small change in the normal
+derivative suffices. Transversality persists, so take a nearby
+metric in $W$ with dense periodic vectors. A periodic orbit
+in the resulting flow box meets the patch. This proves relative
+density of $U_W$, and openness was proved above.
+
+By uniformization a sphere has a round representative in the
+class, and its rotations act transitively on rays, with local
+sections. On the orientation cover of $\mathbb{RP}^2$ the
+fixed-point-free antiholomorphic involution is conjugate to the
+antipodal map. Indeed, moving an exchanged pair to $0,\infty$
+gives $z\mapsto c/\bar z$ with $c<0$, and scaling gives $c=-1$.
+The rotations descend. Thus in both cases near-identity conformal
+maps send the prescribed ray to a nearby periodic ray. On a torus
+choose a flat representative and its parallel frame. The rays at
+the prescribed angle form an embedded surface. By the first part
+there are arbitrarily close exactly closable rays on this surface,
+and translations move the prescribed ray to them. In each case
+pull back the witnessing metrics and rescale as above.
+\end{proof}
+
+\subsection{Why periodic density alone is insufficient}
+A flat torus already shows that individual symmetrized orbit
+probabilities need not approach Liouville probability without
+a further hypothesis. The direction in a parallel frame is
+constant up to reversal, and the space of antipodal pairs is
+compact. The next example has conjugate points and tests the
+periodic-orbit hypothesis in Theorem~\ref{thm:criterion}.
+Consider the analytic torus
+\[
+     g=\dd r^2+a(r)^2\dd\theta^2,\qquad
+     a(r)=2+\cos r,\qquad r,\theta\in\R/2\pi\mathbb Z .
+\]
+The outer parallel $r=0$ has curvature $1/3$ and length $6\pi$.
+It has conjugate points and every iterate is nondegenerate.
+With $\phi$ measured from the meridian,
+$p=a^2\dot\theta=a\sin\phi$ is conserved.
+
+For $0<p<1$ the angular advance per meridian cycle is
+$\int_0^{2\pi}p/(a\sqrt{a^2-p^2})\,\dd r$, strictly increasing.
+For $1<p<3$ it is four times the integral of the same function
+from $0$ to $\arccos(p-2)$. This is real analytic in $p$ by
+the substitution $\sin(r/2)=\sqrt{(3-p)/2}\sin v$, and diverges
+as $p\downarrow1$ by comparison with the limiting integral near
+$r=\pi$. Thus in both regions rational multiples of $2\pi$ occur
+densely. The corresponding entire regular levels are periodic.
+Using reversal and taking closures gives density in the unit
+bundle.
+
+Nevertheless choose $0\ne\chi\ge0$ smooth with compact support
+in $(0,1)$ and set
+\[
+      B(s)=\sqrt{s}\int_0^s\frac{\chi'(u)}{\sqrt{s-u}}\,\dd u .
+\]
+It is smooth, vanishes near zero and is negative for $s\ge1$
+by integration by parts. For $y>0$ the change of variables
+$s=y\sin^2\phi$ and the beta integral give
+\[
+ \int_0^{2\pi}B(y\sin^2\phi)\,\frac{\dd\phi}{2\pi}
+  =\frac1\pi\int_0^y\frac{B(s)}{\sqrt{s(y-s)}}\,\dd s=\chi(y).
+\]
+Since $a^2\ge1$, the measures $(1+\epsilon B(p^2))\LiouvilleProb g$
+for small nonzero $\epsilon$ are distinct smooth positive members
+of $\mathcal P_g$. The regular periodic levels responsible for
+density carry whole families of orbits of the same period.
+
+These measures can themselves be obtained as limits of length-weighted
+symmetrized averages. On each regular component the return is
+a rotation, with return time depending only on $p$. At an irrational
+rotation the invariant probability on that component is unique,
+so it is the limit of periodic probabilities on neighboring
+rational levels. The exceptional levels have zero volume, since
+there are only countably many rational levels and finitely many
+critical values. Disintegrating the smooth probability over the
+regular components therefore puts it in the closed convex hull
+of periodic probabilities. Symmetrization and the block construction
+above give the assertion. No bounded number of
+orbits per average could approximate $\LiouvilleProb g$ here,
+since their $p^2$-distributions have a bounded number of atoms.
+
+
+
+\subsection{An open obstruction to using a bounded number of orbits}
+The torus above is integrable. The following obstruction persists
+under perturbation and is present in every conformal class.
+
+\begin{proposition}\label{prop:elliptic}
+There is an open set of metrics in $\Conj$ meeting every conformal
+class such that for each metric in it the following hold.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2em]
+\item No sequence of convex combinations of a bounded number of
+periodic probabilities can project in the limit to normalized area.
+\item There are invariant probabilities distinct from Liouville
+probability with the same projection, if evenness is dropped.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+In an isothermal coordinate disk use polar coordinates
+$(\rho,\theta)$ and set $r=\log(\rho/\rho_0)$ on a small annulus.
+Within the given class prescribe there
+\[
+       g=(1-\kappa r^2)(\dd r^2+\dd\theta^2),\qquad \kappa=2 ,
+\]
+extending the logarithm of the conformal factor by a cutoff.
+The centre circle is geodesic and has curvature $K_g=\kappa$
+along it. On the unit cotangent bundle with $p_\theta>0$ take
+$\theta$ as time and $p=p_r$. The reduced Hamiltonian is
+\[
+  -p_\theta=-\sqrt{1-p^2-\kappa r^2}
+       =H(I)=-\sqrt{1-2\sqrt\kappa\,I},\qquad
+  2I=\sqrt\kappa\,r^2+p^2/\sqrt\kappa .
+\]
+Thus the return in the symplectic coordinates
+$(\kappa^{1/4}r,\kappa^{-1/4}p)$ is a rotation of angle
+$-2\pi H'(I)$. Its elliptic fixed point is nonresonant through
+order four, and the derivative of the angle at zero is
+$-2\pi\kappa\ne0$.
+
+These conditions persist in an open neighborhood of $g$.
+Indeed the fixed point continues, the return is area preserving
+and the first twist coefficient depends continuously on its
+third jet under the indicated nonresonance. The invariant curve
+theorem in this form \cite[Appendix~C]{KKPS} gives nested
+invariant circles surrounding the continued fixed point and
+accumulating on it. If a return on a full disk is needed, cut
+off the time-dependent reduced Hamiltonian outside a slightly
+larger neighborhood without changing its germ. Suspensions of
+disjoint annuli between the circles give infinitely many disjoint
+invariant open sets $U_i$. They lie in a small tube contained in
+the conjugate region and disjoint from its reversal, by openness
+and compactness of the central orbit.
+
+If the projections in (i) tended to area, symmetrize and take a
+weak limit. By Proposition~\ref{prop:positivity} it gives positive
+mass to each $U_i$. Thus for any fixed $k$, all sufficiently late
+averages meet each of $U_1,\ldots,U_{k+1}$. A periodic orbit
+together with its reversal meets at most one, proving (i).
+For (ii) multiply Liouville probability by
+$1+\epsilon(\mathbf1_{U_1}-\mathbf1_{R U_1})$, $0<\epsilon<1$.
+The odd part cancels under projection. Taking the union of the
+resulting open neighborhoods over the classes proves the claim.
+\end{proof}
+
+

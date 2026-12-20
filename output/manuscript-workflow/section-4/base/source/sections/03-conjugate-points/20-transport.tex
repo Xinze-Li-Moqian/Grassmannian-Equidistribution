@@ -1,0 +1,73 @@
+\subsection{Transport of the vertical vector field}\label{not:frame}
+On an oriented surface let $V=\partial_\theta$ generate positive
+rotation in the fibers and put $H=[V,X]$. The canonical frame
+$(X,H,V)$ satisfies
+\[
+ [X,H]=(K_g\circ\pi)V,\qquad [H,V]=X.
+\]
+
+\begin{samepage}
+To compare angular derivatives at different points of a geodesic
+orbit, we pull $V(z_t)$ back to $T_z(S^gM)$, where
+$z_t=\geoflow{g}{t}z$. Equivalently, we transport a covector
+at $z$ forward to $z_t$ and pair it there with $V(z_t)$.
+The relation between the cotangent lift of the geodesic flow and Jacobi fields also plays
+an important role in the work of Bohr, Lefeuvre and Paternain
+\cite[Sections~2 and~4]{BLP}.
+\par\end{samepage}
+
+\begin{lemma}[Cotangent transport]\label{lem:jacobi-transport}
+Suppose $M$ is oriented. For $z\in S^gM$, $t\in\R$ and
+$\xi\in T_z^*(S^gM)$ set
+\[
+ \begin{aligned}
+  Y_t(z)&=(D_z\geoflow{g}{t})^{-1}V(z_t)\in T_z(S^gM),\\
+  \xi_t&=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi\in T_{z_t}^*(S^gM).
+ \end{aligned}
+\]
+The function $w(t)=\xi_t(V(z_t))=\xi(Y_t(z))$ satisfies
+$w'(t)=-\xi_t(H(z_t))$ and solves the normal Jacobi equation
+along $\gamma_z$. If $\xi\ne0$ and $\xi(X(z))=0$, then $w$ and
+$w'$ never vanish simultaneously.
+
+If $z\in\mathcal K_g$, then on a neighborhood of $z$ we have
+\[
+                     \sum_{t\in E}c_tY_t=0,
+\]
+where $E=\{s,t_-,t_+\}$ and the $c_t$ are the smooth, strictly
+positive coefficients in \eqref{eq:three-times}.
+\end{lemma}
+\begin{proof}
+Differentiating $Y_t=(\geoflow{g}{t})^*V$
+and using the bracket identities above, we obtain
+\[
+ \begin{aligned}
+ Y'_t&=(\geoflow{g}{t})^*[X,V]=-(\geoflow{g}{t})^*H,\\
+ Y''_t&=-(\geoflow{g}{t})^*[X,H]
+       =-(K_g\circ\pi\circ\geoflow{g}{t})Y_t.
+ \end{aligned}
+\]
+Pairing at $z$ with $\xi$ gives the formula for $w'$ and the Jacobi
+equation for $w$ (Figure~\ref{fig:cotangent-transport}). Since
+$\xi_t(X(z_t))=\xi(X(z))$, a common zero of $w,w'$ when $\xi(X(z))=0$
+would force $\xi_t$ to annihilate the frame $X,H,V$.
+
+For $z\in\mathcal K_g$ fix $s,t_-,t_+$ as in Lemma~\ref{lem:three-times}.
+Applying \eqref{eq:three-times} to $t\mapsto\xi(Y_t)$ for every covector at
+every nearby initial vector gives the asserted vector field identity.
+\end{proof}
+
+\begin{figure}[!ht]
+\centering
+\input{figures/03-conjugate-points/20-transport/10-transport}
+\caption{Transport along the geodesic flow, with $z_t=\geoflow{g}{t}(z)$.
+(a) The grids show the planes spanned by $H,V$.
+The dashed arrow pulls $V(z_t)$ back to $Y_t(z)$, shown here
+for the flat model $Y_t=V-tH$.
+(b) The square expresses $\xi_t\circ D_z\geoflow{g}{t}=\xi$.}
+\label{fig:cotangent-transport}
+\end{figure}
+
+On an oriented surface, every smooth flow-invariant function $h$ satisfies
+$Y_t h=(Vh)\circ\geoflow{g}{t}$. Thus, by Lemma~\ref{lem:jacobi-transport},
+$Vh$ cannot be strictly negative along an orbit in $\mathcal K_g$.

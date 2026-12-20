@@ -1,0 +1,2 @@
+'Grassmannian.NoWidth.free_patch_of_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.seed_of_failure' depends on axioms: [propext, Classical.choice, Quot.sound]

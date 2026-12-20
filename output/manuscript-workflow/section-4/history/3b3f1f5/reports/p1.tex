@@ -1,0 +1,43 @@
+\Title{argument}{定理 1.3 的证明如何闭合}{第 4 节的修订与验收 \quad / \quad 原稿第 16–30 页 \quad / \quad 修订稿第 16–33 页}
+\para{给定底面上均布的任意闭测地线序列，如何确定它在单位切丛上的方向分布？式 (2.1) 按总弧长归一化。左边一步利用投影及流和反演不变性。右边一步利用第四节的唯一性和概率空间的紧性。}
+\[
+ \pi_\#\mu_N\rightharpoonup\frac{\dd\Ar{g}}{\Ar{g}}
+ \quad\Longrightarrow\quad
+ \text{每个弱聚点均属于 }\mathcal P_g
+ \quad\overset{\mathcal P_g=\{\bar\mu_g\}}{\Longrightarrow}\quad
+ \mu_N\rightharpoonup\bar\mu_g .
+\]
+\para{这里 $\mathcal P_g$ 中的概率同时满足流不变性、速度反演不变性和归一化面积投影。唯一性确定所有聚点，紧性再给出整列收敛。选度量时只需一条底面均布序列，结论则适用于该度量的每条此类序列。}
+\Block{原稿中三处需要读者回头补足的联系}{结构调整}
+\begin{tabularx}{\linewidth}{@{}L{24mm}YY@{}}
+\thd{位置}&\thd{原稿的安排}&\thd{修订后的安排}\\ \midrule
+节首与 §4.1 &先提出投影唯一性问题。正频和的定义及常值约化要读到命题 4.4 的证明。&先给定理的目标和两段证明路线。引理 4.1 之前就说明要研究哪一个分布。\\[3pt]
+§4.4 &两类乘子只用一段概括。直到命题 4.11 才回到最初给出的轨道。&从给定轨道分支，排除单位根，解释非线性扭转。新增 §4.4.4 合并两个分支。\\[3pt]
+§4.5 &同一个稠密性证明中还要选度量、核对周期倍次、处理覆盖和逼近。&选轨及倍次核对前移。命题 4.11 汇总稠密性。新增 §4.5.5 专证泛性及均布结论。\\
+\end{tabularx}
+\Block{开篇对照}{修订稿第 16 页}
+\sample{\oldtag}{If $\mu\in\Prob(S^gM)$ is flow invariant and $\pi_\#\mu=\dd\Ar{g}/\Ar{g}$, must $\mu=\LiouvilleProb{g}$?}
+\sample{\newtag}{Our aim is to prove that for a Baire-generic $g\in\mathcal C$,}
+\[
+           \mathcal P_g=\{\LiouvilleProb{g}\}.
+\]
+\ty{\href{https://akatok.s3.amazonaws.com/pub/AKCMP1991.pdf\#page=3}{Katok、Knieper、Weiss 的猜想}和 \href{https://arxiv.org/pdf/2611.18817v1\#page=3}{Han 的遍历情形}紧随其后，以说明本文为何多出速度反演这一对称性，以及为何不需先假设遍历性。}
+\Block{两段论证由命题 4.4 连接}{保留原五个小节}
+\para{\topic{§§4.1–4.3}\quad 先在定向曲面上取得充分判据。正频和在 $\mathcal K_g$ 上解析，横截同宿使它在周期轨道附近为常数，单侧频谱把这个结论传到整个单位切丛。}
+\para{\topic{§§4.4–4.5}\quad 在任一非空开集中先选光滑度量及所需轨道，取得相交后再作解析逼近。必要时在定向双覆盖上用判据，将唯一性降回底面。最后用闭图和紧性得到泛性。}
+\vspace{7pt}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\sffamily\small},e/.style={-{Latex[length=1.55mm]},line width=.65pt,color=accent}]
+\node[anchor=west] (O) at (0,0) {非空开集 $\mathcal U$};
+\node[anchor=west] (H) at (3.65,.54) {原轨道双曲};
+\node[anchor=west] (E) at (3.65,-.54) {无理椭圆型};
+\node (T) at (10,0) {$\Gamma\subset\mathcal K_{g_0}$ 双曲};
+\node[anchor=east] (R) at (16.10,0) {刚性度量 $\in\mathcal U$};
+\draw[e] (O.east) -- (H.west);
+\draw[e] (O.east) -- (E.west);
+\draw[e] (H.east) --node[above,font=\sffamily\footnotesize]{沿用} (T.west);
+\draw[e] (E.east) --node[below,font=\sffamily\footnotesize]{引理 4.7} (T.west);
+\draw[e] (T.east) --node[above,font=\sffamily\footnotesize]{§4.5} (R.west);
+\end{tikzpicture}
+\end{center}
+\Note{建议优先亲读第 23 页的局部到整体、第 26–29 页的引理 4.7 及其应用，以及第 30–31 页的两个延续方程和图 15。}

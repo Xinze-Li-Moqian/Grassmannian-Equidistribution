@@ -1,0 +1,6 @@
+'Grassmannian.Analysis.CriticalSelector.ae_deriv_eq_of_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Analysis.CriticalSelector.ae_deriv_eq_of_countable_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

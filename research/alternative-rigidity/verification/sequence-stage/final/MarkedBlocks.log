@@ -1,0 +1,15 @@
+'Grassmannian.Surfaces.Alternative.MarkedApproximation.projectedUnitBlocks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.MarkedApproximation.projectedRegularMixtures' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.ProjectedRegularMixtures.smoothPositiveOrbitSums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.projectedRegularMixtures_iff_smoothPositiveOrbitSums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.MarkedApproximation.smoothPositiveOrbitSums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

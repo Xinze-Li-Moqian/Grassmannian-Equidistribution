@@ -1,0 +1,297 @@
+{
+  "asset": "A027",
+  "unit": "U014",
+  "label": "fig:ks-transversality",
+  "model": "figures/04-rigidity/40-finding-orbit/05-ks-transversality.tex",
+  "sha256": "e2bdb4dacdd5c1725828938f8505ed4d0b0a2814d05449f39446550c94523f33",
+  "source_zip": "d3b2f1b7497114cf864bd7b3bb64315b353600cb5df3cef9e4c0843dcf50e4c2",
+  "shared_rows": true,
+  "parameters": "0 <= t <= 1; coefficients in ascending powers of t, bp",
+  "curves": [
+    {
+      "pair": 0,
+      "branch": "ks",
+      "points": [
+        [
+          "-42",
+          "-20"
+        ],
+        [
+          "-17",
+          "-1"
+        ],
+        [
+          "17",
+          "-1"
+        ],
+        [
+          "42",
+          "-20"
+        ]
+      ],
+      "mid": [
+        "0",
+        "-23/4"
+      ],
+      "tangent": [
+        "177/2",
+        "0"
+      ],
+      "x": [
+        "-42",
+        "75",
+        "27",
+        "-18"
+      ],
+      "y": [
+        "-20",
+        "57",
+        "-57",
+        "0"
+      ]
+    },
+    {
+      "pair": 0,
+      "branch": "ku",
+      "points": [
+        [
+          "-42",
+          "20"
+        ],
+        [
+          "-17",
+          "1"
+        ],
+        [
+          "17",
+          "1"
+        ],
+        [
+          "42",
+          "20"
+        ]
+      ],
+      "mid": [
+        "0",
+        "23/4"
+      ],
+      "tangent": [
+        "177/2",
+        "0"
+      ],
+      "x": [
+        "-42",
+        "75",
+        "27",
+        "-18"
+      ],
+      "y": [
+        "20",
+        "-57",
+        "57",
+        "0"
+      ]
+    },
+    {
+      "pair": 1,
+      "branch": "ks",
+      "points": [
+        [
+          "-42",
+          "-13"
+        ],
+        [
+          "-17",
+          "-11"
+        ],
+        [
+          "17",
+          "11"
+        ],
+        [
+          "42",
+          "13"
+        ]
+      ],
+      "mid": [
+        "0",
+        "0"
+      ],
+      "tangent": [
+        "177/2",
+        "36"
+      ],
+      "x": [
+        "-42",
+        "75",
+        "27",
+        "-18"
+      ],
+      "y": [
+        "-13",
+        "6",
+        "60",
+        "-40"
+      ]
+    },
+    {
+      "pair": 1,
+      "branch": "ku",
+      "points": [
+        [
+          "-42",
+          "23"
+        ],
+        [
+          "-13",
+          "21"
+        ],
+        [
+          "13",
+          "-21"
+        ],
+        [
+          "42",
+          "-23"
+        ]
+      ],
+      "mid": [
+        "0",
+        "0"
+      ],
+      "tangent": [
+        "165/2",
+        "-66"
+      ],
+      "x": [
+        "-42",
+        "87",
+        "-9",
+        "6"
+      ],
+      "y": [
+        "23",
+        "-6",
+        "-120",
+        "80"
+      ]
+    },
+    {
+      "pair": 2,
+      "branch": "ks",
+      "points": [
+        [
+          "-42",
+          "-126/5"
+        ],
+        [
+          "-14",
+          "42/5"
+        ],
+        [
+          "14",
+          "42/5"
+        ],
+        [
+          "42",
+          "-126/5"
+        ]
+      ],
+      "mid": [
+        "0",
+        "0"
+      ],
+      "tangent": [
+        "84",
+        "0"
+      ],
+      "x": [
+        "-42",
+        "84",
+        "0",
+        "0"
+      ],
+      "y": [
+        "-126/5",
+        "504/5",
+        "-504/5",
+        "0"
+      ]
+    },
+    {
+      "pair": 2,
+      "branch": "ku",
+      "points": [
+        [
+          "-42",
+          "126/5"
+        ],
+        [
+          "-14",
+          "-42/5"
+        ],
+        [
+          "14",
+          "-42/5"
+        ],
+        [
+          "42",
+          "126/5"
+        ]
+      ],
+      "mid": [
+        "0",
+        "0"
+      ],
+      "tangent": [
+        "84",
+        "0"
+      ],
+      "x": [
+        "-42",
+        "84",
+        "0",
+        "0"
+      ],
+      "y": [
+        "126/5",
+        "-504/5",
+        "504/5",
+        "0"
+      ]
+    }
+  ],
+  "disjoint": {
+    "panels": "a,d",
+    "min_gap_bp": 11.5,
+    "scope": "Displayed arcs only"
+  },
+  "crossing": {
+    "panels": "b,e",
+    "slopes": [
+      "24/59",
+      "-4/5"
+    ],
+    "det": "-8811",
+    "point": "q outside periodic orbits"
+  },
+  "tangency": {
+    "panels": "c,f",
+    "stable": "-x^2/70",
+    "unstable": "x^2/70",
+    "common_tangent": "y=0",
+    "KS": "excluded"
+  },
+  "connection": "(e) corresponds to the transverse homoclinic required by prop:analytic",
+  "figure": 12,
+  "page": 23,
+  "figure_pdf_sha256": "e7ad9df8bb3a85e6ba07e368a422c3c9b937bc01c670f90f45592e7106b34f5b",
+  "printed_words_matched": 113,
+  "max_text_origin_drift_bp": [
+    0.0245890000000486,
+    0.0010000000000331966
+  ],
+  "embedded_raster_images": 0,
+  "report_pages": 7,
+  "report_bookmarks": 7
+}

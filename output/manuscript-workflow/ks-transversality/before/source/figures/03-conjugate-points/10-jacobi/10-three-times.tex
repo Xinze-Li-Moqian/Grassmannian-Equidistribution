@@ -1,0 +1,92 @@
+% One unit-speed model throughout: r=0,3pi/4,pi,5pi/4 (angles in degrees in TikZ).
+\begingroup
+\definecolor{JBlue}{HTML}{265A86}
+\definecolor{JRed}{HTML}{AA433B}
+\definecolor{JCool}{HTML}{86C2EA}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,inner sep=1bp,
+    line cap=round,line join=round,
+    guide/.style={line width=.42bp,black!54,dash pattern=on 2.3bp off 1.8bp},
+    dot/.style={circle,fill=black,draw=white,line width=.4bp,
+                minimum size=3.5bp,inner sep=0pt},
+    early/.style={dot,fill=JBlue,minimum size=4.1bp},
+    late/.style={dot,rectangle,fill=JRed,minimum size=3.8bp},
+    panel/.style={anchor=base}]
+ % Project (-cos r,sin r sin m,sin r cos m) along the last coordinate.
+ % The central circle has m=30; r>pi is on the far hemisphere.
+ \begin{scope}[shift={(64,60)}]
+  \shade[inner color=JCool!8,outer color=JCool!68] (0,0) circle (54bp);
+  \shade[top color=white,bottom color=JBlue!60,opacity=.26] (0,0) circle (54bp);
+  \begin{scope}[rotate=14]
+   \foreach \i in {18,36,...,162}
+    \draw[JBlue,opacity=.37,line width=.28bp]
+      ({54*cos(\i)},{-54*sin(\i)}) -- ({54*cos(\i)},{54*sin(\i)});
+   \foreach \m in {-78,-60,-42,-24,-6,12,48,66,84}
+    \draw[JBlue,opacity=.54,line width=.39bp]
+      plot[variable=\r,domain=0:180,samples=52]
+        ({-54*cos(\r)},{54*sin(\r)*sin(\m)});
+   \path[fill=JCool,fill opacity=.46]
+    plot[variable=\r,domain=0:180,samples=56] ({-54*cos(\r)},{54*sin(\r)*sin(48)})
+    -- plot[variable=\r,domain=180:0,samples=56] ({-54*cos(\r)},{54*sin(\r)*sin(12)}) -- cycle;
+   \foreach \m in {12,48}
+    \draw[JBlue,line width=.8bp] plot[variable=\r,domain=0:180,samples=56]
+      ({-54*cos(\r)},{54*sin(\r)*sin(\m)});
+   \draw[line width=1.12bp] plot[variable=\r,domain=0:180,samples=72]
+      ({-54*cos(\r)},{27*sin(\r)});
+   \draw[line width=1.12bp,-latex] plot[variable=\r,domain=62:88,samples=14]
+      ({-54*cos(\r)},{27*sin(\r)});
+   \draw[black!80,dash pattern=on 2.7bp off 1.9bp,line width=.92bp]
+      plot[variable=\r,domain=180:248,samples=35] ({-54*cos(\r)},{27*sin(\r)});
+   \foreach \n/\ang in {S/0,T/180,L/135,R/225}
+     \coordinate (\n) at ({-54*cos(\ang)},{27*sin(\ang)});
+  \end{scope}
+  \draw[JBlue,line width=.64bp] (0,0) circle (54bp);
+  \draw[JBlue,line width=.5bp] (L)--(46,44)--(51,44) node[right] {$t_-$};
+  \draw[JRed,line width=.5bp] (R)--(47,-39)--(51,-39) node[right] {$t_+$};
+  \node[dot] at (S) {}; \node[left=2bp] at (S) {$s$};
+  \node[dot] at (T) {}; \node[right=2bp] at (T) {$t$};
+  \node[early] at (L) {}; \node[late] at (R) {};
+  \node[fill=white,fill opacity=.82,text opacity=1,inner sep=.5bp] at (-20,12) {$\gamma_z$};
+ \end{scope}
+ \node[panel] at (64,-10) {(a) Conjugate points on $S^2$};
+ \begin{scope}[shift={(156,53)}]
+  \draw[black!80,thin,-latex] (-6,0)--(126,0) node[right] {$r$};
+  \draw[black!80,thin,-latex] (0,-42)--(0,54) node[above] {$B$};
+  \draw[guide,JBlue] (66,0)--(66,{37*sin(135)});
+  \draw[guide,JRed] (110,0)--(110,{37*sin(225)});
+  \draw[JBlue,line width=1.06bp] plot[variable=\r,domain=0:180,samples=60]
+    ({0.48888889*\r},{37*sin(\r)});
+  \draw[JRed,line width=1.06bp] plot[variable=\r,domain=180:248,samples=30]
+    ({0.48888889*\r},{37*sin(\r)});
+  \node[dot] at (0,0) {}; \node[dot] at (88,0) {};
+  \node[early] at (66,{37*sin(135)}) {};
+  \node[late] at (110,{37*sin(225)}) {};
+  \node[below left=1bp] at (0,0) {$s$};
+  \node[below=2bp,JBlue] at (66,0) {$t_-$};
+  \node[above right=1bp] at (88,0) {$t$};
+  \node[above=2bp,JRed] at (110,0) {$t_+$};
+  \node[JBlue] at (54,49) {$B(t_-)>0$};
+  \node (Z) at (48,-21) {$B(t)=0$};
+  \draw[black!68,line width=.4bp] ([xshift=1.5bp]Z.east)--(85,-2);
+  \node[JRed] at (79,-37) {$B(t_+)<0$};
+ \end{scope}
+ \node[panel] at (217,-10) {(b) Sign change at $t$};
+ % In dual coordinates ev_r=(cos r,sin r).
+ \begin{scope}[shift={(367,60)}]
+  \draw[guide,black!43] (0,0) circle (49bp);
+  \path[fill=JCool!22,draw=JBlue!72,line width=.58bp] (0:49)--(135:49)--(225:49)--cycle;
+  \draw[guide] (-49,0)--(0,0);
+  \draw[fill=white,line width=.56bp] (-49,0) circle (1.65bp);
+  \node[left=2bp] at (-49,0) {$\ev_t$};
+  \foreach \ang/\col/\mark in {0/black/dot,135/JBlue/early,225/JRed/late}{
+    \draw[\col,line width=1bp,-latex] (0,0)--(\ang:46.5);
+    \node[\mark] at (\ang:49) {};}
+  \node[dot] at (0,0) {};
+  \node[below right=1bp] at (0,0) {$0$};
+  \node[right=2bp] at (0:49) {$\ev_s$};
+  \node[above left,JBlue] at (135:49) {$\ev_{t_-}$};
+  \node[below left,JRed] at (225:49) {$\ev_{t_+}$};
+  \node[above right] at (35,33) {$\mathcal J^*$};
+ \end{scope}
+ \node[panel] at (367,-10) {(c) Positive dependence};
+\end{tikzpicture}%
+\endgroup

@@ -1,0 +1,186 @@
+def Grassmannian.Surfaces.Alternative.OneSidedRigidity.{u_1, u_2} : {B : Type u_1} →
+  [inst : NormedAddCommGroup B] →
+    [inst_1 : InnerProductSpace ℝ B] →
+      [inst_2 : FiniteDimensional ℝ B] →
+        [Fact (Module.finrank ℝ B = 2)] →
+          {M : Type u_2} →
+            [inst_4 : TopologicalSpace M] →
+              [inst_5 : ChartedSpace B M] →
+                [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] →
+                  [CompactSpace M] →
+                    [T2Space M] →
+                      [SecondCountableTopology M] →
+                        [inst_10 : MeasurableSpace M] →
+                          [BorelSpace M] →
+                            [ConnectedSpace M] →
+                              SmoothMetric B M →
+                                TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B) M (Fin 2) → Prop :=
+fun {B} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M}
+    [TopologicalSpace M] [ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] g o =>
+  ∀ (u : (Surfaces.UnitSphere g → ℂ) → ℂ),
+    Surface.IsDistribution o u →
+      Surface.WeakFirstIntegral o u →
+        (∀ k < 0, Surface.HasMode o u k fun x => 0) →
+          ∃ a,
+            ∀ (f : UnitTangent (modelWithCornersSelf ℝ B) M → ℂ),
+              Surface.SmoothTest o f → u f = a * Surface.pairing (↑(Surfaces.liouville g)) f
+def Grassmannian.Surfaces.Alternative.LowModeInjectivity.{u_1, u_2} : {B : Type u_1} →
+  [inst : NormedAddCommGroup B] →
+    [inst_1 : InnerProductSpace ℝ B] →
+      [inst_2 : FiniteDimensional ℝ B] →
+        {M : Type u_2} →
+          [inst_3 : TopologicalSpace M] →
+            [inst_4 : ChartedSpace B M] →
+              [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] →
+                [CompactSpace M] →
+                  [T2Space M] →
+                    SmoothMetric B M → TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B) M (Fin 2) → Prop :=
+fun {B} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] {M} [TopologicalSpace M]
+    [ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] g o =>
+  ∀ (u v : (Surfaces.UnitSphere g → ℂ) → ℂ),
+    Surface.IsDistribution o u →
+      Surface.IsRealDistribution o u →
+        Surface.WeakFirstIntegral o u →
+          Surface.IsDistribution o v →
+            Surface.IsRealDistribution o v →
+              Surface.WeakFirstIntegral o v →
+                (∀ (f : UnitTangent (modelWithCornersSelf ℝ B) M → ℂ),
+                    Surface.SmoothTest o f → u (Surface.dualMode o 0 f) = v (Surface.dualMode o 0 f)) →
+                  (∀ (f : UnitTangent (modelWithCornersSelf ℝ B) M → ℂ),
+                      Surface.SmoothTest o f → u (Surface.dualMode o 1 f) = v (Surface.dualMode o 1 f)) →
+                    ∀ (f : UnitTangent (modelWithCornersSelf ℝ B) M → ℂ), Surface.SmoothTest o f → u f = v f
+@Surface.IsDistribution.nonnegative_waveFront : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_6 : Bundle.RiemannianBundle fun x => TangentSpace (modelWithCornersSelf ℝ B) x]
+  [inst_7 :
+    IsContMDiffRiemannianBundle (modelWithCornersSelf ℝ B) (↑⊤) B fun x => TangentSpace (modelWithCornersSelf ℝ B) x]
+  {o : TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B) M (Fin 2)}
+  {u : (UnitTangent (modelWithCornersSelf ℝ B) M → ℂ) → ℂ} [inst_8 : T2Space M] [CompactSpace M]
+  (hu : Surface.IsDistribution o u),
+  (∀ k < 0, Surface.HasMode o u k fun x => 0) →
+    ∀ (c : Surface.AngularFrame o ↑⊤) {z ξ : WithLp 2 (B × ℝ)},
+      (z, ξ) ∈ (Surface.chartDist o u hu c).waveFrontSet →
+        0 ≤ inner ℝ ξ ((WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ).symm (0, 1))
+@smooth_oneSided : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : SmoothMetric B M)
+  (o : TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B) M (Fin 2)) (u : (Surfaces.UnitSphere g → ℂ) → ℂ),
+  Surface.IsDistribution o u →
+    Surface.WeakFirstIntegral o u →
+      (∀ k < 0, Surface.HasMode o u k fun x => 0) →
+        ∃ f,
+          Surface.RepresentsOn o (↑(Surfaces.liouville g)) u f {z | g.conjugateDirection z} ∧
+            ∀ z ∈ {z | g.conjugateDirection z}, ∀ (t : ℝ), f (g.flow.toFun t z) = f z
+@oneSided_of_patch : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : SmoothMetric B M)
+  (o : TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B) M (Fin 2)) (U : Set (Surfaces.UnitSphere g)),
+  IsOpen U → U.Nonempty → U ⊆ {z | g.conjugateDirection z} → U ⊆ closure (NondegenerateVectors g) → OneSidedRigidity g o
+@even_distributions_of_projection : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] (g : SmoothMetric B M) (o : TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B) M (Fin 2)),
+  LowModeInjectivity g o →
+    ∀ (u v : (Surfaces.UnitSphere g → ℂ) → ℂ),
+      Surface.IsDistribution o u →
+        Surface.IsRealDistribution o u →
+          Surface.WeakFirstIntegral o u →
+            Surface.IsDistribution o v →
+              Surface.IsRealDistribution o v →
+                Surface.WeakFirstIntegral o v →
+                  (∀ (f : UnitTangent (modelWithCornersSelf ℝ B) M → ℂ),
+                      Surface.SmoothTest o f → u (f ∘ ⇑g.reverse) = u f) →
+                    (∀ (f : UnitTangent (modelWithCornersSelf ℝ B) M → ℂ),
+                        Surface.SmoothTest o f → v (f ∘ ⇑g.reverse) = v f) →
+                      (∀ (H : M → ℂ), Surface.SmoothTest o (H ∘ ⇑g.base) → u (H ∘ ⇑g.base) = v (H ∘ ⇑g.base)) →
+                        ∀ (f : UnitTangent (modelWithCornersSelf ℝ B) M → ℂ), Surface.SmoothTest o f → u f = v f
+@probabilities_of_projection : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  (g : SmoothMetric B M) (o : TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B) M (Fin 2)),
+  LowModeInjectivity g o →
+    ∀ (ρ : MeasureTheory.ProbabilityMeasure M), (admissibleProbabilities g.flow g.reverse g.base ρ).Subsingleton
+@NoWidth.genericDistributionRigidity : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M],
+  ∀ᶠ (g : { g // ¬g.noConjugatePoints }) in residual { g // ¬g.noConjugatePoints },
+    (∀ (o : TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B) M (Fin 2)),
+        OneSidedRigidity (↑g) o ∧ LowModeInjectivity (↑g) o) ∧
+      ∀ (ho : ¬TauCeti.Orientable (modelWithCornersSelf ℝ B) M)
+        (o :
+          TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B)
+            (TauCeti.Manifold.OrientationCover (modelWithCornersSelf ℝ B) M) (Fin 2)),
+        OneSidedRigidity (OrientationLift.metric ↑g) o ∧ LowModeInjectivity (OrientationLift.metric ↑g) o
+@NoWidth.genericProjectionRigidity : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [ConnectedSpace M],
+  ∀ᶠ (g : { g // ¬g.noConjugatePoints }) in residual { g // ¬g.noConjugatePoints },
+    ∀ (ρ : MeasureTheory.ProbabilityMeasure M),
+      (admissibleProbabilities (↑g).flow (↑g).reverse (↑g).base ρ).Subsingleton
+@NoWidth.genericProjectionEmbedding : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [ConnectedSpace M],
+  ∀ᶠ (g : { g // ¬g.noConjugatePoints }) in residual { g // ¬g.noConjugatePoints },
+    Topology.IsClosedEmbedding fun μ => (↑μ).map ⇑(↑g).base
+@theorem13_via_distributions : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Target13 B M
+theorem Grassmannian.theorem13_via_distributions.{u_1, u_2} : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Target13 B M :=
+fun {B} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M}
+    [TopologicalSpace M] [ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] =>
+  id
+    (Filter.mp_mem NoWidth.genericProjectionRigidity
+      (Filter.univ_mem'
+        (id fun g hd =>
+          have h :=
+            Set.ext fun μ =>
+              Eq.mpr (id (congrArg (fun _a => μ ∈ (↑g).admissible ↔ _a) (propext Set.mem_singleton_iff)))
+                { mp := fun hμ => hd (↑g).areaProbability hμ (Surfaces.liouvilleMemAdmissible ↑g),
+                  mpr := fun a => Eq.symm a ▸ Surfaces.liouvilleMemAdmissible ↑g };
+          ⟨h, fun γ hc =>
+            cumulative_tendsto_of_unique_admissible h (SmoothMetric.reverse_involutive ↑g)
+              (SmoothMetric.flow_reverse ↑g) γ
+              ((projectedEquidistributed_iff γ (↑g).reverse (↑g).base (SmoothMetric.base_reverse ↑g)
+                    (↑g).areaProbability).mp
+                hc)⟩)))
+'Grassmannian.Surface.IsDistribution.project_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surface.IsDistribution.nonnegative_waveFront' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.smooth_oneSided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.oneSided_of_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.oneSided_of_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.lowModes_of_oneSided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.even_distributions_of_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.probabilities_of_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.probabilities_of_lowModes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.oneSided_of_pair_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.cover_oneSided_of_pair_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.genericDistributionRigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.projection_injective_downstairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.genericProjectionRigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.genericProjectionEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.theorem13_via_distributions' depends on axioms: [propext, Classical.choice, Quot.sound]

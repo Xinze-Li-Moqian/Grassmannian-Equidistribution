@@ -1,0 +1,65 @@
+{
+  "baseline": "82960356bfc2f3bece24550aa5fa7a97b8588a78",
+  "pages": 42,
+  "base_pages": 41,
+  "source_sha256": "a6e6354c26e9c8f4ead630178e5f85db01614e38dc2c800b2da31460b97d2109",
+  "pdf_sha256": "03d8ecad8e66730389386b2ae8c2f6cd37c2672fdb7699787d8b455635d0ef89",
+  "style_sha256": "cb621841852a4c60729b1b7bd36a2850c8945d46332efb0435de01c5ede52c3f",
+  "source_files": 58,
+  "files_changed": 21,
+  "sections": 7,
+  "units": 25,
+  "status": {
+    "unchanged-checked": 8,
+    "checked": 17
+  },
+  "checkpoints": 27,
+  "formal_environments": {
+    "theorem": 5,
+    "lemma": 16,
+    "definition": 6,
+    "remark": 2,
+    "proposition": 5,
+    "corollary": 2
+  },
+  "formal_comparison": {
+    "逐字保留": 27,
+    "前推下标与标签分页": 1,
+    "仅前推下标": 5,
+    "标签分页": 1,
+    "逐式复核": 2
+  },
+  "numbered_equations": 26,
+  "equations_unchanged": 24,
+  "figures": 19,
+  "diagrams": 4,
+  "previews": 2,
+  "labels": 127,
+  "new_labels": 0,
+  "changed_numbers": 0,
+  "changed_pages": 68,
+  "references": 219,
+  "references_added": [
+    "eq:orbital"
+  ],
+  "bookmarks": 39,
+  "named_destinations": 212,
+  "annotations": {
+    "内部": 227,
+    "引用": 68,
+    "外链": 54
+  },
+  "external_urls": 52,
+  "bibitems": 40,
+  "citations": 68,
+  "fonts_embedded_unicode": 31,
+  "final_warnings": [],
+  "missing_labels": [],
+  "unresolved_destinations": [],
+  "inconsistent_page_numbers": [],
+  "stable_aux_toc_out": true,
+  "rendered_verified": 42,
+  "old_subscript_star": 42,
+  "new_subscript_star": 19,
+  "new_pushforward": 38
+}

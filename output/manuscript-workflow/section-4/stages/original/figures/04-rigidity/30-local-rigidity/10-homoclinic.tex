@@ -1,0 +1,673 @@
+% Transverse homoclinic returns. All coordinates are in bp.
+% The blue annulus and the red collar meet along the periodic orbit.
+% Clipping the returning sheet at three successive turns gives panel (b).
+\begingroup
+\definecolor{Stable}{HTML}{265A86}
+\definecolor{Unstable}{HTML}{AA433B}
+\definecolor{Section}{HTML}{316D65}
+\definecolor{Orbit}{HTML}{621920}
+\definecolor{Sheet}{HTML}{A54035}
+\definecolor{Cool}{HTML}{75B4E4}
+\definecolor{Warm}{HTML}{F18070}
+\definecolor{Mint}{HTML}{8BBEAE}
+\begin{tikzpicture}[x=1bp,y=1bp,line cap=round,line join=round,
+    inner sep=0pt,font=\footnotesize,
+    annulus/.style={top color=Cool!46,bottom color=Cool!95},
+    collar/.style={top color=Warm!95,middle color=Warm!38,bottom color=Warm!82},
+    disk/.style={top color=Mint!35,bottom color=Mint!88},
+    halo/.style={fill=white,fill opacity=.83,text opacity=1,inner sep=.65bp}]
+
+% (a) Local stable and unstable manifolds, with the transverse disk.
+\shade[collar,opacity=0.49] (156.19,141.47)
+  .. controls (156.25,149.49) and (150.25,155.65) .. (139.89,159.32) .. controls (129.62,163.03) and (115.13,164.54) .. (100.54,164.55) .. controls (85.95,164.51) and (71.47,162.97) .. (61.19,159.26) .. controls (50.84,155.59) and (44.84,149.46) .. (44.89,141.47)
+  .. controls (51.78,158.17) and (50.29,174.86) .. (40.42,191.55)
+  .. controls (40.35,200.17) and (46.84,206.95) .. (58.03,211.06) .. controls (69.13,215.22) and (84.78,217.03) .. (100.54,217.07) .. controls (116.31,217.06) and (131.96,215.28) .. (143.06,211.12) .. controls (154.25,207.01) and (160.73,200.2) .. (160.67,191.55)
+  .. controls (150.8,174.86) and (149.3,158.17) .. (156.19,141.47) -- cycle;
+\shade[annulus,opacity=0.56] (119.26,158.6)
+  .. controls (121.78,160.77) and (122.24,162.73) .. (120.52,164.72) .. controls (118.84,166.69) and (115,168.83) .. (110.08,170.73) .. controls (105.18,172.6) and (99.28,174.11) .. (94.05,174.03) .. controls (88.81,173.99) and (84.31,172.21) .. (81.82,168.99) .. controls (79.31,165.82) and (78.84,161.36) .. (80.56,157.65) .. controls (82.25,153.91) and (86.09,151.15) .. (91.01,150.34) .. controls (100.87,148.56) and (114.44,154.48) .. (119.26,158.6)
+  .. controls (141.7,152.49) and (164.15,148.54) .. (186.59,146.75)
+  .. controls (175.17,129.83) and (154.49,114.7) .. (130.39,109.11) .. controls (106.33,103.19) and (79.22,107.19) .. (56.7,118.18) .. controls (34.11,129.01) and (16.45,145.79) .. (8.7,160.29) .. controls (0.8,175) and (2.94,186.93) .. (14.5,194.51) .. controls (25.92,202.2) and (46.6,206.3) .. (70.7,209.15) .. controls (94.75,211.84) and (121.86,213.51) .. (144.38,211.9) .. controls (166.98,210.3) and (184.64,204.55) .. (192.39,192.8) .. controls (200.29,181.31) and (198.15,163.71) .. (186.59,146.75)
+  .. controls (164.15,148.54) and (141.7,152.49) .. (119.26,158.6) -- cycle;
+\shade[disk,opacity=0.36] (135.66,125.23)
+  .. controls (156.9,120.12) and (178.13,116.96) .. (199.37,115.73)
+  .. controls (190.85,137.46) and (192.4,156.41) .. (204,172.56)
+  .. controls (182.76,173.78) and (161.53,176.95) .. (140.29,182.06)
+  .. controls (128.69,165.9) and (127.14,146.96) .. (135.66,125.23) -- cycle;
+\shade[collar,opacity=0.49] (44.89,141.47)
+  .. controls (44.84,133.6) and (50.84,123.98) .. (61.19,116.46) .. controls (71.47,108.88) and (85.95,103.86) .. (100.54,103.93) .. controls (115.13,103.83) and (129.62,108.82) .. (139.89,116.4) .. controls (150.25,123.92) and (156.25,133.56) .. (156.19,141.47)
+  .. controls (149.3,158.17) and (150.8,174.86) .. (160.67,191.55)
+  .. controls (160.73,183) and (154.25,172.73) .. (143.06,164.75) .. controls (131.96,156.72) and (116.31,151.47) .. (100.54,151.57) .. controls (84.78,151.5) and (69.13,156.78) .. (58.03,164.81) .. controls (46.84,172.79) and (40.35,183.03) .. (40.42,191.55)
+  .. controls (50.29,174.86) and (51.78,158.17) .. (44.89,141.47) -- cycle;
+
+% Parameter curves and boundaries, with hidden portions attenuated.
+\draw[Stable,line width=0.24bp,opacity=0.55] (119.26,158.6) .. controls (122.32,157.76) and (125.38,156.97) .. (128.44,156.22);
+\draw[Stable,line width=0.24bp,opacity=0.17] (128.44,156.22) .. controls (134.56,154.71) and (140.68,153.37) .. (146.8,152.18);
+\draw[Stable,line width=0.24bp,opacity=0.55] (146.8,152.18) .. controls (160.07,149.62) and (173.33,147.81) .. (186.59,146.75);
+\draw[Stable,line width=0.24bp,opacity=0.55] (120.92,160.41) .. controls (124.62,160.13) and (128.32,159.89) .. (132.02,159.71);
+\draw[Stable,line width=0.24bp,opacity=0.17] (132.02,159.71) -- (135.35,159.56);
+\draw[Stable,line width=0.24bp,opacity=0.05] (135.35,159.56) .. controls (140.53,159.34) and (145.71,159.22) .. (150.89,159.2);
+\draw[Stable,line width=0.24bp,opacity=0.17] (150.89,159.2) .. controls (165.32,159.14) and (179.75,159.83) .. (194.18,161.28);
+\draw[Stable,line width=0.24bp,opacity=0.55] (121.55,162.16) .. controls (124.98,162.46) and (128.41,162.79) .. (131.85,163.17);
+\draw[Stable,line width=0.24bp,opacity=0.17] (131.85,163.17) .. controls (135.66,163.59) and (139.48,164.06) .. (143.29,164.58);
+\draw[Stable,line width=0.24bp,opacity=0.05] (143.29,164.58) -- (152.45,165.93);
+\draw[Stable,line width=0.24bp,opacity=0.17] (152.45,165.93) .. controls (165.42,167.97) and (178.39,170.58) .. (191.36,173.77);
+\draw[Stable,line width=0.24bp,opacity=0.55] (191.36,173.77) -- (197.09,175.21);
+\draw[Stable,line width=0.24bp,opacity=0.55] (121.13,163.87) .. controls (125.24,164.82) and (129.35,165.83) .. (133.46,166.9);
+\draw[Stable,line width=0.24bp,opacity=0.17] (133.46,166.9) .. controls (139.44,168.46) and (145.43,170.15) .. (151.41,171.96);
+\draw[Stable,line width=0.24bp,opacity=0.05] (151.41,171.96) -- (154.77,173);
+\draw[Stable,line width=0.24bp,opacity=0.17] (154.77,173) .. controls (158.89,174.28) and (163,175.62) .. (167.11,177.02);
+\draw[Stable,line width=0.24bp,opacity=0.55] (167.11,177.02) .. controls (176.46,180.2) and (185.8,183.7) .. (195.15,187.5);
+\draw[Stable,line width=0.24bp,opacity=0.55] (119.67,165.58) .. controls (124.54,167.37) and (129.4,169.27) .. (134.26,171.26);
+\draw[Stable,line width=0.24bp,opacity=0.17] (134.26,171.26) .. controls (138.78,173.1) and (143.3,175.03) .. (147.82,177.05);
+\draw[Stable,line width=0.24bp,opacity=0.05] (147.82,177.05) -- (153.03,179.41);
+\draw[Stable,line width=0.24bp,opacity=0.17] (153.03,179.41) -- (159.28,182.35);
+\draw[Stable,line width=0.24bp,opacity=0.55] (159.28,182.35) .. controls (169.01,186.99) and (178.74,192.03) .. (188.47,197.46);
+\draw[Stable,line width=0.24bp,opacity=0.55] (117.26,167.31) .. controls (124.24,170.91) and (131.23,174.77) .. (138.21,178.89);
+\draw[Stable,line width=0.24bp,opacity=0.17] (138.21,178.89) -- (141.85,181.06);
+\draw[Stable,line width=0.24bp,opacity=0.05] (141.85,181.06) -- (142.76,181.62);
+\draw[Stable,line width=0.24bp,opacity=0.17] (142.76,181.62) .. controls (148.84,185.3) and (154.91,189.18) .. (160.98,193.26);
+\draw[Stable,line width=0.24bp,opacity=0.55] (160.98,193.26) .. controls (166.45,196.93) and (171.91,200.77) .. (177.38,204.76);
+\draw[Stable,line width=0.24bp,opacity=0.55] (114.01,169.06) .. controls (120.86,173.85) and (127.7,179.04) .. (134.55,184.61);
+\draw[Stable,line width=0.24bp,opacity=0.17] (134.55,184.61) .. controls (141.89,190.59) and (149.23,197.01) .. (156.56,203.88);
+\draw[Stable,line width=0.24bp,opacity=0.55] (156.56,203.88) -- (162.43,209.47);
+\draw[Stable,line width=0.24bp,opacity=0.55] (110.08,170.73) .. controls (114.93,175.63) and (119.78,180.93) .. (124.63,186.61);
+\draw[Stable,line width=0.24bp,opacity=0.17] (124.63,186.61) .. controls (131.04,194.12) and (137.45,202.31) .. (143.87,211.18);
+\draw[Stable,line width=0.24bp,opacity=0.55] (143.87,211.18) -- (144.38,211.9);
+\draw[Stable,line width=0.24bp,opacity=0.55] (105.68,172.22) .. controls (108.29,177) and (110.9,182.17) .. (113.51,187.74);
+\draw[Stable,line width=0.24bp,opacity=0.17] (113.51,187.74) .. controls (117.05,195.29) and (120.6,203.55) .. (124.14,212.54);
+\draw[Stable,line width=0.24bp,opacity=0.55] (101.02,173.35) .. controls (101.25,177.88) and (101.49,182.8) .. (101.73,188.11);
+\draw[Stable,line width=0.24bp,opacity=0.17] (101.73,188.11) .. controls (102.06,195.31) and (102.39,203.23) .. (102.71,211.86);
+\draw[Stable,line width=0.24bp,opacity=0.55] (96.33,173.97) .. controls (94.19,178.18) and (92.04,182.78) .. (89.9,187.77);
+\draw[Stable,line width=0.24bp,opacity=0.17] (89.9,187.77) .. controls (86.99,194.55) and (84.08,202.04) .. (81.17,210.25);
+\draw[Stable,line width=0.24bp,opacity=0.55] (91.86,173.9) .. controls (87.44,177.78) and (83.02,182.06) .. (78.6,186.72);
+\draw[Stable,line width=0.24bp,opacity=0.17] (78.6,186.72) .. controls (72.6,193.05) and (66.6,200.09) .. (60.61,207.85);
+\draw[Stable,line width=0.24bp,opacity=0.55] (87.82,173.05) .. controls (81.34,176.59) and (74.87,180.53) .. (68.4,184.85);
+\draw[Stable,line width=0.24bp,opacity=0.17] (68.4,184.85) .. controls (60.31,190.26) and (52.22,196.28) .. (44.12,202.9);
+\draw[Stable,line width=0.24bp,opacity=0.55] (44.12,202.9) -- (42.04,204.62);
+\draw[Stable,line width=0.24bp,opacity=0.55] (84.42,171.39) .. controls (76.51,174.44) and (68.6,177.86) .. (60.69,181.64);
+\draw[Stable,line width=0.24bp,opacity=0.17] (60.69,181.64) .. controls (53.66,185) and (46.63,188.64) .. (39.6,192.58);
+\draw[Stable,line width=0.24bp,opacity=0.55] (39.6,192.58) .. controls (35.2,195.03) and (30.81,197.6) .. (26.41,200.28);
+\draw[Stable,line width=0.24bp,opacity=0.55] (81.82,168.99) .. controls (72.64,171.58) and (63.46,174.54) .. (54.28,177.86);
+\draw[Stable,line width=0.24bp,opacity=0.17] (54.28,177.86) .. controls (50.2,179.33) and (46.12,180.88) .. (42.04,182.5);
+\draw[Stable,line width=0.24bp,opacity=0.55] (42.04,182.5) .. controls (32.86,186.14) and (23.68,190.14) .. (14.5,194.51);
+\draw[Stable,line width=0.24bp,opacity=0.55] (80.17,166) .. controls (70.18,167.98) and (60.19,170.32) .. (50.2,173.02);
+\draw[Stable,line width=0.24bp,opacity=0.17] (50.2,173.02) -- (46.87,173.93);
+\draw[Stable,line width=0.24bp,opacity=0.55] (46.87,173.93) .. controls (33.55,177.64) and (20.22,181.99) .. (6.9,186.99);
+\draw[Stable,line width=0.24bp,opacity=0.55] (79.54,162.67) .. controls (71.91,163.52) and (64.28,164.57) .. (56.65,165.81);
+\draw[Stable,line width=0.24bp,opacity=0.17] (56.65,165.81) -- (48.64,167.2);
+\draw[Stable,line width=0.24bp,opacity=0.55] (48.64,167.2) .. controls (33.76,169.9) and (18.88,173.35) .. (4,177.57);
+\draw[Stable,line width=0.24bp,opacity=0.55] (79.96,159.28) .. controls (75.48,159.31) and (70.99,159.42) .. (66.5,159.61);
+\draw[Stable,line width=0.24bp,opacity=0.17] (66.5,159.61) .. controls (60.9,159.83) and (55.29,160.17) .. (49.68,160.62);
+\draw[Stable,line width=0.24bp,opacity=0.55] (49.68,160.62) .. controls (35.1,161.79) and (20.52,163.72) .. (5.94,166.4);
+\draw[Stable,line width=0.24bp,opacity=0.55] (81.42,156.12) -- (76.2,155.5);
+\draw[Stable,line width=0.24bp,opacity=0.17] (76.2,155.5) .. controls (68.56,154.64) and (60.92,154.03) .. (53.27,153.66);
+\draw[Stable,line width=0.24bp,opacity=0.55] (53.27,153.66) .. controls (39.72,153) and (26.17,153.1) .. (12.62,153.95);
+\draw[Stable,line width=0.24bp,opacity=0.55] (83.83,153.45) -- (82.92,153.17);
+\draw[Stable,line width=0.24bp,opacity=0.17] (82.92,153.17) .. controls (75.02,150.71) and (67.13,148.59) .. (59.24,146.8);
+\draw[Stable,line width=0.24bp,opacity=0.55] (59.24,146.8) .. controls (47.39,144.13) and (35.55,142.21) .. (23.71,141.04);
+\draw[Stable,line width=0.24bp,opacity=0.17] (87.08,151.49) .. controls (80.48,147.5) and (73.87,143.87) .. (67.27,140.6);
+\draw[Stable,line width=0.24bp,opacity=0.55] (67.27,140.6) .. controls (57.73,135.89) and (48.19,131.93) .. (38.66,128.72);
+\draw[Stable,line width=0.24bp,opacity=0.17] (91.01,150.34) .. controls (86.33,145.07) and (81.65,140.16) .. (76.97,135.61);
+\draw[Stable,line width=0.24bp,opacity=0.55] (76.97,135.61) .. controls (70.22,129.04) and (63.46,123.23) .. (56.7,118.18);
+\draw[Stable,line width=0.24bp,opacity=0.17] (95.41,150.03) .. controls (92.89,143.76) and (90.38,137.85) .. (87.86,132.3);
+\draw[Stable,line width=0.24bp,opacity=0.55] (87.86,132.3) .. controls (84.22,124.29) and (80.58,117.04) .. (76.95,110.54);
+\draw[Stable,line width=0.24bp,opacity=0.17] (100.07,150.47) .. controls (99.84,143.62) and (99.61,137.13) .. (99.38,131);
+\draw[Stable,line width=0.24bp,opacity=0.55] (99.38,131) .. controls (99.04,122.14) and (98.71,114.04) .. (98.38,106.7);
+\draw[Stable,line width=0.24bp,opacity=0.17] (104.76,151.55) .. controls (106.82,144.61) and (108.89,138.04) .. (110.96,131.83);
+\draw[Stable,line width=0.24bp,opacity=0.55] (110.96,131.83) .. controls (113.94,122.86) and (116.93,114.65) .. (119.91,107.2);
+\draw[Stable,line width=0.24bp,opacity=0.55] (109.23,153.06) -- (109.71,152.35) -- (110.18,151.63);
+\draw[Stable,line width=0.24bp,opacity=0.17] (110.18,151.63) .. controls (114.12,145.69) and (118.07,140.05) .. (122.02,134.73);
+\draw[Stable,line width=0.24bp,opacity=0.55] (122.02,134.73) .. controls (128.17,126.42) and (134.33,118.87) .. (140.48,112.08);
+\draw[Stable,line width=0.24bp,opacity=0.55] (113.27,154.84) -- (116.05,152.42);
+\draw[Stable,line width=0.24bp,opacity=0.17] (116.05,152.42) .. controls (121.36,147.81) and (126.68,143.47) .. (132,139.4);
+\draw[Stable,line width=0.24bp,opacity=0.55] (132,139.4) .. controls (141.01,132.48) and (150.03,126.33) .. (159.04,120.92);
+\draw[Stable,line width=0.24bp,opacity=0.55] (116.67,156.72) -- (121.94,154.02);
+\draw[Stable,line width=0.24bp,opacity=0.17] (121.94,154.02) .. controls (128.1,150.92) and (134.25,148.05) .. (140.4,145.39);
+\draw[Stable,line width=0.24bp,opacity=0.55] (140.4,145.39) .. controls (151.82,140.46) and (163.25,136.29) .. (174.67,132.87);
+\draw[Stable,line width=0.24bp,opacity=0.18] (130.48,155.72) -- (130.69,155.97);
+\draw[Stable,line width=0.24bp,opacity=0.07] (130.69,155.97) .. controls (131.46,156.87) and (132.1,157.78) .. (132.62,158.68);
+\draw[Stable,line width=0.24bp,opacity=0.18] (132.62,158.68) .. controls (134.55,162.03) and (134.65,165.22) .. (132.91,167.91);
+\draw[Stable,line width=0.24bp,opacity=0.51] (132.91,167.91) .. controls (130.62,171.54) and (124.95,174.34) .. (117.45,176.28) .. controls (109.99,178.21) and (100.81,179.33) .. (92.42,179.08) .. controls (84.02,178.85) and (76.53,177.1) .. (71.99,173.55) .. controls (67.32,170) and (65.78,164.55) .. (67.83,158.97);
+\draw[Stable,line width=0.24bp,opacity=0.18] (67.83,158.97) .. controls (69.36,154.7) and (72.93,150.48) .. (77.94,147.42) .. controls (83.05,144.26) and (89.63,142.38) .. (96.5,142.24) .. controls (110.15,141.74) and (124.41,148.52) .. (130.48,155.72);
+\draw[Stable,line width=0.24bp,opacity=0.18] (141.7,153.21) -- (141.99,153.58);
+\draw[Stable,line width=0.24bp,opacity=0.07] (141.99,153.58) .. controls (145.72,158.51) and (147.32,163.52) .. (146.55,167.77);
+\draw[Stable,line width=0.24bp,opacity=0.18] (146.55,167.77) .. controls (145.81,172.04) and (142.71,175.56) .. (137.69,178.16);
+\draw[Stable,line width=0.24bp,opacity=0.51] (137.69,178.16) .. controls (126.65,183.91) and (105.59,185.61) .. (87.51,184.39) .. controls (78.59,183.72) and (70.51,182.16) .. (64.67,179.39) .. controls (58.67,176.57) and (55.04,172.41) .. (54.44,167.25);
+\draw[Stable,line width=0.24bp,opacity=0.18] (54.44,167.25) .. controls (53.75,161.68) and (56.69,154.94) .. (62.65,148.98) .. controls (68.68,142.88) and (77.8,137.8) .. (88,135.67) .. controls (98.19,133.46) and (109.37,134.28) .. (119.06,137.75) .. controls (128.77,141.15) and (136.92,147.03) .. (141.7,153.21);
+\draw[Stable,line width=0.24bp,opacity=0.51] (164.15,149.26) -- (164.59,149.9);
+\draw[Stable,line width=0.24bp,opacity=0.18] (164.59,149.9) .. controls (170.95,159.11) and (173.28,168.61) .. (171.17,176.12);
+\draw[Stable,line width=0.24bp,opacity=0.51] (171.17,176.12) .. controls (169.67,181.57) and (165.91,186.03) .. (160.23,189.32);
+\draw[Stable,line width=0.24bp,opacity=0.18] (160.23,189.32) .. controls (147.35,196.94) and (123.92,198.35) .. (100.14,197.52) .. controls (76.37,196.52) and (53.08,193.69) .. (40.42,186.75);
+\draw[Stable,line width=0.24bp,opacity=0.51] (40.42,186.75) .. controls (30.08,181.24) and (26.62,172.42) .. (31.04,161.44) .. controls (35.38,150.44) and (47.83,137.54) .. (64.62,129.13) .. controls (81.33,120.57) and (102.12,117.32) .. (120.69,121.6) .. controls (139.31,125.6) and (155.42,136.83) .. (164.15,149.26);
+\draw[Stable,line width=0.24bp,opacity=0.51] (175.37,147.83) -- (175.89,148.6);
+\draw[Stable,line width=0.24bp,opacity=0.18] (175.89,148.6) .. controls (181.97,157.62) and (184.95,166.94) .. (184.47,174.92);
+\draw[Stable,line width=0.24bp,opacity=0.51] (184.47,174.92) .. controls (183.82,188.09) and (173.68,197.1) .. (157.03,201.2);
+\draw[Stable,line width=0.24bp,opacity=0.18] (157.03,201.2) .. controls (141.37,205.2) and (120.11,205.46) .. (98.9,204.37) .. controls (77.28,203.15) and (55.97,200.72) .. (40.83,196.16);
+\draw[Stable,line width=0.24bp,opacity=0.51] (40.83,196.16) .. controls (23.87,191.16) and (14.87,182.64) .. (16.81,170.03) .. controls (18.52,157.49) and (31.52,140.81) .. (51.38,128.59) .. controls (70.75,116.45) and (96.36,110.03) .. (119.69,114.03) .. controls (143.47,117.65) and (164.41,131.78) .. (175.37,147.83);
+\draw[Stable,line width=0.59bp,opacity=0.95] (119.26,158.6) .. controls (122.73,161.54) and (122.21,164.1) .. (117.95,166.88) .. controls (113.81,169.57) and (106.12,172.72) .. (98.66,173.74) .. controls (91.19,174.85) and (84.28,172.97) .. (81.32,168.29) .. controls (78.18,163.69) and (79.26,156.93) .. (84.01,153.31);
+\draw[Stable,line width=0.59bp,opacity=0.34] (84.01,153.31) .. controls (88.93,149.2) and (97.78,149.27) .. (105.62,151.8);
+\draw[Stable,line width=0.59bp,opacity=0.95] (105.62,151.8) .. controls (111.45,153.62) and (116.57,156.28) .. (119.26,158.6);
+\draw[Stable,line width=0.59bp,opacity=0.95] (186.59,146.75) -- (187.19,147.66);
+\draw[Stable,line width=0.59bp,opacity=0.34] (187.19,147.66) .. controls (192.98,156.4) and (196.33,165.42) .. (196.99,173.54);
+\draw[Stable,line width=0.59bp,opacity=0.95] (196.99,173.54) .. controls (198,185.65) and (192.96,195.56) .. (182.74,201.9) .. controls (172.58,208.32) and (157.28,211.32) .. (139.49,212.21);
+\draw[Stable,line width=0.59bp,opacity=0.34] (139.49,212.21) .. controls (125.04,212.94) and (109,212.39) .. (93.24,211.26) .. controls (77.03,210.06) and (61.15,208.27) .. (47.57,205.73);
+\draw[Stable,line width=0.59bp,opacity=0.95] (47.57,205.73) .. controls (22.87,201.18) and (6.4,193.64) .. (4.27,180.1) .. controls (3.13,173.52) and (5.28,165.62) .. (10.52,157.15) .. controls (15.9,148.43) and (24.56,139.15) .. (35.59,130.93) .. controls (46.28,122.96) and (59.18,116.07) .. (73.03,111.7) .. controls (87.31,107.16) and (102.58,105.37) .. (117.25,106.89) .. controls (131.93,108.35) and (145.99,113.12) .. (157.96,120.27) .. controls (169.95,127.39) and (179.83,136.83) .. (186.59,146.75);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (150.13,126.2) .. controls (147.06,135.4) and (145.86,144.08) .. (146.52,152.24);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (146.52,152.24) .. controls (147.19,160.4) and (149.72,168.04) .. (154.12,175.17);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (154.73,134.19) .. controls (151.38,142.96) and (150.07,151.47) .. (150.79,159.73);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (150.79,159.73) .. controls (151.19,164.23) and (152.19,168.66) .. (153.8,173);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (153.8,173) .. controls (154.34,174.45) and (154.95,175.89) .. (155.62,177.32);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (155.62,177.32) -- (156.13,178.4) -- (156.67,179.47);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (156.67,179.47) .. controls (157.42,180.89) and (158.22,182.3) .. (159.09,183.71);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (156.19,141.84) .. controls (153.84,147.51) and (152.47,153.2) .. (152.07,158.88);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (152.07,158.88) -- (152,160.02);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (152,160.02) -- (151.96,161.16);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (151.96,161.16) .. controls (151.91,163.06) and (151.98,164.95) .. (152.14,166.85);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (152.14,166.85) .. controls (152.38,169.51) and (152.83,172.17) .. (153.49,174.83);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (153.49,174.83) .. controls (153.87,176.35) and (154.32,177.87) .. (154.83,179.39);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (154.83,179.39) .. controls (156.26,183.57) and (158.2,187.76) .. (160.67,191.95);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (154.41,148.64) .. controls (151.23,156.16) and (149.89,163.94) .. (150.41,171.98);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (150.41,171.98) -- (150.49,173.13);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (150.49,173.13) .. controls (150.69,175.43) and (151.04,177.76) .. (151.54,180.1);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (151.54,180.1) .. controls (152.87,186.36) and (155.27,192.77) .. (158.75,199.33);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (149.5,154.27) .. controls (147.72,158.68) and (146.57,163.27) .. (146.06,168.05);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (146.06,168.05) .. controls (145.71,171.37) and (145.67,174.77) .. (145.94,178.26);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (145.94,178.26) -- (146.31,181.79);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (146.31,181.79) .. controls (147.32,189.29) and (149.69,197.2) .. (153.44,205.51);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (141.75,158.61) .. controls (141.17,160.22) and (140.67,161.87) .. (140.25,163.56);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (140.25,163.56) .. controls (138.99,168.63) and (138.45,174.05) .. (138.64,179.83);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (138.64,179.83) -- (138.69,180.99) -- (138.75,182.16);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (138.75,182.16) .. controls (139.31,190.78) and (141.41,200.17) .. (145.07,210.32);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (131.6,161.67) -- (131.35,162.6);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (131.35,162.6) .. controls (129.61,169.17) and (128.94,176.59) .. (129.34,184.88);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (129.34,184.88) .. controls (129.76,193.57) and (131.35,203.2) .. (134.1,213.77);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (119.65,163.58) -- (119.2,166.33);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (119.2,166.33) .. controls (118.35,172.27) and (118.04,179.01) .. (118.26,186.55);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (118.26,186.55) .. controls (118.52,195.28) and (119.49,205.08) .. (121.18,215.95);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (106.58,164.46) .. controls (106.43,167.11) and (106.32,169.95) .. (106.24,172.99);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (106.24,172.99) .. controls (106.13,177.37) and (106.1,182.14) .. (106.14,187.31);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (106.14,187.31) .. controls (106.23,196.06) and (106.53,205.95) .. (107.07,216.96);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (93.17,164.4) .. controls (93.4,167.65) and (93.56,171.17) .. (93.65,174.98);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (93.65,174.98) .. controls (93.73,178.79) and (93.75,182.88) .. (93.71,187.25);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (93.71,187.25) .. controls (93.61,196.01) and (93.23,205.89) .. (92.58,216.9);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (80.18,163.4) .. controls (80.47,164.9) and (80.71,166.45) .. (80.92,168.06);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (80.92,168.06) .. controls (81.63,173.54) and (81.87,179.64) .. (81.66,186.38);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (81.66,186.38) .. controls (81.39,195.11) and (80.35,204.9) .. (78.54,215.74);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (68.38,161.36) .. controls (70.37,168.18) and (71.15,175.93) .. (70.72,184.6);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (70.72,184.6) .. controls (70.29,193.28) and (68.64,202.89) .. (65.79,213.43);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (58.45,158.17) .. controls (59.16,160.11) and (59.75,162.11) .. (60.23,164.16);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (60.23,164.16) .. controls (61.49,169.64) and (61.92,175.51) .. (61.51,181.77);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (61.51,181.77) .. controls (60.94,190.38) and (58.79,199.74) .. (55.06,209.84);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (50.96,153.72) .. controls (52.91,158.49) and (54.11,163.47) .. (54.55,168.66);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (54.55,168.66) .. controls (54.8,171.62) and (54.8,174.65) .. (54.57,177.76);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (54.57,177.76) .. controls (53.9,186.29) and (51.37,195.34) .. (46.97,204.9);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (46.35,147.98) .. controls (49.56,155.54) and (50.9,163.34) .. (50.38,171.37);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (50.38,171.37) -- (50.3,172.52);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (50.3,172.52) .. controls (49.57,180.96) and (46.8,189.66) .. (41.99,198.61);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (44.9,141.11) .. controls (47.56,147.57) and (48.97,154.03) .. (49.13,160.48);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (49.13,160.48) -- (49.15,161.62) -- (49.13,162.76);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (49.13,162.76) -- (49.1,163.9);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (49.1,163.9) -- (49.04,165.03) -- (48.95,166.17);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (48.95,166.17) .. controls (48.67,169.21) and (48.12,172.24) .. (47.3,175.27);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (47.3,175.27) .. controls (45.85,180.57) and (43.56,185.86) .. (40.42,191.15);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (46.68,133.42) .. controls (50.01,142.24) and (51.31,150.77) .. (50.59,159.02);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (50.59,159.02) .. controls (50.2,163.51) and (49.2,167.92) .. (47.6,172.25);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (47.6,172.25) .. controls (46.93,174.05) and (46.16,175.84) .. (45.29,177.61);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (45.29,177.61) .. controls (44.4,179.39) and (43.42,181.14) .. (42.34,182.89);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (51.58,125.46) .. controls (54.61,134.69) and (55.8,143.39) .. (55.15,151.54);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (55.15,151.54) .. controls (54.49,159.69) and (51.99,167.3) .. (47.64,174.37);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (59.34,117.86) .. controls (61.89,127.47) and (62.89,136.31) .. (62.34,144.39);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (62.34,144.39) .. controls (61.78,152.46) and (59.68,159.76) .. (56.02,166.3);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (69.49,111.37) -- (69.74,112.72) -- (69.98,114.05);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (69.98,114.05) .. controls (71.53,122.89) and (72.12,130.96) .. (71.75,138.24);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (71.75,138.24) .. controls (71.33,146.25) and (69.74,153.31) .. (66.99,159.42);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (81.44,106.64) -- (81.6,108.02) -- (81.75,109.38);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (81.75,109.38) .. controls (82.7,118.39) and (83.06,126.51) .. (82.83,133.75);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (82.83,133.75) .. controls (82.57,141.72) and (81.6,148.61) .. (79.9,154.43);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (94.5,104.2) -- (94.64,108.32);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (94.64,108.32) .. controls (94.91,116.87) and (95.01,124.57) .. (94.94,131.43);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (94.94,131.43) .. controls (94.86,139.37) and (94.55,146.18) .. (94.02,151.85);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (107.92,104.32) -- (107.86,105.7) -- (107.8,107.07);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (107.8,107.07) .. controls (107.43,116.16) and (107.29,124.32) .. (107.38,131.54);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (107.38,131.54) .. controls (107.48,139.48) and (107.86,146.29) .. (108.51,151.98);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (120.9,106.98) -- (120.74,108.35);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (120.74,108.35) .. controls (119.6,117.89) and (119.16,126.47) .. (119.42,134.07);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (119.42,134.07) .. controls (119.7,142.04) and (120.74,148.94) .. (122.54,154.79);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (132.71,111.89) .. controls (130.72,121.77) and (129.94,130.72) .. (130.37,138.73);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (130.37,138.73) .. controls (130.8,146.74) and (132.44,153.83) .. (135.3,159.98);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (142.64,118.53) .. controls (140.04,128.1) and (139.02,136.93) .. (139.58,145.01);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (139.58,145.01) .. controls (140.15,153.09) and (142.3,160.42) .. (146.03,167.01);
+\draw[Unstable,line width=0.24bp,opacity=0.18] (146.92,139.61) -- (147.28,140.08);
+\draw[Unstable,line width=0.24bp,opacity=0.07] (147.28,140.08) .. controls (151.44,145.75) and (153.24,151.54) .. (152.4,156.42);
+\draw[Unstable,line width=0.24bp,opacity=0.07] (152.4,156.42) .. controls (151.72,160.51) and (149.22,163.99) .. (145.17,166.7);
+\draw[Unstable,line width=0.24bp,opacity=0.07] (145.17,166.7) .. controls (142.2,168.68) and (138.41,170.27) .. (133.99,171.5);
+\draw[Unstable,line width=0.24bp,opacity=0.18] (133.99,171.5) .. controls (122.57,174.65) and (106.85,175.55) .. (92.09,174.91) .. controls (77.05,174.22) and (63.32,171.78) .. (55.68,166.48);
+\draw[Unstable,line width=0.24bp,opacity=0.07] (55.68,166.48) .. controls (51.68,163.76) and (49.26,160.26) .. (48.65,156.17);
+\draw[Unstable,line width=0.24bp,opacity=0.18] (48.65,156.17) .. controls (47.69,150.07) and (50.91,142.52) .. (57.62,135.67) .. controls (64.41,128.68) and (74.79,122.66) .. (86.41,120.02) .. controls (97.76,117.36) and (110.21,118.04) .. (121.04,121.8) .. controls (132.15,125.57) and (141.48,132.38) .. (146.92,139.61);
+\draw[Unstable,line width=0.24bp,opacity=0.51] (148.92,164.09) -- (149.29,164.58);
+\draw[Unstable,line width=0.24bp,opacity=0.18] (149.29,164.58) .. controls (151.21,167.18) and (152.66,169.82) .. (153.59,172.4);
+\draw[Unstable,line width=0.24bp,opacity=0.07] (153.59,172.4) .. controls (154,173.52) and (154.31,174.64) .. (154.52,175.73);
+\draw[Unstable,line width=0.24bp,opacity=0.18] (154.52,175.73) .. controls (154.72,176.82) and (154.83,177.9) .. (154.84,178.94);
+\draw[Unstable,line width=0.24bp,opacity=0.51] (154.84,178.94) .. controls (154.95,187.08) and (148.66,193.22) .. (137.88,196.72) .. controls (127.19,200.27) and (112.19,201.57) .. (97.43,201.34) .. controls (82.67,201.07) and (68.39,199.23) .. (58.94,195.01) .. controls (49.39,190.86) and (44.82,183.97) .. (46.63,175.46);
+\draw[Unstable,line width=0.24bp,opacity=0.18] (46.63,175.46) .. controls (46.85,174.37) and (47.18,173.26) .. (47.6,172.13);
+\draw[Unstable,line width=0.24bp,opacity=0.51] (47.6,172.13) .. controls (50.01,165.72) and (55.74,158.85) .. (63.81,153.36) .. controls (72.05,147.72) and (82.71,143.68) .. (93.84,142.57) .. controls (104.69,141.43) and (115.94,143.12) .. (125.63,147.09) .. controls (135.58,151.12) and (143.85,157.43) .. (148.92,164.09);
+\draw[Unstable,line width=0.59bp,opacity=0.34] (150.13,126.2) -- (150.5,126.7);
+\draw[Unstable,line width=0.59bp,opacity=0.12] (150.5,126.7) .. controls (155.96,134.03) and (157.57,141.55) .. (154.99,147.45);
+\draw[Unstable,line width=0.59bp,opacity=0.12] (154.99,147.45) .. controls (152.41,153.55) and (145.46,157.96) .. (135.65,160.66);
+\draw[Unstable,line width=0.59bp,opacity=0.12] (135.65,160.66) .. controls (134.13,161.09) and (132.54,161.47) .. (130.9,161.82);
+\draw[Unstable,line width=0.59bp,opacity=0.34] (130.9,161.82) .. controls (127.85,162.47) and (124.6,162.99) .. (121.22,163.4);
+\draw[Unstable,line width=0.59bp,opacity=0.95] (121.22,163.4) .. controls (107.96,164.97) and (92.62,164.93) .. (79.4,163.3);
+\draw[Unstable,line width=0.59bp,opacity=0.34] (79.4,163.3) .. controls (73.96,162.62) and (68.88,161.64) .. (64.4,160.31);
+\draw[Unstable,line width=0.59bp,opacity=0.12] (64.4,160.31) .. controls (55,157.55) and (48.41,153.15) .. (46,147.18);
+\draw[Unstable,line width=0.59bp,opacity=0.34] (46,147.18) .. controls (42.04,138.14) and (48.69,124.84) .. (62.89,115.26);
+\draw[Unstable,line width=0.59bp,opacity=0.95] (62.89,115.26) .. controls (70.72,109.94) and (80.67,106) .. (91.17,104.58) .. controls (101.95,103.06) and (113.26,104.24) .. (123.23,107.74);
+\draw[Unstable,line width=0.59bp,opacity=0.34] (123.23,107.74) .. controls (134.77,111.73) and (144.43,118.74) .. (150.13,126.2);
+\draw[Unstable,line width=0.59bp,opacity=0.95] (154.12,175.17) -- (154.52,175.7);
+\draw[Unstable,line width=0.59bp,opacity=0.34] (154.52,175.7) .. controls (155.32,176.76) and (156.05,177.83) .. (156.7,178.9);
+\draw[Unstable,line width=0.59bp,opacity=0.95] (156.7,178.9) .. controls (162.28,188.06) and (161.96,197.02) .. (155.81,203.35) .. controls (149.78,209.77) and (138.01,213.74) .. (123.72,215.63) .. controls (109.48,217.52) and (92.91,217.54) .. (78.54,215.74) .. controls (64.14,213.93) and (52.12,210.1) .. (45.79,203.82) .. controls (39.34,197.64) and (38.67,188.83) .. (43.95,179.69) .. controls (49.11,170.6) and (60.15,161.5) .. (74.06,156.34) .. controls (87.91,151.07) and (104.44,150.07) .. (119.12,153.85) .. controls (134.14,157.54) and (147.02,165.96) .. (154.12,175.17);
+\draw[white,line width=2.25bp,opacity=0.72] (146.52,152.24) .. controls (152.62,160.28) and (153.82,168.46) .. (149.79,174.28) .. controls (145.79,180.3) and (136.4,183.97) .. (124.31,185.78) .. controls (112.27,187.59) and (97.7,187.83) .. (84.78,186.7) .. controls (71.82,185.54) and (60.69,182.82) .. (54.57,177.76) .. controls (48.46,172.87) and (47.26,165.53) .. (51.3,157.49) .. controls (55.3,149.37) and (64.69,140.84) .. (76.78,135.89) .. controls (88.82,130.83) and (103.39,129.72) .. (116.31,133.18) .. controls (129.27,136.48) and (140.4,144.08) .. (146.52,152.24);
+\draw[black,line width=1.41bp] (146.52,152.24) -- (146.86,152.69);
+\draw[black,line width=1.41bp,opacity=0.71] (146.86,152.69) .. controls (149.96,156.92) and (151.76,161.23) .. (152.09,165.16);
+\draw[black,line width=1.41bp,opacity=0.5] (152.09,165.16) .. controls (152.29,167.55) and (151.96,169.79) .. (151.11,171.84);
+\draw[black,line width=1.41bp,opacity=0.71] (151.11,171.84) .. controls (149.36,176.08) and (145.36,179.42) .. (139.6,181.82);
+\draw[black,line width=1.41bp] (139.6,181.82) .. controls (127.21,187) and (106.22,188.14) .. (87.67,186.93) .. controls (78.42,186.27) and (69.86,184.88) .. (63.27,182.46) .. controls (56.47,179.99) and (51.78,176.37) .. (49.91,171.64);
+\draw[black,line width=1.41bp,opacity=0.71] (49.91,171.64) .. controls (49.04,169.47) and (48.75,167.07) .. (49.07,164.53);
+\draw[black,line width=1.41bp] (49.07,164.53) .. controls (49.81,158.34) and (54.24,151.19) .. (61.49,145.08) .. controls (68.87,138.83) and (79.15,133.87) .. (90.25,132.04) .. controls (101.08,130.18) and (112.63,131.37) .. (122.62,135.18) .. controls (132.86,139.01) and (141.41,145.45) .. (146.52,152.24);
+\fill[black] (105.4,187.33) -- (110.03,185.44) -- (109.25,187.22) -- (110.13,188.96) -- cycle;
+\fill[black] (68.92,139.82) -- (65.83,143.76) -- (65.63,141.82) -- (64,140.75) -- cycle;
+\draw[white,line width=1.7bp,opacity=0.83] (8.81,182.23) .. controls (18.39,179.07) and (27.98,176.23) .. (37.56,173.71);
+\draw[Stable,line width=0.85bp] (8.81,182.23) .. controls (18.39,179.07) and (27.98,176.23) .. (37.56,173.71);
+\fill[Stable] (37.56,173.71) -- (34.17,176.19) -- (34.44,174.55) -- (33.39,173.26) -- cycle;
+\draw[white,line width=1.7bp,opacity=0.83] (34.87,134.11) .. controls (41.73,135.76) and (48.59,137.73) .. (55.46,140.02);
+\draw[Stable,line width=0.85bp] (34.87,134.11) .. controls (41.73,135.76) and (48.59,137.73) .. (55.46,140.02);
+\fill[Stable] (55.46,140.02) -- (51.26,140.24) -- (52.38,139.01) -- (52.2,137.36) -- cycle;
+\draw[white,line width=1.7bp,opacity=0.83] (100.54,134.91) .. controls (100.54,140.14) and (100.54,144.83) .. (100.54,148.98);
+\draw[Unstable,line width=0.85bp] (100.54,134.91) .. controls (100.54,140.14) and (100.54,144.83) .. (100.54,148.98);
+\fill[Unstable] (100.54,148.98) -- (99.03,145.06) -- (100.54,145.75) -- (102.06,145.06) -- cycle;
+\draw[white,line width=1.7bp,opacity=0.83] (100.54,127.26) .. controls (100.54,121.52) and (100.54,115.23) .. (100.54,108.4);
+\draw[Unstable,line width=0.85bp] (100.54,127.26) .. controls (100.54,121.52) and (100.54,115.23) .. (100.54,108.4);
+\fill[Unstable] (100.54,108.4) -- (102.06,112.32) -- (100.54,111.63) -- (99.03,112.32) -- cycle;
+\draw[Section,line width=0.65bp,opacity=0.96] (135.66,125.23) .. controls (127.15,146.96) and (128.7,165.9) .. (140.29,182.06);
+\draw[Section,line width=0.65bp,opacity=0.96] (199.37,115.73) .. controls (190.86,137.46) and (192.41,156.4) .. (204,172.56);
+\draw[Section,line width=0.61bp,opacity=0.94] (135.66,125.23) .. controls (156.9,120.12) and (178.13,116.96) .. (199.37,115.73);
+\draw[Section,line width=0.61bp,opacity=0.94] (140.29,182.06) .. controls (161.53,176.95) and (182.76,173.78) .. (204,172.56);
+\draw[Stable,line width=1.02bp] (130.43,155.74) .. controls (151.67,150.63) and (172.9,147.46) .. (194.14,146.24);
+\draw[white,line width=1.1bp,opacity=0.8] (150.13,126.2) .. controls (143.99,144.59) and (145.32,160.92) .. (154.12,175.17);
+\draw[Unstable,line width=0.94bp,dash pattern=on 2.7bp off 1.45bp] (150.13,126.2) .. controls (143.99,144.59) and (145.32,160.92) .. (154.12,175.17);
+\filldraw[fill=black,draw=white,line width=0.42bp] (146.52,152.24) circle[radius=1.83bp];
+\draw[black!74,line width=0.45bp] (26.65,213.79) -- (30.65,195.79);
+\draw[black!74,line width=0.45bp] (158.98,224.46) -- (151.63,224.46) -- (137.98,209.46);
+
+% (b) Three portions of one returning sheet cut by the same disk.
+\shade[collar,opacity=0.41] (372.75,173.44)
+  .. controls (365.11,186.9) and (353.39,198.85) .. (338.64,207.79) .. controls (323.91,216.76) and (306.15,222.69) .. (286.8,225.24)
+  .. controls (283.37,246.2) and (284.32,270.45) .. (289.67,298)
+  .. controls (309.7,295.86) and (328.08,290.3) .. (343.34,281.65) .. controls (358.61,273.05) and (370.73,261.4) .. (378.64,248.23)
+  .. controls (367.21,222.15) and (365.25,197.22) .. (372.75,173.44) -- cycle;
+\shade[annulus,opacity=0.61] (262.92,182.93)
+  .. controls (258.73,190.26) and (248.45,195.13) .. (234.96,196.58)
+  .. controls (255.9,219.44) and (276.85,246.52) .. (297.79,277.83)
+  .. controls (319.02,274.14) and (337.89,266.56) .. (352.98,255.81) .. controls (368.09,245.11) and (379.41,231.27) .. (386.11,216.26)
+  .. controls (345.05,200.93) and (303.99,189.82) .. (262.92,182.93) -- cycle;
+\shade[collar,opacity=0.41] (325.02,169.51)
+  .. controls (319.95,178.79) and (311.91,187.03) .. (301.57,193.23) .. controls (291.25,199.46) and (278.65,203.64) .. (264.75,205.54)
+  .. controls (263.07,221.63) and (263.78,239.5) .. (266.87,259.17)
+  .. controls (281.26,257.41) and (294.31,253.35) .. (305,247.2) .. controls (315.7,241.08) and (324.03,232.9) .. (329.29,223.67)
+  .. controls (322.9,205.01) and (321.48,186.96) .. (325.02,169.51) -- cycle;
+\shade[collar,opacity=0.41] (303.43,168.89)
+  .. controls (295.66,183.72) and (277.69,194.54) .. (254.77,197.53)
+  .. controls (253.69,211.23) and (254.28,226.17) .. (256.53,242.36)
+  .. controls (280.29,239.42) and (298.9,228.51) .. (306.95,213.55)
+  .. controls (302.4,198.25) and (301.23,183.37) .. (303.43,168.89) -- cycle;
+\shade[collar,opacity=0.46] (289.7,148.71)
+  .. controls (283.53,160.68) and (268.43,169.47) .. (248.62,172.18)
+  .. controls (244.34,194.9) and (245.4,221.61) .. (251.77,252.33)
+  .. controls (273.05,249.28) and (289.27,239.89) .. (295.89,227.25)
+  .. controls (283.38,199.8) and (281.32,173.63) .. (289.7,148.71) -- cycle;
+\shade[disk,opacity=0.36] (269.73,139)
+  .. controls (310.79,145.89) and (351.86,157) .. (392.92,172.33)
+  .. controls (381.47,200.78) and (383.84,230.9) .. (400.04,262.7)
+  .. controls (358.98,247.37) and (317.91,236.26) .. (276.85,229.37)
+  .. controls (260.65,197.57) and (258.28,167.45) .. (269.73,139) -- cycle;
+
+% Parameter curves and boundaries, with hidden portions attenuated.
+\draw[Stable,line width=0.24bp,opacity=0.55] (261.06,185.55) -- (262.42,185.88) -- (263.77,186.21);
+\draw[Stable,line width=0.24bp,opacity=0.17] (263.77,186.21) .. controls (270.09,187.79) and (276.41,189.46) .. (282.73,191.25);
+\draw[Stable,line width=0.24bp,opacity=0.05] (282.73,191.25) -- (286.79,192.41);
+\draw[Stable,line width=0.24bp,opacity=0.17] (286.79,192.41) .. controls (291.31,193.72) and (295.82,195.08) .. (300.33,196.5);
+\draw[Stable,line width=0.24bp,opacity=0.05] (300.33,196.5) -- (304.4,197.79);
+\draw[Stable,line width=0.24bp,opacity=0.17] (304.4,197.79) .. controls (309.81,199.53) and (315.23,201.35) .. (320.65,203.24);
+\draw[Stable,line width=0.24bp,opacity=0.05] (320.65,203.24) -- (324.71,204.68);
+\draw[Stable,line width=0.24bp,opacity=0.17] (324.71,204.68) .. controls (337.35,209.2) and (349.99,214.14) .. (362.63,219.51);
+\draw[Stable,line width=0.24bp,opacity=0.05] (362.63,219.51) -- (370.75,223.02);
+\draw[Stable,line width=0.24bp,opacity=0.17] (370.75,223.02) -- (380.23,227.27);
+\draw[Stable,line width=0.24bp,opacity=0.55] (258.68,187.94) -- (263.86,189.65);
+\draw[Stable,line width=0.24bp,opacity=0.17] (263.86,189.65) .. controls (269.04,191.39) and (274.23,193.21) .. (279.41,195.1);
+\draw[Stable,line width=0.24bp,opacity=0.05] (279.41,195.1) -- (287.18,198);
+\draw[Stable,line width=0.24bp,opacity=0.17] (287.18,198) -- (296.25,201.53);
+\draw[Stable,line width=0.24bp,opacity=0.05] (296.25,201.53) -- (305.32,205.22);
+\draw[Stable,line width=0.24bp,opacity=0.17] (305.32,205.22) -- (314.39,209.07);
+\draw[Stable,line width=0.24bp,opacity=0.05] (314.39,209.07) .. controls (318.71,210.94) and (323.03,212.87) .. (327.35,214.85);
+\draw[Stable,line width=0.24bp,opacity=0.17] (327.35,214.85) .. controls (336.85,219.21) and (346.35,223.83) .. (355.86,228.72);
+\draw[Stable,line width=0.24bp,opacity=0.05] (355.86,228.72) .. controls (361.47,231.6) and (367.08,234.58) .. (372.7,237.65);
+\draw[Stable,line width=0.24bp,opacity=0.55] (255.79,190.09) -- (264.37,193.71);
+\draw[Stable,line width=0.24bp,opacity=0.17] (264.37,193.71) .. controls (268.04,195.29) and (271.72,196.92) .. (275.39,198.6);
+\draw[Stable,line width=0.24bp,opacity=0.05] (275.39,198.6) .. controls (279.88,200.64) and (284.37,202.75) .. (288.86,204.93);
+\draw[Stable,line width=0.24bp,opacity=0.17] (288.86,204.93) -- (290.09,205.52) -- (291.31,206.12);
+\draw[Stable,line width=0.24bp,opacity=0.05] (291.31,206.12) .. controls (296.62,208.72) and (301.93,211.42) .. (307.24,214.2);
+\draw[Stable,line width=0.24bp,opacity=0.17] (307.24,214.2) -- (308.46,214.85);
+\draw[Stable,line width=0.24bp,opacity=0.05] (308.46,214.85) .. controls (315.4,218.51) and (322.35,222.33) .. (329.29,226.3);
+\draw[Stable,line width=0.24bp,opacity=0.17] (329.29,226.3) .. controls (335,229.57) and (340.72,232.96) .. (346.44,236.44);
+\draw[Stable,line width=0.24bp,opacity=0.05] (346.44,236.44) .. controls (352.15,239.93) and (357.87,243.52) .. (363.59,247.23);
+\draw[Stable,line width=0.24bp,opacity=0.55] (252.43,191.97) .. controls (257,194.3) and (261.57,196.7) .. (266.14,199.18);
+\draw[Stable,line width=0.24bp,opacity=0.17] (266.14,199.18) -- (270.71,201.69);
+\draw[Stable,line width=0.24bp,opacity=0.05] (270.71,201.69) .. controls (275.66,204.44) and (280.61,207.28) .. (285.57,210.21);
+\draw[Stable,line width=0.24bp,opacity=0.05] (285.57,210.21) -- (291.28,213.63);
+\draw[Stable,line width=0.24bp,opacity=0.05] (291.28,213.63) .. controls (294.71,215.71) and (298.13,217.84) .. (301.56,220);
+\draw[Stable,line width=0.24bp,opacity=0.05] (301.56,220) -- (302.7,220.73);
+\draw[Stable,line width=0.24bp,opacity=0.05] (302.7,220.73) .. controls (309.56,225.08) and (316.41,229.61) .. (323.27,234.31);
+\draw[Stable,line width=0.24bp,opacity=0.17] (323.27,234.31) .. controls (327.08,236.93) and (330.89,239.6) .. (334.7,242.32);
+\draw[Stable,line width=0.24bp,opacity=0.55] (334.7,242.32) -- (335.84,243.14);
+\draw[Stable,line width=0.24bp,opacity=0.17] (335.84,243.14) .. controls (341.55,247.24) and (347.26,251.47) .. (352.98,255.81);
+\draw[Stable,line width=0.24bp,opacity=0.55] (248.63,193.56) .. controls (254.23,197.02) and (259.82,200.62) .. (265.42,204.35);
+\draw[Stable,line width=0.24bp,opacity=0.17] (265.42,204.35) -- (266.47,205.05) -- (267.52,205.76);
+\draw[Stable,line width=0.24bp,opacity=0.05] (267.52,205.76) .. controls (271.02,208.12) and (274.52,210.53) .. (278.01,212.99);
+\draw[Stable,line width=0.24bp,opacity=0.05] (278.01,212.99) .. controls (282.91,216.45) and (287.81,220.01) .. (292.7,223.67);
+\draw[Stable,line width=0.24bp,opacity=0.05] (292.7,223.67) -- (295.85,226.04);
+\draw[Stable,line width=0.24bp,opacity=0.05] (295.85,226.04) -- (296.9,226.84);
+\draw[Stable,line width=0.24bp,opacity=0.05] (296.9,226.84) .. controls (300.75,229.77) and (304.6,232.76) .. (308.44,235.82);
+\draw[Stable,line width=0.24bp,opacity=0.17] (308.44,235.82) -- (314.74,240.89);
+\draw[Stable,line width=0.24bp,opacity=0.55] (314.74,240.89) .. controls (318.24,243.74) and (321.74,246.64) .. (325.23,249.6);
+\draw[Stable,line width=0.24bp,opacity=0.17] (325.23,249.6) .. controls (330.48,254.03) and (335.73,258.59) .. (340.97,263.27);
+\draw[Stable,line width=0.24bp,opacity=0.55] (244.43,194.86) .. controls (249.79,198.85) and (255.15,203) .. (260.51,207.3);
+\draw[Stable,line width=0.24bp,opacity=0.17] (260.51,207.3) .. controls (263.98,210.09) and (267.45,212.94) .. (270.92,215.85);
+\draw[Stable,line width=0.24bp,opacity=0.05] (270.92,215.85) .. controls (275.33,219.57) and (279.75,223.39) .. (284.16,227.31);
+\draw[Stable,line width=0.24bp,opacity=0.05] (284.16,227.31) -- (288.9,231.56);
+\draw[Stable,line width=0.24bp,opacity=0.05] (288.9,231.56) -- (289.84,232.42);
+\draw[Stable,line width=0.24bp,opacity=0.05] (289.84,232.42) -- (290.79,233.28) -- (291.73,234.15);
+\draw[Stable,line width=0.24bp,opacity=0.17] (291.73,234.15) .. controls (296.47,238.48) and (301.2,242.94) .. (305.93,247.53);
+\draw[Stable,line width=0.24bp,opacity=0.55] (305.93,247.53) -- (312.55,254.02);
+\draw[Stable,line width=0.24bp,opacity=0.17] (312.55,254.02) .. controls (317.6,259.03) and (322.64,264.18) .. (327.69,269.47);
+\draw[Stable,line width=0.24bp,opacity=0.55] (239.85,195.87) .. controls (244.58,200.1) and (249.31,204.5) .. (254.03,209.05);
+\draw[Stable,line width=0.24bp,opacity=0.17] (254.03,209.05) .. controls (257.09,212) and (260.15,215.01) .. (263.21,218.09);
+\draw[Stable,line width=0.24bp,opacity=0.05] (263.21,218.09) .. controls (267.1,222.01) and (270.99,226.03) .. (274.88,230.16);
+\draw[Stable,line width=0.24bp,opacity=0.05] (274.88,230.16) -- (280.72,236.44);
+\draw[Stable,line width=0.24bp,opacity=0.05] (280.72,236.44) -- (284.89,241.02);
+\draw[Stable,line width=0.24bp,opacity=0.17] (284.89,241.02) .. controls (288.23,244.72) and (291.56,248.49) .. (294.9,252.35);
+\draw[Stable,line width=0.24bp,opacity=0.55] (294.9,252.35) -- (299.07,257.21);
+\draw[Stable,line width=0.24bp,opacity=0.17] (299.07,257.21) .. controls (303.8,262.76) and (308.52,268.47) .. (313.25,274.34);
+\draw[Stable,line width=0.24bp,opacity=0.51] (278.32,185.71) -- (278.19,185.95);
+\draw[Stable,line width=0.24bp,opacity=0.18] (278.19,185.95) .. controls (275.53,190.82) and (271.12,195.12) .. (265.28,198.41);
+\draw[Stable,line width=0.24bp,opacity=0.51] (265.28,198.41) .. controls (259.17,201.87) and (251.48,204.21) .. (242.81,205.35);
+\draw[Stable,line width=0.24bp,opacity=0.51] (293.72,188.89) -- (293.57,189.19);
+\draw[Stable,line width=0.24bp,opacity=0.18] (293.57,189.19) .. controls (291.79,192.62) and (289.39,195.85) .. (286.41,198.78);
+\draw[Stable,line width=0.24bp,opacity=0.07] (286.41,198.78) .. controls (281.76,203.35) and (275.71,207.16) .. (268.55,209.95);
+\draw[Stable,line width=0.24bp,opacity=0.18] (268.55,209.95) .. controls (263.16,212.05) and (257.14,213.58) .. (250.67,214.52);
+\draw[Stable,line width=0.24bp,opacity=0.51] (309.12,192.46) -- (308.94,192.83);
+\draw[Stable,line width=0.24bp,opacity=0.18] (308.94,192.83) .. controls (307.53,195.66) and (305.78,198.39) .. (303.71,200.97);
+\draw[Stable,line width=0.24bp,opacity=0.07] (303.71,200.97) .. controls (300.11,205.47) and (295.54,209.53) .. (290.14,212.94);
+\draw[Stable,line width=0.24bp,opacity=0.07] (290.14,212.94) .. controls (285,216.19) and (279.11,218.86) .. (272.62,220.87);
+\draw[Stable,line width=0.24bp,opacity=0.07] (272.62,220.87) .. controls (268.18,222.25) and (263.46,223.32) .. (258.52,224.08);
+\draw[Stable,line width=0.24bp,opacity=0.51] (339.92,200.79) -- (339.68,201.3);
+\draw[Stable,line width=0.24bp,opacity=0.18] (339.68,201.3) .. controls (336.73,207.48) and (332.65,213.37) .. (327.53,218.67);
+\draw[Stable,line width=0.24bp,opacity=0.07] (327.53,218.67) .. controls (321.31,225.12) and (313.56,230.69) .. (304.56,235.05);
+\draw[Stable,line width=0.24bp,opacity=0.18] (304.56,235.05) .. controls (296.77,238.83) and (288.04,241.71) .. (278.62,243.59);
+\draw[Stable,line width=0.24bp,opacity=0.07] (278.62,243.59) -- (274.23,244.39);
+\draw[Stable,line width=0.24bp,opacity=0.51] (355.32,205.55) -- (355.05,206.12);
+\draw[Stable,line width=0.24bp,opacity=0.18] (355.05,206.12) .. controls (349.02,219.02) and (338.67,230.73) .. (324.85,239.45);
+\draw[Stable,line width=0.24bp,opacity=0.51] (324.85,239.45) .. controls (315.51,245.37) and (304.61,249.95) .. (292.56,252.96);
+\draw[Stable,line width=0.24bp,opacity=0.18] (292.56,252.96) .. controls (289.15,253.81) and (285.66,254.54) .. (282.09,255.14);
+\draw[Stable,line width=0.24bp,opacity=0.51] (370.71,210.71) -- (370.42,211.34);
+\draw[Stable,line width=0.24bp,opacity=0.18] (370.42,211.34) -- (368.88,214.5);
+\draw[Stable,line width=0.24bp,opacity=0.07] (368.88,214.5) .. controls (363.05,225.78) and (354.25,236.16) .. (342.96,244.6);
+\draw[Stable,line width=0.24bp,opacity=0.18] (342.96,244.6) .. controls (328.75,255.27) and (310.57,262.76) .. (289.94,266.29);
+\draw[Stable,line width=0.59bp,opacity=0.95] (262.92,182.93) .. controls (258.73,190.26) and (248.45,195.13) .. (234.96,196.58);
+\draw[Stable,line width=0.59bp,opacity=0.95] (386.11,216.26) -- (385.79,216.96);
+\draw[Stable,line width=0.59bp,opacity=0.34] (385.79,216.96) .. controls (382.69,223.74) and (378.65,230.29) .. (373.73,236.39);
+\draw[Stable,line width=0.59bp,opacity=0.12] (373.73,236.39) .. controls (370,241.03) and (365.77,245.41) .. (361.07,249.47);
+\draw[Stable,line width=0.59bp,opacity=0.34] (361.07,249.47) .. controls (344.86,263.54) and (323.01,273.47) .. (297.79,277.83);
+\draw[Stable,line width=0.56bp,opacity=0.9] (262.92,182.93) .. controls (303.99,189.82) and (345.05,200.93) .. (386.11,216.26);
+\draw[Stable,line width=0.56bp,opacity=0.9] (234.96,196.58) .. controls (238.8,200.77) and (242.64,205.11) .. (246.48,209.58);
+\draw[Stable,line width=0.56bp,opacity=0.38] (246.48,209.58) .. controls (249.27,212.83) and (252.07,216.16) .. (254.86,219.57);
+\draw[Stable,line width=0.56bp,opacity=0.16] (254.86,219.57) .. controls (258,223.4) and (261.14,227.32) .. (264.28,231.34);
+\draw[Stable,line width=0.56bp,opacity=0.16] (264.28,231.34) .. controls (266.55,234.25) and (268.82,237.2) .. (271.09,240.2);
+\draw[Stable,line width=0.56bp,opacity=0.16] (271.09,240.2) -- (275.28,245.8);
+\draw[Stable,line width=0.56bp,opacity=0.38] (275.28,245.8) .. controls (277.9,249.34) and (280.51,252.94) .. (283.13,256.6);
+\draw[Stable,line width=0.56bp,opacity=0.9] (283.13,256.6) -- (285.23,259.55);
+\draw[Stable,line width=0.56bp,opacity=0.38] (285.23,259.55) .. controls (289.42,265.48) and (293.6,271.57) .. (297.79,277.83);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (286.51,153.62) .. controls (282.85,164.77) and (281.26,176.28) .. (281.74,188.14);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (281.74,188.14) -- (281.83,189.93) -- (281.95,191.72);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (281.95,191.72) .. controls (282.95,204.85) and (286.45,218.43) .. (292.46,232.44);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (282.32,158.12) .. controls (279.37,167.45) and (277.84,177.11) .. (277.73,187.11);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (277.73,187.11) .. controls (277.7,190.05) and (277.79,193.01) .. (278,196.01);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (278,196.01) .. controls (278.82,207.39) and (281.41,219.19) .. (285.76,231.4);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (285.76,231.4) .. controls (286.45,233.33) and (287.19,235.26) .. (287.96,237.21);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (277.19,162.13) .. controls (274.92,169.71) and (273.56,177.55) .. (273.08,185.66);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (273.08,185.66) .. controls (272.82,190.29) and (272.84,195.02) .. (273.16,199.82);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (273.16,199.82) .. controls (273.8,209.44) and (275.61,219.41) .. (278.6,229.73);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (278.6,229.73) .. controls (279.72,233.6) and (281,237.51) .. (282.45,241.48);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (271.17,165.58) .. controls (269.39,171.99) and (268.22,178.62) .. (267.65,185.48);
+\draw[Unstable,line width=0.24bp,opacity=0.05] (267.65,185.48) .. controls (267.17,191.2) and (267.12,197.07) .. (267.48,203.1);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (267.48,203.1) .. controls (267.59,204.9) and (267.74,206.73) .. (267.92,208.56);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (267.92,208.56) .. controls (269.1,220.2) and (271.79,232.4) .. (275.99,245.17);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (264.35,168.43) .. controls (263.68,171.06) and (263.11,173.74) .. (262.64,176.47);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (262.64,176.47) .. controls (262.06,179.74) and (261.63,183.07) .. (261.33,186.46);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (261.33,186.46) .. controls (260.78,192.69) and (260.69,199.13) .. (261.04,205.78);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (261.04,205.78) .. controls (261.76,219.08) and (264.3,233.23) .. (268.66,248.23);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (256.8,170.63) .. controls (255.3,177.41) and (254.35,184.51) .. (253.95,191.94);
+\draw[Unstable,line width=0.24bp,opacity=0.17] (253.95,191.94) .. controls (253.67,197.08) and (253.66,202.38) .. (253.92,207.83);
+\draw[Unstable,line width=0.24bp,opacity=0.55] (253.92,207.83) .. controls (254.55,221.17) and (256.76,235.43) .. (260.56,250.62);
+\draw[Unstable,line width=0.24bp,opacity=0.51] (285.37,167.64) -- (285.21,167.94);
+\draw[Unstable,line width=0.24bp,opacity=0.18] (285.21,167.94) .. controls (281.75,174.42) and (275.63,180.02) .. (267.42,183.96);
+\draw[Unstable,line width=0.24bp,opacity=0.07] (267.42,183.96) .. controls (266.01,184.63) and (264.54,185.26) .. (263.01,185.85);
+\draw[Unstable,line width=0.24bp,opacity=0.18] (263.01,185.85) .. controls (261.9,186.27) and (260.77,186.67) .. (259.6,187.04);
+\draw[Unstable,line width=0.24bp,opacity=0.51] (259.6,187.04) .. controls (255.52,188.34) and (251.09,189.32) .. (246.41,189.97);
+\draw[Unstable,line width=0.24bp,opacity=0.51] (288.47,206.9) -- (288.3,207.22);
+\draw[Unstable,line width=0.24bp,opacity=0.18] (288.3,207.22) .. controls (285.21,212.95) and (280.08,218.03) .. (273.28,221.93);
+\draw[Unstable,line width=0.24bp,opacity=0.51] (273.28,221.93) .. controls (266.36,225.92) and (257.72,228.66) .. (247.99,230.04);
+\draw[Unstable,line width=0.59bp,opacity=0.95] (289.7,148.71) -- (289.53,149.03);
+\draw[Unstable,line width=0.59bp,opacity=0.34] (289.53,149.03) .. controls (284.81,157.8) and (275.31,164.99) .. (262.52,169.04);
+\draw[Unstable,line width=0.59bp,opacity=0.95] (262.52,169.04) .. controls (258.22,170.42) and (253.55,171.47) .. (248.62,172.18);
+\draw[Unstable,line width=0.59bp,opacity=0.95] (295.89,227.25) -- (295.7,227.58);
+\draw[Unstable,line width=0.59bp,opacity=0.34] (295.7,227.58) .. controls (294.78,229.25) and (293.7,230.88) .. (292.46,232.44);
+\draw[Unstable,line width=0.59bp,opacity=0.95] (292.46,232.44) .. controls (284.57,242.51) and (269.98,249.67) .. (251.77,252.33);
+\draw[Unstable,line width=0.56bp,opacity=0.9] (289.7,148.71) .. controls (281.32,173.63) and (283.38,199.8) .. (295.89,227.25);
+\draw[Unstable,line width=0.56bp,opacity=0.9] (248.62,172.18) .. controls (247.27,179.37) and (246.45,186.97) .. (246.16,194.96);
+\draw[Unstable,line width=0.56bp,opacity=0.38] (246.16,194.96) .. controls (246,199.59) and (246.01,204.36) .. (246.2,209.26);
+\draw[Unstable,line width=0.56bp,opacity=0.9] (246.2,209.26) .. controls (246.73,222.61) and (248.58,236.97) .. (251.77,252.33);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (365.23,184.57) .. controls (362.8,192.51) and (361.43,200.63) .. (361.09,208.93);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (361.09,208.93) .. controls (360.94,212.8) and (361.01,216.72) .. (361.31,220.67);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (361.31,220.67) .. controls (362.07,230.83) and (364.34,241.26) .. (368.12,251.95);
+\draw[Sheet,line width=0.24bp,opacity=0.55] (368.12,251.95) .. controls (368.96,254.32) and (369.87,256.71) .. (370.86,259.11);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (355.85,194.76) .. controls (354.8,198.39) and (353.96,202.07) .. (353.33,205.79);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (353.33,205.79) .. controls (351.98,213.78) and (351.6,222) .. (352.21,230.44);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (352.21,230.44) .. controls (352.61,236.06) and (353.45,241.79) .. (354.71,247.62);
+\draw[Sheet,line width=0.24bp,opacity=0.55] (354.71,247.62) .. controls (356.24,254.61) and (358.38,261.75) .. (361.15,269.04);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (344.77,203.77) .. controls (341.73,214.96) and (340.62,226.72) .. (341.44,239.06);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (341.44,239.06) -- (341.88,244.13);
+\draw[Sheet,line width=0.24bp,opacity=0.55] (341.88,244.13) .. controls (343.04,254.92) and (345.65,266.14) .. (349.68,277.78);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (332.15,211.44) .. controls (329.78,220.93) and (328.71,230.9) .. (328.94,241.36);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (328.94,241.36) -- (329.15,246.35);
+\draw[Sheet,line width=0.24bp,opacity=0.55] (329.15,246.35) .. controls (329.89,258.63) and (332.38,271.57) .. (336.61,285.16);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (318.15,217.62) .. controls (316.72,224) and (315.83,230.64) .. (315.47,237.52);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (315.47,237.52) -- (315.4,239.11) -- (315.34,240.71);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (315.34,240.71) .. controls (315.25,244.46) and (315.3,248.28) .. (315.51,252.17);
+\draw[Sheet,line width=0.24bp,opacity=0.55] (315.51,252.17) .. controls (316.17,264.41) and (318.38,277.37) .. (322.12,291.04);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (302.96,222.24) .. controls (302.21,226.1) and (301.63,230.07) .. (301.22,234.14);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (301.22,234.14) .. controls (300.72,239.23) and (300.49,244.48) .. (300.53,249.88);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (300.53,249.88) .. controls (300.55,252.05) and (300.61,254.24) .. (300.71,256.45);
+\draw[Sheet,line width=0.24bp,opacity=0.55] (300.71,256.45) .. controls (301.28,268.64) and (303.18,281.6) .. (306.4,295.33);
+\draw[Sheet,line width=0.59bp,opacity=0.95] (372.75,173.44) -- (372.34,174.16);
+\draw[Sheet,line width=0.59bp,opacity=0.34] (372.34,174.16) .. controls (366.08,184.92) and (357.21,194.72) .. (346.25,202.72);
+\draw[Sheet,line width=0.59bp,opacity=0.12] (346.25,202.72) .. controls (340.16,207.16) and (333.43,211.06) .. (326.18,214.34);
+\draw[Sheet,line width=0.59bp,opacity=0.12] (326.18,214.34) .. controls (318.05,218) and (309.27,220.87) .. (300,222.92);
+\draw[Sheet,line width=0.59bp,opacity=0.12] (300,222.92) .. controls (298.02,223.36) and (296.01,223.76) .. (293.98,224.12);
+\draw[Sheet,line width=0.59bp,opacity=0.12] (293.98,224.12) .. controls (291.61,224.55) and (289.22,224.92) .. (286.8,225.24);
+\draw[Sheet,line width=0.59bp,opacity=0.95] (378.64,248.23) -- (378.21,248.93);
+\draw[Sheet,line width=0.59bp,opacity=0.34] (378.21,248.93) .. controls (377.06,250.81) and (375.82,252.65) .. (374.51,254.45);
+\draw[Sheet,line width=0.59bp,opacity=0.95] (374.51,254.45) .. controls (366.1,265.98) and (354.32,276.01) .. (340.02,283.45) .. controls (325.45,291.08) and (308.27,296) .. (289.67,298);
+\draw[Sheet,line width=0.56bp,opacity=0.9] (372.75,173.44) .. controls (365.25,197.22) and (367.21,222.15) .. (378.64,248.23);
+\draw[Sheet,line width=0.56bp,opacity=0.16] (286.8,225.24) .. controls (286.46,227.34) and (286.16,229.47) .. (285.9,231.63);
+\draw[Sheet,line width=0.56bp,opacity=0.16] (285.9,231.63) -- (285.78,232.71) -- (285.66,233.8);
+\draw[Sheet,line width=0.56bp,opacity=0.16] (285.66,233.8) .. controls (285.44,235.99) and (285.25,238.2) .. (285.11,240.45);
+\draw[Sheet,line width=0.56bp,opacity=0.16] (285.11,240.45) .. controls (284.79,245.7) and (284.71,251.13) .. (284.86,256.74);
+\draw[Sheet,line width=0.56bp,opacity=0.38] (284.86,256.74) -- (284.9,257.94) -- (284.94,259.15);
+\draw[Sheet,line width=0.56bp,opacity=0.9] (284.94,259.15) .. controls (285.42,271.28) and (286.99,284.23) .. (289.67,298);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (319.96,177.19) .. controls (318.81,183.05) and (318.21,189.02) .. (318.16,195.08);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (318.16,195.08) .. controls (318.14,197.91) and (318.24,200.76) .. (318.45,203.62);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (318.45,203.62) .. controls (319.14,212.64) and (321,221.87) .. (324.05,231.3);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (313.54,184.22) .. controls (312.97,187.31) and (312.54,190.43) .. (312.26,193.59);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (312.26,193.59) .. controls (311.77,199.11) and (311.73,204.74) .. (312.14,210.47);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (312.14,210.47) .. controls (312.78,219.48) and (314.54,228.75) .. (317.4,238.28);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (305.86,190.45) -- (305.67,191.6) -- (305.49,192.75);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (305.49,192.75) .. controls (304.91,196.59) and (304.54,200.49) .. (304.39,204.45);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (304.39,204.45) .. controls (304.24,208.42) and (304.3,212.45) .. (304.57,216.54);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (304.57,216.54) -- (304.65,217.76);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (304.65,217.76) .. controls (305.09,223.51) and (305.95,229.38) .. (307.22,235.37);
+\draw[Sheet,line width=0.24bp,opacity=0.55] (307.22,235.37) .. controls (307.86,238.37) and (308.6,241.4) .. (309.44,244.45);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (297.01,195.78) .. controls (295.69,204.07) and (295.3,212.7) .. (295.85,221.69);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (295.85,221.69) -- (296.24,226.63);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (296.24,226.63) .. controls (296.48,229.12) and (296.79,231.63) .. (297.17,234.17);
+\draw[Sheet,line width=0.24bp,opacity=0.55] (297.17,234.17) .. controls (297.93,239.24) and (298.97,244.42) .. (300.28,249.7);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (287.13,200.1) -- (286.97,201.22);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (286.97,201.22) .. controls (285.92,209.08) and (285.63,217.29) .. (286.1,225.85);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (286.1,225.85) .. controls (286.21,227.9) and (286.36,229.95) .. (286.56,232.03);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (286.56,232.03) -- (286.68,233.28);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (286.68,233.28) -- (287.27,238.33);
+\draw[Sheet,line width=0.24bp,opacity=0.55] (287.27,238.33) .. controls (287.95,243.42) and (288.87,248.62) .. (290.04,253.94);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (276.33,203.36) .. controls (275.41,210.74) and (275.08,218.46) .. (275.35,226.54);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (275.35,226.54) -- (275.39,227.75) -- (275.44,228.97);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (275.44,228.97) .. controls (275.6,232.23) and (275.84,235.54) .. (276.19,238.91);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (276.19,238.91) .. controls (276.4,241.01) and (276.65,243.14) .. (276.94,245.29);
+\draw[Sheet,line width=0.24bp,opacity=0.55] (276.94,245.29) .. controls (277.46,249.16) and (278.09,253.09) .. (278.85,257.1);
+\draw[Sheet,line width=0.59bp,opacity=0.95] (325.02,169.51) -- (324.75,170);
+\draw[Sheet,line width=0.59bp,opacity=0.34] (324.75,170) .. controls (320.12,178.26) and (313.14,185.67) .. (304.29,191.52);
+\draw[Sheet,line width=0.59bp,opacity=0.12] (304.29,191.52) -- (302.67,192.56);
+\draw[Sheet,line width=0.59bp,opacity=0.12] (302.67,192.56) .. controls (297.77,195.63) and (292.34,198.23) .. (286.48,200.33);
+\draw[Sheet,line width=0.59bp,opacity=0.12] (286.48,200.33) .. controls (280.4,202.51) and (273.85,204.14) .. (266.98,205.21);
+\draw[Sheet,line width=0.59bp,opacity=0.12] (266.98,205.21) -- (264.75,205.54);
+\draw[Sheet,line width=0.59bp,opacity=0.95] (329.29,223.67) -- (329,224.16);
+\draw[Sheet,line width=0.59bp,opacity=0.34] (329,224.16) .. controls (326.13,229.08) and (322.38,233.71) .. (317.86,237.86);
+\draw[Sheet,line width=0.59bp,opacity=0.95] (317.86,237.86) .. controls (305.67,249.15) and (287.7,256.67) .. (266.87,259.17);
+\draw[Sheet,line width=0.56bp,opacity=0.9] (325.02,169.51) .. controls (321.48,186.96) and (322.9,205.01) .. (329.29,223.67);
+\draw[Sheet,line width=0.56bp,opacity=0.16] (264.75,205.54) .. controls (263.91,213.58) and (263.67,222.07) .. (264.02,231.01);
+\draw[Sheet,line width=0.56bp,opacity=0.16] (264.02,231.01) .. controls (264.15,234.29) and (264.36,237.63) .. (264.65,241.02);
+\draw[Sheet,line width=0.56bp,opacity=0.38] (264.65,241.02) .. controls (264.89,243.8) and (265.18,246.62) .. (265.52,249.48);
+\draw[Sheet,line width=0.56bp,opacity=0.9] (265.52,249.48) .. controls (265.9,252.66) and (266.35,255.89) .. (266.87,259.17);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (299.48,174.96) .. controls (298.72,180.18) and (298.38,185.47) .. (298.46,190.83);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (298.46,190.83) .. controls (298.5,192.84) and (298.59,194.86) .. (298.74,196.9);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (298.74,196.9) .. controls (299.31,204.35) and (300.68,211.94) .. (302.86,219.68);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (294.39,180.52) .. controls (293.99,183.43) and (293.71,186.37) .. (293.56,189.33);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (293.56,189.33) .. controls (293.34,193.62) and (293.39,197.96) .. (293.7,202.37);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (293.7,202.37) .. controls (294.24,209.83) and (295.53,217.47) .. (297.59,225.28);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (288.24,185.46) -- (287.91,188.36);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (287.91,188.36) .. controls (287.41,193.2) and (287.24,198.14) .. (287.41,203.18);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (287.41,203.18) -- (287.61,207.23);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (287.61,207.23) .. controls (288.1,214.7) and (289.31,222.37) .. (291.21,230.26);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (281.11,189.69) .. controls (280.27,196.68) and (280.08,203.91) .. (280.53,211.38);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (280.53,211.38) .. controls (280.92,217.83) and (281.79,224.46) .. (283.14,231.27);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (283.14,231.27) -- (283.82,234.51);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (273.08,193.13) .. controls (272.33,200.07) and (272.16,207.27) .. (272.57,214.74);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (272.57,214.74) .. controls (272.7,217.12) and (272.88,219.53) .. (273.13,221.96);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (273.13,221.96) .. controls (273.65,227.17) and (274.44,232.51) .. (275.5,237.97);
+\draw[Sheet,line width=0.24bp,opacity=0.05] (264.26,195.75) .. controls (263.62,202.64) and (263.47,209.82) .. (263.82,217.3);
+\draw[Sheet,line width=0.24bp,opacity=0.17] (263.82,217.3) .. controls (264.17,224.77) and (265.02,232.54) .. (266.37,240.59);
+\draw[Sheet,line width=0.59bp,opacity=0.95] (303.43,168.89) -- (303.22,169.28);
+\draw[Sheet,line width=0.59bp,opacity=0.34] (303.22,169.28) .. controls (299.35,176.33) and (293.21,182.6) .. (285.24,187.4);
+\draw[Sheet,line width=0.59bp,opacity=0.12] (285.24,187.4) -- (284.79,187.67);
+\draw[Sheet,line width=0.59bp,opacity=0.12] (284.79,187.67) .. controls (278.84,191.19) and (271.91,193.92) .. (264.26,195.75);
+\draw[Sheet,line width=0.59bp,opacity=0.12] (264.26,195.75) .. controls (261.2,196.49) and (258.03,197.08) .. (254.77,197.53);
+\draw[Sheet,line width=0.59bp,opacity=0.95] (306.95,213.55) -- (306.73,213.95);
+\draw[Sheet,line width=0.59bp,opacity=0.34] (306.73,213.95) .. controls (304.06,218.68) and (300.34,223.08) .. (295.71,226.91);
+\draw[Sheet,line width=0.59bp,opacity=0.12] (295.71,226.91) .. controls (293.65,228.61) and (291.41,230.2) .. (289.01,231.67);
+\draw[Sheet,line width=0.59bp,opacity=0.34] (289.01,231.67) .. controls (280.15,237.09) and (269.01,240.73) .. (256.53,242.36);
+\draw[Sheet,line width=0.56bp,opacity=0.9] (303.43,168.89) .. controls (301.23,183.37) and (302.4,198.25) .. (306.95,213.55);
+\draw[Sheet,line width=0.56bp,opacity=0.16] (254.77,197.53) .. controls (254.23,204.38) and (254.1,211.54) .. (254.4,219.01);
+\draw[Sheet,line width=0.56bp,opacity=0.38] (254.4,219.01) .. controls (254.69,226.48) and (255.4,234.27) .. (256.53,242.36);
+\draw[white,line width=2.14bp,opacity=0.72] (284.96,187.03) .. controls (279.15,198.48) and (264.9,206.81) .. (246.2,209.26);
+\draw[black,line width=1.3bp] (284.96,187.03) -- (284.78,187.37);
+\draw[black,line width=1.3bp,opacity=0.87] (284.78,187.37) .. controls (281.22,194.03) and (274.83,199.75) .. (266.25,203.68);
+\draw[black,line width=1.3bp] (266.25,203.68) .. controls (260.45,206.36) and (253.65,208.23) .. (246.2,209.26);
+\fill[black] (256.11,207.29) -- (260.15,204.33) -- (259.82,206.25) -- (261.09,207.73) -- cycle;
+\draw[white,line width=2.09bp,opacity=0.72] (368.59,209.98) .. controls (361.2,222.91) and (349.82,234.38) .. (335.47,242.88) .. controls (321.13,251.41) and (303.83,256.94) .. (284.94,259.15);
+\draw[Orbit,line width=1.25bp] (368.59,209.98) -- (368.15,210.75);
+\draw[Orbit,line width=1.25bp,opacity=0.93] (368.15,210.75) .. controls (360.9,223.11) and (349.99,234.1) .. (336.33,242.36);
+\draw[Orbit,line width=1.25bp] (336.33,242.36) .. controls (321.82,251.19) and (304.2,256.9) .. (284.94,259.15);
+\fill[Orbit,opacity=0.8] (347.19,234.76) -- (349.67,230.42) -- (350.16,232.3) -- (351.92,233.13) -- cycle;
+\draw[white,line width=2.09bp,opacity=0.72] (323.43,196.14) .. controls (318.44,205.19) and (310.53,213.23) .. (300.34,219.23) .. controls (290.17,225.27) and (277.74,229.26) .. (264.02,231.01);
+\draw[Orbit,line width=1.25bp] (323.43,196.14) -- (323.13,196.68);
+\draw[Orbit,line width=1.25bp,opacity=0.93] (323.13,196.68) .. controls (319.04,203.89) and (313.1,210.44) .. (305.62,215.8);
+\draw[Orbit,line width=1.25bp,opacity=0.86] (305.62,215.8) .. controls (301.88,218.48) and (297.76,220.86) .. (293.31,222.92);
+\draw[Orbit,line width=1.25bp,opacity=0.86] (293.31,222.92) .. controls (287.97,225.38) and (282.17,227.36) .. (275.99,228.84);
+\draw[Orbit,line width=1.25bp,opacity=0.86] (275.99,228.84) .. controls (272.14,229.76) and (268.14,230.48) .. (264.02,231.01);
+\draw[white,line width=2.09bp,opacity=0.72] (302.66,190.91) .. controls (294.97,205.54) and (277.15,216.17) .. (254.4,219.01);
+\draw[Orbit,line width=1.25bp] (302.66,190.91) -- (302.42,191.35);
+\draw[Orbit,line width=1.25bp,opacity=0.93] (302.42,191.35) .. controls (299.16,197.25) and (294.26,202.6) .. (288,206.96);
+\draw[Orbit,line width=1.25bp,opacity=0.86] (288,206.96) .. controls (282.96,210.47) and (277.05,213.34) .. (270.45,215.46);
+\draw[Orbit,line width=1.25bp,opacity=0.93] (270.45,215.46) .. controls (265.45,217.07) and (260.07,218.25) .. (254.4,219.01);
+\draw[Section,line width=0.65bp,opacity=0.96] (269.73,139) .. controls (258.29,167.45) and (260.67,197.57) .. (276.85,229.37);
+\draw[Section,line width=0.65bp,opacity=0.96] (392.92,172.33) .. controls (381.48,200.78) and (383.86,230.9) .. (400.04,262.7);
+\draw[Section,line width=0.61bp,opacity=0.94] (269.73,139) .. controls (310.79,145.89) and (351.86,157) .. (392.92,172.33);
+\draw[Section,line width=0.61bp,opacity=0.94] (276.85,229.37) .. controls (317.91,236.26) and (358.98,247.37) .. (400.04,262.7);
+\draw[Stable,line width=1.02bp] (262.92,182.93) .. controls (303.99,189.82) and (345.05,200.93) .. (386.11,216.26);
+\draw[white,line width=1.1bp,opacity=0.8] (289.7,148.71) .. controls (281.33,173.63) and (283.39,199.81) .. (295.89,227.25);
+\draw[Unstable,line width=0.94bp,dash pattern=on 2.7bp off 1.45bp] (289.7,148.71) .. controls (281.33,173.63) and (283.39,199.81) .. (295.89,227.25);
+\filldraw[fill=black,draw=white,line width=0.42bp] (284.96,187.03) circle[radius=1.83bp];
+\draw[Unstable,line width=0.94bp] (372.75,173.44) .. controls (365.25,197.22) and (367.21,222.15) .. (378.64,248.23);
+\filldraw[fill=black,draw=white,line width=0.42bp] (368.59,209.98) circle[radius=1.83bp];
+\draw[Unstable,line width=0.94bp] (325.02,169.51) .. controls (321.48,186.96) and (322.91,205.01) .. (329.29,223.67);
+\filldraw[fill=black,draw=white,line width=0.42bp] (323.43,196.14) circle[radius=1.83bp];
+\draw[Unstable,line width=0.94bp] (303.43,168.89) .. controls (301.23,183.37) and (302.4,198.26) .. (306.95,213.55);
+\filldraw[fill=black,draw=white,line width=0.42bp] (302.66,190.91) circle[radius=1.83bp];
+\draw[black!74,line width=0.45bp] (341.76,294.65) -- (329.86,294.65) -- (307.76,254.65);
+
+% (c) Straightened local curves. Open circles are points with y nonzero.
+\draw[Stable,line width=1.2bp] (257.27,60) -- (390.07,60);
+\fill[Stable] (390.07,60) -- (386.15,61.52) -- (386.83,60) -- (386.15,58.48) -- cycle;
+\draw[Unstable,line width=1.15bp,dash pattern=on 3bp off 2bp] (284.96,21.36) -- (284.96,98.64);
+\draw[black,line width=0.5bp] (284.96,98.64) -- (284.96,106);
+\fill[black] (284.96,106) -- (283.62,102.55) -- (284.96,103.15) -- (286.3,102.55) -- cycle;
+\filldraw[fill=black,draw=white,line width=0.42bp] (284.96,60) circle[radius=1.75bp];
+\draw[Unstable,line width=1bp] (363.16,28.02) .. controls (363.82,49.34) and (370.41,70.66) .. (382.93,91.98);
+\filldraw[fill=black,draw=white,line width=0.42bp] (368.59,60) circle[radius=1.75bp];
+\draw[Unstable,line width=1bp] (321.21,36.84) .. controls (321.98,52.28) and (324.17,67.72) .. (327.8,83.16);
+\filldraw[fill=black,draw=white,line width=0.42bp] (323.43,60) circle[radius=1.75bp];
+\draw[Unstable,line width=1bp] (301.75,40.9) .. controls (302.13,53.63) and (302.96,66.37) .. (304.24,79.1);
+\filldraw[fill=black,draw=white,line width=0.42bp] (302.66,60) circle[radius=1.75bp];
+\draw[Unstable,line width=1bp] (292.71,42.77) .. controls (292.89,54.26) and (293.23,65.74) .. (293.75,77.23);
+\filldraw[fill=black,draw=white,line width=0.42bp] (293.1,60) circle[radius=1.75bp];
+\fill[Unstable] (367.08,54.71) -- (364.62,51.24) -- (366.28,51.54) -- (367.6,50.49) -- cycle;
+\filldraw[fill=white,draw=black,line width=0.69bp] (363.41,32.86) circle[radius=1.96bp];
+\fill[Unstable] (370.35,65.29) -- (373.16,68.48) -- (371.48,68.36) -- (370.27,69.54) -- cycle;
+\filldraw[fill=white,draw=black,line width=0.69bp] (380.19,87.14) circle[radius=1.96bp];
+
+% Labels
+\node at (209,177.56) {$\Sigma$};
+\node[halo] at (139.52,158.24) {$p$};
+\node at (26.65,220.79) {$W^s(\Gamma)$};
+\node[anchor=west] at (161.98,224.46) {$W^u(\Gamma)$};
+\node[halo] at (63.57,173.76) {$\Gamma$};
+\node at (405.04,267.7) {$\Sigma$};
+\node at (277.96,181.03) {$p$};
+\node at (374.59,203.98) {$q$};
+\node at (330.43,189.14) {$q_1$};
+\node at (309.66,179.91) {$q_2$};
+\node at (239.2,209.26) {$\Gamma$};
+\node[anchor=west] at (344.76,294.65) {$\mathcal H$};
+\node[anchor=base] at (102,79) {(a) Hyperbolic periodic orbit};
+\node[anchor=base] at (318,125) {(b) Returning sheets near $\Sigma$};
+\node at (395.07,60) {$x$};
+\node[anchor=west] at (259.27,67) {$y=0$};
+\node at (284.96,112) {$y$};
+\node[anchor=east] at (280.96,52) {$p=(0,0)$};
+\node[anchor=west] at (372.59,53) {$q$};
+\node[anchor=west] at (327.43,53) {$q_1$};
+\node[anchor=west] at (306.66,53) {$q_2$};
+\node[anchor=west] at (369.41,31.86) {$B=0$};
+\node[anchor=west] at (386.19,88.14) {$B=0$};
+\node[anchor=east] at (278,84) {$W^u_{\mathrm{loc}}(p)$};
+\node at (326,94) {$q_n=(x_n,0)\to p$};
+\node at (327,26) {$B(x_n,0)=0$};
+\node[anchor=base] at (320,6) {(c) Analytic coordinates on $\Sigma$};
+\end{tikzpicture}%
+\endgroup

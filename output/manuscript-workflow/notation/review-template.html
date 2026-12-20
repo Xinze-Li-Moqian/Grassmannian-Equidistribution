@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>闭测地线与均匀分布 · 符号审阅</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#16334a;--grey:#4d6570;--new:#006b62;--old:#924b24;--line:#cfdbdd;--pad:clamp(16px,4vw,64px)}
+body{background:#f6f8f7;margin:0;font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;color:var(--ink)}
+header{background:#fff;border-top:4px solid var(--new);border-bottom:1px solid var(--line)}
+header>div,main{max-width:1570px;padding:0 var(--pad);margin:auto}
+main{padding-bottom:56px}
+a,button{color:var(--new);cursor:pointer}
+button,input,select,a.action{font:inherit;background:white;border:1px solid #bdced0;border-radius:5px;padding:6px 12px;min-height:38px;text-decoration:none;max-width:100%;color:var(--ink)}
+a.action{display:inline-flex;align-items:center}
+button:hover,a.action:hover{border-color:var(--new);background:#edf7f5}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #288b81;outline-offset:2px}
+.top,.tools,.between,.opts,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.top,.between,footer{justify-content:space-between}.top{padding:22px 0 17px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,2vw,28px);letter-spacing:.02em;font-weight:660}
+h2{font-size:20px;line-height:1.5}h3{font-size:15px}.meta,small,footer{font-size:13px;color:var(--grey)}
+.tools{font-size:13px;gap:6px}a.primary{background:var(--new);border:1px solid var(--new);color:white}
+a.primary:hover{color:var(--new)}
+nav{gap:28px}nav button{padding:7px 0 10px;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:var(--grey);font-size:15px;font-weight:570}
+nav button[aria-pressed=true]{color:var(--new);border-color:var(--new)}
+nav button:hover{background:none}
+.intro{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.intro p{margin-top:6px;color:var(--grey);font-size:14px;max-width:85ch}
+.twocol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.focus{margin:18px 0}
+article,.sheet,.legend,.line{background:white;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.sheet .between,.legend{padding:12px 17px}.sheet .between{border-bottom:1px solid var(--line)}
+img{width:100%;display:block}.cut{display:block;margin:15px 11px;text-align:center}
+.cut:hover{outline:1px solid var(--line)}.cut+.cut{border-top:1px dashed #c7cfd2;padding-top:12px}
+.old{color:var(--old)}.new{color:var(--new)}
+.legend{margin-top:18px;font-size:14px;line-height:1.85}
+.legend h3{padding-bottom:7px}.legend p{margin-top:7px}
+.legend p>strong{color:var(--new);margin-right:.7em}
+.opts{margin:16px 0;gap:12px;font-size:14px}.opts input[type=search]{flex:1;min-width:180px}.opts select{max-width:min(100%,350px)}
+.opts label{display:flex;align-items:center;gap:5px}.opts input[type=checkbox]{min-height:auto;width:15px;height:15px;accent-color:var(--new)}
+.result{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--grey);margin:12px 0}
+article{margin:14px 0}article>.between,.unitnote{padding:12px 17px}
+.unitnote{background:#e4f2ef;border-left:3px solid var(--new);margin-bottom:15px}
+.unitnote p{font-size:14px;margin-top:4px}
+article .twocol{gap:0;border-top:1px solid var(--line)}.twocol section+section{border-left:1px solid var(--line)}
+section{min-width:0}section>h3{padding:9px 15px;font-size:13px;background:#fbf5f0}section+section>h3{background:#edf6f4}
+section pre,.line code{white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;color:#202f3c;font:13.5px/1.66 ui-monospace,"SF Mono","Menlo",monospace}
+section pre{padding:13px 16px;margin:0}small.path{display:block;overflow-wrap:anywhere;font-size:12px}
+mark{background:#ffe4c8;color:#743709}section+section mark{background:#c4f0e1;color:#074d45}.flat mark{background:transparent;color:inherit}
+.reason{padding:0 17px 10px;font-size:14px;color:var(--grey)}
+.line{margin:7px 0;padding:10px 15px;display:grid;grid-template-columns:235px minmax(0,1fr);gap:8px}
+.line small{display:block;overflow-wrap:anywhere}.line button{font-size:12px;margin-top:5px;padding:2px 8px;min-height:26px}
+.line code{display:block;white-space:pre-wrap}.empty{padding:48px 0}
+footer{margin-top:22px;border-top:1px solid var(--line);padding-top:13px}
+[hidden]{display:none!important}
+@media(max-width:780px){.twocol,.line{grid-template-columns:1fr}.twocol section+section{border:0;border-top:1px solid var(--line)}.opts select,.opts input[type=search]{max-width:100%;width:100%}.tools a.action{padding:6px 8px}.top{padding-top:15px}nav{gap:20px}nav button{font-size:14px}.focus>div+div{grid-row:1}.cut{margin:9px 3px}.legend{margin-top:10px}.reason{padding:0 13px 10px}.line small.path{margin-top:7px}.intro h2{font-size:18px}section pre,.line code{font-size:12.5px}}
+@media print{nav,.tools,button,.opts,footer,.result{display:none}main{padding:0}article,.line{break-inside:avoid}body{background:white}mark{print-color-adjust:exact}}
+</style>
+<header><div>
+<div class="top"><div><h1>闭测地线与均匀分布</h1><p class="meta">全文符号审阅　·　8296035 → ff02169</p></div>
+<div class="tools"><a class="action" href="#" data-pdf="old">原稿 PDF</a><a class="action primary" href="#" data-pdf="new">定稿 PDF</a><a class="action" href="#" data-pdf="rep">验收报告</a></div></div>
+<nav aria-label="切换审阅内容"><button data-mode="read" aria-pressed="true">接触形式</button><button data-mode="diff" aria-pressed="false">逐段对照</button><button data-mode="sig" aria-pressed="false">符号索引</button></nav>
+</div></header>
+<main>
+<div id="read">
+<div class="intro"><div><h2>§4.2.1　Poincaré 返回映射与乘子</h2><p>固定 z = (x, v)，从度量对偶和投影微分的对偶构造接触形式。定稿把变时求导、保面积和乘子分类排在同一页。</p></div><button data-unit="U012">查看本节 TeX →</button></div>
+<div class="twocol focus">
+<div><div class="sheet"><div class="between"><h3 class="old">原稿</h3><a href="#" data-pdf="old" data-page="17">第 17–18 页 ↗</a></div>
+<a class="cut" href="#" data-pdf="old" data-page="17"><img alt="原稿第 17 页返回映射和链式法则" src="data:image/png;base64,@@before1@@"></a>
+<a class="cut" href="#" data-pdf="old" data-page="18"><img alt="原稿第 18 页乘子定义" src="data:image/png;base64,@@before2@@"></a></div>
+<aside class="legend"><h3>复读时可沿这三步检查</h3><p><strong>01　基点</strong>先把 v 降指标到 x 处，再从 x 处的余切空间映至 z 处。上排是线性映射，下排标出给定向量的像。</p><p><strong>02　时间</strong>固定时间的空间导数与返回时间变化产生的流向分量分开。接触形式在 Reeb 场上的值为 1，变时项取正号。</p><p><strong>03　截面</strong>面积恒等式的定义域为 U。在不动点 p 处，导数作用在同一切平面上，故行列式为 1。</p></aside></div>
+<div class="sheet"><div class="between"><h3 class="new">定稿</h3><a href="#" data-pdf="new" data-page="18">第 18 页 ↗</a></div>
+<a class="cut" href="#" data-pdf="new" data-page="18"><img alt="定稿第 18 页，度量对偶、接触形式、变时链式法则和行列式计算" src="data:image/png;base64,@@contact@@"></a></div>
+</div></div>
+<div id="diff" hidden>
+<div class="intro"><div><h2>正文与图源</h2><p>按段并排查看 TeX。橙色为原稿中的差异，绿色为定稿中的差异。合并显示拆分前后的相邻段落。</p></div></div>
+<div class="opts"><select id="unit" aria-label="单元"></select><input type="search" id="textkey" aria-label="检索段落" placeholder="检索词句、TeX、标签或文件名"><label><input type="checkbox" id="edits" checked>只看变动</label><label><input type="checkbox" id="color" checked>标出差异</label><button id="clear">重置</button></div>
+<div id="note"></div><div class="result" id="count" role="status"></div><div id="blocks"></div></div>
+<div id="sig" hidden>
+<div class="intro"><div><h2>从符号查到实际用法</h2><p>按源码中的出现位置列出上下标、微分、线性化和度量对偶。每个条目保留所属文件与行列号，同一行可含多个条目。</p></div></div>
+<div class="opts"><select id="ver" aria-label="版本"><option>定稿</option><option>基线</option></select>
+<select id="category" aria-label="对象类别"><option value="push">测度前推</option><option value="star">下标星号</option><option value="dual">上标星号</option><option value="dynamic">动力系统线性化</option><option value="other">一般微分与切映射</option><option value="flat">度量对偶</option><option value="all">全部已登记记号</option></select>
+<input type="search" id="symkey" aria-label="检索符号" placeholder="检索用法、文件名、行号或符号"><button id="clear2">重置</button></div><div id="scount" class="result" role="status"></div><div id="symbols"></div></div>
+<footer>离线文件内含两版论文和验收报告。页码链接由本机 PDF 阅读器处理。<a href="#top" id="toplink">返回顶部 ↑</a></footer>
+</main>
+<script>
+const rows=@@DATA@@,syms=@@SYMBOLS@@,units=@@UNITS@@,pdfs=@@PDFS@@;
+
+const $=id=>document.getElementById(id), el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
+const blobs={};
+function pdf(a,which,page){
+ if(!blobs[which]){const data=Uint8Array.from(atob(pdfs[which]),c=>c.charCodeAt(0));blobs[which]=URL.createObjectURL(new Blob([data],{type:'application/pdf'}))}
+ a.href=blobs[which]+(page?'#page='+page:'');a.target='_blank';a.rel='noopener noreferrer';return a;
+}
+document.querySelectorAll('[data-pdf]').forEach(a=>pdf(a,a.dataset.pdf,a.dataset.page));
+let active='read';
+function openMode(to){
+ active=to;
+ for(const name of ['read','diff','sig'])$(name).hidden=name!==to;
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===to?'true':'false'));
+ if(to==='diff')drawDiff();else if(to==='sig')drawSig();window.scrollTo(0,0)
+}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>openMode(b.dataset.mode)));
+$('toplink').onclick=e=>{e.preventDefault();window.scrollTo(0,0)};
+$('unit').append(new Option('全部 25 个单元',''));
+for(const u of Object.values(units))$('unit').append(new Option(u.id+'  '+u.title,u.id));
+const parsed=document.createElement('div');
+const plaintext=markup=>{parsed.innerHTML=markup;return parsed.textContent};
+for(const row of rows)row.search=[row.what,row.reason,row.id,row.file,row.unit,units[row.unit].title,units[row.unit].anchor,row.old,row.new,...row.src.map(plaintext)].join(' ').toLowerCase();
+function goUnit(id,highlight=null){
+ $('unit').value=id;$('textkey').value='';$('edits').checked=!highlight;openMode('diff');
+ if(highlight){const node=document.getElementById('row-'+highlight.id);if(node){node.scrollIntoView({block:'start'});node.focus({preventScroll:true})}}
+}
+document.querySelectorAll('[data-unit]').forEach(b=>b.onclick=()=>goUnit(b.dataset.unit));
+function drawDiff(){
+ const id=$('unit').value,u=units[id],needle=$('textkey').value.trim().toLowerCase();
+ $('blocks').replaceChildren();$('note').replaceChildren();
+ $('blocks').className=$('color').checked?'':'flat';
+ if(u){
+  const panel=el('div',undefined,'unitnote'),top=el('div',undefined,'between'),group=el('div',undefined,'tools');
+  top.append(el('h3',u.title),group);
+  group.append(pdf(el('a','原稿 '+u.baseline_pages+' 页 ↗'),'old',u.baseline_pages.split('–')[0]),pdf(el('a','定稿 '+u.final_pages+' 页 ↗'),'new',u.final_pages.split('–')[0]));
+  panel.append(top,el('p',u.math));$('note').append(panel)
+ }
+ const shown=rows.filter(row=>(!id||row.unit===id)&&(!$('edits').checked||row.changed)&&row.search.includes(needle));
+ $('count').textContent=shown.length+' 组对照　·　'+shown.filter(q=>q.id.startsWith('A')).length+' 份图源';
+ if(!shown.length)$('blocks').append(el('p',u&&u.status==='unchanged-checked'&&$('edits').checked?'本单元逐字保留。取消“只看变动”可展开全文。':'没有匹配的段落。可缩短关键词或重置筛选。','empty'));
+ const frag=document.createDocumentFragment();
+ for(const q of shown){
+  const entry=el('article');entry.id='row-'+q.id;entry.tabIndex=-1;
+  const header=el('div',undefined,'between'),head=el('h3',q.unit+'　'+q.what),source=el('small',q.file,'path');
+  header.append(head,source);entry.append(header);
+  if(q.reason)entry.append(el('p',q.reason,'reason'));
+  const code=el('div',undefined,'twocol');
+  for(let i=0;i<2;i++){
+   const pane=el('section'),l=i?q.new:q.old,tag=i?'定稿':'原稿';
+   pane.append(el('h3',tag+(l?'　行 '+l:'　未单列'),i?'new':'old'));
+   const p=el('pre');p.innerHTML=q.src[i]||'—';pane.append(p);code.append(pane)
+  }
+  entry.append(code);frag.append(entry)
+ }
+ $('blocks').append(frag)
+}
+function sigtype(q){
+ if(q.meaning.startsWith('测度前推'))return 'push';
+ if(q.tex==='^*')return 'dual';
+ if(q.meaning.includes('线性化'))return 'dynamic';
+ if(q.meaning==='度量对偶')return 'flat';
+ return 'other'
+}
+function drawSig(){
+ const category=$('category').value,version=$('ver').value,query=$('symkey').value.trim().toLowerCase();
+ const matches=syms.filter(q=>q.version===version&&(category==='all'||(category==='star'?q.tex==='_*':(category!=='other'||q.tex!=='_*')&&sigtype(q)===category))&&[q.tex,q.owner,q.source,q.line,q.context,q.meaning].join(' ').toLowerCase().includes(query));
+ const list=$('symbols');list.replaceChildren();
+ $('scount').textContent=version+'　·　'+matches.length+' 处';
+ if(!matches.length)list.append(el('p','这一版没有符合条件的符号。','empty'));
+ for(const q of matches){
+  const row=el('div',undefined,'line'),label=el('div'),body=el('div'),who=el('button',q.owner+' · 第 '+q.line+' 行，第 '+q.column+' 列 →');
+  const hit=rows.find(o=>{if(o.file!==q.source)return false;const loc=(version==='基线'?o.old:o.new).split('–').map(Number);return Number(q.line)>=loc[0]&&Number(q.line)<=loc[loc.length-1]});
+  if(hit)who.onclick=()=>goUnit(q.unit,hit);else who.disabled=true;
+  label.append(el('strong',q.meaning,version==='基线'?'old':'new'),who);
+  const line=el('code'),loc=Number(q.column)-1;
+  line.append(document.createTextNode(q.context.slice(0,loc)),el('mark',q.tex),document.createTextNode(q.context.slice(loc+q.tex.length)));
+  body.append(el('small',q.source,'path'),line);row.append(label,body);list.append(row)
+ }
+}
+$('clear').onclick=()=>{$('unit').value='';$('textkey').value='';$('edits').checked=true;$('color').checked=true;drawDiff()};
+$('clear2').onclick=()=>{$('ver').value='定稿';$('category').value='push';$('symkey').value='';drawSig()};
+for(const key of ['unit','textkey','edits','color'])$(key).oninput=drawDiff;
+for(const key of ['ver','category','symkey'])$(key).oninput=drawSig;
+</script></html>

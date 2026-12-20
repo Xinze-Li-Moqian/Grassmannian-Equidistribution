@@ -1,0 +1,65 @@
+\begingroup
+\definecolor{B}{HTML}{265A86}
+\definecolor{R}{HTML}{AA433B}
+\definecolor{G}{HTML}{246B63}
+\definecolor{Sky}{HTML}{86C2EA}
+\definecolor{Mint}{HTML}{8BBEAE}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line cap=round,
+ line join=round,inner sep=1bp,
+ dot/.style={fill=black,draw=white,line width=.42bp,circle,minimum size=3.6bp,inner sep=0pt},
+ halo/.style={fill=white,fill opacity=.88,text opacity=1,inner sep=.6bp},
+ gridline/.style={line width=.27bp,opacity=.5},
+ edge/.style={line width=.6bp},
+ thinarr/.style={line width=.58bp,-latex},
+ arr/.style={line width=1.03bp,-latex},
+ orbit/.style={line width=1.15bp},
+ lab/.style={anchor=base}]
+\path[use as bounding box] (0,-5) rectangle (445,142);
+
+% Two coordinate patches and the marked tangent vectors.
+\foreach \y/\col/\clr/\met/\pos in {111/B/Sky/{g_j}/0,40/G/Mint/{h_j}/1}{
+ \begin{scope}[shift={(109,\y)}]
+ \def\bdry{(-98,-20) .. controls (-31,-3) and (15,-37) .. (77,-20)
+ --(98,20) .. controls (36,3) and (-10,37) .. (-77,20) --cycle}
+ \shade[top color=\clr!15,bottom color=\clr!62,draw=\col,edge] \bdry;
+ \foreach \f in {.2,.4,.6,.8}
+  \draw[gridline,\col,shift={({21*\f},{40*\f})}]
+   (-98,-20) .. controls (-31,-3) and (15,-37) .. (77,-20);
+ \foreach \u in {.1,.2,...,.9}
+   \draw[gridline,\col] ({-98+201*\u-63*\u*\u+37*\u^3},{-20+51*\u-153*\u*\u+102*\u^3})--++(21,40);
+ \node[left,\col] at (-85,21) {$\met$};
+ \ifnum\pos=0
+  \draw[B,orbit] (-89,-6) .. controls (-53,-15) and (-45,-14) .. (-17,-3)
+    .. controls (11,8) and (47,15) .. (92,12);
+  \draw[black,arr,line width=1.32bp] (-17,-3)--(18,10.75) node[above left=1.6bp,halo] {$v$};
+  \node[dot] at (-17,-3) {};
+  \node[halo] at (-22,5) {$x$};
+ \else
+  \draw[G,orbit] (-91,-8) .. controls (-56,-12) and (-30,-4) .. (9,3)
+    .. controls (48,10) and (70,1) .. (89,4);
+  \draw[black,arr,line width=1.32bp] (9,3)--(48,10) node[above right=1bp,halo] {$v_j$};
+  \node[dot] at (9,3) {};
+  \node[halo] at (10,-6) {$x_j$};
+ \fi
+ \end{scope}}
+ \draw[thinarr,densely dashed,shorten <=3bp,shorten >=3bp] (92,108)--(118,43)
+ node[pos=.5,left=4bp,halo] {$F_j$};
+ \draw[thinarr,R,densely dashed,shorten <=2bp,shorten >=3bp] (127,121.75)--(157,50)
+ node[pos=.6,right=5bp,halo] {$D_xF_j$};
+ \node[lab] at (109,0) {(a) Prescribing the initial vector};
+\begin{scope}[shift={(336,0)}]
+ \node[B] (A) at (-60,115) {$S^{g_j}M$};
+ \node[B] (C) at (60,115) {$S^{g_j}M$};
+ \node[G] (D) at (-60,57) {$S^{h_j}M$};
+ \node[G] (E) at (60,57) {$S^{h_j}M$};
+ \begin{scope}[shorten <=3bp,shorten >=3bp]
+ \draw[thinarr,B] (A)--node[above=2bp] {$\geoflow{g_j}{T_j}$} (C);
+ \draw[thinarr,G] (D)--node[above=2bp] {$\geoflow{h_j}{T_j}$} (E);
+ \draw[thinarr] (A)--node[left=3bp] {$TF_j$} (D);
+ \draw[thinarr] (C)--node[right=3bp] {$TF_j$} (E);
+ \end{scope}
+ \node at (0,24) {$g_j=F_j^*h_j,\qquad TF_j(z)=z_j$};
+ \node[lab] at (0,0) {(b) Conjugacy of the flows};
+\end{scope}
+\end{tikzpicture}%
+\endgroup

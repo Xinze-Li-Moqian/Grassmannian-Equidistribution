@@ -1,0 +1,439 @@
+% Candidate for sections/04-rigidity/index.tex. Uses the manuscript preamble.
+\section{Generic rigidity of invariant measures}\label{sec:analytic}
+
+\subsection{Strategy of the proof}\label{sec:rigidity-strategy}
+Our aim is to prove that
+\[
+                \mathcal P_g=\{\LiouvilleProb{g}\}
+\]
+for a Baire-generic $g\in\mathcal C$. By Lemma~\ref{lem:closed-graph},
+this will determine all weak limits in \eqref{eq:averages} whenever
+the projections converge to normalized area.
+
+Katok, Knieper and Weiss \cite[Conjecture~3]{KKW} asked whether
+flow invariance and projection to normalized volume determine the
+Liouville probability on a compact negatively curved manifold.
+Han \cite[Theorem~1.1]{Han} proved this for complete oriented
+surfaces of finite area with ergodic geodesic flow. Here we use the
+reversal symmetry in \eqref{eq:orbital} and assume no ergodicity.
+
+One sequence equidistributed on $M$ suffices, by
+Proposition~\ref{prop:support}, to locate periodic vectors in
+every open subset of $\mathcal K_g$. For an arbitrary admissible
+probability we then show that its positive Fourier part is a smooth
+first integral on $\mathcal K_g$, passing to the orientation
+cover if necessary. At a periodic vector a single nondegenerate
+return forces the differential of a first integral to vanish. Thus we seek a dense set
+of such vectors in $\mathcal K_g$. Once we have local constancy,
+the one-sided Fourier expansion propagates it throughout $S^gM$.
+
+To obtain nondegenerate returns generically, we shall perturb
+the metric along one closed geodesic at a time, preserving its
+parametrization while changing its normal Jacobi equation.
+
+\subsection{Periodic vectors in \texorpdfstring{$\mathcal K_g$}{Kg}}
+\label{sec:dynamics}
+Write $\operatorname{Per}(g)$ for the set of $p\in S^gM$ with
+$\geoflow{g}{T}p=p$ for some $T>0$. The argument of
+Corollary~\ref{cor:negative} applies to each open subset of
+$\mathcal K_g$.
+
+\begin{lemma}\label{lem:periodic-density}
+If a sequence of closed $g$-geodesics is equidistributed on $M$,
+then $\mathcal K_g\subseteq\overline{\operatorname{Per}(g)}$.
+\end{lemma}
+\begin{proof}
+By compactness, a subsequence of the probabilities $\mu_N$ in
+\eqref{eq:averages} converges weakly to some $\rho$. Invariance
+under the flow and reversal passes to the limit, and
+$\pi_\#\rho=\dd\Ar{g}/\Ar{g}$ by hypothesis. Hence $\rho\in\mathcal P_g$.
+Both lifts in \eqref{eq:orbital} consist of periodic vectors, so
+every $\mu_N$ is carried by the closed set
+$\overline{\operatorname{Per}(g)}$. The same holds for $\rho$.
+Proposition~\ref{prop:support} now gives
+\[
+ \mathcal K_g\subseteq\supp\rho\subseteq
+                  \overline{\operatorname{Per}(g)}.\qedhere
+\]
+\end{proof}
+
+\subsection{Smoothness of the positive Fourier part}\label{sec:smooth-positive}
+Throughout this subsection suppose that $M$ is oriented. Take any $\mu\in\mathcal P_g$.
+We no longer need the sequence used in Lemma~\ref{lem:periodic-density}.
+With $F$ as in \eqref{eq:positive-modes} for $f=\mu$, put
+\begin{equation}\label{eq:strict-positive}
+ u=\frac{F-1}{2}=\sum_{k\ge1}\mu_k,\qquad
+ Xu=0,\qquad u_0=u_1=0,\qquad \mu=1+2\Real u .
+\end{equation}
+The identities follow from Lemma~\ref{lem:positive-modes}.
+Here $1$ represents $\LiouvilleProb{g}$, so a constant $u$ would
+have to vanish by its zeroth mode.
+
+To differentiate $u$ on a section we first need a smooth
+representative. The following lemma is a special case of
+Bohr, Lefeuvre and Paternain \cite[Corollary~4.2]{BLP}, since
+$Xu=0$ and $u_0,u_1$ are smooth. We give a direct proof using
+the three times of Section~\ref{sec:jacobi}.
+
+\begin{lemma}\label{lem:smooth-positive}
+The distribution $u$ in \eqref{eq:strict-positive} is smooth on
+$\mathcal K_g$, and its smooth representative there is invariant
+under $\geoflow{g}{t}$ for every $t\in\R$.
+\end{lemma}
+\begin{proof}
+Fix $z\in\mathcal K_g$. In a smooth flow box $(r,x)$ about $z$,
+with $x$ in a disk in $\R^2$, invariance gives
+\[
+ X=\partial_r,\qquad
+ \dd\LiouvilleProb{g}=b(x)\,\dd r\,\dd x,\qquad u=h(x),
+\]
+where $b$ is smooth and positive and $h$ is a distribution.
+Indeed, a compactly supported test whose integral in $r$ vanishes
+for every $x$ is the $r$-derivative of a compactly supported test.
+
+Let $E=\{s,t_-,t_+\}$ be as in Lemma~\ref{lem:three-times}.
+Write $(r_t,x_t)=(r,x)\circ\geoflow{g}{-t}$ near
+$z_t=\geoflow{g}{t}z$. For every unit covector $\omega$ in
+$(\R^2)^*$, the covector $(\dd x_z)^*\omega$ is nonzero and
+annihilates $X(z)$. By Lemmas~\ref{lem:jacobi-transport}
+and~\ref{lem:three-times},
+\[
+ \min_{t\in E}\langle\omega,\partial_\theta x_t(z_t)\rangle
+ =\min_{t\in E}\langle(\dd x_z)^*\omega,Y_t(z)\rangle<0.
+\]
+By compactness of the unit circle this minimum is at most $-2c$
+for some $c>0$ independent of $\omega$. Shrink the box so that
+each of its three images lies in a positively oriented angular chart
+$(y,\theta)$
+where $\partial_\theta x_t$ differs from its value at $z_t$
+by at most $c$.
+
+Choose a smooth cutoff $\alpha(r)\chi(x)$ supported in this box
+with $\int\alpha=1$ and $\chi=1$ near $x(z)$. Given $|\xi|\ge1$,
+choose a minimizing $t$ for $\omega=\xi/|\xi|$. Transporting the
+test $\alpha\chi e^{-i\langle\xi,x\rangle}$ by the flow gives
+\[
+ \widehat{\chi b h}(\xi)=
+ \sum_{k\ge1}\int a_k(y)\alpha(r_t)\chi(x_t)
+     e^{i(k\theta-\langle\xi,x_t\rangle)}\,\dd\LiouvilleProb{g}(y,\theta),
+\]
+where $\mu_k=a_k(y)e^{ik\theta}$ and $|a_k|\le1$ almost
+everywhere by \eqref{eq:disintegration}. Only angular derivatives
+are available for the integration by parts. Our choice of $t$ gives
+\[
+ \partial_\theta(k\theta-\langle\xi,x_t\rangle)
+                 \ge k+c|\xi| \qquad(k\ge1).
+\]
+After division by $k+|\xi|$, all angular derivatives of positive
+order of the phase are uniformly bounded on the support, and its
+first angular derivative is bounded away from zero. Integrating
+by parts $N$ times in $\theta$ therefore gives, for $N\ge2$,
+\[
+ |\widehat{\chi b h}(\xi)|
+ \le C_N\sum_{k\ge1}(k+|\xi|)^{-N}
+ \le C'_N(1+|\xi|)^{1-N}.
+\]
+Thus $\chi b h$ is smooth by Fourier inversion. This proves
+smoothness near $z$. Since $\mathcal K_g$ is open and flow invariant,
+the distributional identity $Xu=0$ there holds pointwise, and
+integration along the flow proves the last assertion.
+\end{proof}
+
+\subsection{Nondegenerate returns and local constancy}\label{sec:return-maps}
+Let $p\in S^gM$ and $T>0$ satisfy $\geoflow{g}{T}p=p$. Take a disk
+$\Sigma$ through $p$ transverse to $X$. For $z$ near $p$ in $\Sigma$,
+the implicit function theorem gives a unique smooth hitting time
+$\tau(z)$ near $T$ with $\tau(p)=T$ and
+\[
+ \Phi\colon U\subseteq\Sigma\longrightarrow\Sigma,\qquad
+ \Phi(z)=\geoflow{g}{\tau(z)}z .
+\]
+Here $T$ need not be the least period. The derivative $D_p\Phi$
+represents the map induced by $D_p\geoflow{g}{T}$ on
+$T_p(S^gM)/\R X(p)$, since the term arising from $\dd\tau_p$ is in
+the flow direction. In particular its spectrum is independent
+of the choice of disk (Figure~\ref{fig:marked-returns}(a)).
+
+\begin{definition}\label{def:nondegenerate-mark}
+The return $(p,T)$ is \emph{nondegenerate} if
+$\Det(D_p\Phi-I)\ne0$. Write $\mathcal D_g$ for the set of vectors
+admitting at least one nondegenerate positive return.
+\end{definition}
+
+The condition we need is first order. For example, the linear map
+$(x,y)\mapsto(x/2,2y)$ preserves $xy$, but the differential of this
+invariant vanishes at the fixed point. Density allows us to use this
+conclusion at every point of an open set.
+
+\begin{lemma}\label{lem:critical-returns}
+Let $W\subset S^gM$ be open with $W\subseteq\overline{\mathcal D_g}$.
+Suppose $h\in C^1(W;\C)$ satisfies
+$h(\geoflow{g}{t}z)=h(z)$ whenever both endpoints lie in $W$.
+Then $\dd h=0$ on $W$.
+\end{lemma}
+\begin{proof}
+For $p\in W\cap\mathcal D_g$ choose a nondegenerate return.
+Shrink $U$ so that $U,\Phi(U)\subseteq W\cap\Sigma$. Writing
+$f=h|_{W\cap\Sigma}$, we have $f\circ\Phi=f$ on $U$, hence
+\begin{equation}\label{eq:return-differential}
+             \dd f_p\circ(D_p\Phi-I)=0 .
+\end{equation}
+As $D_p\Phi-I$ is invertible, $\dd f_p=0$. Also
+$\dd h_p(X(p))=0$ by invariance for small times. Since
+$T_p(S^gM)=T_p\Sigma\oplus\R X(p)$, we obtain $\dd h_p=0$.
+The differential is continuous and $W\cap\mathcal D_g$ is dense in
+$W$, which proves the assertion.
+\end{proof}
+
+\begin{remark}\label{rem:critical-section}
+Under the hypotheses of Lemma~\ref{lem:critical-returns}, take a
+transverse disk in a flow box contained in $W$. Projection along
+the flow takes nearby vectors of $\mathcal D_g$ to a dense subset
+of the disk (Figure~\ref{fig:marked-returns}(b)), since a shift along
+a periodic orbit conjugates the transverse derivatives. The periods of these
+vectors may vary. In particular, the argument does not require
+a single return map to have a dense set of fixed points.
+\end{remark}
+
+\begin{figure}[!htb]
+\centering
+\begingroup
+\definecolor{SectionGreen}{HTML}{176D66}
+\definecolor{MarkBlue}{HTML}{185DA3}
+\begin{tikzpicture}[x=1pt,y=1pt,font=\small,line cap=round,
+  line join=round,inner sep=1.6pt,
+  point/.style={circle,fill,inner sep=0pt,minimum size=3.5pt},
+  panel/.style={font=\footnotesize,anchor=base}]
+% A nondegenerate marked return, adapted from the existing section diagram.
+\begin{scope}
+  \filldraw[fill=SectionGreen!8,draw=SectionGreen!60!black,thin]
+    (42,0) -- (92,13) -- (98,71) -- (48,58) -- cycle;
+  \node at (79,58) {$\Sigma$};
+  \draw[line width=.95pt,-latex] (67,40)
+    .. controls (133,40) and (136,94) .. (67,94);
+  \draw[line width=.95pt] (67,94)
+    .. controls (2,94) and (0,40) .. (67,40);
+  \node at (91,80) {$T$};
+  \draw[SectionGreen,line width=.95pt,-latex] (64,13)
+    .. controls (105,13) and (131,36) .. (131,64);
+  \draw[SectionGreen,line width=.95pt,-latex] (131,64)
+    .. controls (131,91) and (101,104) .. (67,104)
+    .. controls (25,104) and (4,86) .. (4,64);
+  \draw[SectionGreen,line width=.95pt] (4,64)
+    .. controls (4,42) and (34,27) .. (66,27);
+  \node[point,label=above:$p$] at (67,40) {};
+  \node[point,SectionGreen] at (64,13) {};
+  \node[SectionGreen,left] at (62,14) {$z$};
+  \node[point,SectionGreen] at (66,27) {};
+  \node[SectionGreen,right] at (68,27) {$\Phi(z)$};
+  \node[panel] at (68,-14) {(a) Return near time $T$};
+\end{scope}
+% The central slice in flow coordinates. The period varies with the mark.
+\begin{scope}[xshift=205pt,yshift=1pt]
+  \foreach \x in {4,129}{
+    \draw[black!34,thin] (\x,1) -- ++(42,22) -- ++(0,76) -- ++(-42,-22) -- cycle;
+  }
+  \foreach \x/\y in {4/1,46/23,46/99,4/77}
+    \draw[black!34,thin] (\x,\y) -- ++(125,0);
+  \filldraw[fill=SectionGreen!8,draw=SectionGreen!75!black,thin]
+    (66,1) -- ++(42,22) -- ++(0,76) -- ++(-42,-22) -- cycle;
+  \node[SectionGreen!70!black] at (96,80) {$\Sigma$};
+  \draw[black!65,-latex] (28,51) -- (153,51);
+  \node[point,label=above left:$q$] at (90,51) {};
+  \foreach \x/\y in {73/23,99/37,74/64,83/71,95/57,86/44,91/30,99/66}
+    \node[point,MarkBlue] at (\x,\y) {};
+  \draw[MarkBlue,thin] (20,36) -- (145,36);
+  \draw[MarkBlue,line width=1pt,-latex] (34,36) -- (77,36);
+  \node[point,MarkBlue,label={[MarkBlue]above:$z_j$}] at (34,36) {};
+  \node[point,MarkBlue,label={[MarkBlue]below right:$p_j$}] at (79,36) {};
+  \draw[black!70,-latex] (113,71) -- ++(23,0) node[right] {$X$};
+  \node[panel] at (88,-15) {(b) Projection along the flow};
+\end{scope}
+\end{tikzpicture}
+\endgroup
+\caption{(a) The return fixes $p$ and takes $z$ to $\Phi(z)$ at time
+$\tau(z)$. (b) A periodic vector $z_j$ near an arbitrary $q\in\Sigma$
+projects to $p_j$ with the same marked period. Blue points indicate
+nondegenerate returns, possibly at different times.}
+\label{fig:marked-returns}
+\end{figure}
+
+\subsection{Propagation by one-sided Fourier modes}\label{sec:propagation}
+A connected open subset of $\mathcal K_g$ on which $\dd u=0$
+gives a single constant germ. Away from $\mathcal K_g$ we must
+still work with distributions.
+
+\begin{lemma}\label{lem:one-sided-continuation}
+Suppose $M$ is oriented and $w\in\mathcal D'(S^gM;\C)$ is flow
+invariant with $w_k=0$ for $k<0$. If $w$ vanishes on a nonempty
+open subset, then $w=0$.
+\end{lemma}
+\begin{proof}
+The open set $W=S^gM\setminus\supp w$ is nonempty and flow
+invariant. Write $R_t^V=\exp(tV)$ for fiber rotation.
+For $\psi\in C_c^\infty(W;\C)$ consider
+\[
+ h(t)=\langle w,\psi\circ R_{-t}^V\rangle
+     =\sum_{k\ge0}a_ke^{ikt},\qquad a_k=\langle w,\psi_{-k}\rangle.
+\]
+The series converges absolutely by
+Lemma~\ref{lem:fourier}\ref{item:fourier-decay}. For small $|t|$
+the rotated support stays in $W$, so $h$ vanishes on an open arc.
+Choose translates $h(t+t_j)$, $1\le j\le N$, whose zero arcs
+cover the circle. Their product is identically zero. If $a_n$ were
+the first nonzero coefficient of $h$, the coefficient of $e^{iNnt}$
+in the product would be
+\[
+                 a_n^N e^{in(t_1+\cdots+t_N)}\ne0,
+\]
+since only the lowest mode of each factor can contribute.
+This includes $n=0$, as needed for $w=u-c$. Thus $h\equiv0$.
+For two-sided series a smooth bump on a proper arc gives a counterexample.
+
+The rotated tests exhaust $C_c^\infty(R_t^V W;\C)$ for each $t$,
+so $W$ is rotation invariant. Any two base points are joined by
+a geodesic. A rotation, a flow map and a rotation thus connect
+any two unit vectors, giving $W=S^gM$.
+\end{proof}
+
+\filbreak
+\begin{proposition}[Fixed metric criterion]\label{prop:fixed-smooth}
+Suppose some nonempty open subset of $\mathcal K_g$ is contained
+in $\overline{\mathcal D_g}$. Then
+$\mathcal P_g=\{\LiouvilleProb{g}\}$.
+\end{proposition}
+\begin{proof}
+Let $W$ be such a subset and $\mu\in\mathcal P_g$. If $M$ is oriented,
+Lemmas~\ref{lem:smooth-positive} and~\ref{lem:critical-returns} give
+$\dd u=0$ on $W$. Thus $u=c$ in some ball in $W$.
+Lemma~\ref{lem:one-sided-continuation} applied to $u-c$ gives
+$u=c$ everywhere. By \eqref{eq:strict-positive}, $c=0$ and
+$\mu=\LiouvilleProb{g}$.
+
+If $M$ is nonorientable, lift $\mu$ with equal weights to the
+connected orientation cover by Lemma~\ref{lem:orientation-lift}.
+The positive Fourier part $\widehat u$ of the lift is smooth and invariant on
+$\mathcal K_{\widehat g}=\Pi^{-1}(\mathcal K_g)$ by Lemma~\ref{lem:smooth-positive},
+since local isometries preserve Jacobi fields.
+
+If a return exchanges the sheets, the lift closes after two
+circuits. Its transverse derivative is conjugate to the square of
+the original one, so a multiplier $-1$ would give $1$.
+We therefore apply Lemma~\ref{lem:critical-returns} downstairs.
+On a small evenly covered ball $B\subset W$, let $h_1,h_2$ be the
+two local branches of $\widehat u$. If the branches differ at some
+point, shrink $B$ about that point so that $h_1(B)$ and $h_2(B)$
+are disjoint. Otherwise they agree throughout $B$.
+For $z,\geoflow{g}{t}z\in B$, invariance upstairs gives
+\[
+ h_1(z)\in\{h_1(\geoflow{g}{t}z),h_2(\geoflow{g}{t}z)\}.
+\]
+Thus $h_1(z)=h_1(\geoflow{g}{t}z)$ in either case.
+Lemma~\ref{lem:critical-returns} gives a constant germ upstairs.
+As before, $\widehat\mu=\LiouvilleProb{\widehat g}$, and we push forward by $\Pi$.
+\end{proof}
+
+\subsection{Genericity and proof of Theorem~\ref{thm:rigidity}}
+\label{sec:generic-rigidity}
+We seek nondegenerate returns near each periodic vector of a fixed
+metric. We first vary the metric.
+
+\begin{lemma}\label{lem:preserve-period}
+If $p\in S^gM$ and $\geoflow{g}{T}p=p$ for $T>0$, there are
+smooth metrics arbitrarily close to $g$ in $C^\infty$ for which
+$\gamma_p$ remains a unit-speed geodesic and $(p,T)$ is
+nondegenerate.
+\end{lemma}
+\begin{proof}
+Choose a smooth real function $a$ on $M$ vanishing on the trace
+of $\gamma_p$, with $\dd a\ne0$ somewhere on it. Indeed, cover
+the trace by finitely many embedded compact arcs of the immersion.
+One arc has nonempty relative interior in the trace. Near an interior
+point of that arc in this relative open set, the entire trace lies in
+a single coordinate line. Multiply a defining function for the line
+by a cutoff supported in the chart and equal to one near the point.
+
+For $g_s=e^{2s a^2}g$, the metric and its first derivatives agree
+with those of $g$ on the trace. Thus the parametrized geodesic is
+unchanged. The conformal curvature formula gives
+\[
+ K_{g_s}(\gamma_p(t))=K_g(\gamma_p(t))-s\,b(t),\qquad
+ b(t)=2|\dd a_{\gamma_p(t)}|_g^2 .
+\]
+In particular $b\ge0$ and $b>0$ on an interval.
+
+Degeneracy gives a nonzero fixed vector modulo the flow direction.
+The quotient records normal Jacobi data, since the tangential component
+of a unit-speed variation field is constant and accounts for the flow direction.
+A parallel unit normal $N$ satisfies $N(T)=\sigma N(0)$ with
+$\sigma=\pm1$. For a fixed vector in the quotient, the scalar
+Jacobi data at $T$ are therefore $\sigma$ times the initial data.
+Since the coefficients are $T$-periodic, even on a one-sided
+geodesic we obtain a nonzero solution
+\[
+ j_s''+(K_g\circ\gamma_p-sb)j_s=0,\qquad
+ (j_s,j_s')(2T)=(j_s,j_s')(0).
+\]
+For each exceptional $s$ choose one such solution. Subtracting
+the equations for $s\ne r$ after cross multiplication and
+integrating over $[0,2T]$ gives
+\[
+ (s-r)\int_0^{2T} b\,j_s j_r\,\dd t
+     =[j_s'j_r-j_s j_r']_0^{2T}=0 .
+\]
+The functions $\sqrt b\,j_s$ are nonzero by uniqueness for the
+Jacobi equation. They are pairwise orthogonal in the separable
+space $L^2([0,2T])$, so only countably many parameters are
+exceptional. Taking $s$ arbitrarily close to zero proves the lemma.
+\end{proof}
+
+\filbreak
+\begin{lemma}\label{lem:generic-returns}
+For a Baire-generic $g\in\Met^\infty(M)$,
+$\operatorname{Per}(g)\subseteq\overline{\mathcal D_g}$.
+\end{lemma}
+\begin{proof}
+Use the radial map $\rho_g\colon S^{g_*}M\to S^gM$ of
+Section~\ref{sec:preliminaries}. For each member $B$ of a countable
+basis of $S^{g_*}M$ let
+\[
+   \mathcal U_B=\{g\in\Met^\infty(M):\rho_g^{-1}(\mathcal D_g)\cap B\ne\varnothing\}.
+\]
+This set is open. Indeed, on a fixed transverse disk the return
+near a given positive period depends continuously in $C^1$ on
+the metric in $C^2$, by continuous dependence for the geodesic
+equation and transversality. At a nondegenerate return the derivative
+of $\Phi-\mathrm{id}$ is invertible, so a nearby fixed point persists
+in $B$ and remains nondegenerate.
+
+On the residual complement of the union of the boundaries
+$\partial\mathcal U_B$, fix $g$ and $p\in\operatorname{Per}(g)$.
+For each $B$ containing $\rho_g^{-1}(p)$, Lemma~\ref{lem:preserve-period}
+gives $g\in\overline{\mathcal U_B}$, since the perturbation preserves
+the metric along the geodesic and hence the reference vector.
+Thus $g\in\mathcal U_B$.
+This proves the inclusion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:rigidity}]
+Intersect the residual set of Lemma~\ref{lem:generic-returns}
+with the residual set of Li and Staffa \cite[Theorem~1.1]{LiStaffa}
+on which a sequence equidistributed on $M$ exists. Their convergence
+for smooth tests extends to continuous tests by uniform approximation,
+since the measures are probabilities. By Lemma~\ref{lem:conjugate-open},
+$\mathcal C$ is open, so the intersection restricts to a residual
+subset of $\mathcal C$. For every such $g$,
+Lemma~\ref{lem:periodic-density} gives
+\[
+ \varnothing\ne\mathcal K_g\subseteq
+ \overline{\operatorname{Per}(g)}\subseteq\overline{\mathcal D_g}.
+\]
+The set $\mathcal K_g$ is open, so Proposition~\ref{prop:fixed-smooth}
+gives $\mathcal P_g=\{\LiouvilleProb{g}\}$.
+
+Now take any sequence equidistributed on $M$. By
+Lemma~\ref{lem:closed-graph} every subsequential weak limit of
+\eqref{eq:averages} belongs to $\mathcal P_g$. Compactness of
+$\Prob(S^gM)$ therefore gives $\mu_N\rightharpoonup\LiouvilleProb{g}$,
+as asserted.
+\end{proof}

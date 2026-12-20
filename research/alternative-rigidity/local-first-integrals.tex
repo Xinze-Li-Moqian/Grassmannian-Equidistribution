@@ -1,0 +1,884 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\ifdefined\pdfglyphtounicode
+  \InputIfFileExists{glyphtounicode-cmr.tex}{}{}
+\fi
+\usepackage[letterpaper,hmargin=1.13in,vmargin=0.91in,headheight=14pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks,bookmarksnumbered]{hyperref}
+\definecolor{ReferenceBlue}{HTML}{0060FF}
+\hypersetup{allcolors=black,linkcolor=ReferenceBlue,citecolor=ReferenceBlue,
+  pdftitle={Local first integrals and simultaneous geodesic returns}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\setcounter{secnumdepth}{3}
+\makeatletter
+\def\subsection{\@startsection{subsection}{2}%
+  \z@{.5\linespacing\@plus.2\linespacing}{.15\linespacing}%
+  {\normalfont\bfseries}}
+\makeatother
+
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\T}{\mathbb T}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Ar}[1]{\mathrm A_{#1}}
+\newcommand{\LiouvilleProb}[1]{\bar\mu_{#1}}
+\newcommand{\geoflow}[2]{\varphi^{#1}_{#2}}
+\DeclareMathOperator{\Met}{\mathbf{Met}}
+\newcommand{\Det}{\det}
+\newcommand{\Ker}{\ker}
+
+\title[Local first integrals and geodesic returns]{Local first integrals and simultaneous geodesic returns}
+
+\begin{document}
+\begin{abstract}
+For a generic smooth metric on a closed surface, a smooth first integral
+of the geodesic flow is locally constant on the set of vectors whose
+geodesics have conjugate points. The function may be defined on an
+arbitrary open subset of this set, provided its values agree whenever
+a geodesic orbit meets the subset twice. A regular point would give
+a family of invariant tori with common frequency. Observing two
+trajectories at the same time under conformal perturbations forces the
+averages of every smooth base function over these tori to depend
+affinely on an action coordinate. Conjugate points preclude this dependence.
+As a consequence, for a generic metric with conjugate points,
+the projection of a flow- and reversal-invariant probability
+determines it uniquely. On an oriented surface two low angular
+modes determine every real invariant distribution.
+\end{abstract}
+\maketitle
+
+\section{Local first integrals}\label{sec:integrals}
+
+Let $M$ be a closed connected smooth surface, possibly nonorientable.
+For $g\in\Met^\infty(M)$ write $\pi\colon S^gM\to M$ for the unit
+tangent bundle projection and $\geoflow{g}{t}$ for the geodesic flow.
+Put
+\[
+ \gamma_z(t)=\pi\geoflow{g}{t}z,\qquad
+ \mathcal K_g=\{z\in S^gM:\gamma_z\text{ has a pair of conjugate points}\}.
+\]
+The two points can occur at any two times on the complete geodesic.
+Thus $\mathcal K_g$ is invariant. It is also open, since a nonzero
+scalar normal Jacobi field vanishing at two times has a simple zero
+at the second time. Varying the initial vector and keeping the first
+zero fixed preserves a nearby second zero.
+
+\begin{theorem}\label{thm:local-rigidity}
+There is a residual subset of $\Met^\infty(M)$ such that, for every
+metric $g$ in this subset, every open set $U\subseteq\mathcal K_g$
+and every $h\in C^\infty(U,\C)$ satisfying
+\begin{equation}\label{eq:endpoints}
+        h(\geoflow{g}{t}z)=h(z)
+        \quad\text{whenever }t\in\R,\quad z,\geoflow{g}{t}z\in U,
+\end{equation}
+the function $h$ is locally constant on $U$.
+\end{theorem}
+
+For a flow-invariant $U$, condition~\eqref{eq:endpoints} is
+equivalent to $X_gh=0$, where $X_g$ generates the flow. On an
+arbitrary flow box the latter equation would allow any smooth
+function of the transverse coordinates. Condition~\eqref{eq:endpoints}
+also compares the values at the ends of excursions outside $U$.
+
+At a periodic vector, a nondegenerate return forces $\dd h$ to
+vanish. We first arrange generically that such vectors approximate
+every periodic vector. A regular point of $h$ would then have a
+neighborhood free of periodic vectors. Recurrence and the contact
+form produce a band of tori in this case. To compare the motions on
+different tori we use a second generic property, concerning limits
+of pairs of trajectories observed at a common time.
+
+\subsection{Periodic vectors}
+A positive return $(p,T)$ satisfies $T>0$ and $\geoflow{g}{T}p=p$.
+On a disk $\Sigma$ transverse to the flow at $p$, let $\Phi$
+denote the return near time $T$. Its return time is smooth by
+transversality. We call the return \emph{nondegenerate} if
+$\Det(D_p\Phi-\mathrm{id})\ne0$ and write $\mathcal D_g$ for the
+vectors admitting at least one such return. The derivative on the
+section is conjugate to the map induced by $D_p\geoflow{g}{T}$ on
+$T_p(S^gM)/\R X_g(p)$, since differentiating the return time
+contributes only a flow component.
+
+\begin{lemma}\label{lem:approximation}
+For a residual set of $g\in\Met^\infty(M)$ every periodic vector
+belongs to $\overline{\mathcal D_g}$.
+\end{lemma}
+
+\begin{proof}
+Fix a positive return $(p,T)$ and put $\gamma=\gamma_p$. We first
+change its transverse derivative while keeping the parametrized
+geodesic. Choose $a\in C^\infty(M,\R)$ vanishing on the trace of
+$\gamma$ with $\dd a\ne0$ at some point of the trace. Indeed, finitely
+many compact embedded subarcs of the immersion cover the trace. One
+has nonempty relative interior there. This relative open set contains
+a point away from the two ends of the arc. In a chart about that
+point the whole trace lies in a coordinate line. Multiply a defining
+function of the line by a cutoff supported in the chart and equal to one near the point.
+
+For $g_s=e^{2sa^2}g$ the metric and its first derivatives are unchanged
+on the trace. In particular $\gamma$ remains a unit-speed geodesic.
+The conformal curvature formula along it reads
+\[
+ K_{g_s}\circ\gamma=K_g\circ\gamma-sb,\qquad
+ b(t)=2|\dd a_{\gamma(t)}|_g^2 .
+\]
+Here $b$ is nonnegative and positive on an interval. A degenerate
+return gives a nonzero fixed vector in the quotient by the flow
+direction. The normal component of a Jacobi field and its covariant
+derivative describe this quotient, since the tangential component
+of a unit-speed variation is constant. In a parallel unit normal
+frame the scalar data therefore return at time $T$ with a common
+sign, determined by the normal holonomy. After two traversals there
+is a nonzero solution
+\[
+ j_s''+(K_g\circ\gamma-sb)j_s=0,\qquad
+ (j_s,j_s')(2T)=(j_s,j_s')(0).
+\]
+This also covers one-sided geodesics and nonminimal periods.
+
+For each exceptional $s$ choose such a solution. Integrating the
+derivative of the Wronskian for $s\ne s'$ gives
+\[
+ (s-s')\int_0^{2T} b\, j_s j_{s'}\,\dd t
+       =[j_s'j_{s'}-j_sj_{s'}']_0^{2T}=0.
+\]
+Uniqueness for the Jacobi equation makes each $\sqrt b\,j_s$ nonzero
+in $L^2([0,2T])$. Separability gives at most countably many exceptional
+parameters. Thus the marked return is nondegenerate for metrics
+arbitrarily close to $g$.
+
+Fix a reference metric $g_*$, let $S_*=S^{g_*}M$, and identify
+$S_*$ with $S^gM$ by radial normalization $\rho_g$. For each member
+$B$ of a countable basis of $S_*$ the set
+\[
+ \mathcal U_B=\{g:\rho_g^{-1}(\mathcal D_g)\cap B\ne\varnothing\}
+\]
+is open. Indeed, near a marked return on a fixed transverse disk
+the return map depends continuously in $C^1$ on the metric in $C^2$,
+by finite-time dependence for the geodesic equation and the implicit
+function theorem for the return time. A nondegenerate fixed point
+persists under such changes and remains nondegenerate.
+
+Avoid all the boundaries $\partial\mathcal U_B$. For a remaining
+metric $g$, a periodic vector $p$ and any $B$ containing
+$\rho_g^{-1}p$, the preceding perturbation gives
+$g\in\overline{\mathcal U_B}$, since it fixes the metric on the
+geodesic. Consequently $g\in\mathcal U_B$.
+\end{proof}
+
+\subsection{Simultaneous observations}
+On $S_*$ let $\Phi_t^g=\rho_g^{-1}\circ\geoflow{g}{t}\circ\rho_g$.
+Consider the relation
+\[
+ \mathcal R(g)=\{(x,y,\Phi_t^g x,\Phi_t^g y):
+                         x,y\in S_*,\ t\in\R\}\subset S_*^4.
+\]
+Its closure records limits even when the observation times diverge.
+
+\begin{lemma}\label{lem:observations}
+For a residual set of metrics $g$, whenever $g_j\to g$ in $C^\infty$,
+$u_j\in\mathcal R(g_j)$ and $u_j\to u$, one has
+$u\in\overline{\mathcal R(g)}$.
+\end{lemma}
+\begin{proof}
+For each member $B$ of a countable basis of $S_*^4$ the set
+$\{g:\mathcal R(g)\cap B\ne\varnothing\}$ is open. A single time
+and a single pair of initial points witness a hit, and the hit
+persists by continuous dependence at that time. Avoid the boundaries
+of these open sets. Each basis neighborhood of $u$ is hit for all
+large $j$, hence also at $g$.
+\end{proof}
+
+Both lemmas hold on the intersection of two residual sets in the
+Baire space $\Met^\infty(M)$. We can change the reference bundle
+by applying one fixed radial identification to all four factors.
+
+\section{A band of invariant tori}\label{sec:band}
+
+Fix a metric in this intersection and suppose that $h$ in
+Theorem~\ref{thm:local-rigidity} is not locally constant. A real or
+imaginary part, denoted by $H$, has nonzero differential on some
+nonempty open set $W\subset U$. If $p\in W\cap\mathcal D_g$, choose
+a nondegenerate return at $p$ and restrict its domain so that both
+ends lie in $W\cap\Sigma$. For $k=H|_{W\cap\Sigma}$,
+\[
+ k\circ\Phi=k,\qquad \dd k_p\circ(D_p\Phi-\mathrm{id})=0.
+\]
+Thus $\dd k_p=0$. Since $\dd H_p(X_g(p))=0$ as well, this contradicts
+regularity. Lemma~\ref{lem:approximation} now shows that $W$ has no
+periodic vectors.
+
+Put $S=S^gM$, $\varphi_t=\geoflow{g}{t}$, $X=X_g$, and let $\alpha$
+be the canonical contact form
+\[
+ \alpha_z=(\dd\pi_z)^*v^\flat,\qquad
+ \alpha_z(\zeta)=g_x(v,\dd\pi_z\zeta),\qquad z=(x,v)\in S.
+\]
+In the horizontal and vertical splitting, a tangent vector
+has the form $(\xi,\eta)$ with $\eta\perp v$. In normal coordinates at $x$,
+\[
+ \dd\alpha_z\big((\xi,\eta),(\xi',\eta')\big)
+           = g_x(\eta,\xi')-g_x(\eta',\xi).
+\]
+Thus $\Ker\dd\alpha_z=\R X(z)$ with $X(z)=(v,0)$ and $\alpha(X)=1$.
+Cartan's formula gives $\varphi_t^*\alpha=\alpha$. The absolute
+contact volume is $\dd\Ar{g}$ times angular measure in each fiber.
+Its normalization, the Liouville probability $\LiouvilleProb{g}$,
+is invariant and gives positive measure to $W$.
+Poincar\'e recurrence for the time-one map, applied to a countable
+basis, gives a recurrent $p\in W$.
+
+\begin{proposition}\label{prop:band}
+There are $r>0$, a smooth local diffeomorphism
+$F\colon\T^2\times(-r,r)\to\mathcal K_g$ with $F(0,0)=p$, a vector
+$\omega\in\R^2$ of irrational slope and covectors
+$A,C\in(\R^2)^*$ such that
+\begin{equation}\label{eq:motion}
+ \varphi_t F(\theta,I)=F(\theta+t\omega,I),\qquad
+ F^*\alpha=\beta(I)\,\dd\theta,\qquad \beta(I)=A+IC.
+\end{equation}
+Here $\T^2=\R^2/\mathbb Z^2$. At each fixed $I$ one has
+\begin{equation}\label{eq:deck}
+ F(x,I)=F(y,I)\quad\Longrightarrow\quad
+ F(x+a,I)=F(y+a,I)\quad\text{for every }a\in\T^2.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Since $XH=0$ in $W$ and $\dd H_p\ne0$, we may take
+$c=H-H(p)$ as one coordinate on a transverse disk through $p$.
+Write $u$ for the other coordinate, with $u(p)=0$. In the resulting
+flow box,
+\[
+ \alpha=\dd t+a(u,c)\,\dd u+b(u,c)\,\dd c .
+\]
+The coefficients are independent of time by flow invariance, and
+$\partial_u b-\partial_c a\ne0$ since $\dd\alpha$ restricts to an
+area form on the disk. Set
+\[
+ K(u,c)=\int_0^u a(v,c)\,\dd v+c\,b(0,0),\qquad
+ t'=t+K(u,c),\qquad s=b(u,c)-\partial_c K(u,c).
+\]
+Then $\partial_u s\ne0$, $s(0,0)=0$ and $\alpha=\dd t'+s\,\dd c$.
+Choose the new disk $t'=0$ small enough to lie in $W$, and denote
+its parametrization by $\sigma(s,c)$. The coordinate $c$ is still
+$H-H(p)$ on this disk. Extending the time coordinate by the flow
+gives a local diffeomorphism
+\[
+ F_0(t,s,c)=\varphi_t\sigma(s,c),\qquad
+ t\in\R,\quad |s|,|c|<a_0,\qquad F_0^*\alpha=\dd t+s\,\dd c .
+\]
+The whole image is in $\mathcal K_g$ by invariance.
+
+We first examine a return from $\sigma(s_0,c_0)$ to
+$\sigma(s_1,c_0)$ at a fixed time $T$. The local inverse of $F_0$
+at $(0,s_1,c_0)$ gives, near $(s_0,c_0)$,
+\[
+ \varphi_T\sigma(s,c)=\varphi_{\tau(s,c)}\sigma(V(s,c),c).
+\]
+The last coordinate agrees by~\eqref{eq:endpoints}, applied to
+the two points of the disk at time difference $T-\tau(s,c)$.
+Pulling back $\alpha$ gives
+\[
+ s\,\dd c=\dd\tau+V\,\dd c,\qquad
+ \partial_s\tau=0,\qquad V=s-\partial_c\tau .
+\]
+On a small rectangle $\tau$ depends only on $c$. At $c=c_0$,
+$\tau=0$, and the transverse displacement is constant. Thus
+\begin{equation}\label{eq:translation}
+ \varphi_T\sigma(s_0+b,c_0)=\sigma(s_1+b,c_0)
+\end{equation}
+for all small $b$. The same argument applies at every $b$ where
+this equality holds. In the interval where both arguments are
+defined, the equality set is therefore open and closed. This proves
+\eqref{eq:translation} throughout that interval.
+
+Choose $T_n\to+\infty$ with $\varphi_{T_n}p\to p$. In the local
+inverse at the center write
+$\varphi_{T_n}p=F_0(t_n,s_n,0)$, with $(t_n,s_n)\to0$. The last coordinate is zero
+by~\eqref{eq:endpoints}, applied at time $T_n-t_n$.
+Set $P_n=T_n-t_n$ and $q_n=-s_n$. Since $p$ is aperiodic, $q_n\ne0$
+for all large $n$. The nonzero ratios $q_n/P_n$ tend to zero.
+We can therefore select two indices, relabeled $1,2$, with
+\[
+       |q_1|+|q_2|<a_0,\qquad P_1q_2-P_2q_1\ne0 .
+\]
+Keep these two observation times fixed. Reading
+$\varphi_{T_j}\sigma(0,c)$ in the same inverse chart gives smooth
+functions $P_j(c),q_j(c)$ with
+$\varphi_{P_j(c)}\sigma(0,c)=\sigma(-q_j(c),c)$. The two strict
+inequalities persist on a common interval about zero.
+By~\eqref{eq:translation},
+\begin{equation}\label{eq:grid}
+ F_0(t+P_j(c),s+q_j(c),c)=F_0(t,s,c),\qquad
+ P_j'(c)=-q_j(c)
+\end{equation}
+whenever both sides are defined. The derivative identity follows by
+comparing the $\dd c$ components of the two pullbacks of $\alpha$.
+
+Write $P=(P_1,P_2)$ and $q=(q_1,q_2)$ as rows. The translation
+identity in~\eqref{eq:grid} holds for every integer combination of
+the two columns $(P_j,q_j)$, provided the initial and final
+transverse coordinates lie in the strip. Indeed, use signed steps.
+When the current transverse coordinate is nonnegative, take a
+negative transverse step if available. Its magnitude is less than
+$a_0$. If no such step remains, every next coordinate is bounded
+above by the final one. For a negative current coordinate reverse
+the signs. This orders all steps within the strip.
+
+In particular, $q(c)m\ne0$ for $0\ne m\in\mathbb Z^2$. Otherwise
+$P(c)m\ne0$ by independence, giving a period of $\sigma(0,c)$.
+It follows that $q_2\ne0$ and $\ell=-q_1/q_2$ is irrational.
+Continuity on an interval makes $\ell$ constant. The contact
+identity in~\eqref{eq:grid} now fixes the speed as well, since
+\[
+ (P_1+\ell P_2)'=-(q_1+\ell q_2)=0.
+\]
+Thus $R=P_1+\ell P_2$ is a nonzero constant, and
+$\omega=(1,\ell)/R$ satisfies $P\omega=1$, $q\omega=0$.
+Take $I=P_2(c)-P_2(0)$ as a local coordinate, since
+$P_2'=-q_2\ne0$. Then
+\[
+             P(c)=P(0)+I(-\ell,1).
+\]
+
+For $|I|<r$ small and a representative $x\in[0,1)^2$ of $\theta$,
+put
+\[
+               F(\theta,I)=F_0(P(c)x,q(c)x,c).
+\]
+The bound on $|q_1|+|q_2|$ makes this expression well-defined.
+The integer translation identity allows any lift $x$ with
+$|q(c)x|<a_0$, so a smooth local lift can be used at every point.
+The invertibility of the matrix with rows $P,q$ and the change of
+variable $c\mapsto I$ give a local diffeomorphism. The lift
+$x+t\omega$ is admissible for every $t$, which gives the flow
+identity in~\eqref{eq:motion}. Moreover,
+\[
+ F^*\alpha=\dd(P(c)x)+q(c)x\,\dd c
+          =P(c)\,\dd x+(P'(c)+q(c))x\,\dd c=P(c)\,\dd x .
+\]
+Finally, if two lifts on a layer have equal images, their sections
+are related by a time shift. Equation~\eqref{eq:translation}
+preserves equality under any common small transverse displacement,
+and a common time shift preserves it as well. Hence equality persists
+under any small angular translation. The set of translations
+preserving this equality is open and closed in $\T^2$,
+proving~\eqref{eq:deck}.
+\end{proof}
+
+\section{Comparing two trajectories}\label{sec:comparison}
+
+Fix $F$ as in Proposition~\ref{prop:band}. We use $S$ as the
+reference bundle. For a point $a=(x,i)$ of the band we write $a+b$
+for $(x+b,i)$ if $b\in\T^2$, and $a+d$ for
+$(x+d^\theta\bmod\mathbb Z^2,i+d^I)$ if
+$d=(d^\theta,d^I)\in\R^2\times\R$. Norms of such real displacements
+are Euclidean.
+
+\subsection{Common translations}
+Suppose
+\[
+ \big(F(a),F(a'),z,z'\big)\in\overline{\mathcal R(g)}.
+\]
+Then there exists a \emph{single} $c\in\T^2$ with
+\begin{equation}\label{eq:common}
+                     z=F(a+c),\qquad z'=F(a'+c).
+\end{equation}
+Indeed, lift the two initial points of an approximating sequence
+near $a$ and $a'$ by the respective local inverses. Both lifted
+orbits translate by $t_n\omega$ at the observation time $t_n$.
+Take a convergent subsequence of these translations in $\T^2$ and
+use~\eqref{eq:motion}. The argument uses the same frequency on
+nearby layers, since the lifted initial levels can vary with $n$.
+
+The next observation accounts for the possible multiple
+parametrization of a torus.
+\begin{lemma}\label{lem:lifts}
+For any fixed $a,a'$ in the band there is $\varepsilon>0$ such
+that, for $b,c\in\T^2$ and $\|d\|,\|e\|\le\varepsilon$,
+\[
+ F(a+b+d)=F(a+c),\qquad F(a'+b+e)=F(a'+c)
+ \quad\Longrightarrow\quad d=e,\quad d^I=e^I=0.
+\]
+\end{lemma}
+\begin{proof}
+Otherwise there are counterexamples with $d,e\to0$ and, after
+extraction, $b\to b_0$, $c\to c_0$. At the limit the shifts
+$b_0,c_0$ give equal images at each initial point. Translate these
+two equalities by $c-c_0$ using~\eqref{eq:deck}. This replaces $c$
+in both right-hand sides by $b_0+(c-c_0)$. In each equality the two
+arguments now tend to the same point of the band. Local injectivity
+forces the vertical displacements to vanish and the angular
+displacements to agree modulo $\mathbb Z^2$. The latter agree as
+real vectors once they are small enough.
+\end{proof}
+
+\subsection{The variation over one unit of time}
+Fix $f\in C^\infty(M,\R)$ and set $g_s=e^{2sf}g$. Let $\Psi_t^s$
+be its geodesic flow transported to $S$ by radial normalization.
+Put $v=(\omega,0)$ and restrict the initial points to the compact
+subband $|I|\le r/2$. For $s$ near zero we can write
+\begin{equation}\label{eq:step}
+       \Psi_1^s F(a)=F(a+v+s Z_s(a)),\qquad
+       Z_s\longrightarrow Z\quad\text{uniformly}.
+\end{equation}
+Indeed, apply the inverse of $F$ near $a+v$, using a small real
+lift for the change in angles. The resulting displacement depends
+smoothly on $s$ and $a$ and vanishes at $s=0$. Dividing by $s$
+gives a smooth extension at zero, as seen by integrating its
+$s$-derivative. On the compact subband there is a uniform radius
+of local injectivity about the points $a+v$, by a finite cover
+with injective charts. Hence sufficiently small displacements
+agree on overlaps. Compactness also gives the uniform convergence
+in~\eqref{eq:step} and continuity of $Z$.
+
+Only a scalar component of $Z$ is needed. For $a=(x,i)$ set
+$\gamma_s(t)=\pi\Psi_t^s F(a)$ on $[0,1]$. Its initial base point
+is fixed, and $|\dot\gamma_s|_g^2=e^{-2sf(\gamma_s)}$. Thus
+\[
+ \left.\frac{\dd}{\dd s}\right|_{s=0}
+   \frac12\int_0^1|\dot\gamma_s(t)|_g^2\,\dd t
+      =-\int_0^1 f(\gamma_0(t))\,\dd t .
+\]
+Since $\gamma_0$ is a $g$-geodesic, first variation also expresses
+the left-hand side as the final endpoint pairing
+$g(\dot\gamma_0(1),\partial_s\gamma_s(1)|_{s=0})$.
+The radial identification preserves the base point, so this is
+$\alpha$ evaluated on the derivative of the left-hand side
+of~\eqref{eq:step}. By~\eqref{eq:motion},
+\begin{equation}\label{eq:action}
+   \beta(i)Z^\theta(x,i)
+       =-\int_0^1 f\big(\pi F(x+t\omega,i)\big)\,\dd t .
+\end{equation}
+The vertical component of the lifted displacement contributes
+nothing to the pairing.
+
+\subsection{An estimate over many steps}
+Let $\dd\theta$ denote probability Haar measure on $\T^2$.
+\begin{proposition}\label{prop:affine}
+For every $f\in C^\infty(M,\R)$ the function
+\[
+       m_f(i)=\int_{\T^2}f(\pi F(\theta,i))\,\dd\theta
+\]
+is affine on $[-r/4,r/4]$.
+\end{proposition}
+\begin{proof}
+We compare the drift in~\eqref{eq:step} for two fixed points $a,a'$
+with levels in $[-r/4,r/4]$. Let $K>0$ bound $\|Z_s\|$ on
+$|I|\le r/2$ for small $s$. Choose $L>0$ so that
+$LK<\min\{r/4,\varepsilon\}$, using Lemma~\ref{lem:lifts} for this
+pair. For large $n$ set $s=L/n$ and define
+\[
+ w_0(a)=0,\qquad
+ w_{k+1}(a)=w_k(a)+s Z_s(a+kv+w_k(a)).
+\]
+Induction gives $\|w_k(a)\|\le ksK\le LK$ for $0\le k\le n$,
+so each step stays in the larger subband. Iterating~\eqref{eq:step}
+yields
+\[
+      \Psi_n^{L/n}F(a)=F(a+nv+w_n(a)).
+\]
+The same holds at $a'$.
+
+For this fixed $L$ we claim that
+\begin{equation}\label{eq:drift}
+                 w_n(a)-w_n(a')\longrightarrow0.
+\end{equation}
+From any subsequence extract a further one along which
+$n\omega\bmod\mathbb Z^2$, $w_n(a)$ and $w_n(a')$ converge,
+say to $b,d,e$. Since $g_{L/n}\to g$, Lemma~\ref{lem:observations}
+puts the limiting observation
+\[
+     \big(F(a),F(a'),F(a+b+d),F(a'+b+e)\big)
+\]
+in $\overline{\mathcal R(g)}$. Formula~\eqref{eq:common} gives a
+common translation $c$, and Lemma~\ref{lem:lifts} gives $d=e$.
+This proves~\eqref{eq:drift}.
+
+Let $m_Z$ be a uniform modulus of continuity of $Z$ on the larger
+subband, using the quotient metric in the angular variables. Put
+\[
+          A_n(a)=\frac1n\sum_{k=0}^{n-1} Z(a+kv).
+\]
+Summing the recurrence and using $\|w_k(a)\|\le LK$ gives
+\[
+ \left\|\frac{w_n(a)}{L}-A_n(a)\right\|
+       \le \|Z_{L/n}-Z\|_\infty+m_Z(LK).
+\]
+By~\eqref{eq:drift},
+$\limsup_n\|A_n(a)-A_n(a')\|\le 2m_Z(LK)$.
+The averages are independent of $L$, so letting $L\downarrow0$
+gives $A_n(a)-A_n(a')\to0$.
+
+Apply this pointwise with $a=(x,i)$ and $a'=(x,0)$.
+Dominated convergence applies since $\|A_n\|\le\|Z\|_\infty$.
+For every $n$, translation invariance of Haar measure identifies
+the integral of $A_n(\cdot,i)$ with that of $Z(\cdot,i)$. Thus
+\[
+          \int_{\T^2} Z(x,i)\,\dd x=\int_{\T^2} Z(x,0)\,\dd x .
+\]
+Integrating~\eqref{eq:action} in $x$ and using translation invariance
+again yields
+\[
+             m_f(i)=-\beta(i)\int_{\T^2}Z^\theta(x,0)\,\dd x .
+\]
+This is affine by~\eqref{eq:motion}.
+\end{proof}
+
+\section{A projection obstruction}\label{sec:obstruction}
+
+Let $\Pi_0(\theta)=\pi F(\theta,0)$. Affineness determines the
+projection of Haar measure on the central torus from the average
+of projections over a full three-dimensional band. The two sides
+have incompatible concentration near a critical value of $\Pi_0$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:local-rigidity}]
+Continue under the assumption that $h$ is not locally constant.
+Fix $0<r_0\le r/4$ and put
+$\nu=\dd\theta\,\dd I/(2r_0)$ on $\T^2\times[-r_0,r_0]$.
+By Proposition~\ref{prop:affine},
+\[
+       m_f(0)=\frac1{2r_0}\int_{-r_0}^{r_0} m_f(i)\,\dd i .
+\]
+Smooth functions are uniformly dense in $C(M,\R)$, so this
+identity gives equality of the two projected probabilities
+\[
+        (\Pi_0)_\#\dd\theta=\pi_\#(F_\#\nu).
+\]
+By compactness and local invertibility, $F_\#\nu$ has bounded
+density with respect to $\LiouvilleProb{g}$. Indeed, cover the
+compact subband by finitely many smaller charts on each of which
+$F$ is injective and its volume Jacobian is bounded away from zero.
+The sum of the change-of-variables bounds controls all sheets.
+Since $\pi_\#\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$, it follows that
+\begin{equation}\label{eq:domination}
+                (\Pi_0)_\#\dd\theta\le C_0\,\dd\Ar{g}
+\end{equation}
+for some $C_0<\infty$.
+
+We show that $\dd\Pi_0$ is singular somewhere. Choose
+$\eta\in\R^2$ independent of $\omega$. By~\eqref{eq:motion},
+\[
+      (t,s)\longmapsto \Pi_0(t\omega+s\eta)
+\]
+is a variation through unit-speed geodesics. At $s=0$ it follows
+$\gamma_p$, and the two derivatives are
+$\dot\gamma_p(t)=\dd(\Pi_0)_{t\omega}\omega$ and the Jacobi field
+$J(t)=\dd(\Pi_0)_{t\omega}\eta$. Choose a parallel unit normal
+along $\gamma_p$ and let $y$ be the scalar normal component of $J$.
+Since $p\in\mathcal K_g$, a nonzero scalar solution $j$ of
+the same Jacobi equation vanishes at two distinct times.
+If $y$ never vanished, then
+\[
+             (j/y)'=\frac{j'y-jy'}{y^2}
+\]
+would have a constant nonzero sign or vanish identically, since
+the numerator is constant. Both possibilities contradict the
+two zeros of the nontrivial solution $j$. At a zero of $y$ the
+image of $\dd\Pi_0$ is therefore a line. This argument uses a
+normal frame only along one parametrized geodesic.
+
+Take a closed coordinate disk $D_\rho$ of radius $\rho$ about
+such a singular point. Its Haar mass is bounded below by a
+positive constant times $\rho^2$. In coordinates on $M$ the
+image $\Pi_0(D_\rho)$ lies in a rectangle of length $O(\rho)$
+and width $o(\rho)$, by differentiability and the rank of
+$\dd\Pi_0$. Its area is $o(\rho^2)$. Applying~\eqref{eq:domination}
+to this compact image contradicts the lower bound on the mass of
+$D_\rho$. Thus $h$ is locally constant.
+\end{proof}
+
+\section{Rigidity of invariant probabilities}\label{sec:measure}
+
+We apply Theorem~\ref{thm:local-rigidity} to the positive Fourier
+part of an invariant probability. Write $m_g=\dd\Ar{g}/\Ar{g}$ and
+$R(x,v)=(x,-v)$. Call a probability $\mu$ on $S^gM$
+\emph{admissible} if
+\[
+ (\geoflow{g}{t})_\#\mu=\mu\quad(t\in\R),\qquad
+ R_\#\mu=\mu,\qquad \pi_\#\mu=m_g .
+\]
+For positive returns $(p_j,T_j)$ let
+\[
+ \lambda_j=\frac{1}{2T_j}\int_0^{T_j}
+       (\delta_{\geoflow{g}{t}p_j}+\delta_{R\geoflow{g}{t}p_j})\,\dd t,
+ \qquad
+ \mu_N=\frac{\sum_{j=1}^N T_j\lambda_j}{\sum_{j=1}^N T_j}.
+\]
+The measure $\pi_\#\mu_N$ is the cumulative arclength probability
+of the projected closed geodesics, counted with multiplicity.
+
+\begin{corollary}\label{cor:rigidity}
+For a residual set in the open subspace
+$\mathcal C=\{g:\mathcal K_g\ne\varnothing\}$, the only admissible
+probability is $\LiouvilleProb{g}$. For every such metric and every
+sequence of positive returns,
+\[
+          \pi_\#\mu_N\rightharpoonup m_g
+          \quad\Longrightarrow\quad
+          \mu_N\rightharpoonup\LiouvilleProb{g}.
+\]
+\end{corollary}
+
+\subsection{A smooth first integral}
+First fix an oriented $M$ and an arbitrary smooth metric $g$.
+Write $S=S^gM$, $X=X_g$, $\varphi_t=\geoflow{g}{t}$ and
+$\lambda=\LiouvilleProb{g}$. Let $R_t^V$ denote positive fiber
+rotation with generator $V$. With respect to $\lambda$, the
+constant function $1$ represents the distribution given by $\lambda$.
+Use bilinear pairing and set $\mu_k(\psi)=\mu(\psi_{-k})$,
+where $\psi_k$ denotes projection to the mode $e^{ik\theta}$
+of the fiber angle. For an admissible $\mu$, disintegration over
+$m_g$ gives in a local oriented orthonormal frame
+\[
+ \mu_k=a_k(y)e^{ik\theta},\qquad
+ a_k(y)=\int e^{-ik\vartheta}\,\dd\mu_y(\vartheta),\qquad
+ |a_k|\le1 \quad\text{almost everywhere}.
+\]
+The modes of a smooth test decay rapidly in every smooth seminorm,
+by integration by parts in the rotation variable. Consequently
+\begin{equation}\label{eq:splitting}
+ u=\sum_{k\ge1}\mu_k,\qquad
+ Xu=0,\qquad u_0=u_1=0,\qquad \mu=1+2\operatorname{Re}u
+\end{equation}
+as distributions. Indeed, projection gives $\mu_0=1$ and reversal
+annihilates all odd modes. In the chosen frame the base velocity
+and the angular velocity of a geodesic are linear in
+$(\cos\theta,\sin\theta)$, the latter by the connection form.
+Thus $X$ shifts modes by $\pm1$. The distributions $Xu$ and
+$X\bar u$ have strictly positive and strictly negative modes,
+respectively, and their sum vanishes by invariance of $\mu$.
+It follows also that $u$ is flow invariant, by differentiating
+the action on transported tests.
+
+\begin{lemma}\label{lem:regular}
+Let $w$ be a complex distribution on $S$ with $w_k=0$ for $k<0$.
+If $Xw$ is smooth, then $w$ is smooth on $\mathcal K_g$.
+The same holds with the two half-lines interchanged.
+\end{lemma}
+\begin{proof}
+Complex conjugation reduces the second assertion to the first.
+We first record the effect of a finite time translation. Write
+$q=Xw$. For every smooth $\psi$,
+\[
+ w(\psi\circ\varphi_t)-w(\psi)
+ =-\int_S\psi(z)\left(\int_0^t q(\varphi_{-s}z)\,\dd s\right)\dd\lambda(z).
+\]
+Indeed, the derivative of the left side is
+$-q(\psi\circ\varphi_t)$ in distribution notation, and $\lambda$
+is invariant. Thus the error at each fixed time has a smooth density.
+
+At $z\in\mathcal K_g$ choose flow coordinates $(r,x)$ with
+$X=\partial_r$ and $x$ in a two-dimensional disk. Write
+$\dd\lambda=b(x)\,\dd r\,\dd x$. Subtracting a smooth primitive
+of $q$ in $r$ leaves a distribution $h(x)$ independent of $r$.
+In fact, a compactly supported test with zero integral in $r$
+for each $x$ has a compactly supported primitive in $r$.
+
+For $\xi\ne0$ put $\zeta=(\dd x_z)^*\xi$, so that $\zeta(X)=0$.
+At $z_t=\varphi_t z$ write $(r_t,x_t)=(r,x)\circ\varphi_{-t}$.
+We claim that the real function
+\[
+       j(t)=\langle\xi,\partial_\theta x_t(z_t)\rangle
+          =\zeta\big((D_z\varphi_t)^{-1} V(z_t)\big)
+\]
+takes both signs. Indeed the normal Jacobi data evolve by a
+fundamental matrix with rows $(A,B)$, $(A',B')$, initialized
+at the identity. The determinant is one. In these coordinates
+modulo the flow, $V$ has data $(0,1)$, so its inverse image has
+data $(-B,A)$. Thus $j$ is a nonzero scalar Jacobi solution.
+By the Wronskian argument in Section~\ref{sec:obstruction}
+it has a zero, necessarily simple.
+
+Compactness of the unit circle gives finitely many times and
+$c>0$ such that, after shrinking the box, for each $\xi\ne0$
+one of these times satisfies
+$\langle\xi,\partial_\theta x_t\rangle\le-c|\xi|$ throughout the
+transported box. Choose a smooth cutoff $\alpha_0(r)\chi(x)$
+supported in the original box with $\int\alpha_0=1$ and $\chi=1$
+near $x(z)$. Set
+\[
+ \psi_{t,\xi}=\alpha_0(r_t)\chi(x_t)e^{-i\langle\xi,x_t\rangle}.
+\]
+Up to a rapidly decreasing term, $\widehat{\chi b h}(\xi)$ is
+$w(\psi_{0,\xi})$, hence also $w(\psi_{t,\xi})$ by the translation
+formula. Both errors are Fourier transforms in $x$ of compactly
+supported smooth functions. It remains to estimate the latter pairing.
+
+For $k\ge0$, the angular integral defining $(\psi_{t,\xi})_{-k}$
+has phase $k\theta-\langle\xi,x_t\rangle$ in an oriented frame.
+Its angular derivative is at least $k+c|\xi|$. All higher derivatives
+of the phase are $O(k+|\xi|)$ on the support. For $|\xi|\ge1$,
+integration by parts $N$ times therefore gives
+\[
+ \|(\psi_{t,\xi})_{-k}\|_{C^d(S)}
+       \le C_{N,d}(1+k+|\xi|)^{d-N}.
+\]
+Indeed, each base derivative costs at most one power of $|\xi|$
+and each derivative of the output mode costs at most one power of
+$k$. The supporting coordinate patches and the possible times are
+finite. Fix $d$ to be an order of $w$ on the compact bundle. Summing
+this bound in $k$ with $N$ arbitrarily large proves rapid decay.
+Since $b>0$, this proves the lemma.
+\end{proof}
+
+Applied to~\eqref{eq:splitting}, the lemma gives a smooth
+representative of $u$ on $\mathcal K_g$. There $Xu=0$ holds
+pointwise and $\mathcal K_g$ is invariant, so this representative
+is constant along each complete orbit. The regularity of $u$ also
+follows from \cite[Corollary~4.2]{BLP}. We return to the general
+two-mode hypothesis in Section~\ref{sec:modes}.
+
+\subsection{Propagation from a single germ}
+Suppose $u$ agrees with a constant $c$ on a nonempty open set.
+Put $w=u-c$ and $W=S\setminus\operatorname{supp}w$. For
+$\psi\in C^\infty_c(W)$ the function
+\[
+ H(t)=w(\psi\circ R_{-t}^V)
+      =\sum_{k\ge0}w(\psi_{-k})e^{ikt}
+\]
+vanishes on an arc about zero by compactness of the support of $\psi$.
+Its coefficients are absolutely summable. Choose finitely many
+translates of the arc covering the circle, so that
+$\prod_{j=1}^N H(t+t_j)=0$ for all $t$. If $a_n$ were the first
+nonzero coefficient of $H$, the coefficient of the product at
+$Nn$ would be $a_n^N e^{in\sum_j t_j}\ne0$. Thus $H$ vanishes
+identically. For fixed $t$, the rotated tests exhaust the tests
+supported in $R_t^VW$. Hence $W$ is invariant under all rotations.
+It is also flow invariant. A geodesic between any two base points,
+with rotations at its two ends, shows that $W=S$.
+It follows from~\eqref{eq:splitting} that $u=c=0$ and $\mu=\lambda$.
+
+\begin{proof}[Proof of Corollary~\ref{cor:rigidity}]
+The simple-zero argument in Section~\ref{sec:integrals} also
+gives openness of $\mathcal C$ by continuous dependence on the
+metric. Restrict the residual set of Theorem~\ref{thm:local-rigidity}
+to $\mathcal C$. If $M$ is oriented, apply the theorem to the
+representative of Lemma~\ref{lem:regular} on $\mathcal K_g$.
+This gives the required constant germ.
+
+Otherwise, give the connected orientation double cover the pullback
+metric and let $\Pi$ be the induced map of unit tangent bundles.
+Lift $\mu$ by integrating the average of a test over the two
+preimages of each vector. The flow and reversal permute the fibers
+over corresponding endpoints, and area doubles on the cover.
+Hence the lifted probability is admissible and pushes forward to
+$\mu$. The conjugate set upstairs is $\Pi^{-1}\mathcal K_g$
+by local isometry.
+
+On an evenly covered ball in $\mathcal K_g$ let $h_1,h_2$ be the two
+branches of the positive part upstairs. If the branches differ
+somewhere, shrink about such a point until their ranges are disjoint.
+Otherwise they agree throughout the ball. In either case $h_1$
+satisfies~\eqref{eq:endpoints} on the resulting ball. Indeed a
+lifted trajectory starting on the first sheet ends on one of the
+two sheets and preserves the value upstairs by Lemma~\ref{lem:regular}.
+Theorem~\ref{thm:local-rigidity} on the base gives a constant germ
+upstairs. Propagation on the cover and projection give
+$\mu=\LiouvilleProb{g}$, since normalized Liouville probability
+pushes forward to normalized Liouville probability.
+
+Finally, every $\mu_N$ is flow and reversal invariant, by periodicity
+and $R\varphi_t=\varphi_{-t}R$. If the projections converge to $m_g$,
+every weak cluster probability is admissible, by continuity of
+the flow, reversal and projection. Compactness and metrizability
+of the probability space now give convergence of the whole sequence.
+\end{proof}
+
+\section{Determination by the low modes}\label{sec:modes}
+
+Lemma~\ref{lem:regular} also yields the two-sided statement of
+Bohr, Lefeuvre and Paternain \cite[Corollary~4.2]{BLP}.
+
+\begin{proposition}\label{prop:two-sided}
+On a closed connected oriented surface, let $w$ be a complex
+distribution on $S$ with $Xw=0$ and with $w_0,w_1$ smooth.
+Then $\operatorname{sing\,supp}w$ is closed, flow invariant and
+disjoint from $\mathcal K_g$.
+\end{proposition}
+\begin{proof}
+Write $X=\eta_++\eta_-$, where $\eta_+$ raises the angular mode
+by one and $\eta_-$ lowers it by one. In particular
+$(Xw)_k=\eta_+ w_{k-1}+\eta_- w_{k+1}$. The positive part
+$w^+=\sum_{k\ge1}w_k$ is a distribution by the rapid decay of
+the modes of every smooth test. The equations at $k=0,1$ are
+the only ones affected by the cut. Thus
+\begin{equation}\label{eq:defect}
+ Xw^+=\eta_-w_1-\eta_+w_0,\qquad X(w-w^+)=-Xw^+ .
+\end{equation}
+Both right sides are smooth. Apply Lemma~\ref{lem:regular} to the
+two parts, which have opposite one-sided spectra. The regular set
+is open by definition, and a smooth representative on any open
+set transports to every flow translate of that set by invariance.
+\end{proof}
+
+\begin{theorem}\label{thm:low-modes}
+For generic $g\in\mathcal C$ the following hold for either orientation
+of $M$, or of its connected orientation cover with the lifted metric
+when $M$ is nonorientable.
+\begin{enumerate}
+\item Every invariant complex distribution with vanishing negative
+modes is constant relative to Liouville probability.
+\item Two real invariant distributions with the same modes zero
+and one agree. In particular a real invariant distribution fixed by
+reversal is determined by its projection to the base.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Use the residual set of Theorem~\ref{thm:local-rigidity} restricted
+to $\mathcal C$. For the first assertion, Lemma~\ref{lem:regular}
+gives a smooth invariant function on the conjugate region.
+Theorem~\ref{thm:local-rigidity} supplies a constant germ. On the
+cover the same conclusion follows by choosing a branch with the
+endpoint property as in the proof of Corollary~\ref{cor:rigidity}.
+That argument only uses invariance upstairs. The distribution
+need not be fixed by the deck transformation. The rotation argument
+in Section~\ref{sec:measure} propagates this germ on the entire bundle.
+
+For the second assertion, let $w$ be the difference. By
+\eqref{eq:defect}, $w^+$ is invariant, hence constant. Its zeroth
+mode vanishes, so $w^+=0$. Reality gives $w=w^++\overline{w^+}$.
+Finally, reversal kills the first mode, while the zeroth mode acts
+on a test through its fiber average, a smooth function on the base.
+\end{proof}
+
+\begin{corollary}\label{cor:projection}
+For a residual set of metrics in $\mathcal C$, including the case
+of nonorientable $M$, projection is a homeomorphism from the space
+of flow- and reversal-invariant probabilities on $S^gM$ onto a
+closed subset of the probabilities on $M$, in the weak topology.
+\end{corollary}
+\begin{proof}
+On an oriented surface injectivity follows from
+Theorem~\ref{thm:low-modes}. In the nonorientable case lift both
+probabilities with equal weights on the two sheets. Their projections
+are the equal-weight lifts of the common marginal, so the same
+theorem gives equality upstairs. Pushing down gives equality on
+$S^gM$. The domain is weakly closed, hence compact.
+Projection is continuous and the target is Hausdorff.
+\end{proof}
+
+Thus weak convergence of the projections implies weak convergence
+of the probabilities. For $m_g$ the unique lift is $\LiouvilleProb{g}$.
+
+\begin{thebibliography}{1}
+\bibitem{BLP}
+J.~Bohr, T.~Lefeuvre, and G.~P.~Paternain,
+\emph{Invariant distributions and the transport twistor space of closed
+surfaces}, J. Lond. Math. Soc. (2) \textbf{109} (2024), no.~5,
+\href{https://doi.org/10.1112/jlms.12894}{e12894}.
+\end{thebibliography}
+\end{document}

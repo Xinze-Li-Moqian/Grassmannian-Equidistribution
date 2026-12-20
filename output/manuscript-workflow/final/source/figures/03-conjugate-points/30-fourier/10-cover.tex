@@ -1,0 +1,14 @@
+% The four nodes carry probability measures. Each arrow is a pushforward.
+\begingroup
+\begin{tikzpicture}[x=1bp,y=1bp,baseline=(current bounding box.center),
+   font=\small,inner sep=1bp,arr/.style={-latex,line width=.54bp,shorten <=3bp,shorten >=3bp}]
+ \node (US) at (0,0) {$(S^{\widehat g}\widehat M,\widehat\mu)$};
+ \node (DS) at (0,-47) {$(S^gM,\mu)$};
+ \node (UM) at (154,0) {$(\widehat M,\dd\Ar{\widehat g}/\Ar{\widehat g})$};
+ \node (DM) at (154,-47) {$(M,\dd\Ar{g}/\Ar{g})$};
+ \draw[arr] (US.east)--node[above=1.5bp]{$\widehat\pi$}(UM.west);
+ \draw[arr] (DS.east)--node[above=1.5bp]{$\pi$}(DM.west);
+ \draw[arr] (US.south)--node[left=2bp]{$\Pi$}(DS.north);
+ \draw[arr] (UM.south)--node[right=2bp]{$p$}(DM.north);
+\end{tikzpicture}%
+\endgroup

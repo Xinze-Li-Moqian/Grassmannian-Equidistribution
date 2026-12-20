@@ -1,0 +1,354 @@
+﻿version,owner,source,line,column,tex,meaning,context
+基线,U003,sections/01-introduction/20-outline.tex,22,38,^*,向量场拉回,                 Y_t=(\geoflow{g}{t})^*V.
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,71,2,\dd F_x,一般点微分," \dd F_x\colon T_xM\longrightarrow T_{F(x)}N,\qquad"
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,72,3,\dd F_x,一般点微分, (\dd F_x)^*\colon T_{F(x)}^*N\longrightarrow T_x^*M.
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,72,11,^*,点微分的对偶, (\dd F_x)^*\colon T_{F(x)}^*N\longrightarrow T_x^*M.
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,72,28,^*,余切空间, (\dd F_x)^*\colon T_{F(x)}^*N\longrightarrow T_x^*M.
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,72,50,^*,余切空间, (\dd F_x)^*\colon T_{F(x)}^*N\longrightarrow T_x^*M.
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,75,2,D_z\geoflow{g}{t},测地流线性化,$D_z\geoflow{g}{t}$. We write $F^*$ for pullback of forms and covariant
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,75,33,^*,形式或协变张量拉回,$D_z\geoflow{g}{t}$. We write $F^*$ for pullback of forms and covariant
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,76,16,^*,形式或协变张量拉回,"tensors, so $(F^*\omega)_x=(\dd F_x)^*\omega_{F(x)}$ for a one-form $\omega$."
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,76,29,\dd F_x,一般点微分,"tensors, so $(F^*\omega)_x=(\dd F_x)^*\omega_{F(x)}$ for a one-form $\omega$."
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,76,37,^*,点微分的对偶,"tensors, so $(F^*\omega)_x=(\dd F_x)^*\omega_{F(x)}$ for a one-form $\omega$."
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,79,53,_\#,测度前推 · 一般 Borel 映射,"and a Borel measure $\mu$ on $M$, the pushforward $F_\#\mu$ is given by"
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,81,4,_\#,测度前推 · 一般 Borel 映射," (F_\#\mu)(A)=\mu(F^{-1}(A)),\qquad"
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,82,17,_\#,测度前推 · 一般 Borel 映射," \int_N f\,\dd(F_\#\mu)=\int_M(f\circ F)\,\dd\mu"
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,98,5,_\#,测度前推 · 底投影,$\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$. We say that its
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,105,11,_\#,测度前推 · 底投影,Since $\pi_\#\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$\label{rem:equidistribution} by
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,128,22,_\#,测度前推 · 测地流,"    $(\geoflow{g}{t})_\#\mu=\mu$ for all $t\in\R$,"
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,130,7,_\#,测度前推 · 反演,"    $R_\#\mu=\mu$,"
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,132,9,_\#,测度前推 · 底投影,    $\pi_\#\mu=\dd\Ar{g}/\Ar{g}$.
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,142,5,_\#,测度前推 · 底投影,$\pi_\#\orbmeas{\gamma}=\gamma_\#(\dd t)$. Periodicity and
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,142,31,_\#,测度前推 · 轨道弧长,$\pi_\#\orbmeas{\gamma}=\gamma_\#(\dd t)$. Periodicity and
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,154,54,_*,参考度量下标,"When varying the metric, we fix a reference metric $g_*$ and"
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,155,15,_*,参考度量下标,identify $S^{g_*}M$ with $S^gM$ by the radial map
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,160,34,_\#,测度前推 · 逆径向映射,$\nu$ on $S^gM$ to $(\rho_g^{-1})_\#\nu$ on $S^{g_*}M$
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,160,50,_*,参考度量下标,$\nu$ on $S^gM$ to $(\rho_g^{-1})_\#\nu$ on $S^{g_*}M$
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,163,15,_*,参考度量下标,on $\Prob(S^{g_*}M)$.
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,168,51,_*,参考度量下标,\caption{Comparing unit tangent bundles. (a) In $g_*$-orthonormal
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,172,19,_*,参考度量下标,is tested on $S^{g_*}M$ after pushing the measures forward.}
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,178,46,_\#,测度前推 · 底投影,"converge weakly to $\nu$ on $S^gM$. Then $\pi_\#\nu_j\rightharpoonup\pi_\#\nu$,"
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,178,72,_\#,测度前推 · 底投影,"converge weakly to $\nu$ on $S^gM$. Then $\pi_\#\nu_j\rightharpoonup\pi_\#\nu$,"
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,200,50,_*,参考度量下标,therefore closed in the compact space $\Prob(S^{g_*}M)$.
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,205,23,_\#,测度前推 · 底投影,"and reversal, and $\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$,"
+基线,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,23,51,_*,参考度量下标,"   \node[RadBlue,below right] at (304:41) {$S_x^{g_*}M$};"
+基线,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,29,32,_*,参考度量下标,"   \node (ref) at (0,93) {$S^{g_*}M$};"
+基线,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,37,39,_\#,测度前推 · 逆径向映射,"   \node at (0,13) {$(\rho_{g_j}^{-1})_\#\nu_j\rightharpoonup"
+基线,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,38,37,_\#,测度前推 · 逆径向映射,                       (\rho_g^{-1})_\#\nu$};
+基线,U006,sections/03-conjugate-points/10-jacobi.tex,83,19,^*,线性对偶空间,all of $\mathcal J^*$. Dividing by $c_s+c_-+c_+$ gives the barycentric
+基线,A005,figures/03-conjugate-points/10-jacobi/10-three-times.tex,88,45,^*,线性对偶空间,"  \node[above right] at (35,33) {$\mathcal J^*$};"
+基线,U007,sections/03-conjugate-points/20-transport.tex,21,12,^*,余切空间,$\xi\in T_z^*(S^gM)$ set
+基线,U007,sections/03-conjugate-points/20-transport.tex,24,12,D_z\geoflow{g}{t},测地流线性化,"  Y_t(z)&=(D_z\geoflow{g}{t})^{-1}V(z_t)\in T_z(S^gM),\\"
+基线,U007,sections/03-conjugate-points/20-transport.tex,25,17,D_z\geoflow{g}{t},测地流线性化,  \xi_t&=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi\in T_{z_t}^*(S^gM).
+基线,U007,sections/03-conjugate-points/20-transport.tex,25,46,^*,逆微分的对偶,  \xi_t&=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi\in T_{z_t}^*(S^gM).
+基线,U007,sections/03-conjugate-points/20-transport.tex,25,62,^*,余切空间,  \xi_t&=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi\in T_{z_t}^*(S^gM).
+基线,U007,sections/03-conjugate-points/20-transport.tex,41,38,^*,向量场拉回,Differentiating $Y_t=(\geoflow{g}{t})^*V$
+基线,U007,sections/03-conjugate-points/20-transport.tex,45,24,^*,向量场拉回," Y'_t&=(\geoflow{g}{t})^*[X,V]=-(\geoflow{g}{t})^*H,\\"
+基线,U007,sections/03-conjugate-points/20-transport.tex,45,49,^*,向量场拉回," Y'_t&=(\geoflow{g}{t})^*[X,V]=-(\geoflow{g}{t})^*H,\\"
+基线,U007,sections/03-conjugate-points/20-transport.tex,46,26,^*,向量场拉回," Y''_t&=-(\geoflow{g}{t})^*[X,H]"
+基线,U007,sections/03-conjugate-points/20-transport.tex,67,38,D_z\geoflow{g}{t},测地流线性化,(b) The square expresses $\xi_t\circ D_z\geoflow{g}{t}=\xi$.}
+基线,A006,figures/03-conjugate-points/20-transport/10-transport.tex,48,37,D_z\geoflow{g}{t},测地流线性化," \node[TrRed,above] at (109,122) {$(D_z\geoflow{g}{t})^{-1}$};"
+基线,A006,figures/03-conjugate-points/20-transport/10-transport.tex,55,64,D_z\geoflow{g}{t},测地流线性化,"  \draw[map,shorten <=3bp,shorten >=3bp] (P)--node[above=3bp]{$D_z\geoflow{g}{t}$}(Q);"
+基线,U008,sections/03-conjugate-points/30-fourier.tex,11,40,^*,度量拉回,"orientation double cover, $\widehat g=p^*g$ and"
+基线,U008,sections/03-conjugate-points/30-fourier.tex,13,44,\dd p_{\widehat x},一般点微分,"$\Pi(\widehat x,\widehat v)=(p(\widehat x),\dd p_{\widehat x}\widehat v)$."
+基线,U008,sections/03-conjugate-points/30-fourier.tex,25,13,_\#,测度前推 · 覆盖上的底投影, \widehat\pi_\#\widehat\mu
+基线,U008,sections/03-conjugate-points/30-fourier.tex,28,5,_\#,测度前推 · 单位切丛覆盖," \Pi_\#\widehat\mu=\mu,\qquad"
+基线,U008,sections/03-conjugate-points/30-fourier.tex,29,5,_\#,测度前推 · 单位切丛覆盖, \Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+基线,U008,sections/03-conjugate-points/30-fourier.tex,67,27,_\#,测度前推 · 纤维角平移,$(\theta\mapsto\theta+\pi)_\#\mu_x=\mu_x$ almost everywhere
+基线,U009,sections/03-conjugate-points/40-support-proof.tex,77,66,^*,向量场拉回,"the flow preserve $\LiouvilleProb{g}$, each $Y_t=(\geoflow{g}{t})^*V$ is divergence free."
+基线,U009,sections/03-conjugate-points/40-support-proof.tex,98,27,_\#,测度前推 · 单位切丛覆盖,The oriented case and $\Pi_\#\widehat\mu=\mu$ now give
+基线,U010,sections/04-rigidity/00-opening.tex,1,50,_\#,测度前推 · 底投影,"If $\mu\in\Prob(S^gM)$ is flow invariant and $\pi_\#\mu=\dd\Ar{g}/\Ar{g}$, must"
+基线,U010,sections/04-rigidity/00-opening.tex,12,54,_\#,测度前推 · 反演,in \eqref{eq:averages} has the additional symmetry $R_\#\mu=\mu$.
+基线,U011,sections/04-rigidity/10-regularity.tex,36,18,^*,线性对偶空间,"$0\ne\xi\in(\R^2)^*$, we would like to integrate by parts in $\theta$, since"
+基线,U011,sections/04-rigidity/10-regularity.tex,45,8,\dd x_z,一般点微分,"Since $\dd x_z$ maps onto $\R^2$ with kernel $\R X(z)$,"
+基线,U011,sections/04-rigidity/10-regularity.tex,46,36,^*,线性对偶空间,each unit covector $\omega\in(\R^2)^*$ pulls back to a nonzero
+基线,U011,sections/04-rigidity/10-regularity.tex,47,23,\dd x_z,一般点微分,covector $\xi_\omega=(\dd x_z)^*\omega$ annihilating $X(z)$. By
+基线,U011,sections/04-rigidity/10-regularity.tex,47,31,^*,点微分的对偶,covector $\xi_\omega=(\dd x_z)^*\omega$ annihilating $X(z)$. By
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,32,12,\flat,度量对偶,"and let $v^\flat:=g_x(v,\cdot)\in T_x^*M$ be the metric dual of $v$."
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,32,38,^*,余切空间,"and let $v^\flat:=g_x(v,\cdot)\in T_x^*M$ be the metric dual of $v$."
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,34,12,\dd\pi_z,一般点微分,$\alpha_z=(\dd\pi_z)^*v^\flat$.
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,34,21,^*,点微分的对偶,$\alpha_z=(\dd\pi_z)^*v^\flat$.
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,34,25,\flat,度量对偶,$\alpha_z=(\dd\pi_z)^*v^\flat$.
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,40,28,\flat,度量对偶," \alpha_z(\zeta)=\langle v^\flat,\dd\pi_z\zeta\rangle"
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,40,34,\dd\pi_z,一般点微分," \alpha_z(\zeta)=\langle v^\flat,\dd\pi_z\zeta\rangle"
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,41,24,\dd\pi_z,一般点微分,"                =g_x(v,\dd\pi_z\zeta),\qquad \zeta\in T_z(S^gM)."
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,44,30,\dd\alpha,外微分或一形式,Thus $\alpha(X)=1$ and $\Ker(\dd\alpha)=\R X$.
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,46,21,\dd\alpha,外微分或一形式,so $\omega_\Sigma:=(\dd\alpha)|_\Sigma$ is a nondegenerate two-form
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,52,2,D_z\Phi,返回映射或其迭代的线性化, D_z\Phi(\zeta)=D_z\geoflow{g}{t}(\zeta)
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,52,17,D_z\geoflow{g}{t},测地流线性化, D_z\Phi(\zeta)=D_z\geoflow{g}{t}(\zeta)
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,53,18,\dd\tau_z,一般点微分,"                +\dd\tau_z(\zeta)\,X(\Phi(z))."
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,55,57,^*,接触形式拉回,"For fixed $t$, the Reeb flow satisfies $(\geoflow{g}{t})^*\alpha=\alpha$."
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,58,19,D_z\Phi,返回映射或其迭代的线性化," \alpha_{\Phi(z)}(D_z\Phi(\zeta))=\alpha_z(\zeta)+\dd\tau_z(\zeta),"
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,58,51,\dd\tau_z,一般点微分," \alpha_{\Phi(z)}(D_z\Phi(\zeta))=\alpha_z(\zeta)+\dd\tau_z(\zeta),"
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,60,6,^*,截面上微分形式的拉回, \Phi^*(\alpha|_\Sigma)=\alpha|_U+\dd\tau.
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,60,35,\dd\tau,外微分或一形式, \Phi^*(\alpha|_\Sigma)=\alpha|_U+\dd\tau.
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,64,6,^*,截面上微分形式的拉回, \Phi^*\omega_\Sigma=\dd(\alpha|_U+\dd\tau)=\omega_\Sigma|_U
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,64,36,\dd\tau,外微分或一形式, \Phi^*\omega_\Sigma=\dd(\alpha|_U+\dd\tau)=\omega_\Sigma|_U
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,69,4,D_p\Phi,返回映射或其迭代的线性化," A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma,\qquad"
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,70,7,D_p\Phi,返回映射或其迭代的线性化, \Det D_p\Phi=1.
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,84,59,D_p\Phi,返回映射或其迭代的线性化,\caption{One circuit around $\Gamma$ and the action of $A=D_p\Phi$
+基线,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,173,40,D\Psi,返回映射或其迭代的线性化,"fixing zero, by uniform continuity of $D\Psi$ on a closed disk."
+基线,A025,figures/04-rigidity/20-hyperbolic-orbits/20-contact.tex,9,28,^*,余切空间,"  \node (C) at (83,0) {$T_x^*M$};"
+基线,A025,figures/04-rigidity/20-hyperbolic-orbits/20-contact.tex,10,29,^*,余切空间,"  \node (S) at (181,0) {$T_z^*(S^gM)$};"
+基线,A025,figures/04-rigidity/20-hyperbolic-orbits/20-contact.tex,11,42,\flat_g,度量对偶,  \draw[map] (T.east)--node[above=1bp] {$\flat_g$} (C.west);
+基线,A025,figures/04-rigidity/20-hyperbolic-orbits/20-contact.tex,12,43,\dd\pi_z,一般点微分,  \draw[map] (C.east)--node[above=1bp] {$(\dd\pi_z)^*$} (S.west);
+基线,A025,figures/04-rigidity/20-hyperbolic-orbits/20-contact.tex,12,52,^*,点微分的对偶,  \draw[map] (C.east)--node[above=1bp] {$(\dd\pi_z)^*$} (S.west);
+基线,A025,figures/04-rigidity/20-hyperbolic-orbits/20-contact.tex,14,25,\flat,度量对偶,"  \node at (83,-19) {$v^\flat$};"
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,19,13,D_p\Phi,返回映射或其迭代的线性化, \Det\bigl((D_p\Phi)^k-I\bigr)\ne0\qquad(k\ge1).
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,91,57,D_0\Phi,返回映射或其迭代的线性化,"fixed point in which $\omega_\Sigma=\dd x\wedge\dd y$, $D_0\Phi$ is"
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,97,23,\dd E_z,一般点微分," E(z)=O(|z|^4),\qquad \dd E_z=O(|z|^3)."
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,147,49,D_w\Phi,返回映射或其迭代的线性化,"with $q\ge1$ and the cycle stays in the chart, $D_w\Phi^q$ has no"
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,162,50,\dd E_{w/\sqrt q},一般点微分,"$\sqrt q\,E(w/\sqrt q)$ and its differential is $\dd E_{w/\sqrt q}$."
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,177,15,D\Phi,返回映射或其迭代的线性化,"Both $A$ and $D\Phi_q$ have norm at most $1+C/q$, so products"
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,217,47,^*,截面上微分形式的拉回,"origin mapped into the coordinate chart, $\Phi^*\lambda_q-\lambda_q$"
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,222,10,^*,截面上微分形式的拉回, (\Phi^q)^*\lambda_q-\lambda_q
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,223,27,^*,截面上微分形式的拉回, =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,223,34,^*,截面上微分形式的拉回, =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,236,8,_*,角参数下标,$\theta_*$ gives $\Tr(D\Phi_q^q)=2+\Theta_s\delta'(\theta_*)>2$.
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,236,23,D\Phi,返回映射或其迭代的线性化,$\theta_*$ gives $\Tr(D\Phi_q^q)=2+\Theta_s\delta'(\theta_*)>2$.
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,236,58,_*,角参数下标,$\theta_*$ gives $\Tr(D\Phi_q^q)=2+\Theta_s\delta'(\theta_*)>2$.
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,249,7,D\Phi,返回映射或其迭代的线性化,"$\Det D\Phi_q^q=1$, so"
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,252,8,D\Phi,返回映射或其迭代的线性化, 2-\Tr(D\Phi_q^q)
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,253,11,D\Phi,返回映射或其迭代的线性化,   &=\Det(D\Phi_q^q-I)\\
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,261,42,_*,角参数下标,in both directions. Choose a zero $\theta_*$ at which $\delta'$
+基线,A014,figures/04-rigidity/40-finding-orbit/20-angular-closure.tex,41,34,_*,角参数下标,"  \node[below] at (45,7) {$\theta_*$};"
+基线,A014,figures/04-rigidity/40-finding-orbit/20-angular-closure.tex,56,47,_*,角参数下标,"  \node[below right=1.6bp] at (45,58) {$\theta_*$};"
+基线,A014,figures/04-rigidity/40-finding-orbit/20-angular-closure.tex,59,49,_*,角参数下标,"  \node[CloseGreen] at (40,101) {$\delta'(\theta_*)>0$};"
+基线,U015,sections/04-rigidity/50-density.tex,26,61,^*,度量拉回,"nonorientable surface. If $g$ is Kupka--Smale, then so is $p^*g$."
+基线,U015,sections/04-rigidity/50-density.tex,57,2,\dd\Pi_{\widehat z},一般点微分, \dd\Pi_{\widehat z}\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+基线,U015,sections/04-rigidity/50-density.tex,61,29,\dd\Pi_{\widehat z},一般点微分,Transversality lifts since $\dd\Pi_{\widehat z}$ is an isomorphism
+基线,U015,sections/04-rigidity/50-density.tex,88,8,D_z\Phi,返回映射或其迭代的线性化,"Since $D_z\Phi_g-I$ is invertible, the implicit function theorem"
+基线,U015,sections/04-rigidity/50-density.tex,147,52,\dd\iota_x,一般点微分,$M$ and identify each $T_xM$ with its image under $\dd\iota_x$.
+基线,U015,sections/04-rigidity/50-density.tex,152,11,\dd\iota_j,外微分或一形式,$v=\sum_j(\dd\iota_j)_x(v)P_xe_j$. Hence
+基线,U015,sections/04-rigidity/50-density.tex,154,22,\dd\iota_j,外微分或一形式," g=\sum_{j,k}a_{jk}\,\dd\iota_j\otimes\dd\iota_k,\qquad"
+基线,U015,sections/04-rigidity/50-density.tex,154,39,\dd\iota_k,外微分或一形式," g=\sum_{j,k}a_{jk}\,\dd\iota_j\otimes\dd\iota_k,\qquad"
+基线,U015,sections/04-rigidity/50-density.tex,157,8,\dd\iota_j,外微分或一形式,"Since $\dd\iota_j$ is analytic, only the scalar coefficients need"
+基线,U015,sections/04-rigidity/50-density.tex,197,2,D_w\Phi,返回映射或其迭代的线性化, D_w\Phi^q(\xi)
+基线,U015,sections/04-rigidity/50-density.tex,198,3,D_w\geoflow{g_0}{T},测地流线性化," =D_w\geoflow{g_0}{T}(\xi)+(\dd\tau_q)_w(\xi)\,X(w)."
+基线,U015,sections/04-rigidity/50-density.tex,198,29,\dd\tau_q,一般点微分," =D_w\geoflow{g_0}{T}(\xi)+(\dd\tau_q)_w(\xi)\,X(w)."
+基线,U015,sections/04-rigidity/50-density.tex,203,29,D_w\Phi,返回映射或其迭代的线性化,"of $w$, the eigenvalues of $D_w\Phi^q$ are the corresponding"
+基线,U015,sections/04-rigidity/50-density.tex,215,3,^*,度量拉回,"$p^*g_0$ is Kupka--Smale, by Lemma~\ref{lem:cover-ks} in the"
+基线,U015,sections/04-rigidity/50-density.tex,217,15,^*,度量拉回,$\mathcal K_{p^*g_0}$ since the normal Jacobi equation is unchanged.
+基线,U015,sections/04-rigidity/50-density.tex,222,48,^*,度量拉回,Lemma~\ref{lem:analytic-approx}. The metrics $p^*g_j$ are analytic
+基线,U015,sections/04-rigidity/50-density.tex,223,48,^*,度量拉回,in the lifted atlas and converge smoothly to $p^*g_0$.
+基线,U015,sections/04-rigidity/50-density.tex,233,23,^*,度量拉回,lies in $\mathcal K_{p^*g_j}$ and has a transverse homoclinic
+基线,U015,sections/04-rigidity/50-density.tex,235,15,^*,度量拉回,$\mathcal P_{p^*g_j}=\{\LiouvilleProb{p^*g_j}\}$.
+基线,U015,sections/04-rigidity/50-density.tex,235,40,^*,度量拉回,$\mathcal P_{p^*g_j}=\{\LiouvilleProb{p^*g_j}\}$.
+基线,A016,figures/04-rigidity/50-density/20-density.tex,13,29,^*,度量拉回,"  \node (pg) at (192,73) {$p^*g_0$};"
+基线,A016,figures/04-rigidity/50-density/20-density.tex,15,29,^*,度量拉回,"  \node (pj) at (192,35) {$p^*g_j$};"
+基线,A016,figures/04-rigidity/50-density/20-density.tex,16,47,^*,度量拉回,"  \draw[map,LiftBlue] (g)--node[above=1bp] {$p^*$}(pg);"
+基线,A016,figures/04-rigidity/50-density/20-density.tex,17,47,^*,度量拉回,"  \draw[map,LiftBlue] (j)--node[above=1bp] {$p^*$}(pj);"
+基线,A016,figures/04-rigidity/50-density/20-density.tex,21,44,^*,度量拉回,"  \node (prig) at (192,-23) {$\mathcal P_{p^*g_j}=\{\LiouvilleProb{p^*g_j}\}$};"
+基线,A016,figures/04-rigidity/50-density/20-density.tex,21,69,^*,度量拉回,"  \node (prig) at (192,-23) {$\mathcal P_{p^*g_j}=\{\LiouvilleProb{p^*g_j}\}$};"
+基线,U017,sections/05-currents/10-currents.tex,96,12,_*,覆盖对合在 currents 上的作用,Write $\tau_*$ for the action of the covering involution $\tau$ on
+基线,U017,sections/05-currents/10-currents.tex,98,6,_\#,测度前推 · 端点对映射,"is $F_\#$, where $F$ is the map on unordered endpoint pairs induced"
+基线,U017,sections/05-currents/10-currents.tex,104,20,_*,覆盖对合在 currents 上的作用,$Jc=\widehat c+\tau_*\widehat c$.
+基线,U017,sections/05-currents/10-currents.tex,115,34,_*,覆盖对合在 currents 上的作用, =\frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)
+基线,U018,sections/05-currents/20-liouville-current.tex,78,5,_\#,测度前推 · 底投影,$\pi_\#(\Liouville{g}/(2\pi))=\dd\Ar{g}$.
+基线,U019,sections/05-currents/30-angular-rigidity.tex,8,8,_\#,测度前推 · 底投影,"    \pi_\#\nu=\dd\Ar{g},"
+基线,U019,sections/05-currents/30-angular-rigidity.tex,82,31,_\#,测度前推 · 底投影,We now use the hypothesis $\pi_\#\nu=\dd\Ar{g}$ to write
+基线,U019,sections/05-currents/30-angular-rigidity.tex,95,35,_\#,测度前推 · 缩放与平行移动," \bigl((y,u)\mapsto(\zeta,w)\bigr)_\#"
+基线,U019,sections/05-currents/30-angular-rigidity.tex,167,16,_\#,测度前推 · 反演,"modes. Since $R_\#\nu_n=\nu_n$, we have $R_\#\nu=\nu$."
+基线,U019,sections/05-currents/30-angular-rigidity.tex,167,43,_\#,测度前推 · 反演,"modes. Since $R_\#\nu_n=\nu_n$, we have $R_\#\nu=\nu$."
+基线,U021,sections/06-selection/10-minimizers.tex,67,2,\dd\delta_x,一般点微分,$\dd\delta_x$. The segment thus projects
+基线,U021,sections/06-selection/10-minimizers.tex,98,22,_\#,测度前推 · 底投影," =\int_M f_i\,\dd(\pi_\#\orbmeas{\gamma_c(g_t)})"
+基线,U022,sections/06-selection/20-selection.tex,10,19,_\#,测度前推 · 逆径向映射, (\rho_{h_j}^{-1})_\#
+基线,U022,sections/06-selection/20-selection.tex,12,30,_\#,测度前推 · 逆径向映射, \rightharpoonup(\rho_g^{-1})_\#\LiouvilleProb{g}.
+基线,U022,sections/06-selection/20-selection.tex,95,5,_\#,测度前推 · 底投影," \pi_\#\nu_m\rightharpoonup\dd\Ar{g},\qquad"
+基线,U022,sections/06-selection/20-selection.tex,99,35,_*,参考度量下标,weak relative compactness on $S^{g_*}M$. By Lemma~\ref{lem:closed-graph}
+基线,U023,sections/06-selection/30-closing.tex,41,36,\dd F_j,一般点微分,(a) $F_j$ sends $x$ to $x_j$ and $(\dd F_j)_x$ sends $v$ to $v_j$.
+基线,U023,sections/06-selection/30-closing.tex,42,22,TF_j,切丛映射,(b) The tangent map $TF_j$ sends $z$ to $z_j$ and intertwines
+基线,U023,sections/06-selection/30-closing.tex,57,3,\dd F_j,一般点微分,$(\dd F_j)_x(v)=v+\beta(v)(v_j-v)=v_j$ (Figure~\ref{fig:closing}(a)).
+基线,U023,sections/06-selection/30-closing.tex,61,13,^*,度量拉回,Set $g_j=F_j^*h_j$. Then $g_j\to g$ smoothly and
+基线,U023,sections/06-selection/30-closing.tex,63,18,TF_j,切丛映射,"The tangent map $TF_j(y,w)=(F_j(y),(\dd F_j)_y(w))$ conjugates"
+基线,U023,sections/06-selection/30-closing.tex,63,37,\dd F_j,一般点微分,"The tangent map $TF_j(y,w)=(F_j(y),(\dd F_j)_y(w))$ conjugates"
+基线,U023,sections/06-selection/30-closing.tex,65,8,TF_j,切丛映射,"Since $TF_j(z)=z_j$, we have $\geoflow{g_j}{T_j}z=z$."
+基线,A022,figures/06-selection/30-closing/10-closing.tex,48,33,\dd F_j,一般点微分," node[pos=.6,right=5bp,halo] {$(\dd F_j)_x$};"
+基线,A022,figures/06-selection/30-closing/10-closing.tex,58,39,TF_j,切丛映射, \draw[thinarr] (A)--node[left=3bp] {$TF_j$} (D);
+基线,A022,figures/06-selection/30-closing/10-closing.tex,59,40,TF_j,切丛映射, \draw[thinarr] (C)--node[right=3bp] {$TF_j$} (E);
+基线,A022,figures/06-selection/30-closing/10-closing.tex,61,27,^*,度量拉回," \node at (0,24) {$g_j=F_j^*h_j,\qquad TF_j(z)=z_j$};"
+基线,A022,figures/06-selection/30-closing/10-closing.tex,61,40,TF_j,切丛映射," \node at (0,24) {$g_j=F_j^*h_j,\qquad TF_j(z)=z_j$};"
+基线,U025,sections/07-consequences/20-quotient.tex,12,15,_\#,测度前推 · 商映射,$\lambda:=\chi_\#\LiouvilleProb{g}$ satisfies $(\psi_t)_\#\lambda=\lambda$.
+基线,U025,sections/07-consequences/20-quotient.tex,12,56,_\#,测度前推 · 商流,$\lambda:=\chi_\#\LiouvilleProb{g}$ satisfies $(\psi_t)_\#\lambda=\lambda$.
+基线,U025,sections/07-consequences/20-quotient.tex,119,40,_\#,测度前推 · 商映射,"lifts, continuity of $\chi$ gives $\chi_\#\nu=\lambda$. Uniqueness"
+基线,U025,sections/07-consequences/20-quotient.tex,125,5,_\#,测度前推 · 单位切丛覆盖,$\Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}$.
+定稿,U003,sections/01-introduction/20-outline.tex,22,38,^*,向量场拉回,                 Y_t=(\geoflow{g}{t})^*V.
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,71,2,\dd F_x,一般点微分," \dd F_x\colon T_xM\longrightarrow T_{F(x)}N,\qquad"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,72,3,\dd F_x,一般点微分, (\dd F_x)^*\colon T_{F(x)}^*N\longrightarrow T_x^*M.
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,72,11,^*,点微分的对偶, (\dd F_x)^*\colon T_{F(x)}^*N\longrightarrow T_x^*M.
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,72,28,^*,余切空间, (\dd F_x)^*\colon T_{F(x)}^*N\longrightarrow T_x^*M.
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,72,50,^*,余切空间, (\dd F_x)^*\colon T_{F(x)}^*N\longrightarrow T_x^*M.
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,75,2,D_z\geoflow{g}{t},测地流线性化,$D_z\geoflow{g}{t}$. We write $F^*$ for pullback of forms and covariant
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,75,33,^*,形式或协变张量拉回,$D_z\geoflow{g}{t}$. We write $F^*$ for pullback of forms and covariant
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,76,16,^*,形式或协变张量拉回,"tensors, so $(F^*\omega)_x=(\dd F_x)^*\omega_{F(x)}$ for a one-form $\omega$."
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,76,29,\dd F_x,一般点微分,"tensors, so $(F^*\omega)_x=(\dd F_x)^*\omega_{F(x)}$ for a one-form $\omega$."
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,76,37,^*,点微分的对偶,"tensors, so $(F^*\omega)_x=(\dd F_x)^*\omega_{F(x)}$ for a one-form $\omega$."
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,79,53,_\#,测度前推 · 一般 Borel 映射,"and a Borel measure $\mu$ on $M$, the pushforward $F_\#\mu$ is given by"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,81,4,_\#,测度前推 · 一般 Borel 映射," (F_\#\mu)(A)=\mu(F^{-1}(A)),\qquad"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,82,17,_\#,测度前推 · 一般 Borel 映射," \int_N f\,\dd(F_\#\mu)=\int_M(f\circ F)\,\dd\mu"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,98,5,_\#,测度前推 · 底投影,$\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$. We say that its
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,105,11,_\#,测度前推 · 底投影,Since $\pi_\#\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$\label{rem:equidistribution} by
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,128,22,_\#,测度前推 · 测地流,"    $(\geoflow{g}{t})_\#\mu=\mu$ for all $t\in\R$,"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,130,7,_\#,测度前推 · 反演,"    $R_\#\mu=\mu$,"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,132,9,_\#,测度前推 · 底投影,    $\pi_\#\mu=\dd\Ar{g}/\Ar{g}$.
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,142,5,_\#,测度前推 · 底投影,$\pi_\#\orbmeas{\gamma}=\gamma_\#(\dd t)$. Periodicity and
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,142,31,_\#,测度前推 · 轨道弧长,$\pi_\#\orbmeas{\gamma}=\gamma_\#(\dd t)$. Periodicity and
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,154,54,_*,参考度量下标,"When varying the metric, we fix a reference metric $g_*$ and"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,155,15,_*,参考度量下标,identify $S^{g_*}M$ with $S^gM$ by the radial map
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,160,34,_\#,测度前推 · 逆径向映射,$\nu$ on $S^gM$ to $(\rho_g^{-1})_\#\nu$ on $S^{g_*}M$
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,160,50,_*,参考度量下标,$\nu$ on $S^gM$ to $(\rho_g^{-1})_\#\nu$ on $S^{g_*}M$
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,163,15,_*,参考度量下标,on $\Prob(S^{g_*}M)$.
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,168,51,_*,参考度量下标,\caption{Comparing unit tangent bundles. (a) In $g_*$-orthonormal
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,172,19,_*,参考度量下标,is tested on $S^{g_*}M$ after pushing the measures forward.}
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,178,46,_\#,测度前推 · 底投影,"converge weakly to $\nu$ on $S^gM$. Then $\pi_\#\nu_j\rightharpoonup\pi_\#\nu$,"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,178,72,_\#,测度前推 · 底投影,"converge weakly to $\nu$ on $S^gM$. Then $\pi_\#\nu_j\rightharpoonup\pi_\#\nu$,"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,200,50,_*,参考度量下标,therefore closed in the compact space $\Prob(S^{g_*}M)$.
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,205,23,_\#,测度前推 · 底投影,"and reversal, and $\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$,"
+定稿,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,23,51,_*,参考度量下标,"   \node[RadBlue,below right] at (304:41) {$S_x^{g_*}M$};"
+定稿,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,29,32,_*,参考度量下标,"   \node (ref) at (0,93) {$S^{g_*}M$};"
+定稿,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,37,39,_\#,测度前推 · 逆径向映射,"   \node at (0,13) {$(\rho_{g_j}^{-1})_\#\nu_j\rightharpoonup"
+定稿,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,38,37,_\#,测度前推 · 逆径向映射,                       (\rho_g^{-1})_\#\nu$};
+定稿,U006,sections/03-conjugate-points/10-jacobi.tex,83,19,^*,线性对偶空间,all of $\mathcal J^*$. Dividing by $c_s+c_-+c_+$ gives the barycentric
+定稿,A005,figures/03-conjugate-points/10-jacobi/10-three-times.tex,88,45,^*,线性对偶空间,"  \node[above right] at (35,33) {$\mathcal J^*$};"
+定稿,U007,sections/03-conjugate-points/20-transport.tex,21,12,^*,余切空间,$\xi\in T_z^*(S^gM)$ set
+定稿,U007,sections/03-conjugate-points/20-transport.tex,24,12,D_z\geoflow{g}{t},测地流线性化,"  Y_t(z)&=(D_z\geoflow{g}{t})^{-1}V(z_t)\in T_z(S^gM),\\"
+定稿,U007,sections/03-conjugate-points/20-transport.tex,25,17,D_z\geoflow{g}{t},测地流线性化,  \xi_t&=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi\in T_{z_t}^*(S^gM).
+定稿,U007,sections/03-conjugate-points/20-transport.tex,25,46,^*,逆微分的对偶,  \xi_t&=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi\in T_{z_t}^*(S^gM).
+定稿,U007,sections/03-conjugate-points/20-transport.tex,25,62,^*,余切空间,  \xi_t&=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi\in T_{z_t}^*(S^gM).
+定稿,U007,sections/03-conjugate-points/20-transport.tex,41,38,^*,向量场拉回,Differentiating $Y_t=(\geoflow{g}{t})^*V$
+定稿,U007,sections/03-conjugate-points/20-transport.tex,45,24,^*,向量场拉回," Y'_t&=(\geoflow{g}{t})^*[X,V]=-(\geoflow{g}{t})^*H,\\"
+定稿,U007,sections/03-conjugate-points/20-transport.tex,45,49,^*,向量场拉回," Y'_t&=(\geoflow{g}{t})^*[X,V]=-(\geoflow{g}{t})^*H,\\"
+定稿,U007,sections/03-conjugate-points/20-transport.tex,46,26,^*,向量场拉回," Y''_t&=-(\geoflow{g}{t})^*[X,H]"
+定稿,U007,sections/03-conjugate-points/20-transport.tex,67,38,D_z\geoflow{g}{t},测地流线性化,(b) The square expresses $\xi_t\circ D_z\geoflow{g}{t}=\xi$.}
+定稿,A006,figures/03-conjugate-points/20-transport/10-transport.tex,48,37,D_z\geoflow{g}{t},测地流线性化," \node[TrRed,above] at (109,122) {$(D_z\geoflow{g}{t})^{-1}$};"
+定稿,A006,figures/03-conjugate-points/20-transport/10-transport.tex,55,64,D_z\geoflow{g}{t},测地流线性化,"  \draw[map,shorten <=3bp,shorten >=3bp] (P)--node[above=3bp]{$D_z\geoflow{g}{t}$}(Q);"
+定稿,U008,sections/03-conjugate-points/30-fourier.tex,11,40,^*,度量拉回,"orientation double cover, $\widehat g=p^*g$ and"
+定稿,U008,sections/03-conjugate-points/30-fourier.tex,13,44,\dd p_{\widehat x},一般点微分,"$\Pi(\widehat x,\widehat v)=(p(\widehat x),\dd p_{\widehat x}\widehat v)$."
+定稿,U008,sections/03-conjugate-points/30-fourier.tex,25,13,_\#,测度前推 · 覆盖上的底投影, \widehat\pi_\#\widehat\mu
+定稿,U008,sections/03-conjugate-points/30-fourier.tex,28,5,_\#,测度前推 · 单位切丛覆盖," \Pi_\#\widehat\mu=\mu,\qquad"
+定稿,U008,sections/03-conjugate-points/30-fourier.tex,29,5,_\#,测度前推 · 单位切丛覆盖, \Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+定稿,U008,sections/03-conjugate-points/30-fourier.tex,67,27,_\#,测度前推 · 纤维角平移,$(\theta\mapsto\theta+\pi)_\#\mu_x=\mu_x$ almost everywhere
+定稿,U009,sections/03-conjugate-points/40-support-proof.tex,77,66,^*,向量场拉回,"the flow preserve $\LiouvilleProb{g}$, each $Y_t=(\geoflow{g}{t})^*V$ is divergence free."
+定稿,U009,sections/03-conjugate-points/40-support-proof.tex,98,27,_\#,测度前推 · 单位切丛覆盖,The oriented case and $\Pi_\#\widehat\mu=\mu$ now give
+定稿,U011,sections/04-rigidity/10-regularity.tex,55,50,^*,线性对偶空间,Consider a transverse frequency $0\ne\xi\in(\R^2)^*$.
+定稿,U011,sections/04-rigidity/10-regularity.tex,70,8,\dd x_z,一般点微分,"Since $\dd x_z$ maps onto $\R^2$ with kernel $\R X(z)$,"
+定稿,U011,sections/04-rigidity/10-regularity.tex,71,36,^*,线性对偶空间,each unit covector $\omega\in(\R^2)^*$ pulls back to a nonzero
+定稿,U011,sections/04-rigidity/10-regularity.tex,72,23,\dd x_z,一般点微分,covector $\xi_\omega=(\dd x_z)^*\omega$ annihilating $X(z)$. By
+定稿,U011,sections/04-rigidity/10-regularity.tex,72,31,^*,点微分的对偶,covector $\xi_\omega=(\dd x_z)^*\omega$ annihilating $X(z)$. By
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,44,30,\flat,度量对偶,"For $z=(x,v)\in S^gM$ let $v^\flat:=g_x(v,\cdot)\in T_x^*M$ be the metric dual of $v$."
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,44,56,^*,余切空间,"For $z=(x,v)\in S^gM$ let $v^\flat:=g_x(v,\cdot)\in T_x^*M$ be the metric dual of $v$."
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,46,12,\dd\pi_z,一般点微分,$\alpha_z=(\dd\pi_z)^*v^\flat$.
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,46,21,^*,点微分的对偶,$\alpha_z=(\dd\pi_z)^*v^\flat$.
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,46,25,\flat,度量对偶,$\alpha_z=(\dd\pi_z)^*v^\flat$.
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,52,28,\flat,度量对偶," \alpha_z(\zeta)=\langle v^\flat,\dd\pi_z\zeta\rangle"
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,52,34,\dd\pi_z,一般点微分," \alpha_z(\zeta)=\langle v^\flat,\dd\pi_z\zeta\rangle"
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,53,24,\dd\pi_z,一般点微分,"                =g_x(v,\dd\pi_z\zeta),\qquad \zeta\in T_z(S^gM)."
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,56,30,\dd\alpha,外微分或一形式,Thus $\alpha(X)=1$ and $\Ker(\dd\alpha)=\R X$.
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,58,21,\dd\alpha,外微分或一形式,so $\omega_\Sigma:=(\dd\alpha)|_\Sigma$ is a nondegenerate two-form
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,64,2,D_z\Phi,返回映射或其迭代的线性化, D_z\Phi(\zeta)=D_z\geoflow{g}{t}(\zeta)
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,64,17,D_z\geoflow{g}{t},测地流线性化, D_z\Phi(\zeta)=D_z\geoflow{g}{t}(\zeta)
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,65,18,\dd\tau_z,一般点微分,"                +\dd\tau_z(\zeta)\,X(\Phi(z))."
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,67,57,^*,接触形式拉回,"For fixed $t$, the Reeb flow satisfies $(\geoflow{g}{t})^*\alpha=\alpha$."
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,70,19,D_z\Phi,返回映射或其迭代的线性化," \alpha_{\Phi(z)}(D_z\Phi(\zeta))=\alpha_z(\zeta)+\dd\tau_z(\zeta),"
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,70,51,\dd\tau_z,一般点微分," \alpha_{\Phi(z)}(D_z\Phi(\zeta))=\alpha_z(\zeta)+\dd\tau_z(\zeta),"
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,72,6,^*,截面上微分形式的拉回, \Phi^*(\alpha|_\Sigma)=\alpha|_U+\dd\tau.
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,72,35,\dd\tau,外微分或一形式, \Phi^*(\alpha|_\Sigma)=\alpha|_U+\dd\tau.
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,76,6,^*,截面上微分形式的拉回, \Phi^*\omega_\Sigma=\dd(\alpha|_U+\dd\tau)=\omega_\Sigma|_U
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,76,36,\dd\tau,外微分或一形式, \Phi^*\omega_\Sigma=\dd(\alpha|_U+\dd\tau)=\omega_\Sigma|_U
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,81,4,D_p\Phi,返回映射或其迭代的线性化," A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma,\qquad"
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,82,7,D_p\Phi,返回映射或其迭代的线性化, \Det D_p\Phi=1.
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,99,59,D_p\Phi,返回映射或其迭代的线性化,\caption{One circuit around $\Gamma$ and the action of $A=D_p\Phi$
+定稿,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,196,40,D\Psi,返回映射或其迭代的线性化,"fixing zero, by uniform continuity of $D\Psi$ on a closed disk."
+定稿,A025,figures/04-rigidity/20-hyperbolic-orbits/20-contact.tex,9,28,^*,余切空间,"  \node (C) at (83,0) {$T_x^*M$};"
+定稿,A025,figures/04-rigidity/20-hyperbolic-orbits/20-contact.tex,10,29,^*,余切空间,"  \node (S) at (181,0) {$T_z^*(S^gM)$};"
+定稿,A025,figures/04-rigidity/20-hyperbolic-orbits/20-contact.tex,11,42,\flat_g,度量对偶,  \draw[map] (T.east)--node[above=1bp] {$\flat_g$} (C.west);
+定稿,A025,figures/04-rigidity/20-hyperbolic-orbits/20-contact.tex,12,43,\dd\pi_z,一般点微分,  \draw[map] (C.east)--node[above=1bp] {$(\dd\pi_z)^*$} (S.west);
+定稿,A025,figures/04-rigidity/20-hyperbolic-orbits/20-contact.tex,12,52,^*,点微分的对偶,  \draw[map] (C.east)--node[above=1bp] {$(\dd\pi_z)^*$} (S.west);
+定稿,A025,figures/04-rigidity/20-hyperbolic-orbits/20-contact.tex,14,25,\flat,度量对偶,"  \node at (83,-19) {$v^\flat$};"
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,29,13,D_p\Phi,返回映射或其迭代的线性化, \Det\bigl((D_p\Phi)^k-I\bigr)\ne0\qquad(k\ge1).
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,69,47,D_{z_0}\Phi,返回映射或其迭代的线性化,                      \lambda_1\lambda_2=\Det D_{z_0}\Phi=1.
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,71,8,D_{z_0}\Phi,返回映射或其迭代的线性化,"Since $D_{z_0}\Phi$ is real, the multipliers are either both real or"
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,144,23,\dd E_z,一般点微分," E(z)=O(|z|^4),\qquad \dd E_z=O(|z|^3)."
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,218,49,D_w\Phi,返回映射或其迭代的线性化,"with $q\ge1$ and the cycle stays in the chart, $D_w\Phi^q$ has no"
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,238,50,\dd E_{w/\sqrt q},一般点微分,"$\sqrt q\,E(w/\sqrt q)$ and its differential is $\dd E_{w/\sqrt q}$."
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,254,15,D\Phi,返回映射或其迭代的线性化,"Both $A$ and $D\Phi_q$ have norm at most $1+C/q$, so products"
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,257,22,"D_{\Phi_q^j(\theta,s)}\Phi",返回映射或其迭代的线性化,"derivatives put $A_j=D_{\Phi_q^j(\theta,s)}\Phi_q$."
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,304,36,^*,截面上微分形式的拉回,"origin mapped into the chart, $\Phi^*\lambda_q-\lambda_q$ is"
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,309,10,^*,截面上微分形式的拉回, (\Phi^q)^*\lambda_q-\lambda_q
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,310,27,^*,截面上微分形式的拉回, =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,310,34,^*,截面上微分形式的拉回, =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,325,8,_*,角参数下标,$\theta_*$ gives $\Tr(D\Phi_q^q)=2+\Theta_s\delta'(\theta_*)>2$.
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,325,23,D\Phi,返回映射或其迭代的线性化,$\theta_*$ gives $\Tr(D\Phi_q^q)=2+\Theta_s\delta'(\theta_*)>2$.
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,325,58,_*,角参数下标,$\theta_*$ gives $\Tr(D\Phi_q^q)=2+\Theta_s\delta'(\theta_*)>2$.
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,337,13,D\Phi,返回映射或其迭代的线性化,"At a zero, $D\Phi_q^q$ is conjugate to the derivative of $\Phi^q$"
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,344,8,D\Phi,返回映射或其迭代的线性化, 2-\Tr(D\Phi_q^q)
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,345,11,D\Phi,返回映射或其迭代的线性化,   &=\Det(D\Phi_q^q-I)\\
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,355,15,_*,角参数下标,a zero $\theta_*$ at which $\delta'$ has the sign of $\Theta_s$
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,358,18,D\Phi,返回映射或其迭代的线性化,"             \Tr(D\Phi_q^q)=2+\Theta_s\,\delta'(\theta_*)>2 ,"
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,358,55,_*,角参数下标,"             \Tr(D\Phi_q^q)=2+\Theta_s\,\delta'(\theta_*)>2 ,"
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,395,2,D_w\Phi,返回映射或其迭代的线性化, D_w\Phi^q(\xi)
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,396,3,D_w\geoflow{g_0}{T},测地流线性化," =D_w\geoflow{g_0}{T}(\xi)+(\dd\tau_q)_w(\xi)\,X(w)."
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,396,29,\dd\tau_q,一般点微分," =D_w\geoflow{g_0}{T}(\xi)+(\dd\tau_q)_w(\xi)\,X(w)."
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,402,51,D_w\Phi,返回映射或其迭代的线性化,multiple of that period. Thus the eigenvalues of $D_w\Phi^q$
+定稿,A014,figures/04-rigidity/40-finding-orbit/20-angular-closure.tex,41,34,_*,角参数下标,"  \node[below] at (45,7) {$\theta_*$};"
+定稿,A014,figures/04-rigidity/40-finding-orbit/20-angular-closure.tex,56,47,_*,角参数下标,"  \node[below right=1.6bp] at (45,58) {$\theta_*$};"
+定稿,A014,figures/04-rigidity/40-finding-orbit/20-angular-closure.tex,59,49,_*,角参数下标,"  \node[CloseGreen] at (40,101) {$\delta'(\theta_*)>0$};"
+定稿,U015,sections/04-rigidity/50-density.tex,31,61,^*,度量拉回,"nonorientable surface. If $g$ is Kupka--Smale, then so is $p^*g$."
+定稿,U015,sections/04-rigidity/50-density.tex,62,2,\dd\Pi_{\widehat z},一般点微分, \dd\Pi_{\widehat z}\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+定稿,U015,sections/04-rigidity/50-density.tex,66,29,\dd\Pi_{\widehat z},一般点微分,Transversality lifts since $\dd\Pi_{\widehat z}$ is an isomorphism
+定稿,U015,sections/04-rigidity/50-density.tex,75,21,^*,度量拉回,of $\Gamma$. Then $p^*g_0$ is Kupka--Smale and $\widehat\Gamma$
+定稿,U015,sections/04-rigidity/50-density.tex,79,36,^*,度量拉回,$\widehat\Gamma\subset\mathcal K_{p^*g_0}$. Applying the theorem
+定稿,U015,sections/04-rigidity/50-density.tex,80,32,^*,度量拉回,of Contreras and Oliveira to $p^*g_0$ gives a homoclinic point
+定稿,U015,sections/04-rigidity/50-density.tex,115,44,D_z\Phi,返回映射或其迭代的线性化,"At $(h,w)=(g,z)$ the derivative in $w$ is $D_z\Phi_g-I$."
+定稿,U015,sections/04-rigidity/50-density.tex,118,7,D_z\Phi,返回映射或其迭代的线性化, \Det(D_z\Phi_g-I)\ne0.
+定稿,U015,sections/04-rigidity/50-density.tex,200,52,\dd\iota_x,一般点微分,$M$ and identify each $T_xM$ with its image under $\dd\iota_x$.
+定稿,U015,sections/04-rigidity/50-density.tex,205,11,\dd\iota_j,外微分或一形式,$v=\sum_j(\dd\iota_j)_x(v)P_xe_j$. Hence
+定稿,U015,sections/04-rigidity/50-density.tex,207,22,\dd\iota_j,外微分或一形式," g=\sum_{j,k}a_{jk}\,\dd\iota_j\otimes\dd\iota_k,\qquad"
+定稿,U015,sections/04-rigidity/50-density.tex,207,39,\dd\iota_k,外微分或一形式," g=\sum_{j,k}a_{jk}\,\dd\iota_j\otimes\dd\iota_k,\qquad"
+定稿,U015,sections/04-rigidity/50-density.tex,210,8,\dd\iota_j,外微分或一形式,"Since $\dd\iota_j$ is analytic, only the scalar coefficients need"
+定稿,U015,sections/04-rigidity/50-density.tex,234,15,^*,度量拉回,the flow of $p^*g_0$ has a hyperbolic orbit
+定稿,U015,sections/04-rigidity/50-density.tex,235,36,^*,度量拉回,$\widehat\Gamma\subset\mathcal K_{p^*g_0}$ with a transverse
+定稿,U015,sections/04-rigidity/50-density.tex,241,3,^*,度量拉回,$p^*g_j$ is analytic and $p^*g_j\to p^*g_0$ smoothly.
+定稿,U015,sections/04-rigidity/50-density.tex,241,28,^*,度量拉回,$p^*g_j$ is analytic and $p^*g_j\to p^*g_0$ smoothly.
+定稿,U015,sections/04-rigidity/50-density.tex,241,38,^*,度量拉回,$p^*g_j$ is analytic and $p^*g_j\to p^*g_0$ smoothly.
+定稿,U015,sections/04-rigidity/50-density.tex,243,44,^*,度量拉回,"orbit is hyperbolic, lies in $\mathcal K_{p^*g_j}$ and has a"
+定稿,U015,sections/04-rigidity/50-density.tex,268,50,_*,参考度量下标,to regard all measures as elements of $\Prob(S^{g_*}M)$ and
+定稿,U015,sections/04-rigidity/50-density.tex,277,15,_*,参考度量下标,of $\Prob(S^{g_*}M)$ gives a subsequence converging weakly to
+定稿,A016,figures/04-rigidity/50-density/20-density.tex,13,29,^*,度量拉回,"  \node (pg) at (192,73) {$p^*g_0$};"
+定稿,A016,figures/04-rigidity/50-density/20-density.tex,15,29,^*,度量拉回,"  \node (pj) at (192,35) {$p^*g_j$};"
+定稿,A016,figures/04-rigidity/50-density/20-density.tex,16,47,^*,度量拉回,"  \draw[map,LiftBlue] (g)--node[above=1bp] {$p^*$}(pg);"
+定稿,A016,figures/04-rigidity/50-density/20-density.tex,17,47,^*,度量拉回,"  \draw[map,LiftBlue] (j)--node[above=1bp] {$p^*$}(pj);"
+定稿,A016,figures/04-rigidity/50-density/20-density.tex,21,44,^*,度量拉回,"  \node (prig) at (192,-23) {$\mathcal P_{p^*g_j}=\{\LiouvilleProb{p^*g_j}\}$};"
+定稿,A016,figures/04-rigidity/50-density/20-density.tex,21,69,^*,度量拉回,"  \node (prig) at (192,-23) {$\mathcal P_{p^*g_j}=\{\LiouvilleProb{p^*g_j}\}$};"
+定稿,U017,sections/05-currents/10-currents.tex,96,12,_*,覆盖对合在 currents 上的作用,Write $\tau_*$ for the action of the covering involution $\tau$ on
+定稿,U017,sections/05-currents/10-currents.tex,98,6,_\#,测度前推 · 端点对映射,"is $F_\#$, where $F$ is the map on unordered endpoint pairs induced"
+定稿,U017,sections/05-currents/10-currents.tex,104,20,_*,覆盖对合在 currents 上的作用,$Jc=\widehat c+\tau_*\widehat c$.
+定稿,U017,sections/05-currents/10-currents.tex,115,34,_*,覆盖对合在 currents 上的作用, =\frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)
+定稿,U018,sections/05-currents/20-liouville-current.tex,78,5,_\#,测度前推 · 底投影,$\pi_\#(\Liouville{g}/(2\pi))=\dd\Ar{g}$.
+定稿,U019,sections/05-currents/30-angular-rigidity.tex,8,8,_\#,测度前推 · 底投影,"    \pi_\#\nu=\dd\Ar{g},"
+定稿,U019,sections/05-currents/30-angular-rigidity.tex,82,31,_\#,测度前推 · 底投影,We now use the hypothesis $\pi_\#\nu=\dd\Ar{g}$ to write
+定稿,U019,sections/05-currents/30-angular-rigidity.tex,95,35,_\#,测度前推 · 缩放与平行移动," \bigl((y,u)\mapsto(\zeta,w)\bigr)_\#"
+定稿,U019,sections/05-currents/30-angular-rigidity.tex,167,16,_\#,测度前推 · 反演,"modes. Since $R_\#\nu_n=\nu_n$, we have $R_\#\nu=\nu$."
+定稿,U019,sections/05-currents/30-angular-rigidity.tex,167,43,_\#,测度前推 · 反演,"modes. Since $R_\#\nu_n=\nu_n$, we have $R_\#\nu=\nu$."
+定稿,U021,sections/06-selection/10-minimizers.tex,67,2,\dd\delta_x,一般点微分,$\dd\delta_x$. The segment thus projects
+定稿,U021,sections/06-selection/10-minimizers.tex,98,22,_\#,测度前推 · 底投影," =\int_M f_i\,\dd(\pi_\#\orbmeas{\gamma_c(g_t)})"
+定稿,U022,sections/06-selection/20-selection.tex,10,19,_\#,测度前推 · 逆径向映射, (\rho_{h_j}^{-1})_\#
+定稿,U022,sections/06-selection/20-selection.tex,12,30,_\#,测度前推 · 逆径向映射, \rightharpoonup(\rho_g^{-1})_\#\LiouvilleProb{g}.
+定稿,U022,sections/06-selection/20-selection.tex,95,5,_\#,测度前推 · 底投影," \pi_\#\nu_m\rightharpoonup\dd\Ar{g},\qquad"
+定稿,U022,sections/06-selection/20-selection.tex,99,35,_*,参考度量下标,weak relative compactness on $S^{g_*}M$. By Lemma~\ref{lem:closed-graph}
+定稿,U023,sections/06-selection/30-closing.tex,41,36,\dd F_j,一般点微分,(a) $F_j$ sends $x$ to $x_j$ and $(\dd F_j)_x$ sends $v$ to $v_j$.
+定稿,U023,sections/06-selection/30-closing.tex,42,22,TF_j,切丛映射,(b) The tangent map $TF_j$ sends $z$ to $z_j$ and intertwines
+定稿,U023,sections/06-selection/30-closing.tex,57,3,\dd F_j,一般点微分,$(\dd F_j)_x(v)=v+\beta(v)(v_j-v)=v_j$ (Figure~\ref{fig:closing}(a)).
+定稿,U023,sections/06-selection/30-closing.tex,61,13,^*,度量拉回,Set $g_j=F_j^*h_j$. Then $g_j\to g$ smoothly and
+定稿,U023,sections/06-selection/30-closing.tex,63,18,TF_j,切丛映射,"The tangent map $TF_j(y,w)=(F_j(y),(\dd F_j)_y(w))$ conjugates"
+定稿,U023,sections/06-selection/30-closing.tex,63,37,\dd F_j,一般点微分,"The tangent map $TF_j(y,w)=(F_j(y),(\dd F_j)_y(w))$ conjugates"
+定稿,U023,sections/06-selection/30-closing.tex,65,8,TF_j,切丛映射,"Since $TF_j(z)=z_j$, we have $\geoflow{g_j}{T_j}z=z$."
+定稿,A022,figures/06-selection/30-closing/10-closing.tex,48,33,\dd F_j,一般点微分," node[pos=.6,right=5bp,halo] {$(\dd F_j)_x$};"
+定稿,A022,figures/06-selection/30-closing/10-closing.tex,58,39,TF_j,切丛映射, \draw[thinarr] (A)--node[left=3bp] {$TF_j$} (D);
+定稿,A022,figures/06-selection/30-closing/10-closing.tex,59,40,TF_j,切丛映射, \draw[thinarr] (C)--node[right=3bp] {$TF_j$} (E);
+定稿,A022,figures/06-selection/30-closing/10-closing.tex,61,27,^*,度量拉回," \node at (0,24) {$g_j=F_j^*h_j,\qquad TF_j(z)=z_j$};"
+定稿,A022,figures/06-selection/30-closing/10-closing.tex,61,40,TF_j,切丛映射," \node at (0,24) {$g_j=F_j^*h_j,\qquad TF_j(z)=z_j$};"
+定稿,U025,sections/07-consequences/20-quotient.tex,12,15,_\#,测度前推 · 商映射,$\lambda:=\chi_\#\LiouvilleProb{g}$ satisfies $(\psi_t)_\#\lambda=\lambda$.
+定稿,U025,sections/07-consequences/20-quotient.tex,12,56,_\#,测度前推 · 商流,$\lambda:=\chi_\#\LiouvilleProb{g}$ satisfies $(\psi_t)_\#\lambda=\lambda$.
+定稿,U025,sections/07-consequences/20-quotient.tex,119,40,_\#,测度前推 · 商映射,"lifts, continuity of $\chi$ gives $\chi_\#\nu=\lambda$. Uniqueness"
+定稿,U025,sections/07-consequences/20-quotient.tex,125,5,_\#,测度前推 · 单位切丛覆盖,$\Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}$.

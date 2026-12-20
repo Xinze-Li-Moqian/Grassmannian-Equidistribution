@@ -1,0 +1,153 @@
+\subsection{Analytic regularity}\label{sec:analytic-regularity}
+Proposition~\ref{prop:support} gives
+$\mathcal K_g\subseteq\supp\mu$ for every $\mu\in\mathcal P_g$.
+This inclusion tells us which open sets must have positive mass,
+but gives no value for that mass. To recover $\mu$ we return to
+the Fourier decomposition of Section~\ref{sec:fourier}.
+
+Suppose $M$ is oriented. For $\mu\in\mathcal P_g$ take $F$ as in
+\eqref{eq:positive-modes} with $f=\mu$ and set
+\[
+ u=\frac{F-1}{2}=\sum_{k\ge1}\mu_k,\qquad \mu_k=P_k\mu.
+\]
+By Lemma~\ref{lem:positive-modes},
+\[
+             Xu=0,\qquad u_0=0,\qquad \mu=1+2\Real u.
+\]
+Thus it suffices to prove that $u$ is constant on $S^gM$.
+A constant agrees with its zeroth mode, so it would be zero,
+and $1$ represents $\LiouvilleProb{g}$ in our pairing.
+
+At this stage $u$ is only a distribution. In particular, we
+cannot yet compare its values on two asymptotic orbits. We do
+know that the angular coefficients of $\mu$ have modulus at most
+one almost everywhere, by the disintegration in
+\eqref{eq:disintegration}. For an analytic metric this bound
+and the sign of the frequencies give the following regularity
+precisely where the three-time argument applies.
+
+\begin{lemma}\label{lem:analytic}
+Let $g$ be a real-analytic metric on a closed oriented surface.
+Suppose $u\in\mathcal D'(S^gM)$ satisfies $Xu=0$ and in every
+local oriented analytic angular chart
+\[
+ u(y,\theta)=\sum_{k\ge1}a_k(y)e^{ik\theta},
+ \qquad \sup_{k\ge1}\|a_k\|_{L^\infty(K)}<\infty
+\]
+for each compact subset $K$ of the base chart.
+Then $u$ is real analytic on $\mathcal K_g$.
+\end{lemma}
+\begin{proof}
+Flow invariance reduces the problem to two transverse variables.
+We shall estimate the Fourier transform in those variables by
+integrating in the fiber angle.
+
+Fix $z\in\mathcal K_g$. In an analytic flow box $(r,x)$ about
+$z$, with $x$ in a disk in $\R^2$, we have
+\[
+ X=\partial_r,\qquad \dd\LiouvilleProb{g}=b(x)\,\dd r\,\dd x,\qquad u=f(x),
+\]
+where $b$ is positive and analytic. Indeed, $\LiouvilleProb{g}$ and $u$ are
+invariant under the flow. Any test with zero integral in $r$
+for each $x$ is the $r$-derivative of a compactly supported test,
+so $u$ acts by pairing $bf$ with the integral of the test in $r$.
+
+Consider a transverse frequency $0\ne\xi\in(\R^2)^*$.
+In an angular chart $(y,\theta)$ the coefficients $a_k(y)$ need
+only be measurable, so we can integrate by parts only in $\theta$.
+Flow invariance allows us to transport the test to a chart about
+$\geoflow{g}{t}z$. Writing $R_t=(r,x)\circ\geoflow{g}{-t}$ and
+denoting its transverse component by $x_t$, we obtain the phase
+\[
+ k\theta-\langle\xi,x_t\rangle,\qquad
+ \partial_\theta(k\theta-\langle\xi,x_t\rangle)
+       = k-\langle\xi,\partial_\theta x_t\rangle .
+\]
+A negative pairing therefore makes the phase nonstationary for
+every $k\ge1$ with the same choice of $t$.
+
+Let $E=\{s,t_-,t_+\}$ be as in Lemma~\ref{lem:three-times}.
+Since $\dd x_z$ maps onto $\R^2$ with kernel $\R X(z)$,
+each unit covector $\omega\in(\R^2)^*$ pulls back to a nonzero
+covector $\xi_\omega=(\dd x_z)^*\omega$ annihilating $X(z)$. By
+Lemmas~\ref{lem:jacobi-transport} and~\ref{lem:three-times},
+\[
+ \langle\omega,\partial_\theta x_t(\geoflow{g}{t} z)\rangle
+       =\xi_\omega(Y_t(z))<0\qquad\text{for some }t\in E.
+\]
+We need this sign uniformly in the direction of $\xi$.
+The minimum over $E$ is continuous in $\omega$, so its maximum
+on the unit circle is $-2c<0$. For each $t\in E$ choose an oriented
+analytic angular rectangle $D_t$ about $\geoflow{g}{t}z$, compactly
+contained in the transported box, on which $\partial_\theta x_t$
+differs from its value at the center by at most $c$ in norm.
+Thus for each $\omega$ any time $t$ minimizing the pairing at
+the center satisfies $\langle\omega,\partial_\theta x_t\rangle\leq-c$
+throughout $D_t$. Shrink the original box so that its closure maps into $D_t$
+under $\geoflow{g}{t}$ for every $t\in E$.
+
+To obtain analytic bounds we localize separately for each
+number $L$ of integrations by parts. For $L\ge4$ take $B_L(r,x)=\alpha_L(r)\chi_L(x)$ smooth and
+compactly supported in this smaller box, with $\int\alpha_L=1$,
+$\chi_L=1$ on a fixed disk about $x(z)$ and
+\[
+ \|\partial^\beta B_L\|_\infty\le C(CL)^{|\beta|}
+ \qquad (|\beta|\le L).
+\]
+To obtain these bounds, convolve fixed smooth cutoffs with $L$
+mollifiers of radius $\varepsilon/L$ and mass one, taking
+$\varepsilon$ small. Each derivative can fall on a different
+mollifier at a cost of $CL$ in $L^1$.
+
+Choose a minimizing time $t$ for $\omega=\xi/|\xi|$.
+Transporting the test $B_L(r,x)e^{-i\langle\xi,x\rangle}$ by $\geoflow{g}{t}$
+and expanding $u$ in the angle, we obtain
+\[
+ \widehat{\chi_L bf}(\xi)=
+ \sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
+          e^{i(k\theta-\langle\xi,x_t(y,\theta)\rangle)}\,\dd\LiouvilleProb{g}(y,\theta).
+\]
+With $\lambda=k+|\xi|$, the choice of $t$ gives
+\[
+       p=\frac{k\theta-\langle\xi,x_t\rangle}{\lambda},\qquad
+       \partial_\theta p\ge\min(1,c).
+\]
+Using $p$ as the angular coordinate separates the frequency
+$\lambda$ from the amplitude.
+For fixed $y$ let $\theta=\Theta(p)$ be its inverse. Around
+each real $p_0$ in the image, $\Theta$, $\Theta'$ and
+$Q(p)=R_t(y,\Theta(p))$ extend holomorphically with uniform
+bounds to a disk of fixed radius. Indeed, for each $t$ take
+the closure of the set of normalized parameters
+$(k/\lambda,\xi/\lambda)$ for which $t$ was chosen. This set is
+compact and the lower bound persists on $\overline{D_t}$.
+The analytic inverse function theorem with parameters and a
+finite cover now give the asserted uniformity.
+
+The factors $a_k(y)$ and the density of $\LiouvilleProb{g}$ are
+independent of $\theta$. It remains to differentiate
+$G_L(p)=B_L(Q(p))\Theta'(p)$. The cutoff is only smooth, but
+$G_L^{(L)}(p_0)$ depends only on its derivatives through order
+$L$ at $Q(p_0)$. For this calculation we may therefore replace
+$B_L$ by its Taylor polynomial of degree $L$ there.
+The resulting holomorphic function
+is bounded on the disk by
+$C\sum_{j=0}^L(CL)^j/j!\le Ce^{CL}$.
+Cauchy's estimate gives $|G_L^{(L)}(p_0)|\le C^{L+1}L!$.
+The transported cutoff is compactly supported in $D_t$, so
+integrating $e^{i\lambda p}$ by parts $L$ times produces no
+boundary terms. The uniform bound on the $a_k$ now bounds the
+$k$th integral by $C^{L+1}L!\lambda^{-L}$. The sum of
+$(k+|\xi|)^{-L}$ over $k\geq1$ is at most
+$2(1+|\xi|)^{1-L}$ by integral comparison. Thus, including
+$\xi=0$ by continuity,
+\[
+ |\widehat{\chi_L bf}(\xi)|\le C^{L+1}L!(1+|\xi|)^{1-L}.
+\]
+Summation over $k$ has cost one power of decay. For a derivative
+of order $n=|\beta|$ take $L=n+4$. Fourier inversion on $\R^2$
+bounds $\partial^\beta(\chi_L bf)$ by $C_1^{n+1}n!$, since
+$(1+|\xi|)^{-3}$ is integrable. On the fixed disk the resulting
+representatives all agree with $bf$. Thus $bf$ is analytic there,
+and so is $f$ since $b$ is positive and analytic.
+\end{proof}

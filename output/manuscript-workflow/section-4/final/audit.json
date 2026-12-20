@@ -1,0 +1,75 @@
+{
+  "baseline": "cbf6b0318e77bf62c015f9714295289abba51386",
+  "pages": 46,
+  "base_pages": 43,
+  "pdf_sha256": "6fbecf39dd018f23d5b5c791cfc93c106cb1f7e8af1729e6f7f6c771d1bd2cf4",
+  "style_sha256": "cb621841852a4c60729b1b7bd36a2850c8945d46332efb0435de01c5ede52c3f",
+  "source_files": 60,
+  "files_changed": [
+    "figures/04-rigidity/50-density/10-crossing.tex",
+    "sections/04-rigidity/00-opening.tex",
+    "sections/04-rigidity/10-regularity.tex",
+    "sections/04-rigidity/20-hyperbolic-orbits.tex",
+    "sections/04-rigidity/30-local-rigidity.tex",
+    "sections/04-rigidity/40-finding-orbit.tex",
+    "sections/04-rigidity/50-density.tex"
+  ],
+  "sections": 7,
+  "units": 25,
+  "formal_environments": {
+    "theorem": 5,
+    "lemma": 16,
+    "definition": 6,
+    "remark": 2,
+    "proposition": 5,
+    "corollary": 2
+  },
+  "formal_comparison": {
+    "逐字保留": 36
+  },
+  "numbered_equations": 26,
+  "equations_unchanged": 25,
+  "proofs": 28,
+  "proofs_unchanged": 21,
+  "figures": 21,
+  "diagrams": 4,
+  "previews": 2,
+  "labels": 131,
+  "new_labels": [
+    "sec:choosing-orbit",
+    "sec:rigid-genericity"
+  ],
+  "changed_numbers": 0,
+  "changed_pages": 68,
+  "references": 254,
+  "bookmarks": 41,
+  "named_destinations": 224,
+  "annotations": {
+    "内部": 262,
+    "引用": 67,
+    "外链": 54
+  },
+  "external_urls": 52,
+  "bibitems": 40,
+  "citations": 67,
+  "fonts_embedded_unicode": 31,
+  "final_warnings": [],
+  "missing_labels": [],
+  "unresolved_destinations": [],
+  "inconsistent_page_numbers": [],
+  "stable_aux_toc_out": true,
+  "rendered_verified": 46,
+  "model_sha256": "b0fcf0e6dd35a92ad33af96f5ed9309698fd00fa89d2d848233acd54bfa8146a",
+  "unique_tikz_inputs": 25,
+  "new_pushforward": 36,
+  "status": {
+    "checked": 6,
+    "unchanged-checked": 19
+  },
+  "assets": {
+    "checked": 1,
+    "unchanged-checked": 24,
+    "candidate": 2
+  },
+  "source_sha256": "45aa2df49fe006392ba7d58506fa3de7e1f3b40fcdf776976d79ab10527d1fb1"
+}

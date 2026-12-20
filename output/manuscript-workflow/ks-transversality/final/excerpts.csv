@@ -1,0 +1,16 @@
+﻿excerpt,file,block_start,block_end,verbatim_sha256
+angular-old,sections/05-currents/30-angular-rigidity.tex,8,8,552b74e911d2d1738d8398be1aaa9b565b2d85928234f34e75963878ba583595
+contact-old,sections/04-rigidity/20-hyperbolic-orbits.tex,4,5,8e5462998333f24391e0ef0dcc1a48fa1b118f2add2ac8d33e57a24a401e4ab9
+radial-old,sections/02-preliminaries/00-preliminaries.tex,14,14,2500b587443e36a5855eb714103d44435c04e26c664ba2db3deb0019777544df
+transport-old,sections/03-conjugate-points/20-transport.tex,3,3,95d7c7889e0ed0a90d14b60c1688a3fb18487afb9e6824d67a8038d7d53743b7
+closing-old,sections/06-selection/30-closing.tex,8,8,cf2a8a1b5e33bd7f5d664e9c45960f57b63aa5d497281820aa3ebf84598b38cd
+quotient-old,sections/07-consequences/20-quotient.tex,2,2,bd0ef2cb5827e30931eece14709d8ce52fc2eed550fbeabc2e2e90a26d3e36f9
+current-old,sections/05-currents/10-currents.tex,12,12,2813c22ab6e5ed98873b636e3f2890feda68f9bccedf5f80e06dc2c98d4a7d95
+angular-new,sections/05-currents/30-angular-rigidity.tex,8,8,8fbcb2d13705c23c9ba7a1c82aa5dae1736fc486c9e149e5ec5937bfa394682d
+contact-new,sections/04-rigidity/20-hyperbolic-orbits.tex,4,5,f03348645bb337c095969a2b44042b6953fbe65073cdc89cd8f2c2b868753853
+radial-new,sections/02-preliminaries/00-preliminaries.tex,16,16,7ba4edcd60408d397d287be640a4b89ecd2135e6cf1cb2e77a037e2869e2b047
+transport-new,sections/03-conjugate-points/20-transport.tex,3,3,035c8a11c2b91943e65522b496bcb47b104535c0a004d961083eadf987e10d7a
+closing-new,sections/06-selection/30-closing.tex,8,8,a5999770ce55eb0d6fd4da31496114903135a8d7853faeddd687a99d0123a84e
+quotient-new,sections/07-consequences/20-quotient.tex,2,2,be02df611e32a880f83d7f7dc0428407dae1dcd3809d7c454ca40bd2d08aead3
+current-new,sections/05-currents/10-currents.tex,13,14,cd72c5ec445998966ca8d644540faf0d91e78ff4f81e933cc0dc0658d0e02a6a
+conventions-new,sections/02-preliminaries/00-preliminaries.tex,7,8,3ef6c366f14d9dbf14cb3ead1cfb56f8a51270b001dbc98db4e1f66329e156fd

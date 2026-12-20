@@ -1,0 +1,557 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage{proofnote}
+\title[Distinct orbits and prescribed lengths]{Distinct hyperbolic closed geodesics with prescribed lengths and averages}
+\newcommand{\F}{\mathscr F}
+\newcommand{\Zg}{\mathcal Z_g}
+\newcommand{\Hg}{\mathcal H_g}
+\begin{document}
+\begin{abstract}
+A transverse homoclinic orbit to a hyperbolic periodic orbit of
+a three-dimensional Reeb flow yields primitive hyperbolic orbits
+of period $t+O(\exp(-c\sqrt t))$ for every large $t$. Their time
+probabilities are within $O(t^{-1/2})$ of that of the given
+orbit in bounded Lipschitz distance. We apply this observation
+to select geometrically distinct closed geodesics in every
+prescribed conformal class. A single sequence suffices for all
+real powers of the length as weights.
+\end{abstract}
+\maketitle
+\notecredit
+
+\section{The additional dynamical input}
+Let $M$ be a closed connected surface, possibly nonorientable.
+Write $p_\gamma$ for the oriented unit-speed probability of a
+primitive closed geodesic, $L_\gamma$ for its length, and
+$\Zg$ for the weak closure of the $p_\gamma$. Put
+$\Hg=\overline{\operatorname{co}}\,\Zg$. A prescribed family
+$\F$ consists of the metrics $e^{2u}g_0$ for which $u$ is smooth
+and vanishes to all orders on a fixed closed set $P$ meeting
+every immersed smooth arc in a set of arclength zero. This
+includes $P=\varnothing$. Use the $C^\infty$ topology throughout.
+
+\begin{theorem}\label{t:distinct}
+There is a dense $G_\delta$ in the space of smooth metrics,
+dense in every $\F$ after intersection, with the following
+property. For each of its metrics $g$ and each $m\in\Hg$, there
+exist geometrically distinct, oriented primitive hyperbolic
+geodesics of strictly increasing lengths $L_j$ such that
+\begin{equation}\label{e:mean}
+      \frac{\sum_{j\le N} L_j^r p_{\gamma_j}}
+           {\sum_{j\le N} L_j^r}\ \weak\ m .
+\end{equation}
+One can prescribe either of the following schedules.
+\begin{enumerate}
+\item $t_j=j^\alpha$ for any fixed $\alpha>0$. Then
+\eqref{e:mean} holds simultaneously for all $r\ge-1/\alpha$.
+\item $t_j=\log^3(j+1)$. Then \eqref{e:mean} holds simultaneously
+for all real $r$.
+\end{enumerate}
+In either case one can require $|L_j-t_j|\le\exp(-t_j^{2/5})$
+for all sufficiently large $j$. If $m\in\Zg$, one can also
+require $p_{\gamma_j}\weak m$.
+\end{theorem}
+
+Theorem~1.1 of the companion paper puts Liouville probability
+in $\Hg$ on a common residual set. Its Theorem~1.4 puts all even
+invariant probabilities in $\Zg$ on the part of that set without
+conjugate points. Thus the statement above removes repetitions in
+the first theorem and prescribes a smaller length window in the
+second. The bound on length gives no uniform rate of convergence
+of the measures.
+
+We use the homoclinic existence theorem of Contreras and Oliveira
+\cite[Theorem~A]{CO} for a \emph{fixed} Kupka--Smale metric. The
+genericity argument in the prescribed family is given below.
+The local period estimate, proved first, requires neither global
+hyperbolicity nor a rate of mixing. For comparison, Petkov and
+Stoyanov \cite{Petkov} obtain counting estimates in exponentially
+shrinking windows under spectral hypotheses. Here both the time
+window and the neighborhood of the target probability shrink.
+
+\section{One homoclinic excursion}
+\begin{proposition}\label{p:period}
+Let $a$ be a primitive hyperbolic orbit of period $T$ of a
+smooth Reeb flow on a closed three-manifold. Suppose $a$ has a
+transverse homoclinic orbit. Then there are $c,C>0$ such that
+for every sufficiently large real $t$ there is a primitive
+hyperbolic orbit $\gamma$ satisfying
+\[
+       |L_\gamma-t|\le Ce^{-c\sqrt t},\qquad
+       d_{\BL}(p_\gamma,p_a)\le C/\sqrt t .
+\]
+Here $L_\gamma$ denotes the period and $d_{\BL}$ uses a fixed
+smooth auxiliary metric. The constants may depend on the chosen
+orbit and homoclinic.
+\end{proposition}
+
+\subsection{Local coordinates}
+Write $\lambda$ for the contact form. On a transverse disk
+straighten the stable and unstable curves of the local return
+$P$ to the $x$- and $y$-axes. Take coordinates with
+$\dd\lambda=\dd y\wedge\dd x$ there, by integrating the nonzero
+density in the second coordinate starting at $y=0$. Thus
+$\lambda=y\,\dd x+\dd f$. The eigenvalues are $\sigma,\sigma^{-1}$
+with $0<\rho=|\sigma|<1$. Negative multipliers are allowed.
+
+On a sufficiently small square write one step as
+\begin{equation}\label{e:cross}
+ x'=A(x,y'),\qquad y=B(x,y'),\qquad
+        \|D(A,B)\|_{\infty\to\infty}\le\kappa<1.
+\end{equation}
+Indeed the second equation of the forward map can be solved
+for $y$, and the derivative of the resulting pair at zero is
+$\sigma$ times the identity. We have $A(0,y')=B(x,0)=0$.
+Given $x_0=X$, $y_n=Y$ in the square, solve simultaneously
+for the other $2n$ coordinates by contraction in the supremum
+norm. Write
+\[
+             x_n=A_n(X,Y),\qquad y_0=B_n(X,Y).
+\]
+Then $|x_i|\le\kappa^i|X|$, $|y_i|\le\kappa^{n-i}|Y|$.
+All intermediate first derivatives in the boundary values are
+uniformly bounded, by differentiating the contraction. Since
+$A_{y'}=O(|x|)$ and $B_x=O(|y'|)$, iteration gives
+\begin{equation}\label{e:bounds}
+ \|A_n\|_{C^1}+\|B_n\|_{C^1}=O((n+1)\kappa^{n-1}),\qquad
+ |A_n|\asymp \rho^n |X|,\quad |B_n|\asymp \rho^n |Y|.
+\end{equation}
+For the derivative estimate iterate
+$|Dx_{i+1}|\le\kappa|Dx_i|+C\kappa^i$ and the reverse inequality
+in the backward recursion. For the sharper size estimates factor
+$A=x(\sigma+O(|x|+|y'|))$ and similarly for $B$. The absolute
+ratios of the factors to $\sigma$ have logarithms bounded by
+$C(|x|+|y'|)$, summable uniformly along the segment. In
+particular the sign of $A_n$ is the sign of $\sigma^n X$.
+
+Let $r$ be the local return time with $f\circ P-f$ subtracted.
+For any section map $F$ along the flow, the differential of its
+travel time is $F^*\lambda-\lambda$ because the flow preserves
+$\lambda$ and has $\lambda(X_{\rm flow})=1$. Thus
+$\dd r=P^*(y\,\dd x)-y\,\dd x$. The correction telescopes on
+a cycle when made for all its maps. If $r_n$ is the corrected
+time of the local segment, then
+\[
+ \dd(r_n-YA_n)=-B_n\,\dd X-A_n\,\dd Y,\qquad
+ r_n=nT+Y A_n(X,Y)-\int_0^Y A_n(X,s)\,\dd s .
+\]
+The last formula uses $r_n(X,0)=nT$, since the primitive
+$y\,\dd x$ vanishes on the stable axis.
+
+Choose the endpoints of the middle part of the homoclinic
+at $q^-=(0,y_*)$ and $q^+=(x_*,0)$ in the disk, with
+$x_*y_*\ne0$. Its transition $G$ and corrected time $\tau$ satisfy
+\begin{equation}\label{e:transition}
+ G(q^-)=q^+,\quad \partial_yG_2(q^-)\ne0,\quad
+ \dd\tau(q^-)=-y_*\,\dd x,\quad D=\tau(q^-) .
+\end{equation}
+These are transversality and the same time formula. Choose a
+small transverse marker disk in the middle part, away from the
+local flow tube of $a$. It is crossed once by the middle part
+and by all sufficiently close transitions. Indeed the middle
+part is a compact embedded orbit segment and the local tube can
+first be chosen disjoint from a small flow box about the marker.
+
+\subsection{Closing a list of excursions}
+Let $n_1,\ldots,n_k$ be integers at least $n_0$, taken cyclically,
+where $n_0$ is a fixed sufficiently large integer. Each local
+segment is followed by one transition. Put
+$U_i=A_{n_i}(X_i,Y_i)$ and $W_i=B_{n_i}(X_i,Y_i)$.
+The equations for joining the segments are
+\[
+ G(U_i,Y_i)=(X_{i+1},W_{i+1}),\qquad
+       (Y_i,X_{i+1})=\mathfrak g(U_i,W_{i+1}),
+\]
+where the second form follows by the implicit function theorem
+from \eqref{e:transition} and $\mathfrak g(0,0)=(y_*,x_*)$.
+By \eqref{e:bounds} the right sides give a contraction with
+constant at most $1/2$ on a small closed box about these values,
+uniformly in $k$. Each row uses only two neighboring pairs.
+This gives a true closed orbit. Its marked period is
+\begin{align}
+ L&=T\sum n_i+kD+\mathcal C(\boldsymbol n),
+ &\mathcal C(\boldsymbol n)&=\sum_i E_{n_i}(X_i,Y_i),\label{e:corr}\\
+ E_n(X,Y)&=Y A_n-\int_0^Y A_n(X,s)\,\dd s
+                   +\tau(A_n,Y)-D .\nonumber
+\end{align}
+
+Every resulting orbit is hyperbolic. To see this, differentiate
+$y_0=B_n(X,Y)$, $x_n=A_n(X,Y)$. Differentiating the second component of the forward map gives
+$\partial_y(P^n)_2(X,B_n)\,\partial_Y B_n=1$.
+Multiplying $DP^n$ by $\partial_YB_n$ gives
+\[
+ \begin{pmatrix}
+ (A_n)_X(B_n)_Y-(A_n)_Y(B_n)_X & (A_n)_Y\\
+ -(B_n)_X&1
+ \end{pmatrix}.
+\]
+Consequently the scaled derivative of each segment followed by
+$G$ is uniformly close to a matrix with zero first column and
+second column $\partial_yG(q^-)=(d_1,d_2)$, $d_2\ne0$.
+The cone $|u|\le K|v|$, $K>|d_1/d_2|+1$, maps strictly inside
+itself. Removing the small scalar makes the vertical coordinate
+expand by at least two in modulus. The product has an invariant
+line by the interval fixed point theorem for slopes, and has
+determinant one.
+
+For a test with supremum and Lipschitz constant at most one,
+the error from a single local return, compared with one period
+of $a$, is at most $C(|x_i|+|y_i|)$ using the actual return
+time and smooth dependence. These errors sum to $O(1)$ over
+each local segment. Transitions have bounded duration. Applying
+the same estimate to the constant function yields
+\begin{equation}\label{e:bl}
+       d_{\BL}(p_\gamma,p_a)\le Ck/L .
+\end{equation}
+The actual times between consecutive marker hits are
+$n_iT+O(1)$ with uniform constants. If one such gap is strictly
+longest, the marked cycle cannot be a repetition.
+
+
+
+\section{Adjusting the period}
+\subsection{Isolating a contribution}
+We analyze the correction in \eqref{e:corr} without changing the
+integer sum. In the joining equations and in the correction
+alone, allow a symbol $\infty$ having
+\[
+       A_\infty=B_\infty=0,\qquad E_\infty(X,Y)=\tau(0,Y)-D .
+\]
+Replace any number of specified entries $n_i\ge M\ge n_0$ by
+this symbol, obtaining a list $\widehat{\boldsymbol n}$. Then
+\begin{equation}\label{e:decouple}
+        |\mathcal C(\boldsymbol n)-\mathcal C(\widehat{\boldsymbol n})|
+                         \le Ck\rho^M .
+\end{equation}
+Indeed the two contractions differ by $O(\rho^M)$ in supremum
+norm by \eqref{e:bounds}, so their fixed points differ by that
+amount. The $E_n$ have uniformly bounded first derivatives and
+$\|E_n-E_\infty\|_\infty=O(\rho^n)$.
+
+The finite strings separated by these symbols are now independent.
+For a string from $i$ to $j$ the exterior equations are
+\[
+ (Y_{i-1},X_i)=\mathfrak g(0,W_i),\qquad
+ (Y_j,X_{j+1})=\mathfrak g(U_j,0).
+\]
+Assign the term $E_\infty$ \emph{preceding} the string to that
+string, since it only uses $Y_{i-1}$. An infinite symbol followed
+by another contributes zero. In particular when each finite
+entry is isolated the correction is a sum of numbers $d_n$,
+one for each finite entry $n$.
+
+For a single isolated entry $n$, write $X,Y$ for its boundary
+data and $Y_-$ for the preceding exit coordinate. By the joining
+equations $X-x_*,Y-y_*,Y_--y_*=O(\rho^n)$. Using
+\eqref{e:transition} in \eqref{e:corr} gives
+\[
+ d_n=\tau(0,Y_-)-D+E_n(X,Y)
+             =-\int_0^Y A_n(X,s)\,\dd s+O(\rho^{2n}).
+\]
+Indeed the derivative of $\tau$ cancels the linear term $y_*A_n$.
+The integrand has constant sign and modulus comparable to
+$\rho^n|X|$ by \eqref{e:bounds}. Increasing $n_0$ gives
+\begin{equation}\label{e:digits}
+    c_0\rho^n\le |d_n|\le C_0\rho^n,\qquad
+       \operatorname{sign}d_n=-\operatorname{sign}(\sigma^n x_*y_*).
+\end{equation}
+The exact primitive of the contact return is essential here.
+A general volume-preserving flow need not have this cancellation.
+See Gogolev \cite[Proposition~3.1]{Gogolev} for a related period
+expansion in the Anosov setting.
+
+\subsection{Filling a prescribed interval}
+\begin{proof}[Completion of the proof of Proposition~\ref{p:period}]
+Take an even step $h$ large enough that $m_j=n_0+jh$ have
+weights $w_j=|d_{m_j}|$ satisfying
+\[
+             0<r_-\le w_{j+1}/w_j\le r_+<1 .
+\]
+All corrections have the same sign $\epsilon_*$.
+Choose an integer $B>\max(T/w_0,1/r_-)$. For each $u\in[0,T)$
+and $q\ge1$ one can find integers $0\le p_j\le B$ with
+\[
+        0\le u-\sum_{j=0}^{q-1}p_j w_j<w_{q-1}.
+\]
+Simply take the integer part of the remaining amount divided by
+$w_j$ at each step.
+
+Set $q=\lfloor c_1\sqrt t\rfloor$ with $c_1>0$ small and
+$M=n_0+hq$. Reserve $B$ pairs of entries for each $j<q$, followed
+by one final entry $N$ to be chosen. Thus $k=2Bq+1$ is fixed
+before the digits are chosen. Take $u$ to be the representative
+of $\epsilon_*(t-kD)$ modulo $T$ in $[0,T)$. For index $j$ use
+$p_j$ pairs $(m_j,M)$ and fill the remaining pairs with $(M,M)$.
+Choose the integer $s$ satisfying
+\[
+          |sT+kD+\epsilon_*\sum p_j w_j-t|<w_{q-1},
+\]
+and take $N=s-\sum_{i<k} n_i$. Since $sT=t+O(q+1)$ and
+$2BqMT\le t/4$ by the choice of $c_1$ for large $t$, the last
+entry is at least $t/(2T)$. It gives the unique longest gap.
+
+Replace all the $M$ entries and the final $N$ by $\infty$ in the
+correction. Each remaining finite entry is isolated, so the
+new correction is precisely $\epsilon_*\sum p_j w_j$.
+By \eqref{e:decouple} the actual length error is at most
+$w_{q-1}+Ck\rho^M\le C'e^{-c\sqrt t}$. Equation~\eqref{e:bl}
+gives the probability bound.
+\end{proof}
+
+\section{Obtaining homoclinics within the prescribed family}
+In the following argument every perturbation will be conformal
+and supported off the closed set $P$. We use the set $\mathcal E$
+from Section~7 of the companion paper, where all marked returns
+are nondegenerate, including all iterates. That section proves,
+by two transverse endpoint variations and a separate second
+derivative perturbation, that $\mathcal E$ is a dense $G_\delta$
+meeting each prescribed family in a dense $G_\delta$.
+
+\begin{lemma}\label{l:ks}
+On a further such set, the stable and unstable manifolds of
+hyperbolic closed orbits meet transversely whenever they intersect.
+Every elliptic orbit has nonzero first twist coefficient.
+\end{lemma}
+\begin{proof}
+For clarity we give the localization in the space of metrics.
+A nondegenerate primitive return determines, up to time shift,
+a continuation on an open metric neighborhood. Primitivity
+persists by a flow box and compactness of the interval of
+possible shorter periods. The space of metrics, rays and times
+is second countable. Thus countably many continuation charts
+suffice, with the metric domains exhausted by smaller closed
+sets whose interiors cover. A relatively closed bad condition
+in a chart can consequently be excluded by countably many
+ambient open conditions.
+
+For a pair of hyperbolic branches choose local unstable and
+stable curves $z^u_h(r),z^s_h(s)$ on sections, using arbitrarily
+small neighborhoods from a countable family. These curves depend
+smoothly on finite-dimensional smooth metric parameters and
+continuously with their derivatives on the metric. Indeed, before
+straightening the axes, \eqref{e:cross} still holds in small
+coordinates based on the two eigenlines. On a half-infinite
+sequence, fixing $x_0$ and solving by the same contraction on
+sequences tending to zero gives the stable graph. Its derivative
+is obtained by inverting the identity minus a contraction. The
+Taylor bounds are uniform on the small square, so the same
+argument applies to higher derivatives. Reverse time for the
+unstable graph. These constructions only use the local tube.
+
+In ray coordinates consider the equation
+\begin{equation}\label{e:connect}
+                  \varphi^h_t z^u_h(r)=z^s_h(s),\qquad t>0 .
+\end{equation}
+Full rank in $(r,s,t)$ is precisely transversality, since the
+flow direction lies in both tangent spaces. Exhaust the three
+real parameters by compact subboxes in these charts. Existence
+of a rank-deficient solution on each box is closed relative to
+the metric chart. This includes a branch paired with itself.
+Along the periodic orbit transversality follows from hyperbolicity.
+
+To prove density, now fix a family and a nonperiodic connection.
+It has a short projected arc disjoint from the periodic images,
+from $P$ and from every other passage. Indeed first choose a
+closed subarc off the limiting periodic images. The two tails
+stay away from it. On the remaining compact part of the trajectory
+there are only finitely many self-crossings since each is
+transverse. Shrinking the arc and using the arclength assumption
+gives the assertion. Choose the local curves so small and the
+endpoints in \eqref{e:connect} so far along the tails that the
+arc lies between them and a thin tube about it misses the local
+return tubes. Variations in this tube leave the local curves fixed.
+In arc coordinates $(u,y)$ use two conformal exponents
+$y\chi(y)\rho_i(u)$ with $\chi=1$ near zero. As in the endpoint
+lemma of the companion paper the two normal response columns are
+integrals of $A(t,u)e_2\rho_i(u)$, where $A$ transports the normal
+Jacobi data. Since $\partial_u A(t,u)e_2=-A(t,u)e_1$, two nearby
+pulses together with time give full rank.
+
+This full rank persists on an open box. By second countability
+we can cover all the endpoint tuples so chosen by countably many
+smaller closed boxes inside such open boxes. On each, existence of
+a rank-deficient solution in $(r,s,t)$ is closed and nowhere dense
+in the prescribed family. Indeed at any metric of the box use the
+two fixed variations and Sard's theorem on the projection of the
+smooth zero set in the larger open box to the parameter plane.
+Regular values give full rank in $(r,s,t)$ at every solution in
+the smaller box. Each failure of transversality admits at least
+one of these choices of endpoints. This proves relative density
+of the ambient $G_\delta$ already described.
+
+For the twist assertion take a primitive elliptic branch excluding
+resonances through order four. Along a short isolated arc off
+$P$ write $g=\dd y^2+a(u,y)^2\dd u^2$ in Fermi coordinates.
+Use $e^{2\tau\chi(u)y^4\psi(y)}g$ where $\chi\ge0$ is nonzero
+and $\psi=1$ near zero, both with small support. The orbit,
+period and linearized return stay fixed. On the positive branch
+of the unit cosphere take $u$ as time and $p=p_y$. The reduced
+Hamiltonian near the arc is
+\[
+     -p_u=-a(u,y)\sqrt{e^{2\tau\chi(u)y^4}-p^2}
+              =H_0-\tau\chi(u)y^4+O(|(y,p)|^5).
+\]
+Choose symplectic coordinates $z$ on a section outside the tube
+in which the linear return is a rotation $R_\beta$. Let $M(u)$
+transport the linear data to the arc and $P_\tau$ denote the
+full return. Variation of the homogeneous cubic part gives
+\[
+ P_0^{-1}P_\tau(z)=z+\tau X_Q(z)+O(|z|^4),\qquad
+ Q(z)=-\int\chi(u)(\operatorname{pr}_y M(u)z)^4\,\dd u .
+\]
+Indeed nonlinear corrections to the orbit and the differential
+of propagation contribute only at order four or higher to this
+difference. Pulling back the cubic Hamiltonian vector field by
+$M(u)$ gives the displayed quartic Hamiltonian.
+
+After factoring out the rotation, the first nonlinear homogeneous
+term of a symplectic map is divergence free and hence Hamiltonian.
+Conjugating by the flow of a homogeneous Hamiltonian $U$ at this
+order adds the coboundary $U-U\circ R_\beta$. In degree three
+all angular frequencies $\pm1,\pm3$ can be eliminated by the
+same change for every $\tau$. In degree four only the rotational
+mean remains, since the other frequencies are $\pm2,\pm4$.
+Its variation on the unit circle is
+\[
+             -\frac38\int\chi(u)\|\operatorname{pr}_y M(u)\|^4
+                      \,\dd u<0 .
+\]
+The Hamiltonian $|z|^4$ generates rotation at a nonzero constant
+multiple of $|z|^2$, so the twist changes with nonzero slope.
+Vanishing of this coefficient is closed in the nonresonant
+charts, and the countable continuation argument finishes the
+proof.
+\end{proof}
+
+
+
+\begin{lemma}\label{l:twist}
+For a metric satisfying Lemma~\ref{l:ks} and belonging to
+$\mathcal E$, hyperbolic periodic probabilities are dense in
+$\Zg$, and each hyperbolic closed orbit has a transverse homoclinic.
+\end{lemma}
+\begin{proof}
+We recall the rescaling argument of \cite[pp.~767--770]{Contreras}
+to specify the orientation of the approximating orbits.
+At an elliptic return the preceding normal form in complex
+notation is
+\[
+       P(z)=e^{i(\beta+bI)}z+O(|z|^4),\qquad I=|z|^2/2,\quad b\ne0 .
+\]
+Write $s=qI$ for a large integer $q$. On a fixed compact annulus
+away from $s=0$ the lifted map in angle and $s$ is
+$(\theta+\beta+bs/q,s)+O_{C^1}(q^{-3/2})$. On
+$\pi/|b|\le s\le5\pi/|b|$ its $q$th iterate satisfies
+\[
+  (\Theta,S)=(\theta+q\beta+bs,s)+O_{C^1}(q^{-1/2}).
+\]
+Indeed on a slightly larger annulus the total radial change is
+$O(q^{-1/2})$. Each derivative has norm at most $1+C/q$, and
+telescoping the difference from the constant shear gives the
+derivative estimate. Choose $p\in\Z$ with
+$\operatorname{sign}(b)(2\pi p-q\beta)\in[2\pi,4\pi]$.
+The angular equation $\Theta=\theta+2\pi p$ has a unique
+smooth periodic graph $s=h(\theta)$ by monotonicity. Put
+$\delta=S(\theta,h(\theta))-h(\theta)$. Its integral is zero.
+Indeed $s\,\dd\theta$ extends to the disk and its pullback under
+one return differs by an exact form there. Sum through the $q$
+returns and integrate along the graph.
+
+At any zero,
+\[
+       2-\operatorname{tr} DP^q=\det(DP^q-I)=-\Theta_s\delta' .
+\]
+All these zeros are simple by nondegeneracy at every marked
+period. The zero integral gives a zero where $\delta'$ has the
+sign of $b$, hence a hyperbolic orbit. All $q$ sections lie
+within $O(q^{-1/2})$ of the original point, and each forward
+orbit segment converges uniformly to one period of the original
+trajectory in the specified direction. Passing to the primitive
+period changes neither the probability nor hyperbolicity.
+In the same coordinates the twist coefficient of any fixed
+$m$th iterate is $mb$, by composition through order three.
+No other spectral type occurs on $\mathcal E$.
+
+The second assertion follows from \cite[Theorem~A]{CO} since
+every root of unity has been excluded and all relevant intersections
+are transverse. One may also apply the theorem on the orientation
+cover. The conditions lift since all iterates have been included,
+and a transverse homoclinic upstairs projects to one downstairs.
+\end{proof}
+
+\section{Simultaneous averages}
+\begin{proof}[Proof of Theorem~\ref{t:distinct}]
+Intersect the preceding countably many open dense conditions
+with the common residual set of the companion paper. Fix one
+metric therein. For every neighborhood of a point of $\Zg$,
+Lemma~\ref{l:twist} furnishes a hyperbolic orbit $a$ in that
+neighborhood with a transverse homoclinic. Proposition~\ref{p:period}
+then gives approximants in the neighborhood at \emph{every}
+large $t$, with $|L-t|\le e^{-t^{2/5}}$. For each fixed accuracy
+this assertion is uniform over the targets in $\Zg$ by compactness
+and a finite cover. We may therefore choose an orbit with this
+length accuracy approaching any sequence of targets in $\Zg$
+as $t\to\infty$, letting the weak accuracy tend to zero in stages.
+
+To choose the targets, embed probabilities continuously and
+affinely into the unit ball of $\ell^2$ by testing against a
+dense sequence in the unit ball of real continuous functions,
+with weights $2^{-i}$, $i\ge1$. This embedding induces the weak
+topology by compactness. Identify measures with their images.
+Inductively, for $E_{j-1}=\sum_{i<j}(m_i-m)$ take
+$m_j\in\Zg$ with $\langle E_{j-1},m_j-m\rangle\le0$, possible
+by compactness and $m\in\Hg$. Then $\|E_j\|^2\le4j$. For
+$m\in\Zg$ simply take the constant target. Approximate $m_j$
+by the preceding construction at time $t_j$. Thus
+\[
+                \sum_{j\le N}(p_{\gamma_j}-m)=o(N)
+\]
+in this Hilbert space, with individual convergence in the
+constant-target case.
+
+For both schedules the time gaps eventually exceed twice the
+permitted errors. To fill the first $J-1$ places before a
+sufficiently large $J$, take equally spaced target times in
+$[t_J/3,2t_J/3]$ and use Proposition~\ref{p:period} for one
+fixed orbit. The errors are $o(t_J/J)$ even for the logarithmic
+schedule, because $\sqrt{t_J}/\log J\to\infty$. This makes all
+lengths strictly increasing, so all geometric images are
+distinct.
+
+Finally put $w_j=L_j^r$. These weights are monotone and
+$\sum_{j\le N}w_j\to\infty$ in the ranges asserted. Moreover
+$Nw_N=O(\sum_{j\le N}w_j)$ by comparison on the last half.
+Since
+\[
+       \sum_{j<N} j|w_{j+1}-w_j|
+              \le Nw_N+\sum_{j\le N}w_j ,
+\]
+summation by parts gives \eqref{e:mean} for each of the stated
+exponents with the same orbits. This includes the exponent
+$-1/\alpha$ for the power schedule, whose denominator grows
+logarithmically.
+\end{proof}
+
+\begin{thebibliography}{9}
+\bibitem{Contreras}
+G.~Contreras, \emph{Geodesic flows with positive topological
+entropy, twist maps and hyperbolicity}, Ann. of Math. (2)
+\textbf{172} (2010), 761--808. \doi{10.4007/annals.2010.172.761}.
+\bibitem{CO}
+G.~Contreras and F.~Oliveira, \emph{Birkhoff program for geodesic
+flows of surfaces and applications: Homoclinics}, J. Dynam.
+Differential Equations \textbf{37} (2025), 2111--2155.
+\doi{10.1007/s10884-024-10349-8}. Numbering as in
+\href{https://arxiv.org/abs/2205.14848v2}{arXiv:2205.14848v2}.
+\bibitem{Gogolev}
+A.~Gogolev, \emph{Higher-order asymptotic formulae for periodic
+orbits of 3-dimensional volume-preserving Anosov flows and the
+Foulon conjecture}, preprint (2026).
+\href{https://arxiv.org/abs/2610.31823}{arXiv:2610.31823}.
+\bibitem{Petkov}
+V.~Petkov and L.~Stoyanov, \emph{Distribution of periods of closed
+trajectories in exponentially shrinking intervals}.
+\href{https://www.math.u-bordeaux.fr/~vpetkov/publications/periodic15.pdf}{Author's version},
+\href{https://arxiv.org/abs/1008.4308}{arXiv:1008.4308}.
+\end{thebibliography}
+\end{document}
+

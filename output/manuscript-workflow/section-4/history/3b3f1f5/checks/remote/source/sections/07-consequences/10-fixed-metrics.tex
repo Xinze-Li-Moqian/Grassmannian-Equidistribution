@@ -1,0 +1,63 @@
+\subsection{Equidistribution for fixed metrics}\label{sec:fixed-metrics}
+For a fixed metric $g$, does every sequence equidistributed on $M$
+have equidistributed symmetrized lifts? A second question is whether the
+probability measures on individual closed orbits can approximate
+$\LiouvilleProb{g}$.
+
+For positively curved metrics on $S^2$, Flaminio \cite{Flaminio}
+showed that an even flow-invariant distribution is determined by
+its projection. For an arbitrary metric on $S^2$, the zeroth and
+first modes determine every flow-invariant distribution by the
+argument of Bohr, Lefeuvre and Paternain \cite[Lemma~5.2]{BLP}.
+For measures in $\mathcal P_g$ both modes are prescribed.
+
+\begin{corollary}\label{cor:sphere}
+Let $M=S^2$ or $\mathbb{RP}^2$. For every smooth metric $g$ on $M$,
+if a sequence of closed $g$-geodesics is equidistributed on $M$,
+then its symmetrized tangent lifts equidistribute in $S^gM$.
+\end{corollary}
+\begin{proof}
+On $S^2$ take $\mu\in\mathcal P_g$ and write $u=\mu-1$ as a
+distribution relative to $\LiouvilleProb{g}$. Then $Xu=0$.
+The prescribed projection fixes $u_0=0$, and reversal symmetry
+forces $u_1=0$. By \eqref{eq:fourier},
+\[
+ \eta_-u_{k+1}=-\eta_+u_{k-1},\qquad k\ge1.
+\]
+Since $u$ is real, $u_{-k}=\overline{u_k}$. Thus it suffices to
+prove that $\eta_-$ is injective on each positive mode.
+
+In an oriented orthonormal frame $(e_1,e_2)$ the operator
+$\eta_-$ on the coefficient of the $k$th mode has principal
+symbol $\xi(e_1)+i\xi(e_2)$ up to a nonzero factor. Hence every
+distribution in its kernel is smooth by elliptic regularity on
+the base. For $k\ge1$ the smooth kernel identifies with the space
+of holomorphic $k$-differentials, which is zero on the sphere
+\cite[Lemma~2.2(i)]{BLP}. The recurrence gives $u_k=0$ for
+every $k\ge2$ by induction.
+
+Thus $\mathcal P_g=\{\LiouvilleProb{g}\}$ on $S^2$ and, by
+Lemma~\ref{lem:orientation-lift}, on $\mathbb{RP}^2$.
+In both cases the averages \eqref{eq:averages} therefore converge
+to $\LiouvilleProb{g}$ by the argument at the end of
+Section~\ref{sec:preliminaries}.
+\end{proof}
+
+\begin{remark}\label{rem:torus}
+On a flat torus $(M,g)$, there exists $\mu\in\mathcal P_g$
+with $\mu\ne \LiouvilleProb{g}$.
+\end{remark}
+
+In a parallel frame take the product of normalized area with the
+probability assigning mass $1/2$ to each of two opposite directions.
+The flow acts on each copy of the torus by translations, and
+reversal interchanges the two copies. On the flat square torus
+the horizontal choice recovers the limit in
+Figure~\ref{fig:equidistribution}(a).
+
+For a closed oriented surface of genus at least two with $K_g\leq0$,
+Rodriguez Hertz, Rodriguez Hertz and Wu \cite[Theorem~1.1]{RRHW}
+proved ergodicity of the geodesic flow with respect to Liouville
+measure. Han's theorem \cite[Theorem~1.1]{Han} then gives
+$\mathcal P_g=\{\LiouvilleProb{g}\}$. Here too every sequence
+equidistributed on the surface has equidistributed symmetrized lifts.

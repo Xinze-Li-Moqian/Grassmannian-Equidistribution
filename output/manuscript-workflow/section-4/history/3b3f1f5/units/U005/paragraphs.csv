@@ -1,0 +1,65 @@
+﻿unit,part,source,old_paragraph,new_paragraph,old_lines,new_lines,action,reason,old,new
+U005,1,sections/03-conjugate-points/00-opening.tex,1,1,1–3,1–3,保留,已核对照版本与定稿，段落和源码一致。,"The projection of $\mu\in\mathcal P_g$ has full support on $M$.
+We show that a gap in the support of $\mu$ on $S^gM$ can occur
+only along geodesics without conjugate points.","The projection of $\mu\in\mathcal P_g$ has full support on $M$.
+We show that a gap in the support of $\mu$ on $S^gM$ can occur
+only along geodesics without conjugate points."
+U005,2,sections/03-conjugate-points/00-opening.tex,2,2,5–8,5–8,保留,已核对照版本与定稿，段落和源码一致。,"\begin{proposition}\label{prop:support}
+For every $g\in\Met^\infty(M)$ and $\mu\in\mathcal P_g$,
+$\mathcal K_g\subseteq\supp\mu$.
+\end{proposition}","\begin{proposition}\label{prop:support}
+For every $g\in\Met^\infty(M)$ and $\mu\in\mathcal P_g$,
+$\mathcal K_g\subseteq\supp\mu$.
+\end{proposition}"
+U005,3,sections/03-conjugate-points/00-opening.tex,3,3,10–12,10–12,保留,已核对照版本与定稿，段落和源码一致。,"In Section~\ref{sec:dynamics} we shall need a periodic orbit in
+$\mathcal K_g$. The support inclusion supplies one as soon as
+we have equidistribution on the base and $\mathcal K_g\ne\varnothing$.","In Section~\ref{sec:dynamics} we shall need a periodic orbit in
+$\mathcal K_g$. The support inclusion supplies one as soon as
+we have equidistribution on the base and $\mathcal K_g\ne\varnothing$."
+U005,4,sections/03-conjugate-points/00-opening.tex,4,4,14–37,14–37,保留,已核对照版本与定稿，段落和源码一致。,"\pagebreak[0]
+\begin{samepage}
+\begin{corollary}\leavevmode\label{cor:negative}\reviewed
+Let $g\in\mathcal C$. If a sequence $(\gamma_j)$ of closed
+$g$-geodesics is equidistributed on $M$, then some $\gamma_j$
+has conjugate points.
+\end{corollary}
+\begin{proof}
+By \eqref{eq:orbital-conjugate} and \eqref{eq:averages}, it
+suffices to show that $\mu_N(\mathcal K_g)>0$ for some $N$.
+By compactness of $\Prob(S^gM)$, take a subsequence
+$\mu_{N_k}\rightharpoonup\mu$. As observed at the end of
+Section~\ref{sec:preliminaries}, $\mu\in\mathcal P_g$. Since $g\in\mathcal C$, the set
+$\mathcal K_g$ is nonempty. It is open by
+Lemma~\ref{lem:conjugate-open} and is contained in $\supp\mu$
+by Proposition~\ref{prop:support}. Hence the Portmanteau theorem implies
+\[
+    0<\mu(\mathcal K_g)
+    \leq\liminf_{k\to\infty}\mu_{N_k}(\mathcal K_g).
+\]
+In particular $\mu_{N_k}(\mathcal K_g)>0$ for all sufficiently
+large $k$.
+\end{proof}
+\end{samepage}","\pagebreak[0]
+\begin{samepage}
+\begin{corollary}\leavevmode\label{cor:negative}\reviewed
+Let $g\in\mathcal C$. If a sequence $(\gamma_j)$ of closed
+$g$-geodesics is equidistributed on $M$, then some $\gamma_j$
+has conjugate points.
+\end{corollary}
+\begin{proof}
+By \eqref{eq:orbital-conjugate} and \eqref{eq:averages}, it
+suffices to show that $\mu_N(\mathcal K_g)>0$ for some $N$.
+By compactness of $\Prob(S^gM)$, take a subsequence
+$\mu_{N_k}\rightharpoonup\mu$. As observed at the end of
+Section~\ref{sec:preliminaries}, $\mu\in\mathcal P_g$. Since $g\in\mathcal C$, the set
+$\mathcal K_g$ is nonempty. It is open by
+Lemma~\ref{lem:conjugate-open} and is contained in $\supp\mu$
+by Proposition~\ref{prop:support}. Hence the Portmanteau theorem implies
+\[
+    0<\mu(\mathcal K_g)
+    \leq\liminf_{k\to\infty}\mu_{N_k}(\mathcal K_g).
+\]
+In particular $\mu_{N_k}(\mathcal K_g)>0$ for all sufficiently
+large $k$.
+\end{proof}
+\end{samepage}"

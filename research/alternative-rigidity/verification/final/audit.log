@@ -1,0 +1,18 @@
+Checking original and augmented proof graphs
+Grassmannian.theorem13 2734 project declarations, 8 registered inputs
+Grassmannian.theorem13_alternative 2016 project declarations, 0 registered inputs
+Grassmannian.theorem13_via_liStaffa 1583 project declarations, 1 registered inputs
+Grassmannian.NoWidth.genericLocalIntegralRigidity 1607 project declarations, 0 registered inputs
+Grassmannian.theorem13_of_liStaffa 1581 project declarations, 0 registered inputs
+Grassmannian.theorem13_via_genericJets 1499 project declarations, 2 registered inputs
+Grassmannian.theorem13_of_surface_widths 1718 project declarations, 0 registered inputs
+Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums 1425 project declarations, 0 registered inputs
+Grassmannian.theorem13_via_distributions 2022 project declarations, 0 registered inputs
+Grassmannian.Surfaces.Alternative.lowModeSingularSupport 969 project declarations, 0 registered inputs
+Grassmannian.theorem13_alternative common with historical: 1264 unique to new: 752
+Grassmannian.theorem13_via_liStaffa common with historical: 1337 unique to new: 246
+Grassmannian.NoWidth.genericLocalIntegralRigidity common with historical: 993 unique to new: 614
+Grassmannian.theorem13_of_liStaffa common with historical: 1336 unique to new: 245
+Grassmannian.theorem13_of_surface_widths common with historical: 1338 unique to new: 380
+Grassmannian.theorem13_via_distributions common with historical: 1264 unique to new: 758
+PASS. 128 new modules, 111 proof closures and 4 unchanged legacy fingerprints.

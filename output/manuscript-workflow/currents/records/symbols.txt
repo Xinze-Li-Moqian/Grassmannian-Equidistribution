@@ -1,0 +1,14 @@
+\eta_+ 9 9
+\eta_- 12 12
+\eta_\pm 8 8
+\LiouvilleProb{ 68 68
+\orbmeas{ 14 14
+\tau_* 3 3
+\delta_{h_n} 1 1
+\delta_{\gamma(t)} 1 1
+\pi_\#\nu= 2 2
+objects Counter({'切丛概率': 68, '面积元': 35, '计数流': 35, '总面积': 29, '端点流': 28, '实际曲线长度': 21, '类的标记长度': 19, '对称轨道测度': 14, '流的长度': 10, '切丛测度': 7, '区域面积': 4})
+macro calls Counter({'Ar': 68, 'LiouvilleProb': 68, 'Len': 50, 'CountingCurrent': 35, 'LiouvilleCurrent': 28, 'orbmeas': 14, 'Liouville': 7})
+unknown []
+pairings 11 16
+all new ['i(\\alpha,\\beta)', 'i(\\CountingCurrent{c^m},\\CountingCurrent{c^m})', 'i(\\CountingCurrent{c},\\CountingCurrent{c})', 'i_{\\widehat M}(J\\alpha,J\\beta)', 'i_M(\\alpha,\\beta)', 'i(\\CountingCurrent{c},\\LiouvilleCurrent{g})', 'i(\\LiouvilleCurrent{g},\\LiouvilleCurrent{g})', 'i(\\alpha,\\LiouvilleCurrent{g})', 'i(\\LiouvilleCurrent{g},\\LiouvilleCurrent{h})', 'i(\\CountingCurrent{c_n},\\CountingCurrent{c_n})', 'i(w_n\\CountingCurrent{c_n},w_n\\CountingCurrent{c_n})']

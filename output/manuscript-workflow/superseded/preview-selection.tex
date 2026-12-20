@@ -1,0 +1,68 @@
+\begingroup
+\definecolor{B}{HTML}{265A86}
+\definecolor{R}{HTML}{A43932}
+\definecolor{G}{HTML}{246B63}
+\definecolor{Sky}{HTML}{86C2EA}
+\definecolor{Rose}{HTML}{EF8975}
+\definecolor{Mint}{HTML}{8BBEAE}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line cap=round,
+ line join=round,inner sep=1bp,
+ dot/.style={fill=black,draw=white,line width=.42bp,circle,minimum size=3.6bp,inner sep=0pt},
+ halo/.style={fill=white,fill opacity=.88,text opacity=1,inner sep=.6bp},
+ gridline/.style={line width=.27bp,opacity=.5},
+ edge/.style={line width=.6bp},
+ thinarr/.style={line width=.58bp,-latex},
+ arr/.style={line width=1.03bp,-latex},
+ orbit/.style={line width=1.15bp},
+ lab/.style={anchor=base}]
+\path[use as bounding box] (0,-5) rectangle (445,151);
+
+% Schematic model in a two-dimensional parameter ball.
+% A cropped portion of the graph near its maximizer is shown.
+\begin{scope}[shift={(93,41)}]
+ \shade[top color=Sky!10,bottom color=Sky!40,draw=B,edge] (0,0) ellipse (84bp and 20bp);
+ \draw[B,thinarr] (-75,-9)--(89,10.68) node[right] {$t_1$};
+ \draw[B,thinarr] (38,-18)--(-44,20.84) node[left=2bp] {$t_2$};
+ \node[B] at (-64,0) {$B$};
+ \node[dot] at (0,0) {};
+ \node[below] at (-6,-2) {$0$};
+ \node[dot] at (22,-4) {};
+ \node[right] at (25,-5) {$t_n$};
+ \draw[R,thinarr] (18,-5.4) .. controls (12,-7) and (8,-5) .. (3,-1.6);
+ \draw[black!65,densely dashed] (22,-3)--(22,39);
+ \begin{scope}[shift={(22,37)},xscale=.8]
+  \shade[bottom color=Sky!74,top color=Sky!10]
+  plot[domain=-1:1,variable=\s,samples=60] ({71*\s},{51.43*(1-\s*\s)})
+  arc[start angle=0,end angle=-180,x radius=71bp,y radius=16.9bp] --cycle;
+  \foreach \a in {0,15,...,165}
+   \draw[B,gridline] plot[domain=-1:1,variable=\s,samples=38] ({71*\s*cos(\a)},{50*(1-\s*\s)+16.9*\s*sin(\a)});
+  \foreach \r in {.16,.32,.48,.64,.78,.9,1}
+   \draw[B,gridline] (0,{50*(1-\r*\r)}) ellipse ({71*\r} and {16.9*\r});
+  \draw[B,edge] plot[domain=-1:1,variable=\s,samples=60] ({71*\s},{51.43*(1-\s*\s)});
+  \draw[B,edge] (0,0) ellipse (71bp and 16.9bp);
+  \draw[R,densely dashed,edge] (0,-41)--(0,50);
+  \draw[R,edge,fill=Rose,fill opacity=.45,shift={(0,50)}]
+  (-33,-3)--(-11,8)--(33,3)--(11,-8)--cycle;
+  \node[dot] at (0,50) {};
+  \node[above] at (0,59) {$\nabla Q_n(t_n)=0$};
+  \node[B] at (-78,41) {$Q_n$};
+ \end{scope}
+\end{scope}
+\node[lab] at (101,0) {(a) A common maximizer};
+\begin{scope}[shift={(332,100)}]
+ \node at (0,39) {$\partial_{t_i}Q_n(t_n)=0\qquad(1\le i\le m)$};
+ \draw[thinarr] (0,29)--(0,13);
+ \node at (0,0) {$\displaystyle w_n\,\partial_{t_i} L_{g_t}(c_n)\big|_{t=t_n}
+  =\int_M f_i\,e^{t_n\cdot f}\,dA_g+2(t_n)_i$};
+ \draw[thinarr,B] (-59,-13)--(-59,-49);
+ \draw[thinarr,R] (46,-13)--(46,-49);
+ \node[B,right] at (-56,-31) {variation};
+ \node[R,right] at (50,-31) {$t_n\to0$};
+ \node[B] at (-59,-66) {$\displaystyle w_n\int_{\gamma_{c_n}(g_{t_n})}\!f_i\,ds_{g_{t_n}}$};
+ \node[R] at (46,-66) {$\displaystyle\int_M f_i\,dA_g$};
+ \draw[thinarr] (-17,-66)--(16,-66);
+\end{scope}
+\node[lab] at (332,0) {(b) Matching the test integrals};
+\end{tikzpicture}%
+\endgroup
+

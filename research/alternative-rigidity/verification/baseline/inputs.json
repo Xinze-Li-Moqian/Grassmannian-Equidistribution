@@ -1,0 +1,13 @@
+{
+  "research/literature-review/01-manuscript.md": "835fd4ecd70c627ae2a42ea0a3801b3231cc7104f1f89cc7a372318baa2690af",
+  "research/literature-review/references/01-closing.md": "35a9409afd6a6397471c7e240dee97029b6724db185634fc212c7aaa78c4b982",
+  "research/literature-review/references/02-variational.md": "4534eb432beb5d36cf8e439130b295aa3ab6325cb2177d493e383aac5a05f529",
+  "research/literature-review/references/03-orbits.md": "0a3dddc6ae3bbf67138e793ec74b6d6706102d31f1bbf8cc42bce14ed19f0df3",
+  "research/literature-review/references/04-homoclinics.md": "e056089d1c9013de2ccbc9eba05e5780583de25a36bc809457f43c1dca5ea630",
+  "research/literature-review/references/05-currents.md": "c86cde29db74ec0a1d7102ad464f3428c70c6157f08615aed0c5ffcaf8347802",
+  "research/literature-review/references/06-projection.md": "31708644a7c16b19864d843d21a03baef6967ca5b3f99e81723862d7e53b0e68",
+  "research/literature-review/references/07-strips.md": "2a3361304accc8223489a7eb9d56a1c725adffa7d17a524ffc1cd1363cdd3d5e",
+  "research/literature-review/shortcut-orbits.md": "2b06b8cf029fc09f006f5af92f99803f0a61a0677b0ddf856e809acc256e499d",
+  "research/literature-review/shortcut-rigidity.md": "089640b13ebcbd2e121ba8b9c3a3fb9dc1f34943143609990a336eaa73b8c6ce",
+  "research/lean/PeriodicRigidity.lean": "d0c37416468a26043f539da2263f091765971e7c6bd84b49fa75d79ad6ccecb0"
+}

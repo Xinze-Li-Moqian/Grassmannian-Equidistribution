@@ -1,0 +1,189 @@
+\subsection{Marked lengths and currents}\label{sec:current}
+For a nontrivial free homotopy class $c$, taken up to inversion,
+write $\Len{g}(c)$ for its \emph{marked length}, the minimum
+length of a representative, counting multiplicity.
+
+\begin{lemma}\label{lem:minimizing}
+If $g$ has no conjugate points, every nontrivial class contains a
+closed geodesic, and every closed geodesic minimizes length in its class.
+\end{lemma}
+\begin{proof}
+Parametrize a minimizing sequence at constant speed on $[0,1]$.
+The speeds are bounded, so a subsequence converges uniformly.
+Short joining segments keep the limit in the same class, and
+lower semicontinuity of length shows that it minimizes. By local
+shortening, its arclength parametrization is geodesic.
+
+To prove the second assertion, pass to the universal cover $\widetilde M$.
+In the absence of conjugate points each exponential map is a
+local diffeomorphism.
+By the Gauss lemma, the length of a path in the pullback metric
+bounds the change in its radial coordinate. A Cauchy sequence
+therefore stays in a closed Euclidean disk, which is compact
+also for the pullback metric. Thus the exponential map is a
+local isometry from a complete plane onto the simply connected
+cover. It is a covering map and hence a diffeomorphism.
+Every lifted segment therefore minimizes uniquely.
+
+If a lift of a closed geodesic of length $T$ joins $x$ to $\delta x$
+for a deck transformation $\delta$, its iterates give
+$d_g(x,\delta^n x)=nT$. In particular $\delta$ is nontrivial.
+Orient a competitor of length $L$ and choose a lift joining $y$
+to $\delta y$. By the triangle inequality applied to $x,y,\delta^n y,
+\delta^n x$,
+\[
+    nT\leq 2d_g(x,y)+nL .
+\]
+Letting $n\to\infty$ gives $T\leq L$.
+\end{proof}
+
+For the rest of this section suppose $\chi(M)<0$. To compare
+geodesics for different metrics we fix an auxiliary hyperbolic
+metric on $M$. In the standard polygon presentation all vertices
+are identified. Taking a regular hyperbolic polygon with the
+prescribed number $n>4$ of sides and angle $2\pi/n$, we obtain
+a smooth metric even at the common vertex by the usual isometric
+side pairings.
+
+Write $\Gamma$ for the deck group of $\widetilde M\to M$.
+Let $\mathcal G$ be the space of unordered pairs of distinct points
+of $\partial_\infty\widetilde M$, with the quotient topology.
+We identify each unoriented hyperbolic line with its pair of
+ideal endpoints.
+
+\begin{definition}[Geodesic currents and intersection]
+A \emph{geodesic current} on $M$ is a $\Gamma$-invariant positive
+Radon measure on $\mathcal G$.\label{def:currents}
+We test convergence against continuous compactly supported functions
+on $\mathcal G$.\par\nopagebreak
+
+Two lines are \emph{linked} if their endpoints alternate on the
+ideal circle (Figure~\ref{fig:endpoints}(b,c)). For currents
+$\alpha,\beta$ the \emph{intersection number} $i(\alpha,\beta)$
+is the $\alpha\otimes\beta$ mass of a Borel fundamental domain
+for the diagonal action of $\Gamma$ on \emph{ordered} pairs
+of linked lines.
+\end{definition}
+
+\begin{figure}[!htb]
+\centering
+\input{figures/05-currents/10-currents/10-endpoints}
+\caption{Ideal endpoints in the Poincar\'e disk.
+(a) A lifted $g$-geodesic for $g\in\mathcal N$ and its auxiliary
+hyperbolic line share both endpoints.
+(b,c) The hyperbolic lines with endpoints $\{a,b\}$ and $\{a',b'\}$
+cross exactly when the pairs are linked.}
+\label{fig:endpoints}
+\end{figure}
+
+We can choose representatives by the crossing point of the
+hyperbolic lines. The action on linked pairs is free, since a
+deck transformation preserving both lines fixes their crossing.
+
+To associate a current to a class, first let $c$ be primitive,
+that is, not a proper power. Lift its closed hyperbolic geodesic
+to a line $\ell\in\mathcal G$. The stabilizer
+$\operatorname{Stab}_\Gamma(\ell)$ acts on $\ell$ by translations,
+since a reversal of the line would have a fixed point.
+By proper discontinuity the translations form a discrete group.
+Primitivity makes the shift through one period a generator.
+For a one-sided geodesic this generator reverses the transverse
+direction but still acts by translation along $\ell$.
+
+\begin{definition}[Counting current]\label{def:counting-current}
+For a primitive class $c$ the \emph{counting current} is the measure
+on $\mathcal G$ given by
+\[
+ \CountingCurrent{c}
+   :=\sum_{[a]\in\Gamma/\operatorname{Stab}_\Gamma(\ell)}
+              \delta_{a\ell}.
+\]
+Here $[a]$ denotes a left coset and $\delta_{a\ell}$ is the unit
+point mass at the endpoint pair of $a\ell$. For an $m$-fold
+traversal, $m\ge1$, we set
+\[
+                \CountingCurrent{c^m}=m\CountingCurrent{c}.
+\]
+\end{definition}
+
+The cosets enumerate the distinct lifts. Changing the lift or
+reversing the geodesic leaves the sum unchanged, and $\Gamma$
+permutes its terms. To see local finiteness, take a compact subset
+of $\mathcal G$. Its lines all meet a common compact ball.
+The translates of a compact period segment under the stabilizer
+cover $\ell$, and only finitely many $\Gamma$-translates of that
+segment meet the ball by proper discontinuity.
+
+For any nontrivial class $c$, choose a lift $\ell$ of its
+hyperbolic geodesic and let $\delta\in\Gamma$ advance the lift by
+one full period. This realizes $c$ as the conjugacy class of
+$\delta$ up to inversion. Changing the lift conjugates $\delta$,
+while reversing the parametrization replaces it by $\delta^{-1}$.
+If the traversal multiplicity is $m$, then $\delta$ is the
+$m$th power of a generator of $\operatorname{Stab}_\Gamma(\ell)$.
+The subgroup $\langle\delta\rangle$ thus has index $m$ in the
+stabilizer. Each line therefore occurs with the correct multiplicity
+in the sum
+\[
+ \CountingCurrent{c}
+    =\sum_{[a]\in\Gamma/\langle\delta\rangle}\delta_{a\ell}.
+\]
+Since the linked pairs are ordered, each transverse self-crossing
+of a primitive geodesic contributes twice. More generally, taking
+$m$ traversals multiplies the weight of each line by $m$, so
+\[
+ i(\CountingCurrent{c^m},\CountingCurrent{c^m})
+     =m^2 i(\CountingCurrent{c},\CountingCurrent{c}).
+\]
+
+This description agrees with Bonahon's in terms of transverse
+measures \cite[Section~4.1]{Bonahon}. A small lifted transversal
+identifies with an open set of endpoint pairs, and changes of lift
+act by deck transformations. These charts identify the two weak
+topologies. For orientable $M$, Bonahon
+\cite[Propositions~4.4 and~4.5]{Bonahon} proved that the currents
+$w\CountingCurrent{c}$ with $w>0$ are dense and that $i$ is
+continuous, symmetric and bilinear.
+
+For nonorientable $M$, write $\widehat M$ for the orientation
+double cover. Regard the same measure $\alpha$ on $\mathcal G$
+as a current $J\alpha$ for the orientation subgroup of $\Gamma$.
+A fundamental domain for linked pairs upstairs is the union of
+two translates of one downstairs. Hence
+\[
+ i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta),
+\]
+which gives continuity, symmetry and bilinearity on $M$.
+
+For density, let $\tau$ be the covering involution of $\widehat M$
+and $\tau_*$ its action on currents. On the representing measures
+this is $F_\#$, where a lift of $\tau$ to $\widetilde M$ induces
+$F$ on $\mathcal G$. Invariance under the orientation subgroup
+makes the choice of lift immaterial.
+
+Let $c$ be the projection of a nontrivial class $\widehat c$ on
+$\widehat M$, retaining all traversals. Then
+\[
+ J\CountingCurrent{c}
+   =\CountingCurrent{\widehat c}+\tau_*\CountingCurrent{\widehat c}.
+\]
+By linearity in the traversal multiplicity, it suffices to take
+$\widehat c$ primitive. If the underlying primitive geodesic
+downstairs is two-sided, its lifts form two
+orbits under the orientation subgroup, exchanged by $\tau$.
+If it is one-sided, they form a single orbit and the primitive
+period doubles upstairs. The projection then traverses the
+geodesic twice, and the two summands are equal.
+
+Choose classes $\widehat c_n$ with projections $c_n$ and weights
+$w_n>0$ such that
+$w_n\CountingCurrent{\widehat c_n}\rightharpoonup J\alpha$.
+Since $J\alpha$ is $\tau$-invariant, averaging gives
+\[
+ J\left(\frac{w_n}{2}\CountingCurrent{c_n}\right)
+  =\frac{w_n}{2}\bigl(\CountingCurrent{\widehat c_n}
+                     +\tau_*\CountingCurrent{\widehat c_n}\bigr)
+  \rightharpoonup J\alpha .
+\]
+As $J$ leaves the measure on $\mathcal G$ unchanged,
+$(w_n/2)\CountingCurrent{c_n}\rightharpoonup\alpha$ downstairs.

@@ -1,0 +1,3350 @@
+{
+  "Grassmannian": [
+    "Grassmannian.Analysis.Calculus.AffineMoments",
+    "Grassmannian.Geometry.Jacobi.Fundamental",
+    "Grassmannian.Geometry.Jacobi.Transport",
+    "Grassmannian.MeasureTheory.Probability.CapVariance",
+    "Grassmannian.Paper.Examples.TorusCounterexample",
+    "Grassmannian.Paper.Main",
+    "Grassmannian.Paper.Preliminaries.ClosedGeodesics",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ComparisonJets",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.CriticalTestDensity",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.LowModeRegularity",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.MarkedApproximation",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Distributions",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.LocalIntegral",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.Proof",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnCriterion",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.SequenceProof",
+    "Grassmannian.Paper.Theorem_1_3.Corollary_3_2.Proof"
+  ],
+  "Grassmannian.Analysis.Analytic.DerivativeBounds": [],
+  "Grassmannian.Analysis.Analytic.Growth": [],
+  "Grassmannian.Analysis.Analytic.TaylorCriterion": [],
+  "Grassmannian.Analysis.Calculus.AffineMoments": [],
+  "Grassmannian.Analysis.Calculus.AreaPrimitive": [],
+  "Grassmannian.Analysis.Calculus.CriticalSelection.Chart": [],
+  "Grassmannian.Analysis.Calculus.CriticalSelection.Flat": [],
+  "Grassmannian.Analysis.Calculus.CriticalSelection.Minmax": [],
+  "Grassmannian.Analysis.Calculus.CriticalSelection.Normalize": [
+    "Grassmannian.Analysis.Calculus.CriticalSelection.Secant",
+    "Grassmannian.Analysis.Calculus.ScalarSpectral"
+  ],
+  "Grassmannian.Analysis.Calculus.CriticalSelection.Null": [
+    "Grassmannian.Analysis.Calculus.CriticalSelection.Chart",
+    "Grassmannian.Analysis.Calculus.CriticalSelection.Flat"
+  ],
+  "Grassmannian.Analysis.Calculus.CriticalSelection.Secant": [
+    "Grassmannian.Analysis.Calculus.CriticalSelection.Null"
+  ],
+  "Grassmannian.Analysis.Calculus.CriticalSelection.Segments": [
+    "Grassmannian.Analysis.Calculus.CriticalSelection.Test"
+  ],
+  "Grassmannian.Analysis.Calculus.CriticalSelection.Test": [
+    "Grassmannian.Analysis.Calculus.CriticalSelection.Normalize"
+  ],
+  "Grassmannian.Analysis.Calculus.FlatJet": [],
+  "Grassmannian.Analysis.Calculus.PeriodicImplicit": [],
+  "Grassmannian.Analysis.Calculus.PeriodicMinimum": [],
+  "Grassmannian.Analysis.Calculus.RegularCrossing": [
+    "Grassmannian.Analysis.Calculus.PeriodicImplicit"
+  ],
+  "Grassmannian.Analysis.Calculus.ScalarSpectral": [],
+  "Grassmannian.Analysis.Calculus.SeparatedBumps": [],
+  "Grassmannian.Analysis.Calculus.StepDerivative": [],
+  "Grassmannian.Analysis.Calculus.StripCoordinates": [],
+  "Grassmannian.Analysis.Calculus.VectorField": [],
+  "Grassmannian.Analysis.Distribution.Locality": [
+    "Grassmannian.Analysis.Distribution.Representative",
+    "Grassmannian.Analysis.Fourier.Tests.Bump"
+  ],
+  "Grassmannian.Analysis.Distribution.Representative": [
+    "Grassmannian.Analysis.Distribution.Separation"
+  ],
+  "Grassmannian.Analysis.Distribution.Separation": [
+    "Grassmannian.Analysis.Fourier.Tests.Bump",
+    "Grassmannian.Analysis.Fourier.Tests.Transport"
+  ],
+  "Grassmannian.Analysis.Distribution.SmoothDensity": [
+    "Grassmannian.Analysis.Fourier.FiberAverage",
+    "Grassmannian.Geometry.Surface.CircleAction",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.Analysis.Fourier.Abel": [
+    "Grassmannian.Analysis.Fourier.Angles.Herglotz",
+    "Grassmannian.Analysis.Fourier.Angles.LocalExpansion"
+  ],
+  "Grassmannian.Analysis.Fourier.Angles.Boundary": [
+    "Grassmannian.Analysis.Fourier.Angles.Herglotz"
+  ],
+  "Grassmannian.Analysis.Fourier.Angles.CircleMeasure": [],
+  "Grassmannian.Analysis.Fourier.Angles.Expansion": [],
+  "Grassmannian.Analysis.Fourier.Angles.Herglotz": [
+    "Grassmannian.Analysis.Fourier.Angles.Moments"
+  ],
+  "Grassmannian.Analysis.Fourier.Angles.LocalExpansion": [
+    "Grassmannian.Analysis.Fourier.Angles.Series"
+  ],
+  "Grassmannian.Analysis.Fourier.Angles.ModeCalculus": [
+    "Grassmannian.Analysis.Fourier.Angles.Transform",
+    "Grassmannian.Analysis.Normed.Module.ProductCoordinates"
+  ],
+  "Grassmannian.Analysis.Fourier.Angles.Moments": [
+    "Grassmannian.Analysis.Fourier.Angles.CircleMeasure"
+  ],
+  "Grassmannian.Analysis.Fourier.Angles.PositiveModes": [],
+  "Grassmannian.Analysis.Fourier.Angles.Series": [
+    "Grassmannian.Analysis.Fourier.Angles.Expansion",
+    "Grassmannian.Analysis.Fourier.Angles.SeriesPrimitive"
+  ],
+  "Grassmannian.Analysis.Fourier.Angles.SeriesPrimitive": [
+    "Grassmannian.Analysis.Fourier.Angles.ModeCalculus"
+  ],
+  "Grassmannian.Analysis.Fourier.Angles.Transform": [],
+  "Grassmannian.Analysis.Fourier.AngularIntegral": [
+    "Grassmannian.Analysis.Fourier.LocalModes"
+  ],
+  "Grassmannian.Analysis.Fourier.AngularTests": [
+    "Grassmannian.Analysis.Fourier.StrongTransport"
+  ],
+  "Grassmannian.Analysis.Fourier.BranchDensity": [
+    "Grassmannian.Analysis.Fourier.AngularIntegral"
+  ],
+  "Grassmannian.Analysis.Fourier.ConicSummation": [],
+  "Grassmannian.Analysis.Fourier.DerivativeBounds": [
+    "Grassmannian.Analysis.Analytic.Growth",
+    "Grassmannian.Analysis.Analytic.TaylorCriterion"
+  ],
+  "Grassmannian.Analysis.Fourier.Differentiation": [
+    "Grassmannian.Analysis.Fourier.Generator",
+    "Grassmannian.Geometry.Surface.JointAction"
+  ],
+  "Grassmannian.Analysis.Fourier.Expansion": [
+    "Grassmannian.Analysis.Fourier.AngularTests",
+    "Grassmannian.Analysis.Fourier.Generator",
+    "Grassmannian.Analysis.Fourier.TestConvergence",
+    "Grassmannian.Analysis.Fourier.Tests.Transport"
+  ],
+  "Grassmannian.Analysis.Fourier.FiberAverage": [
+    "Grassmannian.Geometry.Liouville.Probability"
+  ],
+  "Grassmannian.Analysis.Fourier.Generator": [
+    "Grassmannian.Analysis.Fourier.Tests.Transport",
+    "Grassmannian.Dynamics.Flow.Generator",
+    "Grassmannian.Geometry.Jacobi.InvariantFunctions"
+  ],
+  "Grassmannian.Analysis.Fourier.HerglotzGap": [
+    "Grassmannian.Analysis.Fourier.Angles.Boundary"
+  ],
+  "Grassmannian.Analysis.Fourier.LocalModes": [
+    "Grassmannian.Analysis.Fourier.Abel",
+    "Grassmannian.Geometry.Surface.CircleAction",
+    "Grassmannian.Geometry.Surface.FourierPhase"
+  ],
+  "Grassmannian.Analysis.Fourier.LowModes": [
+    "Grassmannian.Analysis.Fourier.Angles.Boundary",
+    "Grassmannian.Analysis.Fourier.Tests.ModeDensity",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Dynamics.Flow.Generator",
+    "Grassmannian.Geometry.Jacobi.FirstIntegral",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.Surface.FlowEquation",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.Analysis.Fourier.Multipliers": [
+    "Grassmannian.Dynamics.Contact.SymplecticReturnCriterion",
+    "Grassmannian.Dynamics.Planar.Diagonalization"
+  ],
+  "Grassmannian.Analysis.Fourier.OneSided": [
+    "Grassmannian.Analysis.Fourier.Angles.Moments"
+  ],
+  "Grassmannian.Analysis.Fourier.OneSidedTests": [
+    "Grassmannian.Analysis.Fourier.Expansion",
+    "Grassmannian.Analysis.Fourier.OneSided",
+    "Grassmannian.Analysis.Fourier.Projection",
+    "Grassmannian.Analysis.Fourier.Tests.Transport"
+  ],
+  "Grassmannian.Analysis.Fourier.OrientedFrameBrackets": [
+    "Grassmannian.Analysis.Calculus.VectorField",
+    "Grassmannian.Geometry.Surface.FlowEquation",
+    "Grassmannian.Geometry.Surface.Vertical",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Analysis.Fourier.Projection": [
+    "Grassmannian.Analysis.Fourier.Tests.Projection"
+  ],
+  "Grassmannian.Analysis.Fourier.SineSeries": [],
+  "Grassmannian.Analysis.Fourier.SingularSupport": [
+    "Grassmannian.Analysis.Fourier.WeakInvariance"
+  ],
+  "Grassmannian.Analysis.Fourier.SplitTransport": [
+    "Grassmannian.Analysis.Fourier.AngularTests",
+    "Grassmannian.Analysis.Fourier.Differentiation",
+    "Grassmannian.Analysis.Fourier.Expansion",
+    "Grassmannian.Analysis.Fourier.Generator",
+    "Grassmannian.Analysis.Fourier.Projection",
+    "Grassmannian.Analysis.Fourier.Szego",
+    "Grassmannian.Analysis.Fourier.TransportModes",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Analysis.Microlocal.SmoothVertical",
+    "Grassmannian.Geometry.Liouville.FlowInvariance",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.Analysis.Fourier.StrongTransport": [
+    "Grassmannian.Analysis.Distribution.Representative",
+    "Grassmannian.Analysis.Fourier.Differentiation"
+  ],
+  "Grassmannian.Analysis.Fourier.Szego": [
+    "Grassmannian.Analysis.Fourier.Angles.Boundary",
+    "Grassmannian.Analysis.Fourier.AngularTests",
+    "Grassmannian.Analysis.Fourier.Expansion",
+    "Grassmannian.Analysis.Fourier.Generator",
+    "Grassmannian.Analysis.Fourier.Projection",
+    "Grassmannian.Analysis.Fourier.Tests.ModeDensity",
+    "Grassmannian.Analysis.Fourier.TransportModes",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Geometry.Liouville.FlowInvariance",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.Analysis.Fourier.TestConvergence": [
+    "Grassmannian.Analysis.Fourier.Projection",
+    "Grassmannian.Analysis.Fourier.Tests.Functional"
+  ],
+  "Grassmannian.Analysis.Fourier.Tests.Bump": [
+    "Grassmannian.Analysis.Fourier.Tests.Smooth"
+  ],
+  "Grassmannian.Analysis.Fourier.Tests.Functional": [
+    "Grassmannian.Analysis.Fourier.Tests.Smooth"
+  ],
+  "Grassmannian.Analysis.Fourier.Tests.ModeDensity": [
+    "Grassmannian.Geometry.Surface.RelativeAngle",
+    "Grassmannian.MeasureTheory.Disintegration.SurfaceDisintegration"
+  ],
+  "Grassmannian.Analysis.Fourier.Tests.Projection": [
+    "Grassmannian.Analysis.Fourier.Tests.Functional"
+  ],
+  "Grassmannian.Analysis.Fourier.Tests.Smooth": [
+    "Grassmannian.Geometry.Surface.CircleAction"
+  ],
+  "Grassmannian.Analysis.Fourier.Tests.Transport": [
+    "Grassmannian.Analysis.Fourier.Tests.Projection"
+  ],
+  "Grassmannian.Analysis.Fourier.TransportError": [
+    "Grassmannian.Analysis.Fourier.WeakInvariance"
+  ],
+  "Grassmannian.Analysis.Fourier.TransportModes": [
+    "Grassmannian.Analysis.Fourier.Angles.Boundary",
+    "Grassmannian.Analysis.Fourier.AngularTests",
+    "Grassmannian.Analysis.Fourier.Expansion",
+    "Grassmannian.Analysis.Fourier.OrientedFrameBrackets",
+    "Grassmannian.Analysis.Fourier.Projection",
+    "Grassmannian.Analysis.Fourier.Tests.ModeDensity",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.Analysis.Fourier.VerticalModes": [
+    "Grassmannian.Analysis.Fourier.Tests.Transport",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.Analysis.Fourier.WeakInvariance": [
+    "Grassmannian.Analysis.Fourier.StrongTransport"
+  ],
+  "Grassmannian.Analysis.Microlocal.Analytic.Basic": [
+    "Grassmannian.Analysis.Microlocal.Analytic.CutoffDistribution",
+    "Grassmannian.Analysis.Microlocal.WaveFrontSet.CutoffTest"
+  ],
+  "Grassmannian.Analysis.Microlocal.Analytic.BoundedFamily": [
+    "Grassmannian.Analysis.Microlocal.Analytic.Basic"
+  ],
+  "Grassmannian.Analysis.Microlocal.Analytic.CommonCutoffs": [
+    "Grassmannian.Analysis.Microlocal.Analytic.Pullback"
+  ],
+  "Grassmannian.Analysis.Microlocal.Analytic.CutoffDistribution": [
+    "Grassmannian.Analysis.Microlocal.TestFunction.CutoffSequence",
+    "Grassmannian.Analysis.Microlocal.WaveFrontSet.FourierConvention"
+  ],
+  "Grassmannian.Analysis.Microlocal.Analytic.LatticeExpansion": [
+    "Grassmannian.Analysis.Microlocal.Analytic.PhaseIntegral"
+  ],
+  "Grassmannian.Analysis.Microlocal.Analytic.NonstationaryPhase": [
+    "Grassmannian.Analysis.Analytic.Growth",
+    "Grassmannian.Analysis.Microlocal.Analytic.PhaseIntegral",
+    "Grassmannian.Analysis.Microlocal.TestFunction.DerivativeCutoff",
+    "Grassmannian.Analysis.Microlocal.TestFunction.WeightedCutoff"
+  ],
+  "Grassmannian.Analysis.Microlocal.Analytic.PhaseDirection": [
+    "Grassmannian.Analysis.Microlocal.Analytic.Symbol"
+  ],
+  "Grassmannian.Analysis.Microlocal.Analytic.PhaseIntegral": [
+    "Grassmannian.Analysis.Microlocal.Analytic.PhaseDirection",
+    "Grassmannian.Analysis.Microlocal.Analytic.WeightedLeibniz"
+  ],
+  "Grassmannian.Analysis.Microlocal.Analytic.Pullback": [
+    "Grassmannian.Analysis.Fourier.ConicSummation",
+    "Grassmannian.Analysis.Microlocal.Analytic.LatticeExpansion",
+    "Grassmannian.Analysis.Microlocal.Analytic.NonstationaryPhase",
+    "Grassmannian.Analysis.Microlocal.Analytic.Witness"
+  ],
+  "Grassmannian.Analysis.Microlocal.Analytic.SingularSupport": [
+    "Grassmannian.Analysis.Fourier.DerivativeBounds",
+    "Grassmannian.Analysis.Microlocal.Analytic.CommonCutoffs",
+    "Grassmannian.Analysis.Microlocal.Analytic.SmoothInclusion"
+  ],
+  "Grassmannian.Analysis.Microlocal.Analytic.SmoothInclusion": [
+    "Grassmannian.Analysis.Microlocal.Analytic.Basic"
+  ],
+  "Grassmannian.Analysis.Microlocal.Analytic.Subtraction": [
+    "Grassmannian.Analysis.Microlocal.Analytic.CommonCutoffs"
+  ],
+  "Grassmannian.Analysis.Microlocal.Analytic.Symbol": [
+    "Grassmannian.Analysis.Analytic.DerivativeBounds"
+  ],
+  "Grassmannian.Analysis.Microlocal.Analytic.TransportIdentity": [
+    "Grassmannian.Analysis.Microlocal.Analytic.WeightedLeibniz",
+    "Grassmannian.Analysis.Microlocal.WaveFrontSet.FourierConvention"
+  ],
+  "Grassmannian.Analysis.Microlocal.Analytic.WeightedLeibniz": [],
+  "Grassmannian.Analysis.Microlocal.Analytic.Witness": [
+    "Grassmannian.Analysis.Analytic.Growth",
+    "Grassmannian.Analysis.Microlocal.Analytic.BoundedFamily"
+  ],
+  "Grassmannian.Analysis.Microlocal.AnalyticLocal": [
+    "Grassmannian.Analysis.Microlocal.Analytic.CommonCutoffs",
+    "Grassmannian.Analysis.Microlocal.Analytic.SingularSupport",
+    "Grassmannian.Analysis.Microlocal.Analytic.SmoothInclusion",
+    "Grassmannian.Analysis.Microlocal.AnalyticWaveFront"
+  ],
+  "Grassmannian.Analysis.Microlocal.AnalyticMap": [
+    "Grassmannian.Analysis.Fourier.ConicSummation",
+    "Grassmannian.Analysis.Microlocal.Analytic.LatticeExpansion",
+    "Grassmannian.Analysis.Microlocal.Analytic.NonstationaryPhase",
+    "Grassmannian.Analysis.Microlocal.Analytic.Witness",
+    "Grassmannian.Analysis.Microlocal.AnalyticWaveFront"
+  ],
+  "Grassmannian.Analysis.Microlocal.AnalyticTransport": [
+    "Grassmannian.Analysis.Microlocal.Transport"
+  ],
+  "Grassmannian.Analysis.Microlocal.AnalyticWaveFront": [
+    "Grassmannian.Analysis.Microlocal.Analytic.Basic"
+  ],
+  "Grassmannian.Analysis.Microlocal.CovectorTransport": [
+    "Grassmannian.Analysis.Fourier.OrientedFrameBrackets",
+    "Grassmannian.Geometry.Surface.FlowEquation",
+    "Grassmannian.Geometry.Surface.JointAction",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Analysis.Microlocal.FlowPushforward": [
+    "Grassmannian.Analysis.Fourier.WeakInvariance",
+    "Grassmannian.Analysis.Microlocal.SmoothChart",
+    "Grassmannian.Geometry.Surface.JointAction"
+  ],
+  "Grassmannian.Analysis.Microlocal.OneSided": [
+    "Grassmannian.Analysis.Fourier.Expansion",
+    "Grassmannian.Analysis.Fourier.OneSidedTests",
+    "Grassmannian.Analysis.Fourier.Szego",
+    "Grassmannian.Analysis.Microlocal.PositiveWaveFront",
+    "Grassmannian.Analysis.Microlocal.SmoothVertical"
+  ],
+  "Grassmannian.Analysis.Microlocal.PositiveWaveFront": [
+    "Grassmannian.Analysis.Microlocal.SmoothVertical"
+  ],
+  "Grassmannian.Analysis.Microlocal.ReflectedModes": [
+    "Grassmannian.Analysis.Microlocal.OneSided"
+  ],
+  "Grassmannian.Analysis.Microlocal.SmoothChart": [
+    "Grassmannian.Analysis.Fourier.Tests.Functional"
+  ],
+  "Grassmannian.Analysis.Microlocal.SmoothVertical": [
+    "Grassmannian.Analysis.Fourier.AngularTests",
+    "Grassmannian.Analysis.Fourier.Expansion",
+    "Grassmannian.Analysis.Fourier.Tests.Transport",
+    "Grassmannian.Analysis.Microlocal.SmoothChart"
+  ],
+  "Grassmannian.Analysis.Microlocal.TestFunction.CutoffSequence": [],
+  "Grassmannian.Analysis.Microlocal.TestFunction.DerivativeCutoff": [
+    "Grassmannian.Analysis.Microlocal.TestFunction.CutoffSequence",
+    "Grassmannian.Analysis.Microlocal.TestFunction.Mollification"
+  ],
+  "Grassmannian.Analysis.Microlocal.TestFunction.Mollification": [],
+  "Grassmannian.Analysis.Microlocal.TestFunction.TimeSlice": [],
+  "Grassmannian.Analysis.Microlocal.TestFunction.WeightedCutoff": [
+    "Grassmannian.Analysis.Microlocal.TestFunction.CutoffSequence"
+  ],
+  "Grassmannian.Analysis.Microlocal.Transport": [],
+  "Grassmannian.Analysis.Microlocal.TransportModuloSmooth": [
+    "Grassmannian.Analysis.Distribution.SmoothDensity",
+    "Grassmannian.Analysis.Fourier.TransportError",
+    "Grassmannian.Analysis.Microlocal.FlowPushforward",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.Analysis.Microlocal.WaveFrontSet.CutoffTest": [
+    "Grassmannian.Analysis.Microlocal.TestFunction.CutoffSequence",
+    "Grassmannian.Analysis.Microlocal.WaveFrontSet.FourierConvention"
+  ],
+  "Grassmannian.Analysis.Microlocal.WaveFrontSet.FourierConvention": [],
+  "Grassmannian.Analysis.Microlocal.WeakCharacteristic": [
+    "Grassmannian.Analysis.Fourier.Differentiation",
+    "Grassmannian.Analysis.Microlocal.SmoothChart",
+    "Grassmannian.Analysis.Microlocal.WeakField"
+  ],
+  "Grassmannian.Analysis.Microlocal.WeakField": [],
+  "Grassmannian.Analysis.Normed.Module.ProductCoordinates": [],
+  "Grassmannian.Analysis.Normed.Module.ProductDeterminant": [
+    "Grassmannian.Analysis.Normed.Module.ProductCoordinates"
+  ],
+  "Grassmannian.Analysis.ODE.PathSeries": [],
+  "Grassmannian.Analysis.ODE.PeriodicJacobi": [],
+  "Grassmannian.Analysis.ODE.PicardInverse": [
+    "Grassmannian.Analysis.ODE.PathSeries"
+  ],
+  "Grassmannian.Analysis.ODE.PicardPath": [
+    "Grassmannian.Analysis.ODE.PicardInverse"
+  ],
+  "Grassmannian.Dynamics.Contact.Band.Basic": [
+    "Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox",
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Dynamics.Contact.Band.Coordinates": [
+    "Grassmannian.Dynamics.Contact.Band.Basic"
+  ],
+  "Grassmannian.Dynamics.Contact.Band.LocalStep": [
+    "Grassmannian.Dynamics.Contact.Band.Coordinates"
+  ],
+  "Grassmannian.Dynamics.Contact.Band.SmallLifts": [
+    "Grassmannian.Dynamics.Contact.Band.Coordinates"
+  ],
+  "Grassmannian.Dynamics.Contact.Band.UniformStep": [
+    "Grassmannian.Analysis.Calculus.StepDerivative",
+    "Grassmannian.Dynamics.Contact.Band.LocalStep"
+  ],
+  "Grassmannian.Dynamics.Contact.ContactReturn": [
+    "Grassmannian.Dynamics.Contact.Pullback",
+    "Grassmannian.Dynamics.Contact.SymplecticReturnCriterion",
+    "Grassmannian.Geometry.Surface.JointAction",
+    "Grassmannian.Geometry.Surface.Polar"
+  ],
+  "Grassmannian.Dynamics.Contact.Pullback": [
+    "Grassmannian.Analysis.Calculus.FlatJet",
+    "Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox",
+    "Grassmannian.Geometry.GeodesicFlow.MetricDependence",
+    "Grassmannian.Geometry.Surface.JointAction"
+  ],
+  "Grassmannian.Dynamics.Contact.StripTranslation": [
+    "Grassmannian.Analysis.Calculus.StripCoordinates"
+  ],
+  "Grassmannian.Dynamics.Contact.SymplecticReturnCriterion": [
+    "Grassmannian.Dynamics.Flow.ReturnGerm",
+    "Grassmannian.Dynamics.Planar.Area",
+    "Grassmannian.Dynamics.PoincareMap.Multipliers"
+  ],
+  "Grassmannian.Dynamics.Contact.TorusBand": [],
+  "Grassmannian.Dynamics.Contact.TransverseArea": [
+    "Grassmannian.Dynamics.Contact.ContactReturn",
+    "Grassmannian.Dynamics.Contact.Pullback",
+    "Grassmannian.Geometry.Surface.JointAction"
+  ],
+  "Grassmannian.Dynamics.Flow.AnalyticBox": [
+    "Grassmannian.Dynamics.Flow.FlowBoxDerivative",
+    "Grassmannian.Dynamics.Flow.TransverseSection"
+  ],
+  "Grassmannian.Dynamics.Flow.AnalyticMotion": [
+    "Grassmannian.Analysis.ODE.PicardPath",
+    "Grassmannian.Dynamics.Flow.SmoothMotion"
+  ],
+  "Grassmannian.Dynamics.Flow.Asymptotic": [],
+  "Grassmannian.Dynamics.Flow.AsymptoticPhase": [
+    "Grassmannian.Dynamics.Flow.Asymptotic"
+  ],
+  "Grassmannian.Dynamics.Flow.CoveringTube": [
+    "Grassmannian.Dynamics.Flow.Asymptotic"
+  ],
+  "Grassmannian.Dynamics.Flow.DifferentiableSection": [
+    "Grassmannian.Dynamics.Flow.ReturnConjugacy"
+  ],
+  "Grassmannian.Dynamics.Flow.DiscreteDrift": [],
+  "Grassmannian.Dynamics.Flow.FlowBoxDerivative": [],
+  "Grassmannian.Dynamics.Flow.Generator": [],
+  "Grassmannian.Dynamics.Flow.HittingCycle": [
+    "Grassmannian.Dynamics.Flow.ReturnGerm"
+  ],
+  "Grassmannian.Dynamics.Flow.HomoclinicReturns": [
+    "Grassmannian.Dynamics.Flow.StableTube"
+  ],
+  "Grassmannian.Dynamics.Flow.IteratedReturn": [
+    "Grassmannian.Dynamics.Flow.DifferentiableSection"
+  ],
+  "Grassmannian.Dynamics.Flow.LiftBranch": [
+    "Grassmannian.Dynamics.Flow.CoveringTube"
+  ],
+  "Grassmannian.Dynamics.Flow.LiftRegular": [
+    "Grassmannian.Dynamics.Flow.LiftSection"
+  ],
+  "Grassmannian.Dynamics.Flow.LiftReturn": [
+    "Grassmannian.Dynamics.Flow.LiftRegular"
+  ],
+  "Grassmannian.Dynamics.Flow.LiftSection": [
+    "Grassmannian.Dynamics.Flow.DifferentiableSection"
+  ],
+  "Grassmannian.Dynamics.Flow.LiftTransversality": [
+    "Grassmannian.Dynamics.Flow.LiftBranch",
+    "Grassmannian.Dynamics.Flow.WeakTransversality"
+  ],
+  "Grassmannian.Dynamics.Flow.LinearChange": [
+    "Grassmannian.Dynamics.Flow.TransverseSection"
+  ],
+  "Grassmannian.Dynamics.Flow.LocalFamily": [
+    "Grassmannian.Dynamics.Flow.SmoothMotion"
+  ],
+  "Grassmannian.Dynamics.Flow.NondegenerateContinuation": [
+    "Grassmannian.Dynamics.Planar.Nondegenerate",
+    "Grassmannian.Dynamics.StableManifold.Existence",
+    "Grassmannian.Dynamics.StableManifold.Variation"
+  ],
+  "Grassmannian.Dynamics.Flow.Overlap": [
+    "Grassmannian.Dynamics.Flow.SmoothMotion"
+  ],
+  "Grassmannian.Dynamics.Flow.PeriodicRigidity": [
+    "Grassmannian.Dynamics.Flow.TransverseSection"
+  ],
+  "Grassmannian.Dynamics.Flow.PeriodicSection": [
+    "Grassmannian.Dynamics.Flow.TransverseSection"
+  ],
+  "Grassmannian.Dynamics.Flow.Recenter": [
+    "Grassmannian.Dynamics.Flow.DifferentiableSection"
+  ],
+  "Grassmannian.Dynamics.Flow.RecenterDerivative": [
+    "Grassmannian.Dynamics.Flow.Recenter"
+  ],
+  "Grassmannian.Dynamics.Flow.ReturnConjugacy": [
+    "Grassmannian.Dynamics.Flow.TransverseSection"
+  ],
+  "Grassmannian.Dynamics.Flow.ReturnCovector": [
+    "Grassmannian.Dynamics.Flow.DifferentiableSection"
+  ],
+  "Grassmannian.Dynamics.Flow.ReturnGerm": [
+    "Grassmannian.Dynamics.Flow.ReturnConjugacy"
+  ],
+  "Grassmannian.Dynamics.Flow.Saddle": [],
+  "Grassmannian.Dynamics.Flow.SaddleSection": [
+    "Grassmannian.Dynamics.Flow.DifferentiableSection",
+    "Grassmannian.Dynamics.Flow.LinearChange",
+    "Grassmannian.Dynamics.Flow.Saddle"
+  ],
+  "Grassmannian.Dynamics.Flow.SmoothMotion": [
+    "Grassmannian.Analysis.Microlocal.TestFunction.TimeSlice"
+  ],
+  "Grassmannian.Dynamics.Flow.StableReturns": [
+    "Grassmannian.Dynamics.Flow.PeriodicSection",
+    "Grassmannian.Dynamics.Flow.Saddle"
+  ],
+  "Grassmannian.Dynamics.Flow.StableTube": [
+    "Grassmannian.Dynamics.Flow.StableReturns"
+  ],
+  "Grassmannian.Dynamics.Flow.TransverseFrame": [],
+  "Grassmannian.Dynamics.Flow.TransverseSection": [
+    "Grassmannian.Dynamics.Flow.Asymptotic"
+  ],
+  "Grassmannian.Dynamics.Flow.TwoBranches": [
+    "Grassmannian.Geometry.OrientationCover.TwoSheeted"
+  ],
+  "Grassmannian.Dynamics.Flow.WeakTransversality": [
+    "Grassmannian.Dynamics.Flow.Asymptotic"
+  ],
+  "Grassmannian.Dynamics.Hyperbolicity.GenericJets": [
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.PoincareMap.Twist",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier": [
+    "Grassmannian.Dynamics.PoincareMap.Multipliers",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Dynamics.Hyperbolicity.HyperbolicBranch": [
+    "Grassmannian.Dynamics.Flow.PeriodicSection",
+    "Grassmannian.Dynamics.Flow.ReturnConjugacy",
+    "Grassmannian.Dynamics.Planar.Diagonalization",
+    "Grassmannian.Dynamics.StableManifold.Graph"
+  ],
+  "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale": [
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.PoincareMap.KupkaSmale",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Dynamics.Hyperbolicity.SimpleSpectrum": [
+    "Grassmannian.Dynamics.Contact.ContactReturn",
+    "Grassmannian.Dynamics.Flow.IteratedReturn",
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Dynamics.Iteration.AreaDerivative": [
+    "Grassmannian.Analysis.Calculus.AreaPrimitive"
+  ],
+  "Grassmannian.Dynamics.Planar.Area": [
+    "Grassmannian.Dynamics.Planar.Multipliers"
+  ],
+  "Grassmannian.Dynamics.Planar.Crossing": [
+    "Grassmannian.Dynamics.Planar.Multipliers"
+  ],
+  "Grassmannian.Dynamics.Planar.Diagonalization": [
+    "Grassmannian.Dynamics.Planar.Multipliers"
+  ],
+  "Grassmannian.Dynamics.Planar.Hyperbolicity": [
+    "Grassmannian.Dynamics.Planar.Multipliers"
+  ],
+  "Grassmannian.Dynamics.Planar.Multipliers": [],
+  "Grassmannian.Dynamics.Planar.Nondegenerate": [
+    "Grassmannian.Dynamics.Planar.Multipliers"
+  ],
+  "Grassmannian.Dynamics.PoincareMap.DiskCycle": [
+    "Grassmannian.Dynamics.Flow.HittingCycle",
+    "Grassmannian.Dynamics.Hyperbolicity.GenericJets",
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.Iteration.AreaDerivative",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Dynamics.PoincareMap.Homoclinic": [
+    "Grassmannian.Dynamics.Flow.WeakTransversality",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Dynamics.PoincareMap.KupkaSmale": [
+    "Grassmannian.Dynamics.PoincareMap.Homoclinic",
+    "Grassmannian.Dynamics.PoincareMap.Multipliers"
+  ],
+  "Grassmannian.Dynamics.PoincareMap.Multipliers": [
+    "Grassmannian.Dynamics.Planar.Multipliers",
+    "Grassmannian.Dynamics.PoincareMap.Saddle"
+  ],
+  "Grassmannian.Dynamics.PoincareMap.Saddle": [
+    "Grassmannian.Dynamics.Flow.SaddleSection",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox": [
+    "Grassmannian.Dynamics.Flow.FlowBoxDerivative",
+    "Grassmannian.Dynamics.Flow.TransverseFrame",
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Geometry.GeodesicFlow.MetricDependence",
+    "Grassmannian.Geometry.OrientationCover.Equivariance",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.Surface.JointAction"
+  ],
+  "Grassmannian.Dynamics.PoincareMap.SelectJetsRealization": [
+    "Grassmannian.Dynamics.Contact.Pullback"
+  ],
+  "Grassmannian.Dynamics.PoincareMap.SelectJetsTransverse": [
+    "Grassmannian.Dynamics.Contact.ContactReturn",
+    "Grassmannian.Dynamics.Flow.AsymptoticPhase",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Dynamics.Planar.Area",
+    "Grassmannian.Dynamics.Planar.Diagonalization",
+    "Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox",
+    "Grassmannian.Dynamics.StableManifold.Arc",
+    "Grassmannian.Dynamics.StableManifold.BranchExistence",
+    "Grassmannian.Dynamics.StableManifold.Diagonalize",
+    "Grassmannian.Dynamics.StableManifold.Transport",
+    "Grassmannian.Geometry.GeodesicFlow.MetricDependence"
+  ],
+  "Grassmannian.Dynamics.PoincareMap.SurfaceFlowBox": [
+    "Grassmannian.Dynamics.Flow.FlowBoxDerivative",
+    "Grassmannian.Dynamics.Flow.TransverseFrame",
+    "Grassmannian.Dynamics.PoincareMap.Multipliers",
+    "Grassmannian.Geometry.Surface.JointAction",
+    "Grassmannian.Geometry.Surface.Oriented"
+  ],
+  "Grassmannian.Dynamics.PoincareMap.Twist": [
+    "Grassmannian.Analysis.Calculus.FlatJet",
+    "Grassmannian.Dynamics.Flow.Recenter",
+    "Grassmannian.Dynamics.PoincareMap.KupkaSmale"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Arc": [
+    "Grassmannian.Dynamics.StableManifold.BranchCoordinates"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Bounds": [
+    "Grassmannian.Dynamics.StableManifold.Periodic"
+  ],
+  "Grassmannian.Dynamics.StableManifold.BranchCoordinates": [
+    "Grassmannian.Dynamics.StableManifold.EmbeddedFlow"
+  ],
+  "Grassmannian.Dynamics.StableManifold.BranchExistence": [
+    "Grassmannian.Dynamics.Flow.HomoclinicReturns",
+    "Grassmannian.Dynamics.StableManifold.BranchGraph",
+    "Grassmannian.Dynamics.StableManifold.LocalBranch"
+  ],
+  "Grassmannian.Dynamics.StableManifold.BranchGraph": [
+    "Grassmannian.Dynamics.StableManifold.Bounds",
+    "Grassmannian.Dynamics.StableManifold.BranchTails",
+    "Grassmannian.Dynamics.StableManifold.Graph"
+  ],
+  "Grassmannian.Dynamics.StableManifold.BranchTails": [
+    "Grassmannian.Dynamics.Flow.StableTube",
+    "Grassmannian.Dynamics.StableManifold.FinitePassage"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Change": [
+    "Grassmannian.Dynamics.StableManifold.SectionFamily"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Continuation": [
+    "Grassmannian.Dynamics.Flow.Saddle"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Crossing": [
+    "Grassmannian.Analysis.Calculus.RegularCrossing",
+    "Grassmannian.Dynamics.StableManifold.Tangent"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Diagonalize": [
+    "Grassmannian.Dynamics.Flow.SaddleSection",
+    "Grassmannian.Dynamics.StableManifold.Change",
+    "Grassmannian.Dynamics.StableManifold.RegularSection"
+  ],
+  "Grassmannian.Dynamics.StableManifold.EmbeddedFlow": [
+    "Grassmannian.Dynamics.Flow.DifferentiableSection",
+    "Grassmannian.Dynamics.Flow.WeakTransversality"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Existence": [
+    "Grassmannian.Dynamics.Flow.FlowBoxDerivative",
+    "Grassmannian.Dynamics.StableManifold.ParameterInverse",
+    "Grassmannian.Dynamics.StableManifold.SectionFamily"
+  ],
+  "Grassmannian.Dynamics.StableManifold.FinitePassage": [
+    "Grassmannian.Dynamics.Flow.StableReturns"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Flatten": [
+    "Grassmannian.Dynamics.StableManifold.SectionFamily"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Graph": [
+    "Grassmannian.Dynamics.StableManifold.StableSequences"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Homoclinic": [
+    "Grassmannian.Dynamics.StableManifold.BranchExistence",
+    "Grassmannian.Dynamics.StableManifold.Crossing",
+    "Grassmannian.Dynamics.StableManifold.Reverse"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Linearization": [
+    "Grassmannian.Dynamics.StableManifold.OrbitEquation"
+  ],
+  "Grassmannian.Dynamics.StableManifold.LocalBranch": [
+    "Grassmannian.Dynamics.StableManifold.Flatten",
+    "Grassmannian.Dynamics.StableManifold.Transport"
+  ],
+  "Grassmannian.Dynamics.StableManifold.LocalInverse": [],
+  "Grassmannian.Dynamics.StableManifold.OrbitEquation": [
+    "Grassmannian.Dynamics.StableManifold.Sequence"
+  ],
+  "Grassmannian.Dynamics.StableManifold.ParameterInverse": [],
+  "Grassmannian.Dynamics.StableManifold.Periodic": [
+    "Grassmannian.Dynamics.StableManifold.Continuation",
+    "Grassmannian.Dynamics.StableManifold.Diagonalize"
+  ],
+  "Grassmannian.Dynamics.StableManifold.RegularSection": [
+    "Grassmannian.Dynamics.StableManifold.LocalInverse",
+    "Grassmannian.Dynamics.StableManifold.SectionFamily"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Reverse": [
+    "Grassmannian.Dynamics.StableManifold.Periodic"
+  ],
+  "Grassmannian.Dynamics.StableManifold.SectionFamily": [
+    "Grassmannian.Dynamics.StableManifold.EmbeddedFlow"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Sequence": [],
+  "Grassmannian.Dynamics.StableManifold.Shift": [
+    "Grassmannian.Dynamics.Flow.Asymptotic"
+  ],
+  "Grassmannian.Dynamics.StableManifold.StableSequences": [
+    "Grassmannian.Dynamics.StableManifold.Continuation",
+    "Grassmannian.Dynamics.StableManifold.Linearization"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Tangent": [
+    "Grassmannian.Dynamics.StableManifold.Arc"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Transport": [
+    "Grassmannian.Dynamics.StableManifold.BranchCoordinates",
+    "Grassmannian.Dynamics.StableManifold.Shift"
+  ],
+  "Grassmannian.Dynamics.StableManifold.Variation": [
+    "Grassmannian.Dynamics.Planar.Hyperbolicity",
+    "Grassmannian.Dynamics.StableManifold.Reverse"
+  ],
+  "Grassmannian.External.Bonahon": [
+    "Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection"
+  ],
+  "Grassmannian.External.GenericJets": [
+    "Grassmannian.Dynamics.Hyperbolicity.GenericJets",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.External.Homoclinics": [
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.External.LiStaffa": [
+    "Grassmannian.Geometry.GeodesicFlow.ClosedGeodesic",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.External.SingularSupport": [
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.External.StableGraph": [],
+  "Grassmannian.External.UniqueContinuation": [
+    "Grassmannian.Analysis.Microlocal.AnalyticWaveFront"
+  ],
+  "Grassmannian.External.WhitneyApproximation": [
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.External.WhitneyEmbedding": [
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Geometry.Axes.Axis": [
+    "Grassmannian.Geometry.GeodesicFlow.MinimizeLift",
+    "Grassmannian.Topology.Covering.Loop"
+  ],
+  "Grassmannian.Geometry.Axes.Existence": [
+    "Grassmannian.Geometry.Axes.Axis",
+    "Grassmannian.Geometry.GeodesicFlow.FreeClass",
+    "Grassmannian.Geometry.GeodesicFlow.LengthLift",
+    "Grassmannian.Geometry.GeodesicFlow.Nonconjugate"
+  ],
+  "Grassmannian.Geometry.GaussBonnet.Euler": [],
+  "Grassmannian.Geometry.GaussBonnet.OrientationCover": [
+    "Grassmannian.Geometry.GaussBonnet.Euler",
+    "Grassmannian.Geometry.UnitTangentBundle.OrientationLift",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.Geometry.GaussBonnet.OrientedIntegral": [
+    "Grassmannian.Geometry.GaussBonnet.Euler",
+    "Grassmannian.Geometry.GaussBonnet.OrientedSurfaceCurvature",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.Geometry.GaussBonnet.OrientedSurfaceCurvature": [],
+  "Grassmannian.Geometry.GaussBonnet.TotalCurvature": [
+    "Grassmannian.Geometry.GaussBonnet.Euler",
+    "Grassmannian.Geometry.GaussBonnet.OrientationCover",
+    "Grassmannian.Geometry.GaussBonnet.OrientedIntegral",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.AuxiliaryHyperbolicModel": [
+    "Grassmannian.Geometry.GaussBonnet.TotalCurvature",
+    "Grassmannian.Geometry.GeodesicCurrents.HyperbolicDiskModel",
+    "Grassmannian.Geometry.GeodesicCurrents.PoincareDiskBoundary"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent": [
+    "Grassmannian.Geometry.GeodesicCurrents.GeodesicCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.Represents"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.CoverComparison": [
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Radial"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.Crofton.CoverSection": [],
+  "Grassmannian.Geometry.GeodesicCurrents.Crofton.CrossingMass": [],
+  "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection": [
+    "Grassmannian.Geometry.GeodesicCurrents.GeodesicCurrent"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.CurrentLength": [
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection",
+    "Grassmannian.Geometry.GeodesicCurrents.LiouvilleCurrent"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.DiskCrosscut": [
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection",
+    "Grassmannian.Geometry.GeodesicCurrents.KleinDisk"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.DiskGeometry": [],
+  "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent": [
+    "Grassmannian.Geometry.GeodesicCurrents.GeodesicCurrent",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.GeodesicCurrent": [],
+  "Grassmannian.Geometry.GeodesicCurrents.HyperbolicDiskMobius": [],
+  "Grassmannian.Geometry.GeodesicCurrents.HyperbolicDiskModel": [
+    "Grassmannian.Geometry.GeodesicCurrents.HyperbolicDiskMobius"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.IntersectingLinesDisjointEndpoints.Analysis": [],
+  "Grassmannian.Geometry.GeodesicCurrents.IntersectionFundamentalDomain": [
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection",
+    "Grassmannian.Geometry.GeodesicCurrents.KleinCoverSection",
+    "Grassmannian.Geometry.GeodesicCurrents.MixedIntersectionBound.DeckFreeness",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.KleinCover": [
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.KleinCoverDisk": [
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection",
+    "Grassmannian.Geometry.GeodesicCurrents.KleinCover"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.KleinCoverSection": [
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection",
+    "Grassmannian.Geometry.GeodesicCurrents.KleinCover",
+    "Grassmannian.Geometry.GeodesicCurrents.KleinCoverDisk",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.KleinDisk": [],
+  "Grassmannian.Geometry.GeodesicCurrents.KleinIsometries": [
+    "Grassmannian.Geometry.GeodesicCurrents.KleinModel"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.KleinModel": [
+    "Grassmannian.Geometry.GeodesicCurrents.KleinDisk"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.KleinStabilizer": [
+    "Grassmannian.Geometry.GeodesicCurrents.KleinIsometries"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.KleinVagueExtract": [
+    "Grassmannian.Geometry.GeodesicCurrents.KleinModel"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.LinkedDeckFreeness": [
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection",
+    "Grassmannian.Geometry.GeodesicCurrents.KleinCoverSection",
+    "Grassmannian.Geometry.GeodesicCurrents.MixedIntersectionBound.DeckFreeness",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.LiouvilleCrossingFlowBox": [
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.Geometry.Liouville.LiouvilleChart",
+    "Grassmannian.Geometry.Liouville.UnnormalizedLiouville",
+    "Grassmannian.Geometry.UnitTangentBundle.Basic",
+    "Grassmannian.Geometry.UnitTangentBundle.TangentFrames"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.LiouvilleCurrent": [
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.Geometry.Liouville.UnnormalizedLiouville"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.MixedIntersectionBound.DeckFreeness": [
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection",
+    "Grassmannian.Geometry.GeodesicCurrents.KleinCoverDisk",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.PoincareDiskBoundary": [],
+  "Grassmannian.Geometry.GeodesicCurrents.Represents": [
+    "Grassmannian.Geometry.GeodesicFlow.FreeClass",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Geometry.GeodesicCurrents.TrackLimits": [
+    "Grassmannian.Geometry.GeodesicCurrents.DiskGeometry"
+  ],
+  "Grassmannian.Geometry.GeodesicFlow.ClosedGeodesic": [
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Geometry.GeodesicFlow.Conformal": [
+    "Grassmannian.Geometry.GeodesicFlow.MetricDependence"
+  ],
+  "Grassmannian.Geometry.GeodesicFlow.ExponentialCover": [],
+  "Grassmannian.Geometry.GeodesicFlow.FamilyFlow": [
+    "Grassmannian.Geometry.GeodesicFlow.FamilySpray"
+  ],
+  "Grassmannian.Geometry.GeodesicFlow.FamilySpray": [
+    "Grassmannian.Geometry.GeodesicFlow.MetricDependence"
+  ],
+  "Grassmannian.Geometry.GeodesicFlow.FreeClass": [
+    "Grassmannian.Geometry.GeodesicFlow.Geodesic",
+    "Grassmannian.Topology.Covering.Loop"
+  ],
+  "Grassmannian.Geometry.GeodesicFlow.Geodesic": [
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Geometry.GeodesicFlow.LengthLift": [
+    "Grassmannian.Topology.Covering.Loop"
+  ],
+  "Grassmannian.Geometry.GeodesicFlow.MetricDependence": [
+    "Grassmannian.Geometry.Manifold.VectorField.Parameters",
+    "Grassmannian.Geometry.UnitTangentBundle.Basic"
+  ],
+  "Grassmannian.Geometry.GeodesicFlow.MinimizeLift": [],
+  "Grassmannian.Geometry.GeodesicFlow.Nonconjugate": [
+    "Grassmannian.Geometry.GeodesicFlow.ExponentialCover",
+    "Grassmannian.Geometry.Jacobi.ConjugatePoints",
+    "Grassmannian.Geometry.UnitTangentBundle.Basic"
+  ],
+  "Grassmannian.Geometry.GeodesicFlow.SquarePerturbation": [
+    "Grassmannian.Geometry.GeodesicFlow.Conformal",
+    "Grassmannian.Geometry.GeodesicFlow.Geodesic",
+    "Grassmannian.Geometry.Riemannian.Conformal",
+    "Grassmannian.Geometry.UnitTangentBundle.Radial"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.ContinuousReplacement": [
+    "Grassmannian.Geometry.Hyperbolic.Geodesic",
+    "Grassmannian.Geometry.Hyperbolic.Quasi",
+    "Grassmannian.Geometry.Hyperbolic.ReplacementInterpolation",
+    "Grassmannian.Geometry.Hyperbolic.ReplacementLower",
+    "Grassmannian.Geometry.Hyperbolic.ReplacementMesh",
+    "Grassmannian.Geometry.Hyperbolic.ReplacementUpper"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.ContinuousTracking": [
+    "Grassmannian.Geometry.Hyperbolic.ForwardTracking",
+    "Grassmannian.Geometry.Hyperbolic.ReverseTracking"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.CylinderSearch": [
+    "Grassmannian.Geometry.Hyperbolic.Geodesic",
+    "Grassmannian.Geometry.Hyperbolic.GromovProduct",
+    "Grassmannian.Geometry.Hyperbolic.Projection",
+    "Grassmannian.Geometry.Hyperbolic.ProjectionBounds",
+    "Grassmannian.Geometry.Hyperbolic.ProjectionFirstCrossing",
+    "Grassmannian.Geometry.Hyperbolic.QuasiconvexExpContraction",
+    "Grassmannian.Geometry.Hyperbolic.QuasiconvexThickening",
+    "Grassmannian.Geometry.Hyperbolic.SegmentBetween",
+    "Grassmannian.Geometry.Hyperbolic.SegmentExpContraction",
+    "Grassmannian.Geometry.Hyperbolic.ThickProjection"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.DyadicContraction": [
+    "Grassmannian.Geometry.Hyperbolic.Geodesic",
+    "Grassmannian.Geometry.Hyperbolic.GromovProduct",
+    "Grassmannian.Geometry.Hyperbolic.Projection",
+    "Grassmannian.Geometry.Hyperbolic.ProjectionBounds",
+    "Grassmannian.Geometry.Hyperbolic.QuasiconvexThickening",
+    "Grassmannian.Geometry.Hyperbolic.RadialContraction",
+    "Grassmannian.Geometry.Hyperbolic.SegmentBetween",
+    "Grassmannian.Geometry.Hyperbolic.ThickProjection"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.ForwardTracking": [
+    "Grassmannian.Geometry.Hyperbolic.FrameExists",
+    "Grassmannian.Geometry.Hyperbolic.Geodesic",
+    "Grassmannian.Geometry.Hyperbolic.GromovProduct",
+    "Grassmannian.Geometry.Hyperbolic.PotentialGain",
+    "Grassmannian.Geometry.Hyperbolic.Quasi",
+    "Grassmannian.Geometry.Hyperbolic.SegmentMap",
+    "Grassmannian.Geometry.Hyperbolic.TriangleSide"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.FourPoint": [
+    "Grassmannian.Geometry.Hyperbolic.GromovProduct"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.Frame": [
+    "Grassmannian.Geometry.Hyperbolic.Projection",
+    "Grassmannian.Geometry.Hyperbolic.SegmentBetween"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.FrameExists": [
+    "Grassmannian.Geometry.Hyperbolic.Frame",
+    "Grassmannian.Geometry.Hyperbolic.Geodesic",
+    "Grassmannian.Geometry.Hyperbolic.GromovProduct",
+    "Grassmannian.Geometry.Hyperbolic.ProjectionBounds",
+    "Grassmannian.Geometry.Hyperbolic.ProjectionFirstCrossing",
+    "Grassmannian.Geometry.Hyperbolic.QuasiconvexThickening",
+    "Grassmannian.Geometry.Hyperbolic.SegmentGeometry",
+    "Grassmannian.Geometry.Hyperbolic.TriangleSide"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.Geodesic": [
+    "Grassmannian.Geometry.Hyperbolic.SegmentMap"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.GeodesicTracking": [
+    "Grassmannian.Geometry.Hyperbolic.ContinuousReplacement",
+    "Grassmannian.Geometry.Hyperbolic.ContinuousTracking"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.GromovProduct": [],
+  "Grassmannian.Geometry.Hyperbolic.MorseTracking": [
+    "Grassmannian.Geometry.Hyperbolic.GeodesicTracking",
+    "Grassmannian.Geometry.Hyperbolic.SameDeltaExtension"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.NearCase": [
+    "Grassmannian.Geometry.Hyperbolic.Frame",
+    "Grassmannian.Geometry.Hyperbolic.Potential",
+    "Grassmannian.Geometry.Hyperbolic.Quasi"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.Potential": [],
+  "Grassmannian.Geometry.Hyperbolic.PotentialGain": [
+    "Grassmannian.Geometry.Hyperbolic.CylinderSearch",
+    "Grassmannian.Geometry.Hyperbolic.Frame",
+    "Grassmannian.Geometry.Hyperbolic.Geodesic",
+    "Grassmannian.Geometry.Hyperbolic.GromovProduct",
+    "Grassmannian.Geometry.Hyperbolic.NearCase",
+    "Grassmannian.Geometry.Hyperbolic.Potential",
+    "Grassmannian.Geometry.Hyperbolic.Quasi"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.Projection": [],
+  "Grassmannian.Geometry.Hyperbolic.ProjectionBounds": [
+    "Grassmannian.Geometry.Hyperbolic.FourPoint",
+    "Grassmannian.Geometry.Hyperbolic.GromovProduct",
+    "Grassmannian.Geometry.Hyperbolic.Projection",
+    "Grassmannian.Geometry.Hyperbolic.Quasiconvex",
+    "Grassmannian.Geometry.Hyperbolic.TriangleSide"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.ProjectionFirstCrossing": [
+    "Grassmannian.Geometry.Hyperbolic.GromovProduct",
+    "Grassmannian.Geometry.Hyperbolic.Projection",
+    "Grassmannian.Geometry.Hyperbolic.ProjectionBounds",
+    "Grassmannian.Geometry.Hyperbolic.Quasiconvex"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.Quasi": [],
+  "Grassmannian.Geometry.Hyperbolic.Quasiconvex": [
+    "Grassmannian.Geometry.Hyperbolic.SegmentBetween"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.QuasiconvexExpContraction": [
+    "Grassmannian.Geometry.Hyperbolic.Geodesic",
+    "Grassmannian.Geometry.Hyperbolic.GromovProduct",
+    "Grassmannian.Geometry.Hyperbolic.Projection",
+    "Grassmannian.Geometry.Hyperbolic.ProjectionBounds",
+    "Grassmannian.Geometry.Hyperbolic.Quasiconvex",
+    "Grassmannian.Geometry.Hyperbolic.SegmentExpContraction",
+    "Grassmannian.Geometry.Hyperbolic.SegmentGeometry"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.QuasiconvexThickening": [
+    "Grassmannian.Geometry.Hyperbolic.Geodesic",
+    "Grassmannian.Geometry.Hyperbolic.GromovProduct",
+    "Grassmannian.Geometry.Hyperbolic.Quasiconvex",
+    "Grassmannian.Geometry.Hyperbolic.SegmentGeometry",
+    "Grassmannian.Geometry.Hyperbolic.ThinPolygons"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.RadialContraction": [
+    "Grassmannian.Geometry.Hyperbolic.FourPoint",
+    "Grassmannian.Geometry.Hyperbolic.Geodesic",
+    "Grassmannian.Geometry.Hyperbolic.GromovProduct",
+    "Grassmannian.Geometry.Hyperbolic.Projection",
+    "Grassmannian.Geometry.Hyperbolic.ProjectionBounds",
+    "Grassmannian.Geometry.Hyperbolic.QuasiconvexThickening",
+    "Grassmannian.Geometry.Hyperbolic.SegmentBetween",
+    "Grassmannian.Geometry.Hyperbolic.SegmentMap",
+    "Grassmannian.Geometry.Hyperbolic.ThickProjection"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.ReplacementInterpolation": [
+    "Grassmannian.Geometry.Hyperbolic.Geodesic"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.ReplacementLower": [
+    "Grassmannian.Geometry.Hyperbolic.Quasi"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.ReplacementMesh": [],
+  "Grassmannian.Geometry.Hyperbolic.ReplacementUpper": [
+    "Grassmannian.Geometry.Hyperbolic.Quasi"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.ReverseTracking": [
+    "Grassmannian.Geometry.Hyperbolic.GromovProduct",
+    "Grassmannian.Geometry.Hyperbolic.SegmentMap"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.SameDeltaExtension": [
+    "Grassmannian.Geometry.Hyperbolic.TightFourPoint",
+    "Grassmannian.Geometry.Hyperbolic.TightGeodesic",
+    "Grassmannian.Geometry.Hyperbolic.TightSpanAssembly"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.SegmentBetween": [
+    "Grassmannian.Geometry.Hyperbolic.SegmentMap"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.SegmentExpContraction": [
+    "Grassmannian.Geometry.Hyperbolic.DyadicContraction",
+    "Grassmannian.Geometry.Hyperbolic.Geodesic",
+    "Grassmannian.Geometry.Hyperbolic.GromovProduct",
+    "Grassmannian.Geometry.Hyperbolic.Projection",
+    "Grassmannian.Geometry.Hyperbolic.SegmentBetween",
+    "Grassmannian.Geometry.Hyperbolic.SegmentGeometry"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.SegmentGeometry": [
+    "Grassmannian.Geometry.Hyperbolic.SegmentBetween"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.SegmentMap": [],
+  "Grassmannian.Geometry.Hyperbolic.ThickProjection": [
+    "Grassmannian.Geometry.Hyperbolic.Projection",
+    "Grassmannian.Geometry.Hyperbolic.SegmentMap"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.ThinPolygons": [
+    "Grassmannian.Geometry.Hyperbolic.Geodesic",
+    "Grassmannian.Geometry.Hyperbolic.GromovProduct",
+    "Grassmannian.Geometry.Hyperbolic.SegmentBetween"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.TightFourPoint": [
+    "Grassmannian.Geometry.Hyperbolic.TightFunction",
+    "Grassmannian.Geometry.Hyperbolic.TightMetric"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.TightFunction": [],
+  "Grassmannian.Geometry.Hyperbolic.TightGeodesic": [
+    "Grassmannian.Geometry.Hyperbolic.TightFunction",
+    "Grassmannian.Geometry.Hyperbolic.TightMetric",
+    "Grassmannian.Geometry.Hyperbolic.TightRetraction"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.TightMetric": [
+    "Grassmannian.Geometry.Hyperbolic.TightFunction"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.TightRetraction": [
+    "Grassmannian.Geometry.Hyperbolic.TightFunction"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.TightSpanAssembly": [
+    "Grassmannian.Geometry.Hyperbolic.FourPoint",
+    "Grassmannian.Geometry.Hyperbolic.Geodesic",
+    "Grassmannian.Geometry.Hyperbolic.TightMetric"
+  ],
+  "Grassmannian.Geometry.Hyperbolic.TriangleSide": [
+    "Grassmannian.Geometry.Hyperbolic.GromovProduct",
+    "Grassmannian.Geometry.Hyperbolic.SegmentMap"
+  ],
+  "Grassmannian.Geometry.IndexForm.Dirichlet": [],
+  "Grassmannian.Geometry.IndexForm.Scalar": [],
+  "Grassmannian.Geometry.Jacobi.ConjugatePoints": [],
+  "Grassmannian.Geometry.Jacobi.CotangentTransport": [
+    "Grassmannian.Analysis.Microlocal.CovectorTransport",
+    "Grassmannian.Geometry.Surface.FlowEquation",
+    "Grassmannian.Geometry.Surface.JointAction",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Geometry.Jacobi.FirstIntegral": [
+    "Grassmannian.Geometry.Surface.Frame"
+  ],
+  "Grassmannian.Geometry.Jacobi.Fundamental": [
+    "Grassmannian.Geometry.Jacobi.ThreeTimes"
+  ],
+  "Grassmannian.Geometry.Jacobi.Index": [
+    "Grassmannian.Geometry.GeodesicFlow.Geodesic",
+    "Grassmannian.Geometry.Surface.Intrinsic"
+  ],
+  "Grassmannian.Geometry.Jacobi.Invariance": [
+    "Grassmannian.Geometry.Jacobi.Index"
+  ],
+  "Grassmannian.Geometry.Jacobi.InvariantFunctions": [
+    "Grassmannian.Geometry.Jacobi.FirstIntegral",
+    "Grassmannian.Geometry.Surface.FlowEquation",
+    "Grassmannian.Geometry.Surface.Vertical"
+  ],
+  "Grassmannian.Geometry.Jacobi.MorseIndex": [
+    "Grassmannian.Geometry.Jacobi.MorseIndexCriterion",
+    "Grassmannian.Geometry.Jacobi.NormalFrame",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Geometry.Jacobi.MorseIndexCriterion": [
+    "Grassmannian.Geometry.IndexForm.Dirichlet",
+    "Grassmannian.Geometry.Jacobi.Index"
+  ],
+  "Grassmannian.Geometry.Jacobi.NormalFrame": [
+    "Grassmannian.Geometry.Jacobi.MorseIndexCriterion",
+    "Grassmannian.Geometry.Jacobi.ParallelNormal"
+  ],
+  "Grassmannian.Geometry.Jacobi.NormalIndexPersistence": [
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Jacobi.Invariance",
+    "Grassmannian.Geometry.Jacobi.Persistence",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Geometry.Jacobi.ParallelNormal": [],
+  "Grassmannian.Geometry.Jacobi.Persistence": [
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Liouville.RadialFlow"
+  ],
+  "Grassmannian.Geometry.Jacobi.PositiveJacobiIndex": [
+    "Grassmannian.Geometry.IndexForm.Scalar",
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Geometry.Jacobi.Segment": [
+    "Grassmannian.Geometry.Jacobi.ConjugatePoints"
+  ],
+  "Grassmannian.Geometry.Jacobi.ThreeTimes": [],
+  "Grassmannian.Geometry.Jacobi.Transport": [
+    "Grassmannian.Geometry.Jacobi.ThreeTimes"
+  ],
+  "Grassmannian.Geometry.Liouville.AngularFrame": [
+    "Grassmannian.Geometry.Liouville.Probability",
+    "Grassmannian.Geometry.UnitTangentBundle.Radial",
+    "Grassmannian.MeasureTheory.Probability.Transport"
+  ],
+  "Grassmannian.Geometry.Liouville.Area": [
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.Geometry.Liouville.CartanLiouvilleMeasure": [
+    "Grassmannian.Geometry.Liouville.LiouvilleCriterion"
+  ],
+  "Grassmannian.Geometry.Liouville.ConformalAreaRay": [
+    "Grassmannian.Geometry.Riemannian.Conformal",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.Geometry.Liouville.FlowInvariance": [
+    "Grassmannian.Geometry.Liouville.GeodesicLiouville",
+    "Grassmannian.Geometry.Liouville.LiouvilleCriterion",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.Geometry.Liouville.GeodesicLiouville": [
+    "Grassmannian.Geometry.Liouville.CartanLiouvilleMeasure",
+    "Grassmannian.Geometry.Liouville.LiouvilleCriterion"
+  ],
+  "Grassmannian.Geometry.Liouville.Invariance": [
+    "Grassmannian.MeasureTheory.InvariantMeasures.Admissible",
+    "Grassmannian.MeasureTheory.Probability.Parametric"
+  ],
+  "Grassmannian.Geometry.Liouville.LiouvilleChart": [
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.Geometry.Liouville.UnnormalizedLiouville",
+    "Grassmannian.Geometry.Surface.Polar",
+    "Grassmannian.Geometry.UnitTangentBundle.TangentFrames",
+    "Grassmannian.MeasureTheory.Probability.Transport"
+  ],
+  "Grassmannian.Geometry.Liouville.LiouvilleCriterion": [
+    "Grassmannian.Geometry.Liouville.Probability",
+    "Grassmannian.Geometry.Surface.Oriented"
+  ],
+  "Grassmannian.Geometry.Liouville.Orthogonal": [
+    "Grassmannian.Geometry.UnitTangentBundle.Radial"
+  ],
+  "Grassmannian.Geometry.Liouville.Probability": [
+    "Grassmannian.Geometry.UnitTangentBundle.Circle",
+    "Grassmannian.MeasureTheory.InvariantMeasures.Admissible",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.MeasureTheory.Probability.Mixture"
+  ],
+  "Grassmannian.Geometry.Liouville.RadialFlow": [
+    "Grassmannian.Geometry.GeodesicFlow.MetricDependence",
+    "Grassmannian.Geometry.UnitTangentBundle.Radial"
+  ],
+  "Grassmannian.Geometry.Liouville.Reference": [
+    "Grassmannian.Geometry.Liouville.Area",
+    "Grassmannian.Geometry.Liouville.Invariance",
+    "Grassmannian.Geometry.Liouville.Probability",
+    "Grassmannian.Geometry.Liouville.RadialFlow",
+    "Grassmannian.MeasureTheory.Probability.Transport"
+  ],
+  "Grassmannian.Geometry.Liouville.SegmentAverage": [
+    "Grassmannian.Geometry.Liouville.RadialFlow"
+  ],
+  "Grassmannian.Geometry.Liouville.UnnormalizedLiouville": [
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.Geometry.Liouville.WeakContinuity": [
+    "Grassmannian.Geometry.Liouville.AngularFrame",
+    "Grassmannian.Geometry.Liouville.Area",
+    "Grassmannian.Geometry.Liouville.Orthogonal",
+    "Grassmannian.MeasureTheory.Probability.MixtureContinuity"
+  ],
+  "Grassmannian.Geometry.Manifold.AnalyticFlow": [],
+  "Grassmannian.Geometry.Manifold.Diffeomorph.MovingJet": [],
+  "Grassmannian.Geometry.Manifold.Diffeomorph.TangentMotion": [
+    "Grassmannian.Geometry.Manifold.Diffeomorph.MovingJet"
+  ],
+  "Grassmannian.Geometry.Manifold.FiniteOrder": [],
+  "Grassmannian.Geometry.Manifold.Sections.AnalyticApproximation": [
+    "Grassmannian.Geometry.Manifold.Sections.AnalyticGenerators"
+  ],
+  "Grassmannian.Geometry.Manifold.Sections.AnalyticGenerators": [],
+  "Grassmannian.Geometry.Manifold.TangentLocalInverse": [],
+  "Grassmannian.Geometry.Manifold.VectorField.Parameters": [],
+  "Grassmannian.Geometry.Minimizers.Corner": [
+    "Grassmannian.Geometry.Minimizers.Segment"
+  ],
+  "Grassmannian.Geometry.Minimizers.Existence": [
+    "Grassmannian.Geometry.GeodesicFlow.FreeClass",
+    "Grassmannian.Geometry.Minimizers.Corner",
+    "Grassmannian.Geometry.Minimizers.Minimum"
+  ],
+  "Grassmannian.Geometry.Minimizers.Length": [
+    "Grassmannian.Geometry.Axes.Existence",
+    "Grassmannian.Geometry.Riemannian.Conformal",
+    "Grassmannian.Geometry.UnitTangentBundle.Radial"
+  ],
+  "Grassmannian.Geometry.Minimizers.Minimum": [
+    "Grassmannian.Geometry.Minimizers.Segment",
+    "Grassmannian.Geometry.UnitTangentBundle.Compact"
+  ],
+  "Grassmannian.Geometry.Minimizers.Segment": [
+    "Grassmannian.Geometry.UnitTangentBundle.Basic",
+    "Grassmannian.Topology.Covering.Loop"
+  ],
+  "Grassmannian.Geometry.OrientationCover.Cover": [
+    "Grassmannian.Geometry.OrientationCover.LiftedDirections",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.OrientationLift",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Geometry.OrientationCover.CoverArea": [
+    "Grassmannian.Geometry.UnitTangentBundle.OrientationLift"
+  ],
+  "Grassmannian.Geometry.OrientationCover.CoverTransport": [
+    "Grassmannian.Geometry.Liouville.Probability",
+    "Grassmannian.Geometry.OrientationCover.CoverArea",
+    "Grassmannian.Geometry.OrientationCover.Equivariance",
+    "Grassmannian.Geometry.UnitTangentBundle.AngularIsometry"
+  ],
+  "Grassmannian.Geometry.OrientationCover.DoubleCover": [
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.OrientationCover.CoverTransport",
+    "Grassmannian.Geometry.OrientationCover.SheetLift",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.Geometry.OrientationCover.Equivariance": [
+    "Grassmannian.Geometry.Manifold.TangentLocalInverse",
+    "Grassmannian.Geometry.OrientationCover.LiftedDirections",
+    "Grassmannian.Topology.TwoSheeted"
+  ],
+  "Grassmannian.Geometry.OrientationCover.LiftedDirections": [
+    "Grassmannian.Geometry.UnitTangentBundle.OrientationLift"
+  ],
+  "Grassmannian.Geometry.OrientationCover.SheetLift": [
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.OrientationCover.CoverTransport",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.Geometry.OrientationCover.TwoSheeted": [
+    "Grassmannian.MeasureTheory.Probability.Mixture",
+    "Grassmannian.MeasureTheory.Probability.WeightedProbability"
+  ],
+  "Grassmannian.Geometry.Pullback.Parameter": [],
+  "Grassmannian.Geometry.Riemannian.AnalyticDensity": [
+    "Grassmannian.Geometry.Manifold.Sections.AnalyticApproximation",
+    "Grassmannian.Geometry.Riemannian.SymmetricGenerators"
+  ],
+  "Grassmannian.Geometry.Riemannian.AnalyticMetric": [
+    "Grassmannian.Geometry.UnitTangentBundle.OrientationLift"
+  ],
+  "Grassmannian.Geometry.Riemannian.ChangeAtlas": [
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.LocalIsometry"
+  ],
+  "Grassmannian.Geometry.Riemannian.Conformal": [
+    "Grassmannian.Geometry.Pullback.Parameter",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Geometry.Riemannian.ConformalFamily": [
+    "Grassmannian.Geometry.Riemannian.Conformal",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Geometry.Riemannian.Reference": [
+    "Grassmannian.Geometry.UnitTangentBundle.Radial",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.OrbitalMeasures.Orbital",
+    "Grassmannian.MeasureTheory.OrbitalMeasures.ReferenceOrbit"
+  ],
+  "Grassmannian.Geometry.Riemannian.SmoothBaire": [
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Geometry.Riemannian.SmoothMetric": [
+    "Grassmannian.Geometry.Jacobi.ConjugatePoints",
+    "Grassmannian.Geometry.UnitTangentBundle.Lines"
+  ],
+  "Grassmannian.Geometry.Riemannian.SymmetricGenerators": [],
+  "Grassmannian.Geometry.Riemannian.Topology": [
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Geometry.Surface.Ambient": [
+    "Grassmannian.Geometry.Surface.AngularFrame"
+  ],
+  "Grassmannian.Geometry.Surface.Analytic": [
+    "Grassmannian.Geometry.Surface.Coordinates",
+    "Grassmannian.Geometry.Surface.Oriented"
+  ],
+  "Grassmannian.Geometry.Surface.AnalyticAction": [
+    "Grassmannian.Analysis.ODE.PicardPath",
+    "Grassmannian.Geometry.Surface.TimeMap"
+  ],
+  "Grassmannian.Geometry.Surface.AngularChart": [
+    "Grassmannian.Geometry.Surface.Ambient"
+  ],
+  "Grassmannian.Geometry.Surface.AngularFrame": [
+    "Grassmannian.Geometry.Surface.Analytic",
+    "Grassmannian.Geometry.Surface.Polar",
+    "Grassmannian.Geometry.UnitTangentBundle.Basic"
+  ],
+  "Grassmannian.Geometry.Surface.Change": [
+    "Grassmannian.Analysis.Calculus.VectorField",
+    "Grassmannian.Geometry.Surface.FlowEquation",
+    "Grassmannian.Geometry.Surface.Vertical"
+  ],
+  "Grassmannian.Geometry.Surface.ChartFields": [
+    "Grassmannian.Geometry.Surface.AngularChart"
+  ],
+  "Grassmannian.Geometry.Surface.CircleAction": [
+    "Grassmannian.Analysis.Fourier.Angles.Boundary",
+    "Grassmannian.Geometry.Surface.Vertical",
+    "Grassmannian.Geometry.UnitTangentBundle.AngularCoordinates"
+  ],
+  "Grassmannian.Geometry.Surface.Connection": [],
+  "Grassmannian.Geometry.Surface.Coordinates": [
+    "Grassmannian.Geometry.Surface.Connection",
+    "Grassmannian.Geometry.Surface.Frame"
+  ],
+  "Grassmannian.Geometry.Surface.Direction": [
+    "Grassmannian.Geometry.Surface.Connection"
+  ],
+  "Grassmannian.Geometry.Surface.FlowEquation": [
+    "Grassmannian.Geometry.Surface.ChartFields",
+    "Grassmannian.Geometry.Surface.Horizontal"
+  ],
+  "Grassmannian.Geometry.Surface.FourierPhase": [
+    "Grassmannian.Analysis.Fourier.Angles.LocalExpansion",
+    "Grassmannian.Geometry.Surface.Jacobian"
+  ],
+  "Grassmannian.Geometry.Surface.Frame": [
+    "Grassmannian.Analysis.Normed.Module.ProductCoordinates",
+    "Grassmannian.Geometry.Surface.Rotation"
+  ],
+  "Grassmannian.Geometry.Surface.Horizontal": [
+    "Grassmannian.Geometry.Surface.Direction",
+    "Grassmannian.Geometry.Surface.Frame"
+  ],
+  "Grassmannian.Geometry.Surface.ImmersedZero": [],
+  "Grassmannian.Geometry.Surface.Intrinsic": [
+    "Grassmannian.Geometry.Surface.Direction"
+  ],
+  "Grassmannian.Geometry.Surface.Jacobian": [
+    "Grassmannian.Analysis.Normed.Module.ProductDeterminant",
+    "Grassmannian.Geometry.Surface.Change"
+  ],
+  "Grassmannian.Geometry.Surface.JointAction": [
+    "Grassmannian.Geometry.Surface.FlowEquation"
+  ],
+  "Grassmannian.Geometry.Surface.Motion": [
+    "Grassmannian.Dynamics.Flow.LocalFamily",
+    "Grassmannian.Geometry.Surface.TimeMap"
+  ],
+  "Grassmannian.Geometry.Surface.Oriented": [],
+  "Grassmannian.Geometry.Surface.Overlap": [
+    "Grassmannian.Dynamics.Flow.Overlap",
+    "Grassmannian.Geometry.Surface.Change",
+    "Grassmannian.Geometry.Surface.Motion"
+  ],
+  "Grassmannian.Geometry.Surface.Polar": [
+    "Grassmannian.Geometry.Surface.Intrinsic"
+  ],
+  "Grassmannian.Geometry.Surface.RelativeAngle": [
+    "Grassmannian.Geometry.Surface.CircleAction"
+  ],
+  "Grassmannian.Geometry.Surface.Rotation": [],
+  "Grassmannian.Geometry.Surface.RotationReach": [
+    "Grassmannian.Geometry.Surface.RelativeAngle",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Geometry.Surface.TimeMap": [
+    "Grassmannian.Geometry.Surface.JointAction"
+  ],
+  "Grassmannian.Geometry.Surface.Vertical": [
+    "Grassmannian.Geometry.Surface.AngularChart"
+  ],
+  "Grassmannian.Geometry.UnitTangentBundle.AbsoluteSine": [
+    "Grassmannian.Geometry.UnitTangentBundle.AngularCoordinates"
+  ],
+  "Grassmannian.Geometry.UnitTangentBundle.AngularCoordinates": [
+    "Grassmannian.Analysis.Fourier.Angles.Moments",
+    "Grassmannian.Geometry.UnitTangentBundle.Circle"
+  ],
+  "Grassmannian.Geometry.UnitTangentBundle.AngularIsometry": [
+    "Grassmannian.Geometry.UnitTangentBundle.AngularLaw",
+    "Grassmannian.Geometry.UnitTangentBundle.LocalIsometry"
+  ],
+  "Grassmannian.Geometry.UnitTangentBundle.AngularLaw": [
+    "Grassmannian.Analysis.Fourier.Angles.CircleMeasure",
+    "Grassmannian.Geometry.UnitTangentBundle.Reversal",
+    "Grassmannian.MeasureTheory.Probability.Parametric"
+  ],
+  "Grassmannian.Geometry.UnitTangentBundle.Basic": [],
+  "Grassmannian.Geometry.UnitTangentBundle.Circle": [
+    "Grassmannian.Geometry.UnitTangentBundle.AngularLaw"
+  ],
+  "Grassmannian.Geometry.UnitTangentBundle.Compact": [
+    "Grassmannian.Geometry.UnitTangentBundle.Basic"
+  ],
+  "Grassmannian.Geometry.UnitTangentBundle.Connected": [
+    "Grassmannian.Geometry.UnitTangentBundle.AngularCoordinates"
+  ],
+  "Grassmannian.Geometry.UnitTangentBundle.Lines": [
+    "Grassmannian.Geometry.UnitTangentBundle.Reversal"
+  ],
+  "Grassmannian.Geometry.UnitTangentBundle.LocalIsometry": [
+    "Grassmannian.Geometry.UnitTangentBundle.Reversal"
+  ],
+  "Grassmannian.Geometry.UnitTangentBundle.OrientationLift": [
+    "Grassmannian.Geometry.OrientationCover.TwoSheeted",
+    "Grassmannian.Geometry.UnitTangentBundle.LocalIsometry",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.Geometry.UnitTangentBundle.Radial": [
+    "Grassmannian.Geometry.GeodesicFlow.Geodesic"
+  ],
+  "Grassmannian.Geometry.UnitTangentBundle.Reversal": [
+    "Grassmannian.Geometry.UnitTangentBundle.Compact"
+  ],
+  "Grassmannian.Geometry.UnitTangentBundle.Surface": [
+    "Grassmannian.Geometry.Jacobi.ConjugatePoints",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Geometry.UnitTangentBundle.TangentFrames": [
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.MeasureTheory.Disintegration.CoveringFlowDisintegration": [],
+  "Grassmannian.MeasureTheory.Disintegration.FamilyKernel": [],
+  "Grassmannian.MeasureTheory.Disintegration.FiberKernel": [],
+  "Grassmannian.MeasureTheory.Disintegration.Submersion": [],
+  "Grassmannian.MeasureTheory.Disintegration.SurfaceDisintegration": [
+    "Grassmannian.Geometry.Liouville.Probability",
+    "Grassmannian.MeasureTheory.Disintegration.FiberKernel"
+  ],
+  "Grassmannian.MeasureTheory.Disintegration.TransverseCounting": [],
+  "Grassmannian.MeasureTheory.Disintegration.TransverseDisintegration": [
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.Geometry.GeodesicFlow.MinimizeLift",
+    "Grassmannian.Geometry.GeodesicFlow.Nonconjugate",
+    "Grassmannian.Geometry.UnitTangentBundle.Radial",
+    "Grassmannian.MeasureTheory.Disintegration.CoveringFlowDisintegration"
+  ],
+  "Grassmannian.MeasureTheory.InvariantMeasures.Admissible": [],
+  "Grassmannian.MeasureTheory.InvariantMeasures.Separation": [
+    "Grassmannian.MeasureTheory.InvariantMeasures.SupportedLimits",
+    "Grassmannian.MeasureTheory.Probability.WeightedProbability"
+  ],
+  "Grassmannian.MeasureTheory.InvariantMeasures.SupportedLimits": [
+    "Grassmannian.MeasureTheory.InvariantMeasures.Admissible"
+  ],
+  "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws": [
+    "Grassmannian.Geometry.Liouville.Probability",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.MeasureTheory.InvariantMeasures.WeakContinuity": [
+    "Grassmannian.Geometry.GeodesicFlow.MetricDependence",
+    "Grassmannian.Geometry.Liouville.Area",
+    "Grassmannian.Geometry.Liouville.RadialFlow",
+    "Grassmannian.Geometry.Liouville.WeakContinuity",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.MeasureTheory.OrbitalMeasures.Orbital": [
+    "Grassmannian.MeasureTheory.Probability.WeightedProbability"
+  ],
+  "Grassmannian.MeasureTheory.OrbitalMeasures.ReferenceOrbit": [
+    "Grassmannian.Geometry.UnitTangentBundle.Radial",
+    "Grassmannian.MeasureTheory.OrbitalMeasures.Orbital",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.MeasureTheory.Probability.BallDifferentiation": [
+    "Grassmannian.Analysis.Fourier.SineSeries",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.MeasureTheory.Probability.Borel": [
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.MeasureTheory.Probability.CapVariance": [],
+  "Grassmannian.MeasureTheory.Probability.ChangeAtlas": [
+    "Grassmannian.Geometry.Liouville.Probability",
+    "Grassmannian.Geometry.Riemannian.ChangeAtlas",
+    "Grassmannian.Geometry.UnitTangentBundle.AngularIsometry",
+    "Grassmannian.MeasureTheory.Probability.WeightedProbability"
+  ],
+  "Grassmannian.MeasureTheory.Probability.Mixture": [],
+  "Grassmannian.MeasureTheory.Probability.MixtureContinuity": [
+    "Grassmannian.MeasureTheory.Probability.Mixture",
+    "Grassmannian.MeasureTheory.Probability.Parametric"
+  ],
+  "Grassmannian.MeasureTheory.Probability.Parametric": [],
+  "Grassmannian.MeasureTheory.Probability.Transport": [
+    "Grassmannian.MeasureTheory.InvariantMeasures.Admissible",
+    "Grassmannian.MeasureTheory.Probability.WeightedProbability"
+  ],
+  "Grassmannian.MeasureTheory.Probability.WeightedProbability": [],
+  "Grassmannian.Paper.Definitions.Cumulative": [
+    "Grassmannian.MeasureTheory.Probability.WeightedProbability",
+    "Grassmannian.Paper.Definitions.Equidistribution"
+  ],
+  "Grassmannian.Paper.Definitions.Equidistribution": [],
+  "Grassmannian.Paper.Definitions.ProjectedEquidistribution": [
+    "Grassmannian.MeasureTheory.OrbitalMeasures.Orbital",
+    "Grassmannian.Paper.Definitions.Equidistribution"
+  ],
+  "Grassmannian.Paper.Definitions.Theorem_1_1": [
+    "Grassmannian.Geometry.Liouville.Probability",
+    "Grassmannian.MeasureTheory.OrbitalMeasures.Orbital",
+    "Grassmannian.Paper.Definitions.Cumulative"
+  ],
+  "Grassmannian.Paper.Definitions.Theorem_1_2": [
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Paper.Definitions.Theorem_1_3": [
+    "Grassmannian.Geometry.Liouville.Probability",
+    "Grassmannian.Paper.Definitions.Cumulative",
+    "Grassmannian.Paper.Definitions.ProjectedEquidistribution"
+  ],
+  "Grassmannian.Paper.Definitions.Theorem_1_4": [
+    "Grassmannian.Geometry.Liouville.Probability",
+    "Grassmannian.MeasureTheory.OrbitalMeasures.Orbital"
+  ],
+  "Grassmannian.Paper.Examples.ParallelLaw.CoverMotion": [
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.Paper.Examples.ParallelLaw.DeckTranslations": [],
+  "Grassmannian.Paper.Examples.ParallelLaw.FlatCover": [
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Paper.Examples.ParallelLaw.DeckTranslations",
+    "Grassmannian.Paper.Examples.ParallelLaw.FlatExponential"
+  ],
+  "Grassmannian.Paper.Examples.ParallelLaw.FlatExponential": [],
+  "Grassmannian.Paper.Examples.ParallelLaw.SectionMeasure": [
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.WeightedProbability"
+  ],
+  "Grassmannian.Paper.Examples.ParallelLaw": [
+    "Grassmannian.Geometry.GaussBonnet.Euler",
+    "Grassmannian.Geometry.GeodesicFlow.Geodesic",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Examples.ParallelLaw.CoverMotion",
+    "Grassmannian.Paper.Examples.ParallelLaw.FlatCover",
+    "Grassmannian.Paper.Examples.ParallelLaw.SectionMeasure"
+  ],
+  "Grassmannian.Paper.Examples.TorusCounterexample": [
+    "Grassmannian.Geometry.GaussBonnet.Euler",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Examples.ParallelLaw"
+  ],
+  "Grassmannian.Paper.Main": [
+    "Grassmannian.Paper.Preliminaries.StatementEquivalence",
+    "Grassmannian.Paper.Theorem_1_1.Proof",
+    "Grassmannian.Paper.Theorem_1_2.Proof",
+    "Grassmannian.Paper.Theorem_1_3.Proof",
+    "Grassmannian.Paper.Theorem_1_4.Proof"
+  ],
+  "Grassmannian.Paper.Preliminaries.Admissibility": [
+    "Grassmannian.Geometry.Liouville.Reference",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.InvariantMeasures.WeakContinuity",
+    "Grassmannian.Paper.Preliminaries.ClosedGraph",
+    "Grassmannian.Paper.Preliminaries.LiouvilleAdmissible",
+    "Grassmannian.Paper.Preliminaries.WeakLimits"
+  ],
+  "Grassmannian.Paper.Preliminaries.AdmissibleLimits": [
+    "Grassmannian.Paper.Definitions.ProjectedEquidistribution",
+    "Grassmannian.Paper.Preliminaries.EquidistributionUpgrade"
+  ],
+  "Grassmannian.Paper.Preliminaries.AngularDisintegration": [
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.Disintegration.SurfaceDisintegration",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.Paper.Preliminaries.ClosedGeodesics": [
+    "Grassmannian.Geometry.GeodesicFlow.ClosedGeodesic"
+  ],
+  "Grassmannian.Paper.Preliminaries.ClosedGraph": [
+    "Grassmannian.Geometry.Liouville.Reference",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.Paper.Preliminaries.ClosedNoConjugate": [
+    "Grassmannian.Geometry.Jacobi.NormalIndexPersistence",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Preliminaries.NegativeIndex"
+  ],
+  "Grassmannian.Paper.Preliminaries.ConjugatePoints": [
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Jacobi.NormalIndexPersistence",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Preliminaries.ClosedNoConjugate",
+    "Grassmannian.Paper.Preliminaries.NegativeIndex"
+  ],
+  "Grassmannian.Paper.Preliminaries.EquidistributionUpgrade": [
+    "Grassmannian.MeasureTheory.InvariantMeasures.Admissible",
+    "Grassmannian.MeasureTheory.OrbitalMeasures.Orbital",
+    "Grassmannian.Paper.Definitions.Cumulative"
+  ],
+  "Grassmannian.Paper.Preliminaries.ExtendTests": [
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Definitions.ProjectedEquidistribution"
+  ],
+  "Grassmannian.Paper.Preliminaries.GenericBase": [
+    "Grassmannian.External.LiStaffa",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Definitions.ProjectedEquidistribution",
+    "Grassmannian.Paper.Preliminaries.ExtendTests"
+  ],
+  "Grassmannian.Paper.Preliminaries.LiouvilleAdmissible": [
+    "Grassmannian.Geometry.Liouville.FlowInvariance",
+    "Grassmannian.Geometry.Liouville.LiouvilleCriterion",
+    "Grassmannian.Geometry.OrientationCover.DoubleCover",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.Paper.Preliminaries.NegativeIndex": [
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Jacobi.MorseIndex",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Preliminaries.NormalSegment"
+  ],
+  "Grassmannian.Paper.Preliminaries.NormalSegment": [
+    "Grassmannian.Geometry.Jacobi.NormalFrame",
+    "Grassmannian.Geometry.Jacobi.Segment",
+    "Grassmannian.Paper.Preliminaries.ClosedGeodesics"
+  ],
+  "Grassmannian.Paper.Preliminaries.NormalizeOrbits": [
+    "Grassmannian.Geometry.Liouville.UnnormalizedLiouville",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.OrbitalMeasures.Orbital",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.Paper.Preliminaries.PositiveModes": [
+    "Grassmannian.Analysis.Fourier.Angles.Boundary",
+    "Grassmannian.Analysis.Fourier.LowModes",
+    "Grassmannian.Analysis.Fourier.Szego",
+    "Grassmannian.Analysis.Fourier.Tests.ModeDensity",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.Paper.Preliminaries.StatementEquivalence": [
+    "Grassmannian.Paper.Definitions.Theorem_1_1",
+    "Grassmannian.Paper.Definitions.Theorem_1_2",
+    "Grassmannian.Paper.Definitions.Theorem_1_3",
+    "Grassmannian.Paper.Definitions.Theorem_1_4",
+    "Grassmannian.Paper.Preliminaries.EquidistributionUpgrade",
+    "Grassmannian.Paper.Preliminaries.TangentDensity"
+  ],
+  "Grassmannian.Paper.Preliminaries.TangentDensity": [
+    "Grassmannian.Paper.Definitions.ProjectedEquidistribution"
+  ],
+  "Grassmannian.Paper.Preliminaries.WeakLimits": [
+    "Grassmannian.Geometry.Liouville.RadialFlow",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.MeasureTheory.Probability.Parametric"
+  ],
+  "Grassmannian.Paper.Theorem_1_1.Proof": [
+    "Grassmannian.Paper.Definitions.Theorem_1_1",
+    "Grassmannian.Paper.Definitions.Theorem_1_3",
+    "Grassmannian.Paper.Definitions.Theorem_1_4",
+    "Grassmannian.Paper.Preliminaries.ClosedNoConjugate",
+    "Grassmannian.Paper.Preliminaries.GenericBase",
+    "Grassmannian.Paper.Theorem_1_1.ResidualSets",
+    "Grassmannian.Paper.Theorem_1_1.WeightedAverages",
+    "Grassmannian.Paper.Theorem_1_3.Proof",
+    "Grassmannian.Paper.Theorem_1_4.Proof"
+  ],
+  "Grassmannian.Paper.Theorem_1_1.ResidualSets": [],
+  "Grassmannian.Paper.Theorem_1_1.WeightedAverages": [
+    "Grassmannian.Paper.Definitions.Equidistribution"
+  ],
+  "Grassmannian.Paper.Theorem_1_2.ExactVector": [
+    "Grassmannian.Geometry.Riemannian.Topology",
+    "Grassmannian.Paper.Theorem_1_2.Pullback",
+    "Grassmannian.Paper.Theorem_1_2.Rescaling"
+  ],
+  "Grassmannian.Paper.Theorem_1_2.Proof": [
+    "Grassmannian.Paper.Definitions.Theorem_1_1",
+    "Grassmannian.Paper.Definitions.Theorem_1_2",
+    "Grassmannian.Paper.Preliminaries.AdmissibleLimits",
+    "Grassmannian.Paper.Theorem_1_1.Proof",
+    "Grassmannian.Paper.Theorem_1_2.ExactVector"
+  ],
+  "Grassmannian.Paper.Theorem_1_2.Pullback": [
+    "Grassmannian.Geometry.GeodesicFlow.Geodesic",
+    "Grassmannian.Geometry.Manifold.Diffeomorph.TangentMotion",
+    "Grassmannian.Geometry.Pullback.Parameter"
+  ],
+  "Grassmannian.Paper.Theorem_1_2.Rescaling": [
+    "Grassmannian.Geometry.UnitTangentBundle.Radial"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.ChartRepresentative": [
+    "Grassmannian.Analysis.Distribution.SmoothDensity",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Analysis.Microlocal.SmoothChart"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.ComparisonJets": [
+    "Grassmannian.Paper.Preliminaries.GenericBase",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.GenericReturns",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.GenericRigidity"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.ConjugateCovectors": [
+    "Grassmannian.Geometry.Jacobi.CotangentTransport",
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Surface.ChartFields",
+    "Grassmannian.Geometry.Surface.JointAction",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.PositiveSolutions"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.CriticalTestDensity": [
+    "Grassmannian.Analysis.Calculus.CriticalSelection.Minmax",
+    "Grassmannian.Analysis.Calculus.CriticalSelection.Segments",
+    "Grassmannian.Geometry.Liouville.ConformalAreaRay",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.GeodesicSegments",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ScalarCriterion"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.DegenerateJacobi": [
+    "Grassmannian.Dynamics.Flow.IteratedReturn",
+    "Grassmannian.Dynamics.Flow.LiftReturn",
+    "Grassmannian.Dynamics.Flow.ReturnCovector",
+    "Grassmannian.Geometry.Jacobi.CotangentTransport",
+    "Grassmannian.Geometry.OrientationCover.Equivariance",
+    "Grassmannian.Geometry.Surface.JointAction",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.PeriodicLift",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnReversal"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.DistributionRigidity": [
+    "Grassmannian.Analysis.Fourier.Expansion",
+    "Grassmannian.Analysis.Fourier.Generator",
+    "Grassmannian.Analysis.Fourier.Projection",
+    "Grassmannian.Analysis.Fourier.Szego",
+    "Grassmannian.Analysis.Microlocal.OneSided",
+    "Grassmannian.Paper.Preliminaries.PositiveModes",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.FixedMetricRigidity"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.ExceptionalParameters": [
+    "Grassmannian.Analysis.ODE.PeriodicJacobi",
+    "Grassmannian.Geometry.GeodesicFlow.SquarePerturbation",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.DegenerateJacobi"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.FixedMetricRigidity": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.SmoothRegularity",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.TransverseSection"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.FourierContinuation": [
+    "Grassmannian.Analysis.Distribution.Locality",
+    "Grassmannian.Analysis.Fourier.WeakInvariance",
+    "Grassmannian.Geometry.Surface.RotationReach",
+    "Grassmannian.Paper.Preliminaries.LiouvilleAdmissible",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.Recovery",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.RotatedTests"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.GenericApproximation": [
+    "Grassmannian.Geometry.Surface.ImmersedZero",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Preliminaries.ClosedGeodesics",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ExceptionalParameters",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.GenericCriterion",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.OpenReturns",
+    "Grassmannian.Topology.ResidualHits"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.GenericCriterion": [
+    "Grassmannian.Paper.Definitions.Theorem_1_3",
+    "Grassmannian.Paper.Preliminaries.ClosedNoConjugate",
+    "Grassmannian.Paper.Preliminaries.EquidistributionUpgrade",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.OrientationCover"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.GenericReturns": [
+    "Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox",
+    "Grassmannian.External.GenericJets",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnGeometry"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.GenericRigidity": [
+    "Grassmannian.Paper.Definitions.Theorem_1_3",
+    "Grassmannian.Paper.Preliminaries.EquidistributionUpgrade",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.GenericCriterion",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.MixtureTests",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.SupportOnCover"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.GeodesicSegments": [
+    "Grassmannian.Analysis.Calculus.CriticalSelection.Segments",
+    "Grassmannian.Geometry.Riemannian.Conformal",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialFamily"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.LocalConstancy": [
+    "Grassmannian.Dynamics.Flow.PeriodicRigidity",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.PeriodicDensity"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.LowModeRegularity": [
+    "Grassmannian.Analysis.Fourier.SingularSupport",
+    "Grassmannian.Analysis.Fourier.SplitTransport",
+    "Grassmannian.Analysis.Microlocal.ReflectedModes",
+    "Grassmannian.Analysis.Microlocal.TransportModuloSmooth",
+    "Grassmannian.Analysis.Microlocal.WeakCharacteristic",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ChartRepresentative",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ConjugateCovectors",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.FourierContinuation"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.MarkedApproximation": [
+    "Grassmannian.Geometry.Liouville.RadialFlow",
+    "Grassmannian.Geometry.Riemannian.Topology",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.GenericApproximation",
+    "Grassmannian.Topology.ResidualHits"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.MixtureDensity": [
+    "Grassmannian.Geometry.Liouville.Probability",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SupportedLimits",
+    "Grassmannian.Paper.Definitions.ProjectedEquidistribution",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnReversal"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.MixtureSeparation": [
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.Separation",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.OrbitalMeasures.Orbital",
+    "Grassmannian.Paper.Preliminaries.ExtendTests"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.MixtureTests": [
+    "Grassmannian.Paper.Preliminaries.ExtendTests",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.MixtureDensity"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Action": [
+    "Grassmannian.Dynamics.Contact.Band.UniformStep",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.FamilyStep"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.AffineSlice": [
+    "Grassmannian.Dynamics.Contact.Band.Basic",
+    "Grassmannian.Dynamics.Flow.DiscreteDrift",
+    "Grassmannian.MeasureTheory.Disintegration.Submersion",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.BandDensity": [
+    "Grassmannian.Dynamics.Contact.Band.Basic",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.TorusDensity"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Distributions": [
+    "Grassmannian.Analysis.Fourier.WeakInvariance",
+    "Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox",
+    "Grassmannian.Geometry.OrientationCover.CoverTransport",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SupportedLimits",
+    "Grassmannian.Paper.Preliminaries.ClosedNoConjugate",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.DistributionRigidity",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.GenericCriterion",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.LocalIntegral"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.FamilyStep": [
+    "Grassmannian.Dynamics.Contact.Band.Basic",
+    "Grassmannian.Paper.Preliminaries.ClosedGeodesics",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.GeodesicSegments"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Iteration": [
+    "Grassmannian.Dynamics.Contact.Band.UniformStep",
+    "Grassmannian.Dynamics.Flow.DiscreteDrift",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.PairLimits"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.LocalIntegral": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.GenericApproximation",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Obstruction",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.SeedPatch",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Proof",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.TransverseSection"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Meeting": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Iteration"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.NonAffine": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.AffineSlice",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.BandDensity"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Observation": [
+    "Grassmannian.Dynamics.Contact.Band.Coordinates",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.PairRelation"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Obstruction": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Action",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Meeting",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.NonAffine"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.PairLimits": [
+    "Grassmannian.Dynamics.Contact.Band.SmallLifts",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Observation"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.PairRelation": [
+    "Grassmannian.Dynamics.Contact.Band.Basic",
+    "Grassmannian.Geometry.Liouville.RadialFlow",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.OpenReturns",
+    "Grassmannian.Topology.ResidualHits"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Seed": [
+    "Grassmannian.Analysis.Fourier.WeakInvariance",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.GenericCriterion",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.SeedPatch",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.SmoothBranch"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.SeedPatch": [
+    "Grassmannian.Dynamics.Flow.ReturnConjugacy",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.SeedRecenter"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.SeedRecenter": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.SeedRecurrence"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.SeedRecurrence": [
+    "Grassmannian.Dynamics.Contact.Band.Basic",
+    "Grassmannian.Geometry.Liouville.Probability",
+    "Grassmannian.Paper.Preliminaries.LiouvilleAdmissible"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.SmoothBranch": [
+    "Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnCover"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Action": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Panel"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Chart": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Coordinates",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Inverse"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Coordinates": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Panel"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Deck": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Chart"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Inverse": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Phase"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Levels": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Section"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Normalization": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Levels"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Pairing": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Action",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Chart"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Panel": [
+    "Grassmannian.Paper.Preliminaries.ConjugatePoints",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Normalization"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Phase": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Recurrence"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Proof": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Deck",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Pairing"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Recurrence": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Returns"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Returns": [
+    "Grassmannian.Dynamics.Contact.StripTranslation",
+    "Grassmannian.Dynamics.Contact.TorusBand",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Panel"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Section": [
+    "Grassmannian.Analysis.Calculus.StripCoordinates",
+    "Grassmannian.Dynamics.Contact.Band.Basic",
+    "Grassmannian.Dynamics.Contact.Pullback",
+    "Grassmannian.Dynamics.Contact.TransverseArea",
+    "Grassmannian.Geometry.Surface.JointAction"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.TorusDensity": [
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.TorusRank"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.TorusRank": [
+    "Grassmannian.Geometry.Jacobi.CotangentTransport",
+    "Grassmannian.Geometry.OrientationCover.Equivariance",
+    "Grassmannian.Geometry.Surface.JointAction",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.PositiveSolutions"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.OpenReturns": [
+    "Grassmannian.Dynamics.Flow.LiftReturn",
+    "Grassmannian.Dynamics.Flow.NondegenerateContinuation",
+    "Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox",
+    "Grassmannian.Geometry.UnitTangentBundle.Radial",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnGeometry",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialTransfer"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.OrientationCover": [
+    "Grassmannian.Dynamics.Flow.TwoBranches",
+    "Grassmannian.Geometry.OrientationCover.DoubleCover",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.FixedMetricRigidity",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.PeriodicLift"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.PeriodicDensity": [
+    "Grassmannian.Paper.Preliminaries.AdmissibleLimits"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.PeriodicLift": [
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.OrientationCover.Equivariance",
+    "Grassmannian.Paper.Preliminaries.NegativeIndex",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnCover"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.PositivePart": [
+    "Grassmannian.Analysis.Fourier.Expansion",
+    "Grassmannian.Analysis.Fourier.Projection",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Geometry.Liouville.FlowInvariance",
+    "Grassmannian.Paper.Preliminaries.PositiveModes",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.RotatedTests"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.Proof": [
+    "Grassmannian.Geometry.Riemannian.Topology",
+    "Grassmannian.Paper.Preliminaries.ClosedNoConjugate",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.GenericApproximation",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Obstruction",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Seed",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.Strip.Proof"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.Recovery": [
+    "Grassmannian.Analysis.Fourier.Tests.Bump",
+    "Grassmannian.Analysis.Fourier.VerticalModes"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnCover": [
+    "Grassmannian.Dynamics.Flow.LiftReturn",
+    "Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox",
+    "Grassmannian.Geometry.OrientationCover.Equivariance",
+    "Grassmannian.Geometry.OrientationCover.LiftedDirections",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnGeometry"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnCriterion": [
+    "Grassmannian.Dynamics.Flow.ReturnGerm",
+    "Grassmannian.Dynamics.Planar.Nondegenerate",
+    "Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnGeometry"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnGeometry": [
+    "Grassmannian.Dynamics.Flow.LiftReturn",
+    "Grassmannian.Dynamics.Flow.PeriodicRigidity",
+    "Grassmannian.Dynamics.Flow.RecenterDerivative",
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnReversal": [
+    "Grassmannian.Dynamics.Flow.LiftReturn",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnGeometry"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.RotatedTests": [
+    "Grassmannian.Analysis.Fourier.Expansion",
+    "Grassmannian.Analysis.Fourier.OneSidedTests",
+    "Grassmannian.Analysis.Fourier.Projection",
+    "Grassmannian.Analysis.Fourier.Szego",
+    "Grassmannian.Analysis.Fourier.VerticalModes"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.ScalarCriterion": [
+    "Grassmannian.Geometry.Liouville.Area",
+    "Grassmannian.Geometry.Liouville.SegmentAverage",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.MarkedApproximation",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.SingleTest",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.SingleTestDensity"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.SequenceProof": [
+    "Grassmannian.External.LiStaffa",
+    "Grassmannian.Paper.Preliminaries.ExtendTests",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.GenericApproximation",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.GenericRigidity"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.SingleTest": [
+    "Grassmannian.Paper.Theorem_1_3.Alternative.GenericApproximation",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.GenericRigidity",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.MixtureSeparation"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.SingleTestDensity": [
+    "Grassmannian.Analysis.Calculus.ScalarSpectral",
+    "Grassmannian.Paper.Preliminaries.ExtendTests",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.MixtureSeparation"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.SmoothCone": [
+    "Grassmannian.Analysis.Microlocal.PositiveWaveFront",
+    "Grassmannian.Geometry.Liouville.FlowInvariance",
+    "Grassmannian.Paper.Preliminaries.PositiveModes",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.PositivePart"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.SmoothRegularity": [
+    "Grassmannian.Analysis.Distribution.Representative",
+    "Grassmannian.Analysis.Microlocal.FlowPushforward",
+    "Grassmannian.Analysis.Microlocal.WeakCharacteristic",
+    "Grassmannian.Paper.Preliminaries.ConjugatePoints",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ChartRepresentative",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ConjugateCovectors",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.FourierContinuation",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.PositivePart",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.SmoothCone"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.SupportBridge": [
+    "Grassmannian.Analysis.Fourier.StrongTransport",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Liouville.FlowInvariance",
+    "Grassmannian.MeasureTheory.Disintegration.SurfaceDisintegration",
+    "Grassmannian.Paper.Preliminaries.ConjugatePoints",
+    "Grassmannian.Paper.Preliminaries.PositiveModes",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.SmoothRegularity",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.DerivativeSign",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.PositiveSolutions"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.SupportOnCover": [
+    "Grassmannian.Dynamics.Flow.TwoBranches",
+    "Grassmannian.Geometry.OrientationCover.DoubleCover",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.OrientationCover",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.PeriodicLift",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.SupportBridge",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.LiftSupport"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Alternative.TransverseSection": [
+    "Grassmannian.Analysis.Fourier.WeakInvariance",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.LocalConstancy",
+    "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnGeometry"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Corollary_3_2.LengthFraction": [
+    "Grassmannian.Paper.Preliminaries.ConjugatePoints",
+    "Grassmannian.Paper.Theorem_1_3.Corollary_3_2.OrbitalIndicator",
+    "Grassmannian.Paper.Theorem_1_3.Corollary_3_2.UniformMass",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Proof"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Corollary_3_2.OrbitalIndicator": [
+    "Grassmannian.Geometry.Jacobi.NormalIndexPersistence",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.OrbitalMeasures.Orbital",
+    "Grassmannian.Paper.Definitions.Cumulative",
+    "Grassmannian.Paper.Definitions.ProjectedEquidistribution",
+    "Grassmannian.Paper.Preliminaries.ConjugatePoints"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Corollary_3_2.Proof": [
+    "Grassmannian.Paper.Theorem_1_3.Corollary_3_2.LengthFraction"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Corollary_3_2.UniformMass": [
+    "Grassmannian.Paper.Preliminaries.AdmissibleLimits"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Equidistribution": [
+    "Grassmannian.Paper.Definitions.ProjectedEquidistribution",
+    "Grassmannian.Paper.Preliminaries.EquidistributionUpgrade"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Genericity": [
+    "Grassmannian.Geometry.Liouville.Reference",
+    "Grassmannian.Geometry.Liouville.WeakContinuity",
+    "Grassmannian.Geometry.Riemannian.Topology",
+    "Grassmannian.Paper.Theorem_1_3.Residual"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.AbelMeans": [
+    "Grassmannian.Analysis.Fourier.Angles.Boundary",
+    "Grassmannian.Analysis.Fourier.HerglotzGap",
+    "Grassmannian.Analysis.Fourier.Tests.ModeDensity",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.SurfaceAbel"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.DerivativeSign": [
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.Disintegration.FamilyKernel",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.GapIdentity"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.GapIdentity": [
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.MeasureTheory.Disintegration.FamilyKernel",
+    "Grassmannian.MeasureTheory.Disintegration.SurfaceDisintegration",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Preliminaries.AngularDisintegration",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.AbelMeans"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction": [
+    "Grassmannian.Analysis.Distribution.Representative",
+    "Grassmannian.Analysis.Fourier.AngularTests",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Geometry.Jacobi.CotangentTransport",
+    "Grassmannian.Geometry.Surface.RelativeAngle",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.Disintegration.SurfaceDisintegration",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Preliminaries.AngularDisintegration",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.DerivativeSign",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.LiftSupport": [
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.OrientationCover.DoubleCover",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Preliminaries.NegativeIndex"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.PositiveSolutions": [
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Jacobi.PositiveJacobiIndex",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Preliminaries.NegativeIndex"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Proof": [
+    "Grassmannian.Geometry.OrientationCover.DoubleCover",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.LiftSupport",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.PositiveSolutions",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity": [
+    "Grassmannian.Analysis.Fourier.StrongTransport",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.External.SingularSupport",
+    "Grassmannian.Geometry.Liouville.FlowInvariance",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Preliminaries.ConjugatePoints",
+    "Grassmannian.Paper.Preliminaries.PositiveModes"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.SurfaceAbel": [
+    "Grassmannian.Analysis.Fourier.Angles.Herglotz",
+    "Grassmannian.Analysis.Fourier.Tests.ModeDensity",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Paper.Preliminaries.AngularDisintegration"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.AnalyticRepresentative": [
+    "Grassmannian.Analysis.Fourier.BranchDensity",
+    "Grassmannian.Analysis.Fourier.FiberAverage",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Analysis.Microlocal.AnalyticLocal",
+    "Grassmannian.Analysis.Microlocal.AnalyticWaveFront",
+    "Grassmannian.Geometry.Jacobi.CotangentTransport",
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Jacobi.PositiveJacobiIndex",
+    "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.Surface.AngularChart",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.FlowInvariance",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.StrictPositive"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.AngularCutoffs": [
+    "Grassmannian.Analysis.Microlocal.AnalyticWaveFront",
+    "Grassmannian.Analysis.Microlocal.TestFunction.Mollification"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Characteristic": [
+    "Grassmannian.Analysis.Microlocal.Analytic.Symbol",
+    "Grassmannian.Analysis.Microlocal.Analytic.TransportIdentity",
+    "Grassmannian.Analysis.Microlocal.AnalyticTransport",
+    "Grassmannian.Analysis.Microlocal.AnalyticWaveFront",
+    "Grassmannian.Analysis.Microlocal.TestFunction.DerivativeCutoff",
+    "Grassmannian.Analysis.Microlocal.TestFunction.WeightedCutoff",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Cone": [
+    "Grassmannian.Analysis.Fourier.Angles.LocalExpansion",
+    "Grassmannian.Analysis.Fourier.Angles.PositiveModes",
+    "Grassmannian.Analysis.Fourier.Angles.Transform",
+    "Grassmannian.Analysis.Fourier.BranchDensity",
+    "Grassmannian.Analysis.Fourier.FiberAverage",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Analysis.Microlocal.AnalyticLocal",
+    "Grassmannian.Analysis.Microlocal.AnalyticWaveFront",
+    "Grassmannian.Analysis.Microlocal.WaveFrontSet.CutoffTest",
+    "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.AngularCutoffs"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Density": [
+    "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.Surface.Analytic",
+    "Grassmannian.Geometry.Surface.Jacobian",
+    "Grassmannian.Geometry.Surface.Motion",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.FlowInvariance": [
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Analysis.Microlocal.AnalyticTransport",
+    "Grassmannian.Analysis.Microlocal.AnalyticWaveFront",
+    "Grassmannian.Dynamics.Flow.AnalyticMotion",
+    "Grassmannian.Geometry.Surface.Overlap",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Density"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Multiplier": [
+    "Grassmannian.Analysis.Microlocal.Analytic.Pullback",
+    "Grassmannian.Analysis.Microlocal.AnalyticLocal",
+    "Grassmannian.Analysis.Microlocal.AnalyticWaveFront"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Proof": [
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Analysis.Microlocal.AnalyticWaveFront",
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.Surface.AngularChart",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.AnalyticRepresentative",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.StrictPositive"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.StrictPositive": [
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Analysis.Microlocal.AnalyticMap",
+    "Grassmannian.Analysis.Microlocal.AnalyticWaveFront",
+    "Grassmannian.Geometry.Jacobi.CotangentTransport",
+    "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.Surface.AngularChart",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Characteristic",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Cone",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Density",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.FlowInvariance",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Multiplier"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_4_3.AnnularIteration": [
+    "Grassmannian.Dynamics.Hyperbolicity.GenericJets",
+    "Grassmannian.Dynamics.Planar.Multipliers",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_3.AnnularScaling"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_4_3.AnnularScaling": [
+    "Grassmannian.Dynamics.Hyperbolicity.GenericJets",
+    "Grassmannian.Dynamics.Planar.Multipliers"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_4_3.PositiveTrace": [
+    "Grassmannian.Analysis.Calculus.PeriodicMinimum",
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.Planar.Crossing",
+    "Grassmannian.Dynamics.Planar.Multipliers",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_3.AnnularIteration",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_3.AnnularScaling",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_3.ResonanceGraph",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_3.ZeroMeanDisplacement"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_4_3.Proof": [
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.Planar.Multipliers",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_3.PositiveTrace"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_4_3.ResonanceGraph": [
+    "Grassmannian.Dynamics.Hyperbolicity.GenericJets",
+    "Grassmannian.Dynamics.Planar.Multipliers",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_3.AnnularIteration"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Lemma_4_3.ZeroMeanDisplacement": [
+    "Grassmannian.Dynamics.Hyperbolicity.GenericJets",
+    "Grassmannian.Dynamics.Planar.Multipliers",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_3.AnnularIteration"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proof": [
+    "Grassmannian.Geometry.Riemannian.Topology",
+    "Grassmannian.Paper.Definitions.Theorem_1_3",
+    "Grassmannian.Paper.Preliminaries.ClosedNoConjugate",
+    "Grassmannian.Paper.Preliminaries.EquidistributionUpgrade",
+    "Grassmannian.Paper.Theorem_1_3.Genericity",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Continuation": [
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Analysis.Microlocal.Analytic.SingularSupport",
+    "Grassmannian.Analysis.Microlocal.Analytic.Subtraction",
+    "Grassmannian.Analysis.Microlocal.AnalyticWaveFront",
+    "Grassmannian.External.UniqueContinuation",
+    "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.Surface.AngularChart",
+    "Grassmannian.Geometry.UnitTangentBundle.Connected",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Preliminaries.PositiveModes",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.FlowInvariance"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Crossings": [
+    "Grassmannian.Dynamics.Flow.Saddle",
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.SmoothBox",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Trapping"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.PositivePart": [
+    "Grassmannian.Analysis.Fourier.Generator",
+    "Grassmannian.Analysis.Fourier.LocalModes",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Analysis.Microlocal.AnalyticWaveFront",
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Liouville.FlowInvariance",
+    "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.Surface.AngularChart",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Preliminaries.AngularDisintegration",
+    "Grassmannian.Paper.Preliminaries.PositiveModes",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Proof"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Proof": [
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Preliminaries.LiouvilleAdmissible",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Continuation",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Crossings",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.PositivePart",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Saturation",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.StableChart",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.ZeroGerm"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Saturation": [
+    "Grassmannian.Analysis.Distribution.Representative",
+    "Grassmannian.Analysis.Fourier.VerticalModes",
+    "Grassmannian.Analysis.Microlocal.AnalyticWaveFront",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.Surface.AngularChart",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Preliminaries.LiouvilleAdmissible",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_1.FlowInvariance"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.SmoothBox": [
+    "Grassmannian.Dynamics.Contact.ContactReturn",
+    "Grassmannian.Dynamics.Flow.FlowBoxDerivative",
+    "Grassmannian.Dynamics.Flow.Saddle",
+    "Grassmannian.Dynamics.Flow.TransverseFrame",
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.External.StableGraph",
+    "Grassmannian.Geometry.OrientationCover.Equivariance",
+    "Grassmannian.Geometry.Surface.JointAction"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.StableChart": [
+    "Grassmannian.Dynamics.Contact.ContactReturn",
+    "Grassmannian.Dynamics.Flow.AnalyticBox",
+    "Grassmannian.Dynamics.Flow.Saddle",
+    "Grassmannian.Dynamics.Flow.SaddleSection",
+    "Grassmannian.Dynamics.Flow.TransverseFrame",
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Dynamics.Planar.Diagonalization",
+    "Grassmannian.External.StableGraph",
+    "Grassmannian.Geometry.Manifold.AnalyticFlow",
+    "Grassmannian.Geometry.OrientationCover.Equivariance",
+    "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+    "Grassmannian.Geometry.Surface.AnalyticAction",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Trapping": [
+    "Grassmannian.Dynamics.Flow.StableTube",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.ZeroGerm": [],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticApproximation": [
+    "Grassmannian.External.WhitneyApproximation",
+    "Grassmannian.Geometry.Manifold.FiniteOrder",
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.Riemannian.AnalyticDensity",
+    "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticModel": [
+    "Grassmannian.External.WhitneyEmbedding",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.GenericKupkaSmale": [
+    "Grassmannian.Dynamics.Hyperbolicity.GenericJets",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Dynamics.Hyperbolicity.SimpleSpectrum",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SelectGenericJets": [
+    "Grassmannian.Dynamics.Contact.Pullback",
+    "Grassmannian.Dynamics.Hyperbolicity.GenericJets",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox",
+    "Grassmannian.Dynamics.PoincareMap.SelectJetsRealization",
+    "Grassmannian.Dynamics.PoincareMap.SelectJetsTransverse",
+    "Grassmannian.External.GenericJets",
+    "Grassmannian.Geometry.GeodesicFlow.MetricDependence",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SelectPrimeMark": [
+    "Grassmannian.Dynamics.Hyperbolicity.GenericJets",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.Geometry.Riemannian.SmoothBaire",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Preliminaries.ClosedNoConjugate",
+    "Grassmannian.Paper.Preliminaries.ConjugatePoints",
+    "Grassmannian.Paper.Preliminaries.GenericBase",
+    "Grassmannian.Paper.Theorem_1_3.Corollary_3_2.Proof",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SelectGenericJets"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Homoclinics.Point": [
+    "Grassmannian.Dynamics.Flow.AsymptoticPhase",
+    "Grassmannian.Dynamics.Hyperbolicity.HyperbolicBranch",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Dynamics.PoincareMap.SurfaceFlowBox",
+    "Grassmannian.External.Homoclinics",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.Surface.Oriented",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Homoclinics.Transversality": [
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.Surface.Oriented",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Homoclinics.Point"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.NearbyHyperbolic": [
+    "Grassmannian.Dynamics.Hyperbolicity.GenericJets",
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.Hyperbolicity.SimpleSpectrum",
+    "Grassmannian.Dynamics.Iteration.AreaDerivative",
+    "Grassmannian.Dynamics.PoincareMap.DiskCycle",
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Jacobi.NormalIndexPersistence",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_3.Lemma_4_3.Proof"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.DescendUniqueness": [
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Dynamics.PoincareMap.Homoclinic",
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.OrientationCover.DoubleCover",
+    "Grassmannian.Geometry.Riemannian.AnalyticMetric",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Proof"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.LiftedSpectraTransversality": [
+    "Grassmannian.Dynamics.Contact.ContactReturn",
+    "Grassmannian.Dynamics.Flow.AsymptoticPhase",
+    "Grassmannian.Dynamics.Flow.IteratedReturn",
+    "Grassmannian.Dynamics.Flow.LiftTransversality",
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.OrientationCover.Equivariance",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.PrimePeriodsUpstairs"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.LiftingPeriodicOrbits": [
+    "Grassmannian.Dynamics.Flow.LiftBranch",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.OrientationCover.Equivariance",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.LiftedSpectraTransversality",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.PrimePeriodsUpstairs"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.OrientedMark": [
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Homoclinics.Transversality",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.LiftingPeriodicOrbits"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.PrimePeriodsUpstairs": [
+    "Grassmannian.Dynamics.Flow.LiftReturn",
+    "Grassmannian.Dynamics.PoincareMap.Multipliers",
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.OrientationCover.Equivariance",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits": [
+    "Grassmannian.Analysis.Calculus.SeparatedBumps",
+    "Grassmannian.Analysis.Fourier.Multipliers",
+    "Grassmannian.Dynamics.Contact.ContactReturn",
+    "Grassmannian.Dynamics.Flow.TransverseFrame",
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Dynamics.StableManifold.EmbeddedFlow",
+    "Grassmannian.Dynamics.StableManifold.Periodic",
+    "Grassmannian.Dynamics.StableManifold.Variation",
+    "Grassmannian.Geometry.GeodesicFlow.MetricDependence",
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Jacobi.NormalIndexPersistence",
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.Surface.FlowEquation",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.PersistentCrossing",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialFamily",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialTransfer",
+    "Grassmannian.Topology.Diagonal"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.OpenMarked": [
+    "Grassmannian.Dynamics.Hyperbolicity.HasMultiplier",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.PersistentCrossing": [
+    "Grassmannian.Analysis.Calculus.RegularCrossing",
+    "Grassmannian.Dynamics.Hyperbolicity.KupkaSmale",
+    "Grassmannian.Dynamics.StableManifold.Homoclinic"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialFamily": [
+    "Grassmannian.Geometry.GeodesicFlow.FamilyFlow",
+    "Grassmannian.Geometry.Liouville.RadialFlow"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialTransfer": [
+    "Grassmannian.Dynamics.Flow.LiftReturn",
+    "Grassmannian.Dynamics.Flow.LiftTransversality",
+    "Grassmannian.Dynamics.PoincareMap.Homoclinic",
+    "Grassmannian.Dynamics.PoincareMap.Multipliers",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.TransverseDisk"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.TransverseDisk": [
+    "Grassmannian.Dynamics.Flow.TransverseFrame",
+    "Grassmannian.Dynamics.StableManifold.Existence",
+    "Grassmannian.Geometry.Surface.FlowEquation",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialFamily"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof": [
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.ChangeAtlas",
+    "Grassmannian.Paper.Preliminaries.ClosedNoConjugate",
+    "Grassmannian.Paper.Preliminaries.ConjugatePoints",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticApproximation",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticModel",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.GenericKupkaSmale",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SelectPrimeMark",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.NearbyHyperbolic",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.DescendUniqueness",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.OrientedMark",
+    "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.OpenMarked"
+  ],
+  "Grassmannian.Paper.Theorem_1_3.Residual": [
+    "Grassmannian.Geometry.Liouville.Invariance",
+    "Grassmannian.Paper.Theorem_1_3.Equidistribution",
+    "Grassmannian.Topology.ClosedGraph"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Currents.ActualCrossingIntersection": [
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection",
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.LinkedDeckFreeness",
+    "Grassmannian.MeasureTheory.Disintegration.TransverseDisintegration",
+    "Grassmannian.Paper.Theorem_1_4.Currents.LinkedCrossingCriterion"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Currents.Crofton": [
+    "Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.Crofton.CoverSection",
+    "Grassmannian.Geometry.GeodesicCurrents.Crofton.CrossingMass",
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentLength",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Theorem_1_4.Currents.ActualCrossingIntersection",
+    "Grassmannian.Paper.Theorem_1_4.Currents.LiouvilleCrossingDensity",
+    "Grassmannian.Paper.Theorem_1_4.Currents.OrbitalCurrent"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Currents.DiskAlgebra": [
+    "Grassmannian.Geometry.GeodesicCurrents.KleinDisk"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Currents.EndpointCurrentRadon": [
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.MeasureTheory.Disintegration.TransverseDisintegration",
+    "Grassmannian.Paper.Theorem_1_4.Currents.JointEndpointContinuity",
+    "Grassmannian.Paper.Theorem_1_4.Currents.UniformHyperbolicTracking"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Currents.IntersectingLinesDisjointEndpoints": [
+    "Grassmannian.Geometry.GeodesicCurrents.CoverComparison",
+    "Grassmannian.Geometry.GeodesicCurrents.DiskGeometry",
+    "Grassmannian.Geometry.GeodesicCurrents.IntersectingLinesDisjointEndpoints.Analysis",
+    "Grassmannian.Geometry.GeodesicFlow.Nonconjugate",
+    "Grassmannian.Geometry.UnitTangentBundle.Basic",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_4.Currents.UniformHyperbolicTracking",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_5_1.UniversalCoverMinimization"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Currents.JointEndpointContinuity": [
+    "Grassmannian.Geometry.GeodesicCurrents.DiskGeometry",
+    "Grassmannian.Geometry.Liouville.RadialFlow",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_4.Currents.UniformHyperbolicTracking"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Currents.LiftedAxis": [
+    "Grassmannian.Geometry.GeodesicCurrents.Represents",
+    "Grassmannian.Geometry.GeodesicFlow.LengthLift",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_5_1.UniversalCoverMinimization"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Currents.LinkedCrossingCriterion": [
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection",
+    "Grassmannian.Geometry.GeodesicCurrents.DiskCrosscut",
+    "Grassmannian.Geometry.GeodesicFlow.Nonconjugate",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_4.Currents.IntersectingLinesDisjointEndpoints",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_5_1.UniversalCoverMinimization"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Currents.LiouvilleCrossingDensity": [
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection",
+    "Grassmannian.Geometry.GeodesicCurrents.LiouvilleCrossingFlowBox",
+    "Grassmannian.Geometry.GeodesicCurrents.LiouvilleCurrent",
+    "Grassmannian.Geometry.UnitTangentBundle.TangentFrames",
+    "Grassmannian.MeasureTheory.Disintegration.CoveringFlowDisintegration",
+    "Grassmannian.MeasureTheory.Disintegration.TransverseCounting",
+    "Grassmannian.MeasureTheory.Disintegration.TransverseDisintegration",
+    "Grassmannian.Paper.Preliminaries.LiouvilleAdmissible",
+    "Grassmannian.Paper.Theorem_1_4.Currents.LinkedCrossingCriterion",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_5_1.UniversalCoverMinimization"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Currents.OrbitalCurrent.PeriodicLift": [
+    "Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.DiskGeometry",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.OrbitalMeasures.Orbital",
+    "Grassmannian.Paper.Theorem_1_4.Currents.DiskAlgebra",
+    "Grassmannian.Paper.Theorem_1_4.Currents.UniformHyperbolicTracking"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Currents.OrbitalCurrent.Stabilizer": [
+    "Grassmannian.Paper.Theorem_1_4.Currents.OrbitalCurrent.PeriodicLift"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Currents.OrbitalCurrent.TransverseMeasure": [
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.Paper.Theorem_1_4.Currents.OrbitalCurrent.Stabilizer"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Currents.OrbitalCurrent": [
+    "Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.OrbitalMeasures.Orbital",
+    "Grassmannian.Paper.Theorem_1_4.Currents.OrbitalCurrent.TransverseMeasure"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Currents.UniformHyperbolicTracking": [
+    "Grassmannian.Geometry.GeodesicCurrents.CoverComparison",
+    "Grassmannian.Geometry.GeodesicCurrents.DiskGeometry",
+    "Grassmannian.Geometry.GeodesicCurrents.TrackLimits",
+    "Grassmannian.Geometry.Hyperbolic.MorseTracking",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_5_1.UniversalCoverMinimization"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Distinct": [
+    "Grassmannian.Geometry.Liouville.Probability",
+    "Grassmannian.MeasureTheory.OrbitalMeasures.Orbital",
+    "Grassmannian.Paper.Theorem_1_4.Residual"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Genericity": [
+    "Grassmannian.Geometry.Liouville.Reference",
+    "Grassmannian.Geometry.Liouville.WeakContinuity",
+    "Grassmannian.MeasureTheory.OrbitalMeasures.ReferenceOrbit",
+    "Grassmannian.Paper.Theorem_1_4.Distinct"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.HopfAveragedIndex": [
+    "Grassmannian.Geometry.Jacobi.Index",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Preliminaries.ClosedGeodesics",
+    "Grassmannian.Paper.Preliminaries.LiouvilleAdmissible",
+    "Grassmannian.Paper.Preliminaries.NegativeIndex"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.HopfCurvature": [
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Preliminaries.LiouvilleAdmissible",
+    "Grassmannian.Paper.Theorem_1_4.HopfAveragedIndex"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Lemma_5_1.DeckDisplacement": [],
+  "Grassmannian.Paper.Theorem_1_4.Lemma_5_1.MinimizingPeriod": [
+    "Grassmannian.Geometry.GeodesicCurrents.Represents",
+    "Grassmannian.Geometry.GeodesicFlow.LengthLift",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_4.Currents.LiftedAxis",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_5_1.DeckDisplacement"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Lemma_5_1.Proof": [
+    "Grassmannian.Geometry.GeodesicCurrents.Represents",
+    "Grassmannian.Geometry.GeodesicFlow.LengthLift",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Lemma_5_1.UniversalCoverMinimization": [
+    "Grassmannian.Geometry.GeodesicFlow.MinimizeLift",
+    "Grassmannian.Geometry.GeodesicFlow.Nonconjugate",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Lemma_5_2.ArcDensity": [
+    "Grassmannian.Geometry.GeodesicCurrents.MixedIntersectionBound.DeckFreeness",
+    "Grassmannian.Geometry.GeodesicFlow.Geodesic",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Preliminaries.ClosedGeodesics"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Lemma_5_2.MixedIntersectionBound": [
+    "Grassmannian.Geometry.GeodesicCurrents.IntersectionFundamentalDomain",
+    "Grassmannian.Geometry.GeodesicCurrents.MixedIntersectionBound.DeckFreeness",
+    "Grassmannian.MeasureTheory.Disintegration.TransverseDisintegration",
+    "Grassmannian.Paper.Theorem_1_4.Currents.LiouvilleCrossingDensity",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_5_2.ArcDensity",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_5_2.MixedTangenciesNull"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Lemma_5_2.MixedTangenciesNull": [
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection",
+    "Grassmannian.Geometry.GeodesicCurrents.DiskCrosscut",
+    "Grassmannian.Geometry.GeodesicCurrents.LiouvilleCurrent",
+    "Grassmannian.Geometry.GeodesicFlow.FamilyFlow",
+    "Grassmannian.Geometry.GeodesicFlow.Geodesic",
+    "Grassmannian.Geometry.Liouville.LiouvilleChart",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.Paper.Theorem_1_4.Currents.UniformHyperbolicTracking"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Lemma_5_2.Proof": [
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentLength",
+    "Grassmannian.Geometry.Riemannian.ConformalFamily",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_5_2.MixedIntersectionBound"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Lemma_6_1.MarkedLength": [
+    "Grassmannian.Geometry.Minimizers.Existence",
+    "Grassmannian.Geometry.Minimizers.Length",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_6_1.Proof"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Lemma_6_1.Orbit": [
+    "Grassmannian.Geometry.Minimizers.Existence",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_6_1.Trace"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Lemma_6_1.Preserve": [
+    "Grassmannian.Geometry.GeodesicFlow.Conformal",
+    "Grassmannian.Geometry.Minimizers.Length"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Lemma_6_1.Proof": [
+    "Grassmannian.Geometry.Liouville.RadialFlow",
+    "Grassmannian.MeasureTheory.OrbitalMeasures.ReferenceOrbit",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_6_1.Orbit"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Lemma_6_1.Trace": [
+    "Grassmannian.Paper.Theorem_1_4.Lemma_6_1.Preserve"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.NonflatMetricInNeighborhood": [
+    "Grassmannian.Geometry.Riemannian.ConformalFamily",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.NonnegativeEuler": [
+    "Grassmannian.Geometry.GaussBonnet.Euler",
+    "Grassmannian.Geometry.GaussBonnet.TotalCurvature",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_4.HopfCurvature",
+    "Grassmannian.Paper.Theorem_1_4.NonflatMetricInNeighborhood"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proof": [
+    "Grassmannian.Paper.Definitions.Theorem_1_4",
+    "Grassmannian.Paper.Theorem_1_4.Genericity",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_6_1.Proof",
+    "Grassmannian.Paper.Theorem_1_4.NonnegativeEuler",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.Proof"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.AngularDifferentiation": [
+    "Grassmannian.Analysis.Fourier.SineSeries",
+    "Grassmannian.Geometry.GaussBonnet.Euler",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.BallDifferentiation",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.AngularFrameError"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.AngularFrameError": [
+    "Grassmannian.Geometry.GaussBonnet.Euler",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.Surface.Connection",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.AngularLowerBound": [
+    "Grassmannian.Geometry.GaussBonnet.Euler",
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection",
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.GeodesicCurrent",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Geometry.UnitTangentBundle.TangentFrames",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.AngularDifferentiation",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.CrossingFatou",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.ShortIdentity"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.AngularMaximum": [
+    "Grassmannian.Analysis.Fourier.SineSeries",
+    "Grassmannian.Geometry.GaussBonnet.Euler",
+    "Grassmannian.Geometry.Liouville.UnnormalizedLiouville",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.AbsoluteSine",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Preliminaries.AngularDisintegration"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.CrossingFatou": [
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.Geometry.UnitTangentBundle.AbsoluteSine",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.CrossingJacobian"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.CrossingJacobian": [
+    "Grassmannian.Geometry.GaussBonnet.Euler",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.Probability.Borel"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.CurrentTestRepresentation": [
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.MeasureTheory.Disintegration.TransverseDisintegration",
+    "Grassmannian.MeasureTheory.InvariantMeasures.WeakContinuity",
+    "Grassmannian.Paper.Theorem_1_4.Currents.JointEndpointContinuity",
+    "Grassmannian.Paper.Theorem_1_4.Currents.UniformHyperbolicTracking"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.EndpointCurrentContinuity": [
+    "Grassmannian.Geometry.GeodesicCurrents.LiouvilleCurrent",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.MeasureTheory.InvariantMeasures.WeakContinuity",
+    "Grassmannian.Paper.Preliminaries.WeakLimits",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.CurrentTestRepresentation",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.LocalLiftConvergence"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.LocalLiftConvergence": [
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.Geometry.Riemannian.Reference"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.Proof": [
+    "Grassmannian.Geometry.GaussBonnet.Euler",
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection",
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.GeodesicCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.LiouvilleCurrent",
+    "Grassmannian.Geometry.Liouville.UnnormalizedLiouville",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Theorem_1_4.Currents.Crofton",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.AngularLowerBound",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.AngularMaximum"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.ShortIdentity": [
+    "Grassmannian.Geometry.GaussBonnet.Euler",
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection",
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.GeodesicCurrent",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.Disintegration.TransverseDisintegration",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.Probability.Borel",
+    "Grassmannian.Paper.Theorem_1_4.Currents.ActualCrossingIntersection",
+    "Grassmannian.Paper.Theorem_1_4.Currents.LinkedCrossingCriterion",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.UniqueCrossing"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.UniqueCrossing": [
+    "Grassmannian.Geometry.GaussBonnet.Euler",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.ConformalLengthVariation": [
+    "Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentLength",
+    "Grassmannian.Geometry.GeodesicCurrents.Represents",
+    "Grassmannian.Geometry.Riemannian.ConformalFamily",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_4.Currents.Crofton",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_6_1.MarkedLength"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.ConformalLogComparison": [
+    "Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentLength",
+    "Grassmannian.Geometry.Riemannian.ConformalFamily",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_4.Currents.Crofton",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_5_1.MinimizingPeriod",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_5_1.Proof"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.DiagonalMeasureLimit": [
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.GeodesicCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.IntersectionFundamentalDomain",
+    "Grassmannian.Geometry.GeodesicCurrents.LiouvilleCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.PoincareDiskBoundary",
+    "Grassmannian.Geometry.Liouville.UnnormalizedLiouville",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Preliminaries.Admissibility",
+    "Grassmannian.Paper.Theorem_1_4.Currents.EndpointCurrentRadon",
+    "Grassmannian.Paper.Theorem_1_4.NonnegativeEuler",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.EndpointCurrentContinuity",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_5_3.Proof"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.DiagonalSelection": [
+    "Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentLength",
+    "Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent",
+    "Grassmannian.Geometry.Riemannian.Conformal",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.Riemannian.Topology",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.MeasureTheory.OrbitalMeasures.Orbital",
+    "Grassmannian.Paper.Preliminaries.LiouvilleAdmissible",
+    "Grassmannian.Paper.Theorem_1_4.Currents.Crofton",
+    "Grassmannian.Paper.Theorem_1_4.Currents.EndpointCurrentRadon",
+    "Grassmannian.Paper.Theorem_1_4.Currents.OrbitalCurrent",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_5_1.Proof",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.PenaltyMaximizers",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.SimultaneousMoments"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.FixedCurveCurrentSequence": [
+    "Grassmannian.External.Bonahon",
+    "Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentLength",
+    "Grassmannian.Geometry.GeodesicCurrents.IntersectionFundamentalDomain",
+    "Grassmannian.Geometry.GeodesicCurrents.KleinCover",
+    "Grassmannian.Geometry.GeodesicCurrents.KleinCoverDisk",
+    "Grassmannian.Geometry.GeodesicCurrents.KleinCoverSection",
+    "Grassmannian.Geometry.GeodesicCurrents.KleinStabilizer",
+    "Grassmannian.Geometry.GeodesicCurrents.KleinVagueExtract",
+    "Grassmannian.Geometry.GeodesicCurrents.LinkedDeckFreeness",
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_4.Currents.EndpointCurrentRadon",
+    "Grassmannian.Paper.Theorem_1_4.Currents.OrbitalCurrent",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_5_1.Proof",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.OrientationCoverCurveDensity",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.OrientationCoverIntersection"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.OrientationCoverAxisCounting": [
+    "Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.DiskGeometry",
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Paper.Theorem_1_4.Currents.DiskAlgebra"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.OrientationCoverCurveDensity": [
+    "Grassmannian.External.Bonahon",
+    "Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.KleinStabilizer",
+    "Grassmannian.Geometry.GeodesicCurrents.KleinVagueExtract",
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.OrientationCoverAxisCounting"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.OrientationCoverIntersection": [
+    "Grassmannian.External.Bonahon",
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection",
+    "Grassmannian.Geometry.GeodesicCurrents.IntersectionFundamentalDomain",
+    "Grassmannian.Geometry.GeodesicCurrents.KleinCoverSection",
+    "Grassmannian.Geometry.OrientationCover.Cover",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.PenaltyMaximizers": [
+    "Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentLength",
+    "Grassmannian.Geometry.Riemannian.ConformalFamily",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Theorem_1_4.Currents.Crofton",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_5_2.Proof",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.UniformLengthConvergence"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.Proof": [
+    "Grassmannian.Geometry.GaussBonnet.Euler",
+    "Grassmannian.Geometry.GeodesicCurrents.AuxiliaryHyperbolicModel",
+    "Grassmannian.Geometry.GeodesicCurrents.IntersectionFundamentalDomain",
+    "Grassmannian.Geometry.Riemannian.Reference",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Preliminaries.LiouvilleAdmissible",
+    "Grassmannian.Paper.Preliminaries.NormalizeOrbits",
+    "Grassmannian.Paper.Theorem_1_4.Currents.EndpointCurrentRadon",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.DiagonalMeasureLimit",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.DiagonalSelection",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.FixedCurveCurrentSequence"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.SimultaneousMoments": [
+    "Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentLength",
+    "Grassmannian.Geometry.GeodesicCurrents.Represents",
+    "Grassmannian.Geometry.Riemannian.ConformalFamily",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.ConformalLengthVariation",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.PenaltyMaximizers"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.UniformLengthConvergence": [
+    "Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent",
+    "Grassmannian.Geometry.GeodesicCurrents.CurrentLength",
+    "Grassmannian.Geometry.Riemannian.ConformalFamily",
+    "Grassmannian.Geometry.Riemannian.SmoothMetric",
+    "Grassmannian.Geometry.UnitTangentBundle.Surface",
+    "Grassmannian.Paper.Theorem_1_4.Currents.Crofton",
+    "Grassmannian.Paper.Theorem_1_4.Lemma_5_1.Proof",
+    "Grassmannian.Paper.Theorem_1_4.Proposition_6_2.ConformalLogComparison"
+  ],
+  "Grassmannian.Paper.Theorem_1_4.Residual": [],
+  "Grassmannian.Topology.ClosedGraph": [],
+  "Grassmannian.Topology.Covering.Loop": [],
+  "Grassmannian.Topology.Diagonal": [],
+  "Grassmannian.Topology.ResidualHits": [],
+  "Grassmannian.Topology.TwoSheeted": [
+    "Grassmannian.Geometry.OrientationCover.TwoSheeted"
+  ]
+}

@@ -1,0 +1,637 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage{proofnote}
+\title[Periodic strips and long closed orbits]{Periodic strips and the weak limits of long closed geodesics on surfaces}
+\newcommand{\calD}{\mathcal D}
+\newcommand{\calS}{\mathcal S}
+\newcommand{\calI}{\mathcal I}
+\newcommand{\calZ}{\mathcal Z}
+\newcommand{\calB}{\mathcal B}
+\newcommand{\ddist}{\operatorname{dist}}
+\newcommand{\vol}{\operatorname{vol}}
+\begin{document}
+\begin{abstract}
+On a closed surface of negative Euler characteristic without
+conjugate points, a weak limit of oriented periodic probabilities
+with least periods tending to infinity has a prescribed transverse
+distribution on the interior axes of each periodic strip.
+The condition is sufficient under bounded asymptote, in particular
+without focal points. The resulting closed convex set is then
+the closure of the hyperbolic periodic probabilities. In
+nonpositive curvature the transverse distribution is uniform.
+This gives a description of the closure even when flat cylinders
+are present.
+\end{abstract}
+\maketitle
+\notecredit
+
+\section{Which invariant probabilities can be approximated?}
+Throughout let $(M,g)$ be a closed connected smooth surface
+without conjugate points and with $\chi(M)<0$. Use probabilities
+on $SM$ invariant under the geodesic flow $\varphi_t$, and
+write $\calI$ for their space. Write $p_\gamma$ for the time
+probability of an individual oriented periodic trajectory,
+$T_\gamma$ for the least period and
+\[
+ \calZ=\overline{\{p_\gamma\}},\qquad
+ \calD=\bigcap_{n\ge1}\overline{\{p_\gamma:T_\gamma>n\}}.
+\]
+A family of parallel circles in a flat cylinder illustrates the
+distinction. The probability of an interior circle is a limit
+along geometrically distinct circles of the same length. We will
+see that it does not belong to $\calD$.
+
+We first work on the orientable surface, taking the orientation
+cover if necessary. Use an auxiliary hyperbolic metric and identify
+the universal cover with the interior of the ideal disk. A pair
+of distinct ideal endpoints carries an order, from past to future.
+The lines realizing the pair are ordered transversely, as recalled
+below. Call the two extreme lines the \emph{edges}, including
+a singleton as its own edge. A periodic pair is fixed by some
+nonidentity deck transformation. When its edges are distinct
+we call the closed region between them a \emph{periodic strip}.
+We consider strips modulo deck transformations, keeping the
+direction. There are at most countably many. The positively
+directed tangent vectors of the foliation by axes of such a strip
+form a closed annulus $\calS\subset SM$. Its relative interior
+$\calS^\circ$ contains only the axial vectors, not the other
+vectors over the projected strip.
+
+In orthogonal coordinates along the axes, with the generator
+of the stabilizer acting by $s\mapsto s+L$, write
+\begin{equation}\label{e:metric}
+ g=\dd s^2+G(s,x)^2\dd x^2,\quad 0\le x\le w,\qquad
+ H(x)=\frac1L\int_0^L G(s,x)^{-2}\,\dd s.
+\end{equation}
+Define the normalized transverse coordinate and the strip
+probability by
+\begin{equation}\label{e:profile}
+ u(x)=\int_0^x H(y)^{-1/2}\,\dd y,\qquad Z=u(w),\qquad
+      \Lambda_{\calS}=\frac{\dd s}{L}\,\frac{\dd u}{Z}.
+\end{equation}
+The probability gives both boundary orbits mass zero. A change of
+transverse label leaves $\dd u$ unchanged up to orientation, and
+orthogonal sections differ by a common longitudinal translation.
+Consider the constraint
+\begin{equation}\label{e:profile-condition}
+                 m|_{\calS^\circ}=m(\calS^\circ)\Lambda_{\calS}
+                       \quad\text{for each directed strip}.
+\end{equation}
+Write $\calB$ for the subset of $\calI$ satisfying it. For a
+nonorientable surface impose this condition on the equal lift
+of $m$ to the orientation cover.
+
+\begin{theorem}\label{t:classification}
+The set $\calB$ is closed and convex and $\calD\subset\calB$.
+Conversely $m\in\calB$ belongs to $\calD$ if it gives no mass
+to nonextreme lines of nonperiodic pairs.
+If $g$ has bounded asymptote, then
+\[
+      \calD=\calB=\overline{\{p_\gamma:\gamma\text{ hyperbolic}\}} .
+\]
+In the last case every $m\in\calB$ is a limit along primitive
+oriented hyperbolic orbits with periods $t_j+o(1)$ for any
+prescribed $t_j\to\infty$.
+\end{theorem}
+
+Bounded asymptote means that the forward stable normal Jacobi
+solution normalized to one at zero is uniformly bounded at
+positive times, over all unit vectors. Without focal points the
+bound is one. In nonpositive curvature the condition
+\eqref{e:profile-condition} prescribes uniform transverse mass
+in every maximal flat cylinder, with the boundary weights free.
+Coud\`ene and Schapira \cite[Theorems~7--8]{CS1} already detected
+the obstruction in an embedded flat cylinder by estimating the
+time to cross it. Their genericity theorem \cite{CS2} concerns
+density in the full space of invariant probabilities. The
+description above concerns the actual closure when density fails.
+We discuss Mella's questions \cite[p.~3]{Mella} at the end.
+
+\section{Geometry and a smooth test for the constraint}
+We use the endpoint lemma of Section~5 of the companion paper.
+All lifted segments are uniquely minimizing and stay within a
+uniform Hausdorff distance of the corresponding auxiliary chords.
+The endpoint map on oriented lines is continuous and proper,
+a ray from a given point to a given end is unique, and distinct
+unoriented lines meet exactly when their endpoints alternate.
+A line crossing a member of a fiber crosses each member once.
+The crossing coordinate gives the order and the fiber is compact.
+The edge conditions are Borel. Indeed pairs of distinct lines
+in one fiber with the second strictly to the left of the first
+form a relatively open subset of the closed equal-endpoint
+relation off the diagonal. This set is a countable union of
+compact sets, as is its projection. The ordering is preserved by
+orientation-preserving deck transformations.
+
+\subsection{The strip annulus}
+Let $a$ generate the stabilizer in the forward direction. It
+preserves both edges. The length on both is the minimum $L$
+in the free homotopy class, since a shorter competitor could be
+iterated between two fixed connecting arcs to contradict
+minimality upstairs. On the compact strip modulo $a$, displacement
+$d(x,ax)$ is smooth, is at least $L$ and equals $L$ on the
+boundary. At an interior maximum, first variation makes the
+joining segment close smoothly and hence realize $L$. Thus
+displacement is constant. Every point lies on an axis, with
+smooth unit tangent $L^{-1}\exp_x^{-1}(ax)$. Compare
+\cite[Lemma~3.2]{GR}.
+
+Take a transverse segment meeting every axis. If its initial
+parametrization is $Y(x)$ and $V$ is the unit axial field,
+translate its points by times with derivative
+$-\langle Y',V\rangle$. This makes it orthogonal, since the
+tangential component of a variation through unit speed geodesics
+is constant. The field gives a smooth flow on the closed strip,
+so flowing this new transversal gives \eqref{e:metric}, smoothly
+up to both edges. The axial annulus in $SM$ is embedded. Indeed
+two axial lifts of one vector in the chosen strip differ by a deck transformation
+preserving the ordered pair, hence a power of $a$. By compactness
+a sufficiently small angular neighborhood in strip coordinates
+also embeds, even if the base strip overlaps itself. Distinct
+directed axial annuli are disjoint.
+
+In $(s,u)$ coordinates put $A=G^{-2}/H$. The $s$-average of
+$A$ is one. For the transverse momentum $p$ dual to $u$,
+on the forward branch the equations of motion are
+\begin{equation}\label{e:flow}
+ \dot s=\sqrt{1-Ap^2},\qquad
+ \dot u=A p,\qquad \dot p=-\tfrac12 A_u p^2 .
+\end{equation}
+
+\subsection{Detecting the transverse derivative}
+For $f\in C^\infty_c(0,Z)$ and a smooth cutoff $\eta$ supported
+in a sufficiently small momentum interval and equal to one near
+zero, set
+\[
+ B_f=A f'\eta+\tfrac12 f A_u(\eta-p\eta').
+\]
+This defines a smooth function on $SM$ by extension by zero.
+For every $m\in\calI$,
+\begin{equation}\label{e:detector}
+         \int B_f\,\dd m=\int_{\calS^\circ} f'(u)\,\dd m .
+\end{equation}
+On the axes this follows by averaging over one period.
+Off the axial annulus $B_f$ is the derivative along the flow
+of $f(u)\eta(p)/p$, extended by zero outside its coordinate
+domain. This primitive $W$ can be unbounded but is finite
+there. The complement is invariant. The difference of the
+truncations of $W\circ\varphi_t$ and $W$ to $[-n,n]$ has zero
+integral there and is bounded by $|t|\,\|B_f\|_\infty$. Taking
+$n\to\infty$ and using invariance proves \eqref{e:detector}.
+The transverse marginal on the open interval is constant times
+Lebesgue measure exactly when all these moments vanish. Since
+on each axis the probability is uniform in time, this proves
+closedness and convexity. A sequence of least periods tending
+to infinity eventually misses the axial annulus of each fixed
+strip. Therefore every limit belongs to $\calB$.
+
+\subsection{A complete crossing}
+Start with $p_0\ne0$ small at any point of the strip, and put
+$\eps=|p_0|$. Since $\dd\log|p|/\dd u=-A_u/(2A)$,
+$|p|\asymp\eps$ and the whole passage goes from one edge to the
+other in time comparable to $\eps^{-1}$. A smooth function with
+zero mean in $s$ has bounded integral over any such subpassage.
+Indeed a bounded periodic primitive in $s$ has time derivative
+equal to that function up to $O(\eps)$ by \eqref{e:flow}.
+As $(1/p)^{\cdot}=A_u/2$, this shows $p=p_0+O(\eps^2)$.
+For a smooth function $\phi(s,u)$ write $\bar\phi$ for its
+$s$-average and let $F'=\bar\phi$. Then
+$\dot F=p_0\bar\phi A+O(\eps^2)$. Averaging once more gives
+\begin{equation}\label{e:crossing}
+      \int_{\rm passage}\phi\,\dd t
+            =\eps^{-1}\int_0^Z\bar\phi(u)\,\dd u+O_\phi(1).
+\end{equation}
+Apply this also to $1$ and use continuity in the velocity.
+Thus the normalized probabilities of complete crossings tend
+to $\Lambda_{\calS}$. An argument is still required to ensure
+that the orbit segments used below spend negligible time just
+outside the two edges.
+
+
+
+\section{Joining segments on prescribed sides}
+We continue on the oriented surface. We show that any finite
+convex combination of the following probabilities is in $\calD$.
+\begin{enumerate}
+\item An ergodic probability giving full mass to edges.
+\item The probability $\Lambda_{\calS}$ of a directed periodic strip.
+\end{enumerate}
+The approximating periodic trajectories can themselves always
+be chosen on edges. A line chosen arbitrarily above a nearby
+pair of endpoints need not converge to a specified edge. We
+control the sides from which the endpoints approach.
+
+\subsection{Choosing the word}
+Use cyclic indices $i=1,\ldots,r$ and positive weights $b_i$
+of sum one. For each target of the first type choose a typical
+recurrent unit vector on an edge, with lifted geodesic $c_i$
+and ends $\xi_i^\pm$. Prescribe as both its incoming and outgoing
+arcs $I_i,O_i$ the open arc of the boundary circle on the
+exterior side of that edge. For a singleton choose either side.
+For a target of the second type take any directed axis of the
+strip for $c_i$ and prescribe the \emph{opposite} arcs for
+$I_i$ and $O_i$.
+
+Choose $R_n\to\infty$, times $T_{i,n}/R_n\to b_i$ and deck
+transformations $d_{i,n}$ such that, in tangent vectors upstairs,
+\[
+           d_{i,n}^{-1}\dot c_i(T_{i,n})\longrightarrow\dot c_i(0).
+\]
+For strip targets take powers of the generator with
+$T_{i,n}$ equal to the corresponding multiples of $L_i$.
+For ergodic targets use Birkhoff for a countable base as well
+as for continuous tests. Choose typical initial vectors in the
+support. For each fixed $n$ their respective neighborhoods of
+diameter less than $1/n$ have positive return frequency. Every
+interval $[b_iR,(b_i+1/n)R]$ therefore has a return when $R$ is
+sufficiently large. Choose a common $R_n$ for all the targets.
+
+Choose fixed connectors $\tau_i$ in the deck group such that
+\begin{equation}\label{e:arcs}
+     \tau_i\xi_{i+1}^+\in O_i,\qquad \tau_i^{-1}\xi_i^-\in I_{i+1}.
+\end{equation}
+For details, if $d_no\to\xi$ and $d_n^{-1}o\to\eta$ on the
+ideal circle, $d_n$ tends to $\xi$ uniformly on compacta off
+$\eta$, by the disk formula
+$d_n(z)=u_n(z-b_n)/(1-\bar b_n z)$ with $o=0$, $|u_n|=1$
+and $b_n=d_n^{-1}(0)$. Every open arc contains both ends of
+a deck axis. Indeed take translates of $o$ tending to an interior
+point of the arc by cocompactness, pass to a limit for the inverse
+translates, and conjugate an element avoiding this inverse limit
+at both ends. Such elements exist, for instance from two
+intersecting auxiliary periodic axes. Taking high powers of two
+elements with ends in disjoint small arcs and multiplying places
+the attracting and repelling ends in any two prescribed arcs.
+One sees this by mapping small closed intervals strictly inside
+themselves for the product and its inverse. Avoid the finitely
+many exceptional points and take another high power to obtain
+\eqref{e:arcs}.
+
+Suppress $n$ and set $r_i=d_i\tau_i$. Take the product
+$w_i=r_i\cdots r_r r_1\cdots r_{i-1}$ starting at position $i$.
+Then
+\begin{equation}\label{e:two-ends}
+ w_i^+\to\xi_i^+,\qquad w_i^-\to\tau_{i-1}^{-1}\xi_{i-1}^-\in I_i,
+ \qquad d_i^{-1} w_i^+\to\tau_i\xi_{i+1}^+\in O_i .
+\end{equation}
+Indeed $d_io\to\xi_i^+$ by the return, and $d_i^{-1}o\to\xi_i^-$
+by looking back along the returning segment and using the
+uniform chord bound. Also $d_i^{-1}\xi_i^\pm\to\xi_i^\pm$.
+Each $r_i$ thus sends a sufficiently small closed arc about
+$\xi_{i+1}^+$ into one about $\xi_i^+$, with uniform convergence
+there by \eqref{e:arcs}. Inverse maps give the repelling limits.
+This proves the first two assertions and in particular excludes
+the identity for large $n$. The last assertion follows from
+$w_i=r_i w_{i+1}r_i^{-1}$. Since the $d_i$ preserve the circle
+orientation and the two ends of $d_i^{-1} O_i$ converge to the
+respective original ends, $w_i^+\in O_i$ for all large $n$.
+
+\subsection{A single marked period}
+Choose a directed edge for $w_1$ and transport it successively
+by $r_i^{-1}$. These are axes of $w_i$, since transverse order
+is preserved. Pick $y_i$ on each in a fixed compact ball, possible
+by \eqref{e:two-ends} and properness. Use $y_{r+1}=y_1$.
+On the $i$th axis the segment from $y_i$ to $r_i y_{i+1}$ has
+endpoints within bounded distance of $c_i(0)$ and $c_i(T_i)$.
+It has length $T_i+O(1)$ by minimization and is directed forwards.
+Indeed the second endpoint goes to $\xi_i^+$, whereas negative
+times tending to minus infinity would tend to the other limiting
+end. Transporting the segments by the successive prefixes
+$r_1\cdots r_{i-1}$ concatenates them to one marked period.
+If $c_i'$ denotes the varying axis starting at $y_i$, then
+\begin{equation}\label{e:sync}
+             d_g(c_i(t),c_i'(t))\le C,\qquad 0\le t\le T_i .
+\end{equation}
+The auxiliary chords are at bounded Hausdorff distance by the
+endpoint bounds. The same holds for the two minimizing segments.
+Corresponding times differ by a bounded amount, using unit speed,
+minimization and the initial distance bound.
+
+For an edge target the new axis lies entirely on the prescribed
+exterior side of the reference line, by \eqref{e:two-ends}
+and separation in the disk. Take the empirical law of the
+two lifted velocities, observed at equal times up to $T_i$,
+modulo the diagonal deck action. These probabilities are supported
+on a common compact set by \eqref{e:sync}. Every limit is
+invariant under simultaneous flow and has the prescribed first
+marginal downstairs. By invariance the bound on distance holds
+at all rational times almost surely, hence at every time. Thus
+the limiting lines have the same ordered endpoints. The second
+line remains on the prescribed closed side of the first.
+Indeed, a point strictly on the other side could be joined to a
+short normal offset on that side by a compact path avoiding the
+first line. Such avoidance persists under convergence of the
+point and the line, since minimizing lines with a base point
+in a fixed compact set have bounded times in compact sets.
+
+The first line is almost surely the corresponding edge. For
+a nonsingleton fiber choose typical points in the full-measure
+invariant left or right edge event, using ergodicity. Thus the
+two limiting lines coincide up to a time translation of modulus
+at most $C$. Integrals of a bounded test along them over times
+$[0,S]$ differ by at most $2C\|\phi\|_\infty$. Integrate with
+respect to the limit, divide by $S$, and use invariance. The two
+marginals agree as $S\to\infty$. This proves convergence on
+each segment of the first type.
+
+\section{Time spent just outside a strip}
+For a strip target omit the segment index. The two ends of
+the new axis lie in opposite arcs, so it crosses every axis
+of the strip. We first localize the crossing. At the starting
+marker $y_i$ every limiting line has one end in the incoming
+arc and the other equal to $\xi_i^+$. At the ending marker,
+after translating by $d_i^{-1}$, one end is $\xi_i^-$ and the
+other lies in the outgoing arc. Indeed the positive end limit
+is given by \eqref{e:two-ends}, while the negative one follows
+from $d_i^{-1}w_i^-=\tau_i w_{i+1}^-$. The translated markers
+lie in compact sets. By uniqueness of a ray to a given ideal
+point, these limit lines stay strictly outside the respective
+edges. Hence the crossing lies between the markers and the
+times from the markers to the nearest edge hits tend to infinity.
+
+Consider observation times between the two markers whose
+distances in time from both tend to infinity. Translate by powers of the strip generator
+so that the reference points lie in one compact period.
+By \eqref{e:sync}, any limiting line has the ends of the strip.
+In particular the two crossing angles with the directed edges
+tend to zero and \eqref{e:crossing} applies with $\eps\to0$.
+After the exit the new axis lies outside the exit edge. Thus
+every such limit after the exit must equal that edge. Given any
+small $\delta>0$, all the part after the exit except a last
+$O_\delta(1)$ units of time lies within $\delta$ of the directed
+exit edge in the unit bundle of the cyclic cover. Otherwise a
+sequence of these observation times would contradict the limit
+just proved. The same holds on the incoming side.
+
+\subsection{An estimate from the displacement function}
+We must bound the duration of the stay in this $\delta$-neighborhood.
+If the exit is at $u=0$, first replace $(u,p)$ by $(Z-u,-p)$.
+Use an outward coordinate $x$ with the exit edge at $0$, the strip
+on $x\le0$, and $x=u-Z$ inside.  Extend the orthogonal section
+$Y(x)$ smoothly a little outside. Put
+\[
+       D(x,y)=d_g(Y(x),aY(y)),\qquad V(x)=D(x,x)-L .
+\]
+Here $a$ denotes the generator. The function $D$ is smooth
+near $(0,0)$ and $D_{12}(0,0)<0$. Indeed the final normal
+variation of the segment gives initial normal velocity
+$|Y'(0)|/j(L)$ where $j(0)=0$, $j'(0)=1$ in the scalar Jacobi
+equation and $j(L)>0$. The two normal coordinates have the
+same sign under parallel translation since $a$ preserves
+orientation. First variation at the initial point gives
+$D_{12}(0,0)=-|Y'(0)|^2/j(L)$.
+
+On the strip $V=0$, outside $V>0$ by extremality. There are
+no critical points just outside. Otherwise the initial and
+translated final unit tangents would have equal components
+along the section by first variation. The other components
+have the same sign by continuity. The segment would close,
+producing an axis outside the strip. It follows that $V'>0$
+just outside. Take $h'(x)=D_2(x,x)$ and write
+\[
+       \widetilde D(x,y)=D(x,y)-h(y)+h(x)
+                        =L+V(x)+C(x,y)(y-x)^2 .
+\]
+Indeed $\widetilde D_2(x,x)=0$ and
+$\widetilde D_{22}(x,x)=-D_{12}(x,x)>0$. Thus $C$ is smooth
+and bounded below by a positive constant on a fixed small box.
+Inside the strip $h'=0$.
+
+Follow the exiting geodesic at successive sections $a^kY$
+starting with its last hit inside the strip. As long as it stays
+in the small neighborhood, return times are in $[L/2,2L]$
+by transversality. In a tube along the edge the longitudinal
+phase increases with derivative close to one. Hence these
+sections account for the entire stay up to bounded end pieces.
+The first coordinate $x_0$ is $O(\eps)$ by \eqref{e:flow}, and
+all subsequent ones in the neighborhood have $|x_k|\le C'\delta$.
+With $d_k=x_{k+1}-x_k$, put
+\[
+ P_k=-\widetilde D_1(x_k,x_{k+1}),\qquad
+ P_{k+1}=\widetilde D_2(x_k,x_{k+1}).
+\]
+First variation along a smooth trajectory makes these definitions
+consistent across adjacent segments. We have $P_0\ge c\eps$
+by the estimate on $p$ inside the strip. Writing $C_k=C(x_k,x_{k+1})$
+gives
+\[
+     P_k=-V'(x_k)+2C_kd_k+O(d_k^2),\qquad
+     P_{k+1}=2C_kd_k+O(d_k^2).
+\]
+As $V'\ge0$, positivity of $P_k$ forces $d_k>0$, then
+$P_{k+1}\asymp d_k$ and $P_k\le P_{k+1}(1+C''d_k)$.
+Induction, using $\sum d_k=O(\delta+\eps)$, gives $P_k\ge c'\eps$
+and $d_k\ge c''\eps$. The number of such turns is
+$O(1+\delta/\eps)$ with constants uniform for small $\delta$.
+
+Reverse time and use $a^{-1}$ and the outward coordinate
+at the entrance. The entry and exit
+momenta are comparable, so the total outside duration is bounded
+by $C\delta/\eps+O_\delta(1)$. The inside duration is
+$Z/\eps+O(1)$ by \eqref{e:crossing}. First letting $\eps\to0$,
+then $\delta\to0$, proves that the full marked segment tends
+in time probability to $\Lambda_{\calS}$, with no extra mass
+on the edges.
+
+
+
+\section{The closure}
+\begin{proof}[Completion of the proof of Theorem~\ref{t:classification}]
+By the preceding construction the marked time probabilities
+converge to the prescribed convex combination. Reparametrizing
+by the least period does not change probability. Unless the
+target is a single periodic probability, the least periods tend
+to infinity, since a bounded subsequence would have a periodic
+limit by compactness and the positive lower bound for periods.
+
+For an individual edge orbit take a single segment, with $d_n=a^n$
+in the construction. The new pair of endpoints tends to a pair
+sharing just the positive endpoint with $a$. This limiting pair
+is not periodic. Indeed two hyperbolic deck transformations with
+a common endpoint have both endpoints in common. Otherwise, after
+moving the common end to infinity, conjugating one affine map by
+powers of the other would violate discreteness. Bounded least
+periods of the new axes are impossible. Their lifts meet a fixed
+compact ball, and the corresponding deck elements translating
+by the least periods would then range over a finite set.
+
+Now separate off the countably many terms
+$m(\calS^\circ)\Lambda_{\calS}$ in \eqref{e:profile-condition}.
+The remaining measure is supported in the measure-theoretic sense
+on the invariant Borel set of edges, by hypothesis. Use ergodic
+decomposition, finite convex approximation and a diagonal sequence
+to obtain $m\in\calD$. This proves the conditional converse.
+On a nonorientable surface, a periodic orbit lifts to one orbit
+of twice the period or to two orbits of the same period. The
+equal lift is continuous in the probability. Equation
+\eqref{e:detector} therefore gives necessity also downstairs.
+For sufficiency apply the construction upstairs and project.
+Least periods decrease by at most a factor two. This argument
+uses least \emph{flow} periods. In a M\"obius band a primitive
+orbit need not give a primitive element of the deck group.
+
+Assume now bounded asymptote. We show that nonperiodic pairs
+have only one line. If one end is not fixed by any nonidentity
+deck transformation, use Schr\"oder's theorem
+\cite[Main Theorem~1.3]{Schroeder} as in the companion paper.
+Two lines with these ends have points on the first going to
+that end whose distances to the second tend to zero. Bounded
+asymptote gives the uniform estimate
+\[
+                 d_g(c_x(t),c_y(t))\le C d_g(x,y),\qquad t\ge0
+\]
+for rays with a common end, by varying the initial points and
+first using a finite common destination. Apply this backwards
+toward the other end at the close pairs to conclude coincidence.
+
+If the positive end is fixed by a nonidentity deck transformation,
+choose an orientation-preserving one $a$ attracting at that end.
+If the negative end differs from $a^-$, both lines are on the same exterior side of the
+periodic strip of $a$, allowing a singleton strip. Indeed each
+shares an end with its edges and has its other end on that side.
+Translate by $a^{-n}$ around points near $a^n o$ on the two
+lines, using the uniform chord bound. The translated endpoints
+tend to $(a^-,a^+)$ and the limiting lines remain on the same
+closed exterior side. They must both be that edge. Passing to
+a subsequence and allowing a bounded time shift on the second
+line gives close pairs as before. This finishes the uniqueness
+argument, also on the orientation cover.
+
+It remains to prescribe hyperbolicity and the periods.
+Section~6 of the companion paper gives a nonempty open set $U$
+where forward and backward Green slopes differ. Briefly, the
+finite-time stable slopes converge with error at most $C^2/T$
+by reduction of order. If the two slopes agreed everywhere, the
+common normalized solution would be bounded above and below
+uniformly by renormalization. The polar Jacobi factor would grow
+at most linearly, contrary to exponential area growth upstairs.
+For a periodic orbit meeting $U$ the two invariant Jacobi
+lines are represented in a parallel normal frame by positive
+solutions with reciprocal positive Floquet multipliers. These
+cannot both equal one, since the ratio of the solutions is
+strictly monotone. Normal holonomy may change both signs.
+Hence the orbit is hyperbolic. Conversely a hyperbolic axis has a singleton fiber
+by the strip foliation, so its probability satisfies
+\eqref{e:profile-condition}. Mix $m\in\calB$ with an arbitrarily
+small positive fraction of Liouville probability. This remains
+in $\calB$ since every axial annulus has zero volume. We have
+proved $\calB=\calD$, so the mixture can be approximated by
+periodic probabilities, which eventually charge $U$. Let the
+fraction go to zero. The local period selection proposition of
+Section~5 of the companion paper, applied on $M$ itself to this
+$U$, gives the asserted lengths. Applying it downstairs avoids
+any halving of a prescribed period on projection.
+\end{proof}
+
+\begin{corollary}
+For any $g$ as in the first paragraph, $\calZ\setminus\calD$
+consists exactly of the directed probabilities on interior
+axes of periodic strips. The limits along geometrically distinct
+closed geodesics form $\calZ$. This set is convex if and only
+if there are no periodic strips of positive width.
+\end{corollary}
+\begin{proof}
+A bounded sequence of periods has a subsequence converging to
+a periodic trajectory if its initial data converge. Edge orbits
+are in $\calD$, and interior orbits violate
+\eqref{e:profile-condition}. Each interior orbit is approached by
+neighboring axes of the same strip. Upstairs these have different
+images up to the at most two sheets and the two orientations,
+so one can select distinct images downstairs. If a strip exists,
+a nontrivial mixture of two different interior orbit probabilities
+is neither periodic nor in $\calD$. If none exists, every finite
+convex combination of periodic probabilities is a combination of
+edge targets, and hence is in $\calD$.
+\end{proof}
+
+\begin{corollary}\label{c:erg}
+Under bounded asymptote the closure of the ergodic probabilities
+is $\calZ$. The closure of the full-support ergodic probabilities
+is $\calD$.
+\end{corollary}
+\begin{proof}
+An ergodic probability charging the interior axes of a strip is
+an individual periodic probability, by the invariant transverse
+label, taken modulo the sheet involution if necessary. Every
+other ergodic probability belongs to $\calB=\calD$. Since each
+periodic probability is ergodic, this proves the first statement.
+In the compact metric space $\calD$, hyperbolic periodic probabilities
+are dense. Ergodicity is a $G_\delta$ condition, since in the full
+compact convex space of invariant probabilities the nonextreme
+points form a countable union of compact midpoint sets, using
+pairs at distance at least $1/n$. Full support is also a
+$G_\delta$ condition, dense in $\calD$ by mixing with Liouville
+probability. Baire's theorem and the preceding alternative for
+ergodic probabilities prove the second assertion.
+\end{proof}
+
+\section{Nonpositive curvature}
+On a surface without focal points, the positive periodic normal
+Jacobi field $G(\cdot,x)$ in a strip is a multiple of the stable
+one. Indeed reduction of order and periodicity give divergence
+of $\int_0^\infty G^{-2}\,\dd s$. From each phase the stable
+solution is nonincreasing by the no-focal-points property, so
+$G$ is constant along each axis. The strip is flat and $u$ is
+ordinary transverse distance.
+
+In nonpositive curvature let $\Omega_{NF}$ denote the vectors
+whose lines do not bound a positive-width flat strip and let
+$P_{NF}$ be the periodic vectors in this set. The preceding
+classification gives
+\[
+ \overline{\{p_\gamma:\dot\gamma\in P_{NF}\}}=\calD=\calB .
+\]
+In fact such periodic orbits are edges with singleton fibers
+and they include all hyperbolic periodic orbits. In the terminology
+of \cite[Definition~A]{Mella}, the weakly regular set $R_w$
+on these surfaces consists exactly of the vectors outside the
+union of the $\calS^\circ$, using their projections from
+the orientation cover in the nonorientable case.
+
+To check this last statement, recall that for every $\eps>0$ both
+the local forward stable set and the local backward stable set,
+after permitted shifts forward and backward along the orbit,
+must meet $\Omega_{NF}$. The local sets here require distances
+less than $\eps$ for the entire corresponding half-line.
+For an interior axis, take $\eps$ less than its distance to
+the edges upstairs and the injectivity radius. A nearby ray
+staying that close lifts to a ray remaining in the flat strip.
+It must be parallel, uniformly at every starting phase. An edge
+axis, on the other hand, is approached from outside by rays to
+the same forward end. Their base distances remain small by the
+ray estimate. Their velocities also remain uniformly close, by
+compactness and uniqueness of the tangent to a short segment
+in the limit. Such a line cannot be periodic, since a periodic
+pair sharing an end would be the same pair. All nonperiodic
+pairs have singleton fibers, so this ray lies in $\Omega_{NF}$.
+The backward assertion is identical. Singleton lines already
+satisfy the condition.
+
+Consequently for \emph{ergodic} $m$ the condition $m(R_w)=1$
+is necessary as well as sufficient for approximation by
+individual periodic probabilities supported on $P_{NF}$. For general invariant probabilities
+the precise condition is \eqref{e:profile-condition}. For
+example $\Lambda_{\calS}$ itself is approximable and gives
+$R_w$ zero mass. This addresses the two questions following
+Proposition~B of \cite{Mella} in the closed surface case only.
+
+\begin{thebibliography}{9}
+\bibitem{CS1} Y.~Coud\`ene and B.~Schapira, \emph{Counterexamples in
+non-positive curvature}, Discrete Contin. Dyn. Syst. \textbf{30}
+(2011), 1095--1106. \doi{10.3934/dcds.2011.30.1095}.
+\bibitem{CS2} Y.~Coud\`ene and B.~Schapira, \emph{Generic measures
+for geodesic flows on nonpositively curved manifolds}, J. \'Ec.
+polytech. Math. \textbf{1} (2014), 387--408. \doi{10.5802/jep.14}.
+\bibitem{GR} K.~Gelfert and R.~O.~Ruggiero, \emph{Geodesic flows
+modeled by expansive flows: Compact surfaces without conjugate points
+and continuous Green bundles}, Ann. Inst. Fourier (Grenoble)
+\textbf{73} (2023), 2605--2649. \doi{10.5802/aif.3574}.
+\bibitem{Mella} P.~Mella, \emph{Genericity of ergodic measures on
+non-positively curved manifolds with flat strips}, preprint (2026).
+\href{https://arxiv.org/abs/2509.04916v3}{arXiv:2509.04916v3}.
+\bibitem{Schroeder} J.~P.~Schr\"oder, \emph{Minimal rays on closed
+surfaces}, Israel J. Math. \textbf{217} (2017), 197--229.
+\doi{10.1007/s11856-017-1443-9}. Numbering refers to
+\href{https://arxiv.org/abs/1409.1813v1}{arXiv:1409.1813v1}.
+\end{thebibliography}
+\end{document}
+

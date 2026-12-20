@@ -1,0 +1,158 @@
+⚠ [12950/13050] Replayed Grassmannian.Analysis.Fourier.TransportModes
+warning: Grassmannian/Analysis/Fourier/TransportModes.lean:355:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Analysis.Fourier.TransportModes.0.Grassmannian.Surfaces.fderiv_dualMode_in_chart`:
+  [Fact (finrank ℝ B = 2)]
+  [CompactSpace M]
+  [T2Space M]
+  [SecondCountableTopology M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact
+  (finrank ℝ B =
+    2)] [CompactSpace
+  M] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [15418/15492] Replayed Grassmannian.External.SingularSupport
+warning: Grassmannian/External/SingularSupport.lean:34:8: declaration uses `sorry`
+⚠ [15530/15678] Replayed Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox
+warning: Grassmannian/Dynamics/PoincareMap/SelectJetsFlowBox.lean:75:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.Dynamics.christoffelSecondKind_isChristoffel`:
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/PoincareMap/SelectJetsFlowBox.lean:515:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox.0.Grassmannian.Surfaces.Dynamics.smooth_ambient_inverse`:
+  [Fact (finrank ℝ B = 2)]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (finrank ℝ B = 2)] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [15552/15678] Replayed Grassmannian.Paper.Theorem_1_3.Lemma_3_1.GapIdentity
+warning: Grassmannian/Paper/Theorem_1_3/Lemma_3_1/GapIdentity.lean:628:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.GapIdentity.0.Grassmannian.Surfaces.gap_fiber_formulas`:
+  [CompactSpace M]
+  [T2Space M]
+  [SecondCountableTopology M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace
+  M] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [15598/15678] Built Grassmannian.Analysis.Fourier.OneSided (2.2s)
+✔ [15604/15894] Built Grassmannian.Dynamics.Flow.RecenterDerivative (1.0s)
+✔ [15606/15894] Built Grassmannian.MeasureTheory.InvariantMeasures.SupportedLimits (1.0s)
+⚠ [15732/15894] Replayed Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.PersistentCrossing
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Persistence/PersistentCrossing.lean:32:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.PersistentCrossing.0.Grassmannian.Surfaces.chooseCrossingDirection`:
+  [T2Space N]
+  [RegularSpace N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space N] [RegularSpace N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Persistence/PersistentCrossing.lean:80:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.PersistentCrossing.0.Grassmannian.Surfaces.excludesMovingOrbit`:
+  [IsManifold I 1 Z]
+  [RegularSpace N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold I 1 Z] [RegularSpace N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [15742/15894] Replayed Grassmannian.Dynamics.Contact.Pullback
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:501:15: This simp argument is unused:
+  liftedCurve
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tangentSpaceCast_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:509:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.Dynamics.contDiffAt_contactOneForm`:
+  [FiniteDimensional ℝ B]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:545:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.Dynamics.contDiffAt_contactArea`:
+  [FiniteDimensional ℝ B]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:601:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Dynamics.Contact.Pullback.0.Grassmannian.Surfaces.Dynamics.contactOneForm_pullback_mfderiv_split`:
+  [FiniteDimensional ℝ B]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [15795/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.PeriodicDensity (2.1s)
+✔ [15797/16022] Built Grassmannian.Dynamics.Flow.TwoBranches (2.1s)
+⚠ [15827/16022] Replayed Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Persistence/MarkedOrbits.lean:222:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.chartC2FirstCountable`:
+  [SecondCountableTopology M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SecondCountableTopology M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Persistence/MarkedOrbits.lean:552:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.persistence`:
+  [MeasurableSpace M]
+  [BorelSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace M] [BorelSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [15935/16022] Replayed Grassmannian.External.LiStaffa
+warning: Grassmannian/External/LiStaffa.lean:22:8: declaration uses `sorry`
+✔ [15937/16022] Built Grassmannian.Dynamics.Flow.PeriodicRigidity (2.2s)
+✔ [15941/16022] Built Grassmannian.Analysis.Fourier.WeakInvariance (3.7s)
+✔ [15943/16022] Built Grassmannian.Geometry.Surface.RotationReach (3.2s)
+✔ [15945/16022] Built Grassmannian.Dynamics.Flow.NondegenerateContinuation (2.7s)
+✔ [15947/16022] Built Grassmannian.Analysis.Microlocal.WeakField (3.8s)
+✔ [15949/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.Recovery (3.6s)
+✔ [15951/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.ConjugateCovectors (4.0s)
+✔ [15953/16022] Built Grassmannian.Topology.ResidualHits (1.5s)
+✔ [15955/16022] Built Grassmannian.Analysis.Microlocal.SmoothChart (4.8s)
+✔ [15957/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.LocalConstancy (1.7s)
+✔ [15959/16022] Built Grassmannian.Analysis.Distribution.SmoothDensity (4.7s)
+✔ [15961/16022] Built Grassmannian.Analysis.ODE.PeriodicJacobi (1.8s)
+✔ [15963/16022] Built Grassmannian.Analysis.Fourier.OneSidedTests (2.6s)
+✔ [15965/16022] Built Grassmannian.Dynamics.Flow.ReturnCovector (1.0s)
+✔ [15967/16022] Built Grassmannian.Geometry.Surface.ImmersedZero (2.1s)
+✔ [15969/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.ReturnGeometry (2.2s)
+✔ [15971/16022] Built Grassmannian.Geometry.GeodesicFlow.SquarePerturbation (2.7s)
+✔ [15973/16022] Built Grassmannian.Analysis.Microlocal.WeakCharacteristic (2.7s)
+✔ [15975/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.RotatedTests (2.6s)
+✔ [15977/16022] Built Grassmannian.Analysis.Microlocal.SmoothVertical (3.0s)
+✔ [15979/16022] Built Grassmannian.Analysis.Microlocal.FlowPushforward (3.2s)
+✔ [15981/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.ChartRepresentative (3.2s)
+✔ [15983/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.TransverseSection (2.2s)
+✔ [15985/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.ReturnReversal (2.2s)
+✔ [15987/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.ReturnCover (2.8s)
+✔ [15989/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.OpenReturns (2.9s)
+✔ [15991/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.FourierContinuation (2.0s)
+✔ [15993/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.PositivePart (2.1s)
+✔ [15995/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.MixtureDensity (1.8s)
+✔ [15997/16022] Built Grassmannian.Analysis.Microlocal.PositiveWaveFront (2.1s)
+✔ [15999/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.PeriodicLift (2.0s)
+✔ [16001/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.MixtureTests (1.6s)
+✔ [16003/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.SmoothCone (2.0s)
+✔ [16005/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.DegenerateJacobi (2.1s)
+✔ [16007/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.SmoothRegularity (2.2s)
+✔ [16009/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.ExceptionalParameters (1.8s)
+✔ [16011/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.FixedMetricRigidity (2.1s)
+✔ [16013/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.SupportBridge (2.1s)
+✔ [16015/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.OrientationCover (2.2s)
+✔ [16017/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.GenericRigidity (1.0s)
+✔ [16019/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.GenericApproximation (1.8s)
+✔ [16021/16022] Built Grassmannian.Paper.Theorem_1_3.Alternative.Proof (1.7s)
+Build completed successfully (16022 jobs).

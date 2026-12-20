@@ -1,0 +1,74 @@
+{
+  "project": "https://www.overleaf.com/project/6b1db90be7923ed7e3c571b0",
+  "branch": "main",
+  "baseline": "cbf6b0318e77bf62c015f9714295289abba51386",
+  "pre_push_main": "3b3f1f5e9766c3f25dc087ba88c30a050a442302",
+  "method": "git push origin main",
+  "pushed": "4e4ae68deea47d2eb323741caca2a5cad6c8d915",
+  "post_push_main": "4e4ae68deea47d2eb323741caca2a5cad6c8d915",
+  "fresh_clone_commit": "4e4ae68deea47d2eb323741caca2a5cad6c8d915",
+  "fresh_clone_tree": "78297a3b014e5e6971eb18746e81e621d707fa02",
+  "prepared_tree": "78297a3b014e5e6971eb18746e81e621d707fa02",
+  "root_github_commit_unchanged": "40da05f988ccd1039558c91a0aecd14435335520",
+  "tracked_tex_files": 60,
+  "other_tracked_files": 0,
+  "baseline_preserved_files": 53,
+  "clean_rebuild": true,
+  "stable": {
+    "aux": "bbbf5f7546e4b5aef670b9acb3aac16c73fab12cbc6e3510f6de64bcb7da7e58",
+    "out": "f875edbda9db5449e9a6774fe9e5f3c6d10f1fa9bb8f04dea4159b49d28b12fd",
+    "toc": "fdde23576f9cee8a84105073eaef859c74055399347ee056bda7bbd9ecf36249"
+  },
+  "matched_rendered_pages": 46,
+  "matched_named_destinations": 224,
+  "matched_link_regions": 383,
+  "same_text": true,
+  "rebuild_pdf_sha256": {
+    "remote": "81aed3ab65d29aa5fc90685a213474a2d96070b6a618bb47a2286ec3f21c074c",
+    "stock": "345b5e9e5fc4fea0d624ad2e187e1ee153d0687e8a8995d88d26f84963e105b0"
+  },
+  "published_source_zip_sha256": "45aa2df49fe006392ba7d58506fa3de7e1f3b40fcdf776976d79ab10527d1fb1",
+  "delivery_pdf_sha256": "6fbecf39dd018f23d5b5c791cfc93c106cb1f7e8af1729e6f7f6c771d1bd2cf4",
+  "previous": "3b3f1f5e9766c3f25dc087ba88c30a050a442302",
+  "first_push": {
+    "project": "https://www.overleaf.com/project/6b1db90be7923ed7e3c571b0",
+    "branch": "main",
+    "baseline": "cbf6b0318e77bf62c015f9714295289abba51386",
+    "pre_push_main": "cbf6b0318e77bf62c015f9714295289abba51386",
+    "method": "git push origin main",
+    "pushed": "3b3f1f5e9766c3f25dc087ba88c30a050a442302",
+    "post_push_main": "3b3f1f5e9766c3f25dc087ba88c30a050a442302",
+    "fresh_clone_commit": "3b3f1f5e9766c3f25dc087ba88c30a050a442302",
+    "fresh_clone_tree": "e72220ed142617aa2317e282724348c26f4a43f4",
+    "prepared_tree": "e72220ed142617aa2317e282724348c26f4a43f4",
+    "root_github_commit_unchanged": "40da05f988ccd1039558c91a0aecd14435335520",
+    "tracked_tex_files": 60,
+    "other_tracked_files": 0,
+    "baseline_preserved_files": 53,
+    "clean_rebuild": true,
+    "stable": {
+      "aux": "bbbf5f7546e4b5aef670b9acb3aac16c73fab12cbc6e3510f6de64bcb7da7e58",
+      "out": "f875edbda9db5449e9a6774fe9e5f3c6d10f1fa9bb8f04dea4159b49d28b12fd",
+      "toc": "fdde23576f9cee8a84105073eaef859c74055399347ee056bda7bbd9ecf36249"
+    },
+    "matched_rendered_pages": 46,
+    "matched_named_destinations": 224,
+    "matched_link_regions": 383,
+    "same_text": true,
+    "rebuild_pdf_sha256": {
+      "remote": "44030338eb94c266b11f3dbceb739e2346019dd1830cbc7c41688b6374b9e44a",
+      "stock": "44030338eb94c266b11f3dbceb739e2346019dd1830cbc7c41688b6374b9e44a"
+    },
+    "published_source_zip_sha256": "54193993f7f1fb488bb0b80811128547ba02201a89c8b223d9f5b4c2c51f1c99",
+    "delivery_pdf_sha256": "1ad624177755ee60045c9961e7a89f232556a243974fdf1c813e1eaafc2128ad"
+  },
+  "previous_tree": "e72220ed142617aa2317e282724348c26f4a43f4",
+  "proofreading": {
+    "file": "sections/04-rigidity/50-density.tex",
+    "line": 136,
+    "page": 30,
+    "old": ".",
+    "new": ",",
+    "consecutive_releases": true
+  }
+}

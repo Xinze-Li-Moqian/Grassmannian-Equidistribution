@@ -1,0 +1,31 @@
+\Title{models}{双曲型与椭圆型的返回}{第 4.2.1 节，第 18 页。每对图左侧画出绕周期轨道 $\Gamma$ 的一周，右侧画出 $T_p\Sigma$ 中的线性作用。}
+\begin{center}\includegraphics[width=.99\linewidth]{../final/figure-9.pdf}\end{center}
+\Block{两幅图从同一向量出发}{空心点为 $v$，实心点为 $Av$}
+{\fontsize{10.1}{15.3}\selectfont
+在图中的截面坐标下，以 $p$ 为原点。二维图取 $v=(27,10)$，三维图按同一比例缩放两个横向坐标。黑线为周期轨道，绿线记录附近一点绕行一周的轨迹。\par}
+\vspace{5pt}
+{\renewcommand{\arraystretch}{1.58}\fontsize{10}{12.9}\selectfont
+\begin{tabularx}{\linewidth}{@{}L{25mm}YY@{}}
+\thd{比较对象}&\thd{(a) 双曲型}&\thd{(b) 椭圆型}\\
+\midrule
+一次返回 & $(x,y)\mapsto(x/2,2y)$ & $z\mapsto e^{i\beta}z,\quad \beta=\pi/\sqrt 2$\\
+乘子 & $\lambda_s=1/2,\quad\lambda_u=2$ & $e^{i\beta},\ e^{-i\beta}$\\
+像向量 & $Av=(13.5,20)$ & $Av\approx(-24.31,15.43)$\\
+保持的量 & $xy=270$ & $|Av|^2=|v|^2=829$\\
+三维模型 & 稳定面与不稳定面交于 $\Gamma$ & 绕行时，横截面上的圆扫出不变环面\\
+\bottomrule
+\end{tabularx}\par}
+\vfill
+\Block{图示的适用范围}{两种模型均满足 $\det A=1$}
+{\fontsize{10.2}{15.7}\selectfont
+左图选取两个正乘子。两个负乘子也可满足 $|\lambda_s|<1<|\lambda_u|$。此时一次返回仍沿稳定方向收缩、沿不稳定方向扩张，但两个特征方向上的向量都会反向。\par
+\vspace{5pt}
+右图的圆在刚性旋转下保持不变。$\beta/(2\pi)=1/(2\sqrt 2)$ 是无理数，故这个例子也符合无理椭圆型的定义。仅凭一般非线性返回的椭圆型乘子，不能推出存在这样一族不变环面。图注末句将环面限定于刚性旋转模型。\par}
+\vfill
+\Block{从模型到证明}{沿用原来的三个图源和图注}
+{\fontsize{10.1}{15.2}\selectfont
+\textbf{第 19 页，图 10。} 截面上的第一次返回、局部稳定和不稳定曲线、横截同宿点分别出现于三个子图中。\par
+\vspace{4pt}
+\textbf{第 21 页，图 11。} 第 4.3 节在横截同宿轨道上取得向不动点聚集的交点，用于解析刚性的局部论证。\par
+\vspace{4pt}
+\textbf{第 24 页，图 13。} 第 4.4 节把刚性旋转与带扭转项的截断正规形并列，再以重标度考察附近的周期轨道。\par}

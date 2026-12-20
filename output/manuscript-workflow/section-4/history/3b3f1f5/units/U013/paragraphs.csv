@@ -1,0 +1,270 @@
+﻿unit,part,source,old_paragraph,new_paragraph,old_lines,new_lines,action,reason,old,new
+U013,1,sections/04-rigidity/30-local-rigidity.tex,1,1,1,1,保留,维持小节及语义锚点。,\subsection{Rigidity near a hyperbolic periodic orbit}\label{sec:local-rigidity},\subsection{Rigidity near a hyperbolic periodic orbit}\label{sec:local-rigidity}
+U013,2,sections/04-rigidity/30-local-rigidity.tex,3,2,24–27,3–6,前移,把横截同宿轨道为何能决定解析芽移到命题之前，清楚区分一个流轨道和无穷个截面交点。,"The transverse homoclinic intersection will give constancy near
+$\Gamma$. To propagate this constancy without assuming analyticity
+outside $\mathcal K_g$, we shall use the one-sided Fourier
+expansion of $u$.","We can now state the rigidity criterion. A single transverse
+homoclinic orbit gives infinitely many crossings on a section
+near the periodic orbit. These crossings will determine the
+germ of an analytic invariant function on the section."
+U013,3,sections/04-rigidity/30-local-rigidity.tex,"2,4",3,"3–22, 29–31",8–19,合并,命题陈述逐字保留。正频约化在 §4.1 已给出，证明只需指出一致界如何触发引理 4.1。,"\begin{proposition}\label{prop:analytic}
+Let $g$ be a real-analytic metric on a closed connected oriented
+surface. Suppose its geodesic flow has a hyperbolic periodic orbit
+$\Gamma\subseteq\mathcal K_g$ with a transverse homoclinic.
+Then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
+\end{proposition}
+\begin{proof}
+Let $\mu\in\mathcal P_g$ and set
+\[
+    u=\frac{F-1}{2}=\sum_{k\geq1}\mu_k,
+\]
+where $F$ is given by Lemma~\ref{lem:positive-modes}.
+By construction,
+\[
+    Xu=0,\qquad u_0=0,\qquad \mu=1+2\Real u.
+\]
+Thus it suffices to show that $u$ is constant on $S^gM$.
+Indeed, if $u\equiv c$, then $c=u_0=0$, and consequently
+$\mu=1$, which represents the normalized Liouville measure
+$\LiouvilleProb{g}$.
+
+The bound $|a_k|\leq1$ in the proof of
+Lemma~\ref{lem:positive-modes} applies to each coefficient of $u$.
+Thus $u$ is real analytic on $\mathcal K_g$ by Lemma~\ref{lem:analytic}.","\begin{proposition}\label{prop:analytic}
+Let $g$ be a real-analytic metric on a closed connected oriented
+surface. Suppose its geodesic flow has a hyperbolic periodic orbit
+$\Gamma\subseteq\mathcal K_g$ with a transverse homoclinic.
+Then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
+\end{proposition}
+\begin{proof}
+For $\mu\in\mathcal P_g$ let $u=\sum_{k\ge1}\mu_k$ as in
+Section~\ref{sec:analytic-regularity}. It suffices to show that
+$u$ is constant. Since the coefficients of its angular modes
+have modulus at most one almost everywhere, $u$ is real analytic
+on $\mathcal K_g$ by Lemma~\ref{lem:analytic}."
+U013,4,sections/04-rigidity/30-local-rigidity.tex,5,4,33–41,21–29,保留,渐近轨道进入开集后，由流不变性整轨在内。这里用点态不变性与连续性，无需全局正则性。,"On $\mathcal K_g$ we have $Xu=0$ pointwise. Write $c$ for the
+constant value of $u$ on $\Gamma$. Every orbit in $W^s(\Gamma)$
+or $W^u(\Gamma)$ approaches $\Gamma$ in one time direction.
+It therefore enters $\mathcal K_g$ and lies entirely in it,
+since $\mathcal K_g$ is open and flow invariant by
+Lemma~\ref{lem:conjugate-open}. Continuity and invariance give
+\[
+ u=c\qquad\text{on }W^s(\Gamma)\cup W^u(\Gamma).
+\]","On $\mathcal K_g$ we have $Xu=0$ pointwise. Write $c$ for the
+constant value of $u$ on $\Gamma$. Every orbit in $W^s(\Gamma)$
+or $W^u(\Gamma)$ approaches $\Gamma$ in one time direction.
+It therefore enters $\mathcal K_g$ and lies entirely in it,
+since $\mathcal K_g$ is open and flow invariant by
+Lemma~\ref{lem:conjugate-open}. Continuity and invariance give
+\[
+ u=c\qquad\text{on }W^s(\Gamma)\cup W^u(\Gamma).
+\]"
+U013,5,sections/04-rigidity/30-local-rigidity.tex,6,5,43–48,31–38,展开,回扣 xy，必须使用从邻域外返回的分支。截面邻域经流盒及平移覆盖 Γ。,"To extend this identity to a neighborhood of $\Gamma$, choose
+an analytic transverse disk $\Sigma\subset\mathcal K_g$ at
+$p\in\Gamma$ with $\overline\Sigma\cap\Gamma=\{p\}$.
+It suffices to prove $u=c$ near $p$ on $\Sigma$. Flow invariance
+then gives $u=c$ in a flow box about $p$ and in its translates,
+which cover $\Gamma$.","As the example $xy$ in Section~\ref{sec:hyperbolic} shows,
+constancy on the two local branches alone would not suffice.
+To use the returning branches of the unstable manifold, choose
+an analytic transverse disk $\Sigma\subset\mathcal K_g$ at
+$p\in\Gamma$ with $\overline\Sigma\cap\Gamma=\{p\}$.
+It suffices to prove $u=c$ near $p$ on $\Sigma$. Flow invariance
+then gives $u=c$ in a flow box about $p$ and in its translates,
+which cover $\Gamma$."
+U013,6,sections/04-rigidity/30-local-rigidity.tex,7,6,50–56,40–46,澄清,用 p 处的特征直线不同来直化两个局部支，不把 p 处相交和远处同宿横截混同。,"The return map $\Phi$ is analytic, so its local stable and unstable
+curves are analytic by Lemma~\ref{lem:local-curves}.
+In coordinates centered at $p$, subtracting the
+stable graph function from the $E^u$ coordinate makes the stable
+curve $y=0$. By transversality the unstable curve is then a graph
+$x=h(y)$. Replacing $x$ by $x-h(y)$ straightens it to $x=0$
+while fixing $y=0$ pointwise.","The return map $\Phi$ is analytic, so its local stable and unstable
+curves are analytic by Lemma~\ref{lem:local-curves}.
+In coordinates centered at $p$, subtracting the
+stable graph function from the $E^u$ coordinate makes the stable
+curve $y=0$. Since $E^s$ and $E^u$ are distinct, the local unstable curve
+is then a graph $x=h(y)$. Replacing $x$ by $x-h(y)$ straightens it to $x=0$
+while fixing $y=0$ pointwise."
+U013,7,sections/04-rigidity/30-local-rigidity.tex,10,7,79–106,48–59,前移,先得到局部稳定支上两两不同、趋向 p 的返回点。由 §4.2.3 末段取得充分晚的全部回返，不再重复流盒取时序列。保留非周期理由。,"We first locate a sequence of homoclinic intersections on $y=0$.
+Choose a point $z$ on a transverse homoclinic orbit of $\Gamma$.
+Since $\Dist(\geoflow{g}{t}z,\Gamma)\to0$ as $t\to+\infty$,
+compactness gives a sequence $t_j\to+\infty$ such that
+$\geoflow{g}{t_j}z$ converges to some point of $\Gamma$.
+By adding a fixed time to each $t_j$, we may take this point
+to be $p$. For large $j$ the flow box at $p$ gives
+\[
+ \geoflow{g}{t_j}z=\geoflow{g}{s_j}w_j,\qquad
+ w_j\in\Sigma,\quad w_j\to p,\quad s_j\to0.
+\]
+Thus the orbit meets $\Sigma$ at arbitrarily late times $t_j-s_j$.
+All intersections of the orbit with $\Sigma$ approach $p$ as time tends to infinity,
+since $\overline\Sigma\cap\Gamma=\{p\}$. Take the
+neighborhood in Lemma~\ref{lem:local-curves} inside our chart
+and the domain of $\Phi$.
+Choose an intersection $q$ so late that it and all subsequent
+intersections lie in this neighborhood. The successive returns
+are now given by $\Phi$. Since the entire forward orbit of $q$
+under $\Phi$ stays in the neighborhood and converges to $p$, it
+lies on the \emph{local} stable curve. Thus
+\[
+ q_n=\Phi^n(q)=(x_n,0)\longrightarrow p=(0,0)
+ \qquad(n\to\infty).
+\]
+The $q_n$ are distinct, since a repeated intersection would make
+the orbit periodic, whereas it approaches $\Gamma$ without
+lying on it.","Fix a point $z$ on the homoclinic orbit. By the last paragraph
+of Section~\ref{sec:local-curves}, its forward tail meets
+$\Sigma$ on each circuit and all these intersections tend to $p$.
+Choose one such intersection $q$ so late that it and all subsequent
+returns stay in the neighborhood of Lemma~\ref{lem:local-curves}
+inside our chart and the domain of $\Phi$. Thus on $y=0$ we have
+\[
+ q_n=\Phi^n(q)=(x_n,0)\longrightarrow p=(0,0).
+\]
+The points $q_n$ are distinct (Figure~\ref{fig:homoclinic}). A repetition would make the
+homoclinic orbit periodic, whereas it approaches $\Gamma$
+without lying on it."
+U013,8,sections/04-rigidity/30-local-rigidity.tex,8,8,58–64,61–69,重排,"知道 qₙ 聚于 p 以后再提取有限阶 yᵐ，明确实解析性排除非零平坦芽，B(x,0) 是一元解析函数。","Suppose $u|_\Sigma-c$ has a nonzero germ at $p$. In its expansion
+in powers of $y$, let $m$ be the first index whose coefficient
+is not identically zero in $x$. Since $u=c$ on $y=0$, we have
+\[
+ u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0,
+\]
+with $B$ analytic.","Real analyticity now lets us factor out the order of vanishing
+along the stable curve. Suppose $u|_\Sigma-c$ has a nonzero
+germ at $p$. In its expansion
+in powers of $y$, let $m$ be the first index whose coefficient
+is not identically zero in $x$. Since $u=c$ on $y=0$, we have
+\[
+ u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0,
+\]
+with $B$ analytic."
+U013,9,sections/04-rigidity/30-local-rigidity.tex,9,9,66–77,71–82,图位,图 11 保持原始图注与坐标，跟随 qₙ 和 B 的引入。,"\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/30-local-rigidity/10-homoclinic}
+\caption{Transverse homoclinic returns (schematic, $\lambda_s>0$).
+(a) The transverse arrows indicate contraction and expansion.
+(b) The returning sheets of $W^u(\Gamma)$ meet $W^s(\Gamma)$
+along one homoclinic orbit $\mathcal H$. Only the segments near
+successive crossings $q,q_1,q_2$ of $\Sigma$ are shown.
+(c) The open circles mark points where $y\ne0$ and $B=0$.
+Approaching $q_n$ along its unstable arc gives $B(x_n,0)=0$.}
+\label{fig:homoclinic}
+\end{figure}","\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/30-local-rigidity/10-homoclinic}
+\caption{Transverse homoclinic returns (schematic, $\lambda_s>0$).
+(a) The transverse arrows indicate contraction and expansion.
+(b) The returning sheets of $W^u(\Gamma)$ meet $W^s(\Gamma)$
+along one homoclinic orbit $\mathcal H$. Only the segments near
+successive crossings $q,q_1,q_2$ of $\Sigma$ are shown.
+(c) The open circles mark points where $y\ne0$ and $B=0$.
+Approaching $q_n$ along its unstable arc gives $B(x_n,0)=0$.}
+\label{fig:homoclinic}
+\end{figure}"
+U013,10,sections/04-rigidity/30-local-rigidity.tex,11,10,108–121,84–96,重排,把三维切面连同公共流向输运到 qₙ，横截盘中留下两条不同切线。,"We next show how transversality along the orbit gives a crossing
+in $\Sigma$ at each $q_n$ (Figure~\ref{fig:homoclinic}).
+The flow map taking $z$ to $q_n$ is a diffeomorphism preserving
+both weak manifolds. Its derivative therefore carries their
+transverse tangent planes at $z$ to transverse planes at $q_n$.
+These planes span the three-dimensional ambient space and both
+contain the flow direction, so
+\[
+ T_{q_n}W^s(\Gamma)\cap T_{q_n}W^u(\Gamma)=\R X(q_n).
+\]
+Since $T_{q_n}\Sigma$ is complementary to this line, it meets
+the two planes in distinct lines. Thus the arc of
+$W^u(\Gamma)\cap\Sigma$ through $q_n$ crosses the local stable
+curve $y=0$ transversely.","At each $q_n$ an unstable arc crosses $y=0$ transversely.
+Indeed, the flow map taking $z$ to
+$q_n$ is a diffeomorphism preserving
+both weak manifolds. Its derivative therefore carries their
+transverse tangent planes at $z$ to transverse planes at $q_n$.
+These planes span the three-dimensional ambient space and both
+contain the flow direction, so
+\[
+ T_{q_n}W^s(\Gamma)\cap T_{q_n}W^u(\Gamma)=\R X(q_n).
+\]
+Since $T_{q_n}\Sigma$ is complementary to this line, it meets
+the two planes in distinct lines, tangent respectively to the
+local stable curve and to the returning arc of $W^u(\Gamma)\cap\Sigma$."
+U013,11,sections/04-rigidity/30-local-rigidity.tex,12,11,123–136,98–111,保留,沿不稳定弧选 y≠0 的点才能除以 yᵐ，到轴上取极限后再作一维解析延拓。,"Setting $y=0$ in $u|_\Sigma-c=y^m B(x,y)$ leaves $B(x,0)$
+undetermined, since $y^m$ already vanishes there. On the
+unstable arc we still have $u=c$, and the transverse crossing
+gives points of this arc with $y\ne0$ arbitrarily close to $q_n$.
+At these points we can divide by $y^m$ to obtain
+\[
+ B(x,y)=\frac{u|_\Sigma(x,y)-c}{y^m}=0.
+\]
+Letting $(x,y)$ tend to $q_n$ along the arc gives $B(x_n,0)=0$
+by continuity. The real analytic function $x\mapsto B(x,0)$
+thus has distinct zeros accumulating at zero. By the identity
+theorem in one variable it vanishes identically near zero,
+contrary to the choice of $m$. Hence $u|_\Sigma=c$ near $p$,
+and flow invariance gives $u=c$ on a neighborhood of $\Gamma$.","Setting $y=0$ in $u|_\Sigma-c=y^m B(x,y)$ leaves $B(x,0)$
+undetermined, since $y^m$ already vanishes there. On the
+unstable arc we still have $u=c$, and the transverse crossing
+gives points of this arc with $y\ne0$ arbitrarily close to $q_n$.
+At these points we can divide by $y^m$ to obtain
+\[
+ B(x,y)=\frac{u|_\Sigma(x,y)-c}{y^m}=0.
+\]
+Letting $(x,y)$ tend to $q_n$ along the arc gives $B(x_n,0)=0$
+by continuity. The real analytic function $x\mapsto B(x,0)$
+thus has distinct zeros accumulating at zero. By the identity
+theorem in one variable it vanishes identically near zero,
+contrary to the choice of $m$. Hence $u|_\Sigma=c$ near $p$,
+and flow invariance gives $u=c$ on a neighborhood of $\Gamma$."
+U013,12,sections/04-rigidity/30-local-rigidity.tex,13,12,138–148,113–125,重写,K 外没有可用的解析性，转回分布及纤维旋转测试。反向旋转和负测试模产生 eᶦᵏᵗ。,"To propagate constancy globally, we show that the nonempty
+flow-invariant open set $W=S^gM\setminus\supp(u-c)$ is also
+invariant under fiber rotations. For $\psi\in C_c^\infty(W)$,
+\[
+ f(t)=\langle u-c,\psi\circ\exp(-tV)\rangle
+     =\sum_{k\ge0}a_k e^{ikt},\qquad a_k=\langle u-c,\psi_{-k}\rangle.
+\]
+Indeed, $u-c$ has no negative modes, and rapid decay of the modes
+of $\psi$ gives absolute convergence (Lemma~\ref{lem:fourier}\ref{item:fourier-decay}).
+For small $|t|$ the rotated support stays in $W$, so $f$ vanishes
+on an open arc.","Outside $\mathcal K_g$ we have no analyticity to appeal to.
+Instead we use the absence of negative modes to show that the
+nonempty flow-invariant open set
+$W=S^gM\setminus\supp(u-c)$ is invariant under fiber rotations.
+For $\psi\in C_c^\infty(W)$, set
+\[
+ f(t)=\langle u-c,\psi\circ\exp(-tV)\rangle
+     =\sum_{k\ge0}a_k e^{ikt},\qquad a_k=\langle u-c,\psi_{-k}\rangle.
+\]
+Indeed, $u-c$ has no negative modes, and rapid decay of the modes
+of $\psi$ gives absolute convergence (Lemma~\ref{lem:fourier}\ref{item:fourier-decay}).
+For small $|t|$ the rotated support stays in $W$, so $f$ vanishes
+on an open arc."
+U013,13,sections/04-rigidity/30-local-rigidity.tex,14,13,150–156,127–133,衔接,有限个平移的乘积只有一项能给最低频率，无需另引边值理论。,"Choose $N$ translates $f(t+t_j)$ whose zero sets cover the circle.
+Their product vanishes identically. Yet if $a_n$ were the first
+nonzero coefficient of $f$, the coefficient of $e^{iNnt}$ in
+the product would be $a_n^N e^{in(t_1+\cdots+t_N)}\ne0$, since
+only the lowest mode of each factor can contribute. Thus $f\equiv0$.
+The rotated tests exhaust $C_c^\infty(\exp(tV)W)$, so
+$\exp(tV)W\subseteq W$ for every $t$.","Here the one-sided expansion is decisive. Choose $N$ translates $f(t+t_j)$ whose zero sets cover the circle.
+Their product vanishes identically. Yet if $a_n$ were the first
+nonzero coefficient of $f$, the coefficient of $e^{iNnt}$ in
+the product would be $a_n^N e^{in(t_1+\cdots+t_N)}\ne0$, since
+only the lowest mode of each factor can contribute. Thus $f\equiv0$.
+The rotated tests exhaust $C_c^\infty(\exp(tV)W)$, so
+$\exp(tV)W\subseteq W$ for every $t$."
+U013,14,sections/04-rigidity/30-local-rigidity.tex,15,14,158–163,135–140,压缩,旋转、流、旋转给可达性，接回零模和测度。,"Since $M$ is closed and connected, any two base points are joined
+by a geodesic. A rotation, a flow map and another rotation thus
+carry any unit vector to any other. Hence $W=S^gM$ and $u=c$
+as distributions. As observed above, $u_0=0$ now forces $c=0$,
+and $\mu=\LiouvilleProb{g}$.
+\end{proof}","Since $M$ is closed and connected, any two base points are joined
+by a geodesic. A rotation, a flow map and another rotation thus
+carry any unit vector to any other. Hence $W=S^gM$ and $u=c$
+as distributions. Since $u_0=0$, we have $c=0$ and
+$\mu=\LiouvilleProb{g}$.
+\end{proof}"
+U013,15,sections/04-rigidity/30-local-rigidity.tex,-,15,,142–147,衔接,回收定向、解析、Γ 所在集合及横截同宿条件，转向任意非空开集中的构造。,,"Thus on a closed connected oriented surface it suffices to find
+a real-analytic metric $g$ with a hyperbolic periodic orbit in
+$\mathcal K_g$ admitting a transverse homoclinic intersection.
+We next seek this configuration in an arbitrary nonempty open
+subset of $\mathcal C$, passing to the orientation cover when
+necessary."

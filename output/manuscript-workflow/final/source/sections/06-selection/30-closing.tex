@@ -1,0 +1,66 @@
+\subsection{Proofs of Theorems~\ref{thm:main} and~\ref{cor:closing-lemma}}
+\label{sec:reduction-main}\label{sec:reduction-closing}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+On $\mathcal C$ intersect the residual set of Theorem~\ref{thm:rigidity}
+with the one given by the equidistribution result recalled in
+Remark~\ref{rem:equidistribution}. For each $g$ in the intersection
+we can choose a sequence equidistributed on $M$, and for any such
+sequence Theorem~\ref{thm:rigidity} gives
+$\mu_N\rightharpoonup\LiouvilleProb{g}$.
+
+On the residual subset of $\mathcal O$ in
+Theorem~\ref{thm:individual} the individual orbital probabilities
+already converge to $\LiouvilleProb{g}$. The lengths are bounded
+below by the injectivity radius of the fixed metric. Hence their
+sum diverges and every fixed initial segment has vanishing weight
+in \eqref{eq:averages}. For any continuous test the remaining
+integrals are uniformly close to the Liouville integral once the
+initial segment is sufficiently long.
+
+By Lemma~\ref{lem:conjugate-open}, $\mathcal C\cup\mathcal O$
+is open and dense. A relatively meagre subset of either open
+set is meagre in $\Met^\infty(M)$.
+Thus the two residual sets together form a residual subset of
+$\Met^\infty(M)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{cor:closing-lemma}]
+Given $g$ and $z=(x,v)\in S^gM$, take $h_j\to g$ smoothly from
+the residual set in Theorem~\ref{thm:main}. For each $j$, every
+nonempty open subset of $S^{h_j}M$ has positive Liouville measure
+and hence positive mass for some average in \eqref{eqn:equidistribution}.
+Both orientations of a closed geodesic give periodic vectors, so
+these vectors are dense. Using radial identification, choose
+$z_j=(x_j,v_j)\in S^{h_j}M$ of period $T_j>0$ with $z_j\to z$ in $TM$.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/06-selection/30-closing/10-closing}
+\caption{Closing a prescribed tangent vector.
+(a) $F_j$ sends $x$ to $x_j$ and $D_xF_j$ sends $v$ to $v_j$.
+(b) The isometry $F_j$ transfers the period $T_j$ of $z_j$
+to $z$ for the pullback metric.}
+\label{fig:closing}
+\end{figure}
+
+To prescribe the initial vector we use a diffeomorphism close
+to the identity, as in the argument preceding Corollary~4 of
+\cite[p.~363]{Rifford}. Work in a chart about $x$, writing
+$v,v_j$ in its coordinate frame. Choose a compactly supported
+cutoff $\chi$ in the chart, equal to one near $x$, and a linear
+functional $\beta$ with $\beta(v)=1$. Set
+\[
+ F_j(y)=y+\chi(y)\bigl(x_j-x+\beta(y-x)(v_j-v)\bigr)
+\]
+and extend by the identity. Then $F_j(x)=x_j$ and
+$D_xF_j(v)=v+\beta(v)(v_j-v)=v_j$ (Figure~\ref{fig:closing}(a)).
+Since $F_j$ tends smoothly to the identity, it is a diffeomorphism
+for large $j$.
+
+Set $g_j=F_j^*h_j$. Then $g_j\to g$ smoothly and
+$F_j:(M,g_j)\to(M,h_j)$ is an isometry. Thus $z$ is a $g_j$-unit
+vector and $TF_j$ conjugates the flows with the same time
+parameter (Figure~\ref{fig:closing}(b)). Since $TF_j(z)=z_j$,
+we have $\geoflow{g_j}{T_j}z=z$.
+\end{proof}

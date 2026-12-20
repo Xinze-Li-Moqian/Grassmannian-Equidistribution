@@ -1,0 +1,44 @@
+﻿page,units,assets,review,rendered,remote_match,stock_match
+1,U001,,题名、署名、摘要和八条目录链接，式 (1.1) 归一化,c130e09e0f9a300d8494787ea2c85e761a4fbed876774fa1d0d5cf8bbb52eb3d,True,True
+2,U001,A001,图 1 的角分布，两种方向的 Dirac 原子与定理 1.1、1.2,d0a7bac998b15a23cf7a4e0598b172bb73801477b762e7ad7529fc899c1dad12,True,True
+3,U001 U002,,定理 1.3、1.4 的量词，相关工作与绿色来源说明,11267275d6710bf42d749379c851eba209358cff0d54915864dca1f0b3088c53,True,True
+4,U002 U003,,长度与面积变分，向量场 Y_t 的拉回,e94121c745eb4ba442f5378b2642ec0bdbac3322d6862eec802a586e67678e6c,True,True
+5,U003 U004,,证明路线结束，绿色范围，反演与负时间,d3bc7b502293423bacb0aa5ff7f24073eef5a3bc5ccb88df8cb42d107e679e40,True,True
+6,U004,A002,图 2 的方向，点微分与对偶，前推定义与积分关系,a05810bd07655d1ee4f1b2268b34637bfae23fee539bd5e63fb537ecf7b190f2,True,True
+7,U004,A003,图 3、定义 2.2 和 2.4，投影公式与两项不变性,6fa8441a19a07368c4b917570f63cd1b20c0dee2cd74cc30dedc7b572567bb2e,True,True
+8,U004 U005,A004,图 4 中的两个逆径向前推，弱极限，命题 3.1,2818a5307112f6f763147e643c41f847dde65355a8b20f1d468f16c44628f2a5,True,True
+9,U005 U006,,推论 3.2 的实际目标，式 (3.3) 与证明同页,a0f029cf141115f241679a87149e1317bc09e16d51ff7a715cba169efd252d7c,True,True
+10,U006 U007,A005,图 5 的对偶空间，向量和余向量的两个基点,8403fa29d83c543211289e7dc0b4c566ab61495d39cc359fca41ace33412bae4,True,True
+11,U007 U008,A006,图 6 的逆微分、配对方图，覆盖提升的 1/2,d4382c77646dcfd2f060c3ce9f545e172ae9b6b3d24fc755f81469d91385acc6,True,True
+12,U008,A007 A008,覆盖方图与 Fourier 对偶图，角平移的前推,6943220205fb8b5ffd1dee22401348b3f60e382d5fd54d230ab046b2279f7383,True,True
+13,U008,,分布的双线性配对、负指标与 Fourier 证明,a20b49db6186e6bc476eaf729341deae13644e6b2ececea1563c8ad752e41894,True,True
+14,U008 U009,A009,图 7 的两个输入模，正频构造，支撑证明开头,506d1cdc56a2a0a4c085b8959700ea49f60e72f2d3a8a83417d4086145cf2221,True,True
+15,U009,A010,图 8 的测试运输、角移与支撑空隙,03467657e5719d6235b1f8a034f2fbd5c2d899f26fd07e5eafe05965aaede75a,True,True
+16,U009 U010 U011,,支撑证明的投影，反演假设和实余向量,0d265ba4fa1a20d72ff9d3560818b77eba8dcda9446fdfe7b1cb68588a5f4320,True,True
+17,U011 U012,,相位符号和横坐标的微分，双曲小节引导,2cb79891dce4c5cb75bc6141d71e4b66ace9ec59e39c1d634e5f238494b78f02,True,True
+18,U012,A025 A026,接触形式、变时项、行列式、乘子与图 9 同页。环面及旋转角的注释清楚，v 与 Av 两组标记有别。,44e997f846bf86c80bbe20927479b2420a23d1c12abea66d2a237e3904755fc6,True,True
+19,U012,A011,定义 4.2、图 10 的截面与弱流形、引理 4.3 陈述。图引先后正确。,68d2042803c126b974bf4f1abd101dc1d8aed2ed6bdb5f0d4b612953faa93fae,True,True
+20,U012 U013,,引理 4.3 证明起始段与正则性同页，局部曲线、由截面返回到流及命题 4.4 起始段完整。,b12f7f7fa9d81f0b08657bf9c05e0d47a679c1d08add48c8935b337828e206df,True,True
+21,U013,A012,图 11 的横截同宿回返和解析因子。原三维图、坐标及 λ_s>0 的示意限制均保留。,9a397fc5076acd26f84133ee6eb256347775d1fed9d77c5b350ec471bb6b9e33,True,True
+22,U013 U014,,交点聚集与解析常值的传播，命题 4.4 收束。第 4.4 节标题后有导言。,56abb5d39409b949718a4f7cd960e14ef2563ce2c2933d0e5bcbd2ae1e1c9ee0,True,True
+23,U014,A027,定义 4.5、引导句、图 12 与英文图注同页。两行轨道标记、六个面板、两处 q 与切线可辨，(e) 回引命题 4.4。,5feb8b0c952f7d98b2723269fd6d67ce2a53c5dd35e18d2f4eaeb6e75eaf77e5,True,True
+24,U014,A013,定理 4.6 收束与 §4.4.2。式 (4.1)、(4.2) 及图 13 保持顺序，旋转、扭转、重标度列对齐。,c70dba83861f7b4e484c2b3dd6d3a3247dec8b871c843f44f0ab10666241ef71,True,True
+25,U014,,引理 4.7 与 (4.3) 的迭代误差、角条件和图像函数，页末给出延拓的一形式。,d5e04bdcb797023fec7fe12f779ca5ddf11ad0713417abd7f13d614683188220,True,True
+26,U014 U015,A014,正合性推导与图 14 的有向面积。正负穿越的符号、证明结束和 §4.5 导言完整。,b1c7d9aab24b8fa1a67902a66416613c83dc3db0a0b87f287809d1f3da114daa,True,True
+27,U015,,§4.5.1 给出交点存在性的出处，覆盖引理 4.8 区分周期。引理 4.9 的证明在完整句后换页。,7ec9181bf0f8e95943c13c449e23de9fd4b799806d281f6b00801b6c26712e52,True,True
+28,U015,A015,图 15 的正反时间箭头、横截盘与延拓，图下继续引理 4.9 的证明。解析逼近的嵌入及微分清晰。,d2245531a19d2156dc1bf646f83ed1b2f76cba50924865036c363d6ca713f545,True,True
+29,U015,A016,实解析逼近收尾。命题 4.11 的变时线性化、稠密性图式与剩余集论证衔接。,805a1b2315fa7031856b338bca2158b63122da660e8cb0ea186193bdea3ec27d,True,True
+30,U015 U016 U017,,第 4 节证明收束。第 5 节、引理 5.1 与定义 5.2 的 current 约定。,6f9fdcd2414c4a6f059fc7d517f5f154363414d99e34f8a0717d812cd5653a1e,True,True
+31,U017 U018,A017,定义 5.2 续，图 16 中的三类理想端点。投影曲线和覆盖对合，§5.2 起始段。,c3d6dd760130ddd7a378ca1e52a60599024fdfe9f72bccdfc163b105302b4b20,True,True
+32,U018,,Liouville 测度的底面投影、纵向积分与度量界。平行交叉和度量方向一致。,227d5940de96c55494eeb4c377ae55def62ce3bf6f4a35cb41208dcba9631b5c,True,True
+33,U018 U019,,式 (5.1) 至 (5.5) 的归一化、长度和交数，命题 5.4 及其符号同页。,086609e2417c6082c7245cce318c76ce5fead17119d89ae88e40aafb8daeda23,True,True
+34,U019,A019,图 17 的两条短线、时间区间及重标度平面。式 (5.6) 的变量和系数完整。,8d95544a393006b0d0411a92168e5686b5e848fb4126a25dff72f44e619f8d8f,True,True
+35,U019,,缩放后的弱极限、积分与式 (5.7)，角模态的相消和第 5 节结尾。,d45b50498646e25b2f24ed0d933bb73e3159f4408eb50e0514d04ae33dc88279,True,True
+36,U020 U021,A020,第 6 节和 §6.1。图 18 中两个极小代表元及局部共形扰动，图注与证明相连。,c6760ad8edf560bc6a35eb8313e6c03fcf0b1bc932ff08bfa99f98defc08d922,True,True
+37,U021 U022,,覆盖变换、式 (6.1)、选择命题与统一测试函数。页末不再有被插图隔开的句子。,7765a5f862adcca0e23d94ba568f9ab78bfe77091981ea79b7257b63158a3fe9,True,True
+38,U022,A021,图 19 显示单一参数选取，式 (6.2)、径向弱极限和 Baire 论证衔接。,ad6bff63c1ae1063275cb75b275e85d8796b1ab559f8a509bcab86cf2fcf1f69,True,True
+39,U022 U023,A022,定理 1.1、1.2 证明与图 20。切丛映射和拉回度量的方向正确，共轭保持时间。,b40fd66e6d1f7b10548f55c1011d865fe36f535f55d83d21b25d07b3cf0885b1,True,True
+40,U024 U025,,第 7 节首和推论 7.1，反演对称性与 §7.2 商映射的定义。,98551dece7168a9ea9d22f035f6586d50c4f91d2b57ff23579327b433526d8c9,True,True
+41,U025,A023,图 21 与商流。本页保留并列引用 [15]、[29]，既有版本疑点详见 ISSUES.md。时间拼接未改。,a5d4ed1b321c2219f7025920d6f8b468bd48f3d8bfe20fb34bf96446fe236df7,True,True
+42,U025,,提升的弱极限及非定向情形收束。书目 [1] 至 [17]，行内链接无截断。,dd7f9934302d314c7aca0432a016c53629852d9189e3aee11e4096f3125d3bbe,True,True
+43,,,书目 [18] 至 [40]，文献序号、DOI 和 arXiv 链接区域完整。,6b456e3cd613d9baff33f3ad561c88e6002042dd61dde62d8dbd94f05d3dfc9d,True,True

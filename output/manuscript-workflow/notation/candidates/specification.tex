@@ -1,0 +1,47 @@
+\begingroup
+\definecolor{B}{HTML}{265A86}
+\definecolor{R}{HTML}{A43932}
+\definecolor{G}{HTML}{246B63}
+\definecolor{Sky}{HTML}{86C2EA}
+\definecolor{Rose}{HTML}{EF8975}
+\definecolor{Mint}{HTML}{8BBEAE}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line cap=round,
+ line join=round,inner sep=1bp,
+ dot/.style={fill=black,draw=white,line width=.42bp,circle,minimum size=3.6bp,inner sep=0pt},
+ halo/.style={fill=white,fill opacity=.88,text opacity=1,inner sep=.6bp},
+ gridline/.style={line width=.27bp,opacity=.5},
+ edge/.style={line width=.6bp},
+ thinarr/.style={line width=.58bp,-latex},
+ arr/.style={line width=1.03bp,-latex},
+ orbit/.style={line width=1.15bp},
+ lab/.style={anchor=base}]
+\path[use as bounding box] (0,-5) rectangle (445,117);
+
+% A timing schematic with k=3. The final gap here is illustrative only.
+\foreach \x/\k/\col/\aa/\bb in {9/0/B/28/-24,151/1/R/-35/32,289/2/G/26/-6}{
+ \begin{scope}[shift={(\x,78)}]
+ \draw[\col,opacity=.14,line width=12bp] (0,0) .. controls (33,\aa) and (72,\bb) .. (109,0);
+ \draw[\col,orbit,-latex] (0,0) .. controls (33,\aa) and (72,\bb) .. (109,0);
+ \draw[orbit,-latex] (0,-3.6) .. controls (33,{\aa-3.6}) and (72,{\bb-3.6}) .. (109,-3.6);
+ \node[\col] at (54.5,28) {$\psi_{[0,L]}(y_\k)$};
+ \draw[\col,edge,densely dotted] (0,-9)--(0,-41);
+ \draw[\col,edge,densely dotted] (109,-9)--(109,-41);
+ \draw[\col,line width=2bp] (0,-41)--(109,-41) node[midway,above=3bp] {$L$};
+ \node[dot] at (0,-41) {};
+ \node[dot] at (109,-41) {};
+ \end{scope}}
+ \foreach \a/\b in {118/151,260/289,398/433}{
+ \draw[edge] (\a,37)--(\b,37);
+ \draw[orbit,densely dashed] (\a,74.4) .. controls (\a+10,89) and (\b-10,67) .. (\b,74.4);}
+ \draw[thinarr,densely dashed] (433,74.4) .. controls (453,68) and (442,10) .. (397,10)
+   --(37,10) .. controls (2,10) and (-6,52) .. (9,74.4);
+ \node[below right] at (14,34) {$0$};
+ \node[below left] at (427,34) {$P$};
+ \node[dot] at (433,37) {};
+ \node at (134,26) {$T\pm\delta$};
+ \node at (274,26) {$T\pm\delta$};
+ \node[fill=white,inner sep=4bp] at (224,10) {one periodic orbit in $Y$};
+
+\end{tikzpicture}%
+\endgroup
+

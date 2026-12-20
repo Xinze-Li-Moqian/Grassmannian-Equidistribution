@@ -1,0 +1,93 @@
+\subsection{Marked lengths and currents}\label{sec:current}
+For a nontrivial free homotopy class $c$, taken up to inversion,
+write $\Len{g}(c)$ for its minimum length, counting multiplicity.
+
+\begin{lemma}\label{lem:minimizing}
+If $g$ has no conjugate points, every nontrivial class contains a
+closed geodesic, and every closed geodesic minimizes length in its class.
+\end{lemma}
+\begin{proof}
+Parametrize a minimizing sequence at constant speed on $[0,1]$.
+The speeds are bounded, so a subsequence converges uniformly.
+Short joining segments keep the limit in the same class, and
+lower semicontinuity of length shows that it minimizes. By local
+shortening, its arclength parametrization is geodesic.
+
+To prove the second assertion, pass to the universal cover $\widetilde M$.
+In the absence of conjugate points each exponential map is a
+local diffeomorphism.
+By the Gauss lemma, the length of a path in the pullback metric
+bounds the change in its radial coordinate. Thus the pullback
+metric on the tangent plane is complete, so the exponential map
+is a covering and hence a diffeomorphism. Every lifted segment
+therefore minimizes uniquely.
+
+If a lift of a closed geodesic of length $T$ joins $x$ to $\delta x$
+for a deck transformation $\delta$, its iterates give
+$d_g(x,\delta^n x)=nT$. In particular $\delta$ is nontrivial.
+Orient a competitor of length $L$ and choose a lift joining $y$
+to $\delta y$. By the triangle inequality applied to $x,y,\delta^n y,
+\delta^n x$,
+\[
+    nT\leq 2d_g(x,y)+nL .
+\]
+Letting $n\to\infty$ gives $T\leq L$.
+\end{proof}
+
+For the rest of this section suppose $\chi(M)<0$. To compare
+geodesics for different metrics we fix an auxiliary hyperbolic
+metric on $M$. In the standard polygon presentation all vertices
+are identified. Taking a regular hyperbolic polygon with the
+prescribed number $n>4$ of sides and angle $2\pi/n$, we obtain
+a smooth metric even at the common vertex by the usual isometric
+side pairings.
+
+An unoriented hyperbolic line in $\widetilde M$ is determined by
+an unordered pair of distinct points on the ideal boundary circle.
+A \emph{geodesic current} is a deck-invariant Radon measure on this
+space of pairs. We test convergence against continuous compactly
+supported functions. We also write $c$ for the current counting the
+distinct lifts of the underlying primitive hyperbolic geodesic,
+each with its traversal multiplicity. This description agrees
+with Bonahon's in terms of transverse measures
+\cite[Section~4.1]{Bonahon}. A small lifted transversal identifies
+with an open set of endpoint pairs, and changes of lift act by
+deck transformations. These charts identify the two weak topologies.
+
+Two pairs are \emph{linked} if their endpoints alternate on the
+ideal circle (Figure~\ref{fig:endpoints}(b,c)). The
+intersection $i(\alpha,\beta)$ is the $\alpha\otimes\beta$ mass of a
+Borel fundamental domain for the diagonal deck action on ordered
+pairs of linked unoriented lines. We can choose representatives
+by the crossing point of the hyperbolic lines. Since the pairs are
+ordered, each transverse self-crossing counts twice. By Bonahon
+\cite[Propositions~4.4 and~4.5]{Bonahon}, positive multiples of
+single closed-curve currents are dense, and $i$ is continuous,
+symmetric and bilinear.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/05-currents/10-currents/10-endpoints}
+\caption{Ideal endpoints in the Poincar\'e disk.
+(a) A lifted $g$-geodesic for $g\in\mathcal N$ and its auxiliary
+hyperbolic line share both endpoints.
+(b,c) The hyperbolic lines with endpoints $\{a,b\}$ and $\{c,d\}$
+cross exactly when the pairs are linked.}
+\label{fig:endpoints}
+\end{figure}
+
+For nonorientable $M$, regard $\alpha$ as a current $J\alpha$
+for the orientation subgroup of index two. A fundamental domain
+doubles, so $i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta)$.
+For density on $M$, let $\widehat c$ be a closed
+curve upstairs and $c$ its parametrized projection. We claim that
+$Jc=\widehat c+\tau_*\widehat c$, where $\tau$ is the covering
+involution. Indeed, the stabilizer of a hyperbolic axis is discrete
+and cyclic, acting by translations since a reflection would fix a
+point. For a two-sided primitive curve the axes split into two
+orbits upstairs. For a one-sided primitive curve the primitive
+period doubles upstairs, and the two equal summands account for
+both traversals downstairs. Further iterates multiply both sides
+equally. Thus if $w_n\widehat c_n\rightharpoonup J\alpha$, averaging
+over $\tau$ gives $(w_n/2)c_n\rightharpoonup\alpha$.
+

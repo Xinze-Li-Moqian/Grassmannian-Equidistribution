@@ -1,0 +1,70 @@
+% A periodic orbit of the flow and an isolated fixed point of the return.
+% Requires TikZ libraries arrows.meta and decorations.markings.
+\begingroup
+\definecolor{IsoGreen}{HTML}{146E69}
+\definecolor{IsoMint}{HTML}{93C7BA}
+\definecolor{IsoRed}{HTML}{AB3928}
+\definecolor{IsoBlue}{HTML}{285D87}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,inner sep=1bp,
+ line cap=round,line join=round,
+ gridline/.style={IsoGreen!31,line width=.26bp},
+ edge/.style={IsoGreen!85,line width=.57bp},
+ orbit/.style={line width=1bp,postaction={decorate},decoration={markings,
+ mark=at position .5 with {\arrow{Stealth[length=5bp,width=4.2bp]}}}},
+ fixed/.style={circle,inner sep=0pt,minimum size=4.5bp,draw=white,fill=black,line width=.55bp},
+ centerpt/.style={fixed,fill=IsoRed,minimum size=5.7bp,line width=.75bp}]
+% View of the orbit through z.
+\def\isoPlane{(-39,-64)--(-39,30)--(39,64)--(39,-30)--cycle}
+\def\isoArc#1#2{plot[variable=\t,domain=#1:#2,samples=65] ({90*cos(\t)},{40+40*sin(\t)})}
+\draw[black!38,densely dashed,thin] (39,64)--(156,68) (39,-30)--(156,-58);
+\draw[orbit] \isoArc{90}{270};
+\shade[top color=IsoMint!12,bottom color=IsoMint!40] \isoPlane;
+\foreach \i in {-4,-3,...,4}{
+  \draw[gridline] ({7.8*\i},{-47+3.4*\i})--({7.8*\i},{47+3.4*\i});
+  \draw[gridline] (-39,{-17+9.4*\i})--(39,{17+9.4*\i});
+}
+\draw[edge] \isoPlane;
+\begin{scope}\clip \isoPlane;
+ \draw[black!58,line width=.82bp,dash pattern=on 2.2bp off 1.7bp] \isoArc{90}{270};
+\end{scope}
+\draw[orbit] \isoArc{-90}{90};
+\foreach \i in {-45,-22.5,22.5,45,67.5,90,112.5,135,157.5,202.5,225}{
+  \node[fixed] at ({90*cos(\i)},{40+40*sin(\i)}) {};
+}
+\node[centerpt] at (0,0) {};
+\node[IsoRed,above] at (0,2.5) {$z$};
+\node at (70,76) {$q$};
+\node at (-69,77) {$\Gamma$};
+\node[IsoGreen] at (-47,-56) {$\Sigma$};
+% Same transverse section in local coordinates.
+\begin{scope}[shift={(219,5)}]
+\shade[top color=IsoMint!12,bottom color=IsoMint!40] (-63,-63) rectangle (63,63);
+\foreach \i in {-4,-3,...,4}{
+  \draw[gridline] ({12.6*\i},-63)--({12.6*\i},63) (-63,{12.6*\i})--(63,{12.6*\i});
+}
+\draw[edge] (-63,-63) rectangle (63,63);
+\draw[IsoGreen!58,line width=.42bp] (-63,0)--(63,0) (0,-63)--(0,63);
+\foreach \s in {-50,-17,0,17,50}{
+ \foreach \u in {-25,-8.5,0,8.5,25}{
+  \pgfmathtruncatemacro{\test}{(abs(\s)*abs(\u)>0)+(abs(\s)==50)+(abs(\u)==25)}
+  \ifnum\test>0
+   \def\ink{IsoGreen}
+   \ifdim\s pt=50pt\ifdim\u pt=25pt\def\ink{IsoBlue}\fi\fi
+   \draw[\ink,line width=.72bp,-{Stealth[length=3.3bp,width=3bp]},shorten >=1.45bp]
+      (\s,\u)--({.5*\s},{2*\u});
+   \draw[\ink,line width=.7bp,fill=white] (\s,\u) circle (1.55bp);
+   \fill[\ink] ({.5*\s},{2*\u}) circle (1.35bp);
+  \fi
+ }}
+\node[centerpt] at (0,0) {};
+\node[IsoRed,above] at (0,2.5) {$z$};
+\node[IsoBlue,right] at (52,25) {$y$};
+\node[IsoBlue,above] at (37,50) {$\Xi(y)$};
+\node[IsoGreen,above right] at (-63,64) {$V\subset\Sigma$};
+\end{scope}
+\node[anchor=base] at (0,-81) {$\Phi_T^g(q)=q\quad(q\in\Gamma)$};
+\node[anchor=base] at (219,-81) {$V\cap\operatorname{Fix}(\Xi)=\{z\}$};
+\node[anchor=base] at (0,-98) {(a) The time-$T$ map};
+\node[anchor=base] at (219,-98) {(b) The Poincar\'e return map};
+\end{tikzpicture}
+\endgroup

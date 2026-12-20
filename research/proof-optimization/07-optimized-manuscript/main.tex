@@ -1,0 +1,102 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% Supply Unicode mappings for large mathematical symbols when available.
+\ifdefined\pdfglyphtounicode
+  \InputIfFileExists{glyphtounicode-cmr.tex}{}{}
+\fi
+
+\usepackage[letterpaper,hmargin=1.13in,vmargin=1in,headheight=14pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{enumitem,mathrsfs}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{calc,decorations.markings}
+\usetikzlibrary{arrows.meta}
+\usepackage[colorlinks,bookmarksnumbered]{hyperref}
+
+\definecolor{ReferenceBlue}{HTML}{0060FF}
+\hypersetup{
+  allcolors=black,
+  citecolor=ReferenceBlue,
+  linkcolor=ReferenceBlue,
+  pdfauthor={Xinze Li and Yangyang Li},
+  pdftitle={A C\unichar{8734}-closing lemma and equidistribution of closed geodesics on surfaces}
+}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{notation}[theorem]{Notation}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{1}
+\hypersetup{bookmarksdepth=3}
+\makeatletter
+\def\subsection{\@startsection{subsection}{2}%
+  \z@{.5\linespacing\@plus.2\linespacing}{.15\linespacing}%
+  {\normalfont\bfseries}}
+\def\subsubsection{\@startsection{subsubsection}{3}%
+  \z@{.48\linespacing\@plus.15\linespacing}{.12\linespacing}%
+  {\normalfont\itshape}}
+\makeatother
+
+\input{macros}
+
+\title[Closing lemma and equidistribution of closed geodesics]{A $C^\infty$-closing lemma and equidistribution of closed geodesics on surfaces}
+\author{Xinze Li and Yangyang Li}
+
+\begin{document}
+
+
+\begin{abstract}
+On a closed surface, in every prescribed conformal class, a generic
+smooth metric admits a sequence of oriented closed geodesics whose
+arclength measures, summed and divided by the total length, converge
+to Liouville probability on the unit tangent bundle. The same
+statement holds generically in the space of all metrics. We derive a
+smooth closing lemma and distinguish several ways of prescribing the
+initial vector.
+
+In the presence of conjugate points we prove a fixed-metric
+criterion for an even invariant distribution to be determined by
+its projection. The proof combines the Jacobi equation with one-sided
+Fourier series. In the absence of conjugate points we compare the
+actual crossing rate of two geodesics with the intersection of their
+endpoint currents. For every metric in the interior of this second
+region relative to its conformal class, individual oriented periodic
+probabilities approximate Liouville probability. Generically there
+they approximate every even invariant probability. In both cases
+the periods can be chosen to be $j+o(1)$.
+\end{abstract}
+
+\maketitle
+
+\begingroup
+\hypersetup{linkcolor=black}
+\small
+\tableofcontents
+\unskip
+\endgroup
+
+\input{sections/01-introduction}
+\input{sections/02-selection}
+\input{sections/03-rigidity}
+\input{sections/04-intersections}
+\input{sections/05-currents}
+\input{sections/05-periods}
+\input{sections/06-approximation}
+\input{sections/07-closing}
+
+\input{references}
+\end{document}
+

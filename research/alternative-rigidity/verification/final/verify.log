@@ -1,0 +1,43 @@
+'Grassmannian.Surfaces.replayEq11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.replayEq12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.replayEq13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.replayEq14' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+@Grassmannian.theorem11 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Grassmannian.Target11 B M
+@Grassmannian.corollary12 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : ConnectedSpace M], Grassmannian.Target12 B M
+@Grassmannian.theorem13 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Grassmannian.Target13 B M
+@Grassmannian.theorem14 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Grassmannian.Target14 B M
+'Grassmannian.theorem11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.corollary12' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.theorem13' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.theorem14' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.conjugate_fraction' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Dynamics.symplecticReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.indexCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Fundamental.three_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.smooth_dualMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.hasSum_dualMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.hasDerivAt_markedLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+132647 declarations, including upstream constants
+
+690 files, 123083 lines
+Grassmannian.theorem11 5657 declarations, 9 inputs
+Grassmannian.corollary12 5680 declarations, 9 inputs
+Grassmannian.theorem13 2734 declarations, 8 inputs
+Grassmannian.theorem14 3558 declarations, 1 inputs
+union 5680 declarations, 9 inputs

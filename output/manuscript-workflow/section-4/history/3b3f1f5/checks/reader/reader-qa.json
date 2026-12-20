@@ -1,0 +1,92 @@
+{
+  "groups": {
+    "n": 87,
+    "sections": 6,
+    "fragments": 191,
+    "sourceViews": 87
+  },
+  "figures": 7,
+  "downloads": 7,
+  "screenMetrics": [
+    [
+      "start",
+      1420,
+      1420,
+      []
+    ],
+    [
+      "local",
+      1420,
+      1420,
+      []
+    ],
+    [
+      "classification",
+      1420,
+      1420,
+      []
+    ],
+    [
+      "moved",
+      1420,
+      1420,
+      []
+    ],
+    [
+      "source",
+      1420,
+      1420,
+      []
+    ],
+    [
+      "plate",
+      1420,
+      1420,
+      []
+    ],
+    [
+      "tests",
+      1420,
+      1420,
+      []
+    ],
+    [
+      "phone",
+      393,
+      393,
+      []
+    ],
+    [
+      "phone-persistence",
+      393,
+      393,
+      []
+    ],
+    [
+      "phone-moved",
+      393,
+      393,
+      []
+    ],
+    [
+      "narrow",
+      344,
+      344,
+      []
+    ],
+    [
+      "narrow-results",
+      344,
+      344,
+      []
+    ],
+    [
+      "narrow-exactness",
+      344,
+      344,
+      []
+    ]
+  ],
+  "externalRequests": [],
+  "pageErrors": []
+}

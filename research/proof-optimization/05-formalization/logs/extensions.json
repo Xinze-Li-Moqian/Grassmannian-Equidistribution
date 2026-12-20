@@ -1,0 +1,732 @@
+{
+  "Optimization.AllPowers": {
+    "file": "proofs/Optimization/AllPowers.lean",
+    "imports": [
+      "Optimization.DenseMarks",
+      "Optimization.Frozen"
+    ],
+    "key": "1f245e3fce11a46709909593a577f9f76297ec249910b959ae7ad87e91e51f6b",
+    "lines": 79,
+    "sha256": "1a9d8ce183502dbee331bbd3ad6eba07831fa1d76d6393115614f62495f3366b"
+  },
+  "Optimization.Angular": {
+    "file": "proofs/Optimization/Angular.lean",
+    "imports": [],
+    "key": "a80825419da2e0e4526c01ab4d71a5cb1f763058509e96cf7ea840b9a24184ad",
+    "lines": 101,
+    "sha256": "453d3e3650a24e4e6dd0a2a68d55a1e1568e13e727492b172b3f4b4312c8b5fc"
+  },
+  "Optimization.ArcRate": {
+    "file": "proofs/Optimization/ArcRate.lean",
+    "imports": [],
+    "key": "96fa4eb7fb1957cfb4b7d64730bf034bff503c2c044e3766bb05b561a345a676",
+    "lines": 93,
+    "sha256": "27f378c4e208a0005cb1337f6072e0fdb903b5a21738dad1be85b75e56e37b1d"
+  },
+  "Optimization.Assembly": {
+    "file": "proofs/Optimization/Assembly.lean",
+    "imports": [
+      "Optimization.Conjugate",
+      "Optimization.Nonconjugate",
+      "Optimization.Slice"
+    ],
+    "key": "08b05d7ef86464cd2892d1709f2f563f877dfd325a7c1315dfcb2b284abe1f40",
+    "lines": 106,
+    "sha256": "7a5a6b4139b51d5e89c2f07ba9eab4869b32e753ef4a571bd8d7bce4444aae86"
+  },
+  "Optimization.AwayAssembly": {
+    "file": "proofs/Optimization/AwayAssembly.lean",
+    "imports": [
+      "Optimization.AwayVariational",
+      "Optimization.OrientedPrefix"
+    ],
+    "key": "849367139182c707b11be89e57a407c677e0a2a8b3ade8e58b2d929efbc32592",
+    "lines": 87,
+    "sha256": "33290c445e4a43f64a884cb4dd92496c2ffc4a54eb0310f933f16d9a961fc77e"
+  },
+  "Optimization.AwaySelection": {
+    "file": "proofs/Optimization/AwaySelection.lean",
+    "imports": [
+      "Optimization.NullHits",
+      "Optimization.Selection"
+    ],
+    "key": "41613b2dfb6455a889b8d9b3dae218e5c06420ee1806975a54fe8ba0bdf16c97",
+    "lines": 143,
+    "sha256": "3f07011397537a5377d1af178c2ea2bcd1771574beef964c270d6bbf96cbe3b5"
+  },
+  "Optimization.AwayVariational": {
+    "file": "proofs/Optimization/AwayVariational.lean",
+    "imports": [
+      "Optimization.AwaySelection",
+      "Optimization.Conjugate",
+      "Optimization.RegularOff"
+    ],
+    "key": "a05cc041cc285bf4e2f79137b5e3e8cb658ce58ab66402840517af9e2e1fb2d2",
+    "lines": 275,
+    "sha256": "784b329074cd39ebe1d06a0cc2b9624a57f0ef87b6b7eb2973f61458973f8772"
+  },
+  "Optimization.Clock": {
+    "file": "proofs/Optimization/Clock.lean",
+    "imports": [
+      "Optimization.Menu"
+    ],
+    "key": "67ca6d0e07e04e38114c301a8a4bd63efd442b74907c5507b16ba5c9ff638b94",
+    "lines": 93,
+    "sha256": "735e5adf7ba7efa9febf32d18c64af18e9c2de86171db82fa1b92540736c0218"
+  },
+  "Optimization.CommonPowers": {
+    "file": "proofs/Optimization/CommonPowers.lean",
+    "imports": [
+      "Optimization.Frozen",
+      "Optimization.Tail"
+    ],
+    "key": "31a77a631ec1e78859d7cc0a8ca772a98994f57812e3407639db6a17741b181e",
+    "lines": 96,
+    "sha256": "640973d64d5401c4d20b983583c9e511074e2962813540b4bf7f12b7b2db9bf5"
+  },
+  "Optimization.Comparison": {
+    "file": "proofs/Optimization/Comparison.lean",
+    "imports": [],
+    "key": "3c0ce49041fb934816375e84799a85d88fa81c5fc948ae4199c2b223459f7812",
+    "lines": 115,
+    "sha256": "f43881cecfe064500b9b3c0793b9bbe357369db40f6570128967d448b7a06cb4"
+  },
+  "Optimization.Cone": {
+    "file": "proofs/Optimization/Cone.lean",
+    "imports": [
+      "Optimization.Wronskian"
+    ],
+    "key": "1c233c473de5764dc4380642c2419ca6cd32c07b8ef5e697a09001f3eaf410a3",
+    "lines": 151,
+    "sha256": "f7990556f86d47cad781aa754d38bc24877b635f2502429b1db400a68b9c65d5"
+  },
+  "Optimization.Conjugate": {
+    "file": "proofs/Optimization/Conjugate.lean",
+    "imports": [
+      "Optimization.Greedy",
+      "Optimization.Relative"
+    ],
+    "key": "5bbec39dcddc373c18bfcbe65443159165ff4c7fc4954aac8fe18f30eb5fa3de",
+    "lines": 103,
+    "sha256": "03c79f09b7e7fe43cccfb327beca6aa6adb7faaa88b517e12d4fa2ba7376ecc8"
+  },
+  "Optimization.Core": {
+    "file": "proofs/Optimization/Core.lean",
+    "imports": [
+      "Optimization.Relative"
+    ],
+    "key": "62e2cd200583da640d081650898d083572038a8c86b57c96ab36ecdc9247ea07",
+    "lines": 64,
+    "sha256": "3b63cf976028b6d7ae98c660d32164130f8d13deca114a07afc848e0fa08acf8"
+  },
+  "Optimization.Count": {
+    "file": "proofs/Optimization/Count.lean",
+    "imports": [
+      "Optimization.ArcRate",
+      "Optimization.SymRate"
+    ],
+    "key": "e544420d29a5828af60458774fe838232dcfb2b5a6402d13dd6d039d0800db1e",
+    "lines": 130,
+    "sha256": "0c81ce484d9ce22f81b004ebfc2c0ca2c56373db4fb65d428d1b22c0e0bd08a7"
+  },
+  "Optimization.CountableTraces": {
+    "file": "proofs/Optimization/CountableTraces.lean",
+    "imports": [
+      "Optimization.Count",
+      "Optimization.Every",
+      "Optimization.Frozen",
+      "Optimization.Isolate",
+      "Optimization.Window"
+    ],
+    "key": "e2cf51a1b9e3a63f2beadfb3ff2f2f6137262951c59fefdc08a347d2a767d0b6",
+    "lines": 106,
+    "sha256": "062fa2c5bb6b2c5f0e93efa914287d9c789d6fd575babb0d3b6bf34a3026e485"
+  },
+  "Optimization.Cutoff": {
+    "file": "proofs/Optimization/Cutoff.lean",
+    "imports": [
+      "Optimization.Separation"
+    ],
+    "key": "a23d1be1fc7d837b14698a36dc2f75efaafaf7e29f4bb7b418be9756558376d9",
+    "lines": 189,
+    "sha256": "8955546cb9dc6fd4901deec775edbcbb427ec1ebf120aa086b0477b9c2a1fb3a"
+  },
+  "Optimization.DenseMarks": {
+    "file": "proofs/Optimization/DenseMarks.lean",
+    "imports": [
+      "Optimization.CountableTraces",
+      "Optimization.Direct",
+      "Optimization.Frozen",
+      "Optimization.FrozenNearby"
+    ],
+    "key": "79d4618875bae0c3d0c34dbb826ef554594f188834e2e30b1fe4fe5fa6c0ed68",
+    "lines": 89,
+    "sha256": "bb9e343e8bb976ad4e8c729e07753b710cc52d0d27d13768c0ec2121863b8ef1"
+  },
+  "Optimization.Direct": {
+    "file": "proofs/Optimization/Direct.lean",
+    "imports": [
+      "Optimization.Cone",
+      "Optimization.Gap"
+    ],
+    "key": "d14f5c22734ba6c7d49f5457934f5f78b7c5b47bd47524d56978e6f1fd6bd1a7",
+    "lines": 179,
+    "sha256": "7b5fc641002a77974c81696af41bbea278360a28a5e0529f59a93b35412c5a1b"
+  },
+  "Optimization.DistinctEven": {
+    "file": "proofs/Optimization/DistinctEven.lean",
+    "imports": [
+      "Optimization.Oriented"
+    ],
+    "key": "68d685b82eef8f91c84fae0f4da2c1c7b4764cae3380f371bce1c2111f5188d6",
+    "lines": 161,
+    "sha256": "bdc67d8e15bc3b6d9f02f7a546704fe74c68f6927cd9cbe13924a461a007955e"
+  },
+  "Optimization.Dominant": {
+    "file": "proofs/Optimization/Dominant.lean",
+    "imports": [
+      "Optimization.Ratios"
+    ],
+    "key": "dcdac9033bf667cf16bb2394fb1d2a48bf787df0a728cebe19ca42f2c755726e",
+    "lines": 82,
+    "sha256": "5f3d584490d0b45a3c605b8f2fe145371e7d5c76b4354ef1098e2a8b32f2f215"
+  },
+  "Optimization.Endpoint": {
+    "file": "proofs/Optimization/Endpoint.lean",
+    "imports": [
+      "Optimization.Core",
+      "Optimization.DistinctEven",
+      "Optimization.FixedOrientation",
+      "Optimization.Follow"
+    ],
+    "key": "b0aa62202394939d1900956bed4a38451e8b39ec87c3fb4b46b9846ffe605305",
+    "lines": 122,
+    "sha256": "9ed0294b3c3a841446463074767841d0434b1d71c8c2f9c46d77f8b2166d933b"
+  },
+  "Optimization.Energy": {
+    "file": "proofs/Optimization/Energy.lean",
+    "imports": [],
+    "key": "6632f2b482014b49c7887f8292aa27523ed40943fa79a893efa7a4e55e75eb41",
+    "lines": 140,
+    "sha256": "10a0e04b27e17e8eef61e85b4dd5f5337ea552b25fdd6d1ef4f9dd07f51fce06"
+  },
+  "Optimization.Every": {
+    "file": "proofs/Optimization/Every.lean",
+    "imports": [
+      "Optimization.CommonPowers",
+      "Optimization.Frozen"
+    ],
+    "key": "24cf884d1924b04be614af98fde9795f9949474f2d15bc5e3c0798a5e739f147",
+    "lines": 72,
+    "sha256": "d77a08b6dc6ceea1eea6dac8af31a677e75d910edbc165a5bf653b8182e0fe87"
+  },
+  "Optimization.Evolve": {
+    "file": "proofs/Optimization/Evolve.lean",
+    "imports": [
+      "Optimization.Selector"
+    ],
+    "key": "e526b32ad49e78cbb04486f3a2b31b404ac12ee756070728c80b7eaa73c0b460",
+    "lines": 121,
+    "sha256": "9875d240ad4fe5c6a0e7a929f15d33b091176063fed57897f802d41ad5bfd5e4"
+  },
+  "Optimization.Exact": {
+    "file": "proofs/Optimization/Exact.lean",
+    "imports": [
+      "Optimization.MetricBasis",
+      "Optimization.Prescribed"
+    ],
+    "key": "23bb57c1e1d1a9f0e98b37b9b0fea32842c5b9c43c5324c06ce87672dd5c0057",
+    "lines": 116,
+    "sha256": "31158bace2c4a32cea58a845321eafc3d049d72033c4b2989e6e89f42098825c"
+  },
+  "Optimization.Fiber": {
+    "file": "proofs/Optimization/Fiber.lean",
+    "imports": [
+      "Optimization.Separation"
+    ],
+    "key": "58ef2fcf477354f58c0db01d11c0b287a75bcc649f35225355211e72ccde8b8c",
+    "lines": 119,
+    "sha256": "9cc0f2c700fe541d9981a962498efa8c79b457f36184b67e0d00159864c58f23"
+  },
+  "Optimization.FixedOrientation": {
+    "file": "proofs/Optimization/FixedOrientation.lean",
+    "imports": [
+      "Optimization.Joint",
+      "Optimization.Oriented"
+    ],
+    "key": "807872f4122ac72da12962a78cf193ac7a356d58697074d82047783bbfbe2c0b",
+    "lines": 155,
+    "sha256": "982aaa6f2388ceaa41bf26e12d465f2ff6a35688a65b1deb24749d5869bf763a"
+  },
+  "Optimization.Follow": {
+    "file": "proofs/Optimization/Follow.lean",
+    "imports": [],
+    "key": "9f46f7d3a0f4cb0e5f5b7079f2121fe12a2292912ed2708314b6c07360112ecc",
+    "lines": 143,
+    "sha256": "7cd581093775b7b9f60b151a933257bc4656e842417ff98a75ea89e49a9e1f2e"
+  },
+  "Optimization.Frozen": {
+    "file": "proofs/Optimization/Frozen.lean",
+    "imports": [
+      "Optimization.AwayAssembly",
+      "Optimization.Slice"
+    ],
+    "key": "4997ef13d02491164769acdc8036598baf483a7b3d946de251c238a676d01d0b",
+    "lines": 109,
+    "sha256": "1be49efa1403945727f0505d30e3ece0318a2812bd6442dec6866ca4e6dc313d"
+  },
+  "Optimization.FrozenNearby": {
+    "file": "proofs/Optimization/FrozenNearby.lean",
+    "imports": [
+      "Optimization.Frozen",
+      "Optimization.Slice"
+    ],
+    "key": "26371960688d11564c8f653147344b5096927ccf0a1d52df18a5035ef040d84a",
+    "lines": 75,
+    "sha256": "de1b2dab62f307026ce2e0ed0adc183a2fa218a3cec08b6a142e44f3d6ea5379"
+  },
+  "Optimization.Gap": {
+    "file": "proofs/Optimization/Gap.lean",
+    "imports": [
+      "Optimization.Cone",
+      "Optimization.Wronskian"
+    ],
+    "key": "37650c4303e3a4488a1b6d163560cd94ec486f37fda7eb9c374dcf7d2aea4fa0",
+    "lines": 75,
+    "sha256": "40a77ebf4839bbf40e56706e7296c1566c8b8ad68ce11ad90e5784f317e7777c"
+  },
+  "Optimization.Greedy": {
+    "file": "proofs/Optimization/Greedy.lean",
+    "imports": [
+      "Optimization.Evolve"
+    ],
+    "key": "d38d973690301c928effaf5abea6c8502cd1d1d7ab19fb5295c671ddc0b3e804",
+    "lines": 75,
+    "sha256": "cc06a9a49cf4830633efeab541c67fa5ba93bb85409aeaf7fe35e4921ae7f6bf"
+  },
+  "Optimization.Isolate": {
+    "file": "proofs/Optimization/Isolate.lean",
+    "imports": [
+      "Optimization.Frozen",
+      "Optimization.Tail"
+    ],
+    "key": "15d5567b40c4db5a92dd77f6a2d0b1759d2c978224da67d6bdd436e17673d027",
+    "lines": 86,
+    "sha256": "faa38019614a266c8e9708a676c3831214779850a6249aefdec0df1eab527185"
+  },
+  "Optimization.Joint": {
+    "file": "proofs/Optimization/Joint.lean",
+    "imports": [
+      "Optimization.Angular",
+      "Optimization.Energy"
+    ],
+    "key": "ee47e0bcda3d9b8a5c80e2dc0defa075515da42674ba63c26bab73014e634c93",
+    "lines": 74,
+    "sha256": "b7ab651f4f398ee46509efbd4a7f1124b68dfd5925553faae6c3743b3eea6080"
+  },
+  "Optimization.Lift": {
+    "file": "proofs/Optimization/Lift.lean",
+    "imports": [
+      "Optimization.Fiber"
+    ],
+    "key": "c7d77ec332d8810a767319aafa865624560f3da3d1f61f3fb98bd7e0ab16f127",
+    "lines": 99,
+    "sha256": "c7820cd628e9244222aad41e533e4b0a888bafb2353f2e93906ed659d837af2d"
+  },
+  "Optimization.Menu": {
+    "file": "proofs/Optimization/Menu.lean",
+    "imports": [],
+    "key": "b3583edc978d1285006cc77eeabd0b0deca450eb53b13169ae8139259eb976ef",
+    "lines": 96,
+    "sha256": "ed7296ce49b526ccd968daa901ba6ae3cd0add169f7b9a8f6fde435cc9c0e5fc"
+  },
+  "Optimization.MetricBasis": {
+    "file": "proofs/Optimization/MetricBasis.lean",
+    "imports": [
+      "Optimization.Relative",
+      "Optimization.TauBasis.Section"
+    ],
+    "key": "f44e7e7112a779e9eaf4f7c6d15ea45f4fffb3d6b46e05022455d2a22efa95fc",
+    "lines": 45,
+    "sha256": "18fd390b93b51d61e56966baee2e3df347a0c8b48f7310740202002c2facfca6"
+  },
+  "Optimization.Nonconjugate": {
+    "file": "proofs/Optimization/Nonconjugate.lean",
+    "imports": [
+      "Optimization.Rel14.Euler",
+      "Optimization.Rel14.Nearby",
+      "Optimization.Rel14.Representatives"
+    ],
+    "key": "7e97751044c223a6107b69aef337be0160f547d259816ff4e69030d6c189866a",
+    "lines": 90,
+    "sha256": "4afe246c79949e250e5eb30c010db9887db8698c6011348115b8ccc9d41f6f5b"
+  },
+  "Optimization.NullHits": {
+    "file": "proofs/Optimization/NullHits.lean",
+    "imports": [
+      "Optimization.Cutoff",
+      "Optimization.Endpoint"
+    ],
+    "key": "3e931b5e62093c8dcdbb2867e7c7a7dfbefd0fbc7d82d7ab984e474df578ae16",
+    "lines": 59,
+    "sha256": "fb966431c943838751c429e8e9483f5f7b4491573a34d315515221b04c27e11c"
+  },
+  "Optimization.Oriented": {
+    "file": "proofs/Optimization/Oriented.lean",
+    "imports": [
+      "Optimization.Joint",
+      "Optimization.Lift"
+    ],
+    "key": "cd33dad8aadc13555fb31990d9511a2a6affe309116a70a7c5f86b76b425802d",
+    "lines": 140,
+    "sha256": "9f48d59e1f77845c018da896063a55c894989d6a42124c7d0735e17cb1922c29"
+  },
+  "Optimization.OrientedPrefix": {
+    "file": "proofs/Optimization/OrientedPrefix.lean",
+    "imports": [
+      "Optimization.Assembly",
+      "Optimization.Oriented"
+    ],
+    "key": "db106cb5a404cc24ec30b910ca959661905e62442ed7889b94672133b8d0c744",
+    "lines": 87,
+    "sha256": "ac08ff20698d3fe87c680b6f0b5a0178bdacfe18032f645b8d026d909628ab7d"
+  },
+  "Optimization.Play": {
+    "file": "proofs/Optimization/Play.lean",
+    "imports": [
+      "Optimization.Clock"
+    ],
+    "key": "7c3248a929613cc271b94e12f64789b71de9766f6d362cafb13e95398462ada9",
+    "lines": 68,
+    "sha256": "35f307a6b0ccee0223984e0925a9c6a0f741c9bfa8b2ae62cd9578e1b3ad0a94"
+  },
+  "Optimization.Powers": {
+    "file": "proofs/Optimization/Powers.lean",
+    "imports": [
+      "Optimization.Comparison",
+      "Optimization.Dominant",
+      "Optimization.Greedy"
+    ],
+    "key": "0f56b790254993e8898aa591378b17705dfb09fbffa816a6b272d36d05e00bd9",
+    "lines": 149,
+    "sha256": "fb745f5d4631a610e7990ba69a89eb83a2a41343bc5d7eb0d3df3ef811c43dcc"
+  },
+  "Optimization.Prescribed": {
+    "file": "proofs/Optimization/Prescribed.lean",
+    "imports": [
+      "Optimization.Assembly"
+    ],
+    "key": "d878e6e1949d1f83f72afff7a9d93250b6dd3e09451ab91b299926adf973a11c",
+    "lines": 101,
+    "sha256": "a5dce8c86e19afd4330e7f2cc10219fcf094b93bf10e1833144b7450955383ee"
+  },
+  "Optimization.Rates": {
+    "file": "proofs/Optimization/Rates.lean",
+    "imports": [
+      "Optimization.Window"
+    ],
+    "key": "4f07eb03d27c4ee8978b3f3b25a91b10f2a1f30966533fe204fe38439b1c1bad",
+    "lines": 83,
+    "sha256": "ba3f230f05f1281147984e8f124ee1c004a2441cb381bbfb8ed5a83c04de84ea"
+  },
+  "Optimization.Ratios": {
+    "file": "proofs/Optimization/Ratios.lean",
+    "imports": [
+      "Optimization.Play"
+    ],
+    "key": "3e51a92f4ef97d05ce1dd866552e87c1c7c65d6a638ce2ac70f53ba7d56ec27b",
+    "lines": 101,
+    "sha256": "a03c50af13d07b0d896b5a0f1ec99b95053d736303489b5e3792fa344153b1bc"
+  },
+  "Optimization.RegularOff": {
+    "file": "proofs/Optimization/RegularOff.lean",
+    "imports": [
+      "Optimization.NullHits"
+    ],
+    "key": "af64b39a8410e8f3c2df976b36b1d06e29bdb5caf99ec4af68295f13bc9de70c",
+    "lines": 99,
+    "sha256": "b541c363ffabd581fc860c8b826338fcc71121bfe1fbba51f33f48ee60073d07"
+  },
+  "Optimization.Rel14.Currents": {
+    "file": ".work/generated/Optimization/Rel14/Currents.lean",
+    "imports": [
+      "Optimization.Core"
+    ],
+    "key": "7e72114014333cef693cf33b6ed67bdbb5dc5607c7a2b2de9e48ffab5861171a",
+    "lines": 148,
+    "sha256": "4a12aa75833b9ace1901ca5c107235526dda885808508fec9d69ab9ee7d566d9"
+  },
+  "Optimization.Rel14.Diagonal": {
+    "file": ".work/generated/Optimization/Rel14/Diagonal.lean",
+    "imports": [
+      "Optimization.Core",
+      "Optimization.Rel14.Moments"
+    ],
+    "key": "7021e13865582802ecff48cef0850668c8a7e2a41a28fcf0ccb366e08edb6166",
+    "lines": 287,
+    "sha256": "9947757c3d83b6cbdb205e7517adacfd3debf6652f11c4027f0a706422302cc9"
+  },
+  "Optimization.Rel14.Euler": {
+    "file": ".work/generated/Optimization/Rel14/Euler.lean",
+    "imports": [
+      "Optimization.Core",
+      "Optimization.Rel14.Nonflat"
+    ],
+    "key": "98f43fac696d6df6ee83f58ad14cd032d8b6dcf9d0b355c6353b79064d2b74fa",
+    "lines": 47,
+    "sha256": "6196923af04c2ae3652dfc0adbe9ca7872ee2a5a8851900d26b43d38dc8fe635"
+  },
+  "Optimization.Rel14.Length": {
+    "file": ".work/generated/Optimization/Rel14/Length.lean",
+    "imports": [
+      "Optimization.Core",
+      "Optimization.Rel14.Representatives"
+    ],
+    "key": "f192aaac79b6dd323b2d778e6aa36e8e3585ad7a8e1b5761f706d8da2820f7f7",
+    "lines": 116,
+    "sha256": "bb2673c9af46c101334f7b083832aaffb1fce8695b873ba602f32771ed23b4fb"
+  },
+  "Optimization.Rel14.Limit": {
+    "file": ".work/generated/Optimization/Rel14/Limit.lean",
+    "imports": [
+      "Optimization.Core",
+      "Optimization.Rel14.Euler"
+    ],
+    "key": "4ff4e36482805124d167db424de9b2571f8f388750900e642ceb16f152562a88",
+    "lines": 176,
+    "sha256": "16051a6d90c82eaef2f18e00814544a98f0e1c784d8208ba501b840dca44ae67"
+  },
+  "Optimization.Rel14.Log": {
+    "file": ".work/generated/Optimization/Rel14/Log.lean",
+    "imports": [
+      "Optimization.Core"
+    ],
+    "key": "41416148bbc52d7a68bbffe67baa57d0207774fb5cc053c2df3899c9328d8f0c",
+    "lines": 110,
+    "sha256": "c86b42711ba9bd63767596a95f17b92e33b28df6a238ea343da70b1e783c8b5c"
+  },
+  "Optimization.Rel14.Moments": {
+    "file": ".work/generated/Optimization/Rel14/Moments.lean",
+    "imports": [
+      "Optimization.Core",
+      "Optimization.Rel14.Penalty",
+      "Optimization.Rel14.Variation"
+    ],
+    "key": "52da8fd77bc05088433a2c181bb76caa4f5a9a35e387dde6928a95cf57dbfad6",
+    "lines": 144,
+    "sha256": "a3268784ea7f287ed42d2cb4a01dda867ce3dafc20ca22cce8bbdb530ec4fb36"
+  },
+  "Optimization.Rel14.Nearby": {
+    "file": ".work/generated/Optimization/Rel14/Nearby.lean",
+    "imports": [
+      "Optimization.Core",
+      "Optimization.Rel14.Currents",
+      "Optimization.Rel14.Diagonal",
+      "Optimization.Rel14.Limit"
+    ],
+    "key": "39a5ef5a6145926e9d162d6524acce493dcf01cdf77c4f76f0d0409dc3f136b3",
+    "lines": 93,
+    "sha256": "e04f5f08b60bd789d56e3b975f61c32b48c988f521f030bebe677119ffbcf742"
+  },
+  "Optimization.Rel14.Nonflat": {
+    "file": ".work/generated/Optimization/Rel14/Nonflat.lean",
+    "imports": [
+      "Optimization.Core"
+    ],
+    "key": "9109f80fb9255651984427f6b7759a90901cbe2419ddf8afb1cd48497b282a90",
+    "lines": 71,
+    "sha256": "f972917caea841a57744094b1f8d5db12e5c8987c614857ed7fbfd698b532642"
+  },
+  "Optimization.Rel14.Penalty": {
+    "file": ".work/generated/Optimization/Rel14/Penalty.lean",
+    "imports": [
+      "Optimization.Core",
+      "Optimization.Rel14.Uniform"
+    ],
+    "key": "7985eadeb3d93df113f18953c72151667f72612de5e43e3fa7eada05de2712fd",
+    "lines": 143,
+    "sha256": "ca45a172519e7ef6f2431ecf2499f5258e90a8048c8ea27ece3c3ae5c5136016"
+  },
+  "Optimization.Rel14.Representatives": {
+    "file": ".work/generated/Optimization/Rel14/Representatives.lean",
+    "imports": [
+      "Optimization.Core",
+      "Optimization.Rel14.Trace"
+    ],
+    "key": "0a6617c14fa0a6e83d76e03ef1e5e4b7d82f46dc82c19c82838b166b03b71391",
+    "lines": 105,
+    "sha256": "f5a0e754860a52cb0c86ca0c0c957d7558d3d5254b4e422a3c94aac9852bc3c9"
+  },
+  "Optimization.Rel14.Trace": {
+    "file": ".work/generated/Optimization/Rel14/Trace.lean",
+    "imports": [
+      "Optimization.Core"
+    ],
+    "key": "177d2f702a652bb6d7e81f6d5afc16b1da70da22513237a68bba9e7f47a7b337",
+    "lines": 76,
+    "sha256": "88f790ad7dacf900b83c47e90bae430640344b902834fce3323fc83b4e3b6a1c"
+  },
+  "Optimization.Rel14.Uniform": {
+    "file": ".work/generated/Optimization/Rel14/Uniform.lean",
+    "imports": [
+      "Optimization.Core",
+      "Optimization.Rel14.Log"
+    ],
+    "key": "9bb0c0fa46f59eebf3209a87a3cc97f9f0df77c1f98cbb103d8eb78fbc74d005",
+    "lines": 135,
+    "sha256": "e357905581311d50ee2cc0a07d1eee83ec46b3fcd3ef9d193332e27703858592"
+  },
+  "Optimization.Rel14.Variation": {
+    "file": ".work/generated/Optimization/Rel14/Variation.lean",
+    "imports": [
+      "Optimization.Core",
+      "Optimization.Rel14.Length"
+    ],
+    "key": "83daf554e9a4c9b91bc596a24b421e88ec952e260d7e85bb160e2eade4de4c09",
+    "lines": 99,
+    "sha256": "bab7ce0364397279623c4049fac6f894e0610423d3213bf33a0db3fc658a147e"
+  },
+  "Optimization.Relative": {
+    "file": "proofs/Optimization/Relative.lean",
+    "imports": [
+      "Optimization.Direct"
+    ],
+    "key": "f68b5f22abc9c27f13bf435cd5a2575f7f3707d52dc151b7caae2ced233045f4",
+    "lines": 287,
+    "sha256": "63946043ef91398c8457cdb286639ada30fb6092b388b633ea8e27d8189dc968"
+  },
+  "Optimization.Selection": {
+    "file": "proofs/Optimization/Selection.lean",
+    "imports": [
+      "Optimization.Endpoint"
+    ],
+    "key": "58a1d8957a44af2f1827062deadb82def7b928c71c8bd7d27cf340ce94fed2e1",
+    "lines": 151,
+    "sha256": "8e96ad20f9561538cc53c67efd16f693d3a6ea8a711936a797be9414cb9d1073"
+  },
+  "Optimization.Selector": {
+    "file": "proofs/Optimization/Selector.lean",
+    "imports": [
+      "Optimization.Energy"
+    ],
+    "key": "b2d25e2912950da2754a1dd3e0dd3483c68ca35bb6618cbeeb05c853f58da9e0",
+    "lines": 86,
+    "sha256": "0aa7ae85da006b8aa5a7f00ae03b4467302677eaa04416c89be9e44182f79fdc"
+  },
+  "Optimization.Separation": {
+    "file": "proofs/Optimization/Separation.lean",
+    "imports": [
+      "Optimization.Comparison",
+      "Optimization.Energy"
+    ],
+    "key": "eb9f57ed68c9d3052d58cd9f5912c1be31cd5064c7284cbfa0093688af10afc4",
+    "lines": 88,
+    "sha256": "b0d4bfbdc28fc9f798640f594dc46e6bcf6ff21d7fff4f45c142a6fc5b013036"
+  },
+  "Optimization.Slice": {
+    "file": "proofs/Optimization/Slice.lean",
+    "imports": [
+      "Optimization.Relative"
+    ],
+    "key": "be06f307598642675d163562641aefed52409ef6abb72dd5448ec305fdaf4166",
+    "lines": 79,
+    "sha256": "76d0687ff6d79b6242c941ae1da983675697de0edb92adfc7fae91061a5f482e"
+  },
+  "Optimization.Small": {
+    "file": "proofs/Optimization/Small.lean",
+    "imports": [
+      "Optimization.Count",
+      "Optimization.Cutoff",
+      "Optimization.Frozen",
+      "Optimization.Universal"
+    ],
+    "key": "417ebaaebbdc71563b5d9e2b30a2d80e74c64378fb12411b25f16ab4d5b1d19b",
+    "lines": 130,
+    "sha256": "480813c4a603e83c89ed97ee8c2d82e37c3caeb861f6697ac7c253e1635b338d"
+  },
+  "Optimization.SymRate": {
+    "file": "proofs/Optimization/SymRate.lean",
+    "imports": [
+      "Optimization.Rates"
+    ],
+    "key": "849b5b5e7a5943d33449dd66df462c929d7452a8631dd3e331831ceb0e2c5b00",
+    "lines": 93,
+    "sha256": "25526c515bb96a069f38721d11379d0e3e81b27fde7b97573781a1f025f749d5"
+  },
+  "Optimization.Tail": {
+    "file": "proofs/Optimization/Tail.lean",
+    "imports": [
+      "Optimization.Comparison",
+      "Optimization.Count",
+      "Optimization.Frozen",
+      "Optimization.Small"
+    ],
+    "key": "8c6fada806f8f49d6259c449dbb4fd88198a7ad22a43a88bb9b43229208fa298",
+    "lines": 115,
+    "sha256": "31c482cec4131172becee8d7339f185b9410c573cee47851db9b43ae035ba945"
+  },
+  "Optimization.TauBasis.Chart": {
+    "file": ".work/generated/Optimization/TauBasis/Chart.lean",
+    "imports": [
+      "Optimization.TauBasis.Multilinear"
+    ],
+    "key": "115e25f03f9e5aa86d473b47b639ad1f2593c05a7ddf62c0123afc09779fc523",
+    "lines": 97,
+    "sha256": "05a8e1a034fa15991aaa8e148d39d22662cb53ab847b1c7dec47608a2dcf67dd"
+  },
+  "Optimization.TauBasis.Multilinear": {
+    "file": ".work/generated/Optimization/TauBasis/Multilinear.lean",
+    "imports": [],
+    "key": "2c91143437bd9481d5701703b24e03a9f1b06c31dec10ee6eb34b68e64c002e4",
+    "lines": 82,
+    "sha256": "d6b19ffffb5f5829bae7216b25956aaa6a2a40606935ae2260b581f6cf5ea8b5"
+  },
+  "Optimization.TauBasis.Section": {
+    "file": ".work/generated/Optimization/TauBasis/Section.lean",
+    "imports": [
+      "Optimization.TauBasis.Chart"
+    ],
+    "key": "c0c05e812cadb89d7a3ff0543dc7ed84610812b3cf70fd29d1dbef738022e9d1",
+    "lines": 69,
+    "sha256": "8f167ae9ca0e574c60751edceecd3754315e2c6384b71fc8448238d6eed408c0"
+  },
+  "Optimization.Universal": {
+    "file": "proofs/Optimization/Universal.lean",
+    "imports": [
+      "Optimization.Comparison",
+      "Optimization.Count",
+      "Optimization.Frozen",
+      "Optimization.Witness"
+    ],
+    "key": "be5c2b9bf542cba82c3426c8383d7da2a7c36af1ff696b30cf681c38822308be",
+    "lines": 87,
+    "sha256": "ccae9e58717230ac3b5fde91925c3bee0658e189bd16f0e808a3e989d51ae38d"
+  },
+  "Optimization.Window": {
+    "file": "proofs/Optimization/Window.lean",
+    "imports": [
+      "Optimization.Joint"
+    ],
+    "key": "640d029bcd918f74bb88da44335eb32ba4d5c0fd9119ddf95a905eb991e0480a",
+    "lines": 175,
+    "sha256": "acad59b73ec18bd91883bd732d64bb7f5da2c61c70ad73ac8aa16fb662ee273e"
+  },
+  "Optimization.Witness": {
+    "file": "proofs/Optimization/Witness.lean",
+    "imports": [
+      "Optimization.Count",
+      "Optimization.Frozen",
+      "Optimization.Powers"
+    ],
+    "key": "1f6a1d8f4cae247c8e7a94ba68ef07e737714cd370cf377900456b18ef457912",
+    "lines": 114,
+    "sha256": "c85b86e9ff3285e809ad3e0304438654ed888561d0095c214dc979918e737f3b"
+  },
+  "Optimization.Wronskian": {
+    "file": "proofs/Optimization/Wronskian.lean",
+    "imports": [],
+    "key": "91a02cb088a14b7568aadce3fce33c1ab57efc69f81ba92b07348e6c9c0fcc6f",
+    "lines": 126,
+    "sha256": "9fc50d3a30ec8793da6e6bfaecac103798a44e0b6d3bda5d10dd6ef3bc0b499f"
+  }
+}

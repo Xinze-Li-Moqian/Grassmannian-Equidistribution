@@ -1,0 +1,65 @@
+% One full turn, with several crossings to allow for the points of a cycle.
+% Vertical scales are schematic. Both panels use the same displacement.
+\begingroup
+\definecolor{CloseBlue}{HTML}{265A86}
+\definecolor{CloseRed}{HTML}{AA433B}
+\definecolor{CloseGreen}{HTML}{246B63}
+\begin{tikzpicture}[x=1bp,y=1bp,line cap=round,line join=round,
+ font=\footnotesize,inner sep=1bp,
+ axis/.style={-latex,black!80,line width=.5bp},
+ guide/.style={densely dashed,black!48,line width=.45bp},
+ root/.style={circle,inner sep=0pt,minimum size=3.5bp,fill=black,draw=white,line width=.4bp},
+ panel/.style={anchor=base}]
+ \def\base#1{54+6*sin(#1)-3*cos(2*#1)}
+ \def\gap#1{21*cos(3*#1)}
+ \def\imagegraph#1{\base{#1}+\gap{#1}}
+ % Each lobe has the same sign in the two panels.
+ \foreach \lo/\hi/\col in {0/30/CloseGreen,30/90/CloseRed,90/150/CloseGreen,
+   150/210/CloseRed,210/270/CloseGreen,270/330/CloseRed,330/360/CloseGreen}{
+   \path[fill=\col!14] plot[variable=\u,domain=\lo:\hi,samples=30]
+    ({.5*\u},{\base{\u}})
+    -- plot[variable=\u,domain=\hi:\lo,samples=30] ({.5*\u},{\imagegraph{\u}})--cycle;
+   \fill[\col!17] ({230+.5*\lo},58)--plot[variable=\u,domain=\lo:\hi,samples=30]
+    ({230+.5*\u},{58+1.32*\gap{\u}})--({230+.5*\hi},58)--cycle;}
+ \begin{scope}
+  \draw[axis] (-3,9)--(192,9) node[right] {$\theta$};
+  \draw[axis] (0,9)--(0,106) node[above] {$s$};
+  \draw[guide] (180,9)--(180,82);
+  \draw[guide] (45,9)--(45,63);
+  \draw[CloseBlue,line width=1bp,dash pattern=on 4bp off 1.75bp]
+    plot[variable=\u,domain=0:360,samples=181] ({.5*\u},{\base{\u}});
+  \draw[CloseRed,line width=1bp] plot[variable=\u,domain=0:360,samples=181]
+    ({.5*\u},{\imagegraph{\u}});
+  \foreach \a in {30,90,...,330}
+    \node[root] at ({.5*\a},{\base{\a}}) {};
+  \draw[latex-latex,line width=.55bp] (60,{\base{120}})--(60,{\imagegraph{120}});
+  \node at (65,69) {$\delta$};
+  \node[CloseRed] at (60,97) {$S(\theta,h(\theta))$};
+  \node[CloseBlue] at (122,27) {$h(\theta)$};
+  \draw[thin,CloseBlue] (122,34)--(122,47);
+  \node[below] at (0,7) {$0$};
+  \node[below] at (45,7) {$\theta_*$};
+  \node[below] at (180,7) {$2\pi$};
+  \node[panel] at (90,-19) {(a) Angular closure modulo $2\pi$};
+ \end{scope}
+ \begin{scope}[xshift=230bp]
+  \draw[axis] (-5,58)--(192,58) node[right] {$\theta$};
+  \draw[axis] (0,9)--(0,106) node[above] {$\delta$};
+  \draw[guide] (180,58)--(180,86);
+  \draw[black!86,line width=1bp] plot[variable=\u,domain=0:360,samples=181]
+    ({.5*\u},{58+1.32*\gap{\u}});
+  \draw[CloseGreen,line width=1.42bp,-latex] plot[variable=\u,domain=75:106,samples=23]
+    ({.5*\u},{58+1.32*\gap{\u}});
+  \foreach \x in {15,45,...,165} \node[root] at (\x,58) {};
+  \foreach \x in {30,90,150} \node[CloseRed] at (\x,46) {$-$};
+  \foreach \x in {60,120} \node[CloseGreen] at (\x,70) {$+$};
+  \node[below right=1.6bp] at (45,58) {$\theta_*$};
+  \node[below left=1bp] at (0,58) {$0$};
+  \node[below=1bp] at (180,58) {$2\pi$};
+  \node[CloseGreen] at (40,101) {$\delta'(\theta_*)>0$};
+  \draw[CloseGreen,thin] (40,93)--(40,84)--(47,72);
+  \node at (90,12) {$\int_0^{2\pi}\delta(\theta)\,\dd\theta=0$};
+  \node[panel] at (90,-19) {(b) A hyperbolic return for $\Theta_s>0$};
+ \end{scope}
+\end{tikzpicture}%
+\endgroup

@@ -1,0 +1,211 @@
+\section{Introduction}\label{sec:intro}
+
+Let $M$ be a closed connected smooth surface, possibly
+nonorientable. A sequence of closed geodesics may spend the
+correct fraction of its length in every disk while missing most
+directions there. On a flat torus take horizontal circles at
+equidistributed heights. Can closed geodesics sample both points
+and directions according to Liouville measure? How much freedom
+to vary the metric does this require?
+
+\begin{figure}[!htb]
+\centering
+\input{figures/sampling}
+\caption{Two sequences equidistributed on the square torus.
+Finite samples appear on the left and limiting angular
+distributions in $D$ on the right. Counting both orientations,
+the fraction of the arclength inside $D$ whose direction belongs
+to $I=[\pi/8,3\pi/8]$ tends to zero in (a) and to $1/8$ in (b).}
+\label{fig:sampling}
+\end{figure}
+
+Write $\Met^\infty(M)$ for the space of smooth Riemannian metrics
+with the $C^\infty$ topology. The space $\Conf(M)$ of conformal
+structures on the fixed surface $M$ consists of the classes
+\[
+ \ConfClass{g}=\{e^{2u}g:u\in C^\infty(M,\R)\},
+ \qquad g\in\Met^\infty(M).
+\]
+Each class carries the relative topology. We take no quotient
+by diffeomorphisms (Definition~\ref{def:conformal}).
+A generic property holds on a residual set in the specified space.
+The same set of metrics will work in all four theorems.
+
+Let $\pi:S^gM\to M$ be the unit tangent bundle projection,
+$\geoflow gt$ the geodesic flow and $R(x,v)=(x,-v)$ the reversal.
+For geometric measures, an overbar denotes normalization of a finite
+nonzero positive measure to a probability measure. With $\Len g(\gamma)$
+the length of $\gamma$, $\Ar g$ the area of $M$, $\Liouville g$
+Liouville measure on $S^gM$ and $\theta$ the angle in a local
+orthonormal frame, we have
+\[
+  \LengthProbElement{g}=\frac{\LengthElement{g}}{\Len g(\gamma)},
+  \qquad
+  \AreaProbElement{g}=\frac{\areaform{g}}{\Ar g},\qquad
+  \LiouvilleProb g=\frac{\Liouville g}{2\pi\Ar g},\qquad
+  \dd\LiouvilleProb g=\AreaProbElement{g}\,\frac{\dd\theta}{2\pi}.
+\]
+We use $\LengthProbElement{g}$ only for a specified curve of positive
+finite length. Arclength integrals count all passages at
+self-intersections and all traversals of a repeated curve.
+
+For an oriented unit-speed closed geodesic $\gamma$ of length
+$L=\Len g(\gamma)>0$, define the oriented and symmetrized orbital measures by
+\[
+ \posorbmeas\gamma:=\int_0^L\delta_{(\gamma(t),\dot\gamma(t))}\,\dd t,
+ \qquad
+ \orbmeas\gamma:=\frac{\posorbmeas\gamma+R\push\posorbmeas\gamma}{2},
+\]
+where $R\push$ denotes pushforward by $R$. Both measures have mass
+$L$. Their probability normalizations are
+\begin{equation}\label{eq:orbits}
+ \posorb\gamma=\frac{\posorbmeas\gamma}{L},
+ \qquad
+ \symorb\gamma=\frac{\orbmeas\gamma}{L}
+              =\frac{\posorb\gamma+R\push\posorb\gamma}{2}.
+\end{equation}
+An $R$-invariant measure or distribution is \emph{even}.
+We compare finite measures on the common space of positive rays
+$\Rays=(TM\setminus0)/\R_{>0}$ by weak convergence against
+continuous tests (Section~\ref{sec:probability}).
+
+A primitive closed geodesic traverses its orbit once. We recall the
+period conventions and the meaning of hyperbolicity in
+Section~\ref{sec:returns}.
+
+\begin{theorem}[Equidistribution in every conformal class]\label{thm:main}
+There exists a dense $G_\delta$ set $\CommonSet\subset\Met^\infty(M)$
+such that, for every $\ConfClass{g}\in\Conf(M)$, the intersection
+$\CommonSet\cap\ConfClass{g}$ is a dense $G_\delta$ subset of
+$\ConfClass{g}$.
+For each $g\in\CommonSet$ there is a sequence of oriented
+primitive closed $g$-geodesics $\gamma_j$, with repetitions allowed,
+such that, writing $L_j=\Len g(\gamma_j)$,
+\begin{equation}\label{eq:prefix}
+     \frac{\sum_{j=1}^N\posorbmeas{\gamma_j}}{\sum_{j=1}^N L_j}
+                   \weak\LiouvilleProb g .
+\end{equation}
+The same sequence satisfies
+$\sum_{j=1}^N\orbmeas{\gamma_j}/\sum_{j=1}^N L_j\weak\LiouvilleProb g$.
+\end{theorem}
+
+Projection gives equidistribution on $M$ in the sense of
+Definition~\ref{def:equidistribution}. For generic metrics in
+the full space this was proved by Li and Staffa
+\cite[Theorem~1.1]{LiStaffa} and by Liu and Liu
+\cite[Theorem~1.4]{LiuLiu}. The distinction in
+Figure~\ref{fig:sampling} persists even after averaging the two
+orientations. Our goal is to control the oriented lifts while
+allowing the conformal class to be fixed in advance.
+
+One may even prescribe the metric and all its derivatives at
+finitely many points. More generally, fix a metric
+$g_0\in\Met^\infty(M)$ and a closed set $P\subset M$ meeting
+every smooth immersed arc in a set of arclength zero. Put
+\[
+ \ConfClassJets{g_0}{P}
+   =\{e^{2u}g_0:u\in C^\infty(M,\R),\ \InfiniteJet P u=0\},
+\]
+where $\InfiniteJet P u=0$ means that $u$ and all its derivatives
+vanish on $P$. This family depends on the jets of the chosen
+representative $g_0$ along $P$. For every such $g_0$ and $P$,
+$\CommonSet\cap\ConfClassJets{g_0}{P}$ is a dense $G_\delta$ in
+$\ConfClassJets{g_0}{P}$ (Section~\ref{sec:jets}).
+
+In particular periodic vectors are dense in $S^gM$ for
+$g\in\CommonSet$. This immediately allows a nearby initial
+vector to be made periodic by a conformal perturbation. The
+next statement distinguishes two ways of prescribing the
+initial vector itself.
+
+\begin{theorem}[Smooth closing]\label{cor:closing-lemma}
+Given any $g$ and $(x,v)\in S^gM$, there are smooth $g_j\to g$
+in $C^\infty$ and $T_j>0$ with
+\[
+       (g_j)_x(v,v)=1,\qquad \geoflow{g_j}{T_j}(x,v)=(x,v).
+\]
+Moreover, for every $\ConfClass{g_0}\in\Conf(M)$ there is a dense
+$G_\delta$ set $\ClosingRays{g_0}\subset\Rays$ such that for every
+$g\in\ConfClass{g_0}$ and every $(x,v)\in S^gM$ whose ray belongs
+to $\ClosingRays{g_0}$ we can choose all $g_j$ in $\ConfClass{g_0}$.
+\end{theorem}
+
+Irie \cite[Theorem~1.5]{IrieDensity} proved generic density on the
+base under conformal perturbations. For the closing problem,
+Rifford \cite[Theorem~3 and Corollary~4]{Rifford} obtained a nearby
+periodic vector by a $C^1$-small conformal perturbation and used a
+pullback to prescribe the initial vector. We also use a pullback in
+the first assertion. The second assertion holds for all rays on the sphere, projective
+plane and torus (Corollary~\ref{cor:transversal}). We impose no
+upper bound on the periods and no localization condition on the
+perturbations.
+
+Our two other results address different obstructions to
+\eqref{eq:prefix}. Let $\Conj$ be the set of metrics admitting
+conjugate points and $\Noc$ its complement. Within a prescribed
+class $\ConfClass{g}$ we write
+\[
+   \IntN{g}:=\Int_{\ConfClass{g}}\bigl(\Noc\cap\ConfClass{g}\bigr).
+\]
+For a distribution, invariance and projection are understood by
+duality on smooth tests as in Section~\ref{sec:measures}.
+Write $\AreaLifts_g$ for the even flow-invariant probabilities
+with projection $\AreaProbElement{g}$.
+
+\begin{theorem}[Rigidity of the projection]\label{thm:rigidity}
+For $g\in\CommonSet\cap\Conj$, every even flow-invariant
+distribution is determined by its projection. In particular
+$\AreaLifts_g=\{\LiouvilleProb g\}$. For such a metric, if
+a sequence of even invariant probabilities projects to measures
+converging to $\AreaProbElement{g}$, the sequence itself converges to
+$\LiouvilleProb g$.
+\end{theorem}
+
+Theorem~\ref{thm:criterion} gives a fixed-metric hypothesis for
+this conclusion. It suffices, for instance, that on some nonempty
+open subset of the conjugate region periodic orbits isolated at
+their marked periods be dense. We give an analytic example in
+Section~\ref{sec:closing} where periodic vectors are dense
+everywhere yet the projected area has many even invariant lifts.
+
+\begin{theorem}[Individual oriented orbits]\label{thm:individual}
+For every $\ConfClass{g_0}\in\Conf(M)$ and \emph{every}
+$g\in\IntN{g_0}$ there are
+geometrically distinct oriented primitive hyperbolic closed
+geodesics $\gamma_j$ such that
+\[
+                     \posorb{\gamma_j}\weak\LiouvilleProb g .
+\]
+For $g\in\CommonSet\cap\Noc$ the same assertion holds with
+any even flow-invariant probability in place of $\LiouvilleProb g$.
+\end{theorem}
+
+For each $\ConfClass{g}\in\Conf(M)$ we have
+\[
+ \bigl(\Int_{\Met^\infty(M)}\Noc\bigr)\cap\ConfClass{g}
+       \subseteq \IntN{g}.
+\]
+The first assertion requires stability only under conformal
+perturbations. The second holds in particular for generic
+metrics in each $\IntN{g}$.
+The two assertions use different quantifiers. Neither requires
+uniform hyperbolicity or ergodicity of Liouville measure.
+We will also obtain a criterion for symmetrized equidistribution
+on an arbitrary closed surface in terms of actual self-intersections.
+See Corollary~\ref{cor:count}.
+
+\subsection{Strategy of the proof}\label{sec:outline}
+Section~\ref{sec:preliminaries} collects the facts about varying
+metrics, periodic orbits and widths that we need. For metrics
+with conjugate points we first choose closed geodesics
+by varying the metric against one function on $M$ at a time
+(Section~\ref{sec:selection}). The resulting measure has the right
+projection. Its support supplies the periodic vectors needed to
+determine its angular distribution by Fourier analysis
+(Section~\ref{sec:rigidity}). Without conjugate points we can
+record how often two geodesics cross by intersecting their endpoint
+currents. The projection and the current together determine an even
+invariant measure (Sections~\ref{sec:crossings} and~\ref{sec:currents}).
+In Section~\ref{sec:fixed} we arrange both data while approximating
+by individual orbits of the original metric. Section~\ref{sec:closing}
+constructs the length-weighted sequence and proves the closing results.

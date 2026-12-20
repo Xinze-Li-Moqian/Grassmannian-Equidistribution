@@ -1,0 +1,73 @@
+\RequirePackage{fix-cm}
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=19mm,top=21mm,bottom=20mm,headheight=15pt,headsep=12pt,footskip=23pt]{geometry}
+\usepackage[no-math]{fontspec}
+\usepackage{xeCJK}
+\setmainfont[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]{lmroman10-regular.otf}
+\setsansfont[BoldFont=texgyreheros-bold.otf,ItalicFont=texgyreheros-italic.otf]{texgyreheros-regular.otf}
+\setmonofont{lmmono10-regular.otf}
+\setCJKmainfont[Script=Default,BoldFont=FandolHei-Regular.otf]{FandolSong-Regular.otf}
+\setCJKsansfont[Script=Default,BoldFont=FandolHei-Bold.otf]{FandolHei-Regular.otf}
+\setCJKmonofont[Script=Default]{FandolFang-Regular.otf}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{xcolor,booktabs,array,tabularx,fancyhdr,ragged2e}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{HTML}{152F45}
+\definecolor{accent}{HTML}{006C64}
+\definecolor{muted}{HTML}{476174}
+\definecolor{before}{HTML}{8A5027}
+\definecolor{hair}{HTML}{B5CACB}
+\definecolor{heading}{HTML}{103955}
+\usepackage[unicode,bookmarksopen,colorlinks,urlcolor=accent,linkcolor=accent]{hyperref}
+\hypersetup{pdftitle={闭测地线论文｜符号修订与验收},pdfsubject={微分、拉回、测度前推与返回映射}}
+\input{../final/source/macros}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\color{muted}\sffamily\fontsize{8}{10}\selectfont 闭测地线的闭合引理与均匀分布\quad / \quad 符号修订}
+\fancyhead[R]{\color{accent}\sffamily\bfseries\fontsize{8}{10}\selectfont MANUSCRIPT\enspace REVIEW}
+\fancyfoot[L]{\color{muted}\sffamily\fontsize{8}{10}\selectfont Overleaf\quad \texttt{8296035}\enspace$\longrightarrow$\enspace\texttt{ff02169}}
+\fancyfoot[R]{\sffamily\color{accent}\fontsize{8.6}{10}\selectfont\textbf{0\thepage}\enspace / \enspace 05}
+\renewcommand\headrulewidth{0pt}
+\renewcommand\footrulewidth{0pt}
+\setlength\parindent{0pt}
+\setlength\parskip{0pt}
+\setlength\emergencystretch{1em}
+\setlength{\tabcolsep}{5pt}
+\newcommand\linecolor[1]{{\color{#1}\hrule height .55pt}}
+\newcommand\Title[3]{%
+ \pdfbookmark[1]{#2}{#1}%
+ \linecolor{accent}\vspace{11pt}
+ {\sffamily\bfseries\fontsize{20}{26}\selectfont\color{heading}#2\par}\vspace{4pt}
+ {\sffamily\fontsize{9.3}{14}\selectfont\color{muted}#3\par}\vspace{8pt}}
+\newcommand\Block[2]{\par\addvspace{9pt}\linecolor{hair}\vspace{5pt}
+ {\sffamily\fontsize{11}{15}\selectfont\bfseries\color{heading}#1\hfill{\color{accent}\normalfont\sffamily\fontsize{8.6}{13}\selectfont #2}\par}\vspace{4pt}}
+\newcommand\oldtag{{\sffamily\bfseries\fontsize{8.1}{11}\selectfont\color{before}原稿}\hspace{.9em}}
+\newcommand\newtag{{\sffamily\bfseries\fontsize{8.1}{11}\selectfont\color{accent}定稿}\hspace{.9em}}
+\newcommand\Note[1]{\par\vspace{5pt}{\color{muted}\sffamily\fontsize{9}{13.6}\selectfont #1\par}}
+\newcommand\quotefont{\fontsize{10.5}{14}\selectfont}
+\newcommand\shown[2]{\par\begingroup\quotefont
+ \setlength\abovedisplayskip{4pt}\setlength\belowdisplayskip{4pt}
+ \setlength\abovedisplayshortskip{2pt}\setlength\belowdisplayshortskip{3pt}
+ \setlength\parskip{3pt}\color{ink}
+ #1\input{#2}\par\endgroup}
+\newcommand\pair[1]{\shown{\oldtag}{#1-old}\par\vspace{4pt}\shown{\newtag}{#1-new}}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcommand\thd[1]{{\sffamily\bfseries\color{muted}#1}}
+\newcommand\same{\textcolor{muted}{保留}}
+\newcommand\edit{\textcolor{accent}{修订}}
+\newcommand\adjust{\textcolor{before}{分页}}
+\raggedbottom
+\begin{document}
+\color{ink}
+\input{p1}
+\newpage
+\input{p2}
+\newpage
+\input{p3}
+\newpage
+\input{p4}
+\newpage
+\input{p5}
+\end{document}

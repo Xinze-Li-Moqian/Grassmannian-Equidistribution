@@ -1,0 +1,21 @@
+﻿label,asset,old_number,old_page,number,page,calls,dest
+fig:equidistribution,A001,1,2,1,2,U001@14 U001@16 U004@117 U009@106 U024@56,figure.1
+fig:lifts,A002,2,6,2,6,U004@13,figure.2
+fig:metric-space,A003,3,7,3,7,U004@56,figure.3
+fig:radial,A004,4,8,4,8,U004@161,figure.4
+fig:three-times,A005,5,10,5,10,U006@86,figure.5
+fig:cotangent-transport,A006,6,11,6,11,U007@51,figure.6
+fig:fourier-shifts,A009,7,14,7,14,U008@221 U008@266,figure.7
+fig:support-gap,A010,8,15,8,15,U009@61,figure.8
+fig:linear-return-models,A026,,,9,18,U012@79,figure.9
+fig:return,A011,9,19,10,19,U012@105 U012@128 U012@192,figure.10
+fig:homoclinic,A012,10,21,11,21,U013@109,figure.11
+fig:twist,A013,11,24,12,24,U014@92,figure.12
+fig:angular-closure,A014,12,25,13,25,U014@190 U014@244,figure.13
+fig:persistent-crossing,A015,13,27,14,27,U015@97 U015@126,figure.14
+fig:endpoints,A017,14,30,15,30,U017@59 U018@33,figure.15
+fig:crossings,A019,15,33,16,33,U019@42 U019@124,figure.16
+fig:perturbation,A020,16,35,17,36,U021@18,figure.17
+fig:selection,A021,17,37,18,37,U022@60,figure.18
+fig:closing,A022,18,38,19,39,U023@57 U023@64,figure.19
+fig:quotient,A023,19,40,20,40,U025@11,figure.20

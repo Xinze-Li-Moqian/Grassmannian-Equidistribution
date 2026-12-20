@@ -1,0 +1,69 @@
+﻿key,number,page,file,line,span
+AbbondandoloMajer,1,46,sections/04-rigidity/20-hyperbolic-orbits.tex,184,Sections~1--2
+Almgren,2,46,sections/01-introduction/10-related-work.tex,46,
+Anosov,3,46,sections/01-introduction/10-related-work.tex,12,
+BLP,4,46,sections/03-conjugate-points/20-transport.tex,16,Sections~2 and~4
+BLP,4,46,sections/07-consequences/10-fixed-metrics.tex,11,Lemma~5.2
+BLP,4,46,sections/07-consequences/10-fixed-metrics.tex,36,Lemma~2.2(i)
+Bonahon,5,46,sections/05-currents/10-currents.tex,140,Section~4.1
+Bonahon,5,46,sections/05-currents/10-currents.tex,144,Propositions~4.4 and~4.5
+BonahonCurrents,6,46,sections/05-currents/20-liouville-current.tex,132,Proposition~14
+BM,7,46,sections/01-introduction/10-related-work.tex,21,Question~8.3.3
+ChangPollard,8,46,sections/03-conjugate-points/30-fourier.tex,68,Theorems~1 and~2(iii)
+Chen,9,46,sections/01-introduction/10-related-work.tex,26,Theorem~1.1
+CM,10,46,sections/01-introduction/10-related-work.tex,65,Theorem~1.2 and Corollary~1.5
+Contreras,11,46,sections/04-rigidity/20-hyperbolic-orbits.tex,78,pp.~766--767
+Contreras,11,46,sections/04-rigidity/40-finding-orbit.tex,113,"Theorem~C(i), p.~764"
+Contreras,11,46,sections/04-rigidity/40-finding-orbit.tex,127,(4)
+Contreras,11,46,sections/04-rigidity/40-finding-orbit.tex,137,(3)
+Contreras,11,46,sections/04-rigidity/40-finding-orbit.tex,141,(4)
+Contreras,11,46,sections/04-rigidity/40-finding-orbit.tex,212,pp.~769--770
+CO,12,46,sections/01-introduction/20-outline.tex,68,Theorem~A
+CO,12,46,sections/04-rigidity/40-finding-orbit.tex,23,p.~2
+CO,12,46,sections/04-rigidity/50-density.tex,15,Theorem~A
+CG,13,46,sections/01-introduction/10-related-work.tex,23,Question~8.5(1)
+DRH,14,47,sections/01-introduction/10-related-work.tex,94,Theorem~1.3
+Flaminio,15,47,sections/07-consequences/10-fixed-metrics.tex,7,
+GR,16,47,sections/07-consequences/20-quotient.tex,9,Theorem~A and Definition~4.1
+GR,16,47,sections/07-consequences/20-quotient.tex,31,"Theorem~3.2, Lemmas~3.4--3.5 and Definition~4.1"
+GR,16,47,sections/07-consequences/20-quotient.tex,50,Lemma~3.7 and Corollary~3.8
+GR,16,47,sections/07-consequences/20-quotient.tex,61,Definition~4.1
+GR,16,47,sections/07-consequences/20-quotient.tex,67,Theorems~A and~5.1(vii)
+GR,16,47,sections/07-consequences/20-quotient.tex,69,Corollary~6.4
+GR,16,47,sections/07-consequences/20-quotient.tex,70,"Section~6.1, Proposition~6.2"
+Gromov,17,47,sections/01-introduction/10-related-work.tex,52,
+Guth,18,47,sections/01-introduction/10-related-work.tex,52,
+GL,19,47,sections/01-introduction/10-related-work.tex,74,
+Han,20,47,sections/03-conjugate-points/40-support-proof.tex,7,"Section~2.3, Steps~2--3"
+Han,20,47,sections/04-rigidity/00-opening.tex,15,Theorem~1.1
+Han,20,47,sections/07-consequences/10-fixed-metrics.tex,61,Theorem~1.1
+Hopf,21,47,sections/06-selection/10-minimizers.tex,56,
+IrieDensity,22,47,sections/01-introduction/10-related-work.tex,17,Theorem~1.5
+Irie,23,47,sections/01-introduction/10-related-work.tex,29,Theorem~1.1 and Corollary~1.4
+IrieICM,24,47,sections/01-introduction/00-main-results.tex,72,Section~3.3
+IMN,25,47,sections/01-introduction/10-related-work.tex,56,
+KKW,26,47,sections/04-rigidity/00-opening.tex,13,Conjecture~3
+LiStaffa,27,47,sections/01-introduction/00-main-results.tex,3,
+LiStaffa,27,47,sections/01-introduction/10-related-work.tex,68,
+LiStaffa,27,47,sections/01-introduction/10-related-work.tex,73,Theorem~1.2
+LiStaffa,27,47,sections/02-preliminaries/00-preliminaries.tex,108,Theorem~1.1
+LMN,28,47,sections/01-introduction/10-related-work.tex,53,
+LiuLiu,29,47,sections/01-introduction/00-main-results.tex,4,
+LiuLiu,29,47,sections/01-introduction/10-related-work.tex,32,pp.~3--4
+LiuLiu,29,47,sections/01-introduction/10-related-work.tex,71,
+LiuLiu,29,47,sections/02-preliminaries/00-preliminaries.tex,108,Theorem~1.4
+Mamani,30,47,sections/07-consequences/20-quotient.tex,59,Theorem~6.1
+Mamani,30,47,sections/07-consequences/20-quotient.tex,60,Section~3
+Mamani,30,47,sections/07-consequences/20-quotient.tex,71,Theorem~6.1
+MN,31,47,sections/01-introduction/10-related-work.tex,42,
+MNS,32,47,sections/01-introduction/10-related-work.tex,58,
+Pitts,33,47,sections/01-introduction/10-related-work.tex,46,
+Pugh,34,47,sections/01-introduction/00-main-results.tex,69,
+Rifford,35,47,sections/01-introduction/00-main-results.tex,71,pp.~363--364
+Rifford,35,47,sections/06-selection/30-closing.tex,49,p.~363
+RRHW,36,47,sections/07-consequences/10-fixed-metrics.tex,59,Theorem~1.1
+SS,37,47,sections/01-introduction/10-related-work.tex,47,
+SmaleProblems,38,47,sections/01-introduction/10-related-work.tex,7,Problem~10
+Song,39,47,sections/01-introduction/10-related-work.tex,48,
+Whitney,40,47,sections/04-rigidity/50-density.tex,197,"Section~8, Theorem~1, p.~654"
+Yau,41,47,sections/01-introduction/10-related-work.tex,39,Problem~88

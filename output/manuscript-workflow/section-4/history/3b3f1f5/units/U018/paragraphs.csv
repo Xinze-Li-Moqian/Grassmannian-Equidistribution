@@ -1,0 +1,275 @@
+﻿unit,part,source,old_paragraph,new_paragraph,old_lines,new_lines,action,reason,old,new
+U018,1,sections/05-currents/20-liouville-current.tex,1,1,1–4,1–4,保留,已核对照版本与定稿，段落和源码一致。,"\subsection{Ideal endpoints and the Liouville current}\label{sec:liouville-current}
+Let $g\in\mathcal N$. To read off crossings from the ideal circle, we first
+show that every lifted $g$-line stays at uniformly bounded Hausdorff
+distance from a hyperbolic line.","\subsection{Ideal endpoints and the Liouville current}\label{sec:liouville-current}
+Let $g\in\mathcal N$. To read off crossings from the ideal circle, we first
+show that every lifted $g$-line stays at uniformly bounded Hausdorff
+distance from a hyperbolic line."
+U018,2,sections/05-currents/20-liouville-current.tex,2,2,6–22,6–22,保留,已核对照版本与定稿，段落和源码一致。,"Uniform comparison of the metrics and minimization
+(Lemma~\ref{lem:minimizing}) bound the hyperbolic
+length of each $g$-segment by a fixed multiple $L$ of the
+hyperbolic distance between its endpoints. In normal coordinates
+$(r,u)$ about the hyperbolic line through the endpoints, the metric
+is $\dd r^2+\cosh^2 r\,\dd u^2$. Choose $R>0$ with $\cosh R>2L$.
+An excursion outside $|r|\leq R$ of hyperbolic length $D$
+has projected length at most $D/\cosh R$. Thus
+\[
+    D\leq L(2R+D/\cosh R)\leq 2LR+D/2.
+\]
+Hence the arc stays within a fixed distance $C$ of the line.
+Its projection covers the hyperbolic chord. If the projection
+runs past either endpoint, the corresponding subarc begins and
+ends on the same normal within distance $C$ of the line. Its
+length is therefore at most $2LC$. This proves the uniform
+Hausdorff bound for segments.","Uniform comparison of the metrics and minimization
+(Lemma~\ref{lem:minimizing}) bound the hyperbolic
+length of each $g$-segment by a fixed multiple $L$ of the
+hyperbolic distance between its endpoints. In normal coordinates
+$(r,u)$ about the hyperbolic line through the endpoints, the metric
+is $\dd r^2+\cosh^2 r\,\dd u^2$. Choose $R>0$ with $\cosh R>2L$.
+An excursion outside $|r|\leq R$ of hyperbolic length $D$
+has projected length at most $D/\cosh R$. Thus
+\[
+    D\leq L(2R+D/\cosh R)\leq 2LR+D/2.
+\]
+Hence the arc stays within a fixed distance $C$ of the line.
+Its projection covers the hyperbolic chord. If the projection
+runs past either endpoint, the corresponding subarc begins and
+ends on the same normal within distance $C$ of the line. Its
+length is therefore at most $2LC$. This proves the uniform
+Hausdorff bound for segments."
+U018,3,sections/05-currents/20-liouville-current.tex,3,3,24–36,24–36,保留,已核对照版本与定稿，段落和源码一致。,"Exhaust a $g$-ray by segments and take a limit of the hyperbolic
+chords from its initial point. The bound passes to the limit in
+both directions since points in bounded sets have bounded parameters
+by metric comparison and minimization. Distinct hyperbolic rays
+from a point separate, so the limiting ray is unique. The $g$-ray
+converges to its ideal endpoint. The two
+ends of a line are distinct, since otherwise arbitrarily distant
+points on opposite rays would stay a bounded distance apart.
+Exhaustion by segments now gives the asserted bound for lines
+(Figure~\ref{fig:endpoints}(a)).
+The endpoint maps are continuous in the initial vector by the
+same subsequence argument, using continuous dependence on compact
+time intervals.","Exhaust a $g$-ray by segments and take a limit of the hyperbolic
+chords from its initial point. The bound passes to the limit in
+both directions since points in bounded sets have bounded parameters
+by metric comparison and minimization. Distinct hyperbolic rays
+from a point separate, so the limiting ray is unique. The $g$-ray
+converges to its ideal endpoint. The two
+ends of a line are distinct, since otherwise arbitrarily distant
+points on opposite rays would stay a bounded distance apart.
+Exhaustion by segments now gives the asserted bound for lines
+(Figure~\ref{fig:endpoints}(a)).
+The endpoint maps are continuous in the initial vector by the
+same subsequence argument, using continuous dependence on compact
+time intervals."
+U018,4,sections/05-currents/20-liouville-current.tex,4,4,38–48,38–48,保留,已核对照版本与定稿，段落和源码一致。,"We must still exclude two distinct $g$-rays from $x$ with the
+same ideal endpoint. If there were two, uniqueness of segments
+would make their union with the common endpoint a Jordan curve
+in the closed disk. Its interior lies in the open disk and its
+closure meets the ideal circle only at that endpoint. An open
+sector of directions at $x$ points into the interior. The rays in
+this sector cannot cross either bounding ray, so they all tend to
+the same endpoint. Thus the entire sector lies in a tube of fixed
+width about a single hyperbolic ray. Up to $g$-radius $T$ the tube
+is truncated at hyperbolic distance $O(T+1)$, so the sector has
+$g$-area $O(T+1)$ by metric comparison.","We must still exclude two distinct $g$-rays from $x$ with the
+same ideal endpoint. If there were two, uniqueness of segments
+would make their union with the common endpoint a Jordan curve
+in the closed disk. Its interior lies in the open disk and its
+closure meets the ideal circle only at that endpoint. An open
+sector of directions at $x$ points into the interior. The rays in
+this sector cannot cross either bounding ray, so they all tend to
+the same endpoint. Thus the entire sector lies in a tube of fixed
+width about a single hyperbolic ray. Up to $g$-radius $T$ the tube
+is truncated at hyperbolic distance $O(T+1)$, so the sector has
+$g$-area $O(T+1)$ by metric comparison."
+U018,5,sections/05-currents/20-liouville-current.tex,5,5,50–53,50–53,保留,已核对照版本与定稿，段落和源码一致。,"In fact the area of every open sector grows faster than linearly.
+Along each ray let $z\in S^gM$ be the projection of its initial
+vector. The polar area density is $B_{z,0}$ from \eqref{eq:jacobi},
+and both $B_{z,0}$ and $B_{z,-1}$ are positive for $t>0$.","In fact the area of every open sector grows faster than linearly.
+Along each ray let $z\in S^gM$ be the projection of its initial
+vector. The polar area density is $B_{z,0}$ from \eqref{eq:jacobi},
+and both $B_{z,0}$ and $B_{z,-1}$ are positive for $t>0$."
+U018,6,sections/05-currents/20-liouville-current.tex,6,6,55–69,55–69,保留,已核对照版本与定稿，段落和源码一致。,"To bound the area from below, we first bound the integral of
+$B_{z,0}^{-2}$ from above. Integrating the Wronskian identity
+$(B_{z,-1}/B_{z,0})'=-B_{z,-1}(0)/B_{z,0}^2$
+and applying H\""older's inequality to
+$1=B_{z,0}^{2/3}(B_{z,0}^{-2})^{1/3}$, we obtain
+\[
+    \int_1^T B_{z,0}^{-2}\,\dd t\leq
+    \frac{B_{z,-1}(1)}{B_{z,-1}(0)B_{z,0}(1)},\qquad
+    (T-1)^3\leq\left(\int_1^T B_{z,0}\,\dd t\right)^2
+                   \int_1^T B_{z,0}^{-2}\,\dd t
+\]
+for $T>1$. The first bound is uniform by compactness of the
+circle of directions at $x$. Thus $\int_1^T B_{z,0}\,\dd t\ge
+c(T-1)^{3/2}$ uniformly in the direction. Integrating over the
+sector contradicts the linear area bound.","To bound the area from below, we first bound the integral of
+$B_{z,0}^{-2}$ from above. Integrating the Wronskian identity
+$(B_{z,-1}/B_{z,0})'=-B_{z,-1}(0)/B_{z,0}^2$
+and applying H\""older's inequality to
+$1=B_{z,0}^{2/3}(B_{z,0}^{-2})^{1/3}$, we obtain
+\[
+    \int_1^T B_{z,0}^{-2}\,\dd t\leq
+    \frac{B_{z,-1}(1)}{B_{z,-1}(0)B_{z,0}(1)},\qquad
+    (T-1)^3\leq\left(\int_1^T B_{z,0}\,\dd t\right)^2
+                   \int_1^T B_{z,0}^{-2}\,\dd t
+\]
+for $T>1$. The first bound is uniform by compactness of the
+circle of directions at $x$. Thus $\int_1^T B_{z,0}\,\dd t\ge
+c(T-1)^{3/2}$ uniformly in the direction. Integrating over the
+sector contradicts the linear area bound."
+U018,7,sections/05-currents/20-liouville-current.tex,7,7,71–74,71–74,保留,已核对照版本与定稿，段落和源码一致。,"Consequently, two distinct intersecting $g$-lines have four
+distinct endpoints. They meet transversely and only once, so
+their endpoints alternate on the ideal circle. Conversely, linked
+endpoints force a crossing by separation in the disk.","Consequently, two distinct intersecting $g$-lines have four
+distinct endpoints. They meet transversely and only once, so
+their endpoints alternate on the ideal circle. Conversely, linked
+endpoints force a crossing by separation in the disk."
+U018,8,sections/05-currents/20-liouville-current.tex,8,8,76–83,76–83,保留,已核对照版本与定稿，段落和源码一致。,"To construct the \emph{Liouville current} $C_g$, we use
+$\Liouville{g}/(2\pi)$ on $S^gM$. It has mass $\Ar{g}$ and satisfies
+$\pi_\#(\Liouville{g}/(2\pi))=\dd\Ar{g}$.
+Lift this measure locally to $S^g\widetilde M$, where the flow
+acts freely and properly by minimization. In flow boxes, translation
+invariance factors the lift into arclength and a transverse measure
+on oriented lines. The transverse measures agree under changes of section.
+We sum over the two orientations and push forward by the endpoint map.","To construct the \emph{Liouville current} $C_g$, we use
+$\Liouville{g}/(2\pi)$ on $S^gM$. It has mass $\Ar{g}$ and satisfies
+$\pi_\#(\Liouville{g}/(2\pi))=\dd\Ar{g}$.
+Lift this measure locally to $S^g\widetilde M$, where the flow
+acts freely and properly by minimization. In flow boxes, translation
+invariance factors the lift into arclength and a transverse measure
+on oriented lines. The transverse measures agree under changes of section.
+We sum over the two orientations and push forward by the endpoint map."
+U018,9,sections/05-currents/20-liouville-current.tex,9,9,85–89,85–89,保留,已核对照版本与定稿，段落和源码一致。,"The construction is equivariant. To see local finiteness, take a compact
+set of endpoint pairs. The corresponding hyperbolic lines all meet
+a common compact ball, so the $g$-lines meet a fixed enlargement
+of this ball. Each spends at least a unit of time in a further
+enlargement of finite Liouville mass.","The construction is equivariant. To see local finiteness, take a compact
+set of endpoint pairs. The corresponding hyperbolic lines all meet
+a common compact ball, so the $g$-lines meet a fixed enlargement
+of this ball. Each spends at least a unit of time in a further
+enlargement of finite Liouville mass."
+U018,10,sections/05-currents/20-liouville-current.tex,10,10,91–98,91–98,保留,已核对照版本与定稿，段落和源码一致。,"Across an arc of $g$-arclength $\dd s$, the transverse density on
+unoriented lines at angle $\theta$ is
+\begin{equation}\label{eq:crofton-density}
+    \frac{1}{\pi}\sin\theta\,\dd\theta\,\dd s,\qquad 0<\theta<\pi.
+\end{equation}
+The normal speed is $|\sin\theta|$, and each orientation
+contributes a factor $1/(2\pi)$. Integration in $\theta$ thus
+yields $2/\pi$ per unit of arclength.","Across an arc of $g$-arclength $\dd s$, the transverse density on
+unoriented lines at angle $\theta$ is
+\begin{equation}\label{eq:crofton-density}
+    \frac{1}{\pi}\sin\theta\,\dd\theta\,\dd s,\qquad 0<\theta<\pi.
+\end{equation}
+The normal speed is $|\sin\theta|$, and each orientation
+contributes a factor $1/(2\pi)$. Integration in $\theta$ thus
+yields $2/\pi$ per unit of arclength."
+U018,11,sections/05-currents/20-liouville-current.tex,11,11,100–106,100–106,保留,已核对照版本与定稿，段落和源码一致。,"To compute the intersection in Definition~\ref{def:currents},
+we can choose representatives by the actual crossing of the
+$g$-lines. Indeed, a deck transformation fixing a linked pair
+would fix the crossing point of the two auxiliary hyperbolic
+lines, so the action on linked pairs is free. The preimage of a
+fundamental domain under the endpoint maps is therefore itself
+a fundamental domain, even if several lines share endpoints.","To compute the intersection in Definition~\ref{def:currents},
+we can choose representatives by the actual crossing of the
+$g$-lines. Indeed, a deck transformation fixing a linked pair
+would fix the crossing point of the two auxiliary hyperbolic
+lines, so the action on linked pairs is free. The preimage of a
+fundamental domain under the endpoint maps is therefore itself
+a fundamental domain, even if several lines share endpoints."
+U018,12,sections/05-currents/20-liouville-current.tex,12,12,108–123,108–123,保留,已核对照版本与定稿，段落和源码一致。,"For $i(c,C_g)$ we integrate
+\eqref{eq:crofton-density} along one full period of a lifted
+$g$-geodesic in $c$. The corresponding deck transformation
+$\delta$ fixes its two ideal endpoints. Labelling the translates
+by cosets of $\langle\delta\rangle$ counts each ideal axis with
+the prescribed multiplicity, even for a power. For $i(C_g,C_g)$
+we integrate against the transverse measure of the first line
+times arclength, of total mass $\Ar{g}$ downstairs. Hence
+\begin{equation}\label{eq:crofton}
+    i(c,C_g)=\frac2\pi\Len{g}(c),\qquad
+    i(C_g,C_g)=\frac2\pi\Ar{g}.
+\end{equation}
+Thus marked length extends continuously to currents by
+\begin{equation}\label{eq:length-current}
+    \Len{g}(\alpha)=\frac{\pi}{2}i(\alpha,C_g).
+\end{equation}","For $i(c,C_g)$ we integrate
+\eqref{eq:crofton-density} along one full period of a lifted
+$g$-geodesic in $c$. The corresponding deck transformation
+$\delta$ fixes its two ideal endpoints. Labelling the translates
+by cosets of $\langle\delta\rangle$ counts each ideal axis with
+the prescribed multiplicity, even for a power. For $i(C_g,C_g)$
+we integrate against the transverse measure of the first line
+times arclength, of total mass $\Ar{g}$ downstairs. Hence
+\begin{equation}\label{eq:crofton}
+    i(c,C_g)=\frac2\pi\Len{g}(c),\qquad
+    i(C_g,C_g)=\frac2\pi\Ar{g}.
+\end{equation}
+Thus marked length extends continuously to currents by
+\begin{equation}\label{eq:length-current}
+    \Len{g}(\alpha)=\frac{\pi}{2}i(\alpha,C_g).
+\end{equation}"
+U018,13,sections/05-currents/20-liouville-current.tex,13,13,125–143,125–143,保留,已核对照版本与定稿，段落和源码一致。,"\begin{lemma}\label{lem:length-bound}
+For $g,h\in\mathcal N$ we have
+\begin{equation}\label{eq:length-bound}
+    \Len{h}(C_g)\leq\frac1{2\pi}\int_{S^gM}|v|_h\,\dd\Liouville{g}(x,v).
+\end{equation}
+In particular, if $h=e^{2f}g$, then
+\begin{equation}\label{eq:conformal-bound}
+    \Len{h}(C_g)\leq\int_M e^f\,\dd\Ar{g}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+For different metrics we use the crossing count as an upper
+bound. Linked endpoints still force a $g$-line and an $h$-line
+to meet, but the crossing need no longer be unique.
+For a fixed $g$-line
+the tangent $h$-lines have transverse measure zero, as they form
+the image of a smooth one-parameter family in the two-dimensional
+space of $h$-lines. Thus almost every linked pair has at least
+one transverse crossing.","\begin{lemma}\label{lem:length-bound}
+For $g,h\in\mathcal N$ we have
+\begin{equation}\label{eq:length-bound}
+    \Len{h}(C_g)\leq\frac1{2\pi}\int_{S^gM}|v|_h\,\dd\Liouville{g}(x,v).
+\end{equation}
+In particular, if $h=e^{2f}g$, then
+\begin{equation}\label{eq:conformal-bound}
+    \Len{h}(C_g)\leq\int_M e^f\,\dd\Ar{g}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+For different metrics we use the crossing count as an upper
+bound. Linked endpoints still force a $g$-line and an $h$-line
+to meet, but the crossing need no longer be unique.
+For a fixed $g$-line
+the tangent $h$-lines have transverse measure zero, as they form
+the image of a smooth one-parameter family in the two-dimensional
+space of $h$-lines. Thus almost every linked pair has at least
+one transverse crossing."
+U018,14,sections/05-currents/20-liouville-current.tex,14,14,145–157,145–157,保留,已核对照版本与定稿，段落和源码一致。,"Mark a transverse crossing and count these marked pairs modulo
+the deck group. This bounds $i(C_g,C_h)$ from above, since over a
+fundamental domain of linked pairs we count each pair once per
+crossing and we also admit unlinked pairs. Transverse crossings
+are locally smooth graphs over pairs of lines, so we can integrate
+this count in countably many charts. Choosing representatives by
+the marked point, we apply \eqref{eq:crofton-density} for $h$
+along the $g$-line. Integrating in angle yields $2|v|_h/\pi$
+per unit of $g$-arclength. Integrating against the first transverse
+measure and using \eqref{eq:length-current} proves
+\eqref{eq:length-bound}. For $h=e^{2f}g$ we have $|v|_h=e^f$
+on $S^gM$.
+\end{proof}","Mark a transverse crossing and count these marked pairs modulo
+the deck group. This bounds $i(C_g,C_h)$ from above, since over a
+fundamental domain of linked pairs we count each pair once per
+crossing and we also admit unlinked pairs. Transverse crossings
+are locally smooth graphs over pairs of lines, so we can integrate
+this count in countably many charts. Choosing representatives by
+the marked point, we apply \eqref{eq:crofton-density} for $h$
+along the $g$-line. Integrating in angle yields $2|v|_h/\pi$
+per unit of $g$-arclength. Integrating against the first transverse
+measure and using \eqref{eq:length-current} proves
+\eqref{eq:length-bound}. For $h=e^{2f}g$ we have $|v|_h=e^f$
+on $S^gM$.
+\end{proof}"

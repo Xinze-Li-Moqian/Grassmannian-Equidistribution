@@ -1,0 +1,35 @@
+ M overleaf/figures/equidistribution.tex
+ M overleaf/macros.tex
+ M overleaf/main.tex
+ M overleaf/references.tex
+ M overleaf/sections/01-introduction.tex
+ M overleaf/sections/02-preliminaries.tex
+ M overleaf/sections/03-conjugate-points.tex
+ M overleaf/sections/04-rigidity.tex
+ M overleaf/sections/05-currents.tex
+ M overleaf/sections/06-selection.tex
+ M overleaf/sections/07-consequences.tex
+?? archive/notes/poincare-return.html
+?? archive/notes/section-coordinates.html
+?? archive/notes/transverse-disk.html
+?? generated_images/
+?? output/
+?? overleaf/figures/angular-closure.tex
+?? overleaf/figures/closing.tex
+?? overleaf/figures/cover.tex
+?? overleaf/figures/crossing.tex
+?? overleaf/figures/crossings.tex
+?? overleaf/figures/density.tex
+?? overleaf/figures/duality.tex
+?? overleaf/figures/endpoints.tex
+?? overleaf/figures/lifts.tex
+?? overleaf/figures/metric-space.tex
+?? overleaf/figures/modes.tex
+?? overleaf/figures/perturbation.tex
+?? overleaf/figures/quotient.tex
+?? overleaf/figures/radial.tex
+?? overleaf/figures/selection.tex
+?? overleaf/figures/support-gap.tex
+?? overleaf/figures/three-times.tex
+?? overleaf/figures/transport.tex
+?? overleaf/figures/twist.tex

@@ -1,0 +1,111 @@
+\subsection{Proof of Proposition~\ref{prop:support}}\label{sec:support-proof}
+
+\begin{proof}
+Suppose first that $M$ is oriented.
+Let $F$ be given by \eqref{eq:positive-modes} with $f=\mu$.
+By Lemma~\ref{lem:positive-modes}, $XF=0$ and $\Real F=\mu$. This is the
+positive-mode construction used by Han~\cite[Section~2.3,
+Steps~2--3]{Han}. Here we use the angular derivative of
+$\Imag F$ to detect gaps in the support of $\mu$.
+
+We claim that $\langle -V(\Imag F),\psi\rangle\geq
+\int\psi\,\dd\LiouvilleProb{g}$ for every smooth $\psi\geq0$ with
+$\int\psi\,\dd\mu=0$. For $t\in\R/(2\pi\mathbb Z)$ set
+\[
+ A(t)=\int\psi\circ\exp(tV)\,\dd\mu,\qquad
+ a_j=\int_0^{2\pi} A(t)\cos(2jt)\,\frac{\dd t}{2\pi}.
+\]
+By reversal symmetry $A$ is $\pi$-periodic and the odd modes of
+$\mu$ vanish. By the transpose formula for $\mu_{2j}$, followed by integration
+by parts in $t$, we have
+\[
+ \langle\mu_{2j},V\psi\rangle
+ =\int_0^{2\pi} A'(t)e^{2ijt}\,\frac{\dd t}{2\pi}
+ =-2ij\int_0^{2\pi} A(t)e^{2ijt}\,\frac{\dd t}{2\pi}.
+\]
+Taking imaginary parts and using the factor $2$ in
+\eqref{eq:positive-modes} gives
+\[
+ \langle -V(\Imag F),\psi\rangle=-4\sum_{j\geq1}j a_j.
+\]
+To see the sign of this sum, observe that it would telescope
+if we could write $-4a_j$ as a second difference.
+Since $4\sin^2t=2-2\cos(2t)$, we consider
+\[
+ B(t)=\frac{A(t)}{\sin^2t},\qquad
+ b_j=\int_0^{2\pi} B(t)\cos(2jt)\,\frac{\dd t}{2\pi}.
+\]
+As $A$ is smooth, nonnegative and zero at $0$, it vanishes to
+at least second order at every multiple of $\pi$. Thus $B$
+extends smoothly. Now $-4a_j=b_{j-1}-2b_j+b_{j+1}$, so
+\[
+ -4\sum_{j=1}^N j a_j=b_0-(N+1)b_N+Nb_{N+1}.
+\]
+By rapid decay of the $b_j$, the sum tends to
+\[
+ b_0=\int_0^{2\pi}B(t)\,\frac{\dd t}{2\pi}
+ \geq\int_0^{2\pi}A(t)\,\frac{\dd t}{2\pi}
+ =\int\psi\,\dd\LiouvilleProb{g},
+\]
+where the last equality follows from $\mu_0=1$.
+
+Suppose $z\in\mathcal K_g\setminus\supp\mu$.
+On a neighborhood $U\subset S^gM\setminus\supp\mu$
+of $z$ we have $\sum_{t\in E}c_tY_t=0$ with smooth $c_t>0$ by
+Lemma~\ref{lem:jacobi-transport}.
+Choose $\psi\in C_c^\infty(U)$ with $\psi\geq0$ and $\psi(z)>0$,
+and extend each $c_t\psi$ by zero. For $t\in E$ set
+$\chi_t=(c_t\psi)\circ\geoflow{g}{-t}$. Since $c_t>0$ and
+$\supp\mu$ is flow invariant,
+$\supp\chi_t=\geoflow{g}{t}(\supp\psi)$ still lies outside
+$\supp\mu$ (Figure~\ref{fig:support-gap}). Thus each $\chi_t$ is an
+admissible test for the preceding estimate.
+
+\begin{figure}[!ht]
+\centering
+\input{figures/03-conjugate-points/40-support-proof/10-support-gap}
+\caption{Transport of a test function in a gap of $\supp\mu$ (schematic).
+(a) The black arcs represent the slice of $\supp\mu$ over $x=\pi(z)$.
+Both $\supp\psi$ and its reversal avoid this set.
+(b) The supports of $\chi_t=(c_t\psi)\circ\geoflow{g}{-t}$ in
+unfolded flow coordinates, drawn for $0<s<t_-<t_+$.
+The times need not be positive and the supports in $S^gM$ may overlap.}
+\label{fig:support-gap}
+\end{figure}
+The coefficients $c_t$ vary with the initial vector, so we
+must differentiate the products $c_t\psi$. Since rotations and
+the flow preserve $\LiouvilleProb{g}$, each $Y_t=(\geoflow{g}{t})^*V$ is divergence free.
+Taking the divergence of $\sum_{t\in E}(c_t\psi)Y_t=0$ gives
+$\sum_{t\in E}Y_t(c_t\psi)=0$. By the chain rule,
+$Y_t(c_t\psi)=(V\chi_t)\circ\geoflow{g}{t}$.
+Using flow invariance of $\Imag F$ and of $\LiouvilleProb{g}$, we obtain
+\[
+ \begin{aligned}
+ 0&=\sum_{t\in E}\langle\Imag F,Y_t(c_t\psi)\rangle
+  =\sum_{t\in E}\langle -V(\Imag F),\chi_t\rangle\\
+  &\geq\sum_{t\in E}\int\chi_t\,\dd\LiouvilleProb{g}
+   =\sum_{t\in E}\int c_t\psi\,\dd\LiouvilleProb{g}>0,
+ \end{aligned}
+\]
+a contradiction.
+
+If $M$ is nonorientable, let $\widehat\mu\in\mathcal P_{\widehat g}$
+be the equal-weight lift to the orientation double cover as in
+Lemma~\ref{lem:orientation-lift}. Since the covering is a local
+isometry, the normal Jacobi equation is unchanged along either
+lift of a geodesic. Hence
+$\Pi^{-1}(\mathcal K_g)=\mathcal K_{\widehat g}$.
+The oriented case and $\Pi_\#\widehat\mu=\mu$ now give
+\[
+    \mathcal K_g=\Pi(\mathcal K_{\widehat g})
+    \subseteq\Pi(\supp\widehat\mu)\subseteq\supp\mu.\qedhere
+\]
+\end{proof}
+
+The constant $1$ in the estimate for $-V(\Imag F)$ is sharp. Consider the
+flat torus in Figure~\ref{fig:equidistribution}(a), with normalized
+area times the equal mixture of the two horizontal directions.
+For nonzero nonnegative angular tests
+supported in shrinking neighborhoods of the vertical directions,
+$A$ is supported where $\sin^2 t$ tends uniformly to $1$. Thus
+$\int_0^{2\pi}B(t)\,\dd t/\int_0^{2\pi}A(t)\,\dd t\to1$.

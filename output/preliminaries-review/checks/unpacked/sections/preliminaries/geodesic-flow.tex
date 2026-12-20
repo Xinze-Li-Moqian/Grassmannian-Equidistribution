@@ -1,0 +1,154 @@
+\subsection{Geodesic flow and conjugate points}\label{sec:flow}
+
+
+Fix a metric $g$. The unit tangent bundle and its projection are
+\[
+ S^gM=\{(x,v)\in TM:|v|_g=1\},\qquad
+ \pi:S^gM\longrightarrow M,\quad (x,v)\longmapsto x.
+\]
+The fiber $S_x^gM$ is the circle of unit vectors at $x$.
+For $z=(x,v)\in S^gM$, let $\gamma_z$ solve the geodesic equation
+$\nabla_t\dot\gamma_z=0$ with $\gamma_z(0)=x$ and $\dot\gamma_z(0)=v$.
+Here $\nabla_t$ is covariant differentiation along the curve for
+the Levi-Civita connection of $g$. The speed stays equal to one.
+Since $M$ is compact, the solution exists for all time.
+
+The geodesic flow records both position and velocity. Its time maps
+and generating vector field are
+\[
+ \geoflow gt(z)=(\gamma_z(t),\dot\gamma_z(t)),\qquad
+ X(z)=\left.\frac{\dd}{\dd t}\right|_{t=0}\geoflow gt(z).
+\]
+In particular $D_z\pi(X(z))=v$, so $X$ never vanishes.
+Velocity reversal $R(x,v)=(x,-v)$ traces the same geodesic in
+the opposite direction. Uniqueness of the initial value problem gives
+\[
+ \gamma_{Rz}(t)=\gamma_z(-t),\qquad
+ R\circ\geoflow gt=\geoflow g{-t}\circ R.
+\]
+Figure~\ref{fig:lifts} shows how the two lifts of a segment are
+related by reversing time.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/lifts}
+\caption{Let $z=(x,v)$ and $z_t=\geoflow gt z$.
+The lifted velocities lie at antipodal points in each fiber.
+Forward time carries $z$ to $z_t$ and $Rz_t$ to $Rz$.}
+\label{fig:lifts}
+\end{figure}
+
+\subsubsection{Geodesic variations and Jacobi fields}
+How does a change in the initial data affect the position at time $t$?
+Let $F(s,t)$ be a smooth family of geodesics in the variable $t$,
+with $F(0,t)=\gamma(t)$. For now the speeds may vary with $s$.
+The field $J(t)=\partial_s F(0,t)$ measures the first variation of
+position. To find its equation, use the curvature convention
+\[
+ \CurvatureTensor g(U,V)W
+ =\nabla_U\nabla_V W-\nabla_V\nabla_U W-\nabla_{[U,V]}W.
+\]
+Since the connection is torsion free, $\nabla_s\partial_tF=
+\nabla_t\partial_sF$. Differentiating the geodesic equation gives
+\[
+ 0=\nabla_s\nabla_t\partial_tF
+   =\nabla_t^2\partial_sF+
+     \CurvatureTensor g(\partial_sF,\partial_tF)\partial_tF.
+\]
+
+\begin{definition}[Jacobi fields]\label{def:jacobi}
+A vector field $J$ along a geodesic $\gamma$ is a \emph{Jacobi field}
+if it satisfies
+\[
+ \nabla_t^2J+\CurvatureTensor g(J,\dot\gamma)\dot\gamma=0.
+\]
+\end{definition}
+
+Conversely, every solution arises from a geodesic variation.
+Choose a curve of initial points with velocity $J(0)$ and a field
+of initial velocities along it with value $\dot\gamma(0)$ and
+covariant derivative $\nabla_tJ(0)$ at $s=0$. These data can be
+prescribed independently in a parallel frame along the curve of
+initial points. The resulting variation field has the same initial
+data as $J$, hence agrees with it by uniqueness.
+
+Along a unit-speed geodesic choose a parallel unit normal $N(t)$
+on the parameter line. This requires no orientation of $M$.
+Write $J=a\dot\gamma+jN$. Since the frame is parallel and
+$\CurvatureTensor g(N,\dot\gamma)\dot\gamma=K_g(\gamma)N$,
+where $K_g$ denotes Gaussian curvature, the vector equation becomes
+\[
+ 0=a''\dot\gamma+\bigl(j''+K_g(\gamma)j\bigr)N.
+\]
+Thus $a$ is affine in $t$, and the normal component satisfies the
+\emph{scalar Jacobi equation}
+\begin{equation}\label{eq:scalar-jacobi}
+ j''(t)+K_g(\gamma(t))j(t)=0.
+\end{equation}
+For a variation through unit-speed geodesics the tangential
+component is constant, since
+\[
+ a'(t)=\langle\nabla_t J,\dot\gamma\rangle_g
+ =\left.\frac12\partial_s|\partial_tF|_g^2\right|_{s=0}=0.
+\]
+
+\subsubsection{Conjugate times and the space of metrics}
+Two times $s<t$ are \emph{conjugate} along $\gamma$ if a nonzero
+Jacobi field vanishes at both times. The corresponding points are
+called conjugate along this segment. The tangential component of
+such a field is affine with two zeros and hence vanishes identically.
+It therefore suffices to look for a nonzero solution of
+\eqref{eq:scalar-jacobi} vanishing at $s$ and $t$.
+
+\begin{definition}[The conjugate region]\label{def:conjugate}
+The conjugate region of $g$ is
+\[
+ \Kset_g=\{z\in S^gM:\gamma_z\text{ has a pair of conjugate times}\}.
+\]
+Neither time has to be zero. The corresponding sets of metrics are
+\[
+ \Conj=\{g:\Kset_g\ne\varnothing\},\qquad
+ \Noc=\{g:\Kset_g=\varnothing\}.
+\]
+For $\ConfClass{g}\in\Conf(M)$ the metrics in this class that
+remain free of conjugate points under small conformal perturbations
+form the relative interior
+\[
+ \IntN{g}=\Int_{\ConfClass{g}}\bigl(\Noc\cap\ConfClass{g}\bigr).
+\]
+\end{definition}
+
+\begin{lemma}\label{lem:conjugate-open}
+The region $\Kset_g$ is open and invariant under the geodesic flow
+and reversal. The set $\Conj$ is open, and for every
+$\ConfClass{g}\in\Conf(M)$ the union
+$(\Conj\cap\ConfClass{g})\cup\IntN{g}$ is open and dense
+in $\ConfClass{g}$.
+\end{lemma}
+\begin{proof}
+Suppose $z=(x,v)\in\Kset_g$ and choose conjugate times $s<t$.
+A nonzero scalar solution vanishing at $s$ has nonzero derivative
+there. Rescale it so that $j(s)=0$ and $j'(s)=1$.
+The zero at $t$ is simple by uniqueness. Choose two times in $(s,\infty)$
+on opposite sides of $t$ at which $j$ has opposite
+signs. These signs persist under small changes of the initial vector and
+of the metric, by continuous dependence of the geodesic and
+scalar Jacobi equations. For a nearby metric $h$ use $(x,v/|v|_h)$ in place of
+$z=(x,v)$. The perturbed solution still vanishes at $s$ and has a
+second zero between the two chosen times. This proves both
+openness assertions. Translation and
+reversal of time preserve the existence of the two zeros.
+Finally every relatively open set in $\ConfClass{g}$ disjoint
+from $\Conj$ lies in $\IntN{g}$ (Figure~\ref{fig:metric-space}).
+\end{proof}
+
+\begin{figure}[!htb]
+\centering
+\input{figures/metric-space}
+\caption{The topology is relative to $\ConfClass{g}$. Every relative
+neighborhood $U$ of a boundary metric $g$ contains a metric $h$
+with conjugate points. The boundary is schematic. The relative
+interior $\IntN{g}$ may be empty. The two arguments on the right supply dense
+conditions within this same class.}
+\label{fig:metric-space}
+\end{figure}

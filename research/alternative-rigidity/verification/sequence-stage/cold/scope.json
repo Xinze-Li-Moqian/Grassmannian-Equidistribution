@@ -1,0 +1,29 @@
+{
+  "old": 2734,
+  "alternative": 1596,
+  "shared": 1353,
+  "oldOnly": 1381,
+  "newOnly": 243,
+  "newModules": 70,
+  "newSourceLines": 8611,
+  "files": 632,
+  "lines": 115443,
+  "originalTheorems": [
+    "Grassmannian.theorem11",
+    "Grassmannian.corollary12",
+    "Grassmannian.theorem13",
+    "Grassmannian.theorem14"
+  ],
+  "projectInputs": [
+    "Grassmannian.Surfaces.externalBonahon",
+    "Grassmannian.Surfaces.externalGenericJets",
+    "Grassmannian.Surfaces.externalHomoclinics",
+    "Grassmannian.Surfaces.externalLiStaffa",
+    "Grassmannian.Surfaces.externalSingularSupport",
+    "Grassmannian.Surfaces.externalStableGraph",
+    "Grassmannian.Surfaces.externalUniqueContinuation",
+    "Grassmannian.Surfaces.externalWhitneyApproximation",
+    "Grassmannian.Surfaces.externalWhitneyEmbedding"
+  ],
+  "addedImports": 5
+}

@@ -1,0 +1,36 @@
+--- 原稿/sections/06-selection/20-selection.tex
++++ 小样/sections/06-selection/20-selection.tex
+@@ -42,17 +42,24 @@
+ on $B$. The quadratic term makes zero the unique maximizer of
+ the limiting function.
+ 
+-To see that $t_n\to0$, pass to any subsequence along which
+-$t_n\to a$. Comparing lengths in $g_{t_n}$ and $g_a$ and taking
+-infima over $c_n$, we obtain
++Take a subsequence along which $t_n\to a\in B$. The current
++limit above applies at the fixed parameter $a$. To compare it
++with the maximum, observe that the ratio of the two line elements
++is $e^{(t_n-a)\cdot f}$. Taking infima over representatives of
++$c_n$ gives
+ \[
+- \left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|\le\|(t_n-a)\cdot f\|_\infty .
++ \left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|
++ \leq\|(t_n-a)\cdot f\|_\infty .
+ \]
+-Hence $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(C_g)$ along this subsequence.
+-Since $Q_n(t_n)\ge Q_n(0)\to0$, we have $0\le-|a|^2$.
+-Thus $t_n\to0$, and for large $n$ the maximum lies in the
+-interior of $B$. All $m$ derivatives then vanish at the same point
+-(Figure~\ref{fig:selection}). Setting $\partial_{t_i}Q_n(t_n)=0$ and using
++Thus $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(C_g)$ along this subsequence.
++Passing to the limit in $Q_n(0)\leq Q_n(t_n)$ gives
++\[
++ 0\leq\Len{g_a}(C_g)-\int_M e^{a\cdot f}\,\dd\Ar{g}-|a|^2
++ \leq -|a|^2.
++\]
++Every accumulation point is therefore zero. Since $B$ is compact,
++$t_n\to0$, so for large $n$ all $m$ partial derivatives vanish
++at the same interior point $t_n$ (Figure~\ref{fig:selection}). Setting $\partial_{t_i}Q_n(t_n)=0$ and using
+ \eqref{eq:length-variation}, we find for $1\le i\le m$ that
+ \begin{equation}\label{eq:moments}
+  w_n\int_{\gamma_{c_n}(g_{t_n})} f_i\,\dd s_{g_{t_n}}

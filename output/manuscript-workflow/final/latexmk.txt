@@ -1,0 +1,1940 @@
+Rc files read:
+  NONE
+Latexmk: This is Latexmk, John Collins, 15 June 2025. Version 4.87.
+No existing .aux file, so I'll make a simple one, and require run of *latex.
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Category 'other':
+  Rerun of 'pdflatex' forced or previously required:
+    Reason or flag: 'Initial setup'
+
+------------
+Run number 1 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -file-line-error -recorder -output-directory="/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final"  "main.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amscls/amsart.cls
+Document Class: amsart 2020/05/29 v2.20.6
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/lmodern.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pdfx/glyphtounicode-cmr.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/mathtools/mathtools.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/calc.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/mathtools/mhsetup.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/enumitem/enumitem.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype.sty
+(/Users/moqian/Library/texmf/tex/latex/etoolbox/etoolbox.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.te
+x)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+) (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/pgf.revision.tex)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfil
+tered.code.tex))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.d
+ef
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-p
+df.def)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.
+code.tex))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.
+tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic
+.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigo
+nometric.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.rando
+m.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.compa
+rison.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round
+.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integ
+erarithmetics.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex)
+) (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.co
+de.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconst
+ruct.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage
+.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.co
+de.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicst
+ate.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransform
+ations.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.cod
+e.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.c
+ode.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathproce
+ssing.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.co
+de.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.cod
+e.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.cod
+e.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.co
+de.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretranspare
+ncy.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.
+tex)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.cod
+e.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.
+tex)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
+-0-65.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
+-1-18.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex)
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex))
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.cod
+e.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothan
+dlers.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.cod
+e.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibrarytopaths.code.tex)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.
+meta.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.s
+ty (/usr/local/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/url/url.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/local/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+))) (./macros.tex) (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/t1lmr.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/m
+ain.aux) (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/ot1lmr.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omllmm.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omslmsy.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omxlmex.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+No file main.toc.
+(./sections/01-introduction/index.tex
+(./sections/01-introduction/00-main-results.tex
+
+LaTeX Warning: Citation `LiStaffa' on page 1 undefined on input line 3.
+
+
+LaTeX Warning: Citation `LiuLiu' on page 1 undefined on input line 4.
+
+
+LaTeX Warning: Reference `fig:equidistribution' on page 1 undefined on input li
+ne 14.
+
+
+LaTeX Warning: Reference `fig:equidistribution' on page 1 undefined on input li
+ne 16.
+
+(./figures/01-introduction/00-main-results/10-equidistribution.tex) [1{/usr/loc
+al/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texliv
+e/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}{/usr/local/texlive/2026/texmf-d
+ist/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/local/texlive/2026/texmf-dist/fonts/
+enc/dvips/lm/lm-mathsy.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/
+lm/lm-rm.enc}]
+
+LaTeX Warning: Reference `thm:main' on page 2 undefined on input line 67.
+
+
+LaTeX Warning: Citation `Pugh' on page 2 undefined on input line 69.
+
+
+LaTeX Warning: Citation `Rifford' on page 2 undefined on input line 71.
+
+
+LaTeX Warning: Citation `IrieICM' on page 2 undefined on input line 72.
+
+
+LaTeX Warning: Reference `thm:main' on page 2 undefined on input line 88.
+
+
+LaTeX Warning: Reference `lem:conjugate-open' on page 2 undefined on input line
+ 92.
+
+
+LaTeX Warning: Reference `def:admissible' on page 2 undefined on input line 96.
+
+
+
+LaTeX Warning: Reference `eqn:equidistribution' on page 2 undefined on input li
+ne 98.
+
+[2{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathex.enc}]
+
+LaTeX Warning: Reference `thm:main' on page 3 undefined on input line 124.
+
+
+LaTeX Warning: Reference `thm:rigidity' on page 3 undefined on input line 125.
+
+
+LaTeX Warning: Reference `eq:individual' on page 3 undefined on input line 128.
+
+
+
+LaTeX Warning: Reference `sec:reduction-main' on page 3 undefined on input line
+ 128.
+
+) (./sections/01-introduction/10-related-work.tex
+
+LaTeX Warning: Citation `SmaleProblems' on page 3 undefined on input line 7.
+
+
+LaTeX Warning: Citation `Anosov' on page 3 undefined on input line 12.
+
+
+LaTeX Warning: Reference `cor:closing-lemma' on page 3 undefined on input line 
+14.
+
+
+LaTeX Warning: Citation `IrieDensity' on page 3 undefined on input line 17.
+
+
+LaTeX Warning: Citation `BM' on page 3 undefined on input line 21.
+
+
+LaTeX Warning: Citation `CG' on page 3 undefined on input line 23.
+
+
+LaTeX Warning: Citation `Chen' on page 3 undefined on input line 26.
+
+
+LaTeX Warning: Citation `Irie' on page 3 undefined on input line 29.
+
+
+LaTeX Warning: Citation `LiuLiu' on page 3 undefined on input line 32.
+
+
+LaTeX Warning: Citation `Yau' on page 3 undefined on input line 39.
+
+
+LaTeX Warning: Citation `MN' on page 3 undefined on input line 42.
+
+
+LaTeX Warning: Citation `Almgren' on page 3 undefined on input line 46.
+
+
+LaTeX Warning: Citation `Pitts' on page 3 undefined on input line 46.
+
+
+LaTeX Warning: Citation `SS' on page 3 undefined on input line 47.
+
+
+LaTeX Warning: Citation `Song' on page 3 undefined on input line 48.
+
+
+LaTeX Warning: Citation `Gromov' on page 3 undefined on input line 52.
+
+
+LaTeX Warning: Citation `Guth' on page 3 undefined on input line 52.
+
+
+LaTeX Warning: Citation `LMN' on page 3 undefined on input line 53.
+
+
+LaTeX Warning: Citation `IMN' on page 3 undefined on input line 56.
+
+
+LaTeX Warning: Citation `MNS' on page 3 undefined on input line 58.
+
+[3]
+
+LaTeX Warning: Citation `CM' on page 4 undefined on input line 65.
+
+
+LaTeX Warning: Citation `LiStaffa' on page 4 undefined on input line 68.
+
+
+LaTeX Warning: Reference `rem:equidistribution' on page 4 undefined on input li
+ne 70.
+
+
+LaTeX Warning: Citation `LiuLiu' on page 4 undefined on input line 71.
+
+
+LaTeX Warning: Citation `LiStaffa' on page 4 undefined on input line 73.
+
+
+LaTeX Warning: Citation `GL' on page 4 undefined on input line 74.
+
+
+LaTeX Warning: Citation `DRH' on page 4 undefined on input line 94.
+
+
+LaTeX Warning: Reference `thm:main' on page 4 undefined on input line 99.
+
+) (./sections/01-introduction/20-outline.tex
+
+LaTeX Warning: Reference `sec:conjugate' on page 4 undefined on input line 5.
+
+
+LaTeX Warning: Reference `prop:support' on page 4 undefined on input line 7.
+
+
+LaTeX Warning: Reference `cor:negative' on page 4 undefined on input line 14.
+
+
+LaTeX Warning: Reference `lem:three-times' on page 4 undefined on input line 30
+.
+
+
+LaTeX Warning: Reference `lem:jacobi-transport' on page 4 undefined on input li
+ne 30.
+
+
+LaTeX Warning: Reference `eq:positive-modes' on page 4 undefined on input line 
+42.
+
+
+LaTeX Warning: Reference `lem:orientation-lift' on page 4 undefined on input li
+ne 50.
+
+[4]
+
+LaTeX Warning: Reference `sec:analytic' on page 5 undefined on input line 52.
+
+
+LaTeX Warning: Reference `cor:negative' on page 5 undefined on input line 65.
+
+
+LaTeX Warning: Citation `CO' on page 5 undefined on input line 68.
+
+
+LaTeX Warning: Reference `thm:rigidity' on page 5 undefined on input line 76.
+
+
+LaTeX Warning: Reference `sec:minimizers' on page 5 undefined on input line 80.
+
+
+
+LaTeX Warning: Reference `sec:currents' on page 5 undefined on input line 87.
+
+
+LaTeX Warning: Reference `thm:individual' on page 5 undefined on input line 95.
+
+
+
+LaTeX Warning: Reference `sec:selection' on page 5 undefined on input line 97.
+
+
+LaTeX Warning: Reference `thm:main' on page 5 undefined on input line 98.
+
+
+LaTeX Warning: Reference `cor:closing-lemma' on page 5 undefined on input line 
+98.
+
+
+LaTeX Warning: Reference `sec:conclusion' on page 5 undefined on input line 99.
+
+
+)) (./sections/02-preliminaries/index.tex
+(./sections/02-preliminaries/00-preliminaries.tex
+
+LaTeX Warning: Reference `eq:orbital' on page 5 undefined on input line 12.
+
+
+LaTeX Warning: Reference `fig:lifts' on page 5 undefined on input line 13.
+
+(./figures/02-preliminaries/00-preliminaries/10-lifts.tex) [5]
+
+LaTeX Warning: Reference `fig:metric-space' on page 6 undefined on input line 5
+6.
+
+(./figures/02-preliminaries/00-preliminaries/20-metric-space.tex
+
+LaTeX Warning: Reference `sec:conjugate' on page 6 undefined on input line 44.
+
+
+LaTeX Warning: Reference `sec:analytic' on page 6 undefined on input line 44.
+
+
+LaTeX Warning: Reference `sec:currents' on page 6 undefined on input line 45.
+
+
+LaTeX Warning: Reference `sec:selection' on page 6 undefined on input line 45.
+
+
+LaTeX Warning: Reference `thm:rigidity' on page 6 undefined on input line 46.
+
+
+LaTeX Warning: Reference `thm:individual' on page 6 undefined on input line 47.
+
+
+)
+
+LaTeX Warning: Reference `thm:main' on page 6 undefined on input line 65.
+
+
+LaTeX Warning: Reference `eq:orbital' on page 6 undefined on input line 76.
+
+[6]
+
+LaTeX Warning: Reference `eq:liouville' on page 7 undefined on input line 89.
+
+
+LaTeX Warning: Reference `thm:main' on page 7 undefined on input line 89.
+
+
+LaTeX Warning: Citation `LiStaffa' on page 7 undefined on input line 91.
+
+
+LaTeX Warning: Citation `LiuLiu' on page 7 undefined on input line 91.
+
+
+LaTeX Warning: Reference `fig:equidistribution' on page 7 undefined on input li
+ne 100.
+
+
+LaTeX Warning: Reference `eq:liouville' on page 7 undefined on input line 120.
+
+
+LaTeX Warning: Reference `lem:conjugate-open' on page 7 undefined on input line
+ 125.
+
+
+LaTeX Warning: Reference `eq:orbital' on page 7 undefined on input line 127.
+
+
+LaTeX Warning: Reference `fig:radial' on page 7 undefined on input line 141.
+
+(./figures/02-preliminaries/00-preliminaries/30-radial.tex) [7]
+
+LaTeX Warning: Reference `eq:liouville' on page 8 undefined on input line 174.
+
+
+LaTeX Warning: Reference `def:admissible' on page 8 undefined on input line 177
+.
+
+
+LaTeX Warning: Reference `eq:averages' on page 8 undefined on input line 183.
+
+
+LaTeX Warning: Reference `lem:closed-graph' on page 8 undefined on input line 1
+86.
+
+)) (./sections/03-conjugate-points/index.tex
+(./sections/03-conjugate-points/00-opening.tex
+
+LaTeX Warning: Reference `sec:dynamics' on page 8 undefined on input line 10.
+
+
+LaTeX Warning: Reference `eq:orbital-conjugate' on page 8 undefined on input li
+ne 22.
+
+
+LaTeX Warning: Reference `eq:averages' on page 8 undefined on input line 22.
+
+
+LaTeX Warning: Reference `sec:preliminaries' on page 8 undefined on input line 
+26.
+
+
+LaTeX Warning: Reference `lem:conjugate-open' on page 8 undefined on input line
+ 28.
+
+
+LaTeX Warning: Reference `prop:support' on page 8 undefined on input line 29.
+
+) (./sections/03-conjugate-points/10-jacobi.tex
+
+LaTeX Warning: Reference `lem:conjugate-open' on page 8 undefined on input line
+ 27.
+
+
+LaTeX Warning: Reference `eq:jacobi' on page 8 undefined on input line 32.
+
+[8]
+
+LaTeX Warning: Reference `eq:jacobi' on page 9 undefined on input line 45.
+
+
+LaTeX Warning: Reference `eq:conjugate-sign' on page 9 undefined on input line 
+55.
+
+
+LaTeX Warning: Reference `eq:three-times' on page 9 undefined on input line 68.
+
+
+
+LaTeX Warning: Reference `eq:three-times' on page 9 undefined on input line 74.
+
+
+
+LaTeX Warning: Reference `fig:three-times' on page 9 undefined on input line 86
+.
+
+(./figures/03-conjugate-points/10-jacobi/10-three-times.tex))
+(./sections/03-conjugate-points/20-transport.tex
+
+LaTeX Warning: Citation `BLP' on page 9 undefined on input line 16.
+
+[9]
+
+LaTeX Warning: Reference `eq:three-times' on page 10 undefined on input line 38
+.
+
+
+LaTeX Warning: Reference `fig:cotangent-transport' on page 10 undefined on inpu
+t line 51.
+
+
+LaTeX Warning: Reference `lem:three-times' on page 10 undefined on input line 5
+5.
+
+
+LaTeX Warning: Reference `eq:three-times' on page 10 undefined on input line 56
+.
+
+(./figures/03-conjugate-points/20-transport/10-transport.tex)
+
+LaTeX Warning: Reference `lem:jacobi-transport' on page 10 undefined on input l
+ine 72.
+
+) (./sections/03-conjugate-points/30-fourier.tex [10]
+(./figures/03-conjugate-points/30-fourier/10-cover.tex)
+
+LaTeX Warning: Reference `eq:liouville' on page 11 undefined on input line 45.
+
+
+LaTeX Warning: Reference `def:admissible' on page 11 undefined on input line 50
+.
+
+
+LaTeX Warning: Reference `eq:area-projection' on page 11 undefined on input lin
+e 50.
+
+
+LaTeX Warning: Citation `ChangPollard' on page 11 undefined on input line 67.
+
+[11] (./figures/03-conjugate-points/30-fourier/20-duality.tex)
+
+LaTeX Warning: Reference `item:fourier-decay' on page 12 undefined on input lin
+e 158.
+
+
+LaTeX Warning: Reference `eq:fourier-estimate' on page 12 undefined on input li
+ne 177.
+
+
+LaTeX Warning: Reference `item:fourier-duality' on page 12 undefined on input l
+ine 185.
+
+[12]
+
+LaTeX Warning: Reference `item:fourier-decay' on page 13 undefined on input lin
+e 193.
+
+
+LaTeX Warning: Reference `item:fourier-transport' on page 13 undefined on input
+ line 200.
+
+
+LaTeX Warning: Reference `eq:fourier' on page 13 undefined on input line 219.
+
+
+LaTeX Warning: Reference `fig:fourier-shifts' on page 13 undefined on input lin
+e 220.
+
+(./figures/03-conjugate-points/30-fourier/30-modes.tex)
+
+LaTeX Warning: Reference `eq:positive-modes' on page 13 undefined on input line
+ 230.
+
+
+LaTeX Warning: Reference `eq:fourier' on page 13 undefined on input line 255.
+
+
+LaTeX Warning: Reference `fig:fourier-shifts' on page 13 undefined on input lin
+e 265.
+
+
+LaTeX Warning: Reference `eq:disintegration' on page 13 undefined on input line
+ 269.
+
+[13]) (./sections/03-conjugate-points/40-support-proof.tex
+
+LaTeX Warning: Reference `prop:support' on page 14 undefined on input line 1.
+
+
+LaTeX Warning: Reference `eq:positive-modes' on page 14 undefined on input line
+ 5.
+
+
+LaTeX Warning: Reference `lem:positive-modes' on page 14 undefined on input lin
+e 6.
+
+
+LaTeX Warning: Citation `Han' on page 14 undefined on input line 8.
+
+
+LaTeX Warning: Reference `eq:positive-modes' on page 14 undefined on input line
+ 27.
+
+
+LaTeX Warning: Reference `lem:jacobi-transport' on page 14 undefined on input l
+ine 55.
+
+
+LaTeX Warning: Reference `fig:support-gap' on page 14 undefined on input line 6
+1.
+
+(./figures/03-conjugate-points/40-support-proof/10-support-gap.tex) [14]
+
+LaTeX Warning: Reference `lem:orientation-lift' on page 15 undefined on input l
+ine 94.
+
+
+LaTeX Warning: Reference `fig:equidistribution' on page 15 undefined on input l
+ine 106.
+
+)) (./sections/04-rigidity/index.tex (./sections/04-rigidity/00-opening.tex
+
+LaTeX Warning: Citation `KKW' on page 15 undefined on input line 4.
+
+
+LaTeX Warning: Citation `Han' on page 15 undefined on input line 7.
+
+
+LaTeX Warning: Reference `eq:averages' on page 15 undefined on input line 12.
+
+
+LaTeX Warning: Reference `thm:rigidity' on page 15 undefined on input line 15.
+
+) (./sections/04-rigidity/10-regularity.tex
+
+LaTeX Warning: Reference `prop:support' on page 15 undefined on input line 2.
+
+[15]
+
+LaTeX Warning: Reference `lem:three-times' on page 16 undefined on input line 2
+2.
+
+
+LaTeX Warning: Reference `lem:three-times' on page 16 undefined on input line 4
+4.
+
+
+LaTeX Warning: Reference `lem:jacobi-transport' on page 16 undefined on input l
+ine 47.
+
+
+LaTeX Warning: Reference `lem:three-times' on page 16 undefined on input line 4
+7.
+
+[16]) (./sections/04-rigidity/20-hyperbolic-orbits.tex
+
+LaTeX Warning: Reference `fig:return' on page 17 undefined on input line 15.
+
+
+LaTeX Warning: Citation `Contreras' on page 17 undefined on input line 38.
+
+[17]
+
+LaTeX Warning: Reference `fig:return' on page 18 undefined on input line 84.
+
+(./figures/04-rigidity/20-hyperbolic-orbits/10-return.tex)
+
+LaTeX Warning: Reference `prop:analytic' on page 18 undefined on input line 102
+.
+
+
+LaTeX Warning: Reference `sec:density' on page 18 undefined on input line 103.
+
+
+LaTeX Warning: Citation `AbbondandoloMajer' on page 18 undefined on input line 
+116.
+
+
+LaTeX Warning: Reference `fig:return' on page 18 undefined on input line 146.
+
+[18]) (./sections/04-rigidity/30-local-rigidity.tex
+
+LaTeX Warning: Reference `lem:positive-modes' on page 19 undefined on input lin
+e 14.
+
+
+LaTeX Warning: Reference `lem:positive-modes' on page 19 undefined on input lin
+e 30.
+
+
+LaTeX Warning: Reference `lem:analytic' on page 19 undefined on input line 31.
+
+
+LaTeX Warning: Reference `lem:conjugate-open' on page 19 undefined on input lin
+e 38.
+
+
+LaTeX Warning: Reference `lem:local-curves' on page 19 undefined on input line 
+51.
+
+(./figures/04-rigidity/30-local-rigidity/10-homoclinic.tex) [19]
+
+LaTeX Warning: Reference `lem:local-curves' on page 20 undefined on input line 
+93.
+
+
+LaTeX Warning: Reference `fig:homoclinic' on page 20 undefined on input line 10
+9.
+
+[20]
+
+LaTeX Warning: Reference `lem:fourier' on page 21 undefined on input line 146.
+
+
+LaTeX Warning: Reference `item:fourier-decay' on page 21 undefined on input lin
+e 146.
+
+) (./sections/04-rigidity/40-finding-orbit.tex
+
+LaTeX Warning: Reference `cor:negative' on page 21 undefined on input line 4.
+
+
+LaTeX Warning: Reference `prop:analytic' on page 21 undefined on input line 5.
+
+
+LaTeX Warning: Citation `CO' on page 21 undefined on input line 13.
+
+[21]
+
+LaTeX Warning: Citation `Contreras' on page 22 undefined on input line 44.
+
+
+LaTeX Warning: Reference `def:kupka-smale' on page 22 undefined on input line 5
+5.
+
+
+LaTeX Warning: Citation `Contreras' on page 22 undefined on input line 58.
+
+
+LaTeX Warning: Citation `Contreras' on page 22 undefined on input line 71.
+
+
+LaTeX Warning: Citation `Contreras' on page 22 undefined on input line 75.
+
+
+LaTeX Warning: Reference `fig:twist' on page 22 undefined on input line 91.
+
+(./figures/04-rigidity/40-finding-orbit/10-twist.tex)
+
+LaTeX Warning: Citation `Contreras' on page 22 undefined on input line 122.
+
+
+LaTeX Warning: Reference `eq:birkhoff' on page 22 undefined on input line 133.
+
+
+LaTeX Warning: Reference `eq:twist-scale' on page 22 undefined on input line 13
+4.
+
+[22]
+
+LaTeX Warning: Reference `eq:twist-iterate' on page 23 undefined on input line 
+177.
+
+
+LaTeX Warning: Reference `fig:angular-closure' on page 23 undefined on input li
+ne 189.
+
+[23] (./figures/04-rigidity/40-finding-orbit/20-angular-closure.tex)
+
+LaTeX Warning: Reference `fig:angular-closure' on page 24 undefined on input li
+ne 243.
+
+) (./sections/04-rigidity/50-density.tex
+
+LaTeX Warning: Reference `prop:analytic' on page 24 undefined on input line 4.
+
+[24]
+
+LaTeX Warning: Citation `CO' on page 25 undefined on input line 12.
+
+
+LaTeX Warning: Reference `def:kupka-smale' on page 25 undefined on input line 1
+5.
+
+
+LaTeX Warning: Reference `prop:analytic' on page 25 undefined on input line 18.
+
+
+
+LaTeX Warning: Reference `def:kupka-smale' on page 25 undefined on input line 6
+3.
+
+
+LaTeX Warning: Reference `sec:preliminaries' on page 25 undefined on input line
+ 77.
+
+
+LaTeX Warning: Reference `eq:conjugate-sign' on page 25 undefined on input line
+ 90.
+
+[25]
+
+LaTeX Warning: Reference `fig:persistent-crossing' on page 26 undefined on inpu
+t line 96.
+
+(./figures/04-rigidity/50-density/10-crossing.tex)
+
+LaTeX Warning: Reference `lem:local-curves' on page 26 undefined on input line 
+113.
+
+
+LaTeX Warning: Reference `fig:persistent-crossing' on page 26 undefined on inpu
+t line 125.
+
+
+LaTeX Warning: Reference `lem:persistence' on page 26 undefined on input line 1
+32.
+
+
+LaTeX Warning: Citation `Whitney' on page 26 undefined on input line 143.
+
+[26]
+
+LaTeX Warning: Reference `lem:conjugate-open' on page 27 undefined on input lin
+e 178.
+
+
+LaTeX Warning: Reference `thm:generic-dynamics' on page 27 undefined on input l
+ine 179.
+
+
+LaTeX Warning: Reference `rem:equidistribution' on page 27 undefined on input l
+ine 180.
+
+
+LaTeX Warning: Reference `cor:negative' on page 27 undefined on input line 182.
+
+
+
+LaTeX Warning: Reference `lem:hyperbolic-cycles' on page 27 undefined on input 
+line 190.
+
+
+LaTeX Warning: Reference `def:kupka-smale' on page 27 undefined on input line 2
+04.
+
+
+LaTeX Warning: Reference `lem:hyperbolic-cycles' on page 27 undefined on input 
+line 206.
+
+
+LaTeX Warning: Reference `lem:cover-ks' on page 27 undefined on input line 214.
+
+
+
+LaTeX Warning: Citation `CO' on page 27 undefined on input line 217.
+
+
+LaTeX Warning: Reference `lem:analytic-approx' on page 27 undefined on input li
+ne 221.
+
+(./figures/04-rigidity/50-density/20-density.tex
+
+LaTeX Warning: Reference `lem:persistence' on page 27 undefined on input line 2
+3.
+
+
+LaTeX Warning: Reference `prop:analytic' on page 27 undefined on input line 23.
+
+
+
+LaTeX Warning: Reference `lem:orientation-lift' on page 27 undefined on input l
+ine 25.
+
+)
+
+LaTeX Warning: Reference `lem:persistence' on page 27 undefined on input line 2
+31.
+
+
+LaTeX Warning: Reference `prop:analytic' on page 27 undefined on input line 233
+.
+
+
+LaTeX Warning: Reference `lem:orientation-lift' on page 27 undefined on input l
+ine 235.
+
+
+LaTeX Warning: Reference `thm:rigidity' on page 27 undefined on input line 240.
+
+
+
+LaTeX Warning: Reference `sec:preliminaries' on page 27 undefined on input line
+ 244.
+
+[27]
+
+LaTeX Warning: Reference `lem:closed-graph' on page 28 undefined on input line 
+252.
+
+
+LaTeX Warning: Reference `prop:density' on page 28 undefined on input line 254.
+
+
+
+LaTeX Warning: Reference `sec:preliminaries' on page 28 undefined on input line
+ 257.
+
+)) (./sections/05-currents/index.tex (./sections/05-currents/00-opening.tex
+
+LaTeX Warning: Reference `thm:individual' on page 28 undefined on input line 1.
+
+
+
+LaTeX Warning: Reference `prop:angular' on page 28 undefined on input line 12.
+
+) (./sections/05-currents/10-currents.tex [28]
+
+LaTeX Warning: Reference `fig:endpoints' on page 29 undefined on input line 59.
+
+
+
+LaTeX Warning: Citation `Bonahon' on page 29 undefined on input line 73.
+
+
+LaTeX Warning: Citation `Bonahon' on page 29 undefined on input line 77.
+
+(./figures/05-currents/10-currents/10-endpoints.tex))
+(./sections/05-currents/20-liouville-current.tex
+
+LaTeX Warning: Reference `lem:minimizing' on page 29 undefined on input line 7.
+
+
+[29]
+
+LaTeX Warning: Reference `fig:endpoints' on page 30 undefined on input line 33.
+
+
+
+LaTeX Warning: Reference `eq:jacobi' on page 30 undefined on input line 52.
+
+[30]
+
+LaTeX Warning: Reference `def:currents' on page 31 undefined on input line 100.
+
+
+
+LaTeX Warning: Reference `eq:crofton-density' on page 31 undefined on input lin
+e 109.
+
+
+LaTeX Warning: Reference `eq:crofton-density' on page 31 undefined on input lin
+e 151.
+
+
+LaTeX Warning: Reference `eq:length-current' on page 31 undefined on input line
+ 154.
+
+
+LaTeX Warning: Reference `eq:length-bound' on page 31 undefined on input line 1
+55.
+
+) (./sections/05-currents/30-angular-rigidity.tex [31]
+
+LaTeX Warning: Reference `fig:crossings' on page 32 undefined on input line 42.
+
+
+(./figures/05-currents/30-angular-rigidity/10-crossings.tex)
+
+LaTeX Warning: Reference `eq:crofton' on page 32 undefined on input line 77.
+
+[32]
+
+LaTeX Warning: Reference `fig:crossings' on page 33 undefined on input line 120
+.
+
+
+LaTeX Warning: Reference `eq:short-crossing' on page 33 undefined on input line
+ 142.
+
+
+LaTeX Warning: Reference `eq:angular-bound' on page 33 undefined on input line 
+153.
+
+
+LaTeX Warning: Reference `eq:short-crossing' on page 33 undefined on input line
+ 153.
+
+)) (./sections/06-selection/index.tex (./sections/06-selection/00-opening.tex
+
+LaTeX Warning: Reference `prop:angular' on page 33 undefined on input line 2.
+
+) (./sections/06-selection/10-minimizers.tex [33]
+
+LaTeX Warning: Reference `sec:currents' on page 34 undefined on input line 3.
+
+
+LaTeX Warning: Reference `lem:minimizing' on page 34 undefined on input line 13
+.
+
+
+LaTeX Warning: Reference `fig:perturbation' on page 34 undefined on input line 
+18.
+
+
+LaTeX Warning: Reference `lem:minimizing' on page 34 undefined on input line 23
+.
+
+(./figures/06-selection/10-minimizers/10-perturbation.tex)
+
+LaTeX Warning: Reference `eq:orbital' on page 34 undefined on input line 49.
+
+
+LaTeX Warning: Citation `Hopf' on page 34 undefined on input line 56.
+
+
+LaTeX Warning: Reference `lem:minimizing' on page 34 undefined on input line 57
+.
+
+
+LaTeX Warning: Reference `lem:minimizing' on page 34 undefined on input line 67
+.
+
+
+LaTeX Warning: Reference `lem:unique-minimizer' on page 34 undefined on input l
+ine 72.
+
+[34]
+
+LaTeX Warning: Reference `lem:unique-minimizer' on page 35 undefined on input l
+ine 87.
+
+) (./sections/06-selection/20-selection.tex
+
+LaTeX Warning: Reference `sec:current' on page 35 undefined on input line 16.
+
+
+LaTeX Warning: Reference `eq:length-current' on page 35 undefined on input line
+ 21.
+
+
+LaTeX Warning: Reference `eq:conformal-bound' on page 35 undefined on input lin
+e 22.
+
+
+LaTeX Warning: Reference `eq:crofton' on page 35 undefined on input line 27.
+
+
+LaTeX Warning: Reference `eq:length-variation' on page 35 undefined on input li
+ne 29.
+
+[35]
+
+LaTeX Warning: Reference `fig:selection' on page 36 undefined on input line 60.
+
+
+
+LaTeX Warning: Reference `eq:length-variation' on page 36 undefined on input li
+ne 61.
+
+(./figures/06-selection/20-selection/10-selection.tex)
+
+LaTeX Warning: Reference `eq:moments' on page 36 undefined on input line 74.
+
+
+LaTeX Warning: Reference `eq:moments' on page 36 undefined on input line 85.
+
+
+LaTeX Warning: Reference `lem:closed-graph' on page 36 undefined on input line 
+99.
+
+
+LaTeX Warning: Reference `prop:angular' on page 36 undefined on input line 101.
+
+
+
+LaTeX Warning: Reference `thm:individual' on page 36 undefined on input line 10
+7.
+
+
+LaTeX Warning: Reference `lem:closed-graph' on page 36 undefined on input line 
+116.
+
+
+LaTeX Warning: Reference `lem:unique-minimizer' on page 36 undefined on input l
+ine 117.
+
+
+LaTeX Warning: Reference `prop:selection' on page 36 undefined on input line 11
+9.
+
+
+LaTeX Warning: Reference `lem:unique-minimizer' on page 36 undefined on input l
+ine 126.
+
+
+LaTeX Warning: Reference `eq:individual' on page 36 undefined on input line 131
+.
+
+[36]) (./sections/06-selection/30-closing.tex
+
+LaTeX Warning: Reference `thm:main' on page 37 undefined on input line 1.
+
+
+LaTeX Warning: Reference `cor:closing-lemma' on page 37 undefined on input line
+ 1.
+
+
+LaTeX Warning: Reference `thm:main' on page 37 undefined on input line 4.
+
+
+LaTeX Warning: Reference `thm:rigidity' on page 37 undefined on input line 5.
+
+
+LaTeX Warning: Reference `rem:equidistribution' on page 37 undefined on input l
+ine 7.
+
+
+LaTeX Warning: Reference `thm:rigidity' on page 37 undefined on input line 9.
+
+
+LaTeX Warning: Reference `thm:individual' on page 37 undefined on input line 13
+.
+
+
+LaTeX Warning: Reference `eq:averages' on page 37 undefined on input line 17.
+
+
+LaTeX Warning: Reference `lem:conjugate-open' on page 37 undefined on input lin
+e 21.
+
+
+LaTeX Warning: Reference `cor:closing-lemma' on page 37 undefined on input line
+ 28.
+
+
+LaTeX Warning: Reference `thm:main' on page 37 undefined on input line 30.
+
+
+LaTeX Warning: Reference `eqn:equidistribution' on page 37 undefined on input l
+ine 32.
+
+(./figures/06-selection/30-closing/10-closing.tex)
+
+LaTeX Warning: Citation `Rifford' on page 37 undefined on input line 49.
+
+
+LaTeX Warning: Reference `fig:closing' on page 37 undefined on input line 57.
+
+
+LaTeX Warning: Reference `fig:closing' on page 37 undefined on input line 64.
+
+)) (./sections/07-consequences/index.tex
+(./sections/07-consequences/10-fixed-metrics.tex [37]
+
+LaTeX Warning: Citation `Flaminio' on page 38 undefined on input line 7.
+
+
+LaTeX Warning: Citation `BLP' on page 38 undefined on input line 11.
+
+
+LaTeX Warning: Reference `eq:fourier' on page 38 undefined on input line 23.
+
+
+LaTeX Warning: Citation `BLP' on page 38 undefined on input line 36.
+
+
+LaTeX Warning: Reference `lem:orientation-lift' on page 38 undefined on input l
+ine 40.
+
+
+LaTeX Warning: Reference `eq:averages' on page 38 undefined on input line 41.
+
+
+LaTeX Warning: Reference `sec:preliminaries' on page 38 undefined on input line
+ 43.
+
+
+LaTeX Warning: Reference `fig:equidistribution' on page 38 undefined on input l
+ine 56.
+
+
+LaTeX Warning: Citation `RRHW' on page 38 undefined on input line 59.
+
+
+LaTeX Warning: Citation `Han' on page 38 undefined on input line 61.
+
+) (./sections/07-consequences/20-quotient.tex
+
+LaTeX Warning: Citation `GR' on page 38 undefined on input line 11.
+
+
+LaTeX Warning: Reference `fig:quotient' on page 38 undefined on input line 12.
+
+(./figures/07-consequences/20-quotient/10-quotient.tex)
+
+LaTeX Warning: Citation `GR' on page 38 undefined on input line 29.
+
+[38]
+
+LaTeX Warning: Citation `GR' on page 39 undefined on input line 48.
+
+
+LaTeX Warning: Citation `Mamani' on page 39 undefined on input line 57.
+
+
+LaTeX Warning: Citation `Mamani' on page 39 undefined on input line 58.
+
+
+LaTeX Warning: Citation `GR' on page 39 undefined on input line 59.
+
+
+LaTeX Warning: Citation `GR' on page 39 undefined on input line 65.
+
+
+LaTeX Warning: Citation `GR' on page 39 undefined on input line 67.
+
+
+LaTeX Warning: Citation `GR' on page 39 undefined on input line 68.
+
+
+LaTeX Warning: Citation `Mamani' on page 39 undefined on input line 69.
+
+[39]
+
+LaTeX Warning: Reference `lem:orientation-lift' on page 40 undefined on input l
+ine 125.
+
+)) (./references.tex [40]) [41]
+(/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/m
+ain.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `main.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )</usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/lo
+cal/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx9.pfb></usr/local/texlive
+/2026/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb></usr/local/texlive/2026/tex
+mf-dist/fonts/type1/public/lm/lmex10.pfb></usr/local/texlive/2026/texmf-dist/fo
+nts/type1/public/lm/lmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/
+public/lm/lmmi5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/l
+mmi6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi7.pfb></
+usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi8.pfb></usr/local/t
+exlive/2026/texmf-dist/fonts/type1/public/lm/lmmi9.pfb></usr/local/texlive/2026
+/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2026/texmf-dist
+/fonts/type1/public/lm/lmr5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1
+/public/lm/lmr6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/l
+mr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr8.pfb></us
+r/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr9.pfb></usr/local/texl
+ive/2026/texmf-dist/fonts/type1/public/lm/lmri10.pfb></usr/local/texlive/2026/t
+exmf-dist/fonts/type1/public/lm/lmri9.pfb></usr/local/texlive/2026/texmf-dist/f
+onts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1
+/public/lm/lmsy5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/
+lmsy6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy7.pfb><
+/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy8.pfb></usr/local/
+texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy9.pfb></usr/local/texlive/202
+6/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/local/texlive
+/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on /Users/moqian/grassmannian-equidistribution/output/manuscript
+-workflow/final/main.pdf (41 pages, 773430 bytes).
+Transcript written on /Users/moqian/grassmannian-equidistribution/output/manusc
+ript-workflow/final/main.log.
+Latexmk: Getting log file '/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.log'
+Latexmk: Examining '/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.fls'
+Latexmk: Examining '/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.log'
+Latexmk: References changed.
+Latexmk: References changed.
+Latexmk: Log file says output to '/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.pdf'
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  /Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.aux
+  /Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.out
+  /Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.toc
+
+------------
+Run number 2 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -file-line-error -recorder -output-directory="/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final"  "main.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amscls/amsart.cls
+Document Class: amsart 2020/05/29 v2.20.6
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/lmodern.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pdfx/glyphtounicode-cmr.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/mathtools/mathtools.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/calc.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/mathtools/mhsetup.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/enumitem/enumitem.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype.sty
+(/Users/moqian/Library/texmf/tex/latex/etoolbox/etoolbox.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.te
+x)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+) (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/pgf.revision.tex)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfil
+tered.code.tex))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.d
+ef
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-p
+df.def)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.
+code.tex))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.
+tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic
+.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigo
+nometric.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.rando
+m.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.compa
+rison.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round
+.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integ
+erarithmetics.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex)
+) (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.co
+de.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconst
+ruct.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage
+.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.co
+de.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicst
+ate.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransform
+ations.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.cod
+e.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.c
+ode.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathproce
+ssing.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.co
+de.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.cod
+e.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.cod
+e.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.co
+de.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretranspare
+ncy.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.
+tex)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.cod
+e.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.
+tex)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
+-0-65.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
+-1-18.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex)
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex))
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.cod
+e.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothan
+dlers.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.cod
+e.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibrarytopaths.code.tex)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.
+meta.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.s
+ty (/usr/local/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/url/url.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/local/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+))) (./macros.tex) (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/t1lmr.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/m
+ain.aux) (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/ot1lmr.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omllmm.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omslmsy.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omxlmex.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/m
+ain.out)
+(/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/m
+ain.out) (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+(/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/m
+ain.toc) (./sections/01-introduction/index.tex
+(./sections/01-introduction/00-main-results.tex
+(./figures/01-introduction/00-main-results/10-equidistribution.tex) [1{/usr/loc
+al/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texliv
+e/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}{/usr/local/texlive/2026/texmf-d
+ist/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/local/texlive/2026/texmf-dist/fonts/
+enc/dvips/lm/lm-mathsy.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/
+lm/lm-rm.enc}] [2{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-math
+ex.enc}]) (./sections/01-introduction/10-related-work.tex [3])
+(./sections/01-introduction/20-outline.tex [4]))
+(./sections/02-preliminaries/index.tex
+(./sections/02-preliminaries/00-preliminaries.tex
+(./figures/02-preliminaries/00-preliminaries/10-lifts.tex) [5]
+(./figures/02-preliminaries/00-preliminaries/20-metric-space.tex) [6]
+(./figures/02-preliminaries/00-preliminaries/30-radial.tex) [7]))
+(./sections/03-conjugate-points/index.tex
+(./sections/03-conjugate-points/00-opening.tex)
+(./sections/03-conjugate-points/10-jacobi.tex [8]
+(./figures/03-conjugate-points/10-jacobi/10-three-times.tex))
+(./sections/03-conjugate-points/20-transport.tex [9]
+(./figures/03-conjugate-points/20-transport/10-transport.tex))
+(./sections/03-conjugate-points/30-fourier.tex [10]
+(./figures/03-conjugate-points/30-fourier/10-cover.tex) [11]
+(./figures/03-conjugate-points/30-fourier/20-duality.tex) [12]
+(./figures/03-conjugate-points/30-fourier/30-modes.tex) [13])
+(./sections/03-conjugate-points/40-support-proof.tex [14]
+(./figures/03-conjugate-points/40-support-proof/10-support-gap.tex)))
+(./sections/04-rigidity/index.tex [15] (./sections/04-rigidity/00-opening.tex)
+(./sections/04-rigidity/10-regularity.tex [16])
+(./sections/04-rigidity/20-hyperbolic-orbits.tex [17]
+(./figures/04-rigidity/20-hyperbolic-orbits/10-return.tex) [18])
+(./sections/04-rigidity/30-local-rigidity.tex [19]
+(./figures/04-rigidity/30-local-rigidity/10-homoclinic.tex) [20])
+(./sections/04-rigidity/40-finding-orbit.tex [21] [22]
+(./figures/04-rigidity/40-finding-orbit/10-twist.tex) [23]
+(./figures/04-rigidity/40-finding-orbit/20-angular-closure.tex) [24])
+(./sections/04-rigidity/50-density.tex [25]
+(./figures/04-rigidity/50-density/10-crossing.tex) [26]
+(./figures/04-rigidity/50-density/20-density.tex) [27]))
+(./sections/05-currents/index.tex (./sections/05-currents/00-opening.tex)
+(./sections/05-currents/10-currents.tex [28]
+(./figures/05-currents/10-currents/10-endpoints.tex) [29])
+(./sections/05-currents/20-liouville-current.tex [30] [31])
+(./sections/05-currents/30-angular-rigidity.tex
+(./figures/05-currents/30-angular-rigidity/10-crossings.tex) [32] [33]))
+(./sections/06-selection/index.tex (./sections/06-selection/00-opening.tex)
+(./sections/06-selection/10-minimizers.tex
+(./figures/06-selection/10-minimizers/10-perturbation.tex) [34])
+(./sections/06-selection/20-selection.tex [35]
+(./figures/06-selection/20-selection/10-selection.tex) [36])
+(./sections/06-selection/30-closing.tex
+(./figures/06-selection/30-closing/10-closing.tex) [37]))
+(./sections/07-consequences/index.tex
+(./sections/07-consequences/10-fixed-metrics.tex)
+(./sections/07-consequences/20-quotient.tex
+(./figures/07-consequences/20-quotient/10-quotient.tex) [38] [39]))
+(./references.tex [40]) [41]
+(/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/m
+ain.aux)
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `main.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )</usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/lo
+cal/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx9.pfb></usr/local/texlive
+/2026/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb></usr/local/texlive/2026/tex
+mf-dist/fonts/type1/public/lm/lmex10.pfb></usr/local/texlive/2026/texmf-dist/fo
+nts/type1/public/lm/lmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/
+public/lm/lmmi5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/l
+mmi6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi7.pfb></
+usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi8.pfb></usr/local/t
+exlive/2026/texmf-dist/fonts/type1/public/lm/lmmi9.pfb></usr/local/texlive/2026
+/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2026/texmf-dist
+/fonts/type1/public/lm/lmr5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1
+/public/lm/lmr6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/l
+mr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr8.pfb></us
+r/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr9.pfb></usr/local/texl
+ive/2026/texmf-dist/fonts/type1/public/lm/lmri10.pfb></usr/local/texlive/2026/t
+exmf-dist/fonts/type1/public/lm/lmri9.pfb></usr/local/texlive/2026/texmf-dist/f
+onts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1
+/public/lm/lmsy5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/
+lmsy6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy7.pfb><
+/usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy8.pfb></usr/local/
+texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy9.pfb></usr/local/texlive/202
+6/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/local/texlive
+/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on /Users/moqian/grassmannian-equidistribution/output/manuscript
+-workflow/final/main.pdf (41 pages, 789882 bytes).
+Transcript written on /Users/moqian/grassmannian-equidistribution/output/manusc
+ript-workflow/final/main.log.
+Latexmk: Getting log file '/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.log'
+Latexmk: Examining '/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.fls'
+Latexmk: Examining '/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.log'
+Latexmk: References changed.
+Latexmk: References changed.
+Latexmk: Log file says output to '/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.pdf'
+Latexmk: applying rule 'pdflatex'...
+Rule 'pdflatex':  Reasons for rerun
+Changed files or newly in use/created:
+  /Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.aux
+  /Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.out
+  /Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.toc
+
+------------
+Run number 3 of rule 'pdflatex'
+------------
+------------
+Running 'pdflatex  -interaction=nonstopmode -halt-on-error -file-line-error -recorder -output-directory="/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final"  "main.tex"'
+------------
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./main.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amscls/amsart.cls
+Document Class: amsart 2020/05/29 v2.20.6
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/lmodern.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pdfx/glyphtounicode-cmr.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/mathtools/mathtools.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/calc.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/mathtools/mhsetup.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/enumitem/enumitem.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype.sty
+(/Users/moqian/Library/texmf/tex/latex/etoolbox/etoolbox.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.te
+x)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+) (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/pgf.revision.tex)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfil
+tered.code.tex))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.d
+ef
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-p
+df.def)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.
+code.tex))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.
+tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic
+.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigo
+nometric.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.rando
+m.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.compa
+rison.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round
+.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integ
+erarithmetics.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex)
+) (/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.co
+de.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconst
+ruct.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage
+.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.co
+de.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicst
+ate.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransform
+ations.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.cod
+e.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.c
+ode.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathproce
+ssing.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.co
+de.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.cod
+e.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.cod
+e.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.co
+de.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretranspare
+ncy.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.
+code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.
+tex)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.cod
+e.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.
+tex)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
+-0-65.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version
+-1-18.sty))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex)
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex))
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.cod
+e.tex
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothan
+dlers.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.cod
+e.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librarie
+s/tikzlibrarytopaths.code.tex)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.
+meta.code.tex)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.s
+ty (/usr/local/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/local/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/url/url.sty)
+(/usr/local/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/local/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/local/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+
+(/usr/local/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+))) (./macros.tex) (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/t1lmr.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/m
+ain.aux) (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/ot1lmr.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omllmm.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omslmsy.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omxlmex.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/local/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/m
+ain.out)
+(/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/m
+ain.out) (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+(/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/m
+ain.toc) (./sections/01-introduction/index.tex
+(./sections/01-introduction/00-main-results.tex
+(./figures/01-introduction/00-main-results/10-equidistribution.tex) [1{/usr/loc
+al/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texliv
+e/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}{/usr/local/texlive/2026/texmf-d
+ist/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/local/texlive/2026/texmf-dist/fonts/
+enc/dvips/lm/lm-mathsy.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/
+lm/lm-rm.enc}] [2{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-math
+ex.enc}]) (./sections/01-introduction/10-related-work.tex [3])
+(./sections/01-introduction/20-outline.tex [4]))
+(./sections/02-preliminaries/index.tex
+(./sections/02-preliminaries/00-preliminaries.tex
+(./figures/02-preliminaries/00-preliminaries/10-lifts.tex) [5]
+(./figures/02-preliminaries/00-preliminaries/20-metric-space.tex) [6]
+(./figures/02-preliminaries/00-preliminaries/30-radial.tex) [7]))
+(./sections/03-conjugate-points/index.tex
+(./sections/03-conjugate-points/00-opening.tex)
+(./sections/03-conjugate-points/10-jacobi.tex [8]
+(./figures/03-conjugate-points/10-jacobi/10-three-times.tex))
+(./sections/03-conjugate-points/20-transport.tex [9]
+(./figures/03-conjugate-points/20-transport/10-transport.tex))
+(./sections/03-conjugate-points/30-fourier.tex [10]
+(./figures/03-conjugate-points/30-fourier/10-cover.tex) [11]
+(./figures/03-conjugate-points/30-fourier/20-duality.tex) [12]
+(./figures/03-conjugate-points/30-fourier/30-modes.tex) [13])
+(./sections/03-conjugate-points/40-support-proof.tex [14]
+(./figures/03-conjugate-points/40-support-proof/10-support-gap.tex)))
+(./sections/04-rigidity/index.tex [15] (./sections/04-rigidity/00-opening.tex)
+(./sections/04-rigidity/10-regularity.tex [16])
+(./sections/04-rigidity/20-hyperbolic-orbits.tex [17]
+(./figures/04-rigidity/20-hyperbolic-orbits/10-return.tex) [18])
+(./sections/04-rigidity/30-local-rigidity.tex [19]
+(./figures/04-rigidity/30-local-rigidity/10-homoclinic.tex) [20])
+(./sections/04-rigidity/40-finding-orbit.tex [21] [22]
+(./figures/04-rigidity/40-finding-orbit/10-twist.tex) [23]
+(./figures/04-rigidity/40-finding-orbit/20-angular-closure.tex) [24])
+(./sections/04-rigidity/50-density.tex [25]
+(./figures/04-rigidity/50-density/10-crossing.tex) [26]
+(./figures/04-rigidity/50-density/20-density.tex) [27]))
+(./sections/05-currents/index.tex (./sections/05-currents/00-opening.tex)
+(./sections/05-currents/10-currents.tex [28]
+(./figures/05-currents/10-currents/10-endpoints.tex) [29])
+(./sections/05-currents/20-liouville-current.tex [30] [31])
+(./sections/05-currents/30-angular-rigidity.tex
+(./figures/05-currents/30-angular-rigidity/10-crossings.tex) [32] [33]))
+(./sections/06-selection/index.tex (./sections/06-selection/00-opening.tex)
+(./sections/06-selection/10-minimizers.tex
+(./figures/06-selection/10-minimizers/10-perturbation.tex) [34])
+(./sections/06-selection/20-selection.tex [35]
+(./figures/06-selection/20-selection/10-selection.tex) [36])
+(./sections/06-selection/30-closing.tex
+(./figures/06-selection/30-closing/10-closing.tex) [37]))
+(./sections/07-consequences/index.tex
+(./sections/07-consequences/10-fixed-metrics.tex)
+(./sections/07-consequences/20-quotient.tex
+(./figures/07-consequences/20-quotient/10-quotient.tex) [38] [39]))
+(./references.tex [40]) [41]
+(/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/m
+ain.aux) )</usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx10.pfb>
+</usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx9.pfb></usr/local
+/texlive/2026/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb></usr/local/texlive/
+2026/texmf-dist/fonts/type1/public/lm/lmex10.pfb></usr/local/texlive/2026/texmf
+-dist/fonts/type1/public/lm/lmmi10.pfb></usr/local/texlive/2026/texmf-dist/font
+s/type1/public/lm/lmmi5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/pub
+lic/lm/lmmi6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi
+7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi8.pfb></usr
+/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi9.pfb></usr/local/texl
+ive/2026/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2026/te
+xmf-dist/fonts/type1/public/lm/lmr5.pfb></usr/local/texlive/2026/texmf-dist/fon
+ts/type1/public/lm/lmr6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/pub
+lic/lm/lmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr8.
+pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr9.pfb></usr/lo
+cal/texlive/2026/texmf-dist/fonts/type1/public/lm/lmri10.pfb></usr/local/texliv
+e/2026/texmf-dist/fonts/type1/public/lm/lmri9.pfb></usr/local/texlive/2026/texm
+f-dist/fonts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2026/texmf-dist/fon
+ts/type1/public/lm/lmsy5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/pu
+blic/lm/lmsy6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lms
+y7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy8.pfb></us
+r/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy9.pfb></usr/local/tex
+live/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/local
+/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on /Users/moqian/grassmannian-equidistribution/output/manuscript
+-workflow/final/main.pdf (41 pages, 789887 bytes).
+Transcript written on /Users/moqian/grassmannian-equidistribution/output/manusc
+ript-workflow/final/main.log.
+Latexmk: Getting log file '/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.log'
+Latexmk: Examining '/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.fls'
+Latexmk: Examining '/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.log'
+Latexmk: Log file says output to '/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.pdf'
+Latexmk: All targets (/Users/moqian/grassmannian-equidistribution/output/manuscript-workflow/final/main.pdf) are up-to-date
+

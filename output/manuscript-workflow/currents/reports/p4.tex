@@ -1,0 +1,34 @@
+\Title{variation}{变动度量时，哪些对象保持固定}{§§6.1–6.2、§7.2\quad / \quad 第 39–46 页}
+\Block{先固定类和遍历次数}{引理 6.1 与式 (6.1)}
+\para{在 $h\in\mathcal O$ 上，$\gamma_c(h)$ 是 $c$ 的极小闭测地线，在参数平移和反向的意义下唯一。引理 5.1 给出 $\Len{h}(c)=\Len{h}(\gamma_c(h))$。图 18 比较的是两条具体曲线在扰动度量下的实际长度，故曲线符号原样保留。}
+\[
+ \partial_{t_i}\Len{g_t}(c)
+ =\int_{\gamma_c(g_t)} f_i\,\dd s_{g_t}
+ =\int_M f_i\,\dd(\pi_\#\orbmeas{\gamma_c(g_t)}).
+\]
+\para{若 $c=c_0^m$，则由唯一性，$\gamma_c(g_t)$ 恰为 $\gamma_{c_0}(g_t)$ 的 $m$ 重遍历。上式的三个量同时乘 $m$。轨道测度除以总质量后，遍历的倍数消去。}
+
+\Block{同一列计数流，不同的长度泛函}{命题 6.2 与图 19}
+\oldtag We choose the classes and their weights using $C_g$ and hold both fixed as we vary the metric.\par
+\vspace{6pt}
+\newtag For $g\in\mathcal O$ we evaluate the length functionals of nearby metrics on a fixed sequence of weighted counting currents converging to $\lu$.\par
+\[
+ w_n\Len{g_t}(c_n)=\Len{g_t}(w_n\cncur)
+ \ \longrightarrow\ \Len{g_t}(\lu)
+ \ \leq\int_M e^{t\cdot f}\,\dd\Ar{g}.
+\]
+\para{这里先固定 $t$。在 $t=0$，右侧的等号正由 $\Len{g}(\lu)=\Ar{g}$ 给出。若沿子列有 $t_n\to a$，原有的线元比估计将变动参数的长度与固定参数 $a$ 的长度联系起来。取极限后由罚项得到 $0\le -|a|^2$，所以 $a=0$。}
+\para{对角取列后，常数测试确定总质量，矩估计与一致逼近给出底面投影的极限。加权计数流本来就收敛，沿子列仍有相同极限。}
+\[
+ \pi_\#\nu_m\rightharpoonup\dd\Ar{g},\qquad
+ w_{n(m)}\CountingCurrent{c_{n(m)}}\rightharpoonup\lu .
+\]
+\para{这两项正是使用命题 5.6 所需的不同信息。先得 $\nu_m\rightharpoonup\Liouville{g}/(2\pi)$，再除以各自的质量，得到极限概率 $\LiouvilleProb{g}$。}
+
+\para{证明定理 1.4 时，开集 $E_k$ 仍按自由同伦类 $c$ 取并。式中的概率是 $\orbmeas{\gamma_c(h)}/\Len{h}(c)$。由引理 6.1，分母既是标记长度，也是分子测度的总质量。}
+\Block{第七节保留测度与算子各自的记号}{推论 7.1 与图 21}
+\para{\topic{移频算子}\quad $\eta_\pm$ 的输入是 Fourier 分量。下标 $\pm$ 区分升降方向。}
+\para{\topic{覆盖变换}\quad $\delta$ 保持极大平坦带及纵向，横截区间上有不动点，故为恒等。}
+\para{\topic{轨道跟踪}\quad 容差改用 $\varepsilon$。将 16 个符号反向改名后，整段估计与原文逐字相同。}
+\para{\topic{商流与双覆盖}\quad 保留 $\lambda=\chi_\#\LiouvilleProb{g}$ 和 $\Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}$。这里比较的都是概率。}
+\Note{第 4 节中 $c$ 表示局部常数，$\Gamma$ 表示周期轨道，$\delta(\theta)$ 表示径向位移。这些符号在各自的证明内定义。正文和图 14 均予保留。}

@@ -1,0 +1,53 @@
+% A topological schematic. The dashed neighborhood illustrates only
+% that every neighborhood of a boundary metric meets C.
+\begingroup
+\definecolor{MetBlue}{HTML}{265A86}
+\definecolor{MetRed}{HTML}{AA433B}
+\definecolor{MetCool}{HTML}{86C2EA}
+\definecolor{MetWarm}{HTML}{EF8975}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,inner sep=1bp,
+  line cap=round,line join=round,
+  pt/.style={circle,fill=black,inner sep=0bp,draw=white,line width=.4bp,minimum size=4.2bp},
+  panel/.style={anchor=base},
+  branch/.style={line width=.65bp,-latex}]
+ \begin{scope}
+  \def\interface{(111,0)--(107,8)--(110,14)--(104,17)--(107,21)
+   --(98,25)--(102,31)--(96,35)--(97,41)--(93,44)--(92,48)
+   --(97,54)--(95,57)--(101,61)--(98,66)--(105,70)--(101,76)
+   --(106,79)--(104,84)--(110,88)--(108,94)}
+  \fill[MetCool!31] (0,0) rectangle (192,94);
+  \fill[MetWarm!24] \interface --(0,94)--(0,0)--cycle;
+  \draw[black!60,line width=.5bp] (0,0) rectangle (192,94);
+  \draw[black!90,line width=.94bp] \interface;
+  \node at (96,106) {$\Met^\infty(M)$};
+  \node[MetRed,font=\small] at (33,51) {$\mathcal C$};
+  \node[MetBlue,font=\small] at (154,51) {$\mathcal O=\Int\mathcal N$};
+  \node[MetRed] at (33,36) {$\mathcal K_g\ne\varnothing$};
+  \node[MetBlue] at (154,36) {$\mathcal K_g=\varnothing$};
+  \draw[line width=.62bp,dash pattern=on 2.6bp off 2bp] (92,48) circle (24bp);
+  \node[pt] at (92,48) {};
+  \node at (105,47) {$g_0$};
+  \node[pt,fill=MetRed] at (79,39) {};
+  \node[MetRed,above=2bp] at (79,39) {$h$};
+  \node at (68,25) {$U$};
+  \draw[thin] (101,76)--(79,82)--(68,82) node[left=2bp] {$\partial\mathcal N$};
+  \node at (48,10) {$h\in U\cap\mathcal C$};
+ \end{scope}
+ \node[panel] at (96,-15) {(a) A neighborhood of $g_0\in\partial\mathcal N$};
+ \begin{scope}[shift={(321,0)}]
+  \node at (0,106) {$\mathcal C\cup\mathcal O$ is open and dense};
+  \foreach \x/\col/\set in {-56/MetRed/C,56/MetBlue/O}{
+   \draw[branch,\col] ({.35*\x},96)--(\x,83);
+   \node[\col,font=\small] at (\x,74) {$\mathcal{\set}$};
+   \draw[branch,\col] (\x,48)--(\x,36);
+  }
+  \node at (-56,58) {Sections~\ref{sec:conjugate}--\ref{sec:analytic}};
+  \node at (56,58) {Sections~\ref{sec:currents}--\ref{sec:selection}};
+  \node at (-56,26) {Theorem~\ref{thm:rigidity}};
+  \node at (56,26) {Theorem~\ref{thm:individual}};
+  \node[align=center] at (-56,7) {Generic measure\\rigidity};
+  \node[align=center] at (56,7) {Individual\\equidistribution};
+  \node[panel] at (0,-15) {(b) The two cases of the proof};
+ \end{scope}
+\end{tikzpicture}%
+\endgroup

@@ -1,0 +1,1928 @@
+{
+  "NoWidth": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/NoWidth.lean"
+    ],
+    "source": "c325c25c118a59762db62a8471a762b46af78f500fc4a494dd52610ab378e1e4",
+    "log": "9b35fa8784b072ef8228fe0755f182480c6f086496928c7d63c6c324f49a8faa",
+    "returncode": 0,
+    "sec": 21.44,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.theorem13_alternative": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.rigidity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.denseGδ": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.smoothMetric_baire": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.exists_direction_cutoff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.representsOn_of_local": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.genericPeriodicApproximation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.generic_closed_limits": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.genericPairStable": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.smooth_lift_param": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.dense_recurs": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.slice_recurs": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.constant_if_critical_recurrent": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.seed_at_regular": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.constant_of_no_seed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.free_patch_of_failure": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.seed_of_failure": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Seed.normal": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Seed.panel": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Panel.translation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Panel.period": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Panel.marks": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Panel.grid": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.strip_of_seed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Strip.inK": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Strip.chart": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Strip.pairing": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Strip.deck": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Strip.move": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.band_of_seed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.observation_limit": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.equal_offsets": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.pair_limit": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.local_step": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.lift_derivative": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.uniform_step": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.iterate_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.offset_control": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.meet": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.step_smooth": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.action_step": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.action_congr": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.contact_step": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.DiscreteDrift.finite_error": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.DiscreteDrift.normalized_error": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.DiscreteDrift.FirstOrder.eventually_error": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.DiscreteDrift.avg_sub_tendsto_zero": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.DiscreteDrift.integral_avg": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.DiscreteDrift.equal_means": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.DiscreteDrift.firstOrder_of_uniform": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.DiscreteDrift.integral_time_one": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.DiscreteDrift.common_mean": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.DiscreteDrift.affine_of_paired_mean": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.DiscreteDrift.paired_mean": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.DiscreteDrift.affine_of_discrete_drift": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.DiscreteDrift.affine_on_torus": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Submersion.local_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Submersion.compact_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.LocalChart.base_section": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.integrated_slice": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.center_density": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.Torus.exists_singular_time": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.Torus.singular_angle": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.Torus.central_rank_loss": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.Torus.singular_shrink": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.Torus.chart_area_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.Torus.critical_compact_witness": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.Torus.no_bounded_density_at": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.central_singular": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.no_bounded_density": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.exists_nonaffine": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.affine": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.Band.impossible": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "CheckAlternative": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/CheckAlternative.lean"
+    ],
+    "source": "321af00e29fed931f287f9d1347dab505714d453abbb021cd2ef823c9e9223fb",
+    "log": "f79266f045689aa28adf355cd569e6ae337675393ee75122e369d82498975931",
+    "returncode": 0,
+    "sec": 26.91,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.theorem13": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "Grassmannian.theorem13_alternative": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.theorem13_via_liStaffa": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "Grassmannian.theorem13_via_genericJets": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "Grassmannian.theorem13_of_liStaffa": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.theorem13_of_projected_sequence": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.externalLiStaffa": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "Grassmannian.Surfaces.Alternative.target_of_base_and_approximation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.target_of_projected_mixtures": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.genericPeriodicApproximation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.genericNondegeneratePeriods": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "Grassmannian.Surfaces.Alternative.isOpen_nondegenerateVectors": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.perturb_period": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.square_countable_exceptions": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.jacobi_of_degenerate_return": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.exists_regular_zero_on_periodic_curve": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.countable_periodic_jacobi": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.SmoothMetric.square_weight": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.SmoothMetric.square_same_orbit": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.residual_of_open_hits": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.fixedMetric": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.fixedMetric_on_patch": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.fixedMetric_of_base": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.fixedMetric_of_regular_closure": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.supportInclusion": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.support_oriented": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.support_of_regular": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.periodicDensity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.PeriodicRigidity.critical": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.PeriodicRigidity.periodic_dense": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.PeriodicRigidity.local_constancy": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.PeriodicRigidity.local_constancy_of_dense_set": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.PeriodicRigidity.constant_from_base": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.nondegenerateReturn_iff_invertible": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.nondegenerateReturn_iff_det_of_hitting": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.nondegenerateReturn_iff_exists_smooth_return": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.regularReturnBoxesAt": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.constant_on_patch": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.smooth_positive": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.smooth_completion": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.smooth_of_cone": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.smoothCone": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.positivePart_smooth": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.characteristic_of_weak": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.wave_transport": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.exists_negative_vertical": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.regular_of_empty_fiber": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.WeakFirstIntegral.invariant": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.invariant_on_conjugate": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.zero_of_constant_germ": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.propagate": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.TwoSheeted.invariant_branch": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.periodic_lift_alternative": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.nondegenerateVector_lift_of_period": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.lift_nondegenerate_dense": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.conjugateDirection_lift_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.SmoothPositiveOrbitSums.projectedRegularMixtures": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.ProjectedRegularMixtures.exists_admissible": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "LocalIntegralAudit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/LocalIntegralAudit.lean"
+    ],
+    "source": "a9ab886655f461e5dab902ea1cb158da3144d62f37ccdd8ddbdc0c140548a8be",
+    "log": "6f7fc81ec3ebbb3df0ec59240c54aae39e20d2ae90b9ed86bfe44af028e4aa30",
+    "returncode": 0,
+    "sec": 16.83,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.NoWidth.AmbientSmoothOn.disks": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.constant_if_dense_germs": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.dense_germs_of_pair_stability": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.locally_constant_of_pair_stability": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.genericLocalIntegralRigidity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.NoWidth.constant_on_connected_patch": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "GeodesicSourceTranslation": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/GeodesicSourceTranslation.lean"
+    ],
+    "source": "46794f15d52234853747de02db02382db90cc669820ab59f02e44c865fed0243",
+    "log": "cc4a20424fb154e76fa2cc16d9572ea4f73e80c8d54efd6b6f2b9b7b163fd6f9",
+    "returncode": 0,
+    "sec": 14.17,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.Surfaces.Alternative.SourceAudit.li_staffa_at_metric": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.SourceAudit.liu_liu_at_metric": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.SourceAudit.target_of_closed_geodesics": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.SourceAudit.target_of_positive_arclength": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "RegularityClosure": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/RegularityClosure.lean"
+    ],
+    "source": "2719f229652f3f9559acbb4036eeda9471963a528169f404b60726c499d9ac8d",
+    "log": "58d5a14830ad61877586fbed43b2e387e6104a0cc5c902d359f2ab337ed17c6b",
+    "returncode": 0,
+    "sec": 19.84,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.Surface.chartDist": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Microlocal.characteristic_of_weak_field": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.characteristic_of_weak": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.wave_transport": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.smoothCone": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.smoothCone_completion": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.regular_of_empty_fiber": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.exists_negative_vertical": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.smooth_of_cone": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.smooth_positive": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.smooth_completion": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.invariant_on_conjugate": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.positivePart_smooth": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.derivativeSign": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.support_of_regular": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.support_oriented": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.propagate": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.regular": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "Grassmannian.Surfaces.positiveJacobi": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "Grassmannian.Surfaces.supportInclusion": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ]
+    }
+  },
+  "Additional": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/Additional.lean"
+    ],
+    "source": "61f1e9fbdd0ae265a294db5ab95b1fbc1f71f406c9bb5d4f746bbabc21c04b2d",
+    "log": "1d07a6746c4bc182e1ef6a071f06dde0ee9fdfa5a6a287709b9497f347e14f2b",
+    "returncode": 0,
+    "sec": 15.58,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.CriticalSelection.exists_parameter_graph": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.image_null_flat": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.image_null_of_descending_aux": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.image_null_of_descendingAt": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.endpoint_le_of_descending": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.secant_le_of_critical_selection": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.corrected_critical": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.areaPotential_deriv": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.normalizedSum_critical": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.normalized_endpoint_limit": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.LengthModel.critical": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.exists_above_of_length_models": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.SegmentModel.assemble_realizes": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.exists_above_of_segments": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.SmoothMetric.integral_area_conformal": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.SmoothMetric.contDiff_rayArea": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.SmoothMetric.hasDerivAt_rayArea": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.RealizedLengths.pos": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.dense_testAbove_of_critical": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.theorem13_of_continuous_spectrum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.RayMinmax.compare": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.RayMinmax.continuous": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.firstVariation_of_conformal_speed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.exists_segment_models": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.theorem13_of_ray_minmax": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.theorem13_of_surface_widths": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.MarkedApproximation.approximation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.MarkedApproximation.sequence": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.isOpen_nondegenerateMarked_total": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.isOpen_nondegenerateMarked": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.genericMarkedApproximation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.isGδ_markedApproximation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.dense_markedApproximation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.exists_admissible_of_single_test": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.singleTestUpper_of_sequence": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.SingleTestUpper.exists_admissible": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.exists_derivative_gt_of_endpoint_limit": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.exists_ge_weighted_mean": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.generic_singleTestUpper": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.dense_testAbove_of_spectral": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.SmoothMetric.continuous_segmentAverage": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.SmoothMetric.segmentAverage_eq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.theorem13_of_single_test": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.TestAbove.mem_closure_interior": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.openDense_of_dense_tests": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.theorem13_of_dense_tests": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.theorem13_of_dense_projected": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.theorem13_of_scalar_path": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "FourierAudit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/FourierAudit.lean"
+    ],
+    "source": "d43d42188ba8d2d93c59c26ebc77fa15699c17f4380c7b26e56ab144195b483f",
+    "log": "3a2e5224a91b6b1e57f6e4142d3ed26e1f87d76219affbe7e760644c2ac96c97",
+    "returncode": 0,
+    "sec": 4.03,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.oneSided_eq_zero_of_eventuallyEq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.dualMode_comp_turn_neg": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.SmoothTest.comp_turn": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.IsDistribution.hasSum_nonnegative_turn": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.IsDistribution.zero_on_rotated": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.positiveSeries_mode": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.rotated_constant_of_nonnegative": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.rotated_constant": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.probability_eq_of_smooth_tests": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.probability_of_constant": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.positiveModes": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "_private._stdin.0.Grassmannian.Surfaces.smoke": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.strictPart_hasSum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.positivePart_smooth": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.smoothTest_indicator_chart": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.testNull_indicator_of_tendsto": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.chartDist_lawOn": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.chartDist_eq_of_lawOn": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.dualMode_verticalDerivative": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.verticalDerivative_indicator_chart": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.AngularFrame.smoothTest_waveTest": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.AngularFrame.dualMode_waveTest": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.AngularFrame.bound_dualMode_waveTest": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.AngularFrame.bound_dualMode_negative": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.AngularFrame.bound_pairing_negative": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.waveFront_nonnegative_of_decay": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surface.waveFront_nonnegative_of_positive_sum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.smoothCone": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.smoothCone_completion": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "_private._stdin.0.Grassmannian.Surfaces.cone_smoke": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "_private._stdin.0.Grassmannian.Surfaces.strict_smoke": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "OldAnalytic": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/OldAnalytic.lean"
+    ],
+    "source": "abb85896042cd744b061f6148f46724a92f29bac8a914ee1013a70c5233d0b59",
+    "log": "47cd8e2c8075a532a5387c8618164d9032e5429f8fd961cf960c2acf699e2728",
+    "returncode": 0,
+    "sec": 12.35,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.Surfaces.angularCutoffs": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.characteristic": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.StrictPositive.analyticWaveFront_smulLeft_eq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.StrictPositive.div_frameDensity_mul_X": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.StrictPositive.frameDensity_smoothMotion_const": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.cone": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.StrictPositive.solvesAnalyticTransport_scalarDist": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.StrictPositive.global_flow_invariance": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.StrictPositive.analytic_and_pullback_timeMap": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.strictPositive": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.clear": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.analyticBound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "WidthSourceTranslation": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/WidthSourceTranslation.lean"
+    ],
+    "source": "642dc60a323ccef1cd2f5ec98d0fe7050481e84e38ea22925ae8285e933a81ab",
+    "log": "173ea05e9ca41bbc486ce317ce32abfca4fcb0fa1a10f2b2bc89e343e6a17a6f",
+    "returncode": 0,
+    "sec": 14.64,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.Surfaces.Alternative.SourceAudit.closedLengths_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.SourceAudit.target_of_closed_widths": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.SourceAudit.target_of_continuous_widths": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "ScalarCriticalValues": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/ScalarCriticalValues.lean"
+    ],
+    "source": "27165c7af31f875bcfd3727e9c14e4063ffb45a7c07b098da6b81fb3e7cb4a71",
+    "log": "e29607cd72ab7127f13b589d37ae86bb5d9cf9502fe4c551a18d29799717962a",
+    "returncode": 0,
+    "sec": 5.45,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.Analysis.CriticalSelector.ae_deriv_eq_of_critical": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Analysis.CriticalSelector.ae_deriv_eq_of_countable_critical": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "GeodesicSegmentsClosure": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/GeodesicSegmentsClosure.lean"
+    ],
+    "source": "46bdfbe0d706329328cb6bb558ff7409110ac763295b2da04b69b368a77eb221",
+    "log": "aabf87280d5fd07ce67efeaa3f784d91b691d44c9a026018677b33589fd1d6a9",
+    "returncode": 0,
+    "sec": 10.76,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.CriticalSelection.conformal_boundary": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.firstVariation_of_conformal_speed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.smooth_conformal_family": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.exists_segment_models": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "OpenReturnsClosure": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/OpenReturnsClosure.lean"
+    ],
+    "source": "7ad082525a2aa0ac19ac3c692d6dfa74dca75684d63dc6c376658e56eeb345f8",
+    "log": "77a4707de5280133a114616f493a9bb5e6add7390920246e1052dc2f3a5de328",
+    "returncode": 0,
+    "sec": 12.25,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.Planar.no_one_iff_invertible": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.EmbeddedFlow.section_of_flowCoordinates": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.EmbeddedFlow.SectionFamily.continue_nondegenerate": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.radial_comp": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.nondegenerateReturn_persists": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.isOpen_nondegenerateVectors": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "CriticalAudit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/notes/CriticalAudit.lean"
+    ],
+    "source": "984198e4d4ab0aef1e1cfd31024debfbf68b97776924ecf8577ee319c2dc79f4",
+    "log": "1f4d97581d12f9e7b5188967f82ec8a2aa3bcd78069b2f5cf0b419249c956180",
+    "returncode": 0,
+    "sec": 4.4,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.CriticalSelection.exists_parameter_graph": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.image_null_flat": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.image_null_of_descending_aux": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.image_null_of_descendingAt": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.endpoint_le_of_descending": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.secant_le_of_critical_selection": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.corrected_critical": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.areaPotential_deriv": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.normalizedSum_critical": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.normalized_endpoint_limit": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.LengthModel.critical": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.exists_above_of_length_models": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.SegmentModel.assemble_realizes": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.exists_above_of_segments": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "CriticalTestAudit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/notes/CriticalTestAudit.lean"
+    ],
+    "source": "44a0a909cc0c0139c56e5d2ee3417f5fc1eca05a0ce7688f2cbfca6ee2ef7cb4",
+    "log": "0e8e01e598792031d5bb4002777306e5fac60e3f1c782674a1541b540af1f48d",
+    "returncode": 0,
+    "sec": 20.86,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.SmoothMetric.integral_area_conformal": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.SmoothMetric.contDiff_rayArea": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.SmoothMetric.hasDerivAt_rayArea": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.RealizedLengths.pos": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.dense_testAbove_of_critical": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.theorem13_of_continuous_spectrum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.RayMinmax.compare": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.RayMinmax.continuous": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.firstVariation_of_conformal_speed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.CriticalSelection.exists_segment_models": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.theorem13_of_ray_minmax": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.theorem13_of_surface_widths": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "MarkedBlocks": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/MarkedBlocks.lean"
+    ],
+    "source": "327b0c79629e2d7d2a99c66acb9ac935513299cf4cfec57efafd2b6596f8b68c",
+    "log": "db71758ebab134677a5b627958f26e25e2b09b3a53207186dfd19abfc97f3381",
+    "returncode": 0,
+    "sec": 14.46,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.Surfaces.Alternative.MarkedApproximation.projectedUnitBlocks": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.MarkedApproximation.projectedRegularMixtures": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.ProjectedRegularMixtures.smoothPositiveOrbitSums": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.projectedRegularMixtures_iff_smoothPositiveOrbitSums": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.MarkedApproximation.smoothPositiveOrbitSums": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "MarkedSequence": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/MarkedSequence.lean"
+    ],
+    "source": "6767b34e4524e7ed8ff81375eb7c04aed588bbbfac3cf109cfc083c2c89af02d",
+    "log": "67756b3d49a8126c83cd572700ed2b763696abc21c2bfee6eff2c02ecdf57096",
+    "returncode": 0,
+    "sec": 4.23,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.Surfaces.Alternative.MarkedApproximation.nondegenerateSequenceIn": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.MarkedApproximation.nondegenerateSequence": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "marked-generic": {
+    "command": [
+      "sh",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/verify-marked-generic.sh"
+    ],
+    "source": "eafcc124ec2e21f533bdce104b0915eb24d9cd0cd02b097166df9b7bc1a525e5",
+    "log": "337423eaea242e1bdaf538b5fc2b6e2a3bdf65a6e2ffedb70658050a9e508ad8",
+    "returncode": 0,
+    "sec": 13.58,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "Grassmannian.Surfaces.Alternative.MarkedApproximation.projectedUnitBlocks": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.MarkedApproximation.projectedRegularMixtures": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.ProjectedRegularMixtures.smoothPositiveOrbitSums": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.projectedRegularMixtures_iff_smoothPositiveOrbitSums": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.MarkedApproximation.smoothPositiveOrbitSums": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.positiveSums_of_smoothBaseInput": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Grassmannian.Surfaces.Alternative.target13_via_positiveSums": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "Downstream": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/Downstream.lean"
+    ],
+    "source": "d60c76d55546c14f947736ed59c016ece622d1a0dabad93b10e9a927f0014701",
+    "log": "0911e4ed390cd59e05402592a4a98b178ab26e17bf9f844757a7a5697ea6bb57",
+    "returncode": 0,
+    "sec": 54.65,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "RigidityCheck.assemble11": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RigidityCheck.downstream11": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "RigidityCheck.downstream12": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ]
+    }
+  },
+  "Replay": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/Replay.lean"
+    ],
+    "source": "2681dd8d4d890ded69ced4a76c7a8d904f2e98b61c12dcf064515e9896cc8fbe",
+    "log": "5f8776758755f8d34d9b6207cb11a9042e8f085e5e741bae9aadcfa12ac6ec2f",
+    "returncode": 0,
+    "sec": 204.29,
+    "warnings": [],
+    "ok": true,
+    "axioms": {}
+  },
+  "StatementAudit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "/Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/StatementAudit.lean"
+    ],
+    "source": "c96dd5f60870c08a6318487c688ab18c293e821a795da0744266bf758ed49e30",
+    "log": "a50c03c12f831e43813fce35db2be7560f1cd718b9d2bcf952cadefa87740dd4",
+    "returncode": 0,
+    "sec": 21.53,
+    "warnings": [],
+    "ok": true,
+    "axioms": {
+      "RigidityCheck.open_class": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RigidityCheck.firstClause": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RigidityCheck.projectedClause": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RigidityCheck.secondClause": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RigidityCheck.expanded": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  }
+}

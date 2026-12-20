@@ -1,0 +1,15 @@
+Grassmannian/Dynamics/Flow/RecenterDerivative.lean: 6 transitive project modules including self, 0 selected imports.
+Grassmannian/Dynamics/Flow/ReturnCovector.lean: 5 transitive project modules including self, 0 selected imports.
+Grassmannian/Paper/Theorem_1_3/Alternative/ReturnGeometry.lean: 57 transitive project modules including self, 0 selected imports.
+Grassmannian/Paper/Theorem_1_3/Alternative/ReturnReversal.lean: 58 transitive project modules including self, 0 selected imports.
+Grassmannian/Paper/Theorem_1_3/Alternative/ReturnCover.lean: 58 transitive project modules including self, 0 selected imports.
+Grassmannian/Paper/Theorem_1_3/Alternative/PeriodicLift.lean: 71 transitive project modules including self, 0 selected imports.
+Grassmannian/Paper/Theorem_1_3/Alternative/GenericReturns.lean: 66 transitive project modules including self, 2 selected imports.
+    Grassmannian/Dynamics/PoincareMap/Homoclinic.lean
+    Grassmannian/External/GenericJets.lean
+Grassmannian/Paper/Theorem_1_3/Alternative/ConjugateCovectors.lean: 45 transitive project modules including self, 0 selected imports.
+Grassmannian/Paper/Theorem_1_3/Alternative/DegenerateJacobi.lean: 80 transitive project modules including self, 0 selected imports.
+Grassmannian/Paper/Theorem_1_3/Alternative/ReturnCriterion.lean: 60 transitive project modules including self, 0 selected imports.
+Grassmannian/Analysis/Microlocal/WeakField.lean: 1 transitive project modules including self, 0 selected imports.
+Grassmannian/Analysis/Microlocal/WeakCharacteristic.lean: 42 transitive project modules including self, 0 selected imports.
+Passed import cycle and local placeholder checks for 12 files. Imports do not imply proof dependencies.

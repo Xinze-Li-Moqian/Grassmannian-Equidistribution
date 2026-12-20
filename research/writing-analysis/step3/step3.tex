@@ -1,0 +1,104 @@
+\smallskip
+\noindent\emph{Step 3. Removal of degeneracy.}
+Let $\gamma$ be a primitive closed $h$-geodesic selected in Step~2
+and let $T=\Len h(\gamma)$. We already have the strict inequality
+\eqref{eq:witness}. It remains to make $\gamma$ nondegenerate.
+We shall vary the curvature along $\gamma$ while keeping $\gamma$
+itself a unit-speed geodesic.
+
+We first find a short arc of $\gamma$ visited only once in a period.
+Suppose $\gamma(t_1)=\gamma(t_2)$ with $0<t_2-t_1<T$. Equal velocities
+would give a smaller period. Opposite velocities would imply
+$\gamma(t_1+u)=\gamma(t_2-u)$ by uniqueness. Differentiating at
+$u=(t_2-t_1)/2$ would then give zero velocity at the midpoint.
+Thus the two branches meet transversely. The corresponding parameter
+pairs are isolated in $(\R/T\mathbb Z)^2$. Since $\gamma$ is locally
+embedded, no such pairs accumulate on the diagonal. By compactness
+there are only finitely many of them.
+
+Choose a point of $\gamma$ away from these crossings. In a small
+neighborhood $U_0$ meeting only this arc, take Fermi coordinates
+$(u,r)$, where $u$ is arclength along the arc and $r$ is signed
+normal distance. Choose $\chi\in C_c^\infty(U_0)$ equal to one near
+the point and extend $a(u,r)=r\chi(u,r)$ by zero outside $U_0$
+(Figure~\ref{fig:normal-perturbation}). Then $a$ vanishes along all
+of $\gamma$, whereas $\dd a=\dd r$ on a subarc.
+Compare \cite[Lemma~2.6]{White} and \cite[Proposition~4.5]{LiStaffa}.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/normal-perturbation}
+\caption{The perturbation is supported away from the self-intersections.
+On the green subarc $a^2=r^2$ near the curve, so its first normal
+derivative vanishes and its second normal derivative equals two.}
+\label{fig:normal-perturbation}
+\end{figure}
+
+For $s\in\R$ set $h_s=e^{2sa^2}h$. Since $a^2=0$ and
+$\dd(a^2)=2a\,\dd a=0$ along $\gamma$, the metrics $h_s$ and $h$
+agree there to first order. In particular, the connection along
+$\gamma$ is unchanged and $\gamma$ remains a unit-speed geodesic
+of primitive period $T$. With $\Delta_h=\operatorname{div}_h\nabla_h$,
+the conformal curvature formula gives, along $\gamma$,
+\[
+\begin{aligned}
+ K_{h_s}
+ &=e^{-2sa^2}\bigl(K_h-s\Delta_h(a^2)\bigr)\\
+ &=K_h-2s\bigl(a\Delta_h a+|\dd a|_h^2\bigr)
+ =K_h-2s|\dd a|_h^2.
+\end{aligned}
+\]
+Thus $K_{h_s}=K_h-sB$ along $\gamma$, where $B=2|\dd a|_h^2$
+is nonnegative and strictly positive on the chosen subarc.
+
+\begin{claim}
+For every integer $m\geq1$, the set
+\[
+ \mathcal E_m:=\{s\in\R:\gamma\text{ is degenerate at }mT
+                  \text{ for the metric }h_s\}
+\]
+is at most countable.
+\end{claim}
+\begin{proof}[Proof of the claim]
+Fix $m$. The normal holonomy is independent of $s$ because the
+connection along $\gamma$ is unchanged. Hence by Lemma~\ref{lem:holonomy},
+for each $s\in\mathcal E_m$ we may choose a nonzero solution
+\[
+ j_s''+(K_h-sB)j_s=0,\qquad
+ (j_s(mT),j_s'(mT))=\epsilon_m(j_s(0),j_s'(0)),
+\]
+where $K_h$ and $B$ are evaluated along $\gamma$ and the sign
+$\epsilon_m\in\{1,-1\}$ is the same for all $s$.
+
+For distinct $s,r\in\mathcal E_m$, the endpoint terms cancel since
+$\epsilon_m^2=1$. Thus
+\[
+\begin{aligned}
+ (s-r)\int_0^{mT}B j_sj_r\,\dd t
+ &=\int_0^{mT}(j_s''j_r-j_sj_r'')\,\dd t\\
+ &=[j_s'j_r-j_sj_r']_0^{mT}=0.
+\end{aligned}
+\]
+It follows that $\sqrt B\,j_s$ and $\sqrt B\,j_r$ are orthogonal in
+$L^2([0,mT])$. If $\sqrt B\,j_s$ vanished in this space, continuity
+would give $j_s=0$ on the subarc where $B>0$. Uniqueness for the
+Jacobi equation would force $j_s\equiv0$, contrary to our choice.
+Thus we have a nonzero orthogonal vector for each $s\in\mathcal E_m$.
+Separability of $L^2([0,mT])$ proves the claim.
+\end{proof}
+
+Choose $s_j\to0$ outside the countable union
+$\bigcup_{m\geq1}\mathcal E_m$. Then $\gamma$ is nondegenerate
+at every marked period for $h_{s_j}$. Since $h_{s_j}\to h$ smoothly
+within $\ConfClass{g_0}$ and $h\in U$, we have $h_{s_j}\in U$ for
+all sufficiently large $j$. The arclength average is unchanged,
+while the area average converges to that for $h$. Thus for all
+sufficiently large $j$,
+\[
+ \int_\gamma\varphi\,\LengthProbElement{h_{s_j}}
+ =\int_\gamma\varphi\,\LengthProbElement h
+ >\int_M\varphi\,\AreaProbElement{h_{s_j}}-\varepsilon.
+\]
+Hence $h_{s_j}\in U\cap\AdmissibleSet{\varphi}{\varepsilon}
+\cap\ConfClass{g_0}$, proving density in (ii).
+

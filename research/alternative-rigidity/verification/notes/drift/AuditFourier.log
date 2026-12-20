@@ -1,0 +1,62 @@
+Grassmannian.DiscreteDrift.affine_on_torus {ω : ℝ × ℝ} {U : Set (Torus × ℝ)} {S : Set ℝ} {V : ℝ → Torus × ℝ → Model}
+  {Z₀ : Torus × ℝ → Model} {β₀ β₁ : Model →L[ℝ] ℝ} {f : ℝ → Torus → ℝ} (hU : ∀ i ∈ S, ∀ (x : Torus), U ∈ nhds (x, i))
+  (hz : ContinuousOn Z₀ U) (hV : TendstoUniformlyOn V Z₀ (nhdsWithin 0 (Set.Ioi 0)) U) (hf : ∀ i ∈ S, Continuous (f i))
+  (hp :
+    ∀ i ∈ S,
+      ∀ j ∈ S,
+        ∀ᵐ (x : Torus) ∂phaseLaw,
+          ∃ᶠ (L : ℝ) in nhdsWithin 0 (Set.Ioi 0),
+            Filter.Tendsto (fun n => offset ω V i x L n - offset ω V j x L n) Filter.atTop (nhds 0))
+  (hv : ∀ i ∈ S, ∀ᵐ (x : Torus) ∂phaseLaw, (β₀ + i • β₁) (Z₀ (x, i)) = -∫ (t : ℝ) in 0..1, f i (translate ω t x)) :
+  ∃ a b, ∀ i ∈ S, ∫ (x : Torus), f i x ∂phaseLaw = a + i * b
+Grassmannian.NoWidth.Band.center_density.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
+  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] {g : Grassmannian.SmoothMetric B M} (b : Band g) {δ : ℝ}
+  (hδ : 0 < δ) (hd : δ < b.r)
+  (ha :
+    ∀ (f : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤),
+      ∃ a c, ∀ i ∈ Set.Icc (-δ) δ, ∫ (x : Torus), f (g.base (b.F (x, i))) ∂phaseLaw = a + i * c) :
+  ∃ C, MeasureTheory.Measure.map (fun x => g.base (b.F (x, 0))) phaseLaw ≤ ↑C • ↑g.areaProbability
+Grassmannian.NoWidth.Band.exists_nonaffine.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
+  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] {g : Grassmannian.SmoothMetric B M} (b : Band g) {δ : ℝ}
+  (hδ : 0 < δ) (hd : δ < b.r) :
+  ∃ f, ¬∃ a c, ∀ i ∈ Set.Icc (-δ) δ, ∫ (x : Torus), f (g.base (b.F (x, i))) ∂phaseLaw = a + i * c
+Grassmannian.NoWidth.step_smooth.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] (g : Grassmannian.SmoothMetric B M)
+  (f : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤) (φ : Space → g.Sphere)
+  (hφ : ContMDiffAt (modelWithCornersSelf ℝ Space) (modelWithCornersSelf ℝ B).tangent (↑⊤) (fun w => ↑(φ w)) 0) :
+  ContMDiffAt (modelWithCornersSelf ℝ (ℝ × Space)) (modelWithCornersSelf ℝ B).tangent 1
+    (fun q => ↑((g.radialFlow (g.conformal (q.1 • f))).toFun 1 (φ q.2))) 0
+Grassmannian.NoWidth.action_step.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] (g : Grassmannian.SmoothMetric B M)
+  (f : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤) (p : g.Sphere) :
+  (action g fun s => (g.radialFlow (g.conformal (s • f))).toFun 1 p) = -∫ (t : ℝ) in 0..1, f (g.base (g.flow.toFun t p))
+'Grassmannian.DiscreteDrift.finite_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.normalized_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.FirstOrder.eventually_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.avg_sub_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.integral_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.equal_means' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.firstOrder_of_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.equal_means_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.integral_time_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.common_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.affine_of_paired_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.paired_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.affine_of_discrete_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.affine_on_torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.midpoint_of_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Submersion.local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Submersion.compact_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.LocalChart.base_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.integrated_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.center_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.exists_nonaffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.step_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.action_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.action_travel' depends on axioms: [propext, Classical.choice, Quot.sound]

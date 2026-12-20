@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>横截圆盘 · 测地流笔记</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f6;color:#172e40;font:15px/1.6 system-ui,sans-serif}main{max-width:850px;margin:auto;padding:20px}h1{font-size:24px;margin:2px 0}small{color:#637583}section{margin-top:14px;background:white;border:1px solid #dae3e8;border-radius:18px;overflow:hidden}header,.row,footer{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header{padding:14px 16px 0}button{cursor:pointer;font:inherit;font-size:14px;background:#f0f4f6;color:inherit;border:0;border-radius:9px;padding:7px 13px}button:hover{background:#dce8ed}button.on,#play{background:#17394e;color:white}canvas{display:block;width:100%;height:clamp(290px,46vh,490px);touch-action:none;cursor:grab}canvas:active{cursor:grabbing}footer{justify-content:center;gap:18px;font-size:13px;padding:0 0 12px}article{border-top:1px solid #e1e8eb;padding:16px}.row+.row{margin-top:14px}input{flex:1;min-width:80px;accent-color:#16759b}output{font-variant-numeric:tabular-nums;min-width:52px;text-align:right}#time{accent-color:#d96326}aside{background:#edf7fa;border-radius:12px;padding:12px 16px;margin-top:16px}strong{font-size:19px}#formula{font:italic 21px Georgia,serif;margin-left:18px}#hint{margin-top:4px} @media(max-width:520px){main{padding:10px}header,article{padding:12px}button{padding:6px 9px}footer{gap:9px}header small{width:100%}}
+</style>
+<main><small>测地流笔记　/　Poincaré 截面</small><h1>轨道怎样穿过圆盘？</h1>这里是单位切丛 SᵍM 在 z = (x, v) 附近的一小块。
+<section><header><small style="margin-right:auto">拖动画面旋转视角</small><button id="side">从侧面看</button><button id="reset">恢复视角</button></header>
+<canvas aria-label="橙色轨道在黑点 z 处的切向量为 X(z)，蓝色圆盘绕中心旋转"></canvas>
+<footer><span style="color:#cb5017">● 轨道 Γ</span><span style="color:#147ba3">● 圆盘 Σ</span><span>↗ 切向量 X(z)</span></footer>
+<article>
+<div class="row"><button id="cross">斜穿</button><button id="touch">相切</button><button id="normal">垂直穿过</button></div>
+<div class="row"><label for="angle">箭头与盘面的夹角</label><input type="range" min="0" max="90" value="55" id="angle"><output id="deg"></output></div>
+<div class="row"><button id="play">▶ 沿轨道走</button><input type="range" aria-label="轨道时间" min="-1.45" max="1.45" step=".001" value="-.95" id="time"><output id="clock"></output></div>
+<aside aria-live="polite"><strong id="state"></strong><span id="formula"></span><div id="hint"></div></aside>
+</article></section><p>试一试：点「从侧面看」，再把夹角拉到 0°。观察黑箭头什么时候落在蓝色直线上。</p>
+<small>局部坐标示意。黑箭头始终表示 z 处的速度，橙色动点表示 φᵍₜ(z)。只判断 z 处是否横截。夹角取图中的欧氏坐标度量。</small></main>
+<script>
+const $=id=>document.getElementById(id), canvas=document.querySelector('canvas'), ctx=canvas.getContext('2d'),angle=$('angle'),time=$('time'),{sin,cos,PI,hypot}=Math;
+let yaw=-.58,pitch=.32,frame=0,drag;
+function draw(){
+ const w=canvas.clientWidth,h=canvas.clientHeight,d=devicePixelRatio||1;
+ canvas.width=w*d;canvas.height=h*d;ctx.scale(d,d);
+ const s=Math.min(w/4.1,h/3.65),a=+angle.value*PI/180;
+ function P(x,y,z){let r=x*sin(yaw)+y*cos(yaw);return [w/2+s*(x*cos(yaw)-y*sin(yaw)),h/2-s*(z*cos(pitch)+r*sin(pitch)),z*sin(pitch)-r*cos(pitch)]}
+ const disk=(u,v)=>P(u*sin(a),v,u*cos(a)),path=t=>P(.32*t*t,0,t),O=P(0,0,0),A=P(0,0,1.04);
+ function line(pts,color,width,fill){ctx.beginPath();pts.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.lineWidth=width;ctx.strokeStyle=color;ctx.lineJoin='round';if(fill){ctx.fillStyle=fill;ctx.fill()}ctx.stroke()}
+ function dot([x,y],r,color){ctx.beginPath();ctx.arc(x,y,r,0,PI*2);ctx.fillStyle=color;ctx.fill();ctx.lineWidth=2;ctx.strokeStyle='white';ctx.stroke()}
+ function label([x,y],txt,color,dx,dy){ctx.font='italic bold 20px Georgia';ctx.lineWidth=4;ctx.strokeStyle='white';ctx.strokeText(txt,x+dx,y+dy);ctx.fillStyle=color;ctx.fillText(txt,x+dx,y+dy)}
+ let points=Array.from({length:241},(_,i)=>path((i-120)/80)),orange='#df601e';
+ line(points,orange,4);
+ const R=1.36;
+ line(Array.from({length:161},(_,i)=>disk(R*cos(i*PI/80),R*sin(i*PI/80))),'#258bb6',2,'rgba(129,204,236,.55)');
+ for(let i=-4;i<=4;i++){let u=i*R/5,v=Math.sqrt(R*R-u*u);line([disk(u,v),disk(u,-v)],'#348fb545',1);line([disk(v,u),disk(-v,u)],'#348fb545',1)}
+ const front= -cos(a)*sin(yaw)*cos(pitch)-sin(a)*sin(pitch);
+ for(let i=0;i<240;i++){let t=(i-119.5)/80;if((.32*t*t*cos(a)-t*sin(a))*front>=0)line(points.slice(i,i+2),orange,4)}
+ const ink='#172e40';
+ line([O,A],ink,3);line([A,[A[0]-6,A[1]+14],[A[0]+6,A[1]+14],A],ink,1,ink);
+ dot(O,6,ink);dot(path(+time.value),7,orange);
+ label(O,'z',ink,-21,15);label(A,'X(z)',ink,-48,-8);label(path(1.39),'Γ',orange,11,4);
+ let edge=Array.from({length:100},(_,i)=>disk(R*cos(i*PI/50),R*sin(i*PI/50))).sort((p,q)=>p[0]-q[0])[0];
+ if(edge[0]>w/2-30)edge=disk(-1.12,0);label(edge,'Σ','#126e9b',-19,-5);
+ const b=+angle.value;
+ $('deg').value=b+'°';$('clock').value='t = '+(+time.value).toFixed(2);
+ $('state').textContent=b?'横截':'相切';$('formula').innerHTML='X(z) '+(b?'∉':'∈')+' T<sub>z</sub>Σ';
+ $('hint').textContent=b?(b===90?'垂直穿过是横截的一种情形。':'黑箭头指向盘面外。斜着穿过也算横截。'):'黑箭头躺在盘面内。橙色轨道在 z 处贴着圆盘转弯。';
+ for(let [id,v] of [['touch',0],['cross',55],['normal',90]])$(id).classList.toggle('on',b===v)
+}
+function preset(v){angle.value=v;draw()}
+$('side').onclick=()=>{yaw=pitch=0;draw()};$('reset').onclick=()=>{yaw=-.58;pitch=.32;draw()};
+$('touch').onclick=()=>preset(0);$('normal').onclick=()=>preset(90);$('cross').onclick=()=>preset(55);
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,yaw,pitch]};
+canvas.onpointermove=e=>{if(!drag)return;yaw=drag[2]+(e.clientX-drag[0])*.009;pitch=Math.max(-1.18,Math.min(1.18,drag[3]+(e.clientY-drag[1])*.009));draw()};
+canvas.onlostpointercapture=()=>drag=null;
+function stop(){cancelAnimationFrame(frame);frame=0;$('play').textContent='▶ 沿轨道走'}
+$('play').onclick=()=>{if(frame)return stop();if(+time.value>=1.449)time.value=-1.45;let start=performance.now(),t0=+time.value;$('play').textContent='Ⅱ 暂停';function tick(now){time.value=Math.min(1.45,t0+(now-start)/2000);draw();if(+time.value>=1.45)stop();else frame=requestAnimationFrame(tick)}frame=requestAnimationFrame(tick)};
+angle.oninput=draw;time.oninput=()=>{stop();draw()};window.onresize=draw;draw();
+</script></html>

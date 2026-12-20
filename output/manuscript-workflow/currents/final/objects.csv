@@ -1,0 +1,271 @@
+﻿source,unit,line,macro,argument,object,context
+sections/01-introduction/00-main-results.tex,U001,2,Ar,g,面积元,Write $\dd\Ar{g}$ for the area element of a Riemannian metric $g$
+sections/01-introduction/00-main-results.tex,U001,3,Ar,g,总面积,and $\Ar{g}$ for the total area. Li and Staffa \cite{LiStaffa}
+sections/01-introduction/00-main-results.tex,U001,8,Ar,g,区域面积,$N$ geodesics to their total length tends to $\Ar{g}(U)/\Ar{g}$
+sections/01-introduction/00-main-results.tex,U001,8,Ar,g,总面积,$N$ geodesics to their total length tends to $\Ar{g}(U)/\Ar{g}$
+sections/01-introduction/00-main-results.tex,U001,39,Liouville,g,切丛测度,"\dd\Liouville{g}=\dd\Ar{g}\,\dd\theta,\qquad"
+sections/01-introduction/00-main-results.tex,U001,39,Ar,g,面积元,"\dd\Liouville{g}=\dd\Ar{g}\,\dd\theta,\qquad"
+sections/01-introduction/00-main-results.tex,U001,40,LiouvilleProb,g,切丛概率,\dd\LiouvilleProb{g}=\frac{\dd\Liouville{g}}{2\pi\Ar{g}}
+sections/01-introduction/00-main-results.tex,U001,40,Liouville,g,切丛测度,\dd\LiouvilleProb{g}=\frac{\dd\Liouville{g}}{2\pi\Ar{g}}
+sections/01-introduction/00-main-results.tex,U001,40,Ar,g,总面积,\dd\LiouvilleProb{g}=\frac{\dd\Liouville{g}}{2\pi\Ar{g}}
+sections/01-introduction/00-main-results.tex,U001,41,Ar,g,面积元,"=\frac{\dd\Ar{g}}{\Ar{g}}\,\frac{\dd\theta}{2\pi}."
+sections/01-introduction/00-main-results.tex,U001,41,Ar,g,总面积,"=\frac{\dd\Ar{g}}{\Ar{g}}\,\frac{\dd\theta}{2\pi}."
+sections/01-introduction/00-main-results.tex,U001,44,LiouvilleProb,g,切丛概率,"of Radon probability measures on $Y$. In particular, $\LiouvilleProb{g}\in\Prob(S^gM)$."
+sections/01-introduction/00-main-results.tex,U001,51,orbmeas,\gamma_j,对称轨道测度,\frac{\sum_{j=1}^N\orbmeas{\gamma_j}}
+sections/01-introduction/00-main-results.tex,U001,52,Len,g,实际曲线长度,{\sum_{j=1}^N\Len{g}(\gamma_j)}
+sections/01-introduction/00-main-results.tex,U001,53,LiouvilleProb,g,切丛概率,"\rightharpoonup\LiouvilleProb{g}\qquad (N\to\infty),"
+sections/01-introduction/00-main-results.tex,U001,55,Len,g,实际曲线长度,where $\Len{g}(\gamma_j)$ is the length of $\gamma_j$ and
+sections/01-introduction/00-main-results.tex,U001,56,orbmeas,\gamma_j,对称轨道测度,$\orbmeas{\gamma_j}$ is its symmetrized orbital measure.
+sections/01-introduction/00-main-results.tex,U001,60,orbmeas,\gamma,对称轨道测度,\orbmeas{\gamma}=\frac12\int_0^{\Len{g}(\gamma)}
+sections/01-introduction/00-main-results.tex,U001,60,Len,g,实际曲线长度,\orbmeas{\gamma}=\frac12\int_0^{\Len{g}(\gamma)}
+sections/01-introduction/00-main-results.tex,U001,105,LiouvilleProb,g,切丛概率,\mathcal P_g=\{\LiouvilleProb{g}\}.
+sections/01-introduction/00-main-results.tex,U001,119,orbmeas,\gamma_j,对称轨道测度,\frac{\orbmeas{\gamma_j}}{\Len{g}(\gamma_j)}
+sections/01-introduction/00-main-results.tex,U001,119,Len,g,实际曲线长度,\frac{\orbmeas{\gamma_j}}{\Len{g}(\gamma_j)}
+sections/01-introduction/00-main-results.tex,U001,120,LiouvilleProb,g,切丛概率,\rightharpoonup\LiouvilleProb{g}\qquad (j\to\infty).
+sections/01-introduction/10-related-work.tex,U002,63,Ar,g,总面积,\omega_p\sim\sqrt{\pi p\Ar{g}}\qquad(p\to\infty).
+sections/01-introduction/10-related-work.tex,U002,81,Len,g_s,实际曲线长度,\left.\frac{\dd}{\dd s}\right|_{s=0}\log\Len{g_s}(\gamma)
+sections/01-introduction/10-related-work.tex,U002,82,Len,g,实际曲线长度,"=\frac{1}{\Len{g}(\gamma)}\int_0^{\Len{g}(\gamma)} f(\gamma(t))\,\dd t,"
+sections/01-introduction/10-related-work.tex,U002,82,Len,g,实际曲线长度,"=\frac{1}{\Len{g}(\gamma)}\int_0^{\Len{g}(\gamma)} f(\gamma(t))\,\dd t,"
+sections/01-introduction/10-related-work.tex,U002,84,Ar,g_s,总面积,\left.\frac{\dd}{\dd s}\right|_{s=0}\log\sqrt{\Ar{g_s}}
+sections/01-introduction/10-related-work.tex,U002,85,Ar,g,总面积,"=\frac{1}{\Ar{g}}\int_M f\,\dd\Ar{g}."
+sections/01-introduction/10-related-work.tex,U002,85,Ar,g,面积元,"=\frac{1}{\Ar{g}}\int_M f\,\dd\Ar{g}."
+sections/01-introduction/20-outline.tex,U003,62,LiouvilleProb,g,切丛概率,$u=0$ and hence $\mu=\LiouvilleProb{g}$.
+sections/01-introduction/20-outline.tex,U003,74,LiouvilleProb,g,切丛概率,$\mathcal P_g=\{\LiouvilleProb{g}\}$ in $\mathcal C$. The closed
+sections/01-introduction/20-outline.tex,U003,82,CountingCurrent,c_n,计数流,weighted counting currents $w_n\CountingCurrent{c_n}$ converge
+sections/01-introduction/20-outline.tex,U003,83,LiouvilleCurrent,g,端点流,to the Liouville current $\LiouvilleCurrent{g}$
+sections/02-preliminaries/00-preliminaries.tex,U004,90,orbmeas,\gamma_j,对称轨道测度,\mu_N=\frac{\sum_{j=1}^N\orbmeas{\gamma_j}}
+sections/02-preliminaries/00-preliminaries.tex,U004,91,Len,g,实际曲线长度,{\sum_{j=1}^N\Len{g}(\gamma_j)}.
+sections/02-preliminaries/00-preliminaries.tex,U004,93,orbmeas,\gamma_j,对称轨道测度,Each $\orbmeas{\gamma_j}$ in \eqref{eq:orbital} has mass
+sections/02-preliminaries/00-preliminaries.tex,U004,94,Len,g,实际曲线长度,"$\Len{g}(\gamma_j)$, so $\mu_N$ is a probability. We allow"
+sections/02-preliminaries/00-preliminaries.tex,U004,98,Ar,g,面积元,$\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$. We say that its
+sections/02-preliminaries/00-preliminaries.tex,U004,98,Ar,g,总面积,$\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$. We say that its
+sections/02-preliminaries/00-preliminaries.tex,U004,100,LiouvilleProb,g,切丛概率,$\mu_N\rightharpoonup\LiouvilleProb{g}$.
+sections/02-preliminaries/00-preliminaries.tex,U004,105,LiouvilleProb,g,切丛概率,Since $\pi_\#\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$\label{rem:equidistribution} by
+sections/02-preliminaries/00-preliminaries.tex,U004,105,Ar,g,面积元,Since $\pi_\#\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$\label{rem:equidistribution} by
+sections/02-preliminaries/00-preliminaries.tex,U004,105,Ar,g,总面积,Since $\pi_\#\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$\label{rem:equidistribution} by
+sections/02-preliminaries/00-preliminaries.tex,U004,113,LiouvilleProb,g,切丛概率,Thus $\mu_N\rightharpoonup\LiouvilleProb{g}$ gives
+sections/02-preliminaries/00-preliminaries.tex,U004,114,Ar,g,区域面积,"$\mu_N(D\times I)\to(\Ar{g}(D)/\Ar{g})(|I|/(2\pi))$,"
+sections/02-preliminaries/00-preliminaries.tex,U004,114,Ar,g,总面积,"$\mu_N(D\times I)\to(\Ar{g}(D)/\Ar{g})(|I|/(2\pi))$,"
+sections/02-preliminaries/00-preliminaries.tex,U004,115,Ar,g,区域面积,where $\Ar{g}(D)=\int_D\dd\Ar{g}$.
+sections/02-preliminaries/00-preliminaries.tex,U004,115,Ar,g,面积元,where $\Ar{g}(D)=\int_D\dd\Ar{g}$.
+sections/02-preliminaries/00-preliminaries.tex,U004,132,Ar,g,面积元,$\pi_\#\mu=\dd\Ar{g}/\Ar{g}$.
+sections/02-preliminaries/00-preliminaries.tex,U004,132,Ar,g,总面积,$\pi_\#\mu=\dd\Ar{g}/\Ar{g}$.
+sections/02-preliminaries/00-preliminaries.tex,U004,137,LiouvilleProb,g,切丛概率,"By Liouville's theorem and \eqref{eq:liouville}, we have $\LiouvilleProb{g}\in\mathcal P_g$."
+sections/02-preliminaries/00-preliminaries.tex,U004,139,Len,g,实际曲线长度,"Let $\gamma\colon[0,\Len{g}(\gamma)]\to M$ be a nonconstant closed"
+sections/02-preliminaries/00-preliminaries.tex,U004,142,orbmeas,\gamma,对称轨道测度,$\pi_\#\orbmeas{\gamma}=\gamma_\#(\dd t)$. Periodicity and
+sections/02-preliminaries/00-preliminaries.tex,U004,143,orbmeas,\gamma,对称轨道测度,symmetrization give invariance of $\orbmeas{\gamma}$ under the
+sections/02-preliminaries/00-preliminaries.tex,U004,149,orbmeas,\gamma,对称轨道测度,\frac{\orbmeas{\gamma}(\mathcal K_g)}{\Len{g}(\gamma)}
+sections/02-preliminaries/00-preliminaries.tex,U004,149,Len,g,实际曲线长度,\frac{\orbmeas{\gamma}(\mathcal K_g)}{\Len{g}(\gamma)}
+sections/02-preliminaries/00-preliminaries.tex,U004,182,LiouvilleProb,g,切丛概率,"Moreover, $g\mapsto\LiouvilleProb{g}$ is weakly continuous and"
+sections/02-preliminaries/00-preliminaries.tex,U004,196,LiouvilleProb,g,切丛概率,gives weak continuity of $\LiouvilleProb{g}$ and of its projection
+sections/02-preliminaries/00-preliminaries.tex,U004,197,Ar,g,面积元,$\dd\Ar{g}/\Ar{g}$. Hence the
+sections/02-preliminaries/00-preliminaries.tex,U004,197,Ar,g,总面积,$\dd\Ar{g}/\Ar{g}$. Hence the
+sections/02-preliminaries/00-preliminaries.tex,U004,205,Ar,g,面积元,"and reversal, and $\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$,"
+sections/02-preliminaries/00-preliminaries.tex,U004,205,Ar,g,总面积,"and reversal, and $\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$,"
+sections/02-preliminaries/00-preliminaries.tex,U004,208,LiouvilleProb,g,切丛概率,"If $\mathcal P_g=\{\LiouvilleProb{g}\}$, compactness of $\Prob(S^gM)$"
+sections/02-preliminaries/00-preliminaries.tex,U004,209,LiouvilleProb,g,切丛概率,then gives $\mu_N\rightharpoonup\LiouvilleProb{g}$.
+sections/03-conjugate-points/30-fourier.tex,U008,26,Ar,\widehat g,面积元,=\frac{\dd \Ar{\widehat g}}{2\Ar{g}}
+sections/03-conjugate-points/30-fourier.tex,U008,26,Ar,g,总面积,=\frac{\dd \Ar{\widehat g}}{2\Ar{g}}
+sections/03-conjugate-points/30-fourier.tex,U008,27,Ar,\widehat g,面积元,"=\frac{\dd \Ar{\widehat g}}{\Ar{\widehat g}},\qquad"
+sections/03-conjugate-points/30-fourier.tex,U008,27,Ar,\widehat g,总面积,"=\frac{\dd \Ar{\widehat g}}{\Ar{\widehat g}},\qquad"
+sections/03-conjugate-points/30-fourier.tex,U008,29,LiouvilleProb,\widehat g,切丛概率,\Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+sections/03-conjugate-points/30-fourier.tex,U008,29,LiouvilleProb,g,切丛概率,\Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+sections/03-conjugate-points/30-fourier.tex,U008,31,LiouvilleProb,\widehat g,切丛概率,"In particular, if $\mathcal P_{\widehat g}=\{\LiouvilleProb{\widehat g}\}$,"
+sections/03-conjugate-points/30-fourier.tex,U008,32,LiouvilleProb,g,切丛概率,then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
+sections/03-conjugate-points/30-fourier.tex,U008,56,Ar,g,面积元,"=\int_M\left(\int_{S_x^gM} f(x,v)\,\dd\mu_x(v)\right)\,\frac{\dd\Ar{g}(x)}{\Ar{g}}"
+sections/03-conjugate-points/30-fourier.tex,U008,56,Ar,g,总面积,"=\int_M\left(\int_{S_x^gM} f(x,v)\,\dd\mu_x(v)\right)\,\frac{\dd\Ar{g}(x)}{\Ar{g}}"
+sections/03-conjugate-points/30-fourier.tex,U008,60,Ar,g,面积元,"\dd\mu(x,\theta)=\frac{\dd\Ar{g}(x)}{\Ar{g}}\,\dd\mu_x(\theta),"
+sections/03-conjugate-points/30-fourier.tex,U008,60,Ar,g,总面积,"\dd\mu(x,\theta)=\frac{\dd\Ar{g}(x)}{\Ar{g}}\,\dd\mu_x(\theta),"
+sections/03-conjugate-points/30-fourier.tex,U008,71,LiouvilleProb,g,切丛概率,We use $\dd\LiouvilleProb{g}$ to identify test densities with test
+sections/03-conjugate-points/30-fourier.tex,U008,73,LiouvilleProb,g,切丛概率,"$\langle\mu,\psi\rangle=\int\psi\,\dd\mu$, and $\LiouvilleProb{g}$"
+sections/03-conjugate-points/30-fourier.tex,U008,112,LiouvilleProb,g,切丛概率,"To see that $u_k\in\Omega_k$, recall that fiber rotations preserve $\LiouvilleProb{g}$"
+sections/03-conjugate-points/30-fourier.tex,U008,202,LiouvilleProb,g,切丛概率,"$\LiouvilleProb{g}$, so $X$ is divergence free. Hence"
+figures/03-conjugate-points/30-fourier/10-cover.tex,A007,7,Ar,\widehat g,面积元,"\node (UM) at (154,0) {$(\widehat M,\dd\Ar{\widehat g}/\Ar{\widehat g})$};"
+figures/03-conjugate-points/30-fourier/10-cover.tex,A007,7,Ar,\widehat g,总面积,"\node (UM) at (154,0) {$(\widehat M,\dd\Ar{\widehat g}/\Ar{\widehat g})$};"
+figures/03-conjugate-points/30-fourier/10-cover.tex,A007,8,Ar,g,面积元,"\node (DM) at (154,-47) {$(M,\dd\Ar{g}/\Ar{g})$};"
+figures/03-conjugate-points/30-fourier/10-cover.tex,A007,8,Ar,g,总面积,"\node (DM) at (154,-47) {$(M,\dd\Ar{g}/\Ar{g})$};"
+sections/03-conjugate-points/40-support-proof.tex,U009,12,LiouvilleProb,g,切丛概率,"\int\psi\,\dd\LiouvilleProb{g}$ for every smooth $\psi\geq0$ with"
+sections/03-conjugate-points/40-support-proof.tex,U009,48,LiouvilleProb,g,切丛概率,"=\int\psi\,\dd\LiouvilleProb{g},"
+sections/03-conjugate-points/40-support-proof.tex,U009,77,LiouvilleProb,g,切丛概率,"the flow preserve $\LiouvilleProb{g}$, each $Y_t=(\geoflow{g}{t})^*V$ is divergence free."
+sections/03-conjugate-points/40-support-proof.tex,U009,81,LiouvilleProb,g,切丛概率,"Using flow invariance of $\Imag F$ and of $\LiouvilleProb{g}$, we obtain"
+sections/03-conjugate-points/40-support-proof.tex,U009,86,LiouvilleProb,g,切丛概率,"&\geq\sum_{t\in E}\int\chi_t\,\dd\LiouvilleProb{g}"
+sections/03-conjugate-points/40-support-proof.tex,U009,87,LiouvilleProb,g,切丛概率,"=\sum_{t\in E}\int c_t\psi\,\dd\LiouvilleProb{g}>0,"
+sections/04-rigidity/00-opening.tex,U010,3,LiouvilleProb,g,切丛概率,\mathcal P_g=\{\LiouvilleProb{g}\}.
+sections/04-rigidity/00-opening.tex,U010,9,LiouvilleProb,g,切丛概率,then give convergence of the whole sequence to $\LiouvilleProb{g}$.
+sections/04-rigidity/10-regularity.tex,U011,19,LiouvilleProb,g,切丛概率,and $1$ represents $\LiouvilleProb{g}$ in our pairing.
+sections/04-rigidity/10-regularity.tex,U011,48,LiouvilleProb,g,切丛概率,"X=\partial_r,\qquad \dd\LiouvilleProb{g}=b(x)\,\dd r\,\dd x,\qquad u=f(x),"
+sections/04-rigidity/10-regularity.tex,U011,50,LiouvilleProb,g,切丛概率,"where $b$ is positive and analytic. Indeed, $\LiouvilleProb{g}$ and $u$ are"
+sections/04-rigidity/10-regularity.tex,U011,108,LiouvilleProb,g,切丛概率,"e^{i(k\theta-\langle\xi,x_t(y,\theta)\rangle)}\,\dd\LiouvilleProb{g}(y,\theta)."
+sections/04-rigidity/10-regularity.tex,U011,127,LiouvilleProb,g,切丛概率,The factors $a_k(y)$ and the density of $\LiouvilleProb{g}$ are
+sections/04-rigidity/30-local-rigidity.tex,U013,12,LiouvilleProb,g,切丛概率,Then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
+sections/04-rigidity/30-local-rigidity.tex,U013,139,LiouvilleProb,g,切丛概率,$\mu=\LiouvilleProb{g}$.
+sections/04-rigidity/50-density.tex,U015,227,LiouvilleProb,g,切丛概率,The set $\{g\in\mathcal C:\mathcal P_g=\{\LiouvilleProb{g}\}\}$
+sections/04-rigidity/50-density.tex,U015,253,LiouvilleProb,g_j,切丛概率,$\mathcal P_{g_j}=\{\LiouvilleProb{g_j}\}$ and $g_j\in\mathcal U$
+sections/04-rigidity/50-density.tex,U015,272,LiouvilleProb,g,切丛概率,"d_w(\mu,\LiouvilleProb{g})\ge 1/n"
+sections/04-rigidity/50-density.tex,U015,281,LiouvilleProb,g,切丛概率,"gives $d_w(\mu,\LiouvilleProb{g})\ge1/n$. Thus $B_n$ is relatively"
+sections/04-rigidity/50-density.tex,U015,284,LiouvilleProb,g,切丛概率,"Since $\LiouvilleProb{g}\in\mathcal P_g$ for every $g$, we have"
+sections/04-rigidity/50-density.tex,U015,286,LiouvilleProb,g,切丛概率,\{g\in\mathcal C:\mathcal P_g=\{\LiouvilleProb{g}\}\}
+sections/04-rigidity/50-density.tex,U015,294,LiouvilleProb,g,切丛概率,"$\mu_N\rightharpoonup\LiouvilleProb{g}$ by compactness, proving"
+figures/04-rigidity/50-density/20-density.tex,A016,20,LiouvilleProb,g_j,切丛概率,"\node (rig) at (0,-23) {$\mathcal P_{g_j}=\{\LiouvilleProb{g_j}\}$};"
+figures/04-rigidity/50-density/20-density.tex,A016,21,LiouvilleProb,p^*g_j,切丛概率,"\node (prig) at (192,-23) {$\mathcal P_{p^*g_j}=\{\LiouvilleProb{p^*g_j}\}$};"
+sections/05-currents/10-currents.tex,U017,3,Len,g,类的标记长度,"write $\Len{g}(c)$ for its \emph{marked length}, the minimum"
+sections/05-currents/10-currents.tex,U017,97,CountingCurrent,c,计数流,\CountingCurrent{c}
+sections/05-currents/10-currents.tex,U017,105,CountingCurrent,c^m,计数流,\CountingCurrent{c^m}=m\CountingCurrent{c}.
+sections/05-currents/10-currents.tex,U017,105,CountingCurrent,c,计数流,\CountingCurrent{c^m}=m\CountingCurrent{c}.
+sections/05-currents/10-currents.tex,U017,128,CountingCurrent,c,计数流,\CountingCurrent{c}
+sections/05-currents/10-currents.tex,U017,135,CountingCurrent,c^m,计数流,"i(\CountingCurrent{c^m},\CountingCurrent{c^m})"
+sections/05-currents/10-currents.tex,U017,135,CountingCurrent,c^m,计数流,"i(\CountingCurrent{c^m},\CountingCurrent{c^m})"
+sections/05-currents/10-currents.tex,U017,136,CountingCurrent,c,计数流,"=m^2 i(\CountingCurrent{c},\CountingCurrent{c})."
+sections/05-currents/10-currents.tex,U017,136,CountingCurrent,c,计数流,"=m^2 i(\CountingCurrent{c},\CountingCurrent{c})."
+sections/05-currents/10-currents.tex,U017,145,CountingCurrent,c,计数流,$w\CountingCurrent{c}$ with $w>0$ are dense and that $i$ is
+sections/05-currents/10-currents.tex,U017,167,CountingCurrent,c,计数流,J\CountingCurrent{c}
+sections/05-currents/10-currents.tex,U017,168,CountingCurrent,\widehat c,计数流,=\CountingCurrent{\widehat c}+\tau_*\CountingCurrent{\widehat c}.
+sections/05-currents/10-currents.tex,U017,168,CountingCurrent,\widehat c,计数流,=\CountingCurrent{\widehat c}+\tau_*\CountingCurrent{\widehat c}.
+sections/05-currents/10-currents.tex,U017,180,CountingCurrent,\widehat c_n,计数流,$w_n\CountingCurrent{\widehat c_n}\rightharpoonup J\alpha$.
+sections/05-currents/10-currents.tex,U017,183,CountingCurrent,c_n,计数流,J\left(\frac{w_n}{2}\CountingCurrent{c_n}\right)
+sections/05-currents/10-currents.tex,U017,184,CountingCurrent,\widehat c_n,计数流,=\frac{w_n}{2}\bigl(\CountingCurrent{\widehat c_n}
+sections/05-currents/10-currents.tex,U017,185,CountingCurrent,\widehat c_n,计数流,+\tau_*\CountingCurrent{\widehat c_n}\bigr)
+sections/05-currents/10-currents.tex,U017,189,CountingCurrent,c_n,计数流,$(w_n/2)\CountingCurrent{c_n}\rightharpoonup\alpha$ downstairs.
+sections/05-currents/20-liouville-current.tex,U018,76,CountingCurrent,c,计数流,We seek a current whose intersection with $\CountingCurrent{c}$
+sections/05-currents/20-liouville-current.tex,U018,77,Len,g,类的标记长度,is proportional to $\Len{g}(c)$. We start with
+sections/05-currents/20-liouville-current.tex,U018,78,Liouville,g,切丛测度,$\Liouville{g}/(2\pi)$ on $S^gM$. It has mass $\Ar{g}$ and satisfies
+sections/05-currents/20-liouville-current.tex,U018,78,Ar,g,总面积,$\Liouville{g}/(2\pi)$ on $S^gM$. It has mass $\Ar{g}$ and satisfies
+sections/05-currents/20-liouville-current.tex,U018,79,Liouville,g,切丛测度,$\pi_\#(\Liouville{g}/(2\pi))=\dd\Ar{g}$.
+sections/05-currents/20-liouville-current.tex,U018,79,Ar,g,面积元,$\pi_\#(\Liouville{g}/(2\pi))=\dd\Ar{g}$.
+sections/05-currents/20-liouville-current.tex,U018,88,LiouvilleCurrent,g,端点流,The \emph{Liouville current} $\LiouvilleCurrent{g}$ is the measure
+sections/05-currents/20-liouville-current.tex,U018,100,LiouvilleCurrent,g,端点流,In transverse coordinates we write $\dd\LiouvilleCurrent{g}$ for
+sections/05-currents/20-liouville-current.tex,U018,106,LiouvilleCurrent,g,端点流,\dd\LiouvilleCurrent{g}
+sections/05-currents/20-liouville-current.tex,U018,117,CountingCurrent,c,计数流,"For $i(\CountingCurrent{c},\LiouvilleCurrent{g})$, integrate"
+sections/05-currents/20-liouville-current.tex,U018,117,LiouvilleCurrent,g,端点流,"For $i(\CountingCurrent{c},\LiouvilleCurrent{g})$, integrate"
+sections/05-currents/20-liouville-current.tex,U018,123,Len,g,类的标记长度,The period is $\Len{g}(c)$ by Lemma~\ref{lem:minimizing}.
+sections/05-currents/20-liouville-current.tex,U018,124,LiouvilleCurrent,g,端点流,"For $i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})$, integrate instead"
+sections/05-currents/20-liouville-current.tex,U018,124,LiouvilleCurrent,g,端点流,"For $i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})$, integrate instead"
+sections/05-currents/20-liouville-current.tex,U018,126,Ar,g,总面积,of total mass $\Ar{g}$ downstairs. We obtain
+sections/05-currents/20-liouville-current.tex,U018,128,CountingCurrent,c,计数流,"i(\CountingCurrent{c},\LiouvilleCurrent{g})=\frac2\pi\Len{g}(c),\qquad"
+sections/05-currents/20-liouville-current.tex,U018,128,LiouvilleCurrent,g,端点流,"i(\CountingCurrent{c},\LiouvilleCurrent{g})=\frac2\pi\Len{g}(c),\qquad"
+sections/05-currents/20-liouville-current.tex,U018,128,Len,g,类的标记长度,"i(\CountingCurrent{c},\LiouvilleCurrent{g})=\frac2\pi\Len{g}(c),\qquad"
+sections/05-currents/20-liouville-current.tex,U018,129,LiouvilleCurrent,g,端点流,"i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})=\frac2\pi\Ar{g}."
+sections/05-currents/20-liouville-current.tex,U018,129,LiouvilleCurrent,g,端点流,"i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})=\frac2\pi\Ar{g}."
+sections/05-currents/20-liouville-current.tex,U018,129,Ar,g,总面积,"i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})=\frac2\pi\Ar{g}."
+sections/05-currents/20-liouville-current.tex,U018,133,LiouvilleCurrent,g,端点流,"$(\pi/2)\LiouvilleCurrent{g}$, so that intersection gives marked"
+sections/05-currents/20-liouville-current.tex,U018,138,Len,g,流的长度,"\Len{g}(\alpha)=\frac{\pi}{2}i(\alpha,\LiouvilleCurrent{g})."
+sections/05-currents/20-liouville-current.tex,U018,138,LiouvilleCurrent,g,端点流,"\Len{g}(\alpha)=\frac{\pi}{2}i(\alpha,\LiouvilleCurrent{g})."
+sections/05-currents/20-liouville-current.tex,U018,140,Len,g,流的长度,"In particular, $\Len{g}(\CountingCurrent{c})=\Len{g}(c)$ and"
+sections/05-currents/20-liouville-current.tex,U018,140,CountingCurrent,c,计数流,"In particular, $\Len{g}(\CountingCurrent{c})=\Len{g}(c)$ and"
+sections/05-currents/20-liouville-current.tex,U018,140,Len,g,类的标记长度,"In particular, $\Len{g}(\CountingCurrent{c})=\Len{g}(c)$ and"
+sections/05-currents/20-liouville-current.tex,U018,141,Len,g,流的长度,$\Len{g}(\LiouvilleCurrent{g})=\Ar{g}$.
+sections/05-currents/20-liouville-current.tex,U018,141,LiouvilleCurrent,g,端点流,$\Len{g}(\LiouvilleCurrent{g})=\Ar{g}$.
+sections/05-currents/20-liouville-current.tex,U018,141,Ar,g,总面积,$\Len{g}(\LiouvilleCurrent{g})=\Ar{g}$.
+sections/05-currents/20-liouville-current.tex,U018,146,Len,h,流的长度,"\Len{h}(\LiouvilleCurrent{g})\leq\frac1{2\pi}\int_{S^gM}|v|_h\,\dd\Liouville{g}(x,v)."
+sections/05-currents/20-liouville-current.tex,U018,146,LiouvilleCurrent,g,端点流,"\Len{h}(\LiouvilleCurrent{g})\leq\frac1{2\pi}\int_{S^gM}|v|_h\,\dd\Liouville{g}(x,v)."
+sections/05-currents/20-liouville-current.tex,U018,146,Liouville,g,切丛测度,"\Len{h}(\LiouvilleCurrent{g})\leq\frac1{2\pi}\int_{S^gM}|v|_h\,\dd\Liouville{g}(x,v)."
+sections/05-currents/20-liouville-current.tex,U018,150,Len,h,流的长度,"\Len{h}(\LiouvilleCurrent{g})\leq\int_M e^f\,\dd\Ar{g}."
+sections/05-currents/20-liouville-current.tex,U018,150,LiouvilleCurrent,g,端点流,"\Len{h}(\LiouvilleCurrent{g})\leq\int_M e^f\,\dd\Ar{g}."
+sections/05-currents/20-liouville-current.tex,U018,150,Ar,g,面积元,"\Len{h}(\LiouvilleCurrent{g})\leq\int_M e^f\,\dd\Ar{g}."
+sections/05-currents/20-liouville-current.tex,U018,165,LiouvilleCurrent,g,端点流,"$i(\LiouvilleCurrent{g},\LiouvilleCurrent{h})$ from above, since over a"
+sections/05-currents/20-liouville-current.tex,U018,165,LiouvilleCurrent,h,端点流,"$i(\LiouvilleCurrent{g},\LiouvilleCurrent{h})$ from above, since over a"
+sections/05-currents/30-angular-rigidity.tex,U019,6,CountingCurrent,c_n,计数流,"w_n\CountingCurrent{c_n}\rightharpoonup\LiouvilleCurrent{g},\qquad"
+sections/05-currents/30-angular-rigidity.tex,U019,6,LiouvilleCurrent,g,端点流,"w_n\CountingCurrent{c_n}\rightharpoonup\LiouvilleCurrent{g},\qquad"
+sections/05-currents/30-angular-rigidity.tex,U019,7,orbmeas,\gamma_n,对称轨道测度,"\nu_n=w_n\orbmeas{\gamma_n}\rightharpoonup\nu,\qquad"
+sections/05-currents/30-angular-rigidity.tex,U019,8,Ar,g,面积元,"\pi_\#\nu=\dd\Ar{g},"
+sections/05-currents/30-angular-rigidity.tex,U019,12,Liouville,g,切丛测度,Then $\nu=\Liouville{g}/(2\pi)$.
+sections/05-currents/30-angular-rigidity.tex,U019,30,Len,h_n,实际曲线长度,\widetilde\gamma_n(u+\Len{h_n}(\gamma_n))
+sections/05-currents/30-angular-rigidity.tex,U019,36,CountingCurrent,c_n,计数流,"axes is free, $i(\CountingCurrent{c_n},\CountingCurrent{c_n})$"
+sections/05-currents/30-angular-rigidity.tex,U019,36,CountingCurrent,c_n,计数流,"axes is free, $i(\CountingCurrent{c_n},\CountingCurrent{c_n})$"
+sections/05-currents/30-angular-rigidity.tex,U019,44,Len,h_n,实际曲线长度,$s^2$ in $(\R/\Len{h_n}(\gamma_n)\mathbb Z)^2$
+sections/05-currents/30-angular-rigidity.tex,U019,63,Len,h_n,实际曲线长度,$\Len{h_n}(\gamma_n)$. For fixed representatives
+sections/05-currents/30-angular-rigidity.tex,U019,76,CountingCurrent,c_n,计数流,"s^2w_n^2 i(\CountingCurrent{c_n},\CountingCurrent{c_n})"
+sections/05-currents/30-angular-rigidity.tex,U019,76,CountingCurrent,c_n,计数流,"s^2w_n^2 i(\CountingCurrent{c_n},\CountingCurrent{c_n})"
+sections/05-currents/30-angular-rigidity.tex,U019,81,CountingCurrent,c_n,计数流,"w_n^2 i(\CountingCurrent{c_n},\CountingCurrent{c_n})"
+sections/05-currents/30-angular-rigidity.tex,U019,81,CountingCurrent,c_n,计数流,"w_n^2 i(\CountingCurrent{c_n},\CountingCurrent{c_n})"
+sections/05-currents/30-angular-rigidity.tex,U019,82,CountingCurrent,c_n,计数流,"=i(w_n\CountingCurrent{c_n},w_n\CountingCurrent{c_n})"
+sections/05-currents/30-angular-rigidity.tex,U019,82,CountingCurrent,c_n,计数流,"=i(w_n\CountingCurrent{c_n},w_n\CountingCurrent{c_n})"
+sections/05-currents/30-angular-rigidity.tex,U019,83,LiouvilleCurrent,g,端点流,"\longrightarrow i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})"
+sections/05-currents/30-angular-rigidity.tex,U019,83,LiouvilleCurrent,g,端点流,"\longrightarrow i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})"
+sections/05-currents/30-angular-rigidity.tex,U019,84,Ar,g,总面积,=\frac2\pi\Ar{g}.
+sections/05-currents/30-angular-rigidity.tex,U019,91,Ar,g,总面积,"\frac2\pi\Ar{g}\leq s^{-2}(\nu\otimes\nu)(E_{g,s})."
+sections/05-currents/30-angular-rigidity.tex,U019,94,Ar,g,面积元,We now use the hypothesis $\pi_\#\nu=\dd\Ar{g}$ to write
+sections/05-currents/30-angular-rigidity.tex,U019,95,Ar,g,面积元,"$\dd\nu(x,v)=\dd\Ar{g}(x)\,\dd\mu_x(v)$, where $\mu_x$ is a"
+sections/05-currents/30-angular-rigidity.tex,U019,120,Ar,g,面积元,"\int_{B_g(x,2s)}|F_a(y)-F_a(x)|\,\dd\Ar{g}(y)=o(1)."
+sections/05-currents/30-angular-rigidity.tex,U019,150,Ar,g,区域面积,"$s^{-2}\Ar{g}(B_g(x,2s))\leq C$, reverse Fatou along a sequence"
+sections/05-currents/30-angular-rigidity.tex,U019,154,Ar,g,面积元,"\leq\int_M\iint|\sin\angle(v,w)|\,\dd\mu_x(v)\,\dd\mu_x(w)\,\dd\Ar{g}(x)."
+sections/05-currents/30-angular-rigidity.tex,U019,171,Ar,g,总面积,\frac2\pi\Ar{g}\leq\frac2\pi\Ar{g}
+sections/05-currents/30-angular-rigidity.tex,U019,171,Ar,g,总面积,\frac2\pi\Ar{g}\leq\frac2\pi\Ar{g}
+sections/05-currents/30-angular-rigidity.tex,U019,173,Ar,g,面积元,"\frac{\int_M|\widehat\mu_x(2k)|^2\,\dd\Ar{g}(x)}{4k^2-1}."
+sections/06-selection/00-opening.tex,U020,3,CountingCurrent,c_n,计数流,$w_n\CountingCurrent{c_n}\rightharpoonup\LiouvilleCurrent{g}$.
+sections/06-selection/00-opening.tex,U020,3,LiouvilleCurrent,g,端点流,$w_n\CountingCurrent{c_n}\rightharpoonup\LiouvilleCurrent{g}$.
+sections/06-selection/00-opening.tex,U020,6,Ar,g,面积元,project in the limit to $\dd\Ar{g}$. We use the first variation of
+sections/06-selection/10-minimizers.tex,U021,43,Len,h_n,类的标记长度,minimality imply $\Len{h_n}(c)\to\Len{h}(c)>0$. Parametrize the
+sections/06-selection/10-minimizers.tex,U021,43,Len,h,类的标记长度,minimality imply $\Len{h_n}(c)\to\Len{h}(c)>0$. Parametrize the
+sections/06-selection/10-minimizers.tex,U021,51,Len,h,类的标记长度,"converge to $\Len{h}(c)>0$, normalizing the velocities and using"
+sections/06-selection/10-minimizers.tex,U021,77,Len,h_s,类的标记长度,$\Len{h_s}(c)=\Len{h_s}(\gamma_c(h_s))$. We can differentiate
+sections/06-selection/10-minimizers.tex,U021,77,Len,h_s,实际曲线长度,$\Len{h_s}(c)=\Len{h_s}(\gamma_c(h_s))$. We can differentiate
+sections/06-selection/10-minimizers.tex,U021,83,Len,h_s,类的标记长度,\le \Len{h_s}(c)-\Len{h}(c)\le
+sections/06-selection/10-minimizers.tex,U021,83,Len,h,类的标记长度,\le \Len{h_s}(c)-\Len{h}(c)\le
+sections/06-selection/10-minimizers.tex,U021,97,Len,g_t,类的标记长度,\partial_{t_i}\Len{g_t}(c)
+sections/06-selection/10-minimizers.tex,U021,99,orbmeas,\gamma_c(g_t),对称轨道测度,"=\int_M f_i\,\dd(\pi_\#\orbmeas{\gamma_c(g_t)})"
+figures/06-selection/10-minimizers/10-perturbation.tex,A020,47,Len,h,实际曲线长度,"\node at (0,-69) {$\Len{h}(\gamma_1)=\Len{h}(\gamma_2)$};"
+figures/06-selection/10-minimizers/10-perturbation.tex,A020,47,Len,h,实际曲线长度,"\node at (0,-69) {$\Len{h}(\gamma_1)=\Len{h}(\gamma_2)$};"
+figures/06-selection/10-minimizers/10-perturbation.tex,A020,50,Len,h_\varepsilon,实际曲线长度,"\node at (0,-69) {$\Len{h_\varepsilon}(\gamma_2)<\Len{h_\varepsilon}(\gamma_1)$};"
+figures/06-selection/10-minimizers/10-perturbation.tex,A020,50,Len,h_\varepsilon,实际曲线长度,"\node at (0,-69) {$\Len{h_\varepsilon}(\gamma_2)<\Len{h_\varepsilon}(\gamma_1)$};"
+sections/06-selection/20-selection.tex,U022,4,LiouvilleCurrent,g,端点流,weighted counting currents converging to $\LiouvilleCurrent{g}$.
+sections/06-selection/20-selection.tex,U022,12,orbmeas,\gamma_j,对称轨道测度,\left(\frac{\orbmeas{\gamma_j}}{\Len{h_j}(\gamma_j)}\right)
+sections/06-selection/20-selection.tex,U022,12,Len,h_j,实际曲线长度,\left(\frac{\orbmeas{\gamma_j}}{\Len{h_j}(\gamma_j)}\right)
+sections/06-selection/20-selection.tex,U022,13,LiouvilleProb,g,切丛概率,\rightharpoonup(\rho_g^{-1})_\#\LiouvilleProb{g}.
+sections/06-selection/20-selection.tex,U022,20,CountingCurrent,c_n,计数流,w_n\CountingCurrent{c_n}\rightharpoonup\LiouvilleCurrent{g}.
+sections/06-selection/20-selection.tex,U022,20,LiouvilleCurrent,g,端点流,w_n\CountingCurrent{c_n}\rightharpoonup\LiouvilleCurrent{g}.
+sections/06-selection/20-selection.tex,U022,29,Len,g_t,类的标记长度,w_n\Len{g_t}(c_n)=\Len{g_t}(w_n\CountingCurrent{c_n})
+sections/06-selection/20-selection.tex,U022,29,Len,g_t,流的长度,w_n\Len{g_t}(c_n)=\Len{g_t}(w_n\CountingCurrent{c_n})
+sections/06-selection/20-selection.tex,U022,29,CountingCurrent,c_n,计数流,w_n\Len{g_t}(c_n)=\Len{g_t}(w_n\CountingCurrent{c_n})
+sections/06-selection/20-selection.tex,U022,30,Len,g_t,流的长度,\longrightarrow\Len{g_t}(\LiouvilleCurrent{g})
+sections/06-selection/20-selection.tex,U022,30,LiouvilleCurrent,g,端点流,\longrightarrow\Len{g_t}(\LiouvilleCurrent{g})
+sections/06-selection/20-selection.tex,U022,31,Ar,g,面积元,"\le\int_M e^{t\cdot f}\,\dd\Ar{g},"
+sections/06-selection/20-selection.tex,U022,33,Len,g,流的长度,with $\Len{g}(\LiouvilleCurrent{g})=\Ar{g}$ at $t=0$
+sections/06-selection/20-selection.tex,U022,33,LiouvilleCurrent,g,端点流,with $\Len{g}(\LiouvilleCurrent{g})=\Ar{g}$ at $t=0$
+sections/06-selection/20-selection.tex,U022,33,Ar,g,总面积,with $\Len{g}(\LiouvilleCurrent{g})=\Ar{g}$ at $t=0$
+sections/06-selection/20-selection.tex,U022,39,Ar,g,面积元,"$\int_M f_i\,\dd\Ar{g}$. Even uniform convergence of the"
+sections/06-selection/20-selection.tex,U022,46,Len,g_t,类的标记长度,"Q_n(t)=w_n\Len{g_t}(c_n)-\int_M e^{t\cdot f}\,\dd\Ar{g}-|t|^2"
+sections/06-selection/20-selection.tex,U022,46,Ar,g,面积元,"Q_n(t)=w_n\Len{g_t}(c_n)-\int_M e^{t\cdot f}\,\dd\Ar{g}-|t|^2"
+sections/06-selection/20-selection.tex,U022,52,Len,g_a,类的标记长度,$w_n\Len{g_a}(c_n)$ since $a$ is fixed. The ratio of the line
+sections/06-selection/20-selection.tex,U022,56,Len,g_{t_n},类的标记长度,\left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|
+sections/06-selection/20-selection.tex,U022,56,Len,g_a,类的标记长度,\left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|
+sections/06-selection/20-selection.tex,U022,59,Len,g_{t_n},类的标记长度,Thus $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(\LiouvilleCurrent{g})$
+sections/06-selection/20-selection.tex,U022,59,Len,g_a,流的长度,Thus $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(\LiouvilleCurrent{g})$
+sections/06-selection/20-selection.tex,U022,59,LiouvilleCurrent,g,端点流,Thus $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(\LiouvilleCurrent{g})$
+sections/06-selection/20-selection.tex,U022,63,Len,g_a,流的长度,"0\leq\Len{g_a}(\LiouvilleCurrent{g})-\int_M e^{a\cdot f}\,\dd\Ar{g}-|a|^2"
+sections/06-selection/20-selection.tex,U022,63,LiouvilleCurrent,g,端点流,"0\leq\Len{g_a}(\LiouvilleCurrent{g})-\int_M e^{a\cdot f}\,\dd\Ar{g}-|a|^2"
+sections/06-selection/20-selection.tex,U022,63,Ar,g,面积元,"0\leq\Len{g_a}(\LiouvilleCurrent{g})-\int_M e^{a\cdot f}\,\dd\Ar{g}-|a|^2"
+sections/06-selection/20-selection.tex,U022,72,Ar,g,面积元,"=\int_M f_i e^{t_n\cdot f}\,\dd\Ar{g}+2(t_n)_i"
+sections/06-selection/20-selection.tex,U022,73,Ar,g,面积元,"\longrightarrow\int_M f_i\,\dd\Ar{g}."
+sections/06-selection/20-selection.tex,U022,97,orbmeas,\gamma_m,对称轨道测度,\nu_m=w_{n(m)}\orbmeas{\gamma_m}.
+sections/06-selection/20-selection.tex,U022,100,Ar,g,总面积,converge to $\Ar{g}$.
+sections/06-selection/20-selection.tex,U022,105,Ar,g,面积元,"\pi_\#\nu_m\rightharpoonup\dd\Ar{g},\qquad"
+sections/06-selection/20-selection.tex,U022,106,CountingCurrent,c_{n(m)},计数流,w_{n(m)}\CountingCurrent{c_{n(m)}}\rightharpoonup\LiouvilleCurrent{g}.
+sections/06-selection/20-selection.tex,U022,106,LiouvilleCurrent,g,端点流,w_{n(m)}\CountingCurrent{c_{n(m)}}\rightharpoonup\LiouvilleCurrent{g}.
+sections/06-selection/20-selection.tex,U022,110,Ar,g,面积元,every subsequential limit projects to $\dd\Ar{g}$.
+sections/06-selection/20-selection.tex,U022,112,Liouville,g,切丛测度,$\nu_m\rightharpoonup\Liouville{g}/(2\pi)$ for the whole sequence.
+sections/06-selection/20-selection.tex,U022,113,Len,h_m,实际曲线长度,Dividing $\nu_m$ by its mass $w_{n(m)}\Len{h_m}(\gamma_m)$
+sections/06-selection/20-selection.tex,U022,122,orbmeas,\gamma_c(h),对称轨道测度,"d_w\left(\frac{\orbmeas{\gamma_c(h)}}{\Len{h}(c)},"
+sections/06-selection/20-selection.tex,U022,122,Len,h,类的标记长度,"d_w\left(\frac{\orbmeas{\gamma_c(h)}}{\Len{h}(c)},"
+sections/06-selection/20-selection.tex,U022,123,LiouvilleProb,h,切丛概率,"\LiouvilleProb{h}\right)<1/k\right\},"
+sections/06-selection/20-selection.tex,U022,129,LiouvilleProb,h_j,切丛概率,Proposition~\ref{prop:selection} and the measures $\LiouvilleProb{h_j}$
+sections/06-selection/20-selection.tex,U022,130,LiouvilleProb,g,切丛概率,both converge to $\LiouvilleProb{g}$. Thus $h_j\in E_k$ for
+sections/06-selection/20-selection.tex,U022,135,LiouvilleProb,g,切丛概率,probabilities converge to $\LiouvilleProb{g}$. As in the proof of
+sections/06-selection/20-selection.tex,U022,139,LiouvilleProb,g,切丛概率,"to $\LiouvilleProb{g}$, so no image can recur infinitely often."
+figures/06-selection/20-selection/10-selection.tex,A021,52,Ar,g,面积元,"=\int_M f e^{t_n\cdot f}\,\dd\Ar{g}+2t_n$};"
+figures/06-selection/20-selection/10-selection.tex,A021,54,Ar,g,面积元,"\node[G] at (0,30) {$\displaystyle\int_M f\,\dd\Ar{g}$};"
+sections/06-selection/30-closing.tex,U023,10,LiouvilleProb,g,切丛概率,$\mu_N\rightharpoonup\LiouvilleProb{g}$.
+sections/06-selection/30-closing.tex,U023,14,LiouvilleProb,g,切丛概率,already converge to $\LiouvilleProb{g}$. The lengths are bounded
+sections/07-consequences/10-fixed-metrics.tex,U024,5,LiouvilleProb,g,切丛概率,$\LiouvilleProb{g}$.
+sections/07-consequences/10-fixed-metrics.tex,U024,21,LiouvilleProb,g,切丛概率,distribution relative to $\LiouvilleProb{g}$. Then $Xu=0$.
+sections/07-consequences/10-fixed-metrics.tex,U024,39,LiouvilleProb,g,切丛概率,"Thus $\mathcal P_g=\{\LiouvilleProb{g}\}$ on $S^2$ and, by"
+sections/07-consequences/10-fixed-metrics.tex,U024,42,LiouvilleProb,g,切丛概率,to $\LiouvilleProb{g}$ by the argument at the end of
+sections/07-consequences/10-fixed-metrics.tex,U024,48,LiouvilleProb,g,切丛概率,with $\mu\ne \LiouvilleProb{g}$.
+sections/07-consequences/10-fixed-metrics.tex,U024,62,LiouvilleProb,g,切丛概率,$\mathcal P_g=\{\LiouvilleProb{g}\}$. Here too every sequence
+sections/07-consequences/20-quotient.tex,U025,3,LiouvilleProb,g,切丛概率,points. Then $\LiouvilleProb{g}$ is a weak limit of normalized arclength
+sections/07-consequences/20-quotient.tex,U025,12,LiouvilleProb,g,切丛概率,$\lambda:=\chi_\#\LiouvilleProb{g}$ satisfies $(\psi_t)_\#\lambda=\lambda$.
+sections/07-consequences/20-quotient.tex,U025,53,LiouvilleProb,g,切丛概率,two-dimensional set of $\LiouvilleProb{g}$-measure zero. Thus
+sections/07-consequences/20-quotient.tex,U025,55,LiouvilleProb,g,切丛概率,over $\lambda$ gives $\LiouvilleProb{g}$ as its unique lift.
+sections/07-consequences/20-quotient.tex,U025,123,LiouvilleProb,g,切丛概率,and compactness thus give convergence to $\LiouvilleProb{g}$.
+sections/07-consequences/20-quotient.tex,U025,128,LiouvilleProb,\widehat g,切丛概率,$\Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}$.
+sections/07-consequences/20-quotient.tex,U025,128,LiouvilleProb,g,切丛概率,$\Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}$.

@@ -1,0 +1,238 @@
+\subsection{Homoclinic intersections and analytic approximation}\label{sec:density}
+
+We still need a transverse homoclinic orbit and a real-analytic
+metric to apply Proposition~\ref{prop:analytic}. We first obtain
+the intersection for a smooth metric, then show that the orbit
+and the intersection survive analytic approximation.
+
+\subsubsection{Homoclinic intersections and the orientation cover}
+\label{sec:cover-dynamics}
+
+Transversality alone does not supply an intersection.
+Contreras and Oliveira \cite[Theorem~A]{CO} proved that for a
+Kupka--Smale metric on a closed surface every hyperbolic periodic
+orbit has a homoclinic point. The intersection is transverse by
+Definition~\ref{def:kupka-smale}.
+
+For nonorientable $M$ we need this conclusion on the orientation
+double cover, where the angular modes in Proposition~\ref{prop:analytic}
+are defined. A homoclinic orbit downstairs might lift to an orbit
+joining two different lifts of the periodic orbit. We therefore
+apply the theorem directly upstairs.
+
+\begin{lemma}[Kupka--Smale metrics on the orientation cover]
+\label{lem:cover-ks}
+Let $p:\widehat M\to M$ be the orientation double cover of a closed
+nonorientable surface. If $g$ is Kupka--Smale, then so is $p^*g$.
+\end{lemma}
+\begin{proof}
+The induced covering $\Pi$ of unit tangent bundles intertwines
+the flows. Let $\Gamma$ have least period $T$, and let $\Phi$ be
+the return to a small disk through a point of $\Gamma$. The
+time-$T$ map upstairs permutes the two lifts of the marked point.
+If it fixes both, there are two lifts of least period $T$.
+If it exchanges them, there is one lift of least period $2T$.
+Indeed, any period upstairs must be a multiple of $T$.
+
+The return near time $T$ carries a small lifted disk to the sheet
+determined by this permutation. Let $m$ be the number of steps
+until the sheet returns to itself. As germs, the first return
+$\widehat\Phi$ to the lifted disk and the return downstairs satisfy
+\[
+ \Pi\circ\widehat\Phi=\Phi^m\circ\Pi,\qquad
+ m\in\{1,2\}.
+\]
+Every periodic orbit upstairs arises this way.
+Its multipliers are the $m$th powers of those downstairs, so no
+iterate is degenerate and hyperbolicity is equivalent upstairs
+and downstairs.
+
+For a hyperbolic orbit, $\Phi$ and $\Phi^2$ have the same local
+stable and unstable germs. Indeed, convergence of the even iterates
+implies convergence of the odd ones by continuity, in either time
+direction, after shrinking the neighborhood. By the conjugacy,
+$\Pi$ identifies the corresponding local curves. Transporting them
+by the flow gives, for each lift $\widehat\Gamma$ and $\sigma=s,u$,
+\[
+ D_{\widehat z}\Pi\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+   =T_{\Pi(\widehat z)}W^\sigma(\Gamma)
+ \qquad(\widehat z\in W^\sigma(\widehat\Gamma)).
+\]
+Thus transversality lifts because $D\Pi$ is an isomorphism.
+For two different lifts of the same orbit this uses the case
+$\Gamma_1=\Gamma_2$ in Definition~\ref{def:kupka-smale}.
+\end{proof}
+
+\subsubsection{Persistence under metric perturbations}\label{sec:persistence}
+
+\begin{lemma}[Persistence of a transverse homoclinic orbit]
+\label{lem:persistence}
+Let $\Gamma$ be a hyperbolic periodic orbit of the geodesic flow
+of $g$ with a transverse homoclinic point $q$. For all smooth
+metrics $h$ sufficiently close to $g$ in $C^2$, its hyperbolic
+continuation $\Gamma_h$ has a transverse homoclinic point $q_h\to q$
+as $h\to g$. If $\Gamma\subset\mathcal K_g$, then $\Gamma_h\subset\mathcal K_h$.
+\end{lemma}
+\begin{proof}
+Use the radial identification of Section~\ref{sec:preliminaries}
+with reference metric $g$. The geodesic vector field depends on
+the metric and its first derivatives, so $C^2$ convergence of
+metrics gives $C^1$ convergence of the vector fields and hence
+of their flows on bounded time intervals. Fix a transverse disk
+$\Sigma$ at $z\in\Gamma$. Transversality makes the hitting time near the
+period a $C^1$ function of the initial point varying continuously
+in $C^1$ with the metric. Thus the local return maps $\Phi_h$
+converge to $\Phi_g$ in $C^1$.
+
+Since $D_z\Phi_g-I$ is invertible, the implicit function theorem
+gives a nearby fixed point $z_h$, still hyperbolic. Convergence
+of the return times gives $\Gamma_h\to\Gamma$. If $z\in\mathcal K_g$,
+choose $s<T$ with $B_{z,s}(T)<0$ as in \eqref{eq:conjugate-sign}.
+This strict inequality persists at $z_h$ for the same times.
+Flow invariance then gives $\Gamma_h\subset\mathcal K_h$.
+
+To locate the homoclinic intersection after perturbation, we work on
+a disk $D$ transverse to the flow at $q$, chosen so that
+$\overline D\cap\Gamma=\varnothing$ (Figure~\ref{fig:persistent-crossing}).
+\begin{figure}[!htb]
+\centering
+\input{figures/04-rigidity/50-density/10-crossing}
+\caption{Persistence of a homoclinic crossing.
+(a) Transport to $D$ is forward on the unstable side and backward
+on the stable side. (b) The original arcs (dashed) cross at $q$
+and the perturbed arcs (solid) at $q_h$.}
+\label{fig:persistent-crossing}
+\end{figure}
+
+The forward and backward tails of the orbit of $q$ meet the interiors
+of the local stable and unstable curves at $z$, respectively.
+Fix one such point on each tail. To reach $D$ from these points
+we need only flow for finite times, backward on the stable side
+and forward on the unstable side.
+
+Short arcs about the chosen points vary continuously in $C^1$
+by Lemma~\ref{lem:local-curves}, as do the hitting maps to $D$
+by transversality. In coordinates on $D$ their images are arcs
+$a_h(u)$ in $W^s(\Gamma_h)$ and $b_h(v)$ in $W^u(\Gamma_h)$.
+For $h=g$ these cross transversely at $q$, since $D$ cuts out the
+common flow direction. At $a_g(u_0)=b_g(v_0)=q$, the derivative
+of $(u,v)\mapsto a_g(u)-b_g(v)$ has independent columns
+$a_g'(u_0)$ and $-b_g'(v_0)$. The implicit function theorem
+with $h$ as a parameter therefore gives a nearby transverse
+crossing $q_h\to q$ (Figure~\ref{fig:persistent-crossing}(b)). Since $\overline D$
+remains disjoint from $\Gamma_h$, we have $q_h\notin\Gamma_h$.
+\end{proof}
+
+\subsubsection{Real-analytic approximation}\label{sec:analytic-approx}
+
+We now approximate on $M$ itself. By Lemma~\ref{lem:persistence}
+only the chosen orbit, its conjugate points and its transverse
+homoclinic intersection need persist. The approximating metrics
+need not be Kupka--Smale.
+
+\begin{lemma}[Real-analytic approximation of metrics]\label{lem:analytic-approx}
+A closed smooth surface admits a compatible real-analytic structure
+in which every smooth Riemannian metric is a $C^\infty$ limit of
+real-analytic Riemannian metrics.
+\end{lemma}
+\begin{proof}
+By Whitney \cite[Section~8, Theorem~1, p.~654]{Whitney}, choose
+a smooth embedding $\iota:M\hookrightarrow\R^N$ whose image is
+a real-analytic submanifold. Pull back its analytic structure to
+$M$ and identify tangent spaces with their images under $\dd\iota$.
+
+Let $P_x$ be orthogonal projection onto $T_xM$ and let $e_j$ be
+the standard basis vectors of $\R^N$. Projecting the Euclidean
+expansion of a tangent vector gives
+$v=\sum_j\dd\iota_j(v)P_xe_j$. Hence
+\[
+ g=\sum_{j,k}a_{jk}\,\dd\iota_j\otimes\dd\iota_k,\qquad
+ a_{jk}(x)=g_x(P_xe_j,P_xe_k).
+\]
+Since $\dd\iota_j$ is analytic, only the scalar coefficients need
+approximation. Extend them by the tubular projection and multiply
+by a smooth cutoff supported in the tube and equal to one near $M$.
+This gives $\widetilde a_{jk}=\widetilde a_{kj}\in C_c^\infty(\R^N)$.
+
+Convolve with the centered Gaussian of covariance $\varepsilon I$.
+The convolutions extend holomorphically to $\C^N$ by compact
+support and converge uniformly with every derivative as
+$\varepsilon\downarrow0$, since differentiation commutes with
+convolution. Substitution of their restrictions to $M$ gives analytic
+symmetric tensors converging smoothly to $g$, hence positive definite
+for small $\varepsilon$ by compactness.
+\end{proof}
+
+\subsubsection{Density of metrics with measure rigidity}\label{sec:rigid-density}
+
+\begin{proposition}\label{prop:density}
+The set $\{g\in\mathcal C:\mathcal P_g=\{\LiouvilleProb{g}\}\}$
+is dense in $\mathcal C$.
+\end{proposition}
+\begin{proof}
+Let $\mathcal U$ be a nonempty relatively open subset of $\mathcal C$.
+It is open in $\Met^\infty(M)$ by Lemma~\ref{lem:conjugate-open}.
+Intersect the two residual sets given by Theorem~\ref{thm:generic-dynamics}
+and the equidistribution result recalled in Remark~\ref{rem:equidistribution}.
+By the Baire theorem we may choose $g_0$ in this intersection
+inside $\mathcal U$. Corollary~\ref{cor:negative} then gives a
+periodic vector $z\in\mathcal K_{g_0}$.
+
+If this orbit is hyperbolic, we retain it. Otherwise the return $\Phi$
+at $z$ is irrationally elliptic with nonzero first Birkhoff
+coefficient. Choose its section inside $\mathcal K_{g_0}$.
+To apply Lemma~\ref{lem:hyperbolic-cycles}, consider any cycle in
+the chart with $\Phi^q(w)=w$. The sum of the return times is
+a positive integer multiple of the least period of the orbit of $w$.
+Modulo the flow direction, $D_w\Phi^q$ is the derivative of the
+flow at that time, since differentiating the return time adds
+only a multiple of the flow vector. Thus $D_w\Phi^q$ has no
+eigenvalue $1$ by Definition~\ref{def:kupka-smale}.
+Lemma~\ref{lem:hyperbolic-cycles} supplies a hyperbolic cycle
+in the section. The same derivative identification shows that
+its flow orbit is hyperbolic. In either case we have a hyperbolic
+periodic orbit $\Gamma\subset\mathcal K_{g_0}$ by flow invariance.
+
+Let $p:\widehat M\to M$ be the orientation double cover when
+$M$ is nonorientable and the identity otherwise. In both cases $p^*g_0$ is Kupka--Smale, by
+Lemma~\ref{lem:cover-ks} when the cover is nontrivial. A lift of $\Gamma$ is hyperbolic and lies in
+$\mathcal K_{p^*g_0}$ since the normal Jacobi equation is unchanged.
+By \cite[Theorem~A]{CO} it has a homoclinic point, necessarily
+transverse.
+
+Choose real-analytic metrics $g_j\to g_0$ smoothly on $M$ by
+Lemma~\ref{lem:analytic-approx}. The metrics $p^*g_j$ are analytic
+in the lifted atlas and converge smoothly to $p^*g_0$.
+For a nontrivial cover, the diagram shows how uniqueness descends
+for all sufficiently large $j$.
+\[
+ \input{figures/04-rigidity/50-density/20-density}
+\]
+By Lemma~\ref{lem:persistence}, for large $j$ the continued orbit
+lies in $\mathcal K_{p^*g_j}$ and has a transverse homoclinic
+point. Proposition~\ref{prop:analytic} gives
+$\mathcal P_{p^*g_j}=\{\LiouvilleProb{p^*g_j}\}$.
+Uniqueness descends by Lemma~\ref{lem:orientation-lift} when
+$p$ is a double cover. Since $g_j\in\mathcal U$ for large $j$,
+this proves density.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:rigidity}]
+To pass from density to genericity we show that failure of
+uniqueness at any fixed positive distance is a closed condition.
+Use the radial identification and the metric $d_w$ from
+Section~\ref{sec:preliminaries}. For $n\ge1$ put
+\[
+ B_n=\left\{g\in\mathcal C:
+    d_w(\mu,\LiouvilleProb{g})\ge 1/n
+    \text{ for some }\mu\in\mathcal P_g\right\}.
+\]
+If $g_j\in B_n$ tends to $g\in\mathcal C$, choose $\mu_j\in\mathcal P_{g_j}$
+satisfying the inequality. Compactness on the fixed bundle gives
+a weakly convergent subsequence. By Lemma~\ref{lem:closed-graph} the limit
+belongs to $\mathcal P_g$ and still satisfies the inequality.
+Thus each $B_n$ is relatively closed. By Proposition~\ref{prop:density}
+the uniqueness set $\bigcap_{n\ge1}(\mathcal C\setminus B_n)$
+is a dense $G_\delta$. The equidistribution assertion follows
+from the observation at the end of Section~\ref{sec:preliminaries}.
+\end{proof}

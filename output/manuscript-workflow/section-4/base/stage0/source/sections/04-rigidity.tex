@@ -1,0 +1,944 @@
+\section{Generic rigidity of invariant measures}\label{sec:analytic}
+
+We prove Theorem~\ref{thm:rigidity}. If $\mu\in\Prob(S^gM)$ is
+flow invariant and $\pi_*\mu=\dd\Ar{g}/\Ar{g}$, must
+$\mu=\LiouvilleProb{g}$?
+
+Katok, Knieper and Weiss \cite[Conjecture~3]{KKW} conjectured
+that the answer is yes on every compact negatively curved manifold,
+with normalized volume in place of normalized area.
+Han \cite[Theorem~1.1]{Han} proved this uniqueness on complete
+oriented surfaces of finite area whose geodesic flow is ergodic
+with respect to Liouville measure.
+
+For a Baire-generic $g\in\mathcal C$, we prove uniqueness under
+the additional assumption $R_*\mu=\mu$, which holds for every
+weak limit of the symmetrized orbital averages in \eqref{eq:averages}.
+We make no ergodicity assumption on the geodesic flow.
+
+\subsection{Analytic regularity}\label{sec:analytic-regularity}
+By Proposition~\ref{prop:support}, every $\mu\in\mathcal P_g$ has
+$\mathcal K_g\subseteq\supp\mu$. For an analytic metric on an
+oriented surface, we shall prove that the sum of the positive
+angular modes of $\mu$ is analytic on $\mathcal K_g$. A hyperbolic
+periodic orbit there with a transverse homoclinic will then force
+this sum to be locally constant.
+
+\begin{lemma}\label{lem:analytic}
+Let $g$ be a real-analytic metric on a closed oriented surface.
+Suppose $u\in\mathcal D'(S^gM)$ satisfies $Xu=0$ and in every
+local oriented analytic angular chart
+\[
+ u(y,\theta)=\sum_{k\ge1}a_k(y)e^{ik\theta},
+ \qquad \sup_{k\ge1}\|a_k\|_{L^\infty(K)}<\infty
+\]
+for each compact subset $K$ of the base chart.
+Then $u$ is real analytic on $\mathcal K_g$.
+\end{lemma}
+\begin{proof}
+In the proof of Proposition~\ref{prop:support} we used positive
+dependence to exclude gaps in the support. We now use the same
+relation to prove analytic regularity.
+
+Fix $z\in\mathcal K_g$. In an analytic flow box $(r,x)$ about
+$z$, with $x$ in a disk in $\R^2$, we have
+\[
+ X=\partial_r,\qquad \dd\LiouvilleProb{g}=b(x)\,\dd r\,\dd x,\qquad u=f(x),
+\]
+where $b$ is positive and analytic. Indeed, $\LiouvilleProb{g}$ and $u$ are
+invariant under the flow. Any test with zero integral in $r$
+for each $x$ is the $r$-derivative of a compactly supported test,
+so $u$ acts by pairing $bf$ with the integral of the test in $r$.
+
+To estimate the Fourier transform of a localization of $bf$ at
+$\xi\ne0$, we would like to integrate by parts in $\theta$, since
+the coefficients $a_k(y)$ need only be measurable. Transporting
+the test by $\geoflow{g}{t}$ gives the phase $k\theta-\xi\cdot x_t$,
+where $x_t$ is the second component of
+$R_t=(r,x)\circ\geoflow{g}{-t}$. It therefore suffices
+to choose $t$ with $\xi\cdot\partial_\theta x_t<0$ to avoid
+stationary points for all $k\ge1$ at once.
+
+Let $E=\{s,t_-,t_+\}$ be as in Lemma~\ref{lem:three-times}.
+For $|\omega|=1$ the covector $\xi_\omega=(D_zx)^*\omega$
+is nonzero and annihilates $X(z)$. By
+Lemmas~\ref{lem:jacobi-transport} and~\ref{lem:three-times},
+\[
+ \omega\cdot\partial_\theta x_t(\geoflow{g}{t} z)
+       =\xi_\omega(Y_t(z))<0\qquad\text{for some }t\in E.
+\]
+The minimum over $E$ is continuous in $\omega$, so its maximum
+on the unit circle is $-2c<0$. Choose oriented analytic angular
+rectangles $D_t$ about $\geoflow{g}{t} z$, compactly contained in
+the transported boxes, so small that the minimizing time satisfies
+$\omega\cdot\partial_\theta x_t\le-c$ throughout $D_t$.
+Shrink the original box so that its closure maps into $D_t$
+under $\geoflow{g}{t}$ for every $t\in E$.
+
+For $L\ge4$ take $B_L(r,x)=\alpha_L(r)\chi_L(x)$ smooth and
+compactly supported in this smaller box, with $\int\alpha_L=1$,
+$\chi_L=1$ on a fixed disk about $x(z)$ and
+\[
+ \|\partial^\beta B_L\|_\infty\le C(CL)^{|\beta|}
+ \qquad (|\beta|\le L).
+\]
+To obtain these bounds, convolve fixed smooth cutoffs with $L$
+mollifiers of radius $\varepsilon/L$ and mass one, taking
+$\varepsilon$ small. Each derivative can fall on a different
+mollifier at a cost of $CL$ in $L^1$.
+
+Choose a minimizing time $t$ for $\omega=\xi/|\xi|$.
+Transporting the test $B_L(r,x)e^{-ix\cdot\xi}$ by $\geoflow{g}{t}$
+and expanding $u$ in the angle, we obtain
+\[
+ \widehat{\chi_L bf}(\xi)=
+ \sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
+          e^{i(k\theta-\xi\cdot x_t(y,\theta))}\,\dd\LiouvilleProb{g}(y,\theta).
+\]
+With $\lambda=k+|\xi|$, the choice of $t$ gives
+\[
+       p=\frac{k\theta-\xi\cdot x_t}{\lambda},\qquad
+       \partial_\theta p\ge\min(1,c).
+\]
+We can therefore use $p$ itself as the angular coordinate.
+For fixed $y$ let $\theta=\Theta(p)$ be its inverse. Around
+each real $p_0$ in the image, $\Theta$, $\Theta'$ and
+$Q(p)=R_t(y,\Theta(p))$ extend holomorphically with uniform
+bounds to a disk of fixed radius. Indeed, for each $t$ take
+the closure of the set of normalized parameters
+$(k/\lambda,\xi/\lambda)$ for which $t$ was chosen. This set is
+compact and the lower bound persists on $\overline{D_t}$.
+The analytic inverse function theorem with parameters and a
+finite cover now give the asserted uniformity.
+
+Since $a_k(y)$ and the density of $\LiouvilleProb{g}$ are independent of $\theta$,
+the amplitude in $p$ is $G_L(p)=B_L(Q(p))\Theta'(p)$. To compute
+$G_L^{(L)}(p_0)$ we may replace $B_L$ by its Taylor polynomial
+of degree $L$ at $Q(p_0)$. The resulting holomorphic function
+is bounded on the disk by
+$C\sum_{j=0}^L(CL)^j/j!\le Ce^{CL}$.
+Cauchy's estimate gives $|G_L^{(L)}(p_0)|\le C^{L+1}L!$.
+The transported cutoff is compactly supported in $D_t$, so
+integrating $e^{i\lambda p}$ by parts $L$ times produces no
+boundary terms. The uniform bound on the $a_k$ now bounds the
+$k$th integral by $C^{L+1}L!\lambda^{-L}$. Summing over $k$ and
+using continuity at zero, we obtain
+\[
+ |\widehat{\chi_L bf}(\xi)|\le C^{L+1}L!(1+|\xi|)^{1-L}.
+\]
+For $n=|\beta|$ take $L=n+4$. Fourier inversion on $\R^2$
+bounds $\partial^\beta(\chi_L bf)$ by $C_1^{n+1}n!$, since
+$(1+|\xi|)^{-3}$ is integrable. On the fixed disk the resulting
+representatives all agree with $bf$. Thus $bf$ is analytic there,
+and so is $f$.
+\end{proof}
+
+\subsection{Hyperbolic periodic orbits and homoclinic intersections}
+\label{sec:hyperbolic}
+
+In a flow box, an invariant function is determined by its restriction
+to a transverse disk. Each return to the disk preserves this restriction.
+
+\subsubsection{Poincar\'e return maps and multipliers}\label{sec:return-maps}
+To study the flow near a periodic orbit $\Gamma$ of least period
+$T$, fix $p\in\Gamma$ and take a small disk $\Sigma$ through $p$
+transverse to the flow, so that
+\[
+ T_p(S^gM)=T_p\Sigma\oplus\R X(p).
+\]
+For $z$ near $p$ in $\Sigma$, the next intersection with $\Sigma$
+occurs at a time $\tau(z)$ near $T$ (Figure~\ref{fig:return}(a)).
+Indeed, transversality determines this time by the implicit
+function theorem, and shrinking the disk excludes earlier returns.
+The \emph{Poincar\'e return map}
+\[
+ \Phi\colon U\subseteq\Sigma\longrightarrow\Sigma,\qquad
+ z\longmapsto\geoflow{g}{\tau(z)}z
+\]
+is a local diffeomorphism fixing $p$, with inverse given by the
+backward return. Both $\tau$ and $\Phi$ are real analytic when
+the flow and the section are real analytic.
+
+The return preserves area despite the variation in return time.
+Indeed, $X$ is the Reeb vector field of the canonical contact form
+$\alpha_z(\zeta)=g_x(v,\dd\pi_z\zeta)$, where $z=(x,v)$.
+Thus $\alpha(X)=1$ and $\Ker(\dd\alpha)=\R X$, so
+$\dd\alpha|_\Sigma$ is an area form. Since the flow preserves
+$\alpha$, the chain rule gives
+\[
+ \Phi^*(\alpha|_\Sigma)=\alpha|_\Sigma+\dd\tau,\qquad
+ \Phi^*(\dd\alpha|_\Sigma)=\dd\alpha|_\Sigma,
+\]
+where the second identity follows by exterior differentiation
+(see also \cite[pp.~766--767]{Contreras}).
+
+The \emph{multipliers} of $\Gamma$ are the eigenvalues of
+\[
+ A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma.
+\]
+For the $q$th iterate they are the eigenvalues of $A^q$.
+We call the orbit (or its return) \emph{nondegenerate} if neither
+multiplier is $1$,
+\emph{hyperbolic} if both lie off the unit circle, and
+\emph{elliptic} if they are nonreal and lie on it. An elliptic
+return is \emph{irrational} if neither multiplier is a root of unity.
+
+\subsubsection{Stable and unstable manifolds}\label{sec:weak-manifolds}
+Suppose $\Gamma$ is hyperbolic. Since $\Det A=1$, the multipliers
+are reciprocal and must be real, as a nonreal conjugate pair
+would lie on the unit circle. Label them so that
+$|\lambda_s|<1<|\lambda_u|$. The splitting into contracting
+and expanding directions is
+\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]
+On the section we study convergence to $p$ under iteration.
+For the flow we measure convergence to the orbit as a whole.
+
+\begin{definition}\label{def:weak-manifolds}
+The \emph{weak stable and unstable manifolds} of $\Gamma$ are
+\[
+ \begin{aligned}
+ W^s(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to+\infty\},\\
+ W^u(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to-\infty\}.
+ \end{aligned}
+\]
+A point $q\in(W^s(\Gamma)\cap W^u(\Gamma))\setminus\Gamma$ is
+\emph{homoclinic} to $\Gamma$. The intersection is \emph{transverse} if
+\[
+ T_qW^s(\Gamma)+T_qW^u(\Gamma)=T_q(S^gM).
+\]
+\end{definition}
+
+Both tangent planes contain $X(q)$, so transversality amounts
+to distinct tangent lines on a transverse disk through $q$.
+Figure~\ref{fig:return}(c) shows the traces $W^s(p)$ and $W^u(p)$
+of the weak manifolds on $\Sigma$, with $q$ on the forward tail
+of the homoclinic orbit.
+
+\begin{figure}[!ht]
+\centering
+\input{figures/return}
+\caption{Dynamics near a hyperbolic periodic orbit.
+(a) The first return to $\Sigma$.
+(b) The local stable and unstable curves are tangent to $E^s$
+and $E^u$ at $p$.
+(c) A transverse homoclinic point $q$ and its forward returns
+approaching $p$ (here $\lambda_s>0$).}
+\label{fig:return}
+\end{figure}
+
+\subsubsection{Analyticity and persistence of the local curves}\label{sec:local-curves}
+We need analyticity to straighten the stable curve in
+Proposition~\ref{prop:analytic} and continuous dependence to
+preserve a transverse crossing in Section~\ref{sec:density}.
+
+\begin{lemma}\label{lem:local-curves}
+For a sufficiently small neighborhood of a hyperbolic fixed point
+$p$ of $\Phi$, the points whose forward iterates remain in this
+neighborhood and converge to $p$ form a local stable curve
+$W^s_{\mathrm{loc}}(p)$ tangent to $E^s$. Backward iterates give
+$W^u_{\mathrm{loc}}(p)$ tangent to $E^u$. Both curves are real
+analytic for analytic $\Phi$ and vary continuously in $C^1$
+under $C^1$ perturbations of $\Phi$.
+\end{lemma}
+
+\begin{proof}
+Following \cite[Sections~1--2]{AbbondandoloMajer}, we solve for
+the whole forward orbit given the stable component of its initial
+point. The fixed point persists by the implicit function theorem
+since $A-I$ is invertible. Center each map at its fixed point
+and write $x_j=x_j^s+x_j^u$ using the original splitting.
+To impose convergence to zero, work
+in the space $c_0$ of null sequences in $\R^2$ with the supremum
+norm. For a nearby return $\Psi$ consider the map into $E^s\times c_0$
+\[
+ x\longmapsto\bigl(x_0^s,(x_{j+1}-\Psi(x_j))_{j\ge0}\bigr).
+\]
+It is $C^1$ jointly in $x$ near zero and in the $C^1$ map $\Psi$
+fixing zero, by uniform continuity of $D\Psi$ on a closed disk.
+
+At $(x,\Psi)=(0,\Phi)$ the derivative in $x$ is invertible.
+Indeed, for $x_{j+1}-Ax_j=y_j$ the conditions $x_0^s=a$ and
+$x_j^u\to0$ determine the unique solution
+\[
+ x_j^s=A_s^j a+\sum_{i=0}^{j-1}A_s^{j-1-i}y_i^s,\qquad
+ x_j^u=-\sum_{i=j}^\infty A_u^{j-1-i}y_i^u.
+\]
+Here $A_s=A|_{E^s}$ and $A_u=A|_{E^u}$. The powers of $A_s$ and
+$A_u^{-1}$ decay geometrically, so both sums tend to zero for
+$y\in c_0$ and define bounded operators on $c_0$.
+
+Setting the nonlinear map equal to $(a,0)$ selects precisely the
+small forward orbits tending to zero with $x_0^s=a$. By the implicit
+function theorem their initial points form a graph over $E^s$
+varying continuously in $C^1$ with $\Psi$. For $\Psi=\Phi$ the
+linearized solution with $y=0$ has $x_0^u=0$, giving tangency to
+$E^s$ (Figure~\ref{fig:return}(b)).
+
+For analytic $\Phi$, its power series at zero converges absolutely
+on a smaller ball. Applied componentwise, the series converges
+with the same bounds in the supremum norm on $c_0$. The analytic
+implicit function theorem thus gives an analytic graph. For the
+unstable curve apply the argument to the inverse return.
+\end{proof}
+
+Flowing these curves gives the weak manifolds. Indeed, an orbit
+approaching $\Gamma$ in either time direction eventually meets
+the corresponding local curve. Conversely, convergence of the
+returns to $p$ implies convergence to $\Gamma$ between returns
+by continuity of the flow and $\tau(p)=T$.
+
+\subsection{Rigidity near a hyperbolic periodic orbit}\label{sec:local-rigidity}
+
+\begin{proposition}\label{prop:analytic}
+Let $g$ be a real-analytic metric on a closed connected oriented
+surface. Suppose its geodesic flow has a hyperbolic periodic orbit
+$\Gamma\subseteq\mathcal K_g$ with a transverse homoclinic.
+Then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
+\end{proposition}
+\begin{proof}
+Let $\mu\in\mathcal P_g$ and set
+\[
+    u=\frac{F-1}{2}=\sum_{k\geq1}\mu_k,
+\]
+where $F$ is given by Lemma~\ref{lem:positive-modes}.
+By construction,
+\[
+    Xu=0,\qquad u_0=0,\qquad \mu=1+2\Real u.
+\]
+Thus it suffices to show that $u$ is constant on $S^gM$.
+Indeed, if $u\equiv c$, then $c=u_0=0$, and consequently
+$\mu=1$, which represents the normalized Liouville measure
+$\LiouvilleProb{g}$.
+
+We first establish the local constancy of $u$ near $\Gamma$
+using the transverse homoclinic intersection and then
+propagate this constancy to all of $S^gM$ using the
+one-sided Fourier expansion of $u$.
+
+As shown in the proof of Lemma~\ref{lem:positive-modes},
+the positive Fourier coefficients of $u$ are bounded by one.
+Hence Lemma~\ref{lem:analytic} implies that $u$ is real
+analytic on $\mathcal K_g$.
+
+On $\mathcal K_g$ we have $Xu=0$ pointwise. Write $c$ for the
+constant value of $u$ on $\Gamma$. Every orbit in $W^s(\Gamma)$
+or $W^u(\Gamma)$ approaches $\Gamma$ in one time direction.
+It therefore enters $\mathcal K_g$ and lies entirely in it,
+since $\mathcal K_g$ is open and flow invariant by
+Lemma~\ref{lem:conjugate-open}. Continuity and invariance give
+\[
+ u=c\qquad\text{on }W^s(\Gamma)\cup W^u(\Gamma).
+\]
+
+To extend this identity to a neighborhood of $\Gamma$, choose
+an analytic transverse disk $\Sigma\subset\mathcal K_g$ at
+$p\in\Gamma$ with $\overline\Sigma\cap\Gamma=\{p\}$.
+It suffices to prove $u=c$ near $p$ on $\Sigma$. Flow invariance
+then gives $u=c$ in a flow box about $p$ and in its translates,
+which cover $\Gamma$.
+
+The return map $\Phi$ is analytic, so its local stable and unstable
+curves are analytic by Lemma~\ref{lem:local-curves}.
+In coordinates centered at $p$, subtracting the
+stable graph function from the $E^u$ coordinate makes the stable
+curve $y=0$. By transversality the unstable curve is then a graph
+$x=h(y)$. Replacing $x$ by $x-h(y)$ straightens it to $x=0$
+while fixing $y=0$ pointwise.
+
+Suppose $u|_\Sigma-c$ has a nonzero germ at $p$. In its expansion
+in powers of $y$, let $m$ be the first index whose coefficient
+is not identically zero in $x$. Since $u=c$ on $y=0$, we have
+\[
+ u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0,
+\]
+with $B$ analytic.
+
+\begin{figure}[!ht]
+\centering
+\input{figures/homoclinic}
+\caption{Transverse homoclinic returns (schematic, $\lambda_s>0$).
+(a) The transverse arrows indicate contraction and expansion.
+(b) The returning sheets of $W^u(\Gamma)$ meet $W^s(\Gamma)$
+along one homoclinic orbit $\mathcal H$. Only the segments near
+successive crossings $q,q_1,q_2$ of $\Sigma$ are shown.
+(c) The open circles mark points where $y\ne0$ and $B=0$.
+Approaching $q_n$ along its unstable arc gives $B(x_n,0)=0$.}
+\label{fig:homoclinic}
+\end{figure}
+
+We first locate a sequence of homoclinic intersections on $y=0$.
+Choose a point $z$ on a transverse homoclinic orbit of $\Gamma$.
+Since $\Dist(\geoflow{g}{t}z,\Gamma)\to0$ as $t\to+\infty$,
+compactness gives a sequence $t_j\to+\infty$ such that
+$\geoflow{g}{t_j}z$ converges to some point of $\Gamma$.
+By adding a fixed time to each $t_j$, we may take this point
+to be $p$. For large $j$ the flow box at $p$ gives
+\[
+ \geoflow{g}{t_j}z=\geoflow{g}{s_j}w_j,\qquad
+ w_j\in\Sigma,\quad w_j\to p,\quad s_j\to0.
+\]
+Thus the orbit meets $\Sigma$ at arbitrarily late times $t_j-s_j$.
+In fact, all the intersections with $\Sigma$ converge to $p$
+as time tends to infinity, since any accumulation point must
+lie in $\overline\Sigma\cap\Gamma=\{p\}$. Take the neighborhood
+in Lemma~\ref{lem:local-curves} small enough to lie in our chart and in the domain of $\Phi$.
+Choose an intersection $q$ so late that it and all subsequent
+intersections lie in this neighborhood. The successive returns
+are now given by $\Phi$. Since the entire forward orbit of $q$
+under $\Phi$ stays in the neighborhood and converges to $p$, it
+lies on the \emph{local} stable curve. Thus
+\[
+ q_n=\Phi^n(q)=(x_n,0)\longrightarrow p=(0,0)
+ \qquad(n\to\infty).
+\]
+The $q_n$ are distinct, since a repeated intersection would make
+the orbit periodic, whereas it approaches $\Gamma$ without
+lying on it.
+
+We next show how transversality along the orbit gives a crossing
+in $\Sigma$ at each $q_n$ (Figure~\ref{fig:homoclinic}).
+The flow map taking $z$ to $q_n$ is a diffeomorphism preserving
+both weak manifolds. Its derivative therefore carries their
+transverse tangent planes at $z$ to transverse planes at $q_n$.
+These planes span the three-dimensional ambient space and both
+contain the flow direction, so
+\[
+ T_{q_n}W^s(\Gamma)\cap T_{q_n}W^u(\Gamma)=\R X(q_n).
+\]
+Since $T_{q_n}\Sigma$ is complementary to this line, it meets
+the two planes in distinct lines. Thus the arc of
+$W^u(\Gamma)\cap\Sigma$ through $q_n$ crosses the local stable
+curve $y=0$ transversely.
+
+Setting $y=0$ in $u|_\Sigma-c=y^m B(x,y)$ leaves $B(x,0)$
+undetermined, since $y^m$ already vanishes there. On the
+unstable arc we still have $u=c$, and the transverse crossing
+gives points of this arc with $y\ne0$ arbitrarily close to $q_n$.
+At these points we can divide by $y^m$ to obtain
+\[
+ B(x,y)=\frac{u|_\Sigma(x,y)-c}{y^m}=0.
+\]
+Letting $(x,y)$ tend to $q_n$ along the arc gives $B(x_n,0)=0$
+by continuity. The real analytic function $x\mapsto B(x,0)$
+thus has distinct zeros accumulating at zero. By the identity
+theorem in one variable it vanishes identically near zero,
+contrary to the choice of $m$. Hence $u|_\Sigma=c$ near $p$,
+and flow invariance gives $u=c$ on a neighborhood of $\Gamma$.
+
+To propagate constancy globally, we show that the nonempty
+flow-invariant open set $W=S^gM\setminus\supp(u-c)$ is also
+invariant under fiber rotations. For $\psi\in C_c^\infty(W)$,
+\[
+ f(t)=\langle u-c,\psi\circ\exp(-tV)\rangle
+     =\sum_{k\ge0}a_k e^{ikt},\qquad a_k=\langle u-c,\psi_{-k}\rangle.
+\]
+Indeed, $u-c$ has no negative modes, and rapid decay of the modes
+of $\psi$ gives absolute convergence (Lemma~\ref{lem:fourier}\ref{item:fourier-decay}).
+For small $|t|$ the rotated support stays in $W$, so $f$ vanishes
+on an open arc.
+
+Choose $N$ translates $f(t+t_j)$ whose zero sets cover the circle.
+Their product vanishes identically. Yet if $a_n$ were the first
+nonzero coefficient of $f$, the coefficient of $e^{iNnt}$ in
+the product would be $a_n^N e^{in(t_1+\cdots+t_N)}\ne0$, since
+only the lowest mode of each factor can contribute. Thus $f\equiv0$.
+The rotated tests exhaust $C_c^\infty(\exp(tV)W)$, so
+$\exp(tV)W\subseteq W$ for every $t$.
+
+Since $M$ is closed and connected, any two base points are joined
+by a geodesic. A rotation, a flow map and another rotation thus
+carry any unit vector to any other. Hence $W=S^gM$ and $u=c$
+as distributions. Taking the zeroth mode gives $c=u_0=0$, so
+$F=1$ and $\mu=\Real F=\LiouvilleProb{g}$.
+\end{proof}
+
+\subsection{Finding the hyperbolic orbit}\label{sec:dynamics}
+
+Suppose $g\in\mathcal C$ admits a sequence of closed geodesics
+equidistributed on $M$. Corollary~\ref{cor:negative} gives a periodic
+orbit in $\mathcal K_g$. Proposition~\ref{prop:analytic} requires a
+\emph{hyperbolic} orbit there. Since $\mathcal K_g$ is open and
+flow invariant, it suffices to find a hyperbolic orbit passing
+arbitrarily close to one point of the given orbit.
+
+\subsubsection{Generic dynamical properties}\label{sec:generic-dynamics}
+
+\begin{definition}[Kupka--Smale metrics]\label{def:kupka-smale}
+Following \cite[p.~2]{CO}, we call $g$ \emph{Kupka--Smale} if the
+following two conditions hold.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=2pt,parsep=0pt]
+\item Every periodic orbit and all its iterates are nondegenerate.
+For the return map $\Phi$ at a point $p$ of the orbit this means
+\[
+ \Det\bigl((D_p\Phi)^k-I\bigr)\ne0\qquad(k\ge1).
+\]
+Equivalently, no multiplier is a root of unity.
+\item For any two hyperbolic periodic orbits $\Gamma_1,\Gamma_2$,
+possibly equal, $W^s(\Gamma_1)\pitchfork W^u(\Gamma_2)$.
+That is, at every intersection point $q$,
+\[
+ T_qW^s(\Gamma_1)+T_qW^u(\Gamma_2)=T_q(S^gM).
+\]
+\end{enumerate}
+\end{definition}
+
+The first condition leaves two possibilities. The multipliers are
+reciprocal since the return preserves area. If real, they lie off
+the unit circle, since $1$ and $-1$ are excluded. Otherwise they
+are complex conjugates of modulus one, and the orbit is irrationally
+elliptic. In the latter case we need one additional condition on
+the nonlinear part of the return.
+
+\begin{theorem}[Contreras, surface case]\label{thm:generic-dynamics}
+On a closed surface, possibly nonorientable, a Baire-generic smooth
+metric is Kupka--Smale and has nonzero first Birkhoff coefficient
+at every elliptic periodic orbit.
+\end{theorem}
+\begin{proof}
+We spell out the specialization of \cite[Theorem~C(i), p.~764]{Contreras}
+to $k=\infty$. The theorem is stated for closed manifolds without
+an orientability assumption. The set $\mathcal G_0$ on
+pp.~769--770 imposes transversality, including homoclinic
+intersections by the convention on p.~763, and a condition on the
+$3$-jet of the return for every closed geodesic and all its
+iterates. For higher jets one takes the inverse image under
+truncation as on p.~768.
+
+In particular, each iterate has distinct multipliers. A root of
+unity would give an iterate with both multipliers equal to $1$.
+This proves the first condition of Definition~\ref{def:kupka-smale}.
+At an elliptic point the twist matrix in \cite[(4)]{Contreras}
+is a nonsingular $1\times1$ matrix. Its entry is the first
+Birkhoff coefficient up to a nonzero normalization factor.
+\end{proof}
+
+\subsubsection{Birkhoff normal form and the twist condition}\label{sec:twist}
+
+Near an irrationally elliptic fixed point, the linearization
+alone gives no other periodic points. We use the variation of the
+rotation angle with the radius to close up the angle after many
+iterations.
+
+Irrationality excludes the resonances in \cite[(3)]{Contreras}.
+We can therefore choose area coordinates $z=x+iy$ centered at the
+fixed point in which $D_0\Phi$ is rotation through an angle $\beta$,
+with eigenvalues $\lambda_{1,2}=e^{\pm i\beta}$, and $\Phi$ has
+the cubic Birkhoff normal form \cite[(4)]{Contreras}
+\begin{equation}\label{eq:birkhoff}
+ \Phi(z)=e^{i(\beta+b|z|^2/2)}z+E(z),\qquad
+ E(z)=O(|z|^4),\qquad DE(z)=O(|z|^3).
+\end{equation}
+Here $\beta$ is measured in radians and $b$ is the first Birkhoff
+coefficient with the action normalized as below.
+
+For the moment set $E=0$. In polar coordinates $z=re^{i\theta}$, with
+action $I=r^2/2$, the truncated map satisfies
+\[
+ r'=r,\qquad \theta'=\theta+\beta+bI,\qquad
+ \frac{\partial\theta'}{\partial I}=b.
+\]
+Thus the twist condition $b\ne0$ means that circles of different
+radii rotate through different angles. A radial segment bends,
+as in Figure~\ref{fig:twist}(b).
+
+After $q$ steps the angular advance in this model is exactly
+$q\beta+qb r^2/2$. To vary the angle by an amount of order one
+while approaching the fixed point, take $r\asymp q^{-1/2}$.
+Equivalently, keep $s=qI$ in a fixed compact interval of positive
+values and write
+\begin{equation}\label{eq:twist-scale}
+ z=\sqrt{2s/q}\,e^{i\theta},\qquad
+ \Delta\theta=q\beta+bs\quad\text{in the truncated model}.
+\end{equation}
+For the full map the circles need no longer be invariant. We must
+control the accumulated error in both the map and its derivative.
+
+\begin{figure}[!ht]
+\centering
+\input{figures/twist}
+\caption{The truncated Birkhoff normal form (schematic).
+The dashed radius maps to a straight segment in (a) and a curved
+arc in (b). Height is an auxiliary parameter interpolating between
+the two copies of the disk. In (c) the dilation $w=\sqrt q\,z$
+takes the shrinking annulus to a fixed one, on which the nonlinear
+angular advance after $q$ steps is $bs$.}
+\label{fig:twist}
+\end{figure}
+
+\subsubsection{Hyperbolic cycles near an elliptic point}\label{sec:elliptic-cycles}
+
+The twist lets us solve the angular equation for the radius.
+Area preservation then forces the remaining displacement to vanish
+somewhere on the resulting curve. We give the argument on the
+section, following the rescaling in \cite[pp.~769--770]{Contreras}.
+
+\begin{lemma}[Hyperbolic cycles near an elliptic point]\label{lem:hyperbolic-cycles}
+Let $\Phi$ be a smooth area-preserving local diffeomorphism of a
+surface with an irrational elliptic fixed point and nonzero first
+Birkhoff coefficient there. Suppose that whenever $\Phi^q(w)=w$
+with $q\ge1$ and the cycle stays in the chart, $D_w\Phi^q$ has no
+eigenvalue $1$. Then every neighborhood of the fixed point contains
+an entire hyperbolic cycle of $\Phi$ distinct from the fixed point.
+\end{lemma}
+\begin{proof}
+Use \eqref{eq:birkhoff} with $b\ne0$ and let $\Phi_q$ denote the
+lift of the map in the coordinates \eqref{eq:twist-scale} whose
+angular component is close to $\theta+\beta$. On each fixed compact
+interval of positive $s$ we have
+\[
+ \Phi_q(\theta,s)=L_q(\theta,s)+R_q(\theta,s),\qquad
+ L_q(\theta,s)=(\theta+\beta+bs/q,s),\qquad
+ \|R_q\|_{C^1}=O(q^{-3/2}).
+\]
+Indeed, in the variable $w=\sqrt q\,z$ the error is
+$\sqrt q\,E(w/\sqrt q)$ and its derivative is $DE(w/\sqrt q)$.
+Both are $O(q^{-3/2})$ on bounded sets. The change to $(\theta,s)$
+now takes place on a fixed annulus bounded away from zero, so
+the same estimate holds in these coordinates.
+
+We need uniform control through the $q$th iterate. Start with
+$s\in J=[\pi/|b|,5\pi/|b|]$ and apply the estimate on a slightly
+larger compact interval in $(0,\infty)$. Each step changes $s$ by
+at most $Cq^{-3/2}$. Even up to a first exit within $q$ steps,
+the total change would be at most $Cq^{-1/2}$, less than the
+margin around $J$ for large $q$. Thus all $q$ steps are defined
+in the larger strip.
+
+The affine map $L_q$ has constant derivative
+$A=\left(\begin{smallmatrix}1&b/q\\0&1\end{smallmatrix}\right)$.
+Both $A$ and $D\Phi_q$ have norm at most $1+C/q$, so products
+of at most $q$ such matrices are uniformly bounded. For the values,
+each one-step error is transported by a power of $A$. For the
+derivatives, telescope the product of the $q$ derivatives against
+$A^q$, replacing one factor at a time. In each case the error is
+a sum of $q$ terms of order $q^{-3/2}$. Hence on $\R\times J$,
+\begin{equation}\label{eq:twist-iterate}
+ (\Theta,S)=\Phi_q^q(\theta,s)
+   =(\theta+q\beta+bs,s)+O_{C^1}(q^{-1/2}).
+\end{equation}
+
+We close the angle first because $\Theta_s=b+O(q^{-1/2})$ is
+bounded away from zero. Choose $p\in\mathbb Z$ so that
+\[
+ 2\pi\le \Sgn(b)(2\pi p-q\beta)\le4\pi.
+\]
+Such a choice is possible since the interval has length $2\pi$.
+As $s$ traverses $J$, $|b|s$ ranges from $\pi$ to $5\pi$.
+Thus $\Theta-\theta-2\pi p$ has opposite signs at the endpoints
+by \eqref{eq:twist-iterate}. Strict monotonicity gives a unique
+solution $s=h(\theta)$ for each $\theta$. The implicit function
+theorem gives smoothness, and uniqueness gives $2\pi$-periodicity
+since the angular displacement is periodic in $\theta$.
+
+On the graph of $h$, the $q$th iterate fixes the angle modulo $2\pi$
+and changes $s$ by
+\[
+ \delta(\theta)=S(\theta,h(\theta))-h(\theta).
+\]
+Thus $\delta(\theta)=0$ precisely when the graph meets its image
+at $(\theta,h(\theta))$, giving a fixed point of $\Phi^q$
+(Figure~\ref{fig:angular-closure}(a)).
+To see why $\delta$ has mean zero, observe that the one-form
+\[
+ \lambda_q=s\,\dd\theta=\tfrac q2(x\,\dd y-y\,\dd x)
+\]
+extends across the center and satisfies
+$\dd\lambda_q=q\,\dd x\wedge\dd y$. On a small disk about the
+origin mapped into the coordinate chart, $\Phi^*\lambda_q-\lambda_q$
+is closed by area preservation and hence exact. For large $q$
+the annulus over $J$ and all its first $q$ images lie in this
+disk. Consequently
+\[
+ (\Phi^q)^*\lambda_q-\lambda_q
+ =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+\]
+is exact on the annulus. Along the graph the angle advances by
+the constant $2\pi p$, so the restriction of this form is
+$\delta(\theta)\,\dd\theta$. Integration around the graph gives
+$\int_0^{2\pi}\delta(\theta)\,\dd\theta=0$.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/angular-closure}
+\caption{Selecting a hyperbolic return (schematic).
+(a) The signed area between the graph of $h$ (dashed) and its
+image (solid) is zero. (b) For $\Theta_s>0$ the upward crossing at
+$\theta_*$ gives $\Tr(D\Phi_q^q)=2+\Theta_s\delta'(\theta_*)>2$.
+For $\Theta_s<0$ one selects a downward crossing.}
+\label{fig:angular-closure}
+\end{figure}
+
+It remains to select a zero giving a hyperbolic return.
+Differentiating the two displacements along the graph yields
+\[
+ \Theta_\theta-1=-\Theta_s h',\qquad
+ \delta'=S_\theta+(S_s-1)h'.
+\]
+Since the map preserves $\dd s\wedge\dd\theta$, at any zero of
+$\delta$ we obtain
+\[
+ \begin{aligned}
+ 2-\Tr(D\Phi_q^q)
+   &=\Det(D\Phi_q^q-I)\\
+   &=(\Theta_\theta-1)(S_s-1)-\Theta_s S_\theta
+     =-\Theta_s\,\delta'(\theta).
+ \end{aligned}
+\]
+The determinant is nonzero by the hypothesis on periodic points.
+Thus every zero is simple and $\delta$ cannot vanish identically.
+Its zero mean forces both signs, so by periodicity it crosses zero
+in both directions. Choose a zero $\theta_*$ at which $\delta'$
+has the sign of $\Theta_s$ (Figure~\ref{fig:angular-closure}(b)).
+The trace then exceeds two, giving a hyperbolic return.
+The least period divides $q$, so the derivative of the least-period
+return is hyperbolic as well.
+
+All points of this cycle have $s$ in the larger compact interval
+in $(0,\infty)$. Their radii are therefore positive and uniformly
+$O(q^{-1/2})$. Taking $q$ large puts the entire cycle in the
+prescribed neighborhood.
+\end{proof}
+
+\subsection{Homoclinic intersections and analytic approximation}\label{sec:density}
+
+We still need a transverse homoclinic orbit and a real-analytic
+metric to apply Proposition~\ref{prop:analytic}. We first obtain
+the intersection for a smooth metric, then show that the orbit
+and the intersection survive analytic approximation.
+
+\subsubsection{Homoclinic intersections and the orientation cover}
+\label{sec:cover-dynamics}
+
+Transversality alone does not supply an intersection.
+Contreras and Oliveira \cite[Theorem~A]{CO} proved that for a
+Kupka--Smale metric on a closed surface every hyperbolic periodic
+orbit has a homoclinic point. The intersection is transverse by
+Definition~\ref{def:kupka-smale}.
+
+For nonorientable $M$ we need this conclusion on the orientation
+double cover, where the angular modes in Proposition~\ref{prop:analytic}
+are defined. A homoclinic orbit downstairs might lift to an orbit
+joining two different lifts of the periodic orbit. We therefore
+apply the theorem directly upstairs.
+
+\begin{lemma}[Kupka--Smale metrics on the orientation cover]
+\label{lem:cover-ks}
+Let $p:\widehat M\to M$ be the orientation double cover of a closed
+nonorientable surface. If $g$ is Kupka--Smale, then so is $p^*g$.
+\end{lemma}
+\begin{proof}
+The induced covering $\Pi$ of unit tangent bundles intertwines
+the flows. Let $\Gamma$ have least period $T$, and let $\Phi$ be
+the return to a small disk through a point of $\Gamma$. The
+time-$T$ map upstairs permutes the two lifts of the marked point.
+If it fixes both, there are two lifts of least period $T$.
+If it exchanges them, there is one lift of least period $2T$.
+Indeed, any period upstairs must be a multiple of $T$.
+
+The return near time $T$ carries a small lifted disk to the sheet
+determined by this permutation. Let $m$ be the number of steps
+until the sheet returns to itself. As germs, the first return
+$\widehat\Phi$ to the lifted disk and the return downstairs satisfy
+\[
+ \Pi\circ\widehat\Phi=\Phi^m\circ\Pi,\qquad
+ m\in\{1,2\}.
+\]
+Every periodic orbit upstairs arises this way.
+Its multipliers are the $m$th powers of those downstairs, so no
+iterate is degenerate and hyperbolicity is equivalent upstairs
+and downstairs.
+
+For a hyperbolic orbit, $\Phi$ and $\Phi^2$ have the same local
+stable and unstable germs. Indeed, convergence of the even iterates
+implies convergence of the odd ones by continuity, in either time
+direction, after shrinking the neighborhood. By the conjugacy,
+$\Pi$ identifies the corresponding local curves. Transporting them
+by the flow gives, for each lift $\widehat\Gamma$ and $\sigma=s,u$,
+\[
+ D_{\widehat z}\Pi\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+   =T_{\Pi(\widehat z)}W^\sigma(\Gamma)
+ \qquad(\widehat z\in W^\sigma(\widehat\Gamma)).
+\]
+Thus transversality lifts because $D\Pi$ is an isomorphism.
+For two different lifts of the same orbit this uses the case
+$\Gamma_1=\Gamma_2$ in Definition~\ref{def:kupka-smale}.
+\end{proof}
+
+\subsubsection{Persistence under metric perturbations}\label{sec:persistence}
+
+\begin{lemma}[Persistence of a transverse homoclinic orbit]
+\label{lem:persistence}
+Let $\Gamma$ be a hyperbolic periodic orbit of the geodesic flow
+of $g$ with a transverse homoclinic point $q$. For all smooth
+metrics $h$ sufficiently close to $g$ in $C^2$, its hyperbolic
+continuation $\Gamma_h$ has a transverse homoclinic point $q_h\to q$
+as $h\to g$. If $\Gamma\subset\mathcal K_g$, then $\Gamma_h\subset\mathcal K_h$.
+\end{lemma}
+\begin{proof}
+Use the radial identification of Section~\ref{sec:preliminaries}
+with reference metric $g$. The geodesic vector field depends on
+the metric and its first derivatives, so $C^2$ convergence of
+metrics gives $C^1$ convergence of the vector fields and hence
+of their flows on bounded time intervals. Fix a transverse disk
+$\Sigma$ at $z\in\Gamma$. Transversality makes the hitting time near the
+period a $C^1$ function of the initial point varying continuously
+in $C^1$ with the metric. Thus the local return maps $\Phi_h$
+converge to $\Phi_g$ in $C^1$.
+
+Since $D_z\Phi_g-I$ is invertible, the implicit function theorem
+gives a nearby fixed point $z_h$, still hyperbolic. Convergence
+of the return times gives $\Gamma_h\to\Gamma$. If $z\in\mathcal K_g$,
+choose $s<T$ with $B_{z,s}(T)<0$ as in \eqref{eq:conjugate-sign}.
+This strict inequality persists at $z_h$ for the same times.
+Flow invariance then gives $\Gamma_h\subset\mathcal K_h$.
+
+To locate the homoclinic intersection after perturbation, we work on
+a disk $D$ transverse to the flow at $q$, chosen so that
+$\overline D\cap\Gamma=\varnothing$ (Figure~\ref{fig:persistent-crossing}).
+\begin{figure}[!htb]
+\centering
+\input{figures/crossing}
+\caption{Persistence of a homoclinic crossing.
+(a) Transport to $D$ is forward on the unstable side and backward
+on the stable side. (b) The original arcs (dashed) cross at $q$
+and the perturbed arcs (solid) at $q_h$.}
+\label{fig:persistent-crossing}
+\end{figure}
+
+The forward and backward tails of the orbit of $q$ meet the interiors
+of the local stable and unstable curves at $z$, respectively.
+Fix one such point on each tail. To reach $D$ from these points
+we need only flow for finite times, backward on the stable side
+and forward on the unstable side.
+
+Short arcs about the chosen points vary continuously in $C^1$
+by Lemma~\ref{lem:local-curves}, as do the hitting maps to $D$
+by transversality. In coordinates on $D$ their images are arcs
+$a_h(u)$ in $W^s(\Gamma_h)$ and $b_h(v)$ in $W^u(\Gamma_h)$.
+For $h=g$ these cross transversely at $q$, since $D$ cuts out the
+common flow direction. At $a_g(u_0)=b_g(v_0)=q$, the derivative
+of $(u,v)\mapsto a_g(u)-b_g(v)$ has independent columns
+$a_g'(u_0)$ and $-b_g'(v_0)$. The implicit function theorem
+with $h$ as a parameter therefore gives a nearby transverse
+crossing $q_h\to q$ (Figure~\ref{fig:persistent-crossing}(b)). Since $\overline D$
+remains disjoint from $\Gamma_h$, we have $q_h\notin\Gamma_h$.
+\end{proof}
+
+\subsubsection{Real-analytic approximation}\label{sec:analytic-approx}
+
+We now approximate on $M$ itself. By Lemma~\ref{lem:persistence}
+only the chosen orbit, its conjugate points and its transverse
+homoclinic intersection need persist. The approximating metrics
+need not be Kupka--Smale.
+
+\begin{lemma}[Real-analytic approximation of metrics]\label{lem:analytic-approx}
+A closed smooth surface admits a compatible real-analytic structure
+in which every smooth Riemannian metric is a $C^\infty$ limit of
+real-analytic Riemannian metrics.
+\end{lemma}
+\begin{proof}
+By Whitney \cite[Section~8, Theorem~1, p.~654]{Whitney}, choose
+a smooth embedding $\iota:M\hookrightarrow\R^N$ whose image is
+a real-analytic submanifold. Pull back its analytic structure to
+$M$ and identify tangent spaces with their images under $\dd\iota$.
+
+Let $P_x$ be orthogonal projection onto $T_xM$ and let $e_j$ be
+the standard basis vectors of $\R^N$. Projecting the Euclidean
+expansion of a tangent vector gives
+$v=\sum_j\dd\iota_j(v)P_xe_j$. Hence
+\[
+ g=\sum_{j,k}a_{jk}\,\dd\iota_j\otimes\dd\iota_k,\qquad
+ a_{jk}(x)=g_x(P_xe_j,P_xe_k).
+\]
+Since $\dd\iota_j$ is analytic, only the scalar coefficients need
+approximation. Extend them by the tubular projection and multiply
+by a smooth cutoff supported in the tube and equal to one near $M$.
+This gives $\widetilde a_{jk}=\widetilde a_{kj}\in C_c^\infty(\R^N)$.
+
+Convolve with the centered Gaussian of covariance $\varepsilon I$.
+The convolutions extend holomorphically to $\C^N$ by compact
+support and converge uniformly with every derivative as
+$\varepsilon\downarrow0$, since differentiation commutes with
+convolution. Substitution of their restrictions to $M$ gives analytic
+symmetric tensors converging smoothly to $g$, hence positive definite
+for small $\varepsilon$ by compactness.
+\end{proof}
+
+\subsubsection{Density of metrics with measure rigidity}\label{sec:rigid-density}
+
+\begin{proposition}\label{prop:density}
+The set $\{g\in\mathcal C:\mathcal P_g=\{\LiouvilleProb{g}\}\}$
+is dense in $\mathcal C$.
+\end{proposition}
+\begin{proof}
+Let $\mathcal U$ be a nonempty relatively open subset of $\mathcal C$.
+It is open in $\Met^\infty(M)$ by Lemma~\ref{lem:conjugate-open}.
+Intersect the two residual sets given by Theorem~\ref{thm:generic-dynamics}
+and the equidistribution result recalled in Remark~\ref{rem:equidistribution}.
+By the Baire theorem we may choose $g_0$ in this intersection
+inside $\mathcal U$. Corollary~\ref{cor:negative} then gives a
+periodic vector $z\in\mathcal K_{g_0}$.
+
+If this orbit is hyperbolic, we retain it. Otherwise the return $\Phi$
+at $z$ is irrationally elliptic with nonzero first Birkhoff
+coefficient. Choose its section inside $\mathcal K_{g_0}$.
+To apply Lemma~\ref{lem:hyperbolic-cycles}, consider any cycle in
+the chart with $\Phi^q(w)=w$. The sum of the return times is
+a positive integer multiple of the least period of the orbit of $w$.
+Modulo the flow direction, $D_w\Phi^q$ is the derivative of the
+flow at that time, since differentiating the return time adds
+only a multiple of the flow vector. Thus $D_w\Phi^q$ has no
+eigenvalue $1$ by Definition~\ref{def:kupka-smale}.
+Lemma~\ref{lem:hyperbolic-cycles} supplies a hyperbolic cycle
+in the section. The same derivative identification shows that
+its flow orbit is hyperbolic. In either case we have a hyperbolic
+periodic orbit $\Gamma\subset\mathcal K_{g_0}$ by flow invariance.
+
+Let $p:\widehat M\to M$ be the orientation double cover when
+$M$ is nonorientable and the identity otherwise. In both cases $p^*g_0$ is Kupka--Smale, by
+Lemma~\ref{lem:cover-ks} when the cover is nontrivial. A lift of $\Gamma$ is hyperbolic and lies in
+$\mathcal K_{p^*g_0}$ since the normal Jacobi equation is unchanged.
+By \cite[Theorem~A]{CO} it has a homoclinic point, necessarily
+transverse.
+
+Choose real-analytic metrics $g_j\to g_0$ smoothly on $M$ by
+Lemma~\ref{lem:analytic-approx}. The metrics $p^*g_j$ are analytic
+in the lifted atlas and converge smoothly to $p^*g_0$.
+For a nontrivial cover, the diagram shows how uniqueness descends
+for all sufficiently large $j$.
+\[
+ \input{figures/density}
+\]
+By Lemma~\ref{lem:persistence}, for large $j$ the continued orbit
+lies in $\mathcal K_{p^*g_j}$ and has a transverse homoclinic
+point. Proposition~\ref{prop:analytic} gives
+$\mathcal P_{p^*g_j}=\{\LiouvilleProb{p^*g_j}\}$.
+Uniqueness descends by Lemma~\ref{lem:orientation-lift} when
+$p$ is a double cover. Since $g_j\in\mathcal U$ for large $j$,
+this proves density.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:rigidity}]
+To pass from density to genericity we show that failure of
+uniqueness at any fixed positive distance is a closed condition.
+Use the radial identification and the metric $d_w$ from
+Section~\ref{sec:preliminaries}. For $n\ge1$ put
+\[
+ B_n=\left\{g\in\mathcal C:
+    d_w(\mu,\LiouvilleProb{g})\ge 1/n
+    \text{ for some }\mu\in\mathcal P_g\right\}.
+\]
+If $g_j\in B_n$ tends to $g\in\mathcal C$, choose $\mu_j\in\mathcal P_{g_j}$
+satisfying the inequality. Compactness on the fixed bundle gives
+a weakly convergent subsequence. By Lemma~\ref{lem:closed-graph} the limit
+belongs to $\mathcal P_g$ and still satisfies the inequality.
+Thus each $B_n$ is relatively closed. By Proposition~\ref{prop:density}
+the uniqueness set $\bigcap_{n\ge1}(\mathcal C\setminus B_n)$
+is a dense $G_\delta$. The equidistribution assertion follows
+from the observation at the end of Section~\ref{sec:preliminaries}.
+\end{proof}

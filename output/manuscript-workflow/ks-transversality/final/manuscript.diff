@@ -1,0 +1,167 @@
+diff --git a/figures/04-rigidity/40-finding-orbit/05-ks-transversality.tex b/figures/04-rigidity/40-finding-orbit/05-ks-transversality.tex
+new file mode 100644
+index 0000000..153c5c6
+--- /dev/null
++++ b/figures/04-rigidity/40-finding-orbit/05-ks-transversality.tex
+@@ -0,0 +1,115 @@
++% Compact diagram for the second Kupka--Smale condition.
++% Requires tikz and arrows.meta. Coordinates in bp throughout.
++\begingroup
++\definecolor{Kstable}{HTML}{265A86}
++\definecolor{Kunstable}{HTML}{AA433B}
++\definecolor{Ksec}{HTML}{316D65}
++\definecolor{Kmint}{HTML}{8BBEAE}
++\definecolor{Kcool}{HTML}{75B4E4}
++\definecolor{Kwarm}{HTML}{F18070}
++\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,
++  line cap=round,line join=round,inner sep=1bp,
++  ks/.style={Kstable,line width=1.1bp},
++  ku/.style={Kunstable,line width=1.1bp},
++  kh/.style={-{Stealth[length=3.6bp,width=2.9bp]}},
++  km/.style={circle,fill=black,draw=white,minimum size=3.95bp,inner sep=0pt,line width=.45bp},
++  ktitle/.style={anchor=base},
++  kcore/.style={black,line width=1.01bp},
++  kplane/.style={top color=Kmint!8,bottom color=Kmint!31,draw=Ksec!75,line width=.52bp}]
++% Horizontal stable annulus, with contraction in the radial direction.
++\newcommand{\ksStableRing}{%
++  \shade[even odd rule,top color=Kcool!15,bottom color=Kcool!55]
++    (0,0) ellipse (33bp and 15.18bp) (0,0) ellipse (9bp and 4.14bp);
++  \foreach \r in {9,13,17,25,29,33}
++    \draw[Kstable!55,line width=.28bp] (0,0) ellipse [x radius=\r bp,y radius={.46*\r bp}];
++  \foreach \a in {0,15,...,345}
++    \draw[Kstable!55,line width=.28bp]
++      ({9*cos(\a)},{4.14*sin(\a)})--({33*cos(\a)},{15.18*sin(\a)});
++  \foreach \r in {9,33}
++    \draw[Kstable,line width=.49bp] (0,0) ellipse [x radius=\r bp,y radius={.46*\r bp}];
++  \foreach \d in {-1,1}
++    \draw[Kstable,line width=.73bp,kh] ({32*\d},0)--({22.8*\d},0);}
++% Curved unstable collar. Parameter curves on the back are attenuated.
++\newcommand{\ksCollar}{%
++  \foreach \b in {0,180}{
++    \shade[top color=Kwarm!60,bottom color=Kwarm!82,opacity=.37]
++      plot[variable=\t,domain=\b:\b+180,samples=49] ({22.6*cos(\t)},{10.396*sin(\t)+11.5})
++      ..controls ({20.47*cos(\b+180)},3.833) and ({20.47*cos(\b+180)},-3.833)..
++      ({22.6*cos(\b+180)},-11.5)
++      -- plot[variable=\t,domain=\b+180:\b,samples=49] ({22.6*cos(\t)},{10.396*sin(\t)-11.5})
++      ..controls ({20.47*cos(\b)},-3.833) and ({20.47*cos(\b)},3.833)..
++      ({22.6*cos(\b)},11.5) --cycle;
++  }
++  \foreach \a in {0,20,...,340}{
++    \ifnum\a<180 \def\kop{.34}\else \def\kop{.61}\fi
++    \draw[Kunstable,opacity=\kop,line width=.29bp]
++     plot[variable=\t,domain=-1:1,samples=13]
++        ({(21+1.6*\t*\t)*cos(\a)},{.46*(21+1.6*\t*\t)*sin(\a)+11.5*\t});
++  }
++  \foreach \j in {-1,1}{
++    \draw[Kunstable,line width=.51bp] (0,{11.5*\j}) ellipse (22.6bp and 10.396bp);
++    \draw[Kunstable!52,line width=.28bp] (0,{5.75*\j}) ellipse (21.4bp and 9.844bp);
++    \draw[Kunstable,line width=.78bp,kh] (11,{-8.23+1.6*\j})--(11.6,{-8.9+10.4*\j});
++  }}
++\newcommand{\ksCore}{%
++  \draw[kcore] (0,0) ellipse (21bp and 9.66bp);
++  \draw[kcore,kh] (2,9.62)--(-2,9.62);
++  \draw[kcore,kh] (-2,-9.62)--(2,-9.62);}
++% A small transverse disk off the periodic orbits, with two local traces.
++\newcommand{\ksDisk}[1]{%
++  \shadedraw[kplane] (0,0) ellipse (39bp and 24bp);
++  \begin{scope}
++   \clip (0,0) ellipse (39bp and 24bp);
++   \ifcase#1
++    \draw[ks] (-42,-20) ..controls (-17,-1) and (17,-1).. (42,-20);
++    \draw[ku] (-42,20) ..controls (-17,1) and (17,1).. (42,20);
++   \or
++    \draw[ks] (-42,-13) ..controls (-17,-11) and (17,11).. (42,13);
++    \draw[ku] (-42,23) ..controls (-13,21) and (13,-21).. (42,-23);
++   \or
++    \draw[black!65,line width=.55bp,dash pattern=on 2.7bp off 2bp] (-36,0)--(36,0);
++    \draw[ks] (-42,-25.2) ..controls (-14,8.4) and (14,8.4)..(42,-25.2);
++    \draw[ku] (-42,25.2) ..controls (-14,-8.4) and (14,-8.4)..(42,25.2);
++   \fi
++  \end{scope}
++  \ifnum#1>0
++    \node[km] at (0,0) {};
++    \node[above=1.9bp] at (0,0) {$q$};
++  \fi}
++% Row headings describe the two choices of orbits, independently of the disks.
++\begin{scope}[shift={(29,88)}]
++  \ksCollar\ksCore
++  \node[fill=white,fill opacity=.87,text opacity=1,inner sep=.45bp] at (0,0) {$\Gamma_2$};
++  \node[ktitle,Kunstable] at (0,29) {$W^u(\Gamma_2)$};
++\end{scope}
++\begin{scope}[shift={(94,88)}]
++  \ksStableRing\ksCore
++  \node[fill=white,inner sep=.35bp] at (0,0) {$\Gamma_1$};
++  \node[ktitle,Kstable] at (0,29) {$W^s(\Gamma_1)$};
++\end{scope}
++\node[ktitle] at (62,51) {Distinct orbits};
++\begin{scope}[shift={(62,0)}]
++  \ksStableRing\ksCollar\ksCore
++  \node[fill=white,fill opacity=.87,text opacity=1,inner sep=.4bp] at (0,0) {$\Gamma$};
++  \draw[Kunstable,line width=.4bp] (-31,23)--(-25,23)--(-16,18.8);
++  \draw[Kstable,line width=.4bp] (31,23)--(28,23)--(25.5,9.4);
++  \node[Kunstable] at (-46,23) {$W^u(\Gamma)$};
++  \node[Kstable] at (46,23) {$W^s(\Gamma)$};
++\end{scope}
++\node[ktitle] at (62,-37) {Same orbit};
++\foreach \xx/\kk in {181/0,279/1,377/2}{
++  \foreach \yy in {88,0}{
++    \begin{scope}[shift={(\xx,\yy)}]\ksDisk{\kk}\end{scope}
++  }
++}
++\node[ktitle] at (181,123) {Disjoint traces};
++\node[ktitle] at (279,123) {Transverse crossing};
++\node[ktitle] at (377,123) {Tangency};
++\node[ktitle] at (181,51) {(a)};
++\node[ktitle] at (279,51) {(b)};
++\node[ktitle] at (377,51) {(c)};
++\node[ktitle] at (181,-37) {(d)};
++\node[ktitle] at (279,-37) {(e)};
++\node[ktitle] at (377,-37) {(f)};
++\end{tikzpicture}%
++\endgroup
+diff --git a/sections/04-rigidity/40-finding-orbit.tex b/sections/04-rigidity/40-finding-orbit.tex
+index a816fb7..5d1ef7a 100644
+--- a/sections/04-rigidity/40-finding-orbit.tex
++++ b/sections/04-rigidity/40-finding-orbit.tex
+@@ -28,6 +28,24 @@ That is, at every intersection point $q$,
+ \end{enumerate}
+ \end{definition}
+ 
++Figure~\ref{fig:ks-transversality} illustrates the second
++condition on a transverse disk, both for distinct periodic
++orbits and for a single periodic orbit.
++
++\begin{figure}[!ht]
++\centering
++\input{figures/04-rigidity/40-finding-orbit/05-ks-transversality}
++\caption{The transversality condition for hyperbolic periodic orbits.
++Each disk shows local traces of an unstable manifold (red) and a
++stable manifold (blue) away from the periodic orbits.
++The intersections in (b) and (c) are heteroclinic, those in (e)
++and (f) homoclinic. The Kupka--Smale condition excludes the
++tangencies in (c) and (f). In (a) and (d) the displayed arcs
++are disjoint. Panel (e) shows the transverse homoclinic
++intersection required in Proposition~\ref{prop:analytic}.}
++\label{fig:ks-transversality}
++\end{figure}
++
+ The first condition leaves two possibilities. The multipliers are
+ reciprocal since the return preserves area. If real, they lie off
+ the unit circle, since $1$ and $-1$ are excluded. Otherwise they
+@@ -197,14 +215,14 @@ one-form
+ extends across the center and satisfies
+ $\dd\lambda_q=q\,\dd x\wedge\dd y$. On a small disk about the
+ origin mapped into the coordinate chart, $\Phi^*\lambda_q-\lambda_q$
+-is closed by area preservation and hence exact. For large $q$
++is closed by area preservation and hence exact. \begin{samepage}For large $q$
+ the annulus over $J$ and all its first $q$ images lie in this
+ disk. Consequently
+ \[
+  (\Phi^q)^*\lambda_q-\lambda_q
+  =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+ \]
+-is exact on the annulus. Along the graph the angle advances by
++is exact on the annulus.\end{samepage} Along the graph the angle advances by
+ the constant $2\pi p$, so the restriction of this form is
+ $\delta(\theta)\,\dd\theta$. Integration around the graph gives
+ $\int_0^{2\pi}\delta(\theta)\,\dd\theta=0$.

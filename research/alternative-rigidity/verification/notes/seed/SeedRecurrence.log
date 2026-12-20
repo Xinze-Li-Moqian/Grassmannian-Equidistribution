@@ -1,0 +1,2 @@
+'Grassmannian.NoWidth.dense_recurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.constant_if_critical_recurrent' depends on axioms: [propext, Classical.choice, Quot.sound]

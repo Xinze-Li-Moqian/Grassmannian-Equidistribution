@@ -1,0 +1,125 @@
+% Figure 1. Each row shows a finite sample and its intended limiting law.
+% The square represents R^2/Z^2. In a centered fundamental square the
+% lines -q x + p y = (j+a)/m, j in Z, give m translates of the (p,q)
+% orbit. The middle disk is an exact enlargement of the marked disk.
+\begingroup
+\definecolor{EqBlue}{HTML}{265A86}
+\definecolor{EqRed}{HTML}{AC382C}
+\definecolor{EqWarm}{HTML}{EF8975}
+\definecolor{EqCool}{HTML}{86C2EA}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,inner sep=1bp,
+  line join=round,line cap=round,
+  guide/.style={black!52,line width=.39bp,dash pattern=on 2.2bp off 1.7bp},
+  diskedge/.style={EqBlue,line width=.8bp},
+  rim/.style={black!78,line width=.62bp},
+  atom/.style={circle,fill=EqBlue,draw=white,inner sep=0bp,minimum size=5.2bp,line width=.42bp}]
+\def\diskrad{.224}
+% Arguments: p, q, multiplicity, phase, selected direction (0 or 1).
+% The frame is rotated into the direction of each geodesic.
+\newcommand{\eqfamily}[5]{%
+  \pgfmathsetmacro{\normpq}{sqrt(#1*#1+#2*#2)}
+  \pgfmathsetmacro{\eqangle}{atan2(#2,#1)}
+  \pgfmathtruncatemacro{\endindex}{ceil((abs(#1)+#2)*#3/2)}
+  \begin{scope}[rotate=\eqangle]
+   \foreach \j in {-\endindex,...,\endindex}{
+    \pgfmathsetmacro{\offeq}{(\j+#4)/(#3*\normpq)}
+    \ifnum\zoom=0
+     \draw[eqsample] (-67,{\offeq*90}) -- (67,{\offeq*90});
+    \else
+     \ifdim\offeq pt<\diskrad pt
+      \ifdim\offeq pt>-\diskrad pt
+       \pgfmathsetmacro{\ey}{42*\offeq/\diskrad}
+       \pgfmathsetmacro{\ex}{42*sqrt(1-(\offeq/\diskrad)^2)}
+       \ifnum#5=1
+        \draw[EqRed,line width=1bp] (-\ex,\ey)--(\ex,\ey);
+        \ifdim\ex pt>11pt
+         \ifnum#1=3
+           \pgfmathparse{array({-.374,.591,.712},\j+1)}
+         \else
+           \pgfmathparse{array({.777,-.419,-.432},\j+1)}
+         \fi
+         \pgfmathsetmacro{\arrowx}{\ex*\pgfmathresult}
+         \draw[EqRed,line width=1.24bp,-latex] ({\arrowx-7},\ey)--(\arrowx,\ey);
+        \fi
+       \else
+        \draw[eqinterior] (-\ex,\ey)--(\ex,\ey);
+       \fi
+      \fi
+     \fi
+    \fi}
+  \end{scope}}
+% The eight directions are within .06 degrees of the midpoints of
+% eight equal subintervals of [0,pi]. Only (3,2) and (2,3) point into I.
+\newcommand{\eqsamplefamily}[1]{%
+ \ifnum#1=0
+   \tikzset{eqsample/.style={EqBlue!81,line width=.53bp},
+            eqinterior/.style={EqBlue,line width=.91bp}}
+   \eqfamily{1}{0}{15}{.5}{0}
+ \else
+   \tikzset{eqsample/.style={EqBlue!56,line width=.34bp},
+            eqinterior/.style={EqBlue!65,line width=.53bp}}
+   \eqfamily{5}{1}{1}{0.52}{0}
+   \eqfamily{1}{5}{1}{0.42}{0}
+   \eqfamily{-1}{5}{1}{0.43}{0}
+   \eqfamily{-2}{3}{2}{0.25}{0}
+   \eqfamily{-3}{2}{2}{0.21}{0}
+   \eqfamily{-5}{1}{1}{0.3}{0}
+   \eqfamily{3}{2}{2}{0.28}{1}
+   \eqfamily{2}{3}{2}{0.24}{1}
+ \fi}
+\foreach \row/\dy/\rowletter in {0/109/a,1/0/b}{
+ \begin{scope}[shift={(0,\dy)}]
+  \node[left=6bp] at (-45,0) {(\rowletter)};
+  \def\zoom{0}
+  \begin{scope}
+    \clip (-45,-45) rectangle (45,45);
+    \fill[EqCool!7] (-45,-45) rectangle (45,45);
+    \eqsamplefamily{\row}
+  \end{scope}
+  \draw[rim] (-45,-45) rectangle (45,45);
+  \draw[black,thin,preaction={draw=white,line width=1.5bp}] (135:20.16)--(-24,26)--(-31,26)
+      node[left,fill=white,inner sep=.85bp] {$D$};
+  % Common exterior tangents to the small and large copies of D.
+  \foreach \sg in {1,-1}{
+   \draw[guide,preaction={draw=white,line width=1.28bp,solid}]
+    ({-3.70},{\sg*19.82}) -- ({119-7.71},{\sg*41.29});}
+  \draw[white,line width=2bp] (0,0) circle (20.16bp);
+  \draw[diskedge,line width=.96bp] (0,0) circle (20.16bp);
+  \begin{scope}[xshift=119bp]
+   \def\zoom{1}
+   \fill[EqCool!8] (0,0) circle (42bp);
+   \eqsamplefamily{\row}
+   \draw[diskedge] (0,0) circle (42bp);
+  \end{scope}
+  \begin{scope}[xshift=228bp,yshift=5bp]
+   \fill[EqWarm!28] (0,0)--(22.5:34) arc (22.5:67.5:34bp)--cycle;
+   \draw[EqRed,line width=.46bp] (22.5:34)--(0,0)--(67.5:34);
+   \draw[black!43,line width=.4bp] (-34,0)--(34,0);
+   \draw[black!45,line width=.4bp] (0,-2)--(0,2);
+   \ifnum\row=0
+    \draw[black!59,line width=.56bp] (0,0) circle(34bp);
+    \draw[EqRed,densely dashed,line width=.86bp] (22.5:34) arc (22.5:67.5:34bp);
+    \node[atom] at (-34,0){};
+    \node[atom] at (34,0){};
+   \else
+    \draw[EqBlue,line width=1.65bp] (0,0) circle(34bp);
+    \draw[EqRed,line width=2.65bp] (22.5:34) arc (22.5:67.5:34bp);
+   \fi
+   \node[EqRed] at (45:43) {$I$};
+   \node at (-26,-6) {$\pi$};
+   \node at (26,-6) {$0$};
+  \end{scope}
+  \begin{scope}[xshift=319bp]
+    \ifnum\row=0
+     \node at (-91,-42) {$\tfrac12(\delta_0+\delta_\pi)$};
+     \node[font=\normalsize] at (0,0) {$0$};
+    \else
+     \node at (-91,-42) {$\dd\theta/(2\pi)$};
+     \node[font=\small] at (0,0) {$\dfrac{|I|}{2\pi}=\dfrac18$};
+    \fi
+  \end{scope}
+ \end{scope}}
+\foreach \xx/\labeltext in {0/{Sample on $M$},119/{Inside $D$},228/{Limit on $S^1$},319/{Limiting mass of $I$}}{
+ \node[anchor=base] at (\xx,165) {\labeltext};}
+\end{tikzpicture}%
+\endgroup

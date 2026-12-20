@@ -1,0 +1,33 @@
+ D overleaf/figures/equidistribution.tex
+ D overleaf/figures/homoclinic.tex
+ D overleaf/figures/return.tex
+ M overleaf/macros.tex
+ M overleaf/main.tex
+ M overleaf/references.tex
+ D overleaf/sections/01-introduction.tex
+ D overleaf/sections/02-preliminaries.tex
+ D overleaf/sections/03-conjugate-points.tex
+ D overleaf/sections/04-rigidity.tex
+ D overleaf/sections/05-currents.tex
+ D overleaf/sections/06-selection.tex
+ D overleaf/sections/07-consequences.tex
+?? archive/notes/poincare-return.html
+?? archive/notes/section-coordinates.html
+?? archive/notes/transverse-disk.html
+?? generated_images/
+?? output/
+?? overleaf/figures/01-introduction/
+?? overleaf/figures/02-preliminaries/
+?? overleaf/figures/03-conjugate-points/
+?? overleaf/figures/04-rigidity/
+?? overleaf/figures/05-currents/
+?? overleaf/figures/06-selection/
+?? overleaf/figures/07-consequences/
+?? overleaf/sections/01-introduction/
+?? overleaf/sections/02-preliminaries/
+?? overleaf/sections/03-conjugate-points/
+?? overleaf/sections/04-rigidity/
+?? overleaf/sections/05-currents/
+?? overleaf/sections/06-selection/
+?? overleaf/sections/07-consequences/
+?? research/

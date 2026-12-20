@@ -1,0 +1,171 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% Supply Unicode mappings for large mathematical symbols when available.
+\ifdefined\pdfglyphtounicode
+  \InputIfFileExists{glyphtounicode-cmr.tex}{}{}
+\fi
+
+\usepackage[letterpaper,hmargin=1.13in,vmargin=1in,headheight=14pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{calc,decorations.markings}
+\usetikzlibrary{arrows.meta}
+\usepackage[colorlinks,bookmarksnumbered]{hyperref}
+
+\definecolor{ReferenceBlue}{HTML}{0060FF}
+\hypersetup{
+  allcolors=black,
+  citecolor=ReferenceBlue,
+  linkcolor=ReferenceBlue,
+  pdfauthor={Xinze Li and Yangyang Li},
+  pdftitle={A C\unichar{8734}-closing lemma and equidistribution of closed geodesics on surfaces}
+}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem*{claim}{Claim}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{notation}[theorem]{Notation}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{1}
+\hypersetup{bookmarksdepth=3}
+\makeatletter
+\def\subsection{\@startsection{subsection}{2}%
+  \z@{.5\linespacing\@plus.2\linespacing}{.15\linespacing}%
+  {\normalfont\bfseries}}
+\def\subsubsection{\@startsection{subsubsection}{3}%
+  \z@{.48\linespacing\@plus.15\linespacing}{.12\linespacing}%
+  {\normalfont\itshape}}
+\makeatother
+
+\input{macros}
+
+\newlabel{thm:main}{{1.1}{1}{}{guide}{}}
+\newlabel{lem:interior-hyperbolic}{{7.3}{1}{}{guide}{}}
+\newlabel{sec:selection}{{3}{1}{}{guide}{}}
+\newlabel{sec:base-test}{{3.1}{1}{}{guide}{}}
+\newlabel{lem:witness}{{3.3}{1}{}{guide}{}}
+\newlabel{sec:fixed}{{7}{1}{}{guide}{}}
+\newlabel{sec:rigidity}{{4}{1}{}{guide}{}}
+\newlabel{sec:crossings}{{5}{1}{}{guide}{}}
+\newlabel{thm:rigidity}{{1.3}{1}{}{guide}{}}
+\newlabel{thm:individual}{{1.4}{1}{}{guide}{}}
+\hypersetup{pdftitle={Preliminaries | Closing lemma and equidistribution of closed geodesics}}
+\begin{document}
+\small\hypertarget{guide}{}
+\pdfbookmark[1]{Notation and reading guide}{reader-intro}
+\begin{center}
+{\large\bfseries Preliminaries}\\[4pt]
+{\small Xinze Li and Yangyang Li}\\[5pt]
+\emph{A $C^\infty$-closing lemma and equidistribution of closed geodesics on surfaces}
+\end{center}
+Let $M$ be a closed connected smooth surface, possibly nonorientable. We retain the numbering of the paper.
+\setcounter{section}{1}
+Let $\pi:S^gM\to M$ be the unit tangent bundle projection,
+$\geoflow gt$ the geodesic flow and $R(x,v)=(x,-v)$ the reversal.
+For geometric measures, an overbar denotes normalization of a finite
+nonzero positive measure to a probability measure. With $\Len g(\gamma)$
+the length of $\gamma$, $\Ar g$ the area of $M$, $\Liouville g$
+Liouville measure on $S^gM$ and $\theta$ the angle in a local
+orthonormal frame, we have
+\[
+  \LengthProbElement{g}=\frac{\LengthElement{g}}{\Len g(\gamma)},
+  \qquad
+  \AreaProbElement{g}=\frac{\areaform{g}}{\Ar g},\qquad
+  \LiouvilleProb g=\frac{\Liouville g}{2\pi\Ar g},\qquad
+  \dd\LiouvilleProb g=\AreaProbElement{g}\,\frac{\dd\theta}{2\pi}.
+\]
+We use $\LengthProbElement{g}$ only for a specified curve of positive
+finite length. Arclength integrals count all passages at
+self-intersections and all traversals of a repeated curve.
+
+For an oriented unit-speed closed geodesic $\gamma$ of length
+$L=\Len g(\gamma)>0$, define the oriented and symmetrized orbital measures by
+\[
+ \posorbmeas\gamma:=\int_0^L\delta_{(\gamma(t),\dot\gamma(t))}\,\dd t,
+ \qquad
+ \orbmeas\gamma:=\frac{\posorbmeas\gamma+R\push\posorbmeas\gamma}{2},
+\]
+where $R\push$ denotes pushforward by $R$. Both measures have mass
+$L$. Their probability normalizations are
+\begin{equation}\label{eq:orbits}
+ \posorb\gamma=\frac{\posorbmeas\gamma}{L},
+ \qquad
+ \symorb\gamma=\frac{\orbmeas\gamma}{L}
+              =\frac{\posorb\gamma+R\push\posorb\gamma}{2}.
+\end{equation}
+An $R$-invariant measure or distribution is \emph{even}.
+
+
+On the flat square torus, horizontal circles at equidistributed
+heights sample area but miss almost all directions.
+\begin{figure}[!htb]
+\centering
+\input{figures/sampling}
+\caption{Two sequences equidistributed on the square torus.
+Finite samples appear on the left and limiting angular
+distributions in $D$ on the right. Counting both orientations,
+the fraction of the arclength inside $D$ whose direction belongs
+to $I=[\pi/8,3\pi/8]$ tends to zero in (a) and to $1/8$ in (b).}
+\label{fig:sampling}
+\end{figure}
+
+\noindent\textbf{References to the full paper.}
+Theorem~\ref{thm:main} concerns equidistribution in every conformal class.
+Section~\ref{sec:selection} selects geodesics by conformal variation
+(Lemma~\ref{lem:witness} in Section~\ref{sec:base-test}).
+Section~\ref{sec:rigidity} proves projection rigidity
+(Theorem~\ref{thm:rigidity}). Sections~\ref{sec:crossings}--\ref{sec:fixed}
+treat intersections, currents and approximation by individual orbits
+(Theorem~\ref{thm:individual}). Lemma~\ref{lem:interior-hyperbolic}
+proves hyperbolicity in the relative interior of the no-conjugate-points region.
+\clearpage\normalsize
+\noindent\textbf{Reading order}\par\smallskip
+\newcommand{\readerentry}[3]{\noindent\ref{#1}\quad\hyperref[#1]{#2}\dotfill\pageref{#1}\par\noindent\hspace*{2.4em}{\small #3}\par\smallskip}
+\readerentry{sec:metrics}{Riemannian metrics and conformal classes}{Why density must be proved separately in each conformal class}
+\readerentry{sec:flow}{Geodesic flow and conjugate points}{How variations of geodesics detect conjugate points}
+\readerentry{sec:probability}{Probability measures and weak convergence}{How to pass to a limit of projected measures}
+\readerentry{sec:measures}{Periodic orbits and orbital measures}{How to compare orbits for different metrics on one fixed bundle}
+\readerentry{sec:returns}{Linearized dynamics of periodic orbits}{How the return map detects degeneracy at a specified period}
+\readerentry{sec:widths}{The volume spectrum}{How the growth of critical lengths detects area}
+\medskip
+\input{sections/preliminaries/index}
+
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+\urlstyle{same}
+
+\begin{thebibliography}{99}
+\setlength{\itemsep}{0pt plus .6pt}
+
+\bibitem[3]{CM}
+O.~Chodosh and C.~Mantoulidis, \emph{The $p$-widths of a surface},
+Publ. Math. Inst. Hautes \'Etudes Sci. \textbf{137} (2023), 245--342.
+\doi{10.1007/s10240-023-00141-7}. \arxiv{2107.11684v2}.
+
+\bibitem[9]{LMN}
+Y.~Liokumovich, F.~C.~Marques, and A.~Neves,
+\emph{Weyl law for the volume spectrum}, Ann. of Math. (2)
+\textbf{187} (2018), no.~3, 933--961.
+\doi{10.4007/annals.2018.187.3.7}.
+
+\bibitem[11]{MNcycles}
+F.~C.~Marques and A.~Neves, \emph{Morse index of multiplicity one
+min-max minimal hypersurfaces}, Adv. Math. \textbf{378} (2021), 107527.
+\doi{10.1016/j.aim.2020.107527}. \arxiv{1803.04273v2}.
+
+\end{thebibliography}
+\end{document}

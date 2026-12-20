@@ -1,0 +1,412 @@
+\subsection{Finding the hyperbolic orbit}\label{sec:dynamics}
+
+For $g\in\mathcal C$, equidistribution of a sequence of closed
+geodesics on $M$ gives a periodic orbit in $\mathcal K_g$ by
+Corollary~\ref{cor:negative}. We have no control yet over its
+multipliers. Proposition~\ref{prop:analytic} requires a
+\emph{hyperbolic} orbit in the same set. Since $\mathcal K_g$
+is open and flow invariant, it suffices to find a hyperbolic
+periodic orbit passing arbitrarily close to one point of the
+given orbit.
+
+\subsubsection{Generic dynamical properties}\label{sec:generic-dynamics}
+
+We are free to choose the smooth metric in any nonempty open
+subset of $\mathcal C$. The equidistribution result recalled in
+Remark~\ref{rem:equidistribution} holds on a residual set of
+metrics. We shall intersect this set with a second residual set
+on which the returns at \emph{all} periodic orbits satisfy the
+conditions needed below. This allows us to use whichever orbit
+Corollary~\ref{cor:negative} supplies.
+
+\begin{definition}[Kupka--Smale metrics]\label{def:kupka-smale}
+Following \cite[p.~2]{CO}, we call $g$ \emph{Kupka--Smale} if the
+following two conditions hold.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=2pt,parsep=0pt]
+\item Every periodic orbit and all its iterates are nondegenerate.
+For the return map $\Phi$ at a point $p$ of the orbit this means
+\[
+ \Det\bigl((D_p\Phi)^k-I\bigr)\ne0\qquad(k\ge1).
+\]
+Equivalently, no multiplier is a root of unity.
+\item For any two hyperbolic periodic orbits $\Gamma_1,\Gamma_2$,
+possibly equal, $W^s(\Gamma_1)\pitchfork W^u(\Gamma_2)$.
+That is, at every intersection point $q$,
+\[
+ T_qW^s(\Gamma_1)+T_qW^u(\Gamma_2)=T_q(S^gM).
+\]
+\end{enumerate}
+\end{definition}
+
+Figure~\ref{fig:ks-transversality} illustrates the second
+condition on a transverse disk, both for distinct periodic
+orbits and for a single periodic orbit.
+
+\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/40-finding-orbit/05-ks-transversality}
+\caption{The transversality condition for hyperbolic periodic orbits.
+Each disk shows local traces of an unstable manifold (red) and a
+stable manifold (blue) away from the periodic orbits.
+The intersections in (b) and (c) are heteroclinic, those in (e)
+and (f) homoclinic. The Kupka--Smale condition excludes the
+tangencies in (c) and (f). In (a) and (d) the displayed arcs
+are disjoint. Panel (e) shows the transverse homoclinic
+intersection required in Proposition~\ref{prop:analytic}.}
+\label{fig:ks-transversality}
+\end{figure}
+
+Suppose now that $g$ is Kupka--Smale. Condition (ii) makes any
+homoclinic intersection transverse, but does not ensure that one
+exists. Condition (i) applies both to the orbit supplied by
+Corollary~\ref{cor:negative} and to any nearby periodic orbit,
+even one of much longer period.
+
+Let $\Phi$ be the return at a point $z_0$ of the given orbit
+and $\lambda_1,\lambda_2$ its multipliers.
+By Section~\ref{sec:return-maps},
+\[
+                      \lambda_1\lambda_2=\Det D_{z_0}\Phi=1.
+\]
+Since $D_{z_0}\Phi$ is real, the multipliers are either both real or
+a nonreal conjugate pair.
+\begin{enumerate}[label=\textup{\Roman*.},leftmargin=*,itemsep=3pt,parsep=2pt]
+\item If the multipliers are real, a repeated multiplier must
+equal $1$ or $-1$. The former makes the return degenerate and the
+latter makes its square degenerate, regardless of the Jordan form.
+Thus (i) excludes both possibilities, including parabolic returns.
+After relabelling, the remaining real pairs satisfy
+\[
+              \lambda_2=\lambda_1^{-1},\qquad
+              |\lambda_1|<1<|\lambda_2|.
+\]
+If both multipliers are negative, the orientation on each
+eigenline is reversed on the first return. For either sign we keep this
+orbit, which is hyperbolic.
+
+\item If the multipliers are nonreal, their product is
+$|\lambda_1|^2=1$, so the orbit is elliptic. Write the multipliers
+as $e^{\pm i\beta}$.
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=*,itemsep=2pt,parsep=0pt,
+                  beginpenalty=10000]
+\item In the rationally elliptic case $\beta/(2\pi)=p/q$,
+where $p\in\mathbb Z$ and $q\ge1$. Thus $e^{iq\beta}=1$,
+so the $q$th iterate is degenerate, contrary to (i).
+\item If $\beta/(2\pi)$ is irrational, the linearized return
+is conjugate to an irrational rotation. No positive power of
+this rotation fixes any vector other than the origin.
+\end{enumerate}
+\end{enumerate}
+Thus only the irrationally elliptic case requires further work.
+To find other periodic points we turn to the nonlinear terms of
+the return. The first Birkhoff coefficient measures
+the cubic twist in the normal form of Section~\ref{sec:twist}.
+Its nonvanishing is an additional generic property and does
+not follow from the Kupka--Smale condition.
+
+\begin{theorem}[Contreras, surface case]\label{thm:generic-dynamics}
+On a closed surface, possibly nonorientable, a Baire-generic smooth
+metric is Kupka--Smale and has nonzero first Birkhoff coefficient
+at every elliptic periodic orbit.
+\end{theorem}
+\begin{proof}
+We spell out the specialization of \cite[Theorem~C(i), p.~764]{Contreras}
+to $k=\infty$. The theorem is stated for closed manifolds without
+an orientability assumption. The set $\mathcal G_0$ on
+pp.~769--770 imposes transversality, including homoclinic
+intersections by the convention on p.~763, and a condition on the
+$3$-jet of the return for every closed geodesic and all its
+iterates. For higher jets one takes the inverse image under
+truncation as on p.~768.
+
+In particular, each iterate has distinct multipliers. A root of
+unity would give an iterate with both multipliers equal to $1$.
+This proves the first condition of Definition~\ref{def:kupka-smale}.
+An elliptic return on our two-dimensional section has just one
+pair of multipliers. Thus the twist matrix in
+\cite[(4)]{Contreras} has a single entry,
+the first Birkhoff coefficient up to a nonzero normalization
+factor. The determinant condition defining $\mathcal G_0$ makes
+this entry nonzero.
+\end{proof}
+
+\subsubsection{Birkhoff normal form and the twist condition}\label{sec:twist}
+
+Fix the metric and consider its return map $\Phi$ at an
+irrationally elliptic point. Irrationality excludes the resonances
+in \cite[(3)]{Contreras}. We may therefore choose coordinates
+$z=x+iy$ centered at the fixed point in which
+$\omega_\Sigma=\dd x\wedge\dd y$, the linearization is the
+rotation $z\mapsto e^{i\beta}z$, and $\Phi$ has the cubic
+Birkhoff normal form \cite[(4)]{Contreras}
+\begin{equation}\label{eq:birkhoff}
+ \Phi(z)=e^{i(\beta+b|z|^2/2)}z+E(z),\qquad
+ E(z)=O(|z|^4),\qquad \dd E_z=O(|z|^3).
+\end{equation}
+Here $\beta$ is measured in radians. With the normalization of
+the action below, $b\in\R$ is the first Birkhoff coefficient.
+In particular,
+\[
+ \Phi(z)=e^{i\beta}z+\frac{ib}{2}e^{i\beta}|z|^2z+O(|z|^4).
+\]
+The twist comes from this cubic term of the given map.
+For metrics in the residual set of
+Theorem~\ref{thm:generic-dynamics} we have $b\ne0$ without
+any further perturbation of the metric.
+
+To see how twist can produce periodic points, first omit $E$.
+Write $z=re^{i\theta}$ and $I=r^2/2$. The truncated map fixes $I$
+and the angular advance in one step satisfies
+\[
+      \Delta\theta=\beta+bI,\qquad
+      \partial_I(\Delta\theta)=b .
+\]
+Thus different circles rotate through different angles when
+$b\ne0$ (Figure~\ref{fig:twist}(a,b)). For $r>0$ the condition
+for return after $q$ steps, with $p\in\mathbb Z$ turns, is
+\[
+ q(\beta+br^2/2)=2\pi p,\qquad
+ r^2=\frac{2}{b}\left(\frac{2\pi p}{q}-\beta\right).
+\]
+By density of the rationals, we can take $p/q$ tending to
+$\beta/(2\pi)$ from above if $b>0$ and from below if $b<0$.
+The corresponding resonant circles shrink to the origin.
+
+Each such circle is fixed pointwise by the $q$th iterate of the
+truncated map. Its tangent line therefore gives an eigenvalue
+$1$ at every point of the circle. These periodic points are
+degenerate. For the full map the circles need no longer be
+invariant, and we must both find a periodic point and determine
+its type.
+
+To control the effect of $E$, we choose resonances for which
+the twist contributes an angle of order one over $q$ steps.
+This leads to $r\asymp q^{-1/2}$. In terms of $s=qI$ we have
+\begin{equation}\label{eq:twist-scale}
+ z=\sqrt{2s/q}\,e^{i\theta},\qquad
+ \Delta_q\theta=q\beta+bs\quad\text{in the truncated model}.
+\end{equation}
+Here $\Delta_q\theta$ is the total angular advance. For $s$ in a
+fixed compact interval in $(0,\infty)$, the dilation $w=\sqrt q\,z$
+takes the shrinking annulus to a fixed one (Figure~\ref{fig:twist}(c)).
+
+\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/40-finding-orbit/10-twist}
+\caption{The truncated Birkhoff normal form (schematic).
+The dashed radius maps to a straight segment in (a) and a curved
+arc in (b). Height is an auxiliary parameter interpolating between
+the two copies of the disk. In (c) the dilation $w=\sqrt q\,z$
+takes the shrinking annulus to a fixed one, on which the nonlinear
+angular advance after $q$ steps is $bs$.}
+\label{fig:twist}
+\end{figure}
+
+\subsubsection{Hyperbolic cycles near an elliptic point}\label{sec:elliptic-cycles}
+
+We return to the full map. The twist lets us close the angle
+by varying the radius. Area preservation then forces the radial
+displacement to vanish somewhere on the resulting curve.
+To distinguish a hyperbolic return among these zeros we shall
+also need control of the derivative. We follow the rescaling
+in \cite[pp.~769--770]{Contreras}.
+
+\begin{lemma}[Hyperbolic cycles near an elliptic point]\label{lem:hyperbolic-cycles}
+Let $\Phi$ be a smooth area-preserving local diffeomorphism of a
+surface with an irrational elliptic fixed point and nonzero first
+Birkhoff coefficient there. Suppose that whenever $\Phi^q(w)=w$
+with $q\ge1$ and the cycle stays in the chart, $D_w\Phi^q$ has no
+eigenvalue $1$. Then every neighborhood of the fixed point contains
+an entire hyperbolic cycle of $\Phi$ distinct from the fixed point.
+\end{lemma}
+\begin{proof}
+Use \eqref{eq:birkhoff} with $b\ne0$. We seek a fixed point of
+$\Phi^q$ for large $q$. On the scale \eqref{eq:twist-scale} the
+angular shear of the truncated $q$th iterate is $b$, independent
+of $q$. We first show that the error in this shear tends to zero.
+
+In the scaled coordinates $(\theta,s)$, let $\Phi_q$ denote the
+lift of a \emph{single} application of $\Phi$ to real angles for
+which the new angle is close to $\theta+\beta$. On every strip
+$\R\times J'$ with $J'$ a compact interval in $(0,\infty)$,
+\[
+ \Phi_q(\theta,s)=L_q(\theta,s)+R_q(\theta,s),\qquad
+ L_q(\theta,s)=(\theta+\beta+bs/q,s),\qquad
+ \|R_q\|_{C^1}=O(q^{-3/2}).
+\]
+Indeed, in the variable $w=\sqrt q\,z$ the error is
+$\sqrt q\,E(w/\sqrt q)$ and its differential is $\dd E_{w/\sqrt q}$.
+Both are $O(q^{-3/2})$ on bounded sets. The change to $(\theta,s)$
+now takes place on a fixed annulus bounded away from zero, so
+the same estimate holds in these coordinates.
+
+To apply this estimate $q$ times we must keep every intermediate
+point in the strip. Start with
+$s\in J=[\pi/|b|,5\pi/|b|]$ and choose $J'$ with $J\subset\Int J'$.
+Each step changes $s$ by at most $Cq^{-3/2}$. Even up to a first exit within $q$ steps,
+the total change would be at most $Cq^{-1/2}$, less than the
+distance from $J$ to the boundary of $J'$ for large $q$. Thus all
+$q$ steps are defined in the larger strip.
+
+The shear per step is small enough that the errors accumulate
+at most linearly in $q$. Indeed, $L_q$ has constant derivative
+$A=\left(\begin{smallmatrix}1&b/q\\0&1\end{smallmatrix}\right)$.
+Both $A$ and $D\Phi_q$ have norm at most $1+C/q$, so products
+of at most $q$ such matrices are uniformly bounded. For the values,
+each one-step error is transported by a power of $A$. For the
+derivatives put $A_j=D_{\Phi_q^j(\theta,s)}\Phi_q$.
+Telescoping gives
+\[
+ A_{q-1}\cdots A_0-A^q
+ =\sum_{j=0}^{q-1} A_{q-1}\cdots A_{j+1}(A_j-A)A^j ,
+\]
+where an empty product is the identity. In each estimate we
+therefore sum $q$ terms of order $q^{-3/2}$. Hence on $\R\times J$,
+\begin{equation}\label{eq:twist-iterate}
+ (\Theta,S)=\Phi_q^q(\theta,s)
+   =(\theta+q\beta+bs,s)+O_{C^1}(q^{-1/2}).
+\end{equation}
+
+To close the angle with room for the error in
+\eqref{eq:twist-iterate}, choose $p\in\mathbb Z$ so that
+\[
+ 2\pi\le \Sgn(b)(2\pi p-q\beta)\le4\pi.
+\]
+The interval has length $2\pi$, and we do not require $p$ and
+$q$ to be coprime.
+As $s$ traverses $J$, $|b|s$ ranges from $\pi$ to $5\pi$.
+Thus $\Theta-\theta-2\pi p$ has opposite signs at the endpoints
+for large $q$. Moreover, $\Theta_s=b+O(q^{-1/2})$ is bounded
+away from zero. Strict monotonicity and the implicit function
+theorem give a unique smooth function $h\colon\R\to J$ with
+\[
+               \Theta(\theta,h(\theta))=\theta+2\pi p.
+\]
+Since $\Theta-\theta$ is periodic in $\theta$, uniqueness makes
+$h$ periodic with the same period $2\pi$.
+
+On the graph of $h$, the $q$th iterate fixes the angle modulo $2\pi$
+and changes $s$ by
+\[
+ \delta(\theta)=S(\theta,h(\theta))-h(\theta).
+\]
+Thus a point on the graph is fixed by $\Phi^q$ exactly when
+$\delta(\theta)=0$. To find such a point, we show that the signed
+area between the graphs vanishes (Figure~\ref{fig:angular-closure}(a)).
+
+Area preservation on an annulus alone would only give a closed
+one-form. We obtain exactness by returning to the disk. Indeed,
+\[
+ \lambda_q=s\,\dd\theta=\tfrac q2(x\,\dd y-y\,\dd x)
+\]
+extends across the origin and satisfies
+$\dd\lambda_q=q\,\dd x\wedge\dd y$. On a small disk about the
+origin mapped into the chart, $\Phi^*\lambda_q-\lambda_q$ is
+closed by area preservation and hence exact. For large $q$ the
+annulus over $J$ and all its first $q$ images lie in this disk
+by the bound on $s$. Thus
+\[
+ (\Phi^q)^*\lambda_q-\lambda_q
+ =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+\]
+is exact on the annulus. Along the graph the angle advances by
+the constant $2\pi p$, so the restriction of this form is
+$\delta(\theta)\,\dd\theta$. Consequently
+\[
+                  \int_0^{2\pi}\delta(\theta)\,\dd\theta=0 .
+\]
+
+\begin{figure}[!htb]
+\centering
+\input{figures/04-rigidity/40-finding-orbit/20-angular-closure}
+\caption{Selecting a hyperbolic return (schematic).
+(a) The signed area between the graph of $h$ (dashed) and its
+image (solid) is zero. (b) For $\Theta_s>0$ the upward crossing at
+$\theta_*$ gives $\Tr(D\Phi_q^q)=2+\Theta_s\delta'(\theta_*)>2$.
+For $\Theta_s<0$ one selects a downward crossing.}
+\label{fig:angular-closure}
+\end{figure}
+
+A fixed point need not be hyperbolic. To determine its type we
+relate the slope of $\delta$ at a zero to the linearized return.
+Differentiating along the graph gives
+\[
+ \Theta_\theta-1=-\Theta_s h',\qquad
+ \delta'=S_\theta+(S_s-1)h'.
+\]
+At a zero, $D\Phi_q^q$ is conjugate to the derivative of $\Phi^q$
+at the corresponding fixed point, since the two lifts of the angle
+differ by $2\pi p$. Preservation of
+$\dd s\wedge\dd\theta=q\,\dd x\wedge\dd y$ gives determinant one.
+Hence
+\[
+ \begin{aligned}
+ 2-\Tr(D\Phi_q^q)
+   &=\Det(D\Phi_q^q-I)\\
+   &=(\Theta_\theta-1)(S_s-1)-\Theta_s S_\theta
+     =-\Theta_s\,\delta'(\theta).
+ \end{aligned}
+\]
+By the nondegeneracy hypothesis this determinant is nonzero.
+Thus every zero of $\delta$ is simple. In particular $\delta$
+cannot vanish identically, so its zero mean forces both signs.
+
+By periodicity there are crossings in both directions. Choose
+a zero $\theta_*$ at which $\delta'$ has the sign of $\Theta_s$
+(Figure~\ref{fig:angular-closure}(b)). Then
+\[
+             \Tr(D\Phi_q^q)=2+\Theta_s\,\delta'(\theta_*)>2 ,
+\]
+so the multipliers are real, reciprocal and off the unit circle.
+The least period divides $q$, and the derivative of the $q$th
+iterate is a power of the derivative of the least-period return.
+Thus the latter is hyperbolic as well.
+
+All points of this cycle have $s\in J'\subset(0,\infty)$. Their radii are therefore positive and uniformly
+$O(q^{-1/2})$. Taking $q$ large puts the entire cycle in the
+prescribed neighborhood.
+\end{proof}
+
+\subsubsection{Choosing the metric and the hyperbolic orbit}\label{sec:choosing-orbit}
+
+Let $\mathcal U$ be a nonempty relatively open subset of $\mathcal C$.
+It is open in $\Met^\infty(M)$ by Lemma~\ref{lem:conjugate-open}.
+The two residual sets given by Remark~\ref{rem:equidistribution}
+and Theorem~\ref{thm:generic-dynamics} have residual intersection.
+Since $\Met^\infty(M)$ is a Baire space, this intersection meets
+$\mathcal U$. Choose $g_0$ there. Corollary~\ref{cor:negative}
+applied to a sequence equidistributed on $M$ gives a periodic
+vector $z\in\mathcal K_{g_0}$.
+
+If its orbit is hyperbolic, we take this orbit for $\Gamma$.
+Otherwise the classification in Section~\ref{sec:generic-dynamics}
+gives an irrationally elliptic return $\Phi$ at $z$, and
+Theorem~\ref{thm:generic-dynamics} gives nonzero twist. Choose
+the section $\Sigma$ inside the open set $\mathcal K_{g_0}$.
+
+We must check the nondegeneracy in Lemma~\ref{lem:hyperbolic-cycles}
+for every cycle in the chart, even if its period for the flow
+is shorter than the sum of the return times. If $\Phi^q(w)=w$,
+let $\tau_q(y)$ be the sum of the first $q$ return times for
+$y$ near $w$ and put $T=\tau_q(w)$. Differentiating
+$\Phi^q(y)=\geoflow{g_0}{\tau_q(y)}y$ at $w$ gives, for
+$\xi\in T_w\Sigma$,
+\[
+ D_w\Phi^q(\xi)
+ =D_w\geoflow{g_0}{T}(\xi)+(\dd\tau_q)_w(\xi)\,X(w).
+\]
+Projection identifies $T_w\Sigma$ with
+$T_w(S^{g_0}M)/\R X(w)$ and annihilates the second term. On this
+quotient the time-$T$ derivative is a power of the linearized
+return over the least period, since $T$ is a positive integer
+multiple of that period. Thus the eigenvalues of $D_w\Phi^q$
+are the corresponding powers of the flow multipliers. Neither
+equals $1$ by Definition~\ref{def:kupka-smale}(i).
+
+Lemma~\ref{lem:hyperbolic-cycles} now gives a hyperbolic cycle
+in $\Sigma$. The same relation between multipliers shows that
+the corresponding flow orbit $\Gamma$ is hyperbolic. In either case $\Gamma$
+meets $\mathcal K_{g_0}$ and hence lies entirely in it by flow
+invariance. We have obtained a smooth Kupka--Smale metric
+$g_0\in\mathcal U$ and a hyperbolic periodic orbit
+$\Gamma\subset\mathcal K_{g_0}$.

@@ -1,0 +1,734 @@
+﻿owner,file,change,start_old,count_old,start_new,count_new,before,after
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,69,1,69,18,"\begin{definition}[Equidistribution]\label{def:equidistribution}
+","We denote the differential of a smooth map $F\colon M\to N$ and its dual by
+\[
+ \dd F_x\colon T_xM\longrightarrow T_{F(x)}N,\qquad
+ (\dd F_x)^*\colon T_{F(x)}^*N\longrightarrow T_x^*M.
+\]
+For flows and return maps we use $D$ for the linearization, as in
+$D_z\geoflow{g}{t}$. We write $F^*$ for pullback of forms and covariant
+tensors, so $(F^*\omega)_x=(\dd F_x)^*\omega_{F(x)}$ for a one-form $\omega$.
+
+For a Borel map $F\colon M\to N$ between topological spaces
+and a Borel measure $\mu$ on $M$, the pushforward $F_\#\mu$ is given by
+\[
+ (F_\#\mu)(A)=\mu(F^{-1}(A)),\qquad
+ \int_N f\,\dd(F_\#\mu)=\int_M(f\circ F)\,\dd\mu
+\]
+for Borel sets $A\subseteq N$ and nonnegative Borel functions $f$ on $N$.
+
+\begin{definition}[Equidistribution]\leavevmode\label{def:equidistribution}%
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,81,1,98,1,"$\pi_*\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$. We say that its
+","$\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$. We say that its
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,88,1,105,1,"Since $\pi_*\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$\label{rem:equidistribution} by
+","Since $\pi_\#\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$\label{rem:equidistribution} by
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,111,1,128,1,"    $(\geoflow{g}{t})_*\mu=\mu$ for all $t\in\R$,
+","    $(\geoflow{g}{t})_\#\mu=\mu$ for all $t\in\R$,
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,113,1,130,1,"    $R_*\mu=\mu$,
+","    $R_\#\mu=\mu$,
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,115,1,132,1,"    $\pi_*\mu=\dd\Ar{g}/\Ar{g}$.
+","    $\pi_\#\mu=\dd\Ar{g}/\Ar{g}$.
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,122,3,139,6,"Let $\gamma$ be a nonconstant closed $g$-geodesic parametrized by
+arclength. By periodicity and symmetrization, $\orbmeas{\gamma}$
+is invariant under the geodesic flow and reversal. By
+","Let $\gamma\colon[0,\Len{g}(\gamma)]\to M$ be a nonconstant closed
+$g$-geodesic parametrized by arclength. Both point masses in
+\eqref{eq:orbital} project to $\delta_{\gamma(t)}$, so
+$\pi_\#\orbmeas{\gamma}=\gamma_\#(\dd t)$. Periodicity and
+symmetrization give invariance of $\orbmeas{\gamma}$ under the
+geodesic flow and reversal. By
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,139,4,159,5,"Weak convergence of measures on varying unit tangent bundles is
+understood after pushforward to $S^{g_*}M$ by the corresponding
+inverse radial maps (Figure~\ref{fig:radial}). We fix a metric $d_w$
+inducing the weak topology on $\Prob(S^{g_*}M)$.
+","We compare measures on varying bundles by sending a measure
+$\nu$ on $S^gM$ to $(\rho_g^{-1})_\#\nu$ on $S^{g_*}M$
+(Figure~\ref{fig:radial}). We use this identification for weak
+convergence and fix a metric $d_w$ inducing the weak topology
+on $\Prob(S^{g_*}M)$.
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,157,1,178,1,"converge weakly to $\nu$ on $S^gM$. Then $\pi_*\nu_j\rightharpoonup\pi_*\nu$,
+","converge weakly to $\nu$ on $S^gM$. Then $\pi_\#\nu_j\rightharpoonup\pi_\#\nu$,
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,184,1,205,1,"and reversal, and $\pi_*\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$,
+","and reversal, and $\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$,
+"
+A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,replace,37,2,37,2,"   \node at (0,13) {$(\rho_{g_j}^{-1})_*\nu_j\rightharpoonup
+                       (\rho_g^{-1})_*\nu$};
+","   \node at (0,13) {$(\rho_{g_j}^{-1})_\#\nu_j\rightharpoonup
+                       (\rho_g^{-1})_\#\nu$};
+"
+U005,sections/03-conjugate-points/00-opening.tex,insert,14,0,14,1,,"\pagebreak[0]
+"
+U005,sections/03-conjugate-points/00-opening.tex,replace,15,2,16,1,"\begin{corollary}\label{cor:negative}
+\reviewed
+","\begin{corollary}\leavevmode\label{cor:negative}\reviewed
+"
+U007,sections/03-conjugate-points/20-transport.tex,replace,20,1,20,2,"Suppose $M$ is oriented. For $z\in S^gM$ and $t\in\R$ set
+","Suppose $M$ is oriented. For $z\in S^gM$, $t\in\R$ and
+$\xi\in T_z^*(S^gM)$ set
+"
+U007,sections/03-conjugate-points/20-transport.tex,replace,22,1,23,4," Y_t(z)=(D_z\geoflow{g}{t})^{-1}V(\geoflow{g}{t}z).
+"," \begin{aligned}
+  Y_t(z)&=(D_z\geoflow{g}{t})^{-1}V(z_t)\in T_z(S^gM),\\
+  \xi_t&=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi\in T_{z_t}^*(S^gM).
+ \end{aligned}
+"
+U007,sections/03-conjugate-points/20-transport.tex,replace,24,8,28,4,"For $\xi\in T^*_z(S^gM)$ set
+\[
+    \xi_t=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi,
+    \qquad w(t)=\xi_t(V(\geoflow{g}{t}z))=\xi(Y_t(z)).
+\]
+Then $w'(t)=-\xi_t(H(\geoflow{g}{t}z))$ and $w$ solves the normal Jacobi
+equation along $\gamma_z$. If $\xi\ne0$ and $\xi(X(z))=0$,
+then $w$ and $w'$ never vanish simultaneously.
+","The function $w(t)=\xi_t(V(z_t))=\xi(Y_t(z))$ satisfies
+$w'(t)=-\xi_t(H(z_t))$ and solves the normal Jacobi equation
+along $\gamma_z$. If $\xi\ne0$ and $\xi(X(z))=0$, then $w$ and
+$w'$ never vanish simultaneously.
+"
+U007,sections/03-conjugate-points/20-transport.tex,replace,52,1,52,1,"$\xi_t(X(\geoflow{g}{t}z))=\xi(X(z))$, a common zero of $w,w'$ when $\xi(X(z))=0$
+","$\xi_t(X(z_t))=\xi(X(z))$, a common zero of $w,w'$ when $\xi(X(z))=0$
+"
+U008,sections/03-conjugate-points/30-fourier.tex,replace,12,1,12,2,"$\Pi:S^{\widehat g}\widehat M\to S^gM$ the induced covering.
+","$\Pi\colon S^{\widehat g}\widehat M\to S^gM$ the induced covering,
+$\Pi(\widehat x,\widehat v)=(p(\widehat x),\dd p_{\widehat x}\widehat v)$.
+"
+U008,sections/03-conjugate-points/30-fourier.tex,replace,24,1,25,1," \widehat\pi_*\widehat\mu
+"," \widehat\pi_\#\widehat\mu
+"
+U008,sections/03-conjugate-points/30-fourier.tex,replace,27,2,28,2," \Pi_*\widehat\mu=\mu,\qquad
+ \Pi_*\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+"," \Pi_\#\widehat\mu=\mu,\qquad
+ \Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+"
+U008,sections/03-conjugate-points/30-fourier.tex,replace,66,1,67,1,"$(\theta\mapsto\theta+\pi)_*\mu_x=\mu_x$ almost everywhere
+","$(\theta\mapsto\theta+\pi)_\#\mu_x=\mu_x$ almost everywhere
+"
+A007,figures/03-conjugate-points/30-fourier/10-cover.tex,replace,1,1,1,1,"% The four nodes carry probability measures. Each arrow is a pushforward.
+","% Each arrow is a map of spaces carrying the source probability to the target probability.
+"
+U009,sections/03-conjugate-points/40-support-proof.tex,replace,98,1,98,1,"The oriented case and $\Pi_*\widehat\mu=\mu$ now give
+","The oriented case and $\Pi_\#\widehat\mu=\mu$ now give
+"
+U010,sections/04-rigidity/00-opening.tex,replace,1,1,1,1,"If $\mu\in\Prob(S^gM)$ is flow invariant and $\pi_*\mu=\dd\Ar{g}/\Ar{g}$, must
+","If $\mu\in\Prob(S^gM)$ is flow invariant and $\pi_\#\mu=\dd\Ar{g}/\Ar{g}$, must
+"
+U010,sections/04-rigidity/00-opening.tex,replace,12,1,12,1,"in \eqref{eq:averages} has the additional symmetry $R_*\mu=\mu$.
+","in \eqref{eq:averages} has the additional symmetry $R_\#\mu=\mu$.
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,36,1,36,1,"$\xi\ne0$, we would like to integrate by parts in $\theta$, since
+","$0\ne\xi\in(\R^2)^*$, we would like to integrate by parts in $\theta$, since
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,38,1,38,1,"the test by $\geoflow{g}{t}$ gives the phase $k\theta-\xi\cdot x_t$,
+","the test by $\geoflow{g}{t}$ gives the phase $k\theta-\langle\xi,x_t\rangle$,
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,41,1,41,1,"to choose $t$ with $\xi\cdot\partial_\theta x_t<0$ to avoid
+","to choose $t$ with $\langle\xi,\partial_\theta x_t\rangle<0$ to avoid
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,45,2,45,3,"For $|\omega|=1$ the covector $\xi_\omega=(D_zx)^*\omega$
+is nonzero and annihilates $X(z)$. By
+","Since $\dd x_z$ maps onto $\R^2$ with kernel $\R X(z)$,
+each unit covector $\omega\in(\R^2)^*$ pulls back to a nonzero
+covector $\xi_\omega=(\dd x_z)^*\omega$ annihilating $X(z)$. By
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,49,1,50,1," \omega\cdot\partial_\theta x_t(\geoflow{g}{t} z)
+"," \langle\omega,\partial_\theta x_t(\geoflow{g}{t} z)\rangle
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,58,1,59,1,"the center satisfies $\omega\cdot\partial_\theta x_t\leq-c$
+","the center satisfies $\langle\omega,\partial_\theta x_t\rangle\leq-c$
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,75,1,76,1,"Transporting the test $B_L(r,x)e^{-ix\cdot\xi}$ by $\geoflow{g}{t}$
+","Transporting the test $B_L(r,x)e^{-i\langle\xi,x\rangle}$ by $\geoflow{g}{t}$
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,80,1,81,1,"          e^{i(k\theta-\xi\cdot x_t(y,\theta))}\,\dd\LiouvilleProb{g}(y,\theta).
+","          e^{i(k\theta-\langle\xi,x_t(y,\theta)\rangle)}\,\dd\LiouvilleProb{g}(y,\theta).
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,84,1,85,1,"       p=\frac{k\theta-\xi\cdot x_t}{\lambda},\qquad
+","       p=\frac{k\theta-\langle\xi,x_t\rangle}{\lambda},\qquad
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,insert,7,0,7,4,,"\begingroup
+\setlength{\abovedisplayskip}{3pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{3pt plus 2pt minus 1pt}
+\setlength{\belowdisplayshortskip}{3pt plus 2pt minus 1pt}
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,replace,15,1,19,1,"occurs at a time $\tau(z)$ near $T$ (Figure~\ref{fig:return}(a)).
+","occurs at a time $\tau(z)$ near $T$.
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,replace,27,6,31,4,"The return preserves area despite the variation in return time.
+Indeed, $X$ is the Reeb vector field of the canonical contact form
+$\alpha_z(\zeta)=g_x(v,\dd\pi_z\zeta)$, where $z=(x,v)$.
+Thus $\alpha(X)=1$ and $\Ker(\dd\alpha)=\R X$, so
+$\dd\alpha|_\Sigma$ is an area form. Since the flow preserves
+$\alpha$, the chain rule gives
+","To see why the return preserves area, fix $z=(x,v)\in S^gM$
+and let $v^\flat:=g_x(v,\cdot)\in T_x^*M$ be the metric dual of $v$.
+The canonical contact form $\alpha$ on $S^gM$ is defined by
+$\alpha_z=(\dd\pi_z)^*v^\flat$.
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,replace,34,2,36,1," \Phi^*(\alpha|_\Sigma)=\alpha|_\Sigma+\dd\tau,\qquad
+ \Phi^*(\dd\alpha|_\Sigma)=\dd\alpha|_\Sigma,
+"," \input{figures/04-rigidity/20-hyperbolic-orbits/20-contact}
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,replace,37,1,38,28,"where the second identity follows by exterior differentiation
+","In terms of the natural pairing,
+\[
+ \alpha_z(\zeta)=\langle v^\flat,\dd\pi_z\zeta\rangle
+                =g_x(v,\dd\pi_z\zeta),\qquad \zeta\in T_z(S^gM).
+\]
+The geodesic vector field $X$ is the Reeb field of $\alpha$.
+Thus $\alpha(X)=1$ and $\Ker(\dd\alpha)=\R X$.
+At each $z\in\Sigma$, the plane $T_z\Sigma$ complements this kernel,
+so $\omega_\Sigma:=(\dd\alpha)|_\Sigma$ is a nondegenerate two-form
+and hence an area form.
+
+For $z\in U$ and $\zeta\in T_z\Sigma$, put $t=\tau(z)$.
+The chain rule in $S^gM$ gives
+\[
+ D_z\Phi(\zeta)=D_z\geoflow{g}{t}(\zeta)
+                +\dd\tau_z(\zeta)\,X(\Phi(z)).
+\]
+For fixed $t$, the Reeb flow satisfies $(\geoflow{g}{t})^*\alpha=\alpha$.
+Applying $\alpha_{\Phi(z)}$ and using $\alpha(X)=1$, we obtain
+\[
+ \alpha_{\Phi(z)}(D_z\Phi(\zeta))=\alpha_z(\zeta)+\dd\tau_z(\zeta),
+ \qquad\text{or equivalently}\qquad
+ \Phi^*(\alpha|_\Sigma)=\alpha|_U+\dd\tau.
+\]
+Since pullback commutes with exterior differentiation and $\dd^2=0$,
+\[
+ \Phi^*\omega_\Sigma=\dd(\alpha|_U+\dd\tau)=\omega_\Sigma|_U
+\]
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,replace,39,2,67,1,"
+The \emph{multipliers} of $\Gamma$ are the eigenvalues of
+","At the fixed point $p$, the derivative preserves $(\omega_\Sigma)_p$. Thus
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,replace,42,1,69,2," A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma.
+"," A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma,\qquad
+ \Det D_p\Phi=1.
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,insert,44,0,72,1,,"The \emph{multipliers} of $\Gamma$ are the eigenvalues of $A$.
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,insert,50,0,79,14,,"Figure~\ref{fig:linear-return-models} compares the hyperbolic and elliptic cases.
+
+\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/20-hyperbolic-orbits/30-linear-return-models}
+\caption{One circuit around $\Gamma$ and the action of $A=D_p\Phi$
+on $T_p\Sigma$. Open and filled dots mark $v$ and $Av$, respectively.
+In (a) $A$ contracts along $E^s$ by $\lambda_s=1/2$ and expands along
+$E^u$ by $\lambda_u=2$. In (b) the multipliers are $e^{\pm i\beta}$
+with $\beta=\pi/\sqrt{2}$. The invariant torus shown in (b) belongs
+to the rigid rotation model.}
+\label{fig:linear-return-models}
+\end{figure}
+\endgroup
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,replace,61,1,104,2,"On the section we study convergence to $p$ under iteration.
+","On $\Sigma$ we study convergence to $p$ under iteration of $\Phi$
+(Figure~\ref{fig:return}(a)).
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,insert,116,0,160,1,,"\begin{samepage}
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,insert,129,0,174,1,,"\par\end{samepage}
+"
+A025,figures/04-rigidity/20-hyperbolic-orbits/20-contact.tex,insert,1,0,1,19,,"% Both maps are linear with z=(x,v) held fixed.
+% The lower row follows its specified velocity v through the two maps.
+\begingroup
+\begin{tikzpicture}[x=1bp,y=1bp,baseline=(current bounding box.center),
+  font=\normalsize,inner sep=1.5bp,
+  map/.style={-latex,line width=.58bp,shorten <=3bp,shorten >=3bp},
+  image/.style={|-latex,line width=.53bp}]
+  \node (T) at (0,0) {$T_xM$};
+  \node (C) at (83,0) {$T_x^*M$};
+  \node (S) at (181,0) {$T_z^*(S^gM)$};
+  \draw[map] (T.east)--node[above=1bp] {$\flat_g$} (C.west);
+  \draw[map] (C.east)--node[above=1bp] {$(\dd\pi_z)^*$} (S.west);
+  \node at (0,-19) {$v$};
+  \node at (83,-19) {$v^\flat$};
+  \node at (181,-19) {$\alpha_z$};
+  \draw[image] (17,-19)--(66,-19);
+  \draw[image] (100,-19)--(154,-19);
+\end{tikzpicture}%
+\endgroup
+"
+A026,figures/04-rigidity/20-hyperbolic-orbits/30-linear-return-models.tex,insert,1,0,1,150,,"% Two local suspension models and their linear returns A on T_p Sigma.
+% Requires tikz, arrows.meta. All lengths are in bp.
+\begingroup
+\definecolor{RpS}{HTML}{265A86}
+\definecolor{RpU}{HTML}{AA433B}
+\definecolor{RpT}{HTML}{176D66}
+\definecolor{RpMint}{HTML}{8BBEAE}
+\definecolor{RpCool}{HTML}{75B4E4}
+\definecolor{RpWarm}{HTML}{F18070}
+\begin{tikzpicture}[x=1bp,y=1bp,line cap=round,line join=round,
+  font=\footnotesize,inner sep=1bp,
+  head/.style={-{Stealth[length=3.9bp,width=3.2bp]}},
+  origin/.style={circle,inner sep=0pt,minimum size=3.3bp,fill=black,draw=white,line width=.35bp},
+  start/.style={circle,inner sep=0pt,minimum size=3.9bp,draw=RpT,fill=white,line width=.85bp},
+  finish/.style={circle,inner sep=0pt,minimum size=4.15bp,draw=white,fill=RpT,line width=.42bp},
+  sampleline/.style={RpT,line width=1.02bp,preaction={draw=white,opacity=.75,line width=1.85bp}},
+  ray/.style={black!68,dash pattern=on 2.1bp off 1.8bp,line width=.55bp},
+  main/.style={black,line width=1bp},
+  fine/.style={line width=.27bp},
+  panel/.style={anchor=base}]
+% The central circle has radius 40. Projection (X,Y,Z) -> (X,.52Y+.854Z).
+\def\baseangle{-42}
+\def\angleB{127.27922}
+\def\anglev{20.32314}
+\def\xy#1#2#3{({(40+(#2))*cos(#1)},{.52*(40+(#2))*sin(#1)+.854*(#3)})}
+\def\loopx#1#2{(40+12.95656*cos(#2))*cos(#1)}
+\def\loopy#1#2{.52*(40+12.95656*cos(#2))*sin(#1)+.854*12.95656*sin(#2)}
+\def\rpsx#1{12.15*pow(2,-(#1))}
+\def\rpsy#1{4.5*pow(2,#1)}
+\def\rpex#1{12.956*cos(\anglev+\angleB*(#1))}
+\def\rpey#1{12.956*sin(\anglev+\angleB*(#1))}
+\foreach \mode/\offset in {0/0,1/217}{
+ \begin{scope}[shift={(\offset,0)}]
+  \ifnum\mode=0
+    % W^s and W^u in the suspension of diag(1/2,2).
+    \shade[even odd rule,top color=RpCool!18,bottom color=RpCool!46]
+      (0,0) ellipse (56bp and 29.12bp) (0,0) ellipse (24bp and 12.48bp);
+    \foreach \r in {24,28,32,36,44,48,52,56}
+      \draw[RpS!50,fine] (0,0) ellipse [x radius=\r bp,y radius={.52*\r bp}];
+    \foreach \a in {0,15,...,345}
+      \draw[RpS!50,fine] \xy{\a}{-16}{0} -- \xy{\a}{16}{0};
+    \foreach \r in {24,56}
+      \draw[RpS,line width=.48bp] (0,0) ellipse [x radius=\r bp,y radius={.52*\r bp}];
+    \foreach \a in {0,180}{
+      \shade[top color=RpWarm!65,bottom color=RpWarm!80,opacity=.34]
+        plot[variable=\t,domain=\a:\a+180,samples=65] ({40*cos(\t)},{20.8*sin(\t)+13.664})
+        -- plot[variable=\t,domain=\a+180:\a,samples=65] ({40*cos(\t)},{20.8*sin(\t)-13.664}) -- cycle;
+      \foreach \h in {-16,16}
+       \draw[RpU,line width=.48bp,opacity=.87]
+        plot[variable=\t,domain=\a:\a+180,samples=65] ({40*cos(\t)},{20.8*sin(\t)+.854*\h});
+    }
+    \foreach \a in {0,15,...,345}
+      \draw[RpU!66,fine] \xy{\a}{0}{-16} -- \xy{\a}{0}{16};
+    \node[RpS] at (-43,38) {$W^s$};
+    \draw[RpS,line width=.36bp] (-43,33)--(-47,25)--(-46,14);
+    \node[RpU] at (31,40) {$W^u$};
+    \draw[RpU,line width=.36bp] (24,39)--(19,39)--(14,32.4);
+    \let\XX\rpsx \let\YY\rpsy
+  \else
+    % One invariant torus of the rigid rotation model.
+    \draw[RpMint!23,line width=26bp] (0,0) ellipse (40bp and 20.8bp);
+    \foreach \a in {0,15,...,345}
+     \draw[RpT!48,fine] plot[variable=\t,domain=0:360,samples=45]
+      ({\loopx{\a}{\t}},{\loopy{\a}{\t}});
+    \foreach \h in {0,45,...,315}
+      \draw[RpT!44,fine] plot[variable=\t,domain=0:360,samples=89]
+       ({\loopx{\t}{\h}},{\loopy{\t}{\h}});
+    \foreach \r in {-13,13}
+      \draw[RpT!80,line width=.52bp] plot[variable=\t,domain=0:360,samples=129]
+       ({40*cos(\t)+\r*.52*cos(\t)/sqrt(.2704*cos(\t)^2+sin(\t)^2)},
+        {20.8*sin(\t)+\r*sin(\t)/sqrt(.2704*cos(\t)^2+sin(\t)^2)});
+    \node[RpT] at (0,43) {Invariant torus};
+    \draw[RpT,line width=.36bp] (0,38)--(0,33.8);
+    \let\XX\rpex \let\YY\rpey
+  \fi
+  % Same section and core orbit in both views.
+  \filldraw[fill=RpMint!24,fill opacity=.81,draw=RpT,line width=.56bp]
+    \xy{\baseangle}{-18}{-18} -- \xy{\baseangle}{18}{-18}
+    -- \xy{\baseangle}{18}{18} -- \xy{\baseangle}{-18}{18} -- cycle;
+  \node[RpT,anchor=west] at (44,-28) {$\Sigma$};
+  \ifnum\mode=0
+    \draw[RpS,line width=.65bp] \xy{\baseangle}{-18}{0} -- \xy{\baseangle}{18}{0};
+    \draw[RpU,line width=.65bp] \xy{\baseangle}{0}{-18} -- \xy{\baseangle}{0}{18};
+  \else
+    \draw[RpT,line width=.55bp] plot[variable=\t,domain=0:360,samples=61]
+      ({\loopx{\baseangle}{\t}},{\loopy{\baseangle}{\t}});
+  \fi
+  \draw[main] (0,0) ellipse (40bp and 20.8bp);
+  \draw[main,head] (-4,-20.7)--(1,-20.8);
+  \draw[main,head] (4,20.7)--(-1,20.8);
+  \draw[black!70,line width=.35bp] (-5,0)--(-13,0)--(-19,-18.3);
+  \node at (-1,0) {$\Gamma$};
+  \draw[sampleline] plot[variable=\t,domain=0:1,samples=141]
+    ({(40+\XX{\t})*cos(\baseangle+360*\t)},{.52*(40+\XX{\t})*sin(\baseangle+360*\t)+.854*(\YY{\t})});
+  \draw[RpT,line width=.92bp,head]
+    \xy{\baseangle+360*.395}{\XX{.395}}{\YY{.395}} --
+    \xy{\baseangle+360*.415}{\XX{.415}}{\YY{.415}};
+  \node[origin] at \xy{\baseangle}{0}{0} {};
+  \node[fill=white,fill opacity=.83,text opacity=1,inner sep=.6bp] at (27,-22.5) {$p$};
+  \node[start] at \xy{\baseangle}{\XX{0}}{\YY{0}} {};
+  \node[finish] at \xy{\baseangle}{\XX{1}}{\YY{1}} {};
+  % Tangent space. Use identical marked vectors v = (27,10).
+  \begin{scope}[shift={(105,0)}]
+    \coordinate (vv) at (27,10);
+    \ifnum\mode=0
+      \coordinate (av) at (13.5,20);
+      \draw[RpS,line width=.93bp] (-35,0)--(35,0);
+      \draw[RpU,line width=.93bp] (0,-35)--(0,35);
+      \foreach \i in {-1,1}{
+        \draw[RpS,line width=.94bp,head] ({\i*27},0)--({\i*17},0);
+        \draw[RpU,line width=.94bp,head] (0,{\i*16})--(0,{\i*26});
+        \foreach \j in {-1,1}
+          \draw[black!28,fine] plot[variable=\t,domain=8:33,samples=24] ({\i*\t},{\j*270/\t});
+      }
+      \node[RpS,below] at (32,-1) {$E^s$};
+      \node[RpU,left] at (-1,32) {$E^u$};
+      \draw[RpT,line width=.86bp,head] plot[variable=\t,domain=27:16.5,samples=19] (\t,{270/\t});
+      \draw[RpT,line width=.86bp] plot[variable=\t,domain=16.5:13.5,samples=9] (\t,{270/\t});
+    \else
+      \coordinate (av) at ({\anglev+\angleB}:28.79236);
+      \draw[black!28,fine] (-35,0)--(35,0) (0,-35)--(0,35);
+      \draw[RpT!50,fine] (0,0) circle (17bp) (0,0) circle (38bp);
+      \draw[RpT,line width=.65bp] (0,0) circle (28.79236bp);
+      \draw[RpT,line width=1bp,head] (vv) arc[start angle=\anglev,end angle=100,radius=28.79236bp];
+      \draw[RpT,line width=1bp] (100:28.79236) arc[start angle=100,end angle={\anglev+\angleB},radius=28.79236bp];
+      \draw[RpT,line width=.56bp] (\anglev:9) arc[start angle=\anglev,end angle={\anglev+\angleB},radius=9bp];
+      \node[fill=white,inner sep=.6bp] at (78:15) {$\beta$};
+    \fi
+    \draw[ray] (0,0)--(vv);
+    \draw[RpT,line width=.72bp] (0,0)--(av);
+    \node[origin] at (0,0) {};
+    \node[below left=1bp] at (0,0) {$0$};
+    \node[start] at (vv) {};
+    \node[right=2bp,fill=white,inner sep=.8bp] at (vv) {$v$};
+    \node[finish] at (av) {};
+    \ifnum\mode=0
+      \node[above right=1bp] at (av) {$Av$};
+    \else
+      \node[above left=1bp,fill=white,inner sep=.8bp] at (av) {$Av$};
+    \fi
+  \end{scope}
+  \ifnum\mode=0
+    \node[panel] at (42,-53) {(a) Hyperbolic \quad $A(x,y)=(x/2,2y)$};
+  \else
+    \node[panel] at (42,-53) {(b) Elliptic \quad $A(z)=e^{i\beta}z$};
+  \fi
+ \end{scope}
+}
+\end{tikzpicture}
+\endgroup
+"
+U014,sections/04-rigidity/40-finding-orbit.tex,insert,30,0,30,18,,"
+Figure~\ref{fig:ks-transversality} illustrates the second
+condition on a transverse disk, both for distinct periodic
+orbits and for a single periodic orbit.
+
+\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/40-finding-orbit/05-ks-transversality}
+\caption{The transversality condition for hyperbolic periodic orbits.
+Each disk shows local traces of an unstable manifold (red) and a
+stable manifold (blue) away from the periodic orbits.
+The intersections in (b) and (c) are heteroclinic, those in (e)
+and (f) homoclinic. The Kupka--Smale condition excludes the
+tangencies in (c) and (f). In (a) and (d) the displayed arcs
+are disjoint. Panel (e) shows the transverse homoclinic
+intersection required in Proposition~\ref{prop:analytic}.}
+\label{fig:ks-transversality}
+\end{figure}
+"
+U014,sections/04-rigidity/40-finding-orbit.tex,replace,72,3,90,4,"We can therefore choose area coordinates $z=x+iy$ centered at the
+fixed point in which $D_0\Phi$ is rotation through an angle $\beta$,
+with eigenvalues $\lambda_{1,2}=e^{\pm i\beta}$, and $\Phi$ has
+","We can therefore choose coordinates $z=x+iy$ centered at the
+fixed point in which $\omega_\Sigma=\dd x\wedge\dd y$, $D_0\Phi$ is
+rotation through an angle $\beta$ with eigenvalues
+$\lambda_{1,2}=e^{\pm i\beta}$, and $\Phi$ has
+"
+U014,sections/04-rigidity/40-finding-orbit.tex,replace,78,1,97,1," E(z)=O(|z|^4),\qquad DE(z)=O(|z|^3).
+"," E(z)=O(|z|^4),\qquad \dd E_z=O(|z|^3).
+"
+U014,sections/04-rigidity/40-finding-orbit.tex,replace,143,1,162,1,"$\sqrt q\,E(w/\sqrt q)$ and its derivative is $DE(w/\sqrt q)$.
+","$\sqrt q\,E(w/\sqrt q)$ and its differential is $\dd E_{w/\sqrt q}$.
+"
+U014,sections/04-rigidity/40-finding-orbit.tex,replace,199,1,218,1,"is closed by area preservation and hence exact. For large $q$
+","is closed by area preservation and hence exact. \begin{samepage}For large $q$
+"
+U014,sections/04-rigidity/40-finding-orbit.tex,replace,206,1,225,1,"is exact on the annulus. Along the graph the angle advances by
+","is exact on the annulus.\end{samepage} Along the graph the angle advances by
+"
+A027,figures/04-rigidity/40-finding-orbit/05-ks-transversality.tex,insert,1,0,1,115,,"% Compact diagram for the second Kupka--Smale condition.
+% Requires tikz and arrows.meta. Coordinates in bp throughout.
+\begingroup
+\definecolor{Kstable}{HTML}{265A86}
+\definecolor{Kunstable}{HTML}{AA433B}
+\definecolor{Ksec}{HTML}{316D65}
+\definecolor{Kmint}{HTML}{8BBEAE}
+\definecolor{Kcool}{HTML}{75B4E4}
+\definecolor{Kwarm}{HTML}{F18070}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,
+  line cap=round,line join=round,inner sep=1bp,
+  ks/.style={Kstable,line width=1.1bp},
+  ku/.style={Kunstable,line width=1.1bp},
+  kh/.style={-{Stealth[length=3.6bp,width=2.9bp]}},
+  km/.style={circle,fill=black,draw=white,minimum size=3.95bp,inner sep=0pt,line width=.45bp},
+  ktitle/.style={anchor=base},
+  kcore/.style={black,line width=1.01bp},
+  kplane/.style={top color=Kmint!8,bottom color=Kmint!31,draw=Ksec!75,line width=.52bp}]
+% Horizontal stable annulus, with contraction in the radial direction.
+\newcommand{\ksStableRing}{%
+  \shade[even odd rule,top color=Kcool!15,bottom color=Kcool!55]
+    (0,0) ellipse (33bp and 15.18bp) (0,0) ellipse (9bp and 4.14bp);
+  \foreach \r in {9,13,17,25,29,33}
+    \draw[Kstable!55,line width=.28bp] (0,0) ellipse [x radius=\r bp,y radius={.46*\r bp}];
+  \foreach \a in {0,15,...,345}
+    \draw[Kstable!55,line width=.28bp]
+      ({9*cos(\a)},{4.14*sin(\a)})--({33*cos(\a)},{15.18*sin(\a)});
+  \foreach \r in {9,33}
+    \draw[Kstable,line width=.49bp] (0,0) ellipse [x radius=\r bp,y radius={.46*\r bp}];
+  \foreach \d in {-1,1}
+    \draw[Kstable,line width=.73bp,kh] ({32*\d},0)--({22.8*\d},0);}
+% Curved unstable collar. Parameter curves on the back are attenuated.
+\newcommand{\ksCollar}{%
+  \foreach \b in {0,180}{
+    \shade[top color=Kwarm!60,bottom color=Kwarm!82,opacity=.37]
+      plot[variable=\t,domain=\b:\b+180,samples=49] ({22.6*cos(\t)},{10.396*sin(\t)+11.5})
+      ..controls ({20.47*cos(\b+180)},3.833) and ({20.47*cos(\b+180)},-3.833)..
+      ({22.6*cos(\b+180)},-11.5)
+      -- plot[variable=\t,domain=\b+180:\b,samples=49] ({22.6*cos(\t)},{10.396*sin(\t)-11.5})
+      ..controls ({20.47*cos(\b)},-3.833) and ({20.47*cos(\b)},3.833)..
+      ({22.6*cos(\b)},11.5) --cycle;
+  }
+  \foreach \a in {0,20,...,340}{
+    \ifnum\a<180 \def\kop{.34}\else \def\kop{.61}\fi
+    \draw[Kunstable,opacity=\kop,line width=.29bp]
+     plot[variable=\t,domain=-1:1,samples=13]
+        ({(21+1.6*\t*\t)*cos(\a)},{.46*(21+1.6*\t*\t)*sin(\a)+11.5*\t});
+  }
+  \foreach \j in {-1,1}{
+    \draw[Kunstable,line width=.51bp] (0,{11.5*\j}) ellipse (22.6bp and 10.396bp);
+    \draw[Kunstable!52,line width=.28bp] (0,{5.75*\j}) ellipse (21.4bp and 9.844bp);
+    \draw[Kunstable,line width=.78bp,kh] (11,{-8.23+1.6*\j})--(11.6,{-8.9+10.4*\j});
+  }}
+\newcommand{\ksCore}{%
+  \draw[kcore] (0,0) ellipse (21bp and 9.66bp);
+  \draw[kcore,kh] (2,9.62)--(-2,9.62);
+  \draw[kcore,kh] (-2,-9.62)--(2,-9.62);}
+% A small transverse disk off the periodic orbits, with two local traces.
+\newcommand{\ksDisk}[1]{%
+  \shadedraw[kplane] (0,0) ellipse (39bp and 24bp);
+  \begin{scope}
+   \clip (0,0) ellipse (39bp and 24bp);
+   \ifcase#1
+    \draw[ks] (-42,-20) ..controls (-17,-1) and (17,-1).. (42,-20);
+    \draw[ku] (-42,20) ..controls (-17,1) and (17,1).. (42,20);
+   \or
+    \draw[ks] (-42,-13) ..controls (-17,-11) and (17,11).. (42,13);
+    \draw[ku] (-42,23) ..controls (-13,21) and (13,-21).. (42,-23);
+   \or
+    \draw[black!65,line width=.55bp,dash pattern=on 2.7bp off 2bp] (-36,0)--(36,0);
+    \draw[ks] (-42,-25.2) ..controls (-14,8.4) and (14,8.4)..(42,-25.2);
+    \draw[ku] (-42,25.2) ..controls (-14,-8.4) and (14,-8.4)..(42,25.2);
+   \fi
+  \end{scope}
+  \ifnum#1>0
+    \node[km] at (0,0) {};
+    \node[above=1.9bp] at (0,0) {$q$};
+  \fi}
+% Row headings describe the two choices of orbits, independently of the disks.
+\begin{scope}[shift={(29,88)}]
+  \ksCollar\ksCore
+  \node[fill=white,fill opacity=.87,text opacity=1,inner sep=.45bp] at (0,0) {$\Gamma_2$};
+  \node[ktitle,Kunstable] at (0,29) {$W^u(\Gamma_2)$};
+\end{scope}
+\begin{scope}[shift={(94,88)}]
+  \ksStableRing\ksCore
+  \node[fill=white,inner sep=.35bp] at (0,0) {$\Gamma_1$};
+  \node[ktitle,Kstable] at (0,29) {$W^s(\Gamma_1)$};
+\end{scope}
+\node[ktitle] at (62,51) {Distinct orbits};
+\begin{scope}[shift={(62,0)}]
+  \ksStableRing\ksCollar\ksCore
+  \node[fill=white,fill opacity=.87,text opacity=1,inner sep=.4bp] at (0,0) {$\Gamma$};
+  \draw[Kunstable,line width=.4bp] (-31,23)--(-25,23)--(-16,18.8);
+  \draw[Kstable,line width=.4bp] (31,23)--(28,23)--(25.5,9.4);
+  \node[Kunstable] at (-46,23) {$W^u(\Gamma)$};
+  \node[Kstable] at (46,23) {$W^s(\Gamma)$};
+\end{scope}
+\node[ktitle] at (62,-37) {Same orbit};
+\foreach \xx/\kk in {181/0,279/1,377/2}{
+  \foreach \yy in {88,0}{
+    \begin{scope}[shift={(\xx,\yy)}]\ksDisk{\kk}\end{scope}
+  }
+}
+\node[ktitle] at (181,123) {Disjoint traces};
+\node[ktitle] at (279,123) {Transverse crossing};
+\node[ktitle] at (377,123) {Tangency};
+\node[ktitle] at (181,51) {(a)};
+\node[ktitle] at (279,51) {(b)};
+\node[ktitle] at (377,51) {(c)};
+\node[ktitle] at (181,-37) {(d)};
+\node[ktitle] at (279,-37) {(e)};
+\node[ktitle] at (377,-37) {(f)};
+\end{tikzpicture}%
+\endgroup
+"
+U015,sections/04-rigidity/50-density.tex,replace,57,1,57,1," D_{\widehat z}\Pi\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+"," \dd\Pi_{\widehat z}\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+"
+U015,sections/04-rigidity/50-density.tex,replace,61,1,61,2,"Thus transversality lifts because $D\Pi$ is an isomorphism.
+","Transversality lifts since $\dd\Pi_{\widehat z}$ is an isomorphism
+at every $\widehat z$.
+"
+U015,sections/04-rigidity/50-density.tex,replace,146,1,147,1,"$M$ and identify tangent spaces with their images under $\dd\iota$.
+","$M$ and identify each $T_xM$ with its image under $\dd\iota_x$.
+"
+U015,sections/04-rigidity/50-density.tex,replace,150,2,151,2,"expansion of a tangent vector gives
+$v=\sum_j\dd\iota_j(v)P_xe_j$. Hence
+","expansion of $v\in T_xM$ gives
+$v=\sum_j(\dd\iota_j)_x(v)P_xe_j$. Hence
+"
+U017,sections/05-currents/10-currents.tex,replace,95,4,95,11,"For density on $M$, let $\widehat c$ be a closed
+curve upstairs and $c$ its parametrized projection. We claim that
+$Jc=\widehat c+\tau_*\widehat c$, where $\tau$ is the covering
+involution. Indeed, the stabilizer of a hyperbolic axis is discrete
+","
+Write $\tau_*$ for the action of the covering involution $\tau$ on
+currents upstairs. On the representing Radon measures this action
+is $F_\#$, where $F$ is the map on unordered endpoint pairs induced
+by a lift of $\tau$ to $\widetilde M$. Deck invariance makes the
+choice of lift immaterial.
+
+For density on $M$, let $\widehat c$ be a closed curve upstairs
+and $c$ its parametrized projection. We claim that
+$Jc=\widehat c+\tau_*\widehat c$.
+Indeed, the stabilizer of a hyperbolic axis is discrete
+"
+U018,sections/05-currents/20-liouville-current.tex,replace,76,10,76,10,"We now construct the \emph{Liouville current} $C_g$.
+We use $\Liouville{g}/(2\pi)$, of mass $\Ar{g}$, so that
+projection gives the area element. Lift this measure locally
+to $S^g\widetilde M$. The lifted
+flow acts freely and properly by minimization. In flow boxes,
+translation invariance factors the lifted measure into arclength
+and a transverse measure on oriented lines. The transverse measures
+agree under changes of section. We add the two orientations and
+push the resulting measure forward by the endpoint map. The
+construction is equivariant. To see local finiteness, take a compact
+","To construct the \emph{Liouville current} $C_g$, we use
+$\Liouville{g}/(2\pi)$ on $S^gM$. It has mass $\Ar{g}$ and satisfies
+$\pi_\#(\Liouville{g}/(2\pi))=\dd\Ar{g}$.
+Lift this measure locally to $S^g\widetilde M$, where the flow
+acts freely and properly by minimization. In flow boxes, translation
+invariance factors the lift into arclength and a transverse measure
+on oriented lines. The transverse measures agree under changes of section.
+We sum over the two orientations and push forward by the endpoint map.
+
+The construction is equivariant. To see local finiteness, take a compact
+"
+U019,sections/05-currents/30-angular-rigidity.tex,replace,8,1,8,1,"    \pi_*\nu=\dd\Ar{g},
+","    \pi_\#\nu=\dd\Ar{g},
+"
+U019,sections/05-currents/30-angular-rigidity.tex,replace,82,1,82,1,"We now use the hypothesis $\pi_*\nu=\dd\Ar{g}$ to write
+","We now use the hypothesis $\pi_\#\nu=\dd\Ar{g}$ to write
+"
+U019,sections/05-currents/30-angular-rigidity.tex,replace,91,5,91,9,"and transport the second vector back to $w\in S_x^gM$ along
+the short radial segment.
+For almost every $x$, the image of $s^{-2}\dd\nu(y,\cdot)$ over
+this ball under the map to $(\zeta,w)$ converges weakly on
+$\overline B_2(0)\times S_x^gM$ to $\dd\zeta\,\dd\mu_x(w)$.
+","and let $w\in S_x^gM$ be the parallel translate of $u\in S_y^gM$
+back to $x$ along the short radial segment.
+For almost every $x$, as $s\downarrow0$,
+\[
+ \bigl((y,u)\mapsto(\zeta,w)\bigr)_\#
+ \bigl(s^{-2}\nu|_{\pi^{-1}(\overline B_g(x,2s))}\bigr)
+ \rightharpoonup \dd\zeta\,\dd\mu_x(w)
+ \quad\text{on }\overline B_2(0)\times S_x^gM.
+\]
+"
+U019,sections/05-currents/30-angular-rigidity.tex,replace,163,3,167,4,"modes. These vanish by reversal invariance, which passes from
+$\nu_n$ to $\nu$ and hence to almost every $\mu_x$. By Fourier
+uniqueness, $\dd\mu_x=\dd\theta/(2\pi)$ almost everywhere.
+","modes. Since $R_\#\nu_n=\nu_n$, we have $R_\#\nu=\nu$.
+Thus almost every $\mu_x$ is reversal invariant and its odd modes
+vanish. Fourier uniqueness gives $\dd\mu_x=\dd\theta/(2\pi)$
+almost everywhere.
+"
+U021,sections/06-selection/10-minimizers.tex,replace,64,3,64,4,"At a maximum, the first variation of distance shows that the
+terminal velocity of the unique joining segment is the image of
+its initial velocity under $\dd\delta$. The segment thus projects
+","Choose a lift $x$ of a maximum point. By the first variation of
+distance, the terminal velocity of the unique geodesic segment
+from $x$ to $\delta x$ is the image of its initial velocity under
+$\dd\delta_x$. The segment thus projects
+"
+U021,sections/06-selection/10-minimizers.tex,replace,97,1,98,1," =\int_M f_i\,\dd(\pi_*\orbmeas{\gamma_c(g_t)})
+"," =\int_M f_i\,\dd(\pi_\#\orbmeas{\gamma_c(g_t)})
+"
+U022,sections/06-selection/20-selection.tex,replace,10,1,10,1," (\rho_{h_j}^{-1})_*
+"," (\rho_{h_j}^{-1})_\#
+"
+U022,sections/06-selection/20-selection.tex,replace,12,1,12,1," \rightharpoonup(\rho_g^{-1})_*\LiouvilleProb{g}.
+"," \rightharpoonup(\rho_g^{-1})_\#\LiouvilleProb{g}.
+"
+U022,sections/06-selection/20-selection.tex,replace,95,1,95,1," \pi_*\nu_m\rightharpoonup\dd\Ar{g},\qquad
+"," \pi_\#\nu_m\rightharpoonup\dd\Ar{g},\qquad
+"
+U023,sections/06-selection/30-closing.tex,replace,41,3,41,3,"(a) $F_j$ sends $x$ to $x_j$ and $D_xF_j$ sends $v$ to $v_j$.
+(b) The isometry $F_j$ transfers the period $T_j$ of $z_j$
+to $z$ for the pullback metric.}
+","(a) $F_j$ sends $x$ to $x_j$ and $(\dd F_j)_x$ sends $v$ to $v_j$.
+(b) The tangent map $TF_j$ sends $z$ to $z_j$ and intertwines
+the two time-$T_j$ maps.}
+"
+U023,sections/06-selection/30-closing.tex,replace,57,1,57,1,"$D_xF_j(v)=v+\beta(v)(v_j-v)=v_j$ (Figure~\ref{fig:closing}(a)).
+","$(\dd F_j)_x(v)=v+\beta(v)(v_j-v)=v_j$ (Figure~\ref{fig:closing}(a)).
+"
+U023,sections/06-selection/30-closing.tex,replace,62,4,62,4,"$F_j:(M,g_j)\to(M,h_j)$ is an isometry. Thus $z$ is a $g_j$-unit
+vector and $TF_j$ conjugates the flows with the same time
+parameter (Figure~\ref{fig:closing}(b)). Since $TF_j(z)=z_j$,
+we have $\geoflow{g_j}{T_j}z=z$.
+","$F_j\colon(M,g_j)\to(M,h_j)$ is an isometry, so $z\in S^{g_j}M$.
+The tangent map $TF_j(y,w)=(F_j(y),(\dd F_j)_y(w))$ conjugates
+the flows without changing time (Figure~\ref{fig:closing}(b)).
+Since $TF_j(z)=z_j$, we have $\geoflow{g_j}{T_j}z=z$.
+"
+A022,figures/06-selection/30-closing/10-closing.tex,replace,48,1,48,1," node[pos=.6,right=5bp,halo] {$D_xF_j$};
+"," node[pos=.6,right=5bp,halo] {$(\dd F_j)_x$};
+"
+U025,sections/07-consequences/20-quotient.tex,replace,2,6,2,4,"Suppose $\chi(M)<0$ and $g$ has no focal points. Then
+$\LiouvilleProb{g}$ is a weak limit of normalized arclength
+measures on individual oriented periodic orbits of this same
+metric, even before symmetrization. We shall approximate
+the projected measure by periodic orbit probabilities on a
+quotient and lift these orbits to $S^gM$.
+","Suppose $M$ has negative Euler characteristic and $g$ has no focal
+points. Then $\LiouvilleProb{g}$ is a weak limit of normalized arclength
+measures on individual oriented periodic orbits of $g$, even before
+symmetrization. We first pass to a quotient flow.
+"
+U025,sections/07-consequences/20-quotient.tex,replace,9,4,7,6,"Assume first that $M$ is oriented, so its genus is greater than one.
+Let $\chi:S^gM\to Y$ be the time-preserving quotient of Gelfert and
+Ruggiero \cite[Theorem~A and Definition~4.1]{GR}. Write $\psi_t$ for the
+flow on the compact metric space $Y$ (Figure~\ref{fig:quotient}).
+","Assume first that $M$ is oriented, hence of genus at least two.
+Let $\chi\colon S^gM\to Y$ be the time-preserving quotient of
+Gelfert and Ruggiero \cite[Theorem~A and Definition~4.1]{GR},
+with flow $\psi_t$ on the compact metric space $Y$.
+Since $\chi\circ\geoflow{g}{t}=\psi_t\circ\chi$ (Figure~\ref{fig:quotient}),
+$\lambda:=\chi_\#\LiouvilleProb{g}$ satisfies $(\psi_t)_\#\lambda=\lambda$.
+"
+U025,sections/07-consequences/20-quotient.tex,replace,14,2,14,1,"lift and that the probability $\lambda=\chi_*\LiouvilleProb{g}$
+has a unique lift.
+","lift and that $\lambda$ has a unique probability lift.
+"
+U025,sections/07-consequences/20-quotient.tex,replace,119,3,118,4,"project to the prescribed ones. By continuity of $\chi$ every
+weak limit of the lifts projects to $\lambda$, so uniqueness and
+compactness give convergence to $\LiouvilleProb{g}$.
+","project to the prescribed ones. For any weak limit $\nu$ of the
+lifts, continuity of $\chi$ gives $\chi_\#\nu=\lambda$. Uniqueness
+and compactness thus give convergence to $\LiouvilleProb{g}$.
+
+"
+U025,sections/07-consequences/20-quotient.tex,replace,123,4,123,4,"cover. Projection preserves time along the orbits and sends the
+normalized Liouville measure upstairs to $\LiouvilleProb{g}$ by
+Lemma~\ref{lem:orientation-lift}. In either case symmetrization
+preserves the limit.
+","cover of Lemma~\ref{lem:orientation-lift}. The projection $\Pi$ preserves
+time along the orbits and satisfies
+$\Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}$.
+In either case symmetrization preserves the limit.
+"

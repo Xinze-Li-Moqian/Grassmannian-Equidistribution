@@ -1,0 +1,522 @@
+{
+  "Grassmannian.theorem13": {
+    "Grassmannian.theorem13": {
+      "intersection": 2734,
+      "left": 0,
+      "right": 0
+    },
+    "Grassmannian.theorem13_alternative": {
+      "intersection": 1264,
+      "left": 1470,
+      "right": 752
+    },
+    "Grassmannian.theorem13_via_liStaffa": {
+      "intersection": 1337,
+      "left": 1397,
+      "right": 246
+    },
+    "Grassmannian.NoWidth.genericLocalIntegralRigidity": {
+      "intersection": 993,
+      "left": 1741,
+      "right": 614
+    },
+    "Grassmannian.theorem13_of_liStaffa": {
+      "intersection": 1336,
+      "left": 1398,
+      "right": 245
+    },
+    "Grassmannian.theorem13_via_genericJets": {
+      "intersection": 1289,
+      "left": 1445,
+      "right": 210
+    },
+    "Grassmannian.theorem13_of_surface_widths": {
+      "intersection": 1338,
+      "left": 1396,
+      "right": 380
+    },
+    "Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums": {
+      "intersection": 1214,
+      "left": 1520,
+      "right": 211
+    },
+    "Grassmannian.theorem13_via_distributions": {
+      "intersection": 1264,
+      "left": 1470,
+      "right": 758
+    },
+    "Grassmannian.Surfaces.Alternative.lowModeSingularSupport": {
+      "intersection": 851,
+      "left": 1883,
+      "right": 118
+    }
+  },
+  "Grassmannian.theorem13_alternative": {
+    "Grassmannian.theorem13": {
+      "intersection": 1264,
+      "left": 752,
+      "right": 1470
+    },
+    "Grassmannian.theorem13_alternative": {
+      "intersection": 2016,
+      "left": 0,
+      "right": 0
+    },
+    "Grassmannian.theorem13_via_liStaffa": {
+      "intersection": 1443,
+      "left": 573,
+      "right": 140
+    },
+    "Grassmannian.NoWidth.genericLocalIntegralRigidity": {
+      "intersection": 1597,
+      "left": 419,
+      "right": 10
+    },
+    "Grassmannian.theorem13_of_liStaffa": {
+      "intersection": 1443,
+      "left": 573,
+      "right": 138
+    },
+    "Grassmannian.theorem13_via_genericJets": {
+      "intersection": 1295,
+      "left": 721,
+      "right": 204
+    },
+    "Grassmannian.theorem13_of_surface_widths": {
+      "intersection": 1448,
+      "left": 568,
+      "right": 270
+    },
+    "Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums": {
+      "intersection": 1263,
+      "left": 753,
+      "right": 162
+    },
+    "Grassmannian.theorem13_via_distributions": {
+      "intersection": 1989,
+      "left": 27,
+      "right": 33
+    },
+    "Grassmannian.Surfaces.Alternative.lowModeSingularSupport": {
+      "intersection": 938,
+      "left": 1078,
+      "right": 31
+    }
+  },
+  "Grassmannian.theorem13_via_liStaffa": {
+    "Grassmannian.theorem13": {
+      "intersection": 1337,
+      "left": 246,
+      "right": 1397
+    },
+    "Grassmannian.theorem13_alternative": {
+      "intersection": 1443,
+      "left": 140,
+      "right": 573
+    },
+    "Grassmannian.theorem13_via_liStaffa": {
+      "intersection": 1583,
+      "left": 0,
+      "right": 0
+    },
+    "Grassmannian.NoWidth.genericLocalIntegralRigidity": {
+      "intersection": 1029,
+      "left": 554,
+      "right": 578
+    },
+    "Grassmannian.theorem13_of_liStaffa": {
+      "intersection": 1581,
+      "left": 2,
+      "right": 0
+    },
+    "Grassmannian.theorem13_via_genericJets": {
+      "intersection": 1411,
+      "left": 172,
+      "right": 88
+    },
+    "Grassmannian.theorem13_of_surface_widths": {
+      "intersection": 1569,
+      "left": 14,
+      "right": 149
+    },
+    "Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums": {
+      "intersection": 1389,
+      "left": 194,
+      "right": 36
+    },
+    "Grassmannian.theorem13_via_distributions": {
+      "intersection": 1421,
+      "left": 162,
+      "right": 601
+    },
+    "Grassmannian.Surfaces.Alternative.lowModeSingularSupport": {
+      "intersection": 938,
+      "left": 645,
+      "right": 31
+    }
+  },
+  "Grassmannian.NoWidth.genericLocalIntegralRigidity": {
+    "Grassmannian.theorem13": {
+      "intersection": 993,
+      "left": 614,
+      "right": 1741
+    },
+    "Grassmannian.theorem13_alternative": {
+      "intersection": 1597,
+      "left": 10,
+      "right": 419
+    },
+    "Grassmannian.theorem13_via_liStaffa": {
+      "intersection": 1029,
+      "left": 578,
+      "right": 554
+    },
+    "Grassmannian.NoWidth.genericLocalIntegralRigidity": {
+      "intersection": 1607,
+      "left": 0,
+      "right": 0
+    },
+    "Grassmannian.theorem13_of_liStaffa": {
+      "intersection": 1029,
+      "left": 578,
+      "right": 552
+    },
+    "Grassmannian.theorem13_via_genericJets": {
+      "intersection": 881,
+      "left": 726,
+      "right": 618
+    },
+    "Grassmannian.theorem13_of_surface_widths": {
+      "intersection": 1034,
+      "left": 573,
+      "right": 684
+    },
+    "Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums": {
+      "intersection": 849,
+      "left": 758,
+      "right": 576
+    },
+    "Grassmannian.theorem13_via_distributions": {
+      "intersection": 1604,
+      "left": 3,
+      "right": 418
+    },
+    "Grassmannian.Surfaces.Alternative.lowModeSingularSupport": {
+      "intersection": 692,
+      "left": 915,
+      "right": 277
+    }
+  },
+  "Grassmannian.theorem13_of_liStaffa": {
+    "Grassmannian.theorem13": {
+      "intersection": 1336,
+      "left": 245,
+      "right": 1398
+    },
+    "Grassmannian.theorem13_alternative": {
+      "intersection": 1443,
+      "left": 138,
+      "right": 573
+    },
+    "Grassmannian.theorem13_via_liStaffa": {
+      "intersection": 1581,
+      "left": 0,
+      "right": 2
+    },
+    "Grassmannian.NoWidth.genericLocalIntegralRigidity": {
+      "intersection": 1029,
+      "left": 552,
+      "right": 578
+    },
+    "Grassmannian.theorem13_of_liStaffa": {
+      "intersection": 1581,
+      "left": 0,
+      "right": 0
+    },
+    "Grassmannian.theorem13_via_genericJets": {
+      "intersection": 1410,
+      "left": 171,
+      "right": 89
+    },
+    "Grassmannian.theorem13_of_surface_widths": {
+      "intersection": 1569,
+      "left": 12,
+      "right": 149
+    },
+    "Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums": {
+      "intersection": 1389,
+      "left": 192,
+      "right": 36
+    },
+    "Grassmannian.theorem13_via_distributions": {
+      "intersection": 1421,
+      "left": 160,
+      "right": 601
+    },
+    "Grassmannian.Surfaces.Alternative.lowModeSingularSupport": {
+      "intersection": 938,
+      "left": 643,
+      "right": 31
+    }
+  },
+  "Grassmannian.theorem13_via_genericJets": {
+    "Grassmannian.theorem13": {
+      "intersection": 1289,
+      "left": 210,
+      "right": 1445
+    },
+    "Grassmannian.theorem13_alternative": {
+      "intersection": 1295,
+      "left": 204,
+      "right": 721
+    },
+    "Grassmannian.theorem13_via_liStaffa": {
+      "intersection": 1411,
+      "left": 88,
+      "right": 172
+    },
+    "Grassmannian.NoWidth.genericLocalIntegralRigidity": {
+      "intersection": 881,
+      "left": 618,
+      "right": 726
+    },
+    "Grassmannian.theorem13_of_liStaffa": {
+      "intersection": 1410,
+      "left": 89,
+      "right": 171
+    },
+    "Grassmannian.theorem13_via_genericJets": {
+      "intersection": 1499,
+      "left": 0,
+      "right": 0
+    },
+    "Grassmannian.theorem13_of_surface_widths": {
+      "intersection": 1400,
+      "left": 99,
+      "right": 318
+    },
+    "Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums": {
+      "intersection": 1386,
+      "left": 113,
+      "right": 39
+    },
+    "Grassmannian.theorem13_via_distributions": {
+      "intersection": 1273,
+      "left": 226,
+      "right": 749
+    },
+    "Grassmannian.Surfaces.Alternative.lowModeSingularSupport": {
+      "intersection": 938,
+      "left": 561,
+      "right": 31
+    }
+  },
+  "Grassmannian.theorem13_of_surface_widths": {
+    "Grassmannian.theorem13": {
+      "intersection": 1338,
+      "left": 380,
+      "right": 1396
+    },
+    "Grassmannian.theorem13_alternative": {
+      "intersection": 1448,
+      "left": 270,
+      "right": 568
+    },
+    "Grassmannian.theorem13_via_liStaffa": {
+      "intersection": 1569,
+      "left": 149,
+      "right": 14
+    },
+    "Grassmannian.NoWidth.genericLocalIntegralRigidity": {
+      "intersection": 1034,
+      "left": 684,
+      "right": 573
+    },
+    "Grassmannian.theorem13_of_liStaffa": {
+      "intersection": 1569,
+      "left": 149,
+      "right": 12
+    },
+    "Grassmannian.theorem13_via_genericJets": {
+      "intersection": 1400,
+      "left": 318,
+      "right": 99
+    },
+    "Grassmannian.theorem13_of_surface_widths": {
+      "intersection": 1718,
+      "left": 0,
+      "right": 0
+    },
+    "Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums": {
+      "intersection": 1393,
+      "left": 325,
+      "right": 32
+    },
+    "Grassmannian.theorem13_via_distributions": {
+      "intersection": 1426,
+      "left": 292,
+      "right": 596
+    },
+    "Grassmannian.Surfaces.Alternative.lowModeSingularSupport": {
+      "intersection": 938,
+      "left": 780,
+      "right": 31
+    }
+  },
+  "Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums": {
+    "Grassmannian.theorem13": {
+      "intersection": 1214,
+      "left": 211,
+      "right": 1520
+    },
+    "Grassmannian.theorem13_alternative": {
+      "intersection": 1263,
+      "left": 162,
+      "right": 753
+    },
+    "Grassmannian.theorem13_via_liStaffa": {
+      "intersection": 1389,
+      "left": 36,
+      "right": 194
+    },
+    "Grassmannian.NoWidth.genericLocalIntegralRigidity": {
+      "intersection": 849,
+      "left": 576,
+      "right": 758
+    },
+    "Grassmannian.theorem13_of_liStaffa": {
+      "intersection": 1389,
+      "left": 36,
+      "right": 192
+    },
+    "Grassmannian.theorem13_via_genericJets": {
+      "intersection": 1386,
+      "left": 39,
+      "right": 113
+    },
+    "Grassmannian.theorem13_of_surface_widths": {
+      "intersection": 1393,
+      "left": 32,
+      "right": 325
+    },
+    "Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums": {
+      "intersection": 1425,
+      "left": 0,
+      "right": 0
+    },
+    "Grassmannian.theorem13_via_distributions": {
+      "intersection": 1241,
+      "left": 184,
+      "right": 781
+    },
+    "Grassmannian.Surfaces.Alternative.lowModeSingularSupport": {
+      "intersection": 938,
+      "left": 487,
+      "right": 31
+    }
+  },
+  "Grassmannian.theorem13_via_distributions": {
+    "Grassmannian.theorem13": {
+      "intersection": 1264,
+      "left": 758,
+      "right": 1470
+    },
+    "Grassmannian.theorem13_alternative": {
+      "intersection": 1989,
+      "left": 33,
+      "right": 27
+    },
+    "Grassmannian.theorem13_via_liStaffa": {
+      "intersection": 1421,
+      "left": 601,
+      "right": 162
+    },
+    "Grassmannian.NoWidth.genericLocalIntegralRigidity": {
+      "intersection": 1604,
+      "left": 418,
+      "right": 3
+    },
+    "Grassmannian.theorem13_of_liStaffa": {
+      "intersection": 1421,
+      "left": 601,
+      "right": 160
+    },
+    "Grassmannian.theorem13_via_genericJets": {
+      "intersection": 1273,
+      "left": 749,
+      "right": 226
+    },
+    "Grassmannian.theorem13_of_surface_widths": {
+      "intersection": 1426,
+      "left": 596,
+      "right": 292
+    },
+    "Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums": {
+      "intersection": 1241,
+      "left": 781,
+      "right": 184
+    },
+    "Grassmannian.theorem13_via_distributions": {
+      "intersection": 2022,
+      "left": 0,
+      "right": 0
+    },
+    "Grassmannian.Surfaces.Alternative.lowModeSingularSupport": {
+      "intersection": 945,
+      "left": 1077,
+      "right": 24
+    }
+  },
+  "Grassmannian.Surfaces.Alternative.lowModeSingularSupport": {
+    "Grassmannian.theorem13": {
+      "intersection": 851,
+      "left": 118,
+      "right": 1883
+    },
+    "Grassmannian.theorem13_alternative": {
+      "intersection": 938,
+      "left": 31,
+      "right": 1078
+    },
+    "Grassmannian.theorem13_via_liStaffa": {
+      "intersection": 938,
+      "left": 31,
+      "right": 645
+    },
+    "Grassmannian.NoWidth.genericLocalIntegralRigidity": {
+      "intersection": 692,
+      "left": 277,
+      "right": 915
+    },
+    "Grassmannian.theorem13_of_liStaffa": {
+      "intersection": 938,
+      "left": 31,
+      "right": 643
+    },
+    "Grassmannian.theorem13_via_genericJets": {
+      "intersection": 938,
+      "left": 31,
+      "right": 561
+    },
+    "Grassmannian.theorem13_of_surface_widths": {
+      "intersection": 938,
+      "left": 31,
+      "right": 780
+    },
+    "Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums": {
+      "intersection": 938,
+      "left": 31,
+      "right": 487
+    },
+    "Grassmannian.theorem13_via_distributions": {
+      "intersection": 945,
+      "left": 24,
+      "right": 1077
+    },
+    "Grassmannian.Surfaces.Alternative.lowModeSingularSupport": {
+      "intersection": 969,
+      "left": 0,
+      "right": 0
+    }
+  }
+}

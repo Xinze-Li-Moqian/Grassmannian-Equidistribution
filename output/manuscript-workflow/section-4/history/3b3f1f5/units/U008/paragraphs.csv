@@ -1,0 +1,498 @@
+﻿unit,part,source,old_paragraph,new_paragraph,old_lines,new_lines,action,reason,old,new
+U008,1,sections/03-conjugate-points/30-fourier.tex,1,1,1–7,1–7,保留,已核对照版本与定稿，段落和源码一致。,"\subsection{Fourier decomposition of invariant measures}\label{sec:fourier}
+Given $\mu\in\mathcal P_g$ on an oriented surface, we shall use
+its positive angular Fourier modes to construct an invariant
+distribution $F$ with $-V(\Imag F)\geq1$ outside $\supp\mu$.
+Since the distinction between positive and negative modes depends
+on the orientation, we first explain how to lift $\mu$ when $M$
+is nonorientable.","\subsection{Fourier decomposition of invariant measures}\label{sec:fourier}
+Given $\mu\in\mathcal P_g$ on an oriented surface, we shall use
+its positive angular Fourier modes to construct an invariant
+distribution $F$ with $-V(\Imag F)\geq1$ outside $\supp\mu$.
+Since the distinction between positive and negative modes depends
+on the orientation, we first explain how to lift $\mu$ when $M$
+is nonorientable."
+U008,2,sections/03-conjugate-points/30-fourier.tex,2,2,9–39,9–39,保留,已核对照版本与定稿，段落和源码一致。,"\begin{lemma}[Orientation double cover]\label{lem:orientation-lift}
+Suppose $M$ is nonorientable. Let $p:\widehat M\to M$ be its connected
+orientation double cover, $\widehat g=p^*g$ and
+$\Pi\colon S^{\widehat g}\widehat M\to S^gM$ the induced covering,
+$\Pi(\widehat x,\widehat v)=(p(\widehat x),\dd p_{\widehat x}\widehat v)$.
+For $\mu\in\mathcal P_g$ the equal-weight lift defined on continuous
+tests $\psi$ by
+\[
+ \int_{S^{\widehat g}\widehat M}\psi\,\dd\widehat\mu
+ =\int_{S^gM}\frac12
+   \sum_{\Pi(\widehat x,\widehat v)=(x,v)}
+       \psi(\widehat x,\widehat v)\,\dd\mu(x,v)
+\]
+belongs to $\mathcal P_{\widehat g}$. With $\widehat\pi$ the base
+projection upstairs,
+\[
+ \widehat\pi_\#\widehat\mu
+ =\frac{\dd \Ar{\widehat g}}{2\Ar{g}}
+ =\frac{\dd \Ar{\widehat g}}{\Ar{\widehat g}},\qquad
+ \Pi_\#\widehat\mu=\mu,\qquad
+ \Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+\]
+In particular, if $\mathcal P_{\widehat g}=\{\LiouvilleProb{\widehat g}\}$,
+then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
+\end{lemma}
+\begin{proof}
+Both the lifted flow and reversal map each pair of lifts
+bijectively onto the pair over the image point. Averaging over
+the two lifts thus preserves both invariances. On an evenly
+covered disk each sheet receives half the normalized area
+downstairs.","\begin{lemma}[Orientation double cover]\label{lem:orientation-lift}
+Suppose $M$ is nonorientable. Let $p:\widehat M\to M$ be its connected
+orientation double cover, $\widehat g=p^*g$ and
+$\Pi\colon S^{\widehat g}\widehat M\to S^gM$ the induced covering,
+$\Pi(\widehat x,\widehat v)=(p(\widehat x),\dd p_{\widehat x}\widehat v)$.
+For $\mu\in\mathcal P_g$ the equal-weight lift defined on continuous
+tests $\psi$ by
+\[
+ \int_{S^{\widehat g}\widehat M}\psi\,\dd\widehat\mu
+ =\int_{S^gM}\frac12
+   \sum_{\Pi(\widehat x,\widehat v)=(x,v)}
+       \psi(\widehat x,\widehat v)\,\dd\mu(x,v)
+\]
+belongs to $\mathcal P_{\widehat g}$. With $\widehat\pi$ the base
+projection upstairs,
+\[
+ \widehat\pi_\#\widehat\mu
+ =\frac{\dd \Ar{\widehat g}}{2\Ar{g}}
+ =\frac{\dd \Ar{\widehat g}}{\Ar{\widehat g}},\qquad
+ \Pi_\#\widehat\mu=\mu,\qquad
+ \Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+\]
+In particular, if $\mathcal P_{\widehat g}=\{\LiouvilleProb{\widehat g}\}$,
+then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
+\end{lemma}
+\begin{proof}
+Both the lifted flow and reversal map each pair of lifts
+bijectively onto the pair over the image point. Averaging over
+the two lifts thus preserves both invariances. On an evenly
+covered disk each sheet receives half the normalized area
+downstairs."
+U008,3,sections/03-conjugate-points/30-fourier.tex,3,3,41–49,41–49,保留,已核对照版本与定稿，段落和源码一致。,"Each arrow in the commutative square below preserves the indicated
+probability measures.
+\[
+ \input{figures/03-conjugate-points/30-fourier/10-cover}
+\]
+By \eqref{eq:liouville} the Liouville probabilities
+satisfy the same relation. Pushing the lifted probabilities
+forward by $\Pi$ recovers the original ones.
+\end{proof}","Each arrow in the commutative square below preserves the indicated
+probability measures.
+\[
+ \input{figures/03-conjugate-points/30-fourier/10-cover}
+\]
+By \eqref{eq:liouville} the Liouville probabilities
+satisfy the same relation. Pushing the lifted probabilities
+forward by $\Pi$ recovers the original ones.
+\end{proof}"
+U008,4,sections/03-conjugate-points/30-fourier.tex,4,4,51–68,51–68,保留,已核对照版本与定稿，段落和源码一致。,"By Definition~\ref{def:admissible}\ref{eq:area-projection},
+we can disintegrate any $\mu\in\mathcal P_g$ over normalized area,
+writing
+\[
+ \int_{S^gM} f\,\dd\mu
+ =\int_M\left(\int_{S_x^gM} f(x,v)\,\dd\mu_x(v)\right)\,\frac{\dd\Ar{g}(x)}{\Ar{g}}
+\]
+for every bounded Borel function $f$. In a local orthonormal frame this reads
+\begin{equation}\label{eq:disintegration}
+ \dd\mu(x,\theta)=\frac{\dd\Ar{g}(x)}{\Ar{g}}\,\dd\mu_x(\theta),
+ \qquad \theta\in\R/(2\pi\mathbb Z).
+\end{equation}
+For almost every $x$, $\mu_x$ is a probability on the unit circle
+$S_x^gM=\pi^{-1}(x)$, equal to
+$\dd\theta/(2\pi)$ in the Liouville case. Since $R$ fixes the base
+and preserves $\mu$, uniqueness of disintegration gives
+$(\theta\mapsto\theta+\pi)_\#\mu_x=\mu_x$ almost everywhere
+\cite[Theorems~1 and~2(iii)]{ChangPollard}.","By Definition~\ref{def:admissible}\ref{eq:area-projection},
+we can disintegrate any $\mu\in\mathcal P_g$ over normalized area,
+writing
+\[
+ \int_{S^gM} f\,\dd\mu
+ =\int_M\left(\int_{S_x^gM} f(x,v)\,\dd\mu_x(v)\right)\,\frac{\dd\Ar{g}(x)}{\Ar{g}}
+\]
+for every bounded Borel function $f$. In a local orthonormal frame this reads
+\begin{equation}\label{eq:disintegration}
+ \dd\mu(x,\theta)=\frac{\dd\Ar{g}(x)}{\Ar{g}}\,\dd\mu_x(\theta),
+ \qquad \theta\in\R/(2\pi\mathbb Z).
+\end{equation}
+For almost every $x$, $\mu_x$ is a probability on the unit circle
+$S_x^gM=\pi^{-1}(x)$, equal to
+$\dd\theta/(2\pi)$ in the Liouville case. Since $R$ fixes the base
+and preserves $\mu$, uniqueness of disintegration gives
+$(\theta\mapsto\theta+\pi)_\#\mu_x=\mu_x$ almost everywhere
+\cite[Theorems~1 and~2(iii)]{ChangPollard}."
+U008,5,sections/03-conjugate-points/30-fourier.tex,5,5,70–74,70–74,保留,已核对照版本与定稿，段落和源码一致。,"For the rest of this subsection suppose $M$ is oriented.
+We use $\dd\LiouvilleProb{g}$ to identify test densities with test
+functions. Thus a measure $\mu$ acts as a scalar distribution by
+$\langle\mu,\psi\rangle=\int\psi\,\dd\mu$, and $\LiouvilleProb{g}$
+is represented by $1$. We extend the pairing by complex bilinearity.","For the rest of this subsection suppose $M$ is oriented.
+We use $\dd\LiouvilleProb{g}$ to identify test densities with test
+functions. Thus a measure $\mu$ acts as a scalar distribution by
+$\langle\mu,\psi\rangle=\int\psi\,\dd\mu$, and $\LiouvilleProb{g}$
+is represented by $1$. We extend the pairing by complex bilinearity."
+U008,6,sections/03-conjugate-points/30-fourier.tex,6,6,76–89,76–89,保留,已核对照版本与定稿，段落和源码一致。,"\begin{definition}[Fourier modes]\label{def:fourier-modes}
+For each $k\in\mathbb Z$, the space of $k$th Fourier modes is the
+eigenspace of the vertical vector field $V$ with eigenvalue $ik$,
+\[
+ \Omega_k:=\Ker(V-ikI)
+ =\{u\in\mathcal D'(S^gM;\C):Vu=iku\}.
+\]
+In a local oriented orthonormal frame, $V=\partial_\theta$, so
+every $u_k\in\Omega_k$ has the form
+\[
+ u_k(y,\theta)=a_k(y)e^{ik\theta},
+\]
+where $a_k$ is a distribution in the base variable $y$.
+Indeed, $\partial_\theta(e^{-ik\theta}u_k)=0$.","\begin{definition}[Fourier modes]\label{def:fourier-modes}
+For each $k\in\mathbb Z$, the space of $k$th Fourier modes is the
+eigenspace of the vertical vector field $V$ with eigenvalue $ik$,
+\[
+ \Omega_k:=\Ker(V-ikI)
+ =\{u\in\mathcal D'(S^gM;\C):Vu=iku\}.
+\]
+In a local oriented orthonormal frame, $V=\partial_\theta$, so
+every $u_k\in\Omega_k$ has the form
+\[
+ u_k(y,\theta)=a_k(y)e^{ik\theta},
+\]
+where $a_k$ is a distribution in the base variable $y$.
+Indeed, $\partial_\theta(e^{-ik\theta}u_k)=0$."
+U008,7,sections/03-conjugate-points/30-fourier.tex,7,7,91–99,91–99,保留,已核对照版本与定稿，段落和源码一致。,"For $\psi\in C^\infty(S^gM;\C)$, define the $k$th Fourier projection by
+\[
+ (P_k\psi)(y,\theta):=\psi_k(y,\theta)=a_k(y)e^{ik\theta},
+ \qquad a_k(y)=\int_0^{2\pi}\psi(y,\theta)e^{-ik\theta}\,\frac{\dd\theta}{2\pi}.
+\]
+Rotating the frame by $\alpha(y)$ replaces $\theta$ by
+$\theta-\alpha(y)$ and $a_k$ by $e^{ik\alpha(y)}a_k$.
+Thus $P_k$ is globally defined. Differentiation under the integral
+shows that $P_k$ acts continuously on $C^\infty(S^gM;\C)$.","For $\psi\in C^\infty(S^gM;\C)$, define the $k$th Fourier projection by
+\[
+ (P_k\psi)(y,\theta):=\psi_k(y,\theta)=a_k(y)e^{ik\theta},
+ \qquad a_k(y)=\int_0^{2\pi}\psi(y,\theta)e^{-ik\theta}\,\frac{\dd\theta}{2\pi}.
+\]
+Rotating the frame by $\alpha(y)$ replaces $\theta$ by
+$\theta-\alpha(y)$ and $a_k$ by $e^{ik\alpha(y)}a_k$.
+Thus $P_k$ is globally defined. Differentiation under the integral
+shows that $P_k$ acts continuously on $C^\infty(S^gM;\C)$."
+U008,8,sections/03-conjugate-points/30-fourier.tex,8,8,101–110,101–110,保留,已核对照版本与定稿，段落和源码一致。,"The bilinear pairing of two smooth modes of orders $k$ and $j$
+involves the fiber average of $e^{i(k+j)\theta}$, which vanishes
+unless $j=-k$. We therefore define $P_k$ on distributions as the
+transpose of $P_{-k}$ on test functions. For $u\in\mathcal D'(S^gM;\C)$,
+this gives $u_k:=P_k u=u\circ P_{-k}$. The dashed lines denote the
+bilinear pairing.
+\[
+ \input{figures/03-conjugate-points/30-fourier/20-duality}
+\]
+\end{definition}","The bilinear pairing of two smooth modes of orders $k$ and $j$
+involves the fiber average of $e^{i(k+j)\theta}$, which vanishes
+unless $j=-k$. We therefore define $P_k$ on distributions as the
+transpose of $P_{-k}$ on test functions. For $u\in\mathcal D'(S^gM;\C)$,
+this gives $u_k:=P_k u=u\circ P_{-k}$. The dashed lines denote the
+bilinear pairing.
+\[
+ \input{figures/03-conjugate-points/30-fourier/20-duality}
+\]
+\end{definition}"
+U008,9,sections/03-conjugate-points/30-fourier.tex,9,9,112–117,112–117,保留,已核对照版本与定稿，段落和源码一致。,"To see that $u_k\in\Omega_k$, recall that fiber rotations preserve $\LiouvilleProb{g}$
+and $(V\psi)_{-k}=-ik\psi_{-k}$. Hence
+\[
+ \langle Vu_k,\psi\rangle=-\langle u,(V\psi)_{-k}\rangle
+ =ik\langle u_k,\psi\rangle.
+\]","To see that $u_k\in\Omega_k$, recall that fiber rotations preserve $\LiouvilleProb{g}$
+and $(V\psi)_{-k}=-ik\psi_{-k}$. Hence
+\[
+ \langle Vu_k,\psi\rangle=-\langle u,(V\psi)_{-k}\rangle
+ =ik\langle u_k,\psi\rangle.
+\]"
+U008,10,sections/03-conjugate-points/30-fourier.tex,10,10,119,119,保留,已核对照版本与定稿，段落和源码一致。,We write $\eta_\pm=(X\mp iH)/2$ for the raising and lowering operators.,We write $\eta_\pm=(X\mp iH)/2$ for the raising and lowering operators.
+U008,11,sections/03-conjugate-points/30-fourier.tex,11,11,121–133,121–133,保留,已核对照版本与定稿，段落和源码一致。,"\begin{lemma}[Fourier decomposition and transport]
+\label{lem:fourier}
+Let $u\in\mathcal D'(S^gM;\C)$.
+\begin{enumerate}[label=\textup{(\roman*)},ref=(\roman*),
+                  leftmargin=*,itemsep=2pt,parsep=0pt]
+    \item\label{item:fourier-decay}
+    For every $\psi\in C^\infty(S^gM;\C)$ and every pair of nonnegative integers $r,N$, there exists a constant $C_{r,N,\psi}>0$ such that
+    \[
+        \|\psi_k\|_{C^r}
+        \leq C_{r,N,\psi}(1+|k|)^{-N},
+        \qquad k\in\mathbb Z.
+    \]
+    In particular, $\psi=\sum_{k\in\mathbb Z}\psi_k$ in $C^\infty(S^gM;\C)$.","\begin{lemma}[Fourier decomposition and transport]
+\label{lem:fourier}
+Let $u\in\mathcal D'(S^gM;\C)$.
+\begin{enumerate}[label=\textup{(\roman*)},ref=(\roman*),
+                  leftmargin=*,itemsep=2pt,parsep=0pt]
+    \item\label{item:fourier-decay}
+    For every $\psi\in C^\infty(S^gM;\C)$ and every pair of nonnegative integers $r,N$, there exists a constant $C_{r,N,\psi}>0$ such that
+    \[
+        \|\psi_k\|_{C^r}
+        \leq C_{r,N,\psi}(1+|k|)^{-N},
+        \qquad k\in\mathbb Z.
+    \]
+    In particular, $\psi=\sum_{k\in\mathbb Z}\psi_k$ in $C^\infty(S^gM;\C)$."
+U008,12,sections/03-conjugate-points/30-fourier.tex,12,12,135–143,135–143,保留,已核对照版本与定稿，段落和源码一致。,"    \item\label{item:fourier-duality}
+    The distribution $u$ admits the Fourier decomposition
+    $u=\sum_{k\in\mathbb Z}u_k$ in $\mathcal D'(S^gM;\C)$
+    with each $u_k\in\Omega_k$. More precisely, for every smooth test function $\psi$,
+    \[
+        \langle u,\psi\rangle
+        =\sum_{k\in\mathbb Z}\langle u_k,\psi\rangle
+        =\sum_{k\in\mathbb Z}\langle u,\psi_{-k}\rangle.
+    \]","    \item\label{item:fourier-duality}
+    The distribution $u$ admits the Fourier decomposition
+    $u=\sum_{k\in\mathbb Z}u_k$ in $\mathcal D'(S^gM;\C)$
+    with each $u_k\in\Omega_k$. More precisely, for every smooth test function $\psi$,
+    \[
+        \langle u,\psi\rangle
+        =\sum_{k\in\mathbb Z}\langle u_k,\psi\rangle
+        =\sum_{k\in\mathbb Z}\langle u,\psi_{-k}\rangle.
+    \]"
+U008,13,sections/03-conjugate-points/30-fourier.tex,13,13,145–180,145–180,保留,已核对照版本与定稿，段落和源码一致。,"    \item\label{item:fourier-transport}
+    The distribution $u$ is invariant under the geodesic flow if and only if $Xu=0$. Moreover,
+    \begin{equation}\label{eq:fourier}
+    \begin{gathered}
+        X=\eta_++\eta_-,
+        \qquad
+        \eta_\pm:\Omega_k\longrightarrow\Omega_{k\pm1},\\
+        (Xu)_k=\eta_+u_{k-1}+\eta_-u_{k+1},
+        \qquad k\in\mathbb Z.
+    \end{gathered}
+    \end{equation}
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+\ref{item:fourier-decay} Let $\psi\in C^\infty(S^gM;\C)$ and write
+$\psi_k(y,\theta)=a_k(y)e^{ik\theta}$ in a local oriented orthonormal
+frame. For $k\neq0$, integrating by parts $N$ times in the formula
+for $a_k$ gives
+\[
+    a_k(y)=\frac{1}{2\pi(ik)^N}
+    \int_0^{2\pi}
+    \partial_\theta^N\psi(y,\theta)
+    e^{-ik\theta}\,\dd\theta,
+\]
+where the boundary terms vanish by periodicity. Applying the same
+argument to $\partial_y^\alpha\psi$ and including $k=0$ by increasing
+the constant, we obtain locally
+\begin{equation}\label{eq:fourier-estimate}
+    |\partial_y^\alpha a_k(y)|
+    \leq C_{\alpha,N,\psi}(1+|k|)^{-N}.
+\end{equation}
+Since $\partial_y^\alpha\partial_\theta^j\psi_k
+=(ik)^j(\partial_y^\alpha a_k)e^{ik\theta}$, we apply
+\eqref{eq:fourier-estimate} with $N+j$ in place of $N$ to absorb
+the factor $|k|^j$. Taking $|\alpha|+j\leq r$ and using compactness
+of $M$ gives the stated $C^r$ estimate.","    \item\label{item:fourier-transport}
+    The distribution $u$ is invariant under the geodesic flow if and only if $Xu=0$. Moreover,
+    \begin{equation}\label{eq:fourier}
+    \begin{gathered}
+        X=\eta_++\eta_-,
+        \qquad
+        \eta_\pm:\Omega_k\longrightarrow\Omega_{k\pm1},\\
+        (Xu)_k=\eta_+u_{k-1}+\eta_-u_{k+1},
+        \qquad k\in\mathbb Z.
+    \end{gathered}
+    \end{equation}
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+\ref{item:fourier-decay} Let $\psi\in C^\infty(S^gM;\C)$ and write
+$\psi_k(y,\theta)=a_k(y)e^{ik\theta}$ in a local oriented orthonormal
+frame. For $k\neq0$, integrating by parts $N$ times in the formula
+for $a_k$ gives
+\[
+    a_k(y)=\frac{1}{2\pi(ik)^N}
+    \int_0^{2\pi}
+    \partial_\theta^N\psi(y,\theta)
+    e^{-ik\theta}\,\dd\theta,
+\]
+where the boundary terms vanish by periodicity. Applying the same
+argument to $\partial_y^\alpha\psi$ and including $k=0$ by increasing
+the constant, we obtain locally
+\begin{equation}\label{eq:fourier-estimate}
+    |\partial_y^\alpha a_k(y)|
+    \leq C_{\alpha,N,\psi}(1+|k|)^{-N}.
+\end{equation}
+Since $\partial_y^\alpha\partial_\theta^j\psi_k
+=(ik)^j(\partial_y^\alpha a_k)e^{ik\theta}$, we apply
+\eqref{eq:fourier-estimate} with $N+j$ in place of $N$ to absorb
+the factor $|k|^j$. Taking $|\alpha|+j\leq r$ and using compactness
+of $M$ gives the stated $C^r$ estimate."
+U008,14,sections/03-conjugate-points/30-fourier.tex,14,14,182–184,182–184,保留,已核对照版本与定稿，段落和源码一致。,"It follows that $\sum_{k\in\mathbb Z}\psi_k$ converges absolutely in
+every $C^r$ norm. Fourier inversion on each circle $S_y^gM$ identifies
+the sum with $\psi$.","It follows that $\sum_{k\in\mathbb Z}\psi_k$ converges absolutely in
+every $C^r$ norm. Fourier inversion on each circle $S_y^gM$ identifies
+the sum with $\psi$."
+U008,15,sections/03-conjugate-points/30-fourier.tex,15,15,186–199,186–199,保留,已核对照版本与定稿，段落和源码一致。,"\ref{item:fourier-duality} By continuity of $u$ we may pair it
+term by term with this series. Reindexing by $-k$ gives
+\[
+ \langle u,\psi\rangle
+ =\sum_{k\in\mathbb Z}\langle u,\psi_{-k}\rangle
+ =\sum_{k\in\mathbb Z}\langle u_k,\psi\rangle.
+\]
+We shall also need the sum over positive $k$ alone.
+The estimates in~\ref{item:fourier-decay} with $N=2$ bound
+$\sum_k\|\psi_k\|_{C^r}$ by a constant times
+$\|\psi\|_{C^{r+2}}$. Thus any subseries defines a continuous
+operator on smooth tests. In particular, the projection onto
+nonnegative modes of distributions is the transpose of the
+projection onto nonpositive modes of tests.","\ref{item:fourier-duality} By continuity of $u$ we may pair it
+term by term with this series. Reindexing by $-k$ gives
+\[
+ \langle u,\psi\rangle
+ =\sum_{k\in\mathbb Z}\langle u,\psi_{-k}\rangle
+ =\sum_{k\in\mathbb Z}\langle u_k,\psi\rangle.
+\]
+We shall also need the sum over positive $k$ alone.
+The estimates in~\ref{item:fourier-decay} with $N=2$ bound
+$\sum_k\|\psi_k\|_{C^r}$ by a constant times
+$\|\psi\|_{C^{r+2}}$. Thus any subseries defines a continuous
+operator on smooth tests. In particular, the projection onto
+nonnegative modes of distributions is the transpose of the
+projection onto nonpositive modes of tests."
+U008,16,sections/03-conjugate-points/30-fourier.tex,16,16,201–209,201–209,保留,已核对照版本与定稿，段落和源码一致。,"\ref{item:fourier-transport} The geodesic flow preserves
+$\LiouvilleProb{g}$, so $X$ is divergence free. Hence
+\[
+ \frac{\dd}{\dd t}\langle u,\psi\circ\geoflow{g}{-t}\rangle
+ =-\langle u,X(\psi\circ\geoflow{g}{-t})\rangle
+ =\langle Xu,\psi\circ\geoflow{g}{-t}\rangle.
+\]
+If $Xu=0$, the pairing is constant in $t$. Conversely,
+differentiating at $t=0$ gives $Xu=0$ for invariant $u$.","\ref{item:fourier-transport} The geodesic flow preserves
+$\LiouvilleProb{g}$, so $X$ is divergence free. Hence
+\[
+ \frac{\dd}{\dd t}\langle u,\psi\circ\geoflow{g}{-t}\rangle
+ =-\langle u,X(\psi\circ\geoflow{g}{-t})\rangle
+ =\langle Xu,\psi\circ\geoflow{g}{-t}\rangle.
+\]
+If $Xu=0$, the pairing is constant in $t$. Conversely,
+differentiating at $t=0$ gives $Xu=0$ for invariant $u$."
+U008,17,sections/03-conjugate-points/30-fourier.tex,17,17,211–222,211–222,保留,已核对照版本与定稿，段落和源码一致。,"The brackets $[V,X]=H$ and $[H,V]=X$ give
+$[V,\eta_\pm]=(H\pm iX)/2=\pm i\eta_\pm$. Thus for
+$u_k\in\Omega_k$,
+\[
+ V(\eta_\pm u_k)=\eta_\pm(Vu_k)+[V,\eta_\pm]u_k
+ =i(k\pm1)\eta_\pm u_k.
+\]
+Applying $X=\eta_++\eta_-$ term by term, we see that only
+$\eta_+u_{k-1}$ and $\eta_-u_{k+1}$ contribute to the $k$th
+mode of $Xu$, as in~\eqref{eq:fourier}
+(Figure~\ref{fig:fourier-shifts}(a)).
+\end{proof}","The brackets $[V,X]=H$ and $[H,V]=X$ give
+$[V,\eta_\pm]=(H\pm iX)/2=\pm i\eta_\pm$. Thus for
+$u_k\in\Omega_k$,
+\[
+ V(\eta_\pm u_k)=\eta_\pm(Vu_k)+[V,\eta_\pm]u_k
+ =i(k\pm1)\eta_\pm u_k.
+\]
+Applying $X=\eta_++\eta_-$ term by term, we see that only
+$\eta_+u_{k-1}$ and $\eta_-u_{k+1}$ contribute to the $k$th
+mode of $Xu$, as in~\eqref{eq:fourier}
+(Figure~\ref{fig:fourier-shifts}(a)).
+\end{proof}"
+U008,18,sections/03-conjugate-points/30-fourier.tex,18,18,224–233,224–233,保留,已核对照版本与定稿，段落和源码一致。,"\begin{figure}[!ht]
+\centering
+\input{figures/03-conjugate-points/30-fourier/30-modes}
+\caption{Angular Fourier modes.
+(a) The two incoming arrows give $(Xu)_k$.
+(b) For $F$ in~\eqref{eq:positive-modes}, open symbols mark allowed
+indices before imposing $XF+X\overline F=0$. Crosses indicate that
+both zero modes vanish.}
+\label{fig:fourier-shifts}
+\end{figure}","\begin{figure}[!ht]
+\centering
+\input{figures/03-conjugate-points/30-fourier/30-modes}
+\caption{Angular Fourier modes.
+(a) The two incoming arrows give $(Xu)_k$.
+(b) For $F$ in~\eqref{eq:positive-modes}, open symbols mark allowed
+indices before imposing $XF+X\overline F=0$. Crosses indicate that
+both zero modes vanish.}
+\label{fig:fourier-shifts}
+\end{figure}"
+U008,19,sections/03-conjugate-points/30-fourier.tex,19,19,235–246,235–246,保留,已核对照版本与定稿，段落和源码一致。,"\begin{samepage}
+\begin{lemma}[Positive Fourier modes]
+Let $f\in\mathcal D'(S^gM;\R)$ satisfy
+$Xf=0$, $f_0=1$ and $f_1=0$.\label{lem:positive-modes}
+Define the complex-valued distribution
+\begin{equation}\label{eq:positive-modes}
+ F:=1+2\sum_{k\geq1}f_k
+ \in\mathcal D'(S^gM;\C).
+\end{equation}
+Then $\Real F=f$, $XF=0$, $F_0=1$ and $F_1=0$. In particular, the hypotheses hold for $f=\mu$ whenever $\mu\in\mathcal P_g$.
+\end{lemma}
+\end{samepage}","\begin{samepage}
+\begin{lemma}[Positive Fourier modes]
+Let $f\in\mathcal D'(S^gM;\R)$ satisfy
+$Xf=0$, $f_0=1$ and $f_1=0$.\label{lem:positive-modes}
+Define the complex-valued distribution
+\begin{equation}\label{eq:positive-modes}
+ F:=1+2\sum_{k\geq1}f_k
+ \in\mathcal D'(S^gM;\C).
+\end{equation}
+Then $\Real F=f$, $XF=0$, $F_0=1$ and $F_1=0$. In particular, the hypotheses hold for $f=\mu$ whenever $\mu\in\mathcal P_g$.
+\end{lemma}
+\end{samepage}"
+U008,20,sections/03-conjugate-points/30-fourier.tex,20,20,248–267,248–267,保留,已核对照版本与定稿，段落和源码一致。,"\begin{proof}
+Since $f$ is real, $f_{-k}=\overline{f_k}$. Thus
+\[
+ \Real F=1+\sum_{k\geq1}(f_k+\overline{f_k})=f,
+ \qquad XF+X\overline F=2Xf=0.
+\]
+To separate the two terms in the last identity, we show that
+$XF$ has only strictly positive modes. Since $F$ has no negative
+modes, \eqref{eq:fourier} gives $(XF)_k=0$ for $k\leq-2$.
+The two remaining boundary terms vanish for different reasons.
+The zeroth mode $F_0=1$ is constant, and $F_1=2f_1=0$, so
+\[
+ \begin{aligned}
+  (XF)_{-1}&=\eta_+F_{-2}+\eta_-F_0=\eta_-(1)=0,\\
+  (XF)_0&=\eta_+F_{-1}+\eta_-F_1=0.
+ \end{aligned}
+\]
+As $X$ is real, $X\overline F=\overline{XF}$ has only strictly
+negative modes (Figure~\ref{fig:fourier-shifts}(b)). Uniqueness
+of the Fourier decomposition now gives $XF=0$.","\begin{proof}
+Since $f$ is real, $f_{-k}=\overline{f_k}$. Thus
+\[
+ \Real F=1+\sum_{k\geq1}(f_k+\overline{f_k})=f,
+ \qquad XF+X\overline F=2Xf=0.
+\]
+To separate the two terms in the last identity, we show that
+$XF$ has only strictly positive modes. Since $F$ has no negative
+modes, \eqref{eq:fourier} gives $(XF)_k=0$ for $k\leq-2$.
+The two remaining boundary terms vanish for different reasons.
+The zeroth mode $F_0=1$ is constant, and $F_1=2f_1=0$, so
+\[
+ \begin{aligned}
+  (XF)_{-1}&=\eta_+F_{-2}+\eta_-F_0=\eta_-(1)=0,\\
+  (XF)_0&=\eta_+F_{-1}+\eta_-F_1=0.
+ \end{aligned}
+\]
+As $X$ is real, $X\overline F=\overline{XF}$ has only strictly
+negative modes (Figure~\ref{fig:fourier-shifts}(b)). Uniqueness
+of the Fourier decomposition now gives $XF=0$."
+U008,21,sections/03-conjugate-points/30-fourier.tex,21,21,269–279,269–279,保留,已核对照版本与定稿，段落和源码一致。,"For $\mu\in\mathcal P_g$ flow invariance gives $X\mu=0$.
+By \eqref{eq:disintegration} and the definition by transposition,
+\[
+ \mu_k(y,\theta)=a_k(y)e^{ik\theta},\qquad
+ a_k(y)=\int_{S_y^gM}e^{-ik\phi}\,\dd\mu_y(\phi).
+\]
+For almost every $y$ the conditional measure is a probability,
+so $a_0(y)=1$ and $|a_k(y)|\leq1$ for all $k$. Its invariance
+under $\phi\mapsto\phi+\pi$ gives $a_k(y)=(-1)^k a_k(y)$.
+Thus all odd modes vanish, in particular $\mu_1=0$.
+\end{proof}","For $\mu\in\mathcal P_g$ flow invariance gives $X\mu=0$.
+By \eqref{eq:disintegration} and the definition by transposition,
+\[
+ \mu_k(y,\theta)=a_k(y)e^{ik\theta},\qquad
+ a_k(y)=\int_{S_y^gM}e^{-ik\phi}\,\dd\mu_y(\phi).
+\]
+For almost every $y$ the conditional measure is a probability,
+so $a_0(y)=1$ and $|a_k(y)|\leq1$ for all $k$. Its invariance
+under $\phi\mapsto\phi+\pi$ gives $a_k(y)=(-1)^k a_k(y)$.
+Thus all odd modes vanish, in particular $\mu_1=0$.
+\end{proof}"

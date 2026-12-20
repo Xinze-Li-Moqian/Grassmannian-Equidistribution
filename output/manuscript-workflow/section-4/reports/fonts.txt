@@ -1,0 +1,66 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+ZNOIMV+LXGWNeoXiHei                  CID TrueType      Identity-H       yes yes yes      5  0
+HBXMIV+TeXGyreHeros-Regular-Identity-H CID Type 0C       Identity-H       yes yes yes      7  0
+FGAALE+TeXGyreHeros-Bold-Identity-H  CID Type 0C       Identity-H       yes yes yes      9  0
+MWHLAB+LXGWNeoXiHei                  CID TrueType      Identity-H       yes yes yes     11  0
+IDJXRV+LXGWNeoZhiSong                CID TrueType      Identity-H       yes yes yes     13  0
+ITQCUR+LMRoman10-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes     15  0
+XICRSB+LatinModernMath-Regular-Identity-H CID Type 0C       Identity-H       yes yes yes     17  0
+ZHNXLD+LXGWNeoXiHei                  CID TrueType      Identity-H       yes yes yes     19  0
+GFGSUP+LXGWNeoXiHei                  CID TrueType      Identity-H       yes yes yes     21  0
+TTKYJL+LXGWNeoXiHei                  CID TrueType      Identity-H       yes yes yes     23  0
+LAHMNS+LMRoman10-Italic-Identity-H   CID Type 0C       Identity-H       yes yes yes     25  0
+EYEULG+LMRoman10-Bold-Identity-H     CID Type 0C       Identity-H       yes yes yes     27  0
+PGFTRP+LXGWNeoXiHei                  CID TrueType      Identity-H       yes yes yes     32  0
+NMDTZL+LMMono10-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes     34  0
+CSESRL+LMRoman9-Regular              Type 1            Custom           yes yes yes     41  0
+ZIPPQJ+LMMathItalic9-Regular         Type 1            Custom           yes yes yes     47  0
+KHLKYJ+LMMathItalic6-Regular         Type 1            Custom           yes yes yes     53  0
+NKPRHC+LMRoman6-Regular              Type 1            Custom           yes yes yes     58  0
+KKNCGF+LMMathSymbols9-Regular        Type 1            Custom           yes yes yes     63  0
+CSESRL+LMRoman9-Regular              Type 1            Custom           yes yes yes     69  0
+DZGZEH+LMRomanCaps10-Regular         Type 1            Custom           yes yes yes     73  0
+PPHQGH+LMRoman10-Regular             Type 1            Custom           yes yes yes     78  0
+PVEKSZ+LMMathItalic10-Regular        Type 1            Custom           yes yes yes     83  0
+MTGNRM+LMMathItalic8-Regular         Type 1            Custom           yes yes yes     88  0
+PPHQGH+LMRoman10-Regular             Type 1            Custom           yes yes yes     93  0
+JEEBRT+LMMathSymbols10-Regular       Type 1            Custom           yes yes yes     96  0
+QNFCGI+LMRoman8-Regular              Type 1            Custom           yes yes yes    101  0
+OHBYZA+LMMathItalic9-Regular         Type 1            Custom           yes yes yes    119  0
+FPOPZW+LMRoman9-Regular              Type 1            Custom           yes yes yes    125  0
+FPOPZW+LMRoman9-Regular              Type 1            Custom           yes yes yes    131  0
+USIBCX+LMMathSymbols9-Regular        Type 1            Custom           yes yes yes    135  0
+YNVWXX+LMRoman6-Regular              Type 1            Custom           yes yes yes    141  0
+ONAHZY+LMMathSymbols6-Regular        Type 1            Custom           yes yes yes    146  0
+NSOLZS+LMMathItalic6-Regular         Type 1            Custom           yes yes yes    151  0
+DMDWRJ+LMRomanCaps10-Regular         Type 1            Custom           yes yes yes    156  0
+VTTCON+LMRoman10-Regular             Type 1            Custom           yes yes yes    161  0
+HAZFRE+LMMathItalic10-Regular        Type 1            Custom           yes yes yes    166  0
+VTTCON+LMRoman10-Regular             Type 1            Custom           yes yes yes    171  0
+WFSWBN+LMMathSymbols10-Regular       Type 1            Custom           yes yes yes    174  0
+VERIQC+LMMathItalic9-Regular         Type 1            Custom           yes yes yes    189  0
+ZLWZYW+LMRoman9-Regular              Type 1            Custom           yes yes yes    195  0
+UWTHNF+LMMathSymbols6-Regular        Type 1            Custom           yes yes yes    201  0
+ZLWZYW+LMRoman9-Regular              Type 1            Custom           yes yes yes    207  0
+JBUEEG+LMMathSymbols9-Regular        Type 1            Custom           yes yes yes    211  0
+ZFJTFV+LMMathExtension10-Regular     Type 1            Custom           yes yes yes    216  0
+HMPCUB+LMRoman6-Regular              Type 1            Custom           yes yes yes    222  0
+GXKDOH+LMMathItalic6-Regular         Type 1            Custom           yes yes yes    227  0
+QDKAGY+LMRomanCaps10-Regular         Type 1            Custom           yes yes yes    232  0
+DTDGWR+LMRoman10-Regular             Type 1            Custom           yes yes yes    237  0
+RHGZLJ+LMMathItalic10-Regular        Type 1            Custom           yes yes yes    242  0
+DTDGWR+LMRoman10-Regular             Type 1            Custom           yes yes yes    247  0
+FOSDVM+LMMathItalic8-Regular         Type 1            Custom           yes yes yes    250  0
+ZUPEVA+LMMathSymbols8-Regular        Type 1            Custom           yes yes yes    255  0
+ENGIBI+LMRoman10-Bold                Type 1            Custom           yes yes yes    260  0
+RPDJLW+LMRoman9-Regular              Type 1            Custom           yes yes yes    272  0
+YWBUDW+LMMathItalic6-Regular         Type 1            Custom           yes yes yes    278  0
+NKUYRB+LMMathItalic9-Regular         Type 1            Custom           yes yes yes    284  0
+RPDJLW+LMRoman9-Regular              Type 1            Custom           yes yes yes    289  0
+IPNMYT+LMRoman6-Regular              Type 1            Custom           yes yes yes    293  0
+MKEDAL+LMRomanCaps10-Regular         Type 1            Custom           yes yes yes    298  0
+OQHIDJ+LMRoman10-Regular             Type 1            Custom           yes yes yes    303  0
+OQHIDJ+LMRoman10-Regular             Type 1            Custom           yes yes yes    308  0
+OKZUMA+LMMathItalic8-Regular         Type 1            Custom           yes yes yes    311  0
+KZMARN+LMMathItalic10-Regular        Type 1            Custom           yes yes yes    316  0

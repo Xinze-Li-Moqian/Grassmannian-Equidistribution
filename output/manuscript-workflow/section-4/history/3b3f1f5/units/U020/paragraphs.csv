@@ -1,0 +1,14 @@
+﻿unit,part,source,old_paragraph,new_paragraph,old_lines,new_lines,action,reason,old,new
+U020,1,sections/06-selection/00-opening.tex,1,1,1–7,1–7,保留,已核对照版本与定稿，段落和源码一致。,"For $g\in\mathcal O$ and $\chi(M)<0$, suppose the weighted
+classes approximate $C_g$. By Proposition~\ref{prop:angular}
+it remains to arrange that the corresponding weighted orbital
+measures project in the limit to $\dd\Ar{g}$. Differentiating
+marked lengths along $e^{2sf}g$ gives the integral of $f$ along
+a minimizing geodesic. We shall vary the metric to approximate
+finitely many area integrals at once.","For $g\in\mathcal O$ and $\chi(M)<0$, suppose the weighted
+classes approximate $C_g$. By Proposition~\ref{prop:angular}
+it remains to arrange that the corresponding weighted orbital
+measures project in the limit to $\dd\Ar{g}$. Differentiating
+marked lengths along $e^{2sf}g$ gives the integral of $f$ along
+a minimizing geodesic. We shall vary the metric to approximate
+finitely many area integrals at once."

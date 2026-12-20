@@ -1,0 +1,145 @@
+{
+  "pypdf": "6.21.4",
+  "files": {
+    "candidate-full.pdf": {
+      "pages": 35,
+      "destinations": 186,
+      "counts": {
+        "/GoTo": 276,
+        "/URI": 49
+      },
+      "external_companion": []
+    },
+    "section4-alternative.pdf": {
+      "pages": 5,
+      "destinations": 30,
+      "counts": {
+        "/GoToR": 24,
+        "/GoTo": 20,
+        "/URI": 6
+      },
+      "external_companion": [
+        {
+          "page": 1,
+          "file": "candidate-full.pdf",
+          "destination": "theorem.2.5"
+        },
+        {
+          "page": 1,
+          "file": "candidate-full.pdf",
+          "destination": "equation.2.1"
+        },
+        {
+          "page": 1,
+          "file": "candidate-full.pdf",
+          "destination": "equation.1.3"
+        },
+        {
+          "page": 1,
+          "file": "candidate-full.pdf",
+          "destination": "theorem.3.1"
+        },
+        {
+          "page": 1,
+          "file": "candidate-full.pdf",
+          "destination": "theorem.3.2"
+        },
+        {
+          "page": 1,
+          "file": "candidate-full.pdf",
+          "destination": "equation.2.1"
+        },
+        {
+          "page": 1,
+          "file": "candidate-full.pdf",
+          "destination": "equation.1.3"
+        },
+        {
+          "page": 1,
+          "file": "candidate-full.pdf",
+          "destination": "theorem.3.1"
+        },
+        {
+          "page": 1,
+          "file": "candidate-full.pdf",
+          "destination": "equation.3.7"
+        },
+        {
+          "page": 1,
+          "file": "candidate-full.pdf",
+          "destination": "theorem.3.8"
+        },
+        {
+          "page": 1,
+          "file": "candidate-full.pdf",
+          "destination": "subsection.3.1"
+        },
+        {
+          "page": 2,
+          "file": "candidate-full.pdf",
+          "destination": "theorem.3.3"
+        },
+        {
+          "page": 2,
+          "file": "candidate-full.pdf",
+          "destination": "theorem.3.4"
+        },
+        {
+          "page": 2,
+          "file": "candidate-full.pdf",
+          "destination": "theorem.3.3"
+        },
+        {
+          "page": 2,
+          "file": "candidate-full.pdf",
+          "destination": "equation.3.4"
+        },
+        {
+          "page": 3,
+          "file": "candidate-full.pdf",
+          "destination": "theorem.3.7"
+        },
+        {
+          "page": 3,
+          "file": "candidate-full.pdf",
+          "destination": "Item.4"
+        },
+        {
+          "page": 4,
+          "file": "candidate-full.pdf",
+          "destination": "theorem.3.5"
+        },
+        {
+          "page": 4,
+          "file": "candidate-full.pdf",
+          "destination": "theorem.1.3"
+        },
+        {
+          "page": 5,
+          "file": "candidate-full.pdf",
+          "destination": "section.2"
+        },
+        {
+          "page": 5,
+          "file": "candidate-full.pdf",
+          "destination": "theorem.1.3"
+        },
+        {
+          "page": 5,
+          "file": "candidate-full.pdf",
+          "destination": "theorem.2.1"
+        },
+        {
+          "page": 5,
+          "file": "candidate-full.pdf",
+          "destination": "theorem.2.5"
+        },
+        {
+          "page": 5,
+          "file": "candidate-full.pdf",
+          "destination": "equation.2.1"
+        }
+      ]
+    }
+  }
+}

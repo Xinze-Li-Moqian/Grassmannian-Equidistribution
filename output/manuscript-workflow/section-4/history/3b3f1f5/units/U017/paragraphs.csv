@@ -1,0 +1,199 @@
+﻿unit,part,source,old_paragraph,new_paragraph,old_lines,new_lines,action,reason,old,new
+U017,1,sections/05-currents/10-currents.tex,1,1,1–3,1–3,保留,已核对照版本与定稿，段落和源码一致。,"\subsection{Marked lengths and currents}\label{sec:current}
+For a nontrivial free homotopy class $c$, taken up to inversion,
+write $\Len{g}(c)$ for its minimum length, counting multiplicity.","\subsection{Marked lengths and currents}\label{sec:current}
+For a nontrivial free homotopy class $c$, taken up to inversion,
+write $\Len{g}(c)$ for its minimum length, counting multiplicity."
+U017,2,sections/05-currents/10-currents.tex,2,2,5–14,5–14,保留,已核对照版本与定稿，段落和源码一致。,"\begin{lemma}\label{lem:minimizing}
+If $g$ has no conjugate points, every nontrivial class contains a
+closed geodesic, and every closed geodesic minimizes length in its class.
+\end{lemma}
+\begin{proof}
+Parametrize a minimizing sequence at constant speed on $[0,1]$.
+The speeds are bounded, so a subsequence converges uniformly.
+Short joining segments keep the limit in the same class, and
+lower semicontinuity of length shows that it minimizes. By local
+shortening, its arclength parametrization is geodesic.","\begin{lemma}\label{lem:minimizing}
+If $g$ has no conjugate points, every nontrivial class contains a
+closed geodesic, and every closed geodesic minimizes length in its class.
+\end{lemma}
+\begin{proof}
+Parametrize a minimizing sequence at constant speed on $[0,1]$.
+The speeds are bounded, so a subsequence converges uniformly.
+Short joining segments keep the limit in the same class, and
+lower semicontinuity of length shows that it minimizes. By local
+shortening, its arclength parametrization is geodesic."
+U017,3,sections/05-currents/10-currents.tex,3,3,16–25,16–25,保留,已核对照版本与定稿，段落和源码一致。,"To prove the second assertion, pass to the universal cover $\widetilde M$.
+In the absence of conjugate points each exponential map is a
+local diffeomorphism.
+By the Gauss lemma, the length of a path in the pullback metric
+bounds the change in its radial coordinate. A Cauchy sequence
+therefore stays in a closed Euclidean disk, which is compact
+also for the pullback metric. Thus the exponential map is a
+local isometry from a complete plane onto the simply connected
+cover. It is a covering map and hence a diffeomorphism.
+Every lifted segment therefore minimizes uniquely.","To prove the second assertion, pass to the universal cover $\widetilde M$.
+In the absence of conjugate points each exponential map is a
+local diffeomorphism.
+By the Gauss lemma, the length of a path in the pullback metric
+bounds the change in its radial coordinate. A Cauchy sequence
+therefore stays in a closed Euclidean disk, which is compact
+also for the pullback metric. Thus the exponential map is a
+local isometry from a complete plane onto the simply connected
+cover. It is a covering map and hence a diffeomorphism.
+Every lifted segment therefore minimizes uniquely."
+U017,4,sections/05-currents/10-currents.tex,4,4,27–37,27–37,保留,已核对照版本与定稿，段落和源码一致。,"If a lift of a closed geodesic of length $T$ joins $x$ to $\delta x$
+for a deck transformation $\delta$, its iterates give
+$d_g(x,\delta^n x)=nT$. In particular $\delta$ is nontrivial.
+Orient a competitor of length $L$ and choose a lift joining $y$
+to $\delta y$. By the triangle inequality applied to $x,y,\delta^n y,
+\delta^n x$,
+\[
+    nT\leq 2d_g(x,y)+nL .
+\]
+Letting $n\to\infty$ gives $T\leq L$.
+\end{proof}","If a lift of a closed geodesic of length $T$ joins $x$ to $\delta x$
+for a deck transformation $\delta$, its iterates give
+$d_g(x,\delta^n x)=nT$. In particular $\delta$ is nontrivial.
+Orient a competitor of length $L$ and choose a lift joining $y$
+to $\delta y$. By the triangle inequality applied to $x,y,\delta^n y,
+\delta^n x$,
+\[
+    nT\leq 2d_g(x,y)+nL .
+\]
+Letting $n\to\infty$ gives $T\leq L$.
+\end{proof}"
+U017,5,sections/05-currents/10-currents.tex,5,5,39–45,39–45,保留,已核对照版本与定稿，段落和源码一致。,"For the rest of this section suppose $\chi(M)<0$. To compare
+geodesics for different metrics we fix an auxiliary hyperbolic
+metric on $M$. In the standard polygon presentation all vertices
+are identified. Taking a regular hyperbolic polygon with the
+prescribed number $n>4$ of sides and angle $2\pi/n$, we obtain
+a smooth metric even at the common vertex by the usual isometric
+side pairings.","For the rest of this section suppose $\chi(M)<0$. To compare
+geodesics for different metrics we fix an auxiliary hyperbolic
+metric on $M$. In the standard polygon presentation all vertices
+are identified. Taking a regular hyperbolic polygon with the
+prescribed number $n>4$ of sides and angle $2\pi/n$, we obtain
+a smooth metric even at the common vertex by the usual isometric
+side pairings."
+U017,6,sections/05-currents/10-currents.tex,6,6,47–48,47–48,保留,已核对照版本与定稿，段落和源码一致。,"An unoriented hyperbolic line in $\widetilde M$ is determined by
+an unordered pair of distinct points on the ideal boundary circle.","An unoriented hyperbolic line in $\widetilde M$ is determined by
+an unordered pair of distinct points on the ideal boundary circle."
+U017,7,sections/05-currents/10-currents.tex,7,7,50–56,50–56,保留,已核对照版本与定稿，段落和源码一致。,"\begin{definition}[Geodesic currents and intersection]\label{def:currents}
+A \emph{geodesic current} is a deck-invariant Radon measure on
+this space of unordered pairs. We test convergence against
+continuous compactly supported functions. The current of a
+class $c$, also denoted by $c$, counts the distinct lifts of the
+underlying primitive hyperbolic geodesic, each with its traversal
+multiplicity.","\begin{definition}[Geodesic currents and intersection]\label{def:currents}
+A \emph{geodesic current} is a deck-invariant Radon measure on
+this space of unordered pairs. We test convergence against
+continuous compactly supported functions. The current of a
+class $c$, also denoted by $c$, counts the distinct lifts of the
+underlying primitive hyperbolic geodesic, each with its traversal
+multiplicity."
+U017,8,sections/05-currents/10-currents.tex,8,8,58–64,58–64,保留,已核对照版本与定稿，段落和源码一致。,"Two pairs are \emph{linked} if their endpoints alternate on the
+ideal circle (Figure~\ref{fig:endpoints}(b,c)). For currents
+$\alpha,\beta$ the \emph{intersection number} $i(\alpha,\beta)$
+is the $\alpha\otimes\beta$ mass of a Borel fundamental domain
+for the diagonal deck action on \emph{ordered} pairs of linked
+unoriented lines.
+\end{definition}","Two pairs are \emph{linked} if their endpoints alternate on the
+ideal circle (Figure~\ref{fig:endpoints}(b,c)). For currents
+$\alpha,\beta$ the \emph{intersection number} $i(\alpha,\beta)$
+is the $\alpha\otimes\beta$ mass of a Borel fundamental domain
+for the diagonal deck action on \emph{ordered} pairs of linked
+unoriented lines.
+\end{definition}"
+U017,9,sections/05-currents/10-currents.tex,9,9,66–70,66–70,保留,已核对照版本与定稿，段落和源码一致。,"We may choose representatives by the crossing point of the
+hyperbolic lines. Interchanging the two lines gives a second
+ordered pair, so a transverse self-crossing counts twice.
+An $m$-fold traversal multiplies the current by $m$ and its
+self-intersection number by $m^2$.","We may choose representatives by the crossing point of the
+hyperbolic lines. Interchanging the two lines gives a second
+ordered pair, so a transverse self-crossing counts twice.
+An $m$-fold traversal multiplies the current by $m$ and its
+self-intersection number by $m^2$."
+U017,10,sections/05-currents/10-currents.tex,10,10,72–79,72–79,保留,已核对照版本与定稿，段落和源码一致。,"This description agrees with Bonahon's in terms of transverse
+measures \cite[Section~4.1]{Bonahon}. A small lifted transversal
+identifies with an open set of endpoint pairs, and changes of lift
+act by deck transformations. These charts identify the two weak
+topologies. By Bonahon
+\cite[Propositions~4.4 and~4.5]{Bonahon}, positive multiples of
+single closed-curve currents are dense, and $i$ is continuous,
+symmetric and bilinear.","This description agrees with Bonahon's in terms of transverse
+measures \cite[Section~4.1]{Bonahon}. A small lifted transversal
+identifies with an open set of endpoint pairs, and changes of lift
+act by deck transformations. These charts identify the two weak
+topologies. By Bonahon
+\cite[Propositions~4.4 and~4.5]{Bonahon}, positive multiples of
+single closed-curve currents are dense, and $i$ is continuous,
+symmetric and bilinear."
+U017,11,sections/05-currents/10-currents.tex,11,11,81–90,81–90,保留,已核对照版本与定稿，段落和源码一致。,"\begin{figure}[!htb]
+\centering
+\input{figures/05-currents/10-currents/10-endpoints}
+\caption{Ideal endpoints in the Poincar\'e disk.
+(a) A lifted $g$-geodesic for $g\in\mathcal N$ and its auxiliary
+hyperbolic line share both endpoints.
+(b,c) The hyperbolic lines with endpoints $\{a,b\}$ and $\{c,d\}$
+cross exactly when the pairs are linked.}
+\label{fig:endpoints}
+\end{figure}","\begin{figure}[!htb]
+\centering
+\input{figures/05-currents/10-currents/10-endpoints}
+\caption{Ideal endpoints in the Poincar\'e disk.
+(a) A lifted $g$-geodesic for $g\in\mathcal N$ and its auxiliary
+hyperbolic line share both endpoints.
+(b,c) The hyperbolic lines with endpoints $\{a,b\}$ and $\{c,d\}$
+cross exactly when the pairs are linked.}
+\label{fig:endpoints}
+\end{figure}"
+U017,12,sections/05-currents/10-currents.tex,12,12,92–94,92–94,保留,已核对照版本与定稿，段落和源码一致。,"For nonorientable $M$, regard $\alpha$ as a current $J\alpha$
+for the orientation subgroup of index two. A fundamental domain for linked pairs upstairs is the union
+of two translates of one downstairs. Thus $i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta)$.","For nonorientable $M$, regard $\alpha$ as a current $J\alpha$
+for the orientation subgroup of index two. A fundamental domain for linked pairs upstairs is the union
+of two translates of one downstairs. Thus $i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta)$."
+U017,13,sections/05-currents/10-currents.tex,13,13,96–100,96–100,保留,已核对照版本与定稿，段落和源码一致。,"Write $\tau_*$ for the action of the covering involution $\tau$ on
+currents upstairs. On the representing Radon measures this action
+is $F_\#$, where $F$ is the map on unordered endpoint pairs induced
+by a lift of $\tau$ to $\widetilde M$. Deck invariance makes the
+choice of lift immaterial.","Write $\tau_*$ for the action of the covering involution $\tau$ on
+currents upstairs. On the representing Radon measures this action
+is $F_\#$, where $F$ is the map on unordered endpoint pairs induced
+by a lift of $\tau$ to $\widetilde M$. Deck invariance makes the
+choice of lift immaterial."
+U017,14,sections/05-currents/10-currents.tex,14,14,102–119,102–119,保留,已核对照版本与定稿，段落和源码一致。,"For density on $M$, let $\widehat c$ be a closed curve upstairs
+and $c$ its parametrized projection. We claim that
+$Jc=\widehat c+\tau_*\widehat c$.
+Indeed, the stabilizer of a hyperbolic axis is discrete
+and cyclic, acting by translations since a reflection would fix a
+point. For a two-sided primitive curve the axes split into two
+orbits upstairs. For a one-sided primitive curve the primitive
+period doubles upstairs, and the two equal summands account for
+both traversals downstairs. Further iterates multiply both sides
+equally. If $w_n\widehat c_n\rightharpoonup J\alpha$, averaging
+with the image under $\tau$ gives
+\[
+ J\bigl((w_n/2)c_n\bigr)
+ =\frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)
+ \rightharpoonup J\alpha,
+\]
+since $J\alpha$ is $\tau$-invariant. The endpoint space is
+unchanged, so $(w_n/2)c_n\rightharpoonup\alpha$ downstairs.","For density on $M$, let $\widehat c$ be a closed curve upstairs
+and $c$ its parametrized projection. We claim that
+$Jc=\widehat c+\tau_*\widehat c$.
+Indeed, the stabilizer of a hyperbolic axis is discrete
+and cyclic, acting by translations since a reflection would fix a
+point. For a two-sided primitive curve the axes split into two
+orbits upstairs. For a one-sided primitive curve the primitive
+period doubles upstairs, and the two equal summands account for
+both traversals downstairs. Further iterates multiply both sides
+equally. If $w_n\widehat c_n\rightharpoonup J\alpha$, averaging
+with the image under $\tau$ gives
+\[
+ J\bigl((w_n/2)c_n\bigr)
+ =\frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)
+ \rightharpoonup J\alpha,
+\]
+since $J\alpha$ is $\tau$-invariant. The endpoint space is
+unchanged, so $(w_n/2)c_n\rightharpoonup\alpha$ downstairs."

@@ -1,0 +1,69 @@
+'Grassmannian.Surface.chartDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Microlocal.characteristic_of_weak_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surface.characteristic_of_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surface.wave_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.smoothCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.smoothCone_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.regular_of_empty_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.exists_negative_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.smooth_of_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.smooth_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.smooth_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.invariant_on_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.positivePart_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.derivativeSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.support_of_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.support_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.regular' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.positiveJacobi' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.supportInclusion' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+ROOT Grassmannian.Surface.chartDist | project declarations 108 | monitored declarations 0
+ROOT Grassmannian.Microlocal.characteristic_of_weak_field | project declarations 3 | monitored declarations 0
+ROOT Grassmannian.Surface.characteristic_of_weak | project declarations 178 | monitored declarations 0
+ROOT Grassmannian.Surface.wave_transport | project declarations 161 | monitored declarations 0
+ROOT Grassmannian.Surfaces.smoothCone | project declarations 197 | monitored declarations 0
+ROOT Grassmannian.Surfaces.smoothCone_completion | project declarations 685 | monitored declarations 0
+ROOT Grassmannian.Surfaces.Alternative.regular_of_empty_fiber | project declarations 227 | monitored declarations 0
+ROOT Grassmannian.Surfaces.Alternative.exists_negative_vertical | project declarations 359 | monitored declarations 0
+ROOT Grassmannian.Surfaces.Alternative.smooth_of_cone | project declarations 583 | monitored declarations 1
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity.0.Grassmannian.Surfaces.regular_glue
+ROOT Grassmannian.Surfaces.Alternative.smooth_positive | project declarations 628 | monitored declarations 1
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity.0.Grassmannian.Surfaces.regular_glue
+ROOT Grassmannian.Surfaces.Alternative.smooth_completion | project declarations 935 | monitored declarations 1
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity.0.Grassmannian.Surfaces.regular_glue
+ROOT Grassmannian.Surfaces.Alternative.invariant_on_conjugate | project declarations 751 | monitored declarations 0
+ROOT Grassmannian.Surfaces.positivePart_smooth | project declarations 659 | monitored declarations 0
+ROOT Grassmannian.Surfaces.derivativeSign | project declarations 406 | monitored declarations 0
+ROOT Grassmannian.Surfaces.Alternative.support_of_regular | project declarations 877 | monitored declarations 3
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction.0.Grassmannian.Surfaces.jacobi_angular_box
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction.0.Grassmannian.Surfaces.jacobi_borel_angle
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction.0.Grassmannian.Surfaces.jacobi_local_angle_law
+ROOT Grassmannian.Surfaces.Alternative.support_oriented | project declarations 1119 | monitored declarations 4
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction.0.Grassmannian.Surfaces.jacobi_angular_box
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction.0.Grassmannian.Surfaces.jacobi_borel_angle
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction.0.Grassmannian.Surfaces.jacobi_local_angle_law
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity.0.Grassmannian.Surfaces.regular_glue
+ROOT Grassmannian.Surfaces.Alternative.propagate | project declarations 620 | monitored declarations 1
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity.0.Grassmannian.Surfaces.regular_glue
+ROOT Grassmannian.Surfaces.regular | project declarations 886 | monitored declarations 3
+  Grassmannian.Surfaces.regular
+  Grassmannian.Surfaces.externalSingularSupport
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity.0.Grassmannian.Surfaces.regular_glue
+ROOT Grassmannian.Surfaces.positiveJacobi | project declarations 1011 | monitored declarations 7
+  Grassmannian.Surfaces.positiveJacobi
+  Grassmannian.Surfaces.regular
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction.0.Grassmannian.Surfaces.jacobi_angular_box
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction.0.Grassmannian.Surfaces.jacobi_borel_angle
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction.0.Grassmannian.Surfaces.jacobi_local_angle_law
+  Grassmannian.Surfaces.externalSingularSupport
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity.0.Grassmannian.Surfaces.regular_glue
+ROOT Grassmannian.Surfaces.supportInclusion | project declarations 1128 | monitored declarations 8
+  Grassmannian.Surfaces.supportInclusion
+  Grassmannian.Surfaces.regular
+  Grassmannian.Surfaces.positiveJacobi
+  Grassmannian.Surfaces.externalSingularSupport
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity.0.Grassmannian.Surfaces.regular_glue
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction.0.Grassmannian.Surfaces.jacobi_angular_box
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction.0.Grassmannian.Surfaces.jacobi_borel_angle
+  _private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction.0.Grassmannian.Surfaces.jacobi_local_angle_law

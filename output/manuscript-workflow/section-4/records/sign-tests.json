@@ -1,0 +1,6 @@
+{
+  "noncommuting_products": 25,
+  "trace_sign_exact_tests": 4624,
+  "resonance_sign_tests": 16384,
+  "interpretation": "Exact rational identities for product order and det/trace signs. Finite floating-point checks for both signs of b and beta. These are checks of the written arithmetic, not proofs of the nonlinear dynamics or applicability of external theorems."
+}

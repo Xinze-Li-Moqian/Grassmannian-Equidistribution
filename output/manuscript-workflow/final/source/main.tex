@@ -1,0 +1,100 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% Supply Unicode mappings for large mathematical symbols when available.
+\ifdefined\pdfglyphtounicode
+  \InputIfFileExists{glyphtounicode-cmr.tex}{}{}
+\fi
+
+\usepackage[letterpaper,hmargin=1.13in,vmargin=1in,headheight=14pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[colorlinks,bookmarksnumbered]{hyperref}
+
+\definecolor{ReferenceBlue}{HTML}{0060FF}
+\hypersetup{
+  allcolors=black,
+  citecolor=ReferenceBlue,
+  linkcolor=ReferenceBlue,
+  pdfauthor={Xinze Li and Yangyang Li},
+  pdftitle={A C\unichar{8734}-closing lemma and equidistribution of closed geodesics on surfaces}
+}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{notation}[theorem]{Notation}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{1}
+\hypersetup{bookmarksdepth=3}
+\makeatletter
+\def\subsection{\@startsection{subsection}{2}%
+  \z@{.5\linespacing\@plus.2\linespacing}{.15\linespacing}%
+  {\normalfont\bfseries}}
+\def\subsubsection{\@startsection{subsubsection}{3}%
+  \z@{.48\linespacing\@plus.15\linespacing}{.12\linespacing}%
+  {\normalfont\itshape}}
+\makeatother
+
+\input{macros}
+
+\title[Closing lemma and equidistribution of closed geodesics]{A $C^\infty$-closing lemma and equidistribution of closed geodesics on surfaces}
+\author{Xinze Li and Yangyang Li}
+
+\begin{document}
+
+\begin{abstract}
+Let $M$ be a closed connected smooth surface, possibly
+nonorientable. For a Baire-generic smooth Riemannian metric $g$
+on $M$ there is a sequence of closed geodesics whose symmetrized
+orbital measures, summed and divided by the total length, converge
+weakly to the Liouville probability measure on $S^gM$. Given
+any smooth metric and any unit tangent vector, we can therefore
+perturb the metric arbitrarily little in $C^\infty$ so that the
+prescribed vector still has unit length and lies on a periodic orbit.
+
+For a generic metric admitting conjugate points, this convergence
+holds for every sequence of closed geodesics equidistributed on $M$.
+The proof uses a support theorem valid for every metric. If a probability
+measure on $S^gM$ is invariant under the geodesic flow and velocity
+reversal and projects to normalized area, its support contains every
+vector whose geodesic has conjugate points.
+
+For a generic metric in the interior of the set of metrics without
+conjugate points, we find geometrically distinct closed geodesics
+whose symmetrized orbital probabilities converge individually to
+the same limit.
+\end{abstract}
+
+\maketitle
+
+\begingroup
+\hypersetup{linkcolor=black}
+\small
+\tableofcontents
+\unskip
+\endgroup
+
+\input{sections/01-introduction/index}
+\input{sections/02-preliminaries/index}
+\input{sections/03-conjugate-points/index}
+\input{sections/04-rigidity/index}
+\input{sections/05-currents/index}
+\input{sections/06-selection/index}
+\input{sections/07-consequences/index}
+
+\input{references}
+\end{document}

@@ -1,0 +1,68 @@
+# 当前发布与核验
+
+**Overleaf main 已核对至 6c32e7e。** 论文第 18 页新增双曲与椭圆周期轨道的对照图。使用[最新稿](return-models/final/main.pdf)、[59 个 TeX 文件](return-models/final/source.zip)、[图 9 矢量版](return-models/final/figure-9.pdf)与[六页报告](return-models/final/report.pdf)。[离线对照](return-models/final/review.html)可以从新图进入 TikZ 或检查接触形式、正文和符号。
+
+[验收说明](return-models/REPORT.md) · [独立审阅包](return-models/final/review-package.zip) · [校验值](return-models/DELIVERY.sha256) · [恢复步骤](return-models/RESUME.md) · [写作规范](STYLE.md) · [单元](units.csv) · [图件](assets.csv)
+
+核对当前源码可在本目录运行以下命令。发现差异时请先保护新的编辑，按列出的文件和单元回查依赖。
+
+~~~sh
+python3 return-models/verify.py --compare ../../overleaf
+~~~
+
+本层清单的最近比较起点为 ff02169，符号修订累计比较起点为 8296035。工作目录中的旧报告和旧版源文件包均保留。
+
+## 历史版本 ff02169
+
+符号修订后的[42 页论文](notation/final/main.pdf)、[原报告](notation/REPORT.md)、[历史单元](notation/units.csv)、[历史图件](notation/assets.csv)、[当时的工作包](notation/final/review-package.zip)及[校验清单](notation/DELIVERY.sha256)保留于 notation 目录。使用下列命令可核验该轮交付及本轮起点。
+
+~~~sh
+python3 notation/verify.py --compare return-models/base/source
+~~~
+
+## 历史版本 8296035
+
+以下记录仅适用于上次交付，旧版 final 目录保留以便追溯。该轮使用的[规范](final/records/STYLE.md)、[单元表](final/records/units.csv)和[图件表](final/records/assets.csv)已单独归档。
+
+已发布版本为 82960356bfc2f3bece24550aa5fa7a97b8588a78。以 [回读记录](final/published.json) 和 [输入文件表](final/inputs.csv) 为准。独立 Overleaf 仓库和备份只用于检验，不需要它们即可阅读或编译。主仓库没有提交。
+
+- 先读[三页验收报告](final/report.pdf)或[带证据链接的报告](REPORT.md)。[离线对照](final/review.html) 内嵌原稿和定稿 PDF。在浏览器打开可按章节、单元、公式标签、图号、文献和关键词检索。使用逐词着色时，原稿橙色、定稿绿色。拆分和合并的段落只作原文并列。内嵌 PDF 在新标签页打开，部分阅读器可能忽略页码参数，可按显示的页码直接定位。
+- [可编译源码](final/source.zip) 只含定稿 57 个 TeX 文件，解压后 main.tex 在根目录。[审读说明](final/records/STYLE.md) 和所有检查材料均不参与论文编译。请勿把整个审读工作包导入 Overleaf。
+- 完整工作包保留各轮原件。打包副本不含个人路径记录、预先存在的工作区差异和 Git 凭证，日志中只将用户目录和随机临时目录替换成占位词。原始日志保留在本地。校验表按打包后的实际字节计算。
+- 各单元目录的 main.pdf 和 main.log 是当时全文快照，后续章节可能尚未修订。U003 与 U018 的旧日志各有一次下游欠满页，终审均已消除。各次复开前的版本在 checks/history。单元 review.md 末尾是定稿索引。
+
+## 离线核验
+
+在解压出来的工作包根目录运行。Python 3.9 及以上，只使用标准库。不会修改论文、调用网络或推送仓库。
+
+~~~sh
+python3 verify_delivery.py
+~~~
+
+要比较另一个源码目录，使用同一命令并在末尾加上 `--compare` 和包含 main.tex 的目录路径。已知包内可用的例子如下。
+
+~~~sh
+python3 verify_delivery.py --compare final/source
+~~~
+
+包内 CHECKSUMS.sha256 覆盖每个被打包的文件，清单本身除外。脚本还会比较各版输入、两份清单、25 组稿件和规范散列、逐段文本、图件归属、主结果、编号和无编号陈列及行内数学位置、目录文件、回读构建、页面图像和交互稿内嵌的两份 PDF。它只验证一致性，数学审读结论与限制另见 [REFEREE.md](REFEREE.md)、[ISSUES.md](ISSUES.md)、[SOURCES.md](SOURCES.md)。
+
+## 从零编译
+
+在可编译源码解压后的根目录运行，指定一个新的输出目录。默认引擎为 pdfLaTeX。参考文献直接由 references.tex 提供，无外部数据库。
+
+~~~sh
+mkdir build
+latexmk -norc -pdf -interaction=nonstopmode -halt-on-error -file-line-error -outdir=build main.tex
+pdflatex -interaction=nonstopmode -halt-on-error -file-line-error -output-directory=build main.tex
+~~~
+
+本轮用 TeX Live 2026。最后一次额外编译前后核对 main.aux、main.toc、main.out。不同时间生成的 PDF 可以有不同散列。验收用文字、图像、命名目标和链接逐项比较。TeX Live 中的可选字符映射文件若缺失，导言区会跳过，影响部分符号的复制。用其他字体或 TeX 版本重编，分页也可能变化。
+
+## 有后续作者改动时
+
+1. 在新目录克隆[现有 Overleaf 项目](https://www.overleaf.com/project/6b1db90be7923ed7e3c571b0)的 Git 仓库。读远端 HEAD，同时对照本地源树和本轮输入表。以前述命令的 `--compare` 检查两个目录。变化时会列出新增、缺失或修改的路径，返回非零状态。先另存双方修改，不要把旧快照直接覆盖到远端或工作树。
+2. 从 main.tex 重新展开输入，查 [单元表](final/records/units.csv) 的 source、anchor 和 verified_hash，及[图件表](final/records/assets.csv) 的 host_file、input_at、sha256。定位时优先语义标签，原稿位置用 baseline_source 与 baseline_span。旧路径或编号改变时保留 ID，新对象从现有最大号后追加。
+3. 重开变动单元及其调用方。可从 [调用位置](final/references.csv)、[标签映射](final/labels.csv)、[书目调用](final/citations.csv) 与[证明依赖](MATH.md) 双向核对。文字中没有显式引用的依赖仍须按证明阅读。宏、总入口、书目、规范变动时另查全部受影响单元。不要把回归检查等同于作者标记。
+4. 每次沿用单个单元的审读、编辑、图件检查、整稿编译、复看与新快照流程。单元版本含当时所有 TeX，若只想还原某段，先在临时目录解压并做三方比较。纯迁移和补锚点版本分别见 [9cb0749](stage1/source.zip) 和 [19ffbac](anchors/source.zip)。
+5. 发布前后按项目 AGENTS.md 复核，独立 Overleaf 仓库正常推送后再读取远端。若发现冲突，隔离该单元和依赖项。包内没有自动发布功能。

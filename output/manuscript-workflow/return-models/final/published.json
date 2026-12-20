@@ -1,0 +1,32 @@
+{
+  "project": "https://www.overleaf.com/project/6b1db90be7923ed7e3c571b0",
+  "branch": "main",
+  "baseline": "ff02169c1362c39c6de66f771c39f9b73adce33c",
+  "pre_push_main": "ff02169c1362c39c6de66f771c39f9b73adce33c",
+  "method": "git push origin main",
+  "pushed": "6c32e7e1ae4530b694a54c5eac5e28b3edb409f6",
+  "post_push_main": "6c32e7e1ae4530b694a54c5eac5e28b3edb409f6",
+  "fresh_clone_commit": "6c32e7e1ae4530b694a54c5eac5e28b3edb409f6",
+  "fresh_clone_tree": "3d26076d002a0c8677980a76ebfd1d093227370a",
+  "prepared_tree": "3d26076d002a0c8677980a76ebfd1d093227370a",
+  "root_github_commit_unchanged": "40da05f988ccd1039558c91a0aecd14435335520",
+  "tracked_tex_files": 59,
+  "other_tracked_files": 0,
+  "baseline_preserved_files": 57,
+  "clean_rebuild": true,
+  "stable": {
+    "aux": "8d9da06d624c614b969325c5166352917427f6bc445bc5c866bb65bbf3e74719",
+    "out": "fed98b12862ca2858b7ea848656a75b76ae5ca32ac94b66df33e8dd61aca2843",
+    "toc": "625970018811741bd568af1a2434a6ea933b27e9c81a6a7052d9d2c8d00513fa"
+  },
+  "matched_rendered_pages": 43,
+  "matched_named_destinations": 214,
+  "matched_link_regions": 350,
+  "same_text": true,
+  "rebuild_pdf_sha256": {
+    "remote": "a98905966d902b115aa249de90285dcc42e5fb25749da107a7e5b160ae94e5df",
+    "stock": "b9b8b80f14284f84595ca94fc108b6245a188cbdbc347430abc0d47f3e766145"
+  },
+  "published_source_zip_sha256": "b71c48604f6c0728aad9e3596fcd5a7101402a96f767f0e4bca529d9fc54c8d6",
+  "delivery_pdf_sha256": "0beb242810d9a1971a3cd627e4e7c9daab708d4d004ade2fc9ea15808e8459e5"
+}

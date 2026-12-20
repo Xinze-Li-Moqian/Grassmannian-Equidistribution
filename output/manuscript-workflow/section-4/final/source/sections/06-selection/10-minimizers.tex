@@ -1,0 +1,100 @@
+\subsection{Minimizers in a fixed class}\label{sec:minimizers}
+We begin on an arbitrary closed surface. As in
+Section~\ref{sec:currents}, we take classes up to inversion
+and allow powers.
+
+\begin{lemma}\label{lem:unique-minimizer}
+For $h\in\mathcal O$ each nontrivial free homotopy class $c$ has a
+unique closed geodesic $\gamma_c(h)$ up to translation and reversal
+of the parameter. Its symmetrized orbital measure depends weakly
+continuously on $h$.
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{lem:minimizing} a representative exists and all
+geodesic representatives minimize length. Suppose two such
+representatives $\gamma_1,\gamma_2$ have different images. After
+relabelling, choose a smooth function $f\ge0$ supported away from
+$\gamma_1$ and positive somewhere on $\gamma_2$
+(Figure~\ref{fig:perturbation}). For small $\varepsilon>0$ the metric
+$h_\varepsilon=e^{-2\varepsilon f}h$ still belongs to $\mathcal O$.
+Since $h_\varepsilon=h$ near $\gamma_1$, this curve remains
+a geodesic of the same length. Yet $\gamma_2$, whether or not
+it remains geodesic, is now a shorter competitor. This contradicts
+Lemma~\ref{lem:minimizing} for $h_\varepsilon$.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/06-selection/10-minimizers/10-perturbation}
+\caption{Local conformal perturbation (schematic).
+(a) Two hypothetical minimizers in the same free homotopy class.
+(b) Shrinking the metric on the shaded patch shortens $\gamma_2$
+while leaving a neighborhood of $\gamma_1$ unchanged.}
+\label{fig:perturbation}
+\end{figure}
+
+If the images agree, cover the first curve by finitely many
+compact embedded subarcs. Their preimages on the parameter circle
+of the second curve form a finite closed cover, so one contains
+an interval. The unit tangents therefore agree somewhere up to
+sign. Uniqueness for the geodesic equation identifies the orbits,
+and equality of lengths fixes the multiplicity.
+
+If $h_n\to h$ in $\mathcal O$, uniform comparison of norms and
+minimality imply $\Len{h_n}(c)\to\Len{h}(c)>0$. Parametrize the
+representatives at constant speed on $[0,1]$. Their initial velocities
+lie in a compact subset of $TM$. By continuous dependence for the
+geodesic equation, every subsequence has a further subsequence
+converging in $C^1$ to a closed $h$-geodesic. Short joining
+segments give a homotopy between uniformly close loops, so the
+limit still represents $c$. By uniqueness, \eqref{eq:orbital}
+gives the same measure for every such limit. Since the speeds
+converge to $\Len{h}(c)>0$, normalizing the velocities and using
+radial identification gives the asserted weak continuity.
+\end{proof}
+
+In particular, $\mathcal O$ is empty when $\chi(M)\ge0$
+(cf.\ Hopf \cite{Hopf}). If $h\in\mathcal O$, the universal cover
+is a plane by the proof of Lemma~\ref{lem:minimizing}, excluding
+$\chi(M)>0$.
+
+On the torus or Klein bottle take a nonidentity
+central deck transformation $\delta$ (on the Klein bottle take
+$a^2$ in the presentation $aba^{-1}=b^{-1}$). By centrality the
+smooth function $x\mapsto d_h(x,\delta x)$ descends to $M$.
+Choose a lift $x$ of a maximum point. By the first variation of
+distance, the terminal velocity of the unique geodesic segment
+from $x$ to $\delta x$ is the image of its initial velocity under
+$\dd\delta_x$. The segment thus projects
+to a closed geodesic. By Lemma~\ref{lem:minimizing}
+its length is minimal in the class of $\delta$. Since every
+segment from $x$ to $\delta x$ projects to a loop in this class,
+the displacement is constant. Every point is then a maximum
+and so lies on a closed geodesic in the same class, contrary to
+Lemma~\ref{lem:unique-minimizer}.
+
+For $h\in\mathcal O$, a nontrivial class $c$ and smooth $f$,
+let $h_s=e^{2sf}h$ for small $s$. We can differentiate
+$\Len{h_s}(c)$ without differentiating $\gamma_c(h_s)$.
+Using $\gamma_c(h)$ as a competitor in $h_s$ and $\gamma_c(h_s)$
+as a competitor in $h$ gives
+\[
+ \int_{\gamma_c(h_s)}(1-e^{-sf})\,\dd s_{h_s}
+ \le \Len{h_s}(c)-\Len{h}(c)\le
+ \int_{\gamma_c(h)}(e^{sf}-1)\,\dd s_h .
+\]
+Divide by $s$, reversing the inequalities for $s<0$. Both
+integrands after division converge uniformly to $f$. For the
+varying curve on the left we also use weak continuity in
+Lemma~\ref{lem:unique-minimizer}. Thus both bounds tend to
+$\int_{\gamma_c(h)} f\,\dd s_h$.
+
+For the family
+$g_t=e^{2t\cdot f}g$, where $f=(f_1,\ldots,f_m)$ and
+$t\cdot f=\sum_i t_i f_i$, we apply this argument in each
+coordinate direction at $t$ to obtain
+\begin{equation}\label{eq:length-variation}
+ \partial_{t_i}\Len{g_t}(c)
+ =\int_{\gamma_c(g_t)}f_i\,\dd s_{g_t}
+ =\int_M f_i\,\dd(\pi_\#\orbmeas{\gamma_c(g_t)})
+ \qquad(g_t\in\mathcal O).
+\end{equation}

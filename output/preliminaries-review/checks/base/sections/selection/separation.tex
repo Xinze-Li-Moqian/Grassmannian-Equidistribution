@@ -1,0 +1,148 @@
+\subsection{From individual tests to a single measure}\label{sec:separation}
+
+For a fixed $g\in\BaseSet$, the geodesic in \eqref{eq:witness}
+may still depend on the test and the error. By
+Lemma~\ref{lem:orbit-projection}, each arclength average is an
+integral against a projected orbit probability.
+Convex separation allows us to pass from these individual averages
+to one probability measure with the prescribed projection.
+
+\newcommand{\xinzeReviewText}{\normalfont\sffamily\scriptsize\bfseries
+  \color{red}Reviewed\\by Xinze\\19 Dec 2026\\16:47 EST}
+\newcommand{\xinzeReviewNote}{%
+  % Anchor to the left edge of the text on both odd and even pages.
+  \vadjust{\vbox to 0pt{\kern-\baselineskip
+    \hbox{\llap{\parbox[t]{\marginparwidth}{\raggedleft\xinzeReviewText}%
+      \hspace{\marginparsep}}}\vss}}}
+
+\begin{proposition}\label{prop:base}
+For every $g\in\BaseSet$\xinzeReviewNote{}
+there exists a probability measure
+\[
+  \sigma\in\overline{\operatorname{conv}}
+    \{\symorb\gamma:\gamma\text{ is a nondegenerate closed }g\text{-geodesic}\}
+  \quad\text{such that}\quad \pi\push\sigma=\AreaProbElement g.
+\]
+The closure is taken in the \weakstar{} topology of $\Prob(S^gM)$.
+\end{proposition}
+\begin{proof}
+Fix $g\in\BaseSet$ and let
+\[
+ K:=\overline{\operatorname{conv}}
+   \{\symorb\gamma:\gamma\text{ is a nondegenerate closed }g\text{-geodesic}\}.
+\]
+By the definition of $\BaseSet$, we have $g\in\AdmissibleSet{\varphi_1}{1}$.
+Thus there exists a nondegenerate closed $g$-geodesic $\gamma$,
+so that $\symorb\gamma\in K$ and $K\ne\varnothing$.
+
+By Lemma~\ref{lem:weak-compactness}, $K$ is compact and convex,
+and so is its image $\pi\push K$. We claim that
+\[
+ \AreaProbElement g\in\pi\push K.
+\]
+Suppose, to the contrary, that 
+\[
+    \AreaProbElement g\notin\pi\push K.
+\]
+We work in $C(M,\R)^*$ with its \weakstar{} topology. By the Hahn--Banach separation theorem, there exists a \weakstar{} continuous linear functional $\Lambda:C(M,\R)^*\longrightarrow\R$
+such that
+\[
+ \sup_{\sigma\in K}\Lambda(\pi\push\sigma)
+      <\Lambda(\AreaProbElement g).
+\]
+Since $\bigl(C(M,\R)^*,w^\star\bigr)^*\cong C(M,\R)$, there exists $\varphi\in C(M,\R)$ such that
+\[
+ \Lambda(\mu)=\int_M \varphi\,\dd\mu
+ \qquad\text{for all }\mu\in C(M,\R)^*.
+\]
+Consequently,
+\[
+    \sup_{\sigma\in K}\int_M \varphi\,\dd(\pi\push\sigma)
+       <\frac{1}{\Ar g}\int_M \varphi\,\areaform g.
+\]
+Denote $\delta$ the gap as in Figure~\ref{fig:separation},
+\[
+ \delta:=\frac{1}{\Ar g}\int_M \varphi\,\areaform g
+          -\sup_{\sigma\in K}\int_M \varphi\,\dd(\pi\push\sigma)>0.
+\]
+
+\begin{figure}[!htb]
+\centering
+\input{figures/separation}
+\caption{The shaded region shows the two integrals as $\sigma$
+ranges over $K$. Blue points correspond to $\pi\push\symorb\gamma$.
+The red point is obtained by integrating the same functions against
+$\AreaProbElement g$. Only the horizontal gap $\delta$ matters.
+The auxiliary function $\psi\in C(M,\R)$ supplies the vertical coordinate.}
+\label{fig:separation}
+\end{figure}
+
+The function $\varphi$ need not belong to the countable family
+$\{\varphi_j\}_{j\geq1}$ fixed in Notation~\ref{not:base-set}. We show that
+the same strict inequality holds for some $\varphi_j$.
+
+By uniform density, choose $\varphi_j$ such that
+$\norm{\varphi-\varphi_j}_\infty<\delta/3$. Since both measures have mass one,
+for every $\sigma\in K$ we have
+\begin{equation}\tag{*}\label{eq:separation-bound}
+ \begin{aligned}
+ &\int_M \varphi_j\,\AreaProbElement g-\int_M \varphi_j\,\dd(\pi\push\sigma)\\
+ &=\int_M \varphi\,\AreaProbElement g-\int_M \varphi\,\dd(\pi\push\sigma)\\
+ &\quad+\int_M(\varphi_j-\varphi)\,\AreaProbElement g
+        +\int_M(\varphi-\varphi_j)\,\dd(\pi\push\sigma)\\
+ &\geq\delta-2\norm{\varphi-\varphi_j}_\infty\\
+ &>\frac{\delta}{3}.
+ \end{aligned}
+\end{equation}
+Choose $n$ with $1/n<\delta/3$. Since $g\in\AdmissibleSet{\varphi_j}{1/n}$,
+there exists a nondegenerate closed $g$-geodesic $\gamma$ satisfying
+\eqref{eq:witness} for $\varphi_j$ and $\varepsilon=1/n$. Taking
+$\sigma=\symorb\gamma$ in \eqref{eq:separation-bound} contradicts
+this inequality. Hence $\AreaProbElement g\in\pi\push K$, as claimed.
+\end{proof}
+
+\begin{corollary}\label{cor:base-support}
+Let $g\in\BaseSet$\xinzeReviewNote{} and let $\sigma$ be as in Proposition~\ref{prop:base}.
+Then $\sigma\in\AreaLifts_g$ and
+\[
+ \supp\sigma\subseteq\NondegClosure{g}.
+\]
+\end{corollary}
+\begin{proof}
+By Proposition~\ref{prop:base} and the metrizability in
+Lemma~\ref{lem:weak-compactness}(i), there are finite convex combinations
+\[
+ \sigma_n=\sum_{i=1}^{N_n}a_{n,i}\symorb{\gamma_{n,i}}\weak\sigma,
+ \qquad a_{n,i}\geq0,\qquad \sum_{i=1}^{N_n}a_{n,i}=1,
+\]
+where each $\gamma_{n,i}$ is a nondegenerate closed $g$-geodesic.
+Each $\sigma_n$ is a probability measure. Since each
+$\symorb{\gamma_{n,i}}$ is invariant under the geodesic flow and
+velocity reversal, linearity of pushforward gives, for every $t\in\R$,
+\[
+ \begin{aligned}
+ (\geoflow gt)\push\sigma_n
+ &=\sum_{i=1}^{N_n}a_{n,i}(\geoflow gt)\push\symorb{\gamma_{n,i}}
+ =\sigma_n,\\
+ R\push\sigma_n
+ &=\sum_{i=1}^{N_n}a_{n,i}R\push\symorb{\gamma_{n,i}}
+ =\sigma_n.
+ \end{aligned}
+\]
+Both maps are continuous. Passing to the weak limit by
+Lemma~\ref{lem:weak-compactness}(ii), we obtain
+\[
+ (\geoflow gt)\push\sigma=\sigma,\qquad R\push\sigma=\sigma.
+\]
+Together with $\pi\push\sigma=\AreaProbElement g$ from
+Proposition~\ref{prop:base}, this gives $\sigma\in\AreaLifts_g$.
+
+Since velocity reversal preserves nondegeneracy, each
+$\symorb{\gamma_{n,i}}$ gives full mass to $\NondegClosure{g}$.
+Thus $\sigma_n(\NondegClosure{g})=1$. By the Portmanteau theorem,
+\[
+ 1=\limsup_{n\to\infty}\sigma_n(\NondegClosure{g})
+ \leq\sigma(\NondegClosure{g})\leq1.
+\]
+Hence $\supp\sigma\subseteq\NondegClosure{g}$.
+\end{proof}

@@ -1,0 +1,157 @@
+\section{Introduction}\label{sec:intro}
+
+Let $M$ be a closed connected smooth surface, possibly
+nonorientable. A sequence of closed geodesics may spend the
+correct fraction of its length in every disk while missing most
+directions there. On a flat torus take horizontal circles at
+equidistributed heights. One can ask whether a different choice
+of closed geodesics samples both points and tangent directions
+according to Riemannian volume, and how much freedom to vary
+the metric is needed to obtain this conclusion.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/sampling}
+\caption{Two sequences equidistributed on the square torus.
+Finite samples appear on the left and limiting angular
+distributions in $D$ on the right. Counting both orientations,
+the fraction of the arclength inside $D$ whose direction belongs
+to $I=[\pi/8,3\pi/8]$ tends to zero in (a) and to $1/8$ in (b).}
+\label{fig:sampling}
+\end{figure}
+
+Write $\Met^\infty(M)$ for the space of smooth Riemannian
+metrics with the $C^\infty$ topology. For any prescribed $g_0$
+put
+\[
+          \Fam_{g_0}=\{e^{2u}g_0:u\in C^\infty(M,\R)\}.
+\]
+We write $\Fam$ for any such class, with its relative topology.
+By a generic property we mean one holding on a residual set in
+the specified space. The same set of metrics will work in all
+the statements below.
+
+Let $\pi:S^gM\to M$ be the unit tangent bundle, $\geoflow gt$
+the geodesic flow and $R(x,v)=(x,-v)$ the reversal. We use the
+area element $\dd\Ar g$, the area $\Ar g$ and the probabilities
+\[
+  \alpha_g=\frac{\dd\Ar g}{\Ar g},\qquad
+  \dd\LiouvilleProb g=\frac{\dd\Liouville g}{2\pi\Ar g}
+    =\frac{\dd\Ar g}{\Ar g}\,\frac{\dd\theta}{2\pi},
+\]
+where $\theta$ is the angle in a local orthonormal frame.
+For an oriented closed geodesic parametrized by arclength,
+write $L=\Len g(\gamma)>0$ for its length and put
+\begin{equation}\label{eq:orbits}
+ \posorb\gamma=\frac1L\int_0^L\delta_{(\gamma(t),\dot\gamma(t))}\,\dd t,
+ \qquad
+ \symorb\gamma=\frac{\posorb\gamma+R_\#\posorb\gamma}{2},
+ \qquad \orbmeas\gamma=L\symorb\gamma .
+\end{equation}
+Write $\Prob(Y)$ for the Borel probabilities on a compact
+metric space $Y$. The first two measures in \eqref{eq:orbits}
+are probabilities. A measure or distribution is
+\emph{even} if it is invariant under $R$. We compare different
+unit bundles by identifying each unit vector with its positive
+ray in $\Rays=(TM\setminus0)/\R_{>0}$. All convergence of
+finite measures on these compact bundles is weak convergence.
+
+\begin{theorem}[Equidistribution in every conformal class]\label{thm:main}
+There exists a dense $G_\delta$ set $\mathcal R\subset\Met^\infty(M)$
+such that $\mathcal R\cap\Fam$ is dense in every $\Fam$.
+For each $g\in\mathcal R$ there is a sequence of oriented
+primitive closed $g$-geodesics $\gamma_j$, with repetitions allowed,
+such that, writing $L_j=\Len g(\gamma_j)$,
+\begin{equation}\label{eq:prefix}
+     \frac{\sum_{j=1}^N L_j\posorb{\gamma_j}}{\sum_{j=1}^N L_j}
+                   \weak\LiouvilleProb g .
+\end{equation}
+The same sequence satisfies
+$\sum_{j=1}^N\orbmeas{\gamma_j}/\sum_{j=1}^N L_j\weak\LiouvilleProb g$.
+\end{theorem}
+
+One may even prescribe the metric and all its derivatives at
+finitely many points. More generally, for a closed set $P$ meeting
+every smooth immersed arc in a set of arclength zero, put
+\[
+ \Fam_{g_0,P}=\{e^{2u}g_0:u\in C^\infty(M,\R),\
+                      u\text{ vanishes to all orders on }P\}.
+\]
+The same set $\mathcal R$ meets every $\Fam_{g_0,P}$ in a dense
+$G_\delta$. See Section~\ref{sec:jets}.
+
+In particular periodic vectors are dense in $S^gM$ for
+$g\in\mathcal R$. This immediately allows a nearby initial
+vector to be made periodic by a conformal perturbation. The
+next statement distinguishes two ways of prescribing the
+initial vector itself.
+
+\begin{theorem}[Smooth closing]\label{cor:closing-lemma}
+Given any $g$ and $(x,v)\in S^gM$, there are smooth $g_j\to g$
+in $C^\infty$ and $T_j>0$ with
+\[
+       (g_j)_x(v,v)=1,\qquad \geoflow{g_j}{T_j}(x,v)=(x,v).
+\]
+Moreover, for every $\Fam$ there is a dense $G_\delta$ set
+$\mathcal D_{\Fam}\subset\Rays$ such that for every $g\in\Fam$
+and every $(x,v)\in S^gM$ whose ray belongs to $\mathcal D_{\Fam}$
+we can choose all $g_j$ in $\Fam$.
+\end{theorem}
+
+The second assertion holds for all rays on the sphere, projective
+plane and torus (Corollary~\ref{cor:transversal}). We impose no
+upper bound on the periods and no localization condition on the
+perturbations.
+
+Our two other results address different obstructions to
+\eqref{eq:prefix}. Let $\Conj$ be the set of metrics admitting
+conjugate points, let $\Noc$ be its complement and put
+\[
+   \Conj_{\Fam}=\Conj\cap\Fam,\qquad
+   \IntN_{\Fam}=\operatorname{Int}_{\Fam}(\Noc\cap\Fam).
+\]
+Write $\mathcal P_g$ for the even flow-invariant probabilities
+with projection $\alpha_g$.
+
+\begin{theorem}[Rigidity of the projection]\label{thm:rigidity}
+For $g\in\mathcal R\cap\Conj$, every even flow-invariant
+distribution is determined by its projection. In particular
+$\mathcal P_g=\{\LiouvilleProb g\}$. For such a metric, if
+a sequence of even invariant probabilities projects to measures
+converging to $\alpha_g$, the sequence itself converges to
+$\LiouvilleProb g$.
+\end{theorem}
+
+Theorem~\ref{thm:criterion} gives a fixed-metric hypothesis for
+this conclusion. It suffices, for instance, that on some nonempty
+open subset of the conjugate region periodic orbits isolated at
+their marked periods be dense. We give an analytic example in
+Section~\ref{sec:closing} where periodic vectors are dense
+everywhere yet the projected area has many even invariant lifts.
+
+\begin{theorem}[Individual oriented orbits]\label{thm:individual}
+For every $\Fam$ and \emph{every} $g\in\IntN_{\Fam}$ there are
+geometrically distinct oriented primitive hyperbolic closed
+geodesics $\gamma_j$ such that
+\[
+                     \posorb{\gamma_j}\weak\LiouvilleProb g .
+\]
+For $g\in\mathcal R\cap\Noc$ the same assertion holds with
+any even flow-invariant probability in place of $\LiouvilleProb g$.
+\end{theorem}
+
+The full-space interior of $\Noc$ lies in the union of the
+relative interiors above. The second assertion holds in
+particular for generic metrics in each $\IntN_{\Fam}$.
+The two assertions use different quantifiers. Neither requires
+uniform hyperbolicity or ergodicity of Liouville measure.
+We will also obtain a criterion for symmetrized equidistribution
+on an arbitrary closed surface in terms of actual self-intersections.
+See Corollary~\ref{cor:count}.
+
+\begingroup
+\definecolor{IntroGreen}{HTML}{005A36}
+\color{IntroGreen}
+\hypersetup{allcolors=IntroGreen}
+\input{sections/01-related}
+\input{sections/01-outline}\par\endgroup

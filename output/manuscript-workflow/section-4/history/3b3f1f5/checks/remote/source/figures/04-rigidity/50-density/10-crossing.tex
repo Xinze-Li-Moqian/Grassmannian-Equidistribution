@@ -1,0 +1,112 @@
+% The arrows on the orbit tails denote transport to D.
+% Left: both ends of the unfolded orbit are represented in the same section.
+\begingroup
+\definecolor{ContBlue}{HTML}{265A86}
+\definecolor{ContRed}{HTML}{AA433B}
+\definecolor{ContGreen}{HTML}{246B63}
+\definecolor{ContMint}{HTML}{8BBEAE}
+\begin{tikzpicture}[x=1bp,y=1bp,line cap=round,line join=round,font=\footnotesize,inner sep=1bp,
+  ptmark/.style={circle,inner sep=0pt,fill=black,draw=white,minimum size=3.7bp,line width=.4bp},
+  panel/.style={anchor=base},
+  plane/.style={top color=ContMint!16,bottom color=ContMint!50,draw=ContGreen,line width=.56bp},
+  stab/.style={ContBlue,line width=1.02bp}, unst/.style={ContRed,line width=1.02bp}]
+% Top row. Both orbits are shown in the same bundle by radial identification.
+\begin{scope}[shift={(0,165)}]
+  \tikzset{old/.style={black!68,line width=1.02bp,dash pattern=on 3.6bp off 2.25bp},
+    new/.style={black!93,line width=1.14bp},
+    guide/.style={black!38,line width=.43bp,dash pattern=on 1.8bp off 2bp}}
+  \coordinate (z0) at (145,39.957);
+  \coordinate (zh) at (153,27.565);
+  % The tangents of the ellipses at the section point to the right.
+  \draw[old] (z0) arc[start angle=-60,end angle=120,x radius=84bp,y radius=37bp];
+  \draw[new] (zh) arc[start angle=-60,end angle=120,x radius=100bp,y radius=49bp];
+  \draw[old,-latex] (61,104.043) arc[start angle=120,end angle=193,x radius=84bp,y radius=37bp];
+  \draw[new,-latex] (53,112.435) arc[start angle=120,end angle=193,x radius=100bp,y radius=49bp];
+  \draw[old] (103,72) ++(193:84bp and 37bp) arc[start angle=193,end angle=300,x radius=84bp,y radius=37bp];
+  \draw[new] (103,70) ++(193:100bp and 49bp) arc[start angle=193,end angle=300,x radius=100bp,y radius=49bp];
+  \draw[old,-latex] (103,72) ++(67:84bp and 37bp) arc[start angle=67,end angle=82,x radius=84bp,y radius=37bp];
+  \draw[new,-latex] (103,70) ++(62:100bp and 49bp) arc[start angle=62,end angle=77,x radius=100bp,y radius=49bp];
+  \node[black!70] at (81,97) {$\Gamma$};
+  \node at (81,126) {$\Gamma_h$};
+  % A fixed transverse disk, with a magnified view on the right.
+  \draw[guide] (171.5,28)--(188,26)--(284,89);
+  \draw[guide] (154,6)--(295,15);
+  \begin{scope}[shift={(149,34)},x={(1bp,-.50bp)},y={(0bp,1bp)}]
+    \shadedraw[plane,fill opacity=.86] plot[domain=0:360,samples=100,variable=\t]
+        ({23*cos(\t)},{26*sin(\t)}) -- cycle;
+  \end{scope}
+  \node[ContGreen] at (136,54) {$\Sigma$};
+  \draw[old] (103,72) ++(276:84bp and 37bp) arc[start angle=276,end angle=300,x radius=84bp,y radius=37bp];
+  \draw[new] (103,70) ++(279:100bp and 49bp) arc[start angle=279,end angle=300,x radius=100bp,y radius=49bp];
+  \node[ptmark] at (z0) {};
+  \node[ptmark] at (zh) {};
+  \node[above left=1.8bp] at (z0) {$z$};
+  \node[below=2bp] at (zh) {$z_h$};
+  \shadedraw[plane] (337,57) ellipse (68bp and 52bp);
+  \node[ContGreen] at (397,94) {$\Sigma$};
+  \node[ptmark] at (325,74){};
+  \node[ptmark] at (349,40){};
+  \node[above left=1.5bp] at (325,74) {$z$};
+  \node[below right=1.5bp] at (349,40) {$z_h$};
+  \node[anchor=west,black!72] at (331,74) {$\Phi_g(z)=z$};
+  \node[anchor=east] at (343,40) {$\Phi_h(z_h)=z_h$};
+  \node[panel] at (200,-13) {(a) Periodic orbits and their fixed points on $\Sigma$};
+\end{scope}
+ \begin{scope}
+  % A section through z, with two short arcs of the local manifolds.
+  \shadedraw[plane] (14,1)--(86,19)--(103,116)--(31,98)--cycle;
+  \node[ContGreen] at (76,27) {$\Sigma$};
+  \coordinate (Z) at (59,59);
+  \coordinate (A) at (74,88);
+  \coordinate (B) at (78,54);
+  \coordinate (Q) at (192,55);
+  \draw[unst] (42,14) ..controls (50,36) and (55,48)..(Z)
+    ..controls (63,70) and (70,81)..(A) ..controls (78,95) and (80,101)..(83,105);
+  \draw[stab] (29,66)..controls (41,65) and (50,62)..(Z)
+    ..controls (68,56) and (73,55)..(B) --(88,52);
+  \node[ContBlue,left=2bp] at (23,66) {$W^s_{\mathrm{loc}}(z)$};
+  \node[ContRed] at (50,88) {$W^u_{\mathrm{loc}}(z)$};
+  \node[ptmark] at (Z) {};
+  \node[above left=3.7bp] at (Z) {$z$};
+  \draw[unst,-latex] (A)..controls (98,96) and (119,115.25)..(145.75,110);
+  \draw[unst] (145.75,110)..controls (171,104.75) and (192,89.5)..(Q);
+  \draw[stab,-latex] (B)..controls (88,20) and (127.25,7)..(150.375,7.625);
+  \draw[stab] (150.375,7.625)..controls (173.5,8.25) and (192,25)..(Q);
+  \node[above=3bp,ContRed] at (134,113) {forward};
+  \node[below=3bp,ContBlue] at (141,6) {backward};
+  \foreach \n in {A,B}\node[ptmark] at (\n){};
+  \shadedraw[plane,fill opacity=.84] (192,55) ellipse (35bp and 15bp);
+  \draw[stab] (162,54) .. controls (174,57) and (183,56)..(Q)
+                     .. controls (201,54) and (211,53)..(222,56);
+  \draw[unst] (181,42.5)--(203,67.5);
+  \node[ptmark] at (Q) {};
+  \node[above left=1bp] at (Q) {$q$};
+  \node[ContGreen] at (221,71) {$D$};
+  \node[panel] at (109,-16) {(b) Finite-time transport to $D$};
+ \end{scope}
+ \begin{scope}[shift={(337,58)}]
+  \shadedraw[plane] (0,0) ellipse (68bp and 52bp);
+  \node[ContGreen] at (62,35) {$D$};
+  % The original crossing is at the center of D in both views.
+  \draw[stab,dash pattern=on 3bp off 2bp,line width=.86bp]
+    (-61,-6)..controls (-41,6) and (-19,4)..(0,0)
+      ..controls (19,-4) and (43,-6)..(61,4);
+  \draw[unst,dash pattern=on 3bp off 2bp,line width=.86bp]
+    (-20,-45)..controls (-18,-27) and (-9,-19)..(0,0)
+      ..controls (9,19) and (10,30)..(20,46);
+  \draw[stab] (-57,9)..controls (-37,20) and (-8,19)..(14,14)
+     ..controls (36,9) and (48,16)..(59,21);
+  \draw[unst] (-3,-47)..controls (-2,-20) and (5,-4)..(14,14)
+     ..controls (23,32) and (28,35)..(36,40);
+  \node[ptmark] at (0,0){};
+  \node[above left=1.7bp] at (0,0) {$q$};
+  \node[ptmark] at (14,14){};
+  \node[below right=2.4bp] at (14,14) {$q_h$};
+  \node[left,ContBlue] at (-70,10) {$a_h$};
+  \node[left,ContBlue] at (-70,-7) {$a_g$};
+  \node[above,ContRed] at (20,51) {$b_g$};
+  \node[above,ContRed] at (39,45) {$b_h$};
+  \node[panel] at (0,-74) {(c) Persistence of the crossing};
+ \end{scope}
+\end{tikzpicture}%
+\endgroup

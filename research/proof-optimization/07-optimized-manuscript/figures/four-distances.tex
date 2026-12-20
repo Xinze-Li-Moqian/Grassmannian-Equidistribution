@@ -1,0 +1,40 @@
+\begingroup
+\definecolor{B}{HTML}{265A86}
+\definecolor{R}{HTML}{AA433B}
+\definecolor{G}{HTML}{246B63}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line cap=round,line join=round,
+ axis/.style={line width=1.1bp},
+ crossline/.style={G,line width=.9bp},
+ disk/.style={line width=.5bp,black!55}]
+\path[use as bounding box] (0,-12) rectangle (445,131);
+\begin{scope}[shift={(83,66)}]
+\draw[disk] (0,0) circle (55bp);
+\draw[axis,B] (118:55) node[above] {$a^+$} -- (242:55) node[below] {$a^-$};
+\draw[axis,R] (62:55) node[above] {$b^+$} -- (298:55) node[below] {$b^-$};
+\draw[B!45,line width=.62bp] (118:55)--(62:55) (242:55)--(298:55);
+\draw[R!75,densely dashed,line width=.62bp] (118:55)--(298:55) (242:55)--(62:55);
+\draw[crossline] (186:55)--(24:55) node[right=4bp] {$\ell$};
+\draw[black!65,line width=.6bp] (147:55) node[left=3bp] {$\ell'$}--(83:55);
+\draw[axis,B] (118:55) arc (118:242:55);
+\draw[axis,R] (-62:55) arc (-62:62:55);
+\end{scope}
+\node[align=left,B] at (215,85) {like signs};
+\node[align=left,R!85!black] at (215,55) {unlike signs};
+\draw[B!65] (190,74)--(240,74);
+\draw[R!85!black,densely dashed] (190,44)--(240,44);
+\begin{scope}[shift={(349,66)}]
+\draw[disk] (0,0) circle (55bp);
+\draw[axis,B] (118:55) node[above] {$a^+$} -- (242:55) node[below] {$a^-$};
+\draw[axis,B] (118:55) arc (118:242:55);
+\foreach \a in {55,31,16} {
+  \draw[R,line width=.7bp] (\a:55)--(-\a:55);
+}
+\draw[axis,R] (-16:55) arc (-16:16:55);
+\draw[crossline] (202:55)--(6:55);
+\node[B,anchor=east] at (-26,26) {$A$};
+\node[R] at (17,-31) {$\tau^j A$};
+\draw[R,line width=.45bp,-{Latex[length=3bp]}] (32,-30)--(47,-18);
+\fill[R] (55,0) circle (1.45bp) node[right=4bp] {$\tau^+$};
+\end{scope}
+\end{tikzpicture}
+\endgroup

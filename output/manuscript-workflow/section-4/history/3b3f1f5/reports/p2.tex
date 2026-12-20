@@ -1,0 +1,23 @@
+\Title{criterion}{从支撑信息到刚性判据}{§§4.1–4.3 \quad / \quad 引理 4.1、定义 4.2、引理 4.3 与命题 4.4}
+\Block{§4.1\quad 先确定需要解析性的对象}{第 16–18 页}
+\para{命题 3.1 给出的 $\mathcal K_g\subseteq\supp\mu$ 只保证与该集合相交的开集有正质量。为确定质量，修订稿在定向曲面上立即调用引理 3.8。}
+\[
+ u=(F-1)/2=\sum_{k\ge1}\mu_k,\qquad Xu=0,\qquad u_0=0,\qquad
+ \mu=1+2\operatorname{Re}u .
+\]
+\para{常分布等于它的零模，故一旦证明常值性，便有 $u=0$。起初不能沿渐近轨道比较这个分布的点值。流盒先把问题化为两个横向变量的 Fourier 变换。底变量上的系数仅可测，分部积分留给角变量。}
+\para{固定三个时刻后，依频率方向选一个时刻，角向相位导数对每个 $k>0$ 同时有下界 $k+c|\xi|$。光滑截断只需控制到第 $L$ 阶，有限 Taylor 多项式保留这些导数。求和损失一阶衰减，取 $L=n+4$ 后仍留有二维可积的 $(1+|\xi|)^{-3}$。}
+\Block{§4.2\quad 解析不变量为何还需额外的动力学约束}{第 18–21 页}
+\sample{\oldtag}{In a flow box, an invariant function is determined by its restriction to a transverse disk. Each return to the disk preserves this restriction.}
+\sample{\newtag}{For instance, the map $(x,y)\mapsto(x/2,2y)$ preserves $xy$, which vanishes on both axes.}
+\para{两条局部特征轴上的值还不能确定附近的解析函数。由此引入回返的流形分支。接触形式先由 $\alpha_z=(\dd\pi_z)^*v^\flat$ 定义。变时返回多出 $+\dd\tau$，再取外微分得到截面保面积。它既限制乘子谱，也为引理 4.7 的积分恒等式提供依据。}
+\Block{§4.3\quad 一条横截同宿轨道如何强迫唯一性}{第 21–23 页}
+\noindent\begin{minipage}[c]{.524\linewidth}
+\centering\includegraphics[width=\linewidth]{../final/figure-11.pdf}
+\end{minipage}\hfill\begin{minipage}[c]{.45\linewidth}
+\ty{\topic{两张流形上的值}\quad 开性和流不变性把两张弱流形都放在 $\mathcal K_g$ 内。连续性和沿流不变性给出相同的常数 $c$。}
+\vspace{7pt}
+\ty{\topic{从交点到开邻域}\quad 解析性允许提出最低次项 $u-c=y^m B(x,y)$。先在横截回返弧上 $y\ne0$ 处除法，再取极限，才得到 $B(x_n,0)=0$。不同零点趋于零，与 $B(x,0)\not\equiv0$ 矛盾。}
+\vspace{7pt}
+\ty{\topic{从局部到全局}\quad 离开 $\mathcal K_g$ 后只使用分布。有限个圆周平移的乘积若有最低非零频率，该项不会抵消。由此 $W=S^gM\setminus\supp(u-c)$ 对纤维旋转不变。结合沿流不变性，$W$ 覆盖全丛。}
+\end{minipage}

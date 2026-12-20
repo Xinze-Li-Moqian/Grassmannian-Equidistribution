@@ -1,0 +1,6 @@
+'Grassmannian.Surfaces.Alternative.MarkedApproximation.nondegenerateSequenceIn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.MarkedApproximation.nondegenerateSequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

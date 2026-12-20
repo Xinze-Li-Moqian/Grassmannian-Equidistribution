@@ -1,0 +1,189 @@
+\subsection{Hyperbolic periodic orbits and homoclinic intersections}
+\label{sec:hyperbolic}
+
+In a flow box, an invariant function is determined by its restriction
+to a transverse disk. Each return to the disk preserves this restriction.
+
+\subsubsection{Poincar\'e return maps and multipliers}\label{sec:return-maps}
+To study the flow near a periodic orbit $\Gamma$ of least period
+$T$, fix $p\in\Gamma$ and take a small disk $\Sigma$ through $p$
+transverse to the flow, so that
+\[
+ T_p(S^gM)=T_p\Sigma\oplus\R X(p).
+\]
+For $z$ near $p$ in $\Sigma$, the next intersection with $\Sigma$
+occurs at a time $\tau(z)$ near $T$ (Figure~\ref{fig:return}(a)).
+Indeed, transversality determines this time by the implicit
+function theorem, and shrinking the disk excludes earlier returns.
+The \emph{Poincar\'e return map}
+\[
+ \Phi\colon U\subseteq\Sigma\longrightarrow\Sigma,\qquad
+ z\longmapsto\geoflow{g}{\tau(z)}z
+\]
+is a local diffeomorphism fixing $p$, with inverse given by the
+backward return. Both $\tau$ and $\Phi$ are real analytic when
+the flow and the section are real analytic.
+
+To see why the return preserves area, fix $z=(x,v)\in S^gM$
+and let $v^\flat:=g_x(v,\cdot)\in T_x^*M$ be the metric dual of $v$.
+The canonical contact form $\alpha$ on $S^gM$ is defined by
+$\alpha_z=(\dd\pi_z)^*v^\flat$.
+\[
+ \input{figures/04-rigidity/20-hyperbolic-orbits/20-contact}
+\]
+In terms of the natural pairing,
+\[
+ \alpha_z(\zeta)=\langle v^\flat,\dd\pi_z\zeta\rangle
+                =g_x(v,\dd\pi_z\zeta),\qquad \zeta\in T_z(S^gM).
+\]
+The geodesic vector field $X$ is the Reeb field of $\alpha$.
+Thus $\alpha(X)=1$ and $\Ker(\dd\alpha)=\R X$.
+At each $z\in\Sigma$, the plane $T_z\Sigma$ complements this kernel,
+so $\omega_\Sigma:=(\dd\alpha)|_\Sigma$ is a nondegenerate two-form
+and hence an area form.
+
+For $z\in U$ and $\zeta\in T_z\Sigma$, put $t=\tau(z)$.
+The chain rule in $S^gM$ gives
+\[
+ D_z\Phi(\zeta)=D_z\geoflow{g}{t}(\zeta)
+                +\dd\tau_z(\zeta)\,X(\Phi(z)).
+\]
+For fixed $t$, the Reeb flow satisfies $(\geoflow{g}{t})^*\alpha=\alpha$.
+Applying $\alpha_{\Phi(z)}$ and using $\alpha(X)=1$, we obtain
+\[
+ \alpha_{\Phi(z)}(D_z\Phi(\zeta))=\alpha_z(\zeta)+\dd\tau_z(\zeta),
+ \qquad\text{or equivalently}\qquad
+ \Phi^*(\alpha|_\Sigma)=\alpha|_U+\dd\tau.
+\]
+Since pullback commutes with exterior differentiation and $\dd^2=0$,
+\[
+ \Phi^*\omega_\Sigma=\dd(\alpha|_U+\dd\tau)=\omega_\Sigma|_U
+\]
+(see also \cite[pp.~766--767]{Contreras}).
+At the fixed point $p$, the derivative preserves $(\omega_\Sigma)_p$. Thus
+\[
+ A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma,\qquad
+ \Det D_p\Phi=1.
+\]
+The \emph{multipliers} of $\Gamma$ are the eigenvalues of $A$.
+For the $q$th iterate they are the eigenvalues of $A^q$.
+We call the orbit (or its return) \emph{nondegenerate} if neither
+multiplier is $1$,
+\emph{hyperbolic} if both lie off the unit circle, and
+\emph{elliptic} if they are nonreal and lie on it. An elliptic
+return is \emph{irrational} if neither multiplier is a root of unity.
+
+\subsubsection{Stable and unstable manifolds}\label{sec:weak-manifolds}
+Suppose $\Gamma$ is hyperbolic. Since $\Det A=1$, the multipliers
+are reciprocal and must be real, as a nonreal conjugate pair
+would lie on the unit circle. Label them so that
+$|\lambda_s|<1<|\lambda_u|$. The splitting into contracting
+and expanding directions is
+\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]
+On the section we study convergence to $p$ under iteration.
+For the flow we measure convergence to the orbit as a whole.
+
+\begin{definition}\label{def:weak-manifolds}
+The \emph{weak stable and unstable manifolds} of $\Gamma$ are
+\[
+ \begin{aligned}
+ W^s(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to+\infty\},\\
+ W^u(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to-\infty\}.
+ \end{aligned}
+\]
+A point $q\in(W^s(\Gamma)\cap W^u(\Gamma))\setminus\Gamma$ is
+\emph{homoclinic} to $\Gamma$. The intersection is \emph{transverse} if
+\[
+ T_qW^s(\Gamma)+T_qW^u(\Gamma)=T_q(S^gM).
+\]
+\end{definition}
+
+Both tangent planes contain $X(q)$, so transversality amounts
+to distinct tangent lines on a transverse disk through $q$.
+Write $W^s(p)$ and $W^u(p)$ for the traces of the weak manifolds
+on $\Sigma$. In Figure~\ref{fig:return}(c), $q$ lies on the
+forward tail of a homoclinic orbit. The unstable arc through $q$
+has returned to the section from outside the neighborhood of $p$.
+
+\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/20-hyperbolic-orbits/10-return}
+\caption{Dynamics near a hyperbolic periodic orbit.
+(a) The first return to $\Sigma$.
+(b) The local stable and unstable curves are tangent to $E^s$
+and $E^u$ at $p$.
+(c) A transverse homoclinic point $q$ and its forward returns
+approaching $p$ (here $\lambda_s>0$).}
+\label{fig:return}
+\end{figure}
+
+\subsubsection{Analyticity and persistence of the local curves}\label{sec:local-curves}
+We need analyticity to straighten the stable curve in
+Proposition~\ref{prop:analytic} and continuous dependence to
+preserve a transverse crossing in Section~\ref{sec:density}.
+
+\begin{lemma}\label{lem:local-curves}
+For a sufficiently small neighborhood of a hyperbolic fixed point
+$p$ of $\Phi$, the points whose forward iterates remain in this
+neighborhood and converge to $p$ form a local stable curve
+$W^s_{\mathrm{loc}}(p)$ tangent to $E^s$. Backward iterates give
+$W^u_{\mathrm{loc}}(p)$ tangent to $E^u$. Both curves are real
+analytic for analytic $\Phi$ and vary continuously in $C^1$
+under $C^1$ perturbations of $\Phi$.
+\end{lemma}
+
+\begin{proof}
+Following \cite[Sections~1--2]{AbbondandoloMajer}, we solve for
+the whole forward orbit given the stable component of its initial
+point. The fixed point persists by the implicit function theorem
+since $A-I$ is invertible. Center each map at its fixed point
+and write $x_j=x_j^s+x_j^u$ using the original splitting.
+To impose convergence to zero, work
+in the space $c_0$ of null sequences in $\R^2$ with the supremum
+norm. For a nearby return $\Psi$ consider the map into $E^s\times c_0$
+\[
+ x\longmapsto\bigl(x_0^s,(x_{j+1}-\Psi(x_j))_{j\ge0}\bigr).
+\]
+It is $C^1$ jointly in $x$ near zero and in the $C^1$ map $\Psi$
+fixing zero, by uniform continuity of $D\Psi$ on a closed disk.
+
+At $(x,\Psi)=(0,\Phi)$ the derivative in $x$ is invertible.
+Indeed, for $x_{j+1}-Ax_j=y_j$ the conditions $x_0^s=a$ and
+$x_j^u\to0$ determine the unique solution
+\[
+ x_j^s=A_s^j a+\sum_{i=0}^{j-1}A_s^{j-1-i}y_i^s,\qquad
+ x_j^u=-\sum_{i=j}^\infty A_u^{j-1-i}y_i^u.
+\]
+Here $A_s=A|_{E^s}$ and $A_u=A|_{E^u}$. The powers of $A_s$ and
+$A_u^{-1}$ decay geometrically, so both sums tend to zero for
+$y\in c_0$ and define bounded operators on $c_0$.
+
+Setting the nonlinear map equal to $(a,0)$ selects precisely the
+small forward orbits tending to zero with $x_0^s=a$. By the implicit
+function theorem their initial points form a graph over $E^s$
+varying continuously in $C^1$ with $\Psi$. For $\Psi=\Phi$ the
+linearized solution with $y=0$ has $x_0^u=0$, giving tangency to
+$E^s$ (Figure~\ref{fig:return}(b)).
+
+For analytic $\Phi$, its power series at zero converges absolutely
+on a smaller ball. Applied componentwise, the series converges
+with the same bounds in the supremum norm on $c_0$. The analytic
+implicit function theorem thus gives an analytic graph. For the
+unstable curve apply the argument to the inverse return.
+\end{proof}
+
+Flowing the local curves gives the weak manifolds.
+Indeed, an orbit approaching $\Gamma$ in forward time eventually
+meets $\Sigma$ on each circuit. If the disk is small enough that
+$\overline\Sigma\cap\Gamma=\{p\}$, the only possible limit point
+of these returns is $p$. Hence they eventually lie on
+$W^s_{\mathrm{loc}}(p)$.
+Conversely, if the returns converge to $p$, their return times
+tend to $T$. Continuity of the flow on bounded time intervals
+then gives convergence to $\Gamma$ between returns.
+The backward flow gives the unstable case.

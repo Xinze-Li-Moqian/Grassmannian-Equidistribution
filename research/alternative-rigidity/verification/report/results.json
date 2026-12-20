@@ -1,0 +1,29 @@
+{
+  "pages": 10,
+  "passes": 2,
+  "issues": [],
+  "mismatches": [],
+  "source": "d979d7908b5af902719e6d98452b24a1a95a1cb4c4f9c8e821ab2d510d12723c",
+  "pdf": "e11f0311bac47b91f0eebd78b761e3ee691d1bc4e3d8169665e88c036f30f884",
+  "command": [
+    "xelatex",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "-file-line-error",
+    "-shell-restricted",
+    "report.tex"
+  ],
+  "characters": [
+    1002,
+    1305,
+    1301,
+    1010,
+    1467,
+    1206,
+    1091,
+    1343,
+    1177,
+    1251
+  ],
+  "bookmarks": 26
+}

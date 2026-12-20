@@ -1,0 +1,273 @@
+{
+  "Grassmannian.theorem13": {
+    "source": {
+      "Grassmannian.External.GenericJets": [
+        "Grassmannian.Paper.Theorem_1_3.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SelectPrimeMark",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SelectGenericJets",
+        "Grassmannian.External.GenericJets"
+      ],
+      "Grassmannian.External.Homoclinics": [
+        "Grassmannian.Paper.Theorem_1_3.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.OrientedMark",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Homoclinics.Transversality",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Homoclinics.Point",
+        "Grassmannian.External.Homoclinics"
+      ],
+      "Grassmannian.External.LiStaffa": [
+        "Grassmannian.Paper.Theorem_1_3.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SelectPrimeMark",
+        "Grassmannian.Paper.Preliminaries.GenericBase",
+        "Grassmannian.External.LiStaffa"
+      ],
+      "Grassmannian.External.SingularSupport": [
+        "Grassmannian.Paper.Theorem_1_3.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SelectPrimeMark",
+        "Grassmannian.Paper.Theorem_1_3.Corollary_3_2.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Corollary_3_2.LengthFraction",
+        "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity",
+        "Grassmannian.External.SingularSupport"
+      ],
+      "Grassmannian.External.StableGraph": [
+        "Grassmannian.Paper.Theorem_1_3.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.DescendUniqueness",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.StableChart",
+        "Grassmannian.External.StableGraph"
+      ],
+      "Grassmannian.External.UniqueContinuation": [
+        "Grassmannian.Paper.Theorem_1_3.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.DescendUniqueness",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Continuation",
+        "Grassmannian.External.UniqueContinuation"
+      ],
+      "Grassmannian.External.WhitneyApproximation": [
+        "Grassmannian.Paper.Theorem_1_3.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticApproximation",
+        "Grassmannian.External.WhitneyApproximation"
+      ],
+      "Grassmannian.External.WhitneyEmbedding": [
+        "Grassmannian.Paper.Theorem_1_3.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof",
+        "Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticModel",
+        "Grassmannian.External.WhitneyEmbedding"
+      ]
+    },
+    "proof": {
+      "Grassmannian.Surfaces.externalWhitneyEmbedding": [
+        "Grassmannian.theorem13",
+        "Grassmannian.Surfaces.denseRigidity",
+        "Grassmannian.Surfaces.analyticModel",
+        "Grassmannian.Surfaces.externalWhitneyEmbedding",
+        "sorryAx"
+      ],
+      "Grassmannian.Surfaces.externalWhitneyApproximation": [
+        "Grassmannian.theorem13",
+        "Grassmannian.Surfaces.denseRigidity",
+        "_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof.0.Grassmannian.Surfaces.densityOnModel",
+        "Grassmannian.Surfaces.analyticApproximation",
+        "_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticApproximation.0.Grassmannian.Surfaces.coefficient_density",
+        "_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticApproximation.0.Grassmannian.Surfaces.euclidean_approximation",
+        "_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticApproximation.0.Grassmannian.Surfaces.approximate_tests",
+        "Grassmannian.Surfaces.externalWhitneyApproximation",
+        "sorryAx"
+      ],
+      "Grassmannian.Surfaces.externalSingularSupport": [
+        "Grassmannian.theorem13",
+        "Grassmannian.Surfaces.denseRigidity",
+        "_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof.0.Grassmannian.Surfaces.densityOnModel",
+        "Grassmannian.Surfaces.selectPrimeMark",
+        "Grassmannian.Surfaces.conjugateMember",
+        "Grassmannian.Surfaces.conjugate_fraction",
+        "Grassmannian.Surfaces.conjugate_mass",
+        "Grassmannian.Surfaces.supportInclusion",
+        "_private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Proof.0.Grassmannian.Surfaces.supportInclusion_oriented",
+        "Grassmannian.Surfaces.regular",
+        "Grassmannian.Surfaces.externalSingularSupport",
+        "sorryAx"
+      ],
+      "Grassmannian.Surfaces.externalLiStaffa": [
+        "Grassmannian.theorem13",
+        "Grassmannian.Surfaces.denseRigidity",
+        "_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof.0.Grassmannian.Surfaces.densityOnModel",
+        "Grassmannian.Surfaces.selectPrimeMark",
+        "Grassmannian.Surfaces.genericBase",
+        "Grassmannian.Surfaces.externalLiStaffa",
+        "sorryAx"
+      ],
+      "Grassmannian.Surfaces.externalGenericJets": [
+        "Grassmannian.theorem13",
+        "Grassmannian.Surfaces.denseRigidity",
+        "_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof.0.Grassmannian.Surfaces.densityOnModel",
+        "Grassmannian.Surfaces.selectPrimeMark",
+        "Grassmannian.Surfaces.selectGenericJets",
+        "Grassmannian.Surfaces.externalGenericJets",
+        "sorryAx"
+      ],
+      "Grassmannian.Surfaces.externalHomoclinics": [
+        "Grassmannian.theorem13",
+        "Grassmannian.Surfaces.denseRigidity",
+        "_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof.0.Grassmannian.Surfaces.densityOnModel",
+        "Grassmannian.Surfaces.orientedMark",
+        "Grassmannian.Surfaces.homoclinicTransversality",
+        "Grassmannian.Surfaces.homoclinicPoint",
+        "Grassmannian.Surfaces.externalHomoclinics",
+        "sorryAx"
+      ],
+      "Grassmannian.Surfaces.externalStableGraph": [
+        "Grassmannian.theorem13",
+        "Grassmannian.Surfaces.denseRigidity",
+        "_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof.0.Grassmannian.Surfaces.densityOnModel",
+        "Grassmannian.Surfaces.descendUniqueness",
+        "Grassmannian.Surfaces.analyticRigidity",
+        "Grassmannian.Surfaces.stableChart",
+        "_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_2.StableChart.0.Grassmannian.Surfaces.stable_graph_of_diagonal",
+        "Grassmannian.Surfaces.externalStableGraph",
+        "sorryAx"
+      ],
+      "Grassmannian.Surfaces.externalUniqueContinuation": [
+        "Grassmannian.theorem13",
+        "Grassmannian.Surfaces.denseRigidity",
+        "_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof.0.Grassmannian.Surfaces.densityOnModel",
+        "Grassmannian.Surfaces.descendUniqueness",
+        "Grassmannian.Surfaces.analyticRigidity",
+        "Grassmannian.Surfaces.continuation",
+        "Grassmannian.Surfaces.externalUniqueContinuation",
+        "sorryAx"
+      ]
+    }
+  },
+  "Grassmannian.theorem13_alternative": {
+    "source": {},
+    "proof": {}
+  },
+  "Grassmannian.theorem13_via_liStaffa": {
+    "source": {
+      "Grassmannian.External.LiStaffa": [
+        "Grassmannian.Paper.Theorem_1_3.Alternative.SequenceProof",
+        "Grassmannian.External.LiStaffa"
+      ],
+      "Grassmannian.External.SingularSupport": [
+        "Grassmannian.Paper.Theorem_1_3.Alternative.SequenceProof",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.GenericRigidity",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.SupportOnCover",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.SupportBridge",
+        "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction",
+        "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity",
+        "Grassmannian.External.SingularSupport"
+      ]
+    },
+    "proof": {
+      "Grassmannian.Surfaces.externalLiStaffa": [
+        "Grassmannian.theorem13_via_liStaffa",
+        "Grassmannian.Surfaces.externalLiStaffa",
+        "sorryAx"
+      ]
+    }
+  },
+  "Grassmannian.NoWidth.genericLocalIntegralRigidity": {
+    "source": {},
+    "proof": {}
+  },
+  "Grassmannian.theorem13_of_liStaffa": {
+    "source": {
+      "Grassmannian.External.LiStaffa": [
+        "Grassmannian.Paper.Theorem_1_3.Alternative.SequenceProof",
+        "Grassmannian.External.LiStaffa"
+      ],
+      "Grassmannian.External.SingularSupport": [
+        "Grassmannian.Paper.Theorem_1_3.Alternative.SequenceProof",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.GenericRigidity",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.SupportOnCover",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.SupportBridge",
+        "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction",
+        "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity",
+        "Grassmannian.External.SingularSupport"
+      ]
+    },
+    "proof": {}
+  },
+  "Grassmannian.theorem13_via_genericJets": {
+    "source": {
+      "Grassmannian.External.GenericJets": [
+        "Grassmannian.Paper.Theorem_1_3.Alternative.ComparisonJets",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.GenericReturns",
+        "Grassmannian.External.GenericJets"
+      ],
+      "Grassmannian.External.LiStaffa": [
+        "Grassmannian.Paper.Theorem_1_3.Alternative.ComparisonJets",
+        "Grassmannian.Paper.Preliminaries.GenericBase",
+        "Grassmannian.External.LiStaffa"
+      ],
+      "Grassmannian.External.SingularSupport": [
+        "Grassmannian.Paper.Theorem_1_3.Alternative.ComparisonJets",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.GenericRigidity",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.SupportOnCover",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.SupportBridge",
+        "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction",
+        "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity",
+        "Grassmannian.External.SingularSupport"
+      ]
+    },
+    "proof": {
+      "Grassmannian.Surfaces.externalLiStaffa": [
+        "Grassmannian.theorem13_via_genericJets",
+        "Grassmannian.Surfaces.genericBase",
+        "Grassmannian.Surfaces.externalLiStaffa",
+        "sorryAx"
+      ],
+      "Grassmannian.Surfaces.externalGenericJets": [
+        "Grassmannian.theorem13_via_genericJets",
+        "Grassmannian.Surfaces.Alternative.genericNondegeneratePeriods",
+        "Grassmannian.Surfaces.externalGenericJets",
+        "sorryAx"
+      ]
+    }
+  },
+  "Grassmannian.theorem13_of_surface_widths": {
+    "source": {
+      "Grassmannian.External.SingularSupport": [
+        "Grassmannian.Paper.Theorem_1_3.Alternative.CriticalTestDensity",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.ScalarCriterion",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.SingleTest",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.GenericRigidity",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.SupportOnCover",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.SupportBridge",
+        "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction",
+        "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity",
+        "Grassmannian.External.SingularSupport"
+      ]
+    },
+    "proof": {}
+  },
+  "Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums": {
+    "source": {
+      "Grassmannian.External.SingularSupport": [
+        "Grassmannian.Paper.Theorem_1_3.Alternative.GenericRigidity",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.SupportOnCover",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.SupportBridge",
+        "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction",
+        "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity",
+        "Grassmannian.External.SingularSupport"
+      ]
+    },
+    "proof": {}
+  },
+  "Grassmannian.theorem13_via_distributions": {
+    "source": {},
+    "proof": {}
+  },
+  "Grassmannian.Surfaces.Alternative.lowModeSingularSupport": {
+    "source": {},
+    "proof": {}
+  }
+}

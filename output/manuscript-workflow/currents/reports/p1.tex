@@ -1,0 +1,38 @@
+\Title{notation}{Geodesic currents 的记号修订}{引言与第 5–7 节\quad / \quad 定稿 47 页 \quad / \quad 改动 12 份 TeX \quad / \quad 归一化保持不变}
+
+\para{原稿用 $c$ 兼指自由同伦类和计数流。现在取同一类的代表、比较不同度量下的长度、在端点对空间取弱极限时，分别写出所用的对象。第 5 节的两条新定义可由引言第 5 页直接跳转。}
+\[
+ c \ \longmapsto\ \ccur,\qquad
+ \Len{g}(c)=\Len{g}(\ccur)
+     =\frac{\pi}{2}\,i(\ccur,\lu).
+\]
+
+\Block{记号对照}{定义 5.2、5.3、5.4 \quad / \quad 第 34、36 页}
+{\renewcommand{\arraystretch}{1.55}
+\begin{tabularx}{\linewidth}{@{}L{35mm}L{40mm}Y@{}}
+\thd{数学对象}&\thd{原稿}&\thd{定稿与使用范围}\\\midrule
+自由同伦类 & $c$ & $c$，按反向识别，保留遍历次数。\\
+计数流 & $c$ & $\ccur$，无序理想端点对上的点质量之和。\\
+Liouville current & $C_g,\ C_h$ & $\lu,\ \LiouvilleCurrent{h}$，下标是构造流的度量。\\
+标记长度 & $\Len{g}(c)$ & \same。对具体曲线仍写 $\Len{g}(\gamma)$。\\
+面积与面积元 & $\Ar{g},\ \dd\Ar{g}$ & \same。前者是数值，后者用于积分。\\
+Liouville 测度 & $\Liouville{g}$ & \same。在 $S^gM$ 上，总质量为 $2\pi\Ar{g}$。\\
+对称轨道测度 & $\orbmeas{\gamma}$ & \same。两向各半，质量为实际遍历长度。\\
+Liouville 概率 & $\LiouvilleProb{g}$ & \same。总质量为 $1$。\\
+交数 & $i(\alpha,\beta)$ & \same。两个自变量均为流，线对有序。\\
+自交 & $i(c,c)$ & $i(\ccur,\ccur)$，沿幂次按平方缩放。\\
+带权逼近 & $w_n c_n\rightharpoonup C_g$ & $w_n\cncur\rightharpoonup\lu$，以紧支连续函数检验。\\
+变度量的长度 & $\Len{g_t}(C_g)$ & $\Len{g_t}(\lu)$，$g$ 固定，$g_t$ 随参数改变。\\
+覆盖群与周期元 & $\Gamma,\ \delta$ & \same。两次提升分别用 $\delta_1,\delta_2$。\\
+轨道跟踪容差 & $\delta$ & $\varepsilon$，与同节的覆盖变换区分。\\
+\end{tabularx}\par}
+\Block{源码中的两条新宏}{\texttt{macros.tex}}
+\begingroup\color{heading}\ttfamily\fontsize{10.2}{15}\selectfont
+\verb|\newcommand{\CountingCurrent}[1]{\eta_{#1}}|\par
+\verb|\newcommand{\LiouvilleCurrent}[1]{\mathcal{L}_{#1}}|\par
+\endgroup
+\Note{原有的 \texttt{\string\Len}、\texttt{\string\Ar}、\texttt{\string\Liouville}、\texttt{\string\LiouvilleProb} 和 \texttt{\string\orbmeas} 均保持原定义。嵌套下标写入新宏的参数，例如 \texttt{\string\CountingCurrent\{c\_\{n(m)\}\}} 排成 $\CountingCurrent{c_{n(m)}}$。}
+\Block{阅读顺序}{建议先核对三处}
+\ty{第 34–35 页给出原始类、幂次与定向双覆盖的计数方式。第 36–38 页从横截密度推到交数，再推到相交质量下界。第 41–42 页在同一列流上评价不同的长度泛函。}
+
+\Note{完整对照表含 21 项用法。对照文件另列 16 处交数，以及四处形似配对、实为复指数中虚数单位的 $i$。}

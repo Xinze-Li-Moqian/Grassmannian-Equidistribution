@@ -1,0 +1,36 @@
+\Title{count}{一条闭测地线怎样给出计数流}{§5.1\quad / \quad 第 33–35 页\quad / \quad 原定义保留交数约定，另列计数流的定义}
+\para{固定辅助双曲度量。万有覆盖上的每条无向双曲直线由两个不同的理想端点确定。记其无序对空间为 $\mathcal G$，覆盖群为 $\Gamma$。定义 5.2 仍以紧支连续函数检验弱收敛。}
+
+\begin{center}
+\resizebox{.82\linewidth}{!}{\input{../final/source/figures/05-currents/10-currents/10-endpoints}}
+\end{center}
+\vspace{-6pt}
+\Note{论文图 16。蓝、红两线的端点为 $\{a,b\}$、$\{a',b'\}$。两线相交当且仅当端点交错。左图中 $g$ 测地线与双曲线共端点。}
+
+\Block{一条提升计一次}{定义 5.3}
+\para{取原始类 $c$ 的闭双曲测地线，选一条提升 $\ell$。左陪集枚举所有不同的提升。求和号中的 $\delta_{a\ell}$ 是在 $a\ell$ 的无序端点对上的单位点质量。}
+\[
+ \ccur=\sum_{[a]\in\Gamma/\operatorname{Stab}_\Gamma(\ell)}
+             \delta_{a\ell}.
+\]
+\para{任何反向作用于轴的等距都有不动点，覆盖群的自由作用排除这种情况。稳定子在轴上构成离散平移群。单侧原始闭测地线的生成元反转横向，沿轴仍然是平移。}
+
+\para{换一条提升只置换求和项。紧集中的所有直线都经过某个公共紧球，而一段紧的周期弧只有有限个平移像与该球相交。因此点质量之和在局部有限。}
+\Block{满周期记录遍历次数}{一般类与幂次}
+\para{走 $m$ 周时，令 $\delta$ 表示满周期的覆盖变换。$\langle\delta\rangle$ 在轴稳定子中指数为 $m$。每条轴恰好出现 $m$ 次。}
+\[
+ \CountingCurrent{c^m}=
+ \sum_{[a]\in\Gamma/\langle\delta\rangle}\delta_{a\ell}
+ =m\ccur,\qquad
+ i(\CountingCurrent{c^m},\CountingCurrent{c^m})=m^2 i(\ccur,\ccur).
+\]
+\para{交数在两个变量上分别线性。另一个独立的因子来自线对的次序。一个普通横截自交的两支交换次序后仍计一次，因此对原始曲线贡献 $2$，对 $m$ 重遍历贡献 $2m^2$。}
+
+\Block{定向双覆盖怎样下降}{保留投影中的全部遍历}
+\[
+ \underbrace{Jc=\widehat c+\tau_*\widehat c}_{\text{原稿}}
+ \qquad\longrightarrow\qquad
+ \underbrace{J\ccur=\CountingCurrent{\widehat c}
+       +\tau_*\CountingCurrent{\widehat c}}_{\text{定稿}} .
+\]
+\para{$J$ 限制群作用而保持表示测度不变。双侧原始曲线的提升分属两族。单侧时两项相同，而上方的原始周期投影恰走两周。交错线对的基本域在覆盖空间中扩大一倍，交数也乘 $2$。对合平均后，底空间的逼近权重为 $w_n/2$。}

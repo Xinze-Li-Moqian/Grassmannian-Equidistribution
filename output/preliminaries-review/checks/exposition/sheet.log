@@ -1,0 +1,441 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.1)  19 DEC 2026 23:12
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**sheet.tex
+(./sheet.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/size10.clo
+File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count275
+\c@section=\count276
+\c@subsection=\count277
+\c@subsubsection=\count278
+\c@paragraph=\count279
+\c@subparagraph=\count280
+\c@figure=\count281
+\c@table=\count282
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pdfpages/pdfpages.sty
+Package: pdfpages 2025/07/23 v0.6g Insert pages of external PDF documents (AM)
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/tools/calc.sty
+Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
+\calc@Acount=\count283
+\calc@Bcount=\count284
+\calc@Adimen=\dimen149
+\calc@Bdimen=\dimen150
+\calc@Askip=\skip51
+\calc@Bskip=\skip52
+LaTeX Info: Redefining \setlength on input line 86.
+LaTeX Info: Redefining \addtolength on input line 87.
+\calc@Ccount=\count285
+\calc@Cskip=\skip53
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/eso-pic/eso-pic.sty
+Package: eso-pic 2025/12/10 v3.0d eso-pic (RN)
+\ESO@tempdima=\dimen151
+\ESO@tempdimb=\dimen152
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+))
+(/Users/moqian/Library/texmf/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count286
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+)
+\Gin@req@height=\dimen153
+\Gin@req@width=\dimen154
+)
+\AM@pagewidth=\dimen155
+\AM@pageheight=\dimen156
+\AM@fboxrule=\dimen157
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pdfpages/pppdftex.def
+File: pppdftex.def 2025/07/23 v0.6g Pdfpages driver for pdfTeX (AM)
+)
+\pdfpages@includegraphics@status=\count287
+\AM@pagebox=\box53
+\AM@global@opts=\toks18
+\AM@pagecnt=\count288
+\AM@toc@title=\toks19
+\AM@lof@heading=\toks20
+\c@AM@survey=\count289
+\AM@templatesizebox=\box54
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count290
+)
+No file sheet.aux.
+\openout1 = `sheet.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 1.
+LaTeX Font Info:    ... okay on input line 1.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 1.
+LaTeX Font Info:    ... okay on input line 1.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 1.
+LaTeX Font Info:    ... okay on input line 1.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 1.
+LaTeX Font Info:    ... okay on input line 1.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 1.
+LaTeX Font Info:    ... okay on input line 1.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 1.
+LaTeX Font Info:    ... okay on input line 1.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 1.
+LaTeX Font Info:    ... okay on input line 1.
+(/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count291
+\scratchdimen=\dimen158
+\scratchbox=\box55
+\nofMPsegments=\count292
+\nofMParguments=\count293
+\everyMPshowfont=\toks21
+\MPscratchCnt=\count294
+\MPscratchDim=\dimen159
+\MPnumerator=\count295
+\makeMPintoPDFobject=\count296
+\everyMPtoPDFconversion=\toks22
+) (/usr/local/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
+e
+))
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+Package: pdflscape 2025-06-23 v0.14 Display of landscape pages in PDF
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.st
+y
+Package: pdflscape-nometadata 2025-06-23 v0.14 Display of landscape pages in PD
+F (HO)
+ (/usr/local/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)
+(/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
+))
+<main.pdf, id=1, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf>
+Package pdftex.def Info: main.pdf  used on input line 1.
+(pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
+<main.pdf, id=3, page=4, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 4>
+Package pdftex.def Info: main.pdf , page4 used on input line 1.
+(pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 4>
+Package pdftex.def Info: main.pdf , page4 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 4>
+Package pdftex.def Info: main.pdf , page4 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 4>
+Package pdftex.def Info: main.pdf , page4 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+<main.pdf, id=4, page=5, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 5>
+Package pdftex.def Info: main.pdf , page5 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 5>
+Package pdftex.def Info: main.pdf , page5 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+<main.pdf, id=5, page=6, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 6>
+Package pdftex.def Info: main.pdf , page6 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 6>
+Package pdftex.def Info: main.pdf , page6 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+<main.pdf, id=6, page=7, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 7>
+Package pdftex.def Info: main.pdf , page7 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 7>
+Package pdftex.def Info: main.pdf , page7 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+<main.pdf, id=7, page=8, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 8>
+Package pdftex.def Info: main.pdf , page8 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 8>
+Package pdftex.def Info: main.pdf , page8 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+<main.pdf, id=8, page=9, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 9>
+Package pdftex.def Info: main.pdf , page9 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 9>
+Package pdftex.def Info: main.pdf , page9 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+<main.pdf, id=9, page=10, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 10>
+Package pdftex.def Info: main.pdf , page10 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 10>
+Package pdftex.def Info: main.pdf , page10 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+<main.pdf, id=10, page=11, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 11>
+Package pdftex.def Info: main.pdf , page11 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 11>
+Package pdftex.def Info: main.pdf , page11 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+<main.pdf, id=11, page=12, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 12>
+Package pdftex.def Info: main.pdf , page12 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 12>
+Package pdftex.def Info: main.pdf , page12 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+<main.pdf, id=12, page=13, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 13>
+Package pdftex.def Info: main.pdf , page13 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 13>
+Package pdftex.def Info: main.pdf , page13 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+<main.pdf, id=13, page=14, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 14>
+Package pdftex.def Info: main.pdf , page14 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 14>
+Package pdftex.def Info: main.pdf , page14 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+<main.pdf, id=14, page=15, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 15>
+Package pdftex.def Info: main.pdf , page15 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 15>
+Package pdftex.def Info: main.pdf , page15 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+<main.pdf, id=15, page=16, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 16>
+Package pdftex.def Info: main.pdf , page16 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 16>
+Package pdftex.def Info: main.pdf , page16 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+<main.pdf, id=16, page=17, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 17>
+Package pdftex.def Info: main.pdf , page17 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 17>
+Package pdftex.def Info: main.pdf , page17 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+<main.pdf, id=17, page=18, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 18>
+Package pdftex.def Info: main.pdf , page18 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 18>
+Package pdftex.def Info: main.pdf , page18 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+<main.pdf, id=18, page=19, 614.295pt x 794.97pt>
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 19>
+Package pdftex.def Info: main.pdf , page19 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 19>
+Package pdftex.def Info: main.pdf , page19 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 4>
+Package pdftex.def Info: main.pdf , page4 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 5>
+Package pdftex.def Info: main.pdf , page5 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 6>
+Package pdftex.def Info: main.pdf , page6 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 7>
+Package pdftex.def Info: main.pdf , page7 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 8>
+Package pdftex.def Info: main.pdf , page8 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 9>
+Package pdftex.def Info: main.pdf , page9 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 10>
+Package pdftex.def Info: main.pdf , page10 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 11>
+Package pdftex.def Info: main.pdf , page11 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 12>
+Package pdftex.def Info: main.pdf , page12 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 13>
+Package pdftex.def Info: main.pdf , page13 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 14>
+Package pdftex.def Info: main.pdf , page14 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 15>
+Package pdftex.def Info: main.pdf , page15 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 16>
+Package pdftex.def Info: main.pdf , page16 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 17>
+Package pdftex.def Info: main.pdf , page17 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 18>
+Package pdftex.def Info: main.pdf , page18 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+File: main.pdf Graphic file (type pdf)
+<use main.pdf, page 19>
+Package pdftex.def Info: main.pdf , page19 used on input line 1.
+(pdftex.def)             Requested size: 153.07657pt x 198.0991pt.
+ [1
+
+
+ <./main.pdf{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.m
+ap}> <./main.pdf> <./main.pdf> <./main.pdf> <./main.pdf> <./main.pdf> <./main.p
+df> <./main.pdf> <./main.pdf> <./main.pdf> <./main.pdf> <./main.pdf> <./main.pd
+f> <./main.pdf> <./main.pdf> <./main.pdf>] (./sheet.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 3098 strings out of 467525
+ 49315 string characters out of 5418983
+ 473431 words of memory out of 5000000
+ 32012 multiletter control sequences out of 15000+600000
+ 627721 words of font info for 40 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 72i,18n,90p,348b,449s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/lo
+cal/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx8.pfb></usr/local/texlive
+/2026/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb></usr/local/texlive/2026/tex
+mf-dist/fonts/type1/public/lm/lmex10.pfb></usr/local/texlive/2026/texmf-dist/fo
+nts/type1/public/lm/lmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/
+public/lm/lmmi5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/l
+mmi6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi7.pfb></
+usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmmi8.pfb></usr/local/t
+exlive/2026/texmf-dist/fonts/type1/public/lm/lmmi9.pfb></usr/local/texlive/2026
+/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2026/texmf-dist
+/fonts/type1/public/lm/lmr6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1
+/public/lm/lmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/l
+mr8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr9.pfb></us
+r/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmri10.pfb></usr/local/te
+xlive/2026/texmf-dist/fonts/type1/public/lm/lmss8.pfb></usr/local/texlive/2026/
+texmf-dist/fonts/type1/public/lm/lmssbx10.pfb></usr/local/texlive/2026/texmf-di
+st/fonts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/t
+ype1/public/lm/lmsy6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public
+/lm/lmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy8.p
+fb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy9.pfb></usr/lo
+cal/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></us
+r/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+
+Output written on sheet.pdf (1 page, 577358 bytes).
+PDF statistics:
+ 231 PDF objects out of 1000 (max. 8388607)
+ 148 compressed objects within 2 object streams
+ 0 named destinations out of 1000 (max. 500000)
+ 91 words of extra memory for PDF output out of 10000 (max. 10000000)
+

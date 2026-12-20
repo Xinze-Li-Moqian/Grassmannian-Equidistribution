@@ -1,0 +1,312 @@
+def Grassmannian.Target13.{u_1, u_2} : (B : Type u_1) →
+  [inst : NormedAddCommGroup B] →
+    [inst_1 : InnerProductSpace ℝ B] →
+      [FiniteDimensional ℝ B] →
+        [Fact (Module.finrank ℝ B = 2)] →
+          (M : Type u_2) →
+            [inst_4 : TopologicalSpace M] →
+              [inst_5 : ChartedSpace B M] →
+                [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] →
+                  [CompactSpace M] →
+                    [T2Space M] →
+                      [SecondCountableTopology M] →
+                        [inst : MeasurableSpace M] → [BorelSpace M] → [ConnectedSpace M] → Prop :=
+fun B [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] M
+    [TopologicalSpace M] [ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] =>
+  ∀ᶠ (g : ↑{g | g.noConjugatePoints}ᶜ) in residual ↑{g | g.noConjugatePoints}ᶜ,
+    (↑g).admissible = {(↑g).liouville} ∧
+      ∀ (γ : ℕ → (↑g).flow.PeriodicTrajectory),
+        ProjectedEquidistributed γ (↑g).base (↑g).areaProbability →
+          Filter.Tendsto (cumulative ⋯ fun j => symmetrizedOrbit (↑g).reverse (γ j)) Filter.atTop (nhds (↑g).liouville)
+theorem Grassmannian.theorem13_alternative.{u_1, u_2} : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Target13 B M :=
+fun {B} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M}
+    [TopologicalSpace M] [ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] =>
+  target_of_generic_input (fun g => PeriodicApproximation g ∧ PairStable g)
+    (Filter.Eventually.and genericPeriodicApproximation genericPairStable) fun g hg h => rigidity g hg h.left h.right
+theorem Grassmannian.NoWidth.rigidity.{u_1, u_2} : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : SmoothMetric B M),
+  ¬g.noConjugatePoints → PeriodicApproximation g → PairStable g → g.admissible = {g.liouville} :=
+fun {B} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M}
+    [TopologicalSpace M] [ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] g hg ha hs =>
+  Decidable.byContradiction fun hf =>
+    Nonempty.casesOn (seed_of_failure g hg ha hf) fun s =>
+      Nonempty.casesOn (band_of_seed s) fun b => Band.impossible b hs
+@denseGδ : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M],
+  let C := {g | ¬g.noConjugatePoints};
+  ∃ W,
+    IsGδ W ∧
+      Dense W ∧
+        ∀ g ∈ W,
+          (↑g).admissible = {(↑g).liouville} ∧
+            ∀ (γ : ℕ → (↑g).flow.PeriodicTrajectory),
+              ProjectedEquidistributed γ (↑g).base (↑g).areaProbability →
+                Filter.Tendsto (cumulative ⋯ fun j => symmetrizedOrbit (↑g).reverse (γ j)) Filter.atTop
+                  (nhds (↑g).liouville)
+def Grassmannian.Surfaces.Alternative.PeriodicApproximation.{u_1, u_2} : {B : Type u_1} →
+  [inst : NormedAddCommGroup B] →
+    [inst_1 : InnerProductSpace ℝ B] →
+      [FiniteDimensional ℝ B] →
+        {M : Type u_2} →
+          [inst_3 : TopologicalSpace M] →
+            [inst_4 : ChartedSpace B M] →
+              [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] →
+                [CompactSpace M] → [T2Space M] → SmoothMetric B M → Prop :=
+fun {B} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] {M} [TopologicalSpace M]
+    [ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] g =>
+  ∀ (p : Surfaces.UnitSphere g), (∃ T, 0 < T ∧ g.flow.toFun T p = p) → p ∈ closure (NondegenerateVectors g)
+def Grassmannian.NoWidth.PairStable.{u_1, u_2} : {B : Type u_1} →
+  [inst : NormedAddCommGroup B] →
+    [inst_1 : InnerProductSpace ℝ B] →
+      [FiniteDimensional ℝ B] →
+        {M : Type u_2} →
+          [inst_3 : TopologicalSpace M] →
+            [inst_4 : ChartedSpace B M] →
+              [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] →
+                [CompactSpace M] → [T2Space M] → SmoothMetric B M → Prop :=
+fun {B} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] {M} [TopologicalSpace M]
+    [ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] g =>
+  ∀ (h : ℕ → SmoothMetric B M) (t : ℕ → ℝ) (x y z w : g.Sphere),
+    Filter.Tendsto h Filter.atTop (nhds g) →
+      Filter.Tendsto (fun n => (g.radialFlow (h n)).toFun (t n) x) Filter.atTop (nhds z) →
+        Filter.Tendsto (fun n => (g.radialFlow (h n)).toFun (t n) y) Filter.atTop (nhds w) →
+          ((x, y), z, w) ∈ closure (observations g.flow)
+structure Grassmannian.NoWidth.Seed.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] (g : SmoothMetric B M) :
+  Type (max u_1 u_2)
+number of parameters: 11
+fields:
+  Grassmannian.NoWidth.Seed.p : g.Sphere
+  Grassmannian.NoWidth.Seed.e : FlowCoordinates g.flow self.p Plane
+  Grassmannian.NoWidth.Seed.Fp : TangentBundle (modelWithCornersSelf ℝ B) M → Plane
+  Grassmannian.NoWidth.Seed.Fc : TangentBundle (modelWithCornersSelf ℝ B) M → ℝ
+  Grassmannian.NoWidth.Seed.sl : ∀ᶠ (y : Plane) in nhds 0,
+      ContMDiffAt (modelWithCornersSelf ℝ Plane) (modelWithCornersSelf ℝ B).tangent (↑⊤) (fun w => ↑(self.e.slice w)) y
+  Grassmannian.NoWidth.Seed.pj : ∀ᶠ (z : TangentBundle (modelWithCornersSelf ℝ B) M) in nhds ↑self.p,
+      ContMDiffAt (modelWithCornersSelf ℝ B).tangent (modelWithCornersSelf ℝ Plane) (↑⊤) self.Fp z
+  Grassmannian.NoWidth.Seed.pe : self.e.project =ᶠ[nhds self.p] fun w => self.Fp ↑w
+  Grassmannian.NoWidth.Seed.cl : ∀ᶠ (z : TangentBundle (modelWithCornersSelf ℝ B) M) in nhds ↑self.p,
+      ContMDiffAt (modelWithCornersSelf ℝ B).tangent (modelWithCornersSelf ℝ ℝ) (↑⊤) self.Fc z
+  Grassmannian.NoWidth.Seed.ce : self.e.clock =ᶠ[nhds self.p] fun w => self.Fc ↑w
+  Grassmannian.NoWidth.Seed.recurs : ∃ t,
+      Filter.Tendsto t Filter.atTop Filter.atTop ∧
+        Filter.Tendsto (fun n => g.flow.toFun (t n) self.p) Filter.atTop (nhds self.p)
+  Grassmannian.NoWidth.Seed.conjugate : g.conjugateDirection self.p
+  Grassmannian.NoWidth.Seed.free : ∀ᶠ (x : Plane) in nhds 0,
+      ∀ (t : ℝ), g.flow.toFun t (self.e.slice x) = self.e.slice x → t = 0
+  Grassmannian.NoWidth.Seed.h : Plane → ℝ
+  Grassmannian.NoWidth.Seed.zero : self.h 0 = 0
+  Grassmannian.NoWidth.Seed.smooth : ∀ᶠ (x : Plane) in nhds 0, ContDiffAt ℝ (↑⊤) self.h x
+  Grassmannian.NoWidth.Seed.reg : fderiv ℝ self.h 0 ≠ 0
+  Grassmannian.NoWidth.Seed.invariant : ∀ᶠ (xy : Plane × Plane) in nhds (0, 0),
+      ∀ (t : ℝ), g.flow.toFun t (self.e.slice xy.1) = self.e.slice xy.2 → self.h xy.1 = self.h xy.2
+constructor:
+  Grassmannian.NoWidth.Seed.mk.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] {g : SmoothMetric B M} (p : g.Sphere)
+    (e : FlowCoordinates g.flow p Plane) (Fp : TangentBundle (modelWithCornersSelf ℝ B) M → Plane)
+    (Fc : TangentBundle (modelWithCornersSelf ℝ B) M → ℝ)
+    (sl :
+      ∀ᶠ (y : Plane) in nhds 0,
+        ContMDiffAt (modelWithCornersSelf ℝ Plane) (modelWithCornersSelf ℝ B).tangent (↑⊤) (fun w => ↑(e.slice w)) y)
+    (pj :
+      ∀ᶠ (z : TangentBundle (modelWithCornersSelf ℝ B) M) in nhds ↑p,
+        ContMDiffAt (modelWithCornersSelf ℝ B).tangent (modelWithCornersSelf ℝ Plane) (↑⊤) Fp z)
+    (pe : e.project =ᶠ[nhds p] fun w => Fp ↑w)
+    (cl :
+      ∀ᶠ (z : TangentBundle (modelWithCornersSelf ℝ B) M) in nhds ↑p,
+        ContMDiffAt (modelWithCornersSelf ℝ B).tangent (modelWithCornersSelf ℝ ℝ) (↑⊤) Fc z)
+    (ce : e.clock =ᶠ[nhds p] fun w => Fc ↑w)
+    (recurs :
+      ∃ t,
+        Filter.Tendsto t Filter.atTop Filter.atTop ∧
+          Filter.Tendsto (fun n => g.flow.toFun (t n) p) Filter.atTop (nhds p))
+    (conjugate : g.conjugateDirection p)
+    (free : ∀ᶠ (x : Plane) in nhds 0, ∀ (t : ℝ), g.flow.toFun t (e.slice x) = e.slice x → t = 0) (h : Plane → ℝ)
+    (zero : h 0 = 0) (smooth : ∀ᶠ (x : Plane) in nhds 0, ContDiffAt ℝ (↑⊤) h x) (reg : fderiv ℝ h 0 ≠ 0)
+    (invariant :
+      ∀ᶠ (xy : Plane × Plane) in nhds (0, 0),
+        ∀ (t : ℝ), g.flow.toFun t (e.slice xy.1) = e.slice xy.2 → h xy.1 = h xy.2) :
+    Seed g
+structure Grassmannian.NoWidth.Band.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] (g : SmoothMetric B M) :
+  Type (max u_1 u_2)
+number of parameters: 11
+fields:
+  Grassmannian.NoWidth.Band.F : Phase × ℝ → g.Sphere
+  Grassmannian.NoWidth.Band.r : ℝ
+  Grassmannian.NoWidth.Band.pos : 0 < self.r
+  Grassmannian.NoWidth.Band.v : Plane
+  Grassmannian.NoWidth.Band.A : Space →L[ℝ] ℝ
+  Grassmannian.NoWidth.Band.C : Space →L[ℝ] ℝ
+  Grassmannian.NoWidth.Band.inK : ∀ (x : Phase), g.conjugateDirection (self.F (x, 0))
+  Grassmannian.NoWidth.Band.move : ∀ (i : ℝ),
+      |i| < self.r → ∀ (t : ℝ) (x : Phase), g.flow.toFun t (self.F (x, i)) = self.F (x + NoWidth.wrap (t • self.v), i)
+  Grassmannian.NoWidth.Band.chart : ∀ (i : ℝ), |i| < self.r → ∀ (x : Phase), LocalChart g (self.F ∘ shift x i)
+  Grassmannian.NoWidth.Band.pairing : ∀ (i : ℝ),
+      |i| < self.r →
+        ∀ (x : Phase) (w : ℝ → Space),
+          w 0 = 0 → ∀ (u : Space), HasDerivAt w u 0 → action g (self.F ∘ shift x i ∘ w) = self.A u + i * self.C u
+  Grassmannian.NoWidth.Band.deck : ∀ (i : ℝ),
+      |i| < self.r →
+        ∀ (x y : Phase), self.F (x, i) = self.F (y, i) → ∀ (a : Phase), self.F (x + a, i) = self.F (y + a, i)
+constructor:
+  Grassmannian.NoWidth.Band.mk.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] {g : SmoothMetric B M}
+    (F : Phase × ℝ → g.Sphere) (r : ℝ) (pos : 0 < r) (v : Plane) (A C : Space →L[ℝ] ℝ)
+    (inK : ∀ (x : Phase), g.conjugateDirection (F (x, 0)))
+    (move : ∀ (i : ℝ), |i| < r → ∀ (t : ℝ) (x : Phase), g.flow.toFun t (F (x, i)) = F (x + NoWidth.wrap (t • v), i))
+    (chart : ∀ (i : ℝ), |i| < r → ∀ (x : Phase), LocalChart g (F ∘ shift x i))
+    (pairing :
+      ∀ (i : ℝ),
+        |i| < r →
+          ∀ (x : Phase) (w : ℝ → Space),
+            w 0 = 0 → ∀ (u : Space), HasDerivAt w u 0 → action g (F ∘ shift x i ∘ w) = A u + i * C u)
+    (deck : ∀ (i : ℝ), |i| < r → ∀ (x y : Phase), F (x, i) = F (y, i) → ∀ (a : Phase), F (x + a, i) = F (y + a, i)) :
+    Band g
+@seed_of_failure : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : SmoothMetric B M),
+  ¬g.noConjugatePoints → PeriodicApproximation g → g.admissible ≠ {g.liouville} → Nonempty (Seed g)
+@band_of_seed : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace B M]
+  [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M] [inst_7 : T2Space M]
+  {g : SmoothMetric B M} [Fact (Module.finrank ℝ B = 2)] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [BorelSpace M] [ConnectedSpace M] (s : Seed g), Nonempty (Band g)
+@Band.meet : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace B M]
+  [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M] [inst_7 : T2Space M]
+  {g : SmoothMetric B M} (b : Band g) [SecondCountableTopology M],
+  PairStable g →
+    ∀ (h : ℝ → SmoothMetric B M),
+      b.RegularStep (Band.timeStep g h) →
+        Filter.Tendsto h (nhds 0) (nhds g) →
+          ∀ {i j : ℝ},
+            i ∈ b.levels →
+              j ∈ b.levels →
+                ∀ (x : Phase),
+                  ∃ᶠ (L : ℝ) in nhdsWithin 0 (Set.Ioi 0),
+                    Filter.Tendsto
+                      (fun n =>
+                        offset b.v (b.field (Band.timeStep g h)) i x L n -
+                          offset b.v (b.field (Band.timeStep g h)) j x L n)
+                      Filter.atTop (nhds 0)
+@Band.affine : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace B M]
+  [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M] [inst_7 : T2Space M]
+  {g : SmoothMetric B M} (b : Band g) [SecondCountableTopology M],
+  PairStable g →
+    ∀ (f : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤),
+      ∃ a c, ∀ i ∈ b.levels, ∫ (x : Torus), f (g.base (b.F (x, i))) ∂phaseLaw = a + i * c
+@Band.exists_nonaffine : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
+  {g : SmoothMetric B M} (b : Band g) {δ : ℝ},
+  0 < δ → δ < b.r → ∃ f, ¬∃ a c, ∀ i ∈ Set.Icc (-δ) δ, ∫ (x : Torus), f (g.base (b.F (x, i))) ∂phaseLaw = a + i * c
+@Band.impossible : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace B M]
+  [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M] [inst_7 : T2Space M]
+  {g : SmoothMetric B M} (b : Band g) [SecondCountableTopology M] [Fact (Module.finrank ℝ B = 2)]
+  [inst_10 : MeasurableSpace M] [BorelSpace M] [ConnectedSpace M], PairStable g → False
+'Grassmannian.theorem13_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.denseGδ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.smoothMetric_baire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surface.exists_direction_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surface.representsOn_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.genericPeriodicApproximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.NoWidth.generic_closed_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.genericPairStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.smooth_lift_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.dense_recurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.slice_recurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.constant_if_critical_recurrent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.seed_at_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.constant_of_no_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.free_patch_of_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.seed_of_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Seed.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Seed.panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Panel.translation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Panel.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Panel.marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Panel.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.strip_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Strip.inK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Strip.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Strip.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Strip.deck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Strip.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.band_of_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.observation_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.equal_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.pair_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.local_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.lift_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.uniform_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.iterate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.offset_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.step_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.action_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.action_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.contact_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.finite_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.normalized_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.FirstOrder.eventually_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.avg_sub_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.integral_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.equal_means' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.firstOrder_of_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.integral_time_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.common_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.affine_of_paired_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.paired_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.affine_of_discrete_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.DiscreteDrift.affine_on_torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Submersion.local_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Submersion.compact_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.LocalChart.base_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.integrated_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.center_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.Torus.exists_singular_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.Torus.singular_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.Torus.central_rank_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.Torus.singular_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.Torus.chart_area_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.Torus.critical_compact_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.Torus.no_bounded_density_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.NoWidth.Band.central_singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.no_bounded_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.exists_nonaffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,209 @@
+\section{Equidistribution, closing and examples}\label{sec:closing}
+
+We first pass from a convex hull of orbit probabilities to a
+sequence of actual geodesics. To close a prescribed ray in a
+conformal class we shall need a separate local perturbation.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+For $g\in\mathcal R$, Corollary~\ref{cor:conj} and
+Theorem~\ref{thm:individual} put $\LiouvilleProb g$ in the closed
+convex hull of the oriented primitive periodic probabilities. In
+the conjugate case use both orientations of each symmetrized orbit.
+
+Use a summable weighted sum of absolute differences on a dense
+sequence in the unit ball of continuous tests to measure weak
+approximation. For each $k\ge1$ choose a finite block with
+length-weighted average within $1/k$ of $\LiouvilleProb g$.
+Indeed, given a finite convex combination with coefficients $a_i$
+and lengths $L_i$, taking $\lfloor na_i/L_i\rfloor$ copies of
+each orbit approximates that combination as $n\to\infty$. Let $b_k$
+be the total length of the block. Repeat each block at least
+once and sufficiently often that the cumulative length after
+stage $k$ is at least $k(1+b_{k+1})$. Completed blocks converge in
+average by splitting off any fixed initial part. An incomplete
+block at stage $k+1$ contributes a fraction at most $1/k$.
+This gives convergence along all prefixes, and symmetrization
+preserves the limit.
+\end{proof}
+
+\subsection{The endpoint of a perturbed geodesic}\label{sec:periods}
+\begin{lemma}\label{lem:move}
+At a primitive periodic ray $d$ for $h$ there exist two smooth
+conformal directions such that the differential of the endpoint,
+with respect to these two parameters and time, has rank three.
+The directions can be supported away from a prescribed closed
+set $P$ as in the introduction. In particular every sufficiently
+nearby ray can be made periodic by a conformal change tending to
+zero with the displacement of the ray.
+\end{lemma}
+\begin{proof}
+Let $T$ be the primitive period. As in Lemma~\ref{lem:witness},
+take a short isolated arc
+of the orbit away from $P$ and the initial point. Use arclength and
+normal coordinates $(s,r)$ there. For two smooth functions
+$\rho_i$ supported inside the arc, put
+$f_i=r\chi(r)\rho_i(s)$ with $\chi=1$ near zero and extend by
+zero in a thin tube. For the metrics $e^{2(b_1f_1+b_2f_2)}h$
+the derivatives of the endpoint at time $T$, modulo the flow
+direction, are the pairs $(j_i(T),j_i'(T))$ where
+\[
+       j_i''+K_h(\gamma(s))j_i=\rho_i(s),\qquad
+       j_i(0)=j_i'(0)=0 .
+\]
+Indeed the variation of the connection on $(v,v)$ is
+$2\dd f_i(v)v-\nabla f_i$. The functions vanish along the orbit
+and their normal derivatives give the forcing. A parallel normal
+on the parameter interval suffices.
+
+If $A(t,s)$ is the homogeneous solution matrix, these columns
+are the integrals of $A(T,s)e_2\rho_i(s)$. The vector
+$A(T,s)e_2$ and its derivative $-A(T,s)e_1$ are independent.
+Choose unit-integral bumps near two sufficiently close distinct
+times so that the two columns are independent. Varying $T$
+supplies the third direction. The implicit function theorem,
+with unknowns $b_1,b_2$ and time, now closes every nearby
+initial ray for a metric arbitrarily close to $h$ as the
+ray tends to $d$.
+\end{proof}
+
+\subsection{Prescribing a ray}
+\begin{proof}[Proof of Theorem~\ref{cor:closing-lemma}]
+Full support of $\LiouvilleProb g$ and Theorem~\ref{thm:main}
+give density of periodic vectors for each $g\in\mathcal R$.
+In particular, for any prescribed $g$ and $z=(x,v)\in S^gM$
+one can take $h_j\to g$ in its conformal class and $h_j$-unit
+periodic vectors $z_j=(x_j,v_j)\to z$.
+
+For unrestricted metric perturbations choose diffeomorphisms
+$F_j\to\id$ with $F_j(x)=x_j$ and $(\dd F_j)_x v=v_j$. In a
+coordinate ball add to the identity a small affine correction
+times a cutoff equal to one near $x$. Then $g_j=F_j^*h_j\to g$
+and $z$ is a unit periodic vector for $g_j$. The same construction
+works simultaneously at finitely many distinct base points by
+using disjoint balls. Even two independent velocities at one
+point can be prescribed. Choose two periodic arcs close to the
+given transverse arcs for the same $h_j$. They meet near $x$,
+and at their crossing the two velocities determine the required
+linear map. The pullback need not preserve the prescribed
+conformal class.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/closing}
+\caption{Moving an initial vector by a prescribed first jet.
+The pullback turns the nearby periodic vector into the specified
+one with its original norm.}
+\label{fig:closing}
+\end{figure}
+
+To stay in $\Fam$, let $W$ be a nonempty relatively open subset
+of $\Fam$ and consider the set
+\[
+    U_W=\bigcup_{h\in W}\periodic(h)\ \subset\ \Rays
+\]
+of positive rays periodic for some $h\in W$. It is dense by
+the first part. It is open even at a ray witnessed
+by a degenerate orbit, since Lemma~\ref{lem:move} gives
+periodicity for every nearby ray by a perturbation in $W$.
+Intersect $U_W$ over a countable basis of nonempty open sets of
+$\Fam$ to obtain $\mathcal D_{\Fam}$. For each of its rays and
+\emph{every} $g\in\Fam$ choose witnessing $h_j\to g$ in that
+class. If $v$ is the $g$-unit representative of the ray, replace
+$h_j$ by $h_j/(h_j)_x(v,v)$. This constant change of scale
+preserves periodicity and makes the prescribed vector unit.
+\end{proof}
+
+\begin{corollary}\label{cor:transversal}
+The same $\mathcal D_{\Fam}$ meets every smooth embedded surface
+in $\Rays$ in a residual subset of that surface. For
+$M=S^2,\mathbb{RP}^2$ or $\mathbb T^2$, every prescribed vector
+admits exact closing in its conformal class.
+\end{corollary}
+\begin{proof}
+On each open patch of the surface we can make some ray
+transverse to the patch for the flow of a metric in $W$.
+Indeed, for a fixed $h\in W$ the plane spanned by $X_h,V$
+cannot be tangent throughout a patch, since $[V,X_h]$ lies
+outside the plane. At a point of disagreement, if $X_h$ is
+tangent then $V$ is transverse. A conformal change to $e^{2u}h$
+replaces the ray field by
+$e^{-u}(X_h+\dd u(N)V)$ with $N$ the positive unit normal
+to the direction in a local frame. A small change in the normal
+derivative suffices. Transversality persists, so take a nearby
+metric in $W$ with dense periodic vectors. A periodic orbit
+in the resulting flow box meets the patch. This proves relative
+density of $U_W$, and openness was proved above.
+
+By uniformization a sphere has a round representative in the
+class, and its rotations act transitively on rays, with local
+sections. On the orientation cover of $\mathbb{RP}^2$ the
+fixed-point-free antiholomorphic involution is conjugate to the
+antipodal map. Indeed, moving an exchanged pair to $0,\infty$
+gives $z\mapsto c/\bar z$ with $c<0$, and scaling gives $c=-1$.
+The rotations descend. Thus in both cases near-identity conformal
+maps send the prescribed ray to a nearby periodic ray. On a torus
+choose a flat representative and its parallel frame. The rays at
+the prescribed angle form an embedded surface. By the first part
+there are arbitrarily close exactly closable rays on this surface,
+and translations move the prescribed ray to them. In each case
+pull back the witnessing metrics and rescale as above.
+\end{proof}
+
+\subsection{Why periodic density alone is insufficient}
+A flat torus already shows that individual symmetrized orbit
+probabilities need not approach Liouville probability without
+a further hypothesis. The direction in a parallel frame is
+constant up to reversal, and the space of antipodal pairs is
+compact. The next example has conjugate points and tests the
+periodic-orbit hypothesis in Theorem~\ref{thm:criterion}.
+Consider the analytic torus
+\[
+     g=\dd r^2+a(r)^2\dd\theta^2,\qquad
+     a(r)=2+\cos r,\qquad r,\theta\in\R/2\pi\mathbb Z .
+\]
+The outer parallel $r=0$ has curvature $1/3$ and length $6\pi$.
+It has conjugate points and every iterate is nondegenerate.
+With $\phi$ measured from the meridian,
+$p=a^2\dot\theta=a\sin\phi$ is conserved.
+
+For $0<p<1$ the angular advance per meridian cycle is
+$\int_0^{2\pi}p/(a\sqrt{a^2-p^2})\,\dd r$, strictly increasing.
+For $1<p<3$ it is four times the integral of the same function
+from $0$ to $\arccos(p-2)$. This is real analytic in $p$ by
+the substitution $\sin(r/2)=\sqrt{(3-p)/2}\sin v$, and diverges
+as $p\downarrow1$ by comparison with the limiting integral near
+$r=\pi$. Thus in both regions rational multiples of $2\pi$ occur
+densely. The corresponding entire regular levels are periodic.
+Using reversal and taking closures gives density in the unit
+bundle.
+
+Nevertheless choose $0\ne\chi\ge0$ smooth with compact support
+in $(0,1)$ and set
+\[
+      B(s)=\sqrt{s}\int_0^s\frac{\chi'(u)}{\sqrt{s-u}}\,\dd u .
+\]
+It is smooth, vanishes near zero and is negative for $s\ge1$
+by integration by parts. For $y>0$ the change of variables
+$s=y\sin^2\phi$ and the beta integral give
+\[
+ \int_0^{2\pi}B(y\sin^2\phi)\,\frac{\dd\phi}{2\pi}
+  =\frac1\pi\int_0^y\frac{B(s)}{\sqrt{s(y-s)}}\,\dd s=\chi(y).
+\]
+Since $a^2\ge1$, the measures $(1+\epsilon B(p^2))\LiouvilleProb g$
+for small nonzero $\epsilon$ are distinct smooth positive members
+of $\mathcal P_g$. The regular periodic levels responsible for
+density carry whole families of orbits of the same period.
+
+These measures can themselves be obtained as limits of length-weighted
+symmetrized averages. On each regular component the return is
+a rotation, with return time depending only on $p$. At an irrational
+rotation the invariant probability on that component is unique,
+so it is the limit of periodic probabilities on neighboring
+rational levels. The exceptional levels have zero volume, since
+there are only countably many rational levels and finitely many
+critical values. Disintegrating the smooth probability over the
+regular components therefore puts it in the closed convex hull
+of periodic probabilities. Symmetrization and the block construction
+above give the assertion. No bounded number of
+orbits per average could approximate $\LiouvilleProb g$ here,
+since their $p^2$-distributions have a bounded number of atoms.

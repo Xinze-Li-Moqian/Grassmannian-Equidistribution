@@ -1,0 +1,109 @@
+\section{Choosing closed geodesics by a conformal variation}\label{sec:selection}
+
+Recall from Definition~\ref{def:conformal} that
+$\Conf(M)=\Met^\infty(M)/\ConfFactors M$ and that the class of
+$g_0$ is $\ConfClass{g_0}=\{e^{2u}g_0:u\in C^\infty(M,\R)\}$.
+
+As in Definition~\ref{def:return}, we denote by
+\[
+ \NondegPer{g}:=\{z\in S^gM:z\text{ is a nondegenerate periodic vector}\}
+\]
+the set of periodic vectors that are nondegenerate at their primitive
+period.
+
+The goal of this section is to show that every prescribed conformal
+class $\ConfClass{g_0}$ contains a dense $G_\delta$ set of metrics $g$
+for which there exists a probability measure $\sigma\in\AreaLifts_g$
+satisfying
+\begin{equation}\label{eq:periodic-support}
+ \supp\sigma\subseteq\NondegClosure{g}.
+\end{equation}
+In Section~\ref{sec:rigidity}, we shall prove that
+$\Kset_g\subseteq\supp\sigma$ for every $\sigma\in\AreaLifts_g$
+(Proposition~\ref{prop:positivity}). Combining this with
+\eqref{eq:periodic-support} for the measure constructed in this
+section gives
+\[
+ \Kset_g\subseteq\supp\sigma\subseteq\NondegClosure{g}.
+\]
+Since $\Kset_g$ is open, nondegenerate periodic vectors are dense
+in $\Kset_g$. Whenever $\Kset_g\ne\varnothing$, we thus obtain
+the rigidity conclusion $\AreaLifts_g=\{\LiouvilleProb g\}$
+(Theorem~\ref{thm:criterion} and Corollary~\ref{cor:conj}).
+
+Our approach builds on the variational method of Marques, Neves
+and Song~\cite{MNS}, who combined metric variations with the Weyl
+law to establish the equidistribution of minimal hypersurfaces for
+generic metrics in dimensions three through seven. On surfaces,
+Li and Staffa~\cite[Theorem~1.1]{LiStaffa} adapted this method to
+obtain equidistribution of closed geodesics on the base using
+conformal variations, the Weyl law of Liokumovich, Marques and
+Neves~\cite{LMN}, and the realization theorem of Chodosh and
+Mantoulidis~\cite{CM}.
+
+The additional difficulty in our setting is to carry out the
+entire argument within a prescribed conformal class
+(Definition~\ref{def:conformal}). Although one could begin with
+conformal variations, the differentiation
+step in \cite[Proposition~6.1]{LiStaffa} allows a small perturbation
+of the family in the ambient space $\Met^\infty(M)$. Such a
+perturbation need not preserve the conformal class.
+
+To overcome this difficulty, we fix $\varphi\in C^\infty(M,\R)$
+and $\varepsilon>0$ and consider the one-parameter conformal variation
+\[
+ g_t=e^{2t\varphi}g.
+\]
+The key observation is that the convex separation argument in
+Proposition~\ref{prop:base} requires only the one-sided estimate
+\eqref{eq:witness} for each individual test function. We can
+therefore combine the Weyl law with the selection principle in
+Lemma~\ref{lem:first} to obtain this estimate without
+perturbing the family $(g_t)$.
+
+\begin{definition}[Admissible metrics]\label{def:test-open}
+For $\varphi\in C^\infty(M,\R)$ and $\varepsilon>0$, a smooth
+Riemannian metric $g$ on $M$ is called \emph{$(\varphi,\varepsilon)$-admissible} if
+there exists a primitive closed $g$-geodesic $\gamma$ such that
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item $\gamma$ is nondegenerate at its primitive period.
+\item $\gamma$ satisfies the one-sided estimate
+\begin{equation}\label{eq:witness}
+    \frac{1}{\Len{g}(\gamma)}\int_\gamma \varphi\,\LengthElement{g}
+    >
+    \frac{1}{\Ar{g}}\int_M \varphi\,\areaform{g}-\varepsilon .
+\end{equation}
+\end{enumerate}
+We denote by
+\[
+ \AdmissibleSet{\varphi}{\varepsilon}\subseteq\Met^\infty(M)
+\]
+the set of all $(\varphi,\varepsilon)$-admissible metrics.
+\end{definition}
+
+A further conformal perturbation keeps the selected geodesic
+fixed while removing any degeneracy at its primitive period.
+Together with persistence, this gives the relative openness and
+density of $\AdmissibleSet{\varphi}{\varepsilon}\cap\ConfClass{g_0}$
+in every prescribed class $\ConfClass{g_0}$ (Lemma~\ref{lem:witness}).
+The geodesic may depend on the test function and the error tolerance.
+To impose countably many such conditions on a common metric,
+we take the following intersection.
+
+\begin{notation}\label{not:base-set}
+Fix a countable family $\{\varphi_j\}_{j\ge1}\subset C^\infty(M,\R)$
+dense in $C(M,\R)$ with respect to the uniform norm. Set
+\begin{equation}\label{eq:base-set}
+ \BaseSet:=\bigcap_{j=1}^\infty\bigcap_{n=1}^\infty
+                       \AdmissibleSet{\varphi_j}{1/n}.
+\end{equation}
+\end{notation}
+
+By the Baire category theorem, $\BaseSet$ meets every conformal
+class in a dense $G_\delta$ set (Corollary~\ref{cor:base-generic}).
+For each $g\in\BaseSet$, Proposition~\ref{prop:base} and
+Corollary~\ref{cor:base-support} then give the desired probability
+measure and the support inclusion.
+
+\input{sections/selection/base-test}
+\input{sections/selection/separation}

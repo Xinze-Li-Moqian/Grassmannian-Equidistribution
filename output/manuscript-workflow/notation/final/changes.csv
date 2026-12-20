@@ -1,0 +1,411 @@
+﻿owner,file,change,start_old,count_old,start_new,count_new,before,after
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,69,1,69,18,"\begin{definition}[Equidistribution]\label{def:equidistribution}
+","We denote the differential of a smooth map $F\colon M\to N$ and its dual by
+\[
+ \dd F_x\colon T_xM\longrightarrow T_{F(x)}N,\qquad
+ (\dd F_x)^*\colon T_{F(x)}^*N\longrightarrow T_x^*M.
+\]
+For flows and return maps we use $D$ for the linearization, as in
+$D_z\geoflow{g}{t}$. We write $F^*$ for pullback of forms and covariant
+tensors, so $(F^*\omega)_x=(\dd F_x)^*\omega_{F(x)}$ for a one-form $\omega$.
+
+For a Borel map $F\colon M\to N$ between topological spaces
+and a Borel measure $\mu$ on $M$, the pushforward $F_\#\mu$ is given by
+\[
+ (F_\#\mu)(A)=\mu(F^{-1}(A)),\qquad
+ \int_N f\,\dd(F_\#\mu)=\int_M(f\circ F)\,\dd\mu
+\]
+for Borel sets $A\subseteq N$ and nonnegative Borel functions $f$ on $N$.
+
+\begin{definition}[Equidistribution]\leavevmode\label{def:equidistribution}%
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,81,1,98,1,"$\pi_*\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$. We say that its
+","$\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$. We say that its
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,88,1,105,1,"Since $\pi_*\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$\label{rem:equidistribution} by
+","Since $\pi_\#\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$\label{rem:equidistribution} by
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,111,1,128,1,"    $(\geoflow{g}{t})_*\mu=\mu$ for all $t\in\R$,
+","    $(\geoflow{g}{t})_\#\mu=\mu$ for all $t\in\R$,
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,113,1,130,1,"    $R_*\mu=\mu$,
+","    $R_\#\mu=\mu$,
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,115,1,132,1,"    $\pi_*\mu=\dd\Ar{g}/\Ar{g}$.
+","    $\pi_\#\mu=\dd\Ar{g}/\Ar{g}$.
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,122,3,139,6,"Let $\gamma$ be a nonconstant closed $g$-geodesic parametrized by
+arclength. By periodicity and symmetrization, $\orbmeas{\gamma}$
+is invariant under the geodesic flow and reversal. By
+","Let $\gamma\colon[0,\Len{g}(\gamma)]\to M$ be a nonconstant closed
+$g$-geodesic parametrized by arclength. Both point masses in
+\eqref{eq:orbital} project to $\delta_{\gamma(t)}$, so
+$\pi_\#\orbmeas{\gamma}=\gamma_\#(\dd t)$. Periodicity and
+symmetrization give invariance of $\orbmeas{\gamma}$ under the
+geodesic flow and reversal. By
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,139,4,159,5,"Weak convergence of measures on varying unit tangent bundles is
+understood after pushforward to $S^{g_*}M$ by the corresponding
+inverse radial maps (Figure~\ref{fig:radial}). We fix a metric $d_w$
+inducing the weak topology on $\Prob(S^{g_*}M)$.
+","We compare measures on varying bundles by sending a measure
+$\nu$ on $S^gM$ to $(\rho_g^{-1})_\#\nu$ on $S^{g_*}M$
+(Figure~\ref{fig:radial}). We use this identification for weak
+convergence and fix a metric $d_w$ inducing the weak topology
+on $\Prob(S^{g_*}M)$.
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,157,1,178,1,"converge weakly to $\nu$ on $S^gM$. Then $\pi_*\nu_j\rightharpoonup\pi_*\nu$,
+","converge weakly to $\nu$ on $S^gM$. Then $\pi_\#\nu_j\rightharpoonup\pi_\#\nu$,
+"
+U004,sections/02-preliminaries/00-preliminaries.tex,replace,184,1,205,1,"and reversal, and $\pi_*\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$,
+","and reversal, and $\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$,
+"
+A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,replace,37,2,37,2,"   \node at (0,13) {$(\rho_{g_j}^{-1})_*\nu_j\rightharpoonup
+                       (\rho_g^{-1})_*\nu$};
+","   \node at (0,13) {$(\rho_{g_j}^{-1})_\#\nu_j\rightharpoonup
+                       (\rho_g^{-1})_\#\nu$};
+"
+U005,sections/03-conjugate-points/00-opening.tex,insert,14,0,14,1,,"\pagebreak[0]
+"
+U005,sections/03-conjugate-points/00-opening.tex,replace,15,2,16,1,"\begin{corollary}\label{cor:negative}
+\reviewed
+","\begin{corollary}\leavevmode\label{cor:negative}\reviewed
+"
+U007,sections/03-conjugate-points/20-transport.tex,replace,20,1,20,2,"Suppose $M$ is oriented. For $z\in S^gM$ and $t\in\R$ set
+","Suppose $M$ is oriented. For $z\in S^gM$, $t\in\R$ and
+$\xi\in T_z^*(S^gM)$ set
+"
+U007,sections/03-conjugate-points/20-transport.tex,replace,22,1,23,4," Y_t(z)=(D_z\geoflow{g}{t})^{-1}V(\geoflow{g}{t}z).
+"," \begin{aligned}
+  Y_t(z)&=(D_z\geoflow{g}{t})^{-1}V(z_t)\in T_z(S^gM),\\
+  \xi_t&=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi\in T_{z_t}^*(S^gM).
+ \end{aligned}
+"
+U007,sections/03-conjugate-points/20-transport.tex,replace,24,8,28,4,"For $\xi\in T^*_z(S^gM)$ set
+\[
+    \xi_t=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi,
+    \qquad w(t)=\xi_t(V(\geoflow{g}{t}z))=\xi(Y_t(z)).
+\]
+Then $w'(t)=-\xi_t(H(\geoflow{g}{t}z))$ and $w$ solves the normal Jacobi
+equation along $\gamma_z$. If $\xi\ne0$ and $\xi(X(z))=0$,
+then $w$ and $w'$ never vanish simultaneously.
+","The function $w(t)=\xi_t(V(z_t))=\xi(Y_t(z))$ satisfies
+$w'(t)=-\xi_t(H(z_t))$ and solves the normal Jacobi equation
+along $\gamma_z$. If $\xi\ne0$ and $\xi(X(z))=0$, then $w$ and
+$w'$ never vanish simultaneously.
+"
+U007,sections/03-conjugate-points/20-transport.tex,replace,52,1,52,1,"$\xi_t(X(\geoflow{g}{t}z))=\xi(X(z))$, a common zero of $w,w'$ when $\xi(X(z))=0$
+","$\xi_t(X(z_t))=\xi(X(z))$, a common zero of $w,w'$ when $\xi(X(z))=0$
+"
+U008,sections/03-conjugate-points/30-fourier.tex,replace,12,1,12,2,"$\Pi:S^{\widehat g}\widehat M\to S^gM$ the induced covering.
+","$\Pi\colon S^{\widehat g}\widehat M\to S^gM$ the induced covering,
+$\Pi(\widehat x,\widehat v)=(p(\widehat x),\dd p_{\widehat x}\widehat v)$.
+"
+U008,sections/03-conjugate-points/30-fourier.tex,replace,24,1,25,1," \widehat\pi_*\widehat\mu
+"," \widehat\pi_\#\widehat\mu
+"
+U008,sections/03-conjugate-points/30-fourier.tex,replace,27,2,28,2," \Pi_*\widehat\mu=\mu,\qquad
+ \Pi_*\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+"," \Pi_\#\widehat\mu=\mu,\qquad
+ \Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+"
+U008,sections/03-conjugate-points/30-fourier.tex,replace,66,1,67,1,"$(\theta\mapsto\theta+\pi)_*\mu_x=\mu_x$ almost everywhere
+","$(\theta\mapsto\theta+\pi)_\#\mu_x=\mu_x$ almost everywhere
+"
+A007,figures/03-conjugate-points/30-fourier/10-cover.tex,replace,1,1,1,1,"% The four nodes carry probability measures. Each arrow is a pushforward.
+","% Each arrow is a map of spaces carrying the source probability to the target probability.
+"
+U009,sections/03-conjugate-points/40-support-proof.tex,replace,98,1,98,1,"The oriented case and $\Pi_*\widehat\mu=\mu$ now give
+","The oriented case and $\Pi_\#\widehat\mu=\mu$ now give
+"
+U010,sections/04-rigidity/00-opening.tex,replace,1,1,1,1,"If $\mu\in\Prob(S^gM)$ is flow invariant and $\pi_*\mu=\dd\Ar{g}/\Ar{g}$, must
+","If $\mu\in\Prob(S^gM)$ is flow invariant and $\pi_\#\mu=\dd\Ar{g}/\Ar{g}$, must
+"
+U010,sections/04-rigidity/00-opening.tex,replace,12,1,12,1,"in \eqref{eq:averages} has the additional symmetry $R_*\mu=\mu$.
+","in \eqref{eq:averages} has the additional symmetry $R_\#\mu=\mu$.
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,36,1,36,1,"$\xi\ne0$, we would like to integrate by parts in $\theta$, since
+","$0\ne\xi\in(\R^2)^*$, we would like to integrate by parts in $\theta$, since
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,38,1,38,1,"the test by $\geoflow{g}{t}$ gives the phase $k\theta-\xi\cdot x_t$,
+","the test by $\geoflow{g}{t}$ gives the phase $k\theta-\langle\xi,x_t\rangle$,
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,41,1,41,1,"to choose $t$ with $\xi\cdot\partial_\theta x_t<0$ to avoid
+","to choose $t$ with $\langle\xi,\partial_\theta x_t\rangle<0$ to avoid
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,45,2,45,3,"For $|\omega|=1$ the covector $\xi_\omega=(D_zx)^*\omega$
+is nonzero and annihilates $X(z)$. By
+","Since $\dd x_z$ maps onto $\R^2$ with kernel $\R X(z)$,
+each unit covector $\omega\in(\R^2)^*$ pulls back to a nonzero
+covector $\xi_\omega=(\dd x_z)^*\omega$ annihilating $X(z)$. By
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,49,1,50,1," \omega\cdot\partial_\theta x_t(\geoflow{g}{t} z)
+"," \langle\omega,\partial_\theta x_t(\geoflow{g}{t} z)\rangle
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,58,1,59,1,"the center satisfies $\omega\cdot\partial_\theta x_t\leq-c$
+","the center satisfies $\langle\omega,\partial_\theta x_t\rangle\leq-c$
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,75,1,76,1,"Transporting the test $B_L(r,x)e^{-ix\cdot\xi}$ by $\geoflow{g}{t}$
+","Transporting the test $B_L(r,x)e^{-i\langle\xi,x\rangle}$ by $\geoflow{g}{t}$
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,80,1,81,1,"          e^{i(k\theta-\xi\cdot x_t(y,\theta))}\,\dd\LiouvilleProb{g}(y,\theta).
+","          e^{i(k\theta-\langle\xi,x_t(y,\theta)\rangle)}\,\dd\LiouvilleProb{g}(y,\theta).
+"
+U011,sections/04-rigidity/10-regularity.tex,replace,84,1,85,1,"       p=\frac{k\theta-\xi\cdot x_t}{\lambda},\qquad
+","       p=\frac{k\theta-\langle\xi,x_t\rangle}{\lambda},\qquad
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,replace,27,6,27,4,"The return preserves area despite the variation in return time.
+Indeed, $X$ is the Reeb vector field of the canonical contact form
+$\alpha_z(\zeta)=g_x(v,\dd\pi_z\zeta)$, where $z=(x,v)$.
+Thus $\alpha(X)=1$ and $\Ker(\dd\alpha)=\R X$, so
+$\dd\alpha|_\Sigma$ is an area form. Since the flow preserves
+$\alpha$, the chain rule gives
+","To see why the return preserves area, fix $z=(x,v)\in S^gM$
+and let $v^\flat:=g_x(v,\cdot)\in T_x^*M$ be the metric dual of $v$.
+The canonical contact form $\alpha$ on $S^gM$ is defined by
+$\alpha_z=(\dd\pi_z)^*v^\flat$.
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,replace,34,2,32,1," \Phi^*(\alpha|_\Sigma)=\alpha|_\Sigma+\dd\tau,\qquad
+ \Phi^*(\dd\alpha|_\Sigma)=\dd\alpha|_\Sigma,
+"," \input{figures/04-rigidity/20-hyperbolic-orbits/20-contact}
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,replace,37,1,34,28,"where the second identity follows by exterior differentiation
+","In terms of the natural pairing,
+\[
+ \alpha_z(\zeta)=\langle v^\flat,\dd\pi_z\zeta\rangle
+                =g_x(v,\dd\pi_z\zeta),\qquad \zeta\in T_z(S^gM).
+\]
+The geodesic vector field $X$ is the Reeb field of $\alpha$.
+Thus $\alpha(X)=1$ and $\Ker(\dd\alpha)=\R X$.
+At each $z\in\Sigma$, the plane $T_z\Sigma$ complements this kernel,
+so $\omega_\Sigma:=(\dd\alpha)|_\Sigma$ is a nondegenerate two-form
+and hence an area form.
+
+For $z\in U$ and $\zeta\in T_z\Sigma$, put $t=\tau(z)$.
+The chain rule in $S^gM$ gives
+\[
+ D_z\Phi(\zeta)=D_z\geoflow{g}{t}(\zeta)
+                +\dd\tau_z(\zeta)\,X(\Phi(z)).
+\]
+For fixed $t$, the Reeb flow satisfies $(\geoflow{g}{t})^*\alpha=\alpha$.
+Applying $\alpha_{\Phi(z)}$ and using $\alpha(X)=1$, we obtain
+\[
+ \alpha_{\Phi(z)}(D_z\Phi(\zeta))=\alpha_z(\zeta)+\dd\tau_z(\zeta),
+ \qquad\text{or equivalently}\qquad
+ \Phi^*(\alpha|_\Sigma)=\alpha|_U+\dd\tau.
+\]
+Since pullback commutes with exterior differentiation and $\dd^2=0$,
+\[
+ \Phi^*\omega_\Sigma=\dd(\alpha|_U+\dd\tau)=\omega_\Sigma|_U
+\]
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,replace,39,2,63,1,"
+The \emph{multipliers} of $\Gamma$ are the eigenvalues of
+","At the fixed point $p$, the derivative preserves $(\omega_\Sigma)_p$. Thus
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,replace,42,1,65,2," A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma.
+"," A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma,\qquad
+ \Det D_p\Phi=1.
+"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,insert,44,0,68,1,,"The \emph{multipliers} of $\Gamma$ are the eigenvalues of $A$.
+"
+A025,figures/04-rigidity/20-hyperbolic-orbits/20-contact.tex,insert,1,0,1,19,,"% Both maps are linear with z=(x,v) held fixed.
+% The lower row follows its specified velocity v through the two maps.
+\begingroup
+\begin{tikzpicture}[x=1bp,y=1bp,baseline=(current bounding box.center),
+  font=\normalsize,inner sep=1.5bp,
+  map/.style={-latex,line width=.58bp,shorten <=3bp,shorten >=3bp},
+  image/.style={|-latex,line width=.53bp}]
+  \node (T) at (0,0) {$T_xM$};
+  \node (C) at (83,0) {$T_x^*M$};
+  \node (S) at (181,0) {$T_z^*(S^gM)$};
+  \draw[map] (T.east)--node[above=1bp] {$\flat_g$} (C.west);
+  \draw[map] (C.east)--node[above=1bp] {$(\dd\pi_z)^*$} (S.west);
+  \node at (0,-19) {$v$};
+  \node at (83,-19) {$v^\flat$};
+  \node at (181,-19) {$\alpha_z$};
+  \draw[image] (17,-19)--(66,-19);
+  \draw[image] (100,-19)--(154,-19);
+\end{tikzpicture}%
+\endgroup
+"
+U014,sections/04-rigidity/40-finding-orbit.tex,replace,72,3,72,4,"We can therefore choose area coordinates $z=x+iy$ centered at the
+fixed point in which $D_0\Phi$ is rotation through an angle $\beta$,
+with eigenvalues $\lambda_{1,2}=e^{\pm i\beta}$, and $\Phi$ has
+","We can therefore choose coordinates $z=x+iy$ centered at the
+fixed point in which $\omega_\Sigma=\dd x\wedge\dd y$, $D_0\Phi$ is
+rotation through an angle $\beta$ with eigenvalues
+$\lambda_{1,2}=e^{\pm i\beta}$, and $\Phi$ has
+"
+U014,sections/04-rigidity/40-finding-orbit.tex,replace,78,1,79,1," E(z)=O(|z|^4),\qquad DE(z)=O(|z|^3).
+"," E(z)=O(|z|^4),\qquad \dd E_z=O(|z|^3).
+"
+U014,sections/04-rigidity/40-finding-orbit.tex,replace,143,1,144,1,"$\sqrt q\,E(w/\sqrt q)$ and its derivative is $DE(w/\sqrt q)$.
+","$\sqrt q\,E(w/\sqrt q)$ and its differential is $\dd E_{w/\sqrt q}$.
+"
+U015,sections/04-rigidity/50-density.tex,replace,57,1,57,1," D_{\widehat z}\Pi\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+"," \dd\Pi_{\widehat z}\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+"
+U015,sections/04-rigidity/50-density.tex,replace,61,1,61,2,"Thus transversality lifts because $D\Pi$ is an isomorphism.
+","Transversality lifts since $\dd\Pi_{\widehat z}$ is an isomorphism
+at every $\widehat z$.
+"
+U015,sections/04-rigidity/50-density.tex,replace,146,1,147,1,"$M$ and identify tangent spaces with their images under $\dd\iota$.
+","$M$ and identify each $T_xM$ with its image under $\dd\iota_x$.
+"
+U015,sections/04-rigidity/50-density.tex,replace,150,2,151,2,"expansion of a tangent vector gives
+$v=\sum_j\dd\iota_j(v)P_xe_j$. Hence
+","expansion of $v\in T_xM$ gives
+$v=\sum_j(\dd\iota_j)_x(v)P_xe_j$. Hence
+"
+U017,sections/05-currents/10-currents.tex,replace,95,4,95,11,"For density on $M$, let $\widehat c$ be a closed
+curve upstairs and $c$ its parametrized projection. We claim that
+$Jc=\widehat c+\tau_*\widehat c$, where $\tau$ is the covering
+involution. Indeed, the stabilizer of a hyperbolic axis is discrete
+","
+Write $\tau_*$ for the action of the covering involution $\tau$ on
+currents upstairs. On the representing Radon measures this action
+is $F_\#$, where $F$ is the map on unordered endpoint pairs induced
+by a lift of $\tau$ to $\widetilde M$. Deck invariance makes the
+choice of lift immaterial.
+
+For density on $M$, let $\widehat c$ be a closed curve upstairs
+and $c$ its parametrized projection. We claim that
+$Jc=\widehat c+\tau_*\widehat c$.
+Indeed, the stabilizer of a hyperbolic axis is discrete
+"
+U018,sections/05-currents/20-liouville-current.tex,replace,76,10,76,10,"We now construct the \emph{Liouville current} $C_g$.
+We use $\Liouville{g}/(2\pi)$, of mass $\Ar{g}$, so that
+projection gives the area element. Lift this measure locally
+to $S^g\widetilde M$. The lifted
+flow acts freely and properly by minimization. In flow boxes,
+translation invariance factors the lifted measure into arclength
+and a transverse measure on oriented lines. The transverse measures
+agree under changes of section. We add the two orientations and
+push the resulting measure forward by the endpoint map. The
+construction is equivariant. To see local finiteness, take a compact
+","To construct the \emph{Liouville current} $C_g$, we use
+$\Liouville{g}/(2\pi)$ on $S^gM$. It has mass $\Ar{g}$ and satisfies
+$\pi_\#(\Liouville{g}/(2\pi))=\dd\Ar{g}$.
+Lift this measure locally to $S^g\widetilde M$, where the flow
+acts freely and properly by minimization. In flow boxes, translation
+invariance factors the lift into arclength and a transverse measure
+on oriented lines. The transverse measures agree under changes of section.
+We sum over the two orientations and push forward by the endpoint map.
+
+The construction is equivariant. To see local finiteness, take a compact
+"
+U019,sections/05-currents/30-angular-rigidity.tex,replace,8,1,8,1,"    \pi_*\nu=\dd\Ar{g},
+","    \pi_\#\nu=\dd\Ar{g},
+"
+U019,sections/05-currents/30-angular-rigidity.tex,replace,82,1,82,1,"We now use the hypothesis $\pi_*\nu=\dd\Ar{g}$ to write
+","We now use the hypothesis $\pi_\#\nu=\dd\Ar{g}$ to write
+"
+U019,sections/05-currents/30-angular-rigidity.tex,replace,91,5,91,9,"and transport the second vector back to $w\in S_x^gM$ along
+the short radial segment.
+For almost every $x$, the image of $s^{-2}\dd\nu(y,\cdot)$ over
+this ball under the map to $(\zeta,w)$ converges weakly on
+$\overline B_2(0)\times S_x^gM$ to $\dd\zeta\,\dd\mu_x(w)$.
+","and let $w\in S_x^gM$ be the parallel translate of $u\in S_y^gM$
+back to $x$ along the short radial segment.
+For almost every $x$, as $s\downarrow0$,
+\[
+ \bigl((y,u)\mapsto(\zeta,w)\bigr)_\#
+ \bigl(s^{-2}\nu|_{\pi^{-1}(\overline B_g(x,2s))}\bigr)
+ \rightharpoonup \dd\zeta\,\dd\mu_x(w)
+ \quad\text{on }\overline B_2(0)\times S_x^gM.
+\]
+"
+U019,sections/05-currents/30-angular-rigidity.tex,replace,163,3,167,4,"modes. These vanish by reversal invariance, which passes from
+$\nu_n$ to $\nu$ and hence to almost every $\mu_x$. By Fourier
+uniqueness, $\dd\mu_x=\dd\theta/(2\pi)$ almost everywhere.
+","modes. Since $R_\#\nu_n=\nu_n$, we have $R_\#\nu=\nu$.
+Thus almost every $\mu_x$ is reversal invariant and its odd modes
+vanish. Fourier uniqueness gives $\dd\mu_x=\dd\theta/(2\pi)$
+almost everywhere.
+"
+U021,sections/06-selection/10-minimizers.tex,replace,64,3,64,4,"At a maximum, the first variation of distance shows that the
+terminal velocity of the unique joining segment is the image of
+its initial velocity under $\dd\delta$. The segment thus projects
+","Choose a lift $x$ of a maximum point. By the first variation of
+distance, the terminal velocity of the unique geodesic segment
+from $x$ to $\delta x$ is the image of its initial velocity under
+$\dd\delta_x$. The segment thus projects
+"
+U021,sections/06-selection/10-minimizers.tex,replace,97,1,98,1," =\int_M f_i\,\dd(\pi_*\orbmeas{\gamma_c(g_t)})
+"," =\int_M f_i\,\dd(\pi_\#\orbmeas{\gamma_c(g_t)})
+"
+U022,sections/06-selection/20-selection.tex,replace,10,1,10,1," (\rho_{h_j}^{-1})_*
+"," (\rho_{h_j}^{-1})_\#
+"
+U022,sections/06-selection/20-selection.tex,replace,12,1,12,1," \rightharpoonup(\rho_g^{-1})_*\LiouvilleProb{g}.
+"," \rightharpoonup(\rho_g^{-1})_\#\LiouvilleProb{g}.
+"
+U022,sections/06-selection/20-selection.tex,replace,95,1,95,1," \pi_*\nu_m\rightharpoonup\dd\Ar{g},\qquad
+"," \pi_\#\nu_m\rightharpoonup\dd\Ar{g},\qquad
+"
+U023,sections/06-selection/30-closing.tex,replace,41,3,41,3,"(a) $F_j$ sends $x$ to $x_j$ and $D_xF_j$ sends $v$ to $v_j$.
+(b) The isometry $F_j$ transfers the period $T_j$ of $z_j$
+to $z$ for the pullback metric.}
+","(a) $F_j$ sends $x$ to $x_j$ and $(\dd F_j)_x$ sends $v$ to $v_j$.
+(b) The tangent map $TF_j$ sends $z$ to $z_j$ and intertwines
+the two time-$T_j$ maps.}
+"
+U023,sections/06-selection/30-closing.tex,replace,57,1,57,1,"$D_xF_j(v)=v+\beta(v)(v_j-v)=v_j$ (Figure~\ref{fig:closing}(a)).
+","$(\dd F_j)_x(v)=v+\beta(v)(v_j-v)=v_j$ (Figure~\ref{fig:closing}(a)).
+"
+U023,sections/06-selection/30-closing.tex,replace,62,4,62,4,"$F_j:(M,g_j)\to(M,h_j)$ is an isometry. Thus $z$ is a $g_j$-unit
+vector and $TF_j$ conjugates the flows with the same time
+parameter (Figure~\ref{fig:closing}(b)). Since $TF_j(z)=z_j$,
+we have $\geoflow{g_j}{T_j}z=z$.
+","$F_j\colon(M,g_j)\to(M,h_j)$ is an isometry, so $z\in S^{g_j}M$.
+The tangent map $TF_j(y,w)=(F_j(y),(\dd F_j)_y(w))$ conjugates
+the flows without changing time (Figure~\ref{fig:closing}(b)).
+Since $TF_j(z)=z_j$, we have $\geoflow{g_j}{T_j}z=z$.
+"
+A022,figures/06-selection/30-closing/10-closing.tex,replace,48,1,48,1," node[pos=.6,right=5bp,halo] {$D_xF_j$};
+"," node[pos=.6,right=5bp,halo] {$(\dd F_j)_x$};
+"
+U025,sections/07-consequences/20-quotient.tex,replace,2,6,2,4,"Suppose $\chi(M)<0$ and $g$ has no focal points. Then
+$\LiouvilleProb{g}$ is a weak limit of normalized arclength
+measures on individual oriented periodic orbits of this same
+metric, even before symmetrization. We shall approximate
+the projected measure by periodic orbit probabilities on a
+quotient and lift these orbits to $S^gM$.
+","Suppose $M$ has negative Euler characteristic and $g$ has no focal
+points. Then $\LiouvilleProb{g}$ is a weak limit of normalized arclength
+measures on individual oriented periodic orbits of $g$, even before
+symmetrization. We first pass to a quotient flow.
+"
+U025,sections/07-consequences/20-quotient.tex,replace,9,4,7,6,"Assume first that $M$ is oriented, so its genus is greater than one.
+Let $\chi:S^gM\to Y$ be the time-preserving quotient of Gelfert and
+Ruggiero \cite[Theorem~A and Definition~4.1]{GR}. Write $\psi_t$ for the
+flow on the compact metric space $Y$ (Figure~\ref{fig:quotient}).
+","Assume first that $M$ is oriented, hence of genus at least two.
+Let $\chi\colon S^gM\to Y$ be the time-preserving quotient of
+Gelfert and Ruggiero \cite[Theorem~A and Definition~4.1]{GR},
+with flow $\psi_t$ on the compact metric space $Y$.
+Since $\chi\circ\geoflow{g}{t}=\psi_t\circ\chi$ (Figure~\ref{fig:quotient}),
+$\lambda:=\chi_\#\LiouvilleProb{g}$ satisfies $(\psi_t)_\#\lambda=\lambda$.
+"
+U025,sections/07-consequences/20-quotient.tex,replace,14,2,14,1,"lift and that the probability $\lambda=\chi_*\LiouvilleProb{g}$
+has a unique lift.
+","lift and that $\lambda$ has a unique probability lift.
+"
+U025,sections/07-consequences/20-quotient.tex,replace,119,3,118,4,"project to the prescribed ones. By continuity of $\chi$ every
+weak limit of the lifts projects to $\lambda$, so uniqueness and
+compactness give convergence to $\LiouvilleProb{g}$.
+","project to the prescribed ones. For any weak limit $\nu$ of the
+lifts, continuity of $\chi$ gives $\chi_\#\nu=\lambda$. Uniqueness
+and compactness thus give convergence to $\LiouvilleProb{g}$.
+
+"
+U025,sections/07-consequences/20-quotient.tex,replace,123,4,123,4,"cover. Projection preserves time along the orbits and sends the
+normalized Liouville measure upstairs to $\LiouvilleProb{g}$ by
+Lemma~\ref{lem:orientation-lift}. In either case symmetrization
+preserves the limit.
+","cover of Lemma~\ref{lem:orientation-lift}. The projection $\Pi$ preserves
+time along the orbits and satisfies
+$\Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}$.
+In either case symmetrization preserves the limit.
+"

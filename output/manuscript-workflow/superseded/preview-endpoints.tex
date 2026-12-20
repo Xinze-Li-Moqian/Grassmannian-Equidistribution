@@ -1,0 +1,57 @@
+\begingroup
+\definecolor{B}{HTML}{265A86}
+\definecolor{R}{HTML}{A43932}
+\definecolor{G}{HTML}{246B63}
+\definecolor{Sky}{HTML}{86C2EA}
+\definecolor{Rose}{HTML}{EF8975}
+\definecolor{Mint}{HTML}{8BBEAE}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line cap=round,
+ line join=round,inner sep=1bp,
+ dot/.style={fill=black,draw=white,line width=.42bp,circle,minimum size=3.6bp,inner sep=0pt},
+ halo/.style={fill=white,fill opacity=.88,text opacity=1,inner sep=.6bp},
+ gridline/.style={line width=.27bp,opacity=.5},
+ edge/.style={line width=.6bp},
+ thinarr/.style={line width=.58bp,-latex},
+ arr/.style={line width=1.03bp,-latex},
+ orbit/.style={line width=1.15bp},
+ lab/.style={anchor=base}]
+\path[use as bounding box] (0,-5) rectangle (445,144);
+
+\foreach \off/\k in {69/0,222/1,375/2}{
+ \begin{scope}[shift={(\off,75)}]
+  \shade[top color=Sky!4,bottom color=Sky!17,draw=black!80,edge] (0,0) circle (51bp);
+  \ifnum\k=0
+   \begin{scope}[rotate=23]
+   \draw[black!80,densely dashed,line width=.76bp] (-51,0)--(51,0);
+   \draw[B,orbit] (-51,0) .. controls (-37,1) and (-36,18) .. (-16,14)
+     .. controls (8,9) and (5,-24) .. (31,-12)
+     .. controls (40,-8) and (42,-2) .. (51,0);
+   \node[dot] at (-51,0) {}; \node[dot] at (51,0) {};
+   \node[left] at (-53,0) {$\xi^-$};
+   \node[right] at (53,0) {$\xi^+$};
+   \end{scope}
+   \node[B] at (-16,22) {$\widetilde\gamma_g$};
+   \draw[thinarr,B] (-13,17)--(-16,10);
+   \node at (-2,-25) {$\ell_{\rm hyp}$};
+   \draw[thinarr] (-6,-19)--(-15,-8);
+   \node at (0,62) {$\partial_\infty\widetilde M$};
+  \else
+   \draw[B,orbit] (200:51)--(20:51);
+   \ifnum\k=1 \def\alphaC{0} \else \def\alphaC{110} \fi
+   \begin{scope}[rotate=\alphaC]
+    \draw[R,orbit] (60:51) arc[start angle=150,end angle=210,radius=88.33459bp];
+   \end{scope}
+   \foreach \a/\tag/\clr in {200/a/B,20/b/B,{\alphaC+60}/c/R,{\alphaC-60}/d/R}{
+    \fill[\clr] (\a:51) circle (1.65bp);
+    \node[\clr] at (\a:60) {$\tag$};}
+   \ifnum\k=1
+    \node[dot] at (20:14.696) {};
+   \fi
+  \fi
+ \end{scope}}
+\node[lab] at (69,0) {(a) Common ideal endpoints};
+\node[lab] at (222,0) {(b) Linked pairs};
+\node[lab] at (375,0) {(c) Unlinked pairs};
+\end{tikzpicture}%
+\endgroup
+

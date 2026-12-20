@@ -1,0 +1,1412 @@
+     A C ∞ -CLOSING LEMMA AND EQUIDISTRIBUTION OF CLOSED
+                      GEODESICS ON SURFACES
+
+                                      XINZE LI AND YANGYANG LI
+
+
+       Abstract. On a closed surface, in every prescribed conformal class, a generic smooth metric
+       admits a sequence of oriented closed geodesics whose arclength measures, summed and divided
+       by the total length, converge to Liouville probability on the unit tangent bundle. The same
+       statement holds generically in the space of all metrics. We derive a smooth closing lemma and
+       distinguish several ways of prescribing the initial vector.
+           In the presence of conjugate points we prove a fixed-metric criterion for an even invariant
+       distribution to be determined by its projection. The proof combines the Jacobi equation with
+       one-sided Fourier series. In the absence of conjugate points we compare the actual crossing rate
+       of two geodesics with the intersection of their endpoint currents. For every metric in the interior
+       of this second region relative to its conformal class, individual oriented periodic probabilities
+       approximate Liouville probability. Generically there they approximate every even invariant
+       probability.
+
+
+
+
+                                                  Contents
+  1. Introduction                                                                                             1
+  2. Choosing closed geodesics by a conformal variation                                                       6
+  3. Fourier analysis and rigidity along the flow                                                             9
+  4. The angular information in a crossing                                                                   12
+  5. Geodesic currents and periodic approximation                                                            15
+  6. Varying a current and keeping the orbits on one surface                                                 19
+  7. Equidistribution, closing and examples                                                                  22
+  References                                                                                                 25
+
+                                            1. Introduction
+  Let M be a closed connected smooth surface, possibly nonorientable. A sequence of closed
+geodesics may spend the correct fraction of its length in every disk while missing most directions
+there. On a flat torus take horizontal circles at equidistributed heights. One can ask whether
+a different choice of closed geodesics samples both points and tangent directions according
+to Riemannian volume, and how much freedom to vary the metric is needed to obtain this
+conclusion.
+  Write Met∞ (M ) for the space of smooth Riemannian metrics with the C ∞ topology. For
+any prescribed g0 put
+                                Fg0 = {e2u g0 : u ∈ C ∞ (M, R)}.
+We write F for any such class, with its relative topology. By a generic property we mean one
+holding on a residual set in the specified space. The same set of metrics will work in all the
+statements below.
+   Let π : S g M → M be the unit tangent bundle, φgt the geodesic flow and R(x, v) = (x, −v)
+the reversal. We use the area element dAg , the area Ag and the probabilities
+                                      dAg                    dµg   dAg dθ
+                               αg =       ,        dµ̄g =        =        ,
+                                      Ag                    2πAg   Ag 2π
+
+                                                       1
+2                                              XINZE LI AND YANGYANG LI
+
+              Sample on M                           Inside D                     Limit on S 1          Limiting mass of I
+
+                                                                                                   I
+          D
+
+    (a)                                                                          π                 0           0
+
+
+                                                                                     1
+                                                                                       (δ + δπ )
+                                                                                     2 0
+
+
+
+                                                                                                   I
+          D
+
+                                                                                                             |I|   1
+    (b)                                                                          π                 0             =
+                                                                                                             2π    8
+
+
+                                                                                      dθ/(2π)
+
+          Figure 1. Two sequences equidistributed on the square torus. Finite samples
+          appear on the left and limiting angular distributions in D on the right. Counting
+          both orientations, the fraction of the arclength inside D whose direction belongs
+          to I = [π/8, 3π/8] tends to zero in (a) and to 1/8 in (b).
+
+where θ is the angle in a local orthonormal frame. For an oriented closed geodesic parametrized
+by arclength, write L = Lg (γ) > 0 for its length and put
+                        1
+                                ∫︂ L
+                                                                       µ+        +
+                                                                        γ + R # µγ
+                   µ+
+                    γ =                δ(γ(t),γ̇(t)) dt,        sγ =               ,            νγ = Lsγ .             (1.1)
+                            L    0                                         2
+Here R# denotes pushforward by R. Write Prob(Y ) for the Borel probabilities on a compact
+metric space Y . The first two measures in (1.1) are probabilities. A measure or distribution
+is even if it is invariant under R. We compare different unit bundles by identifying each unit
+vector with its positive ray in P+ T M = (T M \ 0)/R>0 . All convergence of finite measures on
+these compact bundles is weak convergence.
+Theorem 1.1 (Equidistribution in every conformal class). There exists a dense Gδ set R ⊂
+Met∞ (M ) such that R ∩ F is dense in every F . For each g ∈ R there is a sequence of oriented
+primitive closed g-geodesics γj , with repetitions allowed, such that, writing Lj = Lg (γj ),
+                                                     ∑︁N       +
+                                                       j=1 Lj µγj
+                                                       ∑︁N             ⇀ µ̄g .                                         (1.2)
+                                                            j=1 Lj
+                                       ∑︁N           ∑︁N
+The same sequence satisfies              j=1 νγj /         j=1 Lj ⇀ µ̄g .
+
+  One may even prescribe the metric and all its derivatives at finitely many points. More
+generally, for a closed set P meeting every smooth immersed arc in a set of arclength zero, put
+                  Fg0 ,P = {e2u g0 : u ∈ C ∞ (M, R), u vanishes to all orders on P }.
+The same set R meets every Fg0 ,P in a dense Gδ . See Section 6.3.
+   In particular periodic vectors are dense in S g M for g ∈ R. This immediately allows a nearby
+initial vector to be made periodic by a conformal perturbation. The next statement distinguishes
+two ways of prescribing the initial vector itself.
+                 CLOSING LEMMA AND EQUIDISTRIBUTION OF CLOSED GEODESICS                           3
+
+
+Theorem 1.2 (Smooth closing). Given any g and (x, v) ∈ S g M , there are smooth gj → g in
+C ∞ and Tj > 0 with
+                                            g
+                       (gj )x (v, v) = 1, φTjj (x, v) = (x, v).
+Moreover, for every F there is a dense Gδ set DF ⊂ P+ T M such that for every g ∈ F and
+every (x, v) ∈ S g M whose ray belongs to DF we can choose all gj in F .
+  The second assertion holds for all rays on the sphere, projective plane and torus (Corollary 7.2).
+We impose no upper bound on the periods and no localization condition on the perturbations.
+  Our two other results address different obstructions to (1.2). Let C be the set of metrics
+admitting conjugate points, let N be its complement and put
+                             CF = C ∩ F ,       OF = IntF (N ∩ F ).
+Write Pg for the even flow-invariant probabilities with projection αg .
+Theorem 1.3 (Rigidity of the projection). For g ∈ R ∩ C, every even flow-invariant distribution
+is determined by its projection. In particular Pg = {µ̄g }. For such a metric, if a sequence of
+even invariant probabilities projects to measures converging to αg , the sequence itself converges
+to µ̄g .
+  Theorem 3.3 gives a fixed-metric hypothesis for this conclusion. It suffices, for instance, that
+on some nonempty open subset of the conjugate region periodic orbits isolated at their marked
+periods be dense. We give an analytic example in Section 7 where periodic vectors are dense
+everywhere yet the projected area has many even invariant lifts.
+Theorem 1.4 (Individual oriented orbits). For every F and every g ∈ OF there are geometri-
+cally distinct oriented primitive hyperbolic closed geodesics γj such that
+                                            µ+
+                                             γj ⇀ µ̄g .
+
+For g ∈ R ∩ N the same assertion holds with any even flow-invariant probability in place of µ̄g .
+   The full-space interior of N lies in the union of the relative interiors above. The second
+assertion holds in particular for generic metrics in each OF . The two assertions use different
+quantifiers. Neither requires uniform hyperbolicity or ergodicity of Liouville measure. We will
+also obtain a criterion for symmetrized equidistribution on an arbitrary closed surface in terms
+of actual self-intersections. See Corollary 4.2.
+1.1. Related work (Fully AI-generated)
+1.1.1. The closing problem
+   The existence theorem of Lyusternik and Fet [35] guarantees a nonconstant closed geodesic
+on a closed Riemannian manifold of positive dimension. Requiring one to meet a given disk, or
+to enter that disk in a given range of directions, already raises a perturbation problem. Pugh’s
+closing lemma [43] allows a nonsingular recurrent point to be made periodic by a small C 1
+change of the vector field. A change of the metric is more restrictive, since the equations of
+motion in all the directions at one point must come from the same metric and its first derivatives.
+Even in the conformal class of a given metric a perturbation near one arc affects every other
+passage through its support.
+   For geodesic flows, Rifford [44, Theorem 3 and Corollary 4] obtained a nearby periodic initial
+condition by a conformal perturbation small in C 1 , and then arranged the prescribed initial
+condition by pulling back the new metric. He conjectured a C 2 closing result. See also Irie [26,
+Section 3.3]. The first assertion of Theorem 1.2 gives C ∞ perturbations on surfaces. It retains
+the final pullback argument. For the second assertion we instead vary the normal acceleration
+along a short arc of a closed geodesic.
+4                                  XINZE LI AND YANGYANG LI
+
+
+   On surfaces Irie [24, Theorem 1.5] proved density of the union of closed geodesics in the base
+for generic conformal factors. Burns and Matveev [9, Question 8.3.3] asked about density of
+periodic vectors for a dense set of metrics, and Cristofaro-Gardiner [14, Question 8.5(1)] asked
+for C ∞ -generic density in the unit tangent bundle of a surface. Theorem 1.1 yields this density
+in every conformal class along with prescribed time proportions.
+   For the passage to a residual set we need the orbits we have found to persist. For one orbit a
+local perturbation of the normal second derivative of the metric suffices, as in White’s proof of
+the bumpy metric theorem [47, Lemma 2.6]. Nondegeneracy of all iterates in a given conformal
+class also follows from Bernard’s theorem for potentials [3, Theorem 1]. In fact the zero energy
+surface of (|p|2g0 − 1)/2 + U (x) is the unit cosphere of (1 − 2U )g0 when 2U < 1. We only need the
+persistence of the orbit supplying a strict inequality, which allows us to fix the prescribed jets.
+   The choice of perturbation space matters here. Chen [10, Theorem 1.1] proved smooth
+closing on Finsler surfaces, preserving reversibility when required. For a fixed cooriented contact
+structure in dimension three, Irie [25, Corollary 1.4] obtained equidistribution by period-weighted
+Reeb orbits for generic contact forms. A conformal factor on the surface changes the contact
+form on its unit cotangent bundle by a factor pulled back from the base. Genericity among
+functions on the bundle need not persist in that subspace. Li and Staffa [31, Remark 1.6]
+pointed out this distinction for the equidistribution problem.
+1.1.2. Metric variation and the information in a width
+   The variational approach uses the sensitivity of a critical value to the region in which the
+metric is changed. The volume spectrum, built from the topology of cycle spaces and Almgren–
+Pitts min–max theory [1, 41], provides a sequence of such values. After growth estimates
+of Gromov and Guth [21, 22], Liokumovich, Marques and Neves [32] identified the leading
+term. In ambient dimensions three through seven, Irie, Marques and Neves [27] used this Weyl
+law to prove generic density of minimal hypersurfaces. Marques, Neves and Song [38] proved
+area-weighted equidistribution, including tests given by the trace of a symmetric tensor on the
+tangent plane. They also asked about arbitrary continuous tests on the Grassmann bundle.
+   On a surface, Chodosh and Mantoulidis [11, Theorem 1.2 and Corollary 1.5] showed     √︁     that
+the widths are positive integer sums of closed geodesic lengths and that ωp (g) ∼ πpAg . Li
+and Staffa [31, Theorem 1.1] used this realization to obtain generic equidistribution of closed
+geodesics on the base. Liu and Liu [33, Theorem 1.4] obtained the Riemannian base result
+using embedded contact homology. Their discussion of arbitrary even directional tests concerns
+symmetric Finsler metrics. Our use of the surface widths requires a scalar selection argument
+along each conformal ray, with no differentiability assumption on a family of realizing geodesics.
+   The limitation of the first variation can be seen at a single unit circle. If ġ = h, the length
+integrand varies by 21 h(v, v), where
+                            h(v, v) = a(x) + b(x) cos 2θ + c(x) sin 2θ.
+A conformal variation sees just the constant term. For example, changing the uniform angular
+density to 1 + ϵ cos 4θ preserves all three tests. To reach more general directions, De Rosa and
+Halavati [15, Theorem 1.3] vary an anisotropic integrand on a fixed manifold of dimension three
+through six. Their hypersurfaces are stationary for integrands converging to the area integrand.
+Here all curves of a sequence must be geodesics for one Riemannian metric. We use invariance
+of the limiting measures to recover information missed by the variation.
+1.1.3. Counting and selecting periodic orbits
+   For a fixed negatively curved metric, the Anosov closing lemma [2] shadows long near-returns
+by periodic trajectories. The classical counting problem orders closed geodesics by length. In
+Bowen’s equidistribution theorem and its extensions [8, 40] the natural limiting probability
+is the measure of maximal entropy µMME . On a closed surface of genus at least two without
+                 CLOSING LEMMA AND EQUIDISTRIBUTION OF CLOSED GEODESICS                              5
+
+
+conjugate points, Climenhaga, Knieper and War [12, Theorems 1.1–1.3] count free homotopy
+classes. In a fixed window (T − ϵ, T ] they take a maximal family of pairwise nonhomotopic
+representatives and average the arclength measures divided by T . The limit is again µMME .
+   For constant negative curvature this is µ̄g . For variable negative curvature on a closed surface,
+Katok’s entropy inequalities [28, Theorem B] separate the two. Selecting a sequence with
+a prescribed limit is a different question from the distribution of the whole length window.
+On a compact negatively curved surface individual periodic probabilities approximate every
+invariant probability, by hyperbolic orbit gluing [46, 13]. Flat strips can obstruct such density
+in nonpositive curvature [13, Theorem 1.2]. Even where an expansive quotient admits periodic
+specification [19, 36], lifting a desired probability from the quotient requires control of the fibers.
+Mamani and Ruggiero [37, Corollary 7.2] proved density of periodic vectors on closed higher
+genus surfaces without conjugate points. This leaves the time proportions to be determined.
+1.1.4. Topology and intersections
+   Bonahon’s geodesic currents [6, 7] place closed curves and Liouville measures in a common
+space. Intersection with the Liouville current records marked length. This makes it possible to
+compare the same curve on different surfaces and to ask how a topological restriction on the
+sample affects the limit. Mirzakhani’s counting of simple closed geodesics [39] is a basic instance
+of the growth problem for mapping class group orbits.
+   On a closed orientable negatively curved surface, Erlandsson and Souto [17, Theorems 1.1–1.2]
+fix a primitive curve type up to homeomorphism. They sum arclength over the closed geodesics
+of that type up to a length cutoff, including both orientations, and divide by total length. The
+limiting measure is independent of the type, has zero entropy and has support of Hausdorff
+dimension one. Even its projection is singular with respect to area. Fixing the type also fixes the
+self-intersection number. In our setting the relevant scale for actual transverse self-intersections
+is quadratic in length. Lalley’s work [30] on random geodesics in negative curvature uses the
+local crossing geometry that underlies this scale. Pollicott and Sharp [42, Theorems 1–2] count
+crossings with angles in a prescribed interval for typical closed geodesics in negative curvature.
+In constant negative curvature the angle law is proportional to sin θ dθ. Our converse criterion
+uses the total self-intersection count. Once the base is equidistributed, its leading coefficient
+detects equidistribution of the symmetrized tangent lifts. The key is an identity for invariant
+signed measures. On a single fiber the relevant kernel is half the chord distance after doubling
+the angle. Its strict negative definiteness on measures of mass zero on the doubled circle is also
+a special case of Björck’s energy inequality [4, Lemma 1]. The issue in passing to a surface is to
+relate this fiber calculation to actual crossings even for differences of measures with singular
+common projection.
+1.1.5. Recovering an invariant measure from its projection
+   Katok, Knieper and Weiss [29, Conjecture 3] asked whether uniform projection characterizes
+Liouville probability in negative curvature. Han [23, Theorem 1.1] proved this for complete
+oriented surfaces of finite area with ergodic Liouville measure, without requiring reversal
+symmetry. His proof uses fiberwise holomorphic functions. For closed surfaces with χ(M ) < 0
+and Kg ≤ 0, the preprint of Rodriguez Hertz, Rodriguez Hertz and Wu [45, Theorem 1.1] gives
+this ergodicity. On a nonorientable surface one can apply both results on the orientation cover.
+For even invariant distributions the projection problem goes back to Flaminio [18] on positively
+curved spheres. Bohr, Lefeuvre and Paternain [5, Theorem 1.1 and Proposition 4.9] proved
+regularity results for invariant distributions on general closed surfaces and obtained the spherical
+conclusion without the curvature restriction.
+   We use the distinction between regularity of an invariant distribution along a geodesic and
+its determination by the low Fourier modes. A conjugate pair supplies the first property. For
+the second we use isolation of periodic orbits, a condition related to the classical obstruction to
+6                                  XINZE LI AND YANGYANG LI
+
+
+a regular first integral at a nondegenerate return [34]. Where there are no conjugate points, the
+extra information will instead come from a current.
+1.2. Outline of the proof (Fully AI-generated)
+   The two selections in this paper both begin with a scalar inequality. Given a smooth function
+on the base, we look for a periodic measure, or a limit of periodic measures, on which the
+function has at least its prescribed mean up to a small error. Separation then imposes all base
+tests on one probability.
+   In Section 2 the scalar inequality comes from comparing normalized widths at the endpoints
+of a short conformal path. A first hitting time argument selects a critical configuration with
+the required first variation. A second conformal perturbation keeps one orbit and removes
+degeneracy. The resulting open conditions are dense within each conformal class, even after
+fixing the indicated jets. For any metric in their intersection they give an even probability of
+area projection supported on the closure of nondegenerate periodic vectors.
+   Section 3 explains how this support enters the proof. A one-sided Fourier series is smooth
+along geodesics with conjugate points. If the density of our probability vanished there, the
+Poisson kernel would give a Jacobi solution strictly negative along a complete geodesic with
+conjugate points. Thus nondegenerate periodic vectors are dense in that region. At such points
+a smooth invariant function has zero differential. A uniqueness argument in the angular variable
+then determines every even invariant distribution from its projection.
+   In Section 4 a local intersection formula expresses the deficit in crossing rate as a sum of
+squares of angular coefficients. Without conjugate points, the crossing rate is an intersection of
+currents. In Section 5 we deduce that the projection and the current together determine an even
+invariant measure. We also prove that in the relative interior the closure of individual oriented
+periodic probabilities is convex. This uses uniqueness of a line at periodic endpoints only.
+   Section 6 varies the target current while keeping the periodic orbits on the original surface.
+Two opposite length comparisons supply the scalar inequality in the prescribed current fiber.
+For Liouville measure this works at each relative interior point. A separate continuity argument
+treats all even invariant probabilities simultaneously on a residual set. Section 7 passes from
+the convex hull to length-weighted averages and proves the closing statements.
+
+               2. Choosing closed geodesics by a conformal variation
+   The first task is to approximate area at a single metric by closed geodesics that survive small
+changes of the metric. We shall ask for just one strict inequality at a time. This allows the
+index of a width, its realizing curves and the metric at which we find them all to depend on a
+single test function.
+2.1. A continuous choice of critical values
+   The length of a realizing family can fail to have a differentiable continuation. The next lemma
+uses only continuity of its value.
+Lemma 2.1. Let w : [0, b] → R be continuous with w(b) > w(0). Suppose that at each t ∈ (0, b)
+we are given at least one representation
+                               w(t) = G(t, x),     Dx G(t, x) = 0,
+from a countable collection of smooth functions on open subsets of R × Rd . The finite dimension
+d may vary. At some given representation, ∂t G(t, x) ≥ 0.
+Proof. For w(0) < y < w(b) let ty be the first time w reaches y. These times are strictly
+increasing with y. We show that, for each model G, the levels admitting a representation at ty
+with ∂t G < 0 form a null set. Work on countably many relatively compact rectangular boxes on
+which ∂t G < 0. In dimension zero a box accounts for at most one such level.
+                    CLOSING LEMMA AND EQUIDISTRIBUTION OF CLOSED GEODESICS                                     7
+
+
+   Assume the assertion in lower dimensions. First consider points where all spatial derivatives
+of orders 1, . . . , d vanish. For two corresponding levels y < z in the same box,
+                z − y = G(tz , xz ) − G(ty , xy ) ≤ G(ty , xz ) − G(ty , xy ) ≤ C|xz − xy |d+1 .
+Covering the spatial box by O(r−d ) cubes of side r gives total outer length O(r). At a remaining
+point take the first nonzero spatial derivative, of order j with 2 ≤ j ≤ d. A derivative of order
+j − 1 vanishes there and has a nonzero partial derivative in one spatial coordinate. On its zero set
+solve for this coordinate, retaining t as a parameter. At the critical points under consideration,
+substitution preserves both spatial criticality and ∂t G. Countably many such charts and the
+induction hypothesis finish the proof, since the interval of levels has positive length.          □
+
+
+                                                w
+
+
+   z                                                        z                                  G(t, xz )
+
+
+   y                                                        y
+                                                                                         G(t, xy )
+
+       0       ty            tz             b   t                     ty            tz                     t
+
+
+           Figure 2. First hitting times order the two levels even if the selected value later
+           decreases. On a box where ∂t G < 0 the vertical difference at ty bounds z − y
+           from above. The two descending graphs on the right belong to the same smooth
+           model.
+
+2.2. A single base test
+   Given f ∈ C ∞ (M, R) and ϵ > 0, we seek a closed geodesic γ along which the arclength
+average of f exceeds its area average on M minus ϵ. Writing dsg for the arclength element, we
+require
+                                 1              1
+                                     ∫︂            ∫︂
+                                        f dsg >        f dAg − ϵ.                           (2.1)
+                               Lg (γ) γ         Ag M
+We call a periodic orbit nondegenerate at a marked period if the transverse return at that period
+has no eigenvalue 1. We use the primitive period unless another period is specified.
+Lemma 2.2. The metrics admitting a nondegenerate closed geodesic satisfying (2.1) form an
+open set whose intersection with every conformal class is dense in that class.
+Proof. The implicit function theorem on a transverse disk continues a nondegenerate return,
+with its period, for all nearby metrics. The strict inequality persists by continuous dependence.
+If a continued period is a multiple of the primitive period, the latter return is still nondegenerate.
+   Fix g and put gt = e2tf g. Take the mod two, codimension one widths ωp on the component
+of boundaries. We use three facts for closed connected surfaces. Each width is continuous in
+the metric. It is a finite positive integer combination of lengths of immersed closed geodesics.
+Finally,
+                                          ωp (g)
+                                          √︁     −→ c > 0                                        (2.2)
+                                            pAg
+with the same c for all metrics. See Chodosh–Mantoulidis [11, Theorem 1.2 and Lemma 2.4]
+and Liokumovich–Marques–Neves [32, Theorem 1.1]. Neither result requires an orientation. For
+8                                  XINZE LI AND YANGYANG LI
+
+
+any sufficiently small b > 0, the continuous function
+                                                  ωp (gt ) ϵt
+                                     wp (t) = log √︁      +
+                                                     Ag t   2
+has wp (b) > wp (0) once p is large.
+                                   ∑︁
+                                      We have used (2.2) only at the two endpoints.
+    For each realization ωp (gt ) = i mi Lgt (γi ), subdivide each γi into nonzero segments shorter
+than the injectivity radius. Let x denote the collection of vertices. In the formula for wp (t)
+replace ωp (gt ) by the weighted sum of gt -distances between consecutive vertices around each
+curve. This gives a smooth function G(t, x) near the realizing configuration. There are only
+countably many subdivision types, integer weights and coordinate charts.
+    At each vertex the two endpoint terms cancel, so Dx G(t, x) = 0. With the vertices fixed,
+the first variation of each segment length is the integral of f along that segment. Since
+∂t (dAgt ) = 2f dAgt , the square root in the normalization cancels the factor of two. Thus
+                                   ∑︁      ∫︁
+                                      i mi γi f dsgt          1               ϵ
+                                                                   ∫︂
+                       ∂t G(t, x) = ∑︁                   −            f dAgt + .
+                                        i mi Lgt (γi )       Agt    M         2
+Lemma 2.1 gives a realization with ∂t G(t, x) ≥ 0. The first term is a weighted mean of the
+arclength averages, so at least one γi satisfies (2.1) at gt .
+   It remains to preserve this curve while removing degeneracy. Pass to its primitive parametriza-
+tion for h = gt . Distinct passages through the same point are transverse. Equal velocities would
+reduce the period and opposite velocities would force zero velocity at the intervening midpoint
+by uniqueness. The parameter pairs lie off a uniform neighborhood of the diagonal and are
+isolated, hence finite. Along a short embedded arc disjoint from the other passages, choose
+a smooth function a supported in a thin tube, vanishing on the curve and with da nonzero
+on a subarc. This is the local construction in [47, Lemma 2.6], cf. [31, Proposition 4.5]. For
+          2
+hs = e2sa h the metric and its first derivatives are unchanged along the orbit, while there
+                                Khs = Kh − sB,           B = 2|da|2h .
+Use a parallel normal along one period T . A degenerate return at period mT gives a nonzero
+scalar Jacobi solution js with both endpoint data periodic or both antiperiodic, according to
+normal holonomy.√For fixed m, subtraction of the equations and integration by parts show
+that the functions B js for distinct exceptional s are orthogonal in L2 [0, mT ]. None is zero by
+uniqueness on the subarc. Separability excludes all but countably many s, even after taking the
+union over m. Arbitrarily small remaining choices retain (2.1).                                □
+2.3. From tests to one measure
+                    ∫︁
+   Write ρ(f ) = f dρ for integration against a measure ρ. The two averages in (2.1) are
+(π# sγ )(f ) and αg (f ), respectively, since reversing γ leaves its arclength average unchanged.
+   Fix a countable uniformly dense family of smooth real functions in C(M, R) and take ϵ = 1/n,
+n ≥ 1. The intersection A of the open sets in Lemma 2.2 is a dense Gδ in the space of smooth
+metrics and cuts every F in a dense Gδ . Indeed, the space of metrics is open in a Fréchet space
+and u ↦→ e2u g0 identifies F with C ∞ (M ).
+Proposition 2.3. For g ∈ A the closed convex hull of the sγ over nondegenerate closed geodesics
+contains a probability σ with π# σ = αg .
+Proof. The projected hull is compact and convex in the weak topology. If it missed αg , strict
+separation and uniform approximation would give a test in the chosen family with value at αg
+strictly larger than its supremum on the projected hull. This contradicts (2.1) for large n. □
+  All probabilities in this hull are invariant under the flow and under reversal. We next
+determine what the one exact projection obtained above says about their supports.
+                 CLOSING LEMMA AND EQUIDISTRIBUTION OF CLOSED GEODESICS                            9
+
+
+                    3. Fourier analysis and rigidity along the flow
+   Fix g and suppress it in the notation for the flow. Write Kg for the vectors whose complete
+geodesics contain a pair of conjugate points. Neither point need occur at time zero. This set is
+invariant under the flow and reversal. It is open, also with respect to the metric. In fact the
+normal Jacobi solution with data (0, 1) at the earlier point changes sign at the later one, and
+the two strict signs persist under perturbation.
+   We shall first show that every σ ∈ Pg has a smooth, strictly positive density on Kg . Thus the
+measure in Proposition 2.3 will locate periodic orbits in every open subset of this region. We
+shall then use these orbits to test invariant distributions which need have neither positivity nor
+a prescribed smooth projection.
+3.1. A Jacobi field and one-sided Fourier series
+   Suppose first that M is oriented. Write X for the geodesic vector field, V = ∂θ for infinitesimal
+rotation and H = [V, X]. The canonical contact form is λz (ζ) = g(v, dπz ζ) for z = (x, v). The
+flow preserves λ, and λ(X) = 1, ιX dλ = 0. The horizontal lift of the positive unit normal to v
+is H. In particular V, H span ker λ. The structural equations [X, V ] = −H and [X, H] = Kg V
+follow by differentiating a geodesic variation in its normal position and normal velocity.
+   Put zt = φt z. For ξ ∈ Tz∗ S g M let
+                                                    (︁              )︁
+                                       wξ (t) = ξ (dφ−t )zt Vzt .
+Differentiation gives
+                    wξ′ (t) = −ξ (dφ−t )zt Hzt ,         wξ′′ (t) + Kg (πzt )wξ (t) = 0.
+                                (︁             )︁
+                                                                                                (3.1)
+In particular wdqz (t) = V q(zt ) for any smooth invariant function q defined near this orbit.
+   If z ∈ Kg , every nonzero real solution w takes both signs on R. Otherwise it has no zero,
+since zeros are simple. Taking a nonzero solution j vanishing at conjugate times a < b gives
+                                                               ∫︂ b
+                                0 = [j/w]ba = (j ′ w − jw′ )          w−2 dt.
+                                                                a
+The constant Wronskian would vanish, forcing j to be a multiple of w.
+   Use µ̄g to identify scalar distributions with functionals on test functions, with complex bilinear
+pairing. The kth mode uk = Πk u has the local form ak (x)eikθ . The projections are defined by
+circle averaging, with ⟨Πk u, ψ⟩ = ⟨u, Π−k ψ⟩. The series of modes converges in distributions, since
+the modes of a smooth test decay rapidly with all derivatives. The two terms of X = η+ + η−
+shift the order by +1 and −1. Indeed in isothermal coordinates ζ = x + iy with g = e2l |dζ|2 ,
+                        X = e−l cos θ ∂x + sin θ ∂y + (ly cos θ − lx sin θ)∂θ .
+                                (︁                                                )︁
+
+Thus η− uk = 0 is equivalent to ∂(e¯ kl ak ) = 0. In particular the lowest nonzero mode of an
+invariant series supported in positive orders represents a holomorphic differential.
+Lemma 3.1. If Xu = 0 and uk = 0 for k < 0, then u is smooth on Kg . On every relatively
+compact frame chart its coefficients are smooth and for every r satisfy ∥ak ∥C r ≤ Cr (1 + k)Nr on
+compact subsets, including over points outside π(Kg ).
+  These conclusions follow from the regularity theory of Bohr–Lefeuvre–Paternain [5, The-
+orem 4.1, Corollaries 4.2–4.3 and Proposition 4.7]. We give the special case needed here to
+explain why the same equation will also imply positivity.
+Proof. In local coordinates y consider ⟨u, χe−iLℓ ⟩, with a smooth cutoff χ, L ≥ 1 and ℓ(y) = ξ · y
+for a unit covector in the chart. We give two sufficient conditions at the centre z for rapid decay
+after shrinking the support and the cone of frequencies. If Xℓ(z) ̸= 0, integrate by parts with
+10                                 XINZE LI AND YANGYANG LI
+
+
+X. Invariance transfers each derivative to the amplitude divided by Xℓ and gains a factor L−1 .
+Evaluating the resulting test against a distribution of order m costs at most O(Lm ).
+  Suppose instead that wdℓz (t) < 0 for some t. By invariance we may compose the test with
+φ−t . On the transported support, V (ℓ ◦ φ−t ) ≤ −c < 0. In projecting this new test onto order
+−k, k ≥ 0, the integration phase in a frame chart is
+                        kθ − Lℓ ◦ φ−t ,       ∂θ (kθ − Lℓ ◦ φ−t ) ≥ k + cL.
+After division by k + L the phase has uniformly bounded derivatives. Integrating N times in
+the angle gives a C m bound Cm,N (k + L)m−N for the projected test, including derivatives of its
+output factor e−ikθ . We may use a single chart by shrinking the original support. Summation
+over k ≥ 0 gives rapid decay.
+   On Kg , if Xℓ(z) = 0, the data in (3.1) are not both zero, so the sign change supplies t.
+Compactness in frequency directions and a partition of the cutoff give rapid decay in every
+direction, proving smoothness by Fourier inversion.
+   At any z with V ℓ(z) = Xℓ(z) = 0 we have wdℓz (0) = 0 and wdℓ    ′ (0) ̸= 0. A small time of
+                                                                      z
+the appropriate sign suffices. In coordinates (x, θ) the two estimates therefore cover a conic
+neighborhood of all pure base frequencies. For a compactly localized ak its Fourier transform in
+x decays rapidly, uniformly when |ξbase | ≥ C(1 + k). Here one partitions the angular test to use
+finitely many charts and absorbs the smooth reference density in the cutoff. In the remaining
+ball the finite order of u gives a polynomial bound. Fourier inversion with any fixed number of
+base derivatives proves the claim.                                                             □
+3.2. Strict positivity on the conjugate region
+Proposition 3.2. For every smooth g and every σ ∈ Pg the restriction of σ to Kg has a smooth
+strictly positive density with respect to µ̄g .
+Proof. In the oriented case reversal eliminates the odd modes and π# σ = αg gives σ0 = 1.
+Define                                   ∑︂
+                               F =1+2       σk ,    q = Im F.
+                                             k>0
+Then XF = 0. Indeed the equations η+ σk−1 + η− σk+1 = 0 split at zero because the zero mode
+is constant and the first modes vanish. Moreover
+                                   Re F = σ,           V q = |Dθ |σ,                          (3.2)
+where the last multiplier has symbol |k|. Both identities hold in distributions. Lemma 3.1 gives
+smoothness on Kg .
+   The coefficient estimates give a circle distribution at every x, depending smoothly on x when
+paired with smooth angular tests. On any open box of smoothness this restriction agrees with
+the smooth function there, by testing first in the angle and then in the base. In particular the
+fiber restrictions σx are even probabilities. Indeed nonnegative angular tests have nonnegative
+pairings by positivity and continuity in x, and the zeroth coefficient is one. We use dθ/(2π) as
+reference measure on the circle.
+   Let Pr denote the Poisson kernel with multipliers r|k| , 0 < r < 1. Averaging the kernel at
+antipodal points gives Pr2 (2θ), so that
+                                                  1 − r2
+                                          Pr ∗ σ x ≥     .
+                                                  1 + r2
+On an open arc of smoothness in Kg , both Pr ∗ σx and its radial derivative tend locally uniformly
+to σx and V q, respectively. For the derivative use r∂r (Pr ∗ σx ) = Pr ∗ (|Dθ |σx ) and (3.2). For
+either distribution, cut off its smooth part near a smaller arc. Away from the diagonal every
+angular derivative of the kernel is O(1 − r).
+                      CLOSING LEMMA AND EQUIDISTRIBUTION OF CLOSED GEODESICS                         11
+
+
+   If the density vanished at a point of Kg , it would vanish all along its orbit by invariance. At
+each such point,
+                                                Pr ∗ σ x − σ x
+                                  −V q = lim                   ≥ 1.
+                                          r↑1       1−r
+This contradicts (3.1) applied to dq.
+   On a nonorientable surface take the connected orientation double cover with the lifted metric.
+Average a test over the two lifts of each vector to lift a probability. Both the flow and reversal
+permute the sheets over the image point, and the total area doubles. The lifted measure
+satisfies the same hypotheses. The conjugate region lifts exactly, so smoothness and positivity
+descend.                                                                                         □
+
+
+                                                                          j
+                                                            1                                w
+   1
+
+                            1 − r2
+
+                                                            a                            b       t
+             1 − r2
+                                       1−r
+             1 + r2
+                                                          −1
+       0                                 1    r
+
+
+           Figure 3. The two signs in the positivity argument. On the left, 1−r2 illustrates
+           the Poisson mean at a zero of 1 − cos(2θ). The universal lower bound has slope
+           −1 at r = 1. On the right, for K = 1, the solution j = sin t vanishes at 0, π
+           while w = − cos t changes sign.
+
+3.3. What an isolated periodic orbit detects
+   A periodic vector z is isolated at the marked period T if Fix(φT ) near z consists only of its
+own orbit. A nondegenerate return suffices, by the implicit function theorem on a section. We
+do not impose a condition at any other period. Let Dg be the set of such vectors in Kg , allowing
+T to vary, and set
+                                          Eg = Kg ∩ Dg .
+Theorem 3.3 (A fixed-metric criterion). Suppose that Eg contains a nonempty open subset.
+Then every flow-invariant distribution is determined by its modes of orders 0, 1, −1. In particular
+every even invariant distribution is determined by its projection.
+Proof. Let h be a smooth real invariant on Kg . At a nondegenerate return P on a transverse
+disk the restriction a satisfies
+                                     a ◦ P = a,      daz (DPz − I) = 0.
+This forces dhz = 0. To see why isolation at one period already suffices, solve
+                                        λ(Y ) = 0,      ιY dλ = dh.
+The equations have a unique solution because Xh = 0 and dλ is nondegenerate on ker λ.
+Uniqueness makes Y invariant under the flow. If Yz ̸= 0 at a point fixed by φT , the short
+integral curve of Y through z is fixed pointwise by φT and transverse to X. Thus dh = 0 on Dg
+and by continuity on Eg .
+   Take a real invariant distribution δ whose three indicated modes vanish. The complex case
+follows by taking real and imaginary parts. Work on the orientation cover when necessary,
+12                                  XINZE LI AND YANGYANG LI
+
+
+pulling back scalar distributions by the local isometry. The vanishing
+                                                               ∑︁
+                                                                         of the pair of first modes
+is independent of the choice of orientation. As in (3.2), u = k>0 δk is invariant and δ = u + ū.
+It is smooth on the lifted conjugate region.
+   On an oriented surface the preceding argument gives du = 0 on Eg . On a nonorientable
+surface let u1 , u2 denote the two local values upstairs. Their sum and product are smooth
+invariant functions downstairs. Both have zero differential on Eg . On a connected open box
+in Eg they are therefore constant. The unordered pair of roots is fixed, hence each branch is
+constant. This reasoning uses the marked period downstairs without an assumption about the
+return after twice that period.
+   In either case u is constant, say c, on some nonempty open set. The open set on which u − c
+vanishes locally is invariant under the flow and under rotation. Indeed, for a test supported
+there its pairing with u − c after rotation is a smooth one-sided Fourier series vanishing on an
+arc. Finitely many translates of this series have identically zero product. A lowest nonzero term
+would give a nonzero lowest term of the product. Thus the pairing vanishes at every angle.
+Rotations and geodesic segments connect any two points of the oriented unit bundle. The zero
+mode now gives c = 0. Consequently δ = 0, also after descent.                                    □
+   On S 2 and RP2 no dynamical hypothesis is needed. On the Riemann sphere there are no
+nonzero holomorphic differentials of positive order, so the lowest-mode argument alone suffices
+[5]. For the projective plane apply it on the orientation cover.
+Corollary 3.4. If g ∈ A ∩ C, then the nondegenerate periodic vectors are dense in Kg , the
+conclusion of Theorem 3.3 holds, and µ̄g belongs to the closed convex hull of the nondegenerate
+sγ .
+Proof. The probability from Proposition 2.3 lies in Pg and is supported on the closure of the
+indicated periodic vectors, including their reversals. By Proposition 3.2 its support contains Kg .
+This open set is nonempty, so Theorem 3.3 applies and the probability equals µ̄g .              □
+  For such a metric, every weak limit of even invariant probabilities projecting in the limit to
+αg is µ̄g . Compactness then gives convergence of the whole sequence. This proves Theorem 1.3
+on A ∩ C.
+
+                        4. The angular information in a crossing
+  When there are no conjugate points the region used in Section 3 is empty. We shall recover
+angular information from a second observable, the rate of transverse crossings. We first work on
+an arbitrary closed surface. It is important here to count actual crossings, including those that
+might disappear under a homotopy.
+4.1. Short arcs
+   Choose s > 0 with 10s < inj(M, g), decreasing s below if necessary. Let Es× be the set of
+ordered pairs (z, z ′ ) for which πφu z and πφv z ′ meet transversely with 0 < u, v < s. There is at
+most one such pair of times, by uniqueness of short minimizing segments. Denote the angle
+there by ϑ ∈ (0, π). For invariant finite real signed measures ρ, σ define
+                                            ∫︂
+                          Ib (ρ, σ) = s−2          b(ϑ) d(ρ ⊗ σ),   I = I1 ,
+                                             Es×
+where b is a bounded Borel function on [0, π]. If b(π − ϑ) = b(ϑ), either measure can be
+symmetrized without changing this integral, by reversing the arc from its other endpoint and
+using invariance.
+   The mean counting measure of transverse parameter pairs on R2 , with weight b, is translation
+invariant. Indeed one may translate the two initial vectors independently. This measure is
+locally finite by the short-arc bound and measurable by the implicit function theorem in small
+                   CLOSING LEMMA AND EQUIDISTRIBUTION OF CLOSED GEODESICS                                      13
+
+
+rectangles. It is therefore Ib (ρ, σ) times Lebesgue measure. In particular the definition is
+independent of s. A transverse crossing at an endpoint of a window has zero product measure,
+by the same argument applied to total variations.
+   For closed geodesics γ, β let D(γ, β) count the ordered transverse parameter pairs on the
+two period circles. Each such pair accounts for a rectangle of initial times of area s2 , and the
+rectangles have disjoint interiors. Thus
+                                                    D(γ, β)
+                                     I(sγ , sβ ) =              .                            (4.1)
+                                                   Lg (γ)Lg (β)
+In a self-intersection count a double point contributes twice and a transverse triple point six
+times. Traversing the curve m times multiplies its self-count by m2 .
+
+                                                                                                 w
+                                                          (u, v)
+                                    v                                                                θ
+               s                                                              0
+                                                                                                         v
+                   x                               2
+                                                  s
+                                                                               P
+        s                        v−s
+                                                                                    ζ
+                                                                    −w
+                                           u−s           u
+         γn (u) = γn (v) = x                                                   |P | = | sin θ|
+         (a) A self-crossing              (b) Starting times              (c) Rescaling in Tx M
+
+       Figure 4. A transverse parameter pair accounts for a square of starting times.
+       In the linear model the parallelogram swept out by two unit segments has area
+       | sin θ|. This is the Jacobian in the local calculation below.
+
+4.2. An intersection identity
+   Use the unnormalized base area for the following coefficients. In an orthonormal frame put
+                                        aj dAg = π# (e−ijθ σ).
+Initially the right side is a measure. Its modulus, when expressed as the modulus of a density, is
+independent of the frame.
+Theorem 4.1 (Crossing energy). Let σ be a finite real invariant signed measure and suppose
+π# σ = a0 dAg with a0 ∈ L2 (M, dAg ). Then the even coefficients are in L2 and
+                                           2           4 ∑︂ ∥a2k ∥22
+                               I(σ, σ) =     ∥a0 ∥22 −                .                                      (4.2)
+                                           π           π k≥1 4k 2 − 1
+In particular I is strictly negative definite on the space of even invariant signed measures of
+zero projection.
+   The last assertion applies to the difference of two measures with the same projection, however
+singular that common projection is. In this application a direct multiplication of conditional
+densities against area would not be justified.
+Proof. Symmetrize σ. In each oriented chart its coefficients satisfy the same transport equations
+as in Section 3, since the reference measure here is dAg dθ/(2π). Starting with a0 ∈ L2 ,
+η− σ2k = −η+ σ2k−2 gives a2k ∈ L2loc by first-order elliptic regularity. Indeed the right side is
+locally in H −1 and the left side is a smooth nonvanishing factor times ∂¯ of a smooth nonvanishing
+multiple of a2k . For zero projection all these coefficients are even smooth by induction. We need
+no bound uniform in k.
+14                                             XINZE LI AND YANGYANG LI
+
+
+   Fix k ≥ 1 and put bk (θ) = 1 − cos(2kθ). Let κ(|u|) be a smooth radial probability density
+supported in the open unit disk of R2 . Set Kϵ (x, y) = ϵ−2 κ(dg (x, y)/ϵ). For close base points
+compare the two directions by parallel transport along the short joining segment, and write θx,y
+for their angle. Consider
+                                        ∫︂∫︂
+                               Aϵ =            Kϵ (x, y)bk (θx,y ) dσ(x, v) dσ(y, w).
+
+In a local frame the cosine term uses the real part of a2k (x)a2k (y) times a smooth phase factor
+equal to one on the diagonal. After a partition in the first variable the approximate identity
+gives
+                                       Aϵ −→ ∥a0 ∥22 − ∥a2k ∥22 .                               (4.3)
+Indeed the kernel integrals in either variable are uniformly bounded, and in normal coordinates
+the assertion for continuous coefficients is immediate. The L2 assertion follows by Cauchy–
+Schwarz and approximation.
+    For a second evaluation, average along the two flows over [0, s]2 . Writing the two arcs as
+α(u), β(v), invariance replaces the integrand by
+                              1 s s
+                                ∫︂ ∫︂
+                                       Kϵ (α(u), β(v))bk (θα(u),β(v) ) du dv.                   (4.4)
+                             s2 0 0
+For disjoint closed arcs this is eventually zero. For arcs tangent at a common point both lie
+on one segment of length at most 2s, and parallel transport makes bk vanish. At an interior
+transverse crossing, in a parallel frame along α the map (u, v) ↦→ exp−1      α(u) β(v) has absolute
+                                                                       −2
+Jacobian | sin ϑ| at its unique zero. The limit of (4.4) is then s bk (ϑ)/| sin ϑ|.
+    We verify a uniform bound as the angle degenerates. Take s so small that the extension of
+each first arc has a Fermi chart containing the ball of radius 4s about its initial point, with
+signed normal distance of uniformly bounded Hessian. This follows from the inverse function
+theorem with parameters and compactness of the unit bundle. If the kernel is ever nonzero
+and ϵ < s, the second arc lies in this chart. Write r(v) for its signed distance coordinate. Then
+|r′ | ≤ 1, |r′′ | ≤ C, and wherever the kernel contributes,
+                           |r(v)| ≤ ϵ,              | sin θα(u),β(v) | ≤ |r′ (v)| + Cϵ.
+The latter estimate compares the transported normal with the gradient of signed distance. For
+fixed v the relevant u form a set of diameter at most 2ϵ. Since bk (θ) ≤ 2k 2 sin2 θ, the integral in
+(4.4) is bounded by                    (︄                    )︄
+                                                             ∫︂
+                                                        −1
+                                          Ck,s ϵ + ϵ                   |r′ |2 dv .
+                                                              |r|<ϵ
+Truncate the identity function to [−ϵ, ϵ], calling the result qϵ . Integration by parts gives
+                      ∫︂                                      ∫︂ s
+                                 ′ 2
+                               |r |    dv = [qϵ (r)r′ ]s0 −           qϵ (r)r′′ dv ≤ (2 + Cs)ϵ.
+                       |r|<ϵ                                      0
+The chain rule holds almost everywhere, including almost every point of each level r = ±ϵ,
+where r′ = 0.
+  Bounded convergence against total variation and (4.3) now give
+                                        Ibk /| sin | (σ, σ) = ∥a0 ∥22 − ∥a2k ∥22 .
+Finally
+                                                       4 ∑︂ 1 − cos(2kθ)
+                                          | sin θ| =                     .
+                                                       π k≥1 4k 2 − 1
+On transverse pairs the partial sums divided by | sin θ| lie in [0, 1]. Summation by bounded
+convergence proves (4.2), including convergence of the series. For an even measure with zero
+                  CLOSING LEMMA AND EQUIDISTRIBUTION OF CLOSED GEODESICS                                15
+
+
+projection, equality with zero forces every Fourier coefficient to vanish, hence the measure
+itself.                                                                                   □
+Corollary 4.2 (A test by actual self-intersections). Let gn → g smoothly and let γn be closed
+gn -geodesics of lengths Ln . Suppose π# sγn ⇀ αg . Then
+                         D(γn , γn )    2                           D(γn , γn )     2
+               lim sup               ≤     ,      sγn ⇀ µ̄g ⇐⇒                  −→     .
+                  n        L2n         πAg                            L2n          πAg
+Proof. Take a subsequence on which the symmetrized probabilities converge to ρ. It is even and
+invariant with projection αg . Choose s valid for all large n. The short-arc indicator converges at
+every limiting pair except possibly for transverse endpoint crossings and tangencies. The former
+have zero product measure. In the latter case the second initial point belongs to the extended
+first arc, a set of zero area, so these pairs also have zero product measure. More explicitly, an
+interior transverse crossing persists and disjoint closed arcs stay disjoint, jointly in the metric
+and the initial vectors. Weak convergence of the product measures, with the metric included as
+a point mass, and (4.1) give the limit I(ρ, ρ) on this subsequence. In (4.2), a0 = 1/Ag . Equality
+with 2/(πAg ) holds precisely when all other even coefficients vanish. This identifies ρ with µ̄g
+and proves both assertions by compactness.                                                       □
+
+                      5. Geodesic currents and periodic approximation
+   We now assume g ∈ N . On the universal cover each lifted geodesic segment minimizes
+uniquely. Indeed the exponential map at any point is a local diffeomorphism. Its pullback
+metric on the tangent plane is complete, since the Gauss lemma bounds the radial coordinate of
+any Cauchy sequence and closed Euclidean disks are compact. The resulting local isometry is a
+covering of the simply connected universal cover, hence a diffeomorphism.
+   Each nontrivial free homotopy class c has a shortest representative of length Lg (c). A constant
+speed minimizing sequence has a uniformly convergent subsequence, short joining segments
+preserve the class, and local shortening gives a geodesic. Conversely every closed geodesic
+minimizes in its class. If a lift joins x to δx in time T , then dg (x, δ n x) = nT . In particular δ ̸= 1.
+A competing loop of length L lifting from y to δy gives nT ≤ 2dg (x, y) + nL, whence T ≤ L.
+   Except when establishing the sign of the Euler characteristic in Lemma 5.6, we now assume
+χ(M ) < 0. The purpose of using currents is to compare curves belonging to different metrics on
+a common space. A second use, for which the order of the two ends matters, will be to pass
+from convex combinations to individual orbits.
+5.1. The endpoint map
+   Fix an auxiliary hyperbolic metric. The deck group Γ acts on the ideal circle of its universal
+cover. Write G + for ordered pairs of distinct ideal points, G for unordered pairs and q : G + → G
+for the quotient. A positive Radon measure invariant under Γ on either space is called an
+oriented or unoriented geodesic current, respectively. Convergence is tested on continuous
+compactly supported functions.
+Lemma 5.1. Each oriented g-line upstairs has an ordered pair of distinct ideal endpoints. The
+pair depends continuously on the initial vector and on g in N . Two distinct unoriented g-lines
+intersect if and only if their endpoints alternate on the ideal circle. In that case they cross once,
+transversely.
+Proof. The auxiliary length of a g-segment is at most a constant L times the auxiliary distance
+of its endpoints. This holds locally uniformly in g by metric comparison and minimization. Use
+normal coordinates (r, u) about the auxiliary line through these endpoints. Its ambient metric is
+dr2 + cosh2 r du2 . Choose cosh R > 2L, R > 0. An excursion beyond |r| = R of auxiliary length
+D has projected length at most D/ cosh R, so D ≤ L(2R + D/ cosh R). The segment therefore
+16                                          XINZE LI AND YANGYANG LI
+
+
+stays within a uniform distance of the line. Its projection covers the chord. Any overshoot of the
+chord lies on a subarc starting and ending on the same normal, whose length is bounded by the
+same metric comparison. This gives a uniform Hausdorff bound for segments and their chords.
+   Exhaust a ray by segments and take a limit of the corresponding auxiliary rays from the initial
+point. The two-sided bound passes to the limit, since points in compact sets have bounded time
+parameters. Distinct hyperbolic rays from the same point separate, so the limiting endpoint
+is unique. The two ends of a complete g-line differ, as otherwise points arbitrarily far out on
+opposite rays would remain a bounded distance apart. Exhaustion gives the Hausdorff bound
+for lines as well. The same compactness argument with continuously varying initial data and
+metrics proves joint continuity.
+   We still have to show that distinct g-rays from one point have different endpoints. Otherwise
+two such rays and their common endpoint bound a Jordan domain in the closed disk. An open
+sector between them must stay inside it by uniqueness of segments. Its rays therefore all have
+the same endpoint, so up to radius T the sector lies in a fixed-width hyperbolic tube of length
+O(T + 1). Its g-area is O(T + 1).
+   Along each ray write Ba for the normal Jacobi solution with data (0, 1) at time a. Both B0
+and B−1 are positive for t > 0. The Wronskian gives
+                                                            ∫︂ T
+                                                                                 B−1 (1)
+                           (B−1 /B0 )′ = −B−1 (0)/B02 ,            B0−2 dt ≤                 .
+                                                              1                B−1 (0)B0 (1)
+The bound is uniform on the initial circle. By Hölder’s inequality (T −1)3 ≤ ( 1T B0 dt)2 1T B0−2 dt.
+                                                                                          ∫︁           ∫︁
+
+Since B0 is the polar area density, the sector has superlinear area, a contradiction. Intersecting
+distinct lines now have four distinct ends and cross only once. Separation in the disk gives the
+assertion about their endpoints.                                                                  □
+
+                   ∂∞ M
+                      ˜︁
+                                                                   a′
+                                                                                                            b′
+
+             γ
+             ˜︁g                   ξ+                                   b                                        b
+                                                                                  a′
+
+
+     ξ−            ℓhyp
+                                            a                                      a
+
+
+                                                                   b′
+
+     (a) Common ideal endpoints                   (b) Linked pairs                      (c) Unlinked pairs
+
+          Figure 5. A minimizing line and its auxiliary hyperbolic line in the disk. The
+          alternating pairs in (b) force a crossing. In (c) the endpoints do not alternate.
+
+
+5.2. Pushing invariant measures to endpoints
+   For a finite invariant measure m on S g M lift it locally to S g M
+                                                                    ˜︂. The lifted flow is free and
+proper by minimization. In a flow box the lift factors as dTm dt, where t is arclength and Tm
+is the transverse measure. Changes of section translate t, so Tm is a measure on the space of
+oriented unparametrized g-lines. Push it forward by the ordered endpoint map to obtain Jg+ m,
+and put Jg m = q# Jg+ m. For signed measures use linearity.
+Lemma 5.2. These currents are locally finite. If gn → g in N and invariant probabilities
+mn ⇀ m under radial identification, then Jg+n mn ⇀ Jg+ m and Jgn mn ⇀ Jg m.
+                 CLOSING LEMMA AND EQUIDISTRIBUTION OF CLOSED GEODESICS                                       17
+
+
+Proof. The limit is invariant by finite-time continuous dependence. For a ∈ Cc (G + ) the auxiliary
+lines in its support meet a common compact ball. All the corresponding lines for h = gn , g
+therefore meet a fixed larger ball. Choose κ ∈ Cc (M˜︂) nonnegative and equal to one on this ball
+and its unit neighborhoods for all these metrics. Write eh z for the ordered endpoints through z
+and put
+                                                             κ(πz) a(eh z)
+                               ∫︂
+                      Bh (z) =     κ(πφht z) dt,    Hh (z) =                .
+                                 R                           max(1, Bh (z))
+On compact initial sets the time support is uniformly bounded. The denominator is constant
+along a line and equals Bh ≥ 2 whenever a(eh z) ̸= 0. Thus Hh integrates to a(eh z) along
+that line. Summing Hh over the lifts of each vector gives a continuous function downstairs
+whose integral against mh is (Jh+ mh )(a). The sums are locally finite with a uniform finite set of
+possible terms, and they converge uniformly by Lemma 5.1. This proves both assertions, since q
+is proper.                                                                                       □
+   For a primitive oriented class c, let ηc+ count the distinct translates of the ordered endpoints
+of its axis. The stabilizer is infinite cyclic. It acts by translations along the auxiliary line,
+since a reversal of that line would have a fixed point. A generator may reverse the transverse
+orientation. A power cm , m ≥ 1, has current mηc+ . Write ηc = q# ηc+ , unchanged if c is inverted.
+A lift of a g-geodesic in c has the fixed ends of the corresponding deck transformation. Taking
+one marked period gives
+                           ηc+                    ηc                              µg
+                                                                             (︃        )︃
+               Jg+ µ+
+                    γ =          ,     Jg sγ =          ,       Lg := Jg                    = Ag Jg µ̄g .   (5.1)
+                          Lg (c)                 Lg (c)                           2π
+5.3. Intersection and length
+   For unoriented currents let i(α, β) be the product mass of a fundamental domain for the
+diagonal deck action on ordered pairs of linked lines, meaning that the endpoints alternate.
+The auxiliary crossing gives such representatives. The action is free, since a stabilizer fixes the
+crossing. Define
+                                               π
+                                      Lg (α) = i(α, Lg ).
+                                               2
+Our Liouville current is 2/π times the length-normalized one in the hyperbolic case [7, Proposi-
+tion 14].
+Lemma 5.3. For fixed g, Lg is continuous on positive currents. For g, h ∈ N and invariant
+probabilities m, n of the g-flow one has
+                                 i(Jg m, Jg n) = I(m, n),                                                   (5.2)
+                                     Lg (Jg m) = 1,          Lg (ηc ) = Lg (c),                             (5.3)
+                                                   ∫︂
+                                     Lh (Jg m) ≤            |v|h dm(x, v).                                  (5.4)
+                                                    Sg M
+Proof. For (5.2), lift pairs of starting vectors, counting lifts modulo simultaneous deck transfor-
+mations. Each pair of arcs that crosses downstairs has a unique such lift with crossing upstairs,
+by matching the two lifts at the crossing. For a pair of linked g-lines each of the starting
+times ranges over an interval of length s preceding their unique intersection. Factoring the
+measures into dT dt gives exactly s2 times the linked mass. Taking a fundamental domain by
+the actual crossing or by the auxiliary crossing gives the same integral, by partitioning according
+to the deck transformation relating the two choices. This argument takes the inverse image of a
+fundamental domain of linked pairs and makes no assumption of unique lines at fixed ends.
+   Along an arc of h-arclength dsh the transverse measure of µh /(2π), summed over the two
+orientations, is
+                                    1
+                                      sin θ dθ dsh ,   0 < θ < π.
+                                    π
+18                                  XINZE LI AND YANGYANG LI
+
+
+Indeed the normal speed is | sin θ|. Integrating gives 2/π per unit length. For h = g integrate
+this along the first lines against Tm , with each crossing marked modulo Γ. Multiplying back by
+arclength recovers mass one. This gives (5.3) using (5.1).
+   For h ̸= g linked endpoints still force an intersection. For a fixed g-line the tangent h-lines
+have zero transverse Liouville mass, since they are a smooth one-parameter image in the
+two-dimensional line space. Count all transverse intersections with multiplicity, allowing also
+unlinked pairs. This bounds the linked mass from above. Locally a transverse intersection is a
+smooth graph over the pair of lines. One may thus count marked intersections in countably
+many charts and integrate by Tonelli, choosing representatives by the marked point. The same
+density along the first line now gives 2|v|h /π per unit g-time, which proves (5.4).
+   For clarity, only a special case of continuity of intersection
+                                                       ∑︁
+                                                                  is needed. Choose χ ≥ 0 continuous
+of compact support on the auxiliary plane with δ∈Γ χ(δx) = 1, by normalizing a cutoff. On
+linked pairs take the value of χ at the auxiliary crossing and elsewhere take zero. This bounded
+kernel has compact support and is continuous off the diagonal of coincident lines. Indeed a
+crossing remaining in a fixed compact set gives an interior intersection in the limit. Its integral
+is the intersection number. The current Lg has no atoms, since at each point at most two
+directions have a given unordered pair of ends by Lemma 5.1. The lifted Liouville measure,
+and hence its transverse measure, give this fiber zero mass. The diagonal therefore has zero
+limiting product mass. Weak convergence after inserting compact cutoffs in the two factors
+proves continuity of Lg .                                                                         □
+Corollary 5.4. On a closed surface of negative Euler characteristic without conjugate points,
+the pair (π# m, Jg m) determines every even invariant finite measure m.
+Proof. The difference σ of two candidates has zero projection and Jg σ = 0. By bilinearity (5.2)
+gives I(σ, σ) = 0. Apply Theorem 4.1.                                                         □
+5.4. When the periodic closure is convex
+   Write Zg for the weak closure of the probabilities µ+
+                                                       γ of individual oriented closed geodesics.
+It is compact and invariant under reversal. Convexity will be a conclusion of the geometry.
+Lemma 5.5. For a nonzero positive oriented current β + put β = q# β + . There is p ∈ Zg with
+                                Lg (β) Jg+ p = β + ,   Lg (β) > 0.
+Consequently the analogous assertion holds for unoriented currents. If an invariant probability
+m gives, via Jg+ m, full measure to ordered pairs represented by just one oriented g-line, then
+m ∈ Zg .
+Proof. We use the density of positive multiples of single oriented counting currents, in the
+form recalled in [16, Section 3.4]. The deck group is torsion-free and hyperbolic with boundary
+the ideal circle. Equivalently, for the auxiliary hyperbolic metric an oriented current times
+arclength gives a finite invariant measure downstairs, and individual periodic probabilities are
+dense among invariant probabilities for that flow [13, Proposition 2.4]. This input concerns only
+the auxiliary metric. One can also pass to the orientation cover and project the approximating
+oriented probabilities.
+   Choose wn ηc+n ⇀ β + with wn > 0 and take any oriented g-representatives with probabilities
+pn . By (5.3) and continuity, wn Lg (cn ) → Lg (β). A convergent subsequence pn ⇀ p, Lemma 5.2
+and (5.1) give the formula. Its right side is nonzero. An unoriented current can be lifted by
+splitting the mass equally over the two orders.
+   For the last assertion use β + = Jg+ m, so Lg (β) = 1. The endpoint map on oriented
+unparametrized lines is proper, since the preimage of a compact set consists of lines meeting
+a fixed compact ball and is closed. The set of multiple fibers is Borel. Exhaust the endpoint
+space by compact sets and take images of pairs in a common fiber separated by at least 1/j in a
+                   CLOSING LEMMA AND EQUIDISTRIBUTION OF CLOSED GEODESICS                           19
+
+
+compatible metric on line space. The inverse on singleton fibers is continuous in the relative
+topology by properness. Thus Tm = Tp and multiplication by dt gives m = p.                  □
+Lemma 5.6. Suppose g lies in the interior of N relative to its conformal class. Then χ(M ) < 0,
+each nontrivial class has a unique geodesic representative up to parameter shift and choice of
+orientation, and every periodic endpoint pair determines just one unoriented g-line. In particular
+Zg is convex.
+Proof. If two representatives have different images, choose a smooth nonnegative f supported
+away from the first and positive somewhere on the second. For small ϵ > 0 the metric e−2ϵf g
+still has no conjugate points. The first geodesic is unchanged but the second curve is now a
+shorter competitor, contradicting minimality. If the images agree, a common embedded subarc
+identifies their primitive orbits by uniqueness of the geodesic equation. Such a subarc exists by
+the finiteness of primitive self-crossings. Equal lengths determine the multiplicities.
+
+
+
+
+    γ1                                                     γ1
+                                           gε = e−2εf g
+
+   γ2                                                     γ2
+
+                                                                                           supp f
+
+
+                Lg (γ1 ) = Lg (γ2 )                                Lgε (γ2 ) < Lgε (γ1 )
+         (a) Two hypothetical minimizers                        (b) A shorter competitor
+
+          Figure 6. The first curve remains geodesic under the conformal change. The
+          second need only be a shorter competitor.
+
+   The universal cover is a plane, excluding χ(M ) > 0. On the torus or Klein bottle take a
+nontrivial central deck transformation δ. The smooth displacement dg (x, δx) descends to M . At
+a maximum, first variation makes the joining segment close smoothly downstairs. Its length is
+minimal in its class, so the maximum is also the minimum. Every point would lie on the unique
+representative, which is impossible.
+   Now let δ generate the stabilizer of a periodic pair and choose a g-axis ℓ for δ by minimizing
+in its class. All lines with these ends are disjoint or equal by Lemma 5.1. They form a compact
+ordered family. Indeed, a g-line crossing ℓ meets each of them once, and the crossing coordinate
+is continuous and orders them by separation in the disk. Compactness follows from properness
+as above. The transformation δ 2 preserves both ends and the transverse order, so it preserves
+each extremal line. These two lines give representatives of the class of δ 2 . By uniqueness they
+are deck translates of ℓ. A translate with the same ends is obtained by an element of ⟨δ⟩, hence
+equals ℓ. The two extrema coincide. Squaring has accounted for one-sided geodesics.
+   Compare the periodic strip assertion of [20, Lemma 3.2] on orientable surfaces.
+   Every finite convex combination of oriented periodic probabilities has current supported on
+periodic pairs. Lemma 5.5 puts that combination in Zg . Taking limits proves convexity.        □
+
+              6. Varying a current and keeping the orbits on one surface
+   A current specifies an intersection pattern. Even when every periodic pair has a unique axis,
+a limit current may admit several lifts. We resolve this ambiguity by arranging the projection
+20                                    XINZE LI AND YANGYANG LI
+
+
+at the same time. Throughout this section g belongs to OF for its conformal class F unless
+otherwise specified. By Lemma 5.6 the results of Section 5 apply.
+6.1. One test at the original metric
+   Let Ig denote the invariant probabilities and Igev the even ones. As before Zg is the closure
+of individual oriented periodic probabilities. The hypothesis in the next result is automatic for
+m = µ̄g .
+Proposition 6.1. Let m ∈ Igev . Suppose that for every f ∈ C ∞ (M, R) there are tj ↓ 0 and
+invariant probabilities for hj = e2tj f g converging to m. Then m ∈ Zg .
+Proof. Consider the compact convex set
+                                     Q = {p ∈ Zg : Jg p = Jg m}.
+It is nonempty by Lemma 5.5 and (5.3), and convex by Lemma 5.6. We claim that for each
+smooth f there is p ∈ Q such that (π# p)(f ) ≥ (π# m)(f ).
+   Fix f . Along the sequence in the hypothesis write t = tj , h = e2tf g and mt for the
+corresponding probabilities. Use the current of mt as the new target, setting
+                                     βt = Jh mt ,       bt = Lg (βt ).
+By Lemma 5.5 choose pt ∈ Zg with bt Jg pt = βt . In particular the periodic orbits used to
+approximate pt all belong to the original metric g. Apply (5.4) in the two directions, using
+Lh (βt ) = 1, to get
+                       ∫︂                                                ∫︂
+                bt ≤        e−tf d(π# mt ),    1 = bt Lh (Jg pt ) ≤ btetf d(π# pt ).       (6.1)
+                        M                                          M
+It follows first that e−t∥f ∥∞ ≤ bt ≤ et∥f ∥∞ . Any limit p along a convergent subsequence of pt
+is therefore in Q by Lemma 5.2. Multiplying the two integral bounds and expanding only the
+exponentials gives
+                          1 ≤ 1 + t (π# pt )(f ) − (π# mt )(f ) + Of (t2 ).
+                                   (︁                          )︁
+
+The error is uniform for probabilities. Divide by t and take the subsequence limit to prove the
+claim.
+   By strict separation as in Proposition 2.3, there is a single p ∈ Q with π# p = π# m. Since
+Q is stable under reversal, Sym p = (p + R# p)/2 belongs to Q. It has both the projection and
+the current of m. By Corollary 5.4, Sym p = m. Convexity has put this symmetrization in the
+closure of single oriented orbits.                                                           □
+
+
+
+ h = e2tf g      mt ∈ Ih              Jh                                        Lh (βt ) = 1
+
+
+                                                    β t = b t J g pt
+
+
+ g                pt ∈ Zg                                                       Lg (βt ) = bt
+                                     bt Jg
+
+
+
+        Figure 7. The target measure moves to a nearby metric. Its current, of h-length
+        one, is realized up to the factor bt by a periodic limit at g. The two length
+        bounds are evaluated before passing to the limit in t.
+
+  Taking mt = µ̄h gives µ̄g ∈ Zg at each relative interior point. Here and below an even
+probability in Zg is a limit along geometrically distinct primitive geodesics. Indeed a single
+                CLOSING LEMMA AND EQUIDISTRIBUTION OF CLOSED GEODESICS                          21
+
+
+oriented periodic probability is never even, since a geodesic cannot meet its reversal in the unit
+bundle. One geometric image gives at most two oriented probabilities. Consequently no image
+can occur infinitely often in an approximating sequence. Pass to a subsequence and remove
+multiple traversals.
+
+6.2. A common set of metrics for all targets
+   For a fixed conformal class, work in its relatively open set OF . Regard all probabilities as
+elements of the compact metrizable space Y = Prob(P+ T M ) by sending a unit vector to its
+positive ray. The graph of h ↦→ Ihev is closed by continuity of every fixed-time map. For a closed
+ball B ⊂ Y the set
+                                    {h ∈ OF : Ihev ∩ B ̸= ∅}
+
+is thus relatively closed by compactness. Avoid the boundaries of these sets for all balls of
+positive rational radius with centres in a fixed countable dense subset. This gives a residual set
+in OF . At each of its points g, for every m ∈ Igev and every hj → g in this open set one can
+choose mj ∈ Ihevj converging to m. Indeed each neighborhood of m contains such a closed ball
+containing m in its interior, and all nearby metrics meet that ball. One can take a closest point
+to m in each Ihevj . Proposition 6.1 now applies to all the targets at once.
+   We next express this approximation by open conditions on the whole space of metrics. First
+note that at g ∈ OF every closed orbit is nondegenerate at every marked period. If there were
+a nonzero periodic normal Jacobi field at some period, its index form would vanish. Use the
+                                                                           2
+function a of Lemma 2.2 on a simple arc of the primitive orbit. For e−2sa g with small s > 0 the
+same orbit is geodesic, the connection along it is unchanged, and the curvature there increases by
+2s|da|2 . The same periodic normal field now has strictly negative index form. This contradicts
+minimality in the free homotopy class for the perturbed metric. The argument uses the normal
+field as a section, so it also covers a one-sided orbit.
+   In fact a closed orbit without conjugate points that is nondegenerate at twice its primitive
+period T is hyperbolic. In a parallel normal frame let A ∈ SL(2, R) propagate Jacobi data over
+one period. The numbers bj = (Aj )12 are positive for j ≥ 1, since the solution with data (0, 1)
+has no further zero. Thus tr A ≥ 2. Indeed bj+1 + bj−1 = (tr A)bj with b0 = 0, so a smaller
+trace would make the positive sequence strictly concave with eventually negative increments.
+Equality would make the second return A2 degenerate. The possible normal holonomy sign
+affects neither conclusion.
+   Fix a compatible metric d on Y . Let Bn consist of metrics g such that for every m ∈ Igev there
+is a hyperbolic oriented closed geodesic with d(m, µ+ γ ) < 1/n. This condition is open. Otherwise,
+at a sequence of nearby metrics choose violating probabilities. A subsequential limit is even and
+invariant at g, and a strict witness for it continues to the nearby metrics, a contradiction. The
+preceding argument proves that Bn is dense in each OF .
+
+Construction of the common residual set. Define
+                                                ⋂︂
+                                     R=A∩            (C ∪ Bn ).                              (6.2)
+                                               n≥1
+
+Each displayed open factor meets every nonempty relatively open subset of every F . Indeed such
+a subset either meets C or is contained in OF . This proves density in each class and hence in the
+full space. Baire’s theorem in each of the two spaces gives the asserted simultaneous genericity.
+For g ∈ R ∩ N the conditions Bn give Igev ⊂ Zg . The observation following Proposition 6.1 gives
+geometric distinctness and proves Theorem 1.4, since the approximants in Bn are hyperbolic.
+For g ∈ R ∩ C Corollary 3.4 applies.                                                            □
+22                                  XINZE LI AND YANGYANG LI
+
+
+6.3. Prescribing jets of the metric
+   The set R above also meets every Fg0 ,P in a dense Gδ . This space is Baire, since the factors
+vanishing to all orders on P form a closed linear subspace of C ∞ (M ). The projection of every
+invariant probability gives P mass zero. Indeed, average 1P ◦ π over a unit time interval and
+use the arclength hypothesis on P .
+   For Lemma 2.2 first subtract the minimum of f . Given g in the family, choose 0 ≤ χ ≤ 1
+smooth, zero near P , with αg (f − χf ) < ϵ/3. This persists near g. Apply the width argument
+there with χf and tolerance ϵ/3. Since f ≥ χf , the resulting orbit satisfies the original strict
+test. Choose the simple arc used to remove degeneracy off P . Both perturbations stay in the
+prescribed family.
+   For the other branch take the interior relative to Fg0 ,P . In Lemma 5.6 the shortening can
+be supported off P , as can the perturbation of the index form above. In Proposition 6.1 use
+only smooth f supported off P . These tests still suffice for separation. In fact for any smooth
+nonnegative f the same cutoff loses arbitrarily little in the target integral and only decreases the
+integral on each competitor. The continuity argument for the compact sets Ihev is unchanged.
+Thus the very same open conditions are dense in this family. This also proves the fixed-metric
+assertion of Theorem 1.4 throughout the corresponding relative interior.
+
+
+                        7. Equidistribution, closing and examples
+   We first pass from a convex hull of orbit probabilities to a sequence of actual geodesics. To
+close a prescribed ray in a conformal class we shall need a separate local perturbation.
+
+Proof of Theorem 1.1. For g ∈ R, Corollary 3.4 and Theorem 1.4 put µ̄g in the closed convex
+hull of the oriented primitive periodic probabilities. In the conjugate case use both orientations
+of each symmetrized orbit.
+   Use a summable weighted sum of absolute differences on a dense sequence in the unit ball
+of continuous tests to measure weak approximation. For each k ≥ 1 choose a finite block
+with length-weighted average within 1/k of µ̄g . Indeed, given a finite convex combination
+with coefficients ai and lengths Li , taking ⌊nai /Li ⌋ copies of each orbit approximates that
+combination as n → ∞. Let bk be the total length of the block. Repeat each block at least
+once and sufficiently often that the cumulative length after stage k is at least k(1 + bk+1 ).
+Completed blocks converge in average by splitting off any fixed initial part. An incomplete block
+at stage k + 1 contributes a fraction at most 1/k. This gives convergence along all prefixes, and
+symmetrization preserves the limit.                                                             □
+
+7.1. The endpoint of a perturbed geodesic
+Lemma 7.1. At a primitive periodic ray d for h there exist two smooth conformal directions
+such that the differential of the endpoint, with respect to these two parameters and time, has rank
+three. The directions can be supported away from a prescribed closed set P as in the introduction.
+In particular every sufficiently nearby ray can be made periodic by a conformal change tending
+to zero with the displacement of the ray.
+
+Proof. Let T be the primitive period. As in Lemma 2.2, take a short isolated arc of the orbit
+away from P and the initial point. Use arclength and normal coordinates (s, r) there. For two
+smooth functions ρi supported inside the arc, put fi = rχ(r)ρi (s) with χ = 1 near zero and
+extend by zero in a thin tube. For the metrics e2(b1 f1 +b2 f2 ) h the derivatives of the endpoint at
+time T , modulo the flow direction, are the pairs (ji (T ), ji′ (T )) where
+
+                         ji′′ + Kh (γ(s))ji = ρi (s),   ji (0) = ji′ (0) = 0.
+                  CLOSING LEMMA AND EQUIDISTRIBUTION OF CLOSED GEODESICS                                           23
+
+
+Indeed the variation of the connection on (v, v) is 2dfi (v)v − ∇fi . The functions vanish along
+the orbit and their normal derivatives give the forcing. A parallel normal on the parameter
+interval suffices.
+   If A(t, s) is the homogeneous solution matrix, these columns are the integrals of A(T, s)e2 ρi (s).
+The vector A(T, s)e2 and its derivative −A(T, s)e1 are independent. Choose unit-integral bumps
+near two sufficiently close distinct times so that the two columns are independent. Varying T
+supplies the third direction. The implicit function theorem, with unknowns b1 , b2 and time, now
+closes every nearby initial ray for a metric arbitrarily close to h as the ray tends to d.         □
+7.2. Prescribing a ray
+Proof of Theorem 1.2. Full support of µ̄g and Theorem 1.1 give density of periodic vectors for
+each g ∈ R. In particular, for any prescribed g and z = (x, v) ∈ S g M one can take hj → g in
+its conformal class and hj -unit periodic vectors zj = (xj , vj ) → z.
+   For unrestricted metric perturbations choose diffeomorphisms Fj → id with Fj (x) = xj and
+(dFj )x v = vj . In a coordinate ball add to the identity a small affine correction times a cutoff
+equal to one near x. Then gj = Fj∗ hj → g and z is a unit periodic vector for gj . The same
+construction works simultaneously at finitely many distinct base points by using disjoint balls.
+Even two independent velocities at one point can be prescribed. Choose two periodic arcs close
+to the given transverse arcs for the same hj . They meet near x, and at their crossing the two
+velocities determine the required linear map. The pullback need not preserve the prescribed
+conformal class.
+
+   gj                                                                                 g
+                              v                                                      φTjj
+                    x                                           gj
+                                                               S M                                     S gj M
+
+
+                                                             T Fj                                           T Fj
+                        Fj           (dFj )x
+                                                                                      h
+                                                                                     φTjj
+   hj
+                                        vj                     S hj M                                 S hj M
+
+                             xj
+                                                                     gj = Fj∗ hj ,          T Fj (z) = zj
+
+          (a) Prescribing the initial vector                         (b) Conjugacy of the flows
+
+        Figure 8. Moving an initial vector by a prescribed first jet. The pullback turns
+        the nearby periodic vector into the specified one with its original norm.
+
+  To stay in F , let W be a nonempty relatively open subset of F and consider the set
+                                               ⋃︂
+                                      UW =           Per(h) ⊂ P+ T M
+                                               h∈W
+
+of positive rays periodic for some h ∈ W . It is dense by the first part. It is open even at a
+ray witnessed by a degenerate orbit, since Lemma 7.1 gives periodicity for every nearby ray
+by a perturbation in W . Intersect UW over a countable basis of nonempty open sets of F to
+obtain DF . For each of its rays and every g ∈ F choose witnessing hj → g in that class. If v is
+the g-unit representative of the ray, replace hj by hj /(hj )x (v, v). This constant change of scale
+preserves periodicity and makes the prescribed vector unit.                                       □
+Corollary 7.2. The same DF meets every smooth embedded surface in P+ T M in a residual
+subset of that surface. For M = S 2 , RP2 or T2 , every prescribed vector admits exact closing in
+its conformal class.
+24                                    XINZE LI AND YANGYANG LI
+
+
+Proof. On each open patch of the surface we can make some ray transverse to the patch for
+the flow of a metric in W . Indeed, for a fixed h ∈ W the plane spanned by Xh , V cannot be
+tangent throughout a patch, since [V, Xh ] lies outside the plane. At a point of disagreement,
+if Xh is tangent then V is transverse. A conformal change to e2u h replaces the ray field by
+e−u (Xh + du(N )V ) with N the positive unit normal to the direction in a local frame. A small
+change in the normal derivative suffices. Transversality persists, so take a nearby metric in W
+with dense periodic vectors. A periodic orbit in the resulting flow box meets the patch. This
+proves relative density of UW , and openness was proved above.
+   By uniformization a sphere has a round representative in the class, and its rotations act
+transitively on rays, with local sections. On the orientation cover of RP2 the fixed-point-free
+antiholomorphic involution is conjugate to the antipodal map. Indeed, moving an exchanged
+pair to 0, ∞ gives z ↦→ c/z̄ with c < 0, and scaling gives c = −1. The rotations descend. Thus
+in both cases near-identity conformal maps send the prescribed ray to a nearby periodic ray.
+On a torus choose a flat representative and its parallel frame. The rays at the prescribed angle
+form an embedded surface. By the first part there are arbitrarily close exactly closable rays
+on this surface, and translations move the prescribed ray to them. In each case pull back the
+witnessing metrics and rescale as above.                                                      □
+7.3. Why periodic density alone is insufficient
+   A flat torus already shows that individual symmetrized orbit probabilities need not approach
+Liouville probability without a further hypothesis. The direction in a parallel frame is constant
+up to reversal, and the space of antipodal pairs is compact. The next example has conjugate
+points and tests the periodic-orbit hypothesis in Theorem 3.3. Consider the analytic torus
+                  g = dr2 + a(r)2 dθ2 ,        a(r) = 2 + cos r,            r, θ ∈ R/2πZ.
+The outer parallel r = 0 has curvature 1/3 and length 6π. It has conjugate points and every
+iterate is nondegenerate. With ϕ measured from the meridian, p∫︁= a2 θ̇ =√︁a sin ϕ is conserved.
+   For 0 < p < 1 the angular advance per meridian cycle is 02π p/(a a2 − p2 ) dr, strictly
+increasing. For 1 < p < 3 it is four times the integral of the same√︁function from 0 to
+arccos(p − 2). This is real analytic in p by the substitution sin(r/2) = (3 − p)/2 sin v, and
+diverges as p ↓ 1 by comparison with the limiting integral near r = π. Thus in both regions
+rational multiples of 2π occur densely. The corresponding entire regular levels are periodic.
+Using reversal and taking closures gives density in the unit bundle.
+   Nevertheless choose 0 ̸= χ ≥ 0 smooth with compact support in (0, 1) and set
+                                           √ ∫︂ s χ′ (u)
+                                   B(s) = s        √       du.
+                                                0    s−u
+It is smooth, vanishes near zero and is negative for s ≥ 1 by integration by parts. For y > 0 the
+change of variables s = y sin2 ϕ and the beta integral give
+                       ∫︂ 2π                          ∫︂ y
+                                             dϕ   1                B(s)
+                               B(y sin2 ϕ)      =            √︁            ds = χ(y).
+                        0                    2π   π    0          s(y − s)
+Since a2 ≥ 1, the measures (1 + ϵB(p2 ))µ̄g for small nonzero ϵ are distinct smooth positive
+members of Pg . The regular periodic levels responsible for density carry whole families of orbits
+of the same period.
+   These measures can themselves be obtained as limits of length-weighted symmetrized averages.
+On each regular component the return is a rotation, with return time depending only on p.
+At an irrational rotation the invariant probability on that component is unique, so it is the
+limit of periodic probabilities on neighboring rational levels. The exceptional levels have zero
+volume, since there are only countably many rational levels and finitely many critical values.
+Disintegrating the smooth probability over the regular components therefore puts it in the
+                   CLOSING LEMMA AND EQUIDISTRIBUTION OF CLOSED GEODESICS                                        25
+
+
+closed convex hull of periodic probabilities. Symmetrization and the block construction above
+give the assertion. No bounded number of orbits per average could approximate µ̄g here, since
+their p2 -distributions have a bounded number of atoms.
+
+                                                 References
+ [1] F. J. Almgren, Jr., The homotopy groups of the integral cycle groups, Topology 1 (1962), no. 4, 257–299.
+     doi:10.1016/0040-9383(62)90016-2.
+ [2] D. V. Anosov, Geodesic flows on closed Riemannian manifolds of negative curvature, Trudy Mat. Inst.
+     Steklov. 90 (1967), 3–210. Math-Net.Ru.
+ [3] P. Bernard, Non-degeneracy of closed orbits for generic potentials, J. Éc. polytech. Math. 11 (2024), 363–393.
+     doi:10.5802/jep.255.
+ [4] G. Björck, Distributions of positive mass, which maximize a certain generalized energy integral, Ark. Mat. 3
+     (1956), 255–269. doi:10.1007/BF02589412.
+ [5] J. Bohr, T. Lefeuvre, and G. P. Paternain, Invariant distributions and the transport twistor space of closed
+     surfaces, J. Lond. Math. Soc. (2) 109 (2024), no. 5, e12894. doi:10.1112/jlms.12894. arXiv:2301.07391v3.
+ [6] F. Bonahon, Bouts des variétés hyperboliques de dimension 3, Ann. of Math. (2) 124 (1986), no. 1, 71–158.
+     doi:10.2307/1971388. Citations refer to the English translation of Chapters IV–VI by I. Irmer, P. Przytycki,
+     and S. Tapie.
+ [7] F. Bonahon, The geometry of Teichmüller space via geodesic currents, Invent. Math. 92 (1988), no. 1,
+     139–162. doi:10.1007/BF01393996.
+ [8] R. Bowen, The equidistribution of closed geodesics, Amer. J. Math. 94 (1972), no. 2, 413–423. doi:10.2307/
+     2374628.
+ [9] K. Burns and V. S. Matveev, Open problems and questions about geodesics, Ergodic Theory Dynam. Systems
+     41 (2021), no. 3, 641–684. doi:10.1017/etds.2019.73. Numbering as in arXiv:1308.5417v3.
+[10] D. Chen, On the C ∞ closing lemma for Hamiltonian flows on symplectic 4-manifolds, preprint, 22 April
+     2019, arXiv:1904.09900v1.
+[11] O. Chodosh and C. Mantoulidis, The p-widths of a surface, Publ. Math. Inst. Hautes Études Sci. 137 (2023),
+     245–342. doi:10.1007/s10240-023-00141-7. arXiv:2107.11684v2.
+[12] V. Climenhaga, G. Knieper, and K. War, Closed geodesics on surfaces without conjugate points, Commun. Con-
+     temp. Math. 24 (2022), no. 6, 2150067. doi:10.1142/S021919972150067X. Numbering as in arXiv:2008.02249v2.
+[13] Y. Coudène and B. Schapira, Generic measures for geodesic flows on nonpositively curved manifolds, J. Éc.
+     polytech. Math. 1 (2014), 387–408. doi:10.5802/jep.14.
+[14] D. Cristofaro-Gardiner, Low-dimensional topology and symplectic dynamics, preprint, 9 October 2025,
+     arXiv:2510.07680v1.
+[15] A. De Rosa and A. Halavati, The anisotropic Weyl law and Grassmannian equidistribution, preprint,
+     11 November 2026, arXiv:2610.18599v2.
+[16] V. Erlandsson, H. Parlier, and J. Souto, Counting curves, and the stable length of currents, J. Eur. Math.
+     Soc. 22 (2020), no. 6, 1675–1702. doi:10.4171/JEMS/953. Section numbers as in arXiv:1612.05980v1.
+[17] V. Erlandsson and J. Souto, Distribution in the unit tangent bundle of the geodesics of given type, Ergodic
+     Theory Dynam. Systems 43 (2023), no. 3, 887–903. doi:10.1017/etds.2021.166.
+[18] L. Flaminio, Une remarque sur les distributions invariantes par les flots géodésiques des surfaces, C. R. Acad.
+     Sci. Paris Sér. I Math. 315 (1992), no. 6, 735–738.
+[19] K. Gelfert and R. O. Ruggiero, Geodesic flows modelled by expansive flows, Proc. Edinb. Math. Soc. (2) 62
+     (2019), no. 1, 61–95. doi:10.1017/S0013091518000160. Numbering as in arXiv:1703.07455v2.
+[20] K. Gelfert and R. O. Ruggiero, Geodesic flows modeled by expansive flows: Compact surfaces without
+     conjugate points and continuous Green bundles, Ann. Inst. Fourier (Grenoble) 73 (2023), no. 6, 2605–2649.
+     doi:10.5802/aif.3574.
+[21] M. Gromov, Isoperimetry of waists and concentration of maps, Geom. Funct. Anal. 13 (2003), no. 1, 178–215.
+     doi:10.1007/s000390300004.
+[22] L. Guth, Minimax problems related to cup powers and Steenrod squares, Geom. Funct. Anal. 18 (2009), no. 6,
+     1917–1987. doi:10.1007/s00039-009-0710-2.
+[23] X. Han, Invariant measures with uniform projection on surfaces and billiards, preprint, 13 November 2026,
+     arXiv:2611.18817v1.
+[24] K. Irie, Dense existence of periodic Reeb orbits and ECH spectral invariants, J. Mod. Dyn. 9 (2015), 357–363.
+     doi:10.3934/jmd.2015.9.357. arXiv:1508.07542v2.
+[25] K. Irie, Equidistributed periodic orbits of C ∞ -generic three-dimensional Reeb flows, J. Symplectic Geom. 19
+     (2021), no. 3, 531–566. doi:10.4310/JSG.2021.v19.n3.a2. arXiv:1812.01869v2.
+26                                       XINZE LI AND YANGYANG LI
+
+
+[26] K. Irie, Strong closing lemmas in Hamiltonian dynamics, in Proceedings of the International Congress of
+     Mathematicians 2026, Vol. 4, SIAM, 2026, 179–198. doi:10.1137/25M1805400. arXiv:2512.05523v1.
+[27] K. Irie, F. C. Marques, and A. Neves, Density of minimal hypersurfaces for generic metrics, Ann. of Math.
+     (2) 187 (2018), no. 3, 963–972. doi:10.4007/annals.2018.187.3.8.
+[28] A. Katok, Entropy and closed geodesics, Ergodic Theory Dynam. Systems 2 (1982), nos. 3–4, 339–365.
+     doi:10.1017/S0143385700001656.
+[29] A. Katok, G. Knieper, and H. Weiss, Formulas for the derivative and critical points of topological entropy for
+     Anosov and geodesic flows, Comm. Math. Phys. 138 (1991), no. 1, 19–31. doi:10.1007/BF02099667.
+[30] S. P. Lalley, Statistical regularities of self-intersection counts for geodesics on negatively curved surfaces,
+     Duke Math. J. 163 (2014), no. 6, 1191–1261. doi:10.1215/00127094-2649425.
+[31] X. Li and B. Staffa, On the equidistribution of closed geodesics and geodesic nets, Trans. Amer. Math. Soc.
+     376 (2023), no. 12, 8825–8855. doi:10.1090/tran/9028. arXiv:2205.13694v3.
+[32] Y. Liokumovich, F. C. Marques, and A. Neves, Weyl law for the volume spectrum, Ann. of Math. (2) 187
+     (2018), no. 3, 933–961. doi:10.4007/annals.2018.187.3.7.
+[33] H. Liu and L. Liu, Equidistributed closed geodesics on closed Finsler and Riemannian surfaces, preprint,
+     6 July 2025, arXiv:2206.15152v3.
+[34] J. Llibre and C. Valls, On the C 1 non-integrability of differential systems via periodic orbits, European J.
+     Appl. Math. 22 (2011), no. 4, 381–391. doi:10.1017/S0956792511000143.
+[35] L. A. Lyusternik and A. I. Fet, Variational problems on closed manifolds (Russian), Dokl. Akad. Nauk SSSR
+     81 (1951), no. 1, 17–18.
+[36] E. F. Mamani, Geodesic flows of compact higher genus surfaces without conjugate points have expansive factors,
+     Nonlinearity 37 (2024), no. 5, 055019. doi:10.1088/1361-6544/ad371d. Numbering as in arXiv:2309.08091v2.
+[37] E. Mamani and R. Ruggiero, Density of expansivity for geodesic flows of compact higher genus surfaces without
+     conjugate points, Bull. Braz. Math. Soc. (N.S.) 56 (2025), no. 3, art. 39. doi:10.1007/s00574-025-00463-6.
+     Numbering as in arXiv:2409.15768v1.
+[38] F. C. Marques, A. Neves, and A. Song, Equidistribution of minimal hypersurfaces for generic metrics, Invent.
+     Math. 216 (2019), no. 2, 421–443. doi:10.1007/s00222-018-00850-5. arXiv:1712.06238v2.
+[39] M. Mirzakhani, Growth of the number of simple closed geodesics on hyperbolic surfaces, Ann. of Math. (2)
+     168 (2008), no. 1, 97–125. doi:10.4007/annals.2008.168.97.
+[40] W. Parry and M. Pollicott, Zeta functions and the periodic orbit structure of hyperbolic dynamics, Astérisque
+     187–188 (1990). doi:10.24033/ast.28.
+[41] J. T. Pitts, Existence and regularity of minimal surfaces on Riemannian manifolds, Math. Notes 27, Princeton
+     University Press, Princeton, NJ, 1981. doi:10.1515/9781400856459.
+[42] M. Pollicott and R. Sharp, Angular self-intersections for closed geodesics on surfaces, Proc. Amer. Math.
+     Soc. 134 (2006), no. 2, 419–426. doi:10.1090/S0002-9939-05-08382-6.
+[43] C. C. Pugh, The closing lemma, Amer. J. Math. 89 (1967), no. 4, 956–1009. doi:10.2307/2373413.
+[44] L. Rifford, Closing geodesics in C 1 topology, J. Differential Geom. 91 (2012), no. 3, 361–381. doi:10.4310/
+     JDG/1349292669.
+[45] F. Rodriguez Hertz, J. Rodriguez Hertz and W. Wu, Ergodicity of the geodesic flow on nonpositively curved
+     surfaces, preprint (2026). arXiv:2610.27697v2.
+[46] K. Sigmund, On the space of invariant measures for hyperbolic flows, Amer. J. Math. 94 (1972), no. 1, 31–37.
+     doi:10.2307/2373591.
+[47] B. White, On the bumpy metrics theorem for minimal submanifolds, Amer. J. Math. 139 (2017), no. 4,
+     1149–1155. doi:10.1353/ajm.2017.0029. arXiv:1503.01803v1.
+

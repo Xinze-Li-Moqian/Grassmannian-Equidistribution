@@ -1,0 +1,58 @@
+\begingroup
+\definecolor{B}{HTML}{265A86}
+\definecolor{R}{HTML}{A43932}
+\definecolor{G}{HTML}{246B63}
+\definecolor{Sky}{HTML}{86C2EA}
+\definecolor{Rose}{HTML}{EF8975}
+\definecolor{Mint}{HTML}{8BBEAE}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line cap=round,
+ line join=round,inner sep=1bp,
+ dot/.style={fill=black,draw=white,line width=.42bp,circle,minimum size=3.6bp,inner sep=0pt},
+ halo/.style={fill=white,fill opacity=.88,text opacity=1,inner sep=.6bp},
+ gridline/.style={line width=.27bp,opacity=.5},
+ edge/.style={line width=.6bp},
+ thinarr/.style={line width=.58bp,-latex},
+ arr/.style={line width=1.03bp,-latex},
+ orbit/.style={line width=1.15bp},
+ lab/.style={anchor=base}]
+\path[use as bounding box] (0,-5) rectangle (445,164);
+
+% Poincare disk. A tube of constant hyperbolic width about the radius.
+\begin{scope}[shift={(94,88)}]
+ \shade[top color=Sky!4,bottom color=Sky!12,edge,draw=black!80] (0,0) circle (69bp);
+ \def\arcup{plot[variable=\u,domain=0:69,samples=50] (\u,{sqrt(69*69+56*56-\u*\u)-56})}
+
+ \filldraw[fill=Mint!39,draw=G,edge] \arcup --plot[variable=\u,domain=69:0,samples=50] (\u,{56-sqrt(69*69+56*56-\u*\u)})
+ arc[start angle=270,end angle=90,radius=32.865bp] --cycle;
+ \fill[Rose!66] (0,0) .. controls (21,31) and (48,12) .. (69,0)
+ .. controls (37,-16) and (22,-24) .. (0,0);
+ \foreach \a in {-1,-.5,0,.5,1}
+  \draw[R,gridline] (0,0) .. controls (21,{15*\a}) and (47,{7*\a}) .. (69,0);
+ \draw[black!85,densely dashed,edge] (0,0)--(69,0);
+ \draw[R,orbit] (0,0) .. controls (21,31) and (48,12) .. (69,0);
+ \draw[R,orbit] (0,0) .. controls (22,-24) and (37,-16) .. (69,0);
+ \node[dot,label=left:$x$] at (0,0) {};
+ \node[dot,label=right:$\xi$] at (69,0) {};
+ \node[G] at (-16,44) {tube};
+ \draw[G,thinarr] (-16,38)--(-12,26);
+ \node[R] at (13,-40) {sector};
+ \draw[R,thinarr] (15,-34)--(27,-10);
+ \node at (-68,58) {$\partial_\infty\widetilde M$};
+\end{scope}
+\node[lab] at (94,0) {(a) Two rays with a common endpoint};
+\begin{scope}[shift={(228,30)}]
+ \draw[thinarr] (0,0)--(202,0) node[right] {$T$};
+ \draw[thinarr] (0,0)--(0,122) node[above] {Area};
+ \draw[G,orbit] (0,2)--(185,76);
+ \draw[R,orbit] plot[variable=\x,domain=5:185,samples=100] (\x,{.046*(\x-5)*sqrt(\x-5)});
+ \node[G] at (154,42) {$C(T+1)$};
+ \draw[G,thinarr] (158,49)--(155,64);
+ \node[R] at (89,103) {$c(T-1)^{3/2}$};
+ \draw[R,thinarr] (119,96)--(152,85);
+ \node[above,G] at (154,20) {tube upper bound};
+ \node[R] at (89,119) {sector lower bound};
+ \node[lab] at (95,-30) {(b) Incompatible area bounds};
+\end{scope}
+\end{tikzpicture}%
+\endgroup
+

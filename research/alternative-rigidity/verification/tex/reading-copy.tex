@@ -1,0 +1,92 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% Supply Unicode mappings for large mathematical symbols when available.
+\ifdefined\pdfglyphtounicode
+  \InputIfFileExists{glyphtounicode-cmr.tex}{}{}
+\fi
+
+\usepackage[letterpaper,hmargin=1.13in,vmargin=1in,headheight=14pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{xr-hyper}
+\usepackage[colorlinks,bookmarksnumbered]{hyperref}
+
+\definecolor{ReferenceBlue}{HTML}{0060FF}
+\hypersetup{
+  allcolors=black,
+  citecolor=ReferenceBlue,
+  linkcolor=ReferenceBlue,
+  pdfauthor={Xinze Li and Yangyang Li},
+  pdftitle={A C\unichar{8734}-closing lemma and equidistribution of closed geodesics on surfaces}
+}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{notation}[theorem]{Notation}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{1}
+\hypersetup{bookmarksdepth=3}
+\makeatletter
+\def\subsection{\@startsection{subsection}{2}%
+  \z@{.5\linespacing\@plus.2\linespacing}{.15\linespacing}%
+  {\normalfont\bfseries}}
+\def\subsubsection{\@startsection{subsubsection}{3}%
+  \z@{.48\linespacing\@plus.15\linespacing}{.12\linespacing}%
+  {\normalfont\itshape}}
+\makeatother
+
+\input{macros}
+
+
+\hypersetup{pdftitle={Generic rigidity of invariant measures. Candidate Section 4}}
+\externaldocument{companion}[candidate-full.pdf]
+\begin{document}
+\markboth{Generic rigidity of invariant measures}{Generic rigidity of invariant measures}
+\setcounter{section}{3}
+\setcounter{figure}{8}
+\input{section4-alternative}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+\urlstyle{same}
+
+\begin{thebibliography}{99}
+\setlength{\itemsep}{0pt plus .6pt}
+
+\bibitem[3]{BLP}
+J.~Bohr, T.~Lefeuvre, and G.~P.~Paternain,
+\emph{Invariant distributions and the transport twistor space of closed
+surfaces}, J. Lond. Math. Soc. (2) \textbf{109} (2024), no.~5, e12894.
+\doi{10.1112/jlms.12894}. \arxiv{2301.07391v3}.
+
+\bibitem[17]{Han}
+X.~Han, \emph{Invariant measures with uniform projection on surfaces
+and billiards}, preprint, 13~November 2026, \arxiv{2611.18817v1}.
+
+\bibitem[23]{KKW}
+A.~Katok, G.~Knieper, and H.~Weiss, \emph{Formulas for the derivative
+and critical points of topological entropy for Anosov and geodesic
+flows}, Comm. Math. Phys. \textbf{138} (1991), no.~1, 19--31.
+\doi{10.1007/BF02099667}.
+
+\bibitem[24]{LiStaffa}
+X.~Li and B.~Staffa, \emph{On the equidistribution of closed geodesics
+and geodesic nets}, Trans. Amer. Math. Soc. \textbf{376} (2023),
+no.~12, 8825--8855. \doi{10.1090/tran/9028}. \arxiv{2205.13694v3}.
+
+\end{thebibliography}
+\end{document}

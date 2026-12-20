@@ -1,0 +1,4 @@
+'Grassmannian.PeriodicRigidity.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.PeriodicRigidity.periodic_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.PeriodicRigidity.local_constancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.PeriodicRigidity.constant_from_base' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,165 @@
+identical types, 15 parameters, 2 universes, conclusion Target13 B M
+Both the unconditional proof and the registered sequence proof match the historical declaration.
+The independent proof by projection injectivity also matches the historical declaration.
+verified base premise against registered input under inst✝
+@theorem13 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Target13 B M
+@theorem13_alternative : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Target13 B M
+@theorem13_of_liStaffa : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M],
+  (∀ᶠ (h : SmoothMetric B M) in residual (SmoothMetric B M),
+      ∃ a,
+        ∀ (f : M → ℝ),
+          ContMDiff (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) (↑⊤) f →
+            Filter.Tendsto
+              (fun n =>
+                (∑ j ∈ Finset.range (n + 1),
+                    ∫ (t : ℝ) in 0..(a j).period, f ((baseProjection h) ((geodesicFlow h).toFun t (a j).point))) /
+                  ∑ j ∈ Finset.range (n + 1), (a j).period)
+              Filter.atTop (nhds (∫ (x : M), f x ∂↑(areaProbability h)))) →
+    Target13 B M
+def Grassmannian.Target13.{u_1, u_2} : (B : Type u_1) →
+  [inst : NormedAddCommGroup B] →
+    [inst_1 : InnerProductSpace ℝ B] →
+      [FiniteDimensional ℝ B] →
+        [Fact (Module.finrank ℝ B = 2)] →
+          (M : Type u_2) →
+            [inst_4 : TopologicalSpace M] →
+              [inst_5 : ChartedSpace B M] →
+                [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] →
+                  [CompactSpace M] →
+                    [T2Space M] →
+                      [SecondCountableTopology M] →
+                        [inst : MeasurableSpace M] → [BorelSpace M] → [ConnectedSpace M] → Prop :=
+fun B [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] M
+    [TopologicalSpace M] [ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] =>
+  ∀ᶠ (g : ↑{g | g.noConjugatePoints}ᶜ) in residual ↑{g | g.noConjugatePoints}ᶜ,
+    (↑g).admissible = {(↑g).liouville} ∧
+      ∀ (γ : ℕ → (↑g).flow.PeriodicTrajectory),
+        ProjectedEquidistributed γ (↑g).base (↑g).areaProbability →
+          Filter.Tendsto (cumulative ⋯ fun j => symmetrizedOrbit (↑g).reverse (γ j)) Filter.atTop (nhds (↑g).liouville)
+theorem Grassmannian.theorem13_alternative.{u_1, u_2} : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Target13 B M :=
+fun {B} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M}
+    [TopologicalSpace M] [ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] =>
+  target_of_generic_input (fun g => PeriodicApproximation g ∧ NoWidth.PairStable g)
+    (Filter.Eventually.and genericPeriodicApproximation NoWidth.genericPairStable) fun g hg h =>
+    NoWidth.rigidity g hg h.left h.right
+'Grassmannian.theorem13' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.theorem13_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Grassmannian.theorem13_via_liStaffa.{u_1, u_2} : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Target13 B M :=
+fun {B} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M}
+    [TopologicalSpace M] [ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] =>
+  theorem13_of_liStaffa externalLiStaffa
+'Grassmannian.theorem13_via_liStaffa' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.theorem13_via_genericJets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.theorem13_of_liStaffa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.theorem13_of_projected_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.externalLiStaffa' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.target_of_base_and_approximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.target_of_projected_mixtures' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.genericPeriodicApproximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.genericNondegeneratePeriods' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.isOpen_nondegenerateVectors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.perturb_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.square_countable_exceptions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.jacobi_of_degenerate_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.exists_regular_zero_on_periodic_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.countable_periodic_jacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.SmoothMetric.square_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.SmoothMetric.square_same_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.residual_of_open_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.fixedMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.fixedMetric_on_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.fixedMetric_of_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.fixedMetric_of_regular_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.supportInclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.support_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.support_of_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.periodicDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.PeriodicRigidity.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.PeriodicRigidity.periodic_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.PeriodicRigidity.local_constancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.PeriodicRigidity.local_constancy_of_dense_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.PeriodicRigidity.constant_from_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.nondegenerateReturn_iff_invertible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.nondegenerateReturn_iff_det_of_hitting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.nondegenerateReturn_iff_exists_smooth_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.regularReturnBoxesAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.constant_on_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.smooth_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.smooth_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.smooth_of_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.smoothCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.positivePart_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surface.characteristic_of_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surface.wave_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.exists_negative_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.regular_of_empty_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surface.WeakFirstIntegral.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.invariant_on_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.zero_of_constant_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.TwoSheeted.invariant_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.periodic_lift_alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.nondegenerateVector_lift_of_period' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.lift_nondegenerate_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.conjugateDirection_lift_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.SmoothPositiveOrbitSums.projectedRegularMixtures' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.ProjectedRegularMixtures.exists_admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

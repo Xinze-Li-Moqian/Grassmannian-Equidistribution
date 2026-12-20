@@ -1,0 +1,2201 @@
+diff --git a/figures/03-conjugate-points/30-fourier/10-cover.tex b/figures/03-conjugate-points/30-fourier/10-cover.tex
+index 0420b13..e3b11ac 100644
+--- a/figures/03-conjugate-points/30-fourier/10-cover.tex
++++ b/figures/03-conjugate-points/30-fourier/10-cover.tex
+@@ -4,8 +4,8 @@
+    font=\small,inner sep=1bp,arr/.style={-latex,line width=.54bp,shorten <=3bp,shorten >=3bp}]
+  \node (US) at (0,0) {$(S^{\widehat g}\widehat M,\widehat\mu)$};
+  \node (DS) at (0,-47) {$(S^gM,\mu)$};
+- \node (UM) at (154,0) {$(\widehat M,\dd\Ar{\widehat g}/\Ar{\widehat g}(\widehat M))$};
+- \node (DM) at (154,-47) {$(M,\dd\Ar{g}/\Ar{g}(M))$};
++ \node (UM) at (154,0) {$(\widehat M,\dd\Ar{\widehat g}/\Ar{\widehat g})$};
++ \node (DM) at (154,-47) {$(M,\dd\Ar{g}/\Ar{g})$};
+  \draw[arr] (US.east)--node[above=1.5bp]{$\widehat\pi$}(UM.west);
+  \draw[arr] (DS.east)--node[above=1.5bp]{$\pi$}(DM.west);
+  \draw[arr] (US.south)--node[left=2bp]{$\Pi$}(DS.north);
+diff --git a/main.tex b/main.tex
+index 539a9c5..7c56b18 100644
+--- a/main.tex
++++ b/main.tex
+@@ -2,6 +2,12 @@
+ 
+ \usepackage[T1]{fontenc}
+ \usepackage{lmodern}
++
++% Supply Unicode mappings for large mathematical symbols when available.
++\ifdefined\pdfglyphtounicode
++  \InputIfFileExists{glyphtounicode-cmr.tex}{}{}
++\fi
++
+ \usepackage[letterpaper,hmargin=1.13in,vmargin=1in,headheight=14pt,footskip=28pt]{geometry}
+ \usepackage{amsmath,amssymb,mathtools}
+ \usepackage{enumitem}
+@@ -51,27 +57,26 @@
+ \begin{document}
+ 
+ \begin{abstract}
+-We show that, given a closed connected smooth surface $M$
+-(possibly nonorientable), for a Baire-generic set of smooth
+-Riemannian metrics $g$ on $M$, there exists a sequence of
+-closed geodesics whose symmetrized orbital measures, after
+-summation and normalization by the total length, converge
+-weakly to the normalized Liouville measure on $S^gM$.
+-As a consequence, we obtain a $C^\infty$ closing lemma
+-for geodesic flows on surfaces.
+-
+-In fact, for a generic metric admitting conjugate points,
+-the above convergence holds for every sequence of closed
+-geodesics equidistributed on $M$. The proof relies on a
+-support theorem valid for every Riemannian metric. Namely,
+-the support of any probability measure on $S^gM$ invariant
+-under the geodesic flow and velocity reversal and projecting
+-to the normalized area measure contains every unit tangent
++Let $M$ be a closed connected smooth surface, possibly
++nonorientable. For a Baire-generic smooth Riemannian metric $g$
++on $M$ there is a sequence of closed geodesics whose symmetrized
++orbital measures, summed and divided by the total length, converge
++weakly to the Liouville probability measure on $S^gM$. Given
++any smooth metric and any unit tangent vector, we can therefore
++perturb the metric arbitrarily little in $C^\infty$ so that the
++prescribed vector still has unit length and lies on a periodic orbit.
++
++For a generic metric admitting conjugate points, this convergence
++holds for every sequence of closed geodesics equidistributed on $M$.
++The proof uses a support theorem valid for every metric. If a probability
++measure on $S^gM$ is invariant under the geodesic flow and velocity
++reversal and projects to normalized area, its support contains every
+ vector whose geodesic has conjugate points.
+ 
+-For a generic metric in the interior of the set of metrics
+-without conjugate points, we obtain equidistribution along
+-individual closed geodesics.
++For a generic metric in the interior of the set of metrics without
++conjugate points, we find geometrically distinct closed geodesics
++whose symmetrized orbital probabilities converge individually to
++the same limit.
+ \end{abstract}
+ 
+ \maketitle
+diff --git a/sections/01-introduction/00-main-results.tex b/sections/01-introduction/00-main-results.tex
+index 26b557d..9340dde 100644
+--- a/sections/01-introduction/00-main-results.tex
++++ b/sections/01-introduction/00-main-results.tex
+@@ -1,28 +1,29 @@
+ Let $M$ be a closed connected smooth surface, possibly nonorientable.
+-It was shown by Li and Staffa \cite{LiStaffa} and Liu and Liu
+-\cite{LiuLiu} that for a $C^\infty$-generic Riemannian metric $g$
+-on $M$ there exists a sequence of closed geodesics equidistributed
+-on $M$. In other words, given a domain $U\subset M$ with smooth
+-boundary, the proportion of the total length of the first $N$
+-geodesics lying in $U$ converges to the proportion of the area
+-of $M$ occupied by $U$ as $N\to\infty$.
+-
+-This does not tell us in which directions the geodesics cross
+-$U$. For instance, on the flat square torus we can take horizontal
+-geodesics at equidistributed heights, as in
+-Figure~\ref{fig:equidistribution}(a). It is natural to ask whether
+-we can choose the sequence so that the tangent lines are also
+-equidistributed in every disk, as in Figure~\ref{fig:equidistribution}(b).
++Write $\dd\Ar{g}$ for the area element of a Riemannian metric $g$
++and $\Ar{g}$ for the total area. Li and Staffa \cite{LiStaffa}
++and Liu and Liu \cite{LiuLiu} proved that for a $C^\infty$-generic
++Riemannian metric $g$ on $M$ there is a sequence of closed geodesics
++equidistributed on $M$. For each smoothly bounded domain
++$U\subset M$, the ratio of the length traced in $U$ by the first
++$N$ geodesics to their total length tends to $\Ar{g}(U)/\Ar{g}$
++as $N\to\infty$.
+ 
++This leaves open the distribution of tangent directions. On the
++flat square torus, horizontal geodesics at equidistributed heights
++already give the prescribed area fractions
++(Figure~\ref{fig:equidistribution}(a)). Can we choose the
++geodesics so that their tangent lines are also equidistributed
++in every disk, as in Figure~\ref{fig:equidistribution}(b)?
+ 
+ \begin{figure}[!ht]
+ \centering
+ \input{figures/01-introduction/00-main-results/10-equidistribution}
+-\caption{In both cases the geodesics equidistribute on the flat
+-square torus. The arrows indicate directions in $I=[\pi/8,3\pi/8]$.
+-Of the total arclength inside $D$, counting both orientations
+-equally, the fraction with direction in $I$ tends to zero in (a)
+-and to $|I|/(2\pi)=1/8$ in (b).}
++\caption{Two sequences equidistributed on the flat square torus.
++Finite samples appear on the left and the limiting angular
++distributions in $D$ on the right. The arrows mark directions in
++$I=[\pi/8,3\pi/8]$. Counting both orientations equally, the
++fraction of arclength in $D$ with direction in $I$ tends to zero
++in (a) and to $|I|/(2\pi)=1/8$ in (b).}
+ \label{fig:equidistribution}
+ \end{figure}
+ 
+@@ -31,8 +32,7 @@ metrics on $M$ endowed with the $C^\infty$ topology. Genericity
+ is understood in the Baire sense, relative to the open set of
+ metrics under consideration. For $g\in\Met^\infty(M)$, let
+ $S^gM$ be the unit tangent bundle and $\geoflow{g}{t}$ the
+-geodesic flow. Write $\dd\Ar{g}$ for the area element and
+-$\Ar{g}$ for the total area of $(M,g)$. In the angular coordinate
++geodesic flow. In the angular coordinate
+ $\theta\in\R/(2\pi\mathbb Z)$ of a local orthonormal frame,
+ the Liouville measure and its normalization are given by
+ \begin{equation}\label{eq:liouville}
+@@ -64,7 +64,15 @@ we set
+ Here $\rightharpoonup$ denotes weak convergence of measures on $S^gM$.
+ \end{theorem}
+ 
+-As a consequence of Theorem~\ref{thm:main}, we obtain the following $C^\infty$-closing lemma for geodesic flows on surfaces. In 1967, Pugh \cite{Pugh} proved the $C^1$-closing lemma for vector fields. In 2012, Rifford \cite[pp.~363--364]{Rifford} proved the $C^1$ case for metric perturbations and conjectured the $C^2$ case. In 2026, Irie \cite[Section~3.3]{IrieICM} pointed out in his ICM survey that the $C^2$ case was still open. On surfaces, we settle the conjecture with arbitrarily small $C^r$ perturbations for every $r>2$.
++As a consequence of Theorem~\ref{thm:main} we can close a geodesic
++with any prescribed initial unit vector by perturbing the metric.
++Pugh \cite{Pugh} proved the $C^1$-closing lemma for vector fields in 1967.
++For perturbations of the metric, Rifford
++\cite[pp.~363--364]{Rifford} proved the $C^1$ case in 2012
++and conjectured the $C^2$ case. Irie \cite[Section~3.3]{IrieICM}
++listed the latter as open in his survey for the 2026 ICM.
++On surfaces we settle Rifford's conjecture with perturbations
++arbitrarily small in $C^\infty$, hence in $C^r$ for every $r>2$.
+ 
+ \begin{theorem}[$C^\infty$-closing lemma on surfaces]\label{cor:closing-lemma}
+ Let $(M,g)$ be a closed connected smooth Riemannian surface.
+@@ -101,8 +109,8 @@ $g$-geodesics is equidistributed on $M$, then its symmetrized
+ tangent lifts equidistribute in $S^gM$.
+ \end{theorem}
+ 
+-For a generic metric in $\mathcal O$, we can dispense with
+-averaging by choosing the closed geodesics appropriately.
++For a generic metric in $\mathcal O$, we can choose the geodesics
++so that no averaging over the sequence is needed.
+ 
+ \begin{theorem}[Individual equidistribution]\label{thm:individual}
+ For a Baire-generic $g\in\mathcal O$, there exists a sequence of
+diff --git a/sections/01-introduction/10-related-work.tex b/sections/01-introduction/10-related-work.tex
+index ea37c5a..c713e1e 100644
+--- a/sections/01-introduction/10-related-work.tex
++++ b/sections/01-introduction/10-related-work.tex
+@@ -1,9 +1,12 @@
+ \subsection{Related work\texorpdfstring{\quad{\normalfont\small(Fully AI-generated)}}{}}\label{sec:related-work}
+ \subsubsection{The closing problem}\label{sec:closing-problem}
+-Pugh's closing lemma allows one to make a prescribed nonstationary
+-recurrent point periodic by perturbing the vector field. The smooth closing
+-problem for nonwandering points of diffeomorphisms is Problem~10
+-in Smale's list \cite{SmaleProblems}.
++By Pugh's closing lemma, an arbitrarily small $C^1$ perturbation
++of a vector field can make a prescribed nonstationary recurrent
++point periodic.
++For diffeomorphisms of compact manifolds, Smale
++\cite[Problem~10]{SmaleProblems} asks whether one can make a
++given nonwandering point periodic by arbitrarily small $C^r$
++perturbations for each $r$.
+ 
+ For a fixed negatively curved metric, the Anosov closing lemma
+ \cite{Anosov} gives a periodic orbit shadowing a sufficiently
+@@ -13,43 +16,47 @@ and vary the metric.
+ 
+ On a closed Riemannian surface, Irie \cite[Theorem~1.5]{IrieDensity}
+ proved that for a generic conformal factor the union of the closed
+-geodesics is dense in the surface. Burns and
+-Matveev \cite[Question~8.3.3]{BM} asked for density of periodic
+-vectors for a dense set of metrics, and Cristofaro-Gardiner
+-\cite[Question~8.5(1)]{CG} for generic metrics on surfaces.
++geodesics is dense in the surface. Density in the unit tangent
++bundle requires control of directions as well. Burns and Matveev
++\cite[Question~8.3.3]{BM} asked whether periodic vectors are dense
++for a dense set of metrics on a closed manifold. On surfaces
++Cristofaro-Gardiner \cite[Question~8.5(1)]{CG} asked for this
++property for $C^\infty$-generic Riemannian metrics.
+ 
+-For comparison, Chen
+-\cite[Theorem~1.1]{Chen} proved a $C^\infty$-closing lemma for
+-Finsler surfaces, with reversible perturbations in the reversible
+-case. Irie \cite[Theorem~1.1 and Corollary~1.4]{Irie} proved
+-equidistribution for generic contact forms defining a fixed
+-cooriented contact structure on a closed three-manifold. Liu and
+-Liu \cite[pp.~3--4]{LiuLiu} discuss even tests on the unit
+-cotangent bundle for generic symmetric Finsler metrics.
+-Genericity in these larger spaces need not persist upon restriction
+-to Riemannian metrics.
++Chen \cite[Theorem~1.1]{Chen} proved a $C^\infty$-closing lemma
++for closed Finsler surfaces, with reversible perturbations in
++the reversible case.
++Irie \cite[Theorem~1.1 and Corollary~1.4]{Irie} proved
++equidistribution of periodic Reeb orbits, weighted by period,
++for generic contact forms defining a fixed cooriented contact
++structure on a closed three-manifold. Liu and Liu \cite[pp.~3--4]{LiuLiu}
++discuss testing against even functions on the unit cotangent
++bundle for generic symmetric Finsler metrics. Genericity in these
++larger spaces need not persist upon restriction to Riemannian metrics.
+ 
+ \subsubsection{The Weyl law and equidistribution}\label{sec:weyl-law}
+ The min--max approach to equidistribution grew out of work on
+ Yau's conjecture \cite[Problem~88]{Yau} that every closed Riemannian
+ three-manifold contains infinitely many closed immersed minimal
+-surfaces. Building on Almgren's work on spaces of cycles
++surfaces. In ambient dimensions three through seven, Marques and
++Neves \cite{MN} proved that every closed manifold of positive
++Ricci curvature contains infinitely many closed embedded
++minimal hypersurfaces.
++Their proof builds on Almgren's work on spaces of cycles
+ \cite{Almgren}, the Almgren--Pitts min--max theory \cite{Pitts}
+-and the regularity theory of Schoen and Simon \cite{SS}, Marques
+-and Neves \cite{MN} proved the existence of infinitely many closed
+-embedded minimal hypersurfaces in dimensions three through seven
+-under positive Ricci curvature. Song \cite{Song} removed the
+-curvature assumption.
++and the regularity theory of Schoen and Simon \cite{SS}.
++Song \cite{Song} removed the curvature assumption.
+ 
+-To study where these hypersurfaces lie, one can ask how the widths
+-change when the metric varies in a small region. Gromov
+-\cite{Gromov} and Guth \cite{Guth} established the order of growth
+-of the widths. Liokumovich, Marques and Neves \cite{LMN} determined
+-the leading term, proving Gromov's conjectured Weyl law for the
+-volume spectrum. Applying this law to variations of the metric,
+-Irie, Marques and Neves \cite{IMN} proved density of minimal
+-hypersurfaces for generic metrics in dimensions three through seven,
+-and Marques, Neves and Song \cite{MNS} proved equidistribution.
++The dependence of the widths on local changes of the metric
++gives information about where the hypersurfaces lie.
++Gromov \cite{Gromov} and Guth \cite{Guth} established the order
++of growth of the widths. Liokumovich, Marques and Neves \cite{LMN}
++determined the leading term, proving Gromov's conjectured Weyl law
++for the volume spectrum. Varying the metric in this law, Irie,
++Marques and Neves \cite{IMN} proved density of minimal hypersurfaces
++for generic metrics in dimensions three through seven. In the
++same setting Marques, Neves and Song \cite{MNS} proved
++equidistribution with each hypersurface weighted by its area.
+ 
+ On a closed surface the Weyl law takes the form
+ \[
+@@ -57,18 +64,19 @@ On a closed surface the Weyl law takes the form
+ \]
+ Chodosh and Mantoulidis \cite[Theorem~1.2 and Corollary~1.5]{CM}
+ computed the constant and showed that each width is a sum of
+-lengths of closed geodesics with positive integer multiplicities.
+-This description and the Weyl law underlie the equidistribution
+-result on $M$ recalled in Remark~\ref{rem:equidistribution}.
+-For stationary geodesic nets in three-manifolds, the corresponding argument
+-\cite[Theorem~1.2]{LiStaffa} uses the Weyl law for one-cycles
+-of Guth and Liokumovich \cite{GL}.
++lengths of distinct primitive closed geodesics with positive
++integer multiplicities. Li and Staffa \cite{LiStaffa} used this
++description and the Weyl law to prove the equidistribution result
++on $M$ recalled in Remark~\ref{rem:equidistribution}. Liu and Liu
++\cite{LiuLiu} obtained the surface result using spectral invariants
++from embedded contact homology. For stationary geodesic nets in
++three-manifolds, Li and Staffa \cite[Theorem~1.2]{LiStaffa} used
++the Weyl law for one-cycles of Guth and Liokumovich \cite{GL}.
+ 
+-To see why normalized area occurs here, compare the first
+-variations of the length of a fixed curve and of the leading
+-term in the Weyl law. For a conformal
+-variation $g_s=e^{2sf}g$ and a closed $g$-geodesic $\gamma$
+-parametrized by arclength,
++To see how normalized area enters the surface result, compare
++the length of a fixed curve with the leading term in the Weyl law.
++For $g_s=e^{2sf}g$ and a closed $g$-geodesic $\gamma$ parametrized
++by arclength,
+ \[
+  \left.\frac{\dd}{\dd s}\right|_{s=0}\log\Len{g_s}(\gamma)
+    =\frac{1}{\Len{g}(\gamma)}\int_0^{\Len{g}(\gamma)} f(\gamma(t))\,\dd t,
+@@ -76,17 +84,18 @@ parametrized by arclength,
+  \left.\frac{\dd}{\dd s}\right|_{s=0}\log\sqrt{\Ar{g_s}}
+    =\frac{1}{\Ar{g}}\int_M f\,\dd\Ar{g}.
+ \]
+-Both averages test only position. Even for a general variation
+-with $\dot g_0=h$, the integrand in the first variation of length is
++Both averages test only position. For a general variation with
++$\dot g_0=h$, the integrand in the first variation of length is
+ $\tfrac12 h_x(v,v)$ at a unit tangent vector $(x,v)$. On the unit
+ circle at $x$, such a quadratic function has only the Fourier modes
+ $0$ and $\pm2$. A continuous function of an unoriented tangent
+ line can have all even modes.
+ 
+ De Rosa and Halavati \cite[Theorem~1.3]{DRH} proved an anisotropic
+-version of the joint equidistribution statement in dimensions
+-three through six. They fix the ambient metric and construct
+-hypersurfaces stationary for integrands $F_j$ converging smoothly
+-to the area integrand. Here we obtain joint equidistribution of
+-points and unoriented tangent lines for closed geodesics of a
++equidistribution result in ambient dimensions three through six.
++With the metric fixed, they obtain joint equidistribution of
++points and tangent hyperplanes by averaging over hypersurfaces
++stationary for integrands $F_j$ converging smoothly to the area
++integrand. Theorem~\ref{thm:main} gives joint equidistribution
++of points and unoriented tangent lines for closed geodesics of a
+ single generic Riemannian metric.
+diff --git a/sections/01-introduction/20-outline.tex b/sections/01-introduction/20-outline.tex
+index 4471b71..2a247b3 100644
+--- a/sections/01-introduction/20-outline.tex
++++ b/sections/01-introduction/20-outline.tex
+@@ -1,73 +1,98 @@
+ \subsection{Outline of the proof\texorpdfstring{\quad{\normalfont\small(Fully AI-generated)}}{}}\label{sec:outline}
+-For a generic metric $g\in\mathcal C$, we start with a sequence
+-of closed geodesics equidistributed on $M$. Let $\mu$ be a weak
+-limit of their symmetrized orbital averages. Then $\mu\in\mathcal P_g$.
+-We show that the support of every measure in $\mathcal P_g$
+-contains the set $\mathcal K_g$ of initial vectors whose complete
+-geodesics have conjugate points (Proposition~\ref{prop:support}).
++Our first use of equidistribution on $M$ is to find a closed
++geodesic with conjugate points. For any metric $g$, let
++$\mathcal K_g$ be the set of vectors whose complete geodesics
++have conjugate points. In Section~\ref{sec:conjugate} we prove
++that $\mathcal K_g\subseteq\supp\mu$ for every $\mu\in\mathcal P_g$
++(Proposition~\ref{prop:support}).
+ 
+-Suppose first that $M$ is oriented. Let $X$ generate the
+-geodesic flow and let $V$ differentiate in the angular variable.
++For a generic $g\in\mathcal C$, take a sequence of closed geodesics
++equidistributed on $M$. Any weak limit of its symmetrized orbital
++averages belongs to $\mathcal P_g$ and so gives positive mass
++to the nonempty open set $\mathcal K_g$. Some geodesic in the
++sequence must therefore have conjugate points
++(Corollary~\ref{cor:negative}).
+ 
+-To see which directions the support of $\mu$ can miss, rotate
+-the velocity infinitesimally at time $t$ and follow the perturbed
+-geodesic back to time zero. The resulting change in the initial
+-data is the vector
++To prove the support inclusion, assume first that $M$ is oriented.
++Let $X$ generate the geodesic flow and $V$ the rotations in the
++fibers. Rotate the velocity
++infinitesimally at time $t$ and follow the perturbed geodesic
++back to time zero. The resulting change in the initial data is
+ \[
+                  Y_t=(\geoflow{g}{t})^*V.
+ \]
+ Pairing $Y_t$ with a fixed covector at the initial vector gives
+-a solution of the scalar normal Jacobi equation. Suppose $s$
+-has a first subsequent conjugate time. Choose $t_-$ just before
+-that time and $t_+$ just after it. The positive dependence of
+-the evaluation functionals at $s,t_-,t_+$ yields a linear relation
+-among $Y_s,Y_{t_-},Y_{t_+}$ with strictly positive coefficients
++a solution of the normal Jacobi equation. If $s$ has a subsequent
++conjugate time, choose $t_-$ just before the first such time and
++$t_+$ just after it. The evaluation functionals at $s,t_-,t_+$
++satisfy a linear relation with strictly positive coefficients,
++and hence so do $Y_s,Y_{t_-},Y_{t_+}$
+ (Lemmas~\ref{lem:three-times} and~\ref{lem:jacobi-transport}).
+-The same times work for nearby initial vectors.
++The times are fixed on a neighborhood of the initial vector,
++while the coefficients vary smoothly.
+ 
+-If $h$ is invariant, $Y_t h$ is the pullback of $Vh$ by the flow.
+-Thus $Vh$ cannot be strictly negative throughout a flow-invariant
+-open set containing such an orbit. This argument works even for
+-distributions, since the relation holds between smooth vector
+-fields on an open set (Section~\ref{sec:conjugate}).
++For a smooth flow-invariant function $h$ we have
++$Y_t h=(Vh)\circ\geoflow{g}{t}$. The relation thus rules out
++$Vh<0$ on an invariant open set meeting $\mathcal K_g$.
++The same argument works for distributions by transporting tests
++multiplied by the positive coefficients.
+ 
+-Taking $h=\mu$ would tell us little outside $\supp\mu$, where
+-$V\mu$ vanishes as well. Instead we use $\Imag F$, twice the
+-imaginary part of the sum of the positive angular Fourier modes
+-of $\mu$ (see \eqref{eq:positive-modes}). This distribution is
+-still invariant. Testing against rotations of a single nonnegative
+-function and using velocity reversal, we obtain $-V(\Imag F)\geq1$
+-on the complement of $\supp\mu$ in the sense of distributions.
+-This proves the support inclusion. Since $\mathcal K_g$ is
+-nonempty and open, $\mu(\mathcal K_g)>0$. Hence some closed
+-geodesic in the sequence has conjugate points
+-(Corollary~\ref{cor:negative}).
++Outside $\supp\mu$ the derivative $V\mu$ vanishes. To obtain
++a strict inequality there, we form the invariant complex
++distribution $F$ of \eqref{eq:positive-modes} from the constant
++mode of $\mu$ and twice the sum of its positive angular modes.
++Then $\Real F=\mu$. Testing against rotations of a
++nonnegative function and using reversal symmetry, we prove
++$-V(\Imag F)\geq1$ outside $\supp\mu$. Applying the preceding
++argument to $\Imag F$ gives the support inclusion. For a
++nonorientable surface we lift $\mu$ to the orientation double
++cover with equal weights on the two sheets and project the
++inclusion back to $S^gM$ (Lemma~\ref{lem:orientation-lift}).
++
++In Section~\ref{sec:analytic} we return to the three times
++on an oriented surface.
++For each nonzero covector annihilating $X$, at least one of
++its three pairings with $Y_t$ is negative. The corresponding
++time makes the angular phase nonstationary for all positive
++modes at once. For an analytic metric this gives analyticity
++of their sum $u=(F-1)/2$ on $\mathcal K_g$. A hyperbolic periodic
++orbit there with a transverse homoclinic forces $u$ to be constant
++near the orbit. Flow invariance and the one-sided Fourier expansion
++propagate this constancy to all of $S^gM$. Since $u_0=0$, we get
++$u=0$ and hence $\mu=\LiouvilleProb{g}$.
++
++For a generic metric in $\mathcal C$, the orbit supplied by
++Corollary~\ref{cor:negative} is either hyperbolic or elliptic.
++In the latter case a twist argument gives a nearby hyperbolic
++orbit in $\mathcal K_g$. The theorem of Contreras and Oliveira
++\cite[Theorem~A]{CO} gives a homoclinic intersection, transverse
++by the Kupka--Smale condition. For nonorientable $M$ we
++apply this theorem on the orientation double cover, where
++the lifted metric is still Kupka--Smale.
++The configuration persists as we approximate the metric on $M$
++by analytic metrics. This proves density of metrics with
++$\mathcal P_g=\{\LiouvilleProb{g}\}$ in $\mathcal C$. The closed
++graph property and compactness make this set a $G_\delta$
++(Theorem~\ref{thm:rigidity}).
+ 
+-In Section~\ref{sec:analytic} we use this positive dependence again.
+-Pairing $Y_s,Y_{t_-},Y_{t_+}$ with a nonzero covector annihilating
+-$X$ gives at least one negative value. This lets us estimate all
+-positive modes at once.
+-For a real-analytic metric their sum is
+-then analytic on $\mathcal K_g$. A hyperbolic periodic orbit in
+-this set with a transverse homoclinic forces the sum to vanish
+-everywhere. We obtain this configuration for a dense set of
+-analytic metrics in $\mathcal C$ and use a category argument to
+-prove Theorem~\ref{thm:rigidity}. For nonorientable surfaces we
+-pass to the orientation double cover.
++On $\mathcal O$ we have $\mathcal K_g=\varnothing$. If this
++open set is nonempty, then $\chi(M)<0$
++(Section~\ref{sec:minimizers}). For $g\in\mathcal O$ we approximate
++the Liouville current by positive multiples of single closed-curve
++currents. Their self-intersection numbers give a lower bound for
++the mass of pairs of short segments that meet. The upper bound
++involves the absolute sine of the angle between the segments.
++When the limiting orbital measure projects to area, the two
++bounds force uniform angular measure on almost every fiber
++(Section~\ref{sec:currents}).
+ 
+-On $\mathcal O$ the support inclusion gives no information,
+-since $\mathcal K_g=\varnothing$. If $\mathcal O$ is nonempty,
+-then $\chi(M)<0$
+-(Section~\ref{sec:selection}). For $g\in\mathcal O$ we approximate
+-the Liouville current by weighted free homotopy classes. Their
+-intersection numbers give a lower bound on
+-the frequency with which two short segments meet. The angle
+-between the segments enters the upper bound through the absolute
+-value of its sine. Once the projection is area, equality forces
+-uniform angular measure on almost every fiber
+-(Section~\ref{sec:currents}). In Section~\ref{sec:selection} we
+-arrange this projection by conformal variation and pass to a fixed
+-generic metric to prove Theorem~\ref{thm:individual}.
++To obtain this projection we vary the metric conformally.
++At an interior maximum in the parameter space, the weighted
++integrals along a single closed geodesic of a nearby metric
++approximate the area integrals of finitely many prescribed tests
++simultaneously. A Baire argument then gives individual
++equidistribution for a fixed generic metric in $\mathcal O$
++(Theorem~\ref{thm:individual}).
+ 
+ We conclude Section~\ref{sec:selection} with the proofs of
+ Theorems~\ref{thm:main} and~\ref{cor:closing-lemma}.
+diff --git a/sections/02-preliminaries/00-preliminaries.tex b/sections/02-preliminaries/00-preliminaries.tex
+index 913b486..c46f8cb 100644
+--- a/sections/02-preliminaries/00-preliminaries.tex
++++ b/sections/02-preliminaries/00-preliminaries.tex
+@@ -29,7 +29,9 @@ We set
+   \mathcal N   &\coloneqq \{g\in\Met^\infty(M):\mathcal K_g=\varnothing\},\\
+   \mathcal O   &\coloneqq \Int_{C^\infty}\mathcal N.
+ \end{align*}
+-A metric $g$ belongs to $\mathcal O$ if and only if every metric in some $C^\infty$-neighborhood of $g$ has no conjugate points.
++Neither point of a conjugate pair on $\gamma_z$ need be $\gamma_z(0)$.
++For $g\in\mathcal O$ the absence of conjugate points persists
++under small smooth perturbations.
+ 
+ \begin{lemma}\label{lem:conjugate-open}
+ The set $\mathcal K_g$ is open in $S^gM$ and invariant under the
+@@ -37,12 +39,11 @@ geodesic flow and reversal. The set $\mathcal C$ is open and
+ $\mathcal C\cup\mathcal O$ is open and dense in $\Met^\infty(M)$.
+ \end{lemma}
+ \begin{proof}
+-Let $z\in\mathcal K_g$ and let $J$ be a nonzero Jacobi field along
+-$\gamma_z$ vanishing at two times $s<t$. Its tangential component
+-is affine and hence vanishes identically. In a parallel normal
+-frame the scalar component of $J$ has a simple zero at $t$ by
+-uniqueness. It therefore has opposite signs at two nearby times
+-on either side of $t$.
++For $z\in\mathcal K_g$ take a nonzero Jacobi field along $\gamma_z$
++vanishing at $s<t$. Its affine tangential component vanishes
++identically. In a parallel normal frame the scalar solution has
++a simple zero at $t$ by uniqueness, hence opposite signs just
++before and after $t$.
+ 
+ Keep the same scalar initial data at $s$. By continuous dependence
+ of the geodesic and Jacobi equations, these signs persist under
+@@ -72,8 +73,9 @@ $g$-geodesics, set
+  \mu_N=\frac{\sum_{j=1}^N\orbmeas{\gamma_j}}
+              {\sum_{j=1}^N\Len{g}(\gamma_j)}.
+ \end{equation}
+-Remember that $\orbmeas{\gamma_j}$ is defined by \eqref{eq:orbital}. We allow self-intersections and count repeated traversals with
+-multiplicity.
++Each $\orbmeas{\gamma_j}$ in \eqref{eq:orbital} has mass
++$\Len{g}(\gamma_j)$, so $\mu_N$ is a probability. We allow
++self-intersections and count repeated traversals with multiplicity.
+ 
+ We say that $(\gamma_j)$ is \emph{equidistributed on $M$} if
+ $\pi_*\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$. We say that its
+@@ -82,28 +84,29 @@ $\mu_N\rightharpoonup\LiouvilleProb{g}$.
+ \end{definition}
+ 
+ \begin{samepage}
+-\begin{remark}\label{rem:equidistribution}
+-In the notation of \eqref{eq:averages}, Theorem~\ref{thm:main} asserts that for a generic metric $g$ one can choose a sequence of closed $g$-geodesics such that $\mu_N\rightharpoonup\LiouvilleProb{g}$. Projecting to $M$, we recover the conclusion of Li--Staffa \cite[Theorem~1.1]{LiStaffa} and Liu--Liu \cite[Theorem~1.4]{LiuLiu}, namely $\pi_*\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$, since $\pi_*\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$ by \eqref{eq:liouville}.
+-
+-To see what is lost under projection, let $D$ be a smoothly
+-bounded disk in a local orthonormal frame chart and let
+-$I\subset\R/(2\pi\mathbb Z)$ be an interval.
+-Since $\partial(D\times I)$ has zero Liouville measure,
+-$\mu_N\rightharpoonup\LiouvilleProb{g}$ implies
++\begin{remark}
++Since $\pi_*\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$\label{rem:equidistribution} by
++\eqref{eq:liouville}, projection in Theorem~\ref{thm:main}
++recovers the equidistribution result of Li--Staffa
++\cite[Theorem~1.1]{LiStaffa} and Liu--Liu \cite[Theorem~1.4]{LiuLiu}.
++\par\nopagebreak
++
++For a smoothly bounded disk $D$ in an orthonormal frame chart and an angular
++interval $I$, the set $D\times I$ has Liouville-null boundary.
++Thus $\mu_N\rightharpoonup\LiouvilleProb{g}$ gives
+ $\mu_N(D\times I)\to(\Ar{g}(D)/\Ar{g})(|I|/(2\pi))$,
+ where $\Ar{g}(D)=\int_D\dd\Ar{g}$.
+-Equidistribution on $M$ alone determines only the area factor.
+-In Figure~\ref{fig:equidistribution}(a), for instance, the limiting
+-measure is supported on just two opposite directions in each fiber.
++Projection determines only the area factor, as the two horizontal
++directions in Figure~\ref{fig:equidistribution}(a) illustrate.
+ \end{remark}
+ \end{samepage}
+ 
+ \begin{samepage}
+ \begin{definition}\label{def:admissible}\label{eq:conditions}
+-Given $g\in\Met^\infty(M)$, we denote by $\mathcal P_g$ the set of
+-probability measures $\mu\in\Prob(S^gM)$ satisfying
++For $g\in\Met^\infty(M)$ let $\mathcal P_g$ consist of all
++$\mu\in\Prob(S^gM)$ satisfying
+ \begin{enumerate}[label=\textup{(\roman*)}, ref=(\roman*),
+-                  leftmargin=*, itemsep=1pt, parsep=0pt]
++                  leftmargin=*, nosep]
+   \item\label{eq:flow-invariance}
+     $(\geoflow{g}{t})_*\mu=\mu$ for all $t\in\R$,
+   \item\label{eq:reversal-invariance}
+@@ -166,8 +169,11 @@ $\geoflow{g}{t}$. Thus the pullbacks of a continuous test function
+ converge uniformly, and the first assertion follows by weak
+ convergence and boundedness of the masses.
+ 
+-By \eqref{eq:liouville}, both $\LiouvilleProb{g}$ and
+-$\dd\Ar{g}/\Ar{g}$ vary weakly continuously with $g$. Hence the
++In a local frame obtained by orthonormalizing a fixed frame for
++each metric, both the area density and the inverse radial map
++vary continuously with the metric. Thus \eqref{eq:liouville}
++gives weak continuity of $\LiouvilleProb{g}$ and of its projection
++$\dd\Ar{g}/\Ar{g}$. Hence the
+ conditions in Definition~\ref{def:admissible} pass to the limit,
+ which proves the closed graph property. Each $\mathcal P_g$ is
+ therefore closed in the compact space $\Prob(S^{g_*}M)$.
+diff --git a/sections/03-conjugate-points/00-opening.tex b/sections/03-conjugate-points/00-opening.tex
+index dec518f..609ab99 100644
+--- a/sections/03-conjugate-points/00-opening.tex
++++ b/sections/03-conjugate-points/00-opening.tex
+@@ -1,12 +1,15 @@
+-The main result of this section is the following support theorem.
++The projection of $\mu\in\mathcal P_g$ has full support on $M$.
++We show that a gap in the support of $\mu$ on $S^gM$ can occur
++only along geodesics without conjugate points.
+ 
+ \begin{proposition}\label{prop:support}
+ For every $g\in\Met^\infty(M)$ and $\mu\in\mathcal P_g$,
+ $\mathcal K_g\subseteq\supp\mu$.
+ \end{proposition}
+ 
+-Before proving Proposition~\ref{prop:support}, we record a consequence
+-for sequences of closed geodesics equidistributed on $M$.
++In Section~\ref{sec:dynamics} we shall need a periodic orbit in
++$\mathcal K_g$. The support inclusion supplies one as soon as
++we have equidistribution on the base and $\mathcal K_g\ne\varnothing$.
+ 
+ \begin{samepage}
+ \begin{corollary}\label{cor:negative}
+diff --git a/sections/03-conjugate-points/10-jacobi.tex b/sections/03-conjugate-points/10-jacobi.tex
+index 622c803..fab3b3a 100644
+--- a/sections/03-conjugate-points/10-jacobi.tex
++++ b/sections/03-conjugate-points/10-jacobi.tex
+@@ -1,11 +1,11 @@
+ \subsection{Conjugate points and positive dependence}\label{sec:jacobi}
+-Suppose $M$ is oriented, $\mu\in\mathcal P_g$ and $z\notin\supp\mu$.
+-By flow invariance, the entire orbit of $z$ lies outside $\supp\mu$.
+-We shall use the positive Fourier modes of $\mu$ to construct an
+-invariant distribution whose angular derivative is strictly negative
+-outside $\supp\mu$. To see why this precludes
+-conjugate points along $\gamma_z$, we first consider the normal
+-Jacobi equation
++If $\mu\in\mathcal P_g$ and $z\notin\supp\mu$, flow invariance
++keeps the whole orbit of $z$ outside $\supp\mu$. On an oriented
++surface we shall construct an invariant distribution whose
++angular derivative is strictly negative on the open complement
++of $\supp\mu$. The obstruction
++to such a sign along a geodesic with conjugate points comes
++from the normal Jacobi equation
+ \begin{equation}\label{eq:jacobi}
+  w''(r)+K_g(\gamma_z(r))w(r)=0,
+ \end{equation}
+@@ -13,11 +13,12 @@ where $K_g$ denotes the Gaussian curvature of $g$. For $s\in\R$,
+ let $A_{z,s}$ and $B_{z,s}$ be the solutions with initial data
+ $(w(s),w'(s))=(1,0)$ and $(0,1)$, respectively.
+ 
++The following argument does not require an orientation of $M$.
+ Choose a parallel unit normal $N$ along $\gamma_z$ on $\R$.
+ Rotating $\dot\gamma_z(s)$ towards $N(s)$ while fixing $\gamma_z(s)$
+ gives the Jacobi field $B_{z,s}N$. Thus the times conjugate to $s$
+-are precisely the other zeros of $B_{z,s}$. No periodicity is
+-required, even for a one-sided closed geodesic. Since $B_{z,s}$
++are precisely the other zeros of $B_{z,s}$. Even for a one-sided
++closed geodesic we need no periodicity of $N$. Since $B_{z,s}$
+ is positive just after $s$ and its zeros are simple, we have
+ \begin{equation}\label{eq:conjugate-sign}
+  z\in\mathcal K_g\quad\Longleftrightarrow\quad
+@@ -78,11 +79,10 @@ we have the positive linear dependence
+ The functionals $\ev_s$ and $\ev_{t_-}$ are linearly independent
+ since their matrix in the basis $A_{z,s},B_{z,s}$ has determinant
+ $B_{z,s}(t_-)>0$.
+-The affine hull of the three functionals contains the origin and
+-hence is all of $\mathcal J^*$. Dividing the coefficients by
+-$c_s+c_-+c_+$ gives the barycentric coordinates of the origin.
+-Thus positive dependence is equivalent to the origin lying in
+-the interior of the convex hull of the three functionals.
++Their affine hull with $\ev_{t_+}$ contains zero and so is
++all of $\mathcal J^*$. Dividing by $c_s+c_-+c_+$ gives the barycentric
++coordinates of zero in this triangle. Their strict positivity
++places zero in its interior, and conversely.
+ In the spherical example of Figure~\ref{fig:three-times},
+ $\ev_{t_-}$ and $\ev_{t_+}$ lie on opposite sides of the diameter
+ joining $\ev_s$ to $\ev_t$.
+diff --git a/sections/03-conjugate-points/20-transport.tex b/sections/03-conjugate-points/20-transport.tex
+index 7f57e0f..6b0f64b 100644
+--- a/sections/03-conjugate-points/20-transport.tex
++++ b/sections/03-conjugate-points/20-transport.tex
+@@ -6,11 +6,15 @@ $(X,H,V)$ satisfies
+  [X,H]=(K_g\circ\pi)V,\qquad [H,V]=X.
+ \]
+ 
++\begin{samepage}
+ To compare angular derivatives at different points of a geodesic
+-orbit, we pull $V$ back by the flow. The relation between the
+-cotangent lift of the geodesic flow and Jacobi fields also plays
++orbit, we pull $V(z_t)$ back to $T_z(S^gM)$, where
++$z_t=\geoflow{g}{t}z$. Equivalently, we transport a covector
++at $z$ forward to $z_t$ and pair it there with $V(z_t)$.
++The relation between the cotangent lift of the geodesic flow and Jacobi fields also plays
+ an important role in the work of Bohr, Lefeuvre and Paternain
+ \cite[Sections~2 and~4]{BLP}.
++\par\end{samepage}
+ 
+ \begin{lemma}[Cotangent transport]\label{lem:jacobi-transport}
+ Suppose $M$ is oriented. For $z\in S^gM$ and $t\in\R$ set
+@@ -58,7 +62,8 @@ every nearby initial vector gives the asserted vector field identity.
+ \input{figures/03-conjugate-points/20-transport/10-transport}
+ \caption{Transport along the geodesic flow, with $z_t=\geoflow{g}{t}(z)$.
+ (a) The grids show the planes spanned by $H,V$.
+-The dashed arrow pulls $V(z_t)$ back to $Y_t(z)$.
++The dashed arrow pulls $V(z_t)$ back to $Y_t(z)$, shown here
++for the flat model $Y_t=V-tH$.
+ (b) The square expresses $\xi_t\circ D_z\geoflow{g}{t}=\xi$.}
+ \label{fig:cotangent-transport}
+ \end{figure}
+diff --git a/sections/03-conjugate-points/30-fourier.tex b/sections/03-conjugate-points/30-fourier.tex
+index 1264e23..57bab6c 100644
+--- a/sections/03-conjugate-points/30-fourier.tex
++++ b/sections/03-conjugate-points/30-fourier.tex
+@@ -67,10 +67,10 @@ $(\theta\mapsto\theta+\pi)_*\mu_x=\mu_x$ almost everywhere
+ \cite[Theorems~1 and~2(iii)]{ChangPollard}.
+ 
+ For the rest of this subsection suppose $M$ is oriented.
+-We identify measures with scalar
+-distributions by pairing $\mu$ with the test density
+-$\psi\,\dd\LiouvilleProb{g}$ via $\int\psi\,\dd\mu$.
+-In this convention $\LiouvilleProb{g}$ is represented by $1$.
++We use $\dd\LiouvilleProb{g}$ to identify test densities with test
++functions. Thus a measure $\mu$ acts as a scalar distribution by
++$\langle\mu,\psi\rangle=\int\psi\,\dd\mu$, and $\LiouvilleProb{g}$
++is represented by $1$. We extend the pairing by complex bilinearity.
+ 
+ \begin{definition}[Fourier modes]\label{def:fourier-modes}
+ For each $k\in\mathbb Z$, the space of $k$th Fourier modes is the
+@@ -180,60 +180,44 @@ of $M$ gives the stated $C^r$ estimate.
+ 
+ It follows that $\sum_{k\in\mathbb Z}\psi_k$ converges absolutely in
+ every $C^r$ norm. Fourier inversion on each circle $S_y^gM$ identifies
+-the sum with $\psi$. Hence $\psi=\sum_{k\in\mathbb Z}\psi_k$ in
+-$C^\infty(S^gM;\C)$.
++the sum with $\psi$.
+ 
+-\ref{item:fourier-duality} We now pass from smooth functions to distributions by duality.
+-
+-Recall that, with respect to the bilinear pairing, the $k$-th Fourier mode of a distribution $u$ is defined by $\langle u_k,\psi\rangle =\langle u,\psi_{-k}\rangle.$ By part~\ref{item:fourier-decay}, the Fourier series of $\psi$ converges in $C^\infty$. Since $u$ is a continuous linear functional on this space, we obtain
++\ref{item:fourier-duality} By continuity of $u$ we may pair it
++term by term with this series. Reindexing by $-k$ gives
+ \[
+-\begin{aligned}
+-    \langle u,\psi\rangle
+-    &=\left\langle u,
+-      \sum_{k\in\mathbb Z}\psi_{-k}\right\rangle\\
+-    &=\sum_{k\in\mathbb Z}
+-      \langle u,\psi_{-k}\rangle\\
+-    &=\sum_{k\in\mathbb Z}
+-      \langle u_k,\psi\rangle.
+-\end{aligned}
++ \langle u,\psi\rangle
++ =\sum_{k\in\mathbb Z}\langle u,\psi_{-k}\rangle
++ =\sum_{k\in\mathbb Z}\langle u_k,\psi\rangle.
+ \]
+-Since this holds for every smooth test function $\psi$, it follows that $u=\sum_{k\in\mathbb Z}u_k$ in $\mathcal D'(S^gM;\C).$ In particular, the projection onto nonnegative Fourier modes of distributions is the transpose of the projection onto nonpositive Fourier modes of smooth test functions.
++We shall also need the sum over positive $k$ alone.
++The estimates in~\ref{item:fourier-decay} with $N=2$ bound
++$\sum_k\|\psi_k\|_{C^r}$ by a constant times
++$\|\psi\|_{C^{r+2}}$. Thus any subseries defines a continuous
++operator on smooth tests. In particular, the projection onto
++nonnegative modes of distributions is the transpose of the
++projection onto nonpositive modes of tests.
+ 
+-\ref{item:fourier-transport} Since the geodesic flow preserves the Liouville measure, $X$ is divergence free. Hence its distributional action is given by $\langle Xu,\psi\rangle =-\langle u,X\psi\rangle.$ For every smooth test function $\psi$, we have
++\ref{item:fourier-transport} The geodesic flow preserves
++$\LiouvilleProb{g}$, so $X$ is divergence free. Hence
+ \[
+-\begin{aligned}
+-    \frac{\dd}{\dd t}
+-    \langle u,\psi\circ\geoflow{g}{-t}\rangle
+-    &=-\langle u,
+-      X(\psi\circ\geoflow{g}{-t})\rangle\\
+-    &=\langle Xu,
+-      \psi\circ\geoflow{g}{-t}\rangle.
+-\end{aligned}
++ \frac{\dd}{\dd t}\langle u,\psi\circ\geoflow{g}{-t}\rangle
++ =-\langle u,X(\psi\circ\geoflow{g}{-t})\rangle
++ =\langle Xu,\psi\circ\geoflow{g}{-t}\rangle.
+ \]
+-Thus $Xu=0$ implies flow invariance. Conversely, differentiating the invariance identity at $t=0$ gives $Xu=0$.
++If $Xu=0$, the pairing is constant in $t$. Conversely,
++differentiating at $t=0$ gives $Xu=0$ for invariant $u$.
+ 
+-It remains to establish the action of $X$ on the Fourier modes. Recall that $\eta_\pm=\frac12(X\mp iH).$ Using the commutation relations $[V,X]=H$ and $[H,V]=X$, we obtain
+-\[
+-\begin{aligned}
+-    [V,\eta_\pm]
+-    &=\frac12([V,X]\mp i[V,H])\\
+-    &=\frac12(H\pm iX)=\pm i\eta_\pm.
+-\end{aligned}
+-\]
+-For $u_k\in\Omega_k$, we have $Vu_k=iku_k$. Consequently,
++The brackets $[V,X]=H$ and $[H,V]=X$ give
++$[V,\eta_\pm]=(H\pm iX)/2=\pm i\eta_\pm$. Thus for
++$u_k\in\Omega_k$,
+ \[
+-\begin{aligned}
+-    V(\eta_\pm u_k)
+-    &=\eta_\pm(Vu_k)+[V,\eta_\pm]u_k\\
+-    &=ik\eta_\pm u_k\pm i\eta_\pm u_k
+-      =i(k\pm1)\eta_\pm u_k.
+-\end{aligned}
++ V(\eta_\pm u_k)=\eta_\pm(Vu_k)+[V,\eta_\pm]u_k
++ =i(k\pm1)\eta_\pm u_k.
+ \]
+-By the definition of $\Omega_{k\pm1}$, this shows that $\eta_\pm:\Omega_k\longrightarrow\Omega_{k\pm1}.$ Since $X=\eta_++\eta_-$, only $u_{k-1}$ and $u_{k+1}$ can contribute to the $k$th mode of $Xu$ (Figure~\ref{fig:fourier-shifts}(a)). Hence
+-\[
+-    (Xu)_k=\eta_+u_{k-1}+\eta_-u_{k+1},
+-\]
+-as claimed in~\eqref{eq:fourier}.
++Applying $X=\eta_++\eta_-$ term by term, we see that only
++$\eta_+u_{k-1}$ and $\eta_-u_{k+1}$ contribute to the $k$th
++mode of $Xu$, as in~\eqref{eq:fourier}
++(Figure~\ref{fig:fourier-shifts}(a)).
+ \end{proof}
+ 
+ \begin{figure}[!ht]
+@@ -248,9 +232,10 @@ both zero modes vanish.}
+ \end{figure}
+ 
+ \begin{samepage}
+-\begin{lemma}[Positive Fourier modes]\label{lem:positive-modes}
++\begin{lemma}[Positive Fourier modes]
+ Let $f\in\mathcal D'(S^gM;\R)$ satisfy
+-$Xf=0$, $f_0=1$ and $f_1=0$. Define the complex-valued distribution
++$Xf=0$, $f_0=1$ and $f_1=0$.\label{lem:positive-modes}
++Define the complex-valued distribution
+ \begin{equation}\label{eq:positive-modes}
+  F:=1+2\sum_{k\geq1}f_k
+  \in\mathcal D'(S^gM;\C).
+@@ -260,54 +245,34 @@ Then $\Real F=f$, $XF=0$, $F_0=1$ and $F_1=0$. In particular, the hypotheses hol
+ \end{samepage}
+ 
+ \begin{proof}
+-Since $f$ is real-valued, its Fourier modes satisfy $f_{-k}=\overline{f_k}$. Hence
++Since $f$ is real, $f_{-k}=\overline{f_k}$. Thus
+ \[
+-    f=1+\sum_{k\geq1}(f_k+\overline{f_k})
+-     =\Real F.
++ \Real F=1+\sum_{k\geq1}(f_k+\overline{f_k})=f,
++ \qquad XF+X\overline F=2Xf=0.
+ \]
+-Since $X$ is a real vector field and $Xf=0$, we obtain $XF+X\overline F=2Xf=0.$
+-
+-We claim that $XF$ has only strictly positive Fourier modes. Indeed, by~\eqref{eq:fourier},
++To separate the two terms in the last identity, we show that
++$XF$ has only strictly positive modes. Since $F$ has no negative
++modes, \eqref{eq:fourier} gives $(XF)_k=0$ for $k\leq-2$.
++The two remaining boundary terms vanish for different reasons.
++The zeroth mode $F_0=1$ is constant, and $F_1=2f_1=0$, so
+ \[
+-    (XF)_k=\eta_+F_{k-1}+\eta_-F_{k+1},
+-    \qquad k\in\mathbb Z.
++ \begin{aligned}
++  (XF)_{-1}&=\eta_+F_{-2}+\eta_-F_0=\eta_-(1)=0,\\
++  (XF)_0&=\eta_+F_{-1}+\eta_-F_1=0.
++ \end{aligned}
+ \]
+-Recall that $\eta_+$ raises the Fourier mode by one, whereas $\eta_-$ lowers it by one.
++As $X$ is real, $X\overline F=\overline{XF}$ has only strictly
++negative modes (Figure~\ref{fig:fourier-shifts}(b)). Uniqueness
++of the Fourier decomposition now gives $XF=0$.
+ 
+-By construction, $F_k=0$ for all $k<0$. Consequently, $(XF)_k=0$ for all $k\leq-2$. It remains to consider the modes $k=-1$ and $k=0$. Since $F_0=1$ is constant and $F_1=2f_1=0$ by assumption, we have
+-\[
+-\begin{aligned}
+-    (XF)_{-1}
+-    &=\eta_+F_{-2}+\eta_-F_0
+-      =\eta_-(1)=0,\\
+-    (XF)_0
+-    &=\eta_+F_{-1}+\eta_-F_1=0.
+-\end{aligned}
+-\]
+-Thus $XF$ has only strictly positive Fourier modes. By complex conjugation, $X\overline F=\overline{XF}$ has only strictly negative Fourier modes.
+-
+-Since $XF+X\overline F=0$ and their Fourier supports are disjoint (Figure~\ref{fig:fourier-shifts}(b)), by the uniqueness of the Fourier decomposition, $XF=X\overline F=0.$ For $\mu\in\mathcal P_g$, we know that $X\mu=0$. In the coordinates of~\eqref{eq:disintegration} we have, for almost every $y$,
+-\[
+-    \mu_k(y,\theta)=a_k(y)e^{ik\theta},
+-    \qquad
+-    a_k(y)=\int_{S_y^gM}e^{-ik\theta}\,\dd\mu_y(\theta).
+-\]
+-Since $\mu_y$ is a probability measure, we have $a_0(y)=1$ and
+-\[
+-    |a_k(y)|
+-    \leq\int_{S_y^gM}|e^{-ik\theta}|\,\dd\mu_y(\theta)
+-    =1.
+-\]
+-Moreover, the reversal map $R$ acts on each fiber by $R(y,\theta)=(y,\theta+\pi).$ Since $R_*\mu=\mu$, uniqueness of disintegration implies that each conditional measure $\mu_y$ is invariant under the rotation $\theta\mapsto\theta+\pi$ for almost every $y$. Consequently,
++For $\mu\in\mathcal P_g$ flow invariance gives $X\mu=0$.
++By \eqref{eq:disintegration} and the definition by transposition,
+ \[
+-\begin{aligned}
+-    a_k(y)
+-    &=\int_{S_y^gM}e^{-ik\theta}\,\dd\mu_y(\theta)\\
+-    &=\int_{S_y^gM}e^{-ik(\theta+\pi)}\,\dd\mu_y(\theta)\\
+-    &=e^{-ik\pi}
+-      \int_{S_y^gM}e^{-ik\theta}\,\dd\mu_y(\theta)\\
+-    &=(-1)^k a_k(y).
+-\end{aligned}
++ \mu_k(y,\theta)=a_k(y)e^{ik\theta},\qquad
++ a_k(y)=\int_{S_y^gM}e^{-ik\phi}\,\dd\mu_y(\phi).
+ \]
+-Thus $a_k(y)=0$ for every odd $k$. In particular, $\mu_1=0$, and only even modes occur in~\eqref{eq:positive-modes}.
++For almost every $y$ the conditional measure is a probability,
++so $a_0(y)=1$ and $|a_k(y)|\leq1$ for all $k$. Its invariance
++under $\phi\mapsto\phi+\pi$ gives $a_k(y)=(-1)^k a_k(y)$.
++Thus all odd modes vanish, in particular $\mu_1=0$.
+ \end{proof}
+diff --git a/sections/03-conjugate-points/40-support-proof.tex b/sections/03-conjugate-points/40-support-proof.tex
+index a6f6230..82e0a00 100644
+--- a/sections/03-conjugate-points/40-support-proof.tex
++++ b/sections/03-conjugate-points/40-support-proof.tex
+@@ -3,9 +3,10 @@
+ \begin{proof}
+ Suppose first that $M$ is oriented.
+ Let $F$ be given by \eqref{eq:positive-modes} with $f=\mu$.
+-By Lemma~\ref{lem:positive-modes}, $XF=0$ and $\Real F=\mu$. As in
+-Han~\cite[Section~2.3, Steps~2--3]{Han}, we use the positive
+-modes to detect gaps in the angular support.
++By Lemma~\ref{lem:positive-modes}, $XF=0$ and $\Real F=\mu$. This is the
++positive-mode construction used by Han~\cite[Section~2.3,
++Steps~2--3]{Han}. Here we use the angular derivative of
++$\Imag F$ to detect gaps in the support of $\mu$.
+ 
+ We claim that $\langle -V(\Imag F),\psi\rangle\geq
+ \int\psi\,\dd\LiouvilleProb{g}$ for every smooth $\psi\geq0$ with
+@@ -15,12 +16,15 @@ $\int\psi\,\dd\mu=0$. For $t\in\R/(2\pi\mathbb Z)$ set
+  a_j=\int_0^{2\pi} A(t)\cos(2jt)\,\frac{\dd t}{2\pi}.
+ \]
+ By reversal symmetry $A$ is $\pi$-periodic and the odd modes of
+-$\mu$ vanish. Integrating by parts in
++$\mu$ vanish. By the transpose formula for $\mu_{2j}$, followed by integration
++by parts in $t$, we have
+ \[
+  \langle\mu_{2j},V\psi\rangle
+- =\int_0^{2\pi} A'(t)e^{2ijt}\,\frac{\dd t}{2\pi},
++ =\int_0^{2\pi} A'(t)e^{2ijt}\,\frac{\dd t}{2\pi}
++ =-2ij\int_0^{2\pi} A(t)e^{2ijt}\,\frac{\dd t}{2\pi}.
+ \]
+-we obtain
++Taking imaginary parts and using the factor $2$ in
++\eqref{eq:positive-modes} gives
+ \[
+  \langle -V(\Imag F),\psi\rangle=-4\sum_{j\geq1}j a_j.
+ \]
+@@ -63,15 +67,17 @@ admissible test for the preceding estimate.
+ \caption{Transport of a test function in a gap of $\supp\mu$ (schematic).
+ (a) The black arcs represent the slice of $\supp\mu$ over $x=\pi(z)$.
+ Both $\supp\psi$ and its reversal avoid this set.
+-(b) The supports of $\chi_t=(c_t\psi)\circ\geoflow{g}{-t}$ are shown
+-in unfolded flow coordinates. Their images in $S^gM$ may overlap.}
++(b) The supports of $\chi_t=(c_t\psi)\circ\geoflow{g}{-t}$ in
++unfolded flow coordinates, drawn for $0<s<t_-<t_+$.
++The times need not be positive and the supports in $S^gM$ may overlap.}
+ \label{fig:support-gap}
+ \end{figure}
+-Since both rotations and the flow
+-preserve $\LiouvilleProb{g}$, each $Y_t=(\geoflow{g}{t})^*V$ is divergence free.
++The coefficients $c_t$ vary with the initial vector, so we
++must differentiate the products $c_t\psi$. Since rotations and
++the flow preserve $\LiouvilleProb{g}$, each $Y_t=(\geoflow{g}{t})^*V$ is divergence free.
+ Taking the divergence of $\sum_{t\in E}(c_t\psi)Y_t=0$ gives
+-$\sum_{t\in E}Y_t(c_t\psi)=0$. Now $Y_tf=V(f\circ\geoflow{g}{-t})
+-\circ\geoflow{g}{t}$.
++$\sum_{t\in E}Y_t(c_t\psi)=0$. By the chain rule,
++$Y_t(c_t\psi)=(V\chi_t)\circ\geoflow{g}{t}$.
+ Using flow invariance of $\Imag F$ and of $\LiouvilleProb{g}$, we obtain
+ \[
+  \begin{aligned}
+diff --git a/sections/04-rigidity/00-opening.tex b/sections/04-rigidity/00-opening.tex
+index 0e69a7d..77cd33e 100644
+--- a/sections/04-rigidity/00-opening.tex
++++ b/sections/04-rigidity/00-opening.tex
+@@ -1,5 +1,4 @@
+-We prove Theorem~\ref{thm:rigidity}. If $\mu\in\Prob(S^gM)$ is
+-flow invariant and $\pi_*\mu=\dd\Ar{g}/\Ar{g}$, must
++If $\mu\in\Prob(S^gM)$ is flow invariant and $\pi_*\mu=\dd\Ar{g}/\Ar{g}$, must
+ $\mu=\LiouvilleProb{g}$?
+ 
+ Katok, Knieper and Weiss \cite[Conjecture~3]{KKW} conjectured
+@@ -9,7 +8,8 @@ Han \cite[Theorem~1.1]{Han} proved this uniqueness on complete
+ oriented surfaces of finite area whose geodesic flow is ergodic
+ with respect to Liouville measure.
+ 
+-For a Baire-generic $g\in\mathcal C$, we prove uniqueness under
+-the additional assumption $R_*\mu=\mu$, which holds for every
+-weak limit of the symmetrized orbital averages in \eqref{eq:averages}.
+-We make no ergodicity assumption on the geodesic flow.
++Every weak limit $\mu$ of the symmetrized orbital averages
++in \eqref{eq:averages} has the additional symmetry $R_*\mu=\mu$.
++Under this symmetry we prove uniqueness for a Baire-generic
++$g\in\mathcal C$, without assuming ergodicity
++(Theorem~\ref{thm:rigidity}).
+diff --git a/sections/04-rigidity/10-regularity.tex b/sections/04-rigidity/10-regularity.tex
+index 4ac47f4..50df245 100644
+--- a/sections/04-rigidity/10-regularity.tex
++++ b/sections/04-rigidity/10-regularity.tex
+@@ -18,9 +18,9 @@ for each compact subset $K$ of the base chart.
+ Then $u$ is real analytic on $\mathcal K_g$.
+ \end{lemma}
+ \begin{proof}
+-In the proof of Proposition~\ref{prop:support} we used positive
+-dependence to exclude gaps in the support. We now use the same
+-relation to prove analytic regularity.
++The key is to use the positive dependence from
++Lemma~\ref{lem:three-times} to obtain a nonstationary phase
++for all positive modes simultaneously.
+ 
+ Fix $z\in\mathcal K_g$. In an analytic flow box $(r,x)$ about
+ $z$, with $x$ in a disk in $\R^2$, we have
+@@ -50,11 +50,13 @@ Lemmas~\ref{lem:jacobi-transport} and~\ref{lem:three-times},
+        =\xi_\omega(Y_t(z))<0\qquad\text{for some }t\in E.
+ \]
+ The minimum over $E$ is continuous in $\omega$, so its maximum
+-on the unit circle is $-2c<0$. Choose oriented analytic angular
+-rectangles $D_t$ about $\geoflow{g}{t} z$, compactly contained in
+-the transported boxes, so small that the minimizing time satisfies
+-$\omega\cdot\partial_\theta x_t\le-c$ throughout $D_t$.
+-Shrink the original box so that its closure maps into $D_t$
++on the unit circle is $-2c<0$. For each $t\in E$ choose an oriented
++analytic angular rectangle $D_t$ about $\geoflow{g}{t}z$, compactly
++contained in the transported box, on which $\partial_\theta x_t$
++differs from its value at the center by at most $c$ in norm.
++Thus for each $\omega$ any time $t$ minimizing the pairing at
++the center satisfies $\omega\cdot\partial_\theta x_t\leq-c$
++throughout $D_t$. Shrink the original box so that its closure maps into $D_t$
+ under $\geoflow{g}{t}$ for every $t\in E$.
+ 
+ For $L\ge4$ take $B_L(r,x)=\alpha_L(r)\chi_L(x)$ smooth and
+@@ -95,16 +97,20 @@ finite cover now give the asserted uniformity.
+ 
+ Since $a_k(y)$ and the density of $\LiouvilleProb{g}$ are independent of $\theta$,
+ the amplitude in $p$ is $G_L(p)=B_L(Q(p))\Theta'(p)$. To compute
+-$G_L^{(L)}(p_0)$ we may replace $B_L$ by its Taylor polynomial
+-of degree $L$ at $Q(p_0)$. The resulting holomorphic function
++$G_L^{(L)}(p_0)$ we need only the derivatives of $B_L$ through
++order $L$ at $Q(p_0)$. We may therefore replace the smooth
++cutoff by its Taylor polynomial there of degree $L$.
++The resulting holomorphic function
+ is bounded on the disk by
+ $C\sum_{j=0}^L(CL)^j/j!\le Ce^{CL}$.
+ Cauchy's estimate gives $|G_L^{(L)}(p_0)|\le C^{L+1}L!$.
+ The transported cutoff is compactly supported in $D_t$, so
+ integrating $e^{i\lambda p}$ by parts $L$ times produces no
+ boundary terms. The uniform bound on the $a_k$ now bounds the
+-$k$th integral by $C^{L+1}L!\lambda^{-L}$. Summing over $k$ and
+-using continuity at zero, we obtain
++$k$th integral by $C^{L+1}L!\lambda^{-L}$. The sum of
++$(k+|\xi|)^{-L}$ over $k\geq1$ is at most
++$2(1+|\xi|)^{1-L}$ by integral comparison. Thus, including
++$\xi=0$ by continuity,
+ \[
+  |\widehat{\chi_L bf}(\xi)|\le C^{L+1}L!(1+|\xi|)^{1-L}.
+ \]
+diff --git a/sections/04-rigidity/20-hyperbolic-orbits.tex b/sections/04-rigidity/20-hyperbolic-orbits.tex
+index e6db086..21cdae7 100644
+--- a/sections/04-rigidity/20-hyperbolic-orbits.tex
++++ b/sections/04-rigidity/20-hyperbolic-orbits.tex
+@@ -80,9 +80,10 @@ A point $q\in(W^s(\Gamma)\cap W^u(\Gamma))\setminus\Gamma$ is
+ 
+ Both tangent planes contain $X(q)$, so transversality amounts
+ to distinct tangent lines on a transverse disk through $q$.
+-Figure~\ref{fig:return}(c) shows the traces $W^s(p)$ and $W^u(p)$
+-of the weak manifolds on $\Sigma$, with $q$ on the forward tail
+-of the homoclinic orbit.
++Write $W^s(p)$ and $W^u(p)$ for the traces of the weak manifolds
++on $\Sigma$. In Figure~\ref{fig:return}(c), $q$ lies on the
++forward tail of a homoclinic orbit. The unstable arc through $q$
++has returned to the section from outside the neighborhood of $p$.
+ 
+ \begin{figure}[!ht]
+ \centering
+@@ -151,8 +152,13 @@ implicit function theorem thus gives an analytic graph. For the
+ unstable curve apply the argument to the inverse return.
+ \end{proof}
+ 
+-Flowing these curves gives the weak manifolds. Indeed, an orbit
+-approaching $\Gamma$ in either time direction eventually meets
+-the corresponding local curve. Conversely, convergence of the
+-returns to $p$ implies convergence to $\Gamma$ between returns
+-by continuity of the flow and $\tau(p)=T$.
++Flowing the local curves gives the weak manifolds.
++Indeed, an orbit approaching $\Gamma$ in forward time eventually
++meets $\Sigma$ on each circuit. If the disk is small enough that
++$\overline\Sigma\cap\Gamma=\{p\}$, the only possible limit point
++of these returns is $p$. Hence they eventually lie on
++$W^s_{\mathrm{loc}}(p)$.
++Conversely, if the returns converge to $p$, their return times
++tend to $T$. Continuity of the flow on bounded time intervals
++then gives convergence to $\Gamma$ between returns.
++The backward flow gives the unstable case.
+diff --git a/sections/04-rigidity/30-local-rigidity.tex b/sections/04-rigidity/30-local-rigidity.tex
+index ff9161b..e917cde 100644
+--- a/sections/04-rigidity/30-local-rigidity.tex
++++ b/sections/04-rigidity/30-local-rigidity.tex
+@@ -21,15 +21,14 @@ Indeed, if $u\equiv c$, then $c=u_0=0$, and consequently
+ $\mu=1$, which represents the normalized Liouville measure
+ $\LiouvilleProb{g}$.
+ 
+-We first establish the local constancy of $u$ near $\Gamma$
+-using the transverse homoclinic intersection and then
+-propagate this constancy to all of $S^gM$ using the
+-one-sided Fourier expansion of $u$.
++The transverse homoclinic intersection will give constancy near
++$\Gamma$. To propagate this constancy without assuming analyticity
++outside $\mathcal K_g$, we shall use the one-sided Fourier
++expansion of $u$.
+ 
+-As shown in the proof of Lemma~\ref{lem:positive-modes},
+-the positive Fourier coefficients of $u$ are bounded by one.
+-Hence Lemma~\ref{lem:analytic} implies that $u$ is real
+-analytic on $\mathcal K_g$.
++The bound $|a_k|\leq1$ in the proof of
++Lemma~\ref{lem:positive-modes} applies to each coefficient of $u$.
++Thus $u$ is real analytic on $\mathcal K_g$ by Lemma~\ref{lem:analytic}.
+ 
+ On $\mathcal K_g$ we have $Xu=0$ pointwise. Write $c$ for the
+ constant value of $u$ on $\Gamma$. Every orbit in $W^s(\Gamma)$
+@@ -89,10 +88,10 @@ to be $p$. For large $j$ the flow box at $p$ gives
+  w_j\in\Sigma,\quad w_j\to p,\quad s_j\to0.
+ \]
+ Thus the orbit meets $\Sigma$ at arbitrarily late times $t_j-s_j$.
+-In fact, all the intersections with $\Sigma$ converge to $p$
+-as time tends to infinity, since any accumulation point must
+-lie in $\overline\Sigma\cap\Gamma=\{p\}$. Take the neighborhood
+-in Lemma~\ref{lem:local-curves} small enough to lie in our chart and in the domain of $\Phi$.
++All intersections of the orbit with $\Sigma$ approach $p$ as time tends to infinity,
++since $\overline\Sigma\cap\Gamma=\{p\}$. Take the
++neighborhood in Lemma~\ref{lem:local-curves} inside our chart
++and the domain of $\Phi$.
+ Choose an intersection $q$ so late that it and all subsequent
+ intersections lie in this neighborhood. The successive returns
+ are now given by $\Phi$. Since the entire forward orbit of $q$
+@@ -159,6 +158,6 @@ $\exp(tV)W\subseteq W$ for every $t$.
+ Since $M$ is closed and connected, any two base points are joined
+ by a geodesic. A rotation, a flow map and another rotation thus
+ carry any unit vector to any other. Hence $W=S^gM$ and $u=c$
+-as distributions. Taking the zeroth mode gives $c=u_0=0$, so
+-$F=1$ and $\mu=\Real F=\LiouvilleProb{g}$.
++as distributions. As observed above, $u_0=0$ now forces $c=0$,
++and $\mu=\LiouvilleProb{g}$.
+ \end{proof}
+diff --git a/sections/04-rigidity/40-finding-orbit.tex b/sections/04-rigidity/40-finding-orbit.tex
+index 0fe759a..c2305e5 100644
+--- a/sections/04-rigidity/40-finding-orbit.tex
++++ b/sections/04-rigidity/40-finding-orbit.tex
+@@ -32,8 +32,8 @@ The first condition leaves two possibilities. The multipliers are
+ reciprocal since the return preserves area. If real, they lie off
+ the unit circle, since $1$ and $-1$ are excluded. Otherwise they
+ are complex conjugates of modulus one, and the orbit is irrationally
+-elliptic. In the latter case we need one additional condition on
+-the nonlinear part of the return.
++elliptic. In this case we shall also use a twist condition on
++the cubic part of the return.
+ 
+ \begin{theorem}[Contreras, surface case]\label{thm:generic-dynamics}
+ On a closed surface, possibly nonorientable, a Baire-generic smooth
+@@ -53,9 +53,12 @@ truncation as on p.~768.
+ In particular, each iterate has distinct multipliers. A root of
+ unity would give an iterate with both multipliers equal to $1$.
+ This proves the first condition of Definition~\ref{def:kupka-smale}.
+-At an elliptic point the twist matrix in \cite[(4)]{Contreras}
+-is a nonsingular $1\times1$ matrix. Its entry is the first
+-Birkhoff coefficient up to a nonzero normalization factor.
++An elliptic return on our two-dimensional section has just one
++pair of multipliers. Thus the twist matrix in
++\cite[(4)]{Contreras} has a single entry,
++the first Birkhoff coefficient up to a nonzero normalization
++factor. The determinant condition defining $\mathcal G_0$ makes
++this entry nonzero.
+ \end{proof}
+ 
+ \subsubsection{Birkhoff normal form and the twist condition}\label{sec:twist}
+@@ -184,7 +187,9 @@ and changes $s$ by
+ Thus $\delta(\theta)=0$ precisely when the graph meets its image
+ at $(\theta,h(\theta))$, giving a fixed point of $\Phi^q$
+ (Figure~\ref{fig:angular-closure}(a)).
+-To see why $\delta$ has mean zero, observe that the one-form
++To see why $\delta$ has mean zero, we need an exactness
++statement on the annulus. We obtain it from the disk, where the
++one-form
+ \[
+  \lambda_q=s\,\dd\theta=\tfrac q2(x\,\dd y-y\,\dd x)
+ \]
+@@ -220,8 +225,9 @@ Differentiating the two displacements along the graph yields
+  \Theta_\theta-1=-\Theta_s h',\qquad
+  \delta'=S_\theta+(S_s-1)h'.
+ \]
+-Since the map preserves $\dd s\wedge\dd\theta$, at any zero of
+-$\delta$ we obtain
++At a zero of $\delta$ we can read off the trace from the crossing
++direction. Indeed, preservation of $\dd s\wedge\dd\theta$ gives
++$\Det D\Phi_q^q=1$, so
+ \[
+  \begin{aligned}
+  2-\Tr(D\Phi_q^q)
+diff --git a/sections/04-rigidity/50-density.tex b/sections/04-rigidity/50-density.tex
+index 169a5b3..e29ddb8 100644
+--- a/sections/04-rigidity/50-density.tex
++++ b/sections/04-rigidity/50-density.tex
+@@ -110,17 +110,21 @@ Fix one such point on each tail. To reach $D$ from these points
+ we need only flow for finite times, backward on the stable side
+ and forward on the unstable side.
+ 
+-Short arcs about the chosen points vary continuously in $C^1$
+-by Lemma~\ref{lem:local-curves}, as do the hitting maps to $D$
+-by transversality. In coordinates on $D$ their images are arcs
++By Lemma~\ref{lem:local-curves}, short arcs about the chosen
++points vary continuously in $C^1$. For each arc we take the
++hitting time near the chosen finite travel time to $D$.
++Transversality to $D$ gives the same $C^1$ continuity for
++these hitting maps. In coordinates on $D$ their images are arcs
+ $a_h(u)$ in $W^s(\Gamma_h)$ and $b_h(v)$ in $W^u(\Gamma_h)$.
+ For $h=g$ these cross transversely at $q$, since $D$ cuts out the
+ common flow direction. At $a_g(u_0)=b_g(v_0)=q$, the derivative
+ of $(u,v)\mapsto a_g(u)-b_g(v)$ has independent columns
+-$a_g'(u_0)$ and $-b_g'(v_0)$. The implicit function theorem
+-with $h$ as a parameter therefore gives a nearby transverse
+-crossing $q_h\to q$ (Figure~\ref{fig:persistent-crossing}(b)). Since $\overline D$
+-remains disjoint from $\Gamma_h$, we have $q_h\notin\Gamma_h$.
++$a_g'(u_0)$ and $-b_g'(v_0)$. Both the map and its derivative
++in $(u,v)$ depend continuously on $h$. The implicit function
++theorem with continuous parameter $h$ therefore gives a nearby
++transverse crossing $q_h\to q$ (Figure~\ref{fig:persistent-crossing}(b)).
++Since $\overline D$ remains disjoint from $\Gamma_h$, we have
++$q_h\notin\Gamma_h$.
+ \end{proof}
+ 
+ \subsubsection{Real-analytic approximation}\label{sec:analytic-approx}
+@@ -180,30 +184,46 @@ periodic vector $z\in\mathcal K_{g_0}$.
+ 
+ If this orbit is hyperbolic, we retain it. Otherwise the return $\Phi$
+ at $z$ is irrationally elliptic with nonzero first Birkhoff
+-coefficient. Choose its section inside $\mathcal K_{g_0}$.
+-To apply Lemma~\ref{lem:hyperbolic-cycles}, consider any cycle in
+-the chart with $\Phi^q(w)=w$. The sum of the return times is
+-a positive integer multiple of the least period of the orbit of $w$.
+-Modulo the flow direction, $D_w\Phi^q$ is the derivative of the
+-flow at that time, since differentiating the return time adds
+-only a multiple of the flow vector. Thus $D_w\Phi^q$ has no
+-eigenvalue $1$ by Definition~\ref{def:kupka-smale}.
+-Lemma~\ref{lem:hyperbolic-cycles} supplies a hyperbolic cycle
+-in the section. The same derivative identification shows that
++coefficient. Choose the section $\Sigma$ inside $\mathcal K_{g_0}$.
++
++To check the nondegeneracy hypothesis of
++Lemma~\ref{lem:hyperbolic-cycles}, let $\Phi^q(w)=w$ in the
++chart. For $y$ near $w$ write $\tau_q(y)$ for the sum of the
++first $q$ return times and put $T=\tau_q(w)$. Differentiating
++$\Phi^q(y)=\geoflow{g_0}{\tau_q(y)}y$ at $w$ gives, for
++$\xi\in T_w\Sigma$,
++\[
++ D_w\Phi^q(\xi)
++ =D_w\geoflow{g_0}{T}(\xi)+(\dd\tau_q)_w(\xi)\,X(w).
++\]
++Projection identifies $T_w\Sigma$ with
++$T_w(S^{g_0}M)/\R X(w)$ and annihilates the second term. Since
++$T$ is a positive integer multiple of the least period
++of $w$, the eigenvalues of $D_w\Phi^q$ are the corresponding
++powers of the multipliers of the orbit. Neither power equals
++$1$ by Definition~\ref{def:kupka-smale}.
++
++Lemma~\ref{lem:hyperbolic-cycles} now supplies a hyperbolic
++cycle in the section. By the same relation between multipliers,
+ its flow orbit is hyperbolic. In either case we have a hyperbolic
+-periodic orbit $\Gamma\subset\mathcal K_{g_0}$ by flow invariance.
++periodic orbit
++$\Gamma\subset\mathcal K_{g_0}$ by flow invariance.
+ 
+ Let $p:\widehat M\to M$ be the orientation double cover when
+-$M$ is nonorientable and the identity otherwise. In both cases $p^*g_0$ is Kupka--Smale, by
+-Lemma~\ref{lem:cover-ks} when the cover is nontrivial. A lift of $\Gamma$ is hyperbolic and lies in
++$M$ is nonorientable and the identity otherwise. In either case
++$p^*g_0$ is Kupka--Smale, by Lemma~\ref{lem:cover-ks} in the
++nontrivial case. A lift of $\Gamma$ is hyperbolic and lies in
+ $\mathcal K_{p^*g_0}$ since the normal Jacobi equation is unchanged.
+-By \cite[Theorem~A]{CO} it has a homoclinic point, necessarily
+-transverse.
++Applying \cite[Theorem~A]{CO} to this lift gives a homoclinic
++point, transverse by the Kupka--Smale condition.
+ 
+ Choose real-analytic metrics $g_j\to g_0$ smoothly on $M$ by
+ Lemma~\ref{lem:analytic-approx}. The metrics $p^*g_j$ are analytic
+ in the lifted atlas and converge smoothly to $p^*g_0$.
+-For a nontrivial cover, the diagram shows how uniqueness descends
++Approximating downstairs ensures that the analytic metrics upstairs
++are still pullbacks.
++
++For a double cover the two implications in the diagram hold
+ for all sufficiently large $j$.
+ \[
+  \input{figures/04-rigidity/50-density/20-density}
+diff --git a/sections/05-currents/00-opening.tex b/sections/05-currents/00-opening.tex
+index d228b94..106cf58 100644
+--- a/sections/05-currents/00-opening.tex
++++ b/sections/05-currents/00-opening.tex
+@@ -1,12 +1,12 @@
+-For $\chi(M)<0$ we shall choose weighted free homotopy classes
+-converging to the Liouville current in the proof of
+-Theorem~\ref{thm:individual}. What
+-does this tell us about the directions of their closed geodesics?
++In the proof of Theorem~\ref{thm:individual} we shall approximate
++the Liouville current by positive multiples of single closed-curve
++currents on a surface with $\chi(M)<0$. What does this approximation
++tell us about the tangent directions of the geodesic representatives?
+ 
+-We count crossings in two ways. The self-intersection number gives
+-a lower bound for the frequency with which two short segments of
+-the same geodesic meet. For an upper bound, observe that nearly parallel
+-segments can meet only for a narrow range of relative positions.
++The self-intersection number of each weighted class gives a lower
++bound for the mass of pairs of short segments that meet. For an
++upper bound we use the fact that nearly parallel segments can meet
++only for a narrow range of relative positions.
+ When the limiting orbital measure projects to area, the two bounds
+ force the symmetrized directions to be uniformly distributed on
+ almost every fiber (Proposition~\ref{prop:angular}).
+diff --git a/sections/05-currents/10-currents.tex b/sections/05-currents/10-currents.tex
+index 833c78d..51eeb78 100644
+--- a/sections/05-currents/10-currents.tex
++++ b/sections/05-currents/10-currents.tex
+@@ -17,10 +17,12 @@ To prove the second assertion, pass to the universal cover $\widetilde M$.
+ In the absence of conjugate points each exponential map is a
+ local diffeomorphism.
+ By the Gauss lemma, the length of a path in the pullback metric
+-bounds the change in its radial coordinate. Thus the pullback
+-metric on the tangent plane is complete, so the exponential map
+-is a covering and hence a diffeomorphism. Every lifted segment
+-therefore minimizes uniquely.
++bounds the change in its radial coordinate. A Cauchy sequence
++therefore stays in a closed Euclidean disk, which is compact
++also for the pullback metric. Thus the exponential map is a
++local isometry from a complete plane onto the simply connected
++cover. It is a covering map and hence a diffeomorphism.
++Every lifted segment therefore minimizes uniquely.
+ 
+ If a lift of a closed geodesic of length $T$ joins $x$ to $\delta x$
+ for a deck transformation $\delta$, its iterates give
+@@ -44,23 +46,34 @@ side pairings.
+ 
+ An unoriented hyperbolic line in $\widetilde M$ is determined by
+ an unordered pair of distinct points on the ideal boundary circle.
+-A \emph{geodesic current} is a deck-invariant Radon measure on this
+-space of pairs. We test convergence against continuous compactly
+-supported functions. We also write $c$ for the current counting the
+-distinct lifts of the underlying primitive hyperbolic geodesic,
+-each with its traversal multiplicity. This description agrees
+-with Bonahon's in terms of transverse measures
+-\cite[Section~4.1]{Bonahon}. A small lifted transversal identifies
+-with an open set of endpoint pairs, and changes of lift act by
+-deck transformations. These charts identify the two weak topologies.
++
++\begin{definition}[Geodesic currents and intersection]\label{def:currents}
++A \emph{geodesic current} is a deck-invariant Radon measure on
++this space of unordered pairs. We test convergence against
++continuous compactly supported functions. The current of a
++class $c$, also denoted by $c$, counts the distinct lifts of the
++underlying primitive hyperbolic geodesic, each with its traversal
++multiplicity.
+ 
+ Two pairs are \emph{linked} if their endpoints alternate on the
+-ideal circle (Figure~\ref{fig:endpoints}(b,c)). The
+-intersection $i(\alpha,\beta)$ is the $\alpha\otimes\beta$ mass of a
+-Borel fundamental domain for the diagonal deck action on ordered
+-pairs of linked unoriented lines. We can choose representatives
+-by the crossing point of the hyperbolic lines. Since the pairs are
+-ordered, each transverse self-crossing counts twice. By Bonahon
++ideal circle (Figure~\ref{fig:endpoints}(b,c)). For currents
++$\alpha,\beta$ the \emph{intersection number} $i(\alpha,\beta)$
++is the $\alpha\otimes\beta$ mass of a Borel fundamental domain
++for the diagonal deck action on \emph{ordered} pairs of linked
++unoriented lines.
++\end{definition}
++
++We may choose representatives by the crossing point of the
++hyperbolic lines. Interchanging the two lines gives a second
++ordered pair, so a transverse self-crossing counts twice.
++An $m$-fold traversal multiplies the current by $m$ and its
++self-intersection number by $m^2$.
++
++This description agrees with Bonahon's in terms of transverse
++measures \cite[Section~4.1]{Bonahon}. A small lifted transversal
++identifies with an open set of endpoint pairs, and changes of lift
++act by deck transformations. These charts identify the two weak
++topologies. By Bonahon
+ \cite[Propositions~4.4 and~4.5]{Bonahon}, positive multiples of
+ single closed-curve currents are dense, and $i$ is continuous,
+ symmetric and bilinear.
+@@ -77,8 +90,8 @@ cross exactly when the pairs are linked.}
+ \end{figure}
+ 
+ For nonorientable $M$, regard $\alpha$ as a current $J\alpha$
+-for the orientation subgroup of index two. A fundamental domain
+-doubles, so $i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta)$.
++for the orientation subgroup of index two. A fundamental domain for linked pairs upstairs is the union
++of two translates of one downstairs. Thus $i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta)$.
+ For density on $M$, let $\widehat c$ be a closed
+ curve upstairs and $c$ its parametrized projection. We claim that
+ $Jc=\widehat c+\tau_*\widehat c$, where $\tau$ is the covering
+@@ -88,5 +101,12 @@ point. For a two-sided primitive curve the axes split into two
+ orbits upstairs. For a one-sided primitive curve the primitive
+ period doubles upstairs, and the two equal summands account for
+ both traversals downstairs. Further iterates multiply both sides
+-equally. Thus if $w_n\widehat c_n\rightharpoonup J\alpha$, averaging
+-over $\tau$ gives $(w_n/2)c_n\rightharpoonup\alpha$.
++equally. If $w_n\widehat c_n\rightharpoonup J\alpha$, averaging
++with the image under $\tau$ gives
++\[
++ J\bigl((w_n/2)c_n\bigr)
++ =\frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)
++ \rightharpoonup J\alpha,
++\]
++since $J\alpha$ is $\tau$-invariant. The endpoint space is
++unchanged, so $(w_n/2)c_n\rightharpoonup\alpha$ downstairs.
+diff --git a/sections/05-currents/20-liouville-current.tex b/sections/05-currents/20-liouville-current.tex
+index 72a6052..f6343ad 100644
+--- a/sections/05-currents/20-liouville-current.tex
++++ b/sections/05-currents/20-liouville-current.tex
+@@ -3,7 +3,8 @@ Let $g\in\mathcal N$. To read off crossings from the ideal circle, we first
+ show that every lifted $g$-line stays at uniformly bounded Hausdorff
+ distance from a hyperbolic line.
+ 
+-Uniform metric comparison and minimization bound the hyperbolic
++Uniform comparison of the metrics and minimization
++(Lemma~\ref{lem:minimizing}) bound the hyperbolic
+ length of each $g$-segment by a fixed multiple $L$ of the
+ hyperbolic distance between its endpoints. In normal coordinates
+ $(r,u)$ about the hyperbolic line through the endpoints, the metric
+@@ -51,9 +52,11 @@ Along each ray let $z\in S^gM$ be the projection of its initial
+ vector. The polar area density is $B_{z,0}$ from \eqref{eq:jacobi},
+ and both $B_{z,0}$ and $B_{z,-1}$ are positive for $t>0$.
+ 
+-Integrating the Wronskian identity
++To bound the area from below, we first bound the integral of
++$B_{z,0}^{-2}$ from above. Integrating the Wronskian identity
+ $(B_{z,-1}/B_{z,0})'=-B_{z,-1}(0)/B_{z,0}^2$
+-and applying H\"older's inequality, we obtain
++and applying H\"older's inequality to
++$1=B_{z,0}^{2/3}(B_{z,0}^{-2})^{1/3}$, we obtain
+ \[
+     \int_1^T B_{z,0}^{-2}\,\dd t\leq
+     \frac{B_{z,-1}(1)}{B_{z,-1}(0)B_{z,0}(1)},\qquad
+@@ -70,8 +73,10 @@ distinct endpoints. They meet transversely and only once, so
+ their endpoints alternate on the ideal circle. Conversely, linked
+ endpoints force a crossing by separation in the disk.
+ 
+-We now construct the \emph{Liouville current} $C_g$. Lift
+-$\Liouville{g}/(2\pi)$ locally to $S^g\widetilde M$. The lifted
++We now construct the \emph{Liouville current} $C_g$.
++We use $\Liouville{g}/(2\pi)$, of mass $\Ar{g}$, so that
++projection gives the area element. Lift this measure locally
++to $S^g\widetilde M$. The lifted
+ flow acts freely and properly by minimization. In flow boxes,
+ translation invariance factors the lifted measure into arclength
+ and a transverse measure on oriented lines. The transverse measures
+@@ -92,13 +97,17 @@ The normal speed is $|\sin\theta|$, and each orientation
+ contributes a factor $1/(2\pi)$. Integration in $\theta$ thus
+ yields $2/\pi$ per unit of arclength.
+ 
+-To compute intersections we may choose representatives by the
+-actual crossing of the $g$-lines, even if several lines share
+-endpoints. Indeed, the action on linked endpoint pairs is free,
+-so the preimage of a fundamental domain under the endpoint maps
+-is again a fundamental domain. For $i(c,C_g)$ we integrate
++To compute the intersection in Definition~\ref{def:currents},
++we can choose representatives by the actual crossing of the
++$g$-lines. Indeed, a deck transformation fixing a linked pair
++would fix the crossing point of the two auxiliary hyperbolic
++lines, so the action on linked pairs is free. The preimage of a
++fundamental domain under the endpoint maps is therefore itself
++a fundamental domain, even if several lines share endpoints.
++
++For $i(c,C_g)$ we integrate
+ \eqref{eq:crofton-density} along one full period of a lifted
+-representative of $c$. The corresponding deck transformation
++$g$-geodesic in $c$. The corresponding deck transformation
+ $\delta$ fixes its two ideal endpoints. Labelling the translates
+ by cosets of $\langle\delta\rangle$ counts each ideal axis with
+ the prescribed multiplicity, even for a power. For $i(C_g,C_g)$
+@@ -124,8 +133,10 @@ In particular, if $h=e^{2f}g$, then
+ \end{equation}
+ \end{lemma}
+ \begin{proof}
+-A $g$-line and an $h$-line with linked endpoints must meet,
+-but now there may be several crossings. For a fixed $g$-line
++For different metrics we use the crossing count as an upper
++bound. Linked endpoints still force a $g$-line and an $h$-line
++to meet, but the crossing need no longer be unique.
++For a fixed $g$-line
+ the tangent $h$-lines have transverse measure zero, as they form
+ the image of a smooth one-parameter family in the two-dimensional
+ space of $h$-lines. Thus almost every linked pair has at least
+diff --git a/sections/05-currents/30-angular-rigidity.tex b/sections/05-currents/30-angular-rigidity.tex
+index 43643be..e87f9fa 100644
+--- a/sections/05-currents/30-angular-rigidity.tex
++++ b/sections/05-currents/30-angular-rigidity.tex
+@@ -11,10 +11,13 @@ where the second limit uses radial identification.
+ Then $\nu=\Liouville{g}/(2\pi)$.
+ \end{proposition}
+ \begin{proof}
+-If we choose two starting points independently and uniformly
+-in the parameter circle of $\gamma_n$, how often do the two
+-segments of length $s$ starting there meet? Take $s>0$ less than a third of a common lower
+-bound for the injectivity radii of $g$ and the $h_n$. Write
++We first estimate the area of the set of pairs of starting times
++on the parameter circle of $\gamma_n$ for which two segments of
++length $s$ meet on $M$. We shall keep $s$ fixed as $n\to\infty$
++and then let $s\downarrow0$.
++
++Take $s>0$ less than a third of a common lower bound for the
++injectivity radii of $g$ and the $h_n$. Write
+ $E_{h,s}$ for the ordered pairs of initial vectors whose forward
+ $h$-geodesic segments on $[0,s]$ meet, including tangencies and
+ endpoints. By uniqueness of short minimizing arcs, the segments
+@@ -31,8 +34,10 @@ axes is free, $i(c_n,c_n)$ counts the ordered linked pairs of
+ labels modulo the diagonal action of $\Gamma$.
+ 
+ Fix an orientation for each segment. Each linked pair forces a
+-transverse crossing. The starting parameters that place the
+-crossing inside both segments form an open rectangle of area
++transverse crossing. For either orientation, the starting times
++that place this crossing in the interior of a segment form an
++interval of length $s$. The two starting times thus range
++independently over an open rectangle of area
+ $s^2$ in $(\R/\Len{h_n}(\gamma_n)\mathbb Z)^2$
+ (Figure~\ref{fig:crossings}(a,b)).
+ 
+@@ -51,7 +56,8 @@ exactly when $\zeta\in P=[0,1]v-[0,1]w$.}
+ These rectangles are disjoint even when $\gamma_n$ is an iterate.
+ Indeed, the starting parameters fix the two embedded segments.
+ Their unique crossing determines the elapsed times and hence the
+-parameters $u,v$ modulo the full period $\Len{h_n}(\gamma_n)$. For fixed representatives
++parameters $u,v$ modulo the full period
++$\Len{h_n}(\gamma_n)$. For fixed representatives
+ of $u,v$ and a lift $\widetilde x$ of the crossing,
+ there are unique $a,b\in\Gamma$ with
+ $a\widetilde\gamma_n(u)=\widetilde x=b\widetilde\gamma_n(v)$.
+@@ -66,15 +72,16 @@ choices of orientations, each of weight $1/4$, we find
+ Keep $s$ fixed and let $n\to\infty$. By continuous dependence
+ and compactness of $[0,s]^2$, the meeting condition is closed
+ jointly in the metric and the radially identified vectors.
+-The closed-set bound for
+-$\delta_{h_n}\otimes\nu_n\otimes\nu_n$, continuity of intersection
+-and \eqref{eq:crofton} now imply
++Applying the closed-set bound to the product measures
++$\delta_{h_n}\otimes\nu_n\otimes\nu_n$ and using continuity of
++intersection and \eqref{eq:crofton}, we obtain
+ \begin{equation}\label{eq:short-crossing}
+     \frac2\pi\Ar{g}\leq s^{-2}(\nu\otimes\nu)(E_{g,s}).
+ \end{equation}
+ 
+-Now fix $\dd\nu=\dd\Ar{g}(x)\,\dd\mu_x(v)$ and let $s\downarrow0$.
+-Here $\mu_x$ is a probability on $S_x^gM$ for almost every $x$.
++We now use the hypothesis $\pi_*\nu=\dd\Ar{g}$ to write
++$\dd\nu(x,v)=\dd\Ar{g}(x)\,\dd\mu_x(v)$, where $\mu_x$ is a
++probability on $S_x^gM$ for almost every $x$.
+ In the plane, a segment of length $s$ in direction $w$ meets
+ $[0,s]v$ precisely when it starts in $[0,s]v-[0,s]w$.
+ To use this observation on $M$ we must account for the variation
+@@ -86,8 +93,7 @@ the short radial segment.
+ For almost every $x$, the image of $s^{-2}\dd\nu(y,\cdot)$ over
+ this ball under the map to $(\zeta,w)$ converges weakly on
+ $\overline B_2(0)\times S_x^gM$ to $\dd\zeta\,\dd\mu_x(w)$.
+-In a local
+-orthonormal frame take $x$ to be a common Lebesgue point of
++In a local orthonormal frame take $x$ to be a common Lebesgue point of
+ $F_a(y)=\int a\,\dd\mu_y$ for a countable dense family of continuous
+ angular tests. Parallel transport changes angles by $O(s)$ in this
+ frame, hence changes $a$ by $o(1)$ uniformly. For a product test
+@@ -101,21 +107,29 @@ The rescaled area Jacobian tends uniformly to one. Since the
+ masses are uniformly bounded, we can pass from finite sums of
+ product tests to arbitrary continuous tests by uniform approximation.
+ 
+-A meeting at times $sp,sq$ with $0\leq p,q\leq1$ implies
+-$\zeta=pv-qw+O(s)$ uniformly by Taylor expansion in normal
+-coordinates at $x$. Thus the possible starting positions in the
+-limit lie in the parallelogram spanned by $v$ and $-w$
+-(Figure~\ref{fig:crossings}(c)). Tensor
+-the preceding weak limit with $\mu_x$ in $v$. For fixed
+-$\varepsilon>0$, take the upper limit as $s\downarrow0$ using
+-the closed-set bound for
++In normal coordinates at $x$, rescale distances by $s^{-1}$.
++At times $sp$ and $sq$, $0\leq p,q\leq1$, the two positions are
++\[
++             pv \qquad\text{and}\qquad \zeta+qw+O(s),
++\]
++respectively. Indeed, before rescaling, the second point starts at
++$s\zeta$ with coordinate velocity $w+O(s)$ by parallel transport.
++The geodesic equation gives a uniform $O(s^2)$ remainder in
++its linear approximation for $|\zeta|\leq2$.
++Thus a meeting puts $\zeta$ within $O(s)$ of
++$P(v,w)=[0,1]v-[0,1]w$ (Figure~\ref{fig:crossings}(c)).
++
++Tensor the preceding weak limit with $\mu_x$ in the variable $v$.
++For each $\varepsilon>0$, all meetings for sufficiently small $s$
++lie in the fixed closed set
+ \[
+-    \Dist\bigl(\zeta,[0,1]v-[0,1]w\bigr)
+-    \leq\varepsilon
++ \{(v,\zeta,w):\Dist(\zeta,P(v,w))\leq\varepsilon\}.
+ \]
+-and then let $\varepsilon\downarrow0$. The parallelogram lies in
+-$\overline B_2(0)$ and has area $|\sin\angle(v,w)|$, including
+-the degenerate case of parallel vectors.
++Apply the closed-set bound as $s\downarrow0$, then let
++$\varepsilon\downarrow0$. For fixed $v,w$ the remaining
++$\zeta$-section is the parallelogram $P(v,w)$, contained in
++$\overline B_2(0)$ and of area $|\sin\angle(v,w)|$, including the degenerate case
++of parallel vectors.
+ Since the rescaled masses are bounded uniformly in $x$ by
+ $s^{-2}\Ar{g}(B_g(x,2s))\leq C$, reverse Fatou along a sequence
+ realizing the upper limit gives
+@@ -142,8 +156,9 @@ into \eqref{eq:angular-bound} and using \eqref{eq:short-crossing} gives
+     -\frac4\pi\sum_{k\geq1}
+     \frac{\int_M|\widehat\mu_x(2k)|^2\,\dd\Ar{g}(x)}{4k^2-1}.
+ \]
+-The moduli are independent of the frame. Each term in the sum
+-must vanish, so all nonconstant even modes vanish almost everywhere.
++The moduli are independent of the frame. Every summand is
++nonnegative, so each integral vanishes. Outside a single null
++set all nonconstant even modes therefore vanish.
+ The kernel $|\sin t|$ has period $\pi$ and hence detects no odd
+ modes. These vanish by reversal invariance, which passes from
+ $\nu_n$ to $\nu$ and hence to almost every $\mu_x$. By Fourier
+diff --git a/sections/06-selection/00-opening.tex b/sections/06-selection/00-opening.tex
+index 52bc147..08ab8a0 100644
+--- a/sections/06-selection/00-opening.tex
++++ b/sections/06-selection/00-opening.tex
+@@ -1,5 +1,7 @@
+-For $\chi(M)<0$, once the weighted classes approximate $C_g$,
+-Proposition~\ref{prop:angular} reduces our task to making the
+-projected measures converge to area. To test against $f$ we
+-differentiate marked lengths for $e^{2sf}g$. We shall vary the
+-metric to match finitely many integrals at once.
++For $g\in\mathcal O$ and $\chi(M)<0$, suppose the weighted
++classes approximate $C_g$. By Proposition~\ref{prop:angular}
++it remains to arrange that the corresponding weighted orbital
++measures project in the limit to $\dd\Ar{g}$. Differentiating
++marked lengths along $e^{2sf}g$ gives the integral of $f$ along
++a minimizing geodesic. We shall vary the metric to approximate
++finitely many area integrals at once.
+diff --git a/sections/06-selection/10-minimizers.tex b/sections/06-selection/10-minimizers.tex
+index 88757b2..686dfde 100644
+--- a/sections/06-selection/10-minimizers.tex
++++ b/sections/06-selection/10-minimizers.tex
+@@ -17,9 +17,10 @@ relabelling, choose a smooth function $f\ge0$ supported away from
+ $\gamma_1$ and positive somewhere on $\gamma_2$
+ (Figure~\ref{fig:perturbation}). For small $\varepsilon>0$ the metric
+ $h_\varepsilon=e^{-2\varepsilon f}h$ still belongs to $\mathcal O$.
+-Since $h_\varepsilon=h$ near $\gamma_1$, this curve remains a geodesic
+-of the same length. But $\gamma_2$ is now a shorter competitor,
+-contradicting minimality of $\gamma_1$ in the new metric.
++Since $h_\varepsilon=h$ near $\gamma_1$, this curve remains
++a geodesic of the same length. Yet $\gamma_2$, whether or not
++it remains geodesic, is now a shorter competitor. This contradicts
++Lemma~\ref{lem:minimizing} for $h_\varepsilon$.
+ 
+ \begin{figure}[!htb]
+ \centering
+@@ -40,29 +41,35 @@ and equality of lengths fixes the multiplicity.
+ 
+ If $h_n\to h$ in $\mathcal O$, uniform comparison of norms and
+ minimality imply $\Len{h_n}(c)\to\Len{h}(c)>0$. Parametrize the
+-representatives at constant speed on $[0,1]$. By compactness of
+-the initial data and continuous dependence for the geodesic equation,
+-every subsequence has a further subsequence converging in $C^1$.
+-The limit is a closed $h$-geodesic in $c$, since short joining
+-segments give a homotopy between uniformly close loops. By uniqueness
+-and \eqref{eq:orbital}, all these limits have the same symmetrized
+-orbital measure. This proves weak continuity under radial identification.
++representatives at constant speed on $[0,1]$. Their initial velocities
++lie in a compact subset of $TM$. By continuous dependence for the
++geodesic equation, every subsequence has a further subsequence
++converging in $C^1$ to a closed $h$-geodesic. Short joining
++segments give a homotopy between uniformly close loops, so the
++limit still represents $c$. By uniqueness, \eqref{eq:orbital}
++gives the same measure for every such limit. Since the speeds
++converge to $\Len{h}(c)>0$, normalizing the velocities and using
++radial identification gives the asserted weak continuity.
+ \end{proof}
+ 
+ In particular, $\mathcal O$ is empty when $\chi(M)\ge0$
+ (cf.\ Hopf \cite{Hopf}). If $h\in\mathcal O$, the universal cover
+ is a plane by the proof of Lemma~\ref{lem:minimizing}, excluding
+-$\chi(M)>0$. On the torus or Klein bottle take a nonidentity
++$\chi(M)>0$.
++
++On the torus or Klein bottle take a nonidentity
+ central deck transformation $\delta$ (on the Klein bottle take
+ $a^2$ in the presentation $aba^{-1}=b^{-1}$). By centrality the
+ smooth function $x\mapsto d_h(x,\delta x)$ descends to $M$.
+ At a maximum, the first variation of distance shows that the
+ terminal velocity of the unique joining segment is the image of
+ its initial velocity under $\dd\delta$. The segment thus projects
+-to a closed geodesic. Its length is minimal in the class of
+-$\delta$, so the maximum displacement equals the minimum.
+-Every point would then lie on a closed geodesic in this class,
+-contrary to Lemma~\ref{lem:unique-minimizer}.
++to a closed geodesic. By Lemma~\ref{lem:minimizing}
++its length is minimal in the class of $\delta$. Since every
++segment from $x$ to $\delta x$ projects to a loop in this class,
++the displacement is constant. Every point is then a maximum
++and so lies on a closed geodesic in the same class, contrary to
++Lemma~\ref{lem:unique-minimizer}.
+ 
+ For $h\in\mathcal O$, a nontrivial class $c$ and smooth $f$,
+ let $h_s=e^{2sf}h$ for small $s$. We can differentiate
+@@ -74,9 +81,13 @@ as a competitor in $h$ gives
+  \le \Len{h_s}(c)-\Len{h}(c)\le
+  \int_{\gamma_c(h)}(e^{sf}-1)\,\dd s_h .
+ \]
+-Divide by $s$, reversing the inequalities for $s<0$. Both outer
+-terms tend to $\int_{\gamma_c(h)} f\,\dd s_h$ by uniform Taylor
+-expansion and Lemma~\ref{lem:unique-minimizer}. For the family
++Divide by $s$, reversing the inequalities for $s<0$. Both
++integrands after division converge uniformly to $f$. For the
++varying curve on the left we also use weak continuity in
++Lemma~\ref{lem:unique-minimizer}. Thus both bounds tend to
++$\int_{\gamma_c(h)} f\,\dd s_h$.
++
++For the family
+ $g_t=e^{2t\cdot f}g$, where $f=(f_1,\ldots,f_m)$ and
+ $t\cdot f=\sum_i t_i f_i$, we apply this argument in each
+ coordinate direction at $t$ to obtain
+diff --git a/sections/06-selection/20-selection.tex b/sections/06-selection/20-selection.tex
+index c08a65b..2c408eb 100644
+--- a/sections/06-selection/20-selection.tex
++++ b/sections/06-selection/20-selection.tex
+@@ -1,7 +1,6 @@
+ \subsection{Selection by conformal variation}\label{sec:conformal-selection}
+-We may now assume $\chi(M)<0$. We choose the classes using the
+-current $C_g$ of the original metric and keep them fixed as the
+-metric varies.
++We may now assume $\chi(M)<0$. We choose the classes and
++their weights using $C_g$ and hold both fixed as we vary the metric.
+ 
+ \begin{proposition}\label{prop:selection}
+ Each $g\in\mathcal O$ admits metrics $h_j\in\mathcal O$ and
+@@ -25,35 +24,41 @@ and \eqref{eq:conformal-bound},
+  w_n\Len{g_t}(c_n)\longrightarrow
+  \Len{g_t}(C_g)\le\int_M e^{t\cdot f}\,\dd\Ar{g},
+ \]
+-with equality in the bound at zero.
++with equality at $t=0$ by \eqref{eq:crofton}.
+ 
+-Let us first see what we would gain by differentiating at zero.
+-By \eqref{eq:length-variation}, the $t_i$-derivatives of the first
+-and last terms are precisely the quantities we want to compare,
++By \eqref{eq:length-variation}, differentiating the first and last
++expressions in $t_i$ at zero gives
+ $w_n\int_{\gamma_{c_n}(g)} f_i\,\dd s_g$ and
+-$\int_M f_i\,\dd\Ar{g}$. Even uniform convergence would give no
+-control of the derivatives at zero. Here, however, we are free to
+-perturb $g$. We can therefore make the comparison at points
+-$t_n\to0$, provided we use the same $t_n$ for all $m$ functions.
+-Let $t_n$ maximize
++$\int_M f_i\,\dd\Ar{g}$. Even uniform convergence of the
++weighted lengths would not justify differentiating the limit.
++We can, however, compare the derivatives at a nearby parameter,
++provided the same parameter works for all $m$ tests.
++
++Let $t_n$ maximize the continuous function
+ \[
+  Q_n(t)=w_n\Len{g_t}(c_n)-\int_M e^{t\cdot f}\,\dd\Ar{g}-|t|^2
+ \]
+-on $B$. The quadratic term makes zero the unique maximizer of
+-the limiting function.
++on $B$. The quadratic term makes the limiting function strictly
++negative away from zero.
+ 
+-To see that $t_n\to0$, pass to any subsequence along which
+-$t_n\to a$. Comparing lengths in $g_{t_n}$ and $g_a$ and taking
+-infima over $c_n$, we obtain
++Suppose $t_n\to a\in B$ along a subsequence. We know the limit of
++$w_n\Len{g_a}(c_n)$ since $a$ is fixed. The ratio of the line
++elements for $g_{t_n}$ and $g_a$ is $e^{(t_n-a)\cdot f}$, so
++taking infima over representatives of $c_n$ gives
++\[
++ \left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|
++ \leq\|(t_n-a)\cdot f\|_\infty .
++\]
++Thus $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(C_g)$ along this subsequence.
++Passing to the limit in $Q_n(0)\leq Q_n(t_n)$ gives
+ \[
+- \left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|\le\|(t_n-a)\cdot f\|_\infty .
++ 0\leq\Len{g_a}(C_g)-\int_M e^{a\cdot f}\,\dd\Ar{g}-|a|^2
++ \leq -|a|^2.
+ \]
+-Hence $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(C_g)$ along this subsequence.
+-Since $Q_n(t_n)\ge Q_n(0)\to0$, we have $0\le-|a|^2$.
+-Thus $t_n\to0$, and for large $n$ the maximum lies in the
+-interior of $B$. All $m$ derivatives then vanish at the same point
+-(Figure~\ref{fig:selection}). Setting $\partial_{t_i}Q_n(t_n)=0$ and using
+-\eqref{eq:length-variation}, we find for $1\le i\le m$ that
++Thus every accumulation point is zero. By compactness of $B$,
++$t_n\to0$. For large $n$ all $m$ partial derivatives of $Q_n$
++vanish at the same interior point $t_n$ (Figure~\ref{fig:selection}).
++By \eqref{eq:length-variation} we obtain, for $1\le i\le m$,
+ \begin{equation}\label{eq:moments}
+  w_n\int_{\gamma_{c_n}(g_{t_n})} f_i\,\dd s_{g_{t_n}}
+  =\int_M f_i e^{t_n\cdot f}\,\dd\Ar{g}+2(t_n)_i
+@@ -70,28 +75,33 @@ $g_{t_n}$ works for all $m$ tests.}
+ \label{fig:selection}
+ \end{figure}
+ 
+-Now choose a sequence of smooth real functions dense in $C(M)$
+-for the uniform norm, starting with $1$. For the first $m$ tests
+-take $B$ small enough that every $g_t$ with $t\in B$ differs from
+-$g$ by less than $1/m$ in the first $m$ seminorms defining the
+-smooth topology. Choose $n(m)$ strictly increasing so that the
+-errors in \eqref{eq:moments} are below $1/m$ for all these tests.
+-Set $h_m=g_{t_{n(m)}}$ for this choice of $B$ and tests, and write
+-$\gamma_m=\gamma_{c_{n(m)}}(h_m)$ and
+-$\nu_m=w_{n(m)}\orbmeas{\gamma_m}$. Then $h_m\to g$ smoothly.
+-The test $f_1=1$ shows that the masses converge to $\Ar{g}$.
++Choose a sequence of smooth real functions dense in $C(M)$
++for the uniform norm, starting with $1$. For the first $m$ tests,
++choose $B$ so small that for every $t\in B$ the first $m$
++seminorms of $g_t-g$ defining the smooth topology are below $1/m$.
++Write
++$t_n^{(m)}$ for the maximizers chosen with these tests and
++this ball. Choose $n(m)$ strictly increasing so that the errors
++in \eqref{eq:moments} are below $1/m$ for all $i\le m$. Put
++\[
++ h_m=g_{t_{n(m)}^{(m)}},\qquad
++ \gamma_m=\gamma_{c_{n(m)}}(h_m),\qquad
++ \nu_m=w_{n(m)}\orbmeas{\gamma_m}.
++\]
++Then $h_m\to g$ smoothly. The test $f_1=1$ shows that the masses
++converge to $\Ar{g}$.
+ By uniform approximation and the choice of classes,
+ \[
+  \pi_*\nu_m\rightharpoonup\dd\Ar{g},\qquad
+  w_{n(m)}c_{n(m)}\rightharpoonup C_g .
+ \]
+-Since the masses are bounded, the measures $\nu_m$ are weakly
+-relatively compact on $S^{g_*}M$. Every limit is invariant under
+-the flow and reversal by Lemma~\ref{lem:closed-graph}, and
+-Proposition~\ref{prop:angular} identifies it with
+-$\Liouville{g}/(2\pi)$. The whole sequence therefore converges
+-to this measure. Dividing by the total mass cancels the weights
+-and proves the assertion.
++After radial identification, boundedness of the masses gives
++weak relative compactness on $S^{g_*}M$. By Lemma~\ref{lem:closed-graph}
++every subsequential limit projects to $\dd\Ar{g}$.
++Proposition~\ref{prop:angular} therefore gives
++$\nu_m\rightharpoonup\Liouville{g}/(2\pi)$ for the whole sequence.
++Dividing $\nu_m$ by its mass $w_{n(m)}\Len{h_m}(\gamma_m)$
++cancels the weight and gives the asserted probability limit.
+ \end{proof}
+ 
+ \begin{proof}[Proof of Theorem~\ref{thm:individual}]
+@@ -105,8 +115,10 @@ identification, for $k\ge1$ set
+ where $c$ ranges over nontrivial classes. For fixed $c$ the
+ inequality persists by Lemmas~\ref{lem:closed-graph}
+ and~\ref{lem:unique-minimizer}, so $E_k$ is open.
+-Proposition~\ref{prop:selection} and continuity of
+-$\LiouvilleProb{h}$ imply density in $\mathcal O$.
++For any $g\in\mathcal O$, the orbital probabilities in
++Proposition~\ref{prop:selection} and the measures $\LiouvilleProb{h_j}$
++both converge to $\LiouvilleProb{g}$. Thus $h_j\in E_k$ for
++large $j$, proving density.
+ 
+ Fix $g$ in the residual set $\bigcap_k E_k$ and choose one
+ geodesic for each $k$ satisfying the inequality. Their symmetrized
+diff --git a/sections/06-selection/30-closing.tex b/sections/06-selection/30-closing.tex
+index 3597f23..af539dc 100644
+--- a/sections/06-selection/30-closing.tex
++++ b/sections/06-selection/30-closing.tex
+@@ -4,9 +4,10 @@
+ \begin{proof}[Proof of Theorem~\ref{thm:main}]
+ On $\mathcal C$ intersect the residual set of Theorem~\ref{thm:rigidity}
+ with the one given by the equidistribution result recalled in
+-Remark~\ref{rem:equidistribution}. For each such metric, choose a
+-sequence of closed geodesics equidistributed on $M$.
+-Theorem~\ref{thm:rigidity} gives $\mu_N\rightharpoonup\LiouvilleProb{g}$.
++Remark~\ref{rem:equidistribution}. For each $g$ in the intersection
++we can choose a sequence equidistributed on $M$, and for any such
++sequence Theorem~\ref{thm:rigidity} gives
++$\mu_N\rightharpoonup\LiouvilleProb{g}$.
+ 
+ On the residual subset of $\mathcal O$ in
+ Theorem~\ref{thm:individual} the individual orbital probabilities
+@@ -18,18 +19,20 @@ integrals are uniformly close to the Liouville integral once the
+ initial segment is sufficiently long.
+ 
+ By Lemma~\ref{lem:conjugate-open}, $\mathcal C\cup\mathcal O$
+-is open and dense. A relatively
+-meagre subset of either open set is meagre in $\Met^\infty(M)$.
++is open and dense. A relatively meagre subset of either open
++set is meagre in $\Met^\infty(M)$.
+ Thus the two residual sets together form a residual subset of
+ $\Met^\infty(M)$.
+ \end{proof}
+ 
+ \begin{proof}[Proof of Theorem~\ref{cor:closing-lemma}]
+ Given $g$ and $z=(x,v)\in S^gM$, take $h_j\to g$ smoothly from
+-the residual set in Theorem~\ref{thm:main}. Full support of
+-$\LiouvilleProb{h_j}$ and \eqref{eqn:equidistribution} give density
+-of periodic vectors for $h_j$. By radial identification choose
+-periodic $z_j=(x_j,v_j)\in S^{h_j}M$ of period $T_j>0$ with $z_j\to z$.
++the residual set in Theorem~\ref{thm:main}. For each $j$, every
++nonempty open subset of $S^{h_j}M$ has positive Liouville measure
++and hence positive mass for some average in \eqref{eqn:equidistribution}.
++Both orientations of a closed geodesic give periodic vectors, so
++these vectors are dense. Using radial identification, choose
++$z_j=(x_j,v_j)\in S^{h_j}M$ of period $T_j>0$ with $z_j\to z$ in $TM$.
+ 
+ \begin{figure}[!htb]
+ \centering
+@@ -41,20 +44,23 @@ to $z$ for the pullback metric.}
+ \label{fig:closing}
+ \end{figure}
+ 
+-We now move $x$ to $x_j$ and prescribe the derivative at $x$ to
+-send $v$ to $v_j$. Compare the observation preceding Corollary~4
+-in \cite[p.~363]{Rifford}.
+-In coordinates about $x$ choose a compactly supported cutoff $\chi$
+-equal to one near $x$ and a linear functional $\beta$ with $\beta(v)=1$.
+-Set
++To prescribe the initial vector we use a diffeomorphism close
++to the identity, as in the argument preceding Corollary~4 of
++\cite[p.~363]{Rifford}. Work in a chart about $x$, writing
++$v,v_j$ in its coordinate frame. Choose a compactly supported
++cutoff $\chi$ in the chart, equal to one near $x$, and a linear
++functional $\beta$ with $\beta(v)=1$. Set
+ \[
+  F_j(y)=y+\chi(y)\bigl(x_j-x+\beta(y-x)(v_j-v)\bigr)
+ \]
+-in the chart, extending by the identity. These maps tend smoothly
+-to the identity and hence are diffeomorphisms for large $j$, with
+-$TF_j(z)=z_j$ (Figure~\ref{fig:closing}(a)).
+-Thus $g_j=F_j^*h_j\to g$ smoothly. The isometry
+-$F_j$ makes $z$ a $g_j$-unit vector and conjugates the flows with
+-the same time parameter (Figure~\ref{fig:closing}(b)), so
+-$\geoflow{g_j}{T_j}z=z$.
++and extend by the identity. Then $F_j(x)=x_j$ and
++$D_xF_j(v)=v+\beta(v)(v_j-v)=v_j$ (Figure~\ref{fig:closing}(a)).
++Since $F_j$ tends smoothly to the identity, it is a diffeomorphism
++for large $j$.
++
++Set $g_j=F_j^*h_j$. Then $g_j\to g$ smoothly and
++$F_j:(M,g_j)\to(M,h_j)$ is an isometry. Thus $z$ is a $g_j$-unit
++vector and $TF_j$ conjugates the flows with the same time
++parameter (Figure~\ref{fig:closing}(b)). Since $TF_j(z)=z_j$,
++we have $\geoflow{g_j}{T_j}z=z$.
+ \end{proof}
+diff --git a/sections/07-consequences/10-fixed-metrics.tex b/sections/07-consequences/10-fixed-metrics.tex
+index 2d08158..fa10228 100644
+--- a/sections/07-consequences/10-fixed-metrics.tex
++++ b/sections/07-consequences/10-fixed-metrics.tex
+@@ -1,13 +1,15 @@
+ \subsection{Equidistribution for fixed metrics}\label{sec:fixed-metrics}
+-Fix $g$. Does every sequence equidistributed on $M$ have
+-equidistributed symmetrized lifts? A separate question is whether
+-one can choose a sequence whose individual orbital probabilities
+-converge to $\LiouvilleProb{g}$.
++For a fixed metric $g$, does every sequence equidistributed on $M$
++have equidistributed symmetrized lifts? A second question is whether the
++probability measures on individual closed orbits can approximate
++$\LiouvilleProb{g}$.
+ 
+ For positively curved metrics on $S^2$, Flaminio \cite{Flaminio}
+-showed that the projection determines every even flow-invariant
+-distribution. For any metric on $S^2$ the transport equation determines
+-all angular modes from the zeroth and first modes.
++showed that an even flow-invariant distribution is determined by
++its projection. For an arbitrary metric on $S^2$, the zeroth and
++first modes determine every flow-invariant distribution by the
++argument of Bohr, Lefeuvre and Paternain \cite[Lemma~5.2]{BLP}.
++For measures in $\mathcal P_g$ both modes are prescribed.
+ 
+ \begin{corollary}\label{cor:sphere}
+ Let $M=S^2$ or $\mathbb{RP}^2$. For every smooth metric $g$ on $M$,
+@@ -22,20 +24,20 @@ forces $u_1=0$. By \eqref{eq:fourier},
+ \[
+  \eta_-u_{k+1}=-\eta_+u_{k-1},\qquad k\ge1.
+ \]
+-Thus it suffices to know that $\eta_-$ is injective on each
+-positive mode.
++Since $u$ is real, $u_{-k}=\overline{u_k}$. Thus it suffices to
++prove that $\eta_-$ is injective on each positive mode.
+ 
+-On smooth $k$th modes, $k\ge1$, the kernel identifies with the
+-holomorphic $k$-differentials, which vanish on the sphere
+-\cite[Lemma~2.2(i)]{BLP}. Elliptic regularity on the base gives
+-the same conclusion for distributions. Indeed, in an oriented
+-orthonormal frame the principal symbol on the coefficient is
+-$\xi(e_1)+i\xi(e_2)$ up to a nonzero factor. Induction now gives
+-$u_k=0$ for all $k>0$, and the negative modes vanish by conjugation.
++In an oriented orthonormal frame $(e_1,e_2)$ the operator
++$\eta_-$ on the coefficient of the $k$th mode has principal
++symbol $\xi(e_1)+i\xi(e_2)$ up to a nonzero factor. Hence every
++distribution in its kernel is smooth by elliptic regularity on
++the base. For $k\ge1$ the smooth kernel identifies with the space
++of holomorphic $k$-differentials, which is zero on the sphere
++\cite[Lemma~2.2(i)]{BLP}. The recurrence gives $u_k=0$ for
++every $k\ge2$ by induction.
+ 
+-This argument from \cite[Lemma~5.2]{BLP} uses no curvature
+-assumption. Hence $\mathcal P_g=\{\LiouvilleProb{g}\}$ on $S^2$
+-and, by Lemma~\ref{lem:orientation-lift}, on $\mathbb{RP}^2$.
++Thus $\mathcal P_g=\{\LiouvilleProb{g}\}$ on $S^2$ and, by
++Lemma~\ref{lem:orientation-lift}, on $\mathbb{RP}^2$.
+ In both cases the averages \eqref{eq:averages} therefore converge
+ to $\LiouvilleProb{g}$ by the argument at the end of
+ Section~\ref{sec:preliminaries}.
+@@ -56,6 +58,6 @@ Figure~\ref{fig:equidistribution}(a).
+ For a closed oriented surface of genus at least two with $K_g\leq0$,
+ Rodriguez Hertz, Rodriguez Hertz and Wu \cite[Theorem~1.1]{RRHW}
+ proved ergodicity of the geodesic flow with respect to Liouville
+-measure. Thus $\mathcal P_g=\{\LiouvilleProb{g}\}$ by
+-\cite[Theorem~1.1]{Han}, and again equidistribution on the surface
+-suffices.
++measure. Han's theorem \cite[Theorem~1.1]{Han} then gives
++$\mathcal P_g=\{\LiouvilleProb{g}\}$. Here too every sequence
++equidistributed on the surface has equidistributed symmetrized lifts.
+diff --git a/sections/07-consequences/20-quotient.tex b/sections/07-consequences/20-quotient.tex
+index c6db3d6..32b0b86 100644
+--- a/sections/07-consequences/20-quotient.tex
++++ b/sections/07-consequences/20-quotient.tex
+@@ -1,94 +1,126 @@
+ \subsection{Individual approximation without focal points}\label{sec:quotient}
+-For the second question, suppose $\chi(M)<0$ and $g$ has no
+-focal points. Periodic specification on a quotient of the geodesic
+-flow allows us to approximate $\LiouvilleProb{g}$ by normalized
+-arclength on individual oriented periodic orbits of this same
+-metric, even before symmetrization.
++Suppose $\chi(M)<0$ and $g$ has no focal points. Then
++$\LiouvilleProb{g}$ is a weak limit of normalized arclength
++measures on individual oriented periodic orbits of this same
++metric, even before symmetrization. We shall approximate
++the projected measure by periodic orbit probabilities on a
++quotient and lift these orbits to $S^gM$.
+ 
+ Assume first that $M$ is oriented, so its genus is greater than one.
+ Let $\chi:S^gM\to Y$ be the time-preserving quotient of Gelfert and
+ Ruggiero \cite[Theorem~A and Definition~4.1]{GR}. Write $\psi_t$ for the
+-quotient flow on $Y$ (Figure~\ref{fig:quotient}). This flow on a
+-compact metric space has periodic specification by
+-Mamani \cite[Section~3 and Theorem~6.1]{Mamani}. Indeed, absence of
+-focal points implies absence of conjugate points, and the equivalence
+-relation in \cite[Section~3]{Mamani} is the same one. For the precise
+-timing convention see the end of the proof of that theorem and
+-\cite[Section~6.1, Proposition~6.2]{GR}.
++flow on the compact metric space $Y$ (Figure~\ref{fig:quotient}).
++We shall show that every periodic orbit of $\psi_t$ has a periodic
++lift and that the probability $\lambda=\chi_*\LiouvilleProb{g}$
++has a unique lift.
+ 
+ \begin{figure}[!htb]
+ \centering
+ \input{figures/07-consequences/20-quotient/10-quotient}
+ \caption{The quotient flow.
+-(a) Each marked interval of parallel unit vectors in a flat strip
+-projects to a point of $Y$. (b) The flow carries one fiber to
+-the other in time $t$.}
++(a) Each marked transverse interval of parallel unit vectors in
++a flat strip projects to a single point of $Y$. The blue line
++below the strip represents a piece of a quotient orbit.
++(b) The flow carries one fiber onto the other in time $t$.}
+ \label{fig:quotient}
+ \end{figure}
+ 
+-Two properties of $\chi$ allow us to lift the approximation
+-from $Y$. First, every periodic orbit has a periodic lift.
+-Indeed, the fibers of $\chi$ are singletons or compact intervals. By
++Each fiber of $\chi$ is a point or a compact interval. By
+ \cite[Theorem~3.2, Lemmas~3.4--3.5 and Definition~4.1]{GR},
+ a nontrivial fiber is the projection of a transverse interval of
+ parallel vectors cut out by a horosphere in a maximal flat strip.
+-This projection is injective. A deck transformation identifying
+-two of the vectors would preserve the strip and its longitudinal
+-direction. Its longitudinal shift would be zero since the vectors
+-lie on the same transverse interval. Its action on that interval
+-would then have a fixed point, impossible for a nonidentity deck
+-transformation. If a point of $Y$ has period $T>0$, the time-$T$
+-map preserves its fiber and has a fixed point there by the interval
+-fixed point theorem. In particular the quotient flow has no
+-stationary points, since one would give arbitrarily short positive
+-periods upstairs.
++A deck transformation identifying two such vectors preserves
++the maximal strip and its longitudinal direction. Its longitudinal
++shift is zero since the vectors lie on the same transverse
++interval. It therefore preserves that interval and has a fixed
++point, so it is the identity. This proves injectivity of the
++projection on the interval.
+ 
+-Second, $\chi_*\LiouvilleProb{g}$ has a unique lift. The
+-set of points of $Y$ with nonsingleton fibers is Borel, since
+-the points with fibers of diameter at least $1/n$ form a closed
+-set for each $n$.
+-By \cite[Lemma~3.7 and Corollary~3.8]{GR} its preimage consists
++If $\psi_\tau y=y$ for $\tau>0$, the time-$\tau$ map of the geodesic
++flow preserves $\chi^{-1}(y)$ and hence has a fixed point there.
++The orbit through this point is a periodic lift. In particular,
++$\psi_t$ has no stationary points, since one would give arbitrarily
++short positive periods upstairs.
++
++For uniqueness over $\lambda$, consider the set $E$ of $y\in Y$
++with nonsingleton fibers. It is Borel, since the condition
++$\operatorname{diam}\chi^{-1}(y)\ge1/n$ is closed by compactness.
++By \cite[Lemma~3.7 and Corollary~3.8]{GR}, $\chi^{-1}(E)$ consists
+ of parallel unit vectors tangent to countably many projected
+ periodic flat strips. For each strip these vectors form a
+ two-dimensional set of $\LiouvilleProb{g}$-measure zero. Thus
+-$\chi_*\LiouvilleProb{g}$-almost every fiber is a singleton, proving uniqueness by
+-disintegration.
++$\lambda$-almost every fiber is a singleton, so disintegration
++over $\lambda$ gives $\LiouvilleProb{g}$ as its unique lift.
++
++To approximate $\lambda$ we use periodic specification.
++Since absence of focal points implies absence of conjugate
++points, Mamani's theorem \cite[Theorem~6.1]{Mamani} applies.
++The equivalence relation in \cite[Section~3]{Mamani} is the
++one in \cite[Definition~4.1]{GR}. In the universal cover both
++require the vectors to lie on the same stable horospherical leaf
++and their geodesics to be bi-asymptotic.
+ 
+-It remains to approximate $\chi_*\LiouvilleProb{g}$ by individual periodic orbit
+-probabilities. Fix finitely many continuous test functions,
+-a shadowing tolerance $\delta$ and a corresponding transition
+-time $T>\delta$ (enlarging it merely shortens the required
+-shadowing intervals). For any $L>0$, invariance of $\chi_*\LiouvilleProb{g}$ implies
+-that the vector of test integrals is the mean, with respect to
+-this measure, of the vectors of time averages over intervals of length $L$. By compactness and
+-rational approximation of finite convex weights, we can approximate
+-this mean arbitrarily closely by the average of $k\ge3$ such
+-vectors, allowing repetitions.
++In the absence of focal points the quotient flow is expansive
++and topologically mixing and has a local product structure
++\cite[Theorems~A and~5.1(vii)]{GR}. As it has no stationary
++points, periodic specification also follows directly from
++\cite[Corollary~6.4]{GR}.
++We use the timing convention of \cite[Section~6.1, Proposition~6.2]{GR},
++as in the last step of the proof of \cite[Theorem~6.1]{Mamani}.
++
++Fix finitely many continuous real tests on $Y$, a shadowing
++tolerance $\delta>0$ and a corresponding transition time
++$T>\delta$. Increasing $T$ only shortens the required shadowing
++intervals. For $L>0$ and a test $f$ let
++\[
++ A_L f(y)=\frac1L\int_0^L f(\psi_s y)\,\dd s .
++\]
++By invariance, $\int A_L f\,\dd\lambda=\int f\,\dd\lambda$.
++Thus the vector of test integrals is the mean of the vectors
++$(A_L f(y))_f$. By compactness and rational approximation of
++finite convex weights we can approximate this mean arbitrarily
++closely by the average of the vectors at $k\ge3$ points
++$y_0,\ldots,y_{k-1}$, allowing repetitions.
+ 
+ Apply specification with block endpoints $j(L+T)$, $0\le j\le k$.
+-A periodic orbit shadows the prescribed segments within $\delta$
+-on intervals of length $L$ starting at $j(L+T)+r_j$, $0\le j<k$,
+-with $r_0=0$ and $|r_{j+1}-r_j|<\delta$. The gaps are
+-$T\pm\delta$, and the period differs from $k(L+T)$ by at most
+-$k\delta$. Since $|r_{k-1}|\le(k-1)\delta$, the end of the last
+-interval differs from the period by at most $T+2k\delta$.
+-For a test $f$, the average shadowing error on these intervals
+-is at most its modulus of continuity at $\delta$. The gaps, the
+-final endpoint error and the change of normalization from $kL$
+-to the period contribute at most
++We obtain a point $y$ of period $\tau$ and shifts
++$r_0=0,r_1,\ldots,r_{k-1}$ satisfying
++$|\tau-k(L+T)|\le k\delta$ and $|r_{j+1}-r_j|<\delta$ for
++$0\le j<k-1$. In the metric $d$ on $Y$ we have
++\[
++ d\bigl(\psi_{j(L+T)+r_j+s}y,\psi_s y_j\bigr)<\delta
++ \qquad (0\le s\le L,\ 0\le j<k).
++\]
++The gaps between consecutive shadowing intervals lie in
++$(T-\delta,T+\delta)$. Since
++$|r_{k-1}|\le(k-1)\delta$, the last interval ends within
++$T+2k\delta$ of $\tau$, possibly after $\tau$.
++
++For a test $f$ the average over these intervals differs from
++$k^{-1}\sum_{j=0}^{k-1}A_L f(y_j)$ by at most the modulus of
++continuity of $f$ at $\delta$. To compare with the average
++over $[0,\tau]$, we account for the intervening gaps, the
++discrepancy at the last endpoint and the change of normalization
++from $kL$ to $\tau$. Their total contribution is at most
+ \[
+  \frac{\|f\|_\infty}{kL}
+  \bigl((k-1)(T+\delta)+T+2k\delta+k(T+\delta)\bigr).
+ \]
+-For fixed $\delta$ this tends to zero as $L\to\infty$ uniformly
+-in $k$. We may therefore take $\delta$ small and then $L$ large,
+-regardless of how many segments are needed to approximate the
+-mean. This proves weak approximation on $Y$.
++For fixed $\delta$ this is at most
++$\|f\|_\infty(2T+4\delta)/L$, independently of $k$. We can
++therefore choose $\delta$ small, then $L$ large, before choosing
++the points and their number. Taking
++the first $m$ tests in a countable dense family in $C(Y)$ and
++requiring errors below $1/m$ gives a sequence of periodic orbit
++probabilities converging weakly to $\lambda$.
+ 
+ Lift each periodic orbit using a fixed point of the return to
+ its fiber. Since $\chi$ preserves time, the lifted probabilities
+-project to the prescribed ones. Every weak limit of the lifts
+-projects to $\chi_*\LiouvilleProb{g}$ and hence equals $\LiouvilleProb{g}$ by uniqueness.
+-Compactness then gives convergence. For a nonorientable surface
+-apply the argument to the orientation cover and project its
+-periodic orbits. In either case symmetrization preserves the limit.
++project to the prescribed ones. By continuity of $\chi$ every
++weak limit of the lifts projects to $\lambda$, so uniqueness and
++compactness give convergence to $\LiouvilleProb{g}$.
++For a nonorientable surface apply the argument to the orientation
++cover. Projection preserves time along the orbits and sends the
++normalized Liouville measure upstairs to $\LiouvilleProb{g}$ by
++Lemma~\ref{lem:orientation-lift}. In either case symmetrization
++preserves the limit.

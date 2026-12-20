@@ -1,0 +1,201 @@
+{
+  "shared_interface_sha256": "4c0c012c33b8dee4ec7cf3132b4ea975b735bb940ae09b6269bd10a0f19d2275",
+  "order": [
+    "SmoothBranch",
+    "SeedRecurrence",
+    "SeedRecenter",
+    "SeedPatch",
+    "Seed",
+    "TorusRank",
+    "TorusDensity",
+    "BandDensity",
+    "SeedAudit"
+  ],
+  "modules": {
+    "SmoothBranch": {
+      "sha256": "1fe6ddcfbb0653468bfc90fd72978cf1eea3815a1f49a28d03ff9ac42efaad2d",
+      "imports": [
+        "Grassmannian.Paper.Theorem_1_3.Alternative.ReturnCover",
+        "Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox"
+      ],
+      "local_dependencies": [],
+      "forbidden_tokens": [],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_lines": 41
+    },
+    "SeedRecurrence": {
+      "sha256": "f7dacc52f607a56166e404753f1e3e304841eefa9290c70df1426716e86ffecf",
+      "imports": [
+        "NoWidth.Basic",
+        "Grassmannian.Paper.Preliminaries.LiouvilleAdmissible",
+        "Grassmannian.Geometry.Liouville.Probability",
+        "Mathlib.Dynamics.Ergodic.Conservative",
+        "Mathlib.Analysis.Calculus.MeanValue",
+        "Mathlib.Analysis.Calculus.ContDiff.Basic"
+      ],
+      "local_dependencies": [],
+      "forbidden_tokens": [],
+      "log_sha256": "3ada1fb137d79f64a2152c96ec62938a451c441a767d86f18bb2b145d3662b6b",
+      "source_lines": 111
+    },
+    "SeedRecenter": {
+      "sha256": "39629822bcc801e8fe759ba5761e56ee403a8e5751eddbaffcb8d1b5132f3fa1",
+      "imports": [
+        "SeedRecurrence",
+        "Mathlib.Topology.OpenPartialHomeomorph.Constructions",
+        "Mathlib.Analysis.Calculus.FDeriv.Add",
+        "Mathlib.Topology.Algebra.Group.Basic"
+      ],
+      "local_dependencies": [
+        "SeedRecurrence"
+      ],
+      "forbidden_tokens": [],
+      "log_sha256": "ca8ad8d99a2942657e6ff558e6897208c7dc14c89084beea0aeccefcce37e323",
+      "source_lines": 101
+    },
+    "SeedPatch": {
+      "sha256": "0f379421936420ac9ebd2bae3b212e4e86ff9077758051dd08c2a11871ba739d",
+      "imports": [
+        "SeedRecenter",
+        "Grassmannian.Dynamics.Flow.ReturnConjugacy",
+        "Mathlib.Analysis.Complex.Basic"
+      ],
+      "local_dependencies": [
+        "SeedRecenter"
+      ],
+      "forbidden_tokens": [],
+      "log_sha256": "6d24d4314ce6a4ab6f255aadb15c20fbd05e071e441c91aedd3fbb18eedd9b4d",
+      "source_lines": 57
+    },
+    "Seed": {
+      "sha256": "41c7bbdd6ef95e864528a150554f9af7c82f1b4f5e53e82123ce289094653133",
+      "imports": [
+        "SeedPatch",
+        "SmoothBranch",
+        "Grassmannian.Paper.Theorem_1_3.Alternative.GenericRigidity",
+        "Grassmannian.Analysis.Fourier.WeakInvariance"
+      ],
+      "local_dependencies": [
+        "SeedPatch",
+        "SmoothBranch"
+      ],
+      "forbidden_tokens": [],
+      "log_sha256": "6cc135fabe2079055b87aba81b2322331fba2b3549993a9ecec28c4ac918beeb",
+      "source_lines": 107
+    },
+    "TorusRank": {
+      "sha256": "069b09965587735b52e1b9de2dcbf1f1a375763ccb3a9574591ade038d4ebc98",
+      "imports": [
+        "Grassmannian.Geometry.Jacobi.CotangentTransport",
+        "Grassmannian.Geometry.Surface.JointAction",
+        "Grassmannian.Geometry.OrientationCover.Equivariance",
+        "Grassmannian.Paper.Theorem_1_3.Lemma_3_1.PositiveSolutions",
+        "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas"
+      ],
+      "local_dependencies": [],
+      "forbidden_tokens": [],
+      "log_sha256": "ebeb4328895b1ccf20eb583c5f692cdd15df4ccdd4f6d1c40f9cc1abe8f46134",
+      "source_lines": 337
+    },
+    "TorusDensity": {
+      "sha256": "704f4922eeb073553de541aa2bbbc7a23ea1c7a84c444953eb31524519c65217",
+      "imports": [
+        "TorusRank",
+        "Grassmannian.MeasureTheory.Probability.Borel",
+        "TauCeti.Geometry.Manifold.Riemannian.VolumeDensity.Volume",
+        "Mathlib.MeasureTheory.Function.Jacobian",
+        "Mathlib.Analysis.Fourier.AddCircle",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic",
+        "Mathlib.MeasureTheory.Measure.Haar.Unique",
+        "Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv",
+        "Mathlib.Geometry.Manifold.MFDeriv.NormedSpace"
+      ],
+      "local_dependencies": [
+        "TorusRank"
+      ],
+      "forbidden_tokens": [],
+      "log_sha256": "6eb9cab36d36c11969842cde14b2b30485467f7926eeac153e99187d29adb469",
+      "source_lines": 236
+    },
+    "BandDensity": {
+      "sha256": "21df8e60c27d39eb47cc207231736e65b3d661f5b19f792a8322571a3a3d41c8",
+      "imports": [
+        "NoWidth.Basic",
+        "TorusDensity"
+      ],
+      "local_dependencies": [
+        "TorusDensity"
+      ],
+      "forbidden_tokens": [],
+      "log_sha256": "7ce55d75102ede96c5d311fbb90bba89bb15e2a685f39256ebd8f8f78d9b2280",
+      "source_lines": 65
+    },
+    "SeedAudit": {
+      "sha256": "359dbc01561d2340faad1fad6632b4e666e51cfe547cbb662cb3541e49b3262c",
+      "imports": [
+        "Seed",
+        "BandDensity"
+      ],
+      "local_dependencies": [
+        "Seed",
+        "BandDensity"
+      ],
+      "forbidden_tokens": [],
+      "log_sha256": "8d60b4145a4f2120ac37c28db4048fd293db01ed0b4cb88078eb4d4d006ad855",
+      "source_lines": 40
+    }
+  },
+  "audited_declarations": {
+    "Grassmannian.NoWidth.smooth_lift_param": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grassmannian.NoWidth.dense_recurs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grassmannian.NoWidth.slice_recurs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grassmannian.NoWidth.constant_if_critical_recurrent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grassmannian.NoWidth.seed_at_regular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grassmannian.NoWidth.constant_of_no_seed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grassmannian.NoWidth.free_patch_of_failure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grassmannian.NoWidth.seed_of_failure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grassmannian.NoWidth.Band.central_singular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Grassmannian.NoWidth.Band.no_bounded_density": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Local import order, direct forbidden-token scan, diagnostics and Lean #print axioms. Full project graph is audited separately."
+}

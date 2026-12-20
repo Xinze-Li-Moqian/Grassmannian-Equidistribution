@@ -1,0 +1,178 @@
+﻿unit,part,source,old_paragraph,new_paragraph,old_lines,new_lines,action,reason,old,new
+U002,1,sections/01-introduction/10-related-work.tex,1,1,1–9,1–9,保留,已核对照版本与定稿，段落和源码一致。,"\subsection{Related work\texorpdfstring{\quad{\normalfont\small(Fully AI-generated)}}{}}\label{sec:related-work}
+\subsubsection{The closing problem}\label{sec:closing-problem}
+By Pugh's closing lemma, an arbitrarily small $C^1$ perturbation
+of a vector field can make a prescribed nonstationary recurrent
+point periodic.
+For diffeomorphisms of compact manifolds, Smale
+\cite[Problem~10]{SmaleProblems} asks whether one can make a
+given nonwandering point periodic by arbitrarily small $C^r$
+perturbations for each $r$.","\subsection{Related work\texorpdfstring{\quad{\normalfont\small(Fully AI-generated)}}{}}\label{sec:related-work}
+\subsubsection{The closing problem}\label{sec:closing-problem}
+By Pugh's closing lemma, an arbitrarily small $C^1$ perturbation
+of a vector field can make a prescribed nonstationary recurrent
+point periodic.
+For diffeomorphisms of compact manifolds, Smale
+\cite[Problem~10]{SmaleProblems} asks whether one can make a
+given nonwandering point periodic by arbitrarily small $C^r$
+perturbations for each $r$."
+U002,2,sections/01-introduction/10-related-work.tex,2,2,11–15,11–15,保留,已核对照版本与定稿，段落和源码一致。,"For a fixed negatively curved metric, the Anosov closing lemma
+\cite{Anosov} gives a periodic orbit shadowing a sufficiently
+long orbit segment with endpoints close in $S^gM$. In
+Theorem~\ref{cor:closing-lemma} we prescribe the initial vector
+and vary the metric.","For a fixed negatively curved metric, the Anosov closing lemma
+\cite{Anosov} gives a periodic orbit shadowing a sufficiently
+long orbit segment with endpoints close in $S^gM$. In
+Theorem~\ref{cor:closing-lemma} we prescribe the initial vector
+and vary the metric."
+U002,3,sections/01-introduction/10-related-work.tex,3,3,17–24,17–24,保留,已核对照版本与定稿，段落和源码一致。,"On a closed Riemannian surface, Irie \cite[Theorem~1.5]{IrieDensity}
+proved that for a generic conformal factor the union of the closed
+geodesics is dense in the surface. Density in the unit tangent
+bundle requires control of directions as well. Burns and Matveev
+\cite[Question~8.3.3]{BM} asked whether periodic vectors are dense
+for a dense set of metrics on a closed manifold. On surfaces
+Cristofaro-Gardiner \cite[Question~8.5(1)]{CG} asked for this
+property for $C^\infty$-generic Riemannian metrics.","On a closed Riemannian surface, Irie \cite[Theorem~1.5]{IrieDensity}
+proved that for a generic conformal factor the union of the closed
+geodesics is dense in the surface. Density in the unit tangent
+bundle requires control of directions as well. Burns and Matveev
+\cite[Question~8.3.3]{BM} asked whether periodic vectors are dense
+for a dense set of metrics on a closed manifold. On surfaces
+Cristofaro-Gardiner \cite[Question~8.5(1)]{CG} asked for this
+property for $C^\infty$-generic Riemannian metrics."
+U002,4,sections/01-introduction/10-related-work.tex,4,4,26–35,26–35,保留,已核对照版本与定稿，段落和源码一致。,"Chen \cite[Theorem~1.1]{Chen} proved a $C^\infty$-closing lemma
+for closed Finsler surfaces, with reversible perturbations in
+the reversible case.
+Irie \cite[Theorem~1.1 and Corollary~1.4]{Irie} proved
+equidistribution of periodic Reeb orbits, weighted by period,
+for generic contact forms defining a fixed cooriented contact
+structure on a closed three-manifold. Liu and Liu \cite[pp.~3--4]{LiuLiu}
+discuss testing against even functions on the unit cotangent
+bundle for generic symmetric Finsler metrics. Genericity in these
+larger spaces need not persist upon restriction to Riemannian metrics.","Chen \cite[Theorem~1.1]{Chen} proved a $C^\infty$-closing lemma
+for closed Finsler surfaces, with reversible perturbations in
+the reversible case.
+Irie \cite[Theorem~1.1 and Corollary~1.4]{Irie} proved
+equidistribution of periodic Reeb orbits, weighted by period,
+for generic contact forms defining a fixed cooriented contact
+structure on a closed three-manifold. Liu and Liu \cite[pp.~3--4]{LiuLiu}
+discuss testing against even functions on the unit cotangent
+bundle for generic symmetric Finsler metrics. Genericity in these
+larger spaces need not persist upon restriction to Riemannian metrics."
+U002,5,sections/01-introduction/10-related-work.tex,5,5,37–48,37–48,保留,已核对照版本与定稿，段落和源码一致。,"\subsubsection{The Weyl law and equidistribution}\label{sec:weyl-law}
+The min--max approach to equidistribution grew out of work on
+Yau's conjecture \cite[Problem~88]{Yau} that every closed Riemannian
+three-manifold contains infinitely many closed immersed minimal
+surfaces. In ambient dimensions three through seven, Marques and
+Neves \cite{MN} proved that every closed manifold of positive
+Ricci curvature contains infinitely many closed embedded
+minimal hypersurfaces.
+Their proof builds on Almgren's work on spaces of cycles
+\cite{Almgren}, the Almgren--Pitts min--max theory \cite{Pitts}
+and the regularity theory of Schoen and Simon \cite{SS}.
+Song \cite{Song} removed the curvature assumption.","\subsubsection{The Weyl law and equidistribution}\label{sec:weyl-law}
+The min--max approach to equidistribution grew out of work on
+Yau's conjecture \cite[Problem~88]{Yau} that every closed Riemannian
+three-manifold contains infinitely many closed immersed minimal
+surfaces. In ambient dimensions three through seven, Marques and
+Neves \cite{MN} proved that every closed manifold of positive
+Ricci curvature contains infinitely many closed embedded
+minimal hypersurfaces.
+Their proof builds on Almgren's work on spaces of cycles
+\cite{Almgren}, the Almgren--Pitts min--max theory \cite{Pitts}
+and the regularity theory of Schoen and Simon \cite{SS}.
+Song \cite{Song} removed the curvature assumption."
+U002,6,sections/01-introduction/10-related-work.tex,6,6,50–59,50–59,保留,已核对照版本与定稿，段落和源码一致。,"The dependence of the widths on local changes of the metric
+gives information about where the hypersurfaces lie.
+Gromov \cite{Gromov} and Guth \cite{Guth} established the order
+of growth of the widths. Liokumovich, Marques and Neves \cite{LMN}
+determined the leading term, proving Gromov's conjectured Weyl law
+for the volume spectrum. Varying the metric in this law, Irie,
+Marques and Neves \cite{IMN} proved density of minimal hypersurfaces
+for generic metrics in dimensions three through seven. In the
+same setting Marques, Neves and Song \cite{MNS} proved
+equidistribution with each hypersurface weighted by its area.","The dependence of the widths on local changes of the metric
+gives information about where the hypersurfaces lie.
+Gromov \cite{Gromov} and Guth \cite{Guth} established the order
+of growth of the widths. Liokumovich, Marques and Neves \cite{LMN}
+determined the leading term, proving Gromov's conjectured Weyl law
+for the volume spectrum. Varying the metric in this law, Irie,
+Marques and Neves \cite{IMN} proved density of minimal hypersurfaces
+for generic metrics in dimensions three through seven. In the
+same setting Marques, Neves and Song \cite{MNS} proved
+equidistribution with each hypersurface weighted by its area."
+U002,7,sections/01-introduction/10-related-work.tex,7,7,61–74,61–74,保留,已核对照版本与定稿，段落和源码一致。,"On a closed surface the Weyl law takes the form
+\[
+                 \omega_p\sim\sqrt{\pi p\Ar{g}}\qquad(p\to\infty).
+\]
+Chodosh and Mantoulidis \cite[Theorem~1.2 and Corollary~1.5]{CM}
+computed the constant and showed that each width is a sum of
+lengths of distinct primitive closed geodesics with positive
+integer multiplicities. Li and Staffa \cite{LiStaffa} used this
+description and the Weyl law to prove the equidistribution result
+on $M$ recalled in Remark~\ref{rem:equidistribution}. Liu and Liu
+\cite{LiuLiu} obtained the surface result using spectral invariants
+from embedded contact homology. For stationary geodesic nets in
+three-manifolds, Li and Staffa \cite[Theorem~1.2]{LiStaffa} used
+the Weyl law for one-cycles of Guth and Liokumovich \cite{GL}.","On a closed surface the Weyl law takes the form
+\[
+                 \omega_p\sim\sqrt{\pi p\Ar{g}}\qquad(p\to\infty).
+\]
+Chodosh and Mantoulidis \cite[Theorem~1.2 and Corollary~1.5]{CM}
+computed the constant and showed that each width is a sum of
+lengths of distinct primitive closed geodesics with positive
+integer multiplicities. Li and Staffa \cite{LiStaffa} used this
+description and the Weyl law to prove the equidistribution result
+on $M$ recalled in Remark~\ref{rem:equidistribution}. Liu and Liu
+\cite{LiuLiu} obtained the surface result using spectral invariants
+from embedded contact homology. For stationary geodesic nets in
+three-manifolds, Li and Staffa \cite[Theorem~1.2]{LiStaffa} used
+the Weyl law for one-cycles of Guth and Liokumovich \cite{GL}."
+U002,8,sections/01-introduction/10-related-work.tex,8,8,76–92,76–92,保留,已核对照版本与定稿，段落和源码一致。,"To see how normalized area enters the surface result, compare
+the length of a fixed curve with the leading term in the Weyl law.
+For $g_s=e^{2sf}g$ and a closed $g$-geodesic $\gamma$ parametrized
+by arclength,
+\[
+ \left.\frac{\dd}{\dd s}\right|_{s=0}\log\Len{g_s}(\gamma)
+   =\frac{1}{\Len{g}(\gamma)}\int_0^{\Len{g}(\gamma)} f(\gamma(t))\,\dd t,
+ \qquad
+ \left.\frac{\dd}{\dd s}\right|_{s=0}\log\sqrt{\Ar{g_s}}
+   =\frac{1}{\Ar{g}}\int_M f\,\dd\Ar{g}.
+\]
+Both averages test only position. For a general variation with
+$\dot g_0=h$, the integrand in the first variation of length is
+$\tfrac12 h_x(v,v)$ at a unit tangent vector $(x,v)$. On the unit
+circle at $x$, such a quadratic function has only the Fourier modes
+$0$ and $\pm2$. A continuous function of an unoriented tangent
+line can have all even modes.","To see how normalized area enters the surface result, compare
+the length of a fixed curve with the leading term in the Weyl law.
+For $g_s=e^{2sf}g$ and a closed $g$-geodesic $\gamma$ parametrized
+by arclength,
+\[
+ \left.\frac{\dd}{\dd s}\right|_{s=0}\log\Len{g_s}(\gamma)
+   =\frac{1}{\Len{g}(\gamma)}\int_0^{\Len{g}(\gamma)} f(\gamma(t))\,\dd t,
+ \qquad
+ \left.\frac{\dd}{\dd s}\right|_{s=0}\log\sqrt{\Ar{g_s}}
+   =\frac{1}{\Ar{g}}\int_M f\,\dd\Ar{g}.
+\]
+Both averages test only position. For a general variation with
+$\dot g_0=h$, the integrand in the first variation of length is
+$\tfrac12 h_x(v,v)$ at a unit tangent vector $(x,v)$. On the unit
+circle at $x$, such a quadratic function has only the Fourier modes
+$0$ and $\pm2$. A continuous function of an unoriented tangent
+line can have all even modes."
+U002,9,sections/01-introduction/10-related-work.tex,9,9,94–101,94–101,保留,已核对照版本与定稿，段落和源码一致。,"De Rosa and Halavati \cite[Theorem~1.3]{DRH} proved an anisotropic
+equidistribution result in ambient dimensions three through six.
+With the metric fixed, they obtain joint equidistribution of
+points and tangent hyperplanes by averaging over hypersurfaces
+stationary for integrands $F_j$ converging smoothly to the area
+integrand. Theorem~\ref{thm:main} gives joint equidistribution
+of points and unoriented tangent lines for closed geodesics of a
+single generic Riemannian metric.","De Rosa and Halavati \cite[Theorem~1.3]{DRH} proved an anisotropic
+equidistribution result in ambient dimensions three through six.
+With the metric fixed, they obtain joint equidistribution of
+points and tangent hyperplanes by averaging over hypersurfaces
+stationary for integrands $F_j$ converging smoothly to the area
+integrand. Theorem~\ref{thm:main} gives joint equidistribution
+of points and unoriented tangent lines for closed geodesics of a
+single generic Riemannian metric."

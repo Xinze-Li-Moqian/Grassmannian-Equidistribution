@@ -1,0 +1,121 @@
+\subsection{Selection by conformal variation}
+We may now assume $\chi(M)<0$. We choose the classes using the
+current $C_g$ of the original metric and keep them fixed as the
+metric varies.
+
+\begin{proposition}\label{prop:selection}
+Each $g\in\mathcal O$ admits metrics $h_j\in\mathcal O$ and
+closed $h_j$-geodesics $\gamma_j$ with
+\[
+ h_j\longrightarrow g\ \text{smoothly},\qquad
+ (\rho_{h_j}^{-1})_*
+ \left(\frac{\orbmeas{\gamma_j}}{\Len{h_j}(\gamma_j)}\right)
+ \rightharpoonup(\rho_g^{-1})_*\LiouvilleProb{g}.
+\]
+\end{proposition}
+\begin{proof}
+By Section~\ref{sec:current}, choose classes $c_n$ and weights
+$w_n>0$ with $w_nc_n\rightharpoonup C_g$. Fix smooth real test
+functions $f_1,\ldots,f_m$ with $f_1=1$. Take a closed ball $B$
+of positive radius centered at zero in $\R^m$ so small that
+$g_t\in\mathcal O$ on a neighborhood of $B$. For each fixed
+$t\in B$, by \eqref{eq:length-current}, continuity of intersection
+and \eqref{eq:conformal-bound},
+\[
+ w_n\Len{g_t}(c_n)\longrightarrow
+ \Len{g_t}(C_g)\le\int_M e^{t\cdot f}\,\dd\Ar{g},
+\]
+with equality in the bound at zero.
+
+Let us first see what we would gain by differentiating at zero.
+By \eqref{eq:length-variation}, the $t_i$-derivatives of the first
+and last terms are precisely the quantities we want to compare,
+$w_n\int_{\gamma_{c_n}(g)} f_i\,\dd s_g$ and
+$\int_M f_i\,\dd\Ar{g}$. Even uniform convergence would give no
+control of the derivatives at zero. Here, however, we are free to
+perturb $g$. We can therefore make the comparison at points
+$t_n\to0$, provided we use the same $t_n$ for all $m$ functions.
+Let $t_n$ maximize
+\[
+ Q_n(t)=w_n\Len{g_t}(c_n)-\int_M e^{t\cdot f}\,\dd\Ar{g}-|t|^2
+\]
+on $B$. The quadratic term makes zero the unique maximizer of
+the limiting function.
+
+To see that $t_n\to0$, pass to any subsequence along which
+$t_n\to a$. Comparing lengths in $g_{t_n}$ and $g_a$ and taking
+infima over $c_n$, we obtain
+\[
+ \left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|\le\|(t_n-a)\cdot f\|_\infty .
+\]
+Hence $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(C_g)$ along this subsequence.
+Since $Q_n(t_n)\ge Q_n(0)\to0$, we have $0\le-|a|^2$.
+Thus $t_n\to0$, and for large $n$ the maximum lies in the
+interior of $B$. All $m$ derivatives then vanish at the same point
+(Figure~\ref{fig:selection}). Setting $\partial_{t_i}Q_n(t_n)=0$ and using
+\eqref{eq:length-variation}, we find for $1\le i\le m$ that
+\begin{equation}\label{eq:moments}
+ w_n\int_{\gamma_{c_n}(g_{t_n})} f_i\,\dd s_{g_{t_n}}
+ =\int_M f_i e^{t_n\cdot f}\,\dd\Ar{g}+2(t_n)_i
+ \longrightarrow\int_M f_i\,\dd\Ar{g}.
+\end{equation}
+
+\begin{figure}[!htb]
+\centering
+\input{figures/06-selection/20-selection/10-selection}
+\caption{Selection by conformal variation.
+(a) An interior maximum for two parameters (schematic).
+No concavity is needed. (b) In~\eqref{eq:moments} the same metric
+$g_{t_n}$ works for all $m$ tests.}
+\label{fig:selection}
+\end{figure}
+
+Now choose a sequence of smooth real functions dense in $C(M)$
+for the uniform norm, starting with $1$. For the first $m$ tests
+take $B$ small enough that every $g_t$ with $t\in B$ differs from
+$g$ by less than $1/m$ in the first $m$ seminorms defining the
+smooth topology. Choose $n(m)$ strictly increasing so that the
+errors in \eqref{eq:moments} are below $1/m$ for all these tests.
+Set $h_m=g_{t_{n(m)}}$ for this choice of $B$ and tests, and write
+$\gamma_m=\gamma_{c_{n(m)}}(h_m)$ and
+$\nu_m=w_{n(m)}\orbmeas{\gamma_m}$. Then $h_m\to g$ smoothly.
+The test $f_1=1$ shows that the masses converge to $\Ar{g}$.
+By uniform approximation and the choice of classes,
+\[
+ \pi_*\nu_m\rightharpoonup\dd\Ar{g},\qquad
+ w_{n(m)}c_{n(m)}\rightharpoonup C_g .
+\]
+Since the masses are bounded, the measures $\nu_m$ are weakly
+relatively compact on $S^{g_*}M$. Every limit is invariant under
+the flow and reversal by Lemma~\ref{lem:closed-graph}, and
+Proposition~\ref{prop:angular} identifies it with
+$\Liouville{g}/(2\pi)$. The whole sequence therefore converges
+to this measure. Dividing by the total mass cancels the weights
+and proves the assertion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:individual}]
+We now fix the metric by a Baire category argument. Using radial
+identification, for $k\ge1$ set
+\[
+ E_k=\bigcup_c\left\{h\in\mathcal O:
+ d_w\left(\frac{\orbmeas{\gamma_c(h)}}{\Len{h}(c)},
+              \LiouvilleProb{h}\right)<1/k\right\},
+\]
+where $c$ ranges over nontrivial classes. For fixed $c$ the
+inequality persists by Lemmas~\ref{lem:closed-graph}
+and~\ref{lem:unique-minimizer}, so $E_k$ is open.
+Proposition~\ref{prop:selection} and continuity of
+$\LiouvilleProb{h}$ imply density in $\mathcal O$.
+
+Fix $g$ in the residual set $\bigcap_k E_k$ and choose one
+geodesic for each $k$ satisfying the inequality. Their symmetrized
+probabilities converge to $\LiouvilleProb{g}$. As in the proof of
+Lemma~\ref{lem:unique-minimizer}, a geometric image determines
+the orbit up to reversal and iteration, hence determines its
+symmetrized probability. This probability is singular with respect
+to $\LiouvilleProb{g}$, so no image can recur infinitely often.
+Pass to a subsequence with pairwise distinct images and take
+primitive representatives. This preserves \eqref{eq:individual}.
+\end{proof}
+

@@ -1,0 +1,2138 @@
+﻿id,unit,topic,operation,old_source,old_lines,old_page_y_bp,new_source,new_lines,new_page_y_bp,reason,before,after
+10-1,U010,从唯一性推出均布,重排,sections/04-rigidity/00-opening.tex,1–15,16 (330.0–433.0),sections/04-rigidity/00-opening.tex,1–19,16 (358.9–516.7),把定理 1.3 的量词和结论置于首句。从 §2 用弱紧性排除所有其他聚点。KKW 与 Han 讨论的投影唯一性保留在反演假设之前。,"If $\mu\in\Prob(S^gM)$ is flow invariant and $\pi_\#\mu=\dd\Ar{g}/\Ar{g}$, must
+$\mu=\LiouvilleProb{g}$?
+
+Katok, Knieper and Weiss \cite[Conjecture~3]{KKW} conjectured
+that the answer is yes on every compact negatively curved manifold,
+with normalized volume in place of normalized area.
+Han \cite[Theorem~1.1]{Han} proved this uniqueness on complete
+oriented surfaces of finite area whose geodesic flow is ergodic
+with respect to Liouville measure.
+
+Every weak limit $\mu$ of the symmetrized orbital averages
+in \eqref{eq:averages} has the additional symmetry $R_\#\mu=\mu$.
+Under this symmetry we prove uniqueness for a Baire-generic
+$g\in\mathcal C$, without assuming ergodicity
+(Theorem~\ref{thm:rigidity}).","Our aim is to prove that for a Baire-generic $g\in\mathcal C$,
+\[
+                   \mathcal P_g=\{\LiouvilleProb{g}\}.
+\]
+This suffices for Theorem~\ref{thm:rigidity}. Indeed, for any
+sequence equidistributed on $M$, every subsequential limit of
+the averages \eqref{eq:averages} belongs to $\mathcal P_g$
+by Section~\ref{sec:preliminaries}. Uniqueness and compactness
+then give convergence of the whole sequence to $\LiouvilleProb{g}$.
+
+One can ask whether flow invariance and projection to normalized
+area alone determine the measure. Katok, Knieper and Weiss
+\cite[Conjecture~3]{KKW} conjectured this for compact negatively
+curved manifolds, with normalized volume in place of area.
+Han \cite[Theorem~1.1]{Han} proved it for complete oriented
+surfaces of finite area with ergodic Liouville measure.
+Here the symmetrization in \eqref{eq:orbital} gives us the
+additional invariance under velocity reversal. We make no
+ergodicity assumption."
+10-2,U010,充分判据的证明路线,展开,,,,sections/04-rigidity/00-opening.tex,21–28,16 (520.0–582.5),先把正频分布在共轭点区域上的解析性与全局传播分开。判据需要一条双曲轨道及横截同宿点。,,"The proof has two parts. In Sections~\ref{sec:analytic-regularity}--\ref{sec:local-rigidity}
+we give a criterion for uniqueness on an oriented surface.
+For a real-analytic metric the positive Fourier modes of
+$\mu\in\mathcal P_g$ sum to an analytic function on $\mathcal K_g$.
+Near a hyperbolic periodic orbit in this set, a transverse
+homoclinic intersection forces the sum to be constant. Its
+one-sided Fourier expansion then propagates constancy beyond
+$\mathcal K_g$ (Proposition~\ref{prop:analytic})."
+10-3,U010,在任一非空开集中构造,展开,,,,sections/04-rigidity/00-opening.tex,30–38,16 (584.0–660.0),第二部分明确先在光滑类中取得构型，再解析逼近，必要时上覆盖，最后由闭图把稠密加强为泛性。,,"In Sections~\ref{sec:dynamics} and~\ref{sec:density} we construct
+such metrics densely. We first work with smooth metrics, for
+which genericity gives us control of the return map even when
+the orbit supplied by Corollary~\ref{cor:negative} is elliptic.
+Once we have a hyperbolic orbit and a transverse homoclinic
+intersection, we retain both under analytic approximation.
+For nonorientable $M$ we apply the criterion on the orientation
+cover. The closed graph property of $g\mapsto\mathcal P_g$
+then allows us to pass from density to genericity on $M$."
+11-1,U011,支撑包含给出的信息,重写,sections/04-rigidity/10-regularity.tex,1–7,16 (442.0–506.0),sections/04-rigidity/10-regularity.tex,1–6,16 (671.6–722.1),区分在开集上的正质量和该质量的精确值。支撑包含不足以给出唯一性。,"\subsection{Analytic regularity}\label{sec:analytic-regularity}
+By Proposition~\ref{prop:support}, every $\mu\in\mathcal P_g$ has
+$\mathcal K_g\subseteq\supp\mu$. For an analytic metric on an
+oriented surface, we shall prove that the sum of the positive
+angular modes of $\mu$ is analytic on $\mathcal K_g$. A hyperbolic
+periodic orbit there with a transverse homoclinic will then force
+this sum to be locally constant.","\subsection{Analytic regularity}\label{sec:analytic-regularity}
+Proposition~\ref{prop:support} gives
+$\mathcal K_g\subseteq\supp\mu$ for every $\mu\in\mathcal P_g$.
+This inclusion tells us which open sets must have positive mass,
+but gives no value for that mass. To recover $\mu$ we return to
+the Fourier decomposition of Section~\ref{sec:fourier}."
+11-2,U011,正频和与零模,前移,sections/04-rigidity/30-local-rigidity.tex,10–22,20 (558.0–671.4),sections/04-rigidity/10-regularity.tex,8–19,17 (73.8–177.7),从 命题 4.4 的证明首段移来正频约化。写明 μₖ=Pₖμ，常值等于其零模，分布 1 对应归一化概率。,"Let $\mu\in\mathcal P_g$ and set
+\[
+    u=\frac{F-1}{2}=\sum_{k\geq1}\mu_k,
+\]
+where $F$ is given by Lemma~\ref{lem:positive-modes}.
+By construction,
+\[
+    Xu=0,\qquad u_0=0,\qquad \mu=1+2\Real u.
+\]
+Thus it suffices to show that $u$ is constant on $S^gM$.
+Indeed, if $u\equiv c$, then $c=u_0=0$, and consequently
+$\mu=1$, which represents the normalized Liouville measure
+$\LiouvilleProb{g}$.","Suppose $M$ is oriented. For $\mu\in\mathcal P_g$ take $F$ as in
+\eqref{eq:positive-modes} with $f=\mu$ and set
+\[
+ u=\frac{F-1}{2}=\sum_{k\ge1}\mu_k,\qquad \mu_k=P_k\mu.
+\]
+By Lemma~\ref{lem:positive-modes},
+\[
+             Xu=0,\qquad u_0=0,\qquad \mu=1+2\Real u.
+\]
+Thus it suffices to prove that $u$ is constant on $S^gM$.
+A constant agrees with its zeroth mode, so it would be zero,
+and $1$ represents $\LiouvilleProb{g}$ in our pairing."
+11-3,U011,为什么要先求正则性,展开,,,,sections/04-rigidity/10-regularity.tex,21–27,17 (179.9–241.3),轨道渐近只能比较有点值的代表。先从条件概率回收一致界，再引入解析引理。,,"At this stage $u$ is only a distribution. In particular, we
+cannot yet compare its values on two asymptotic orbits. We do
+know that the angular coefficients of $\mu$ have modulus at most
+one almost everywhere, by the disintegration in
+\eqref{eq:disintegration}. For an analytic metric this bound
+and the sign of the frequencies give the following regularity
+precisely where the three-time argument applies."
+11-4,U011,引理 4.1 的估计目标,重写,sections/04-rigidity/10-regularity.tex,9–23,16 (515.6–620.3),sections/04-rigidity/10-regularity.tex,29–43,17 (250.3–352.3),陈述逐字保留。证明先确定目标为横向变量的 Fourier 估计，角变量承担分部积分。,"\begin{lemma}\label{lem:analytic}
+Let $g$ be a real-analytic metric on a closed oriented surface.
+Suppose $u\in\mathcal D'(S^gM)$ satisfies $Xu=0$ and in every
+local oriented analytic angular chart
+\[
+ u(y,\theta)=\sum_{k\ge1}a_k(y)e^{ik\theta},
+ \qquad \sup_{k\ge1}\|a_k\|_{L^\infty(K)}<\infty
+\]
+for each compact subset $K$ of the base chart.
+Then $u$ is real analytic on $\mathcal K_g$.
+\end{lemma}
+\begin{proof}
+The key is to use the positive dependence from
+Lemma~\ref{lem:three-times} to obtain a nonstationary phase
+for all positive modes simultaneously.","\begin{lemma}\label{lem:analytic}
+Let $g$ be a real-analytic metric on a closed oriented surface.
+Suppose $u\in\mathcal D'(S^gM)$ satisfies $Xu=0$ and in every
+local oriented analytic angular chart
+\[
+ u(y,\theta)=\sum_{k\ge1}a_k(y)e^{ik\theta},
+ \qquad \sup_{k\ge1}\|a_k\|_{L^\infty(K)}<\infty
+\]
+for each compact subset $K$ of the base chart.
+Then $u$ is real analytic on $\mathcal K_g$.
+\end{lemma}
+\begin{proof}
+Flow invariance reduces the problem to two transverse variables.
+We shall estimate the Fourier transform in those variables by
+integrating in the fiber angle."
+11-5,U011,流盒中的两个横向变量,保留,sections/04-rigidity/10-regularity.tex,25–33,16 (622.0–696.2),sections/04-rigidity/10-regularity.tex,45–53,17 (354.0–426.1),流盒中 b 只依赖横坐标，零积分测试的原函数有紧支撑，故局部化的是 bf。,"Fix $z\in\mathcal K_g$. In an analytic flow box $(r,x)$ about
+$z$, with $x$ in a disk in $\R^2$, we have
+\[
+ X=\partial_r,\qquad \dd\LiouvilleProb{g}=b(x)\,\dd r\,\dd x,\qquad u=f(x),
+\]
+where $b$ is positive and analytic. Indeed, $\LiouvilleProb{g}$ and $u$ are
+invariant under the flow. Any test with zero integral in $r$
+for each $x$ is the $r$-derivative of a compactly supported test,
+so $u$ acts by pairing $bf$ with the integral of the test in $r$.","Fix $z\in\mathcal K_g$. In an analytic flow box $(r,x)$ about
+$z$, with $x$ in a disk in $\R^2$, we have
+\[
+ X=\partial_r,\qquad \dd\LiouvilleProb{g}=b(x)\,\dd r\,\dd x,\qquad u=f(x),
+\]
+where $b$ is positive and analytic. Indeed, $\LiouvilleProb{g}$ and $u$ are
+invariant under the flow. Any test with zero integral in $r$
+for each $x$ is the $r$-derivative of a compactly supported test,
+so $u$ acts by pairing $bf$ with the integral of the test in $r$."
+11-6,U011,相位与角导数,展开,sections/04-rigidity/10-regularity.tex,35–42,16 (698.0–722.7) · 17 (73.2–97.6),sections/04-rigidity/10-regularity.tex,55–67,17 (427.9–523.7),"把角导数 k−〈ξ,∂θxₜ〉紧接在相位之后。系数在底变量只可测，不能据此对 y 求导。","To estimate the Fourier transform of a localization of $bf$ at
+$0\ne\xi\in(\R^2)^*$, we would like to integrate by parts in $\theta$, since
+the coefficients $a_k(y)$ need only be measurable. Transporting
+the test by $\geoflow{g}{t}$ gives the phase $k\theta-\langle\xi,x_t\rangle$,
+where $x_t$ is the second component of
+$R_t=(r,x)\circ\geoflow{g}{-t}$. It therefore suffices
+to choose $t$ with $\langle\xi,\partial_\theta x_t\rangle<0$ to avoid
+stationary points for all $k\ge1$ at once.","Consider a transverse frequency $0\ne\xi\in(\R^2)^*$.
+In an angular chart $(y,\theta)$ the coefficients $a_k(y)$ need
+only be measurable, so we can integrate by parts only in $\theta$.
+Flow invariance allows us to transport the test to a chart about
+$\geoflow{g}{t}z$. Writing $R_t=(r,x)\circ\geoflow{g}{-t}$ and
+denoting its transverse component by $x_t$, we obtain the phase
+\[
+ k\theta-\langle\xi,x_t\rangle,\qquad
+ \partial_\theta(k\theta-\langle\xi,x_t\rangle)
+       = k-\langle\xi,\partial_\theta x_t\rangle .
+\]
+A negative pairing therefore makes the phase nonstationary for
+every $k\ge1$ with the same choice of $t$."
+11-7,U011,按方向选取时刻,展开,sections/04-rigidity/10-regularity.tex,44–61,17 (98.8–226.1),sections/04-rigidity/10-regularity.tex,69–87,17 (527.6–665.1),先在三时刻上取最小，再在方向上取最大。时间随频率方向选，三个矩形先固定，时间不随 k 变。,"Let $E=\{s,t_-,t_+\}$ be as in Lemma~\ref{lem:three-times}.
+Since $\dd x_z$ maps onto $\R^2$ with kernel $\R X(z)$,
+each unit covector $\omega\in(\R^2)^*$ pulls back to a nonzero
+covector $\xi_\omega=(\dd x_z)^*\omega$ annihilating $X(z)$. By
+Lemmas~\ref{lem:jacobi-transport} and~\ref{lem:three-times},
+\[
+ \langle\omega,\partial_\theta x_t(\geoflow{g}{t} z)\rangle
+       =\xi_\omega(Y_t(z))<0\qquad\text{for some }t\in E.
+\]
+The minimum over $E$ is continuous in $\omega$, so its maximum
+on the unit circle is $-2c<0$. For each $t\in E$ choose an oriented
+analytic angular rectangle $D_t$ about $\geoflow{g}{t}z$, compactly
+contained in the transported box, on which $\partial_\theta x_t$
+differs from its value at the center by at most $c$ in norm.
+Thus for each $\omega$ any time $t$ minimizing the pairing at
+the center satisfies $\langle\omega,\partial_\theta x_t\rangle\leq-c$
+throughout $D_t$. Shrink the original box so that its closure maps into $D_t$
+under $\geoflow{g}{t}$ for every $t\in E$.","Let $E=\{s,t_-,t_+\}$ be as in Lemma~\ref{lem:three-times}.
+Since $\dd x_z$ maps onto $\R^2$ with kernel $\R X(z)$,
+each unit covector $\omega\in(\R^2)^*$ pulls back to a nonzero
+covector $\xi_\omega=(\dd x_z)^*\omega$ annihilating $X(z)$. By
+Lemmas~\ref{lem:jacobi-transport} and~\ref{lem:three-times},
+\[
+ \langle\omega,\partial_\theta x_t(\geoflow{g}{t} z)\rangle
+       =\xi_\omega(Y_t(z))<0\qquad\text{for some }t\in E.
+\]
+We need this sign uniformly in the direction of $\xi$.
+The minimum over $E$ is continuous in $\omega$, so its maximum
+on the unit circle is $-2c<0$. For each $t\in E$ choose an oriented
+analytic angular rectangle $D_t$ about $\geoflow{g}{t}z$, compactly
+contained in the transported box, on which $\partial_\theta x_t$
+differs from its value at the center by at most $c$ in norm.
+Thus for each $\omega$ any time $t$ minimizing the pairing at
+the center satisfies $\langle\omega,\partial_\theta x_t\rangle\leq-c$
+throughout $D_t$. Shrink the original box so that its closure maps into $D_t$
+under $\geoflow{g}{t}$ for every $t\in E$."
+11-8,U011,仅控制有限阶的截断,展开,sections/04-rigidity/10-regularity.tex,63–73,17 (228.2–303.5),sections/04-rigidity/10-regularity.tex,89–100,17 (667.8–722.7) · 18 (73.8–97.0),每个阶数换一次截断，固定中心小圆盘及卷积余量，不能要求一个紧支光滑截断有全阶解析界。,"For $L\ge4$ take $B_L(r,x)=\alpha_L(r)\chi_L(x)$ smooth and
+compactly supported in this smaller box, with $\int\alpha_L=1$,
+$\chi_L=1$ on a fixed disk about $x(z)$ and
+\[
+ \|\partial^\beta B_L\|_\infty\le C(CL)^{|\beta|}
+ \qquad (|\beta|\le L).
+\]
+To obtain these bounds, convolve fixed smooth cutoffs with $L$
+mollifiers of radius $\varepsilon/L$ and mass one, taking
+$\varepsilon$ small. Each derivative can fall on a different
+mollifier at a cost of $CL$ in $L^1$.","To obtain analytic bounds we localize separately for each
+number $L$ of integrations by parts. For $L\ge4$ take $B_L(r,x)=\alpha_L(r)\chi_L(x)$ smooth and
+compactly supported in this smaller box, with $\int\alpha_L=1$,
+$\chi_L=1$ on a fixed disk about $x(z)$ and
+\[
+ \|\partial^\beta B_L\|_\infty\le C(CL)^{|\beta|}
+ \qquad (|\beta|\le L).
+\]
+To obtain these bounds, convolve fixed smooth cutoffs with $L$
+mollifiers of radius $\varepsilon/L$ and mass one, taking
+$\varepsilon$ small. Each derivative can fall on a different
+mollifier at a cost of $CL$ in $L^1$."
+11-9,U011,归一化相位与解析逆,重写,sections/04-rigidity/10-regularity.tex,75–97,17 (304.5–495.1),sections/04-rigidity/10-regularity.tex,102–125,18 (98.0–282.4),令 λ=k+|ξ|，相位归一化后下界对紧参数集统一；逆坐标有共同复延拓半径。,"Choose a minimizing time $t$ for $\omega=\xi/|\xi|$.
+Transporting the test $B_L(r,x)e^{-i\langle\xi,x\rangle}$ by $\geoflow{g}{t}$
+and expanding $u$ in the angle, we obtain
+\[
+ \widehat{\chi_L bf}(\xi)=
+ \sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
+          e^{i(k\theta-\langle\xi,x_t(y,\theta)\rangle)}\,\dd\LiouvilleProb{g}(y,\theta).
+\]
+With $\lambda=k+|\xi|$, the choice of $t$ gives
+\[
+       p=\frac{k\theta-\langle\xi,x_t\rangle}{\lambda},\qquad
+       \partial_\theta p\ge\min(1,c).
+\]
+We can therefore use $p$ itself as the angular coordinate.
+For fixed $y$ let $\theta=\Theta(p)$ be its inverse. Around
+each real $p_0$ in the image, $\Theta$, $\Theta'$ and
+$Q(p)=R_t(y,\Theta(p))$ extend holomorphically with uniform
+bounds to a disk of fixed radius. Indeed, for each $t$ take
+the closure of the set of normalized parameters
+$(k/\lambda,\xi/\lambda)$ for which $t$ was chosen. This set is
+compact and the lower bound persists on $\overline{D_t}$.
+The analytic inverse function theorem with parameters and a
+finite cover now give the asserted uniformity.","Choose a minimizing time $t$ for $\omega=\xi/|\xi|$.
+Transporting the test $B_L(r,x)e^{-i\langle\xi,x\rangle}$ by $\geoflow{g}{t}$
+and expanding $u$ in the angle, we obtain
+\[
+ \widehat{\chi_L bf}(\xi)=
+ \sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
+          e^{i(k\theta-\langle\xi,x_t(y,\theta)\rangle)}\,\dd\LiouvilleProb{g}(y,\theta).
+\]
+With $\lambda=k+|\xi|$, the choice of $t$ gives
+\[
+       p=\frac{k\theta-\langle\xi,x_t\rangle}{\lambda},\qquad
+       \partial_\theta p\ge\min(1,c).
+\]
+Using $p$ as the angular coordinate separates the frequency
+$\lambda$ from the amplitude.
+For fixed $y$ let $\theta=\Theta(p)$ be its inverse. Around
+each real $p_0$ in the image, $\Theta$, $\Theta'$ and
+$Q(p)=R_t(y,\Theta(p))$ extend holomorphically with uniform
+bounds to a disk of fixed radius. Indeed, for each $t$ take
+the closure of the set of normalized parameters
+$(k/\lambda,\xi/\lambda)$ for which $t$ was chosen. This set is
+compact and the lower bound persists on $\overline{D_t}$.
+The analytic inverse function theorem with parameters and a
+finite cover now give the asserted uniformity."
+11-10,U011,阶乘界和 Fourier 反演,展开,sections/04-rigidity/10-regularity.tex,99–123,17 (497.8–674.0),sections/04-rigidity/10-regularity.tex,127–153,18 (285.0–474.8),仅用 Taylor 多项式恢复指定阶导数。对 k 求和损失一阶，L=n+4 留下二维可积的 −3 次幂。除以解析正函数 b。,"Since $a_k(y)$ and the density of $\LiouvilleProb{g}$ are independent of $\theta$,
+the amplitude in $p$ is $G_L(p)=B_L(Q(p))\Theta'(p)$. To compute
+$G_L^{(L)}(p_0)$ we need only the derivatives of $B_L$ through
+order $L$ at $Q(p_0)$. We may therefore replace the smooth
+cutoff by its Taylor polynomial there of degree $L$.
+The resulting holomorphic function
+is bounded on the disk by
+$C\sum_{j=0}^L(CL)^j/j!\le Ce^{CL}$.
+Cauchy's estimate gives $|G_L^{(L)}(p_0)|\le C^{L+1}L!$.
+The transported cutoff is compactly supported in $D_t$, so
+integrating $e^{i\lambda p}$ by parts $L$ times produces no
+boundary terms. The uniform bound on the $a_k$ now bounds the
+$k$th integral by $C^{L+1}L!\lambda^{-L}$. The sum of
+$(k+|\xi|)^{-L}$ over $k\geq1$ is at most
+$2(1+|\xi|)^{1-L}$ by integral comparison. Thus, including
+$\xi=0$ by continuity,
+\[
+ |\widehat{\chi_L bf}(\xi)|\le C^{L+1}L!(1+|\xi|)^{1-L}.
+\]
+For $n=|\beta|$ take $L=n+4$. Fourier inversion on $\R^2$
+bounds $\partial^\beta(\chi_L bf)$ by $C_1^{n+1}n!$, since
+$(1+|\xi|)^{-3}$ is integrable. On the fixed disk the resulting
+representatives all agree with $bf$. Thus $bf$ is analytic there,
+and so is $f$.
+\end{proof}","The factors $a_k(y)$ and the density of $\LiouvilleProb{g}$ are
+independent of $\theta$. It remains to differentiate
+$G_L(p)=B_L(Q(p))\Theta'(p)$. The cutoff is only smooth, but
+$G_L^{(L)}(p_0)$ depends only on its derivatives through order
+$L$ at $Q(p_0)$. For this calculation we may therefore replace
+$B_L$ by its Taylor polynomial of degree $L$ there.
+The resulting holomorphic function
+is bounded on the disk by
+$C\sum_{j=0}^L(CL)^j/j!\le Ce^{CL}$.
+Cauchy's estimate gives $|G_L^{(L)}(p_0)|\le C^{L+1}L!$.
+The transported cutoff is compactly supported in $D_t$, so
+integrating $e^{i\lambda p}$ by parts $L$ times produces no
+boundary terms. The uniform bound on the $a_k$ now bounds the
+$k$th integral by $C^{L+1}L!\lambda^{-L}$. The sum of
+$(k+|\xi|)^{-L}$ over $k\geq1$ is at most
+$2(1+|\xi|)^{1-L}$ by integral comparison. Thus, including
+$\xi=0$ by continuity,
+\[
+ |\widehat{\chi_L bf}(\xi)|\le C^{L+1}L!(1+|\xi|)^{1-L}.
+\]
+Summation over $k$ has cost one power of decay. For a derivative
+of order $n=|\beta|$ take $L=n+4$. Fourier inversion on $\R^2$
+bounds $\partial^\beta(\chi_L bf)$ by $C_1^{n+1}n!$, since
+$(1+|\xi|)^{-3}$ is integrable. On the fixed disk the resulting
+representatives all agree with $bf$. Thus $bf$ is analytic there,
+and so is $f$ since $b$ is positive and analytic.
+\end{proof}"
+12-1,U012,双曲轨道与同宿点,保留,sections/04-rigidity/20-hyperbolic-orbits.tex,1–2,17 (684.5–694.3),sections/04-rigidity/20-hyperbolic-orbits.tex,1–2,18 (484.5–494.2),既有小节题目与锚点均保留。,"\subsection{Hyperbolic periodic orbits and homoclinic intersections}
+\label{sec:hyperbolic}","\subsection{Hyperbolic periodic orbits and homoclinic intersections}
+\label{sec:hyperbolic}"
+12-2,U012,局部解析不变量 xy,展开,sections/04-rigidity/20-hyperbolic-orbits.tex,4–5,17 (699.5–722.1),sections/04-rigidity/20-hyperbolic-orbits.tex,4–12,18 (499.5–571.8),xy 在两个坐标轴上都为零，却在任何原点邻域内非常值。把局部模型所缺的回返作为引入同宿点的原因。,"In a flow box, an invariant function is determined by its restriction
+to a transverse disk. Each return to the disk preserves this restriction.","For an analytic metric on an oriented surface,
+Lemma~\ref{lem:analytic} allows us to restrict $u$ to a transverse
+disk in $\mathcal K_g$. Each return preserves this restriction.
+Even contraction in one direction and expansion in the other
+allow nonconstant analytic invariants. For instance, the map
+$(x,y)\mapsto(x/2,2y)$ preserves $xy$, which vanishes on both
+axes. We shall exploit a further constraint on the invariant
+function when an orbit approaches the same periodic orbit in
+both time directions."
+12-3,U012,截面、返回时间和返回映射,重写,sections/04-rigidity/20-hyperbolic-orbits.tex,7–29,18 (74.5–213.7),sections/04-rigidity/20-hyperbolic-orbits.tex,14–36,18 (583.4–722.1),单独规定此后适用于光滑度量的局部讨论，Σ 是截面，U 是 Φ 的定义域。保留可逆性与解析性的条件。,"\begingroup
+\setlength{\abovedisplayskip}{3pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{3pt plus 2pt minus 1pt}
+\setlength{\belowdisplayshortskip}{3pt plus 2pt minus 1pt}
+\subsubsection{Poincar\'e return maps and multipliers}\label{sec:return-maps}
+To study the flow near a periodic orbit $\Gamma$ of least period
+$T$, fix $p\in\Gamma$ and take a small disk $\Sigma$ through $p$
+transverse to the flow, so that
+\[
+ T_p(S^gM)=T_p\Sigma\oplus\R X(p).
+\]
+For $z$ near $p$ in $\Sigma$, the next intersection with $\Sigma$
+occurs at a time $\tau(z)$ near $T$.
+Indeed, transversality determines this time by the implicit
+function theorem, and shrinking the disk excludes earlier returns.
+The \emph{Poincar\'e return map}
+\[
+ \Phi\colon U\subseteq\Sigma\longrightarrow\Sigma,\qquad
+ z\longmapsto\geoflow{g}{\tau(z)}z
+\]
+is a local diffeomorphism fixing $p$, with inverse given by the
+backward return. Both $\tau$ and $\Phi$ are real analytic when
+the flow and the section are real analytic.","\begingroup
+\setlength{\abovedisplayskip}{3pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{3pt plus 2pt minus 1pt}
+\setlength{\belowdisplayshortskip}{3pt plus 2pt minus 1pt}
+\subsubsection{Poincar\'e return maps and multipliers}\label{sec:return-maps}
+Let $g$ be a smooth metric and $\Gamma\subset S^gM$ a periodic
+orbit of least period $T$. Fix $p\in\Gamma$ and take a small disk
+$\Sigma$ through $p$ transverse to the flow, so that
+\[
+ T_p(S^gM)=T_p\Sigma\oplus\R X(p).
+\]
+For $z$ near $p$ in $\Sigma$, the next intersection with $\Sigma$
+occurs at a time $\tau(z)$ near $T$.
+Indeed, transversality determines this time by the implicit
+function theorem, and shrinking the disk excludes earlier returns.
+The \emph{Poincar\'e return map}
+\[
+ \Phi\colon U\subseteq\Sigma\longrightarrow\Sigma,\qquad
+ z\longmapsto\geoflow{g}{\tau(z)}z
+\]
+is a local diffeomorphism fixing $p$, with inverse given by the
+backward return. Both $\tau$ and $\Phi$ are real analytic when
+the flow and the section are real analytic."
+12-4,U012,度量对偶与截面面积形式,展开,sections/04-rigidity/20-hyperbolic-orbits.tex,31–47,18 (214.7–354.2),sections/04-rigidity/20-hyperbolic-orbits.tex,38–59,19 (74.5–274.7),列明两次面积用途，再由度量对偶与投影微分的对偶取得 α。横截平面补足核，限制才是面积形式。,"To see why the return preserves area, fix $z=(x,v)\in S^gM$
+and let $v^\flat:=g_x(v,\cdot)\in T_x^*M$ be the metric dual of $v$.
+The canonical contact form $\alpha$ on $S^gM$ is defined by
+$\alpha_z=(\dd\pi_z)^*v^\flat$.
+\[
+ \input{figures/04-rigidity/20-hyperbolic-orbits/20-contact}
+\]
+In terms of the natural pairing,
+\[
+ \alpha_z(\zeta)=\langle v^\flat,\dd\pi_z\zeta\rangle
+                =g_x(v,\dd\pi_z\zeta),\qquad \zeta\in T_z(S^gM).
+\]
+The geodesic vector field $X$ is the Reeb field of $\alpha$.
+Thus $\alpha(X)=1$ and $\Ker(\dd\alpha)=\R X$.
+At each $z\in\Sigma$, the plane $T_z\Sigma$ complements this kernel,
+so $\omega_\Sigma:=(\dd\alpha)|_\Sigma$ is a nondegenerate two-form
+and hence an area form.","We shall use area preservation twice. At $p$ it restricts the
+spectrum of the linearized return. On a disk about an elliptic
+fixed point it will give an integral constraint on the displacement
+after many returns (Section~\ref{sec:elliptic-cycles}).
+The relevant area form comes from the contact structure of $S^gM$.
+
+For $z=(x,v)\in S^gM$ let $v^\flat:=g_x(v,\cdot)\in T_x^*M$ be the metric dual of $v$.
+The canonical contact form $\alpha$ on $S^gM$ is defined by
+$\alpha_z=(\dd\pi_z)^*v^\flat$.
+\[
+ \input{figures/04-rigidity/20-hyperbolic-orbits/20-contact}
+\]
+In terms of the natural pairing,
+\[
+ \alpha_z(\zeta)=\langle v^\flat,\dd\pi_z\zeta\rangle
+                =g_x(v,\dd\pi_z\zeta),\qquad \zeta\in T_z(S^gM).
+\]
+The geodesic vector field $X$ is the Reeb field of $\alpha$.
+Thus $\alpha(X)=1$ and $\Ker(\dd\alpha)=\R X$.
+At each $z\in\Sigma$, the plane $T_z\Sigma$ complements this kernel,
+so $\omega_\Sigma:=(\dd\alpha)|_\Sigma$ is a nondegenerate two-form
+and hence an area form."
+12-5,U012,链式法则及乘子的定义,拆分,sections/04-rigidity/20-hyperbolic-orbits.tex,49–79,18 (359.0–533.8),sections/04-rigidity/20-hyperbolic-orbits.tex,61–94,19 (279.5–503.0),区分固定时间的 D 和变时返回的 dτ。由定点的保面积得行列式 1，在图例首次出现前说明两个特征方向。,"For $z\in U$ and $\zeta\in T_z\Sigma$, put $t=\tau(z)$.
+The chain rule in $S^gM$ gives
+\[
+ D_z\Phi(\zeta)=D_z\geoflow{g}{t}(\zeta)
+                +\dd\tau_z(\zeta)\,X(\Phi(z)).
+\]
+For fixed $t$, the Reeb flow satisfies $(\geoflow{g}{t})^*\alpha=\alpha$.
+Applying $\alpha_{\Phi(z)}$ and using $\alpha(X)=1$, we obtain
+\[
+ \alpha_{\Phi(z)}(D_z\Phi(\zeta))=\alpha_z(\zeta)+\dd\tau_z(\zeta),
+ \qquad\text{or equivalently}\qquad
+ \Phi^*(\alpha|_\Sigma)=\alpha|_U+\dd\tau.
+\]
+Since pullback commutes with exterior differentiation and $\dd^2=0$,
+\[
+ \Phi^*\omega_\Sigma=\dd(\alpha|_U+\dd\tau)=\omega_\Sigma|_U
+\]
+(see also \cite[pp.~766--767]{Contreras}).
+At the fixed point $p$, the derivative preserves $(\omega_\Sigma)_p$. Thus
+\[
+ A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma,\qquad
+ \Det D_p\Phi=1.
+\]
+The \emph{multipliers} of $\Gamma$ are the eigenvalues of $A$.
+For the $q$th iterate they are the eigenvalues of $A^q$.
+We call the orbit (or its return) \emph{nondegenerate} if neither
+multiplier is $1$,
+\emph{hyperbolic} if both lie off the unit circle, and
+\emph{elliptic} if they are nonreal and lie on it. An elliptic
+return is \emph{irrational} if neither multiplier is a root of unity.
+Figure~\ref{fig:linear-return-models} compares the hyperbolic and elliptic cases.","For $z\in U$ and $\zeta\in T_z\Sigma$, put $t=\tau(z)$.
+The return time varies with $z$, so the chain rule in $S^gM$ gives
+\[
+ D_z\Phi(\zeta)=D_z\geoflow{g}{t}(\zeta)
+                +\dd\tau_z(\zeta)\,X(\Phi(z)).
+\]
+For fixed $t$, the Reeb flow satisfies $(\geoflow{g}{t})^*\alpha=\alpha$.
+Applying $\alpha_{\Phi(z)}$ and using $\alpha(X)=1$, we obtain
+\[
+ \alpha_{\Phi(z)}(D_z\Phi(\zeta))=\alpha_z(\zeta)+\dd\tau_z(\zeta),
+ \qquad\text{or equivalently}\qquad
+ \Phi^*(\alpha|_\Sigma)=\alpha|_U+\dd\tau.
+\]
+Since pullback commutes with exterior differentiation and $\dd^2=0$,
+\[
+ \Phi^*\omega_\Sigma=\dd(\alpha|_U+\dd\tau)=\omega_\Sigma|_U
+\]
+(see also \cite[pp.~766--767]{Contreras}).
+At the fixed point $p$, the derivative preserves $(\omega_\Sigma)_p$. Thus
+\[
+ A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma,\qquad
+ \Det D_p\Phi=1.
+\]
+
+The \emph{multipliers} of $\Gamma$ are the eigenvalues of $A$.
+For the $q$th iterate they are the eigenvalues of $A^q$.
+We call the orbit (or its return) \emph{nondegenerate} if neither
+multiplier is $1$,
+\emph{hyperbolic} if both lie off the unit circle, and
+\emph{elliptic} if they are nonreal and lie on it. An elliptic
+return is \emph{irrational} if neither multiplier is a root of unity.
+In the hyperbolic case write $E^s$ and $E^u$ for the contracting
+and expanding eigenlines, respectively. Figure~\ref{fig:linear-return-models}
+compares the two linear models."
+12-6,U012,图 9 · 两个线性模型,图注,sections/04-rigidity/20-hyperbolic-orbits.tex,81–92,18 (543.9–709.9),sections/04-rigidity/20-hyperbolic-orbits.tex,96–108,19 (522.1–700.9),标明 v 属于截面切空间。环面只表示纯旋转模型，椭圆性本身不蕴涵这样的叶分解。,"\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/20-hyperbolic-orbits/30-linear-return-models}
+\caption{One circuit around $\Gamma$ and the action of $A=D_p\Phi$
+on $T_p\Sigma$. Open and filled dots mark $v$ and $Av$, respectively.
+In (a) $A$ contracts along $E^s$ by $\lambda_s=1/2$ and expands along
+$E^u$ by $\lambda_u=2$. In (b) the multipliers are $e^{\pm i\beta}$
+with $\beta=\pi/\sqrt{2}$. The invariant torus shown in (b) belongs
+to the rigid rotation model.}
+\label{fig:linear-return-models}
+\end{figure}
+\endgroup","\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/20-hyperbolic-orbits/30-linear-return-models}
+\caption{One circuit around $\Gamma$ and the action of $A=D_p\Phi$
+on $T_p\Sigma$. Open and filled dots mark $v\in T_p\Sigma$ and $Av$.
+In (a) $A$ contracts along $E^s$ by $\lambda_s=1/2$ and expands along
+$E^u$ by $\lambda_u=2$. In (b) the multipliers are $e^{\pm i\beta}$
+with $\beta=\pi/\sqrt{2}$. The invariant torus shown in (b) belongs
+to the rigid rotation model. Ellipticity alone does not imply
+a foliation by invariant tori.}
+\label{fig:linear-return-models}
+\end{figure}
+\endgroup"
+12-7,U012,双曲分裂和渐近轨道,展开,sections/04-rigidity/20-hyperbolic-orbits.tex,94–106,19 (74.5–190.9),sections/04-rigidity/20-hyperbolic-orbits.tex,110–125,20 (74.5–206.2),谱分解保持含负乘子的情形。先说明连续不变量沿渐近轨道取同值，再定义流的弱流形。,"\subsubsection{Stable and unstable manifolds}\label{sec:weak-manifolds}
+Suppose $\Gamma$ is hyperbolic. Since $\Det A=1$, the multipliers
+are reciprocal and must be real, as a nonreal conjugate pair
+would lie on the unit circle. Label them so that
+$|\lambda_s|<1<|\lambda_u|$. The splitting into contracting
+and expanding directions is
+\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]
+On $\Sigma$ we study convergence to $p$ under iteration of $\Phi$
+(Figure~\ref{fig:return}(a)).
+For the flow we measure convergence to the orbit as a whole.","\subsubsection{Stable and unstable manifolds}\label{sec:weak-manifolds}
+Suppose $\Gamma$ is hyperbolic. Since $\Det A=1$, the multipliers
+are reciprocal and must be real, as a nonreal conjugate pair
+would lie on the unit circle. Label them so that
+$|\lambda_s|<1<|\lambda_u|$. The splitting into contracting
+and expanding directions is
+\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]
+Convergence to $p$ under iteration on $\Sigma$ corresponds to
+approach to $\Gamma$ under the flow (Figure~\ref{fig:return}(a)).
+An invariant continuous function takes its value on $\Gamma$
+along every orbit approaching $\Gamma$ in either time direction.
+We shall need the two surfaces swept out by these orbits and,
+in particular, their intersections away from $\Gamma$."
+12-8,U012,定义 4.2 · 弱流形,保留,sections/04-rigidity/20-hyperbolic-orbits.tex,108–123,19 (205.8–313.7),sections/04-rigidity/20-hyperbolic-orbits.tex,127–142,20 (218.1–310.1),保持正向稳定、负向不稳定、排除 Γ、在三维切空间张成的各项定义。,"\begin{definition}\label{def:weak-manifolds}
+The \emph{weak stable and unstable manifolds} of $\Gamma$ are
+\[
+ \begin{aligned}
+ W^s(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to+\infty\},\\
+ W^u(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to-\infty\}.
+ \end{aligned}
+\]
+A point $q\in(W^s(\Gamma)\cap W^u(\Gamma))\setminus\Gamma$ is
+\emph{homoclinic} to $\Gamma$. The intersection is \emph{transverse} if
+\[
+ T_qW^s(\Gamma)+T_qW^u(\Gamma)=T_q(S^gM).
+\]
+\end{definition}","\begin{definition}\label{def:weak-manifolds}
+The \emph{weak stable and unstable manifolds} of $\Gamma$ are
+\[
+ \begin{aligned}
+ W^s(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to+\infty\},\\
+ W^u(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to-\infty\}.
+ \end{aligned}
+\]
+A point $q\in(W^s(\Gamma)\cap W^u(\Gamma))\setminus\Gamma$ is
+\emph{homoclinic} to $\Gamma$. The intersection is \emph{transverse} if
+\[
+ T_qW^s(\Gamma)+T_qW^u(\Gamma)=T_q(S^gM).
+\]
+\end{definition}"
+12-9,U012,局部支与回返弧,展开,sections/04-rigidity/20-hyperbolic-orbits.tex,125–130,19 (327.0–376.2),sections/04-rigidity/20-hyperbolic-orbits.tex,144–151,20 (320.4–382.5),区分全局截痕与经过 p 的局部分支。返回的不稳定弧不必在 p 的局部不稳定支上。,"Both tangent planes contain $X(q)$, so transversality amounts
+to distinct tangent lines on a transverse disk through $q$.
+Write $W^s(p)$ and $W^u(p)$ for the traces of the weak manifolds
+on $\Sigma$. In Figure~\ref{fig:return}(c), $q$ lies on the
+forward tail of a homoclinic orbit. The unstable arc through $q$
+has returned to the section from outside the neighborhood of $p$.","Both tangent planes contain $X(q)$, so transversality amounts
+to distinct tangent lines on a transverse disk through $q$.
+Write $W^s(p)$ and $W^u(p)$ for the traces of the weak manifolds
+on $\Sigma$. Their local branches through $p$, denoted by
+$W^s_{\mathrm{loc}}(p)$ and $W^u_{\mathrm{loc}}(p)$, are tangent
+to $E^s$ and $E^u$ as shown below. In Figure~\ref{fig:return}(c), $q$ lies on the
+forward tail of a homoclinic orbit. The unstable arc through $q$
+has returned to the section from outside the neighborhood of $p$."
+12-10,U012,图 10 · 双曲返回,保留,sections/04-rigidity/20-hyperbolic-orbits.tex,132–142,19 (400.3–583.6),sections/04-rigidity/20-hyperbolic-orbits.tex,153–163,20 (399.6–582.9),切线和曲线分别显示，图 10(c) 限 λₛ>0。,"\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/20-hyperbolic-orbits/10-return}
+\caption{Dynamics near a hyperbolic periodic orbit.
+(a) The first return to $\Sigma$.
+(b) The local stable and unstable curves are tangent to $E^s$
+and $E^u$ at $p$.
+(c) A transverse homoclinic point $q$ and its forward returns
+approaching $p$ (here $\lambda_s>0$).}
+\label{fig:return}
+\end{figure}","\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/20-hyperbolic-orbits/10-return}
+\caption{Dynamics near a hyperbolic periodic orbit.
+(a) The first return to $\Sigma$.
+(b) The local stable and unstable curves are tangent to $E^s$
+and $E^u$ at $p$.
+(c) A transverse homoclinic point $q$ and its forward returns
+approaching $p$ (here $\lambda_s>0$).}
+\label{fig:return}
+\end{figure}"
+12-11,U012,解析性与连续依赖的用途,重写,sections/04-rigidity/20-hyperbolic-orbits.tex,144–147,19 (621.2–658.3),sections/04-rigidity/20-hyperbolic-orbits.tex,165–170,20 (611.3–661.3),解析性用于直化，C¹ 连续依赖用于延续，避免两处假设互换。,"\subsubsection{Analyticity and persistence of the local curves}\label{sec:local-curves}
+We need analyticity to straighten the stable curve in
+Proposition~\ref{prop:analytic} and continuous dependence to
+preserve a transverse crossing in Section~\ref{sec:density}.","\subsubsection{Analyticity and persistence of the local curves}\label{sec:local-curves}
+The local curves enter the proof in two different regularity
+classes. For an analytic return we will straighten them in
+analytic coordinates in Proposition~\ref{prop:analytic}. To follow
+a transverse crossing as the metric varies in Section~\ref{sec:density},
+we need their continuous dependence in $C^1$."
+12-12,U012,引理 4.3 · 趋零序列的线性逆,保留,sections/04-rigidity/20-hyperbolic-orbits.tex,149–192,19 (673.2–722.1) · 20 (73.8–346.8),sections/04-rigidity/20-hyperbolic-orbits.tex,172–215,20 (673.2–722.1) · 21 (73.8–336.6),在 c₀ 解稳定分量初值问题，核对不稳定分量尾和负号及幂次。固定原分裂，移动定点重新居中。,"\begin{lemma}\label{lem:local-curves}
+For a sufficiently small neighborhood of a hyperbolic fixed point
+$p$ of $\Phi$, the points whose forward iterates remain in this
+neighborhood and converge to $p$ form a local stable curve
+$W^s_{\mathrm{loc}}(p)$ tangent to $E^s$. Backward iterates give
+$W^u_{\mathrm{loc}}(p)$ tangent to $E^u$. Both curves are real
+analytic for analytic $\Phi$ and vary continuously in $C^1$
+under $C^1$ perturbations of $\Phi$.
+\end{lemma}
+
+\begin{proof}
+\begin{samepage}
+Following \cite[Sections~1--2]{AbbondandoloMajer}, we solve for
+the whole forward orbit given the stable component of its initial
+point. The fixed point persists by the implicit function theorem
+since $A-I$ is invertible. Center each map at its fixed point
+and write $x_j=x_j^s+x_j^u$ using the original splitting.
+To impose convergence to zero, work
+in the space $c_0$ of null sequences in $\R^2$ with the supremum
+norm. For a nearby return $\Psi$ consider the map into $E^s\times c_0$
+\[
+ x\longmapsto\bigl(x_0^s,(x_{j+1}-\Psi(x_j))_{j\ge0}\bigr).
+\]
+It is $C^1$ jointly in $x$ near zero and in the $C^1$ map $\Psi$
+fixing zero, by uniform continuity of $D\Psi$ on a closed disk.
+\par\end{samepage}
+
+At $(x,\Psi)=(0,\Phi)$ the derivative in $x$ is invertible.
+Indeed, for $x_{j+1}-Ax_j=y_j$ the conditions $x_0^s=a$ and
+$x_j^u\to0$ determine the unique solution
+\[
+ x_j^s=A_s^j a+\sum_{i=0}^{j-1}A_s^{j-1-i}y_i^s,\qquad
+ x_j^u=-\sum_{i=j}^\infty A_u^{j-1-i}y_i^u.
+\]
+Here $A_s=A|_{E^s}$ and $A_u=A|_{E^u}$. The powers of $A_s$ and
+$A_u^{-1}$ decay geometrically, so both sums tend to zero for
+$y\in c_0$ and define bounded operators on $c_0$.
+
+Setting the nonlinear map equal to $(a,0)$ selects precisely the
+small forward orbits tending to zero with $x_0^s=a$. By the implicit
+function theorem their initial points form a graph over $E^s$
+varying continuously in $C^1$ with $\Psi$. For $\Psi=\Phi$ the
+linearized solution with $y=0$ has $x_0^u=0$, giving tangency to
+$E^s$ (Figure~\ref{fig:return}(b)).","\begin{lemma}\label{lem:local-curves}
+For a sufficiently small neighborhood of a hyperbolic fixed point
+$p$ of $\Phi$, the points whose forward iterates remain in this
+neighborhood and converge to $p$ form a local stable curve
+$W^s_{\mathrm{loc}}(p)$ tangent to $E^s$. Backward iterates give
+$W^u_{\mathrm{loc}}(p)$ tangent to $E^u$. Both curves are real
+analytic for analytic $\Phi$ and vary continuously in $C^1$
+under $C^1$ perturbations of $\Phi$.
+\end{lemma}
+
+\begin{proof}
+\begin{samepage}
+Following \cite[Sections~1--2]{AbbondandoloMajer}, we solve for
+the whole forward orbit given the stable component of its initial
+point. The fixed point persists by the implicit function theorem
+since $A-I$ is invertible. Center each map at its fixed point
+and write $x_j=x_j^s+x_j^u$ using the original splitting.
+To impose convergence to zero, work
+in the space $c_0$ of null sequences in $\R^2$ with the supremum
+norm. For a nearby return $\Psi$ consider the map into $E^s\times c_0$
+\[
+ x\longmapsto\bigl(x_0^s,(x_{j+1}-\Psi(x_j))_{j\ge0}\bigr).
+\]
+It is $C^1$ jointly in $x$ near zero and in the $C^1$ map $\Psi$
+fixing zero, by uniform continuity of $D\Psi$ on a closed disk.
+\par\end{samepage}
+
+At $(x,\Psi)=(0,\Phi)$ the derivative in $x$ is invertible.
+Indeed, for $x_{j+1}-Ax_j=y_j$ the conditions $x_0^s=a$ and
+$x_j^u\to0$ determine the unique solution
+\[
+ x_j^s=A_s^j a+\sum_{i=0}^{j-1}A_s^{j-1-i}y_i^s,\qquad
+ x_j^u=-\sum_{i=j}^\infty A_u^{j-1-i}y_i^u.
+\]
+Here $A_s=A|_{E^s}$ and $A_u=A|_{E^u}$. The powers of $A_s$ and
+$A_u^{-1}$ decay geometrically, so both sums tend to zero for
+$y\in c_0$ and define bounded operators on $c_0$.
+
+Setting the nonlinear map equal to $(a,0)$ selects precisely the
+small forward orbits tending to zero with $x_0^s=a$. By the implicit
+function theorem their initial points form a graph over $E^s$
+varying continuously in $C^1$ with $\Psi$. For $\Psi=\Phi$ the
+linearized solution with $y=0$ has $x_0^u=0$, giving tangency to
+$E^s$ (Figure~\ref{fig:return}(b))."
+12-13,U012,解析图像与逆返回,展开,sections/04-rigidity/20-hyperbolic-orbits.tex,194–199,20 (349.5–398.0),sections/04-rigidity/20-hyperbolic-orbits.tex,217–223,21 (339.3–400.8),逐项幂级数仍在 c₀ 上收敛。缩小圆盘后逆映射以 C¹ 连续变化，可用于不稳定支。,"For analytic $\Phi$, its power series at zero converges absolutely
+on a smaller ball. Applied componentwise, the series converges
+with the same bounds in the supremum norm on $c_0$. The analytic
+implicit function theorem thus gives an analytic graph. For the
+unstable curve apply the argument to the inverse return.
+\end{proof}","For analytic $\Phi$, its power series at zero converges absolutely
+on a smaller ball. Applied componentwise, the series converges
+with the same bounds in the supremum norm on $c_0$. The analytic
+implicit function theorem thus gives an analytic graph. The inverse return has contracting space $E^u$ and depends
+continuously in $C^1$ on the original return on a smaller disk.
+Applying the same argument to it gives the unstable curve.
+\end{proof}"
+12-14,U012,由局部曲线得到弱流形,重写,sections/04-rigidity/20-hyperbolic-orbits.tex,201–210,20 (410.0–486.0),sections/04-rigidity/20-hyperbolic-orbits.tex,225–235,21 (410.0–484.0),将局部曲线到弱流形的饱和结论接回定义，回返时间趋向 T 给出两次返回之间的控制。,"Flowing the local curves gives the weak manifolds.
+Indeed, an orbit approaching $\Gamma$ in forward time eventually
+meets $\Sigma$ on each circuit. If the disk is small enough that
+$\overline\Sigma\cap\Gamma=\{p\}$, the only possible limit point
+of these returns is $p$. Hence they eventually lie on
+$W^s_{\mathrm{loc}}(p)$.
+Conversely, if the returns converge to $p$, their return times
+tend to $T$. Continuity of the flow on bounded time intervals
+then gives convergence to $\Gamma$ between returns.
+The backward flow gives the unstable case.","The flow saturations of the local curves give the two weak
+manifolds in Definition~\ref{def:weak-manifolds}.
+Indeed, an orbit approaching $\Gamma$ in forward time eventually
+meets $\Sigma$ on each circuit. If the disk is small enough that
+$\overline\Sigma\cap\Gamma=\{p\}$, the only possible limit point
+of these returns is $p$. Hence they eventually lie on
+$W^s_{\mathrm{loc}}(p)$.
+Conversely, if the returns converge to $p$, their return times
+tend to $T$. Continuity of the flow on bounded time intervals
+then gives convergence to $\Gamma$ between returns.
+The backward flow gives the unstable case."
+13-1,U013,刚性判据,保留,sections/04-rigidity/30-local-rigidity.tex,1,20 (496.2–505.9),sections/04-rigidity/30-local-rigidity.tex,1,21 (494.1–503.9),维持小节及语义锚点。,\subsection{Rigidity near a hyperbolic periodic orbit}\label{sec:local-rigidity},\subsection{Rigidity near a hyperbolic periodic orbit}\label{sec:local-rigidity}
+13-2,U013,一个同宿轨道的多次回返,前移,sections/04-rigidity/30-local-rigidity.tex,24–27,20 (673.6–697.3),sections/04-rigidity/30-local-rigidity.tex,3–6,21 (509.1–544.7),把横截同宿轨道为何能决定解析芽移到命题之前，清楚区分一个流轨道和无穷个截面交点。,"The transverse homoclinic intersection will give constancy near
+$\Gamma$. To propagate this constancy without assuming analyticity
+outside $\mathcal K_g$, we shall use the one-sided Fourier
+expansion of $u$.","We can now state the rigidity criterion. A single transverse
+homoclinic orbit gives infinitely many crossings on a section
+near the periodic orbit. These crossings will determine the
+germ of an analytic invariant function on the section."
+13-3,U013,命题 4.4 · 解析代表,合并,sections/04-rigidity/30-local-rigidity.tex,"3–22, 29–31",20 (511.0–671.0) · 20 (698.0–724.0),sections/04-rigidity/30-local-rigidity.tex,8–19,21 (554.4–636.4),命题陈述逐字保留。正频约化在 §4.1 已给出，证明只需指出一致界如何触发引理 4.1。,"\begin{proposition}\label{prop:analytic}
+Let $g$ be a real-analytic metric on a closed connected oriented
+surface. Suppose its geodesic flow has a hyperbolic periodic orbit
+$\Gamma\subseteq\mathcal K_g$ with a transverse homoclinic.
+Then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
+\end{proposition}
+\begin{proof}
+Let $\mu\in\mathcal P_g$ and set
+\[
+    u=\frac{F-1}{2}=\sum_{k\geq1}\mu_k,
+\]
+where $F$ is given by Lemma~\ref{lem:positive-modes}.
+By construction,
+\[
+    Xu=0,\qquad u_0=0,\qquad \mu=1+2\Real u.
+\]
+Thus it suffices to show that $u$ is constant on $S^gM$.
+Indeed, if $u\equiv c$, then $c=u_0=0$, and consequently
+$\mu=1$, which represents the normalized Liouville measure
+$\LiouvilleProb{g}$.
+
+The bound $|a_k|\leq1$ in the proof of
+Lemma~\ref{lem:positive-modes} applies to each coefficient of $u$.
+Thus $u$ is real analytic on $\mathcal K_g$ by Lemma~\ref{lem:analytic}.","\begin{proposition}\label{prop:analytic}
+Let $g$ be a real-analytic metric on a closed connected oriented
+surface. Suppose its geodesic flow has a hyperbolic periodic orbit
+$\Gamma\subseteq\mathcal K_g$ with a transverse homoclinic.
+Then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
+\end{proposition}
+\begin{proof}
+For $\mu\in\mathcal P_g$ let $u=\sum_{k\ge1}\mu_k$ as in
+Section~\ref{sec:analytic-regularity}. It suffices to show that
+$u$ is constant. Since the coefficients of its angular modes
+have modulus at most one almost everywhere, $u$ is real analytic
+on $\mathcal K_g$ by Lemma~\ref{lem:analytic}."
+13-4,U013,两张弱流形上的常数,保留,sections/04-rigidity/30-local-rigidity.tex,33–41,21 (74.5–130.8),sections/04-rigidity/30-local-rigidity.tex,21–29,21 (638.6–692.3),渐近轨道进入开集后，由流不变性整轨在内。这里用点态不变性与连续性，无需全局正则性。,"On $\mathcal K_g$ we have $Xu=0$ pointwise. Write $c$ for the
+constant value of $u$ on $\Gamma$. Every orbit in $W^s(\Gamma)$
+or $W^u(\Gamma)$ approaches $\Gamma$ in one time direction.
+It therefore enters $\mathcal K_g$ and lies entirely in it,
+since $\mathcal K_g$ is open and flow invariant by
+Lemma~\ref{lem:conjugate-open}. Continuity and invariance give
+\[
+ u=c\qquad\text{on }W^s(\Gamma)\cup W^u(\Gamma).
+\]","On $\mathcal K_g$ we have $Xu=0$ pointwise. Write $c$ for the
+constant value of $u$ on $\Gamma$. Every orbit in $W^s(\Gamma)$
+or $W^u(\Gamma)$ approaches $\Gamma$ in one time direction.
+It therefore enters $\mathcal K_g$ and lies entirely in it,
+since $\mathcal K_g$ is open and flow invariant by
+Lemma~\ref{lem:conjugate-open}. Continuity and invariance give
+\[
+ u=c\qquad\text{on }W^s(\Gamma)\cup W^u(\Gamma).
+\]"
+13-5,U013,将目标缩到横截盘,展开,sections/04-rigidity/30-local-rigidity.tex,43–48,21 (140.7–177.0),sections/04-rigidity/30-local-rigidity.tex,31–38,21 (699.5–722.1) · 22 (72.5–97.0),回扣 xy，必须使用从邻域外返回的分支。截面邻域经流盒及平移覆盖 Γ。,"To extend this identity to a neighborhood of $\Gamma$, choose
+an analytic transverse disk $\Sigma\subset\mathcal K_g$ at
+$p\in\Gamma$ with $\overline\Sigma\cap\Gamma=\{p\}$.
+It suffices to prove $u=c$ near $p$ on $\Sigma$. Flow invariance
+then gives $u=c$ in a flow box about $p$ and in its translates,
+which cover $\Gamma$.","As the example $xy$ in Section~\ref{sec:hyperbolic} shows,
+constancy on the two local branches alone would not suffice.
+To use the returning branches of the unstable manifold, choose
+an analytic transverse disk $\Sigma\subset\mathcal K_g$ at
+$p\in\Gamma$ with $\overline\Sigma\cap\Gamma=\{p\}$.
+It suffices to prove $u=c$ near $p$ on $\Sigma$. Flow invariance
+then gives $u=c$ in a flow box about $p$ and in its translates,
+which cover $\Gamma$."
+13-6,U013,同时直化两条局部曲线,澄清,sections/04-rigidity/30-local-rigidity.tex,50–56,21 (180.3–229.4),sections/04-rigidity/30-local-rigidity.tex,40–46,22 (100.3–149.4),用 p 处的特征直线不同来直化两个局部支，不把 p 处相交和远处同宿横截混同。,"The return map $\Phi$ is analytic, so its local stable and unstable
+curves are analytic by Lemma~\ref{lem:local-curves}.
+In coordinates centered at $p$, subtracting the
+stable graph function from the $E^u$ coordinate makes the stable
+curve $y=0$. By transversality the unstable curve is then a graph
+$x=h(y)$. Replacing $x$ by $x-h(y)$ straightens it to $x=0$
+while fixing $y=0$ pointwise.","The return map $\Phi$ is analytic, so its local stable and unstable
+curves are analytic by Lemma~\ref{lem:local-curves}.
+In coordinates centered at $p$, subtracting the
+stable graph function from the $E^u$ coordinate makes the stable
+curve $y=0$. Since $E^s$ and $E^u$ are distinct, the local unstable curve
+is then a graph $x=h(y)$. Replacing $x$ by $x-h(y)$ straightens it to $x=0$
+while fixing $y=0$ pointwise."
+13-7,U013,得到趋于 p 的不同点,前移,sections/04-rigidity/30-local-rigidity.tex,79–106,21 (699.5–722.7) · 22 (73.2–247.2),sections/04-rigidity/30-local-rigidity.tex,48–59,22 (152.2–254.4),先得到局部稳定支上两两不同、趋向 p 的返回点。由 §4.2.3 末段取得充分晚的全部回返，不再重复流盒取时序列。保留非周期理由。,"We first locate a sequence of homoclinic intersections on $y=0$.
+Choose a point $z$ on a transverse homoclinic orbit of $\Gamma$.
+Since $\Dist(\geoflow{g}{t}z,\Gamma)\to0$ as $t\to+\infty$,
+compactness gives a sequence $t_j\to+\infty$ such that
+$\geoflow{g}{t_j}z$ converges to some point of $\Gamma$.
+By adding a fixed time to each $t_j$, we may take this point
+to be $p$. For large $j$ the flow box at $p$ gives
+\[
+ \geoflow{g}{t_j}z=\geoflow{g}{s_j}w_j,\qquad
+ w_j\in\Sigma,\quad w_j\to p,\quad s_j\to0.
+\]
+Thus the orbit meets $\Sigma$ at arbitrarily late times $t_j-s_j$.
+All intersections of the orbit with $\Sigma$ approach $p$ as time tends to infinity,
+since $\overline\Sigma\cap\Gamma=\{p\}$. Take the
+neighborhood in Lemma~\ref{lem:local-curves} inside our chart
+and the domain of $\Phi$.
+Choose an intersection $q$ so late that it and all subsequent
+intersections lie in this neighborhood. The successive returns
+are now given by $\Phi$. Since the entire forward orbit of $q$
+under $\Phi$ stays in the neighborhood and converges to $p$, it
+lies on the \emph{local} stable curve. Thus
+\[
+ q_n=\Phi^n(q)=(x_n,0)\longrightarrow p=(0,0)
+ \qquad(n\to\infty).
+\]
+The $q_n$ are distinct, since a repeated intersection would make
+the orbit periodic, whereas it approaches $\Gamma$ without
+lying on it.","Fix a point $z$ on the homoclinic orbit. By the last paragraph
+of Section~\ref{sec:local-curves}, its forward tail meets
+$\Sigma$ on each circuit and all these intersections tend to $p$.
+Choose one such intersection $q$ so late that it and all subsequent
+returns stay in the neighborhood of Lemma~\ref{lem:local-curves}
+inside our chart and the domain of $\Phi$. Thus on $y=0$ we have
+\[
+ q_n=\Phi^n(q)=(x_n,0)\longrightarrow p=(0,0).
+\]
+The points $q_n$ are distinct (Figure~\ref{fig:homoclinic}). A repetition would make the
+homoclinic orbit periodic, whereas it approaches $\Gamma$
+without lying on it."
+13-8,U013,提取横向最低次项,重排,sections/04-rigidity/30-local-rigidity.tex,58–64,21 (231.4–295.0),sections/04-rigidity/30-local-rigidity.tex,61–69,22 (257.7–334.0),"知道 qₙ 聚于 p 以后再提取有限阶 yᵐ，明确实解析性排除非零平坦芽，B(x,0) 是一元解析函数。","Suppose $u|_\Sigma-c$ has a nonzero germ at $p$. In its expansion
+in powers of $y$, let $m$ be the first index whose coefficient
+is not identically zero in $x$. Since $u=c$ on $y=0$, we have
+\[
+ u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0,
+\]
+with $B$ analytic.","Real analyticity now lets us factor out the order of vanishing
+along the stable curve. Suppose $u|_\Sigma-c$ has a nonzero
+germ at $p$. In its expansion
+in powers of $y$, let $m$ be the first index whose coefficient
+is not identically zero in $x$. Since $u=c$ on $y=0$, we have
+\[
+ u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0,
+\]
+with $B$ analytic."
+13-9,U013,图 11 · 回返与解析因子,图位,sections/04-rigidity/30-local-rigidity.tex,66–77,21 (310.5–680.7),sections/04-rigidity/30-local-rigidity.tex,71–82,22 (349.8–720.0),图 11 保持原始图注与坐标，跟随 qₙ 和 B 的引入。,"\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/30-local-rigidity/10-homoclinic}
+\caption{Transverse homoclinic returns (schematic, $\lambda_s>0$).
+(a) The transverse arrows indicate contraction and expansion.
+(b) The returning sheets of $W^u(\Gamma)$ meet $W^s(\Gamma)$
+along one homoclinic orbit $\mathcal H$. Only the segments near
+successive crossings $q,q_1,q_2$ of $\Sigma$ are shown.
+(c) The open circles mark points where $y\ne0$ and $B=0$.
+Approaching $q_n$ along its unstable arc gives $B(x_n,0)=0$.}
+\label{fig:homoclinic}
+\end{figure}","\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/30-local-rigidity/10-homoclinic}
+\caption{Transverse homoclinic returns (schematic, $\lambda_s>0$).
+(a) The transverse arrows indicate contraction and expansion.
+(b) The returning sheets of $W^u(\Gamma)$ meet $W^s(\Gamma)$
+along one homoclinic orbit $\mathcal H$. Only the segments near
+successive crossings $q,q_1,q_2$ of $\Sigma$ are shown.
+(c) The open circles mark points where $y\ne0$ and $B=0$.
+Approaching $q_n$ along its unstable arc gives $B(x_n,0)=0$.}
+\label{fig:homoclinic}
+\end{figure}"
+13-10,U013,由切平面得到不同切线,重排,sections/04-rigidity/30-local-rigidity.tex,108–121,22 (249.8–347.7),sections/04-rigidity/30-local-rigidity.tex,84–96,23 (74.5–176.6),把三维切面连同公共流向输运到 qₙ，横截盘中留下两条不同切线。,"We next show how transversality along the orbit gives a crossing
+in $\Sigma$ at each $q_n$ (Figure~\ref{fig:homoclinic}).
+The flow map taking $z$ to $q_n$ is a diffeomorphism preserving
+both weak manifolds. Its derivative therefore carries their
+transverse tangent planes at $z$ to transverse planes at $q_n$.
+These planes span the three-dimensional ambient space and both
+contain the flow direction, so
+\[
+ T_{q_n}W^s(\Gamma)\cap T_{q_n}W^u(\Gamma)=\R X(q_n).
+\]
+Since $T_{q_n}\Sigma$ is complementary to this line, it meets
+the two planes in distinct lines. Thus the arc of
+$W^u(\Gamma)\cap\Sigma$ through $q_n$ crosses the local stable
+curve $y=0$ transversely.","At each $q_n$ an unstable arc crosses $y=0$ transversely.
+Indeed, the flow map taking $z$ to
+$q_n$ is a diffeomorphism preserving
+both weak manifolds. Its derivative therefore carries their
+transverse tangent planes at $z$ to transverse planes at $q_n$.
+These planes span the three-dimensional ambient space and both
+contain the flow direction, so
+\[
+ T_{q_n}W^s(\Gamma)\cap T_{q_n}W^u(\Gamma)=\R X(q_n).
+\]
+Since $T_{q_n}\Sigma$ is complementary to this line, it meets
+the two planes in distinct lines, tangent respectively to the
+local stable curve and to the returning arc of $W^u(\Gamma)\cap\Sigma$."
+13-11,U013,沿弧除法与恒等定理,保留,sections/04-rigidity/30-local-rigidity.tex,123–136,22 (349.8–471.6),sections/04-rigidity/30-local-rigidity.tex,98–111,23 (178.6–305.3),沿不稳定弧选 y≠0 的点才能除以 yᵐ，到轴上取极限后再作一维解析延拓。,"Setting $y=0$ in $u|_\Sigma-c=y^m B(x,y)$ leaves $B(x,0)$
+undetermined, since $y^m$ already vanishes there. On the
+unstable arc we still have $u=c$, and the transverse crossing
+gives points of this arc with $y\ne0$ arbitrarily close to $q_n$.
+At these points we can divide by $y^m$ to obtain
+\[
+ B(x,y)=\frac{u|_\Sigma(x,y)-c}{y^m}=0.
+\]
+Letting $(x,y)$ tend to $q_n$ along the arc gives $B(x_n,0)=0$
+by continuity. The real analytic function $x\mapsto B(x,0)$
+thus has distinct zeros accumulating at zero. By the identity
+theorem in one variable it vanishes identically near zero,
+contrary to the choice of $m$. Hence $u|_\Sigma=c$ near $p$,
+and flow invariance gives $u=c$ on a neighborhood of $\Gamma$.","Setting $y=0$ in $u|_\Sigma-c=y^m B(x,y)$ leaves $B(x,0)$
+undetermined, since $y^m$ already vanishes there. On the
+unstable arc we still have $u=c$, and the transverse crossing
+gives points of this arc with $y\ne0$ arbitrarily close to $q_n$.
+At these points we can divide by $y^m$ to obtain
+\[
+ B(x,y)=\frac{u|_\Sigma(x,y)-c}{y^m}=0.
+\]
+Letting $(x,y)$ tend to $q_n$ along the arc gives $B(x_n,0)=0$
+by continuity. The real analytic function $x\mapsto B(x,0)$
+thus has distinct zeros accumulating at zero. By the identity
+theorem in one variable it vanishes identically near zero,
+contrary to the choice of $m$. Hence $u|_\Sigma=c$ near $p$,
+and flow invariance gives $u=c$ on a neighborhood of $\Gamma$."
+13-12,U013,在分布意义下旋转测试,重写,sections/04-rigidity/30-local-rigidity.tex,138–148,22 (474.9–558.1),sections/04-rigidity/30-local-rigidity.tex,113–125,23 (308.6–409.6),K 外没有可用的解析性，转回分布及纤维旋转测试。反向旋转和负测试模产生 eᶦᵏᵗ。,"To propagate constancy globally, we show that the nonempty
+flow-invariant open set $W=S^gM\setminus\supp(u-c)$ is also
+invariant under fiber rotations. For $\psi\in C_c^\infty(W)$,
+\[
+ f(t)=\langle u-c,\psi\circ\exp(-tV)\rangle
+     =\sum_{k\ge0}a_k e^{ikt},\qquad a_k=\langle u-c,\psi_{-k}\rangle.
+\]
+Indeed, $u-c$ has no negative modes, and rapid decay of the modes
+of $\psi$ gives absolute convergence (Lemma~\ref{lem:fourier}\ref{item:fourier-decay}).
+For small $|t|$ the rotated support stays in $W$, so $f$ vanishes
+on an open arc.","Outside $\mathcal K_g$ we have no analyticity to appeal to.
+Instead we use the absence of negative modes to show that the
+nonempty flow-invariant open set
+$W=S^gM\setminus\supp(u-c)$ is invariant under fiber rotations.
+For $\psi\in C_c^\infty(W)$, set
+\[
+ f(t)=\langle u-c,\psi\circ\exp(-tV)\rangle
+     =\sum_{k\ge0}a_k e^{ikt},\qquad a_k=\langle u-c,\psi_{-k}\rangle.
+\]
+Indeed, $u-c$ has no negative modes, and rapid decay of the modes
+of $\psi$ gives absolute convergence (Lemma~\ref{lem:fourier}\ref{item:fourier-decay}).
+For small $|t|$ the rotated support stays in $W$, so $f$ vanishes
+on an open arc."
+13-13,U013,有限平移与最低频率,衔接,sections/04-rigidity/30-local-rigidity.tex,150–156,22 (560.1–610.6),sections/04-rigidity/30-local-rigidity.tex,127–133,23 (411.7–474.5),有限个平移的乘积只有一项能给最低频率，无需另引边值理论。,"Choose $N$ translates $f(t+t_j)$ whose zero sets cover the circle.
+Their product vanishes identically. Yet if $a_n$ were the first
+nonzero coefficient of $f$, the coefficient of $e^{iNnt}$ in
+the product would be $a_n^N e^{in(t_1+\cdots+t_N)}\ne0$, since
+only the lowest mode of each factor can contribute. Thus $f\equiv0$.
+The rotated tests exhaust $C_c^\infty(\exp(tV)W)$, so
+$\exp(tV)W\subseteq W$ for every $t$.","Here the one-sided expansion is decisive. Choose $N$ translates $f(t+t_j)$ whose zero sets cover the circle.
+Their product vanishes identically. Yet if $a_n$ were the first
+nonzero coefficient of $f$, the coefficient of $e^{iNnt}$ in
+the product would be $a_n^N e^{in(t_1+\cdots+t_N)}\ne0$, since
+only the lowest mode of each factor can contribute. Thus $f\equiv0$.
+The rotated tests exhaust $C_c^\infty(\exp(tV)W)$, so
+$\exp(tV)W\subseteq W$ for every $t$."
+13-14,U013,可达性和零模,压缩,sections/04-rigidity/30-local-rigidity.tex,158–163,22 (613.4–650.0),sections/04-rigidity/30-local-rigidity.tex,135–140,23 (477.2–513.8),旋转、流、旋转给可达性，接回零模和测度。,"Since $M$ is closed and connected, any two base points are joined
+by a geodesic. A rotation, a flow map and another rotation thus
+carry any unit vector to any other. Hence $W=S^gM$ and $u=c$
+as distributions. As observed above, $u_0=0$ now forces $c=0$,
+and $\mu=\LiouvilleProb{g}$.
+\end{proof}","Since $M$ is closed and connected, any two base points are joined
+by a geodesic. A rotation, a flow map and another rotation thus
+carry any unit vector to any other. Hence $W=S^gM$ and $u=c$
+as distributions. Since $u_0=0$, we have $c=0$ and
+$\mu=\LiouvilleProb{g}$.
+\end{proof}"
+13-15,U013,判据的全部假设,衔接,,,,sections/04-rigidity/30-local-rigidity.tex,142–147,23 (525.0–574.0),回收定向、解析、Γ 所在集合及横截同宿条件，转向任意非空开集中的构造。,,"Thus on a closed connected oriented surface it suffices to find
+a real-analytic metric $g$ with a hyperbolic periodic orbit in
+$\mathcal K_g$ admitting a transverse homoclinic intersection.
+We next seek this configuration in an arbitrary nonempty open
+subset of $\mathcal C$, passing to the orientation cover when
+necessary."
+14-1,U014,寻找双曲周期轨道,保留,sections/04-rigidity/40-finding-orbit.tex,1,22 (658.6–668.4),sections/04-rigidity/40-finding-orbit.tex,1,23 (585.0–594.8),沿用小节标题及 sec:dynamics，承接推论 3.2 在 §3 的前引。,\subsection{Finding the hyperbolic orbit}\label{sec:dynamics},\subsection{Finding the hyperbolic orbit}\label{sec:dynamics}
+14-2,U014,从周期性到双曲性,展开,sections/04-rigidity/40-finding-orbit.tex,3–8,22 (673.6–722.1),sections/04-rigidity/40-finding-orbit.tex,3–10,23 (600.0–648.5),先说清底面均布给周期性，缺失的是双曲性。开放性与整轨不变性容许选邻近轨道。,"Suppose $g\in\mathcal C$ admits a sequence of closed geodesics
+equidistributed on $M$. Corollary~\ref{cor:negative} gives a periodic
+orbit in $\mathcal K_g$. Proposition~\ref{prop:analytic} requires a
+\emph{hyperbolic} orbit there. Since $\mathcal K_g$ is open and
+flow invariant, it suffices to find a hyperbolic orbit passing
+arbitrarily close to one point of the given orbit.","For $g\in\mathcal C$, equidistribution of a sequence of closed
+geodesics on $M$ gives a periodic orbit in $\mathcal K_g$ by
+Corollary~\ref{cor:negative}. We have no control yet over its
+multipliers. Proposition~\ref{prop:analytic} requires a
+\emph{hyperbolic} orbit in the same set. Since $\mathcal K_g$
+is open and flow invariant, it suffices to find a hyperbolic
+periodic orbit passing arbitrarily close to one point of the
+given orbit."
+14-3,U014,为什么要取两个剩余集,展开,sections/04-rigidity/40-finding-orbit.tex,10,23 (74.5–84.1),sections/04-rigidity/40-finding-orbit.tex,12–20,23 (659.1–722.1),在任意开集选择度量，两组剩余性质须同时出现，且周期轨道是先验未知的。,\subsubsection{Generic dynamical properties}\label{sec:generic-dynamics},"\subsubsection{Generic dynamical properties}\label{sec:generic-dynamics}
+
+We are free to choose the smooth metric in any nonempty open
+subset of $\mathcal C$. The equidistribution result recalled in
+Remark~\ref{rem:equidistribution} holds on a residual set of
+metrics. We shall intersect this set with a second residual set
+on which the returns at \emph{all} periodic orbits satisfy the
+conditions needed below. This allows us to use whichever orbit
+Corollary~\ref{cor:negative} supplies."
+14-4,U014,定义 4.5 与图 12,保留,sections/04-rigidity/40-finding-orbit.tex,12–47,23 (88.3–519.7),sections/04-rigidity/40-finding-orbit.tex,22–57,24 (73.8–514.4),定义 4.5 的两个条件、引导句和图 12 保持一致。盘上局部分离不排除别处相交。,"\begin{definition}[Kupka--Smale metrics]\label{def:kupka-smale}
+Following \cite[p.~2]{CO}, we call $g$ \emph{Kupka--Smale} if the
+following two conditions hold.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=2pt,parsep=0pt]
+\item Every periodic orbit and all its iterates are nondegenerate.
+For the return map $\Phi$ at a point $p$ of the orbit this means
+\[
+ \Det\bigl((D_p\Phi)^k-I\bigr)\ne0\qquad(k\ge1).
+\]
+Equivalently, no multiplier is a root of unity.
+\item For any two hyperbolic periodic orbits $\Gamma_1,\Gamma_2$,
+possibly equal, $W^s(\Gamma_1)\pitchfork W^u(\Gamma_2)$.
+That is, at every intersection point $q$,
+\[
+ T_qW^s(\Gamma_1)+T_qW^u(\Gamma_2)=T_q(S^gM).
+\]
+\end{enumerate}
+\end{definition}
+
+Figure~\ref{fig:ks-transversality} illustrates the second
+condition on a transverse disk, both for distinct periodic
+orbits and for a single periodic orbit.
+
+\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/40-finding-orbit/05-ks-transversality}
+\caption{The transversality condition for hyperbolic periodic orbits.
+Each disk shows local traces of an unstable manifold (red) and a
+stable manifold (blue) away from the periodic orbits.
+The intersections in (b) and (c) are heteroclinic, those in (e)
+and (f) homoclinic. The Kupka--Smale condition excludes the
+tangencies in (c) and (f). In (a) and (d) the displayed arcs
+are disjoint. Panel (e) shows the transverse homoclinic
+intersection required in Proposition~\ref{prop:analytic}.}
+\label{fig:ks-transversality}
+\end{figure}","\begin{definition}[Kupka--Smale metrics]\label{def:kupka-smale}
+Following \cite[p.~2]{CO}, we call $g$ \emph{Kupka--Smale} if the
+following two conditions hold.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*,itemsep=2pt,parsep=0pt]
+\item Every periodic orbit and all its iterates are nondegenerate.
+For the return map $\Phi$ at a point $p$ of the orbit this means
+\[
+ \Det\bigl((D_p\Phi)^k-I\bigr)\ne0\qquad(k\ge1).
+\]
+Equivalently, no multiplier is a root of unity.
+\item For any two hyperbolic periodic orbits $\Gamma_1,\Gamma_2$,
+possibly equal, $W^s(\Gamma_1)\pitchfork W^u(\Gamma_2)$.
+That is, at every intersection point $q$,
+\[
+ T_qW^s(\Gamma_1)+T_qW^u(\Gamma_2)=T_q(S^gM).
+\]
+\end{enumerate}
+\end{definition}
+
+Figure~\ref{fig:ks-transversality} illustrates the second
+condition on a transverse disk, both for distinct periodic
+orbits and for a single periodic orbit.
+
+\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/40-finding-orbit/05-ks-transversality}
+\caption{The transversality condition for hyperbolic periodic orbits.
+Each disk shows local traces of an unstable manifold (red) and a
+stable manifold (blue) away from the periodic orbits.
+The intersections in (b) and (c) are heteroclinic, those in (e)
+and (f) homoclinic. The Kupka--Smale condition excludes the
+tangencies in (c) and (f). In (a) and (d) the displayed arcs
+are disjoint. Panel (e) shows the transverse homoclinic
+intersection required in Proposition~\ref{prop:analytic}.}
+\label{fig:ks-transversality}
+\end{figure}"
+14-5,U014,相交存在与横截性,拆分,sections/04-rigidity/40-finding-orbit.tex,49–54,23 (533.3–581.8),sections/04-rigidity/40-finding-orbit.tex,59–63,24 (530.6–566.8),横截性只管已有的交点。非退化性既用于原轨道的分类，也用于邻近各周期点的迭代。,"The first condition leaves two possibilities. The multipliers are
+reciprocal since the return preserves area. If real, they lie off
+the unit circle, since $1$ and $-1$ are excluded. Otherwise they
+are complex conjugates of modulus one, and the orbit is irrationally
+elliptic. In this case we shall also use a twist condition on
+the cubic part of the return.","Suppose now that $g$ is Kupka--Smale. Condition (ii) makes any
+homoclinic intersection transverse, but does not ensure that one
+exists. Condition (i) applies both to the orbit supplied by
+Corollary~\ref{cor:negative} and to any nearby periodic orbit,
+even one of much longer period."
+14-6,U014,实乘子、有理和无理椭圆型,分类,sections/04-rigidity/40-finding-orbit.tex,49–54,23 (533.3–581.8),sections/04-rigidity/40-finding-orbit.tex,65–105,24 (570.0–722.1) · 25 (72.9–208.3),从行列式 1 穷尽实、非实两支，排除 ±1 及所有单位根。保留负双曲乘子，说明无理线性旋转缺少其他周期点。非零扭转有独立来源。,"The first condition leaves two possibilities. The multipliers are
+reciprocal since the return preserves area. If real, they lie off
+the unit circle, since $1$ and $-1$ are excluded. Otherwise they
+are complex conjugates of modulus one, and the orbit is irrationally
+elliptic. In this case we shall also use a twist condition on
+the cubic part of the return.","Let $\Phi$ be the return at a point $z_0$ of the given orbit
+and $\lambda_1,\lambda_2$ its multipliers.
+By Section~\ref{sec:return-maps},
+\[
+                      \lambda_1\lambda_2=\Det D_{z_0}\Phi=1.
+\]
+Since $D_{z_0}\Phi$ is real, the multipliers are either both real or
+a nonreal conjugate pair.
+\begin{enumerate}[label=\textup{\Roman*.},leftmargin=*,itemsep=3pt,parsep=2pt]
+\item If the multipliers are real, a repeated multiplier must
+equal $1$ or $-1$. The former makes the return degenerate and the
+latter makes its square degenerate, regardless of the Jordan form.
+Thus (i) excludes both possibilities, including parabolic returns.
+After relabelling, the remaining real pairs satisfy
+\[
+              \lambda_2=\lambda_1^{-1},\qquad
+              |\lambda_1|<1<|\lambda_2|.
+\]
+If both multipliers are negative, the orientation on each
+eigenline is reversed on the first return. For either sign we keep this
+orbit, which is hyperbolic.
+
+\item If the multipliers are nonreal, their product is
+$|\lambda_1|^2=1$, so the orbit is elliptic. Write the multipliers
+as $e^{\pm i\beta}$.
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=*,itemsep=2pt,parsep=0pt,
+                  beginpenalty=10000]
+\item In the rationally elliptic case $\beta/(2\pi)=p/q$,
+where $p\in\mathbb Z$ and $q\ge1$. Thus $e^{iq\beta}=1$,
+so the $q$th iterate is degenerate, contrary to (i).
+\item If $\beta/(2\pi)$ is irrational, the linearized return
+is conjugate to an irrational rotation. No positive power of
+this rotation fixes any vector other than the origin.
+\end{enumerate}
+\end{enumerate}
+Thus only the irrationally elliptic case requires further work.
+To find other periodic points we turn to the nonlinear terms of
+the return. The first Birkhoff coefficient measures
+the cubic twist in the normal form of Section~\ref{sec:twist}.
+Its nonvanishing is an additional generic property and does
+not follow from the Kupka--Smale condition."
+14-7,U014,定理 4.6 · 泛型扭转,保留,sections/04-rigidity/40-finding-orbit.tex,56–80,23 (589.8–722.1) · 24 (73.8–110.0),sections/04-rigidity/40-finding-orbit.tex,107–131,25 (218.7–392.1),定理 4.6 保留原文及其文献版本。对所有倍次的三阶条件含单独的矩阵非奇异性。,"\begin{theorem}[Contreras, surface case]\label{thm:generic-dynamics}
+On a closed surface, possibly nonorientable, a Baire-generic smooth
+metric is Kupka--Smale and has nonzero first Birkhoff coefficient
+at every elliptic periodic orbit.
+\end{theorem}
+\begin{proof}
+We spell out the specialization of \cite[Theorem~C(i), p.~764]{Contreras}
+to $k=\infty$. The theorem is stated for closed manifolds without
+an orientability assumption. The set $\mathcal G_0$ on
+pp.~769--770 imposes transversality, including homoclinic
+intersections by the convention on p.~763, and a condition on the
+$3$-jet of the return for every closed geodesic and all its
+iterates. For higher jets one takes the inverse image under
+truncation as on p.~768.
+
+In particular, each iterate has distinct multipliers. A root of
+unity would give an iterate with both multipliers equal to $1$.
+This proves the first condition of Definition~\ref{def:kupka-smale}.
+An elliptic return on our two-dimensional section has just one
+pair of multipliers. Thus the twist matrix in
+\cite[(4)]{Contreras} has a single entry,
+the first Birkhoff coefficient up to a nonzero normalization
+factor. The determinant condition defining $\mathcal G_0$ makes
+this entry nonzero.
+\end{proof}","\begin{theorem}[Contreras, surface case]\label{thm:generic-dynamics}
+On a closed surface, possibly nonorientable, a Baire-generic smooth
+metric is Kupka--Smale and has nonzero first Birkhoff coefficient
+at every elliptic periodic orbit.
+\end{theorem}
+\begin{proof}
+We spell out the specialization of \cite[Theorem~C(i), p.~764]{Contreras}
+to $k=\infty$. The theorem is stated for closed manifolds without
+an orientability assumption. The set $\mathcal G_0$ on
+pp.~769--770 imposes transversality, including homoclinic
+intersections by the convention on p.~763, and a condition on the
+$3$-jet of the return for every closed geodesic and all its
+iterates. For higher jets one takes the inverse image under
+truncation as on p.~768.
+
+In particular, each iterate has distinct multipliers. A root of
+unity would give an iterate with both multipliers equal to $1$.
+This proves the first condition of Definition~\ref{def:kupka-smale}.
+An elliptic return on our two-dimensional section has just one
+pair of multipliers. Thus the twist matrix in
+\cite[(4)]{Contreras} has a single entry,
+the first Birkhoff coefficient up to a nonzero normalization
+factor. The determinant condition defining $\mathcal G_0$ makes
+this entry nonzero.
+\end{proof}"
+14-8,U014,Birkhoff 正规形,保留,sections/04-rigidity/40-finding-orbit.tex,82,24 (120.2–129.9),sections/04-rigidity/40-finding-orbit.tex,133,25 (402.6–412.3),使用已有编号标题，在此定义正规形及其作用变量。,\subsubsection{Birkhoff normal form and the twist condition}\label{sec:twist},\subsubsection{Birkhoff normal form and the twist condition}\label{sec:twist}
+14-9,U014,给定映射的三次项,展开,sections/04-rigidity/40-finding-orbit.tex,84–100,24 (134.8–260.8),sections/04-rigidity/40-finding-orbit.tex,135–155,25 (417.1–580.8),固定度量。先剥离线性项，再写出三次项 ib exp(iβ)|z|²z/2。保留四阶余项和三阶微分界。,"Near an irrationally elliptic fixed point, the linearization
+alone gives no other periodic points. We use the variation of the
+rotation angle with the radius to close up the angle after many
+iterations.
+
+Irrationality excludes the resonances in \cite[(3)]{Contreras}.
+We can therefore choose coordinates $z=x+iy$ centered at the
+fixed point in which $\omega_\Sigma=\dd x\wedge\dd y$, $D_0\Phi$ is
+rotation through an angle $\beta$ with eigenvalues
+$\lambda_{1,2}=e^{\pm i\beta}$, and $\Phi$ has
+the cubic Birkhoff normal form \cite[(4)]{Contreras}
+\begin{equation}\label{eq:birkhoff}
+ \Phi(z)=e^{i(\beta+b|z|^2/2)}z+E(z),\qquad
+ E(z)=O(|z|^4),\qquad \dd E_z=O(|z|^3).
+\end{equation}
+Here $\beta$ is measured in radians and $b$ is the first Birkhoff
+coefficient with the action normalized as below.","Fix the metric and consider its return map $\Phi$ at an
+irrationally elliptic point. Irrationality excludes the resonances
+in \cite[(3)]{Contreras}. We may therefore choose coordinates
+$z=x+iy$ centered at the fixed point in which
+$\omega_\Sigma=\dd x\wedge\dd y$, the linearization is the
+rotation $z\mapsto e^{i\beta}z$, and $\Phi$ has the cubic
+Birkhoff normal form \cite[(4)]{Contreras}
+\begin{equation}\label{eq:birkhoff}
+ \Phi(z)=e^{i(\beta+b|z|^2/2)}z+E(z),\qquad
+ E(z)=O(|z|^4),\qquad \dd E_z=O(|z|^3).
+\end{equation}
+Here $\beta$ is measured in radians. With the normalization of
+the action below, $b\in\R$ is the first Birkhoff coefficient.
+In particular,
+\[
+ \Phi(z)=e^{i\beta}z+\frac{ib}{2}e^{i\beta}|z|^2z+O(|z|^4).
+\]
+The twist comes from this cubic term of the given map.
+For metrics in the residual set of
+Theorem~\ref{thm:generic-dynamics} we have $b\ne0$ without
+any further perturbation of the metric."
+14-10,U014,截断共振圆及其退化性,展开,sections/04-rigidity/40-finding-orbit.tex,102–110,24 (264.2–343.0),sections/04-rigidity/40-finding-orbit.tex,157–180,25 (582.1–722.1) · 26 (74.5–122.9),截断返回固定 I，一步角增量导数为 b。按 b 的正负从相应单侧逼近，整圆的切向特征值为 1，尚无双曲性。,"For the moment set $E=0$. In polar coordinates $z=re^{i\theta}$, with
+action $I=r^2/2$, the truncated map satisfies
+\[
+ r'=r,\qquad \theta'=\theta+\beta+bI,\qquad
+ \frac{\partial\theta'}{\partial I}=b.
+\]
+Thus the twist condition $b\ne0$ means that circles of different
+radii rotate through different angles. A radial segment bends,
+as in Figure~\ref{fig:twist}(b).","To see how twist can produce periodic points, first omit $E$.
+Write $z=re^{i\theta}$ and $I=r^2/2$. The truncated map fixes $I$
+and the angular advance in one step satisfies
+\[
+      \Delta\theta=\beta+bI,\qquad
+      \partial_I(\Delta\theta)=b .
+\]
+Thus different circles rotate through different angles when
+$b\ne0$ (Figure~\ref{fig:twist}(a,b)). For $r>0$ the condition
+for return after $q$ steps, with $p\in\mathbb Z$ turns, is
+\[
+ q(\beta+br^2/2)=2\pi p,\qquad
+ r^2=\frac{2}{b}\left(\frac{2\pi p}{q}-\beta\right).
+\]
+By density of the rationals, we can take $p/q$ tending to
+$\beta/(2\pi)$ from above if $b>0$ and from below if $b<0$.
+The corresponding resonant circles shrink to the origin.
+
+Each such circle is fixed pointwise by the $q$th iterate of the
+truncated map. Its tangent line therefore gives an eigenvalue
+$1$ at every point of the circle. These periodic points are
+degenerate. For the full map the circles need no longer be
+invariant, and we must both find a periodic point and determine
+its type."
+14-11,U014,式 (4.2) 的 q 步角增量,澄清,sections/04-rigidity/40-finding-orbit.tex,112–122,24 (344.1–437.3),sections/04-rigidity/40-finding-orbit.tex,182–191,26 (126.2–203.2),把单步 Δθ 与 q 步 Δ_qθ 分开。需累计非线性角增量为常数量级，故 r 与 q 的负二分之一次幂同阶。,"After $q$ steps the angular advance in this model is exactly
+$q\beta+qb r^2/2$. To vary the angle by an amount of order one
+while approaching the fixed point, take $r\asymp q^{-1/2}$.
+Equivalently, keep $s=qI$ in a fixed compact interval of positive
+values and write
+\begin{equation}\label{eq:twist-scale}
+ z=\sqrt{2s/q}\,e^{i\theta},\qquad
+ \Delta\theta=q\beta+bs\quad\text{in the truncated model}.
+\end{equation}
+For the full map the circles need no longer be invariant. We must
+control the accumulated error in both the map and its derivative.","To control the effect of $E$, we choose resonances for which
+the twist contributes an angle of order one over $q$ steps.
+This leads to $r\asymp q^{-1/2}$. In terms of $s=qI$ we have
+\begin{equation}\label{eq:twist-scale}
+ z=\sqrt{2s/q}\,e^{i\theta},\qquad
+ \Delta_q\theta=q\beta+bs\quad\text{in the truncated model}.
+\end{equation}
+Here $\Delta_q\theta$ is the total angular advance. For $s$ in a
+fixed compact interval in $(0,\infty)$, the dilation $w=\sqrt q\,z$
+takes the shrinking annulus to a fixed one (Figure~\ref{fig:twist}(c))."
+14-12,U014,图 13 · 固定尺度的环带,保留,sections/04-rigidity/40-finding-orbit.tex,124–136,24 (451.5–705.8) · 25 (74.5–84.1),sections/04-rigidity/40-finding-orbit.tex,193–205,26 (213.8–496.3),图 13 的两个盘是同一横截盘，第三联画的是伸缩后的固定环带。,"\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/40-finding-orbit/10-twist}
+\caption{The truncated Birkhoff normal form (schematic).
+The dashed radius maps to a straight segment in (a) and a curved
+arc in (b). Height is an auxiliary parameter interpolating between
+the two copies of the disk. In (c) the dilation $w=\sqrt q\,z$
+takes the shrinking annulus to a fixed one, on which the nonlinear
+angular advance after $q$ steps is $bs$.}
+\label{fig:twist}
+\end{figure}
+
+\subsubsection{Hyperbolic cycles near an elliptic point}\label{sec:elliptic-cycles}","\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/40-finding-orbit/10-twist}
+\caption{The truncated Birkhoff normal form (schematic).
+The dashed radius maps to a straight segment in (a) and a curved
+arc in (b). Height is an auxiliary parameter interpolating between
+the two copies of the disk. In (c) the dilation $w=\sqrt q\,z$
+takes the shrinking annulus to a fixed one, on which the nonlinear
+angular advance after $q$ steps is $bs$.}
+\label{fig:twist}
+\end{figure}
+
+\subsubsection{Hyperbolic cycles near an elliptic point}\label{sec:elliptic-cycles}"
+14-13,U014,角向闭合与径向位移,展开,sections/04-rigidity/40-finding-orbit.tex,138–141,25 (89.0–125.1),sections/04-rigidity/40-finding-orbit.tex,207–212,26 (501.2–550.3),角度闭合、剩余位移归零和导数判型是三个任务，正则性估计须到 C¹。,"The twist lets us solve the angular equation for the radius.
+Area preservation then forces the remaining displacement to vanish
+somewhere on the resulting curve. We give the argument on the
+section, following the rescaling in \cite[pp.~769--770]{Contreras}.","We return to the full map. The twist lets us close the angle
+by varying the radius. Area preservation then forces the radial
+displacement to vanish somewhere on the resulting curve.
+To distinguish a hyperbolic return among these zeros we shall
+also need control of the derivative. We follow the rescaling
+in \cite[pp.~769--770]{Contreras}."
+14-14,U014,引理 4.7 · 一次返回的余项,拆分,sections/04-rigidity/40-finding-orbit.tex,143–165,25 (139.2–323.1),sections/04-rigidity/40-finding-orbit.tex,214–241,26 (557.9–723.2) · 27 (73.8–112.8),保持引理 4.7 的原陈述。Φ_q 仅是一次返回在缩放坐标中的提升，Φ_q^q 才表示 q 次。单步值与微分同为 O(q⁻³ᐟ²)。,"\begin{lemma}[Hyperbolic cycles near an elliptic point]\label{lem:hyperbolic-cycles}
+Let $\Phi$ be a smooth area-preserving local diffeomorphism of a
+surface with an irrational elliptic fixed point and nonzero first
+Birkhoff coefficient there. Suppose that whenever $\Phi^q(w)=w$
+with $q\ge1$ and the cycle stays in the chart, $D_w\Phi^q$ has no
+eigenvalue $1$. Then every neighborhood of the fixed point contains
+an entire hyperbolic cycle of $\Phi$ distinct from the fixed point.
+\end{lemma}
+\begin{proof}
+Use \eqref{eq:birkhoff} with $b\ne0$ and let $\Phi_q$ denote the
+lift of the map in the coordinates \eqref{eq:twist-scale} whose
+angular component is close to $\theta+\beta$. On each fixed compact
+interval of positive $s$ we have
+\[
+ \Phi_q(\theta,s)=L_q(\theta,s)+R_q(\theta,s),\qquad
+ L_q(\theta,s)=(\theta+\beta+bs/q,s),\qquad
+ \|R_q\|_{C^1}=O(q^{-3/2}).
+\]
+Indeed, in the variable $w=\sqrt q\,z$ the error is
+$\sqrt q\,E(w/\sqrt q)$ and its differential is $\dd E_{w/\sqrt q}$.
+Both are $O(q^{-3/2})$ on bounded sets. The change to $(\theta,s)$
+now takes place on a fixed annulus bounded away from zero, so
+the same estimate holds in these coordinates.","\begin{lemma}[Hyperbolic cycles near an elliptic point]\label{lem:hyperbolic-cycles}
+Let $\Phi$ be a smooth area-preserving local diffeomorphism of a
+surface with an irrational elliptic fixed point and nonzero first
+Birkhoff coefficient there. Suppose that whenever $\Phi^q(w)=w$
+with $q\ge1$ and the cycle stays in the chart, $D_w\Phi^q$ has no
+eigenvalue $1$. Then every neighborhood of the fixed point contains
+an entire hyperbolic cycle of $\Phi$ distinct from the fixed point.
+\end{lemma}
+\begin{proof}
+Use \eqref{eq:birkhoff} with $b\ne0$. We seek a fixed point of
+$\Phi^q$ for large $q$. On the scale \eqref{eq:twist-scale} the
+angular shear of the truncated $q$th iterate is $b$, independent
+of $q$. We first show that the error in this shear tends to zero.
+
+In the scaled coordinates $(\theta,s)$, let $\Phi_q$ denote the
+lift of a \emph{single} application of $\Phi$ to real angles for
+which the new angle is close to $\theta+\beta$. On every strip
+$\R\times J'$ with $J'$ a compact interval in $(0,\infty)$,
+\[
+ \Phi_q(\theta,s)=L_q(\theta,s)+R_q(\theta,s),\qquad
+ L_q(\theta,s)=(\theta+\beta+bs/q,s),\qquad
+ \|R_q\|_{C^1}=O(q^{-3/2}).
+\]
+Indeed, in the variable $w=\sqrt q\,z$ the error is
+$\sqrt q\,E(w/\sqrt q)$ and its differential is $\dd E_{w/\sqrt q}$.
+Both are $O(q^{-3/2})$ on bounded sets. The change to $(\theta,s)$
+now takes place on a fixed annulus bounded away from zero, so
+the same estimate holds in these coordinates."
+14-15,U014,全部中间点留在条带内,澄清,sections/04-rigidity/40-finding-orbit.tex,167–173,25 (325.7–375.6),sections/04-rigidity/40-finding-orbit.tex,243–249,27 (116.1–178.4),先在较大条带 J′ 内应用估计，再以首次离开反证保证所有中间点均在内，避免先假定迭代可用。,"We need uniform control through the $q$th iterate. Start with
+$s\in J=[\pi/|b|,5\pi/|b|]$ and apply the estimate on a slightly
+larger compact interval in $(0,\infty)$. Each step changes $s$ by
+at most $Cq^{-3/2}$. Even up to a first exit within $q$ steps,
+the total change would be at most $Cq^{-1/2}$, less than the
+margin around $J$ for large $q$. Thus all $q$ steps are defined
+in the larger strip.","To apply this estimate $q$ times we must keep every intermediate
+point in the strip. Start with
+$s\in J=[\pi/|b|,5\pi/|b|]$ and choose $J'$ with $J\subset\Int J'$.
+Each step changes $s$ by at most $Cq^{-3/2}$. Even up to a first exit within $q$ steps,
+the total change would be at most $Cq^{-1/2}$, less than the
+distance from $J$ to the boundary of $J'$ for large $q$. Thus all
+$q$ steps are defined in the larger strip."
+14-16,U014,导数矩阵与迭代误差,展开,sections/04-rigidity/40-finding-orbit.tex,175–186,25 (376.6–474.8),sections/04-rigidity/40-finding-orbit.tex,251–268,27 (181.7–331.0),写出按序望远镜相消的矩阵积，逐一控制误差而不交换因子次序，得到式 (4.3)。,"The affine map $L_q$ has constant derivative
+$A=\left(\begin{smallmatrix}1&b/q\\0&1\end{smallmatrix}\right)$.
+Both $A$ and $D\Phi_q$ have norm at most $1+C/q$, so products
+of at most $q$ such matrices are uniformly bounded. For the values,
+each one-step error is transported by a power of $A$. For the
+derivatives, telescope the product of the $q$ derivatives against
+$A^q$, replacing one factor at a time. In each case the error is
+a sum of $q$ terms of order $q^{-3/2}$. Hence on $\R\times J$,
+\begin{equation}\label{eq:twist-iterate}
+ (\Theta,S)=\Phi_q^q(\theta,s)
+   =(\theta+q\beta+bs,s)+O_{C^1}(q^{-1/2}).
+\end{equation}","The shear per step is small enough that the errors accumulate
+at most linearly in $q$. Indeed, $L_q$ has constant derivative
+$A=\left(\begin{smallmatrix}1&b/q\\0&1\end{smallmatrix}\right)$.
+Both $A$ and $D\Phi_q$ have norm at most $1+C/q$, so products
+of at most $q$ such matrices are uniformly bounded. For the values,
+each one-step error is transported by a power of $A$. For the
+derivatives put $A_j=D_{\Phi_q^j(\theta,s)}\Phi_q$.
+Telescoping gives
+\[
+ A_{q-1}\cdots A_0-A^q
+ =\sum_{j=0}^{q-1} A_{q-1}\cdots A_{j+1}(A_j-A)A^j ,
+\]
+where an empty product is the identity. In each estimate we
+therefore sum $q$ terms of order $q^{-3/2}$. Hence on $\R\times J$,
+\begin{equation}\label{eq:twist-iterate}
+ (\Theta,S)=\Phi_q^q(\theta,s)
+   =(\theta+q\beta+bs,s)+O_{C^1}(q^{-1/2}).
+\end{equation}"
+14-17,U014,角向闭合的唯一解,展开,sections/04-rigidity/40-finding-orbit.tex,188–199,25 (490.1–601.6),sections/04-rigidity/40-finding-orbit.tex,270–286,27 (338.0–463.6),保留两端至少 π 的余量。Θₛ 与 b 同号，隐函数定理和唯一性分别给光滑性与周期性。,"We close the angle first because $\Theta_s=b+O(q^{-1/2})$ is
+bounded away from zero. Choose $p\in\mathbb Z$ so that
+\[
+ 2\pi\le \Sgn(b)(2\pi p-q\beta)\le4\pi.
+\]
+Such a choice is possible since the interval has length $2\pi$.
+As $s$ traverses $J$, $|b|s$ ranges from $\pi$ to $5\pi$.
+Thus $\Theta-\theta-2\pi p$ has opposite signs at the endpoints
+by \eqref{eq:twist-iterate}. Strict monotonicity gives a unique
+solution $s=h(\theta)$ for each $\theta$. The implicit function
+theorem gives smoothness, and uniqueness gives $2\pi$-periodicity
+since the angular displacement is periodic in $\theta$.","To close the angle with room for the error in
+\eqref{eq:twist-iterate}, choose $p\in\mathbb Z$ so that
+\[
+ 2\pi\le \Sgn(b)(2\pi p-q\beta)\le4\pi.
+\]
+The interval has length $2\pi$, and we do not require $p$ and
+$q$ to be coprime.
+As $s$ traverses $J$, $|b|s$ ranges from $\pi$ to $5\pi$.
+Thus $\Theta-\theta-2\pi p$ has opposite signs at the endpoints
+for large $q$. Moreover, $\Theta_s=b+O(q^{-1/2})$ is bounded
+away from zero. Strict monotonicity and the implicit function
+theorem give a unique smooth function $h\colon\R\to J$ with
+\[
+               \Theta(\theta,h(\theta))=\theta+2\pi p.
+\]
+Since $\Theta-\theta$ is periodic in $\theta$, uniqueness makes
+$h$ periodic with the same period $2\pi$."
+14-18,U014,圆盘恰当性与位移的零均值,拆分,sections/04-rigidity/40-finding-orbit.tex,201–228,25 (604.8–723.8) · 26 (74.4–188.7),sections/04-rigidity/40-finding-orbit.tex,288–317,27 (466.8–720.0),先解释有向面积，再用圆盘上的原始形式取得恰当性。环带上闭不足以推出恰当；沿图形拉回得到 δ dθ。,"On the graph of $h$, the $q$th iterate fixes the angle modulo $2\pi$
+and changes $s$ by
+\[
+ \delta(\theta)=S(\theta,h(\theta))-h(\theta).
+\]
+Thus $\delta(\theta)=0$ precisely when the graph meets its image
+at $(\theta,h(\theta))$, giving a fixed point of $\Phi^q$
+(Figure~\ref{fig:angular-closure}(a)).
+To see why $\delta$ has mean zero, we need an exactness
+statement on the annulus. We obtain it from the disk, where the
+one-form
+\[
+ \lambda_q=s\,\dd\theta=\tfrac q2(x\,\dd y-y\,\dd x)
+\]
+extends across the center and satisfies
+$\dd\lambda_q=q\,\dd x\wedge\dd y$. On a small disk about the
+origin mapped into the coordinate chart, $\Phi^*\lambda_q-\lambda_q$
+is closed by area preservation and hence exact. \begin{samepage}For large $q$
+the annulus over $J$ and all its first $q$ images lie in this
+disk. Consequently
+\[
+ (\Phi^q)^*\lambda_q-\lambda_q
+ =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+\]
+is exact on the annulus.\end{samepage} Along the graph the angle advances by
+the constant $2\pi p$, so the restriction of this form is
+$\delta(\theta)\,\dd\theta$. Integration around the graph gives
+$\int_0^{2\pi}\delta(\theta)\,\dd\theta=0$.","On the graph of $h$, the $q$th iterate fixes the angle modulo $2\pi$
+and changes $s$ by
+\[
+ \delta(\theta)=S(\theta,h(\theta))-h(\theta).
+\]
+Thus a point on the graph is fixed by $\Phi^q$ exactly when
+$\delta(\theta)=0$. To find such a point, we show that the signed
+area between the graphs vanishes (Figure~\ref{fig:angular-closure}(a)).
+
+Area preservation on an annulus alone would only give a closed
+one-form. We obtain exactness by returning to the disk. Indeed,
+\[
+ \lambda_q=s\,\dd\theta=\tfrac q2(x\,\dd y-y\,\dd x)
+\]
+extends across the origin and satisfies
+$\dd\lambda_q=q\,\dd x\wedge\dd y$. On a small disk about the
+origin mapped into the chart, $\Phi^*\lambda_q-\lambda_q$ is
+closed by area preservation and hence exact. For large $q$ the
+annulus over $J$ and all its first $q$ images lie in this disk
+by the bound on $s$. Thus
+\[
+ (\Phi^q)^*\lambda_q-\lambda_q
+ =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+\]
+is exact on the annulus. Along the graph the angle advances by
+the constant $2\pi p$, so the restriction of this form is
+$\delta(\theta)\,\dd\theta$. Consequently
+\[
+                  \int_0^{2\pi}\delta(\theta)\,\dd\theta=0 .
+\]"
+14-19,U014,图 14 · 穿越方向,保留,sections/04-rigidity/40-finding-orbit.tex,230–239,26 (206.8–405.6),sections/04-rigidity/40-finding-orbit.tex,319–328,28 (72.0–270.8),图 14 左侧的有向面积和右侧两种穿越方向，选取规则和 Θₛ 的符号一致。,"\begin{figure}[!htb]
+\centering
+\input{figures/04-rigidity/40-finding-orbit/20-angular-closure}
+\caption{Selecting a hyperbolic return (schematic).
+(a) The signed area between the graph of $h$ (dashed) and its
+image (solid) is zero. (b) For $\Theta_s>0$ the upward crossing at
+$\theta_*$ gives $\Tr(D\Phi_q^q)=2+\Theta_s\delta'(\theta_*)>2$.
+For $\Theta_s<0$ one selects a downward crossing.}
+\label{fig:angular-closure}
+\end{figure}","\begin{figure}[!htb]
+\centering
+\input{figures/04-rigidity/40-finding-orbit/20-angular-closure}
+\caption{Selecting a hyperbolic return (schematic).
+(a) The signed area between the graph of $h$ (dashed) and its
+image (solid) is zero. (b) For $\Theta_s>0$ the upward crossing at
+$\theta_*$ gives $\Tr(D\Phi_q^q)=2+\Theta_s\delta'(\theta_*)>2$.
+For $\Theta_s<0$ one selects a downward crossing.}
+\label{fig:angular-closure}
+\end{figure}"
+14-20,U014,简单零点与迹的符号,拆分,sections/04-rigidity/40-finding-orbit.tex,241–265,26 (425.9–619.7),sections/04-rigidity/40-finding-orbit.tex,330–363,28 (289.0–517.1),先把导数和迹相联。所有周期点相应迭代非退化才有简单零点，结合均值及周期性选同号穿越。还要回到最小周期。,"It remains to select a zero giving a hyperbolic return.
+Differentiating the two displacements along the graph yields
+\[
+ \Theta_\theta-1=-\Theta_s h',\qquad
+ \delta'=S_\theta+(S_s-1)h'.
+\]
+At a zero of $\delta$ we can read off the trace from the crossing
+direction. Indeed, preservation of $\dd s\wedge\dd\theta$ gives
+$\Det D\Phi_q^q=1$, so
+\[
+ \begin{aligned}
+ 2-\Tr(D\Phi_q^q)
+   &=\Det(D\Phi_q^q-I)\\
+   &=(\Theta_\theta-1)(S_s-1)-\Theta_s S_\theta
+     =-\Theta_s\,\delta'(\theta).
+ \end{aligned}
+\]
+The determinant is nonzero by the hypothesis on periodic points.
+Thus every zero is simple and $\delta$ cannot vanish identically.
+Its zero mean forces both signs, so by periodicity it crosses zero
+in both directions. Choose a zero $\theta_*$ at which $\delta'$
+has the sign of $\Theta_s$ (Figure~\ref{fig:angular-closure}(b)).
+The trace then exceeds two, giving a hyperbolic return.
+The least period divides $q$, so the derivative of the least-period
+return is hyperbolic as well.","A fixed point need not be hyperbolic. To determine its type we
+relate the slope of $\delta$ at a zero to the linearized return.
+Differentiating along the graph gives
+\[
+ \Theta_\theta-1=-\Theta_s h',\qquad
+ \delta'=S_\theta+(S_s-1)h'.
+\]
+At a zero, $D\Phi_q^q$ is conjugate to the derivative of $\Phi^q$
+at the corresponding fixed point, since the two lifts of the angle
+differ by $2\pi p$. Preservation of
+$\dd s\wedge\dd\theta=q\,\dd x\wedge\dd y$ gives determinant one.
+Hence
+\[
+ \begin{aligned}
+ 2-\Tr(D\Phi_q^q)
+   &=\Det(D\Phi_q^q-I)\\
+   &=(\Theta_\theta-1)(S_s-1)-\Theta_s S_\theta
+     =-\Theta_s\,\delta'(\theta).
+ \end{aligned}
+\]
+By the nondegeneracy hypothesis this determinant is nonzero.
+Thus every zero of $\delta$ is simple. In particular $\delta$
+cannot vanish identically, so its zero mean forces both signs.
+
+By periodicity there are crossings in both directions. Choose
+a zero $\theta_*$ at which $\delta'$ has the sign of $\Theta_s$
+(Figure~\ref{fig:angular-closure}(b)). Then
+\[
+             \Tr(D\Phi_q^q)=2+\Theta_s\,\delta'(\theta_*)>2 ,
+\]
+so the multipliers are real, reciprocal and off the unit circle.
+The least period divides $q$, and the derivative of the $q$th
+iterate is a power of the derivative of the least-period return.
+Thus the latter is hyperbolic as well."
+14-21,U014,整个周期落入给定邻域,重写,sections/04-rigidity/40-finding-orbit.tex,267–271,26 (622.3–659.2),sections/04-rigidity/40-finding-orbit.tex,365–368,28 (519.5–544.3),半径对整条周期一致趋零，正下界只用于排除中心。,"All points of this cycle have $s$ in the larger compact interval
+in $(0,\infty)$. Their radii are therefore positive and uniformly
+$O(q^{-1/2})$. Taking $q$ large puts the entire cycle in the
+prescribed neighborhood.
+\end{proof}","All points of this cycle have $s\in J'\subset(0,\infty)$. Their radii are therefore positive and uniformly
+$O(q^{-1/2})$. Taking $q$ large puts the entire cycle in the
+prescribed neighborhood.
+\end{proof}"
+14-22,U014,§4.4.4 · 在开集中选取度量,前移,sections/04-rigidity/50-density.tex,178–184,29 (142.8–193.0),sections/04-rigidity/40-finding-orbit.tex,370–379,28 (553.4–617.5),原命题 4.11 开头的 Baire 选取移到 §4.4.4，随后才从推论 3.2 得到 z。,"Let $\mathcal U$ be a nonempty relatively open subset of $\mathcal C$.
+It is open in $\Met^\infty(M)$ by Lemma~\ref{lem:conjugate-open}.
+Intersect the two residual sets given by Theorem~\ref{thm:generic-dynamics}
+and the equidistribution result recalled in Remark~\ref{rem:equidistribution}.
+By the Baire theorem we may choose $g_0$ in this intersection
+inside $\mathcal U$. Corollary~\ref{cor:negative} then gives a
+periodic vector $z\in\mathcal K_{g_0}$.","\subsubsection{Choosing the metric and the hyperbolic orbit}\label{sec:choosing-orbit}
+
+Let $\mathcal U$ be a nonempty relatively open subset of $\mathcal C$.
+It is open in $\Met^\infty(M)$ by Lemma~\ref{lem:conjugate-open}.
+The two residual sets given by Remark~\ref{rem:equidistribution}
+and Theorem~\ref{thm:generic-dynamics} have residual intersection.
+Since $\Met^\infty(M)$ is a Baire space, this intersection meets
+$\mathcal U$. Choose $g_0$ there. Corollary~\ref{cor:negative}
+applied to a sequence equidistributed on $M$ gives a periodic
+vector $z\in\mathcal K_{g_0}$."
+14-23,U014,保留双曲轨道或选取截面,前移,sections/04-rigidity/50-density.tex,186–188,29 (195.3–218.9),sections/04-rigidity/40-finding-orbit.tex,381–385,28 (619.8–656.4),原在命题 4.11 中。实双曲情形保留原轨道，椭圆情形取落在开集内的截面。,"If this orbit is hyperbolic, we retain it. Otherwise the return $\Phi$
+at $z$ is irrationally elliptic with nonzero first Birkhoff
+coefficient. Choose the section $\Sigma$ inside $\mathcal K_{g_0}$.","If its orbit is hyperbolic, we take this orbit for $\Gamma$.
+Otherwise the classification in Section~\ref{sec:generic-dynamics}
+gives an irrationally elliptic return $\Phi$ at $z$, and
+Theorem~\ref{thm:generic-dynamics} gives nonzero twist. Choose
+the section $\Sigma$ inside the open set $\mathcal K_{g_0}$."
+14-24,U014,流向商空间与周期倍次,前移,sections/04-rigidity/50-density.tex,190–205,29 (220.5–326.3),sections/04-rigidity/40-finding-orbit.tex,387–404,28 (658.6–723.3) · 29 (73.8–123.5),原在命题 4.11 中。将变时导数投到流向的商空间，核实所有短周期倍次均非退化。,"To check the nondegeneracy hypothesis of
+Lemma~\ref{lem:hyperbolic-cycles}, let $\Phi^q(w)=w$ in the
+chart. For $y$ near $w$ write $\tau_q(y)$ for the sum of the
+first $q$ return times and put $T=\tau_q(w)$. Differentiating
+$\Phi^q(y)=\geoflow{g_0}{\tau_q(y)}y$ at $w$ gives, for
+$\xi\in T_w\Sigma$,
+\[
+ D_w\Phi^q(\xi)
+ =D_w\geoflow{g_0}{T}(\xi)+(\dd\tau_q)_w(\xi)\,X(w).
+\]
+Projection identifies $T_w\Sigma$ with
+$T_w(S^{g_0}M)/\R X(w)$ and annihilates the second term. Since
+$T$ is a positive integer multiple of the least period
+of $w$, the eigenvalues of $D_w\Phi^q$ are the corresponding
+powers of the multipliers of the orbit. Neither power equals
+$1$ by Definition~\ref{def:kupka-smale}.","We must check the nondegeneracy in Lemma~\ref{lem:hyperbolic-cycles}
+for every cycle in the chart, even if its period for the flow
+is shorter than the sum of the return times. If $\Phi^q(w)=w$,
+let $\tau_q(y)$ be the sum of the first $q$ return times for
+$y$ near $w$ and put $T=\tau_q(w)$. Differentiating
+$\Phi^q(y)=\geoflow{g_0}{\tau_q(y)}y$ at $w$ gives, for
+$\xi\in T_w\Sigma$,
+\[
+ D_w\Phi^q(\xi)
+ =D_w\geoflow{g_0}{T}(\xi)+(\dd\tau_q)_w(\xi)\,X(w).
+\]
+Projection identifies $T_w\Sigma$ with
+$T_w(S^{g_0}M)/\R X(w)$ and annihilates the second term. On this
+quotient the time-$T$ derivative is a power of the linearized
+return over the least period, since $T$ is a positive integer
+multiple of that period. Thus the eigenvalues of $D_w\Phi^q$
+are the corresponding powers of the flow multipliers. Neither
+equals $1$ by Definition~\ref{def:kupka-smale}(i)."
+14-25,U014,两种情形的汇合,前移,sections/04-rigidity/50-density.tex,207–211,29 (329.6–366.2),sections/04-rigidity/40-finding-orbit.tex,406–412,29 (126.0–176.0),原在命题 4.11 中。先从截面读回流的双曲性，再由开性和流不变性取得整轨包含。,"Lemma~\ref{lem:hyperbolic-cycles} now supplies a hyperbolic
+cycle in the section. By the same relation between multipliers,
+its flow orbit is hyperbolic. In either case we have a hyperbolic
+periodic orbit
+$\Gamma\subset\mathcal K_{g_0}$ by flow invariance.","Lemma~\ref{lem:hyperbolic-cycles} now gives a hyperbolic cycle
+in $\Sigma$. The same relation between multipliers shows that
+the corresponding flow orbit $\Gamma$ is hyperbolic. In either case $\Gamma$
+meets $\mathcal K_{g_0}$ and hence lies entirely in it by flow
+invariance. We have obtained a smooth Kupka--Smale metric
+$g_0\in\mathcal U$ and a hyperbolic periodic orbit
+$\Gamma\subset\mathcal K_{g_0}$."
+15-1,U015,同宿交点与解析逼近,保留,sections/04-rigidity/50-density.tex,1,26 (671.6–681.3),sections/04-rigidity/50-density.tex,1,29 (185.2–194.9),沿用小节标题和 sec:density。,\subsection{Homoclinic intersections and analytic approximation}\label{sec:density},\subsection{Homoclinic intersections and analytic approximation}\label{sec:density}
+15-2,U015,还要取得的两项性质,重写,sections/04-rigidity/50-density.tex,3–6,26 (686.6–722.1),sections/04-rigidity/50-density.tex,3–10,29 (200.2–259.5),以 §4.4.4 的任意开集、光滑度量和双曲轨道为起点，只再索取同宿点和解析性。,"We still need a transverse homoclinic orbit and a real-analytic
+metric to apply Proposition~\ref{prop:analytic}. We first obtain
+the intersection for a smooth metric, then show that the orbit
+and the intersection survive analytic approximation.","In every nonempty open subset $\mathcal U$ of $\mathcal C$ we
+now have a smooth Kupka--Smale metric $g_0$ and a hyperbolic
+periodic orbit $\Gamma\subset\mathcal K_{g_0}$.
+To apply Proposition~\ref{prop:analytic} we still need a transverse
+homoclinic intersection and a real-analytic metric. We first find
+the intersection for $g_0$, working on the orientation cover if
+necessary. We then vary the metric while retaining this particular
+orbit and intersection."
+15-3,U015,定向双覆盖,保留,sections/04-rigidity/50-density.tex,8–9,27 (74.5–82.0),sections/04-rigidity/50-density.tex,12–13,29 (271.7–279.2),先解决覆盖上如何取得所需同宿点。,"\subsubsection{Homoclinic intersections and the orientation cover}
+\label{sec:cover-dynamics}","\subsubsection{Homoclinic intersections and the orientation cover}
+\label{sec:cover-dynamics}"
+15-4,U015,同宿存在与 KS(ii),澄清,sections/04-rigidity/50-density.tex,11–15,27 (88.3–124.5),sections/04-rigidity/50-density.tex,15–18,29 (285.5–322.3),存在性来自 Contreras 与 Oliveira 定理 A，横截性来自定义 4.5(ii)。,"Transversality alone does not supply an intersection.
+Contreras and Oliveira \cite[Theorem~A]{CO} proved that for a
+Kupka--Smale metric on a closed surface every hyperbolic periodic
+orbit has a homoclinic point. The intersection is transverse by
+Definition~\ref{def:kupka-smale}.","Contreras and Oliveira \cite[Theorem~A]{CO} proved that for a
+Kupka--Smale metric on a closed surface every hyperbolic periodic
+orbit has a homoclinic point. Once such a point exists,
+Definition~\ref{def:kupka-smale}(ii) gives transversality."
+15-5,U015,同宿轨道的两端,展开,sections/04-rigidity/50-density.tex,17–21,27 (127.8–176.3),sections/04-rigidity/50-density.tex,20–26,29 (325.1–373.5),一条同宿轨道的提升可能连接 Γ 的不同提升，所以直接在定向覆盖上用存在定理。,"For nonorientable $M$ we need this conclusion on the orientation
+double cover, where the angular modes in Proposition~\ref{prop:analytic}
+are defined. A homoclinic orbit downstairs might lift to an orbit
+joining two different lifts of the periodic orbit. We therefore
+apply the theorem directly upstairs.","If $M$ is nonorientable, the positive modes in
+Proposition~\ref{prop:analytic} require us to work on the
+orientation double cover. Lifting a homoclinic orbit of $\Gamma$
+need not give a homoclinic orbit there. Its two ends could
+approach different lifts of $\Gamma$. We therefore verify the
+Kupka--Smale condition upstairs so that we can apply the theorem
+directly to a chosen lift."
+15-6,U015,引理 4.8 · 提升 KS 条件,保留,sections/04-rigidity/50-density.tex,23–65,27 (185.4–484.4),sections/04-rigidity/50-density.tex,28–70,29 (381.7–674.0),区分一圈回原片及两圈回原片，覆盖局部同构保谱的幂次与切平面张成；两个不同提升可对应同一条基轨。,"\begin{lemma}[Kupka--Smale metrics on the orientation cover]
+\label{lem:cover-ks}
+Let $p:\widehat M\to M$ be the orientation double cover of a closed
+nonorientable surface. If $g$ is Kupka--Smale, then so is $p^*g$.
+\end{lemma}
+\begin{proof}
+The induced covering $\Pi$ of unit tangent bundles intertwines
+the flows. Let $\Gamma$ have least period $T$, and let $\Phi$ be
+the return to a small disk through a point of $\Gamma$. The
+time-$T$ map upstairs permutes the two lifts of the marked point.
+If it fixes both, there are two lifts of least period $T$.
+If it exchanges them, there is one lift of least period $2T$.
+Indeed, any period upstairs must be a multiple of $T$.
+
+The return near time $T$ carries a small lifted disk to the sheet
+determined by this permutation. Let $m$ be the number of steps
+until the sheet returns to itself. As germs, the first return
+$\widehat\Phi$ to the lifted disk and the return downstairs satisfy
+\[
+ \Pi\circ\widehat\Phi=\Phi^m\circ\Pi,\qquad
+ m\in\{1,2\}.
+\]
+Every periodic orbit upstairs arises this way.
+Its multipliers are the $m$th powers of those downstairs, so no
+iterate is degenerate and hyperbolicity is equivalent upstairs
+and downstairs.
+
+For a hyperbolic orbit, $\Phi$ and $\Phi^2$ have the same local
+stable and unstable germs. Indeed, convergence of the even iterates
+implies convergence of the odd ones by continuity, in either time
+direction, after shrinking the neighborhood. By the conjugacy,
+$\Pi$ identifies the corresponding local curves. Transporting them
+by the flow gives, for each lift $\widehat\Gamma$ and $\sigma=s,u$,
+\[
+ \dd\Pi_{\widehat z}\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+   =T_{\Pi(\widehat z)}W^\sigma(\Gamma)
+ \qquad(\widehat z\in W^\sigma(\widehat\Gamma)).
+\]
+Transversality lifts since $\dd\Pi_{\widehat z}$ is an isomorphism
+at every $\widehat z$.
+For two different lifts of the same orbit this uses the case
+$\Gamma_1=\Gamma_2$ in Definition~\ref{def:kupka-smale}.
+\end{proof}","\begin{lemma}[Kupka--Smale metrics on the orientation cover]
+\label{lem:cover-ks}
+Let $p:\widehat M\to M$ be the orientation double cover of a closed
+nonorientable surface. If $g$ is Kupka--Smale, then so is $p^*g$.
+\end{lemma}
+\begin{proof}
+The induced covering $\Pi$ of unit tangent bundles intertwines
+the flows. Let $\Gamma$ have least period $T$, and let $\Phi$ be
+the return to a small disk through a point of $\Gamma$. The
+time-$T$ map upstairs permutes the two lifts of the marked point.
+If it fixes both, there are two lifts of least period $T$.
+If it exchanges them, there is one lift of least period $2T$.
+Indeed, any period upstairs must be a multiple of $T$.
+
+The return near time $T$ carries a small lifted disk to the sheet
+determined by this permutation. Let $m$ be the number of steps
+until the sheet returns to itself. As germs, the first return
+$\widehat\Phi$ to the lifted disk and the return downstairs satisfy
+\[
+ \Pi\circ\widehat\Phi=\Phi^m\circ\Pi,\qquad
+ m\in\{1,2\}.
+\]
+Every periodic orbit upstairs arises this way.
+Its multipliers are the $m$th powers of those downstairs, so no
+iterate is degenerate and hyperbolicity is equivalent upstairs
+and downstairs.
+
+For a hyperbolic orbit, $\Phi$ and $\Phi^2$ have the same local
+stable and unstable germs. Indeed, convergence of the even iterates
+implies convergence of the odd ones by continuity, in either time
+direction, after shrinking the neighborhood. By the conjugacy,
+$\Pi$ identifies the corresponding local curves. Transporting them
+by the flow gives, for each lift $\widehat\Gamma$ and $\sigma=s,u$,
+\[
+ \dd\Pi_{\widehat z}\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+   =T_{\Pi(\widehat z)}W^\sigma(\Gamma)
+ \qquad(\widehat z\in W^\sigma(\widehat\Gamma)).
+\]
+Transversality lifts since $\dd\Pi_{\widehat z}$ is an isomorphism
+at every $\widehat z$.
+For two different lifts of the same orbit this uses the case
+$\Gamma_1=\Gamma_2$ in Definition~\ref{def:kupka-smale}.
+\end{proof}"
+15-7,U015,在选定提升上取得同宿点,前移,sections/04-rigidity/50-density.tex,213–219,29 (367.2–419.4),sections/04-rigidity/50-density.tex,72–82,29 (682.7–722.1) · 30 (72.0–112.7),从命题 4.11 移到引理 4.8 后。统一恒等映射与定向双覆盖，指定提升轨道并在上层取得相交。,"Let $p:\widehat M\to M$ be the orientation double cover when
+$M$ is nonorientable and the identity otherwise. In either case
+$p^*g_0$ is Kupka--Smale, by Lemma~\ref{lem:cover-ks} in the
+nontrivial case. A lift of $\Gamma$ is hyperbolic and lies in
+$\mathcal K_{p^*g_0}$ since the normal Jacobi equation is unchanged.
+Applying \cite[Theorem~A]{CO} to this lift gives a homoclinic
+point, transverse by the Kupka--Smale condition.","Let $p\colon\widehat M\to M$ denote the orientation double cover
+if $M$ is nonorientable and the identity otherwise.
+Choose an orientation of $\widehat M$ and a lift $\widehat\Gamma$
+of $\Gamma$. Then $p^*g_0$ is Kupka--Smale and $\widehat\Gamma$
+is hyperbolic, by Lemma~\ref{lem:cover-ks} in the covering case.
+As $p$ is a local isometry, the normal Jacobi equation along
+the lifted geodesic agrees with that downstairs. Thus
+$\widehat\Gamma\subset\mathcal K_{p^*g_0}$. Applying the theorem
+of Contreras and Oliveira to $p^*g_0$ gives a homoclinic point
+of $\widehat\Gamma$. This intersection is transverse by
+Definition~\ref{def:kupka-smale}(ii)."
+15-8,U015,两个方程在不同的盘上,展开,sections/04-rigidity/50-density.tex,67,27 (495.6–505.3),sections/04-rigidity/50-density.tex,84–90,30 (122.6–172.6),先区分延续周期轨道、延续交点两件事，指出以有限时间联系两个局部方程。,\subsubsection{Persistence under metric perturbations}\label{sec:persistence},"\subsubsection{Persistence under metric perturbations}\label{sec:persistence}
+
+Two local equations govern persistence. One locates the periodic
+orbit on a section through it. The other locates the intersection
+of the continued weak manifolds on a disk away from the orbit.
+To relate the two disks we use only finite segments of the
+homoclinic orbit."
+15-9,U015,引理 4.9 · 度量与返回映射,保留,sections/04-rigidity/50-density.tex,69–86,27 (509.5–645.5),sections/04-rigidity/50-density.tex,92–109,30 (183.0–318.6),径向辨认固定环境，度量 C² 收敛给流在有限时间上的 C¹ 收敛和局部返回 C¹ 连续依赖。,"\begin{lemma}[Persistence of a transverse homoclinic orbit]
+\label{lem:persistence}
+Let $\Gamma$ be a hyperbolic periodic orbit of the geodesic flow
+of $g$ with a transverse homoclinic point $q$. For all smooth
+metrics $h$ sufficiently close to $g$ in $C^2$, its hyperbolic
+continuation $\Gamma_h$ has a transverse homoclinic point $q_h\to q$
+as $h\to g$. If $\Gamma\subset\mathcal K_g$, then $\Gamma_h\subset\mathcal K_h$.
+\end{lemma}
+\begin{proof}
+Use the radial identification of Section~\ref{sec:preliminaries}
+with reference metric $g$. The geodesic vector field depends on
+the metric and its first derivatives, so $C^2$ convergence of
+metrics gives $C^1$ convergence of the vector fields and hence
+of their flows on bounded time intervals. Fix a transverse disk
+$\Sigma$ at $z\in\Gamma$. Transversality makes the hitting time near the
+period a $C^1$ function of the initial point varying continuously
+in $C^1$ with the metric. Thus the local return maps $\Phi_h$
+converge to $\Phi_g$ in $C^1$.","\begin{lemma}[Persistence of a transverse homoclinic orbit]
+\label{lem:persistence}
+Let $\Gamma$ be a hyperbolic periodic orbit of the geodesic flow
+of $g$ with a transverse homoclinic point $q$. For all smooth
+metrics $h$ sufficiently close to $g$ in $C^2$, its hyperbolic
+continuation $\Gamma_h$ has a transverse homoclinic point $q_h\to q$
+as $h\to g$. If $\Gamma\subset\mathcal K_g$, then $\Gamma_h\subset\mathcal K_h$.
+\end{lemma}
+\begin{proof}
+Use the radial identification of Section~\ref{sec:preliminaries}
+with reference metric $g$. The geodesic vector field depends on
+the metric and its first derivatives, so $C^2$ convergence of
+metrics gives $C^1$ convergence of the vector fields and hence
+of their flows on bounded time intervals. Fix a transverse disk
+$\Sigma$ at $z\in\Gamma$. Transversality makes the hitting time near the
+period a $C^1$ function of the initial point varying continuously
+in $C^1$ with the metric. Thus the local return maps $\Phi_h$
+converge to $\Phi_g$ in $C^1$."
+15-10,U015,在 Σ 上延续不动点,拆分,sections/04-rigidity/50-density.tex,88–93,27 (647.7–696.2),sections/04-rigidity/50-density.tex,111–128,30 (320.9–460.6),在固定截面 Σ 的坐标中解不动点方程。保持原来 s<T 时的 Jacobi 严格负号，再用流不变性覆盖整轨。,"Since $D_z\Phi_g-I$ is invertible, the implicit function theorem
+gives a nearby fixed point $z_h$, still hyperbolic. Convergence
+of the return times gives $\Gamma_h\to\Gamma$. If $z\in\mathcal K_g$,
+choose $s<T$ with $B_{z,s}(T)<0$ as in \eqref{eq:conjugate-sign}.
+This strict inequality persists at $z_h$ for the same times.
+Flow invariance then gives $\Gamma_h\subset\mathcal K_h$.","In coordinates on $\Sigma$ the fixed point equation is
+\[
+ \Phi_h(w)-w=0.
+\]
+At $(h,w)=(g,z)$ the derivative in $w$ is $D_z\Phi_g-I$.
+Neither multiplier equals $1$, so
+\[
+ \Det(D_z\Phi_g-I)\ne0.
+\]
+The implicit function theorem with continuous parameter $h$
+now gives a fixed point $z_h\to z$. It remains hyperbolic by
+$C^1$ convergence (Figure~\ref{fig:persistent-crossing}(a)). Since the return times
+converge, $\Gamma_h\to\Gamma$.
+
+If $z\in\mathcal K_g$, choose $s<T$ with $B_{z,s}(T)<0$ as in \eqref{eq:conjugate-sign}.
+By continuous dependence of the Jacobi equation, the same
+strict inequality holds for $h$ at $z_h$ with $s,T$ fixed.
+Flow invariance then gives $\Gamma_h\subset\mathcal K_h$."
+15-11,U015,图 15 · 两次延续与输运,图文重排,sections/04-rigidity/50-density.tex,95–112,27 (699.5–722.7) · 28 (72.0–317.2),sections/04-rigidity/50-density.tex,130–152,30 (462.3–539.7) · 31 (72.0–462.5),先定位 D 并交代有限时间输运，后给作者三联图。保留两个旧面板，新增周期轨道与定点的延续。,"To locate the homoclinic intersection after perturbation, we work on
+a disk $D$ transverse to the flow at $q$, chosen so that
+$\overline D\cap\Gamma=\varnothing$ (Figure~\ref{fig:persistent-crossing}).
+\begin{figure}[!htb]
+\centering
+\input{figures/04-rigidity/50-density/10-crossing}
+\caption{Persistence of a homoclinic crossing.
+(a) Transport to $D$ is forward on the unstable side and backward
+on the stable side. (b) The original arcs (dashed) cross at $q$
+and the perturbed arcs (solid) at $q_h$.}
+\label{fig:persistent-crossing}
+\end{figure}
+
+The forward and backward tails of the orbit of $q$ meet the interiors
+of the local stable and unstable curves at $z$, respectively.
+Fix one such point on each tail. To reach $D$ from these points
+we need only flow for finite times, backward on the stable side
+and forward on the unstable side.","Choose a second disk $D$ transverse to the flow at $q$ with
+$\overline D\cap\Gamma=\varnothing$.
+The two tails of the orbit of $q$ return to $\Sigma$ arbitrarily
+close to $z$. Choose $t_s>0$ and $t_u<0$ so that
+\[
+ \geoflow{g}{t_s}q\in W^s_{\mathrm{loc}}(z),\qquad
+ \geoflow{g}{t_u}q\in W^u_{\mathrm{loc}}(z).
+\]
+with both points in the interiors of the respective arcs.
+To reach $D$ from them we flow for times $-t_s$
+and $-t_u$, backward on the stable side and forward on the
+unstable side (Figure~\ref{fig:persistent-crossing}(b)).
+
+\begin{figure}[!htb]
+\centering
+\input{figures/04-rigidity/50-density/10-crossing}
+\caption{Persistence under metric perturbations.
+(a) The original orbit $\Gamma$ (dashed) and its continuation $\Gamma_h$ (solid)
+meet the fixed section $\Sigma$ at $z$ and $z_h$, respectively.
+(b) The unstable arc is transported forward to $D$ and the stable arc backward.
+(c) The original arcs (dashed) cross at $q$ and the perturbed arcs (solid) at $q_h$.}
+\label{fig:persistent-crossing}
+\end{figure}"
+15-12,U015,在 D 上延续横截交点,拆分,sections/04-rigidity/50-density.tex,114–129,28 (319.0–434.4),sections/04-rigidity/50-density.tex,154–178,30 (540.9–722.7),列出 D 中两参数弧的交点方程。第二列为 −b′，横截给可逆性，连续参数解趋于原解，交点仍在轨道外。,"By Lemma~\ref{lem:local-curves}, short arcs about the chosen
+points vary continuously in $C^1$. For each arc we take the
+hitting time near the chosen finite travel time to $D$.
+Transversality to $D$ gives the same $C^1$ continuity for
+these hitting maps. In coordinates on $D$ their images are arcs
+$a_h(u)$ in $W^s(\Gamma_h)$ and $b_h(v)$ in $W^u(\Gamma_h)$.
+For $h=g$ these cross transversely at $q$, since $D$ cuts out the
+common flow direction. At $a_g(u_0)=b_g(v_0)=q$, the derivative
+of $(u,v)\mapsto a_g(u)-b_g(v)$ has independent columns
+$a_g'(u_0)$ and $-b_g'(v_0)$. Both the map and its derivative
+in $(u,v)$ depend continuously on $h$. The implicit function
+theorem with continuous parameter $h$ therefore gives a nearby
+transverse crossing $q_h\to q$ (Figure~\ref{fig:persistent-crossing}(b)).
+Since $\overline D$ remains disjoint from $\Gamma_h$, we have
+$q_h\notin\Gamma_h$.
+\end{proof}","By Lemma~\ref{lem:local-curves}, short arcs about the chosen
+points vary continuously in $C^1$. Use the hitting times of $D$
+near $-t_s$ for the stable arc and near $-t_u$ for the unstable arc.
+Transversality to $D$ gives the same $C^1$ continuity for
+the resulting maps to $D$. In coordinates on $D$ their images are arcs
+$a_h(u)$ in $W^s(\Gamma_h)$ and $b_h(v)$ in $W^u(\Gamma_h)$.
+For $h=g$ the arcs cross transversely at $q=a_g(u_0)=b_g(v_0)$,
+since $D$ cuts out the common flow direction.
+
+The intersection equation on $D$ is
+\[
+ a_h(u)-b_h(v)=0.
+\]
+At $h=g$ the derivative in $(u,v)$ is invertible at $(u_0,v_0)$,
+since transversality gives
+\[
+ \Det\bigl(a_g'(u_0),-b_g'(v_0)\bigr)\ne0.
+\]
+The implicit function theorem with continuous parameter $h$
+therefore gives a solution $(u_h,v_h)\to(u_0,v_0)$.
+Thus $q_h=a_h(u_h)=b_h(v_h)$ tends to $q$, and the crossing
+remains transverse by $C^1$ continuity
+(Figure~\ref{fig:persistent-crossing}(c)).
+Since $\overline D$ stays disjoint from $\Gamma_h$, we have $q_h\notin\Gamma_h$.
+\end{proof}"
+15-13,U015,解析逼近,保留,sections/04-rigidity/50-density.tex,131,28 (443.3–453.0),sections/04-rigidity/50-density.tex,180,31 (488.1–497.7),沿用解析逼近的标题和标签。,\subsubsection{Real-analytic approximation}\label{sec:analytic-approx},\subsubsection{Real-analytic approximation}\label{sec:analytic-approx}
+15-14,U015,逼近度量需要保留什么,展开,sections/04-rigidity/50-density.tex,133–136,28 (457.8–493.4),sections/04-rigidity/50-density.tex,182–189,31 (502.6–564.0),光滑类剩余性并不直接提供解析度量。只保持选定的双曲轨道、有共轭点和横截同宿，不需逼近度量仍属 KS。,"We now approximate on $M$ itself. By Lemma~\ref{lem:persistence}
+only the chosen orbit, its conjugate points and its transverse
+homoclinic intersection need persist. The approximating metrics
+need not be Kupka--Smale.","The residual sets used in Section~\ref{sec:choosing-orbit} are
+taken in the space of smooth metrics. Their density alone gives
+no analytic metric in their intersection. By
+Lemma~\ref{lem:persistence} we can instead approximate $g_0$
+after choosing the orbit and the crossing. Only hyperbolicity
+of this orbit, the presence of conjugate points along it and
+the transverse intersection need persist. The approximating
+metrics need not be Kupka--Smale."
+15-15,U015,引理 4.10 · 解析系数逼近,保留,sections/04-rigidity/50-density.tex,138–169,28 (501.9–722.1) · 29 (74.5–97.0),sections/04-rigidity/50-density.tex,191–222,31 (575.8–724.0) · 32 (74.5–174.7),Whitney 取解析结构，Gauss 卷积只逼近系数。紧性保证正定。,"\begin{lemma}[Real-analytic approximation of metrics]\label{lem:analytic-approx}
+A closed smooth surface admits a compatible real-analytic structure
+in which every smooth Riemannian metric is a $C^\infty$ limit of
+real-analytic Riemannian metrics.
+\end{lemma}
+\begin{proof}
+By Whitney \cite[Section~8, Theorem~1, p.~654]{Whitney}, choose
+a smooth embedding $\iota:M\hookrightarrow\R^N$ whose image is
+a real-analytic submanifold. Pull back its analytic structure to
+$M$ and identify each $T_xM$ with its image under $\dd\iota_x$.
+
+Let $P_x$ be orthogonal projection onto $T_xM$ and let $e_j$ be
+the standard basis vectors of $\R^N$. Projecting the Euclidean
+expansion of $v\in T_xM$ gives
+$v=\sum_j(\dd\iota_j)_x(v)P_xe_j$. Hence
+\[
+ g=\sum_{j,k}a_{jk}\,\dd\iota_j\otimes\dd\iota_k,\qquad
+ a_{jk}(x)=g_x(P_xe_j,P_xe_k).
+\]
+Since $\dd\iota_j$ is analytic, only the scalar coefficients need
+approximation. Extend them by the tubular projection and multiply
+by a smooth cutoff supported in the tube and equal to one near $M$.
+This gives $\widetilde a_{jk}=\widetilde a_{kj}\in C_c^\infty(\R^N)$.
+
+Convolve with the centered Gaussian of covariance $\varepsilon I$.
+The convolutions extend holomorphically to $\C^N$ by compact
+support and converge uniformly with every derivative as
+$\varepsilon\downarrow0$, since differentiation commutes with
+convolution. Substitution of their restrictions to $M$ gives analytic
+symmetric tensors converging smoothly to $g$, hence positive definite
+for small $\varepsilon$ by compactness.
+\end{proof}","\begin{lemma}[Real-analytic approximation of metrics]\label{lem:analytic-approx}
+A closed smooth surface admits a compatible real-analytic structure
+in which every smooth Riemannian metric is a $C^\infty$ limit of
+real-analytic Riemannian metrics.
+\end{lemma}
+\begin{proof}
+By Whitney \cite[Section~8, Theorem~1, p.~654]{Whitney}, choose
+a smooth embedding $\iota:M\hookrightarrow\R^N$ whose image is
+a real-analytic submanifold. Pull back its analytic structure to
+$M$ and identify each $T_xM$ with its image under $\dd\iota_x$.
+
+Let $P_x$ be orthogonal projection onto $T_xM$ and let $e_j$ be
+the standard basis vectors of $\R^N$. Projecting the Euclidean
+expansion of $v\in T_xM$ gives
+$v=\sum_j(\dd\iota_j)_x(v)P_xe_j$. Hence
+\[
+ g=\sum_{j,k}a_{jk}\,\dd\iota_j\otimes\dd\iota_k,\qquad
+ a_{jk}(x)=g_x(P_xe_j,P_xe_k).
+\]
+Since $\dd\iota_j$ is analytic, only the scalar coefficients need
+approximation. Extend them by the tubular projection and multiply
+by a smooth cutoff supported in the tube and equal to one near $M$.
+This gives $\widetilde a_{jk}=\widetilde a_{kj}\in C_c^\infty(\R^N)$.
+
+Convolve with the centered Gaussian of covariance $\varepsilon I$.
+The convolutions extend holomorphically to $\C^N$ by compact
+support and converge uniformly with every derivative as
+$\varepsilon\downarrow0$, since differentiation commutes with
+convolution. Substitution of their restrictions to $M$ gives analytic
+symmetric tensors converging smoothly to $g$, hence positive definite
+for small $\varepsilon$ by compactness.
+\end{proof}"
+15-16,U015,刚性度量的稠密性,保留,sections/04-rigidity/50-density.tex,171,29 (107.8–117.5),sections/04-rigidity/50-density.tex,224,32 (184.7–194.3),先单列稠密性命题。,\subsubsection{Density of metrics with measure rigidity}\label{sec:rigid-density},\subsubsection{Density of metrics with measure rigidity}\label{sec:rigid-density}
+15-17,U015,命题 4.11 · 前移选轨论证,移出,sections/04-rigidity/50-density.tex,173–211,29 (121.7–366.2),sections/04-rigidity/50-density.tex,226–236,32 (198.5–257.2),命题 4.11 的陈述不变。选取度量、分类及流的倍次检验移到 §4.4.4，证明直接回引两个已备结果。,"\begin{proposition}\label{prop:density}
+The set $\{g\in\mathcal C:\mathcal P_g=\{\LiouvilleProb{g}\}\}$
+is dense in $\mathcal C$.
+\end{proposition}
+\begin{proof}
+Let $\mathcal U$ be a nonempty relatively open subset of $\mathcal C$.
+It is open in $\Met^\infty(M)$ by Lemma~\ref{lem:conjugate-open}.
+Intersect the two residual sets given by Theorem~\ref{thm:generic-dynamics}
+and the equidistribution result recalled in Remark~\ref{rem:equidistribution}.
+By the Baire theorem we may choose $g_0$ in this intersection
+inside $\mathcal U$. Corollary~\ref{cor:negative} then gives a
+periodic vector $z\in\mathcal K_{g_0}$.
+
+If this orbit is hyperbolic, we retain it. Otherwise the return $\Phi$
+at $z$ is irrationally elliptic with nonzero first Birkhoff
+coefficient. Choose the section $\Sigma$ inside $\mathcal K_{g_0}$.
+
+To check the nondegeneracy hypothesis of
+Lemma~\ref{lem:hyperbolic-cycles}, let $\Phi^q(w)=w$ in the
+chart. For $y$ near $w$ write $\tau_q(y)$ for the sum of the
+first $q$ return times and put $T=\tau_q(w)$. Differentiating
+$\Phi^q(y)=\geoflow{g_0}{\tau_q(y)}y$ at $w$ gives, for
+$\xi\in T_w\Sigma$,
+\[
+ D_w\Phi^q(\xi)
+ =D_w\geoflow{g_0}{T}(\xi)+(\dd\tau_q)_w(\xi)\,X(w).
+\]
+Projection identifies $T_w\Sigma$ with
+$T_w(S^{g_0}M)/\R X(w)$ and annihilates the second term. Since
+$T$ is a positive integer multiple of the least period
+of $w$, the eigenvalues of $D_w\Phi^q$ are the corresponding
+powers of the multipliers of the orbit. Neither power equals
+$1$ by Definition~\ref{def:kupka-smale}.
+
+Lemma~\ref{lem:hyperbolic-cycles} now supplies a hyperbolic
+cycle in the section. By the same relation between multipliers,
+its flow orbit is hyperbolic. In either case we have a hyperbolic
+periodic orbit
+$\Gamma\subset\mathcal K_{g_0}$ by flow invariance.","\begin{proposition}\label{prop:density}
+The set $\{g\in\mathcal C:\mathcal P_g=\{\LiouvilleProb{g}\}\}$
+is dense in $\mathcal C$.
+\end{proposition}
+\begin{proof}
+Given a nonempty open subset $\mathcal U$ of $\mathcal C$, take
+$g_0\in\mathcal U$ as in Section~\ref{sec:choosing-orbit}.
+With $p\colon\widehat M\to M$ as in Section~\ref{sec:cover-dynamics},
+the flow of $p^*g_0$ has a hyperbolic orbit
+$\widehat\Gamma\subset\mathcal K_{p^*g_0}$ with a transverse
+homoclinic point."
+15-18,U015,先在底面进行解析逼近,合并,sections/04-rigidity/50-density.tex,221–225,29 (422.0–457.7),sections/04-rigidity/50-density.tex,238–245,32 (260.5–322.5),在底面逼近，取拉回后仍解析。由引理 4.9 在上层保持构型，再用命题 4.4。,"Choose real-analytic metrics $g_j\to g_0$ smoothly on $M$ by
+Lemma~\ref{lem:analytic-approx}. The metrics $p^*g_j$ are analytic
+in the lifted atlas and converge smoothly to $p^*g_0$.
+Approximating downstairs ensures that the analytic metrics upstairs
+are still pullbacks.","Choose real-analytic metrics $g_j\to g_0$ smoothly on $M$ by
+Lemma~\ref{lem:analytic-approx}. Approximating downstairs ensures
+that the metrics upstairs are pullbacks. In the lifted atlas
+$p^*g_j$ is analytic and $p^*g_j\to p^*g_0$ smoothly.
+By Lemma~\ref{lem:persistence}, for large $j$ the continued
+orbit is hyperbolic, lies in $\mathcal K_{p^*g_j}$ and has a
+transverse homoclinic point. Thus Proposition~\ref{prop:analytic}
+applies on the closed connected oriented surface $\widehat M$."
+15-19,U015,唯一性降回底面,重写,sections/04-rigidity/50-density.tex,227–239,29 (461.0–654.0),sections/04-rigidity/50-density.tex,247–255,32 (327.9–503.3),双覆盖由等权提升及推前下降唯一性。恒等情形直接得到结论，大 j 的开集条件不变。,"For a double cover the two implications in the diagram hold
+for all sufficiently large $j$.
+\[
+ \input{figures/04-rigidity/50-density/20-density}
+\]
+By Lemma~\ref{lem:persistence}, for large $j$ the continued orbit
+lies in $\mathcal K_{p^*g_j}$ and has a transverse homoclinic
+point. Proposition~\ref{prop:analytic} gives
+$\mathcal P_{p^*g_j}=\{\LiouvilleProb{p^*g_j}\}$.
+Uniqueness descends by Lemma~\ref{lem:orientation-lift} when
+$p$ is a double cover. Since $g_j\in\mathcal U$ for large $j$,
+this proves density.
+\end{proof}","In the double cover case uniqueness descends by
+Lemma~\ref{lem:orientation-lift}, as indicated below.
+\[
+ \input{figures/04-rigidity/50-density/20-density}
+\]
+For $p$ the identity the conclusion is immediate. In both cases
+$\mathcal P_{g_j}=\{\LiouvilleProb{g_j}\}$ and $g_j\in\mathcal U$
+for all sufficiently large $j$.
+\end{proof}"
+15-20,U015,§4.5.5 · 泛性与定理 1.3,拆分,sections/04-rigidity/50-density.tex,241–259,29 (666.0–723.0) · 30 (73.0–138.0),sections/04-rigidity/50-density.tex,257–296,32 (513.0–723.0) · 33 (74.0–125.0),单列 §4.5.5。第二测度可能逼近 Liouville 概率，先固定 1/n。紧性取列，闭图保归属，连续性保距离。补集开稠密，最后对所有底面均布序列取整列极限。,"\begin{proof}[Proof of Theorem~\ref{thm:rigidity}]
+To pass from density to genericity we show that failure of
+uniqueness at any fixed positive distance is a closed condition.
+Use the radial identification and the metric $d_w$ from
+Section~\ref{sec:preliminaries}. For $n\ge1$ put
+\[
+ B_n=\left\{g\in\mathcal C:
+    d_w(\mu,\LiouvilleProb{g})\ge 1/n
+    \text{ for some }\mu\in\mathcal P_g\right\}.
+\]
+If $g_j\in B_n$ tends to $g\in\mathcal C$, choose $\mu_j\in\mathcal P_{g_j}$
+satisfying the inequality. Compactness on the fixed bundle gives
+a weakly convergent subsequence. By Lemma~\ref{lem:closed-graph} the limit
+belongs to $\mathcal P_g$ and still satisfies the inequality.
+Thus each $B_n$ is relatively closed. By Proposition~\ref{prop:density}
+the uniqueness set $\bigcap_{n\ge1}(\mathcal C\setminus B_n)$
+is a dense $G_\delta$. The equidistribution assertion follows
+from the observation at the end of Section~\ref{sec:preliminaries}.
+\end{proof}","\subsubsection{From density to genericity}\label{sec:rigid-genericity}
+
+\begin{proof}[Proof of Theorem~\ref{thm:rigidity}]
+Proposition~\ref{prop:density} gives density. To prove genericity
+we show that the uniqueness set is a $G_\delta$. A sequence
+of measures distinct from the Liouville probabilities could
+converge to the Liouville probability of the limiting metric.
+We therefore detect failure of uniqueness at a fixed positive
+distance.
+
+As in Section~\ref{sec:preliminaries}, use the radial identification
+to regard all measures as elements of $\Prob(S^{g_*}M)$ and
+let $d_w$ induce the weak topology there. For $n\ge1$ put
+\[
+ B_n=\left\{g\in\mathcal C:
+    d_w(\mu,\LiouvilleProb{g})\ge 1/n
+    \text{ for some }\mu\in\mathcal P_g\right\}.
+\]
+Suppose $g_j\in B_n$ and $g_j\to g\in\mathcal C$. Choose
+$\mu_j\in\mathcal P_{g_j}$ witnessing the inequality. Compactness
+of $\Prob(S^{g_*}M)$ gives a subsequence converging weakly to
+some $\mu$. By the closed graph property in
+Lemma~\ref{lem:closed-graph}, $\mu\in\mathcal P_g$.
+Weak continuity of the Liouville probabilities in the same lemma
+gives $d_w(\mu,\LiouvilleProb{g})\ge1/n$. Thus $B_n$ is relatively
+closed in $\mathcal C$.
+
+Since $\LiouvilleProb{g}\in\mathcal P_g$ for every $g$, we have
+\[
+ \{g\in\mathcal C:\mathcal P_g=\{\LiouvilleProb{g}\}\}
+       =\bigcap_{n\ge1}(\mathcal C\setminus B_n).
+\]
+Each open set on the right contains the dense set of
+Proposition~\ref{prop:density}. This proves generic uniqueness.
+For any such $g$ and any sequence equidistributed on $M$, every
+subsequential limit of \eqref{eq:averages} belongs to $\mathcal P_g$
+by Section~\ref{sec:preliminaries}. Hence
+$\mu_N\rightharpoonup\LiouvilleProb{g}$ by compactness, proving
+the equidistribution assertion of Theorem~\ref{thm:rigidity}.
+\end{proof}"

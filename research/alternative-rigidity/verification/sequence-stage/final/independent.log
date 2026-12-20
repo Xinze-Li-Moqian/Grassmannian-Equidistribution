@@ -1,0 +1,77 @@
+Grassmannian/Analysis/Calculus/CriticalSelection/Chart.lean 0 2.91 
+Grassmannian/Analysis/Calculus/CriticalSelection/Flat.lean 0 3.12 
+Grassmannian/Analysis/Calculus/CriticalSelection/Minmax.lean 0 2.5 
+Grassmannian/Analysis/Calculus/CriticalSelection/Normalize.lean 0 2.73 
+Grassmannian/Analysis/Calculus/CriticalSelection/Null.lean 0 2.89 
+Grassmannian/Analysis/Calculus/CriticalSelection/Secant.lean 0 2.49 
+Grassmannian/Analysis/Calculus/CriticalSelection/Segments.lean 0 3.35 
+Grassmannian/Analysis/Calculus/CriticalSelection/Test.lean 0 2.69 
+Grassmannian/Analysis/Calculus/ScalarSpectral.lean 0 2.56 
+Grassmannian/Analysis/Distribution/SmoothDensity.lean 0 4.15 
+Grassmannian/Analysis/Fourier/OneSided.lean 0 2.74 
+Grassmannian/Analysis/Fourier/OneSidedTests.lean 0 3.41 
+Grassmannian/Analysis/Fourier/WeakInvariance.lean 0 3.9 
+Grassmannian/Analysis/Microlocal/FlowPushforward.lean 0 4.65 
+Grassmannian/Analysis/Microlocal/PositiveWaveFront.lean 0 3.34 
+Grassmannian/Analysis/Microlocal/SmoothChart.lean 0 4.85 
+Grassmannian/Analysis/Microlocal/SmoothVertical.lean 0 4.08 
+Grassmannian/Analysis/Microlocal/WeakCharacteristic.lean 0 4.13 
+Grassmannian/Analysis/Microlocal/WeakField.lean 0 3.55 
+Grassmannian/Analysis/ODE/PeriodicJacobi.lean 0 3.06 
+Grassmannian/Dynamics/Flow/NondegenerateContinuation.lean 0 2.99 
+Grassmannian/Dynamics/Flow/PeriodicRigidity.lean 0 2.78 
+Grassmannian/Dynamics/Flow/RecenterDerivative.lean 0 2.76 
+Grassmannian/Dynamics/Flow/ReturnCovector.lean 0 2.85 
+Grassmannian/Dynamics/Flow/TwoBranches.lean 0 2.74 
+Grassmannian/Dynamics/Planar/Nondegenerate.lean 0 2.63 
+Grassmannian/Geometry/GeodesicFlow/SquarePerturbation.lean 0 3.93 
+Grassmannian/Geometry/Liouville/ConformalAreaRay.lean 0 3.51 
+Grassmannian/Geometry/Liouville/SegmentAverage.lean 0 3.29 
+Grassmannian/Geometry/Surface/ImmersedZero.lean 0 3.19 
+Grassmannian/Geometry/Surface/RotationReach.lean 0 3.6 
+Grassmannian/MeasureTheory/InvariantMeasures/Separation.lean 0 2.94 
+Grassmannian/MeasureTheory/InvariantMeasures/SupportedLimits.lean 0 2.65 
+Grassmannian/Paper/Theorem_1_3/Alternative/ChartRepresentative.lean 0 4.31 
+Grassmannian/Paper/Theorem_1_3/Alternative/ComparisonJets.lean 0 3.89 
+Grassmannian/Paper/Theorem_1_3/Alternative/ConjugateCovectors.lean 0 3.97 
+Grassmannian/Paper/Theorem_1_3/Alternative/CriticalTestDensity.lean 0 4.21 
+Grassmannian/Paper/Theorem_1_3/Alternative/DegenerateJacobi.lean 0 4.24 
+Grassmannian/Paper/Theorem_1_3/Alternative/ExceptionalParameters.lean 0 3.91 
+Grassmannian/Paper/Theorem_1_3/Alternative/FixedMetricRigidity.lean 0 4.04 
+Grassmannian/Paper/Theorem_1_3/Alternative/FourierContinuation.lean 0 3.64 
+Grassmannian/Paper/Theorem_1_3/Alternative/GenericApproximation.lean 0 4.1 
+Grassmannian/Paper/Theorem_1_3/Alternative/GenericReturns.lean 0 5.44 
+Grassmannian/Paper/Theorem_1_3/Alternative/GenericRigidity.lean 0 4.34 
+Grassmannian/Paper/Theorem_1_3/Alternative/GeodesicSegments.lean 0 6.31 
+Grassmannian/Paper/Theorem_1_3/Alternative/LocalConstancy.lean 0 2.86 
+Grassmannian/Paper/Theorem_1_3/Alternative/MarkedApproximation.lean 0 7.32 
+Grassmannian/Paper/Theorem_1_3/Alternative/MixtureDensity.lean 0 3.38 
+Grassmannian/Paper/Theorem_1_3/Alternative/MixtureSeparation.lean 0 3.68 
+Grassmannian/Paper/Theorem_1_3/Alternative/MixtureTests.lean 0 3.53 
+Grassmannian/Paper/Theorem_1_3/Alternative/OpenReturns.lean 0 4.48 
+Grassmannian/Paper/Theorem_1_3/Alternative/OrientationCover.lean 0 4.91 
+Grassmannian/Paper/Theorem_1_3/Alternative/PeriodicDensity.lean 0 3.06 
+Grassmannian/Paper/Theorem_1_3/Alternative/PeriodicLift.lean 0 4.26 
+Grassmannian/Paper/Theorem_1_3/Alternative/PositivePart.lean 0 3.81 
+Grassmannian/Paper/Theorem_1_3/Alternative/Proof.lean 0 4.14 
+Grassmannian/Paper/Theorem_1_3/Alternative/Recovery.lean 0 3.7 
+Grassmannian/Paper/Theorem_1_3/Alternative/ReturnCover.lean 0 4.08 
+Grassmannian/Paper/Theorem_1_3/Alternative/ReturnCriterion.lean 0 3.5 
+Grassmannian/Paper/Theorem_1_3/Alternative/ReturnGeometry.lean 0 3.56 
+Grassmannian/Paper/Theorem_1_3/Alternative/ReturnReversal.lean 0 3.32 
+Grassmannian/Paper/Theorem_1_3/Alternative/RotatedTests.lean 0 3.85 
+Grassmannian/Paper/Theorem_1_3/Alternative/ScalarCriterion.lean 0 4.17 
+Grassmannian/Paper/Theorem_1_3/Alternative/SingleTest.lean 0 4.05 
+Grassmannian/Paper/Theorem_1_3/Alternative/SingleTestDensity.lean 0 3.41 
+Grassmannian/Paper/Theorem_1_3/Alternative/SmoothCone.lean 0 3.88 
+Grassmannian/Paper/Theorem_1_3/Alternative/SmoothRegularity.lean 0 4.23 
+Grassmannian/Paper/Theorem_1_3/Alternative/SupportBridge.lean 0 4.26 
+Grassmannian/Paper/Theorem_1_3/Alternative/TransverseSection.lean 0 3.57 
+Grassmannian/Topology/ResidualHits.lean 0 2.3 
+Grassmannian/Paper/Theorem_1_3/Proof.lean 0 3.47 
+../research/lean/PeriodicRigidity.lean 0 4.62 'Grassmannian.PeriodicRigidity.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.PeriodicRigidity.periodic_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.PeriodicRigidity.local_constancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.PeriodicRigidity.constant_from_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS 72 standalone checks, files with output: 1

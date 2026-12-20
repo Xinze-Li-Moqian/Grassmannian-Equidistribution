@@ -1,0 +1,44 @@
+\begingroup%
+\definecolor{NearbyOrbit}{HTML}{176D66}%
+\begin{tikzpicture}[
+  x=1pt,y=1pt,font=\small,line cap=round,inner sep=1.3pt,
+  point/.style={circle,fill=black,inner sep=0pt,minimum size=3.5pt},
+  panel/.style={font=\footnotesize,anchor=base}]
+  % A periodic orbit and one return of a nearby orbit.
+  \begin{scope}
+    \filldraw[fill=black!5,draw=black!50,thin,line join=round]
+      (42,0) -- (92,13) -- (98,71) -- (48,58) -- cycle;
+    \node at (79,58) {$\Sigma$};
+    \draw[line width=.95pt,-latex] (67,40)
+      .. controls (133,40) and (136,94) .. (67,94);
+    \draw[line width=.95pt] (67,94)
+      .. controls (2,94) and (0,40) .. (67,40);
+    \node at (92,79) {$\dot\gamma$};
+    \draw[NearbyOrbit,line width=.95pt,-latex] (64,13)
+      .. controls (105,13) and (131,36) .. (131,64);
+    \draw[NearbyOrbit,line width=.95pt,-latex] (131,64)
+      .. controls (131,91) and (101,104) .. (67,104)
+      .. controls (25,104) and (4,86) .. (4,64);
+    \draw[NearbyOrbit,line width=.95pt] (4,64)
+      .. controls (4,42) and (34,27) .. (66,27);
+    \node[point,label=above:$z$] at (67,40) {};
+    \node[point] at (64,13) {};
+    \node[NearbyOrbit,left] at (62,14) {$y$};
+    \node[point] at (66,27) {};
+    \node[NearbyOrbit,right] at (68,27) {$\ReturnMap(y)$};
+    \node[panel] at (68,-13) {(a) Poincar\'e section};
+  \end{scope}
+  \begin{scope}[xshift=265pt,yshift=48pt]
+    \draw[fill=black!4,draw=black!45] (0,0) ellipse (88pt and 51pt);
+    \node at (-63,23) {$\Sigma$};
+    \node[point,label=above:$z$] at (0,13) {};
+    \node[point,label=below:$y$] (a) at (-57,-11) {};
+    \node[point,label=below:$\ReturnMap(y)$] (b) at (0,-20) {};
+    \node[point,label=below:$\ReturnMap^2(y)$] (c) at (57,-11) {};
+    \draw[NearbyOrbit,-latex,line width=.9pt] (a) to[bend left=18] node[above] {$\ReturnMap$} (b);
+    \draw[NearbyOrbit,-latex,line width=.9pt] (b) to[bend left=18] node[above] {$\ReturnMap$} (c);
+    \node at (0,34) {$\ReturnMap(z)=\ReturnMap^2(z)=z$};
+    \node[panel] at (0,-61) {(b) Two returns to the same disk};
+  \end{scope}
+\end{tikzpicture}
+\endgroup

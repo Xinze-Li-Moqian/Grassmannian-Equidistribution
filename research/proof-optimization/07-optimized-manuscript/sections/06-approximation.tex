@@ -1,0 +1,314 @@
+\section{Varying a current and keeping the orbits on one surface}\label{sec:fixed}
+
+A current specifies an intersection pattern. Even when every
+periodic pair has a unique axis, a limit current may admit several
+lifts. We resolve this ambiguity by arranging the projection at
+the same time. Throughout this section $g$ belongs to
+$\IntN_{\Fam}$ for its conformal class $\Fam$ unless otherwise
+specified. By Lemma~\ref{lem:unique} the results of
+Section~\ref{sec:currents} apply.
+
+\subsection{One test at the original metric}
+Let $\mathcal I_g$ denote the invariant probabilities and
+$\Iev_g$ the even ones. As before $\Orb_g$ is the closure of
+individual oriented periodic probabilities. The hypothesis in
+the next result is automatic for $m=\LiouvilleProb g$.
+
+\begin{proposition}\label{prop:extend}
+Let $m\in\Iev_g$. Suppose that for every $f\in C^\infty(M,\R)$
+there are $t_j\downarrow0$ and invariant probabilities for
+$h_j=e^{2t_jf}g$ converging to $m$. Then $m\in\Orb_g$.
+\end{proposition}
+\begin{proof}
+Consider the compact convex set
+\[
+          Q=\{p\in\Orb_g:J_gp=J_gm\}.
+\]
+It is nonempty by Lemma~\ref{lem:lift} and \eqref{eq:mass}, and
+convex by Lemma~\ref{lem:unique}. We claim that for each smooth $f$
+there is $p\in Q$ such that $(\pi_\#p)(f)\ge(\pi_\#m)(f)$.
+
+Fix $f$. Along the sequence in the hypothesis write $t=t_j$,
+$h=e^{2tf}g$ and $m_t$ for the corresponding probabilities.
+Use the current of $m_t$ as the new target, setting
+\[
+               \beta_t=J_hm_t,\qquad b_t=\Len g(\beta_t).
+\]
+By Lemma~\ref{lem:lift} choose $p_t\in\Orb_g$ with
+$b_tJ_gp_t=\beta_t$. In particular the periodic orbits used to
+approximate $p_t$ all belong to the \emph{original} metric $g$.
+Apply \eqref{eq:stretch} in the two directions, using
+$\Len h(\beta_t)=1$, to get
+\begin{equation}\label{eq:two}
+     b_t\le\int_M e^{-tf}\,\dd(\pi_\#m_t),\qquad
+     1=b_t\Len h(J_gp_t)\le b_t\int_M e^{tf}\,\dd(\pi_\#p_t) .
+\end{equation}
+It follows first that $e^{-t\|f\|_\infty}\le b_t\le e^{t\|f\|_\infty}$.
+Any limit $p$ along a convergent subsequence of $p_t$ is therefore
+in $Q$ by Lemma~\ref{lem:J}. Multiplying the two integral bounds
+and expanding only the exponentials gives
+\[
+   1\le 1+t\big((\pi_\#p_t)(f)-(\pi_\#m_t)(f)\big)+O_f(t^2).
+\]
+The error is uniform for probabilities. Divide by $t$ and take the
+subsequence limit to prove the claim.
+
+By strict separation as in Proposition~\ref{prop:base}, there
+is a single $p\in Q$ with $\pi_\#p=\pi_\#m$. Since $Q$ is stable
+under reversal, $\sym p=(p+R_\#p)/2$ belongs to $Q$. It has
+both the projection and the current of $m$. By
+Corollary~\ref{cor:joint}, $\sym p=m$. Convexity has put this
+symmetrization in the closure of \emph{single oriented} orbits.
+\end{proof}
+
+\begin{figure}[!htb]
+\centering
+\input{figures/comparison}
+\caption{The target measure moves to a nearby metric. Its
+current, of $h$-length one, is realized up to the factor $b_t$
+by a periodic limit at $g$. The two length bounds are evaluated
+before passing to the limit in $t$.}
+\label{fig:comparison}
+\end{figure}
+
+Taking $m_t=\LiouvilleProb h$ gives $\LiouvilleProb g\in\Orb_g$
+at each relative interior point. Here and below an even probability
+in $\Orb_g$ is a limit along geometrically distinct primitive
+geodesics. Indeed a single oriented periodic probability is never
+even, since a geodesic cannot meet its reversal in the unit bundle.
+One geometric image gives at most two oriented probabilities.
+Consequently no image can occur infinitely often in an approximating
+sequence. Pass to a subsequence and remove multiple traversals.
+At a relative interior point, or under the alternative
+nondegeneracy hypothesis of Lemma~\ref{lem:unique}, we may use
+Proposition~\ref{prop:windows} with $U=S^gM$ and $t_j=j$.
+The lengths then increase strictly from some point on. Even
+the initial part can be chosen in strictly increasing order.
+For large $J$ fill the first $J-1$ places using the same
+proposition at times $k/3$, $J\le k\le2J-2$, with errors less
+than $1/10$ and hence lengths smaller than the $J$th.
+
+\subsection{A common set of metrics for all targets}
+For a fixed conformal class, work in its relatively open set
+$\IntN_{\Fam}$. Regard all probabilities as elements of the
+compact metrizable space $Y=\Prob(\Rays)$ by sending a unit vector
+to its positive ray. The graph of $h\mapsto\Iev_h$ is closed by
+continuity of every fixed-time map. For a closed ball $B\subset Y$
+the set
+\[
+           \{h\in\IntN_{\Fam}:\Iev_h\cap B\ne\varnothing\}
+\]
+is thus relatively closed by compactness. Avoid the boundaries of
+these sets for all balls of positive rational radius with centres
+in a fixed countable dense subset. This gives a residual set in
+$\IntN_{\Fam}$. At each of its points $g$, for every $m\in\Iev_g$
+and every $h_j\to g$ in this open set one can choose
+$m_j\in\Iev_{h_j}$ converging to $m$. Indeed each neighborhood
+of $m$ contains such a closed ball containing $m$ in its interior,
+and all nearby metrics meet that ball. One can take a closest
+point to $m$ in each $\Iev_{h_j}$. Proposition~\ref{prop:extend}
+now applies to all the targets at once.
+
+We next express this approximation by open conditions on the
+whole space of metrics. First note that at $g\in\IntN_{\Fam}$
+every closed orbit is nondegenerate at every marked period.
+If there were a nonzero periodic normal Jacobi field at some
+period, its index form would vanish. Use the function $a$ of
+Lemma~\ref{lem:witness} on a simple arc of the primitive orbit.
+For $e^{-2sa^2}g$ with small $s>0$ the same orbit is geodesic,
+the connection along it is unchanged, and the curvature there
+increases by $2s|\dd a|^2$. The same periodic normal field now
+has strictly negative index form. This contradicts minimality
+in the free homotopy class for the perturbed metric. The argument
+uses the normal field as a section, so it also covers a one-sided
+orbit.
+
+In fact a closed orbit without conjugate points that is
+nondegenerate at twice its primitive period $T$ is hyperbolic.
+In a parallel normal frame let $A\in\mathrm{SL}(2,\R)$ propagate
+Jacobi data over one period. The numbers $b_j=(A^j)_{12}$ are
+positive for $j\ge1$, since the solution with data $(0,1)$
+has no further zero. Thus $\operatorname{tr} A\ge2$. Indeed
+$b_{j+1}+b_{j-1}=(\operatorname{tr} A)b_j$ with $b_0=0$,
+so a smaller trace would make the positive sequence strictly
+concave with eventually negative increments. Equality would
+make the second return $A^2$ degenerate. The possible normal
+holonomy sign affects neither conclusion.
+
+Fix a compatible metric $d$ on $Y$. Let $\mathcal B_n$ consist of
+metrics $g$ such that for every $m\in\Iev_g$ there is a
+hyperbolic oriented closed geodesic with
+$d(m,\posorb\gamma)<1/n$. This condition is open. Otherwise,
+at a sequence of nearby metrics choose violating probabilities.
+A subsequential limit is even and invariant at $g$, and a strict
+witness for it continues to the nearby metrics, a contradiction.
+The preceding argument proves that $\mathcal B_n$ is dense in
+each $\IntN_{\Fam}$.
+
+\begin{proof}[Construction of the common residual set]
+Define
+\begin{equation}\label{eq:residual}
+             \mathcal R_0=\mathcal A\cap
+                    \bigcap_{n\ge1}(\Conj\cup\mathcal B_n).
+\end{equation}
+Each displayed open factor meets every nonempty relatively open
+subset of every $\Fam$. Indeed such a subset either meets
+$\Conj$ or is contained in $\IntN_{\Fam}$. This proves density
+in each class and hence in the full space. Baire's theorem in
+each of the two spaces gives the asserted simultaneous genericity.
+For $g\in\mathcal R_0\cap\Noc$ the conditions $\mathcal B_n$ give
+$\Iev_g\subset\Orb_g$. The prescribed lengths will follow in
+Section~\ref{sec:periods} after imposing nondegeneracy at every
+period. For $g\in\mathcal R_0\cap\Conj$ Corollary~\ref{cor:conj}
+applies.
+\end{proof}
+
+
+
+\subsection{Prescribing jets of the metric}\label{sec:jets}
+The set $\mathcal R_0$ above also meets every $\Fam_{g_0,P}$ in
+a dense $G_\delta$. This space is Baire, since the factors
+vanishing to all orders on $P$ form a closed linear subspace of
+$C^\infty(M)$. The projection of \emph{every} invariant probability
+gives $P$ mass zero. Indeed, average $\mathbf1_P\circ\pi$ over a
+unit time interval and use the arclength hypothesis on $P$.
+
+For Lemma~\ref{lem:witness} first subtract the minimum of $f$.
+Given $g$ in the family, choose $0\le\chi\le1$ smooth, zero
+near $P$, with $\alpha_g(f-\chi f)<\epsilon/3$. This persists
+near $g$. Apply the width argument there with $\chi f$ and
+tolerance $\epsilon/3$. Since $f\ge\chi f$, the resulting orbit
+satisfies the original strict test. Choose the simple arc used
+to remove degeneracy off $P$. Both perturbations stay in the
+prescribed family.
+
+For the other branch take the interior relative to
+$\Fam_{g_0,P}$. In Lemma~\ref{lem:unique} the shortening can be
+supported off $P$, as can the perturbation of the index form
+above. In Proposition~\ref{prop:extend} use only smooth $f$
+supported off $P$. These tests still suffice for separation.
+In fact for any smooth nonnegative $f$ the same cutoff loses
+arbitrarily little in the target integral and only decreases
+the integral on each competitor. The continuity argument for
+the compact sets $\Iev_h$ is unchanged. Thus the very same open
+conditions are dense in this family. This also proves the
+fixed-metric assertion of Theorem~\ref{thm:individual} throughout
+the corresponding relative interior.
+
+\subsection{Two further fixed-metric consequences}\label{sec:extra}
+The comparison also identifies a possible failure of
+differentiability. For a positive current $\beta$ normalized by
+$\Len g(\beta)=1$, set $Z=\{m\in\mathcal I_g:J_gm=\beta\}$.
+This is a nonempty compact set by Lemma~\ref{lem:lift}. Put
+$F(t)=\Len{e^{2tf}g}(\beta)$ for smooth real $f$. Then
+\begin{equation}\label{eq:onesided}
+ F'_+(0)=\min_{m\in Z}(\pi_\#m)(f),\qquad
+ F'_-(0)=\max_{m\in Z}(\pi_\#m)(f).
+\end{equation}
+Indeed, for $h_t=e^{2tf}g$ choose $p_t\in\Orb_{h_t}$ with
+$F(t)J_{h_t}p_t=\beta$. For every $m\in Z$,
+\[
+  \left(\int e^{-tf}\,\dd(\pi_\#p_t)\right)^{-1}
+                \le F(t)\le \int e^{tf}\,\dd(\pi_\#m) .
+\]
+Hence $F(t)\to1$ and each cluster point $p$ belongs to $Z$.
+Along a subsequence $t\downarrow0$ with $p_t\weak p$, the lower
+difference quotient tends to $(\pi_\#p)(f)$ and the upper one
+can use a minimizer in $Z$. They agree, yielding the right
+derivative. Replace $f$ by $-f$ for the other side. By
+Corollary~\ref{cor:joint}, differentiability in all conformal
+directions is equivalent to uniqueness of the \emph{even} lift
+of $\beta$. Convergence of smooth marked lengths alone would not
+justify passing their derivatives to the limit.
+
+There is another way to use Lemma~\ref{lem:lift} that requires
+no perturbations. We give it separately since it applies to
+metrics with flat strips.
+
+\begin{proposition}\label{prop:bounded}
+Assume $\chi(M)<0$ and $g\in\Noc$, with bounded asymptote in
+the sense below. If $m$ is an invariant probability and $J_g^+m$
+has no atoms, then $m$ is a limit of individual oriented
+hyperbolic periodic probabilities with primitive lengths
+$j+o(1)$. In particular
+there are geometrically distinct primitive geodesics with
+$\posorb{\gamma_j}\weak\LiouvilleProb g$ for every metric
+without focal points on $M$. If also $g\in\IntN_{\Fam}$,
+then $\Orb_g=\mathcal I_g$.
+\end{proposition}
+\begin{proof}
+Use a parallel normal along each geodesic. Write $j_T$ for the
+Jacobi solution with $j_T(0)=1$, $j_T(T)=0$. The condition is
+that $j_T(u)\le C$ uniformly for $0\le u\le T$ and all initial
+vectors. Equivalently the stable solution is bounded uniformly
+over all initial vectors and all forward times, since $j_T(u)$ increases to it with $T$ by the Wronskian.
+The initial derivatives are bounded above for $T\ge1$ by
+comparison with the solution zero at $-1$ and one at $0$.
+In the absence of focal points one can take $C=1$, by reversing
+time from the zero.
+
+Rays from $x,y$ to a common ideal endpoint stay at distance
+at most $\max(1,C)d_g(x,y)$ at equal positive times. To see this,
+aim the rays at the same finite distant point and vary their
+initial point along the joining segment. Up to any fixed time
+shorter than all the distances to that point, the normal
+derivative is the initial normal component times $j_T$, where
+$T$ is the distance to the point. The tangential component is
+constant because the speeds are one. Integrate the bound and
+pass to the ideal endpoint using Lemma~\ref{lem:ends}.
+
+Suppose two complete lines have the same ends, one of which
+is fixed by no nonidentity deck transformation. Orient toward
+that end. By Schr\"oder \cite[Main Theorem~1.3]{Schroeder},
+points on the first line at times $t_n\to\infty$ approach the
+second line along a subsequence. The auxiliary hyperbolic and
+$g$-distances are uniformly comparable. For a nonorientable
+surface apply the result on the orientation cover. Starting at
+these pairs of close points, travel backwards for time $t_n$.
+The ray estimate puts the original point of the first line at
+distance zero from the second, a closed set. The lines coincide
+by uniqueness of a ray from a given point. Thus multiple fibers
+can occur only among pairs from the countable set of deck fixed
+points. Lemma~\ref{lem:lift} applies, and the Liouville case
+follows from the absence of atoms proved in
+Lemma~\ref{lem:crofton}.
+
+To prescribe the lengths write $S$ for the forward stable
+solution, normalized to have value one at zero, and $B$ for
+the backward one. Their initial slopes are continuous. Indeed
+reduction of order gives
+\[
+ S'(0)-j_T'(0)=\left(\int_0^T S^{-2}\,\dd t\right)^{-1}
+                           \le C^2/T ,
+\]
+and similarly backwards. Let $U$ be the open set where the
+slopes differ. If $U$ were empty, $S=B$ on every geodesic.
+Normalizing at arbitrary times gives $C^{-1}\le S\le C$ on
+$\R$, with $C\ge1$. The polar Jacobi factor
+$S(t)\int_0^t S^{-2}\,\dd u$ would be at most $C^3t$ for $t>0$.
+This would give at most quadratic area growth upstairs, contrary
+to comparison with the auxiliary hyperbolic plane.
+
+Every periodic orbit meeting $U$ is hyperbolic. Its two independent
+solutions $S,B$ return to positive multiples of themselves by
+renormalization. The two multipliers have product one and cannot
+both be one, since $S/B$ is strictly monotone. Normal holonomy
+may reverse both signs. Such an orbit has a unique line at
+its endpoints by the strip argument of Lemma~\ref{lem:unique}.
+Apply the nonatomic case just proved to
+$(1-\epsilon)m+\epsilon\LiouvilleProb g$. This measure charges
+$U$, so the approximating orbits eventually meet $U$. Letting
+$\epsilon\downarrow0$ puts $m$ in their closure. Now use
+Proposition~\ref{prop:windows}.
+
+Finally every atom of an oriented current is a periodic pair.
+Otherwise move successive points escaping to infinity on its
+auxiliary line into a fixed compact fundamental set. The resulting
+distinct translates of the pair lie in a compact subset of
+$\wc^+$ and have equal positive mass, a contradiction. Here the
+stabilizer of a nonperiodic pair is trivial. At a relative
+interior point Lemma~\ref{lem:unique} handles all periodic pairs.
+The countable exceptional set can therefore have mass only on
+singleton fibers. Apply Lemma~\ref{lem:lift} once more.
+\end{proof}
+

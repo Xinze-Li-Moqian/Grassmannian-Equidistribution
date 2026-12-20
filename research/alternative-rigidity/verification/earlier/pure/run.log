@@ -1,0 +1,10 @@
+Isolated modules 305. No External folder, other project theorem, admission or forbidden keyword.
+Running lake env printenv LEAN_PATH
+/Users/moqian/grassmannian-equidistribution/formalization/.lake/packages/Cli/.lake/build/lib/lean:/Users/moqian/grassmannian-equidistribution/formalization/.lake/packages/batteries/.lake/build/lib/lean:/Users/moqian/grassmannian-equidistribution/formalization/.lake/packages/Qq/.lake/build/lib/lean:/Users/moqian/grassmannian-equidistribution/formalization/.lake/packages/aesop/.lake/build/lib/lean:/Users/moqian/grassmannian-equidistribution/formalization/.lake/packages/proofwidgets/.lake/build/lib/lean:/Users/moqian/grassmannian-equidistribution/formalization/.lake/packages/importGraph/.lake/build/lib/lean:/Users/moqian/grassmannian-equidistribution/formalization/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/Users/moqian/grassmannian-equidistribution/formalization/.lake/packages/plausible/.lake/build/lib/lean:/Users/moqian/grassmannian-equidistribution/formalization/.lake/packages/mathlib/.lake/build/lib/lean:/Users/moqian/grassmannian-equidistribution/formalization/.lake/packages/TauCeti/.lake/build/lib/lean:/private/tmp/alternative-rigidity.btMO5lsM/only-A/.lake/build/lib/lean:/Users/moqian/.elan/toolchains/leanprover--lean4---v4.37.0-rc2/lib/lean
+Running lake build Grassmannian.Paper.Theorem_1_3.Alternative.Proof
+Build completed successfully (16114 jobs).
+Running lake env lean -j2 NoWidth.lean
+'Grassmannian.NoWidth.Band.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Running lake env lean -j2 PureReplay.lean
+PASS. No registered input, partial definition or nonstandard axiom in replay.
+PASS. Source-only build and empty-kernel replay.

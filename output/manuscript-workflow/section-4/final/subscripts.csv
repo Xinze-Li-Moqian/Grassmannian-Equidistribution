@@ -1,0 +1,101 @@
+﻿version,owner,source,line,column,tex,meaning,context
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,81,5,_*,测度前推 · 底投影,$\pi_*\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$. We say that its
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,88,11,_*,测度前推 · 底投影,Since $\pi_*\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$\label{rem:equidistribution} by
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,111,22,_*,测度前推 · 测地流,"    $(\geoflow{g}{t})_*\mu=\mu$ for all $t\in\R$,"
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,113,7,_*,测度前推 · 反演,"    $R_*\mu=\mu$,"
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,115,9,_*,测度前推 · 底投影,    $\pi_*\mu=\dd\Ar{g}/\Ar{g}$.
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,134,54,_*,参考度量下标,"When varying the metric, we fix a reference metric $g_*$ and"
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,135,15,_*,参考度量下标,identify $S^{g_*}M$ with $S^gM$ by the radial map
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,140,38,_*,参考度量下标,understood after pushforward to $S^{g_*}M$ by the corresponding
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,142,42,_*,参考度量下标,inducing the weak topology on $\Prob(S^{g_*}M)$.
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,147,51,_*,参考度量下标,\caption{Comparing unit tangent bundles. (a) In $g_*$-orthonormal
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,151,19,_*,参考度量下标,is tested on $S^{g_*}M$ after pushing the measures forward.}
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,157,46,_*,测度前推 · 底投影,"converge weakly to $\nu$ on $S^gM$. Then $\pi_*\nu_j\rightharpoonup\pi_*\nu$,"
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,157,71,_*,测度前推 · 底投影,"converge weakly to $\nu$ on $S^gM$. Then $\pi_*\nu_j\rightharpoonup\pi_*\nu$,"
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,179,50,_*,参考度量下标,therefore closed in the compact space $\Prob(S^{g_*}M)$.
+基线,U004,sections/02-preliminaries/00-preliminaries.tex,184,23,_*,测度前推 · 底投影,"and reversal, and $\pi_*\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$,"
+基线,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,23,51,_*,参考度量下标,"   \node[RadBlue,below right] at (304:41) {$S_x^{g_*}M$};"
+基线,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,29,32,_*,参考度量下标,"   \node (ref) at (0,93) {$S^{g_*}M$};"
+基线,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,37,39,_*,测度前推 · 逆径向映射,"   \node at (0,13) {$(\rho_{g_j}^{-1})_*\nu_j\rightharpoonup"
+基线,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,38,37,_*,测度前推 · 逆径向映射,                       (\rho_g^{-1})_*\nu$};
+基线,U008,sections/03-conjugate-points/30-fourier.tex,24,13,_*,测度前推 · 覆盖上的底投影, \widehat\pi_*\widehat\mu
+基线,U008,sections/03-conjugate-points/30-fourier.tex,27,5,_*,测度前推 · 单位切丛覆盖," \Pi_*\widehat\mu=\mu,\qquad"
+基线,U008,sections/03-conjugate-points/30-fourier.tex,28,5,_*,测度前推 · 单位切丛覆盖, \Pi_*\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+基线,U008,sections/03-conjugate-points/30-fourier.tex,66,27,_*,测度前推 · 纤维角平移,$(\theta\mapsto\theta+\pi)_*\mu_x=\mu_x$ almost everywhere
+基线,U009,sections/03-conjugate-points/40-support-proof.tex,98,27,_*,测度前推 · 单位切丛覆盖,The oriented case and $\Pi_*\widehat\mu=\mu$ now give
+基线,U010,sections/04-rigidity/00-opening.tex,1,50,_*,测度前推 · 底投影,"If $\mu\in\Prob(S^gM)$ is flow invariant and $\pi_*\mu=\dd\Ar{g}/\Ar{g}$, must"
+基线,U010,sections/04-rigidity/00-opening.tex,12,54,_*,测度前推 · 反演,in \eqref{eq:averages} has the additional symmetry $R_*\mu=\mu$.
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,217,8,_*,角参数下标,$\theta_*$ gives $\Tr(D\Phi_q^q)=2+\Theta_s\delta'(\theta_*)>2$.
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,217,58,_*,角参数下标,$\theta_*$ gives $\Tr(D\Phi_q^q)=2+\Theta_s\delta'(\theta_*)>2$.
+基线,U014,sections/04-rigidity/40-finding-orbit.tex,242,42,_*,角参数下标,in both directions. Choose a zero $\theta_*$ at which $\delta'$
+基线,A014,figures/04-rigidity/40-finding-orbit/20-angular-closure.tex,41,34,_*,角参数下标,"  \node[below] at (45,7) {$\theta_*$};"
+基线,A014,figures/04-rigidity/40-finding-orbit/20-angular-closure.tex,56,47,_*,角参数下标,"  \node[below right=1.6bp] at (45,58) {$\theta_*$};"
+基线,A014,figures/04-rigidity/40-finding-orbit/20-angular-closure.tex,59,49,_*,角参数下标,"  \node[CloseGreen] at (40,101) {$\delta'(\theta_*)>0$};"
+基线,U017,sections/05-currents/10-currents.tex,97,20,_*,覆盖对合在 currents 上的作用,"$Jc=\widehat c+\tau_*\widehat c$, where $\tau$ is the covering"
+基线,U017,sections/05-currents/10-currents.tex,108,34,_*,覆盖对合在 currents 上的作用, =\frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)
+基线,U019,sections/05-currents/30-angular-rigidity.tex,8,8,_*,测度前推 · 底投影,"    \pi_*\nu=\dd\Ar{g},"
+基线,U019,sections/05-currents/30-angular-rigidity.tex,82,31,_*,测度前推 · 底投影,We now use the hypothesis $\pi_*\nu=\dd\Ar{g}$ to write
+基线,U021,sections/06-selection/10-minimizers.tex,97,22,_*,测度前推 · 底投影," =\int_M f_i\,\dd(\pi_*\orbmeas{\gamma_c(g_t)})"
+基线,U022,sections/06-selection/20-selection.tex,10,19,_*,测度前推 · 逆径向映射, (\rho_{h_j}^{-1})_*
+基线,U022,sections/06-selection/20-selection.tex,12,30,_*,测度前推 · 逆径向映射, \rightharpoonup(\rho_g^{-1})_*\LiouvilleProb{g}.
+基线,U022,sections/06-selection/20-selection.tex,95,5,_*,测度前推 · 底投影," \pi_*\nu_m\rightharpoonup\dd\Ar{g},\qquad"
+基线,U022,sections/06-selection/20-selection.tex,99,35,_*,参考度量下标,weak relative compactness on $S^{g_*}M$. By Lemma~\ref{lem:closed-graph}
+基线,U025,sections/07-consequences/20-quotient.tex,14,44,_*,测度前推 · 商映射,lift and that the probability $\lambda=\chi_*\LiouvilleProb{g}$
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,79,53,_\#,测度前推 · 一般 Borel 映射,"and a Borel measure $\mu$ on $M$, the pushforward $F_\#\mu$ is given by"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,81,4,_\#,测度前推 · 一般 Borel 映射," (F_\#\mu)(A)=\mu(F^{-1}(A)),\qquad"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,82,17,_\#,测度前推 · 一般 Borel 映射," \int_N f\,\dd(F_\#\mu)=\int_M(f\circ F)\,\dd\mu"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,98,5,_\#,测度前推 · 底投影,$\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$. We say that its
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,105,11,_\#,测度前推 · 底投影,Since $\pi_\#\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$\label{rem:equidistribution} by
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,128,22,_\#,测度前推 · 测地流,"    $(\geoflow{g}{t})_\#\mu=\mu$ for all $t\in\R$,"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,130,7,_\#,测度前推 · 反演,"    $R_\#\mu=\mu$,"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,132,9,_\#,测度前推 · 底投影,    $\pi_\#\mu=\dd\Ar{g}/\Ar{g}$.
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,142,5,_\#,测度前推 · 底投影,$\pi_\#\orbmeas{\gamma}=\gamma_\#(\dd t)$. Periodicity and
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,142,31,_\#,测度前推 · 轨道弧长,$\pi_\#\orbmeas{\gamma}=\gamma_\#(\dd t)$. Periodicity and
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,154,54,_*,参考度量下标,"When varying the metric, we fix a reference metric $g_*$ and"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,155,15,_*,参考度量下标,identify $S^{g_*}M$ with $S^gM$ by the radial map
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,160,34,_\#,测度前推 · 逆径向映射,$\nu$ on $S^gM$ to $(\rho_g^{-1})_\#\nu$ on $S^{g_*}M$
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,160,50,_*,参考度量下标,$\nu$ on $S^gM$ to $(\rho_g^{-1})_\#\nu$ on $S^{g_*}M$
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,163,15,_*,参考度量下标,on $\Prob(S^{g_*}M)$.
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,168,51,_*,参考度量下标,\caption{Comparing unit tangent bundles. (a) In $g_*$-orthonormal
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,172,19,_*,参考度量下标,is tested on $S^{g_*}M$ after pushing the measures forward.}
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,178,46,_\#,测度前推 · 底投影,"converge weakly to $\nu$ on $S^gM$. Then $\pi_\#\nu_j\rightharpoonup\pi_\#\nu$,"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,178,72,_\#,测度前推 · 底投影,"converge weakly to $\nu$ on $S^gM$. Then $\pi_\#\nu_j\rightharpoonup\pi_\#\nu$,"
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,200,50,_*,参考度量下标,therefore closed in the compact space $\Prob(S^{g_*}M)$.
+定稿,U004,sections/02-preliminaries/00-preliminaries.tex,205,23,_\#,测度前推 · 底投影,"and reversal, and $\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$,"
+定稿,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,23,51,_*,参考度量下标,"   \node[RadBlue,below right] at (304:41) {$S_x^{g_*}M$};"
+定稿,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,29,32,_*,参考度量下标,"   \node (ref) at (0,93) {$S^{g_*}M$};"
+定稿,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,37,39,_\#,测度前推 · 逆径向映射,"   \node at (0,13) {$(\rho_{g_j}^{-1})_\#\nu_j\rightharpoonup"
+定稿,A004,figures/02-preliminaries/00-preliminaries/30-radial.tex,38,37,_\#,测度前推 · 逆径向映射,                       (\rho_g^{-1})_\#\nu$};
+定稿,U008,sections/03-conjugate-points/30-fourier.tex,25,13,_\#,测度前推 · 覆盖上的底投影, \widehat\pi_\#\widehat\mu
+定稿,U008,sections/03-conjugate-points/30-fourier.tex,28,5,_\#,测度前推 · 单位切丛覆盖," \Pi_\#\widehat\mu=\mu,\qquad"
+定稿,U008,sections/03-conjugate-points/30-fourier.tex,29,5,_\#,测度前推 · 单位切丛覆盖, \Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+定稿,U008,sections/03-conjugate-points/30-fourier.tex,67,27,_\#,测度前推 · 纤维角平移,$(\theta\mapsto\theta+\pi)_\#\mu_x=\mu_x$ almost everywhere
+定稿,U009,sections/03-conjugate-points/40-support-proof.tex,98,27,_\#,测度前推 · 单位切丛覆盖,The oriented case and $\Pi_\#\widehat\mu=\mu$ now give
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,325,8,_*,角参数下标,$\theta_*$ gives $\Tr(D\Phi_q^q)=2+\Theta_s\delta'(\theta_*)>2$.
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,325,58,_*,角参数下标,$\theta_*$ gives $\Tr(D\Phi_q^q)=2+\Theta_s\delta'(\theta_*)>2$.
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,355,15,_*,角参数下标,a zero $\theta_*$ at which $\delta'$ has the sign of $\Theta_s$
+定稿,U014,sections/04-rigidity/40-finding-orbit.tex,358,55,_*,角参数下标,"             \Tr(D\Phi_q^q)=2+\Theta_s\,\delta'(\theta_*)>2 ,"
+定稿,A014,figures/04-rigidity/40-finding-orbit/20-angular-closure.tex,41,34,_*,角参数下标,"  \node[below] at (45,7) {$\theta_*$};"
+定稿,A014,figures/04-rigidity/40-finding-orbit/20-angular-closure.tex,56,47,_*,角参数下标,"  \node[below right=1.6bp] at (45,58) {$\theta_*$};"
+定稿,A014,figures/04-rigidity/40-finding-orbit/20-angular-closure.tex,59,49,_*,角参数下标,"  \node[CloseGreen] at (40,101) {$\delta'(\theta_*)>0$};"
+定稿,U015,sections/04-rigidity/50-density.tex,268,50,_*,参考度量下标,to regard all measures as elements of $\Prob(S^{g_*}M)$ and
+定稿,U015,sections/04-rigidity/50-density.tex,277,15,_*,参考度量下标,of $\Prob(S^{g_*}M)$ gives a subsequence converging weakly to
+定稿,U017,sections/05-currents/10-currents.tex,96,12,_*,覆盖对合在 currents 上的作用,Write $\tau_*$ for the action of the covering involution $\tau$ on
+定稿,U017,sections/05-currents/10-currents.tex,98,6,_\#,测度前推 · 端点对映射,"is $F_\#$, where $F$ is the map on unordered endpoint pairs induced"
+定稿,U017,sections/05-currents/10-currents.tex,104,20,_*,覆盖对合在 currents 上的作用,$Jc=\widehat c+\tau_*\widehat c$.
+定稿,U017,sections/05-currents/10-currents.tex,115,34,_*,覆盖对合在 currents 上的作用, =\frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)
+定稿,U018,sections/05-currents/20-liouville-current.tex,78,5,_\#,测度前推 · 底投影,$\pi_\#(\Liouville{g}/(2\pi))=\dd\Ar{g}$.
+定稿,U019,sections/05-currents/30-angular-rigidity.tex,8,8,_\#,测度前推 · 底投影,"    \pi_\#\nu=\dd\Ar{g},"
+定稿,U019,sections/05-currents/30-angular-rigidity.tex,82,31,_\#,测度前推 · 底投影,We now use the hypothesis $\pi_\#\nu=\dd\Ar{g}$ to write
+定稿,U019,sections/05-currents/30-angular-rigidity.tex,95,35,_\#,测度前推 · 缩放与平行移动," \bigl((y,u)\mapsto(\zeta,w)\bigr)_\#"
+定稿,U019,sections/05-currents/30-angular-rigidity.tex,167,16,_\#,测度前推 · 反演,"modes. Since $R_\#\nu_n=\nu_n$, we have $R_\#\nu=\nu$."
+定稿,U019,sections/05-currents/30-angular-rigidity.tex,167,43,_\#,测度前推 · 反演,"modes. Since $R_\#\nu_n=\nu_n$, we have $R_\#\nu=\nu$."
+定稿,U021,sections/06-selection/10-minimizers.tex,98,22,_\#,测度前推 · 底投影," =\int_M f_i\,\dd(\pi_\#\orbmeas{\gamma_c(g_t)})"
+定稿,U022,sections/06-selection/20-selection.tex,10,19,_\#,测度前推 · 逆径向映射, (\rho_{h_j}^{-1})_\#
+定稿,U022,sections/06-selection/20-selection.tex,12,30,_\#,测度前推 · 逆径向映射, \rightharpoonup(\rho_g^{-1})_\#\LiouvilleProb{g}.
+定稿,U022,sections/06-selection/20-selection.tex,95,5,_\#,测度前推 · 底投影," \pi_\#\nu_m\rightharpoonup\dd\Ar{g},\qquad"
+定稿,U022,sections/06-selection/20-selection.tex,99,35,_*,参考度量下标,weak relative compactness on $S^{g_*}M$. By Lemma~\ref{lem:closed-graph}
+定稿,U025,sections/07-consequences/20-quotient.tex,12,15,_\#,测度前推 · 商映射,$\lambda:=\chi_\#\LiouvilleProb{g}$ satisfies $(\psi_t)_\#\lambda=\lambda$.
+定稿,U025,sections/07-consequences/20-quotient.tex,12,56,_\#,测度前推 · 商流,$\lambda:=\chi_\#\LiouvilleProb{g}$ satisfies $(\psi_t)_\#\lambda=\lambda$.
+定稿,U025,sections/07-consequences/20-quotient.tex,119,40,_\#,测度前推 · 商映射,"lifts, continuity of $\chi$ gives $\chi_\#\nu=\lambda$. Uniqueness"
+定稿,U025,sections/07-consequences/20-quotient.tex,125,5,_\#,测度前推 · 单位切丛覆盖,$\Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}$.

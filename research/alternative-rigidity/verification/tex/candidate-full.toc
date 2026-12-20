@@ -1,0 +1,30 @@
+\contentsline {section}{\tocsection {}{1}{Introduction}}{1}{section.1}%
+\contentsline {subsection}{\tocsubsection {}{1.1}{Related work\hskip 1em\relax {\normalfont \small (Fully AI-generated)}}}{3}{subsection.1.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{1.1.1}{The closing problem}}{3}{subsubsection.1.1.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{1.1.2}{The Weyl law and equidistribution}}{3}{subsubsection.1.1.2}%
+\contentsline {subsection}{\tocsubsection {}{1.2}{Outline of the proof\hskip 1em\relax {\normalfont \small (Fully AI-generated)}}}{4}{subsection.1.2}%
+\contentsline {section}{\tocsection {}{2}{Preliminaries}}{5}{section.2}%
+\contentsline {section}{\tocsection {}{3}{Conjugate points and the support of invariant measures}}{8}{section.3}%
+\contentsline {subsection}{\tocsubsection {}{3.1}{Conjugate points and positive dependence}}{8}{subsection.3.1}%
+\contentsline {subsection}{\tocsubsection {}{3.2}{Transport of the vertical vector field}}{10}{subsection.3.2}%
+\contentsline {subsection}{\tocsubsection {}{3.3}{Fourier decomposition of invariant measures}}{11}{subsection.3.3}%
+\contentsline {subsection}{\tocsubsection {}{3.4}{Proof of Proposition\nonbreakingspace \ref {prop:support}}}{14}{subsection.3.4}%
+\contentsline {section}{\tocsection {}{4}{Generic rigidity of invariant measures}}{16}{section.4}%
+\contentsline {subsection}{\tocsubsection {}{4.1}{Strategy of the proof}}{16}{subsection.4.1}%
+\contentsline {subsection}{\tocsubsection {}{4.2}{Periodic vectors in $\mathcal K_g$}}{16}{subsection.4.2}%
+\contentsline {subsection}{\tocsubsection {}{4.3}{Smoothness of the positive Fourier part}}{16}{subsection.4.3}%
+\contentsline {subsection}{\tocsubsection {}{4.4}{Nondegenerate returns and local constancy}}{17}{subsection.4.4}%
+\contentsline {subsection}{\tocsubsection {}{4.5}{Propagation by one-sided Fourier modes}}{18}{subsection.4.5}%
+\contentsline {subsection}{\tocsubsection {}{4.6}{Genericity and proof of Theorem\nonbreakingspace \ref {thm:rigidity}}}{19}{subsection.4.6}%
+\contentsline {section}{\tocsection {}{5}{Geodesic currents and angular rigidity}}{20}{section.5}%
+\contentsline {subsection}{\tocsubsection {}{5.1}{Marked lengths and currents}}{20}{subsection.5.1}%
+\contentsline {subsection}{\tocsubsection {}{5.2}{Ideal endpoints and the Liouville current}}{23}{subsection.5.2}%
+\contentsline {subsection}{\tocsubsection {}{5.3}{Angular rigidity from short segments}}{25}{subsection.5.3}%
+\contentsline {section}{\tocsection {}{6}{Selection of closed geodesics}}{27}{section.6}%
+\contentsline {subsection}{\tocsubsection {}{6.1}{Minimizers in a fixed class}}{27}{subsection.6.1}%
+\contentsline {subsection}{\tocsubsection {}{6.2}{Selection by conformal variation}}{28}{subsection.6.2}%
+\contentsline {subsection}{\tocsubsection {}{6.3}{Proofs of Theorems\nonbreakingspace \ref {thm:main} and\nonbreakingspace \ref {cor:closing-lemma}}}{30}{subsection.6.3}%
+\contentsline {section}{\tocsection {}{7}{Further consequences and examples}}{31}{section.7}%
+\contentsline {subsection}{\tocsubsection {}{7.1}{Equidistribution for fixed metrics}}{31}{subsection.7.1}%
+\contentsline {subsection}{\tocsubsection {}{7.2}{Individual approximation without focal points}}{32}{subsection.7.2}%
+\contentsline {section}{\tocsection {}{}{References}}{33}{section*.2}%

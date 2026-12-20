@@ -1,0 +1,15 @@
+{
+  "build": "Build completed successfully (16114 jobs).",
+  "checks": 73,
+  "externalModules": [],
+  "kernel": [
+    "Fresh environment. 81785 constants, axioms #[propext, Classical.choice, Quot.sound]",
+    "kernel accepted Grassmannian.theorem13_alternative",
+    "kernel accepted Grassmannian.NoWidth.denseGδ",
+    "PASS. No registered input, partial definition or nonstandard axiom in replay."
+  ],
+  "modules": 305,
+  "oldEntry": false,
+  "root": "Grassmannian.Paper.Theorem_1_3.Alternative.Proof",
+  "sha256": "32ca56aa7bdfe57a2d4275e0fa797eae6ce9d23e2bea6580a3f46ded1c177149"
+}

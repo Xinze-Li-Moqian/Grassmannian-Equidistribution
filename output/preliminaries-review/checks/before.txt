@@ -1,0 +1,8 @@
+sections/01-introduction.tex 30: def:conformal | 70: sec:probability | 74: sec:returns | 93: def:equidistribution | 151: sec:measures | 198: sec:preliminaries
+sections/approximation.tex 11: def:admissible | 81: lem:closed-graph | 99: lem:weak-compactness | 101: lem:closed-graph | 150: lem:holonomy | 170: lem:persistence | 193: lem:class-topology | 214: lem:class-topology | 221: lem:class-topology
+sections/currents.tex 129: lem:closed-graph
+sections/rigidity.tex 4: def:conjugate | 5: lem:conjugate-open | 225: def:isolation | 311: lem:persistence
+sections/selection/base-test.tex 29: def:return | 31: not:rays | 31: lem:persistence | 42: lem:persistence | 54: lem:persistence | 56: lem:orbit-projection | 100: thm:widths | 107: eq:weyl | 123: thm:widths | 327: lem:holonomy | 391: sec:metrics
+sections/selection/index.tex 3: def:conformal | 7: def:return | 46: def:conformal
+sections/selection/separation.tex 5: lem:orbit-projection | 38: lem:weak-compactness | 113: lem:weak-compactness | 133: lem:weak-compactness
+37 files

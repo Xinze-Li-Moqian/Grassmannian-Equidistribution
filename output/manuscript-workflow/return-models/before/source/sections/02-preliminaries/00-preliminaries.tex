@@ -1,0 +1,188 @@
+Given $g\in\Met^\infty(M)$, let $\pi:S^gM\to M$ be the projection
+$\pi(x,v)=x$ and $R:S^gM\to S^gM$ the velocity reversal
+$R(x,v)=(x,-v)$. We write $S_x^gM=\pi^{-1}(x)=\{v\in T_xM:|v|_g=1\}$.
+For $z\in S^gM$, let $\gamma_z:\R\to M$ be the complete unit-speed
+$g$-geodesic with initial data $z$. Let $X$ denote the generator
+of the geodesic flow $\geoflow{g}{t}$. For $t\in\R$ we have
+\[
+ \pi(\geoflow{g}{t}z)=\gamma_z(t),\qquad
+ R\circ\geoflow{g}{t}=\geoflow{g}{-t}\circ R.
+\]
+Write $z=(x,v)$ and $z_t=\geoflow{g}{t}z$. When $\gamma_z$ is closed,
+\eqref{eq:orbital} gives equal weight to the two lifts through $z$
+and $Rz$ shown in Figure~\ref{fig:lifts}.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/02-preliminaries/00-preliminaries/10-lifts}
+\caption{Geodesic flow and velocity reversal. (a) Over a short
+geodesic segment, the two lifts meet each fiber at antipodal points.
+The arrows on the lifts indicate forward time.
+(b) For $t>0$, the flow carries $Rz$ to $Rz_t$ in backward time.}
+\label{fig:lifts}
+\end{figure}
+
+We set
+\begin{align*}
+  \mathcal K_g &\coloneqq \{z\in S^gM:\gamma_z\text{ has conjugate points}\},\\
+  \mathcal C   &\coloneqq \{g\in\Met^\infty(M):\mathcal K_g\ne\varnothing\},\\
+  \mathcal N   &\coloneqq \{g\in\Met^\infty(M):\mathcal K_g=\varnothing\},\\
+  \mathcal O   &\coloneqq \Int_{C^\infty}\mathcal N.
+\end{align*}
+Neither point of a conjugate pair on $\gamma_z$ need be $\gamma_z(0)$.
+For $g\in\mathcal O$ the absence of conjugate points persists
+under small smooth perturbations.
+
+\begin{lemma}\label{lem:conjugate-open}
+The set $\mathcal K_g$ is open in $S^gM$ and invariant under the
+geodesic flow and reversal. The set $\mathcal C$ is open and
+$\mathcal C\cup\mathcal O$ is open and dense in $\Met^\infty(M)$.
+\end{lemma}
+\begin{proof}
+For $z\in\mathcal K_g$ take a nonzero Jacobi field along $\gamma_z$
+vanishing at $s<t$. Its affine tangential component vanishes
+identically. In a parallel normal frame the scalar solution has
+a simple zero at $t$ by uniqueness, hence opposite signs just
+before and after $t$.
+
+Keep the same scalar initial data at $s$. By continuous dependence
+of the geodesic and Jacobi equations, these signs persist under
+small changes of $z$ and small $C^2$ changes of $g$. This proves
+openness of $\mathcal K_g$ and, by replacing $z=(x,v)$ with
+$(x,v/|v|_h)$ for nearby metrics $h$, of $\mathcal C$.
+Translation and reversal preserve the existence of two zeros on
+$\R$. The open set $\mathcal C\cup\mathcal O$ omits only
+$\partial\mathcal N$, whose points all lie in $\overline{\mathcal C}$
+(Figure~\ref{fig:metric-space}).
+\end{proof}
+
+\begin{figure}[!htb]
+\centering
+\input{figures/02-preliminaries/00-preliminaries/20-metric-space}
+\caption{The space of metrics (schematic). (a) Every neighborhood
+of $g_0\in\partial\mathcal N$ meets $\mathcal C$. No regularity of
+$\partial\mathcal N$ is assumed, and $\mathcal O$ may be empty.
+(b) The two generic results used to prove Theorem~\ref{thm:main}.}
+\label{fig:metric-space}
+\end{figure}
+
+\begin{definition}[Equidistribution]\label{def:equidistribution}
+For a sequence $(\gamma_j)$ of nonconstant closed
+$g$-geodesics, set
+\begin{equation}\label{eq:averages}
+ \mu_N=\frac{\sum_{j=1}^N\orbmeas{\gamma_j}}
+             {\sum_{j=1}^N\Len{g}(\gamma_j)}.
+\end{equation}
+Each $\orbmeas{\gamma_j}$ in \eqref{eq:orbital} has mass
+$\Len{g}(\gamma_j)$, so $\mu_N$ is a probability. We allow
+self-intersections and count repeated traversals with multiplicity.
+
+We say that $(\gamma_j)$ is \emph{equidistributed on $M$} if
+$\pi_*\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$. We say that its
+symmetrized tangent lifts are \emph{equidistributed in $S^gM$} if
+$\mu_N\rightharpoonup\LiouvilleProb{g}$.
+\end{definition}
+
+\begin{samepage}
+\begin{remark}
+Since $\pi_*\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$\label{rem:equidistribution} by
+\eqref{eq:liouville}, projection in Theorem~\ref{thm:main}
+recovers the equidistribution result of Li--Staffa
+\cite[Theorem~1.1]{LiStaffa} and Liu--Liu \cite[Theorem~1.4]{LiuLiu}.
+\par\nopagebreak
+
+For a smoothly bounded disk $D$ in an orthonormal frame chart and an angular
+interval $I$, the set $D\times I$ has Liouville-null boundary.
+Thus $\mu_N\rightharpoonup\LiouvilleProb{g}$ gives
+$\mu_N(D\times I)\to(\Ar{g}(D)/\Ar{g})(|I|/(2\pi))$,
+where $\Ar{g}(D)=\int_D\dd\Ar{g}$.
+Projection determines only the area factor, as the two horizontal
+directions in Figure~\ref{fig:equidistribution}(a) illustrate.
+\end{remark}
+\end{samepage}
+
+\begin{samepage}
+\begin{definition}\label{def:admissible}\label{eq:conditions}
+For $g\in\Met^\infty(M)$ let $\mathcal P_g$ consist of all
+$\mu\in\Prob(S^gM)$ satisfying
+\begin{enumerate}[label=\textup{(\roman*)}, ref=(\roman*),
+                  leftmargin=*, nosep]
+  \item\label{eq:flow-invariance}
+    $(\geoflow{g}{t})_*\mu=\mu$ for all $t\in\R$,
+  \item\label{eq:reversal-invariance}
+    $R_*\mu=\mu$,
+  \item\label{eq:area-projection}
+    $\pi_*\mu=\dd\Ar{g}/\Ar{g}$.
+\end{enumerate}
+\end{definition}
+\end{samepage}
+
+By Liouville's theorem and \eqref{eq:liouville}, we have $\LiouvilleProb{g}\in\mathcal P_g$.
+
+Let $\gamma$ be a nonconstant closed $g$-geodesic parametrized by
+arclength. By periodicity and symmetrization, $\orbmeas{\gamma}$
+is invariant under the geodesic flow and reversal. By
+Lemma~\ref{lem:conjugate-open}, the two tangent lifts of $\gamma$
+either both lie in $\mathcal K_g$ or both miss it. Thus
+\eqref{eq:orbital} gives
+\begin{equation}\label{eq:orbital-conjugate}
+    \frac{\orbmeas{\gamma}(\mathcal K_g)}{\Len{g}(\gamma)}
+    =\mathbf 1_{\mathcal K_g}(z_\gamma),
+\end{equation}
+where $z_\gamma=(\gamma(0),\dot\gamma(0))$.
+
+When varying the metric, we fix a reference metric $g_*$ and
+identify $S^{g_*}M$ with $S^gM$ by the radial map
+\[
+ \rho_g(x,v)=\left(x,\frac{v}{|v|_g}\right).
+\]
+Weak convergence of measures on varying unit tangent bundles is
+understood after pushforward to $S^{g_*}M$ by the corresponding
+inverse radial maps (Figure~\ref{fig:radial}). We fix a metric $d_w$
+inducing the weak topology on $\Prob(S^{g_*}M)$.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/02-preliminaries/00-preliminaries/30-radial}
+\caption{Comparing unit tangent bundles. (a) In $g_*$-orthonormal
+coordinates on $T_xM$, the radial map sends the dashed unit circle
+to the $g$-unit ellipse along rays from the origin.
+(b) Both inverse maps preserve the base point. Weak convergence
+is tested on $S^{g_*}M$ after pushing the measures forward.}
+\label{fig:radial}
+\end{figure}
+
+\begin{lemma}[Weak limits and closed graph]\label{lem:closed-graph}
+Suppose $g_j\to g$ smoothly and finite measures $\nu_j$ on $S^{g_j}M$
+converge weakly to $\nu$ on $S^gM$. Then $\pi_*\nu_j\rightharpoonup\pi_*\nu$,
+and invariance under the respective geodesic flows and under reversal
+passes to the limit.
+
+Moreover, $g\mapsto\LiouvilleProb{g}$ is weakly continuous and
+$g\mapsto\mathcal P_g$ has compact values and closed graph.
+\end{lemma}
+\begin{proof}
+Under the radial identification, $\pi$ and $R$ are independent of
+the metric. For each fixed $t$, continuous dependence in the geodesic
+equation gives uniform convergence of $\geoflow{g_j}{t}$ to
+$\geoflow{g}{t}$. Thus the pullbacks of a continuous test function
+converge uniformly, and the first assertion follows by weak
+convergence and boundedness of the masses.
+
+In a local frame obtained by orthonormalizing a fixed frame for
+each metric, both the area density and the inverse radial map
+vary continuously with the metric. Thus \eqref{eq:liouville}
+gives weak continuity of $\LiouvilleProb{g}$ and of its projection
+$\dd\Ar{g}/\Ar{g}$. Hence the
+conditions in Definition~\ref{def:admissible} pass to the limit,
+which proves the closed graph property. Each $\mathcal P_g$ is
+therefore closed in the compact space $\Prob(S^{g_*}M)$.
+\end{proof}
+
+Suppose now that $(\gamma_j)$ is equidistributed on $M$.
+Each $\mu_N$ in \eqref{eq:averages} is invariant under the flow
+and reversal, and $\pi_*\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$,
+so every weak limit of a subsequence belongs to $\mathcal P_g$
+by Lemma~\ref{lem:closed-graph}.
+If $\mathcal P_g=\{\LiouvilleProb{g}\}$, compactness of $\Prob(S^gM)$
+then gives $\mu_N\rightharpoonup\LiouvilleProb{g}$.

@@ -1,0 +1,244 @@
+Grassmannian.CriticalSelection.image_null_of_descendingAt.{u_1} {D : Type u_1} [NormedAddCommGroup D] [NormedSpace ℝ D]
+  [FiniteDimensional ℝ D] {τ : D →L[ℝ] ℝ} {A : D → ℝ} {S : Set D} (hA : ∀ p ∈ S, ContDiffAt ℝ (↑⊤) A p)
+  (hdesc : ∀ p ∈ S, Descending A τ p) (hmono : ∀ x ∈ S, ∀ y ∈ S, τ x ≤ τ y → A x ≤ A y) :
+  MeasureTheory.volume (A '' S) = 0
+Grassmannian.CriticalSelection.secant_le_of_critical_selection.{u_1, u_2} {a b c : ℝ} {w : ℝ → ℝ} {ι : Type u_1}
+  [Countable ι] {D : ι → Type u_2} [(i : ι) → NormedAddCommGroup (D i)] [(i : ι) → NormedSpace ℝ (D i)]
+  [∀ (i : ι), FiniteDimensional ℝ (D i)] {τ : (i : ι) → D i →L[ℝ] ℝ} {A : (i : ι) → D i → ℝ} (hab : a < b)
+  (hw : ContinuousOn w (Set.Icc a b))
+  (h :
+    ∀ t ∈ Set.Ioo a b,
+      ∃ i x,
+        ContDiffAt ℝ (↑⊤) (A i) x ∧
+          (τ i) x = t ∧ A i x = w t ∧ ∃ d ≤ c, ∀ (v : D i), (fderiv ℝ (A i) x) v = d * (τ i) v) :
+  w b - w a ≤ c * (b - a)
+'Grassmannian.CriticalSelection.exists_parameter_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.image_null_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.image_null_of_descending_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.image_null_of_descendingAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.endpoint_le_of_descending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.secant_le_of_critical_selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.CriticalSelection.corrected_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.areaPotential_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.normalizedSum_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.normalized_endpoint_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.LengthModel.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.exists_above_of_length_models' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.CriticalSelection.SegmentModel.assemble_realizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Grassmannian.CriticalSelection.exists_above_of_segments.{u_1, u_2, u_3} {D : Type u_1} {E : Type u_2}
+  [NormedAddCommGroup D] [NormedSpace ℝ D] [FiniteDimensional ℝ D] [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [FiniteDimensional ℝ E] {ι : Type u_3} [Countable ι] {α β ε c : ℝ} {A mean : ℝ → ℝ} {R : ℝ → ℝ → Prop} {scale : ℕ → ℝ}
+  {W : ℕ → ℝ → ℝ} (L : ι → SegmentModel D E) (hab : α < β) (hε : 0 < ε) (hc : 0 < c) (hscale : ∀ (n : ℕ), 0 < scale n)
+  (hA : ∀ t ∈ Set.Icc α β, 0 < A t) (hsm : ∀ t ∈ Set.Icc α β, ContDiffAt ℝ (↑⊤) A t)
+  (hder : ∀ t ∈ Set.Ioo α β, HasDerivAt A (2 * A t * mean t) t) (hW : ∀ (n : ℕ), ContinuousOn (W n) (Set.Icc α β))
+  (hpos : ∀ (n : ℕ), ∀ t ∈ Set.Icc α β, 0 < W n t)
+  (hαlim : Filter.Tendsto (fun n => W n α / scale n) Filter.atTop (nhds (c * √(A α))))
+  (hβlim : Filter.Tendsto (fun n => W n β / scale n) Filter.atTop (nhds (c * √(A β))))
+  (hrep :
+    ∀ (n : ℕ),
+      ∀ t ∈ Set.Ioo α β,
+        ∃ k m l a,
+          ∑ i, ↑(m i) * l i = W n t ∧
+            ∀ (i : Fin k), 0 < m i ∧ 0 < l i ∧ R t (a i) ∧ ∃ j, (L j).Realizes t (l i) (a i)) :
+  ∃ t ∈ Set.Ioo α β, ∃ a, R t a ∧ mean t < a + ε
+'Grassmannian.CriticalSelection.exists_above_of_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grassmannian.SmoothMetric.hasDerivAt_rayArea.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [MeasurableSpace M] [BorelSpace M]
+  (g : SmoothMetric B M) (f : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤) [Nonempty M]
+  (t : ℝ) : HasDerivAt (g.rayArea f) (2 * g.rayArea f t * ∫ (x : M), f x ∂↑(g.conformal (t • f)).areaProbability) t
+Grassmannian.theorem13_of_continuous_spectrum.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] [MeasurableSpace M] [BorelSpace M]
+  [ConnectedSpace M] [SecondCountableTopology M] {W : ℕ → SmoothMetric B M → ℝ} {scale : ℕ → ℝ} {c : ℝ} (hc : 0 < c)
+  (hscale : ∀ (n : ℕ), 0 < scale n) (hreal : RealizedLengths W)
+  (hW :
+    ∀ (n : ℕ) (g : SmoothMetric B M) (f : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤),
+      Continuous fun t => W n (g.conformal (t • f)))
+  (hlim : ∀ (g : SmoothMetric B M), Filter.Tendsto (fun n => W n g / scale n) Filter.atTop (nhds (c * √↑g.area.mass))) :
+  Target13 B M
+'Grassmannian.SmoothMetric.integral_area_conformal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.SmoothMetric.contDiff_rayArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.SmoothMetric.hasDerivAt_rayArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.RealizedLengths.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.dense_testAbove_of_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.theorem13_of_continuous_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grassmannian.theorem13_of_surface_widths.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] [MeasurableSpace M] [BorelSpace M]
+  [ConnectedSpace M] [SecondCountableTopology M] {W : ℕ → SmoothMetric B M → ℝ} (hmm : IsSurfaceMinmax W)
+  (hreal : RealizedLengths W)
+  (hweyl :
+    ∃ c,
+      0 < c ∧
+        ∀ (g : SmoothMetric B M), Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) :
+  Target13 B M
+'Grassmannian.CriticalSelection.RayMinmax.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.RayMinmax.continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.firstVariation_of_conformal_speed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.CriticalSelection.exists_segment_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.theorem13_of_ray_minmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.theorem13_of_surface_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.MarkedApproximation.approximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.MarkedApproximation.sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.isOpen_nondegenerateMarked_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.isOpen_nondegenerateMarked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.genericMarkedApproximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.isGδ_markedApproximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.dense_markedApproximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.exists_admissible_of_single_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.singleTestUpper_of_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.SingleTestUpper.exists_admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.exists_derivative_gt_of_endpoint_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.exists_ge_weighted_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.generic_singleTestUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.dense_testAbove_of_spectral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.SmoothMetric.continuous_segmentAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.SmoothMetric.segmentAverage_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.theorem13_of_single_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.TestAbove.mem_closure_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.openDense_of_dense_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.theorem13_of_dense_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.theorem13_of_dense_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.theorem13_of_scalar_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Grassmannian.Surfaces.Alternative.SingleTestUpper.{u_1, u_2} : {B : Type u_1} →
+  [inst : NormedAddCommGroup B] →
+    [inst_1 : InnerProductSpace ℝ B] →
+      [FiniteDimensional ℝ B] →
+        {M : Type u_2} →
+          [inst_3 : TopologicalSpace M] →
+            [inst_4 : ChartedSpace B M] →
+              [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] →
+                [CompactSpace M] →
+                  [T2Space M] →
+                    [inst_8 : MeasurableSpace M] → [BorelSpace M] → [Nonempty M] → SmoothMetric B M → Prop :=
+fun {B} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] {M} [TopologicalSpace M]
+    [ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] [MeasurableSpace M]
+    [BorelSpace M] [Nonempty M] g =>
+  ∀ (f : M → ℝ),
+    ContMDiff (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) (↑⊤) f →
+      ∀ (ε : ℝ),
+        0 < ε →
+          ∃ γ,
+            ∫ (x : M), f x ∂↑g.areaProbability ≤
+              (∫ (t : ℝ) in 0..γ.period, f (g.base (g.flow.toFun t γ.point))) / γ.period + ε
+def Grassmannian.Surfaces.Alternative.TestAbove.{u_1, u_2} : {B : Type u_1} →
+  [inst : NormedAddCommGroup B] →
+    [inst_1 : InnerProductSpace ℝ B] →
+      [FiniteDimensional ℝ B] →
+        {M : Type u_2} →
+          [inst_3 : TopologicalSpace M] →
+            [inst_4 : ChartedSpace B M] →
+              [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] →
+                [CompactSpace M] →
+                  [T2Space M] →
+                    [inst_8 : MeasurableSpace M] →
+                      [BorelSpace M] → [Nonempty M] → SmoothMetric B M → (M → ℝ) → ℝ → Prop :=
+fun {B} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] {M} [TopologicalSpace M]
+    [ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] [MeasurableSpace M]
+    [BorelSpace M] [Nonempty M] g f ε =>
+  ∃ γ,
+    ∫ (x : M), f x ∂↑g.areaProbability < (∫ (t : ℝ) in 0..γ.period, f (g.base (g.flow.toFun t γ.point))) / γ.period + ε
+def Grassmannian.Surfaces.Alternative.ScalarTestPath.{u_1, u_2} : (B : Type u_1) →
+  [inst : NormedAddCommGroup B] →
+    [inst_1 : InnerProductSpace ℝ B] →
+      [FiniteDimensional ℝ B] →
+        {M : Type u_2} →
+          [inst_3 : TopologicalSpace M] →
+            [inst_4 : ChartedSpace B M] →
+              [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] →
+                [CompactSpace M] →
+                  [T2Space M] → [inst : MeasurableSpace M] → [BorelSpace M] → [Nonempty M] → (M → ℝ) → Prop :=
+fun B [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] {M} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] [MeasurableSpace M] [BorelSpace M]
+    [Nonempty M] f =>
+  ∀ (U : Set (SmoothMetric B M)),
+    IsOpen U →
+      U.Nonempty →
+        ∀ (η : ℝ),
+          0 < η →
+            ∃ δ τ W,
+              0 < δ ∧
+                Set.MapsTo τ (Set.Ioo 0 δ) U ∧
+                  (∀ (n : ℕ), ∃ C, LipschitzOnWith C (W n) (Set.Icc 0 δ)) ∧
+                    Filter.Tendsto (fun n => W n δ - W n 0) Filter.atTop (nhds 0) ∧
+                      ∀ (n : ℕ),
+                        ∀ᵐ (t : ℝ) ∂MeasureTheory.volume.restrict (Set.Ioo 0 δ),
+                          DifferentiableAt ℝ (W n) t →
+                            ∃ γ,
+                              deriv (W n) t ≤
+                                (∫ (s : ℝ) in 0..γ.period, f ((τ t).base ((τ t).flow.toFun s γ.point))) / γ.period -
+                                    ∫ (x : M), f x ∂↑(τ t).areaProbability +
+                                  η
+def Grassmannian.Surfaces.Alternative.RealizedLengths.{u_1, u_2} : {B : Type u_1} →
+  [inst : NormedAddCommGroup B] →
+    [inst_1 : InnerProductSpace ℝ B] →
+      [FiniteDimensional ℝ B] →
+        {M : Type u_2} →
+          [inst_3 : TopologicalSpace M] →
+            [inst_4 : ChartedSpace B M] →
+              [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] →
+                [CompactSpace M] → [T2Space M] → (ℕ → SmoothMetric B M → ℝ) → Prop :=
+fun {B} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] {M} [TopologicalSpace M]
+    [ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] W =>
+  ∀ (n : ℕ) (g : SmoothMetric B M), ∃ k m γ, 0 < k ∧ (∀ (i : Fin k), 0 < m i) ∧ ∑ i, ↑(m i) * (γ i).period = W n g
+def Grassmannian.Surfaces.Alternative.IsSurfaceMinmax.{u_1, u_2} : {B : Type u_1} →
+  [inst : NormedAddCommGroup B] →
+    [inst_1 : InnerProductSpace ℝ B] →
+      {M : Type u_2} →
+        [inst_2 : TopologicalSpace M] →
+          [inst_3 : ChartedSpace B M] →
+            [inst_4 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] →
+              [MeasurableSpace M] → (ℕ → SmoothMetric B M → ℝ) → Prop :=
+fun {B} [NormedAddCommGroup B] [InnerProductSpace ℝ B] {M} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [MeasurableSpace M] W =>
+  ∀ (n : ℕ) (g : SmoothMetric B M),
+    ∃ S,
+      ∀ (f : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤),
+        RayMinmax (⇑f) S fun t => W n (g.conformal (t • f))
+def Grassmannian.CriticalSelection.RayMinmax.{u_1} : {X : Type u_1} →
+  [inst : MeasurableSpace X] → (X → ℝ) → Set (Set (MeasureTheory.FiniteMeasure X)) → (ℝ → ℝ) → Prop :=
+fun {X} [MeasurableSpace X] f S W =>
+  ∀ (t : ℝ), IsGLB {r | ∃ s ∈ S, ∀ μ ∈ s, ∫ (x : X), Real.exp (t * f x) ∂↑μ ≤ r} (W t)
+@theorem13_of_dense_tests : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M],
+  (∀ (f : M → ℝ),
+      ContMDiff (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) (↑⊤) f →
+        ∀ (ε : ℝ), 0 < ε → Dense {g | TestAbove g f ε}) →
+    Target13 B M
+@theorem13_of_dense_projected : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Dense {g | ∃ γ, ProjectedEquidistributed γ g.base g.areaProbability} → Target13 B M

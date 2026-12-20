@@ -1,0 +1,27 @@
+{
+  "previous": {
+    "Ar": 65,
+    "Liouville": 7,
+    "LiouvilleProb": 68,
+    "orbmeas": 14,
+    "Len": 42
+  },
+  "final": {
+    "Ar": 68,
+    "Liouville": 7,
+    "LiouvilleProb": 68,
+    "orbmeas": 14,
+    "Len": 50,
+    "CountingCurrent": 35,
+    "LiouvilleCurrent": 28
+  },
+  "legacy_C_g": 19,
+  "legacy_C_h": 1,
+  "retired_hits": [],
+  "operators": 29,
+  "old_pairings": 11,
+  "pairings": 16,
+  "tikz_files": 25,
+  "deck_tolerance": 16,
+  "macros_unchanged": true
+}

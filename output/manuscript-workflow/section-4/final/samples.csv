@@ -1,0 +1,147 @@
+﻿id,unit,topic,operation,old_source,old_lines,old_page_y_bp,new_source,new_lines,new_page_y_bp,reason,before,after
+11-9,U011,归一化相位与解析逆,重写,sections/04-rigidity/10-regularity.tex,75–97,17 (304.5–495.1),sections/04-rigidity/10-regularity.tex,102–125,18 (98.0–282.4),令 λ=k+|ξ|，相位归一化后下界对紧参数集统一；逆坐标有共同复延拓半径。,"Choose a minimizing time $t$ for $\omega=\xi/|\xi|$.
+Transporting the test $B_L(r,x)e^{-i\langle\xi,x\rangle}$ by $\geoflow{g}{t}$
+and expanding $u$ in the angle, we obtain
+\[
+ \widehat{\chi_L bf}(\xi)=
+ \sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
+          e^{i(k\theta-\langle\xi,x_t(y,\theta)\rangle)}\,\dd\LiouvilleProb{g}(y,\theta).
+\]
+With $\lambda=k+|\xi|$, the choice of $t$ gives
+\[
+       p=\frac{k\theta-\langle\xi,x_t\rangle}{\lambda},\qquad
+       \partial_\theta p\ge\min(1,c).
+\]
+We can therefore use $p$ itself as the angular coordinate.
+For fixed $y$ let $\theta=\Theta(p)$ be its inverse. Around
+each real $p_0$ in the image, $\Theta$, $\Theta'$ and
+$Q(p)=R_t(y,\Theta(p))$ extend holomorphically with uniform
+bounds to a disk of fixed radius. Indeed, for each $t$ take
+the closure of the set of normalized parameters
+$(k/\lambda,\xi/\lambda)$ for which $t$ was chosen. This set is
+compact and the lower bound persists on $\overline{D_t}$.
+The analytic inverse function theorem with parameters and a
+finite cover now give the asserted uniformity.","Choose a minimizing time $t$ for $\omega=\xi/|\xi|$.
+Transporting the test $B_L(r,x)e^{-i\langle\xi,x\rangle}$ by $\geoflow{g}{t}$
+and expanding $u$ in the angle, we obtain
+\[
+ \widehat{\chi_L bf}(\xi)=
+ \sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
+          e^{i(k\theta-\langle\xi,x_t(y,\theta)\rangle)}\,\dd\LiouvilleProb{g}(y,\theta).
+\]
+With $\lambda=k+|\xi|$, the choice of $t$ gives
+\[
+       p=\frac{k\theta-\langle\xi,x_t\rangle}{\lambda},\qquad
+       \partial_\theta p\ge\min(1,c).
+\]
+Using $p$ as the angular coordinate separates the frequency
+$\lambda$ from the amplitude.
+For fixed $y$ let $\theta=\Theta(p)$ be its inverse. Around
+each real $p_0$ in the image, $\Theta$, $\Theta'$ and
+$Q(p)=R_t(y,\Theta(p))$ extend holomorphically with uniform
+bounds to a disk of fixed radius. Indeed, for each $t$ take
+the closure of the set of normalized parameters
+$(k/\lambda,\xi/\lambda)$ for which $t$ was chosen. This set is
+compact and the lower bound persists on $\overline{D_t}$.
+The analytic inverse function theorem with parameters and a
+finite cover now give the asserted uniformity."
+12-7,U012,双曲分裂和渐近轨道,展开,sections/04-rigidity/20-hyperbolic-orbits.tex,94–106,19 (74.5–190.9),sections/04-rigidity/20-hyperbolic-orbits.tex,110–125,20 (74.5–206.2),谱分解保持含负乘子的情形。先说明连续不变量沿渐近轨道取同值，再定义流的弱流形。,"\subsubsection{Stable and unstable manifolds}\label{sec:weak-manifolds}
+Suppose $\Gamma$ is hyperbolic. Since $\Det A=1$, the multipliers
+are reciprocal and must be real, as a nonreal conjugate pair
+would lie on the unit circle. Label them so that
+$|\lambda_s|<1<|\lambda_u|$. The splitting into contracting
+and expanding directions is
+\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]
+On $\Sigma$ we study convergence to $p$ under iteration of $\Phi$
+(Figure~\ref{fig:return}(a)).
+For the flow we measure convergence to the orbit as a whole.","\subsubsection{Stable and unstable manifolds}\label{sec:weak-manifolds}
+Suppose $\Gamma$ is hyperbolic. Since $\Det A=1$, the multipliers
+are reciprocal and must be real, as a nonreal conjugate pair
+would lie on the unit circle. Label them so that
+$|\lambda_s|<1<|\lambda_u|$. The splitting into contracting
+and expanding directions is
+\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]
+Convergence to $p$ under iteration on $\Sigma$ corresponds to
+approach to $\Gamma$ under the flow (Figure~\ref{fig:return}(a)).
+An invariant continuous function takes its value on $\Gamma$
+along every orbit approaching $\Gamma$ in either time direction.
+We shall need the two surfaces swept out by these orbits and,
+in particular, their intersections away from $\Gamma$."
+15-12,U015,在 D 上延续横截交点,拆分,sections/04-rigidity/50-density.tex,114–129,28 (319.0–434.4),sections/04-rigidity/50-density.tex,154–178,30 (540.9–722.7),列出 D 中两参数弧的交点方程。第二列为 −b′，横截给可逆性，连续参数解趋于原解，交点仍在轨道外。,"By Lemma~\ref{lem:local-curves}, short arcs about the chosen
+points vary continuously in $C^1$. For each arc we take the
+hitting time near the chosen finite travel time to $D$.
+Transversality to $D$ gives the same $C^1$ continuity for
+these hitting maps. In coordinates on $D$ their images are arcs
+$a_h(u)$ in $W^s(\Gamma_h)$ and $b_h(v)$ in $W^u(\Gamma_h)$.
+For $h=g$ these cross transversely at $q$, since $D$ cuts out the
+common flow direction. At $a_g(u_0)=b_g(v_0)=q$, the derivative
+of $(u,v)\mapsto a_g(u)-b_g(v)$ has independent columns
+$a_g'(u_0)$ and $-b_g'(v_0)$. Both the map and its derivative
+in $(u,v)$ depend continuously on $h$. The implicit function
+theorem with continuous parameter $h$ therefore gives a nearby
+transverse crossing $q_h\to q$ (Figure~\ref{fig:persistent-crossing}(b)).
+Since $\overline D$ remains disjoint from $\Gamma_h$, we have
+$q_h\notin\Gamma_h$.
+\end{proof}","By Lemma~\ref{lem:local-curves}, short arcs about the chosen
+points vary continuously in $C^1$. Use the hitting times of $D$
+near $-t_s$ for the stable arc and near $-t_u$ for the unstable arc.
+Transversality to $D$ gives the same $C^1$ continuity for
+the resulting maps to $D$. In coordinates on $D$ their images are arcs
+$a_h(u)$ in $W^s(\Gamma_h)$ and $b_h(v)$ in $W^u(\Gamma_h)$.
+For $h=g$ the arcs cross transversely at $q=a_g(u_0)=b_g(v_0)$,
+since $D$ cuts out the common flow direction.
+
+The intersection equation on $D$ is
+\[
+ a_h(u)-b_h(v)=0.
+\]
+At $h=g$ the derivative in $(u,v)$ is invertible at $(u_0,v_0)$,
+since transversality gives
+\[
+ \Det\bigl(a_g'(u_0),-b_g'(v_0)\bigr)\ne0.
+\]
+The implicit function theorem with continuous parameter $h$
+therefore gives a solution $(u_h,v_h)\to(u_0,v_0)$.
+Thus $q_h=a_h(u_h)=b_h(v_h)$ tends to $q$, and the crossing
+remains transverse by $C^1$ continuity
+(Figure~\ref{fig:persistent-crossing}(c)).
+Since $\overline D$ stays disjoint from $\Gamma_h$, we have $q_h\notin\Gamma_h$.
+\end{proof}"
+14-23,U014,保留双曲轨道或选取截面,前移,sections/04-rigidity/50-density.tex,186–188,29 (195.3–218.9),sections/04-rigidity/40-finding-orbit.tex,381–385,28 (619.8–656.4),原在命题 4.11 中。实双曲情形保留原轨道，椭圆情形取落在开集内的截面。,"If this orbit is hyperbolic, we retain it. Otherwise the return $\Phi$
+at $z$ is irrationally elliptic with nonzero first Birkhoff
+coefficient. Choose the section $\Sigma$ inside $\mathcal K_{g_0}$.","If its orbit is hyperbolic, we take this orbit for $\Gamma$.
+Otherwise the classification in Section~\ref{sec:generic-dynamics}
+gives an irrationally elliptic return $\Phi$ at $z$, and
+Theorem~\ref{thm:generic-dynamics} gives nonzero twist. Choose
+the section $\Sigma$ inside the open set $\mathcal K_{g_0}$."
+14-12,U014,图 13 · 固定尺度的环带,保留,sections/04-rigidity/40-finding-orbit.tex,124–136,24 (451.5–705.8) · 25 (74.5–84.1),sections/04-rigidity/40-finding-orbit.tex,193–205,26 (213.8–496.3),图 13 的两个盘是同一横截盘，第三联画的是伸缩后的固定环带。,"\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/40-finding-orbit/10-twist}
+\caption{The truncated Birkhoff normal form (schematic).
+The dashed radius maps to a straight segment in (a) and a curved
+arc in (b). Height is an auxiliary parameter interpolating between
+the two copies of the disk. In (c) the dilation $w=\sqrt q\,z$
+takes the shrinking annulus to a fixed one, on which the nonlinear
+angular advance after $q$ steps is $bs$.}
+\label{fig:twist}
+\end{figure}
+
+\subsubsection{Hyperbolic cycles near an elliptic point}\label{sec:elliptic-cycles}","\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/40-finding-orbit/10-twist}
+\caption{The truncated Birkhoff normal form (schematic).
+The dashed radius maps to a straight segment in (a) and a curved
+arc in (b). Height is an auxiliary parameter interpolating between
+the two copies of the disk. In (c) the dilation $w=\sqrt q\,z$
+takes the shrinking annulus to a fixed one, on which the nonlinear
+angular advance after $q$ steps is $bs$.}
+\label{fig:twist}
+\end{figure}
+
+\subsubsection{Hyperbolic cycles near an elliptic point}\label{sec:elliptic-cycles}"

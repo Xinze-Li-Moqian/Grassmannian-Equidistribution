@@ -1,0 +1,58 @@
+\begingroup
+\definecolor{B}{HTML}{265A86}
+\definecolor{G}{HTML}{246B63}
+\definecolor{R}{HTML}{AA433B}
+\definecolor{Sky}{HTML}{86C2EA}
+\definecolor{Rose}{HTML}{EF8975}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line cap=round,
+ line join=round,inner sep=1bp,
+ dot/.style={fill=black,draw=white,line width=.42bp,circle,minimum size=3.6bp,inner sep=0pt},
+ gridline/.style={line width=.27bp,opacity=.5},
+ edge/.style={line width=.6bp},
+ thinarr/.style={line width=.58bp,-latex},
+ lab/.style={anchor=base}]
+\path[use as bounding box] (0,-5) rectangle (445,134);
+
+% Schematic model in a two-dimensional parameter ball.
+% A cropped portion of the graph near its maximizer is shown.
+\begin{scope}[shift={(90,36)}]
+ \shade[top color=Sky!10,bottom color=Sky!40,draw=B,edge] (0,0) ellipse (84bp and 20bp);
+ \draw[B,thinarr] (-75,-9)--(89,10.68) node[right] {$t_1$};
+ \draw[B,thinarr] (38,-18)--(-44,20.84) node[left=2bp] {$t_2$};
+ \node[B] at (-64,0) {$B$};
+ \node[dot] at (0,0) {};
+ \node[below] at (-6,-2) {$0$};
+ \node[dot] at (22,-4) {};
+ \node[right] at (25,-5) {$t_n$};
+ \draw[R,thinarr] (18,-5.4) .. controls (12,-7) and (8,-5) .. (3,-1.6);
+
+ \begin{scope}[shift={(22,38)},xscale=.8,yscale=.84]
+  \shade[bottom color=Sky!74,top color=Sky!10]
+  plot[domain=-1:1,variable=\s,samples=60] ({71*\s},{51.43*(1-\s*\s)})
+  arc[start angle=0,end angle=-180,x radius=71bp,y radius=16.9bp] --cycle;
+  \foreach \a in {0,15,...,165}
+   \draw[B,gridline] plot[domain=-1:1,variable=\s,samples=38] ({71*\s*cos(\a)},{50*(1-\s*\s)+16.9*\s*sin(\a)});
+  \foreach \r in {.16,.32,.48,.64,.78,.9,1}
+   \draw[B,gridline] (0,{50*(1-\r*\r)}) ellipse ({71*\r} and {16.9*\r});
+  \draw[B,edge] plot[domain=-1:1,variable=\s,samples=60] ({71*\s},{51.43*(1-\s*\s)});
+  \draw[B,edge] (0,0) ellipse (71bp and 16.9bp);
+  \draw[R,densely dashed,edge] (0,-50)--(0,50);
+  \draw[R,edge,fill=Rose,fill opacity=.45,shift={(0,50)}]
+  (-33,-3)--(-11,8)--(33,3)--(11,-8)--cycle;
+  \node[dot] at (0,50) {};
+  \node[above] at (0,59) {$\nabla Q_n(t_n)=0$};
+  \node[B] at (-73,39) {$Q_n$};
+ \end{scope}
+\end{scope}
+\node[lab] at (97,0) {(a) An interior maximum};
+\begin{scope}[shift={(324,0)}]
+ \node at (0,120) {$f=(f_1,\ldots,f_m)$};
+ \node at (0,91) {$\displaystyle
+    {\color{B}w_n\!\int_{\gamma_{c_n}(g_{t_n})} f\,\dd s_{g_{t_n}}}
+     =\int_M f e^{t_n\cdot f}\,\dd\Ar{g}+2t_n$};
+ \draw[thinarr,G] (0,72)--(0,48) node[midway,right=4bp] {$t_n\to 0$};
+ \node[G] at (0,30) {$\displaystyle\int_M f\,\dd\Ar{g}$};
+ \node[lab] at (0,0) {(b) One parameter for all tests};
+\end{scope}
+\end{tikzpicture}%
+\endgroup

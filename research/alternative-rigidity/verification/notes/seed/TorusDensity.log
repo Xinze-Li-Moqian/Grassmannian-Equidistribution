@@ -1,0 +1,8 @@
+'Grassmannian.Surfaces.Alternative.Torus.singular_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.Torus.chart_area_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.Torus.critical_compact_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.Torus.no_bounded_density_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

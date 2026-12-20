@@ -1,0 +1,68 @@
+{
+  "baseline": "6c32e7e1ae4530b694a54c5eac5e28b3edb409f6",
+  "pages": 43,
+  "base_pages": 43,
+  "pdf_sha256": "75bda9aba022892fd0b9bb1f072999af3d62efd0556f90bba068bc03c36b220b",
+  "style_sha256": "cb621841852a4c60729b1b7bd36a2850c8945d46332efb0435de01c5ede52c3f",
+  "source_files": 60,
+  "files_changed": [
+    "figures/04-rigidity/40-finding-orbit/05-ks-transversality.tex",
+    "sections/04-rigidity/40-finding-orbit.tex"
+  ],
+  "sections": 7,
+  "units": 25,
+  "formal_environments": {
+    "theorem": 5,
+    "lemma": 16,
+    "definition": 6,
+    "remark": 2,
+    "proposition": 5,
+    "corollary": 2
+  },
+  "formal_comparison": {
+    "逐字保留": 36
+  },
+  "numbered_equations": 26,
+  "equations_unchanged": 26,
+  "proofs_unchanged_except_pagination": 28,
+  "figures": 21,
+  "diagrams": 4,
+  "previews": 2,
+  "labels": 129,
+  "new_labels": [
+    "fig:ks-transversality"
+  ],
+  "changed_numbers": 9,
+  "changed_pages": 38,
+  "references": 222,
+  "bookmarks": 39,
+  "named_destinations": 215,
+  "annotations": {
+    "内部": 230,
+    "引用": 68,
+    "外链": 54
+  },
+  "external_urls": 52,
+  "bibitems": 40,
+  "citations": 68,
+  "fonts_embedded_unicode": 31,
+  "final_warnings": [],
+  "missing_labels": [],
+  "unresolved_destinations": [],
+  "inconsistent_page_numbers": [],
+  "stable_aux_toc_out": true,
+  "rendered_verified": 43,
+  "model_sha256": "e2bdb4dacdd5c1725828938f8505ed4d0b0a2814d05449f39446550c94523f33",
+  "unique_tikz_inputs": 25,
+  "new_pushforward": 38,
+  "status": {
+    "checked": 1,
+    "unchanged-checked": 24
+  },
+  "assets": {
+    "checked": 1,
+    "unchanged-checked": 24,
+    "candidate": 2
+  },
+  "source_sha256": "cb93fec01bbb0a4ef55364e11ec460376423d51e1f4f13ac154b63a47f941955"
+}

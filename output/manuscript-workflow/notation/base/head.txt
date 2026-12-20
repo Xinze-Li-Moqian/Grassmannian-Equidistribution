@@ -1,0 +1,3 @@
+82960356bfc2f3bece24550aa5fa7a97b8588a78
+7a21003f2aca173ab7f14ef78ee9f619722c97d6
+Provide optional text mappings for large math symbols in pdfTeX

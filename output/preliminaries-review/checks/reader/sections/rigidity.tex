@@ -1,0 +1,319 @@
+\section{Rigidity in the presence of conjugate points}\label{sec:rigidity}
+
+Fix a smooth metric $g$ and suppress it in the notation for the flow. The open
+set $\Kset_g$ of Definition~\ref{def:conjugate} is invariant under
+the flow and reversal by Lemma~\ref{lem:conjugate-open}.
+
+For $g\in\BaseSet$, let $\sigma$ be as in Proposition~\ref{prop:base}.
+By Corollary~\ref{cor:base-support}, to establish the density of
+nondegenerate periodic vectors in $\Kset_g$, it suffices to show that
+\[
+ \Kset_g\subseteq\supp\sigma.
+\]
+We shall prove more generally that for any smooth metric $g$,
+every $\sigma\in\AreaLifts_g$ has a smooth, strictly positive
+density on $\Kset_g$. We shall then use the periodic orbits
+to test invariant distributions which need have neither
+positivity nor a prescribed smooth projection.
+
+\subsection{A Jacobi field and one-sided Fourier series}
+Suppose first that $M$ is oriented. Write $X$ for the geodesic
+vector field, $V=\partial_\theta$ for infinitesimal rotation and
+$H=[V,X]$. The canonical contact form is
+$\lambda_z(\zeta)=g(v,D_z\pi\zeta)$ for $z=(x,v)$.
+The flow preserves $\lambda$, and $\lambda(X)=1$,
+$\iota_X\dd\lambda=0$. The horizontal lift of the positive unit
+normal to $v$ is $H$. In particular $V,H$ span $\ker\lambda$.
+The structural equations $[X,V]=-H$ and $[X,H]=K_gV$ follow
+by differentiating a geodesic variation in its normal position
+and normal velocity.
+
+Put $z_t=\FlowSymbol_tz$. For $\xi\in T_z^*S^gM$ let
+\[
+ w_\xi(t)=\xi\big(D_{z_t}\FlowSymbol_{-t}V_{z_t}\big).
+\]
+Differentiation gives
+\begin{equation}\label{eq:jac}
+ w_\xi'(t)=-\xi\big(D_{z_t}\FlowSymbol_{-t}H_{z_t}\big),\qquad
+ w_\xi''(t)+K_g(\pi z_t)w_\xi(t)=0.
+\end{equation}
+In particular $w_{\dd q_z}(t)=Vq(z_t)$ for any smooth invariant
+function $q$ defined near this orbit.
+
+If $z\in\Kset_g$, every nonzero real solution $w$ takes both
+signs on $\R$. Otherwise it has no zero, since zeros are simple.
+Taking a nonzero solution $j$ vanishing at conjugate times $a<b$
+gives
+\[
+   0=[j/w]_a^b=(j'w-jw')\int_a^b w^{-2}\,\dd t .
+\]
+The constant Wronskian would vanish, forcing $j$ to be a multiple
+of $w$.
+
+\begin{notation}[Angular modes]\label{not:modes}
+Use $\LiouvilleProb g$ to identify scalar distributions with
+functionals on test functions, with complex bilinear pairing.
+For $k\in\mathbb Z$ and a smooth test $G$ define
+\[
+ \ModeProj kG(x,\theta)=\frac1{2\pi}\int_0^{2\pi}
+      e^{-ik\alpha}G(x,\theta+\alpha)\,\dd\alpha,\qquad
+ \langle\ModeProj k u,G\rangle=\langle u,\ModeProj{-k}G\rangle .
+\]
+The mode $u_k=\ModeProj k u$ has local form $a_k(x)e^{ik\theta}$.
+On a pure mode put $\eta_\pm u_k=\ModeProj{k\pm1}Xu_k$.
+\end{notation}
+The series of modes converges in distributions, since the modes
+of a smooth test decay rapidly with all derivatives. The two
+terms of $X=\ShiftUp+\ShiftDown$ shift the order by $+1$ and $-1$.
+Indeed in isothermal coordinates $\zeta=x+iy$ with
+$g=e^{2l}|\dd\zeta|^2$,
+\[
+ X=e^{-l}\big(\cos\theta\,\partial_x+\sin\theta\,\partial_y
+      +(l_y\cos\theta-l_x\sin\theta)\partial_\theta\big).
+\]
+Thus $\ShiftDown u_k=0$ is equivalent to
+$\bar\partial(e^{kl}a_k)=0$. In particular the lowest nonzero
+mode of an invariant series supported in positive orders
+represents a holomorphic differential.
+
+\begin{lemma}\label{lem:smooth}
+On a closed oriented surface let $u$ be a distribution on
+$S^gM$ with modes as in Notation~\ref{not:modes}. If $Xu=0$ and $u_k=0$ for $k<0$, then $u$ is smooth on
+$\Kset_g$. On every relatively compact frame chart its
+coefficients are smooth and for every integer $r\ge0$ satisfy
+$\|a_k\|_{C^r}\le C_r(1+k)^{N_r}$ for $k\ge0$ on compact subsets, including
+over points outside $\pi(\Kset_g)$.
+\end{lemma}
+
+These conclusions follow from the regularity theory of
+Bohr--Lefeuvre--Paternain
+\cite[Theorem~4.1, Corollaries~4.2--4.3 and Proposition~4.7]{BLP}.
+We give the special case needed here to explain why the same
+equation will also imply positivity.
+
+\begin{proof}
+In local coordinates $y$ consider
+$\langle u,\chi e^{-iL\ell}\rangle$, with a smooth cutoff
+$\chi$, $L\ge1$ and $\ell(y)=\xi\cdot y$ for a unit covector
+in the chart. We give two sufficient conditions at the centre
+$z$ for rapid decay after shrinking the support and the cone of
+frequencies. If $X\ell(z)\ne0$, integrate by parts with $X$.
+Invariance transfers each derivative to the amplitude divided by
+$X\ell$ and gains a factor $L^{-1}$. Evaluating the resulting test
+against a distribution of order $m$ costs at most $O(L^m)$.
+
+Suppose instead that $w_{\dd\ell_z}(t)<0$ for some $t$.
+By invariance we may compose the test with $\FlowSymbol_{-t}$.
+On the transported support,
+$V(\ell\circ\FlowSymbol_{-t})\le-c<0$. In projecting this new test
+onto order $-k$, $k\ge0$, the integration phase in a frame chart is
+\[
+       k\theta-L\ell\circ\FlowSymbol_{-t},\qquad
+       \partial_\theta(k\theta-L\ell\circ\FlowSymbol_{-t})\ge k+cL .
+\]
+After division by $k+L$ the phase has uniformly bounded derivatives.
+Integrating $N$ times in the angle gives a $C^m$ bound
+$C_{m,N}(k+L)^{m-N}$ for the projected test, including derivatives
+of its output factor $e^{-ik\theta}$. We may use a single chart
+by shrinking the original support. Summation over $k\ge0$ gives
+rapid decay.
+
+On $\Kset_g$, if $X\ell(z)=0$, the data in \eqref{eq:jac} are
+not both zero, so the sign change supplies $t$. Compactness in
+frequency directions and a partition of the cutoff give rapid
+decay in every direction, proving smoothness by Fourier inversion.
+
+At any $z$ with $V\ell(z)=X\ell(z)=0$ we have
+$w_{\dd\ell_z}(0)=0$ and $w'_{\dd\ell_z}(0)\ne0$. A small time
+of the appropriate sign suffices. In coordinates $(x,\theta)$
+the two estimates therefore cover a conic neighborhood of all
+pure base frequencies. For a compactly localized $a_k$ its
+Fourier transform in $x$ decays rapidly, uniformly when
+$|\xi_{\rm base}|\ge C(1+k)$. Here one partitions the angular
+test to use finitely many charts and absorbs the smooth reference
+density in the cutoff. In the remaining ball the finite order of
+$u$ gives a polynomial bound. Fourier inversion with any fixed
+number of base derivatives proves the claim.
+\end{proof}
+
+\subsection{Strict positivity on the conjugate region}
+
+\begin{proposition}\label{prop:positivity}
+For every smooth $g$ and every $\sigma\in\AreaLifts_g$ the
+restriction of $\sigma$ to $\Kset_g$ has a smooth strictly
+positive density with respect to $\LiouvilleProb g$.
+\end{proposition}
+\begin{proof}
+In the oriented case reversal eliminates the odd modes and
+$\pi\push\sigma=\AreaProbElement{g}$ gives $\sigma_0=1$. Define
+\[
+ F=1+2\sum_{k>0}\sigma_k,\qquad q=\Imag F.
+\]
+Then $XF=0$. Indeed the equations
+$\ShiftUp\sigma_{k-1}+\ShiftDown\sigma_{k+1}=0$ split at zero because
+the zero mode is constant and the first modes vanish. Moreover
+\begin{equation}\label{eq:poisson}
+      \Real F=\sigma,\qquad Vq=|D_\theta|\sigma ,
+\end{equation}
+where the last multiplier has symbol $|k|$. Both identities hold
+in distributions. Lemma~\ref{lem:smooth} gives smoothness on
+$\Kset_g$.
+
+The coefficient estimates give a circle distribution at \emph{every}
+$x$, depending smoothly on $x$ when paired with smooth angular
+tests. On any open box of smoothness this restriction agrees with
+the smooth function there, by testing first in the angle and then
+in the base. In particular the fiber restrictions $\sigma_x$ are
+even probabilities. Indeed nonnegative angular tests have
+nonnegative pairings by positivity and continuity in $x$, and
+the zeroth coefficient is one. We use $\dd\theta/(2\pi)$ as
+reference measure on the circle.
+
+Let $P_r$ be the Poisson kernel with multipliers $r^{|k|}$,
+$0<r<1$. Evenness of $\sigma_x$ allows us to average the kernel
+over each antipodal pair before estimating it from below.
+
+Since $\sigma_x$ has mass one,
+\[
+\begin{aligned}
+ (P_r*\sigma_x)(\theta)
+ &=\int\frac{P_r(\theta-\beta)+P_r(\theta-\beta+\pi)}2
+               \,\dd\sigma_x(\beta)\\
+ &=\int P_{r^2}\bigl(2(\theta-\beta)\bigr)\,\dd\sigma_x(\beta)\\
+ &\geq \min_\alpha P_{r^2}(\alpha)=\frac{1-r^2}{1+r^2}.
+\end{aligned}
+\]
+On an open arc of smoothness in $\Kset_g$, both $P_r*\sigma_x$
+and its radial derivative tend locally uniformly to $\sigma_x$
+and $Vq$, respectively. For the derivative use
+$r\partial_r(P_r*\sigma_x)=P_r*(|D_\theta|\sigma_x)$ and
+\eqref{eq:poisson}. For either distribution, cut off its smooth
+part near a smaller arc. Away from the diagonal every angular
+derivative of the kernel is $O(1-r)$.
+
+If the density vanished at a point of $\Kset_g$, it would vanish
+all along its orbit by invariance. At each such point $(x,\theta)$,
+\[
+ -Vq(x,\theta)=\lim_{r\uparrow1}\frac{(P_r*\sigma_x)(\theta)}{1-r}
+ \geq\lim_{r\uparrow1}\frac{1+r}{1+r^2}=1.
+\]
+This contradicts the sign change in \eqref{eq:jac} applied to
+$\dd q$ (Figure~\ref{fig:poisson}).
+
+On a nonorientable surface take the connected orientation double
+cover with the lifted metric. Average a test over the two lifts
+of each vector to lift a probability. Both the flow and reversal
+permute the sheets over the image point, and the total area doubles.
+The lifted measure satisfies the same hypotheses. The conjugate
+region lifts exactly, so smoothness and positivity descend.
+\end{proof}
+
+\begin{figure}[!htb]
+\centering
+\input{figures/poisson}
+\caption{The two signs in the positivity argument. On the left,
+$1-r^2$ illustrates the Poisson mean at a zero of
+$1-\cos(2\theta)$. The universal lower bound has slope $-1$
+at $r=1$. On the right, for $K=1$, the solution $j=\sin t$
+vanishes at $0,\pi$ while $w=-\cos t$ changes sign.}
+\label{fig:poisson}
+\end{figure}
+
+\subsection{What an isolated periodic orbit detects}
+\begin{notation}\label{not:isolated}
+Let $\Isolated g$ consist of the periodic vectors in $\Kset_g$ isolated
+at some marked period in the sense of Definition~\ref{def:isolation}.
+The period may depend on the vector. Put
+\[
+                \IsoClosure g=\Kset_g\cap\overline{\Isolated g}.
+\]
+
+\end{notation}
+On a nonorientable surface the two first modes are taken on the
+orientation cover. Reversing the local orientation interchanges
+their orders.
+
+\begin{theorem}[A fixed-metric criterion]\label{thm:criterion}
+For a smooth metric $g$ on $M$ suppose that the set
+$\IsoClosure g$ of Notation~\ref{not:isolated} contains a nonempty open subset.
+Then every flow-invariant distribution
+is determined by its modes of orders $0,1,-1$. In particular every
+even invariant distribution is determined by its projection.
+\end{theorem}
+
+\begin{proof}
+Let $h$ be a smooth real invariant on $\Kset_g$.
+At a nondegenerate return $\ReturnMap$ on a transverse disk the restriction
+$a$ satisfies
+\[
+                   a\circ\ReturnMap=a,\qquad
+                   \dd a_z(D_z\ReturnMap-I)=0.
+\]
+This forces $\dd h_z=0$ since $Xh=0$. To see why isolation at one period
+already suffices, solve
+\[
+                   \lambda(Y)=0,\qquad \iota_Y\dd\lambda=\dd h .
+\]
+The equations have a unique solution because $Xh=0$ and
+$\dd\lambda$ is nondegenerate on $\ker\lambda$. Uniqueness
+makes $Y$ invariant under the flow. If $Y_z\ne0$ at a point
+fixed by $\FlowSymbol_T$, the short integral curve of $Y$ through
+$z$ is fixed pointwise by $\FlowSymbol_T$ and transverse to $X$.
+Thus $\dd h=0$ on $\Isolated g$ and by continuity on $\IsoClosure g$.
+
+Take a real invariant distribution $\delta$ whose three indicated
+modes vanish. The complex case follows by taking real and imaginary
+parts. Work on the orientation cover when necessary, pulling back
+scalar distributions by the local isometry. The vanishing of the
+pair of first modes is independent of the choice of orientation.
+As in \eqref{eq:poisson}, $u=\sum_{k>0}\delta_k$ is invariant and
+$\delta=u+\bar u$. It is smooth on the lifted conjugate region.
+
+On an oriented surface the preceding argument gives $\dd u=0$
+on $\IsoClosure g$. On a nonorientable surface let $u_1,u_2$ denote the two
+local values upstairs. Their sum and product are smooth invariant
+functions downstairs. Both have zero differential on $\IsoClosure g$.
+On a connected open box in $\IsoClosure g$ they are therefore constant.
+The unordered pair of roots is fixed, hence each branch is
+constant. This reasoning uses the marked period downstairs
+without an assumption about the return after twice that period.
+
+In either case $u$ is constant, say $c$, on some nonempty open
+set. The open set on which $u-c$ vanishes locally is invariant
+under the flow and under rotation. Indeed, for a test supported
+there its pairing with $u-c$ after rotation is a smooth one-sided
+Fourier series vanishing on an arc. Finitely many translates of
+this series have identically zero product. A lowest nonzero
+term would give a nonzero lowest term of the product. Thus the
+pairing vanishes at every angle. Rotations and geodesic segments
+connect any two points of the oriented unit bundle. The zero
+mode now gives $c=0$. Consequently $\delta=0$, also after descent.
+\end{proof}
+
+On $S^2$ and $\mathbb{RP}^2$ no dynamical hypothesis is needed.
+On the Riemann sphere there are no nonzero holomorphic differentials
+of positive order, so the lowest-mode argument alone suffices
+\cite{BLP}. For the projective plane apply it on the orientation
+cover.
+
+\begin{corollary}\label{cor:conj}
+If $g\in\BaseSet\cap\Conj$, then the nondegenerate periodic
+vectors are dense in $\Kset_g$, the conclusion of
+Theorem~\ref{thm:criterion} holds, and $\LiouvilleProb g$
+belongs to the closed convex hull of the probabilities
+$\symorb\gamma$ of nondegenerate closed geodesics.
+\end{corollary}
+\begin{proof}
+By Corollary~\ref{cor:base-support}, the probability from
+Proposition~\ref{prop:base} lies in $\AreaLifts_g$ and is supported
+on the closure of the nondegenerate periodic vectors.
+By Proposition~\ref{prop:positivity} its support contains $\Kset_g$.
+This open set is nonempty. By Lemma~\ref{lem:persistence}(i)
+the indicated vectors in $\Kset_g$ belong to $\Isolated g$, so Theorem~\ref{thm:criterion} applies
+and the probability equals $\LiouvilleProb g$.
+\end{proof}
+
+For such a metric, every weak limit of even invariant probabilities
+projecting in the limit to $\AreaProbElement{g}$ is $\LiouvilleProb g$.
+Compactness then gives convergence of the whole sequence.
+This proves Theorem~\ref{thm:rigidity} on $\BaseSet\cap\Conj$.

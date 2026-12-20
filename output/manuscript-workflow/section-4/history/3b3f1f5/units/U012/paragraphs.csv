@@ -1,0 +1,406 @@
+﻿unit,part,source,old_paragraph,new_paragraph,old_lines,new_lines,action,reason,old,new
+U012,1,sections/04-rigidity/20-hyperbolic-orbits.tex,1,1,1–2,1–2,保留,既有小节题目与锚点均保留。,"\subsection{Hyperbolic periodic orbits and homoclinic intersections}
+\label{sec:hyperbolic}","\subsection{Hyperbolic periodic orbits and homoclinic intersections}
+\label{sec:hyperbolic}"
+U012,2,sections/04-rigidity/20-hyperbolic-orbits.tex,2,2,4–5,4–12,展开,xy 在两个坐标轴上都为零，却在任何原点邻域内非常值。把局部模型所缺的回返作为引入同宿点的原因。,"In a flow box, an invariant function is determined by its restriction
+to a transverse disk. Each return to the disk preserves this restriction.","For an analytic metric on an oriented surface,
+Lemma~\ref{lem:analytic} allows us to restrict $u$ to a transverse
+disk in $\mathcal K_g$. Each return preserves this restriction.
+Even contraction in one direction and expansion in the other
+allow nonconstant analytic invariants. For instance, the map
+$(x,y)\mapsto(x/2,2y)$ preserves $xy$, which vanishes on both
+axes. We shall exploit a further constraint on the invariant
+function when an orbit approaches the same periodic orbit in
+both time directions."
+U012,3,sections/04-rigidity/20-hyperbolic-orbits.tex,3,3,7–29,14–36,重写,单独规定此后适用于光滑度量的局部讨论，Σ 是截面，U 是 Φ 的定义域。保留可逆性与解析性的条件。,"\begingroup
+\setlength{\abovedisplayskip}{3pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{3pt plus 2pt minus 1pt}
+\setlength{\belowdisplayshortskip}{3pt plus 2pt minus 1pt}
+\subsubsection{Poincar\'e return maps and multipliers}\label{sec:return-maps}
+To study the flow near a periodic orbit $\Gamma$ of least period
+$T$, fix $p\in\Gamma$ and take a small disk $\Sigma$ through $p$
+transverse to the flow, so that
+\[
+ T_p(S^gM)=T_p\Sigma\oplus\R X(p).
+\]
+For $z$ near $p$ in $\Sigma$, the next intersection with $\Sigma$
+occurs at a time $\tau(z)$ near $T$.
+Indeed, transversality determines this time by the implicit
+function theorem, and shrinking the disk excludes earlier returns.
+The \emph{Poincar\'e return map}
+\[
+ \Phi\colon U\subseteq\Sigma\longrightarrow\Sigma,\qquad
+ z\longmapsto\geoflow{g}{\tau(z)}z
+\]
+is a local diffeomorphism fixing $p$, with inverse given by the
+backward return. Both $\tau$ and $\Phi$ are real analytic when
+the flow and the section are real analytic.","\begingroup
+\setlength{\abovedisplayskip}{3pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{3pt plus 2pt minus 1pt}
+\setlength{\belowdisplayshortskip}{3pt plus 2pt minus 1pt}
+\subsubsection{Poincar\'e return maps and multipliers}\label{sec:return-maps}
+Let $g$ be a smooth metric and $\Gamma\subset S^gM$ a periodic
+orbit of least period $T$. Fix $p\in\Gamma$ and take a small disk
+$\Sigma$ through $p$ transverse to the flow, so that
+\[
+ T_p(S^gM)=T_p\Sigma\oplus\R X(p).
+\]
+For $z$ near $p$ in $\Sigma$, the next intersection with $\Sigma$
+occurs at a time $\tau(z)$ near $T$.
+Indeed, transversality determines this time by the implicit
+function theorem, and shrinking the disk excludes earlier returns.
+The \emph{Poincar\'e return map}
+\[
+ \Phi\colon U\subseteq\Sigma\longrightarrow\Sigma,\qquad
+ z\longmapsto\geoflow{g}{\tau(z)}z
+\]
+is a local diffeomorphism fixing $p$, with inverse given by the
+backward return. Both $\tau$ and $\Phi$ are real analytic when
+the flow and the section are real analytic."
+U012,4,sections/04-rigidity/20-hyperbolic-orbits.tex,4,4-5,31–47,38–59,展开,列明两次面积用途，再由度量对偶与投影微分的对偶取得 α。横截平面补足核，限制才是面积形式。,"To see why the return preserves area, fix $z=(x,v)\in S^gM$
+and let $v^\flat:=g_x(v,\cdot)\in T_x^*M$ be the metric dual of $v$.
+The canonical contact form $\alpha$ on $S^gM$ is defined by
+$\alpha_z=(\dd\pi_z)^*v^\flat$.
+\[
+ \input{figures/04-rigidity/20-hyperbolic-orbits/20-contact}
+\]
+In terms of the natural pairing,
+\[
+ \alpha_z(\zeta)=\langle v^\flat,\dd\pi_z\zeta\rangle
+                =g_x(v,\dd\pi_z\zeta),\qquad \zeta\in T_z(S^gM).
+\]
+The geodesic vector field $X$ is the Reeb field of $\alpha$.
+Thus $\alpha(X)=1$ and $\Ker(\dd\alpha)=\R X$.
+At each $z\in\Sigma$, the plane $T_z\Sigma$ complements this kernel,
+so $\omega_\Sigma:=(\dd\alpha)|_\Sigma$ is a nondegenerate two-form
+and hence an area form.","We shall use area preservation twice. At $p$ it restricts the
+spectrum of the linearized return. On a disk about an elliptic
+fixed point it will give an integral constraint on the displacement
+after many returns (Section~\ref{sec:elliptic-cycles}).
+The relevant area form comes from the contact structure of $S^gM$.
+
+For $z=(x,v)\in S^gM$ let $v^\flat:=g_x(v,\cdot)\in T_x^*M$ be the metric dual of $v$.
+The canonical contact form $\alpha$ on $S^gM$ is defined by
+$\alpha_z=(\dd\pi_z)^*v^\flat$.
+\[
+ \input{figures/04-rigidity/20-hyperbolic-orbits/20-contact}
+\]
+In terms of the natural pairing,
+\[
+ \alpha_z(\zeta)=\langle v^\flat,\dd\pi_z\zeta\rangle
+                =g_x(v,\dd\pi_z\zeta),\qquad \zeta\in T_z(S^gM).
+\]
+The geodesic vector field $X$ is the Reeb field of $\alpha$.
+Thus $\alpha(X)=1$ and $\Ker(\dd\alpha)=\R X$.
+At each $z\in\Sigma$, the plane $T_z\Sigma$ complements this kernel,
+so $\omega_\Sigma:=(\dd\alpha)|_\Sigma$ is a nondegenerate two-form
+and hence an area form."
+U012,5,sections/04-rigidity/20-hyperbolic-orbits.tex,5,6-7,49–79,61–94,拆分,区分固定时间的 D 和变时返回的 dτ。由定点的保面积得行列式 1，在图例首次出现前说明两个特征方向。,"For $z\in U$ and $\zeta\in T_z\Sigma$, put $t=\tau(z)$.
+The chain rule in $S^gM$ gives
+\[
+ D_z\Phi(\zeta)=D_z\geoflow{g}{t}(\zeta)
+                +\dd\tau_z(\zeta)\,X(\Phi(z)).
+\]
+For fixed $t$, the Reeb flow satisfies $(\geoflow{g}{t})^*\alpha=\alpha$.
+Applying $\alpha_{\Phi(z)}$ and using $\alpha(X)=1$, we obtain
+\[
+ \alpha_{\Phi(z)}(D_z\Phi(\zeta))=\alpha_z(\zeta)+\dd\tau_z(\zeta),
+ \qquad\text{or equivalently}\qquad
+ \Phi^*(\alpha|_\Sigma)=\alpha|_U+\dd\tau.
+\]
+Since pullback commutes with exterior differentiation and $\dd^2=0$,
+\[
+ \Phi^*\omega_\Sigma=\dd(\alpha|_U+\dd\tau)=\omega_\Sigma|_U
+\]
+(see also \cite[pp.~766--767]{Contreras}).
+At the fixed point $p$, the derivative preserves $(\omega_\Sigma)_p$. Thus
+\[
+ A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma,\qquad
+ \Det D_p\Phi=1.
+\]
+The \emph{multipliers} of $\Gamma$ are the eigenvalues of $A$.
+For the $q$th iterate they are the eigenvalues of $A^q$.
+We call the orbit (or its return) \emph{nondegenerate} if neither
+multiplier is $1$,
+\emph{hyperbolic} if both lie off the unit circle, and
+\emph{elliptic} if they are nonreal and lie on it. An elliptic
+return is \emph{irrational} if neither multiplier is a root of unity.
+Figure~\ref{fig:linear-return-models} compares the hyperbolic and elliptic cases.","For $z\in U$ and $\zeta\in T_z\Sigma$, put $t=\tau(z)$.
+The return time varies with $z$, so the chain rule in $S^gM$ gives
+\[
+ D_z\Phi(\zeta)=D_z\geoflow{g}{t}(\zeta)
+                +\dd\tau_z(\zeta)\,X(\Phi(z)).
+\]
+For fixed $t$, the Reeb flow satisfies $(\geoflow{g}{t})^*\alpha=\alpha$.
+Applying $\alpha_{\Phi(z)}$ and using $\alpha(X)=1$, we obtain
+\[
+ \alpha_{\Phi(z)}(D_z\Phi(\zeta))=\alpha_z(\zeta)+\dd\tau_z(\zeta),
+ \qquad\text{or equivalently}\qquad
+ \Phi^*(\alpha|_\Sigma)=\alpha|_U+\dd\tau.
+\]
+Since pullback commutes with exterior differentiation and $\dd^2=0$,
+\[
+ \Phi^*\omega_\Sigma=\dd(\alpha|_U+\dd\tau)=\omega_\Sigma|_U
+\]
+(see also \cite[pp.~766--767]{Contreras}).
+At the fixed point $p$, the derivative preserves $(\omega_\Sigma)_p$. Thus
+\[
+ A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma,\qquad
+ \Det D_p\Phi=1.
+\]
+
+The \emph{multipliers} of $\Gamma$ are the eigenvalues of $A$.
+For the $q$th iterate they are the eigenvalues of $A^q$.
+We call the orbit (or its return) \emph{nondegenerate} if neither
+multiplier is $1$,
+\emph{hyperbolic} if both lie off the unit circle, and
+\emph{elliptic} if they are nonreal and lie on it. An elliptic
+return is \emph{irrational} if neither multiplier is a root of unity.
+In the hyperbolic case write $E^s$ and $E^u$ for the contracting
+and expanding eigenlines, respectively. Figure~\ref{fig:linear-return-models}
+compares the two linear models."
+U012,6,sections/04-rigidity/20-hyperbolic-orbits.tex,6,8,81–92,96–108,图注,标明 v 属于截面切空间。环面只表示纯旋转模型，椭圆性本身不蕴涵这样的叶分解。,"\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/20-hyperbolic-orbits/30-linear-return-models}
+\caption{One circuit around $\Gamma$ and the action of $A=D_p\Phi$
+on $T_p\Sigma$. Open and filled dots mark $v$ and $Av$, respectively.
+In (a) $A$ contracts along $E^s$ by $\lambda_s=1/2$ and expands along
+$E^u$ by $\lambda_u=2$. In (b) the multipliers are $e^{\pm i\beta}$
+with $\beta=\pi/\sqrt{2}$. The invariant torus shown in (b) belongs
+to the rigid rotation model.}
+\label{fig:linear-return-models}
+\end{figure}
+\endgroup","\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/20-hyperbolic-orbits/30-linear-return-models}
+\caption{One circuit around $\Gamma$ and the action of $A=D_p\Phi$
+on $T_p\Sigma$. Open and filled dots mark $v\in T_p\Sigma$ and $Av$.
+In (a) $A$ contracts along $E^s$ by $\lambda_s=1/2$ and expands along
+$E^u$ by $\lambda_u=2$. In (b) the multipliers are $e^{\pm i\beta}$
+with $\beta=\pi/\sqrt{2}$. The invariant torus shown in (b) belongs
+to the rigid rotation model. Ellipticity alone does not imply
+a foliation by invariant tori.}
+\label{fig:linear-return-models}
+\end{figure}
+\endgroup"
+U012,7,sections/04-rigidity/20-hyperbolic-orbits.tex,7,9,94–106,110–125,展开,谱分解保持含负乘子的情形。先说明连续不变量沿渐近轨道取同值，再定义流的弱流形。,"\subsubsection{Stable and unstable manifolds}\label{sec:weak-manifolds}
+Suppose $\Gamma$ is hyperbolic. Since $\Det A=1$, the multipliers
+are reciprocal and must be real, as a nonreal conjugate pair
+would lie on the unit circle. Label them so that
+$|\lambda_s|<1<|\lambda_u|$. The splitting into contracting
+and expanding directions is
+\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]
+On $\Sigma$ we study convergence to $p$ under iteration of $\Phi$
+(Figure~\ref{fig:return}(a)).
+For the flow we measure convergence to the orbit as a whole.","\subsubsection{Stable and unstable manifolds}\label{sec:weak-manifolds}
+Suppose $\Gamma$ is hyperbolic. Since $\Det A=1$, the multipliers
+are reciprocal and must be real, as a nonreal conjugate pair
+would lie on the unit circle. Label them so that
+$|\lambda_s|<1<|\lambda_u|$. The splitting into contracting
+and expanding directions is
+\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]
+Convergence to $p$ under iteration on $\Sigma$ corresponds to
+approach to $\Gamma$ under the flow (Figure~\ref{fig:return}(a)).
+An invariant continuous function takes its value on $\Gamma$
+along every orbit approaching $\Gamma$ in either time direction.
+We shall need the two surfaces swept out by these orbits and,
+in particular, their intersections away from $\Gamma$."
+U012,8,sections/04-rigidity/20-hyperbolic-orbits.tex,8,10,108–123,127–142,保留,保持正向稳定、负向不稳定、排除 Γ、在三维切空间张成的各项定义。,"\begin{definition}\label{def:weak-manifolds}
+The \emph{weak stable and unstable manifolds} of $\Gamma$ are
+\[
+ \begin{aligned}
+ W^s(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to+\infty\},\\
+ W^u(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to-\infty\}.
+ \end{aligned}
+\]
+A point $q\in(W^s(\Gamma)\cap W^u(\Gamma))\setminus\Gamma$ is
+\emph{homoclinic} to $\Gamma$. The intersection is \emph{transverse} if
+\[
+ T_qW^s(\Gamma)+T_qW^u(\Gamma)=T_q(S^gM).
+\]
+\end{definition}","\begin{definition}\label{def:weak-manifolds}
+The \emph{weak stable and unstable manifolds} of $\Gamma$ are
+\[
+ \begin{aligned}
+ W^s(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to+\infty\},\\
+ W^u(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to-\infty\}.
+ \end{aligned}
+\]
+A point $q\in(W^s(\Gamma)\cap W^u(\Gamma))\setminus\Gamma$ is
+\emph{homoclinic} to $\Gamma$. The intersection is \emph{transverse} if
+\[
+ T_qW^s(\Gamma)+T_qW^u(\Gamma)=T_q(S^gM).
+\]
+\end{definition}"
+U012,9,sections/04-rigidity/20-hyperbolic-orbits.tex,9,11,125–130,144–151,展开,区分全局截痕与经过 p 的局部分支。返回的不稳定弧不必在 p 的局部不稳定支上。,"Both tangent planes contain $X(q)$, so transversality amounts
+to distinct tangent lines on a transverse disk through $q$.
+Write $W^s(p)$ and $W^u(p)$ for the traces of the weak manifolds
+on $\Sigma$. In Figure~\ref{fig:return}(c), $q$ lies on the
+forward tail of a homoclinic orbit. The unstable arc through $q$
+has returned to the section from outside the neighborhood of $p$.","Both tangent planes contain $X(q)$, so transversality amounts
+to distinct tangent lines on a transverse disk through $q$.
+Write $W^s(p)$ and $W^u(p)$ for the traces of the weak manifolds
+on $\Sigma$. Their local branches through $p$, denoted by
+$W^s_{\mathrm{loc}}(p)$ and $W^u_{\mathrm{loc}}(p)$, are tangent
+to $E^s$ and $E^u$ as shown below. In Figure~\ref{fig:return}(c), $q$ lies on the
+forward tail of a homoclinic orbit. The unstable arc through $q$
+has returned to the section from outside the neighborhood of $p$."
+U012,10,sections/04-rigidity/20-hyperbolic-orbits.tex,10,12,132–142,153–163,保留,切线和曲线分别显示，图 10(c) 限 λₛ>0。,"\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/20-hyperbolic-orbits/10-return}
+\caption{Dynamics near a hyperbolic periodic orbit.
+(a) The first return to $\Sigma$.
+(b) The local stable and unstable curves are tangent to $E^s$
+and $E^u$ at $p$.
+(c) A transverse homoclinic point $q$ and its forward returns
+approaching $p$ (here $\lambda_s>0$).}
+\label{fig:return}
+\end{figure}","\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/20-hyperbolic-orbits/10-return}
+\caption{Dynamics near a hyperbolic periodic orbit.
+(a) The first return to $\Sigma$.
+(b) The local stable and unstable curves are tangent to $E^s$
+and $E^u$ at $p$.
+(c) A transverse homoclinic point $q$ and its forward returns
+approaching $p$ (here $\lambda_s>0$).}
+\label{fig:return}
+\end{figure}"
+U012,11,sections/04-rigidity/20-hyperbolic-orbits.tex,11,13,144–147,165–170,重写,解析性用于直化，C¹ 连续依赖用于延续，避免两处假设互换。,"\subsubsection{Analyticity and persistence of the local curves}\label{sec:local-curves}
+We need analyticity to straighten the stable curve in
+Proposition~\ref{prop:analytic} and continuous dependence to
+preserve a transverse crossing in Section~\ref{sec:density}.","\subsubsection{Analyticity and persistence of the local curves}\label{sec:local-curves}
+The local curves enter the proof in two different regularity
+classes. For an analytic return we will straighten them in
+analytic coordinates in Proposition~\ref{prop:analytic}. To follow
+a transverse crossing as the metric varies in Section~\ref{sec:density},
+we need their continuous dependence in $C^1$."
+U012,12,sections/04-rigidity/20-hyperbolic-orbits.tex,12-15,14-17,149–192,172–215,保留,在 c₀ 解稳定分量初值问题，核对不稳定分量尾和负号及幂次。固定原分裂，移动定点重新居中。,"\begin{lemma}\label{lem:local-curves}
+For a sufficiently small neighborhood of a hyperbolic fixed point
+$p$ of $\Phi$, the points whose forward iterates remain in this
+neighborhood and converge to $p$ form a local stable curve
+$W^s_{\mathrm{loc}}(p)$ tangent to $E^s$. Backward iterates give
+$W^u_{\mathrm{loc}}(p)$ tangent to $E^u$. Both curves are real
+analytic for analytic $\Phi$ and vary continuously in $C^1$
+under $C^1$ perturbations of $\Phi$.
+\end{lemma}
+
+\begin{proof}
+\begin{samepage}
+Following \cite[Sections~1--2]{AbbondandoloMajer}, we solve for
+the whole forward orbit given the stable component of its initial
+point. The fixed point persists by the implicit function theorem
+since $A-I$ is invertible. Center each map at its fixed point
+and write $x_j=x_j^s+x_j^u$ using the original splitting.
+To impose convergence to zero, work
+in the space $c_0$ of null sequences in $\R^2$ with the supremum
+norm. For a nearby return $\Psi$ consider the map into $E^s\times c_0$
+\[
+ x\longmapsto\bigl(x_0^s,(x_{j+1}-\Psi(x_j))_{j\ge0}\bigr).
+\]
+It is $C^1$ jointly in $x$ near zero and in the $C^1$ map $\Psi$
+fixing zero, by uniform continuity of $D\Psi$ on a closed disk.
+\par\end{samepage}
+
+At $(x,\Psi)=(0,\Phi)$ the derivative in $x$ is invertible.
+Indeed, for $x_{j+1}-Ax_j=y_j$ the conditions $x_0^s=a$ and
+$x_j^u\to0$ determine the unique solution
+\[
+ x_j^s=A_s^j a+\sum_{i=0}^{j-1}A_s^{j-1-i}y_i^s,\qquad
+ x_j^u=-\sum_{i=j}^\infty A_u^{j-1-i}y_i^u.
+\]
+Here $A_s=A|_{E^s}$ and $A_u=A|_{E^u}$. The powers of $A_s$ and
+$A_u^{-1}$ decay geometrically, so both sums tend to zero for
+$y\in c_0$ and define bounded operators on $c_0$.
+
+Setting the nonlinear map equal to $(a,0)$ selects precisely the
+small forward orbits tending to zero with $x_0^s=a$. By the implicit
+function theorem their initial points form a graph over $E^s$
+varying continuously in $C^1$ with $\Psi$. For $\Psi=\Phi$ the
+linearized solution with $y=0$ has $x_0^u=0$, giving tangency to
+$E^s$ (Figure~\ref{fig:return}(b)).","\begin{lemma}\label{lem:local-curves}
+For a sufficiently small neighborhood of a hyperbolic fixed point
+$p$ of $\Phi$, the points whose forward iterates remain in this
+neighborhood and converge to $p$ form a local stable curve
+$W^s_{\mathrm{loc}}(p)$ tangent to $E^s$. Backward iterates give
+$W^u_{\mathrm{loc}}(p)$ tangent to $E^u$. Both curves are real
+analytic for analytic $\Phi$ and vary continuously in $C^1$
+under $C^1$ perturbations of $\Phi$.
+\end{lemma}
+
+\begin{proof}
+\begin{samepage}
+Following \cite[Sections~1--2]{AbbondandoloMajer}, we solve for
+the whole forward orbit given the stable component of its initial
+point. The fixed point persists by the implicit function theorem
+since $A-I$ is invertible. Center each map at its fixed point
+and write $x_j=x_j^s+x_j^u$ using the original splitting.
+To impose convergence to zero, work
+in the space $c_0$ of null sequences in $\R^2$ with the supremum
+norm. For a nearby return $\Psi$ consider the map into $E^s\times c_0$
+\[
+ x\longmapsto\bigl(x_0^s,(x_{j+1}-\Psi(x_j))_{j\ge0}\bigr).
+\]
+It is $C^1$ jointly in $x$ near zero and in the $C^1$ map $\Psi$
+fixing zero, by uniform continuity of $D\Psi$ on a closed disk.
+\par\end{samepage}
+
+At $(x,\Psi)=(0,\Phi)$ the derivative in $x$ is invertible.
+Indeed, for $x_{j+1}-Ax_j=y_j$ the conditions $x_0^s=a$ and
+$x_j^u\to0$ determine the unique solution
+\[
+ x_j^s=A_s^j a+\sum_{i=0}^{j-1}A_s^{j-1-i}y_i^s,\qquad
+ x_j^u=-\sum_{i=j}^\infty A_u^{j-1-i}y_i^u.
+\]
+Here $A_s=A|_{E^s}$ and $A_u=A|_{E^u}$. The powers of $A_s$ and
+$A_u^{-1}$ decay geometrically, so both sums tend to zero for
+$y\in c_0$ and define bounded operators on $c_0$.
+
+Setting the nonlinear map equal to $(a,0)$ selects precisely the
+small forward orbits tending to zero with $x_0^s=a$. By the implicit
+function theorem their initial points form a graph over $E^s$
+varying continuously in $C^1$ with $\Psi$. For $\Psi=\Phi$ the
+linearized solution with $y=0$ has $x_0^u=0$, giving tangency to
+$E^s$ (Figure~\ref{fig:return}(b))."
+U012,13,sections/04-rigidity/20-hyperbolic-orbits.tex,16,18,194–199,217–223,展开,逐项幂级数仍在 c₀ 上收敛。缩小圆盘后逆映射以 C¹ 连续变化，可用于不稳定支。,"For analytic $\Phi$, its power series at zero converges absolutely
+on a smaller ball. Applied componentwise, the series converges
+with the same bounds in the supremum norm on $c_0$. The analytic
+implicit function theorem thus gives an analytic graph. For the
+unstable curve apply the argument to the inverse return.
+\end{proof}","For analytic $\Phi$, its power series at zero converges absolutely
+on a smaller ball. Applied componentwise, the series converges
+with the same bounds in the supremum norm on $c_0$. The analytic
+implicit function theorem thus gives an analytic graph. The inverse return has contracting space $E^u$ and depends
+continuously in $C^1$ on the original return on a smaller disk.
+Applying the same argument to it gives the unstable curve.
+\end{proof}"
+U012,14,sections/04-rigidity/20-hyperbolic-orbits.tex,17,19,201–210,225–235,重写,将局部曲线到弱流形的饱和结论接回定义，回返时间趋向 T 给出两次返回之间的控制。,"Flowing the local curves gives the weak manifolds.
+Indeed, an orbit approaching $\Gamma$ in forward time eventually
+meets $\Sigma$ on each circuit. If the disk is small enough that
+$\overline\Sigma\cap\Gamma=\{p\}$, the only possible limit point
+of these returns is $p$. Hence they eventually lie on
+$W^s_{\mathrm{loc}}(p)$.
+Conversely, if the returns converge to $p$, their return times
+tend to $T$. Continuity of the flow on bounded time intervals
+then gives convergence to $\Gamma$ between returns.
+The backward flow gives the unstable case.","The flow saturations of the local curves give the two weak
+manifolds in Definition~\ref{def:weak-manifolds}.
+Indeed, an orbit approaching $\Gamma$ in forward time eventually
+meets $\Sigma$ on each circuit. If the disk is small enough that
+$\overline\Sigma\cap\Gamma=\{p\}$, the only possible limit point
+of these returns is $p$. Hence they eventually lie on
+$W^s_{\mathrm{loc}}(p)$.
+Conversely, if the returns converge to $p$, their return times
+tend to $T$. Continuity of the flow on bounded time intervals
+then gives convergence to $\Gamma$ between returns.
+The backward flow gives the unstable case."

@@ -1,0 +1,60 @@
+Grassmannian.NoWidth.seed_of_failure.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M]
+  [ConnectedSpace M] (g : SmoothMetric B M) (hg : ¬g.noConjugatePoints)
+  (ha : Surfaces.Alternative.PeriodicApproximation g) (hf : g.admissible ≠ {g.liouville}) : Nonempty (Seed g)
+structure Grassmannian.NoWidth.Seed.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
+  [CompactSpace M] [T2Space M] (g : SmoothMetric B M) : Type (max u_1 u_2)
+number of parameters: 11
+fields:
+  Grassmannian.NoWidth.Seed.p : g.Sphere
+  Grassmannian.NoWidth.Seed.e : FlowCoordinates g.flow self.p Plane
+  Grassmannian.NoWidth.Seed.Fp : TangentBundle 𝓘(ℝ, B) M → Plane
+  Grassmannian.NoWidth.Seed.Fc : TangentBundle 𝓘(ℝ, B) M → ℝ
+  Grassmannian.NoWidth.Seed.sl : ∀ᶠ (y : Plane) in 𝓝 0,
+      ContMDiffAt 𝓘(ℝ, Plane) 𝓘(ℝ, B).tangent ∞ (fun w => ↑(self.e.slice w)) y
+  Grassmannian.NoWidth.Seed.pj : ∀ᶠ (z : TangentBundle 𝓘(ℝ, B) M) in 𝓝 ↑self.p,
+      ContMDiffAt 𝓘(ℝ, B).tangent 𝓘(ℝ, Plane) ∞ self.Fp z
+  Grassmannian.NoWidth.Seed.pe : self.e.project =ᶠ[𝓝 self.p] fun w => self.Fp ↑w
+  Grassmannian.NoWidth.Seed.cl : ∀ᶠ (z : TangentBundle 𝓘(ℝ, B) M) in 𝓝 ↑self.p,
+      ContMDiffAt 𝓘(ℝ, B).tangent 𝓘(ℝ, ℝ) ∞ self.Fc z
+  Grassmannian.NoWidth.Seed.ce : self.e.clock =ᶠ[𝓝 self.p] fun w => self.Fc ↑w
+  Grassmannian.NoWidth.Seed.recurs : ∃ t,
+      Tendsto t atTop atTop ∧ Tendsto (fun n => g.flow.toFun (t n) self.p) atTop (𝓝 self.p)
+  Grassmannian.NoWidth.Seed.conjugate : g.conjugateDirection self.p
+  Grassmannian.NoWidth.Seed.free : ∀ᶠ (x : Plane) in 𝓝 0,
+      ∀ (t : ℝ), g.flow.toFun t (self.e.slice x) = self.e.slice x → t = 0
+  Grassmannian.NoWidth.Seed.h : Plane → ℝ
+  Grassmannian.NoWidth.Seed.zero : self.h 0 = 0
+  Grassmannian.NoWidth.Seed.smooth : ∀ᶠ (x : Plane) in 𝓝 0, ContDiffAt ℝ ∞ self.h x
+  Grassmannian.NoWidth.Seed.reg : fderiv ℝ self.h 0 ≠ 0
+  Grassmannian.NoWidth.Seed.invariant : ∀ᶠ (xy : Plane × Plane) in 𝓝 (0, 0),
+      ∀ (t : ℝ), g.flow.toFun t (self.e.slice xy.1) = self.e.slice xy.2 → self.h xy.1 = self.h xy.2
+constructor:
+  Grassmannian.NoWidth.Seed.mk.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
+    [CompactSpace M] [T2Space M] {g : SmoothMetric B M} (p : g.Sphere) (e : FlowCoordinates g.flow p Plane)
+    (Fp : TangentBundle 𝓘(ℝ, B) M → Plane) (Fc : TangentBundle 𝓘(ℝ, B) M → ℝ)
+    (sl : ∀ᶠ (y : Plane) in 𝓝 0, ContMDiffAt 𝓘(ℝ, Plane) 𝓘(ℝ, B).tangent ∞ (fun w => ↑(e.slice w)) y)
+    (pj : ∀ᶠ (z : TangentBundle 𝓘(ℝ, B) M) in 𝓝 ↑p, ContMDiffAt 𝓘(ℝ, B).tangent 𝓘(ℝ, Plane) ∞ Fp z)
+    (pe : e.project =ᶠ[𝓝 p] fun w => Fp ↑w)
+    (cl : ∀ᶠ (z : TangentBundle 𝓘(ℝ, B) M) in 𝓝 ↑p, ContMDiffAt 𝓘(ℝ, B).tangent 𝓘(ℝ, ℝ) ∞ Fc z)
+    (ce : e.clock =ᶠ[𝓝 p] fun w => Fc ↑w)
+    (recurs : ∃ t, Tendsto t atTop atTop ∧ Tendsto (fun n => g.flow.toFun (t n) p) atTop (𝓝 p))
+    (conjugate : g.conjugateDirection p)
+    (free : ∀ᶠ (x : Plane) in 𝓝 0, ∀ (t : ℝ), g.flow.toFun t (e.slice x) = e.slice x → t = 0) (h : Plane → ℝ)
+    (zero : h 0 = 0) (smooth : ∀ᶠ (x : Plane) in 𝓝 0, ContDiffAt ℝ ∞ h x) (reg : fderiv ℝ h 0 ≠ 0)
+    (invariant :
+      ∀ᶠ (xy : Plane × Plane) in 𝓝 (0, 0), ∀ (t : ℝ), g.flow.toFun t (e.slice xy.1) = e.slice xy.2 → h xy.1 = h xy.2) :
+    Seed g
+'Grassmannian.NoWidth.smooth_lift_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.dense_recurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.slice_recurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.constant_if_critical_recurrent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.seed_at_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.constant_of_no_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.free_patch_of_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.seed_of_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.central_singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.no_bounded_density' depends on axioms: [propext, Classical.choice, Quot.sound]

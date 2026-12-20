@@ -1,0 +1,37 @@
+The projection of $\mu\in\mathcal P_g$ has full support on $M$.
+We show that a gap in the support of $\mu$ on $S^gM$ can occur
+only along geodesics without conjugate points.
+
+\begin{proposition}\label{prop:support}
+For every $g\in\Met^\infty(M)$ and $\mu\in\mathcal P_g$,
+$\mathcal K_g\subseteq\supp\mu$.
+\end{proposition}
+
+In Section~\ref{sec:dynamics} we shall need a periodic orbit in
+$\mathcal K_g$. The support inclusion supplies one as soon as
+we have equidistribution on the base and $\mathcal K_g\ne\varnothing$.
+
+\begin{samepage}
+\begin{corollary}\label{cor:negative}
+\reviewed
+Let $g\in\mathcal C$. If a sequence $(\gamma_j)$ of closed
+$g$-geodesics is equidistributed on $M$, then some $\gamma_j$
+has conjugate points.
+\end{corollary}
+\begin{proof}
+By \eqref{eq:orbital-conjugate} and \eqref{eq:averages}, it
+suffices to show that $\mu_N(\mathcal K_g)>0$ for some $N$.
+By compactness of $\Prob(S^gM)$, take a subsequence
+$\mu_{N_k}\rightharpoonup\mu$. As observed at the end of
+Section~\ref{sec:preliminaries}, $\mu\in\mathcal P_g$. Since $g\in\mathcal C$, the set
+$\mathcal K_g$ is nonempty. It is open by
+Lemma~\ref{lem:conjugate-open} and is contained in $\supp\mu$
+by Proposition~\ref{prop:support}. Hence the Portmanteau theorem implies
+\[
+    0<\mu(\mathcal K_g)
+    \leq\liminf_{k\to\infty}\mu_{N_k}(\mathcal K_g).
+\]
+In particular $\mu_{N_k}(\mathcal K_g)>0$ for all sufficiently
+large $k$.
+\end{proof}
+\end{samepage}

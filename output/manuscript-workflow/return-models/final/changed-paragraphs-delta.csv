@@ -1,0 +1,167 @@
+﻿unit,old_paragraph,old_source,old_lines,new_paragraph,new_source,new_lines,comparison,judgment,reason,old_text,new_text,prior_review
+U012,3,sections/04-rigidity/20-hyperbolic-orbits.tex,7–25,3,sections/04-rigidity/20-hyperbolic-orbits.tex,7–29,修订,引图与版式,将首返截面的图引移至下段谈迭代处。只在本小节缩短陈列间距，避免保面积推导和乘子定义跨页。,"\subsubsection{Poincar\'e return maps and multipliers}\label{sec:return-maps}
+To study the flow near a periodic orbit $\Gamma$ of least period
+$T$, fix $p\in\Gamma$ and take a small disk $\Sigma$ through $p$
+transverse to the flow, so that
+\[
+ T_p(S^gM)=T_p\Sigma\oplus\R X(p).
+\]
+For $z$ near $p$ in $\Sigma$, the next intersection with $\Sigma$
+occurs at a time $\tau(z)$ near $T$ (Figure~\ref{fig:return}(a)).
+Indeed, transversality determines this time by the implicit
+function theorem, and shrinking the disk excludes earlier returns.
+The \emph{Poincar\'e return map}
+\[
+ \Phi\colon U\subseteq\Sigma\longrightarrow\Sigma,\qquad
+ z\longmapsto\geoflow{g}{\tau(z)}z
+\]
+is a local diffeomorphism fixing $p$, with inverse given by the
+backward return. Both $\tau$ and $\Phi$ are real analytic when
+the flow and the section are real analytic.","\begingroup
+\setlength{\abovedisplayskip}{3pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{3pt plus 2pt minus 1pt}
+\setlength{\belowdisplayshortskip}{3pt plus 2pt minus 1pt}
+\subsubsection{Poincar\'e return maps and multipliers}\label{sec:return-maps}
+To study the flow near a periodic orbit $\Gamma$ of least period
+$T$, fix $p\in\Gamma$ and take a small disk $\Sigma$ through $p$
+transverse to the flow, so that
+\[
+ T_p(S^gM)=T_p\Sigma\oplus\R X(p).
+\]
+For $z$ near $p$ in $\Sigma$, the next intersection with $\Sigma$
+occurs at a time $\tau(z)$ near $T$.
+Indeed, transversality determines this time by the implicit
+function theorem, and shrinking the disk excludes earlier returns.
+The \emph{Poincar\'e return map}
+\[
+ \Phi\colon U\subseteq\Sigma\longrightarrow\Sigma,\qquad
+ z\longmapsto\geoflow{g}{\tau(z)}z
+\]
+is a local diffeomorphism fixing $p$, with inverse given by the
+backward return. Both $\tau$ and $\Phi$ are real analytic when
+the flow and the section are real analytic.",保留原有写法。
+U012,5,sections/04-rigidity/20-hyperbolic-orbits.tex,45–74,5,sections/04-rigidity/20-hyperbolic-orbits.tex,49–79,修订,引图,定义完无理椭圆型后，引出双曲与椭圆两类线性返回的对照图。,"For $z\in U$ and $\zeta\in T_z\Sigma$, put $t=\tau(z)$.
+The chain rule in $S^gM$ gives
+\[
+ D_z\Phi(\zeta)=D_z\geoflow{g}{t}(\zeta)
+                +\dd\tau_z(\zeta)\,X(\Phi(z)).
+\]
+For fixed $t$, the Reeb flow satisfies $(\geoflow{g}{t})^*\alpha=\alpha$.
+Applying $\alpha_{\Phi(z)}$ and using $\alpha(X)=1$, we obtain
+\[
+ \alpha_{\Phi(z)}(D_z\Phi(\zeta))=\alpha_z(\zeta)+\dd\tau_z(\zeta),
+ \qquad\text{or equivalently}\qquad
+ \Phi^*(\alpha|_\Sigma)=\alpha|_U+\dd\tau.
+\]
+Since pullback commutes with exterior differentiation and $\dd^2=0$,
+\[
+ \Phi^*\omega_\Sigma=\dd(\alpha|_U+\dd\tau)=\omega_\Sigma|_U
+\]
+(see also \cite[pp.~766--767]{Contreras}).
+At the fixed point $p$, the derivative preserves $(\omega_\Sigma)_p$. Thus
+\[
+ A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma,\qquad
+ \Det D_p\Phi=1.
+\]
+The \emph{multipliers} of $\Gamma$ are the eigenvalues of $A$.
+For the $q$th iterate they are the eigenvalues of $A^q$.
+We call the orbit (or its return) \emph{nondegenerate} if neither
+multiplier is $1$,
+\emph{hyperbolic} if both lie off the unit circle, and
+\emph{elliptic} if they are nonreal and lie on it. An elliptic
+return is \emph{irrational} if neither multiplier is a root of unity.","For $z\in U$ and $\zeta\in T_z\Sigma$, put $t=\tau(z)$.
+The chain rule in $S^gM$ gives
+\[
+ D_z\Phi(\zeta)=D_z\geoflow{g}{t}(\zeta)
+                +\dd\tau_z(\zeta)\,X(\Phi(z)).
+\]
+For fixed $t$, the Reeb flow satisfies $(\geoflow{g}{t})^*\alpha=\alpha$.
+Applying $\alpha_{\Phi(z)}$ and using $\alpha(X)=1$, we obtain
+\[
+ \alpha_{\Phi(z)}(D_z\Phi(\zeta))=\alpha_z(\zeta)+\dd\tau_z(\zeta),
+ \qquad\text{or equivalently}\qquad
+ \Phi^*(\alpha|_\Sigma)=\alpha|_U+\dd\tau.
+\]
+Since pullback commutes with exterior differentiation and $\dd^2=0$,
+\[
+ \Phi^*\omega_\Sigma=\dd(\alpha|_U+\dd\tau)=\omega_\Sigma|_U
+\]
+(see also \cite[pp.~766--767]{Contreras}).
+At the fixed point $p$, the derivative preserves $(\omega_\Sigma)_p$. Thus
+\[
+ A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma,\qquad
+ \Det D_p\Phi=1.
+\]
+The \emph{multipliers} of $\Gamma$ are the eigenvalues of $A$.
+For the $q$th iterate they are the eigenvalues of $A^q$.
+We call the orbit (or its return) \emph{nondegenerate} if neither
+multiplier is $1$,
+\emph{hyperbolic} if both lie off the unit circle, and
+\emph{elliptic} if they are nonreal and lie on it. An elliptic
+return is \emph{irrational} if neither multiplier is a root of unity.
+Figure~\ref{fig:linear-return-models} compares the hyperbolic and elliptic cases.",先取固定时间的空间导数，加变时项，应用接触形式后出现正的 dτ。在 U 上取外微分，于不动点读出行列式。
+U012,,sections/04-rigidity/20-hyperbolic-orbits.tex,,6,sections/04-rigidity/20-hyperbolic-orbits.tex,81–92,新增,新增图 9,直接采用作者给出的 TikZ。图注明确两组乘子、空心点与实心点的对应，并限定右图的不变环面。,,"\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/20-hyperbolic-orbits/30-linear-return-models}
+\caption{One circuit around $\Gamma$ and the action of $A=D_p\Phi$
+on $T_p\Sigma$. Open and filled dots mark $v$ and $Av$, respectively.
+In (a) $A$ contracts along $E^s$ by $\lambda_s=1/2$ and expands along
+$E^u$ by $\lambda_u=2$. In (b) the multipliers are $e^{\pm i\beta}$
+with $\beta=\pi/\sqrt{2}$. The invariant torus shown in (b) belongs
+to the rigid rotation model.}
+\label{fig:linear-return-models}
+\end{figure}
+\endgroup",
+U012,6,sections/04-rigidity/20-hyperbolic-orbits.tex,76–87,7,sections/04-rigidity/20-hyperbolic-orbits.tex,94–106,修订,明确迭代对象,把截面与迭代映射写作 Σ 与 Φ。原图 9(a) 现为图 10(a)，在这里首次回引。,"\subsubsection{Stable and unstable manifolds}\label{sec:weak-manifolds}
+Suppose $\Gamma$ is hyperbolic. Since $\Det A=1$, the multipliers
+are reciprocal and must be real, as a nonreal conjugate pair
+would lie on the unit circle. Label them so that
+$|\lambda_s|<1<|\lambda_u|$. The splitting into contracting
+and expanding directions is
+\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]
+On the section we study convergence to $p$ under iteration.
+For the flow we measure convergence to the orbit as a whole.","\subsubsection{Stable and unstable manifolds}\label{sec:weak-manifolds}
+Suppose $\Gamma$ is hyperbolic. Since $\Det A=1$, the multipliers
+are reciprocal and must be real, as a nonreal conjugate pair
+would lie on the unit circle. Label them so that
+$|\lambda_s|<1<|\lambda_u|$. The splitting into contracting
+and expanding directions is
+\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]
+On $\Sigma$ we study convergence to $p$ under iteration of $\Phi$
+(Figure~\ref{fig:return}(a)).
+For the flow we measure convergence to the orbit as a whole.",保留原有写法。
+U012,12,sections/04-rigidity/20-hyperbolic-orbits.tex,140–153,13,sections/04-rigidity/20-hyperbolic-orbits.tex,159–174,修订,分页,把引理 4.3 证明开头的轨道构造、公式和正则性放在同一页。去掉分页环境后证明逐字相同。,"\begin{proof}
+Following \cite[Sections~1--2]{AbbondandoloMajer}, we solve for
+the whole forward orbit given the stable component of its initial
+point. The fixed point persists by the implicit function theorem
+since $A-I$ is invertible. Center each map at its fixed point
+and write $x_j=x_j^s+x_j^u$ using the original splitting.
+To impose convergence to zero, work
+in the space $c_0$ of null sequences in $\R^2$ with the supremum
+norm. For a nearby return $\Psi$ consider the map into $E^s\times c_0$
+\[
+ x\longmapsto\bigl(x_0^s,(x_{j+1}-\Psi(x_j))_{j\ge0}\bigr).
+\]
+It is $C^1$ jointly in $x$ near zero and in the $C^1$ map $\Psi$
+fixing zero, by uniform continuity of $D\Psi$ on a closed disk.","\begin{proof}
+\begin{samepage}
+Following \cite[Sections~1--2]{AbbondandoloMajer}, we solve for
+the whole forward orbit given the stable component of its initial
+point. The fixed point persists by the implicit function theorem
+since $A-I$ is invertible. Center each map at its fixed point
+and write $x_j=x_j^s+x_j^u$ using the original splitting.
+To impose convergence to zero, work
+in the space $c_0$ of null sequences in $\R^2$ with the supremum
+norm. For a nearby return $\Psi$ consider the map into $E^s\times c_0$
+\[
+ x\longmapsto\bigl(x_0^s,(x_{j+1}-\Psi(x_j))_{j\ge0}\bigr).
+\]
+It is $C^1$ jointly in $x$ near zero and in the $C^1$ map $\Psi$
+fixing zero, by uniform continuity of $D\Psi$ on a closed disk.
+\par\end{samepage}",保留原有写法。

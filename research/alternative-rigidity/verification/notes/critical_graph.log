@@ -1,0 +1,26 @@
+Project files scanned 631 unresolved Grassmannian imports []
+Cycles: 0
+ROOT Grassmannian.Paper.Theorem_1_3.Proof project modules including root 366
+External imports ['Grassmannian.External.GenericJets', 'Grassmannian.External.Homoclinics', 'Grassmannian.External.LiStaffa', 'Grassmannian.External.SingularSupport', 'Grassmannian.External.StableGraph', 'Grassmannian.External.UniqueContinuation', 'Grassmannian.External.WhitneyApproximation', 'Grassmannian.External.WhitneyEmbedding']
+Theorem_1_4 imports []
+ROOT Grassmannian.Paper.Theorem_1_3.Alternative.Proof project modules including root 267
+External imports ['Grassmannian.External.LiStaffa', 'Grassmannian.External.SingularSupport']
+Theorem_1_4 imports []
+ROOT Grassmannian.Paper.Theorem_1_3.Alternative.ScalarCriterion project modules including root 275
+External imports ['Grassmannian.External.SingularSupport']
+Theorem_1_4 imports []
+ROOT CriticalTestDensity project modules including root 286
+External imports ['Grassmannian.External.SingularSupport']
+Theorem_1_4 imports []
+EXTRA ConformalAreaRay lines 95 SHA256 4c9f4110acf2549775225bf8e2588858d605a3f92267e65a60c9ec7808768965
+EXTRA CriticalTestDensity lines 131 SHA256 ffc200c19ae9de044a2cfcc4016425f3bef67372018f7a6f83984d34f4fb1d90
+EXTRA GeodesicSegments lines 424 SHA256 794478eaab3c6b154999109caa409ca13e6492ee9426a4e5b4a29a596cea9ae3
+EXTRA Grassmannian.Analysis.Calculus.CriticalSelection.Chart lines 69 SHA256 8d70bebc6de67d38341c7d385353740d4f3dae5bbf8c0e848de2d0e3617a84dc
+EXTRA Grassmannian.Analysis.Calculus.CriticalSelection.Flat lines 189 SHA256 4c7a3b5d403625e05d91c487a33e07e572ff285bb2f76a76c5508f3378a5e0d2
+EXTRA Grassmannian.Analysis.Calculus.CriticalSelection.Minmax lines 80 SHA256 ea4b7796b090ffcb83845a3eef4fa0ac0f294f705e1bc522b9250a3bc7c28518
+EXTRA Grassmannian.Analysis.Calculus.CriticalSelection.Normalize lines 127 SHA256 e842dde1c94e5d1d6eb53cba9a6fdb66129fc6551a559dc3fefbe8a264ed2c44
+EXTRA Grassmannian.Analysis.Calculus.CriticalSelection.Null lines 165 SHA256 16c25b198a29621e5b50459f943bef5e726472bf8c21725aadff5a44c03671c7
+EXTRA Grassmannian.Analysis.Calculus.CriticalSelection.Secant lines 103 SHA256 1ea84fe76d875db1991a54bced660aec9495421a088a34a5f68e6c89313e2846
+EXTRA Grassmannian.Analysis.Calculus.CriticalSelection.Segments lines 136 SHA256 0201c2200b01381a8a433bb35620a50348650111b3a3f0a2bab3801bdc7ca60e
+EXTRA Grassmannian.Analysis.Calculus.CriticalSelection.Test lines 131 SHA256 e8423201674ec12d8fabcf26c9cee600021b8bada546023c8c34e3b506cf3434
+All extra width-route files free of placeholder and axiom tokens.

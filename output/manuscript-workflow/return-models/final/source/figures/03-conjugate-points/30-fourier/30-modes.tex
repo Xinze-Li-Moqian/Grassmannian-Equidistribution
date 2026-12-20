@@ -1,0 +1,49 @@
+% The two highlighted arrows are the only ones pointing into Omega_k.
+% Open marks in (b) show allowed indices, not values or multiplicities.
+\begingroup
+\definecolor{MBlue}{HTML}{185DA3}
+\definecolor{MRed}{HTML}{AA433B}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line cap=round,
+  line join=round,inner sep=1bp,panel/.style={anchor=base},
+  map/.style={line width=1.04bp,-latex},
+  faint/.style={black!40,line width=.54bp,-latex},
+  rail/.style={line width=.44bp,black!72,-latex}]
+ \begin{scope}[shift={(102,0)}]
+  \foreach \i/\name in {-2/{k-2},-1/{k-1},0/{k},1/{k+1},2/{k+2}}
+    \node at (46*\i,54) {$\Omega_{\name}$};
+  \foreach \x in {-92,-46,0,46}{
+    \begin{scope}[shift={(\x,54)}]
+     \ifnum\x=-46
+       \draw[map,MBlue] (4,7) .. controls (12,24) and (34,24) .. (42,7)
+         node[midway,above=2.7bp] {$\eta_+$};
+     \else
+       \draw[faint] (4,7) .. controls (12,24) and (34,24) .. (42,7);
+     \fi
+     \ifnum\x=0
+       \draw[map,MRed] (42,-7) .. controls (34,-24) and (12,-24) .. (4,-7)
+         node[midway,below=2.7bp] {$\eta_-$};
+     \else
+       \draw[faint] (42,-7) .. controls (34,-24) and (12,-24) .. (4,-7);
+     \fi
+    \end{scope}}
+  \node at (0,8) {$(Xu)_k={\color{MBlue}\eta_+u_{k-1}}+{\color{MRed}\eta_-u_{k+1}}$};
+  \node[panel] at (0,-13) {(a) Raising and lowering operators};
+ \end{scope}
+ \begin{scope}[shift={(340,0)}]
+  \foreach \yy/\name in {68/{XF},25/{X\overline F}}{
+   \node[left] at (-85,\yy) {$\name$};
+   \draw[rail] (-81,\yy)--(83,\yy) node[right] {$k$};
+   \foreach \i in {-3,-2,...,3}{
+    \draw[black!62,line width=.4bp] (20*\i,\yy+2)--(20*\i,\yy-2);
+    \node[below=3bp] at (20*\i,\yy) {$\i$};}
+   \draw[line width=.76bp] (-2,\yy-2)--(2,\yy+2) (-2,\yy+2)--(2,\yy-2);
+  }
+  \foreach \i in {1,2,3}{
+    \draw[MBlue,fill=white,line width=.94bp] (20*\i,68) circle (2.22bp);
+    \draw[MRed,fill=white,line width=.91bp] (-20*\i-2,23) rectangle (-20*\i+2,27);}
+  \node[MBlue] at (41,82) {$k\geq 1$};
+  \node[MRed] at (-41,39) {$k\leq -1$};
+  \node[panel] at (-7,-13) {(b) Disjoint Fourier supports};
+ \end{scope}
+\end{tikzpicture}%
+\endgroup

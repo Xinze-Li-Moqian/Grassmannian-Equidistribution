@@ -1,0 +1,27 @@
+% For large j on the nontrivial orientation cover. Double arrows
+% below the square denote implications, not maps of metric spaces.
+\begingroup
+\definecolor{LiftBlue}{HTML}{265A86}
+\definecolor{PersistGreen}{HTML}{246B63}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\small,baseline=(current bounding box.center),line cap=round,inner sep=1bp,
+  map/.style={line width=.59bp,-latex,shorten <=3bp,shorten >=3bp},
+  implies/.style={PersistGreen,double,double distance=1.25bp,line width=.65bp,
+    -Implies,shorten <=4bp,shorten >=4bp}]
+  \node at (0,94) {$M$};
+  \node at (192,94) {$\widehat M$};
+  \node (g) at (0,73) {$g_0$};
+  \node (pg) at (192,73) {$p^*g_0$};
+  \node (j) at (0,35) {$g_j$};
+  \node (pj) at (192,35) {$p^*g_j$};
+  \draw[map,LiftBlue] (g)--node[above=1bp] {$p^*$}(pg);
+  \draw[map,LiftBlue] (j)--node[above=1bp] {$p^*$}(pj);
+  \draw[map] (j)--node[left=3bp] {$C^\infty$}(g);
+  \draw[map] (pj)--node[right=3bp] {$C^\infty$}(pg);
+  \node (rig) at (0,-23) {$\mathcal P_{g_j}=\{\LiouvilleProb{g_j}\}$};
+  \node (prig) at (192,-23) {$\mathcal P_{p^*g_j}=\{\LiouvilleProb{p^*g_j}\}$};
+  \draw[implies] (pj)--node[left=5bp,align=right,font=\footnotesize]
+     {Lemma~\ref{lem:persistence}\\Proposition~\ref{prop:analytic}} (prig);
+  \draw[implies] (prig)--node[above=3bp,font=\footnotesize]
+     {Lemma~\ref{lem:orientation-lift}} (rig);
+\end{tikzpicture}%
+\endgroup

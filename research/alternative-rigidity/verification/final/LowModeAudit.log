@@ -1,0 +1,227 @@
+PASS. Same low-mode hypotheses and conclusion on a connected surface. The registry uses Nonempty.
+@Grassmannian.Surfaces.externalSingularSupport : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M] [inst_12 : Nonempty M]
+  (g : Grassmannian.SmoothMetric B M) (o : TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B) M (Fin 2))
+  (u : (Grassmannian.Surfaces.UnitSphere g → ℂ) → ℂ) (a b : Grassmannian.Surfaces.UnitSphere g → ℂ),
+  Grassmannian.Surface.IsDistribution o u →
+    Grassmannian.Surface.WeakFirstIntegral o u →
+      Grassmannian.Surface.SmoothTest o a →
+        Grassmannian.Surface.SmoothTest o b →
+          Grassmannian.Surface.HasMode o u 0
+              (Grassmannian.Surface.functionPairing (↑(Grassmannian.Surfaces.liouville g)) a) →
+            Grassmannian.Surface.HasMode o u 1
+                (Grassmannian.Surface.functionPairing (↑(Grassmannian.Surfaces.liouville g)) b) →
+              have K := Grassmannian.Surface.singularSupport o (↑(Grassmannian.Surfaces.liouville g)) u;
+              IsClosed K ∧
+                (∀ (t : ℝ), (Grassmannian.Surfaces.geodesicFlow g).toFun t '' K = K) ∧
+                  ∀ z ∈ K,
+                    ¬Grassmannian.Surfaces.HasConjugatePoints g fun t =>
+                        (Grassmannian.Surfaces.baseProjection g) ((Grassmannian.Surfaces.geodesicFlow g).toFun t z)
+@Grassmannian.Surfaces.Alternative.lowModeSingularSupport : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M)
+  (o : TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B) M (Fin 2))
+  (u : (Grassmannian.Surfaces.UnitSphere g → ℂ) → ℂ) (a b : Grassmannian.Surfaces.UnitSphere g → ℂ),
+  Grassmannian.Surface.IsDistribution o u →
+    Grassmannian.Surface.WeakFirstIntegral o u →
+      Grassmannian.Surface.SmoothTest o a →
+        Grassmannian.Surface.SmoothTest o b →
+          Grassmannian.Surface.HasMode o u 0
+              (Grassmannian.Surface.functionPairing (↑(Grassmannian.Surfaces.liouville g)) a) →
+            Grassmannian.Surface.HasMode o u 1
+                (Grassmannian.Surface.functionPairing (↑(Grassmannian.Surfaces.liouville g)) b) →
+              have K := Grassmannian.Surface.singularSupport o (↑(Grassmannian.Surfaces.liouville g)) u;
+              IsClosed K ∧
+                (∀ (t : ℝ), g.flow.toFun t '' K = K) ∧
+                  ∀ z ∈ K,
+                    ¬Grassmannian.Surfaces.HasConjugatePoints g fun t =>
+                        (Grassmannian.Surfaces.baseProjection g) (g.flow.toFun t z)
+theorem Grassmannian.Surfaces.Alternative.lowModeSingularSupport.{u_1, u_2} : ∀ {B : Type u_1}
+  [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B]
+  [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M)
+  (o : TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B) M (Fin 2))
+  (u : (Grassmannian.Surfaces.UnitSphere g → ℂ) → ℂ) (a b : Grassmannian.Surfaces.UnitSphere g → ℂ),
+  Grassmannian.Surface.IsDistribution o u →
+    Grassmannian.Surface.WeakFirstIntegral o u →
+      Grassmannian.Surface.SmoothTest o a →
+        Grassmannian.Surface.SmoothTest o b →
+          Grassmannian.Surface.HasMode o u 0
+              (Grassmannian.Surface.functionPairing (↑(Grassmannian.Surfaces.liouville g)) a) →
+            Grassmannian.Surface.HasMode o u 1
+                (Grassmannian.Surface.functionPairing (↑(Grassmannian.Surfaces.liouville g)) b) →
+              have K := Grassmannian.Surface.singularSupport o (↑(Grassmannian.Surfaces.liouville g)) u;
+              IsClosed K ∧
+                (∀ (t : ℝ), g.flow.toFun t '' K = K) ∧
+                  ∀ z ∈ K,
+                    ¬Grassmannian.Surfaces.HasConjugatePoints g fun t =>
+                        (Grassmannian.Surfaces.baseProjection g) (g.flow.toFun t z) :=
+fun {B} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M}
+    [TopologicalSpace M] [ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M]
+    [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] g o =>
+  let x := { g := Bundle.ContMDiffRiemannianMetric.toRiemannianMetric g };
+  let x_1 := g.sphereMeasurable;
+  have this := Grassmannian.SmoothMetric.sphereBorel g;
+  fun u a b hu hX ha hb h0 h1 =>
+  let K := Grassmannian.Surface.singularSupport o (↑(Grassmannian.Surfaces.liouville g)) u;
+  ⟨Grassmannian.Surface.singularSupport_isClosed o (↑(Grassmannian.Surfaces.liouville g)) u,
+    ⟨Grassmannian.Surface.IsDistribution.singularSupport_invariant hu hX
+        (Grassmannian.Surfaces.Alternative.liouville_map g),
+      fun z hsing hz =>
+      Exists.casesOn (Grassmannian.Surfaces.Split.smooth_defect g o u a b hu hX ha hb h0 h1) fun w h =>
+        Exists.casesOn h fun r h =>
+          And.casesOn h fun hw right =>
+            And.casesOn right fun hr right =>
+              And.casesOn right fun he right =>
+                And.casesOn right fun hpos hneg =>
+                  let v := fun f => u f - w f;
+                  have hv := Grassmannian.Surface.IsDistribution.sub hu hw;
+                  let s := fun z => -1 * r z;
+                  have hs := Grassmannian.Surface.SmoothTest.mul (Grassmannian.Surface.smoothTest_const (-1)) hr;
+                  have he' := fun f hf =>
+                    of_eq_true
+                      (Eq.trans
+                        (congr
+                          (congrArg Eq
+                            (Eq.trans (congr (congrArg HSub.hSub (hX f hf)) (he f hf))
+                              (zero_sub
+                                (∫ (z : Grassmannian.UnitTangent (modelWithCornersSelf ℝ B) M),
+                                  r z * f z ∂↑(Grassmannian.Surfaces.liouville g)))))
+                          (Eq.trans
+                            (congrArg (MeasureTheory.integral ↑(Grassmannian.Surfaces.liouville g))
+                              (funext fun z =>
+                                Eq.trans
+                                  (congrFun'
+                                    (congrArg HMul.hMul
+                                      (congrFun'
+                                        (funext fun z => Eq.trans (neg_mul 1 (r z)) (congrArg Neg.neg (one_mul (r z))))
+                                        z))
+                                    (f z))
+                                  (neg_mul (r z) (f z))))
+                            (MeasureTheory.integral_neg fun a => r a * f a)))
+                        (eq_self
+                          (-∫ (z : Grassmannian.UnitTangent (modelWithCornersSelf ℝ B) M),
+                              r z * f z ∂↑(Grassmannian.Surfaces.liouville g))));
+                  Exists.casesOn (Grassmannian.Surface.AngularFrame.exists_centered_of_order o z) fun c h =>
+                    And.casesOn h fun hc right =>
+                      have empty :=
+                        Grassmannian.Surfaces.Alternative.regular_of_empty_fiber g o u z hu c
+                          (Grassmannian.Surface.chartDist o u hu c) hc (Grassmannian.Surface.chartDist_lawOn o u hu c)
+                          fun ξ hξ =>
+                          have hne := (Distribution.mem_waveFrontSet_iff.mp hξ).right.left;
+                          have hchar := Grassmannian.Surface.characteristic_of_weak o u hu hX c hξ;
+                          have hadd :=
+                            UniformConvergenceCLM.ext (RingHom.id ℝ) ℂ fun ψ =>
+                              Eq.mpr
+                                (id
+                                  (congrArg (fun _a => (Grassmannian.Surface.chartDist o u hu c) ψ = _a ψ)
+                                    (FunLike.coe_add (Grassmannian.Surface.chartDist o w hw c)
+                                      (Grassmannian.Surface.chartDist o v hv c))))
+                                (Eq.mpr
+                                  (id
+                                    (congrArg (fun _a => (Grassmannian.Surface.chartDist o u hu c) ψ = _a)
+                                      (Pi.add_apply (⇑(Grassmannian.Surface.chartDist o w hw c))
+                                        (⇑(Grassmannian.Surface.chartDist o v hv c)) ψ)))
+                                  (Eq.mpr
+                                    (id
+                                      (congrArg
+                                        (fun _a =>
+                                          _a =
+                                            (Grassmannian.Surface.chartDist o w hw c) ψ +
+                                              (Grassmannian.Surface.chartDist o v hv c) ψ)
+                                        (Grassmannian.Surface.chartDist_apply o u hu c ψ)))
+                                    (Eq.mpr
+                                      (id
+                                        (congrArg
+                                          (fun _a =>
+                                            u (c.source.indicator fun z => ↑(ψ ⋯)) =
+                                              _a + (Grassmannian.Surface.chartDist o v hv c) ψ)
+                                          (Grassmannian.Surface.chartDist_apply o w hw c ψ)))
+                                      (Eq.mpr
+                                        (id
+                                          (congrArg
+                                            (fun _a =>
+                                              u (c.source.indicator fun z => ↑⋯) =
+                                                w (c.source.indicator fun z => ⋯) + _a)
+                                            (Grassmannian.Surface.chartDist_apply o v hv c ψ)))
+                                        (of_eq_true
+                                          (Eq.trans
+                                            (congrArg (Eq (u (c.source.indicator fun z => ↑⋯)))
+                                              (add_sub_cancel (w (c.source.indicator fun z => ↑⋯))
+                                                (u (c.source.indicator fun z => ↑⋯))))
+                                            (eq_self (u (c.source.indicator fun z => ↑(ψ ⋯))))))))));
+                          Or.casesOn
+                            (Distribution.waveFrontSet_add_subset (Grassmannian.Surface.chartDist o w hw c)
+                              (Grassmannian.Surface.chartDist o v hv c)
+                              (Eq.mp
+                                (congrArg
+                                  (fun _a =>
+                                    (↑(c.chart (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ).symm) z, ξ) ∈ _a.waveFrontSet)
+                                  hadd)
+                                hξ))
+                            (fun hp =>
+                              Exists.casesOn
+                                (Grassmannian.Surfaces.Alternative.exists_negative_vertical g o z hz c ξ hc hne hchar)
+                                fun t h =>
+                                Exists.casesOn h fun d h =>
+                                  And.casesOn h fun hd hlt =>
+                                    have ht :=
+                                      Grassmannian.Surfaces.Split.wave_transport_smooth g o w r t z hw
+                                        (Grassmannian.Surfaces.Alternative.liouville_map g) hr he c d hc hd ξ hp;
+                                    not_le.mpr hlt
+                                      (Eq.mpr
+                                        (id
+                                          (congrArg (fun _a => 0 ≤ _a)
+                                            (Eq.symm (ContinuousLinearMap.adjoint_inner_left ⋯ ⋯ ξ))))
+                                        (Or.casesOn ht (fun h => of_eq_true (Eq.trans ⋯ (Std.le_refl._simp_1 0)))
+                                          fun h =>
+                                          Grassmannian.Surface.IsDistribution.nonnegative_waveFront hw hpos d h)))
+                            fun hn =>
+                            Exists.casesOn
+                              (Grassmannian.Surfaces.Alternative.exists_negative_vertical g o z hz c (-ξ) hc
+                                (neg_ne_zero.mpr hne)
+                                (Eq.mpr
+                                  (id
+                                    (congrArg (fun _a => _a = 0)
+                                      (inner_neg_left ξ
+                                        (c.X (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ).symm
+                                          (↑(c.chart (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ).symm) z)))))
+                                  (Eq.mpr (id (congrArg (fun _a => -_a = 0) hchar))
+                                    (Eq.mpr (id (congrArg (fun _a => _a = 0) neg_zero)) (Eq.refl 0)))))
+                              fun t h =>
+                              Exists.casesOn h fun d h =>
+                                And.casesOn h fun hd hlt =>
+                                  have ht :=
+                                    Grassmannian.Surfaces.Split.wave_transport_smooth g o v s t z hv
+                                      (Grassmannian.Surfaces.Alternative.liouville_map g) hs he' c d hc hd ξ hn;
+                                  not_le.mpr
+                                    (Eq.mp
+                                      (congrArg (fun _a => -_a < 0)
+                                        (Eq.symm (ContinuousLinearMap.adjoint_inner_left (fderiv ℝ ⋯ ⋯) (⋯ (0, 1)) ξ)))
+                                      (Eq.mp (congrArg (fun _a => _a < 0) (inner_neg_left ξ (⋯ ⋯))) hlt))
+                                    (Or.casesOn ht
+                                      (fun h => of_eq_true (Eq.trans (congrArg (LE.le 0) ⋯) (Std.le_refl._simp_1 0)))
+                                      fun h =>
+                                      neg_nonneg.mpr
+                                        (Grassmannian.Surface.IsDistribution.nonpositive_waveFront hv hneg d h));
+                      empty hsing⟩⟩
+'Grassmannian.Surfaces.Split.smooth_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surface.integrate_adjoint_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surface.IsDistribution.translate_mod_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surface.IsDistribution.nonpositive_waveFront' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surface.wave_transport_of_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Split.chart_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Split.wave_transport_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surface.singularSupport_isClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surface.IsDistribution.singularSupport_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.lowModeSingularSupport' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,61 @@
+\subsection{Probability measures and weak convergence}\label{sec:probability}
+
+We shall compare measures on the unit tangent bundle by testing
+them against continuous functions. We first recall how weak
+convergence behaves under projection.
+
+\begin{definition}[Weak convergence]\label{def:weak-convergence}
+Let $Y$ be a compact metric space. We denote by $\Prob(Y)$ the
+space of Borel probability measures on $Y$ and equip it with the
+\weakstar{} topology inherited from $C(Y,\R)^*$. We write
+$\mu_j\weak\mu$ and say that $\mu_j$ converges weakly to $\mu$ if
+\[
+ \lim_{j\to\infty}\int_Y \varphi\,\dd\mu_j
+       =\int_Y \varphi\,\dd\mu
+ \qquad\text{for every }\varphi\in C(Y,\R).
+\]
+\end{definition}
+
+For a compact metric space $Z$ and a Borel map $F:Y\to Z$, the pushforward of $\mu$ is defined by
+$(F\push\mu)(B)=\mu(F^{-1}(B))$ for every Borel set $B\subseteq Z$.
+We write $\mu(\varphi)=\int_Y \varphi\,\dd\mu$.
+
+\begin{lemma}[Weak compactness and pushforward]\label{lem:weak-compactness}
+Let $Y,Z$ be compact metric spaces. Then the following hold.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item The space $\Prob(Y)$ is compact and metrizable in the \weakstar{} topology.
+\item For every continuous map $F:Y\to Z$, the pushforward
+\[
+ \begin{aligned}
+ F\push:\Prob(Y)&\longrightarrow\Prob(Z),\\
+            \mu&\longmapsto F\push\mu
+ \end{aligned}
+\]
+is continuous and affine.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+For (i), by the Riesz representation theorem we identify
+\[
+ \Prob(Y)=\{\mu\in C(Y,\R)^*:\mu\geq 0,\ \mu(1)=1\}.
+\]
+For every such functional $\mu$,
+\[
+ |\mu(\varphi)|\leq\norm \varphi_\infty\,\mu(1)=\norm \varphi_\infty
+ \qquad(\varphi\in C(Y,\R)).
+\]
+Thus $\norm\mu=1$, with equality attained on the constant function
+$1$. Positivity and normalization are \weakstar{} closed conditions.
+It follows from the Banach--Alaoglu theorem that $\Prob(Y)$ is
+compact. Since $C(Y,\R)$ is separable, the \weakstar{} topology on
+the dual unit ball is metrizable.
+
+For (ii), we have
+\[
+ \int_Z \varphi\,\dd(F\push\mu)=\int_Y (\varphi\circ F)\,\dd\mu
+ \qquad(\varphi\in C(Z,\R)).
+\]
+Since $\varphi\circ F$ is continuous on $Y$, the identity gives continuity
+of $F\push$. It also gives affinity by linearity of the integral
+in $\mu$.
+\end{proof}

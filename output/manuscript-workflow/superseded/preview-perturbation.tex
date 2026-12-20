@@ -1,0 +1,59 @@
+\begingroup
+\definecolor{B}{HTML}{265A86}
+\definecolor{R}{HTML}{A43932}
+\definecolor{G}{HTML}{246B63}
+\definecolor{Sky}{HTML}{86C2EA}
+\definecolor{Rose}{HTML}{EF8975}
+\definecolor{Mint}{HTML}{8BBEAE}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line cap=round,
+ line join=round,inner sep=1bp,
+ dot/.style={fill=black,draw=white,line width=.42bp,circle,minimum size=3.6bp,inner sep=0pt},
+ halo/.style={fill=white,fill opacity=.88,text opacity=1,inner sep=.6bp},
+ gridline/.style={line width=.27bp,opacity=.5},
+ edge/.style={line width=.6bp},
+ thinarr/.style={line width=.58bp,-latex},
+ arr/.style={line width=1.03bp,-latex},
+ orbit/.style={line width=1.15bp},
+ lab/.style={anchor=base}]
+\path[use as bounding box] (0,-5) rectangle (445,163);
+
+% A schematic annular neighborhood. The red curve is kept fixed as a competitor.
+\foreach \cx/\j in {99/0,330/1}{
+ \begin{scope}[shift={(\cx,94)}]
+ \def\side{(-77,48) .. controls (-54,29) and (-53,-27) .. (-77,-48)
+ arc[start angle=180,end angle=360,x radius=77bp,y radius=17bp]
+ .. controls (53,-27) and (54,29) .. (77,48)
+ arc[start angle=0,end angle=-180,x radius=77bp,y radius=17bp] --cycle}
+ \shade[top color=Sky!42,bottom color=Sky!5,draw=B!75,edge] (0,48) ellipse (77bp and 17bp);
+ \shade[left color=Sky!55,middle color=Sky!9,right color=Sky!60,draw=B!80,edge] \side;
+ \draw[B!50,edge,densely dashed] (-77,-48) arc[start angle=180,end angle=0,x radius=77bp,y radius=17bp];
+ \foreach \a in {195,210,...,345}{
+   \draw[B,gridline] ({77*cos(\a)},{48+17*sin(\a)}) .. controls
+   ({54*cos(\a)},{29+12*sin(\a)}) and ({53*cos(\a)},{-27+12*sin(\a)}) ..
+   ({77*cos(\a)},{-48+17*sin(\a)});}
+ \foreach \y/\r in {-38/68,-28/64,-8/60,3/59.5,12/60,31/65,40/70}
+   \draw[B,gridline,opacity=.35] (-\r,\y) arc[start angle=180,end angle=360,x radius=\r,y radius={.22*\r}];
+ \ifnum\j=1
+  \shade[inner color=Mint!95,outer color=Mint!36,draw=G,edge,rotate around={5:(17,-30)}]
+     (17,-30) ellipse (21bp and 13bp);
+  \draw[G,thinarr] (78,-35)--(36,-31);
+  \node[G,right] at (78,-35) {$\operatorname{supp}f$};
+ \fi
+ \foreach \y/\r/\col/\tag in {20/62/B/1,-17/61/R/2}{
+   \draw[\col,densely dashed,line width=.68bp] (-\r,\y) arc[start angle=180,end angle=0,x radius=\r,y radius={.22*\r}];
+   \draw[\col,orbit] (-\r,\y) arc[start angle=180,end angle=360,x radius=\r,y radius={.22*\r}];
+   \node[\col,left=4bp] at (-\r,\y) {$\gamma_\tag$};
+ }
+ \ifnum\j=0
+  \node at (0,-77) {$L_h(\gamma_1)=L_h(\gamma_2)$};
+  \node[lab] at (0,-94) {(a) Two hypothetical minimizers};
+ \else
+  \node at (0,-77) {$L_{h_\varepsilon}(\gamma_2)<L_{h_\varepsilon}(\gamma_1)$};
+  \node[lab] at (0,-94) {(b) Local shortening of $\gamma_2$};
+ \fi
+ \end{scope}}
+\draw[thinarr] (173,90)--(254,90) node[midway,above=5bp] {$h_\varepsilon=e^{-2\varepsilon f}h$};
+
+\end{tikzpicture}%
+\endgroup
+

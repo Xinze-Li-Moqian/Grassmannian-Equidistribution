@@ -1,0 +1,16 @@
+{
+  "paper": {
+    "file": "paper-source.zip",
+    "sha256": "fd951b97e359bde60d5343e2ed5cc7a5b2b7a61eb906b6af655b8d57354d6209",
+    "items": 55,
+    "size": 1825972
+  },
+  "lean": {
+    "file": "lean-sources.zip",
+    "sha256": "4759bfe2e4f270246ff844d3f90d491a7a7f45a4ca746368cec034b56631df0f",
+    "items": 708,
+    "size": 2102791
+  },
+  "check": [],
+  "note": "Bundled from current build logs. No second TeX pass."
+}

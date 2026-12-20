@@ -1,0 +1,117 @@
+\subsection{Analytic regularity}\label{sec:analytic-regularity}
+By Proposition~\ref{prop:support}, every $\mu\in\mathcal P_g$ has
+$\mathcal K_g\subseteq\supp\mu$. For an analytic metric on an
+oriented surface, we shall prove that the sum of the positive
+angular modes of $\mu$ is analytic on $\mathcal K_g$. A hyperbolic
+periodic orbit there with a transverse homoclinic will then force
+this sum to be locally constant.
+
+\begin{lemma}\label{lem:analytic}
+Let $g$ be a real-analytic metric on a closed oriented surface.
+Suppose $u\in\mathcal D'(S^gM)$ satisfies $Xu=0$ and in every
+local oriented analytic angular chart
+\[
+ u(y,\theta)=\sum_{k\ge1}a_k(y)e^{ik\theta},
+ \qquad \sup_{k\ge1}\|a_k\|_{L^\infty(K)}<\infty
+\]
+for each compact subset $K$ of the base chart.
+Then $u$ is real analytic on $\mathcal K_g$.
+\end{lemma}
+\begin{proof}
+In the proof of Proposition~\ref{prop:support} we used positive
+dependence to exclude gaps in the support. We now use the same
+relation to prove analytic regularity.
+
+Fix $z\in\mathcal K_g$. In an analytic flow box $(r,x)$ about
+$z$, with $x$ in a disk in $\R^2$, we have
+\[
+ X=\partial_r,\qquad \dd\LiouvilleProb{g}=b(x)\,\dd r\,\dd x,\qquad u=f(x),
+\]
+where $b$ is positive and analytic. Indeed, $\LiouvilleProb{g}$ and $u$ are
+invariant under the flow. Any test with zero integral in $r$
+for each $x$ is the $r$-derivative of a compactly supported test,
+so $u$ acts by pairing $bf$ with the integral of the test in $r$.
+
+To estimate the Fourier transform of a localization of $bf$ at
+$\xi\ne0$, we would like to integrate by parts in $\theta$, since
+the coefficients $a_k(y)$ need only be measurable. Transporting
+the test by $\geoflow{g}{t}$ gives the phase $k\theta-\xi\cdot x_t$,
+where $x_t$ is the second component of
+$R_t=(r,x)\circ\geoflow{g}{-t}$. It therefore suffices
+to choose $t$ with $\xi\cdot\partial_\theta x_t<0$ to avoid
+stationary points for all $k\ge1$ at once.
+
+Let $E=\{s,t_-,t_+\}$ be as in Lemma~\ref{lem:three-times}.
+For $|\omega|=1$ the covector $\xi_\omega=(D_zx)^*\omega$
+is nonzero and annihilates $X(z)$. By
+Lemmas~\ref{lem:jacobi-transport} and~\ref{lem:three-times},
+\[
+ \omega\cdot\partial_\theta x_t(\geoflow{g}{t} z)
+       =\xi_\omega(Y_t(z))<0\qquad\text{for some }t\in E.
+\]
+The minimum over $E$ is continuous in $\omega$, so its maximum
+on the unit circle is $-2c<0$. Choose oriented analytic angular
+rectangles $D_t$ about $\geoflow{g}{t} z$, compactly contained in
+the transported boxes, so small that the minimizing time satisfies
+$\omega\cdot\partial_\theta x_t\le-c$ throughout $D_t$.
+Shrink the original box so that its closure maps into $D_t$
+under $\geoflow{g}{t}$ for every $t\in E$.
+
+For $L\ge4$ take $B_L(r,x)=\alpha_L(r)\chi_L(x)$ smooth and
+compactly supported in this smaller box, with $\int\alpha_L=1$,
+$\chi_L=1$ on a fixed disk about $x(z)$ and
+\[
+ \|\partial^\beta B_L\|_\infty\le C(CL)^{|\beta|}
+ \qquad (|\beta|\le L).
+\]
+To obtain these bounds, convolve fixed smooth cutoffs with $L$
+mollifiers of radius $\varepsilon/L$ and mass one, taking
+$\varepsilon$ small. Each derivative can fall on a different
+mollifier at a cost of $CL$ in $L^1$.
+
+Choose a minimizing time $t$ for $\omega=\xi/|\xi|$.
+Transporting the test $B_L(r,x)e^{-ix\cdot\xi}$ by $\geoflow{g}{t}$
+and expanding $u$ in the angle, we obtain
+\[
+ \widehat{\chi_L bf}(\xi)=
+ \sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
+          e^{i(k\theta-\xi\cdot x_t(y,\theta))}\,\dd\LiouvilleProb{g}(y,\theta).
+\]
+With $\lambda=k+|\xi|$, the choice of $t$ gives
+\[
+       p=\frac{k\theta-\xi\cdot x_t}{\lambda},\qquad
+       \partial_\theta p\ge\min(1,c).
+\]
+We can therefore use $p$ itself as the angular coordinate.
+For fixed $y$ let $\theta=\Theta(p)$ be its inverse. Around
+each real $p_0$ in the image, $\Theta$, $\Theta'$ and
+$Q(p)=R_t(y,\Theta(p))$ extend holomorphically with uniform
+bounds to a disk of fixed radius. Indeed, for each $t$ take
+the closure of the set of normalized parameters
+$(k/\lambda,\xi/\lambda)$ for which $t$ was chosen. This set is
+compact and the lower bound persists on $\overline{D_t}$.
+The analytic inverse function theorem with parameters and a
+finite cover now give the asserted uniformity.
+
+Since $a_k(y)$ and the density of $\LiouvilleProb{g}$ are independent of $\theta$,
+the amplitude in $p$ is $G_L(p)=B_L(Q(p))\Theta'(p)$. To compute
+$G_L^{(L)}(p_0)$ we may replace $B_L$ by its Taylor polynomial
+of degree $L$ at $Q(p_0)$. The resulting holomorphic function
+is bounded on the disk by
+$C\sum_{j=0}^L(CL)^j/j!\le Ce^{CL}$.
+Cauchy's estimate gives $|G_L^{(L)}(p_0)|\le C^{L+1}L!$.
+The transported cutoff is compactly supported in $D_t$, so
+integrating $e^{i\lambda p}$ by parts $L$ times produces no
+boundary terms. The uniform bound on the $a_k$ now bounds the
+$k$th integral by $C^{L+1}L!\lambda^{-L}$. Summing over $k$ and
+using continuity at zero, we obtain
+\[
+ |\widehat{\chi_L bf}(\xi)|\le C^{L+1}L!(1+|\xi|)^{1-L}.
+\]
+For $n=|\beta|$ take $L=n+4$. Fourier inversion on $\R^2$
+bounds $\partial^\beta(\chi_L bf)$ by $C_1^{n+1}n!$, since
+$(1+|\xi|)^{-3}$ is integrable. On the fixed disk the resulting
+representatives all agree with $bf$. Thus $bf$ is analytic there,
+and so is $f$.
+\end{proof}
+

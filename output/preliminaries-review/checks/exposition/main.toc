@@ -1,0 +1,52 @@
+\contentsline {section}{\tocsection {}{1}{Introduction}}{1}{section.1}%
+\contentsline {subsection}{\tocsubsection {}{1.1}{Strategy of the proof}}{4}{subsection.1.1}%
+\contentsline {section}{\tocsection {}{2}{Preliminaries}}{4}{section.2}%
+\contentsline {subsection}{\tocsubsection {}{2.1}{Riemannian metrics and conformal classes}}{4}{subsection.2.1}%
+\contentsline {subsection}{\tocsubsection {}{2.2}{Geodesic flow and conjugate points}}{5}{subsection.2.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.2.1}{Geodesic variations and Jacobi fields}}{6}{subsubsection.2.2.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.2.2}{Conjugate times and the space of metrics}}{7}{subsubsection.2.2.2}%
+\contentsline {subsection}{\tocsubsection {}{2.3}{Probability measures and weak convergence}}{8}{subsection.2.3}%
+\contentsline {subsection}{\tocsubsection {}{2.4}{Periodic orbits and orbital measures}}{8}{subsection.2.4}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.4.1}{Comparing metrics on a fixed bundle}}{9}{subsubsection.2.4.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.4.2}{Orbital measures and the Liouville probability}}{9}{subsubsection.2.4.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.4.3}{Weak limits under metric variation}}{10}{subsubsection.2.4.3}%
+\contentsline {subsection}{\tocsubsection {}{2.5}{Linearized dynamics of periodic orbits}}{11}{subsection.2.5}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.5.1}{Poincar\'e return maps}}{11}{subsubsection.2.5.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.5.2}{Linearization and multipliers}}{13}{subsubsection.2.5.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.5.3}{Hyperbolic and elliptic periodic orbits}}{13}{subsubsection.2.5.3}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.5.4}{Nondegeneracy at a marked period}}{14}{subsubsection.2.5.4}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.5.5}{Isolation of periodic orbits}}{14}{subsubsection.2.5.5}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.5.6}{Persistence under metric perturbations}}{15}{subsubsection.2.5.6}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.5.7}{Normal holonomy and degeneracy}}{16}{subsubsection.2.5.7}%
+\contentsline {subsection}{\tocsubsection {}{2.6}{The volume spectrum}}{17}{subsection.2.6}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.6.1}{Cycles and fillings}}{17}{subsubsection.2.6.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.6.2}{Sweepouts}}{18}{subsubsection.2.6.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.6.3}{The min--max value}}{18}{subsubsection.2.6.3}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.6.4}{Widths on a surface}}{18}{subsubsection.2.6.4}%
+\contentsline {section}{\tocsection {}{3}{Choosing closed geodesics by a conformal variation}}{19}{section.3}%
+\contentsline {subsection}{\tocsubsection {}{3.1}{Selecting a closed geodesic for a single test function}}{20}{subsection.3.1}%
+\contentsline {subsection}{\tocsubsection {}{3.2}{From individual tests to a single measure}}{25}{subsection.3.2}%
+\contentsline {section}{\tocsection {}{4}{Rigidity in the presence of conjugate points}}{27}{section.4}%
+\contentsline {subsection}{\tocsubsection {}{4.1}{A Jacobi field and one-sided Fourier series}}{27}{subsection.4.1}%
+\contentsline {subsection}{\tocsubsection {}{4.2}{Strict positivity on the conjugate region}}{29}{subsection.4.2}%
+\contentsline {subsection}{\tocsubsection {}{4.3}{What an isolated periodic orbit detects}}{30}{subsection.4.3}%
+\contentsline {section}{\tocsection {}{5}{Intersection geometry and angular rigidity}}{31}{section.5}%
+\contentsline {subsection}{\tocsubsection {}{5.1}{Short arcs}}{31}{subsection.5.1}%
+\contentsline {subsection}{\tocsubsection {}{5.2}{An intersection identity}}{32}{subsection.5.2}%
+\contentsline {section}{\tocsection {}{6}{Geodesic currents}}{34}{section.6}%
+\contentsline {subsection}{\tocsubsection {}{6.1}{The endpoint map}}{34}{subsection.6.1}%
+\contentsline {subsection}{\tocsubsection {}{6.2}{Pushing invariant measures to endpoints}}{36}{subsection.6.2}%
+\contentsline {subsection}{\tocsubsection {}{6.3}{Intersection and length}}{36}{subsection.6.3}%
+\contentsline {subsection}{\tocsubsection {}{6.4}{When the periodic closure is convex}}{37}{subsection.6.4}%
+\contentsline {section}{\tocsection {}{7}{Approximation by periodic orbits}}{39}{section.7}%
+\contentsline {subsection}{\tocsubsection {}{7.1}{One test at the original metric}}{39}{subsection.7.1}%
+\contentsline {subsection}{\tocsubsection {}{7.2}{A common set of metrics for all targets}}{40}{subsection.7.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{7.2.1}{Hyperbolicity in the relative interior}}{40}{subsubsection.7.2.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{7.2.2}{A single residual set}}{41}{subsubsection.7.2.2}%
+\contentsline {subsection}{\tocsubsection {}{7.3}{Prescribing jets of the metric}}{41}{subsection.7.3}%
+\contentsline {section}{\tocsection {}{8}{Equidistribution, closing and examples}}{42}{section.8}%
+\contentsline {subsection}{\tocsubsection {}{8.1}{The endpoint of a perturbed geodesic}}{42}{subsection.8.1}%
+\contentsline {subsection}{\tocsubsection {}{8.2}{Prescribing a ray}}{43}{subsection.8.2}%
+\contentsline {subsection}{\tocsubsection {}{8.3}{Why periodic density alone is insufficient}}{44}{subsection.8.3}%
+\contentsline {section}{\tocsection {Appendix}{A}{A selection principle for critical values}}{45}{appendix.A}%
+\contentsline {section}{\tocsection {Appendix}{}{References}}{47}{section*.3}%

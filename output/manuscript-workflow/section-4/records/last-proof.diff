@@ -1,0 +1,13 @@
+diff --git a/sections/04-rigidity/50-density.tex b/sections/04-rigidity/50-density.tex
+index d6cdd8b..bffcb21 100644
+--- a/sections/04-rigidity/50-density.tex
++++ b/sections/04-rigidity/50-density.tex
+@@ -133,7 +133,7 @@ The two tails of the orbit of $q$ return to $\Sigma$ arbitrarily
+ close to $z$. Choose $t_s>0$ and $t_u<0$ so that
+ \[
+  \geoflow{g}{t_s}q\in W^s_{\mathrm{loc}}(z),\qquad
+- \geoflow{g}{t_u}q\in W^u_{\mathrm{loc}}(z).
++ \geoflow{g}{t_u}q\in W^u_{\mathrm{loc}}(z),
+ \]
+ with both points in the interiors of the respective arcs.
+ To reach $D$ from them we flow for times $-t_s$

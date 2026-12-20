@@ -1,0 +1,27 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{proofnote}[2026/12/19 Companion research notes]
+\RequirePackage[T1]{fontenc}
+\RequirePackage{lmodern,amsmath,amssymb,mathtools,mathrsfs,microtype,xcolor}
+\RequirePackage[letterpaper,hmargin=1.13in,vmargin=1in,headheight=14pt,footskip=28pt]{geometry}
+\RequirePackage[colorlinks,bookmarksnumbered]{hyperref}
+\definecolor{ReferenceBlue}{HTML}{175995}
+\hypersetup{linkcolor=ReferenceBlue,citecolor=ReferenceBlue,urlcolor=ReferenceBlue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\weak}{\rightharpoonup}
+\newcommand{\BL}{\mathrm{BL}}
+\newcommand{\TV}{\mathrm{TV}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+\newcommand{\notecredit}{\par\medskip\noindent{\color{ReferenceBlue}\small\textsc{Independent research draft}\quad
+Companion to the full draft of \emph{A $C^\infty$-closing lemma and equidistribution of closed geodesics on surfaces}.}\par\medskip}
+\urlstyle{same}
+\endinput

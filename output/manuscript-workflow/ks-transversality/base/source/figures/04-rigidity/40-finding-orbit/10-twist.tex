@@ -1,0 +1,108 @@
+% Two parallel disks depict the same section before and after one step.
+% Write u=r/R. The auxiliary surface has parameters (u,t) in [0,1]^2.
+% Its polar angle in degrees is -57 + t (50 sqrt(2) + a u^2).
+% The orthographic projection is (x,y,z) -> (x,.41 y + z).
+\begingroup
+\definecolor{TwBlue}{HTML}{265A86}
+\definecolor{TwRed}{HTML}{97312C}
+\definecolor{TwGreen}{HTML}{246B63}
+\definecolor{TwCool}{HTML}{86C2EA}
+\definecolor{TwWarm}{HTML}{EF8975}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,
+   line cap=round,line join=round,inner sep=1bp,
+   rim/.style={TwBlue,line width=.63bp},
+   gridline/.style={TwBlue,opacity=.56,line width=.25bp},
+   before/.style={black!85,dash pattern=on 3bp off 2bp,line width=.83bp},
+   after/.style={TwRed,line width=1.29bp},
+   pathline/.style={TwRed,line width=.69bp},
+   dot/.style={circle,fill=black,draw=white,inner sep=0pt,
+               line width=.38bp,minimum size=3.15bp},
+   disk/.style={top color=TwCool!40,bottom color=TwCool!90,opacity=.51},
+   panel/.style={anchor=base}]
+  \def\Rdisk{65}
+  \def\lift{84}
+  \def\startangle{-57}
+  \def\turnangle{70.71068}
+  \def\rayX#1#2{\Rdisk*(#1)*cos(\startangle+(#2)*(\turnangle+\extra*(#1)^2))}
+  \def\rayY#1#2{\lift*(#2)+.41*\Rdisk*(#1)*sin(\startangle+(#2)*(\turnangle+\extra*(#1)^2))}
+  \newcommand{\twDisk}[1]{%
+    \begin{scope}[shift={(0,#1)},yscale=.41]
+      \shade[disk] (0,0) circle (65bp);
+      \foreach \t in {0,30,...,150}
+        \draw[gridline,opacity=.28] (\t:\Rdisk) -- (\t+180:\Rdisk);
+      \foreach \r in {.32,.56,.78}
+        \draw[gridline] (0,0) circle ({\r*\Rdisk});
+      \draw[rim] (0,0) circle (65bp);
+    \end{scope}}
+  \foreach \offset/\extra in {0/0,151/98}{
+    \begin{scope}[shift={(\offset,0)}]
+      \twDisk{0}
+      \draw[black!42,densely dotted] (0,0) -- (0,\lift);
+      % Rule the swept radius with its intermediate positions.
+      \foreach \j in {0,...,7}{
+        \pgfmathsetmacro{\fromT}{\j/8}
+        \pgfmathsetmacro{\toT}{(\j+1)/8}
+        \path[fill=TwWarm,fill opacity=.39]
+          plot[variable=\u,domain=0:1,samples=19] ({\rayX{\u}{\fromT}},{\rayY{\u}{\fromT}})
+          -- plot[variable=\t,domain=\fromT:\toT,samples=9] ({\rayX{1}{\t}},{\rayY{1}{\t}})
+          -- plot[variable=\u,domain=1:0,samples=19] ({\rayX{\u}{\toT}},{\rayY{\u}{\toT}})
+          -- cycle;}
+      \foreach \t in {.125,.25,...,.875}
+        \draw[TwRed,opacity=.53,line width=.28bp]
+          plot[variable=\u,domain=0:1,samples=22] ({\rayX{\u}{\t}},{\rayY{\u}{\t}});
+      \foreach \u in {.32,.56,.78}
+        \draw[TwRed,opacity=.64,line width=.38bp]
+          plot[variable=\t,domain=0:1,samples=36] ({\rayX{\u}{\t}},{\rayY{\u}{\t}});
+      \draw[pathline] plot[variable=\t,domain=0:1,samples=60] ({\rayX{1}{\t}},{\rayY{1}{\t}});
+      \draw[before] (0,0) -- ({\rayX{1}{0}},{\rayY{1}{0}});
+      \node[dot,label=left:$O$] at (0,0) {};
+      \twDisk{\lift}
+      \draw[black!60,densely dashed,line width=.53bp]
+        (0,\lift) -- ({\Rdisk*cos(\startangle)},{\lift+.41*\Rdisk*sin(\startangle)});
+      \draw[after] plot[variable=\u,domain=0:1,samples=82] ({\rayX{\u}{1}},{\rayY{\u}{1}});
+      \node[dot] at (0,\lift) {};
+      \foreach \u in {.56,1}{
+        \node[dot] at ({\rayX{\u}{0}},{\rayY{\u}{0}}) {};
+        \node[dot] at ({\rayX{\u}{1}},{\rayY{\u}{1}}) {};
+        \draw[TwRed,line width=.8bp,-latex]
+          plot[variable=\t,domain=.34:.55,samples=16] ({\rayX{\u}{\t}},{\rayY{\u}{\t}});}
+      \begin{scope}[shift={(0,\lift)},yscale=.41]
+        \draw[black!86,line width=.58bp,-latex]
+          (-57:50.7) arc [start angle=-57,end angle={\startangle+\turnangle+\extra*.78^2},radius=50.7bp];
+      \end{scope}
+      \ifnum\extra=0
+        \node[fill=white,fill opacity=.76,text opacity=1,inner sep=.25bp] at (39,78) {$\beta$};
+      \fi
+    \end{scope}}
+  \node[panel] at (0,-46) {(a) Rigid rotation};
+  \node[panel] at (151,-46) {(b) Nonlinear twist};
+  \node at (0,124) {$b=0$};
+  \node at (151,124) {$b>0$};
+  % The same annulus in z and w=sqrt(q)z, with q=9 for scale.
+  \begin{scope}[shift={(302,0)}]
+    \twDisk{0}
+    \foreach \height/\rad in {0/19,84/57}{
+      \begin{scope}[shift={(0,\height)},yscale=.41]
+        \shade[even odd rule,top color=TwWarm!48,bottom color=TwWarm!85,opacity=.72]
+          (0,0) circle (\rad bp) (0,0) circle ({\rad/sqrt(5)});
+        \draw[pathline] (0,0) circle (\rad bp);
+        \draw[pathline] (0,0) circle ({\rad/sqrt(5)});
+      \end{scope}
+      \node[dot] at (0,\height) {};
+    }
+    \begin{scope}[shift={(0,84)},yscale=.41]
+      \foreach \t in {0,30,...,330}
+        \draw[TwRed,line width=.24bp,opacity=.47] (\t:{57/sqrt(5)}) -- (\t:57);
+      \draw[TwRed,line width=.28bp,opacity=.51] (0,0) circle (41bp);
+    \end{scope}
+    \draw[TwGreen,densely dashed] (-19,0) -- (-57,84);
+    \draw[TwGreen,densely dashed] (19,0) -- (57,84);
+    \draw[TwGreen,line width=.9bp] (0,13) -- (0,34);
+    \draw[TwGreen,line width=.9bp,-latex] (0,48) -- (0,58);
+    \node at (0,41) {$w=\sqrt q\,z$};
+    \node at (0,124) {$qb r^2/2=bs$};
+    \node[fill=white,fill opacity=.82,text opacity=1] at (0,-17) {$r\asymp q^{-1/2}$};
+    \node[panel] at (0,-46) {(c) Rescaling};
+  \end{scope}
+\end{tikzpicture}%
+\endgroup

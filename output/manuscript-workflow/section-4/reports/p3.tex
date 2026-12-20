@@ -1,0 +1,31 @@
+\Title{cases}{周期轨道何时可以直接保留}{§§4.4.1–4.4.2 \quad / \quad 分类依据、非线性扭转与截断模型的边界}
+\Block{推论 3.2 和命题 4.4 之间还缺什么}{第 23–25 页}
+\para{对 $\mathcal C$ 中已有底面均布序列的度量，推论 3.2 给出 $\mathcal K_g$ 内的一条周期轨道。命题 4.4 要求它是双曲的。因此在任意给定的非空开集中选度量时，同时要求底面均布和适用于所有周期轨道的动力学性质。}
+\sample{\oldtag}{The first condition leaves two possibilities. The multipliers are reciprocal since the return preserves area.}
+\sample{\newtag}{Condition (i) applies both to the orbit supplied by Corollary~3.2 and to any nearby periodic orbit, even one of much longer period.}
+\para{截面保面积给 $\lambda_1\lambda_2=1$。定义 4.5(i) 对所有迭代排除乘子 $1$，由此逐类判断。定义 4.5(ii) 要求已存在的稳定与不稳定流形交点横截，存在性留给 §4.5.1。}
+\begin{tabularx}{\linewidth}{@{}L{34mm}YY@{}}
+\thd{乘子情形}&\thd{如何判断}&\thd{后续处理}\\\midrule
+实重根 $\pm1$ &一次或二次迭代退化，与 Jordan 形无关。&排除。包括抛物情形。\\[2pt]
+相异实根 &互逆，$|\lambda_1|<1<|\lambda_2|$，可以同为负数。&保留原双曲轨道。\\[2pt]
+有理椭圆型 &若 $\beta/(2\pi)=p/q$，则 $e^{iq\beta}=1$。&第 $q$ 次迭代退化，排除。\\[2pt]
+无理椭圆型 &线性旋转的任何正整数幂只固定原点。&转向给定返回映射的非线性项。\\
+\end{tabularx}
+\Block{扭转来自给定映射的三次项}{第 25–26 页}
+\[
+ \Phi(z)=e^{i(\beta+b|z|^2/2)}z+O(|z|^4)
+ = e^{i\beta}z+\tfrac{ib}{2}e^{i\beta}|z|^2z+O(|z|^4).
+\]
+\para{无理性排除共振。扭转系数 $b\ne0$ 另由 \href{https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n2-p01-p.pdf\#page=5}{Contreras 的泛型定理}给出，见定理 4.6。没有为获得扭转而再次扰动度量。在截断模型中，$I=r^2/2$，单步角增量 $\Delta\theta=\beta+bI$ 对 $I$ 的导数恰为 $b$。}
+\vspace{6pt}
+\noindent\begin{minipage}[c]{.56\linewidth}
+\includegraphics[width=\linewidth]{../final/figure-13.pdf}
+\end{minipage}\hfill\begin{minipage}[c]{.414\linewidth}
+\ty{\topic{半径如何趋零}\quad $q$ 步转过 $p$ 圈要求}
+\[
+ r^2=\frac{2}{b}\left(\frac{2\pi p}{q}-\beta\right).
+\]
+\ty{$b>0$ 时从上方，$b<0$ 时从下方用有理数逼近 $\beta/(2\pi)$。但共振圆被逐点固定，切向乘子是 $1$。这只定位了候选尺度。恢复余项后，还要同时证明周期点的存在与双曲性。}
+\end{minipage}
+\Block{两幅对照图的使用范围}{图 9 在第 19 页，图 12 在第 24 页}
+\ty{图 9 用空心、实心标记 $v$ 与 $Av$。右侧环面属于纯旋转模型。图 12 的两行有相同的局部截痕，左侧的周期轨道才区分同宿和异宿。图 (a)、(d) 只说画出的弧不相交。图 (e) 给出判据所需的横截情形。}

@@ -1,13 +1,108 @@
-\subsection{Orbital measures and invariant probabilities}\label{sec:measures}
+\subsection{Periodic orbits and orbital measures}\label{sec:measures}
 
-Let $\gamma$ be a unit-speed closed $g$-geodesic of period $T=mT_0$.
-In \eqref{eq:orbits} each of the $m$ traversals contributes the same
-integral. Thus $\posorb\gamma$ and $\symorb\gamma$ are unchanged
-by iteration, whereas $\orbmeas\gamma$ has mass $mT_0$.
+A vector $z\in S^gM$ is \emph{periodic} if $\geoflow gt z=z$ for
+some $t>0$. Its orbit is the tangent lift of a unit-speed closed
+$g$-geodesic.
 
-For distributions on compact manifolds we use the same duality
-$(F\push m)(\varphi)=m(\varphi\circ F)$ as for measures, with smooth maps
-and smooth tests.
+\begin{definition}[Primitive closed geodesics]\label{def:primitive}
+Let $\gamma$ be a unit-speed closed $g$-geodesic. Its
+\emph{primitive period} is
+\[
+ T:=\min\{t>0:(\gamma(t),\dot\gamma(t))
+                  =(\gamma(0),\dot\gamma(0))\}.
+\]
+We call the period specified by the parametrization of $\gamma$
+its \emph{marked period}. We say that $\gamma$ is \emph{primitive}
+if its marked period is $T$.
+\end{definition}
+The return times form a closed subgroup of $\R$, and the unit
+speed condition excludes arbitrarily small positive returns.
+Thus the marked period is $mT$ for some integer $m\geq1$, and
+$\gamma:\R/(mT\mathbb Z)\to M$ traverses its primitive orbit
+exactly $m$ times.
+A closed geodesic is \emph{simple} if it is an embedding of its
+parameter circle into $M$. A primitive geodesic may have
+self-intersections, since a return to the same point need not
+restore the initial velocity.
+
+\subsubsection{Comparing metrics on a fixed bundle}
+A unit vector for $g$ need not have unit length for $h$.
+Its positive ray, however, has a unique unit representative for
+each metric. Keeping the ray also keeps the direction of travel.
+
+\begin{notation}[Comparing unit bundles]\label{not:rays}
+Write $\Rays=(TM\setminus 0)/\R_{>0}$ for the bundle of positive
+rays. The identifications and changes of representative are
+\[
+ \begin{aligned}
+ \raymap g:S^gM&\longrightarrow\Rays,
+ & (x,v)&\longmapsto(x,[v]),\\
+ \radial gh=(\raymap h)^{-1}\circ\raymap g:S^gM&\longrightarrow S^hM,
+ & (x,v)&\longmapsto(x,v/|v|_h).
+ \end{aligned}
+\]
+For measures $m_j$ on $S^{g_j}M$ and $m$ on $S^gM$, weak
+convergence on varying bundles means
+\[
+ (\raymap{g_j})\push m_j\weak(\raymap g)\push m
+ \quad\text{on }\Rays.
+\]
+\end{notation}
+
+Projection and reversal are the same on this common space for
+all metrics (Figure~\ref{fig:radial}). We also write $\geoflow gt$
+for $\raymap g\circ\geoflow gt\circ(\raymap g)^{-1}$ on $\Rays$.
+This flow still depends on $g$.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/radial}
+\caption{The two unit representatives of a positive ray can
+have different lengths in a fixed frame. Projection to $M$
+commutes with passage to rays. The bottom formula compares the
+pushforwards of probabilities on varying bundles.}
+\label{fig:radial}
+\end{figure}
+
+
+\subsubsection{Orbital measures and the Liouville probability}
+Let $\gamma$ have primitive period $T$ and marked period $mT$,
+and put $z=(\gamma(0),\dot\gamma(0))$. In the notation of
+\eqref{eq:orbits}, the two orbital measures act on a continuous
+function $\varphi$ on $S^gM$ by
+\[
+ \begin{aligned}
+ \posorbmeas\gamma(\varphi)
+ &=\int_0^{mT}\varphi(\geoflow gt z)\,\dd t
+   =m\int_0^T\varphi(\geoflow gt z)\,\dd t,\\
+ \orbmeas\gamma(\varphi)
+ &=\tfrac12\bigl(\posorbmeas\gamma(\varphi)
+              +\posorbmeas\gamma(\varphi\circ R)\bigr).
+ \end{aligned}
+\]
+Both have mass $mT=\Len g(\gamma)$. Dividing by this length
+gives $\posorb\gamma$ and $\symorb\gamma$, which are unchanged
+by iteration.
+
+For comparison, the Liouville measure assigns uniform angular
+measure to each fiber. In a local orthonormal frame,
+\[
+ \dd\Liouville g=\areaform g\,\dd\theta,\qquad
+ \dd\LiouvilleProb g=\frac{\dd\Liouville g}{2\pi\Ar g}
+                    =\AreaProbElement g\,\frac{\dd\theta}{2\pi}.
+\]
+Here $\dd\theta$ denotes angular length, invariant under rotations
+and reflections, so these expressions also apply on a nonorientable
+surface. Liouville's theorem gives flow invariance. Reversal
+shifts the angle by $\pi$ and hence preserves both measures.
+Integration over the circle gives
+\[
+ \pi\push\Liouville g=2\pi\,\areaform g,\qquad
+ \pi\push\LiouvilleProb g=\AreaProbElement g.
+\]
+
+We separate the three conditions just verified, since the projection
+alone only specifies how mass is distributed on the surface.
 
 \begin{definition}[Invariant probabilities]\label{def:admissible}
 In $\Prob(S^gM)$ put
@@ -19,11 +114,10 @@ In $\Prob(S^gM)$ put
  \end{aligned}
 \]
 \end{definition}
-In orthonormal angle coordinates $\dd\Liouville g=\areaform g\,\dd\theta$.
-Liouville's theorem gives flow invariance, and the shift by $\pi$
-in the angle preserves angular measure. Integrating over a fiber
-gives $\pi\push\Liouville g=2\pi\,\areaform g$, so
-$\LiouvilleProb g\in\AreaLifts_g$.
+Thus $\LiouvilleProb g\in\AreaLifts_g$. For distributions on
+compact manifolds we use the same duality
+$(F\push m)(\varphi)=m(\varphi\circ F)$ as for measures, with
+smooth maps and smooth tests.
 
 \begin{lemma}[Projection of orbital probabilities]\label{lem:orbit-projection}
 For every oriented unit-speed closed $g$-geodesic $\gamma$,
@@ -46,44 +140,44 @@ from \eqref{eq:orbits} and the unit-speed parametrization.
 \end{proof}
 
 \begin{definition}[Equidistribution]\label{def:equidistribution}
-For oriented closed geodesics of positive lengths $L_j=\Len g(\gamma_j)$,
-write
+Let $(\gamma_j)_{j\geq1}$ be a sequence of oriented closed
+$g$-geodesics. Weighting the first $N$ orbits by their lengths gives
+the oriented and symmetrized probabilities
 \[
- m_N^+=\frac{\sum_{j\le N}L_j\posorb{\gamma_j}}{\sum_{j\le N}L_j},
- \qquad m_N=\frac{m_N^++R\push m_N^+}{2}
-           =\frac{\sum_{j\le N}\orbmeas{\gamma_j}}{\sum_{j\le N}L_j}.
+ \OrientedAverage N:=
+ \frac{\displaystyle\sum_{j=1}^N\posorbmeas{\gamma_j}}
+      {\displaystyle\sum_{j=1}^N\Len g(\gamma_j)},
+ \qquad
+ \SymAverage N:=\frac{\OrientedAverage N+R\push\OrientedAverage N}{2}
+ =\frac{\displaystyle\sum_{j=1}^N\orbmeas{\gamma_j}}
+       {\displaystyle\sum_{j=1}^N\Len g(\gamma_j)}.
 \]
-We call the sequence equidistributed on $M$ if
-$\pi\push m_N\weak\AreaProbElement g$. Equidistribution of the
-oriented or symmetrized lifts means convergence to $\LiouvilleProb g$
-of $m_N^+$ or $m_N$, respectively. For individual oriented orbits
-we require $\posorb{\gamma_j}\weak\LiouvilleProb g$.
+We distinguish the following four notions of equidistribution.
+\[
+ \begin{aligned}
+ \pi\push\SymAverage N&\weak\AreaProbElement g
+   &&\text{(equidistribution on $M$)},\\
+ \SymAverage N&\weak\LiouvilleProb g
+   &&\text{(symmetrized equidistribution)},\\
+ \OrientedAverage N&\weak\LiouvilleProb g
+   &&\text{(oriented equidistribution)},\\
+ \posorb{\gamma_j}&\weak\LiouvilleProb g
+   &&\text{(individual oriented equidistribution)}.
+ \end{aligned}
+\]
 \end{definition}
-By Lemma~\ref{lem:orbit-projection}, $\pi\push m_N^+=\pi\push m_N$. The two sequences in
+The first three limits concern the first $N$ orbits together as
+$N\to\infty$. The last concerns a single orbit at a time as $j\to\infty$.
+By Lemma~\ref{lem:orbit-projection},
+$\pi\push\OrientedAverage N=\pi\push\SymAverage N$ for every $N$.
+The two sequences in
 Figure~\ref{fig:sampling} show why knowing this projection alone
 can leave the angular distribution undetermined.
 
-\begin{notation}[Comparing unit bundles]\label{not:rays}
-The map $\raymap g:S^gM\to\Rays$, $(x,v)\mapsto(x,[v])$ identifies each $S^gM$ with $\Rays$.
-Changing representatives as in Figure~\ref{fig:radial} gives
-\[
- \radial gh:S^gM\longrightarrow S^hM,\qquad
- (x,v)\longmapsto (x,v/|v|_h).
-\]
-Weak convergence on varying bundles means convergence of the
-pushforwards on $\Rays$ against every continuous test.
-\end{notation}
-
-\begin{figure}[!htb]
-\centering
-\input{figures/radial}
-\caption{The two unit representatives of a positive ray can
-have different lengths in a fixed frame. Projection to $M$
-commutes with passage to rays. The bottom formula compares the
-pushforwards of probabilities on varying bundles.}
-\label{fig:radial}
-\end{figure}
-
+\subsubsection{Weak limits under metric variation}
+A limit of invariant probabilities must be tested against the
+flow of the limiting metric. The next lemma explains why one
+can pass to that flow even though the test functions then vary.
 
 \begin{lemma}[Weak limits]\label{lem:closed-graph}
 Let $g_j\to g$ smoothly and let probabilities $m_j$ on $S^{g_j}M$

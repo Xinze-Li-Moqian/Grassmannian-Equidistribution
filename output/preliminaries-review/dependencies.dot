@@ -1,0 +1,26 @@
+digraph section2 {
+graph[bgcolor="white", rankdir=TB, pad=.28, ranksep=0.44,nodesep=.2, fontname="Helvetica",label="Section 2   /   Mathematical dependencies", labelloc=t, fontsize=19, fontcolor="#153b5c"];
+node [shape=box, style="rounded,filled", color="#44789d", fillcolor="#edf5fa", fontname="Helvetica",fontsize=11,margin="0.14,0.09",fontcolor="#163a58"];
+edge [color="#6b889e", arrowsize=.6, penwidth=1.1];
+metrics[label="§2.1   Metrics and classes\nRelative topology · Baire"];
+flow[label="§2.2   Geodesic flow\nReversal · geodesic variations"];
+prob[label="§2.3   Weak convergence\nCompactness · pushforward"];
+jac[label="Def. 2.3  /  (2.1)\nJacobi fields · scalar ODE"];
+reg[label="2.4–2.5\nConjugate region · open sets"];
+orb[label="2.8–2.9\nPeriods · positive rays"];
+meas[label="2.10–2.13\nOrbital measures · projection · limits"];
+ret[label="2.14–2.18\nReturn maps · multipliers\nMarked periods · isolation"];
+hol[label="2.20–2.21\nNormal holonomy\nSigned boundary data"];
+per[label="2.19\nPersistence of marked returns\nContinuity of orbital measures"];
+width[label="§2.6   Volume spectrum\nCycles · sweepouts · widths\n2.24–2.26",fillcolor="#fff4db",color="#b38e4a"];
+node[fillcolor="#e4f4ed",color="#45806b",fontcolor="#1a5140"];
+sel[label="§3   Selection within a class\nOpenness · density · separation"];
+rig[label="§4   Rigidity\nConjugate points"];
+cur[label="§§5–7   Angular rigidity\nCurrents · approximation"];
+end[label="§8   Equidistribution and closing"];
+{rank=same; metrics; flow; prob}
+flow -> {jac orb}; metrics -> {reg orb width}; jac -> {reg hol}; orb -> {ret meas}; prob -> meas;
+ret -> {per hol}; meas -> per;
+{per hol width meas} -> sel;
+{reg ret sel} -> rig; {meas hol per reg} -> cur; {rig cur sel} -> end;
+}

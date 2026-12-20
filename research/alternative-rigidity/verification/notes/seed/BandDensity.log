@@ -1,0 +1,2 @@
+'Grassmannian.NoWidth.Band.central_singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.Band.no_bounded_density' depends on axioms: [propext, Classical.choice, Quot.sound]

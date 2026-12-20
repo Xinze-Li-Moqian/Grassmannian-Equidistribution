@@ -1,0 +1,40 @@
+\contentsline {section}{\tocsection {}{1}{Introduction}}{1}{section.1}%
+\contentsline {subsection}{\tocsubsection {}{1.1}{Strategy of the proof}}{4}{subsection.1.1}%
+\contentsline {section}{\tocsection {}{2}{Preliminaries}}{4}{section.2}%
+\contentsline {subsection}{\tocsubsection {}{2.1}{Riemannian metrics and conformal classes}}{4}{subsection.2.1}%
+\contentsline {subsection}{\tocsubsection {}{2.2}{Geodesic flow and conjugate points}}{5}{subsection.2.2}%
+\contentsline {subsection}{\tocsubsection {}{2.3}{Probability measures and weak convergence}}{6}{subsection.2.3}%
+\contentsline {subsection}{\tocsubsection {}{2.4}{Periodic orbits and orbital measures}}{7}{subsection.2.4}%
+\contentsline {subsection}{\tocsubsection {}{2.5}{Linearized dynamics of periodic orbits}}{9}{subsection.2.5}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.5.1}{Poincar\'e return maps}}{9}{subsubsection.2.5.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.5.2}{Linearization and multipliers}}{11}{subsubsection.2.5.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.5.3}{Nondegeneracy at a marked period}}{12}{subsubsection.2.5.3}%
+\contentsline {subsubsection}{\tocsubsubsection {}{2.5.4}{Isolation of periodic orbits}}{13}{subsubsection.2.5.4}%
+\contentsline {subsection}{\tocsubsection {}{2.6}{The volume spectrum}}{16}{subsection.2.6}%
+\contentsline {section}{\tocsection {}{3}{Choosing closed geodesics by a conformal variation}}{17}{section.3}%
+\contentsline {subsection}{\tocsubsection {}{3.1}{Selecting a closed geodesic for a single test function}}{18}{subsection.3.1}%
+\contentsline {subsection}{\tocsubsection {}{3.2}{From individual tests to a single measure}}{23}{subsection.3.2}%
+\contentsline {section}{\tocsection {}{4}{Rigidity in the presence of conjugate points}}{25}{section.4}%
+\contentsline {subsection}{\tocsubsection {}{4.1}{A Jacobi field and one-sided Fourier series}}{25}{subsection.4.1}%
+\contentsline {subsection}{\tocsubsection {}{4.2}{Strict positivity on the conjugate region}}{26}{subsection.4.2}%
+\contentsline {subsection}{\tocsubsection {}{4.3}{What an isolated periodic orbit detects}}{27}{subsection.4.3}%
+\contentsline {section}{\tocsection {}{5}{Intersection geometry and angular rigidity}}{29}{section.5}%
+\contentsline {subsection}{\tocsubsection {}{5.1}{Short arcs}}{29}{subsection.5.1}%
+\contentsline {subsection}{\tocsubsection {}{5.2}{An intersection identity}}{30}{subsection.5.2}%
+\contentsline {section}{\tocsection {}{6}{Geodesic currents}}{32}{section.6}%
+\contentsline {subsection}{\tocsubsection {}{6.1}{The endpoint map}}{32}{subsection.6.1}%
+\contentsline {subsection}{\tocsubsection {}{6.2}{Pushing invariant measures to endpoints}}{33}{subsection.6.2}%
+\contentsline {subsection}{\tocsubsection {}{6.3}{Intersection and length}}{34}{subsection.6.3}%
+\contentsline {subsection}{\tocsubsection {}{6.4}{When the periodic closure is convex}}{35}{subsection.6.4}%
+\contentsline {section}{\tocsection {}{7}{Approximation by periodic orbits}}{36}{section.7}%
+\contentsline {subsection}{\tocsubsection {}{7.1}{One test at the original metric}}{37}{subsection.7.1}%
+\contentsline {subsection}{\tocsubsection {}{7.2}{A common set of metrics for all targets}}{38}{subsection.7.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{7.2.1}{Hyperbolicity in the relative interior}}{38}{subsubsection.7.2.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{7.2.2}{A single residual set}}{38}{subsubsection.7.2.2}%
+\contentsline {subsection}{\tocsubsection {}{7.3}{Prescribing jets of the metric}}{39}{subsection.7.3}%
+\contentsline {section}{\tocsection {}{8}{Equidistribution, closing and examples}}{40}{section.8}%
+\contentsline {subsection}{\tocsubsection {}{8.1}{The endpoint of a perturbed geodesic}}{40}{subsection.8.1}%
+\contentsline {subsection}{\tocsubsection {}{8.2}{Prescribing a ray}}{41}{subsection.8.2}%
+\contentsline {subsection}{\tocsubsection {}{8.3}{Why periodic density alone is insufficient}}{42}{subsection.8.3}%
+\contentsline {section}{\tocsection {Appendix}{A}{A selection principle for critical values}}{43}{appendix.A}%
+\contentsline {section}{\tocsection {Appendix}{}{References}}{45}{section*.3}%

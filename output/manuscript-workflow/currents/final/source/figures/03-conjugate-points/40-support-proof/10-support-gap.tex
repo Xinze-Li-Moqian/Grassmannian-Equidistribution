@@ -1,0 +1,62 @@
+% A schematic fiber slice and an unfolded tube of flow coordinates.
+% In the tube, the base of the local flow box is transported, not held fixed.
+\begingroup
+\definecolor{GapBlue}{HTML}{265A86}
+\definecolor{GapRed}{HTML}{AA433B}
+\definecolor{GapGreen}{HTML}{246B63}
+\definecolor{GapMint}{HTML}{8BBEAE}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line cap=round,
+    line join=round,inner sep=1bp,panel/.style={anchor=base}]
+ \begin{scope}[shift={(67,59)}]
+  % The two black arcs are interchanged by velocity reversal.
+  \draw[line width=.57bp,black!58] (0,0) circle (41bp);
+  \foreach \a in {-36,144}
+   \draw[line width=2.5bp] (\a:41) arc[start angle=\a,delta angle=72,radius=41bp];
+  \draw[GapGreen,line width=2.6bp] (74:41) arc[start angle=74,end angle=106,radius=41bp];
+  \draw[GapGreen,line width=1.58bp,dash pattern=on 2.4bp off 2.1bp]
+    (254:41) arc[start angle=254,end angle=286,radius=41bp];
+  \draw[GapGreen,thin] (78:43)--(20,51)--(25,51) node[right] {$\supp\psi$};
+  \draw[GapGreen,thin] (282:43)--(20,-50)--(25,-50) node[right] {$R(\supp\psi)$};
+  \draw[-latex,line width=.7bp] (98:30) arc[start angle=98,end angle=146,radius=30bp]
+    node[below right=1bp] {$V$};
+  \node at (0,0) {$S_x^gM$};
+  \draw[thin] (195:43)--(-51,-33) node[below] {$\supp\mu$};
+ \end{scope}
+ \node[panel] at (67,-10) {(a) A gap in a fiber};
+ % Orthographic projection in flow coordinates followed by a small shear.
+ \begin{scope}[shift={(160,43)},cm={1,.115,0,1,(0,0)}]
+  \shade[left color=GapMint!22,right color=GapMint!55] (0,0) ellipse (8bp and 30bp);
+  \shade[top color=GapMint!62,middle color=GapMint!10,bottom color=GapMint!62,opacity=.65]
+     (0,30)--(258,30) arc[start angle=90,end angle=270,x radius=8bp,y radius=30bp]
+     --(0,-30) arc[start angle=270,end angle=90,x radius=8bp,y radius=30bp]--cycle;
+  \draw[GapGreen,line width=.56bp] (0,30)--(258,30) (0,-30)--(258,-30);
+  \draw[GapGreen,line width=.56bp] (0,0) ellipse (8bp and 30bp);
+  \draw[GapGreen,line width=.5bp,densely dashed] (258,-30)
+     arc[start angle=-90,end angle=90,x radius=8bp,y radius=30bp];
+  \draw[GapGreen,line width=.56bp] (258,30)
+     arc[start angle=90,end angle=270,x radius=8bp,y radius=30bp];
+  \foreach \u in {-22,-12,12,22}
+    \draw[GapGreen,line width=.28bp,opacity=.43]
+      ({-8*sqrt(1-(\u/30)^2)},\u)--++(258,0);
+  \foreach \x in {64,134,199}
+    \draw[GapGreen,line width=.34bp,opacity=.6] (\x,30)
+      arc[start angle=90,end angle=270,x radius=8bp,y radius=30bp];
+  \foreach \x/\col/\lab in {26/GapGreen/{\psi},101/black/{\chi_s},168/GapBlue/{\chi_{t_-}},226/GapRed/{\chi_{t_+}}}{
+    \shade[top color=\col!12,bottom color=\col!59,opacity=.75] (\x,0) ellipse (13bp and 16bp);
+    \draw[\col,line width=.72bp] (\x,0) ellipse (13bp and 16bp);
+    \draw[\col,opacity=.68,line width=.39bp] (\x,16)
+      arc[start angle=90,end angle=270,x radius=5bp,y radius=16bp];
+    \draw[\col,opacity=.55,line width=.36bp,densely dashed] (\x,-16)
+      arc[start angle=-90,end angle=90,x radius=5bp,y radius=16bp];
+    \node[\col,below=2bp] at (\x,-31) {$\lab$};
+  }
+  \draw[line width=.8bp,-latex] (-13,0)--(277,0);
+  \foreach \x in {60,130,198}
+    \draw[line width=.87bp,-latex] (\x,0)--++(10,0);
+  \fill (26,0) circle (1.48bp);
+  \node[below=2bp] at (26,0) {$z$};
+  \node at (128,45) {$S^gM\setminus\supp\mu$};
+ \end{scope}
+ \node[panel] at (287,-10) {(b) Transport of the test function};
+\end{tikzpicture}%
+\endgroup

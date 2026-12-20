@@ -1,0 +1,72 @@
+﻿unit,old_paragraph,old_source,old_lines,new_paragraph,new_source,new_lines,comparison,judgment,reason,old_text,new_text,prior_review
+U014,,sections/04-rigidity/40-finding-orbit.tex,,5,sections/04-rigidity/40-finding-orbit.tex,31–33,新增,正文引图,按作者原句在定义 4.5 后第一次引用图 12，点明第二条条件在横截盘上的含义。,,"Figure~\ref{fig:ks-transversality} illustrates the second
+condition on a transverse disk, both for distinct periodic
+orbits and for a single periodic orbit.",
+U014,,sections/04-rigidity/40-finding-orbit.tex,,6,sections/04-rigidity/40-finding-orbit.tex,35–47,新增,新增图 12,作者的 TikZ 保留原貌。图注说明两组局部截痕的来源，区别相交和相切，补充 (e) 到命题 4.4 的回引。,,"\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/40-finding-orbit/05-ks-transversality}
+\caption{The transversality condition for hyperbolic periodic orbits.
+Each disk shows local traces of an unstable manifold (red) and a
+stable manifold (blue) away from the periodic orbits.
+The intersections in (b) and (c) are heteroclinic, those in (e)
+and (f) homoclinic. The Kupka--Smale condition excludes the
+tangencies in (c) and (f). In (a) and (d) the displayed arcs
+are disjoint. Panel (e) shows the transverse homoclinic
+intersection required in Proposition~\ref{prop:analytic}.}
+\label{fig:ks-transversality}
+\end{figure}",
+U014,20,sections/04-rigidity/40-finding-orbit.tex,183–210,22,sections/04-rigidity/40-finding-orbit.tex,201–228,修订,分页,仅以 samepage 保持引理 4.7 中迭代拉回之差的正合性推导连贯，去掉这组排版命令与前版逐字相同。,"On the graph of $h$, the $q$th iterate fixes the angle modulo $2\pi$
+and changes $s$ by
+\[
+ \delta(\theta)=S(\theta,h(\theta))-h(\theta).
+\]
+Thus $\delta(\theta)=0$ precisely when the graph meets its image
+at $(\theta,h(\theta))$, giving a fixed point of $\Phi^q$
+(Figure~\ref{fig:angular-closure}(a)).
+To see why $\delta$ has mean zero, we need an exactness
+statement on the annulus. We obtain it from the disk, where the
+one-form
+\[
+ \lambda_q=s\,\dd\theta=\tfrac q2(x\,\dd y-y\,\dd x)
+\]
+extends across the center and satisfies
+$\dd\lambda_q=q\,\dd x\wedge\dd y$. On a small disk about the
+origin mapped into the coordinate chart, $\Phi^*\lambda_q-\lambda_q$
+is closed by area preservation and hence exact. For large $q$
+the annulus over $J$ and all its first $q$ images lie in this
+disk. Consequently
+\[
+ (\Phi^q)^*\lambda_q-\lambda_q
+ =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+\]
+is exact on the annulus. Along the graph the angle advances by
+the constant $2\pi p$, so the restriction of this form is
+$\delta(\theta)\,\dd\theta$. Integration around the graph gives
+$\int_0^{2\pi}\delta(\theta)\,\dd\theta=0$.","On the graph of $h$, the $q$th iterate fixes the angle modulo $2\pi$
+and changes $s$ by
+\[
+ \delta(\theta)=S(\theta,h(\theta))-h(\theta).
+\]
+Thus $\delta(\theta)=0$ precisely when the graph meets its image
+at $(\theta,h(\theta))$, giving a fixed point of $\Phi^q$
+(Figure~\ref{fig:angular-closure}(a)).
+To see why $\delta$ has mean zero, we need an exactness
+statement on the annulus. We obtain it from the disk, where the
+one-form
+\[
+ \lambda_q=s\,\dd\theta=\tfrac q2(x\,\dd y-y\,\dd x)
+\]
+extends across the center and satisfies
+$\dd\lambda_q=q\,\dd x\wedge\dd y$. On a small disk about the
+origin mapped into the coordinate chart, $\Phi^*\lambda_q-\lambda_q$
+is closed by area preservation and hence exact. \begin{samepage}For large $q$
+the annulus over $J$ and all its first $q$ images lie in this
+disk. Consequently
+\[
+ (\Phi^q)^*\lambda_q-\lambda_q
+ =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+\]
+is exact on the annulus.\end{samepage} Along the graph the angle advances by
+the constant $2\pi p$, so the restriction of this form is
+$\delta(\theta)\,\dd\theta$. Integration around the graph gives
+$\int_0^{2\pi}\delta(\theta)\,\dd\theta=0$.",保留原有写法。

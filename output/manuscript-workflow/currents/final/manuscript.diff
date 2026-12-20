@@ -1,0 +1,760 @@
+diff --git a/figures/05-currents/10-currents/10-endpoints.tex b/figures/05-currents/10-currents/10-endpoints.tex
+index d769d5c..50b6a6a 100644
+--- a/figures/05-currents/10-currents/10-endpoints.tex
++++ b/figures/05-currents/10-currents/10-endpoints.tex
+@@ -37,7 +37,7 @@
+    \begin{scope}[rotate=\alphaC]
+     \draw[R,orbit] (60:51) arc[start angle=150,end angle=210,radius=88.33459bp];
+    \end{scope}
+-   \foreach \a/\markname/\clr in {200/a/B,20/b/B,{\alphaC+60}/c/R,{\alphaC-60}/d/R}{
++   \foreach \a/\markname/\clr in {200/a/B,20/b/B,{\alphaC+60}/a'/R,{\alphaC-60}/b'/R}{
+     \fill[\clr] (\a:51) circle (1.65bp);
+     \node[\clr] at (\a:60) {$\markname$};}
+    \ifnum\k=1
+diff --git a/macros.tex b/macros.tex
+index 9feb4d1..be078d0 100644
+--- a/macros.tex
++++ b/macros.tex
+@@ -31,7 +31,11 @@
+ \newcommand{\Ar}[1]{\mathrm{A}_{#1}}
+ \newcommand{\Len}[1]{\mathrm{L}_{#1}}
+ 
+-% Symmetrized orbital measure, of mass equal to the marked length.
++% Currents on unordered ideal endpoint pairs.
++\newcommand{\LiouvilleCurrent}[1]{\mathcal{L}_{#1}}
++\newcommand{\CountingCurrent}[1]{\eta_{#1}}
++
++% Symmetrized orbital measure, of mass equal to the traversed length.
+ \newcommand{\orbmeas}[1]{\nu_{#1}}
+ 
+ % Each argument is a metric, possibly with a hat or an index.
+diff --git a/references.tex b/references.tex
+index e74eec5..72ffaa8 100644
+--- a/references.tex
++++ b/references.tex
+@@ -34,6 +34,11 @@ Ann. of Math. (2) \textbf{124} (1986), no.~1, 71--158.
+ \href{https://www.math.mcgill.ca/pprzytyc/ends.pdf}{English translation
+ of Chapters IV--VI} by I.~Irmer, P.~Przytycki, and S.~Tapie.
+ 
++\bibitem{BonahonCurrents}
++F.~Bonahon, \emph{The geometry of Teichm\"uller space via geodesic
++currents}, Invent. Math. \textbf{92} (1988), no.~1, 139--162.
++\doi{10.1007/BF01393996}.
++
+ \bibitem{BM}
+ K.~Burns and V.~S.~Matveev,
+ \emph{Open problems and questions about geodesics},
+diff --git a/sections/01-introduction/20-outline.tex b/sections/01-introduction/20-outline.tex
+index 2a247b3..4a05708 100644
+--- a/sections/01-introduction/20-outline.tex
++++ b/sections/01-introduction/20-outline.tex
+@@ -77,11 +77,14 @@ graph property and compactness make this set a $G_\delta$
+ 
+ On $\mathcal O$ we have $\mathcal K_g=\varnothing$. If this
+ open set is nonempty, then $\chi(M)<0$
+-(Section~\ref{sec:minimizers}). For $g\in\mathcal O$ we approximate
+-the Liouville current by positive multiples of single closed-curve
+-currents. Their self-intersection numbers give a lower bound for
+-the mass of pairs of short segments that meet. The upper bound
+-involves the absolute sine of the angle between the segments.
++(Section~\ref{sec:minimizers}). For $g\in\mathcal O$ we choose
++free homotopy classes $c_n$ and weights $w_n>0$ so that the
++weighted counting currents $w_n\CountingCurrent{c_n}$ converge
++to the Liouville current $\LiouvilleCurrent{g}$
++(Definitions~\ref{def:counting-current} and~\ref{def:liouville-current}).
++Their self-intersections give a lower bound for the mass of
++intersecting pairs of short segments. An upper bound involves
++the absolute sine of the angle between the segments.
+ When the limiting orbital measure projects to area, the two
+ bounds force uniform angular measure on almost every fiber
+ (Section~\ref{sec:currents}).
+diff --git a/sections/05-currents/00-opening.tex b/sections/05-currents/00-opening.tex
+index 106cf58..aae6dad 100644
+--- a/sections/05-currents/00-opening.tex
++++ b/sections/05-currents/00-opening.tex
+@@ -1,12 +1,14 @@
+-In the proof of Theorem~\ref{thm:individual} we shall approximate
+-the Liouville current by positive multiples of single closed-curve
+-currents on a surface with $\chi(M)<0$. What does this approximation
+-tell us about the tangent directions of the geodesic representatives?
++For $\chi(M)<0$, the proof of Theorem~\ref{thm:individual}
++uses two measures associated with a closed geodesic. Its counting
++current depends only on the free homotopy class, whereas its
++orbital measure records the tangent directions along the geodesic.
+ 
+-The self-intersection number of each weighted class gives a lower
+-bound for the mass of pairs of short segments that meet. For an
+-upper bound we use the fact that nearly parallel segments can meet
+-only for a narrow range of relative positions.
++We approximate the Liouville current by positive multiples of
++counting currents. For small $s>0$, the mass of pairs of
++intersecting segments of length $s$ is bounded below by $s^2$
++times the self-intersection of the weighted current. For an upper
++bound we use the fact that nearly parallel segments can meet only
++for a narrow range of relative positions.
+ When the limiting orbital measure projects to area, the two bounds
+ force the symmetrized directions to be uniformly distributed on
+ almost every fiber (Proposition~\ref{prop:angular}).
+diff --git a/sections/05-currents/10-currents.tex b/sections/05-currents/10-currents.tex
+index d5d09f8..9ea4e54 100644
+--- a/sections/05-currents/10-currents.tex
++++ b/sections/05-currents/10-currents.tex
+@@ -1,6 +1,7 @@
+ \subsection{Marked lengths and currents}\label{sec:current}
+ For a nontrivial free homotopy class $c$, taken up to inversion,
+-write $\Len{g}(c)$ for its minimum length, counting multiplicity.
++write $\Len{g}(c)$ for its \emph{marked length}, the minimum
++length of a representative, counting multiplicity.
+ 
+ \begin{lemma}\label{lem:minimizing}
+ If $g$ has no conjugate points, every nontrivial class contains a
+@@ -44,76 +45,145 @@ prescribed number $n>4$ of sides and angle $2\pi/n$, we obtain
+ a smooth metric even at the common vertex by the usual isometric
+ side pairings.
+ 
+-An unoriented hyperbolic line in $\widetilde M$ is determined by
+-an unordered pair of distinct points on the ideal boundary circle.
++Write $\Gamma$ for the deck group of $\widetilde M\to M$.
++Let $\mathcal G$ be the space of unordered pairs of distinct points
++of $\partial_\infty\widetilde M$, with the quotient topology.
++We identify each unoriented hyperbolic line with its pair of
++ideal endpoints.
+ 
+-\begin{definition}[Geodesic currents and intersection]\label{def:currents}
+-A \emph{geodesic current} is a deck-invariant Radon measure on
+-this space of unordered pairs. We test convergence against
+-continuous compactly supported functions. The current of a
+-class $c$, also denoted by $c$, counts the distinct lifts of the
+-underlying primitive hyperbolic geodesic, each with its traversal
+-multiplicity.
++\begin{definition}[Geodesic currents and intersection]
++A \emph{geodesic current} on $M$ is a $\Gamma$-invariant positive
++Radon measure on $\mathcal G$.\label{def:currents}
++We test convergence against continuous compactly supported functions
++on $\mathcal G$.\par\nopagebreak
+ 
+-Two pairs are \emph{linked} if their endpoints alternate on the
++Two lines are \emph{linked} if their endpoints alternate on the
+ ideal circle (Figure~\ref{fig:endpoints}(b,c)). For currents
+ $\alpha,\beta$ the \emph{intersection number} $i(\alpha,\beta)$
+ is the $\alpha\otimes\beta$ mass of a Borel fundamental domain
+-for the diagonal deck action on \emph{ordered} pairs of linked
+-unoriented lines.
++for the diagonal action of $\Gamma$ on \emph{ordered} pairs
++of linked lines.
+ \end{definition}
+ 
+-We may choose representatives by the crossing point of the
+-hyperbolic lines. Interchanging the two lines gives a second
+-ordered pair, so a transverse self-crossing counts twice.
+-An $m$-fold traversal multiplies the current by $m$ and its
+-self-intersection number by $m^2$.
+-
+-This description agrees with Bonahon's in terms of transverse
+-measures \cite[Section~4.1]{Bonahon}. A small lifted transversal
+-identifies with an open set of endpoint pairs, and changes of lift
+-act by deck transformations. These charts identify the two weak
+-topologies. By Bonahon
+-\cite[Propositions~4.4 and~4.5]{Bonahon}, positive multiples of
+-single closed-curve currents are dense, and $i$ is continuous,
+-symmetric and bilinear.
+-
+ \begin{figure}[!htb]
+ \centering
+ \input{figures/05-currents/10-currents/10-endpoints}
+ \caption{Ideal endpoints in the Poincar\'e disk.
+ (a) A lifted $g$-geodesic for $g\in\mathcal N$ and its auxiliary
+ hyperbolic line share both endpoints.
+-(b,c) The hyperbolic lines with endpoints $\{a,b\}$ and $\{c,d\}$
++(b,c) The hyperbolic lines with endpoints $\{a,b\}$ and $\{a',b'\}$
+ cross exactly when the pairs are linked.}
+ \label{fig:endpoints}
+ \end{figure}
+ 
+-For nonorientable $M$, regard $\alpha$ as a current $J\alpha$
+-for the orientation subgroup of index two. A fundamental domain for linked pairs upstairs is the union
+-of two translates of one downstairs. Thus $i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta)$.
+-
+-Write $\tau_*$ for the action of the covering involution $\tau$ on
+-currents upstairs. On the representing Radon measures this action
+-is $F_\#$, where $F$ is the map on unordered endpoint pairs induced
+-by a lift of $\tau$ to $\widetilde M$. Deck invariance makes the
+-choice of lift immaterial.
+-
+-For density on $M$, let $\widehat c$ be a closed curve upstairs
+-and $c$ its parametrized projection. We claim that
+-$Jc=\widehat c+\tau_*\widehat c$.
+-Indeed, the stabilizer of a hyperbolic axis is discrete
+-and cyclic, acting by translations since a reflection would fix a
+-point. For a two-sided primitive curve the axes split into two
+-orbits upstairs. For a one-sided primitive curve the primitive
+-period doubles upstairs, and the two equal summands account for
+-both traversals downstairs. Further iterates multiply both sides
+-equally. If $w_n\widehat c_n\rightharpoonup J\alpha$, averaging
+-with the image under $\tau$ gives
++We can choose representatives by the crossing point of the
++hyperbolic lines. The action on linked pairs is free, since a
++deck transformation preserving both lines fixes their crossing.
++
++To associate a current to a class, first let $c$ be primitive,
++that is, not a proper power. Lift its closed hyperbolic geodesic
++to a line $\ell\in\mathcal G$. The stabilizer
++$\operatorname{Stab}_\Gamma(\ell)$ acts on $\ell$ by translations,
++since a reversal of the line would have a fixed point.
++By proper discontinuity the translations form a discrete group.
++Primitivity makes the shift through one period a generator.
++For a one-sided geodesic this generator reverses the transverse
++direction but still acts by translation along $\ell$.
++
++\begin{definition}[Counting current]\label{def:counting-current}
++For a primitive class $c$ the \emph{counting current} is the measure
++on $\mathcal G$ given by
++\[
++ \CountingCurrent{c}
++   :=\sum_{[a]\in\Gamma/\operatorname{Stab}_\Gamma(\ell)}
++              \delta_{a\ell}.
++\]
++Here $[a]$ denotes a left coset and $\delta_{a\ell}$ is the unit
++point mass at the endpoint pair of $a\ell$. For an $m$-fold
++traversal, $m\ge1$, we set
++\[
++                \CountingCurrent{c^m}=m\CountingCurrent{c}.
++\]
++\end{definition}
++
++The cosets enumerate the distinct lifts. Changing the lift or
++reversing the geodesic leaves the sum unchanged, and $\Gamma$
++permutes its terms. To see local finiteness, take a compact subset
++of $\mathcal G$. Its lines all meet a common compact ball.
++The translates of a compact period segment under the stabilizer
++cover $\ell$, and only finitely many $\Gamma$-translates of that
++segment meet the ball by proper discontinuity.
++
++For any nontrivial class $c$, choose a lift $\ell$ of its
++hyperbolic geodesic and let $\delta\in\Gamma$ advance the lift by
++one full period. This realizes $c$ as the conjugacy class of
++$\delta$ up to inversion. Changing the lift conjugates $\delta$,
++while reversing the parametrization replaces it by $\delta^{-1}$.
++If the traversal multiplicity is $m$, then $\delta$ is the
++$m$th power of a generator of $\operatorname{Stab}_\Gamma(\ell)$.
++The subgroup $\langle\delta\rangle$ thus has index $m$ in the
++stabilizer. Each line therefore occurs with the correct multiplicity
++in the sum
++\[
++ \CountingCurrent{c}
++    =\sum_{[a]\in\Gamma/\langle\delta\rangle}\delta_{a\ell}.
++\]
++Since the linked pairs are ordered, each transverse self-crossing
++of a primitive geodesic contributes twice. More generally, taking
++$m$ traversals multiplies the weight of each line by $m$, so
++\[
++ i(\CountingCurrent{c^m},\CountingCurrent{c^m})
++     =m^2 i(\CountingCurrent{c},\CountingCurrent{c}).
++\]
++
++This description agrees with Bonahon's in terms of transverse
++measures \cite[Section~4.1]{Bonahon}. A small lifted transversal
++identifies with an open set of endpoint pairs, and changes of lift
++act by deck transformations. These charts identify the two weak
++topologies. For orientable $M$, Bonahon
++\cite[Propositions~4.4 and~4.5]{Bonahon} proved that the currents
++$w\CountingCurrent{c}$ with $w>0$ are dense and that $i$ is
++continuous, symmetric and bilinear.
++
++For nonorientable $M$, write $\widehat M$ for the orientation
++double cover. Regard the same measure $\alpha$ on $\mathcal G$
++as a current $J\alpha$ for the orientation subgroup of $\Gamma$.
++A fundamental domain for linked pairs upstairs is the union of
++two translates of one downstairs. Hence
++\[
++ i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta),
++\]
++which gives continuity, symmetry and bilinearity on $M$.
++
++For density, let $\tau$ be the covering involution of $\widehat M$
++and $\tau_*$ its action on currents. On the representing measures
++this is $F_\#$, where a lift of $\tau$ to $\widetilde M$ induces
++$F$ on $\mathcal G$. Invariance under the orientation subgroup
++makes the choice of lift immaterial.
++
++Let $c$ be the projection of a nontrivial class $\widehat c$ on
++$\widehat M$, retaining all traversals. Then
++\[
++ J\CountingCurrent{c}
++   =\CountingCurrent{\widehat c}+\tau_*\CountingCurrent{\widehat c}.
++\]
++By linearity in the traversal multiplicity, it suffices to take
++$\widehat c$ primitive. If the underlying primitive geodesic
++downstairs is two-sided, its lifts form two
++orbits under the orientation subgroup, exchanged by $\tau$.
++If it is one-sided, they form a single orbit and the primitive
++period doubles upstairs. The projection then traverses the
++geodesic twice, and the two summands are equal.
++
++Choose classes $\widehat c_n$ with projections $c_n$ and weights
++$w_n>0$ such that
++$w_n\CountingCurrent{\widehat c_n}\rightharpoonup J\alpha$.
++Since $J\alpha$ is $\tau$-invariant, averaging gives
+ \[
+- J\bigl((w_n/2)c_n\bigr)
+- =\frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)
+- \rightharpoonup J\alpha,
++ J\left(\frac{w_n}{2}\CountingCurrent{c_n}\right)
++  =\frac{w_n}{2}\bigl(\CountingCurrent{\widehat c_n}
++                     +\tau_*\CountingCurrent{\widehat c_n}\bigr)
++  \rightharpoonup J\alpha .
+ \]
+-since $J\alpha$ is $\tau$-invariant. The endpoint space is
+-unchanged, so $(w_n/2)c_n\rightharpoonup\alpha$ downstairs.
++As $J$ leaves the measure on $\mathcal G$ unchanged,
++$(w_n/2)\CountingCurrent{c_n}\rightharpoonup\alpha$ downstairs.
+diff --git a/sections/05-currents/20-liouville-current.tex b/sections/05-currents/20-liouville-current.tex
+index 507ac59..5c7c625 100644
+--- a/sections/05-currents/20-liouville-current.tex
++++ b/sections/05-currents/20-liouville-current.tex
+@@ -65,71 +65,89 @@ $1=B_{z,0}^{2/3}(B_{z,0}^{-2})^{1/3}$, we obtain
+ \]
+ for $T>1$. The first bound is uniform by compactness of the
+ circle of directions at $x$. Thus $\int_1^T B_{z,0}\,\dd t\ge
+-c(T-1)^{3/2}$ uniformly in the direction. Integrating over the
+-sector contradicts the linear area bound.
++C_0(T-1)^{3/2}$ for some $C_0>0$ independent of the direction.
++Integrating over the sector contradicts the linear area bound.
+ 
+ Consequently, two distinct intersecting $g$-lines have four
+ distinct endpoints. They meet transversely and only once, so
+ their endpoints alternate on the ideal circle. Conversely, linked
+ endpoints force a crossing by separation in the disk.
+ 
+-To construct the \emph{Liouville current} $C_g$, we use
++We seek a current whose intersection with $\CountingCurrent{c}$
++is proportional to $\Len{g}(c)$. We start with
+ $\Liouville{g}/(2\pi)$ on $S^gM$. It has mass $\Ar{g}$ and satisfies
+ $\pi_\#(\Liouville{g}/(2\pi))=\dd\Ar{g}$.
+-Lift this measure locally to $S^g\widetilde M$, where the flow
+-acts freely and properly by minimization. In flow boxes, translation
+-invariance factors the lift into arclength and a transverse measure
+-on oriented lines. The transverse measures agree under changes of section.
+-We sum over the two orientations and push forward by the endpoint map.
++Lift this measure locally to $S^g\widetilde M$.
++The flow acts freely and properly there by
++minimization. In a flow box, translation invariance factors the
++lift into arclength along the orbits and a transverse measure.
++The transverse measures agree under changes of section and hence
++give a measure on oriented $g$-lines.
+ 
+-The construction is equivariant. To see local finiteness, take a compact
+-set of endpoint pairs. The corresponding hyperbolic lines all meet
+-a common compact ball, so the $g$-lines meet a fixed enlargement
+-of this ball. Each spends at least a unit of time in a further
+-enlargement of finite Liouville mass.
++\begin{definition}[Liouville current]\label{def:liouville-current}
++The \emph{Liouville current} $\LiouvilleCurrent{g}$ is the measure
++on $\mathcal G$ obtained by summing this transverse measure over
++the two orientations of each $g$-line and pushing the result
++forward by the endpoint map.
++\end{definition}
+ 
+-Across an arc of $g$-arclength $\dd s$, the transverse density on
+-unoriented lines at angle $\theta$ is
++Equivariance gives $\Gamma$-invariance. For local finiteness,
++take a compact set of endpoint pairs. The corresponding
++hyperbolic lines all meet a common compact ball, so the $g$-lines
++meet a fixed enlargement of this ball. Each spends at least a unit
++of time in a further enlargement of finite Liouville mass.
++
++In transverse coordinates we write $\dd\LiouvilleCurrent{g}$ for
++the measure on unoriented $g$-lines before passage to endpoints.
++Along a lifted arc parametrized by $g$-arclength $s$, let $\theta$
++be the angle of crossing. The normal speed is $|\sin\theta|$ and
++each orientation contributes a factor $1/(2\pi)$. Thus
+ \begin{equation}\label{eq:crofton-density}
+-    \frac{1}{\pi}\sin\theta\,\dd\theta\,\dd s,\qquad 0<\theta<\pi.
++    \dd\LiouvilleCurrent{g}
++       =\frac{1}{\pi}\sin\theta\,\dd\theta\,\dd s,\qquad 0<\theta<\pi.
+ \end{equation}
+-The normal speed is $|\sin\theta|$, and each orientation
+-contributes a factor $1/(2\pi)$. Integration in $\theta$ thus
+-yields $2/\pi$ per unit of arclength.
++Integration in $\theta$ gives $2/\pi$ per unit of arclength.
+ 
+-To compute the intersection in Definition~\ref{def:currents},
+-we can choose representatives by the actual crossing of the
+-$g$-lines. Indeed, a deck transformation fixing a linked pair
+-would fix the crossing point of the two auxiliary hyperbolic
+-lines, so the action on linked pairs is free. The preimage of a
+-fundamental domain under the endpoint maps is therefore itself
+-a fundamental domain, even if several lines share endpoints.
++To apply Definition~\ref{def:currents}, we may choose representatives
++by the actual crossing point of the $g$-lines. Indeed, the action on
++linked pairs is free, so the inverse image of a fundamental domain
++under the endpoint maps is again a fundamental domain, even when
++several lines share endpoints.
+ 
+-For $i(c,C_g)$ we integrate
++For $i(\CountingCurrent{c},\LiouvilleCurrent{g})$, integrate
+ \eqref{eq:crofton-density} along one full period of a lifted
+ $g$-geodesic in $c$. The corresponding deck transformation
+-$\delta$ fixes its two ideal endpoints. Labelling the translates
+-by cosets of $\langle\delta\rangle$ counts each ideal axis with
+-the prescribed multiplicity, even for a power. For $i(C_g,C_g)$
+-we integrate against the transverse measure of the first line
+-times arclength, of total mass $\Ar{g}$ downstairs. Hence
++$\delta$ fixes both ideal endpoints. Indexing the lifts by
++$\Gamma/\langle\delta\rangle$ gives precisely the multiplicity
++in Definition~\ref{def:counting-current}.
++The period is $\Len{g}(c)$ by Lemma~\ref{lem:minimizing}.
++For $i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})$, integrate instead
++against the transverse measure of the first line times arclength,
++of total mass $\Ar{g}$ downstairs. We obtain
+ \begin{equation}\label{eq:crofton}
+-    i(c,C_g)=\frac2\pi\Len{g}(c),\qquad
+-    i(C_g,C_g)=\frac2\pi\Ar{g}.
++    i(\CountingCurrent{c},\LiouvilleCurrent{g})=\frac2\pi\Len{g}(c),\qquad
++    i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})=\frac2\pi\Ar{g}.
+ \end{equation}
+-Thus marked length extends continuously to currents by
++For hyperbolic metrics, Bonahon's normalization
++\cite[Proposition~14]{BonahonCurrents} uses
++$(\pi/2)\LiouvilleCurrent{g}$, so that intersection gives marked
++length directly. We keep
++\eqref{eq:crofton-density} and extend marked length continuously
++to currents by
+ \begin{equation}\label{eq:length-current}
+-    \Len{g}(\alpha)=\frac{\pi}{2}i(\alpha,C_g).
++    \Len{g}(\alpha)=\frac{\pi}{2}i(\alpha,\LiouvilleCurrent{g}).
+ \end{equation}
++In particular, $\Len{g}(\CountingCurrent{c})=\Len{g}(c)$ and
++$\Len{g}(\LiouvilleCurrent{g})=\Ar{g}$.
+ 
+ \begin{lemma}\label{lem:length-bound}
+ For $g,h\in\mathcal N$ we have
+ \begin{equation}\label{eq:length-bound}
+-    \Len{h}(C_g)\leq\frac1{2\pi}\int_{S^gM}|v|_h\,\dd\Liouville{g}(x,v).
++    \Len{h}(\LiouvilleCurrent{g})\leq\frac1{2\pi}\int_{S^gM}|v|_h\,\dd\Liouville{g}(x,v).
+ \end{equation}
+ In particular, if $h=e^{2f}g$, then
+ \begin{equation}\label{eq:conformal-bound}
+-    \Len{h}(C_g)\leq\int_M e^f\,\dd\Ar{g}.
++    \Len{h}(\LiouvilleCurrent{g})\leq\int_M e^f\,\dd\Ar{g}.
+ \end{equation}
+ \end{lemma}
+ \begin{proof}
+@@ -143,7 +161,8 @@ space of $h$-lines. Thus almost every linked pair has at least
+ one transverse crossing.
+ 
+ Mark a transverse crossing and count these marked pairs modulo
+-the deck group. This bounds $i(C_g,C_h)$ from above, since over a
++the deck group. This bounds
++$i(\LiouvilleCurrent{g},\LiouvilleCurrent{h})$ from above, since over a
+ fundamental domain of linked pairs we count each pair once per
+ crossing and we also admit unlinked pairs. Transverse crossings
+ are locally smooth graphs over pairs of lines, so we can integrate
+diff --git a/sections/05-currents/30-angular-rigidity.tex b/sections/05-currents/30-angular-rigidity.tex
+index 155d962..bab4431 100644
+--- a/sections/05-currents/30-angular-rigidity.tex
++++ b/sections/05-currents/30-angular-rigidity.tex
+@@ -3,11 +3,12 @@
+ Let $h_n\to g$ smoothly in $\mathcal O$. Let $\gamma_n$ be a closed
+ $h_n$-geodesic in the class $c_n$ and $w_n>0$. Suppose
+ \[
+-    w_nc_n\rightharpoonup C_g,\qquad
++    w_n\CountingCurrent{c_n}\rightharpoonup\LiouvilleCurrent{g},\qquad
+     \nu_n=w_n\orbmeas{\gamma_n}\rightharpoonup\nu,\qquad
+     \pi_\#\nu=\dd\Ar{g},
+ \]
+-where the second limit uses radial identification.
++where the first limit is in the space of currents and the second
++uses radial identification.
+ Then $\nu=\Liouville{g}/(2\pi)$.
+ \end{proposition}
+ \begin{proof}
+@@ -23,15 +24,17 @@ $h$-geodesic segments on $[0,s]$ meet, including tangencies and
+ endpoints. By uniqueness of short minimizing arcs, the segments
+ are embedded and cross transversely at most once.
+ 
+-Choose a lift $\widetilde\gamma_n$ and let $\delta$ be the deck
+-transformation satisfying
+-$\widetilde\gamma_n(u+\Len{h_n}(\gamma_n))=\delta\widetilde\gamma_n(u)$.
+-Let $\Gamma$ be the deck group. Label the translates by
+-$\Gamma/\langle\delta\rangle$. Each ideal axis occurs with the
+-multiplicity of $c_n$, the index of $\langle\delta\rangle$ in
+-the stabilizer of the original axis. Since the action on linked
+-axes is free, $i(c_n,c_n)$ counts the ordered linked pairs of
+-labels modulo the diagonal action of $\Gamma$.
++Choose a unit-speed lift $\widetilde\gamma_n$ and let
++$\delta\in\Gamma$ be the deck transformation satisfying
++\[
++ \widetilde\gamma_n(u+\Len{h_n}(\gamma_n))
++       =\delta\widetilde\gamma_n(u).
++\]
++Label the translates by $\Gamma/\langle\delta\rangle$.
++As in Section~\ref{sec:current}, each ideal axis occurs with
++the multiplicity of $c_n$. Since the diagonal action on linked
++axes is free, $i(\CountingCurrent{c_n},\CountingCurrent{c_n})$
++counts the ordered linked pairs of labels modulo $\Gamma$.
+ 
+ Fix an orientation for each segment. Each linked pair forces a
+ transverse crossing. For either orientation, the starting times
+@@ -59,22 +62,31 @@ Their unique crossing determines the elapsed times and hence the
+ parameters $u,v$ modulo the full period
+ $\Len{h_n}(\gamma_n)$. For fixed representatives
+ of $u,v$ and a lift $\widetilde x$ of the crossing,
+-there are unique $a,b\in\Gamma$ with
+-$a\widetilde\gamma_n(u)=\widetilde x=b\widetilde\gamma_n(v)$.
+-Adding a full period to either parameter multiplies the corresponding element
+-on the right by $\delta^{-1}$. Changing $\widetilde x$ multiplies
++there are unique $\delta_1,\delta_2\in\Gamma$ such that
++\[
++ \delta_1\widetilde\gamma_n(u)=\widetilde x
++     =\delta_2\widetilde\gamma_n(v).
++\]
++Adding a full period to either parameter multiplies the corresponding
++element on the right by $\delta^{-1}$. Changing $\widetilde x$ multiplies
+ both on the left by the same deck transformation. This recovers
+ the ordered pair of labels modulo $\Gamma$. Averaging over the four
+ choices of orientations, each of weight $1/4$, we find
+ \[
+-    s^2w_n^2 i(c_n,c_n)\leq(\nu_n\otimes\nu_n)(E_{h_n,s}).
++    s^2w_n^2 i(\CountingCurrent{c_n},\CountingCurrent{c_n})
++       \leq(\nu_n\otimes\nu_n)(E_{h_n,s}).
++\]
++By bilinearity, continuity and \eqref{eq:crofton},
++\[
++ w_n^2 i(\CountingCurrent{c_n},\CountingCurrent{c_n})
++  =i(w_n\CountingCurrent{c_n},w_n\CountingCurrent{c_n})
++  \longrightarrow i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})
++  =\frac2\pi\Ar{g}.
+ \]
+-Keep $s$ fixed and let $n\to\infty$. By continuous dependence
+-and compactness of $[0,s]^2$, the meeting condition is closed
+-jointly in the metric and the radially identified vectors.
+-Applying the closed-set bound to the product measures
+-$\delta_{h_n}\otimes\nu_n\otimes\nu_n$ and using continuity of
+-intersection and \eqref{eq:crofton}, we obtain
++For fixed $s$, continuous dependence and compactness of $[0,s]^2$
++make the meeting condition closed jointly in the metric and the
++radially identified vectors. Applying the closed-set bound to
++$\delta_{h_n}\otimes\nu_n\otimes\nu_n$ as $n\to\infty$ gives
+ \begin{equation}\label{eq:short-crossing}
+     \frac2\pi\Ar{g}\leq s^{-2}(\nu\otimes\nu)(E_{g,s}).
+ \end{equation}
+diff --git a/sections/06-selection/00-opening.tex b/sections/06-selection/00-opening.tex
+index 08ab8a0..0717f36 100644
+--- a/sections/06-selection/00-opening.tex
++++ b/sections/06-selection/00-opening.tex
+@@ -1,7 +1,10 @@
+-For $g\in\mathcal O$ and $\chi(M)<0$, suppose the weighted
+-classes approximate $C_g$. By Proposition~\ref{prop:angular}
+-it remains to arrange that the corresponding weighted orbital
+-measures project in the limit to $\dd\Ar{g}$. Differentiating
+-marked lengths along $e^{2sf}g$ gives the integral of $f$ along
+-a minimizing geodesic. We shall vary the metric to approximate
+-finitely many area integrals at once.
++For $g\in\mathcal O$ and $\chi(M)<0$, choose classes $c_n$
++and weights $w_n>0$ such that
++$w_n\CountingCurrent{c_n}\rightharpoonup\LiouvilleCurrent{g}$.
++By Proposition~\ref{prop:angular}, it remains to find nearby metrics
++for which the weighted orbital measures of the geodesic representatives
++project in the limit to $\dd\Ar{g}$. We use the first variation of
++marked length in a fixed class. Along $e^{2sf}g$ the derivative
++at $s=0$ gives the integral of $f$ along the minimizing geodesic.
++Varying the metric will allow us to approximate finitely many
++area integrals at once.
+diff --git a/sections/06-selection/10-minimizers.tex b/sections/06-selection/10-minimizers.tex
+index 668bf18..bd329d8 100644
+--- a/sections/06-selection/10-minimizers.tex
++++ b/sections/06-selection/10-minimizers.tex
+@@ -73,8 +73,9 @@ and so lies on a closed geodesic in the same class, contrary to
+ Lemma~\ref{lem:unique-minimizer}.
+ 
+ For $h\in\mathcal O$, a nontrivial class $c$ and smooth $f$,
+-let $h_s=e^{2sf}h$ for small $s$. We can differentiate
+-$\Len{h_s}(c)$ without differentiating $\gamma_c(h_s)$.
++let $h_s=e^{2sf}h$ for small $s$. By Lemma~\ref{lem:minimizing},
++$\Len{h_s}(c)=\Len{h_s}(\gamma_c(h_s))$. We can differentiate
++the marked length without differentiating $\gamma_c(h_s)$.
+ Using $\gamma_c(h)$ as a competitor in $h_s$ and $\gamma_c(h_s)$
+ as a competitor in $h$ gives
+ \[
+@@ -98,3 +99,7 @@ coordinate direction at $t$ to obtain
+  =\int_M f_i\,\dd(\pi_\#\orbmeas{\gamma_c(g_t)})
+  \qquad(g_t\in\mathcal O).
+ \end{equation}
++If $c=c_0^m$, uniqueness in Lemma~\ref{lem:unique-minimizer}
++identifies $\gamma_c(g_t)$ with the $m$-fold traversal of
++$\gamma_{c_0}(g_t)$. Each term in \eqref{eq:length-variation}
++is therefore $m$ times the corresponding term for $c_0$.
+diff --git a/sections/06-selection/20-selection.tex b/sections/06-selection/20-selection.tex
+index 5bf59e7..028f20b 100644
+--- a/sections/06-selection/20-selection.tex
++++ b/sections/06-selection/20-selection.tex
+@@ -1,6 +1,7 @@
+ \subsection{Selection by conformal variation}\label{sec:conformal-selection}
+-We may now assume $\chi(M)<0$. We choose the classes and
+-their weights using $C_g$ and hold both fixed as we vary the metric.
++We may now assume $\chi(M)<0$. For $g\in\mathcal O$ we evaluate
++the length functionals of nearby metrics on a fixed sequence of
++weighted counting currents converging to $\LiouvilleCurrent{g}$.
+ 
+ \begin{proposition}\label{prop:selection}
+ Each $g\in\mathcal O$ admits metrics $h_j\in\mathcal O$ and
+@@ -13,21 +14,27 @@ closed $h_j$-geodesics $\gamma_j$ with
+ \]
+ \end{proposition}
+ \begin{proof}
+-By Section~\ref{sec:current}, choose classes $c_n$ and weights
+-$w_n>0$ with $w_nc_n\rightharpoonup C_g$. Fix smooth real test
+-functions $f_1,\ldots,f_m$ with $f_1=1$. Take a closed ball $B$
+-of positive radius centered at zero in $\R^m$ so small that
++By the density result in Section~\ref{sec:current}, choose
++classes $c_n$ and weights $w_n>0$ such that
++\[
++ w_n\CountingCurrent{c_n}\rightharpoonup\LiouvilleCurrent{g}.
++\]
++Fix smooth real test functions $f_1,\ldots,f_m$ with $f_1=1$.
++Take a closed ball $B$ of positive radius centered at zero in
++$\R^m$ so small that
+ $g_t\in\mathcal O$ on a neighborhood of $B$. For each fixed
+ $t\in B$, by \eqref{eq:length-current}, continuity of intersection
+ and \eqref{eq:conformal-bound},
+ \[
+- w_n\Len{g_t}(c_n)\longrightarrow
+- \Len{g_t}(C_g)\le\int_M e^{t\cdot f}\,\dd\Ar{g},
++ w_n\Len{g_t}(c_n)=\Len{g_t}(w_n\CountingCurrent{c_n})
++ \longrightarrow\Len{g_t}(\LiouvilleCurrent{g})
++ \le\int_M e^{t\cdot f}\,\dd\Ar{g},
+ \]
+-with equality at $t=0$ by \eqref{eq:crofton}.
++with $\Len{g}(\LiouvilleCurrent{g})=\Ar{g}$ at $t=0$
++by \eqref{eq:crofton} and \eqref{eq:length-current}.
+ 
+-By \eqref{eq:length-variation}, differentiating the first and last
+-expressions in $t_i$ at zero gives
++By \eqref{eq:length-variation}, the $t_i$-derivatives at zero of
++the weighted marked length and the upper bound are
+ $w_n\int_{\gamma_{c_n}(g)} f_i\,\dd s_g$ and
+ $\int_M f_i\,\dd\Ar{g}$. Even uniform convergence of the
+ weighted lengths would not justify differentiating the limit.
+@@ -49,10 +56,11 @@ taking infima over representatives of $c_n$ gives
+  \left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|
+  \leq\|(t_n-a)\cdot f\|_\infty .
+ \]
+-Thus $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(C_g)$ along this subsequence.
++Thus $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(\LiouvilleCurrent{g})$
++along this subsequence.
+ Passing to the limit in $Q_n(0)\leq Q_n(t_n)$ gives
+ \[
+- 0\leq\Len{g_a}(C_g)-\int_M e^{a\cdot f}\,\dd\Ar{g}-|a|^2
++ 0\leq\Len{g_a}(\LiouvilleCurrent{g})-\int_M e^{a\cdot f}\,\dd\Ar{g}-|a|^2
+  \leq -|a|^2.
+ \]
+ Thus every accumulation point is zero. By compactness of $B$,
+@@ -90,10 +98,12 @@ in \eqref{eq:moments} are below $1/m$ for all $i\le m$. Put
+ \]
+ Then $h_m\to g$ smoothly. The test $f_1=1$ shows that the masses
+ converge to $\Ar{g}$.
+-By uniform approximation and the choice of classes,
++The moment estimates therefore extend to all
++continuous tests by uniform approximation, while the weighted
++counting currents retain their limit along the chosen subsequence. Thus
+ \[
+  \pi_\#\nu_m\rightharpoonup\dd\Ar{g},\qquad
+- w_{n(m)}c_{n(m)}\rightharpoonup C_g .
++ w_{n(m)}\CountingCurrent{c_{n(m)}}\rightharpoonup\LiouvilleCurrent{g}.
+ \]
+ After radial identification, boundedness of the masses gives
+ weak relative compactness on $S^{g_*}M$. By Lemma~\ref{lem:closed-graph}
+diff --git a/sections/07-consequences/20-quotient.tex b/sections/07-consequences/20-quotient.tex
+index f3996e2..4460d09 100644
+--- a/sections/07-consequences/20-quotient.tex
++++ b/sections/07-consequences/20-quotient.tex
+@@ -8,7 +8,7 @@ Assume first that $M$ is oriented, hence of genus at least two.
+ Let $\chi\colon S^gM\to Y$ be the time-preserving quotient of
+ Gelfert and Ruggiero \cite[Theorem~A and Definition~4.1]{GR},
+ with flow $\psi_t$ on the compact metric space $Y$.
+-Since $\chi\circ\geoflow{g}{t}=\psi_t\circ\chi$ (Figure~\ref{fig:quotient}),
++Since $\chi\circ\geoflow{g}{t}=\psi_t\circ\chi$ (Figure~\ref{fig:quotient}(b)),
+ $\lambda:=\chi_\#\LiouvilleProb{g}$ satisfies $(\psi_t)_\#\lambda=\lambda$.
+ We shall show that every periodic orbit of $\psi_t$ has a periodic
+ lift and that $\lambda$ has a unique probability lift.
+@@ -24,16 +24,19 @@ below the strip represents a piece of a quotient orbit.
+ \label{fig:quotient}
+ \end{figure}
+ 
+-Each fiber of $\chi$ is a point or a compact interval. By
+-\cite[Theorem~3.2, Lemmas~3.4--3.5 and Definition~4.1]{GR},
++Each fiber of $\chi$ is a point or a compact interval. In the
++second case we must check that projection to $S^gM$ is injective
++on the interval in Figure~\ref{fig:quotient}(a).
++
++By \cite[Theorem~3.2, Lemmas~3.4--3.5 and Definition~4.1]{GR},
+ a nontrivial fiber is the projection of a transverse interval of
+ parallel vectors cut out by a horosphere in a maximal flat strip.
+-A deck transformation identifying two such vectors preserves
+-the maximal strip and its longitudinal direction. Its longitudinal
+-shift is zero since the vectors lie on the same transverse
+-interval. It therefore preserves that interval and has a fixed
+-point, so it is the identity. This proves injectivity of the
+-projection on the interval.
++Suppose a deck transformation $\delta$ identifies two vectors
++in this interval. Then $\delta$ preserves the maximal strip and
++its longitudinal direction. Its longitudinal shift is zero since
++the two vectors lie on the same transverse interval.
++Thus $\delta$ preserves the interval and has a fixed point,
++so it is the identity. This proves injectivity.
+ 
+ If $\psi_\tau y=y$ for $\tau>0$, the time-$\tau$ map of the geodesic
+ flow preserves $\chi^{-1}(y)$ and hence has a fixed point there.
+@@ -68,8 +71,8 @@ We use the timing convention of \cite[Section~6.1, Proposition~6.2]{GR},
+ as in the last step of the proof of \cite[Theorem~6.1]{Mamani}.
+ 
+ Fix finitely many continuous real tests on $Y$, a shadowing
+-tolerance $\delta>0$ and a corresponding transition time
+-$T>\delta$. Increasing $T$ only shortens the required shadowing
++tolerance $\varepsilon>0$ and a corresponding transition time
++$T>\varepsilon$. Increasing $T$ only shortens the required shadowing
+ intervals. For $L>0$ and a test $f$ let
+ \[
+  A_L f(y)=\frac1L\int_0^L f(\psi_s y)\,\dd s .
+@@ -84,30 +87,30 @@ $y_0,\ldots,y_{k-1}$, allowing repetitions.
+ Apply specification with block endpoints $j(L+T)$, $0\le j\le k$.
+ We obtain a point $y$ of period $\tau$ and shifts
+ $r_0=0,r_1,\ldots,r_{k-1}$ satisfying
+-$|\tau-k(L+T)|\le k\delta$ and $|r_{j+1}-r_j|<\delta$ for
++$|\tau-k(L+T)|\le k\varepsilon$ and $|r_{j+1}-r_j|<\varepsilon$ for
+ $0\le j<k-1$. In the metric $d$ on $Y$ we have
+ \[
+- d\bigl(\psi_{j(L+T)+r_j+s}y,\psi_s y_j\bigr)<\delta
++ d\bigl(\psi_{j(L+T)+r_j+s}y,\psi_s y_j\bigr)<\varepsilon
+  \qquad (0\le s\le L,\ 0\le j<k).
+ \]
+ The gaps between consecutive shadowing intervals lie in
+-$(T-\delta,T+\delta)$. Since
+-$|r_{k-1}|\le(k-1)\delta$, the last interval ends within
+-$T+2k\delta$ of $\tau$, possibly after $\tau$.
++$(T-\varepsilon,T+\varepsilon)$. Since
++$|r_{k-1}|\le(k-1)\varepsilon$, the last interval ends within
++$T+2k\varepsilon$ of $\tau$, possibly after $\tau$.
+ 
+ For a test $f$ the average over these intervals differs from
+ $k^{-1}\sum_{j=0}^{k-1}A_L f(y_j)$ by at most the modulus of
+-continuity of $f$ at $\delta$. To compare with the average
++continuity of $f$ at $\varepsilon$. To compare with the average
+ over $[0,\tau]$, we account for the intervening gaps, the
+ discrepancy at the last endpoint and the change of normalization
+ from $kL$ to $\tau$. Their total contribution is at most
+ \[
+  \frac{\|f\|_\infty}{kL}
+- \bigl((k-1)(T+\delta)+T+2k\delta+k(T+\delta)\bigr).
++ \bigl((k-1)(T+\varepsilon)+T+2k\varepsilon+k(T+\varepsilon)\bigr).
+ \]
+-For fixed $\delta$ this is at most
+-$\|f\|_\infty(2T+4\delta)/L$, independently of $k$. We can
+-therefore choose $\delta$ small, then $L$ large, before choosing
++For fixed $\varepsilon$ this is at most
++$\|f\|_\infty(2T+4\varepsilon)/L$, independently of $k$. We can
++therefore choose $\varepsilon$ small, then $L$ large, before choosing
+ the points and their number. Taking
+ the first $m$ tests in a countable dense family in $C(Y)$ and
+ requiring errors below $1/m$ gives a sequence of periodic orbit

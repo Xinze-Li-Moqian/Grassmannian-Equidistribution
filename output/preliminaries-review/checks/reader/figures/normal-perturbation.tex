@@ -1,0 +1,31 @@
+\begingroup
+\definecolor{B}{HTML}{265A86}
+\definecolor{R}{HTML}{AA433B}
+\definecolor{G}{HTML}{246B63}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line cap=round,
+ axis/.style={-{Latex[length=4bp]},line width=.6bp,black!70}]
+% A tube around a singly covered arc, away from the crossing.
+\draw[G!55,fill=G!9] (28,25) .. controls (11,39) and (11,68) .. (28,82)
+ -- (41,68) .. controls (32,61) and (32,46) .. (41,39) --cycle;
+\draw[B,line width=1.25bp] (99,53.5)
+ .. controls (153,106) and (179,91) .. (179,53.5)
+ .. controls (179,16) and (153,1) .. (99,53.5)
+ .. controls (52,99) and (25,91) .. (25,53.5)
+ .. controls (25,16) and (52,8) .. (99,53.5);
+\draw[G,line width=2.4bp] (26.4,66) .. controls (24.5,59) and (24.5,48) .. (26.4,41);
+\node[B] at (154,53) {$\gamma$};
+\node[G] at (23,94) {$U_0$};
+\fill[B] (99,53.5) circle (1.6bp);
+\draw[G!55,fill=G!8,rounded corners=3bp] (233,19) rectangle (413,88);
+\fill[G!20,rounded corners=2bp] (282,38) rectangle (365,69);
+\foreach \u in {258,281,304,327,350,373,396}
+  \draw[G!38,dashed] (\u,22)--(\u,85);
+\draw[axis] (327,10)--(327,100) node[right] {$r$};
+\draw[B,line width=1.2bp,-{Latex[length=4bp]}] (222,53.5)--(426,53.5) node[right] {$u$};
+\draw[G,line width=2.4bp] (282,53.5)--(365,53.5);
+\node[fill=G!20,inner sep=1bp] at (324,62) {$\chi=1$};
+\node[B,fill=G!8,inner sep=1bp] at (388,44) {$r=0$};
+\node[G] at (246,96) {$U_0$};
+\node[R,fill=G!8,inner sep=1bp] at (267,78) {$a=r\chi$};
+\end{tikzpicture}
+\endgroup

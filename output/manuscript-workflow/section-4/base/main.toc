@@ -1,0 +1,39 @@
+\contentsline {section}{\tocsection {}{1}{Introduction}}{1}{section.1}%
+\contentsline {subsection}{\tocsubsection {}{1.1}{Related work\hskip 1em\relax {\normalfont \small (Fully AI-generated)}}}{3}{subsection.1.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{1.1.1}{The closing problem}}{3}{subsubsection.1.1.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{1.1.2}{The Weyl law and equidistribution}}{3}{subsubsection.1.1.2}%
+\contentsline {subsection}{\tocsubsection {}{1.2}{Outline of the proof\hskip 1em\relax {\normalfont \small (Fully AI-generated)}}}{4}{subsection.1.2}%
+\contentsline {section}{\tocsection {}{2}{Preliminaries}}{5}{section.2}%
+\contentsline {section}{\tocsection {}{3}{Conjugate points and the support of invariant measures}}{8}{section.3}%
+\contentsline {subsection}{\tocsubsection {}{3.1}{Conjugate points and positive dependence}}{9}{subsection.3.1}%
+\contentsline {subsection}{\tocsubsection {}{3.2}{Transport of the vertical vector field}}{10}{subsection.3.2}%
+\contentsline {subsection}{\tocsubsection {}{3.3}{Fourier decomposition of invariant measures}}{11}{subsection.3.3}%
+\contentsline {subsection}{\tocsubsection {}{3.4}{Proof of Proposition\nonbreakingspace \ref {prop:support}}}{14}{subsection.3.4}%
+\contentsline {section}{\tocsection {}{4}{Generic rigidity of invariant measures}}{16}{section.4}%
+\contentsline {subsection}{\tocsubsection {}{4.1}{Analytic regularity}}{16}{subsection.4.1}%
+\contentsline {subsection}{\tocsubsection {}{4.2}{Hyperbolic periodic orbits and homoclinic intersections}}{17}{subsection.4.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{4.2.1}{Poincar\'e return maps and multipliers}}{18}{subsubsection.4.2.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{4.2.2}{Stable and unstable manifolds}}{19}{subsubsection.4.2.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{4.2.3}{Analyticity and persistence of the local curves}}{19}{subsubsection.4.2.3}%
+\contentsline {subsection}{\tocsubsection {}{4.3}{Rigidity near a hyperbolic periodic orbit}}{20}{subsection.4.3}%
+\contentsline {subsection}{\tocsubsection {}{4.4}{Finding the hyperbolic orbit}}{22}{subsection.4.4}%
+\contentsline {subsubsection}{\tocsubsubsection {}{4.4.1}{Generic dynamical properties}}{23}{subsubsection.4.4.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{4.4.2}{Birkhoff normal form and the twist condition}}{24}{subsubsection.4.4.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{4.4.3}{Hyperbolic cycles near an elliptic point}}{25}{subsubsection.4.4.3}%
+\contentsline {subsection}{\tocsubsection {}{4.5}{Homoclinic intersections and analytic approximation}}{26}{subsection.4.5}%
+\contentsline {subsubsection}{\tocsubsubsection {}{4.5.1}{Homoclinic intersections and the orientation cover}}{27}{subsubsection.4.5.1}%
+\contentsline {subsubsection}{\tocsubsubsection {}{4.5.2}{Persistence under metric perturbations}}{27}{subsubsection.4.5.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{4.5.3}{Real-analytic approximation}}{28}{subsubsection.4.5.3}%
+\contentsline {subsubsection}{\tocsubsubsection {}{4.5.4}{Density of metrics with measure rigidity}}{29}{subsubsection.4.5.4}%
+\contentsline {section}{\tocsection {}{5}{Geodesic currents and angular rigidity}}{30}{section.5}%
+\contentsline {subsection}{\tocsubsection {}{5.1}{Marked lengths and currents}}{30}{subsection.5.1}%
+\contentsline {subsection}{\tocsubsection {}{5.2}{Ideal endpoints and the Liouville current}}{31}{subsection.5.2}%
+\contentsline {subsection}{\tocsubsection {}{5.3}{Angular rigidity from short segments}}{33}{subsection.5.3}%
+\contentsline {section}{\tocsection {}{6}{Selection of closed geodesics}}{36}{section.6}%
+\contentsline {subsection}{\tocsubsection {}{6.1}{Minimizers in a fixed class}}{36}{subsection.6.1}%
+\contentsline {subsection}{\tocsubsection {}{6.2}{Selection by conformal variation}}{37}{subsection.6.2}%
+\contentsline {subsection}{\tocsubsection {}{6.3}{Proofs of Theorems\nonbreakingspace \ref {thm:main} and\nonbreakingspace \ref {cor:closing-lemma}}}{39}{subsection.6.3}%
+\contentsline {section}{\tocsection {}{7}{Further consequences and examples}}{40}{section.7}%
+\contentsline {subsection}{\tocsubsection {}{7.1}{Equidistribution for fixed metrics}}{40}{subsection.7.1}%
+\contentsline {subsection}{\tocsubsection {}{7.2}{Individual approximation without focal points}}{40}{subsection.7.2}%
+\contentsline {section}{\tocsection {}{}{References}}{42}{section*.2}%

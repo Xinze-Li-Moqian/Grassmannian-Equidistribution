@@ -1,0 +1,251 @@
+⚠ [13566/14004] Replayed Grassmannian.External.WhitneyEmbedding
+warning: Grassmannian/External/WhitneyEmbedding.lean:20:8: declaration uses `sorry`
+⚠ [13568/14004] Replayed Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticModel
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/AnalyticModel.lean:26:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.analyticModel`:
+  [Fact (finrank ℝ B = 2)]
+  [CompactSpace M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (finrank ℝ B = 2)] [CompactSpace M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [13874/14004] Replayed Grassmannian.External.WhitneyApproximation
+warning: Grassmannian/External/WhitneyApproximation.lean:20:8: declaration uses `sorry`
+⚠ [13941/14496] Replayed Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticApproximation
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/AnalyticApproximation.lean:271:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.analyticApproximation`:
+  [Fact (finrank ℝ B = 2)]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (finrank ℝ B = 2)] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [14108/14496] Replayed Grassmannian.Analysis.Fourier.TransportModes
+warning: Grassmannian/Analysis/Fourier/TransportModes.lean:355:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Analysis.Fourier.TransportModes.0.Grassmannian.Surfaces.fderiv_dualMode_in_chart`:
+  [Fact (finrank ℝ B = 2)]
+  [CompactSpace M]
+  [T2Space M]
+  [SecondCountableTopology M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact
+  (finrank ℝ B =
+    2)] [CompactSpace
+  M] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [14696/15176] Replayed Grassmannian.External.SingularSupport
+warning: Grassmannian/External/SingularSupport.lean:34:8: declaration uses `sorry`
+⚠ [14712/15176] Replayed Grassmannian.Paper.Theorem_1_3.Lemma_3_1.GapIdentity
+warning: Grassmannian/Paper/Theorem_1_3/Lemma_3_1/GapIdentity.lean:628:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.GapIdentity.0.Grassmannian.Surfaces.gap_fiber_formulas`:
+  [CompactSpace M]
+  [T2Space M]
+  [SecondCountableTopology M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace
+  M] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [14774/15176] Replayed Grassmannian.External.LiStaffa
+warning: Grassmannian/External/LiStaffa.lean:22:8: declaration uses `sorry`
+⚠ [14780/15176] Replayed Grassmannian.External.GenericJets
+warning: Grassmannian/External/GenericJets.lean:30:8: declaration uses `sorry`
+⚠ [14786/15176] Replayed Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox
+warning: Grassmannian/Dynamics/PoincareMap/SelectJetsFlowBox.lean:75:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.Dynamics.christoffelSecondKind_isChristoffel`:
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/PoincareMap/SelectJetsFlowBox.lean:515:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox.0.Grassmannian.Surfaces.Dynamics.smooth_ambient_inverse`:
+  [Fact (finrank ℝ B = 2)]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (finrank ℝ B = 2)] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [14788/15176] Replayed Grassmannian.Dynamics.Contact.Pullback
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:501:15: This simp argument is unused:
+  liftedCurve
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tangentSpaceCast_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:509:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.Dynamics.contDiffAt_contactOneForm`:
+  [FiniteDimensional ℝ B]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:545:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.Dynamics.contDiffAt_contactArea`:
+  [FiniteDimensional ℝ B]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:601:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Dynamics.Contact.Pullback.0.Grassmannian.Surfaces.Dynamics.contactOneForm_pullback_mfderiv_split`:
+  [FiniteDimensional ℝ B]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [14862/15176] Replayed Grassmannian.Dynamics.PoincareMap.SelectJetsTransverse
+warning: Grassmannian/Dynamics/PoincareMap/SelectJetsTransverse.lean:140:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Dynamics.PoincareMap.SelectJetsTransverse.0.Grassmannian.Surfaces.Dynamics.exists_branchCoordinates_of_hyperbolic`:
+  [SecondCountableTopology M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SecondCountableTopology M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/PoincareMap/SelectJetsTransverse.lean:229:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Dynamics.PoincareMap.SelectJetsTransverse.0.Grassmannian.Surfaces.Dynamics.stableGerm_of_diag_nhds`:
+  [SecondCountableTopology M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SecondCountableTopology M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/PoincareMap/SelectJetsTransverse.lean:523:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Dynamics.PoincareMap.SelectJetsTransverse.0.Grassmannian.Surfaces.Dynamics.hyperbolic_external_data`:
+  [SecondCountableTopology M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SecondCountableTopology M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [14866/15176] Replayed Grassmannian.Geometry.Riemannian.SmoothBaire
+warning: Grassmannian/Geometry/Riemannian/SmoothBaire.lean:31:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.smoothBaire`:
+  [Fact (finrank ℝ B = 2)]
+  [T2Space M]
+  [SecondCountableTopology M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact
+  (finrank ℝ B =
+    2)] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [14880/15176] Replayed Grassmannian.Dynamics.PoincareMap.DiskCycle
+warning: Grassmannian/Dynamics/PoincareMap/DiskCycle.lean:98:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.diskCycle`:
+  [Fact (finrank ℝ B = 2)]
+  [SecondCountableTopology M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact
+  (finrank ℝ B = 2)] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [14924/15176] Replayed Grassmannian.External.Homoclinics
+warning: Grassmannian/External/Homoclinics.lean:27:8: declaration uses `sorry`
+⚠ [14934/15176] Replayed Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.OrientedMark
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/OrientationCover/OrientedMark.lean:34:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.orientedMark`:
+  [MeasurableSpace M]
+  [BorelSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace M] [BorelSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [14948/15176] Replayed Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.PersistentCrossing
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Persistence/PersistentCrossing.lean:32:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.PersistentCrossing.0.Grassmannian.Surfaces.chooseCrossingDirection`:
+  [T2Space N]
+  [RegularSpace N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space N] [RegularSpace N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Persistence/PersistentCrossing.lean:80:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.PersistentCrossing.0.Grassmannian.Surfaces.excludesMovingOrbit`:
+  [IsManifold I 1 Z]
+  [RegularSpace N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold I 1 Z] [RegularSpace N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [15038/15176] Replayed Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Persistence/MarkedOrbits.lean:222:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.chartC2FirstCountable`:
+  [SecondCountableTopology M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SecondCountableTopology M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Persistence/MarkedOrbits.lean:552:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.persistence`:
+  [MeasurableSpace M]
+  [BorelSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace M] [BorelSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [16150/16292] Replayed Grassmannian.External.StableGraph
+warning: Grassmannian/External/StableGraph.lean:12:8: declaration uses `sorry`
+⚠ [16192/16292] Replayed Grassmannian.External.UniqueContinuation
+warning: Grassmannian/External/UniqueContinuation.lean:19:8: declaration uses `sorry`
+⚠ [16208/16292] Replayed Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Proof.lean:43:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof.0.Grassmannian.Surfaces.finiteOrderNeighborhood`:
+  [FiniteDimensional ℝ B]
+  [Fact (finrank ℝ B = 2)]
+  [CompactSpace M]
+  [T2Space M]
+  [SecondCountableTopology M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ
+  B] [Fact
+  (finrank ℝ B =
+    2)] [CompactSpace
+  M] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Proof.lean:111:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof.0.Grassmannian.Surfaces.atlasNormalIndex`:
+  [Fact (finrank ℝ B = 2)]
+  [SecondCountableTopology M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact
+  (finrank ℝ B = 2)] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [19972/20092] Replayed Grassmannian.External.Bonahon
+warning: Grassmannian/External/Bonahon.lean:20:8: declaration uses `sorry`
+✔ [20421/20528] Built Grassmannian.Analysis.Calculus.ScalarSpectral (1.2s)
+✔ [20423/20528] Built Grassmannian.Analysis.Calculus.CriticalSelection.Minmax (1.2s)
+✔ [20431/20532] Built Grassmannian.Analysis.Calculus.CriticalSelection.Chart (1.5s)
+✔ [20433/20532] Built Grassmannian.Analysis.Calculus.CriticalSelection.Flat (1.6s)
+✔ [20454/20542] Built Grassmannian.MeasureTheory.InvariantMeasures.Separation (1.4s)
+✔ [20458/20542] Built Grassmannian.Geometry.Liouville.SegmentAverage (1.5s)
+✔ [20490/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.ReturnCriterion (1.7s)
+✔ [20509/20553] Built Grassmannian.Analysis.Calculus.CriticalSelection.Null (1.4s)
+✔ [20515/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.MixtureSeparation (1.6s)
+✔ [20523/20553] Built Grassmannian.Geometry.Liouville.ConformalAreaRay (1.6s)
+✔ [20525/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.GenericReturns (3.4s)
+✔ [20529/20553] Built Grassmannian.Analysis.Calculus.CriticalSelection.Secant (1.3s)
+✔ [20531/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.SingleTestDensity (1.6s)
+✔ [20532/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.SingleTest (1.6s)
+✔ [20535/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.ComparisonJets (1.5s)
+✔ [20537/20553] Built Grassmannian.Analysis.Calculus.CriticalSelection.Normalize (1.4s)
+✔ [20539/20553] Built Grassmannian.Analysis.Calculus.CriticalSelection.Test (1.3s)
+✔ [20541/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.MarkedApproximation (4.5s)
+✔ [20543/20553] Built Grassmannian.Analysis.Calculus.CriticalSelection.Segments (1.8s)
+✔ [20545/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.ScalarCriterion (1.6s)
+✔ [20547/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.GeodesicSegments (3.7s)
+✔ [20549/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.CriticalTestDensity (1.8s)
+✔ [20551/20553] Built Grassmannian (1.8s)
+Build completed successfully (20553 jobs).

@@ -1,0 +1,111 @@
+﻿unit,part,source,old_paragraph,new_paragraph,old_lines,new_lines,action,reason,old,new
+U023,1,sections/06-selection/30-closing.tex,1,1,1–2,1–2,保留,已核对照版本与定稿，段落和源码一致。,"\subsection{Proofs of Theorems~\ref{thm:main} and~\ref{cor:closing-lemma}}
+\label{sec:reduction-main}\label{sec:reduction-closing}","\subsection{Proofs of Theorems~\ref{thm:main} and~\ref{cor:closing-lemma}}
+\label{sec:reduction-main}\label{sec:reduction-closing}"
+U023,2,sections/06-selection/30-closing.tex,2,2,4–10,4–10,保留,已核对照版本与定稿，段落和源码一致。,"\begin{proof}[Proof of Theorem~\ref{thm:main}]
+On $\mathcal C$ intersect the residual set of Theorem~\ref{thm:rigidity}
+with the one given by the equidistribution result recalled in
+Remark~\ref{rem:equidistribution}. For each $g$ in the intersection
+we can choose a sequence equidistributed on $M$, and for any such
+sequence Theorem~\ref{thm:rigidity} gives
+$\mu_N\rightharpoonup\LiouvilleProb{g}$.","\begin{proof}[Proof of Theorem~\ref{thm:main}]
+On $\mathcal C$ intersect the residual set of Theorem~\ref{thm:rigidity}
+with the one given by the equidistribution result recalled in
+Remark~\ref{rem:equidistribution}. For each $g$ in the intersection
+we can choose a sequence equidistributed on $M$, and for any such
+sequence Theorem~\ref{thm:rigidity} gives
+$\mu_N\rightharpoonup\LiouvilleProb{g}$."
+U023,3,sections/06-selection/30-closing.tex,3,3,12–19,12–19,保留,已核对照版本与定稿，段落和源码一致。,"On the residual subset of $\mathcal O$ in
+Theorem~\ref{thm:individual} the individual orbital probabilities
+already converge to $\LiouvilleProb{g}$. The lengths are bounded
+below by the injectivity radius of the fixed metric. Hence their
+sum diverges and every fixed initial segment has vanishing weight
+in \eqref{eq:averages}. For any continuous test the remaining
+integrals are uniformly close to the Liouville integral once the
+initial segment is sufficiently long.","On the residual subset of $\mathcal O$ in
+Theorem~\ref{thm:individual} the individual orbital probabilities
+already converge to $\LiouvilleProb{g}$. The lengths are bounded
+below by the injectivity radius of the fixed metric. Hence their
+sum diverges and every fixed initial segment has vanishing weight
+in \eqref{eq:averages}. For any continuous test the remaining
+integrals are uniformly close to the Liouville integral once the
+initial segment is sufficiently long."
+U023,4,sections/06-selection/30-closing.tex,4,4,21–26,21–26,保留,已核对照版本与定稿，段落和源码一致。,"By Lemma~\ref{lem:conjugate-open}, $\mathcal C\cup\mathcal O$
+is open and dense. A relatively meagre subset of either open
+set is meagre in $\Met^\infty(M)$.
+Thus the two residual sets together form a residual subset of
+$\Met^\infty(M)$.
+\end{proof}","By Lemma~\ref{lem:conjugate-open}, $\mathcal C\cup\mathcal O$
+is open and dense. A relatively meagre subset of either open
+set is meagre in $\Met^\infty(M)$.
+Thus the two residual sets together form a residual subset of
+$\Met^\infty(M)$.
+\end{proof}"
+U023,5,sections/06-selection/30-closing.tex,5,5,28–35,28–35,保留,已核对照版本与定稿，段落和源码一致。,"\begin{proof}[Proof of Theorem~\ref{cor:closing-lemma}]
+Given $g$ and $z=(x,v)\in S^gM$, take $h_j\to g$ smoothly from
+the residual set in Theorem~\ref{thm:main}. For each $j$, every
+nonempty open subset of $S^{h_j}M$ has positive Liouville measure
+and hence positive mass for some average in \eqref{eqn:equidistribution}.
+Both orientations of a closed geodesic give periodic vectors, so
+these vectors are dense. Using radial identification, choose
+$z_j=(x_j,v_j)\in S^{h_j}M$ of period $T_j>0$ with $z_j\to z$ in $TM$.","\begin{proof}[Proof of Theorem~\ref{cor:closing-lemma}]
+Given $g$ and $z=(x,v)\in S^gM$, take $h_j\to g$ smoothly from
+the residual set in Theorem~\ref{thm:main}. For each $j$, every
+nonempty open subset of $S^{h_j}M$ has positive Liouville measure
+and hence positive mass for some average in \eqref{eqn:equidistribution}.
+Both orientations of a closed geodesic give periodic vectors, so
+these vectors are dense. Using radial identification, choose
+$z_j=(x_j,v_j)\in S^{h_j}M$ of period $T_j>0$ with $z_j\to z$ in $TM$."
+U023,6,sections/06-selection/30-closing.tex,6,6,37–45,37–45,保留,已核对照版本与定稿，段落和源码一致。,"\begin{figure}[!htb]
+\centering
+\input{figures/06-selection/30-closing/10-closing}
+\caption{Closing a prescribed tangent vector.
+(a) $F_j$ sends $x$ to $x_j$ and $(\dd F_j)_x$ sends $v$ to $v_j$.
+(b) The tangent map $TF_j$ sends $z$ to $z_j$ and intertwines
+the two time-$T_j$ maps.}
+\label{fig:closing}
+\end{figure}","\begin{figure}[!htb]
+\centering
+\input{figures/06-selection/30-closing/10-closing}
+\caption{Closing a prescribed tangent vector.
+(a) $F_j$ sends $x$ to $x_j$ and $(\dd F_j)_x$ sends $v$ to $v_j$.
+(b) The tangent map $TF_j$ sends $z$ to $z_j$ and intertwines
+the two time-$T_j$ maps.}
+\label{fig:closing}
+\end{figure}"
+U023,7,sections/06-selection/30-closing.tex,7,7,47–59,47–59,保留,已核对照版本与定稿，段落和源码一致。,"To prescribe the initial vector we use a diffeomorphism close
+to the identity, as in the argument preceding Corollary~4 of
+\cite[p.~363]{Rifford}. Work in a chart about $x$, writing
+$v,v_j$ in its coordinate frame. Choose a compactly supported
+cutoff $\chi$ in the chart, equal to one near $x$, and a linear
+functional $\beta$ with $\beta(v)=1$. Set
+\[
+ F_j(y)=y+\chi(y)\bigl(x_j-x+\beta(y-x)(v_j-v)\bigr)
+\]
+and extend by the identity. Then $F_j(x)=x_j$ and
+$(\dd F_j)_x(v)=v+\beta(v)(v_j-v)=v_j$ (Figure~\ref{fig:closing}(a)).
+Since $F_j$ tends smoothly to the identity, it is a diffeomorphism
+for large $j$.","To prescribe the initial vector we use a diffeomorphism close
+to the identity, as in the argument preceding Corollary~4 of
+\cite[p.~363]{Rifford}. Work in a chart about $x$, writing
+$v,v_j$ in its coordinate frame. Choose a compactly supported
+cutoff $\chi$ in the chart, equal to one near $x$, and a linear
+functional $\beta$ with $\beta(v)=1$. Set
+\[
+ F_j(y)=y+\chi(y)\bigl(x_j-x+\beta(y-x)(v_j-v)\bigr)
+\]
+and extend by the identity. Then $F_j(x)=x_j$ and
+$(\dd F_j)_x(v)=v+\beta(v)(v_j-v)=v_j$ (Figure~\ref{fig:closing}(a)).
+Since $F_j$ tends smoothly to the identity, it is a diffeomorphism
+for large $j$."
+U023,8,sections/06-selection/30-closing.tex,8,8,61–66,61–66,保留,已核对照版本与定稿，段落和源码一致。,"Set $g_j=F_j^*h_j$. Then $g_j\to g$ smoothly and
+$F_j\colon(M,g_j)\to(M,h_j)$ is an isometry, so $z\in S^{g_j}M$.
+The tangent map $TF_j(y,w)=(F_j(y),(\dd F_j)_y(w))$ conjugates
+the flows without changing time (Figure~\ref{fig:closing}(b)).
+Since $TF_j(z)=z_j$, we have $\geoflow{g_j}{T_j}z=z$.
+\end{proof}","Set $g_j=F_j^*h_j$. Then $g_j\to g$ smoothly and
+$F_j\colon(M,g_j)\to(M,h_j)$ is an isometry, so $z\in S^{g_j}M$.
+The tangent map $TF_j(y,w)=(F_j(y),(\dd F_j)_y(w))$ conjugates
+the flows without changing time (Figure~\ref{fig:closing}(b)).
+Since $TF_j(z)=z_j$, we have $\geoflow{g_j}{T_j}z=z$.
+\end{proof}"

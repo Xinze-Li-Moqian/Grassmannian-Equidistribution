@@ -1,0 +1,28 @@
+\Title{cycle}{从角向闭合到整条双曲周期}{§§4.4.3–4.4.4 \quad / \quad 引理 4.7 的证明与两种轨道的汇合}
+\Block{保持一次返回与多次迭代的区别}{第 26–27 页}
+\para{取 $s=qI$，使 $q$ 步扭转角 $bs$ 维持在固定尺度。记 $\Phi_q$ 为缩放坐标中单次返回的实角提升。式 (4.2) 用 $\Delta_q\theta$ 标明截断模型的总增量。完整映射在固定条带上满足}
+\[
+\begin{aligned}
+ \Phi_q(\theta,s) &= (\theta+\beta+bs/q,s)+O_{C^1}(q^{-3/2}),\\
+ (\Theta,S)=\Phi_q^q(\theta,s)&=(\theta+q\beta+bs,s)+O_{C^1}(q^{-1/2}).
+\end{aligned}
+\]
+\para{缩放后的余项为 $\sqrt q\,E(w/\sqrt q)$，取微分时两个伸缩因子抵消。先用首次离开条带的反证控制全部中间点。再用每步导数范数至多 $1+C/q$ 和矩阵乘积的望远镜求和，保证 $q$ 步误差在值和一阶导数上都趋于零。}
+\Block{角向方程留下一个标量位移}{第 27–28 页}
+\para{选择整数 $p$ 使 $2\pi\le \operatorname{sgn}(b)(2\pi p-q\beta)\le4\pi$。在 $|b|s\in[\pi,5\pi]$ 两端有余量，$\Theta_s$ 与 $b$ 同号，故角向闭合唯一给图形 $s=h(\theta)$。尚需令 $\delta(\theta)=S(\theta,h(\theta))-h(\theta)$ 为零。}
+\para{在环带上保面积只推出相应一形式闭。修订稿把 $\lambda_q=s\,\dd\theta$ 写回圆盘，得到 $\Phi^*\lambda_q-\lambda_q$ 恰当。沿各次拉回求和，再限制到角向闭合图形上，才有 $\int_0^{2\pi}\delta(\theta)\,\dd\theta=0$。}
+\vspace{8pt}
+\noindent\begin{minipage}[c]{.56\linewidth}
+\includegraphics[width=\linewidth]{../final/figure-14.pdf}
+\end{minipage}\hfill\begin{minipage}[c]{.412\linewidth}
+\ty{\topic{如何选择双曲点}\quad 在零点处，}
+\[
+ 2-\operatorname{tr}(D\Phi_q^q)=-\Theta_s\delta'.
+\]
+\ty{非退化使所有零点均为简单零点。零均值与周期性给出两向穿越。选 $\delta'$ 与 $\Theta_s$ 同号的一处，迹就大于 $2$。最小周期整除 $q$，故最小周期的返回也双曲。}
+\end{minipage}
+\Block{一个容易漏掉的符号}{图 14(b) 示意正扭转}
+\ty{对 $\Theta(\theta,h(\theta))=\theta+2\pi p$ 求导，得 $\Theta_\theta-1=-\Theta_s h'$。代入 $\det(D\Phi_q^q-I)$ 后，右侧为 $-\Theta_s[S_\theta+(S_s-1)h']$。因此 $b<0$ 时须取向下穿越。}
+\Block{前移命题 4.11 中关于选轨的论证}{新增 §4.4.4，第 28–29 页}
+\para{注 2.3 和定理 4.6 分别给出两个剩余集。光滑度量空间的 Baire 性保证交集与给定的非空开集相交。若原轨道双曲，直接保留。若为椭圆型，先将变时导数投到模去流向的商空间，核对所有周期倍次满足引理 4.7，再选邻近的双曲周期。}
+\para{条带估计使整个截面周期的半径一致为 $O(q^{-1/2})$。截面可选在开集 $\mathcal K_{g_0}$ 内，流不变性给出 $\Gamma\subset\mathcal K_{g_0}$。两条路线都得到所需的光滑度量和双曲轨道。}

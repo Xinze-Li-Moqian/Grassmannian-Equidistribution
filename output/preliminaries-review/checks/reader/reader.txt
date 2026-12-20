@@ -1,0 +1,896 @@
+                                             Preliminaries
+                                          Xinze Li and Yangyang Li
+                    ∞
+               A C -closing lemma and equidistribution of closed geodesics on surfaces
+Let M be a closed connected smooth surface, possibly nonorientable. We retain the numbering of
+the paper.    Let π : S g M → M be the unit tangent bundle projection, Φgt the geodesic flow and
+R(x, v) = (x, −v) the reversal. For geometric measures, an overbar denotes normalization of a finite
+nonzero positive measure to a probability measure. With Lg (γ) the length of γ, Ag the area of M , µg
+Liouville measure on S g M and θ the angle in a local orthonormal frame, we have
+                          dLg              dAg               µg                   dθ
+                 dL̄g =         ,   dĀg =      ,     µ̄g =      ,    dµ̄g = dĀg    .
+                         Lg (γ)             Ag              2πAg                  2π
+We use dL̄g only for a specified curve of positive finite length. Arclength integrals count all passages at
+self-intersections and all traversals of a repeated curve.
+   For an oriented unit-speed closed geodesic γ of length L = Lg (γ) > 0, define the oriented and
+symmetrized orbital measures by
+                                                                  νγ+ + R# νγ+
+                                     ∫︂ L
+                                +
+                              νγ :=       δ(γ(t),γ̇(t)) dt, νγ :=              ,
+                                       0                               2
+where R# denotes pushforward by R. Both measures have mass L. Their probability normalizations are
+                                       νγ+             νγ     ν̄γ+ + R# ν̄γ+
+                                 ν̄γ+ =    ,     ν̄γ =     =                 .                       (1.1)
+                                        L              L            2
+An R-invariant measure or distribution is even.
+   On the flat square torus, horizontal circles at equidistributed heights sample area but miss almost all
+directions.
+             Sample on M                    Inside D                 Limit on S 1       Limiting mass of I
+
+                                                                                    I
+         D
+
+   (a)                                                            π                 0           0
+
+
+                                                                      1
+                                                                        (δ + δπ )
+                                                                      2 0
+
+
+
+                                                                                    I
+         D
+
+                                                                                             |I|   1
+   (b)                                                            π                 0            =
+                                                                                             2π    8
+
+
+                                                                       dθ/(2π)
+
+         Figure 1. Two sequences equidistributed on the square torus. Finite samples
+         appear on the left and limiting angular distributions in D on the right. Counting
+         both orientations, the fraction of the arclength inside D whose direction belongs
+         to I = [π/8, 3π/8] tends to zero in (a) and to 1/8 in (b).
+
+References to the full paper. Theorem 1.1 concerns equidistribution in every conformal class.
+Section 3 selects geodesics by conformal variation (Lemma 3.3 in Section 3.1). Section 4 proves projection
+rigidity (Theorem 1.3). Sections 5–7 treat intersections, currents and approximation by individual orbits
+(Theorem 1.4). Lemma 7.3 proves hyperbolicity in the relative interior of the no-conjugate-points region.
+
+                                                       1
+2
+
+
+Reading order
+2.1 Riemannian metrics and conformal classes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+       Why density must be proved separately in each conformal class
+2.2    Geodesic flow and conjugate points . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+       How variations of geodesics detect conjugate points
+2.3    Probability measures and weak convergence . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+       How to pass to a limit of projected measures
+2.4    Periodic orbits and orbital measures . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+       How to compare orbits for different metrics on one fixed bundle
+2.5    Linearized dynamics of periodic orbits . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+       How the return map detects degeneracy at a specified period
+2.6    The volume spectrum . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+       How the growth of critical lengths detects area
+
+                                                             2. Preliminaries
+   To compare closed geodesics for different metrics, we need a fixed space on which to compare
+their tangent lifts. We first describe the metrics and their geodesic flows, then identify all the
+unit tangent bundles with the same bundle of rays. This lets us follow both an orbit and its
+probability measure under perturbations. The volume spectrum will supply the closed geodesics
+to which we apply this construction.
+2.1. Riemannian metrics and conformal classes
+   Throughout, M is a closed connected smooth surface. We give Met∞ (M ) the topology of
+uniform convergence of the metric and all its derivatives in a finite system of relatively compact
+coordinate charts. It is open in the Fréchet space of smooth symmetric two-tensors and hence is
+a Baire space, meaning that every countable intersection of open dense subsets is dense.
+Definition 2.1 (Conformal classes). The group C ∞ (M, R>0 ) of positive smooth functions, with
+pointwise multiplication, acts on metrics by
+                          C ∞ (M, R>0 ) × Met∞ (M ) −→ Met∞ (M ),
+                                                                             (ρ, g) ↦−→ ρg.
+Two metrics g, h are conformally equivalent if h = e2u g for some u ∈ C ∞ (M, R). Since every
+positive smooth factor has this form, the conformal class of g is its orbit
+                                                     [g] = {e2u g : u ∈ C ∞ (M, R)}.
+The space of conformal structures on M and the quotient map are
+                                Met∞ (M )       Met∞ (M ) −→ Conf (M ),
+                 Conf (M ) := ∞           ,
+                              C (M, R>0 )                g ↦−→ [g].
+We keep M fixed and take no further quotient by diffeomorphisms.
+  Thus [g] denotes both a point of Conf (M ) and the fiber over that point. When varying a
+metric within this fiber we use the topology inherited from Met∞ (M ).
+Lemma 2.2 (Topology of a conformal class). For every g ∈ Met∞ (M ) the map
+                                                             C ∞ (M, R) −→ [g],
+                                                                            u ↦−→ e2u g
+is a homeomorphism for the relative C ∞ topology. In particular, every conformal class is a
+Baire space.
+                                                                                                    3
+
+
+Proof. On a surface h = e2u g gives dAh = e2u dAg . The inverse is therefore
+                                                        (︄            )︄
+                                                 1           dAh
+                                            h ↦−→ log                      .
+                                                 2           dAg
+The ratio of the two area densities is a positive smooth function, also on a nonorientable surface.
+Taking the area density is continuous in the C ∞ topology by the local determinant formula.
+Multiplication, exponentiation and the logarithm on positive functions are continuous in this
+topology, so both maps are continuous. The conclusion follows since C ∞ (M, R) is a Fréchet
+space.                                                                                          □
+
+   A subset of a topological space is called residual if it contains a countable intersection of
+open dense sets. A property is called generic if it holds on a residual set.
+   Even an open dense set of metrics can miss a whole fiber. For example, fix g ∈ Met∞ (M )
+and x ∈ M . The metrics h for which hx is not proportional to gx form an open dense set disjoint
+from [g]. To obtain Theorem 1.1 we will use the same countable family of open conditions on
+Met∞ (M ) and prove density of each condition in every fiber (Figure 2).
+
+                                R ∩ [g1 ]                     R ∩ [g2 ]            R ∩ [g3 ]
+
+
+
+
+    Met∞ (M )
+
+
+
+           g ↦→ [g]
+
+
+
+     Conf (M )
+                                [g1 ]                         [g2 ]                [g3 ]
+
+        Figure 2. The conformal quotient (schematic). The same set R is dense in
+        the space of metrics and meets every fiber in a dense Gδ . The dots mark only a
+        few members of each intersection. The curves depict the grouping of metrics by
+        conformal class and carry no assumption about the local geometry of the quotient.
+
+
+2.2. Geodesic flow and conjugate points
+   Fix a metric g. The unit tangent bundle and its projection are
+              S g M = {(x, v) ∈ T M : |v|g = 1},             π : S g M −→ M,   (x, v) ↦−→ x.
+The fiber Sxg M is the circle of unit vectors at x. For z = (x, v) ∈ S g M , let γz solve the geodesic
+equation ∇t γ̇z = 0 with γz (0) = x and γ̇z (0) = v. Here ∇t is covariant differentiation along the
+curve for the Levi-Civita connection of g. The speed stays equal to one. Since M is compact,
+the solution exists for all time.
+   The geodesic flow records both position and velocity. Its time maps and generating vector
+field are                                                         ⃓
+                           g                                   d ⃓⃓
+                         Φt (z) = (γz (t), γ̇z (t)), X(z) =          Φg (z).
+                                                              dt ⃓t=0 t
+4
+
+
+In particular Dz π(X(z)) = v, so X never vanishes. Velocity reversal R(x, v) = (x, −v) traces
+the same geodesic in the opposite direction. Uniqueness of the initial value problem gives
+                               γRz (t) = γz (−t),           R ◦ Φgt = Φg−t ◦ R.
+Figure 3 shows how the two lifts of a segment are related by reversing time.
+                                                 zt
+                z
+                                                                                        Φgt
+      Sxg M                                                                   z                       zt
+
+                                                    Rzt
+           Rz                                                             R                             R
+
+                                 π                                         Rz                         Rzt
+                                                                                        Φg−t
+              x                                          γz (t)
+     M
+                                                                                   Φgt (Rzt ) = Rz
+                    (a) The two tangent lifts                                     (b) Time reversal
+
+         Figure 3. Let z = (x, v) and zt = Φgt z. The lifted velocities lie at antipodal
+         points in each fiber. Forward time carries z to zt and Rzt to Rz.
+
+2.2.1. Geodesic variations and Jacobi fields
+   How does a change in the initial data affect the position at time t? Let F (s, t) be a smooth
+family of geodesics in the variable t, with F (0, t) = γ(t). For now the speeds may vary with s.
+The field J(t) = ∂s F (0, t) measures the first variation of position. To find its equation, use the
+curvature convention
+                         Rmg (U, V )W = ∇U ∇V W − ∇V ∇U W − ∇[U,V ] W.
+Since the connection is torsion free, ∇s ∂t F = ∇t ∂s F . Differentiating the geodesic equation gives
+                            0 = ∇s ∇t ∂t F = ∇2t ∂s F + Rmg (∂s F, ∂t F )∂t F.
+Definition 2.3 (Jacobi fields). A vector field J along a geodesic γ is a Jacobi field if it satisfies
+                                         ∇2t J + Rmg (J, γ̇)γ̇ = 0.
+  Conversely, every solution arises from a geodesic variation. Choose a curve of initial points
+with velocity J(0) and a field of initial velocities along it with value γ̇(0) and covariant derivative
+∇t J(0) at s = 0. These data can be prescribed independently in a parallel frame along the
+curve of initial points. The resulting variation field has the same initial data as J, hence agrees
+with it by uniqueness.
+  Along a unit-speed geodesic choose a parallel unit normal N (t) on the parameter line.
+This requires no orientation of M . Write J = aγ̇ + jN . Since the frame is parallel and
+Rmg (N, γ̇)γ̇ = Kg (γ)N , where Kg denotes Gaussian curvature, the vector equation becomes
+                                       0 = a′′ γ̇ + j ′′ + Kg (γ)j N.
+                                                    (︁              )︁
+
+Thus a is affine in t, and the normal component satisfies the scalar Jacobi equation
+                                        j ′′ (t) + Kg (γ(t))j(t) = 0.                                       (2.1)
+For a variation through unit-speed geodesics the tangential component is constant, since
+                                                              ⃓
+                             ′                   1          2⃓
+                                                              ⃓
+                            a (t) = ⟨∇t J, γ̇⟩g = ∂s |∂t F |g ⃓     = 0.
+                                                 2              s=0
+                                                                                                                    5
+
+
+2.2.2. Conjugate times and the space of metrics
+   Two times s < t are conjugate along γ if a nonzero Jacobi field vanishes at both times. The
+corresponding points are called conjugate along this segment. The tangential component of such
+a field is affine with two zeros and hence vanishes identically. It therefore suffices to look for a
+nonzero solution of (2.1) vanishing at s and t.
+Definition 2.4 (The conjugate region). The conjugate region of g is
+                              Kg = {z ∈ S g M : γz has a pair of conjugate times}.
+Neither time has to be zero. The corresponding sets of metrics are
+                                         C = {g : Kg ̸= ∅},     N = {g : Kg = ∅}.
+For [g] ∈ Conf (M ) the metrics in this class that remain free of conjugate points under small
+conformal perturbations form the relative interior
+                                                               (︁        )︁
+                                                   O[g] = Int[g] N ∩ [g] .
+Lemma 2.5. The region Kg is open and invariant under the geodesic flow and reversal. The
+set C is open, and for every [g] ∈ Conf (M ) the union (C ∩ [g]) ∪ O[g] is open and dense in [g].
+
+Proof. Suppose z = (x, v) ∈ Kg and choose conjugate times s < t. A nonzero scalar solution
+vanishing at s has nonzero derivative there. Rescale it so that j(s) = 0 and j ′ (s) = 1. The
+zero at t is simple by uniqueness. Choose two times in (s, ∞) on opposite sides of t at which
+j has opposite signs. These signs persist under small changes of the initial vector and of the
+metric, by continuous dependence of the geodesic and scalar Jacobi equations. For a nearby
+metric h use (x, v/|v|h ) in place of z = (x, v). The perturbed solution still vanishes at s and has
+a second zero between the two chosen times. This proves both openness assertions. Translation
+and reversal of time preserve the existence of the two zeros. Finally every relatively open set in
+[g] disjoint from C lies in O[g] (Figure 4).                                                      □
+
+
+                               [g]                                       Their union is open and dense in [g]
+
+         ∂[g] (N ∩ [g])
+                                                                          C ∩ [g]                      O[g]
+                                                                       Sections 3–4               Sections 5–7
+        C ∩ [g]                      g           O[g]
+                          h
+       Kh ̸= ∅                               stable in [g]
+                    U                                                 Theorem 1.3                  Theorem 1.4
+          h∈U ∩C                                                    Generic projection           Individual orbit
+                                                                         rigidity                 approximation
+          (a) A relative neighborhood of g                                       (b) The two branches
+
+        Figure 4. The topology is relative to [g]. Every relative neighborhood U of a
+        boundary metric g contains a metric h with conjugate points. The boundary is
+        schematic. The relative interior O[g] may be empty. The two arguments on the
+        right supply dense conditions within this same class.
+
+
+2.3. Probability measures and weak convergence
+   We shall compare measures on the unit tangent bundle by testing them against continuous
+functions. We first recall how weak convergence behaves under projection.
+6
+
+
+Definition 2.6 (Weak convergence). Let Y be a compact metric space. We denote by Prob(Y )
+the space of Borel probability measures on Y and equip it with the weak-⋆ topology inherited
+from C(Y, R)∗ . We write µj ⇀ µ and say that µj converges weakly to µ if
+                               ∫︂             ∫︂
+                        lim         φ dµj =            φ dµ     for every φ ∈ C(Y, R).
+                       j→∞ Y                   Y
+
+  For a compact metric space Z and a Borel map F : Y → Z, the pushforward   of µ is defined
+by (F# µ)(B) = µ(F −1 (B)) for every Borel set B ⊆ Z. We write µ(φ) = Y φ dµ.
+                                                                     ∫︁
+
+
+Lemma 2.7 (Weak compactness and pushforward). Let Y, Z be compact metric spaces. Then
+the following hold.
+     (i) The space Prob(Y ) is compact and metrizable in the weak-⋆ topology.
+    (ii) For every continuous map F : Y → Z, the pushforward
+                                      F# : Prob(Y ) −→ Prob(Z),
+                                                 µ ↦−→ F# µ
+       is continuous and affine.
+
+Proof. For (i), by the Riesz representation theorem we identify
+                          Prob(Y ) = {µ ∈ C(Y, R)∗ : µ ≥ 0, µ(1) = 1}.
+For every such functional µ,
+                         |µ(φ)| ≤ ∥φ∥∞ µ(1) = ∥φ∥∞                   (φ ∈ C(Y, R)).
+Thus ∥µ∥ = 1, with equality attained on the constant function 1. Positivity and normalization
+are weak-⋆ closed conditions. It follows from the Banach–Alaoglu theorem that Prob(Y ) is
+compact. Since C(Y, R) is separable, the weak-⋆ topology on the dual unit ball is metrizable.
+  For (ii), we have
+                         ∫︂                    ∫︂
+                               φ d(F# µ) =             (φ ◦ F ) dµ   (φ ∈ C(Z, R)).
+                          Z                        Y
+
+Since φ ◦ F is continuous on Y , the identity gives continuity of F# . It also gives affinity by
+linearity of the integral in µ.                                                               □
+
+2.4. Periodic orbits and orbital measures
+   A vector z ∈ S g M is periodic if Φgt z = z for some t > 0. Its orbit is the tangent lift of a
+unit-speed closed g-geodesic.
+
+Definition 2.8 (Primitive closed geodesics). Let γ be a unit-speed closed g-geodesic. Its
+primitive period is
+                              T := min{t > 0 : (γ(t), γ̇(t)) = (γ(0), γ̇(0))}.
+We call the period specified by the parametrization of γ its marked period. We say that γ is
+primitive if its marked period is T .
+
+   The return times form a closed subgroup of R, and the unit speed condition excludes
+arbitrarily small positive returns. Thus the marked period is mT for some integer m ≥ 1, and
+γ : R/(mT Z) → M traverses its primitive orbit exactly m times. A closed geodesic is simple if it
+is an embedding of its parameter circle into M . A primitive geodesic may have self-intersections,
+since a return to the same point need not restore the initial velocity.
+                                                                                                                7
+
+
+2.4.1. Comparing metrics on a fixed bundle
+   A unit vector for g need not have unit length for h. Its positive ray, however, has a unique
+unit representative for each metric. Keeping the ray also keeps the direction of travel.
+Notation 2.9 (Comparing unit bundles). Write P+ T M = (T M \ 0)/R>0 for the bundle of
+positive rays. The identifications and changes of representative are
+                                         ιg : S g M −→ P+ T M, (x, v) ↦−→ (x, [v]),
+                    ρg,h = (ιh )−1 ◦ ιg : S g M −→ S h M,            (x, v) ↦−→ (x, v/|v|h ).
+For measures mj on S gj M and m on S g M , weak convergence on varying bundles means
+                                       (ιgj )# mj ⇀ (ιg )# m      on P+ T M.
+   Projection and reversal are the same on this common space for all metrics (Figure 5). We
+also write Φgt for ιg ◦ Φgt ◦ (ιg )−1 on P+ T M . This flow still depends on g.
+
+      Tx M                                                               ιg j                    ιg
+                                            v/|v|h
+                                                         S gj M                    P+ T M                Sg M
+                               v
+
+                                                                         π                π
+                                                                                                     π
+                          0
+                                                                                      M
+                               Sxg M
+       Sxh M                                                                 (ιgj )# mj ⇀ (ιg )# m
+             (a) Radial identification                               (b) A common space of rays
+
+       Figure 5. The two unit representatives of a positive ray can have different
+       lengths in a fixed frame. Projection to M commutes with passage to rays. The
+       bottom formula compares the pushforwards of probabilities on varying bundles.
+
+2.4.2. Orbital measures and the Liouville probability
+   Let γ have primitive period T and marked period mT , and put z = (γ(0), γ̇(0)). In the
+notation of (1.1), the two orbital measures act on a continuous function φ on S g M by
+                                          ∫︂ mT                     ∫︂ T
+                              νγ+ (φ) =           φ(Φgt z) dt = m          φ(Φgt z) dt,
+                                            0                        0
+                               νγ (φ) = 21 νγ+ (φ) + νγ+ (φ ◦ R) .
+                                            (︁                      )︁
+
+Both have mass mT = Lg (γ). Dividing by this length gives ν̄γ+ and ν̄γ , which are unchanged by
+iteration.
+   For comparison, the Liouville measure assigns uniform angular measure to each fiber. In a
+local orthonormal frame,
+                                                    dµg          dθ
+                         dµg = dAg dθ,      dµ̄g =       = dĀg     .
+                                                   2πAg          2π
+Here dθ denotes angular length, invariant under rotations and reflections, so these expressions
+also apply on a nonorientable surface. Liouville’s theorem gives flow invariance. Reversal shifts
+the angle by π and hence preserves both measures. Integration over the circle gives
+                                    π# µg = 2π dAg ,           π# µ̄g = dĀg .
+  We separate the three conditions just verified, since the projection alone only specifies how
+mass is distributed on the surface.
+8
+
+
+Definition 2.10 (Invariant probabilities). In Prob(S g M ) put
+                               Ig = {m : (Φgt )# m = m for every t ∈ R},
+                              Igev = {m ∈ Ig : R# m = m},
+                               Pg = {m ∈ Igev : π# m = dĀg }.
+  Thus µ̄g ∈ Pg . For distributions on compact manifolds we use the same duality (F# m)(φ) =
+m(φ ◦ F ) as for measures, with smooth maps and smooth tests.
+Lemma 2.11 (Projection of orbital probabilities). For every oriented unit-speed closed g-geodesic
+γ, ν̄γ+ ∈ Ig and ν̄γ ∈ Igev . For every φ ∈ C(M, R),
+                                                                          1
+                  ∫︂                         ∫︂                  ∫︂                    ∫︂
+                        φ d(π# ν̄γ+ ) =         φ d(π# ν̄γ ) = φ dL̄g =                       φ dLg .
+                   M                          M                γ        Lg (γ)            γ
+
+Proof. Periodicity gives flow invariance of ν̄γ+ . Since R ◦ Φgt = Φg−t ◦ R, the reversed probability
+is also invariant. Their average ν̄γ is therefore even and invariant. Both orientations have the
+same projection since π ◦ R = π. The integral formula follows from (1.1) and the unit-speed
+parametrization.                                                                                   □
+Definition 2.12 (Equidistribution). Let (γj )j≥1 be a sequence of oriented closed g-geodesics.
+Weighting the first N orbits by their lengths gives the oriented and symmetrized probabilities
+                                N
+                                ∑︂                                                   N
+                                                                                     ∑︂
+                                      νγ+j                                        νγj
+                               j=1                            µ̄+        +
+                                                                N + R# µ̄N    j=1
+                       µ̄+
+                         N := N                   ,    µ̄N :=              = N           .
+                              ∑︂                                   2         ∑︂
+                                    Lg (γj )                                    Lg (γj )
+                              j=1                                                j=1
+We distinguish the following four notions of equidistribution.
+                        π# µ̄N ⇀ dĀg (equidistribution on M ),
+                           µ̄N ⇀ µ̄g              (symmetrized equidistribution),
+                           µ̄+
+                             N ⇀ µ̄g              (oriented equidistribution),
+                           ν̄γ+j ⇀ µ̄g            (individual oriented equidistribution).
+   The first three limits concern the first N orbits together as N → ∞. The last concerns
+a single orbit at a time as j → ∞. By Lemma 2.11, π# µ̄+   N = π# µ̄N for every N . The two
+sequences in Figure 1 show why knowing this projection alone can leave the angular distribution
+undetermined.
+2.4.3. Weak limits under metric variation
+   A limit of invariant probabilities must be tested against the flow of the limiting metric. The
+next lemma explains why one can pass to that flow even though the test functions then vary.
+Lemma 2.13 (Weak limits). Let gj → g smoothly and let probabilities mj on S gj M converge
+weakly to m on S g M . Then π# mj ⇀ π# m. Each of the assignments g ↦→ Ig , g ↦→ Igev and
+g ↦→ Pg has closed graph and compact values. Moreover µ̄gj ⇀ µ̄g .
+Proof. Fix t ∈ R and identify the unit bundles with P+ T M as in Notation 2.9. The time maps
+ g
+Φt j converge uniformly to Φgt by smooth dependence of the geodesic equation on the metric. If
+mj is invariant, then for every F ∈ C(P+ T M, R),
+                       ⃓∫︂          ∫︂   ⃓ ⃓∫︂                         ⃓
+                       ⃓ F ◦ Φg dm − F dm⃓ ≤ ⃓ (F ◦ Φg − F ) d(m − mj )⃓
+                       ⃓                 ⃓ ⃓                           ⃓
+                       ⃓      t          ⃓ ⃓         t                 ⃓
+                                                                                 g
+                                                            + ∥F ◦ Φgt − F ◦ Φt j ∥∞ −→ 0.
+                                                                                                   9
+
+
+The first term tends to zero by weak convergence and the second by uniform continuity of
+F . Thus m is invariant. Under the same identification, projection and reversal are fixed
+maps. Lemma 2.7(ii) therefore gives π# mj ⇀ π# m and R# mj ⇀ R# m. In local frames
+orthonormalized for gj the area densities and the rays corresponding to each angle converge
+uniformly on compact sets. Integrate against dθ/(2π) and use a partition of unity to obtain
+Liouville convergence. Projection gives convergence of the normalized areas as well. All three
+conditions therefore pass to limits. The fibers of these graphs are compact since they are closed
+in Prob(P+ T M ), which is compact by Lemma 2.7(i).                                            □
+2.5. Linearized dynamics of periodic orbits
+2.5.1. Poincaré return maps
+   Every point of a periodic orbit of period T is fixed by the time-T map. To distinguish nearby
+periodic orbits from changes of the initial point along the same orbit, we follow the flow from a
+transverse section back to that section. This allows us to study a periodic orbit through a fixed
+point of a map of a two-dimensional disk.
+   Let z ∈ S g M be a periodic vector of primitive period T , so that
+                                            ΦgT (z) = z.
+Choose a smooth two-dimensional disk Σ ⊂ S g M through z transverse to the flow, that is,
+                                    Tz S g M = Tz Σ ⊕ RX(z).
+For a nearby point y ∈ Σ, the point ΦgT (y) need not lie in Σ (Figure 6(a)). We must therefore
+allow the return time to depend on y.
+   Near z, write Σ = {r = 0} for a smooth function r with drz ̸= 0. To find the return of y near
+time T , we solve
+                                             r(Φgt (y)) = 0
+for t. At (y, t) = (z, T ) we have r(ΦgT (z)) = r(z) = 0. Since ker drz = Tz Σ, transversality gives
+                                            ⃓
+                               ∂
+                                 r(Φgt (z))⃓⃓
+                                            ⃓
+                                                  = drz (X(z)) ̸= 0.
+                              ∂t              t=T
+By the implicit function theorem, there exist a neighborhood U ⊆ Σ of z, an open interval J
+containing T and a unique smooth function
+                                           τ : U −→ J
+such that τ (z) = T and, for every y ∈ U and t ∈ J,
+                                  Φgt (y) ∈ Σ   ⇐⇒         t = τ (y).
+Definition 2.14 (Poincaré return map). The Poincaré return map associated with z and Σ is
+                                       Ξ : U −→ Σ,
+                                            y ↦−→ Φgτ (y) (y).
+We call τ the return time function.
+   By construction, Ξ(z) = z. Applying the same argument near time −T gives a backward
+return map. Starting at Ξ(y), the time −τ (y) takes us back to y and is close to −T . Uniqueness
+of the return in each direction shows that the two maps are local inverses. Thus Ξ is a local
+diffeomorphism near z.
+Iterates of the return map. Since Ξ(U ) need not be contained in U , the second iterate of
+Ξ : U → Σ may fail to be defined on all of U (Figure 6(b)). For each fixed integer m ≥ 1, we
+can nevertheless define Ξm near z. Indeed, if Ξj is defined near z, then it is continuous there
+and fixes z. Shrinking the neighborhood so that Ξj (y) ∈ U allows us to apply Ξ once more.
+10
+
+
+     By the flow property, the successive return times add up to give
+                                            Ξm (y) = Φg∑︁m−1                  (y).
+                                                           j=0
+                                                                 τ (Ξj (y))
+
+The total return time tends to mT as y → z. At the fixed point, the chain rule gives
+                                        Ξm (z) = z,        Dz Ξm = (Dz Ξ)m .
+
+
+                   Γ                                                               Γ
+
+                                                                                       Ξ2 (U )
+
+
+
+
+                                z                                                                z
+                         y
+                                                 ΦgT (y)            U
+                         Ξ(y)                                                                               Ξ(U )
+
+
+              Σ                                                               Σ
+                                                                                       Ξ             Ξ
+                   τ (z) = T,       τ (y) < T                                     U −−→ Ξ(U ) −−→ Ξ2 (U )
+                   (a) Return time τ (y)                                             (b) Two returns on Σ
+
+         Figure 6. The periodic orbit Γ meets the transverse disk Σ at z. (a) Here
+         τ (y) < T . The red segment runs from the return point Ξ(y) to the fixed-
+         time image ΦgT (y). (b) For the hyperbolic model Ξ(s, u) = (s/2, 2u), the blue
+         neighborhood U and its images Ξ(U ) (green) and Ξ2 (U ) (red) lie on the same
+         disk. The model is defined on a neighborhood containing both U and Ξ(U ).
+
+Dependence on the transverse section. Let Σ1 and Σ2 be two transverse disks through z, with
+return maps Ξ1 and Ξ2 and return times τ1 and τ2 . We compare the maps by following each
+orbit from Σ1 to Σ2 for a short time.
+   Applying the implicit function theorem as above, now near time zero, gives a unique smooth
+time s(y) near zero such that
+                                    H(y) := Φgs(y) (y) ∈ Σ2 ,         y ∈ Σ1 near z.
+Here s(z) = 0, and interchanging the two disks gives a local inverse of H. Starting at H(y), we
+reach H(Ξ1 (y)) after time
+                                  −s(y) + τ1 (y) + s(Ξ1 (y)).
+This time tends to T as y → z. By uniqueness of the return to Σ2 near T , it equals τ2 (H(y)).
+Thus
+                                H ◦ Ξ1 = Ξ2 ◦ H near z.
+Differentiating at z and using H(z) = z, we obtain
+                  Dz Ξ2 = Dz H ◦ Dz Ξ1 ◦ (Dz H)−1 ,                 Spec(Dz Ξ2 ) = Spec(Dz Ξ1 ).
+Moving the base point along the orbit amounts to transporting the disk by a fixed flow time.
+The same flow map conjugates the two returns since it commutes with the flow. The eigenvalues
+therefore depend only on the periodic orbit.
+                                                                                                                       11
+
+
+2.5.2. Linearization and multipliers
+   Having reduced the study of a periodic orbit to that of a fixed point of the Poincaré return
+map, we now consider its linearization
+                                                   Dz Ξ : Tz Σ −→ Tz Σ.
+Since Σ is two-dimensional, this map has two eigenvalues λ1 , λ2 ∈ C, counted with algebraic
+multiplicity. Changing the transverse disk conjugates the linearizations, as we have just seen, so
+it leaves these eigenvalues unchanged.
+2.5.3. Hyperbolic and elliptic periodic orbits
+   An eigenvector with multiplier λ is multiplied by λm after m returns. We first distinguish
+two ways in which the linearized return can act.
+Definition 2.15 (Multipliers, hyperbolicity and ellipticity). We call the eigenvalues λ1 , λ2 of
+the linearized primitive return Dz Ξ the multipliers of the periodic orbit through z.
+  (i) The orbit is hyperbolic if
+                                               |λ1 | ̸= 1,      |λ2 | ̸= 1.
+ (ii) The orbit is elliptic if, after relabeling the multipliers if necessary,
+                                      λ1 = eiθ ,       λ2 = e−iθ ,         0 < θ < π.
+      We call an elliptic orbit rationally elliptic if θ/(2π) ∈ Q and irrationally elliptic otherwise.
+  The two models in Figure 7 do not exhaust the possibilities. An orbit with a multiplier 1 or
+−1 is neither hyperbolic nor elliptic.
+
+        W u (Γ)             W s (Γ)                                   Invariant torus
+                                             Eu
+                                                      Av
+                                                                                                 Av
+                                                           v                                                   β   v
+                  Γ                                                             Γ
+                                               0        Es                                                 0
+            z                                                          z
+    Σ                                                           Σ
+
+                                            A = Dz Ξ                                                   A = Dz Ξ
+                                                                                                      iβ
+           (a) Hyperbolic     A(x, y) = (x/2, 2y)                             (b) Elliptic   A(v) = e v
+
+         Figure 7. Hyperbolic and elliptic periodic orbits. Each panel shows a local
+         model near Γ and the linearized return A = Dz Ξ on Tz Σ. In the tangent plane,
+         open and filled dots mark v and Av, respectively. (a) Trajectories on the stable
+         manifold W s (Γ) approach Γ in forward time, and those on the unstable manifold
+         W u (Γ) do so in backward time. Their intersections with Σ are tangent at z to
+         the contracting and expanding eigendirections
+                                           √           E s and E u , respectively. (b) The
+         return rotates vectors by β = π/ 2. The invariant torus belongs to this rigid
+         rotation model. Ellipticity alone does not imply a foliation by invariant tori.
+
+  For each integer m ≥ 1, the return near time mT has derivative
+                                                    Dz Ξm = (Dz Ξ)m .
+Its eigenvalues are therefore λm        m
+                               1 and λ2 . Indeed, in a basis over C in which Dz Ξ is upper
+triangular, taking the mth power raises each diagonal entry to the mth power.
+12
+
+
+2.5.4. Nondegeneracy at a marked period
+   To follow a periodic orbit as the metric varies, we look for a nearby point y on the section
+satisfying Ξm (y) = y. In local coordinates on Σ the equation becomes
+                                          Ξm (y) − y = 0.
+At z the derivative of the left-hand side with respect to y is
+                                            Dz Ξm − I.
+To apply the implicit function theorem with the metric as a parameter, we need this operator
+to be invertible.
+Definition 2.16 (Nondegeneracy at a marked period). A periodic vector z ∈ S g M of primitive
+period T is nondegenerate at the marked period mT if
+                 / Spec(Dz Ξm )
+                1∈                    or, equivalently, if      det(Dz Ξm − I) ̸= 0.
+Unless a period is specified, nondegeneracy refers to T . We write
+                 Pernd (g) := {z ∈ S g M : z is a nondegenerate periodic vector}.
+Remark 2.17 (Nondegeneracy under iteration). By Definition 2.15 and the identity Dz Ξm =
+(Dz Ξ)m , nondegeneracy at mT is equivalent to
+                                       λm
+                                        1 ̸= 1,      λm
+                                                      2 ̸= 1.
+This implies nondegeneracy at T . The converse fails when both multipliers are −1, since the
+orbit is then nondegenerate at T but degenerate at 2T .
+   The orbit is nondegenerate at every iterate precisely when neither multiplier is a root of
+unity. This holds for every hyperbolic orbit. For an elliptic orbit it holds exactly when θ/(2π)
+is irrational. Indeed, if θ/(2π) = p/q in lowest terms, then
+                                                          −2πimp/q
+                               λm
+                                1 =e
+                                    2πimp/q
+                                            ,        λm
+                                                      2 =e         .
+Both equal 1 precisely when q divides m. In particular, a rationally elliptic orbit is nondegenerate
+at T and first becomes degenerate at qT .
+   For the openness argument in Lemma 3.3, we need to continue a primitive orbit under
+perturbations of the metric. Nondegeneracy at T suffices for this purpose. In Section 7, under
+the additional geometric hypotheses of Lemma 7.3, we obtain the stronger conclusion that every
+closed geodesic is hyperbolic.
+2.5.5. Isolation of periodic orbits
+   What can we expect to be isolated in the full unit tangent bundle? If ΦgmT (z) = z, then for
+every t ∈ R the flow property gives
+                                   ΦgmT (Φgt (z)) = Φgt (ΦgmT (z))
+                                                  = Φgt (z).
+Thus every point on the orbit of z is fixed by the time-mT map (Figure 8(a)). Differentiating
+at t = 0 gives
+                                     Dz ΦgmT (X(z)) = X(z).
+Since X(z) ̸= 0, the time map always has eigenvalue 1 in the flow direction. Passing to a
+transverse disk removes this freedom to shift the initial point along the orbit.
+   On the disk, nondegeneracy at mT makes z an isolated solution of Ξm (y) = y by the implicit
+function theorem. Figure 8(b) illustrates this for m = 1 in a hyperbolic example. Hyperbolicity
+is unnecessary here. The return time of a fixed point of Ξm may be close to mT without equaling
+it. In the full unit tangent bundle we ask instead which nearby points return at exactly mT .
+                                                                                                                        13
+
+                            Γ                                  q                        V ⊂Σ
+                                                                                                             Ξ(y)
+
+
+                                                                                                                    y
+
+                                                                                                      z
+                                              z
+
+
+
+
+                                Σ
+
+                                    ΦgT (q) = q   (q ∈ Γ)                                      V ∩ Fix(Ξ) = {z}
+                                    (a) The time-T map                                  (b) The Poincaré return map
+
+                       Figure 8. Fixed points of the time-T map and of the Poincaré return map. (a)
+                       Every point q of the periodic orbit Γ is fixed by ΦgT . The arrows indicate the
+                       direction of the flow. (b) In the hyperbolic model Ξ(s, u) = (s/2, 2u), the only
+                       fixed point of Ξ in the neighborhood V ⊂ Σ is z. Each arrow joins a point y
+                       (open circle) to its image Ξ(y) (filled circle).
+
+
+                Definition 2.18 (Isolation at a marked period). A periodic vector z ∈ S g M of primitive period
+                T is isolated at the marked period mT if there exists a neighborhood U ⊆ S g M of z such that
+
+                                                  U ∩ Fix(ΦgmT ) = U ∩ {Φgt (z) : t ∈ R}.
+
+                2.5.6. Persistence under metric perturbations
+                   The next lemma shows that nondegeneracy at mT implies isolation in the sense of Defini-
+                tion 2.18. It also allows us to follow the orbit as the metric varies, with the marked period
+                varying near mT . We work on the common space P+ T M of Notation 2.9, so we can use a single
+                transverse disk for all nearby metrics.
+     Xinze is
+   reviewing
+                Lemma 2.19 (Persistence of nondegenerate periodic orbits). Let g ∈ Met∞ (M ) and let
+19 Dec 2026     z ∈ S g M be a periodic vector of primitive period T . Fix an integer m ≥ 1 and suppose that z is
+  22:01 EST     nondegenerate at the marked period mT .
+                   (i) Isolation. The vector z is isolated at mT .
+                  (ii) Persistence. There exist a neighborhood U of g in Met∞ (M ), a transverse disk Σ ⊂
+                       P+ T M through z and an open interval J ⊂ (0, ∞) containing mT such that for every
+                       h ∈ U there is a unique pair (zh , Th ) ∈ Σ × J satisfying
+
+                                                               ΦhTh (zh ) = zh .
+
+                       The map h ↦→ (zh , Th ) is continuous and (zg , Tg ) = (z, mT ).
+                 (iii) Nondegeneracy and hyperbolicity. The vector zh is nondegenerate at Th . If z is
+                       hyperbolic, then so is zh .
+                 (iv) Continuity of orbital probabilities. Let γh be the unit-speed closed h-geodesic with
+                       initial ray zh and marked period Th . The maps
+
+                                                        h ↦−→ ν̄γ+h ,      h ↦−→ ν̄γh
+
+                      are continuous from U to Prob(P+ T M ) in the weak topology.
+14
+
+
+Proof. We first prove (ii). Choose a transverse disk through z with local defining function r.
+The equation for a return to the disk at a time near mT is
+                                                       r(Φht (y)) = 0.
+At (h, y, t) = (g, z, mT ) the left side vanishes and its time derivative is nonzero by transversality.
+By continuous dependence for the geodesic equation, the flow and its first derivatives in (y, t)
+vary continuously with h on compact time intervals. The implicit function theorem with h as a
+parameter therefore gives a unique return time τh (y) near mT . Both τh and the return map
+                                             Ξh,mT (y) := Φhτh (y) (y)
+depend continuously on h in the C 1 topology near z.
+   At g the return near mT is the mth iterate of the return Ξ near T . In disk coordinates set
+F (h, y) = Ξh,mT (y) − y. Then
+                               F (g, z) = 0,               Dy F (g, z) = (Dz Ξ)m − I.
+The latter matrix is invertible by hypothesis. A second application of the implicit function
+theorem with parameters gives a unique nearby solution zh of F (h, zh ) = 0, continuous in h.
+Set Th = τh (zh ). After shrinking the disk to Σ and choosing U and J sufficiently small, any pair
+(y, t) ∈ Σ × J with Φht (y) = y must satisfy t = τh (y) and F (h, y) = 0. This proves (ii).
+   For (i), any point near z fixed by ΦgmT can be moved along its orbit for a short time to a
+point of Σ. This point is still fixed by ΦgmT , so it equals z by (ii). Conversely, every point on
+the orbit of z is fixed by ΦgmT .
+   For (iii), Dzh Ξh,mT converges to (Dz Ξ)m as h → g. The latter has no eigenvalue equal to 1
+and, if z is hyperbolic, no eigenvalue on the unit circle. Both exclusions persist after shrinking
+U. Hyperbolicity at the marked period implies hyperbolicity at the primitive period, since every
+power of a multiplier of modulus one still has modulus one.
+   For (iv), fix h0 ∈ U and φ ∈ C(P+ T M, R). Rescaling time to [0, 1] gives, as h → h0 ,
+                                                   ∫︂ Th
+                                            1
+                    ∫︂
+                               φ dν̄γ+h =                  φ(Φht (zh )) dt
+                      P+ T M                Th         0
+                                            ∫︂ 1
+                                      =            φ(ΦhsTh (zh )) ds
+                                             0
+                                              ∫︂ 1                                ∫︂
+                                      −→               φ(ΦhsT0h (zh0 )) ds =                φ dν̄γ+h .
+                                                   0           0                   P+ T M          0
+
+
+Indeed, (ii) and continuous dependence of the flow give uniform convergence of the integrands
+on [0, 1]. Applying the same argument to φ ◦ R and using (1.1) proves weak continuity of the
+symmetrized probabilities.                                                                 □
+2.5.7. Normal holonomy and degeneracy
+   To test nondegeneracy under a change of curvature, we express the linearized return in terms
+of (2.1). The boundary conditions depend on whether parallel transport preserves or reverses
+the normal direction.
+Lemma 2.20 (Normal holonomy and degeneracy). Let γ be a unit-speed closed g-geodesic of
+primitive period T , let z = (γ(0), γ̇(0)) and let Ξ be the return map near T . Choose a parallel unit
+normal N (t) along γ on R and define the normal holonomy ε ∈ {1, −1} by N (T ) = εN (0). For
+every integer m ≥ 1, the return at mT is degenerate if and only if the scalar Jacobi equation (2.1)
+along γ admits a nonzero solution satisfying
+                                        (︃                 )︃      (︃        )︃
+                                             j(mT )       j(0)
+                                              ′      = εm ′     .
+                                             j (mT )      j (0)
+                                                                                                        15
+
+
+Proof. By Section 2.2, varying the initial unit vector gives a Jacobi field with constant tangential
+component. Thus J = cγ̇ + jN for a constant c, and j satisfies (2.1). Conversely, the initial
+data J(0) = cγ̇(0) + j(0)N (0) and ∇t J(0) = j ′ (0)N (0) describe all infinitesimal variations of
+the initial unit vector. Indeed, the second datum is perpendicular to γ̇(0), so normalizing the
+varied velocities to length one leaves their first derivative unchanged. Quotienting by the flow
+direction removes precisely the term cγ̇. Hence (j(0), j ′ (0)) gives coordinates on the tangent
+space of a transverse disk at z.
+   For ξ ∈ Tz Σ, differentiating the return map gives
+                                  Dz Ξ(ξ) = Dz ΦgT (ξ) + dτz (ξ)X(z).
+The second term disappears in the quotient. Let A send the scalar data at 0 to those at
+T in the parallel frame. The Wronskian of any two solutions of (2.1) is constant, since
+(j1 j2′ − j1′ j2 )′ = j1 j2′′ − j1′′ j2 = 0. Thus det A = 1. To express the final data in the initial frame
+we must multiply both components by ε. Thus Dz Ξ is represented by εA. Since Kg ◦ γ is
+T -periodic, Am propagates the scalar data to mT . Consequently
+                det(Dz Ξm − I) = 0       ⇐⇒      Am v = ε m v         for some v ∈ R2 \ {0}.
+Taking v = (j(0), j ′ (0))T gives the stated equivalence.                                               □
+Remark 2.21 (One-sided closed geodesics). For a one-sided closed geodesic, ε = −1. The
+boundary conditions in Lemma 2.20 are therefore antiperiodic for odd m and periodic for
+even m. The lift to the orientation double cover changes sheets after T and first closes at
+2T . Its primitive return is conjugate to the second return downstairs. Thus a multiplier −1
+downstairs gives a multiplier 1 upstairs, so primitive nondegeneracy downstairs alone does not
+imply nondegeneracy of the lift.
+2.6. The volume spectrum
+   In Section 3 we vary a metric within its conformal class. We need a quantity that varies
+continuously with the metric, is realized by lengths of closed geodesics and, after normalization,
+detects the area of the surface. The volume spectrum provides a sequence of such quantities.
+We use the continuous formulation of the widths in [3, Section 2.1].
+2.6.1. Cycles and fillings
+   The boundary of a region can split into several curves or change topology as the region grows.
+We treat the whole boundary as a single cycle. With coefficients in Z2 , two copies of the same
+arc cancel and no choice of orientation is needed.
+   An integral one-cycle modulo two is a rectifiable one-chain of finite mass with coefficients
+in Z2 and zero boundary. Its mass Mg (C) is the integral of its reduced multiplicity against
+one-dimensional Hausdorff measure on the rectifiable set, and ∥C∥g denotes the corresponding
+measure on M . We compare two cycles by the flat norm of their difference,
+                                                            (︁                   )︁
+                           Fg (C1 − C2 ) =       inf             Mg (B) + Mg (S) ,
+                                             C1 −C2 =B+∂S
+where B and S are integral chains modulo two of dimensions one and two, respectively. In
+particular, for regions E, F of finite perimeter,
+                                     Fg (∂E − ∂F ) ≤ Mg (E △ F ).
+Thus boundaries vary continuously in the flat topology when the area of the symmetric difference
+tends to zero, even if their lengths do not converge.
+  We work in the component Z10 (M ; Z2 ) of the zero cycle for this topology. It consists of the
+boundaries of two-chains modulo two. Indeed, a sufficiently small flat cycle bounds, so the
+homology class is locally constant. Conversely, a filling can be cut by successive sublevel sets of
+a Morse function, joining its boundary to zero in the flat topology [11, Claims 5.2–5.3]. Both
+16
+
+
+the empty set and the whole surface have zero boundary, and a path between them gives a loop
+of cycles.
+2.6.2. Sweepouts
+   To distinguish a loop that sweeps out the surface from one that contracts to zero, we use the
+unique nonzero class
+                                      λ̄ ∈ H 1 (Z10 (M ; Z2 ); Z2 ).
+Indeed, the Almgren isomorphism identifies π1 (Z10 (M ; Z2 ), 0) with H2 (M ; Z2 ) = Z2 [9, Sec-
+tion 2.5]. The fundamental class exists even when M is nonorientable. A loop based at zero
+can be lifted uniquely to a continuous path of fillings starting at the empty set. The class λ̄
+evaluates to one on the loop precisely when the final filling is all of M [11, Theorem 5.1 and
+Claim 5.2]. For example, the boundaries of the sublevel sets of a Morse function give such a
+loop as the level runs from below the minimum to above the maximum.
+   To impose a higher dimensional condition we take cup powers of this same class. In what
+follows X is a finite cubical subcomplex of a subdivided cube, and cohomology has coefficients
+in Z2 .
+Definition 2.22 (Sweepouts). For a positive integer p, a p-sweepout is a continuous map
+Ψ : X → Z10 (M ; Z2 ) in the flat topology such that
+
+                             Ψ∗ (λ̄p ) = (Ψ∗ λ̄)p ̸= 0     in H p (X; Z2 ).
+
+   For p = 1 some loop in X must pair nontrivially with Ψ∗ λ̄. For general p the cup power
+must evaluate nontrivially on some p-dimensional homology class in X. Merely adding unused
+parameters to a one-dimensional family cannot achieve this for p > 1, since the pullback would
+factor through a space with vanishing pth cohomology.
+2.6.3. The min–max value
+   Flat continuity alone gives little control over how much length a cycle carries in a small ball.
+We impose a uniform condition over all parameters and all centers.
+Definition 2.23 (Admissible sweepouts and widths). A p-sweepout Ψ is admissible if it has no
+concentration of mass, that is, if
+                              lim      sup     ∥Ψ(x)∥g (Bg (y, r)) = 0.
+                              r↓0 x∈X, y∈M
+
+The p-width of (M, g) is
+                                    ωp (g) = inf    sup Mg (Ψ(x)),
+                                             (X,Ψ) x∈X
+
+where the infimum ranges over all admissible p-sweepouts and their parameter spaces. The
+sequence (ωp (g))p≥1 is the volume spectrum.
+  Within each family we measure the largest length in the sense of a supremum. We then
+minimize this upper bound over all families detecting the prescribed cup power. The definition
+requires neither an optimal family nor a slice attaining its supremum.
+2.6.4. Widths on a surface
+   All three results below apply to closed connected smooth surfaces, including nonorientable
+ones.
+Theorem 2.24 (Continuity of widths [3, Lemma 2.4]). For each positive integer p, the map
+g ↦→ ωp (g) on Met∞ (M ) is continuous in the C 0 topology.
+                                                                                                            17
+
+
+Theorem 2.25 (Chodosh–Mantoulidis [3, Theorem 1.2]). For every smooth metric g on M and
+every positive integer p there are finitely many distinct primitive closed g-geodesics γ1 , . . . , γN
+and positive integers m1 , . . . , mN such that
+                                                     N
+                                                     ∑︂
+                                          ωp (g) =         mi Lg (γi ).
+                                                     i=1
+
+      The integers here count multiplicities in a sum of lengths. They are not reduced modulo two.
+Theorem 2.26 (Weyl law, Liokumovich–Marques–Neves [9, Theorem 1.1]). There is a universal
+constant c > 0 such that for every smooth metric g on M ,
+                                            ωp (g)
+                                        lim √︁     = c.                             (2.2)
+                                       p→∞     pAg
+                 √︁
+   The factor Ag converts area to a length scale. The Weyl law says that after division by
+this scale the leading growth is the same for every metric. In particular, for a fixed conformal
+path gt = e2tφ g, 0 ≤ t ≤ b, we have
+                                                           √︁
+                                            ωp (gb )/ Agb
+                                          lim        √︁   = 1.
+                                         p→∞ ωp (g)/ Ag
+
+Only the two endpoint metrics enter this limit. In Section 3.1 continuity is used along the
+entire path, while the realization theorem is applied separately at each interior parameter. We
+need neither uniform Weyl asymptotics along the path nor a continuous choice of realizing
+geodesics.
+
+                                                References
+[3]  O. Chodosh and C. Mantoulidis, The p-widths of a surface, Publ. Math. Inst. Hautes Études Sci. 137 (2023),
+     245–342. doi:10.1007/s10240-023-00141-7. arXiv:2107.11684v2.
+[9] Y. Liokumovich, F. C. Marques, and A. Neves, Weyl law for the volume spectrum, Ann. of Math. (2) 187
+     (2018), no. 3, 933–961. doi:10.4007/annals.2018.187.3.7.
+[11] F. C. Marques and A. Neves, Morse index of multiplicity one min-max minimal hypersurfaces, Adv. Math.
+     378 (2021), 107527. doi:10.1016/j.aim.2020.107527. arXiv:1803.04273v2.
+

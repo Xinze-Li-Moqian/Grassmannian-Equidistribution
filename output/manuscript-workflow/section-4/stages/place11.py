@@ -1,0 +1,16 @@
+from trial import *
+s=w(13).read_text()
+fig=part(s,r'\begin{figure}',r'Setting $y=0$')
+s=s.replace(fig,'')
+s=once(s,'is then a graph\n$x=h(y)$.','is then a graph $x=h(y)$.')
+s=once(s,'the flow map taking $z$ to $q_n$ is a diffeomorphism preserving','the flow map taking $z$ to\n$q_n$ is a diffeomorphism preserving')
+s=once(s,'the two planes in distinct lines. One is tangent to the local stable curve, the other to the\nreturning arc', 'the two planes in distinct lines, tangent respectively to the\nlocal stable curve and to the returning arc')
+s=once(s,r'''The rotated tests exhaust''',r'''The rotated tests exhaust''')
+s=once(s,r'''Choose $N$ translates''',r'''Here the one-sided expansion is decisive. Choose $N$ translates''')
+lead=part(s,'Real analyticity',r'Setting $y=0$')
+x=s.replace(lead,'')
+x=once(x,r'Choose a point $z$',lead+fig+r'Choose a point $z$')
+y=once(s,r'Choose a point $z$',fig+r'Choose a point $z$')
+z=once(s,r'At each $q_n$',fig+r'At each $q_n$')
+trial(13,1,{'germ':(13,x),'arcs':(13,y),'return':(13,z)},[21,22,23])
+

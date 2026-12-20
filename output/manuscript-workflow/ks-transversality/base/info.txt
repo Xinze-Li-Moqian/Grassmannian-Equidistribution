@@ -1,0 +1,22 @@
+Title:           A C∞-closing lemma and equidistribution of closed geodesics on surfaces
+Subject:         
+Keywords:        
+Author:          Xinze Li and Yangyang Li
+Creator:         LaTeX with hyperref
+Producer:        pdfTeX-1.40.29
+CreationDate:    Fri Dec 18 20:19:01 2026 EST
+ModDate:         Fri Dec 18 20:19:01 2026 EST
+Custom Metadata: yes
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           43
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       828820 bytes
+Optimized:       no
+PDF version:     1.7

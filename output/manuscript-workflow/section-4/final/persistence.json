@@ -1,0 +1,93 @@
+{
+  "number": 15,
+  "page": 31,
+  "id": "A015",
+  "label": "fig:persistent-crossing",
+  "source": "figures/04-rigidity/50-density/10-crossing.tex",
+  "sha256": "b0fcf0e6dd35a92ad33af96f5ed9309698fd00fa89d2d848233acd54bfa8146a",
+  "figure_pdf_sha256": "771c32adf1fd3108e5bee28fd8520eff729b7504f6c88b8c25716312794cde69",
+  "printed_words_matched": 130,
+  "max_text_origin_drift_bp": [
+    0.016691000000037093,
+    2.842170943040401e-14
+  ],
+  "embedded_raster_images": 0,
+  "panel_a": [
+    {
+      "name": "z0",
+      "section_point": [
+        "145",
+        "39957/1000"
+      ],
+      "rounding_bp": 6.005997577318567e-05
+    },
+    {
+      "name": "zh",
+      "section_point": [
+        "153",
+        "5513/200"
+      ],
+      "rounding_bp": 0.0002447854374914016
+    }
+  ],
+  "inset": [
+    [
+      "325",
+      "74"
+    ],
+    [
+      "349",
+      "40"
+    ]
+  ],
+  "panel_b": {
+    "unstable": "forward",
+    "stable": "backward",
+    "fixed_section": "Sigma",
+    "crossing_disk": "D"
+  },
+  "panel_c": [
+    {
+      "mark": "q",
+      "position": [
+        0,
+        0
+      ],
+      "blue": [
+        "19",
+        "-4"
+      ],
+      "red": [
+        "9",
+        "19"
+      ],
+      "slopes": [
+        "-4/19",
+        "19/9"
+      ],
+      "determinant": 397
+    },
+    {
+      "mark": "q_h",
+      "position": [
+        14,
+        14
+      ],
+      "blue": [
+        "22",
+        "-5"
+      ],
+      "red": [
+        "9",
+        "18"
+      ],
+      "slopes": [
+        "-5/22",
+        "2"
+      ],
+      "determinant": 441
+    }
+  ],
+  "old_lower_panels_preserved": true,
+  "interpretation": "Coordinates in bp. Tangent vectors are one third of the derivatives of the drawn Bezier segments. Their determinants only test the drawing. The proof uses the columns a_g and minus b_g differentiated in their parameters."
+}

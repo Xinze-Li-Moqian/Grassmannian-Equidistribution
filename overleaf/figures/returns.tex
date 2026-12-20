@@ -1,44 +1,83 @@
-\begingroup%
-\definecolor{NearbyOrbit}{HTML}{176D66}%
-\begin{tikzpicture}[
-  x=1pt,y=1pt,font=\small,line cap=round,inner sep=1.3pt,
-  point/.style={circle,fill=black,inner sep=0pt,minimum size=3.5pt},
-  panel/.style={font=\footnotesize,anchor=base}]
-  % A periodic orbit and one return of a nearby orbit.
-  \begin{scope}
-    \filldraw[fill=black!5,draw=black!50,thin,line join=round]
-      (42,0) -- (92,13) -- (98,71) -- (48,58) -- cycle;
-    \node at (79,58) {$\Sigma$};
-    \draw[line width=.95pt,-latex] (67,40)
-      .. controls (133,40) and (136,94) .. (67,94);
-    \draw[line width=.95pt] (67,94)
-      .. controls (2,94) and (0,40) .. (67,40);
-    \node at (92,79) {$\dot\gamma$};
-    \draw[NearbyOrbit,line width=.95pt,-latex] (64,13)
-      .. controls (105,13) and (131,36) .. (131,64);
-    \draw[NearbyOrbit,line width=.95pt,-latex] (131,64)
-      .. controls (131,91) and (101,104) .. (67,104)
-      .. controls (25,104) and (4,86) .. (4,64);
-    \draw[NearbyOrbit,line width=.95pt] (4,64)
-      .. controls (4,42) and (34,27) .. (66,27);
-    \node[point,label=above:$z$] at (67,40) {};
-    \node[point] at (64,13) {};
-    \node[NearbyOrbit,left] at (62,14) {$y$};
-    \node[point] at (66,27) {};
-    \node[NearbyOrbit,right] at (68,27) {$\ReturnMap(y)$};
-    \node[panel] at (68,-13) {(a) Poincar\'e section};
-  \end{scope}
-  \begin{scope}[xshift=265pt,yshift=48pt]
-    \draw[fill=black!4,draw=black!45] (0,0) ellipse (88pt and 51pt);
-    \node at (-63,23) {$\Sigma$};
-    \node[point,label=above:$z$] at (0,13) {};
-    \node[point,label=below:$y$] (a) at (-57,-11) {};
-    \node[point,label=below:$\ReturnMap(y)$] (b) at (0,-20) {};
-    \node[point,label=below:$\ReturnMap^2(y)$] (c) at (57,-11) {};
-    \draw[NearbyOrbit,-latex,line width=.9pt] (a) to[bend left=18] node[above] {$\ReturnMap$} (b);
-    \draw[NearbyOrbit,-latex,line width=.9pt] (b) to[bend left=18] node[above] {$\ReturnMap$} (c);
-    \node at (0,34) {$\ReturnMap(z)=\ReturnMap^2(z)=z$};
-    \node[panel] at (0,-61) {(b) Two returns to the same disk};
-  \end{scope}
+% Two views of the same local transverse surface, in the same chart.
+% Requires tikz with arrows.meta and decorations.markings.
+\begingroup
+\definecolor{RcSea}{HTML}{116F69}
+\definecolor{RcSlate}{HTML}{265A86}
+\definecolor{RcRust}{HTML}{B54A35}
+\definecolor{RcMint}{HTML}{9BC8BD}
+\begin{tikzpicture}[x=1bp,y=1bp,line cap=round,line join=round,
+ font=\footnotesize,inner sep=1bp,
+ arrow/.style={postaction={decorate},decoration={markings,
+ mark=at position #1 with {\arrow{Stealth[length=4.8bp,width=3.5bp]}}}},
+ pt/.style={circle,inner sep=0pt,minimum size=3.95bp,draw=white,fill=black,line width=.45bp},
+ openpt/.style={circle,inner sep=0pt,minimum size=3.9bp,draw=RcSea,fill=white,line width=.93bp},
+ guide/.style={line width=.43bp},
+ base/.style={draw=RcSea!36,line width=.28bp},
+ loop/.style={line width=.92bp},
+ orbit/.style={RcSea,line width=1.03bp},
+ under/.style={preaction={draw=white,opacity=.9,line width=1.7bp}}]
+% Same oblique section in both panels, as in the original Figure 9.
+\def\rcX#1#2{50*(#1)}
+\def\rcY#1#2{52*(#2)+22*(#1)}
+\def\rcPatch{(-50,-74)--(-50,30)--(50,74)--(50,-30)--cycle}
+\def\rcFront{(0,0) .. controls (42,0) and (74,20) .. (74,44)
+ .. controls (74,68) and (41,88) .. (0,88)}
+\def\rcBack{(0,88) .. controls (-41,88) and (-74,68) .. (-74,44)
+ .. controls (-74,20) and (-42,0) .. (0,0)}
+\def\rcFrom{(Y) .. controls (53,-17) and (92,9) .. (92,43)
+ .. controls (92,77) and (53,101) .. (0,101)}
+\def\rcTo{(0,101) .. controls (-54,101) and (-92,75) .. (-92,40)
+ .. controls (-92,3) and (-54,-24.61) .. (Q)}
+\foreach \side/\dx in {0/0,1/214}{
+\begin{scope}[shift={(\dx,0)}]
+\coordinate (Y) at ({\rcX{-.29}{-.206}},{\rcY{-.29}{-.206}});
+\coordinate (Q) at ({\rcX{-.145}{-.412}},{\rcY{-.145}{-.412}});
+\draw[loop,arrow=.43] \rcBack;
+\ifnum\side=0 \draw[orbit,arrow=.42] \rcTo; \fi
+\shade[top color=RcMint!13,bottom color=RcMint!42] \rcPatch;
+\foreach \u in {-.8,-.6,...,.8}{
+ \draw[base] ({50*\u},{-52+22*\u}) -- ({50*\u},{52+22*\u})
+ (-50,{52*\u-22}) -- (50,{52*\u+22});
+}
+\draw[RcSea!85,line width=.56bp] \rcPatch;
+\begin{scope}\clip \rcPatch;
+ \draw[black!62,dash pattern=on 2.1bp off 1.65bp,line width=.68bp] \rcBack;
+ \ifnum\side=0
+ \draw[RcSea,dash pattern=on 2.1bp off 1.65bp,line width=.8bp] \rcTo;
+ \fi
+\end{scope}
+\draw[loop,arrow=.41] \rcFront;
+\node at (-42,86) {$\Gamma$};
+\node[RcSea] at (-58,-65) {$\Sigma$};
+\ifnum\side=0
+ \draw[orbit,arrow=.46] \rcFrom;
+ \draw[RcRust,line width=.95bp,arrow=.72] (Q) .. controls (31,-24.61) and (56,-22) .. (76,-12);
+ \node[pt,fill=RcRust] at (76,-12) {};
+ \node[RcRust,below] at (77,-19) {$\Phi_T^g(y)$};
+ \node[openpt] at (Y) {};
+ \node[RcSea,above] at (-15,-15) {$y$};
+ \node[pt,fill=RcSea] at (Q) {};
+ \node[RcSea,below] at (-7,-27) {$\Xi(y)$};
+ \node[above] at (0,2) {$z$};
+ \node[anchor=base] at (0,-88) {$\tau(z)=T,\quad \tau(y)<T$};
+ \node at (0,-103) {(a) Return time $\tau(y)$};
+\else
+ \foreach \a/\b/\c in {.92/.23/RcSlate,.46/.46/RcSea,.23/.92/RcRust}{
+   \filldraw[draw=\c,fill=\c,fill opacity=.13,line width=.82bp]
+    plot[variable=\t,domain=0:360,samples=80]
+    ({\rcX{\a*cos(\t)}{\b*sin(\t)}},{\rcY{\a*cos(\t)}{\b*sin(\t)}}) --cycle;
+ }
+ \node[above left] at (-1,1) {$z$};
+ \draw[guide,RcSlate] (-46,-20.24)--(-61,-25)--(-75,-25);
+ \node[RcSlate,left] at (-75,-25) {$U$};
+ \draw[guide,RcSea] (13.8,-13.064)--(56,-30)--(61,-30);
+ \node[RcSea,right] at (61,-30) {$\Xi(U)$};
+ \draw[guide,RcRust] (0,47.84)--(-7,65)--(-12,65);
+ \node[RcRust,left] at (-12,65) {$\Xi^2(U)$};
+ \node[anchor=base] at (0,-88) {$\color{RcSlate}U\color{black}\;\xrightarrow{\ \Xi\ }\;\color{RcSea}\Xi(U)\color{black}\;\xrightarrow{\ \Xi\ }\;\color{RcRust}\Xi^2(U)$};
+ \node at (0,-103) {(b) Two returns on $\Sigma$};
+\fi
+\node[pt] at (0,0) {};
+\end{scope}}
 \end{tikzpicture}
 \endgroup

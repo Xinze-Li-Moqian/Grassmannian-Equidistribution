@@ -1,0 +1,195 @@
+{
+  "unchanged_manuscript": 63,
+  "pdf": {
+    "candidate-full": {
+      "pages": 35,
+      "sha256": "267663bb985c332310261c9bdd2aa36b398ad8ba3dc579e303838d1c16f8b5c3"
+    },
+    "section4-alternative": {
+      "pages": 5,
+      "sha256": "e76c2cbbd5c5d3061aeab1d6de8e9ff1e585060ecfb084c1cfd3764615454a62"
+    },
+    "研究报告": {
+      "pages": 10,
+      "sha256": "e11f0311bac47b91f0eebd78b761e3ee691d1bc4e3d8169665e88c036f30f884"
+    },
+    "local-first-integrals": {
+      "pages": 10,
+      "sha256": "e33249e2fe5f65daf7c066d22aaaf67d6f1e048fda120554805dbde882a2f80d"
+    }
+  },
+  "lean": {
+    "file": "lean-sources.zip",
+    "sha256": "4759bfe2e4f270246ff844d3f90d491a7a7f45a4ca746368cec034b56631df0f",
+    "items": 708,
+    "size": 2102791
+  },
+  "paper": {
+    "file": "paper-source.zip",
+    "sha256": "fd951b97e359bde60d5343e2ed5cc7a5b2b7a61eb906b6af655b8d57354d6209",
+    "items": 55,
+    "size": 1825972
+  },
+  "source_count": 697,
+  "roots": {
+    "theorem13": {
+      "reachable": 97012,
+      "project": 2734,
+      "projectModules": 354,
+      "projectTheorems": 2367,
+      "proofObjects": 6997433,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "open": [
+        "Grassmannian.Surfaces.externalGenericJets",
+        "Grassmannian.Surfaces.externalHomoclinics",
+        "Grassmannian.Surfaces.externalLiStaffa",
+        "Grassmannian.Surfaces.externalSingularSupport",
+        "Grassmannian.Surfaces.externalStableGraph",
+        "Grassmannian.Surfaces.externalUniqueContinuation",
+        "Grassmannian.Surfaces.externalWhitneyApproximation",
+        "Grassmannian.Surfaces.externalWhitneyEmbedding"
+      ],
+      "sourceModules": 366,
+      "sourceExternal": [
+        "Grassmannian.External.GenericJets",
+        "Grassmannian.External.Homoclinics",
+        "Grassmannian.External.LiStaffa",
+        "Grassmannian.External.SingularSupport",
+        "Grassmannian.External.StableGraph",
+        "Grassmannian.External.UniqueContinuation",
+        "Grassmannian.External.WhitneyApproximation",
+        "Grassmannian.External.WhitneyEmbedding"
+      ]
+    },
+    "theorem13_alternative": {
+      "reachable": 81770,
+      "project": 2016,
+      "projectModules": 240,
+      "projectTheorems": 1691,
+      "proofObjects": 3714054,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "open": [],
+      "sourceModules": 305,
+      "sourceExternal": []
+    },
+    "theorem13_via_liStaffa": {
+      "reachable": 81208,
+      "project": 1583,
+      "projectModules": 208,
+      "projectTheorems": 1376,
+      "proofObjects": 3231142,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext",
+        "sorryAx"
+      ],
+      "open": [
+        "Grassmannian.Surfaces.externalLiStaffa"
+      ],
+      "sourceModules": 270,
+      "sourceExternal": [
+        "Grassmannian.External.LiStaffa",
+        "Grassmannian.External.SingularSupport"
+      ]
+    },
+    "theorem13_via_distributions": {
+      "reachable": 81776,
+      "project": 2022,
+      "projectModules": 238,
+      "projectTheorems": 1695,
+      "proofObjects": 3708901,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "open": [],
+      "sourceModules": 306,
+      "sourceExternal": []
+    },
+    "Surfaces.Alternative.lowModeSingularSupport": {
+      "reachable": 75289,
+      "project": 969,
+      "projectModules": 106,
+      "projectTheorems": 836,
+      "proofObjects": 1879676,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "open": [],
+      "sourceModules": 126,
+      "sourceExternal": []
+    }
+  },
+  "scope": {
+    "old": 2734,
+    "alternative": 2016,
+    "sequence": 1583,
+    "shared": 1264,
+    "oldOnly": 1470,
+    "newOnly": 752,
+    "newModules": 128,
+    "newSourceLines": 16247,
+    "files": 690,
+    "lines": 123083,
+    "originalTheorems": [
+      "Grassmannian.theorem11",
+      "Grassmannian.corollary12",
+      "Grassmannian.theorem13",
+      "Grassmannian.theorem14"
+    ],
+    "projectInputs": [
+      "Grassmannian.Surfaces.externalBonahon",
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalHomoclinics",
+      "Grassmannian.Surfaces.externalLiStaffa",
+      "Grassmannian.Surfaces.externalSingularSupport",
+      "Grassmannian.Surfaces.externalStableGraph",
+      "Grassmannian.Surfaces.externalUniqueContinuation",
+      "Grassmannian.Surfaces.externalWhitneyApproximation",
+      "Grassmannian.Surfaces.externalWhitneyEmbedding"
+    ],
+    "addedImports": 9
+  },
+  "register": {
+    "files": 128,
+    "sourceDAG": 690,
+    "historicalRootsReached": [],
+    "counts": {
+      "thm_A": 950,
+      "def_A": 1117,
+      "inductive_A": 15,
+      "ctor_A": 15,
+      "rec_A": 15,
+      "def_compiler": 1,
+      "thm_B": 3
+    },
+    "registeredTheorems": [
+      "Grassmannian.theorem13_via_genericJets",
+      "Grassmannian.Surfaces.Alternative.genericNondegeneratePeriods",
+      "Grassmannian.theorem13_via_liStaffa"
+    ],
+    "usedNew": {
+      "theorem13_alternative": 729,
+      "theorem13_via_liStaffa": 215,
+      "theorem13_of_liStaffa": 214,
+      "NoWidth.genericLocalIntegralRigidity": 592,
+      "theorem13_via_distributions": 733,
+      "NoWidth.genericProjectionEmbedding": 737,
+      "Surfaces.Alternative.lowModeSingularSupport": 114
+    }
+  },
+  "closures": 111
+}

@@ -1,0 +1,364 @@
+Grassmannian.SmoothMetric.hasDerivAt_rayArea.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [MeasurableSpace M] [BorelSpace M]
+  (g : SmoothMetric B M) (f : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤) [Nonempty M]
+  (t : ℝ) : HasDerivAt (g.rayArea f) (2 * g.rayArea f t * ∫ (x : M), f x ∂↑(g.conformal (t • f)).areaProbability) t
+Grassmannian.theorem13_of_continuous_spectrum.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] [MeasurableSpace M] [BorelSpace M]
+  [ConnectedSpace M] [SecondCountableTopology M] {W : ℕ → SmoothMetric B M → ℝ} {scale : ℕ → ℝ} {c : ℝ} (hc : 0 < c)
+  (hscale : ∀ (n : ℕ), 0 < scale n) (hreal : RealizedLengths W)
+  (hW :
+    ∀ (n : ℕ) (g : SmoothMetric B M) (f : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤),
+      Continuous fun t => W n (g.conformal (t • f)))
+  (hlim : ∀ (g : SmoothMetric B M), Filter.Tendsto (fun n => W n g / scale n) Filter.atTop (nhds (c * √↑g.area.mass))) :
+  Target13 B M
+'Grassmannian.SmoothMetric.integral_area_conformal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.SmoothMetric.contDiff_rayArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.SmoothMetric.hasDerivAt_rayArea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.RealizedLengths.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.dense_testAbove_of_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.theorem13_of_continuous_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grassmannian.theorem13_of_surface_widths.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] [MeasurableSpace M] [BorelSpace M]
+  [ConnectedSpace M] [SecondCountableTopology M] {W : ℕ → SmoothMetric B M → ℝ} (hmm : IsSurfaceMinmax W)
+  (hreal : RealizedLengths W)
+  (hweyl :
+    ∃ c,
+      0 < c ∧
+        ∀ (g : SmoothMetric B M), Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) :
+  Target13 B M
+'Grassmannian.CriticalSelection.RayMinmax.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.RayMinmax.continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.firstVariation_of_conformal_speed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.CriticalSelection.exists_segment_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.theorem13_of_ray_minmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.theorem13_of_surface_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialFamily Grassmannian.SmoothMetric.normalizeVector_smooth
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.chartC2FirstCountable
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.interpolateMetrics
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.tendsto_difference_zero
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.interpolateSections
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.interpolateMetrics.match_1_1
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.sum_scaled_difference
+REUSED Grassmannian.Dynamics.StableManifold.EmbeddedFlow Grassmannian.EmbeddedFlow
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.TransverseDisk Grassmannian.SmoothMetric.radialFlow_self
+REUSED Grassmannian.Dynamics.StableManifold.SectionFamily Grassmannian.EmbeddedFlow.SectionFamily
+REUSED Grassmannian.Dynamics.StableManifold.SectionFamily Grassmannian.EmbeddedFlow.SectionFamily.slice
+REUSED Grassmannian.Dynamics.StableManifold.SectionFamily Grassmannian.EmbeddedFlow.SectionFamily.coords
+REUSED Grassmannian.Dynamics.StableManifold.RegularSection Grassmannian.EmbeddedFlow.SectionFamily.fiber
+REUSED Grassmannian.Dynamics.StableManifold.Periodic Grassmannian.EmbeddedFlow.SectionFamily.Periodic
+REUSED Grassmannian.Dynamics.StableManifold.SectionFamily Grassmannian.EmbeddedFlow.SectionFamily.returns
+REUSED Grassmannian.Dynamics.StableManifold.Diagonalize Grassmannian.EmbeddedFlow.SectionFamily.poincare_eq
+REUSED Grassmannian.Dynamics.StableManifold.SectionFamily Grassmannian.EmbeddedFlow.SectionFamily.slice_tendsto
+REUSED Grassmannian.Dynamics.StableManifold.Periodic Grassmannian.EmbeddedFlow.SectionFamily.Periodic.smooth
+REUSED Grassmannian.Dynamics.StableManifold.Periodic Grassmannian.EmbeddedFlow.SectionFamily.Periodic.eventually_pos
+REUSED Grassmannian.Dynamics.StableManifold.Periodic Grassmannian.EmbeddedFlow.SectionFamily.Periodic.closes
+REUSED Grassmannian.Dynamics.StableManifold.Variation Grassmannian.EmbeddedFlow.SectionFamily.Periodic.derivative
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialTransfer Grassmannian.SmoothMetric.radial_forward
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_1
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_2
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_3
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_4
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_5
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_7
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_8
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_9
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_10
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_11
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_12
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_13
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_18
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_19
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_22
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_23
+REUSED Grassmannian.Dynamics.StableManifold.EmbeddedFlow Grassmannian.EmbeddedFlow.mk
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_24
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_25
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_26
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialFamily Grassmannian.SmoothMetric.ambientMotion
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialFamily Grassmannian.SmoothMetric.ambientMotion_apply
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_27
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.sum_scaled_difference._abel_1_1
+REUSED Grassmannian.Dynamics.StableManifold.SectionFamily Grassmannian.EmbeddedFlow.SectionFamily.mk
+REUSED Grassmannian.Dynamics.StableManifold.SectionFamily Grassmannian.EmbeddedFlow.SectionFamily.read
+REUSED Grassmannian.Dynamics.StableManifold.SectionFamily Grassmannian.EmbeddedFlow.SectionFamily.regular_near
+REUSED Grassmannian.Dynamics.StableManifold.SectionFamily Grassmannian.EmbeddedFlow.SectionFamily.locate
+REUSED Grassmannian.Dynamics.StableManifold.RegularSection Grassmannian.EmbeddedFlow.SectionFamily.fiber_laws
+REUSED Grassmannian.Dynamics.StableManifold.LocalInverse Grassmannian.local_homeomorph_of_germs
+REUSED Grassmannian.Dynamics.StableManifold.RegularSection Grassmannian.EmbeddedFlow.SectionFamily.locate_zero
+REUSED Grassmannian.Dynamics.StableManifold.Periodic Grassmannian.EmbeddedFlow.SectionFamily.Periodic.mk
+REUSED Grassmannian.Dynamics.StableManifold.SectionFamily Grassmannian.EmbeddedFlow.SectionFamily.coords_center
+REUSED Grassmannian.Dynamics.StableManifold.SectionFamily Grassmannian.EmbeddedFlow.SectionFamily.smooth_returns
+REUSED Grassmannian.Dynamics.StableManifold.Change Grassmannian.EmbeddedFlow.SectionFamily.change
+REUSED Grassmannian.Dynamics.StableManifold.Change Grassmannian.EmbeddedFlow.SectionFamily.change_center
+REUSED Grassmannian.Dynamics.StableManifold.EmbeddedFlow Grassmannian.EmbeddedFlow.smooth_comp
+REUSED Grassmannian.Dynamics.StableManifold.SectionFamily Grassmannian.EmbeddedFlow.SectionFamily.smooth_slice
+REUSED Grassmannian.Dynamics.StableManifold.SectionFamily Grassmannian.EmbeddedFlow.SectionFamily.smooth_read
+REUSED Grassmannian.Dynamics.StableManifold.EmbeddedFlow Grassmannian.EmbeddedFlow.embedding
+REUSED Grassmannian.Dynamics.StableManifold.SectionFamily Grassmannian.EmbeddedFlow.SectionFamily.decode
+REUSED Grassmannian.Dynamics.StableManifold.Change Grassmannian.EmbeddedFlow.SectionFamily.change._proof_1
+REUSED Grassmannian.Dynamics.StableManifold.Change Grassmannian.EmbeddedFlow.SectionFamily.change._proof_2
+REUSED Grassmannian.Dynamics.StableManifold.Change Grassmannian.EmbeddedFlow.SectionFamily.change._proof_3
+REUSED Grassmannian.Dynamics.StableManifold.Change Grassmannian.EmbeddedFlow.SectionFamily.change._proof_4
+REUSED Grassmannian.Dynamics.StableManifold.Change Grassmannian.EmbeddedFlow.SectionFamily.change.eq_1
+REUSED Grassmannian.Dynamics.StableManifold.Variation Grassmannian.EmbeddedFlow.SectionFamily.Periodic.tendsto_derivative
+REUSED Grassmannian.Dynamics.StableManifold.Periodic Grassmannian.EmbeddedFlow.SectionFamily.Periodic.positive
+REUSED Grassmannian.Dynamics.StableManifold.Periodic Grassmannian.EmbeddedFlow.SectionFamily.Periodic.differentiable
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialTransfer Grassmannian.SmoothMetric.radial_backward
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialTransfer Grassmannian.SmoothMetric.differentiable_normalize
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_6
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_14
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_15
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_16
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_17
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_20
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_21
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialFamily Grassmannian.SmoothMetric.ambientMotion._proof_1
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1MetricFlow
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1Normalization
+REUSED Grassmannian.Dynamics.StableManifold.Existence Grassmannian.EmbeddedFlow.section_of_disk
+REUSED Grassmannian.Dynamics.StableManifold.SectionFamily Grassmannian.EmbeddedFlow.SectionFamily.encode
+REUSED Grassmannian.Dynamics.StableManifold.EmbeddedFlow Grassmannian.EmbeddedFlow.continuous_comp
+REUSED Grassmannian.Dynamics.StableManifold.Change Grassmannian.EmbeddedFlow.SectionFamily.mk.congr_simp
+REUSED Grassmannian.Dynamics.StableManifold.EmbeddedFlow Grassmannian.EmbeddedFlow.act
+REUSED Grassmannian.Dynamics.StableManifold.EmbeddedFlow Grassmannian.EmbeddedFlow.smooth
+REUSED Grassmannian.Dynamics.StableManifold.EmbeddedFlow Grassmannian.EmbeddedFlow.eq
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1Spray
+REUSED Grassmannian.Dynamics.StableManifold.ParameterInverse Grassmannian.parameter_inverse
+REUSED Grassmannian.Dynamics.StableManifold.EmbeddedFlow Grassmannian.EmbeddedFlow.tendsto_comp
+REUSED Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c2ChartMetric
+REUSED Grassmannian.Dynamics.StableManifold.ParameterInverse _private.Grassmannian.Dynamics.StableManifold.ParameterInverse.0.Grassmannian.parameter_inverse._simp_1_1
+ROOT Grassmannian.theorem13_of_surface_widths | project declarations 1731 | project modules 225
+MODULE ConformalAreaRay 10
+MODULE CriticalTestDensity 10
+MODULE GeodesicSegments 16
+MODULE Grassmannian.Analysis.Calculus.CriticalSelection.Chart 1
+MODULE Grassmannian.Analysis.Calculus.CriticalSelection.Flat 7
+MODULE Grassmannian.Analysis.Calculus.CriticalSelection.Minmax 3
+MODULE Grassmannian.Analysis.Calculus.CriticalSelection.Normalize 10
+MODULE Grassmannian.Analysis.Calculus.CriticalSelection.Null 7
+MODULE Grassmannian.Analysis.Calculus.CriticalSelection.Secant 3
+MODULE Grassmannian.Analysis.Calculus.CriticalSelection.Segments 17
+MODULE Grassmannian.Analysis.Calculus.CriticalSelection.Test 15
+MODULE Grassmannian.Analysis.Calculus.ScalarSpectral 1
+MODULE Grassmannian.Analysis.Calculus.SeparatedBumps 1
+MODULE Grassmannian.Analysis.Calculus.VectorField 1
+MODULE Grassmannian.Analysis.Distribution.Representative 3
+MODULE Grassmannian.Analysis.Distribution.Separation 5
+MODULE Grassmannian.Analysis.Distribution.SmoothDensity 8
+MODULE Grassmannian.Analysis.Fourier.Angles.Boundary 20
+MODULE Grassmannian.Analysis.Fourier.Angles.CircleMeasure 9
+MODULE Grassmannian.Analysis.Fourier.Angles.Herglotz 6
+MODULE Grassmannian.Analysis.Fourier.Angles.Moments 7
+MODULE Grassmannian.Analysis.Fourier.AngularTests 6
+MODULE Grassmannian.Analysis.Fourier.Differentiation 3
+MODULE Grassmannian.Analysis.Fourier.Expansion 12
+MODULE Grassmannian.Analysis.Fourier.FiberAverage 3
+MODULE Grassmannian.Analysis.Fourier.Generator 5
+MODULE Grassmannian.Analysis.Fourier.HerglotzGap 8
+MODULE Grassmannian.Analysis.Fourier.LowModes 16
+MODULE Grassmannian.Analysis.Fourier.OneSided 9
+MODULE Grassmannian.Analysis.Fourier.OneSidedTests 6
+MODULE Grassmannian.Analysis.Fourier.OrientedFrameBrackets 7
+MODULE Grassmannian.Analysis.Fourier.Projection 2
+MODULE Grassmannian.Analysis.Fourier.StrongTransport 2
+MODULE Grassmannian.Analysis.Fourier.Szego 29
+MODULE Grassmannian.Analysis.Fourier.TestConvergence 2
+MODULE Grassmannian.Analysis.Fourier.Tests.Bump 2
+MODULE Grassmannian.Analysis.Fourier.Tests.Functional 14
+MODULE Grassmannian.Analysis.Fourier.Tests.ModeDensity 7
+MODULE Grassmannian.Analysis.Fourier.Tests.Projection 11
+MODULE Grassmannian.Analysis.Fourier.Tests.Smooth 16
+MODULE Grassmannian.Analysis.Fourier.Tests.Transport 13
+MODULE Grassmannian.Analysis.Fourier.TransportModes 15
+MODULE Grassmannian.Analysis.Fourier.VerticalModes 6
+MODULE Grassmannian.Analysis.Fourier.WeakInvariance 9
+MODULE Grassmannian.Analysis.Microlocal.CovectorTransport 11
+MODULE Grassmannian.Analysis.Microlocal.FlowPushforward 14
+MODULE Grassmannian.Analysis.Microlocal.PositiveWaveFront 3
+MODULE Grassmannian.Analysis.Microlocal.SmoothChart 20
+MODULE Grassmannian.Analysis.Microlocal.SmoothVertical 22
+MODULE Grassmannian.Analysis.Microlocal.WeakCharacteristic 4
+MODULE Grassmannian.Analysis.Microlocal.WeakField 3
+MODULE Grassmannian.Analysis.Normed.Module.ProductCoordinates 5
+MODULE Grassmannian.Analysis.ODE.PeriodicJacobi 6
+MODULE Grassmannian.Dynamics.Flow.DifferentiableSection 5
+MODULE Grassmannian.Dynamics.Flow.FlowBoxDerivative 2
+MODULE Grassmannian.Dynamics.Flow.Generator 1
+MODULE Grassmannian.Dynamics.Flow.IteratedReturn 1
+MODULE Grassmannian.Dynamics.Flow.LiftRegular 1
+MODULE Grassmannian.Dynamics.Flow.LiftReturn 1
+MODULE Grassmannian.Dynamics.Flow.LiftSection 5
+MODULE Grassmannian.Dynamics.Flow.NondegenerateContinuation 2
+MODULE Grassmannian.Dynamics.Flow.PeriodicRigidity 2
+MODULE Grassmannian.Dynamics.Flow.Recenter 2
+MODULE Grassmannian.Dynamics.Flow.RecenterDerivative 2
+MODULE Grassmannian.Dynamics.Flow.ReturnConjugacy 9
+MODULE Grassmannian.Dynamics.Flow.ReturnCovector 2
+MODULE Grassmannian.Dynamics.Flow.TransverseFrame 4
+MODULE Grassmannian.Dynamics.Flow.TransverseSection 25
+MODULE Grassmannian.Dynamics.Flow.TwoBranches 1
+MODULE Grassmannian.Dynamics.Planar.Multipliers 8
+MODULE Grassmannian.Dynamics.Planar.Nondegenerate 1
+MODULE Grassmannian.Dynamics.PoincareMap.Multipliers 7
+MODULE Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox 6
+MODULE Grassmannian.Dynamics.StableManifold.Change 8
+MODULE Grassmannian.Dynamics.StableManifold.Diagonalize 1
+MODULE Grassmannian.Dynamics.StableManifold.EmbeddedFlow 9
+MODULE Grassmannian.Dynamics.StableManifold.Existence 1
+MODULE Grassmannian.Dynamics.StableManifold.LocalInverse 1
+MODULE Grassmannian.Dynamics.StableManifold.ParameterInverse 2
+MODULE Grassmannian.Dynamics.StableManifold.Periodic 7
+MODULE Grassmannian.Dynamics.StableManifold.RegularSection 3
+MODULE Grassmannian.Dynamics.StableManifold.SectionFamily 15
+MODULE Grassmannian.Dynamics.StableManifold.Variation 2
+MODULE Grassmannian.Geometry.GeodesicFlow.Conformal 5
+MODULE Grassmannian.Geometry.GeodesicFlow.FamilyFlow 1
+MODULE Grassmannian.Geometry.GeodesicFlow.FamilySpray 2
+MODULE Grassmannian.Geometry.GeodesicFlow.Geodesic 3
+MODULE Grassmannian.Geometry.GeodesicFlow.MetricDependence 17
+MODULE Grassmannian.Geometry.GeodesicFlow.SquarePerturbation 4
+MODULE Grassmannian.Geometry.IndexForm.Dirichlet 29
+MODULE Grassmannian.Geometry.IndexForm.Scalar 2
+MODULE Grassmannian.Geometry.Jacobi.ConjugatePoints 5
+MODULE Grassmannian.Geometry.Jacobi.CotangentTransport 2
+MODULE Grassmannian.Geometry.Jacobi.FirstIntegral 4
+MODULE Grassmannian.Geometry.Jacobi.Index 11
+MODULE Grassmannian.Geometry.Jacobi.Invariance 5
+MODULE Grassmannian.Geometry.Jacobi.InvariantFunctions 3
+MODULE Grassmannian.Geometry.Jacobi.MorseIndex 29
+MODULE Grassmannian.Geometry.Jacobi.MorseIndexCriterion 41
+MODULE Grassmannian.Geometry.Jacobi.NormalFrame 4
+MODULE Grassmannian.Geometry.Jacobi.NormalIndexPersistence 1
+MODULE Grassmannian.Geometry.Jacobi.ParallelNormal 1
+MODULE Grassmannian.Geometry.Jacobi.Persistence 2
+MODULE Grassmannian.Geometry.Jacobi.PositiveJacobiIndex 1
+MODULE Grassmannian.Geometry.Jacobi.Segment 2
+MODULE Grassmannian.Geometry.Liouville.Area 3
+MODULE Grassmannian.Geometry.Liouville.CartanLiouvilleMeasure 107
+MODULE Grassmannian.Geometry.Liouville.FlowInvariance 1
+MODULE Grassmannian.Geometry.Liouville.GeodesicLiouville 24
+MODULE Grassmannian.Geometry.Liouville.LiouvilleCriterion 9
+MODULE Grassmannian.Geometry.Liouville.Probability 16
+MODULE Grassmannian.Geometry.Liouville.RadialFlow 8
+MODULE Grassmannian.Geometry.Liouville.SegmentAverage 6
+MODULE Grassmannian.Geometry.Manifold.TangentLocalInverse 1
+MODULE Grassmannian.Geometry.Manifold.VectorField.Parameters 4
+MODULE Grassmannian.Geometry.OrientationCover.Cover 16
+MODULE Grassmannian.Geometry.OrientationCover.CoverArea 6
+MODULE Grassmannian.Geometry.OrientationCover.CoverTransport 5
+MODULE Grassmannian.Geometry.OrientationCover.DoubleCover 1
+MODULE Grassmannian.Geometry.OrientationCover.Equivariance 3
+MODULE Grassmannian.Geometry.OrientationCover.LiftedDirections 6
+MODULE Grassmannian.Geometry.OrientationCover.SheetLift 1
+MODULE Grassmannian.Geometry.OrientationCover.TwoSheeted 18
+MODULE Grassmannian.Geometry.Pullback.Parameter 2
+MODULE Grassmannian.Geometry.Riemannian.Conformal 10
+MODULE Grassmannian.Geometry.Riemannian.Reference 1
+MODULE Grassmannian.Geometry.Riemannian.SmoothMetric 18
+MODULE Grassmannian.Geometry.Surface.Ambient 4
+MODULE Grassmannian.Geometry.Surface.AngularChart 19
+MODULE Grassmannian.Geometry.Surface.AngularFrame 27
+MODULE Grassmannian.Geometry.Surface.ChartFields 11
+MODULE Grassmannian.Geometry.Surface.CircleAction 28
+MODULE Grassmannian.Geometry.Surface.Connection 14
+MODULE Grassmannian.Geometry.Surface.Coordinates 3
+MODULE Grassmannian.Geometry.Surface.Direction 7
+MODULE Grassmannian.Geometry.Surface.FlowEquation 2
+MODULE Grassmannian.Geometry.Surface.Frame 21
+MODULE Grassmannian.Geometry.Surface.Horizontal 4
+MODULE Grassmannian.Geometry.Surface.ImmersedZero 6
+MODULE Grassmannian.Geometry.Surface.Intrinsic 16
+MODULE Grassmannian.Geometry.Surface.JointAction 1
+MODULE Grassmannian.Geometry.Surface.Oriented 2
+MODULE Grassmannian.Geometry.Surface.Polar 11
+MODULE Grassmannian.Geometry.Surface.RelativeAngle 11
+MODULE Grassmannian.Geometry.Surface.Rotation 8
+MODULE Grassmannian.Geometry.Surface.RotationReach 6
+MODULE Grassmannian.Geometry.Surface.Vertical 10
+MODULE Grassmannian.Geometry.UnitTangentBundle.AngularCoordinates 2
+MODULE Grassmannian.Geometry.UnitTangentBundle.AngularIsometry 1
+MODULE Grassmannian.Geometry.UnitTangentBundle.AngularLaw 18
+MODULE Grassmannian.Geometry.UnitTangentBundle.Basic 24
+MODULE Grassmannian.Geometry.UnitTangentBundle.Circle 6
+MODULE Grassmannian.Geometry.UnitTangentBundle.Compact 1
+MODULE Grassmannian.Geometry.UnitTangentBundle.LocalIsometry 12
+MODULE Grassmannian.Geometry.UnitTangentBundle.OrientationLift 26
+MODULE Grassmannian.Geometry.UnitTangentBundle.Radial 17
+MODULE Grassmannian.Geometry.UnitTangentBundle.Reversal 12
+MODULE Grassmannian.Geometry.UnitTangentBundle.Surface 11
+MODULE Grassmannian.MeasureTheory.Disintegration.FamilyKernel 5
+MODULE Grassmannian.MeasureTheory.Disintegration.FiberKernel 9
+MODULE Grassmannian.MeasureTheory.Disintegration.SurfaceDisintegration 6
+MODULE Grassmannian.MeasureTheory.InvariantMeasures.Admissible 6
+MODULE Grassmannian.MeasureTheory.InvariantMeasures.Separation 12
+MODULE Grassmannian.MeasureTheory.InvariantMeasures.SupportedLimits 4
+MODULE Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws 4
+MODULE Grassmannian.MeasureTheory.OrbitalMeasures.Orbital 11
+MODULE Grassmannian.MeasureTheory.Probability.Borel 16
+MODULE Grassmannian.MeasureTheory.Probability.Mixture 12
+MODULE Grassmannian.MeasureTheory.Probability.Parametric 3
+MODULE Grassmannian.MeasureTheory.Probability.WeightedProbability 17
+MODULE Grassmannian.Paper.Definitions.Cumulative 7
+MODULE Grassmannian.Paper.Definitions.Equidistribution 1
+MODULE Grassmannian.Paper.Definitions.ProjectedEquidistribution 2
+MODULE Grassmannian.Paper.Definitions.Theorem_1_3 7
+MODULE Grassmannian.Paper.Preliminaries.AngularDisintegration 1
+MODULE Grassmannian.Paper.Preliminaries.ClosedGeodesics 1
+MODULE Grassmannian.Paper.Preliminaries.ClosedNoConjugate 1
+MODULE Grassmannian.Paper.Preliminaries.ConjugatePoints 2
+MODULE Grassmannian.Paper.Preliminaries.EquidistributionUpgrade 4
+MODULE Grassmannian.Paper.Preliminaries.ExtendTests 1
+MODULE Grassmannian.Paper.Preliminaries.LiouvilleAdmissible 1
+MODULE Grassmannian.Paper.Preliminaries.NegativeIndex 1
+MODULE Grassmannian.Paper.Preliminaries.NormalSegment 1
+MODULE Grassmannian.Paper.Preliminaries.PositiveModes 1
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.ChartRepresentative 4
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.ConjugateCovectors 3
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.DegenerateJacobi 6
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.ExceptionalParameters 2
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.FixedMetricRigidity 3
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.FourierContinuation 3
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.GenericApproximation 3
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.GenericRigidity 5
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.MarkedApproximation 1
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.MixtureSeparation 6
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.OpenReturns 6
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.OrientationCover 3
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.PeriodicLift 3
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.PositivePart 5
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.Recovery 1
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.ReturnCover 2
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.ReturnGeometry 9
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.ReturnReversal 2
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.RotatedTests 3
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.ScalarCriterion 3
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.SingleTest 1
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.SingleTestDensity 8
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.SmoothCone 2
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.SmoothRegularity 4
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.SupportBridge 3
+MODULE Grassmannian.Paper.Theorem_1_3.Alternative.TransverseSection 2
+MODULE Grassmannian.Paper.Theorem_1_3.Lemma_3_1.AbelMeans 1
+MODULE Grassmannian.Paper.Theorem_1_3.Lemma_3_1.DerivativeSign 12
+MODULE Grassmannian.Paper.Theorem_1_3.Lemma_3_1.GapIdentity 38
+MODULE Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction 4
+MODULE Grassmannian.Paper.Theorem_1_3.Lemma_3_1.LiftSupport 5
+MODULE Grassmannian.Paper.Theorem_1_3.Lemma_3_1.PositiveSolutions 1
+MODULE Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity 16
+MODULE Grassmannian.Paper.Theorem_1_3.Lemma_3_1.SurfaceAbel 6
+MODULE Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits 39
+MODULE Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialFamily 4
+MODULE Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialTransfer 3
+MODULE Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.TransverseDisk 1
+MODULE Grassmannian.Topology.Diagonal 1
+MODULE Grassmannian.Topology.ResidualHits 1
+MODULE Grassmannian.Topology.TwoSheeted 2
+No project External, Homoclinic, Birkhoff, AnalyticWaveFront or Theorem_1_4 module among used declarations. StableManifold-directory and legacy proposition names listed under REUSED for individual review.

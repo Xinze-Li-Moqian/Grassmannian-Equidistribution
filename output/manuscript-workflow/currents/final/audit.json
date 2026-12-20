@@ -1,0 +1,83 @@
+{
+  "baseline": "4e4ae68deea47d2eb323741caca2a5cad6c8d915",
+  "pages": 47,
+  "base_pages": 46,
+  "pdf_sha256": "d151d0878dfe07bc2acee4ca0298ac7465f518346f6aa7984c18a6edfcab5977",
+  "style_sha256": "c7c29a61dd45974262637b542f3786d52ff555d4dfb4f635b431c7da17a02a94",
+  "source_files": 60,
+  "files_changed": [
+    "figures/05-currents/10-currents/10-endpoints.tex",
+    "macros.tex",
+    "references.tex",
+    "sections/01-introduction/20-outline.tex",
+    "sections/05-currents/00-opening.tex",
+    "sections/05-currents/10-currents.tex",
+    "sections/05-currents/20-liouville-current.tex",
+    "sections/05-currents/30-angular-rigidity.tex",
+    "sections/06-selection/00-opening.tex",
+    "sections/06-selection/10-minimizers.tex",
+    "sections/06-selection/20-selection.tex",
+    "sections/07-consequences/20-quotient.tex"
+  ],
+  "sections": 7,
+  "units": 25,
+  "formal_environments": {
+    "theorem": 5,
+    "lemma": 16,
+    "definition": 8,
+    "remark": 2,
+    "proposition": 5,
+    "corollary": 2
+  },
+  "formal_comparison": {
+    "逐字保留": 33,
+    "补全端点对空间、群作用、有序对与弱拓扑": 1,
+    "独立编号定义": 2,
+    "流的符号等价替换": 1,
+    "分清流与轨道测度的两种极限": 1
+  },
+  "numbered_equations": 26,
+  "equations_unchanged": 21,
+  "proofs": 28,
+  "proofs_unchanged": 25,
+  "figures": 21,
+  "diagrams": 4,
+  "previews": 2,
+  "labels": 133,
+  "new_labels": [
+    "def:counting-current",
+    "def:liouville-current"
+  ],
+  "changed_numbers": 2,
+  "changed_pages": 29,
+  "references": 265,
+  "bookmarks": 41,
+  "named_destinations": 228,
+  "annotations": {
+    "内部": 273,
+    "引用": 68,
+    "外链": 55
+  },
+  "external_urls": 53,
+  "bibitems": 41,
+  "citations": 68,
+  "fonts_embedded_unicode": 31,
+  "final_warnings": [],
+  "missing_labels": [],
+  "unresolved_destinations": [],
+  "inconsistent_page_numbers": [],
+  "stable_aux_toc_out": true,
+  "rendered_verified": 47,
+  "model_sha256": "e0ff02a653f632584a214ee51a0b7c19eae0f43d9ff15983363116b59d589b93",
+  "unique_tikz_inputs": 25,
+  "new_pushforward": 36,
+  "status": {
+    "checked": 9,
+    "unchanged-checked": 16
+  },
+  "assets": {
+    "checked": 1,
+    "unchanged-checked": 24,
+    "candidate": 2
+  }
+}

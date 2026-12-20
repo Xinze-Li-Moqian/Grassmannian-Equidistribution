@@ -1,0 +1,107 @@
+[
+  {
+    "number": 9,
+    "page": 19,
+    "id": "A026",
+    "label": "fig:linear-return-models",
+    "source": "figures/04-rigidity/20-hyperbolic-orbits/30-linear-return-models.tex",
+    "sha256": "3267579cad4691b37ec693ad113ea7c5642fad6d5e337ec3845e6dc45d2e5960",
+    "figure_pdf_sha256": "e1f6504c206dbc7196caf78ac823924ee968cf598bbd0b2234162bdbfb36610b",
+    "printed_words_matched": 125,
+    "max_text_origin_drift_bp": [
+      0.018304999999998017,
+      0.00100000000009004
+    ],
+    "embedded_raster_images": 0
+  },
+  {
+    "number": 10,
+    "page": 20,
+    "id": "A011",
+    "label": "fig:return",
+    "source": "figures/04-rigidity/20-hyperbolic-orbits/10-return.tex",
+    "sha256": "925ad08cd7ae1361b71b0d5cd3eb542a0898c8d86410a8bb232c41db6101c713",
+    "figure_pdf_sha256": "be6ce992a27cee5fdf748c21df09c62fc6f38f44b724730e7acc6a3d56d74343",
+    "printed_words_matched": 88,
+    "max_text_origin_drift_bp": [
+      0.015287999999998192,
+      0.00100000000009004
+    ],
+    "embedded_raster_images": 0
+  },
+  {
+    "number": 11,
+    "page": 22,
+    "id": "A012",
+    "label": "fig:homoclinic",
+    "source": "figures/04-rigidity/30-local-rigidity/10-homoclinic.tex",
+    "sha256": "f4626fdc7735113b17d889bd70b58a7fcfd01da14a857c403b529e677c420c9d",
+    "figure_pdf_sha256": "41de9079bafa108b87dc95b5a51024cccd83354979018fbd91d5a9542c726736",
+    "printed_words_matched": 149,
+    "max_text_origin_drift_bp": [
+      0.022255000000029668,
+      0.0010000000000331966
+    ],
+    "embedded_raster_images": 0
+  },
+  {
+    "number": 12,
+    "page": 24,
+    "id": "A027",
+    "label": "fig:ks-transversality",
+    "source": "figures/04-rigidity/40-finding-orbit/05-ks-transversality.tex",
+    "sha256": "e2bdb4dacdd5c1725828938f8505ed4d0b0a2814d05449f39446550c94523f33",
+    "figure_pdf_sha256": "3703886436c40414d1a5699667491e014d953de7c44aba5edc74e9220d47db25",
+    "printed_words_matched": 113,
+    "max_text_origin_drift_bp": [
+      0.0245890000000486,
+      5.684341886080802e-14
+    ],
+    "embedded_raster_images": 0
+  },
+  {
+    "number": 13,
+    "page": 26,
+    "id": "A013",
+    "label": "fig:twist",
+    "source": "figures/04-rigidity/40-finding-orbit/10-twist.tex",
+    "sha256": "1b3d0d4322cfffa0f40621ecbd7f148fdc86285a5dfeae0496ae2dc8f605ddb4",
+    "figure_pdf_sha256": "0ea7abd38498eba8c0271feb8856a34b4892cdc0d72ad352727eee03d93dde5d",
+    "printed_words_matched": 93,
+    "max_text_origin_drift_bp": [
+      0.020028999999965436,
+      0.0010000000000047748
+    ],
+    "embedded_raster_images": 0
+  },
+  {
+    "number": 14,
+    "page": 28,
+    "id": "A014",
+    "label": "fig:angular-closure",
+    "source": "figures/04-rigidity/40-finding-orbit/20-angular-closure.tex",
+    "sha256": "df92cc0c56c4d54cb67667fde7b874e83f068b7c7271c3e5b650b902d3c3e61f",
+    "figure_pdf_sha256": "650f804c738e6c560f7151bea14e6defa577ac45c0567b7a290921c3e162a1c1",
+    "printed_words_matched": 110,
+    "max_text_origin_drift_bp": [
+      0.01446499999997286,
+      1.4210854715202004e-14
+    ],
+    "embedded_raster_images": 0
+  },
+  {
+    "number": 15,
+    "page": 31,
+    "id": "A015",
+    "label": "fig:persistent-crossing",
+    "source": "figures/04-rigidity/50-density/10-crossing.tex",
+    "sha256": "b0fcf0e6dd35a92ad33af96f5ed9309698fd00fa89d2d848233acd54bfa8146a",
+    "figure_pdf_sha256": "771c32adf1fd3108e5bee28fd8520eff729b7504f6c88b8c25716312794cde69",
+    "printed_words_matched": 130,
+    "max_text_origin_drift_bp": [
+      0.016691000000037093,
+      2.842170943040401e-14
+    ],
+    "embedded_raster_images": 0
+  }
+]

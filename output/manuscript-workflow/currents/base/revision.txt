@@ -1,0 +1,4 @@
+4e4ae68deea47d2eb323741caca2a5cad6c8d915
+78297a3b014e5e6971eb18746e81e621d707fa02
+3b3f1f5e9766c3f25dc087ba88c30a050a442302
+Join the two hitting times to their qualifying clause in Lemma 4.9

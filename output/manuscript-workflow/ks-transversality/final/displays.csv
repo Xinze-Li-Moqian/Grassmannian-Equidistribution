@@ -1,0 +1,804 @@
+﻿unit,file,old_groups,old_lines,new_group,new_lines,action,reason,original,final
+U001,sections/01-introduction/00-main-results.tex,1,104–106,1,104–106,逐字保留,原式保留,"\[
+ \mathcal P_g=\{\LiouvilleProb{g}\}.
+\]","\[
+ \mathcal P_g=\{\LiouvilleProb{g}\}.
+\]"
+U002,sections/01-introduction/10-related-work.tex,1,62–64,1,62–64,逐字保留,原式保留,"\[
+                 \omega_p\sim\sqrt{\pi p\Ar{g}}\qquad(p\to\infty).
+\]","\[
+                 \omega_p\sim\sqrt{\pi p\Ar{g}}\qquad(p\to\infty).
+\]"
+U002,sections/01-introduction/10-related-work.tex,2,80–86,2,80–86,逐字保留,原式保留,"\[
+ \left.\frac{\dd}{\dd s}\right|_{s=0}\log\Len{g_s}(\gamma)
+   =\frac{1}{\Len{g}(\gamma)}\int_0^{\Len{g}(\gamma)} f(\gamma(t))\,\dd t,
+ \qquad
+ \left.\frac{\dd}{\dd s}\right|_{s=0}\log\sqrt{\Ar{g_s}}
+   =\frac{1}{\Ar{g}}\int_M f\,\dd\Ar{g}.
+\]","\[
+ \left.\frac{\dd}{\dd s}\right|_{s=0}\log\Len{g_s}(\gamma)
+   =\frac{1}{\Len{g}(\gamma)}\int_0^{\Len{g}(\gamma)} f(\gamma(t))\,\dd t,
+ \qquad
+ \left.\frac{\dd}{\dd s}\right|_{s=0}\log\sqrt{\Ar{g_s}}
+   =\frac{1}{\Ar{g}}\int_M f\,\dd\Ar{g}.
+\]"
+U003,sections/01-introduction/20-outline.tex,1,21–23,1,21–23,逐字保留,原式保留,"\[
+                 Y_t=(\geoflow{g}{t})^*V.
+\]","\[
+                 Y_t=(\geoflow{g}{t})^*V.
+\]"
+U004,sections/02-preliminaries/00-preliminaries.tex,1,7–10,1,7–10,逐字保留,原式保留,"\[
+ \pi(\geoflow{g}{t}z)=\gamma_z(t),\qquad
+ R\circ\geoflow{g}{t}=\geoflow{g}{-t}\circ R.
+\]","\[
+ \pi(\geoflow{g}{t}z)=\gamma_z(t),\qquad
+ R\circ\geoflow{g}{t}=\geoflow{g}{-t}\circ R.
+\]"
+U004,sections/02-preliminaries/00-preliminaries.tex,2,26–31,2,26–31,逐字保留,原式保留,"\begin{align*}
+  \mathcal K_g &\coloneqq \{z\in S^gM:\gamma_z\text{ has conjugate points}\},\\
+  \mathcal C   &\coloneqq \{g\in\Met^\infty(M):\mathcal K_g\ne\varnothing\},\\
+  \mathcal N   &\coloneqq \{g\in\Met^\infty(M):\mathcal K_g=\varnothing\},\\
+  \mathcal O   &\coloneqq \Int_{C^\infty}\mathcal N.
+\end{align*}","\begin{align*}
+  \mathcal K_g &\coloneqq \{z\in S^gM:\gamma_z\text{ has conjugate points}\},\\
+  \mathcal C   &\coloneqq \{g\in\Met^\infty(M):\mathcal K_g\ne\varnothing\},\\
+  \mathcal N   &\coloneqq \{g\in\Met^\infty(M):\mathcal K_g=\varnothing\},\\
+  \mathcal O   &\coloneqq \Int_{C^\infty}\mathcal N.
+\end{align*}"
+U004,sections/02-preliminaries/00-preliminaries.tex,,,3,70–73,新增,点微分与线性对偶的方向,,"\[
+ \dd F_x\colon T_xM\longrightarrow T_{F(x)}N,\qquad
+ (\dd F_x)^*\colon T_{F(x)}^*N\longrightarrow T_x^*M.
+\]"
+U004,sections/02-preliminaries/00-preliminaries.tex,,,4,80–83,新增,测度前推与积分的对偶关系,,"\[
+ (F_\#\mu)(A)=\mu(F^{-1}(A)),\qquad
+ \int_N f\,\dd(F_\#\mu)=\int_M(f\circ F)\,\dd\mu
+\]"
+U004,sections/02-preliminaries/00-preliminaries.tex,3,136–138,5,156–158,逐字保留,原式保留,"\[
+ \rho_g(x,v)=\left(x,\frac{v}{|v|_g}\right).
+\]","\[
+ \rho_g(x,v)=\left(x,\frac{v}{|v|_g}\right).
+\]"
+U005,sections/03-conjugate-points/00-opening.tex,1,30–33,1,30–33,逐字保留,原式保留,"\[
+    0<\mu(\mathcal K_g)
+    \leq\liminf_{k\to\infty}\mu_{N_k}(\mathcal K_g).
+\]","\[
+    0<\mu(\mathcal K_g)
+    \leq\liminf_{k\to\infty}\mu_{N_k}(\mathcal K_g).
+\]"
+U006,sections/03-conjugate-points/10-jacobi.tex,1,33–35,1,33–35,逐字保留,原式保留,"\[
+ \ev_t:\mathcal J\to\R,\qquad \ev_t(w)=w(t).
+\]","\[
+ \ev_t:\mathcal J\to\R,\qquad \ev_t(w)=w(t).
+\]"
+U006,sections/03-conjugate-points/10-jacobi.tex,2,65–67,2,65–67,逐字保留,原式保留,"\[
+ w(t_\pm)=A_{z,s}(t_\pm)w(s)+B_{z,s}(t_\pm)w'(s)
+\]","\[
+ w(t_\pm)=A_{z,s}(t_\pm)w(s)+B_{z,s}(t_\pm)w'(s)
+\]"
+U006,sections/03-conjugate-points/10-jacobi.tex,3,76–78,3,76–78,逐字保留,原式保留,"\[
+ c_s\ev_s+c_-\ev_{t_-}+c_+\ev_{t_+}=0,\qquad c_s,c_-,c_+>0.
+\]","\[
+ c_s\ev_s+c_-\ev_{t_-}+c_+\ev_{t_+}=0,\qquad c_s,c_-,c_+>0.
+\]"
+U007,sections/03-conjugate-points/20-transport.tex,1,5–7,1,5–7,逐字保留,原式保留,"\[
+ [X,H]=(K_g\circ\pi)V,\qquad [H,V]=X.
+\]","\[
+ [X,H]=(K_g\circ\pi)V,\qquad [H,V]=X.
+\]"
+U007,sections/03-conjugate-points/20-transport.tex,"2,3",21–23、25–28,2,22–27,并列,两个映射的值域并列，w 的定义移到紧随的句子,"\[
+ Y_t(z)=(D_z\geoflow{g}{t})^{-1}V(\geoflow{g}{t}z).
+\]
+\[
+    \xi_t=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi,
+    \qquad w(t)=\xi_t(V(\geoflow{g}{t}z))=\xi(Y_t(z)).
+\]","\[
+ \begin{aligned}
+  Y_t(z)&=(D_z\geoflow{g}{t})^{-1}V(z_t)\in T_z(S^gM),\\
+  \xi_t&=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi\in T_{z_t}^*(S^gM).
+ \end{aligned}
+\]"
+U007,sections/03-conjugate-points/20-transport.tex,4,34–36,3,34–36,逐字保留,原式保留,"\[
+                     \sum_{t\in E}c_tY_t=0,
+\]","\[
+                     \sum_{t\in E}c_tY_t=0,
+\]"
+U007,sections/03-conjugate-points/20-transport.tex,5,43–49,4,43–49,逐字保留,原式保留,"\[
+ \begin{aligned}
+ Y'_t&=(\geoflow{g}{t})^*[X,V]=-(\geoflow{g}{t})^*H,\\
+ Y''_t&=-(\geoflow{g}{t})^*[X,H]
+       =-(K_g\circ\pi\circ\geoflow{g}{t})Y_t.
+ \end{aligned}
+\]","\[
+ \begin{aligned}
+ Y'_t&=(\geoflow{g}{t})^*[X,V]=-(\geoflow{g}{t})^*H,\\
+ Y''_t&=-(\geoflow{g}{t})^*[X,H]
+       =-(K_g\circ\pi\circ\geoflow{g}{t})Y_t.
+ \end{aligned}
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,1,15–20,1,16–21,逐字保留,原式保留,"\[
+ \int_{S^{\widehat g}\widehat M}\psi\,\dd\widehat\mu
+ =\int_{S^gM}\frac12
+   \sum_{\Pi(\widehat x,\widehat v)=(x,v)}
+       \psi(\widehat x,\widehat v)\,\dd\mu(x,v)
+\]","\[
+ \int_{S^{\widehat g}\widehat M}\psi\,\dd\widehat\mu
+ =\int_{S^gM}\frac12
+   \sum_{\Pi(\widehat x,\widehat v)=(x,v)}
+       \psi(\widehat x,\widehat v)\,\dd\mu(x,v)
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,2,23–29,2,24–30,前推,投影的常数和等权提升未变,"\[
+ \widehat\pi_*\widehat\mu
+ =\frac{\dd \Ar{\widehat g}}{2\Ar{g}}
+ =\frac{\dd \Ar{\widehat g}}{\Ar{\widehat g}},\qquad
+ \Pi_*\widehat\mu=\mu,\qquad
+ \Pi_*\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+\]","\[
+ \widehat\pi_\#\widehat\mu
+ =\frac{\dd \Ar{\widehat g}}{2\Ar{g}}
+ =\frac{\dd \Ar{\widehat g}}{\Ar{\widehat g}},\qquad
+ \Pi_\#\widehat\mu=\mu,\qquad
+ \Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,3,42–44,3,43–45,逐字保留,原式保留,"\[
+ \input{figures/03-conjugate-points/30-fourier/10-cover}
+\]","\[
+ \input{figures/03-conjugate-points/30-fourier/10-cover}
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,4,53–56,4,54–57,逐字保留,原式保留,"\[
+ \int_{S^gM} f\,\dd\mu
+ =\int_M\left(\int_{S_x^gM} f(x,v)\,\dd\mu_x(v)\right)\,\frac{\dd\Ar{g}(x)}{\Ar{g}}
+\]","\[
+ \int_{S^gM} f\,\dd\mu
+ =\int_M\left(\int_{S_x^gM} f(x,v)\,\dd\mu_x(v)\right)\,\frac{\dd\Ar{g}(x)}{\Ar{g}}
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,5,78–81,5,79–82,逐字保留,原式保留,"\[
+ \Omega_k:=\Ker(V-ikI)
+ =\{u\in\mathcal D'(S^gM;\C):Vu=iku\}.
+\]","\[
+ \Omega_k:=\Ker(V-ikI)
+ =\{u\in\mathcal D'(S^gM;\C):Vu=iku\}.
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,6,84–86,6,85–87,逐字保留,原式保留,"\[
+ u_k(y,\theta)=a_k(y)e^{ik\theta},
+\]","\[
+ u_k(y,\theta)=a_k(y)e^{ik\theta},
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,7,91–94,7,92–95,逐字保留,原式保留,"\[
+ (P_k\psi)(y,\theta):=\psi_k(y,\theta)=a_k(y)e^{ik\theta},
+ \qquad a_k(y)=\int_0^{2\pi}\psi(y,\theta)e^{-ik\theta}\,\frac{\dd\theta}{2\pi}.
+\]","\[
+ (P_k\psi)(y,\theta):=\psi_k(y,\theta)=a_k(y)e^{ik\theta},
+ \qquad a_k(y)=\int_0^{2\pi}\psi(y,\theta)e^{-ik\theta}\,\frac{\dd\theta}{2\pi}.
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,8,106–108,8,107–109,逐字保留,原式保留,"\[
+ \input{figures/03-conjugate-points/30-fourier/20-duality}
+\]","\[
+ \input{figures/03-conjugate-points/30-fourier/20-duality}
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,9,113–116,9,114–117,逐字保留,原式保留,"\[
+ \langle Vu_k,\psi\rangle=-\langle u,(V\psi)_{-k}\rangle
+ =ik\langle u_k,\psi\rangle.
+\]","\[
+ \langle Vu_k,\psi\rangle=-\langle u,(V\psi)_{-k}\rangle
+ =ik\langle u_k,\psi\rangle.
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,10,127–131,10,128–132,逐字保留,原式保留,"\[
+        \|\psi_k\|_{C^r}
+        \leq C_{r,N,\psi}(1+|k|)^{-N},
+        \qquad k\in\mathbb Z.
+    \]","\[
+        \|\psi_k\|_{C^r}
+        \leq C_{r,N,\psi}(1+|k|)^{-N},
+        \qquad k\in\mathbb Z.
+    \]"
+U008,sections/03-conjugate-points/30-fourier.tex,11,138–142,11,139–143,逐字保留,原式保留,"\[
+        \langle u,\psi\rangle
+        =\sum_{k\in\mathbb Z}\langle u_k,\psi\rangle
+        =\sum_{k\in\mathbb Z}\langle u,\psi_{-k}\rangle.
+    \]","\[
+        \langle u,\psi\rangle
+        =\sum_{k\in\mathbb Z}\langle u_k,\psi\rangle
+        =\sum_{k\in\mathbb Z}\langle u,\psi_{-k}\rangle.
+    \]"
+U008,sections/03-conjugate-points/30-fourier.tex,12,162–167,12,163–168,逐字保留,原式保留,"\[
+    a_k(y)=\frac{1}{2\pi(ik)^N}
+    \int_0^{2\pi}
+    \partial_\theta^N\psi(y,\theta)
+    e^{-ik\theta}\,\dd\theta,
+\]","\[
+    a_k(y)=\frac{1}{2\pi(ik)^N}
+    \int_0^{2\pi}
+    \partial_\theta^N\psi(y,\theta)
+    e^{-ik\theta}\,\dd\theta,
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,13,187–191,13,188–192,逐字保留,原式保留,"\[
+ \langle u,\psi\rangle
+ =\sum_{k\in\mathbb Z}\langle u,\psi_{-k}\rangle
+ =\sum_{k\in\mathbb Z}\langle u_k,\psi\rangle.
+\]","\[
+ \langle u,\psi\rangle
+ =\sum_{k\in\mathbb Z}\langle u,\psi_{-k}\rangle
+ =\sum_{k\in\mathbb Z}\langle u_k,\psi\rangle.
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,14,202–206,14,203–207,逐字保留,原式保留,"\[
+ \frac{\dd}{\dd t}\langle u,\psi\circ\geoflow{g}{-t}\rangle
+ =-\langle u,X(\psi\circ\geoflow{g}{-t})\rangle
+ =\langle Xu,\psi\circ\geoflow{g}{-t}\rangle.
+\]","\[
+ \frac{\dd}{\dd t}\langle u,\psi\circ\geoflow{g}{-t}\rangle
+ =-\langle u,X(\psi\circ\geoflow{g}{-t})\rangle
+ =\langle Xu,\psi\circ\geoflow{g}{-t}\rangle.
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,15,213–216,15,214–217,逐字保留,原式保留,"\[
+ V(\eta_\pm u_k)=\eta_\pm(Vu_k)+[V,\eta_\pm]u_k
+ =i(k\pm1)\eta_\pm u_k.
+\]","\[
+ V(\eta_\pm u_k)=\eta_\pm(Vu_k)+[V,\eta_\pm]u_k
+ =i(k\pm1)\eta_\pm u_k.
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,16,249–252,16,250–253,逐字保留,原式保留,"\[
+ \Real F=1+\sum_{k\geq1}(f_k+\overline{f_k})=f,
+ \qquad XF+X\overline F=2Xf=0.
+\]","\[
+ \Real F=1+\sum_{k\geq1}(f_k+\overline{f_k})=f,
+ \qquad XF+X\overline F=2Xf=0.
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,17,258–263,17,259–264,逐字保留,原式保留,"\[
+ \begin{aligned}
+  (XF)_{-1}&=\eta_+F_{-2}+\eta_-F_0=\eta_-(1)=0,\\
+  (XF)_0&=\eta_+F_{-1}+\eta_-F_1=0.
+ \end{aligned}
+\]","\[
+ \begin{aligned}
+  (XF)_{-1}&=\eta_+F_{-2}+\eta_-F_0=\eta_-(1)=0,\\
+  (XF)_0&=\eta_+F_{-1}+\eta_-F_1=0.
+ \end{aligned}
+\]"
+U008,sections/03-conjugate-points/30-fourier.tex,18,270–273,18,271–274,逐字保留,原式保留,"\[
+ \mu_k(y,\theta)=a_k(y)e^{ik\theta},\qquad
+ a_k(y)=\int_{S_y^gM}e^{-ik\phi}\,\dd\mu_y(\phi).
+\]","\[
+ \mu_k(y,\theta)=a_k(y)e^{ik\theta},\qquad
+ a_k(y)=\int_{S_y^gM}e^{-ik\phi}\,\dd\mu_y(\phi).
+\]"
+U009,sections/03-conjugate-points/40-support-proof.tex,1,14–17,1,14–17,逐字保留,原式保留,"\[
+ A(t)=\int\psi\circ\exp(tV)\,\dd\mu,\qquad
+ a_j=\int_0^{2\pi} A(t)\cos(2jt)\,\frac{\dd t}{2\pi}.
+\]","\[
+ A(t)=\int\psi\circ\exp(tV)\,\dd\mu,\qquad
+ a_j=\int_0^{2\pi} A(t)\cos(2jt)\,\frac{\dd t}{2\pi}.
+\]"
+U009,sections/03-conjugate-points/40-support-proof.tex,2,21–25,2,21–25,逐字保留,原式保留,"\[
+ \langle\mu_{2j},V\psi\rangle
+ =\int_0^{2\pi} A'(t)e^{2ijt}\,\frac{\dd t}{2\pi}
+ =-2ij\int_0^{2\pi} A(t)e^{2ijt}\,\frac{\dd t}{2\pi}.
+\]","\[
+ \langle\mu_{2j},V\psi\rangle
+ =\int_0^{2\pi} A'(t)e^{2ijt}\,\frac{\dd t}{2\pi}
+ =-2ij\int_0^{2\pi} A(t)e^{2ijt}\,\frac{\dd t}{2\pi}.
+\]"
+U009,sections/03-conjugate-points/40-support-proof.tex,3,28–30,3,28–30,逐字保留,原式保留,"\[
+ \langle -V(\Imag F),\psi\rangle=-4\sum_{j\geq1}j a_j.
+\]","\[
+ \langle -V(\Imag F),\psi\rangle=-4\sum_{j\geq1}j a_j.
+\]"
+U009,sections/03-conjugate-points/40-support-proof.tex,4,34–37,4,34–37,逐字保留,原式保留,"\[
+ B(t)=\frac{A(t)}{\sin^2t},\qquad
+ b_j=\int_0^{2\pi} B(t)\cos(2jt)\,\frac{\dd t}{2\pi}.
+\]","\[
+ B(t)=\frac{A(t)}{\sin^2t},\qquad
+ b_j=\int_0^{2\pi} B(t)\cos(2jt)\,\frac{\dd t}{2\pi}.
+\]"
+U009,sections/03-conjugate-points/40-support-proof.tex,5,41–43,5,41–43,逐字保留,原式保留,"\[
+ -4\sum_{j=1}^N j a_j=b_0-(N+1)b_N+Nb_{N+1}.
+\]","\[
+ -4\sum_{j=1}^N j a_j=b_0-(N+1)b_N+Nb_{N+1}.
+\]"
+U009,sections/03-conjugate-points/40-support-proof.tex,6,45–49,6,45–49,逐字保留,原式保留,"\[
+ b_0=\int_0^{2\pi}B(t)\,\frac{\dd t}{2\pi}
+ \geq\int_0^{2\pi}A(t)\,\frac{\dd t}{2\pi}
+ =\int\psi\,\dd\LiouvilleProb{g},
+\]","\[
+ b_0=\int_0^{2\pi}B(t)\,\frac{\dd t}{2\pi}
+ \geq\int_0^{2\pi}A(t)\,\frac{\dd t}{2\pi}
+ =\int\psi\,\dd\LiouvilleProb{g},
+\]"
+U009,sections/03-conjugate-points/40-support-proof.tex,7,82–89,7,82–89,逐字保留,原式保留,"\[
+ \begin{aligned}
+ 0&=\sum_{t\in E}\langle\Imag F,Y_t(c_t\psi)\rangle
+  =\sum_{t\in E}\langle -V(\Imag F),\chi_t\rangle\\
+  &\geq\sum_{t\in E}\int\chi_t\,\dd\LiouvilleProb{g}
+   =\sum_{t\in E}\int c_t\psi\,\dd\LiouvilleProb{g}>0,
+ \end{aligned}
+\]","\[
+ \begin{aligned}
+ 0&=\sum_{t\in E}\langle\Imag F,Y_t(c_t\psi)\rangle
+  =\sum_{t\in E}\langle -V(\Imag F),\chi_t\rangle\\
+  &\geq\sum_{t\in E}\int\chi_t\,\dd\LiouvilleProb{g}
+   =\sum_{t\in E}\int c_t\psi\,\dd\LiouvilleProb{g}>0,
+ \end{aligned}
+\]"
+U009,sections/03-conjugate-points/40-support-proof.tex,8,99–102,8,99–102,逐字保留,原式保留,"\[
+    \mathcal K_g=\Pi(\mathcal K_{\widehat g})
+    \subseteq\Pi(\supp\widehat\mu)\subseteq\supp\mu.\qedhere
+\]","\[
+    \mathcal K_g=\Pi(\mathcal K_{\widehat g})
+    \subseteq\Pi(\supp\widehat\mu)\subseteq\supp\mu.\qedhere
+\]"
+U011,sections/04-rigidity/10-regularity.tex,1,13–16,1,13–16,逐字保留,原式保留,"\[
+ u(y,\theta)=\sum_{k\ge1}a_k(y)e^{ik\theta},
+ \qquad \sup_{k\ge1}\|a_k\|_{L^\infty(K)}<\infty
+\]","\[
+ u(y,\theta)=\sum_{k\ge1}a_k(y)e^{ik\theta},
+ \qquad \sup_{k\ge1}\|a_k\|_{L^\infty(K)}<\infty
+\]"
+U011,sections/04-rigidity/10-regularity.tex,2,27–29,2,27–29,逐字保留,原式保留,"\[
+ X=\partial_r,\qquad \dd\LiouvilleProb{g}=b(x)\,\dd r\,\dd x,\qquad u=f(x),
+\]","\[
+ X=\partial_r,\qquad \dd\LiouvilleProb{g}=b(x)\,\dd r\,\dd x,\qquad u=f(x),
+\]"
+U011,sections/04-rigidity/10-regularity.tex,3,48–51,3,49–52,配对,横向余向量与切向量的求值为负,"\[
+ \omega\cdot\partial_\theta x_t(\geoflow{g}{t} z)
+       =\xi_\omega(Y_t(z))<0\qquad\text{for some }t\in E.
+\]","\[
+ \langle\omega,\partial_\theta x_t(\geoflow{g}{t} z)\rangle
+       =\xi_\omega(Y_t(z))<0\qquad\text{for some }t\in E.
+\]"
+U011,sections/04-rigidity/10-regularity.tex,4,65–68,4,66–69,逐字保留,原式保留,"\[
+ \|\partial^\beta B_L\|_\infty\le C(CL)^{|\beta|}
+ \qquad (|\beta|\le L).
+\]","\[
+ \|\partial^\beta B_L\|_\infty\le C(CL)^{|\beta|}
+ \qquad (|\beta|\le L).
+\]"
+U011,sections/04-rigidity/10-regularity.tex,5,77–81,5,78–82,配对,保留负号、反向流和正频率和式,"\[
+ \widehat{\chi_L bf}(\xi)=
+ \sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
+          e^{i(k\theta-\xi\cdot x_t(y,\theta))}\,\dd\LiouvilleProb{g}(y,\theta).
+\]","\[
+ \widehat{\chi_L bf}(\xi)=
+ \sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
+          e^{i(k\theta-\langle\xi,x_t(y,\theta)\rangle)}\,\dd\LiouvilleProb{g}(y,\theta).
+\]"
+U011,sections/04-rigidity/10-regularity.tex,6,83–86,6,84–87,配对,同一归一化相位和角导数下界,"\[
+       p=\frac{k\theta-\xi\cdot x_t}{\lambda},\qquad
+       \partial_\theta p\ge\min(1,c).
+\]","\[
+       p=\frac{k\theta-\langle\xi,x_t\rangle}{\lambda},\qquad
+       \partial_\theta p\ge\min(1,c).
+\]"
+U011,sections/04-rigidity/10-regularity.tex,7,114–116,7,115–117,逐字保留,原式保留,"\[
+ |\widehat{\chi_L bf}(\xi)|\le C^{L+1}L!(1+|\xi|)^{1-L}.
+\]","\[
+ |\widehat{\chi_L bf}(\xi)|\le C^{L+1}L!(1+|\xi|)^{1-L}.
+\]"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,1,11–13,1,15–17,逐字保留,原式保留,"\[
+ T_p(S^gM)=T_p\Sigma\oplus\R X(p).
+\]","\[
+ T_p(S^gM)=T_p\Sigma\oplus\R X(p).
+\]"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,2,19–22,2,23–26,逐字保留,原式保留,"\[
+ \Phi\colon U\subseteq\Sigma\longrightarrow\Sigma,\qquad
+ z\longmapsto\geoflow{g}{\tau(z)}z
+\]","\[
+ \Phi\colon U\subseteq\Sigma\longrightarrow\Sigma,\qquad
+ z\longmapsto\geoflow{g}{\tau(z)}z
+\]"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,,,3,35–37,新增,A025 两个线性映射及给定 v 的像,,"\[
+ \input{figures/04-rigidity/20-hyperbolic-orbits/20-contact}
+\]"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,,,4,39–42,移出行内,原求值公式补入自然配对,,"\[
+ \alpha_z(\zeta)=\langle v^\flat,\dd\pi_z\zeta\rangle
+                =g_x(v,\dd\pi_z\zeta),\qquad \zeta\in T_z(S^gM).
+\]"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,,,5,51–54,展开,返回时间的导数产生正的流向分量,,"\[
+ D_z\Phi(\zeta)=D_z\geoflow{g}{t}(\zeta)
+                +\dd\tau_z(\zeta)\,X(\Phi(z)).
+\]"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,3,33–36,6,57–61,分列,按任意截面切向量求值，右边取 U 上的限制,"\[
+ \Phi^*(\alpha|_\Sigma)=\alpha|_\Sigma+\dd\tau,\qquad
+ \Phi^*(\dd\alpha|_\Sigma)=\dd\alpha|_\Sigma,
+\]","\[
+ \alpha_{\Phi(z)}(D_z\Phi(\zeta))=\alpha_z(\zeta)+\dd\tau_z(\zeta),
+ \qquad\text{or equivalently}\qquad
+ \Phi^*(\alpha|_\Sigma)=\alpha|_U+\dd\tau.
+\]"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,3,33–36,7,63–65,分列,外微分与拉回交换且 d²=0，面积形式限制到 U,"\[
+ \Phi^*(\alpha|_\Sigma)=\alpha|_\Sigma+\dd\tau,\qquad
+ \Phi^*(\dd\alpha|_\Sigma)=\dd\alpha|_\Sigma,
+\]","\[
+ \Phi^*\omega_\Sigma=\dd(\alpha|_U+\dd\tau)=\omega_\Sigma|_U
+\]"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,4,41–43,8,68–71,展开,固定点线性化在同一切平面上且行列式为一,"\[
+ A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma.
+\]","\[
+ A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma,\qquad
+ \Det D_p\Phi=1.
+\]"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,5,57–60,9,100–103,逐字保留,原式保留,"\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]","\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,6,66–73,10,110–117,逐字保留,原式保留,"\[
+ \begin{aligned}
+ W^s(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to+\infty\},\\
+ W^u(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to-\infty\}.
+ \end{aligned}
+\]","\[
+ \begin{aligned}
+ W^s(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to+\infty\},\\
+ W^u(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to-\infty\}.
+ \end{aligned}
+\]"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,7,76–78,11,120–122,逐字保留,原式保留,"\[
+ T_qW^s(\Gamma)+T_qW^u(\Gamma)=T_q(S^gM).
+\]","\[
+ T_qW^s(\Gamma)+T_qW^u(\Gamma)=T_q(S^gM).
+\]"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,8,124–126,12,169–171,逐字保留,原式保留,"\[
+ x\longmapsto\bigl(x_0^s,(x_{j+1}-\Psi(x_j))_{j\ge0}\bigr).
+\]","\[
+ x\longmapsto\bigl(x_0^s,(x_{j+1}-\Psi(x_j))_{j\ge0}\bigr).
+\]"
+U012,sections/04-rigidity/20-hyperbolic-orbits.tex,9,133–136,13,179–182,逐字保留,原式保留,"\[
+ x_j^s=A_s^j a+\sum_{i=0}^{j-1}A_s^{j-1-i}y_i^s,\qquad
+ x_j^u=-\sum_{i=j}^\infty A_u^{j-1-i}y_i^u.
+\]","\[
+ x_j^s=A_s^j a+\sum_{i=0}^{j-1}A_s^{j-1-i}y_i^s,\qquad
+ x_j^u=-\sum_{i=j}^\infty A_u^{j-1-i}y_i^u.
+\]"
+U013,sections/04-rigidity/30-local-rigidity.tex,1,11–13,1,11–13,逐字保留,原式保留,"\[
+    u=\frac{F-1}{2}=\sum_{k\geq1}\mu_k,
+\]","\[
+    u=\frac{F-1}{2}=\sum_{k\geq1}\mu_k,
+\]"
+U013,sections/04-rigidity/30-local-rigidity.tex,2,16–18,2,16–18,逐字保留,原式保留,"\[
+    Xu=0,\qquad u_0=0,\qquad \mu=1+2\Real u.
+\]","\[
+    Xu=0,\qquad u_0=0,\qquad \mu=1+2\Real u.
+\]"
+U013,sections/04-rigidity/30-local-rigidity.tex,3,39–41,3,39–41,逐字保留,原式保留,"\[
+ u=c\qquad\text{on }W^s(\Gamma)\cup W^u(\Gamma).
+\]","\[
+ u=c\qquad\text{on }W^s(\Gamma)\cup W^u(\Gamma).
+\]"
+U013,sections/04-rigidity/30-local-rigidity.tex,4,61–63,4,61–63,逐字保留,原式保留,"\[
+ u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0,
+\]","\[
+ u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0,
+\]"
+U013,sections/04-rigidity/30-local-rigidity.tex,5,86–89,5,86–89,逐字保留,原式保留,"\[
+ \geoflow{g}{t_j}z=\geoflow{g}{s_j}w_j,\qquad
+ w_j\in\Sigma,\quad w_j\to p,\quad s_j\to0.
+\]","\[
+ \geoflow{g}{t_j}z=\geoflow{g}{s_j}w_j,\qquad
+ w_j\in\Sigma,\quad w_j\to p,\quad s_j\to0.
+\]"
+U013,sections/04-rigidity/30-local-rigidity.tex,6,100–103,6,100–103,逐字保留,原式保留,"\[
+ q_n=\Phi^n(q)=(x_n,0)\longrightarrow p=(0,0)
+ \qquad(n\to\infty).
+\]","\[
+ q_n=\Phi^n(q)=(x_n,0)\longrightarrow p=(0,0)
+ \qquad(n\to\infty).
+\]"
+U013,sections/04-rigidity/30-local-rigidity.tex,7,115–117,7,115–117,逐字保留,原式保留,"\[
+ T_{q_n}W^s(\Gamma)\cap T_{q_n}W^u(\Gamma)=\R X(q_n).
+\]","\[
+ T_{q_n}W^s(\Gamma)\cap T_{q_n}W^u(\Gamma)=\R X(q_n).
+\]"
+U013,sections/04-rigidity/30-local-rigidity.tex,8,128–130,8,128–130,逐字保留,原式保留,"\[
+ B(x,y)=\frac{u|_\Sigma(x,y)-c}{y^m}=0.
+\]","\[
+ B(x,y)=\frac{u|_\Sigma(x,y)-c}{y^m}=0.
+\]"
+U013,sections/04-rigidity/30-local-rigidity.tex,9,141–144,9,141–144,逐字保留,原式保留,"\[
+ f(t)=\langle u-c,\psi\circ\exp(-tV)\rangle
+     =\sum_{k\ge0}a_k e^{ikt},\qquad a_k=\langle u-c,\psi_{-k}\rangle.
+\]","\[
+ f(t)=\langle u-c,\psi\circ\exp(-tV)\rangle
+     =\sum_{k\ge0}a_k e^{ikt},\qquad a_k=\langle u-c,\psi_{-k}\rangle.
+\]"
+U014,sections/04-rigidity/40-finding-orbit.tex,1,18–20,1,18–20,逐字保留,原式保留,"\[
+ \Det\bigl((D_p\Phi)^k-I\bigr)\ne0\qquad(k\ge1).
+\]","\[
+ \Det\bigl((D_p\Phi)^k-I\bigr)\ne0\qquad(k\ge1).
+\]"
+U014,sections/04-rigidity/40-finding-orbit.tex,2,25–27,2,25–27,逐字保留,原式保留,"\[
+ T_qW^s(\Gamma_1)+T_qW^u(\Gamma_2)=T_q(S^gM).
+\]","\[
+ T_qW^s(\Gamma_1)+T_qW^u(\Gamma_2)=T_q(S^gM).
+\]"
+U014,sections/04-rigidity/40-finding-orbit.tex,3,85–88,3,104–107,逐字保留,原式保留,"\[
+ r'=r,\qquad \theta'=\theta+\beta+bI,\qquad
+ \frac{\partial\theta'}{\partial I}=b.
+\]","\[
+ r'=r,\qquad \theta'=\theta+\beta+bI,\qquad
+ \frac{\partial\theta'}{\partial I}=b.
+\]"
+U014,sections/04-rigidity/40-finding-orbit.tex,4,137–141,4,156–160,逐字保留,原式保留,"\[
+ \Phi_q(\theta,s)=L_q(\theta,s)+R_q(\theta,s),\qquad
+ L_q(\theta,s)=(\theta+\beta+bs/q,s),\qquad
+ \|R_q\|_{C^1}=O(q^{-3/2}).
+\]","\[
+ \Phi_q(\theta,s)=L_q(\theta,s)+R_q(\theta,s),\qquad
+ L_q(\theta,s)=(\theta+\beta+bs/q,s),\qquad
+ \|R_q\|_{C^1}=O(q^{-3/2}).
+\]"
+U014,sections/04-rigidity/40-finding-orbit.tex,5,171–173,5,190–192,逐字保留,原式保留,"\[
+ 2\pi\le \Sgn(b)(2\pi p-q\beta)\le4\pi.
+\]","\[
+ 2\pi\le \Sgn(b)(2\pi p-q\beta)\le4\pi.
+\]"
+U014,sections/04-rigidity/40-finding-orbit.tex,6,184–186,6,203–205,逐字保留,原式保留,"\[
+ \delta(\theta)=S(\theta,h(\theta))-h(\theta).
+\]","\[
+ \delta(\theta)=S(\theta,h(\theta))-h(\theta).
+\]"
+U014,sections/04-rigidity/40-finding-orbit.tex,7,193–195,7,212–214,逐字保留,原式保留,"\[
+ \lambda_q=s\,\dd\theta=\tfrac q2(x\,\dd y-y\,\dd x)
+\]","\[
+ \lambda_q=s\,\dd\theta=\tfrac q2(x\,\dd y-y\,\dd x)
+\]"
+U014,sections/04-rigidity/40-finding-orbit.tex,8,202–205,8,221–224,逐字保留,原式保留,"\[
+ (\Phi^q)^*\lambda_q-\lambda_q
+ =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+\]","\[
+ (\Phi^q)^*\lambda_q-\lambda_q
+ =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+\]"
+U014,sections/04-rigidity/40-finding-orbit.tex,9,224–227,9,243–246,逐字保留,原式保留,"\[
+ \Theta_\theta-1=-\Theta_s h',\qquad
+ \delta'=S_\theta+(S_s-1)h'.
+\]","\[
+ \Theta_\theta-1=-\Theta_s h',\qquad
+ \delta'=S_\theta+(S_s-1)h'.
+\]"
+U014,sections/04-rigidity/40-finding-orbit.tex,10,231–238,10,250–257,逐字保留,原式保留,"\[
+ \begin{aligned}
+ 2-\Tr(D\Phi_q^q)
+   &=\Det(D\Phi_q^q-I)\\
+   &=(\Theta_\theta-1)(S_s-1)-\Theta_s S_\theta
+     =-\Theta_s\,\delta'(\theta).
+ \end{aligned}
+\]","\[
+ \begin{aligned}
+ 2-\Tr(D\Phi_q^q)
+   &=\Det(D\Phi_q^q-I)\\
+   &=(\Theta_\theta-1)(S_s-1)-\Theta_s S_\theta
+     =-\Theta_s\,\delta'(\theta).
+ \end{aligned}
+\]"
+U015,sections/04-rigidity/50-density.tex,1,41–44,1,41–44,逐字保留,原式保留,"\[
+ \Pi\circ\widehat\Phi=\Phi^m\circ\Pi,\qquad
+ m\in\{1,2\}.
+\]","\[
+ \Pi\circ\widehat\Phi=\Phi^m\circ\Pi,\qquad
+ m\in\{1,2\}.
+\]"
+U015,sections/04-rigidity/50-density.tex,2,56–60,2,56–60,微分,覆盖的点微分带基点，上下弱流形的切空间对应,"\[
+ D_{\widehat z}\Pi\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+   =T_{\Pi(\widehat z)}W^\sigma(\Gamma)
+ \qquad(\widehat z\in W^\sigma(\widehat\Gamma)).
+\]","\[
+ \dd\Pi_{\widehat z}\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+   =T_{\Pi(\widehat z)}W^\sigma(\Gamma)
+ \qquad(\widehat z\in W^\sigma(\widehat\Gamma)).
+\]"
+U015,sections/04-rigidity/50-density.tex,3,152–155,3,153–156,逐字保留,原式保留,"\[
+ g=\sum_{j,k}a_{jk}\,\dd\iota_j\otimes\dd\iota_k,\qquad
+ a_{jk}(x)=g_x(P_xe_j,P_xe_k).
+\]","\[
+ g=\sum_{j,k}a_{jk}\,\dd\iota_j\otimes\dd\iota_k,\qquad
+ a_{jk}(x)=g_x(P_xe_j,P_xe_k).
+\]"
+U015,sections/04-rigidity/50-density.tex,4,195–198,4,196–199,逐字保留,原式保留,"\[
+ D_w\Phi^q(\xi)
+ =D_w\geoflow{g_0}{T}(\xi)+(\dd\tau_q)_w(\xi)\,X(w).
+\]","\[
+ D_w\Phi^q(\xi)
+ =D_w\geoflow{g_0}{T}(\xi)+(\dd\tau_q)_w(\xi)\,X(w).
+\]"
+U015,sections/04-rigidity/50-density.tex,5,228–230,5,229–231,逐字保留,原式保留,"\[
+ \input{figures/04-rigidity/50-density/20-density}
+\]","\[
+ \input{figures/04-rigidity/50-density/20-density}
+\]"
+U015,sections/04-rigidity/50-density.tex,6,245–249,6,246–250,逐字保留,原式保留,"\[
+ B_n=\left\{g\in\mathcal C:
+    d_w(\mu,\LiouvilleProb{g})\ge 1/n
+    \text{ for some }\mu\in\mathcal P_g\right\}.
+\]","\[
+ B_n=\left\{g\in\mathcal C:
+    d_w(\mu,\LiouvilleProb{g})\ge 1/n
+    \text{ for some }\mu\in\mathcal P_g\right\}.
+\]"
+U017,sections/05-currents/10-currents.tex,1,33–35,1,33–35,逐字保留,原式保留,"\[
+    nT\leq 2d_g(x,y)+nL .
+\]","\[
+    nT\leq 2d_g(x,y)+nL .
+\]"
+U017,sections/05-currents/10-currents.tex,2,106–110,2,113–117,逐字保留,原式保留,"\[
+ J\bigl((w_n/2)c_n\bigr)
+ =\frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)
+ \rightharpoonup J\alpha,
+\]","\[
+ J\bigl((w_n/2)c_n\bigr)
+ =\frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)
+ \rightharpoonup J\alpha,
+\]"
+U018,sections/05-currents/20-liouville-current.tex,1,14–16,1,14–16,逐字保留,原式保留,"\[
+    D\leq L(2R+D/\cosh R)\leq 2LR+D/2.
+\]","\[
+    D\leq L(2R+D/\cosh R)\leq 2LR+D/2.
+\]"
+U018,sections/05-currents/20-liouville-current.tex,2,60–65,2,60–65,逐字保留,原式保留,"\[
+    \int_1^T B_{z,0}^{-2}\,\dd t\leq
+    \frac{B_{z,-1}(1)}{B_{z,-1}(0)B_{z,0}(1)},\qquad
+    (T-1)^3\leq\left(\int_1^T B_{z,0}\,\dd t\right)^2
+                   \int_1^T B_{z,0}^{-2}\,\dd t
+\]","\[
+    \int_1^T B_{z,0}^{-2}\,\dd t\leq
+    \frac{B_{z,-1}(1)}{B_{z,-1}(0)B_{z,0}(1)},\qquad
+    (T-1)^3\leq\left(\int_1^T B_{z,0}\,\dd t\right)^2
+                   \int_1^T B_{z,0}^{-2}\,\dd t
+\]"
+U019,sections/05-currents/30-angular-rigidity.tex,1,5–9,1,5–9,前推,极限测度推到未归一的面积元,"\[
+    w_nc_n\rightharpoonup C_g,\qquad
+    \nu_n=w_n\orbmeas{\gamma_n}\rightharpoonup\nu,\qquad
+    \pi_*\nu=\dd\Ar{g},
+\]","\[
+    w_nc_n\rightharpoonup C_g,\qquad
+    \nu_n=w_n\orbmeas{\gamma_n}\rightharpoonup\nu,\qquad
+    \pi_\#\nu=\dd\Ar{g},
+\]"
+U019,sections/05-currents/30-angular-rigidity.tex,2,69–71,2,69–71,逐字保留,原式保留,"\[
+    s^2w_n^2 i(c_n,c_n)\leq(\nu_n\otimes\nu_n)(E_{h_n,s}).
+\]","\[
+    s^2w_n^2 i(c_n,c_n)\leq(\nu_n\otimes\nu_n)(E_{h_n,s}).
+\]"
+U019,sections/05-currents/30-angular-rigidity.tex,,,3,94–99,展开,限制和缩放后取像，固定紧空间上的弱极限,,"\[
+ \bigl((y,u)\mapsto(\zeta,w)\bigr)_\#
+ \bigl(s^{-2}\nu|_{\pi^{-1}(\overline B_g(x,2s))}\bigr)
+ \rightharpoonup \dd\zeta\,\dd\mu_x(w)
+ \quad\text{on }\overline B_2(0)\times S_x^gM.
+\]"
+U019,sections/05-currents/30-angular-rigidity.tex,3,102–105,4,106–109,逐字保留,原式保留,"\[
+    \|b\|_\infty s^{-2}
+    \int_{B_g(x,2s)}|F_a(y)-F_a(x)|\,\dd\Ar{g}(y)=o(1).
+\]","\[
+    \|b\|_\infty s^{-2}
+    \int_{B_g(x,2s)}|F_a(y)-F_a(x)|\,\dd\Ar{g}(y)=o(1).
+\]"
+U019,sections/05-currents/30-angular-rigidity.tex,4,112–114,5,116–118,逐字保留,原式保留,"\[
+             pv \qquad\text{and}\qquad \zeta+qw+O(s),
+\]","\[
+             pv \qquad\text{and}\qquad \zeta+qw+O(s),
+\]"
+U019,sections/05-currents/30-angular-rigidity.tex,5,125–127,6,129–131,逐字保留,原式保留,"\[
+ \{(v,\zeta,w):\Dist(\zeta,P(v,w))\leq\varepsilon\}.
+\]","\[
+ \{(v,\zeta,w):\Dist(\zeta,P(v,w))\leq\varepsilon\}.
+\]"
+U019,sections/05-currents/30-angular-rigidity.tex,6,149–152,7,153–156,逐字保留,原式保留,"\[
+    |\sin t|=\frac2\pi-\frac4\pi\sum_{k\geq1}
+    \frac{\cos(2kt)}{4k^2-1}
+\]","\[
+    |\sin t|=\frac2\pi-\frac4\pi\sum_{k\geq1}
+    \frac{\cos(2kt)}{4k^2-1}
+\]"
+U019,sections/05-currents/30-angular-rigidity.tex,7,154–158,8,158–162,逐字保留,原式保留,"\[
+    \frac2\pi\Ar{g}\leq\frac2\pi\Ar{g}
+    -\frac4\pi\sum_{k\geq1}
+    \frac{\int_M|\widehat\mu_x(2k)|^2\,\dd\Ar{g}(x)}{4k^2-1}.
+\]","\[
+    \frac2\pi\Ar{g}\leq\frac2\pi\Ar{g}
+    -\frac4\pi\sum_{k\geq1}
+    \frac{\int_M|\widehat\mu_x(2k)|^2\,\dd\Ar{g}(x)}{4k^2-1}.
+\]"
+U021,sections/06-selection/10-minimizers.tex,1,79–83,1,80–84,逐字保留,原式保留,"\[
+ \int_{\gamma_c(h_s)}(1-e^{-sf})\,\dd s_{h_s}
+ \le \Len{h_s}(c)-\Len{h}(c)\le
+ \int_{\gamma_c(h)}(e^{sf}-1)\,\dd s_h .
+\]","\[
+ \int_{\gamma_c(h_s)}(1-e^{-sf})\,\dd s_{h_s}
+ \le \Len{h_s}(c)-\Len{h}(c)\le
+ \int_{\gamma_c(h)}(e^{sf}-1)\,\dd s_h .
+\]"
+U022,sections/06-selection/20-selection.tex,1,8–13,1,8–13,前推,两端均以逆径向映射送到同一参考丛,"\[
+ h_j\longrightarrow g\ \text{smoothly},\qquad
+ (\rho_{h_j}^{-1})_*
+ \left(\frac{\orbmeas{\gamma_j}}{\Len{h_j}(\gamma_j)}\right)
+ \rightharpoonup(\rho_g^{-1})_*\LiouvilleProb{g}.
+\]","\[
+ h_j\longrightarrow g\ \text{smoothly},\qquad
+ (\rho_{h_j}^{-1})_\#
+ \left(\frac{\orbmeas{\gamma_j}}{\Len{h_j}(\gamma_j)}\right)
+ \rightharpoonup(\rho_g^{-1})_\#\LiouvilleProb{g}.
+\]"
+U022,sections/06-selection/20-selection.tex,2,23–26,2,23–26,逐字保留,原式保留,"\[
+ w_n\Len{g_t}(c_n)\longrightarrow
+ \Len{g_t}(C_g)\le\int_M e^{t\cdot f}\,\dd\Ar{g},
+\]","\[
+ w_n\Len{g_t}(c_n)\longrightarrow
+ \Len{g_t}(C_g)\le\int_M e^{t\cdot f}\,\dd\Ar{g},
+\]"
+U022,sections/06-selection/20-selection.tex,3,38–40,3,38–40,逐字保留,原式保留,"\[
+ Q_n(t)=w_n\Len{g_t}(c_n)-\int_M e^{t\cdot f}\,\dd\Ar{g}-|t|^2
+\]","\[
+ Q_n(t)=w_n\Len{g_t}(c_n)-\int_M e^{t\cdot f}\,\dd\Ar{g}-|t|^2
+\]"
+U022,sections/06-selection/20-selection.tex,4,48–51,4,48–51,逐字保留,原式保留,"\[
+ \left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|
+ \leq\|(t_n-a)\cdot f\|_\infty .
+\]","\[
+ \left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|
+ \leq\|(t_n-a)\cdot f\|_\infty .
+\]"
+U022,sections/06-selection/20-selection.tex,5,54–57,5,54–57,逐字保留,原式保留,"\[
+ 0\leq\Len{g_a}(C_g)-\int_M e^{a\cdot f}\,\dd\Ar{g}-|a|^2
+ \leq -|a|^2.
+\]","\[
+ 0\leq\Len{g_a}(C_g)-\int_M e^{a\cdot f}\,\dd\Ar{g}-|a|^2
+ \leq -|a|^2.
+\]"
+U022,sections/06-selection/20-selection.tex,6,86–90,6,86–90,逐字保留,原式保留,"\[
+ h_m=g_{t_{n(m)}^{(m)}},\qquad
+ \gamma_m=\gamma_{c_{n(m)}}(h_m),\qquad
+ \nu_m=w_{n(m)}\orbmeas{\gamma_m}.
+\]","\[
+ h_m=g_{t_{n(m)}^{(m)}},\qquad
+ \gamma_m=\gamma_{c_{n(m)}}(h_m),\qquad
+ \nu_m=w_{n(m)}\orbmeas{\gamma_m}.
+\]"
+U022,sections/06-selection/20-selection.tex,7,94–97,7,94–97,前推,底面面积和端点对上的 current 分开取极限,"\[
+ \pi_*\nu_m\rightharpoonup\dd\Ar{g},\qquad
+ w_{n(m)}c_{n(m)}\rightharpoonup C_g .
+\]","\[
+ \pi_\#\nu_m\rightharpoonup\dd\Ar{g},\qquad
+ w_{n(m)}c_{n(m)}\rightharpoonup C_g .
+\]"
+U022,sections/06-selection/20-selection.tex,8,110–114,8,110–114,逐字保留,原式保留,"\[
+ E_k=\bigcup_c\left\{h\in\mathcal O:
+ d_w\left(\frac{\orbmeas{\gamma_c(h)}}{\Len{h}(c)},
+              \LiouvilleProb{h}\right)<1/k\right\},
+\]","\[
+ E_k=\bigcup_c\left\{h\in\mathcal O:
+ d_w\left(\frac{\orbmeas{\gamma_c(h)}}{\Len{h}(c)},
+              \LiouvilleProb{h}\right)<1/k\right\},
+\]"
+U023,sections/06-selection/30-closing.tex,1,53–55,1,53–55,逐字保留,原式保留,"\[
+ F_j(y)=y+\chi(y)\bigl(x_j-x+\beta(y-x)(v_j-v)\bigr)
+\]","\[
+ F_j(y)=y+\chi(y)\bigl(x_j-x+\beta(y-x)(v_j-v)\bigr)
+\]"
+U024,sections/07-consequences/10-fixed-metrics.tex,1,24–26,1,24–26,逐字保留,原式保留,"\[
+ \eta_-u_{k+1}=-\eta_+u_{k-1},\qquad k\ge1.
+\]","\[
+ \eta_-u_{k+1}=-\eta_+u_{k-1},\qquad k\ge1.
+\]"
+U025,sections/07-consequences/20-quotient.tex,1,75–77,1,74–76,逐字保留,原式保留,"\[
+ A_L f(y)=\frac1L\int_0^L f(\psi_s y)\,\dd s .
+\]","\[
+ A_L f(y)=\frac1L\int_0^L f(\psi_s y)\,\dd s .
+\]"
+U025,sections/07-consequences/20-quotient.tex,2,90–93,2,89–92,逐字保留,原式保留,"\[
+ d\bigl(\psi_{j(L+T)+r_j+s}y,\psi_s y_j\bigr)<\delta
+ \qquad (0\le s\le L,\ 0\le j<k).
+\]","\[
+ d\bigl(\psi_{j(L+T)+r_j+s}y,\psi_s y_j\bigr)<\delta
+ \qquad (0\le s\le L,\ 0\le j<k).
+\]"
+U025,sections/07-consequences/20-quotient.tex,3,105–108,3,104–107,逐字保留,原式保留,"\[
+ \frac{\|f\|_\infty}{kL}
+ \bigl((k-1)(T+\delta)+T+2k\delta+k(T+\delta)\bigr).
+\]","\[
+ \frac{\|f\|_\infty}{kL}
+ \bigl((k-1)(T+\delta)+T+2k\delta+k(T+\delta)\bigr).
+\]"

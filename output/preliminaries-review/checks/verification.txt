@@ -1,0 +1,4 @@
+120 126 lost set() new {'def:jacobi', 'thm:width-realization', 'sec:flow', 'thm:weyl', 'eq:scalar-jacobi', 'def:sweepout'}
+Source count 39 figures 19
+Changes ['macros.tex', 'references.tex', 'sections/01-introduction.tex', 'sections/preliminaries/measures.tex', 'sections/preliminaries/geodesic-flow.tex', 'sections/preliminaries/returns.tex', 'sections/preliminaries/index.tex', 'sections/preliminaries/probability.tex', 'sections/preliminaries/widths.tex', 'sections/preliminaries/metrics.tex', 'sections/selection/base-test.tex']
+All theorem statements, persistence and figures unchanged

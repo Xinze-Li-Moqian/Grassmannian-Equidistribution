@@ -1,0 +1,310 @@
+闭测地线的闭合引理与均匀分布                /     符号修订                                                        MANUSCRIPT REVIEW
+
+
+
+
+符号修订与验收
+英文论文共 42 页。四个主定理逐字保留，原有 127 个语义标签、编号和链接目标名全部保留。
+
+本轮按映射所作用的对象核对全文。原稿 42 处下标星号中，24 处表示测度前推，均改为 #。其余 18 处分别
+标记参考度量、选出的角参数或覆盖对合在 geodesic currents 上的作用。定稿中增加的一处 𝜏∗ 用来说明这项
+作用。计入新增定义和等式，全文共有 38 处测度前推记号。
+
+符号对照                                                                                                    页码均指修订稿
+
+
+
+对象                   原稿                              定稿                                 使用处
+
+光滑映射的微分              𝐷𝑥 𝐹𝑗                           (d𝐹𝑗 )𝑥                            第 38 页，图 18
+
+线性对偶                 (𝐷𝑧 𝑥)∗ 𝜔                       (d𝑥𝑧 )∗ 𝜔                          第 17 页，流盒
+
+余向量求值                𝜉 ⋅ 𝑥𝑡                          ⟨𝜉, 𝑥𝑡 ⟩                           第 17 页，相位
+
+动力系统线性化              𝐷𝑝 Φ, 𝐷𝑧 𝜑𝑔𝑡                    𝐷𝑝 Φ, 𝐷𝑧 𝜑𝑔𝑡                       第 10、18 页
+
+测地流不变性               (𝜑𝑔𝑡 )∗ 𝜇 = 𝜇                   (𝜑𝑔𝑡 )# 𝜇 = 𝜇                      第 7 页，定义 2.4
+
+速度反演                 𝑅∗ 𝜇 = 𝜇                        𝑅# 𝜇 = 𝜇                           第 7、16、34 页
+
+轨道测度投影               由式 (1.3) 给出                     𝜋# 𝜈𝛾 = 𝛾# (d𝑡)                    第 7、36 页
+
+定向双覆盖                Π∗ 𝜇 ̂ = 𝜇                      Π# 𝜇 ̂ = 𝜇                         第 11、12 页
+
+固定参考丛                (𝜌𝑔−1 )∗ 𝜈                      (𝜌𝑔−1 )# 𝜈                         第 8、36 页
+
+度量拉回                 𝑝∗ 𝑔, 𝐹𝑗∗ ℎ𝑗                    𝑝∗ 𝑔, 𝐹𝑗∗ ℎ𝑗                       第 11、28、38 页
+
+接触形式                 直接写出 𝛼𝑧 (𝜁)                     𝛼𝑧 = (d𝜋𝑧 )∗ 𝑣♭                    第 18 页，新图式
+
+返回映射的拉回              右端写 𝛼|Σ + d𝜏                    𝛼|𝑈 + d𝜏                           第 18 页，定义域 𝑈
+
+对合的诱导作用              𝜏∗ 𝑐 ̂                          𝜏∗ ̂
+                                                       𝑐，测度用 𝐹#                         第 30 页，端点对
+
+商概率                  𝜆 = 𝜒∗ 𝜇𝑔̄                      𝜆 ∶= 𝜒# 𝜇𝑔̄                        第 39 至 41 页
+
+
+
+三种测度的底面投影                                                                                              第 7、31、36 页
+
+
+                                                            𝜇𝑔                        dA𝑔
+                                  𝜋# 𝜈𝛾 = 𝛾# (d𝑡),   𝜋# (      ) = dA𝑔 ,   𝜋# 𝜇̄𝑔 =       .
+                                                            2𝜋                        A𝑔
+三者的质量依次为标记长度 L𝑔 (𝛾)、总面积 A𝑔 和 1。第一式对弧长参数取像，重走按重数计算。
+
+
+
+为什么有些星号保留                                                                                             第 2、3、4 与 5 节
+
+对微分形式和协变张量，𝐹 ∗ 表示拉回。对微分同胚拉回的向量场，取值时用逆微分。分布的 Fourier 投影仍按双
+线性配对转置，测试端是 𝑃−𝑘 。𝑔∗ 和 𝜃∗ 仅是下标，𝒥∗ 是线性对偶空间。
+度量对偶采用 𝑣♭ = 𝑔𝑥 (𝑣, ⋅) 和 𝜉 ♯ = 𝑔𝑥−1 (𝜉, ⋅)。多度量并用且有歧义时写 ♭𝑔 , ♯𝑔 。正文只需降指标，升指标的约定留
+在写作规范中。♯ 与测度前推下标 # 分开排印。
+
+
+第 2 至 4 页对照原文和修订段落，第 5 页列出各单元的状态、验收证据及需作者判断的引文问题。
+
+Overleaf 8296035 ⟶ ff02169                                                                                   01 / 05
+闭测地线的闭合引理与均匀分布               /   符号修订                                                              MANUSCRIPT REVIEW
+
+
+
+
+映射方向与测试函数
+第 2 节和第 3.2 节。先辨明空间，再比较测度、切向量和余向量的传递方向。
+
+
+全文约定                                                                                                 第 6 页，定义 2.2 前
+
+原稿在引理 2.1 和图 3 之后直接进入均匀分布的定义。定稿插入以下两段，沿用原有编号。
+定稿    We denote the differential of a smooth map 𝐹 ∶ 𝑀 → 𝑁 and its dual by
+                             d𝐹𝑥 ∶ 𝑇𝑥 𝑀 ⟶ 𝑇𝐹 (𝑥) 𝑁 ,         (d𝐹𝑥 )∗ ∶ 𝑇𝐹∗ (𝑥) 𝑁 ⟶ 𝑇𝑥∗ 𝑀 .
+For flows and return maps we use 𝐷 for the linearization, as in 𝐷𝑧 𝜑𝑔𝑡 . We write 𝐹 ∗ for pullback of forms
+and covariant tensors, so (𝐹 ∗ 𝜔)𝑥 = (d𝐹𝑥 )∗ 𝜔𝐹 (𝑥) for a one-form 𝜔.
+For a Borel map 𝐹 ∶ 𝑀 → 𝑁 between topological spaces and a Borel measure 𝜇 on 𝑀 , the pushforward
+𝐹# 𝜇 is given by
+
+                           (𝐹# 𝜇)(𝐴) = 𝜇(𝐹 −1 (𝐴)),          ∫ 𝑓 d(𝐹# 𝜇) = ∫ (𝑓 ∘ 𝐹 ) d𝜇
+                                                              𝑁                 𝑀
+for Borel sets 𝐴 ⊆ 𝑁 and nonnegative Borel functions 𝑓 on 𝑁 .
+对形式取拉回需要微分。对测度只需 Borel 可测性，这也涵盖第 7 节的商映射。积分式先用非负测试函数，因而无须预设端
+点对空间上的 Radon 测度具有有限总质量。
+
+
+
+
+在固定的单位切丛上比较测度                                                                                图 4 和命题 6.2，见第 8、36 页
+
+原稿    Weak convergence of measures on varying unit tangent bundles is understood after pushforward to
+𝑆 𝑔∗ 𝑀 by the corresponding inverse radial maps (Figure 4). We fix a metric 𝑑𝑤 inducing the weak topology
+on Prob(𝑆 𝑔∗ 𝑀 ).
+定稿   We compare measures on varying bundles by sending a measure 𝜈 on 𝑆 𝑔 𝑀 to (𝜌𝑔−1 )# 𝜈 on 𝑆 𝑔∗ 𝑀
+(Figure 4). We use this identification for weak convergence and fix a metric 𝑑𝑤 inducing the weak topology
+on Prob(𝑆 𝑔∗ 𝑀 ).
+固定参考度量 𝑔∗ 。𝜌𝑔 把参考丛送往变动丛，所以比较测度时使用 𝜌𝑔−1 。同一记号贯穿图 4、弱极限引理和选取命题。
+
+
+
+
+切向量拉回与余向量搬运                                                                                  第 10 至 11 页，引理 3.4 与图 6
+
+原稿    Suppose 𝑀 is oriented. For 𝑧 ∈ 𝑆 𝑔 𝑀 and 𝑡 ∈ ℝ set
+                                             𝑌𝑡 (𝑧) = (𝐷𝑧 𝜑𝑔𝑡 )−1 𝑉 (𝜑𝑔𝑡 𝑧).
+For 𝜉 ∈ 𝑇𝑧∗ (𝑆 𝑔 𝑀 ) set
+                                               ∗
+                             𝜉𝑡 = ((𝐷𝑧 𝜑𝑔𝑡 )−1 ) 𝜉,     𝑤(𝑡) = 𝜉𝑡 (𝑉 (𝜑𝑔𝑡 𝑧)) = 𝜉(𝑌𝑡 (𝑧)).
+Then 𝑤′ (𝑡) = −𝜉𝑡 (𝐻(𝜑𝑔𝑡 𝑧)) and 𝑤 solves the normal Jacobi equation along 𝛾𝑧 . If 𝜉 ≠ 0 and 𝜉(𝑋(𝑧)) = 0,
+then 𝑤 and 𝑤′ never vanish simultaneously.
+
+定稿    Suppose 𝑀 is oriented. For 𝑧 ∈ 𝑆 𝑔 𝑀 , 𝑡 ∈ ℝ and 𝜉 ∈ 𝑇𝑧∗ (𝑆 𝑔 𝑀 ) set
+                                       𝑌𝑡 (𝑧) = (𝐷𝑧 𝜑𝑔𝑡 )−1 𝑉 (𝑧𝑡 ) ∈ 𝑇𝑧 (𝑆 𝑔 𝑀 ),
+                                                              ∗
+                                           𝜉𝑡 = ((𝐷𝑧 𝜑𝑔𝑡 )−1 ) 𝜉 ∈ 𝑇𝑧∗𝑡 (𝑆 𝑔 𝑀 ).
+The function 𝑤(𝑡) = 𝜉𝑡 (𝑉 (𝑧𝑡 )) = 𝜉(𝑌𝑡 (𝑧)) satisfies 𝑤′ (𝑡) = −𝜉𝑡 (𝐻(𝑧𝑡 )) and solves the normal Jacobi equation
+along 𝛾𝑧 . If 𝜉 ≠ 0 and 𝜉(𝑋(𝑧)) = 0, then 𝑤 and 𝑤′ never vanish simultaneously.
+写 𝑧𝑡 = 𝜑𝑔𝑡 𝑧。由 𝜉𝑡 ∘ 𝐷𝑧 𝜑𝑔𝑡 = 𝜉 可见，𝜉𝑡 与 𝑉 (𝑧𝑡 ) 在终点配对，𝜉 与 𝑌𝑡 (𝑧) 在起点配对。负号、法向 Jacobi 方程和消去流向的
+假设均保持。
+
+Overleaf 8296035 ⟶ ff02169                                                                                   02 / 05
+闭测地线的闭合引理与均匀分布               /   符号修订                                                             MANUSCRIPT REVIEW
+
+
+
+
+接触形式与返回映射
+第 4.2.1 节，定稿第 18 页。对照范围从接触形式的引入至乘子的定义。
+
+
+由求值式直接进入面积不变性                                                                                                  原稿
+
+The return preserves area despite the variation in return time. Indeed, 𝑋 is the Reeb vector field of
+the canonical contact form 𝛼𝑧 (𝜁) = 𝑔𝑥 (𝑣, d𝜋𝑧 𝜁), where 𝑧 = (𝑥, 𝑣). Thus 𝛼(𝑋) = 1 and ker(d𝛼) = ℝ𝑋,
+so d𝛼|Σ is an area form. Since the flow preserves 𝛼, the chain rule gives
+                                  Φ∗ (𝛼|Σ ) = 𝛼|Σ + d𝜏 ,        Φ∗ (d𝛼|Σ ) = d𝛼|Σ ,
+where the second identity follows by exterior differentiation (see also [10, pp. 766–767]).
+The multipliers of Γ are the eigenvalues of
+                                             𝐴 = 𝐷𝑝 Φ ∶ 𝑇𝑝 Σ ⟶ 𝑇𝑝 Σ.
+
+
+
+
+从度量对偶到不动点的行列式                                                                                                  定稿
+
+To see why the return preserves area, fix 𝑧 = (𝑥, 𝑣) ∈ 𝑆 𝑔 𝑀 and let 𝑣♭ ∶= 𝑔𝑥 (𝑣, ⋅) ∈ 𝑇𝑥∗ 𝑀 be the metric
+dual of 𝑣. The canonical contact form 𝛼 on 𝑆 𝑔 𝑀 is defined by 𝛼𝑧 = (d𝜋𝑧 )∗ 𝑣♭ .
+                                             ♭𝑔                 (d𝜋𝑧 )∗
+                                 𝑇𝑥 𝑀                𝑇𝑥∗ 𝑀                   𝑇𝑧∗ (𝑆 𝑔 𝑀 )
+                                   𝑣                  𝑣♭                         𝛼𝑧
+In terms of the natural pairing,
+                             𝛼𝑧 (𝜁) = ⟨𝑣♭ , d𝜋𝑧 𝜁⟩ = 𝑔𝑥 (𝑣, d𝜋𝑧 𝜁),       𝜁 ∈ 𝑇𝑧 (𝑆 𝑔 𝑀 ).
+The geodesic vector field 𝑋 is the Reeb field of 𝛼. Thus 𝛼(𝑋) = 1 and ker(d𝛼) = ℝ𝑋. At each 𝑧 ∈ Σ,
+the plane 𝑇𝑧 Σ complements this kernel, so 𝜔Σ ∶= (d𝛼)|Σ is a nondegenerate two-form and hence an
+area form.
+For 𝑧 ∈ 𝑈 and 𝜁 ∈ 𝑇𝑧 Σ, put 𝑡 = 𝜏 (𝑧). The chain rule in 𝑆 𝑔 𝑀 gives
+                                       𝐷𝑧 Φ(𝜁) = 𝐷𝑧 𝜑𝑔𝑡 (𝜁) + d𝜏𝑧 (𝜁) 𝑋(Φ(𝑧)).
+For fixed 𝑡, the Reeb flow satisfies (𝜑𝑔𝑡 )∗ 𝛼 = 𝛼. Applying 𝛼Φ(𝑧) and using 𝛼(𝑋) = 1, we obtain
+             𝛼Φ(𝑧) (𝐷𝑧 Φ(𝜁)) = 𝛼𝑧 (𝜁) + d𝜏𝑧 (𝜁),           or equivalently         Φ∗ (𝛼|Σ ) = 𝛼|𝑈 + d𝜏 .
+Since pullback commutes with exterior differentiation and d2 = 0,
+                                           Φ∗ 𝜔Σ = d(𝛼|𝑈 + d𝜏 ) = 𝜔Σ |𝑈
+(see also [10, pp. 766–767]). At the fixed point 𝑝, the derivative preserves (𝜔Σ )𝑝 . Thus
+                                  𝐴 = 𝐷𝑝 Φ ∶ 𝑇𝑝 Σ ⟶ 𝑇𝑝 Σ,             det 𝐷𝑝 Φ = 1.
+The multipliers of Γ are the eigenvalues of 𝐴.
+
+
+
+
+固定 𝑧 = (𝑥, 𝑣) 后，上排是两个线性映射，下排跟踪给定的 𝑣。链式法则先固定时间求空间导数，再补上沿流向的变时项。只
+有在 Φ(𝑝) = 𝑝 时，这里讨论的微分才是同一切平面上的自同态。
+
+Overleaf 8296035 ⟶ ff02169                                                                                  03 / 05
+闭测地线的闭合引理与均匀分布               /   符号修订                                                                  MANUSCRIPT REVIEW
+
+
+
+
+前推、度量拉回与商映射
+第 5 至 7 节。以下段落保留论文的英文和数学排印，文献编号与定稿一致。
+
+
+对合如何作用于 geodesic currents                                                                                第 30 页，第 5.1 节
+
+原稿    For density on 𝑀 , let 𝑐 ̂ be a closed curve upstairs and 𝑐 its parametrized projection. We claim that
+𝐽 𝑐 = 𝑐 ̂ + 𝜏∗ 𝑐,̂ where 𝜏 is the covering involution.
+
+定稿 Write 𝜏∗ for the action of the covering involution 𝜏 on currents upstairs. On the representing Radon
+                                                                                                      ̃. Deck
+measures this action is 𝐹# , where 𝐹 is the map on unordered endpoint pairs induced by a lift of 𝜏 to 𝑀
+invariance makes the choice of lift immaterial.
+For density on 𝑀 , let 𝑐 ̂ be a closed curve upstairs and 𝑐 its parametrized projection. We claim that 𝐽 𝑐 = 𝑐 ̂+ 𝜏∗ 𝑐.̂
+曲线所定义的 current 沿用 𝜏∗ 。以 Radon 测度表示时，真正前推它的是无序端点对空间的映射 𝐹 。换取同一对合的另一提升
+只相差一个覆盖变换。
+
+
+
+缩放后的弱极限                                                                                           第 34 页，命题 5.4 的证明
+
+原稿    A meeting requires 𝑑𝑔 (𝑥, 𝑦) ≤ 2𝑠. Write 𝑦 = exp𝑥 (𝑠𝜁) and transport the second vector back to 𝑤 ∈ 𝑆𝑥𝑔 𝑀
+along the short radial segment. For almost every 𝑥, the image of 𝑠−2 d𝜈(𝑦, ⋅) over this ball under the map to
+(𝜁, 𝑤) converges weakly on 𝐵2 (0) × 𝑆𝑥𝑔 𝑀 to d𝜁 d𝜇𝑥 (𝑤).
+
+定稿   A meeting requires 𝑑𝑔 (𝑥, 𝑦) ≤ 2𝑠. Write 𝑦 = exp𝑥 (𝑠𝜁) and let 𝑤 ∈ 𝑆𝑥𝑔 𝑀 be the parallel translate of 𝑢 ∈ 𝑆𝑦𝑔 𝑀
+back to 𝑥 along the short radial segment. For almost every 𝑥, as 𝑠 ↓ 0,
+                      ((𝑦, 𝑢) ↦ (𝜁, 𝑤))# (𝑠−2 𝜈|𝜋−1 (𝐵𝑔 (𝑥,2𝑠)) ) ⇀ d𝜁 d𝜇𝑥 (𝑤)   on 𝐵2 (0) × 𝑆𝑥𝑔 𝑀 .
+
+先把测度限制到底面闭球的原像。底点用法坐标缩放，向量沿短径向线平移回 𝑥。𝑠−2 来自底面维数，极限纤维测度仍为概率。
+
+
+
+度量拉回与同一时刻的共轭                                                                              第 38 页，定理 1.2 的证明与图 18
+
+原稿     Set 𝑔𝑗 = 𝐹𝑗∗ ℎ𝑗 . Then 𝑔𝑗 → 𝑔 smoothly and 𝐹𝑗 ∶ (𝑀 , 𝑔𝑗 ) → (𝑀 , ℎ𝑗 ) is an isometry. Thus 𝑧 is a 𝑔𝑗 -unit
+vector and 𝑇 𝐹𝑗 conjugates the flows with the same time parameter (Figure 18(b)). Since 𝑇 𝐹𝑗 (𝑧) = 𝑧𝑗 , we have
+ 𝑔
+𝜑𝑇𝑗𝑗 𝑧 = 𝑧.
+
+定稿     Set 𝑔𝑗 = 𝐹𝑗∗ ℎ𝑗 . Then 𝑔𝑗 → 𝑔 smoothly and 𝐹𝑗 ∶ (𝑀 , 𝑔𝑗 ) → (𝑀 , ℎ𝑗 ) is an isometry, so 𝑧 ∈ 𝑆 𝑔𝑗 𝑀 . The
+tangent map 𝑇 𝐹𝑗 (𝑦, 𝑤) = (𝐹𝑗 (𝑦), (d𝐹𝑗 )𝑦 (𝑤)) conjugates the flows without changing time (Figure 18(b)). Since
+                         𝑔
+𝑇 𝐹𝑗 (𝑧) = 𝑧𝑗 , we have 𝜑𝑇𝑗𝑗 𝑧 = 𝑧.
+图 18 左图以 (d𝐹𝑗 )𝑥 把 𝑣 送至 𝑣𝑗 。右图在两个单位切丛之间画出 𝑇 𝐹𝑗 。度量沿相反方向拉回，周期 𝑇𝑗 保持。
+
+
+
+商概率的流不变性                                                                                         第 39 页，第 7.2 节与图 19
+
+原稿    Assume first that 𝑀 is oriented, so its genus is greater than one. Let 𝜒 ∶ 𝑆 𝑔 𝑀 → 𝑌 be the time-preserving
+quotient of Gelfert and Ruggiero [15, Theorem A and Definition 4.1]. Write 𝜓𝑡 for the flow on the compact metric
+space 𝑌 (Figure 19). We shall show that every periodic orbit of 𝜓𝑡 has a periodic lift and that the probability
+𝜆 = 𝜒∗ 𝜇𝑔̄ has a unique lift.
+
+定稿    Assume first that 𝑀 is oriented, hence of genus at least two. Let 𝜒 ∶ 𝑆 𝑔 𝑀 → 𝑌 be the time-preserving
+quotient of Gelfert and Ruggiero [15, Theorem A and Definition 4.1], with flow 𝜓𝑡 on the compact metric space
+𝑌 . Since 𝜒 ∘ 𝜑𝑔𝑡 = 𝜓𝑡 ∘ 𝜒 (Figure 19), 𝜆 ∶= 𝜒# 𝜇𝑔̄ satisfies (𝜓𝑡 )# 𝜆 = 𝜆. We shall show that every periodic orbit of
+𝜓𝑡 has a periodic lift and that 𝜆 has a unique probability lift.
+周期轨道只需有一个周期提升。给定概率的提升唯一性来自几乎处处的单点纤维。第 41 页使用连续性得到 𝜒# 𝜈 = 𝜆，再用唯
+一性辨认弱极限。
+
+Overleaf 8296035 ⟶ ff02169                                                                                       04 / 05
+闭测地线的闭合引理与均匀分布               /   符号修订                                   MANUSCRIPT REVIEW
+
+
+
+
+逐单元验收
+25 个单元全部核完。16 个修订符号或行文，1 个仅调整标签分页，8 个逐字保留。
+
+
+单元       位置           页码            状态   核对要点
+
+U001     §1           1–3           保留   四个主定理、轨道质量与总长度归一
+U002     §1.1         3–4           保留   相关工作、变分公式与来源说明
+U003     §1.2         4–5           保留   向量场拉回与证明路线
+U004     §2           5–8           修订   测度前推、三个条件、轨道投影和逆径向映射
+U005     §3           8–9           分页   推论 3.2 的首行、页码与人工标记
+U006     §3.1         9–10          保留   Jacobi 解空间的对偶和正线性关系
+U007     §3.2         10–11         修订   余向量与切向量所在的基点
+U008     §3.3         11–14         修订   定向双覆盖、纤维反演和 Fourier 配对
+U009     §3.4         14–16         修订   支撑包含关系与覆盖投影
+U010     §4           16            修订   面积投影、反演与流不变性
+U011     §4.1         16–17         修订   横坐标的微分、频率和相位的符号
+U012     §4.2         17–20         修订   接触形式、变时链式法则、截面面积和乘子
+U013     §4.3         20–22         保留   局部常值、沿流与角向传播
+U014     §4.4         22–25         修订   面积坐标、余项微分与迭代线性化
+U015     §4.5         26–29         修订   覆盖、嵌入的点微分和度量拉回
+U016     §5           29            保留   区分曲线的 current 与轨道测度
+U017     §5.1         29–30         修订   覆盖对合与无序端点对上的诱导作用
+U018     §5.2         31–32         修订   𝜋# (𝜇𝑔 /(2𝜋)) = dA𝑔 ，总质量为 A𝑔
+U019     §5.3         32–34         修订   限制、缩放、平行移动与弱极限
+U020     §6           35            保留   从角刚性转入有限测试的约化
+U021     §6.1         35–36         修订   覆盖变换的微分与未归一的轨道投影
+U022     §6.2         36–38         修订   同一参数、固定参考丛与底面面积极限
+U023     §6.3         38            修订   图 18 的点微分、切丛映射与保时共轭
+U024     §7.1         39            保留   分布、主符号与反演对称
+U025     §7.2         39–41         修订   保时商映射、周期提升与概率提升
+
+
+
+
+编译、编号及发布                                                                Overleaf 项目 ff02169
+
+独立仓库正常推送后重新克隆，58 份 TeX 与交付包一致。定稿、线上源码副本与交付包分别从零编译，42 页渲染、
+212 个命名目标和 349 个链接区域均相同。终稿无缺失引用、重复标签或排版警告。39 项书签、219 处内部引用、
+68 处引文及 40 条书目均可定位。
+26 组编号公式中 24 组逐字保留，式 (4.1) 只改余项微分，式 (6.1) 只改前推下标。保留 19 幅编号图和 3 个原有图
+式，新增 1 个无编号图式。两幅候选图留在工作包中。
+
+
+
+
+请作者优先复读                                                                  第 18、30、34、40 页
+
+建议先读接触形式的推导、对合的两个表示和缩放测度的弱极限。上一轮已记录第 7.2 节引文 [29] 的版本问题。在
+Mamani v2 引理 6.2 中，若不限制返回时间，取周期点及其周期的大倍数就会违反该时间界。这一疑点涉及辅助推
+理。本文并列引用的 [15] 推论 6.4 适用于这里的无焦点情形。保留两处原引文，供作者决定取舍。本轮核对修改的
+数学等价性，未重新证明外部定理。
+
+Overleaf 8296035 ⟶ ff02169                                                          05 / 05
+

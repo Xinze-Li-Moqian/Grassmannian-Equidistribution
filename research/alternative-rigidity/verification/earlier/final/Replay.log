@@ -1,0 +1,15 @@
+Fresh environment. 95473 constants, axioms #[propext, Classical.choice, Quot.sound]
+kernel accepted Grassmannian.theorem13_alternative
+kernel accepted Grassmannian.NoWidth.denseGδ
+kernel accepted Grassmannian.NoWidth.genericLocalIntegralRigidity
+kernel accepted Grassmannian.theorem13_of_liStaffa
+kernel accepted Grassmannian.theorem13_of_projected_sequence
+kernel accepted Grassmannian.theorem13_of_dense_projected
+kernel accepted Grassmannian.theorem13_of_scalar_path
+kernel accepted Grassmannian.theorem13_of_surface_widths
+kernel accepted Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums
+kernel accepted Grassmannian.Surfaces.Alternative.dense_markedApproximation
+kernel accepted Grassmannian.Surfaces.Alternative.isGδ_markedApproximation
+kernel accepted Grassmannian.Surfaces.Alternative.lift_nondegenerate_dense
+kernel accepted Grassmannian.Surfaces.Alternative.nondegenerateReturn_iff_exists_smooth_return
+PASS. No registered input, partial definition or nonstandard axiom in replay.

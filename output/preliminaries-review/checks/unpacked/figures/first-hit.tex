@@ -1,0 +1,39 @@
+\begingroup
+\definecolor{B}{HTML}{265A86}
+\definecolor{R}{HTML}{AA433B}
+\definecolor{G}{HTML}{246B63}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line cap=round,line join=round,
+ axis/.style={-{Latex[length=4bp]},line width=.5bp,black!80},
+ guide/.style={dashed,black!43,line width=.45bp},
+ levelpoint/.style={circle,fill=black,inner sep=1.35bp}]
+\path[use as bounding box] (0,-3) rectangle (445,124);
+\foreach \x in {22,250}{
+\begin{scope}[shift={(\x,21)}]
+\draw[axis] (0,0)--(169,0) node[below] {$t$};
+\draw[axis] (0,0)--(0,94);
+\draw[guide] (0,33) node[left,text=black] {$y$}--(38,33)--(38,0) node[below,text=black] {$t_y$};
+\draw[guide] (0,60) node[left,text=black] {$z$}--(97,60)--(97,0) node[below,text=black] {$t_z$};
+\end{scope}}
+\begin{scope}[shift={(22,21)}]
+\draw[B,line width=1.2bp] (0,12) .. controls (21,5) and (25,19) .. (38,33)
+ .. controls (62,58) and (70,21) .. (97,60)
+ .. controls (117,89) and (126,40) .. (156,83);
+\node[B] at (165,87) {$w$};
+\node[levelpoint] at (38,33) {};
+\node[levelpoint] at (97,60) {};
+\node[below] at (0,0) {$0$};
+\node[below] at (156,0) {$b$};
+\end{scope}
+\begin{scope}[shift={(250,21)}]
+\draw[G,line width=1.15bp] (14,42)--(38,33)--(110,6);
+\draw[R,line width=1.15bp] (14,89)--(38,81)--(97,60)--(141,44);
+\draw[B,line width=1bp,{Latex[length=4bp]}-{Latex[length=4bp]}]
+   (38,36)--node[pos=.32,right,fill=white,inner sep=1bp] {$\ge z-y$} (38,78);
+\node[levelpoint] at (38,33) {};
+\node[levelpoint] at (97,60) {};
+\node[levelpoint,fill=white,draw=R] at (38,81) {};
+\node[G] at (125,18) {$G(t,x_y)$};
+\node[R] at (147,62) {$G(t,x_z)$};
+\end{scope}
+\end{tikzpicture}
+\endgroup

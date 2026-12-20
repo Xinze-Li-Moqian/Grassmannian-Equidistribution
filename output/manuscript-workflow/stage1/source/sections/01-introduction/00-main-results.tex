@@ -1,0 +1,121 @@
+Let $M$ be a closed connected smooth surface, possibly nonorientable.
+It was shown by Li and Staffa \cite{LiStaffa} and Liu and Liu
+\cite{LiuLiu} that for a $C^\infty$-generic Riemannian metric $g$
+on $M$ there exists a sequence of closed geodesics equidistributed
+on $M$. In other words, given a domain $U\subset M$ with smooth
+boundary, the proportion of the total length of the first $N$
+geodesics lying in $U$ converges to the proportion of the area
+of $M$ occupied by $U$ as $N\to\infty$.
+
+This does not tell us in which directions the geodesics cross
+$U$. For instance, on the flat square torus we can take horizontal
+geodesics at equidistributed heights, as in
+Figure~\ref{fig:equidistribution}(a). It is natural to ask whether
+we can choose the sequence so that the tangent lines are also
+equidistributed in every disk, as in Figure~\ref{fig:equidistribution}(b).
+
+
+\begin{figure}[!ht]
+\centering
+\input{figures/01-introduction/00-main-results/10-equidistribution}
+\caption{In both cases the geodesics equidistribute on the flat
+square torus. The arrows indicate directions in $I=[\pi/8,3\pi/8]$.
+Of the total arclength inside $D$, counting both orientations
+equally, the fraction with direction in $I$ tends to zero in (a)
+and to $|I|/(2\pi)=1/8$ in (b).}
+\label{fig:equidistribution}
+\end{figure}
+
+Let $\Met^\infty(M)$ denote the space of smooth Riemannian
+metrics on $M$ endowed with the $C^\infty$ topology. Genericity
+is understood in the Baire sense, relative to the open set of
+metrics under consideration. For $g\in\Met^\infty(M)$, let
+$S^gM$ be the unit tangent bundle and $\geoflow{g}{t}$ the
+geodesic flow. Write $\dd\Ar{g}$ for the area element and
+$\Ar{g}$ for the total area of $(M,g)$. In the angular coordinate
+$\theta\in\R/(2\pi\mathbb Z)$ of a local orthonormal frame,
+the Liouville measure and its normalization are given by
+\begin{equation}\label{eq:liouville}
+ \dd\Liouville{g}=\dd\Ar{g}\,\dd\theta,\qquad
+ \dd\LiouvilleProb{g}=\frac{\dd\Liouville{g}}{2\pi\Ar{g}}
+ =\frac{\dd\Ar{g}}{\Ar{g}}\,\frac{\dd\theta}{2\pi}.
+\end{equation}
+Given a compact metric space $Y$, we denote by $\Prob(Y)$ the set
+of Radon probability measures on $Y$. In particular, $\LiouvilleProb{g}\in\Prob(S^gM)$.
+
+\begin{theorem}[Equidistribution of closed geodesics]\label{thm:main}
+Let $M$ be a closed connected smooth surface. For a Baire-generic
+smooth Riemannian metric $g$ on $M$, there exists a sequence of
+nonconstant closed $g$-geodesics $\gamma_j$ such that
+\begin{equation}\label{eqn:equidistribution}
+ \frac{\sum_{j=1}^N\orbmeas{\gamma_j}}
+      {\sum_{j=1}^N\Len{g}(\gamma_j)}
+ \rightharpoonup\LiouvilleProb{g}\qquad (N\to\infty),
+\end{equation}
+where $\Len{g}(\gamma_j)$ is the length of $\gamma_j$ and
+$\orbmeas{\gamma_j}$ is its symmetrized orbital measure.
+For a closed $g$-geodesic $\gamma$ parametrized by arclength,
+we set
+\begin{equation}\label{eq:orbital}
+ \orbmeas{\gamma}=\frac12\int_0^{\Len{g}(\gamma)}
+ \bigl(\delta_{(\gamma(t),\dot\gamma(t))}
+      +\delta_{(\gamma(t),-\dot\gamma(t))}\bigr)\,\dd t.
+\end{equation}
+Here $\rightharpoonup$ denotes weak convergence of measures on $S^gM$.
+\end{theorem}
+
+As a consequence of Theorem~\ref{thm:main}, we obtain the following $C^\infty$-closing lemma for geodesic flows on surfaces. In 1967, Pugh \cite{Pugh} proved the $C^1$-closing lemma for vector fields. In 2012, Rifford \cite[pp.~363--364]{Rifford} proved the $C^1$ case for metric perturbations and conjectured the $C^2$ case. In 2026, Irie \cite[Section~3.3]{IrieICM} pointed out in his ICM survey that the $C^2$ case was still open. On surfaces, we settle the conjecture with arbitrarily small $C^r$ perturbations for every $r>2$.
+
+\begin{theorem}[$C^\infty$-closing lemma on surfaces]\label{cor:closing-lemma}
+Let $(M,g)$ be a closed connected smooth Riemannian surface.
+For every $(x,v)\in S^gM$ there exist $g_j\in\Met^\infty(M)$ and
+$T_j>0$ such that
+\begin{equation}
+ g_j\xrightarrow{C^\infty}g,\qquad
+ (g_j)_x(v,v)=1,\qquad
+ \geoflow{g_j}{T_j}(x,v)=(x,v).
+\end{equation}
+\end{theorem}
+
+We prove Theorem~\ref{thm:main} separately on two open sets
+of metrics. Let $\mathcal C$ be the set of metrics admitting
+conjugate points and $\mathcal O$ the interior of the set of
+metrics without conjugate points. Their union is dense in
+$\Met^\infty(M)$ (Lemma~\ref{lem:conjugate-open}).
+
+Let $\mathcal P_g$ denote the set of probability measures on
+$S^gM$ invariant under the geodesic flow and velocity reversal
+and projecting to normalized area on $M$ (Definition~\ref{def:admissible}).
+For any sequence equidistributed on $M$, every weak limit of the
+averages in \eqref{eqn:equidistribution} belongs to $\mathcal P_g$.
+For a generic metric in $\mathcal C$, these three conditions
+determine the measure.
+
+\begin{theorem}[Generic measure rigidity]\label{thm:rigidity}
+For a Baire-generic $g\in\mathcal C$,
+\[
+ \mathcal P_g=\{\LiouvilleProb{g}\}.
+\]
+Consequently, for every such metric, if a sequence of closed
+$g$-geodesics is equidistributed on $M$, then its symmetrized
+tangent lifts equidistribute in $S^gM$.
+\end{theorem}
+
+For a generic metric in $\mathcal O$, we can dispense with
+averaging by choosing the closed geodesics appropriately.
+
+\begin{theorem}[Individual equidistribution]\label{thm:individual}
+For a Baire-generic $g\in\mathcal O$, there exists a sequence of
+geometrically distinct closed $g$-geodesics $\gamma_j$ such that
+\begin{equation}\label{eq:individual}
+ \frac{\orbmeas{\gamma_j}}{\Len{g}(\gamma_j)}
+ \rightharpoonup\LiouvilleProb{g}\qquad (j\to\infty).
+\end{equation}
+\end{theorem}
+
+To deduce Theorem~\ref{thm:main} on $\mathcal C$, we apply
+Theorem~\ref{thm:rigidity} to a sequence of closed geodesics
+equidistributed on $M$.
+On $\mathcal O$ it suffices to take length-weighted averages
+in \eqref{eq:individual} (see Section~\ref{sec:reduction-main}).
+

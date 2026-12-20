@@ -1,0 +1,54 @@
+{
+  "figure": 9,
+  "label": "fig:linear-return-models",
+  "unit": "U012",
+  "asset": "A026",
+  "file": "figures/04-rigidity/20-hyperbolic-orbits/30-linear-return-models.tex",
+  "supplied_zip_sha256": "8f73b444ccd2b10388bfaf269d40e4ad171837001b1ad6b2bcd92f059509c601",
+  "tikz_sha256": "3267579cad4691b37ec693ad113ea7c5642fad6d5e337ec3845e6dc45d2e5960",
+  "figure_pdf_sha256": "a45244bb0be2fe1bb7cb7e188174895c12215e87f6e3ca1fefc438649eac11d4",
+  "v": [
+    27.0,
+    10.0
+  ],
+  "start": "open",
+  "finish": "filled",
+  "section_scale": 0.45,
+  "hyperbolic": {
+    "eigenvalues": [
+      0.5,
+      2
+    ],
+    "det": 1,
+    "Av": [
+      13.5,
+      20.0
+    ],
+    "xy": 270
+  },
+  "elliptic": {
+    "beta": "pi/sqrt(2)",
+    "degrees": 127.27922061357856,
+    "tikz_degrees": 127.27922,
+    "Av": [
+      -24.31082842680277,
+      15.42671777153385
+    ],
+    "det": 1,
+    "r_squared": 829,
+    "maximum_coordinate_rounding_bp": {
+      "2d": 1.5961600193177153e-06,
+      "3d": 0.0005620444563932703
+    },
+    "torus_radius": 12.95656,
+    "scope": "Rigid rotation only"
+  },
+  "printed_words_matched": 112,
+  "max_text_origin_drift_bp": [
+    0.017453999999986536,
+    0.00100000000009004
+  ],
+  "embedded_raster_images": 0,
+  "report_pages": 6,
+  "report_bookmarks": 6
+}

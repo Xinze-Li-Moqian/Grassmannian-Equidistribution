@@ -1,0 +1,151 @@
+genericLocalIntegralRigidity : ∀ (B : Type u_1) [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] (M : Type u_2) [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace B M]
+  [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M] [inst_7 : T2Space M]
+  [Fact (Module.finrank ℝ B = 2)] [SecondCountableTopology M] [inst_10 : MeasurableSpace M] [BorelSpace M]
+  [ConnectedSpace M],
+  ∀ᶠ (g : Grassmannian.SmoothMetric B M) in residual (Grassmannian.SmoothMetric B M),
+    ∀ (U : Set g.Sphere),
+      IsOpen U →
+        (∀ z ∈ U, g.conjugateDirection z) →
+          ∀ (f : g.Sphere → ℂ),
+            AmbientSmoothOn g U f →
+              (∀ z ∈ U, ∀ (t : ℝ), g.flow.toFun t z ∈ U → f (g.flow.toFun t z) = f z) →
+                ∀ z ∈ U, ∀ᶠ (y : g.Sphere) in nhds z, f y = f z
+'Grassmannian.NoWidth.AmbientSmoothOn.disks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.constant_if_dense_germs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.dense_germs_of_pair_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.locally_constant_of_pair_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.genericLocalIntegralRigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.NoWidth.constant_on_connected_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+static external modules: #[]
+project declarations 1607, modules 177
+review Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialTransfer
+    Grassmannian.SmoothMetric.radial_forward
+    Grassmannian.SmoothMetric.radial_backward
+    Grassmannian.SmoothMetric.differentiable_normalize
+review Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialFamily
+    Grassmannian.SmoothMetric.ambientMotion
+    Grassmannian.SmoothMetric.ambientMotion_apply
+    Grassmannian.SmoothMetric.ambientMotion._proof_1
+    Grassmannian.SmoothMetric.normalizeVector_smooth
+    Grassmannian.SmoothMetric.smooth_ambientMotion
+review Grassmannian.Dynamics.StableManifold.Diagonalize
+    Grassmannian.EmbeddedFlow.SectionFamily.poincare_eq
+review Grassmannian.Dynamics.StableManifold.Existence
+    Grassmannian.EmbeddedFlow.section_of_disk
+review Grassmannian.Dynamics.StableManifold.SectionFamily
+    Grassmannian.EmbeddedFlow.SectionFamily
+    Grassmannian.EmbeddedFlow.SectionFamily.slice
+    Grassmannian.EmbeddedFlow.SectionFamily.coords
+    Grassmannian.EmbeddedFlow.SectionFamily.returns
+    Grassmannian.EmbeddedFlow.SectionFamily.slice_tendsto
+    Grassmannian.EmbeddedFlow.SectionFamily.mk
+    Grassmannian.EmbeddedFlow.SectionFamily.read
+    Grassmannian.EmbeddedFlow.SectionFamily.regular_near
+    Grassmannian.EmbeddedFlow.SectionFamily.locate
+    Grassmannian.EmbeddedFlow.SectionFamily.coords_center
+    Grassmannian.EmbeddedFlow.SectionFamily.smooth_returns
+    Grassmannian.EmbeddedFlow.SectionFamily.smooth_slice
+    Grassmannian.EmbeddedFlow.SectionFamily.smooth_read
+    Grassmannian.EmbeddedFlow.SectionFamily.decode
+    Grassmannian.EmbeddedFlow.SectionFamily.encode
+review Grassmannian.Dynamics.StableManifold.LocalInverse
+    Grassmannian.local_homeomorph_of_germs
+review Grassmannian.Dynamics.StableManifold.Periodic
+    Grassmannian.EmbeddedFlow.SectionFamily.Periodic
+    Grassmannian.EmbeddedFlow.SectionFamily.Periodic.smooth
+    Grassmannian.EmbeddedFlow.SectionFamily.Periodic.eventually_pos
+    Grassmannian.EmbeddedFlow.SectionFamily.Periodic.closes
+    Grassmannian.EmbeddedFlow.SectionFamily.Periodic.mk
+    Grassmannian.EmbeddedFlow.SectionFamily.Periodic.positive
+    Grassmannian.EmbeddedFlow.SectionFamily.Periodic.differentiable
+review Grassmannian.Dynamics.StableManifold.RegularSection
+    Grassmannian.EmbeddedFlow.SectionFamily.fiber
+    Grassmannian.EmbeddedFlow.SectionFamily.fiber_laws
+    Grassmannian.EmbeddedFlow.SectionFamily.locate_zero
+review Grassmannian.Dynamics.StableManifold.Change
+    Grassmannian.EmbeddedFlow.SectionFamily.change
+    Grassmannian.EmbeddedFlow.SectionFamily.change_center
+    Grassmannian.EmbeddedFlow.SectionFamily.change._proof_1
+    Grassmannian.EmbeddedFlow.SectionFamily.change._proof_2
+    Grassmannian.EmbeddedFlow.SectionFamily.change._proof_3
+    Grassmannian.EmbeddedFlow.SectionFamily.change._proof_4
+    Grassmannian.EmbeddedFlow.SectionFamily.change.eq_1
+    Grassmannian.EmbeddedFlow.SectionFamily.mk.congr_simp
+review Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.chartC2FirstCountable
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.interpolateMetrics
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.tendsto_difference_zero
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.interpolateSections
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.interpolateMetrics.match_1_1
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.sum_scaled_difference
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_1
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_2
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_3
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_4
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_5
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_7
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_8
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_9
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_10
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_11
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_12
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_13
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_18
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_19
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_22
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_23
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_24
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_25
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_26
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_27
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.sum_scaled_difference._abel_1_1
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_6
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_14
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_15
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_16
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_17
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_20
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1RadialEmbedding._proof_21
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1MetricFlow
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1Normalization
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c1Spray
+    _private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.c2ChartMetric
+review Grassmannian.Dynamics.StableManifold.EmbeddedFlow
+    Grassmannian.EmbeddedFlow
+    Grassmannian.EmbeddedFlow.mk
+    Grassmannian.EmbeddedFlow.smooth_comp
+    Grassmannian.EmbeddedFlow.embedding
+    Grassmannian.EmbeddedFlow.continuous_comp
+    Grassmannian.EmbeddedFlow.act
+    Grassmannian.EmbeddedFlow.smooth
+    Grassmannian.EmbeddedFlow.eq
+    Grassmannian.EmbeddedFlow.tendsto_comp
+review Grassmannian.Dynamics.StableManifold.Variation
+    Grassmannian.EmbeddedFlow.SectionFamily.Periodic.derivative
+    Grassmannian.EmbeddedFlow.SectionFamily.Periodic.tendsto_derivative
+review Grassmannian.Analysis.Fourier.OrientedFrameBrackets
+    Grassmannian.Surfaces.orientedFrameBrackets
+    Grassmannian.Surface.AngularFrame.X.congr_simp
+    _private.Grassmannian.Analysis.Fourier.OrientedFrameBrackets.0.Grassmannian.Surfaces.changeGeodesic
+    _private.Grassmannian.Analysis.Fourier.OrientedFrameBrackets.0.Grassmannian.Surfaces.changeNormal
+    _private.Grassmannian.Analysis.Fourier.OrientedFrameBrackets.0.Grassmannian.Surfaces.changeVertical
+    _private.Grassmannian.Analysis.Fourier.OrientedFrameBrackets.0.Grassmannian.Surfaces.changeVelocity
+    _private.Grassmannian.Analysis.Fourier.OrientedFrameBrackets.0.Grassmannian.Surfaces.chartGeodesicDifferentiable
+review Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.TransverseDisk
+    Grassmannian.SmoothMetric.radialFlow_self
+review Grassmannian.Analysis.Fourier.Angles.CircleMeasure
+    Grassmannian.angularPeriodPositive
+    Grassmannian.angularVector
+    Grassmannian.angularVector_surjective
+    Grassmannian.angularVector._proof_1
+    Grassmannian.angularVector._proof_2
+    Grassmannian.circleAngle_surjective
+    Grassmannian.angularVector_norm
+    Grassmannian.exists_angular_reparametrization
+    Grassmannian.angularVector_coe
+review Grassmannian.Dynamics.StableManifold.ParameterInverse
+    Grassmannian.parameter_inverse
+    _private.Grassmannian.Dynamics.StableManifold.ParameterInverse.0.Grassmannian.parameter_inverse._simp_1_1
+in closure theorem13 false, theorem13_alternative false

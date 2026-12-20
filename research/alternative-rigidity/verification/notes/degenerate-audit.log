@@ -1,0 +1,21 @@
+'Grassmannian.FlowCoordinates.invariant_covector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.degenerateReturn_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.degenerateReturn_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.jacobi_of_degenerate_oriented' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.jacobi_of_degenerate_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Grassmannian.Surfaces.Alternative.jacobi_of_degenerate_return.{u_1, u_2} {B : Type u_1} [NormedAddCommGroup B]
+  [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] {M : Type u_2} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] (g : Grassmannian.SmoothMetric B M)
+  [Fact (Module.finrank ℝ B = 2)] (z : g.Sphere) {T : ℝ} (hfix : g.flow.toFun T z = z)
+  (hdeg : ¬g.NondegenerateReturn z T) :
+  ∃ j,
+    ContDiff ℝ 2 j ∧
+      (∀ (t : ℝ),
+          deriv (deriv j) t =
+            -(Bundle.ContMDiffRiemannianMetric.scalarCurvature g (g.base (g.flow.toFun t z)) / 2) * j t) ∧
+        (j 0 ≠ 0 ∨ deriv j 0 ≠ 0) ∧ j (2 * T) = j 0 ∧ deriv j (2 * T) = deriv j 0
+'Grassmannian.countable_periodic_jacobi' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,278 @@
+\section{Selection of closed geodesics}\label{sec:selection}
+
+For $\chi(M)<0$, once the weighted classes approximate $C_g$,
+Proposition~\ref{prop:angular} reduces our task to making the
+projected measures converge to area. To test against $f$ we
+differentiate marked lengths for $e^{2sf}g$. We shall vary the
+metric to match finitely many integrals at once.
+
+\subsection{Minimizers in a fixed class}
+We begin on an arbitrary closed surface. As in
+Section~\ref{sec:currents}, we take classes up to inversion
+and allow powers.
+
+\begin{lemma}\label{lem:unique-minimizer}
+For $h\in\mathcal O$ each nontrivial free homotopy class $c$ has a
+unique closed geodesic $\gamma_c(h)$ up to translation and reversal
+of the parameter. Its symmetrized orbital measure depends weakly
+continuously on $h$.
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{lem:minimizing} a representative exists and all
+geodesic representatives minimize length. Suppose two such
+representatives $\gamma_1,\gamma_2$ have different images. After
+relabelling, choose a smooth function $f\ge0$ supported away from
+$\gamma_1$ and positive somewhere on $\gamma_2$
+(Figure~\ref{fig:perturbation}). For small $\varepsilon>0$ the metric
+$h_\varepsilon=e^{-2\varepsilon f}h$ still belongs to $\mathcal O$.
+Since $h_\varepsilon=h$ near $\gamma_1$, this curve remains a geodesic
+of the same length. But $\gamma_2$ is now a shorter competitor,
+contradicting minimality of $\gamma_1$ in the new metric.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/perturbation}
+\caption{Local conformal perturbation (schematic).
+(a) Two hypothetical minimizers in the same free homotopy class.
+(b) Shrinking the metric on the shaded patch shortens $\gamma_2$
+while leaving a neighborhood of $\gamma_1$ unchanged.}
+\label{fig:perturbation}
+\end{figure}
+
+If the images agree, cover the first curve by finitely many
+compact embedded subarcs. Their preimages on the parameter circle
+of the second curve form a finite closed cover, so one contains
+an interval. The unit tangents therefore agree somewhere up to
+sign. Uniqueness for the geodesic equation identifies the orbits,
+and equality of lengths fixes the multiplicity.
+
+If $h_n\to h$ in $\mathcal O$, uniform comparison of norms and
+minimality imply $\Len{h_n}(c)\to\Len{h}(c)>0$. Parametrize the
+representatives at constant speed on $[0,1]$. By compactness of
+the initial data and continuous dependence for the geodesic equation,
+every subsequence has a further subsequence converging in $C^1$.
+The limit is a closed $h$-geodesic in $c$, since short joining
+segments give a homotopy between uniformly close loops. By uniqueness
+and \eqref{eq:orbital}, all these limits have the same symmetrized
+orbital measure. This proves weak continuity under radial identification.
+\end{proof}
+
+In particular, $\mathcal O$ is empty when $\chi(M)\ge0$
+(cf.\ Hopf \cite{Hopf}). If $h\in\mathcal O$, the universal cover
+is a plane by the proof of Lemma~\ref{lem:minimizing}, excluding
+$\chi(M)>0$. On the torus or Klein bottle take a nonidentity
+central deck transformation $\delta$ (on the Klein bottle take
+$a^2$ in the presentation $aba^{-1}=b^{-1}$). By centrality the
+smooth function $x\mapsto d_h(x,\delta x)$ descends to $M$.
+At a maximum, the first variation of distance shows that the
+terminal velocity of the unique joining segment is the image of
+its initial velocity under $\dd\delta$. The segment thus projects
+to a closed geodesic. Its length is minimal in the class of
+$\delta$, so the maximum displacement equals the minimum.
+Every point would then lie on a closed geodesic in this class,
+contrary to Lemma~\ref{lem:unique-minimizer}.
+
+For $h\in\mathcal O$, a nontrivial class $c$ and smooth $f$,
+let $h_s=e^{2sf}h$ for small $s$. We can differentiate
+$\Len{h_s}(c)$ without differentiating $\gamma_c(h_s)$.
+Using $\gamma_c(h)$ as a competitor in $h_s$ and $\gamma_c(h_s)$
+as a competitor in $h$ gives
+\[
+ \int_{\gamma_c(h_s)}(1-e^{-sf})\,\dd s_{h_s}
+ \le \Len{h_s}(c)-\Len{h}(c)\le
+ \int_{\gamma_c(h)}(e^{sf}-1)\,\dd s_h .
+\]
+Divide by $s$, reversing the inequalities for $s<0$. Both outer
+terms tend to $\int_{\gamma_c(h)} f\,\dd s_h$ by uniform Taylor
+expansion and Lemma~\ref{lem:unique-minimizer}. For the family
+$g_t=e^{2t\cdot f}g$, where $f=(f_1,\ldots,f_m)$ and
+$t\cdot f=\sum_i t_i f_i$, we apply this argument in each
+coordinate direction at $t$ to obtain
+\begin{equation}\label{eq:length-variation}
+ \partial_{t_i}\Len{g_t}(c)
+ =\int_{\gamma_c(g_t)}f_i\,\dd s_{g_t}
+ =\int_M f_i\,\dd(\pi_*\orbmeas{\gamma_c(g_t)})
+ \qquad(g_t\in\mathcal O).
+\end{equation}
+
+\subsection{Selection by conformal variation}
+We may now assume $\chi(M)<0$. We choose the classes using the
+current $C_g$ of the original metric and keep them fixed as the
+metric varies.
+
+\begin{proposition}\label{prop:selection}
+Each $g\in\mathcal O$ admits metrics $h_j\in\mathcal O$ and
+closed $h_j$-geodesics $\gamma_j$ with
+\[
+ h_j\longrightarrow g\ \text{smoothly},\qquad
+ (\rho_{h_j}^{-1})_*
+ \left(\frac{\orbmeas{\gamma_j}}{\Len{h_j}(\gamma_j)}\right)
+ \rightharpoonup(\rho_g^{-1})_*\LiouvilleProb{g}.
+\]
+\end{proposition}
+\begin{proof}
+By Section~\ref{sec:current}, choose classes $c_n$ and weights
+$w_n>0$ with $w_nc_n\rightharpoonup C_g$. Fix smooth real test
+functions $f_1,\ldots,f_m$ with $f_1=1$. Take a closed ball $B$
+of positive radius centered at zero in $\R^m$ so small that
+$g_t\in\mathcal O$ on a neighborhood of $B$. For each fixed
+$t\in B$, by \eqref{eq:length-current}, continuity of intersection
+and \eqref{eq:conformal-bound},
+\[
+ w_n\Len{g_t}(c_n)\longrightarrow
+ \Len{g_t}(C_g)\le\int_M e^{t\cdot f}\,\dd\Ar{g},
+\]
+with equality in the bound at zero.
+
+Let us first see what we would gain by differentiating at zero.
+By \eqref{eq:length-variation}, the $t_i$-derivatives of the first
+and last terms are precisely the quantities we want to compare,
+$w_n\int_{\gamma_{c_n}(g)} f_i\,\dd s_g$ and
+$\int_M f_i\,\dd\Ar{g}$. Even uniform convergence would give no
+control of the derivatives at zero. Here, however, we are free to
+perturb $g$. We can therefore make the comparison at points
+$t_n\to0$, provided we use the same $t_n$ for all $m$ functions.
+Let $t_n$ maximize
+\[
+ Q_n(t)=w_n\Len{g_t}(c_n)-\int_M e^{t\cdot f}\,\dd\Ar{g}-|t|^2
+\]
+on $B$. The quadratic term makes zero the unique maximizer of
+the limiting function.
+
+To see that $t_n\to0$, pass to any subsequence along which
+$t_n\to a$. Comparing lengths in $g_{t_n}$ and $g_a$ and taking
+infima over $c_n$, we obtain
+\[
+ \left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|\le\|(t_n-a)\cdot f\|_\infty .
+\]
+Hence $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(C_g)$ along this subsequence.
+Since $Q_n(t_n)\ge Q_n(0)\to0$, we have $0\le-|a|^2$.
+Thus $t_n\to0$, and for large $n$ the maximum lies in the
+interior of $B$. All $m$ derivatives then vanish at the same point
+(Figure~\ref{fig:selection}). Setting $\partial_{t_i}Q_n(t_n)=0$ and using
+\eqref{eq:length-variation}, we find for $1\le i\le m$ that
+\begin{equation}\label{eq:moments}
+ w_n\int_{\gamma_{c_n}(g_{t_n})} f_i\,\dd s_{g_{t_n}}
+ =\int_M f_i e^{t_n\cdot f}\,\dd\Ar{g}+2(t_n)_i
+ \longrightarrow\int_M f_i\,\dd\Ar{g}.
+\end{equation}
+
+\begin{figure}[!htb]
+\centering
+\input{figures/selection}
+\caption{Selection by conformal variation.
+(a) An interior maximum for two parameters (schematic).
+No concavity is needed. (b) In~\eqref{eq:moments} the same metric
+$g_{t_n}$ works for all $m$ tests.}
+\label{fig:selection}
+\end{figure}
+
+Now choose a sequence of smooth real functions dense in $C(M)$
+for the uniform norm, starting with $1$. For the first $m$ tests
+take $B$ small enough that every $g_t$ with $t\in B$ differs from
+$g$ by less than $1/m$ in the first $m$ seminorms defining the
+smooth topology. Choose $n(m)$ strictly increasing so that the
+errors in \eqref{eq:moments} are below $1/m$ for all these tests.
+Set $h_m=g_{t_{n(m)}}$ for this choice of $B$ and tests, and write
+$\gamma_m=\gamma_{c_{n(m)}}(h_m)$ and
+$\nu_m=w_{n(m)}\orbmeas{\gamma_m}$. Then $h_m\to g$ smoothly.
+The test $f_1=1$ shows that the masses converge to $\Ar{g}$.
+By uniform approximation and the choice of classes,
+\[
+ \pi_*\nu_m\rightharpoonup\dd\Ar{g},\qquad
+ w_{n(m)}c_{n(m)}\rightharpoonup C_g .
+\]
+Since the masses are bounded, the measures $\nu_m$ are weakly
+relatively compact on $S^{g_*}M$. Every limit is invariant under
+the flow and reversal by Lemma~\ref{lem:closed-graph}, and
+Proposition~\ref{prop:angular} identifies it with
+$\Liouville{g}/(2\pi)$. The whole sequence therefore converges
+to this measure. Dividing by the total mass cancels the weights
+and proves the assertion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:individual}]
+We now fix the metric by a Baire category argument. Using radial
+identification, for $k\ge1$ set
+\[
+ E_k=\bigcup_c\left\{h\in\mathcal O:
+ d_w\left(\frac{\orbmeas{\gamma_c(h)}}{\Len{h}(c)},
+              \LiouvilleProb{h}\right)<1/k\right\},
+\]
+where $c$ ranges over nontrivial classes. For fixed $c$ the
+inequality persists by Lemmas~\ref{lem:closed-graph}
+and~\ref{lem:unique-minimizer}, so $E_k$ is open.
+Proposition~\ref{prop:selection} and continuity of
+$\LiouvilleProb{h}$ imply density in $\mathcal O$.
+
+Fix $g$ in the residual set $\bigcap_k E_k$ and choose one
+geodesic for each $k$ satisfying the inequality. Their symmetrized
+probabilities converge to $\LiouvilleProb{g}$. As in the proof of
+Lemma~\ref{lem:unique-minimizer}, a geometric image determines
+the orbit up to reversal and iteration, hence determines its
+symmetrized probability. This probability is singular with respect
+to $\LiouvilleProb{g}$, so no image can recur infinitely often.
+Pass to a subsequence with pairwise distinct images and take
+primitive representatives. This preserves \eqref{eq:individual}.
+\end{proof}
+
+\subsection{Proofs of Theorems~\ref{thm:main} and~\ref{cor:closing-lemma}}
+\label{sec:reduction-main}\label{sec:reduction-closing}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+On $\mathcal C$ intersect the residual set of Theorem~\ref{thm:rigidity}
+with the one given by the equidistribution result recalled in
+Remark~\ref{rem:equidistribution}. For each such metric, choose a
+sequence of closed geodesics equidistributed on $M$.
+Theorem~\ref{thm:rigidity} gives $\mu_N\rightharpoonup\LiouvilleProb{g}$.
+
+On the residual subset of $\mathcal O$ in
+Theorem~\ref{thm:individual} the individual orbital probabilities
+already converge to $\LiouvilleProb{g}$. The lengths are bounded
+below by the injectivity radius of the fixed metric. Hence their
+sum diverges and every fixed initial segment has vanishing weight
+in \eqref{eq:averages}. For any continuous test the remaining
+integrals are uniformly close to the Liouville integral once the
+initial segment is sufficiently long.
+
+By Lemma~\ref{lem:conjugate-open}, $\mathcal C\cup\mathcal O$
+is open and dense. A relatively
+meagre subset of either open set is meagre in $\Met^\infty(M)$.
+Thus the two residual sets together form a residual subset of
+$\Met^\infty(M)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{cor:closing-lemma}]
+Given $g$ and $z=(x,v)\in S^gM$, take $h_j\to g$ smoothly from
+the residual set in Theorem~\ref{thm:main}. Full support of
+$\LiouvilleProb{h_j}$ and \eqref{eqn:equidistribution} give density
+of periodic vectors for $h_j$. By radial identification choose
+periodic $z_j=(x_j,v_j)\in S^{h_j}M$ of period $T_j>0$ with $z_j\to z$.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/closing}
+\caption{Closing a prescribed tangent vector.
+(a) $F_j$ sends $x$ to $x_j$ and $D_xF_j$ sends $v$ to $v_j$.
+(b) The isometry $F_j$ transfers the period $T_j$ of $z_j$
+to $z$ for the pullback metric.}
+\label{fig:closing}
+\end{figure}
+
+We now move $x$ to $x_j$ and prescribe the derivative at $x$ to
+send $v$ to $v_j$. Compare the observation preceding Corollary~4
+in \cite[p.~363]{Rifford}.
+In coordinates about $x$ choose a compactly supported cutoff $\chi$
+equal to one near $x$ and a linear functional $\beta$ with $\beta(v)=1$.
+Set
+\[
+ F_j(y)=y+\chi(y)\bigl(x_j-x+\beta(y-x)(v_j-v)\bigr)
+\]
+in the chart, extending by the identity. These maps tend smoothly
+to the identity and hence are diffeomorphisms for large $j$, with
+$TF_j(z)=z_j$ (Figure~\ref{fig:closing}(a)).
+Thus $g_j=F_j^*h_j\to g$ smoothly. The isometry
+$F_j$ makes $z$ a $g_j$-unit vector and conjugates the flows with
+the same time parameter (Figure~\ref{fig:closing}(b)), so
+$\geoflow{g_j}{T_j}z=z$.
+\end{proof}

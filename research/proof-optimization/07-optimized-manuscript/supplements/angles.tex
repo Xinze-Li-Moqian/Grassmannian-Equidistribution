@@ -1,0 +1,212 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage{proofnote}
+\title[Crossing angles and invariant measures]{A quantitative converse to the sine law for crossing angles}
+\begin{document}
+\begin{abstract}
+Among invariant probabilities projecting to area, the law of the
+angles at transverse crossings controls the distance of the
+oriented probability to Liouville probability.
+For the squared quadratic Wasserstein distance the optimal exponents
+are $1/3$ in bounded Lipschitz distance and $1/2$ in total variation.
+On a flat torus the exponents are already sharp for smooth positive
+densities with uniform symmetrization. No finite list of continuous
+angular tests suffices in this class.
+\end{abstract}
+\maketitle
+\notecredit
+
+\section{A stability estimate}
+Let $(M,g)$ be a closed connected Riemannian surface of area $A$,
+$\alpha$ its area probability and $\lambda$ the Liouville probability
+on the unit tangent bundle. Let $\rho$ be any invariant probability
+with $\pi_\#\rho=\alpha$. Choose two independent initial vectors
+with law $\rho$. Record a transverse crossing of their forward
+arcs of length $s$, where $10s$ is less than the injectivity
+radius. Its angle $\theta\in(0,\pi)$ is the angle between the
+velocities, with neither velocity reversed. Write $\Xi$ for the
+resulting measure of angles, divided by $s^2$, giving no mass to
+pairs with no crossing. We may take $s$ arbitrarily small by
+invariance. In the case of a single closed orbit the convention
+counts \emph{ordered} parameter pairs.
+
+Put $\nu=\sin\theta\,\dd\theta/\pi$. For a finite signed measure
+$\omega$ on $[0,\pi]$, use the dual norm $\|\omega\|_{\BL}$ defined
+by $\|b\|_\infty+\operatorname{Lip} b\le1$ and the total variation
+norm $\|\omega\|_{\TV}$ defined by $\|b\|_\infty\le1$.
+
+\begin{theorem}\label{t:stability}
+With respect to the Sasaki metric, for a universal $C$,
+\[
+ W_2(\rho,\lambda)^2\le C\min\big\{
+   \|A\Xi-\nu\|_{\BL}^{1/3},\
+   \|A\Xi-\nu\|_{\TV}^{1/2}\big\}.
+\]
+Neither power can be increased.
+\end{theorem}
+
+The normalization is natural for a pair of independent arcs.
+For self-intersections counted without ordering there is an
+additional factor of $1/2$, as in \cite{PS}. For a sequence of
+closed orbits with asymptotically correct base projection, the
+estimate applies to every weak limit. It makes no assertion
+that a finite closed orbit projects to area.
+
+\begin{proof}[Proof of the bounds]
+Disintegrate $\rho$ over $\alpha$, writing $p_x$ for the fiber
+probabilities. Let $W$ be the distribution of the angle between
+two independent directions with law $p_x$, averaged in $x$.
+The short-arc kernel formula of Section~4 of the companion paper
+gives
+\begin{equation}\label{a:law}
+                  A\,\dd\Xi=\sin\theta\,\dd W .
+\end{equation}
+This step uses invariance. In brief, smooth the base diagonal at
+scale $\eps$ and insert $b(\theta)\sin\theta$ for a continuous
+test $b$ supported away from the ends. Conditioning on the base
+and using cosine polynomials gives $A^{-1}\int b\sin\theta\,\dd W$.
+Averaging along the two arcs gives $\Xi(b)$ by the transverse
+Jacobian. The uniform bound near tangencies follows from the
+vanishing of the weight to second order there, as proved in
+that section. The endpoints have zero mass on both sides of
+\eqref{a:law}, although $W$ itself can have atoms there.
+
+For a positive smooth angular density $p$ relative to
+$\dd\phi/(2\pi)$, write $H$ for the mean-zero periodic primitive
+of $p-1$. The map $\phi\mapsto\phi+H(\phi)$ pushes the probability
+to uniform measure, with squared cost at most
+\[
+ \int H^2 p\,\frac{\dd\phi}{2\pi}
+   =\int H^2\,\frac{\dd\phi}{2\pi}
+   =\sum_{n\ne0}\frac{|\widehat p(n)|^2}{n^2}.
+\]
+The first equality follows by integrating $H^2 H'$. Compare
+\cite[Proposition~2]{Graham}. Apply this construction to Poisson
+regularizations of $p_x$. The couplings are measurable and
+independent of the frame. Vertical arc length bounds Sasaki
+distance, and compactness of couplings and dominated convergence
+permit removal of the regularization. Since the cosine moments of
+$W$ are the means of $|\widehat p_x(n)|^2$, the circle Fourier
+series gives
+\begin{equation}\label{a:cost}
+ W_2^2\le\int\big(\pi^2/3-K(\theta)\big)\,\dd W,\qquad
+                 K(\theta)=\pi\theta-\theta^2/2 .
+\end{equation}
+For uniform directions $W_0=\dd\theta/\pi$ and the integral is
+zero. For $0<r<1/4$ take $b_r$ equal to $K/\sin\theta$ up to
+$\pi-2r$, multiplied thereafter by a linear cutoff reaching zero
+at $\pi-r$, then zero. The quotient extends smoothly at zero,
+$\|b_r\|_\infty\le C/r$ and $\operatorname{Lip} b_r\le C/r^2$.
+By positivity and \eqref{a:law},
+\[
+       \int K\,\dd W\ \ge\ A\Xi(b_r),\qquad
+       \int K\,\dd W_0\ \le\ \nu(b_r)+Cr .
+\]
+Thus the cost is bounded by $Cr$ plus the smaller of
+$C\|A\Xi-\nu\|_{\BL}/r^2$ and $C\|A\Xi-\nu\|_{\TV}/r$.
+Optimizing each bound proves the assertion, using the trivial
+cost bound $\pi^2$ for large errors.
+\end{proof}
+
+\section{Sharpness on a flat torus}
+We use smooth invariant densities whose angular correlations
+are concentrated near zero and $\pi$. Cancellation of one
+moment will give the extra power for Lipschitz tests.
+
+Use the unit square flat torus and let $\rho_N$ be area times
+$p_N(\phi)\,\dd\phi/(2\pi)$. For $F(s)=(1+2s^2)e^{-s^2}$ and
+$q(s)=\sqrt{F(s)}$, put
+\[
+ p_N(\phi)=1+\frac{2c}{\sqrt N}\sum_{m\ge0}\eps_m
+       q\big((2m+1)/N\big)\cos((2m+1)\phi).
+\]
+We choose signs so that every prefix of the polynomial with
+coefficients $\eps_m$ has supremum on the unit circle bounded by
+a constant times the square root of the prefix length. For
+completeness, take the Rudin--Shapiro recursion
+\[
+    P_0=Q_0=1,\qquad
+    P_{l+1}=P_l+z^{2^l}Q_l,\qquad
+    Q_{l+1}=P_l-z^{2^l}Q_l .
+\]
+The coefficients of $P_l$ are nested and
+$|P_l|^2+|Q_l|^2=2^{l+1}$ on the circle. Decomposing a prefix
+by its binary length gives at most one shifted signed $P_l$ or
+$Q_l$ at each scale. Summing the geometric series proves the
+bound. Summation by parts at $z=e^{2i\phi}$ now bounds the
+series defining $p_N-1$ before its prefactor by
+\[
+ C\left(1+\int_0^\infty\sqrt{1+Ns}\,|q'(s)|\,\dd s\right)
+              \le C'\sqrt N .
+\]
+Thus for a fixed sufficiently small $c>0$ the smooth densities
+take values in $[1/2,3/2]$. Their symmetrizations are uniform.
+The Sasaki metric is a product, so $\cos\phi$ is $1$-Lipschitz.
+Testing any coupling against it gives
+\begin{equation}\label{a:lower}
+                   W_2(\rho_N,\lambda)^2
+             \ge c^2q(1/N)^2/N \ge c_1/N .
+\end{equation}
+
+In the convention $\widehat F(u)=\int F(s)e^{-ius}\,\dd s$,
+\[
+ \widehat F(u)=\sqrt\pi(2-u^2/2)e^{-u^2/4},\qquad
+                         \int_0^\infty u\widehat F(u)\,\dd u=0 .
+\]
+The angle law uses squared Fourier coefficients. Thus by
+\eqref{a:law} and Poisson summation the density of $\Xi_N-\nu$ is
+\[
+ \frac{c^2\sin\theta}{\pi N}
+       \sum_{n\in\Z,\ n\ {\rm odd}} F(n/N)e^{in\theta}
+  =\frac{c^2\sin\theta}{2\pi}
+       \sum_{k\in\Z}(-1)^k\widehat F(N(\theta-k\pi)).
+\]
+Only $k=0,1$ matter up to a uniform exponentially small error.
+At zero, $b(\theta)\sin\theta=b(0)\theta+O(\theta^2)$ uniformly
+on the bounded Lipschitz unit ball. The first moment vanishes,
+up to the exponentially small tail after truncation. The
+remainder contributes $O(N^{-3})$. At $\pi$ use $\pi-\theta$.
+Hence $\|\Xi_N-\nu\|_{\BL}=O(N^{-3})$. Integrating absolute
+values gives $\|\Xi_N-\nu\|_{\TV}=O(N^{-2})$. Together with
+\eqref{a:lower} these estimates prove sharpness.
+
+\section{The obstruction to finite tests}
+\begin{proposition}
+For any finite list of continuous angular weights there is a
+smooth positive invariant probability on the unit square flat
+torus with uniform symmetrization which passes all the weighted
+crossing tests for $\lambda$ and differs from $\lambda$.
+\end{proposition}
+\begin{proof}
+For test weights $b_l$ and positive odd integers $n$ put
+\[
+        v_n=\left(\int_0^\pi b_l(\theta)\sin\theta\cos(n\theta)
+                    \,\frac{\dd\theta}{\pi}\right)_l .
+\]
+Their convex hull contains zero. Indeed $v_n\to0$, so otherwise
+a supporting functional in their span would be nonnegative
+on all of them and strictly positive on at least one. Here we
+use that a convex set and its closure have the same relative
+interior. But $\sum_{n>0,\ n\ {\rm odd}} v_n r^n\to0$ as $r\uparrow1$.
+In each component this sum is one quarter of the difference
+between the Poisson means at $0$ and $\pi$ of the even extension
+of $b_l(\theta)\sin\theta$, which vanishes at both ends.
+
+Take a finite convex combination $\sum a_n v_n=0$. The angular
+density $1+\eps\sum\sqrt{a_n}\cos(n\phi)$ is strictly positive
+for sufficiently small $\eps>0$. Multiply by uniform area and
+use \eqref{a:law}. The squared angular coefficients give the
+prescribed identities.
+\end{proof}
+
+\begin{thebibliography}{9}
+\bibitem{Graham}
+C.~Graham, \emph{Irregularity of distribution in Wasserstein distance},
+J. Fourier Anal. Appl. \textbf{26} (2020), art.~75.
+\doi{10.1007/s00041-020-09786-y}. Numbering as in
+\href{https://arxiv.org/abs/1910.14181v1}{arXiv:1910.14181v1}.
+\bibitem{PS}
+M.~Pollicott and R.~Sharp, \emph{Angular self-intersections for
+closed geodesics on surfaces}, Proc. Amer. Math. Soc. \textbf{134}
+(2006), no.~2, 419--426. \doi{10.1090/S0002-9939-05-08382-6}.
+\end{thebibliography}
+\end{document}

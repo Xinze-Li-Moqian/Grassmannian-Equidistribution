@@ -1,0 +1,43 @@
+--- 原稿/sections/05-currents/30-angular-rigidity.tex
++++ 小样/sections/05-currents/30-angular-rigidity.tex
+@@ -101,21 +101,27 @@
+ masses are uniformly bounded, we can pass from finite sums of
+ product tests to arbitrary continuous tests by uniform approximation.
+ 
+-A meeting at times $sp,sq$ with $0\leq p,q\leq1$ implies
+-$\zeta=pv-qw+O(s)$ uniformly by Taylor expansion in normal
+-coordinates at $x$. Thus the possible starting positions in the
+-limit lie in the parallelogram spanned by $v$ and $-w$
+-(Figure~\ref{fig:crossings}(c)). Tensor
+-the preceding weak limit with $\mu_x$ in $v$. For fixed
+-$\varepsilon>0$, take the upper limit as $s\downarrow0$ using
+-the closed-set bound for
++In normal coordinates at $x$, rescale distances by $s^{-1}$.
++At times $sp$ and $sq$, $0\leq p,q\leq1$, the two positions are
+ \[
+-    \Dist\bigl(\zeta,[0,1]v-[0,1]w\bigr)
+-    \leq\varepsilon
++             pv \qquad\text{and}\qquad \zeta+qw+O(s),
+ \]
+-and then let $\varepsilon\downarrow0$. The parallelogram lies in
+-$\overline B_2(0)$ and has area $|\sin\angle(v,w)|$, including
+-the degenerate case of parallel vectors.
++respectively. The error is uniform for $|\zeta|\leq2$ by smooth
++dependence of the exponential map and parallel transport.
++Thus a meeting puts $\zeta$ within $O(s)$ of
++$P(v,w)=[0,1]v-[0,1]w$ (Figure~\ref{fig:crossings}(c)).
++
++Tensor the preceding weak limit with $\mu_x$ in the variable $v$.
++For each $\varepsilon>0$, all meetings for sufficiently small $s$
++lie in the fixed closed set
++\[
++ \{(v,\zeta,w):\Dist(\zeta,P(v,w))\leq\varepsilon\}.
++\]
++Apply the closed-set bound as $s\downarrow0$, then let
++$\varepsilon\downarrow0$. For fixed $v,w$ the remaining
++$\zeta$-section is the parallelogram $P(v,w)$, contained in
++$\overline B_2(0)$ and of area $|\sin\angle(v,w)|$.
++This area is zero also when the parallelogram degenerates to a segment.
+ Since the rescaled masses are bounded uniformly in $x$ by
+ $s^{-2}\Ar{g}(B_g(x,2s))\leq C$, reverse Fatou along a sequence
+ realizing the upper limit gives

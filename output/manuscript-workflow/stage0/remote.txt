@@ -1,0 +1,35 @@
+commit a6b36f18b8c02615cadf2fdd99a6623ebeff6154
+Author: Xinze-Li-Moqian <70414198+Xinze-Li-Moqian@users.noreply.github.com>
+Date:   Fri Dec 18 16:47:39 2026 -0500
+
+    Illustrate linked pairs, crossing counts, conformal variation, closing and the quotient flow
+
+commit 59b3f852824339e4a83ce1b0b738791f8ff7f0fe
+Author: Xinze-Li-Moqian <70414198+Xinze-Li-Moqian@users.noreply.github.com>
+Date:   Fri Dec 18 16:39:38 2026 -0500
+
+    Illustrate angular closure, persistence of homoclinic crossings and descent of rigidity
+
+commit f89a0aab09597115e8b6e8988523bf9fe88922e0
+Author: Xinze-Li-Moqian <70414198+Xinze-Li-Moqian@users.noreply.github.com>
+Date:   Fri Dec 18 16:33:55 2026 -0500
+
+    Compare torus samples, local directions and limiting angular mass in Figure 1
+
+commit 5437a0ade91e79cf0153234c659dfd713c1982b1
+Author: Xinze-Li-Moqian <70414198+Xinze-Li-Moqian@users.noreply.github.com>
+Date:   Fri Dec 18 16:28:24 2026 -0500
+
+    Illustrate tangent lifts, the two open sets of metrics and radial identification in Section 2
+
+commit d8bfaf223eba7bcb99ceb27083874132baf0c6d9
+Author: Xinze-Li-Moqian <70414198+Xinze-Li-Moqian@users.noreply.github.com>
+Date:   Fri Dec 18 16:24:32 2026 -0500
+
+    Define Fourier projections by transposition and illustrate the bilinear pairing
+
+commit 0976ccf82be94c720a54738aeb604ad1a912dea7
+Author: Xinze(Bryan) Li <xbryanli.li@mail.utoronto.ca>
+Date:   Fri Dec 18 21:20:36 2026 +0000
+
+    Update on Overleaf.

@@ -1,0 +1,86 @@
+{
+  "pdf": {
+    "candidate-full": {
+      "bib": 37,
+      "labels": 118,
+      "links": {
+        "/GoTo": 276,
+        "/URI": 49
+      },
+      "pages": 35,
+      "pdf": "267663bb985c332310261c9bdd2aa36b398ad8ba3dc579e303838d1c16f8b5c3"
+    },
+    "local-first-integrals": {
+      "links": {
+        "/GoTo": 44,
+        "/URI": 1
+      },
+      "pages": 9,
+      "pdf": "0f5bbcf7a172537ba8264400f2013bba6f1afd9175da8e2a152baf377b8a9249",
+      "source": "8d931b454ceceb230a532412be7cefbef04b3d564fac5564f7eef64882b2ed95"
+    },
+    "section4-alternative": {
+      "bib": 4,
+      "labels": 24,
+      "links": {
+        "/GoTo": 20,
+        "/GoToR": 24,
+        "/URI": 6
+      },
+      "pages": 5,
+      "pdf": "e76c2cbbd5c5d3061aeab1d6de8e9ff1e585060ecfb084c1cfd3764615454a62"
+    },
+    "研究报告": {
+      "links": null,
+      "pages": 10,
+      "pdf": "a8755dc664f976c9b9846a214e5335dee40ea19437d9e5be16a7dfab9d074008",
+      "source": "c310eed592ece7ef7fbfa7d6094dc5d1cbe442bc5637fc9d5c3b01550a9b877f"
+    }
+  },
+  "scope": "paper",
+  "unchanged_manuscript_files": 63,
+  "zip": {
+    "check": [
+      {
+        "pages": 35,
+        "passes": 3,
+        "pdf": "candidate-full",
+        "source": "candidate-full",
+        "text": "3bbe5682d8e204c8cc0b8d5e7c23a0fc615870fd757ce72f25e0d87b3d011ff4"
+      },
+      {
+        "pages": 5,
+        "passes": 2,
+        "pdf": "section4-alternative",
+        "source": "reading-copy",
+        "text": "1c82386087ba08f2c537f43349d1b3cc84d381f90dc1f90de8179c28ec3d66a8"
+      },
+      {
+        "pages": 9,
+        "passes": 2,
+        "pdf": "local-first-integrals",
+        "source": "local-first-integrals",
+        "text": "6599f23aed774908bbfa21997bb5fe4ce4878f6ae697abbab0096118179bd4a4"
+      },
+      {
+        "pages": 10,
+        "passes": 2,
+        "pdf": "研究报告",
+        "source": "report",
+        "text": "1b349f262083498966fb1ee5fb7e2c9ed5e8e86f41220f3e2c2620a5335995e6"
+      }
+    ],
+    "lean": {
+      "file": "lean-sources.zip",
+      "items": 697,
+      "sha256": "2d874e9bb4b6220e384d681290cc5ef27ccfc682159fbad0b62372cfbeaafe05",
+      "size": 2074494
+    },
+    "paper": {
+      "file": "paper-source.zip",
+      "items": 55,
+      "sha256": "b17b6bb1508ab0eb25b73cca81bb5083c264b1bb717b0b595490b795e120a80a",
+      "size": 1811809
+    }
+  }
+}

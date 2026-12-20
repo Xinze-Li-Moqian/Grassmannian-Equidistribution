@@ -1,0 +1,41 @@
+Running NoWidth
+NoWidth True #print 73 warnings 0
+Running CheckAlternative
+CheckAlternative True #print 59 warnings 0
+Running LocalIntegralAudit
+LocalIntegralAudit True #print 6 warnings 0
+Running GeodesicSourceTranslation
+GeodesicSourceTranslation True #print 4 warnings 0
+Running RegularityClosure
+RegularityClosure True #print 20 warnings 0
+Running Additional
+Additional True #print 48 warnings 0
+Running FourierAudit
+FourierAudit True #print 31 warnings 0
+Running OldAnalytic
+OldAnalytic True #print 12 warnings 0
+Running WidthSourceTranslation
+WidthSourceTranslation True #print 3 warnings 0
+Running ScalarCriticalValues
+ScalarCriticalValues True #print 2 warnings 0
+Running GeodesicSegmentsClosure
+GeodesicSegmentsClosure True #print 4 warnings 0
+Running OpenReturnsClosure
+OpenReturnsClosure True #print 6 warnings 0
+Running CriticalAudit
+CriticalAudit True #print 14 warnings 0
+Running CriticalTestAudit
+CriticalTestAudit True #print 12 warnings 0
+Running MarkedBlocks
+MarkedBlocks True #print 5 warnings 0
+Running MarkedSequence
+MarkedSequence True #print 2 warnings 0
+Running marked-generic
+marked-generic True #print 7 warnings 0
+Running Downstream
+Downstream True #print 3 warnings 0
+Running StatementAudit
+StatementAudit True #print 5 warnings 0
+Running Replay
+Replay True #print 0 warnings 0
+PASS. 20 additional checks.

@@ -1,0 +1,146 @@
+\subsection{Choosing the length as well as the orbit}\label{sec:windows}
+
+We record a refinement of periodic approximation. It will permit
+a prescribed sequence of lengths in Theorem~\ref{thm:individual}.
+We need uniqueness only at the periodic pairs we use to prescribe
+the length. There is no estimate
+on how fast the error in length tends to zero.
+
+\begin{proposition}\label{prop:windows}
+Let $U$ be an open subset of $S^gM$ such that each periodic orbit
+meeting $U$ has a unique line at its lifted endpoints. Let $p$
+belong to the closure of the oriented periodic probabilities of
+these orbits. For every sequence $t_j\to\infty$ there are oriented
+primitive geodesics $\gamma_j$ meeting $U$ such that
+\[
+        \posorb{\gamma_j}\weak p,\qquad
+        \Len g(\gamma_j)-t_j\longrightarrow0 .
+\]
+\end{proposition}
+\begin{proof}
+First consider a primitive element $a\in\Gamma$, with oriented
+axis $A$ of period $T$ projecting to an orbit meeting $U$.
+Conversely every primitive orbit meeting $U$ gives such an element.
+The stabilizer of its ends preserves the unique axis, and its
+generator realizes the least period.
+We will spend almost all the time
+following $A$ and use a second axis to adjust the length modulo
+$T$. Write $a^\pm$ for the ends of $A$, and $A^\pm(u)=A(\pm u)$
+for its rays. For rays $C_1,C_2$ going to distinct ends put
+\[
+    D(C_1,C_2)=\lim_{u,v\to\infty}
+       \big(d_g(C_1(u),C_2(v))-u-v\big).
+\]
+The expression decreases in each variable. It is bounded below,
+since the joining segments meet a common compact set by comparison
+with the auxiliary hyperbolic chords in Lemma~\ref{lem:ends}.
+
+Let $b$ have axis $B$ of period $S$ unique at its endpoints.
+We do not require $B$ to meet $U$, so that either orientation
+may be used. Fix $c\in\Gamma$, possibly
+the identity. Assume $a^-\ne b^+$ and $b^-\ne ca^+$. For
+$w=a^n b^m c$ as both $n,m\to\infty$ we claim
+\begin{equation}\label{eq:two-blocks}
+ \Len g(w)=nT+mS+D(A^-,B^+)+D(B^-,cA^+)+o(1).
+\end{equation}
+Indeed the ends of $w$ tend to $a^+,c^{-1}b^-$ in attracting,
+repelling order. Large positive powers of an axial isometry
+on the auxiliary plane send compact sets off its repelling end
+uniformly towards its attracting end. Thus $w$ and $w^{-1}$
+map small closed arcs about the stated ends into their respective
+interiors. The same argument applied to
+$a^{n-k}b^m ca^k$ shows that for $\min(k,n-k)\to\infty$ the
+$w$-axis translated by $a^{-k}$ tends to $A$ as an oriented line,
+by properness and uniqueness. Likewise translation by
+$b^{-l}a^{-n}$ gives convergence to $B$ when $\min(l,m-l)\to\infty$.
+
+Take $k=\lfloor n/2\rfloor$, $l=\lfloor m/2\rfloor$. On the
+$w$-axis choose $x,y$ within $o(1)$ of $A(kT),a^nB(lS)$,
+respectively. In particular the new orbit meets $U$ for all
+large $n,m$, by convergence near the middle of the first block.
+We have
+\begin{align*}
+ d_g(x,y)&=(n-k)T+lS+D(A^-,B^+)+o(1),\\
+ d_g(y,wx)&=(m-l)S+kT+D(B^-,cA^+)+o(1).
+\end{align*}
+Their difference is bounded, whereas $\Len g(w)\to\infty$.
+Indeed the axes meet a common compact set and $w$ sends any
+fixed point towards $a^+$. Hence $y$ lies between $x$ and $wx$,
+proving \eqref{eq:two-blocks}. If $m=o(n)$ the periodic
+probabilities tend to that of $A$. To see this choose points of
+the $w$-axis near $A(kT)$ for each $k$ from $\lfloor\sqrt n\rfloor$
+to $n-\lfloor\sqrt n\rfloor$. Convergence of the translated lines
+above is uniform in this range by the subsequence criterion.
+Successive points have oriented time separation $T+o(1)$, since
+the segments, translated by $a^{-k}$, converge to $A|_{[0,T]}$.
+Their integrals of each continuous test converge uniformly to the
+one-period integral. These segments cover a time interval whose
+length differs from $\Len g(w)$ by $o(n)$.
+
+Choose a surjection $\ell:\Gamma\to\mathbb Z$ killing $a$,
+possible since the free part of first homology has rank at least
+two. Even restricting to elements of $\ker\ell$ whose orbits meet
+$U$, the lengths do not all lie in a discrete subgroup of $\R$. Choose $\tau\in\Gamma$ with ends
+disjoint from those of $a$, and set $b_j=\tau^j a\tau^{-j}$.
+Its endpoints tend to $\tau^+$, so for large $j$ they lie in
+one component of the complement of $a^\pm$. Fix such $j$.
+Subtract \eqref{eq:two-blocks} for $b=b_j^{-1}$ from that for
+$b=b_j$, taking $c=1$. The absolute value of the limiting
+difference is
+\[
+       \pi\,\LiouvilleCurrent g
+       \{\text{pairs linked with both }A\text{ and }\tau^j A\}.
+\]
+Indeed the distance between two points is $\pi/2$ times the
+transverse mass of lines separating them, by the calculation in
+Lemma~\ref{lem:crofton}. Apply this upstairs before passing to
+endpoints. In the alternating sum of four distances the separation
+indicators cancel unless the test line crosses both truncated
+axes. In that case the sum is $\pm2$, with constant sign since
+the axes are disjoint. Let the truncations increase to the whole
+axes.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/four-distances}
+\caption{The four distances, shown schematically in the Klein
+disk. The line $\ell$ crosses both axes, so its contribution has
+absolute value two. The line $\ell'$ crosses only one axis and
+cancels. On the right the red arc shrinks to $\tau^+$ while the
+blue arc stays separated from it.}
+\label{fig:distances}
+\end{figure}
+
+The pairs in this formula join the open arc between the ends of
+$\tau^j A$ missing $a^\pm$ to the opposite arc between the ends
+of $A$. Their mass is positive. Every pair of ends is realized,
+by exhausting its auxiliary chord and taking a limit of minimizing
+segments, and the transverse Liouville measure has full support.
+Yet the mass tends to zero. The arcs have mutually separated
+closures for large $j$, the first shrinks to $\tau^+$, and pairs
+with a prescribed end have zero mass by uniqueness of the ray
+from each point. This contradicts discreteness.
+
+Given $\eta>0$, we can therefore choose $b\in\ker\ell$ whose orbit
+meets $U$, with $S/T$ nonintegral and the multiples of $S$ forming an $\eta$-dense
+set modulo $T$. Otherwise all ratios would be rational with
+bounded denominators. Choose $\ell(c)=1$. The endpoint conditions
+hold since elements sharing one end have the same axis in the
+auxiliary plane and belong to a cyclic group. Indeed two
+orientation-preserving hyperbolic elements with just one common
+end would have a nontrivial parabolic commutator, impossible in
+a cocompact surface group. Take squares for orientation-reversing
+elements. As $a$ is primitive, a common end here would force $S/T$
+to be integral.
+
+Some finite string of successive multiples of $S$ is already
+$\eta$-dense modulo $T$, as is every translate of it. Start the
+string at $m=\lfloor\sqrt t\rfloor$. For every sufficiently large
+$t$ we can thus choose $m$ in this range and $n\sim t/T$ so
+that the right side of \eqref{eq:two-blocks} without the error
+is within $\eta$ of $t$. The word is primitive since $\ell(w)=1$.
+This proves approximation for all sufficiently large $t$ to any
+fixed accuracy in length and in orbit probability. Approximate
+$p$ by primitive orbit probabilities meeting $U$ and let the
+accuracy tend to zero in stages along $t_j$.
+\end{proof}

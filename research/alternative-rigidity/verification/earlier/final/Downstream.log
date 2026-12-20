@@ -1,0 +1,5 @@
+'RigidityCheck.assemble11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RigidityCheck.downstream11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RigidityCheck.downstream12' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+PASS. RigidityCheck.downstream11, same type as Grassmannian.theorem11, direct admissions #[Grassmannian.Surfaces.externalLiStaffa, Grassmannian.Surfaces.externalBonahon]
+PASS. RigidityCheck.downstream12, same type as Grassmannian.corollary12, direct admissions #[Grassmannian.Surfaces.externalLiStaffa, Grassmannian.Surfaces.externalBonahon]

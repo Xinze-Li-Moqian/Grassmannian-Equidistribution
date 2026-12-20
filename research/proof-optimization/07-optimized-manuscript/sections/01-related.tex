@@ -1,0 +1,198 @@
+\subsection{\aiheading{Related work}}\label{sec:related-work}
+
+\subsubsection{The closing problem}
+The existence theorem of Lyusternik and Fet \cite{LF} guarantees
+a nonconstant closed geodesic on a closed Riemannian manifold
+of positive dimension. Requiring one to meet a given disk,
+or to enter that disk in a given range of directions, already
+raises a perturbation problem. Pugh's closing lemma \cite{Pugh}
+allows a nonsingular recurrent point to be made periodic by a
+small $C^1$ change of the vector field. A change of the metric
+is more restrictive, since
+the equations of motion in all the directions at one point must
+come from the same metric and its first derivatives. Even in the
+conformal class of a given metric a perturbation near one arc
+affects every other passage through its support.
+
+For geodesic flows, Rifford \cite[Theorem~3 and Corollary~4]{Rifford}
+obtained a nearby periodic initial condition by a conformal
+perturbation small in $C^1$, and then arranged the prescribed
+initial condition by pulling back the new metric. He conjectured
+a $C^2$ closing result. See also Irie \cite[Section~3.3]{IrieICM}.
+The first assertion of Theorem~\ref{cor:closing-lemma} gives
+$C^\infty$ perturbations on surfaces. It retains the final pullback
+argument. For the second assertion we instead vary the normal
+acceleration along a short arc of a closed geodesic.
+
+On surfaces Irie \cite[Theorem~1.5]{IrieDensity} proved density
+of the union of closed geodesics in the base for generic conformal
+factors. Burns and Matveev \cite[Question~8.3.3]{BM} asked about
+density of periodic vectors for a dense set of metrics, and
+Cristofaro-Gardiner \cite[Question~8.5(1)]{CG} asked for
+$C^\infty$-generic density in the unit tangent bundle of a surface.
+Theorem~\ref{thm:main} yields this density in every conformal
+class along with prescribed time proportions.
+
+For the passage to a residual set we need the orbits we have
+found to persist. For one orbit a local perturbation of the
+normal second derivative of the metric suffices, as in White's
+proof of the bumpy metric theorem \cite[Lemma~2.6]{White}.
+Nondegeneracy of all iterates in a given conformal class also
+follows from Bernard's theorem for potentials
+\cite[Theorem~1]{Bernard}. In fact the zero energy surface of
+$(|p|_{g_0}^2-1)/2+U(x)$ is the unit cosphere of
+$(1-2U)g_0$ when $2U<1$. We include a direct argument so as
+to allow the prescribed jets above.
+
+The choice of perturbation space matters here. Chen
+\cite[Theorem~1.1]{Chen} proved smooth closing on Finsler
+surfaces, preserving reversibility when required. For a fixed
+cooriented contact structure in dimension three, Irie
+\cite[Corollary~1.4]{Irie} obtained equidistribution by
+period-weighted Reeb orbits for generic contact forms. A conformal
+factor on the surface changes the contact form on its unit
+cotangent bundle by a factor pulled back from the base.
+Genericity among functions on the bundle need not persist in
+that subspace. Li and Staffa \cite[Remark~1.6]{LiStaffa}
+pointed out this distinction for the equidistribution problem.
+
+\subsubsection{Metric variation and the information in a width}
+The variational approach uses the sensitivity of a critical
+value to the region in which the metric is changed. The volume
+spectrum, built from the topology of cycle spaces and
+Almgren--Pitts min--max theory \cite{Almgren,Pitts}, provides
+a sequence of such values. After growth estimates of Gromov
+and Guth \cite{Gromov,Guth}, Liokumovich, Marques and Neves
+\cite{LMN} identified the leading term. In ambient dimensions
+three through seven, Irie, Marques and Neves \cite{IMN} used
+this Weyl law to prove generic density of minimal hypersurfaces.
+Marques, Neves and Song \cite{MNS} proved area-weighted
+equidistribution, including tests given by the trace of a
+symmetric tensor on the tangent plane. They also asked about
+arbitrary continuous tests on the Grassmann bundle.
+
+On a surface, Chodosh and Mantoulidis
+\cite[Theorem~1.2 and Corollary~1.5]{CM} showed that the
+widths are positive integer sums of closed geodesic lengths
+and that $\omega_p(g)\sim\sqrt{\pi p\Ar g}$. Li and Staffa
+\cite[Theorem~1.1]{LiStaffa} used this realization to obtain
+generic equidistribution of closed geodesics on the base.
+Liu and Liu \cite[Theorem~1.4]{LiuLiu} obtained the Riemannian
+base result using embedded contact homology. Their discussion
+of arbitrary even directional tests concerns symmetric Finsler
+metrics. Our use of the surface widths requires a scalar selection
+argument along each conformal ray, with no differentiability
+assumption on a family of realizing geodesics.
+
+The limitation of the first variation can be seen at a single
+unit circle. If $\dot g=h$, the length integrand varies by
+$\tfrac12 h(v,v)$, where
+\[
+              h(v,v)=a(x)+b(x)\cos 2\theta+c(x)\sin 2\theta.
+\]
+A conformal variation sees just the constant term. For example,
+changing the uniform angular density to $1+\epsilon\cos4\theta$
+preserves all three tests. To reach more general directions,
+De Rosa and Halavati \cite[Theorem~1.3]{DRH} vary an anisotropic
+integrand on a fixed manifold of dimension three through six.
+Their hypersurfaces are stationary for integrands converging
+to the area integrand. Here all curves of a sequence must be
+geodesics for one Riemannian metric. We use invariance of the
+limiting measures to recover information missed by the variation.
+
+\subsubsection{Counting and selecting periodic orbits}
+For a fixed negatively curved metric, the Anosov closing lemma
+\cite{Anosov} shadows long near-returns by periodic trajectories.
+The classical counting problem orders closed geodesics by length.
+In Bowen's equidistribution theorem and its extensions
+\cite{Bowen,PP} the natural limiting probability is the measure
+of maximal entropy $\mu_{\mathrm{MME}}$. On a closed surface of
+genus at least two without conjugate points, Climenhaga,
+Knieper and War \cite[Theorems~1.1--1.3]{CKW} count free
+homotopy classes. In a fixed window $(T-\epsilon,T]$ they take
+a maximal family of pairwise nonhomotopic representatives and
+average the arclength measures divided by $T$. The limit is
+again $\mu_{\mathrm{MME}}$.
+
+For constant negative curvature this is $\LiouvilleProb g$.
+For variable negative curvature on a closed surface, Katok's
+entropy inequalities \cite[Theorem~B]{Katok} separate the two.
+Selecting a sequence with a prescribed limit is a different
+question from the distribution of the whole length window.
+On a compact negatively curved surface individual periodic
+probabilities approximate every invariant probability, by
+hyperbolic orbit gluing \cite{Sigmund,CS}. Flat strips can
+obstruct such density in nonpositive curvature
+\cite[Theorem~1.2]{CS}. Even where an expansive quotient admits
+periodic specification \cite{GR,Mamani}, lifting a desired
+probability from the quotient requires control of the fibers.
+Mamani and Ruggiero \cite[Corollary~7.2]{MR} proved density
+of periodic vectors on closed higher genus surfaces without
+conjugate points. This leaves the time proportions to be
+determined. For metrics without focal points, a result on
+minimal rays of Schr\"oder \cite[Main Theorem~1.3]{Schroeder}
+will let us avoid perturbations even in the presence of flat
+strips.
+
+\subsubsection{Topology and intersections}
+Bonahon's geodesic currents \cite{Bonahon,BonahonCurrents}
+place closed curves and Liouville measures in a common space.
+Intersection with the Liouville current records marked length.
+This makes it possible to compare the same curve on different
+surfaces and to ask how a topological restriction on the sample
+affects the limit. Mirzakhani's counting of simple closed
+geodesics \cite{Mir} is a basic instance of the growth problem
+for mapping class group orbits.
+
+On a closed orientable negatively curved surface, Erlandsson
+and Souto \cite[Theorems~1.1--1.2]{ES} fix a primitive curve
+type up to homeomorphism. They sum arclength over the closed
+geodesics of that type up to a length cutoff, including both
+orientations, and divide by total length. The limiting measure
+is independent of the type, has zero entropy and has support of
+Hausdorff dimension one. Even its projection is singular with
+respect to area. Fixing the type also fixes the self-intersection
+number. In our setting the relevant scale for actual transverse
+self-intersections is quadratic in length. Lalley's work
+\cite{Lalley} on random geodesics in negative curvature uses
+the local crossing geometry that underlies this scale.
+Pollicott and Sharp \cite[Theorems~1--2]{PS} count crossings
+with angles in a prescribed interval for typical closed
+geodesics in negative curvature. In constant negative curvature
+the angle law is proportional to $\sin\theta\,\dd\theta$.
+We will use this law in the converse direction. For a sequence
+that already samples area, it detects the distribution of the
+oriented velocities. The key is an identity for invariant signed
+measures. On a single fiber the relevant kernel is half the
+chord distance after doubling the angle. Its strict negative
+definiteness on measures of mass zero on the doubled circle is
+also a special case of Bj\"orck's energy inequality
+\cite[Lemma~1]{Bjorck}. The issue in passing to a surface is to
+relate this fiber calculation to actual crossings even for
+differences of measures with singular common projection.
+
+\subsubsection{Recovering an invariant measure from its projection}
+Katok, Knieper and Weiss \cite[Conjecture~3]{KKW} asked whether
+uniform projection characterizes Liouville probability in negative
+curvature. Han \cite[Theorem~1.1]{Han} proved this for complete
+oriented surfaces of finite area with ergodic Liouville measure,
+without requiring reversal symmetry. His proof uses fiberwise
+holomorphic functions. For closed surfaces with $\chi(M)<0$
+and $K_g\le0$, the preprint of Rodriguez Hertz, Rodriguez Hertz
+and Wu \cite[Theorem~1.1]{RHW} gives this ergodicity. On a
+nonorientable surface one can apply both results on the
+orientation cover. For even invariant distributions the
+projection problem goes back to Flaminio \cite{Flaminio} on
+positively curved spheres. Bohr, Lefeuvre and Paternain
+\cite[Theorem~1.1 and Proposition~4.9]{BLP} proved regularity results for invariant distributions
+on general closed surfaces and obtained the spherical conclusion
+without the curvature restriction.
+
+We use the distinction between regularity of an invariant
+distribution along a geodesic and its determination by the low
+Fourier modes. A conjugate pair supplies the first property.
+For the second we use isolation of periodic orbits, a condition
+related to the classical obstruction to a regular first integral
+at a nondegenerate return \cite{LV}. Where there are no conjugate
+points, the extra information will instead come from a current.
+

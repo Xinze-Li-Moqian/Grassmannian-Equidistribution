@@ -1,0 +1,48 @@
+% Review copy only. Replace the opening of the proof of lem:ends
+% through "Its projection covers the chord."
+We first bound the distance from a $g$-geodesic segment to the
+auxiliary hyperbolic line through its endpoints. By metric comparison
+and minimization, the auxiliary length of any subarc is at most
+$L$ times the auxiliary distance between its endpoints, with $L$
+locally uniform in $g$.
+
+In normal coordinates $(r,u)$ about the auxiliary line the hyperbolic
+metric is $\dd r^2+\cosh^2 r\,\dd u^2$. Choose $R>0$ with
+$\cosh R>2L$. Consider a component of the segment in $|r|>R$
+and denote its auxiliary length by $D$. Along this excursion,
+$|\dd u|$ is at most $1/\cosh R$ times the auxiliary arclength
+element. We can therefore join its endpoints by two normal segments
+of length $R$ and a segment of length at most $D/\cosh R$ on the
+auxiliary line. It follows that
+\[
+ D\le L\left(2R+\frac{D}{\cosh R}\right)
+ \le 2LR+\frac D2,
+ \qquad D\le 4LR.
+\]
+Every point of the excursion is within $D/2$ of one of its endpoints,
+so $|r|\le R+2LR$ along the entire segment. Its projection covers
+the chord by continuity.
+
+% Review copy only. Replace the opening of the proof of cor:transversal
+% through "A small change in the normal derivative suffices."
+Let $S\subset\Rays$ be the given surface and let $U\subset S$ be
+a nonempty open patch. We first find a metric in $W$ whose geodesic
+flow is transverse to $S$ at some point of $U$.
+Fix $h\in W$ and work in a local oriented frame. Write $X_h$ for
+the geodesic vector field on rays and $V$ for infinitesimal rotation.
+If both fields were tangent to $S$ throughout $U$, so would be
+their bracket. This is impossible, since the projection of
+$[V,X_h]$ is the unit normal $N$ to the ray direction, whereas
+$V$ is vertical and $X_h$ projects along the ray.
+
+Choose $z\in U$ where at least one of the two fields is transverse.
+If $X_h(z)$ is transverse we are done. Otherwise $V(z)$ is transverse,
+and the conformal change of the geodesic equation gives
+\[
+ X_{e^{2u}h}(z)=e^{-u(\pi z)}
+ \bigl(X_h(z)+\dd u_{\pi z}(N)V(z)\bigr).
+\]
+Choose a smooth function with nonzero derivative in the direction
+$N$ at $\pi z$ and multiply it by a sufficiently small nonzero
+constant. The resulting $u$ satisfies $e^{2u}h\in W$ and
+$X_{e^{2u}h}(z)\notin T_zS$.

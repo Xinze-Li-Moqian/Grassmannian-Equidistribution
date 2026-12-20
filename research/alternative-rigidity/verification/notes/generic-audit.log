@@ -1,0 +1,8 @@
+'Grassmannian.Surfaces.Alternative.nondegeneratePeriods_of_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.genericNondegeneratePeriods' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.externalGenericJets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

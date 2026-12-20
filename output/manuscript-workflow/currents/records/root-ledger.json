@@ -1,0 +1,22 @@
+{
+  "units.csv": {
+    "previous": "ea34e6b3889e1e5efb45e238d8856ebd43598d00d650f789139d4d560da3cc43",
+    "current": "cf3a0ed6aa69393271d914b5a3e19859787775945ff489f3450808ce44dce17a"
+  },
+  "assets.csv": {
+    "previous": "d36053c31778af438e5c9cf50f12453f83e80182f3e795916a6cda05319732c3",
+    "current": "775af8a6e27651e8a370056b015842c37ddf8d9c04fb70fdd2d8a5a7964af4e6"
+  },
+  "STYLE.md": {
+    "previous": "cb621841852a4c60729b1b7bd36a2850c8945d46332efb0435de01c5ede52c3f",
+    "current": "c7c29a61dd45974262637b542f3786d52ff555d4dfb4f635b431c7da17a02a94"
+  },
+  "PROGRESS.md": {
+    "previous": "e07dd811208ee35cb7d0776ff5c8c3079f098c5630326f11536e54bb37213a0d",
+    "current": "53734b732944dbb35fd804658364609e4d35c7a3d26b1e4bc4ca2ed471c3438f"
+  },
+  "RESUME.md": {
+    "previous": "101bde3ef69062ef70d8a2a68b4f813afad578014c140d9cbc523f524b41d571",
+    "current": "8509ce25cc22b5045a2f89657b78249fa841210bba1fb188528363943c14a7dc"
+  }
+}

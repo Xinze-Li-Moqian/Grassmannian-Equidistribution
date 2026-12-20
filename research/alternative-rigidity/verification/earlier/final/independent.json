@@ -1,0 +1,1696 @@
+[
+  {
+    "path": "Grassmannian/Analysis/Calculus/CriticalSelection/Chart.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Calculus/CriticalSelection/Chart.lean"
+    ],
+    "sha256": "8d70bebc6de67d38341c7d385353740d4f3dae5bbf8c0e848de2d0e3617a84dc",
+    "code": 0,
+    "sec": 4.07,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Calculus/CriticalSelection/Flat.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Calculus/CriticalSelection/Flat.lean"
+    ],
+    "sha256": "4c7a3b5d403625e05d91c487a33e07e572ff285bb2f76a76c5508f3378a5e0d2",
+    "code": 0,
+    "sec": 4.31,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Calculus/CriticalSelection/Minmax.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Calculus/CriticalSelection/Minmax.lean"
+    ],
+    "sha256": "ea4b7796b090ffcb83845a3eef4fa0ac0f294f705e1bc522b9250a3bc7c28518",
+    "code": 0,
+    "sec": 4.13,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Calculus/CriticalSelection/Normalize.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Calculus/CriticalSelection/Normalize.lean"
+    ],
+    "sha256": "e842dde1c94e5d1d6eb53cba9a6fdb66129fc6551a559dc3fefbe8a264ed2c44",
+    "code": 0,
+    "sec": 4.45,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Calculus/CriticalSelection/Null.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Calculus/CriticalSelection/Null.lean"
+    ],
+    "sha256": "16c25b198a29621e5b50459f943bef5e726472bf8c21725aadff5a44c03671c7",
+    "code": 0,
+    "sec": 4.36,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Calculus/CriticalSelection/Secant.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Calculus/CriticalSelection/Secant.lean"
+    ],
+    "sha256": "1ea84fe76d875db1991a54bced660aec9495421a088a34a5f68e6c89313e2846",
+    "code": 0,
+    "sec": 3.99,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Calculus/CriticalSelection/Segments.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Calculus/CriticalSelection/Segments.lean"
+    ],
+    "sha256": "0201c2200b01381a8a433bb35620a50348650111b3a3f0a2bab3801bdc7ca60e",
+    "code": 0,
+    "sec": 5.31,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Calculus/CriticalSelection/Test.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Calculus/CriticalSelection/Test.lean"
+    ],
+    "sha256": "e8423201674ec12d8fabcf26c9cee600021b8bada546023c8c34e3b506cf3434",
+    "code": 0,
+    "sec": 4.29,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Calculus/ScalarSpectral.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Calculus/ScalarSpectral.lean"
+    ],
+    "sha256": "1eab3168755effae88afaa03f269727260fb186adeaa1e4421421bb1bb7fc47c",
+    "code": 0,
+    "sec": 4.29,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Calculus/StepDerivative.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Calculus/StepDerivative.lean"
+    ],
+    "sha256": "741f55924e41fe5fee7e1598c13cbfc4bf5cca8dd10fd63f0e1f90c81ffd65a0",
+    "code": 0,
+    "sec": 3.84,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Calculus/StripCoordinates.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Calculus/StripCoordinates.lean"
+    ],
+    "sha256": "0b43f941f9895e901328989cdd9ce14f6027484a9b3de8e76935572294844e4f",
+    "code": 0,
+    "sec": 4.1,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Distribution/Locality.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Distribution/Locality.lean"
+    ],
+    "sha256": "6dc5e42a2bc8781c5fa9f6f14a0595ce94a4571a7262fb6f8c9715fa359c7a24",
+    "code": 0,
+    "sec": 4.65,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Distribution/SmoothDensity.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Distribution/SmoothDensity.lean"
+    ],
+    "sha256": "7fc793615e210ff0c18669a093d07498ce466d4a3ae9f379187317ffb13cd080",
+    "code": 0,
+    "sec": 5.89,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Fourier/OneSided.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Fourier/OneSided.lean"
+    ],
+    "sha256": "174dfa6e1201e482cc66ff6aa5ea5517884e12f715ffd3524f9ac45a477bbbbc",
+    "code": 0,
+    "sec": 3.76,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Fourier/OneSidedTests.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Fourier/OneSidedTests.lean"
+    ],
+    "sha256": "e4c6b916e2d6d6df1105ba20bcaf33f13fdd13d6ca39f9ffa77aefd7ad705670",
+    "code": 0,
+    "sec": 4.49,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Fourier/WeakInvariance.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Fourier/WeakInvariance.lean"
+    ],
+    "sha256": "793af84af613c840d470d1035f31e405f9c344bf7d9cd8c0edd1f5d2269c522b",
+    "code": 0,
+    "sec": 4.93,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Microlocal/FlowPushforward.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Microlocal/FlowPushforward.lean"
+    ],
+    "sha256": "f6a2e6ba9ecc62485b9e840f988fde060e1a4e1bc006ad6878b0b2c8ad144733",
+    "code": 0,
+    "sec": 6.31,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Microlocal/PositiveWaveFront.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Microlocal/PositiveWaveFront.lean"
+    ],
+    "sha256": "2c1d5b7d9d174e5a97203c59d02436d71134e5faa22f4ed616ff1d435837eb36",
+    "code": 0,
+    "sec": 5.23,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Microlocal/SmoothChart.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Microlocal/SmoothChart.lean"
+    ],
+    "sha256": "ae42ae7e7f13ecd58d321d5aafc1f569990579701ec531317a1ba308b58cf649",
+    "code": 0,
+    "sec": 6.66,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Microlocal/SmoothVertical.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Microlocal/SmoothVertical.lean"
+    ],
+    "sha256": "bf45df739395e384ef750a9b279396a7287e51462a2614400d9cf2e0f4e9c065",
+    "code": 0,
+    "sec": 5.69,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Microlocal/WeakCharacteristic.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Microlocal/WeakCharacteristic.lean"
+    ],
+    "sha256": "8775e271340ad548f0a7f12d1a2183b2af746335edacae86e586bcd2d8fc1f59",
+    "code": 0,
+    "sec": 6.01,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/Microlocal/WeakField.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/Microlocal/WeakField.lean"
+    ],
+    "sha256": "18da08edd8611dffef28f67aabd23ea4ae12e73b0305104435d34a50f1f163bd",
+    "code": 0,
+    "sec": 5.22,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Analysis/ODE/PeriodicJacobi.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Analysis/ODE/PeriodicJacobi.lean"
+    ],
+    "sha256": "c49670f01e93f25aa59e0519251e224dedd2f72d370092d89b216f4ce43b9901",
+    "code": 0,
+    "sec": 3.77,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Dynamics/Contact/Band/Basic.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Dynamics/Contact/Band/Basic.lean"
+    ],
+    "sha256": "eeca15861a63300c5259e4142c95f6ec6cba660ca27cb531f51c4a8344ceb440",
+    "code": 0,
+    "sec": 4.84,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Dynamics/Contact/Band/Coordinates.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Dynamics/Contact/Band/Coordinates.lean"
+    ],
+    "sha256": "902be263cf440c430234b127122d0a9c6f8b933c3f1ad72137ba8d16807dddb3",
+    "code": 0,
+    "sec": 4.58,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Dynamics/Contact/Band/LocalStep.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Dynamics/Contact/Band/LocalStep.lean"
+    ],
+    "sha256": "83e9a1767ca0e28c90c6a5ef5962cb5376c9c1349c4d584965010bd2a684df86",
+    "code": 0,
+    "sec": 4.62,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Dynamics/Contact/Band/SmallLifts.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Dynamics/Contact/Band/SmallLifts.lean"
+    ],
+    "sha256": "599e2c2d11b0bd5f4232c6697effc4a07a537e5d228aba8b30f302e56b2c8510",
+    "code": 0,
+    "sec": 4.71,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Dynamics/Contact/Band/UniformStep.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Dynamics/Contact/Band/UniformStep.lean"
+    ],
+    "sha256": "9f9ee76ee3c691f1f202b2c2335160ede3926cc031fb5beb2e03c0687695900f",
+    "code": 0,
+    "sec": 4.51,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Dynamics/Contact/StripTranslation.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Dynamics/Contact/StripTranslation.lean"
+    ],
+    "sha256": "f65485de36951d61fd559e910abff21dc87e63caa87b817ccf85961afbc28925",
+    "code": 0,
+    "sec": 4.0,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Dynamics/Contact/TorusBand.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Dynamics/Contact/TorusBand.lean"
+    ],
+    "sha256": "72329fa875fd12ded535356266aaa9c70540a99c7064126f8943478f8b435bb2",
+    "code": 0,
+    "sec": 4.92,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Dynamics/Contact/TransverseArea.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Dynamics/Contact/TransverseArea.lean"
+    ],
+    "sha256": "894ce0eb5d8430ff4af82db1ed5665c3272fd9e4a11165d4e434629d892c8c6a",
+    "code": 0,
+    "sec": 4.69,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Dynamics/Flow/DiscreteDrift.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Dynamics/Flow/DiscreteDrift.lean"
+    ],
+    "sha256": "d06bf1a7dbad18321bb4a59b149cd6cb87846d5b1c732df20307f9e975ef1475",
+    "code": 0,
+    "sec": 4.6,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Dynamics/Flow/NondegenerateContinuation.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Dynamics/Flow/NondegenerateContinuation.lean"
+    ],
+    "sha256": "34c99f32913fe54625b308053af64f69d536933a267f143766b94b618d3e0348",
+    "code": 0,
+    "sec": 3.99,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Dynamics/Flow/PeriodicRigidity.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Dynamics/Flow/PeriodicRigidity.lean"
+    ],
+    "sha256": "1783c4ffc2e17194555146395129679877f6e9014ef87a275ba3e7567b49f0c2",
+    "code": 0,
+    "sec": 3.5,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Dynamics/Flow/RecenterDerivative.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Dynamics/Flow/RecenterDerivative.lean"
+    ],
+    "sha256": "92a9d97a19163cf84e7bcbb6280190c0a46883f1d632bf2b68423c661e33cf11",
+    "code": 0,
+    "sec": 3.44,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Dynamics/Flow/ReturnCovector.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Dynamics/Flow/ReturnCovector.lean"
+    ],
+    "sha256": "e85b0eafbab322d53fb736ec3f3ef47e4f4c0fdf693fe8389a8225e5263ddc96",
+    "code": 0,
+    "sec": 3.62,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Dynamics/Flow/TwoBranches.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Dynamics/Flow/TwoBranches.lean"
+    ],
+    "sha256": "acc01816671277d7eb798e9a6f57cde5a0a003d66184aa33ffe849a90f46249c",
+    "code": 0,
+    "sec": 3.59,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Dynamics/Planar/Nondegenerate.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Dynamics/Planar/Nondegenerate.lean"
+    ],
+    "sha256": "b87b2d1d48e3e4f39f913f87307f717be35bc10be0ab4fb24bdca59961d8cf93",
+    "code": 0,
+    "sec": 3.33,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Geometry/GeodesicFlow/SquarePerturbation.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Geometry/GeodesicFlow/SquarePerturbation.lean"
+    ],
+    "sha256": "6541d5c08e0e6c0d85215e5d5c04121dd5f9a39cb11d7533e5dbda6e5a812145",
+    "code": 0,
+    "sec": 5.14,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Geometry/Liouville/ConformalAreaRay.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Geometry/Liouville/ConformalAreaRay.lean"
+    ],
+    "sha256": "4c9f4110acf2549775225bf8e2588858d605a3f92267e65a60c9ec7808768965",
+    "code": 0,
+    "sec": 4.71,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Geometry/Liouville/SegmentAverage.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Geometry/Liouville/SegmentAverage.lean"
+    ],
+    "sha256": "7c2ab55824b675af01c2a632c77004acec42056cb4897adb02f046748431b335",
+    "code": 0,
+    "sec": 4.24,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Geometry/Surface/ImmersedZero.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Geometry/Surface/ImmersedZero.lean"
+    ],
+    "sha256": "706310d4b8014f252acbded4150ab7c7ba398cb404c685a764aff9d8d35ab61c",
+    "code": 0,
+    "sec": 3.85,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Geometry/Surface/RotationReach.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Geometry/Surface/RotationReach.lean"
+    ],
+    "sha256": "d15cfbe8e1c8eebcc48cccba62ab7f31c9f312e11e998bfbe81994da087a8357",
+    "code": 0,
+    "sec": 4.45,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/MeasureTheory/Disintegration/Submersion.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/MeasureTheory/Disintegration/Submersion.lean"
+    ],
+    "sha256": "e7cb04325cf5c62bb164abb53df0a7f708a23ee4728b7415ca8c9b3ccc9f6641",
+    "code": 0,
+    "sec": 3.74,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/MeasureTheory/InvariantMeasures/Separation.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/MeasureTheory/InvariantMeasures/Separation.lean"
+    ],
+    "sha256": "8d93947b17c8f3e72a0b3855dd6dbfb404963c1f0498ef2bc052245d5bfd02ab",
+    "code": 0,
+    "sec": 3.47,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/MeasureTheory/InvariantMeasures/SupportedLimits.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/MeasureTheory/InvariantMeasures/SupportedLimits.lean"
+    ],
+    "sha256": "af64ee5f1b39dcc5e82ba52ded1f256234d0eab4b76938ba3cdd490bea5ec6a0",
+    "code": 0,
+    "sec": 3.15,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/ChartRepresentative.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/ChartRepresentative.lean"
+    ],
+    "sha256": "e2c0d3d590bb00a34543599bbbd2f98668377d88c4a14d79d70348de47a4b69f",
+    "code": 0,
+    "sec": 5.41,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/ComparisonJets.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/ComparisonJets.lean"
+    ],
+    "sha256": "2eace7f6a95e41a73180076c3e0c74d00f1171bfad3219436c8586645cb9e19d",
+    "code": 0,
+    "sec": 5.12,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/ConjugateCovectors.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/ConjugateCovectors.lean"
+    ],
+    "sha256": "1960e04bdba7b02bb03107515df15af68a1961c09aeb53580ffab17cbede61a4",
+    "code": 0,
+    "sec": 4.38,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/CriticalTestDensity.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/CriticalTestDensity.lean"
+    ],
+    "sha256": "5aa07a12b3c70f67b15c902fae0292aae0706a8e974c27b9125ad527ba4a6a96",
+    "code": 0,
+    "sec": 4.94,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/DegenerateJacobi.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/DegenerateJacobi.lean"
+    ],
+    "sha256": "25025a1e419e64c193cbe84678262048d068d6a0c7da96b4585bcd0d801051f0",
+    "code": 0,
+    "sec": 4.92,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/ExceptionalParameters.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/ExceptionalParameters.lean"
+    ],
+    "sha256": "e81fc64d6f9ee5aa24c27acc331abb4d15bb063b2b63bae05f8fba00ee0f73a1",
+    "code": 0,
+    "sec": 4.41,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/FixedMetricRigidity.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/FixedMetricRigidity.lean"
+    ],
+    "sha256": "8f39aec5be27873994683be50653b9a3909652bdf5c962d6289f46d34470dc9f",
+    "code": 0,
+    "sec": 4.98,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/FourierContinuation.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/FourierContinuation.lean"
+    ],
+    "sha256": "316cd057fb4188139eb3a06ff15f29b7212acbc5dd0b15ba2125eb889878e6f0",
+    "code": 0,
+    "sec": 4.36,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/GenericApproximation.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/GenericApproximation.lean"
+    ],
+    "sha256": "b2085561c3edc3aa1683a76070b2984248fbf6fd27bfd904f9cc5a12af790d50",
+    "code": 0,
+    "sec": 5.03,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/GenericCriterion.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/GenericCriterion.lean"
+    ],
+    "sha256": "3337509f44f4509524418fa99900577ff731310f7f68dde87e8060dcf463bd2a",
+    "code": 0,
+    "sec": 5.12,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/GenericReturns.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/GenericReturns.lean"
+    ],
+    "sha256": "1b26a601476158e44253b34b4e0cd6ccb718b525b0b71c6d35e5889d721e675e",
+    "code": 0,
+    "sec": 6.83,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/GenericRigidity.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/GenericRigidity.lean"
+    ],
+    "sha256": "e9020867de03366f922632b3c8a9469df0b11d67c53a40ae0aa7c51f8fde4ee4",
+    "code": 0,
+    "sec": 5.46,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/GeodesicSegments.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/GeodesicSegments.lean"
+    ],
+    "sha256": "858873060396f5b0207d6e997a1c47b6576fd08037f62d02d1671553fef377c4",
+    "code": 0,
+    "sec": 7.63,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/LocalConstancy.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/LocalConstancy.lean"
+    ],
+    "sha256": "33fa7589de744ab2bc2d80fff70a8f1943a9f4e7aa34f2d5e3ab54edefd6c83c",
+    "code": 0,
+    "sec": 3.31,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/MarkedApproximation.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/MarkedApproximation.lean"
+    ],
+    "sha256": "b4cad4f3c7ee81465c027ab830184767a45c79ae19bb9ddfbee5cd8c02618ee9",
+    "code": 0,
+    "sec": 8.07,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/MixtureDensity.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/MixtureDensity.lean"
+    ],
+    "sha256": "95dd081215f3e794ed29989e52929a33902fec611cb89d09be73ecf5c8634e2d",
+    "code": 0,
+    "sec": 3.72,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/MixtureSeparation.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/MixtureSeparation.lean"
+    ],
+    "sha256": "703b0031bf6084267795b488ac7cf2884aa75d7b9fa91d5c0cc280d36a14d926",
+    "code": 0,
+    "sec": 3.72,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/MixtureTests.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/MixtureTests.lean"
+    ],
+    "sha256": "50c041fb97d09b967776885d227a362ffe8b8df53ac0871960475a7b63238e8d",
+    "code": 0,
+    "sec": 3.73,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Action.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Action.lean"
+    ],
+    "sha256": "04dedf43e1b28de804c00f2bc7af5c517c1147ca764e2f5efcda7aa3b27b3b4c",
+    "code": 0,
+    "sec": 4.05,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/AffineSlice.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/AffineSlice.lean"
+    ],
+    "sha256": "bb21872b1ad1d6ff1700b67912cf6f9bb0e9e7c727d6b4346e888f8bd41c9c5a",
+    "code": 0,
+    "sec": 4.77,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/BandDensity.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/BandDensity.lean"
+    ],
+    "sha256": "859285f304088a9aded0291d353538dbad198f05f9dbcb3920ae4bf9627473d2",
+    "code": 0,
+    "sec": 4.98,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/FamilyStep.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/FamilyStep.lean"
+    ],
+    "sha256": "c307e1f22a809c061aaf508ad6d20aa4693d4dbef652e3680ba3ced8499031aa",
+    "code": 0,
+    "sec": 4.5,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Iteration.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Iteration.lean"
+    ],
+    "sha256": "6357bb510aaf0ec40b3cb72fc2aecc76f37a23aff7f06340a100e6f5fb6ebfe7",
+    "code": 0,
+    "sec": 4.55,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/LocalIntegral.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/LocalIntegral.lean"
+    ],
+    "sha256": "ddaddddb66308d53b6f3071b7df9a00fcf6e3217ef193e088e337fb7a96ed164",
+    "code": 0,
+    "sec": 5.66,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Meeting.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Meeting.lean"
+    ],
+    "sha256": "5a18e56d25db9e072b0878ca520036891b5be857b6d84a077e26681e0f94e3c4",
+    "code": 0,
+    "sec": 4.88,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/NonAffine.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/NonAffine.lean"
+    ],
+    "sha256": "7d81588d730a9feab07123d21296176bf2994f991b2cfd2525d3fa6edb79d486",
+    "code": 0,
+    "sec": 5.4,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Observation.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Observation.lean"
+    ],
+    "sha256": "33df80f5f20697a99383e998be3251c81dbf9b531a8b60fc542a8ca070092250",
+    "code": 0,
+    "sec": 4.65,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Obstruction.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Obstruction.lean"
+    ],
+    "sha256": "8ce9ec36746da951f31b3db27d03f59d2e6277af57eca8bb13b616d0acb5ed56",
+    "code": 0,
+    "sec": 5.58,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/PairLimits.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/PairLimits.lean"
+    ],
+    "sha256": "09385548e5bd573c7ad34ba1f1384ea45d1f4342779448f5c8c627c2ebbf3bd4",
+    "code": 0,
+    "sec": 4.89,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/PairRelation.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/PairRelation.lean"
+    ],
+    "sha256": "0bf6630d2fdf24c2dd38091d851dec56670a7a744a89ee1b4e86790713cc0d0c",
+    "code": 0,
+    "sec": 5.44,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Seed.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Seed.lean"
+    ],
+    "sha256": "60869951691c717ddf666315c7fb87bfcd05cf3399ed096f74e7d8bf0e68a02b",
+    "code": 0,
+    "sec": 5.74,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/SeedPatch.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/SeedPatch.lean"
+    ],
+    "sha256": "40af9c28a4a7fba2be286f46df94f63c17326fbf841efb929fe5ebd269259f64",
+    "code": 0,
+    "sec": 5.03,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/SeedRecenter.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/SeedRecenter.lean"
+    ],
+    "sha256": "3074f12889632421c2ffc1a93bfa8d8812357b2b197595fbfb62ff593a4b9051",
+    "code": 0,
+    "sec": 6.2,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/SeedRecurrence.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/SeedRecurrence.lean"
+    ],
+    "sha256": "563b99ae411116e0f0e9d9df8e37a98a655eb6d465e940b93698f22c90eda0e0",
+    "code": 0,
+    "sec": 5.75,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/SmoothBranch.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/SmoothBranch.lean"
+    ],
+    "sha256": "1fe6ddcfbb0653468bfc90fd72978cf1eea3815a1f49a28d03ff9ac42efaad2d",
+    "code": 0,
+    "sec": 6.0,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Action.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Action.lean"
+    ],
+    "sha256": "3731377c5a40b8de380e98f60661b4c0e864f2515ac0f4d81104414428fa0466",
+    "code": 0,
+    "sec": 5.36,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Chart.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Chart.lean"
+    ],
+    "sha256": "300a01d8ee4c0f6f052558e40a5c88432a4dc507c66af3e2b4f846d992cfa01d",
+    "code": 0,
+    "sec": 4.91,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Coordinates.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Coordinates.lean"
+    ],
+    "sha256": "73194e37a77addef9a7bf7e31db3fd28683e134f448ec347c74df81aa46ef8d6",
+    "code": 0,
+    "sec": 4.95,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Deck.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Deck.lean"
+    ],
+    "sha256": "78aedd00e50924cba2acd0050ff7ee9a5a6bd65d7d02ed5a617daa345bec02da",
+    "code": 0,
+    "sec": 5.12,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Inverse.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Inverse.lean"
+    ],
+    "sha256": "75768433edae3f9ee22dd23f1e4a569765f5f1d4e8a7ebfe41615c3c726c8265",
+    "code": 0,
+    "sec": 4.94,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Levels.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Levels.lean"
+    ],
+    "sha256": "8959a7c8fecd04a059033232d44df2e8dfc633e87e088282028eb7ea4a23f896",
+    "code": 0,
+    "sec": 5.39,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Normalization.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Normalization.lean"
+    ],
+    "sha256": "c32e67f678576901fa80a64f3fb941fbc4ca532afe5178ddbea7e35d67a79660",
+    "code": 0,
+    "sec": 5.38,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Pairing.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Pairing.lean"
+    ],
+    "sha256": "2cfc39b9cc8f5d7da7c6498c78523f4a36ae3114f7dde50350054463164d274f",
+    "code": 0,
+    "sec": 4.62,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Panel.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Panel.lean"
+    ],
+    "sha256": "adfa0bc7e6f9d72d4640c4dc61a92a8c9f102d62d33ac919341c2d1f047777db",
+    "code": 0,
+    "sec": 4.63,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Phase.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Phase.lean"
+    ],
+    "sha256": "0013a6515a7e4823e11f416039b4c5cab7fb0c5bc8130df6c59f3be5db07f02e",
+    "code": 0,
+    "sec": 4.57,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Proof.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Proof.lean"
+    ],
+    "sha256": "5adc7be18e1d67bf23208bbbe28cfbb83a4c884fb154d9806ce544b564439e9a",
+    "code": 0,
+    "sec": 5.0,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Recurrence.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Recurrence.lean"
+    ],
+    "sha256": "40f0d486c019b2f09468201cbc274159ff9d3992b5b48d1e5d5050f7aaed6084",
+    "code": 0,
+    "sec": 5.11,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Returns.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Returns.lean"
+    ],
+    "sha256": "ffcecb1cdb91c8b4dba88fe168cfd54ee6e0b7644d2b6ac5586782d9e9163cf7",
+    "code": 0,
+    "sec": 4.82,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Section.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/Strip/Section.lean"
+    ],
+    "sha256": "fb94f247ac2c5919e862ea2b419b6ae603c62f5571640fdbc1468a3ff0aa60e5",
+    "code": 0,
+    "sec": 5.18,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/TorusDensity.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/TorusDensity.lean"
+    ],
+    "sha256": "8a4dde87a748002d8db1971aadf3d047dc9255b49bbc02b0400ddf26986a3528",
+    "code": 0,
+    "sec": 5.47,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/TorusRank.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/NoWidth/TorusRank.lean"
+    ],
+    "sha256": "6d98793b1011643fe96ade603e1ebb3d82fe4aeeb0bd14caefff647b78c7a546",
+    "code": 0,
+    "sec": 5.56,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/OpenReturns.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/OpenReturns.lean"
+    ],
+    "sha256": "6db20c9d628d6cd49f7d8360cc7ebda98d6d3e8098cc20e0d6ab8a3a082a5e1c",
+    "code": 0,
+    "sec": 5.31,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/OrientationCover.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/OrientationCover.lean"
+    ],
+    "sha256": "fb86f77ae6dcc4c096d7bdb91387339973d5a8f742efc081d38e85758236900e",
+    "code": 0,
+    "sec": 5.49,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/PeriodicDensity.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/PeriodicDensity.lean"
+    ],
+    "sha256": "c7cb7ee783fdd234b14079ed37cf90f373c706246a0edd298f8858e62f27ebb0",
+    "code": 0,
+    "sec": 3.36,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/PeriodicLift.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/PeriodicLift.lean"
+    ],
+    "sha256": "d17e490adc9b216d03cebc72be0d6b2a5ad138cc6a85e97abbd677903629d2a2",
+    "code": 0,
+    "sec": 4.85,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/PositivePart.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/PositivePart.lean"
+    ],
+    "sha256": "23aa6f53523c5e6fc918f57d7a813a7e4a78a1ee1df4d655a757132dc7f1f51c",
+    "code": 0,
+    "sec": 4.28,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/Proof.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/Proof.lean"
+    ],
+    "sha256": "169cb00d5aec0291be5eadd579bdaa5c0e15bdd7d5194b05a2ac6392296e5581",
+    "code": 0,
+    "sec": 5.69,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/Recovery.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/Recovery.lean"
+    ],
+    "sha256": "483217f369eddc6898d78302038cda6bdc0e39f7ec13f42f5bc22e34ef0b4dfd",
+    "code": 0,
+    "sec": 4.91,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/ReturnCover.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/ReturnCover.lean"
+    ],
+    "sha256": "a877d84023adf4d3f9194de668551c47729fdcaa790df4fe904e231a7511d18c",
+    "code": 0,
+    "sec": 5.24,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/ReturnCriterion.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/ReturnCriterion.lean"
+    ],
+    "sha256": "525bd50df689cc18adfa948d0746ce581b6ddf4fa4512e5a00d537ef1da03b1b",
+    "code": 0,
+    "sec": 4.51,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/ReturnGeometry.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/ReturnGeometry.lean"
+    ],
+    "sha256": "5183501d10a4a4f8be8156911838c6c4cf06a13e608f7d4eee3cb8229c132ab0",
+    "code": 0,
+    "sec": 4.74,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/ReturnReversal.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/ReturnReversal.lean"
+    ],
+    "sha256": "88725d44cc2547c71877089ce81f781d432171be27a912aab8a413d4f0b1f842",
+    "code": 0,
+    "sec": 4.52,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/RotatedTests.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/RotatedTests.lean"
+    ],
+    "sha256": "2a8b4682472ec239b7b863c4e757318095e2c7fa242e9ec2963387270bf3dfde",
+    "code": 0,
+    "sec": 5.35,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/ScalarCriterion.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/ScalarCriterion.lean"
+    ],
+    "sha256": "bff42260c1028375b46d82de9972bd1cc22baa8c12e28d65e6757449a85685ab",
+    "code": 0,
+    "sec": 5.93,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/SequenceProof.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/SequenceProof.lean"
+    ],
+    "sha256": "543b00cf12993d52a9b18066c1a2d5ebe1b561a69b938d43e58b7bd4cc069d11",
+    "code": 0,
+    "sec": 5.52,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/SingleTest.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/SingleTest.lean"
+    ],
+    "sha256": "b1fe0c24cf9483d97ed7a425e789dfe8d5b3decfc5c71e9c25b26fe5f33c0bca",
+    "code": 0,
+    "sec": 5.3,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/SingleTestDensity.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/SingleTestDensity.lean"
+    ],
+    "sha256": "b941ea08f9b83a0436c762db19749255fb86eed49980b53a3faef3f59459aa92",
+    "code": 0,
+    "sec": 4.86,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/SmoothCone.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/SmoothCone.lean"
+    ],
+    "sha256": "6b2e298c468a42d0f4491e2871ccea6aa8d9c03d6958e95d19fa068939f95a65",
+    "code": 0,
+    "sec": 5.47,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/SmoothRegularity.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/SmoothRegularity.lean"
+    ],
+    "sha256": "36c3efb6ca39b664792c43f56be99ef8f81c0441b8404e167e75f3ab6fef5996",
+    "code": 0,
+    "sec": 6.37,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/SupportBridge.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/SupportBridge.lean"
+    ],
+    "sha256": "4319ce8b36c283a5a7279fb15304bffb3094676edfef8b9f79241a5d76a49294",
+    "code": 0,
+    "sec": 6.06,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/SupportOnCover.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/SupportOnCover.lean"
+    ],
+    "sha256": "b5940542ef354afe45d145f833637f110c8969261b53028a7cb3422ef883ff22",
+    "code": 0,
+    "sec": 6.2,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Alternative/TransverseSection.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Alternative/TransverseSection.lean"
+    ],
+    "sha256": "21b88ed0066766aca7d410f1fb17065ff9fcbe7e8cca4663deb22f6db57b074d",
+    "code": 0,
+    "sec": 4.93,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Topology/ResidualHits.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Topology/ResidualHits.lean"
+    ],
+    "sha256": "8a6cf59d6a1f326d92021c0f5e02e612890d06c39c8144f62072729e51148691",
+    "code": 0,
+    "sec": 3.91,
+    "log": ""
+  },
+  {
+    "path": "Grassmannian/Paper/Theorem_1_3/Proof.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "Grassmannian/Paper/Theorem_1_3/Proof.lean"
+    ],
+    "sha256": "d6da97a67990798a9c5729c6e76330e3079e51c32673c99f80b2635b10258af6",
+    "code": 0,
+    "sec": 5.48,
+    "log": ""
+  },
+  {
+    "path": "../research/lean/PeriodicRigidity.lean",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j2",
+      "../research/lean/PeriodicRigidity.lean"
+    ],
+    "sha256": "d0c37416468a26043f539da2263f091765971e7c6bd84b49fa75d79ad6ccecb0",
+    "code": 0,
+    "sec": 6.05,
+    "log": "'Grassmannian.PeriodicRigidity.critical' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Grassmannian.PeriodicRigidity.periodic_dense' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Grassmannian.PeriodicRigidity.local_constancy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Grassmannian.PeriodicRigidity.constant_from_base' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  }
+]

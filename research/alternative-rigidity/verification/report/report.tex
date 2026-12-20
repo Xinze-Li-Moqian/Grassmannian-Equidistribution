@@ -1,0 +1,341 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=25mm,top=29mm,bottom=25mm,headheight=23pt,headsep=20pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{fontspec,xeCJK}
+\setCJKmainfont[Script=Default,BoldFont=FandolHei-Regular.otf,ItalicFont=FandolKai-Regular.otf]{FandolSong-Regular.otf}
+\setCJKsansfont[Script=Default,BoldFont=FandolHei-Bold.otf]{FandolHei-Regular.otf}
+\setCJKmonofont[Script=Default]{FandolFang-Regular.otf}
+\setmonofont[Scale=0.89]{lmmono10-regular.otf}
+\usepackage{xcolor,fancyhdr,enumitem}
+\definecolor{pine}{HTML}{146359}
+\definecolor{ink}{HTML}{142E39}
+\definecolor{muted}{HTML}{51696C}
+\definecolor{linecolour}{HTML}{B5CCC5}
+\usepackage[unicode,colorlinks,linkcolor=pine,urlcolor=pine,bookmarksopen]{hyperref}
+\hypersetup{pdftitle={Theorem 1.3 的两条证明},pdfsubject={闭曲面测地流与泛型测度刚性}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\color{muted}\sffamily\small 闭曲面上的测地流 \quad\textcolor{pine}{/}\quad 泛型测度刚性}
+\fancyhead[R]{\color{pine}\sffamily\small THEOREM 1.3}
+\fancyfoot[L]{\color{muted}\small\sffamily 数学研究报告 \quad 2026 年 12 月}
+\fancyfoot[R]{\color{pine}\sffamily\bfseries\thepage\ \textcolor{muted}{/ 10}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{linecolour}\leaders\hrule height 0.7pt\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.0pt}
+\setlength{\emergencystretch}{1em}
+\setlist[enumerate]{label=\textcolor{pine}{\sffamily\bfseries\arabic*.},leftmargin=2em,itemsep=5pt,topsep=5pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{5pt}\setlength{\parskip}{0pt}}
+\newcommand{\subhead}[1]{\par\addvspace{8pt}{\sffamily\bfseries\fontsize{13}{17}\selectfont\color{pine}#1\par}\nobreak\smallskip}
+\newcommand{\chaptertitle}[2]{%
+  \pdfbookmark[1]{#2}{part#1}%
+  {\sffamily\bfseries\fontsize{19}{26}\selectfont\color{ink}%
+   \textcolor{pine}{#1}\hspace{.75em}#2\par}\vspace{5pt}}
+\begin{document}
+\raggedbottom
+\fontsize{11.7bp}{18.4bp}\selectfont
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{2pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\pdfbookmark[0]{Theorem 1.3 的两条证明}{report}
+{\color{pine}\sffamily\bfseries\fontsize{22}{28}\selectfont Theorem 1.3 的两条证明\par}\vspace{9pt}
+\chaptertitle{01}{证明目标与核查结果}
+设 \(M\) 为闭连通光滑曲面，允许不可定向。给定光滑黎曼度量 \(g\)，记 \(S=S^gM\)，\(\pi:S\to M\) 为丛投影，\(\varphi_t\) 为测地流，\(X\) 为其生成元，\(R(x,v)=(x,-v)\)。令 \(m=d\mathrm A_g/\mathrm A_g\)，\(\ell=\bar\mu_g\)。可容许概率的定义为
+
+\[
+ \mathcal P_g=\{\mu\in\operatorname{Prob}(S):
+ (\varphi_t)_\#\mu=\mu\ (\forall t),\quad R_\#\mu=\mu,\quad \pi_\#\mu=m\}.
+\]
+
+\(\mathcal K_g\) 由完整测地线上出现一对共轭点的向量组成。足点可以远离这一对点。置 \(\mathcal C=\{g:\mathcal K_g\ne\varnothing\}\)。目标是在 \(\mathcal C\) 的同一个稠密 \(G_\delta\) 上证明
+
+\[
+ \mathcal P_g=\{\ell\},\qquad
+ \pi_\#\mu_N\rightharpoonup m\ \Longrightarrow\ \mu_N\rightharpoonup\ell .
+\]
+
+第二项对每列闭测地线成立，\(\mu_N\) 表示按长度加权、已做反向对称化的前缀平均。它没有断言存在这样一列底面等分布的闭测地线。这个量词差异允许两条证明使用不同的工具。
+
+\subhead{候选正文沿用底面序列}
+
+给定的路线成立。支撑定理把一列底面等分布的闭测地线变成共轭区域内的周期向量稠密性。返回映射在非退化不动点处迫使首积分的微分为零。一个常值胚就能决定整个分布。新的局部共形扰动只需把已有周期向量逼近成带非退化标记的向量。纸面证明使用 Li--Staffa 的曲面定理，Lean 的这一分支尚留此项输入。
+
+\subhead{独立证明从唯一性失败出发}
+
+另一条证明可以完全绕过底面等分布序列的存在性。如果唯一性失败，稠密临界点论证迫使某个共轭开片上根本没有周期向量。一个正则首积分会在那里产生共同频率的环面族。对两条轨道作同时观测，度量变分迫使中心环面的投影具有有界密度，这与共轭点矛盾。
+
+这一分支已在原始目标上通过 Lean 空内核重放，只用三个标准基础公理。下文先说明短证和两条证明共用的分析工具，再逐步解释双轨道论证。末页列出复验要点。
+
+\clearpage
+\chaptertitle{02}{一列闭轨如何控制整个共轭区域}
+\subhead{先取一个见证概率}
+
+以 \((p_j,T_j)\) 标记闭轨，\(T_j>0\) 且 \(\varphi_{T_j}p_j=p_j\)。允许同一轨道多次出现，也允许 \(T_j\) 是最小周期的整数倍。取
+
+\[
+ \lambda_j=\frac{1}{2T_j}\int_0^{T_j}
+   (\delta_{\varphi_t p_j}+\delta_{R\varphi_t p_j})\,dt,\qquad
+ \mu_N=\frac{\sum_{j=1}^N T_j\lambda_j}{\sum_{j=1}^N T_j}.
+\]
+
+每项 \(\lambda_j\) 都是概率。底面投影把正反两支送到同一条曲线，给出归一化弧长。由于 \(R\varphi_t=\varphi_{-t}R\)，周期积分在流移下不变，反向交换两支。
+
+暂取一列满足 \(\pi_\#\mu_N\rightharpoonup m\) 的闭轨。紧性给出子列 \(\mu_{N_i}\rightharpoonup\rho\)。分别把连续测试与固定时间流、反向和投影复合，即得 \(\rho\in\mathcal P_g\)。设 \(P=\operatorname{Per}(g)\)。每个 \(\mu_N\) 均由固定闭集 \(\overline P\) 承载，故
+
+\[
+ 1=\limsup_{i\to\infty}\mu_{N_i}(\overline P)\le \rho(\overline P)\le1.
+\]
+
+再用当前论文的 Proposition 3.1，
+
+\[
+ \mathcal K_g\subseteq\operatorname{supp}\rho\subseteq\overline P .
+\]
+
+因此每个非空共轭开片都含有周期向量。仅凭投影在底面满支撑，无从指定切向方向。关键正是把 §3 的支撑包含施于这个聚点。
+
+\subhead{三种量词不要混用}
+
+见证 \(\rho\) 的作用到此结束。证明唯一性时要重新取任意 \(\mu\in\mathcal P_g\)，不能要求它也由某列闭轨逼近。唯一性成立后，再对任意满足投影假设的序列使用紧性。如果整列不收敛到 \(\ell\)，就能选一条始终留在某个 \(\ell\) 的邻域之外的子列。再取弱极限便得到另一个可容许概率。
+
+这里没有使用本论文的 Theorem 1.1、Corollary 1.2 或 Theorem 1.3。短证用的是 Li--Staffa \textbf{另一篇文章}的 Theorem 1.1。光滑测试的一致逼近误差至多为 \(2\|f-f_\varepsilon\|_\infty\)。不能把弱收敛加强成所有开集上的质量收敛，可数条曲线像能同时包含在面积任意小的开集中。
+
+\clearpage
+\chaptertitle{03}{从分布得到可微的首积分}
+\subhead{正频分解}
+
+暂设 \(M\) 已定向，以 \(\ell\) 为参考密度。在定向正交标架中，角变量为 \(\theta\)，\(V=\partial_\theta\)。采用复双线性测试约定，\(\mu_k(\psi)=\mu(\psi_{-k})\)。对任意可容许 \(\mu\)，投影给 \(\mu_0=1\)，反向使全部奇模消失。光滑测试的角模在每个光滑半范数下快速衰减，故分布级数有意义，
+
+\[
+ u=\sum_{k\ge1}\mu_k,\qquad u_0=u_1=0,\qquad
+ \mu=1+2\operatorname{Re}u .
+\]
+
+测地向量场只把模数移动一阶。正部从 \(k=2\) 开始，\(Xu\) 的频率严格为正，\(X\bar u\) 的频率严格为负。由 \(X\mu=0\) 得 \(Xu=0\)。对沿流输运的测试函数求导，就有分布意义的有限时间不变性。
+
+\subhead{共轭点为何消除奇性}
+
+Bohr--Lefeuvre--Paternain 刊本第 19 页 Corollary 4.2 适用于闭定向曲面上的复值不变分布，要求第零、第一模光滑。这里二者都为零。该推论在本文的连通假设下也已经独立形式化。它给出 \(u\) 在 \(\mathcal K_g\) 上光滑。候选稿还给了独立推导。
+
+流盒内写 \(X=\partial_r\)，横坐标为 \(x\)，参考密度为 \(b(x)\,dr\,dx\)。弱方程使 \(u=h(x)\)。固定 \(z\in\mathcal K_g\)，给定非零横向余向量 \(\xi\)，以 \(x_t=x\circ\varphi_{-t}\) 记输运坐标，则
+
+\[
+ j(t)=\langle \xi,\partial_\theta x_t(\varphi_tz)\rangle
+     =\big\langle (dx_z)^*\xi,(D_z\varphi_t)^{-1}V(\varphi_tz)\big\rangle
+\]
+
+满足标量 Jacobi 方程。其初值和初导数由 \(V\) 和 \([X,V]\) 给出。二者模去流向后张成横向空间，故解不恒为零。§3 的三个时刻中必有一个使它为负。单位余向量的紧性给出一致余量，缩小流盒后可让 \(j\le-c|\xi|\)。对所有正模同时有
+
+\[
+ \partial_\theta(k\theta-\langle\xi,x_t\rangle)\ge k+c|\xi|.
+\]
+
+条件概率的模系数 \(a_k(y)\) 几乎处处满足 \(|a_k|\le1\)。仅对角变量分部积分 \(N\) 次，不会微分这些底面系数。求和后截断 Fourier 变换为 \(O((1+|\xi|)^{1-N})\)，任意 \(N\ge2\) 都成立。由反演得到光滑代表。此时可把 \(Xu=0\) 作为逐点等式，在流不变的 \(\mathcal K_g\) 内沿轨积分。
+
+\clearpage
+\chaptertitle{04}{一个非退化返回给出什么}
+\subhead{不动点只给一阶条件}
+
+取 \(T>0\) 使 \(\varphi_Tp=p\)，在 \(p\) 处取横截盘 \(\Sigma\)。隐函数定理给出定义在盘内 \(p\) 的某邻域上的光滑命中时间 \(\tau\)，它靠近 \(T\)，无需是首次返回时间。置 \(\Phi(z)=\varphi_{\tau(z)}z\)。对切向量 \(\zeta\in T_p\Sigma\)，
+
+\[
+ D_p\Phi(\zeta)=D_p\varphi_T(\zeta)+X(p)\,d\tau_p(\zeta).
+\]
+
+故在模去流向的商空间中，横向导数与截面的选择无关。设 \(h\) 为光滑首积分，\(f=h|_\Sigma\)。对 \(f\circ\Phi=f\) 在 \(p\) 求实微分，
+
+\[
+ df_p\circ(D_p\Phi-I)=0 .
+\]
+
+若 \(1\) 不是乘子，则 \(df_p=0\)。再用 \(dh_p(X)=0\) 和 \(T_pS=T_p\Sigma\oplus\mathbb RX(p)\)，得到 \(dh_p=0\)。例如 \((x,y)\mapsto(x/2,2y)\) 保持 \(xy\)，原点处微分确为零，函数却不是常数。
+
+令 \(\mathcal D_g\) 为至少有一个这种返回的向量。若某个非空共轭开片 \(W\subseteq\overline{\mathcal D_g}\)，由微分连续性，\(dh=0\) 于 \(W\)。只需一个小坐标球得到常值胚。把附近周期向量沿流投到公共横截盘也可以。各点的返回时间可以不同，不能推成同一个映射的不动点稠密。
+
+\subhead{不可定向曲面的两个易错点}
+
+在连通定向双盖上使用拉回度量，将 \(\mu\) 在每对原像上等权提升。流和反向给出对应纤维间的双射，面积也加倍，故提升后仍可容许。局部等距保持完整测地线的共轭性。
+
+楼下返回 \(T\) 在楼上可能需要 \(2T\) 才闭合。原导数可以有乘子 \(-1\)，平方后就出现 \(1\)。不能直接把一个非退化标记提升成非退化标记。改在楼下均匀覆盖的小球中比较楼上正部的两支 \(h_1,h_2\)。若两支处处相同就保留原球。若有一点不同，就缩小到两支值域不交。轨道两端都在这个球时，第一支的值不变，即使轨道中途离开小球。楼下求导给出楼上的常值胚。最终把归一化 Liouville 概率推回即可。
+
+\clearpage
+\chaptertitle{05}{泛型逼近和单侧延拓}
+\subhead{保留一条参数化闭轨}
+
+沿给定的闭测地线 \(\gamma\) 选择光滑函数 \(a\)，在整条轨迹上为零，且在一段上 \(da\ne0\)。有限条嵌入紧弧覆盖曲线像，其中至少一条有非空相对内部。在这条弧的相对内部避开端点，选取局部横向定义函数再乘截断即可。
+
+令 \(g_s=e^{2sa^2}g\)。沿轨迹度量及一阶导数保持不变，仍为同一单位速测地线。沿线高斯曲率变为 \(K_g-sb\)，其中 \(b=2|da|_g^2\ge0\)。若返回退化，就存在非零的法向 Jacobi 数据，在平行标架中走一圈后同时乘以 \(+1\) 或 \(-1\)。故有非零标量解
+
+\[
+ j_s''+(K_g\circ\gamma-sb)j_s=0,\qquad
+ (j_s,j_s')(2T)=(j_s,j_s')(0).
+\]
+
+对于两个不同的例外参数 \(s,r\)，Wronskian 的边界项相消，
+
+\[
+ (s-r)\int_0^{2T} b j_s j_r\,dt=0.
+\]
+
+\(\sqrt b\,j_s\) 非零且两两正交。可分的 \(L^2\) 空间至多容纳可数个这样的向量。因而任意小的扰动就能使指定标记非退化。
+
+径向识别到固定参考丛。对可数基中的 \(B\)，存在非退化标记落入 \(B\) 的度量构成开集 \(\mathcal U_B\)，因为非退化固定点可延续。避开这些开集的全部边界。若原度量有周期向量落在 \(B\)，上述扰动给出 \(g\in\overline{\mathcal U_B}\)，故 \(g\in\mathcal U_B\)。与 Li--Staffa 的残余集相交，再限制到开集 \(\mathcal C\)，得到 \(\mathcal K_g\subseteq\overline{\mathcal D_g}\)。
+
+\subhead{从常值胚返回分布}
+
+以 \(R_t^V\) 表示纤维旋转。取 \(w=u-c\) 和 \(W=S\setminus\operatorname{supp}w\)。对支撑紧含于 \(W\) 的光滑测试，函数 \(H(t)=w(\psi\circ R^V_{-t})\) 只含非负频率，系数绝对可和，并且在零附近一段弧上消失。用该弧的有限个平移覆盖圆周。相应的 \(N\) 个平移函数之积恒零。若 \(a_n\) 是第一个非零系数，乘积在频率 \(Nn\) 处的系数等于 \(a_n^N e^{in\sum t_j}\ne0\)，矛盾。故 \(W\) 对所有纤维旋转不变。流和两端旋转可连接任意两个单位向量，于是 \(u=c\) 全局成立。零模给 \(c=0\)，而 \(\mu=\ell\)。
+
+\clearpage
+\chaptertitle{06}{另一条路线从无周期开片出发}
+双轨道证明先选取两项泛型性质。第一项仍是 \(P\subseteq\overline{\mathcal D_g}\)。第二项关心同时观察两条轨道所能看到的极限，下一页将说明。两项都在给定开片、函数或测度之前选定。
+
+若唯一性失败，\(\mathcal K_g\) 就不可能包含于 \(\overline{\mathcal D_g}\)。它在该闭包外有一个非空开片，其中没有周期向量。非 Liouville 可容许概率的正部在那里不可能有常值胚。在适当的覆盖分支上取实部或虚部，缩小开片得到一个实函数 \(H\)，满足 \(dH\ne0\)。同一轨道的两个端点若均在片中，则两端的 \(H\) 值相等。
+
+\subhead{两次复现产生两个周期方向}
+
+Liouville 概率有限且对开集赋正质量。Poincaré 复现定理给出片内复现点 \(p\)。在经过 \(p\) 的横截盘上取坐标 \((u,c)\)，其中 \(c=H-H(p)\)。把接触形式写为
+
+\[
+ \alpha=dt+a(u,c)\,du+b(u,c)\,dc.
+\]
+
+\(d\alpha\) 在盘上非退化。令 \(K=\int_0^u a(v,c)\,dv+cb(0,0)\)，改用 \(t'=t+K,\ s=b-\partial_cK\)，即得 \(\alpha=dt'+s\,dc\)。从新盘 \(\sigma(s,c)\) 沿流延伸，写 \(F_0(t,s,c)=\varphi_t\sigma(s,c)\)。这是全实时间条带上的局部微分同胚，未假设全局单射。
+
+取 \(T_n\to\infty\) 使 \(\varphi_{T_n}p\to p\)，在局部逆中写成 \(F_0(t_n,s_n,0)\)。令 \(P_n=T_n-t_n,\ q_n=-s_n\)。无周期性给 \(q_n\ne0\)，而 \(q_n/P_n\to0\)。选两个线性独立的回归向量，记其随 \(c\) 的光滑延拓为 \((P_j(c),q_j(c))\)，\(j=1,2\)。端点不变性和接触形式给出
+
+\[
+ F_0(t+P_j(c),s+q_j(c),c)=F_0(t,s,c),\qquad P_j'=-q_j .
+\]
+
+局部返回保持 \(c\)，拉回接触形式后，时间校正对 \(s\) 的偏导为零，故横向位移与 \(s\) 无关。等式在共同定义区间内既开又闭。这说明条带的两边可以粘合，完整证明见英文附记 Proposition 2.1。
+
+\clearpage
+\chaptertitle{07}{为什么需要同时观察两条轨道}
+\subhead{共同角速度}
+
+记 \(P=(P_1,P_2)\)，\(q=(q_1,q_2)\)。两个回归的横向位移足够小，基本方形有一个略大的邻域仍在条带内。经上述粘合得到从 \(\mathbb T^2\times(-r,r)\) 出发的局部微分同胚 \(F\)。每层上由 \(P\omega=1,\ q\omega=0\) 决定平移速度。
+
+各层斜率无理，否则出现周期轨道。斜率连续，因而常值。又由 \(P'=-q\) 得 \(P\omega'=0\)，而 \(\omega'\) 平行于 \(\omega\)，故 \(\omega'=0\)。因 \(q_2(0)\ne0\)，有 \(P_2'(0)=-q_2(0)\ne0\)。以 \(I=P_2(c)-P_2(0)\) 作层参数，则
+
+\[
+ \varphi_tF(\theta,I)=F(\theta+t\omega,I),\qquad
+ F^*\alpha=(A+IC)\,d\theta .
+\]
+
+后一等式对所有切向量成立。计算 \(d(P(c)\theta)+q(c)\theta\,dc\) 时，含 \(dc\) 的两项恰好抵消。后面要对跨层位移求接触配对，只有每层的限制公式不够。
+
+\subhead{共同时间的闭极限性质}
+
+在参考单位丛 \(S_*\) 上，以 \(\Phi^g_t\) 记径向识别后的流。考虑
+
+\[
+ \mathcal R(g)=\{(x,y,\Phi_t^gx,\Phi_t^gy): x,y\in S_*,\ t\in\mathbb R\}.
+\]
+
+对 \(S_*^4\) 的每个基开集，命中它的度量集合是开集。一个固定的有限时间和两个初值便见证这次命中。取可数基，避开上述开集的边界。对剩余度量，若 \(g_n\to g\)，\(a_n\in\mathcal R(g_n)\) 且 \(a_n\to a\)，则 \(a\in\overline{\mathcal R(g)}\)。时间可以随 \(n\) 无界增长。
+
+固定带内两个初值 \(a,a'\)。对未扰动流，初值可由局部逆提升，所有邻层又有相同频率。故极限观测的两个终点形如 \(F(a+c),F(a'+c)\)，共用一个环面平移 \(c\)。只观察一条轨道时，这两个平移可以独立变化。
+
+即使 \(F\) 有多重参数化，同一层中给出相同像的两点在共同平移后仍给出相同像。取极限平移，再把两点各自送回同一局部逆图，就能比较足够小的实位移。这一步排除了把不同格点代表当作小误差的可能。
+
+\clearpage
+\chaptertitle{08}{共形变分怎样迫使平均值仿射}
+暂取任意光滑实底面函数 \(f\)，置 \(g_s=e^{2sf}g\)，以 \(\Psi_t^s\) 记识别回原丛的测地流。令 \(v=(\omega,0)\)，\(\beta(I)=A+IC\)。在一个紧子带上，时间一映射有一致的小位移表示
+
+\[
+ \Psi_1^sF(a)=F(a+v+sZ_s(a)),\qquad Z_s\longrightarrow Z .
+\]
+
+这里用 \(a+v\) 附近的局部逆，位移在 \(s=0\) 时为零。对 \(s\) 的导数作平均，再用紧性就得到一致收敛。记 \(\gamma_s(t)=\pi\Psi_t^sF(a)\)。一方面 \(g\) 下的速度平方为 \(e^{-2sf(\gamma_s)}\)，另一方面在 \(s=0\) 的能量一阶变分只留下终点项。于是
+
+\[
+ \beta(I)Z^\theta(\theta,I)
+       =-\int_0^1 f(\pi F(\theta+t\omega,I))\,dt .
+\]
+
+\subhead{先固定总扰动尺度，再增加迭代次数}
+
+取小的 \(L>0\)，令 \(s=L/n\)。用 \(w_k\) 表示相对未扰动平移的累计位移。若 \(\|Z_s\|\le K\)，则
+
+\[
+ w_0=0,\quad w_{k+1}=w_k+sZ_s(a+kv+w_k),\qquad
+ \|w_k\|\le ksK\le LK\quad (k\le n).
+\]
+
+选择 \(L\) 使所有步骤仍在较大子带内。对两个固定初值取任何收敛子列，同时提取 \(n\omega\) 模格点的极限。上一页的共同平移和小位移唯一性给出 \(w_n(a)-w_n(a')\to0\)。
+
+设 \(A_n(a)=n^{-1}\sum_{k<n}Z(a+kv)\)，\(m_Z\) 为一致连续模。逐步求和得
+
+\[
+ \left\|w_n(a)/L-A_n(a)\right\|
+ \le \|Z_{L/n}-Z\|_\infty +m_Z(LK).
+\]
+
+先取 \(n\to\infty\)，再令 \(L\downarrow0\)，得到 \(A_n(a)-A_n(a')\to0\)。把初值取成 \((\theta,I)\) 与 \((\theta,0)\)，再对 \(\theta\) 作 Haar 积分。平移不变性和控制收敛给出 \(\int Z(\theta,I)\,d\theta\) 与 \(I\) 无关。故底面测试均值等于 \(-\beta(I)\int Z^\theta(\theta,0)\,d\theta\)，为仿射函数。这里无需假设时间一映射遍历。
+
+\clearpage
+\chaptertitle{09}{共轭点如何排除这种环面族}
+\subhead{仿射性给出有界投影密度}
+
+置 \(\Pi_I(\theta)=\pi F(\theta,I)\)，以 \(d\theta\) 记环面 Haar 概率。在足够小的对称区间上对仿射函数取平均，恒得中心值。因此对每个光滑实测试 \(f\)，
+
+\[
+ \int_{\mathbb T^2} f\circ\Pi_0\,d\theta
+ =\frac{1}{2r_0}\int_{-r_0}^{r_0}\int_{\mathbb T^2}
+        f\circ\Pi_I\,d\theta\,dI .
+\]
+
+光滑测试确定概率。右边是把紧三维子带上的归一化体积先经 \(F\) 前推，再投影到底面。用有限个局部单射图覆盖该子带，每个小图内体积 Jacobian 都有正下界。对各片的密度上界求和，再利用 \(\pi_\#\ell=m\)，可得
+
+\[
+                   (\Pi_0)_\#d\theta\le C_0 m .
+\]
+
+这一估计允许多重覆盖。它对所有 Borel 集成立，特别适用于一个小闭圆盘的像。
+
+\subhead{同一投影必在某处降秩}
+
+取 \(\eta\) 不平行于 \(\omega\)。曲面上的双参数映射 \(\Pi_0(t\omega+s\eta)\) 给出单位速测地线变分。一方向的导数为速度，另一方向导数是 Jacobi 场。在沿中心轨道的平行法向标架中记其法向分量为 \(y\)。由共轭性，另有非平凡标量解 \(j\) 在两个不同时刻为零。若 \(y\) 从不为零，
+
+\[
+                   (j/y)'=(j'y-jy')/y^2
+\]
+
+的分子常值。比值或者严格单调，或者恒定，都与 \(j\) 的两个零点和非平凡性矛盾。故 \(y\) 有零点，此时 \(d\Pi_0\) 的像为一条直线。
+
+以降秩点为中心取半径 \(\rho\) 的闭圆盘 \(D_\rho\)。其 Haar 质量至少为 \(c\rho^2\)。由可微性，像在局部坐标中落入长 \(O(\rho)\)、宽 \(o(\rho)\) 的矩形，故面积为 \(o(\rho^2)\)。把有界密度估计应用于 \(\Pi_0(D_\rho)\)，即得矛盾。这里仅需排除有界密度，不必证明存在奇异部分。
+
+由此，满足端点不变性的光滑函数在每个共轭开片上局部常值。回到正 Fourier 部分和定向双盖，依前述传播即得唯一性及全序列收敛。
+
+\clearpage
+\chaptertitle{10}{作者复验与选稿建议}
+\subhead{先检查四个可能的误推}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{一个返回有乘子 \(-1\)。} 该返回可非退化，而二次返回可能退化。环面度量 \(dr^2+a(r)^2d\theta^2\)，\(a(r)=(3+\cos 2r)/8\)，给出具体例子。\(r=0\) 平行圈长度为 \(\pi\)，沿线曲率为 1，法向返回为 \(-I\)。
+\item
+  \textbf{在开片内只知 \(Xh=0\)。} 流盒中任何横向函数都满足此式。轨道离开再回到开片时可能改变值，故局部首积分定理保留端点不变性。
+\item
+  \textbf{无理斜率与时间一映射。} 速度 \((1,\sqrt2)\) 的连续流在标准环面上稠密。整数时间平移保持第一坐标。证明用 Haar 积分，避免误用离散遍历性。
+\item
+  \textbf{有一条横截同宿轨。} 马蹄中的周期点稠密未给出开片内周期点稠密。原 Proposition 4.4 的解析度量判据仍有独立用途。
+\end{enumerate}
+
+\subhead{形式验证的读法}
+
+\texttt{theorem13\_alternative} 是双轨道路线。它与原入口的全部 15 个参数和两个宇宙层级一致。主定理及稠密集推论在空环境中经 Lean 内核联合重放，只用 \texttt{propext}、\texttt{Classical.choice}、\texttt{Quot.sound}。仅复制所需的 305 个项目模块即可独立构建这一入口。
+
+\texttt{theorem13\_of\_liStaffa} 把光滑测试等分布写成明确前提。\texttt{theorem13\_via\_liStaffa} 实例化原项目的文献登记，仍依赖一处 \texttt{sorryAx}。旧 \texttt{theorem13} 保留八项输入。这三个入口的证明义务须分别统计。单独的 \texttt{StatementAudit.lean} 还核对了测度等式、弱收敛及积分分母。
+
+附记第 6 节还核验了一项加强。对于闭连通定向曲面，任意复不变分布的第零、第一模光滑就足以排除共轭区域内的奇性。泛型时，可逆不变概率由底面投影唯一确定。对任意底面概率，这只保证至多一个原像。
+
+\subhead{选稿}
+
+建议正文优先采用底面序列短证。它直接利用 §3，且论文其余部分仍需底面序列的存在性。建议将原 Proposition 4.4 及其解析局部论证留作附录候选，双轨道证明单列研究附记。若作者更重视 1.3 独立于等分布存在性，可改以附记为主。两种版本均保存在研究目录中，正式论文未动。
+
+查文献时可先读 \texttt{external-obligations.md}。逐项证明见 \texttt{formalization-status.md}，运行记录见 \texttt{verification/}。附记的 Theorem 1.1 是局部首积分定理，Corollary 5.1 才对应原论文 Theorem 1.3。
+
+\end{document}

@@ -1,0 +1,47 @@
+def indexed(path,pat):
+ t=path.read_text()
+ result={}
+ for q in re.finditer(pat,t,re.S):
+  k=re.search(r'\\label\{([^}]+)\}',q[0])[1]
+  assert k not in result
+  result[k]=(q[1],q[0])
+ return result
+def current_form(t):
+ t=t.replace(r'i(c,C_g)',r'i(\CountingCurrent{c},C_g)')
+ t=t.replace('C_g',r'\LiouvilleCurrent{g}').replace('C_h',r'\LiouvilleCurrent{h}')
+ t=t.replace('w_nc_n',r'w_n\CountingCurrent{c_n}')
+ return re.sub(r'\s+', '',t)
+envs=[]
+eqs=[]
+for kind,pat,store_ in [('statements',r'\\begin\{(theorem|lemma|definition|proposition|corollary|remark|notation)\}.*?\\end\{\1\}',envs),('equations',r'\\begin\{(equation)\}.*?\\end\{\1\}',eqs)]:
+ for i,u in us.items():
+  f=u['source']
+  a,b=[indexed(d/f,pat) for d in [S,R]]
+  assert list(a)==[k for k in b if k in a]
+  for k,(cl,t) in b.items():
+   if k in a:assert a[k][0]==cl
+   else:assert k in added and cl=='definition'
+   b0=a.get(k,('',''))[1]
+   note='逐字保留'
+   if not b0:
+    note='独立编号定义'
+   elif b0!=t:
+    if k=='def:currents':
+     note='补全端点对空间、群作用、有序对与弱拓扑'
+    elif k=='prop:angular':
+     assert current_form(b0.replace('where the second limit uses','where the first limit is in the space of currents and the second uses'))==current_form(t),k
+     note='分清流与轨道测度的两种极限'
+    elif k=='eq:crofton-density':
+     assert current_form(b0)==current_form(t.replace(r'\dd\LiouvilleCurrent{g}','').replace('=','',1))
+     note='标出横截测度，密度和角域逐项保留'
+    else:
+     assert current_form(b0)==current_form(t),(k,b0,t)
+     note='流的符号等价替换'
+   store_.append(dict(unit=i,kind=cl,label=k,before_number=old.get(k,{}).get('number',''),number=new[k]['number'],page=new[k]['page'],check=note,original=b0,final=t))
+ save(F/(kind+'.csv'),store_)
+ print(kind,len(store_),Counter(e['check'] for e in store_))
+assert len(envs)==38 and len(eqs)==26
+assert {e['label'] for e in envs if e['original']!=e['final']}==added|{'def:currents','prop:angular','lem:length-bound'}
+assert {e['label'] for e in eqs if e['original']!=e['final']}=={'eq:crofton-density','eq:crofton','eq:length-current','eq:length-bound','eq:conformal-bound'}
+assert all(t['original']==t['final'] for t in envs if t['kind']=='theorem')
+

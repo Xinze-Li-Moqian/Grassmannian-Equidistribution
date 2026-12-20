@@ -1,0 +1,14 @@
+{
+  "graph_declarations": 132401,
+  "named_targets": 159,
+  "extension_declarations": 870,
+  "direct_admissions_in_extensions": 0,
+  "extension_axioms": 0,
+  "reachable_admitted_inputs": [
+    "Grassmannian.Surfaces.externalBonahon",
+    "Grassmannian.Surfaces.externalLiStaffa"
+  ],
+  "warnings_in_extension_log": 0,
+  "historical_replay": "pass",
+  "transitive_audit": "pass"
+}

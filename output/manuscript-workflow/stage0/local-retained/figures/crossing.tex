@@ -1,0 +1,70 @@
+% The arrows on the orbit tails denote transport to D.
+% Left: both ends of the unfolded orbit are represented in the same section.
+\begingroup
+\definecolor{ContBlue}{HTML}{265A86}
+\definecolor{ContRed}{HTML}{AA433B}
+\definecolor{ContGreen}{HTML}{246B63}
+\definecolor{ContMint}{HTML}{8BBEAE}
+\begin{tikzpicture}[x=1bp,y=1bp,line cap=round,line join=round,font=\footnotesize,inner sep=1bp,
+  ptmark/.style={circle,inner sep=0pt,fill=black,draw=white,minimum size=3.7bp,line width=.4bp},
+  panel/.style={anchor=base},
+  plane/.style={top color=ContMint!16,bottom color=ContMint!50,draw=ContGreen,line width=.56bp},
+  stab/.style={ContBlue,line width=1.02bp}, unst/.style={ContRed,line width=1.02bp}]
+ \begin{scope}
+  % A section through z, with two short arcs of the local manifolds.
+  \shadedraw[plane] (14,1)--(86,19)--(103,116)--(31,98)--cycle;
+  \node[ContGreen] at (76,27) {$\Sigma$};
+  \coordinate (Z) at (59,59);
+  \coordinate (A) at (74,88);
+  \coordinate (B) at (78,54);
+  \coordinate (Q) at (192,55);
+  \draw[unst] (42,14) ..controls (50,36) and (55,48)..(Z)
+    ..controls (63,70) and (70,81)..(A) ..controls (78,95) and (80,101)..(83,105);
+  \draw[stab] (29,66)..controls (41,65) and (50,62)..(Z)
+    ..controls (68,56) and (73,55)..(B) --(88,52);
+  \node[ContBlue,left=2bp] at (23,66) {$W^s_{\mathrm{loc}}(z)$};
+  \node[ContRed] at (50,88) {$W^u_{\mathrm{loc}}(z)$};
+  \node[ptmark] at (Z) {};
+  \node[above left=3.7bp] at (Z) {$z$};
+  \draw[unst,-latex] (A)..controls (98,96) and (119,115.25)..(145.75,110);
+  \draw[unst] (145.75,110)..controls (171,104.75) and (192,89.5)..(Q);
+  \draw[stab,-latex] (B)..controls (88,20) and (127.25,7)..(150.375,7.625);
+  \draw[stab] (150.375,7.625)..controls (173.5,8.25) and (192,25)..(Q);
+  \node[above=3bp,ContRed] at (134,113) {forward};
+  \node[below=3bp,ContBlue] at (141,6) {backward};
+  \foreach \n in {A,B}\node[ptmark] at (\n){};
+  \shadedraw[plane,fill opacity=.84] (192,55) ellipse (35bp and 15bp);
+  \draw[stab] (162,54) .. controls (174,57) and (183,56)..(Q)
+                     .. controls (201,54) and (211,53)..(222,56);
+  \draw[unst] (181,42.5)--(203,67.5);
+  \node[ptmark] at (Q) {};
+  \node[above left=1bp] at (Q) {$q$};
+  \node[ContGreen] at (221,71) {$D$};
+  \node[panel] at (109,-16) {(a) Finite-time transport to $D$};
+ \end{scope}
+ \begin{scope}[shift={(337,58)}]
+  \shadedraw[plane] (0,0) ellipse (68bp and 52bp);
+  \node[ContGreen] at (62,35) {$D$};
+  % The original crossing is at the center of D in both views.
+  \draw[stab,dash pattern=on 3bp off 2bp,line width=.86bp]
+    (-61,-6)..controls (-41,6) and (-19,4)..(0,0)
+      ..controls (19,-4) and (43,-6)..(61,4);
+  \draw[unst,dash pattern=on 3bp off 2bp,line width=.86bp]
+    (-20,-45)..controls (-18,-27) and (-9,-19)..(0,0)
+      ..controls (9,19) and (10,30)..(20,46);
+  \draw[stab] (-57,9)..controls (-37,20) and (-8,19)..(14,14)
+     ..controls (36,9) and (48,16)..(59,21);
+  \draw[unst] (-3,-47)..controls (-2,-20) and (5,-4)..(14,14)
+     ..controls (23,32) and (28,35)..(36,40);
+  \node[ptmark] at (0,0){};
+  \node[above left=1.7bp] at (0,0) {$q$};
+  \node[ptmark] at (14,14){};
+  \node[below right=2.4bp] at (14,14) {$q_h$};
+  \node[left,ContBlue] at (-70,10) {$a_h$};
+  \node[left,ContBlue] at (-70,-7) {$a_g$};
+  \node[above,ContRed] at (20,51) {$b_g$};
+  \node[above,ContRed] at (39,45) {$b_h$};
+  \node[panel] at (0,-74) {(b) Persistence of the crossing};
+ \end{scope}
+\end{tikzpicture}%
+\endgroup

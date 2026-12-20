@@ -1,0 +1,185 @@
+﻿unit,part,source,old_paragraph,new_paragraph,old_lines,new_lines,action,reason,old,new
+U006,1,sections/03-conjugate-points/10-jacobi.tex,1,1,1–14,1–14,保留,已核对照版本与定稿，段落和源码一致。,"\subsection{Conjugate points and positive dependence}\label{sec:jacobi}
+If $\mu\in\mathcal P_g$ and $z\notin\supp\mu$, flow invariance
+keeps the whole orbit of $z$ outside $\supp\mu$. On an oriented
+surface we shall construct an invariant distribution whose
+angular derivative is strictly negative on the open complement
+of $\supp\mu$. The obstruction
+to such a sign along a geodesic with conjugate points comes
+from the normal Jacobi equation
+\begin{equation}\label{eq:jacobi}
+ w''(r)+K_g(\gamma_z(r))w(r)=0,
+\end{equation}
+where $K_g$ denotes the Gaussian curvature of $g$. For $s\in\R$,
+let $A_{z,s}$ and $B_{z,s}$ be the solutions with initial data
+$(w(s),w'(s))=(1,0)$ and $(0,1)$, respectively.","\subsection{Conjugate points and positive dependence}\label{sec:jacobi}
+If $\mu\in\mathcal P_g$ and $z\notin\supp\mu$, flow invariance
+keeps the whole orbit of $z$ outside $\supp\mu$. On an oriented
+surface we shall construct an invariant distribution whose
+angular derivative is strictly negative on the open complement
+of $\supp\mu$. The obstruction
+to such a sign along a geodesic with conjugate points comes
+from the normal Jacobi equation
+\begin{equation}\label{eq:jacobi}
+ w''(r)+K_g(\gamma_z(r))w(r)=0,
+\end{equation}
+where $K_g$ denotes the Gaussian curvature of $g$. For $s\in\R$,
+let $A_{z,s}$ and $B_{z,s}$ be the solutions with initial data
+$(w(s),w'(s))=(1,0)$ and $(0,1)$, respectively."
+U006,2,sections/03-conjugate-points/10-jacobi.tex,2,2,16–29,16–29,保留,已核对照版本与定稿，段落和源码一致。,"The following argument does not require an orientation of $M$.
+Choose a parallel unit normal $N$ along $\gamma_z$ on $\R$.
+Rotating $\dot\gamma_z(s)$ towards $N(s)$ while fixing $\gamma_z(s)$
+gives the Jacobi field $B_{z,s}N$. Thus the times conjugate to $s$
+are precisely the other zeros of $B_{z,s}$. Even for a one-sided
+closed geodesic we need no periodicity of $N$. Since $B_{z,s}$
+is positive just after $s$ and its zeros are simple, we have
+\begin{equation}\label{eq:conjugate-sign}
+ z\in\mathcal K_g\quad\Longleftrightarrow\quad
+ B_{z,s}(T)<0\quad\text{for some }s<T.
+\end{equation}
+As in the proof of Lemma~\ref{lem:conjugate-open}, the strict
+inequality persists at the same times under small changes of $z$
+and small $C^2$ changes of $g$.","The following argument does not require an orientation of $M$.
+Choose a parallel unit normal $N$ along $\gamma_z$ on $\R$.
+Rotating $\dot\gamma_z(s)$ towards $N(s)$ while fixing $\gamma_z(s)$
+gives the Jacobi field $B_{z,s}N$. Thus the times conjugate to $s$
+are precisely the other zeros of $B_{z,s}$. Even for a one-sided
+closed geodesic we need no periodicity of $N$. Since $B_{z,s}$
+is positive just after $s$ and its zeros are simple, we have
+\begin{equation}\label{eq:conjugate-sign}
+ z\in\mathcal K_g\quad\Longleftrightarrow\quad
+ B_{z,s}(T)<0\quad\text{for some }s<T.
+\end{equation}
+As in the proof of Lemma~\ref{lem:conjugate-open}, the strict
+inequality persists at the same times under small changes of $z$
+and small $C^2$ changes of $g$."
+U006,3,sections/03-conjugate-points/10-jacobi.tex,3,3,31–41,31–41,保留,已核对照版本与定稿，段落和源码一致。,"For fixed $z$, let $\mathcal J$ be the two-dimensional real
+solution space of \eqref{eq:jacobi} along $\gamma_z$. Write
+\[
+ \ev_t:\mathcal J\to\R,\qquad \ev_t(w)=w(t).
+\]
+If $t$ is the first time after $s$ conjugate to $s$, then
+$\ev_t$ is a negative multiple of $\ev_s$. The time $t$, however,
+may vary with the initial vector. To test a distribution on a
+neighborhood of $z$, we need a positive dependence that persists
+at fixed times. We obtain one by replacing $t$ by two nearby
+times, one on each side.","For fixed $z$, let $\mathcal J$ be the two-dimensional real
+solution space of \eqref{eq:jacobi} along $\gamma_z$. Write
+\[
+ \ev_t:\mathcal J\to\R,\qquad \ev_t(w)=w(t).
+\]
+If $t$ is the first time after $s$ conjugate to $s$, then
+$\ev_t$ is a negative multiple of $\ev_s$. The time $t$, however,
+may vary with the initial vector. To test a distribution on a
+neighborhood of $z$, we need a positive dependence that persists
+at fixed times. We obtain one by replacing $t$ by two nearby
+times, one on each side."
+U006,4,sections/03-conjugate-points/10-jacobi.tex,4,4,43–72,43–72,保留,已核对照版本与定稿，段落和源码一致。,"\begin{lemma}[Positive dependence of evaluation functionals]\label{lem:three-times}
+For each $z\in\mathcal K_g$ there are times $s<t_-<t_+$ such
+that every solution of \eqref{eq:jacobi} satisfies
+\begin{equation}\label{eq:three-times}
+ \bigl(A_{z,s}(t_-)B_{z,s}(t_+)-B_{z,s}(t_-)A_{z,s}(t_+)\bigr)w(s)
+ -B_{z,s}(t_+)w(t_-)+B_{z,s}(t_-)w(t_+)=0.
+\end{equation}
+All three coefficients are strictly positive and remain so,
+at the same times, for nearby initial vectors. Every nonzero real
+solution is negative at one of these times.
+\end{lemma}
+\begin{proof}
+Choose $s$ as in \eqref{eq:conjugate-sign} and let $t$ be the
+first zero of $B_{z,s}$ after $s$. Then $B_{z,s}'(t)<0$, so the
+Wronskian identity $A_{z,s}B_{z,s}'-A_{z,s}'B_{z,s}=1$ implies
+$A_{z,s}(t)=1/B_{z,s}'(t)<0$. Thus $w(t)=A_{z,s}(t)w(s)$
+for every solution $w$. For nearby geodesics $B_{z,s}(t)$ need
+no longer vanish, so we eliminate the term involving $w'(s)$ by
+evaluating $w$ on either side of $t$. Choose $t_-<t<t_+$ close
+enough to $t$ that $A_{z,s}(t_\pm)<0$ and
+$B_{z,s}(t_-)>0>B_{z,s}(t_+)$. These signs persist by smooth
+dependence on $z$. Eliminating $w'(s)$ from the two equalities
+\[
+ w(t_\pm)=A_{z,s}(t_\pm)w(s)+B_{z,s}(t_\pm)w'(s)
+\]
+yields \eqref{eq:three-times} with all coefficients positive.
+If the three values of $w$ are nonnegative, all vanish.
+Since $B_{z,s}(t_-)\ne0$, we also have $w'(s)=0$,
+so $w$ vanishes identically.
+\end{proof}","\begin{lemma}[Positive dependence of evaluation functionals]\label{lem:three-times}
+For each $z\in\mathcal K_g$ there are times $s<t_-<t_+$ such
+that every solution of \eqref{eq:jacobi} satisfies
+\begin{equation}\label{eq:three-times}
+ \bigl(A_{z,s}(t_-)B_{z,s}(t_+)-B_{z,s}(t_-)A_{z,s}(t_+)\bigr)w(s)
+ -B_{z,s}(t_+)w(t_-)+B_{z,s}(t_-)w(t_+)=0.
+\end{equation}
+All three coefficients are strictly positive and remain so,
+at the same times, for nearby initial vectors. Every nonzero real
+solution is negative at one of these times.
+\end{lemma}
+\begin{proof}
+Choose $s$ as in \eqref{eq:conjugate-sign} and let $t$ be the
+first zero of $B_{z,s}$ after $s$. Then $B_{z,s}'(t)<0$, so the
+Wronskian identity $A_{z,s}B_{z,s}'-A_{z,s}'B_{z,s}=1$ implies
+$A_{z,s}(t)=1/B_{z,s}'(t)<0$. Thus $w(t)=A_{z,s}(t)w(s)$
+for every solution $w$. For nearby geodesics $B_{z,s}(t)$ need
+no longer vanish, so we eliminate the term involving $w'(s)$ by
+evaluating $w$ on either side of $t$. Choose $t_-<t<t_+$ close
+enough to $t$ that $A_{z,s}(t_\pm)<0$ and
+$B_{z,s}(t_-)>0>B_{z,s}(t_+)$. These signs persist by smooth
+dependence on $z$. Eliminating $w'(s)$ from the two equalities
+\[
+ w(t_\pm)=A_{z,s}(t_\pm)w(s)+B_{z,s}(t_\pm)w'(s)
+\]
+yields \eqref{eq:three-times} with all coefficients positive.
+If the three values of $w$ are nonnegative, all vanish.
+Since $B_{z,s}(t_-)\ne0$, we also have $w'(s)=0$,
+so $w$ vanishes identically.
+\end{proof}"
+U006,5,sections/03-conjugate-points/10-jacobi.tex,5,5,74–88,74–88,保留,已核对照版本与定稿，段落和源码一致。,"Writing $c_s,c_-,c_+$ for the coefficients in \eqref{eq:three-times},
+we have the positive linear dependence
+\[
+ c_s\ev_s+c_-\ev_{t_-}+c_+\ev_{t_+}=0,\qquad c_s,c_-,c_+>0.
+\]
+The functionals $\ev_s$ and $\ev_{t_-}$ are linearly independent
+since their matrix in the basis $A_{z,s},B_{z,s}$ has determinant
+$B_{z,s}(t_-)>0$.
+Their affine hull with $\ev_{t_+}$ contains zero and so is
+all of $\mathcal J^*$. Dividing by $c_s+c_-+c_+$ gives the barycentric
+coordinates of zero in this triangle. Their strict positivity
+places zero in its interior, and conversely.
+In the spherical example of Figure~\ref{fig:three-times},
+$\ev_{t_-}$ and $\ev_{t_+}$ lie on opposite sides of the diameter
+joining $\ev_s$ to $\ev_t$.","Writing $c_s,c_-,c_+$ for the coefficients in \eqref{eq:three-times},
+we have the positive linear dependence
+\[
+ c_s\ev_s+c_-\ev_{t_-}+c_+\ev_{t_+}=0,\qquad c_s,c_-,c_+>0.
+\]
+The functionals $\ev_s$ and $\ev_{t_-}$ are linearly independent
+since their matrix in the basis $A_{z,s},B_{z,s}$ has determinant
+$B_{z,s}(t_-)>0$.
+Their affine hull with $\ev_{t_+}$ contains zero and so is
+all of $\mathcal J^*$. Dividing by $c_s+c_-+c_+$ gives the barycentric
+coordinates of zero in this triangle. Their strict positivity
+places zero in its interior, and conversely.
+In the spherical example of Figure~\ref{fig:three-times},
+$\ev_{t_-}$ and $\ev_{t_+}$ lie on opposite sides of the diameter
+joining $\ev_s$ to $\ev_t$."
+U006,6,sections/03-conjugate-points/10-jacobi.tex,6,6,90–100,90–100,保留,已核对照版本与定稿，段落和源码一致。,"\begin{figure}[!ht]
+\centering
+\input{figures/03-conjugate-points/10-jacobi/10-three-times}
+\caption{Conjugate points on the unit sphere.
+(a) Geodesics starting together at $s=0$ meet at the antipode at $t=\pi$.
+(b) $B(r)=B_{z,0}(r)=\sin r$ changes sign at $t$.
+(c) In this model $\ev_r=(\cos r,\sin r)$ in the basis dual to
+$\cos r,\sin r$. For $t_\pm=t\pm\pi/4$ we have
+$\sqrt{2}\,\ev_s+\ev_{t_-}+\ev_{t_+}=0$.}
+\label{fig:three-times}
+\end{figure}","\begin{figure}[!ht]
+\centering
+\input{figures/03-conjugate-points/10-jacobi/10-three-times}
+\caption{Conjugate points on the unit sphere.
+(a) Geodesics starting together at $s=0$ meet at the antipode at $t=\pi$.
+(b) $B(r)=B_{z,0}(r)=\sin r$ changes sign at $t$.
+(c) In this model $\ev_r=(\cos r,\sin r)$ in the basis dual to
+$\cos r,\sin r$. For $t_\pm=t\pm\pi/4$ we have
+$\sqrt{2}\,\ev_s+\ev_{t_-}+\ev_{t_+}=0$.}
+\label{fig:three-times}
+\end{figure}"

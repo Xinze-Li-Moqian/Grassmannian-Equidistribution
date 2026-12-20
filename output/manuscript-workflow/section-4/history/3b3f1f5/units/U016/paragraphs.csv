@@ -1,0 +1,21 @@
+﻿unit,part,source,old_paragraph,new_paragraph,old_lines,new_lines,action,reason,old,new
+U016,1,sections/05-currents/00-opening.tex,1,1,1–4,1–4,保留,已核对照版本与定稿，段落和源码一致。,"In the proof of Theorem~\ref{thm:individual} we shall approximate
+the Liouville current by positive multiples of single closed-curve
+currents on a surface with $\chi(M)<0$. What does this approximation
+tell us about the tangent directions of the geodesic representatives?","In the proof of Theorem~\ref{thm:individual} we shall approximate
+the Liouville current by positive multiples of single closed-curve
+currents on a surface with $\chi(M)<0$. What does this approximation
+tell us about the tangent directions of the geodesic representatives?"
+U016,2,sections/05-currents/00-opening.tex,2,2,6–12,6–12,保留,已核对照版本与定稿，段落和源码一致。,"The self-intersection number of each weighted class gives a lower
+bound for the mass of pairs of short segments that meet. For an
+upper bound we use the fact that nearly parallel segments can meet
+only for a narrow range of relative positions.
+When the limiting orbital measure projects to area, the two bounds
+force the symmetrized directions to be uniformly distributed on
+almost every fiber (Proposition~\ref{prop:angular}).","The self-intersection number of each weighted class gives a lower
+bound for the mass of pairs of short segments that meet. For an
+upper bound we use the fact that nearly parallel segments can meet
+only for a narrow range of relative positions.
+When the limiting orbital measure projects to area, the two bounds
+force the symmetrized directions to be uniformly distributed on
+almost every fiber (Proposition~\ref{prop:angular})."

@@ -1,0 +1,43 @@
+﻿page,units,assets,review,rendered,cycle_match,remote_match,stock_match
+1,U001,,题名、署名、摘要和八条目录链接，式 (1.1) 归一化,a784498380318d7f97cc2d3a48c7c0e8deb46cf56b52238319de8ce4d89cf5ec,True,True,True
+2,U001,A001,图 1 的角分布，两种方向的 Dirac 原子与定理 1.1、1.2,d0a7bac998b15a23cf7a4e0598b172bb73801477b762e7ad7529fc899c1dad12,True,True,True
+3,U001 U002,,定理 1.3、1.4 的量词，相关工作与绿色来源说明,11267275d6710bf42d749379c851eba209358cff0d54915864dca1f0b3088c53,True,True,True
+4,U002 U003,,长度与面积变分，向量场 Y_t 的拉回,e94121c745eb4ba442f5378b2642ec0bdbac3322d6862eec802a586e67678e6c,True,True,True
+5,U003 U004,,证明路线结束，绿色范围，反演与负时间,d3bc7b502293423bacb0aa5ff7f24073eef5a3bc5ccb88df8cb42d107e679e40,True,True,True
+6,U004,A002,图 2 的方向，点微分与对偶，前推定义与积分关系,a05810bd07655d1ee4f1b2268b34637bfae23fee539bd5e63fb537ecf7b190f2,True,True,True
+7,U004,A003,图 3、定义 2.2 和 2.4，投影公式与两项不变性,6fa8441a19a07368c4b917570f63cd1b20c0dee2cd74cc30dedc7b572567bb2e,True,True,True
+8,U004 U005,A004,图 4 中的两个逆径向前推，弱极限，命题 3.1,2818a5307112f6f763147e643c41f847dde65355a8b20f1d468f16c44628f2a5,True,True,True
+9,U005 U006,,推论 3.2 的实际目标，式 (3.3) 与证明同页,a0f029cf141115f241679a87149e1317bc09e16d51ff7a715cba169efd252d7c,True,True,True
+10,U006 U007,A005,图 5 的对偶空间，向量和余向量的两个基点,8403fa29d83c543211289e7dc0b4c566ab61495d39cc359fca41ace33412bae4,True,True,True
+11,U007 U008,A006,图 6 的逆微分、配对方图，覆盖提升的 1/2,d4382c77646dcfd2f060c3ce9f545e172ae9b6b3d24fc755f81469d91385acc6,True,True,True
+12,U008,A007 A008,覆盖方图与 Fourier 对偶图，角平移的前推,6943220205fb8b5ffd1dee22401348b3f60e382d5fd54d230ab046b2279f7383,True,True,True
+13,U008,,分布的双线性配对、负指标与 Fourier 证明,a20b49db6186e6bc476eaf729341deae13644e6b2ececea1563c8ad752e41894,True,True,True
+14,U008 U009,A009,图 7 的两个输入模，正频构造，支撑证明开头,506d1cdc56a2a0a4c085b8959700ea49f60e72f2d3a8a83417d4086145cf2221,True,True,True
+15,U009,A010,图 8 的测试运输、角移与支撑空隙,03467657e5719d6235b1f8a034f2fbd5c2d899f26fd07e5eafe05965aaede75a,True,True,True
+16,U009 U010 U011,,支撑证明的投影，反演假设和实余向量,0d265ba4fa1a20d72ff9d3560818b77eba8dcda9446fdfe7b1cb68588a5f4320,True,True,True
+17,U011 U012,,相位符号和横坐标的微分，双曲小节引导,2cb79891dce4c5cb75bc6141d71e4b66ace9ec59e39c1d634e5f238494b78f02,True,True,True
+18,U012,A025,接触形式的两行图式、变时求导、面积形式与固定点行列式,1a2e90b5e6659dd4c92a631b3fe95ebab2a5740949aff9b6d8b7adaf6f8dee3b,True,True,True
+19,U012,A011,弱流形的定义，图 9 的正稳定乘子与特征方向,3edda572fe8bc9959f7bb397740a9ddd37c2129d18dbdaa55300a91487aaf55a,True,True,True
+20,U012 U013,,局部曲线论证收尾，命题 4.4 及局部坐标,06af6783fe9ebfba87f24657f9d18b4cec456764d7a503e9b97fcc2cead43bfa,True,True,True
+21,U013,A012,图 10 的同宿回返与截面，横截情形的分解,b1ec42fbddfa56fe6c7b1f78fb0fbcd9fd0136b147656e8609fd7db50c4fb755,True,True,True
+22,U013 U014,,传播到全局、Kupka–Smale 假设与迭代线性化,d72972be850bb0ea46950fd76a65c7318fc994b1eaa391f42a3bf795c6108b4f,True,True,True
+23,U014,,面积坐标，式 (4.1) 的余项微分与阶数,589d6f45b23e0f9d800d1378c20cadcb8407e16bd817d195522db8424171d1f3,True,True,True
+24,U014,A013,图 11，缩放后的余项与返回迭代,1383b22b24c59500060c80dd03c2293f6881fed6715d1e7122cca4388ccec199,True,True,True
+25,U014,A014,图 12 的角参数星号，原始一形式拉回和迹,64287de576bc1f85e5332329430589b6286f53838cf45152133fc5150b9d54cc,True,True,True
+26,U015,,覆盖微分的基点及稳定、不稳定流形的提升,14ab7449f45b8b461a06926a15a457de39545144bf4ab7b64c7f72060fefbd5a,True,True,True
+27,U015,A015,图 13 的运输时间，嵌入微分和分量一形式,2148bd44e930735173b347cf362f9cab8a1e02863c0430b6bbc8ead228aac7ca,True,True,True
+28,U015,A016,返回迭代的变时项、度量拉回和密度图,011cb4d9dbbea5019ea114da015c284f2a41931f5e39130acf1b5f3a9fa668d1,True,True,True
+29,U015 U016 U017,,定理 1.3 的收束，极短线与 currents 的设置,46400517a9748684f028c95fe9950b1a6a75099208f19f40615f2336d6a999d4,True,True,True
+30,U017,A017,图 14 的端点对，覆盖对合与 Radon 测度的前推,824bf34d46f1b86a81ecd1d36c500ef03fabd0fec32cfc51fed0497c976bbc6d,True,True,True
+31,U018,,端点构造，Liouville 测度除以 2π 后的投影,5e47eb201bcddf896d98e2f5dfb701babe7e83286d821f435f5d298243670c3f,True,True,True
+32,U018 U019,,Crofton 常数与命题 5.4 的面积假设,b61f1d39c51037541d7868135190b435a98ba2363bf411acdb5ab6d599c46cf8,True,True,True
+33,U019,A019,图 15 的起始参数、平行四边形与闭集上界,e18054cd6b5ceb12fa928f40e62385bf71411997e07720bffeaf91f33247f0a7,True,True,True
+34,U019,,受限测度的缩放前推，弱极限与反演不变性,2a626d8658760141d158ac1ad1adfb9d79e3be0841430f5598840cd80488ff7e,True,True,True
+35,U020 U021,A020,图 16 的扰动，唯一极短线与拓扑限制,ab7c79a020333d829ee95b99ac300c088842ad8f4cda1a3a49968596a3e6eb77,True,True,True
+36,U021 U022,,覆盖变换的点微分，式 (6.1) 与命题 6.2 两端,82c779f466988a094d26c47dbd717b5dbb883b91e7d5b8c4e0efe7af06c3eaca,True,True,True
+37,U022,A021,图 17 的同一参数选择，面积投影与泛性,d83483c826a7745148b08fdb99f4fdb98a90a6ebb2c03721cf39aecfd5b42000,True,True,True
+38,U022 U023,A022,图 18 的点微分和切映射，度量拉回与周期保持,d5f896c99551ea21a2cec2b44e88df96742713ef1db8dde612990ac16ba60644,True,True,True
+39,U024 U025,,第 7 节标题、固定度量结果、商映射及商概率,fc9fa4426d66e72278992cf117ec803adc9d941ab585219ee5aadcb2c95b9d42,True,True,True
+40,U025,A023,图 19 的交换图，单点纤维与周期跟踪,83d6b0201c6a62ac13ec6e514ef1558ce981ac625d3bfbda241309282d7d89c1,True,True,True
+41,U025,,概率提升的弱极限、非定向投影和书目 1–17,9565d5997f8a52c78c22f78017075c96b4ca271cc9055c96fe0f8d5cfcb8fcc5,True,True,True
+42,,,书目 18–40 的续排、链接及页尾,0f67fd22173c4a30e3e06956e335fe3531e4c2a351854b38b1b393ddec9a0752,True,True,True

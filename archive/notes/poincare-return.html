@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>绕一圈，回到哪里？ · 平坦环面</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f4;color:#18313b;font:15px/1.55 system-ui,sans-serif}main{max-width:990px;margin:auto;padding:20px}h1{font-size:clamp(22px,3vw,30px);margin:0 0 4px}p{margin:0 0 16px}section{background:white;border:1px solid #dce3e2;border-radius:18px;overflow:hidden}.plots,.controls{display:grid;grid-template-columns:1fr 1fr}figure{margin:0;padding:14px 13px 4px}figure+figure{border-left:1px solid #e4eae9}figcaption{font-weight:650;font-size:17px}small{color:#556d76;font-size:13px}svg{display:block;width:100%;max-height:42vh}text{font:italic 17px Georgia,serif;fill:#29424d;paint-order:stroke;stroke:white;stroke-width:4px;stroke-linejoin:round}.label{font:14px system-ui,sans-serif}.blue{fill:#12679e}.orange{fill:#bf4b17}.dash{stroke-dasharray:5 5}article{padding:15px 20px;border-top:1px solid #e4eae9}.controls{gap:20px}label,nav,.player{display:flex;align-items:center;gap:10px}input{width:70px;flex:1;accent-color:#196a99;cursor:pointer}output{font-variant-numeric:tabular-nums;min-width:58px;text-align:right}button{font:inherit;border:0;background:#eaf0f2;color:#18313b;padding:8px 13px;border-radius:9px;cursor:pointer}button:hover{filter:brightness(.94)}button:focus-visible{outline:3px solid #4b93bb}#play{background:#173d51;color:white;min-width:105px}nav{flex-wrap:wrap;margin-top:14px}#progress{accent-color:#cf511b}.player{margin:13px 0}.player output{font-size:14px}#msg{border-radius:10px;background:#eff6f6;padding:12px 14px}#formula{font:19px/1.6 Georgia,serif;margin-top:3px}footer{margin-top:10px;color:#546b75;font-size:13px}#panel{touch-action:none;cursor:crosshair}
+@media(max-width:650px){main{padding:9px}.plots{grid-template-columns:1fr 1fr}figure{padding:9px 3px}figcaption{font-size:14px}figure small{display:block;font-size:11px;min-height:36px}text{font-size:24px}.label{font-size:20px}.controls{grid-template-columns:1fr;gap:9px}article{padding:12px}button{padding:7px 9px;font-size:14px}nav{gap:5px}.player{flex-wrap:wrap;gap:6px}#formula{font-size:16px}#play{min-width:90px}svg{max-height:none}}
+</style>
+<main><h1>绕一圈，回到哪里？</h1><p>左图的两条蓝边是同一条线。点「走一圈」，看右图的返回点落在哪里。</p>
+<section><div class="plots">
+<figure><figcaption>平坦环面 M</figcaption><small>横轴是位置 x，纵轴是位置 y。</small>
+<svg viewBox="0 0 420 420" aria-label="在展开的单位正方形上从左边出发，到达右边">
+<defs><pattern id="grid" width="34" height="34" x="40" y="40" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#d8e3e5"/></pattern>
+<marker id="head" markerWidth="4" markerHeight="4" refX="3.7" refY="2" orient="auto"><path d="M0 0L4 2L0 4Z" fill="#d85318"/></marker></defs>
+<rect x="40" y="40" width="340" height="340" fill="url(#grid)" stroke="#a2b5b9"/>
+<path d="M40 210H380" stroke="#91a8ae"/><path d="M40 40V380M380 40V380" stroke="#2985ad" stroke-width="4"/>
+<path d="M33 74L40 64L47 74M373 74L380 64L387 74" stroke="#2985ad" stroke-width="3" fill="none"/>
+<g text-anchor="middle"><text x="40" y="27" class="blue">x=0</text><text x="380" y="27" class="blue">x=1</text><text x="210" y="27" class="label">两边粘合</text><text x="210" y="405">x →</text></g>
+<text x="11" y="55">y</text><text x="14" y="216">0</text>
+<path id="base" stroke="#85959e" class="dash"/><path id="plan" stroke="#e4a07f" stroke-width="2.5" class="dash"/>
+<path id="trace" stroke="#dd5a1b" stroke-width="3.5"/>
+<path id="jump" stroke="#087c74" stroke-width="2"/><text id="dy" text-anchor="end" style="fill:#087c74">tan θ</text>
+<circle id="start" cx="40" r="7" fill="#176c9f" stroke="white" stroke-width="2"/>
+<circle id="finish" cx="380" r="7" fill="white" stroke="#d85318" stroke-width="2.5"/>
+<path id="arrow" stroke="#d85318" stroke-width="4" marker-end="url(#head)"/>
+<circle id="moving" r="6" fill="#d85318" stroke="white" stroke-width="1.5"/>
+<circle id="wrap" cx="40" r="10" fill="none" stroke="#d85318" stroke-width="3"/>
+</svg></figure>
+<figure><figcaption>横截圆盘 Σ</figcaption><small>横轴换成方向角 θ。可拖动蓝点 w。</small>
+<svg id="panel" viewBox="0 0 420 420" aria-label="截面上的初始点与返回点，角度保持不变">
+<circle cx="210" cy="210" r="149.6" fill="#edf7fa" stroke="#72b7ce" stroke-width="1.8"/>
+<path d="M40 210H380M210 380V40" stroke="#91a8ae"/><text x="220" y="44">y</text><text x="382" y="216">θ</text>
+<text x="80" y="82" class="blue">Σ</text><text x="210" y="405" text-anchor="middle" class="label">x = 0</text>
+<path id="vertical" stroke="#6195a8" class="dash"/><path id="delta" stroke="#d85318" stroke-width="2.5"/><path id="tip" fill="#d85318"/>
+<circle id="target" r="9" fill="white" stroke="#d85318" stroke-width="2.5"/>
+<circle id="w" r="6.5" fill="#176c9f" stroke="white" stroke-width="1.5"/>
+<text id="wl" text-anchor="end" class="blue">w</text><text id="pl" class="orange">Φ(w)</text>
+<text x="210" y="25" text-anchor="middle" id="status" class="label"/>
+</svg></figure></div>
+<article><div class="controls">
+<label>起点 y<input id="y" type="range" min="-160" max="160" value="-80" step="1"><output id="yo"></output></label>
+<label>方向 θ<input id="a" type="range" min="-12" max="12" step=".1" value="10"><output id="ao"></output></label></div>
+<nav><button id="play">▶ 走一圈</button><button id="zero">水平 θ = 0°</button><button id="flip">反向倾斜</button><button id="reset">重置</button></nav>
+<div class="player"><label for="progress">时间</label><input id="progress" type="range" min="0" max="1000" value="0"><output id="clock"></output></div>
+<div id="msg" aria-live="polite"><div id="desc"></div><div id="formula"></div></div>
+</article></section>
+<footer>圆盘取 y² + θ² &lt; 0.44²，计算时 θ 用弧度。滑块范围保证绕一圈就回到盘内。右图空心橙圈预示落点，实心表示已经返回。</footer></main>
+<script>
+const $=id=>document.getElementById(id), {tan,cos,PI,abs,sign}=Math;
+function put(id,attrs){for(let k in attrs)$(id).setAttribute(k,attrs[k])}
+function show(id,yes){$(id).style.display=yes?'':'none'}
+let frame=null;
+function render(){
+ const y=+$('y').value/1000,deg=+$('a').value,a=deg*PI/180,q=+$('progress').value/1000,tau=1/cos(a),dy=tan(a),b=y+dy;
+ const Y=210-340*y,B=210-340*b,X=210+340*a,mx=40+340*q,my=Y+(B-Y)*q,done=q===1,same=deg===0;
+ $('yo').value=y.toFixed(3);$('ao').value=deg.toFixed(1)+'°';$('clock').value=(q*tau).toFixed(4)+' / '+tau.toFixed(4);
+ put('start',{cy:Y});put('finish',{cy:B});put('base',{d:'M40 '+Y+'H380'});put('plan',{d:'M40 '+Y+'L380 '+B});put('trace',{d:'M40 '+Y+'L'+mx+' '+my});
+ put('jump',{d:'M380 '+B+'h-18V'+Y+'h18',fill:'none'});put('dy',{x:354,y:Y+sign(dy)*22});show('dy',abs(deg)>2);show('jump',!same);
+ put('moving',{cx:mx,cy:my});put('arrow',{d:'M'+mx+' '+my+'l45 '+(-45*dy)});show('arrow',q<.86);put('wrap',{cy:B});show('wrap',done);
+ put('vertical',{d:'M'+X+' 77V343'});put('w',{cx:X,cy:Y});put('wl',{x:X-14,y:Y+5});put('pl',{x:X+15,y:B+5});
+ put('target',{cx:X,cy:B,fill:done?'#d85318':'white',r:abs(B-Y)<17?11:8});
+ put('delta',{d:'M'+X+' '+Y+'V'+B,'stroke-dasharray':done?'none':'4 4'});
+ const mid=(Y+B)/2,d=sign(B-Y);put('tip',{d:'M'+(X-5)+' '+(mid-4*d)+'l5 '+(9*d)+'l5 '+(-9*d)+'Z'});show('tip',abs(B-Y)>29);
+ $('status').textContent=done?(same?'已返回 · 两点重合':'已返回截面'):q===0?'出发前 · 预览落点':'途中 · 尚未回到截面';
+ $('desc').textContent=same?'水平走一圈，位置和方向都没变。Φ(w) = w。':'绕一圈后，方向角不变，位置 y '+(dy>0?'增加':'减少')+' '+abs(dy).toFixed(3)+'。';
+ $('formula').textContent='Φ(y, θ) = (y + tan θ, θ) = ('+b.toFixed(3)+', '+deg.toFixed(1)+'°)';
+ $('play').textContent=frame!==null?'Ⅱ 暂停':done?'↻ 再走一圈':q?'▶ 继续':'▶ 走一圈';
+}
+function pause(){if(frame!==null)cancelAnimationFrame(frame);frame=null}
+function restart(){pause();$('progress').value=0;render()}
+$('play').onclick=()=>{if(frame!==null){pause();render();return}
+ if(+$('progress').value===1000)$('progress').value=0;
+ let base=+$('progress').value,start=performance.now(),speed=cos(+$('a').value*PI/180)/4;
+ function step(now){let v=Math.min(1000,Math.floor(base+(now-start)*speed));$('progress').value=v;frame=v>=1000?null:requestAnimationFrame(step);render()}
+ frame=requestAnimationFrame(step);render()};
+$('y').oninput=$('a').oninput=restart;$('progress').oninput=()=>{pause();render()};
+$('zero').onclick=()=>{$('a').value=0;restart()};$('flip').onclick=()=>{$('a').value=-(+$('a').value||10);restart()};$('reset').onclick=()=>{$('a').value=10;$('y').value=-80;restart()};
+const panel=$('panel');function pick(e){const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(panel.getScreenCTM().inverse());$('y').value=Math.round((210-p.y)*1000/340);$('a').value=Math.round((p.x-210)*1800/340/PI)/10;restart()}
+panel.onpointerdown=e=>{panel.setPointerCapture(e.pointerId);pick(e)};panel.onpointermove=e=>{if(panel.hasPointerCapture(e.pointerId))pick(e)};render()
+</script></html>

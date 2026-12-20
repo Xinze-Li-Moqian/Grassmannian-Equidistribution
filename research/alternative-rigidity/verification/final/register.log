@@ -1,0 +1,28 @@
+{
+  "files": 128,
+  "sourceDAG": 690,
+  "historicalRootsReached": [],
+  "counts": {
+    "thm_A": 950,
+    "def_A": 1117,
+    "inductive_A": 15,
+    "ctor_A": 15,
+    "rec_A": 15,
+    "def_compiler": 1,
+    "thm_B": 3
+  },
+  "registeredTheorems": [
+    "Grassmannian.theorem13_via_genericJets",
+    "Grassmannian.Surfaces.Alternative.genericNondegeneratePeriods",
+    "Grassmannian.theorem13_via_liStaffa"
+  ],
+  "usedNew": {
+    "theorem13_alternative": 729,
+    "theorem13_via_liStaffa": 215,
+    "theorem13_of_liStaffa": 214,
+    "NoWidth.genericLocalIntegralRigidity": 592,
+    "theorem13_via_distributions": 733,
+    "NoWidth.genericProjectionEmbedding": 737,
+    "Surfaces.Alternative.lowModeSingularSupport": 114
+  }
+}

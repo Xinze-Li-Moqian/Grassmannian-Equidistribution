@@ -1,0 +1,16 @@
+'Grassmannian.Surfaces.Alternative.nondegenerateReturn_iff_invertible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.nondegenerateReturn_iff_no_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.nondegenerateReturn_iff_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.nondegenerateReturn_iff_det_of_hitting' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.exists_smooth_returnChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.nondegenerateReturn_iff_exists_smooth_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,22 @@
+{
+  "release": {
+    "exit_code": 0,
+    "message": [
+      "外部稿件与 60 份正式 TeX 一致。",
+      "PASS 3b3f1f5 · 60 份源文件 · 46 页 · 6 页报告 · 87 组段落 · 224 个目标 · 383 处链接"
+    ]
+  },
+  "baseline": {
+    "exit_code": 2,
+    "message": [
+      "与发布稿存在差异，未改动任何文件。先核对以下项目。",
+      "U015 figures/04-rigidity/50-density/10-crossing.tex 不同",
+      "U010 sections/04-rigidity/00-opening.tex 不同",
+      "U011 sections/04-rigidity/10-regularity.tex 不同",
+      "U012 sections/04-rigidity/20-hyperbolic-orbits.tex 不同",
+      "U013 sections/04-rigidity/30-local-rigidity.tex 不同",
+      "U014 sections/04-rigidity/40-finding-orbit.tex 不同",
+      "U015 sections/04-rigidity/50-density.tex 不同"
+    ]
+  }
+}

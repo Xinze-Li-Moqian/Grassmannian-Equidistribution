@@ -1,0 +1,1841 @@
+{
+  "Grassmannian.Optimization.Angular.Modes.energy_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 25,
+    "module": "Optimization.Joint",
+    "open": [],
+    "reachable": 46209
+  },
+  "Grassmannian.Optimization.Angular.energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 8,
+    "module": "Optimization.Angular",
+    "open": [],
+    "reachable": 46132
+  },
+  "Grassmannian.Optimization.Angular.joint_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 31,
+    "module": "Optimization.Joint",
+    "open": [],
+    "reachable": 46267
+  },
+  "Grassmannian.Optimization.Away.all_even": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 134,
+    "module": "Optimization.AwaySelection",
+    "open": [],
+    "reachable": 68679
+  },
+  "Grassmannian.Optimization.Away.arc_null_hits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 6,
+    "module": "Optimization.Frozen",
+    "open": [],
+    "reachable": 54875
+  },
+  "Grassmannian.Optimization.Away.area_null": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 10,
+    "module": "Optimization.NullHits",
+    "open": [],
+    "reachable": 63890
+  },
+  "Grassmannian.Optimization.Away.baire_frozen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 15,
+    "module": "Optimization.Frozen",
+    "open": [],
+    "reachable": 51211
+  },
+  "Grassmannian.Optimization.Away.both": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 196,
+    "module": "Optimization.AwayAssembly",
+    "open": [],
+    "reachable": 94841
+  },
+  "Grassmannian.Optimization.Away.both_of_oriented": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 7,
+    "module": "Optimization.AwayAssembly",
+    "open": [],
+    "reachable": 63917
+  },
+  "Grassmannian.Optimization.Away.closed_frozen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 14,
+    "module": "Optimization.Frozen",
+    "open": [],
+    "reachable": 49211
+  },
+  "Grassmannian.Optimization.Away.cutoff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 1,
+    "module": "Optimization.Cutoff",
+    "open": [],
+    "reachable": 48015
+  },
+  "Grassmannian.Optimization.Away.eq_restrict_null": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 1,
+    "module": "Optimization.Cutoff",
+    "open": [],
+    "reachable": 17572
+  },
+  "Grassmannian.Optimization.Away.equal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 21,
+    "module": "Optimization.Cutoff",
+    "open": [],
+    "reachable": 49162
+  },
+  "Grassmannian.Optimization.Away.exists_regular_off": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 2,
+    "module": "Optimization.RegularOff",
+    "open": [],
+    "reachable": 48795
+  },
+  "Grassmannian.Optimization.Away.fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 125,
+    "module": "Optimization.AwaySelection",
+    "open": [],
+    "reachable": 81775
+  },
+  "Grassmannian.Optimization.Away.frozen11": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 215,
+    "module": "Optimization.Frozen",
+    "open": [],
+    "reachable": 94860
+  },
+  "Grassmannian.Optimization.Away.frozen_dense": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 216,
+    "module": "Optimization.FrozenNearby",
+    "open": [],
+    "reachable": 94864
+  },
+  "Grassmannian.Optimization.Away.frozen_family": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 22,
+    "module": "Optimization.Frozen",
+    "open": [],
+    "reachable": 55046
+  },
+  "Grassmannian.Optimization.Away.frozen_nearby12": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 219,
+    "module": "Optimization.FrozenNearby",
+    "open": [],
+    "reachable": 94877
+  },
+  "Grassmannian.Optimization.Away.lower_approx": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 4,
+    "module": "Optimization.Cutoff",
+    "open": [],
+    "reachable": 48023
+  },
+  "Grassmannian.Optimization.Away.perturb_frozen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 15,
+    "module": "Optimization.Frozen",
+    "open": [],
+    "reachable": 30423
+  },
+  "Grassmannian.Optimization.Away.perturb_relative_off": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 12,
+    "module": "Optimization.AwayVariational",
+    "open": [],
+    "reachable": 63905
+  },
+  "Grassmannian.Optimization.Away.projection_null": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 9,
+    "module": "Optimization.NullHits",
+    "open": [],
+    "reachable": 54901
+  },
+  "Grassmannian.Optimization.Away.ray_in_relative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 10,
+    "module": "Optimization.AwaySelection",
+    "open": [],
+    "reachable": 55202
+  },
+  "Grassmannian.Optimization.Away.recover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 20,
+    "module": "Optimization.Cutoff",
+    "open": [],
+    "reachable": 49161
+  },
+  "Grassmannian.Optimization.Away.relativePeriodicApproximation_off": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 14,
+    "module": "Optimization.AwayVariational",
+    "open": [],
+    "reachable": 65666
+  },
+  "Grassmannian.Optimization.Away.relative_dense_test_off": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 8,
+    "module": "Optimization.AwayVariational",
+    "open": [],
+    "reachable": 73865
+  },
+  "Grassmannian.Optimization.Away.relative_rigidity_off": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 44,
+    "module": "Optimization.AwayVariational",
+    "open": [],
+    "reachable": 93960
+  },
+  "Grassmannian.Optimization.Away.relative_selected_off": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 29,
+    "module": "Optimization.AwayVariational",
+    "open": [],
+    "reachable": 83643
+  },
+  "Grassmannian.Optimization.Away.select": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 124,
+    "module": "Optimization.AwaySelection",
+    "open": [],
+    "reachable": 62473
+  },
+  "Grassmannian.Optimization.Away.self_frozen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 14,
+    "module": "Optimization.Frozen",
+    "open": [],
+    "reachable": 30388
+  },
+  "Grassmannian.Optimization.Away.single_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 25,
+    "module": "Optimization.AwayVariational",
+    "open": [],
+    "reachable": 82900
+  },
+  "Grassmannian.Optimization.Away.smooth_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 5,
+    "module": "Optimization.Cutoff",
+    "open": [],
+    "reachable": 48120
+  },
+  "Grassmannian.Optimization.Away.upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 6,
+    "module": "Optimization.Cutoff",
+    "open": [],
+    "reachable": 48420
+  },
+  "Grassmannian.Optimization.Common.Few.sparse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 6,
+    "module": "Optimization.Small",
+    "open": [],
+    "reachable": 56271
+  },
+  "Grassmannian.Optimization.Common.Sparse.small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 18,
+    "module": "Optimization.Small",
+    "open": [],
+    "reachable": 57135
+  },
+  "Grassmannian.Optimization.Common.avoid_G\u03b4": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 15,
+    "module": "Optimization.Tail",
+    "open": [],
+    "reachable": 72681
+  },
+  "Grassmannian.Optimization.Common.avoid_residual": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 21,
+    "module": "Optimization.Tail",
+    "open": [],
+    "reachable": 73016
+  },
+  "Grassmannian.Optimization.Common.common_all": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 123,
+    "module": "Optimization.CommonPowers",
+    "open": [],
+    "reachable": 83560
+  },
+  "Grassmannian.Optimization.Common.common_frozen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 331,
+    "module": "Optimization.AllPowers",
+    "open": [],
+    "reachable": 95134
+  },
+  "Grassmannian.Optimization.Common.conjugate_probability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 16,
+    "module": "Optimization.DenseMarks",
+    "open": [],
+    "reachable": 78509
+  },
+  "Grassmannian.Optimization.Common.continuous_sampled": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 5,
+    "module": "Optimization.Witness",
+    "open": [],
+    "reachable": 57454
+  },
+  "Grassmannian.Optimization.Common.countable_orbits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 3,
+    "module": "Optimization.CountableTraces",
+    "open": [],
+    "reachable": 61590
+  },
+  "Grassmannian.Optimization.Common.dense_marks_G\u03b4": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 2,
+    "module": "Optimization.DenseMarks",
+    "open": [],
+    "reachable": 64061
+  },
+  "Grassmannian.Optimization.Common.dense_open_witness": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 38,
+    "module": "Optimization.Witness",
+    "open": [],
+    "reachable": 80283
+  },
+  "Grassmannian.Optimization.Common.every_frozen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 310,
+    "module": "Optimization.Every",
+    "open": [],
+    "reachable": 95017
+  },
+  "Grassmannian.Optimization.Common.isolated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 2,
+    "module": "Optimization.Isolate",
+    "open": [],
+    "reachable": 61563
+  },
+  "Grassmannian.Optimization.Common.open_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 13,
+    "module": "Optimization.Small",
+    "open": [],
+    "reachable": 72679
+  },
+  "Grassmannian.Optimization.Common.powers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 80,
+    "module": "Optimization.CommonPowers",
+    "open": [],
+    "reachable": 64895
+  },
+  "Grassmannian.Optimization.Common.sampled_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 11,
+    "module": "Optimization.Witness",
+    "open": [],
+    "reachable": 55743
+  },
+  "Grassmannian.Optimization.Common.scalar_set": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 48,
+    "module": "Optimization.Universal",
+    "open": [],
+    "reachable": 80301
+  },
+  "Grassmannian.Optimization.Common.some_of_primitive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 1,
+    "module": "Optimization.CountableTraces",
+    "open": [],
+    "reachable": 55182
+  },
+  "Grassmannian.Optimization.Common.sparse_of_bounded_few": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 7,
+    "module": "Optimization.Every",
+    "open": [],
+    "reachable": 56361
+  },
+  "Grassmannian.Optimization.Common.sparse_of_countable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 13,
+    "module": "Optimization.CountableTraces",
+    "open": [],
+    "reachable": 56512
+  },
+  "Grassmannian.Optimization.Common.sparse_of_some": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 17,
+    "module": "Optimization.CountableTraces",
+    "open": [],
+    "reachable": 62550
+  },
+  "Grassmannian.Optimization.Common.tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 34,
+    "module": "Optimization.Tail",
+    "open": [],
+    "reachable": 58363
+  },
+  "Grassmannian.Optimization.Comparison.compare_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 8,
+    "module": "Optimization.Comparison",
+    "open": [],
+    "reachable": 28197
+  },
+  "Grassmannian.Optimization.Comparison.convex_fiber": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 14,
+    "module": "Optimization.Lift",
+    "open": [],
+    "reachable": 27749
+  },
+  "Grassmannian.Optimization.Comparison.convex_joint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 16,
+    "module": "Optimization.Lift",
+    "open": [],
+    "reachable": 28052
+  },
+  "Grassmannian.Optimization.Comparison.generic_closed_graph": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 1,
+    "module": "Optimization.Fiber",
+    "open": [],
+    "reachable": 6253
+  },
+  "Grassmannian.Optimization.Comparison.normalized_lift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 1,
+    "module": "Optimization.Lift",
+    "open": [],
+    "reachable": 13306
+  },
+  "Grassmannian.Optimization.Comparison.recover_fiber": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 26,
+    "module": "Optimization.Fiber",
+    "open": [],
+    "reachable": 34807
+  },
+  "Grassmannian.Optimization.Comparison.recover_fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 27,
+    "module": "Optimization.Fiber",
+    "open": [],
+    "reachable": 34835
+  },
+  "Grassmannian.Optimization.Comparison.recover_projection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 14,
+    "module": "Optimization.Separation",
+    "open": [],
+    "reachable": 34727
+  },
+  "Grassmannian.Optimization.CurrentLifts.convex": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 28,
+    "module": "Optimization.FixedOrientation",
+    "open": [],
+    "reachable": 56770
+  },
+  "Grassmannian.Optimization.Drift.Clock.run": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 14,
+    "module": "Optimization.Play",
+    "open": [],
+    "reachable": 9465
+  },
+  "Grassmannian.Optimization.Drift.Tail.margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 11,
+    "module": "Optimization.Powers",
+    "open": [],
+    "reachable": 27708
+  },
+  "Grassmannian.Optimization.Drift.all_constraints": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 28,
+    "module": "Optimization.Ratios",
+    "open": [],
+    "reachable": 14464
+  },
+  "Grassmannian.Optimization.Drift.menu": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 8,
+    "module": "Optimization.Menu",
+    "open": [],
+    "reachable": 13835
+  },
+  "Grassmannian.Optimization.Drift.normalize": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 5,
+    "module": "Optimization.Menu",
+    "open": [],
+    "reachable": 8646
+  },
+  "Grassmannian.Optimization.Drift.powers_feasible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 5,
+    "module": "Optimization.Dominant",
+    "open": [],
+    "reachable": 17597
+  },
+  "Grassmannian.Optimization.Drift.prefix_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 3,
+    "module": "Optimization.Powers",
+    "open": [],
+    "reachable": 19690
+  },
+  "Grassmannian.Optimization.Drift.simultaneous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 49,
+    "module": "Optimization.Powers",
+    "open": [],
+    "reachable": 30651
+  },
+  "Grassmannian.Optimization.Drift.simultaneous_list": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 48,
+    "module": "Optimization.Powers",
+    "open": [],
+    "reachable": 30649
+  },
+  "Grassmannian.Optimization.Drift.slow_clock": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 11,
+    "module": "Optimization.Clock",
+    "open": [],
+    "reachable": 14136
+  },
+  "Grassmannian.Optimization.Drift.update": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 4,
+    "module": "Optimization.Clock",
+    "open": [],
+    "reachable": 8144
+  },
+  "Grassmannian.Optimization.EndpointData.all_even": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 126,
+    "module": "Optimization.Selection",
+    "open": [],
+    "reachable": 68649
+  },
+  "Grassmannian.Optimization.EndpointData.bilateral": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 39,
+    "module": "Optimization.Endpoint",
+    "open": [],
+    "reachable": 57536
+  },
+  "Grassmannian.Optimization.EndpointData.fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 117,
+    "module": "Optimization.Selection",
+    "open": [],
+    "reachable": 81744
+  },
+  "Grassmannian.Optimization.EndpointData.selection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 116,
+    "module": "Optimization.Selection",
+    "open": [],
+    "reachable": 62440
+  },
+  "Grassmannian.Optimization.EndpointData.transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 33,
+    "module": "Optimization.Endpoint",
+    "open": [],
+    "reachable": 57455
+  },
+  "Grassmannian.Optimization.Greedy.cumulative_of_single_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 41,
+    "module": "Optimization.Greedy",
+    "open": [],
+    "reachable": 30852
+  },
+  "Grassmannian.Optimization.Windows.actual_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 81,
+    "module": "Optimization.Count",
+    "open": [],
+    "reachable": 67341
+  },
+  "Grassmannian.Optimization.Windows.before_haar": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 5,
+    "module": "Optimization.ArcRate",
+    "open": [],
+    "reachable": 35008
+  },
+  "Grassmannian.Optimization.Windows.boundary_null": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 15,
+    "module": "Optimization.Window",
+    "open": [],
+    "reachable": 56581
+  },
+  "Grassmannian.Optimization.Windows.count_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 31,
+    "module": "Optimization.Count",
+    "open": [],
+    "reachable": 55883
+  },
+  "Grassmannian.Optimization.Windows.mass_rectangles": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 9,
+    "module": "Optimization.ArcRate",
+    "open": [],
+    "reachable": 35040
+  },
+  "Grassmannian.Optimization.Windows.open_cross": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 5,
+    "module": "Optimization.Window",
+    "open": [],
+    "reachable": 55150
+  },
+  "Grassmannian.Optimization.Windows.rate_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 54,
+    "module": "Optimization.Rates",
+    "open": [],
+    "reachable": 67252
+  },
+  "Grassmannian.Optimization.Windows.rate_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 17,
+    "module": "Optimization.Window",
+    "open": [],
+    "reachable": 57280
+  },
+  "Grassmannian.Optimization.Windows.self_intersections_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 55,
+    "module": "Optimization.Rates",
+    "open": [],
+    "reachable": 67277
+  },
+  "Grassmannian.Optimization.Windows.short_exists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 6,
+    "module": "Optimization.Count",
+    "open": [],
+    "reachable": 55377
+  },
+  "Grassmannian.Optimization.Windows.strict_max": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 41,
+    "module": "Optimization.Rates",
+    "open": [],
+    "reachable": 59669
+  },
+  "Grassmannian.Optimization.Windows.sym_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 11,
+    "module": "Optimization.SymRate",
+    "open": [],
+    "reachable": 55635
+  },
+  "Grassmannian.Optimization.ambient11": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 1,
+    "module": "Optimization.Assembly",
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon",
+      "Grassmannian.Surfaces.externalLiStaffa"
+    ],
+    "reachable": 123835
+  },
+  "Grassmannian.Optimization.ambient12": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 2,
+    "module": "Optimization.Assembly",
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon",
+      "Grassmannian.Surfaces.externalLiStaffa"
+    ],
+    "reachable": 123961
+  },
+  "Grassmannian.Optimization.baire_slice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 4,
+    "module": "Optimization.Slice",
+    "open": [],
+    "reachable": 51200
+  },
+  "Grassmannian.Optimization.closed_slice": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 2,
+    "module": "Optimization.Slice",
+    "open": [],
+    "reachable": 49199
+  },
+  "Grassmannian.Optimization.conformal11": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 104,
+    "module": "Optimization.Assembly",
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon"
+    ],
+    "reachable": 124122
+  },
+  "Grassmannian.Optimization.conformal_dense": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 105,
+    "module": "Optimization.Assembly",
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon"
+    ],
+    "reachable": 124126
+  },
+  "Grassmannian.Optimization.conformal_exact12": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 133,
+    "module": "Optimization.Exact",
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon"
+    ],
+    "reachable": 124201
+  },
+  "Grassmannian.Optimization.conformal_nearby12": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 109,
+    "module": "Optimization.Assembly",
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon"
+    ],
+    "reachable": 124134
+  },
+  "Grassmannian.Optimization.const_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 2,
+    "module": "Optimization.Prescribed",
+    "open": [],
+    "reachable": 30350
+  },
+  "Grassmannian.Optimization.convex_projected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 20,
+    "module": "Optimization.Oriented",
+    "open": [],
+    "reachable": 55430
+  },
+  "Grassmannian.Optimization.distinct_even": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 11,
+    "module": "Optimization.DistinctEven",
+    "open": [],
+    "reachable": 57592
+  },
+  "Grassmannian.Optimization.even_in_fiber": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 20,
+    "module": "Optimization.Oriented",
+    "open": [],
+    "reachable": 56136
+  },
+  "Grassmannian.Optimization.exact_of_dense": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 19,
+    "module": "Optimization.Exact",
+    "open": [],
+    "reachable": 65206
+  },
+  "Grassmannian.Optimization.fixed_oriented": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 77,
+    "module": "Optimization.FixedOrientation",
+    "open": [],
+    "reachable": 62427
+  },
+  "Grassmannian.Optimization.generic_follow": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 1,
+    "module": "Optimization.Follow",
+    "open": [],
+    "reachable": 14894
+  },
+  "Grassmannian.Optimization.generic_follow_invariant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 7,
+    "module": "Optimization.Follow",
+    "open": [],
+    "reachable": 65767
+  },
+  "Grassmannian.Optimization.generic_follow_surface": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 9,
+    "module": "Optimization.Follow",
+    "open": [],
+    "reachable": 65775
+  },
+  "Grassmannian.Optimization.in_oriented_of_matching": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 59,
+    "module": "Optimization.FixedOrientation",
+    "open": [],
+    "reachable": 59751
+  },
+  "Grassmannian.Optimization.interior_core": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 8,
+    "module": "Optimization.Selection",
+    "open": [],
+    "reachable": 30379
+  },
+  "Grassmannian.Optimization.invariant_in_oriented": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 6,
+    "module": "Optimization.Oriented",
+    "open": [],
+    "reachable": 55681
+  },
+  "Grassmannian.Optimization.metric_second_countable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 7,
+    "module": "Optimization.MetricBasis",
+    "open": [],
+    "reachable": 37326
+  },
+  "Grassmannian.Optimization.no_conjugate_of_nonvanishing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 3,
+    "module": "Optimization.Wronskian",
+    "open": [],
+    "reachable": 58220
+  },
+  "Grassmannian.Optimization.orient_cumulative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 44,
+    "module": "Optimization.OrientedPrefix",
+    "open": [],
+    "reachable": 56923
+  },
+  "Grassmannian.Optimization.oriented_distinct_subsequence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 1,
+    "module": "Optimization.FixedOrientation",
+    "open": [],
+    "reachable": 58115
+  },
+  "Grassmannian.Optimization.persistence": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 13,
+    "module": "Optimization.Nonconjugate",
+    "open": [],
+    "reachable": 63077
+  },
+  "Grassmannian.Optimization.perturb_relative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 2,
+    "module": "Optimization.Relative",
+    "open": [],
+    "reachable": 63897
+  },
+  "Grassmannian.Optimization.primitive_probability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 1,
+    "module": "Optimization.DistinctEven",
+    "open": [],
+    "reachable": 38098
+  },
+  "Grassmannian.Optimization.projected_of_single_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 42,
+    "module": "Optimization.Conjugate",
+    "open": [],
+    "reachable": 58399
+  },
+  "Grassmannian.Optimization.ray_in_core": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 5,
+    "module": "Optimization.Selection",
+    "open": [],
+    "reachable": 35614
+  },
+  "Grassmannian.Optimization.relative11": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 103,
+    "module": "Optimization.Assembly",
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon"
+    ],
+    "reachable": 124121
+  },
+  "Grassmannian.Optimization.relativePeriodicApproximation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 4,
+    "module": "Optimization.Relative",
+    "open": [],
+    "reachable": 65658
+  },
+  "Grassmannian.Optimization.relative_conjugate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 66,
+    "module": "Optimization.Conjugate",
+    "open": [],
+    "reachable": 94057
+  },
+  "Grassmannian.Optimization.relative_individual": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 37,
+    "module": "Optimization.Nonconjugate",
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon"
+    ],
+    "reachable": 119956
+  },
+  "Grassmannian.Optimization.relative_oriented11": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 107,
+    "module": "Optimization.OrientedPrefix",
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon"
+    ],
+    "reachable": 124125
+  },
+  "Grassmannian.Optimization.relative_oriented14": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 132,
+    "module": "Optimization.Selection",
+    "open": [],
+    "reachable": 82027
+  },
+  "Grassmannian.Optimization.relative_rigidity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 23,
+    "module": "Optimization.Relative",
+    "open": [],
+    "reachable": 93943
+  },
+  "Grassmannian.Optimization.relative_selected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 8,
+    "module": "Optimization.Relative",
+    "open": [],
+    "reachable": 80557
+  },
+  "Grassmannian.Optimization.rescale_returns": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 5,
+    "module": "Optimization.Prescribed",
+    "open": [],
+    "reachable": 55112
+  },
+  "Grassmannian.Optimization.residual_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 24,
+    "module": "Optimization.Exact",
+    "open": [],
+    "reachable": 65212
+  },
+  "Grassmannian.Optimization.reverse_in_oriented": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 7,
+    "module": "Optimization.Oriented",
+    "open": [],
+    "reachable": 56059
+  },
+  "Grassmannian.Optimization.reverse_not_on_orbit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 2,
+    "module": "Optimization.DistinctEven",
+    "open": [],
+    "reachable": 54912
+  },
+  "Grassmannian.Optimization.reverse_orbit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 1,
+    "module": "Optimization.Oriented",
+    "open": [],
+    "reachable": 55919
+  },
+  "Grassmannian.Optimization.rigid_selected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 14,
+    "module": "Optimization.Relative",
+    "open": [],
+    "reachable": 78939
+  },
+  "Grassmannian.Optimization.scalar_from_cumulative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 10,
+    "module": "Optimization.OrientedPrefix",
+    "open": [],
+    "reachable": 28138
+  },
+  "Grassmannian.Optimization.select_individual": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 35,
+    "module": "Optimization.Nonconjugate",
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon"
+    ],
+    "reachable": 119928
+  },
+  "Grassmannian.Optimization.support_wronskian": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 7,
+    "module": "Optimization.Gap",
+    "open": [],
+    "reachable": 76163
+  },
+  "Grassmannian.Optimization.vary_ray": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 9,
+    "module": "Optimization.Prescribed",
+    "open": [],
+    "reachable": 55064
+  },
+  "Grassmannian.Optimization.wronskian_obstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 1,
+    "module": "Optimization.Wronskian",
+    "open": [],
+    "reachable": 18580
+  },
+  "Grassmannian.Surfaces.Alternative.exists_negative_vertical_wr": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 4,
+    "module": "Optimization.Cone",
+    "open": [],
+    "reachable": 60709
+  },
+  "Grassmannian.Surfaces.Alternative.fixedMetric_on_patch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 0,
+    "module": "Grassmannian.Paper.Theorem_1_3.Alternative.OrientationCover",
+    "open": [],
+    "reachable": 78188
+  },
+  "Grassmannian.Surfaces.Alternative.fixedMetric_on_patch_wr": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 9,
+    "module": "Optimization.Direct",
+    "open": [],
+    "reachable": 78190
+  },
+  "Grassmannian.Surfaces.Alternative.smooth_completion_wr": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 6,
+    "module": "Optimization.Cone",
+    "open": [],
+    "reachable": 73396
+  },
+  "Grassmannian.Surfaces.Alternative.smooth_positive_wr": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 6,
+    "module": "Optimization.Direct",
+    "open": [],
+    "reachable": 69852
+  },
+  "Grassmannian.Surfaces.Alternative.square_countable_exceptions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 0,
+    "module": "Grassmannian.Paper.Theorem_1_3.Alternative.ExceptionalParameters",
+    "open": [],
+    "reachable": 63138
+  },
+  "Grassmannian.Surfaces.Alternative.supportInclusion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 0,
+    "module": "Grassmannian.Paper.Theorem_1_3.Alternative.OrientationCover",
+    "open": [],
+    "reachable": 76928
+  },
+  "Grassmannian.Surfaces.Alternative.supportInclusion_wr": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 8,
+    "module": "Optimization.Direct",
+    "open": [],
+    "reachable": 76931
+  },
+  "Grassmannian.Surfaces.fixedCurveCurrentSequence_leaf": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 6,
+    "module": "Optimization.Rel14.Currents",
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon"
+    ],
+    "reachable": 71319
+  },
+  "Grassmannian.Surfaces.nearbyOrbitApproximation_leaf": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 32,
+    "module": "Optimization.Rel14.Nearby",
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon"
+    ],
+    "reachable": 119925
+  },
+  "Grassmannian.corollary12": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 0,
+    "module": "Grassmannian.Paper.Theorem_1_2.Proof",
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon",
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalHomoclinics",
+      "Grassmannian.Surfaces.externalLiStaffa",
+      "Grassmannian.Surfaces.externalSingularSupport",
+      "Grassmannian.Surfaces.externalStableGraph",
+      "Grassmannian.Surfaces.externalUniqueContinuation",
+      "Grassmannian.Surfaces.externalWhitneyApproximation",
+      "Grassmannian.Surfaces.externalWhitneyEmbedding"
+    ],
+    "reachable": 125456
+  },
+  "Grassmannian.theorem11": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 0,
+    "module": "Grassmannian.Paper.Theorem_1_1.Proof",
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon",
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalHomoclinics",
+      "Grassmannian.Surfaces.externalLiStaffa",
+      "Grassmannian.Surfaces.externalSingularSupport",
+      "Grassmannian.Surfaces.externalStableGraph",
+      "Grassmannian.Surfaces.externalUniqueContinuation",
+      "Grassmannian.Surfaces.externalWhitneyApproximation",
+      "Grassmannian.Surfaces.externalWhitneyEmbedding"
+    ],
+    "reachable": 125350
+  },
+  "Grassmannian.theorem13": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 0,
+    "module": "Grassmannian.Paper.Theorem_1_3.Proof",
+    "open": [
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalHomoclinics",
+      "Grassmannian.Surfaces.externalLiStaffa",
+      "Grassmannian.Surfaces.externalSingularSupport",
+      "Grassmannian.Surfaces.externalStableGraph",
+      "Grassmannian.Surfaces.externalUniqueContinuation",
+      "Grassmannian.Surfaces.externalWhitneyApproximation",
+      "Grassmannian.Surfaces.externalWhitneyEmbedding"
+    ],
+    "reachable": 97012
+  },
+  "Grassmannian.theorem13_alternative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 0,
+    "module": "Grassmannian.Paper.Theorem_1_3.Alternative.Proof",
+    "open": [
+      "Grassmannian.Surfaces.externalLiStaffa"
+    ],
+    "reachable": 81216
+  },
+  "Grassmannian.theorem13_of_liStaffa": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 0,
+    "module": "Grassmannian.Paper.Theorem_1_3.Alternative.Proof",
+    "open": [],
+    "reachable": 81213
+  },
+  "Grassmannian.theorem13_of_surface_widths": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "extension_constants": 0,
+    "module": "Grassmannian.Paper.Theorem_1_3.Alternative.CriticalTestDensity",
+    "open": [],
+    "reachable": 93956
+  },
+  "Grassmannian.theorem14": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 0,
+    "module": "Grassmannian.Paper.Theorem_1_4.Proof",
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon"
+    ],
+    "reachable": 119952
+  },
+  "all_extensions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "extension_constants": 870,
+    "open": [
+      "Grassmannian.Surfaces.externalBonahon",
+      "Grassmannian.Surfaces.externalLiStaffa"
+    ],
+    "reachable": 125577
+  }
+}

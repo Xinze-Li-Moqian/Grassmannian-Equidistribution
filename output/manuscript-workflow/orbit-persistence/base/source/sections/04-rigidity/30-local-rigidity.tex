@@ -1,0 +1,163 @@
+\subsection{Rigidity near a hyperbolic periodic orbit}\label{sec:local-rigidity}
+
+\begin{proposition}\label{prop:analytic}
+Let $g$ be a real-analytic metric on a closed connected oriented
+surface. Suppose its geodesic flow has a hyperbolic periodic orbit
+$\Gamma\subseteq\mathcal K_g$ with a transverse homoclinic.
+Then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
+\end{proposition}
+\begin{proof}
+Let $\mu\in\mathcal P_g$ and set
+\[
+    u=\frac{F-1}{2}=\sum_{k\geq1}\mu_k,
+\]
+where $F$ is given by Lemma~\ref{lem:positive-modes}.
+By construction,
+\[
+    Xu=0,\qquad u_0=0,\qquad \mu=1+2\Real u.
+\]
+Thus it suffices to show that $u$ is constant on $S^gM$.
+Indeed, if $u\equiv c$, then $c=u_0=0$, and consequently
+$\mu=1$, which represents the normalized Liouville measure
+$\LiouvilleProb{g}$.
+
+The transverse homoclinic intersection will give constancy near
+$\Gamma$. To propagate this constancy without assuming analyticity
+outside $\mathcal K_g$, we shall use the one-sided Fourier
+expansion of $u$.
+
+The bound $|a_k|\leq1$ in the proof of
+Lemma~\ref{lem:positive-modes} applies to each coefficient of $u$.
+Thus $u$ is real analytic on $\mathcal K_g$ by Lemma~\ref{lem:analytic}.
+
+On $\mathcal K_g$ we have $Xu=0$ pointwise. Write $c$ for the
+constant value of $u$ on $\Gamma$. Every orbit in $W^s(\Gamma)$
+or $W^u(\Gamma)$ approaches $\Gamma$ in one time direction.
+It therefore enters $\mathcal K_g$ and lies entirely in it,
+since $\mathcal K_g$ is open and flow invariant by
+Lemma~\ref{lem:conjugate-open}. Continuity and invariance give
+\[
+ u=c\qquad\text{on }W^s(\Gamma)\cup W^u(\Gamma).
+\]
+
+To extend this identity to a neighborhood of $\Gamma$, choose
+an analytic transverse disk $\Sigma\subset\mathcal K_g$ at
+$p\in\Gamma$ with $\overline\Sigma\cap\Gamma=\{p\}$.
+It suffices to prove $u=c$ near $p$ on $\Sigma$. Flow invariance
+then gives $u=c$ in a flow box about $p$ and in its translates,
+which cover $\Gamma$.
+
+The return map $\Phi$ is analytic, so its local stable and unstable
+curves are analytic by Lemma~\ref{lem:local-curves}.
+In coordinates centered at $p$, subtracting the
+stable graph function from the $E^u$ coordinate makes the stable
+curve $y=0$. By transversality the unstable curve is then a graph
+$x=h(y)$. Replacing $x$ by $x-h(y)$ straightens it to $x=0$
+while fixing $y=0$ pointwise.
+
+Suppose $u|_\Sigma-c$ has a nonzero germ at $p$. In its expansion
+in powers of $y$, let $m$ be the first index whose coefficient
+is not identically zero in $x$. Since $u=c$ on $y=0$, we have
+\[
+ u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0,
+\]
+with $B$ analytic.
+
+\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/30-local-rigidity/10-homoclinic}
+\caption{Transverse homoclinic returns (schematic, $\lambda_s>0$).
+(a) The transverse arrows indicate contraction and expansion.
+(b) The returning sheets of $W^u(\Gamma)$ meet $W^s(\Gamma)$
+along one homoclinic orbit $\mathcal H$. Only the segments near
+successive crossings $q,q_1,q_2$ of $\Sigma$ are shown.
+(c) The open circles mark points where $y\ne0$ and $B=0$.
+Approaching $q_n$ along its unstable arc gives $B(x_n,0)=0$.}
+\label{fig:homoclinic}
+\end{figure}
+
+We first locate a sequence of homoclinic intersections on $y=0$.
+Choose a point $z$ on a transverse homoclinic orbit of $\Gamma$.
+Since $\Dist(\geoflow{g}{t}z,\Gamma)\to0$ as $t\to+\infty$,
+compactness gives a sequence $t_j\to+\infty$ such that
+$\geoflow{g}{t_j}z$ converges to some point of $\Gamma$.
+By adding a fixed time to each $t_j$, we may take this point
+to be $p$. For large $j$ the flow box at $p$ gives
+\[
+ \geoflow{g}{t_j}z=\geoflow{g}{s_j}w_j,\qquad
+ w_j\in\Sigma,\quad w_j\to p,\quad s_j\to0.
+\]
+Thus the orbit meets $\Sigma$ at arbitrarily late times $t_j-s_j$.
+All intersections of the orbit with $\Sigma$ approach $p$ as time tends to infinity,
+since $\overline\Sigma\cap\Gamma=\{p\}$. Take the
+neighborhood in Lemma~\ref{lem:local-curves} inside our chart
+and the domain of $\Phi$.
+Choose an intersection $q$ so late that it and all subsequent
+intersections lie in this neighborhood. The successive returns
+are now given by $\Phi$. Since the entire forward orbit of $q$
+under $\Phi$ stays in the neighborhood and converges to $p$, it
+lies on the \emph{local} stable curve. Thus
+\[
+ q_n=\Phi^n(q)=(x_n,0)\longrightarrow p=(0,0)
+ \qquad(n\to\infty).
+\]
+The $q_n$ are distinct, since a repeated intersection would make
+the orbit periodic, whereas it approaches $\Gamma$ without
+lying on it.
+
+We next show how transversality along the orbit gives a crossing
+in $\Sigma$ at each $q_n$ (Figure~\ref{fig:homoclinic}).
+The flow map taking $z$ to $q_n$ is a diffeomorphism preserving
+both weak manifolds. Its derivative therefore carries their
+transverse tangent planes at $z$ to transverse planes at $q_n$.
+These planes span the three-dimensional ambient space and both
+contain the flow direction, so
+\[
+ T_{q_n}W^s(\Gamma)\cap T_{q_n}W^u(\Gamma)=\R X(q_n).
+\]
+Since $T_{q_n}\Sigma$ is complementary to this line, it meets
+the two planes in distinct lines. Thus the arc of
+$W^u(\Gamma)\cap\Sigma$ through $q_n$ crosses the local stable
+curve $y=0$ transversely.
+
+Setting $y=0$ in $u|_\Sigma-c=y^m B(x,y)$ leaves $B(x,0)$
+undetermined, since $y^m$ already vanishes there. On the
+unstable arc we still have $u=c$, and the transverse crossing
+gives points of this arc with $y\ne0$ arbitrarily close to $q_n$.
+At these points we can divide by $y^m$ to obtain
+\[
+ B(x,y)=\frac{u|_\Sigma(x,y)-c}{y^m}=0.
+\]
+Letting $(x,y)$ tend to $q_n$ along the arc gives $B(x_n,0)=0$
+by continuity. The real analytic function $x\mapsto B(x,0)$
+thus has distinct zeros accumulating at zero. By the identity
+theorem in one variable it vanishes identically near zero,
+contrary to the choice of $m$. Hence $u|_\Sigma=c$ near $p$,
+and flow invariance gives $u=c$ on a neighborhood of $\Gamma$.
+
+To propagate constancy globally, we show that the nonempty
+flow-invariant open set $W=S^gM\setminus\supp(u-c)$ is also
+invariant under fiber rotations. For $\psi\in C_c^\infty(W)$,
+\[
+ f(t)=\langle u-c,\psi\circ\exp(-tV)\rangle
+     =\sum_{k\ge0}a_k e^{ikt},\qquad a_k=\langle u-c,\psi_{-k}\rangle.
+\]
+Indeed, $u-c$ has no negative modes, and rapid decay of the modes
+of $\psi$ gives absolute convergence (Lemma~\ref{lem:fourier}\ref{item:fourier-decay}).
+For small $|t|$ the rotated support stays in $W$, so $f$ vanishes
+on an open arc.
+
+Choose $N$ translates $f(t+t_j)$ whose zero sets cover the circle.
+Their product vanishes identically. Yet if $a_n$ were the first
+nonzero coefficient of $f$, the coefficient of $e^{iNnt}$ in
+the product would be $a_n^N e^{in(t_1+\cdots+t_N)}\ne0$, since
+only the lowest mode of each factor can contribute. Thus $f\equiv0$.
+The rotated tests exhaust $C_c^\infty(\exp(tV)W)$, so
+$\exp(tV)W\subseteq W$ for every $t$.
+
+Since $M$ is closed and connected, any two base points are joined
+by a geodesic. A rotation, a flow map and another rotation thus
+carry any unit vector to any other. Hence $W=S^gM$ and $u=c$
+as distributions. As observed above, $u_0=0$ now forces $c=0$,
+and $\mu=\LiouvilleProb{g}$.
+\end{proof}

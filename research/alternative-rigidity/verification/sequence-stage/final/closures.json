@@ -1,0 +1,805 @@
+{
+  "Grassmannian.theorem13": {
+    "reachable": 97012,
+    "project": 2734,
+    "projectModules": 354,
+    "projectTheorems": 2367,
+    "proofObjects": 6997433,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "open": [
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalHomoclinics",
+      "Grassmannian.Surfaces.externalLiStaffa",
+      "Grassmannian.Surfaces.externalSingularSupport",
+      "Grassmannian.Surfaces.externalStableGraph",
+      "Grassmannian.Surfaces.externalUniqueContinuation",
+      "Grassmannian.Surfaces.externalWhitneyApproximation",
+      "Grassmannian.Surfaces.externalWhitneyEmbedding"
+    ],
+    "sourceModules": 366,
+    "sourceExternal": [
+      "Grassmannian.External.GenericJets",
+      "Grassmannian.External.Homoclinics",
+      "Grassmannian.External.LiStaffa",
+      "Grassmannian.External.SingularSupport",
+      "Grassmannian.External.StableGraph",
+      "Grassmannian.External.UniqueContinuation",
+      "Grassmannian.External.WhitneyApproximation",
+      "Grassmannian.External.WhitneyEmbedding"
+    ]
+  },
+  "Grassmannian.theorem13_alternative": {
+    "reachable": 81216,
+    "project": 1596,
+    "projectModules": 206,
+    "projectTheorems": 1388,
+    "proofObjects": 3235012,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "open": [
+      "Grassmannian.Surfaces.externalLiStaffa"
+    ],
+    "sourceModules": 267,
+    "sourceExternal": [
+      "Grassmannian.External.LiStaffa",
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.theorem13_of_liStaffa": {
+    "reachable": 81213,
+    "project": 1594,
+    "projectModules": 205,
+    "projectTheorems": 1386,
+    "proofObjects": 3233646,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 267,
+    "sourceExternal": [
+      "Grassmannian.External.LiStaffa",
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.theorem13_via_genericJets": {
+    "reachable": 79107,
+    "project": 1512,
+    "projectModules": 177,
+    "projectTheorems": 1306,
+    "proofObjects": 3044351,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "open": [
+      "Grassmannian.Surfaces.externalGenericJets",
+      "Grassmannian.Surfaces.externalLiStaffa"
+    ],
+    "sourceModules": 200,
+    "sourceExternal": [
+      "Grassmannian.External.GenericJets",
+      "Grassmannian.External.LiStaffa",
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.theorem13_of_surface_widths": {
+    "reachable": 93956,
+    "project": 1731,
+    "projectModules": 225,
+    "projectTheorems": 1485,
+    "proofObjects": 3478204,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 286,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.theorem13_of_projected_sequence": {
+    "reachable": 81180,
+    "project": 1589,
+    "projectModules": 204,
+    "projectTheorems": 1382,
+    "proofObjects": 3215604,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 267,
+    "sourceExternal": [
+      "Grassmannian.External.LiStaffa",
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.theorem13_of_dense_tests": {
+    "reachable": 93450,
+    "project": 1628,
+    "projectModules": 211,
+    "projectTheorems": 1415,
+    "proofObjects": 3283619,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 275,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.theorem13_of_dense_projected": {
+    "reachable": 93452,
+    "project": 1630,
+    "projectModules": 211,
+    "projectTheorems": 1417,
+    "proofObjects": 3292577,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 275,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.theorem13_of_scalar_path": {
+    "reachable": 94054,
+    "project": 1633,
+    "projectModules": 212,
+    "projectTheorems": 1419,
+    "proofObjects": 3296491,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 275,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.theorem13_of_single_test": {
+    "reachable": 81305,
+    "project": 1605,
+    "projectModules": 206,
+    "projectTheorems": 1395,
+    "proofObjects": 3235819,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 268,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.theorem13_of_continuous_spectrum": {
+    "reachable": 93949,
+    "project": 1725,
+    "projectModules": 224,
+    "projectTheorems": 1481,
+    "proofObjects": 3474340,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 286,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.theorem13_of_ray_minmax": {
+    "reachable": 93955,
+    "project": 1730,
+    "projectModules": 225,
+    "projectTheorems": 1484,
+    "proofObjects": 3477574,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 286,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.target_of_generic_input": {
+    "reachable": 65779,
+    "project": 341,
+    "projectModules": 41,
+    "projectTheorems": 287,
+    "proofObjects": 417797,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 188,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.target_of_smooth_positive_sums": {
+    "reachable": 78915,
+    "project": 1438,
+    "projectModules": 173,
+    "projectTheorems": 1245,
+    "proofObjects": 2836373,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 188,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.target_of_projected_mixtures": {
+    "reachable": 78875,
+    "project": 1428,
+    "projectModules": 171,
+    "projectTheorems": 1236,
+    "proofObjects": 2818912,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 188,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.target_of_base_and_approximation": {
+    "reachable": 78850,
+    "project": 1407,
+    "projectModules": 170,
+    "projectTheorems": 1219,
+    "proofObjects": 2787292,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 188,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.genericPeriodicApproximation": {
+    "reachable": 65658,
+    "project": 554,
+    "projectModules": 85,
+    "projectTheorems": 466,
+    "proofObjects": 994225,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 265,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.genericMarkedApproximation": {
+    "reachable": 65658,
+    "project": 554,
+    "projectModules": 85,
+    "projectTheorems": 466,
+    "proofObjects": 1013350,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 267,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.isGδ_markedApproximation": {
+    "reachable": 64104,
+    "project": 452,
+    "projectModules": 64,
+    "projectTheorems": 369,
+    "proofObjects": 643134,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 267,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.dense_markedApproximation": {
+    "reachable": 65663,
+    "project": 557,
+    "projectModules": 86,
+    "projectTheorems": 469,
+    "proofObjects": 1017802,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 267,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.supportInclusion": {
+    "reachable": 76928,
+    "project": 1231,
+    "projectModules": 134,
+    "projectTheorems": 1067,
+    "proofObjects": 2398342,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 181,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.fixedMetric": {
+    "reachable": 78190,
+    "project": 1234,
+    "projectModules": 150,
+    "projectTheorems": 1068,
+    "proofObjects": 2400240,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 181,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.fixedMetric_on_patch": {
+    "reachable": 78188,
+    "project": 1232,
+    "projectModules": 150,
+    "projectTheorems": 1066,
+    "proofObjects": 2397007,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 181,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.fixedMetric_of_base": {
+    "reachable": 78829,
+    "project": 1396,
+    "projectModules": 169,
+    "projectTheorems": 1209,
+    "proofObjects": 2778648,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 188,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.periodicDensity": {
+    "reachable": 77279,
+    "project": 1264,
+    "projectModules": 142,
+    "projectTheorems": 1094,
+    "proofObjects": 2414318,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 188,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.smooth_positive": {
+    "reachable": 72194,
+    "project": 628,
+    "projectModules": 79,
+    "projectTheorems": 543,
+    "proofObjects": 1161928,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 137,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.propagate": {
+    "reachable": 68116,
+    "project": 620,
+    "projectModules": 64,
+    "projectTheorems": 519,
+    "proofObjects": 763868,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 119,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.nondegenerateReturn_iff_invertible": {
+    "reachable": 56896,
+    "project": 81,
+    "projectModules": 9,
+    "projectTheorems": 62,
+    "proofObjects": 33171,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 60,
+    "sourceExternal": []
+  },
+  "Grassmannian.Surfaces.Alternative.nondegenerateReturn_iff_exists_smooth_return": {
+    "reachable": 61562,
+    "project": 286,
+    "projectModules": 37,
+    "projectTheorems": 227,
+    "proofObjects": 364505,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 60,
+    "sourceExternal": []
+  },
+  "Grassmannian.Surfaces.Alternative.SingleTestUpper.exists_admissible": {
+    "reachable": 58614,
+    "project": 118,
+    "projectModules": 13,
+    "projectTheorems": 94,
+    "proofObjects": 59586,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 24,
+    "sourceExternal": []
+  },
+  "Grassmannian.Surfaces.Alternative.generic_singleTestUpper": {
+    "reachable": 57739,
+    "project": 80,
+    "projectModules": 9,
+    "projectTheorems": 61,
+    "proofObjects": 29649,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 26,
+    "sourceExternal": []
+  },
+  "Grassmannian.Surfaces.Alternative.TestAbove.mem_closure_interior": {
+    "reachable": 78834,
+    "project": 576,
+    "projectModules": 89,
+    "projectTheorems": 486,
+    "proofObjects": 1042803,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 275,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.dense_testAbove_of_critical": {
+    "reachable": 73858,
+    "project": 190,
+    "projectModules": 24,
+    "projectTheorems": 142,
+    "proofObjects": 245326,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 286,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.perturb_period": {
+    "reachable": 63897,
+    "project": 389,
+    "projectModules": 58,
+    "projectTheorems": 324,
+    "proofObjects": 628228,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 265,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.lift_nondegenerate_dense": {
+    "reachable": 61301,
+    "project": 294,
+    "projectModules": 41,
+    "projectTheorems": 232,
+    "proofObjects": 384176,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 71,
+    "sourceExternal": []
+  },
+  "Grassmannian.Surfaces.Alternative.constant_on_patch": {
+    "reachable": 61672,
+    "project": 295,
+    "projectModules": 45,
+    "projectTheorems": 233,
+    "proofObjects": 384498,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 91,
+    "sourceExternal": []
+  },
+  "Grassmannian.Surfaces.Alternative.zero_of_constant_germ": {
+    "reachable": 72204,
+    "project": 814,
+    "projectModules": 87,
+    "projectTheorems": 695,
+    "proofObjects": 1145879,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 167,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.invariant_on_conjugate": {
+    "reachable": 70336,
+    "project": 751,
+    "projectModules": 82,
+    "projectTheorems": 638,
+    "proofObjects": 1012263,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 137,
+    "sourceExternal": [
+      "Grassmannian.External.SingularSupport"
+    ]
+  },
+  "Grassmannian.Surfaces.Alternative.square_countable_exceptions": {
+    "reachable": 63138,
+    "project": 374,
+    "projectModules": 54,
+    "projectTheorems": 309,
+    "proofObjects": 581615,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 87,
+    "sourceExternal": []
+  },
+  "Grassmannian.Surfaces.Alternative.genericNondegeneratePeriods": {
+    "reachable": 62098,
+    "project": 365,
+    "projectModules": 39,
+    "projectTheorems": 291,
+    "proofObjects": 554188,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext",
+      "sorryAx"
+    ],
+    "open": [
+      "Grassmannian.Surfaces.externalGenericJets"
+    ],
+    "sourceModules": 66,
+    "sourceExternal": [
+      "Grassmannian.External.GenericJets"
+    ]
+  },
+  "Grassmannian.PeriodicRigidity.critical": {
+    "reachable": 21374,
+    "project": 1,
+    "projectModules": 1,
+    "projectTheorems": 1,
+    "proofObjects": 1735,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 3,
+    "sourceExternal": []
+  },
+  "Grassmannian.PeriodicRigidity.periodic_dense": {
+    "reachable": 39027,
+    "project": 46,
+    "projectModules": 9,
+    "projectTheorems": 37,
+    "proofObjects": 17521,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 9,
+    "sourceExternal": []
+  },
+  "Grassmannian.PeriodicRigidity.local_constancy": {
+    "reachable": 29601,
+    "project": 22,
+    "projectModules": 2,
+    "projectTheorems": 14,
+    "proofObjects": 15341,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 3,
+    "sourceExternal": []
+  },
+  "Grassmannian.PeriodicRigidity.constant_from_base": {
+    "reachable": 43577,
+    "project": 69,
+    "projectModules": 12,
+    "projectTheorems": 52,
+    "proofObjects": 33780,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 13,
+    "sourceExternal": []
+  },
+  "Grassmannian.CriticalSelection.exists_segment_models": {
+    "reachable": 56377,
+    "project": 101,
+    "projectModules": 12,
+    "projectTheorems": 78,
+    "proofObjects": 120409,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 25,
+    "sourceExternal": []
+  },
+  "Grassmannian.CriticalSelection.secant_le_of_critical_selection": {
+    "reachable": 49032,
+    "project": 18,
+    "projectModules": 4,
+    "projectTheorems": 16,
+    "proofObjects": 49719,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 4,
+    "sourceExternal": []
+  },
+  "Grassmannian.TwoSheeted.invariant_branch": {
+    "reachable": 8949,
+    "project": 6,
+    "projectModules": 2,
+    "projectTheorems": 4,
+    "proofObjects": 3805,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "open": [],
+    "sourceModules": 4,
+    "sourceExternal": []
+  }
+}

@@ -1,0 +1,21 @@
+Grassmannian.CriticalSelection.exists_segment_models.{u_2, u_3} {B : Type u_2} [NormedAddCommGroup B]
+  [InnerProductSpace ℝ B] [FiniteDimensional ℝ B] {M : Type u_3} [TopologicalSpace M] [ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] (g : Grassmannian.SmoothMetric B M)
+  (f : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤) [CompactSpace M] [T2Space M]
+  [Nonempty M] :
+  ∃ L,
+    ∀ (s : ℝ),
+      have h := g.conformal (s • f);
+      ∀ (γ : h.flow.PeriodicTrajectory),
+        ∃ i, (L i).Realizes s γ.period ((∫ (t : ℝ) in 0..γ.period, f (h.base (h.flow.toFun t γ.point))) / γ.period)
+'Grassmannian.CriticalSelection.conformal_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.firstVariation_of_conformal_speed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.CriticalSelection.smooth_conformal_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.CriticalSelection.exists_segment_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+ROOT Grassmannian.CriticalSelection.conformal_boundary | project declarations 1 | monitored declarations 0
+ROOT Grassmannian.CriticalSelection.firstVariation_of_conformal_speed | project declarations 4 | monitored declarations 0
+ROOT Grassmannian.CriticalSelection.smooth_conformal_family | project declarations 11 | monitored declarations 0
+ROOT Grassmannian.CriticalSelection.exists_segment_models | project declarations 101 | monitored declarations 1
+  Grassmannian.SmoothMetric.normalizeVector_smooth

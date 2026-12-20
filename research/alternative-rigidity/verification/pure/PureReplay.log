@@ -1,0 +1,4 @@
+Fresh environment. 81786 constants, axioms #[propext, Classical.choice, Quot.sound]
+kernel accepted Grassmannian.theorem13_alternative
+kernel accepted Grassmannian.NoWidth.denseGδ
+PASS. No registered input, partial definition or nonstandard axiom in replay.

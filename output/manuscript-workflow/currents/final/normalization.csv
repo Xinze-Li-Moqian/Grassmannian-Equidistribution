@@ -1,0 +1,13 @@
+﻿unit,file,line,slot,formula,tex,verification
+U018,sections/05-currents/20-liouville-current.tex,109,1,2/\pi,Integration in $\theta$ gives $2/\pi$ per unit of arclength.,每单位弧长的角积分。两方向各贡献 1/(2π)。
+U018,sections/05-currents/20-liouville-current.tex,128,2,\frac2\pi,"i(\CountingCurrent{c},\LiouvilleCurrent{g})=\frac2\pi\Len{g}(c),\qquad",指定满周期，计数流配对等于 2/π 乘标记长度。
+U018,sections/05-currents/20-liouville-current.tex,129,3,\frac2\pi,"i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})=\frac2\pi\Ar{g}.",以第一条线的横截测度乘弧长再积分，质量为面积。
+U018,sections/05-currents/20-liouville-current.tex,133,4,\pi/2,"$(\pi/2)\LiouvilleCurrent{g}$, so that intersection gives marked",直接恢复长度的常见约定乘 π/2，仅作比较。
+U018,sections/05-currents/20-liouville-current.tex,138,5,\frac\pi2,"\Len{g}(\alpha)=\frac{\pi}{2}i(\alpha,\LiouvilleCurrent{g}).",长度泛函使用 π/2，恰好抵消 2/π。
+U018,sections/05-currents/20-liouville-current.tex,171,6,2|v|_h/\pi,along the $g$-line. Integrating in angle yields $2|v|_h/\pi$,混合度量，按 g 的弧长积分时须有 h 速度。
+U019,sections/05-currents/30-angular-rigidity.tex,84,1,\frac2\pi,=\frac2\pi\Ar{g}.,带权自交的极限，权重平方。
+U019,sections/05-currents/30-angular-rigidity.tex,91,2,\frac2\pi,"\frac2\pi\Ar{g}\leq s^{-2}(\nu\otimes\nu)(E_{g,s}).",先固定 s，除以 s² 后应用闭集上界。
+U019,sections/05-currents/30-angular-rigidity.tex,158,3,2/\pi,"$2/\pi$, exactly the constant in \eqref{eq:short-crossing}.",均匀方向的绝对正弦均值。
+U019,sections/05-currents/30-angular-rigidity.tex,166,4,\frac2\pi,|\sin t|=\frac2\pi-\frac4\pi\sum_{k\geq1},绝对收敛 Fourier 展开的零模。
+U019,sections/05-currents/30-angular-rigidity.tex,171,5,\frac2\pi,\frac2\pi\Ar{g}\leq\frac2\pi\Ar{g},相交下界乘总面积。
+U019,sections/05-currents/30-angular-rigidity.tex,171,6,\frac2\pi,\frac2\pi\Ar{g}\leq\frac2\pi\Ar{g},逐纤维零模按面积积分。

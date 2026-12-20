@@ -1,0 +1,51 @@
+﻿unit,part,source,old_paragraph,new_paragraph,old_lines,new_lines,action,reason,old,new
+U010,1,sections/04-rigidity/00-opening.tex,1-3,1-2,1–15,1–19,重排,把定理 1.3 的量词和结论置于首句。从 §2 用弱紧性排除所有其他聚点。KKW 与 Han 讨论的投影唯一性保留在反演假设之前。,"If $\mu\in\Prob(S^gM)$ is flow invariant and $\pi_\#\mu=\dd\Ar{g}/\Ar{g}$, must
+$\mu=\LiouvilleProb{g}$?
+
+Katok, Knieper and Weiss \cite[Conjecture~3]{KKW} conjectured
+that the answer is yes on every compact negatively curved manifold,
+with normalized volume in place of normalized area.
+Han \cite[Theorem~1.1]{Han} proved this uniqueness on complete
+oriented surfaces of finite area whose geodesic flow is ergodic
+with respect to Liouville measure.
+
+Every weak limit $\mu$ of the symmetrized orbital averages
+in \eqref{eq:averages} has the additional symmetry $R_\#\mu=\mu$.
+Under this symmetry we prove uniqueness for a Baire-generic
+$g\in\mathcal C$, without assuming ergodicity
+(Theorem~\ref{thm:rigidity}).","Our aim is to prove that for a Baire-generic $g\in\mathcal C$,
+\[
+                   \mathcal P_g=\{\LiouvilleProb{g}\}.
+\]
+This suffices for Theorem~\ref{thm:rigidity}. Indeed, for any
+sequence equidistributed on $M$, every subsequential limit of
+the averages \eqref{eq:averages} belongs to $\mathcal P_g$
+by Section~\ref{sec:preliminaries}. Uniqueness and compactness
+then give convergence of the whole sequence to $\LiouvilleProb{g}$.
+
+One can ask whether flow invariance and projection to normalized
+area alone determine the measure. Katok, Knieper and Weiss
+\cite[Conjecture~3]{KKW} conjectured this for compact negatively
+curved manifolds, with normalized volume in place of area.
+Han \cite[Theorem~1.1]{Han} proved it for complete oriented
+surfaces of finite area with ergodic Liouville measure.
+Here the symmetrization in \eqref{eq:orbital} gives us the
+additional invariance under velocity reversal. We make no
+ergodicity assumption."
+U010,2,sections/04-rigidity/00-opening.tex,-,3,,21–28,展开,先把正频分布在共轭点区域上的解析性与全局传播分开。判据需要一条双曲轨道及横截同宿点。,,"The proof has two parts. In Sections~\ref{sec:analytic-regularity}--\ref{sec:local-rigidity}
+we give a criterion for uniqueness on an oriented surface.
+For a real-analytic metric the positive Fourier modes of
+$\mu\in\mathcal P_g$ sum to an analytic function on $\mathcal K_g$.
+Near a hyperbolic periodic orbit in this set, a transverse
+homoclinic intersection forces the sum to be constant. Its
+one-sided Fourier expansion then propagates constancy beyond
+$\mathcal K_g$ (Proposition~\ref{prop:analytic})."
+U010,3,sections/04-rigidity/00-opening.tex,-,4,,30–38,展开,第二部分明确先在光滑类中取得构型，再解析逼近，必要时上覆盖，最后由闭图把稠密加强为泛性。,,"In Sections~\ref{sec:dynamics} and~\ref{sec:density} we construct
+such metrics densely. We first work with smooth metrics, for
+which genericity gives us control of the return map even when
+the orbit supplied by Corollary~\ref{cor:negative} is elliptic.
+Once we have a hyperbolic orbit and a transverse homoclinic
+intersection, we retain both under analytic approximation.
+For nonorientable $M$ we apply the criterion on the orientation
+cover. The closed graph property of $g\mapsto\mathcal P_g$
+then allows us to pass from density to genericity on $M$."

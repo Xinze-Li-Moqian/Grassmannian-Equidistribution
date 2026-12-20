@@ -1,0 +1,240 @@
+﻿unit,part,source,old_paragraph,new_paragraph,old_lines,new_lines,action,reason,old,new
+U022,1,sections/06-selection/20-selection.tex,1,1,1–3,1–3,保留,已核对照版本与定稿，段落和源码一致。,"\subsection{Selection by conformal variation}\label{sec:conformal-selection}
+We may now assume $\chi(M)<0$. We choose the classes and
+their weights using $C_g$ and hold both fixed as we vary the metric.","\subsection{Selection by conformal variation}\label{sec:conformal-selection}
+We may now assume $\chi(M)<0$. We choose the classes and
+their weights using $C_g$ and hold both fixed as we vary the metric."
+U022,2,sections/06-selection/20-selection.tex,2,2,5–27,5–27,保留,已核对照版本与定稿，段落和源码一致。,"\begin{proposition}\label{prop:selection}
+Each $g\in\mathcal O$ admits metrics $h_j\in\mathcal O$ and
+closed $h_j$-geodesics $\gamma_j$ with
+\[
+ h_j\longrightarrow g\ \text{smoothly},\qquad
+ (\rho_{h_j}^{-1})_\#
+ \left(\frac{\orbmeas{\gamma_j}}{\Len{h_j}(\gamma_j)}\right)
+ \rightharpoonup(\rho_g^{-1})_\#\LiouvilleProb{g}.
+\]
+\end{proposition}
+\begin{proof}
+By Section~\ref{sec:current}, choose classes $c_n$ and weights
+$w_n>0$ with $w_nc_n\rightharpoonup C_g$. Fix smooth real test
+functions $f_1,\ldots,f_m$ with $f_1=1$. Take a closed ball $B$
+of positive radius centered at zero in $\R^m$ so small that
+$g_t\in\mathcal O$ on a neighborhood of $B$. For each fixed
+$t\in B$, by \eqref{eq:length-current}, continuity of intersection
+and \eqref{eq:conformal-bound},
+\[
+ w_n\Len{g_t}(c_n)\longrightarrow
+ \Len{g_t}(C_g)\le\int_M e^{t\cdot f}\,\dd\Ar{g},
+\]
+with equality at $t=0$ by \eqref{eq:crofton}.","\begin{proposition}\label{prop:selection}
+Each $g\in\mathcal O$ admits metrics $h_j\in\mathcal O$ and
+closed $h_j$-geodesics $\gamma_j$ with
+\[
+ h_j\longrightarrow g\ \text{smoothly},\qquad
+ (\rho_{h_j}^{-1})_\#
+ \left(\frac{\orbmeas{\gamma_j}}{\Len{h_j}(\gamma_j)}\right)
+ \rightharpoonup(\rho_g^{-1})_\#\LiouvilleProb{g}.
+\]
+\end{proposition}
+\begin{proof}
+By Section~\ref{sec:current}, choose classes $c_n$ and weights
+$w_n>0$ with $w_nc_n\rightharpoonup C_g$. Fix smooth real test
+functions $f_1,\ldots,f_m$ with $f_1=1$. Take a closed ball $B$
+of positive radius centered at zero in $\R^m$ so small that
+$g_t\in\mathcal O$ on a neighborhood of $B$. For each fixed
+$t\in B$, by \eqref{eq:length-current}, continuity of intersection
+and \eqref{eq:conformal-bound},
+\[
+ w_n\Len{g_t}(c_n)\longrightarrow
+ \Len{g_t}(C_g)\le\int_M e^{t\cdot f}\,\dd\Ar{g},
+\]
+with equality at $t=0$ by \eqref{eq:crofton}."
+U022,3,sections/06-selection/20-selection.tex,3,3,29–35,29–35,保留,已核对照版本与定稿，段落和源码一致。,"By \eqref{eq:length-variation}, differentiating the first and last
+expressions in $t_i$ at zero gives
+$w_n\int_{\gamma_{c_n}(g)} f_i\,\dd s_g$ and
+$\int_M f_i\,\dd\Ar{g}$. Even uniform convergence of the
+weighted lengths would not justify differentiating the limit.
+We can, however, compare the derivatives at a nearby parameter,
+provided the same parameter works for all $m$ tests.","By \eqref{eq:length-variation}, differentiating the first and last
+expressions in $t_i$ at zero gives
+$w_n\int_{\gamma_{c_n}(g)} f_i\,\dd s_g$ and
+$\int_M f_i\,\dd\Ar{g}$. Even uniform convergence of the
+weighted lengths would not justify differentiating the limit.
+We can, however, compare the derivatives at a nearby parameter,
+provided the same parameter works for all $m$ tests."
+U022,4,sections/06-selection/20-selection.tex,4,4,37–42,37–42,保留,已核对照版本与定稿，段落和源码一致。,"Let $t_n$ maximize the continuous function
+\[
+ Q_n(t)=w_n\Len{g_t}(c_n)-\int_M e^{t\cdot f}\,\dd\Ar{g}-|t|^2
+\]
+on $B$. The quadratic term makes the limiting function strictly
+negative away from zero.","Let $t_n$ maximize the continuous function
+\[
+ Q_n(t)=w_n\Len{g_t}(c_n)-\int_M e^{t\cdot f}\,\dd\Ar{g}-|t|^2
+\]
+on $B$. The quadratic term makes the limiting function strictly
+negative away from zero."
+U022,5,sections/06-selection/20-selection.tex,5,5,44–66,44–66,保留,已核对照版本与定稿，段落和源码一致。,"Suppose $t_n\to a\in B$ along a subsequence. We know the limit of
+$w_n\Len{g_a}(c_n)$ since $a$ is fixed. The ratio of the line
+elements for $g_{t_n}$ and $g_a$ is $e^{(t_n-a)\cdot f}$, so
+taking infima over representatives of $c_n$ gives
+\[
+ \left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|
+ \leq\|(t_n-a)\cdot f\|_\infty .
+\]
+Thus $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(C_g)$ along this subsequence.
+Passing to the limit in $Q_n(0)\leq Q_n(t_n)$ gives
+\[
+ 0\leq\Len{g_a}(C_g)-\int_M e^{a\cdot f}\,\dd\Ar{g}-|a|^2
+ \leq -|a|^2.
+\]
+Thus every accumulation point is zero. By compactness of $B$,
+$t_n\to0$. For large $n$ all $m$ partial derivatives of $Q_n$
+vanish at the same interior point $t_n$ (Figure~\ref{fig:selection}).
+By \eqref{eq:length-variation} we obtain, for $1\le i\le m$,
+\begin{equation}\label{eq:moments}
+ w_n\int_{\gamma_{c_n}(g_{t_n})} f_i\,\dd s_{g_{t_n}}
+ =\int_M f_i e^{t_n\cdot f}\,\dd\Ar{g}+2(t_n)_i
+ \longrightarrow\int_M f_i\,\dd\Ar{g}.
+\end{equation}","Suppose $t_n\to a\in B$ along a subsequence. We know the limit of
+$w_n\Len{g_a}(c_n)$ since $a$ is fixed. The ratio of the line
+elements for $g_{t_n}$ and $g_a$ is $e^{(t_n-a)\cdot f}$, so
+taking infima over representatives of $c_n$ gives
+\[
+ \left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|
+ \leq\|(t_n-a)\cdot f\|_\infty .
+\]
+Thus $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(C_g)$ along this subsequence.
+Passing to the limit in $Q_n(0)\leq Q_n(t_n)$ gives
+\[
+ 0\leq\Len{g_a}(C_g)-\int_M e^{a\cdot f}\,\dd\Ar{g}-|a|^2
+ \leq -|a|^2.
+\]
+Thus every accumulation point is zero. By compactness of $B$,
+$t_n\to0$. For large $n$ all $m$ partial derivatives of $Q_n$
+vanish at the same interior point $t_n$ (Figure~\ref{fig:selection}).
+By \eqref{eq:length-variation} we obtain, for $1\le i\le m$,
+\begin{equation}\label{eq:moments}
+ w_n\int_{\gamma_{c_n}(g_{t_n})} f_i\,\dd s_{g_{t_n}}
+ =\int_M f_i e^{t_n\cdot f}\,\dd\Ar{g}+2(t_n)_i
+ \longrightarrow\int_M f_i\,\dd\Ar{g}.
+\end{equation}"
+U022,6,sections/06-selection/20-selection.tex,6,6,68–76,68–76,保留,已核对照版本与定稿，段落和源码一致。,"\begin{figure}[!htb]
+\centering
+\input{figures/06-selection/20-selection/10-selection}
+\caption{Selection by conformal variation.
+(a) An interior maximum for two parameters (schematic).
+No concavity is needed. (b) In~\eqref{eq:moments} the same metric
+$g_{t_n}$ works for all $m$ tests.}
+\label{fig:selection}
+\end{figure}","\begin{figure}[!htb]
+\centering
+\input{figures/06-selection/20-selection/10-selection}
+\caption{Selection by conformal variation.
+(a) An interior maximum for two parameters (schematic).
+No concavity is needed. (b) In~\eqref{eq:moments} the same metric
+$g_{t_n}$ works for all $m$ tests.}
+\label{fig:selection}
+\end{figure}"
+U022,7,sections/06-selection/20-selection.tex,7,7,78–105,78–105,保留,已核对照版本与定稿，段落和源码一致。,"Choose a sequence of smooth real functions dense in $C(M)$
+for the uniform norm, starting with $1$. For the first $m$ tests,
+choose $B$ so small that for every $t\in B$ the first $m$
+seminorms of $g_t-g$ defining the smooth topology are below $1/m$.
+Write
+$t_n^{(m)}$ for the maximizers chosen with these tests and
+this ball. Choose $n(m)$ strictly increasing so that the errors
+in \eqref{eq:moments} are below $1/m$ for all $i\le m$. Put
+\[
+ h_m=g_{t_{n(m)}^{(m)}},\qquad
+ \gamma_m=\gamma_{c_{n(m)}}(h_m),\qquad
+ \nu_m=w_{n(m)}\orbmeas{\gamma_m}.
+\]
+Then $h_m\to g$ smoothly. The test $f_1=1$ shows that the masses
+converge to $\Ar{g}$.
+By uniform approximation and the choice of classes,
+\[
+ \pi_\#\nu_m\rightharpoonup\dd\Ar{g},\qquad
+ w_{n(m)}c_{n(m)}\rightharpoonup C_g .
+\]
+After radial identification, boundedness of the masses gives
+weak relative compactness on $S^{g_*}M$. By Lemma~\ref{lem:closed-graph}
+every subsequential limit projects to $\dd\Ar{g}$.
+Proposition~\ref{prop:angular} therefore gives
+$\nu_m\rightharpoonup\Liouville{g}/(2\pi)$ for the whole sequence.
+Dividing $\nu_m$ by its mass $w_{n(m)}\Len{h_m}(\gamma_m)$
+cancels the weight and gives the asserted probability limit.
+\end{proof}","Choose a sequence of smooth real functions dense in $C(M)$
+for the uniform norm, starting with $1$. For the first $m$ tests,
+choose $B$ so small that for every $t\in B$ the first $m$
+seminorms of $g_t-g$ defining the smooth topology are below $1/m$.
+Write
+$t_n^{(m)}$ for the maximizers chosen with these tests and
+this ball. Choose $n(m)$ strictly increasing so that the errors
+in \eqref{eq:moments} are below $1/m$ for all $i\le m$. Put
+\[
+ h_m=g_{t_{n(m)}^{(m)}},\qquad
+ \gamma_m=\gamma_{c_{n(m)}}(h_m),\qquad
+ \nu_m=w_{n(m)}\orbmeas{\gamma_m}.
+\]
+Then $h_m\to g$ smoothly. The test $f_1=1$ shows that the masses
+converge to $\Ar{g}$.
+By uniform approximation and the choice of classes,
+\[
+ \pi_\#\nu_m\rightharpoonup\dd\Ar{g},\qquad
+ w_{n(m)}c_{n(m)}\rightharpoonup C_g .
+\]
+After radial identification, boundedness of the masses gives
+weak relative compactness on $S^{g_*}M$. By Lemma~\ref{lem:closed-graph}
+every subsequential limit projects to $\dd\Ar{g}$.
+Proposition~\ref{prop:angular} therefore gives
+$\nu_m\rightharpoonup\Liouville{g}/(2\pi)$ for the whole sequence.
+Dividing $\nu_m$ by its mass $w_{n(m)}\Len{h_m}(\gamma_m)$
+cancels the weight and gives the asserted probability limit.
+\end{proof}"
+U022,8,sections/06-selection/20-selection.tex,8,8,107–121,107–121,保留,已核对照版本与定稿，段落和源码一致。,"\begin{proof}[Proof of Theorem~\ref{thm:individual}]
+We now fix the metric by a Baire category argument. Using radial
+identification, for $k\ge1$ set
+\[
+ E_k=\bigcup_c\left\{h\in\mathcal O:
+ d_w\left(\frac{\orbmeas{\gamma_c(h)}}{\Len{h}(c)},
+              \LiouvilleProb{h}\right)<1/k\right\},
+\]
+where $c$ ranges over nontrivial classes. For fixed $c$ the
+inequality persists by Lemmas~\ref{lem:closed-graph}
+and~\ref{lem:unique-minimizer}, so $E_k$ is open.
+For any $g\in\mathcal O$, the orbital probabilities in
+Proposition~\ref{prop:selection} and the measures $\LiouvilleProb{h_j}$
+both converge to $\LiouvilleProb{g}$. Thus $h_j\in E_k$ for
+large $j$, proving density.","\begin{proof}[Proof of Theorem~\ref{thm:individual}]
+We now fix the metric by a Baire category argument. Using radial
+identification, for $k\ge1$ set
+\[
+ E_k=\bigcup_c\left\{h\in\mathcal O:
+ d_w\left(\frac{\orbmeas{\gamma_c(h)}}{\Len{h}(c)},
+              \LiouvilleProb{h}\right)<1/k\right\},
+\]
+where $c$ ranges over nontrivial classes. For fixed $c$ the
+inequality persists by Lemmas~\ref{lem:closed-graph}
+and~\ref{lem:unique-minimizer}, so $E_k$ is open.
+For any $g\in\mathcal O$, the orbital probabilities in
+Proposition~\ref{prop:selection} and the measures $\LiouvilleProb{h_j}$
+both converge to $\LiouvilleProb{g}$. Thus $h_j\in E_k$ for
+large $j$, proving density."
+U022,9,sections/06-selection/20-selection.tex,9,9,123–132,123–132,保留,已核对照版本与定稿，段落和源码一致。,"Fix $g$ in the residual set $\bigcap_k E_k$ and choose one
+geodesic for each $k$ satisfying the inequality. Their symmetrized
+probabilities converge to $\LiouvilleProb{g}$. As in the proof of
+Lemma~\ref{lem:unique-minimizer}, a geometric image determines
+the orbit up to reversal and iteration, hence determines its
+symmetrized probability. This probability is singular with respect
+to $\LiouvilleProb{g}$, so no image can recur infinitely often.
+Pass to a subsequence with pairwise distinct images and take
+primitive representatives. This preserves \eqref{eq:individual}.
+\end{proof}","Fix $g$ in the residual set $\bigcap_k E_k$ and choose one
+geodesic for each $k$ satisfying the inequality. Their symmetrized
+probabilities converge to $\LiouvilleProb{g}$. As in the proof of
+Lemma~\ref{lem:unique-minimizer}, a geometric image determines
+the orbit up to reversal and iteration, hence determines its
+symmetrized probability. This probability is singular with respect
+to $\LiouvilleProb{g}$, so no image can recur infinitely often.
+Pass to a subsequence with pairwise distinct images and take
+primitive representatives. This preserves \eqref{eq:individual}.
+\end{proof}"

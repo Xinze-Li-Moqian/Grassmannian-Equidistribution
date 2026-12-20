@@ -12,24 +12,38 @@ To prove density, we vary the metric within its conformal class.
 For every $\varphi\in C^\infty(M,\R)$ and $\varepsilon>0$, the following hold.
 \begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
 \item The set $\AdmissibleSet{\varphi}{\varepsilon}$ is open and dense in $\Met^\infty(M)$.
-\item For every $\ConfClass{g_0}\in\Conf(M)$, the set
-$\AdmissibleSet{\varphi}{\varepsilon}\cap\ConfClass{g_0}$ is relatively open and dense
-in $\ConfClass{g_0}$.
+\item For every $\ConfClass{g}\in\Conf(M)$, the set
+$\AdmissibleSet{\varphi}{\varepsilon}\cap\ConfClass{g}$ is relatively open and dense
+in $\ConfClass{g}$.
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
 \emph{Openness in (i) and (ii).}
-Let $g\in\AdmissibleSet{\varphi}{\varepsilon}$ and choose a primitive
-closed $g$-geodesic $\gamma$ as in Definition~\ref{def:test-open}.
-Since $\gamma$ is nondegenerate at its primitive period
-$T=\Len{g}(\gamma)$, Lemma~\ref{lem:persistence}(ii)--(iii) gives, for every
-metric $h$ in a neighborhood of $g$ in $\Met^\infty(M)$, a closed
-$h$-geodesic $\gamma_h$ with marked period $T_h$ near $T$.
-The return at $T_h$ is nondegenerate.
+We first show that admissibility is preserved under sufficiently small perturbations of the metric.
+Let $g\in\AdmissibleSet{\varphi}{\varepsilon}$ and choose a primitive closed $g$-geodesic $\gamma$ as in Definition~\ref{def:test-open}. Then
+\[
+ \frac{1}{\Len{g}(\gamma)}\int_\gamma\varphi\,\LengthElement{g}
+ >\frac{1}{\Ar{g}}\int_M\varphi\,\areaform{g}-\varepsilon.
+\]
+Moreover, $\gamma$ is nondegenerate at its primitive period $T=\Len{g}(\gamma)$ in the sense of Definition~\ref{def:return}.
 
-Let $\gamma_h^0$ be the underlying primitive geodesic and write
-$T_h=m_h\Len{h}(\gamma_h^0)$ with $m_h\geq1$ an integer.
+Let $z=(\gamma(0),\dot\gamma(0))\in S^gM$. Then $\geoflow gT(z)=z$. Identifying the unit tangent bundles with $\Rays$ as in Notation~\ref{not:rays}, we apply Lemma~\ref{lem:persistence}(ii) to obtain a neighborhood $\mathcal U$ of $g$ in $\Met^\infty(M)$ and a continuous family of periodic vectors and marked periods
+\[
+ \mathcal U\longrightarrow\Rays\times(0,\infty),
+ \qquad h\longmapsto(z_h,T_h),
+\]
+such that
+\[
+ \geoflow h{T_h}(z_h)=z_h,
+ \qquad (z_h,T_h)\longrightarrow(z,T)
+ \quad\text{as }h\to g.
+\]
+By Lemma~\ref{lem:persistence}(iii), $z_h$ remains nondegenerate at the marked period $T_h$.
+
+Let $\gamma_h$ be the corresponding unit-speed closed $h$-geodesic. We now verify that its underlying primitive closed geodesic $\gamma_h^0$ satisfies both conditions in Definition~\ref{def:test-open} for all $h$ sufficiently close to $g$.
+
+Write $T_h=m_h\Len{h}(\gamma_h^0)$ with $m_h\geq1$ an integer.
 If the derivative of the primitive return had a nonzero fixed
 vector, its $m_h$-th power would fix the same vector, contrary
 to nondegeneracy at $T_h$. Thus $\gamma_h^0$ satisfies
@@ -37,9 +51,8 @@ Definition~\ref{def:test-open}(i).
 
 To verify Definition~\ref{def:test-open}(ii), observe that traversing $\gamma_h^0$ exactly $m_h$
 times multiplies both the arclength integral and the length by
-$m_h$. Identifying the unit bundles with $\Rays$ as in
-Notation~\ref{not:rays}, we have $\symorb{\gamma_h}\weak\symorb\gamma$
-as $h\to g$ by Lemma~\ref{lem:persistence}(iv). Since $\varphi\circ\pi$
+$m_h$. By Lemma~\ref{lem:persistence}(iv), we have
+$\symorb{\gamma_h}\weak\symorb\gamma$ as $h\to g$. Since $\varphi\circ\pi$
 is continuous on $\Rays$, Lemma~\ref{lem:orbit-projection} gives
 \[
 \begin{aligned}
@@ -64,8 +77,8 @@ give, for all $h$ sufficiently close to $g$,
  >\frac{1}{\Ar{h}}\int_M\varphi\,\areaform{h}-\varepsilon.
 \]
 Thus $h\in\AdmissibleSet{\varphi}{\varepsilon}$ for all such $h$,
-proving openness in (i). For every $\ConfClass{g_0}\in\Conf(M)$,
-the intersection of this open set with $\ConfClass{g_0}$ is open
+proving openness in (i). For every $\ConfClass{g}\in\Conf(M)$,
+the intersection of this open set with $\ConfClass{g}$ is open
 in the relative topology, as asserted in (ii).
 
 \smallskip
@@ -73,18 +86,18 @@ in the relative topology, as asserted in (ii).
 We first prove density in each prescribed conformal class. More precisely,
 we show in three steps that
 \[
- \overline{\AdmissibleSet{\varphi}{\varepsilon}\cap\ConfClass{g_0}}^{\,\ConfClass{g_0}}
-       =\ConfClass{g_0}
- \qquad\text{for every }\ConfClass{g_0}\in\Conf(M).
+ \overline{\AdmissibleSet{\varphi}{\varepsilon}\cap\ConfClass{g}}^{\,\ConfClass{g}}
+       =\ConfClass{g}
+ \qquad\text{for every }\ConfClass{g}\in\Conf(M).
 \]
 
 \ifdim\dimexpr\pagegoal-\pagetotal\relax<6\baselineskip\newpage\fi
 \smallskip
 \noindent\emph{Step 1. Conformal variation and the Weyl law.}
-Fix a class $\ConfClass{g_0}$, a metric $g\in\ConfClass{g_0}$
-and a relatively open neighborhood $U$ of $g$ in this class.
+Fix $g\in\Met^\infty(M)$
+and a relatively open neighborhood $U$ of $g$ in $\ConfClass{g}$.
 Take $b>0$ so small that $g_t=e^{2t\varphi}g$ belongs to $U$
-for all $t\in[0,b]$. By Theorem~\ref{thm:widths}(i), for each
+for all $t\in[0,b]$. By Theorem~\ref{thm:widths}, for each
 integer $p\geq1$ the function
 \[
  w_p(t):=\log\frac{\Width p(g_t)}{\sqrt{\Ar{g_t}}}
@@ -107,7 +120,7 @@ Thus, for all sufficiently large $p$, we have $w_p(b)>w_p(0)$.
 
 \smallskip
 \noindent\emph{Step 2. Finite-dimensional critical representations.}
-Fix such a $p$. For each $t\in(0,b)$, Theorem~\ref{thm:widths}(ii) gives distinct primitive closed $g_t$-geodesics $\gamma_1,\ldots,\gamma_N$ and positive integers
+Fix such a $p$. For each $t\in(0,b)$, Theorem~\ref{thm:width-realization} gives distinct primitive closed $g_t$-geodesics $\gamma_1,\ldots,\gamma_N$ and positive integers
 $m_1,\ldots,m_N$ such that
 \[
  \Width p(g_t)=\sum_{i=1}^N m_i\Len{g_t}(\gamma_i).
@@ -250,42 +263,107 @@ Any curve attaining the maximum satisfies \eqref{eq:witness} at $h=g_t$.
 
 \smallskip
 \noindent\emph{Step 3. Removal of degeneracy.}
-We keep this primitive geodesic fixed. Distinct passages through
-the same point are transverse. Equal velocities would reduce the
-period, and opposite velocities would force zero velocity at the
-intervening midpoint by uniqueness. The corresponding parameter
-pairs are isolated and lie off a uniform neighborhood of the
-diagonal, hence are finite. On a short embedded arc disjoint from
-the other passages choose a normal coordinate times a cutoff
-supported in a thin tube. The resulting smooth function $a$
-vanishes on the whole curve and has $\dd a\ne0$ on a subarc.
+Let $\gamma$ be a primitive closed $h$-geodesic selected in Step~2
+and let $T=\Len h(\gamma)$. We already have the strict inequality
+\eqref{eq:witness}. It remains to make $\gamma$ nondegenerate.
+We shall vary the curvature along $\gamma$ while keeping $\gamma$
+itself a unit-speed geodesic.
+
+We first find a short arc of $\gamma$ visited only once in a period.
+Suppose $\gamma(t_1)=\gamma(t_2)$ with $0<t_2-t_1<T$. Equal velocities
+would give a smaller period. Opposite velocities would imply
+$\gamma(t_1+u)=\gamma(t_2-u)$ by uniqueness. Differentiating at
+$u=(t_2-t_1)/2$ would then give zero velocity at the midpoint.
+Thus the two branches meet transversely. The corresponding parameter
+pairs are isolated in $(\R/T\mathbb Z)^2$. Since $\gamma$ is locally
+embedded, no such pairs accumulate on the diagonal. By compactness
+there are only finitely many of them.
+
+Choose a point of $\gamma$ away from these crossings. In a small
+neighborhood $U_0$ meeting only this arc, take Fermi coordinates
+$(u,r)$, where $u$ is arclength along the arc and $r$ is signed
+normal distance. Choose $\chi\in C_c^\infty(U_0)$ equal to one near
+the point and extend $a(u,r)=r\chi(u,r)$ by zero outside $U_0$
+(Figure~\ref{fig:normal-perturbation}). Then $a$ vanishes along all
+of $\gamma$, whereas $\dd a=\dd r$ on a subarc.
 Compare \cite[Lemma~2.6]{White} and \cite[Proposition~4.5]{LiStaffa}.
 
-For $h_s=e^{2sa^2}h$ the metric and its first derivatives are
-unchanged along the curve, so it remains a unit-speed geodesic
-of the same period $T$. The conformal curvature formula there gives
+\begin{figure}[!htb]
+\centering
+\input{figures/normal-perturbation}
+\caption{The perturbation is supported away from the self-intersections.
+On the green subarc $a^2=r^2$ near the curve, so its first normal
+derivative vanishes and its second normal derivative equals two.}
+\label{fig:normal-perturbation}
+\end{figure}
+
+For $s\in\R$ set $h_s=e^{2sa^2}h$. Since $a^2=0$ and
+$\dd(a^2)=2a\,\dd a=0$ along $\gamma$, the metrics $h_s$ and $h$
+agree there to first order. In particular, the connection along
+$\gamma$ is unchanged and $\gamma$ remains a unit-speed geodesic
+of primitive period $T$. With $\Delta_h=\operatorname{div}_h\nabla_h$,
+the conformal curvature formula gives, along $\gamma$,
 \[
-            K_{h_s}=K_h-sB,\qquad B=2|\dd a|_h^2.
+\begin{aligned}
+ K_{h_s}
+ &=e^{-2sa^2}\bigl(K_h-s\Delta_h(a^2)\bigr)\\
+ &=K_h-2s\bigl(a\Delta_h a+|\dd a|_h^2\bigr)
+ =K_h-2s|\dd a|_h^2.
+\end{aligned}
 \]
-Fix $m\ge1$. By Lemma~\ref{lem:holonomy}, degeneracy at $mT$
-gives a nonzero solution of $j_s''+(K_h-sB)j_s=0$ with both
-endpoint data periodic or both antiperiodic. The sign is independent of $s$
-since the connection along the curve is unchanged. For two exceptional parameters
-$s\ne r$, subtraction and integration give
+Thus $K_{h_s}=K_h-sB$ along $\gamma$, where $B=2|\dd a|_h^2$
+is nonnegative and strictly positive on the chosen subarc.
+
+\begin{claim}
+For every integer $m\geq1$, the set
 \[
- (s-r)\int_0^{mT} B j_s j_r\,\dd t
-       =[j_s'j_r-j_sj_r']_0^{mT}=0 .
+ \mathcal E_m:=\{s\in\R:\gamma\text{ is degenerate at }mT
+                  \text{ for the metric }h_s\}
 \]
-Each $\sqrt B\,j_s$ is nonzero in $L^2[0,mT]$ by uniqueness on
-the subarc. Separability makes this orthogonal family countable.
-Even after taking the union over all $m$, we can choose arbitrarily
-small parameters outside the exceptional set. For such $s$ sufficiently small,
-$h_s$ still belongs to $U$ and the chosen geodesic still satisfies
-\eqref{eq:witness}. Hence
+is at most countable.
+\end{claim}
+\begin{proof}[Proof of the claim]
+Fix $m$. The normal holonomy is independent of $s$ because the
+connection along $\gamma$ is unchanged. Hence by Lemma~\ref{lem:holonomy},
+for each $s\in\mathcal E_m$ we may choose a nonzero solution
 \[
- h_s\in U\cap\AdmissibleSet{\varphi}{\varepsilon}\cap\ConfClass{g_0}.
+ j_s''+(K_h-sB)j_s=0,\qquad
+ (j_s(mT),j_s'(mT))=\epsilon_m(j_s(0),j_s'(0)),
 \]
-This proves density in (ii).
+where $K_h$ and $B$ are evaluated along $\gamma$ and the sign
+$\epsilon_m\in\{1,-1\}$ is the same for all $s$.
+
+For distinct $s,r\in\mathcal E_m$, the endpoint terms cancel since
+$\epsilon_m^2=1$. Thus
+\[
+\begin{aligned}
+ (s-r)\int_0^{mT}B j_sj_r\,\dd t
+ &=\int_0^{mT}(j_s''j_r-j_sj_r'')\,\dd t\\
+ &=[j_s'j_r-j_sj_r']_0^{mT}=0.
+\end{aligned}
+\]
+It follows that $\sqrt B\,j_s$ and $\sqrt B\,j_r$ are orthogonal in
+$L^2([0,mT])$. If $\sqrt B\,j_s$ vanished in this space, continuity
+would give $j_s=0$ on the subarc where $B>0$. Uniqueness for the
+Jacobi equation would force $j_s\equiv0$, contrary to our choice.
+Thus we have a nonzero orthogonal vector for each $s\in\mathcal E_m$.
+Separability of $L^2([0,mT])$ proves the claim.
+\end{proof}
+
+Choose $s_j\to0$ outside the countable union
+$\bigcup_{m\geq1}\mathcal E_m$. Then $\gamma$ is nondegenerate
+at every marked period for $h_{s_j}$. Since $h_{s_j}\to h$ smoothly
+within $\ConfClass{g}$ and $h\in U$, we have $h_{s_j}\in U$ for
+all sufficiently large $j$. The arclength average is unchanged,
+while the area average converges to that for $h$. Thus for all
+sufficiently large $j$,
+\[
+ \int_\gamma\varphi\,\LengthProbElement{h_{s_j}}
+ =\int_\gamma\varphi\,\LengthProbElement h
+ >\int_M\varphi\,\AreaProbElement{h_{s_j}}-\varepsilon.
+\]
+Hence $h_{s_j}\in U\cap\AdmissibleSet{\varphi}{\varepsilon}
+\cap\ConfClass{g}$, proving density in (ii).
 
 \smallskip
 \noindent\emph{Density in (i).}
@@ -297,19 +375,19 @@ so $V$ does as well.
 
 \begin{corollary}\label{cor:base-generic}
 The set $\BaseSet$ is residual in $\Met^\infty(M)$, and
-$\BaseSet\cap\ConfClass{g_0}$ is residual in $\ConfClass{g_0}$
-for every $\ConfClass{g_0}\in\Conf(M)$.
+$\BaseSet\cap\ConfClass{g}$ is residual in $\ConfClass{g}$
+for every $\ConfClass{g}\in\Conf(M)$.
 \end{corollary}
 \begin{proof}
 By Lemma~\ref{lem:witness}(i), \eqref{eq:base-set} expresses $\BaseSet$
 as a countable intersection of open dense sets in $\Met^\infty(M)$.
-For each $\ConfClass{g_0}\in\Conf(M)$ we have
+For each $\ConfClass{g}\in\Conf(M)$ we have
 \[
- \BaseSet\cap\ConfClass{g_0}
-   =\bigcap_{j,n\ge1}\bigl(\AdmissibleSet{\varphi_j}{1/n}\cap\ConfClass{g_0}\bigr).
+ \BaseSet\cap\ConfClass{g}
+   =\bigcap_{j,n\ge1}\bigl(\AdmissibleSet{\varphi_j}{1/n}\cap\ConfClass{g}\bigr).
 \]
 Each factor on the right is relatively open and dense in
-$\ConfClass{g_0}$ by Lemma~\ref{lem:witness}(ii). Since both spaces
+$\ConfClass{g}$ by Lemma~\ref{lem:witness}(ii). Since both spaces
 are Baire by Section~\ref{sec:metrics}, both intersections are dense
 $G_\delta$ sets in their respective spaces.
 \end{proof}

@@ -1,0 +1,171 @@
+\subsection{Angular rigidity from short segments}\label{sec:angles}
+\begin{proposition}\label{prop:angular}
+Let $h_n\to g$ smoothly in $\mathcal O$. Let $\gamma_n$ be a closed
+$h_n$-geodesic in the class $c_n$ and $w_n>0$. Suppose
+\[
+    w_nc_n\rightharpoonup C_g,\qquad
+    \nu_n=w_n\orbmeas{\gamma_n}\rightharpoonup\nu,\qquad
+    \pi_\#\nu=\dd\Ar{g},
+\]
+where the second limit uses radial identification.
+Then $\nu=\Liouville{g}/(2\pi)$.
+\end{proposition}
+\begin{proof}
+We first estimate the area of the set of pairs of starting times
+on the parameter circle of $\gamma_n$ for which two segments of
+length $s$ meet on $M$. We shall keep $s$ fixed as $n\to\infty$
+and then let $s\downarrow0$.
+
+Take $s>0$ less than a third of a common lower bound for the
+injectivity radii of $g$ and the $h_n$. Write
+$E_{h,s}$ for the ordered pairs of initial vectors whose forward
+$h$-geodesic segments on $[0,s]$ meet, including tangencies and
+endpoints. By uniqueness of short minimizing arcs, the segments
+are embedded and cross transversely at most once.
+
+Choose a lift $\widetilde\gamma_n$ and let $\delta$ be the deck
+transformation satisfying
+$\widetilde\gamma_n(u+\Len{h_n}(\gamma_n))=\delta\widetilde\gamma_n(u)$.
+Let $\Gamma$ be the deck group. Label the translates by
+$\Gamma/\langle\delta\rangle$. Each ideal axis occurs with the
+multiplicity of $c_n$, the index of $\langle\delta\rangle$ in
+the stabilizer of the original axis. Since the action on linked
+axes is free, $i(c_n,c_n)$ counts the ordered linked pairs of
+labels modulo the diagonal action of $\Gamma$.
+
+Fix an orientation for each segment. Each linked pair forces a
+transverse crossing. For either orientation, the starting times
+that place this crossing in the interior of a segment form an
+interval of length $s$. The two starting times thus range
+independently over an open rectangle of area
+$s^2$ in $(\R/\Len{h_n}(\gamma_n)\mathbb Z)^2$
+(Figure~\ref{fig:crossings}(a,b)).
+
+\begin{figure}[!htb]
+\centering
+\input{figures/05-currents/30-angular-rigidity/10-crossings}
+\caption{Counting crossings.
+(a,b) For the orientations shown, the two starting times lie in
+$(u-s,u)\times(v-s,v)$ when the crossing is interior to both
+segments. (c) After rescaling, $v,w$ are unit vectors and
+$\theta=\angle(v,w)$. The segment $\zeta+[0,1]w$ meets $[0,1]v$
+exactly when $\zeta\in P=[0,1]v-[0,1]w$.}
+\label{fig:crossings}
+\end{figure}
+
+These rectangles are disjoint even when $\gamma_n$ is an iterate.
+Indeed, the starting parameters fix the two embedded segments.
+Their unique crossing determines the elapsed times and hence the
+parameters $u,v$ modulo the full period
+$\Len{h_n}(\gamma_n)$. For fixed representatives
+of $u,v$ and a lift $\widetilde x$ of the crossing,
+there are unique $a,b\in\Gamma$ with
+$a\widetilde\gamma_n(u)=\widetilde x=b\widetilde\gamma_n(v)$.
+Adding a full period to either parameter multiplies the corresponding element
+on the right by $\delta^{-1}$. Changing $\widetilde x$ multiplies
+both on the left by the same deck transformation. This recovers
+the ordered pair of labels modulo $\Gamma$. Averaging over the four
+choices of orientations, each of weight $1/4$, we find
+\[
+    s^2w_n^2 i(c_n,c_n)\leq(\nu_n\otimes\nu_n)(E_{h_n,s}).
+\]
+Keep $s$ fixed and let $n\to\infty$. By continuous dependence
+and compactness of $[0,s]^2$, the meeting condition is closed
+jointly in the metric and the radially identified vectors.
+Applying the closed-set bound to the product measures
+$\delta_{h_n}\otimes\nu_n\otimes\nu_n$ and using continuity of
+intersection and \eqref{eq:crofton}, we obtain
+\begin{equation}\label{eq:short-crossing}
+    \frac2\pi\Ar{g}\leq s^{-2}(\nu\otimes\nu)(E_{g,s}).
+\end{equation}
+
+We now use the hypothesis $\pi_\#\nu=\dd\Ar{g}$ to write
+$\dd\nu(x,v)=\dd\Ar{g}(x)\,\dd\mu_x(v)$, where $\mu_x$ is a
+probability on $S_x^gM$ for almost every $x$.
+In the plane, a segment of length $s$ in direction $w$ meets
+$[0,s]v$ precisely when it starts in $[0,s]v-[0,s]w$.
+To use this observation on $M$ we must account for the variation
+of $\mu_x$ with $x$.
+
+A meeting requires $d_g(x,y)\leq2s$. Write $y=\exp_x(s\zeta)$
+and let $w\in S_x^gM$ be the parallel translate of $u\in S_y^gM$
+back to $x$ along the short radial segment.
+For almost every $x$, as $s\downarrow0$,
+\[
+ \bigl((y,u)\mapsto(\zeta,w)\bigr)_\#
+ \bigl(s^{-2}\nu|_{\pi^{-1}(\overline B_g(x,2s))}\bigr)
+ \rightharpoonup \dd\zeta\,\dd\mu_x(w)
+ \quad\text{on }\overline B_2(0)\times S_x^gM.
+\]
+In a local orthonormal frame take $x$ to be a common Lebesgue point of
+$F_a(y)=\int a\,\dd\mu_y$ for a countable dense family of continuous
+angular tests. Parallel transport changes angles by $O(s)$ in this
+frame, hence changes $a$ by $o(1)$ uniformly. For a product test
+$b(\zeta)a(w)$ the error in replacing
+$F_a(y)$ by $F_a(x)$ is bounded by
+\[
+    \|b\|_\infty s^{-2}
+    \int_{B_g(x,2s)}|F_a(y)-F_a(x)|\,\dd\Ar{g}(y)=o(1).
+\]
+The rescaled area Jacobian tends uniformly to one. Since the
+masses are uniformly bounded, we can pass from finite sums of
+product tests to arbitrary continuous tests by uniform approximation.
+
+In normal coordinates at $x$, rescale distances by $s^{-1}$.
+At times $sp$ and $sq$, $0\leq p,q\leq1$, the two positions are
+\[
+             pv \qquad\text{and}\qquad \zeta+qw+O(s),
+\]
+respectively. Indeed, before rescaling, the second point starts at
+$s\zeta$ with coordinate velocity $w+O(s)$ by parallel transport.
+The geodesic equation gives a uniform $O(s^2)$ remainder in
+its linear approximation for $|\zeta|\leq2$.
+Thus a meeting puts $\zeta$ within $O(s)$ of
+$P(v,w)=[0,1]v-[0,1]w$ (Figure~\ref{fig:crossings}(c)).
+
+Tensor the preceding weak limit with $\mu_x$ in the variable $v$.
+For each $\varepsilon>0$, all meetings for sufficiently small $s$
+lie in the fixed closed set
+\[
+ \{(v,\zeta,w):\Dist(\zeta,P(v,w))\leq\varepsilon\}.
+\]
+Apply the closed-set bound as $s\downarrow0$, then let
+$\varepsilon\downarrow0$. For fixed $v,w$ the remaining
+$\zeta$-section is the parallelogram $P(v,w)$, contained in
+$\overline B_2(0)$ and of area $|\sin\angle(v,w)|$, including the degenerate case
+of parallel vectors.
+Since the rescaled masses are bounded uniformly in $x$ by
+$s^{-2}\Ar{g}(B_g(x,2s))\leq C$, reverse Fatou along a sequence
+realizing the upper limit gives
+\begin{equation}\label{eq:angular-bound}
+    \limsup_{s\downarrow0}s^{-2}(\nu\otimes\nu)(E_{g,s})
+    \leq\int_M\iint|\sin\angle(v,w)|\,\dd\mu_x(v)\,\dd\mu_x(w)\,\dd\Ar{g}(x).
+\end{equation}
+
+For uniform directions the mean of $|\sin\angle(v,w)|$ is
+$2/\pi$, exactly the constant in \eqref{eq:short-crossing}.
+Any nonvanishing Fourier coefficient of positive even order
+lowers this mean. Indeed, in a local frame write
+$\widehat\mu_x(k)=\int e^{-ik\theta}\,\dd\mu_x(\theta)$.
+The integral of $\cos(2k(\theta-\phi))$ against
+$\dd\mu_x(\theta)\,\dd\mu_x(\phi)$ is $|\widehat\mu_x(2k)|^2$.
+Inserting the absolutely convergent expansion
+\[
+    |\sin t|=\frac2\pi-\frac4\pi\sum_{k\geq1}
+    \frac{\cos(2kt)}{4k^2-1}
+\]
+into \eqref{eq:angular-bound} and using \eqref{eq:short-crossing} gives
+\[
+    \frac2\pi\Ar{g}\leq\frac2\pi\Ar{g}
+    -\frac4\pi\sum_{k\geq1}
+    \frac{\int_M|\widehat\mu_x(2k)|^2\,\dd\Ar{g}(x)}{4k^2-1}.
+\]
+The moduli are independent of the frame. Every summand is
+nonnegative, so each integral vanishes. Outside a single null
+set all nonconstant even modes therefore vanish.
+The kernel $|\sin t|$ has period $\pi$ and hence detects no odd
+modes. Since $R_\#\nu_n=\nu_n$, we have $R_\#\nu=\nu$.
+Thus almost every $\mu_x$ is reversal invariant and its odd modes
+vanish. Fourier uniqueness gives $\dd\mu_x=\dd\theta/(2\pi)$
+almost everywhere.
+\end{proof}

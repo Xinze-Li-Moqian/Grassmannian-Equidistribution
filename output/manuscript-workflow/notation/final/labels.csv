@@ -1,0 +1,128 @@
+﻿label,owner,tex,line,legacy,oldpage,number,page,destination,callers
+sec:intro,sections/01-introduction/index.tex,sections/01-introduction/index.tex,1,1,1,1,1,section.1,
+eq:liouville,U001,sections/01-introduction/00-main-results.tex,38,1.1,1,1.1,1,equation.1.1,U004@106 U004@137 U004@195 U008@46
+fig:equidistribution,U001,sections/01-introduction/00-main-results.tex,27,1,2,1,2,figure.1,U001@14 U001@16 U004@117 U009@106 U024@56
+thm:main,U001,sections/01-introduction/00-main-results.tex,46,1.1,2,1.1,2,theorem.1.1,U001@67 U001@88 U001@124 U002@99 U003@98 U004@65 U004@106 U023@1 U023@4 U023@30
+eqn:equidistribution,U001,sections/01-introduction/00-main-results.tex,50,1.2,2,1.2,2,equation.1.2,U001@98 U023@32
+eq:orbital,U001,sections/01-introduction/00-main-results.tex,59,1.3,2,1.3,2,equation.1.3,U004@12 U004@93 U004@141 U004@147 U021@49
+cor:closing-lemma,U001,sections/01-introduction/00-main-results.tex,77,1.2,2,1.2,2,theorem.1.2,U002@14 U003@98 U023@1 U023@28
+eq:closing,U001,sections/01-introduction/00-main-results.tex,81,1.4,2,1.4,2,equation.1.4,
+thm:rigidity,U001,sections/01-introduction/00-main-results.tex,102,1.3,3,1.3,3,theorem.1.3,U001@125 U003@76 U004@46 U010@15 U015@241 U023@5 U023@9
+thm:individual,U001,sections/01-introduction/00-main-results.tex,115,1.4,3,1.4,3,theorem.1.4,U003@95 U004@47 U016@1 U022@107 U023@13
+eq:individual,U001,sections/01-introduction/00-main-results.tex,118,1.5,3,1.5,3,equation.1.5,U001@128 U022@131
+sec:related-work,U002,sections/01-introduction/10-related-work.tex,1,1.1,3,1.1,3,subsection.1.1,
+sec:closing-problem,U002,sections/01-introduction/10-related-work.tex,2,1.1.1,3,1.1.1,3,subsubsection.1.1.1,
+sec:weyl-law,U002,sections/01-introduction/10-related-work.tex,37,1.1.2,3,1.1.2,3,subsubsection.1.1.2,
+sec:outline,U003,sections/01-introduction/20-outline.tex,1,1.2,4,1.2,4,subsection.1.2,
+sec:preliminaries,sections/02-preliminaries/index.tex,sections/02-preliminaries/index.tex,1,2,5,2,5,section.2,U005@26 U015@78 U015@245 U015@258 U024@43
+fig:lifts,U004,sections/02-preliminaries/00-preliminaries.tex,22,2,6,2,6,figure.2,U004@13
+lem:conjugate-open,U004,sections/02-preliminaries/00-preliminaries.tex,36,2.1,6,2.1,6,theorem.2.1,U001@92 U004@145 U005@28 U006@27 U013@38 U015@179 U023@21
+fig:metric-space,U004,sections/02-preliminaries/00-preliminaries.tex,66,3,7,3,7,figure.3,U004@56
+def:equidistribution,U004,sections/02-preliminaries/00-preliminaries.tex,86,2.2,6,2.2,7,theorem.2.2,
+eq:averages,U004,sections/02-preliminaries/00-preliminaries.tex,89,2.1,6,2.1,7,equation.2.1,U004@204 U005@22 U010@12 U023@17 U024@41
+rem:equidistribution,U004,sections/02-preliminaries/00-preliminaries.tex,105,2.3,7,2.3,7,theorem.2.3,U002@70 U015@181 U023@7
+def:admissible,U004,sections/02-preliminaries/00-preliminaries.tex,122,2.4,7,2.4,7,theorem.2.4,U001@96 U004@198 U008@51
+eq:conditions,U004,sections/02-preliminaries/00-preliminaries.tex,122,2.4,7,2.4,7,theorem.2.4,
+eq:flow-invariance,U004,sections/02-preliminaries/00-preliminaries.tex,127,{(i)},7,{(i)},7,Item.1,
+eq:reversal-invariance,U004,sections/02-preliminaries/00-preliminaries.tex,129,{(ii)},7,{(ii)},7,Item.2,
+eq:area-projection,U004,sections/02-preliminaries/00-preliminaries.tex,131,{(iii)},7,{(iii)},7,Item.3,U008@51
+eq:orbital-conjugate,U004,sections/02-preliminaries/00-preliminaries.tex,148,2.2,7,2.2,7,equation.2.2,U005@22
+fig:radial,U004,sections/02-preliminaries/00-preliminaries.tex,173,4,8,4,8,figure.4,U004@161
+lem:closed-graph,U004,sections/02-preliminaries/00-preliminaries.tex,176,2.5,7,2.5,8,theorem.2.5,U004@207 U015@253 U022@99 U022@116
+sec:conjugate,sections/03-conjugate-points/index.tex,sections/03-conjugate-points/index.tex,1,3,8,3,8,section.3,U003@5 U004@44
+prop:support,U005,sections/03-conjugate-points/00-opening.tex,5,3.1,8,3.1,8,theorem.3.1,U003@7 U005@29 U009@1 U011@2
+cor:negative,U005,sections/03-conjugate-points/00-opening.tex,16,3.2,8,3.2,9,theorem.3.2,U003@14 U003@65 U014@4 U015@183
+sec:jacobi,U006,sections/03-conjugate-points/10-jacobi.tex,1,3.1,8,3.1,9,subsection.3.1,
+eq:jacobi,U006,sections/03-conjugate-points/10-jacobi.tex,9,3.1,8,3.1,9,equation.3.1,U006@32 U006@45 U018@52
+eq:conjugate-sign,U006,sections/03-conjugate-points/10-jacobi.tex,23,3.2,9,3.2,9,equation.3.2,U006@55 U015@91
+lem:three-times,U006,sections/03-conjugate-points/10-jacobi.tex,43,3.3,9,3.3,9,theorem.3.3,U003@30 U007@55 U011@22 U011@44 U011@48
+eq:three-times,U006,sections/03-conjugate-points/10-jacobi.tex,46,3.3,9,3.3,9,equation.3.3,U006@68 U006@74 U007@38 U007@56
+fig:three-times,U006,sections/03-conjugate-points/10-jacobi.tex,99,5,10,5,10,figure.5,U006@86
+not:frame,U007,sections/03-conjugate-points/20-transport.tex,1,3.2,9,3.2,10,subsection.3.2,
+lem:jacobi-transport,U007,sections/03-conjugate-points/20-transport.tex,19,3.4,10,3.4,10,theorem.3.4,U003@30 U007@72 U009@55 U011@48
+fig:cotangent-transport,U007,sections/03-conjugate-points/20-transport.tex,68,6,11,6,11,figure.6,U007@51
+sec:fourier,U008,sections/03-conjugate-points/30-fourier.tex,1,3.3,10,3.3,11,subsection.3.3,
+lem:orientation-lift,U008,sections/03-conjugate-points/30-fourier.tex,9,3.5,11,3.5,11,theorem.3.5,U003@50 U009@94 U015@236 U015@25 U024@40 U025@123
+eq:disintegration,U008,sections/03-conjugate-points/30-fourier.tex,59,3.4,11,3.4,12,equation.3.4,U008@270
+def:fourier-modes,U008,sections/03-conjugate-points/30-fourier.tex,76,3.6,12,3.6,12,theorem.3.6,
+lem:fourier,U008,sections/03-conjugate-points/30-fourier.tex,122,3.7,12,3.7,13,theorem.3.7,U013@146
+item:fourier-decay,U008,sections/03-conjugate-points/30-fourier.tex,126,{(i)},12,{(i)},13,Item.4,U008@159 U008@194 U013@146
+item:fourier-duality,U008,sections/03-conjugate-points/30-fourier.tex,135,{(ii)},12,{(ii)},13,Item.5,U008@186
+item:fourier-transport,U008,sections/03-conjugate-points/30-fourier.tex,145,{(iii)},12,{(iii)},13,Item.6,U008@201
+eq:fourier,U008,sections/03-conjugate-points/30-fourier.tex,147,3.5,12,3.5,13,equation.3.5,U008@220 U008@256 U024@23
+eq:fourier-estimate,U008,sections/03-conjugate-points/30-fourier.tex,172,3.6,13,3.6,13,equation.3.6,U008@178
+fig:fourier-shifts,U008,sections/03-conjugate-points/30-fourier.tex,232,7,13,7,14,figure.7,U008@221 U008@266
+lem:positive-modes,U008,sections/03-conjugate-points/30-fourier.tex,238,3.8,14,3.8,14,theorem.3.8,U009@6 U013@14 U013@30
+eq:positive-modes,U008,sections/03-conjugate-points/30-fourier.tex,240,3.7,14,3.7,14,equation.3.7,U003@42 U008@229 U009@5 U009@27
+sec:support-proof,U009,sections/03-conjugate-points/40-support-proof.tex,1,3.4,14,3.4,14,subsection.3.4,
+fig:support-gap,U009,sections/03-conjugate-points/40-support-proof.tex,73,8,15,8,15,figure.8,U009@61
+sec:analytic,sections/04-rigidity/index.tex,sections/04-rigidity/index.tex,1,4,16,4,16,section.4,U003@52 U004@44
+sec:analytic-regularity,U011,sections/04-rigidity/10-regularity.tex,1,4.1,16,4.1,16,subsection.4.1,
+lem:analytic,U011,sections/04-rigidity/10-regularity.tex,9,4.1,16,4.1,16,theorem.4.1,U013@31
+sec:hyperbolic,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,2,4.2,17,4.2,17,subsection.4.2,
+sec:return-maps,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,7,4.2.1,17,4.2.1,18,subsubsection.4.2.1,
+sec:weak-manifolds,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,76,4.2.2,18,4.2.2,18,subsubsection.4.2.2,
+def:weak-manifolds,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,89,4.2,18,4.2,19,theorem.4.2,
+fig:return,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,122,9,18,9,19,figure.9,U012@15 U012@109 U012@171
+sec:local-curves,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,125,4.2.3,18,4.2.3,19,subsubsection.4.2.3,
+lem:local-curves,U012,sections/04-rigidity/20-hyperbolic-orbits.tex,130,4.3,18,4.3,19,theorem.4.3,U013@51 U013@93 U015@114
+sec:local-rigidity,U013,sections/04-rigidity/30-local-rigidity.tex,1,4.3,19,4.3,20,subsection.4.3,
+prop:analytic,U013,sections/04-rigidity/30-local-rigidity.tex,3,4.4,19,4.4,20,theorem.4.4,U012@127 U014@5 U015@4 U015@18 U015@234 U015@23
+fig:homoclinic,U013,sections/04-rigidity/30-local-rigidity.tex,76,10,20,10,21,figure.10,U013@109
+sec:dynamics,U014,sections/04-rigidity/40-finding-orbit.tex,1,4.4,21,4.4,22,subsection.4.4,U005@10
+sec:generic-dynamics,U014,sections/04-rigidity/40-finding-orbit.tex,10,4.4.1,22,4.4.1,22,subsubsection.4.4.1,
+def:kupka-smale,U014,sections/04-rigidity/40-finding-orbit.tex,12,4.5,22,4.5,22,theorem.4.5,U014@55 U015@15 U015@64 U015@205
+thm:generic-dynamics,U014,sections/04-rigidity/40-finding-orbit.tex,38,4.6,22,4.6,23,theorem.4.6,U015@180
+sec:twist,U014,sections/04-rigidity/40-finding-orbit.tex,64,4.4.2,22,4.4.2,23,subsubsection.4.4.2,
+eq:birkhoff,U014,sections/04-rigidity/40-finding-orbit.tex,77,4.1,22,4.1,23,equation.4.1,U014@134
+eq:twist-scale,U014,sections/04-rigidity/40-finding-orbit.tex,99,4.2,23,4.2,23,equation.4.2,U014@135
+sec:elliptic-cycles,U014,sections/04-rigidity/40-finding-orbit.tex,118,4.4.3,23,4.4.3,23,subsubsection.4.4.3,
+lem:hyperbolic-cycles,U014,sections/04-rigidity/40-finding-orbit.tex,125,4.7,23,4.7,23,theorem.4.7,U015@191 U015@207
+fig:twist,U014,sections/04-rigidity/40-finding-orbit.tex,115,11,23,11,24,figure.11,U014@92
+eq:twist-iterate,U014,sections/04-rigidity/40-finding-orbit.tex,165,4.3,24,4.3,24,equation.4.3,U014@178
+fig:angular-closure,U014,sections/04-rigidity/40-finding-orbit.tex,220,12,24,12,25,figure.12,U014@190 U014@244
+sec:density,U015,sections/04-rigidity/50-density.tex,1,4.5,25,4.5,26,subsection.4.5,U012@128
+sec:cover-dynamics,U015,sections/04-rigidity/50-density.tex,9,4.5.1,25,4.5.1,26,subsubsection.4.5.1,
+lem:cover-ks,U015,sections/04-rigidity/50-density.tex,24,4.8,25,4.8,26,theorem.4.8,U015@215
+sec:persistence,U015,sections/04-rigidity/50-density.tex,67,4.5.2,26,4.5.2,26,subsubsection.4.5.2,
+lem:persistence,U015,sections/04-rigidity/50-density.tex,70,4.9,26,4.9,26,theorem.4.9,U015@133 U015@232 U015@23
+fig:persistent-crossing,U015,sections/04-rigidity/50-density.tex,105,13,26,13,27,figure.13,U015@97 U015@126
+sec:analytic-approx,U015,sections/04-rigidity/50-density.tex,131,4.5.3,26,4.5.3,27,subsubsection.4.5.3,
+lem:analytic-approx,U015,sections/04-rigidity/50-density.tex,138,4.10,27,4.10,27,theorem.4.10,U015@222
+sec:rigid-density,U015,sections/04-rigidity/50-density.tex,171,4.5.4,27,4.5.4,28,subsubsection.4.5.4,
+prop:density,U015,sections/04-rigidity/50-density.tex,173,4.11,27,4.11,28,theorem.4.11,U015@255
+sec:currents,sections/05-currents/index.tex,sections/05-currents/index.tex,1,5,28,5,29,section.5,U003@87 U004@45 U021@3
+sec:current,U017,sections/05-currents/10-currents.tex,1,5.1,28,5.1,29,subsection.5.1,U022@16
+lem:minimizing,U017,sections/05-currents/10-currents.tex,5,5.1,28,5.1,29,theorem.5.1,U018@7 U021@13 U021@23 U021@57 U021@68
+def:currents,U017,sections/05-currents/10-currents.tex,50,5.2,29,5.2,30,theorem.5.2,U018@100
+fig:endpoints,U017,sections/05-currents/10-currents.tex,89,14,29,14,30,figure.14,U017@59 U018@33
+sec:liouville-current,U018,sections/05-currents/20-liouville-current.tex,1,5.2,30,5.2,31,subsection.5.2,
+eq:crofton-density,U018,sections/05-currents/20-liouville-current.tex,93,5.1,31,5.1,32,equation.5.1,U018@109 U018@151
+eq:crofton,U018,sections/05-currents/20-liouville-current.tex,116,5.2,31,5.2,32,equation.5.2,U019@77 U022@27
+eq:length-current,U018,sections/05-currents/20-liouville-current.tex,121,5.3,31,5.3,32,equation.5.3,U018@154 U022@21
+lem:length-bound,U018,sections/05-currents/20-liouville-current.tex,125,5.3,31,5.3,32,theorem.5.3,
+eq:length-bound,U018,sections/05-currents/20-liouville-current.tex,127,5.4,31,5.4,32,equation.5.4,U018@155
+eq:conformal-bound,U018,sections/05-currents/20-liouville-current.tex,131,5.5,31,5.5,32,equation.5.5,U022@22
+sec:angles,U019,sections/05-currents/30-angular-rigidity.tex,1,5.3,32,5.3,32,subsection.5.3,
+prop:angular,U019,sections/05-currents/30-angular-rigidity.tex,2,5.4,32,5.4,32,theorem.5.4,U016@12 U020@2 U022@101
+fig:crossings,U019,sections/05-currents/30-angular-rigidity.tex,53,15,32,15,33,figure.15,U019@42 U019@124
+eq:short-crossing,U019,sections/05-currents/30-angular-rigidity.tex,78,5.6,33,5.6,33,equation.5.6,U019@146 U019@157
+eq:angular-bound,U019,sections/05-currents/30-angular-rigidity.tex,140,5.7,33,5.7,34,equation.5.7,U019@157
+sec:selection,sections/06-selection/index.tex,sections/06-selection/index.tex,1,6,34,6,35,section.6,U003@97 U004@45
+sec:minimizers,U021,sections/06-selection/10-minimizers.tex,1,6.1,34,6.1,35,subsection.6.1,U003@80
+lem:unique-minimizer,U021,sections/06-selection/10-minimizers.tex,6,6.1,34,6.1,35,theorem.6.1,U021@73 U021@88 U022@117 U022@126
+fig:perturbation,U021,sections/06-selection/10-minimizers.tex,32,16,34,16,35,figure.16,U021@18
+eq:length-variation,U021,sections/06-selection/10-minimizers.tex,95,6.1,35,6.1,36,equation.6.1,U022@29 U022@61
+sec:conformal-selection,U022,sections/06-selection/20-selection.tex,1,6.2,35,6.2,36,subsection.6.2,
+prop:selection,U022,sections/06-selection/20-selection.tex,5,6.2,35,6.2,36,theorem.6.2,U022@119
+eq:moments,U022,sections/06-selection/20-selection.tex,62,6.2,36,6.2,37,equation.6.2,U022@73 U022@85
+fig:selection,U022,sections/06-selection/20-selection.tex,75,17,36,17,37,figure.17,U022@60
+sec:reduction-main,U023,sections/06-selection/30-closing.tex,2,6.3,37,6.3,38,subsection.6.3,U001@128
+sec:reduction-closing,U023,sections/06-selection/30-closing.tex,2,6.3,37,6.3,38,subsection.6.3,
+fig:closing,U023,sections/06-selection/30-closing.tex,44,18,37,18,38,figure.18,U023@57 U023@64
+sec:conclusion,sections/07-consequences/index.tex,sections/07-consequences/index.tex,1,7,38,7,39,section.7,U003@99
+sec:fixed-metrics,U024,sections/07-consequences/10-fixed-metrics.tex,1,7.1,38,7.1,39,subsection.7.1,
+cor:sphere,U024,sections/07-consequences/10-fixed-metrics.tex,14,7.1,38,7.1,39,theorem.7.1,
+rem:torus,U024,sections/07-consequences/10-fixed-metrics.tex,46,7.2,38,7.2,39,theorem.7.2,
+sec:quotient,U025,sections/07-consequences/20-quotient.tex,1,7.2,38,7.2,39,subsection.7.2,
+fig:quotient,U025,sections/07-consequences/20-quotient.tex,24,19,39,19,40,figure.19,U025@11

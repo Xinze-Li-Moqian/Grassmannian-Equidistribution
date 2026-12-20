@@ -1,0 +1,18 @@
+{
+  "pages": 5,
+  "outline": [
+    "Geodesic currents 的记号修订",
+    "一条闭测地线怎样给出计数流",
+    "从横截密度到角刚性",
+    "变动度量时，哪些对象保持固定",
+    "改动范围与验收结果"
+  ],
+  "links": [
+    "https://doi.org/10.1007/BF01393996",
+    "https://www.overleaf.com/project/6b1db90be7923ed7e3c571b0",
+    "https://arxiv.org/pdf/2309.08091v2#page=13",
+    "https://arxiv.org/pdf/1703.07455v2#page=28"
+  ],
+  "warnings": [],
+  "all_files_listed": true
+}

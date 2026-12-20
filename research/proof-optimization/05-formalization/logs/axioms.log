@@ -1,0 +1,1939 @@
+@Grassmannian.theorem11 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Grassmannian.Target11 B M
+@Grassmannian.corollary12 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : ConnectedSpace M], Grassmannian.Target12 B M
+@Grassmannian.theorem13 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Grassmannian.Target13 B M
+@Grassmannian.theorem14 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Grassmannian.Target14 B M
+'Grassmannian.theorem11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.corollary12' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.theorem13' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.theorem14' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.conjugate_fraction' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Dynamics.symplecticReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.indexCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Fundamental.three_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.smooth_dualMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.hasSum_dualMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.hasDerivAt_markedLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+132401 declarations, including upstream constants
+@Grassmannian.theorem11 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Grassmannian.Target11 B M
+'Grassmannian.theorem11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@Grassmannian.corollary12 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : ConnectedSpace M], Grassmannian.Target12 B M
+'Grassmannian.corollary12' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@Grassmannian.theorem13 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Grassmannian.Target13 B M
+'Grassmannian.theorem13' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@Grassmannian.theorem14 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Grassmannian.Target14 B M
+'Grassmannian.theorem14' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@Grassmannian.theorem13_alternative : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Grassmannian.Target13 B M
+'Grassmannian.theorem13_alternative' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@Grassmannian.theorem13_of_surface_widths : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : MeasurableSpace M] [inst_10 : BorelSpace M] [inst_11 : ConnectedSpace M]
+  [inst_12 : SecondCountableTopology M] {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+  Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+    Grassmannian.Surfaces.Alternative.RealizedLengths W →
+      (∃ c,
+          0 < c ∧
+            ∀ (g : Grassmannian.SmoothMetric B M),
+              Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+        Grassmannian.Target13 B M
+'Grassmannian.theorem13_of_surface_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.theorem13_of_liStaffa : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M],
+  (∀ᶠ (h : Grassmannian.SmoothMetric B M) in residual (Grassmannian.SmoothMetric B M),
+      ∃ a,
+        ∀ (f : M → ℝ),
+          ContMDiff (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) (↑⊤) f →
+            Filter.Tendsto
+              (fun n =>
+                (∑ j ∈ Finset.range (n + 1),
+                    ∫ (t : ℝ) in 0..(a j).period,
+                      f
+                        ((Grassmannian.Surfaces.baseProjection h)
+                          ((Grassmannian.Surfaces.geodesicFlow h).toFun t (a j).point))) /
+                  ∑ j ∈ Finset.range (n + 1), (a j).period)
+              Filter.atTop (nhds (∫ (x : M), f x ∂↑(Grassmannian.Surfaces.areaProbability h)))) →
+    Grassmannian.Target13 B M
+'Grassmannian.theorem13_of_liStaffa' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Surfaces.Alternative.fixedMetric_on_patch : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M) (U : Set (Grassmannian.Surfaces.UnitSphere g)),
+  IsOpen U →
+    U.Nonempty →
+      U ⊆ {z | g.conjugateDirection z} →
+        U ⊆ closure (Grassmannian.Surfaces.Alternative.NondegenerateVectors g) → g.admissible = {g.liouville}
+'Grassmannian.Surfaces.Alternative.fixedMetric_on_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Surfaces.Alternative.exists_negative_vertical_wr : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] (g : Grassmannian.SmoothMetric B M)
+  (o : TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B) M (Fin 2)) (z : g.Sphere),
+  g.conjugateDirection z →
+    ∀ (c : Grassmannian.Surface.AngularFrame o ↑⊤) (ξ : WithLp 2 (B × ℝ)),
+      z ∈ c.source →
+        ξ ≠ 0 →
+          inner ℝ ξ
+                (c.X (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ).symm
+                  (↑(c.chart (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ).symm) z)) =
+              0 →
+            ∃ t d,
+              g.flow.toFun t z ∈ d.source ∧
+                inner ℝ ξ
+                    ((fderiv ℝ
+                        (fun y =>
+                          ↑(c.chart (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ).symm)
+                            (g.flow.toFun (-t) (↑(d.chart (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ).symm).symm y)))
+                        (↑(d.chart (WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ).symm) (g.flow.toFun t z)))
+                      ((WithLp.prodContinuousLinearEquiv 2 ℝ B ℝ).symm (0, 1))) <
+                  0
+'Grassmannian.Surfaces.Alternative.exists_negative_vertical_wr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Grassmannian.Surfaces.Alternative.smooth_completion_wr : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M)
+  (o : TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B) M (Fin 2))
+  (μ : MeasureTheory.ProbabilityMeasure (Grassmannian.Surfaces.UnitSphere g))
+  (F : (Grassmannian.Surfaces.UnitSphere g → ℂ) → ℂ),
+  Grassmannian.Surface.IsDistribution o F →
+    Grassmannian.Surface.WeakFirstIntegral o F →
+      (∀ (f : Grassmannian.Surfaces.UnitSphere g → ℂ),
+          Grassmannian.Surface.SmoothTest o f →
+            Filter.Tendsto
+              (fun n =>
+                Grassmannian.Surface.pairing (↑(Grassmannian.Surfaces.liouville g)) f +
+                  2 *
+                    ∑ k ∈ Finset.range n,
+                      (Grassmannian.Surfaces.verticalModes g o (Grassmannian.Surface.pairing ↑μ)).2.1 (↑k + 1) f)
+              Filter.atTop (nhds (F f))) →
+        ∃ f, Grassmannian.Surface.RepresentsOn o (↑(Grassmannian.Surfaces.liouville g)) F f {z | g.conjugateDirection z}
+'Grassmannian.Surfaces.Alternative.smooth_completion_wr' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Surfaces.Alternative.supportInclusion : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M),
+  ∀ μ ∈ g.admissible, {z | g.conjugateDirection z} ⊆ (↑μ).support
+'Grassmannian.Surfaces.Alternative.supportInclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Surfaces.Alternative.square_countable_exceptions : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] (g : Grassmannian.SmoothMetric B M) (z : g.Sphere) {T : ℝ},
+  0 < T →
+    g.flow.toFun T z = z →
+      ∀ (f : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤),
+        (∀ (t : ℝ), f (g.base (g.flow.toFun t z)) = 0) →
+          (∃ t ∈ Set.Ioo 0 T, mfderiv% ⇑f (g.base (g.flow.toFun t z)) ≠ 0) →
+            ∃ A,
+              A.Countable ∧
+                ∀ s ∉ A,
+                  have h := g.conformal (s • (f * f));
+                  ∃ w, ↑w = ↑z ∧ h.flow.toFun T w = w ∧ h.NondegenerateReturn w T
+'Grassmannian.Surfaces.Alternative.square_countable_exceptions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Grassmannian.Optimization.ambient11 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M], Grassmannian.Target11 B M
+'Grassmannian.Optimization.ambient11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.ambient12 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M] [BorelSpace M]
+  [inst_12 : ConnectedSpace M], Grassmannian.Target12 B M
+'Grassmannian.Optimization.ambient12' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.relative11 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+  Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+    Grassmannian.Surfaces.Alternative.RealizedLengths W →
+      (∃ c,
+          0 < c ∧
+            ∀ (g : Grassmannian.SmoothMetric B M),
+              Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+        ∀ {S : Set (Grassmannian.SmoothMetric B M)},
+          Grassmannian.Optimization.Saturated S →
+            ∀ᶠ (q : ↑S) in residual ↑S,
+              ∃ γ,
+                Filter.Tendsto (Grassmannian.cumulative ⋯ fun j => Grassmannian.symmetrizedOrbit (↑q).reverse (γ j))
+                  Filter.atTop (nhds (↑q).liouville)
+'Grassmannian.Optimization.relative11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.relative_oriented11 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+  Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+    Grassmannian.Surfaces.Alternative.RealizedLengths W →
+      (∃ c,
+          0 < c ∧
+            ∀ (g : Grassmannian.SmoothMetric B M),
+              Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+        ∀ {S : Set (Grassmannian.SmoothMetric B M)},
+          Grassmannian.Optimization.Saturated S →
+            ∀ᶠ (q : ↑S) in residual ↑S,
+              ∃ γ,
+                Filter.Tendsto (Grassmannian.cumulative ⋯ fun j => Grassmannian.orbitProbability (γ j)) Filter.atTop
+                  (nhds (↑q).liouville)
+'Grassmannian.Optimization.relative_oriented11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.conformal11 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+  Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+    Grassmannian.Surfaces.Alternative.RealizedLengths W →
+      (∃ c,
+          0 < c ∧
+            ∀ (g : Grassmannian.SmoothMetric B M),
+              Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+        ∀ (g₀ : Grassmannian.SmoothMetric B M),
+          ∀ᶠ (q : ↑(Grassmannian.Optimization.Slice g₀)) in residual ↑(Grassmannian.Optimization.Slice g₀),
+            ∃ γ,
+              Filter.Tendsto (Grassmannian.cumulative ⋯ fun j => Grassmannian.symmetrizedOrbit (↑q).reverse (γ j))
+                Filter.atTop (nhds (↑q).liouville)
+'Grassmannian.Optimization.conformal11' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.conformal_dense : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [ConnectedSpace M] {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+  Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+    Grassmannian.Surfaces.Alternative.RealizedLengths W →
+      (∃ c,
+          0 < c ∧
+            ∀ (g : Grassmannian.SmoothMetric B M),
+              Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+        ∀ (g₀ : Grassmannian.SmoothMetric B M),
+          ∀ᶠ (q : ↑(Grassmannian.Optimization.Slice g₀)) in residual ↑(Grassmannian.Optimization.Slice g₀),
+            Dense (Grassmannian.Surfaces.Alternative.NondegenerateVectors ↑q)
+'Grassmannian.Optimization.conformal_dense' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.conformal_nearby12 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [ConnectedSpace M] {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+  Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+    Grassmannian.Surfaces.Alternative.RealizedLengths W →
+      (∃ c,
+          0 < c ∧
+            ∀ (g : Grassmannian.SmoothMetric B M),
+              Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+        ∀ (g : Grassmannian.SmoothMetric B M) (z : g.Sphere),
+          ∃ k v,
+            Filter.Tendsto (fun n => ↑(k n)) Filter.atTop (nhds g) ∧
+              Filter.Tendsto v Filter.atTop (nhds z) ∧
+                ∀ (n : ℕ), (g.radial ↑(k n)) (v n) ∈ Grassmannian.Surfaces.Alternative.NondegenerateVectors ↑(k n)
+'Grassmannian.Optimization.conformal_nearby12' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.conformal_exact12 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [ConnectedSpace M] {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+  Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+    Grassmannian.Surfaces.Alternative.RealizedLengths W →
+      (∃ c,
+          0 < c ∧
+            ∀ (g : Grassmannian.SmoothMetric B M),
+              Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+        ∀ (r : Grassmannian.SmoothMetric B M),
+          (∀ (g : ↑(Grassmannian.Optimization.Slice r)) (z : r.Sphere),
+              (r.radial ↑g) z ∈ Grassmannian.Surfaces.Alternative.NondegenerateVectors ↑g →
+                Grassmannian.Optimization.EndpointChart r (↑g) z) →
+            ∀ᶠ (z : r.Sphere) in residual r.Sphere,
+              ∀ (q : ↑(Grassmannian.Optimization.Slice r)), Grassmannian.Optimization.ExactRay r z q
+'Grassmannian.Optimization.conformal_exact12' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@Grassmannian.Surfaces.Alternative.fixedMetric_on_patch_wr : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M) (U : Set (Grassmannian.Surfaces.UnitSphere g)),
+  IsOpen U →
+    U.Nonempty →
+      U ⊆ {z | g.conjugateDirection z} →
+        U ⊆ closure (Grassmannian.Surfaces.Alternative.NondegenerateVectors g) → g.admissible = {g.liouville}
+'Grassmannian.Surfaces.Alternative.fixedMetric_on_patch_wr' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Surfaces.Alternative.supportInclusion_wr : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M),
+  ∀ μ ∈ g.admissible, {z | g.conjugateDirection z} ⊆ (↑μ).support
+'Grassmannian.Surfaces.Alternative.supportInclusion_wr' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Surfaces.Alternative.smooth_positive_wr : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M)
+  (o : TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B) M (Fin 2))
+  (μ : MeasureTheory.ProbabilityMeasure (Grassmannian.Surfaces.UnitSphere g))
+  (u : (Grassmannian.Surfaces.UnitSphere g → ℂ) → ℂ),
+  Grassmannian.Surface.IsDistribution o u →
+    Grassmannian.Surface.WeakFirstIntegral o u →
+      (∀ (f : Grassmannian.Surfaces.UnitSphere g → ℂ),
+          Grassmannian.Surface.SmoothTest o f →
+            HasSum (fun n => Grassmannian.Surface.pairing (↑μ) (Grassmannian.Surface.dualMode o (↑n + 1) f)) (u f)) →
+        ∃ f, Grassmannian.Surface.RepresentsOn o (↑(Grassmannian.Surfaces.liouville g)) u f {z | g.conjugateDirection z}
+'Grassmannian.Surfaces.Alternative.smooth_positive_wr' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.relative_individual : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)},
+  Grassmannian.Optimization.Saturated S →
+    ∀ᶠ (g : ↑(interior {q | (↑q).noConjugatePoints})) in residual ↑(interior {q | (↑q).noConjugatePoints}),
+      ∃ γ,
+        (Function.Injective fun j => ⇑(↑↑g).base '' (↑↑g).flow.orbit (γ j).point) ∧
+          Filter.Tendsto (fun j => Grassmannian.symmetrizedOrbit (↑↑g).reverse (γ j)) Filter.atTop
+            (nhds (↑↑g).liouville)
+'Grassmannian.Optimization.relative_individual' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.select_individual : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)},
+  Grassmannian.Optimization.Saturated S →
+    ∀ (r : Grassmannian.SmoothMetric B M) (g : ↑(interior {q | (↑q).noConjugatePoints})),
+      ∃ h a,
+        Filter.Tendsto h Filter.atTop (nhds g) ∧
+          Filter.Tendsto (fun n => r.referenceOrbit (↑↑(h n)) (a n)) Filter.atTop
+            (nhds ((↑↑g).liouville.map ⇑((↑↑g).radial r)))
+'Grassmannian.Optimization.select_individual' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+@Grassmannian.Surfaces.nearbyOrbitApproximation_leaf : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M],
+  Grassmannian.Surfaces.surfaceEuler B M < 0 →
+    ∀ (r : Grassmannian.SmoothMetric B M)
+      (g : ↑(Grassmannian.Optimization.Core {g | Grassmannian.Surfaces.NoConjugatePoints g})),
+      ∃ h a,
+        Filter.Tendsto h Filter.atTop (nhds g) ∧
+          (∀ (n : ℕ), ↑(h n) ∈ Grassmannian.Optimization.Slice ↑g) ∧
+            Filter.Tendsto (fun n => Grassmannian.Surfaces.referenceOrbit r (↑(h n)) (a n)) Filter.atTop
+              (nhds ((Grassmannian.Surfaces.liouville ↑g).map ⇑(Grassmannian.Surfaces.radial (↑g) r)))
+'Grassmannian.Surfaces.nearbyOrbitApproximation_leaf' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+@Grassmannian.Surfaces.fixedCurveCurrentSequence_leaf : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g hAux : Grassmannian.SmoothMetric B M) (o : M),
+  g ∈ Grassmannian.Optimization.Core {k | Grassmannian.Surfaces.NoConjugatePoints k} →
+    let disk := Metric.ball 0 1;
+    let closedDisk := Metric.closedBall 0 1;
+    let circle := Metric.sphere 0 1;
+    let E := { q // ∃ u w, ‖u‖ = 1 ∧ ‖w‖ = 1 ∧ u ≠ w ∧ (u + w, u * w) = q };
+    ∀ (e : TauCeti.UniversalCover o ≃ₜ ↑disk) (p : C(↑disk, M)) (hp : IsCoveringMap ⇑p),
+      (∀ (x : TauCeti.UniversalCover o), p (e x) = x.proj) →
+        (∀ (x y : TauCeti.UniversalCover o),
+            have z := ↑(e x);
+            have w := ↑(e y);
+            Manifold.riemannianEDist (modelWithCornersSelf ℝ B) x y =
+              ENNReal.ofReal (2 * Real.arsinh (‖z - w‖ / √((1 - ‖z‖ ^ 2) * (1 - ‖w‖ ^ 2))))) →
+          ∀ (deck : FundamentalGroup M o →* ↑closedDisk ≃ₜ ↑closedDisk)
+            (boundary : FundamentalGroup M o →* ↑circle ≃ₜ ↑circle) (action : FundamentalGroup M o →* E ≃ₜ E),
+            (∀ (δ : FundamentalGroup M o) (x : TauCeti.UniversalCover o), ↑((deck δ) ⟨↑(e x), ⋯⟩) = ↑(e (δ • x))) →
+              (∀ (δ : FundamentalGroup M o) (z : ↑circle), ↑((deck δ) ⟨↑z, ⋯⟩) = ↑((boundary δ) z)) →
+                (∀ (δ : FundamentalGroup M o) (u w : ↑circle) (q : E),
+                    ↑q = (↑u + ↑w, ↑u * ↑w) →
+                      ↑((action δ) q) =
+                        (↑((boundary δ) u) + ↑((boundary δ) w), ↑((boundary δ) u) * ↑((boundary δ) w))) →
+                  ∀
+                    (D :
+                      { S //
+                        MeasurableSet S ∧
+                          S ⊆ (Grassmannian.Surfaces.currentIntersection action).fst ∧
+                            ∀ q ∈ (Grassmannian.Surfaces.currentIntersection action).fst,
+                              ∃! z, z ∈ S ∧ ∃ δ, z = ((action δ) q.1, (action δ) q.2) })
+                    (Cg : ↑(Grassmannian.Surfaces.geodesicCurrents action).1),
+                    Grassmannian.Surfaces.liouvilleCurrent g p hp ↑Cg →
+                      ∃ w δ c,
+                        (∀ (n : ℕ), 0 < w n) ∧
+                          (∀ (n : ℕ),
+                              δ n ≠ 1 ∧ (Grassmannian.Surfaces.closedCurveCurrent g o boundary).1 (δ n) ↑(c n)) ∧
+                            Filter.Tendsto (fun n => ENNReal.ofReal (w n) • ↑(c n)) Filter.atTop (nhds ↑Cg) ∧
+                              ∀ (h : Grassmannian.SmoothMetric B M),
+                                Grassmannian.Surfaces.NoConjugatePoints h →
+                                  ∀ (Ch : ↑(Grassmannian.Surfaces.geodesicCurrents action).1)
+                                    (hCh : Grassmannian.Surfaces.liouvilleCurrent h p hp ↑Ch),
+                                    Filter.Tendsto
+                                      (fun n => w n * Grassmannian.Surfaces.currentLength h p hp action D (c n) Ch hCh)
+                                      Filter.atTop
+                                      (nhds (Grassmannian.Surfaces.currentLength h p hp action D Cg Ch hCh))
+'Grassmannian.Surfaces.fixedCurveCurrentSequence_leaf' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+@Grassmannian.Optimization.closed_slice : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [T2Space M] (g : Grassmannian.SmoothMetric B M), IsClosed (Grassmannian.Optimization.Slice g)
+'Grassmannian.Optimization.closed_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.baire_slice : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M]
+  (g : Grassmannian.SmoothMetric B M), BaireSpace ↑(Grassmannian.Optimization.Slice g)
+'Grassmannian.Optimization.baire_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.relative_selected : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)},
+  Grassmannian.Optimization.Saturated S →
+    ∀ {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+      Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+        Grassmannian.Surfaces.Alternative.RealizedLengths W →
+          (∃ c,
+              0 < c ∧
+                ∀ (g : Grassmannian.SmoothMetric B M),
+                  Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+            ∀ᶠ (q : ↑S) in residual ↑S,
+              Grassmannian.Surfaces.Alternative.SingleTestUpper ↑q ∧
+                Grassmannian.Surfaces.Alternative.PeriodicApproximation ↑q
+'Grassmannian.Optimization.relative_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.relative_rigidity : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)},
+  Grassmannian.Optimization.Saturated S →
+    ∀ {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+      Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+        Grassmannian.Surfaces.Alternative.RealizedLengths W →
+          (∃ c,
+              0 < c ∧
+                ∀ (g : Grassmannian.SmoothMetric B M),
+                  Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+            ∀ᶠ (q : ↑{q | ¬(↑q).noConjugatePoints}) in residual ↑{q | ¬(↑q).noConjugatePoints},
+              (↑↑q).admissible = {(↑↑q).liouville} ∧
+                ∀ (γ : ℕ → (↑↑q).flow.PeriodicTrajectory),
+                  Grassmannian.ProjectedEquidistributed γ (↑↑q).base (↑↑q).areaProbability →
+                    Filter.Tendsto
+                      (Grassmannian.cumulative ⋯ fun j => Grassmannian.symmetrizedOrbit (↑↑q).reverse (γ j))
+                      Filter.atTop (nhds (↑↑q).liouville)
+'Grassmannian.Optimization.relative_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.relative_conjugate : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)},
+  Grassmannian.Optimization.Saturated S →
+    ∀ {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+      Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+        Grassmannian.Surfaces.Alternative.RealizedLengths W →
+          (∃ c,
+              0 < c ∧
+                ∀ (g : Grassmannian.SmoothMetric B M),
+                  Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+            ∀ᶠ (q : ↑{q | ¬(↑q).noConjugatePoints}) in residual ↑{q | ¬(↑q).noConjugatePoints},
+              ∃ γ,
+                Filter.Tendsto (Grassmannian.cumulative ⋯ fun j => Grassmannian.symmetrizedOrbit (↑↑q).reverse (γ j))
+                  Filter.atTop (nhds (↑↑q).liouville)
+'Grassmannian.Optimization.relative_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.relativePeriodicApproximation : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] {S : Set (Grassmannian.SmoothMetric B M)},
+  Grassmannian.Optimization.Saturated S →
+    ∀ᶠ (g : ↑S) in residual ↑S, Grassmannian.Surfaces.Alternative.PeriodicApproximation ↑g
+'Grassmannian.Optimization.relativePeriodicApproximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.projected_of_single_test : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] [SecondCountableTopology M] [inst_9 : MeasurableSpace M] [inst_10 : BorelSpace M]
+  [inst_11 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M),
+  Grassmannian.Surfaces.Alternative.SingleTestUpper g →
+    ∃ γ, Grassmannian.ProjectedEquidistributed γ g.base g.areaProbability
+'Grassmannian.Optimization.projected_of_single_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Greedy.cumulative_of_single_test : ∀ {M : Type u_1} {U : Type u_2}
+  [inst : TopologicalSpace M] [inst_1 : CompactSpace M] [inst_2 : MeasurableSpace M] [inst_3 : BorelSpace M] [T2Space M]
+  [SecondCountableTopology M] (a : MeasureTheory.ProbabilityMeasure M) (ν : U → MeasureTheory.ProbabilityMeasure M)
+  (ℓ : U → ℝ) (h : ∀ (u : U), 0 < ℓ u),
+  (∀ (s : ℕ → U), Filter.Tendsto (fun n => ∑ j ∈ Finset.range n, ℓ (s j)) Filter.atTop Filter.atTop) →
+    Grassmannian.Optimization.Greedy.Oracle a ν →
+      ∃ s, Filter.Tendsto (Grassmannian.cumulative ⋯ fun j => ν (s j)) Filter.atTop (nhds a)
+'Grassmannian.Optimization.Greedy.cumulative_of_single_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.rigid_selected : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M),
+  ¬g.noConjugatePoints →
+    Grassmannian.Surfaces.Alternative.SingleTestUpper g →
+      Grassmannian.Surfaces.Alternative.PeriodicApproximation g → g.admissible = {g.liouville}
+'Grassmannian.Optimization.rigid_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.perturb_relative : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] {S : Set (Grassmannian.SmoothMetric B M)},
+  Grassmannian.Optimization.Saturated S →
+    ∀ g ∈ S,
+      ∀ (z : g.Sphere) {T : ℝ},
+        0 < T →
+          g.flow.toFun T z = z →
+            ∀ {U : Set (Grassmannian.SmoothMetric B M)},
+              U ∈ nhds g → ∃ h ∈ U, h ∈ S ∧ ∃ w, ↑w = ↑z ∧ h.flow.toFun T w = w ∧ h.NondegenerateReturn w T
+'Grassmannian.Optimization.perturb_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.persistence : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace B M]
+  [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M] [inst_7 : T2Space M]
+  [SecondCountableTopology M] [ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)},
+  Grassmannian.Optimization.Saturated S →
+    ∀ (r : Grassmannian.SmoothMetric B M) (g : ↑(interior {q | (↑q).noConjugatePoints}))
+      (a : (↑↑g).flow.PeriodicTrajectory),
+      ∀ U ∈ nhds (r.referenceOrbit (↑↑g) a),
+        ∀ᶠ (h : ↑(interior {q | (↑q).noConjugatePoints})) in nhds g, ∃ b, r.referenceOrbit (↑↑h) b ∈ U
+'Grassmannian.Optimization.persistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Comparison.compare_limit : ∀ {M : Type u_1} [inst : TopologicalSpace M] [CompactSpace M]
+  [inst_2 : MeasurableSpace M] [inst_3 : BorelSpace M] {t b : ℕ → ℝ} {m p : ℕ → MeasureTheory.ProbabilityMeasure M}
+  (F : C(M, ℝ)),
+  (∀ (i : ℕ), 0 < t i) →
+    Filter.Tendsto t Filter.atTop (nhds 0) →
+      (∀ (i : ℕ), 0 < b i) →
+        (∀ (i : ℕ), b i ≤ Grassmannian.Optimization.Comparison.momentExp (m i) F (-t i)) →
+          (∀ (i : ℕ), 1 ≤ b i * Grassmannian.Optimization.Comparison.momentExp (p i) F (t i)) →
+            ∀ {m₀ p₀ : MeasureTheory.ProbabilityMeasure M},
+              Filter.Tendsto m Filter.atTop (nhds m₀) →
+                Filter.Tendsto p Filter.atTop (nhds p₀) →
+                  Grassmannian.Optimization.Comparison.avg m₀ F ≤ Grassmannian.Optimization.Comparison.avg p₀ F
+'Grassmannian.Optimization.Comparison.compare_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Comparison.recover_projection : ∀ {M : Type u_1} {D : Type u_2} [inst : TopologicalSpace M]
+  [inst_1 : CompactSpace M] [inst_2 : MeasurableSpace M] [inst_3 : BorelSpace M] [inst_4 : TopologicalSpace D]
+  [HasOuterApproxClosed M] (proj : D → MeasureTheory.ProbabilityMeasure M),
+  Continuous proj →
+    ∀ {Q : Set D},
+      IsCompact Q →
+        Convex ℝ (Grassmannian.Optimization.Comparison.functional ∘ proj '' Q) →
+          ∀ (a : MeasureTheory.ProbabilityMeasure M) {T : Set C(M, ℝ)},
+            Dense T →
+              (∀ F ∈ T,
+                  ∃ p ∈ Q,
+                    Grassmannian.Optimization.Comparison.avg a F ≤
+                      Grassmannian.Optimization.Comparison.avg (proj p) F) →
+                ∃ p ∈ Q, proj p = a
+'Grassmannian.Optimization.Comparison.recover_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Comparison.generic_closed_graph : ∀ {X : Type u_1} {D : Type u_2} [inst : TopologicalSpace X]
+  [inst_1 : TopologicalSpace D] [SecondCountableTopology D] (K : X → Set D),
+  (∀ (x : X), IsClosed (K x)) →
+    (∀ (V : Set D), IsOpen V → IsOpen {x | ∃ y ∈ K x, y ∈ V}) →
+      ∀ᶠ (x : X) in residual X,
+        ∀ (u : ℕ → X) (p : ℕ → D),
+          Filter.Tendsto u Filter.atTop (nhds x) →
+            (∀ (n : ℕ), p n ∈ K (u n)) → ∀ (y : D), Filter.Tendsto p Filter.atTop (nhds y) → y ∈ K x
+'Grassmannian.Optimization.Comparison.generic_closed_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Comparison.recover_fiber : ∀ {X : Type u_1} {D : Type u_2} {M : Type u_3} {I : Type u_4}
+  [inst : TopologicalSpace X] [inst_1 : TopologicalSpace D] [inst_2 : TopologicalSpace M] [inst_3 : CompactSpace M]
+  [inst_4 : MeasurableSpace M] [inst_5 : BorelSpace M] [HasOuterApproxClosed M] [CompactSpace D]
+  [FirstCountableTopology D] (proj : D → MeasureTheory.ProbabilityMeasure M),
+  Continuous proj →
+    ∀ (K : X → Set D) (J : X → D → I → ℝ) (x : X) (a : MeasureTheory.ProbabilityMeasure M) (β : I → ℝ),
+      (∀ (u : ℕ → X) (p : ℕ → D),
+          Filter.Tendsto u Filter.atTop (nhds x) →
+            (∀ (n : ℕ), p n ∈ K (u n)) → ∀ (y : D), Filter.Tendsto p Filter.atTop (nhds y) → y ∈ K x) →
+        (∀ (u : ℕ → X) (p : ℕ → D),
+            Filter.Tendsto u Filter.atTop (nhds x) →
+              (∀ (n : ℕ), p n ∈ K (u n)) →
+                ∀ y ∈ K x,
+                  Filter.Tendsto p Filter.atTop (nhds y) →
+                    ∀ (i : I), Filter.Tendsto (fun n => J (u n) (p n) i) Filter.atTop (nhds (J x y i))) →
+          IsCompact (Grassmannian.Optimization.Comparison.fiber (K x) (J x) β) →
+            Convex ℝ
+                (Grassmannian.Optimization.Comparison.functional ∘ proj ''
+                  Grassmannian.Optimization.Comparison.fiber (K x) (J x) β) →
+              ∀ {T : Set C(M, ℝ)},
+                Dense T →
+                  (∀ F ∈ T, Grassmannian.Optimization.Comparison.RayData proj K J x a β F) →
+                    ∃ p ∈ K x, J x p = β ∧ proj p = a
+'Grassmannian.Optimization.Comparison.recover_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Comparison.recover_fixed : ∀ {D : Type u_1} {M : Type u_2} {I : Type u_3}
+  [inst : TopologicalSpace D] [inst_1 : TopologicalSpace M] [inst_2 : CompactSpace M] [inst_3 : MeasurableSpace M]
+  [inst_4 : BorelSpace M] [HasOuterApproxClosed M] [CompactSpace D] [FirstCountableTopology D]
+  (proj : D → MeasureTheory.ProbabilityMeasure M),
+  Continuous proj →
+    ∀ (K : Set D),
+      IsClosed K →
+        ∀ (J : D → I → ℝ),
+          ContinuousOn J K →
+            ∀ (a : MeasureTheory.ProbabilityMeasure M) (β : I → ℝ),
+              Convex ℝ
+                  (Grassmannian.Optimization.Comparison.functional ∘ proj ''
+                    Grassmannian.Optimization.Comparison.fiber K J β) →
+                ∀ {T : Set C(M, ℝ)},
+                  Dense T →
+                    (∀ F ∈ T,
+                        ∃ p m t b,
+                          (∀ (n : ℕ), p n ∈ K) ∧
+                            (∀ (n : ℕ), 0 < t n) ∧
+                              Filter.Tendsto t Filter.atTop (nhds 0) ∧
+                                (∀ (n : ℕ), 0 < b n) ∧
+                                  Filter.Tendsto m Filter.atTop (nhds a) ∧
+                                    (∀ (n : ℕ), b n ≤ Grassmannian.Optimization.Comparison.momentExp (m n) F (-t n)) ∧
+                                      (∀ (n : ℕ),
+                                          1 ≤
+                                            b n * Grassmannian.Optimization.Comparison.momentExp (proj (p n)) F (t n)) ∧
+                                        ∀ (i : I),
+                                          Filter.Tendsto (fun n => b n * J (p n) i) Filter.atTop (nhds (β i))) →
+                      ∃ p ∈ K, J p = β ∧ proj p = a
+'Grassmannian.Optimization.Comparison.recover_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Comparison.normalized_lift : ∀ {D : Type u_1} {L : Type u_2} [inst : TopologicalSpace D]
+  [CompactSpace D] [FirstCountableTopology D] (S : Set D) (J : D → L → ℝ),
+  ContinuousOn J (closure S) →
+    ∀ (β : L → ℝ),
+      (∃ u w,
+          (∀ (n : ℕ), u n ∈ S) ∧
+            Filter.Tendsto w Filter.atTop (nhds 1) ∧
+              ∀ (i : L), Filter.Tendsto (fun n => w n * J (u n) i) Filter.atTop (nhds (β i))) →
+        ∃ x ∈ closure S, J x = β
+'Grassmannian.Optimization.Comparison.normalized_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Comparison.convex_joint : ∀ {D : Type u_1} {M : Type u_2} {I : Type u_3} {L : Type u_4}
+  [inst : TopologicalSpace D] [CompactSpace D] [FirstCountableTopology D] [inst_3 : TopologicalSpace M]
+  [inst_4 : CompactSpace M] [inst_5 : MeasurableSpace M] [inst_6 : BorelSpace M] (S : Set D)
+  (proj : D → MeasureTheory.ProbabilityMeasure M),
+  Continuous proj →
+    ∀ (J : D → I → ℝ),
+      ContinuousOn J (closure S) →
+        ∀ (Jo : D → L → ℝ),
+          ContinuousOn Jo (closure S) →
+            (∀ x ∈ S,
+                ∀ y ∈ S,
+                  ∀ (a b : ℝ),
+                    0 ≤ a →
+                      0 ≤ b →
+                        a + b = 1 →
+                          ∃ u w,
+                            (∀ (n : ℕ), u n ∈ S) ∧
+                              Filter.Tendsto w Filter.atTop (nhds 1) ∧
+                                ∀ (i : L),
+                                  Filter.Tendsto (fun n => w n * Jo (u n) i) Filter.atTop
+                                    (nhds ((a • Jo x + b • Jo y) i))) →
+              (∀ x ∈ S,
+                  ∀ y ∈ S,
+                    ∀ (a b : ℝ),
+                      0 ≤ a →
+                        0 ≤ b →
+                          a + b = 1 →
+                            ∀ z ∈ closure S,
+                              Jo z = a • Jo x + b • Jo y →
+                                J z = a • J x + b • J y ∧
+                                  ∀ (H : C(M, ℝ)),
+                                    Grassmannian.Optimization.Comparison.avg (proj z) H =
+                                      a * Grassmannian.Optimization.Comparison.avg (proj x) H +
+                                        b * Grassmannian.Optimization.Comparison.avg (proj y) H) →
+                Convex ℝ ((fun p => (Grassmannian.Optimization.Comparison.functional (proj p), J p)) '' closure S)
+'Grassmannian.Optimization.Comparison.convex_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Comparison.convex_fiber : ∀ {D : Type u_1} {M : Type u_2} {I : Type u_3}
+  [inst : TopologicalSpace M] [inst_1 : CompactSpace M] [inst_2 : MeasurableSpace M] [inst_3 : BorelSpace M] {S : Set D}
+  {proj : D → MeasureTheory.ProbabilityMeasure M} {J : D → I → ℝ},
+  Convex ℝ ((fun p => (Grassmannian.Optimization.Comparison.functional (proj p), J p)) '' S) →
+    ∀ (β : I → ℝ),
+      Convex ℝ
+        (Grassmannian.Optimization.Comparison.functional ∘ proj '' Grassmannian.Optimization.Comparison.fiber S J β)
+'Grassmannian.Optimization.Comparison.convex_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.reverse_orbit : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] [SecondCountableTopology M] (g : Grassmannian.SmoothMetric B M) (γ : g.flow.PeriodicTrajectory),
+  ∃ β, Grassmannian.orbitProbability β = (Grassmannian.orbitProbability γ).map ⇑g.reverse
+'Grassmannian.Optimization.reverse_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.reverse_in_oriented : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] [SecondCountableTopology M] (g : Grassmannian.SmoothMetric B M),
+  ∀ p ∈ Grassmannian.Optimization.oriented g, p.map ⇑g.reverse ∈ Grassmannian.Optimization.oriented g
+'Grassmannian.Optimization.reverse_in_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.invariant_in_oriented : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] [SecondCountableTopology M] (g : Grassmannian.SmoothMetric B M),
+  ∀ p ∈ Grassmannian.Optimization.oriented g, ∀ (t : ℝ), p.map (g.flow.toFun t) = p
+'Grassmannian.Optimization.invariant_in_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.convex_projected : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] [inst_8 : MeasurableSpace M] [inst_9 : BorelSpace M] (g : Grassmannian.SmoothMetric B M)
+  {I : Type u_3} (J : MeasureTheory.ProbabilityMeasure g.Sphere → I → ℝ),
+  Convex ℝ
+      ((fun p => (Grassmannian.Optimization.Comparison.functional p, J p)) '' Grassmannian.Optimization.oriented g) →
+    ∀ (β : I → ℝ),
+      Convex ℝ
+        ((Grassmannian.Optimization.Comparison.functional ∘ fun p => p.map ⇑g.base) ''
+          Grassmannian.Optimization.Comparison.fiber (Grassmannian.Optimization.oriented g) J β)
+'Grassmannian.Optimization.convex_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.even_in_fiber : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] [SecondCountableTopology M] [inst_9 : MeasurableSpace M] [BorelSpace M]
+  (g : Grassmannian.SmoothMetric B M) {I : Type u_3} (J : MeasureTheory.ProbabilityMeasure g.Sphere → I → ℝ),
+  Convex ℝ
+      ((fun p => (Grassmannian.Optimization.Comparison.functional p, J p)) '' Grassmannian.Optimization.oriented g) →
+    (∀ p ∈ Grassmannian.Optimization.oriented g, J (p.map ⇑g.reverse) = J p) →
+      ∀ p ∈ Grassmannian.Optimization.oriented g,
+        ∃ r ∈ Grassmannian.Optimization.oriented g, r.map ⇑g.reverse = r ∧ J r = J p ∧ r.map ⇑g.base = p.map ⇑g.base
+'Grassmannian.Optimization.even_in_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.oriented_distinct_subsequence : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M) (γ : ℕ → g.flow.PeriodicTrajectory),
+  Filter.Tendsto (fun n => Grassmannian.orbitProbability (γ n)) Filter.atTop (nhds g.liouville) →
+    ∃ δ,
+      (Function.Injective fun n => ⇑g.base '' g.flow.orbit (δ n).point) ∧
+        Filter.Tendsto (fun n => Grassmannian.orbitProbability (δ n)) Filter.atTop (nhds g.liouville)
+'Grassmannian.Optimization.oriented_distinct_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.CurrentLifts.convex : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] [SecondCountableTopology M] (g : Grassmannian.SmoothMetric B M) {I : Type u_3} {L : Type u_4}
+  {J : MeasureTheory.ProbabilityMeasure g.Sphere → I → ℝ} {Jo : MeasureTheory.ProbabilityMeasure g.Sphere → L → ℝ},
+  Grassmannian.Optimization.CurrentLifts g L J Jo →
+    Convex ℝ
+      ((fun p => (Grassmannian.Optimization.Comparison.functional p, J p)) '' Grassmannian.Optimization.oriented g)
+'Grassmannian.Optimization.CurrentLifts.convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.in_oriented_of_matching : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] [SecondCountableTopology M] [inst_9 : MeasurableSpace M] [inst_10 : BorelSpace M]
+  (g : Grassmannian.SmoothMetric B M) {I : Type u_3} {L : Type u_4} {Z : Type u_5} [inst_11 : MeasurableSpace Z]
+  {J : MeasureTheory.ProbabilityMeasure g.Sphere → I → ℝ} {Jo : MeasureTheory.ProbabilityMeasure g.Sphere → L → ℝ},
+  Grassmannian.Optimization.CurrentLifts g L J Jo →
+    ∀ (Bilin : (I → ℝ) → (I → ℝ) → ℝ) (m : MeasureTheory.ProbabilityMeasure g.Sphere),
+      (∀ r ∈ Grassmannian.Optimization.oriented g,
+          (∀ (t : ℝ), r.map (g.flow.toFun t) = r) →
+            r.map ⇑g.reverse = r →
+              r.map ⇑g.base = m.map ⇑g.base →
+                ∃ μ,
+                  Nonempty
+                    (Grassmannian.Optimization.Angular.Modes r m (↑g.area) μ
+                      (Bilin (J r) (J r) - Bilin (J r) (J m) - Bilin (J m) (J r) + Bilin (J m) (J m)))) →
+        (∃ p ∈ Grassmannian.Optimization.oriented g, J p = J m ∧ p.map ⇑g.base = m.map ⇑g.base) →
+          m ∈ Grassmannian.Optimization.oriented g
+'Grassmannian.Optimization.in_oriented_of_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.fixed_oriented : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M) {I : Type u_3} {L : Type u_4} {Z : Type u_5}
+  [inst_13 : MeasurableSpace Z] {J : MeasureTheory.ProbabilityMeasure g.Sphere → I → ℝ}
+  {Jo : MeasureTheory.ProbabilityMeasure g.Sphere → L → ℝ},
+  Grassmannian.Optimization.CurrentLifts g L J Jo →
+    ∀ (Bilin : (I → ℝ) → (I → ℝ) → ℝ),
+      (∀ r ∈ Grassmannian.Optimization.oriented g,
+          (∀ (t : ℝ), r.map (g.flow.toFun t) = r) →
+            r.map ⇑g.reverse = r →
+              r.map ⇑g.base = g.liouville.map ⇑g.base →
+                ∃ μ,
+                  Nonempty
+                    (Grassmannian.Optimization.Angular.Modes r g.liouville (↑g.area) μ
+                      (Bilin (J r) (J r) - Bilin (J r) (J g.liouville) - Bilin (J g.liouville) (J r) +
+                        Bilin (J g.liouville) (J g.liouville)))) →
+        (∀ (F : C(M, ℝ)),
+            ContMDiff (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) ↑⊤ ⇑F →
+              ∃ p m t b,
+                (∀ (n : ℕ), p n ∈ Grassmannian.Optimization.oriented g) ∧
+                  (∀ (n : ℕ), 0 < t n) ∧
+                    Filter.Tendsto t Filter.atTop (nhds 0) ∧
+                      (∀ (n : ℕ), 0 < b n) ∧
+                        Filter.Tendsto m Filter.atTop (nhds g.areaProbability) ∧
+                          (∀ (n : ℕ), b n ≤ Grassmannian.Optimization.Comparison.momentExp (m n) F (-t n)) ∧
+                            (∀ (n : ℕ),
+                                1 ≤ b n * Grassmannian.Optimization.Comparison.momentExp ((p n).map ⇑g.base) F (t n)) ∧
+                              ∀ (i : I),
+                                Filter.Tendsto (fun n => b n * J (p n) i) Filter.atTop (nhds (J g.liouville i))) →
+          ∃ γ,
+            (Function.Injective fun n => ⇑g.base '' g.flow.orbit (γ n).point) ∧
+              Filter.Tendsto (fun n => Grassmannian.orbitProbability (γ n)) Filter.atTop (nhds g.liouville)
+'Grassmannian.Optimization.fixed_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.scalar_from_cumulative : ∀ {Y : Type u_1} [inst : TopologicalSpace Y]
+  [inst_1 : CompactSpace Y] [inst_2 : MeasurableSpace Y] [inst_3 : BorelSpace Y]
+  {m : MeasureTheory.ProbabilityMeasure Y} {ℓ : ℕ → ℝ} (h : ∀ (j : ℕ), 0 < ℓ j)
+  (η : ℕ → MeasureTheory.ProbabilityMeasure Y),
+  Filter.Tendsto (Grassmannian.cumulative h η) Filter.atTop (nhds m) → Grassmannian.Optimization.Greedy.Oracle m η
+'Grassmannian.Optimization.scalar_from_cumulative' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.orient_cumulative : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] [SecondCountableTopology M] (g : Grassmannian.SmoothMetric B M)
+  (m : MeasureTheory.ProbabilityMeasure g.Sphere) (γ : ℕ → g.flow.PeriodicTrajectory),
+  Filter.Tendsto (Grassmannian.cumulative ⋯ fun j => Grassmannian.symmetrizedOrbit g.reverse (γ j)) Filter.atTop
+      (nhds m) →
+    ∃ δ, Filter.Tendsto (Grassmannian.cumulative ⋯ fun j => Grassmannian.orbitProbability (δ j)) Filter.atTop (nhds m)
+'Grassmannian.Optimization.orient_cumulative' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.wronskian_obstruction : ∀ {q j : ℝ → ℝ},
+  Grassmannian.Jacobi q j → (∀ (r : ℝ), j r ≠ 0) → ∀ (a : ℝ), ¬Grassmannian.ScalarConjugate q a
+'Grassmannian.Optimization.wronskian_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.no_conjugate_of_nonvanishing : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] (g : Grassmannian.SmoothMetric B M) (z : g.Sphere) (j : ℝ → ℝ),
+  Grassmannian.Jacobi (fun t => Bundle.ContMDiffRiemannianMetric.scalarCurvature g (g.base (g.flow.toFun t z)) / 2) j →
+    (∀ (r : ℝ), j r ≠ 0) → ¬g.conjugateDirection z
+'Grassmannian.Optimization.no_conjugate_of_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.support_wronskian : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M)
+  (o : TauCeti.Manifold.Orientation (modelWithCornersSelf ℝ B) M (Fin 2)),
+  ∀ μ ∈ g.admissible, Set.ofPred g.conjugateDirection ⊆ (↑μ).support
+'Grassmannian.Optimization.support_wronskian' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.generic_follow : ∀ {X : Type u_1} {Y : Type u_2} [inst : TopologicalSpace X]
+  [inst_1 : TopologicalSpace Y] [CompactSpace Y] [TopologicalSpace.MetrizableSpace Y] [SecondCountableTopology Y]
+  (K : X → Set Y),
+  (∀ (x : X), (K x).Nonempty) →
+    IsClosed {p | p.2 ∈ K p.1} →
+      ∀ᶠ (x : X) in residual X,
+        ∀ y ∈ K x,
+          ∀ (u : ℕ → X),
+            Filter.Tendsto u Filter.atTop (nhds x) →
+              ∃ v, (∀ (n : ℕ), v n ∈ K (u n)) ∧ Filter.Tendsto v Filter.atTop (nhds y)
+'Grassmannian.Optimization.generic_follow' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.generic_follow_invariant : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [BorelSpace M] [ConnectedSpace M] (r : Grassmannian.SmoothMetric B M) {X : Type u_3} [inst_13 : TopologicalSpace X]
+  (f : X → Grassmannian.SmoothMetric B M),
+  Continuous f →
+    ∀ᶠ (x : X) in residual X,
+      ∀ y ∈ Grassmannian.Optimization.invariantLaws r (f x),
+        ∀ (u : ℕ → X),
+          Filter.Tendsto u Filter.atTop (nhds x) →
+            ∃ v,
+              (∀ (n : ℕ), v n ∈ Grassmannian.Optimization.invariantLaws r (f (u n))) ∧
+                Filter.Tendsto v Filter.atTop (nhds y)
+'Grassmannian.Optimization.generic_follow_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.generic_follow_surface : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [ConnectedSpace M] (r : Grassmannian.SmoothMetric B M) {X : Type u_3}
+  [inst_13 : TopologicalSpace X] (f : X → Grassmannian.SmoothMetric B M),
+  Continuous f →
+    ∀ᶠ (x : X) in residual X,
+      ∀ (μ : MeasureTheory.ProbabilityMeasure (f x).Sphere),
+        (∀ (t : ℝ), μ.map ((f x).flow.toFun t) = μ) →
+          ∀ (u : ℕ → X),
+            Filter.Tendsto u Filter.atTop (nhds x) →
+              ∃ ν,
+                (∀ (n : ℕ) (t : ℝ), (ν n).map ((f (u n)).flow.toFun t) = ν n) ∧
+                  Filter.Tendsto (fun n => (ν n).map ⇑((f (u n)).radial r)) Filter.atTop
+                      (nhds (μ.map ⇑((f x).radial r))) ∧
+                    Filter.Tendsto (fun n => (ν n).map ⇑(f (u n)).base) Filter.atTop (nhds (μ.map ⇑(f x).base))
+'Grassmannian.Optimization.generic_follow_surface' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.reverse_not_on_orbit : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] (g : Grassmannian.SmoothMetric B M) (z w : g.Sphere),
+  w ∈ g.flow.orbit z → g.reverse w ∉ g.flow.orbit z
+'Grassmannian.Optimization.reverse_not_on_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.primitive_probability : ∀ {Y : Type u_1} [inst : TopologicalSpace Y]
+  [inst_1 : MeasurableSpace Y] [BorelSpace Y] [inst_3 : T2Space Y] [SecondCountableTopology Y] [CompactSpace Y]
+  {φ : Flow ℝ Y} (γ : φ.PeriodicTrajectory), Grassmannian.orbitProbability γ.primitive = Grassmannian.orbitProbability γ
+'Grassmannian.Optimization.primitive_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.distinct_even : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] (g : Grassmannian.SmoothMetric B M) [SecondCountableTopology M]
+  (m : MeasureTheory.ProbabilityMeasure g.Sphere),
+  m.map ⇑g.reverse = m →
+    m ∈ Grassmannian.Optimization.oriented g →
+      ∃ γ,
+        (∀ (n : ℕ), (γ n).period = g.flow.minimalPeriod (γ n).point) ∧
+          (Function.Injective fun n => ⇑g.base '' g.flow.orbit (γ n).point) ∧
+            Filter.Tendsto (fun n => Grassmannian.orbitProbability (γ n)) Filter.atTop (nhds m)
+'Grassmannian.Optimization.distinct_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.EndpointData.transfer : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] [SecondCountableTopology M] [inst_9 : MeasurableSpace M] [inst_10 : BorelSpace M]
+  {S : Set (Grassmannian.SmoothMetric B M)} {r : Grassmannian.SmoothMetric B M} {I : Type u_3} {L : Type u_4}
+  {Z : Type u_5} [inst_11 : MeasurableSpace Z] (D : Grassmannian.Optimization.EndpointData S r I L Z) (g y : ↑S)
+  (m : MeasureTheory.ProbabilityMeasure (↑y).Sphere),
+  Grassmannian.Optimization.Invariant (↑y) m →
+    ∃ p ∈ Grassmannian.Optimization.oriented ↑g, D.length g (D.J y m) • D.J g p = D.J y m
+'Grassmannian.Optimization.EndpointData.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.EndpointData.bilateral : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] [SecondCountableTopology M] [inst_9 : MeasurableSpace M] [inst_10 : BorelSpace M]
+  {S : Set (Grassmannian.SmoothMetric B M)} {r : Grassmannian.SmoothMetric B M} {I : Type u_3} {L : Type u_4}
+  {Z : Type u_5} [inst_11 : MeasurableSpace Z] (D : Grassmannian.Optimization.EndpointData S r I L Z) (g y : ↑S)
+  (F : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤) (t : ℝ),
+  ↑y = (↑g).conformal (t • F) →
+    ∀ (m : MeasureTheory.ProbabilityMeasure (↑y).Sphere),
+      Grassmannian.Optimization.Invariant (↑y) m →
+        ∃ p ∈ Grassmannian.Optimization.oriented ↑g,
+          ∃ b,
+            0 < b ∧
+              b • D.J g p = D.J y m ∧
+                b ≤
+                    Grassmannian.Optimization.Comparison.momentExp (m.map ⇑(↑y).base)
+                      { toFun := ⇑F, continuous_toFun := ⋯ } (-t) ∧
+                  1 ≤
+                    b *
+                      Grassmannian.Optimization.Comparison.momentExp (p.map ⇑(↑g).base)
+                        { toFun := ⇑F, continuous_toFun := ⋯ } t
+'Grassmannian.Optimization.EndpointData.bilateral' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.EndpointData.selection : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] [SecondCountableTopology M] [inst_9 : MeasurableSpace M] [inst_10 : BorelSpace M]
+  [ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)} {r : Grassmannian.SmoothMetric B M} {I : Type u_3}
+  {L : Type u_4} {Z : Type u_5} [inst_12 : MeasurableSpace Z] (D : Grassmannian.Optimization.EndpointData S r I L Z)
+  (g : ↑S),
+  ↑g ∈ Grassmannian.Optimization.Core S →
+    ∀ (m : MeasureTheory.ProbabilityMeasure (↑g).Sphere),
+      Grassmannian.Optimization.Invariant (↑g) m →
+        Grassmannian.Optimization.Even (↑g) m →
+          Grassmannian.Optimization.CanFollow r g m → Grassmannian.Optimization.PrimitiveApprox (↑g) m
+'Grassmannian.Optimization.EndpointData.selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.EndpointData.fixed : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)} {r : Grassmannian.SmoothMetric B M}
+  {I : Type u_3} {L : Type u_4} {Z : Type u_5} [inst_13 : MeasurableSpace Z]
+  (D : Grassmannian.Optimization.EndpointData S r I L Z) (g : ↑S),
+  ↑g ∈ Grassmannian.Optimization.Core S → Grassmannian.Optimization.PrimitiveApprox (↑g) (↑g).liouville
+'Grassmannian.Optimization.EndpointData.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.EndpointData.all_even : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)}
+  {r : Grassmannian.SmoothMetric B M} {I : Type u_3} {L : Type u_4} {Z : Type u_5} [inst_13 : MeasurableSpace Z]
+  (D : Grassmannian.Optimization.EndpointData S r I L Z),
+  S ⊆ Grassmannian.Optimization.Core S →
+    ∀ᶠ (g : ↑S) in residual ↑S,
+      ∀ (m : MeasureTheory.ProbabilityMeasure (↑g).Sphere),
+        Grassmannian.Optimization.Invariant (↑g) m →
+          Grassmannian.Optimization.Even (↑g) m → Grassmannian.Optimization.PrimitiveApprox (↑g) m
+'Grassmannian.Optimization.EndpointData.all_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.ray_in_core : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace B M]
+  [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] {S : Set (Grassmannian.SmoothMetric B M)} (g : ↑S),
+  ↑g ∈ Grassmannian.Optimization.Core S →
+    ∀ (F : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤),
+      ∃ y t,
+        Filter.Tendsto y Filter.atTop (nhds g) ∧
+          (∀ (n : ℕ), 0 < t n) ∧ Filter.Tendsto t Filter.atTop (nhds 0) ∧ ∀ (n : ℕ), ↑(y n) = (↑g).conformal (t n • F)
+'Grassmannian.Optimization.ray_in_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.interior_core : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] {M : Type u_2} [inst_2 : TopologicalSpace M] [inst_3 : ChartedSpace B M]
+  [inst_4 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] {S N : Set (Grassmannian.SmoothMetric B M)},
+  Grassmannian.Optimization.Saturated S →
+    Grassmannian.Optimization.RelativeInterior S N ⊆
+      Grassmannian.Optimization.Core (Grassmannian.Optimization.RelativeInterior S N)
+'Grassmannian.Optimization.interior_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.relative_oriented14 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)} {r : Grassmannian.SmoothMetric B M}
+  {I : Type u_3} {L : Type u_4} {Z : Type u_5} [inst_13 : MeasurableSpace Z],
+  Grassmannian.Optimization.Saturated S →
+    ∀
+      (D :
+        Grassmannian.Optimization.EndpointData (Grassmannian.Optimization.RelativeInterior S {g | g.noConjugatePoints})
+          r I L Z),
+      (∀ (g : ↑(Grassmannian.Optimization.RelativeInterior S {g | g.noConjugatePoints})),
+          Grassmannian.Optimization.PrimitiveApprox (↑g) (↑g).liouville) ∧
+        ∀ᶠ (g : ↑(Grassmannian.Optimization.RelativeInterior S {g | g.noConjugatePoints})) in
+          residual ↑(Grassmannian.Optimization.RelativeInterior S {g | g.noConjugatePoints}),
+          ∀ (m : MeasureTheory.ProbabilityMeasure (↑g).Sphere),
+            Grassmannian.Optimization.Invariant (↑g) m →
+              Grassmannian.Optimization.Even (↑g) m → Grassmannian.Optimization.PrimitiveApprox (↑g) m
+'Grassmannian.Optimization.relative_oriented14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grassmannian.Optimization.metric_second_countable : ∀ (B : Type u_1) [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [FiniteDimensional ℝ B] (M : Type u_2) [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M]
+  [SecondCountableTopology M] [T2Space M], SecondCountableTopology (Grassmannian.SmoothMetric B M)
+'Grassmannian.Optimization.metric_second_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.vary_ray : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace B M]
+  [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M] [inst_7 : T2Space M]
+  {r g : Grassmannian.SmoothMetric B M} {d : r.Sphere},
+  Grassmannian.Optimization.EndpointChart r g d →
+    ∃ k,
+      Filter.Tendsto k (nhds d) (nhds g) ∧
+        ∀ᶠ (z : r.Sphere) in nhds d,
+          k z ∈ Grassmannian.Optimization.Slice g ∧ Grassmannian.Optimization.Returns (k z) ((r.radial (k z)) z)
+'Grassmannian.Optimization.vary_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.const_scale : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  {M : Type u_2} [inst_2 : TopologicalSpace M] [inst_3 : ChartedSpace B M]
+  [inst_4 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] (g : Grassmannian.SmoothMetric B M) {c : ℝ} (hc : 0 < c),
+  Bundle.ContMDiffRiemannianMetric.rescale g (fun x => c) ⋯ ⋯ ∈ Grassmannian.Optimization.Slice g
+'Grassmannian.Optimization.const_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.rescale_returns : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] (g : Grassmannian.SmoothMetric B M) (z : g.Sphere),
+  Grassmannian.Optimization.Returns g z →
+    ∀ {c : ℝ} (hc : 0 < c),
+      have k := Bundle.ContMDiffRiemannianMetric.rescale g (fun x => c) ⋯ ⋯;
+      Grassmannian.Optimization.Returns k ((g.radial k) z)
+'Grassmannian.Optimization.rescale_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.exact_of_dense : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] {r : Grassmannian.SmoothMetric B M} (z : r.Sphere),
+  Dense {h | Grassmannian.Optimization.Returns (↑h) ((r.radial ↑h) z)} →
+    ∀ (q : ↑(Grassmannian.Optimization.Slice r)), Grassmannian.Optimization.ExactRay r z q
+'Grassmannian.Optimization.exact_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.residual_exact : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] (r : Grassmannian.SmoothMetric B M)
+  [SecondCountableTopology ↑(Grassmannian.Optimization.Slice r)],
+  Dense {g | Dense (Grassmannian.Surfaces.Alternative.NondegenerateVectors ↑g)} →
+    (∀ (g : ↑(Grassmannian.Optimization.Slice r)) (z : r.Sphere),
+        (r.radial ↑g) z ∈ Grassmannian.Surfaces.Alternative.NondegenerateVectors ↑g →
+          Grassmannian.Optimization.EndpointChart r (↑g) z) →
+      ∀ᶠ (z : r.Sphere) in residual r.Sphere,
+        ∀ (q : ↑(Grassmannian.Optimization.Slice r)), Grassmannian.Optimization.ExactRay r z q
+'Grassmannian.Optimization.residual_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.cutoff : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] {K : Set M},
+  IsClosed K →
+    ∃ χ,
+      (∀ (n : ℕ), ∀ᶠ (x : M) in nhdsSet K, (χ n) x = 0) ∧
+        (∀ (n : ℕ) (x : M), (χ n) x ∈ Set.Icc 0 1) ∧ ∀ x ∉ K, ∀ᶠ (n : ℕ) in Filter.atTop, (χ n) x = 1
+'Grassmannian.Optimization.Away.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.lower_approx : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M]
+  [inst_8 : MeasurableSpace M] [BorelSpace M] {K : Set M},
+  IsClosed K →
+    ∀ (a : MeasureTheory.ProbabilityMeasure M),
+      ↑a K = 0 →
+        ∀ (H : C(M, ℝ)),
+          ContMDiff (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) ↑⊤ ⇑H →
+            (∀ (x : M), 0 ≤ H x) →
+              ∃ F,
+                (∀ (n : ℕ), Grassmannian.Optimization.Away.Allowed K (F n)) ∧
+                  (∀ (n : ℕ) (x : M), (F n) x ≤ H x) ∧
+                    Filter.Tendsto (fun n => Grassmannian.Optimization.Comparison.avg a (F n)) Filter.atTop
+                      (nhds (Grassmannian.Optimization.Comparison.avg a H))
+'Grassmannian.Optimization.Away.lower_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.eq_restrict_null : ∀ {X : Type u_1} [inst : MeasurableSpace X]
+  (μ ν : MeasureTheory.Measure X) {K : Set X},
+  MeasurableSet K → μ K = 0 → ν K = 0 → μ.restrict Kᶜ = ν.restrict Kᶜ → μ = ν
+'Grassmannian.Optimization.Away.eq_restrict_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.smooth_upper : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M]
+  [inst_8 : MeasurableSpace M] [BorelSpace M] {D : Type u_3} {K : Set M},
+  IsClosed K →
+    ∀ (a : MeasureTheory.ProbabilityMeasure M),
+      ↑a K = 0 →
+        ∀ (Q : Set D) (proj : D → MeasureTheory.ProbabilityMeasure M),
+          (∀ (F : C(M, ℝ)),
+              Grassmannian.Optimization.Away.Allowed K F →
+                ∀ (ε : ℝ),
+                  0 < ε →
+                    ∃ q ∈ Q,
+                      Grassmannian.Optimization.Comparison.avg a F <
+                        Grassmannian.Optimization.Comparison.avg (proj q) F + ε) →
+            ∀ (H : C(M, ℝ)),
+              ContMDiff (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) ↑⊤ ⇑H →
+                ∀ (ε : ℝ),
+                  0 < ε →
+                    ∃ q ∈ Q,
+                      Grassmannian.Optimization.Comparison.avg a H <
+                        Grassmannian.Optimization.Comparison.avg (proj q) H + ε
+'Grassmannian.Optimization.Away.smooth_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.upper : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] [inst_8 : MeasurableSpace M]
+  [BorelSpace M] {D : Type u_3} {K : Set M},
+  IsClosed K →
+    ∀ (a : MeasureTheory.ProbabilityMeasure M),
+      ↑a K = 0 →
+        ∀ (Q : Set D) (proj : D → MeasureTheory.ProbabilityMeasure M),
+          (∀ (F : C(M, ℝ)),
+              Grassmannian.Optimization.Away.Allowed K F →
+                ∀ (ε : ℝ),
+                  0 < ε →
+                    ∃ q ∈ Q,
+                      Grassmannian.Optimization.Comparison.avg a F <
+                        Grassmannian.Optimization.Comparison.avg (proj q) F + ε) →
+            ∀ (H : C(M, ℝ)) (ε : ℝ),
+              0 < ε →
+                ∃ q ∈ Q,
+                  Grassmannian.Optimization.Comparison.avg a H < Grassmannian.Optimization.Comparison.avg (proj q) H + ε
+'Grassmannian.Optimization.Away.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.recover : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M] [T2Space M]
+  [SecondCountableTopology M] [inst_9 : MeasurableSpace M] [inst_10 : BorelSpace M] {D : Type u_3} {K : Set M},
+  IsClosed K →
+    ∀ (a : MeasureTheory.ProbabilityMeasure M),
+      ↑a K = 0 →
+        ∀ [inst_11 : TopologicalSpace D] {Q : Set D} (proj : D → MeasureTheory.ProbabilityMeasure M),
+          Continuous proj →
+            IsCompact Q →
+              Convex ℝ (Grassmannian.Optimization.Comparison.functional ∘ proj '' Q) →
+                (∀ (F : C(M, ℝ)),
+                    Grassmannian.Optimization.Away.Allowed K F →
+                      ∀ (ε : ℝ),
+                        0 < ε →
+                          ∃ q ∈ Q,
+                            Grassmannian.Optimization.Comparison.avg a F <
+                              Grassmannian.Optimization.Comparison.avg (proj q) F + ε) →
+                  ∃ q ∈ Q, proj q = a
+'Grassmannian.Optimization.Away.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.equal : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace B M]
+  [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
+  [inst_9 : MeasurableSpace M] [BorelSpace M] {K : Set M},
+  IsClosed K →
+    ∀ (a b : MeasureTheory.ProbabilityMeasure M),
+      ↑a K = 0 →
+        (∀ (F : C(M, ℝ)),
+            Grassmannian.Optimization.Away.Allowed K F →
+              Grassmannian.Optimization.Comparison.avg a F ≤ Grassmannian.Optimization.Comparison.avg b F) →
+          a = b
+'Grassmannian.Optimization.Away.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.projection_null : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] [SecondCountableTopology M] [inst_9 : MeasurableSpace M] [BorelSpace M]
+  (g : Grassmannian.SmoothMetric B M) {K : Set M},
+  MeasurableSet K →
+    Grassmannian.Optimization.Away.NullHits g K →
+      ∀ (m : MeasureTheory.ProbabilityMeasure g.Sphere),
+        Grassmannian.Optimization.Invariant g m → ↑(m.map ⇑g.base) K = 0
+'Grassmannian.Optimization.Away.projection_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.area_null : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] [SecondCountableTopology M] [inst_9 : MeasurableSpace M] [inst_10 : BorelSpace M]
+  [Fact (Module.finrank ℝ B = 2)] [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M) {K : Set M},
+  MeasurableSet K → Grassmannian.Optimization.Away.NullHits g K → ↑g.areaProbability K = 0
+'Grassmannian.Optimization.Away.area_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.ray_in_relative : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] {S : Set (Grassmannian.SmoothMetric B M)} {K : Set M} {N : Set (Grassmannian.SmoothMetric B M)},
+  Grassmannian.Optimization.Away.AdmissibleFamily S K →
+    ∀ (g : ↑(Grassmannian.Optimization.RelativeInterior S N))
+      (F : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤),
+      (∀ᶠ (x : M) in nhdsSet K, F x = 0) →
+        ∃ y t,
+          Filter.Tendsto y Filter.atTop (nhds g) ∧
+            (∀ (n : ℕ), 0 < t n) ∧ Filter.Tendsto t Filter.atTop (nhds 0) ∧ ∀ (n : ℕ), ↑(y n) = (↑g).conformal (t n • F)
+'Grassmannian.Optimization.Away.ray_in_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.select : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M] [inst_4 : ChartedSpace B M]
+  [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M] [inst_7 : T2Space M]
+  [SecondCountableTopology M] [inst_9 : MeasurableSpace M] [inst_10 : BorelSpace M]
+  {S : Set (Grassmannian.SmoothMetric B M)} {r : Grassmannian.SmoothMetric B M} {I : Type u_3} {L : Type u_4}
+  {Z : Type u_5} [inst_11 : MeasurableSpace Z] {K : Set M} {N : Set (Grassmannian.SmoothMetric B M)},
+  Grassmannian.Optimization.Away.AdmissibleFamily S K →
+    ∀ (D : Grassmannian.Optimization.EndpointData (Grassmannian.Optimization.RelativeInterior S N) r I L Z)
+      (g : ↑(Grassmannian.Optimization.RelativeInterior S N)) (m : MeasureTheory.ProbabilityMeasure (↑g).Sphere),
+      Grassmannian.Optimization.Invariant (↑g) m →
+        Grassmannian.Optimization.Even (↑g) m →
+          Grassmannian.Optimization.CanFollow r g m → Grassmannian.Optimization.PrimitiveApprox (↑g) m
+'Grassmannian.Optimization.Away.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.fixed : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)} {r : Grassmannian.SmoothMetric B M}
+  {I : Type u_3} {L : Type u_4} {Z : Type u_5} [inst_13 : MeasurableSpace Z] {K : Set M}
+  {N : Set (Grassmannian.SmoothMetric B M)},
+  Grassmannian.Optimization.Away.AdmissibleFamily S K →
+    ∀ (D : Grassmannian.Optimization.EndpointData (Grassmannian.Optimization.RelativeInterior S N) r I L Z)
+      (g : ↑(Grassmannian.Optimization.RelativeInterior S N)),
+      Grassmannian.Optimization.PrimitiveApprox (↑g) (↑g).liouville
+'Grassmannian.Optimization.Away.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.all_even : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)}
+  {r : Grassmannian.SmoothMetric B M} {I : Type u_3} {L : Type u_4} {Z : Type u_5} [inst_13 : MeasurableSpace Z]
+  {K : Set M} {N : Set (Grassmannian.SmoothMetric B M)},
+  Grassmannian.Optimization.Away.AdmissibleFamily S K →
+    ∀ (D : Grassmannian.Optimization.EndpointData (Grassmannian.Optimization.RelativeInterior S N) r I L Z),
+      ∀ᶠ (g : ↑(Grassmannian.Optimization.RelativeInterior S N)) in
+        residual ↑(Grassmannian.Optimization.RelativeInterior S N),
+        ∀ (m : MeasureTheory.ProbabilityMeasure (↑g).Sphere),
+          Grassmannian.Optimization.Invariant (↑g) m →
+            Grassmannian.Optimization.Even (↑g) m → Grassmannian.Optimization.PrimitiveApprox (↑g) m
+'Grassmannian.Optimization.Away.all_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.exists_regular_off : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : NormedSpace ℝ B] [FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [Fact (Module.finrank ℝ B = 2)] [T2Space M]
+  {γ : ℝ → M} {T : ℝ} {K : Set M},
+  IsClosed K →
+    (∃ t, γ t ∉ K) →
+      0 < T →
+        Function.Periodic γ T →
+          ContMDiff (modelWithCornersSelf ℝ ℝ) (modelWithCornersSelf ℝ B) (↑⊤) γ →
+            (∀ (t : ℝ), (mfderiv% γ t) 1 ≠ 0) →
+              ∃ f,
+                (∀ (t : ℝ), f (γ t) = 0) ∧ (∀ᶠ (x : M) in nhdsSet K, f x = 0) ∧ ∃ t ∈ Set.Ioo 0 T, mfderiv% ⇑f (γ t) ≠ 0
+'Grassmannian.Optimization.Away.exists_regular_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.perturb_relative_off : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] {S : Set (Grassmannian.SmoothMetric B M)} {K : Set M},
+  Grassmannian.Optimization.Away.AdmissibleFamily S K →
+    ∀ g ∈ S,
+      ∀ (z : g.Sphere) {T : ℝ},
+        0 < T →
+          g.flow.toFun T z = z →
+            ∀ {U : Set (Grassmannian.SmoothMetric B M)},
+              U ∈ nhds g → ∃ h ∈ U, h ∈ S ∧ ∃ w, ↑w = ↑z ∧ h.flow.toFun T w = w ∧ h.NondegenerateReturn w T
+'Grassmannian.Optimization.Away.perturb_relative_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.relativePeriodicApproximation_off : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] {S : Set (Grassmannian.SmoothMetric B M)}
+  {K : Set M},
+  Grassmannian.Optimization.Away.AdmissibleFamily S K →
+    ∀ᶠ (g : ↑S) in residual ↑S, Grassmannian.Surfaces.Alternative.PeriodicApproximation ↑g
+'Grassmannian.Optimization.Away.relativePeriodicApproximation_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Grassmannian.Optimization.Away.relative_dense_test_off : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [inst_9 : MeasurableSpace M] [inst_10 : BorelSpace M]
+  [inst_11 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)} {K : Set M},
+  Grassmannian.Optimization.Away.AdmissibleFamily S K →
+    ∀ {W : ℕ → Grassmannian.SmoothMetric B M → ℝ} {scale : ℕ → ℝ} {c : ℝ}
+      (f : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤),
+      (∀ᶠ (x : M) in nhdsSet K, f x = 0) →
+        ∀ (ε : ℝ),
+          0 < ε →
+            0 < c →
+              (∀ (n : ℕ), 0 < scale n) →
+                Grassmannian.Surfaces.Alternative.RealizedLengths W →
+                  (∀ (n : ℕ) (g : Grassmannian.SmoothMetric B M), Continuous fun t => W n (g.conformal (t • f))) →
+                    (∀ (g : Grassmannian.SmoothMetric B M),
+                        Filter.Tendsto (fun n => W n g / scale n) Filter.atTop (nhds (c * √↑g.area.mass))) →
+                      Dense {q | Grassmannian.Surfaces.Alternative.TestAbove (↑q) (⇑f) ε}
+'Grassmannian.Optimization.Away.relative_dense_test_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.single_test : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)} {K : Set M},
+  Grassmannian.Optimization.Away.AdmissibleFamily S K →
+    (∀ (F : C(M, ℝ)),
+        Grassmannian.Optimization.Away.Allowed K F →
+          ∀ (ε : ℝ), 0 < ε → Dense {q | Grassmannian.Surfaces.Alternative.TestAbove (↑q) (⇑F) ε}) →
+      ∀ᶠ (g : ↑S) in residual ↑S, Grassmannian.Surfaces.Alternative.SingleTestUpper ↑g
+'Grassmannian.Optimization.Away.single_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.relative_selected_off : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)} {K : Set M},
+  Grassmannian.Optimization.Away.AdmissibleFamily S K →
+    ∀ {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+      Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+        Grassmannian.Surfaces.Alternative.RealizedLengths W →
+          (∃ c,
+              0 < c ∧
+                ∀ (g : Grassmannian.SmoothMetric B M),
+                  Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+            ∀ᶠ (q : ↑S) in residual ↑S,
+              Grassmannian.Surfaces.Alternative.SingleTestUpper ↑q ∧
+                Grassmannian.Surfaces.Alternative.PeriodicApproximation ↑q
+'Grassmannian.Optimization.Away.relative_selected_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.relative_rigidity_off : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)} {K : Set M},
+  Grassmannian.Optimization.Away.AdmissibleFamily S K →
+    ∀ {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+      Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+        Grassmannian.Surfaces.Alternative.RealizedLengths W →
+          (∃ c,
+              0 < c ∧
+                ∀ (g : Grassmannian.SmoothMetric B M),
+                  Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+            ∀ᶠ (q : ↑{q | ¬(↑q).noConjugatePoints}) in residual ↑{q | ¬(↑q).noConjugatePoints},
+              (↑↑q).admissible = {(↑↑q).liouville} ∧
+                ∀ (γ : ℕ → (↑↑q).flow.PeriodicTrajectory),
+                  Grassmannian.ProjectedEquidistributed γ (↑↑q).base (↑↑q).areaProbability →
+                    Filter.Tendsto
+                      (Grassmannian.cumulative ⋯ fun j => Grassmannian.symmetrizedOrbit (↑↑q).reverse (γ j))
+                      Filter.atTop (nhds (↑↑q).liouville)
+'Grassmannian.Optimization.Away.relative_rigidity_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.both_of_oriented : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M) (γ : ℕ → g.flow.PeriodicTrajectory),
+  Filter.Tendsto (Grassmannian.cumulative ⋯ fun j => Grassmannian.orbitProbability (γ j)) Filter.atTop
+      (nhds g.liouville) →
+    Grassmannian.Optimization.Away.Both g
+'Grassmannian.Optimization.Away.both_of_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.both : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)} {r : Grassmannian.SmoothMetric B M}
+  {I : Type u_3} {L : Type u_4} {Z : Type u_5} [inst_13 : MeasurableSpace Z] {K : Set M},
+  Grassmannian.Optimization.Away.AdmissibleFamily S K →
+    ∀ {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+      Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+        Grassmannian.Surfaces.Alternative.RealizedLengths W →
+          (∃ c,
+              0 < c ∧
+                ∀ (g : Grassmannian.SmoothMetric B M),
+                  Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+            ∀
+              (D :
+                Grassmannian.Optimization.EndpointData
+                  (Grassmannian.Optimization.RelativeInterior S {g | g.noConjugatePoints}) r I L Z),
+              ∀ᶠ (q : ↑S) in residual ↑S, Grassmannian.Optimization.Away.Both ↑q
+'Grassmannian.Optimization.Away.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.self_frozen : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] {M : Type u_2} [inst_2 : TopologicalSpace M] [inst_3 : ChartedSpace B M]
+  [inst_4 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] (r : Grassmannian.SmoothMetric B M) (K : Set M),
+  r ∈ Grassmannian.Optimization.Away.Frozen r K
+'Grassmannian.Optimization.Away.self_frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.closed_frozen : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [T2Space M] (r : Grassmannian.SmoothMetric B M) (K : Set M), IsClosed (Grassmannian.Optimization.Away.Frozen r K)
+'Grassmannian.Optimization.Away.closed_frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.baire_frozen : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [CompactSpace M] [T2Space M] (r : Grassmannian.SmoothMetric B M) (K : Set M),
+  BaireSpace ↑(Grassmannian.Optimization.Away.Frozen r K)
+'Grassmannian.Optimization.Away.baire_frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.perturb_frozen : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] {M : Type u_2} [inst_2 : TopologicalSpace M] [inst_3 : ChartedSpace B M]
+  [inst_4 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] (r : Grassmannian.SmoothMetric B M) {K : Set M},
+  ∀ g ∈ Grassmannian.Optimization.Away.Frozen r K,
+    ∀ (u : ContMDiffMap (modelWithCornersSelf ℝ B) (modelWithCornersSelf ℝ ℝ) M ℝ ↑⊤),
+      (∀ᶠ (x : M) in nhdsSet K, u x = 0) → g.conformal u ∈ Grassmannian.Optimization.Away.Frozen r K
+'Grassmannian.Optimization.Away.perturb_frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.frozen_family : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] (r : Grassmannian.SmoothMetric B M) {K : Set M},
+  IsClosed K →
+    (∀ g ∈ Grassmannian.Optimization.Away.Frozen r K, Grassmannian.Optimization.Away.NullHits g K) →
+      Grassmannian.Optimization.Away.AdmissibleFamily (Grassmannian.Optimization.Away.Frozen r K) K
+'Grassmannian.Optimization.Away.frozen_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.arc_null_hits : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] {K : Set M},
+  Grassmannian.Optimization.Away.ArcNull K →
+    ∀ (g : Grassmannian.SmoothMetric B M), Grassmannian.Optimization.Away.NullHits g K
+'Grassmannian.Optimization.Away.arc_null_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.frozen11 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (r : Grassmannian.SmoothMetric B M) {K : Set M},
+  IsClosed K →
+    Grassmannian.Optimization.Away.ArcNull K →
+      ∀ {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+        Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+          Grassmannian.Surfaces.Alternative.RealizedLengths W →
+            (∃ c,
+                0 < c ∧
+                  ∀ (g : Grassmannian.SmoothMetric B M),
+                    Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+              ∀ {I : Type u_3} {L : Type u_4} {Z : Type u_5} [inst_13 : MeasurableSpace Z]
+                (D :
+                  Grassmannian.Optimization.EndpointData
+                    (Grassmannian.Optimization.RelativeInterior (Grassmannian.Optimization.Away.Frozen r K)
+                      {g | g.noConjugatePoints})
+                    r I L Z),
+                ∀ᶠ (q : ↑(Grassmannian.Optimization.Away.Frozen r K)) in
+                  residual ↑(Grassmannian.Optimization.Away.Frozen r K), Grassmannian.Optimization.Away.Both ↑q
+'Grassmannian.Optimization.Away.frozen11' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.frozen_dense : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [ConnectedSpace M] (r : Grassmannian.SmoothMetric B M) {K : Set M},
+  IsClosed K →
+    Grassmannian.Optimization.Away.ArcNull K →
+      ∀ {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+        Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+          Grassmannian.Surfaces.Alternative.RealizedLengths W →
+            (∃ c,
+                0 < c ∧
+                  ∀ (g : Grassmannian.SmoothMetric B M),
+                    Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+              ∀ {I : Type u_3} {L : Type u_4} {Z : Type u_5} [inst_13 : MeasurableSpace Z]
+                (D :
+                  Grassmannian.Optimization.EndpointData
+                    (Grassmannian.Optimization.RelativeInterior (Grassmannian.Optimization.Away.Frozen r K)
+                      {g | g.noConjugatePoints})
+                    r I L Z),
+                ∀ᶠ (q : ↑(Grassmannian.Optimization.Away.Frozen r K)) in
+                  residual ↑(Grassmannian.Optimization.Away.Frozen r K),
+                  Dense (Grassmannian.Surfaces.Alternative.NondegenerateVectors ↑q)
+'Grassmannian.Optimization.Away.frozen_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Away.frozen_nearby12 : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [ConnectedSpace M] (r : Grassmannian.SmoothMetric B M) {K : Set M},
+  IsClosed K →
+    Grassmannian.Optimization.Away.ArcNull K →
+      ∀ {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+        Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+          Grassmannian.Surfaces.Alternative.RealizedLengths W →
+            (∃ c,
+                0 < c ∧
+                  ∀ (g : Grassmannian.SmoothMetric B M),
+                    Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+              ∀ {I : Type u_3} {L : Type u_4} {Z : Type u_5} [inst_13 : MeasurableSpace Z]
+                (D :
+                  Grassmannian.Optimization.EndpointData
+                    (Grassmannian.Optimization.RelativeInterior (Grassmannian.Optimization.Away.Frozen r K)
+                      {g | g.noConjugatePoints})
+                    r I L Z)
+                (q : ↑(Grassmannian.Optimization.Away.Frozen r K)) (z : (↑q).Sphere),
+                ∃ k v,
+                  Filter.Tendsto k Filter.atTop (nhds q) ∧
+                    Filter.Tendsto v Filter.atTop (nhds z) ∧
+                      ∀ (n : ℕ),
+                        ((↑q).radial ↑(k n)) (v n) ∈ Grassmannian.Surfaces.Alternative.NondegenerateVectors ↑(k n)
+'Grassmannian.Optimization.Away.frozen_nearby12' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Windows.open_cross : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] (g : Grassmannian.SmoothMetric B M) (s : ℝ),
+  IsOpen (Grassmannian.Optimization.Windows.cross g s)
+'Grassmannian.Optimization.Windows.open_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Windows.boundary_null : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M),
+  ∀ m ∈ g.admissible, ∀ (s : ℝ), ↑(m.prod m) (frontier (Grassmannian.Optimization.Windows.cross g s)) = 0
+'Grassmannian.Optimization.Windows.boundary_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Windows.rate_limit : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M) (s : ℝ)
+  (u : ℕ → MeasureTheory.ProbabilityMeasure g.Sphere) (m : MeasureTheory.ProbabilityMeasure g.Sphere),
+  Filter.Tendsto u Filter.atTop (nhds m) →
+    m ∈ g.admissible →
+      Filter.Tendsto (fun n => Grassmannian.Optimization.Windows.rate g s (u n)) Filter.atTop
+        (nhds (Grassmannian.Optimization.Windows.rate g s m))
+'Grassmannian.Optimization.Windows.rate_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Windows.strict_max : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M) {Z : Type u_3} [inst_13 : MeasurableSpace Z] {s : ℝ},
+  Grassmannian.Optimization.Windows.SingleModes g s Z →
+    ∀ m ∈ g.admissible,
+      Grassmannian.Optimization.Windows.rate g s m ≤ Grassmannian.Optimization.Windows.rate g s g.liouville ∧
+        (Grassmannian.Optimization.Windows.rate g s m = Grassmannian.Optimization.Windows.rate g s g.liouville ↔
+          m = g.liouville)
+'Grassmannian.Optimization.Windows.strict_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Windows.rate_iff : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M) {Z : Type u_3} [inst_13 : MeasurableSpace Z] {s : ℝ},
+  Grassmannian.Optimization.Windows.SingleModes g s Z →
+    ∀ (u : ℕ → MeasureTheory.ProbabilityMeasure g.Sphere),
+      (∀ (t : ℝ) (j : ℕ), (u j).map (g.flow.toFun t) = u j) →
+        (∀ (j : ℕ), (u j).map ⇑g.reverse = u j) →
+          Filter.Tendsto (fun j => (u j).map ⇑g.base) Filter.atTop (nhds g.areaProbability) →
+            (Filter.Tendsto (fun j => Grassmannian.Optimization.Windows.rate g s (u j)) Filter.atTop
+                (nhds (Grassmannian.Optimization.Windows.rate g s g.liouville)) ↔
+              Filter.Tendsto u Filter.atTop (nhds g.liouville))
+'Grassmannian.Optimization.Windows.rate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Windows.self_intersections_iff : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] (g : Grassmannian.SmoothMetric B M) {Z : Type u_3} [inst_13 : MeasurableSpace Z] {s : ℝ},
+  Grassmannian.Optimization.Windows.SingleModes g s Z →
+    ∀ (γ : ℕ → g.flow.PeriodicTrajectory),
+      Filter.Tendsto (fun n => (Grassmannian.orbitProbability (γ n)).map ⇑g.base) Filter.atTop
+          (nhds g.areaProbability) →
+        ∀ (D : ℕ → ℕ),
+          (∀ (n : ℕ),
+              ↑(D n) / (γ n).period ^ 2 =
+                Grassmannian.Optimization.Windows.rate g s (Grassmannian.symmetrizedOrbit g.reverse (γ n))) →
+            Grassmannian.Optimization.Windows.rate g s g.liouville = 2 / (Real.pi * ↑g.area.mass) →
+              (Filter.Tendsto (fun n => ↑(D n) / (γ n).period ^ 2) Filter.atTop (nhds (2 / (Real.pi * ↑g.area.mass))) ↔
+                Filter.Tendsto (fun n => Grassmannian.symmetrizedOrbit g.reverse (γ n)) Filter.atTop (nhds g.liouville))
+'Grassmannian.Optimization.Windows.self_intersections_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Windows.sym_rate : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] (g : Grassmannian.SmoothMetric B M) [SecondCountableTopology M] (s : ℝ)
+  (γ : g.flow.PeriodicTrajectory),
+  Grassmannian.Optimization.Windows.rate g s (Grassmannian.symmetrizedOrbit g.reverse γ) =
+    Grassmannian.Optimization.Windows.rate g s (Grassmannian.orbitProbability γ)
+'Grassmannian.Optimization.Windows.sym_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Windows.before_haar : ∀ {T : ℝ} [hT : Fact (0 < T)] {s : ℝ},
+  0 < s →
+    s ≤ T → ∀ (x : AddCircle T), (AddCircle.haarAddCircle (Grassmannian.Optimization.Windows.before s x)).toReal = s / T
+'Grassmannian.Optimization.Windows.before_haar' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Windows.mass_rectangles : ∀ {T : ℝ} [hT : Fact (0 < T)] {s : ℝ},
+  0 < s →
+    s ≤ T →
+      ∀ (D : Set (AddCircle T × AddCircle T)),
+        D.PairwiseDisjoint (Grassmannian.Optimization.Windows.rectangle s) →
+          D.Finite ∧
+            ((AddCircle.haarAddCircle.prod AddCircle.haarAddCircle)
+                  (⋃ q ∈ D, Grassmannian.Optimization.Windows.rectangle s q)).toReal =
+              ↑D.ncard * (s / T) ^ 2
+'Grassmannian.Optimization.Windows.mass_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Windows.short_exists : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] (g : Grassmannian.SmoothMetric B M) [SecondCountableTopology M] [ConnectedSpace M],
+  ∃ s, Grassmannian.Optimization.Windows.Short g s
+'Grassmannian.Optimization.Windows.short_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Windows.count_rate : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] (g : Grassmannian.SmoothMetric B M) (γ : g.flow.PeriodicTrajectory)
+  {s : ℝ} [SecondCountableTopology M],
+  Grassmannian.Optimization.Windows.Short g s →
+    (Grassmannian.Optimization.Windows.contacts g γ).Finite ∧
+      ↑(Grassmannian.Optimization.Windows.contacts g γ).ncard / γ.period ^ 2 =
+        Grassmannian.Optimization.Windows.rate g s (Grassmannian.symmetrizedOrbit g.reverse γ)
+'Grassmannian.Optimization.Windows.count_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Windows.actual_iff : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  (g : Grassmannian.SmoothMetric B M) {s : ℝ} [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] {Z : Type u_3} [inst_13 : MeasurableSpace Z],
+  Grassmannian.Optimization.Windows.Short g s →
+    Grassmannian.Optimization.Windows.SingleModes g s Z →
+      Grassmannian.Optimization.Windows.rate g s g.liouville = 2 / (Real.pi * ↑g.area.mass) →
+        ∀ (u : ℕ → g.flow.PeriodicTrajectory),
+          Filter.Tendsto (fun n => (Grassmannian.orbitProbability (u n)).map ⇑g.base) Filter.atTop
+              (nhds g.areaProbability) →
+            (Filter.Tendsto (fun n => ↑(Grassmannian.Optimization.Windows.contacts g (u n)).ncard / (u n).period ^ 2)
+                Filter.atTop (nhds (2 / (Real.pi * ↑g.area.mass))) ↔
+              Filter.Tendsto (fun n => Grassmannian.symmetrizedOrbit g.reverse (u n)) Filter.atTop (nhds g.liouville))
+'Grassmannian.Optimization.Windows.actual_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grassmannian.Optimization.Drift.normalize : ∀ (k : ℕ) (a : ℕ → ℝ),
+  (∀ (i : ℕ), 0 ≤ a i) →
+    ∃ b ∈ Grassmannian.Optimization.Drift.simplex k,
+      ∀ (x : ℕ → ℝ),
+        ∑ i ∈ Grassmannian.Optimization.Drift.active k, b i * x i < 0 →
+          ∑ i ∈ Grassmannian.Optimization.Drift.active k, a i * x i ≤ 0
+'Grassmannian.Optimization.Drift.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Drift.menu : ∀ {U : Type u_1} (L : U → ℝ) (d w : ℕ → U → ℝ),
+  (∀ (i : ℕ) (u : U), 0 < w i u) →
+    Grassmannian.Optimization.Drift.Feasible L d → ∀ (k : ℕ), ∃ D, Grassmannian.Optimization.Drift.Step L d w k D
+'Grassmannian.Optimization.Drift.menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Drift.slow_clock : ∀ {U : Type u_1} {L : U → ℝ} {d w : ℕ → U → ℝ},
+  (∀ (i : ℕ) (u : U), 0 < w i u) →
+    Grassmannian.Optimization.Drift.Feasible L d → Nonempty (Grassmannian.Optimization.Drift.Clock L d w)
+'Grassmannian.Optimization.Drift.slow_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grassmannian.Optimization.Drift.update : ∀ (a e : ℕ → ℝ) (k : ℕ) (C : ℝ),
+  ∑ i ∈ Grassmannian.Optimization.Drift.active k, max 0 (a i) * e i ≤ 0 →
+    ∑ i ∈ Grassmannian.Optimization.Drift.active k, e i ^ 2 ≤ C →
+      Grassmannian.Optimization.Drift.energy k (a + e) ≤ Grassmannian.Optimization.Drift.energy k a + C
+'Grassmannian.Optimization.Drift.update' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Drift.Clock.run : ∀ {U : Type u_1} {L : U → ℝ} {d w : ℕ → U → ℝ}
+  (c : Grassmannian.Optimization.Drift.Clock L d w),
+  ∃ u,
+    (∀ (n : ℕ), ↑(c.k n) < L (u n)) ∧
+      (∀ (n i : ℕ), i ≤ c.k n → 1 ≤ w i (u n) * c.D n) ∧
+        ∀ (n i : ℕ), i ≤ c.k n → max 0 (∑ j ∈ Finset.range n, if i ≤ c.k j then d i (u j) else 0) ^ 2 ≤ ↑n * c.D n
+'Grassmannian.Optimization.Drift.Clock.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Drift.all_constraints : ∀ {U : Type u_1} {L : U → ℝ} {d w : ℕ → U → ℝ},
+  (∀ (i : ℕ) (u : U), 0 < w i u) →
+    Grassmannian.Optimization.Drift.Feasible L d →
+      ∃ u,
+        Filter.Tendsto (fun n => L (u n)) Filter.atTop Filter.atTop ∧
+          ∀ (i : ℕ),
+            Filter.Tendsto (fun n => ∑ j ∈ Finset.range n, w i (u j)) Filter.atTop Filter.atTop ∧
+              ∀ (ε : ℝ),
+                0 < ε →
+                  ∀ᶠ (n : ℕ) in Filter.atTop, ∑ j ∈ Finset.range n, d i (u j) ≤ ε * ∑ j ∈ Finset.range n, w i (u j)
+'Grassmannian.Optimization.Drift.all_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Drift.powers_feasible : ∀ {U : Type u_1} {L : U → ℝ} {d : ℕ → U → ℝ},
+  (∀ (u : U), 0 < L u) →
+    ∀ (q : ℕ → ℝ),
+      (∀ (i : ℕ), ∃ b, ∀ (u : U), d i u ≤ b) →
+        Grassmannian.Optimization.Drift.Margin L d →
+          Grassmannian.Optimization.Drift.Feasible L fun i u => L u ^ q i * d i u
+'Grassmannian.Optimization.Drift.powers_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Drift.Tail.margin : ∀ {U : Type u_1} {M : Type u_2} [inst : TopologicalSpace M]
+  [inst_1 : CompactSpace M] [inst_2 : MeasurableSpace M] [inst_3 : BorelSpace M]
+  {a : MeasureTheory.ProbabilityMeasure M} {ν : U → MeasureTheory.ProbabilityMeasure M} {L : U → ℝ},
+  Grassmannian.Optimization.Drift.Tail a ν L →
+    ∀ (F : ℕ → C(M, ℝ)) (r : ℕ → ℝ),
+      (∀ (i : ℕ), 0 < r i) →
+        Grassmannian.Optimization.Drift.Margin L fun i u =>
+          (Grassmannian.Optimization.Greedy.evalLaw (ν u)) (F i) - (Grassmannian.Optimization.Greedy.evalLaw a) (F i) -
+            r i
+'Grassmannian.Optimization.Drift.Tail.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Drift.prefix_one : ∀ {U : Type u_1} {M : Type u_2} [inst : MeasurableSpace M]
+  {ν : U → MeasureTheory.ProbabilityMeasure M} {L : U → ℝ} (hL : ∀ (u : U), 0 < L u) (u : ℕ → U),
+  Grassmannian.Optimization.Drift.prefixLaw ν L hL u 1 = Grassmannian.cumulative ⋯ fun j => ν (u j)
+'Grassmannian.Optimization.Drift.prefix_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Drift.simultaneous_list : ∀ {U : Type u_1} {M : Type u_2} [inst : TopologicalSpace M]
+  [inst_1 : CompactSpace M] [inst_2 : MeasurableSpace M] [inst_3 : BorelSpace M]
+  {a : MeasureTheory.ProbabilityMeasure M} {ν : U → MeasureTheory.ProbabilityMeasure M} {L : U → ℝ} [T2Space M]
+  [SecondCountableTopology M] (hL : ∀ (u : U), 0 < L u),
+  Grassmannian.Optimization.Drift.Tail a ν L →
+    ∀ (q : ℕ → ℝ),
+      ∃ u,
+        Filter.Tendsto (fun n => L (u n)) Filter.atTop Filter.atTop ∧
+          ∀ (j : ℕ),
+            Filter.Tendsto (fun n => ∑ m ∈ Finset.range n, L (u m) ^ q j) Filter.atTop Filter.atTop ∧
+              Filter.Tendsto (Grassmannian.Optimization.Drift.prefixLaw ν L hL u (q j)) Filter.atTop (nhds a)
+'Grassmannian.Optimization.Drift.simultaneous_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Drift.simultaneous : ∀ {U : Type u_1} {M : Type u_2} [inst : TopologicalSpace M]
+  [inst_1 : CompactSpace M] [inst_2 : MeasurableSpace M] [inst_3 : BorelSpace M]
+  {a : MeasureTheory.ProbabilityMeasure M} {ν : U → MeasureTheory.ProbabilityMeasure M} {L : U → ℝ} [T2Space M]
+  [SecondCountableTopology M] (hL : ∀ (u : U), 0 < L u),
+  Grassmannian.Optimization.Drift.Tail a ν L →
+    ∀ {Q : Set ℝ},
+      Q.Countable →
+        ∃ u,
+          Filter.Tendsto (fun n => L (u n)) Filter.atTop Filter.atTop ∧
+            ∀ q ∈ insert 1 (insert 0 Q),
+              Filter.Tendsto (fun n => ∑ m ∈ Finset.range n, L (u m) ^ q) Filter.atTop Filter.atTop ∧
+                Filter.Tendsto (Grassmannian.Optimization.Drift.prefixLaw ν L hL u q) Filter.atTop (nhds a)
+'Grassmannian.Optimization.Drift.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.continuous_sampled : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] (r : Grassmannian.SmoothMetric B M) (F : C(r.Sphere, ℝ)),
+  Continuous (Grassmannian.Optimization.Common.sampled r F)
+'Grassmannian.Optimization.Common.continuous_sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.sampled_eq : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] (r : Grassmannian.SmoothMetric B M) (F : C(r.Sphere, ℝ)) (g : Grassmannian.SmoothMetric B M)
+  (γ : g.flow.PeriodicTrajectory),
+  Grassmannian.Optimization.Common.sampled r F (g, (g.radial r) γ.point, γ.period) =
+    (Grassmannian.Optimization.Greedy.evalLaw ((Grassmannian.orbitProbability γ).map ⇑(g.radial r))) F
+'Grassmannian.Optimization.Common.sampled_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.dense_open_witness : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  (r : Grassmannian.SmoothMetric B M) [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)} {K : Set M},
+  Grassmannian.Optimization.Away.AdmissibleFamily S K →
+    Dense {q | Grassmannian.Optimization.Away.Both ↑q} →
+      ∀ (F : C(r.Sphere, ℝ)) {ε : ℝ}, 0 < ε → Dense {q | ↑q ∈ interior (Grassmannian.Optimization.Common.Witness r F ε)}
+'Grassmannian.Optimization.Common.dense_open_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.scalar_set : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  (r : Grassmannian.SmoothMetric B M) [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M],
+  ∃ R,
+    IsGδ R ∧
+      (∀ g ∈ R, Grassmannian.Optimization.Common.Scalar g) ∧
+        ∀ (S : Set (Grassmannian.SmoothMetric B M)) (K : Set M),
+          Grassmannian.Optimization.Away.AdmissibleFamily S K →
+            Dense {q | Grassmannian.Optimization.Away.Both ↑q} → {q | ↑q ∈ R} ∈ residual ↑S
+'Grassmannian.Optimization.Common.scalar_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.Few.sparse : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] {g : Grassmannian.SmoothMetric B M},
+  Grassmannian.Optimization.Common.Few g → Grassmannian.Optimization.Common.Sparse g
+'Grassmannian.Optimization.Common.Few.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.open_small : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] (r : Grassmannian.SmoothMetric B M) [inst_8 : MeasurableSpace M] [inst_9 : BorelSpace M]
+  [inst_10 : ConnectedSpace M] (n : ℕ), IsOpen (Grassmannian.Optimization.Common.Small r n)
+'Grassmannian.Optimization.Common.open_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.Sparse.small : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] (r : Grassmannian.SmoothMetric B M) [inst_8 : MeasurableSpace M] [inst_9 : BorelSpace M]
+  [inst_10 : ConnectedSpace M] {g : Grassmannian.SmoothMetric B M},
+  Grassmannian.Optimization.Common.Sparse g → ∀ (n : ℕ), g ∈ Grassmannian.Optimization.Common.Small r n
+'Grassmannian.Optimization.Common.Sparse.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.avoid_Gδ : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] (r : Grassmannian.SmoothMetric B M) [inst_8 : MeasurableSpace M] [inst_9 : BorelSpace M]
+  [inst_10 : ConnectedSpace M], IsGδ (Grassmannian.Optimization.Common.Avoid r)
+'Grassmannian.Optimization.Common.avoid_Gδ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.avoid_residual : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] (r : Grassmannian.SmoothMetric B M) [inst_8 : MeasurableSpace M] [inst_9 : BorelSpace M]
+  [inst_10 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)},
+  Dense {q | Grassmannian.Optimization.Common.Sparse ↑q} →
+    {q | ↑q ∈ Grassmannian.Optimization.Common.Avoid r} ∈ residual ↑S
+'Grassmannian.Optimization.Common.avoid_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.isolated : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] (g : Grassmannian.SmoothMetric B M) {p : g.Sphere} {T : ℝ},
+  0 < T →
+    g.flow.toFun T p = p →
+      g.NondegenerateReturn p T →
+        ∀ᶠ (q : g.Sphere × ℝ) in nhds (p, T), g.flow.toFun q.2 q.1 = q.1 → g.flow.orbit q.1 = g.flow.orbit p
+'Grassmannian.Optimization.Common.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.countable_orbits : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] {g : Grassmannian.SmoothMetric B M},
+  Grassmannian.Surfaces.Alternative.SomeNondegeneratePeriod g → (Set.range fun γ => g.flow.orbit γ.point).Countable
+'Grassmannian.Optimization.Common.countable_orbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.sparse_of_countable : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] {g : Grassmannian.SmoothMetric B M},
+  (Set.range fun γ => g.flow.orbit γ.point).Countable → Grassmannian.Optimization.Common.Sparse g
+'Grassmannian.Optimization.Common.sparse_of_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.sparse_of_some : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)},
+  Dense {q | Grassmannian.Surfaces.Alternative.SomeNondegeneratePeriod ↑q} →
+    Dense {q | Grassmannian.Optimization.Common.Sparse ↑q}
+'Grassmannian.Optimization.Common.sparse_of_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.some_of_primitive : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] {M : Type u_2} [inst_3 : TopologicalSpace M]
+  [inst_4 : ChartedSpace B M] [inst_5 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_6 : CompactSpace M]
+  [inst_7 : T2Space M] {g : Grassmannian.SmoothMetric B M},
+  (∀ (γ : g.flow.PeriodicTrajectory),
+      γ.period = g.flow.minimalPeriod γ.point → g.NondegenerateReturn γ.point γ.period) →
+    Grassmannian.Surfaces.Alternative.SomeNondegeneratePeriod g
+'Grassmannian.Optimization.Common.some_of_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.dense_marks_Gδ : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] (r : Grassmannian.SmoothMetric B M) [SecondCountableTopology M],
+  IsGδ {g | Dense (Grassmannian.Surfaces.Alternative.NondegenerateVectors g)}
+'Grassmannian.Optimization.Common.dense_marks_Gδ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.conjugate_probability : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M]
+  [inst_12 : ConnectedSpace M] {g : Grassmannian.SmoothMetric B M},
+  Dense (Grassmannian.Surfaces.Alternative.NondegenerateVectors g) →
+    Grassmannian.Optimization.Common.ConjugateProbability g
+'Grassmannian.Optimization.Common.conjugate_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.common_frozen : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  (r : Grassmannian.SmoothMetric B M) [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+  Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+    Grassmannian.Surfaces.Alternative.RealizedLengths W →
+      (∃ c,
+          0 < c ∧
+            ∀ (g : Grassmannian.SmoothMetric B M),
+              Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+        ∀ {I : Type u_3} {L : Type u_4} {Z : Type u_5} [inst_13 : MeasurableSpace Z],
+          (∀ (g : Grassmannian.SmoothMetric B M) (K : Set M),
+              IsClosed K →
+                Grassmannian.Optimization.Away.ArcNull K →
+                  Nonempty
+                    (Grassmannian.Optimization.EndpointData
+                      (Grassmannian.Optimization.RelativeInterior (Grassmannian.Optimization.Away.Frozen g K)
+                        {g | g.noConjugatePoints})
+                      g I L Z)) →
+            (∀ (g : Grassmannian.SmoothMetric B M) (K : Set M),
+                IsClosed K →
+                  Grassmannian.Optimization.Away.ArcNull K →
+                    Dense {x | Grassmannian.Optimization.Common.PrimitiveRegular ↑x}) →
+              ∃ R,
+                IsGδ R ∧
+                  Dense R ∧
+                    (∀ g ∈ R,
+                        Grassmannian.Optimization.Common.Powers g ∧
+                          Dense (Grassmannian.Surfaces.Alternative.NondegenerateVectors g) ∧
+                            Grassmannian.Optimization.Common.ConjugateProbability g) ∧
+                      ∀ (g : Grassmannian.SmoothMetric B M) (K : Set M),
+                        IsClosed K → Grassmannian.Optimization.Away.ArcNull K → IsGδ {x | ↑x ∈ R} ∧ Dense {x | ↑x ∈ R}
+'Grassmannian.Optimization.Common.common_frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.tail : ∀ {B : Type u_1} [inst : NormedAddCommGroup B] [inst_1 : InnerProductSpace ℝ B]
+  [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)] {M : Type u_2} [inst_4 : TopologicalSpace M]
+  [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M]
+  [inst_8 : T2Space M] (r : Grassmannian.SmoothMetric B M) [inst_9 : SecondCountableTopology M]
+  [inst_10 : MeasurableSpace M] [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M]
+  {g : Grassmannian.SmoothMetric B M},
+  Grassmannian.Optimization.Common.Scalar g →
+    g ∈ Grassmannian.Optimization.Common.Avoid r →
+      Grassmannian.Optimization.Drift.Tail g.liouville (fun γ => Grassmannian.orbitProbability γ.primitive) fun γ =>
+        γ.primitive.period
+'Grassmannian.Optimization.Common.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.powers : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  (r : Grassmannian.SmoothMetric B M) [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] {g : Grassmannian.SmoothMetric B M},
+  Grassmannian.Optimization.Common.Scalar g →
+    g ∈ Grassmannian.Optimization.Common.Avoid r → Grassmannian.Optimization.Common.Powers g
+'Grassmannian.Optimization.Common.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.common_all : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  (r : Grassmannian.SmoothMetric B M) [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M],
+  ∃ R,
+    IsGδ R ∧
+      (∀ g ∈ R, Grassmannian.Optimization.Common.Powers g) ∧
+        ∀ (S : Set (Grassmannian.SmoothMetric B M)) (K : Set M),
+          Grassmannian.Optimization.Away.AdmissibleFamily S K →
+            Dense {q | Grassmannian.Optimization.Away.Both ↑q} →
+              Dense {q | Grassmannian.Optimization.Common.Sparse ↑q} → {q | ↑q ∈ R} ∈ residual ↑S
+'Grassmannian.Optimization.Common.common_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.every_frozen : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [inst_3 : Fact (Module.finrank ℝ B = 2)]
+  {M : Type u_2} [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M]
+  [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M] [inst_7 : CompactSpace M] [inst_8 : T2Space M]
+  (r : Grassmannian.SmoothMetric B M) [inst_9 : SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] {W : ℕ → Grassmannian.SmoothMetric B M → ℝ},
+  Grassmannian.Surfaces.Alternative.IsSurfaceMinmax W →
+    Grassmannian.Surfaces.Alternative.RealizedLengths W →
+      (∃ c,
+          0 < c ∧
+            ∀ (g : Grassmannian.SmoothMetric B M),
+              Filter.Tendsto (fun n => W n g / √(↑n + 1)) Filter.atTop (nhds (c * √↑g.area.mass))) →
+        ∀ {I : Type u_3} {L : Type u_4} {Z : Type u_5} [inst_13 : MeasurableSpace Z],
+          (∀ (g : Grassmannian.SmoothMetric B M) (K : Set M),
+              IsClosed K →
+                Grassmannian.Optimization.Away.ArcNull K →
+                  Nonempty
+                    (Grassmannian.Optimization.EndpointData
+                      (Grassmannian.Optimization.RelativeInterior (Grassmannian.Optimization.Away.Frozen g K)
+                        {g | g.noConjugatePoints})
+                      g I L Z)) →
+            (∀ (g : Grassmannian.SmoothMetric B M) (K : Set M),
+                IsClosed K →
+                  Grassmannian.Optimization.Away.ArcNull K → Dense {x | Grassmannian.Optimization.Common.Sparse ↑x}) →
+              ∃ R,
+                IsGδ R ∧
+                  Dense R ∧
+                    (∀ g ∈ R, Grassmannian.Optimization.Common.Powers g) ∧
+                      ∀ (g : Grassmannian.SmoothMetric B M) (K : Set M),
+                        IsClosed K → Grassmannian.Optimization.Away.ArcNull K → IsGδ {x | ↑x ∈ R} ∧ Dense {x | ↑x ∈ R}
+'Grassmannian.Optimization.Common.every_frozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Common.sparse_of_bounded_few : ∀ {B : Type u_1} [inst : NormedAddCommGroup B]
+  [inst_1 : InnerProductSpace ℝ B] [inst_2 : FiniteDimensional ℝ B] [Fact (Module.finrank ℝ B = 2)] {M : Type u_2}
+  [inst_4 : TopologicalSpace M] [inst_5 : ChartedSpace B M] [inst_6 : IsManifold (modelWithCornersSelf ℝ B) (↑⊤) M]
+  [inst_7 : CompactSpace M] [inst_8 : T2Space M] [SecondCountableTopology M] [inst_10 : MeasurableSpace M]
+  [inst_11 : BorelSpace M] [inst_12 : ConnectedSpace M] {S : Set (Grassmannian.SmoothMetric B M)},
+  Dense {q | Grassmannian.Optimization.Common.Few ↑q} → Dense {q | Grassmannian.Optimization.Common.Sparse ↑q}
+'Grassmannian.Optimization.Common.sparse_of_bounded_few' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Angular.energy : ∀ {Z : Type u_1} [inst : MeasurableSpace Z] {μ : MeasureTheory.Measure Z}
+  {θ s : Z → ℝ},
+  Measurable θ →
+    (∀ᵐ (z : Z) ∂μ, Real.sin (θ z) ≠ 0) →
+      MeasureTheory.Integrable s μ →
+        ∀ (E : ℕ → ℝ),
+          (∀ (n : ℕ), ∫ (z : Z), s z * Grassmannian.Optimization.Angular.kernel n (θ z) ∂μ = -E n) →
+            HasSum (fun n => Grassmannian.Optimization.Angular.coeff n * E n) (-∫ (z : Z), s z ∂μ)
+'Grassmannian.Optimization.Angular.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Angular.Modes.energy_identity : ∀ {Y : Type u_1} {M : Type u_2} {Z : Type u_3}
+  [inst : TopologicalSpace Y] [inst_1 : CompactSpace Y] [inst_2 : MeasurableSpace Y] [inst_3 : BorelSpace Y]
+  [inst_4 : MeasurableSpace M] [inst_5 : MeasurableSpace Z] {p q : MeasureTheory.ProbabilityMeasure Y}
+  {A : MeasureTheory.Measure M} {μ : MeasureTheory.Measure Z} {I : ℝ}
+  (d : Grassmannian.Optimization.Angular.Modes p q A μ I),
+  HasSum (fun n => Grassmannian.Optimization.Angular.coeff n * ∫ (x : M), d.amplitude n x ^ 2 ∂A) (-I)
+'Grassmannian.Optimization.Angular.Modes.energy_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Grassmannian.Optimization.Angular.joint_unique : ∀ {Y : Type u_1} {M : Type u_2} {Z : Type u_3}
+  [inst : TopologicalSpace Y] [inst_1 : CompactSpace Y] [inst_2 : MeasurableSpace Y] [inst_3 : BorelSpace Y]
+  [inst_4 : MeasurableSpace M] [inst_5 : MeasurableSpace Z] {p q : MeasureTheory.ProbabilityMeasure Y}
+  {A : MeasureTheory.Measure M} {μ : MeasureTheory.Measure Z} [HasOuterApproxClosed Y] {C : Type u_4}
+  (J : MeasureTheory.ProbabilityMeasure Y → C) (B : C → C → ℝ)
+  (d : Grassmannian.Optimization.Angular.Modes p q A μ (B (J p) (J p) - B (J p) (J q) - B (J q) (J p) + B (J q) (J q))),
+  J p = J q → p = q
+'Grassmannian.Optimization.Angular.joint_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

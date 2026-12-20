@@ -1,0 +1,5 @@
+07-optimized-manuscript/build/
+07-optimized-manuscript/compact/build/
+07-optimized-manuscript/supplements/build/
+**/__pycache__/
+.DS_Store

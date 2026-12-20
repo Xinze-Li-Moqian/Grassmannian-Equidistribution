@@ -1,0 +1,19 @@
+% Dashed segments denote the bilinear pairing, not maps between spaces.
+\begingroup
+\definecolor{MBlue}{HTML}{185DA3}
+\definecolor{MRed}{HTML}{AA433B}
+\begin{tikzpicture}[x=1bp,y=1bp,baseline=(current bounding box.center),font=\normalsize,inner sep=1.6pt,
+  map/.style={-latex,line width=.68pt,shorten <=2pt,shorten >=2pt},
+  pairing/.style={black!65,line width=.46pt,dash pattern=on 2.5pt off 2pt,shorten <=1pt,shorten >=1pt}]
+  \node (A) at (-59,52) {$u$};
+  \node[MBlue] (B) at (59,52) {$u_k$};
+  \node[MRed] (C) at (-59,0) {$\psi_{-k}$};
+  \node (D) at (59,0) {$\psi$};
+  \draw[map,MBlue] (A) -- node[above=1pt] {$P_k$} (B);
+  \draw[map,MRed] (D) -- node[below=1pt] {$P_{-k}$} (C);
+  \draw[pairing] (A) -- (C);
+  \draw[pairing] (B) -- (D);
+  \node at (0,26) {$\langle u,{\color{MRed}\psi_{-k}}\rangle
+                  =\langle{\color{MBlue}u_k},\psi\rangle$};
+\end{tikzpicture}%
+\endgroup

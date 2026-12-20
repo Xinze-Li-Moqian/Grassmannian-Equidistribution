@@ -1,0 +1,46 @@
+{
+  "pages": 41,
+  "source_sha256": "f4d74195182610431f5886716397ec3b51612f5f101f2a4d9bfc821ad3654a4b",
+  "pdf_sha256": "184a33369ba24a65b58956f9217da6b083bb10529918876282b01d0759b9755d",
+  "source_files": 57,
+  "sections": 7,
+  "units": 25,
+  "formal_environments": {
+    "theorem": 5,
+    "lemma": 16,
+    "definition": 6,
+    "remark": 2,
+    "proposition": 5,
+    "corollary": 2
+  },
+  "formal_comparison": {
+    "逐字相同": 29,
+    "仅定位或排版": 3,
+    "已复读": 3,
+    "原文约定单列": 1
+  },
+  "numbered_equations": 26,
+  "equations_unchanged": 26,
+  "figures": 19,
+  "displays": 3,
+  "previews": 2,
+  "original_labels": 114,
+  "new_labels": 13,
+  "labels": 127,
+  "references": 218,
+  "bookmarks": 39,
+  "named_destinations": 211,
+  "annotations": {
+    "内部": 226,
+    "引用": 68,
+    "外链": 54
+  },
+  "external_urls": 52,
+  "bibitems": 40,
+  "citations": 68,
+  "final_warnings": [],
+  "missing_labels": [],
+  "unresolved_destinations": [],
+  "inconsistent_page_numbers": [],
+  "stable_aux_toc_out": true
+}

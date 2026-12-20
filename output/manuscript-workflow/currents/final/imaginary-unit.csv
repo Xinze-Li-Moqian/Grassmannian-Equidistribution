@@ -1,0 +1,5 @@
+﻿file,line,expression
+sections/03-conjugate-points/30-fourier.tex,102,i(k+j)
+sections/03-conjugate-points/30-fourier.tex,216,i(k\pm1)
+sections/04-rigidity/10-regularity.tex,108,"i(k\theta-\langle\xi,x_t(y,\theta)\rangle)"
+sections/04-rigidity/40-finding-orbit.tex,143,i(\beta+b|z|^2/2)

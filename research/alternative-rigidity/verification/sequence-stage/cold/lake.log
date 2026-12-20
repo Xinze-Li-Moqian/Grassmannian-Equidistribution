@@ -1,0 +1,838 @@
+✔ [10452/10630] Built Grassmannian.Geometry.Jacobi.ConjugatePoints (1.4s)
+✔ [10454/10630] Built Grassmannian.MeasureTheory.Probability.Parametric (1.3s)
+✔ [10602/10734] Built Grassmannian.Analysis.Fourier.Angles.CircleMeasure (1.4s)
+✔ [10673/10736] Built Grassmannian.Geometry.UnitTangentBundle.Basic (1.0s)
+✔ [10695/10860] Built Grassmannian.MeasureTheory.InvariantMeasures.Admissible (1.2s)
+✔ [10697/10860] Built Grassmannian.Paper.Definitions.Equidistribution (1.2s)
+✔ [10788/10860] Built Grassmannian.MeasureTheory.Probability.WeightedProbability (1.3s)
+✔ [10789/10860] Built Grassmannian.Geometry.UnitTangentBundle.Compact (1.4s)
+✔ [10798/10872] Built Grassmannian.Topology.ClosedGraph (785ms)
+✔ [10801/10872] Built Grassmannian.MeasureTheory.Probability.Mixture (1.3s)
+✔ [10802/10872] Built Grassmannian.Geometry.Liouville.Invariance (1.3s)
+✔ [10813/10872] Built Grassmannian.Geometry.Manifold.VectorField.Parameters (1.6s)
+✔ [10822/10872] Built Grassmannian.MeasureTheory.OrbitalMeasures.Orbital (1.3s)
+✔ [10826/10872] Built Grassmannian.Paper.Definitions.Cumulative (1.3s)
+✔ [10828/10872] Built Grassmannian.Geometry.UnitTangentBundle.Reversal (1.6s)
+✔ [10830/10872] Built Grassmannian.Paper.Definitions.ProjectedEquidistribution (1.3s)
+✔ [10832/10892] Built Grassmannian.Paper.Preliminaries.EquidistributionUpgrade (1.4s)
+✔ [10834/10892] Built Grassmannian.Geometry.GeodesicFlow.MetricDependence (2.6s)
+✔ [10835/10892] Built Grassmannian.Geometry.UnitTangentBundle.AngularLaw (1.0s)
+✔ [10840/10998] Built Grassmannian.Paper.Preliminaries.TangentDensity (1.4s)
+✔ [10957/11116] Built Grassmannian.Geometry.UnitTangentBundle.Lines (1.0s)
+✔ [11584/11780] Built Grassmannian.Paper.Theorem_1_3.Equidistribution (1.3s)
+✔ [12086/12140] Built Grassmannian.Geometry.UnitTangentBundle.Circle (1.7s)
+✔ [12087/12142] Built Grassmannian.Geometry.Riemannian.SmoothMetric (1.8s)
+✔ [12090/12142] Built Grassmannian.Paper.Theorem_1_3.Residual (1.4s)
+✔ [12094/12142] Built Grassmannian.MeasureTheory.Probability.Transport (1.3s)
+✔ [12095/12142] Built Grassmannian.MeasureTheory.Probability.MixtureContinuity (1.3s)
+✔ [12096/12142] Built Grassmannian.Geometry.UnitTangentBundle.Surface (1.6s)
+✔ [12098/12146] Built Grassmannian.Geometry.GeodesicFlow.Geodesic (1.7s)
+✔ [12107/12298] Built Grassmannian.Paper.Definitions.Theorem_1_2 (1.5s)
+✔ [12109/12298] Built Grassmannian.Geometry.Riemannian.Topology (1.8s)
+✔ [12588/12638] Built Grassmannian.MeasureTheory.Probability.Borel (1.7s)
+✔ [12593/12638] Built Grassmannian.Geometry.UnitTangentBundle.Radial (1.9s)
+✔ [12595/12642] Built Grassmannian.Geometry.Surface.Connection (2.2s)
+✔ [12602/12644] Built Grassmannian.Geometry.IndexForm.Dirichlet (2.2s)
+✔ [12603/12644] Built Grassmannian.Geometry.Liouville.Area (1.6s)
+✔ [12604/12654] Built Grassmannian.Geometry.Liouville.Probability (1.8s)
+✔ [12615/12654] Built Grassmannian.Geometry.Liouville.Orthogonal (1.7s)
+✔ [12616/12654] Built Grassmannian.Geometry.Surface.Direction (2.1s)
+✔ [12617/12654] Built Grassmannian.Geometry.Liouville.AngularFrame (1.9s)
+✔ [12618/12658] Built Grassmannian.Paper.Definitions.Theorem_1_4 (1.6s)
+✔ [12626/12658] Built Grassmannian.Paper.Definitions.Theorem_1_3 (1.7s)
+✔ [12628/12662] Built Grassmannian.Paper.Definitions.Theorem_1_1 (1.6s)
+✔ [12635/12666] Built Grassmannian.Geometry.Liouville.RadialFlow (4.7s)
+✔ [12643/12666] Built Grassmannian.Geometry.Surface.Intrinsic (1.9s)
+✔ [12650/12714] Built Grassmannian.Geometry.Liouville.WeakContinuity (2.0s)
+✔ [12702/12802] Built Grassmannian.Paper.Preliminaries.StatementEquivalence (1.9s)
+✔ [12989/13024] Built Grassmannian.Geometry.Jacobi.Index (1.6s)
+✔ [12991/13026] Built Grassmannian.Geometry.Jacobi.ParallelNormal (1.9s)
+✔ [12998/13026] Built Grassmannian.Geometry.GeodesicFlow.ClosedGeodesic (1.8s)
+✔ [13004/13028] Built Grassmannian.MeasureTheory.OrbitalMeasures.ReferenceOrbit (1.7s)
+✔ [13006/13030] Built Grassmannian.Geometry.Riemannian.Reference (1.5s)
+✔ [13010/13036] Built Grassmannian.Geometry.Jacobi.MorseIndexCriterion (1.0s)
+✔ [13014/13070] Built Grassmannian.Paper.Preliminaries.ClosedGeodesics (1.8s)
+✔ [13492/13570] Built Grassmannian.Geometry.Liouville.Reference (5.9s)
+✔ [13526/13570] Built Grassmannian.Geometry.Jacobi.Segment (1.7s)
+✔ [13534/13570] Built Grassmannian.MeasureTheory.InvariantMeasures.SurfaceLaws (1.6s)
+✔ [13536/13588] Built Grassmannian.Geometry.Jacobi.NormalFrame (2.2s)
+✔ [13544/13588] Built Grassmannian.Geometry.Jacobi.Invariance (1.6s)
+⚠ [13553/13592] Built Grassmannian.External.WhitneyEmbedding (1.5s)
+warning: Grassmannian/External/WhitneyEmbedding.lean:20:8: declaration uses `sorry`
+✔ [13559/13598] Built Grassmannian.Paper.Theorem_1_3.Genericity (1.9s)
+✔ [13575/13608] Built Grassmannian.Paper.Preliminaries.NormalSegment (2.1s)
+⚠ [13578/13608] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticModel (1.9s)
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/AnalyticModel.lean:26:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.analyticModel`:
+  [Fact (finrank ℝ B = 2)]
+  [CompactSpace M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (finrank ℝ B = 2)] [CompactSpace M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [13580/13632] Built Grassmannian.Geometry.OrientationCover.TwoSheeted (1.6s)
+✔ [13855/13890] Built Grassmannian.Geometry.UnitTangentBundle.LocalIsometry (2.3s)
+✔ [13856/13890] Built Grassmannian.Geometry.Jacobi.Persistence (1.9s)
+✔ [13861/13898] Built Grassmannian.Geometry.Manifold.FiniteOrder (1.6s)
+⚠ [13867/13904] Built Grassmannian.External.WhitneyApproximation (1.8s)
+warning: Grassmannian/External/WhitneyApproximation.lean:20:8: declaration uses `sorry`
+✔ [13876/13914] Built Grassmannian.Geometry.Jacobi.MorseIndex (6.0s)
+✔ [13883/13990] Built Grassmannian.Geometry.Riemannian.SymmetricGenerators (2.5s)
+✔ [13888/13990] Built Grassmannian.Geometry.Jacobi.NormalIndexPersistence (1.6s)
+✔ [13891/13990] Built Grassmannian.Geometry.Manifold.Sections.AnalyticGenerators (1.7s)
+✔ [13892/13990] Built Grassmannian.Paper.Preliminaries.NegativeIndex (1.8s)
+✔ [13893/13990] Built Grassmannian.Dynamics.Flow.Asymptotic (1.2s)
+✔ [13894/13990] Built Grassmannian.Dynamics.Flow.Saddle (1.4s)
+✔ [13895/13990] Built Grassmannian.Geometry.UnitTangentBundle.OrientationLift (1.0s)
+✔ [13896/13990] Built Grassmannian.Dynamics.Planar.Multipliers (1.6s)
+✔ [13897/13990] Built Grassmannian.Analysis.Calculus.FlatJet (1.5s)
+✔ [13898/13990] Built Grassmannian.Paper.Preliminaries.AdmissibleLimits (1.5s)
+✔ [13899/13990] Built Grassmannian.Analysis.Normed.Module.ProductCoordinates (1.3s)
+✔ [13913/13996] Built Grassmannian.Geometry.Surface.Polar (1.7s)
+✔ [13916/14016] Built Grassmannian.Geometry.Surface.Rotation (1.7s)
+✔ [13917/14016] Built Grassmannian.Geometry.Surface.Oriented (1.7s)
+✔ [13918/14016] Built Grassmannian.Analysis.Fourier.Angles.Moments (1.7s)
+✔ [13919/14016] Built Grassmannian.Paper.Preliminaries.ClosedNoConjugate (1.7s)
+✔ [13920/14016] Built Grassmannian.Dynamics.Flow.WeakTransversality (1.4s)
+✔ [13924/14018] Built Grassmannian.Dynamics.Flow.TransverseSection (1.2s)
+✔ [13933/14018] Built Grassmannian.Geometry.OrientationCover.LiftedDirections (2.1s)
+✔ [13934/14018] Built Grassmannian.Geometry.Riemannian.AnalyticMetric (2.3s)
+✔ [13936/14018] Built Grassmannian.Paper.Theorem_1_3.Corollary_3_2.UniformMass (1.6s)
+✔ [13937/14018] Built Grassmannian.Geometry.Surface.Frame (1.7s)
+✔ [13938/14018] Built Grassmannian.Paper.Preliminaries.ConjugatePoints (1.7s)
+✔ [13941/14018] Built Grassmannian.Geometry.UnitTangentBundle.AngularCoordinates (1.8s)
+✔ [13944/14018] Built Grassmannian.Dynamics.Flow.LinearChange (1.4s)
+✔ [13945/14018] Built Grassmannian.Dynamics.PoincareMap.Homoclinic (1.7s)
+✔ [13953/14020] Built Grassmannian.Dynamics.Flow.ReturnConjugacy (1.1s)
+✔ [13954/14020] Built Grassmannian.Geometry.OrientationCover.Cover (1.8s)
+✔ [13955/14020] Built Grassmannian.Geometry.Manifold.Sections.AnalyticApproximation (1.8s)
+✔ [13963/14020] Built Grassmannian.Geometry.Surface.Coordinates (1.8s)
+✔ [13965/14020] Built Grassmannian.Paper.Theorem_1_3.Corollary_3_2.OrbitalIndicator (1.7s)
+✔ [13968/14022] Built Grassmannian.Dynamics.Flow.DifferentiableSection (1.4s)
+✔ [13970/14022] Built Grassmannian.Analysis.Fourier.Angles.Herglotz (1.6s)
+✔ [13971/14032] Built Grassmannian.Dynamics.Flow.Recenter (1.4s)
+✔ [13973/14032] Built Grassmannian.Geometry.Surface.Analytic (1.9s)
+✔ [13980/14038] Built Grassmannian.Dynamics.Flow.SaddleSection (1.4s)
+✔ [13986/14102] Built Grassmannian.Analysis.Fourier.Angles.Boundary (1.6s)
+✔ [13998/14102] Built Grassmannian.Geometry.Riemannian.AnalyticDensity (4.6s)
+✔ [13999/14102] Built Grassmannian.Geometry.Surface.AngularFrame (1.9s)
+✔ [14001/14112] Built Grassmannian.Dynamics.PoincareMap.Saddle (1.7s)
+✔ [14011/14112] Built Grassmannian.Dynamics.Flow.Generator (1.5s)
+✔ [14012/14112] Built Grassmannian.Geometry.Jacobi.FirstIntegral (1.4s)
+✔ [14014/14112] Built Grassmannian.Geometry.Surface.Horizontal (2.2s)
+⚠ [14016/14112] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.AnalyticApproximation (2.7s)
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/AnalyticApproximation.lean:271:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.analyticApproximation`:
+  [Fact (finrank ℝ B = 2)]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (finrank ℝ B = 2)] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [14021/14114] Built Grassmannian.Geometry.Surface.Ambient (1.8s)
+✔ [14027/14114] Built Grassmannian.Dynamics.PoincareMap.Multipliers (1.7s)
+✔ [14034/14114] Built Grassmannian.Geometry.Liouville.LiouvilleCriterion (1.7s)
+✔ [14043/14124] Built Grassmannian.Analysis.Calculus.VectorField (1.3s)
+✔ [14046/14242] Built Grassmannian.Dynamics.Hyperbolicity.HasMultiplier (1.5s)
+✔ [14592/14722] Built Grassmannian.Geometry.Surface.AngularChart (2.0s)
+✔ [14600/14724] Built Grassmannian.MeasureTheory.Disintegration.FiberKernel (1.4s)
+✔ [14605/14724] Built Grassmannian.Dynamics.PoincareMap.KupkaSmale (1.7s)
+✔ [14608/14724] Built Grassmannian.MeasureTheory.Disintegration.FamilyKernel (1.4s)
+✔ [14612/14724] Built Grassmannian.Analysis.Fourier.HerglotzGap (1.5s)
+✔ [14615/14724] Built Grassmannian.Geometry.Surface.ChartFields (2.0s)
+✔ [14616/14732] Built Grassmannian.Geometry.Surface.Vertical (2.1s)
+✔ [14621/14734] Built Grassmannian.Dynamics.PoincareMap.Twist (1.9s)
+✔ [14623/14734] Built Grassmannian.MeasureTheory.Disintegration.SurfaceDisintegration (1.9s)
+✔ [14629/14734] Built Grassmannian.Dynamics.Hyperbolicity.KupkaSmale (1.6s)
+✔ [14631/14872] Built Grassmannian.Geometry.Surface.FlowEquation (2.1s)
+✔ [14638/14872] Built Grassmannian.Paper.Preliminaries.AngularDisintegration (1.6s)
+✔ [14639/14872] Built Grassmannian.Geometry.Surface.CircleAction (2.1s)
+✔ [14640/14872] Built Grassmannian.Dynamics.Hyperbolicity.GenericJets (1.7s)
+✔ [14641/14872] Built Grassmannian.Geometry.Manifold.TangentLocalInverse (1.5s)
+✔ [14642/14872] Built Grassmannian.Topology.TwoSheeted (1.4s)
+✔ [14643/14872] Built Grassmannian.Geometry.UnitTangentBundle.AngularIsometry (1.9s)
+✔ [14644/14872] Built Grassmannian.Geometry.IndexForm.Scalar (1.5s)
+⚠ [14645/14872] Built Grassmannian.External.LiStaffa (1.6s)
+warning: Grassmannian/External/LiStaffa.lean:22:8: declaration uses `sorry`
+✔ [14646/14872] Built Grassmannian.Paper.Preliminaries.ExtendTests (1.8s)
+✔ [14647/14872] Built Grassmannian.Dynamics.Flow.FlowBoxDerivative (1.5s)
+✔ [14648/14872] Built Grassmannian.Dynamics.Flow.TransverseFrame (1.4s)
+✔ [14649/14872] Built Grassmannian.Dynamics.Flow.ReturnGerm (1.1s)
+✔ [14650/14872] Built Grassmannian.Dynamics.Planar.Area (1.3s)
+✔ [14651/14872] Built Grassmannian.Dynamics.StableManifold.LocalInverse (874ms)
+✔ [14668/14872] Built Grassmannian.Dynamics.StableManifold.EmbeddedFlow (1.4s)
+✔ [14670/14872] Built Grassmannian.Geometry.Jacobi.InvariantFunctions (1.9s)
+✔ [14671/14872] Built Grassmannian.Geometry.Surface.JointAction (1.8s)
+✔ [14672/14872] Built Grassmannian.Analysis.Fourier.OrientedFrameBrackets (2.2s)
+✔ [14673/14872] Built Grassmannian.Dynamics.StableManifold.Sequence (1.7s)
+✔ [14674/14872] Built Grassmannian.Dynamics.Flow.PeriodicSection (1.1s)
+✔ [14685/14956] Built Grassmannian.Dynamics.StableManifold.Shift (1.1s)
+✔ [14687/14956] Built Grassmannian.Dynamics.Flow.AsymptoticPhase (1.1s)
+✔ [14688/14956] Built Grassmannian.Dynamics.Planar.Diagonalization (1.4s)
+⚠ [14689/14956] Built Grassmannian.Geometry.Riemannian.SmoothBaire (1.8s)
+warning: Grassmannian/Geometry/Riemannian/SmoothBaire.lean:31:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.smoothBaire`:
+  [Fact (finrank ℝ B = 2)]
+  [T2Space M]
+  [SecondCountableTopology M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact
+  (finrank ℝ B =
+    2)] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [14690/14956] Built Grassmannian.Geometry.Surface.RelativeAngle (1.8s)
+✔ [14691/14956] Built Grassmannian.Analysis.Fourier.Tests.Smooth (2.1s)
+✔ [14692/14956] Built Grassmannian.Geometry.Jacobi.PositiveJacobiIndex (1.5s)
+✔ [14693/14956] Built Grassmannian.Geometry.OrientationCover.Equivariance (1.8s)
+⚠ [14694/14956] Built Grassmannian.External.GenericJets (2.8s)
+warning: Grassmannian/External/GenericJets.lean:30:8: declaration uses `sorry`
+✔ [14696/14956] Built Grassmannian.Paper.Preliminaries.GenericBase (1.5s)
+✔ [14697/14956] Built Grassmannian.Dynamics.Flow.HittingCycle (1.4s)
+✔ [14698/14956] Built Grassmannian.Dynamics.Contact.SymplecticReturnCriterion (1.8s)
+✔ [14699/14956] Built Grassmannian.Analysis.Calculus.PeriodicMinimum (1.3s)
+✔ [14700/14956] Built Grassmannian.Dynamics.Planar.Crossing (1.5s)
+✔ [14701/14956] Built Grassmannian.Dynamics.Flow.IteratedReturn (1.6s)
+✔ [14702/14956] Built Grassmannian.Dynamics.Flow.CoveringTube (1.3s)
+✔ [14703/14956] Built Grassmannian.Paper.Theorem_1_3.Lemma_4_3.AnnularScaling (3.6s)
+✔ [14704/14956] Built Grassmannian.Dynamics.Flow.LiftSection (1.5s)
+✔ [14705/14956] Built Grassmannian.Analysis.Calculus.PeriodicImplicit (1.3s)
+⚠ [14706/14956] Built Grassmannian.External.Homoclinics (1.7s)
+warning: Grassmannian/External/Homoclinics.lean:27:8: declaration uses `sorry`
+✔ [14717/14956] Built Grassmannian.Topology.Diagonal (1.1s)
+✔ [14718/14956] Built Grassmannian.Analysis.Calculus.SeparatedBumps (1.4s)
+✔ [14719/14956] Built Grassmannian.Dynamics.StableManifold.BranchCoordinates (1.5s)
+✔ [14720/14956] Built Grassmannian.Dynamics.StableManifold.SectionFamily (1.5s)
+✔ [14721/14956] Built Grassmannian.Dynamics.StableManifold.Continuation (1.5s)
+✔ [14728/14960] Built Grassmannian.Dynamics.Flow.StableReturns (1.6s)
+✔ [14745/14964] Built Grassmannian.Dynamics.StableManifold.OrbitEquation (1.7s)
+✔ [14746/14964] Built Grassmannian.Dynamics.PoincareMap.SurfaceFlowBox (2.5s)
+✔ [14747/14964] Built Grassmannian.Analysis.Microlocal.CovectorTransport (2.0s)
+✔ [14748/14964] Built Grassmannian.Analysis.Fourier.Tests.ModeDensity (1.8s)
+✔ [14749/14964] Built Grassmannian.Analysis.Fourier.Tests.Bump (2.0s)
+✔ [14751/14964] Built Grassmannian.Analysis.Fourier.Tests.Functional (2.3s)
+✔ [14752/14964] Built Grassmannian.Paper.Theorem_1_3.Lemma_3_1.PositiveSolutions (1.6s)
+✔ [14753/14964] Built Grassmannian.Dynamics.Flow.LiftBranch (1.3s)
+✔ [14761/14964] Built Grassmannian.Dynamics.Flow.LiftRegular (1.5s)
+✔ [14764/14964] Built Grassmannian.Analysis.Calculus.RegularCrossing (1.5s)
+✔ [14765/14964] Built Grassmannian.Paper.Theorem_1_3.Lemma_4_3.AnnularIteration (2.6s)
+✔ [14766/14964] Built Grassmannian.Dynamics.StableManifold.Arc (1.6s)
+✔ [14767/14964] Built Grassmannian.Dynamics.StableManifold.Transport (1.6s)
+✔ [14768/14964] Built Grassmannian.Dynamics.StableManifold.Flatten (1.6s)
+⚠ [14769/14964] Built Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox (5.4s)
+warning: Grassmannian/Dynamics/PoincareMap/SelectJetsFlowBox.lean:75:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.Dynamics.christoffelSecondKind_isChristoffel`:
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/PoincareMap/SelectJetsFlowBox.lean:515:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Dynamics.PoincareMap.SelectJetsFlowBox.0.Grassmannian.Surfaces.Dynamics.smooth_ambient_inverse`:
+  [Fact (finrank ℝ B = 2)]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (finrank ℝ B = 2)] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [14776/14964] Built Grassmannian.Dynamics.StableManifold.Change (1.7s)
+✔ [14789/14964] Built Grassmannian.Dynamics.StableManifold.RegularSection (1.6s)
+✔ [14790/14964] Built Grassmannian.Dynamics.Flow.StableTube (1.5s)
+✔ [14791/14964] Built Grassmannian.Dynamics.StableManifold.FinitePassage (1.5s)
+✔ [14792/14964] Built Grassmannian.Dynamics.StableManifold.Linearization (1.8s)
+✔ [14793/14964] Built Grassmannian.Analysis.Calculus.AreaPrimitive (1.8s)
+✔ [14795/14964] Built Grassmannian.Geometry.Jacobi.CotangentTransport (2.3s)
+✔ [14800/14964] Built Grassmannian.Analysis.Fourier.Tests.Projection (2.0s)
+✔ [14801/14964] Built Grassmannian.Dynamics.Flow.LiftTransversality (1.5s)
+✔ [14802/14964] Built Grassmannian.Dynamics.Flow.LiftReturn (1.4s)
+✔ [14803/14964] Built Grassmannian.Dynamics.StableManifold.Tangent (1.6s)
+✔ [14811/14968] Built Grassmannian.Paper.Theorem_1_3.Lemma_4_3.ZeroMeanDisplacement (2.1s)
+✔ [14817/14968] Built Grassmannian.Dynamics.StableManifold.LocalBranch (1.7s)
+✔ [14818/14970] Built Grassmannian.Paper.Theorem_1_3.Lemma_4_3.ResonanceGraph (2.4s)
+✔ [14819/14970] Built Grassmannian.Dynamics.StableManifold.Diagonalize (1.6s)
+✔ [14820/14970] Built Grassmannian.Dynamics.Flow.HomoclinicReturns (1.5s)
+✔ [14822/14970] Built Grassmannian.Dynamics.StableManifold.BranchTails (1.4s)
+✔ [14824/14970] Built Grassmannian.Dynamics.StableManifold.StableSequences (1.8s)
+✔ [14827/14970] Built Grassmannian.Dynamics.Iteration.AreaDerivative (1.5s)
+✔ [14828/14970] Built Grassmannian.Geometry.GeodesicFlow.FamilySpray (2.9s)
+✔ [14830/14974] Built Grassmannian.Analysis.Fourier.Tests.Transport (2.4s)
+✔ [14832/14974] Built Grassmannian.Analysis.Fourier.Projection (2.5s)
+✔ [14844/14974] Built Grassmannian.Dynamics.StableManifold.Crossing (1.8s)
+✔ [14847/14978] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.PrimePeriodsUpstairs (2.8s)
+✔ [14850/14978] Built Grassmannian.Paper.Theorem_1_3.Lemma_4_3.PositiveTrace (2.9s)
+✔ [14852/14978] Built Grassmannian.Dynamics.StableManifold.Periodic (1.6s)
+✔ [14854/14978] Built Grassmannian.Dynamics.StableManifold.Graph (1.6s)
+⚠ [14855/14978] Built Grassmannian.Dynamics.Contact.Pullback (9.7s)
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:501:15: This simp argument is unused:
+  liftedCurve
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tangentSpaceCast_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:509:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.Dynamics.contDiffAt_contactOneForm`:
+  [FiniteDimensional ℝ B]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:545:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.Dynamics.contDiffAt_contactArea`:
+  [FiniteDimensional ℝ B]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/Contact/Pullback.lean:601:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Dynamics.Contact.Pullback.0.Grassmannian.Surfaces.Dynamics.contactOneForm_pullback_mfderiv_split`:
+  [FiniteDimensional ℝ B]
+  [CompactSpace M]
+  [T2Space M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [14856/14978] Built Grassmannian.Dynamics.PoincareMap.DiskCycle (2.4s)
+warning: Grassmannian/Dynamics/PoincareMap/DiskCycle.lean:98:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.diskCycle`:
+  [Fact (finrank ℝ B = 2)]
+  [SecondCountableTopology M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact
+  (finrank ℝ B = 2)] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [14857/14980] Built Grassmannian.Analysis.Fourier.VerticalModes (1.8s)
+✔ [14872/14980] Built Grassmannian.Analysis.Distribution.Separation (2.3s)
+✔ [14874/14980] Built Grassmannian.Analysis.Fourier.Generator (2.2s)
+✔ [14875/14980] Built Grassmannian.Paper.Theorem_1_3.Lemma_4_3.Proof (1.6s)
+✔ [14876/14980] Built Grassmannian.Dynamics.StableManifold.Reverse (1.5s)
+✔ [14878/14980] Built Grassmannian.Geometry.OrientationCover.CoverArea (2.1s)
+✔ [14879/14980] Built Grassmannian.Analysis.Fourier.TestConvergence (2.7s)
+✔ [14880/14980] Built Grassmannian.Dynamics.StableManifold.Bounds (1.6s)
+✔ [14881/14980] Built Grassmannian.Dynamics.Hyperbolicity.HyperbolicBranch (2.6s)
+✔ [14882/14980] Built Grassmannian.Dynamics.Contact.ContactReturn (2.9s)
+✔ [14887/14980] Built Grassmannian.Dynamics.PoincareMap.SelectJetsRealization (3.4s)
+✔ [14896/14986] Built Grassmannian.Paper.Theorem_1_3.Lemma_3_1.SurfaceAbel (2.9s)
+⚠ [14900/14986] Built Grassmannian.External.SingularSupport (2.2s)
+warning: Grassmannian/External/SingularSupport.lean:34:8: declaration uses `sorry`
+✔ [14901/14986] Built Grassmannian.Analysis.Fourier.LowModes (3.4s)
+✔ [14902/14988] Built Grassmannian.Analysis.Distribution.Representative (2.5s)
+✔ [14903/14988] Built Grassmannian.Analysis.Fourier.Differentiation (2.4s)
+✔ [14904/14988] Built Grassmannian.Dynamics.StableManifold.BranchGraph (1.8s)
+✔ [14905/14988] Built Grassmannian.Geometry.Liouville.CartanLiouvilleMeasure (5.2s)
+✔ [14911/14988] Built Grassmannian.Geometry.OrientationCover.CoverTransport (2.6s)
+✔ [14914/14988] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Homoclinics.Point (2.2s)
+✔ [14920/14988] Built Grassmannian.Dynamics.Hyperbolicity.SimpleSpectrum (1.8s)
+✔ [14921/14988] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.LiftedSpectraTransversality (2.4s)
+✔ [14922/14988] Built Grassmannian.Paper.Theorem_1_3.Lemma_3_1.AbelMeans (2.0s)
+✔ [14923/14992] Built Grassmannian.Analysis.Fourier.StrongTransport (2.2s)
+✔ [14929/14994] Built Grassmannian.Dynamics.StableManifold.BranchExistence (1.5s)
+✔ [14932/14994] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Homoclinics.Transversality (1.7s)
+✔ [14933/14994] Built Grassmannian.Geometry.OrientationCover.SheetLift (2.3s)
+✔ [14934/14994] Built Grassmannian.Geometry.Liouville.GeodesicLiouville (2.6s)
+✔ [14935/14994] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.GenericKupkaSmale (1.7s)
+✔ [14940/14994] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.LiftingPeriodicOrbits (2.4s)
+✔ [14946/14994] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.NearbyHyperbolic (4.2s)
+✔ [14947/14998] Built Grassmannian.Analysis.Fourier.AngularTests (2.5s)
+⚠ [14952/14998] Built Grassmannian.Paper.Theorem_1_3.Lemma_3_1.GapIdentity (3.0s)
+warning: Grassmannian/Paper/Theorem_1_3/Lemma_3_1/GapIdentity.lean:628:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Lemma_3_1.GapIdentity.0.Grassmannian.Surfaces.gap_fiber_formulas`:
+  [CompactSpace M]
+  [T2Space M]
+  [SecondCountableTopology M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace
+  M] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [14953/14998] Built Grassmannian.Dynamics.StableManifold.Homoclinic (1.8s)
+✔ [14955/14998] Built Grassmannian.Geometry.Liouville.FlowInvariance (1.8s)
+✔ [14960/15012] Built Grassmannian.Geometry.OrientationCover.DoubleCover (2.3s)
+⚠ [14964/15012] Built Grassmannian.Dynamics.PoincareMap.SelectJetsTransverse (4.2s)
+warning: Grassmannian/Dynamics/PoincareMap/SelectJetsTransverse.lean:140:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Dynamics.PoincareMap.SelectJetsTransverse.0.Grassmannian.Surfaces.Dynamics.exists_branchCoordinates_of_hyperbolic`:
+  [SecondCountableTopology M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SecondCountableTopology M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/PoincareMap/SelectJetsTransverse.lean:229:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Dynamics.PoincareMap.SelectJetsTransverse.0.Grassmannian.Surfaces.Dynamics.stableGerm_of_diag_nhds`:
+  [SecondCountableTopology M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SecondCountableTopology M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Dynamics/PoincareMap/SelectJetsTransverse.lean:523:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Dynamics.PoincareMap.SelectJetsTransverse.0.Grassmannian.Surfaces.Dynamics.hyperbolic_external_data`:
+  [SecondCountableTopology M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SecondCountableTopology M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [14966/15018] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.PersistentCrossing (1.8s)
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Persistence/PersistentCrossing.lean:32:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.PersistentCrossing.0.Grassmannian.Surfaces.chooseCrossingDirection`:
+  [T2Space N]
+  [RegularSpace N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space N] [RegularSpace N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Persistence/PersistentCrossing.lean:80:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.PersistentCrossing.0.Grassmannian.Surfaces.excludesMovingOrbit`:
+  [IsManifold I 1 Z]
+  [RegularSpace N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold I 1 Z] [RegularSpace N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [14969/15044] Built Grassmannian.Paper.Theorem_1_3.Lemma_3_1.DerivativeSign (2.8s)
+✔ [14975/15044] Built Grassmannian.Analysis.Fourier.Expansion (4.4s)
+✔ [14978/15044] Built Grassmannian.Paper.Theorem_1_3.Lemma_3_1.LiftSupport (2.2s)
+⚠ [14979/15044] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.OrientedMark (6.7s)
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/OrientationCover/OrientedMark.lean:34:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.orientedMark`:
+  [MeasurableSpace M]
+  [BorelSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace M] [BorelSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [14985/15044] Built Grassmannian.Dynamics.StableManifold.ParameterInverse (1.6s)
+✔ [14989/15044] Built Grassmannian.Analysis.Fourier.Multipliers (1.8s)
+✔ [14992/15044] Built Grassmannian.Dynamics.Planar.Hyperbolicity (1.6s)
+✔ [14996/15046] Built Grassmannian.Analysis.Microlocal.TestFunction.CutoffSequence (1.6s)
+✔ [15008/15056] Built Grassmannian.Dynamics.StableManifold.Existence (1.8s)
+✔ [15014/15136] Built Grassmannian.Dynamics.StableManifold.Variation (1.6s)
+✔ [15872/15946] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SelectGenericJets (7.3s)
+✔ [15879/15946] Built Grassmannian.Geometry.GeodesicFlow.FamilyFlow (2.2s)
+✔ [15880/15946] Built Grassmannian.Analysis.Microlocal.WaveFrontSet.FourierConvention (1.9s)
+⚠ [15881/15946] Built Grassmannian.Analysis.Fourier.TransportModes (5.5s)
+warning: Grassmannian/Analysis/Fourier/TransportModes.lean:355:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Analysis.Fourier.TransportModes.0.Grassmannian.Surfaces.fderiv_dualMode_in_chart`:
+  [Fact (finrank ℝ B = 2)]
+  [CompactSpace M]
+  [T2Space M]
+  [SecondCountableTopology M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact
+  (finrank ℝ B =
+    2)] [CompactSpace
+  M] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [15889/15946] Built Grassmannian.Geometry.Surface.Change (2.3s)
+✔ [15891/15952] Built Grassmannian.Analysis.Normed.Module.ProductDeterminant (1.5s)
+✔ [15892/15952] Built Grassmannian.Analysis.Fourier.Angles.Transform (1.4s)
+✔ [15896/15952] Built Grassmannian.Analysis.Fourier.Angles.Expansion (1.5s)
+✔ [15900/15952] Built Grassmannian.Analysis.Microlocal.WaveFrontSet.CutoffTest (1.6s)
+✔ [15902/15952] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialFamily (2.1s)
+✔ [15910/15952] Built Grassmannian.Geometry.Surface.Jacobian (2.2s)
+✔ [15913/15996] Built Grassmannian.Analysis.Fourier.Angles.ModeCalculus (1.7s)
+✔ [15917/15996] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.TransverseDisk (1.9s)
+✔ [15919/16000] Built Grassmannian.Analysis.Microlocal.Analytic.CutoffDistribution (1.9s)
+✔ [15923/16000] Built Grassmannian.Analysis.Fourier.FiberAverage (1.0s)
+✔ [15924/16000] Built Grassmannian.Analysis.Fourier.Angles.SeriesPrimitive (1.6s)
+✔ [15929/16000] Built Grassmannian.Analysis.Fourier.Angles.PositiveModes (1.5s)
+✔ [15932/16002] Built Grassmannian.Analysis.Analytic.DerivativeBounds (1.6s)
+✔ [15935/16004] Built Grassmannian.Analysis.Microlocal.Analytic.WeightedLeibniz (1.9s)
+✔ [15938/16004] Built Grassmannian.Analysis.Fourier.Szego (6.0s)
+✔ [15940/16034] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.RadialTransfer (2.1s)
+✔ [15943/16034] Built Grassmannian.Analysis.Microlocal.Analytic.Basic (2.1s)
+✔ [15948/16034] Built Grassmannian.Analysis.Microlocal.TestFunction.Mollification (1.7s)
+✔ [15950/16034] Built Grassmannian.Analysis.Fourier.Angles.Series (1.7s)
+✔ [15951/16034] Built Grassmannian.Analysis.Microlocal.Analytic.Symbol (1.7s)
+✔ [15952/16034] Built Grassmannian.Analysis.Analytic.Growth (1.1s)
+✔ [15953/16034] Built Grassmannian.Analysis.Microlocal.TestFunction.WeightedCutoff (1.5s)
+✔ [15954/16034] Built Grassmannian.Paper.Preliminaries.PositiveModes (1.9s)
+✔ [15963/16034] Built Grassmannian.Analysis.Fourier.ConicSummation (1.6s)
+✔ [15964/16034] Built Grassmannian.Analysis.Analytic.TaylorCriterion (1.7s)
+✔ [15967/16038] Built Grassmannian.Analysis.Microlocal.Analytic.SmoothInclusion (1.8s)
+✔ [15970/16038] Built Grassmannian.Analysis.Microlocal.Analytic.BoundedFamily (1.8s)
+✔ [15971/16038] Built Grassmannian.Analysis.Microlocal.AnalyticWaveFront (1.6s)
+✔ [15973/16048] Built Grassmannian.Analysis.Fourier.Angles.LocalExpansion (1.7s)
+✔ [15977/16048] Built Grassmannian.Analysis.Microlocal.Analytic.PhaseDirection (1.7s)
+✔ [15979/16048] Built Grassmannian.Analysis.Microlocal.TestFunction.DerivativeCutoff (2.6s)
+✔ [15985/16048] Built Grassmannian.Analysis.Fourier.DerivativeBounds (1.9s)
+✔ [15986/16048] Built Grassmannian.Analysis.Microlocal.Analytic.Witness (2.0s)
+✔ [15987/16050] Built Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Regularity (2.8s)
+✔ [15999/16076] Built Grassmannian.Analysis.Fourier.Abel (1.7s)
+✔ [16001/16076] Built Grassmannian.Paper.Theorem_1_3.Lemma_4_1.AngularCutoffs (1.0s)
+✔ [16018/16084] Built Grassmannian.Analysis.Microlocal.Analytic.PhaseIntegral (1.8s)
+⚠ [16025/16084] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits (9.3s)
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Persistence/MarkedOrbits.lean:222:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.MarkedOrbits.0.Grassmannian.Surfaces.chartC2FirstCountable`:
+  [SecondCountableTopology M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SecondCountableTopology M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Persistence/MarkedOrbits.lean:552:0: automatically included section variable(s) unused in theorem `Grassmannian.Surfaces.persistence`:
+  [MeasurableSpace M]
+  [BorelSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace M] [BorelSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [16028/16086] Built Grassmannian.Geometry.Surface.FourierPhase (2.3s)
+✔ [16033/16086] Built Grassmannian.Analysis.Microlocal.Transport (1.7s)
+✔ [16037/16086] Built Grassmannian.Paper.Theorem_1_3.Lemma_3_1.JacobiObstruction (2.6s)
+✔ [16041/16086] Built Grassmannian.Analysis.Microlocal.Analytic.NonstationaryPhase (1.7s)
+✔ [16042/16086] Built Grassmannian.Analysis.Fourier.LocalModes (2.1s)
+✔ [16043/16086] Built Grassmannian.Analysis.Microlocal.Analytic.TransportIdentity (1.0s)
+✔ [16048/16088] Built Grassmannian.Geometry.Surface.TimeMap (2.6s)
+✔ [16052/16108] Built Grassmannian.Analysis.Microlocal.AnalyticTransport (1.4s)
+✔ [16055/16108] Built Grassmannian.Analysis.Microlocal.Analytic.LatticeExpansion (1.6s)
+✔ [16060/16108] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Persistence.OpenMarked (3.0s)
+✔ [16064/16108] Built Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Proof (2.0s)
+✔ [16066/16120] Built Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Characteristic (2.1s)
+✔ [16070/16132] Built Grassmannian.Analysis.Fourier.AngularIntegral (2.4s)
+✔ [16078/16166] Built Grassmannian.Analysis.Microlocal.AnalyticMap (2.4s)
+✔ [16087/16166] Built Grassmannian.Analysis.Microlocal.Analytic.Pullback (2.4s)
+✔ [16088/16166] Built Grassmannian.Paper.Theorem_1_3.Corollary_3_2.LengthFraction (1.0s)
+✔ [16089/16166] Built Grassmannian.Analysis.Fourier.BranchDensity (2.1s)
+✔ [16096/16168] Built Grassmannian.Paper.Preliminaries.LiouvilleAdmissible (1.8s)
+⚠ [16098/16168] Built Grassmannian.External.StableGraph (1.3s)
+warning: Grassmannian/External/StableGraph.lean:12:8: declaration uses `sorry`
+✔ [16101/16168] Built Grassmannian.Geometry.Manifold.AnalyticFlow (1.4s)
+✔ [16104/16168] Built Grassmannian.Dynamics.Flow.AnalyticBox (1.4s)
+✔ [16105/16168] Built Grassmannian.Analysis.Microlocal.TestFunction.TimeSlice (1.5s)
+✔ [16111/16172] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Trapping (1.6s)
+✔ [16114/16172] Built Grassmannian.Analysis.Microlocal.Analytic.CommonCutoffs (1.7s)
+✔ [16115/16178] Built Grassmannian.Paper.Theorem_1_3.Corollary_3_2.Proof (1.7s)
+✔ [16120/16178] Built Grassmannian.Dynamics.Flow.SmoothMotion (1.7s)
+✔ [16122/16182] Built Grassmannian.Analysis.ODE.PathSeries (1.7s)
+✔ [16130/16182] Built Grassmannian.Analysis.Microlocal.Analytic.SingularSupport (1.9s)
+✔ [16131/16214] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.GenericMetrics.SelectPrimeMark (1.8s)
+✔ [16135/16218] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.SmoothBox (3.7s)
+✔ [16142/16218] Built Grassmannian.Dynamics.Flow.Overlap (1.5s)
+✔ [16143/16218] Built Grassmannian.Dynamics.Flow.LocalFamily (1.6s)
+✔ [16144/16218] Built Grassmannian.Analysis.ODE.PicardInverse (1.8s)
+⚠ [16145/16218] Built Grassmannian.External.UniqueContinuation (1.8s)
+warning: Grassmannian/External/UniqueContinuation.lean:19:8: declaration uses `sorry`
+✔ [16147/16218] Built Grassmannian.Analysis.Microlocal.Analytic.Subtraction (1.8s)
+✔ [16154/16218] Built Grassmannian.Geometry.UnitTangentBundle.Connected (1.6s)
+✔ [16157/16222] Built Grassmannian.Topology.Covering.Loop (1.2s)
+✔ [16161/16222] Built Grassmannian.Geometry.Riemannian.ChangeAtlas (1.9s)
+✔ [16162/16224] Built Grassmannian.Analysis.Microlocal.AnalyticLocal (1.8s)
+✔ [16166/16224] Built Grassmannian.Geometry.Surface.Motion (2.5s)
+✔ [16172/16224] Built Grassmannian.Analysis.ODE.PicardPath (2.3s)
+✔ [16173/16224] Built Grassmannian.Geometry.GeodesicFlow.FreeClass (2.6s)
+✔ [16175/16224] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Crossings (4.5s)
+✔ [16180/16224] Built Grassmannian.MeasureTheory.Probability.ChangeAtlas (2.4s)
+✔ [16181/16228] Built Grassmannian.Geometry.Surface.Overlap (2.1s)
+✔ [16187/16234] Built Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Multiplier (2.9s)
+✔ [16188/16234] Built Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Cone (5.0s)
+✔ [16195/16258] Built Grassmannian.Dynamics.Flow.AnalyticMotion (1.8s)
+✔ [16222/16266] Built Grassmannian.Geometry.Surface.AnalyticAction (2.3s)
+✔ [16226/16282] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.ZeroGerm (2.0s)
+✔ [16241/16282] Built Grassmannian.Geometry.GeodesicFlow.MinimizeLift (1.9s)
+✔ [16247/16288] Built Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Density (6.5s)
+✔ [16250/16288] Built Grassmannian.Geometry.GeodesicFlow.LengthLift (1.8s)
+✔ [16252/16346] Built Grassmannian.Geometry.Axes.Axis (2.3s)
+✔ [16281/16346] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.StableChart (4.6s)
+✔ [16282/16346] Built Grassmannian.Geometry.GeodesicFlow.ExponentialCover (1.9s)
+✔ [16283/16346] Built Grassmannian.Geometry.Pullback.Parameter (2.4s)
+✔ [16289/16350] Built Grassmannian.Geometry.Minimizers.Segment (2.0s)
+✔ [16291/16350] Built Grassmannian.Geometry.GeodesicFlow.Conformal (2.3s)
+✔ [16292/16350] Built Grassmannian.Paper.Theorem_1_4.Residual (1.2s)
+✔ [16293/16350] Built Grassmannian.Geometry.GeodesicFlow.Nonconjugate (1.8s)
+✔ [16302/16366] Built Grassmannian.Geometry.Riemannian.Conformal (3.1s)
+✔ [16316/16390] Built Grassmannian.Geometry.Minimizers.Corner (2.5s)
+✔ [16342/16394] Built Grassmannian.Geometry.Minimizers.Minimum (2.0s)
+✔ [16346/16394] Built Grassmannian.Geometry.Axes.Existence (2.1s)
+✔ [16352/16394] Built Grassmannian.Paper.Theorem_1_4.Distinct (2.1s)
+✔ [16358/16434] Built Grassmannian.Geometry.Minimizers.Existence (2.1s)
+✔ [16854/16900] Built Grassmannian.Paper.Theorem_1_3.Lemma_4_1.FlowInvariance (10s)
+✔ [16860/16900] Built Grassmannian.Geometry.Minimizers.Length (2.0s)
+✔ [16861/16900] Built Grassmannian.Paper.Theorem_1_4.Genericity (2.1s)
+✔ [16864/16902] Built Grassmannian.Geometry.GaussBonnet.Euler (2.1s)
+✔ [16868/16904] Built Grassmannian.Paper.Theorem_1_4.Lemma_6_1.Preserve (2.1s)
+✔ [16874/16908] Built Grassmannian.Paper.Theorem_1_3.Lemma_4_1.StrictPositive (4.3s)
+✔ [16880/16978] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Saturation (3.8s)
+✔ [17606/17638] Built Grassmannian.Paper.Theorem_1_4.Lemma_6_1.Trace (2.2s)
+✔ [17613/17668] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Continuation (5.6s)
+✔ [17644/17668] Built Grassmannian.Geometry.GaussBonnet.OrientationCover (2.5s)
+✔ [17857/17980] Built Grassmannian.Paper.Theorem_1_4.Lemma_6_1.Orbit (2.4s)
+✔ [18176/18322] Built Grassmannian.Paper.Theorem_1_3.Lemma_4_1.AnalyticRepresentative (4.0s)
+✔ [18299/18488] Built Grassmannian.Geometry.GaussBonnet.OrientedSurfaceCurvature (2.3s)
+✔ [18454/18504] Built Grassmannian.Geometry.GeodesicCurrents.HyperbolicDiskMobius (1.6s)
+✔ [18474/18510] Built Grassmannian.Paper.Theorem_1_4.Lemma_6_1.Proof (2.4s)
+✔ [18488/18510] Built Grassmannian.Paper.Theorem_1_3.Lemma_4_1.Proof (2.7s)
+✔ [18492/18510] Built Grassmannian.Geometry.GaussBonnet.OrientedIntegral (2.6s)
+✔ [18494/18554] Built Grassmannian.Geometry.GeodesicCurrents.PoincareDiskBoundary (1.9s)
+✔ [19521/19578] Built Grassmannian.Geometry.GaussBonnet.TotalCurvature (2.3s)
+✔ [19828/20014] Built Grassmannian.Geometry.GeodesicCurrents.HyperbolicDiskModel (3.4s)
+✔ [19829/20014] Built Grassmannian.Geometry.GeodesicCurrents.GeodesicCurrent (1.5s)
+✔ [19830/20014] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.PositivePart (3.5s)
+✔ [19831/20014] Built Grassmannian.Geometry.Hyperbolic.SegmentMap (1.0s)
+✔ [19838/20016] Built Grassmannian.Geometry.Hyperbolic.Quasi (1.1s)
+✔ [19841/20016] Built Grassmannian.Geometry.GeodesicCurrents.CoverComparison (2.1s)
+✔ [19842/20016] Built Grassmannian.Geometry.Hyperbolic.ReplacementMesh (1.1s)
+✔ [19843/20016] Built Grassmannian.Geometry.Hyperbolic.Projection (1.1s)
+✔ [19844/20016] Built Grassmannian.Geometry.Hyperbolic.Potential (1.2s)
+✔ [19845/20016] Built Grassmannian.Geometry.Hyperbolic.TightFunction (996ms)
+✔ [19846/20016] Built Grassmannian.Paper.Theorem_1_4.Lemma_5_1.UniversalCoverMinimization (1.9s)
+✔ [19847/20016] Built Grassmannian.MeasureTheory.Disintegration.CoveringFlowDisintegration (1.8s)
+✔ [19848/20016] Built Grassmannian.Geometry.GeodesicCurrents.DiskGeometry (5.3s)
+✔ [19849/20016] Built Grassmannian.Geometry.GeodesicCurrents.Represents (1.6s)
+✔ [19861/20022] Built Grassmannian.Geometry.Liouville.UnnormalizedLiouville (1.6s)
+✔ [19864/20022] Built Grassmannian.Geometry.Riemannian.ConformalFamily (1.6s)
+✔ [19865/20022] Built Grassmannian.Geometry.GeodesicCurrents.KleinDisk (2.0s)
+✔ [19866/20022] Built Grassmannian.Geometry.GeodesicCurrents.IntersectingLinesDisjointEndpoints.Analysis (2.3s)
+✔ [19867/20022] Built Grassmannian.Geometry.GeodesicCurrents.CurrentIntersection (1.5s)
+✔ [19868/20022] Built Grassmannian.Geometry.GeodesicCurrents.EndpointCurrent (1.8s)
+✔ [19869/20022] Built Grassmannian.Geometry.Hyperbolic.Geodesic (961ms)
+✔ [19870/20022] Built Grassmannian.Geometry.Hyperbolic.SegmentBetween (1.0s)
+✔ [19871/20022] Built Grassmannian.Geometry.GeodesicCurrents.AuxiliaryHyperbolicModel (3.6s)
+✔ [19882/20022] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_2.Proof (2.7s)
+✔ [19883/20022] Built Grassmannian.Geometry.Hyperbolic.ReplacementLower (1.4s)
+✔ [19884/20022] Built Grassmannian.Geometry.Hyperbolic.GromovProduct (972ms)
+✔ [19885/20022] Built Grassmannian.Geometry.Hyperbolic.ReplacementUpper (1.5s)
+✔ [19886/20022] Built Grassmannian.Geometry.Hyperbolic.ThickProjection (1.1s)
+✔ [19892/20024] Built Grassmannian.Geometry.Hyperbolic.TightMetric (1.0s)
+✔ [19894/20024] Built Grassmannian.Geometry.Hyperbolic.TightRetraction (1.1s)
+✔ [19897/20024] Built Grassmannian.Geometry.GeodesicCurrents.TrackLimits (1.7s)
+✔ [19899/20028] Built Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent (1.6s)
+✔ [19900/20028] Built Grassmannian.Paper.Theorem_1_4.Lemma_5_1.Proof (3.0s)
+✔ [19901/20028] Built Grassmannian.Paper.Theorem_1_4.Currents.DiskAlgebra (2.4s)
+✔ [19902/20028] Built Grassmannian.Geometry.GeodesicCurrents.KleinModel (3.1s)
+✔ [19903/20028] Built Grassmannian.Geometry.GeodesicCurrents.LiouvilleCurrent (1.5s)
+✔ [19904/20028] Built Grassmannian.Geometry.Hyperbolic.ReplacementInterpolation (1.0s)
+✔ [19905/20028] Built Grassmannian.Geometry.GeodesicCurrents.KleinCover (5.2s)
+✔ [19908/20028] Built Grassmannian.Geometry.Hyperbolic.Quasiconvex (1.1s)
+✔ [19917/20028] Built Grassmannian.Geometry.Hyperbolic.SegmentGeometry (1.1s)
+✔ [19918/20028] Built Grassmannian.Geometry.Hyperbolic.Frame (1.1s)
+✔ [19919/20028] Built Grassmannian.MeasureTheory.Disintegration.TransverseDisintegration (3.6s)
+✔ [19920/20028] Built Grassmannian.Geometry.Hyperbolic.ReverseTracking (1.2s)
+✔ [19921/20028] Built Grassmannian.Geometry.Hyperbolic.ThinPolygons (1.2s)
+✔ [19922/20028] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.OrientationCover.DescendUniqueness (2.1s)
+✔ [19926/20028] Built Grassmannian.Geometry.Hyperbolic.FourPoint (1.0s)
+✔ [19935/20028] Built Grassmannian.Geometry.Hyperbolic.TriangleSide (1.3s)
+✔ [19936/20028] Built Grassmannian.Geometry.Hyperbolic.TightFourPoint (1.0s)
+✔ [19938/20028] Built Grassmannian.Geometry.Hyperbolic.TightGeodesic (1.1s)
+⚠ [19939/20028] Built Grassmannian.External.Bonahon (1.7s)
+warning: Grassmannian/External/Bonahon.lean:20:8: declaration uses `sorry`
+✔ [19940/20028] Built Grassmannian.Geometry.GeodesicCurrents.KleinVagueExtract (2.1s)
+✔ [19941/20028] Built Grassmannian.Geometry.GeodesicCurrents.CurrentLength (1.7s)
+✔ [19947/20028] Built Grassmannian.Paper.Theorem_1_4.Proposition_6_2.OrientationCoverAxisCounting (3.0s)
+✔ [19950/20028] Built Grassmannian.Geometry.Hyperbolic.ContinuousReplacement (1.4s)
+✔ [19951/20028] Built Grassmannian.Geometry.Hyperbolic.NearCase (1.3s)
+✔ [19952/20028] Built Grassmannian.Geometry.GeodesicCurrents.KleinIsometries (4.2s)
+✔ [19954/20032] Built Grassmannian.Geometry.Hyperbolic.QuasiconvexThickening (1.1s)
+✔ [19959/20032] Built Grassmannian.Geometry.Hyperbolic.TightSpanAssembly (1.1s)
+✔ [19963/20032] Built Grassmannian.Geometry.Hyperbolic.ProjectionBounds (1.3s)
+⚠ [19966/20032] Built Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof (2.3s)
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Proof.lean:43:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof.0.Grassmannian.Surfaces.finiteOrderNeighborhood`:
+  [FiniteDimensional ℝ B]
+  [Fact (finrank ℝ B = 2)]
+  [CompactSpace M]
+  [T2Space M]
+  [SecondCountableTopology M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ
+  B] [Fact
+  (finrank ℝ B =
+    2)] [CompactSpace
+  M] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Grassmannian/Paper/Theorem_1_3/Proposition_4_4/Proof.lean:111:8: automatically included section variable(s) unused in theorem `_private.Grassmannian.Paper.Theorem_1_3.Proposition_4_4.Proof.0.Grassmannian.Surfaces.atlasNormalIndex`:
+  [Fact (finrank ℝ B = 2)]
+  [SecondCountableTopology M]
+  [MeasurableSpace M]
+  [BorelSpace M]
+  [ConnectedSpace M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact
+  (finrank ℝ B = 2)] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [19969/20032] Built Grassmannian.Geometry.Hyperbolic.SameDeltaExtension (1.0s)
+✔ [19970/20032] Built Grassmannian.Geometry.Hyperbolic.RadialContraction (1.4s)
+✔ [19974/20034] Built Grassmannian.Geometry.GeodesicCurrents.KleinStabilizer (2.5s)
+✔ [19976/20038] Built Grassmannian.Geometry.Hyperbolic.ProjectionFirstCrossing (1.3s)
+✔ [19979/20042] Built Grassmannian.Geometry.GeodesicCurrents.KleinCoverDisk (5.7s)
+✔ [19983/20046] Built Grassmannian.Geometry.Hyperbolic.DyadicContraction (1.4s)
+✔ [19987/20046] Built Grassmannian.Paper.Theorem_1_3.Proof (1.7s)
+✔ [19989/20046] Built Grassmannian.Geometry.Hyperbolic.FrameExists (1.3s)
+✔ [19994/20056] Built Grassmannian.Geometry.Hyperbolic.SegmentExpContraction (1.8s)
+✔ [19999/20194] Built Grassmannian.Geometry.GeodesicCurrents.KleinCoverSection (2.4s)
+✔ [20082/20194] Built Grassmannian.Geometry.GeodesicCurrents.MixedIntersectionBound.DeckFreeness (3.1s)
+✔ [20083/20194] Built Grassmannian.Geometry.Hyperbolic.QuasiconvexExpContraction (1.4s)
+✔ [20084/20194] Built Grassmannian.MeasureTheory.Disintegration.TransverseCounting (2.1s)
+✔ [20085/20194] Built Grassmannian.Geometry.GeodesicCurrents.Crofton.CoverSection (1.4s)
+✔ [20086/20194] Built Grassmannian.Geometry.GeodesicCurrents.Crofton.CrossingMass (1.5s)
+✔ [20087/20194] Built Grassmannian.Paper.Theorem_1_4.Lemma_5_1.DeckDisplacement (1.1s)
+✔ [20088/20194] Built Grassmannian.Paper.Theorem_1_4.Currents.LiftedAxis (2.9s)
+✔ [20089/20194] Built Grassmannian.Paper.Theorem_1_4.Lemma_6_1.MarkedLength (2.4s)
+✔ [20090/20194] Built Grassmannian.Paper.Preliminaries.ClosedGraph (1.8s)
+✔ [20103/20198] Built Grassmannian.Paper.Preliminaries.WeakLimits (1.7s)
+✔ [20105/20198] Built Grassmannian.MeasureTheory.InvariantMeasures.WeakContinuity (1.9s)
+✔ [20106/20200] Built Grassmannian.Paper.Theorem_1_4.Proposition_5_3.LocalLiftConvergence (2.1s)
+✔ [20107/20200] Built Grassmannian.Geometry.GeodesicCurrents.LinkedDeckFreeness (1.0s)
+✔ [20108/20200] Built Grassmannian.Paper.Theorem_1_4.Lemma_5_2.ArcDensity (2.5s)
+✔ [20109/20200] Built Grassmannian.Geometry.Hyperbolic.CylinderSearch (1.6s)
+✔ [20111/20204] Built Grassmannian.Paper.Theorem_1_4.Proposition_6_2.OrientationCoverCurveDensity (15s)
+✔ [20122/20204] Built Grassmannian.Geometry.UnitTangentBundle.TangentFrames (4.9s)
+✔ [20125/20204] Built Grassmannian.Geometry.GeodesicCurrents.IntersectionFundamentalDomain (2.8s)
+✔ [20132/20204] Built Grassmannian.Paper.Theorem_1_4.Lemma_5_1.MinimizingPeriod (2.3s)
+✔ [20133/20204] Built Grassmannian.Geometry.Hyperbolic.PotentialGain (1.8s)
+✔ [20136/20204] Built Grassmannian.Paper.Preliminaries.Admissibility (1.9s)
+✔ [20140/20246] Built Grassmannian.Geometry.GeodesicCurrents.DiskCrosscut (2.7s)
+✔ [20163/20278] Built Grassmannian.Geometry.Hyperbolic.ForwardTracking (1.7s)
+✔ [20170/20284] Built Grassmannian.Geometry.Liouville.LiouvilleChart (2.8s)
+✔ [20177/20284] Built Grassmannian.Geometry.Hyperbolic.ContinuousTracking (1.3s)
+✔ [20178/20284] Built Grassmannian.Analysis.Fourier.SineSeries (1.8s)
+✔ [20179/20284] Built Grassmannian.Paper.Theorem_1_4.Proposition_6_2.OrientationCoverIntersection (4.3s)
+✔ [20184/20294] Built Grassmannian.Geometry.UnitTangentBundle.AbsoluteSine (2.0s)
+✔ [20189/20302] Built Grassmannian.Paper.Theorem_1_4.Proposition_5_3.UniqueCrossing (2.4s)
+✔ [20195/20302] Built Grassmannian.Paper.Theorem_1_4.HopfAveragedIndex (2.3s)
+✔ [20196/20302] Built Grassmannian.Paper.Theorem_1_4.Proposition_5_3.CrossingJacobian (4.5s)
+✔ [20197/20302] Built Grassmannian.Geometry.Hyperbolic.GeodesicTracking (1.3s)
+✔ [20203/20302] Built Grassmannian.Paper.Preliminaries.NormalizeOrbits (2.5s)
+✔ [20208/20302] Built Grassmannian.Paper.Theorem_1_1.WeightedAverages (1.5s)
+✔ [20211/20310] Built Grassmannian.Geometry.GeodesicCurrents.LiouvilleCrossingFlowBox (5.9s)
+✔ [20213/20310] Built Grassmannian.Paper.Theorem_1_4.Proposition_5_3.AngularMaximum (4.0s)
+✔ [20215/20316] Built Grassmannian.Paper.Theorem_1_4.HopfCurvature (2.2s)
+✔ [20219/20318] Built Grassmannian.Paper.Theorem_1_4.NonflatMetricInNeighborhood (3.9s)
+✔ [20222/20356] Built Grassmannian.Geometry.Hyperbolic.MorseTracking (1.1s)
+✔ [20229/20356] Built Grassmannian.Paper.Theorem_1_1.ResidualSets (1.2s)
+✔ [20234/20356] Built Grassmannian.Paper.Theorem_1_4.NonnegativeEuler (2.0s)
+✔ [20236/20356] Built Grassmannian.MeasureTheory.Probability.BallDifferentiation (2.9s)
+✔ [20237/20356] Built Grassmannian.Paper.Theorem_1_4.Currents.UniformHyperbolicTracking (3.1s)
+✔ [20238/20356] Built Grassmannian.Paper.Theorem_1_4.Proposition_5_3.CrossingFatou (5.0s)
+✔ [20239/20356] Built Grassmannian.Geometry.Jacobi.ThreeTimes (1.7s)
+✔ [20240/20356] Built Grassmannian.MeasureTheory.Probability.CapVariance (1.7s)
+✔ [20241/20356] Built Grassmannian.Paper.Examples.ParallelLaw.DeckTranslations (1.6s)
+✔ [20242/20356] Built Grassmannian.Analysis.Calculus.AffineMoments (1.9s)
+✔ [20243/20356] Built Grassmannian.Paper.Examples.ParallelLaw.CoverMotion (1.9s)
+✔ [20258/20356] Built Grassmannian.Paper.Examples.ParallelLaw.FlatExponential (2.3s)
+✔ [20260/20356] Built Grassmannian.Paper.Examples.ParallelLaw.SectionMeasure (1.9s)
+✔ [20261/20356] Built Grassmannian.Analysis.Fourier.WeakInvariance (2.2s)
+✔ [20262/20356] Built Grassmannian.Analysis.Microlocal.SmoothChart (2.8s)
+✔ [20263/20356] Built Grassmannian.Paper.Theorem_1_2.Rescaling (1.0s)
+✔ [20264/20356] Built Grassmannian.Paper.Theorem_1_4.Lemma_5_2.MixedTangenciesNull (2.6s)
+✔ [20265/20356] Built Grassmannian.Paper.Theorem_1_4.Currents.OrbitalCurrent.PeriodicLift (2.3s)
+✔ [20266/20356] Built Grassmannian.Paper.Theorem_1_4.Currents.JointEndpointContinuity (2.9s)
+✔ [20273/20356] Built Grassmannian.Geometry.Jacobi.Transport (1.4s)
+✔ [20278/20356] Built Grassmannian.Geometry.Jacobi.Fundamental (2.3s)
+✔ [20279/20356] Built Grassmannian.Paper.Theorem_1_4.Currents.IntersectingLinesDisjointEndpoints (5.1s)
+✔ [20280/20356] Built Grassmannian.Geometry.Manifold.Diffeomorph.MovingJet (2.1s)
+✔ [20281/20356] Built Grassmannian.Paper.Examples.ParallelLaw.FlatCover (3.3s)
+✔ [20282/20362] Built Grassmannian.Paper.Theorem_1_4.Currents.OrbitalCurrent.Stabilizer (3.7s)
+✔ [20288/20362] Built Grassmannian.Paper.Theorem_1_4.Proposition_5_3.AngularFrameError (7.4s)
+✔ [20289/20362] Built Grassmannian.Paper.Theorem_1_4.Currents.EndpointCurrentRadon (4.6s)
+✔ [20290/20362] Built Grassmannian.Paper.Theorem_1_4.Proposition_5_3.CurrentTestRepresentation (5.6s)
+✔ [20295/20376] Built Grassmannian.Geometry.Manifold.Diffeomorph.TangentMotion (1.0s)
+✔ [20300/20376] Built Grassmannian.Paper.Theorem_1_4.Currents.LinkedCrossingCriterion (3.7s)
+✔ [20301/20378] Built Grassmannian.Paper.Examples.ParallelLaw (2.8s)
+✔ [20302/20378] Built Grassmannian.Paper.Theorem_1_4.Currents.OrbitalCurrent.TransverseMeasure (3.3s)
+✔ [20310/20384] Built Grassmannian.Paper.Theorem_1_4.Proposition_5_3.EndpointCurrentContinuity (2.3s)
+✔ [20311/20384] Built Grassmannian.Paper.Theorem_1_2.Pullback (1.0s)
+✔ [20312/20384] Built Grassmannian.Paper.Theorem_1_4.Proposition_5_3.AngularDifferentiation (4.4s)
+✔ [20316/20384] Built Grassmannian.Paper.Examples.TorusCounterexample (1.0s)
+✔ [20322/20406] Built Grassmannian.Paper.Theorem_1_4.Currents.LiouvilleCrossingDensity (3.9s)
+✔ [20329/20406] Built Grassmannian.Paper.Theorem_1_2.ExactVector (1.0s)
+✔ [20330/20406] Built Grassmannian.Paper.Theorem_1_4.Currents.ActualCrossingIntersection (5.4s)
+✔ [20331/20406] Built Grassmannian.Paper.Theorem_1_4.Currents.OrbitalCurrent (3.5s)
+✔ [20339/20480] Built Grassmannian.Analysis.Distribution.SmoothDensity (3.2s)
+✔ [20341/20480] Built Grassmannian.Analysis.Fourier.OneSided (1.6s)
+✔ [20342/20480] Built Grassmannian.Paper.Theorem_1_3.Alternative.ConjugateCovectors (2.7s)
+✔ [20343/20480] Built Grassmannian.Paper.Theorem_1_4.Lemma_5_2.MixedIntersectionBound (3.0s)
+✔ [20344/20528] Built Grassmannian.Paper.Theorem_1_4.Currents.Crofton (3.2s)
+✔ [20354/20528] Built Grassmannian.Paper.Theorem_1_4.Proposition_6_2.FixedCurveCurrentSequence (4.4s)
+✔ [20355/20528] Built Grassmannian.Paper.Theorem_1_3.Alternative.ChartRepresentative (3.7s)
+✔ [20356/20528] Built Grassmannian.Geometry.Surface.RotationReach (2.6s)
+✔ [20357/20528] Built Grassmannian.Dynamics.Flow.PeriodicRigidity (1.7s)
+✔ [20358/20528] Built Grassmannian.Paper.Theorem_1_4.Proposition_5_3.ShortIdentity (7.4s)
+✔ [20359/20528] Built Grassmannian.Dynamics.Flow.RecenterDerivative (1.6s)
+✔ [20360/20528] Built Grassmannian.Analysis.Microlocal.SmoothVertical (3.0s)
+✔ [20361/20528] Built Grassmannian.Paper.Theorem_1_3.Alternative.PeriodicDensity (1.5s)
+✔ [20362/20528] Built Grassmannian.Dynamics.Flow.TwoBranches (1.4s)
+✔ [20363/20528] Built Grassmannian.MeasureTheory.InvariantMeasures.SupportedLimits (1.4s)
+✔ [20365/20528] Built Grassmannian.Dynamics.Planar.Nondegenerate (1.4s)
+✔ [20378/20528] Built Grassmannian.Dynamics.Flow.ReturnCovector (1.6s)
+✔ [20379/20528] Built Grassmannian.Analysis.ODE.PeriodicJacobi (1.6s)
+✔ [20381/20528] Built Grassmannian.Geometry.GeodesicFlow.SquarePerturbation (2.4s)
+✔ [20382/20528] Built Grassmannian.Analysis.Microlocal.WeakField (2.1s)
+✔ [20383/20528] Built Grassmannian.Topology.ResidualHits (1.2s)
+✔ [20384/20528] Built Grassmannian.Analysis.Fourier.OneSidedTests (1.9s)
+✔ [20385/20528] Built Grassmannian.Analysis.Calculus.ScalarSpectral (1.5s)
+✔ [20386/20528] Built Grassmannian.Analysis.Calculus.CriticalSelection.Flat (1.9s)
+✔ [20387/20528] Built Grassmannian.Analysis.Calculus.CriticalSelection.Chart (1.8s)
+✔ [20388/20528] Built Grassmannian.Analysis.Calculus.CriticalSelection.Minmax (1.5s)
+✔ [20403/20528] Built Grassmannian.Geometry.Liouville.SegmentAverage (1.8s)
+✔ [20405/20528] Built Grassmannian.Paper.Theorem_1_4.Lemma_5_2.Proof (1.0s)
+✔ [20406/20528] Built Grassmannian.Paper.Theorem_1_4.Proposition_6_2.ConformalLengthVariation (1.0s)
+✔ [20407/20528] Built Grassmannian.Paper.Theorem_1_4.Proposition_6_2.ConformalLogComparison (2.0s)
+✔ [20408/20528] Built Grassmannian.Paper.Theorem_1_3.Alternative.LocalConstancy (1.9s)
+✔ [20409/20528] Built Grassmannian.Paper.Theorem_1_3.Alternative.ReturnGeometry (2.5s)
+✔ [20414/20532] Built Grassmannian.Analysis.Microlocal.PositiveWaveFront (2.9s)
+✔ [20418/20532] Built Grassmannian.Paper.Theorem_1_4.Proposition_5_3.AngularLowerBound (4.0s)
+✔ [20419/20532] Built Grassmannian.MeasureTheory.InvariantMeasures.Separation (1.0s)
+✔ [20420/20532] Built Grassmannian.Dynamics.Flow.NondegenerateContinuation (1.9s)
+✔ [20426/20532] Built Grassmannian.Geometry.Surface.ImmersedZero (2.0s)
+✔ [20430/20532] Built Grassmannian.Analysis.Microlocal.WeakCharacteristic (2.8s)
+✔ [20431/20532] Built Grassmannian.Analysis.Calculus.CriticalSelection.Null (1.0s)
+✔ [20432/20532] Built Grassmannian.Paper.Theorem_1_3.Alternative.RotatedTests (2.6s)
+✔ [20433/20542] Built Grassmannian.Paper.Theorem_1_4.Proposition_6_2.UniformLengthConvergence (2.4s)
+✔ [20434/20542] Built Grassmannian.Paper.Theorem_1_3.Alternative.ReturnCriterion (2.4s)
+✔ [20439/20542] Built Grassmannian.Paper.Theorem_1_3.Alternative.ReturnReversal (2.2s)
+✔ [20444/20542] Built Grassmannian.Paper.Theorem_1_3.Alternative.ReturnCover (2.5s)
+✔ [20445/20542] Built Grassmannian.Paper.Theorem_1_3.Alternative.TransverseSection (2.2s)
+✔ [20446/20542] Built Grassmannian.Paper.Theorem_1_3.Alternative.GenericReturns (4.4s)
+✔ [20448/20553] Built Grassmannian.Paper.Theorem_1_4.Proposition_5_3.Proof (2.0s)
+✔ [20456/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.MixtureSeparation (2.1s)
+✔ [20457/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.OpenReturns (2.9s)
+✔ [20458/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.Recovery (2.6s)
+✔ [20463/20553] Built Grassmannian.Analysis.Calculus.CriticalSelection.Secant (1.8s)
+✔ [20467/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.PositivePart (2.5s)
+✔ [20471/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.MixtureDensity (2.2s)
+✔ [20475/20553] Built Grassmannian.Paper.Theorem_1_4.Proposition_6_2.PenaltyMaximizers (2.7s)
+✔ [20476/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.PeriodicLift (2.8s)
+✔ [20481/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.SingleTestDensity (2.6s)
+✔ [20483/20553] Built Grassmannian.Analysis.Calculus.CriticalSelection.Normalize (2.1s)
+✔ [20485/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.FourierContinuation (2.8s)
+✔ [20489/20553] Built Grassmannian.Paper.Theorem_1_4.Proposition_6_2.DiagonalMeasureLimit (4.4s)
+✔ [20492/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.SmoothCone (3.1s)
+✔ [20494/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.MixtureTests (2.4s)
+✔ [20497/20553] Built Grassmannian.Paper.Theorem_1_4.Proposition_6_2.SimultaneousMoments (3.5s)
+✔ [20501/20553] Built Grassmannian.Analysis.Microlocal.FlowPushforward (4.0s)
+✔ [20503/20553] Built Grassmannian.Analysis.Calculus.CriticalSelection.Test (2.2s)
+✔ [20505/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.DegenerateJacobi (3.0s)
+✔ [20507/20553] Built Grassmannian.Geometry.Liouville.ConformalAreaRay (2.1s)
+✔ [20509/20553] Built Grassmannian.Paper.Theorem_1_4.Proposition_6_2.DiagonalSelection (3.6s)
+✔ [20511/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.SmoothRegularity (3.2s)
+✔ [20513/20553] Built Grassmannian.Analysis.Calculus.CriticalSelection.Segments (2.9s)
+✔ [20514/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.ExceptionalParameters (2.7s)
+✔ [20517/20553] Built Grassmannian.Paper.Theorem_1_4.Proposition_6_2.Proof (3.1s)
+✔ [20519/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.SupportBridge (2.6s)
+✔ [20521/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.FixedMetricRigidity (2.6s)
+✔ [20523/20553] Built Grassmannian.Paper.Theorem_1_4.Proof (2.3s)
+✔ [20525/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.GeodesicSegments (4.7s)
+✔ [20527/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.OrientationCover (2.7s)
+✔ [20529/20553] Built Grassmannian.Paper.Theorem_1_1.Proof (2.0s)
+✔ [20531/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.GenericRigidity (2.4s)
+✔ [20533/20553] Built Grassmannian.Paper.Theorem_1_2.Proof (1.9s)
+✔ [20535/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.ComparisonJets (1.9s)
+✔ [20537/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.GenericApproximation (2.1s)
+✔ [20539/20553] Built Grassmannian.Paper.Main (1.7s)
+✔ [20541/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.Proof (1.9s)
+✔ [20543/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.SingleTest (1.9s)
+✔ [20545/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.MarkedApproximation (4.0s)
+✔ [20547/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.ScalarCriterion (2.0s)
+✔ [20549/20553] Built Grassmannian.Paper.Theorem_1_3.Alternative.CriticalTestDensity (2.2s)
+✔ [20551/20553] Built Grassmannian (1.9s)
+Build completed successfully (20553 jobs).

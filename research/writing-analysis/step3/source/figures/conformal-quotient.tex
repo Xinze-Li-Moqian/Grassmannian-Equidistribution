@@ -1,0 +1,38 @@
+% The three curves represent orbits only. Dots sample the same set in each orbit.
+\begingroup
+\definecolor{FiberBlue}{HTML}{265A86}
+\definecolor{QuotientGreen}{HTML}{246B63}
+\definecolor{SampleRed}{HTML}{AA433B}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,inner sep=1bp,
+  line cap=round,line join=round,
+  fiber/.style={FiberBlue,line width=1.15bp},
+  sample/.style={circle,fill=SampleRed,draw=white,line width=.45bp,
+                 inner sep=0pt,minimum size=4.5bp},
+  project/.style={-{Latex[length=4bp]},line width=.65bp,black!70}]
+ \node[font=\small] (met) at (30,102) {$\Met^\infty(M)$};
+ \node[font=\small] (conf) at (30,17) {$\Conf(M)$};
+ \draw[project] (met.south) -- node[right=4bp] {$g\mapsto\ConfClass g$} (conf.north);
+
+ \path[fill=FiberBlue!7,draw=FiberBlue!50,line width=.5bp]
+   (94,64) .. controls (167,49) and (271,81) .. (386,60)
+   .. controls (380,91) and (413,113) .. (399,137)
+   .. controls (288,159) and (196,118) .. (105,141)
+   .. controls (119,114) and (82,91) .. cycle;
+ \draw[fiber] (137,59) .. controls (121,89) and (171,106) .. (150,134)
+   \foreach \t in {.09,.22,.28,.52,.68,.78,.93}{node[sample,pos=\t] {}};
+ \draw[fiber] (240,65) .. controls (262,88) and (219,113) .. (252,139)
+   \foreach \t in {.04,.15,.34,.47,.55,.76,.89,.97}{node[sample,pos=\t] {}};
+ \draw[fiber] (344,66) .. controls (331,96) and (366,117) .. (351,144)
+   \foreach \t in {.07,.25,.38,.42,.58,.71,.90}{node[sample,pos=\t] {}};
+
+ \path[draw=QuotientGreen!65,fill=QuotientGreen!7,line width=.5bp]
+   (92,16) .. controls (169,2) and (309,1) .. (393,19)
+   .. controls (317,32) and (183,35) .. cycle;
+ \foreach \i/\x/\y/\top in {1/137/16/55,2/240/17/61,3/344/18/62}{
+   \draw[project] (\x,\top) -- (\x,{\y+5});
+   \node[circle,fill=QuotientGreen,inner sep=1.8bp] at (\x,\y) {};
+   \node[QuotientGreen] at (\x,-3) {$\ConfClass{g_{\i}}$};
+   \node[SampleRed] at ({\x+8},159) {$\CommonSet\cap\ConfClass{g_{\i}}$};
+ }
+\end{tikzpicture}
+\endgroup

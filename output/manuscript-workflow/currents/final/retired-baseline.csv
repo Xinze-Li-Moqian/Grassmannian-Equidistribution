@@ -1,0 +1,33 @@
+﻿file,line,old,context
+sections/05-currents/10-currents.tex,54,also denoted by $c$,"class $c$, also denoted by $c$, counts the distinct lifts of the"
+sections/05-currents/10-currents.tex,104,Jc,$Jc=\widehat c+\tau_*\widehat c$.
+sections/05-currents/10-currents.tex,111,w_n\widehat c_n,"equally. If $w_n\widehat c_n\rightharpoonup J\alpha$, averaging"
+sections/05-currents/10-currents.tex,114,(w_n/2)c_n,J\bigl((w_n/2)c_n\bigr)
+sections/05-currents/10-currents.tex,119,(w_n/2)c_n,"unchanged, so $(w_n/2)c_n\rightharpoonup\alpha$ downstairs."
+sections/05-currents/20-liouville-current.tex,76,C_g,"To construct the \emph{Liouville current} $C_g$, we use"
+sections/05-currents/20-liouville-current.tex,108,"i(c,","For $i(c,C_g)$ we integrate"
+sections/05-currents/20-liouville-current.tex,108,C_g,"For $i(c,C_g)$ we integrate"
+sections/05-currents/20-liouville-current.tex,113,C_g,"the prescribed multiplicity, even for a power. For $i(C_g,C_g)$"
+sections/05-currents/20-liouville-current.tex,113,C_g,"the prescribed multiplicity, even for a power. For $i(C_g,C_g)$"
+sections/05-currents/20-liouville-current.tex,117,"i(c,","i(c,C_g)=\frac2\pi\Len{g}(c),\qquad"
+sections/05-currents/20-liouville-current.tex,117,C_g,"i(c,C_g)=\frac2\pi\Len{g}(c),\qquad"
+sections/05-currents/20-liouville-current.tex,118,C_g,"i(C_g,C_g)=\frac2\pi\Ar{g}."
+sections/05-currents/20-liouville-current.tex,118,C_g,"i(C_g,C_g)=\frac2\pi\Ar{g}."
+sections/05-currents/20-liouville-current.tex,122,C_g,"\Len{g}(\alpha)=\frac{\pi}{2}i(\alpha,C_g)."
+sections/05-currents/20-liouville-current.tex,128,C_g,"\Len{h}(C_g)\leq\frac1{2\pi}\int_{S^gM}|v|_h\,\dd\Liouville{g}(x,v)."
+sections/05-currents/20-liouville-current.tex,132,C_g,"\Len{h}(C_g)\leq\int_M e^f\,\dd\Ar{g}."
+sections/05-currents/20-liouville-current.tex,146,C_g,"the deck group. This bounds $i(C_g,C_h)$ from above, since over a"
+sections/05-currents/20-liouville-current.tex,146,C_h,"the deck group. This bounds $i(C_g,C_h)$ from above, since over a"
+sections/05-currents/30-angular-rigidity.tex,6,w_nc_n,"w_nc_n\rightharpoonup C_g,\qquad"
+sections/05-currents/30-angular-rigidity.tex,6,C_g,"w_nc_n\rightharpoonup C_g,\qquad"
+sections/05-currents/30-angular-rigidity.tex,33,i(c_,"axes is free, $i(c_n,c_n)$ counts the ordered linked pairs of"
+sections/05-currents/30-angular-rigidity.tex,70,i(c_,"s^2w_n^2 i(c_n,c_n)\leq(\nu_n\otimes\nu_n)(E_{h_n,s})."
+sections/06-selection/00-opening.tex,2,C_g,classes approximate $C_g$. By Proposition~\ref{prop:angular}
+sections/06-selection/20-selection.tex,3,C_g,their weights using $C_g$ and hold both fixed as we vary the metric.
+sections/06-selection/20-selection.tex,17,w_nc_n,$w_n>0$ with $w_nc_n\rightharpoonup C_g$. Fix smooth real test
+sections/06-selection/20-selection.tex,17,C_g,$w_n>0$ with $w_nc_n\rightharpoonup C_g$. Fix smooth real test
+sections/06-selection/20-selection.tex,25,C_g,"\Len{g_t}(C_g)\le\int_M e^{t\cdot f}\,\dd\Ar{g},"
+sections/06-selection/20-selection.tex,52,C_g,Thus $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(C_g)$ along this subsequence.
+sections/06-selection/20-selection.tex,55,C_g,"0\leq\Len{g_a}(C_g)-\int_M e^{a\cdot f}\,\dd\Ar{g}-|a|^2"
+sections/06-selection/20-selection.tex,96,w_{n(m)}c_{n(m)},w_{n(m)}c_{n(m)}\rightharpoonup C_g .
+sections/06-selection/20-selection.tex,96,C_g,w_{n(m)}c_{n(m)}\rightharpoonup C_g .

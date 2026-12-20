@@ -4,7 +4,8 @@ Throughout, $M$ is a closed connected smooth surface. We give
 $\Met^\infty(M)$ the topology of uniform convergence of the metric
 and all its derivatives in a finite system of relatively compact
 coordinate charts. It is open in the Fr\'echet space of smooth
-symmetric two-tensors and hence is a Baire space.
+symmetric two-tensors and hence is a Baire space, meaning that every
+countable intersection of open dense subsets is dense.
 
 \begin{definition}[Conformal classes]\label{def:conformal}
 The group $\ConfFactors M$ of positive smooth functions, with
@@ -16,7 +17,7 @@ pointwise multiplication, acts on metrics by
  \end{aligned}
 \]
 Two metrics $g,h$ are conformally equivalent if $h=e^{2u}g$ for
-some $u\in C^\infty(M,\R)$. Since every multiplier has this form,
+some $u\in C^\infty(M,\R)$. Since every positive smooth factor has this form,
 the conformal class of $g$ is its orbit
 \[
            \ConfClass g=\{e^{2u}g:u\in C^\infty(M,\R)\}.
@@ -33,26 +34,26 @@ The space of conformal structures on $M$ and the quotient map are
 We keep $M$ fixed and take no further quotient by diffeomorphisms.
 \end{definition}
 
-Thus $\ConfClass{g_0}$ denotes both a point of $\Conf(M)$ and the
+Thus $\ConfClass{g}$ denotes both a point of $\Conf(M)$ and the
 fiber over that point. When varying a metric within this fiber we
 use the topology inherited from $\Met^\infty(M)$.
 
 \begin{lemma}[Topology of a conformal class]\label{lem:class-topology}
-For every $g_0\in\Met^\infty(M)$ the map
+For every $g\in\Met^\infty(M)$ the map
 \[
  \begin{aligned}
- C^\infty(M,\R)&\longrightarrow\ConfClass{g_0},\\
- u&\longmapsto e^{2u}g_0
+ C^\infty(M,\R)&\longrightarrow\ConfClass{g},\\
+ u&\longmapsto e^{2u}g
  \end{aligned}
 \]
 is a homeomorphism for the relative $C^\infty$ topology.
 In particular, every conformal class is a Baire space.
 \end{lemma}
 \begin{proof}
-On a surface $g=e^{2u}g_0$ gives $\areaform g=e^{2u}\areaform{g_0}$.
+On a surface $h=e^{2u}g$ gives $\areaform h=e^{2u}\areaform{g}$.
 The inverse is therefore
 \[
-        g\longmapsto \frac12\log\left(\frac{\areaform g}{\areaform{g_0}}\right).
+        h\longmapsto \frac12\log\left(\frac{\areaform h}{\areaform{g}}\right).
 \]
 The ratio of the two area densities is a positive smooth function,
 also on a nonorientable surface. Taking the area density is continuous
@@ -68,9 +69,9 @@ contains a countable intersection of open dense sets. A property
 is called \emph{generic} if it holds on a residual set.
 
 Even an open dense set of metrics can miss a whole fiber.
-For example, at a fixed point $x$ the condition that $g_x$ is
-not proportional to $(g_0)_x$ is open and dense among metrics
-and excludes $\ConfClass{g_0}$. To obtain Theorem~\ref{thm:main}
+For example, fix $g\in\Met^\infty(M)$ and $x\in M$. The metrics $h$
+for which $h_x$ is not proportional to $g_x$ form an open dense set
+disjoint from $\ConfClass{g}$. To obtain Theorem~\ref{thm:main}
 we will use the same
 countable family of open conditions on $\Met^\infty(M)$ and
 prove density of each condition in every fiber
@@ -85,57 +86,4 @@ $G_\delta$. The dots mark only a few members of each intersection.
 The curves depict the grouping of metrics by conformal class
 and carry no assumption about the local geometry of the quotient.}
 \label{fig:conformal-quotient}
-\end{figure}
-
-\begin{definition}[The conjugate region]\label{def:conjugate}
-For a unit vector $z$ let $\gamma_z$ be the complete geodesic with
-initial vector $z$. Two times $s<t$ are conjugate along $\gamma_z$
-if a nonzero Jacobi field vanishes at both. Put
-\[
- \Kset_g=\{z\in S^gM:\gamma_z\text{ has a pair of conjugate times}\}.
-\]
-Neither time has to be zero. The corresponding sets of metrics are
-\[
- \Conj=\{g:\Kset_g\ne\varnothing\},\qquad
- \Noc=\{g:\Kset_g=\varnothing\}.
-\]
-For $\ConfClass{g_0}\in\Conf(M)$ the metrics in this class that
-remain free of conjugate points under small conformal perturbations
-form the relative interior
-\[
- \IntN{g_0}=\Int_{\ConfClass{g_0}}\bigl(\Noc\cap\ConfClass{g_0}\bigr).
-\]
-\end{definition}
-
-\begin{lemma}\label{lem:conjugate-open}
-The region $\Kset_g$ is open and invariant under the geodesic flow
-and reversal. The set $\Conj$ is open, and for every
-$\ConfClass{g_0}\in\Conf(M)$ the union
-$(\Conj\cap\ConfClass{g_0})\cup\IntN{g_0}$ is open and dense
-in $\ConfClass{g_0}$.
-\end{lemma}
-\begin{proof}
-The tangential component of a Jacobi field is affine, so it vanishes
-identically if it has two zeros. In a parallel normal frame the
-remaining component satisfies $j''+K_g(\gamma_z)j=0$, where $K_g$
-is Gaussian curvature. Normalize the data at $s$ to $(0,1)$.
-The zero at $t$ is simple by uniqueness. The opposite signs on
-either side persist under small changes of the initial vector and
-of the metric, by continuous dependence of both differential
-equations. For a nearby metric $h$ use $(x,v/|v|_h)$ in place of
-$z=(x,v)$. This proves both openness assertions. Translation and
-reversal of time preserve the existence of the two zeros.
-Finally every relatively open set in $\ConfClass{g_0}$ disjoint
-from $\Conj$ lies in $\IntN{g_0}$ (Figure~\ref{fig:metric-space}).
-\end{proof}
-
-\begin{figure}[!htb]
-\centering
-\input{figures/metric-space}
-\caption{The topology is relative to $\ConfClass{g_0}$. Every relative
-neighborhood $U$ of a boundary metric $g$ contains a metric $h$
-with conjugate points. The boundary is schematic. The relative
-interior $\IntN{g_0}$ may be empty. The two arguments on the right supply dense
-conditions within this same class.}
-\label{fig:metric-space}
 \end{figure}

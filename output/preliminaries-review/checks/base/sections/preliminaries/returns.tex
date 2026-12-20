@@ -1,0 +1,508 @@
+\subsection{Geodesic flow and periodic orbits}\label{sec:returns}
+
+The unit tangent bundle $S^gM=\{(x,v)\in TM:|v|_g=1\}$ has projection
+$\pi(x,v)=x$ and fibers $S_x^gM$. Its geodesic flow and reversal satisfy
+\[
+ \geoflow gt z=(\gamma_z(t),\dot\gamma_z(t)),\qquad
+ R\circ\geoflow gt=\geoflow g{-t}\circ R.
+\]
+Figure~\ref{fig:lifts} shows how the two lifts of a segment are
+related by reversing time.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/lifts}
+\caption{Let $z=(x,v)$ and $z_t=\geoflow gt z$.
+The lifted velocities lie at antipodal points in each fiber.
+Forward time carries $z$ to $z_t$ and $Rz_t$ to $Rz$.}
+\label{fig:lifts}
+\end{figure}
+
+A vector $z\in S^gM$ is \emph{periodic} if $\geoflow gt z=z$ for
+some $t>0$. Its orbit is the tangent lift of a unit-speed closed
+$g$-geodesic.
+
+\begin{definition}[Primitive closed geodesics]\label{def:primitive}
+Let $\gamma$ be a unit-speed closed $g$-geodesic. Its
+\emph{primitive period} is
+\[
+ T:=\min\{t>0:(\gamma(t),\dot\gamma(t))
+                  =(\gamma(0),\dot\gamma(0))\}.
+\]
+We call the period specified by the parametrization of $\gamma$
+its \emph{marked period}. We say that $\gamma$ is \emph{primitive}
+if its marked period is $T$.
+\end{definition}
+The return times form a closed subgroup of $\R$, and the unit
+speed condition excludes arbitrarily small positive returns.
+Thus the marked period is $mT$ for some integer $m\geq1$, and
+$\gamma:\R/(mT\mathbb Z)\to M$ traverses its primitive orbit
+exactly $m$ times.
+A closed geodesic is \emph{simple} if it is an embedding of its
+parameter circle into $M$. A primitive geodesic may have
+self-intersections, since a return to the same point need not
+restore the initial velocity.
+
+\subsubsection{Poincar\'e return maps}
+Every point of a periodic orbit of period $T$ is fixed by the
+time-$T$ map. To distinguish nearby periodic orbits from changes
+of the initial point along the same orbit, we follow the flow
+from a transverse section back to that section. This allows us
+to study a periodic orbit through a fixed point of a map of a
+two-dimensional disk.
+
+Let $z\in S^gM$ be a periodic vector of primitive period $T$, so that
+\[
+ \geoflow gT(z)=z.
+\]
+Write $X$ for the vector field generating the geodesic flow,
+$X(y)=\left.\frac{\dd}{\dd t}\right|_{t=0}\geoflow gt(y)$.
+Choose a smooth two-dimensional disk $\Sigma\subset S^gM$ through
+$z$ transverse to the flow, that is,
+\[
+ T_zS^gM=T_z\Sigma\oplus\R X(z).
+\]
+For a nearby point $y\in\Sigma$, the point $\geoflow gT(y)$ need
+not lie in $\Sigma$ (Figure~\ref{fig:returns}(a)). We must therefore
+allow the return time to depend on $y$.
+
+Near $z$, write $\Sigma=\{r=0\}$ for a smooth function $r$ with
+$\dd r_z\ne0$. To find the return of $y$ near time $T$, we solve
+\[
+ r(\geoflow gt(y))=0
+\]
+for $t$. At $(y,t)=(z,T)$ we have $r(\geoflow gT(z))=r(z)=0$.
+Since $\ker\dd r_z=T_z\Sigma$, transversality gives
+\[
+ \left.\frac{\partial}{\partial t}r(\geoflow gt(z))\right|_{t=T}
+ =\dd r_z(X(z))\ne0.
+\]
+By the implicit function theorem, there exist a neighborhood
+$U\subseteq\Sigma$ of $z$, an open interval $J$ containing $T$
+and a unique smooth function
+\[
+ \tau:U\longrightarrow J
+\]
+such that $\tau(z)=T$ and, for every $y\in U$ and $t\in J$,
+\[
+ \geoflow gt(y)\in\Sigma\quad\Longleftrightarrow\quad t=\tau(y).
+\]
+
+\begin{definition}[Poincar\'e return map]\label{def:poincare-return}
+The \emph{Poincar\'e return map} associated with $z$ and $\Sigma$ is
+\[
+ \begin{aligned}
+ \ReturnMap:U&\longrightarrow\Sigma,\\
+ y&\longmapsto\geoflow g{\tau(y)}(y).
+ \end{aligned}
+\]
+We call $\tau$ the \emph{return time function}.
+\end{definition}
+
+By construction, $\ReturnMap(z)=z$. Applying the same argument near
+time $-T$ gives a backward return map. Starting at $\ReturnMap(y)$,
+the time $-\tau(y)$ takes us back to $y$ and is close to $-T$.
+Uniqueness of the return in each direction shows that the two maps
+are local inverses. Thus $\ReturnMap$ is a local diffeomorphism near $z$.
+
+\smallskip
+\noindent\emph{Iterates of the return map.}
+Since $\ReturnMap(U)$ need not be contained in $U$, the second iterate
+of $\ReturnMap:U\to\Sigma$ may fail to be defined on all of $U$
+(Figure~\ref{fig:returns}(b)). For each fixed integer $m\geq1$,
+we can nevertheless define $\ReturnMap^m$ near $z$.
+Indeed, if $\ReturnMap^j$ is defined near $z$, then it is continuous
+there and fixes $z$. Shrinking the neighborhood so that
+$\ReturnMap^j(y)\in U$ allows us to apply $\ReturnMap$ once more.
+
+By the flow property, the successive return times add up to give
+\[
+ \ReturnMap^m(y)=\geoflow g{\sum_{j=0}^{m-1}\tau(\ReturnMap^j(y))}(y).
+\]
+The total return time tends to $mT$ as $y\to z$. At the fixed point,
+the chain rule gives
+\[
+ \ReturnMap^m(z)=z,\qquad D_z\ReturnMap^m=(D_z\ReturnMap)^m.
+\]
+
+\begin{figure}[!htb]
+\centering
+\input{figures/returns}
+\caption{The periodic orbit $\Gamma$ meets the transverse disk $\Sigma$ at $z$.
+(a) Here $\tau(y)<T$. The red segment runs from the return point
+$\ReturnMap(y)$ to the fixed-time image $\geoflow gT(y)$.
+(b) For the hyperbolic model $\ReturnMap(s,u)=(s/2,2u)$, the blue
+neighborhood $U$ and its images $\ReturnMap(U)$ (green) and
+$\ReturnMap^2(U)$ (red) lie on the same disk. The model is defined
+on a neighborhood containing both $U$ and $\ReturnMap(U)$.}
+\label{fig:returns}
+\end{figure}
+
+\noindent\emph{Dependence on the transverse section.}
+Let $\Sigma_1$ and $\Sigma_2$ be two transverse disks through $z$,
+with return maps $\ReturnMap_1$ and $\ReturnMap_2$ and return times
+$\tau_1$ and $\tau_2$. We compare the maps by following each orbit
+from $\Sigma_1$ to $\Sigma_2$ for a short time.
+
+Applying the implicit function theorem as above, now near time
+zero, gives a unique smooth time $s(y)$ near zero such that
+\[
+ H(y):=\geoflow g{s(y)}(y)\in\Sigma_2,\qquad y\in\Sigma_1
+ \text{ near }z.
+\]
+Here $s(z)=0$, and interchanging the two disks gives a local inverse
+of $H$. Starting at $H(y)$, we reach $H(\ReturnMap_1(y))$ after time
+\[
+ -s(y)+\tau_1(y)+s(\ReturnMap_1(y)).
+\]
+This time tends to $T$ as $y\to z$. By uniqueness of the return
+to $\Sigma_2$ near $T$, it equals $\tau_2(H(y))$. Thus
+\[
+ H\circ\ReturnMap_1=\ReturnMap_2\circ H
+ \quad\text{near }z.
+\]
+Differentiating at $z$ and using $H(z)=z$, we obtain
+\[
+ D_z\ReturnMap_2=D_zH\circ D_z\ReturnMap_1\circ(D_zH)^{-1},
+ \qquad
+ \operatorname{Spec}(D_z\ReturnMap_2)=\operatorname{Spec}(D_z\ReturnMap_1).
+\]
+Moving the base point along the orbit amounts to transporting the
+disk by a fixed flow time. The same flow map conjugates the two
+returns since it commutes with the flow. The eigenvalues therefore
+depend only on the periodic orbit.
+
+\subsubsection{Linearization and multipliers}
+Having reduced the study of a periodic orbit to that of a fixed point
+of the Poincar\'e return map, we now consider its linearization
+\[
+ D_z\ReturnMap:T_z\Sigma\longrightarrow T_z\Sigma.
+\]
+Since $\Sigma$ is two-dimensional, this map has two eigenvalues
+$\lambda_1,\lambda_2\in\C$, counted with algebraic multiplicity.
+Changing the transverse disk conjugates the linearizations, as we
+have just seen, so it leaves these eigenvalues unchanged.
+
+\ifdim\dimexpr\pagegoal-\pagetotal\relax<12\baselineskip\newpage\fi
+\begin{definition}[Multipliers, hyperbolicity and ellipticity]\label{def:multipliers}
+We call the eigenvalues $\lambda_1,\lambda_2$ of the linearized
+primitive return $D_z\ReturnMap$ the \emph{multipliers} of the
+periodic orbit through $z$.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item The orbit is \emph{hyperbolic} if
+\[
+ |\lambda_1|\ne1,\qquad |\lambda_2|\ne1.
+\]
+\item The orbit is \emph{elliptic} if, after relabeling the multipliers
+if necessary,
+\[
+ \lambda_1=e^{i\theta},\qquad \lambda_2=e^{-i\theta},
+ \qquad 0<\theta<\pi.
+\]
+We call an elliptic orbit \emph{rationally elliptic} if
+$\theta/(2\pi)\in\mathbb Q$ and \emph{irrationally elliptic} otherwise.
+\end{enumerate}
+\end{definition}
+
+The two models in Figure~\ref{fig:linear-return-models} do not exhaust
+the possibilities. An orbit with a multiplier $1$ or $-1$ is neither
+hyperbolic nor elliptic.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/linear-return-models}
+\caption{Hyperbolic and elliptic periodic orbits. Each panel shows a
+local model near $\Gamma$ and the linearized return $A=D_z\ReturnMap$
+on $T_z\Sigma$. In the tangent plane, open and filled dots mark $v$
+and $Av$, respectively.
+(a) Trajectories on the stable manifold $W^s(\Gamma)$ approach
+$\Gamma$ in forward time, and those on the unstable manifold
+$W^u(\Gamma)$ do so in backward time. Their intersections with
+$\Sigma$ are tangent at $z$ to the contracting and expanding
+eigendirections $E^s$ and $E^u$, respectively.
+(b) The return rotates vectors by $\beta=\pi/\sqrt{2}$.
+The invariant torus belongs to this rigid rotation model.
+Ellipticity alone does not imply a foliation by invariant tori.}
+\label{fig:linear-return-models}
+\end{figure}
+
+For each integer $m\geq1$, the return near time $mT$ has derivative
+\[
+ D_z\ReturnMap^m=(D_z\ReturnMap)^m.
+\]
+Its eigenvalues are therefore $\lambda_1^m$ and $\lambda_2^m$.
+Indeed, in a basis over $\C$ in which $D_z\ReturnMap$ is upper
+triangular, taking the $m$th power raises each diagonal entry
+to the $m$th power.
+
+\subsubsection{Nondegeneracy at a marked period}
+To follow a periodic orbit as the metric varies, we look for a
+nearby point $y$ on the section satisfying $\ReturnMap^m(y)=y$.
+In local coordinates on $\Sigma$ the equation becomes
+\[
+ \ReturnMap^m(y)-y=0.
+\]
+At $z$ the derivative of the left-hand side with respect to $y$ is
+\[
+ D_z\ReturnMap^m-I.
+\]
+To apply the implicit function theorem with the metric as a
+parameter, we need this operator to be invertible.
+
+\ifdim\dimexpr\pagegoal-\pagetotal\relax<8\baselineskip\newpage\fi
+\begin{definition}[Nondegeneracy at a marked period]\label{def:return}
+A periodic vector $z\in S^gM$ of primitive period $T$ is
+\emph{nondegenerate at the marked period $mT$} if
+\[
+ 1\notin\operatorname{Spec}(D_z\ReturnMap^m)
+ \qquad\text{or, equivalently, if}\qquad
+ \det(D_z\ReturnMap^m-I)\ne0.
+\]
+Unless a period is specified, nondegeneracy refers to $T$. We write
+\[
+ \NondegPer{g}:=\{z\in S^gM:z\text{ is a nondegenerate periodic vector}\}.
+\]
+\end{definition}
+
+\begin{remark}[Nondegeneracy under iteration]\label{rem:iterates}
+By Definition~\ref{def:multipliers} and the identity
+$D_z\ReturnMap^m=(D_z\ReturnMap)^m$, nondegeneracy at $mT$
+is equivalent to
+\[
+ \lambda_1^m\ne1,\qquad \lambda_2^m\ne1.
+\]
+This implies nondegeneracy at $T$. The converse fails when both
+multipliers are $-1$, since the orbit is then nondegenerate at $T$
+but degenerate at $2T$.
+
+The orbit is nondegenerate at every iterate precisely when neither
+multiplier is a root of unity. This holds for every hyperbolic orbit.
+For an elliptic orbit it holds exactly when $\theta/(2\pi)$ is
+irrational. Indeed, if $\theta/(2\pi)=p/q$ in lowest terms, then
+\[
+ \lambda_1^m=e^{2\pi i mp/q},\qquad
+ \lambda_2^m=e^{-2\pi i mp/q}.
+\]
+Both equal $1$ precisely when $q$ divides $m$. In particular,
+a rationally elliptic orbit is nondegenerate at $T$ and first
+becomes degenerate at $qT$.
+\end{remark}
+
+For the openness argument in Lemma~\ref{lem:witness}, we need to
+continue a primitive orbit under perturbations of the metric.
+Nondegeneracy at $T$ suffices for this purpose. In
+Section~\ref{sec:fixed}, under the additional geometric hypotheses
+of Lemma~\ref{lem:interior-hyperbolic}, we obtain the stronger
+conclusion that every closed geodesic is hyperbolic.
+
+\subsubsection{Isolation of periodic orbits}
+What can we expect to be isolated in the full unit tangent bundle?
+If $\geoflow g{mT}(z)=z$, then for every $t\in\R$ the flow property gives
+\[
+ \begin{aligned}
+ \geoflow g{mT}(\geoflow gt(z))
+ &=\geoflow gt(\geoflow g{mT}(z))\\
+ &=\geoflow gt(z).
+ \end{aligned}
+\]
+Thus every point on the orbit of $z$ is fixed by the time-$mT$ map
+(Figure~\ref{fig:transverse-isolation}(a)). Differentiating at $t=0$ gives
+\[
+ D_z\geoflow g{mT}(X(z))=X(z).
+\]
+Since $X(z)\ne0$, the time map always has eigenvalue $1$ in the
+flow direction. Passing to a transverse disk removes this freedom
+to shift the initial point along the orbit.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/isolation}
+\caption{Fixed points of the time-$T$ map and of the Poincar\'e
+return map. (a) Every point $q$ of the periodic orbit $\Gamma$ is fixed
+by $\geoflow gT$. The arrows indicate the direction of the flow.
+(b) In the hyperbolic model $\ReturnMap(s,u)=(s/2,2u)$, the only fixed
+point of $\ReturnMap$ in the neighborhood $V\subset\Sigma$ is $z$.
+Each arrow joins a point $y$ (open circle) to its image
+$\ReturnMap(y)$ (filled circle).}
+\label{fig:transverse-isolation}
+\end{figure}
+
+On the disk, nondegeneracy at $mT$ makes $z$ an isolated solution
+of $\ReturnMap^m(y)=y$ by the implicit function theorem.
+Figure~\ref{fig:transverse-isolation}(b) illustrates this for $m=1$
+in a hyperbolic example. Hyperbolicity is unnecessary here.
+The return time of a fixed point of $\ReturnMap^m$ may be close
+to $mT$ without equaling it. In the full unit tangent bundle we
+ask instead which nearby points return at exactly $mT$.
+
+\begin{definition}[Isolation at a marked period]\label{def:isolation}
+A periodic vector $z\in S^gM$ of primitive period $T$ is
+\emph{isolated at the marked period $mT$} if there exists a
+neighborhood $U\subseteq S^gM$ of $z$ such that
+\[
+ U\cap\Fix(\geoflow g{mT})=U\cap\{\geoflow gt(z):t\in\R\}.
+\]
+\end{definition}
+
+The next lemma shows that nondegeneracy at $mT$ implies isolation
+in this sense. It also allows us to follow the orbit as the metric
+varies, with the marked period varying near $mT$.
+We identify each unit tangent bundle with $\Rays$ by sending a unit
+vector to its positive ray, and use $\geoflow ht$ also for the induced
+flow on this common space.
+
+\begin{lemma}[Persistence of nondegenerate periodic orbits]\label{lem:persistence}
+Let $g\in\Met^\infty(M)$\vadjust{\vbox to 0pt{\kern-\baselineskip
+  \hbox{\llap{\parbox[t]{\marginparwidth}{\raggedleft
+    \normalfont\sffamily\scriptsize\bfseries\color{red}%
+    Xinze is\\reviewing\\19 Dec 2026\\22:01 EST}%
+    \hspace{\marginparsep}}}\vss}} and let $z\in S^gM$ be a periodic vector
+of primitive period $T$. Fix an integer $m\geq1$ and suppose that
+$z$ is nondegenerate at the marked period $mT$.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item \textbf{\upshape Isolation.} The vector $z$ is isolated at $mT$.
+\item \textbf{\upshape Persistence.} There exist a neighborhood $\mathcal U$ of
+$g$ in $\Met^\infty(M)$, a transverse disk $\Sigma\subset\Rays$
+through $z$ and an open interval $J\subset(0,\infty)$ containing $mT$
+such that for every $h\in\mathcal U$ there is a unique pair
+$(z_h,T_h)\in\Sigma\times J$ satisfying
+\[
+ \geoflow h{T_h}(z_h)=z_h.
+\]
+The map $h\mapsto(z_h,T_h)$ is continuous and $(z_g,T_g)=(z,mT)$.
+\item \textbf{\upshape Nondegeneracy and hyperbolicity.} The vector $z_h$ is
+nondegenerate at $T_h$. If $z$ is hyperbolic, then so is $z_h$.
+\item \textbf{\upshape Continuity of orbital probabilities.} Let $\gamma_h$
+be the unit-speed closed $h$-geodesic with initial ray $z_h$ and
+marked period $T_h$. The maps
+\[
+ h\longmapsto\posorb{\gamma_h},\qquad
+ h\longmapsto\symorb{\gamma_h}
+\]
+are continuous from $\mathcal U$ to $\Prob(\Rays)$ in the weak topology.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+We first prove (ii). Choose a transverse disk through $z$ with
+local defining function $r$. The equation for a return to the disk
+at a time near $mT$ is
+\[
+ r(\geoflow ht(y))=0.
+\]
+At $(h,y,t)=(g,z,mT)$ the left side vanishes and its time derivative
+is nonzero by transversality. By continuous dependence for the
+geodesic equation, the flow and its first derivatives in $(y,t)$
+vary continuously with $h$ on compact time intervals. The implicit
+function theorem with $h$ as a parameter therefore gives a unique
+return time $\tau_h(y)$ near $mT$. Both $\tau_h$ and the return map
+\[
+ \ReturnMap_{h,mT}(y):=\geoflow h{\tau_h(y)}(y)
+\]
+depend continuously on $h$ in the $C^1$ topology near $z$.
+
+At $g$ the return near $mT$ is the $m$th iterate of the return
+$\ReturnMap$ near $T$. In disk coordinates set
+$F(h,y)=\ReturnMap_{h,mT}(y)-y$. Then
+\[
+ F(g,z)=0,\qquad
+ D_yF(g,z)=(D_z\ReturnMap)^m-I.
+\]
+The latter matrix is invertible by hypothesis. A second application
+of the implicit function theorem with parameters gives a unique
+nearby solution $z_h$ of $F(h,z_h)=0$, continuous in $h$.
+Set $T_h=\tau_h(z_h)$. After shrinking the disk to $\Sigma$ and
+choosing $\mathcal U$ and $J$ sufficiently small, any pair
+$(y,t)\in\Sigma\times J$ with $\geoflow ht(y)=y$ must satisfy
+$t=\tau_h(y)$ and $F(h,y)=0$. This proves (ii).
+
+For (i), any point near $z$ fixed by $\geoflow g{mT}$ can be moved
+along its orbit for a short time to a point of $\Sigma$. This point
+is still fixed by $\geoflow g{mT}$, so it equals $z$ by (ii).
+Conversely, every point on the orbit of $z$ is fixed by $\geoflow g{mT}$.
+
+For (iii), $D_{z_h}\ReturnMap_{h,mT}$ converges to $(D_z\ReturnMap)^m$
+as $h\to g$. The latter has no eigenvalue equal to $1$ and, if
+$z$ is hyperbolic, no eigenvalue on the unit circle. Both exclusions
+persist after shrinking $\mathcal U$. Hyperbolicity at the marked
+period implies hyperbolicity at the primitive period, since every
+power of a multiplier of modulus one still has modulus one.
+
+For (iv), fix $h_0\in\mathcal U$ and $\varphi\in C(\Rays,\R)$.
+Rescaling time to $[0,1]$ gives, as $h\to h_0$,
+\[
+\begin{aligned}
+ \int_{\Rays}\varphi\,\dd\posorb{\gamma_h}
+ &=\frac1{T_h}\int_0^{T_h}\varphi(\geoflow ht(z_h))\,\dd t\\
+ &=\int_0^1\varphi(\geoflow h{sT_h}(z_h))\,\dd s\\
+ &\longrightarrow\int_0^1\varphi(\geoflow{h_0}{sT_{h_0}}(z_{h_0}))\,\dd s
+ =\int_{\Rays}\varphi\,\dd\posorb{\gamma_{h_0}}.
+\end{aligned}
+\]
+Indeed, (ii) and continuous dependence of the flow give uniform
+convergence of the integrands on $[0,1]$. Applying the same argument
+to $\varphi\circ R$ and using \eqref{eq:orbits} proves weak continuity
+of the symmetrized probabilities.
+\end{proof}
+
+\ifdim\dimexpr\pagegoal-\pagetotal\relax<19\baselineskip\newpage\fi
+To test nondegeneracy under a change of curvature, we express the
+linearized return in terms of the scalar Jacobi equation. The
+boundary conditions depend on whether parallel transport preserves
+or reverses the normal direction.
+
+\begin{lemma}[Normal holonomy and degeneracy]\label{lem:holonomy}
+Let $\gamma$ be a unit-speed closed $g$-geodesic of primitive
+period $T$, let $z=(\gamma(0),\dot\gamma(0))$ and let $\ReturnMap$
+be the return map near $T$. Choose a parallel unit normal $N(t)$
+along $\gamma$ on $\R$ and define the normal holonomy
+$\varepsilon\in\{1,-1\}$ by $N(T)=\varepsilon N(0)$.
+For every integer $m\geq1$, the return at $mT$ is degenerate
+if and only if the equation
+\[
+ j''(t)+K_g(\gamma(t))j(t)=0
+\]
+admits a nonzero solution satisfying
+\[
+ \begin{pmatrix}j(mT)\\ j'(mT)\end{pmatrix}
+ =\varepsilon^m\begin{pmatrix}j(0)\\ j'(0)\end{pmatrix}.
+\]
+\end{lemma}
+\begin{proof}
+A variation of the initial unit vector gives a Jacobi field $J$
+along $\gamma$. Since the varied geodesics have unit speed,
+$\langle\nabla_tJ,\dot\gamma\rangle_g=0$. Thus
+$J=c\dot\gamma+jN$ for a constant $c$, and $j$ satisfies the
+scalar equation above. Conversely, the initial data
+$J(0)=c\dot\gamma(0)+j(0)N(0)$ and $\nabla_tJ(0)=j'(0)N(0)$
+describe all variations of the initial unit vector.
+Quotienting by the flow direction removes precisely the term
+$c\dot\gamma$. Hence $(j(0),j'(0))$ gives coordinates on the
+tangent space of a transverse disk at $z$.
+
+Differentiating $\ReturnMap(y)=\geoflow g{\tau(y)}y$ at $z$ gives
+the derivative of the time-$T$ map plus a term in the flow
+direction arising from $\dd\tau$. This term disappears in the
+quotient. Let $A$ send the scalar data at $0$ to those at $T$
+in the parallel frame. To express the final data in the initial
+frame we must multiply both components by $\varepsilon$. Thus
+$D_z\ReturnMap$ is represented by $\varepsilon A$.
+Since $K_g\circ\gamma$ is $T$-periodic, $A^m$ propagates the
+scalar data to $mT$. Consequently
+\[
+ \det(D_z\ReturnMap^m-I)=0
+ \quad\Longleftrightarrow\quad
+ A^m v=\varepsilon^m v\quad\text{for some }v\in\R^2\setminus\{0\}.
+\]
+Taking $v=(j(0),j'(0))^{\mathsf T}$ gives the stated equivalence.
+\end{proof}
+
+\begin{remark}[One-sided closed geodesics]\label{rem:holonomy}
+For a one-sided closed geodesic, $\varepsilon=-1$. The boundary
+conditions in Lemma~\ref{lem:holonomy} are therefore antiperiodic
+for odd $m$ and periodic for even $m$. The lift to the orientation
+double cover changes sheets after $T$ and first closes at $2T$.
+Its primitive return is conjugate to the second return downstairs.
+Thus a multiplier $-1$ downstairs gives a multiplier $1$ upstairs,
+so primitive nondegeneracy downstairs alone does not imply
+nondegeneracy of the lift.
+\end{remark}

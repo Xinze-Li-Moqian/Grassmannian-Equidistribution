@@ -1,0 +1,140 @@
+% Internal reading status. Use \reviewmarksfalse for a clean copy.
+\newif\ifreviewmarks
+\reviewmarksfalse
+\definecolor{ReviewGreen}{HTML}{187345}
+\newcommand{\reviewed}{%
+  \ifreviewmarks
+    \textcolor{ReviewGreen}{\normalfont\small\sffamily[Reviewed]}\enspace
+  \fi}
+
+% Real and complex numbers and named operators.
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\DeclareMathOperator{\Real}{\mathbf{Re}}
+\DeclareMathOperator{\Imag}{\mathbf{Im}}
+\DeclareMathOperator{\ev}{\mathbf{ev}}
+\DeclareMathOperator{\Met}{\mathbf{Met}}
+% Conformal structures on the fixed manifold, with no diffeomorphism quotient.
+\DeclareMathOperator{\Conf}{\mathbf{Conf}}
+\DeclareMathOperator{\Prob}{\mathbf{Prob}}
+\DeclareMathOperator{\Int}{\mathbf{Int}}
+\DeclareMathOperator{\supp}{\mathbf{supp}}
+\DeclareMathOperator{\Dist}{\mathbf{dist}}
+\DeclareMathOperator{\Sgn}{\mathbf{sgn}}
+\DeclareMathOperator{\Ker}{\mathbf{ker}}
+\DeclareMathOperator{\Tr}{\mathbf{tr}}
+\DeclareMathOperator*{\Det}{\mathbf{det}}
+
+% Riemannian geometry. \geoflow takes the metric first and the time second.
+\newcommand{\dd}{\mathrm{d}}                     % Upright differential
+% For a fixed metric the superscript may be suppressed.
+% Curvature tensor of the Levi-Civita connection, with sign fixed in the Jacobi equation.
+\newcommand{\CurvatureTensor}[1]{\operatorname{Rm}_{#1}}
+\newcommand{\FlowSymbol}{\Phi}
+\newcommand{\geoflow}[2]{\FlowSymbol^{#1}_{#2}}
+% Local Poincare return map on a transverse disk.
+\newcommand{\ReturnMap}{\Xi}
+
+% Arclength on a parametrized curve, of mass \Len g(\gamma) with
+% multiplicity. Divide by this length for the probability element.
+% \Len also acts on free homotopy classes and geodesic currents.
+\newcommand{\Len}[1]{\mathrm{L}_{#1}}
+\newcommand{\LengthElement}[1]{\dd\Len{#1}}
+\newcommand{\LengthProbElement}[1]{\dd\bar{\mathrm{L}}_{#1}}
+
+% Area on M, of mass \Ar g. Division by \Ar g gives probability area.
+\newcommand{\Ar}[1]{\mathrm{A}_{#1}}
+\newcommand{\areaform}[1]{\dd\Ar{#1}}
+\newcommand{\AreaProbElement}[1]{\dd\bar{\mathrm{A}}_{#1}}
+
+% Orbits in S^gM. The two lifts of arclength are averaged, of total
+% mass \Len g(\gamma). Both probabilities divide by the traversed length.
+\newcommand{\posorbmeas}[1]{\nu_{#1}^{+}}
+\newcommand{\orbmeas}[1]{\nu_{#1}}
+\newcommand{\symorb}[1]{\bar{\nu}_{#1}}
+\newcommand{\posorb}[1]{\bar{\nu}_{#1}^{+}}     % Given orientation only
+\newcommand{\sym}{\operatorname{Sym}}
+
+% Probabilities on S^gM from the first N orbits, weighted by length.
+% Divide the summed orbital measures by the total traversed length.
+\newcommand{\OrientedAverage}[1]{\bar{\mu}_{#1}^{+}}
+\newcommand{\SymAverage}[1]{\bar{\mu}_{#1}}
+
+% Liouville measure on S^gM has mass 2\pi\Ar g. Divide by it for probability.
+\newcommand{\Liouville}[1]{\mu_{#1}}
+\newcommand{\LiouvilleProb}[1]{\bar{\mu}_{#1}}
+\newcommand{\push}{_{\#}}
+% Weak convergence of measures and the weak-star topology on a dual.
+% Ordinary superscript * denotes a dual space or a pullback.
+\newcommand{\weak}{\rightharpoonup}
+\newcommand{\weakstar}{weak-\ensuremath{\star}}
+
+% Currents on ideal endpoint pairs. A superscript + keeps the order.
+% The Liouville current comes from \Liouville g/(2\pi), of mass \Ar g on S^gM.
+\newcommand{\LiouvilleCurrent}[1]{\mathcal{L}_{#1}}
+\newcommand{\CountingCurrent}[1]{\eta_{#1}}
+
+% Positive multipliers and their orbit through a representative metric.
+\newcommand{\ConfFactors}[1]{C^\infty(#1,\R_{>0})}
+\newcommand{\ConfClass}[1]{[#1]}
+% These metrics retain the infinite jet of the representative on the given set.
+\newcommand{\ConfClassJets}[2]{\ConfClass{#1}_{#2}}
+\newcommand{\InfiniteJet}[1]{j^\infty_{#1}}
+% The following sets depend only on the class, not on its representative.
+% Relative interior of the metrics without conjugate points, and closable rays.
+\newcommand{\IntN}[1]{\mathcal O_{\ConfClass{#1}}}
+\newcommand{\ClosingRays}[1]{\mathcal D_{\ConfClass{#1}}}
+
+% Metric regions, invariant measures and dynamical notation.
+\newcommand{\Conj}{\mathcal C}
+\newcommand{\Noc}{\mathcal N}
+\newcommand{\Kset}{\mathcal K}
+\newcommand{\Iev}{\mathcal I^{\mathrm{ev}}}
+\newcommand{\Orb}{\mathcal Z}
+\newcommand{\Rays}{\mathbb P_+TM}
+\newcommand{\periodic}{\operatorname{Per}}
+% Periodic unit vectors nondegenerate at their primitive period and their closure in the unit bundle.
+\newcommand{\NondegPer}[1]{\periodic_{\mathrm{nd}}(#1)}
+\newcommand{\NondegClosure}[1]{\overline{\NondegPer{#1}}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\dif}{\mathcal D'}
+\newcommand{\inj}{\operatorname{inj}}
+\newcommand{\wc}{\mathcal G}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\aiheading}[1]{#1\texorpdfstring{\quad{\normalfont\small(Fully AI-generated)}}{}}
+
+% Invariant probabilities and the prescribed area projection on S^gM.
+\newcommand{\InvProb}{\mathcal I}
+\newcommand{\AreaLifts}{\mathcal P}
+% Positive rays and radial changes of the unit bundle.
+\newcommand{\radial}[2]{\rho_{#1,#2}}
+% Mod-two boundaries with the flat topology, mass and p-widths.
+\newcommand{\Boundaries}{\mathcal Z_1^0(M;\mathbb Z_2)}
+% Flat norm on chains modulo two, computed with the indicated metric.
+\newcommand{\FlatNorm}[1]{\mathcal F_{#1}}
+\newcommand{\Mass}[1]{\mathbf M_{#1}}
+\newcommand{\Width}[1]{\omega_{#1}}
+\newcommand{\SweepClass}{\bar\lambda}
+
+% Strict single-test conditions, their countable intersection, and the common residual set.
+\newcommand{\AdmissibleSet}[2]{\mathcal A_{#1,#2}}
+\newcommand{\BaseSet}{\mathcal A}
+\newcommand{\CommonSet}{\mathcal R}
+
+% Identification with positive rays and marked-period isolation.
+\newcommand{\raymap}[1]{\iota_{#1}}
+\newcommand{\Isolated}[1]{D_{#1}}
+\newcommand{\IsoClosure}[1]{E_{#1}}
+% The open conditions giving simultaneous orbit approximation.
+\newcommand{\OrbitOpen}[1]{\mathcal B_{#1}}
+
+% Angular projections and the two shifts of the geodesic vector field.
+\newcommand{\ModeProj}[1]{\Pi_{#1}}
+\newcommand{\ShiftUp}{\eta_+}
+\newcommand{\ShiftDown}{\eta_-}
+% Ordered short-arc crossings and the endpoint maps to currents.
+\newcommand{\CrossPairs}[1]{E_{#1}^{\times}}
+\newcommand{\EndpointMap}[1]{J_{#1}}
+\newcommand{\OrientedMap}[1]{J_{#1}^{+}}

@@ -1,0 +1,8 @@
+Unused Lean compiler implementation Grassmannian.DiscreteDrift.drift._unsafe_rec is not a proof root. isUnsafe=false isPartial=true
+1943 new declarations from 119 modules. Excluding #[Grassmannian.theorem13_via_liStaffa, Grassmannian.Surfaces.Alternative.genericNondegeneratePeriods, Grassmannian.theorem13_via_genericJets]
+Fresh environment. 96877 constants, axioms #[propext, Classical.choice, Quot.sound]
+kernel accepted Grassmannian.Surface.smoothTest_indi s
+kernel accepted _private.Grassmannian.Paper.Theorem_1_3.Alternative.NoWidth.LocalIntegral.0.Grassmannian.NoWidth.termIB
+PASS. No registered input, partial definition or nonstandard axiom in replay.
+
+PASS. Every accepted name matches the independent dependency register.

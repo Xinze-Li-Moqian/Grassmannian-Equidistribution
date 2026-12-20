@@ -1,59 +1,150 @@
 \subsection{The volume spectrum}\label{sec:widths}
 
-We need a sequence of critical lengths whose leading growth detects
-the area of the surface. We recall the continuous definition of
-the mod-two widths in \cite[Section~2.1]{CM}. Write $\Boundaries$
-for the component of zero in the space of integral one-cycles
-modulo two with the flat topology. Its elements are boundaries
-of two-chains modulo two. The flat norm of a cycle is the infimum
-of $\Mass g(R)+\Mass g(S)$ over decompositions $R+\partial S$ of
-the cycle, with $\Mass g$ denoting mass. Thus filling a small
-region can make two cycles close even when their lengths differ.
+In Section~\ref{sec:selection} we vary a metric within its conformal
+class. We need a quantity that varies continuously with the metric,
+is realized by lengths of closed geodesics and, after normalization,
+detects the area of the surface. The volume spectrum provides a
+sequence of such quantities. We use the continuous formulation of
+the widths in \cite[Section~2.1]{CM}.
 
-The first cohomology of this component with $\mathbb Z_2$
-coefficients has a single nonzero class $\SweepClass$
-\cite[Section~2.1]{CM}. It detects a loop of boundaries sweeping
-out the fundamental class of $M$ modulo two.
+\subsubsection{Cycles and fillings}
+The boundary of a region can split into several curves or change
+topology as the region grows. We treat the whole boundary as a
+single cycle. With coefficients in $\mathbb Z_2$, two copies of
+the same arc cancel and no choice of orientation is needed.
 
-\begin{definition}[Sweepouts and widths]\label{def:width}
-For an integer $p\ge1$ a $p$-sweepout is a flat-continuous map
-$\Phi:X\to\Boundaries$ from a finite cubical subcomplex of a
-subdivided cube such that $\Phi^*(\SweepClass^p)\ne0$ in
-$H^p(X;\mathbb Z_2)$, where the power denotes cup product.
-For the width we admit only sweepouts with no concentration of mass,
-meaning that their mass measures satisfy
+An integral one-cycle modulo two is a rectifiable one-chain of
+finite mass with coefficients in $\mathbb Z_2$ and zero boundary.
+Its mass $\Mass g(C)$ is the integral of its reduced multiplicity
+against one-dimensional Hausdorff measure on the rectifiable set, and $\|C\|_g$ denotes the
+corresponding measure on $M$. We compare two cycles by the flat
+norm of their difference,
 \[
- \lim_{r\downarrow0}\ \sup_{x\in X,\,y\in M}
-                \|\Phi(x)\|_g(B_g(y,r))=0.
+ \FlatNorm g(C_1-C_2)
+ =\inf_{C_1-C_2=B+\partial S}\bigl(\Mass g(B)+\Mass g(S)\bigr),
 \]
-The volume spectrum is the sequence of numbers
+where $B$ and $S$ are integral chains modulo two of dimensions
+one and two, respectively. In particular, for regions $E,F$ of
+finite perimeter,
 \[
- \Width p(g)=\inf_{\Phi}\ \sup_{x\in X}\Mass g(\Phi(x)),
+ \FlatNorm g(\partial E-\partial F)
+ \leq \Mass g(E\mathbin{\triangle}F).
 \]
-where both the domain and the admissible map vary.
+Thus boundaries vary continuously in the flat topology when the
+area of the symmetric difference tends to zero, even if their
+lengths do not converge.
+
+We work in the component $\Boundaries$ of the zero cycle for
+this topology. It consists of the boundaries of two-chains modulo
+two. Indeed, a sufficiently small flat cycle bounds, so the homology
+class is locally constant. Conversely, a filling can be cut by
+successive sublevel sets of a Morse function, joining its boundary
+to zero in the flat topology \cite[Claims~5.2--5.3]{MNcycles}. Both the empty set and the whole surface
+have zero boundary, and a path between them gives a loop of cycles.
+
+\subsubsection{Sweepouts}
+To distinguish a loop that sweeps out the surface from one that
+contracts to zero, we use the unique nonzero class
+\[
+ \SweepClass\in H^1(\Boundaries;\mathbb Z_2).
+\]
+Indeed, the Almgren isomorphism identifies
+$\pi_1(\Boundaries,0)$ with $H_2(M;\mathbb Z_2)=\mathbb Z_2$
+\cite[Section~2.5]{LMN}. The fundamental class exists even when
+$M$ is nonorientable. A loop based at zero can be lifted uniquely
+to a continuous path of fillings starting at the empty set.
+The class $\SweepClass$ evaluates to one on the loop precisely
+when the final filling is all of $M$
+\cite[Theorem~5.1 and Claim~5.2]{MNcycles}. For example, the
+boundaries of the sublevel sets of a Morse function give such a
+loop as the level runs from below the minimum to above the maximum.
+
+To impose a higher dimensional condition we take cup powers of
+this same class. In what follows $X$ is a finite cubical subcomplex
+of a subdivided cube, and cohomology has coefficients in $\mathbb Z_2$.
+
+\begin{definition}[Sweepouts]\label{def:sweepout}
+For a positive integer $p$, a \emph{$p$-sweepout} is a continuous
+map $\Psi:X\to\Boundaries$ in the flat topology such that
+\[
+ \Psi^*(\SweepClass^p)=(\Psi^*\SweepClass)^p\ne0
+ \quad\text{in }H^p(X;\mathbb Z_2).
+\]
 \end{definition}
 
-\begin{theorem}[Surface widths]\label{thm:widths}
-For every closed connected smooth Riemannian surface $(M,g)$,
-possibly nonorientable, the widths of Definition~\ref{def:width}
-satisfy the following assertions.
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
-\item For every integer $p\ge1$, $\Width p$ is continuous in the
-$C^0$ topology on metrics \cite[Lemma~2.4]{CM}.
-\item For each $p\ge1$ there are finitely many distinct primitive
-closed $g$-geodesics $\gamma_i$ and positive integers $m_i$ with
+For $p=1$ some loop in $X$ must pair nontrivially with $\Psi^*\SweepClass$.
+For general $p$ the cup power must evaluate nontrivially on some
+$p$-dimensional homology class in $X$. Merely adding unused
+parameters to a one-dimensional family cannot achieve this for
+$p>1$, since the pullback would factor through a space with
+vanishing $p$th cohomology.
+
+\subsubsection{The min--max value}
+Flat continuity alone gives little control over how much length
+a cycle carries in a small ball. We impose a uniform condition
+over all parameters and all centers.
+
+\begin{definition}[Admissible sweepouts and widths]\label{def:width}
+A $p$-sweepout $\Psi$ is admissible if it has \emph{no concentration
+of mass}, that is, if
 \[
-             \Width p(g)=\sum_{i=1}^N m_i\Len g(\gamma_i)
+ \lim_{r\downarrow0}\ \sup_{x\in X,\,y\in M}
+             \|\Psi(x)\|_g(B_g(y,r))=0.
 \]
-\textup{(Chodosh--Mantoulidis \cite[Theorem~1.2]{CM})}.
-\item There is a universal $c>0$ such that
-\begin{equation}\label{eq:weyl}
-              \lim_{p\to\infty}\frac{\Width p(g)}{\sqrt{p\Ar g}}=c
-\end{equation}
-\textup{(Liokumovich--Marques--Neves \cite[Theorem~1.1]{LMN})}.
-\end{enumerate}
+The \emph{$p$-width} of $(M,g)$ is
+\[
+ \Width p(g)=\inf_{(X,\Psi)}\ \sup_{x\in X}\Mass g(\Psi(x)),
+\]
+where the infimum ranges over all admissible $p$-sweepouts and
+their parameter spaces. The sequence $(\Width p(g))_{p\geq1}$
+is the \emph{volume spectrum}.
+\end{definition}
+
+Within each family we measure the largest length in the sense of
+a supremum. We then minimize this upper bound over all families
+detecting the prescribed cup power. The definition requires
+neither an optimal family nor a slice attaining its supremum.
+
+\subsubsection{Widths on a surface}
+All three results below apply to closed connected smooth surfaces,
+including nonorientable ones.
+
+\begin{theorem}[Continuity of widths {\cite[Lemma~2.4]{CM}}]\label{thm:widths}
+For each positive integer $p$, the map $g\mapsto\Width p(g)$ on
+$\Met^\infty(M)$ is continuous in the $C^0$ topology.
 \end{theorem}
-The fundamental class modulo two exists also on a nonorientable
-surface. We use the Weyl law at two fixed metrics.
-Neither a rate of convergence nor a continuous choice of the
-realizing geodesics is required.
+
+\begin{theorem}[Chodosh--Mantoulidis {\cite[Theorem~1.2]{CM}}]\label{thm:width-realization}
+For every smooth metric $g$ on $M$ and every positive integer $p$
+there are finitely many distinct primitive closed $g$-geodesics
+$\gamma_1,\ldots,\gamma_N$ and positive integers $m_1,\ldots,m_N$
+such that
+\[
+ \Width p(g)=\sum_{i=1}^N m_i\Len g(\gamma_i).
+\]
+\end{theorem}
+
+The integers here count multiplicities in a sum of lengths.
+They are not reduced modulo two.
+
+\begin{theorem}[Weyl law, Liokumovich--Marques--Neves {\cite[Theorem~1.1]{LMN}}]\label{thm:weyl}
+There is a universal constant $c>0$ such that for every smooth
+metric $g$ on $M$,
+\begin{equation}\label{eq:weyl}
+ \lim_{p\to\infty}\frac{\Width p(g)}{\sqrt{p\Ar g}}=c.
+\end{equation}
+\end{theorem}
+
+The factor $\sqrt{\Ar g}$ converts area to a length scale.
+The Weyl law says that after division by this scale the leading
+growth is the same for every metric. In particular, for a fixed
+conformal path $g_t=e^{2t\varphi}g$, $0\leq t\leq b$, we have
+\[
+ \lim_{p\to\infty}
+ \frac{\Width p(g_b)/\sqrt{\Ar{g_b}}}{\Width p(g)/\sqrt{\Ar g}}=1.
+\]
+Only the two endpoint metrics enter this limit. In
+Section~\ref{sec:base-test} continuity is used along the entire
+path, while the realization theorem is applied separately at each
+interior parameter. We need neither uniform Weyl asymptotics along
+the path nor a continuous choice of realizing geodesics.

@@ -1,0 +1,5 @@
+'Grassmannian.Surfaces.Alternative.Torus.exists_singular_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Grassmannian.Surfaces.Alternative.Torus.singular_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grassmannian.Surfaces.Alternative.Torus.central_rank_loss' depends on axioms: [propext, Classical.choice, Quot.sound]

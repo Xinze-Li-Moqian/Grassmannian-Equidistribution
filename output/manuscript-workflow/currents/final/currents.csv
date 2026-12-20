@@ -1,0 +1,64 @@
+﻿source,unit,line,macro,argument,object,context
+sections/01-introduction/20-outline.tex,U003,82,CountingCurrent,c_n,计数流,weighted counting currents $w_n\CountingCurrent{c_n}$ converge
+sections/01-introduction/20-outline.tex,U003,83,LiouvilleCurrent,g,端点流,to the Liouville current $\LiouvilleCurrent{g}$
+sections/05-currents/10-currents.tex,U017,97,CountingCurrent,c,计数流,\CountingCurrent{c}
+sections/05-currents/10-currents.tex,U017,105,CountingCurrent,c^m,计数流,\CountingCurrent{c^m}=m\CountingCurrent{c}.
+sections/05-currents/10-currents.tex,U017,105,CountingCurrent,c,计数流,\CountingCurrent{c^m}=m\CountingCurrent{c}.
+sections/05-currents/10-currents.tex,U017,128,CountingCurrent,c,计数流,\CountingCurrent{c}
+sections/05-currents/10-currents.tex,U017,135,CountingCurrent,c^m,计数流,"i(\CountingCurrent{c^m},\CountingCurrent{c^m})"
+sections/05-currents/10-currents.tex,U017,135,CountingCurrent,c^m,计数流,"i(\CountingCurrent{c^m},\CountingCurrent{c^m})"
+sections/05-currents/10-currents.tex,U017,136,CountingCurrent,c,计数流,"=m^2 i(\CountingCurrent{c},\CountingCurrent{c})."
+sections/05-currents/10-currents.tex,U017,136,CountingCurrent,c,计数流,"=m^2 i(\CountingCurrent{c},\CountingCurrent{c})."
+sections/05-currents/10-currents.tex,U017,145,CountingCurrent,c,计数流,$w\CountingCurrent{c}$ with $w>0$ are dense and that $i$ is
+sections/05-currents/10-currents.tex,U017,167,CountingCurrent,c,计数流,J\CountingCurrent{c}
+sections/05-currents/10-currents.tex,U017,168,CountingCurrent,\widehat c,计数流,=\CountingCurrent{\widehat c}+\tau_*\CountingCurrent{\widehat c}.
+sections/05-currents/10-currents.tex,U017,168,CountingCurrent,\widehat c,计数流,=\CountingCurrent{\widehat c}+\tau_*\CountingCurrent{\widehat c}.
+sections/05-currents/10-currents.tex,U017,180,CountingCurrent,\widehat c_n,计数流,$w_n\CountingCurrent{\widehat c_n}\rightharpoonup J\alpha$.
+sections/05-currents/10-currents.tex,U017,183,CountingCurrent,c_n,计数流,J\left(\frac{w_n}{2}\CountingCurrent{c_n}\right)
+sections/05-currents/10-currents.tex,U017,184,CountingCurrent,\widehat c_n,计数流,=\frac{w_n}{2}\bigl(\CountingCurrent{\widehat c_n}
+sections/05-currents/10-currents.tex,U017,185,CountingCurrent,\widehat c_n,计数流,+\tau_*\CountingCurrent{\widehat c_n}\bigr)
+sections/05-currents/10-currents.tex,U017,189,CountingCurrent,c_n,计数流,$(w_n/2)\CountingCurrent{c_n}\rightharpoonup\alpha$ downstairs.
+sections/05-currents/20-liouville-current.tex,U018,76,CountingCurrent,c,计数流,We seek a current whose intersection with $\CountingCurrent{c}$
+sections/05-currents/20-liouville-current.tex,U018,88,LiouvilleCurrent,g,端点流,The \emph{Liouville current} $\LiouvilleCurrent{g}$ is the measure
+sections/05-currents/20-liouville-current.tex,U018,100,LiouvilleCurrent,g,端点流,In transverse coordinates we write $\dd\LiouvilleCurrent{g}$ for
+sections/05-currents/20-liouville-current.tex,U018,106,LiouvilleCurrent,g,端点流,\dd\LiouvilleCurrent{g}
+sections/05-currents/20-liouville-current.tex,U018,117,CountingCurrent,c,计数流,"For $i(\CountingCurrent{c},\LiouvilleCurrent{g})$, integrate"
+sections/05-currents/20-liouville-current.tex,U018,117,LiouvilleCurrent,g,端点流,"For $i(\CountingCurrent{c},\LiouvilleCurrent{g})$, integrate"
+sections/05-currents/20-liouville-current.tex,U018,124,LiouvilleCurrent,g,端点流,"For $i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})$, integrate instead"
+sections/05-currents/20-liouville-current.tex,U018,124,LiouvilleCurrent,g,端点流,"For $i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})$, integrate instead"
+sections/05-currents/20-liouville-current.tex,U018,128,CountingCurrent,c,计数流,"i(\CountingCurrent{c},\LiouvilleCurrent{g})=\frac2\pi\Len{g}(c),\qquad"
+sections/05-currents/20-liouville-current.tex,U018,128,LiouvilleCurrent,g,端点流,"i(\CountingCurrent{c},\LiouvilleCurrent{g})=\frac2\pi\Len{g}(c),\qquad"
+sections/05-currents/20-liouville-current.tex,U018,129,LiouvilleCurrent,g,端点流,"i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})=\frac2\pi\Ar{g}."
+sections/05-currents/20-liouville-current.tex,U018,129,LiouvilleCurrent,g,端点流,"i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})=\frac2\pi\Ar{g}."
+sections/05-currents/20-liouville-current.tex,U018,133,LiouvilleCurrent,g,端点流,"$(\pi/2)\LiouvilleCurrent{g}$, so that intersection gives marked"
+sections/05-currents/20-liouville-current.tex,U018,138,LiouvilleCurrent,g,端点流,"\Len{g}(\alpha)=\frac{\pi}{2}i(\alpha,\LiouvilleCurrent{g})."
+sections/05-currents/20-liouville-current.tex,U018,140,CountingCurrent,c,计数流,"In particular, $\Len{g}(\CountingCurrent{c})=\Len{g}(c)$ and"
+sections/05-currents/20-liouville-current.tex,U018,141,LiouvilleCurrent,g,端点流,$\Len{g}(\LiouvilleCurrent{g})=\Ar{g}$.
+sections/05-currents/20-liouville-current.tex,U018,146,LiouvilleCurrent,g,端点流,"\Len{h}(\LiouvilleCurrent{g})\leq\frac1{2\pi}\int_{S^gM}|v|_h\,\dd\Liouville{g}(x,v)."
+sections/05-currents/20-liouville-current.tex,U018,150,LiouvilleCurrent,g,端点流,"\Len{h}(\LiouvilleCurrent{g})\leq\int_M e^f\,\dd\Ar{g}."
+sections/05-currents/20-liouville-current.tex,U018,165,LiouvilleCurrent,g,端点流,"$i(\LiouvilleCurrent{g},\LiouvilleCurrent{h})$ from above, since over a"
+sections/05-currents/20-liouville-current.tex,U018,165,LiouvilleCurrent,h,端点流,"$i(\LiouvilleCurrent{g},\LiouvilleCurrent{h})$ from above, since over a"
+sections/05-currents/30-angular-rigidity.tex,U019,6,CountingCurrent,c_n,计数流,"w_n\CountingCurrent{c_n}\rightharpoonup\LiouvilleCurrent{g},\qquad"
+sections/05-currents/30-angular-rigidity.tex,U019,6,LiouvilleCurrent,g,端点流,"w_n\CountingCurrent{c_n}\rightharpoonup\LiouvilleCurrent{g},\qquad"
+sections/05-currents/30-angular-rigidity.tex,U019,36,CountingCurrent,c_n,计数流,"axes is free, $i(\CountingCurrent{c_n},\CountingCurrent{c_n})$"
+sections/05-currents/30-angular-rigidity.tex,U019,36,CountingCurrent,c_n,计数流,"axes is free, $i(\CountingCurrent{c_n},\CountingCurrent{c_n})$"
+sections/05-currents/30-angular-rigidity.tex,U019,76,CountingCurrent,c_n,计数流,"s^2w_n^2 i(\CountingCurrent{c_n},\CountingCurrent{c_n})"
+sections/05-currents/30-angular-rigidity.tex,U019,76,CountingCurrent,c_n,计数流,"s^2w_n^2 i(\CountingCurrent{c_n},\CountingCurrent{c_n})"
+sections/05-currents/30-angular-rigidity.tex,U019,81,CountingCurrent,c_n,计数流,"w_n^2 i(\CountingCurrent{c_n},\CountingCurrent{c_n})"
+sections/05-currents/30-angular-rigidity.tex,U019,81,CountingCurrent,c_n,计数流,"w_n^2 i(\CountingCurrent{c_n},\CountingCurrent{c_n})"
+sections/05-currents/30-angular-rigidity.tex,U019,82,CountingCurrent,c_n,计数流,"=i(w_n\CountingCurrent{c_n},w_n\CountingCurrent{c_n})"
+sections/05-currents/30-angular-rigidity.tex,U019,82,CountingCurrent,c_n,计数流,"=i(w_n\CountingCurrent{c_n},w_n\CountingCurrent{c_n})"
+sections/05-currents/30-angular-rigidity.tex,U019,83,LiouvilleCurrent,g,端点流,"\longrightarrow i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})"
+sections/05-currents/30-angular-rigidity.tex,U019,83,LiouvilleCurrent,g,端点流,"\longrightarrow i(\LiouvilleCurrent{g},\LiouvilleCurrent{g})"
+sections/06-selection/00-opening.tex,U020,3,CountingCurrent,c_n,计数流,$w_n\CountingCurrent{c_n}\rightharpoonup\LiouvilleCurrent{g}$.
+sections/06-selection/00-opening.tex,U020,3,LiouvilleCurrent,g,端点流,$w_n\CountingCurrent{c_n}\rightharpoonup\LiouvilleCurrent{g}$.
+sections/06-selection/20-selection.tex,U022,4,LiouvilleCurrent,g,端点流,weighted counting currents converging to $\LiouvilleCurrent{g}$.
+sections/06-selection/20-selection.tex,U022,20,CountingCurrent,c_n,计数流,w_n\CountingCurrent{c_n}\rightharpoonup\LiouvilleCurrent{g}.
+sections/06-selection/20-selection.tex,U022,20,LiouvilleCurrent,g,端点流,w_n\CountingCurrent{c_n}\rightharpoonup\LiouvilleCurrent{g}.
+sections/06-selection/20-selection.tex,U022,29,CountingCurrent,c_n,计数流,w_n\Len{g_t}(c_n)=\Len{g_t}(w_n\CountingCurrent{c_n})
+sections/06-selection/20-selection.tex,U022,30,LiouvilleCurrent,g,端点流,\longrightarrow\Len{g_t}(\LiouvilleCurrent{g})
+sections/06-selection/20-selection.tex,U022,33,LiouvilleCurrent,g,端点流,with $\Len{g}(\LiouvilleCurrent{g})=\Ar{g}$ at $t=0$
+sections/06-selection/20-selection.tex,U022,59,LiouvilleCurrent,g,端点流,Thus $w_n\Len{g_{t_n}}(c_n)\to\Len{g_a}(\LiouvilleCurrent{g})$
+sections/06-selection/20-selection.tex,U022,63,LiouvilleCurrent,g,端点流,"0\leq\Len{g_a}(\LiouvilleCurrent{g})-\int_M e^{a\cdot f}\,\dd\Ar{g}-|a|^2"
+sections/06-selection/20-selection.tex,U022,106,CountingCurrent,c_{n(m)},计数流,w_{n(m)}\CountingCurrent{c_{n(m)}}\rightharpoonup\LiouvilleCurrent{g}.
+sections/06-selection/20-selection.tex,U022,106,LiouvilleCurrent,g,端点流,w_{n(m)}\CountingCurrent{c_{n(m)}}\rightharpoonup\LiouvilleCurrent{g}.

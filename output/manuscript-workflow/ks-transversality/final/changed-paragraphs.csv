@@ -1,0 +1,1386 @@
+﻿unit,old_paragraph,old_source,old_lines,new_paragraph,new_source,new_lines,comparison,judgment,reason,old_text,new_text,prior_review
+U004,,sections/02-preliminaries/00-preliminaries.tex,,7,sections/02-preliminaries/00-preliminaries.tex,69–76,新增,定义,写明微分及线性对偶的两个基点。取一次形式说明点态对偶与整体拉回之间的关系。,,"We denote the differential of a smooth map $F\colon M\to N$ and its dual by
+\[
+ \dd F_x\colon T_xM\longrightarrow T_{F(x)}N,\qquad
+ (\dd F_x)^*\colon T_{F(x)}^*N\longrightarrow T_x^*M.
+\]
+For flows and return maps we use $D$ for the linearization, as in
+$D_z\geoflow{g}{t}$. We write $F^*$ for pullback of forms and covariant
+tensors, so $(F^*\omega)_x=(\dd F_x)^*\omega_{F(x)}$ for a one-form $\omega$.",
+U004,,sections/02-preliminaries/00-preliminaries.tex,,8,sections/02-preliminaries/00-preliminaries.tex,78–84,新增,定义,测度前推只要 Borel 映射。非负 Borel 测试避免对非紧端点空间预设总质量有限。,,"For a Borel map $F\colon M\to N$ between topological spaces
+and a Borel measure $\mu$ on $M$, the pushforward $F_\#\mu$ is given by
+\[
+ (F_\#\mu)(A)=\mu(F^{-1}(A)),\qquad
+ \int_N f\,\dd(F_\#\mu)=\int_M(f\circ F)\,\dd\mu
+\]
+for Borel sets $A\subseteq N$ and nonnegative Borel functions $f$ on $N$.",
+U004,7,sections/02-preliminaries/00-preliminaries.tex,69–78,9,sections/02-preliminaries/00-preliminaries.tex,86–95,修订,分页,让定义 2.2 的页码和首行同时写入，防止标签提前一页。,"\begin{definition}[Equidistribution]\label{def:equidistribution}
+For a sequence $(\gamma_j)$ of nonconstant closed
+$g$-geodesics, set
+\begin{equation}\label{eq:averages}
+ \mu_N=\frac{\sum_{j=1}^N\orbmeas{\gamma_j}}
+             {\sum_{j=1}^N\Len{g}(\gamma_j)}.
+\end{equation}
+Each $\orbmeas{\gamma_j}$ in \eqref{eq:orbital} has mass
+$\Len{g}(\gamma_j)$, so $\mu_N$ is a probability. We allow
+self-intersections and count repeated traversals with multiplicity.","\begin{definition}[Equidistribution]\leavevmode\label{def:equidistribution}%
+For a sequence $(\gamma_j)$ of nonconstant closed
+$g$-geodesics, set
+\begin{equation}\label{eq:averages}
+ \mu_N=\frac{\sum_{j=1}^N\orbmeas{\gamma_j}}
+             {\sum_{j=1}^N\Len{g}(\gamma_j)}.
+\end{equation}
+Each $\orbmeas{\gamma_j}$ in \eqref{eq:orbital} has mass
+$\Len{g}(\gamma_j)$, so $\mu_N$ is a probability. We allow
+self-intersections and count repeated traversals with multiplicity.",用式 (1.3) 的质量解释分母，重走按次数，允许自交。
+U004,8,sections/02-preliminaries/00-preliminaries.tex,80–84,10,sections/02-preliminaries/00-preliminaries.tex,97–101,修订,记号,底面检验在 M 上进行。只有投影测度使用前推，丛上的收敛无需变动。,"We say that $(\gamma_j)$ is \emph{equidistributed on $M$} if
+$\pi_*\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$. We say that its
+symmetrized tangent lifts are \emph{equidistributed in $S^gM$} if
+$\mu_N\rightharpoonup\LiouvilleProb{g}$.
+\end{definition}","We say that $(\gamma_j)$ is \emph{equidistributed on $M$} if
+$\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$. We say that its
+symmetrized tangent lifts are \emph{equidistributed in $S^gM$} if
+$\mu_N\rightharpoonup\LiouvilleProb{g}$.
+\end{definition}",两个不同空间中的弱收敛条件并列，反演对称已在轨道测度中。
+U004,9,sections/02-preliminaries/00-preliminaries.tex,86–92,11,sections/02-preliminaries/00-preliminaries.tex,103–109,修订,记号,概率的投影是归一化面积，面积分母保持。,"\begin{samepage}
+\begin{remark}
+Since $\pi_*\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$\label{rem:equidistribution} by
+\eqref{eq:liouville}, projection in Theorem~\ref{thm:main}
+recovers the equidistribution result of Li--Staffa
+\cite[Theorem~1.1]{LiStaffa} and Liu--Liu \cite[Theorem~1.4]{LiuLiu}.
+\par\nopagebreak","\begin{samepage}
+\begin{remark}
+Since $\pi_\#\LiouvilleProb{g}=\dd\Ar{g}/\Ar{g}$\label{rem:equidistribution} by
+\eqref{eq:liouville}, projection in Theorem~\ref{thm:main}
+recovers the equidistribution result of Li--Staffa
+\cite[Theorem~1.1]{LiStaffa} and Liu--Liu \cite[Theorem~1.4]{LiuLiu}.
+\par\nopagebreak",由投影直接连到两篇底面均布文献，保留确切定理号。标签随首句，同页接下段。
+U004,11,sections/02-preliminaries/00-preliminaries.tex,104–118,13,sections/02-preliminaries/00-preliminaries.tex,121–135,修订,记号,整条时间映射、反演、底投影的作用对象都是概率，时间全称量词保持。,"\begin{samepage}
+\begin{definition}\label{def:admissible}\label{eq:conditions}
+For $g\in\Met^\infty(M)$ let $\mathcal P_g$ consist of all
+$\mu\in\Prob(S^gM)$ satisfying
+\begin{enumerate}[label=\textup{(\roman*)}, ref=(\roman*),
+                  leftmargin=*, nosep]
+  \item\label{eq:flow-invariance}
+    $(\geoflow{g}{t})_*\mu=\mu$ for all $t\in\R$,
+  \item\label{eq:reversal-invariance}
+    $R_*\mu=\mu$,
+  \item\label{eq:area-projection}
+    $\pi_*\mu=\dd\Ar{g}/\Ar{g}$.
+\end{enumerate}
+\end{definition}
+\end{samepage}","\begin{samepage}
+\begin{definition}\label{def:admissible}\label{eq:conditions}
+For $g\in\Met^\infty(M)$ let $\mathcal P_g$ consist of all
+$\mu\in\Prob(S^gM)$ satisfying
+\begin{enumerate}[label=\textup{(\roman*)}, ref=(\roman*),
+                  leftmargin=*, nosep]
+  \item\label{eq:flow-invariance}
+    $(\geoflow{g}{t})_\#\mu=\mu$ for all $t\in\R$,
+  \item\label{eq:reversal-invariance}
+    $R_\#\mu=\mu$,
+  \item\label{eq:area-projection}
+    $\pi_\#\mu=\dd\Ar{g}/\Ar{g}$.
+\end{enumerate}
+\end{definition}
+\end{samepage}",三项条件按原编号和别名并列，明确流不变对所有 t 成立。
+U004,13,sections/02-preliminaries/00-preliminaries.tex,122–132,15,sections/02-preliminaries/00-preliminaries.tex,139–152,修订,展开,两个等权原子投影到同一点，得到标记参数区间上弧长的像。保留重走和重复计数。,"Let $\gamma$ be a nonconstant closed $g$-geodesic parametrized by
+arclength. By periodicity and symmetrization, $\orbmeas{\gamma}$
+is invariant under the geodesic flow and reversal. By
+Lemma~\ref{lem:conjugate-open}, the two tangent lifts of $\gamma$
+either both lie in $\mathcal K_g$ or both miss it. Thus
+\eqref{eq:orbital} gives
+\begin{equation}\label{eq:orbital-conjugate}
+    \frac{\orbmeas{\gamma}(\mathcal K_g)}{\Len{g}(\gamma)}
+    =\mathbf 1_{\mathcal K_g}(z_\gamma),
+\end{equation}
+where $z_\gamma=(\gamma(0),\dot\gamma(0))$.","Let $\gamma\colon[0,\Len{g}(\gamma)]\to M$ be a nonconstant closed
+$g$-geodesic parametrized by arclength. Both point masses in
+\eqref{eq:orbital} project to $\delta_{\gamma(t)}$, so
+$\pi_\#\orbmeas{\gamma}=\gamma_\#(\dd t)$. Periodicity and
+symmetrization give invariance of $\orbmeas{\gamma}$ under the
+geodesic flow and reversal. By
+Lemma~\ref{lem:conjugate-open}, the two tangent lifts of $\gamma$
+either both lie in $\mathcal K_g$ or both miss it. Thus
+\eqref{eq:orbital} gives
+\begin{equation}\label{eq:orbital-conjugate}
+    \frac{\orbmeas{\gamma}(\mathcal K_g)}{\Len{g}(\gamma)}
+    =\mathbf 1_{\mathcal K_g}(z_\gamma),
+\end{equation}
+where $z_\gamma=(\gamma(0),\dot\gamma(0))$.",两个方向的轨道同时全在或全不在 K 中，因此得到 (2.2) 的指示函数。
+U004,14,sections/02-preliminaries/00-preliminaries.tex,134–142,16,sections/02-preliminaries/00-preliminaries.tex,154–163,修订,方向,先由变动单位切丛送回固定参考丛，在同一空间判定弱收敛。,"When varying the metric, we fix a reference metric $g_*$ and
+identify $S^{g_*}M$ with $S^gM$ by the radial map
+\[
+ \rho_g(x,v)=\left(x,\frac{v}{|v|_g}\right).
+\]
+Weak convergence of measures on varying unit tangent bundles is
+understood after pushforward to $S^{g_*}M$ by the corresponding
+inverse radial maps (Figure~\ref{fig:radial}). We fix a metric $d_w$
+inducing the weak topology on $\Prob(S^{g_*}M)$.","When varying the metric, we fix a reference metric $g_*$ and
+identify $S^{g_*}M$ with $S^gM$ by the radial map
+\[
+ \rho_g(x,v)=\left(x,\frac{v}{|v|_g}\right).
+\]
+We compare measures on varying bundles by sending a measure
+$\nu$ on $S^gM$ to $(\rho_g^{-1})_\#\nu$ on $S^{g_*}M$
+(Figure~\ref{fig:radial}). We use this identification for weak
+convergence and fix a metric $d_w$ inducing the weak topology
+on $\Prob(S^{g_*}M)$.",ρ 从参考束指向变动束，比较时用其逆推前，距离取在参考束上的概率空间。
+U004,16,sections/02-preliminaries/00-preliminaries.tex,155–159,18,sections/02-preliminaries/00-preliminaries.tex,176–180,修订,记号,两端先投影到底面。保持有限测度假设和相应流不变性。,"\begin{lemma}[Weak limits and closed graph]\label{lem:closed-graph}
+Suppose $g_j\to g$ smoothly and finite measures $\nu_j$ on $S^{g_j}M$
+converge weakly to $\nu$ on $S^gM$. Then $\pi_*\nu_j\rightharpoonup\pi_*\nu$,
+and invariance under the respective geodesic flows and under reversal
+passes to the limit.","\begin{lemma}[Weak limits and closed graph]\label{lem:closed-graph}
+Suppose $g_j\to g$ smoothly and finite measures $\nu_j$ on $S^{g_j}M$
+converge weakly to $\nu$ on $S^gM$. Then $\pi_\#\nu_j\rightharpoonup\pi_\#\nu$,
+and invariance under the respective geodesic flows and under reversal
+passes to the limit.",固定光滑收敛与有限测度的弱收敛假设，未要求所有时间上一致收敛。
+U004,19,sections/02-preliminaries/00-preliminaries.tex,182–188,21,sections/02-preliminaries/00-preliminaries.tex,203–209,修订,记号,紧性取子列极限时保持底面概率与对称性。,"Suppose now that $(\gamma_j)$ is equidistributed on $M$.
+Each $\mu_N$ in \eqref{eq:averages} is invariant under the flow
+and reversal, and $\pi_*\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$,
+so every weak limit of a subsequence belongs to $\mathcal P_g$
+by Lemma~\ref{lem:closed-graph}.
+If $\mathcal P_g=\{\LiouvilleProb{g}\}$, compactness of $\Prob(S^gM)$
+then gives $\mu_N\rightharpoonup\LiouvilleProb{g}$.","Suppose now that $(\gamma_j)$ is equidistributed on $M$.
+Each $\mu_N$ in \eqref{eq:averages} is invariant under the flow
+and reversal, and $\pi_\#\mu_N\rightharpoonup\dd\Ar{g}/\Ar{g}$,
+so every weak limit of a subsequence belongs to $\mathcal P_g$
+by Lemma~\ref{lem:closed-graph}.
+If $\mathcal P_g=\{\LiouvilleProb{g}\}$, compactness of $\Prob(S^gM)$
+then gives $\mu_N\rightharpoonup\LiouvilleProb{g}$.",弱聚点都落入 P，单点性和紧性给全列收敛。此处无需预设哪类度量有单点性。
+U005,4,sections/03-conjugate-points/00-opening.tex,14–37,4,sections/03-conjugate-points/00-opening.tex,14–37,修订,分页,保留原审读标志，允许推论与短证整体移至新页，确保标签和首行在同一页。,"\begin{samepage}
+\begin{corollary}\label{cor:negative}
+\reviewed
+Let $g\in\mathcal C$. If a sequence $(\gamma_j)$ of closed
+$g$-geodesics is equidistributed on $M$, then some $\gamma_j$
+has conjugate points.
+\end{corollary}
+\begin{proof}
+By \eqref{eq:orbital-conjugate} and \eqref{eq:averages}, it
+suffices to show that $\mu_N(\mathcal K_g)>0$ for some $N$.
+By compactness of $\Prob(S^gM)$, take a subsequence
+$\mu_{N_k}\rightharpoonup\mu$. As observed at the end of
+Section~\ref{sec:preliminaries}, $\mu\in\mathcal P_g$. Since $g\in\mathcal C$, the set
+$\mathcal K_g$ is nonempty. It is open by
+Lemma~\ref{lem:conjugate-open} and is contained in $\supp\mu$
+by Proposition~\ref{prop:support}. Hence the Portmanteau theorem implies
+\[
+    0<\mu(\mathcal K_g)
+    \leq\liminf_{k\to\infty}\mu_{N_k}(\mathcal K_g).
+\]
+In particular $\mu_{N_k}(\mathcal K_g)>0$ for all sufficiently
+large $k$.
+\end{proof}
+\end{samepage}","\pagebreak[0]
+\begin{samepage}
+\begin{corollary}\leavevmode\label{cor:negative}\reviewed
+Let $g\in\mathcal C$. If a sequence $(\gamma_j)$ of closed
+$g$-geodesics is equidistributed on $M$, then some $\gamma_j$
+has conjugate points.
+\end{corollary}
+\begin{proof}
+By \eqref{eq:orbital-conjugate} and \eqref{eq:averages}, it
+suffices to show that $\mu_N(\mathcal K_g)>0$ for some $N$.
+By compactness of $\Prob(S^gM)$, take a subsequence
+$\mu_{N_k}\rightharpoonup\mu$. As observed at the end of
+Section~\ref{sec:preliminaries}, $\mu\in\mathcal P_g$. Since $g\in\mathcal C$, the set
+$\mathcal K_g$ is nonempty. It is open by
+Lemma~\ref{lem:conjugate-open} and is contained in $\supp\mu$
+by Proposition~\ref{prop:support}. Hence the Portmanteau theorem implies
+\[
+    0<\mu(\mathcal K_g)
+    \leq\liminf_{k\to\infty}\mu_{N_k}(\mathcal K_g).
+\]
+In particular $\mu_{N_k}(\mathcal K_g)>0$ for all sufficiently
+large $k$.
+\end{proof}
+\end{samepage}",维持作者已有的人工标记。取弱聚点，对非空开集用下极限，再由指标公式选轨道。
+U007,3,sections/03-conjugate-points/20-transport.tex,19–31,3,sections/03-conjugate-points/20-transport.tex,19–31,修订,陈列,逆微分把切向量带回 z，逆微分的对偶把余向量送到 z_t。等式两边分别在自己的基点求值。,"\begin{lemma}[Cotangent transport]\label{lem:jacobi-transport}
+Suppose $M$ is oriented. For $z\in S^gM$ and $t\in\R$ set
+\[
+ Y_t(z)=(D_z\geoflow{g}{t})^{-1}V(\geoflow{g}{t}z).
+\]
+For $\xi\in T^*_z(S^gM)$ set
+\[
+    \xi_t=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi,
+    \qquad w(t)=\xi_t(V(\geoflow{g}{t}z))=\xi(Y_t(z)).
+\]
+Then $w'(t)=-\xi_t(H(\geoflow{g}{t}z))$ and $w$ solves the normal Jacobi
+equation along $\gamma_z$. If $\xi\ne0$ and $\xi(X(z))=0$,
+then $w$ and $w'$ never vanish simultaneously.","\begin{lemma}[Cotangent transport]\label{lem:jacobi-transport}
+Suppose $M$ is oriented. For $z\in S^gM$, $t\in\R$ and
+$\xi\in T_z^*(S^gM)$ set
+\[
+ \begin{aligned}
+  Y_t(z)&=(D_z\geoflow{g}{t})^{-1}V(z_t)\in T_z(S^gM),\\
+  \xi_t&=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi\in T_{z_t}^*(S^gM).
+ \end{aligned}
+\]
+The function $w(t)=\xi_t(V(z_t))=\xi(Y_t(z))$ satisfies
+$w'(t)=-\xi_t(H(z_t))$ and solves the normal Jacobi equation
+along $\gamma_z$. If $\xi\ne0$ and $\xi(X(z))=0$, then $w$ and
+$w'$ never vanish simultaneously.",Y_t 用逆微分，ξ_t 用其转置。配对非平凡须 ξ 非零且消去流向。
+U007,4,sections/03-conjugate-points/20-transport.tex,33–53,4,sections/03-conjugate-points/20-transport.tex,33–53,修订,基点,沿用 z_t 的定义。流的生成向量在微分下对应，w′ 中的负号保留。,"If $z\in\mathcal K_g$, then on a neighborhood of $z$ we have
+\[
+                     \sum_{t\in E}c_tY_t=0,
+\]
+where $E=\{s,t_-,t_+\}$ and the $c_t$ are the smooth, strictly
+positive coefficients in \eqref{eq:three-times}.
+\end{lemma}
+\begin{proof}
+Differentiating $Y_t=(\geoflow{g}{t})^*V$
+and using the bracket identities above, we obtain
+\[
+ \begin{aligned}
+ Y'_t&=(\geoflow{g}{t})^*[X,V]=-(\geoflow{g}{t})^*H,\\
+ Y''_t&=-(\geoflow{g}{t})^*[X,H]
+       =-(K_g\circ\pi\circ\geoflow{g}{t})Y_t.
+ \end{aligned}
+\]
+Pairing at $z$ with $\xi$ gives the formula for $w'$ and the Jacobi
+equation for $w$ (Figure~\ref{fig:cotangent-transport}). Since
+$\xi_t(X(\geoflow{g}{t}z))=\xi(X(z))$, a common zero of $w,w'$ when $\xi(X(z))=0$
+would force $\xi_t$ to annihilate the frame $X,H,V$.","If $z\in\mathcal K_g$, then on a neighborhood of $z$ we have
+\[
+                     \sum_{t\in E}c_tY_t=0,
+\]
+where $E=\{s,t_-,t_+\}$ and the $c_t$ are the smooth, strictly
+positive coefficients in \eqref{eq:three-times}.
+\end{lemma}
+\begin{proof}
+Differentiating $Y_t=(\geoflow{g}{t})^*V$
+and using the bracket identities above, we obtain
+\[
+ \begin{aligned}
+ Y'_t&=(\geoflow{g}{t})^*[X,V]=-(\geoflow{g}{t})^*H,\\
+ Y''_t&=-(\geoflow{g}{t})^*[X,H]
+       =-(K_g\circ\pi\circ\geoflow{g}{t})Y_t.
+ \end{aligned}
+\]
+Pairing at $z$ with $\xi$ gives the formula for $w'$ and the Jacobi
+equation for $w$ (Figure~\ref{fig:cotangent-transport}). Since
+$\xi_t(X(z_t))=\xi(X(z))$, a common zero of $w,w'$ when $\xi(X(z))=0$
+would force $\xi_t$ to annihilate the frame $X,H,V$.","从 [X,V]=−H 得一阶负号，再由 [X,H] 得二阶负曲率项。共同零迫使协向量消去整个标架。"
+U008,2,sections/03-conjugate-points/30-fourier.tex,9–38,2,sections/03-conjugate-points/30-fourier.tex,9–39,修订,展开,写明 Π 作用在单位向量上的公式。度量由 p 拉回，等权提升的概率由 Π 推回，覆盖面积是两倍。,"\begin{lemma}[Orientation double cover]\label{lem:orientation-lift}
+Suppose $M$ is nonorientable. Let $p:\widehat M\to M$ be its connected
+orientation double cover, $\widehat g=p^*g$ and
+$\Pi:S^{\widehat g}\widehat M\to S^gM$ the induced covering.
+For $\mu\in\mathcal P_g$ the equal-weight lift defined on continuous
+tests $\psi$ by
+\[
+ \int_{S^{\widehat g}\widehat M}\psi\,\dd\widehat\mu
+ =\int_{S^gM}\frac12
+   \sum_{\Pi(\widehat x,\widehat v)=(x,v)}
+       \psi(\widehat x,\widehat v)\,\dd\mu(x,v)
+\]
+belongs to $\mathcal P_{\widehat g}$. With $\widehat\pi$ the base
+projection upstairs,
+\[
+ \widehat\pi_*\widehat\mu
+ =\frac{\dd \Ar{\widehat g}}{2\Ar{g}}
+ =\frac{\dd \Ar{\widehat g}}{\Ar{\widehat g}},\qquad
+ \Pi_*\widehat\mu=\mu,\qquad
+ \Pi_*\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+\]
+In particular, if $\mathcal P_{\widehat g}=\{\LiouvilleProb{\widehat g}\}$,
+then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
+\end{lemma}
+\begin{proof}
+Both the lifted flow and reversal map each pair of lifts
+bijectively onto the pair over the image point. Averaging over
+the two lifts thus preserves both invariances. On an evenly
+covered disk each sheet receives half the normalized area
+downstairs.","\begin{lemma}[Orientation double cover]\label{lem:orientation-lift}
+Suppose $M$ is nonorientable. Let $p:\widehat M\to M$ be its connected
+orientation double cover, $\widehat g=p^*g$ and
+$\Pi\colon S^{\widehat g}\widehat M\to S^gM$ the induced covering,
+$\Pi(\widehat x,\widehat v)=(p(\widehat x),\dd p_{\widehat x}\widehat v)$.
+For $\mu\in\mathcal P_g$ the equal-weight lift defined on continuous
+tests $\psi$ by
+\[
+ \int_{S^{\widehat g}\widehat M}\psi\,\dd\widehat\mu
+ =\int_{S^gM}\frac12
+   \sum_{\Pi(\widehat x,\widehat v)=(x,v)}
+       \psi(\widehat x,\widehat v)\,\dd\mu(x,v)
+\]
+belongs to $\mathcal P_{\widehat g}$. With $\widehat\pi$ the base
+projection upstairs,
+\[
+ \widehat\pi_\#\widehat\mu
+ =\frac{\dd \Ar{\widehat g}}{2\Ar{g}}
+ =\frac{\dd \Ar{\widehat g}}{\Ar{\widehat g}},\qquad
+ \Pi_\#\widehat\mu=\mu,\qquad
+ \Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+\]
+In particular, if $\mathcal P_{\widehat g}=\{\LiouvilleProb{\widehat g}\}$,
+then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
+\end{lemma}
+\begin{proof}
+Both the lifted flow and reversal map each pair of lifts
+bijectively onto the pair over the image point. Averaging over
+the two lifts thus preserves both invariances. On an evenly
+covered disk each sheet receives half the normalized area
+downstairs.",每个原像各半权，覆盖面积加倍，流和反演双射地对应两层，故两种不变性均保留。
+U008,4,sections/03-conjugate-points/30-fourier.tex,50–67,4,sections/03-conjugate-points/30-fourier.tex,51–68,修订,记号,反演在纤维上是角度加 π，作用对象为条件概率。保留几乎处处限定。,"By Definition~\ref{def:admissible}\ref{eq:area-projection},
+we can disintegrate any $\mu\in\mathcal P_g$ over normalized area,
+writing
+\[
+ \int_{S^gM} f\,\dd\mu
+ =\int_M\left(\int_{S_x^gM} f(x,v)\,\dd\mu_x(v)\right)\,\frac{\dd\Ar{g}(x)}{\Ar{g}}
+\]
+for every bounded Borel function $f$. In a local orthonormal frame this reads
+\begin{equation}\label{eq:disintegration}
+ \dd\mu(x,\theta)=\frac{\dd\Ar{g}(x)}{\Ar{g}}\,\dd\mu_x(\theta),
+ \qquad \theta\in\R/(2\pi\mathbb Z).
+\end{equation}
+For almost every $x$, $\mu_x$ is a probability on the unit circle
+$S_x^gM=\pi^{-1}(x)$, equal to
+$\dd\theta/(2\pi)$ in the Liouville case. Since $R$ fixes the base
+and preserves $\mu$, uniqueness of disintegration gives
+$(\theta\mapsto\theta+\pi)_*\mu_x=\mu_x$ almost everywhere
+\cite[Theorems~1 and~2(iii)]{ChangPollard}.","By Definition~\ref{def:admissible}\ref{eq:area-projection},
+we can disintegrate any $\mu\in\mathcal P_g$ over normalized area,
+writing
+\[
+ \int_{S^gM} f\,\dd\mu
+ =\int_M\left(\int_{S_x^gM} f(x,v)\,\dd\mu_x(v)\right)\,\frac{\dd\Ar{g}(x)}{\Ar{g}}
+\]
+for every bounded Borel function $f$. In a local orthonormal frame this reads
+\begin{equation}\label{eq:disintegration}
+ \dd\mu(x,\theta)=\frac{\dd\Ar{g}(x)}{\Ar{g}}\,\dd\mu_x(\theta),
+ \qquad \theta\in\R/(2\pi\mathbb Z).
+\end{equation}
+For almost every $x$, $\mu_x$ is a probability on the unit circle
+$S_x^gM=\pi^{-1}(x)$, equal to
+$\dd\theta/(2\pi)$ in the Liouville case. Since $R$ fixes the base
+and preserves $\mu$, uniqueness of disintegration gives
+$(\theta\mapsto\theta+\pi)_\#\mu_x=\mu_x$ almost everywhere
+\cite[Theorems~1 and~2(iii)]{ChangPollard}.",按归一面积分解。反演固定底点，用几乎处处唯一性得到纤维的半转对称。
+U009,6,sections/03-conjugate-points/40-support-proof.tex,92–103,6,sections/03-conjugate-points/40-support-proof.tex,92–103,修订,记号,共轭点集合取原像，概率取前推。支撑包含方向不变。,"If $M$ is nonorientable, let $\widehat\mu\in\mathcal P_{\widehat g}$
+be the equal-weight lift to the orientation double cover as in
+Lemma~\ref{lem:orientation-lift}. Since the covering is a local
+isometry, the normal Jacobi equation is unchanged along either
+lift of a geodesic. Hence
+$\Pi^{-1}(\mathcal K_g)=\mathcal K_{\widehat g}$.
+The oriented case and $\Pi_*\widehat\mu=\mu$ now give
+\[
+    \mathcal K_g=\Pi(\mathcal K_{\widehat g})
+    \subseteq\Pi(\supp\widehat\mu)\subseteq\supp\mu.\qedhere
+\]
+\end{proof}","If $M$ is nonorientable, let $\widehat\mu\in\mathcal P_{\widehat g}$
+be the equal-weight lift to the orientation double cover as in
+Lemma~\ref{lem:orientation-lift}. Since the covering is a local
+isometry, the normal Jacobi equation is unchanged along either
+lift of a geodesic. Hence
+$\Pi^{-1}(\mathcal K_g)=\mathcal K_{\widehat g}$.
+The oriented case and $\Pi_\#\widehat\mu=\mu$ now give
+\[
+    \mathcal K_g=\Pi(\mathcal K_{\widehat g})
+    \subseteq\Pi(\supp\widehat\mu)\subseteq\supp\mu.\qedhere
+\]
+\end{proof}",局部等距使 K 的原像成立，随后只用推前支集包含关系。证毕记号留在末式。
+U010,1,sections/04-rigidity/00-opening.tex,1–2,1,sections/04-rigidity/00-opening.tex,1–2,修订,记号,节首问题只假设流不变和指定投影。,"If $\mu\in\Prob(S^gM)$ is flow invariant and $\pi_*\mu=\dd\Ar{g}/\Ar{g}$, must
+$\mu=\LiouvilleProb{g}$?","If $\mu\in\Prob(S^gM)$ is flow invariant and $\pi_\#\mu=\dd\Ar{g}/\Ar{g}$, must
+$\mu=\LiouvilleProb{g}$?",直接提出流不变且投影指定能否决定测度，删去一句报题。
+U010,3,sections/04-rigidity/00-opening.tex,11–15,3,sections/04-rigidity/00-opening.tex,11–15,修订,记号,反演不变为对称化带来的额外条件。,"Every weak limit $\mu$ of the symmetrized orbital averages
+in \eqref{eq:averages} has the additional symmetry $R_*\mu=\mu$.
+Under this symmetry we prove uniqueness for a Baire-generic
+$g\in\mathcal C$, without assuming ergodicity
+(Theorem~\ref{thm:rigidity}).","Every weak limit $\mu$ of the symmetrized orbital averages
+in \eqref{eq:averages} has the additional symmetry $R_\#\mu=\mu$.
+Under this symmetry we prove uniqueness for a Baire-generic
+$g\in\mathcal C$, without assuming ergodicity
+(Theorem~\ref{thm:rigidity}).",从实际平均的对称性引出所需的唯一性，只在 C 内作泛型结论。
+U011,4,sections/04-rigidity/10-regularity.tex,35–42,4,sections/04-rigidity/10-regularity.tex,35–42,修订,配对,把频率置于实对偶空间，按余向量在前的顺序求值，运输测试使用负时间。,"To estimate the Fourier transform of a localization of $bf$ at
+$\xi\ne0$, we would like to integrate by parts in $\theta$, since
+the coefficients $a_k(y)$ need only be measurable. Transporting
+the test by $\geoflow{g}{t}$ gives the phase $k\theta-\xi\cdot x_t$,
+where $x_t$ is the second component of
+$R_t=(r,x)\circ\geoflow{g}{-t}$. It therefore suffices
+to choose $t$ with $\xi\cdot\partial_\theta x_t<0$ to avoid
+stationary points for all $k\ge1$ at once.","To estimate the Fourier transform of a localization of $bf$ at
+$0\ne\xi\in(\R^2)^*$, we would like to integrate by parts in $\theta$, since
+the coefficients $a_k(y)$ need only be measurable. Transporting
+the test by $\geoflow{g}{t}$ gives the phase $k\theta-\langle\xi,x_t\rangle$,
+where $x_t$ is the second component of
+$R_t=(r,x)\circ\geoflow{g}{-t}$. It therefore suffices
+to choose $t$ with $\langle\xi,\partial_\theta x_t\rangle<0$ to avoid
+stationary points for all $k\ge1$ at once.",不对 a_k 求导。用搬运后的相位说明角导符号为何要选负。
+U011,5,sections/04-rigidity/10-regularity.tex,44–60,5,sections/04-rigidity/10-regularity.tex,44–61,修订,展开,横坐标的微分满射，核为流向，故非零横向余向量拉回后仍非零且消去 X。,"Let $E=\{s,t_-,t_+\}$ be as in Lemma~\ref{lem:three-times}.
+For $|\omega|=1$ the covector $\xi_\omega=(D_zx)^*\omega$
+is nonzero and annihilates $X(z)$. By
+Lemmas~\ref{lem:jacobi-transport} and~\ref{lem:three-times},
+\[
+ \omega\cdot\partial_\theta x_t(\geoflow{g}{t} z)
+       =\xi_\omega(Y_t(z))<0\qquad\text{for some }t\in E.
+\]
+The minimum over $E$ is continuous in $\omega$, so its maximum
+on the unit circle is $-2c<0$. For each $t\in E$ choose an oriented
+analytic angular rectangle $D_t$ about $\geoflow{g}{t}z$, compactly
+contained in the transported box, on which $\partial_\theta x_t$
+differs from its value at the center by at most $c$ in norm.
+Thus for each $\omega$ any time $t$ minimizing the pairing at
+the center satisfies $\omega\cdot\partial_\theta x_t\leq-c$
+throughout $D_t$. Shrink the original box so that its closure maps into $D_t$
+under $\geoflow{g}{t}$ for every $t\in E$.","Let $E=\{s,t_-,t_+\}$ be as in Lemma~\ref{lem:three-times}.
+Since $\dd x_z$ maps onto $\R^2$ with kernel $\R X(z)$,
+each unit covector $\omega\in(\R^2)^*$ pulls back to a nonzero
+covector $\xi_\omega=(\dd x_z)^*\omega$ annihilating $X(z)$. By
+Lemmas~\ref{lem:jacobi-transport} and~\ref{lem:three-times},
+\[
+ \langle\omega,\partial_\theta x_t(\geoflow{g}{t} z)\rangle
+       =\xi_\omega(Y_t(z))<0\qquad\text{for some }t\in E.
+\]
+The minimum over $E$ is continuous in $\omega$, so its maximum
+on the unit circle is $-2c<0$. For each $t\in E$ choose an oriented
+analytic angular rectangle $D_t$ about $\geoflow{g}{t}z$, compactly
+contained in the transported box, on which $\partial_\theta x_t$
+differs from its value at the center by at most $c$ in norm.
+Thus for each $\omega$ any time $t$ minimizing the pairing at
+the center satisfies $\langle\omega,\partial_\theta x_t\rangle\leq-c$
+throughout $D_t$. Shrink the original box so that its closure maps into $D_t$
+under $\geoflow{g}{t}$ for every $t\in E$.",对固定方向先在三时刻取最小，再在单位圆取最大。三个邻域先固定，选时依赖方向但与 k 无关。
+U011,7,sections/04-rigidity/10-regularity.tex,74–96,7,sections/04-rigidity/10-regularity.tex,75–97,修订,配对,统一指数、相位及角导数估计中的自然配对。负号、归一因子和选时依赖均保留。,"Choose a minimizing time $t$ for $\omega=\xi/|\xi|$.
+Transporting the test $B_L(r,x)e^{-ix\cdot\xi}$ by $\geoflow{g}{t}$
+and expanding $u$ in the angle, we obtain
+\[
+ \widehat{\chi_L bf}(\xi)=
+ \sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
+          e^{i(k\theta-\xi\cdot x_t(y,\theta))}\,\dd\LiouvilleProb{g}(y,\theta).
+\]
+With $\lambda=k+|\xi|$, the choice of $t$ gives
+\[
+       p=\frac{k\theta-\xi\cdot x_t}{\lambda},\qquad
+       \partial_\theta p\ge\min(1,c).
+\]
+We can therefore use $p$ itself as the angular coordinate.
+For fixed $y$ let $\theta=\Theta(p)$ be its inverse. Around
+each real $p_0$ in the image, $\Theta$, $\Theta'$ and
+$Q(p)=R_t(y,\Theta(p))$ extend holomorphically with uniform
+bounds to a disk of fixed radius. Indeed, for each $t$ take
+the closure of the set of normalized parameters
+$(k/\lambda,\xi/\lambda)$ for which $t$ was chosen. This set is
+compact and the lower bound persists on $\overline{D_t}$.
+The analytic inverse function theorem with parameters and a
+finite cover now give the asserted uniformity.","Choose a minimizing time $t$ for $\omega=\xi/|\xi|$.
+Transporting the test $B_L(r,x)e^{-i\langle\xi,x\rangle}$ by $\geoflow{g}{t}$
+and expanding $u$ in the angle, we obtain
+\[
+ \widehat{\chi_L bf}(\xi)=
+ \sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
+          e^{i(k\theta-\langle\xi,x_t(y,\theta)\rangle)}\,\dd\LiouvilleProb{g}(y,\theta).
+\]
+With $\lambda=k+|\xi|$, the choice of $t$ gives
+\[
+       p=\frac{k\theta-\langle\xi,x_t\rangle}{\lambda},\qquad
+       \partial_\theta p\ge\min(1,c).
+\]
+We can therefore use $p$ itself as the angular coordinate.
+For fixed $y$ let $\theta=\Theta(p)$ be its inverse. Around
+each real $p_0$ in the image, $\Theta$, $\Theta'$ and
+$Q(p)=R_t(y,\Theta(p))$ extend holomorphically with uniform
+bounds to a disk of fixed radius. Indeed, for each $t$ take
+the closure of the set of normalized parameters
+$(k/\lambda,\xi/\lambda)$ for which $t$ was chosen. This set is
+compact and the lower bound persists on $\overline{D_t}$.
+The analytic inverse function theorem with parameters and a
+finite cover now give the asserted uniformity.",λ=k+∣ξ∣。归一相位导数有统一正下界，固定 t 后取对应参数闭包才得到统一复半径。
+U012,3,sections/04-rigidity/20-hyperbolic-orbits.tex,7–25,3,sections/04-rigidity/20-hyperbolic-orbits.tex,7–29,修订,引图与版式,将首返截面的图引移至下段谈迭代处。只在本小节缩短陈列间距，避免保面积推导和乘子定义跨页。,"\subsubsection{Poincar\'e return maps and multipliers}\label{sec:return-maps}
+To study the flow near a periodic orbit $\Gamma$ of least period
+$T$, fix $p\in\Gamma$ and take a small disk $\Sigma$ through $p$
+transverse to the flow, so that
+\[
+ T_p(S^gM)=T_p\Sigma\oplus\R X(p).
+\]
+For $z$ near $p$ in $\Sigma$, the next intersection with $\Sigma$
+occurs at a time $\tau(z)$ near $T$ (Figure~\ref{fig:return}(a)).
+Indeed, transversality determines this time by the implicit
+function theorem, and shrinking the disk excludes earlier returns.
+The \emph{Poincar\'e return map}
+\[
+ \Phi\colon U\subseteq\Sigma\longrightarrow\Sigma,\qquad
+ z\longmapsto\geoflow{g}{\tau(z)}z
+\]
+is a local diffeomorphism fixing $p$, with inverse given by the
+backward return. Both $\tau$ and $\Phi$ are real analytic when
+the flow and the section are real analytic.","\begingroup
+\setlength{\abovedisplayskip}{3pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{3pt plus 2pt minus 1pt}
+\setlength{\belowdisplayshortskip}{3pt plus 2pt minus 1pt}
+\subsubsection{Poincar\'e return maps and multipliers}\label{sec:return-maps}
+To study the flow near a periodic orbit $\Gamma$ of least period
+$T$, fix $p\in\Gamma$ and take a small disk $\Sigma$ through $p$
+transverse to the flow, so that
+\[
+ T_p(S^gM)=T_p\Sigma\oplus\R X(p).
+\]
+For $z$ near $p$ in $\Sigma$, the next intersection with $\Sigma$
+occurs at a time $\tau(z)$ near $T$.
+Indeed, transversality determines this time by the implicit
+function theorem, and shrinking the disk excludes earlier returns.
+The \emph{Poincar\'e return map}
+\[
+ \Phi\colon U\subseteq\Sigma\longrightarrow\Sigma,\qquad
+ z\longmapsto\geoflow{g}{\tau(z)}z
+\]
+is a local diffeomorphism fixing $p$, with inverse given by the
+backward return. Both $\tau$ and $\Phi$ are real analytic when
+the flow and the section are real analytic.",先给最小周期和截面，再写局部 Poincaré 映射的定义域、像与返回时间。
+U012,4,sections/04-rigidity/20-hyperbolic-orbits.tex,27–38,4,sections/04-rigidity/20-hyperbolic-orbits.tex,31–47,修订,图式,固定 z 后取度量对偶，再沿投影微分取线性对偶。用 Reeb 核与横截面互补说明非退化性。,"The return preserves area despite the variation in return time.
+Indeed, $X$ is the Reeb vector field of the canonical contact form
+$\alpha_z(\zeta)=g_x(v,\dd\pi_z\zeta)$, where $z=(x,v)$.
+Thus $\alpha(X)=1$ and $\Ker(\dd\alpha)=\R X$, so
+$\dd\alpha|_\Sigma$ is an area form. Since the flow preserves
+$\alpha$, the chain rule gives
+\[
+ \Phi^*(\alpha|_\Sigma)=\alpha|_\Sigma+\dd\tau,\qquad
+ \Phi^*(\dd\alpha|_\Sigma)=\dd\alpha|_\Sigma,
+\]
+where the second identity follows by exterior differentiation
+(see also \cite[pp.~766--767]{Contreras}).","To see why the return preserves area, fix $z=(x,v)\in S^gM$
+and let $v^\flat:=g_x(v,\cdot)\in T_x^*M$ be the metric dual of $v$.
+The canonical contact form $\alpha$ on $S^gM$ is defined by
+$\alpha_z=(\dd\pi_z)^*v^\flat$.
+\[
+ \input{figures/04-rigidity/20-hyperbolic-orbits/20-contact}
+\]
+In terms of the natural pairing,
+\[
+ \alpha_z(\zeta)=\langle v^\flat,\dd\pi_z\zeta\rangle
+                =g_x(v,\dd\pi_z\zeta),\qquad \zeta\in T_z(S^gM).
+\]
+The geodesic vector field $X$ is the Reeb field of $\alpha$.
+Thus $\alpha(X)=1$ and $\Ker(\dd\alpha)=\R X$.
+At each $z\in\Sigma$, the plane $T_z\Sigma$ complements this kernel,
+so $\omega_\Sigma:=(\dd\alpha)|_\Sigma$ is a nondegenerate two-form
+and hence an area form.",变时微分多出的流向项被二形式消去，故截面保面积；核对接触形式出处。
+U012,5,sections/04-rigidity/20-hyperbolic-orbits.tex,40–49,5,sections/04-rigidity/20-hyperbolic-orbits.tex,49–79,修订,推导与引图,先取固定时间的空间导数，加变时项，应用接触形式后出现正的 dτ。在 U 上取外微分，于不动点读出行列式。定义完无理椭圆型后，引出双曲与椭圆两类线性返回的对照图。,"The \emph{multipliers} of $\Gamma$ are the eigenvalues of
+\[
+ A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma.
+\]
+For the $q$th iterate they are the eigenvalues of $A^q$.
+We call the orbit (or its return) \emph{nondegenerate} if neither
+multiplier is $1$,
+\emph{hyperbolic} if both lie off the unit circle, and
+\emph{elliptic} if they are nonreal and lie on it. An elliptic
+return is \emph{irrational} if neither multiplier is a root of unity.","For $z\in U$ and $\zeta\in T_z\Sigma$, put $t=\tau(z)$.
+The chain rule in $S^gM$ gives
+\[
+ D_z\Phi(\zeta)=D_z\geoflow{g}{t}(\zeta)
+                +\dd\tau_z(\zeta)\,X(\Phi(z)).
+\]
+For fixed $t$, the Reeb flow satisfies $(\geoflow{g}{t})^*\alpha=\alpha$.
+Applying $\alpha_{\Phi(z)}$ and using $\alpha(X)=1$, we obtain
+\[
+ \alpha_{\Phi(z)}(D_z\Phi(\zeta))=\alpha_z(\zeta)+\dd\tau_z(\zeta),
+ \qquad\text{or equivalently}\qquad
+ \Phi^*(\alpha|_\Sigma)=\alpha|_U+\dd\tau.
+\]
+Since pullback commutes with exterior differentiation and $\dd^2=0$,
+\[
+ \Phi^*\omega_\Sigma=\dd(\alpha|_U+\dd\tau)=\omega_\Sigma|_U
+\]
+(see also \cite[pp.~766--767]{Contreras}).
+At the fixed point $p$, the derivative preserves $(\omega_\Sigma)_p$. Thus
+\[
+ A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma,\qquad
+ \Det D_p\Phi=1.
+\]
+The \emph{multipliers} of $\Gamma$ are the eigenvalues of $A$.
+For the $q$th iterate they are the eigenvalues of $A^q$.
+We call the orbit (or its return) \emph{nondegenerate} if neither
+multiplier is $1$,
+\emph{hyperbolic} if both lie off the unit circle, and
+\emph{elliptic} if they are nonreal and lie on it. An elliptic
+return is \emph{irrational} if neither multiplier is a root of unity.
+Figure~\ref{fig:linear-return-models} compares the hyperbolic and elliptic cases.",乘子随导数引入。将 1 与单位根的条件分别用于本次返回与各次迭代。
+U012,,sections/04-rigidity/20-hyperbolic-orbits.tex,,6,sections/04-rigidity/20-hyperbolic-orbits.tex,81–92,新增,新增图 9,直接采用作者给出的 TikZ。图注明确两组乘子、空心点与实心点的对应，并限定右图的不变环面。,,"\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/20-hyperbolic-orbits/30-linear-return-models}
+\caption{One circuit around $\Gamma$ and the action of $A=D_p\Phi$
+on $T_p\Sigma$. Open and filled dots mark $v$ and $Av$, respectively.
+In (a) $A$ contracts along $E^s$ by $\lambda_s=1/2$ and expands along
+$E^u$ by $\lambda_u=2$. In (b) the multipliers are $e^{\pm i\beta}$
+with $\beta=\pi/\sqrt{2}$. The invariant torus shown in (b) belongs
+to the rigid rotation model.}
+\label{fig:linear-return-models}
+\end{figure}
+\endgroup",
+U012,6,sections/04-rigidity/20-hyperbolic-orbits.tex,51–62,7,sections/04-rigidity/20-hyperbolic-orbits.tex,94–106,修订,明确迭代对象,把截面与迭代映射写作 Σ 与 Φ。原图 9(a) 现为图 10(a)，在这里首次回引。,"\subsubsection{Stable and unstable manifolds}\label{sec:weak-manifolds}
+Suppose $\Gamma$ is hyperbolic. Since $\Det A=1$, the multipliers
+are reciprocal and must be real, as a nonreal conjugate pair
+would lie on the unit circle. Label them so that
+$|\lambda_s|<1<|\lambda_u|$. The splitting into contracting
+and expanding directions is
+\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]
+On the section we study convergence to $p$ under iteration.
+For the flow we measure convergence to the orbit as a whole.","\subsubsection{Stable and unstable manifolds}\label{sec:weak-manifolds}
+Suppose $\Gamma$ is hyperbolic. Since $\Det A=1$, the multipliers
+are reciprocal and must be real, as a nonreal conjugate pair
+would lie on the unit circle. Label them so that
+$|\lambda_s|<1<|\lambda_u|$. The splitting into contracting
+and expanding directions is
+\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]
+On $\Sigma$ we study convergence to $p$ under iteration of $\Phi$
+(Figure~\ref{fig:return}(a)).
+For the flow we measure convergence to the orbit as a whole.",双曲乘子互逆，稳定和不稳定特征线均在截面的切空间内。先区分向固定点或向整轨收敛。
+U012,12,sections/04-rigidity/20-hyperbolic-orbits.tex,115–128,13,sections/04-rigidity/20-hyperbolic-orbits.tex,159–174,修订,分页,把引理 4.3 证明开头的轨道构造、公式和正则性放在同一页。去掉分页环境后证明逐字相同。,"\begin{proof}
+Following \cite[Sections~1--2]{AbbondandoloMajer}, we solve for
+the whole forward orbit given the stable component of its initial
+point. The fixed point persists by the implicit function theorem
+since $A-I$ is invertible. Center each map at its fixed point
+and write $x_j=x_j^s+x_j^u$ using the original splitting.
+To impose convergence to zero, work
+in the space $c_0$ of null sequences in $\R^2$ with the supremum
+norm. For a nearby return $\Psi$ consider the map into $E^s\times c_0$
+\[
+ x\longmapsto\bigl(x_0^s,(x_{j+1}-\Psi(x_j))_{j\ge0}\bigr).
+\]
+It is $C^1$ jointly in $x$ near zero and in the $C^1$ map $\Psi$
+fixing zero, by uniform continuity of $D\Psi$ on a closed disk.","\begin{proof}
+\begin{samepage}
+Following \cite[Sections~1--2]{AbbondandoloMajer}, we solve for
+the whole forward orbit given the stable component of its initial
+point. The fixed point persists by the implicit function theorem
+since $A-I$ is invertible. Center each map at its fixed point
+and write $x_j=x_j^s+x_j^u$ using the original splitting.
+To impose convergence to zero, work
+in the space $c_0$ of null sequences in $\R^2$ with the supremum
+norm. For a nearby return $\Psi$ consider the map into $E^s\times c_0$
+\[
+ x\longmapsto\bigl(x_0^s,(x_{j+1}-\Psi(x_j))_{j\ge0}\bigr).
+\]
+It is $C^1$ jointly in $x$ near zero and in the $C^1$ map $\Psi$
+fixing zero, by uniform continuity of $D\Psi$ on a closed disk.
+\par\end{samepage}",对扰动在新固定点定中心，保留原线性分裂。c₀ 使趋零成为空间条件。
+U014,,sections/04-rigidity/40-finding-orbit.tex,,5,sections/04-rigidity/40-finding-orbit.tex,31–33,新增,正文引图,按作者原句在定义 4.5 后第一次引用图 12，点明第二条条件在横截盘上的含义。,,"Figure~\ref{fig:ks-transversality} illustrates the second
+condition on a transverse disk, both for distinct periodic
+orbits and for a single periodic orbit.",
+U014,,sections/04-rigidity/40-finding-orbit.tex,,6,sections/04-rigidity/40-finding-orbit.tex,35–47,新增,新增图 12,作者的 TikZ 保留原貌。图注说明两组局部截痕的来源，区别相交和相切，补充 (e) 到命题 4.4 的回引。,,"\begin{figure}[!ht]
+\centering
+\input{figures/04-rigidity/40-finding-orbit/05-ks-transversality}
+\caption{The transversality condition for hyperbolic periodic orbits.
+Each disk shows local traces of an unstable manifold (red) and a
+stable manifold (blue) away from the periodic orbits.
+The intersections in (b) and (c) are heteroclinic, those in (e)
+and (f) homoclinic. The Kupka--Smale condition excludes the
+tangencies in (c) and (f). In (a) and (d) the displayed arcs
+are disjoint. Panel (e) shows the transverse homoclinic
+intersection required in Proposition~\ref{prop:analytic}.}
+\label{fig:ks-transversality}
+\end{figure}",
+U014,10,sections/04-rigidity/40-finding-orbit.tex,71–81,12,sections/04-rigidity/40-finding-orbit.tex,89–100,修订,记号,Birkhoff 坐标直接使用前面定义的面积形式。余项微分是实微分，阶数仍为三阶。,"Irrationality excludes the resonances in \cite[(3)]{Contreras}.
+We can therefore choose area coordinates $z=x+iy$ centered at the
+fixed point in which $D_0\Phi$ is rotation through an angle $\beta$,
+with eigenvalues $\lambda_{1,2}=e^{\pm i\beta}$, and $\Phi$ has
+the cubic Birkhoff normal form \cite[(4)]{Contreras}
+\begin{equation}\label{eq:birkhoff}
+ \Phi(z)=e^{i(\beta+b|z|^2/2)}z+E(z),\qquad
+ E(z)=O(|z|^4),\qquad DE(z)=O(|z|^3).
+\end{equation}
+Here $\beta$ is measured in radians and $b$ is the first Birkhoff
+coefficient with the action normalized as below.","Irrationality excludes the resonances in \cite[(3)]{Contreras}.
+We can therefore choose coordinates $z=x+iy$ centered at the
+fixed point in which $\omega_\Sigma=\dd x\wedge\dd y$, $D_0\Phi$ is
+rotation through an angle $\beta$ with eigenvalues
+$\lambda_{1,2}=e^{\pm i\beta}$, and $\Phi$ has
+the cubic Birkhoff normal form \cite[(4)]{Contreras}
+\begin{equation}\label{eq:birkhoff}
+ \Phi(z)=e^{i(\beta+b|z|^2/2)}z+E(z),\qquad
+ E(z)=O(|z|^4),\qquad \dd E_z=O(|z|^3).
+\end{equation}
+Here $\beta$ is measured in radians and $b$ is the first Birkhoff
+coefficient with the action normalized as below.",保留 (4.1) 的三次正规形、四阶余项和三阶导数界。角度用弧度。
+U014,16,sections/04-rigidity/40-finding-orbit.tex,124–146,18,sections/04-rigidity/40-finding-orbit.tex,143–165,修订,记号,余项在 w/√q 处求微分，两个缩放因子抵消，C¹ 估计不变。,"\begin{lemma}[Hyperbolic cycles near an elliptic point]\label{lem:hyperbolic-cycles}
+Let $\Phi$ be a smooth area-preserving local diffeomorphism of a
+surface with an irrational elliptic fixed point and nonzero first
+Birkhoff coefficient there. Suppose that whenever $\Phi^q(w)=w$
+with $q\ge1$ and the cycle stays in the chart, $D_w\Phi^q$ has no
+eigenvalue $1$. Then every neighborhood of the fixed point contains
+an entire hyperbolic cycle of $\Phi$ distinct from the fixed point.
+\end{lemma}
+\begin{proof}
+Use \eqref{eq:birkhoff} with $b\ne0$ and let $\Phi_q$ denote the
+lift of the map in the coordinates \eqref{eq:twist-scale} whose
+angular component is close to $\theta+\beta$. On each fixed compact
+interval of positive $s$ we have
+\[
+ \Phi_q(\theta,s)=L_q(\theta,s)+R_q(\theta,s),\qquad
+ L_q(\theta,s)=(\theta+\beta+bs/q,s),\qquad
+ \|R_q\|_{C^1}=O(q^{-3/2}).
+\]
+Indeed, in the variable $w=\sqrt q\,z$ the error is
+$\sqrt q\,E(w/\sqrt q)$ and its derivative is $DE(w/\sqrt q)$.
+Both are $O(q^{-3/2})$ on bounded sets. The change to $(\theta,s)$
+now takes place on a fixed annulus bounded away from zero, so
+the same estimate holds in these coordinates.","\begin{lemma}[Hyperbolic cycles near an elliptic point]\label{lem:hyperbolic-cycles}
+Let $\Phi$ be a smooth area-preserving local diffeomorphism of a
+surface with an irrational elliptic fixed point and nonzero first
+Birkhoff coefficient there. Suppose that whenever $\Phi^q(w)=w$
+with $q\ge1$ and the cycle stays in the chart, $D_w\Phi^q$ has no
+eigenvalue $1$. Then every neighborhood of the fixed point contains
+an entire hyperbolic cycle of $\Phi$ distinct from the fixed point.
+\end{lemma}
+\begin{proof}
+Use \eqref{eq:birkhoff} with $b\ne0$ and let $\Phi_q$ denote the
+lift of the map in the coordinates \eqref{eq:twist-scale} whose
+angular component is close to $\theta+\beta$. On each fixed compact
+interval of positive $s$ we have
+\[
+ \Phi_q(\theta,s)=L_q(\theta,s)+R_q(\theta,s),\qquad
+ L_q(\theta,s)=(\theta+\beta+bs/q,s),\qquad
+ \|R_q\|_{C^1}=O(q^{-3/2}).
+\]
+Indeed, in the variable $w=\sqrt q\,z$ the error is
+$\sqrt q\,E(w/\sqrt q)$ and its differential is $\dd E_{w/\sqrt q}$.
+Both are $O(q^{-3/2})$ on bounded sets. The change to $(\theta,s)$
+now takes place on a fixed annulus bounded away from zero, so
+the same estimate holds in these coordinates.",保留对图内所有 q 次周期点的假设，缩放后的函数与导数误差均为 q⁻³ᐟ²，正下界远离极坐标奇点。
+U014,20,sections/04-rigidity/40-finding-orbit.tex,182–209,22,sections/04-rigidity/40-finding-orbit.tex,201–228,修订,分页,仅以 samepage 保持引理 4.7 中迭代拉回之差的正合性推导连贯，去掉这组排版命令与前版逐字相同。,"On the graph of $h$, the $q$th iterate fixes the angle modulo $2\pi$
+and changes $s$ by
+\[
+ \delta(\theta)=S(\theta,h(\theta))-h(\theta).
+\]
+Thus $\delta(\theta)=0$ precisely when the graph meets its image
+at $(\theta,h(\theta))$, giving a fixed point of $\Phi^q$
+(Figure~\ref{fig:angular-closure}(a)).
+To see why $\delta$ has mean zero, we need an exactness
+statement on the annulus. We obtain it from the disk, where the
+one-form
+\[
+ \lambda_q=s\,\dd\theta=\tfrac q2(x\,\dd y-y\,\dd x)
+\]
+extends across the center and satisfies
+$\dd\lambda_q=q\,\dd x\wedge\dd y$. On a small disk about the
+origin mapped into the coordinate chart, $\Phi^*\lambda_q-\lambda_q$
+is closed by area preservation and hence exact. For large $q$
+the annulus over $J$ and all its first $q$ images lie in this
+disk. Consequently
+\[
+ (\Phi^q)^*\lambda_q-\lambda_q
+ =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+\]
+is exact on the annulus. Along the graph the angle advances by
+the constant $2\pi p$, so the restriction of this form is
+$\delta(\theta)\,\dd\theta$. Integration around the graph gives
+$\int_0^{2\pi}\delta(\theta)\,\dd\theta=0$.","On the graph of $h$, the $q$th iterate fixes the angle modulo $2\pi$
+and changes $s$ by
+\[
+ \delta(\theta)=S(\theta,h(\theta))-h(\theta).
+\]
+Thus $\delta(\theta)=0$ precisely when the graph meets its image
+at $(\theta,h(\theta))$, giving a fixed point of $\Phi^q$
+(Figure~\ref{fig:angular-closure}(a)).
+To see why $\delta$ has mean zero, we need an exactness
+statement on the annulus. We obtain it from the disk, where the
+one-form
+\[
+ \lambda_q=s\,\dd\theta=\tfrac q2(x\,\dd y-y\,\dd x)
+\]
+extends across the center and satisfies
+$\dd\lambda_q=q\,\dd x\wedge\dd y$. On a small disk about the
+origin mapped into the coordinate chart, $\Phi^*\lambda_q-\lambda_q$
+is closed by area preservation and hence exact. \begin{samepage}For large $q$
+the annulus over $J$ and all its first $q$ images lie in this
+disk. Consequently
+\[
+ (\Phi^q)^*\lambda_q-\lambda_q
+ =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+\]
+is exact on the annulus.\end{samepage} Along the graph the angle advances by
+the constant $2\pi p$, so the restriction of this form is
+$\delta(\theta)\,\dd\theta$. Integration around the graph gives
+$\int_0^{2\pi}\delta(\theta)\,\dd\theta=0$.",先在圆盘延拓一形式并得正合，迭代求和后再限制到环带上的图，因此位移积分为零。
+U015,8,sections/04-rigidity/50-density.tex,50–64,8,sections/04-rigidity/50-density.tex,50–65,修订,基点,覆盖在每一点的微分都是同构。横截性只由对应切空间的线性同构传递。,"For a hyperbolic orbit, $\Phi$ and $\Phi^2$ have the same local
+stable and unstable germs. Indeed, convergence of the even iterates
+implies convergence of the odd ones by continuity, in either time
+direction, after shrinking the neighborhood. By the conjugacy,
+$\Pi$ identifies the corresponding local curves. Transporting them
+by the flow gives, for each lift $\widehat\Gamma$ and $\sigma=s,u$,
+\[
+ D_{\widehat z}\Pi\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+   =T_{\Pi(\widehat z)}W^\sigma(\Gamma)
+ \qquad(\widehat z\in W^\sigma(\widehat\Gamma)).
+\]
+Thus transversality lifts because $D\Pi$ is an isomorphism.
+For two different lifts of the same orbit this uses the case
+$\Gamma_1=\Gamma_2$ in Definition~\ref{def:kupka-smale}.
+\end{proof}","For a hyperbolic orbit, $\Phi$ and $\Phi^2$ have the same local
+stable and unstable germs. Indeed, convergence of the even iterates
+implies convergence of the odd ones by continuity, in either time
+direction, after shrinking the neighborhood. By the conjugacy,
+$\Pi$ identifies the corresponding local curves. Transporting them
+by the flow gives, for each lift $\widehat\Gamma$ and $\sigma=s,u$,
+\[
+ \dd\Pi_{\widehat z}\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+   =T_{\Pi(\widehat z)}W^\sigma(\Gamma)
+ \qquad(\widehat z\in W^\sigma(\widehat\Gamma)).
+\]
+Transversality lifts since $\dd\Pi_{\widehat z}$ is an isomorphism
+at every $\widehat z$.
+For two different lifts of the same orbit this uses the case
+$\Gamma_1=\Gamma_2$ in Definition~\ref{def:kupka-smale}.
+\end{proof}",偶次收敛推出奇次收敛，局部稳定芽相同。全局切平面再由流运输，使用同轨横截条件。
+U015,17,sections/04-rigidity/50-density.tex,137–146,17,sections/04-rigidity/50-density.tex,138–147,修订,基点,嵌入的点微分识别各切空间与欧氏子空间。,"\begin{lemma}[Real-analytic approximation of metrics]\label{lem:analytic-approx}
+A closed smooth surface admits a compatible real-analytic structure
+in which every smooth Riemannian metric is a $C^\infty$ limit of
+real-analytic Riemannian metrics.
+\end{lemma}
+\begin{proof}
+By Whitney \cite[Section~8, Theorem~1, p.~654]{Whitney}, choose
+a smooth embedding $\iota:M\hookrightarrow\R^N$ whose image is
+a real-analytic submanifold. Pull back its analytic structure to
+$M$ and identify tangent spaces with their images under $\dd\iota$.","\begin{lemma}[Real-analytic approximation of metrics]\label{lem:analytic-approx}
+A closed smooth surface admits a compatible real-analytic structure
+in which every smooth Riemannian metric is a $C^\infty$ limit of
+real-analytic Riemannian metrics.
+\end{lemma}
+\begin{proof}
+By Whitney \cite[Section~8, Theorem~1, p.~654]{Whitney}, choose
+a smooth embedding $\iota:M\hookrightarrow\R^N$ whose image is
+a real-analytic submanifold. Pull back its analytic structure to
+$M$ and identify each $T_xM$ with its image under $\dd\iota_x$.",核 Whitney 解析实现的适用阶和闭流形条件，接下来的度量逼近由文内完成。
+U015,18,sections/04-rigidity/50-density.tex,148–159,18,sections/04-rigidity/50-density.tex,149–160,修订,基点,分量函数已有指标 j，点 x 标在整个微分上。张量恒等式仍用全局一形式。,"Let $P_x$ be orthogonal projection onto $T_xM$ and let $e_j$ be
+the standard basis vectors of $\R^N$. Projecting the Euclidean
+expansion of a tangent vector gives
+$v=\sum_j\dd\iota_j(v)P_xe_j$. Hence
+\[
+ g=\sum_{j,k}a_{jk}\,\dd\iota_j\otimes\dd\iota_k,\qquad
+ a_{jk}(x)=g_x(P_xe_j,P_xe_k).
+\]
+Since $\dd\iota_j$ is analytic, only the scalar coefficients need
+approximation. Extend them by the tubular projection and multiply
+by a smooth cutoff supported in the tube and equal to one near $M$.
+This gives $\widetilde a_{jk}=\widetilde a_{kj}\in C_c^\infty(\R^N)$.","Let $P_x$ be orthogonal projection onto $T_xM$ and let $e_j$ be
+the standard basis vectors of $\R^N$. Projecting the Euclidean
+expansion of $v\in T_xM$ gives
+$v=\sum_j(\dd\iota_j)_x(v)P_xe_j$. Hence
+\[
+ g=\sum_{j,k}a_{jk}\,\dd\iota_j\otimes\dd\iota_k,\qquad
+ a_{jk}(x)=g_x(P_xe_j,P_xe_k).
+\]
+Since $\dd\iota_j$ is analytic, only the scalar coefficients need
+approximation. Extend them by the tubular projection and multiply
+by a smooth cutoff supported in the tube and equal to one near $M$.
+This gives $\widetilde a_{jk}=\widetilde a_{kj}\in C_c^\infty(\R^N)$.",欧氏正交投影给出解析切向量场，用坐标微分表示度量，保持系数对称。
+U017,12,sections/05-currents/10-currents.tex,92–112,12,sections/05-currents/10-currents.tex,92–94,拆分,拆分,保留指数二的基本域计数和交数翻倍。,"For nonorientable $M$, regard $\alpha$ as a current $J\alpha$
+for the orientation subgroup of index two. A fundamental domain for linked pairs upstairs is the union
+of two translates of one downstairs. Thus $i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta)$.
+For density on $M$, let $\widehat c$ be a closed
+curve upstairs and $c$ its parametrized projection. We claim that
+$Jc=\widehat c+\tau_*\widehat c$, where $\tau$ is the covering
+involution. Indeed, the stabilizer of a hyperbolic axis is discrete
+and cyclic, acting by translations since a reflection would fix a
+point. For a two-sided primitive curve the axes split into two
+orbits upstairs. For a one-sided primitive curve the primitive
+period doubles upstairs, and the two equal summands account for
+both traversals downstairs. Further iterates multiply both sides
+equally. If $w_n\widehat c_n\rightharpoonup J\alpha$, averaging
+with the image under $\tau$ gives
+\[
+ J\bigl((w_n/2)c_n\bigr)
+ =\frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)
+ \rightharpoonup J\alpha,
+\]
+since $J\alpha$ is $\tau$-invariant. The endpoint space is
+unchanged, so $(w_n/2)c_n\rightharpoonup\alpha$ downstairs.","For nonorientable $M$, regard $\alpha$ as a current $J\alpha$
+for the orientation subgroup of index two. A fundamental domain for linked pairs upstairs is the union
+of two translates of one downstairs. Thus $i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta)$.",指数二使交数翻倍。单侧原始周期在上方加倍，用覆盖对合取平均时权为 w_n/2。
+U017,12,sections/05-currents/10-currents.tex,92–112,13,sections/05-currents/10-currents.tex,96–100,拆分,定义,区分覆盖对合对 currents 的诱导作用与端点对映射对 Radon 测度的前推。覆盖变换不变性消除提升选择。,"For nonorientable $M$, regard $\alpha$ as a current $J\alpha$
+for the orientation subgroup of index two. A fundamental domain for linked pairs upstairs is the union
+of two translates of one downstairs. Thus $i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta)$.
+For density on $M$, let $\widehat c$ be a closed
+curve upstairs and $c$ its parametrized projection. We claim that
+$Jc=\widehat c+\tau_*\widehat c$, where $\tau$ is the covering
+involution. Indeed, the stabilizer of a hyperbolic axis is discrete
+and cyclic, acting by translations since a reflection would fix a
+point. For a two-sided primitive curve the axes split into two
+orbits upstairs. For a one-sided primitive curve the primitive
+period doubles upstairs, and the two equal summands account for
+both traversals downstairs. Further iterates multiply both sides
+equally. If $w_n\widehat c_n\rightharpoonup J\alpha$, averaging
+with the image under $\tau$ gives
+\[
+ J\bigl((w_n/2)c_n\bigr)
+ =\frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)
+ \rightharpoonup J\alpha,
+\]
+since $J\alpha$ is $\tau$-invariant. The endpoint space is
+unchanged, so $(w_n/2)c_n\rightharpoonup\alpha$ downstairs.","Write $\tau_*$ for the action of the covering involution $\tau$ on
+currents upstairs. On the representing Radon measures this action
+is $F_\#$, where $F$ is the map on unordered endpoint pairs induced
+by a lift of $\tau$ to $\widetilde M$. Deck invariance makes the
+choice of lift immaterial.",指数二使交数翻倍。单侧原始周期在上方加倍，用覆盖对合取平均时权为 w_n/2。
+U017,12,sections/05-currents/10-currents.tex,92–112,14,sections/05-currents/10-currents.tex,102–119,拆分,记号,诱导作用仍写作 τ_*。投影曲线按参数计重，迭代与两侧权重保持。,"For nonorientable $M$, regard $\alpha$ as a current $J\alpha$
+for the orientation subgroup of index two. A fundamental domain for linked pairs upstairs is the union
+of two translates of one downstairs. Thus $i_{\widehat M}(J\alpha,J\beta)=2i_M(\alpha,\beta)$.
+For density on $M$, let $\widehat c$ be a closed
+curve upstairs and $c$ its parametrized projection. We claim that
+$Jc=\widehat c+\tau_*\widehat c$, where $\tau$ is the covering
+involution. Indeed, the stabilizer of a hyperbolic axis is discrete
+and cyclic, acting by translations since a reflection would fix a
+point. For a two-sided primitive curve the axes split into two
+orbits upstairs. For a one-sided primitive curve the primitive
+period doubles upstairs, and the two equal summands account for
+both traversals downstairs. Further iterates multiply both sides
+equally. If $w_n\widehat c_n\rightharpoonup J\alpha$, averaging
+with the image under $\tau$ gives
+\[
+ J\bigl((w_n/2)c_n\bigr)
+ =\frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)
+ \rightharpoonup J\alpha,
+\]
+since $J\alpha$ is $\tau$-invariant. The endpoint space is
+unchanged, so $(w_n/2)c_n\rightharpoonup\alpha$ downstairs.","For density on $M$, let $\widehat c$ be a closed curve upstairs
+and $c$ its parametrized projection. We claim that
+$Jc=\widehat c+\tau_*\widehat c$.
+Indeed, the stabilizer of a hyperbolic axis is discrete
+and cyclic, acting by translations since a reflection would fix a
+point. For a two-sided primitive curve the axes split into two
+orbits upstairs. For a one-sided primitive curve the primitive
+period doubles upstairs, and the two equal summands account for
+both traversals downstairs. Further iterates multiply both sides
+equally. If $w_n\widehat c_n\rightharpoonup J\alpha$, averaging
+with the image under $\tau$ gives
+\[
+ J\bigl((w_n/2)c_n\bigr)
+ =\frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)
+ \rightharpoonup J\alpha,
+\]
+since $J\alpha$ is $\tau$-invariant. The endpoint space is
+unchanged, so $(w_n/2)c_n\rightharpoonup\alpha$ downstairs.",指数二使交数翻倍。单侧原始周期在上方加倍，用覆盖对合取平均时权为 w_n/2。
+U018,8,sections/05-currents/20-liouville-current.tex,76–89,8,sections/05-currents/20-liouville-current.tex,76–83,拆分,归一,写明 μ_g/(2π) 的质量为总面积，投影是不归一的面积元。,"We now construct the \emph{Liouville current} $C_g$.
+We use $\Liouville{g}/(2\pi)$, of mass $\Ar{g}$, so that
+projection gives the area element. Lift this measure locally
+to $S^g\widetilde M$. The lifted
+flow acts freely and properly by minimization. In flow boxes,
+translation invariance factors the lifted measure into arclength
+and a transverse measure on oriented lines. The transverse measures
+agree under changes of section. We add the two orientations and
+push the resulting measure forward by the endpoint map. The
+construction is equivariant. To see local finiteness, take a compact
+set of endpoint pairs. The corresponding hyperbolic lines all meet
+a common compact ball, so the $g$-lines meet a fixed enlargement
+of this ball. Each spends at least a unit of time in a further
+enlargement of finite Liouville mass.","To construct the \emph{Liouville current} $C_g$, we use
+$\Liouville{g}/(2\pi)$ on $S^gM$. It has mass $\Ar{g}$ and satisfies
+$\pi_\#(\Liouville{g}/(2\pi))=\dd\Ar{g}$.
+Lift this measure locally to $S^g\widetilde M$, where the flow
+acts freely and properly by minimization. In flow boxes, translation
+invariance factors the lift into arclength and a transverse measure
+on oriented lines. The transverse measures agree under changes of section.
+We sum over the two orientations and push forward by the endpoint map.",先除以 2π 得质量 A，再作横截分解和两向相加。共同紧球的扩大给端点测度局部有限。
+U018,8,sections/05-currents/20-liouville-current.tex,76–89,9,sections/05-currents/20-liouville-current.tex,85–89,拆分,拆分,局部有限性论证独立成段，不改变端点映射和对两种定向求和的约定。,"We now construct the \emph{Liouville current} $C_g$.
+We use $\Liouville{g}/(2\pi)$, of mass $\Ar{g}$, so that
+projection gives the area element. Lift this measure locally
+to $S^g\widetilde M$. The lifted
+flow acts freely and properly by minimization. In flow boxes,
+translation invariance factors the lifted measure into arclength
+and a transverse measure on oriented lines. The transverse measures
+agree under changes of section. We add the two orientations and
+push the resulting measure forward by the endpoint map. The
+construction is equivariant. To see local finiteness, take a compact
+set of endpoint pairs. The corresponding hyperbolic lines all meet
+a common compact ball, so the $g$-lines meet a fixed enlargement
+of this ball. Each spends at least a unit of time in a further
+enlargement of finite Liouville mass.","The construction is equivariant. To see local finiteness, take a compact
+set of endpoint pairs. The corresponding hyperbolic lines all meet
+a common compact ball, so the $g$-lines meet a fixed enlargement
+of this ball. Each spends at least a unit of time in a further
+enlargement of finite Liouville mass.",先除以 2π 得质量 A，再作横截分解和两向相加。共同紧球的扩大给端点测度局部有限。
+U019,1,sections/05-currents/30-angular-rigidity.tex,1–17,1,sections/05-currents/30-angular-rigidity.tex,1–17,修订,记号,极限测度投影为未归一的面积元，故质量为总面积。,"\subsection{Angular rigidity from short segments}\label{sec:angles}
+\begin{proposition}\label{prop:angular}
+Let $h_n\to g$ smoothly in $\mathcal O$. Let $\gamma_n$ be a closed
+$h_n$-geodesic in the class $c_n$ and $w_n>0$. Suppose
+\[
+    w_nc_n\rightharpoonup C_g,\qquad
+    \nu_n=w_n\orbmeas{\gamma_n}\rightharpoonup\nu,\qquad
+    \pi_*\nu=\dd\Ar{g},
+\]
+where the second limit uses radial identification.
+Then $\nu=\Liouville{g}/(2\pi)$.
+\end{proposition}
+\begin{proof}
+We first estimate the area of the set of pairs of starting times
+on the parameter circle of $\gamma_n$ for which two segments of
+length $s$ meet on $M$. We shall keep $s$ fixed as $n\to\infty$
+and then let $s\downarrow0$.","\subsection{Angular rigidity from short segments}\label{sec:angles}
+\begin{proposition}\label{prop:angular}
+Let $h_n\to g$ smoothly in $\mathcal O$. Let $\gamma_n$ be a closed
+$h_n$-geodesic in the class $c_n$ and $w_n>0$. Suppose
+\[
+    w_nc_n\rightharpoonup C_g,\qquad
+    \nu_n=w_n\orbmeas{\gamma_n}\rightharpoonup\nu,\qquad
+    \pi_\#\nu=\dd\Ar{g},
+\]
+where the second limit uses radial identification.
+Then $\nu=\Liouville{g}/(2\pi)$.
+\end{proposition}
+\begin{proof}
+We first estimate the area of the set of pairs of starting times
+on the parameter circle of $\gamma_n$ for which two segments of
+length $s$ meet on $M$. We shall keep $s$ fixed as $n\to\infty$
+and then let $s\downarrow0$.",命题的三个假设均保留。在证明开头先给两个极限次序和参数圆上的计数对象。
+U019,7,sections/05-currents/30-angular-rigidity.tex,82–88,7,sections/05-currents/30-angular-rigidity.tex,82–88,修订,记号,相应分解中的纤维测度是概率。未把底面面积替换为概率。,"We now use the hypothesis $\pi_*\nu=\dd\Ar{g}$ to write
+$\dd\nu(x,v)=\dd\Ar{g}(x)\,\dd\mu_x(v)$, where $\mu_x$ is a
+probability on $S_x^gM$ for almost every $x$.
+In the plane, a segment of length $s$ in direction $w$ meets
+$[0,s]v$ precisely when it starts in $[0,s]v-[0,s]w$.
+To use this observation on $M$ we must account for the variation
+of $\mu_x$ with $x$.","We now use the hypothesis $\pi_\#\nu=\dd\Ar{g}$ to write
+$\dd\nu(x,v)=\dd\Ar{g}(x)\,\dd\mu_x(v)$, where $\mu_x$ is a
+probability on $S_x^gM$ for almost every $x$.
+In the plane, a segment of length $s$ in direction $w$ meets
+$[0,s]v$ precisely when it starts in $[0,s]v-[0,s]w$.
+To use this observation on $M$ we must account for the variation
+of $\mu_x$ with $x$.",明确投影假设在此给出纤维概率。平面相交引出需控制条件测度随底点变化的问题。
+U019,8,sections/05-currents/30-angular-rigidity.tex,90–108,8,sections/05-currents/30-angular-rigidity.tex,90–112,修订,陈列,明确限制到半径 2s 闭球的原像后乘 s⁻²，再缩放底点、平移向量。极限在固定紧空间上取。,"A meeting requires $d_g(x,y)\leq2s$. Write $y=\exp_x(s\zeta)$
+and transport the second vector back to $w\in S_x^gM$ along
+the short radial segment.
+For almost every $x$, the image of $s^{-2}\dd\nu(y,\cdot)$ over
+this ball under the map to $(\zeta,w)$ converges weakly on
+$\overline B_2(0)\times S_x^gM$ to $\dd\zeta\,\dd\mu_x(w)$.
+In a local orthonormal frame take $x$ to be a common Lebesgue point of
+$F_a(y)=\int a\,\dd\mu_y$ for a countable dense family of continuous
+angular tests. Parallel transport changes angles by $O(s)$ in this
+frame, hence changes $a$ by $o(1)$ uniformly. For a product test
+$b(\zeta)a(w)$ the error in replacing
+$F_a(y)$ by $F_a(x)$ is bounded by
+\[
+    \|b\|_\infty s^{-2}
+    \int_{B_g(x,2s)}|F_a(y)-F_a(x)|\,\dd\Ar{g}(y)=o(1).
+\]
+The rescaled area Jacobian tends uniformly to one. Since the
+masses are uniformly bounded, we can pass from finite sums of
+product tests to arbitrary continuous tests by uniform approximation.","A meeting requires $d_g(x,y)\leq2s$. Write $y=\exp_x(s\zeta)$
+and let $w\in S_x^gM$ be the parallel translate of $u\in S_y^gM$
+back to $x$ along the short radial segment.
+For almost every $x$, as $s\downarrow0$,
+\[
+ \bigl((y,u)\mapsto(\zeta,w)\bigr)_\#
+ \bigl(s^{-2}\nu|_{\pi^{-1}(\overline B_g(x,2s))}\bigr)
+ \rightharpoonup \dd\zeta\,\dd\mu_x(w)
+ \quad\text{on }\overline B_2(0)\times S_x^gM.
+\]
+In a local orthonormal frame take $x$ to be a common Lebesgue point of
+$F_a(y)=\int a\,\dd\mu_y$ for a countable dense family of continuous
+angular tests. Parallel transport changes angles by $O(s)$ in this
+frame, hence changes $a$ by $o(1)$ uniformly. For a product test
+$b(\zeta)a(w)$ the error in replacing
+$F_a(y)$ by $F_a(x)$ is bounded by
+\[
+    \|b\|_\infty s^{-2}
+    \int_{B_g(x,2s)}|F_a(y)-F_a(x)|\,\dd\Ar{g}(y)=o(1).
+\]
+The rescaled area Jacobian tends uniformly to one. Since the
+masses are uniformly bounded, we can pass from finite sums of
+product tests to arbitrary continuous tests by uniform approximation.",同时取可数稠密角测试的 Lebesgue 点，平行移动误差一致，乘积逼近利用总质量有界。
+U019,11,sections/05-currents/30-angular-rigidity.tex,141–166,11,sections/05-currents/30-angular-rigidity.tex,145–171,修订,传递,反演不变性先传到弱极限，再传到几乎处处的条件测度，由此消去奇数模。,"For uniform directions the mean of $|\sin\angle(v,w)|$ is
+$2/\pi$, exactly the constant in \eqref{eq:short-crossing}.
+Any nonvanishing Fourier coefficient of positive even order
+lowers this mean. Indeed, in a local frame write
+$\widehat\mu_x(k)=\int e^{-ik\theta}\,\dd\mu_x(\theta)$.
+The integral of $\cos(2k(\theta-\phi))$ against
+$\dd\mu_x(\theta)\,\dd\mu_x(\phi)$ is $|\widehat\mu_x(2k)|^2$.
+Inserting the absolutely convergent expansion
+\[
+    |\sin t|=\frac2\pi-\frac4\pi\sum_{k\geq1}
+    \frac{\cos(2kt)}{4k^2-1}
+\]
+into \eqref{eq:angular-bound} and using \eqref{eq:short-crossing} gives
+\[
+    \frac2\pi\Ar{g}\leq\frac2\pi\Ar{g}
+    -\frac4\pi\sum_{k\geq1}
+    \frac{\int_M|\widehat\mu_x(2k)|^2\,\dd\Ar{g}(x)}{4k^2-1}.
+\]
+The moduli are independent of the frame. Every summand is
+nonnegative, so each integral vanishes. Outside a single null
+set all nonconstant even modes therefore vanish.
+The kernel $|\sin t|$ has period $\pi$ and hence detects no odd
+modes. These vanish by reversal invariance, which passes from
+$\nu_n$ to $\nu$ and hence to almost every $\mu_x$. By Fourier
+uniqueness, $\dd\mu_x=\dd\theta/(2\pi)$ almost everywhere.
+\end{proof}","For uniform directions the mean of $|\sin\angle(v,w)|$ is
+$2/\pi$, exactly the constant in \eqref{eq:short-crossing}.
+Any nonvanishing Fourier coefficient of positive even order
+lowers this mean. Indeed, in a local frame write
+$\widehat\mu_x(k)=\int e^{-ik\theta}\,\dd\mu_x(\theta)$.
+The integral of $\cos(2k(\theta-\phi))$ against
+$\dd\mu_x(\theta)\,\dd\mu_x(\phi)$ is $|\widehat\mu_x(2k)|^2$.
+Inserting the absolutely convergent expansion
+\[
+    |\sin t|=\frac2\pi-\frac4\pi\sum_{k\geq1}
+    \frac{\cos(2kt)}{4k^2-1}
+\]
+into \eqref{eq:angular-bound} and using \eqref{eq:short-crossing} gives
+\[
+    \frac2\pi\Ar{g}\leq\frac2\pi\Ar{g}
+    -\frac4\pi\sum_{k\geq1}
+    \frac{\int_M|\widehat\mu_x(2k)|^2\,\dd\Ar{g}(x)}{4k^2-1}.
+\]
+The moduli are independent of the frame. Every summand is
+nonnegative, so each integral vanishes. Outside a single null
+set all nonconstant even modes therefore vanish.
+The kernel $|\sin t|$ has period $\pi$ and hence detects no odd
+modes. Since $R_\#\nu_n=\nu_n$, we have $R_\#\nu=\nu$.
+Thus almost every $\mu_x$ is reversal invariant and its odd modes
+vanish. Fourier uniqueness gives $\dd\mu_x=\dd\theta/(2\pi)$
+almost everywhere.
+\end{proof}",绝对收敛的正弦绝对值展开给负号和偶模平方。取共同零集，奇模另由反演消去，最后用 Fourier 唯一性。
+U021,7,sections/06-selection/10-minimizers.tex,60–72,7,sections/06-selection/10-minimizers.tex,60–73,修订,基点,极大值在底面取到，微分作用在提升点 x。终速度和初速度的像有相同基点。,"On the torus or Klein bottle take a nonidentity
+central deck transformation $\delta$ (on the Klein bottle take
+$a^2$ in the presentation $aba^{-1}=b^{-1}$). By centrality the
+smooth function $x\mapsto d_h(x,\delta x)$ descends to $M$.
+At a maximum, the first variation of distance shows that the
+terminal velocity of the unique joining segment is the image of
+its initial velocity under $\dd\delta$. The segment thus projects
+to a closed geodesic. By Lemma~\ref{lem:minimizing}
+its length is minimal in the class of $\delta$. Since every
+segment from $x$ to $\delta x$ projects to a loop in this class,
+the displacement is constant. Every point is then a maximum
+and so lies on a closed geodesic in the same class, contrary to
+Lemma~\ref{lem:unique-minimizer}.","On the torus or Klein bottle take a nonidentity
+central deck transformation $\delta$ (on the Klein bottle take
+$a^2$ in the presentation $aba^{-1}=b^{-1}$). By centrality the
+smooth function $x\mapsto d_h(x,\delta x)$ descends to $M$.
+Choose a lift $x$ of a maximum point. By the first variation of
+distance, the terminal velocity of the unique geodesic segment
+from $x$ to $\delta x$ is the image of its initial velocity under
+$\dd\delta_x$. The segment thus projects
+to a closed geodesic. By Lemma~\ref{lem:minimizing}
+its length is minimal in the class of $\delta$. Since every
+segment from $x$ to $\delta x$ projects to a loop in this class,
+the displacement is constant. Every point is then a maximum
+and so lies on a closed geodesic in the same class, contrary to
+Lemma~\ref{lem:unique-minimizer}.",环面和 Klein 瓶用中心变换，位移最大值给闭测地线，又是该类最短长度，故位移常值，与唯一性冲突。
+U021,9,sections/06-selection/10-minimizers.tex,90–99,9,sections/06-selection/10-minimizers.tex,91–100,修订,记号,式 (6.1) 以底面测试函数积分投影后的弧长测度，长度变分未归一。,"For the family
+$g_t=e^{2t\cdot f}g$, where $f=(f_1,\ldots,f_m)$ and
+$t\cdot f=\sum_i t_i f_i$, we apply this argument in each
+coordinate direction at $t$ to obtain
+\begin{equation}\label{eq:length-variation}
+ \partial_{t_i}\Len{g_t}(c)
+ =\int_{\gamma_c(g_t)}f_i\,\dd s_{g_t}
+ =\int_M f_i\,\dd(\pi_*\orbmeas{\gamma_c(g_t)})
+ \qquad(g_t\in\mathcal O).
+\end{equation}","For the family
+$g_t=e^{2t\cdot f}g$, where $f=(f_1,\ldots,f_m)$ and
+$t\cdot f=\sum_i t_i f_i$, we apply this argument in each
+coordinate direction at $t$ to obtain
+\begin{equation}\label{eq:length-variation}
+ \partial_{t_i}\Len{g_t}(c)
+ =\int_{\gamma_c(g_t)}f_i\,\dd s_{g_t}
+ =\int_M f_i\,\dd(\pi_\#\orbmeas{\gamma_c(g_t)})
+ \qquad(g_t\in\mathcal O).
+\end{equation}",逐坐标使用同一单参数论证，轨道测度尚带总长度，式 (6.1) 不另除长度。
+U022,2,sections/06-selection/20-selection.tex,5–27,2,sections/06-selection/20-selection.tex,5–27,修订,方向,两边都由各自的逆径向映射前推。被比较的是概率测度。,"\begin{proposition}\label{prop:selection}
+Each $g\in\mathcal O$ admits metrics $h_j\in\mathcal O$ and
+closed $h_j$-geodesics $\gamma_j$ with
+\[
+ h_j\longrightarrow g\ \text{smoothly},\qquad
+ (\rho_{h_j}^{-1})_*
+ \left(\frac{\orbmeas{\gamma_j}}{\Len{h_j}(\gamma_j)}\right)
+ \rightharpoonup(\rho_g^{-1})_*\LiouvilleProb{g}.
+\]
+\end{proposition}
+\begin{proof}
+By Section~\ref{sec:current}, choose classes $c_n$ and weights
+$w_n>0$ with $w_nc_n\rightharpoonup C_g$. Fix smooth real test
+functions $f_1,\ldots,f_m$ with $f_1=1$. Take a closed ball $B$
+of positive radius centered at zero in $\R^m$ so small that
+$g_t\in\mathcal O$ on a neighborhood of $B$. For each fixed
+$t\in B$, by \eqref{eq:length-current}, continuity of intersection
+and \eqref{eq:conformal-bound},
+\[
+ w_n\Len{g_t}(c_n)\longrightarrow
+ \Len{g_t}(C_g)\le\int_M e^{t\cdot f}\,\dd\Ar{g},
+\]
+with equality at $t=0$ by \eqref{eq:crofton}.","\begin{proposition}\label{prop:selection}
+Each $g\in\mathcal O$ admits metrics $h_j\in\mathcal O$ and
+closed $h_j$-geodesics $\gamma_j$ with
+\[
+ h_j\longrightarrow g\ \text{smoothly},\qquad
+ (\rho_{h_j}^{-1})_\#
+ \left(\frac{\orbmeas{\gamma_j}}{\Len{h_j}(\gamma_j)}\right)
+ \rightharpoonup(\rho_g^{-1})_\#\LiouvilleProb{g}.
+\]
+\end{proposition}
+\begin{proof}
+By Section~\ref{sec:current}, choose classes $c_n$ and weights
+$w_n>0$ with $w_nc_n\rightharpoonup C_g$. Fix smooth real test
+functions $f_1,\ldots,f_m$ with $f_1=1$. Take a closed ball $B$
+of positive radius centered at zero in $\R^m$ so small that
+$g_t\in\mathcal O$ on a neighborhood of $B$. For each fixed
+$t\in B$, by \eqref{eq:length-current}, continuity of intersection
+and \eqref{eq:conformal-bound},
+\[
+ w_n\Len{g_t}(c_n)\longrightarrow
+ \Len{g_t}(C_g)\le\int_M e^{t\cdot f}\,\dd\Ar{g},
+\]
+with equality at $t=0$ by \eqref{eq:crofton}.",每个固定 t 用交数连续性和共形上界，t=0 时等号。取闭球并保证邻域仍在 O 中。
+U022,7,sections/06-selection/20-selection.tex,78–105,7,sections/06-selection/20-selection.tex,78–105,修订,记号,底面面积与端点空间上的 current 属于不同的弱收敛。对角选取及同一参数保持。,"Choose a sequence of smooth real functions dense in $C(M)$
+for the uniform norm, starting with $1$. For the first $m$ tests,
+choose $B$ so small that for every $t\in B$ the first $m$
+seminorms of $g_t-g$ defining the smooth topology are below $1/m$.
+Write
+$t_n^{(m)}$ for the maximizers chosen with these tests and
+this ball. Choose $n(m)$ strictly increasing so that the errors
+in \eqref{eq:moments} are below $1/m$ for all $i\le m$. Put
+\[
+ h_m=g_{t_{n(m)}^{(m)}},\qquad
+ \gamma_m=\gamma_{c_{n(m)}}(h_m),\qquad
+ \nu_m=w_{n(m)}\orbmeas{\gamma_m}.
+\]
+Then $h_m\to g$ smoothly. The test $f_1=1$ shows that the masses
+converge to $\Ar{g}$.
+By uniform approximation and the choice of classes,
+\[
+ \pi_*\nu_m\rightharpoonup\dd\Ar{g},\qquad
+ w_{n(m)}c_{n(m)}\rightharpoonup C_g .
+\]
+After radial identification, boundedness of the masses gives
+weak relative compactness on $S^{g_*}M$. By Lemma~\ref{lem:closed-graph}
+every subsequential limit projects to $\dd\Ar{g}$.
+Proposition~\ref{prop:angular} therefore gives
+$\nu_m\rightharpoonup\Liouville{g}/(2\pi)$ for the whole sequence.
+Dividing $\nu_m$ by its mass $w_{n(m)}\Len{h_m}(\gamma_m)$
+cancels the weight and gives the asserted probability limit.
+\end{proof}","Choose a sequence of smooth real functions dense in $C(M)$
+for the uniform norm, starting with $1$. For the first $m$ tests,
+choose $B$ so small that for every $t\in B$ the first $m$
+seminorms of $g_t-g$ defining the smooth topology are below $1/m$.
+Write
+$t_n^{(m)}$ for the maximizers chosen with these tests and
+this ball. Choose $n(m)$ strictly increasing so that the errors
+in \eqref{eq:moments} are below $1/m$ for all $i\le m$. Put
+\[
+ h_m=g_{t_{n(m)}^{(m)}},\qquad
+ \gamma_m=\gamma_{c_{n(m)}}(h_m),\qquad
+ \nu_m=w_{n(m)}\orbmeas{\gamma_m}.
+\]
+Then $h_m\to g$ smoothly. The test $f_1=1$ shows that the masses
+converge to $\Ar{g}$.
+By uniform approximation and the choice of classes,
+\[
+ \pi_\#\nu_m\rightharpoonup\dd\Ar{g},\qquad
+ w_{n(m)}c_{n(m)}\rightharpoonup C_g .
+\]
+After radial identification, boundedness of the masses gives
+weak relative compactness on $S^{g_*}M$. By Lemma~\ref{lem:closed-graph}
+every subsequential limit projects to $\dd\Ar{g}$.
+Proposition~\ref{prop:angular} therefore gives
+$\nu_m\rightharpoonup\Liouville{g}/(2\pi)$ for the whole sequence.
+Dividing $\nu_m$ by its mass $w_{n(m)}\Len{h_m}(\gamma_m)$
+cancels the weight and gives the asserted probability limit.
+\end{proof}",先固定 m 和球半径，再递增选取 n(m)。常数测试控制总质量，命题 5.4 决定全列，除总质量时权重相消。
+U023,6,sections/06-selection/30-closing.tex,37–45,6,sections/06-selection/30-closing.tex,37–45,修订,图注,左图标点微分。右图让整个切丛映射交织相同时间的流映射。,"\begin{figure}[!htb]
+\centering
+\input{figures/06-selection/30-closing/10-closing}
+\caption{Closing a prescribed tangent vector.
+(a) $F_j$ sends $x$ to $x_j$ and $D_xF_j$ sends $v$ to $v_j$.
+(b) The isometry $F_j$ transfers the period $T_j$ of $z_j$
+to $z$ for the pullback metric.}
+\label{fig:closing}
+\end{figure}","\begin{figure}[!htb]
+\centering
+\input{figures/06-selection/30-closing/10-closing}
+\caption{Closing a prescribed tangent vector.
+(a) $F_j$ sends $x$ to $x_j$ and $(\dd F_j)_x$ sends $v$ to $v_j$.
+(b) The tangent map $TF_j$ sends $z$ to $z_j$ and intertwines
+the two time-$T_j$ maps.}
+\label{fig:closing}
+\end{figure}",A022 对照点的移动和导数对向量的作用。右图横箭头均标同一周期 T_j。
+U023,7,sections/06-selection/30-closing.tex,47–59,7,sections/06-selection/30-closing.tex,47–59,修订,基点,局部表达在 x 取微分作用于 v，结果位于 x_j。,"To prescribe the initial vector we use a diffeomorphism close
+to the identity, as in the argument preceding Corollary~4 of
+\cite[p.~363]{Rifford}. Work in a chart about $x$, writing
+$v,v_j$ in its coordinate frame. Choose a compactly supported
+cutoff $\chi$ in the chart, equal to one near $x$, and a linear
+functional $\beta$ with $\beta(v)=1$. Set
+\[
+ F_j(y)=y+\chi(y)\bigl(x_j-x+\beta(y-x)(v_j-v)\bigr)
+\]
+and extend by the identity. Then $F_j(x)=x_j$ and
+$D_xF_j(v)=v+\beta(v)(v_j-v)=v_j$ (Figure~\ref{fig:closing}(a)).
+Since $F_j$ tends smoothly to the identity, it is a diffeomorphism
+for large $j$.","To prescribe the initial vector we use a diffeomorphism close
+to the identity, as in the argument preceding Corollary~4 of
+\cite[p.~363]{Rifford}. Work in a chart about $x$, writing
+$v,v_j$ in its coordinate frame. Choose a compactly supported
+cutoff $\chi$ in the chart, equal to one near $x$, and a linear
+functional $\beta$ with $\beta(v)=1$. Set
+\[
+ F_j(y)=y+\chi(y)\bigl(x_j-x+\beta(y-x)(v_j-v)\bigr)
+\]
+and extend by the identity. Then $F_j(x)=x_j$ and
+$(\dd F_j)_x(v)=v+\beta(v)(v_j-v)=v_j$ (Figure~\ref{fig:closing}(a)).
+Since $F_j$ tends smoothly to the identity, it is a diffeomorphism
+for large $j$.",引 Rifford 第 363 页作构造思路的比较，直接用截断函数核 F_j(x)=x_j 及 D_xF_j(v)=v_j。
+U023,8,sections/06-selection/30-closing.tex,61–66,8,sections/06-selection/30-closing.tex,61–66,修订,展开,度量沿 F_j 拉回，单位切向量经 TF_j 向前对应，周期 T_j 未重新参数化。,"Set $g_j=F_j^*h_j$. Then $g_j\to g$ smoothly and
+$F_j:(M,g_j)\to(M,h_j)$ is an isometry. Thus $z$ is a $g_j$-unit
+vector and $TF_j$ conjugates the flows with the same time
+parameter (Figure~\ref{fig:closing}(b)). Since $TF_j(z)=z_j$,
+we have $\geoflow{g_j}{T_j}z=z$.
+\end{proof}","Set $g_j=F_j^*h_j$. Then $g_j\to g$ smoothly and
+$F_j\colon(M,g_j)\to(M,h_j)$ is an isometry, so $z\in S^{g_j}M$.
+The tangent map $TF_j(y,w)=(F_j(y),(\dd F_j)_y(w))$ conjugates
+the flows without changing time (Figure~\ref{fig:closing}(b)).
+Since $TF_j(z)=z_j$, we have $\geoflow{g_j}{T_j}z=z$.
+\end{proof}",指定初向量靠拉回度量 g_j=F_j* h_j。等距给单位条件和保时共轭。
+U025,1,sections/07-consequences/20-quotient.tex,1–7,1,sections/07-consequences/20-quotient.tex,1–5,修订,区分,负欧拉示性数改用文字，χ 在同一段落群中只作商映射。保留固定度量、单条定向轨道、对称化之前的弱收敛。,"\subsection{Individual approximation without focal points}\label{sec:quotient}
+Suppose $\chi(M)<0$ and $g$ has no focal points. Then
+$\LiouvilleProb{g}$ is a weak limit of normalized arclength
+measures on individual oriented periodic orbits of this same
+metric, even before symmetrization. We shall approximate
+the projected measure by periodic orbit probabilities on a
+quotient and lift these orbits to $S^gM$.","\subsection{Individual approximation without focal points}\label{sec:quotient}
+Suppose $M$ has negative Euler characteristic and $g$ has no focal
+points. Then $\LiouvilleProb{g}$ is a weak limit of normalized arclength
+measures on individual oriented periodic orbits of $g$, even before
+symmetrization. We first pass to a quotient flow.",指明 χ<0、无焦点和对称化前的结论，给出投影再提升的顺序。
+U025,2,sections/07-consequences/20-quotient.tex,9–15,2,sections/07-consequences/20-quotient.tex,7–14,修订,交换性,由按原时间交换的两条流推出商概率不变，分别陈述周期提升存在性和概率提升唯一性。,"Assume first that $M$ is oriented, so its genus is greater than one.
+Let $\chi:S^gM\to Y$ be the time-preserving quotient of Gelfert and
+Ruggiero \cite[Theorem~A and Definition~4.1]{GR}. Write $\psi_t$ for the
+flow on the compact metric space $Y$ (Figure~\ref{fig:quotient}).
+We shall show that every periodic orbit of $\psi_t$ has a periodic
+lift and that the probability $\lambda=\chi_*\LiouvilleProb{g}$
+has a unique lift.","Assume first that $M$ is oriented, hence of genus at least two.
+Let $\chi\colon S^gM\to Y$ be the time-preserving quotient of
+Gelfert and Ruggiero \cite[Theorem~A and Definition~4.1]{GR},
+with flow $\psi_t$ on the compact metric space $Y$.
+Since $\chi\circ\geoflow{g}{t}=\psi_t\circ\chi$ (Figure~\ref{fig:quotient}),
+$\lambda:=\chi_\#\LiouvilleProb{g}$ satisfies $(\psi_t)_\#\lambda=\lambda$.
+We shall show that every periodic orbit of $\psi_t$ has a periodic
+lift and that $\lambda$ has a unique probability lift.",记 λ 为指定的像概率，先在定向高亏格商流上说明两种提升任务。
+U025,12,sections/07-consequences/20-quotient.tex,117–126,12,sections/07-consequences/20-quotient.tex,116–120,拆分,传递,商映射连续，概率提升的子列弱极限仍推至 λ。由唯一性和紧性得到整列极限。,"Lift each periodic orbit using a fixed point of the return to
+its fiber. Since $\chi$ preserves time, the lifted probabilities
+project to the prescribed ones. By continuity of $\chi$ every
+weak limit of the lifts projects to $\lambda$, so uniqueness and
+compactness give convergence to $\LiouvilleProb{g}$.
+For a nonorientable surface apply the argument to the orientation
+cover. Projection preserves time along the orbits and sends the
+normalized Liouville measure upstairs to $\LiouvilleProb{g}$ by
+Lemma~\ref{lem:orientation-lift}. In either case symmetrization
+preserves the limit.","Lift each periodic orbit using a fixed point of the return to
+its fiber. Since $\chi$ preserves time, the lifted probabilities
+project to the prescribed ones. For any weak limit $\nu$ of the
+lifts, continuity of $\chi$ gives $\chi_\#\nu=\lambda$. Uniqueness
+and compactness thus give convergence to $\LiouvilleProb{g}$.",保时性给投影的概率一致。紧性与 λ 的唯一提升给全列，再在非定向情形投影。对称化保极限。
+U025,12,sections/07-consequences/20-quotient.tex,117–126,13,sections/07-consequences/20-quotient.tex,122–126,拆分,投影,非定向情形以定向覆盖投回。按同一时间的轨道概率对应，最后再对称化。,"Lift each periodic orbit using a fixed point of the return to
+its fiber. Since $\chi$ preserves time, the lifted probabilities
+project to the prescribed ones. By continuity of $\chi$ every
+weak limit of the lifts projects to $\lambda$, so uniqueness and
+compactness give convergence to $\LiouvilleProb{g}$.
+For a nonorientable surface apply the argument to the orientation
+cover. Projection preserves time along the orbits and sends the
+normalized Liouville measure upstairs to $\LiouvilleProb{g}$ by
+Lemma~\ref{lem:orientation-lift}. In either case symmetrization
+preserves the limit.","For a nonorientable surface apply the argument to the orientation
+cover of Lemma~\ref{lem:orientation-lift}. The projection $\Pi$ preserves
+time along the orbits and satisfies
+$\Pi_\#\LiouvilleProb{\widehat g}=\LiouvilleProb{g}$.
+In either case symmetrization preserves the limit.",保时性给投影的概率一致。紧性与 λ 的唯一提升给全列，再在非定向情形投影。对称化保极限。

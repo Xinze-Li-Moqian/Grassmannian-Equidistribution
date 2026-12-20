@@ -1,0 +1,46 @@
+{
+  "baseline": {
+    "Grassmannian.theorem11": {
+      "reachable": 125350,
+      "project": 5657,
+      "project_dependency_digest": "87b8260e195d395cc6c9427dcda888ff33c6bdc7bc8e7e51d8374ab9ede0a89a"
+    },
+    "Grassmannian.corollary12": {
+      "reachable": 125456,
+      "project": 5680,
+      "project_dependency_digest": "d23f6a113eab333236c8d34cee05084e5b9b4aec7798bd161b703100757008cb"
+    },
+    "Grassmannian.theorem13": {
+      "reachable": 97012,
+      "project": 2734,
+      "project_dependency_digest": "59698e9c8edfec7b0905d286dbdfa3746307680708d760b8bcf557f5906f4102"
+    },
+    "Grassmannian.theorem14": {
+      "reachable": 119952,
+      "project": 3558,
+      "project_dependency_digest": "a0bf4961d843a9361dce286fb3a9b91eea57a439b0dd228e6435a6865adc05cc"
+    }
+  },
+  "current": {
+    "Grassmannian.theorem11": {
+      "reachable": 125350,
+      "project": 5657,
+      "project_dependency_digest": "87b8260e195d395cc6c9427dcda888ff33c6bdc7bc8e7e51d8374ab9ede0a89a"
+    },
+    "Grassmannian.corollary12": {
+      "reachable": 125456,
+      "project": 5680,
+      "project_dependency_digest": "d23f6a113eab333236c8d34cee05084e5b9b4aec7798bd161b703100757008cb"
+    },
+    "Grassmannian.theorem13": {
+      "reachable": 97012,
+      "project": 2734,
+      "project_dependency_digest": "59698e9c8edfec7b0905d286dbdfa3746307680708d760b8bcf557f5906f4102"
+    },
+    "Grassmannian.theorem14": {
+      "reachable": 119952,
+      "project": 3558,
+      "project_dependency_digest": "a0bf4961d843a9361dce286fb3a9b91eea57a439b0dd228e6435a6865adc05cc"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+% Both maps are linear with z=(x,v) held fixed.
+% The lower row follows its specified velocity v through the two maps.
+\begingroup
+\begin{tikzpicture}[x=1bp,y=1bp,baseline=(current bounding box.center),
+  font=\normalsize,inner sep=1.5bp,
+  map/.style={-latex,line width=.58bp,shorten <=3bp,shorten >=3bp},
+  image/.style={|-latex,line width=.53bp}]
+  \node (T) at (0,0) {$T_xM$};
+  \node (C) at (83,0) {$T_x^*M$};
+  \node (S) at (181,0) {$T_z^*(S^gM)$};
+  \draw[map] (T.east)--node[above=1bp] {$\flat_g$} (C.west);
+  \draw[map] (C.east)--node[above=1bp] {$(\dd\pi_z)^*$} (S.west);
+  \node at (0,-19) {$v$};
+  \node at (83,-19) {$v^\flat$};
+  \node at (181,-19) {$\alpha_z$};
+  \draw[image] (17,-19)--(66,-19);
+  \draw[image] (100,-19)--(154,-19);
+\end{tikzpicture}%
+\endgroup

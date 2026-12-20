@@ -1,0 +1,40 @@
+﻿level,title,labels,page,bookmark,top
+1,1. Introduction,sec:intro,1,section.1,302.205
+2,1.1. Related work,sec:related-work,3,subsection.1.1,430.272
+3,1.1.1. The closing problem,sec:closing-problem,3,subsubsection.1.1.1,415.615
+3,1.1.2. The Weyl law and equidistribution,sec:weyl-law,3,subsubsection.1.1.2,149.142
+2,1.2. Outline of the proof,sec:outline,4,subsection.1.2,266.699
+1,2. Preliminaries,sec:preliminaries,5,section.2,207.179
+1,3. Conjugate points and the support of invariant measures,sec:conjugate,8,section.3,175.019
+2,3.1. Conjugate points and positive dependence,sec:jacobi,9,subsection.3.1,589.74
+2,3.2. Transport of the vertical vector field,not:frame,10,subsection.3.2,394.31
+2,3.3. Fourier decomposition of invariant measures,sec:fourier,11,subsection.3.3,366.623
+2,3.4. Proof of Proposition 3.1,sec:support-proof,14,subsection.3.4,181.878
+1,4. Generic rigidity of invariant measures,sec:analytic,16,section.4,481.528
+2,4.1. Analytic regularity,sec:analytic-regularity,16,subsection.4.1,351.996
+2,4.2. Hyperbolic periodic orbits and homoclinic intersections,sec:hyperbolic,17,subsection.4.2,110.676
+3,4.2.1. Poincaré return maps and multipliers,sec:return-maps,18,subsubsection.4.2.1,720
+3,4.2.2. Stable and unstable manifolds,sec:weak-manifolds,19,subsubsection.4.2.2,720
+3,4.2.3. Analyticity and persistence of the local curves,sec:local-curves,19,subsubsection.4.2.3,174.11
+2,4.3. Rigidity near a hyperbolic periodic orbit,sec:local-rigidity,20,subsection.4.3,301.147
+2,4.4. Finding the hyperbolic orbit,sec:dynamics,22,subsection.4.4,135.514
+3,4.4.1. Generic dynamical properties,sec:generic-dynamics,23,subsubsection.4.4.1,720
+3,4.4.2. Birkhoff normal form and the twist condition,sec:twist,24,subsubsection.4.4.2,675.064
+3,4.4.3. Hyperbolic cycles near an elliptic point,sec:elliptic-cycles,25,subsubsection.4.4.3,720
+2,4.5. Homoclinic intersections and analytic approximation,sec:density,26,subsection.4.5,123.627
+3,4.5.1. Homoclinic intersections and the orientation cover,sec:cover-dynamics,27,subsubsection.4.5.1,720
+3,4.5.2. Persistence under metric perturbations,sec:persistence,27,subsubsection.4.5.2,300.155
+3,4.5.3. Real-analytic approximation,sec:analytic-approx,28,subsubsection.4.5.3,351.991
+3,4.5.4. Density of metrics with measure rigidity,sec:rigid-density,29,subsubsection.4.5.4,687.472
+1,5. Geodesic currents and angular rigidity,sec:currents,30,section.5,642.045
+2,5.1. Marked lengths and currents,sec:current,30,subsection.5.1,508.379
+2,5.2. Ideal endpoints and the Liouville current,sec:liouville-current,31,subsection.5.2,110.07
+2,5.3. Angular rigidity from short segments,sec:angles,33,subsection.5.3,151.745
+1,6. Selection of closed geodesics,sec:selection,36,section.6,720
+2,6.1. Minimizers in a fixed class,sec:minimizers,36,subsection.6.1,642.525
+2,6.2. Selection by conformal variation,sec:conformal-selection,37,subsection.6.2,441.413
+2,6.3. Proofs of Theorems 1.1 and 1.2,sec:reduction-main sec:reduction-closing,39,subsection.6.3,660.764
+1,7. Further consequences and examples,sec:conclusion,40,section.7,720
+2,7.1. Equidistribution for fixed metrics,sec:fixed-metrics,40,subsection.7.1,701.991
+2,7.2. Individual approximation without focal points,sec:quotient,40,subsection.7.2,266.093
+1,References,,42,section*.2,490.749

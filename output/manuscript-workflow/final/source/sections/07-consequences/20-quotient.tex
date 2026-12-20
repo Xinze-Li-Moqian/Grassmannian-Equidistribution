@@ -1,0 +1,126 @@
+\subsection{Individual approximation without focal points}\label{sec:quotient}
+Suppose $\chi(M)<0$ and $g$ has no focal points. Then
+$\LiouvilleProb{g}$ is a weak limit of normalized arclength
+measures on individual oriented periodic orbits of this same
+metric, even before symmetrization. We shall approximate
+the projected measure by periodic orbit probabilities on a
+quotient and lift these orbits to $S^gM$.
+
+Assume first that $M$ is oriented, so its genus is greater than one.
+Let $\chi:S^gM\to Y$ be the time-preserving quotient of Gelfert and
+Ruggiero \cite[Theorem~A and Definition~4.1]{GR}. Write $\psi_t$ for the
+flow on the compact metric space $Y$ (Figure~\ref{fig:quotient}).
+We shall show that every periodic orbit of $\psi_t$ has a periodic
+lift and that the probability $\lambda=\chi_*\LiouvilleProb{g}$
+has a unique lift.
+
+\begin{figure}[!htb]
+\centering
+\input{figures/07-consequences/20-quotient/10-quotient}
+\caption{The quotient flow.
+(a) Each marked transverse interval of parallel unit vectors in
+a flat strip projects to a single point of $Y$. The blue line
+below the strip represents a piece of a quotient orbit.
+(b) The flow carries one fiber onto the other in time $t$.}
+\label{fig:quotient}
+\end{figure}
+
+Each fiber of $\chi$ is a point or a compact interval. By
+\cite[Theorem~3.2, Lemmas~3.4--3.5 and Definition~4.1]{GR},
+a nontrivial fiber is the projection of a transverse interval of
+parallel vectors cut out by a horosphere in a maximal flat strip.
+A deck transformation identifying two such vectors preserves
+the maximal strip and its longitudinal direction. Its longitudinal
+shift is zero since the vectors lie on the same transverse
+interval. It therefore preserves that interval and has a fixed
+point, so it is the identity. This proves injectivity of the
+projection on the interval.
+
+If $\psi_\tau y=y$ for $\tau>0$, the time-$\tau$ map of the geodesic
+flow preserves $\chi^{-1}(y)$ and hence has a fixed point there.
+The orbit through this point is a periodic lift. In particular,
+$\psi_t$ has no stationary points, since one would give arbitrarily
+short positive periods upstairs.
+
+For uniqueness over $\lambda$, consider the set $E$ of $y\in Y$
+with nonsingleton fibers. It is Borel, since the condition
+$\operatorname{diam}\chi^{-1}(y)\ge1/n$ is closed by compactness.
+By \cite[Lemma~3.7 and Corollary~3.8]{GR}, $\chi^{-1}(E)$ consists
+of parallel unit vectors tangent to countably many projected
+periodic flat strips. For each strip these vectors form a
+two-dimensional set of $\LiouvilleProb{g}$-measure zero. Thus
+$\lambda$-almost every fiber is a singleton, so disintegration
+over $\lambda$ gives $\LiouvilleProb{g}$ as its unique lift.
+
+To approximate $\lambda$ we use periodic specification.
+Since absence of focal points implies absence of conjugate
+points, Mamani's theorem \cite[Theorem~6.1]{Mamani} applies.
+The equivalence relation in \cite[Section~3]{Mamani} is the
+one in \cite[Definition~4.1]{GR}. In the universal cover both
+require the vectors to lie on the same stable horospherical leaf
+and their geodesics to be bi-asymptotic.
+
+In the absence of focal points the quotient flow is expansive
+and topologically mixing and has a local product structure
+\cite[Theorems~A and~5.1(vii)]{GR}. As it has no stationary
+points, periodic specification also follows directly from
+\cite[Corollary~6.4]{GR}.
+We use the timing convention of \cite[Section~6.1, Proposition~6.2]{GR},
+as in the last step of the proof of \cite[Theorem~6.1]{Mamani}.
+
+Fix finitely many continuous real tests on $Y$, a shadowing
+tolerance $\delta>0$ and a corresponding transition time
+$T>\delta$. Increasing $T$ only shortens the required shadowing
+intervals. For $L>0$ and a test $f$ let
+\[
+ A_L f(y)=\frac1L\int_0^L f(\psi_s y)\,\dd s .
+\]
+By invariance, $\int A_L f\,\dd\lambda=\int f\,\dd\lambda$.
+Thus the vector of test integrals is the mean of the vectors
+$(A_L f(y))_f$. By compactness and rational approximation of
+finite convex weights we can approximate this mean arbitrarily
+closely by the average of the vectors at $k\ge3$ points
+$y_0,\ldots,y_{k-1}$, allowing repetitions.
+
+Apply specification with block endpoints $j(L+T)$, $0\le j\le k$.
+We obtain a point $y$ of period $\tau$ and shifts
+$r_0=0,r_1,\ldots,r_{k-1}$ satisfying
+$|\tau-k(L+T)|\le k\delta$ and $|r_{j+1}-r_j|<\delta$ for
+$0\le j<k-1$. In the metric $d$ on $Y$ we have
+\[
+ d\bigl(\psi_{j(L+T)+r_j+s}y,\psi_s y_j\bigr)<\delta
+ \qquad (0\le s\le L,\ 0\le j<k).
+\]
+The gaps between consecutive shadowing intervals lie in
+$(T-\delta,T+\delta)$. Since
+$|r_{k-1}|\le(k-1)\delta$, the last interval ends within
+$T+2k\delta$ of $\tau$, possibly after $\tau$.
+
+For a test $f$ the average over these intervals differs from
+$k^{-1}\sum_{j=0}^{k-1}A_L f(y_j)$ by at most the modulus of
+continuity of $f$ at $\delta$. To compare with the average
+over $[0,\tau]$, we account for the intervening gaps, the
+discrepancy at the last endpoint and the change of normalization
+from $kL$ to $\tau$. Their total contribution is at most
+\[
+ \frac{\|f\|_\infty}{kL}
+ \bigl((k-1)(T+\delta)+T+2k\delta+k(T+\delta)\bigr).
+\]
+For fixed $\delta$ this is at most
+$\|f\|_\infty(2T+4\delta)/L$, independently of $k$. We can
+therefore choose $\delta$ small, then $L$ large, before choosing
+the points and their number. Taking
+the first $m$ tests in a countable dense family in $C(Y)$ and
+requiring errors below $1/m$ gives a sequence of periodic orbit
+probabilities converging weakly to $\lambda$.
+
+Lift each periodic orbit using a fixed point of the return to
+its fiber. Since $\chi$ preserves time, the lifted probabilities
+project to the prescribed ones. By continuity of $\chi$ every
+weak limit of the lifts projects to $\lambda$, so uniqueness and
+compactness give convergence to $\LiouvilleProb{g}$.
+For a nonorientable surface apply the argument to the orientation
+cover. Projection preserves time along the orbits and sends the
+normalized Liouville measure upstairs to $\LiouvilleProb{g}$ by
+Lemma~\ref{lem:orientation-lift}. In either case symmetrization
+preserves the limit.

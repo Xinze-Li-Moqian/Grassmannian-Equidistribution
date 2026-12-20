@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>从一条短线到横截圆盘</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#193042;background:#f4f6f8;font:16px/1.6 system-ui,sans-serif}main{margin:auto;max-width:980px;padding:18px}h2{margin:0;font-size:23px}p{margin:6px 0 14px}section{background:white;border:1px solid #dae3eb;border-radius:16px;overflow:hidden}.pair{display:grid;grid-template-columns:1fr 1fr}figure{margin:0;padding:14px 4px 0}figure+figure{border-left:1px solid #dde7ed}b{padding-left:16px}svg{width:100%;display:block;font:16px Georgia,serif}#right{touch-action:none;cursor:crosshair}text{paint-order:stroke;stroke:white;stroke-width:4;stroke-linejoin:round;fill:#193042}.blue{fill:#047899}.red{fill:#c84910}article{padding:15px 20px;border-top:1px solid #dae3eb}button{border:0;border-radius:8px;background:#e8eff3;color:#193042;padding:9px 13px;font:inherit;cursor:pointer}button.active{background:#17485b;color:white}nav{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}label{display:flex;gap:12px;align-items:center;margin:8px 0}output{width:66px;text-align:right;font-variant-numeric:tabular-nums}input{flex:1;min-width:50px;accent-color:#0883a5}#time{accent-color:#d55215}small{color:#506979}#tip{background:#eaf5f9;padding:10px 14px;border-radius:9px;margin:12px 0 0}#math{font:19px Georgia,serif;text-align:center;padding:10px;color:#007398}@media(max-width:650px){main{padding:8px}.pair{grid-template-columns:1fr}figure+figure{border-top:1px solid #dae3eb;border-left:0}svg{max-height:230px}figure{padding-top:5px}article{padding:10px}button{font-size:14px;padding:7px}body{font-size:15px}}
+</style>
+<main><h2>圆盘里的一个点，代表什么？</h2><p>左边的一支橙色单位箭头，对应右边的一个橙点。先拖动下方的 y 滑块。</p>
+<section><div class="pair">
+<figure><b>曲面 M　·　位置与方向</b><svg viewBox="0 0 440 325">
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse" x="210" y="160"><path d="M32 0H0V32" fill="none" stroke="#dce7ed"/></pattern><marker id="end" markerWidth="5" markerHeight="5" refX="4.6" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#dd5518"/></marker></defs>
+<rect x="22" y="14" width="396" height="288" fill="url(#grid)"/>
+<path d="M30 160H410M210 298V22" stroke="#91a7b5"/><text x="398" y="182">x</text><text x="192" y="26">y</text>
+<path d="M210 64V256" stroke="#118aab" stroke-width="6" stroke-linecap="round"/>
+<text x="100" y="59" class="blue">x = 0</text><path d="M146 55L205 72" stroke="#118aab"/>
+<g id="fan"></g><path id="trail" stroke="#e59b71" stroke-width="2" stroke-dasharray="5 4"/>
+<g id="base"><circle r="6" fill="#dd5518"/><path id="arrow" d="M0 0H78" stroke="#dd5518" stroke-width="4" marker-end="url(#end)"/><text x="-21" y="5" class="red">p</text><text id="v" class="red">v</text></g>
+</svg></figure>
+<figure><b>单位切丛 SᵍM　·　一个点 (p, v)</b>
+<svg viewBox="0 0 440 325" id="right">
+<path d="M30 160H415M88 221L332 99M210 300V20" stroke="#91a7b5" fill="none"/>
+<text x="405" y="181">x</text><text x="339" y="96">y</text><text x="198" y="17">θ</text>
+<g transform="matrix(92 -46 0 -112 210 160)">
+<circle r="1" fill="#c9edf8" fill-opacity=".77" stroke="#087b9d" stroke-width=".021"/>
+<g id="mesh" stroke="#73bfd3" stroke-width=".008"></g>
+<path id="slice" stroke="#057b9e" stroke-width=".039" fill="none"/>
+</g>
+<text x="90" y="100" class="blue" style="font-size:24px">Σ</text>
+<path id="guide" stroke="#147594" stroke-dasharray="4 3" fill="none"/>
+<path id="orbit" stroke="#da5617" stroke-width="2.7" stroke-dasharray="6 4"/>
+<circle cx="210" cy="160" r="4" fill="#172e40"/><text x="194" y="181">z</text>
+<circle id="point" r="7.5" fill="#df5415" stroke="white" stroke-width="2"/>
+</svg></figure></div>
+<div id="math"></div>
+<article><nav><button id="move">① 换位置</button><button id="turn">② 转方向</button><button id="disk">③ 看整个圆盘</button><button id="flow">④ 穿过圆盘</button></nav>
+<label>位置 y<input id="y" type="range" min="-100" max="100" value="35"><output id="oy"></output></label>
+<label>方向 θ<input id="a" type="range" min="-100" max="100" value="0"><output id="oa"></output></label>
+<label id="timer">时间 t<input id="time" type="range" min="-100" max="100" value="0"><output id="ot"></output></label>
+<div id="tip"></div></article></section>
+<p><small>取平坦环面的一小块，中心箭头朝右。右图把方向角 θ 展开成竖轴，只画圆周的一小段。把 y 和 θ 各自缩放后，选取 y² + (θ / 35°)² &lt; 1，蓝边仅标出范围。斜视下圆盘看起来像椭圆。</small></p></main>
+<script>
+const $=id=>document.getElementById(id),ids=['move','turn','disk','flow'],{sqrt,sin,cos,PI}=Math;
+let mode=0;const set=(id,obj)=>{for(let k in obj)$(id).setAttribute(k,obj[k])};
+for(let j=-4;j<=4;j++){let u=j/5,l=sqrt(1-u*u);$('mesh').innerHTML+='<path d="M'+u+' '+(-l)+'V'+l+'M'+(-l)+' '+u+'H'+l+'"/>'}
+function draw(){
+let y=+$('y').value/100,a=+$('a').value/100,t=+$('time').value/100,ang=a*35*PI/180,c=cos(ang),s=sin(ang),x=t*c,b=y+t*s;
+let X=210+110*x+92*b,Y=160-46*b-112*a;
+set('base',{transform:'translate('+(210+96*x)+' '+(160-96*b)+')'});set('arrow',{transform:'rotate('+(-35*a)+')'});set('v',{x:91*c,y:5-91*s});
+set('point',{cx:X,cy:Y});set('guide',{d:mode===3?'':'M210 160l'+(92*y)+' '+(-46*y)+'v'+(-112*a)});
+let l=sqrt(1-y*y);set('slice',{d:mode===0?'M-1 0H1':mode===1?'M'+y+' '+(-l)+'V'+l:''});
+$('fan').innerHTML='';if(mode===1)for(let j=-4;j<=4;j++)$('fan').innerHTML+='<path d="M210 '+(160-96*y)+'h78" stroke="#dfa679" transform="rotate('+(j*35*l/4)+' 210 '+(160-96*y)+')"/>';
+set('trail',{d:mode===3?'M114 160H306':''});set('orbit',{d:mode===3?'M100 160H320':''});
+$('oy').value=y.toFixed(2);$('oa').value=(a*35).toFixed(1)+'°';$('ot').value=t.toFixed(2);
+$('math').textContent='(x, y, θ) = ('+x.toFixed(2)+', '+b.toFixed(2)+', '+(35*a).toFixed(1)+'°)';
+}
+function choose(i){mode=i;ids.forEach((id,j)=>$(id).classList.toggle('active',i===j));$('timer').style.display=i===3?'flex':'none';$('y').disabled=i===1||i===3;$('a').disabled=i===0||i===3;
+$('y').value=[35,35,35,0][i];$('a').value=[0,55,45,0][i];$('time').value=i===3?-85:0;
+$('tip').textContent=['只拖 y。箭头始终朝右，起点沿蓝线移动。右边的橙点也只走一条线。','只拖 θ。左边箭头原地转动，右边橙点沿竖线移动。高度表示方向角。','拖动蓝色圆盘内的橙点。每个点都选定了一个位置 y 和一个方向 θ。圆形边界是我们自己选的。','拖动时间 t。箭头朝右走，右边橙点沿 x 轴运动，在 t = 0 时穿过圆盘中心 z。'][i];draw()}
+ids.forEach((id,i)=>$(id).onclick=()=>choose(i));
+for(let id of ['y','a'])$(id).oninput=()=>{let other=id==='a'?'y':'a',v=+$(id).value,max=Math.floor(sqrt(99**2- Math.min(99,Math.abs(+$(other).value))**2));$(id).value=Math.max(-max,Math.min(max,v));draw()};
+$('time').oninput=draw;
+const svg=$('right');function pick(e){let p=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse()),y=(p.x-210)/92,a=(160-p.y-46*y)/112;if(mode===3)choose(2);if(mode===0)a=0;if(mode===1){a=(160-p.y-46*.35)/112;y=.35;a=Math.max(-.93,Math.min(.93,a))}
+let r=Math.max(1,Math.hypot(y,a)/.985);$('y').value=Math.round(y*100/r);$('a').value=Math.round(a*100/r);draw()}
+svg.onpointerdown=e=>{svg.setPointerCapture(e.pointerId);pick(e)};svg.onpointermove=e=>{if(svg.hasPointerCapture(e.pointerId))pick(e)};choose(0);
+</script></html>

@@ -1,0 +1,12 @@
+﻿file,line,expression
+sections/05-currents/10-currents.tex,60,"i(\alpha,\beta)"
+sections/05-currents/10-currents.tex,94,"i_{\widehat M}(J\alpha,J\beta)"
+sections/05-currents/10-currents.tex,94,"i_M(\alpha,\beta)"
+sections/05-currents/20-liouville-current.tex,108,"i(c,C_g)"
+sections/05-currents/20-liouville-current.tex,113,"i(C_g,C_g)"
+sections/05-currents/20-liouville-current.tex,117,"i(c,C_g)"
+sections/05-currents/20-liouville-current.tex,118,"i(C_g,C_g)"
+sections/05-currents/20-liouville-current.tex,122,"i(\alpha,C_g)"
+sections/05-currents/20-liouville-current.tex,146,"i(C_g,C_h)"
+sections/05-currents/30-angular-rigidity.tex,33,"i(c_n,c_n)"
+sections/05-currents/30-angular-rigidity.tex,70,"i(c_n,c_n)"

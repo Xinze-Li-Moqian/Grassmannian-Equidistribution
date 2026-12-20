@@ -1,0 +1,25 @@
+﻿id,unit,location,kind,label,source,proposed_file,status,snapshot_hash,subject
+A001,U001,1 opening,figure,fig:equidistribution,figures/equidistribution.tex,figures/01-introduction/00-main-results/10-equidistribution.tex,in-manuscript,8a9e9844f367,引言中比较底流形与单位切丛上的均匀分布
+A002,U004,2,figure,fig:lifts,figures/lifts.tex,figures/02-preliminaries/00-preliminaries/10-lifts.tex,in-manuscript,753e3d6cefc5,测地流与速度反演
+A003,U004,2,figure,fig:metric-space,figures/metric-space.tex,figures/02-preliminaries/00-preliminaries/20-metric-space.tex,in-manuscript,f5a12a6d5e8a,共轭点度量的开集与无共轭点集合的内部
+A004,U004,2,figure,fig:radial,figures/radial.tex,figures/02-preliminaries/00-preliminaries/30-radial.tex,in-manuscript,fcbbf4132ed9,不同度量的单位切丛径向识别
+A005,U006,3.1,figure,fig:three-times,figures/three-times.tex,figures/03-conjugate-points/10-jacobi/10-three-times.tex,in-manuscript,c2aa056c730a,三个时刻的 Jacobi 场与正系数关系
+A006,U007,3.2,figure,fig:cotangent-transport,figures/transport.tex,figures/03-conjugate-points/20-transport/10-transport.tex,in-manuscript,b163897b96f1,余切拉回与配对
+A007,U008,3.3,display,,figures/cover.tex,figures/03-conjugate-points/30-fourier/10-cover.tex,in-manuscript,f6b71246dc7f,定向双覆盖的测度提升
+A008,U008,3.3,display,,figures/duality.tex,figures/03-conjugate-points/30-fourier/20-duality.tex,in-manuscript,a017d7f14558,Fourier 投影的双线性对偶
+A009,U008,3.3,figure,fig:fourier-shifts,figures/modes.tex,figures/03-conjugate-points/30-fourier/30-modes.tex,in-manuscript,ae61d19c0ab0,升降算子与正频率构造
+A010,U009,3.4,figure,fig:support-gap,figures/support-gap.tex,figures/03-conjugate-points/40-support-proof/10-support-gap.tex,in-manuscript,c72a2bebd494,支撑空隙上的测试函数搬运
+A011,U012,4.2,figure,fig:return,figures/return.tex,figures/04-rigidity/20-hyperbolic-orbits/10-return.tex,in-manuscript,925ad08cd7ae,局部稳定流形与同宿交点
+A012,U013,4.3,figure,fig:homoclinic,figures/homoclinic.tex,figures/04-rigidity/30-local-rigidity/10-homoclinic.tex,in-manuscript,f4626fdc7735,解析分解与同宿交点的聚集
+A013,U014,4.4,figure,fig:twist,figures/twist.tex,figures/04-rigidity/40-finding-orbit/10-twist.tex,in-manuscript,1b3d0d4322cf,Birkhoff 正规形与重标度
+A014,U014,4.4,figure,fig:angular-closure,figures/angular-closure.tex,figures/04-rigidity/40-finding-orbit/20-angular-closure.tex,in-manuscript,df92cc0c56c4,角度闭合后的径向位移
+A015,U015,4.5,figure,fig:persistent-crossing,figures/crossing.tex,figures/04-rigidity/50-density/10-crossing.tex,in-manuscript,d7cabdb715c0,横截同宿交点在扰动下延续
+A016,U015,4.5,display,,figures/density.tex,figures/04-rigidity/50-density/20-density.tex,in-manuscript,c53db3a770cb,双覆盖上的唯一性下降
+A017,U017,5.1,figure,fig:endpoints,figures/endpoints.tex,figures/05-currents/10-currents/10-endpoints.tex,in-manuscript,47a245ba570c,理想端点与交替排列
+A018,U018,5.2,figure,,candidates/sector.tex,,candidate,6c247b0c7ced,反证中的扇形与管状区域
+A019,U019,5.3,figure,fig:crossings,figures/crossings.tex,figures/05-currents/30-angular-rigidity/10-crossings.tex,in-manuscript,dcc241557dcc,短线段相交的两种计数
+A020,U021,6.1,figure,fig:perturbation,figures/perturbation.tex,figures/06-selection/10-minimizers/10-perturbation.tex,in-manuscript,760f160a6ca3,局部共形扰动与竞争曲线
+A021,U022,6.2,figure,fig:selection,figures/selection.tex,figures/06-selection/20-selection/10-selection.tex,in-manuscript,a9c6a1e48469,极大点与多个积分同时匹配
+A022,U023,6.3,figure,fig:closing,figures/closing.tex,figures/06-selection/30-closing/10-closing.tex,in-manuscript,551cd64d988d,指定初始向量与流共轭
+A023,U025,7.2,figure,fig:quotient,figures/quotient.tex,figures/07-consequences/20-quotient/10-quotient.tex,in-manuscript,a59a8ecd85b5,平坦带的横截区间与商流
+A024,U025,7.2,figure,,candidates/specification.tex,,candidate,29fd5b5ee107,周期轨道跟踪与时间间隔

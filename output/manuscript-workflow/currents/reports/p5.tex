@@ -1,0 +1,30 @@
+\Title{delivery}{改动范围与验收结果}{定稿 47 页 \quad / \quad 60 份正式 TeX 中 48 份逐字节保留\quad / \quad \href{https://www.overleaf.com/project/6b1db90be7923ed7e3c571b0}{打开 Overleaf 项目}}
+\Block{全部修改文件}{路径相对于 \texttt{overleaf/}}
+{\renewcommand{\arraystretch}{1.55}
+\begin{tabularx}{\linewidth}{@{}L{96mm}Y@{}}
+\thd{文件}&\thd{本次修改}\\\midrule
+\filepath{macros.tex} & 两个新宏与轨道测度质量注释。\\
+\filepath{references.tex} & 增补 Bonahon 1988 年论文。\\
+\filepath{sections/01-introduction/20-outline.tex} & 引出加权流和两条定义。\\
+\filepath{sections/05-currents/00-opening.tex} & 对比两种测度，写明 $s^2$。\\
+\filepath{sections/05-currents/10-currents.tex} & 稳定子、幂次、交数与双覆盖。\\
+\filepath{figures/05-currents/10-currents/10-endpoints.tex} & 图 16 的端点与图注同步。\\
+\filepath{sections/05-currents/20-liouville-current.tex} & 横截密度、长度换算与混合上界。\\
+\filepath{sections/05-currents/30-angular-rigidity.tex} & 自交极限和提升的标号。\\
+\filepath{sections/06-selection/00-opening.tex} & 明确尚需的投影收敛。\\
+\filepath{sections/06-selection/10-minimizers.tex} & 固定类变分中的遍历重数。\\
+\filepath{sections/06-selection/20-selection.tex} & 加权长度和对角子列。\\
+\filepath{sections/07-consequences/20-quotient.tex} & 覆盖变换、跟踪容差和图 21 引用。\\
+\end{tabularx}\par}
+\Block{数学审查}{未发现此次修改引入的数学问题}
+\para{四个主定理逐字保留。原有 36 个正式陈述中，33 个逐字保留，其余三处涉及定义 5.2、引理 5.5 和命题 5.6。新增定义 5.3 和 5.4，原引理 5.3、命题 5.4 相应顺延。26 个编号公式均保留原编号，式 (5.1)–(5.5) 的记号更新。}
+\para{另有一项既有文献疑点。\href{https://arxiv.org/pdf/2309.08091v2\#page=13}{Mamani v2 引理 6.2} 未限制时间。周期点在任意大的周期整数倍都回到原点，不能从距离小推出时间短。§7.2 已另引 \href{https://arxiv.org/pdf/1703.07455v2\#page=28}{Gelfert–Ruggiero 推论 6.4}，能覆盖本文的无焦点情形。两处原引文均保留。主定理不依赖该应用。}
+\Block{编译、编号和远端核验}{\texttt{4e4ae68}\quad $\longrightarrow$\quad\texttt{\revision}}
+\begin{tabularx}{\linewidth}{@{}lY@{}}
+\thd{源码核对}&原有 131 个标签保留，两个定义各加一个标签。全部 133 个标签的页码与 PDF 目标相符。21 幅编号图和 4 个无编号图式已复核。\\
+\thd{独立编译}&从空目录编译并额外复编，最终日志无警告。目录与 41 个书签相符，68 处引文对应 41 条书目。已逐页检查公式、图注和分页。\\
+\thd{发布验证}&正常推送至独立 Overleaf 仓库。重新克隆的源码与交付 ZIP 分别构建，47 页渲染、228 个命名目标和 396 处链接区域均与定稿一致。\\
+\end{tabularx}
+\Note{仅向 Overleaf 发布正式源码。未提交或推送 GitHub 主仓库。作者原有的审读与来源标记保留。工作区先前的 PDF 和 ZIP 原样留存，最新版本见本轮交付。}
+
+\Note{远端提交 \texttt{0da7531fa042da8ac24f65bc9a7fcbfc1e3d6734}。核验依据为 Git 读回和本地独立复编。}

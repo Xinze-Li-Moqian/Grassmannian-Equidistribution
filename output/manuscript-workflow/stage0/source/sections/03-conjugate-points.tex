@@ -1,0 +1,626 @@
+\section{Conjugate points and the support of invariant measures}\label{sec:conjugate}
+
+The main result of this section is the following support theorem.
+
+\begin{proposition}\label{prop:support}
+For every $g\in\Met^\infty(M)$ and $\mu\in\mathcal P_g$,
+$\mathcal K_g\subseteq\supp\mu$.
+\end{proposition}
+
+Before proving Proposition~\ref{prop:support}, we record a consequence
+for sequences of closed geodesics equidistributed on $M$.
+
+\begin{samepage}
+\begin{corollary}\label{cor:negative}
+\reviewed
+Let $g\in\mathcal C$. If a sequence $(\gamma_j)$ of closed
+$g$-geodesics is equidistributed on $M$, then some $\gamma_j$
+has conjugate points.
+\end{corollary}
+\begin{proof}
+By \eqref{eq:orbital-conjugate} and \eqref{eq:averages}, it
+suffices to show that $\mu_N(\mathcal K_g)>0$ for some $N$.
+By compactness of $\Prob(S^gM)$, take a subsequence
+$\mu_{N_k}\rightharpoonup\mu$. As observed at the end of
+Section~\ref{sec:preliminaries}, $\mu\in\mathcal P_g$. Since $g\in\mathcal C$, the set
+$\mathcal K_g$ is nonempty. It is open by
+Lemma~\ref{lem:conjugate-open} and is contained in $\supp\mu$
+by Proposition~\ref{prop:support}. Hence the Portmanteau theorem implies
+\[
+    0<\mu(\mathcal K_g)
+    \leq\liminf_{k\to\infty}\mu_{N_k}(\mathcal K_g).
+\]
+In particular $\mu_{N_k}(\mathcal K_g)>0$ for all sufficiently
+large $k$.
+\end{proof}
+\end{samepage}
+
+\subsection{Conjugate points and positive dependence}\label{sec:jacobi}
+Suppose $M$ is oriented, $\mu\in\mathcal P_g$ and $z\notin\supp\mu$.
+By flow invariance, the entire orbit of $z$ lies outside $\supp\mu$.
+We shall use the positive Fourier modes of $\mu$ to construct an
+invariant distribution whose angular derivative is strictly negative
+outside $\supp\mu$. To see why this precludes
+conjugate points along $\gamma_z$, we first consider the normal
+Jacobi equation
+\begin{equation}\label{eq:jacobi}
+ w''(r)+K_g(\gamma_z(r))w(r)=0,
+\end{equation}
+where $K_g$ denotes the Gaussian curvature of $g$. For $s\in\R$,
+let $A_{z,s}$ and $B_{z,s}$ be the solutions with initial data
+$(w(s),w'(s))=(1,0)$ and $(0,1)$, respectively.
+
+Choose a parallel unit normal $N$ along $\gamma_z$ on $\R$.
+Rotating $\dot\gamma_z(s)$ towards $N(s)$ while fixing $\gamma_z(s)$
+gives the Jacobi field $B_{z,s}N$. Thus the times conjugate to $s$
+are precisely the other zeros of $B_{z,s}$. No periodicity is
+required, even for a one-sided closed geodesic. Since $B_{z,s}$
+is positive just after $s$ and its zeros are simple, we have
+\begin{equation}\label{eq:conjugate-sign}
+ z\in\mathcal K_g\quad\Longleftrightarrow\quad
+ B_{z,s}(T)<0\quad\text{for some }s<T.
+\end{equation}
+As in the proof of Lemma~\ref{lem:conjugate-open}, the strict
+inequality persists at the same times under small changes of $z$
+and small $C^2$ changes of $g$.
+
+For fixed $z$, let $\mathcal J$ be the two-dimensional real
+solution space of \eqref{eq:jacobi} along $\gamma_z$. Write
+\[
+ \ev_t:\mathcal J\to\R,\qquad \ev_t(w)=w(t).
+\]
+If $t$ is the first time after $s$ conjugate to $s$, then
+$\ev_t$ is a negative multiple of $\ev_s$. The time $t$, however,
+may vary with the initial vector. To test a distribution on a
+neighborhood of $z$, we need a positive dependence that persists
+at fixed times. We obtain one by replacing $t$ by two nearby
+times, one on each side.
+
+\begin{lemma}[Positive dependence of evaluation functionals]\label{lem:three-times}
+For each $z\in\mathcal K_g$ there are times $s<t_-<t_+$ such
+that every solution of \eqref{eq:jacobi} satisfies
+\begin{equation}\label{eq:three-times}
+ \bigl(A_{z,s}(t_-)B_{z,s}(t_+)-B_{z,s}(t_-)A_{z,s}(t_+)\bigr)w(s)
+ -B_{z,s}(t_+)w(t_-)+B_{z,s}(t_-)w(t_+)=0.
+\end{equation}
+All three coefficients are strictly positive and remain so,
+at the same times, for nearby initial vectors. Every nonzero real
+solution is negative at one of these times.
+\end{lemma}
+\begin{proof}
+Choose $s$ as in \eqref{eq:conjugate-sign} and let $t$ be the
+first zero of $B_{z,s}$ after $s$. Then $B_{z,s}'(t)<0$, so the
+Wronskian identity $A_{z,s}B_{z,s}'-A_{z,s}'B_{z,s}=1$ implies
+$A_{z,s}(t)=1/B_{z,s}'(t)<0$. Thus $w(t)=A_{z,s}(t)w(s)$
+for every solution $w$. For nearby geodesics $B_{z,s}(t)$ need
+no longer vanish, so we eliminate the term involving $w'(s)$ by
+evaluating $w$ on either side of $t$. Choose $t_-<t<t_+$ close
+enough to $t$ that $A_{z,s}(t_\pm)<0$ and
+$B_{z,s}(t_-)>0>B_{z,s}(t_+)$. These signs persist by smooth
+dependence on $z$. Eliminating $w'(s)$ from the two equalities
+\[
+ w(t_\pm)=A_{z,s}(t_\pm)w(s)+B_{z,s}(t_\pm)w'(s)
+\]
+yields \eqref{eq:three-times} with all coefficients positive.
+If the three values of $w$ are nonnegative, all vanish.
+Since $B_{z,s}(t_-)\ne0$, we also have $w'(s)=0$,
+so $w$ vanishes identically.
+\end{proof}
+
+Writing $c_s,c_-,c_+$ for the coefficients in \eqref{eq:three-times},
+we have the positive linear dependence
+\[
+ c_s\ev_s+c_-\ev_{t_-}+c_+\ev_{t_+}=0,\qquad c_s,c_-,c_+>0.
+\]
+The functionals $\ev_s$ and $\ev_{t_-}$ are linearly independent
+since their matrix in the basis $A_{z,s},B_{z,s}$ has determinant
+$B_{z,s}(t_-)>0$.
+The affine hull of the three functionals contains the origin and
+hence is all of $\mathcal J^*$. Dividing the coefficients by
+$c_s+c_-+c_+$ gives the barycentric coordinates of the origin.
+Thus positive dependence is equivalent to the origin lying in
+the interior of the convex hull of the three functionals.
+In the spherical example of Figure~\ref{fig:three-times},
+$\ev_{t_-}$ and $\ev_{t_+}$ lie on opposite sides of the diameter
+joining $\ev_s$ to $\ev_t$.
+
+\begin{figure}[!ht]
+\centering
+\input{figures/three-times}
+\caption{Conjugate points on the unit sphere.
+(a) Geodesics starting together at $s=0$ meet at the antipode at $t=\pi$.
+(b) $B(r)=B_{z,0}(r)=\sin r$ changes sign at $t$.
+(c) In this model $\ev_r=(\cos r,\sin r)$ in the basis dual to
+$\cos r,\sin r$. For $t_\pm=t\pm\pi/4$ we have
+$\sqrt{2}\,\ev_s+\ev_{t_-}+\ev_{t_+}=0$.}
+\label{fig:three-times}
+\end{figure}
+
+\subsection{Transport of the vertical vector field}\label{not:frame}
+On an oriented surface let $V=\partial_\theta$ generate positive
+rotation in the fibers and put $H=[V,X]$. The canonical frame
+$(X,H,V)$ satisfies
+\[
+ [X,H]=(K_g\circ\pi)V,\qquad [H,V]=X.
+\]
+
+To compare angular derivatives at different points of a geodesic
+orbit, we pull $V$ back by the flow. The relation between the
+cotangent lift of the geodesic flow and Jacobi fields also plays
+an important role in the work of Bohr, Lefeuvre and Paternain
+\cite[Sections~2 and~4]{BLP}.
+
+\begin{lemma}[Cotangent transport]\label{lem:jacobi-transport}
+Suppose $M$ is oriented. For $z\in S^gM$ and $t\in\R$ set
+\[
+ Y_t(z)=(D_z\geoflow{g}{t})^{-1}V(\geoflow{g}{t}z).
+\]
+For $\xi\in T^*_z(S^gM)$ set
+\[
+    \xi_t=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi,
+    \qquad w(t)=\xi_t(V(\geoflow{g}{t}z))=\xi(Y_t(z)).
+\]
+Then $w'(t)=-\xi_t(H(\geoflow{g}{t}z))$ and $w$ solves the normal Jacobi
+equation along $\gamma_z$. If $\xi\ne0$ and $\xi(X(z))=0$,
+then $w$ and $w'$ never vanish simultaneously.
+
+If $z\in\mathcal K_g$, then on a neighborhood of $z$ we have
+\[
+                     \sum_{t\in E}c_tY_t=0,
+\]
+where $E=\{s,t_-,t_+\}$ and the $c_t$ are the smooth, strictly
+positive coefficients in \eqref{eq:three-times}.
+\end{lemma}
+\begin{proof}
+Differentiating $Y_t=(\geoflow{g}{t})^*V$
+and using the bracket identities above, we obtain
+\[
+ \begin{aligned}
+ Y'_t&=(\geoflow{g}{t})^*[X,V]=-(\geoflow{g}{t})^*H,\\
+ Y''_t&=-(\geoflow{g}{t})^*[X,H]
+       =-(K_g\circ\pi\circ\geoflow{g}{t})Y_t.
+ \end{aligned}
+\]
+Pairing at $z$ with $\xi$ gives the formula for $w'$ and the Jacobi
+equation for $w$ (Figure~\ref{fig:cotangent-transport}). Since
+$\xi_t(X(\geoflow{g}{t}z))=\xi(X(z))$, a common zero of $w,w'$ when $\xi(X(z))=0$
+would force $\xi_t$ to annihilate the frame $X,H,V$.
+
+For $z\in\mathcal K_g$ fix $s,t_-,t_+$ as in Lemma~\ref{lem:three-times}.
+Applying \eqref{eq:three-times} to $t\mapsto\xi(Y_t)$ for every covector at
+every nearby initial vector gives the asserted vector field identity.
+\end{proof}
+
+\begin{figure}[!ht]
+\centering
+\input{figures/transport}
+\caption{Transport along the geodesic flow, with $z_t=\geoflow{g}{t}(z)$.
+(a) The grids show the planes spanned by $H,V$.
+The dashed arrow pulls $V(z_t)$ back to $Y_t(z)$.
+(b) The square expresses $\xi_t\circ D_z\geoflow{g}{t}=\xi$.}
+\label{fig:cotangent-transport}
+\end{figure}
+
+On an oriented surface, every smooth flow-invariant function $h$ satisfies
+$Y_t h=(Vh)\circ\geoflow{g}{t}$. Thus, by Lemma~\ref{lem:jacobi-transport},
+$Vh$ cannot be strictly negative along an orbit in $\mathcal K_g$.
+
+\subsection{Fourier decomposition of invariant measures}
+Given $\mu\in\mathcal P_g$ on an oriented surface, we shall use
+its positive angular Fourier modes to construct an invariant
+distribution $F$ with $-V(\Imag F)\geq1$ outside $\supp\mu$.
+Since the distinction between positive and negative modes depends
+on the orientation, we first explain how to lift $\mu$ when $M$
+is nonorientable.
+
+\begin{lemma}[Orientation double cover]\label{lem:orientation-lift}
+Suppose $M$ is nonorientable. Let $p:\widehat M\to M$ be its connected
+orientation double cover, $\widehat g=p^*g$ and
+$\Pi:S^{\widehat g}\widehat M\to S^gM$ the induced covering.
+For $\mu\in\mathcal P_g$ the equal-weight lift defined on continuous
+tests $\psi$ by
+\[
+ \int_{S^{\widehat g}\widehat M}\psi\,\dd\widehat\mu
+ =\int_{S^gM}\frac12
+   \sum_{\Pi(\widehat x,\widehat v)=(x,v)}
+       \psi(\widehat x,\widehat v)\,\dd\mu(x,v)
+\]
+belongs to $\mathcal P_{\widehat g}$. With $\widehat\pi$ the base
+projection upstairs,
+\[
+ \widehat\pi_*\widehat\mu
+ =\frac{\dd \Ar{\widehat g}}{2\Ar{g}}
+ =\frac{\dd \Ar{\widehat g}}{\Ar{\widehat g}},\qquad
+ \Pi_*\widehat\mu=\mu,\qquad
+ \Pi_*\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+\]
+In particular, if $\mathcal P_{\widehat g}=\{\LiouvilleProb{\widehat g}\}$,
+then $\mathcal P_g=\{\LiouvilleProb{g}\}$.
+\end{lemma}
+\begin{proof}
+Both the lifted flow and reversal map each pair of lifts
+bijectively onto the pair over the image point. Averaging over
+the two lifts thus preserves both invariances. On an evenly
+covered disk each sheet receives half the normalized area
+downstairs.
+
+Each arrow in the commutative square below preserves the indicated
+probability measures.
+\[
+ \input{figures/cover}
+\]
+By \eqref{eq:liouville} the Liouville probabilities
+satisfy the same relation. Pushing the lifted probabilities
+forward by $\Pi$ recovers the original ones.
+\end{proof}
+
+By Definition~\ref{def:admissible}\ref{eq:area-projection},
+we can disintegrate any $\mu\in\mathcal P_g$ over normalized area,
+writing
+\[
+ \int_{S^gM} f\,\dd\mu
+ =\int_M\left(\int_{S_x^gM} f(x,v)\,\dd\mu_x(v)\right)\,\frac{\dd\Ar{g}(x)}{\Ar{g}}
+\]
+for every bounded Borel function $f$. In a local orthonormal frame this reads
+\begin{equation}\label{eq:disintegration}
+ \dd\mu(x,\theta)=\frac{\dd\Ar{g}(x)}{\Ar{g}}\,\dd\mu_x(\theta),
+ \qquad \theta\in\R/(2\pi\mathbb Z).
+\end{equation}
+For almost every $x$, $\mu_x$ is a probability on the unit circle
+$S_x^gM=\pi^{-1}(x)$, equal to
+$\dd\theta/(2\pi)$ in the Liouville case. Since $R$ fixes the base
+and preserves $\mu$, uniqueness of disintegration gives
+$(\theta\mapsto\theta+\pi)_*\mu_x=\mu_x$ almost everywhere
+\cite[Theorems~1 and~2(iii)]{ChangPollard}.
+
+For the rest of this subsection suppose $M$ is oriented.
+We identify measures with scalar
+distributions by pairing $\mu$ with the test density
+$\psi\,\dd\LiouvilleProb{g}$ via $\int\psi\,\dd\mu$.
+In this convention $\LiouvilleProb{g}$ is represented by $1$.
+
+\begin{definition}[Fourier modes]\label{def:fourier-modes}
+For each $k\in\mathbb Z$, the space of $k$th Fourier modes is the
+eigenspace of the vertical vector field $V$ with eigenvalue $ik$,
+\[
+ \Omega_k:=\Ker(V-ikI)
+ =\{u\in\mathcal D'(S^gM;\C):Vu=iku\}.
+\]
+In a local oriented orthonormal frame, $V=\partial_\theta$, so
+every $u_k\in\Omega_k$ has the form
+\[
+ u_k(y,\theta)=a_k(y)e^{ik\theta},
+\]
+where $a_k$ is a distribution in the base variable $y$.
+Indeed, $\partial_\theta(e^{-ik\theta}u_k)=0$.
+
+For $\psi\in C^\infty(S^gM;\C)$, define the $k$th Fourier projection by
+\[
+ (P_k\psi)(y,\theta):=\psi_k(y,\theta)=a_k(y)e^{ik\theta},
+ \qquad a_k(y)=\int_0^{2\pi}\psi(y,\theta)e^{-ik\theta}\,\frac{\dd\theta}{2\pi}.
+\]
+Rotating the frame by $\alpha(y)$ replaces $\theta$ by
+$\theta-\alpha(y)$ and $a_k$ by $e^{ik\alpha(y)}a_k$.
+Thus $P_k$ is globally defined. Differentiation under the integral
+shows that $P_k$ acts continuously on $C^\infty(S^gM;\C)$.
+
+The bilinear pairing of two smooth modes of orders $k$ and $j$
+involves the fiber average of $e^{i(k+j)\theta}$, which vanishes
+unless $j=-k$. We therefore define $P_k$ on distributions as the
+transpose of $P_{-k}$ on test functions. For $u\in\mathcal D'(S^gM;\C)$,
+this gives $u_k:=P_k u=u\circ P_{-k}$. The dashed lines denote the
+bilinear pairing.
+\[
+ \input{figures/duality}
+\]
+\end{definition}
+
+To see that $u_k\in\Omega_k$, recall that fiber rotations preserve $\LiouvilleProb{g}$
+and $(V\psi)_{-k}=-ik\psi_{-k}$. Hence
+\[
+ \langle Vu_k,\psi\rangle=-\langle u,(V\psi)_{-k}\rangle
+ =ik\langle u_k,\psi\rangle.
+\]
+
+We write $\eta_\pm=(X\mp iH)/2$ for the raising and lowering operators.
+
+\begin{lemma}[Fourier decomposition and transport]
+\label{lem:fourier}
+Let $u\in\mathcal D'(S^gM;\C)$.
+\begin{enumerate}[label=\textup{(\roman*)},ref=(\roman*),
+                  leftmargin=*,itemsep=2pt,parsep=0pt]
+    \item\label{item:fourier-decay}
+    For every $\psi\in C^\infty(S^gM;\C)$ and every pair of nonnegative integers $r,N$, there exists a constant $C_{r,N,\psi}>0$ such that
+    \[
+        \|\psi_k\|_{C^r}
+        \leq C_{r,N,\psi}(1+|k|)^{-N},
+        \qquad k\in\mathbb Z.
+    \]
+    In particular, $\psi=\sum_{k\in\mathbb Z}\psi_k$ in $C^\infty(S^gM;\C)$.
+
+    \item\label{item:fourier-duality}
+    The distribution $u$ admits the Fourier decomposition
+    $u=\sum_{k\in\mathbb Z}u_k$ in $\mathcal D'(S^gM;\C)$
+    with each $u_k\in\Omega_k$. More precisely, for every smooth test function $\psi$,
+    \[
+        \langle u,\psi\rangle
+        =\sum_{k\in\mathbb Z}\langle u_k,\psi\rangle
+        =\sum_{k\in\mathbb Z}\langle u,\psi_{-k}\rangle.
+    \]
+
+    \item\label{item:fourier-transport}
+    The distribution $u$ is invariant under the geodesic flow if and only if $Xu=0$. Moreover,
+    \begin{equation}\label{eq:fourier}
+    \begin{gathered}
+        X=\eta_++\eta_-,
+        \qquad
+        \eta_\pm:\Omega_k\longrightarrow\Omega_{k\pm1},\\
+        (Xu)_k=\eta_+u_{k-1}+\eta_-u_{k+1},
+        \qquad k\in\mathbb Z.
+    \end{gathered}
+    \end{equation}
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+\ref{item:fourier-decay} Let $\psi\in C^\infty(S^gM;\C)$ and write
+$\psi_k(y,\theta)=a_k(y)e^{ik\theta}$ in a local oriented orthonormal
+frame. For $k\neq0$, integrating by parts $N$ times in the formula
+for $a_k$ gives
+\[
+    a_k(y)=\frac{1}{2\pi(ik)^N}
+    \int_0^{2\pi}
+    \partial_\theta^N\psi(y,\theta)
+    e^{-ik\theta}\,\dd\theta,
+\]
+where the boundary terms vanish by periodicity. Applying the same
+argument to $\partial_y^\alpha\psi$ and including $k=0$ by increasing
+the constant, we obtain locally
+\begin{equation}\label{eq:fourier-estimate}
+    |\partial_y^\alpha a_k(y)|
+    \leq C_{\alpha,N,\psi}(1+|k|)^{-N}.
+\end{equation}
+Since $\partial_y^\alpha\partial_\theta^j\psi_k
+=(ik)^j(\partial_y^\alpha a_k)e^{ik\theta}$, we apply
+\eqref{eq:fourier-estimate} with $N+j$ in place of $N$ to absorb
+the factor $|k|^j$. Taking $|\alpha|+j\leq r$ and using compactness
+of $M$ gives the stated $C^r$ estimate.
+
+It follows that $\sum_{k\in\mathbb Z}\psi_k$ converges absolutely in
+every $C^r$ norm. Fourier inversion on each circle $S_y^gM$ identifies
+the sum with $\psi$. Hence $\psi=\sum_{k\in\mathbb Z}\psi_k$ in
+$C^\infty(S^gM;\C)$.
+
+\ref{item:fourier-duality} We now pass from smooth functions to distributions by duality.
+
+Recall that, with respect to the bilinear pairing, the $k$-th Fourier mode of a distribution $u$ is defined by $\langle u_k,\psi\rangle =\langle u,\psi_{-k}\rangle.$ By part~\ref{item:fourier-decay}, the Fourier series of $\psi$ converges in $C^\infty$. Since $u$ is a continuous linear functional on this space, we obtain
+\[
+\begin{aligned}
+    \langle u,\psi\rangle
+    &=\left\langle u,
+      \sum_{k\in\mathbb Z}\psi_{-k}\right\rangle\\
+    &=\sum_{k\in\mathbb Z}
+      \langle u,\psi_{-k}\rangle\\
+    &=\sum_{k\in\mathbb Z}
+      \langle u_k,\psi\rangle.
+\end{aligned}
+\]
+Since this holds for every smooth test function $\psi$, it follows that $u=\sum_{k\in\mathbb Z}u_k$ in $\mathcal D'(S^gM;\C).$ In particular, the projection onto nonnegative Fourier modes of distributions is the transpose of the projection onto nonpositive Fourier modes of smooth test functions.
+
+\ref{item:fourier-transport} Since the geodesic flow preserves the Liouville measure, $X$ is divergence free. Hence its distributional action is given by $\langle Xu,\psi\rangle =-\langle u,X\psi\rangle.$ For every smooth test function $\psi$, we have
+\[
+\begin{aligned}
+    \frac{\dd}{\dd t}
+    \langle u,\psi\circ\geoflow{g}{-t}\rangle
+    &=-\langle u,
+      X(\psi\circ\geoflow{g}{-t})\rangle\\
+    &=\langle Xu,
+      \psi\circ\geoflow{g}{-t}\rangle.
+\end{aligned}
+\]
+Thus $Xu=0$ implies flow invariance. Conversely, differentiating the invariance identity at $t=0$ gives $Xu=0$.
+
+It remains to establish the action of $X$ on the Fourier modes. Recall that $\eta_\pm=\frac12(X\mp iH).$ Using the commutation relations $[V,X]=H$ and $[H,V]=X$, we obtain
+\[
+\begin{aligned}
+    [V,\eta_\pm]
+    &=\frac12([V,X]\mp i[V,H])\\
+    &=\frac12(H\pm iX)=\pm i\eta_\pm.
+\end{aligned}
+\]
+For $u_k\in\Omega_k$, we have $Vu_k=iku_k$. Consequently,
+\[
+\begin{aligned}
+    V(\eta_\pm u_k)
+    &=\eta_\pm(Vu_k)+[V,\eta_\pm]u_k\\
+    &=ik\eta_\pm u_k\pm i\eta_\pm u_k
+      =i(k\pm1)\eta_\pm u_k.
+\end{aligned}
+\]
+By the definition of $\Omega_{k\pm1}$, this shows that $\eta_\pm:\Omega_k\longrightarrow\Omega_{k\pm1}.$ Since $X=\eta_++\eta_-$, only $u_{k-1}$ and $u_{k+1}$ can contribute to the $k$th mode of $Xu$ (Figure~\ref{fig:fourier-shifts}(a)). Hence
+\[
+    (Xu)_k=\eta_+u_{k-1}+\eta_-u_{k+1},
+\]
+as claimed in~\eqref{eq:fourier}.
+\end{proof}
+
+\begin{figure}[!ht]
+\centering
+\input{figures/modes}
+\caption{Angular Fourier modes.
+(a) The two incoming arrows give $(Xu)_k$.
+(b) For $F$ in~\eqref{eq:positive-modes}, open symbols mark allowed
+indices before imposing $XF+X\overline F=0$. Crosses indicate that
+both zero modes vanish.}
+\label{fig:fourier-shifts}
+\end{figure}
+
+\begin{samepage}
+\begin{lemma}[Positive Fourier modes]\label{lem:positive-modes}
+Let $f\in\mathcal D'(S^gM;\R)$ satisfy
+$Xf=0$, $f_0=1$ and $f_1=0$. Define the complex-valued distribution
+\begin{equation}\label{eq:positive-modes}
+ F:=1+2\sum_{k\geq1}f_k
+ \in\mathcal D'(S^gM;\C).
+\end{equation}
+Then $\Real F=f$, $XF=0$, $F_0=1$ and $F_1=0$. In particular, the hypotheses hold for $f=\mu$ whenever $\mu\in\mathcal P_g$.
+\end{lemma}
+\end{samepage}
+
+\begin{proof}
+Since $f$ is real-valued, its Fourier modes satisfy $f_{-k}=\overline{f_k}$. Hence
+\[
+    f=1+\sum_{k\geq1}(f_k+\overline{f_k})
+     =\Real F.
+\]
+Since $X$ is a real vector field and $Xf=0$, we obtain $XF+X\overline F=2Xf=0.$
+
+We claim that $XF$ has only strictly positive Fourier modes. Indeed, by~\eqref{eq:fourier},
+\[
+    (XF)_k=\eta_+F_{k-1}+\eta_-F_{k+1},
+    \qquad k\in\mathbb Z.
+\]
+Recall that $\eta_+$ raises the Fourier mode by one, whereas $\eta_-$ lowers it by one.
+
+By construction, $F_k=0$ for all $k<0$. Consequently, $(XF)_k=0$ for all $k\leq-2$. It remains to consider the modes $k=-1$ and $k=0$. Since $F_0=1$ is constant and $F_1=2f_1=0$ by assumption, we have
+\[
+\begin{aligned}
+    (XF)_{-1}
+    &=\eta_+F_{-2}+\eta_-F_0
+      =\eta_-(1)=0,\\
+    (XF)_0
+    &=\eta_+F_{-1}+\eta_-F_1=0.
+\end{aligned}
+\]
+Thus $XF$ has only strictly positive Fourier modes. By complex conjugation, $X\overline F=\overline{XF}$ has only strictly negative Fourier modes.
+
+Since $XF+X\overline F=0$ and their Fourier supports are disjoint (Figure~\ref{fig:fourier-shifts}(b)), by the uniqueness of the Fourier decomposition, $XF=X\overline F=0.$ For $\mu\in\mathcal P_g$, we know that $X\mu=0$. In the coordinates of~\eqref{eq:disintegration} we have, for almost every $y$,
+\[
+    \mu_k(y,\theta)=a_k(y)e^{ik\theta},
+    \qquad
+    a_k(y)=\int_{S_y^gM}e^{-ik\theta}\,\dd\mu_y(\theta).
+\]
+Since $\mu_y$ is a probability measure, we have $a_0(y)=1$ and
+\[
+    |a_k(y)|
+    \leq\int_{S_y^gM}|e^{-ik\theta}|\,\dd\mu_y(\theta)
+    =1.
+\]
+Moreover, the reversal map $R$ acts on each fiber by $R(y,\theta)=(y,\theta+\pi).$ Since $R_*\mu=\mu$, uniqueness of disintegration implies that each conditional measure $\mu_y$ is invariant under the rotation $\theta\mapsto\theta+\pi$ for almost every $y$. Consequently,
+\[
+\begin{aligned}
+    a_k(y)
+    &=\int_{S_y^gM}e^{-ik\theta}\,\dd\mu_y(\theta)\\
+    &=\int_{S_y^gM}e^{-ik(\theta+\pi)}\,\dd\mu_y(\theta)\\
+    &=e^{-ik\pi}
+      \int_{S_y^gM}e^{-ik\theta}\,\dd\mu_y(\theta)\\
+    &=(-1)^k a_k(y).
+\end{aligned}
+\]
+Thus $a_k(y)=0$ for every odd $k$. In particular, $\mu_1=0$, and only even modes occur in~\eqref{eq:positive-modes}.
+\end{proof}
+
+\subsection{Proof of Proposition~\ref{prop:support}}
+
+\begin{proof}
+Suppose first that $M$ is oriented.
+Let $F$ be given by \eqref{eq:positive-modes} with $f=\mu$.
+By Lemma~\ref{lem:positive-modes}, $XF=0$ and $\Real F=\mu$. As in
+Han~\cite[Section~2.3, Steps~2--3]{Han}, we use the positive
+modes to detect gaps in the angular support.
+
+We claim that $\langle -V(\Imag F),\psi\rangle\geq
+\int\psi\,\dd\LiouvilleProb{g}$ for every smooth $\psi\geq0$ with
+$\int\psi\,\dd\mu=0$. For $t\in\R/(2\pi\mathbb Z)$ set
+\[
+ A(t)=\int\psi\circ\exp(tV)\,\dd\mu,\qquad
+ a_j=\int_0^{2\pi} A(t)\cos(2jt)\,\frac{\dd t}{2\pi}.
+\]
+By reversal symmetry $A$ is $\pi$-periodic and the odd modes of
+$\mu$ vanish. Integrating by parts in
+\[
+ \langle\mu_{2j},V\psi\rangle
+ =\int_0^{2\pi} A'(t)e^{2ijt}\,\frac{\dd t}{2\pi},
+\]
+we obtain
+\[
+ \langle -V(\Imag F),\psi\rangle=-4\sum_{j\geq1}j a_j.
+\]
+To see the sign of this sum, observe that it would telescope
+if we could write $-4a_j$ as a second difference.
+Since $4\sin^2t=2-2\cos(2t)$, we consider
+\[
+ B(t)=\frac{A(t)}{\sin^2t},\qquad
+ b_j=\int_0^{2\pi} B(t)\cos(2jt)\,\frac{\dd t}{2\pi}.
+\]
+As $A$ is smooth, nonnegative and zero at $0$, it vanishes to
+at least second order at every multiple of $\pi$. Thus $B$
+extends smoothly. Now $-4a_j=b_{j-1}-2b_j+b_{j+1}$, so
+\[
+ -4\sum_{j=1}^N j a_j=b_0-(N+1)b_N+Nb_{N+1}.
+\]
+By rapid decay of the $b_j$, the sum tends to
+\[
+ b_0=\int_0^{2\pi}B(t)\,\frac{\dd t}{2\pi}
+ \geq\int_0^{2\pi}A(t)\,\frac{\dd t}{2\pi}
+ =\int\psi\,\dd\LiouvilleProb{g},
+\]
+where the last equality follows from $\mu_0=1$.
+
+Suppose $z\in\mathcal K_g\setminus\supp\mu$.
+On a neighborhood $U\subset S^gM\setminus\supp\mu$
+of $z$ we have $\sum_{t\in E}c_tY_t=0$ with smooth $c_t>0$ by
+Lemma~\ref{lem:jacobi-transport}.
+Choose $\psi\in C_c^\infty(U)$ with $\psi\geq0$ and $\psi(z)>0$,
+and extend each $c_t\psi$ by zero. For $t\in E$ set
+$\chi_t=(c_t\psi)\circ\geoflow{g}{-t}$. Since $c_t>0$ and
+$\supp\mu$ is flow invariant,
+$\supp\chi_t=\geoflow{g}{t}(\supp\psi)$ still lies outside
+$\supp\mu$ (Figure~\ref{fig:support-gap}). Thus each $\chi_t$ is an
+admissible test for the preceding estimate.
+
+\begin{figure}[!ht]
+\centering
+\input{figures/support-gap}
+\caption{Transport of a test function in a gap of $\supp\mu$ (schematic).
+(a) The black arcs represent the slice of $\supp\mu$ over $x=\pi(z)$.
+Both $\supp\psi$ and its reversal avoid this set.
+(b) The supports of $\chi_t=(c_t\psi)\circ\geoflow{g}{-t}$ are shown
+in unfolded flow coordinates. Their images in $S^gM$ may overlap.}
+\label{fig:support-gap}
+\end{figure}
+Since both rotations and the flow
+preserve $\LiouvilleProb{g}$, each $Y_t=(\geoflow{g}{t})^*V$ is divergence free.
+Taking the divergence of $\sum_{t\in E}(c_t\psi)Y_t=0$ gives
+$\sum_{t\in E}Y_t(c_t\psi)=0$. Now $Y_tf=V(f\circ\geoflow{g}{-t})
+\circ\geoflow{g}{t}$.
+Using flow invariance of $\Imag F$ and of $\LiouvilleProb{g}$, we obtain
+\[
+ \begin{aligned}
+ 0&=\sum_{t\in E}\langle\Imag F,Y_t(c_t\psi)\rangle
+  =\sum_{t\in E}\langle -V(\Imag F),\chi_t\rangle\\
+  &\geq\sum_{t\in E}\int\chi_t\,\dd\LiouvilleProb{g}
+   =\sum_{t\in E}\int c_t\psi\,\dd\LiouvilleProb{g}>0,
+ \end{aligned}
+\]
+a contradiction.
+
+If $M$ is nonorientable, let $\widehat\mu\in\mathcal P_{\widehat g}$
+be the equal-weight lift to the orientation double cover as in
+Lemma~\ref{lem:orientation-lift}. Since the covering is a local
+isometry, the normal Jacobi equation is unchanged along either
+lift of a geodesic. Hence
+$\Pi^{-1}(\mathcal K_g)=\mathcal K_{\widehat g}$.
+The oriented case and $\Pi_*\widehat\mu=\mu$ now give
+\[
+    \mathcal K_g=\Pi(\mathcal K_{\widehat g})
+    \subseteq\Pi(\supp\widehat\mu)\subseteq\supp\mu.\qedhere
+\]
+\end{proof}
+
+The constant $1$ in the estimate for $-V(\Imag F)$ is sharp. Consider the
+flat torus in Figure~\ref{fig:equidistribution}(a), with normalized
+area times the equal mixture of the two horizontal directions.
+For nonzero nonnegative angular tests
+supported in shrinking neighborhoods of the vertical directions,
+$A$ is supported where $\sin^2 t$ tends uniformly to $1$. Thus
+$\int_0^{2\pi}B(t)\,\dd t/\int_0^{2\pi}A(t)\,\dd t\to1$.

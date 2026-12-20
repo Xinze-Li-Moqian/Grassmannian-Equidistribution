@@ -1,0 +1,15 @@
+Running python3 tools/verify.py --sources-only
+681 files, 121683 lines. Source checks passed.
+Running lake build Grassmannian.Paper.Theorem_1_3.Alternative.Proof
+Build completed successfully (16114 jobs).
+Running lake build Grassmannian.Paper.Theorem_1_3.Alternative.SequenceProof
+Build completed successfully (16030 jobs).
+Running lake build
+Build completed successfully (20655 jobs).
+Running python3 tools/verify.py --no-build --out /Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/final
+union 5680 declarations, 9 inputs
+Running python3 /Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/audit.py /Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/final
+PASS. 119 new modules, 85 proof closures and 4 unchanged legacy fingerprints.
+Running python3 -u /Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/individual.py /Users/moqian/grassmannian-equidistribution/research/alternative-rigidity/verification/final
+PASS 121 standalone checks, files with output: 1
+PASS. Source, Lake, project regression, and alternate proof graphs.

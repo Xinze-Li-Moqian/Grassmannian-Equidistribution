@@ -1,0 +1,797 @@
+﻿unit,old_file,oldDisplay,old_lines,new_file,newDisplay,new_lines,action,from_context,to_context,reason,original,revised
+U001,sections/01-introduction.tex,1,98–100,sections/01-introduction/00-main-results.tex,1,104–106,相同,98–100,104–106,折叠空白后相同。,"\[
+ \mathcal P_g=\{\LiouvilleProb{g}\}.
+\]","\[
+ \mathcal P_g=\{\LiouvilleProb{g}\}.
+\]"
+U002,sections/01-introduction.tex,1,182–184,sections/01-introduction/10-related-work.tex,1,62–64,相同,182–184,62–64,折叠空白后相同。,"\[
+                 \omega_p\sim\sqrt{\pi p\Ar{g}}\qquad(p\to\infty).
+\]","\[
+                 \omega_p\sim\sqrt{\pi p\Ar{g}}\qquad(p\to\infty).
+\]"
+U002,sections/01-introduction.tex,2,199–205,sections/01-introduction/10-related-work.tex,2,80–86,相同,199–205,80–86,折叠空白后相同。,"\[
+ \left.\frac{\dd}{\dd s}\right|_{s=0}\log\Len{g_s}(\gamma)
+   =\frac{1}{\Len{g}(\gamma)}\int_0^{\Len{g}(\gamma)} f(\gamma(t))\,\dd t,
+ \qquad
+ \left.\frac{\dd}{\dd s}\right|_{s=0}\log\sqrt{\Ar{g_s}}
+   =\frac{1}{\Ar{g}}\int_M f\,\dd\Ar{g}.
+\]","\[
+ \left.\frac{\dd}{\dd s}\right|_{s=0}\log\Len{g_s}(\gamma)
+   =\frac{1}{\Len{g}(\gamma)}\int_0^{\Len{g}(\gamma)} f(\gamma(t))\,\dd t,
+ \qquad
+ \left.\frac{\dd}{\dd s}\right|_{s=0}\log\sqrt{\Ar{g_s}}
+   =\frac{1}{\Ar{g}}\int_M f\,\dd\Ar{g}.
+\]"
+U003,sections/01-introduction.tex,1,236–238,sections/01-introduction/20-outline.tex,1,21–23,相同,236–238,21–23,折叠空白后相同。,"\[
+                 Y_t=(\geoflow{g}{t})^*V.
+\]","\[
+                 Y_t=(\geoflow{g}{t})^*V.
+\]"
+U004,sections/02-preliminaries.tex,1,9–12,sections/02-preliminaries/00-preliminaries.tex,1,7–10,相同,9–12,7–10,折叠空白后相同。,"\[
+ \pi(\geoflow{g}{t}z)=\gamma_z(t),\qquad
+ R\circ\geoflow{g}{t}=\geoflow{g}{-t}\circ R.
+\]","\[
+ \pi(\geoflow{g}{t}z)=\gamma_z(t),\qquad
+ R\circ\geoflow{g}{t}=\geoflow{g}{-t}\circ R.
+\]"
+U004,sections/02-preliminaries.tex,2,28–33,sections/02-preliminaries/00-preliminaries.tex,2,26–31,相同,28–33,26–31,折叠空白后相同。,"\begin{align*}
+  \mathcal K_g &\coloneqq \{z\in S^gM:\gamma_z\text{ has conjugate points}\},\\
+  \mathcal C   &\coloneqq \{g\in\Met^\infty(M):\mathcal K_g\ne\varnothing\},\\
+  \mathcal N   &\coloneqq \{g\in\Met^\infty(M):\mathcal K_g=\varnothing\},\\
+  \mathcal O   &\coloneqq \Int_{C^\infty}\mathcal N.
+\end{align*}","\begin{align*}
+  \mathcal K_g &\coloneqq \{z\in S^gM:\gamma_z\text{ has conjugate points}\},\\
+  \mathcal C   &\coloneqq \{g\in\Met^\infty(M):\mathcal K_g\ne\varnothing\},\\
+  \mathcal N   &\coloneqq \{g\in\Met^\infty(M):\mathcal K_g=\varnothing\},\\
+  \mathcal O   &\coloneqq \Int_{C^\infty}\mathcal N.
+\end{align*}"
+U004,sections/02-preliminaries.tex,3,135–137,sections/02-preliminaries/00-preliminaries.tex,3,136–138,相同,135–137,136–138,折叠空白后相同。,"\[
+ \rho_g(x,v)=\left(x,\frac{v}{|v|_g}\right).
+\]","\[
+ \rho_g(x,v)=\left(x,\frac{v}{|v|_g}\right).
+\]"
+U005,sections/03-conjugate-points.tex,1,29–32,sections/03-conjugate-points/00-opening.tex,1,30–33,相同,29–32,30–33,折叠空白后相同。,"\[
+    0<\mu(\mathcal K_g)
+    \leq\liminf_{k\to\infty}\mu_{N_k}(\mathcal K_g).
+\]","\[
+    0<\mu(\mathcal K_g)
+    \leq\liminf_{k\to\infty}\mu_{N_k}(\mathcal K_g).
+\]"
+U006,sections/03-conjugate-points.tex,1,69–71,sections/03-conjugate-points/10-jacobi.tex,1,33–35,相同,69–71,33–35,折叠空白后相同。,"\[
+ \ev_t:\mathcal J\to\R,\qquad \ev_t(w)=w(t).
+\]","\[
+ \ev_t:\mathcal J\to\R,\qquad \ev_t(w)=w(t).
+\]"
+U006,sections/03-conjugate-points.tex,2,101–103,sections/03-conjugate-points/10-jacobi.tex,2,65–67,相同,101–103,65–67,折叠空白后相同。,"\[
+ w(t_\pm)=A_{z,s}(t_\pm)w(s)+B_{z,s}(t_\pm)w'(s)
+\]","\[
+ w(t_\pm)=A_{z,s}(t_\pm)w(s)+B_{z,s}(t_\pm)w'(s)
+\]"
+U006,sections/03-conjugate-points.tex,3,112–114,sections/03-conjugate-points/10-jacobi.tex,3,76–78,相同,112–114,76–78,折叠空白后相同。,"\[
+ c_s\ev_s+c_-\ev_{t_-}+c_+\ev_{t_+}=0,\qquad c_s,c_-,c_+>0.
+\]","\[
+ c_s\ev_s+c_-\ev_{t_-}+c_+\ev_{t_+}=0,\qquad c_s,c_-,c_+>0.
+\]"
+U007,sections/03-conjugate-points.tex,1,143–145,sections/03-conjugate-points/20-transport.tex,1,5–7,相同,143–145,5–7,折叠空白后相同。,"\[
+ [X,H]=(K_g\circ\pi)V,\qquad [H,V]=X.
+\]","\[
+ [X,H]=(K_g\circ\pi)V,\qquad [H,V]=X.
+\]"
+U007,sections/03-conjugate-points.tex,2,155–157,sections/03-conjugate-points/20-transport.tex,2,21–23,相同,155–157,21–23,折叠空白后相同。,"\[
+ Y_t(z)=(D_z\geoflow{g}{t})^{-1}V(\geoflow{g}{t}z).
+\]","\[
+ Y_t(z)=(D_z\geoflow{g}{t})^{-1}V(\geoflow{g}{t}z).
+\]"
+U007,sections/03-conjugate-points.tex,3,159–162,sections/03-conjugate-points/20-transport.tex,3,25–28,相同,159–162,25–28,折叠空白后相同。,"\[
+    \xi_t=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi,
+    \qquad w(t)=\xi_t(V(\geoflow{g}{t}z))=\xi(Y_t(z)).
+\]","\[
+    \xi_t=\bigl((D_z\geoflow{g}{t})^{-1}\bigr)^*\xi,
+    \qquad w(t)=\xi_t(V(\geoflow{g}{t}z))=\xi(Y_t(z)).
+\]"
+U007,sections/03-conjugate-points.tex,4,168–170,sections/03-conjugate-points/20-transport.tex,4,34–36,相同,168–170,34–36,折叠空白后相同。,"\[
+                     \sum_{t\in E}c_tY_t=0,
+\]","\[
+                     \sum_{t\in E}c_tY_t=0,
+\]"
+U007,sections/03-conjugate-points.tex,5,177–183,sections/03-conjugate-points/20-transport.tex,5,43–49,相同,177–183,43–49,折叠空白后相同。,"\[
+ \begin{aligned}
+ Y'_t&=(\geoflow{g}{t})^*[X,V]=-(\geoflow{g}{t})^*H,\\
+ Y''_t&=-(\geoflow{g}{t})^*[X,H]
+       =-(K_g\circ\pi\circ\geoflow{g}{t})Y_t.
+ \end{aligned}
+\]","\[
+ \begin{aligned}
+ Y'_t&=(\geoflow{g}{t})^*[X,V]=-(\geoflow{g}{t})^*H,\\
+ Y''_t&=-(\geoflow{g}{t})^*[X,H]
+       =-(K_g\circ\pi\circ\geoflow{g}{t})Y_t.
+ \end{aligned}
+\]"
+U008,sections/03-conjugate-points.tex,1,222–227,sections/03-conjugate-points/30-fourier.tex,1,15–20,相同,222–227,15–20,折叠空白后相同。,"\[
+ \int_{S^{\widehat g}\widehat M}\psi\,\dd\widehat\mu
+ =\int_{S^gM}\frac12
+   \sum_{\Pi(\widehat x,\widehat v)=(x,v)}
+       \psi(\widehat x,\widehat v)\,\dd\mu(x,v)
+\]","\[
+ \int_{S^{\widehat g}\widehat M}\psi\,\dd\widehat\mu
+ =\int_{S^gM}\frac12
+   \sum_{\Pi(\widehat x,\widehat v)=(x,v)}
+       \psi(\widehat x,\widehat v)\,\dd\mu(x,v)
+\]"
+U008,sections/03-conjugate-points.tex,2,230–236,sections/03-conjugate-points/30-fourier.tex,2,23–29,相同,230–236,23–29,折叠空白后相同。,"\[
+ \widehat\pi_*\widehat\mu
+ =\frac{\dd \Ar{\widehat g}}{2\Ar{g}}
+ =\frac{\dd \Ar{\widehat g}}{\Ar{\widehat g}},\qquad
+ \Pi_*\widehat\mu=\mu,\qquad
+ \Pi_*\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+\]","\[
+ \widehat\pi_*\widehat\mu
+ =\frac{\dd \Ar{\widehat g}}{2\Ar{g}}
+ =\frac{\dd \Ar{\widehat g}}{\Ar{\widehat g}},\qquad
+ \Pi_*\widehat\mu=\mu,\qquad
+ \Pi_*\LiouvilleProb{\widehat g}=\LiouvilleProb{g}.
+\]"
+U008,sections/03-conjugate-points.tex,3,249–251,sections/03-conjugate-points/30-fourier.tex,3,42–44,嵌入图式,249–251,42–44,A007 输入位置相同。图源与宿主分别核对，见 assets.csv。,"\[
+ \input{figures/cover}
+\]","\[
+ \input{figures/03-conjugate-points/30-fourier/10-cover}
+\]"
+U008,sections/03-conjugate-points.tex,4,260–263,sections/03-conjugate-points/30-fourier.tex,4,53–56,相同,260–263,53–56,折叠空白后相同。,"\[
+ \int_{S^gM} f\,\dd\mu
+ =\int_M\left(\int_{S_x^gM} f(x,v)\,\dd\mu_x(v)\right)\,\frac{\dd\Ar{g}(x)}{\Ar{g}}
+\]","\[
+ \int_{S^gM} f\,\dd\mu
+ =\int_M\left(\int_{S_x^gM} f(x,v)\,\dd\mu_x(v)\right)\,\frac{\dd\Ar{g}(x)}{\Ar{g}}
+\]"
+U008,sections/03-conjugate-points.tex,5,285–288,sections/03-conjugate-points/30-fourier.tex,5,78–81,相同,285–288,78–81,折叠空白后相同。,"\[
+ \Omega_k:=\Ker(V-ikI)
+ =\{u\in\mathcal D'(S^gM;\C):Vu=iku\}.
+\]","\[
+ \Omega_k:=\Ker(V-ikI)
+ =\{u\in\mathcal D'(S^gM;\C):Vu=iku\}.
+\]"
+U008,sections/03-conjugate-points.tex,6,291–293,sections/03-conjugate-points/30-fourier.tex,6,84–86,相同,291–293,84–86,折叠空白后相同。,"\[
+ u_k(y,\theta)=a_k(y)e^{ik\theta},
+\]","\[
+ u_k(y,\theta)=a_k(y)e^{ik\theta},
+\]"
+U008,sections/03-conjugate-points.tex,7,298–301,sections/03-conjugate-points/30-fourier.tex,7,91–94,相同,298–301,91–94,折叠空白后相同。,"\[
+ (P_k\psi)(y,\theta):=\psi_k(y,\theta)=a_k(y)e^{ik\theta},
+ \qquad a_k(y)=\int_0^{2\pi}\psi(y,\theta)e^{-ik\theta}\,\frac{\dd\theta}{2\pi}.
+\]","\[
+ (P_k\psi)(y,\theta):=\psi_k(y,\theta)=a_k(y)e^{ik\theta},
+ \qquad a_k(y)=\int_0^{2\pi}\psi(y,\theta)e^{-ik\theta}\,\frac{\dd\theta}{2\pi}.
+\]"
+U008,sections/03-conjugate-points.tex,8,313–315,sections/03-conjugate-points/30-fourier.tex,8,106–108,嵌入图式,313–315,106–108,A008 输入位置相同。图源与宿主分别核对，见 assets.csv。,"\[
+ \input{figures/duality}
+\]","\[
+ \input{figures/03-conjugate-points/30-fourier/20-duality}
+\]"
+U008,sections/03-conjugate-points.tex,9,320–323,sections/03-conjugate-points/30-fourier.tex,9,113–116,相同,320–323,113–116,折叠空白后相同。,"\[
+ \langle Vu_k,\psi\rangle=-\langle u,(V\psi)_{-k}\rangle
+ =ik\langle u_k,\psi\rangle.
+\]","\[
+ \langle Vu_k,\psi\rangle=-\langle u,(V\psi)_{-k}\rangle
+ =ik\langle u_k,\psi\rangle.
+\]"
+U008,sections/03-conjugate-points.tex,10,334–338,sections/03-conjugate-points/30-fourier.tex,10,127–131,相同,334–338,127–131,折叠空白后相同。,"\[
+        \|\psi_k\|_{C^r}
+        \leq C_{r,N,\psi}(1+|k|)^{-N},
+        \qquad k\in\mathbb Z.
+    \]","\[
+        \|\psi_k\|_{C^r}
+        \leq C_{r,N,\psi}(1+|k|)^{-N},
+        \qquad k\in\mathbb Z.
+    \]"
+U008,sections/03-conjugate-points.tex,11,345–349,sections/03-conjugate-points/30-fourier.tex,11,138–142,相同,345–349,138–142,折叠空白后相同。,"\[
+        \langle u,\psi\rangle
+        =\sum_{k\in\mathbb Z}\langle u_k,\psi\rangle
+        =\sum_{k\in\mathbb Z}\langle u,\psi_{-k}\rangle.
+    \]","\[
+        \langle u,\psi\rangle
+        =\sum_{k\in\mathbb Z}\langle u_k,\psi\rangle
+        =\sum_{k\in\mathbb Z}\langle u,\psi_{-k}\rangle.
+    \]"
+U008,sections/03-conjugate-points.tex,12,369–374,sections/03-conjugate-points/30-fourier.tex,12,162–167,相同,369–374,162–167,折叠空白后相同。,"\[
+    a_k(y)=\frac{1}{2\pi(ik)^N}
+    \int_0^{2\pi}
+    \partial_\theta^N\psi(y,\theta)
+    e^{-ik\theta}\,\dd\theta,
+\]","\[
+    a_k(y)=\frac{1}{2\pi(ik)^N}
+    \int_0^{2\pi}
+    \partial_\theta^N\psi(y,\theta)
+    e^{-ik\theta}\,\dd\theta,
+\]"
+U008,sections/03-conjugate-points.tex,13,396–406,sections/03-conjugate-points/30-fourier.tex,13,187–191,核对陈列,396–406,185–198,先用完整级数的绝对收敛配对，保留双线性下的 −k。另给 Cʳ⁺² 控制，适用于单边子级数。,"\[
+\begin{aligned}
+    \langle u,\psi\rangle
+    &=\left\langle u,
+      \sum_{k\in\mathbb Z}\psi_{-k}\right\rangle\\
+    &=\sum_{k\in\mathbb Z}
+      \langle u,\psi_{-k}\rangle\\
+    &=\sum_{k\in\mathbb Z}
+      \langle u_k,\psi\rangle.
+\end{aligned}
+\]","\[
+ \langle u,\psi\rangle
+ =\sum_{k\in\mathbb Z}\langle u,\psi_{-k}\rangle
+ =\sum_{k\in\mathbb Z}\langle u_k,\psi\rangle.
+\]"
+U008,sections/03-conjugate-points.tex,14,410–419,sections/03-conjugate-points/30-fourier.tex,14,202–206,核对陈列,410–419,200–208,复合流沿 −t，求导产生负号。X 无散度，转置再反号。,"\[
+\begin{aligned}
+    \frac{\dd}{\dd t}
+    \langle u,\psi\circ\geoflow{g}{-t}\rangle
+    &=-\langle u,
+      X(\psi\circ\geoflow{g}{-t})\rangle\\
+    &=\langle Xu,
+      \psi\circ\geoflow{g}{-t}\rangle.
+\end{aligned}
+\]","\[
+ \frac{\dd}{\dd t}\langle u,\psi\circ\geoflow{g}{-t}\rangle
+ =-\langle u,X(\psi\circ\geoflow{g}{-t})\rangle
+ =\langle Xu,\psi\circ\geoflow{g}{-t}\rangle.
+\]"
+U008,sections/03-conjugate-points.tex,15,423–429,sections/03-conjugate-points/30-fourier.tex,,,转为正文或回引,423–429,210–211,"移入行内。由 [V,H]=−X 得 [V,η±]=(H±iX)/2=±iη±。","\[
+\begin{aligned}
+    [V,\eta_\pm]
+    &=\frac12([V,X]\mp i[V,H])\\
+    &=\frac12(H\pm iX)=\pm i\eta_\pm.
+\end{aligned}
+\]",
+U008,sections/03-conjugate-points.tex,16,431–438,sections/03-conjugate-points/30-fourier.tex,15,213–216,核对陈列,431–438,210–216,去掉一次代入，仍由 ik 和 ±i 相加得到 i(k±1)。,"\[
+\begin{aligned}
+    V(\eta_\pm u_k)
+    &=\eta_\pm(Vu_k)+[V,\eta_\pm]u_k\\
+    &=ik\eta_\pm u_k\pm i\eta_\pm u_k
+      =i(k\pm1)\eta_\pm u_k.
+\end{aligned}
+\]","\[
+ V(\eta_\pm u_k)=\eta_\pm(Vu_k)+[V,\eta_\pm]u_k
+ =i(k\pm1)\eta_\pm u_k.
+\]"
+U008,sections/03-conjugate-points.tex,17,440–442,sections/03-conjugate-points/30-fourier.tex,,,转为正文或回引,440–442,217–220,回引 (3.5)，保留来自 k−1 的 η+ 和来自 k+1 的 η−。,"\[
+    (Xu)_k=\eta_+u_{k-1}+\eta_-u_{k+1},
+\]",
+U008,sections/03-conjugate-points.tex,18,471–474,sections/03-conjugate-points/30-fourier.tex,16,249–252,核对陈列,470–475,248–252,实分布的正负模共轭，常数模单计。原来的两条等式并列，包含 2Xf=0。,"\[
+    f=1+\sum_{k\geq1}(f_k+\overline{f_k})
+     =\Real F.
+\]","\[
+ \Real F=1+\sum_{k\geq1}(f_k+\overline{f_k})=f,
+ \qquad XF+X\overline F=2Xf=0.
+\]"
+U008,sections/03-conjugate-points.tex,19,478–481,sections/03-conjugate-points/30-fourier.tex,,,转为正文或回引,478–481,253–257,对 F 用 (3.5)，k≤−2 时两项均无贡献。下一组专算 −1 与 0。,"\[
+    (XF)_k=\eta_+F_{k-1}+\eta_-F_{k+1},
+    \qquad k\in\mathbb Z.
+\]",
+U008,sections/03-conjugate-points.tex,20,485–493,sections/03-conjugate-points/30-fourier.tex,17,258–263,核对陈列,485–493,258–263,负一模靠 η−(1)=0，零模靠 F₁=0。两项顺序和指标未变。,"\[
+\begin{aligned}
+    (XF)_{-1}
+    &=\eta_+F_{-2}+\eta_-F_0
+      =\eta_-(1)=0,\\
+    (XF)_0
+    &=\eta_+F_{-1}+\eta_-F_1=0.
+\end{aligned}
+\]","\[
+ \begin{aligned}
+  (XF)_{-1}&=\eta_+F_{-2}+\eta_-F_0=\eta_-(1)=0,\\
+  (XF)_0&=\eta_+F_{-1}+\eta_-F_1=0.
+ \end{aligned}
+\]"
+U008,sections/03-conjugate-points.tex,21,497–501,sections/03-conjugate-points/30-fourier.tex,18,270–273,核对陈列,497–501,270–273,积分哑变量改成 φ，与输出变量 θ 分开。相位是 −ikφ，条件概率无额外 2π 因子。,"\[
+    \mu_k(y,\theta)=a_k(y)e^{ik\theta},
+    \qquad
+    a_k(y)=\int_{S_y^gM}e^{-ik\theta}\,\dd\mu_y(\theta).
+\]","\[
+ \mu_k(y,\theta)=a_k(y)e^{ik\theta},\qquad
+ a_k(y)=\int_{S_y^gM}e^{-ik\phi}\,\dd\mu_y(\phi).
+\]"
+U008,sections/03-conjugate-points.tex,22,503–507,sections/03-conjugate-points/30-fourier.tex,,,转为正文或回引,503–507,274–275,改为行内。对单位模的相位取概率平均，绝对值至多 1。,"\[
+    |a_k(y)|
+    \leq\int_{S_y^gM}|e^{-ik\theta}|\,\dd\mu_y(\theta)
+    =1.
+\]",
+U008,sections/03-conjugate-points.tex,23,509–518,sections/03-conjugate-points/30-fourier.tex,,,转为正文或回引,509–518,275–277,改为行内。反演平移 π 产生 (−1)ᵏ，故奇模为零。条件概率反演性在 (3.4) 后已给。,"\[
+\begin{aligned}
+    a_k(y)
+    &=\int_{S_y^gM}e^{-ik\theta}\,\dd\mu_y(\theta)\\
+    &=\int_{S_y^gM}e^{-ik(\theta+\pi)}\,\dd\mu_y(\theta)\\
+    &=e^{-ik\pi}
+      \int_{S_y^gM}e^{-ik\theta}\,\dd\mu_y(\theta)\\
+    &=(-1)^k a_k(y).
+\end{aligned}
+\]",
+U009,sections/03-conjugate-points.tex,1,534–537,sections/03-conjugate-points/40-support-proof.tex,1,14–17,相同,534–537,14–17,折叠空白后相同。,"\[
+ A(t)=\int\psi\circ\exp(tV)\,\dd\mu,\qquad
+ a_j=\int_0^{2\pi} A(t)\cos(2jt)\,\frac{\dd t}{2\pi}.
+\]","\[
+ A(t)=\int\psi\circ\exp(tV)\,\dd\mu,\qquad
+ a_j=\int_0^{2\pi} A(t)\cos(2jt)\,\frac{\dd t}{2\pi}.
+\]"
+U009,sections/03-conjugate-points.tex,2,540–543,sections/03-conjugate-points/40-support-proof.tex,2,21–25,核对陈列,540–546,21–30,正指数 2ijt 分部积分给 −2ij，虚部取实余弦系数，再乘正频系数 2 得 −4j。,"\[
+ \langle\mu_{2j},V\psi\rangle
+ =\int_0^{2\pi} A'(t)e^{2ijt}\,\frac{\dd t}{2\pi},
+\]","\[
+ \langle\mu_{2j},V\psi\rangle
+ =\int_0^{2\pi} A'(t)e^{2ijt}\,\frac{\dd t}{2\pi}
+ =-2ij\int_0^{2\pi} A(t)e^{2ijt}\,\frac{\dd t}{2\pi}.
+\]"
+U009,sections/03-conjugate-points.tex,3,545–547,sections/03-conjugate-points/40-support-proof.tex,3,28–30,相同,545–547,28–30,折叠空白后相同。,"\[
+ \langle -V(\Imag F),\psi\rangle=-4\sum_{j\geq1}j a_j.
+\]","\[
+ \langle -V(\Imag F),\psi\rangle=-4\sum_{j\geq1}j a_j.
+\]"
+U009,sections/03-conjugate-points.tex,4,551–554,sections/03-conjugate-points/40-support-proof.tex,4,34–37,相同,551–554,34–37,折叠空白后相同。,"\[
+ B(t)=\frac{A(t)}{\sin^2t},\qquad
+ b_j=\int_0^{2\pi} B(t)\cos(2jt)\,\frac{\dd t}{2\pi}.
+\]","\[
+ B(t)=\frac{A(t)}{\sin^2t},\qquad
+ b_j=\int_0^{2\pi} B(t)\cos(2jt)\,\frac{\dd t}{2\pi}.
+\]"
+U009,sections/03-conjugate-points.tex,5,558–560,sections/03-conjugate-points/40-support-proof.tex,5,41–43,相同,558–560,41–43,折叠空白后相同。,"\[
+ -4\sum_{j=1}^N j a_j=b_0-(N+1)b_N+Nb_{N+1}.
+\]","\[
+ -4\sum_{j=1}^N j a_j=b_0-(N+1)b_N+Nb_{N+1}.
+\]"
+U009,sections/03-conjugate-points.tex,6,562–566,sections/03-conjugate-points/40-support-proof.tex,6,45–49,相同,562–566,45–49,折叠空白后相同。,"\[
+ b_0=\int_0^{2\pi}B(t)\,\frac{\dd t}{2\pi}
+ \geq\int_0^{2\pi}A(t)\,\frac{\dd t}{2\pi}
+ =\int\psi\,\dd\LiouvilleProb{g},
+\]","\[
+ b_0=\int_0^{2\pi}B(t)\,\frac{\dd t}{2\pi}
+ \geq\int_0^{2\pi}A(t)\,\frac{\dd t}{2\pi}
+ =\int\psi\,\dd\LiouvilleProb{g},
+\]"
+U009,sections/03-conjugate-points.tex,7,597–604,sections/03-conjugate-points/40-support-proof.tex,7,82–89,相同,597–604,82–89,折叠空白后相同。,"\[
+ \begin{aligned}
+ 0&=\sum_{t\in E}\langle\Imag F,Y_t(c_t\psi)\rangle
+  =\sum_{t\in E}\langle -V(\Imag F),\chi_t\rangle\\
+  &\geq\sum_{t\in E}\int\chi_t\,\dd\LiouvilleProb{g}
+   =\sum_{t\in E}\int c_t\psi\,\dd\LiouvilleProb{g}>0,
+ \end{aligned}
+\]","\[
+ \begin{aligned}
+ 0&=\sum_{t\in E}\langle\Imag F,Y_t(c_t\psi)\rangle
+  =\sum_{t\in E}\langle -V(\Imag F),\chi_t\rangle\\
+  &\geq\sum_{t\in E}\int\chi_t\,\dd\LiouvilleProb{g}
+   =\sum_{t\in E}\int c_t\psi\,\dd\LiouvilleProb{g}>0,
+ \end{aligned}
+\]"
+U009,sections/03-conjugate-points.tex,8,614–617,sections/03-conjugate-points/40-support-proof.tex,8,99–102,相同,614–617,99–102,折叠空白后相同。,"\[
+    \mathcal K_g=\Pi(\mathcal K_{\widehat g})
+    \subseteq\Pi(\supp\widehat\mu)\subseteq\supp\mu.\qedhere
+\]","\[
+    \mathcal K_g=\Pi(\mathcal K_{\widehat g})
+    \subseteq\Pi(\supp\widehat\mu)\subseteq\supp\mu.\qedhere
+\]"
+U011,sections/04-rigidity.tex,1,31–34,sections/04-rigidity/10-regularity.tex,1,13–16,相同,31–34,13–16,折叠空白后相同。,"\[
+ u(y,\theta)=\sum_{k\ge1}a_k(y)e^{ik\theta},
+ \qquad \sup_{k\ge1}\|a_k\|_{L^\infty(K)}<\infty
+\]","\[
+ u(y,\theta)=\sum_{k\ge1}a_k(y)e^{ik\theta},
+ \qquad \sup_{k\ge1}\|a_k\|_{L^\infty(K)}<\infty
+\]"
+U011,sections/04-rigidity.tex,2,45–47,sections/04-rigidity/10-regularity.tex,2,27–29,相同,45–47,27–29,折叠空白后相同。,"\[
+ X=\partial_r,\qquad \dd\LiouvilleProb{g}=b(x)\,\dd r\,\dd x,\qquad u=f(x),
+\]","\[
+ X=\partial_r,\qquad \dd\LiouvilleProb{g}=b(x)\,\dd r\,\dd x,\qquad u=f(x),
+\]"
+U011,sections/04-rigidity.tex,3,66–69,sections/04-rigidity/10-regularity.tex,3,48–51,相同,66–69,48–51,折叠空白后相同。,"\[
+ \omega\cdot\partial_\theta x_t(\geoflow{g}{t} z)
+       =\xi_\omega(Y_t(z))<0\qquad\text{for some }t\in E.
+\]","\[
+ \omega\cdot\partial_\theta x_t(\geoflow{g}{t} z)
+       =\xi_\omega(Y_t(z))<0\qquad\text{for some }t\in E.
+\]"
+U011,sections/04-rigidity.tex,4,81–84,sections/04-rigidity/10-regularity.tex,4,65–68,相同,81–84,65–68,折叠空白后相同。,"\[
+ \|\partial^\beta B_L\|_\infty\le C(CL)^{|\beta|}
+ \qquad (|\beta|\le L).
+\]","\[
+ \|\partial^\beta B_L\|_\infty\le C(CL)^{|\beta|}
+ \qquad (|\beta|\le L).
+\]"
+U011,sections/04-rigidity.tex,5,93–97,sections/04-rigidity/10-regularity.tex,5,77–81,相同,93–97,77–81,折叠空白后相同。,"\[
+ \widehat{\chi_L bf}(\xi)=
+ \sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
+          e^{i(k\theta-\xi\cdot x_t(y,\theta))}\,\dd\LiouvilleProb{g}(y,\theta).
+\]","\[
+ \widehat{\chi_L bf}(\xi)=
+ \sum_{k\ge1}\int_{D_t}a_k(y) B_L(R_t(y,\theta))
+          e^{i(k\theta-\xi\cdot x_t(y,\theta))}\,\dd\LiouvilleProb{g}(y,\theta).
+\]"
+U011,sections/04-rigidity.tex,6,99–102,sections/04-rigidity/10-regularity.tex,6,83–86,相同,99–102,83–86,折叠空白后相同。,"\[
+       p=\frac{k\theta-\xi\cdot x_t}{\lambda},\qquad
+       \partial_\theta p\ge\min(1,c).
+\]","\[
+       p=\frac{k\theta-\xi\cdot x_t}{\lambda},\qquad
+       \partial_\theta p\ge\min(1,c).
+\]"
+U011,sections/04-rigidity.tex,7,126–128,sections/04-rigidity/10-regularity.tex,7,114–116,相同,126–128,114–116,折叠空白后相同。,"\[
+ |\widehat{\chi_L bf}(\xi)|\le C^{L+1}L!(1+|\xi|)^{1-L}.
+\]","\[
+ |\widehat{\chi_L bf}(\xi)|\le C^{L+1}L!(1+|\xi|)^{1-L}.
+\]"
+U012,sections/04-rigidity.tex,1,146–148,sections/04-rigidity/20-hyperbolic-orbits.tex,1,11–13,相同,146–148,11–13,折叠空白后相同。,"\[
+ T_p(S^gM)=T_p\Sigma\oplus\R X(p).
+\]","\[
+ T_p(S^gM)=T_p\Sigma\oplus\R X(p).
+\]"
+U012,sections/04-rigidity.tex,2,154–157,sections/04-rigidity/20-hyperbolic-orbits.tex,2,19–22,相同,154–157,19–22,折叠空白后相同。,"\[
+ \Phi\colon U\subseteq\Sigma\longrightarrow\Sigma,\qquad
+ z\longmapsto\geoflow{g}{\tau(z)}z
+\]","\[
+ \Phi\colon U\subseteq\Sigma\longrightarrow\Sigma,\qquad
+ z\longmapsto\geoflow{g}{\tau(z)}z
+\]"
+U012,sections/04-rigidity.tex,3,168–171,sections/04-rigidity/20-hyperbolic-orbits.tex,3,33–36,相同,168–171,33–36,折叠空白后相同。,"\[
+ \Phi^*(\alpha|_\Sigma)=\alpha|_\Sigma+\dd\tau,\qquad
+ \Phi^*(\dd\alpha|_\Sigma)=\dd\alpha|_\Sigma,
+\]","\[
+ \Phi^*(\alpha|_\Sigma)=\alpha|_\Sigma+\dd\tau,\qquad
+ \Phi^*(\dd\alpha|_\Sigma)=\dd\alpha|_\Sigma,
+\]"
+U012,sections/04-rigidity.tex,4,176–178,sections/04-rigidity/20-hyperbolic-orbits.tex,4,41–43,相同,176–178,41–43,折叠空白后相同。,"\[
+ A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma.
+\]","\[
+ A=D_p\Phi\colon T_p\Sigma\longrightarrow T_p\Sigma.
+\]"
+U012,sections/04-rigidity.tex,5,192–195,sections/04-rigidity/20-hyperbolic-orbits.tex,5,57–60,相同,192–195,57–60,折叠空白后相同。,"\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]","\[
+ T_p\Sigma=E^s\oplus E^u,\qquad
+ E^s=\Ker(A-\lambda_s I),\qquad E^u=\Ker(A-\lambda_u I).
+\]"
+U012,sections/04-rigidity.tex,6,201–208,sections/04-rigidity/20-hyperbolic-orbits.tex,6,66–73,相同,201–208,66–73,折叠空白后相同。,"\[
+ \begin{aligned}
+ W^s(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to+\infty\},\\
+ W^u(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to-\infty\}.
+ \end{aligned}
+\]","\[
+ \begin{aligned}
+ W^s(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to+\infty\},\\
+ W^u(\Gamma)&=\{z\in S^gM:\Dist(\geoflow{g}{t}z,\Gamma)\to0
+                         \text{ as }t\to-\infty\}.
+ \end{aligned}
+\]"
+U012,sections/04-rigidity.tex,7,211–213,sections/04-rigidity/20-hyperbolic-orbits.tex,7,76–78,相同,211–213,76–78,折叠空白后相同。,"\[
+ T_qW^s(\Gamma)+T_qW^u(\Gamma)=T_q(S^gM).
+\]","\[
+ T_qW^s(\Gamma)+T_qW^u(\Gamma)=T_q(S^gM).
+\]"
+U012,sections/04-rigidity.tex,8,258–260,sections/04-rigidity/20-hyperbolic-orbits.tex,8,124–126,相同,258–260,124–126,折叠空白后相同。,"\[
+ x\longmapsto\bigl(x_0^s,(x_{j+1}-\Psi(x_j))_{j\ge0}\bigr).
+\]","\[
+ x\longmapsto\bigl(x_0^s,(x_{j+1}-\Psi(x_j))_{j\ge0}\bigr).
+\]"
+U012,sections/04-rigidity.tex,9,267–270,sections/04-rigidity/20-hyperbolic-orbits.tex,9,133–136,相同,267–270,133–136,折叠空白后相同。,"\[
+ x_j^s=A_s^j a+\sum_{i=0}^{j-1}A_s^{j-1-i}y_i^s,\qquad
+ x_j^u=-\sum_{i=j}^\infty A_u^{j-1-i}y_i^u.
+\]","\[
+ x_j^s=A_s^j a+\sum_{i=0}^{j-1}A_s^{j-1-i}y_i^s,\qquad
+ x_j^u=-\sum_{i=j}^\infty A_u^{j-1-i}y_i^u.
+\]"
+U013,sections/04-rigidity.tex,1,305–307,sections/04-rigidity/30-local-rigidity.tex,1,11–13,相同,305–307,11–13,折叠空白后相同。,"\[
+    u=\frac{F-1}{2}=\sum_{k\geq1}\mu_k,
+\]","\[
+    u=\frac{F-1}{2}=\sum_{k\geq1}\mu_k,
+\]"
+U013,sections/04-rigidity.tex,2,310–312,sections/04-rigidity/30-local-rigidity.tex,2,16–18,相同,310–312,16–18,折叠空白后相同。,"\[
+    Xu=0,\qquad u_0=0,\qquad \mu=1+2\Real u.
+\]","\[
+    Xu=0,\qquad u_0=0,\qquad \mu=1+2\Real u.
+\]"
+U013,sections/04-rigidity.tex,3,334–336,sections/04-rigidity/30-local-rigidity.tex,3,39–41,相同,334–336,39–41,折叠空白后相同。,"\[
+ u=c\qquad\text{on }W^s(\Gamma)\cup W^u(\Gamma).
+\]","\[
+ u=c\qquad\text{on }W^s(\Gamma)\cup W^u(\Gamma).
+\]"
+U013,sections/04-rigidity.tex,4,356–358,sections/04-rigidity/30-local-rigidity.tex,4,61–63,相同,356–358,61–63,折叠空白后相同。,"\[
+ u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0,
+\]","\[
+ u|_\Sigma(x,y)-c=y^m B(x,y),\qquad m\ge1,\qquad B(x,0)\not\equiv0,
+\]"
+U013,sections/04-rigidity.tex,5,381–384,sections/04-rigidity/30-local-rigidity.tex,5,86–89,相同,381–384,86–89,折叠空白后相同。,"\[
+ \geoflow{g}{t_j}z=\geoflow{g}{s_j}w_j,\qquad
+ w_j\in\Sigma,\quad w_j\to p,\quad s_j\to0.
+\]","\[
+ \geoflow{g}{t_j}z=\geoflow{g}{s_j}w_j,\qquad
+ w_j\in\Sigma,\quad w_j\to p,\quad s_j\to0.
+\]"
+U013,sections/04-rigidity.tex,6,395–398,sections/04-rigidity/30-local-rigidity.tex,6,100–103,相同,395–398,100–103,折叠空白后相同。,"\[
+ q_n=\Phi^n(q)=(x_n,0)\longrightarrow p=(0,0)
+ \qquad(n\to\infty).
+\]","\[
+ q_n=\Phi^n(q)=(x_n,0)\longrightarrow p=(0,0)
+ \qquad(n\to\infty).
+\]"
+U013,sections/04-rigidity.tex,7,410–412,sections/04-rigidity/30-local-rigidity.tex,7,115–117,相同,410–412,115–117,折叠空白后相同。,"\[
+ T_{q_n}W^s(\Gamma)\cap T_{q_n}W^u(\Gamma)=\R X(q_n).
+\]","\[
+ T_{q_n}W^s(\Gamma)\cap T_{q_n}W^u(\Gamma)=\R X(q_n).
+\]"
+U013,sections/04-rigidity.tex,8,423–425,sections/04-rigidity/30-local-rigidity.tex,8,128–130,相同,423–425,128–130,折叠空白后相同。,"\[
+ B(x,y)=\frac{u|_\Sigma(x,y)-c}{y^m}=0.
+\]","\[
+ B(x,y)=\frac{u|_\Sigma(x,y)-c}{y^m}=0.
+\]"
+U013,sections/04-rigidity.tex,9,436–439,sections/04-rigidity/30-local-rigidity.tex,9,141–144,相同,436–439,141–144,折叠空白后相同。,"\[
+ f(t)=\langle u-c,\psi\circ\exp(-tV)\rangle
+     =\sum_{k\ge0}a_k e^{ikt},\qquad a_k=\langle u-c,\psi_{-k}\rangle.
+\]","\[
+ f(t)=\langle u-c,\psi\circ\exp(-tV)\rangle
+     =\sum_{k\ge0}a_k e^{ikt},\qquad a_k=\langle u-c,\psi_{-k}\rangle.
+\]"
+U014,sections/04-rigidity.tex,1,477–479,sections/04-rigidity/40-finding-orbit.tex,1,18–20,相同,477–479,18–20,折叠空白后相同。,"\[
+ \Det\bigl((D_p\Phi)^k-I\bigr)\ne0\qquad(k\ge1).
+\]","\[
+ \Det\bigl((D_p\Phi)^k-I\bigr)\ne0\qquad(k\ge1).
+\]"
+U014,sections/04-rigidity.tex,2,484–486,sections/04-rigidity/40-finding-orbit.tex,2,25–27,相同,484–486,25–27,折叠空白后相同。,"\[
+ T_qW^s(\Gamma_1)+T_qW^u(\Gamma_2)=T_q(S^gM).
+\]","\[
+ T_qW^s(\Gamma_1)+T_qW^u(\Gamma_2)=T_q(S^gM).
+\]"
+U014,sections/04-rigidity.tex,3,541–544,sections/04-rigidity/40-finding-orbit.tex,3,85–88,相同,541–544,85–88,折叠空白后相同。,"\[
+ r'=r,\qquad \theta'=\theta+\beta+bI,\qquad
+ \frac{\partial\theta'}{\partial I}=b.
+\]","\[
+ r'=r,\qquad \theta'=\theta+\beta+bI,\qquad
+ \frac{\partial\theta'}{\partial I}=b.
+\]"
+U014,sections/04-rigidity.tex,4,593–597,sections/04-rigidity/40-finding-orbit.tex,4,137–141,相同,593–597,137–141,折叠空白后相同。,"\[
+ \Phi_q(\theta,s)=L_q(\theta,s)+R_q(\theta,s),\qquad
+ L_q(\theta,s)=(\theta+\beta+bs/q,s),\qquad
+ \|R_q\|_{C^1}=O(q^{-3/2}).
+\]","\[
+ \Phi_q(\theta,s)=L_q(\theta,s)+R_q(\theta,s),\qquad
+ L_q(\theta,s)=(\theta+\beta+bs/q,s),\qquad
+ \|R_q\|_{C^1}=O(q^{-3/2}).
+\]"
+U014,sections/04-rigidity.tex,5,627–629,sections/04-rigidity/40-finding-orbit.tex,5,171–173,相同,627–629,171–173,折叠空白后相同。,"\[
+ 2\pi\le \Sgn(b)(2\pi p-q\beta)\le4\pi.
+\]","\[
+ 2\pi\le \Sgn(b)(2\pi p-q\beta)\le4\pi.
+\]"
+U014,sections/04-rigidity.tex,6,640–642,sections/04-rigidity/40-finding-orbit.tex,6,184–186,相同,640–642,184–186,折叠空白后相同。,"\[
+ \delta(\theta)=S(\theta,h(\theta))-h(\theta).
+\]","\[
+ \delta(\theta)=S(\theta,h(\theta))-h(\theta).
+\]"
+U014,sections/04-rigidity.tex,7,647–649,sections/04-rigidity/40-finding-orbit.tex,7,193–195,相同,647–649,193–195,折叠空白后相同。,"\[
+ \lambda_q=s\,\dd\theta=\tfrac q2(x\,\dd y-y\,\dd x)
+\]","\[
+ \lambda_q=s\,\dd\theta=\tfrac q2(x\,\dd y-y\,\dd x)
+\]"
+U014,sections/04-rigidity.tex,8,656–659,sections/04-rigidity/40-finding-orbit.tex,8,202–205,相同,656–659,202–205,折叠空白后相同。,"\[
+ (\Phi^q)^*\lambda_q-\lambda_q
+ =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+\]","\[
+ (\Phi^q)^*\lambda_q-\lambda_q
+ =\sum_{j=0}^{q-1}(\Phi^j)^*(\Phi^*\lambda_q-\lambda_q)
+\]"
+U014,sections/04-rigidity.tex,9,678–681,sections/04-rigidity/40-finding-orbit.tex,9,224–227,相同,678–681,224–227,折叠空白后相同。,"\[
+ \Theta_\theta-1=-\Theta_s h',\qquad
+ \delta'=S_\theta+(S_s-1)h'.
+\]","\[
+ \Theta_\theta-1=-\Theta_s h',\qquad
+ \delta'=S_\theta+(S_s-1)h'.
+\]"
+U014,sections/04-rigidity.tex,10,684–691,sections/04-rigidity/40-finding-orbit.tex,10,231–238,相同,684–691,231–238,折叠空白后相同。,"\[
+ \begin{aligned}
+ 2-\Tr(D\Phi_q^q)
+   &=\Det(D\Phi_q^q-I)\\
+   &=(\Theta_\theta-1)(S_s-1)-\Theta_s S_\theta
+     =-\Theta_s\,\delta'(\theta).
+ \end{aligned}
+\]","\[
+ \begin{aligned}
+ 2-\Tr(D\Phi_q^q)
+   &=\Det(D\Phi_q^q-I)\\
+   &=(\Theta_\theta-1)(S_s-1)-\Theta_s S_\theta
+     =-\Theta_s\,\delta'(\theta).
+ \end{aligned}
+\]"
+U015,sections/04-rigidity.tex,1,747–750,sections/04-rigidity/50-density.tex,1,41–44,相同,747–750,41–44,折叠空白后相同。,"\[
+ \Pi\circ\widehat\Phi=\Phi^m\circ\Pi,\qquad
+ m\in\{1,2\}.
+\]","\[
+ \Pi\circ\widehat\Phi=\Phi^m\circ\Pi,\qquad
+ m\in\{1,2\}.
+\]"
+U015,sections/04-rigidity.tex,2,762–766,sections/04-rigidity/50-density.tex,2,56–60,相同,762–766,56–60,折叠空白后相同。,"\[
+ D_{\widehat z}\Pi\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+   =T_{\Pi(\widehat z)}W^\sigma(\Gamma)
+ \qquad(\widehat z\in W^\sigma(\widehat\Gamma)).
+\]","\[
+ D_{\widehat z}\Pi\bigl(T_{\widehat z}W^\sigma(\widehat\Gamma)\bigr)
+   =T_{\Pi(\widehat z)}W^\sigma(\Gamma)
+ \qquad(\widehat z\in W^\sigma(\widehat\Gamma)).
+\]"
+U015,sections/04-rigidity.tex,3,854–857,sections/04-rigidity/50-density.tex,3,152–155,相同,854–857,152–155,折叠空白后相同。,"\[
+ g=\sum_{j,k}a_{jk}\,\dd\iota_j\otimes\dd\iota_k,\qquad
+ a_{jk}(x)=g_x(P_xe_j,P_xe_k).
+\]","\[
+ g=\sum_{j,k}a_{jk}\,\dd\iota_j\otimes\dd\iota_k,\qquad
+ a_{jk}(x)=g_x(P_xe_j,P_xe_k).
+\]"
+U015,sections/04-rigidity.tex,,,sections/04-rigidity/50-density.tex,4,195–198,正文转为陈列,890–896,190–203,原来用文字比较微分。变动时间导数为正号，返回点是 w。投影到流向商空间后只余定时微分。,,"\[
+ D_w\Phi^q(\xi)
+ =D_w\geoflow{g_0}{T}(\xi)+(\dd\tau_q)_w(\xi)\,X(w).
+\]"
+U015,sections/04-rigidity.tex,4,914–916,sections/04-rigidity/50-density.tex,5,228–230,嵌入图式,914–916,228–230,A016 输入位置相同。图源与宿主分别核对，见 assets.csv。,"\[
+ \input{figures/density}
+\]","\[
+ \input{figures/04-rigidity/50-density/20-density}
+\]"
+U015,sections/04-rigidity.tex,5,931–935,sections/04-rigidity/50-density.tex,6,245–249,相同,931–935,245–249,折叠空白后相同。,"\[
+ B_n=\left\{g\in\mathcal C:
+    d_w(\mu,\LiouvilleProb{g})\ge 1/n
+    \text{ for some }\mu\in\mathcal P_g\right\}.
+\]","\[
+ B_n=\left\{g\in\mathcal C:
+    d_w(\mu,\LiouvilleProb{g})\ge 1/n
+    \text{ for some }\mu\in\mathcal P_g\right\}.
+\]"
+U017,sections/05-currents.tex,1,46–48,sections/05-currents/10-currents.tex,1,33–35,相同,46–48,33–35,折叠空白后相同。,"\[
+    nT\leq 2d_g(x,y)+nL .
+\]","\[
+    nT\leq 2d_g(x,y)+nL .
+\]"
+U017,sections/05-currents.tex,,,sections/05-currents/10-currents.tex,2,106–110,正文转为陈列,94–107,103–112,原来用文字平均。提升后加上换层像并除 2，单侧闭曲线的投影按两次遍历计。,,"\[
+ J\bigl((w_n/2)c_n\bigr)
+ =\frac{w_n}{2}(\widehat c_n+\tau_*\widehat c_n)
+ \rightharpoonup J\alpha,
+\]"
+U018,sections/05-currents.tex,1,121–123,sections/05-currents/20-liouville-current.tex,1,14–16,相同,121–123,14–16,折叠空白后相同。,"\[
+    D\leq L(2R+D/\cosh R)\leq 2LR+D/2.
+\]","\[
+    D\leq L(2R+D/\cosh R)\leq 2LR+D/2.
+\]"
+U018,sections/05-currents.tex,2,165–170,sections/05-currents/20-liouville-current.tex,2,60–65,相同,165–170,60–65,折叠空白后相同。,"\[
+    \int_1^T B_{z,0}^{-2}\,\dd t\leq
+    \frac{B_{z,-1}(1)}{B_{z,-1}(0)B_{z,0}(1)},\qquad
+    (T-1)^3\leq\left(\int_1^T B_{z,0}\,\dd t\right)^2
+                   \int_1^T B_{z,0}^{-2}\,\dd t
+\]","\[
+    \int_1^T B_{z,0}^{-2}\,\dd t\leq
+    \frac{B_{z,-1}(1)}{B_{z,-1}(0)B_{z,0}(1)},\qquad
+    (T-1)^3\leq\left(\int_1^T B_{z,0}\,\dd t\right)^2
+                   \int_1^T B_{z,0}^{-2}\,\dd t
+\]"
+U019,sections/05-currents.tex,1,260–264,sections/05-currents/30-angular-rigidity.tex,1,5–9,相同,260–264,5–9,折叠空白后相同。,"\[
+    w_nc_n\rightharpoonup C_g,\qquad
+    \nu_n=w_n\orbmeas{\gamma_n}\rightharpoonup\nu,\qquad
+    \pi_*\nu=\dd\Ar{g},
+\]","\[
+    w_nc_n\rightharpoonup C_g,\qquad
+    \nu_n=w_n\orbmeas{\gamma_n}\rightharpoonup\nu,\qquad
+    \pi_*\nu=\dd\Ar{g},
+\]"
+U019,sections/05-currents.tex,2,318–320,sections/05-currents/30-angular-rigidity.tex,2,69–71,相同,318–320,69–71,折叠空白后相同。,"\[
+    s^2w_n^2 i(c_n,c_n)\leq(\nu_n\otimes\nu_n)(E_{h_n,s}).
+\]","\[
+    s^2w_n^2 i(c_n,c_n)\leq(\nu_n\otimes\nu_n)(E_{h_n,s}).
+\]"
+U019,sections/05-currents.tex,3,351–354,sections/05-currents/30-angular-rigidity.tex,3,102–105,相同,351–354,102–105,折叠空白后相同。,"\[
+    \|b\|_\infty s^{-2}
+    \int_{B_g(x,2s)}|F_a(y)-F_a(x)|\,\dd\Ar{g}(y)=o(1).
+\]","\[
+    \|b\|_\infty s^{-2}
+    \int_{B_g(x,2s)}|F_a(y)-F_a(x)|\,\dd\Ar{g}(y)=o(1).
+\]"
+U019,sections/05-currents.tex,,,sections/05-currents/30-angular-rigidity.tex,4,112–114,正文转为陈列,359–363,110–120,两段在同一切平面的位置为 pv 和 ζ+qw+O(s)。先作坐标展开再按 s 缩放，故余项为 O(s)。,,"\[
+             pv \qquad\text{and}\qquad \zeta+qw+O(s),
+\]"
+U019,sections/05-currents.tex,4,367–370,sections/05-currents/30-angular-rigidity.tex,5,125–127,核对陈列,364–373,122–133,"固定闭集属于 (v,ζ,w) 乘积，差集按 v 减 w。先取 s 的上极限再缩小 ε，平行时截面面积为零。","\[
+    \Dist\bigl(\zeta,[0,1]v-[0,1]w\bigr)
+    \leq\varepsilon
+\]","\[
+ \{(v,\zeta,w):\Dist(\zeta,P(v,w))\leq\varepsilon\}.
+\]"
+U019,sections/05-currents.tex,5,390–393,sections/05-currents/30-angular-rigidity.tex,6,149–152,相同,390–393,149–152,折叠空白后相同。,"\[
+    |\sin t|=\frac2\pi-\frac4\pi\sum_{k\geq1}
+    \frac{\cos(2kt)}{4k^2-1}
+\]","\[
+    |\sin t|=\frac2\pi-\frac4\pi\sum_{k\geq1}
+    \frac{\cos(2kt)}{4k^2-1}
+\]"
+U019,sections/05-currents.tex,6,395–399,sections/05-currents/30-angular-rigidity.tex,7,154–158,相同,395–399,154–158,折叠空白后相同。,"\[
+    \frac2\pi\Ar{g}\leq\frac2\pi\Ar{g}
+    -\frac4\pi\sum_{k\geq1}
+    \frac{\int_M|\widehat\mu_x(2k)|^2\,\dd\Ar{g}(x)}{4k^2-1}.
+\]","\[
+    \frac2\pi\Ar{g}\leq\frac2\pi\Ar{g}
+    -\frac4\pi\sum_{k\geq1}
+    \frac{\int_M|\widehat\mu_x(2k)|^2\,\dd\Ar{g}(x)}{4k^2-1}.
+\]"
+U021,sections/06-selection.tex,1,80–84,sections/06-selection/10-minimizers.tex,1,79–83,相同,80–84,79–83,折叠空白后相同。,"\[
+ \int_{\gamma_c(h_s)}(1-e^{-sf})\,\dd s_{h_s}
+ \le \Len{h_s}(c)-\Len{h}(c)\le
+ \int_{\gamma_c(h)}(e^{sf}-1)\,\dd s_h .
+\]","\[
+ \int_{\gamma_c(h_s)}(1-e^{-sf})\,\dd s_{h_s}
+ \le \Len{h_s}(c)-\Len{h}(c)\le
+ \int_{\gamma_c(h)}(e^{sf}-1)\,\dd s_h .
+\]"
+U022,sections/06-selection.tex,1,106–111,sections/06-selection/20-selection.tex,1,8–13,相同,106–111,8–13,折叠空白后相同。,"\[
+ h_j\longrightarrow g\ \text{smoothly},\qquad
+ (\rho_{h_j}^{-1})_*
+ \left(\frac{\orbmeas{\gamma_j}}{\Len{h_j}(\gamma_j)}\right)
+ \rightharpoonup(\rho_g^{-1})_*\LiouvilleProb{g}.
+\]","\[
+ h_j\longrightarrow g\ \text{smoothly},\qquad
+ (\rho_{h_j}^{-1})_*
+ \left(\frac{\orbmeas{\gamma_j}}{\Len{h_j}(\gamma_j)}\right)
+ \rightharpoonup(\rho_g^{-1})_*\LiouvilleProb{g}.
+\]"
+U022,sections/06-selection.tex,2,121–124,sections/06-selection/20-selection.tex,2,23–26,相同,121–124,23–26,折叠空白后相同。,"\[
+ w_n\Len{g_t}(c_n)\longrightarrow
+ \Len{g_t}(C_g)\le\int_M e^{t\cdot f}\,\dd\Ar{g},
+\]","\[
+ w_n\Len{g_t}(c_n)\longrightarrow
+ \Len{g_t}(C_g)\le\int_M e^{t\cdot f}\,\dd\Ar{g},
+\]"
+U022,sections/06-selection.tex,3,136–138,sections/06-selection/20-selection.tex,3,38–40,相同,136–138,38–40,折叠空白后相同。,"\[
+ Q_n(t)=w_n\Len{g_t}(c_n)-\int_M e^{t\cdot f}\,\dd\Ar{g}-|t|^2
+\]","\[
+ Q_n(t)=w_n\Len{g_t}(c_n)-\int_M e^{t\cdot f}\,\dd\Ar{g}-|t|^2
+\]"
+U022,sections/06-selection.tex,4,145–147,sections/06-selection/20-selection.tex,4,48–51,核对陈列,142–148,44–52,同一类在两个度量取下确界，长度比夹在指数上下界之间。取对数后为同一不等式，le 和 leq 同义。,"\[
+ \left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|\le\|(t_n-a)\cdot f\|_\infty .
+\]","\[
+ \left|\log\frac{\Len{g_{t_n}}(c_n)}{\Len{g_a}(c_n)}\right|
+ \leq\|(t_n-a)\cdot f\|_\infty .
+\]"
+U022,sections/06-selection.tex,,,sections/06-selection/20-selection.tex,5,54–57,正文转为陈列,148–151,52–59,把已有极限写完整。极大性给左界，积分上界和负二次罚项给右界，迫使 a=0。,,"\[
+ 0\leq\Len{g_a}(C_g)-\int_M e^{a\cdot f}\,\dd\Ar{g}-|a|^2
+ \leq -|a|^2.
+\]"
+U022,sections/06-selection.tex,,,sections/06-selection/20-selection.tex,6,86–90,正文转为陈列,170–178,80–90,把对角选取移入陈列。类与权重都取 n(m)，上标 (m) 记录本轮的测试组与球。,,"\[
+ h_m=g_{t_{n(m)}^{(m)}},\qquad
+ \gamma_m=\gamma_{c_{n(m)}}(h_m),\qquad
+ \nu_m=w_{n(m)}\orbmeas{\gamma_m}.
+\]"
+U022,sections/06-selection.tex,5,181–184,sections/06-selection/20-selection.tex,7,94–97,相同,181–184,94–97,折叠空白后相同。,"\[
+ \pi_*\nu_m\rightharpoonup\dd\Ar{g},\qquad
+ w_{n(m)}c_{n(m)}\rightharpoonup C_g .
+\]","\[
+ \pi_*\nu_m\rightharpoonup\dd\Ar{g},\qquad
+ w_{n(m)}c_{n(m)}\rightharpoonup C_g .
+\]"
+U022,sections/06-selection.tex,6,197–201,sections/06-selection/20-selection.tex,8,110–114,相同,197–201,110–114,折叠空白后相同。,"\[
+ E_k=\bigcup_c\left\{h\in\mathcal O:
+ d_w\left(\frac{\orbmeas{\gamma_c(h)}}{\Len{h}(c)},
+              \LiouvilleProb{h}\right)<1/k\right\},
+\]","\[
+ E_k=\bigcup_c\left\{h\in\mathcal O:
+ d_w\left(\frac{\orbmeas{\gamma_c(h)}}{\Len{h}(c)},
+              \LiouvilleProb{h}\right)<1/k\right\},
+\]"
+U023,sections/06-selection.tex,1,268–270,sections/06-selection/30-closing.tex,1,53–55,相同,268–270,53–55,折叠空白后相同。,"\[
+ F_j(y)=y+\chi(y)\bigl(x_j-x+\beta(y-x)(v_j-v)\bigr)
+\]","\[
+ F_j(y)=y+\chi(y)\bigl(x_j-x+\beta(y-x)(v_j-v)\bigr)
+\]"
+U024,sections/07-consequences.tex,1,24–26,sections/07-consequences/10-fixed-metrics.tex,1,24–26,相同,24–26,24–26,折叠空白后相同。,"\[
+ \eta_-u_{k+1}=-\eta_+u_{k-1},\qquad k\ge1.
+\]","\[
+ \eta_-u_{k+1}=-\eta_+u_{k-1},\qquad k\ge1.
+\]"
+U025,sections/07-consequences.tex,,,sections/07-consequences/20-quotient.tex,1,75–77,正文转为陈列,121–130,71–82,写出长度为 L 的时间平均。因 λ 不变，平均的积分与原积分相等，重复取点允许有理权。,,"\[
+ A_L f(y)=\frac1L\int_0^L f(\psi_s y)\,\dd s .
+\]"
+U025,sections/07-consequences.tex,,,sections/07-consequences/20-quotient.tex,2,90–93,正文转为陈列,132–140,85–98,"起点 j(L+T)+rⱼ，目标从时间零起。j=0,…,k−1，每块跟踪含端点。只界定相邻位移差。",,"\[
+ d\bigl(\psi_{j(L+T)+r_j+s}y,\psi_s y_j\bigr)<\delta
+ \qquad (0\le s\le L,\ 0\le j<k).
+\]"
+U025,sections/07-consequences.tex,1,143–146,sections/07-consequences/20-quotient.tex,3,105–108,相同,143–146,105–108,折叠空白后相同。,"\[
+ \frac{\|f\|_\infty}{kL}
+ \bigl((k-1)(T+\delta)+T+2k\delta+k(T+\delta)\bigr).
+\]","\[
+ \frac{\|f\|_\infty}{kL}
+ \bigl((k-1)(T+\delta)+T+2k\delta+k(T+\delta)\bigr).
+\]"
