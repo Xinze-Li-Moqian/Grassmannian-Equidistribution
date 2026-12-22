@@ -1,11 +1,10 @@
-\subsection{From individual tests to a single measure}\label{sec:separation}
-
 For a fixed $g\in\BaseSet$, the geodesic in \eqref{eq:witness}
 may still depend on the test and the error. By
 Lemma~\ref{lem:orbit-projection}, each arclength average is an
 integral against a projected orbit probability.
-Convex separation allows us to pass from these individual averages
-to one probability measure with the prescribed projection.
+We use convex separation to obtain a single measure with the
+prescribed projection. Compare the finite-dimensional separation
+argument of Marques, Neves and Song~\cite[proof of Lemma~3]{MNS}.
 
 \newcommand{\xinzeReviewText}{\normalfont\sffamily\scriptsize\bfseries
   \color{red}Reviewed\\by Xinze\\19 Dec 2026\\16:47 EST}
@@ -104,9 +103,9 @@ this inequality. Hence $\AreaProbElement g\in\pi\push K$, as claimed.
 \begin{corollary}\label{cor:base-support}
 Let $g\in\BaseSet$\xinzeReviewNote{} and let $\sigma$ be as in Proposition~\ref{prop:base}.
 Then $\sigma\in\AreaLifts_g$ and
-\[
+\begin{equation}\label{eq:periodic-support}
  \supp\sigma\subseteq\NondegClosure{g}.
-\]
+\end{equation}
 \end{corollary}
 \begin{proof}
 By Proposition~\ref{prop:base} and the metrizability in
@@ -144,5 +143,5 @@ Thus $\sigma_n(\NondegClosure{g})=1$. By the Portmanteau theorem,
  1=\limsup_{n\to\infty}\sigma_n(\NondegClosure{g})
  \leq\sigma(\NondegClosure{g})\leq1.
 \]
-Hence $\supp\sigma\subseteq\NondegClosure{g}$.
+This proves \eqref{eq:periodic-support}.
 \end{proof}
