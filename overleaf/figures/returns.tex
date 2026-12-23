@@ -47,20 +47,20 @@
  \fi
 \end{scope}
 \draw[loop,arrow=.41] \rcFront;
-\node at (-42,86) {$\Gamma$};
+\node at (-42,86) {$\Gamma_z$};
 \node[RcSea] at (-58,-65) {$\Sigma$};
 \ifnum\side=0
  \draw[orbit,arrow=.46] \rcFrom;
  \draw[RcRust,line width=.95bp,arrow=.72] (Q) .. controls (31,-24.61) and (56,-22) .. (76,-12);
  \node[pt,fill=RcRust] at (76,-12) {};
- \node[RcRust,below] at (77,-19) {$\Phi_T^g(y)$};
+ \node[RcRust,below] at (77,-19) {$\Phi_T^g(w)$};
  \node[openpt] at (Y) {};
- \node[RcSea,above] at (-15,-15) {$y$};
+ \node[RcSea,above] at (-15,-15) {$w$};
  \node[pt,fill=RcSea] at (Q) {};
- \node[RcSea,below] at (-7,-27) {$\Xi(y)$};
+ \node[RcSea,below] at (-7,-27) {$\Xi(w)$};
  \node[above] at (0,2) {$z$};
- \node[anchor=base] at (0,-88) {$\tau(z)=T,\quad \tau(y)<T$};
- \node at (0,-103) {(a) Return time $\tau(y)$};
+ \node[anchor=base] at (0,-88) {$\tau(z)=T,\quad \tau(w)<T$};
+ \node at (0,-103) {(a) Return time $\tau(w)$};
 \else
  \foreach \a/\b/\c in {.92/.23/RcSlate,.46/.46/RcSea,.23/.92/RcRust}{
    \filldraw[draw=\c,fill=\c,fill opacity=.13,line width=.82bp]
@@ -75,7 +75,7 @@
  \draw[guide,RcRust] (0,47.84)--(-7,65)--(-12,65);
  \node[RcRust,left] at (-12,65) {$\Xi^2(U)$};
  \node[anchor=base] at (0,-88) {$\color{RcSlate}U\color{black}\;\xrightarrow{\ \Xi\ }\;\color{RcSea}\Xi(U)\color{black}\;\xrightarrow{\ \Xi\ }\;\color{RcRust}\Xi^2(U)$};
- \node at (0,-103) {(b) Two returns on $\Sigma$};
+ \node at (0,-103) {(b) Successive returns on $\Sigma$};
 \fi
 \node[pt] at (0,0) {};
 \end{scope}}

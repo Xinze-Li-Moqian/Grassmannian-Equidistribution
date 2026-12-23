@@ -1,0 +1,56 @@
+\begingroup
+\definecolor{B}{HTML}{265A86}
+\definecolor{R}{HTML}{AA433B}
+\definecolor{G}{HTML}{246B63}
+\definecolor{Mint}{HTML}{8BBEAE}
+\begin{tikzpicture}[x=1bp,y=1bp,font=\footnotesize,line cap=round,
+ line join=round,inner sep=1bp,
+ dot/.style={fill=black,draw=white,line width=.42bp,circle,minimum size=3.6bp,inner sep=0pt},
+ halo/.style={fill=white,fill opacity=1,text opacity=1,text opacity=1,inner sep=.6bp},
+ gridline/.style={line width=.27bp,opacity=.5},
+ edge/.style={line width=.6bp},
+ thinarr/.style={line width=.58bp,-latex},
+ arr/.style={line width=1.03bp,-latex},
+ orbit/.style={line width=1.15bp},
+ lab/.style={anchor=base}]
+\begin{scope}[shift={(100,74)}]
+ \def\boundary{plot[variable=\u,domain=-1:1,samples=32] ({59*(\u)+15*(-1)},{33*(-1)-5*(\u)+12*(\u)^2-7*(-1)^2+5*(\u)*(-1)})
+ --plot[variable=\u,domain=-1:1,samples=32] ({59*(1)+15*(\u)},{33*(\u)-5*(1)+12*(1)^2-7*(\u)^2+5*(1)*(\u)})
+ --plot[variable=\u,domain=1:-1,samples=32] ({59*(\u)+15*(1)},{33*(1)-5*(\u)+12*(\u)^2-7*(1)^2+5*(\u)*(1)})
+ --plot[variable=\u,domain=1:-1,samples=32] ({59*(-1)+15*(\u)},{33*(\u)-5*(-1)+12*(-1)^2-7*(\u)^2+5*(-1)*(\u)}) --cycle}
+ \shade[top color=Mint!17,bottom color=Mint!59,draw=G,edge] \boundary;
+ \foreach \t in {-.8,-.6,...,.8}{
+ \draw[gridline,G] plot[variable=\u,domain=-1:1,samples=28] ({59*(\u)+15*(\t)},{33*(\t)-5*(\u)+12*(\u)^2-7*(\t)^2+5*(\u)*(\t)});
+ \draw[gridline,G] plot[variable=\u,domain=-1:1,samples=28] ({59*(\t)+15*(\u)},{33*(\u)-5*(\t)+12*(\t)^2-7*(\u)^2+5*(\t)*(\u)});}
+ \foreach \k/\colorname in {1/B,-1/R}{
+ \draw[\colorname,densely dashed,edge] plot[variable=\u,domain=-1:1,samples=40] ({59*(\u)+15*(\k*\u)},{33*(\k*\u)-5*(\u)+12*(\u)^2-7*(\k*\u)^2+5*(\u)*(\k*\u)});
+ \draw[\colorname,orbit] plot[variable=\u,domain=-.64:.64,samples=40] ({59*(\u)+15*(\k*\u)},{33*(\k*\u)-5*(\u)+12*(\u)^2-7*(\k*\u)^2+5*(\u)*(\k*\u)});
+ \draw[\colorname,arr] plot[variable=\u,domain=.1:.49,samples=12] ({59*(\u)+15*(\k*\u)},{33*(\k*\u)-5*(\u)+12*(\u)^2-7*(\k*\u)^2+5*(\u)*(\k*\u)});
+ \foreach \t in {-.64,.64}\draw[\colorname,fill=white,line width=.8bp] ({59*(\t)+15*(\k*\t)},{33*(\k*\t)-5*(\t)+12*(\t)^2-7*(\k*\t)^2+5*(\t)*(\k*\t)}) circle(1.8bp);}
+ \node[dot] at (0,0) {};
+\node[halo] at (1,10) {$x$};
+\node[B,halo,below] at (-47,-16) {$\gamma_z(0)$};
+\node[B,halo,above] at (47,34) {$\gamma_z(s)$};
+\node[R,halo,above] at (-29,36) {$\gamma_{z'}(0)$};
+\node[R,halo,below] at (29,-37) {$\gamma_{z'}(s)$};
+\draw[edge] (13,5.2) arc[start angle=22,end angle=-41,radius=14bp];
+\node[halo] at (22,-3) {$\theta$};
+\end{scope}
+\node[lab] at (100,0) {(a) A transverse crossing at $x$};
+\begin{scope}[shift={(252,26)}]
+\fill[Mint!30] (0,0) rectangle (86,86);
+\draw[G,dashed,edge] (0,0) rectangle (86,86);
+\draw[thinarr] (-5,0)--(105,0) node[right,B] {$u$};
+\draw[thinarr] (0,-5)--(0,103) node[above,R] {$t$};
+\draw[densely dashed,black!60] (0,43)--(43,43)--(43,0);
+\node[dot] at (43,43) {};
+\node[above right] at (43,43) {$(u_0,t_0)$};
+\node[left,R] at (0,43) {$t_0$};
+\node[below,B] at (43,0) {$u_0$};
+\node[left,R] at (0,86) {$s$};
+\node[below,B] at (86,0) {$s$};
+\node[below left] at (0,0) {$0$};
+\end{scope}
+\node[lab] at (295,0) {(b) Crossing times in $(0,s)^2$};
+\end{tikzpicture}
+\endgroup

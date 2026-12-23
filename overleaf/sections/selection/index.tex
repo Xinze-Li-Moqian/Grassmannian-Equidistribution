@@ -1,23 +1,89 @@
 \section{Conformal variations}\label{sec:selection}
-
-\Reviewed{As a first step towards establishing projection rigidity
-(Corollary~\ref{cor:conj}), we use nondegenerate closed geodesics
-to construct a probability measure on $S^gM$ whose projection onto
-$M$ is the normalized area measure. Moreover, we carry out this
+\Reviewed{As a first step towards establishing equidistribution in every
+conformal class (Theorem~\ref{thm:main}), we use nondegenerate closed
+geodesics to construct a probability measure $\sigma\in\OrbitHull g$
+whose projection onto $M$ is the normalized area measure, i.e.,
+$\pi_\#\sigma=\AreaProbElement g$. Moreover, we carry out this
 construction for generic metrics within every prescribed conformal
 class (see also \cite[Remark~1.6]{LiStaffa}).}
 
-\Reviewed{The construction proceeds in two steps.} First, using conformal
-variations and the Weyl law, we establish generic admissibility
-within every prescribed conformal class (Proposition~\ref{prop:admissibility}).
-We then use a convex separation argument to construct the desired
-invariant probability measure (Proposition~\ref{prop:base}).
+\Reviewed{The construction proceeds in two steps. First, using conformal
+variations and the Weyl law (Theorem~\ref{thm:weyl}), we establish generic admissibility
+(Definition~\ref{def:test-open}) within every prescribed conformal class
+(Proposition~\ref{prop:admissibility}). We then use a convex separation
+argument to construct the desired invariant probability measure
+(Proposition~\ref{prop:base}).}
+
+\subsection{Preserving a finite family of closed geodesics}
+\Reviewed{Nondegeneracy ensures that closed geodesics persist under
+small perturbations of the metric (Lemma~\ref{lem:persistence}).
+The following lemma allows us to remove degeneracies arising from
+conformal variations without changing the geodesics or their arclength
+parametrizations. We shall also use it in Section~\ref{sec:generic-set}.}
+
+\begin{lemma}[Simultaneous conformal perturbation]\label{lem:simultaneous}
+\Reviewed{Let $h\in\Met^\infty(M)$, and let $\gamma_1,\ldots,\gamma_N$
+be geometrically distinct primitive closed $h$-geodesics. Then, for every
+$C^\infty$-neighborhood $\mathcal U$ of $h$, there exists a conformal
+metric $\widetilde h=e^{2\varphi}h\in\mathcal U$, with
+$\varphi\in C^\infty(M,\R)$, such that
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item $\varphi=0$ and $\dd\varphi=0$ along each $\gamma_i$.
+\item Each $\gamma_i$ is a nondegenerate primitive closed
+$\widetilde h$-geodesic with its original unit-speed para\-metri\-za\-tion.
+\end{enumerate}}
+\end{lemma}
+\begin{proof}
+Intersections between distinct curves are transverse by uniqueness.
+The same holds at self-intersections, since equal velocities would
+contradict primitivity and opposite velocities would force the
+velocity to vanish at the intermediate time by reversal. Thus the
+pairs of intersection times are isolated and finite by compactness,
+using local embeddedness near the diagonal.
+
+Choose disjoint tubes, one about an embedded subarc of each curve,
+meeting no other part of the curves. In each tube $U_0$ use Fermi
+coordinates $(u,r)$ and set $a=r\chi$ with $\chi\in C_c^\infty(U_0)$
+equal to one near a point of the arc (Figure~\ref{fig:normal-perturbation}).
+Extend by zero and sum over the disjoint tubes to obtain $a$
+(cf.~\GroupedCitations{\cite[Lemma~4.1]{IrieDensity};
+\cite[Proposition~4.5]{LiStaffa}; \cite[Lemma~4]{MNS};
+\cite[Lemma~2.6, Step~1]{White}}).
+
+\begin{figure}[!htb]
+\centering
+\input{figures/normal-perturbation}
+\caption{The perturbation is supported away from the self-intersections.
+On the green subarc $a^2=r^2$ near the curve, so its first normal
+derivative vanishes and its second normal derivative equals two.}
+\label{fig:normal-perturbation}
+\end{figure}
+
+The metrics $h_s=e^{2sa^2}h$ have the same first jet along the curves,
+so their unit-speed parametrizations and normal holonomies persist.
+With $\Delta_h=\operatorname{div}_h\nabla_h$, the curvature there is
+\[
+ K_{h_s}=K_h-s\Delta_h(a^2)=K_h-sB,\qquad B=2|\dd a|_h^2.
+\]
+On each curve $B$ is positive on a subarc. Fix one curve of
+primitive period $T$. Call $s$ exceptional if the return at $T$
+is degenerate for $h_s$. For each such $s$ take a nonzero
+real solution $j_s$ of $j_s''+(K_h-sB)j_s=0$ satisfying
+\eqref{eq:holonomy}. For distinct exceptional $s,t$ the common
+boundary sign gives
+\[
+ (s-t)\int_0^T B j_sj_t\,\dd u
+   =[j_s'j_t-j_sj_t']_0^T=0.
+\]
+The vectors $\sqrt B\,j_s$ are nonzero by uniqueness for the
+Jacobi equation and mutually orthogonal in $L^2([0,T])$.
+By separability the exceptional set is at most countable.
+Choose $s$ arbitrarily close to zero outside the union of these
+sets for the finitely many curves.
+\end{proof}
 
 \input{sections/selection/widths}
 
-\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<12\baselineskip\newpage\fi
-\subsection{Admissible metrics}\label{sec:admissible-metrics}
+\subsection{Selecting a geodesic}\label{sec:admissible-metrics}
 \input{sections/selection/base-test}
-
-\subsection{From individual tests to a single measure}\label{sec:single-measure}
 \input{sections/selection/separation}

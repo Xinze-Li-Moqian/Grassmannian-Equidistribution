@@ -1,11 +1,264 @@
-\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<12\baselineskip\newpage\fi
-\section{Preliminaries}\label{sec:preliminaries}
+\section{Preliminaries}\label{sec:preliminaries}\label{sec:metrics}
+\Reviewed{Let $\Met^\infty(M)$, $\Conf(M)$ and $\ConfClass g$ be as in
+Section~\ref{sec:intro}. The space $\Met^\infty(M)$ is an open subset of the separable
+Fr\'echet space of smooth symmetric $2$-tensors on $M$. Moreover, the
+map $u\mapsto e^{2u}g$ defines a homeomorphism from $C^\infty(M,\R)$
+onto $\ConfClass g$, with inverse
+$h\mapsto\tfrac12\log(\areaform h/\areaform g)$. In particular,
+both $\Met^\infty(M)$ and $\ConfClass g$ are second countable Baire spaces.
+We take no quotient by diffeomorphisms.
+A generic property holds on a residual set in the specified space.}
 
-We use the bundle of positive rays to compare periodic orbits and
-invariant measures as the metric varies.
+\begin{definition}[Geodesic flow]\label{def:geodesic-flow}
+\Reviewed{Given $g\in\Met^\infty(M)$, let
+\[
+ S^gM:=\{(x,v)\in TM:g_x(v,v)=1\}
+\]
+be the unit tangent bundle of $(M,g)$. For each $z=(x,v)\in S^gM$,
+let $\gamma_z$ be the unique $g$-geodesic satisfying $\gamma_z(0)=x$
+and $\dot\gamma_z(0)=v$. The geodesic flow is defined by
+\[
+ \begin{aligned}
+ \FlowSymbol^g:\R\times S^gM&\longrightarrow S^gM,\\
+ (t,z)&\longmapsto(\gamma_z(t),\dot\gamma_z(t)).
+ \end{aligned}
+\]}
+\end{definition}
 
-\input{sections/preliminaries/metrics}
-\input{sections/preliminaries/geodesic-flow}
-\input{sections/preliminaries/returns}
-\input{sections/preliminaries/probability}
-\input{sections/preliminaries/measures}
+\begin{definition}[Oriented tangent rays]\label{def:tangent-rays}
+\Reviewed{We define the bundle of oriented tangent rays by
+\[
+ \Rays:=(TM\setminus 0)/\R_{>0}.
+\]
+For each $g\in\Met^\infty(M)$, we identify $S^gM$ with $\Rays$ via the
+diffeomorphism
+\[
+ \begin{aligned}
+ \raymap g:S^gM&\longrightarrow\Rays,\\
+ (x,v)&\longmapsto(x,[v]).
+ \end{aligned}
+\]
+Under this identification, the bundle projection $\pi(x,[v])=x$
+and the reversal map $R(x,[v])=(x,[-v])$ are independent of $g$.}
+\end{definition}
+
+\begin{definition}[Invariant measures]\label{def:invariant-measures}
+\Reviewed{We denote by $\Prob(S^gM)$ the space of Borel probability
+measures on $S^gM$, endowed with the topology of weak convergence.
+We compare measures for different metrics on $\Rays$ via
+Definition~\ref{def:tangent-rays}. We write $m_j\weak m$ if
+$\int G\,\dd m_j\to\int G\,\dd m$ for every $G\in C(\Rays,\R)$.
+A measure $m\in\Prob(S^gM)$ is called
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item \emph{flow-invariant} if $(\geoflow gt)\push m=m$ for every $t\in\R$;
+\item \emph{even} if $R\push m=m$.
+\end{enumerate}}
+\end{definition}
+
+\begin{definition}[Normalized geometric measures]\label{def:normalized}
+For geometric measures, an overbar denotes normalization of a finite
+nonzero positive measure to a probability measure. With $\Len g(\gamma)$
+the length of $\gamma$, $\Ar g$ the area of $M$, $\Liouville g$
+Liouville measure on $S^gM$ and $\theta$ the angle in a local
+orthonormal frame, we have
+\[
+  \LengthProbElement{g}=\frac{\LengthElement{g}}{\Len g(\gamma)},
+  \qquad
+  \AreaProbElement{g}=\frac{\areaform{g}}{\Ar g},\qquad
+  \LiouvilleProb g=\frac{\Liouville g}{2\pi\Ar g},\qquad
+  \dd\LiouvilleProb g=\AreaProbElement{g}\,\frac{\dd\theta}{2\pi}.
+\]
+We use $\LengthProbElement{g}$ only for a specified curve of positive
+finite length. Arclength integrals count all passages at
+self-intersections and all traversals of a repeated curve.
+\end{definition}
+
+\begin{definition}[Orbital measures]\label{def:orbital-measures}
+A primitive closed geodesic traverses its orbit once.
+For an oriented unit-speed closed geodesic $\gamma$ of length
+$L=\Len g(\gamma)>0$, define the oriented and symmetrized orbital measures by
+\[
+ \posorbmeas\gamma:=\int_0^L\delta_{(\gamma(t),\dot\gamma(t))}\,\dd t,
+ \qquad
+ \orbmeas\gamma:=\frac{\posorbmeas\gamma+R\push\posorbmeas\gamma}{2},
+\]
+where $R\push$ denotes pushforward by $R$. Both measures have mass
+$L$. Their probability normalizations are
+\begin{equation}\label{eq:orbits}
+ \posorb\gamma=\frac{\posorbmeas\gamma}{L},
+ \qquad
+ \symorb\gamma=\frac{\orbmeas\gamma}{L}
+              =\frac{\posorb\gamma+R\push\posorb\gamma}{2}.
+\end{equation}
+
+For each metric $g$ let
+\begin{equation}\label{eq:hull}
+ \OrbitHull g:=\overline{\operatorname{conv}}
+ \{\symorb\gamma:\gamma\text{ is a primitive closed }g\text{-geodesic}\}
+ \subset\Prob(S^gM)
+\end{equation}
+with weak closure.
+\end{definition}
+
+\begin{remark}\label{rem:weak-continuity}
+\Reviewed{The space $\Prob(\Rays)$ is compact and metrizable. Under the
+identification in Definition~\ref{def:tangent-rays}, the geodesic flows
+depend continuously on the metric in the $C^1$ topology on compact time
+intervals. Consequently, if $g_j\to g$ in $C^\infty$ and
+$m_j\rightharpoonup m$, where each $m_j$ is even and
+$\geoflow{g_j}t$-invariant, then $m$ is even and $\geoflow gt$-invariant.
+Moreover, both $\LiouvilleProb g$ and $\AreaProbElement g$ depend
+weakly continuously on $g$.}
+\end{remark}
+
+\begin{definition}[Invariant measures with prescribed projection]\label{def:area-lifts}
+\Reviewed{For each $g\in\Met^\infty(M)$, we define
+\[
+ \AreaLifts_g:=\left\{\sigma\in\Prob(S^gM):
+ \begin{array}{l}
+ (\geoflow gt)\push\sigma=\sigma\quad\text{for all }t\in\R,\\
+ R\push\sigma=\sigma,\quad\pi\push\sigma=\AreaProbElement g
+ \end{array}\right\}.
+\]}
+\end{definition}
+
+\begin{remark}\label{rem:orbit-projection}
+\Reviewed{The Liouville probability measure $\LiouvilleProb g$ belongs
+to $\AreaLifts_g$. Every measure in $\OrbitHull g$ is even and
+flow-invariant. Moreover, for every primitive closed $g$-geodesic
+$\gamma$ and every $\varphi\in C(M,\R)$, we have
+\begin{equation}\label{eq:arclength}
+ \int_M\varphi\,\dd(\pi\push\symorb\gamma)
+   =\frac{1}{\Len g(\gamma)}\int_\gamma\varphi\,\LengthElement g .
+\end{equation}}
+Writing $L_j=\Len g(\gamma_j)$, we can equivalently express
+\eqref{eq:prefix} as
+\[
+ \frac{\sum_{j=1}^N\posorbmeas{\gamma_j}}{\sum_{j=1}^N L_j}
+ \weak\LiouvilleProb g .
+\]
+Since $R\push\LiouvilleProb g=\LiouvilleProb g$, the same convergence
+holds with $\orbmeas{\gamma_j}$ in place of $\posorbmeas{\gamma_j}$.
+\end{remark}
+
+\begin{definition}[Conjugate region]\label{def:conjugate-region}
+\Reviewed{For each $g\in\Met^\infty(M)$, we define
+\[
+ \begin{aligned}
+ \Kset_g&:=\{z\in S^gM:\gamma_z\text{ has conjugate points}\},\\
+ \Met^\infty_{\mathrm{CP}}(M)&:=\{g\in\Met^\infty(M):\Kset_g\ne\varnothing\},\\
+ \Noc&:=\{g\in\Met^\infty(M):\Kset_g=\varnothing\}.
+ \end{aligned}
+\]}
+\end{definition}
+
+\begin{remark}\label{rem:conjugate-open}
+\Reviewed{The set $\Kset_g$ is open and invariant under both the geodesic
+flow and velocity reversal. Moreover, under the identification in
+Definition~\ref{def:tangent-rays}, the set
+\[
+ \{(g,z)\in\Met^\infty(M)\times\Rays:z\in\Kset_g\}
+\]
+is open. In particular, $\Met^\infty_{\mathrm{CP}}(M)$ is open and
+$\Noc$ is closed in $\Met^\infty(M)$.}
+Indeed, given two conjugate times, the solution of the scalar Jacobi
+equation \eqref{eq:scalar-jacobi} with initial
+data $(0,1)$ at the earlier time has a simple zero at the later one,
+which persists by continuous dependence.
+\end{remark}
+
+\begin{definition}[Poincar\'e return map]\label{def:poincare-return}
+\Reviewed{Let $z\in S^gM$ be a periodic vector of primitive period $T>0$,
+and let $\Sigma\subset S^gM$ be a local disk transverse to the geodesic
+flow at $z$. The Poincar\'e return map is defined by
+\[
+ \begin{aligned}
+ \ReturnMap:U\subset\Sigma&\longrightarrow\Sigma,\\
+ w&\longmapsto\geoflow g{\tau(w)}(w),
+ \end{aligned}
+\]
+where $U$ is a sufficiently small neighborhood of $z$ in $\Sigma$ and
+$\tau(w)$ is the unique return time near $T$ satisfying
+$\geoflow g{\tau(w)}(w)\in\Sigma$. In particular, $\tau(z)=T$ and
+$\ReturnMap(z)=z$, although $\geoflow gT(w)$ need not belong to
+$\Sigma$ (Figure~\ref{fig:returns}).}
+\end{definition}
+
+\begin{figure}[!htb]
+\centering
+\input{figures/returns}
+\caption[Poincar\'e return map]{\Reviewed{\textbf{(a)} The periodic orbit
+$\Gamma_z$ returns to $z$ at time $T$, whereas the orbit through $w$
+returns to $\Sigma$ at an earlier time $\tau(w)$. The red arc joins
+$\ReturnMap(w)$ to $\geoflow gT(w)$. \textbf{(b)} Two successive returns
+of a neighborhood $U$ to the same transverse disk under the local model
+$\ReturnMap(s,u)=(s/2,2u)$.}}
+\label{fig:returns}
+\end{figure}
+
+\begin{definition}[Nondegeneracy]\label{def:nondegenerate}
+\Reviewed{A periodic vector $z\in S^gM$ is called \emph{nondegenerate}
+if the derivative of its Poincar\'e return map at the primitive period
+satisfies
+\[
+ 1\notin\operatorname{Spec}(D_z\ReturnMap).
+\]
+A closed geodesic is called nondegenerate if its corresponding periodic
+vectors are nondegenerate. We denote the set of nondegenerate periodic
+vectors by
+\[
+ \NondegPer g:=\{z\in S^gM:z\text{ is a nondegenerate periodic vector}\}.
+\]}
+\end{definition}
+
+\begin{remark}[Characterization by Jacobi fields]\label{rem:jacobi-return}
+\Reviewed{Let $\gamma$ be a unit-speed closed $g$-geodesic of primitive
+period $T$, and let $N$ be a parallel unit normal vector field along
+$\gamma$ on $\R$. Write $N(T)=\epsilon N(0)$, where $\epsilon\in\{1,-1\}$.
+Then $\gamma$ is degenerate if and only if the scalar Jacobi equation
+\begin{equation}\label{eq:scalar-jacobi}
+ j''(t)+K_g(\gamma(t))j(t)=0
+\end{equation}
+admits a nontrivial solution satisfying
+\begin{equation}\label{eq:holonomy}
+ (j(T),j'(T))=\epsilon(j(0),j'(0)).
+\end{equation}
+Moreover, nondegeneracy is preserved under velocity reversal.}
+
+Indeed, varying unit initial data gives arbitrary normal data
+$(j(0),j'(0))$ and a constant tangential component. Modulo the
+flow direction only the normal data remain. The derivative of
+the variable return time contributes only in the flow direction,
+so the return derivative on the quotient is the Jacobi evolution
+followed by multiplication by $\epsilon$. Reversal conjugates
+the return to the inverse return, preserving nondegeneracy.
+
+\end{remark}
+
+\begin{lemma}[Persistence of nondegenerate closed geodesics]\label{lem:persistence}
+\Reviewed{Let $g\in\Met^\infty(M)$ and let $\gamma$ be a nondegenerate
+primitive closed $g$-geodesic. Then there exists a neighborhood
+$\mathcal U$ of $g$ in $\Met^\infty(M)$ and a continuous family of
+nondegenerate primitive closed $h$-geodesics $(\gamma_h)_{h\in\mathcal U}$,
+with $\gamma_g=\gamma$, such that
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item The map $h\mapsto\Len h(\gamma_h)$ is continuous.
+\item Under the identification in Definition~\ref{def:tangent-rays},
+the maps
+\[
+ h\longmapsto\posorb{\gamma_h},\qquad h\longmapsto\symorb{\gamma_h}
+\]
+are continuous with respect to the weak topology on $\Prob(\Rays)$.
+\end{enumerate}}
+\end{lemma}
+\begin{proof}
+Transversality gives a return near $T$ depending continuously in
+$C^1$ on the metric. The fixed point equation has invertible
+derivative $D\ReturnMap-I$, so the implicit function theorem with
+parameters gives the continuation and nondegeneracy. The period
+remains primitive. Otherwise shorter periods at most half as long
+would converge along a subsequence to a smaller period, since
+a common flow box bounds them away from zero. Integrating a
+continuous test along the continued orbit with time rescaled to
+$[0,1]$ proves weak continuity.
+\end{proof}

@@ -1,32 +1,20 @@
 \section{The case without conjugate points}\label{sec:periodic-approximation}
+\Reviewed{When $\Kset_g$ is empty, we use transverse intersections to
+recover the angular distribution.}
 
-The goal of this section is to prove Theorem~\ref{thm:individual}.
+\begin{proposition}\label{prop:interior}
+\Reviewed{If $g\in\IntN g$, then $\LiouvilleProb g\in\OrbitHull g$.}
+\end{proposition}
 
-In Section~\ref{sec:rigidity}, the conjugate region $\Kset_g$
-provided an open set on which to recover angular information from
-the projection. When $g$ has no conjugate points, $\Kset_g$ is empty.
-In this section, we approach the same problem through intersection geometry.
+\Reviewed{We first show that Liouville probability uniquely maximizes
+the crossing rate among the measures in $\AreaLifts_g$
+(Lemma~\ref{lem:maximum}). Then, we use closed geodesics to prescribe
+the Liouville current (Lemma~\ref{lem:lift}), which determines the
+crossing rate by Lemma~\ref{lem:intersection}. Finally, we use
+conformal variations and the length comparison in
+Lemma~\ref{prop:length-comparison} to prescribe the area projection
+(Section~\ref{sec:fixed}).}
 
-The crossing energy identity (Theorem~\ref{thm:energy}) holds on
-every closed Riemannian surface. On a surface of negative Euler
-characteristic without conjugate points, the identity and the
-intersection formula \eqref{eq:JI} show that the
-projection and the endpoint current together determine an even
-invariant measure (Corollary~\ref{cor:joint}).
-
-We first approximate the prescribed current by periodic orbits
-(Lemma~\ref{lem:lift}). To match the projection as well, we compare
-lengths under conformal variations while keeping the approximating
-orbits on the original metric (Proposition~\ref{prop:extend}).
-This gives approximation of Liouville probability at every metric
-in the relative interior of $\Noc$ within its conformal class.
-Hyperbolicity and a Baire category argument give a common set
-of metrics for all even invariant probabilities
-(Lemma~\ref{lem:interior-hyperbolic} and Proposition~\ref{prop:common}).
-
-\input{sections/periodic/geometry}
 \input{sections/periodic/energy}
-\input{sections/periodic/endpoints}
-\input{sections/periodic/rigidity}
+\input{sections/periodic/geometry}
 \input{sections/periodic/approximation}
-\input{sections/periodic/genericity}

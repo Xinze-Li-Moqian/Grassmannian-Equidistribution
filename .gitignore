@@ -4,9 +4,12 @@ __pycache__/
 
 # Local drafts, reviews and personal notes
 /archive/local/
+/bibliography-audit/
 
 # LaTeX build files for the current manuscript
 /overleaf/main.aux
+/overleaf/main.bbl
+/overleaf/main.blg
 /overleaf/main.fdb_latexmk
 /overleaf/main.fls
 /overleaf/main.log

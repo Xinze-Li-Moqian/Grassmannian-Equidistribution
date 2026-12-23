@@ -1,503 +1,217 @@
-% Keep the construction and identification of the measure on the same page.
-\ifdim\dimexpr\pagegoal-\pagetotal\relax<12\baselineskip\newpage\fi
 \section{The case with conjugate points}\label{sec:rigidity}
 
-The goal of this section is to prove Theorem~\ref{thm:rigidity}.
+\Reviewed{Proposition~\ref{prop:base} provides a measure $\sigma\in\OrbitHull g$
+satisfying $\pi_\#\sigma=\AreaProbElement g$. To identify $\sigma$ with
+the Liouville probability measure
+\[
+ \dd\LiouvilleProb g=\AreaProbElement g(x)\,\frac{\dd\theta}{2\pi},
+\]
+it remains to show that the conditional measure of $\sigma$ on $S_x^gM$
+is the uniform angular measure $\dd\theta/(2\pi)$ for
+$\AreaProbElement g$-almost every $x\in M$. We show that this follows
+from the presence of conjugate points and the support condition
+\eqref{eq:periodic-support}.}
 
-Recall that in Section~\ref{sec:selection}, for each $g\in\BaseSet$,
-we constructed a probability measure $\sigma\in\AreaLifts_g$ satisfying
-\[
- \supp\sigma\subseteq\NondegClosure g.
-\]
-We shall show that whenever $g$ admits conjugate points,
-\[
- \sigma=\LiouvilleProb g.
-\]
-
-The proof proceeds in two steps. First, we establish the regularity
-and strict positivity of the density of $\sigma$ on $\Kset_g$
-(Propositions~\ref{prop:smooth} and~\ref{prop:positivity}).
-Together with Proposition~\ref{prop:base}, this gives
-\[
- \Kset_g\subseteq\supp\sigma\subseteq\NondegClosure g.
-\]
-
-We then use the density of nondegenerate periodic vectors in $\Kset_g$
-to deduce Theorem~\ref{thm:rigidity} from a more general Fourier
-rigidity criterion for a fixed metric (Proposition~\ref{prop:lowest-modes}).
-
-\subsection{Geometric preliminaries}\label{sec:geometric-preliminaries}
-Throughout this section, fix a smooth Riemannian metric $g$ and
-write $\FlowSymbol_t=\geoflow gt$ for its geodesic flow.
-By Lemma~\ref{lem:conjugate-open}, $\Kset_g$ is open and invariant
-under the geodesic flow and velocity reversal.
-
-\begin{definition}[Canonical frame {\cite[Section~3.5]{PSU}}]\label{def:canonical-frame}
-Suppose first that $M$ is oriented. For $z=(x,v)\in S^gM$, let
-$\PositiveNormal v$ denote the rotation of $v$ through $\pi/2$ in
-the positive direction. The Levi-Civita connection identifies the
-tangent vector of a curve $(x(s),v(s))$ through $z$ at $s=0$ with
-the pair $(\dot x(0),\nabla_s v(0))$. Since $v(s)$ has unit length,
-the second component is orthogonal to $v$. Under the resulting
-identification
-\[
- T_zS^gM\simeq T_xM\oplus\{w\in T_xM:g_x(w,v)=0\},
-\]
-the canonical frame $(X,H,V)$ is given by
-\[
- X_z=(v,0),\qquad H_z=(\PositiveNormal v,0),\qquad
- V_z=(0,\PositiveNormal v).
-\]
-Here $X$ generates the geodesic flow, $H$ is the horizontal lift of
-$\PositiveNormal v$ and $V=\partial_\theta$ generates rotations in
-the circle fibers. The frame is orthonormal for the Sasaki metric,
-which is the direct sum of the metrics on the two factors.
-\end{definition}
-
-\begin{definition}[Canonical contact form {\cite[Theorem~1.5.2(a)]{Geiges}}]\label{def:canonical-contact}
-The canonical contact form on $S^gM$ is given by
-\[
- \ContactForm_z(\xi):=g_x(v,\dd\pi_z\xi),
- \qquad z=(x,v),\quad \xi\in T_zS^gM.
-\]
-Since $\dd\pi_z$ projects onto the first factor, we have
-(see Figure~\ref{fig:canonical-frame})
-\[
- \ContactForm(X)=1,\qquad \ContactForm(H)=\ContactForm(V)=0,\qquad
- \ContactPlane z=\LinSpan\{H_z,V_z\}.
-\]
-\end{definition}
-
-The metric identification $(x,v)\mapsto(x,g_x(v,\cdot))$ of the unit
-tangent and unit cotangent bundles pulls the Liouville form on the
-latter back to $\ContactForm$. Differentiating in normal coordinates
-at $x$ gives
-\[
- (\dd\ContactForm)_z\big((u,w),(\tilde u,\tilde w)\big)
- =g_x(w,\tilde u)-g_x(\tilde w,u).
-\]
-In particular, $\dd\ContactForm(V,H)=1$, so $\dd\ContactForm$ is
-nondegenerate on $\ker\ContactForm$ and $\ContactForm\wedge\dd\ContactForm$
-is nowhere zero. Thus $\ContactForm$ is a contact form.
-
-The Reeb vector field of $\ContactForm$ is the unique vector field
-in the kernel of $\dd\ContactForm$ on which $\ContactForm$ takes the
-value one. The formula above gives $\iota_X\dd\ContactForm=0$.
-Since $\ContactForm(X)=1$, the Reeb vector field is precisely $X$.
-Cartan's formula now shows that the geodesic flow preserves $\ContactForm$.
-\[
- \mathcal L_X\ContactForm
- =\iota_X\dd\ContactForm+\dd(\ContactForm(X))=0,
- \qquad (\geoflow gt)^*\ContactForm=\ContactForm.
-\]
-The contact form and its Reeb vector field are defined independently
-of the orientation of $M$.
-
-\begin{figure}[!htb]
-\centering
-\input{figures/canonical-frame}
-\caption{The canonical frame and contact form on $S^gM$.
-(a) In $T_zS^gM$ the horizontal and vertical vectors $H_z$ and $V_z$
-span the contact plane $\ContactPlane z$, orthogonal to $X_z$ in
-the Sasaki metric. (b) For $\xi=aX_z+bH_z+cV_z$, the canonical contact
-form extracts the coefficient of the geodesic vector field,
-$\ContactForm_z(\xi)=a$.}
-\label{fig:canonical-frame}
-\end{figure}
-
-\begin{lemma}[Structure equations {\cite[Section~2, (8)]{DP}}]\label{lem:structure-equations}
-The canonical frame satisfies the commutation relations
-\begin{equation}\label{eq:structure-equations}
- [V,X]=H,\qquad [V,H]=-X,\qquad [X,H]=(K_g\circ\pi)V,
-\end{equation}
-where $K_g$ denotes the Gaussian curvature of $g$.
-\end{lemma}
-
-In the notation of \cite[Lemma~3.5.5]{PSU}, we have $X_\perp=[X,V]=-H$.
-
-We now use \eqref{eq:structure-equations} to derive the scalar Jacobi
-equation governing the transport of the vertical direction. Fix
-$z\in S^gM$ and write $z_t=\FlowSymbol_t(z)$. For each covector
-$\xi\in T_z^*S^gM$, define
-\[
- \JacobiScalar\xi(t):=\xi\big(D_{z_t}\FlowSymbol_{-t}V_{z_t}\big).
-\]
-For any smooth vector field $Y$, the definition of the Lie derivative gives
-\[
- \frac{\dd}{\dd t}\big(D_{z_t}\FlowSymbol_{-t}Y_{z_t}\big)
- =D_{z_t}\FlowSymbol_{-t}[X,Y]_{z_t}.
-\]
-Applying this identity first to $V$ and then to $H$, we obtain
-\[
- \begin{aligned}
- \JacobiScalar\xi'(t)&=-\xi\big(D_{z_t}\FlowSymbol_{-t}H_{z_t}\big),\\
- \JacobiScalar\xi''(t)&=-K_g(\pi z_t)\JacobiScalar\xi(t).
- \end{aligned}
-\]
-Thus $\JacobiScalar\xi$ solves the scalar Jacobi equation with the following initial data.
-\begin{equation}\label{eq:jac}
- \JacobiScalar\xi''(t)+K_g(\pi z_t)\JacobiScalar\xi(t)=0,\qquad
- \JacobiScalar\xi(0)=\xi(V_z),\qquad
- \JacobiScalar\xi'(0)=-\xi(H_z).
-\end{equation}
-In particular, $\JacobiScalar\xi$ vanishes identically if and only if
-$\xi$ annihilates $\ContactPlane z$. For a smooth invariant function
-$q$ defined near the orbit, differentiating $q\circ\FlowSymbol_{-t}=q$
-at $z_t$ gives
-\[
- \JacobiScalar{\dd q_z}(t)=Vq(z_t).
-\]
-
-\begin{lemma}[Sign change of Jacobi solutions]\label{lem:jacobi-sign}
-Let $z\in\Kset_g$. Every nonzero real solution of
-\[
- j''(t)+K_g(\gamma_z(t))j(t)=0
-\]
-takes both positive and negative values on $\R$.
-\end{lemma}
-\begin{proof}
-By the initial data in \eqref{eq:jac}, any such solution can be
-written as $\JacobiScalar\xi$. If it did not change sign, it would
-have no zero, since zeros of nonzero solutions are simple. Choose a nonzero
-solution $j$ of \eqref{eq:scalar-jacobi} vanishing at conjugate times
-$a<b$ along the same geodesic. Constancy of the Wronskian gives
-\[
- 0=\left[\frac{j}{\JacobiScalar\xi}\right]_a^b
-   =(j'\JacobiScalar\xi-j\JacobiScalar\xi')
-     \int_a^b\frac{\dd t}{\JacobiScalar\xi(t)^2}.
-\]
-The Wronskian would therefore vanish, forcing $j$ to be a multiple
-of $\JacobiScalar\xi$, contrary to $j(a)=0$.
-\end{proof}
-The sign change depends only on the scalar equation, so the lemma
-also applies along geodesics on a nonorientable surface.
-
-\subsection{Fiberwise Fourier analysis}\label{sec:fiberwise-fourier}
-Each fiber $S_x^gM$ is a circle. We study angular dependence by
-expanding functions and distributions in Fourier series along these
-fibers. We work on an oriented surface, passing to the orientation
-double cover when necessary.
-
-\begin{definition}[Fiberwise Fourier decomposition {\cite[Section~6.1]{PSU}}]\label{def:modes}
-For $G\in C^\infty(S^gM,\C)$ and $k\in\mathbb Z$ define
-\[
- \ModeProj kG(x,\theta)
- =\frac1{2\pi}\int_0^{2\pi} e^{-ik\alpha}G(x,\theta+\alpha)\,\dd\alpha.
-\]
-In an oriented orthonormal frame this reads
-\[
- \ModeProj kG(x,\theta)=a_k(x)e^{ik\theta},\qquad
- a_k(x)=\frac1{2\pi}\int_0^{2\pi}G(x,\theta)e^{-ik\theta}\,\dd\theta.
-\]
-We identify scalar distributions with functionals on smooth tests
-using the complex bilinear pairing given for smooth $u$ by
-\[
- \langle u,G\rangle=\int_{S^gM}uG\,\dd\LiouvilleProb g.
-\]
-For $u\in\dif(S^gM)$ we define its $k$-th mode $u_k=\ModeProj k u$ by
-\[
- \langle\ModeProj k u,G\rangle=\langle u,\ModeProj{-k}G\rangle.
-\]
-\end{definition}
-
-Integration by parts in the angle gives rapid decay of the modes
-of a smooth test with all derivatives. Its Fourier series converges
-in $C^\infty$, so $u=\sum_{k\in\mathbb Z}u_k$ in $\dif(S^gM)$ by duality.
-Locally $u_k=a_k(x)e^{ik\theta}$ with $a_k$ a distribution on the base.
-For real $u$ we have $u_{-k}=\overline{u_k}$.
-
-\begin{lemma}[Fourier modes of invariant lifts]\label{lem:lift-modes}
-Let $\sigma\in\AreaLifts_g$, viewed as a scalar distribution with
-respect to $\LiouvilleProb g$. Then
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
-\item $\sigma_0=1$,
-\item $\sigma_k=0$ for every odd $k$.
-\end{enumerate}
-\end{lemma}
-\begin{proof}
-For a smooth test $G$ write $\ModeProj0G=f\circ\pi$. Since
-$\dd\LiouvilleProb g=\AreaProbElement g\,\dd\theta/(2\pi)$, we have
-\[
- \langle\sigma_0,G\rangle
- =\langle\pi\push\sigma,f\rangle
- =\int_M f\,\AreaProbElement g
- =\int_{S^gM}G\,\dd\LiouvilleProb g
- =\langle 1,G\rangle.
-\]
-Velocity reversal $R$ acts by $\theta\mapsto\theta+\pi$.
-Using $R\push\sigma=\sigma$, we obtain
-\[
- \langle\sigma_k,G\rangle
- =\langle\sigma,(\ModeProj{-k}G)\circ R\rangle
- =(-1)^k\langle\sigma_k,G\rangle,
-\]
-which proves the second assertion.
-\end{proof}
-
-Thus $\sigma=1+\sum_{k\ne0}\sigma_{2k}$, so $\sigma=\LiouvilleProb g$
-if and only if every nonzero even mode vanishes. For distributions
-the same identities show that the projection determines the zeroth
-mode and that reversal symmetry forces the odd modes to vanish.
-
-\begin{definition}[Raising and lowering operators]\label{def:shifts}
-On a pure mode $u_k$ the Guillemin--Kazhdan operators
-\GroupedCitations{\cite{GK}; \cite[Definition~6.1.4 and Lemma~6.1.5]{PSU}}
-are given by
-\[
- \ShiftUp u_k:=\ModeProj{k+1}Xu_k,\qquad
- \ShiftDown u_k:=\ModeProj{k-1}Xu_k.
-\]
-\end{definition}
-
-In oriented isothermal coordinates $\zeta=x+iy$ with $g=e^{2l}|\dd\zeta|^2$,
-\[
- X=e^{-l}\big(\cos\theta\,\partial_x+\sin\theta\,\partial_y
-      +(l_y\cos\theta-l_x\sin\theta)\partial_\theta\big).
-\]
-Each coefficient has only frequencies $1$ and $-1$. Acting on
-$a_k e^{ik\theta}$ therefore gives $Xu_k=\ShiftUp u_k+\ShiftDown u_k$,
-also for distributional $a_k$. With $H=[V,X]$ this amounts to
-$\ShiftUp=(X-iH)/2$ and $\ShiftDown=(X+iH)/2$.
-Applying $\ModeProj k$ to $Xu$ now gives the recurrence
-\begin{equation}\label{eq:mode-recurrence}
- \boxed{\displaystyle Xu=0\quad\Longleftrightarrow\quad
- \ShiftUp u_{k-1}+\ShiftDown u_{k+1}=0
- \quad\text{for every }k\in\mathbb Z.}
-\end{equation}
-Figure~\ref{fig:fourier-modes} shows the two contributions to a fixed order.
-
-\begin{figure}[!htb]
-\centering
-\input{figures/fourier-modes}
-\caption{The action of the geodesic vector field on Fourier modes.
-(a) The raising and lowering operators send the $k$-th mode to the
-adjacent modes of orders $k+1$ and $k-1$, respectively.
-(b) For an invariant distribution, the contributions to the $k$-th
-mode from its two neighboring modes cancel.}
-\label{fig:fourier-modes}
-\end{figure}
-
-\subsection{Regularity on the conjugate region}\label{sec:regularity}
-A smooth projection alone gives no angular regularity. We shall
-represent $\sigma\in\AreaLifts_g$ as the real part of an invariant
-distribution $F$ with only nonnegative modes. This representation
-serves two purposes. Smoothness of $F$ on $\Kset_g$ gives smoothness
-of $\sigma$ there, while the angular derivative of its imaginary
-part supplies the Jacobi solution used in Section~\ref{sec:strict-positivity}.
-
-\ifdim\dimexpr\pagegoal-\pagetotal\relax<13\baselineskip\newpage\fi
-\begin{proposition}[Regularity of one-sided invariant distributions]\label{prop:smooth}
-Let $M$ be oriented and let $u\in\dif(S^gM)$ satisfy
-\[
- Xu=0,\qquad u_k=0\quad\text{for all }k<0.
-\]
-Then the following hold.
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
-\item\label{item:joint-smooth} The distribution $u$ is smooth on $\Kset_g$.
-\item\label{item:coefficient-bounds} In every oriented frame chart the
-coefficients $a_k$ of $u$ are smooth on the base. On each compact
-subset $B$ of the chart and for each integer $r\ge0$ there exist
-$C_r,N_r$ such that
-\[
- \norm{a_k}_{C^r(B)}\le C_r(1+k)^{N_r}\qquad(k\ge0).
-\]
-This holds even outside $\pi(\Kset_g)$.
-\end{enumerate}
+\begin{proposition}\label{prop:conjugate}
+\Reviewed{Let $g\in\BaseSet$ and suppose that $\Kset_g\ne\varnothing$.
+Then the measure $\sigma$ given by Proposition~\ref{prop:base} satisfies
+$\sigma=\LiouvilleProb g$. In particular, $\LiouvilleProb g\in\OrbitHull g$.}
 \end{proposition}
 
-Bohr, Lefeuvre and Paternain relate smoothness of the modes to the
-absence of horizontal wavefront directions \cite[Theorem~4.1]{BLP}.
-For a one-sided invariant distribution their wavefront bound
-\cite[Corollary~4.3]{BLP} excludes pure base covectors. Together
-with the preceding equivalence, this gives \ref{item:joint-smooth}
-by \cite[Corollary~4.2]{BLP} and \ref{item:coefficient-bounds}
-by \cite[Proposition~4.7]{BLP}. We give a direct proof in this case.
+\Reviewed{Firstly, we construct a flow-invariant distribution $F$ with
+only nonnegative Fourier modes whose real part is $\sigma$
+(Section~\ref{sec:one-sided}). The distribution $F$ is smooth on
+$\Kset_g$, and Lemma~\ref{lem:meets} shows that
+$\Kset_g\cap\supp\sigma\ne\varnothing$.}
 
-\begin{proof}
-In local coordinates $y$ consider
-$\langle u,\chi e^{-iL\ell}\rangle$, with a smooth cutoff
-$\chi$, $L\ge1$ and $\ell(y)=\xi\cdot y$ for a unit covector
-in the chart. We give two sufficient conditions at the centre
-$z$ for rapid decay after shrinking the support and the cone of
-frequencies. If $X\ell(z)\ne0$, integrate by parts with $X$.
-Invariance transfers each derivative to the amplitude divided by
-$X\ell$ and gains a factor $L^{-1}$. Evaluating the resulting test
-against a distribution of order $m$ costs at most $O(L^m)$.
+\Reviewed{Secondly, we use the density of nondegenerate periodic vectors
+in $\supp\sigma$ to show that $F\equiv c$ on some nonempty open set
+$U\subset\Kset_g$, for some $c\in\mathbb C$. By Lemma~\ref{lem:propagation},
+$F\equiv c$ on all of $S^gM$.}
 
-Suppose instead that $\JacobiScalar{\dd\ell_z}(t)<0$ for some $t$.
-By invariance we may compose the test with $\FlowSymbol_{-t}$.
-On the transported support,
-$V(\ell\circ\FlowSymbol_{-t})\le-c<0$. In projecting this new test
-onto order $-k$, $k\ge0$, the integration phase in a frame chart is
+\Reviewed{Throughout this section, fix $g$ and $\sigma$ as in
+Proposition~\ref{prop:conjugate}. The Fourier decomposition in
+Section~\ref{sec:one-sided} requires a choice of orientation on $M$.
+If $M$ is nonorientable, let $p:\widehat M\to M$ be its connected
+orientation double cover, equipped with the pullback metric
+$\widehat g=p^*g$. The induced map
+$Dp:S^{\widehat g}\widehat M\to S^gM$ is also a double cover.}
+
+\Reviewed{For each unit tangent vector $z\in S^gM$, denote its two lifts
+by $\widehat z_1$ and $\widehat z_2$. We define the lifted probability
+measure $\widehat\sigma$ by
 \[
-       k\theta-L\ell\circ\FlowSymbol_{-t},\qquad
-       \partial_\theta(k\theta-L\ell\circ\FlowSymbol_{-t})\ge k+cL .
+ \int_{S^{\widehat g}\widehat M}G\,\dd\widehat\sigma
+ :=\int_{S^gM}\frac{G(\widehat z_1)+G(\widehat z_2)}{2}\,\dd\sigma(z)
 \]
-After division by $k+L$ the phase has uniformly bounded derivatives.
-Integrating $N$ times in the angle gives a $C^m$ bound
-$C_{m,N}(k+L)^{m-N}$ for the projected test, including derivatives
-of its output factor $e^{-ik\theta}$. We may use a single chart
-by shrinking the original support. Summation over $k\ge0$ gives
-rapid decay.
+for every $G\in C(S^{\widehat g}\widehat M)$.}
 
-\smallskip
-\noindent\textit{Proof of \ref{item:joint-smooth}.}
-If $z\in\Kset_g$ and $X\ell(z)=0$, the nonzero covector $\dd\ell_z$
-cannot annihilate both $H_z$ and $V_z$. By \eqref{eq:jac} the
-solution $\JacobiScalar{\dd\ell_z}$ is nonzero, so
-Lemma~\ref{lem:jacobi-sign} supplies the required $t$.
-Compactness in frequency directions and a partition of the cutoff give rapid
-decay in every direction, proving smoothness by Fourier inversion.
-
-\smallskip
-\noindent\textit{Proof of \ref{item:coefficient-bounds}.}
-At any $z$ with $V\ell(z)=X\ell(z)=0$ we have
-$\JacobiScalar{\dd\ell_z}(0)=0$ and $\JacobiScalar{\dd\ell_z}'(0)\ne0$. A small time
-of the appropriate sign suffices. In coordinates $(x,\theta)$
-the two estimates therefore cover a conic neighborhood of all
-pure base frequencies. For a compactly localized $a_k$ its
-Fourier transform in $x$ decays rapidly, uniformly when
-$|\xi_{\rm base}|\ge C(1+k)$. Here one partitions the angular
-test to use finitely many charts and absorbs the smooth reference
-density in the cutoff. In the remaining ball the finite order of
-$u$ gives a polynomial bound. Fourier inversion with any fixed
-number of base derivatives proves the claim.
-\end{proof}
-
-\subsection{Strict positivity on the conjugate region}\label{sec:strict-positivity}
-
-\begin{proposition}[Strict positivity]\label{prop:positivity}
-For every smooth $g$ and every $\sigma\in\AreaLifts_g$, the
-restriction of $\sigma$ to $\Kset_g$ has a smooth strictly
-positive density with respect to $\LiouvilleProb g$. In particular,
+\Reviewed{Since $p$ is a local isometry, $Dp$ intertwines the geodesic
+flows and commutes with velocity reversal. Consequently,
+$\widehat\sigma$ is flow-invariant and even. Moreover, writing
+$\widehat\pi:S^{\widehat g}\widehat M\to\widehat M$ for the bundle
+projection, we have
 \[
- \Kset_g\subseteq\supp\sigma.
+ \widehat\pi_\#\widehat\sigma=\AreaProbElement{\widehat g},
+ \qquad
+ \Kset_{\widehat g}=(Dp)^{-1}(\Kset_g).
 \]
-\end{proposition}
-\begin{proof}
-Suppose first that $M$ is oriented. By Lemma~\ref{lem:lift-modes},
-$\sigma_0=1$ and the odd modes vanish. The positive modes therefore
-give an invariant distribution with real part $\sigma$,
+Thus we may work on the orientation double cover, suppressing the hats
+in the notation. We return to the original surface whenever we invoke
+the nondegeneracy of periodic orbits.}
+
+\subsection{An invariant distribution with one-sided Fourier series}\label{sec:one-sided}
+\Reviewed{To recover the angular distribution of $\sigma$, we consider its
+Fourier decomposition along the fibers of $S^gM$. Our aim is to construct
+a flow-invariant distribution $F$ whose real part is $\sigma$ and whose
+negative Fourier modes vanish.}
+
+\Reviewed{Let $X$ denote the geodesic vector field and $V=\partial_\theta$
+the infinitesimal generator of the fiber rotations
+$(\rho_\alpha)_{\alpha\in\mathbb R}$.}
+
+\begin{definition}[Fiberwise Fourier projection]\label{def:fourier-projection}
+\Reviewed{For each $k\in\mathbb Z$, the $k$-th fiberwise Fourier projection
 \[
+ \ModeProj k:C^\infty(S^gM)\longrightarrow C^\infty(S^gM)
+\]
+is defined by
+\[
+ \ModeProj kG(z):=\frac{1}{2\pi}\int_0^{2\pi}
+ e^{-ik\alpha}G(\rho_\alpha z)\,\dd\alpha.
+\]}
+\end{definition}
+
+\Reviewed{We identify functions with distributions via the bilinear pairing
+\[
+ \langle u,G\rangle:=\int_{S^gM}uG\,\dd\LiouvilleProb g,
+ \qquad G\in C^\infty(S^gM).
+\]
+This allows us to extend the Fourier decomposition to distributions by duality.}
+
+\begin{definition}[Fourier modes of a distribution]\label{def:fourier-modes}
+\Reviewed{Let $u\in\dif(S^gM)$. For each $k\in\mathbb Z$, the $k$-th
+Fourier mode $u_k\in\dif(S^gM)$ of $u$ is defined by
+\[
+ \langle u_k,G\rangle:=\langle u,\ModeProj{-k}G\rangle,
+ \qquad G\in C^\infty(S^gM).
+\]}
+\end{definition}
+
+\Reviewed{Since the Fourier modes of a smooth function decay rapidly in
+every $C^r$-norm, we have $u=\sum_{k\in\mathbb Z}u_k$ in the sense of
+distributions.}
+
+\Reviewed{We now apply this decomposition to $\sigma$. The projection
+condition $\pi_\#\sigma=\AreaProbElement g$ determines its zeroth Fourier
+mode, while invariance under velocity reversal forces all its odd Fourier
+modes to vanish. Thus
+\[
+ \sigma_0=1,\qquad \sigma_{2k+1}=0\quad\text{for every }k\in\mathbb Z.
+\]}
+
+\Reviewed{The geodesic vector field $X$ maps the $k$-th Fourier mode into
+the sum of the $(k-1)$-st and $(k+1)$-st modes \cite[Lemma~6.1.5]{PSU}.}
+The same holds by duality for distributions,
+since the flow preserves $\LiouvilleProb g$.
+\Reviewed{This allows us to separate the positive and negative Fourier modes
+of $\sigma$ and construct the invariant distribution
+(cf.~\cite[Section~2.3, Step~2]{Han})
+\begin{equation}\label{eq:one-sided}
  F:=1+2\sum_{k>0}\sigma_k,\qquad \Real F=\sigma,\qquad XF=0.
-\]
-Indeed, $\sigma_{-k}=\overline{\sigma_k}$ gives the first identity.
-For the second, the recurrence \eqref{eq:mode-recurrence} for $F$
-at orders $k\ge2$ is twice that for $\sigma$. At orders $0,\pm1$
-it holds because $\sigma_{\pm1}=0$ and both shifts annihilate
-the constant mode. In particular, $\ShiftDown\sigma_2=-\ShiftUp\sigma_0=0$
-at order one. All lower orders vanish automatically.
+\end{equation}}
+In fact $X$ kills the constant mode and sends the positive and
+negative even modes to disjoint sets of orders. Since $X\sigma=0$,
+both contributions vanish separately. The first identity follows from
+$\sigma_{-k}=\overline{\sigma_k}$.
 
-Set $q=\Imag F$. On the $k$-th mode $V$ acts by $ik$, so in distributions
-\begin{equation}\label{eq:poisson}
- Vq=|D_\theta|\sigma,
-\end{equation}
-where the multiplier on the right has symbol $|k|$.
-By Proposition~\ref{prop:smooth}~\ref{item:joint-smooth}, $F$ is
-smooth on $\Kset_g$. There we use $\sigma$ also for its smooth
-density with respect to $\LiouvilleProb g$.
+\Reviewed{The key advantage of this construction is that the regularity
+of $F$ on $\Kset_g$ can be deduced from that of its first two Fourier modes.}
 
-The estimates in Proposition~\ref{prop:smooth}~\ref{item:coefficient-bounds}
-give a circle distribution at \emph{every}
-$x$, depending smoothly on $x$ when paired with smooth angular
-tests. On any open box of smoothness this restriction agrees with
-the smooth function there, by testing first in the angle and then
-in the base. In particular the fiber restrictions $\sigma_x$ are
-even probabilities. Indeed nonnegative angular tests have
-nonnegative pairings by positivity and continuity in $x$, and
-the zeroth coefficient is one. We use $\dd\theta/(2\pi)$ as
-reference measure on the circle.
-
-Let $P_r$ be the Poisson kernel with multipliers $r^{|k|}$,
-$0<r<1$. Evenness of $\sigma_x$ allows us to average the kernel
-over each antipodal pair before estimating it from below.
-
-Since $\sigma_x$ has mass one,
+\begin{theorem}[{Bohr--Lefeuvre--Paternain \cite[Corollary~4.2]{BLP}}]\label{thm:blp-regularity}
+\Reviewed{Let $(M,g)$ be a closed oriented Riemannian surface and let
+$u\in\dif(S^gM)$ satisfy
 \[
-\begin{aligned}
- (P_r*\sigma_x)(\theta)
- &=\int\frac{P_r(\theta-\beta)+P_r(\theta-\beta+\pi)}2
-               \,\dd\sigma_x(\beta)\\
- &=\int P_{r^2}\bigl(2(\theta-\beta)\bigr)\,\dd\sigma_x(\beta)\\
- &\geq \min_\alpha P_{r^2}(\alpha)=\frac{1-r^2}{1+r^2}.
-\end{aligned}
+ Xu=0,\qquad u_0,u_1\in C^\infty(S^gM).
 \]
-On an open arc of smoothness in $\Kset_g$, both $P_r*\sigma_x$
-and its radial derivative tend locally uniformly to $\sigma_x$
-and $Vq$, respectively. For the derivative use
-$r\partial_r(P_r*\sigma_x)=P_r*(|D_\theta|\sigma_x)$ and
-\eqref{eq:poisson}. For either distribution, cut off its smooth
-part near a smaller arc. Away from the diagonal every angular
-derivative of the kernel is $O(1-r)$.
-
-If the density vanished at a point of $\Kset_g$, it would vanish
-all along its orbit by invariance. At each such point $(x,\theta)$,
+Then
 \[
- -Vq(x,\theta)=\lim_{r\uparrow1}\frac{(P_r*\sigma_x)(\theta)}{1-r}
- \geq\lim_{r\uparrow1}\frac{1+r}{1+r^2}=1.
+ \operatorname{sing\,supp}u\cap\Kset_g=\varnothing.
 \]
-Thus the solution $\JacobiScalar{\dd q_z}(t)=Vq(z_t)$ of
-\eqref{eq:jac} is everywhere at most $-1$, contradicting
-Lemma~\ref{lem:jacobi-sign} (Figure~\ref{fig:poisson}).
+In particular, $u\in C^\infty(\Kset_g)$.}
+\end{theorem}
 
-On a nonorientable surface take the connected orientation double
-cover with the lifted metric. Average a test over the two lifts
-of each vector to lift a probability. Both the flow and reversal
-permute the sheets over the image point, and the total area doubles.
-The lifted measure satisfies the same hypotheses. The conjugate
-region lifts exactly, so smoothness and positivity descend.
-Since $\Kset_g$ is open, strict positivity there implies the
-claimed support inclusion.
-\end{proof}
+\Reviewed{Since $F_0=1$ and $F_1=0$, Theorem~\ref{thm:blp-regularity}
+yields $F\in C^\infty(\Kset_g)$. Consequently, $\sigma=\Real F$ admits
+a smooth nonnegative density with respect to $\LiouvilleProb g$ on
+$\Kset_g$, which we also denote by $\sigma$.}
 
-\begin{figure}[!htb]
-\centering
-\input{figures/poisson}
-\caption{The two signs in the positivity argument. On the left,
-$1-r^2$ illustrates the Poisson mean at a zero of
-$1-\cos(2\theta)$. The universal lower bound has slope $-1$
-at $r=1$. On the right, for $K=1$, the solution $j=\sin t$
-vanishes at $0,\pi$ while $\JacobiScalar\xi(t)=-\cos t$ changes sign.}
-\label{fig:poisson}
-\end{figure}
+\Reviewed{To exploit this regularity, we must first ensure that $\sigma$
+does not vanish identically on $\Kset_g$.}
 
-\ifdim\dimexpr\pagegoal-\pagetotal\relax<10\baselineskip\newpage\fi
-\subsection{Projection rigidity}\label{sec:projection-rigidity}
-
-\begin{lemma}[Vanishing of the differential at an isolated return]\label{lem:isolated-differential}
-Let $h$ be a smooth flow-invariant function on $\Kset_g$.
-If $z\in\Kset_g$ is periodic and isolated at some marked period,
-then $\dd h_z=0$.
+\begin{lemma}\label{lem:meets}
+\Reviewed{Under the assumptions of Proposition~\ref{prop:conjugate}, we have
+\[
+ \supp\sigma\cap\Kset_g\ne\varnothing.
+\]}
 \end{lemma}
 \begin{proof}
-It suffices to consider real $h$. Let $T$ be the primitive period
-of $z$ and let $mT$ be a marked period at which $z$ is isolated.
-For a nondegenerate return the conclusion follows directly on a
-transverse disk. Let $\ReturnMap$ be the first return map. The
-restriction $a$ of $h$ satisfies
+Suppose $\supp\sigma\cap\Kset_g=\varnothing$.
+Let $q=\Imag F$.
+By \eqref{eq:one-sided}, $(Vq)_k=|k|\sigma_k$ since $V$
+acts on mode $k$ by $ik$. With the circle Poisson kernel
+$P_r(\theta)=(1-r^2)/(1-2r\cos\theta+r^2)$ we thus have
 \[
- a\circ\ReturnMap^m=a,\qquad \dd a_z(D_z\ReturnMap^m-I)=0.
+ \frac{P_r*\sigma-\sigma}{1-r}\longrightarrow -Vq
+ \quad\text{in distributions as } r\uparrow1.
 \]
-Invertibility of $D_z\ReturnMap^m-I$ gives $\dd a_z=0$, and $Xh=0$
-gives the remaining direction.
+Indeed the multipliers $(r^{|k|}-1)/(1-r)$ converge to $-|k|$
+and are bounded in absolute value by $|k|$. Fiber convolution
+uses normalized angle. Since $P_r\ge(1-r)/(1+r)$, positivity
+and $\sigma_0=1$ give $P_r*\sigma\ge(1-r)/(1+r)$ as distributions.
+Testing on nonnegative functions supported in $\Kset_g$ and
+passing to the limit gives $Vq\le-1/2$ pointwise there.
 
-For an isolated return, solve on $\Kset_g$
+Since $Xq=0$ on this invariant set, the commutator identity
+$[X,[X,V]]=-(K_g\circ\pi)V$ \cite[Lemma~3.5.5]{PSU} gives
 \[
- \ContactForm(Y)=0,\qquad \iota_Y\dd\ContactForm=\dd h.
+ X^2(Vq)=[X,[X,V]]q=-(K_g\circ\pi)Vq .
 \]
-There is a unique smooth solution because $Xh=0$ and
-$\dd\ContactForm$ is nondegenerate on $\ker\ContactForm$.
-The flow preserves both $\ContactForm$ and $h$, so uniqueness
-makes $Y$ invariant. If $Y_z\ne0$, the short integral curve of $Y$
-through $z$ is transverse to $X$ and fixed pointwise by
-$\FlowSymbol_{mT}$. This contradicts isolation at $mT$ in
-Definition~\ref{def:isolation}. Hence $Y_z=0$ and $\dd h_z=0$.
+Thus along any orbit in $\Kset_g$
+the function $w(t)=Vq(\geoflow gt z)$ solves \eqref{eq:scalar-jacobi}.
+For a nonzero solution $j$ vanishing at conjugate times $a<b$,
+constancy of the Wronskian gives
+\[
+ 0=[j/w]_a^b=(j'w-jw')\int_a^b w(t)^{-2}\,\dd t .
+\]
+Hence $j$ would be a multiple of the nowhere vanishing $w$,
+a contradiction.
 \end{proof}
+
+\subsection{From a periodic return to global constancy}
+\Reviewed{By Theorem~\ref{thm:blp-regularity} and Lemma~\ref{lem:meets},
+the measure $\sigma$ admits a smooth, strictly positive density on some
+nonempty open set $U\subset\Kset_g$. In particular, $U\subset\supp\sigma$.}
+
+\Reviewed{The support condition \eqref{eq:periodic-support} allows us to
+exploit the nondegeneracy of periodic orbits to show that $F$ is constant
+on a nonempty open set. To conclude that $\sigma=\LiouvilleProb g$, we
+need to propagate this local constancy to the entire unit tangent bundle.
+This is where the absence of negative Fourier modes in
+\eqref{eq:one-sided} plays a crucial role.}
 
 \begin{lemma}[Propagation of local constancy]\label{lem:propagation}
-Let $M$ be oriented. Suppose $u\in\dif(S^gM)$ is flow-invariant and
-$u_k=0$ for $k<0$. If $u=c$ on a nonempty open set, then $u=c$
-on $S^gM$.
+\Reviewed{Let $(M,g)$ be a connected oriented Riemannian surface and let
+$u\in\dif(S^gM)$ satisfy
+\[
+ Xu=0,\qquad u_k=0\quad\text{for every }k<0.
+\]
+Suppose that there exist a nonempty open set $U\subset S^gM$ and a
+constant $c\in\mathbb C$ such that
+\[
+ u\equiv c\quad\text{on }U.
+\]
+Then $u\equiv c$ on $S^gM$.}
 \end{lemma}
 \begin{proof}
 Let $W$ be the open set on which $u-c$ vanishes locally.
@@ -518,128 +232,33 @@ Rotations and geodesic segments connect any two points of the unit
 tangent bundle since $M$ is connected. Hence $W=S^gM$.
 \end{proof}
 
-On a nonorientable surface we take the Fourier modes on the
-orientation double cover. Reversing the orientation interchanges
-the orders $1$ and $-1$, so the simultaneous vanishing of these
-two modes is intrinsic.
+\Reviewed{We are now ready to prove Proposition~\ref{prop:conjugate}.
+In view of Lemma~\ref{lem:propagation} and the normalization $F_0=1$,
+it suffices to show that $F$ is constant on some nonempty open subset
+of $\Kset_g$.}
 
-\begin{proposition}[Determination by the lowest Fourier modes]\label{prop:lowest-modes}
-Let $g\in\Met^\infty(M)$. Suppose that there exists a nonempty open
-subset $U\subseteq\Kset_g$ in which periodic vectors isolated at some
-marked period are dense. The marked period may depend on the vector
-\textup{(Definition~\ref{def:isolation})}.
+\begin{proof}[Proof of Proposition~\ref{prop:conjugate}]
+By Lemma~\ref{lem:meets} the smooth nonnegative density is positive
+on some nonempty open set in the conjugate region. Its projection
+to the original unit bundle contains an open ball $U$ in the
+support of the original measure. By \eqref{eq:periodic-support}
+nondegenerate periodic vectors are dense in $U$.
 
-Let $u\in\dif(S^gM)$ be a flow-invariant distribution satisfying
-\[
- u_{-1}=u_0=u_1=0.
-\]
-Then $u=0$. In particular, every flow-invariant distribution
-symmetric under velocity reversal is uniquely determined by its
-projection onto $M$, and $\AreaLifts_g=\{\LiouvilleProb g\}$.
-\end{proposition}
-\begin{proof}
-It suffices to consider real $u$, since the vanishing of the modes
-of orders $0,\pm1$ passes to the real and imaginary parts.
-On a nonorientable surface pull back the scalar distribution to the
-connected orientation double cover by the local isometry. In either
-case put
-\[
- F=\sum_{k>0}u_k,\qquad u=F+\overline F.
-\]
-By \eqref{eq:mode-recurrence}, $XF=0$. Indeed, the equations at
-positive orders are unchanged since $u_0=0$, and the equation
-at zero holds since $u_1=0$. By
-Proposition~\ref{prop:smooth}~\ref{item:joint-smooth}, $F$ is smooth
-on the conjugate region, lifted to the cover when necessary.
+Any smooth invariant function $f$ on the original conjugate region
+is constant on $U$. At each such periodic vector $z$, invariance
+on a transverse disk gives $\dd f_z(D_z\ReturnMap-I)=0$ there.
+Invertibility and $Xf=0$ give $\dd f_z=0$, hence $\dd f=0$ on $U$
+by density.
 
-If $M$ is oriented,
-Lemma~\ref{lem:isolated-differential} gives $\dd F=0$ on a dense
-subset of $U$, hence throughout $U$. Thus $F$ is constant on a
-nonempty connected open subset of $U$.
+Apply this to $F$ in the oriented case. Otherwise take $U$ evenly
+covered. The sum and product of the two values of $F$ over each
+vector descend to smooth invariant functions, since the flow
+maps fibers of the covering bijectively to fibers. Both are constant
+on $U$. Each continuous branch therefore takes values in a fixed
+set of at most two roots and is constant. No information on the
+doubled return is needed.
 
-If $M$ is nonorientable, write $F^{(1)},F^{(2)}$ for the two local
-values of $F$ above a point of $\Kset_g$. Their sum and product
-descend to smooth invariant functions on $\Kset_g$ because the
-flow maps each pair of lifts to the corresponding pair of lifts.
-Lemma~\ref{lem:isolated-differential} and density again show that
-both differentials vanish on $U$. On a connected evenly covered
-open box in $U$ the sum and product are constant. The unordered
-pair of roots of the resulting quadratic is fixed, so continuity
-makes each branch constant. This uses isolation at the marked
-period downstairs and requires no isolation at twice that period.
-
-In both cases Lemma~\ref{lem:propagation} makes $F$ constant on
-the entire oriented unit tangent bundle under consideration.
-Its zeroth mode is zero, so $F=0$. It follows that $u=0$, also
-after descent.
-
-Applying this to a difference shows that the modes of orders
-$0,\pm1$ determine every invariant distribution. Equal projections
-give equal zeroth modes, and reversal symmetry annihilates both
-first modes by the test identities in the proof of
-Lemma~\ref{lem:lift-modes}. On the orientation cover these identities
-apply to the lifts, whose projections agree by averaging base tests
-over the two sheets. In particular, for $\sigma\in\AreaLifts_g$,
-the invariant distribution $\sigma-\LiouvilleProb g$ has zero
-projection and is symmetric under velocity reversal. It therefore
-vanishes, giving $\AreaLifts_g=\{\LiouvilleProb g\}$.
-\end{proof}
-
-On $S^2$ and $\mathbb{RP}^2$ no dynamical hypothesis is needed.
-Indeed, if the positive part $F$ above is nonzero, let $k>0$ be
-its lowest order. Then \eqref{eq:mode-recurrence} gives
-$\ShiftDown F_k=0$. In the isothermal coordinates of
-Section~\ref{sec:fiberwise-fourier}, writing $F_k=a_k e^{ik\theta}$,
-we have \cite[Lemma~6.1.8]{PSU}
-\[
- \ShiftDown F_k=e^{-(k+1)l}\bar\partial(e^{kl}a_k)e^{i(k-1)\theta}.
-\]
-Thus $e^{kl}a_k\,(\dd\zeta)^k$ is a holomorphic differential.
-On the Riemann sphere there are no nonzero holomorphic differentials
-of positive order \cite[proof of Lemma~5.2]{BLP}. For the projective
-plane apply the same argument on the orientation cover.
-
-\ifdim\dimexpr\pagegoal-\pagetotal\relax<10\baselineskip\newpage\fi
-\begin{corollary}[Generic projection rigidity]\label{cor:conj}
-Let $g\in\BaseSet\cap\Conj$. Then nondegenerate periodic vectors
-are dense in $\Kset_g$. In particular, the hypothesis of
-Proposition~\ref{prop:lowest-modes} holds with $U=\Kset_g$.
-Moreover, $\LiouvilleProb g$ belongs to the
-closed convex hull of the probabilities $\symorb\gamma$ of
-nondegenerate closed geodesics.
-\end{corollary}
-\begin{proof}
-Take $\sigma$ from Proposition~\ref{prop:base}.
-By Proposition~\ref{prop:positivity} and \eqref{eq:periodic-support},
-\[
- \Kset_g\subseteq\supp\sigma\subseteq\NondegClosure g.
-\]
-Since $\Kset_g$ is nonempty and open, the nondegenerate periodic
-vectors in $\Kset_g$ are dense there. Each is isolated at its
-primitive period by Lemma~\ref{lem:persistence}(i). Thus
-Proposition~\ref{prop:lowest-modes} applies with $U=\Kset_g$ and gives
-$\sigma=\LiouvilleProb g$. The convex hull assertion follows from
-the choice of $\sigma$.
-\end{proof}
-
-\begin{proof}[Proof of Theorem~\ref{thm:rigidity}]
-By the definition of $\CommonSet$ in \eqref{eq:residual}, every
-factor $\Conj\cup\OrbitOpen n$ contains $\Conj$, so
-\[
- \CommonSet\cap\Conj=\BaseSet\cap\Conj.
-\]
-Fix $g$ in this intersection. By Corollary~\ref{cor:conj}, the
-isolation hypothesis holds on $\Kset_g$. Proposition~\ref{prop:lowest-modes}
-therefore shows that every even flow-invariant distribution is
-determined by its projection and that
-$\AreaLifts_g=\{\LiouvilleProb g\}$.
-
-Finally, let $\sigma_n\in\Iev_g$ satisfy
-$\pi\push\sigma_n\weak\AreaProbElement g$. By
-Lemma~\ref{lem:weak-compactness}, every subsequence has a further
-weakly convergent subsequence. Its limit is even and flow-invariant
-and projects to $\AreaProbElement g$ by Lemma~\ref{lem:closed-graph}.
-It therefore belongs to $\AreaLifts_g$ and equals $\LiouvilleProb g$.
-Uniqueness of the subsequential limit gives
-$\sigma_n\weak\LiouvilleProb g$.
+In either case Lemma~\ref{lem:propagation} makes $F$ constant
+everywhere. Its zeroth mode is one, so taking real parts and,
+if necessary, projecting down proves the result.
 \end{proof}

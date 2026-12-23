@@ -10,6 +10,7 @@
 
 \usepackage[letterpaper,hmargin=1.13in,vmargin=1in,headheight=14pt,footskip=28pt]{geometry}
 \usepackage{amsmath,amssymb,mathtools}
+\usepackage{mathrsfs}
 \usepackage{enumitem}
 \usepackage{microtype}
 \usepackage{xcolor}
@@ -28,6 +29,7 @@
 }
 
 \newtheorem{theorem}{Theorem}[section]
+\newtheorem{conjecture}[theorem]{Conjecture}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem*{claim}{Claim}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -58,26 +60,17 @@
 
 \begin{document}
 
-
 \begin{abstract}
-On a closed surface we construct a dense $G_\delta$ set of smooth
-metrics whose intersection with every conformal class is dense in
-that class. For each metric in this set there is a sequence of
-oriented closed geodesics whose arclength measures, summed and
-divided by the total length, converge to Liouville probability
-on the unit tangent bundle. We derive a
-smooth closing lemma and distinguish several ways of prescribing the
-initial vector.
-
-In the presence of conjugate points we prove a fixed-metric
-criterion for an even invariant distribution to be determined by
-its projection. The proof combines the Jacobi equation with one-sided
-Fourier series. In the absence of conjugate points we compare the
-actual crossing rate of two geodesics with the intersection of their
-endpoint currents. For every metric in the interior of this second
-region relative to its conformal class, individual oriented periodic
-probabilities approximate Liouville probability. Generically there
-they approximate every even invariant probability.
+We prove that on every closed connected surface, for a $C^\infty$-generic
+Riemannian metric, there exists a sequence of oriented closed geodesics
+equidistributed with respect to the Liouville measure on the unit tangent
+bundle. Moreover, this genericity holds simultaneously within every
+prescribed conformal class. As an application, we establish the $C^\infty$
+closing lemma for geodesic flows on closed surfaces, showing that any
+prescribed initial unit tangent vector can be made periodic by an
+arbitrarily small smooth perturbation of the metric. We also obtain a
+conformal closing lemma for a generic set of initial rays in every
+prescribed conformal class.
 \end{abstract}
 
 \maketitle
@@ -101,4 +94,6 @@ they approximate every even invariant probability.
 
 \clearpage
 \input{references}
+\bibliographystyle{alpha-links}
+\bibliography{references}
 \end{document}

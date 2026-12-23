@@ -1,34 +1,92 @@
-\section{Equidistribution and the closing lemma}\label{sec:closing}
+\section{Equidistribution and closing}\label{sec:closing}
+\Reviewed{In this section we prove Theorems~\ref{thm:main} and
+\ref{cor:closing-lemma}. We first combine Propositions~\ref{prop:conjugate}
+and~\ref{prop:interior} to obtain $\LiouvilleProb g\in\OrbitHull g$
+for a dense $G_\delta$ set of metrics whose intersection with every
+conformal class is also dense in that class. We then construct the
+equidistributing sequence of closed geodesics required in
+Theorem~\ref{thm:main}. Finally, we use the density of periodic
+vectors, which follows from \eqref{eq:prefix} and the full support of
+$\LiouvilleProb g$, to prove the closing lemma.}
 
-With the common set of metrics from Proposition~\ref{prop:common}
-we first pass from a convex hull of orbit probabilities to a
-sequence of actual geodesics. To close a prescribed ray in a
-conformal class we shall need a separate local perturbation.
+\subsection{One generic set for all conformal classes}\label{sec:generic-set}
+\Reviewed{Choose a sequence $(\psi_j)_{j\ge1}$ that is dense in the unit
+ball of $C(\Rays,\R)$ with respect to the uniform norm. For
+$p,q\in\Prob(\Rays)$, define
+\[
+ d(p,q)=\sum_{j\ge1}2^{-j}|p(\psi_j)-q(\psi_j)|.
+\]
+This distance metrizes weak convergence. Moreover, for any convex
+combination $\sum_{i=1}^N a_ip_i$ of probability measures, the
+triangle inequality gives}
+\[\Reviewed{
+ d\left(\sum_{i=1}^N a_ip_i,q\right)
+ \leq\sum_{i=1}^N a_i d(p_i,q).}
+\]
+
+\Reviewed{For each $n\ge1$, let $\OrbitOpen n$ be the set of metrics
+$g\in\Met^\infty(M)$ for which there exist finitely many
+nondegenerate primitive closed $g$-geodesics $\gamma_1,\ldots,\gamma_N$
+and positive real numbers $a_1,\ldots,a_N$ satisfying}
+\[\Reviewed{
+ \sum_{i=1}^N a_i=1,\qquad
+ d\left(\sum_{i=1}^N a_i\symorb{\gamma_i},\LiouvilleProb g\right)
+ <\frac1n.}
+\]
+
+\begin{lemma}\label{lem:generic}
+\Reviewed{For each $n\ge1$, the set $\OrbitOpen n$ is open and dense in
+$\Met^\infty(M)$. Moreover, for every conformal class $\ConfClass g$,
+the set $\OrbitOpen n\cap\ConfClass g$ is open and dense in $\ConfClass g$.}
+\end{lemma}
+\begin{proof}
+Openness follows by continuing the finitely many orbits with
+their weights fixed, using Lemma~\ref{lem:persistence} and continuity
+of Liouville probability. Let $W$ be nonempty and relatively open
+in a conformal class. If it contains a metric with conjugate points,
+openness of that condition and Proposition~\ref{prop:admissibility}
+give such a $g\in W\cap\BaseSet$. Then
+$\LiouvilleProb g\in\OrbitHull g$ by Proposition~\ref{prop:conjugate}.
+Otherwise every $g\in W$ lies in $\IntN g$ and the same conclusion
+follows from Proposition~\ref{prop:interior}.
+
+In either case choose a finite convex combination at $g$ with
+error strictly less than $1/n$. Merge repeated curves, including
+reversals. By Lemma~\ref{lem:simultaneous} a conformal perturbation
+within $W$ makes these curves nondegenerate without changing their
+orbit probabilities on $\Rays$. The strict bound persists for the
+new Liouville probability if the perturbation is small enough.
+\end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:main}]
-Proposition~\ref{prop:common} gives the required density of
-$\CommonSet$ in the full space and in every conformal class.
-For $g\in\CommonSet$, Corollary~\ref{cor:conj} and
-Theorem~\ref{thm:individual} put $\LiouvilleProb g$ in the closed
-convex hull of the oriented primitive periodic probabilities. In
-the conjugate case use both orientations of each symmetrized orbit.
+Put $\CommonSet=\bigcap_{n\ge1}\OrbitOpen n$. By
+Lemma~\ref{lem:generic} each factor is also dense in the ambient
+space, since every metric lies in a conformal class. Baire's
+theorem gives both density assertions. For $g\in\CommonSet$,
+\eqref{eq:orbits} puts $\LiouvilleProb g$ in the closed convex
+hull of the oriented primitive orbit probabilities by using both
+orientations with equal weights.
 
-Use a summable weighted sum of absolute differences on a dense
-sequence in the unit ball of continuous tests to measure weak
-approximation. For each $k\ge1$ choose a finite block with
+For each $k\ge1$ choose a finite block with
 length-weighted average within $1/k$ of $\LiouvilleProb g$.
 Indeed, given a finite convex combination with coefficients $a_i$
 and lengths $L_i$, taking $\lfloor na_i/L_i\rfloor$ copies of
-each orbit approximates that combination as $n\to\infty$. Let $b_k$
-be the total length of the block. Repeat each block at least
+each orbit gives length fractions
+\[
+ \frac{L_i\lfloor na_i/L_i\rfloor}
+      {\sum_j L_j\lfloor na_j/L_j\rfloor}\longrightarrow a_i.
+\]
+Choose all these blocks first and let $b_k$ be the length of
+the $k$-th block. Repeat each block at least
 once and sufficiently often that the cumulative length after
-stage $k$ is at least $k(1+b_{k+1})$. Completed blocks converge in
-average by splitting off any fixed initial part. An incomplete
-block at stage $k+1$ contributes a fraction at most $1/k$.
+stage $k$ is at least $k(1+b_{k+1})$. At block endpoints the error is bounded by the
+length-weighted average of the block errors by convexity of $d$.
+It tends to zero since any fixed initial part has vanishing weight. An incomplete
+block at stage $k+1$ contributes a fraction at most $1/k$
+of the total length and changes the average by at most $2/k$
+in $d$.
 This gives convergence along all prefixes, and symmetrization
 preserves the limit.
 \end{proof}
 
-\input{sections/closing/jets}
 \input{sections/closing/rays}
-\input{sections/closing/examples}

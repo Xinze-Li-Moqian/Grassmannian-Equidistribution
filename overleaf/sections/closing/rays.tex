@@ -1,25 +1,42 @@
-\subsection{Local perturbations of a periodic orbit}\label{sec:periods}
+\subsection{Closing a prescribed ray}
+\Reviewed{By Theorem~\ref{thm:main}, periodic rays are dense in $\Rays$
+for every $g\in\CommonSet$. To prove the conformal closing assertion
+in Theorem~\ref{cor:closing-lemma}, we need to make a prescribed initial
+vector periodic. We first consider its positive ray. The following
+lemma shows that, given a periodic ray for $h$, every sufficiently
+nearby ray can be made periodic by a small conformal perturbation of $h$.}
+
 \begin{lemma}\label{lem:move}
-Let $d\in\Rays$ be periodic for $h$, of primitive period $T$.
-There exist smooth functions $u_1,u_2$ on $M$ such that for
-$h_b=e^{2(b_1u_1+b_2u_2)}h$ the map
+\Reviewed{Let $d_0\in\Rays$ be a periodic ray for $h$, with primitive
+period $T$. There exist smooth functions $u_1,u_2$ on $M$ such that,
+writing $h_b=e^{2(b_1u_1+b_2u_2)}h$ for $b=(b_1,b_2)\in\R^2$,
+the following hold.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item For each $d\in\Rays$, define
 \[
- (b_1,b_2,t)\longmapsto
- \raymap{h_b}\circ\geoflow{h_b}{t}\circ(\raymap{h_b})^{-1}(d)
+ \begin{aligned}
+ F_d:\R^2\times(0,\infty)&\longrightarrow\Rays,\\
+ (b,t)&\longmapsto
+ \raymap{h_b}\circ\geoflow{h_b}{t}\circ(\raymap{h_b})^{-1}(d).
+ \end{aligned}
 \]
-has rank three at $(0,0,T)$.
-The functions can be supported away from a prescribed closed
-set $P$ as in the introduction. In particular every sufficiently
-nearby ray can be made periodic by a conformal change tending to
-zero with the displacement of the ray.
+Then $F_{d_0}$ has rank three at $(0,T)$.
+\item There exist a neighborhood $U$ of $d_0$ in $\Rays$ and smooth
+maps $b:U\to\R^2$ and $\tau:U\to(0,\infty)$ satisfying $b(d_0)=0$,
+$\tau(d_0)=T$, and
+\[
+ F_d\bigl(b(d),\tau(d)\bigr)=d
+ \qquad\text{for every }d\in U.
+\]
+In particular, each $d\in U$ is periodic for $h_{b(d)}$, and
+$h_{b(d)}\to h$ in $C^\infty$ as $d\to d_0$.
+\end{enumerate}}
 \end{lemma}
 \begin{proof}
 Write $\gamma$ for the unit-speed geodesic through the
-$h$-unit representative of $d$. As in the proof of
-Proposition~\ref{prop:admissibility}
-(Part~\ref{part:admissibility-dense}, Step~\ref{step:remove-degeneracy}),
-take a short isolated arc
-of the orbit away from $P$ and the initial point. Use arclength and
+$h$-unit representative of $d_0$. Choose a short embedded
+subarc disjoint from the rest of the orbit and the initial point
+as in Lemma~\ref{lem:simultaneous}. Use arclength and
 normal coordinates $(s,r)$ there. For two smooth functions
 $\rho_i$ supported inside the arc, put
 $u_i=r\chi(r)\rho_i(s)$ with $\chi=1$ near zero and extend by
@@ -32,8 +49,10 @@ direction, are the pairs $(j_i(T),j_i'(T))$ where
 \]
 Indeed the variation of the connection on $(v,v)$ is
 $2\dd u_i(v)v-\nabla u_i$. The functions vanish along the orbit
-and their normal derivatives give the forcing. A parallel normal
-on the parameter interval suffices.
+and their normal derivatives give the forcing. Use a parallel normal
+on the parameter interval, choosing the sign of $r$ accordingly.
+The possible sign change on return acts on both columns by the
+same invertible map.
 
 If $A(t,s)$ is the homogeneous solution matrix, these columns
 are the integrals of $A(T,s)e_2\rho_i(s)$. The vector
@@ -41,12 +60,12 @@ $A(T,s)e_2$ and its derivative $-A(T,s)e_1$ are independent.
 Choose unit-integral bumps near two sufficiently close distinct
 times so that the two columns are independent. Varying $T$
 supplies the third direction. The implicit function theorem,
-with unknowns $b_1,b_2$ and time, now closes every nearby
-initial ray for a metric arbitrarily close to $h$ as the
-ray tends to $d$.
+applied to the difference in local coordinates between the
+returning ray and the initial ray, solves for $b_1,b_2,t$ as
+functions of the initial ray near $d_0$. The parameters converge to
+$(0,0,T)$ as the ray tends to $d_0$.
 \end{proof}
 
-\subsection{Prescribed initial rays}
 \begin{proof}[Proof of Theorem~\ref{cor:closing-lemma}]
 Full support of $\LiouvilleProb g$ and Theorem~\ref{thm:main}
 give density of periodic vectors for each $g\in\CommonSet$.
@@ -58,21 +77,19 @@ For unrestricted metric perturbations choose diffeomorphisms
 $F_j\to\id$ as in Figure~\ref{fig:closing} with $F_j(x)=x_j$ and $D_xF_j v=v_j$. In a
 coordinate ball add to the identity a small affine correction
 times a cutoff equal to one near $x$. Then $g_j=F_j^*h_j\to g$
-and $z$ is a unit periodic vector for $g_j$. The same construction
-works simultaneously at finitely many distinct base points by
-using disjoint balls. Even two independent velocities at one
-point can be prescribed. Choose two periodic arcs close to the
-given transverse arcs for the same $h_j$. They meet near $x$,
-and at their crossing the two velocities determine the required
-linear map. The pullback need not preserve the prescribed
-conformal class.
+and $z$ is a unit periodic vector for $g_j$. The pullback need not preserve the conformal class.
 
 \begin{figure}[!htb]
 \centering
 \input{figures/closing}
-\caption{Moving an initial vector by a prescribed first jet.
-The pullback turns the nearby periodic vector into the specified
-one with its original norm.}
+\caption[Closing a prescribed initial vector by pulling back the metric]{%
+\Reviewed{Closing a prescribed initial vector by pulling back the metric.
+\textbf{(a)} A diffeomorphism $F_j$ close to the identity sends $x$ to
+$x_j$ and maps the prescribed tangent vector $v$ to $v_j$ via its
+differential. \textbf{(b)} For the pullback metric $g_j=F_j^*h_j$,
+the tangent map $TF_j$ conjugates the two geodesic flows. Thus the
+periodicity of $z_j=(x_j,v_j)$ for $h_j$ implies the periodicity of
+$z=(x,v)$ for $g_j$ with the same period $T_j$.}}
 \label{fig:closing}
 \end{figure}
 
@@ -95,41 +112,4 @@ representative of the ray at $x$, set $g_j=h_j/(h_j)_x(v,v)$.
 This constant rescaling preserves periodicity and makes the
 prescribed vector unit. We still have $g_j\in\ConfClass{g_0}$
 and $g_j\to g$ smoothly.
-\end{proof}
-
-\begin{corollary}\label{cor:transversal}
-For every $\ConfClass{g}\in\Conf(M)$ the same set
-$\ClosingRays{g}$ meets every smooth embedded surface
-in $\Rays$ in a residual subset of that surface. For
-$M=S^2,\mathbb{RP}^2$ or $\mathbb T^2$, every prescribed vector
-admits exact closing in its conformal class.
-\end{corollary}
-\begin{proof}
-On each open patch of the surface we can make some ray
-transverse to the patch for the flow of a metric in $W$.
-Indeed, for a fixed $h\in W$ the plane spanned by $X_h,V$
-cannot be tangent throughout a patch, since $[V,X_h]$ lies
-outside the plane. At a point of disagreement, if $X_h$ is
-tangent then $V$ is transverse. A conformal change to $e^{2u}h$
-replaces the ray field by
-$e^{-u}(X_h+\dd u(N)V)$ with $N$ the positive unit normal
-to the direction in a local frame. A small change in the normal
-derivative suffices. Transversality persists, so take a nearby
-metric in $W$ with dense periodic vectors. A periodic orbit
-in the resulting flow box meets the patch. This proves relative
-density of $U_W$, and openness was proved above.
-
-By uniformization a sphere has a round representative in the
-class, and its rotations act transitively on rays, with local
-sections. On the orientation cover of $\mathbb{RP}^2$ the
-fixed-point-free antiholomorphic involution is conjugate to the
-antipodal map. Indeed, moving an exchanged pair to $0,\infty$
-gives $z\mapsto c/\bar z$ with $c<0$, and scaling gives $c=-1$.
-The rotations descend. Thus in both cases near-identity conformal
-maps send the prescribed ray to a nearby periodic ray. On a torus
-choose a flat representative and its parallel frame. The rays at
-the prescribed angle form an embedded surface. By the first part
-there are arbitrarily close exactly closable rays on this surface,
-and translations move the prescribed ray to them. In each case
-pull back the witnessing metrics and rescale as above.
 \end{proof}

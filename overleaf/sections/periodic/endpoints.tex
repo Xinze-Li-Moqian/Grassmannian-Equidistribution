@@ -1,28 +1,11 @@
-\subsection{Geodesic currents and endpoint geometry}\label{sec:currents}
-
-In this subsection and the next, assume $g\in\Noc$ and $\chi(M)<0$.
-We use the auxiliary hyperbolic metric of Definition~\ref{def:currents}.
-
-\subsubsection{The endpoint map}\label{sec:endpoint}
-\begin{lemma}\label{lem:ends}
-Each oriented $g$-line upstairs has an ordered pair of distinct
-ideal endpoints. The pair depends continuously on the initial
-vector and on $g$ in $\Noc$. Two distinct unoriented $g$-lines
-intersect if and only if their endpoints alternate on the ideal
-circle. In that case they cross once, transversely.
+\begin{lemma}[Ideal endpoints]\label{lem:ends}
+\Reviewed{Every oriented $\widetilde g$-line has an ordered pair of
+distinct ideal endpoints $(\xi^-,\xi^+)\in S^1_\infty\times S^1_\infty$.
+The pair depends continuously on the initial vector and on the
+metric $g$ within $\Noc$.}
 \end{lemma}
-
-\begin{figure}[!htb]
-\centering
-\input{figures/endpoints}
-\caption{A minimizing line and its auxiliary hyperbolic line in
-the disk. The alternating pairs in (b) force a crossing. In (c)
-the endpoints do not alternate.}
-\label{fig:endpoints}
-\end{figure}
-
 \begin{proof}
-The auxiliary length of a $g$-segment is at most a constant $L$
+For the auxiliary hyperbolic metric, the length of any $g$-segment is at most a constant $L$
 times the auxiliary distance of its endpoints. This holds locally
 uniformly in $g$ by metric comparison and minimization.
 Use normal coordinates $(r,u)$ about the auxiliary line through
@@ -44,11 +27,26 @@ parameters. Distinct hyperbolic rays from the same point separate,
 so the limiting endpoint is unique. The two ends of a complete
 $g$-line differ, as otherwise points arbitrarily far out on
 opposite rays would remain a bounded distance apart. Exhaustion
-gives the Hausdorff bound for lines as well. The same compactness
-argument with continuously varying initial data and metrics proves
-joint continuity.
+gives the Hausdorff bound for lines as well.
 
-We still have to show that distinct $g$-rays from one point have
+For convergent initial vectors and metrics, the corresponding
+geodesics converge on compact time intervals. The Hausdorff bound
+is uniform along the sequence. Any subsequential limit of the
+auxiliary rays thus stays at bounded Hausdorff distance from the
+limiting $g$-ray. Uniqueness of its endpoint proves continuity
+in each time direction.
+\end{proof}
+
+\begin{lemma}[Intersection criterion]\label{lem:intersection-criterion}
+\Reviewed{Let $\ell_1$ and $\ell_2$ be two distinct unoriented
+$\widetilde g$-lines. Then $\ell_1$ and $\ell_2$ intersect if and
+only if their ideal endpoints alternate on $S^1_\infty$
+(Figure~\ref{fig:endpoints}(b), (c)). In this case, they intersect
+transversely at exactly one point.}
+\end{lemma}
+
+\begin{proof}
+We first show that distinct $g$-rays from one point have
 different endpoints. Otherwise two such rays and their common
 endpoint bound a Jordan domain in the closed disk. An open sector
 between them must stay inside it by uniqueness of segments.
@@ -69,50 +67,5 @@ inequality $(T-1)^3\le(\int_1^T B_0\,\dd t)^2\int_1^T B_0^{-2}\,\dd t$.
 Since $B_0$ is the polar area density, the sector has superlinear
 area, a contradiction. Intersecting distinct lines now have four
 distinct ends and cross only once. Separation in the disk gives
-the assertion about their endpoints.
+the assertion about their endpoints (Figure~\ref{fig:endpoints}).
 \end{proof}
-
-\subsubsection{Continuity and normalization of the associated currents}
-\begin{lemma}\label{lem:J}
-The currents of Definition~\ref{def:endpoint-map} are locally finite. If $g_n\to g$ in $\Noc$ and
-invariant probabilities $m_n\weak m$ under radial identification,
-then $\OrientedMap{g_n}m_n\weak \OrientedMap{g}m$ and $\EndpointMap{g_n}m_n\weak \EndpointMap{g}m$.
-\end{lemma}
-\begin{proof}
-The limit is invariant by Lemma~\ref{lem:closed-graph}.
-For $\varphi\in C_c(\wc^+)$ the auxiliary lines in its support meet a
-common compact ball. All the corresponding lines for $h=g_n,g$
-therefore meet a fixed larger ball. Choose $\kappa\in C_c(\widetilde M)$
-nonnegative and equal to one on this ball and its unit
-neighborhoods for all these metrics. Write $e_h z$ for the
-ordered endpoints through $z$ and put
-\[
- B_h(z)=\int_\R\kappa(\pi\geoflow ht z)\,\dd t,\qquad
- H_h(z)=\frac{\kappa(\pi z)\,\varphi(e_h z)}{\max(1,B_h(z))}.
-\]
-On compact initial sets the time support is uniformly bounded.
-The denominator is constant along a line and equals $B_h\ge2$
-whenever $\varphi(e_hz)\ne0$. Thus $H_h$ integrates to $\varphi(e_hz)$
-along that line. Summing $H_h$ over the lifts of each vector gives
-a continuous function downstairs whose integral against $m_h$
-is $(\OrientedMap{h}m_h)(\varphi)$. The sums are locally finite with a uniform
-finite set of possible terms, and they converge uniformly by
-Lemma~\ref{lem:ends}. This proves both assertions, since $q$ is
-proper.
-\end{proof}
-
-For a primitive oriented class $c$, let $\CountingCurrent{c}^+$ count the
-distinct translates of the ordered endpoints of its axis. The
-stabilizer is infinite cyclic. It acts by translations along
-the auxiliary line, since a reversal of that line would have a
-fixed point. A generator may reverse the transverse orientation.
-A power $c^m$, $m\ge1$, has current $m\CountingCurrent{c}^+$. Write
-$\CountingCurrent c=q\push\CountingCurrent{c}^+$, unchanged if $c$ is inverted.
-A lift of a $g$-geodesic in $c$ has the fixed ends of the
-corresponding deck transformation. Taking one marked period gives
-\begin{equation}\label{eq:normJ}
-  \OrientedMap{g}\posorb\gamma=\frac{\CountingCurrent{c}^+}{\Len g(c)},\qquad
-  \EndpointMap{g}\symorb\gamma=\frac{\CountingCurrent c}{\Len g(c)},\qquad
-  \LiouvilleCurrent g=\EndpointMap{g}\left(\frac{\Liouville g}{2\pi}\right)
-             =\Ar g\,\EndpointMap{g}\LiouvilleProb g .
-\end{equation}

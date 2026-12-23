@@ -1,46 +1,40 @@
+\Reviewed{The realization theorem (Theorem~\ref{thm:width-realization})
+relates the widths to the lengths of closed geodesics, while the Weyl
+law (Theorem~\ref{thm:weyl}) relates their asymptotic behavior to the
+area of $M$. By varying the metric conformally, we use these two
+relations to compare arclength averages along closed geodesics with
+area averages on $M$.}
+
 \begin{definition}[Admissible metrics]\label{def:test-open}
-For $\varphi\in C^\infty(M,\R)$ and $\varepsilon>0$, a smooth
-Riemannian metric $g$ on $M$ is called \emph{$(\varphi,\varepsilon)$-admissible} if
-there exists a primitive closed $g$-geodesic $\gamma$ such that
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
-\item $\gamma$ is nondegenerate at its primitive period.
-\item $\gamma$ satisfies the one-sided estimate
+\Reviewed{Let $\varphi\in C^\infty(M,\R)$ and $\varepsilon>0$. We say that
+a metric $g\in\Met^\infty(M)$ is \emph{$(\varphi,\varepsilon)$-admissible}
+if there exists a nondegenerate primitive closed $g$-geodesic $\gamma$
+satisfying
 \begin{equation}\label{eq:witness}
     \frac{1}{\Len{g}(\gamma)}\int_\gamma \varphi\,\LengthElement{g}
     >
-    \frac{1}{\Ar{g}}\int_M \varphi\,\areaform{g}-\varepsilon .
+    \int_M \varphi\,\AreaProbElement{g}-\varepsilon .
 \end{equation}
-\end{enumerate}
-We denote by
-\[
- \AdmissibleSet{\varphi}{\varepsilon}\subseteq\Met^\infty(M)
-\]
-the set of all $(\varphi,\varepsilon)$-admissible metrics.
-\end{definition}
+We denote the set of all such metrics by $\AdmissibleSet{\varphi}{\varepsilon}$.}
 
-The geodesic may depend on $\varphi$ and $\varepsilon$. To impose
-countably many such conditions on the same metric, we take the
-following intersection.
-
-\begin{notation}\label{not:base-set}
-Fix a countable family $\{\varphi_j\}_{j\ge1}\subset C^\infty(M,\R)$
-dense in $C(M,\R)$ with respect to the uniform norm. Set
+\Reviewed{Fix a countable family $\{\varphi_j\}_{j\ge1}\subset C^\infty(M,\R)$
+uniformly dense in $C(M,\R)$. We define the set of \emph{admissible metrics} by
 \begin{equation}\label{eq:base-set}
  \BaseSet:=\bigcap_{j,n\ge1}\AdmissibleSet{\varphi_j}{1/n}.
-\end{equation}
-\end{notation}
+\end{equation}}
+\end{definition}
+
+\Reviewed{The following proposition establishes the genericity of
+admissible metrics both in the space of all smooth Riemannian metrics
+and within every prescribed conformal class.}
 
 \begin{proposition}[Generic admissibility]\label{prop:admissibility}
-\leavevmode\ifreviewmarks\vadjust{\vbox to 0pt{\kern-2\baselineskip
-  \hbox{\llap{\parbox[t]{\marginparwidth}{\raggedleft
-    \normalfont\sffamily\scriptsize\bfseries\color{red}Review in\\progress}%
-    \hspace{\marginparsep}}}\vss}}\fi
-The following hold.
+\Reviewed{The following hold.
 \begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
 \item $\BaseSet$ is a dense $G_\delta$ subset of $\Met^\infty(M)$.
 \item\label{item:generic-class} For every $\ConfClass{g}\in\Conf(M)$, the intersection
 $\BaseSet\cap\ConfClass{g}$ is a dense $G_\delta$ subset of $\ConfClass{g}$.
-\end{enumerate}
+\end{enumerate}}
 \end{proposition}
 
 \Reviewed{The main difficulty lies in establishing density in~\ref{item:generic-class}. In
@@ -62,7 +56,7 @@ directly along the conformal path
 \[
  g_t=e^{2t\varphi}g\in\ConfClass{g},\qquad 0\leq t\leq b.
 \]
-By combining the Weyl law~\cite{LMN} with the selection principle
+By combining the Weyl law (Theorem~\ref{thm:weyl}) with the selection principle
 of Lemma~\ref{lem:first}, we obtain \eqref{eq:witness} without
 differentiating the widths or perturbing the prescribed path.
 The subsequent perturbation ensuring nondegeneracy is also
@@ -90,65 +84,23 @@ density in the ambient space.}
 
 \smallskip
 \noindent\Reviewed{\ProofPart{part:admissibility-open}{Openness in the ambient space}}
-Let $g\in\AdmissibleSet{\varphi}{\varepsilon}$. We show that there
-exists an open neighborhood $\mathcal U$ of $g$ in $\Met^\infty(M)$
-such that
-\[
- g\in\mathcal U\subseteq\AdmissibleSet{\varphi}{\varepsilon}.
-\]
-Choose $\gamma$ as in Definition~\ref{def:test-open}. By
-Lemma~\ref{lem:persistence}(ii)--(iv) with $m=1$, the orbit
-continues to a closed $h$-geodesic $\gamma_h$ for $h$ in an open
-neighborhood $\mathcal U$ of $g$. It is nondegenerate at its marked
-period, and $\symorb{\gamma_h}\weak\symorb\gamma$ on $\Rays$ as $h\to g$.
-Passing to the primitive orbit preserves nondegeneracy
-(Remark~\ref{rem:iterates}) and leaves the arclength average unchanged.
-By Lemma~\ref{lem:orbit-projection}, testing this convergence against
-$\varphi\circ\pi$ gives convergence of the arclength averages.
-The area averages also converge since $\areaform h/\areaform g\to1$
-uniformly. Thus the strict inequality \eqref{eq:witness} persists,
-and after shrinking $\mathcal U$ we have
-$\mathcal U\subseteq\AdmissibleSet{\varphi}{\varepsilon}$.
+Let $g\in\AdmissibleSet{\varphi}{\varepsilon}$. The witnessing
+orbit persists by Lemma~\ref{lem:persistence}. The arclength average is continuous
+by \eqref{eq:arclength}, and so is the area average,
+so the strict inequality persists.
 
 \smallskip
 \noindent\Reviewed{\ProofPart{part:admissibility-dense}{Density in a prescribed conformal class}}
-Fix $g\in\Met^\infty(M)$ and let $U$ be an arbitrary relatively
-open neighborhood of $g$ in $\ConfClass{g}$. We shall prove that
+Fix a relatively open neighborhood $U$ of $g$ in $\ConfClass g$.
+Choose $b>0$ so that $g_t=e^{2t\varphi}g\in U$ for $0\le t\le b$.
+The continuous functions
 \[
- U\cap\AdmissibleSet{\varphi}{\varepsilon}\neq\varnothing.
+ w_p(t)=\log\frac{\Width p(g_t)}{\sqrt{\Ar{g_t}}}
+                         +\frac{\varepsilon t}{2}
 \]
-
-\smallskip
-\noindent\ProofStep{step:width-endpoints}{Comparison at the endpoints}
-Take $b>0$ so small that $g_t=e^{2t\varphi}g$ belongs to $U$
-for all $t\in[0,b]$. For each integer $p\geq1$,
-Theorem~\ref{thm:widths} gives continuity on $[0,b]$ of
-\[
- w_p(t):=\log\frac{\Width p(g_t)}{\sqrt{\Ar{g_t}}}
-                         +\frac{\varepsilon t}{2}.
-\]
-With $b$ fixed, the Weyl law
-\eqref{eq:weyl} at $g$ and $g_b$ alone gives
-\[
- w_p(b)-w_p(0)
- =\log\frac{\Width p(g_b)/\sqrt{\Ar{g_b}}}{\Width p(g)/\sqrt{\Ar g}}
-   +\frac{\varepsilon b}{2}
- \longrightarrow\frac{\varepsilon b}{2}>0
- \qquad (p\to\infty).
-\]
-Fix $p$ large enough that $w_p(b)>w_p(0)$.
-
-\smallskip
-\noindent\ProofStep{step:critical-representations}{Finite-dimensional critical representations}
-For each $t\in(0,b)$ choose a realization
-\[
- \Width p(g_t)=\sum_{i=1}^N m_i\Len{g_t}(\gamma_i)
-\]
-by distinct primitive closed $g_t$-geodesics with positive integer
-multiplicities (Theorem~\ref{thm:width-realization}). We shall
-represent $w_p(t)$ as a critical value of one of countably many
-smooth functions, allowing the realization to vary arbitrarily
-with $t$.
+satisfy $w_p(b)-w_p(0)\to\varepsilon b/2>0$ by \eqref{eq:weyl}
+at the two endpoints. Fix $p$ with $w_p(b)>w_p(0)$ and prescribe
+one realization from Theorem~\ref{thm:width-realization} at each interior time.
 
 Fix $t$ and subdivide each $\gamma_i$ into $N_i$ nonconstant
 segments of length less than $\inj(M,g_t)$. Write $x_{i,k}$ for
@@ -163,17 +115,8 @@ takes the value $w_p(t)$ at this tuple of vertices. If we move one
 vertex with velocity $\xi$ at fixed $t$, the two incident lengths
 have first variations $\langle v,\xi\rangle_{g_t}$ and
 $-\langle v,\xi\rangle_{g_t}$, where $v$ is the common unit
-tangent (Figure~\ref{fig:vertex-variation}). Both lengths carry
-the same weight $m_i$, so $D_xG(t,x)=0$.
-
-\begin{figure}[!htb]
-\centering
-\input{figures/vertex-variation}
-\caption{A subdivision of $\gamma_i$ (left) and a variation of one
-vertex (right). The dashed segments replace the two incident arcs.
-At $s=0$ their length derivatives cancel.}
-\label{fig:vertex-variation}
-\end{figure}
+tangent. Thus
+$D_xG(t,x)=0$ since both lengths carry the same weight $m_i$.
 
 To see that a countable family suffices, fix a finite atlas of $M$.
 For each choice of $N$, the $m_i$, the $N_i$ and a chart for each
@@ -187,21 +130,7 @@ obtain for each $t\in(0,b)$ a pair $(j,x)$ satisfying
 \[
  w_p(t)=G_j(t,x),\qquad D_xG_j(t,x)=0.
 \]
-The criticality concerns only the vertex variables
-(Figure~\ref{fig:critical-value}).
-
-\begin{figure}[!htb]
-\centering
-\input{figures/critical-value}
-\caption{The same value in two different variations (schematic).
-On the left the metric varies along $g_u$. On the right the metric
-is fixed at $g_t$ and the vertices vary in an arbitrary coordinate
-direction $\xi$. The horizontal tangent concerns only the variation
-of the vertices.}
-\label{fig:critical-value}
-\end{figure}
-
-Prescribe at each $t$ the pair coming from the chosen realization.
+Use the pairs given by our prescribed realizations.
 Since $w_p(b)>w_p(0)$, Lemma~\ref{lem:first} in
 Appendix~\ref{sec:critical-values} gives an interior $t$ at which
 the prescribed pair satisfies $\partial_tG_j(t,x)\geq0$.
@@ -228,92 +157,8 @@ $m_i\Len{g_t}(\gamma_i)$. Since $\partial_tG(t,x)\geq0$,
 \]
 Thus at $h=g_t\in U$ some $\gamma_i$ satisfies \eqref{eq:witness}.
 
-\smallskip
-\noindent\ProofStep{step:remove-degeneracy}{Removal of degeneracy}
-Let $\gamma$ be the selected geodesic, parametrized by arclength,
-and let $T=\Len h(\gamma)$. We shall preserve $\gamma$ and remove
-degeneracy at all multiples of $T$ simultaneously.
-
-Every self-intersection of $\gamma$ is transverse. Equal velocities
-at two distinct times modulo $T$ would contradict primitivity, and
-opposite velocities would force the velocity to vanish at the
-midpoint by time reversal and uniqueness. Thus the corresponding
-pairs of times are isolated in $(\R/T\mathbb Z)^2$. Local
-embeddedness excludes accumulation on the diagonal, so there
-are only finitely many such pairs.
-
-Take Fermi coordinates $(u,r)$ in a neighborhood $U_0$ meeting
-$\gamma$ in a single embedded arc, with $r$ the signed normal
-distance. Choose $\chi\in C_c^\infty(U_0)$ equal to one near a
-point of the arc and extend $a(u,r)=r\chi(u,r)$ by zero outside
-$U_0$ (Figure~\ref{fig:normal-perturbation}). Then $a=0$ along
-$\gamma$ and $\dd a=\dd r$ on a subarc. We use a local conformal
-perturbation that preserves $\gamma$ as a geodesic (cf.~\GroupedCitations{%
-\cite[Lemma~4.1]{IrieDensity}; \cite[Proposition~4.5]{LiStaffa};
-\cite[Lemma~4]{MNS}; \cite[Lemma~2.6, Step~1]{White}}).
-
-\begin{figure}[!htb]
-\centering
-\input{figures/normal-perturbation}
-\caption{The perturbation is supported away from the self-intersections.
-On the green subarc $a^2=r^2$ near the curve, so its first normal
-derivative vanishes and its second normal derivative equals two.}
-\label{fig:normal-perturbation}
-\end{figure}
-
-Set $h_s=e^{2sa^2}h$ for $s\in\R$. Since $a^2$ and $\dd(a^2)$
-vanish along $\gamma$, the connection there is unchanged and
-$\gamma$ remains a unit-speed geodesic of primitive period $T$.
-With $\Delta_h=\operatorname{div}_h\nabla_h$, the conformal
-curvature formula along $\gamma$ gives
-\[
- K_{h_s}=K_h-s\Delta_h(a^2)=K_h-sB,\qquad B=2|\dd a|_h^2.
-\]
-In particular $B\geq0$ everywhere along $\gamma$ and $B>0$ on
-the chosen subarc.
-
-\begin{claim}
-For every integer $m\geq1$, the set
-\[
- \mathcal E_m:=\{s\in\R:\gamma\text{ is degenerate at }mT
-                  \text{ for the metric }h_s\}
-\]
-is at most countable.
-\end{claim}
-\begin{proof}[Proof of the claim]
-Fix $m$. The normal holonomy is independent of $s$ because the
-connection along $\gamma$ is unchanged. Hence by Lemma~\ref{lem:holonomy},
-for each $s\in\mathcal E_m$ we may choose a nonzero solution
-\[
- j_s''+(K_h-sB)j_s=0,\qquad
- (j_s(mT),j_s'(mT))=\epsilon_m(j_s(0),j_s'(0)),
-\]
-where $K_h$ and $B$ are evaluated along $\gamma$ and the sign
-$\epsilon_m\in\{1,-1\}$ is the same for all $s$.
-
-For distinct $s,r\in\mathcal E_m$, the endpoint terms cancel since
-$\epsilon_m^2=1$. Thus
-\[
-\begin{aligned}
- (s-r)\int_0^{mT}B j_sj_r\,\dd t
- &=\int_0^{mT}(j_s''j_r-j_sj_r'')\,\dd t\\
- &=[j_s'j_r-j_sj_r']_0^{mT}=0.
-\end{aligned}
-\]
-It follows that $\sqrt B\,j_s$ and $\sqrt B\,j_r$ are orthogonal in
-$L^2([0,mT])$. If $\sqrt B\,j_s$ vanished in this space, continuity
-would give $j_s=0$ on the subarc where $B>0$. Uniqueness for the
-Jacobi equation would force $j_s\equiv0$, contrary to our choice.
-Thus we have a nonzero orthogonal vector for each $s\in\mathcal E_m$.
-Separability of $L^2([0,mT])$ proves the claim.
-\end{proof}
-
-Choose $s_j\to0$ outside the countable union
-$\bigcup_{m\geq1}\mathcal E_m$. For each $h_{s_j}$ every iterate
-of $\gamma$ is nondegenerate. Since $h_{s_j}\to h$ smoothly in
-$\ConfClass{g}$, we have $h_{s_j}\in U$ for large $j$. The
-arclength average is unchanged and the area average converges
-to that for $h$, so the strict inequality \eqref{eq:witness}
-persists. Thus $h_{s_j}\in U\cap\AdmissibleSet{\varphi}{\varepsilon}$
-for all sufficiently large $j$.
+Apply Lemma~\ref{lem:simultaneous} to this curve. Its arclength
+average is unchanged and the area average varies continuously.
+Hence the perturbed metric can be chosen in
+$U\cap\AdmissibleSet{\varphi}{\varepsilon}$.
 \end{proof}

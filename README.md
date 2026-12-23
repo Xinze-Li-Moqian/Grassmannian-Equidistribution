@@ -1,6 +1,6 @@
 # A C∞-Closing Lemma and Equidistribution of Closed Geodesics on Surfaces
 
-[Manuscript PDF (26 pages)](overleaf/main.pdf) · [LaTeX](overleaf/main.tex) · [Source ZIP](overleaf/overleaf-source.zip) · [Lean project](formalization/README.md) · [Archive](archive/README.md)
+[Manuscript PDF (29 pages)](overleaf/main.pdf) · [LaTeX](overleaf/main.tex) · [Source ZIP](overleaf/overleaf-source.zip) · [Lean project](formalization/README.md) · [Archive](archive/README.md)
 
 The paper studies the distribution of closed geodesics and their tangent directions on closed connected surfaces, including nonorientable surfaces.
 

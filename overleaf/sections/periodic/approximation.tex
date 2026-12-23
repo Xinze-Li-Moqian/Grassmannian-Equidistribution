@@ -1,214 +1,178 @@
-\subsection{Approximation by periodic orbits}\label{sec:fixed}
-
-\subsubsection{When the periodic closure is convex}
-For the lifting argument we continue to assume $g\in\Noc$ and
-$\chi(M)<0$. In Lemma~\ref{lem:unique} we deduce the latter
-condition from the relative interior hypothesis.
-
-\begin{notation}[Periodic probabilities]\label{not:periodic-closure}
-Write $\Orb_g$ for the \weakstar{} closure of the probabilities
-$\posorb\gamma$ of \emph{individual oriented} closed geodesics.
-This closure is taken in $\Prob(S^gM)$.
-\end{notation}
-It is compact and invariant under reversal. Convexity will be
-a conclusion of the geometry.
-
-\begin{lemma}\label{lem:lift}
-For a nonzero positive oriented current $\beta^+$ put
-$\beta=q\push\beta^+$. There is $p\in\Orb_g$ with
+\subsection{Prescribing the current and the projection}\label{sec:fixed}
+\Reviewed{By Lemma~\ref{lem:intersection}, to prove
+Proposition~\ref{prop:interior} it suffices to find a measure
+$p\in\OrbitHull g$ satisfying
 \[
-           \Len g(\beta)\,\OrientedMap{g}p=\beta^+,\qquad \Len g(\beta)>0.
+ \EndpointMap g p=\EndpointMap g\LiouvilleProb g,\qquad
+ \pi\push p=\AreaProbElement g.
 \]
-Consequently the analogous assertion holds for unoriented currents.
-If an invariant probability $m$ gives, via $\OrientedMap{g}m$, full measure
-to ordered pairs represented by just one oriented $g$-line, then
-$m\in\Orb_g$.
-\end{lemma}
+We shall first prescribe the geodesic current and then use conformal
+variations of the metric to obtain the desired projection.}
 
-\begin{proof}
-We use the density of positive multiples of single oriented counting
-currents, in the form recalled in
-\cite[Section~3.4]{EPS}. The deck group is torsion-free and
-hyperbolic with boundary the ideal circle. Equivalently, for the
-auxiliary hyperbolic metric an oriented current times arclength
-gives a finite invariant measure downstairs, and individual
-periodic probabilities are dense among invariant probabilities
-for that flow \cite[Proposition~2.4]{CS}. This input concerns
-only the auxiliary metric. One can also pass to the orientation
-cover and project the approximating oriented probabilities.
+\Reviewed{To carry out this argument, we need to compare the lengths
+of a given geodesic current with respect to different Riemannian
+metrics. We begin by extending the notion of length from closed
+geodesics to geodesic currents.}
 
-Choose $w_n\CountingCurrent{c_n}^+\weak\beta^+$ with $w_n>0$ and take any
-oriented $g$-representatives with probabilities $p_n$. By
-\eqref{eq:mass} and continuity,
-$w_n\Len g(c_n)\to\Len g(\beta)$. A convergent subsequence
-$p_n\weak p$, Lemma~\ref{lem:J} and \eqref{eq:normJ} give
-the formula. Its right side is nonzero. An unoriented current
-can be lifted by splitting the mass equally over the two orders.
+\begin{definition}[Length of a geodesic current]\label{def:current-length}
+\Reviewed{For $h\in\Noc$ and $\beta\in\Curr(M)$, we define the
+\emph{$h$-length} of $\beta$ by
+\[
+ \Len h(\beta):=\frac{\pi\Ar h}{2}\,
+ i(\beta,\EndpointMap h\LiouvilleProb h).
+\]}
+\end{definition}
 
-For the last assertion use $\beta^+=\OrientedMap{g}m$, so $\Len g(\beta)=1$.
-The endpoint map on oriented unparametrized lines is proper,
-since the preimage of a compact set consists of lines meeting
-a fixed compact ball and is closed. The set of multiple fibers
-is Borel. Exhaust the endpoint space by compact sets and take
-images of pairs in a common fiber separated by at least $1/j$
-in a compatible metric on line space. The inverse on singleton
-fibers is continuous in the relative topology by properness.
-Thus $T_m=T_p$ and multiplication by $\dd t$ gives $m=p$.
-\end{proof}
+\Reviewed{The normalization factor $\pi\Ar h/2$ is chosen so that
+the length of the counting current associated with a primitive
+closed geodesic agrees with its Riemannian length. Indeed, as
+computed in the proof of Lemma~\ref{lem:maximum}, the transverse
+Liouville probability flux per unit $h$-length is
+\[
+ \frac{1}{2\pi\Ar h}\int_0^{2\pi}|\sin\theta|\,\dd\theta
+ =\frac{2}{\pi\Ar h}.
+\]}
 
-\begin{lemma}\label{lem:unique}
-Let $\ConfClass{g_0}\in\Conf(M)$ and $g\in\IntN{g_0}$.
-Then $\chi(M)<0$, each nontrivial free homotopy class has a
-unique geodesic representative up to parameter shift and choice
-of orientation, and every periodic endpoint pair determines
-just one unoriented $g$-line. In particular $\Orb_g$ is convex.
+\Reviewed{The following lemma compares the length of a geodesic
+current induced by a $g$-invariant probability measure with the
+average $h$-speed of the corresponding $g$-geodesics.}
+
+\begin{lemma}[Length comparison]\label{prop:length-comparison}
+\Reviewed{Let $g,h\in\Noc$. Then, for every flow-invariant probability
+measure $m$ on $S^gM$,
+\begin{equation}\label{eq:stretch}
+ \Len g(\EndpointMap g m)=1,\qquad
+ \Len h(\EndpointMap g m)\le\int_{S^gM}|v|_h\,\dd m(x,v).
+\end{equation}}
 \end{lemma}
 \begin{proof}
-Suppose that two representatives $\gamma_1,\gamma_2$ have
-different images (Figure~\ref{fig:shortening}). Choose a smooth $u\geq0$ supported away from
-$\gamma_1$ and positive somewhere on $\gamma_2$. For small
-$\varepsilon>0$, the metric $h=e^{-2\varepsilon u}g$ has no conjugate
-points. Since $h=g$ near $\gamma_1$, this curve remains an
-$h$-geodesic. Both curves minimize length in their class for $g$.
-Thus
+The flux calculation in Lemma~\ref{lem:maximum} gives
+$I(m,\LiouvilleProb g)=2/(\pi\Ar g)$ for any such $m$.
+Thus \eqref{eq:JI} gives the equality.
+
+For different metrics, linked endpoints still force the two
+lines to meet by separation in the disk. For each fixed $g$-line
+the tangent $h$-lines have zero transverse Liouville measure.
+Indeed they form two smooth one-parameter images in the
+two-dimensional space of oriented $h$-lines. Count all transverse
+intersections, including multiplicities and unlinked pairs.
+To see why this bounds the linked mass from above, take the
+full preimage of a fundamental domain of linked endpoint pairs
+under the two endpoint maps.
+Almost every such pair has at least one marked crossing by Fubini
+and the tangency observation. The space of pairs
+with a marked transverse intersection projects
+locally diffeomorphically to the line pairs by transversality.
+Partition into countably many such charts and count modulo deck
+transformations by putting the marked point in a fundamental domain.
+Changing representatives in this way preserves the integral
+by deck invariance. By Tonelli's theorem, along the first line
+the transverse flux of the second is
 \[
-\begin{aligned}
- \Len h(\gamma_2)
- &=\int_{\gamma_2}e^{-\varepsilon u}\,\LengthElement g\\
- &<\Len g(\gamma_2)=\Len g(\gamma_1)=\Len h(\gamma_1),
-\end{aligned}
+ \int_0^{2\pi}\frac{|\sin\theta|}{2\pi\Ar h}\,\dd\theta
+       \, |v|_h\,\dd t=\frac{2|v|_h}{\pi\Ar h}\,\dd t .
 \]
-contrary to the minimality of $\gamma_1$ in its free homotopy
-class for $h$.
-If the images agree,
-a common embedded subarc identifies their primitive orbits by
-uniqueness of the geodesic equation. Such a subarc exists by
-the finiteness of primitive self-crossings. Equal lengths
-determine the multiplicities.
-
-\begin{figure}[!htb]
-\centering
-\input{figures/shortening}
-\caption{The first curve remains geodesic under the conformal
-change. The second need only be a shorter competitor.}
-\label{fig:shortening}
-\end{figure}
-
-The universal cover is a plane, excluding $\chi(M)>0$.
-On the torus or Klein bottle take a nontrivial central deck
-transformation $\delta$. The smooth displacement
-$d_g(x,\delta x)$ descends to $M$. At a maximum, first variation
-makes the joining segment close smoothly downstairs. Its length
-is minimal in its class, so the maximum is also the minimum.
-Every point would lie on the unique representative, which is
-impossible. 
-
-Now let $\delta$ generate the stabilizer of a periodic pair and
-choose a $g$-axis $\ell$ for $\delta$ by minimizing in its class.
-All lines with these ends are disjoint or equal by
-Lemma~\ref{lem:ends}. They form a compact ordered family. Indeed,
-a $g$-line crossing $\ell$ meets each of them once, and the
-crossing coordinate is continuous and orders them by separation
-in the disk. Compactness follows from properness as above.
-The transformation $\delta^2$ preserves both ends and the
-transverse order, so it preserves each extremal line. These
-two lines give representatives of the class of $\delta^2$.
-By uniqueness they are deck translates of $\ell$. A translate
-with the same ends is obtained by an element of
-$\langle\delta\rangle$, hence equals $\ell$. The two extrema
-coincide. Squaring has accounted for one-sided geodesics.
-
-Compare the periodic strip assertion of
-\cite[Lemma~3.2]{GRgreen} on orientable surfaces.
-
-Every finite convex combination of oriented periodic probabilities
-has current supported on periodic pairs. Lemma~\ref{lem:lift}
-puts that combination in $\Orb_g$. Taking limits proves convexity.
+Integrating against $T_m$ thus gives
+\[
+ i(\EndpointMap g m,\EndpointMap h\LiouvilleProb h)
+ \le \int_{S^gM}\frac{2|v|_h}{\pi\Ar h}\,\dd m(x,v).
+\]
+Here $|v|_h$ converts $g$-time to $h$-arclength along the first line
+and $\dd T_m\,\dd t$ recovers $m$ downstairs.
 \end{proof}
 
-\subsubsection{One test at the original metric}
-Fix a class $\ConfClass{g_0}\in\Conf(M)$ and $g\in\IntN{g_0}$.
-By Lemma~\ref{lem:unique}, $\chi(M)<0$. A limit current may admit
-several lifts even when every periodic pair has a unique axis.
-We resolve this ambiguity by prescribing the projection as well.
+\Reviewed{Lemma~\ref{prop:length-comparison} shows that every current of
+the form $\EndpointMap g m$, where $m$ is a flow-invariant probability
+measure, has unit $g$-length. We now consider the converse question.
+Given a nonzero geodesic current $\beta$, can we realize its
+normalization as the current associated with a measure in
+$\OrbitHull g$?}
 
-The next proposition applies to those even invariant probabilities
-$m\in\Iev_g$ that can be approximated along each conformal variation.
-Its hypothesis holds in particular for $m=\LiouvilleProb g$
-by Lemma~\ref{lem:closed-graph}.
-
-\begin{proposition}\label{prop:extend}
-Fix $\ConfClass{g_0}\in\Conf(M)$, $g\in\IntN{g_0}$ and $m\in\Iev_g$.
-Suppose that for every $\varphi\in C^\infty(M,\R)$
-there are $t_j\downarrow0$ and invariant probabilities for
-$h_j=e^{2t_j\varphi}g$ converging to $m$. Then $m\in\Orb_g$.
-\end{proposition}
+\begin{lemma}[Lifting a geodesic current]\label{lem:lift}
+\Reviewed{Let $g\in\Noc$. For every nonzero geodesic current
+$\beta\in\Curr(M)$, we have $\Len g(\beta)>0$, and there exists
+a probability measure $p\in\OrbitHull g$ such that
+\[
+ \EndpointMap g p=\frac{\beta}{\Len g(\beta)}.
+\]}
+\end{lemma}
 \begin{proof}
-Consider the compact convex set
-\[
-          Q=\{p\in\Orb_g:\EndpointMap{g}p=\EndpointMap{g}m\}.
-\]
-It is nonempty by Lemma~\ref{lem:lift} and \eqref{eq:mass}, and
-convex by Lemma~\ref{lem:unique}. We claim that for each smooth $\varphi$
-there is $p\in Q$ such that $(\pi\push p)(\varphi)\ge(\pi\push m)(\varphi)$.
+Let $\Gamma$ be the deck group. For a nontrivial primitive conjugacy
+class $c$ let $\CountingCurrent c$ count the distinct translates
+of the unordered fixed point pair of a representative in $\Gamma$.
+The stabilizer acts by translations on the auxiliary axis, since
+a reversal of the axis would fix a point. It is cyclic by
+discreteness, generated by the primitive element, which may
+reverse the transverse orientation.
 
-Fix $\varphi$. Along the sequence in the hypothesis write $t=t_j$,
-$h=e^{2t\varphi}g$ and $m_t$ for the corresponding probabilities.
-Use the current of $m_t$ as the new target
-(Figure~\ref{fig:comparison}), setting
+Take a closed $g$-geodesic $\gamma$ in $c$ by minimizing length.
+Indeed, a constant-speed minimizing sequence admits a uniformly
+convergent subsequence, short joining segments preserve the class
+and local shortening gives a geodesic. A lift of $\gamma$ has
+the fixed ends of the deck transformation by periodicity.
+Factoring out arclength on one period therefore gives
 \[
-               \beta_t=\EndpointMap{h}m_t,\qquad b_t=\Len g(\beta_t).
+ \EndpointMap g\symorb\gamma=\CountingCurrent c/\Len g(\gamma).
 \]
-By Lemma~\ref{lem:lift} choose $p_t\in\Orb_g$ with
-$b_t\EndpointMap{g}p_t=\beta_t$. In particular the periodic orbits used to
-approximate $p_t$ all belong to the \emph{original} metric $g$.
-Apply the stretch bound \eqref{eq:stretch} of Lemma~\ref{lem:crofton} in the two directions, using
-$\Len h(\beta_t)=1$, to get
-\begin{equation}\label{eq:two}
-     b_t\le\int_M e^{-t\varphi}\,\dd(\pi\push m_t),\qquad
-     1=b_t\Len h(\EndpointMap{g}p_t)\le b_t\int_M e^{t\varphi}\,\dd(\pi\push p_t) .
-\end{equation}
-The bounds in \eqref{eq:two} give
-$e^{-t\norm \varphi_\infty}\leq b_t\leq e^{t\norm \varphi_\infty}$,
-so $b_t\to1$. Pass to a subsequence along which $p_t\weak p$.
-Then $p\in Q$ by Lemma~\ref{lem:J}. Since $t>0$ and both measures have mass one,
-the two inequalities in \eqref{eq:two} give
-\[
- \int_M\frac{1-e^{-t\varphi}}{t}\,\dd(\pi\push m_t)
- \leq\frac{1-b_t}{t}
- \leq b_t\int_M\frac{e^{t\varphi}-1}{t}\,\dd(\pi\push p_t).
-\]
-Both integrands converge uniformly to $\varphi$. Passing to the limit
-in the two outer terms gives
-\[
- \int_M \varphi\,\dd(\pi\push m)\leq\int_M \varphi\,\dd(\pi\push p).
-\]
+Both orientations give the same unordered pair. In particular
+$\Len g(\CountingCurrent c)=\Len g(\gamma)$ by \eqref{eq:stretch}.
 
-By strict separation as in Part~\ref{part:prescribed-projection}
-of the proof of Proposition~\ref{prop:base}, there
-is a single $p\in Q$ with $\pi\push p=\pi\push m$. Since $Q$ is stable
-under reversal, $\sym p=(p+R\push p)/2$ belongs to $Q$. It has
-both the projection and the current of $m$. By
-Corollary~\ref{cor:joint}, $\sym p=m$. Convexity has put this
-symmetrization in the closure of \emph{single oriented} orbits.
+By Bonahon's density theorem
+\GroupedCitations{\cite{Bon91}; \cite[Section~3.4]{EPS}},
+positive multiples of counting currents approximate $\beta$.
+Indeed $\Gamma$ is torsion-free hyperbolic with the indicated
+boundary. Split $\beta$ equally between the two orders, apply
+the oriented version, then forget the order. This finite quotient
+is proper, and powers only multiply the counting current.
+
+We obtain $b_j\EndpointMap g p_j\weak\beta$ for $b_j>0$ and
+symmetrized orbit probabilities $p_j$. After extraction, $p_j\weak p\in\OrbitHull g$.
+By Lemma~\ref{lem:J}, $\EndpointMap g p_j\weak\EndpointMap g p$,
+with nonzero limit by \eqref{eq:stretch}. Choose a nonnegative
+$\psi\in C_c(\wc)$ with positive integral for both $\beta$ and
+$\EndpointMap g p$, by adding two tests if necessary. For large $j$,
+\[
+ b_j=\frac{(b_j\EndpointMap g p_j)(\psi)}{(\EndpointMap g p_j)(\psi)}
+ \longrightarrow b:=\frac{\beta(\psi)}{(\EndpointMap g p)(\psi)}>0 .
+\]
+Thus $\beta=b\EndpointMap g p$ and \eqref{eq:stretch} gives
+$b=\Len g(\beta)$.
 \end{proof}
 
-\begin{figure}[!htb]
-\centering
-\input{figures/comparison}
-\caption{The target measure moves to a nearby metric. Its
-current, of $h$-length one, is realized up to the factor $b_t$
-by a periodic limit at $g$. The two length bounds are evaluated
-before passing to the limit in $t$.}
-\label{fig:comparison}
-\end{figure}
+\begin{proof}[Proof of Proposition~\ref{prop:interior}]
+By Lemma~\ref{lem:euler}, $\chi(M)<0$. Consider the compact convex set
+\[
+ Q=\{p\in\OrbitHull g:\EndpointMap g p=\EndpointMap g\LiouvilleProb g\}.
+\]
+Indeed, the current map is affine and continuous by its construction
+and Lemma~\ref{lem:J}, and $Q$ is nonempty by Lemma~\ref{lem:lift}
+and \eqref{eq:stretch}. By Lemma~\ref{lem:intersection} it suffices
+to show $\AreaProbElement g\in\pi\push Q$.
 
-\begin{remark}[Geometric distinctness]\label{rem:distinct}
-An even probability
-in $\Orb_g$ is a limit along geometrically distinct primitive
-geodesics. Indeed a single oriented periodic probability is never
-even, since a geodesic cannot meet its reversal in the unit bundle.
-One geometric image gives at most two oriented probabilities.
-Consequently no image can occur infinitely often in an approximating
-sequence. Pass to a subsequence and remove multiple traversals.
-\end{remark}
+Fix $\varphi\in C^\infty(M,\R)$. For small $t>0$ the metric
+$h=e^{2t\varphi}g$ still has no conjugate points. Put
+$\beta_t=\EndpointMap h\LiouvilleProb h$ and $b_t=\Len g(\beta_t)$.
+Since $\Len h(\beta_t)=1$, Lemma~\ref{lem:lift} gives $p_t\in\OrbitHull g$ with
+$b_t\EndpointMap g p_t=\beta_t$. Apply \eqref{eq:stretch} first to $\LiouvilleProb h$
+with comparison metric $g$, then to $p_t$ with comparison metric
+$h$. Since the two speed factors are $e^{-t\varphi}$ and
+$e^{t\varphi}$, respectively, we obtain
+\[
+ b_t\le\int_M e^{-t\varphi}\,\AreaProbElement h,\qquad
+ 1=\Len h(\beta_t)\le b_t\int_M e^{t\varphi}\,\dd(\pi\push p_t).
+\]
+Both integrals tend to one by uniform convergence of their
+integrands, so $b_t\to1$. Along a sequence $t\downarrow0$ take
+$p_t\weak p$. Since $\LiouvilleProb h\weak\LiouvilleProb g$,
+Lemma~\ref{lem:J} gives $p\in Q$. In
+\[
+ \int_M\frac{1-e^{-t\varphi}}{t}\,\AreaProbElement h
+ \le\frac{1-b_t}{t}\le
+ b_t\int_M\frac{e^{t\varphi}-1}{t}\,\dd(\pi\push p_t)
+\]
+both difference quotients converge uniformly to $\varphi$. Hence
+$\int_M\varphi\,\AreaProbElement g\le\int_M\varphi\,\dd(\pi\push p)$.
+As in Proposition~\ref{prop:base}, uniform approximation and strict
+separation give $\AreaProbElement g\in\pi\push Q$. This proves
+the claim using only closed geodesics of the original metric $g$.
+\end{proof}

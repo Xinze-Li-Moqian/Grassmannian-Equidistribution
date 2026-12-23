@@ -1,156 +1,237 @@
-\subsection{Geometric preliminaries}\label{sec:crossing-geometry}
+\subsection{Ideal endpoints and currents}\label{sec:current-intersection}
+\Reviewed{In Section~\ref{sec:fixed}, we will compare geodesics associated
+with different metrics on $M$. To prepare for this comparison, in
+Section~\ref{sec:current-intersection} we represent their lifts to the
+universal cover by pairs of ideal endpoints on a common circle at
+infinity (Figure~\ref{fig:endpoints}(a)). We first establish the
+topological condition that allows us to equip $M$ with a hyperbolic metric.}
 
-\subsubsection{Transverse crossings and crossing rates}\label{sec:crossings}
-Fix $g\in\Met^\infty(M)$ and choose $s>0$ with $10s<\inj(M,g)$.
-For $z,z'\in S^gM$ consider the two geodesic arcs
-$\gamma_z,\gamma_{z'}$ on $[0,s]$. They have at most one transverse
-intersection. Indeed, two distinct crossings would give two distinct
-minimizing segments between the same points at distance less than
-the injectivity radius. At a transverse intersection
-$\gamma_z(u)=\gamma_{z'}(v)$, let $\vartheta\in(0,\pi)$ be the angle
-between $\dot\gamma_z(u)$ and $\dot\gamma_{z'}(v)$.
-
-\begin{definition}[Crossing rate]\label{def:crossing}
-Let $\CrossPairs s$ be the set of ordered pairs $(z,z')$ for which
-the arcs meet transversely at times $0<u,v<s$. For finite real
-flow-invariant signed measures $\rho,\sigma$ on $S^gM$ and a bounded
-Borel function $b$ on $[0,\pi]$, define the weighted crossing rate by
-\[
- I_b(\rho,\sigma):=\frac1{s^2}\int_{\CrossPairs s}b(\vartheta)
-                  \,\dd(\rho\otimes\sigma).
-\]
-We write $I=I_1$ for the crossing rate and call $I(\sigma,\sigma)$
-the self-intersection rate of $\sigma$.
-\end{definition}
-
-\begin{claim}[Independence of the time window]
-The value of $I_b(\rho,\sigma)$ is independent of $s$. Including
-either endpoint of either arc does not change the integral.
-If $b(\pi-\vartheta)=b(\vartheta)$, either measure may also be
-symmetrized without changing $I_b(\rho,\sigma)$.
-\end{claim}
+\begin{lemma}\label{lem:euler}
+\Reviewed{If $g\in\IntN g$, then $\chi(M)<0$.}
+\end{lemma}
 \begin{proof}
-For each pair of initial vectors, count the transverse parameter
-pairs on $\R^2$ with weight $b(\vartheta)$ and integrate this counting
-measure against $\rho\otimes\sigma$. The resulting signed measure is
-locally finite by the short-arc bound. Measurability follows from
-the implicit function theorem on small rectangles.
-Translating the two initial vectors independently by the geodesic
-flow shows that the measure is translation invariant. It is therefore
-a constant multiple of Lebesgue measure. Evaluating it on $(0,s)^2$
-identifies the constant with $I_b(\rho,\sigma)$. Applying the same
-argument with unit weight to the total variations shows that crossings
-on the boundary of the window have zero product measure.
-
-Finally, $z\mapsto R\geoflow gs(z)$ traverses the same arc in reverse
-and changes $\vartheta$ to $\pi-\vartheta$. Flow invariance and the
-symmetry of $b$ give the last assertion.
-\end{proof}
-
-\subsubsection{Actual intersections and multiplicities}\label{sec:actual-intersections}
-For closed geodesics $\gamma,\beta$, let $D(\gamma,\beta)$ count the
-ordered transverse parameter pairs on their marked period circles.
-We count actual crossings, including those that might disappear under
-a homotopy. Each transverse pair $(u,v)$ accounts for the rectangle
-$(u-s,u)\times(v-s,v)$ of starting times, of area $s^2$
-(Figure~\ref{fig:crossings}). These rectangles have disjoint interiors
-by the short-arc bound. Dividing by the product of the two periods
-and using invariance under symmetrization gives
-\begin{equation}\label{eq:actual}
- I(\symorb\gamma,\symorb\beta)
- =\frac{D(\gamma,\beta)}{\Len g(\gamma)\Len g(\beta)}.
-\end{equation}
-For $\beta=\gamma$, a transverse double point contributes twice and
-a transverse triple point six times. Traversing the curve $m$ times
-multiplies its self-count by $m^2$ and leaves its self-intersection
-rate unchanged.
-
-\subsubsection{The local intersection Jacobian}\label{sec:crossing-jacobian}
-Let $\alpha(u)$ and $\beta(v)$ be unit-speed geodesic arcs meeting
-transversely at $(u_0,v_0)$. In a parallel orthonormal frame along
-$\alpha$, consider the map
-\[
- (u,v)\longmapsto\exp_{\alpha(u)}^{-1}\beta(v)
-\]
-near $(u_0,v_0)$. At this zero its differential has columns
-$-\dot\alpha(u_0)$ and $\dot\beta(v_0)$, since the differential
-of $(x,y)\mapsto\exp_x^{-1}y$ along the diagonal takes a pair of
-velocities to their difference. The absolute Jacobian is therefore
-$|\sin\vartheta|$.
-
-\begin{figure}[!htb]
-\centering
-\input{figures/crossings}
-\caption{Each ordered pair of crossing times in (a) gives a square
-of starting times in (b). In the tangent plane in (c), the parallelogram
-spanned by the two unit directions, one reversed, has area
-$|\sin\theta|$, the absolute Jacobian at a crossing of angle $\theta$.}
-\label{fig:crossings}
-\end{figure}
-
-\subsubsection{The universal cover and marked lengths}
-Suppose now that $g\in\Noc$. On the universal cover each lifted
-geodesic segment minimizes uniquely. Indeed the exponential map
+For any metric without conjugate points, each lifted geodesic
+segment minimizes uniquely on the universal cover. Indeed, the exponential map
 at any point is a local diffeomorphism. Its pullback metric on
 the tangent plane is complete, since the Gauss lemma bounds
 the radial coordinate of any Cauchy sequence and closed Euclidean
 disks are compact. The resulting local isometry is a covering
 of the simply connected universal cover, hence a diffeomorphism.
 
-For each nontrivial free homotopy class $c$ we write $\Len g(c)$
-for the infimum of lengths in $c$, counting traversals. This marked
-length is attained by a representative in $c$. A constant speed minimizing sequence has
-a uniformly convergent subsequence, short joining segments preserve
-the class, and local shortening gives a geodesic. Conversely every
-closed geodesic minimizes in its class. If a lift joins $x$ to
-$\delta x$ in time $T$, then $d_g(x,\delta^n x)=nT$. In particular
-$\delta\ne1$. A competing loop of length $L$ lifting from $y$ to
-$\delta y$ gives $nT\le 2d_g(x,y)+nL$, whence $T\le L$.
+The universal cover is a plane, so $\chi(M)\le0$. If
+$\chi(M)=0$, the surface is a torus or a Klein bottle.
+By Hopf's theorem \cite{Hopf}, applied on the orientation cover
+in the latter case, any metric without conjugate points on this
+surface is flat. For nonconstant $u$ the curvature of
+$e^{2tu}g$ is $-te^{-2tu}\Delta_g u$, which is nonzero somewhere
+for every $t\ne0$. This contradicts the relative interior hypothesis.
+\end{proof}
 
-\subsubsection{Ideal endpoints and geodesic currents}
-To compare geodesics for different metrics we record their ends
-in a common space. For the rest of this subsection assume
-$g\in\Noc$ and $\chi(M)<0$.
+\Reviewed{For the rest of this section, assume that $\chi(M)<0$.
+Let $p:\widetilde M\to M$ be the universal covering map.
+Following the approach used in marked length spectrum rigidity
+\GroupedCitations{\cite{Otal}; \cite{CFF}}, fix an auxiliary
+hyperbolic metric $g_0$ on $M$. We identify $(\widetilde M,p^*g_0)$
+with the hyperbolic plane $\mathbb H^2$ and denote its ideal
+boundary by $S^1_\infty:=\partial_\infty(\widetilde M,p^*g_0)$.}
 
-\begin{definition}[Geodesic currents]\label{def:currents}
-Fix an auxiliary hyperbolic metric. The deck group $\Gamma$ acts on
-the ideal circle of its universal cover. Write $\wc^+$ for ordered
-pairs of distinct ideal points, $\wc$ for unordered pairs and
-$q:\wc^+\to\wc$ for the quotient. A positive Radon measure invariant
-under $\Gamma$ on either space is called an oriented or unoriented
-\emph{geodesic current}, respectively. Convergence is tested on
-continuous compactly supported functions.
-\end{definition}
-A \emph{line} is a complete geodesic upstairs, taken up to time
-translation and, in the unoriented case, reversal. Each oriented
-$g$-line determines a pair in $\wc^+$ (Lemma~\ref{lem:ends},
-Figure~\ref{fig:endpoints}). Lemma~\ref{lem:J} establishes local
-finiteness and continuity of the following currents.
+\Reviewed{For any Riemannian metric $h$ on $M$, we write
+$\widetilde h=p^*h$. An \emph{oriented $\widetilde h$-line} is a
+complete unit-speed $\widetilde h$-geodesic in $\widetilde M$,
+considered up to time translation. We denote the space of such
+lines by $\mathscr L_h^+$.}
 
-\begin{definition}[The current of an invariant measure]\label{def:endpoint-map}
-For a finite invariant measure $m$ on $S^gM$ lift it locally to
-$S^g\widetilde M$. The lifted flow is free and proper by
-minimization. In a flow box the lift factors as $\dd T_m\,\dd t$,
-where $t$ is arclength and $T_m$ is the transverse measure.
-Changes of section translate $t$, so $T_m$ is a measure on the
-space of oriented unparametrized $g$-lines. Push it forward by
-the ordered endpoint map to obtain $\OrientedMap{g}m$, and put
-$\EndpointMap{g}m=q\push \OrientedMap{g}m$. For signed measures use linearity.
-\end{definition}
-
-\begin{definition}[Intersection and length]\label{def:current-length}
-For unoriented currents $\alpha,\beta$, Bonahon's intersection
-pairing $i(\alpha,\beta)$ is the product
-mass of a fundamental domain for the diagonal deck action on
-\emph{ordered} pairs of linked lines, meaning that the endpoints
-alternate. The auxiliary crossing gives such representatives.
-The action is free, since a stabilizer fixes the crossing.
-For the Liouville current
-$\LiouvilleCurrent g:=\EndpointMap{g}(\Liouville g/(2\pi))$ define
+\Reviewed{Since $g_0$ is hyperbolic, each oriented $\widetilde g_0$-line
+is uniquely determined by its ordered pair of ideal endpoints
+$(\xi^-,\xi^+)$. To forget the orientation, we identify
+$(\xi^-,\xi^+)$ with $(\xi^+,\xi^-)$. Thus the space of unoriented
+$\widetilde g_0$-lines is naturally identified with
 \[
-                 \Len g(\alpha)=\frac{\pi}{2}
-                                i(\alpha,\LiouvilleCurrent g).
+ \wc:=\frac{(S^1_\infty\times S^1_\infty)\setminus\Delta}{\mathbb Z_2},
 \]
+where $\Delta$ is the diagonal and $\mathbb Z_2$ acts by
+interchanging the two endpoints.}
+
+\begin{figure}[!htb]
+\centering
+\input{figures/endpoints}
+\caption{A minimizing line and its auxiliary hyperbolic line in
+the disk. The alternating pairs in (b) force a crossing. In (c)
+the endpoints do not alternate.}
+\label{fig:endpoints}
+\end{figure}
+
+\Reviewed{We now return to an arbitrary metric $g\in\Noc$.
+Since $M$ is compact, $g$ and $g_0$ are uniformly equivalent,
+and so are their lifts $\widetilde g$ and $\widetilde g_0$.
+As every $\widetilde g$-geodesic segment is minimizing, each
+$\widetilde g$-line is a quasi-geodesic in $(\widetilde M,\widetilde g_0)$.
+This allows us to associate to it a pair of ideal endpoints on the
+same circle $S^1_\infty$ (Figure~\ref{fig:endpoints}(a)).}
+
+\input{sections/periodic/endpoints}
+
+\Reviewed{Lemma~\ref{lem:intersection-criterion} shows that whether two
+$\widetilde g$-lines intersect can be determined entirely from their
+ideal endpoints. We now use this observation to express the crossing
+rate of two invariant measures in terms of measures on $\wc$.
+Since $\wc$ is independent of $g$, this will also allow us to compare
+invariant measures associated with different metrics.}
+
+\begin{definition}[Geodesic currents]\label{def:geodesic-current}
+\Reviewed{Let $\Gamma$ denote the group of deck transformations of
+$\widetilde M$. A \emph{geodesic current} on $M$ is a $\Gamma$-invariant
+positive Radon measure on $\wc$. We denote the space of geodesic
+currents on $M$ by $\Curr(M)$.}
 \end{definition}
-Our Liouville current is $2/\pi$ times the length-normalized
-one in the hyperbolic case \cite[Proposition~14]{BonahonCurrents}.
+
+\begin{definition}[Convergence of geodesic currents]\label{def:current-convergence}
+\Reviewed{A sequence $(\alpha_n)_{n\ge1}$ in $\Curr(M)$ converges to
+$\alpha\in\Curr(M)$, written $\alpha_n\weak\alpha$, if
+\[
+ \lim_{n\to\infty}\int_{\wc}\varphi\,\dd\alpha_n
+ =\int_{\wc}\varphi\,\dd\alpha
+ \qquad\text{for every }\varphi\in C_c(\wc).
+\]}
+\end{definition}
+
+\Reviewed{We next explain how to associate a geodesic current to a
+flow-invariant probability measure on $S^gM$. The construction
+proceeds in two steps. We first obtain a measure on the space of
+oriented $\widetilde g$-lines and then push it forward to $\wc$
+via the endpoint map.}
+
+\begin{definition}[Transverse measure]\label{def:transverse-measure}
+\Reviewed{Let $m$ be a flow-invariant probability measure on $S^gM$
+and let $\widetilde m$ be its lift to $S^{\widetilde g}\widetilde M$.}
+
+\Reviewed{Since every $\widetilde g$-geodesic segment is minimizing,
+the geodesic flow on $S^{\widetilde g}\widetilde M$ defines a free
+and proper $\R$-action. Its orbit space is precisely $\mathscr L_g^+$.}
+
+\Reviewed{Locally, we may choose a smooth transverse section to the
+flow and use coordinates $(\ell,t)$, where $\ell\in\mathscr L_g^+$
+specifies an oriented line and $t$ is the signed arclength measured
+from the section. Such a coordinate neighborhood is called a
+\emph{flow box}.}
+
+\Reviewed{By flow invariance, $\widetilde m$ admits the local product
+decomposition
+\[
+ \dd\widetilde m(\ell,t)=\dd T_m(\ell)\,\dd t.
+\]}
+
+\Reviewed{Changing the transverse section translates the time coordinate
+by a quantity depending only on $\ell$. Since Lebesgue measure is
+translation invariant, these local transverse measures agree on
+overlaps and define a $\Gamma$-invariant measure $T_m$ on
+$\mathscr L_g^+$, called the \emph{transverse measure associated
+with $m$}.}
+\end{definition}
+
+\begin{definition}[Associated geodesic current]\label{def:associated-current}
+\Reviewed{By Lemma~\ref{lem:ends}, the unordered endpoint map
+\[
+ \begin{aligned}
+ e_g:\mathscr L_g^+&\longrightarrow\wc,\\
+ \ell&\longmapsto\{\ell(-\infty),\ell(+\infty)\}
+ \end{aligned}
+\]
+is continuous and $\Gamma$-equivariant. For a flow-invariant
+probability measure $m$ on $S^gM$, let $T_m$ be the transverse
+measure in Definition~\ref{def:transverse-measure}. We define
+\[
+ \EndpointMap g m:=(e_g)\push T_m.
+\]}
+\end{definition}
+
+\Reviewed{The following lemma justifies the terminology in
+Definition~\ref{def:associated-current} and establishes the continuity
+of this construction under simultaneous variations of the metric
+and the invariant measure.}
+
+\input{sections/periodic/current-limits}
+
+\Reviewed{Recall from Lemma~\ref{lem:intersection-criterion} that the
+intersection of two distinct $\widetilde g$-lines is characterized
+by the relative positions of their ideal endpoints. We now use this
+characterization to define the intersection number of two geodesic
+currents, following Bonahon~\cite{BonahonCurrents}.}
+
+\begin{definition}[Intersection number]\label{def:intersection-number}
+\Reviewed{Two elements $\ell_1,\ell_2\in\wc$ are said to be \emph{linked}
+if their four endpoints are distinct and alternate on $S^1_\infty$
+(Figure~\ref{fig:endpoints}(b)). We denote the set of ordered pairs
+of linked lines by
+\[
+ \mathcal D:=\bigl\{(\ell_1,\ell_2)\in\wc\times\wc:
+ \ell_1\text{ and }\ell_2\text{ are linked}\bigr\}.
+\]}
+
+\Reviewed{The group $\Gamma$ acts diagonally on $\mathcal D$ by
+\[
+ \begin{aligned}
+ \Gamma\times\mathcal D&\longrightarrow\mathcal D,\\
+ (\gamma,(\ell_1,\ell_2))&\longmapsto(\gamma\ell_1,\gamma\ell_2).
+ \end{aligned}
+\]}
+
+\Reviewed{For $\alpha,\beta\in\Curr(M)$, their \emph{intersection number}
+is defined by
+\[
+ i(\alpha,\beta):=(\alpha\otimes\beta)(\mathcal F),
+\]
+where $\mathcal F\subset\mathcal D$ is a Borel fundamental domain for
+the diagonal action of $\Gamma$. Since $\alpha\otimes\beta$ is
+invariant under this action, the definition is independent of the
+choice of $\mathcal F$.}
+\end{definition}
+
+\Reviewed{To see that $i(\alpha,\beta)$ is finite, recall that each
+element of $\wc$ determines a unique unoriented $\widetilde g_0$-line.
+For each $(\ell_1,\ell_2)\in\mathcal D$, let
+$x(\ell_1,\ell_2)\in\widetilde M$ denote the unique intersection
+point of the corresponding $\widetilde g_0$-lines. Choosing a bounded
+Borel fundamental domain $B\subset\widetilde M$ for the action of
+$\Gamma$, we may take
+\[
+ \mathcal F=\bigl\{(\ell_1,\ell_2)\in\mathcal D:
+ x(\ell_1,\ell_2)\in B\bigr\}.
+\]
+Since the set of $\widetilde g_0$-lines meeting $\overline B$ is
+compact in $\wc$ and both $\alpha$ and $\beta$ are Radon measures,
+we have $i(\alpha,\beta)<\infty$.}
+
+\Reviewed{We are now ready to relate the crossing rate of invariant
+measures introduced in Section~\ref{sec:crossing-energy} to the
+intersection number of their associated geodesic currents.}
+
+\begin{lemma}[Intersection formula]\label{lem:intersection}
+\Reviewed{Let $g\in\Noc$. Then, for any two flow-invariant probability
+measures $m$ and $n$ on $S^gM$,
+\begin{equation}\label{eq:JI}
+ I(m,n)=i(\EndpointMap g m,\EndpointMap g n).
+\end{equation}
+In particular, if $\sigma\in\AreaLifts_g$ satisfies
+$\EndpointMap g\sigma=\EndpointMap g\LiouvilleProb g$, then
+$\sigma=\LiouvilleProb g$.}
+\end{lemma}
+\begin{proof}
+Lift pairs of starting vectors, counting
+lifts modulo simultaneous deck transformations. Each pair of
+arcs that crosses downstairs has a unique such lift with crossing
+upstairs, by matching the two lifts at the crossing. By Lemma~\ref{lem:intersection-criterion},
+the pairs of lines crossing upstairs are precisely those with linked
+endpoints. Each starting time ranges over an interval of length $s$
+preceding the unique intersection.
+Factoring both lifted measures into transverse measure and time gives exactly $s^2$
+times the linked mass. Taking a fundamental domain by the actual
+crossing or by the auxiliary crossing gives the same integral,
+by partitioning according to the deck transformation relating
+the two choices. This argument takes the inverse image of a
+fundamental domain of linked pairs and makes no assumption of
+unique lines at fixed ends. Dividing by $s^2$ gives \eqref{eq:JI}.
+
+For the last assertion the currents give equal self-intersection
+rates, so Lemma~\ref{lem:maximum} applies.
+\end{proof}

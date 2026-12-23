@@ -43,33 +43,18 @@
 \newcommand{\C}{\mathbb{C}}
 \DeclareMathOperator{\Real}{\mathbf{Re}}
 \DeclareMathOperator{\Imag}{\mathbf{Im}}
-\DeclareMathOperator{\ev}{\mathbf{ev}}
 \DeclareMathOperator{\Met}{\mathbf{Met}}
 % Conformal structures on the fixed manifold, with no diffeomorphism quotient.
 \DeclareMathOperator{\Conf}{\mathbf{Conf}}
 \DeclareMathOperator{\Prob}{\mathbf{Prob}}
+\DeclareMathOperator{\Curr}{\mathbf{Curr}}
 \DeclareMathOperator{\Int}{\mathbf{Int}}
 \DeclareMathOperator{\supp}{\mathbf{supp}}
-\DeclareMathOperator{\Dist}{\mathbf{dist}}
-\DeclareMathOperator{\Sgn}{\mathbf{sgn}}
-\DeclareMathOperator{\Ker}{\mathbf{ker}}
-\DeclareMathOperator{\Tr}{\mathbf{tr}}
-\DeclareMathOperator*{\Det}{\mathbf{det}}
 
 % Riemannian geometry. \geoflow takes the metric first and the time second.
 \newcommand{\dd}{\mathrm{d}}                     % Upright differential
-% For a fixed metric the superscript may be suppressed.
-% Curvature tensor of the Levi-Civita connection, with sign fixed in the Jacobi equation.
-\newcommand{\CurvatureTensor}[1]{\operatorname{Rm}_{#1}}
 \newcommand{\FlowSymbol}{\Phi}
 \newcommand{\geoflow}[2]{\FlowSymbol^{#1}_{#2}}
-% Canonical geometry on the unit tangent bundle.
-\newcommand{\ContactForm}{\lambda}
-\newcommand{\ContactPlane}[1]{\ker\ContactForm_{#1}}
-\newcommand{\PositiveNormal}[1]{#1^\perp}
-\DeclareMathOperator{\LinSpan}{span}
-% Scalar Jacobi solution obtained by pairing with a covector at z.
-\newcommand{\JacobiScalar}[1]{j_{#1}}
 % Local Poincare return map on a transverse disk.
 \newcommand{\ReturnMap}{\Xi}
 
@@ -91,12 +76,6 @@
 \newcommand{\orbmeas}[1]{\nu_{#1}}
 \newcommand{\symorb}[1]{\bar{\nu}_{#1}}
 \newcommand{\posorb}[1]{\bar{\nu}_{#1}^{+}}     % Given orientation only
-\newcommand{\sym}{\operatorname{Sym}}
-
-% Probabilities on S^gM from the first N orbits, weighted by length.
-% Divide the summed orbital measures by the total traversed length.
-\newcommand{\OrientedAverage}[1]{\bar{\mu}_{#1}^{+}}
-\newcommand{\SymAverage}[1]{\bar{\mu}_{#1}}
 
 % Liouville measure on S^gM has mass 2\pi\Ar g. Divide by it for probability.
 \newcommand{\Liouville}[1]{\mu_{#1}}
@@ -107,34 +86,23 @@
 \newcommand{\weak}{\rightharpoonup}
 \newcommand{\weakstar}{weak-\ensuremath{\star}}
 
-% Currents on ideal endpoint pairs. A superscript + keeps the order.
-% The Liouville current comes from \Liouville g/(2\pi), of mass \Ar g on S^gM.
-\newcommand{\LiouvilleCurrent}[1]{\mathcal{L}_{#1}}
 \newcommand{\CountingCurrent}[1]{\eta_{#1}}
 
-% Positive multipliers and their orbit through a representative metric.
-\newcommand{\ConfFactors}[1]{C^\infty(#1,\R_{>0})}
+% Conformal classes.
 \newcommand{\ConfClass}[1]{[#1]}
-% These metrics retain the infinite jet of the representative on the given set.
-\newcommand{\ConfClassJets}[2]{\ConfClass{#1}_{#2}}
-\newcommand{\InfiniteJet}[1]{j^\infty_{#1}}
 % The following sets depend only on the class, not on its representative.
 % Relative interior of the metrics without conjugate points, and closable rays.
-\newcommand{\IntN}[1]{\Int_{\ConfClass{#1}}\bigl(\ConfClass{#1}\cap\Noc\bigr)}
+\newcommand{\IntN}[1]{\Int_{\ConfClass{#1}}\bigl(\Noc\cap\ConfClass{#1}\bigr)}
 \newcommand{\ClosingRays}[1]{\mathcal D_{\ConfClass{#1}}}
 
 % Metric regions, invariant measures and dynamical notation.
-\newcommand{\Conj}{\Met^\infty_{\mathrm{CP}}(M)}
 \newcommand{\Noc}{\Met^\infty_{\mathrm{NCP}}(M)}
 \newcommand{\Kset}{\mathcal K}
-\newcommand{\Iev}{\mathcal I^{\mathrm{ev}}}
-\newcommand{\Orb}{\mathcal Z}
 \newcommand{\Rays}{\mathbb P_+TM}
 \newcommand{\periodic}{\operatorname{Per}}
 % Periodic unit vectors nondegenerate at their primitive period and their closure in the unit bundle.
 \newcommand{\NondegPer}[1]{\periodic_{\mathrm{nd}}(#1)}
 \newcommand{\NondegClosure}[1]{\overline{\NondegPer{#1}}}
-\newcommand{\Fix}{\operatorname{Fix}}
 \newcommand{\dif}{\mathcal D'}
 \newcommand{\inj}{\operatorname{inj}}
 \newcommand{\wc}{\mathcal G}
@@ -144,35 +112,27 @@
 \newcommand{\aiheading}[1]{#1\texorpdfstring{\quad{\normalfont\small(Fully AI-generated)}}{}}
 
 % Invariant probabilities and the prescribed area projection on S^gM.
-\newcommand{\InvProb}{\mathcal I}
 \newcommand{\AreaLifts}{\mathcal P}
-% Positive rays and radial changes of the unit bundle.
-\newcommand{\radial}[2]{\rho_{#1,#2}}
-% Mod-two boundaries with the flat topology, mass and p-widths.
 \newcommand{\Boundaries}{\mathcal Z_1^0(M;\mathbb Z_2)}
-% Flat norm on chains modulo two, computed with the indicated metric.
-\newcommand{\FlatNorm}[1]{\mathcal F_{#1}}
 \newcommand{\Mass}[1]{\mathbf M_{#1}}
-\newcommand{\Width}[1]{\omega_{#1}}
 \newcommand{\SweepClass}{\bar\lambda}
+\newcommand{\Width}[1]{\omega_{#1}}
 
 % Strict single-test conditions, their countable intersection, and the common residual set.
 \newcommand{\AdmissibleSet}[2]{\mathcal A_{#1,#2}}
 \newcommand{\BaseSet}{\mathcal A}
 \newcommand{\CommonSet}{\mathcal R}
 
-% Identification with positive rays and marked-period isolation.
+% Identification with positive rays.
 \newcommand{\raymap}[1]{\iota_{#1}}
-\newcommand{\Isolated}[1]{D_{#1}}
-\newcommand{\IsoClosure}[1]{E_{#1}}
 % The open conditions giving simultaneous orbit approximation.
 \newcommand{\OrbitOpen}[1]{\mathcal B_{#1}}
 
-% Angular projections and the two shifts of the geodesic vector field.
+% Angular projections.
 \newcommand{\ModeProj}[1]{\Pi_{#1}}
-\newcommand{\ShiftUp}{\eta_+}
-\newcommand{\ShiftDown}{\eta_-}
 % Ordered short-arc crossings and the endpoint maps to currents.
-\newcommand{\CrossPairs}[1]{E_{#1}^{\times}}
+\newcommand{\CrossPairs}[1]{\mathcal C_{#1}}
 \newcommand{\EndpointMap}[1]{J_{#1}}
-\newcommand{\OrientedMap}[1]{J_{#1}^{+}}
+
+% Weakly closed convex hull of symmetrized periodic probabilities.
+\newcommand{\OrbitHull}[1]{\mathcal H_{#1}}
