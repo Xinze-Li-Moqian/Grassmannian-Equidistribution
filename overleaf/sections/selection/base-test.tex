@@ -26,27 +26,24 @@ following intersection.
 Fix a countable family $\{\varphi_j\}_{j\ge1}\subset C^\infty(M,\R)$
 dense in $C(M,\R)$ with respect to the uniform norm. Set
 \begin{equation}\label{eq:base-set}
- \BaseSet:=\bigcap_{j=1}^\infty\bigcap_{n=1}^\infty
-                       \AdmissibleSet{\varphi_j}{1/n}.
+ \BaseSet:=\bigcap_{j,n\ge1}\AdmissibleSet{\varphi_j}{1/n}.
 \end{equation}
 \end{notation}
 
-\begin{proposition}[Open and dense admissibility]\label{prop:admissibility}
-\leavevmode\vadjust{\vbox to 0pt{\kern-2\baselineskip
+\begin{proposition}[Generic admissibility]\label{prop:admissibility}
+\leavevmode\ifreviewmarks\vadjust{\vbox to 0pt{\kern-2\baselineskip
   \hbox{\llap{\parbox[t]{\marginparwidth}{\raggedleft
     \normalfont\sffamily\scriptsize\bfseries\color{red}Review in\\progress}%
-    \hspace{\marginparsep}}}\vss}}\newline
-For every $\varphi\in C^\infty(M,\R)$ and every $\varepsilon>0$,
-the following hold.
+    \hspace{\marginparsep}}}\vss}}\fi
+The following hold.
 \begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
-\item The set $\AdmissibleSet{\varphi}{\varepsilon}$ is open and dense in $\Met^\infty(M)$.
-\item For every $\ConfClass{g}\in\Conf(M)$, the set
-$\AdmissibleSet{\varphi}{\varepsilon}\cap\ConfClass{g}$ is relatively open and dense
-in $\ConfClass{g}$.
+\item $\BaseSet$ is a dense $G_\delta$ subset of $\Met^\infty(M)$.
+\item\label{item:generic-class} For every $\ConfClass{g}\in\Conf(M)$, the intersection
+$\BaseSet\cap\ConfClass{g}$ is a dense $G_\delta$ subset of $\ConfClass{g}$.
 \end{enumerate}
 \end{proposition}
 
-The main difficulty lies in establishing density in (ii). In
+\Reviewed{The main difficulty lies in establishing density in~\ref{item:generic-class}. In
 earlier joint work with Staffa~\cite{LiStaffa}, the first author
 used a multiparameter family of conformal metrics
 \[
@@ -56,9 +53,10 @@ to compare arclength averages along closed geodesics with area
 averages on $M$. However, the differentiation argument in
 \cite[Proposition~6.1]{LiStaffa} allows a small perturbation of
 this family in the ambient space of metrics, which need not
-preserve $\ConfClass{g}$.
+preserve $\ConfClass{g}$.}
 
-Here, we require only the one-sided estimate \eqref{eq:witness}
+For each set in the intersection \eqref{eq:base-set},
+\Reviewed{we require only the one-sided estimate \eqref{eq:witness}
 for a single test function $\varphi$. This allows us to work
 directly along the conformal path
 \[
@@ -68,16 +66,30 @@ By combining the Weyl law~\cite{LMN} with the selection principle
 of Lemma~\ref{lem:first}, we obtain \eqref{eq:witness} without
 differentiating the widths or perturbing the prescribed path.
 The subsequent perturbation ensuring nondegeneracy is also
-conformal.
+conformal.}
 
-\begin{proof}
-It suffices to prove openness in (i) and density in (ii).
-Indeed, relative openness in (ii) follows immediately from (i),
-while density in (ii), applied to the conformal class of each
-metric, implies density in (i).
+\begin{proof}[\Reviewed{\proofname.}]
+By \eqref{eq:base-set}, we have
+\[
+\begin{aligned}
+ \BaseSet
+ &=\bigcap_{j,n\ge1}\AdmissibleSet{\varphi_j}{1/n},\\[4pt]
+ \BaseSet\cap\ConfClass{g}
+ &=\bigcap_{j,n\ge1}\bigl(\AdmissibleSet{\varphi_j}{1/n}\cap\ConfClass{g}\bigr).
+\end{aligned}
+\]
+Since both spaces are Baire (Section~\ref{sec:metrics}),
+\Reviewed{it suffices to prove that, for every $\varphi\in C^\infty(M,\R)$
+and every $\varepsilon>0$, the set $\AdmissibleSet{\varphi}{\varepsilon}$
+is open in $\Met^\infty(M)$ and its intersection with every prescribed
+conformal class is dense in that class.}
+
+\Reviewed{Indeed, relative openness follows from openness in the
+ambient space, while density within every conformal class implies
+density in the ambient space.}
 
 \smallskip
-\noindent\textbf{Part I. Openness in the ambient space.}
+\noindent\Reviewed{\ProofPart{part:admissibility-open}{Openness in the ambient space}}
 Let $g\in\AdmissibleSet{\varphi}{\varepsilon}$. We show that there
 exists an open neighborhood $\mathcal U$ of $g$ in $\Met^\infty(M)$
 such that
@@ -99,7 +111,7 @@ and after shrinking $\mathcal U$ we have
 $\mathcal U\subseteq\AdmissibleSet{\varphi}{\varepsilon}$.
 
 \smallskip
-\noindent\textbf{Part II. Density in a prescribed conformal class.}
+\noindent\Reviewed{\ProofPart{part:admissibility-dense}{Density in a prescribed conformal class}}
 Fix $g\in\Met^\infty(M)$ and let $U$ be an arbitrary relatively
 open neighborhood of $g$ in $\ConfClass{g}$. We shall prove that
 \[
@@ -107,7 +119,7 @@ open neighborhood of $g$ in $\ConfClass{g}$. We shall prove that
 \]
 
 \smallskip
-\noindent\emph{Step 1. Comparison at the endpoints.}
+\noindent\ProofStep{step:width-endpoints}{Comparison at the endpoints}
 Take $b>0$ so small that $g_t=e^{2t\varphi}g$ belongs to $U$
 for all $t\in[0,b]$. For each integer $p\geq1$,
 Theorem~\ref{thm:widths} gives continuity on $[0,b]$ of
@@ -127,7 +139,7 @@ With $b$ fixed, the Weyl law
 Fix $p$ large enough that $w_p(b)>w_p(0)$.
 
 \smallskip
-\noindent\emph{Step 2. Finite-dimensional critical representations.}
+\noindent\ProofStep{step:critical-representations}{Finite-dimensional critical representations}
 For each $t\in(0,b)$ choose a realization
 \[
  \Width p(g_t)=\sum_{i=1}^N m_i\Len{g_t}(\gamma_i)
@@ -217,7 +229,7 @@ $m_i\Len{g_t}(\gamma_i)$. Since $\partial_tG(t,x)\geq0$,
 Thus at $h=g_t\in U$ some $\gamma_i$ satisfies \eqref{eq:witness}.
 
 \smallskip
-\noindent\emph{Step 3. Removal of degeneracy.}
+\noindent\ProofStep{step:remove-degeneracy}{Removal of degeneracy}
 Let $\gamma$ be the selected geodesic, parametrized by arclength,
 and let $T=\Len h(\gamma)$. We shall preserve $\gamma$ and remove
 degeneracy at all multiples of $T$ simultaneously.
@@ -235,8 +247,10 @@ $\gamma$ in a single embedded arc, with $r$ the signed normal
 distance. Choose $\chi\in C_c^\infty(U_0)$ equal to one near a
 point of the arc and extend $a(u,r)=r\chi(u,r)$ by zero outside
 $U_0$ (Figure~\ref{fig:normal-perturbation}). Then $a=0$ along
-$\gamma$ and $\dd a=\dd r$ on a subarc. Compare the proofs of
-\cite[Lemma~2.6]{White} and \cite[Proposition~4.5]{LiStaffa}.
+$\gamma$ and $\dd a=\dd r$ on a subarc. We use a local conformal
+perturbation that preserves $\gamma$ as a geodesic (cf.~\GroupedCitations{%
+\cite[Lemma~4.1]{IrieDensity}; \cite[Proposition~4.5]{LiStaffa};
+\cite[Lemma~4]{MNS}; \cite[Lemma~2.6, Step~1]{White}}).
 
 \begin{figure}[!htb]
 \centering
@@ -302,23 +316,4 @@ arclength average is unchanged and the area average converges
 to that for $h$, so the strict inequality \eqref{eq:witness}
 persists. Thus $h_{s_j}\in U\cap\AdmissibleSet{\varphi}{\varepsilon}$
 for all sufficiently large $j$.
-\end{proof}
-
-\begin{corollary}\label{cor:base-generic}
-The set $\BaseSet$ is residual in $\Met^\infty(M)$, and
-$\BaseSet\cap\ConfClass{g}$ is residual in $\ConfClass{g}$
-for every $\ConfClass{g}\in\Conf(M)$.
-\end{corollary}
-\begin{proof}
-By Proposition~\ref{prop:admissibility}(i), \eqref{eq:base-set} expresses $\BaseSet$
-as a countable intersection of open dense sets in $\Met^\infty(M)$.
-For each $\ConfClass{g}\in\Conf(M)$ we have
-\[
- \BaseSet\cap\ConfClass{g}
-   =\bigcap_{j,n\ge1}\bigl(\AdmissibleSet{\varphi_j}{1/n}\cap\ConfClass{g}\bigr).
-\]
-Each factor on the right is relatively open and dense in
-$\ConfClass{g}$ by Proposition~\ref{prop:admissibility}(ii). Since both spaces
-are Baire by Section~\ref{sec:metrics}, both intersections are dense
-$G_\delta$ sets in their respective spaces.
 \end{proof}

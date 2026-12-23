@@ -70,8 +70,8 @@ $\Rays=(TM\setminus0)/\R_{>0}$ by weak convergence against
 continuous tests (Section~\ref{sec:probability}).
 
 A primitive closed geodesic traverses its orbit once. We recall the
-period conventions in Section~\ref{sec:measures} and the meaning
-of hyperbolicity in Section~\ref{sec:returns}.
+period conventions and the meaning of hyperbolicity in
+Section~\ref{sec:returns}.
 
 \begin{theorem}[Equidistribution in every conformal class]\label{thm:main}
 There exists a dense $G_\delta$ set $\CommonSet\subset\Met^\infty(M)$
@@ -140,72 +140,124 @@ plane and torus (Corollary~\ref{cor:transversal}). We impose no
 upper bound on the periods and no localization condition on the
 perturbations.
 
-Our two other results address different obstructions to
-\eqref{eq:prefix}. Let $\Conj$ be the set of metrics admitting
-conjugate points and $\Noc$ its complement. Within a prescribed
-class $\ConfClass{g}$ we write
-\[
-   \IntN{g}:=\Int_{\ConfClass{g}}\bigl(\Noc\cap\ConfClass{g}\bigr).
-\]
-For a distribution, invariance and projection are understood by
+The question of whether an invariant distribution is determined
+by its projection arises in geometric inverse problems.
+Flaminio~\cite{Flaminio} proved that on a positively curved sphere
+every even flow-invariant distribution is uniquely determined by
+its projection. Bohr, Lefeuvre and Paternain
+\cite[\S1.2, Theorem~1.3]{BLP} obtained a quantitative version of
+this result. In the discussion following their theorem, they
+observed that one could replace positive curvature by the existence
+of conjugate points along every geodesic.
+
+This raises a natural question.
+\emph{To what extent can the existence of conjugate points along
+only some geodesics imply global projection rigidity?}
+Our next theorem shows that for generic metrics a single pair
+of conjugate points suffices.
+
+We denote by $\Conj$ and $\Noc$ the spaces of smooth Riemannian
+metrics with and without conjugate points, respectively.
+For distributions, invariance and projection are understood by
 duality on smooth tests as in Section~\ref{sec:measures}.
 Write $\AreaLifts_g$ for the even flow-invariant probabilities
 with projection $\AreaProbElement{g}$.
 
-\begin{theorem}[Rigidity of the projection]\label{thm:rigidity}
-For $g\in\CommonSet\cap\Conj$, every even flow-invariant
-distribution is determined by its projection. In particular
-$\AreaLifts_g=\{\LiouvilleProb g\}$. For such a metric, if
-a sequence of even invariant probabilities projects to measures
-converging to $\AreaProbElement{g}$, the sequence itself converges to
-$\LiouvilleProb g$.
+\begin{theorem}[Projection rigidity]\label{thm:rigidity}
+Let $g\in\CommonSet\cap\Conj$. Then the following hold.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item\label{item:projection-uniqueness} \textbf{\upshape Uniqueness.}
+Every even flow-invariant distribution on $S^gM$ is uniquely
+determined by its projection onto $M$.
+In particular, $\AreaLifts_g=\{\LiouvilleProb g\}$.
+
+\item\label{item:projection-convergence} \textbf{\upshape Convergence.}
+For every sequence of even flow-invariant probability measures
+$\sigma_j$ on $S^gM$,
+\[
+  \pi\push\sigma_j\weak\AreaProbElement g
+  \quad\Longrightarrow\quad
+  \sigma_j\weak\LiouvilleProb g.
+\]
+\end{enumerate}
 \end{theorem}
 
-Theorem~\ref{thm:criterion} gives a fixed-metric hypothesis for
-this conclusion. It suffices, for instance, that on some nonempty
-open subset of the conjugate region periodic orbits isolated at
-their marked periods be dense. We give an analytic example in
+Proposition~\ref{prop:lowest-modes} gives a fixed-metric criterion for
+projection rigidity. It suffices that periodic vectors
+isolated at some marked period be dense in a nonempty open subset
+of the conjugate region. We give an analytic example in
 Section~\ref{sec:closing} where periodic vectors are dense
 everywhere yet the projected area has many even invariant lifts.
 
-\begin{theorem}[Individual oriented orbits]\label{thm:individual}
-For every $\ConfClass{g_0}\in\Conf(M)$ and \emph{every}
-$g\in\IntN{g_0}$ there are
-geometrically distinct oriented primitive hyperbolic closed
-geodesics $\gamma_j$ such that
+In the absence of conjugate points, we take a different approach
+inspired by the intersection geometry underlying marked length
+spectrum rigidity
+\GroupedCitations{\cite{Otal}; \cite[Proposition~1.3 and Corollary~1.4]{CFF}}.
+In this setting geodesics in the universal cover are globally
+minimizing. When $\chi(M)<0$, their ideal endpoints
+record which pairs cross transversely. This allows us to compare
+geodesics for different metrics through their endpoint currents.
+
+The key to approximation by individual orbits is that the current
+of an invariant probability can itself be approximated by the
+currents of single periodic orbits (Lemma~\ref{lem:lift}).
+The current alone may admit several lifts. To select the desired
+one, we use conformal variations to control the projection as well.
+Together these two data determine an even invariant measure
+(Corollary~\ref{cor:joint}).
+
+\begin{theorem}[Approximation by individual closed geodesics]\label{thm:individual}
+The following hold.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item\label{item:individual-liouville} \textbf{\upshape Liouville measure.}
+For every $\ConfClass{g_0}\in\Conf(M)$ and every
 \[
-                     \posorb{\gamma_j}\weak\LiouvilleProb g .
+ g\in\IntN{g_0},
 \]
-For $g\in\CommonSet\cap\Noc$ the same assertion holds with
-any even flow-invariant probability in place of $\LiouvilleProb g$.
+there exists a sequence of geometrically distinct, oriented,
+primitive hyperbolic closed $g$-geodesics $\gamma_j$ such that
+\[
+ \posorb{\gamma_j}\weak\LiouvilleProb g.
+\]
+
+\item\label{item:individual-even} \textbf{\upshape Even invariant measures.}
+For every $g\in\CommonSet\cap\Noc$ and every even flow-invariant
+probability measure $\sigma$ on $S^gM$, there exists such a sequence
+satisfying
+\[
+ \posorb{\gamma_j}\weak\sigma.
+\]
+\end{enumerate}
 \end{theorem}
 
-For each $\ConfClass{g}\in\Conf(M)$ we have
+The first assertion requires only that the absence of conjugate
+points be stable under sufficiently small conformal perturbations.
+Indeed, for each $\ConfClass{g}\in\Conf(M)$,
 \[
  \bigl(\Int_{\Met^\infty(M)}\Noc\bigr)\cap\ConfClass{g}
        \subseteq \IntN{g}.
 \]
-The first assertion requires stability only under conformal
-perturbations. The second holds in particular for generic
-metrics in each $\IntN{g}$.
-The two assertions use different quantifiers. Neither requires
-uniform hyperbolicity or ergodicity of Liouville measure.
-We will also obtain a criterion for symmetrized equidistribution
-on an arbitrary closed surface in terms of actual self-intersections.
-See Corollary~\ref{cor:count}.
+The second assertion allows an arbitrary even flow-invariant
+probability measure as the target and holds in particular for
+generic metrics in each such relative interior. Neither assertion
+requires uniform hyperbolicity or ergodicity of the Liouville measure.
+
+We also obtain a criterion for symmetrized equidistribution on
+an arbitrary closed surface in terms of actual self-intersections
+(Corollary~\ref{cor:count}).
 
 \subsection{Strategy of the proof}\label{sec:outline}
 Section~\ref{sec:preliminaries} collects the facts about varying
-metrics, periodic orbits and widths that we need. For metrics
+metrics, periodic orbits and invariant measures that we need. For metrics
 with conjugate points we first choose closed geodesics
 by varying the metric against one function on $M$ at a time
 (Section~\ref{sec:selection}). The resulting measure has the right
 projection. Its support supplies the periodic vectors needed to
 determine its angular distribution by Fourier analysis
-(Section~\ref{sec:rigidity}). Without conjugate points we can
-record how often two geodesics cross by intersecting their endpoint
-currents. The projection and the current together determine an even
-invariant measure (Sections~\ref{sec:crossings} and~\ref{sec:currents}).
-In Section~\ref{sec:fixed} we arrange both data while approximating
-by individual orbits of the original metric. Section~\ref{sec:closing}
-constructs the length-weighted sequence and proves the closing results.
+(Section~\ref{sec:rigidity}). In Section~\ref{sec:periodic-approximation} we treat
+metrics without conjugate points. On surfaces of negative Euler
+characteristic the projection and the endpoint current together
+determine an even invariant measure (Corollary~\ref{cor:joint}).
+We arrange both data while approximating by individual orbits
+of the original metric. Section~\ref{sec:closing} constructs the
+length-weighted sequence and proves the closing results.

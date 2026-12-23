@@ -1,0 +1,34 @@
+\section{Equidistribution and the closing lemma}\label{sec:closing}
+
+With the common set of metrics from Proposition~\ref{prop:common}
+we first pass from a convex hull of orbit probabilities to a
+sequence of actual geodesics. To close a prescribed ray in a
+conformal class we shall need a separate local perturbation.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Proposition~\ref{prop:common} gives the required density of
+$\CommonSet$ in the full space and in every conformal class.
+For $g\in\CommonSet$, Corollary~\ref{cor:conj} and
+Theorem~\ref{thm:individual} put $\LiouvilleProb g$ in the closed
+convex hull of the oriented primitive periodic probabilities. In
+the conjugate case use both orientations of each symmetrized orbit.
+
+Use a summable weighted sum of absolute differences on a dense
+sequence in the unit ball of continuous tests to measure weak
+approximation. For each $k\ge1$ choose a finite block with
+length-weighted average within $1/k$ of $\LiouvilleProb g$.
+Indeed, given a finite convex combination with coefficients $a_i$
+and lengths $L_i$, taking $\lfloor na_i/L_i\rfloor$ copies of
+each orbit approximates that combination as $n\to\infty$. Let $b_k$
+be the total length of the block. Repeat each block at least
+once and sufficiently often that the cumulative length after
+stage $k$ is at least $k(1+b_{k+1})$. Completed blocks converge in
+average by splitting off any fixed initial part. An incomplete
+block at stage $k+1$ contributes a fraction at most $1/k$.
+This gives convergence along all prefixes, and symmetrization
+preserves the limit.
+\end{proof}
+
+\input{sections/closing/jets}
+\input{sections/closing/rays}
+\input{sections/closing/examples}

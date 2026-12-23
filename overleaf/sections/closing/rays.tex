@@ -1,33 +1,4 @@
-\section{Equidistribution, closing and examples}\label{sec:closing}
-
-With the common set of metrics from Proposition~\ref{prop:common}
-we first pass from a convex hull of orbit probabilities to a
-sequence of actual geodesics. To close a prescribed ray in a
-conformal class we shall need a separate local perturbation.
-
-\begin{proof}[Proof of Theorem~\ref{thm:main}]
-For $g\in\CommonSet$, Corollary~\ref{cor:conj} and
-Theorem~\ref{thm:individual} put $\LiouvilleProb g$ in the closed
-convex hull of the oriented primitive periodic probabilities. In
-the conjugate case use both orientations of each symmetrized orbit.
-
-Use a summable weighted sum of absolute differences on a dense
-sequence in the unit ball of continuous tests to measure weak
-approximation. For each $k\ge1$ choose a finite block with
-length-weighted average within $1/k$ of $\LiouvilleProb g$.
-Indeed, given a finite convex combination with coefficients $a_i$
-and lengths $L_i$, taking $\lfloor na_i/L_i\rfloor$ copies of
-each orbit approximates that combination as $n\to\infty$. Let $b_k$
-be the total length of the block. Repeat each block at least
-once and sufficiently often that the cumulative length after
-stage $k$ is at least $k(1+b_{k+1})$. Completed blocks converge in
-average by splitting off any fixed initial part. An incomplete
-block at stage $k+1$ contributes a fraction at most $1/k$.
-This gives convergence along all prefixes, and symmetrization
-preserves the limit.
-\end{proof}
-
-\subsection{The endpoint of a perturbed geodesic}\label{sec:periods}
+\subsection{Local perturbations of a periodic orbit}\label{sec:periods}
 \begin{lemma}\label{lem:move}
 Let $d\in\Rays$ be periodic for $h$, of primitive period $T$.
 There exist smooth functions $u_1,u_2$ on $M$ such that for
@@ -44,7 +15,9 @@ zero with the displacement of the ray.
 \end{lemma}
 \begin{proof}
 Write $\gamma$ for the unit-speed geodesic through the
-$h$-unit representative of $d$. As in Proposition~\ref{prop:admissibility},
+$h$-unit representative of $d$. As in the proof of
+Proposition~\ref{prop:admissibility}
+(Part~\ref{part:admissibility-dense}, Step~\ref{step:remove-degeneracy}),
 take a short isolated arc
 of the orbit away from $P$ and the initial point. Use arclength and
 normal coordinates $(s,r)$ there. For two smooth functions
@@ -73,7 +46,7 @@ initial ray for a metric arbitrarily close to $h$ as the
 ray tends to $d$.
 \end{proof}
 
-\subsection{Prescribing a ray}
+\subsection{Prescribed initial rays}
 \begin{proof}[Proof of Theorem~\ref{cor:closing-lemma}]
 Full support of $\LiouvilleProb g$ and Theorem~\ref{thm:main}
 give density of periodic vectors for each $g\in\CommonSet$.
@@ -160,72 +133,3 @@ there are arbitrarily close exactly closable rays on this surface,
 and translations move the prescribed ray to them. In each case
 pull back the witnessing metrics and rescale as above.
 \end{proof}
-
-\subsection{Why periodic density alone is insufficient}
-A flat torus already shows that individual symmetrized orbit
-probabilities need not approach Liouville probability without
-a further hypothesis. The direction in a parallel frame is
-constant up to reversal, and the space of antipodal pairs is
-compact. The next example has conjugate points and tests the
-periodic-orbit hypothesis in Theorem~\ref{thm:criterion}.
-Consider the analytic torus
-\[
-     g=\dd r^2+a(r)^2\dd\theta^2,\qquad
-     a(r)=2+\cos r,\qquad r,\theta\in\R/2\pi\mathbb Z .
-\]
-The outer parallel $r=0$ has curvature $1/3$ and length $6\pi$.
-It has conjugate points and every iterate is nondegenerate.
-With $\vartheta$ measured from the meridian,
-$p=a^2\dot\theta=a\sin\vartheta$ is conserved.
-
-For $0<p<1$ the angular advance per meridian cycle is
-$\int_0^{2\pi}p/(a\sqrt{a^2-p^2})\,\dd r$, strictly increasing.
-For $1<p<3$ it is four times the integral of the same function
-from $0$ to $\arccos(p-2)$. This is real analytic in $p$ by
-the substitution $\sin(r/2)=\sqrt{(3-p)/2}\sin v$, and diverges
-as $p\downarrow1$ by comparison with the limiting integral near
-$r=\pi$. Thus in both regions rational multiples of $2\pi$ occur
-densely. The corresponding entire regular levels are periodic.
-Using reversal and taking closures gives density in the unit
-bundle.
-
-\vspace{0pt plus 3em}
-Nevertheless choose $0\ne\chi\ge0$ smooth with compact support
-in $(0,1)$ and set
-\[
-      B(s)=\sqrt{s}\int_0^s\frac{\chi'(u)}{\sqrt{s-u}}\,\dd u .
-\]
-It is smooth, vanishes near zero and is negative for $s\ge1$
-by integration by parts.
-
-For $y>0$, the substitution $s=y\sin^2\vartheta$ and the definition
-of $B$ give
-\[
-\begin{aligned}
- \int_0^{2\pi}B(y\sin^2\vartheta)\,\frac{\dd\vartheta}{2\pi}
- &=\frac1\pi\int_0^y\frac{B(s)}{\sqrt{s(y-s)}}\,\dd s\\
- &=\frac1\pi\int_0^y\chi'(u)
-   \left(\int_u^y\frac{\dd s}{\sqrt{(s-u)(y-s)}}\right)\dd u\\
- &=\int_0^y\chi'(u)\,\dd u=\chi(y).
-\end{aligned}
-\]
-Here $\chi(0)=0$ and $s=u+(y-u)\sin^2 v$ gives $\pi$ for the inner
-integral. Replacing $\chi'$ by $|\chi'|$ justifies the interchange.
-Since $a^2\ge1$, the measures $(1+\varepsilon B(p^2))\LiouvilleProb g$
-for small nonzero $\varepsilon$ are distinct smooth positive members
-of $\AreaLifts_g$. The regular periodic levels responsible for
-density carry whole families of orbits of the same period.
-
-These measures can themselves be obtained as limits of length-weighted
-symmetrized averages. On each regular component the return is
-a rotation, with return time depending only on $p$. At an irrational
-rotation the invariant probability on that component is unique,
-so it is the limit of periodic probabilities on neighboring
-rational levels. The exceptional levels have zero volume, since
-there are only countably many rational levels and finitely many
-critical values. Disintegrating the smooth probability over the
-regular components therefore puts it in the closed convex hull
-of periodic probabilities. Symmetrization and the block construction
-above give the assertion. No bounded number of
-orbits per average could approximate $\LiouvilleProb g$ here,
-since their $p^2$-distributions have a bounded number of atoms.

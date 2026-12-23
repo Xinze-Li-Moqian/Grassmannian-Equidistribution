@@ -1,108 +1,6 @@
-\subsection{Periodic orbits and orbital measures}\label{sec:measures}
-
-A vector $z\in S^gM$ is \emph{periodic} if $\geoflow gt z=z$ for
-some $t>0$. Its orbit is the tangent lift of a unit-speed closed
-$g$-geodesic.
-
-\begin{definition}[Primitive closed geodesics]\label{def:primitive}
-Let $\gamma$ be a unit-speed closed $g$-geodesic. Its
-\emph{primitive period} is
-\[
- T:=\min\{t>0:(\gamma(t),\dot\gamma(t))
-                  =(\gamma(0),\dot\gamma(0))\}.
-\]
-We call the period specified by the parametrization of $\gamma$
-its \emph{marked period}. We say that $\gamma$ is \emph{primitive}
-if its marked period is $T$.
-\end{definition}
-The return times form a closed subgroup of $\R$, and the unit
-speed condition excludes arbitrarily small positive returns.
-Thus the marked period is $mT$ for some integer $m\geq1$, and
-$\gamma:\R/(mT\mathbb Z)\to M$ traverses its primitive orbit
-exactly $m$ times.
-A closed geodesic is \emph{simple} if it is an embedding of its
-parameter circle into $M$. A primitive geodesic may have
-self-intersections, since a return to the same point need not
-restore the initial velocity.
-
-\subsubsection{Comparing metrics on a fixed bundle}
-A unit vector for $g$ need not have unit length for $h$.
-Its positive ray, however, has a unique unit representative for
-each metric. Keeping the ray also keeps the direction of travel.
-
-\begin{notation}[Comparing unit bundles]\label{not:rays}
-Write $\Rays=(TM\setminus 0)/\R_{>0}$ for the bundle of positive
-rays. The identifications and changes of representative are
-\[
- \begin{aligned}
- \raymap g:S^gM&\longrightarrow\Rays,
- & (x,v)&\longmapsto(x,[v]),\\
- \radial gh=(\raymap h)^{-1}\circ\raymap g:S^gM&\longrightarrow S^hM,
- & (x,v)&\longmapsto(x,v/|v|_h).
- \end{aligned}
-\]
-For measures $m_j$ on $S^{g_j}M$ and $m$ on $S^gM$, weak
-convergence on varying bundles means
-\[
- (\raymap{g_j})\push m_j\weak(\raymap g)\push m
- \quad\text{on }\Rays.
-\]
-\end{notation}
-
-Projection and reversal are the same on this common space for
-all metrics (Figure~\ref{fig:radial}). We also write $\geoflow gt$
-for $\raymap g\circ\geoflow gt\circ(\raymap g)^{-1}$ on $\Rays$.
-This flow still depends on $g$.
-
-\begin{figure}[!htb]
-\centering
-\input{figures/radial}
-\caption{The two unit representatives of a positive ray can
-have different lengths in a fixed frame. Projection to $M$
-commutes with passage to rays. The bottom formula compares the
-pushforwards of probabilities on varying bundles.}
-\label{fig:radial}
-\end{figure}
-
-
-\subsubsection{Orbital measures and the Liouville probability}
-Let $\gamma$ have primitive period $T$ and marked period $mT$,
-and put $z=(\gamma(0),\dot\gamma(0))$. In the notation of
-\eqref{eq:orbits}, the two orbital measures act on a continuous
-function $\varphi$ on $S^gM$ by
-\[
- \begin{aligned}
- \posorbmeas\gamma(\varphi)
- &=\int_0^{mT}\varphi(\geoflow gt z)\,\dd t
-   =m\int_0^T\varphi(\geoflow gt z)\,\dd t,\\
- \orbmeas\gamma(\varphi)
- &=\tfrac12\bigl(\posorbmeas\gamma(\varphi)
-              +\posorbmeas\gamma(\varphi\circ R)\bigr).
- \end{aligned}
-\]
-Both have mass $mT=\Len g(\gamma)$. Dividing by this length
-gives $\posorb\gamma$ and $\symorb\gamma$, which are unchanged
-by iteration.
-
-For comparison, the Liouville measure assigns uniform angular
-measure to each fiber. In a local orthonormal frame,
-\[
- \dd\Liouville g=\areaform g\,\dd\theta,\qquad
- \dd\LiouvilleProb g=\frac{\dd\Liouville g}{2\pi\Ar g}
-                    =\AreaProbElement g\,\frac{\dd\theta}{2\pi}.
-\]
-Here $\dd\theta$ denotes angular length, invariant under rotations
-and reflections, so these expressions also apply on a nonorientable
-surface. Liouville's theorem gives flow invariance. Reversal
-shifts the angle by $\pi$ and hence preserves both measures.
-Integration over the circle gives
-\[
- \pi\push\Liouville g=2\pi\,\areaform g,\qquad
- \pi\push\LiouvilleProb g=\AreaProbElement g.
-\]
-
-We separate the three conditions just verified, since the projection
-alone only specifies how mass is distributed on the surface.
+For distributions we use the same pushforward identity with smooth
+maps and tests. In particular flow invariance and reversal symmetry
+are understood by duality.
 
 \begin{definition}[Invariant probabilities]\label{def:admissible}
 In $\Prob(S^gM)$ put
@@ -114,10 +12,17 @@ In $\Prob(S^gM)$ put
  \end{aligned}
 \]
 \end{definition}
-Thus $\LiouvilleProb g\in\AreaLifts_g$. For distributions on
-compact manifolds we use the same duality
-$(F\push m)(\varphi)=m(\varphi\circ F)$ as for measures, with
-smooth maps and smooth tests.
+In orthonormal frames $\dd\Liouville g=\areaform g\,\dd\theta$,
+with angular length independent of orientation. Hence
+$\pi\push\Liouville g=2\pi\,\areaform g$. By Liouville's theorem
+and symmetry under $\theta\mapsto\theta+\pi$, the normalized
+measure $\LiouvilleProb g$ belongs to $\AreaLifts_g$.
+
+For a closed geodesic $\gamma$ with initial vector $z$ and marked
+period $mT$, the occupation measure
+$\posorbmeas\gamma=\int_0^{mT}\delta_{\geoflow gt z}\,\dd t$
+and its symmetrization $\orbmeas\gamma$ have mass $mT$. Iteration
+leaves their normalizations \eqref{eq:orbits} unchanged.
 
 \begin{lemma}[Projection of orbital probabilities]\label{lem:orbit-projection}
 For every oriented unit-speed closed $g$-geodesic $\gamma$,
@@ -140,19 +45,14 @@ from \eqref{eq:orbits} and the unit-speed parametrization.
 \end{proof}
 
 \begin{definition}[Equidistribution]\label{def:equidistribution}
-Let $(\gamma_j)_{j\geq1}$ be a sequence of oriented closed
-$g$-geodesics. Weighting the first $N$ orbits by their lengths gives
-the oriented and symmetrized probabilities
+For oriented closed $g$-geodesics $\gamma_j$ set
 \[
  \OrientedAverage N:=
- \frac{\displaystyle\sum_{j=1}^N\posorbmeas{\gamma_j}}
-      {\displaystyle\sum_{j=1}^N\Len g(\gamma_j)},
+ \frac{\sum_{j=1}^N\posorbmeas{\gamma_j}}{\sum_{j=1}^N\Len g(\gamma_j)},
  \qquad
- \SymAverage N:=\frac{\OrientedAverage N+R\push\OrientedAverage N}{2}
- =\frac{\displaystyle\sum_{j=1}^N\orbmeas{\gamma_j}}
-       {\displaystyle\sum_{j=1}^N\Len g(\gamma_j)}.
+ \SymAverage N:=\frac{\OrientedAverage N+R\push\OrientedAverage N}{2}.
 \]
-We distinguish the following four notions of equidistribution.
+We distinguish the following limits.
 \[
  \begin{aligned}
  \pi\push\SymAverage N&\weak\AreaProbElement g
@@ -166,18 +66,9 @@ We distinguish the following four notions of equidistribution.
  \end{aligned}
 \]
 \end{definition}
-The first three limits concern the first $N$ orbits together as
-$N\to\infty$. The last concerns a single orbit at a time as $j\to\infty$.
-By Lemma~\ref{lem:orbit-projection},
-$\pi\push\OrientedAverage N=\pi\push\SymAverage N$ for every $N$.
-The two sequences in
-Figure~\ref{fig:sampling} show why knowing this projection alone
-can leave the angular distribution undetermined.
-
-\subsubsection{Weak limits under metric variation}
-A limit of invariant probabilities must be tested against the
-flow of the limiting metric. The next lemma explains why one
-can pass to that flow even though the test functions then vary.
+The first three averages use length weights, and
+$\pi\push\OrientedAverage N=\pi\push\SymAverage N$ by
+Lemma~\ref{lem:orbit-projection}.
 
 \begin{lemma}[Weak limits]\label{lem:closed-graph}
 Let $g_j\to g$ smoothly and let probabilities $m_j$ on $S^{g_j}M$
@@ -188,30 +79,19 @@ has closed graph and compact values. Moreover
 $\LiouvilleProb{g_j}\weak\LiouvilleProb g$.
 \end{lemma}
 \begin{proof}
-Fix $t\in\R$ and identify the unit bundles with $\Rays$ as in
-Notation~\ref{not:rays}. The time maps $\geoflow{g_j}t$ converge
-uniformly to $\geoflow gt$ by smooth dependence of the geodesic
-equation on the metric. If $m_j$ is invariant, then for every
-$F\in C(\Rays,\R)$,
+On $\Rays$ the time maps $\geoflow{g_j}t$ converge uniformly to
+$\geoflow gt$ for fixed $t$, by continuous dependence of the
+geodesic equation. For invariant $m_j$ and $F\in C(\Rays,\R)$,
 \[
-\begin{aligned}
- \left|\int F\circ\geoflow gt\,\dd m-\int F\,\dd m\right|
- &\leq\left|\int (F\circ\geoflow gt-F)\,\dd(m-m_j)\right|\\
- &\quad+\norm{F\circ\geoflow gt-F\circ\geoflow{g_j}t}_\infty
- \longrightarrow0 .
-\end{aligned}
+ m(F\circ\geoflow gt)=\lim_j m_j(F\circ\geoflow{g_j}t)
+ =\lim_j m_j(F)=m(F),
 \]
-The first term tends to zero by weak convergence and the second
-by uniform continuity of $F$. Thus $m$ is invariant.
-Under the same identification, projection and reversal are fixed
-maps. Lemma~\ref{lem:weak-compactness}(ii) therefore gives
-$\pi\push m_j\weak\pi\push m$ and $R\push m_j\weak R\push m$.
-In local frames orthonormalized for $g_j$ the area
-densities and the rays corresponding to each angle converge
-uniformly on compact sets. Integrate against $\dd\theta/(2\pi)$
-and use a partition of unity to obtain Liouville convergence.
-Projection gives convergence of the normalized areas as well.
-All three conditions therefore pass to limits. The fibers of
-these graphs are compact since they are closed in $\Prob(\Rays)$,
-which is compact by Lemma~\ref{lem:weak-compactness}(i).
+since the varying tests converge uniformly. Projection and reversal
+are fixed continuous maps. In local frames orthonormalized for $g_j$,
+both the normalized area densities and the rays corresponding to
+each angle converge uniformly on compact coordinate sets, uniformly
+in the angle. Integrating against $\dd\theta/(2\pi)$ and using a
+partition of unity gives Liouville convergence. Thus all three
+conditions pass to the limit, and the fibers are closed subsets
+of the compact space $\Prob(\Rays)$.
 \end{proof}

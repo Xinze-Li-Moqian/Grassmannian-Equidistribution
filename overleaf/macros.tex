@@ -1,7 +1,38 @@
-% Internal reading status. Use \reviewmarksfalse for a clean copy.
+% Author-confirmed reading progress. Change this one line to \reviewmodetrue
+% for a coloured copy. Untagged text keeps its original colour.
+\newif\ifreviewmode
+\reviewmodefalse
+\definecolor{ReviewGreen}{HTML}{285F49}
+\definecolor{ReviewBlue}{HTML}{304F78}
+\newcommand{\reviewpassage}[2]{%
+  \ifreviewmode\begingroup\color{#1}\fi
+  #2%
+  \ifreviewmode\endgroup\fi}
+\newcommand{\Reviewed}[1]{\reviewpassage{ReviewGreen}{#1}}
+\newcommand{\PartiallyReviewed}[1]{\reviewpassage{ReviewBlue}{#1}}
+
+% Link directly to the part or step of a proof used elsewhere.
+\newcounter{proofpart}[theorem]
+\renewcommand{\theproofpart}{\Roman{proofpart}}
+\newcounter{proofstep}[proofpart]
+\newcommand{\ProofPart}[2]{%
+  \refstepcounter{proofpart}\label{#1}\textbf{Part \theproofpart. #2.}}
+\newcommand{\ProofStep}[2]{%
+  \refstepcounter{proofstep}\label{#1}\emph{Step \theproofstep. #2.}}
+
+% Share one pair of brackets. Each \cite retains its own locator and link.
+\makeatletter
+\newcommand{\GroupedCitations}[1]{%
+  \begingroup
+  \def\@cite##1##2{\citeform{##1}\if@tempswa,~##2\fi}%
+  \@citestyle[#1]%
+  \endgroup}
+\makeatother
+
+% Retired margin notes are retained in the source only. They do not
+% supply the status of any passage in either edition.
 \newif\ifreviewmarks
 \reviewmarksfalse
-\definecolor{ReviewGreen}{HTML}{187345}
 \newcommand{\reviewed}{%
   \ifreviewmarks
     \textcolor{ReviewGreen}{\normalfont\small\sffamily[Reviewed]}\enspace
@@ -32,6 +63,13 @@
 \newcommand{\CurvatureTensor}[1]{\operatorname{Rm}_{#1}}
 \newcommand{\FlowSymbol}{\Phi}
 \newcommand{\geoflow}[2]{\FlowSymbol^{#1}_{#2}}
+% Canonical geometry on the unit tangent bundle.
+\newcommand{\ContactForm}{\lambda}
+\newcommand{\ContactPlane}[1]{\ker\ContactForm_{#1}}
+\newcommand{\PositiveNormal}[1]{#1^\perp}
+\DeclareMathOperator{\LinSpan}{span}
+% Scalar Jacobi solution obtained by pairing with a covector at z.
+\newcommand{\JacobiScalar}[1]{j_{#1}}
 % Local Poincare return map on a transverse disk.
 \newcommand{\ReturnMap}{\Xi}
 
@@ -82,12 +120,12 @@
 \newcommand{\InfiniteJet}[1]{j^\infty_{#1}}
 % The following sets depend only on the class, not on its representative.
 % Relative interior of the metrics without conjugate points, and closable rays.
-\newcommand{\IntN}[1]{\mathcal O_{\ConfClass{#1}}}
+\newcommand{\IntN}[1]{\Int_{\ConfClass{#1}}\bigl(\ConfClass{#1}\cap\Noc\bigr)}
 \newcommand{\ClosingRays}[1]{\mathcal D_{\ConfClass{#1}}}
 
 % Metric regions, invariant measures and dynamical notation.
-\newcommand{\Conj}{\mathcal C}
-\newcommand{\Noc}{\mathcal N}
+\newcommand{\Conj}{\Met^\infty_{\mathrm{CP}}(M)}
+\newcommand{\Noc}{\Met^\infty_{\mathrm{NCP}}(M)}
 \newcommand{\Kset}{\mathcal K}
 \newcommand{\Iev}{\mathcal I^{\mathrm{ev}}}
 \newcommand{\Orb}{\mathcal Z}

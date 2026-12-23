@@ -1,31 +1,67 @@
-For a fixed $g\in\BaseSet$, the geodesic in \eqref{eq:witness}
-may still depend on the test and the error. By
-Lemma~\ref{lem:orbit-projection}, each arclength average is an
-integral against a projected orbit probability.
-We use convex separation to obtain a single measure with the
-prescribed projection. Compare the finite-dimensional separation
-argument of Marques, Neves and Song~\cite[proof of Lemma~3]{MNS}.
+Our goal is to construct, for each $g\in\BaseSet$, a single
+probability measure $\sigma$ on $S^gM$ satisfying
+\[
+ \pi\push\sigma=\AreaProbElement g.
+\]
+We shall obtain $\sigma$ as a \weakstar{} limit of convex combinations
+of the symmetrized orbit probabilities of nondegenerate closed
+$g$-geodesics.
+
+Fix $g\in\BaseSet$. By \eqref{eq:base-set}, for every $j,n\geq1$
+there exists a nondegenerate closed $g$-geodesic $\gamma_{j,n}$ such that
+\[
+\begin{aligned}
+ \int_M\varphi_j\,\dd(\pi\push\symorb{\gamma_{j,n}})
+ &=\frac{1}{\Len g(\gamma_{j,n})}
+   \int_{\gamma_{j,n}}\varphi_j\,\LengthElement g
+ &&\quad\text{(Lemma~\ref{lem:orbit-projection})}\\[6pt]
+ &>\frac{1}{\Ar g}\int_M\varphi_j\,\areaform g-\frac{1}{n}
+ &&\quad\text{(Definition~\ref{def:test-open})}\\[6pt]
+ &=\int_M\varphi_j\,\AreaProbElement g-\frac{1}{n}.
+\end{aligned}
+\]
+Although $\gamma_{j,n}$ may depend on both $\varphi_j$ and $1/n$,
+we seek a single measure $\sigma$ for which
+\[
+ \int_M\varphi\,\dd(\pi\push\sigma)
+ =\int_M\varphi\,\AreaProbElement g
+ \qquad\text{for all }\varphi\in C(M,\R).
+\]
+We achieve this through a convex separation argument similar to that
+of Marques, Neves and Song~\cite[proof of Lemma~3]{MNS}.
 
 \newcommand{\xinzeReviewText}{\normalfont\sffamily\scriptsize\bfseries
   \color{red}Reviewed\\by Xinze\\19 Dec 2026\\16:47 EST}
 \newcommand{\xinzeReviewNote}{%
+  \ifreviewmarks
   % Anchor to the left edge of the text on both odd and even pages.
   \vadjust{\vbox to 0pt{\kern-\baselineskip
     \hbox{\llap{\parbox[t]{\marginparwidth}{\raggedleft\xinzeReviewText}%
-      \hspace{\marginparsep}}}\vss}}}
+      \hspace{\marginparsep}}}\vss}}\fi}
 
-\begin{proposition}\label{prop:base}
-For every $g\in\BaseSet$\xinzeReviewNote{}
-there exists a probability measure
+\begin{proposition}[Construction of an invariant measure]\label{prop:base}
+For every $g\in\BaseSet$,\xinzeReviewNote{} there exists a probability measure
 \[
   \sigma\in\overline{\operatorname{conv}}
     \{\symorb\gamma:\gamma\text{ is a nondegenerate closed }g\text{-geodesic}\}
-  \quad\text{such that}\quad \pi\push\sigma=\AreaProbElement g.
 \]
-The closure is taken in the \weakstar{} topology of $\Prob(S^gM)$.
+satisfying
+\[
+ \pi\push\sigma=\AreaProbElement g.
+\]
+Moreover,\xinzeReviewNote{} $\sigma\in\AreaLifts_g$ and
+\begin{equation}\label{eq:periodic-support}
+ \supp\sigma\subseteq\NondegClosure{g}.
+\end{equation}
+The closure of the convex hull is taken in the \weakstar{} topology
+of $\Prob(S^gM)$.
 \end{proposition}
 \begin{proof}
-Fix $g\in\BaseSet$ and let
+Fix $g\in\BaseSet$.
+
+\smallskip
+\noindent\ProofPart{part:prescribed-projection}{Existence of a measure with prescribed projection}
+Let
 \[
  K:=\overline{\operatorname{conv}}
    \{\symorb\gamma:\gamma\text{ is a nondegenerate closed }g\text{-geodesic}\}.
@@ -83,7 +119,7 @@ the same strict inequality holds for some $\varphi_j$.
 By uniform density, choose $\varphi_j$ such that
 $\norm{\varphi-\varphi_j}_\infty<\delta/3$. Since both measures have mass one,
 for every $\sigma\in K$ we have
-\begin{equation}\tag{*}\label{eq:separation-bound}
+\begin{equation*}\tag{*}\label{eq:separation-bound}
  \begin{aligned}
  &\int_M \varphi_j\,\AreaProbElement g-\int_M \varphi_j\,\dd(\pi\push\sigma)\\
  &=\int_M \varphi\,\AreaProbElement g-\int_M \varphi\,\dd(\pi\push\sigma)\\
@@ -92,23 +128,17 @@ for every $\sigma\in K$ we have
  &\geq\delta-2\norm{\varphi-\varphi_j}_\infty\\
  &>\frac{\delta}{3}.
  \end{aligned}
-\end{equation}
+\end{equation*}
 Choose $n$ with $1/n<\delta/3$. Since $g\in\AdmissibleSet{\varphi_j}{1/n}$,
 there exists a nondegenerate closed $g$-geodesic $\gamma$ satisfying
 \eqref{eq:witness} for $\varphi_j$ and $\varepsilon=1/n$. Taking
 $\sigma=\symorb\gamma$ in \eqref{eq:separation-bound} contradicts
 this inequality. Hence $\AreaProbElement g\in\pi\push K$, as claimed.
-\end{proof}
 
-\begin{corollary}\label{cor:base-support}
-Let $g\in\BaseSet$\xinzeReviewNote{} and let $\sigma$ be as in Proposition~\ref{prop:base}.
-Then $\sigma\in\AreaLifts_g$ and
-\begin{equation}\label{eq:periodic-support}
- \supp\sigma\subseteq\NondegClosure{g}.
-\end{equation}
-\end{corollary}
-\begin{proof}
-By Proposition~\ref{prop:base} and the metrizability in
+\smallskip
+\noindent\ProofPart{part:invariance-support}{Invariance and support}
+Let $\sigma\in K$ satisfy $\pi\push\sigma=\AreaProbElement g$.
+By the definition of $K$ and the metrizability in
 Lemma~\ref{lem:weak-compactness}(i), there are finite convex combinations
 \[
  \sigma_n=\sum_{i=1}^{N_n}a_{n,i}\symorb{\gamma_{n,i}}\weak\sigma,
@@ -133,8 +163,8 @@ Lemma~\ref{lem:weak-compactness}(ii), we obtain
 \[
  (\geoflow gt)\push\sigma=\sigma,\qquad R\push\sigma=\sigma.
 \]
-Together with $\pi\push\sigma=\AreaProbElement g$ from
-Proposition~\ref{prop:base}, this gives $\sigma\in\AreaLifts_g$.
+Together with $\pi\push\sigma=\AreaProbElement g$, this gives
+$\sigma\in\AreaLifts_g$.
 
 Since velocity reversal preserves nondegeneracy, each
 $\symorb{\gamma_{n,i}}$ gives full mass to $\NondegClosure{g}$.

@@ -1,0 +1,124 @@
+\subsection{Hyperbolicity and genericity}\label{sec:genericity}
+
+\subsubsection{Hyperbolicity in the relative interior}
+To express approximation by open conditions we need persistence
+of the approximating orbits. The relative interior gives precisely
+the freedom to change curvature along a closed geodesic.
+
+\begin{lemma}\label{lem:interior-hyperbolic}
+For every $\ConfClass{g_0}\in\Conf(M)$ and every $g\in\IntN{g_0}$,
+all closed $g$-geodesics are hyperbolic.
+\end{lemma}
+\begin{proof}
+First we prove nondegeneracy at every marked period.
+If there were a nonzero periodic normal Jacobi field at some
+period, its index form would vanish. Use the function $a$ from
+the proof of Proposition~\ref{prop:admissibility}
+(Part~\ref{part:admissibility-dense}, Step~\ref{step:remove-degeneracy})
+on a simple arc of the primitive orbit.
+For $e^{-2sa^2}g$ with small $s>0$ the same orbit is geodesic,
+the connection along it is unchanged, and the curvature there
+increases by $2s|\dd a|^2$. The same periodic normal field now
+has strictly negative index form. This contradicts minimality
+in the free homotopy class for the perturbed metric. The argument
+uses the normal field as a section, so it also covers a one-sided
+orbit.
+
+In fact a closed orbit without conjugate points that is
+nondegenerate at twice its primitive period $T$ is hyperbolic.
+In a parallel normal frame let $A\in\mathrm{SL}(2,\R)$ propagate
+Jacobi data over one period. The numbers $b_j=(A^j)_{12}$ are
+positive for $j\ge1$, since the solution with data $(0,1)$
+has no further zero. Thus $\operatorname{tr} A\ge2$. Indeed
+$b_{j+1}+b_{j-1}=(\operatorname{tr} A)b_j$ with $b_0=0$,
+so a smaller trace would make the positive sequence strictly
+concave with eventually negative increments. Equality would
+make the second return $A^2$ degenerate. The possible normal
+holonomy sign affects neither conclusion by
+Lemma~\ref{lem:holonomy}.
+\end{proof}
+
+\subsubsection{Continuity of the set of even invariant probabilities}
+Fix $\ConfClass{g_0}\in\Conf(M)$ and work in its relatively open
+subset $\IntN{g_0}$. By sending each unit vector to its positive
+ray we regard all probabilities as elements of $Y=\Prob(\Rays)$.
+This space is compact and metrizable by Lemma~\ref{lem:weak-compactness}(i).
+The graph of $h\mapsto\Iev_h$ is closed by
+Lemma~\ref{lem:closed-graph}. For a closed ball $B\subset Y$
+the set
+\[
+           \{h\in\IntN{g_0}:\Iev_h\cap B\ne\varnothing\}
+\]
+is thus relatively closed by compactness. Avoid the boundaries of
+these sets for all balls of positive rational radius with centres
+in a fixed countable dense subset. This gives a residual set in
+$\IntN{g_0}$. At each of its points $g$, for every $m\in\Iev_g$
+and every $h_j\to g$ in this open set one can choose
+$m_j\in\Iev_{h_j}$ converging to $m$. Indeed each neighborhood
+of $m$ contains such a closed ball containing $m$ in its interior,
+and all nearby metrics meet that ball. One can take a closest
+point to $m$ in each $\Iev_{h_j}$. Proposition~\ref{prop:extend}
+now applies to all the targets at once.
+
+\subsubsection{A single residual set}
+The approximating orbits at the continuity points above are now
+known to persist. This lets us formulate the approximation
+conditions in the full space of metrics.
+
+\begin{definition}\label{def:orbit-open}
+Fix a metric $d$ inducing the \weakstar{} topology on $Y=\Prob(\Rays)$.
+For $n\ge1$ let $\OrbitOpen n$ consist of the smooth metrics $g$
+such that for every $m\in\Iev_g$ some oriented hyperbolic closed
+$g$-geodesic $\gamma$ satisfies $d(m,\posorb\gamma)<1/n$.
+\end{definition}
+The condition in Definition~\ref{def:orbit-open} is open. Otherwise,
+at a sequence of nearby metrics choose violating probabilities.
+A subsequential limit is even and invariant at $g$, and a strict
+witness for it continues to the nearby metrics by
+Lemma~\ref{lem:persistence}(ii)--(iv), a contradiction.
+By the continuity argument and Lemma~\ref{lem:interior-hyperbolic},
+every nonempty relatively open subset of $\IntN{g}$ meets
+$\OrbitOpen n$ for each $\ConfClass{g}\in\Conf(M)$.
+
+\begin{proposition}\label{prop:common}
+With $\BaseSet$ as in \eqref{eq:base-set}, the set
+\begin{equation}\label{eq:residual}
+             \CommonSet=\BaseSet\cap
+                    \bigcap_{n\ge1}(\Conj\cup\OrbitOpen n)
+\end{equation}
+is a dense $G_\delta$ in $\Met^\infty(M)$. For every
+$\ConfClass{g}\in\Conf(M)$, $\CommonSet\cap\ConfClass{g}$ is a
+dense $G_\delta$ in $\ConfClass{g}$. On $\CommonSet\cap\Noc$ every even
+invariant probability is a weak limit of individual oriented
+hyperbolic periodic probabilities.
+\end{proposition}
+\begin{proof}
+Fix $\ConfClass{g}\in\Conf(M)$. By Proposition~\ref{prop:admissibility}~\ref{item:generic-class},
+$\BaseSet\cap\ConfClass{g}$ is residual in this class.
+Each nonempty relatively open subset of $\ConfClass{g}$ either
+meets $\Conj$ or lies in $\IntN{g}$, where it meets $\OrbitOpen n$
+for each $n$. Thus each $(\Conj\cup\OrbitOpen n)\cap\ConfClass{g}$
+is relatively open and dense. Applying Lemma~\ref{lem:class-topology}
+to the intersection gives density in the chosen class. The set
+in \eqref{eq:residual} is independent of that choice, so it is dense
+in the full space as well, and is a $G_\delta$ there by construction.
+For $g\in\CommonSet\cap\Noc$ the conditions $\OrbitOpen n$ give
+successive hyperbolic approximants to each $m\in\Iev_g$ with
+errors less than $1/n$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:individual}]
+Fix $\ConfClass{g_0}\in\Conf(M)$ and $g\in\IntN{g_0}$.
+For every smooth $\varphi$ and all sufficiently small $t>0$,
+$h=e^{2t\varphi}g$ belongs to $\IntN{g_0}$. By
+Lemma~\ref{lem:closed-graph}, $\LiouvilleProb h\weak\LiouvilleProb g$
+as $t\downarrow0$. Thus Proposition~\ref{prop:extend} gives
+$\LiouvilleProb g\in\Orb_g$. All the approximating closed geodesics
+are hyperbolic by Lemma~\ref{lem:interior-hyperbolic}.
+
+For $g\in\CommonSet\cap\Noc$, Proposition~\ref{prop:common}
+gives approximation by individual oriented hyperbolic periodic
+orbits for every $m\in\Iev_g$. In both cases the target is even,
+so Remark~\ref{rem:distinct} allows us to take geometrically distinct
+primitive geodesics.
+\end{proof}

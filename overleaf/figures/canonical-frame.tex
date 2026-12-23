@@ -1,0 +1,68 @@
+% A single oblique projection of the Sasaki-orthogonal frame in both panels.
+% Screen directions: X=(78,0), H=(-45,-19.8), V=(0,48) in bp.
+\begingroup
+\definecolor{CfSea}{HTML}{116F69}
+\definecolor{CfSlate}{HTML}{265A86}
+\definecolor{CfRust}{HTML}{B54A35}
+\definecolor{CfMint}{HTML}{9BC8BD}
+\begin{tikzpicture}[x=1bp,y=1bp,line cap=round,line join=round,
+ font=\footnotesize,inner sep=1bp,
+ gridline/.style={CfSea!32,line width=.27bp},
+ axis/.style={line width=1bp,-{Stealth[length=5bp,width=3.8bp]}},
+ component/.style={line width=1.22bp,-{Stealth[length=5bp,width=4bp]}},
+ guide/.style={line width=.59bp,dash pattern=on 2.45bp off 1.8bp},
+ dot/.style={circle,inner sep=0pt,minimum size=3.8bp,fill=black,
+             draw=white,line width=.45bp},
+ labelbox/.style={fill=white,fill opacity=.88,text opacity=1,inner sep=1.2bp}]
+\def\cfPlane{(-55,-79.2)--(-55,30.8)--(55,79.2)--(55,-30.8)--cycle}
+\path[use as bounding box] (-91,-112) rectangle (332,86);
+\foreach \panel/\offset in {0/0,1/223}{
+ \begin{scope}[shift={(\offset,0)}]
+ \coordinate (O) at (0,0);
+ \coordinate (A) at (65,0);
+ \coordinate (B) at (32,50);
+ \coordinate (P) at (97,50);
+ \shade[top color=CfMint!15,bottom color=CfMint!46,opacity=.84] \cfPlane;
+ \foreach \i in {-4,-3,...,4}{
+   \draw[gridline] ({11*\i},{-55+4.84*\i})--({11*\i},{55+4.84*\i})
+     (-55,{-24.2+11*\i})--(55,{24.2+11*\i});
+ }
+ \draw[CfSea!85,line width=.56bp] \cfPlane;
+ \node[anchor=west] at (-85,67) {$T_zS^gM$};
+ \node[CfSea,anchor=east] at (-58,-55) {$\ContactPlane z$};
+ \ifnum\panel=1
+   \fill[CfSlate,opacity=.055] (O)--(A)--(P)--(B)--cycle;
+   \draw[guide,CfSea] (A)--(P);
+   \draw[guide,black!65] (B)--(P);
+ \fi
+ \draw[axis,CfSlate] (O)--(-45,-19.8);
+ \node[CfSlate,labelbox] at (-40,-28) {$H_z$};
+ \draw[axis,CfRust] (O)--(0,48);
+ \node[CfRust,labelbox,anchor=east] at (-2,43) {$V_z$};
+ \draw[axis,black,preaction={draw=white,line width=2bp}] (O)--(78,0);
+ \node[anchor=west] at (80,0) {$X_z$};
+ \ifnum\panel=0
+   \draw[black!65,line width=.48bp] (0,7)--(7,7)--(7,0);
+ \else
+   \draw[component,black] (O)--(A);
+   \node[anchor=north,labelbox] at (68,-3) {$aX_z$};
+   \draw[component,CfSea] (O)--(B);
+   \draw[CfSea,line width=.45bp] (B)--(32,60)--(58,71.44);
+   \node[anchor=west,CfSea] at (59,71.44) {$bH_z+cV_z$};
+   \draw[component,black!85,preaction={draw=white,line width=2.25bp}]
+     (O)--(P);
+   \node[above right] at (P) {$\xi$};
+ \fi
+ \node[dot] at (O) {};
+ \node[below right] at (0,-1) {$0$};
+ \ifnum\panel=0
+   \node[anchor=base] at (10,-89) {$\ContactPlane z=\LinSpan\{H_z,V_z\}$};
+   \node[anchor=base] at (10,-105) {(a) The canonical frame};
+ \else
+   \node[anchor=base] at (10,-89) {$\ContactForm_z(\xi)=a$};
+   \node[anchor=base] at (10,-105) {(b) The canonical contact form};
+ \fi
+ \end{scope}
+}
+\end{tikzpicture}%
+\endgroup%

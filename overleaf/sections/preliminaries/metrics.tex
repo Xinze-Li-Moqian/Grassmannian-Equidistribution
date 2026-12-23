@@ -1,89 +1,35 @@
-\subsection{Riemannian metrics and conformal classes}\label{sec:metrics}
+\subsection{Riemannian metrics and geodesic flows}\label{sec:metrics}\label{sec:flow}
 
-Throughout, $M$ is a closed connected smooth surface. We give
-$\Met^\infty(M)$ the topology of uniform convergence of the metric
-and all its derivatives in a finite system of relatively compact
-coordinate charts. It is open in the Fr\'echet space of smooth
-symmetric two-tensors and hence is a Baire space, meaning that every
-countable intersection of open dense subsets is dense.
+On the closed connected surface $M$, the space $\Met^\infty(M)$
+is open in the Fr\'echet space of smooth symmetric two-tensors
+with the $C^\infty$ topology. In particular it is Baire.
+A property is \emph{generic} if it holds on a residual set, that
+is, a set containing a countable intersection of open dense sets.
 
 \begin{definition}[Conformal classes]\label{def:conformal}
-The group $\ConfFactors M$ of positive smooth functions, with
-pointwise multiplication, acts on metrics by
+The group $\ConfFactors M$ of positive smooth functions acts on
+metrics by multiplication.
+The quotient map
 \[
- \begin{aligned}
- \ConfFactors M\times\Met^\infty(M)&\longrightarrow\Met^\infty(M),\\
-                   (\rho,g)&\longmapsto \rho g.
- \end{aligned}
+ \Met^\infty(M)\longrightarrow
+ \Conf(M):=\Met^\infty(M)/\ConfFactors M,\qquad
+ g\longmapsto\ConfClass g
 \]
-Two metrics $g,h$ are conformally equivalent if $h=e^{2u}g$ for
-some $u\in C^\infty(M,\R)$. Since every positive smooth factor has this form,
-the conformal class of $g$ is its orbit
-\[
-           \ConfClass g=\{e^{2u}g:u\in C^\infty(M,\R)\}.
-\]
-The space of conformal structures on $M$ and the quotient map are
-\[
- \Conf(M):=\frac{\Met^\infty(M)}{\ConfFactors M},
- \qquad
- \begin{aligned}
- \Met^\infty(M)&\longrightarrow \Conf(M),\\
-              g&\longmapsto\ConfClass g .
- \end{aligned}
-\]
-We keep $M$ fixed and take no further quotient by diffeomorphisms.
+has fiber $\ConfClass g=\{e^{2u}g:u\in C^\infty(M,\R)\}$,
+with the relative topology. We take no quotient by diffeomorphisms.
 \end{definition}
 
-Thus $\ConfClass{g}$ denotes both a point of $\Conf(M)$ and the
-fiber over that point. When varying a metric within this fiber we
-use the topology inherited from $\Met^\infty(M)$.
-
 \begin{lemma}[Topology of a conformal class]\label{lem:class-topology}
-For every $g\in\Met^\infty(M)$ the map
-\[
- \begin{aligned}
- C^\infty(M,\R)&\longrightarrow\ConfClass{g},\\
- u&\longmapsto e^{2u}g
- \end{aligned}
-\]
-is a homeomorphism for the relative $C^\infty$ topology.
-In particular, every conformal class is a Baire space.
+For each $g$, the map $u\mapsto e^{2u}g$ is a homeomorphism
+from $C^\infty(M,\R)$ onto $\ConfClass g$. In particular,
+every conformal class is Baire.
 \end{lemma}
 \begin{proof}
-On a surface $h=e^{2u}g$ gives $\areaform h=e^{2u}\areaform{g}$.
-The inverse is therefore
-\[
-        h\longmapsto \frac12\log\left(\frac{\areaform h}{\areaform{g}}\right).
-\]
-The ratio of the two area densities is a positive smooth function,
-also on a nonorientable surface. Taking the area density is continuous
-in the $C^\infty$ topology by the local determinant formula.
-Multiplication, exponentiation and the logarithm on positive
-functions are continuous in this topology, so both maps are
-continuous. The conclusion follows since $C^\infty(M,\R)$ is a
-Fr\'echet space.
+The inverse is $h\mapsto\tfrac12\log(\areaform h/\areaform g)$.
+Both maps are continuous in the $C^\infty$ topology, and the ratio
+of area densities is defined even on a nonorientable surface.
 \end{proof}
 
-A subset of a topological space is called \emph{residual} if it
-contains a countable intersection of open dense sets. A property
-is called \emph{generic} if it holds on a residual set.
-
-Even an open dense set of metrics can miss a whole fiber.
-For example, fix $g\in\Met^\infty(M)$ and $x\in M$. The metrics $h$
-for which $h_x$ is not proportional to $g_x$ form an open dense set
-disjoint from $\ConfClass{g}$. To obtain Theorem~\ref{thm:main}
-we will use the same
-countable family of open conditions on $\Met^\infty(M)$ and
-prove density of each condition in every fiber
-(Figure~\ref{fig:conformal-quotient}).
-
-\begin{figure}[!htb]
-\centering
-\input{figures/conformal-quotient}
-\caption{The conformal quotient (schematic). The same set $\CommonSet$
-is dense in the space of metrics and meets every fiber in a dense
-$G_\delta$. The dots mark only a few members of each intersection.
-The curves depict the grouping of metrics by conformal class
-and carry no assumption about the local geometry of the quotient.}
-\label{fig:conformal-quotient}
-\end{figure}
+An open dense set can miss an entire class. For example, at a fixed
+$x\in M$ the condition that $h_x$ be nonproportional to $g_x$ is
+open and dense in $h$ and excludes $\ConfClass g$.

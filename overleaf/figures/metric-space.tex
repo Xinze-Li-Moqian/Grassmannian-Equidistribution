@@ -1,5 +1,5 @@
 % A topological schematic. The dashed neighborhood illustrates only
-% that every neighborhood of a boundary metric meets C.
+% that every neighborhood of a boundary metric meets \Conj.
 \begingroup
 \definecolor{MetBlue}{HTML}{265A86}
 \definecolor{MetRed}{HTML}{AA433B}
@@ -20,8 +20,8 @@
   \draw[black!60,line width=.5bp] (0,0) rectangle (192,94);
   \draw[black!90,line width=.94bp] \interface;
   \node at (96,106) {$\ConfClass{g}$};
-  \node[MetRed,font=\small] at (33,51) {$\Conj\cap\ConfClass{g}$};
-  \node[MetBlue,font=\small] at (154,51) {$\IntN{g}$};
+  \node[MetRed] at (33,51) {$\Conj$};
+  \node[MetBlue] at (154,51) {$\Noc$};
   \node[MetRed] at (33,36) {$\Kset_h\ne\varnothing$};
   \node[MetBlue] at (154,36) {stable in $\ConfClass{g}$};
   \draw[line width=.62bp,dash pattern=on 2.6bp off 2bp] (92,48) circle (24bp);
@@ -30,7 +30,7 @@
   \node[pt,fill=MetRed] at (79,39) {};
   \node[MetRed,above=2bp] at (79,39) {$h$};
   \node at (68,25) {$U$};
-  \draw[thin] (101,76)--(77,82) node[left=2bp] {$\partial_{\ConfClass{g}}(\Noc\cap\ConfClass{g})$};
+  \draw[thin] (101,76)--(95,83) node[left=1bp,font=\scriptsize] {$\partial_{\ConfClass{g}}(\ConfClass{g}\cap\Noc)$};
   \node at (48,10) {$h\in U\cap\Conj$};
  \end{scope}
  \node[panel] at (96,-15) {(a) A relative neighborhood of $g$};
@@ -40,10 +40,10 @@
    \draw[branch,\col] ({.35*\x},96)--(\x,83);
    \draw[branch,\col] (\x,48)--(\x,35);
   }
-  \node[MetRed] at (-56,74) {$\Conj\cap\ConfClass{g}$};
+  \node[MetRed] at (-56,74) {$\ConfClass{g}\cap\Conj$};
   \node[MetBlue] at (56,74) {$\IntN{g}$};
   \node at (-56,58) {Sections~\ref{sec:selection}--\ref{sec:rigidity}};
-  \node at (56,58) {Sections~\ref{sec:crossings}--\ref{sec:fixed}};
+  \node at (56,58) {Section~\ref{sec:periodic-approximation}};
   \node at (-56,25) {Theorem~\ref{thm:rigidity}};
   \node at (56,25) {Theorem~\ref{thm:individual}};
   \node[align=center] at (-56,6) {Generic projection\\rigidity};
