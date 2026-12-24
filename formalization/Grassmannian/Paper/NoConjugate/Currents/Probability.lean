@@ -105,29 +105,25 @@ theorem symmetrizeProbability_invariant (g : SmoothMetric B M)
       show (fun x ↦ H (reversal g x)) = H from funext hH]
     ring
 
-/-- The current of an equal-weight mixture has the corresponding test
-integrals. In particular the fiber of a fixed endpoint current is midpoint
-convex. -/
-theorem CurrentDiskModel.endpointCurrent_midpoint_same (Q : CurrentDiskModel k o)
+/-- Endpoint currents add with their invariant finite measures. -/
+theorem CurrentDiskModel.endpointCurrent_add (Q : CurrentDiskModel k o)
     (g : SmoothMetric B M) (hg : NoConjugatePoints g)
-    (m n : ProbabilityMeasure (UnitSphere g)) (α : (geodesicCurrents Q.action).1)
-    (hm : (endpointCurrent g Q.p Q.hp).2.2 m.toFiniteMeasure α.val)
-    (hn : (endpointCurrent g Q.p Q.hp).2.2 n.toFiniteMeasure α.val) :
-    (endpointCurrent g Q.p Q.hp).2.2 (midpointProbability m n).toFiniteMeasure α.val := by
+    (m n : FiniteMeasure (UnitSphere g)) (α β : Measure Ends)
+    (hm : (endpointCurrent g Q.p Q.hp).2.2 m α)
+    (hn : (endpointCurrent g Q.p Q.hp).2.2 n β) :
+    (endpointCurrent g Q.p Q.hp).2.2 (m + n) (α + β) := by
   let Disk := Metric.ball (0 : ℂ) 1
   let X := Disk × UnitSphere g
   let L := (endpointCurrent g Q.p Q.hp).1
   let R := (endpointCurrent g Q.p Q.hp).2.2
-  let s := midpointProbability m n
   have hr (f : UnitSphere g → UnitSphere g) (hf : Measurable f)
       (hm' : (m : Measure (UnitSphere g)).map f = m)
-      (hn' : (n : Measure (UnitSphere g)).map f = n) : s.toFiniteMeasure.map f = s.toFiniteMeasure := by
+      (hn' : (n : Measure (UnitSphere g)).map f = n) : (m + n).map f = m + n := by
     apply FiniteMeasure.toMeasure_injective
-    change ((s : Measure (UnitSphere g)).map f) = s
-    change (((2 : ℝ≥0∞)⁻¹ • ((m : Measure (UnitSphere g)) + (n : Measure (UnitSphere g)))).map f) = _
-    rw [Measure.map_smul _ hf.aemeasurable, Measure.map_add _ _ hf, hm', hn']
+    change (((m : Measure (UnitSphere g)) + (n : Measure (UnitSphere g))).map f) = _
+    rw [Measure.map_add _ _ hf, hm', hn']
     rfl
-  obtain ⟨β, hβ⟩ := Q.exists_endpointCurrent g hg s.toFiniteMeasure
+  obtain ⟨γ, hγ⟩ := Q.exists_endpointCurrent g hg (m + n)
     (hr _ (reversal g).continuous.measurable hm.2.1 hn.2.1)
     (fun t ↦ hr _ ((geodesicFlow g).continuous_toFun t).measurable (hm.2.2.1 t) (hn.2.2.1 t))
   have hlift (p : FiniteMeasure (UnitSphere g)) (σ : Measure Ends) (hp : R p σ) :
@@ -136,16 +132,14 @@ theorem CurrentDiskModel.endpointCurrent_midpoint_same (Q : CurrentDiskModel k o
     exact ⟨_, hloc⟩
   obtain ⟨μ, hμ⟩ := hlift _ _ hm
   obtain ⟨ν, hν⟩ := hlift _ _ hn
-  have hs : L s.toFiniteMeasure ((2 : ℝ≥0∞)⁻¹ • (μ + ν)) := by
-    refine ⟨Measure.ae_smul_measure (ae_add_measure_iff.mpr ⟨hμ.1, hν.1⟩) _, ?_⟩
+  have hs : L (m + n) (μ + ν) := by
+    refine ⟨ae_add_measure_iff.mpr ⟨hμ.1, hν.1⟩, ?_⟩
     intro W hW hi
-    change ((((2 : ℝ≥0∞)⁻¹ • (μ + ν)).restrict (W ×ˢ Set.univ)).map Prod.snd) =
-      (((2 : ℝ≥0∞)⁻¹ • ((m : Measure (UnitSphere g)) + (n : Measure (UnitSphere g)))).restrict
+    change (((μ + ν).restrict (W ×ˢ Set.univ)).map Prod.snd) =
+      (((m : Measure (UnitSphere g)) + (n : Measure (UnitSphere g))).restrict
         (baseProjection g ⁻¹' (Q.p '' W)))
-    rw [Measure.restrict_smul, Measure.restrict_add, Measure.map_smul _ measurable_snd.aemeasurable,
-      Measure.map_add _ _ measurable_snd, hμ.2 W hW hi, hν.2 W hW hi,
-      Measure.restrict_smul, Measure.restrict_add]
-    rfl
+    rw [Measure.restrict_add, Measure.map_add _ _ measurable_snd,
+      hμ.2 W hW hi, hν.2 W hW hi, Measure.restrict_add]
   have hfin (p : FiniteMeasure (UnitSphere g)) (τ : Measure X) (hτ : L p τ) :
       IsFiniteMeasureOnCompacts τ := by
     constructor
@@ -158,12 +152,24 @@ theorem CurrentDiskModel.endpointCurrent_midpoint_same (Q : CurrentDiskModel k o
     obtain ⟨c, _, hc⟩ := (localLiftConvergence g (fun _ ↦ g) Q.p Q.hp (fun _ ↦ p) p
       hconst (fun _ ↦ τ) τ (fun _ ↦ hτ) hτ).2.1 K hK
     exact hc.trans_lt ENNReal.coe_lt_top
+  let _ := KleinCover.ends_locallyCompact
   have _ := hfin _ _ hμ
   have _ := hfin _ _ hν
-  let _ := KleinCover.ends_locallyCompact
-  have _ := α.property.1
-  have _ := β.property.1
-  suffices β.val = α.val by rwa [← this]
+  have hregular (p : FiniteMeasure (UnitSphere g)) (σ : Measure Ends) (hσ : R p σ) : σ.Regular :=
+    ((endpointCurrentRadon g k hg o Q.e Q.p Q.hp Q.proj_eq Q.distance_eq Q.deck Q.boundary
+      Q.action Q.deck_disk Q.deck_boundary Q.action_eq).2 p hσ.2.1 hσ.2.2.1).2 _ hσ |>.1
+  have _ := hregular _ _ hm
+  have _ := hregular _ _ hn
+  have _ := γ.property.1
+  have _ : SigmaCompactSpace Ends :=
+    sigmaCompactSpace_of_locallyCompact_secondCountable
+  have _ : IsFiniteMeasureOnCompacts (α + β) := by
+    constructor
+    intro K hK
+    rw [add_apply]
+    exact ENNReal.add_lt_top.mpr ⟨hK.measure_lt_top, hK.measure_lt_top⟩
+  have _ : (α + β).Regular := inferInstance
+  suffices γ.val = α + β by rwa [← this]
   apply Measure.ext_of_integral_eq_on_compactlySupported
   intro ψ
   obtain ⟨χ, r, δ, K, _, F, _, _, _, _, _, _, _, _, hK, _, hF, _⟩ :=
@@ -172,13 +178,54 @@ theorem CurrentDiskModel.endpointCurrent_midpoint_same (Q : CurrentDiskModel k o
   have htest (p : FiniteMeasure (UnitSphere g)) (η : Measure X) (σ : Measure Ends)
       (hη : L p η) (hσ : R p σ) : (∫ x, ψ x ∂σ) = ∫ z, F z ∂η := by
     simpa only [g.radial_self, Prod.mk.eta] using hF.2.2.2 p η σ hη hσ
-  rw [htest _ _ _ hs hβ, integral_smul_measure,
-    integral_add_measure (hF.1.integrable_of_hasCompactSupport (hK.of_isClosed_subset
-      isClosed_closure hF.2.1)) (hF.1.integrable_of_hasCompactSupport
-      (hK.of_isClosed_subset isClosed_closure hF.2.1)),
+  have hsupport := hK.of_isClosed_subset isClosed_closure hF.2.1
+  rw [htest _ _ _ hs hγ, integral_add_measure
+    (hF.1.integrable_of_hasCompactSupport hsupport) (hF.1.integrable_of_hasCompactSupport hsupport),
     ← htest _ _ _ hμ hm, ← htest _ _ _ hν hn]
-  simp only [ENNReal.toReal_inv, ENNReal.toReal_ofNat, smul_eq_mul]
-  ring
+  have hψ {η : Measure Ends} [IsFiniteMeasureOnCompacts η] : Integrable (fun x ↦ ψ x) η :=
+    ψ.continuous.integrable_of_hasCompactSupport ψ.hasCompactSupport
+  exact (integral_add_measure (hψ (η := α)) (hψ (η := β))).symm
+
+/-- The endpoint-current relation is linear on nonempty finite sums. -/
+theorem CurrentDiskModel.endpointCurrent_fin_sum (Q : CurrentDiskModel k o)
+    (g : SmoothMetric B M) (hg : NoConjugatePoints g) {N : ℕ}
+    (m : Fin (N + 1) → FiniteMeasure (UnitSphere g)) (σ : Fin (N + 1) → Measure Ends)
+    (h : ∀ i, (endpointCurrent g Q.p Q.hp).2.2 (m i) (σ i)) :
+    (endpointCurrent g Q.p Q.hp).2.2 (∑ i, m i) (∑ i, σ i) := by
+  induction N with
+  | zero => simpa using h 0
+  | succ N ih =>
+    rw [Fin.sum_univ_succ m, Fin.sum_univ_succ σ]
+    exact Q.endpointCurrent_add g hg _ _ _ _ (h 0)
+      (ih (m ∘ Fin.succ) (σ ∘ Fin.succ) (fun i ↦ h i.succ))
+
+/-- The fiber of a fixed endpoint current is midpoint convex. -/
+theorem CurrentDiskModel.endpointCurrent_midpoint_same (Q : CurrentDiskModel k o)
+    (g : SmoothMetric B M) (hg : NoConjugatePoints g)
+    (m n : ProbabilityMeasure (UnitSphere g)) (α : (geodesicCurrents Q.action).1)
+    (hm : (endpointCurrent g Q.p Q.hp).2.2 m.toFiniteMeasure α.val)
+    (hn : (endpointCurrent g Q.p Q.hp).2.2 n.toFiniteMeasure α.val) :
+    (endpointCurrent g Q.p Q.hp).2.2 (midpointProbability m n).toFiniteMeasure α.val := by
+  let c : ℝ≥0 := 2⁻¹
+  have hc : (c : ℝ≥0∞) = (2 : ℝ≥0∞)⁻¹ := by
+    simpa only [ENNReal.coe_ofNat] using (ENNReal.coe_inv (by norm_num : (2 : ℝ≥0) ≠ 0))
+  have hm' : (midpointProbability m n).toFiniteMeasure =
+      c • (m.toFiniteMeasure + n.toFiniteMeasure) := by
+    apply FiniteMeasure.toMeasure_injective
+    calc
+      _ = ((2 : ℝ≥0∞)⁻¹) •
+          ((m : Measure (UnitSphere g)) + (n : Measure (UnitSphere g))) := rfl
+      _ = (c : ℝ≥0∞) •
+          ((m : Measure (UnitSphere g)) + (n : Measure (UnitSphere g))) := by
+        rw [hc]
+      _ = _ := rfl
+  rw [hm']
+  convert endpointCurrent_smul Q g _ _ c (Q.endpointCurrent_add g hg _ _ _ _ hm hn)
+    using 1
+  rw [hc, ← two_smul ℕ α.val]
+  ext S _
+  simp only [smul_apply, smul_eq_mul]
+  rw [two_nsmul, ← two_mul, ← mul_assoc, ENNReal.inv_mul_cancel (by norm_num) (by norm_num), one_mul]
 
 omit [Fact (finrank ℝ B = 2)] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
   [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in

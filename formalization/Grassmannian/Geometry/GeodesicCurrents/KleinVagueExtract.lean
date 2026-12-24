@@ -367,6 +367,15 @@ theorem sequential_vague_extract
     (fun m ↦ by obtain ⟨i, hi⟩ := hT_cutoff m; simpa only [hi] using hT_lim i)
     (fun m k ↦ by obtain ⟨i, hi⟩ := hT_ext m k; simpa only [hi] using hT_lim i)
 
+/-- Pushforward distributes over a finite sum of measures. -/
+theorem map_measure_finset_sum {X Y ι : Type*} [MeasurableSpace X] [MeasurableSpace Y]
+    {f : X → Y} (hf : Measurable f) (s : Finset ι) (μ : ι → Measure X) :
+    (∑ i ∈ s, μ i).map f = ∑ i ∈ s, (μ i).map f := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => simp
+  | insert i s hi ih => simp only [Finset.sum_insert hi, Measure.map_add _ _ hf, ih]
+
 /-- Averaging a vaguely convergent sequence of measures `ENNReal.ofReal (w n) • up n → α` with its
 pushforward under an `α`-preserving homeomorphism `action b` converges vaguely to `α`. -/
 theorem symmetrized_vague_limit

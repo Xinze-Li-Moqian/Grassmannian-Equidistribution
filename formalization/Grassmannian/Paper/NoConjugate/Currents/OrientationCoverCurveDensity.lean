@@ -13,6 +13,7 @@ import Grassmannian.External.Bonahon
 import Grassmannian.Paper.NoConjugate.Currents.OrientationCoverAxisCounting
 import Grassmannian.Geometry.GeodesicCurrents.KleinStabilizer
 import Grassmannian.Geometry.GeodesicCurrents.KleinVagueExtract
+import Grassmannian.Geometry.GeodesicCurrents.KleinCoverSection
 import Grassmannian.Geometry.GeodesicCurrents.AuxiliaryHyperbolicModel
 import Grassmannian.Geometry.GeodesicCurrents.MixedIntersectionBound.DeckFreeness
 public import Grassmannian.Paper.NoConjugate.Currents.Crofton
@@ -26,7 +27,7 @@ import TauCeti.Geometry.Manifold.Riemannian.Isometry.Smooth
 import TauCeti.Topology.Homotopy.Covering
 
 /-!
-# Proof of `GE-S4-density`: Single-curve density downstairs
+# Vague density of finite combinations downstairs
 
 Proves `Grassmannian.Surfaces.orientationCoverCurveDensity` natively from
 `GE-S4-Bonahon` (`Grassmannian.Surfaces.externalBonahon`) and `GE-S4-axes`
@@ -36,12 +37,11 @@ Proves `Grassmannian.Surfaces.orientationCoverCurveDensity` natively from
   every upstairs deck map `deck (j γ)` is holomorphic Möbius (hence preserves Klein area and
   chord incidence), builds a compact fundamental set from `CompactSpace Cover` so `core = univ`,
   and applies `externalBonahon` on `KleinLine ≃ₜ EndpointPair`.
-- **Step 2**: Applies `sequential_vague_extract` on `KleinLine` and
-  `exists_primitive_stabilizer_gen` to obtain a sequence `(w n, γ n, up n)` with `w n > 0`,
-  upstairs `closedCurveCurrent`, and vague convergence `ENNReal.ofReal (w n) • up n → α.val`.
-- **Step 3**: Applies `orientationCoverAxisCounting` for `down n = up n + (up n).map (action b)`
-  and averages `up n` with its `action b`-pushforward to conclude
-  `ENNReal.ofReal (w n / 2) • down n → α.val`.
+- **Step 2**: Extracts a vaguely convergent sequence of finite positive combinations
+  on `KleinLine` and identifies each leaf with an upstairs closed-curve current.
+- **Step 3**: Applies `orientationCoverAxisCounting` to each term. Averaging the
+  full upstairs combination with its pushforward gives the downstairs combination
+  with all weights halved.
 -/
 
 @[expose] public noncomputable section
@@ -845,13 +845,17 @@ private lemma bonahon_of_holomorphic_cocompact {G : Type*} [Group G] [Countable 
     letI : TopologicalSpace (Measure KleinLine) :=
       TopologicalSpace.induced (fun μ : Measure KleinLine ↦ fun f : KleinLine →C_c ℝ ↦ ∫ l, f l ∂μ)
         inferInstance
-    ∃ μL : ℕ → Measure KleinLine,
-      (∀ n, ∃ (w : ℝ≥0) (l : KleinLine), 0 < w ∧ (∃ g : G, g ≠ 1 ∧ a_act g l = l) ∧
-        ((Measure.count : Measure KleinLine).restrict (range fun δ : G ↦ a_act δ l)).Regular ∧
-        μL n = (w : ℝ≥0∞) •
-          (Measure.count : Measure KleinLine).restrict (range fun δ : G ↦ a_act δ l)) ∧
-      Tendsto μL atTop (𝓝 (α.map endpointLineHomeo)) := by
+    ∃ (N : ℕ → ℕ) (w : ∀ n, Fin (N n + 1) → ℝ≥0)
+      (l : ∀ n, Fin (N n + 1) → KleinLine),
+      (∀ n i, 0 < w n i ∧ (∃ g : G, g ≠ 1 ∧ a_act g (l n i) = l n i) ∧
+        ((Measure.count : Measure KleinLine).restrict (range fun δ : G ↦ a_act δ (l n i))).Regular) ∧
+      Tendsto (fun n ↦ ∑ i, (w n i : ℝ≥0∞) •
+        (Measure.count : Measure KleinLine).restrict (range fun δ : G ↦ a_act δ (l n i)))
+        atTop (𝓝 (α.map endpointLineHomeo)) := by
   intro a_act
+  let _ : TopologicalSpace (Measure KleinLine) :=
+    TopologicalSpace.induced (fun μ : Measure KleinLine ↦ fun f : KleinLine →C_c ℝ ↦
+      ∫ l, f l ∂μ) inferInstance
   let d_act : G →* (Disk ≃ₜ Disk) :=
     { toFun := fun g ↦ (kleinDiskHomeo.symm.trans (f_act g)).trans kleinDiskHomeo
       map_one' := by ext z; simp, map_mul' := fun _ _ ↦ by ext z; simp }
@@ -885,16 +889,34 @@ private lemma bonahon_of_holomorphic_cocompact {G : Type*} [Group G] [Countable 
         funext fun q ↦ by simp [a_act],
       ← Measure.map_map endpointLineHomeo.continuous.measurable (action g).continuous.measurable,
       hα_inv g]
-  let S_leaves : Set (Measure KleinLine) :=
-    {μ | ∃ (w : ℝ≥0) (l : KleinLine), 0 < w ∧ (∃ g : G, g ≠ 1 ∧ a_act g l = l) ∧
-      ((Measure.count : Measure KleinLine).restrict (range fun δ : G ↦ a_act δ l)).Regular ∧
-      μ = (w : ℝ≥0∞) • (Measure.count : Measure KleinLine).restrict (range fun δ : G ↦ a_act δ l)}
-  exact sequential_vague_extract (S := S_leaves) (hα_reg.map endpointLineHomeo)
-    (by rintro _ ⟨_, _, _, _, hreg, rfl⟩; exact hreg.smul ENNReal.coe_ne_top)
-    (fun U hU ↦ by
-      obtain ⟨w, l, hw, hcl, hleafC, hmemU⟩ := hbon α_L
-        ⟨hα_reg.map endpointLineHomeo, hα_L_inv⟩ U hU
-      exact ⟨_, ⟨w, l, hw, hcl, hleafC.1, rfl⟩, hmemU⟩)
+  let leaf (l : KleinLine) :=
+    (Measure.count : Measure KleinLine).restrict (range fun δ : G ↦ a_act δ l)
+  let closedLeaf (l : KleinLine) := ∃ g : G, g ≠ 1 ∧ a_act g l = l
+  let S : Set (Measure KleinLine) :=
+    {μ | ∃ (N : ℕ) (w : Fin (N + 1) → ℝ≥0) (l : Fin (N + 1) → KleinLine),
+      (∀ i, 0 < w i ∧ closedLeaf (l i) ∧ (leaf (l i)).Regular) ∧
+      μ = ∑ i, (w i : ℝ≥0∞) • leaf (l i)}
+  have hreg : ∀ μ ∈ S, μ.Regular := by
+    rintro _ ⟨N, w, l, hl, rfl⟩
+    let _ := KleinCover.ends_locallyCompact
+    let _ : LocallyCompactSpace KleinLine := endpointLineHomeo.symm.isClosedEmbedding.locallyCompactSpace
+    have _ : SigmaCompactSpace KleinLine := sigmaCompactSpace_of_locallyCompact_secondCountable
+    have _ : ∀ i, IsFiniteMeasureOnCompacts ((w i : ℝ≥0∞) • leaf (l i)) :=
+      fun i ↦ ((hl i).2.2.smul ENNReal.coe_ne_top).toIsFiniteMeasureOnCompacts
+    have _ : IsFiniteMeasureOnCompacts (∑ i, (w i : ℝ≥0∞) • leaf (l i)) := by
+      constructor
+      intro K hK
+      rw [sum_apply]
+      exact ENNReal.sum_lt_top.mpr (fun i _ ↦ hK.measure_lt_top)
+    infer_instance
+  have hhit (U : Set (Measure KleinLine)) (hU : U ∈ 𝓝 α_L) : ∃ μ ∈ S, μ ∈ U := by
+    obtain ⟨w, l, hw, hcl, hleafC, hmemU⟩ := hbon α_L
+      ⟨hα_reg.map endpointLineHomeo, hα_L_inv⟩ U hU
+    exact ⟨_, ⟨0, fun _ ↦ w, fun _ ↦ l, fun _ ↦ ⟨hw, hcl, hleafC.1⟩, by simp [leaf]⟩, hmemU⟩
+  obtain ⟨μ, hμ, hlim⟩ := sequential_vague_extract (S := S) (hα_reg.map endpointLineHomeo)
+    hreg hhit
+  choose N w l hclosed heq using hμ
+  exact ⟨N, w, l, hclosed, hlim.congr heq⟩
 
 private lemma bonahon_dense_upstairs
     (h : SmoothMetric B M) (x : TauCeti.Manifold.OrientationCover 𝓘(ℝ, B) M)
@@ -939,14 +961,16 @@ private lemma bonahon_dense_upstairs
     letI : TopologicalSpace (Measure KleinLine) :=
       TopologicalSpace.induced (fun μ : Measure KleinLine ↦ fun f : KleinLine →C_c ℝ ↦ ∫ l, f l ∂μ)
         inferInstance
-    ∃ μL : ℕ → Measure KleinLine,
-      (∀ n, ∃ (w : ℝ≥0) (l : KleinLine), 0 < w ∧
-        (∃ γ : FundamentalGroup Cover x, γ ≠ 1 ∧ a_up γ l = l) ∧
+    ∃ (N : ℕ → ℕ) (w : ∀ n, Fin (N n + 1) → ℝ≥0)
+      (l : ∀ n, Fin (N n + 1) → KleinLine),
+      (∀ n i, 0 < w n i ∧
+        (∃ γ : FundamentalGroup Cover x, γ ≠ 1 ∧ a_up γ (l n i) = l n i) ∧
         ((Measure.count : Measure KleinLine).restrict
-          (range fun δ : FundamentalGroup Cover x ↦ a_up δ l)).Regular ∧
-        μL n = (w : ℝ≥0∞) • (Measure.count : Measure KleinLine).restrict
-          (range fun δ : FundamentalGroup Cover x ↦ a_up δ l)) ∧
-      Tendsto μL atTop (𝓝 (α.val.map endpointLineHomeo)) := by
+          (range fun δ : FundamentalGroup Cover x ↦ a_up δ (l n i))).Regular) ∧
+      Tendsto (fun n ↦ ∑ i, (w n i : ℝ≥0∞) •
+        (Measure.count : Measure KleinLine).restrict
+          (range fun δ : FundamentalGroup Cover x ↦ a_up δ (l n i)))
+        atTop (𝓝 (α.val.map endpointLineHomeo)) := by
   intro Cover j _a_up
   let _ := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
   let _ := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
@@ -981,7 +1005,7 @@ end DensityHelpers
 
 /-! ### Section 3: Main Proof of `GE-S4-density` -/
 
-/-- Native proof of `GE-S4-density` (`Grassmannian.Surfaces.orientationCoverCurveDensity`). -/
+/-- Descend positive finite combinations of closed-curve currents through the double cover. -/
 theorem orientationCoverCurveDensity
     {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
     [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
@@ -1031,16 +1055,18 @@ theorem orientationCoverCurveDensity
           let hhat := (orientationCover h).2.2.1
           letI : TopologicalSpace (Measure E) := (geodesicCurrents action).2
           ∀ α : (geodesicCurrents action).1,
-            ∃ (w : ℕ → ℝ) (γ : ℕ → FundamentalGroup Cover x)
-              (up down : ℕ → Measure E),
-              (∀ n : ℕ, 0 < w n) ∧
-              (∀ n : ℕ, (closedCurveCurrent hhat x upstreamBoundary).1 (γ n) (up n)) ∧
-              Tendsto (fun n ↦ ENNReal.ofReal (w n) • up n) atTop (𝓝 α.val) ∧
-              (∀ n : ℕ, (closedCurveCurrent h o boundary).1 (j (γ n)) (down n)) ∧
-              (∀ n : ℕ, down n = up n + (up n).map (action b)) ∧
-              Tendsto (fun n ↦ ENNReal.ofReal (w n / 2) • down n) atTop (𝓝 α.val) := by
+            ∃ (N : ℕ → ℕ) (w : ∀ n, Fin (N n + 1) → ℝ)
+              (γ : ∀ n, Fin (N n + 1) → FundamentalGroup Cover x)
+              (up down : ∀ n, Fin (N n + 1) → Measure E),
+              (∀ n i, 0 < w n i) ∧
+              (∀ n i, (closedCurveCurrent hhat x upstreamBoundary).1 (γ n i) (up n i)) ∧
+              Tendsto (fun n ↦ ∑ i, ENNReal.ofReal (w n i) • up n i) atTop (𝓝 α.val) ∧
+              (∀ n i, (closedCurveCurrent h o boundary).1 (j (γ n i)) (down n i)) ∧
+              (∀ n i, down n i = up n i + (up n i).map (action b)) ∧
+              Tendsto (fun n ↦ ∑ i, ENNReal.ofReal (w n i / 2) • down n i) atTop (𝓝 α.val) := by
   intro Cover projection o j disk closedDisk circle E e he_dist
     deck boundary action hdeck_e hdeck_bdy hact b hb hcoset upstreamBoundary hhat α
+  let _ : TopologicalSpace (Measure E) := (geodesicCurrents action).2
   let _ := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
   let _ := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
   have hj_inj := (OrientationCover.isCoveringMap_proj 𝓘(ℝ, B) M).map_injective x
@@ -1058,29 +1084,62 @@ theorem orientationCoverCurveDensity
       exact ⟨e.symm z, ⟨z, hzK, rfl⟩,
         e.injective (hfz.trans (e.apply_symm_apply w).symm) ▸ ⟨w, hwK, rfl⟩⟩).of_finite_image
       hj_inj.injOn
-  obtain ⟨μ_L, hμ_L_S, hμ_L_lim⟩ := bonahon_dense_upstairs h x e he_dist deck boundary action
+  obtain ⟨N, weights, l, hl, hlim⟩ := bonahon_dense_upstairs h x e he_dist deck boundary action
     hdeck_e hdeck_bdy hact hhol_up hfree_disk hprop_disk α
+  let leaf (l : KleinLine) := (Measure.count : Measure KleinLine).restrict
+    (range fun γ : FundamentalGroup Cover x ↦
+      endpointLineHomeo (action (j γ) (endpointLineHomeo.symm l)))
+  let μ n := ∑ i, (weights n i : ℝ≥0∞) • leaf (l n i)
   let _ : MeasurableSpace Cover := borel Cover; have _ : BorelSpace Cover := ⟨rfl⟩
-  have hmk_up : ∀ n : ℕ, ∃ (wn : ℝ) (γn : FundamentalGroup Cover x) (upn : Measure E),
-      0 < wn ∧ (closedCurveCurrent hhat x upstreamBoundary).1 γn upn ∧
-      IsFiniteMeasureOnCompacts upn ∧
-      ENNReal.ofReal wn • upn = (μ_L n).map endpointLineHomeo.symm := fun n ↦ by
-    rcases hμ_L_S n with ⟨w, l, hw, hcl, hleaf_reg, hμ_eq⟩
+  have hmk_up (n : ℕ) (i : Fin (N n + 1)) :
+      ∃ (wn : ℝ) (γn : FundamentalGroup Cover x) (upn : Measure E),
+        0 < wn ∧ (closedCurveCurrent hhat x upstreamBoundary).1 γn upn ∧
+        IsFiniteMeasureOnCompacts upn ∧ ENNReal.ofReal wn • upn =
+          (((weights n i : ℝ≥0∞) • leaf (l n i)).map endpointLineHomeo.symm) := by
+    obtain ⟨hw, hcl, hreg⟩ := hl n i
     exact leaf_to_upstairs_curve_current h x e deck boundary action hdeck_e hdeck_bdy hact
-      hhol_up hfree_disk hprop_disk hw hcl hleaf_reg hμ_eq
+      hhol_up hfree_disk hprop_disk hw hcl hreg rfl
   choose w γ up hw hup_cc hup_fin hup_map using hmk_up
-  have hup_lim : letI : TopologicalSpace (Measure E) := (geodesicCurrents action).2
-      Tendsto (fun n ↦ ENNReal.ofReal (w n) • up n) atTop (𝓝 α.val) :=
-    vague_pullback_endpointLineHomeo hup_map hμ_L_lim
-  have hdown_ex : ∀ n : ℕ, ∃ d_n : Measure E,
-      (closedCurveCurrent h o boundary).1 (j (γ n)) d_n ∧ d_n = up n + (up n).map (action b) :=
-    fun n ↦ by
-      obtain ⟨d_n, hd_cc, hd_eq, _⟩ := Grassmannian.Surfaces.orientationCoverAxisCounting h x e
-        he_dist deck boundary action hdeck_e hdeck_bdy hact b hb hcoset (γ n) (up n) (hup_cc n)
-      exact ⟨d_n, hd_cc, hd_eq⟩
+  let upstream n := ∑ i, ENNReal.ofReal (w n i) • up n i
+  have hup_lim : Tendsto upstream atTop (𝓝 α.val) := by
+    apply vague_pullback_endpointLineHomeo (μ_L := μ) _ hlim
+    intro n
+    dsimp [upstream, μ]
+    rw [map_measure_finset_sum endpointLineHomeo.symm.continuous.measurable]
+    exact Finset.sum_congr rfl (fun i _ ↦ hup_map n i)
+  have hupstream_fin (n) : IsFiniteMeasureOnCompacts (upstream n) := by
+    constructor
+    intro K hK
+    simp only [upstream, sum_apply, smul_apply, smul_eq_mul]
+    apply ENNReal.sum_lt_top.mpr
+    intro i _
+    have _ := hup_fin n i
+    exact ENNReal.mul_lt_top ENNReal.ofReal_lt_top hK.measure_lt_top
+  have hdown_ex (n : ℕ) (i : Fin (N n + 1)) : ∃ d_n : Measure E,
+      (closedCurveCurrent h o boundary).1 (j (γ n i)) d_n ∧
+      d_n = up n i + (up n i).map (action b) := by
+    obtain ⟨d_n, hd_cc, hd_eq, _⟩ := Grassmannian.Surfaces.orientationCoverAxisCounting h x e
+      he_dist deck boundary action hdeck_e hdeck_bdy hact b hb hcoset (γ n i) (up n i) (hup_cc n i)
+    exact ⟨d_n, hd_cc, hd_eq⟩
   choose down hdown_cc hdown_eq using hdown_ex
-  exact ⟨w, γ, up, down, hw, hup_cc, hup_lim, hdown_cc, hdown_eq,
-    symmetrized_vague_limit action α.property.2 b w hup_fin hdown_eq hup_lim⟩
+  let downstream n := ∑ i, ENNReal.ofReal (w n i) • down n i
+  have hdownstream_eq n : downstream n = upstream n + (upstream n).map (action b) := by
+    dsimp [downstream, upstream]
+    rw [map_measure_finset_sum (action b).continuous.measurable, ← Finset.sum_add_distrib]
+    apply Finset.sum_congr rfl
+    intro i _
+    rw [hdown_eq, smul_add, Measure.map_smul _ (action b).continuous.measurable.aemeasurable]
+  have hsymm₀ := symmetrized_vague_limit action α.property.2 b (fun _ ↦ 1) hupstream_fin hdownstream_eq
+  simp only [ENNReal.ofReal_one, one_smul] at hsymm₀
+  have hsymm := hsymm₀ hup_lim
+  refine ⟨N, w, γ, up, down, hw, hup_cc, hup_lim, hdown_cc, hdown_eq, hsymm.congr (fun n ↦ ?_)⟩
+  change ENNReal.ofReal ((1 : ℝ) / 2) • downstream n = _
+  simp only [downstream, Finset.smul_sum]
+  apply Finset.sum_congr rfl
+  intro i _
+  rw [← mul_smul, ← ENNReal.ofReal_mul (by norm_num : (0 : ℝ) ≤ 1 / 2)]
+  congr 2
+  ring
 
 private theorem orientation_cover_coset
     {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
@@ -1158,9 +1217,10 @@ variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
 private theorem orientable_curve_density (Q : CurrentDiskModel h o)
     (orient : Orientation 𝓘(ℝ, B) M (Fin 2)) (α : (geodesicCurrents Q.action).1) :
     letI := (geodesicCurrents Q.action).2
-    ∃ (w : ℕ → ℝ) (δ : ℕ → FundamentalGroup M o) (σ : ℕ → Measure EndpointPair),
-      (∀ n, 0 < w n) ∧ (∀ n, (closedCurveCurrent h o Q.boundary).1 (δ n) (σ n)) ∧
-        Tendsto (fun n ↦ ENNReal.ofReal (w n) • σ n) atTop (𝓝 α.val) := by
+    ∃ (N : ℕ → ℕ) (w : ∀ n, Fin (N n + 1) → ℝ)
+      (δ : ∀ n, Fin (N n + 1) → FundamentalGroup M o) (σ : ∀ n, Fin (N n + 1) → Measure EndpointPair),
+      (∀ n i, 0 < w n i) ∧ (∀ n i, (closedCurveCurrent h o Q.boundary).1 (δ n i) (σ n i)) ∧
+        Tendsto (fun n ↦ ∑ i, ENNReal.ofReal (w n i) • σ n i) atTop (𝓝 α.val) := by
   let _ := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
   let _ := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
   have _ : PathConnectedSpace M := pathConnected_of_connected
@@ -1205,12 +1265,23 @@ private theorem orientable_curve_density (Q : CurrentDiskModel h o)
     refine ⟨δ, ?_⟩
     rw [hf, show δ • Q.e.symm z = Q.e.symm w from hδ, Q.e.apply_symm_apply]
     exact hw
-  obtain ⟨μ, hμ, ht⟩ := bonahon_of_holomorphic_cocompact Q.deck Q.boundary Q.action f hdist
-    hde Q.deck_boundary Q.action_eq hhol hfree hproper hK hfund α.property.1 α.property.2
-  have hleaf (n : ℕ) : ∃ (w : ℝ) (δ : FundamentalGroup M o) (σ : Measure EndpointPair),
-      0 < w ∧ (closedCurveCurrent h o Q.boundary).1 δ σ ∧
-        ENNReal.ofReal w • σ = (μ n).map endpointLineHomeo.symm := by
-    obtain ⟨w, l, hw, ⟨δ, hδ, hfix⟩, _, heq⟩ := hμ n
+  obtain ⟨N, weights, leaves, hleaf, ht⟩ :=
+    bonahon_of_holomorphic_cocompact Q.deck Q.boundary Q.action f hdist
+      hde Q.deck_boundary Q.action_eq hhol hfree hproper hK hfund α.property.1 α.property.2
+  let a_act : FundamentalGroup M o →* (KleinLine ≃ₜ KleinLine) :=
+    { toFun := fun g ↦ (endpointLineHomeo.symm.trans (Q.action g)).trans endpointLineHomeo
+      map_one' := by apply Homeomorph.ext; intro l; simp
+      map_mul' := fun _ _ ↦ by apply Homeomorph.ext; intro l; simp }
+  let leaf (l : KleinLine) := (Measure.count : Measure KleinLine).restrict
+    (range fun γ : FundamentalGroup M o ↦ a_act γ l)
+  have hconvert (n : ℕ) (i : Fin (N n + 1)) :
+      ∃ (w : ℝ) (δ : FundamentalGroup M o) (σ : Measure EndpointPair),
+        0 < w ∧ (closedCurveCurrent h o Q.boundary).1 δ σ ∧
+          ENNReal.ofReal w • σ =
+            (((weights n i : ℝ≥0∞) • leaf (leaves n i)).map endpointLineHomeo.symm) := by
+    let l := leaves n i
+    let w := weights n i
+    obtain ⟨hw, ⟨δ, hδ, hfix⟩, _⟩ := hleaf n i
     let q := endpointLineHomeo.symm l
     obtain ⟨a, b, ha, hb, hab, he⟩ := q.property
     let pa : Circle := ⟨a, by simpa only [Metric.mem_sphere, dist_zero_right] using ha⟩
@@ -1237,7 +1308,7 @@ private theorem orientable_curve_density (Q : CurrentDiskModel h o)
       funext γ
       apply Subtype.ext
       exact Q.action_eq γ pa pb q he.symm
-    · rw [heq, ENNReal.ofReal_coe_nnreal, Measure.map_smul _ endpointLineHomeo.symm.continuous.measurable.aemeasurable,
+    · rw [ENNReal.ofReal_coe_nnreal, Measure.map_smul _ endpointLineHomeo.symm.continuous.measurable.aemeasurable,
         map_count_restrict_homeo]
       apply congrArg ((w : ℝ≥0∞) • ·)
       change (Measure.count : Measure EndpointPair).restrict (range fun γ ↦ Q.action γ q) = _
@@ -1249,21 +1320,26 @@ private theorem orientable_curve_density (Q : CurrentDiskModel h o)
           endpointLineHomeo.symm_apply_apply _⟩
       · rintro ⟨_, ⟨γ, rfl⟩, rfl⟩
         exact ⟨γ, (endpointLineHomeo.symm_apply_apply _).symm⟩
-  choose w δ σ hw hσ hmap using hleaf
-  exact ⟨w, δ, σ, hw, hσ, vague_pullback_endpointLineHomeo hmap ht⟩
+  choose w δ σ hw hσ hmap using hconvert
+  refine ⟨N, w, δ, σ, hw, hσ, vague_pullback_endpointLineHomeo ?_ ht⟩
+  intro n
+  rw [map_measure_finset_sum endpointLineHomeo.symm.continuous.measurable]
+  exact Finset.sum_congr rfl (fun i _ ↦ hmap n i)
 
-/-- Bonahon density on the base surface, using the orientation double cover
-for the nonorientable case. -/
+/-- Vague density of finite positive combinations of closed-curve currents on the
+base surface, using the orientation double cover in the nonorientable case. -/
 theorem CurrentDiskModel.curveDensity (Q : CurrentDiskModel h o)
     (α : (geodesicCurrents Q.action).1) :
     letI := (geodesicCurrents Q.action).2
-    ∃ (w : ℕ → ℝ≥0) (δ : ℕ → FundamentalGroup M o) (σ : ℕ → Measure EndpointPair),
-      (∀ n, 0 < w n) ∧ (∀ n, (closedCurveCurrent h o Q.boundary).1 (δ n) (σ n)) ∧
-        Tendsto (fun n ↦ (w n : ℝ≥0∞) • σ n) atTop (𝓝 α.val) := by
-  have hreal : ∃ (w : ℕ → ℝ) (δ : ℕ → FundamentalGroup M o) (σ : ℕ → Measure EndpointPair),
-      (∀ n, 0 < w n) ∧ (∀ n, (closedCurveCurrent h o Q.boundary).1 (δ n) (σ n)) ∧
+    ∃ (N : ℕ → ℕ) (w : ∀ n, Fin (N n + 1) → ℝ≥0)
+      (δ : ∀ n, Fin (N n + 1) → FundamentalGroup M o) (σ : ∀ n, Fin (N n + 1) → Measure EndpointPair),
+      (∀ n i, 0 < w n i) ∧ (∀ n i, (closedCurveCurrent h o Q.boundary).1 (δ n i) (σ n i)) ∧
+        Tendsto (fun n ↦ ∑ i, (w n i : ℝ≥0∞) • σ n i) atTop (𝓝 α.val) := by
+  have hreal : ∃ (N : ℕ → ℕ) (w : ∀ n, Fin (N n + 1) → ℝ)
+      (δ : ∀ n, Fin (N n + 1) → FundamentalGroup M o) (σ : ∀ n, Fin (N n + 1) → Measure EndpointPair),
+      (∀ n i, 0 < w n i) ∧ (∀ n i, (closedCurveCurrent h o Q.boundary).1 (δ n i) (σ n i)) ∧
         (letI := (geodesicCurrents Q.action).2
-         Tendsto (fun n ↦ ENNReal.ofReal (w n) • σ n) atTop (𝓝 α.val)) := by
+         Tendsto (fun n ↦ ∑ i, ENNReal.ofReal (w n i) • σ n i) atTop (𝓝 α.val)) := by
     by_cases ho : TauCeti.Orientable 𝓘(ℝ, B) M
     · have hor : Nonempty (Orientation 𝓘(ℝ, B) M (Fin 2)) := by
         rw [← Fact.out (p := finrank ℝ B = 2)]
@@ -1276,13 +1352,14 @@ theorem CurrentDiskModel.curveDensity (Q : CurrentDiskModel h o)
       change (orientationCover h).1 x = o at hx
       subst o
       obtain ⟨b, hb, hcoset⟩ := orientation_cover_coset h x
-      obtain ⟨w, γ, up, down, hw, _, _, hdown, _, hlim⟩ :=
+      obtain ⟨N, w, γ, _, down, hw, _, _, hdown, _, hlim⟩ :=
         orientationCoverCurveDensity h x Q.e Q.distance_eq Q.deck Q.boundary Q.action
           Q.deck_disk Q.deck_boundary Q.action_eq b hb hcoset α
-      exact ⟨(fun n ↦ w n / 2), fun n ↦ FundamentalGroup.map (orientationCover h).1 x (γ n),
-        down, fun n ↦ div_pos (hw n) two_pos, hdown, hlim⟩
-  obtain ⟨w, δ, σ, hw, hσ, hlim⟩ := hreal
-  exact ⟨fun n ↦ Real.toNNReal (w n), δ, σ, fun n ↦ Real.toNNReal_pos.mpr (hw n), hσ, hlim⟩
+      exact ⟨N, (fun n i ↦ w n i / 2), fun n i ↦ FundamentalGroup.map (orientationCover h).1 x (γ n i),
+        down, fun n i ↦ div_pos (hw n i) two_pos, hdown, hlim⟩
+  obtain ⟨N, w, δ, σ, hw, hσ, hlim⟩ := hreal
+  exact ⟨N, fun n i ↦ Real.toNNReal (w n i), δ, σ,
+    fun n i ↦ Real.toNNReal_pos.mpr (hw n i), hσ, hlim⟩
 
 end BaseDensity
 
