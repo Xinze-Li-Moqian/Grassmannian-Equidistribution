@@ -1,9 +1,15 @@
 module
 
-public import Grassmannian.Paper.Preliminaries.StatementEquivalence
-public import Grassmannian.Paper.Theorem_1_1.Proof
-public import Grassmannian.Paper.Theorem_1_2.Proof
-public import Grassmannian.Paper.Theorem_1_3.Proof
-public import Grassmannian.Paper.Theorem_1_4.Proof
+public import Grassmannian.Paper.Definitions.Theorem_1_1
+public import Grassmannian.Paper.Definitions.Theorem_1_2
+public import Grassmannian.Paper.Preliminaries.OrbitHull
+public import Grassmannian.Paper.Preliminaries.Persistence
+public import Grassmannian.Paper.Selection.AdmissibleMetrics
+public import Grassmannian.Paper.Selection.CriticalValues
+public import Grassmannian.Paper.Selection.CriticalTestDensity
+public import Grassmannian.Paper.Conjugate.Proposition
+public import Grassmannian.Paper.NoConjugate.EulerCharacteristic
+public import Grassmannian.Paper.Closing.BaireRays
+public import Grassmannian.Paper.Closing.PeriodicDensity
 
-/-! The four main results. The remaining inputs are listed in archive/lean/OBLIGATIONS.md. -/
+/-! The two main statements and the proved parts of the simplified manuscript. -/

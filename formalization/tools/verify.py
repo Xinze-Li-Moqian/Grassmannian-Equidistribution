@@ -17,23 +17,52 @@ from tempfile import TemporaryDirectory
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parent
 STANDARD = {'propext', 'Classical.choice', 'Quot.sound'}
-RIGIDITY = {'GenericJets', 'Homoclinics', 'LiStaffa', 'SingularSupport', 'StableGraph',
-            'UniqueContinuation', 'WhitneyApproximation', 'WhitneyEmbedding'}
-SELECTION = {'Bonahon'}
-INPUTS = RIGIDITY | SELECTION
 INFRASTRUCTURE = {'Analysis', 'Dynamics', 'Geometry', 'MeasureTheory', 'Topology'}
-MAIN = 'Grassmannian.Paper.Main'
+PAPER = 'Grassmannian.Paper.'
+MAIN = PAPER + 'Main'
 EXTERNAL = 'Grassmannian.External.'
+VOLUME = {'WidthContinuity', 'WidthRealization', 'WeylLaw'}
+INPUTS = {
+    f'Grassmannian.Surfaces.external{name}': EXTERNAL + module
+    for name, module in {
+        'Bonahon': 'Bonahon',
+        'SingularSupport': 'SingularSupport',
+        **{name: 'VolumeSpectrum' for name in VOLUME},
+    }.items()
+}
+THEOREMS = {
+    '11': ('Grassmannian.theorem11', PAPER + 'Closing.Equidistribution'),
+    '12': ('Grassmannian.corollary12', PAPER + 'Closing.Closing'),
+}
+DEFINITIONS = {n: PAPER + f'Definitions.Theorem_1_{n[-1]}' for n in THEOREMS}
+CHECKPOINT = {
+    'Grassmannian.CriticalSelection.exists_prescribed_nonnegative_derivative': set(),
+    'Grassmannian.Surfaces.Alternative.simultaneous_square_perturbation': set(),
+    'Grassmannian.Surfaces.Alternative.dense_conformal_testAbove_of_critical': set(),
+    'Grassmannian.Surfaces.Alternative.liouville_of_conjugate_of_supported': {'SingularSupport'},
+    'Grassmannian.Surfaces.euler_neg_of_conformalInterior': set(),
+    'Grassmannian.Surfaces.intersectionFundamentalDomain': set(),
+    'Grassmannian.Surfaces.actualCrossingIntersection': set(),
+    'Grassmannian.Surfaces.orientationCoverCurveDensity': {'Bonahon'},
+    'Grassmannian.exists_common_closable_rays': set(),
+    'Grassmannian.unrestricted_closing_of_equidistribution': set(),
+}
+SECTIONS = {
+    'External': set(),
+    'Definitions': {'Definitions'},
+    'Preliminaries': {'Definitions', 'Preliminaries'},
+    'Selection': {'Definitions', 'Preliminaries', 'Selection', 'External'},
+    'Conjugate': {'Definitions', 'Preliminaries', 'Selection', 'Conjugate', 'External'},
+    'NoConjugate': {'Definitions', 'Preliminaries', 'NoConjugate', 'External'},
+    'Closing': {'Definitions', 'Preliminaries', 'Selection', 'Conjugate', 'NoConjugate', 'Closing'},
+    'Examples': {'Definitions', 'Preliminaries', 'Examples'},
+    'Main': {'Definitions', 'Preliminaries', 'Selection', 'Conjugate', 'NoConjugate', 'Closing'},
+}
 
-# Use the same dependencies for the source imports and the compiled proof terms.
-T11, T12, T13, T14 = [f'Theorem_1_{n}' for n in range(1, 5)]
-THEOREMS = {T11: 'Grassmannian.theorem11', T12: 'Grassmannian.corollary12',
-            T13: 'Grassmannian.theorem13', T14: 'Grassmannian.theorem14'}
-PREREQUISITES = {T11: {T13, T14}, T12: {T11}, T13: set(), T14: set()}
-EXPECTED = {T11: INPUTS, T12: INPUTS, T13: RIGIDITY, T14: SELECTION}
-PROOFS = {t: f'Grassmannian.Paper.{t}.Proof' for t in THEOREMS}
-DEFINITIONS = {t: f'Grassmannian.Paper.Definitions.{t}' for t in THEOREMS}
-ROOTS = list(THEOREMS.values())
+
+def registered_inputs(checkpoint):
+    return {name: module for name, module in INPUTS.items()
+            if not checkpoint or module != EXTERNAL + 'VolumeSpectrum'}
 
 
 def require(ok, message):
@@ -73,7 +102,7 @@ def section(module):
     if module == MAIN:
         return 'Main'
     require(len(parts) >= 4 and parts[1] == 'Paper' and
-            parts[2] in {'Definitions', 'Preliminaries', 'Examples', *THEOREMS},
+            parts[2] in SECTIONS,
             f'Unknown module section: {module}')
     return parts[2]
 
@@ -82,28 +111,23 @@ def check_edge(module, dep):
     src, dst = section(module), section(dep)
     if src == 'Library' or dst == 'Infrastructure':
         return
-    if src in {'Infrastructure', 'External'}:
-        allowed = False
-    elif src == 'Definitions':
-        allowed = dst == 'Definitions'
-    elif src == 'Preliminaries':
-        allowed = dst in {'Definitions', 'Preliminaries'} or dep == EXTERNAL + 'LiStaffa'
-    elif src == 'Examples':
-        allowed = dst in {'Definitions', 'Preliminaries', 'Examples'}
-    elif src == 'Main':
-        allowed = dst in {'Definitions', 'Preliminaries'} or dep in PROOFS.values()
-    else:
-        allowed = (dst in {'Definitions', 'Preliminaries', 'External', src} or
-                   (module == PROOFS[src] and dst in PREREQUISITES[src] and dep == PROOFS[dst]))
-    require(allowed, f'Forbidden import: {module} -> {dep}')
+    require(dst in SECTIONS.get(src, set()), f'Forbidden import: {module} -> {dep}')
+    if dst == 'External':
+        allowed = {'Selection': {'VolumeSpectrum'}, 'Conjugate': {'SingularSupport'},
+                   'NoConjugate': {'Bonahon'}}
+        require(dep.removeprefix(EXTERNAL) in allowed.get(src, set()),
+                f'Forbidden external input: {module} -> {dep}')
 
 
-def check_imports(imports, public):
-    required = {'Grassmannian', MAIN, *PROOFS.values(), *DEFINITIONS.values()}
+def check_imports(imports, public, checkpoint):
+    required = {'Grassmannian', MAIN, *DEFINITIONS.values(), *registered_inputs(checkpoint).values()}
+    proofs = {proof for _, proof in THEOREMS.values()}
+    if not checkpoint:
+        required.update(proofs)
     require(required <= imports.keys(), f'Missing modules: {sorted(required - imports.keys())}')
     require(MAIN in public['Grassmannian'], f'Grassmannian must publicly import {MAIN}')
-    missing = set(PROOFS.values()) - public[MAIN]
-    require(not missing, f'{MAIN} must publicly import {sorted(missing)}')
+    expected_public = set(DEFINITIONS.values()) | (set() if checkpoint else proofs)
+    require(expected_public <= public[MAIN], f'{MAIN} must publicly import {sorted(expected_public)}')
     for module, deps in imports.items():
         section(module)
         for dep in sorted(deps):
@@ -128,22 +152,13 @@ def check_imports(imports, public):
 
     unused = imports.keys() - visit('Grassmannian')
     require(not unused, f'Not imported by Grassmannian: {sorted(unused)}')
-    expected = {'Grassmannian': INPUTS, MAIN: INPUTS}
-    for t, proof in PROOFS.items():
-        require(DEFINITIONS[t] in closures[proof], f'{proof} needs {DEFINITIONS[t]}')
-        missing = {PROOFS[p] for p in PREREQUISITES[t]} - imports[proof]
-        require(not missing, f'{proof} must directly import {sorted(missing)}')
-        expected[proof] = EXPECTED[t]
-    for module, seen in closures.items():
-        # A helper exported separately by the library still belongs to its branch.
-        allowed = EXPECTED.get(section(module), INPUTS)
-        actual = {m[len(EXTERNAL):] for m in seen if m.startswith(EXTERNAL)}
-        missing = expected.get(module, set()) - actual
-        require(not missing and actual <= allowed, f'{module} external imports: missing '
-                f'{sorted(missing)}, unexpected {sorted(actual - allowed)}')
+    for n, (_, proof) in THEOREMS.items():
+        if proof in closures:
+            require(DEFINITIONS[n] in closures[proof], f'{proof} needs {DEFINITIONS[n]}')
 
 
-def sources():
+def sources(checkpoint):
+    inputs = registered_inputs(checkpoint)
     paths = sorted((PROJECT / 'Grassmannian').rglob('*.lean')) + [PROJECT / 'Grassmannian.lean']
     imports, public, lines = {}, {}, 0
     for path in paths:
@@ -157,24 +172,25 @@ def sources():
         require(not re.search(r'\b(?:axiom|admit|native_decide|sorryAx)\b', code),
                 f'Unexpected axiom or proof shortcut in {module}')
         count = len(re.findall(r'\bsorry\b', code))
-        require(count == int(module.startswith(EXTERNAL)), f'{count} admissions in {module}')
-    check_imports(imports, public)
+        expected = list(inputs.values()).count(module)
+        require(count == expected, f'{count} admissions in {module}, expected {expected}')
+    check_imports(imports, public, checkpoint)
     return len(paths), lines
 
 
-def measure(path):
+def measure(path, checkpoint):
+    inputs = registered_inputs(checkpoint)
+    statement_names = inputs.keys() | {root for root, _ in THEOREMS.values()}
     # Each nonempty family of direct prerequisites is one hyperedge.
     names, modules, kinds, deps, groups, size = [], [], [], [], [], []
-    targets, bodies = {}, {}
+    types = {}
     with gzip.open(path, 'rt') as file:
         next(file)
         for line in file:
             idx, name, owner, kind, _, _, _, body, typ, val, struct = line.rstrip('\n').split('\t')
             require(int(idx) == len(names), 'Bad graph row')
-            if name in ROOTS or name.startswith('Grassmannian.Surfaces.external'):
-                targets[name] = {int(i) for i in typ.split(',') if i}
-            if name in ROOTS:
-                bodies[name] = {int(i) for i in val.split(',') if i}
+            if name in statement_names:
+                types[name] = {int(i) for i in typ.split(',') if i}
             names.append(name)
             modules.append(owner)
             kinds.append(kind)
@@ -183,16 +199,14 @@ def measure(path):
             groups.append(len(cols))
             size.append(int(body))
     ids = {n: i for i, n in enumerate(names)}
-    for t, root in THEOREMS.items():
-        target = 'Grassmannian.Target' + root[-2:]
-        require(root in ids and kinds[ids[root]] == 'thm' and modules[ids[root]] == PROOFS[t],
-                f'Expected theorem {root} in {PROOFS[t]}')
-        require(target in ids and kinds[ids[target]] == 'def' and modules[ids[target]] == DEFINITIONS[t],
-                f'Expected definition {target} in {DEFINITIONS[t]}')
-        require(ids[target] in targets[root], f'Wrong statement for {root}')
-        calls = {names[i] for i in bodies[root] if names[i] in ROOTS}
-        expected = {THEOREMS[p] for p in PREREQUISITES[t]}
-        require(calls == expected, f'{root} calls {sorted(calls)}, expected {sorted(expected)}')
+    for n, (root, proof) in THEOREMS.items():
+        target = 'Grassmannian.Target' + n
+        require(target in ids and kinds[ids[target]] == 'def' and modules[ids[target]] == DEFINITIONS[n],
+                f'Expected definition {target} in {DEFINITIONS[n]}')
+        if not checkpoint:
+            require(root in ids and kinds[ids[root]] == 'thm' and modules[ids[root]] == proof,
+                    f'Expected theorem {root} in {proof}')
+            require(ids[target] in types[root], f'Wrong statement for {root}')
     own = {i for i, m in enumerate(modules) if m.split('.')[0] == 'Grassmannian'}
     ax = {i for i, k in enumerate(kinds) if k == 'axiom'}
     require(not (own & ax), 'New axiom declarations in the project')
@@ -246,38 +260,32 @@ def measure(path):
                     axioms=sorted(names[i] for i in seen & ax),
                     open=sorted(names[i] for i in seen & direct))
 
-    def check(seen, expected):
+    def check(seen, allowed):
         result = stats(seen)
-        wanted = {'Grassmannian.Surfaces.external' + n for n in expected}
-        require(set(result['open']) == wanted, f"Unexpected inputs {result['open']} vs {wanted}")
-        require(set(result['axioms']) <= STANDARD | ({'sorryAx'} if wanted else set()),
+        require(set(result['open']) <= allowed, f"Unexpected inputs {result['open']}")
+        require(set(result['axioms']) <= STANDARD | ({'sorryAx'} if result['open'] else set()),
                 f"Unexpected axioms {result['axioms']}")
-        for i in seen & direct:
-            require(modules[i] == EXTERNAL + names[i].split('.external')[-1],
-                    f'Admission outside its designated file: {names[i]}')
         return result
 
-    result = {'library': check(closure(own), INPUTS)}
-    for i in own & direct:
-        require(kinds[i] == 'thm', f'Expected an admitted theorem: {names[i]}')
-        check(closure(targets[names[i]]), set())
-    for t, root in THEOREMS.items():
-        check(closure(targets[root]), set())
-        result[root] = check(closure([ids[root]]), EXPECTED[t])
-    result['union'] = check(closure(ids[n] for n in ROOTS), INPUTS)
-    for suffix in ('Surfaces.Dynamics.symplecticReturn', 'smooth_dualMode', 'hasSum_dualMode',
-                   'hasDerivAt_markedLength', 'Fundamental.three_times', 'Surfaces.indexCriterion',
-                   'Surfaces.cumulative_fraction', 'Surfaces.torusCounterexample'):
-        root = 'Grassmannian.' + suffix
-        result[root] = check(closure([ids[root]]), set())
-    for suffix in ('supportInclusion', 'conjugate_fraction', 'conjugateMember'):
-        root = 'Grassmannian.Surfaces.' + suffix
-        result[root] = check(closure([ids[root]]), {'SingularSupport'})
+    result = {'library': check(closure(own), inputs.keys())}
+    require(set(result['library']['open']) == inputs.keys(), 'Missing external declarations')
+    for name, module in inputs.items():
+        i = ids[name]
+        require(kinds[i] == 'thm' and modules[i] == module, f'Unexpected owner of {name}')
+        check(closure(types[name]), set())
+    for root, allowed in CHECKPOINT.items():
+        require(root in ids and kinds[ids[root]] == 'thm', f'Missing proved result {root}')
+        result[root] = check(closure([ids[root]]),
+                             {f'Grassmannian.Surfaces.external{x}' for x in allowed})
+    if not checkpoint:
+        for root, _ in THEOREMS.values():
+            check(closure(types[root]), set())
+            result[root] = check(closure([ids[root]]), inputs.keys())
     return result
 
 
-def verify(out, build):
-    files, lines = sources()
+def verify(out, build, checkpoint):
+    files, lines = sources(checkpoint)
     out.mkdir(parents=True, exist_ok=True)
     if build:
         subprocess.run(['lake', 'build'], cwd=PROJECT, check=True)
@@ -289,20 +297,21 @@ def verify(out, build):
         (out / (check + '.log')).write_text(process.stdout)
         process.check_returncode()
         if check == 'Statements':
-            checks = re.findall(r"'Grassmannian\.Surfaces\.replayEq(1[1-4])' depends on axioms: \[([^\]]*)\]",
+            checks = re.findall(r"'Grassmannian\.replayEq(1[12])' "
+                                r"(?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)",
                                 process.stdout)
-            require(sorted(n for n, _ in checks) == ['11', '12', '13', '14'],
+            require(sorted(n for n, _ in checks) == ['11', '12'],
                     'Missing statement equivalence')
             for n, axioms in checks:
-                require(set(axioms.split(', ')) <= STANDARD, f'Unexpected axioms in replayEq{n}')
+                require(set(filter(None, axioms.split(', '))) <= STANDARD, f'Unexpected axioms in replayEq{n}')
     graph = out / 'deps.tsv.gz'
     with (out / 'deps.tsv').open('rb') as raw, gzip.open(graph, 'wb') as zipped:
         shutil.copyfileobj(raw, zipped)
     (out / 'deps.tsv').unlink()
-    result = dict(files=files, lines=lines, **measure(graph))
+    result = dict(files=files, lines=lines, checkpoint=checkpoint, **measure(graph, checkpoint))
     (out / 'summary.json').write_text(json.dumps(result, indent=2) + '\n')
     print(files, 'files,', lines, 'lines')
-    for root in ROOTS + ['union']:
+    for root in CHECKPOINT if checkpoint else (root for root, _ in THEOREMS.values()):
         print(root, result[root]['project'], 'declarations,', len(result[root]['open']), 'inputs')
 
 
@@ -312,10 +321,11 @@ if __name__ == '__main__':
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument('--no-build', action='store_true', help='use the immediately preceding successful build')
     modes.add_argument('--sources-only', action='store_true', help='check source imports and admissions without Lean')
+    parser.add_argument('--checkpoint', action='store_true', help='verify the completed Stage 1 declarations')
     args = parser.parse_args()
     if args.sources_only:
-        files, lines = sources()
+        files, lines = sources(args.checkpoint)
         print(files, 'files,', lines, 'lines. Source checks passed.')
         sys.exit(0)
     with TemporaryDirectory() as tmp:
-        verify((args.out or Path(tmp)).resolve(), not args.no_build)
+        verify((args.out or Path(tmp)).resolve(), not args.no_build, args.checkpoint)

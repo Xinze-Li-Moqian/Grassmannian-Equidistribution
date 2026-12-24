@@ -1,8 +1,10 @@
 module
 
 public import Grassmannian.Geometry.Liouville.Probability
+public import Grassmannian.Geometry.Riemannian.Conformal
 public import Grassmannian.Paper.Definitions.Cumulative
 public import Grassmannian.MeasureTheory.OrbitalMeasures.Orbital
+public import Mathlib.Topology.GDelta.Basic
 
 @[expose] public section
 
@@ -19,10 +21,16 @@ variable {B : Type*} [NormedAddCommGroup B] [InnerProductSpace ℝ B] [FiniteDim
   [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M]
 
 variable (B M) in
-/-- Theorem 1.1. The cumulative probabilities converge on the actual unit bundle. -/
+/-- Theorem 1.1. A single dense Gδ works in the smooth topology and in every
+conformal class. Each oriented trajectory is taken at its least positive period. -/
 def Target11 : Prop :=
-  ∀ᶠ g in residual (SmoothMetric B M), ∃ γ : ℕ → g.flow.PeriodicTrajectory,
-    Tendsto (cumulative (fun j ↦ (γ j).period_pos) (fun j ↦ symmetrizedOrbit g.reverse (γ j)))
-      atTop (𝓝 g.liouville)
+  ∃ R : Set (SmoothMetric B M), Dense R ∧ IsGδ R ∧
+    (∀ g : SmoothMetric B M,
+      let S : Set g.conformalClass := Subtype.val ⁻¹' R
+      Dense S ∧ IsGδ S) ∧
+    ∀ g ∈ R, ∃ γ : ℕ → g.flow.PeriodicTrajectory,
+      (∀ j, (γ j).period = (γ j).primitive.period) ∧
+      Tendsto (cumulative (fun j ↦ (γ j).period_pos) (fun j ↦ orbitProbability (γ j)))
+        atTop (𝓝 g.liouville)
 
 end Grassmannian

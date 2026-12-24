@@ -30,7 +30,9 @@ local notation "m₀" => (liouville g : Measure (UnitSphere g))
 
 local notation "Φ" => geodesicFlow g
 
-/-- GE-T2.8. Smooth low modes on an invariant distribution. -/
+/-- Bohr, Lefeuvre and Paternain (2024), Corollary 4.2. An invariant
+distribution with smooth zeroth and first Fourier modes is smooth throughout
+the conjugate region. Its singular support is closed and flow invariant. -/
 theorem externalSingularSupport
     : letI : R := ⟨g.toRiemannianMetric⟩
       ∀ (u : D) (a b : S → ℂ), IsDistribution o u → WeakFirstIntegral o u →

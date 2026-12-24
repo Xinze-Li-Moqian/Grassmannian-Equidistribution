@@ -47,6 +47,24 @@ theorem conformal_add (u v : Tests) :
   simp only [conformal_inner,ContMDiffMap.coe_add,Pi.add_apply,mul_add,Real.exp_add]
   ring
 
+/-- The conformal class on the fixed surface, with the subspace topology on metrics. -/
+def conformalClass : Set (SmoothMetric B M) :=
+  Set.range g.conformal
+
+theorem mem_conformalClass_self : g ∈ g.conformalClass :=
+  ⟨0, g.conformal_zero⟩
+
+theorem conformalClass_eq {h : SmoothMetric B M} (hh : h ∈ g.conformalClass) :
+    h.conformalClass = g.conformalClass := by
+  obtain ⟨u, rfl⟩ := hh
+  ext k
+  constructor
+  · rintro ⟨v, rfl⟩
+    exact ⟨u + v, (g.conformal_add u v).symm⟩
+  · rintro ⟨v, rfl⟩
+    refine ⟨v - u, ?_⟩
+    rw [conformal_add, add_comm u, sub_add_cancel]
+
 variable [FiniteDimensional ℝ B]
 
 /-- Joint smoothness implies continuity into the actual smooth metric topology. -/
@@ -69,6 +87,11 @@ theorem continuous_conformal_ray (f : Tests) :
     Continuous (fun t : ℝ ↦ g.conformal (t • f)) :=
   g.continuous_conformal (f := fun t : ℝ ↦ t • f)
     (contMDiff_fst.mul (f.contMDiff.comp contMDiff_snd))
+
+/-- The same conformal ray viewed as a path in the subspace topology. -/
+theorem continuous_conformalClass_ray (f : Tests) :
+    Continuous (fun t : ℝ ↦ (⟨g.conformal (t • f), ⟨t • f, rfl⟩⟩ : g.conformalClass)) :=
+  (g.continuous_conformal_ray f).subtype_mk (fun t ↦ ⟨t • f, rfl⟩)
 
 end SmoothMetric
 end Grassmannian
