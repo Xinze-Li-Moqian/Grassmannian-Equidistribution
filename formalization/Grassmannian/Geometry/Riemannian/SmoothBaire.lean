@@ -27,6 +27,8 @@ local notation "IBs" => 𝓘(ℝ, B)
 
 open TauCeti ContMDiffRiemannianMetric
 
+omit [Fact (finrank ℝ B = 2)] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M]
+  [BorelSpace M] [ConnectedSpace M] in
 /-- Complete metrizability of the smooth metric space and simultaneous residual selection. -/
 theorem smoothBaire
     (U : Set G) (hu : IsOpen U) (hn : U.Nonempty)

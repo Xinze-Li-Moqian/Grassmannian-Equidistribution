@@ -1,6 +1,7 @@
 module
 
 public import Grassmannian.Geometry.GeodesicCurrents.ClosedCurveCurrent
+public import Grassmannian.Geometry.GeodesicCurrents.KleinDisk
 public import Grassmannian.Geometry.OrientationCover.Cover
 public import Grassmannian.Geometry.Riemannian.SmoothMetric
 public import Mathlib.Analysis.SpecialFunctions.Arsinh
@@ -12,6 +13,9 @@ import Grassmannian.External.Bonahon
 import Grassmannian.Paper.NoConjugate.Currents.OrientationCoverAxisCounting
 import Grassmannian.Geometry.GeodesicCurrents.KleinStabilizer
 import Grassmannian.Geometry.GeodesicCurrents.KleinVagueExtract
+import Grassmannian.Geometry.GeodesicCurrents.AuxiliaryHyperbolicModel
+import Grassmannian.Geometry.GeodesicCurrents.MixedIntersectionBound.DeckFreeness
+public import Grassmannian.Paper.NoConjugate.Currents.Crofton
 import TauCeti.AlgebraicTopology.UniversalCover.Countable
 import TauCeti.AlgebraicTopology.UniversalCover.Map
 import TauCeti.Analysis.Complex.UpperHalfPlane.Riemannian.Distance
@@ -48,6 +52,8 @@ open scoped CompactlySupported ComplexConjugate ContDiff ENNReal Manifold NNReal
   Uniformity UpperHalfPlane
 
 namespace Grassmannian.Surfaces
+
+local notation "Circle" => Measures.Circle
 
 universe u v
 
@@ -244,24 +250,21 @@ variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
   [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [ConnectedSpace M]
   [ConnectedSpace (TauCeti.Manifold.OrientationCover 𝓘(ℝ, B) M)]
 
-omit [CompactSpace M] [T2Space M] [ConnectedSpace M] in
+omit [CompactSpace M] [T2Space M] [ConnectedSpace (TauCeti.Manifold.OrientationCover 𝓘(ℝ, B) M)] in
 private lemma orientation_contradiction_of_antiholomorphic
-    (x : TauCeti.Manifold.OrientationCover 𝓘(ℝ, B) M)
-    (γ : FundamentalGroup (TauCeti.Manifold.OrientationCover 𝓘(ℝ, B) M) x)
+    (oCov : Orientation 𝓘(ℝ, B) M (Fin 2)) (x : M)
+    (γ : FundamentalGroup M x)
     (a : Disk) (u : Circle) :
-    let Cover := TauCeti.Manifold.OrientationCover 𝓘(ℝ, B) M
-    letI := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace Cover
-    letI := 𝓘(ℝ, B).semilocallySimplyConnectedSpace Cover
-    ∀ E_H : @UniversalCover Cover _ x ≃ₘ^∞⟮𝓘(ℝ, B), 𝓘(ℝ, ℂ)⟯ ℍ,
+    letI := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
+    letI := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
+    ∀ E_H : @UniversalCover M _ x ≃ₘ^∞⟮𝓘(ℝ, B), 𝓘(ℝ, ℂ)⟯ ℍ,
       (∀ w : ℍ, ((E_H (γ • E_H.symm w) : ℍ) : ℂ) =
         cayleyFun (u.val * conj (mobMove a (cayleyInvFun (w : ℂ))))) →
       False := by
-  intro Cover E_H hg_eq
-  let _ := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace Cover
-  let _ := 𝓘(ℝ, B).semilocallySimplyConnectedSpace Cover
-  have _ : PathConnectedSpace Cover := pathConnected_of_connected
-  let oCov : Orientation 𝓘(ℝ, B) Cover (Fin 2) :=
-    Grassmannian.OrientationLift.canonical B M
+  intro E_H hg_eq
+  let _ := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
+  let _ := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
+  have _ : PathConnectedSpace M := pathConnected_of_connected
   have hdimB : Fintype.card (Fin 2) = finrank ℝ B := by
     rw [Fintype.card_fin, Fact.out (p := finrank ℝ B = 2)]
   have h1le : (1 : WithTop ℕ∞) ≤ (∞ : WithTop ℕ∞) := WithTop.coe_le_coe.mpr le_top
@@ -272,7 +275,7 @@ private lemma orientation_contradiction_of_antiholomorphic
     rw [Fintype.card_fin, Complex.finrank_real_complex]
   let oC := Orientation.model (I := 𝓘(ℝ, ℂ)) Complex.basisOneI.orientation hdimC
   let oH := oC.pullback upperHalfPlane_coe_smooth upperHalfPlane_coe_inv hdimC
-  have hsmul_smooth : ContMDiffConstSMul 𝓘(ℝ, B) ∞ (FundamentalGroup Cover x) (UniversalCover x) :=
+  have hsmul_smooth : ContMDiffConstSMul 𝓘(ℝ, B) ∞ (FundamentalGroup M x) (UniversalCover x) :=
     (UniversalCover.isQuotientCoveringMap (x₀ := x)).contMDiffConstSMul
       (UniversalCover.isLocalDiffeomorph_proj (I := 𝓘(ℝ, B)) (n := ∞) (x₀ := x))
   let T_γ : UniversalCover x ≃ₘ^∞⟮𝓘(ℝ, B), 𝓘(ℝ, B)⟯ UniversalCover x :=
@@ -287,7 +290,7 @@ private lemma orientation_contradiction_of_antiholomorphic
         (fun w ↦ UniversalCover.isInvertible_mfderiv_proj w) hdimB (T_γ z)
       have h2 := Orientation.isOrientationPreservingAt_pullback oCov hp1
         (fun w ↦ UniversalCover.isInvertible_mfderiv_proj w) hdimB z
-      have hcomp : (UniversalCover.proj : UniversalCover x → Cover) ∘ (T_γ : _ → _) =
+      have hcomp : (UniversalCover.proj : UniversalCover x → M) ∘ (T_γ : _ → _) =
           UniversalCover.proj := funext fun w ↦ UniversalCover.proj_smul γ w
       exact h1.of_comp (hcomp ▸ h2) ((T_γ.contMDiff.of_le h1le).mdifferentiableAt one_ne_zero)
   let w₀ : ℍ := cayleyHomeo a
@@ -430,7 +433,8 @@ private lemma deck_holomorphic_of_cover
     let E_H : UniversalCover x ≃ₘ^∞⟮𝓘(ℝ, B), 𝓘(ℝ, ℂ)⟯ ℍ := Φ.trans eH_iso.toDiffeomorph
     have heH_app : ∀ p : UniversalCover o, eH_iso.toDiffeomorph p = cayleyHomeo (e p) := fun p ↦
       (congrFun eH_iso.coe_toDiffeomorph p).trans (eH_equiv.toRiemannianIsometry_apply p)
-    refine orientation_contradiction_of_antiholomorphic x γ a u E_H fun w ↦ ?_
+    refine orientation_contradiction_of_antiholomorphic
+      (Grassmannian.OrientationLift.canonical B M) x γ a u E_H fun w ↦ ?_
     have h1 : E_H (γ • E_H.symm w) = cayleyHomeo (fD (cayleyHomeo.symm w)) := by
       change eH_iso.toDiffeomorph (Φ (γ • Φ.symm (eH_iso.toDiffeomorph.symm w))) =
         cayleyHomeo (e (j γ • e.symm (cayleyHomeo.symm w)))
@@ -443,6 +447,97 @@ private lemma deck_holomorphic_of_cover
           cayleyHomeo.apply_symm_apply]
       rw [hsymm]
     rw [h1]; change cayleyFun (fD (cayleyHomeo.symm w)).val = _; rw [hanti]; rfl
+
+omit [CompactSpace M] [T2Space M] [ConnectedSpace (TauCeti.Manifold.OrientationCover 𝓘(ℝ, B) M)] in
+private lemma deck_holomorphic_of_orientable
+    (orient : Orientation 𝓘(ℝ, B) M (Fin 2)) (h : SmoothMetric B M) (o : M)
+    (e : UniversalCover o ≃ₜ Disk)
+    (he_dist :
+      letI := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
+      letI := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
+      letI : RiemannianBundle (fun z : UniversalCover o ↦
+          TangentSpace 𝓘(ℝ, B) z) :=
+        ⟨(h.universalCover o).toRiemannianMetric⟩
+      ∀ p q : UniversalCover o,
+        Manifold.riemannianEDist 𝓘(ℝ, B) p q = ENNReal.ofReal (diskDist (e p) (e q)))
+    (deck : FundamentalGroup M o →* (ClosedDisk ≃ₜ ClosedDisk))
+    (hdeck_e : ∀ (δ : FundamentalGroup M o)
+        (p : UniversalCover o),
+      (deck δ ⟨(e p).val, Metric.ball_subset_closedBall (e p).property⟩).val = (e (δ • p)).val)
+    (γ : FundamentalGroup M o) :
+    ∃ (a : Disk) (u : Circle),
+      ∀ z : ClosedDisk, (deck (γ) z).val =
+        u.val * mobMove a z.val := by
+  let _ := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
+  let _ := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
+  let _ : RiemannianBundle (fun p : M ↦ TangentSpace 𝓘(ℝ, B) p) := ⟨h.toRiemannianMetric⟩
+  let _ : RiemannianBundle (fun p : UniversalCover o ↦ TangentSpace 𝓘(ℝ, B) p) :=
+    ⟨(h.universalCover o).toRiemannianMetric⟩
+  let _ : IsContMDiffRiemannianBundle 𝓘(ℝ, B) ∞ B
+      (fun p : UniversalCover o ↦ TangentSpace 𝓘(ℝ, B) p) :=
+    ⟨⟨(h.universalCover o).inner, (h.universalCover o).contMDiff, fun _ _ _ ↦ rfl⟩⟩
+  have _ : PathConnectedSpace M := pathConnected_of_connected
+  have hp_qcm : IsQuotientCoveringMap (UniversalCover.proj (x₀ := o)) (FundamentalGroup M o) :=
+    UniversalCover.isQuotientCoveringMap
+  let fD : Disk ≃ Disk :=
+    { toFun := fun z ↦ e (γ • e.symm z), invFun := fun z ↦ e (γ⁻¹ • e.symm z),
+      left_inv := fun _ ↦ by simp, right_inv := fun _ ↦ by simp }
+  have hfD_dist : ∀ z w : Disk, diskDist (fD z) (fD w) = diskDist z w := fun z w ↦ by
+    have h1 : Manifold.riemannianEDist 𝓘(ℝ, B) (γ • e.symm z) (γ • e.symm w) =
+        Manifold.riemannianEDist 𝓘(ℝ, B) (e.symm z) (e.symm w) := by
+      simpa using (hp_qcm.deckIsometry (h.isLocalRiemannianIsometry_universalCoverProj o)
+        γ).riemannianEDist_eq (e.symm z) (e.symm w)
+    rw [he_dist, he_dist, e.apply_symm_apply, e.apply_symm_apply] at h1
+    exact (ENNReal.ofReal_eq_ofReal_iff (diskDist_nonneg _ _) (diskDist_nonneg _ _)).mp h1
+  have hfD_deck : ∀ z : Disk,
+      (deck γ ⟨z.val, Metric.ball_subset_closedBall z.property⟩).val = (fD z).val := fun z ↦ by
+    simpa only [fD, Equiv.coe_fn_mk, e.apply_symm_apply] using hdeck_e γ (e.symm z)
+  rcases classify_poincare_isometry fD hfD_dist with ⟨a, u, hhol | hanti⟩
+  · refine ⟨a, u, fun z ↦ ?_⟩
+    have hcont1 : Continuous (fun w : ClosedDisk ↦ (deck γ w).val) :=
+      continuous_subtypeVal.comp (deck γ).continuous
+    have hcont2 : Continuous (fun w : ClosedDisk ↦ u.val * mobMove a w.val) :=
+      continuous_const.mul ((continuous_subtypeVal.sub continuous_const).div
+        (continuous_const.sub (continuous_const.mul continuous_subtypeVal)) fun w ↦
+          one_sub_star_mul_ne_zero a (norm_le_one_of_mem_closedDisk w.property))
+    have hsub : {w : ClosedDisk | ‖w.val‖ < 1} ⊆
+        {w : ClosedDisk | (deck γ w).val = u.val * mobMove a w.val} := fun w hw ↦ by
+      let wD : Disk := ⟨w.val, by simpa [Disk, Metric.mem_ball, dist_zero_right] using hw⟩
+      exact (hfD_deck wD).trans (hhol wD)
+    have huniv := (isClosed_eq hcont1 hcont2).closure_subset_iff.mpr hsub
+    rw [dense_open_in_closedDisk.closure_eq] at huniv; exact huniv (mem_univ z)
+  · exfalso
+    let eH_homeo : UniversalCover o ≃ₜ ℍ := e.trans cayleyHomeo
+    let _ : EMetricSpace (UniversalCover o) :=
+      { edist := fun p q ↦ edist (eH_homeo p) (eH_homeo q), edist_self := fun _ ↦ edist_self _,
+        edist_comm := fun _ _ ↦ edist_comm _ _, edist_triangle := fun _ _ _ ↦ edist_triangle _ _ _,
+        eq_of_edist_eq_zero := fun h ↦ eH_homeo.injective (eq_of_edist_eq_zero h),
+        toUniformSpace := (UniformSpace.comap eH_homeo inferInstance).replaceTopology
+          eH_homeo.isInducing.eq_induced,
+        uniformity_edist := by
+          change Filter.comap (Prod.map eH_homeo eH_homeo) (𝓤 ℍ) = _
+          rw [uniformity_edist, Filter.comap_iInf]
+          simp only [Filter.comap_iInf, Filter.comap_principal]; rfl }
+    have _ : IsRiemannianManifold 𝓘(ℝ, B) (UniversalCover o) :=
+      ⟨fun p q ↦ by
+        change edist (cayleyHomeo (e p)) (cayleyHomeo (e q)) = Manifold.riemannianEDist 𝓘(ℝ, B) p q
+        rw [edist_dist, dist_cayleyHomeo, he_dist p q]⟩
+    let eH_equiv : UniversalCover o ≃ᵢ ℍ :=
+      { toEquiv := eH_homeo.toEquiv, isometry_toFun := fun _ _ ↦ rfl }
+    let eH_iso := eH_equiv.toRiemannianIsometry 𝓘(ℝ, B) 𝓘(ℝ, ℂ)
+    let E_H := eH_iso.toDiffeomorph
+    have heH_app : ∀ p : UniversalCover o, E_H p = cayleyHomeo (e p) := fun p ↦
+      (congrFun eH_iso.coe_toDiffeomorph p).trans (eH_equiv.toRiemannianIsometry_apply p)
+    refine orientation_contradiction_of_antiholomorphic orient o γ a u E_H fun w ↦ ?_
+    have hsymm : E_H.symm w = e.symm (cayleyHomeo.symm w) := by
+      apply E_H.injective
+      change E_H (E_H.symm w) = E_H (e.symm (cayleyHomeo.symm w))
+      rw [E_H.apply_symm_apply, heH_app, e.apply_symm_apply, cayleyHomeo.apply_symm_apply]
+    change ((E_H (γ • E_H.symm w) : ℍ) : ℂ) = _
+    rw [hsymm, heH_app]
+    change cayleyFun (fD (cayleyHomeo.symm w)).val = _
+    rw [hanti]
+    rfl
 
 end CoverHelpers
 
@@ -680,8 +775,8 @@ private lemma leaf_to_upstairs_curve_current
   obtain ⟨γ₀, hγ₀, hfix_l⟩ := hcl
   let q : EndpointPair := endpointLineHomeo.symm l
   rcases q.property with ⟨a₁, b₁, ha₁, hb₁, hab₁, hq₁⟩
-  let pa : Circle := ⟨a₁, by simpa [Circle, Metric.mem_sphere, dist_zero_right] using ha₁⟩
-  let pb : Circle := ⟨b₁, by simpa [Circle, Metric.mem_sphere, dist_zero_right] using hb₁⟩
+  let pa : Circle := ⟨a₁, by simpa [Measures.Circle, Metric.mem_sphere, dist_zero_right] using ha₁⟩
+  let pb : Circle := ⟨b₁, by simpa [Measures.Circle, Metric.mem_sphere, dist_zero_right] using hb₁⟩
   have hpab : pa ≠ pb := fun h ↦ hab₁ (congrArg Subtype.val h)
   have hq_eq : q = mkE pa pb hpab := Subtype.ext hq₁.symm
   have hfix_q : action (j γ₀) (mkE pa pb hpab) = mkE pa pb hpab := by
@@ -986,5 +1081,209 @@ theorem orientationCoverCurveDensity
   choose down hdown_cc hdown_eq using hdown_ex
   exact ⟨w, γ, up, down, hw, hup_cc, hup_lim, hdown_cc, hdown_eq,
     symmetrized_vague_limit action α.property.2 b w hup_fin hdown_eq hup_lim⟩
+
+private theorem orientation_cover_coset
+    {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+    [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
+    {M : Type v} [TopologicalSpace M] [ChartedSpace B M]
+    [IsManifold 𝓘(ℝ, B) ∞ M] [CompactSpace M] [T2Space M] [ConnectedSpace M]
+    [ConnectedSpace (OrientationCover 𝓘(ℝ, B) M)]
+    (h : SmoothMetric B M) (x : OrientationCover 𝓘(ℝ, B) M) :
+    let p := (orientationCover h).1
+    let j := FundamentalGroup.map p x
+    ∃ b : FundamentalGroup M (p x), b ∉ range j ∧
+      ∀ a : FundamentalGroup M (p x), a ∈ range j ∨
+        ∃ γ : FundamentalGroup (OrientationCover 𝓘(ℝ, B) M) x, a = b * j γ := by
+  intro p j
+  let X := OrientationCover 𝓘(ℝ, B) M
+  let _ := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
+  let _ := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
+  let _ := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace X
+  let _ := 𝓘(ℝ, B).semilocallySimplyConnectedSpace X
+  obtain ⟨Φ, hΦ, hproj⟩ := universalCover_cover_diffeo h x
+  let z := UniversalCover.mk x (Path.Homotopic.Quotient.refl x)
+  have hz : UniversalCover.proj z = x := rfl
+  let q (a : FundamentalGroup M (p x)) : X := UniversalCover.proj (Φ.symm (a • Φ z))
+  have hq (a : FundamentalGroup M (p x)) : p (q a) = p x := by
+    change p (UniversalCover.proj (Φ.symm (a • Φ z))) = p x
+    rw [← hproj, Φ.apply_symm_apply, UniversalCover.proj_smul, hproj, hz]
+  have htrans (a b : FundamentalGroup M (p x)) (he : q a = q b) :
+      ∃ γ : FundamentalGroup X x, a = j γ * b := by
+    obtain ⟨γ, hγ⟩ := UniversalCover.proj_eq_iff_mem_orbit.mp he
+    have hu := congrArg Φ hγ
+    change Φ (γ • Φ.symm (b • Φ z)) = Φ (Φ.symm (a • Φ z)) at hu
+    rw [hΦ, Φ.apply_symm_apply, Φ.apply_symm_apply, ← mul_smul] at hu
+    exact ⟨γ, (IsCancelSMul.right_cancel _ _ _ hu).symm⟩
+  have hq_one : q 1 = x := by
+    change UniversalCover.proj (Φ.symm ((1 : FundamentalGroup M (p x)) • Φ z)) = x
+    rw [one_smul, Φ.symm_apply_apply, hz]
+  have hmem (a : FundamentalGroup M (p x)) : a ∈ range j ↔ q a = x := by
+    constructor
+    · rintro ⟨γ, rfl⟩
+      change UniversalCover.proj (Φ.symm (j γ • Φ z)) = x
+      rw [← hΦ, Φ.symm_apply_apply, UniversalCover.proj_smul, hz]
+    · intro ha
+      obtain ⟨γ, hγ⟩ := htrans a 1 (ha.trans hq_one.symm)
+      exact ⟨γ, by simpa using hγ.symm⟩
+  have hd := Grassmannian.OrientationLift.twoSheeted B M
+  obtain ⟨y, hy⟩ := UniversalCover.proj_surjective_of_preconnectedSpace x ((orientationCover h).2.1 x)
+  have hpy : UniversalCover.proj (Φ y) = UniversalCover.proj (Φ z) := by
+    rw [hproj, hproj, hy, hz]
+    exact hd.proj_deck x
+  obtain ⟨c, hc⟩ := UniversalCover.proj_eq_iff_mem_orbit.mp hpy
+  change c • Φ z = Φ y at hc
+  have hqc : q c = (orientationCover h).2.1 x := by
+    change UniversalCover.proj (Φ.symm (c • Φ z)) = _
+    rw [hc, Φ.symm_apply_apply, hy]
+  have hnc : c ∉ range j := fun hc' ↦ hd.free x (hqc.symm.trans ((hmem c).mp hc'))
+  have hinv {a : FundamentalGroup M (p x)} (ha : a ∉ range j) : a⁻¹ ∉ range j := by
+    rintro ⟨γ, hγ⟩
+    exact ha ⟨γ⁻¹, by simp [hγ]⟩
+  refine ⟨c⁻¹, hinv hnc, fun a ↦ ?_⟩
+  by_cases ha : a ∈ range j
+  · exact Or.inl ha
+  · have hqa : q a⁻¹ = (orientationCover h).2.1 x :=
+      ((hd.fiber x (q a⁻¹)).mp (hq a⁻¹)).resolve_left ((hmem a⁻¹).not.mp (hinv ha))
+    obtain ⟨γ, hγ⟩ := htrans a⁻¹ c (hqa.trans hqc.symm)
+    exact Or.inr ⟨γ⁻¹, by simpa using congrArg Inv.inv hγ⟩
+
+section BaseDensity
+
+variable {B : Type u} [NormedAddCommGroup B] [InnerProductSpace ℝ B]
+  [FiniteDimensional ℝ B] [Fact (finrank ℝ B = 2)]
+  {M : Type v} [TopologicalSpace M] [ChartedSpace B M] [IsManifold 𝓘(ℝ, B) ∞ M]
+  [CompactSpace M] [T2Space M] [SecondCountableTopology M] [MeasurableSpace M]
+  [BorelSpace M] [ConnectedSpace M] {h : SmoothMetric B M} {o : M}
+
+private theorem orientable_curve_density (Q : CurrentDiskModel h o)
+    (orient : Orientation 𝓘(ℝ, B) M (Fin 2)) (α : (geodesicCurrents Q.action).1) :
+    letI := (geodesicCurrents Q.action).2
+    ∃ (w : ℕ → ℝ) (δ : ℕ → FundamentalGroup M o) (σ : ℕ → Measure EndpointPair),
+      (∀ n, 0 < w n) ∧ (∀ n, (closedCurveCurrent h o Q.boundary).1 (δ n) (σ n)) ∧
+        Tendsto (fun n ↦ ENNReal.ofReal (w n) • σ n) atTop (𝓝 α.val) := by
+  let _ := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
+  let _ := 𝓘(ℝ, B).semilocallySimplyConnectedSpace M
+  have _ : PathConnectedSpace M := pathConnected_of_connected
+  let _ : RiemannianBundle (fun z : M ↦ TangentSpace 𝓘(ℝ, B) z) := ⟨h.toRiemannianMetric⟩
+  let _ : RiemannianBundle (fun z : UniversalCover o ↦ TangentSpace 𝓘(ℝ, B) z) :=
+    ⟨(h.universalCover o).toRiemannianMetric⟩
+  let _ : LocallyCompactSpace Disk := Metric.isOpen_ball.locallyCompactSpace
+  let _ : Countable (FundamentalGroup M o) := TauCeti.countable_fundamentalGroup o
+  let f := MixedIntersectionBound.deckDisk (B := B) o Q.e
+  have hf (δ : FundamentalGroup M o) (z : Disk) : f δ z = Q.e (δ • Q.e.symm z) := rfl
+  have hde (δ : FundamentalGroup M o) (z : Disk) :
+      (Q.deck δ ⟨z.val, Metric.ball_subset_closedBall z.property⟩).val = (f δ z).val := by
+    simpa only [hf, Q.e.apply_symm_apply] using Q.deck_disk δ (Q.e.symm z)
+  have hdist (δ : FundamentalGroup M o) (z w : Disk) :
+      diskDist (f δ z) (f δ w) = diskDist z w := by
+    have hcov : IsQuotientCoveringMap (UniversalCover.proj (x₀ := o)) (FundamentalGroup M o) :=
+      UniversalCover.isQuotientCoveringMap
+    let i := hcov.deckIsometry (h.isLocalRiemannianIsometry_universalCoverProj o) δ
+    have he : Manifold.riemannianEDist 𝓘(ℝ, B) (δ • Q.e.symm z) (δ • Q.e.symm w) =
+        Manifold.riemannianEDist 𝓘(ℝ, B) (Q.e.symm z) (Q.e.symm w) := by
+      simpa only [i, IsQuotientCoveringMap.coe_deckIsometry] using
+        i.riemannianEDist_eq (Q.e.symm z) (Q.e.symm w)
+    rw [Q.distance_eq, Q.distance_eq, Q.e.apply_symm_apply, Q.e.apply_symm_apply] at he
+    exact (ENNReal.ofReal_eq_ofReal_iff (diskDist_nonneg _ _) (diskDist_nonneg _ _)).mp he
+  have hhol := deck_holomorphic_of_orientable orient h o Q.e Q.distance_eq Q.deck Q.deck_disk
+  have hfree (δ : FundamentalGroup M o) (z : Disk) (he : f δ z = z) : δ = 1 :=
+    IsCancelSMul.right_cancel δ 1 (Q.e.symm z)
+      ((Q.e.injective ((hf δ z).symm.trans (he.trans (Q.e.apply_symm_apply z).symm))).trans
+        (one_smul _ _).symm)
+  have hproper (K : Set Disk) (hK : IsCompact K) :
+      {δ : FundamentalGroup M o | (f δ '' K ∩ K).Nonempty}.Finite := by
+    apply (finite_deck_inter_compact o _ (hK.image Q.e.symm.continuous)).subset
+    rintro δ ⟨w, ⟨z, hz, hw⟩, hwK⟩
+    exact ⟨Q.e.symm z, mem_image_of_mem _ hz, ⟨w, hwK,
+      Q.e.injective ((Q.e.apply_symm_apply w).trans (hw.symm.trans (hf δ z)))⟩⟩
+  obtain ⟨K, hK, hcov⟩ := exists_compact_surjecting Q.p Q.hp.isOpenMap Q.surjective
+  have hfund (z : Disk) : ∃ δ : FundamentalGroup M o, f δ z ∈ K := by
+    obtain ⟨w, hw, he⟩ := hcov.symm ▸ (mem_univ (Q.p z))
+    have hp' : UniversalCover.proj (Q.e.symm w) = UniversalCover.proj (Q.e.symm z) := by
+      rw [← Q.proj_eq, ← Q.proj_eq, Q.e.apply_symm_apply, Q.e.apply_symm_apply, he]
+    obtain ⟨δ, hδ⟩ := UniversalCover.proj_eq_iff_mem_orbit.mp hp'
+    refine ⟨δ, ?_⟩
+    rw [hf, show δ • Q.e.symm z = Q.e.symm w from hδ, Q.e.apply_symm_apply]
+    exact hw
+  obtain ⟨μ, hμ, ht⟩ := bonahon_of_holomorphic_cocompact Q.deck Q.boundary Q.action f hdist
+    hde Q.deck_boundary Q.action_eq hhol hfree hproper hK hfund α.property.1 α.property.2
+  have hleaf (n : ℕ) : ∃ (w : ℝ) (δ : FundamentalGroup M o) (σ : Measure EndpointPair),
+      0 < w ∧ (closedCurveCurrent h o Q.boundary).1 δ σ ∧
+        ENNReal.ofReal w • σ = (μ n).map endpointLineHomeo.symm := by
+    obtain ⟨w, l, hw, ⟨δ, hδ, hfix⟩, _, heq⟩ := hμ n
+    let q := endpointLineHomeo.symm l
+    obtain ⟨a, b, ha, hb, hab, he⟩ := q.property
+    let pa : Circle := ⟨a, by simpa only [Metric.mem_sphere, dist_zero_right] using ha⟩
+    let pb : Circle := ⟨b, by simpa only [Metric.mem_sphere, dist_zero_right] using hb⟩
+    have hne : pa ≠ pb := fun hh ↦ hab (congrArg Subtype.val hh)
+    have hq : q = mkE pa pb hne := Subtype.ext he.symm
+    have hfix' : Q.action δ q = q := endpointLineHomeo.injective (by simpa [q] using hfix)
+    have hprop (K' : Set Disk) (hk' : IsCompact K') :
+        {γ : FundamentalGroup M o | ∃ z ∈ K', ∃ w' ∈ K',
+          (Q.deck γ ⟨z.val, Metric.ball_subset_closedBall z.property⟩).val = w'.val}.Finite :=
+      (hproper K' hk').subset (by
+        rintro γ ⟨z, hz, w', hw', hzw⟩
+        refine ⟨w', ⟨z, hz, Subtype.ext ((hde γ z).symm.trans hzw)⟩, hw'⟩)
+    obtain ⟨b₀, hprim, hfixa, hfixb⟩ := exists_primitive_stabilizer_gen Q.deck Q.boundary Q.action
+      Q.deck_boundary Q.action_eq hhol
+      (fun γ z hz ↦ hfree γ z (Subtype.ext ((hde γ z).symm.trans hz))) hprop
+      hδ hne (by simpa only [← hq] using hfix')
+    let σ := (Measure.count : Measure EndpointPair).restrict (range fun γ ↦ Q.action γ q)
+    refine ⟨w, b₀, σ, NNReal.coe_pos.mpr hw, ?_, ?_⟩
+    · refine ⟨b₀, 1, pa, pb, hne, hprim, zero_lt_one, Or.inl (pow_one _), hfixa, hfixb, ?_⟩
+      simp only [Nat.cast_one, one_smul, σ]
+      congr 1
+      apply congrArg Set.range
+      funext γ
+      apply Subtype.ext
+      exact Q.action_eq γ pa pb q he.symm
+    · rw [heq, ENNReal.ofReal_coe_nnreal, Measure.map_smul _ endpointLineHomeo.symm.continuous.measurable.aemeasurable,
+        map_count_restrict_homeo]
+      apply congrArg ((w : ℝ≥0∞) • ·)
+      change (Measure.count : Measure EndpointPair).restrict (range fun γ ↦ Q.action γ q) = _
+      apply congrArg ((Measure.count : Measure EndpointPair).restrict)
+      ext y
+      constructor
+      · rintro ⟨γ, rfl⟩
+        exact ⟨endpointLineHomeo (Q.action γ q), ⟨γ, rfl⟩,
+          endpointLineHomeo.symm_apply_apply _⟩
+      · rintro ⟨_, ⟨γ, rfl⟩, rfl⟩
+        exact ⟨γ, (endpointLineHomeo.symm_apply_apply _).symm⟩
+  choose w δ σ hw hσ hmap using hleaf
+  exact ⟨w, δ, σ, hw, hσ, vague_pullback_endpointLineHomeo hmap ht⟩
+
+/-- Bonahon density on the base surface, using the orientation double cover
+for the nonorientable case. -/
+theorem CurrentDiskModel.curveDensity (Q : CurrentDiskModel h o)
+    (α : (geodesicCurrents Q.action).1) :
+    letI := (geodesicCurrents Q.action).2
+    ∃ (w : ℕ → ℝ≥0) (δ : ℕ → FundamentalGroup M o) (σ : ℕ → Measure EndpointPair),
+      (∀ n, 0 < w n) ∧ (∀ n, (closedCurveCurrent h o Q.boundary).1 (δ n) (σ n)) ∧
+        Tendsto (fun n ↦ (w n : ℝ≥0∞) • σ n) atTop (𝓝 α.val) := by
+  have hreal : ∃ (w : ℕ → ℝ) (δ : ℕ → FundamentalGroup M o) (σ : ℕ → Measure EndpointPair),
+      (∀ n, 0 < w n) ∧ (∀ n, (closedCurveCurrent h o Q.boundary).1 (δ n) (σ n)) ∧
+        (letI := (geodesicCurrents Q.action).2
+         Tendsto (fun n ↦ ENNReal.ofReal (w n) • σ n) atTop (𝓝 α.val)) := by
+    by_cases ho : TauCeti.Orientable 𝓘(ℝ, B) M
+    · have hor : Nonempty (Orientation 𝓘(ℝ, B) M (Fin 2)) := by
+        rw [← Fact.out (p := finrank ℝ B = 2)]
+        exact ho.nonempty_orientation
+      exact orientable_curve_density Q hor.some α
+    · have _ : ConnectedSpace (OrientationCover 𝓘(ℝ, B) M) := Grassmannian.OrientationLift.connected ho
+      let _ : SecondCountableTopology (OrientationCover 𝓘(ℝ, B) M) :=
+        Grassmannian.OrientationLift.secondCountable B M
+      obtain ⟨x, hx⟩ := (Grassmannian.OrientationLift.twoSheeted B M).surjective o
+      change (orientationCover h).1 x = o at hx
+      subst o
+      obtain ⟨b, hb, hcoset⟩ := orientation_cover_coset h x
+      obtain ⟨w, γ, up, down, hw, _, _, hdown, _, hlim⟩ :=
+        orientationCoverCurveDensity h x Q.e Q.distance_eq Q.deck Q.boundary Q.action
+          Q.deck_disk Q.deck_boundary Q.action_eq b hb hcoset α
+      exact ⟨(fun n ↦ w n / 2), fun n ↦ FundamentalGroup.map (orientationCover h).1 x (γ n),
+        down, fun n ↦ div_pos (hw n) two_pos, hdown, hlim⟩
+  obtain ⟨w, δ, σ, hw, hσ, hlim⟩ := hreal
+  exact ⟨fun n ↦ Real.toNNReal (w n), δ, σ, fun n ↦ Real.toNNReal_pos.mpr (hw n), hσ, hlim⟩
+
+end BaseDensity
 
 end Grassmannian.Surfaces

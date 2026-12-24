@@ -1,6 +1,7 @@
 module
 
 public import Grassmannian.Paper.Conjugate.SupportOnCover
+public import Grassmannian.Paper.Selection.Separation
 
 /-! Proposition 4.1. Identification of an admissible measure whose support is
 approximated by primitive nondegenerate periodic directions. -/
@@ -33,5 +34,13 @@ theorem liouville_of_conjugate_of_supported (g : SmoothMetric B M)
     exact ⟨γ.period, γ.period_pos, γ.apply_period, hγ⟩
   have huniq := fixedMetric g hg ((supportInclusion g σ hσ).trans (hs.trans (closure_mono hsub)))
   exact Set.mem_singleton_iff.mp (huniq ▸ hσ)
+
+/-- Proposition 4.1 on the admissible set of a uniformly dense test family. -/
+theorem liouville_mem_orbitHull_of_conjugate (g : SmoothMetric B M)
+    {f : ℕ → C^∞⟮𝓘(ℝ, B), M; 𝓘(ℝ), ℝ⟯}
+    (hd : Dense (range fun j ↦ (⟨f j, (f j).contMDiff.continuous⟩ : C(M, ℝ))))
+    (hg : g ∈ admissibleMetrics f) (hc : ¬ g.noConjugatePoints) : g.liouville ∈ g.orbitHull := by
+  obtain ⟨σ, hσ, ha, hs⟩ := exists_admissible_mem_orbitHull g f hd hg
+  exact liouville_of_conjugate_of_supported g hc ha hs ▸ hσ
 
 end Grassmannian.Surfaces.Alternative

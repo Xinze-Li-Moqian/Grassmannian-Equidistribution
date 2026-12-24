@@ -60,3 +60,6 @@ public import Grassmannian.Paper.Preliminaries.NormalizeOrbits
 public import Grassmannian.Paper.Preliminaries.ReturnCriterion
 public import Grassmannian.Paper.Preliminaries.TangentDensity
 public import Grassmannian.Topology.ClosedGraph
+
+/-! The complete library. `Grassmannian.Paper.Main` exports `Grassmannian.theorem11`
+and `Grassmannian.corollary12`. -/

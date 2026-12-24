@@ -48,6 +48,28 @@ theorem exists_normalization (g : SmoothMetric B M) (z : g.Sphere) :
 
 variable [CompactSpace M] [T2Space M]
 
+/-- A constant rescaling preserves a periodic ray and scales its period
+by the positive square root of the metric factor. -/
+theorem periodic_radial_rescale (h : SmoothMetric B M) (w : h.Sphere)
+    {c T : ℝ} (hc : 0 < c) (hret : h.flow T w = w) :
+    let k : SmoothMetric B M := h.rescale (fun _ ↦ c) contMDiff_const (fun _ ↦ hc)
+    k.flow (Real.sqrt c * T) (h.radial k w) = h.radial k w := by
+  let k : SmoothMetric B M := h.rescale (fun _ ↦ c) contMDiff_const (fun _ ↦ hc)
+  let a := Real.sqrt c
+  have ha : 0 < a := Real.sqrt_pos.mpr hc
+  have hv : (h.radial k w).val =
+      TotalSpace.mk' B w.val.proj (a⁻¹ • w.val.snd) := by
+    change k.normalizeVector w.val = _
+    simp [k, a, normalizeVector, rescale_inner, h.unit_inner]
+  have heq (t : ℝ) : k.geodesic (h.radial k w).val t = h.geodesic w.val (a⁻¹ * t) := by
+    rw [hv]
+    exact (h.maximalGeodesic_rescale_const hc w.val.proj (a⁻¹ • w.val.snd) t).trans
+      (h.geodesic_smul w.val _ t)
+  apply (k.periodic_iff_return _ _).mp
+  intro t
+  rw [heq, heq, mul_add, inv_mul_cancel_left₀ ha.ne']
+  exact (h.periodic_iff_return w T).mpr hret _
+
 theorem dense_periodic_rescale (h : SmoothMetric B M)
     (hd : Dense {w : h.Sphere | ∃ T : ℝ, 0 < T ∧ h.flow T w = w})
     {c : ℝ} (hc : 0 < c) :

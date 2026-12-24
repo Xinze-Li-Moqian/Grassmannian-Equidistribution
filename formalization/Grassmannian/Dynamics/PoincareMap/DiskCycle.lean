@@ -94,6 +94,8 @@ private theorem norm_ne_one_of_trace {A : Module.End ℝ (ℝ × ℝ)}
       linarith
     exact (not_lt_of_ge hbound) ht
 
+omit [Fact (finrank ℝ B = 2)] [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M]
+  [ConnectedSpace M] in
 /-- A closing disk cycle gives a marked flow return with the full sum of hitting times. -/
 theorem diskCycle
     (hj : GenericJets g) (a : MarkedOrbit g)

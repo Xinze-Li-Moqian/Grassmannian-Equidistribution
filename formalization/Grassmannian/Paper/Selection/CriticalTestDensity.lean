@@ -38,14 +38,21 @@ variable {W : ℕ → SmoothMetric B M → ℝ} {scale : ℕ → ℝ} {c : ℝ}
 /-- The width is realized by a nonempty finite sum with positive multiplicities. -/
 def RealizedLengths (W : ℕ → G → ℝ) : Prop :=
   ∀ (n : ℕ) (g : G), ∃ (k : ℕ) (m : Fin k → ℕ) (γ : Fin k → g.flow.PeriodicTrajectory),
-    0 < k ∧ (∀ i, 0 < m i) ∧ (∑ i, (m i : ℝ) * (γ i).period) = W n g
+    0 < k ∧ (∀ i, 0 < m i) ∧ (∀ i, (γ i).period = (γ i).primitive.period) ∧
+      (∑ i, (m i : ℝ) * (γ i).period) = W n g
 
 omit [Fact (finrank ℝ B = 2)] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in
 theorem RealizedLengths.pos (h : RealizedLengths W) (n) (g : G) : 0 < W n g := by
-  obtain ⟨k, m, γ, hk, hm, he⟩ := h n g
+  obtain ⟨k, m, γ, hk, hm, -, he⟩ := h n g
   rw [← he]
   exact Finset.sum_pos (fun i _ ↦ mul_pos (by exact_mod_cast hm i) (γ i).period_pos)
     ⟨⟨0, hk⟩, Finset.mem_univ _⟩
+
+/-- The strict test estimate with a primitive witness, allowing degeneracy. -/
+def PrimitiveTestAbove (g : G) (f : Tests) (ε : ℝ) : Prop :=
+  ∃ γ : g.flow.PeriodicTrajectory, γ.period = γ.primitive.period ∧
+    (∫ x, f x ∂(g.areaProbability : Measure M)) <
+      (∫ t in (0 : ℝ)..γ.period, f (g.base (g.flow t γ.point))) / γ.period + ε
 
 /-- A strict test estimate can be witnessed in every relatively open metric
 neighbourhood of a conformal class. -/
@@ -54,7 +61,7 @@ theorem dense_conformal_testAbove_of_critical (g₀ : G) (f : Tests) (ε : ℝ) 
     (hreal : RealizedLengths W)
     (hW : ∀ n (g : G), Continuous (fun t : ℝ ↦ W n (g.conformal (t • f))))
     (hlim : ∀ g : G, Tendsto (fun n ↦ W n g / scale n) atTop (𝓝 (c * √(g.area.mass : ℝ)))) :
-    Dense {g : g₀.conformalClass | TestAbove g.val f ε} := by
+    Dense {g : g₀.conformalClass | PrimitiveTestAbove g.val f ε} := by
   intro g
   rw [mem_closure_iff]
   intro U hU hg
@@ -70,7 +77,8 @@ theorem dense_conformal_testAbove_of_critical (g₀ : G) (f : Tests) (ε : ℝ) 
     hτ.continuousAt.preimage_mem_nhds (hU.mem_nhds (hτ0.symm ▸ hg))
   obtain ⟨δ, hδ, hδU⟩ := Metric.mem_nhds_iff.mp hu
   let R := fun (t a : ℝ) ↦ ∃ γ : (σ t).flow.PeriodicTrajectory,
-    (∫ s in (0 : ℝ)..γ.period, f ((σ t).base ((σ t).flow s γ.point))) / γ.period = a
+    γ.period = γ.primitive.period ∧
+      (∫ s in (0 : ℝ)..γ.period, f ((σ t).base ((σ t).flow s γ.point))) / γ.period = a
   let avg := fun t ↦ ∫ x, f x ∂((σ t).areaProbability : Measure M)
   obtain ⟨L, hL⟩ := exists_segment_models g.val f
   have h := exists_above_of_segments (R := R) (A := g.val.rayArea f) (mean := avg)
@@ -78,14 +86,14 @@ theorem dense_conformal_testAbove_of_critical (g₀ : G) (f : Tests) (ε : ℝ) 
     (fun _ _ ↦ (g.val.contDiff_rayArea f).contDiffAt) (fun t _ ↦ g.val.hasDerivAt_rayArea f t)
     (fun n ↦ (hW n g.val).continuousOn) (fun n t _ ↦ hreal.pos n (σ t)) (hlim _) (hlim _) (by
       intro n t ht
-      obtain ⟨k, m, γ, -, hm, he⟩ := hreal n (σ t)
+      obtain ⟨k, m, γ, -, hm, hp, he⟩ := hreal n (σ t)
       refine ⟨k, m, fun i ↦ (γ i).period, fun i ↦
         (∫ s in (0 : ℝ)..(γ i).period, f ((σ t).base ((σ t).flow s (γ i).point))) /
         (γ i).period, he, fun i ↦ ?_⟩
-      exact ⟨hm i, (γ i).period_pos, ⟨γ i, rfl⟩, hL t (γ i)⟩)
-  obtain ⟨t, ht, a, ⟨γ, rfl⟩, ha⟩ := h
+      exact ⟨hm i, (γ i).period_pos, ⟨γ i, hp i, rfl⟩, hL t (γ i)⟩)
+  obtain ⟨t, ht, a, ⟨γ, hp, rfl⟩, ha⟩ := h
   have htU : τ t ∈ U := hδU (by simpa [Real.dist_eq, abs_of_pos ht.1] using ht.2)
-  exact ⟨τ t, htU, γ, ha⟩
+  exact ⟨τ t, htU, γ, hp, ha⟩
 
 end Surfaces.Alternative
 

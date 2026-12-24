@@ -21,14 +21,9 @@ INFRASTRUCTURE = {'Analysis', 'Dynamics', 'Geometry', 'MeasureTheory', 'Topology
 PAPER = 'Grassmannian.Paper.'
 MAIN = PAPER + 'Main'
 EXTERNAL = 'Grassmannian.External.'
-VOLUME = {'WidthContinuity', 'WidthRealization', 'WeylLaw'}
 INPUTS = {
-    f'Grassmannian.Surfaces.external{name}': EXTERNAL + module
-    for name, module in {
-        'Bonahon': 'Bonahon',
-        'SingularSupport': 'SingularSupport',
-        **{name: 'VolumeSpectrum' for name in VOLUME},
-    }.items()
+    f'Grassmannian.Surfaces.external{name}': EXTERNAL + name
+    for name in ('Bonahon', 'SingularSupport', 'VolumeSpectrum')
 }
 THEOREMS = {
     '11': ('Grassmannian.theorem11', PAPER + 'Closing.Equidistribution'),
@@ -58,11 +53,6 @@ SECTIONS = {
     'Examples': {'Definitions', 'Preliminaries', 'Examples'},
     'Main': {'Definitions', 'Preliminaries', 'Selection', 'Conjugate', 'NoConjugate', 'Closing'},
 }
-
-
-def registered_inputs(checkpoint):
-    return {name: module for name, module in INPUTS.items()
-            if not checkpoint or module != EXTERNAL + 'VolumeSpectrum'}
 
 
 def require(ok, message):
@@ -120,7 +110,7 @@ def check_edge(module, dep):
 
 
 def check_imports(imports, public, checkpoint):
-    required = {'Grassmannian', MAIN, *DEFINITIONS.values(), *registered_inputs(checkpoint).values()}
+    required = {'Grassmannian', MAIN, *DEFINITIONS.values(), *INPUTS.values()}
     proofs = {proof for _, proof in THEOREMS.values()}
     if not checkpoint:
         required.update(proofs)
@@ -158,7 +148,7 @@ def check_imports(imports, public, checkpoint):
 
 
 def sources(checkpoint):
-    inputs = registered_inputs(checkpoint)
+    inputs = INPUTS
     paths = sorted((PROJECT / 'Grassmannian').rglob('*.lean')) + [PROJECT / 'Grassmannian.lean']
     imports, public, lines = {}, {}, 0
     for path in paths:
@@ -179,7 +169,7 @@ def sources(checkpoint):
 
 
 def measure(path, checkpoint):
-    inputs = registered_inputs(checkpoint)
+    inputs = INPUTS
     statement_names = inputs.keys() | {root for root, _ in THEOREMS.values()}
     # Each nonempty family of direct prerequisites is one hyperedge.
     names, modules, kinds, deps, groups, size = [], [], [], [], [], []

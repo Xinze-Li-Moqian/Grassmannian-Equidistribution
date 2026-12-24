@@ -248,6 +248,7 @@ private theorem contactOneForm_flow_chart_ode (g : SmoothMetric B M) (φ : ℝ �
     exact eq_neg_of_add_eq_zero_left hA_ode
   exact ⟨hunit, hfq, hode⟩
 
+omit [CompactSpace M] [T2Space M] in
 private theorem contactOneForm_flow_deriv_zero (g : SmoothMetric B M) (p₀ : M) (t₀ : ℝ)
     {Q V : ℝ × ℝ → B} (hQ : ContDiffAt ℝ 2 Q (t₀, 0)) (hV : ContDiffAt ℝ 2 V (t₀, 0))
     (hq₀_mem : Q (t₀, 0) ∈ (chartAt B p₀).target)
@@ -498,13 +499,14 @@ theorem contactOneForm_chart_eq (g : SmoothMetric B M) (φ : P → g.Sphere) (u�
     rw [hcomp_mf]
     generalize u + (0 : ℝ) • w = u' at h0 ⊢
     subst h0
-    simp only [liftedCurve, tangentSpaceCast_self]
+    simp only [tangentSpaceCast_self]
     exact (trivializationAt B (TangentSpace IB) p₀).symm_apply_apply_mk hbase _
   change inner ℝ (φ u).val.snd (mfderiv 𝓘(ℝ, P) IB (fun x ↦ (φ x).val.proj) u w) =
     g.toNondegenerateMetric.chartMetric p₀ (extChartAt IB p₀ (φ u).val.proj) (V u) (fderiv ℝ Q u w)
   rw [hcm, hsymm_v, hsymm_w, g.toNondegenerateMetric_apply]
   rfl
 
+omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] in
 /-- `contactOneForm` is `C^1` (hence differentiable) along a `C^2` map `φ : P → g.Sphere`. -/
 theorem contDiffAt_contactOneForm (g : SmoothMetric B M) (φ : P → g.Sphere) (u₀ : P)
     (hφ : ContMDiffAt 𝓘(ℝ, P) (IB).tangent 2 (fun u ↦ (φ u).val) u₀) (w : P) :
@@ -541,6 +543,7 @@ theorem contDiffAt_contactOneForm (g : SmoothMetric B M) (φ : P → g.Sphere) (
       (hQ.fderiv_right (m := 1) (by norm_num))
   exact (hGQV.clm_apply hdQ).congr_of_eventuallyEq (contactOneForm_chart_eq g φ u₀ hφ w)
 
+omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] in
 /-- `contactArea` is `C^∞` along a `C^∞` map `φ : P → g.Sphere`. -/
 theorem contDiffAt_contactArea (g : SmoothMetric B M) (φ : P → g.Sphere) (u₀ : P)
     (hφ : ContMDiffAt 𝓘(ℝ, P) (IB).tangent ∞ (fun u ↦ (φ u).val) u₀) :
@@ -598,6 +601,7 @@ theorem contDiffAt_contactArea (g : SmoothMetric B M) (φ : P → g.Sphere) (u�
       (hA.fderiv_right (m := ∞) (by simp))
   exact (h1.sub h2).congr_of_eventuallyEq (hdx.sub hdy)
 
+omit [FiniteDimensional ℝ B] [CompactSpace M] [T2Space M] in
 private theorem contactOneForm_pullback_mfderiv_split (g : SmoothMetric B M) {F : ℝ × TM → M}
     {a : ℝ → ℝ} {b : ℝ → g.Sphere} {da : ℝ}
     (hF_md : MDifferentiableAt (𝓘(ℝ).prod (IB).tangent) IB F (a 0, (b 0).val))

@@ -71,6 +71,7 @@ def shiftCurve (c : ℝ → M) (s t : ℝ) : M := c (t + s)
 def liftedCurve (c : ℝ → M) (t : ℝ) : TM :=
   ⟨c t, mfderiv 𝓘(ℝ) IB c t 1⟩
 
+omit [CompactSpace M] [T2Space M] in
 /-- The second-kind Christoffel symbols of `chartComponents g p` satisfy `IsChristoffel`. -/
 theorem christoffelSecondKind_isChristoffel (g : SmoothMetric B M) (p : M) :
     IsChristoffel (chartComponents g p) (chartAt B p).target
@@ -82,6 +83,7 @@ theorem christoffelSecondKind_isChristoffel (g : SmoothMetric B M) (p : M) :
   rw [apply_christoffelSecondKind hnd, christoffelFirstKind_apply]
   ring
 
+omit [CompactSpace M] [T2Space M] in
 /-- Uniqueness of Christoffel coefficients satisfying `IsChristoffel`. -/
 theorem eq_christoffelSecondKind_of_isChristoffel (g : SmoothMetric B M) (p : M)
     {A : B → Coeff} (hA : IsChristoffel (chartComponents g p) (chartAt B p).target A)
@@ -214,6 +216,7 @@ theorem unitLine_of_flow (g : SmoothMetric B M) (z : g.Sphere) :
     rw [hsnd_deriv.deriv]
     exact neg_add_cancel _
 
+omit [CompactSpace M] [T2Space M] in
 private theorem unitLine_isMIntegralCurve (g : SmoothMetric B M) {c : ℝ → M} (hc : UnitLine g c) :
     IsMIntegralCurve (I := (IB).tangent) (liftedCurve c) (metricSpray g) := by
   let _ : RiemannianBundle (fun x : M ↦ TangentSpace IB x) := ⟨g.toRiemannianMetric⟩
@@ -511,6 +514,7 @@ private theorem smooth_flowCoords_local {N E : Type*} [TopologicalSpace N]
   filter_upwards [hs.eventually_nhds] with y hy
   exact hv.contDiffAt.congr_of_eventuallyEq hy
 
+omit [Fact (finrank ℝ B = 2)] [CompactSpace M] [T2Space M] in
 /-- Smooth (`C^∞`) local ambient inverse to `tangentMap IB IB (OrientationLift.projection B M)`. -/
 private theorem smooth_ambient_inverse (g : SmoothMetric B M)
     (p : (OrientationLift.metric g).Sphere) :

@@ -350,6 +350,8 @@ private theorem continuousAt_fderiv_rotate
   filter_upwards [hopen] with q ⟨hq1, hq2⟩
   rw [fderiv_rotate_in_shift g o hf c hq1 hq2]
 
+omit [Fact (finrank ℝ B = 2)] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
+  [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in
 /-- Differentiating `dualMode o m f` in an angular chart pulls the directional derivative
 under the normalized angular integral. -/
 private theorem fderiv_dualMode_in_chart
@@ -485,6 +487,7 @@ private theorem integrable_fderiv_turn
     rw [hfn]
   exact hcont.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
 
+omit [SecondCountableTopology M] [MeasurableSpace M] [BorelSpace M] [ConnectedSpace M] in
 /-- Key commutation identity: `dualMode o k (η s f) = η s (dualMode o (k + s) f)`. -/
 private theorem dualMode_eta
     (g : Grassmannian.SmoothMetric B M)

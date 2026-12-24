@@ -22,7 +22,9 @@ namespace Grassmannian.Surfaces
 
 universe u v
 
-private theorem exists_compact_surjecting {X Y : Type*}
+/-- An open surjection from a locally compact space to a compact space has
+a compact subset that surjects. -/
+theorem exists_compact_surjecting {X Y : Type*}
     [TopologicalSpace X] [LocallyCompactSpace X] [TopologicalSpace Y] [CompactSpace Y]
     (p : X → Y) (hp : IsOpenMap p) (hs : Function.Surjective p) :
     ∃ K : Set X, IsCompact K ∧ p '' K = univ := by

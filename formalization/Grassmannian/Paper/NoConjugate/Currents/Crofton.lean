@@ -173,7 +173,8 @@ local notation "CircleBoundary" => Metric.sphere (0 : ℂ) 1
 
 variable (h : SmoothMetric B M) (o : M)
 
-private structure DiskModel where
+/-- An auxiliary hyperbolic disk used for all endpoint currents on the surface. -/
+structure CurrentDiskModel where
   e : UniversalCover o ≃ₜ Disk
   p : C(Disk, M)
   hp : IsCoveringMap p
@@ -203,19 +204,22 @@ private structure DiskModel where
 
 omit [Fact (finrank ℝ B = 2)] [CompactSpace M] [T2Space M] [SecondCountableTopology M]
   [MeasurableSpace M] [BorelSpace M] in
-private theorem DiskModel.surjective (Q : DiskModel h o) : Function.Surjective Q.p := by
+theorem CurrentDiskModel.surjective (Q : CurrentDiskModel h o) : Function.Surjective Q.p := by
   let _ := 𝓘(ℝ, B).locallyPathConnectedSpace_of_chartedSpace M
   intro x
   obtain ⟨y, hy⟩ := UniversalCover.proj_surjective_of_preconnectedSpace o x
   exact ⟨Q.e y, (Q.proj_eq y).trans hy⟩
 
-private abbrev DiskModel.Domain (Q : DiskModel h o) :=
+abbrev CurrentDiskModel.Domain (Q : CurrentDiskModel h o) :=
   {S : Set (EndPairs × EndPairs) // MeasurableSet S ∧ S ⊆ (currentIntersection Q.action).1 ∧
     ∀ q : EndPairs × EndPairs, q ∈ (currentIntersection Q.action).1 → ∃! z : EndPairs × EndPairs,
       z ∈ S ∧ ∃ δ : FundamentalGroup M o, z = (Q.action δ q.1, Q.action δ q.2)}
 
-private theorem crofton_mass (g : SmoothMetric B M) (hg : NoConjugatePoints g)
-    (Q : DiskModel h o) (D : Q.Domain) (α C : (geodesicCurrents Q.action).1)
+variable {h o} in
+/-- Pairing a represented invariant measure with the Liouville current gives the
+Crofton factor times the mass of the source measure. -/
+theorem CurrentDiskModel.crofton_mass (Q : CurrentDiskModel h o)
+    (g : SmoothMetric B M) (hg : NoConjugatePoints g) (D : Q.Domain) (α C : (geodesicCurrents Q.action).1)
     (ν : FiniteMeasure (UnitSphere g))
     (hα : (endpointCurrent g Q.p Q.hp).2.2 ν α.val) (hC : liouvilleCurrent g Q.p Q.hp C.val) :
     (currentIntersection Q.action).2 D α C =
@@ -317,17 +321,17 @@ theorem crofton
     ⟨(h.universalCover o).toRiemannianMetric⟩
   intro disk closedDisk circle E e p hp hproj hdist deck boundary action hdeck hboundary haction
     D C hC
-  let Q : DiskModel h o := ⟨e, p, hp, hproj, hdist, deck, boundary, action, hdeck, hboundary,
+  let Q : CurrentDiskModel h o := ⟨e, p, hp, hproj, hdist, deck, boundary, action, hdeck, hboundary,
     haction⟩
   have hLiouv : (endpointCurrent g Q.p Q.hp).2.2 (unnormalizedLiouville g) C.val := hC
   have hself := pairing_from_masses g p hp action D C C hC (unnormalizedLiouville g)
     (NNReal.coe_nonneg ((area g).mass)) (liouville_total_mass g)
-    (crofton_mass h o g hg Q D C C _ hLiouv hC)
+    (Q.crofton_mass g hg D C C _ hLiouv hC)
   refine ⟨hself.1, hself.2, fun γ α hγα ↦ ?_⟩
   let ν := Real.toNNReal γ.period • (symmetrizedOrbit (reversal g) γ).toFiniteMeasure
   have hα : (endpointCurrent g Q.p Q.hp).2.2 ν α.val :=
     orbitalCurrent g h hg o e p hp hproj hdist deck boundary hdeck hboundary γ α.val hγα
   exact pairing_from_masses g p hp action D α C hC ν γ.period_pos.le
-    (orbital_total_mass g γ) (crofton_mass h o g hg Q D α C ν hα hC)
+    (orbital_total_mass g γ) (Q.crofton_mass g hg D α C ν hα hC)
 
 end Grassmannian.Surfaces

@@ -134,6 +134,7 @@ private def constant_sectionFamily_of_flowBox (g : SmoothMetric B M) (p : g.Sphe
     change g.flow (Fc₀ v.2.val) (e₀.slice (L₂ (L₂.symm (Fp₀ v.2.val)))) = v.2
     rw [← hcv, ← hpv, L₂.apply_symm_apply, hfv]
 
+omit [SecondCountableTopology M] in
 /-- Build `BranchCoordinates` at any `q` approaching a hyperbolic periodic orbit `γ` (both
 off-orbit via `Periodic.coordinates` and on-orbit via `local_branch.self_of_nhds` +
 `transport`). -/
@@ -225,7 +226,7 @@ private theorem exists_branchCoordinates_of_hyperbolic (g : SmoothMetric B M)
   · have hcoord := hD_per.coordinates hD_diag (by rwa [hD_slice0 0]) (by rwa [hD_slice0 0])
     simpa only [hD_slice0] using hcoord
 
-omit [Fact (finrank ℝ B = 2)] in
+omit [Fact (finrank ℝ B = 2)] [SecondCountableTopology M] in
 private theorem stableGerm_of_diag_nhds (g : SmoothMetric B M)
     (γ : g.flow.PeriodicTrajectory) (q : g.Sphere) (rev : Bool)
     (h_app_q : Approaches (if rev then g.flow.reverse else g.flow) γ.point q atTop)
@@ -293,7 +294,7 @@ private theorem stableGerm_of_diag_nhds (g : SmoothMetric B M)
   · exact absurd (show φ t q ∈ Z_S from hVZU ▸ hVZ2) (Set.disjoint_left.mp hdisj hqt)
   · exact absurd ⟨φ t q, rfl⟩ hnotS
 
-omit [Fact (finrank ℝ B = 2)] in
+omit [Fact (finrank ℝ B = 2)] [SecondCountableTopology M] in
 /-- Lift a `tangentBranch` curve `a : ℝ → ℝ → M` (for either `atTop` or `atBot`) into a
 `BranchCurve` on `g.Sphere` for `g.flow` (when `atTop`) or `g.flow.reverse` (when `atBot`). -/
 private theorem branchCurve_of_tangentBranch (g : SmoothMetric B M)
@@ -520,6 +521,7 @@ private theorem hasDerivAt_normal_along_sphere_curve (g : SmoothMetric B M) (q :
     simp only [Function.comp_apply, Fch, ch.left_inv hs]
   exact hcomp.congr_of_eventuallyEq hev
 
+omit [SecondCountableTopology M] in
 private theorem hyperbolic_external_data (g : SmoothMetric B M)
     (hret : ∀ c : ℝ → M, UnitLine g c → ∀ T : ℝ, 0 < T → Function.Periodic c T →
       ∃ (s : (Fin 2 → ℝ) → ℝ → M) (F : (Fin 2 → ℝ) → (Fin 2 → ℝ)), SectionReturn g c T s F)
@@ -558,6 +560,7 @@ private theorem branchCoordinates_normal_arc_deriv (g : SmoothMetric B M)
     rw [ht_enc]; change (D.read 0 q.val).2.2 + t * 1 = t; rw [D.zero]; ring
   exact (hasDerivAt_id (0 : ℝ)).congr_of_eventuallyEq hev
 
+omit [SecondCountableTopology M] in
 /-- Main Step 4 bridge: from `externalGenericJets` return & transversality data at `n = 1`,
 `g.TransverseIntersections` holds (including identical periodic orbits and on-orbit `q`). -/
 theorem transverseIntersections_of_external (g : SmoothMetric B M)
