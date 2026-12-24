@@ -1,32 +1,11 @@
 import Lean
 import Grassmannian
-import Grassmannian.Analysis.Fourier.Expansion
-import Grassmannian.Paper.Theorem_1_4.Lemma_6_1.MarkedLength
-import Grassmannian.Dynamics.Contact.ContactReturn
-import Grassmannian.Paper.Preliminaries.ConjugatePoints
-import Grassmannian.Paper.Theorem_1_3.Lemma_3_1.Proof
 
 /-!
 Import the built library without project-local changes to the environment.
 Write all its declarations and the upstream constants reached from them.
 The three dependency columns record types, values and inductive links separately.
 -/
-
-#check @Grassmannian.theorem11
-#check @Grassmannian.corollary12
-#check @Grassmannian.theorem13
-#check @Grassmannian.theorem14
-#print axioms Grassmannian.theorem11
-#print axioms Grassmannian.corollary12
-#print axioms Grassmannian.theorem13
-#print axioms Grassmannian.theorem14
-#print axioms Grassmannian.Surfaces.conjugate_fraction
-#print axioms Grassmannian.Surfaces.Dynamics.symplecticReturn
-#print axioms Grassmannian.Surfaces.indexCriterion
-#print axioms Grassmannian.Fundamental.three_times
-#print axioms Grassmannian.smooth_dualMode
-#print axioms Grassmannian.hasSum_dualMode
-#print axioms Grassmannian.hasDerivAt_markedLength
 
 open Lean
 set_option maxHeartbeats 0
