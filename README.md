@@ -12,7 +12,7 @@ To build locally, run `cd overleaf && latexmk -pdf -halt-on-error main.tex`. The
 
 ## Lean formalization
 
-The `Grassmannian` library verifies Theorems 1.1 and 1.2 of the current manuscript, including equidistribution on a common residual set in every conformal class and conformal closing on a residual set of rays. The main proofs use the surface volume-spectrum and Bonahon density inputs. [Lean entry point](formalization/Grassmannian/Paper/Main.lean) · [External inputs](archive/lean/OBLIGATIONS.md)
+The `Grassmannian` library verifies Theorems 1.1 and 1.2 of the current manuscript, including equidistribution on a common residual set in every conformal class and conformal closing on a residual set of rays. The main proofs use one external declaration for the surface volume spectrum. Density of finite positive combinations of closed-geodesic currents is proved in Lean. [Lean entry point](formalization/Grassmannian/Paper/Main.lean) · [External inputs](archive/lean/OBLIGATIONS.md)
 
 From the repository root, with the pinned dependencies installed, run
 

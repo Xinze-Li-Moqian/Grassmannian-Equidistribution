@@ -9,7 +9,7 @@ public import Mathlib.Geometry.Manifold.Riemannian.PathELength
 public import TauCeti.AlgebraicTopology.UniversalCover.Action
 public import TauCeti.Geometry.Manifold.Riemannian.Covering.Universal
 public import TauCeti.Geometry.Manifold.Topology
-import Grassmannian.External.Bonahon
+import Grassmannian.Geometry.GeodesicCurrents.ClosedCurrentDensity
 import Grassmannian.Paper.NoConjugate.Currents.OrientationCoverAxisCounting
 import Grassmannian.Geometry.GeodesicCurrents.KleinStabilizer
 import Grassmannian.Geometry.GeodesicCurrents.KleinVagueExtract
@@ -29,14 +29,13 @@ import TauCeti.Topology.Homotopy.Covering
 /-!
 # Vague density of finite combinations downstairs
 
-Proves `Grassmannian.Surfaces.orientationCoverCurveDensity` natively from
-`GE-S4-Bonahon` (`Grassmannian.Surfaces.externalBonahon`) and `GE-S4-axes`
-(`Grassmannian.Surfaces.orientationCoverAxisCounting`):
+The proof combines finite-combination density for Klein currents with
+`Grassmannian.Surfaces.orientationCoverAxisCounting`.
 - **Step 1**: Identifies `UniversalCover x ≃ₘ UniversalCover o ≃ₘ ℍ` via Myers–Steenrod
   (`IsometryEquiv.toRiemannianIsometry`), pulls back `OrientationLift.canonical` to verify
   every upstairs deck map `deck (j γ)` is holomorphic Möbius (hence preserves Klein area and
   chord incidence), builds a compact fundamental set from `CompactSpace Cover` so `core = univ`,
-  and applies `externalBonahon` on `KleinLine ≃ₜ EndpointPair`.
+  and applies `Measures.closedCurrentDensity` in Klein coordinates.
 - **Step 2**: Extracts a vaguely convergent sequence of finite positive combinations
   on `KleinLine` and identifies each leaf with an upstairs closed-curve current.
 - **Step 3**: Applies `orientationCoverAxisCounting` to each term. Averaging the
@@ -880,7 +879,7 @@ private lemma bonahon_of_holomorphic_cocompact {G : Type*} [Group G] [Countable 
   have hKD_cov : ∀ z : Disk, ∃ g : G, d_act g z ∈ K_D := fun z ↦ by
     obtain ⟨g, hg⟩ := hKf_cov (kleinDiskHomeo.symm z)
     exact ⟨g, f_act g (kleinDiskHomeo.symm z), hg, rfl⟩
-  have hbon := Grassmannian.Surfaces.externalBonahon (Γ := G) d_act a_act hcosh harea
+  have hbon := Measures.closedCurrentDensity (Γ := G) d_act a_act hcosh harea
     hfree hprop honline ⟨K_D, hKD_comp, hKD_cov⟩
   let α_L : Measure KleinLine := α.map endpointLineHomeo
   have hα_L_inv : ∀ g : G, α_L.map (a_act g) = α_L := fun g ↦ by
@@ -910,9 +909,9 @@ private lemma bonahon_of_holomorphic_cocompact {G : Type*} [Group G] [Countable 
       exact ENNReal.sum_lt_top.mpr (fun i _ ↦ hK.measure_lt_top)
     infer_instance
   have hhit (U : Set (Measure KleinLine)) (hU : U ∈ 𝓝 α_L) : ∃ μ ∈ S, μ ∈ U := by
-    obtain ⟨w, l, hw, hcl, hleafC, hmemU⟩ := hbon α_L
+    obtain ⟨N, w, l, hterms, hmemU⟩ := hbon α_L
       ⟨hα_reg.map endpointLineHomeo, hα_L_inv⟩ U hU
-    exact ⟨_, ⟨0, fun _ ↦ w, fun _ ↦ l, fun _ ↦ ⟨hw, hcl, hleafC.1⟩, by simp [leaf]⟩, hmemU⟩
+    exact ⟨_, ⟨N, w, l, fun i ↦ ⟨(hterms i).1, (hterms i).2.1, (hterms i).2.2.1⟩, rfl⟩, hmemU⟩
   obtain ⟨μ, hμ, hlim⟩ := sequential_vague_extract (S := S) (hα_reg.map endpointLineHomeo)
     hreg hhit
   choose N w l hclosed heq using hμ

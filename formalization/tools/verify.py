@@ -28,9 +28,9 @@ MAIN = PAPER + 'Main'
 EXTERNAL = 'Grassmannian.External.'
 INPUTS = {
     input_decl(name): EXTERNAL + name
-    for name in ('Bonahon', 'SingularSupport', 'VolumeSpectrum')
+    for name in ('SingularSupport', 'VolumeSpectrum')
 }
-MAIN_INPUTS = {input_decl('Bonahon'), input_decl('VolumeSpectrum')}
+MAIN_INPUTS = {input_decl('VolumeSpectrum')}
 THEOREMS = {
     '11': ('Grassmannian.theorem11', PAPER + 'Closing.Equidistribution'),
     '12': ('Grassmannian.corollary12', PAPER + 'Closing.Closing'),
@@ -49,7 +49,10 @@ CHECKPOINT = {
     'Grassmannian.Surfaces.euler_neg_of_conformalInterior': set(),
     'Grassmannian.Surfaces.intersectionFundamentalDomain': set(),
     'Grassmannian.Surfaces.actualCrossingIntersection': set(),
-    'Grassmannian.Surfaces.orientationCoverCurveDensity': {'Bonahon'},
+    'Grassmannian.Surfaces.Measures.closedCurrentDensity': set(),
+    'Grassmannian.Surfaces.orientationCoverCurveDensity': set(),
+    'Grassmannian.Surfaces.CurrentDiskModel.liftCurrent': set(),
+    'Grassmannian.Surfaces.liouville_mem_orbitHull_of_conformalInterior': set(),
     'Grassmannian.exists_common_closable_rays': set(),
     'Grassmannian.unrestricted_closing_of_equidistribution': set(),
 }
@@ -59,7 +62,7 @@ SECTIONS = {
     'Preliminaries': {'Definitions', 'Preliminaries'},
     'Selection': {'Definitions', 'Preliminaries', 'Selection', 'External'},
     'Conjugate': {'Definitions', 'Preliminaries', 'Selection', 'Conjugate', 'External'},
-    'NoConjugate': {'Definitions', 'Preliminaries', 'NoConjugate', 'External'},
+    'NoConjugate': {'Definitions', 'Preliminaries', 'NoConjugate'},
     'Closing': {'Definitions', 'Preliminaries', 'Selection', 'Conjugate', 'NoConjugate', 'Closing'},
     'Examples': {'Definitions', 'Preliminaries', 'Examples'},
     'Main': {'Definitions', 'Preliminaries', 'Selection', 'Conjugate', 'NoConjugate', 'Closing'},
@@ -114,8 +117,7 @@ def check_edge(module, dep):
         return
     require(dst in SECTIONS.get(src, set()), f'Forbidden import: {module} -> {dep}')
     if dst == 'External':
-        allowed = {'Selection': {'VolumeSpectrum'}, 'Conjugate': {'SingularSupport'},
-                   'NoConjugate': {'Bonahon'}}
+        allowed = {'Selection': {'VolumeSpectrum'}, 'Conjugate': {'SingularSupport'}}
         require(dep.removeprefix(EXTERNAL) in allowed.get(src, set()),
                 f'Forbidden external input: {module} -> {dep}')
 
@@ -274,6 +276,8 @@ def measure(path, checkpoint):
         i = ids[name]
         require(kinds[i] == 'thm' and modules[i] == module, f'Unexpected owner of {name}')
         check(closure(types[name]), set())
+    section_five = {i for i in own if modules[i].startswith(PAPER + 'NoConjugate.')}
+    result['NoConjugate'] = check(closure(section_five), set())
     for root, allowed in CHECKPOINT.items():
         require(root in ids and kinds[ids[root]] == 'thm', f'Missing proved result {root}')
         result[root] = check(closure([ids[root]]), {input_decl(x) for x in allowed})

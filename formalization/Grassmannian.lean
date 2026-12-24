@@ -27,6 +27,7 @@ public import Grassmannian.Dynamics.PoincareMap.SelectJetsTransverse
 public import Grassmannian.Dynamics.PoincareMap.SurfaceFlowBox
 public import Grassmannian.Dynamics.StableManifold.Homoclinic
 public import Grassmannian.Geometry.GeodesicCurrents.AuxiliaryHyperbolicModel
+public import Grassmannian.Geometry.GeodesicCurrents.ClosedCurrentDensity
 public import Grassmannian.Geometry.Jacobi.Fundamental
 public import Grassmannian.Geometry.Jacobi.Transport
 public import Grassmannian.Geometry.Manifold.AnalyticFlow

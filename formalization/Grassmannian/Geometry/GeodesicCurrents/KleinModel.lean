@@ -33,7 +33,7 @@ namespace Grassmannian.Surfaces.Measures
 
 /-! ### Section 1: Klein disk model and line space -/
 
-/-- The Klein-model geodesic line space `L` used by `externalBonahon`. -/
+/-- The space of unoriented geodesics in the Klein disk. -/
 abbrev KleinLine : Type :=
   {l : ℂ × ℂ // ‖l.1‖ < 1 ∧ ‖l.2‖ = 1 ∧ l.2 * conj l.1 = -l.1}
 
