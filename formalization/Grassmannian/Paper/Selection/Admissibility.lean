@@ -58,7 +58,8 @@ primitive witnesses arbitrarily close to every metric in its class. -/
 private theorem dense_primitive_test (g₀ : G) (f : Tests) {ε : ℝ} (hε : 0 < ε) :
     Dense {g : g₀.conformalClass | PrimitiveTestAbove g.val f ε} := by
   obtain ⟨c, hc, hS⟩ := externalVolumeSpectrum
-  obtain ⟨S⟩ := hS B M
+  obtain ⟨model, hrealization, hweyl⟩ := hS B M
+  obtain ⟨S⟩ := surfaceVolumeSpectrum_of_minMaxModel model hrealization hweyl
   let W := fun n : ℕ ↦ S.width (n + 1)
   have hreal : RealizedLengths W := by
     intro n g

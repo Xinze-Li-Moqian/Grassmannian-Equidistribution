@@ -14,6 +14,11 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
+
+def input_decl(name):
+    return f'Grassmannian.Surfaces.external{name}'
+
+
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parent
 STANDARD = {'propext', 'Classical.choice', 'Quot.sound'}
@@ -22,15 +27,21 @@ PAPER = 'Grassmannian.Paper.'
 MAIN = PAPER + 'Main'
 EXTERNAL = 'Grassmannian.External.'
 INPUTS = {
-    f'Grassmannian.Surfaces.external{name}': EXTERNAL + name
+    input_decl(name): EXTERNAL + name
     for name in ('Bonahon', 'SingularSupport', 'VolumeSpectrum')
 }
+MAIN_INPUTS = {input_decl('Bonahon'), input_decl('VolumeSpectrum')}
 THEOREMS = {
     '11': ('Grassmannian.theorem11', PAPER + 'Closing.Equidistribution'),
     '12': ('Grassmannian.corollary12', PAPER + 'Closing.Closing'),
 }
 DEFINITIONS = {n: PAPER + f'Definitions.Theorem_1_{n[-1]}' for n in THEOREMS}
 CHECKPOINT = {
+    'Grassmannian.MinMaxWidthModel.width_compare': set(),
+    'Grassmannian.MinMaxWidthModel.continuous_width': set(),
+    'Grassmannian.MinMaxWidthModel.width_conformal_compare': set(),
+    'Grassmannian.MinMaxWidthModel.width_conformal_log_lipschitz': set(),
+    'Grassmannian.Surfaces.surfaceVolumeSpectrum_of_minMaxModel': set(),
     'Grassmannian.CriticalSelection.exists_prescribed_nonnegative_derivative': set(),
     'Grassmannian.Surfaces.Alternative.simultaneous_square_perturbation': set(),
     'Grassmannian.Surfaces.Alternative.dense_conformal_testAbove_of_critical': set(),
@@ -265,12 +276,12 @@ def measure(path, checkpoint):
         check(closure(types[name]), set())
     for root, allowed in CHECKPOINT.items():
         require(root in ids and kinds[ids[root]] == 'thm', f'Missing proved result {root}')
-        result[root] = check(closure([ids[root]]),
-                             {f'Grassmannian.Surfaces.external{x}' for x in allowed})
+        result[root] = check(closure([ids[root]]), {input_decl(x) for x in allowed})
     if not checkpoint:
         for root, _ in THEOREMS.values():
             check(closure(types[root]), set())
-            result[root] = check(closure([ids[root]]), inputs.keys())
+            result[root] = check(closure([ids[root]]), MAIN_INPUTS)
+            require(set(result[root]['open']) == MAIN_INPUTS, f'Missing external input for {root}')
     return result
 
 
